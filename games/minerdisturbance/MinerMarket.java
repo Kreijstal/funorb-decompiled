@@ -331,7 +331,7 @@ final class MinerMarket {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -408,7 +408,7 @@ final class MinerMarket {
             this.updateMarketScreen(70, 121, 47, -17);
           }
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "mc.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "mc.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -461,9 +461,9 @@ final class MinerMarket {
             this.field_q.field_Q = null;
             if (ValidatedTextField.field_V) {
               el.playMusicForMine(ah.field_f, param1 - 5624);
-              fa.b(param1 + 15262);
+              fa.clearNewAchievementFlags(param1 + 15262);
             } else {
-              DialogMessagePane.f((byte) 81);
+              DialogMessagePane.returnToMineMenu((byte) 81);
             }
           }
           return;
@@ -655,12 +655,12 @@ final class MinerMarket {
           }
         }
         var12Lifetime2 = 0;
-        while (PrintMineValueAction.b((byte) 108)) {
-          if (13 == lj.field_t) {
+        while (PrintMineValueAction.pollKeyboardEvent((byte) 108)) {
+          if (13 == DelimitedTextField.field_t) {
             var10 = 1;
             this.field_a = -3;
           }
-          if (lj.field_t == 96) {
+          if (DelimitedTextField.field_t == 96) {
             var12Lifetime2 = 1;
             if (this.field_a <= 0) {
               if (this.field_a < -2) {
@@ -674,7 +674,7 @@ final class MinerMarket {
               this.field_a = this.field_a - 1;
             }
           }
-          if (97 == lj.field_t) {
+          if (97 == DelimitedTextField.field_t) {
             var12Lifetime2 = 1;
             if (this.field_a < -1 + WidgetAppearance.field_g[ah.field_f].length &&
               -2 < this.field_a) {
@@ -689,7 +689,7 @@ final class MinerMarket {
               }
             }
           }
-          if (99 == lj.field_t) {
+          if (99 == DelimitedTextField.field_t) {
             if (this.field_a >= 0 &&
               5 < -this.field_a + WidgetAppearance.field_g[ah.field_f].length) {
               this.field_a = this.field_a + 5;
@@ -708,7 +708,7 @@ final class MinerMarket {
             }
             var12Lifetime2 = 1;
           }
-          if (lj.field_t == 98) {
+          if (DelimitedTextField.field_t == 98) {
             if (this.field_a < 5) {
               if (this.field_a < 0) {
                 if (this.field_a == -2) {
@@ -726,7 +726,7 @@ final class MinerMarket {
             }
             var12Lifetime2 = 1;
           }
-          if (lj.field_t == 80) {
+          if (DelimitedTextField.field_t == 80) {
             var12Lifetime2 = 1;
             if (this.field_a >= 0 &&
               14 > this.field_a) {
@@ -735,8 +735,8 @@ final class MinerMarket {
               this.field_a = 0;
             }
           }
-          if (lj.field_t != 84 &&
-            lj.field_t != 83) {
+          if (DelimitedTextField.field_t != 84 &&
+            DelimitedTextField.field_t != 83) {
             continue;
           }
           var10 = 1;
@@ -1106,7 +1106,7 @@ final class MinerMarket {
                                           }
                                         } else {
                                           RichTextWidget.field_K[14].drawOpaque(487, 326);
-                                          var13_ref = RankingResponseHandler.field_p;
+                                          var13_ref = DelayedGamePacket.field_p;
                                         }
                                       } else {
                                         RichTextWidget.field_K[13].drawOpaque(487, 326);
@@ -1128,7 +1128,7 @@ final class MinerMarket {
                             }
                           } else {
                             RichTextWidget.field_K[8].drawOpaque(487, 326);
-                            var13_ref = ef.field_d;
+                            var13_ref = GameCanvasState.field_d;
                           }
                         }
                       } else {
@@ -1253,7 +1253,7 @@ final class MinerMarket {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param1).append(')').toString());
         }
     }
 

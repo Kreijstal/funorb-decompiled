@@ -39,7 +39,7 @@ final class TextLineMetrics {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -80,7 +80,7 @@ final class TextLineMetrics {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1_ref), "mg.A(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1_ref), "mg.A(" + param0 + ')');
         }
     }
 

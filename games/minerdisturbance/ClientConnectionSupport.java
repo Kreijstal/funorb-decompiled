@@ -74,7 +74,7 @@ final class ClientConnectionSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "si.A(" + param0 + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "si.A(" + param0 + ',' + param1 + ')');
         }
     }
 

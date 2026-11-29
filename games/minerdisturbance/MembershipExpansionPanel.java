@@ -32,7 +32,7 @@ final class MembershipExpansionPanel {
           param0.addKeyListener(MidiPcmStream.field_O);
           param0.addFocusListener(MidiPcmStream.field_O);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "kd.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "kd.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -58,7 +58,7 @@ final class MembershipExpansionPanel {
             return 1;
           }
         }
-        if (lj.field_t == 13) {
+        if (DelimitedTextField.field_t == 13) {
           return 1;
         }
         return 0;
@@ -99,7 +99,7 @@ final class MembershipExpansionPanel {
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, var5.field_y, var5.field_C / 2, 16180917, 16306250);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, var5.field_C / 2, var5.field_y, var5.field_C, 16306250, 15568919);
           var6 = MineDebrisParticle.field_s;
-          var7 = sn.field_e;
+          var7 = OutgoingGamePacketState.field_e;
           this.drawScaledGradientText((byte) 116, 0.5f, var5, var13, DualLinkNode.field_r, -16, var5.field_y, var6, var5.field_C, 0);
           this.drawScaledGradientText((byte) 113, 0.5f, var5, var13, DualLinkNode.field_r, 20, var5.field_y, var7, var5.field_C, 0);
           this.drawScaledGradientText((byte) 100, 0.699999988079071f, var5, var9, DualLinkNode.field_r, 12 + (-DualLinkNode.field_r.field_I + var5.field_C / 2), var5.field_y, ShowMinerAndLightAction.field_a[this.field_m], var5.field_C / 3, 0);
@@ -240,7 +240,7 @@ final class MembershipExpansionPanel {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 
@@ -281,7 +281,7 @@ final class MembershipExpansionPanel {
           AccountCreationResultPanel.field_xb.tryLoadGroupByName(false, "arialish12") &&
           AccountCreationResultPanel.field_xb.tryLoadGroupByName(false, "pump32")) {
           RegistrationAgreementPane.field_K = SoftwareMesh.loadNamedIndexedSprite("members_expansion_screen", wk.field_c, "frame", (byte) -77);
-          ah.field_d = RankingResponseHandler.loadNamedRgbSprite("arrow", -29553, "members_expansion_screen", wk.field_c);
+          ah.field_d = DelayedGamePacket.loadNamedRgbSprite("arrow", -29553, "members_expansion_screen", wk.field_c);
           MineDepthProfile.field_m = rd.loadNamedBinaryBitmapFont("arialish12", -102, AccountCreationResultPanel.field_xb, wk.field_c, "");
           DualLinkNode.field_r = EmailLoginCredentials.loadNamedCoverageBitmapFont(AccountCreationResultPanel.field_xb, (byte) 125, "pump32", "", wk.field_c);
           DisplaySupport.field_c = LoginDialogSupport.loadNamedRgbOrArgbSprite("benefit_orbs", wk.field_c, -115, "members_expansion_screen");
@@ -413,7 +413,7 @@ final class MembershipExpansionPanel {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -481,7 +481,7 @@ final class MembershipExpansionPanel {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param8).append(',').append(param9).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param8).append(',').append(param9).append(')').toString());
         }
     }
 
@@ -597,7 +597,7 @@ final class MembershipExpansionPanel {
           }
         }
         if (ClientException.field_e) {
-          while (PrintMineValueAction.b((byte) 38)) {
+          while (PrintMineValueAction.pollKeyboardEvent((byte) 38)) {
             var5 = this.handleExpansionKeyboardInput(param1 + 0);
             if (var5 == 0) {
               continue;
@@ -619,7 +619,7 @@ final class MembershipExpansionPanel {
         try {
           this.configureMembershipExpansionPanel(true, param1, param0, true, param2, param3);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "kd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "kd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

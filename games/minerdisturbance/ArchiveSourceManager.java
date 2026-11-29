@@ -64,7 +64,7 @@ final class ArchiveSourceManager {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -116,7 +116,7 @@ final class ArchiveSourceManager {
         if (65 != var5.length) {
           throw new RuntimeException();
         }
-        var15 = wb.whirlpoolDigest(-5 - var13.length + var10.position, 5, var10.payload, 18738);
+        var15 = HighscoreSubmission.whirlpoolDigest(-5 - var13.length + var10.position, 5, var10.payload, 18738);
         if (param0 != 16) {
           this.field_c = (ArchiveNetworkClient) null;
         }
@@ -165,24 +165,24 @@ final class ArchiveSourceManager {
           if (null != AwtRasterBuffer.field_i && (0 > param1 ||
             SoftwareMesh.field_c == GuestPlayConfirmationForm.field_Q)) {
             var2 = -19 % ((-8 - param0) / 45);
-            if (sn.field_c.position == 0 &&
+            if (OutgoingGamePacketState.field_c.position == 0 &&
               10000L + SpriteFrameLoader.field_d < MonotonicClientClock.correctedCurrentTimeMillis((byte) 116)) {
-              sn.field_c.writeCipheredByte((byte) -69, param1);
+              OutgoingGamePacketState.field_c.writeCipheredByte((byte) -69, param1);
             }
-            if (sn.field_c.position > 0) {
+            if (OutgoingGamePacketState.field_c.position > 0) {
               try {
-                AwtRasterBuffer.field_i.queueWrite((byte) 124, sn.field_c.payload, sn.field_c.position, 0);
+                AwtRasterBuffer.field_i.queueWrite((byte) 124, OutgoingGamePacketState.field_c.payload, OutgoingGamePacketState.field_c.position, 0);
                 SpriteFrameLoader.field_d = MonotonicClientClock.correctedCurrentTimeMillis((byte) 115);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
                 ClientConnectionSupport.closeGameConnection(-95);
               }
-              sn.field_c.position = 0;
+              OutgoingGamePacketState.field_c.position = 0;
             }
             return;
           }
-          sn.field_c.position = 0;
+          OutgoingGamePacketState.field_c.position = 0;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {
@@ -200,7 +200,7 @@ final class ArchiveSourceManager {
             this.field_h = this.field_c.enqueueRequest((byte) 0, -21, true, 255, 255);
           }
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "bk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "bk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -62,7 +62,7 @@ final class PcmOutputWorker implements Runnable {
           }
           if (GuestPlayConfirmationForm.field_Q == AchievementPopupEntry.field_p) {
             IsaacRandom.field_a = null;
-            sn.field_c.position = 0;
+            OutgoingGamePacketState.field_c.position = 0;
             if (param5 != null) {
               var9 = 0;
               rf.field_c.position = 0;
@@ -78,16 +78,16 @@ final class PcmOutputWorker implements Runnable {
               rf.field_c.writeShort((byte) 123, param3);
               rf.field_c.writeByte(param0, 25564);
               rf.field_c.writeByte(var9, 25564);
-              sn.field_c.writeByte(18, 25564);
-              sn.field_c.position = sn.field_c.position + 2;
-              var10 = sn.field_c.position;
+              OutgoingGamePacketState.field_c.writeByte(18, 25564);
+              OutgoingGamePacketState.field_c.position = OutgoingGamePacketState.field_c.position + 2;
+              var10 = OutgoingGamePacketState.field_c.position;
               var11_ref_String = MineHintAndSpriteState.readSavedAppletSettings(RichTextLayout.getActiveApplet(-104), true);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
-              sn.field_c.writeString(23446, var11_ref_String);
-              MatchingFieldValidator.a(kc.field_b, -121, rf.field_c, ph.field_g, sn.field_c);
-              sn.field_c.backpatchShortLength(-var10 + sn.field_c.position, -506270856);
+              OutgoingGamePacketState.field_c.writeString(23446, var11_ref_String);
+              MatchingFieldValidator.a(kc.field_b, -121, rf.field_c, ph.field_g, OutgoingGamePacketState.field_c);
+              OutgoingGamePacketState.field_c.backpatchShortLength(-var10 + OutgoingGamePacketState.field_c.position, -506270856);
             } else {
               rf.field_c.position = 0;
               rf.field_c.writeInt((byte) 124, dk.field_a.nextInt());
@@ -108,17 +108,17 @@ final class PcmOutputWorker implements Runnable {
                 stackIn_16_2 = "";
               }
               ((PacketBuffer) (Object) stackIn_15_0).writePrefixedString(stackIn_15_1, stackIn_16_2);
-              sn.field_c.writeByte(16, 25564);
-              sn.field_c.position = sn.field_c.position + 1;
-              var9 = sn.field_c.position;
-              MatchingFieldValidator.a(kc.field_b, -127, rf.field_c, ph.field_g, sn.field_c);
-              sn.field_c.backpatchByteLength(-1, sn.field_c.position - var9);
+              OutgoingGamePacketState.field_c.writeByte(16, 25564);
+              OutgoingGamePacketState.field_c.position = OutgoingGamePacketState.field_c.position + 1;
+              var9 = OutgoingGamePacketState.field_c.position;
+              MatchingFieldValidator.a(kc.field_b, -127, rf.field_c, ph.field_g, OutgoingGamePacketState.field_c);
+              OutgoingGamePacketState.field_c.backpatchByteLength(-1, OutgoingGamePacketState.field_c.position - var9);
             }
             ArchiveSourceManager.flushOutgoingPackets((byte) -114, -1);
-            GuestPlayConfirmationForm.field_Q = RankingResponseHandler.field_r;
+            GuestPlayConfirmationForm.field_Q = DelayedGamePacket.field_r;
           }
-          if (GuestPlayConfirmationForm.field_Q == RankingResponseHandler.field_r &&
-            IntrusiveDeque.a(0, 1)) {
+          if (GuestPlayConfirmationForm.field_Q == DelayedGamePacket.field_r &&
+            IntrusiveDeque.readIncomingBytes(0, 1)) {
             var9Lifetime1 = IncomingGamePacketState.field_a.readUnsignedByte((byte) -54);
             IncomingGamePacketState.field_a.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -139,7 +139,7 @@ final class PcmOutputWorker implements Runnable {
                 AlphaWidgetContainer.field_K = var9Lifetime1;
                 GuestPlayConfirmationForm.field_Q = GrowableIntArray.field_l;
               } else {
-                IntrusiveDeque.a(0, PlaceBouldersEditorTool.a(-92));
+                IntrusiveDeque.readIncomingBytes(0, PlaceBouldersEditorTool.a(-92));
                 IsaacRandom.field_a = new Boolean(FullscreenStatusDialog.readBooleanByte(IncomingGamePacketState.field_a, -29320));
                 IncomingGamePacketState.field_a.position = 0;
               }
@@ -147,10 +147,10 @@ final class PcmOutputWorker implements Runnable {
           }
           if (DisplayNameSelectionPanel.field_M == GuestPlayConfirmationForm.field_Q) {
             var9Lifetime2 = 2;
-            if (IntrusiveDeque.a(0, var9Lifetime2)) {
+            if (IntrusiveDeque.readIncomingBytes(0, var9Lifetime2)) {
               var10Lifetime1 = IncomingGamePacketState.field_a.readUnsignedShort(-25);
               IncomingGamePacketState.field_a.position = 0;
-              if (IntrusiveDeque.a(0, var10Lifetime1)) {
+              if (IntrusiveDeque.readIncomingBytes(0, var10Lifetime1)) {
                 var11 = FillOilEditorTool.field_i.length;
                 for (var12 = 0; var12 < var11; var12++) {
                   FillOilEditorTool.field_i[var12] = IncomingGamePacketState.field_a.readPrefixedString(-1);
@@ -217,7 +217,7 @@ final class PcmOutputWorker implements Runnable {
           } else {
             stackIn_74_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_67_0), ((StringBuilder) (Object) stackIn_73_1).append(stackIn_74_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_67_0), ((StringBuilder) (Object) stackIn_73_1).append(stackIn_74_2).append(')').toString());
         }
     }
 
@@ -249,7 +249,7 @@ final class PcmOutputWorker implements Runnable {
           }
         } catch (Exception exception) {
           String var6 = (String) null;
-          MidiPcmStream.a((Throwable) ((Object) exception), 1, (String) null);
+          MidiPcmStream.reportClientError((Throwable) ((Object) exception), 1, (String) null);
         } finally {
           this.field_i = false;
         }

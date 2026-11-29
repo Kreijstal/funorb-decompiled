@@ -7,7 +7,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     static int field_K;
     static String[][] field_M;
 
-    final static void o(int param0) {
+    final static void drawStartupLogoMeshes(int param0) {
         int var17_int = 0;
         int var18 = 0;
         int var1_int = 0;
@@ -114,7 +114,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "oj.E(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "oj.E(" + param0 + ')');
         }
     }
 
@@ -131,7 +131,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           this.field_L = 256;
           this.field_I = param0;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "oj.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "oj.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -148,7 +148,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           param0.field_c.field_f = param0;
           param0.field_f.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "oj.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "oj.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -211,7 +211,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           param0.field_c.field_f = param0;
           param0.field_f.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "oj.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "oj.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 }

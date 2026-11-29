@@ -18,7 +18,7 @@ final class WhirlpoolHasher {
     static QuickChatParameterType field_h;
     static String field_n;
 
-    final static void a(int param0, int param1, int param2, boolean param3, int param4, int param5) {
+    final static void appendRankingRow(int param0, int param1, int param2, boolean param3, int param4, int param5) {
         ti.field_I[fb.field_c] = param2;
         BoundedRandomAccessFile.field_a[fb.field_c] = fb.field_c;
         IntrusiveNode.field_h[fb.field_c] = param0;
@@ -107,7 +107,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -295,7 +295,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 

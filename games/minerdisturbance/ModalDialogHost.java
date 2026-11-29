@@ -20,8 +20,8 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (PlaceEffluviumOreEditorTool.b(127)) {
             BufferedSocket.field_a.processPointerInput(true, MineDepthProfile.field_c, LoginPanel.field_T, 0);
             BufferedSocket.field_a.advanceDialogs(-256);
-            while (PrintMineValueAction.b((byte) 118)) {
-              BufferedSocket.field_a.processKeyInput((byte) -65, lj.field_t, MeshMaterial.field_c);
+            while (PrintMineValueAction.pollKeyboardEvent((byte) 118)) {
+              BufferedSocket.field_a.processKeyInput((byte) -65, DelimitedTextField.field_t, MeshMaterial.field_c);
             }
             return;
           }
@@ -34,7 +34,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "hm.Q(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "hm.Q(" + param0 + ')');
         }
     }
 
@@ -52,7 +52,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var3.field_K = true;
           var3.takeFocus((UiWidget) (this), 127);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "hm.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "hm.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -107,7 +107,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param0 != -67) {
           field_N = (String) null;
         }
-        return mj.field_p;
+        return RankingQuery.field_p;
     }
 
     final void closeAllDialogs(int param0) {
@@ -241,7 +241,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -294,7 +294,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 

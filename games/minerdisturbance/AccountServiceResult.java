@@ -59,7 +59,7 @@ final class AccountServiceResult {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "ed.E(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "ed.E(" + param0 + ')');
         }
     }
 
@@ -112,7 +112,7 @@ final class AccountServiceResult {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -140,14 +140,14 @@ final class AccountServiceResult {
             try {
               AwtRasterBuffer.field_i = new BufferedSocket((java.net.Socket) (dk.field_b.result), PrintMineValueAction.field_b);
               var4 = IncomingGamePacketState.field_a;
-              sn.field_c.position = 0;
+              OutgoingGamePacketState.field_c.position = 0;
               var4.position = 0;
               stackIn_9_0 = (!param0) ? -1 : -2;
               HighscoreRequest.field_s = stackIn_9_0;
               rd.field_a = stackIn_9_0;
               MeshMaterial.field_a = stackIn_9_0;
               GuestPlayConfirmationForm.field_Q = AchievementPopupEntry.field_p;
-              ClearRockEditorTool.a(AchievementPopupEntry.field_q, sn.field_c, LoginMethodPreference.field_c, ii.field_a, -80);
+              ClearRockEditorTool.writeConnectionPreamble(AchievementPopupEntry.field_q, OutgoingGamePacketState.field_c, LoginMethodPreference.field_c, ii.field_a, -80);
               ArchiveSourceManager.flushOutgoingPackets((byte) 124, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

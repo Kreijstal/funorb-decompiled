@@ -35,8 +35,8 @@ final class RadialSelectorWidget extends InteractiveWidget {
           }
           mb.field_b.processPointerInput(true, IntHashTable.field_d, TextLineMetrics.field_a, 0);
           mb.field_b.advanceDialogs(param0 + 27655);
-          while (PrintMineValueAction.b((byte) 76)) {
-            mb.field_b.processKeyInput((byte) -65, lj.field_t, MeshMaterial.field_c);
+          while (PrintMineValueAction.pollKeyboardEvent((byte) 76)) {
+            mb.field_b.processKeyInput((byte) -65, DelimitedTextField.field_t, MeshMaterial.field_c);
           }
           if (ArchiveLoadProgress.field_j != -1) {
             var1_int = ArchiveLoadProgress.field_j;
@@ -65,7 +65,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "s.C(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "s.C(" + param0 + ')');
         }
     }
 
@@ -115,7 +115,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param6).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -153,7 +153,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
             } else {
               stackIn_11_2 = "{...}";
             }
-            throw lj.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+            throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
           }
           param4--;
         }

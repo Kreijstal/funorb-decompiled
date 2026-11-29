@@ -159,7 +159,7 @@ final class MineFluidGrid {
               var9 = var8 + this.field_k * var6;
               if (0 >= this.field_c[var9]) {
                 if (var5 != 0 &&
-                  4 * hf.field_t + 128 < var6) {
+                  4 * SavedDataWriteRequest.field_t + 128 < var6) {
                   this.field_c[var9] = 10;
                   if (32 + MineTile.field_H < MineTile.field_t) {
                     MineTile.field_t = MineTile.field_t - 1;
@@ -169,7 +169,7 @@ final class MineFluidGrid {
                 var10 = this.field_c[var9];
                 if (var10 > 0) {
                   var11 = -(var8 >> 2) + NanoFrameTimer.field_k;
-                  var12 = -(var6 >> 2) + hf.field_t;
+                  var12 = -(var6 >> 2) + SavedDataWriteRequest.field_t;
                   var13 = var11 * var11 + var12 * var12;
                   if (BeveledFrameFactory.field_b &&
                     !ByteStorage.a(6, 11764) &&
@@ -267,7 +267,7 @@ final class MineFluidGrid {
                             this.field_d[var16 + 1] = true;
                           }
                         }
-                        lj.field_r = lj.field_r + 25;
+                        DelimitedTextField.field_r = DelimitedTextField.field_r + 25;
                         if ((var8 & 3) == 1 &&
                           (3 & var6) == 1) {
                           var17 = EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 100);
@@ -348,7 +348,7 @@ final class MineFluidGrid {
                         param1[var12Lifetime3][var7].field_U = -1;
                         param1[var12Lifetime3][var7].field_b = false;
                         this.setTileLavaLevel(false, var12Lifetime3, 9, var7);
-                        lj.field_r = lj.field_r + 25;
+                        DelimitedTextField.field_r = DelimitedTextField.field_r + 25;
                       } else {
                         param1[var12Lifetime3][var7].field_q = 768;
                       }
@@ -419,7 +419,7 @@ final class MineFluidGrid {
           } else {
             stackIn_175_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_174_0), ((StringBuilder) (Object) stackIn_174_1).append(stackIn_175_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_174_0), ((StringBuilder) (Object) stackIn_174_1).append(stackIn_175_2).append(')').toString());
         }
     }
 
@@ -826,7 +826,7 @@ final class MineFluidGrid {
           }
           stackIn_7_1 = !(this.field_a);
           this.field_a = stackIn_7_1;
-          var6 = hf.field_t * 4 + 64;
+          var6 = SavedDataWriteRequest.field_t * 4 + 64;
           for (var7 = param0 * 4 + 4; param2 * 4 <= var7; var7--) {
             if (var7 < var6) {
               for (var8 = 0; 124 >= var8; var8++) {
@@ -980,7 +980,7 @@ final class MineFluidGrid {
           } else {
             stackIn_101_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_100_0), ((StringBuilder) (Object) stackIn_100_1).append(stackIn_101_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_100_0), ((StringBuilder) (Object) stackIn_100_1).append(stackIn_101_2).append(')').toString());
         }
     }
 
@@ -1150,7 +1150,7 @@ final class MineFluidGrid {
           } else {
             var5_int = 1;
           }
-          var6 = 64 + hf.field_t * 4;
+          var6 = 64 + SavedDataWriteRequest.field_t * 4;
           for (var7_int = 4 + 4 * param0; param3 * 4 <= var7_int; var7_int--) {
             if (var6 > var7_int) {
               stackIn_14_0 = (!this.field_o) ? 0 : 124;
@@ -1237,7 +1237,7 @@ final class MineFluidGrid {
                   if (this.field_d[var13]) {
                     if (!this.field_b[var13]) {
                       var14 = NanoFrameTimer.field_k - (var12 >> 2);
-                      var15 = -(var9Lifetime1 >> 2) + hf.field_t;
+                      var15 = -(var9Lifetime1 >> 2) + SavedDataWriteRequest.field_t;
                       var16 = var14 * var14 + var15 * var15;
                       for (var17 = 0; var17 < var7.length; var17++) {
                         if (var7[var17] != var16) {
@@ -1383,7 +1383,7 @@ final class MineFluidGrid {
           } else {
             stackIn_158_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_157_0), ((StringBuilder) (Object) stackIn_157_1).append(stackIn_158_2).append(',').append(param3).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_157_0), ((StringBuilder) (Object) stackIn_157_1).append(stackIn_158_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -1594,7 +1594,7 @@ final class MineFluidGrid {
           } else {
             stackIn_128_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_127_0), ((StringBuilder) (Object) stackIn_127_1).append(stackIn_128_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_127_0), ((StringBuilder) (Object) stackIn_127_1).append(stackIn_128_2).append(')').toString());
         }
     }
 

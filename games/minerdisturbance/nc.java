@@ -21,7 +21,7 @@ final class nc implements WidgetRenderer {
           String var5Lifetime5;
           String var5Lifetime6;
           try {
-            nj.field_a = param1;
+            MineMenuBackdrop.field_a = param1;
             try {
               var6 = param0.getParameter("cookieprefix");
               var5 = var6;
@@ -45,7 +45,7 @@ final class nc implements WidgetRenderer {
             }
             MineDebrisParticles.updateBrowserNavigationLinks(param0, true);
           } catch (RuntimeException runtimeException) {
-            throw lj.wrapClientException((Throwable) ((Object) runtimeException), "nc.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+            throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "nc.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -118,7 +118,7 @@ final class nc implements WidgetRenderer {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -134,7 +134,7 @@ final class nc implements WidgetRenderer {
           this.field_a = param1;
           this.field_d = param2;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "nc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "nc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

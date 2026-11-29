@@ -31,7 +31,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -72,7 +72,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           return ProxySocketConnector.field_g;
         }
         if (!ArchiveLoadRequirement.field_i.ensureIndexLoaded((byte) 111)) {
-          return ul.field_d;
+          return HuffmanDecoder.field_d;
         }
         if (!ArchiveLoadRequirement.field_i.tryLoadGroupByName(false, "commonui")) {
           return ShowMinerAndLightAction.field_c + " - " + ArchiveLoadRequirement.field_i.getGroupLoadPercentByName("commonui", param0 + 22834) + "%";
@@ -90,10 +90,10 @@ final class EmailFormatValidator extends TextFieldValidator {
           return LoginCredentialKind.field_f + " - " + StrongCacheValueEntry.field_C.getArchiveLoadPercent(-14858) + "%";
         }
         if (param0 == -22962) {
-          return nj.field_d;
+          return MineMenuBackdrop.field_d;
         }
         EmailFormatValidator.g(-76);
-        return nj.field_d;
+        return MineMenuBackdrop.field_d;
     }
 
     final MineHintAndSpriteState getValidationStatus(String param0, int param1) {
@@ -128,7 +128,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 

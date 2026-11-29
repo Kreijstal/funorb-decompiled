@@ -80,7 +80,7 @@ final class PlaceDiamondOreEditorTool implements MineEditorAction {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 

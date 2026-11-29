@@ -897,7 +897,7 @@ final class MineTile {
           if (param2.field_r == 999) {
             MarkerSlider.playMineSound(20, -101);
             SocketArchiveNetworkClient.field_p[EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 96)] = new MineEntity(param0, param1, 8);
-            lj.field_r = lj.field_r + 10;
+            DelimitedTextField.field_r = DelimitedTextField.field_r + 10;
             ProgressMessageDialog.field_sb = ProgressMessageDialog.field_sb - 10;
           }
           if (param2.field_r < 0) {
@@ -944,8 +944,8 @@ final class MineTile {
                   decompiledFrameRemainder1 = false;
                 }
                 else {
-                  if (param1 == hf.field_t) {
-                    hf.field_t = hf.field_t + 1;
+                  if (param1 == SavedDataWriteRequest.field_t) {
+                    SavedDataWriteRequest.field_t = SavedDataWriteRequest.field_t + 1;
                     decompiledFrameRemainder0 = false;
                   }
                   else {
@@ -1140,7 +1140,7 @@ final class MineTile {
         Sprite var12_ref;
         Sprite var13;
         var3 = NanoFrameTimer.field_k * 32 - ToggleEndGameScreenAction.field_c + PlaceSnowEditorTool.field_d / 10;
-        var4 = hf.field_t * 32 - ClientException.field_d + IsaacRandom.field_i / 10;
+        var4 = SavedDataWriteRequest.field_t * 32 - ClientException.field_d + IsaacRandom.field_i / 10;
         var5 = NanoFrameTimer.c(-2302) ? 1 : 0;
         if (var5 == 0) {
           stackIn_6_0 = (PlaceGoldOreEditorTool.field_c >= 0) ? 1 : 0;
@@ -1153,7 +1153,7 @@ final class MineTile {
         var8 = stackIn_9_0;
         if (var8 != 0) {
           if (param2) {
-            stackIn_16_0 = (field_I[NanoFrameTimer.field_k][hf.field_t].field_A) ? 1 : 0;
+            stackIn_16_0 = (field_I[NanoFrameTimer.field_k][SavedDataWriteRequest.field_t].field_A) ? 1 : 0;
           } else {
             stackIn_16_0 = 0;
           }
@@ -1329,7 +1329,7 @@ final class MineTile {
           var5 = field_t - 2;
         }
         var6 = NanoFrameTimer.field_k * 32 - ToggleEndGameScreenAction.field_c + PlaceSnowEditorTool.field_d / 10;
-        var7 = hf.field_t * 32 - ClientException.field_d + IsaacRandom.field_i / 10;
+        var7 = SavedDataWriteRequest.field_t * 32 - ClientException.field_d + IsaacRandom.field_i / 10;
         if (!PcmResampler.field_e) {
           stackIn_14_0 = (!WidgetTheme.field_h) ? 1 : 0;
         } else {
@@ -1488,7 +1488,7 @@ final class MineTile {
         int var14Lifetime1Lifetime1;
         int var14Lifetime2Lifetime1;
         for (var2 = param0; var2 <= param1; var2++) {
-          if (var2 < hf.field_t + 16) {
+          if (var2 < SavedDataWriteRequest.field_t + 16) {
             for (var3 = 1; var3 <= 30; var3++) {
               var4 = field_I[var3][var2];
               if (var4.field_s == -1 &&
@@ -1701,12 +1701,12 @@ final class MineTile {
         }
         var5 = stackIn_9_0;
         var6 = NanoFrameTimer.field_k * 32 - ToggleEndGameScreenAction.field_c + PlaceSnowEditorTool.field_d / 10;
-        var7 = hf.field_t * 32 - ClientException.field_d + IsaacRandom.field_i / 10;
+        var7 = SavedDataWriteRequest.field_t * 32 - ClientException.field_d + IsaacRandom.field_i / 10;
         if (var3 != 0 &&
           var4 == 0) {
           if (fn.isMinerInOilTile(true)) {
             var8 = NanoFrameTimer.field_k * 4 + PlaceSnowEditorTool.field_d / 80 - 1;
-            var9 = hf.field_t * 4 + IsaacRandom.field_i / 80 - 1;
+            var9 = SavedDataWriteRequest.field_t * 4 + IsaacRandom.field_i / 80 - 1;
             var10 = var8 * 8 - ToggleEndGameScreenAction.field_c;
             var11 = var9 * 8 - ClientException.field_d;
             if (ArchiveNetworkClient.field_h != 5) {
@@ -1742,7 +1742,7 @@ final class MineTile {
           } else {
             if (ArchiveNetworkClient.field_h != 5 &&
               var5 != 0 &&
-              field_I[NanoFrameTimer.field_k][hf.field_t].field_A) {
+              field_I[NanoFrameTimer.field_k][SavedDataWriteRequest.field_t].field_A) {
               if (ArchiveNetworkClient.field_h != 5) {
                 var8_ref_ea = DisplaySupport.field_h[PlaceGoldOreEditorTool.field_c];
               } else {
@@ -1902,7 +1902,7 @@ final class MineTile {
           var3 = field_t - 2;
         }
         for (var4 = var2; var4 <= var3; var4++) {
-          if (var4 < hf.field_t + 16) {
+          if (var4 < SavedDataWriteRequest.field_t + 16) {
             for (var5 = var0Lifetime1; var5 <= var1Lifetime1; var5++) {
               if (field_I[var5][var4].field_i > 128) {
                 field_I[var5][var4].field_V = true;
@@ -2011,7 +2011,7 @@ final class MineTile {
     }
 
     final static boolean hasBurningOilNearMiner() {
-        return field_O.hasBurningOilInSubtileArea(121, (hf.field_t << 2) + (IsaacRandom.field_i + 160) / 80, (NanoFrameTimer.field_k << 2) + (PlaceSnowEditorTool.field_d + 160) / 80);
+        return field_O.hasBurningOilInSubtileArea(121, (SavedDataWriteRequest.field_t << 2) + (IsaacRandom.field_i + 160) / 80, (NanoFrameTimer.field_k << 2) + (PlaceSnowEditorTool.field_d + 160) / 80);
     }
 
     private final void resetTileForGeneration() {
@@ -2122,7 +2122,7 @@ final class MineTile {
         int var5;
         int var6;
         for (var2 = param0; var2 <= param1; var2++) {
-          if (var2 < hf.field_t + 16) {
+          if (var2 < SavedDataWriteRequest.field_t + 16) {
             stackIn_8_0 = ((var2 & 1) != 0) ? 0 : 1;
             var3 = stackIn_8_0;
             stackIn_11_0 = (var3 == 0) ? -1 : 1;
@@ -2220,7 +2220,7 @@ final class MineTile {
         int var2 = 0;
         int var3 = 0;
         for (var2 = param0; var2 <= param1; var2++) {
-          if (var2 < hf.field_t + 16) {
+          if (var2 < SavedDataWriteRequest.field_t + 16) {
             for (var3 = 1; var3 <= 30; var3++) {
               boolean decompiledFrameRemainder0 = true;
               if (field_I[var3][var2].field_A) {
@@ -2299,7 +2299,7 @@ final class MineTile {
         int var9Lifetime3;
         int var9Lifetime4;
         for (var2 = param0; var2 <= param1; var2++) {
-          if (var2 < hf.field_t + 16) {
+          if (var2 < SavedDataWriteRequest.field_t + 16) {
             stackIn_8_0 = ((var2 & 1) != 0) ? 0 : 1;
             var3 = stackIn_8_0;
             stackIn_11_0 = (var3 == 0) ? -1 : 1;
@@ -2792,9 +2792,9 @@ final class MineTile {
           a.field_c >= (field_F ^ 238298623) &&
           !field_J &&
           ValidatedTextField.field_V &&
-          hf.field_t > 120 &&
+          SavedDataWriteRequest.field_t > 120 &&
           field_u < 20) {
-          field_D = (hf.field_t + 24) * 32;
+          field_D = (SavedDataWriteRequest.field_t + 24) * 32;
           field_J = true;
           BufferedRandomAccessFile.a(AchievementPopupEntry.field_o, false);
         }
@@ -2805,7 +2805,7 @@ final class MineTile {
             !il.e(-31391)) {
             field_D = field_D - 1;
           }
-          if (hf.field_t > var0) {
+          if (SavedDataWriteRequest.field_t > var0) {
             PlaceRockEditorTool.a((byte) -38, 14);
           }
           var1 = 0;
@@ -2817,7 +2817,7 @@ final class MineTile {
               field_I[var2][var0].field_S = false;
               field_I[var2][var0].field_U = -1;
               nd.field_d.spawnDebrisBetweenPoints((var0 - 1) * 32, var2 * 32, false, var0 * 32, var2 * 32);
-              lj.field_r = lj.field_r + 10;
+              DelimitedTextField.field_r = DelimitedTextField.field_r + 10;
               ProgressMessageDialog.field_sb = ProgressMessageDialog.field_sb - 10;
               var1 = 1;
             }
@@ -2874,7 +2874,7 @@ final class MineTile {
           for (var5Lifetime1 = field_o; var5Lifetime1 < field_o + var3_intLifetime1; var5Lifetime1++) {
             for (var6Lifetime1 = field_f; var6Lifetime1 < field_f + var4Lifetime1; var6Lifetime1++) {
               if (var5Lifetime1 == NanoFrameTimer.field_k &&
-                var6Lifetime1 == hf.field_t) {
+                var6Lifetime1 == SavedDataWriteRequest.field_t) {
                 fn.unlockMineAchievement(22, 233, 3);
               }
             }
@@ -2883,7 +2883,7 @@ final class MineTile {
         MineTile.diffuseHeatAcrossTiles(var0Lifetime1, var1Lifetime1);
         MineTile.applyTileHeatingAndCooling(var0Lifetime1, var1Lifetime1);
         for (var2Lifetime2 = var0Lifetime1; var2Lifetime2 <= var1Lifetime1; var2Lifetime2++) {
-          if (var2Lifetime2 < hf.field_t + 16) {
+          if (var2Lifetime2 < SavedDataWriteRequest.field_t + 16) {
             for (var3_intLifetime2 = 1; var3_intLifetime2 <= 30; var3_intLifetime2++) {
               if (!field_I[var3_intLifetime2][var2Lifetime2].field_a) {
                 if (field_I[var3_intLifetime2][var2Lifetime2].field_S) {
@@ -2922,7 +2922,7 @@ final class MineTile {
                   if (BeveledFrameFactory.field_b &&
                     field_I[var3_intLifetime2][var2Lifetime2].field_i > 160) {
                     var4Lifetime2Lifetime1 = NanoFrameTimer.field_k - var3_intLifetime2;
-                    var5Lifetime2Lifetime1 = hf.field_t - var2Lifetime2;
+                    var5Lifetime2Lifetime1 = SavedDataWriteRequest.field_t - var2Lifetime2;
                     if (var4Lifetime2Lifetime1 * var4Lifetime2Lifetime1 + var5Lifetime2Lifetime1 * var5Lifetime2Lifetime1 < 40) {
                       if (!field_I[var3_intLifetime2][var2Lifetime2].field_a) {
                         if (!ByteStorage.a(0, 11764) &&
@@ -3045,7 +3045,7 @@ final class MineTile {
         MineTile.relocateTrappedWaterToOpenTiles(var0Lifetime1, var1Lifetime1);
         MineTile.spreadFreeziumChill(var0Lifetime1, var1Lifetime1);
         for (var2Lifetime3 = var0Lifetime1; var2Lifetime3 <= var1Lifetime1; var2Lifetime3++) {
-          if (var2Lifetime3 < hf.field_t + 16) {
+          if (var2Lifetime3 < SavedDataWriteRequest.field_t + 16) {
             for (var3_intLifetime3 = 1; var3_intLifetime3 <= 30; var3_intLifetime3++) {
             }
           }
@@ -3112,7 +3112,7 @@ final class MineTile {
           }
           if (var2Lifetime4 >= 16 &&
             field_t > var6Lifetime2 + 4 &&
-            var6Lifetime2 > hf.field_t + 14) {
+            var6Lifetime2 > SavedDataWriteRequest.field_t + 14) {
             field_t = field_t - 1;
           }
         }

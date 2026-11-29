@@ -56,7 +56,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } else {
               stackIn_15_2 = "{...}";
             }
-            throw lj.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+            throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -84,7 +84,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "m.destroy()");
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "m.destroy()");
         }
     }
 
@@ -121,7 +121,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = (RuntimeException) (Object) decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "m.HB(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "m.HB(" + param0 + ')');
         }
     }
 
@@ -146,7 +146,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "m.GB(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "m.GB(" + param0 + ')');
         }
     }
 
@@ -192,7 +192,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -213,7 +213,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           IsaacRandom.field_k = 0L;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "m.start()");
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "m.start()");
         }
     }
 
@@ -228,9 +228,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_4_0 = null;
             return (java.applet.AppletContext) (stackIn_4_0);
           }
-          if (of.field_b != null &&
-            this != of.field_b) {
-            stackIn_12_0 = of.field_b.getAppletContext();
+          if (HalfBlendTriangleRasterizer.field_b != null &&
+            this != HalfBlendTriangleRasterizer.field_b) {
+            stackIn_12_0 = HalfBlendTriangleRasterizer.field_b.getAppletContext();
             return stackIn_12_0;
           }
           stackIn_14_0 = super.getAppletContext();
@@ -238,7 +238,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "m.getAppletContext()");
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "m.getAppletContext()");
         }
     }
 
@@ -345,8 +345,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               }
               if (decompiledFrameRemainder3) {
                 var1 = PcmOutputWorker.field_h;
-                if (of.field_b != null) {
-                  var1 = of.field_b;
+                if (HalfBlendTriangleRasterizer.field_b != null) {
+                  var1 = HalfBlendTriangleRasterizer.field_b;
                 }
                 var2_ref = PlatformTaskDispatcher.field_h;
                 if (var2_ref != null) {
@@ -359,7 +359,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 mb.recordMaximumHeapMegabytes((byte) -71);
                 this.recreateGameCanvas(-10);
-                ResourceArchive.field_e = CanvasSupport.createComponentRasterBuffer((byte) -98, RasterTargetSnapshot.field_x, (java.awt.Component) ((Object) ef.field_c), MineMenuPage.field_a);
+                ResourceArchive.field_e = CanvasSupport.createComponentRasterBuffer((byte) -98, RasterTargetSnapshot.field_x, (java.awt.Component) ((Object) GameCanvasState.field_c), MineMenuPage.field_a);
                 this.initializeClient(47);
                 ClientStartupSupport.field_d = AccountRegistrationPanel.f((byte) -2);
                 do {
@@ -380,7 +380,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(ig.field_b > var3)) {
                       this.renderAppletFrame(-23036);
-                      ContentTransitionDialog.postAwtWakeupEvent(-23765, qa.field_a, ef.field_c);
+                      ContentTransitionDialog.postAwtWakeupEvent(-23765, qa.field_a, GameCanvasState.field_c);
                       break;
                     }
                     this.processClientTick(0);
@@ -391,7 +391,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              MidiPcmStream.a((Throwable) (var1), 1, (String) null);
+              MidiPcmStream.reportClientError((Throwable) (var1), 1, (String) null);
               this.showErrorPage((byte) -125, "crash");
             }
             this.shutdownApplet(true, true);
@@ -399,7 +399,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
             decompiledCaughtException = decompiledCaughtParameter2;
             var1 = (RuntimeException) (Object) decompiledCaughtException;
-            throw lj.wrapClientException((Throwable) (var1), "m.run()");
+            throw DelimitedTextField.wrapClientException((Throwable) (var1), "m.run()");
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -423,8 +423,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             }
             RichTextWidget.field_J = param0;
           }
-          if (of.field_b != null) {
-            of.field_b.destroy();
+          if (HalfBlendTriangleRasterizer.field_b != null) {
+            HalfBlendTriangleRasterizer.field_b.destroy();
           }
           try {
             this.disposeClient(false);
@@ -432,10 +432,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             decompiledCaughtException = decompiledCaughtParameter0;
             exception = (Exception) (Object) decompiledCaughtException;
           }
-          if (null != ef.field_c) {
+          if (null != GameCanvasState.field_c) {
             try {
-              ef.field_c.removeFocusListener((java.awt.event.FocusListener) (this));
-              ef.field_c.getParent().remove((java.awt.Component) ((Object) ef.field_c));
+              GameCanvasState.field_c.removeFocusListener((java.awt.event.FocusListener) (this));
+              GameCanvasState.field_c.getParent().remove((java.awt.Component) ((Object) GameCanvasState.field_c));
             } catch (java.lang.Exception decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               exception = (Exception) (Object) decompiledCaughtException;
@@ -463,7 +463,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         } catch (java.lang.RuntimeException decompiledCaughtParameter4) {
           decompiledCaughtException = decompiledCaughtParameter4;
           runtimeException = (RuntimeException) (Object) decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "m.JB(" + param0 + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "m.JB(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -486,7 +486,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -503,9 +503,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             return;
           }
           var2_long = MonotonicClientClock.correctedCurrentTimeMillis((byte) -26);
-          var4 = fb.field_e[wb.field_p];
-          fb.field_e[wb.field_p] = var2_long;
-          wb.field_p = wb.field_p + 1 & 31;
+          var4 = fb.field_e[HighscoreSubmission.field_p];
+          fb.field_e[HighscoreSubmission.field_p] = var2_long;
+          HighscoreSubmission.field_p = HighscoreSubmission.field_p + 1 & 31;
           if (var4 != 0L &&
             var2_long > var4) {
             var6_int = (int)(-var4 + var2_long);
@@ -516,17 +516,17 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (50 < fieldTemp$1) {
             jb.field_p = jb.field_p - 50;
             FullscreenStatusDialog.field_cb = true;
-            ef.field_c.setSize(RasterTargetSnapshot.field_x, MineMenuPage.field_a);
-            ef.field_c.setVisible(true);
+            GameCanvasState.field_c.setSize(RasterTargetSnapshot.field_x, MineMenuPage.field_a);
+            GameCanvasState.field_c.setVisible(true);
             boolean decompiledSharedTail0 = (null != nd.field_f &&
               null == IndexedSpriteState.field_h);
             if (!decompiledSharedTail0) {
-              ef.field_c.setLocation(IntrusiveNodeHashTable.field_f, AccountNameAvailabilityValidator.field_j);
+              GameCanvasState.field_c.setLocation(IntrusiveNodeHashTable.field_f, AccountNameAvailabilityValidator.field_j);
               decompiledSharedTail0 = (MinerDisturbance.field_ab != 0);
             }
             if (decompiledSharedTail0) {
               var6 = nd.field_f.getInsets();
-              ef.field_c.setLocation(var6.left + IntrusiveNodeHashTable.field_f, var6.top + AccountNameAvailabilityValidator.field_j);
+              GameCanvasState.field_c.setLocation(var6.left + IntrusiveNodeHashTable.field_f, var6.top + AccountNameAvailabilityValidator.field_j);
             }
           }
           this.renderClientFrame(false);
@@ -534,7 +534,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "m.NB(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "m.NB(" + param0 + ')');
         }
     }
 
@@ -560,7 +560,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -575,9 +575,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_2_0 = null;
             return (java.net.URL) (stackIn_2_0);
           }
-          if (null != of.field_b &&
-            of.field_b != this) {
-            stackIn_10_0 = of.field_b.getDocumentBase();
+          if (null != HalfBlendTriangleRasterizer.field_b &&
+            HalfBlendTriangleRasterizer.field_b != this) {
+            stackIn_10_0 = HalfBlendTriangleRasterizer.field_b.getDocumentBase();
             return stackIn_10_0;
           }
           stackIn_12_0 = super.getDocumentBase();
@@ -585,7 +585,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "m.getDocumentBase()");
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "m.getDocumentBase()");
         }
     }
 
@@ -598,7 +598,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          of.field_b = param0;
+          HalfBlendTriangleRasterizer.field_b = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -610,7 +610,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -622,10 +622,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         var5 = MinerDisturbance.field_ab;
         try {
-          if (null != ef.field_c) {
-            ef.field_c.removeFocusListener((java.awt.event.FocusListener) (this));
-            ef.field_c.getParent().setBackground(java.awt.Color.black);
-            ef.field_c.getParent().remove((java.awt.Component) ((Object) ef.field_c));
+          if (null != GameCanvasState.field_c) {
+            GameCanvasState.field_c.removeFocusListener((java.awt.event.FocusListener) (this));
+            GameCanvasState.field_c.getParent().setBackground(java.awt.Color.black);
+            GameCanvasState.field_c.getParent().remove((java.awt.Component) ((Object) GameCanvasState.field_c));
           }
           boolean decompiledFrameRemainder0 = true;
           if (IndexedSpriteState.field_h != null) {
@@ -634,14 +634,14 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           if (decompiledFrameRemainder0) {
             if (nd.field_f == null) {
-              if (null == of.field_b) {
+              if (null == HalfBlendTriangleRasterizer.field_b) {
                 var2 = PcmOutputWorker.field_h;
                 if (var5 != 0) {
-                  var2 = of.field_b;
+                  var2 = HalfBlendTriangleRasterizer.field_b;
                   var2 = nd.field_f;
                 }
               } else {
-                var2 = of.field_b;
+                var2 = HalfBlendTriangleRasterizer.field_b;
                 if (var5 != 0) {
                   var2 = nd.field_f;
                 }
@@ -651,22 +651,22 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             }
           }
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
-          ef.field_c = (java.awt.Canvas) ((Object) new GameCanvas((java.awt.Component) (this)));
-          ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) ef.field_c));
-          ef.field_c.setSize(RasterTargetSnapshot.field_x, MineMenuPage.field_a);
+          GameCanvasState.field_c = (java.awt.Canvas) ((Object) new GameCanvas((java.awt.Component) (this)));
+          ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) GameCanvasState.field_c));
+          GameCanvasState.field_c.setSize(RasterTargetSnapshot.field_x, MineMenuPage.field_a);
           var3 = 9 / ((53 - param0) / 42);
-          ef.field_c.setVisible(true);
+          GameCanvasState.field_c.setVisible(true);
           if (var2 == nd.field_f) {
             var4 = nd.field_f.getInsets();
-            ef.field_c.setLocation(var4.left + IntrusiveNodeHashTable.field_f, var4.top + AccountNameAvailabilityValidator.field_j);
+            GameCanvasState.field_c.setLocation(var4.left + IntrusiveNodeHashTable.field_f, var4.top + AccountNameAvailabilityValidator.field_j);
             if (var5 != 0) {
-              ef.field_c.setLocation(IntrusiveNodeHashTable.field_f, AccountNameAvailabilityValidator.field_j);
+              GameCanvasState.field_c.setLocation(IntrusiveNodeHashTable.field_f, AccountNameAvailabilityValidator.field_j);
             }
           } else {
-            ef.field_c.setLocation(IntrusiveNodeHashTable.field_f, AccountNameAvailabilityValidator.field_j);
+            GameCanvasState.field_c.setLocation(IntrusiveNodeHashTable.field_f, AccountNameAvailabilityValidator.field_j);
           }
-          ef.field_c.addFocusListener((java.awt.event.FocusListener) (this));
-          ef.field_c.requestFocus();
+          GameCanvasState.field_c.addFocusListener((java.awt.event.FocusListener) (this));
+          GameCanvasState.field_c.requestFocus();
           rd.field_f = true;
           ContactListEntry.field_rb = true;
           FullscreenStatusDialog.field_cb = true;
@@ -676,7 +676,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) (var2), "m.MB(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) (var2), "m.MB(" + param0 + ')');
         }
     }
 
@@ -685,9 +685,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         if (nd.field_f != null) {
           return null;
         }
-        if (null != of.field_b &&
-          this != of.field_b) {
-          return of.field_b.getCodeBase();
+        if (null != HalfBlendTriangleRasterizer.field_b &&
+          this != HalfBlendTriangleRasterizer.field_b) {
+          return HalfBlendTriangleRasterizer.field_b.getCodeBase();
         }
         return super.getCodeBase();
     }
@@ -700,7 +700,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           IsaacRandom.field_k = MonotonicClientClock.correctedCurrentTimeMillis((byte) -2) + 4000L;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "m.stop()");
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "m.stop()");
         }
     }
 
@@ -723,7 +723,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -753,7 +753,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -771,9 +771,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_2_0 = null;
             return (String) (stackIn_2_0);
           }
-          if (null != of.field_b &&
-            this != of.field_b) {
-            stackIn_8_0 = of.field_b.getParameter(param0);
+          if (null != HalfBlendTriangleRasterizer.field_b &&
+            this != HalfBlendTriangleRasterizer.field_b) {
+            stackIn_8_0 = HalfBlendTriangleRasterizer.field_b.getParameter(param0);
             return stackIn_8_0;
           }
           stackIn_10_0 = super.getParameter(param0);
@@ -788,7 +788,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -843,7 +843,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              MidiPcmStream.a(var8_ref, 1, (String) null);
+              MidiPcmStream.reportClientError(var8_ref, 1, (String) null);
               this.showErrorPage((byte) -121, "crash");
             }
             return;
@@ -857,7 +857,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } else {
               stackIn_25_2 = "{...}";
             }
-            throw lj.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+            throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param5).append(',').append(param6).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

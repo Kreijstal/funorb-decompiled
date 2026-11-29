@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mj extends IntrusiveNode {
+final class RankingQuery extends IntrusiveNode {
     static int[] field_n;
     static AudioOutput field_o;
     int field_r;
@@ -20,7 +20,7 @@ final class mj extends IntrusiveNode {
           AccountRequestState.field_h = MinerMarket.field_t;
           ProxySocketConnector.field_l = MinerMarket.field_t;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "mj.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "mj.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -163,7 +163,7 @@ final class mj extends IntrusiveNode {
             } else {
               stackIn_55_2 = "{...}";
             }
-            throw lj.wrapClientException((Throwable) ((Object) stackIn_48_0), ((StringBuilder) (Object) stackIn_54_1).append(stackIn_55_2).append(')').toString());
+            throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_48_0), ((StringBuilder) (Object) stackIn_54_1).append(stackIn_55_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -172,7 +172,7 @@ final class mj extends IntrusiveNode {
         }
     }
 
-    private mj() throws Throwable {
+    private RankingQuery() throws Throwable {
         throw new Error();
     }
 

@@ -120,7 +120,7 @@ final class WidgetTheme {
           var19 = new StatefulWidgetRenderer(var4, true);
           var19.setContentSpriteForAllStates((byte) 96, var13);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "vi.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "vi.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -152,7 +152,7 @@ final class WidgetTheme {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -183,7 +183,7 @@ final class WidgetTheme {
           SoftwareRasterizer.fillRectangle(1 + var7, var8 + 1, param0 + var5_int, var6 + 4, this.field_k);
           this.field_p.drawString(param1, var7 + 3, this.field_p.field_N + var8 + 3, this.field_f, -1);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "vi.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "vi.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -267,7 +267,7 @@ final class WidgetTheme {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
         }
     }
 

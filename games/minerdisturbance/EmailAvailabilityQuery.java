@@ -18,13 +18,13 @@ final class EmailAvailabilityQuery {
         int var9Lifetime1;
         DisplayMode.field_e = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("frame_top", param0, "commonui", (byte) 126);
         PlaceBonesEditorTool.field_d = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("frame_bottom", param0, "commonui", (byte) 118);
-        fh.field_a = RankingResponseHandler.loadNamedRgbSprite("jagex_logo_grey", param2 - 29571, "commonui", param0);
+        fh.field_a = DelayedGamePacket.loadNamedRgbSprite("jagex_logo_grey", param2 - 29571, "commonui", param0);
         FullscreenNoticeType.field_a = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("button", param0, "commonui", (byte) 109);
         AccountServiceResult.field_g = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("validation", param0, 10, "commonui");
         AchievementSubmission.field_q = (BitmapFont) ((Object) EmailLoginCredentials.loadNamedCoverageBitmapFont(param3, (byte) 125, "commonui", "arezzo12", param0));
         FinishEditingAction.field_d = (BitmapFont) ((Object) EmailLoginCredentials.loadNamedCoverageBitmapFont(param3, (byte) 125, "commonui", "arezzo14", param0));
         Bzip2State.field_g = (BitmapFont) ((Object) EmailLoginCredentials.loadNamedCoverageBitmapFont(param3, (byte) 125, "commonui", "arezzo14bold", param0));
-        Sprite var17 = new Sprite(param1.getFileByName("", param2 ^ 18, "button.gif"), (java.awt.Component) ((Object) ef.field_c));
+        Sprite var17 = new Sprite(param1.getFileByName("", param2 ^ 18, "button.gif"), (java.awt.Component) ((Object) GameCanvasState.field_c));
         SoftwareMesh.loadNamedIndexedSprite("commonui", param0, "dropdown", (byte) -77);
         IndexedSprite[] var5 = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("screen_options", "commonui", param0, 1);
         DequeWidgetContainer.field_F = new IndexedSprite[4];
@@ -70,7 +70,7 @@ final class EmailAvailabilityQuery {
         try {
           FullscreenNoticeType.field_a = new Sprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "jf.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "jf.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -134,7 +134,7 @@ final class EmailAvailabilityQuery {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "jf.B(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "jf.B(" + param0 + ')');
         }
     }
 
@@ -144,7 +144,7 @@ final class EmailAvailabilityQuery {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "jf.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "jf.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

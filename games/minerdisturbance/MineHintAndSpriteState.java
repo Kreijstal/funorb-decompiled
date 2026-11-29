@@ -63,11 +63,11 @@ final class MineHintAndSpriteState {
         }
     }
 
-    final static void a(hf param0, int param1, int param2) {
+    final static void writeSavedDataPacket(SavedDataWriteRequest param0, int param1, int param2) {
         CipherPacketBuffer var6 = null;
         int var4 = 0;
         try {
-          var6 = sn.field_c;
+          var6 = OutgoingGamePacketState.field_c;
           if (param2 >= -107) {
             java.applet.Applet var5 = (java.applet.Applet) null;
             MineHintAndSpriteState.readSavedAppletSettings((java.applet.Applet) null, false);
@@ -87,7 +87,7 @@ final class MineHintAndSpriteState {
           param0.field_o = var6.readInt((byte) 51);
           var6.backpatchByteLength(-1, -var4 + var6.position);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "ag.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "ag.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -131,10 +131,10 @@ final class MineHintAndSpriteState {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = decompiledCaughtException;
             }
-            if (null == nj.field_a) {
+            if (null == MineMenuBackdrop.field_a) {
               return param0.getParameter("settings");
             }
-            stackIn_14_0 = nj.field_a;
+            stackIn_14_0 = MineMenuBackdrop.field_a;
             return stackIn_14_0;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -146,7 +146,7 @@ final class MineHintAndSpriteState {
             } else {
               stackIn_18_2 = "{...}";
             }
-            throw lj.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
+            throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

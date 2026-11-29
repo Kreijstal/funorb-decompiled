@@ -8,13 +8,13 @@ final class ig {
     static int field_b;
     static String field_a;
 
-    final static boolean a(int param0) {
+    final static boolean hasNewAchievementFlags(int param0) {
         if (param0 != -20144) {
           field_d = (String) null;
           if (MidiPcmStream.field_x == null) {
             return false;
           }
-          if (PlaceSilverOreEditorTool.a(MidiPcmStream.field_x, -1)) {
+          if (PlaceSilverOreEditorTool.hasNonzeroAchievementWord(MidiPcmStream.field_x, -1)) {
             return true;
           }
           return false;
@@ -22,7 +22,7 @@ final class ig {
         if (MidiPcmStream.field_x == null) {
           return false;
         }
-        if (PlaceSilverOreEditorTool.a(MidiPcmStream.field_x, -1)) {
+        if (PlaceSilverOreEditorTool.hasNonzeroAchievementWord(MidiPcmStream.field_x, -1)) {
           return true;
         }
         return false;
@@ -32,7 +32,7 @@ final class ig {
         CipherPacketBuffer var3 = null;
         int var4 = 0;
         try {
-          var3 = sn.field_c;
+          var3 = OutgoingGamePacketState.field_c;
           var3.writeCipheredByte((byte) -77, param0);
           var3.position = var3.position + 1;
           var4 = var3.position;
@@ -46,7 +46,7 @@ final class ig {
           var3.appendCrc32(-128, var4);
           var3.backpatchByteLength(-1, var3.position - var4);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "ig.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "ig.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

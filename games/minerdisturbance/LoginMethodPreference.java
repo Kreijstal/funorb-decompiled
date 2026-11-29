@@ -18,7 +18,7 @@ final class LoginMethodPreference {
           }
           DefaultTextWidgetRenderer.a("jagex-last-login-method", param1 - 447616669, this.field_b, 31536000L, param0);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "sj.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "sj.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -51,7 +51,7 @@ final class LoginMethodPreference {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -70,7 +70,7 @@ final class LoginMethodPreference {
         try {
           this.field_b = param0;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "sj.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "sj.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -88,18 +88,18 @@ final class LoginMethodPreference {
         var8 = MinerDisturbance.field_ab;
         try {
           var3_int = 0;
-          var4 = lj.field_p;
+          var4 = DelimitedTextField.field_p;
           while (var3_int < MarkerSlider.field_K.length) {
             var5 = IsaacRandom.field_m[var3_int];
             if (0 <= var5) {
               var6 = PlaceBouldersEditorTool.a(MarkerSlider.field_K[var3_int], true, -15388);
               var7 = -(var6 >> 1) + PlaceRockEditorTool.field_e;
               var4 = var4 + SpriteState.field_z;
-              if (InteractiveWidget.a(103, var4, RasterTargetSnapshot.field_u + (sn.field_d << 1), var7 - FillWaterEditorTool.field_a, param0, (FillWaterEditorTool.field_a << 1) + var6, param2)) {
+              if (InteractiveWidget.a(103, var4, RasterTargetSnapshot.field_u + (OutgoingGamePacketState.field_d << 1), var7 - FillWaterEditorTool.field_a, param0, (FillWaterEditorTool.field_a << 1) + var6, param2)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
-              var4 = var4 + (RasterTargetSnapshot.field_u + (SpriteState.field_z + (sn.field_d << 1)));
+              var4 = var4 + (RasterTargetSnapshot.field_u + (SpriteState.field_z + (OutgoingGamePacketState.field_d << 1)));
             } else {
               var4 = var4 + CrossfadingMidiPcmStream.field_z;
             }
@@ -113,7 +113,7 @@ final class LoginMethodPreference {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var3), "sj.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var3), "sj.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -124,7 +124,7 @@ final class LoginMethodPreference {
           }
           MatchingFieldValidator.a(param0, param2, param1 - 19380, false);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "sj.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "sj.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

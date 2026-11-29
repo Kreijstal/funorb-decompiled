@@ -84,7 +84,7 @@ final class PlaceGoldOreEditorTool implements MineEditorAction {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          MidiPcmStream.a((Throwable) ((Object) var6), 1, "CC1");
+          MidiPcmStream.reportClientError((Throwable) ((Object) var6), 1, "CC1");
           MineEditorTools.field_c = null;
           IntrusiveNode.field_l = null;
           return new ChatHistoryEntry(param0);
@@ -151,7 +151,7 @@ final class PlaceGoldOreEditorTool implements MineEditorAction {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
         }
     }
 

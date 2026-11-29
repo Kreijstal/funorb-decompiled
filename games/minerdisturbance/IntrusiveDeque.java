@@ -12,7 +12,7 @@ final class IntrusiveDeque {
     static int[] field_g;
     private IntrusiveNode iterationCursor;
 
-    final static boolean a(int param0, int param1) {
+    final static boolean readIncomingBytes(int param0, int param1) {
         try {
           if (IncomingGamePacketState.field_a.position >= param1) {
             return true;
@@ -56,7 +56,7 @@ final class IntrusiveDeque {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 != 56) {
-          IntrusiveDeque.a(115, -34);
+          IntrusiveDeque.readIncomingBytes(115, -34);
           var2 = this.iterationCursor;
           if (var2 != this.sentinel) {
             this.iterationCursor = var2.field_f;
@@ -95,11 +95,11 @@ final class IntrusiveDeque {
           param0.field_c = this.sentinel;
           param0.field_c.field_f = param0;
           if (param1 != 27862) {
-            IntrusiveDeque.a(-86, 37);
+            IntrusiveDeque.readIncomingBytes(-86, 37);
           }
           param0.field_f.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "ta.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "ta.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -121,7 +121,7 @@ final class IntrusiveDeque {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 < 60) {
-          IntrusiveDeque.a(73, -87);
+          IntrusiveDeque.readIncomingBytes(73, -87);
           var2 = this.sentinel.field_f;
           if (this.sentinel == var2) {
             this.iterationCursor = null;
@@ -182,7 +182,7 @@ final class IntrusiveDeque {
           param1.field_c.field_f = param1;
           param1.field_f.field_c = param1;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "ta.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "ta.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

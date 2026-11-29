@@ -33,7 +33,7 @@ final class MineHintPopup extends IntrusiveNode {
             field_I = 32;
           }
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "tm.F(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "tm.F(" + param0 + ')');
         }
     }
 
@@ -50,7 +50,7 @@ final class MineHintPopup extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "tm.A(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "tm.A(" + param0 + ')');
         }
     }
 
@@ -62,7 +62,7 @@ final class MineHintPopup extends IntrusiveNode {
             this.field_A = -66;
           }
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "tm.E(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "tm.E(" + param0 + ')');
         }
     }
 
@@ -215,7 +215,7 @@ final class MineHintPopup extends IntrusiveNode {
                   var26Lifetime1Lifetime1 = param0.field_o[var23Lifetime2];
                   IterableNodeHashTable.field_g[var23Lifetime2] = var9 + (var25Lifetime1Lifetime1 * var15 + var24Lifetime1Lifetime1 * var12 + var18 * var26Lifetime1Lifetime1 >> 16);
                   DecodedSpriteFrames.field_c[var23Lifetime2] = (var16 * var25Lifetime1Lifetime1 + (var24Lifetime1Lifetime1 * var13 + var19 * var26Lifetime1Lifetime1) >> 16) + var10;
-                  mj.field_n[var23Lifetime2] = (var24Lifetime1Lifetime1 * var14 + (var17 * var25Lifetime1Lifetime1 + var20 * var26Lifetime1Lifetime1) >> 16) + var11;
+                  RankingQuery.field_n[var23Lifetime2] = (var24Lifetime1Lifetime1 * var14 + (var17 * var25Lifetime1Lifetime1 + var20 * var26Lifetime1Lifetime1) >> 16) + var11;
                   var24Lifetime1Lifetime1 = param0.field_p[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param0.field_N[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param0.field_S[var23Lifetime2];
@@ -301,7 +301,7 @@ final class MineHintPopup extends IntrusiveNode {
           } else {
             stackIn_84_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_83_1).append(stackIn_84_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_83_1).append(stackIn_84_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -332,7 +332,7 @@ final class MineHintPopup extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "tm.C(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "tm.C(" + param0 + ')');
         }
     }
 
@@ -371,7 +371,7 @@ final class MineHintPopup extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var3), "tm.B(" + param0 + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var3), "tm.B(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -435,13 +435,13 @@ final class MineHintPopup extends IntrusiveNode {
           }
           if (this.field_D > 0 &&
             this.field_J > 0) {
-            ef.field_b[3].drawGrayModulated(-ToggleEndGameScreenAction.field_c + (this.field_D - ef.field_b[3].field_x), (ef.field_b[3].field_A >> 2) + (this.field_J - ClientException.field_d), ~this.field_G | this.field_G << 12);
+            GameCanvasState.field_b[3].drawGrayModulated(-ToggleEndGameScreenAction.field_c + (this.field_D - GameCanvasState.field_b[3].field_x), (GameCanvasState.field_b[3].field_A >> 2) + (this.field_J - ClientException.field_d), ~this.field_G | this.field_G << 12);
           }
           boolean decompiledFrameRemainder0 = true;
           var3 = -ToggleEndGameScreenAction.field_c + this.field_E;
           var4 = -ClientException.field_d + this.field_p;
           var5 = NanoFrameTimer.field_k * 32 - ToggleEndGameScreenAction.field_c + PlaceSnowEditorTool.field_d / 10;
-          var6 = -ClientException.field_d + 32 * hf.field_t + IsaacRandom.field_i / 10;
+          var6 = -ClientException.field_d + 32 * SavedDataWriteRequest.field_t + IsaacRandom.field_i / 10;
           var7 = 360;
           if (var5 > (-96 + (this.field_z + var3) - 32) &&
             (45 + (this.field_z + var3 - (-var7 - 96))) > var5 &&
@@ -567,12 +567,12 @@ final class MineHintPopup extends IntrusiveNode {
           }
           boolean decompiledFrameRemainder1 = true;
           if (stackIn_99_0 == stackIn_99_1) {
-            MarkerSliderRenderer.field_j[7].c(var10Lifetime2, var11Lifetime2 + 35);
+            MarkerSliderRenderer.field_j[7].drawOpaque(var10Lifetime2, var11Lifetime2 + 35);
           }
           if (stackIn_99_0 != stackIn_99_1 ||
             var28 != 0) {
             if (this.field_s == 9) {
-              MarkerSliderRenderer.field_j[3].c(var10Lifetime2, 35 + var11Lifetime2);
+              MarkerSliderRenderer.field_j[3].drawOpaque(var10Lifetime2, 35 + var11Lifetime2);
               var13Lifetime1 = MarkerSliderRenderer.field_j[3].field_j;
               decompiledFrameRemainder1 = (var28 != 0);
             }
@@ -580,21 +580,21 @@ final class MineHintPopup extends IntrusiveNode {
               if (this.field_s != 2) {
                 if (0 == this.field_s ||
                   16 == this.field_s) {
-                  MarkerSliderRenderer.field_j[5].c(var10Lifetime2, var11Lifetime2 + 20);
+                  MarkerSliderRenderer.field_j[5].drawOpaque(var10Lifetime2, var11Lifetime2 + 20);
                   var13Lifetime1 = MarkerSliderRenderer.field_j[5].field_j;
                   decompiledFrameRemainder1 = (var28 != 0);
                 }
                 if ((decompiledFrameRemainder1) &&
                   (this.field_s == 13)) {
-                  MarkerSliderRenderer.field_j[9].c(var10Lifetime2, 15 + var11Lifetime2);
+                  MarkerSliderRenderer.field_j[9].drawOpaque(var10Lifetime2, 15 + var11Lifetime2);
                   var13Lifetime1 = MarkerSliderRenderer.field_j[9].field_j;
                   if (var28 != 0) {
-                    MarkerSliderRenderer.field_j[8].c(var10Lifetime2, var11Lifetime2);
+                    MarkerSliderRenderer.field_j[8].drawOpaque(var10Lifetime2, var11Lifetime2);
                     var13Lifetime1 = MarkerSliderRenderer.field_j[8].field_j;
                   }
                 }
               } else {
-                MarkerSliderRenderer.field_j[8].c(var10Lifetime2, var11Lifetime2);
+                MarkerSliderRenderer.field_j[8].drawOpaque(var10Lifetime2, var11Lifetime2);
                 var13Lifetime1 = MarkerSliderRenderer.field_j[8].field_j;
               }
             }
@@ -662,7 +662,7 @@ final class MineHintPopup extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "tm.G(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "tm.G(" + param0 + ')');
         }
     }
 
@@ -740,11 +740,11 @@ final class MineHintPopup extends IntrusiveNode {
             param1 = param1 - ToggleEndGameScreenAction.field_c;
           }
           var8 = 20 + this.field_A;
-          var9 = -var8 + (-64 + 32 * hf.field_t) - ClientException.field_d;
+          var9 = -var8 + (-64 + 32 * SavedDataWriteRequest.field_t) - ClientException.field_d;
           this.field_o = 32 * NanoFrameTimer.field_k - ToggleEndGameScreenAction.field_c - 180;
           if (!(ClientException.field_d + var9 >= 32) ||
             this.field_B) {
-            var9 = 64 + (32 * hf.field_t - ClientException.field_d);
+            var9 = 64 + (32 * SavedDataWriteRequest.field_t - ClientException.field_d);
           }
           this.field_z = -var7;
           this.field_C = 480 + var8;
@@ -768,7 +768,7 @@ final class MineHintPopup extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var5), "tm.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var5), "tm.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 

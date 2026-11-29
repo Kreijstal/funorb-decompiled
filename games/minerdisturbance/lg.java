@@ -13,7 +13,7 @@ final class lg {
         try {
           field_a = null;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "lg.B(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "lg.B(" + param0 + ')');
         }
     }
 
@@ -44,7 +44,7 @@ final class lg {
                 fa.field_d = param0;
                 var2 = ByteArrayPoolSupport.b(-1, "caption1");
                 if (var2 != null) {
-                  tj.field_b = FullscreenStatusDialog.a(var2, 43);
+                  HighscoreSubmissionQueue.field_b = FullscreenStatusDialog.a(var2, 43);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "caption2");
                 if (null != var2) {
@@ -1309,7 +1309,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathCauseExplosion");
                 if (var2 != null) {
-                  hf.field_s = FullscreenStatusDialog.a(var2, -121);
+                  SavedDataWriteRequest.field_s = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathCauseLava");
                 if (null != var2) {
@@ -1317,7 +1317,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathCausePoison");
                 if (var2 != null) {
-                  df.field_c = FullscreenStatusDialog.a(var2, 34);
+                  MineMenuPageSwitch.field_c = FullscreenStatusDialog.a(var2, 34);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathCauseQuit");
                 if (null != var2) {
@@ -1361,7 +1361,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "someMiner");
                 if (var2 != null) {
-                  lj.field_s = FullscreenStatusDialog.a(var2, -119);
+                  DelimitedTextField.field_s = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "anon");
                 if (var2 != null) {
@@ -1513,7 +1513,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOre4,0,0");
                 if (var2 != null) {
-                  lj.field_u[0][0] = FullscreenStatusDialog.a(var2, -122);
+                  DelimitedTextField.field_u[0][0] = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOre5,0,0");
                 if (null != var2) {
@@ -1561,7 +1561,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialFreezingWater,1,0");
                 if (null != var2) {
-                  RankingResponseHandler.field_t[1][0] = FullscreenStatusDialog.a(var2, -126);
+                  DelayedGamePacket.field_t[1][0] = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialSnowMelting,1,0");
                 if (var2 != null) {
@@ -1597,7 +1597,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOilFire,1,0");
                 if (null != var2) {
-                  nj.field_b[1][0] = FullscreenStatusDialog.a(var2, -128);
+                  MineMenuBackdrop.field_b[1][0] = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "clickToContinue");
                 if (null != var2) {
@@ -1617,7 +1617,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipDynamite");
                 if (var2 != null) {
-                  lj.field_v = FullscreenStatusDialog.a(var2, -125);
+                  DelimitedTextField.field_v = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipCharge");
                 if (var2 != null) {
@@ -1625,7 +1625,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipAqualung");
                 if (null != var2) {
-                  hf.field_p = FullscreenStatusDialog.a(var2, 119);
+                  SavedDataWriteRequest.field_p = FullscreenStatusDialog.a(var2, 119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipGasMask");
                 if (null != var2) {
@@ -1681,7 +1681,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipExtAqualung");
                 if (var2 != null) {
-                  tj.field_c = FullscreenStatusDialog.a(var2, -126);
+                  HighscoreSubmissionQueue.field_c = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipGreaseProofSuit");
                 if (var2 != null) {
@@ -1689,7 +1689,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipIceBomb");
                 if (var2 != null) {
-                  tj.field_a = FullscreenStatusDialog.a(var2, -126);
+                  HighscoreSubmissionQueue.field_a = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipWoolyJumper");
                 if (null != var2) {
@@ -1761,7 +1761,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopGun");
                 if (null != var2) {
-                  ef.field_d = FullscreenStatusDialog.a(var2, 27);
+                  GameCanvasState.field_d = FullscreenStatusDialog.a(var2, 27);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopHooks");
                 if (null != var2) {
@@ -1793,7 +1793,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopGreaseProofSuit");
                 if (var2 != null) {
-                  RankingResponseHandler.field_p = FullscreenStatusDialog.a(var2, -126);
+                  DelayedGamePacket.field_p = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopWoolyJumper");
                 if (var2 != null) {
@@ -1962,7 +1962,7 @@ final class lg {
                   } else {
                     stackIn_1681_2 = "{...}";
                   }
-                  throw lj.wrapClientException((Throwable) ((Object) stackIn_1680_0), ((StringBuilder) (Object) stackIn_1680_1).append(stackIn_1681_2).append(',').append(param1).append(')').toString());
+                  throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_1680_0), ((StringBuilder) (Object) stackIn_1680_1).append(stackIn_1681_2).append(',').append(param1).append(')').toString());
                 }
                 if (GameAppletShell.field_h) {
                   var3++;
@@ -2005,7 +2005,7 @@ final class lg {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 

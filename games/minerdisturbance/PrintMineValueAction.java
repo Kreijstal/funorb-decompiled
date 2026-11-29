@@ -5,7 +5,7 @@ final class PrintMineValueAction implements MineEditorAction {
     static BinaryBitmapFont field_a;
     static PlatformTaskDispatcher field_b;
 
-    final static boolean b(byte param0) {
+    final static boolean pollKeyboardEvent(byte param0) {
         Object var1 = null;
         Object var1_ref = null;
         Throwable var2 = null;
@@ -19,7 +19,7 @@ final class PrintMineValueAction implements MineEditorAction {
           if (MineDebrisParticle.field_w == BufferedSocket.field_d) {
             return false;
           }
-          lj.field_t = ContentTransitionDialog.field_ib[MineDebrisParticle.field_w];
+          DelimitedTextField.field_t = ContentTransitionDialog.field_ib[MineDebrisParticle.field_w];
           MeshMaterial.field_c = ArchiveLoadRequirement.field_n[MineDebrisParticle.field_w];
           MineDebrisParticle.field_w = 127 & 1 + MineDebrisParticle.field_w;
           stackIn_7_0 = true;
@@ -50,7 +50,7 @@ final class PrintMineValueAction implements MineEditorAction {
         String stackIn_17_2 = null;
         Throwable decompiledCaughtException = null;
         try {
-          var6 = mj.field_o;
+          var6 = RankingQuery.field_o;
           synchronized (var6) {
             if (de.field_b == param1) {
               return;
@@ -74,7 +74,7 @@ final class PrintMineValueAction implements MineEditorAction {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) (stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) (stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 

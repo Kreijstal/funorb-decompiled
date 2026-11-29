@@ -39,7 +39,7 @@ final class SoundCache {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -66,7 +66,7 @@ final class SoundCache {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "ri.D(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "ri.D(" + param0 + ')');
         }
     }
 
@@ -101,7 +101,7 @@ final class SoundCache {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -148,7 +148,7 @@ final class SoundCache {
           var7 = var5_int - 10;
           if (param3.field_E > 0 &&
             null != param3.field_x) {
-            ef.a(-24322);
+            GameCanvasState.clearFacePriorityCounts(-24322);
           }
           AccountRegistrationPanel.field_T = param4;
           var8 = 0;
@@ -247,7 +247,7 @@ final class SoundCache {
           } else {
             stackIn_65_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_64_0), ((StringBuilder) (Object) stackIn_64_1).append(stackIn_65_2).append(',').append(param4).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_64_0), ((StringBuilder) (Object) stackIn_64_1).append(stackIn_65_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -259,7 +259,7 @@ final class SoundCache {
             SoundCache.bucketVisibleMeshFacesByDepth(true, 81, 23, (SoftwareMesh) null, -39);
           }
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "ri.G(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "ri.G(" + param0 + ')');
         }
     }
 
@@ -319,7 +319,7 @@ final class SoundCache {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -354,7 +354,7 @@ final class SoundCache {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -372,7 +372,7 @@ final class SoundCache {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "ri.F(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "ri.F(" + param0 + ')');
         }
     }
 
@@ -424,7 +424,7 @@ final class SoundCache {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var4), "ri.J(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var4), "ri.J(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -491,7 +491,7 @@ final class SoundCache {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
         }
     }
 
@@ -525,7 +525,7 @@ final class SoundCache {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 

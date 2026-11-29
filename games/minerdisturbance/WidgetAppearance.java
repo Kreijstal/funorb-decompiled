@@ -15,19 +15,19 @@ final class WidgetAppearance {
     private int field_j;
     Sprite[] field_d;
 
-    final static void a(byte param0, int param1) {
+    final static void resendHighscoreSubmissionsAndQueries(byte param0, int param1) {
         int var3 = 0;
         int var4 = 0;
-        wb var5 = null;
+        HighscoreSubmission var5 = null;
         HighscoreRequest var6 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var4 = MinerDisturbance.field_ab;
         try {
-          var5 = (wb) (ArchiveLoadRequirement.field_k.beginForward(102));
+          var5 = (HighscoreSubmission) (ArchiveLoadRequirement.field_k.beginForward(102));
           while (var5 != null) {
-            CanvasSupport.a(-20680, param1, var5);
-            var5 = (wb) (ArchiveLoadRequirement.field_k.nextForward((byte) 56));
+            CanvasSupport.writeHighscoreSubmissionPacket(-20680, param1, var5);
+            var5 = (HighscoreSubmission) (ArchiveLoadRequirement.field_k.nextForward((byte) 56));
           }
           var3 = -120 % ((14 - param0) / 44);
           var6 = (HighscoreRequest) (LoginMethodPreference.field_g.beginForward(77));
@@ -39,7 +39,7 @@ final class WidgetAppearance {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "nb.B(" + param0 + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "nb.B(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -146,7 +146,7 @@ final class WidgetAppearance {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -182,7 +182,7 @@ final class WidgetAppearance {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -198,7 +198,7 @@ final class WidgetAppearance {
           param0.field_e = this.field_e;
           param0.field_j = this.field_j;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "nb.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "nb.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -291,7 +291,7 @@ final class WidgetAppearance {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -299,7 +299,7 @@ final class WidgetAppearance {
         field_g = (int[][]) null;
         field_i = null;
         if (param0 != 19) {
-          WidgetAppearance.a((byte) -93, 97);
+          WidgetAppearance.resendHighscoreSubmissionsAndQueries((byte) -93, 97);
           field_a = null;
           return;
         }
@@ -309,7 +309,7 @@ final class WidgetAppearance {
     final WidgetAppearance setTextColor(int param0, int param1) {
         this.field_h = param1;
         if (param0 <= 63) {
-          WidgetAppearance.a((byte) 61, -107);
+          WidgetAppearance.resendHighscoreSubmissionsAndQueries((byte) 61, -107);
           return this;
         }
         return this;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ef {
+final class GameCanvasState {
     static Sprite[] field_b;
     static java.awt.Canvas field_c;
     static String field_d;
@@ -10,7 +10,7 @@ final class ef {
     public static void a(byte param0) {
         field_c = null;
         if (param0 < 101) {
-          ef.a(-123);
+          GameCanvasState.clearFacePriorityCounts(-123);
           field_b = null;
           field_d = null;
           return;
@@ -19,7 +19,7 @@ final class ef {
         field_d = null;
     }
 
-    final static void a(int param0) {
+    final static void clearFacePriorityCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -50,7 +50,7 @@ final class ef {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1_ref), "ef.A(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1_ref), "ef.A(" + param0 + ')');
         }
     }
 

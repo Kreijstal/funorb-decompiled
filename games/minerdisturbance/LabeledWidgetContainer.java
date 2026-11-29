@@ -89,7 +89,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "am.C(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "am.C(" + param0 + ')');
         }
     }
 
@@ -155,7 +155,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -229,7 +229,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           PlaceIronOreEditorTool.field_a[60] = SynthesizedSoundEffect.loadByName(param0, "", "md_ice_player_glooping_in_oil_4").toPcmSample().resample(var5);
           PlaceIronOreEditorTool.field_a[61] = SynthesizedSoundEffect.loadByName(param0, "", "md_ice_pickup_freezium").toPcmSample().resample(var5);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "am.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "am.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

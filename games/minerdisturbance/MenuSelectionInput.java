@@ -42,9 +42,9 @@ final class MenuSelectionInput {
         try {
           var3 = null;
           var4 = null;
-          if (nj.field_a != null &&
-            !nj.field_a.equals(param1.getParameter("settings"))) {
-            var3 = nj.field_a;
+          if (MineMenuBackdrop.field_a != null &&
+            !MineMenuBackdrop.field_a.equals(param1.getParameter("settings"))) {
+            var3 = MineMenuBackdrop.field_a;
             var4 = var3;
             var4 = var3;
           }
@@ -55,7 +55,7 @@ final class MenuSelectionInput {
             !ValidationStatusWidget.field_T.equals(param1.getParameter("session"))) {
             var4 = ValidationStatusWidget.field_T;
           }
-          stackIn_9_0 = mj.rewriteAppletUrlContext((String) (var4), -1, false, (String) (var3), param2);
+          stackIn_9_0 = RankingQuery.rewriteAppletUrlContext((String) (var4), -1, false, (String) (var3), param2);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -73,7 +73,7 @@ final class MenuSelectionInput {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -187,7 +187,7 @@ final class MenuSelectionInput {
         this.field_g = 0;
         this.field_j = 0;
         if (this.field_p == 0 &&
-          lj.field_t == 96) {
+          DelimitedTextField.field_t == 96) {
           if (this.field_e <= 0) {
             this.field_e = this.field_i;
           }
@@ -195,10 +195,10 @@ final class MenuSelectionInput {
           this.field_d = false;
         }
         if (0 == this.field_p) {
-          this.field_g = lj.field_t;
+          this.field_g = DelimitedTextField.field_t;
         }
         if (this.field_p == 0 &&
-          lj.field_t == 97) {
+          DelimitedTextField.field_t == 97) {
           this.field_e = this.field_e + 1;
           if (this.field_i <= this.field_e) {
             this.field_e = 0;
@@ -233,13 +233,13 @@ final class MenuSelectionInput {
         this.field_j = 0;
         if (0 != this.field_p) {
           if (0 == this.field_p) {
-            this.field_g = lj.field_t;
+            this.field_g = DelimitedTextField.field_t;
           }
           var2 = 91 % ((param0 - 33) / 54);
           if (this.field_p != 0) {
             return;
           }
-          if (lj.field_t != 99) {
+          if (DelimitedTextField.field_t != 99) {
             return;
           }
           this.field_e = this.field_e + 1;
@@ -250,15 +250,15 @@ final class MenuSelectionInput {
           this.field_e = 0;
           return;
         }
-        if (lj.field_t != 98) {
+        if (DelimitedTextField.field_t != 98) {
           if (0 == this.field_p) {
-            this.field_g = lj.field_t;
+            this.field_g = DelimitedTextField.field_t;
           }
           var2Lifetime1 = 91 % ((param0 - 33) / 54);
           if (this.field_p != 0) {
             return;
           }
-          if (lj.field_t != 99) {
+          if (DelimitedTextField.field_t != 99) {
             return;
           }
           this.field_e = this.field_e + 1;
@@ -276,7 +276,7 @@ final class MenuSelectionInput {
           if (0 != this.field_p) {
             var2Lifetime2 = 91 % ((param0 - 33) / 54);
             if (this.field_p == 0 &&
-              lj.field_t == 99) {
+              DelimitedTextField.field_t == 99) {
               this.field_e = this.field_e + 1;
               this.field_d = false;
               if (this.field_i > this.field_e) {
@@ -286,12 +286,12 @@ final class MenuSelectionInput {
             }
             return;
           }
-          this.field_g = lj.field_t;
+          this.field_g = DelimitedTextField.field_t;
           var2Lifetime2Lifetime1 = 91 % ((param0 - 33) / 54);
           if (this.field_p != 0) {
             return;
           }
-          if (lj.field_t == 99) {
+          if (DelimitedTextField.field_t == 99) {
             this.field_e = this.field_e + 1;
             this.field_d = false;
             if (this.field_i > this.field_e) {
@@ -308,7 +308,7 @@ final class MenuSelectionInput {
           if (this.field_p != 0) {
             return;
           }
-          if (lj.field_t != 99) {
+          if (DelimitedTextField.field_t != 99) {
             return;
           }
           this.field_e = this.field_e + 1;
@@ -319,12 +319,12 @@ final class MenuSelectionInput {
           this.field_e = 0;
           return;
         }
-        this.field_g = lj.field_t;
+        this.field_g = DelimitedTextField.field_t;
         var2Lifetime4 = 91 % ((param0 - 33) / 54);
         if (this.field_p != 0) {
           return;
         }
-        if (lj.field_t != 99) {
+        if (DelimitedTextField.field_t != 99) {
           return;
         }
         this.field_e = this.field_e + 1;
@@ -369,7 +369,7 @@ final class MenuSelectionInput {
         if (param0 <= 80) {
           this.resetPointerSelection(false, 50, -65);
           if (this.field_p == 0) {
-            this.field_g = lj.field_t;
+            this.field_g = DelimitedTextField.field_t;
             return;
           }
           return;
@@ -377,7 +377,7 @@ final class MenuSelectionInput {
         if (this.field_p != 0) {
           return;
         }
-        this.field_g = lj.field_t;
+        this.field_g = DelimitedTextField.field_t;
     }
 
     final void updatePointerSelection(int param0, int param1, int param2) {

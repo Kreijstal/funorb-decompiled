@@ -38,7 +38,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.addChild(-1, this.field_I);
           this.setBounds(var5 + var3 + 55, -99, 0, 300, 0);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "ba.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "ba.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -86,7 +86,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -135,7 +135,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -165,7 +165,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -187,7 +187,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         try {
           ph.field_a = MusicTrack.load(param4, "", "md_title_music");
           ClientTextAndRasterSupport.field_d = MusicTrack.load(param4, "", "md_game_music");
-          df.field_b = MusicTrack.load(param4, "", "md_volcano_music");
+          MineMenuPageSwitch.field_b = MusicTrack.load(param4, "", "md_volcano_music");
           DefaultTextWidgetRenderer.field_p = MusicTrack.load(param4, "", "md_ice_music");
           PlaceBouldersEditorTool.field_a = MusicTrack.load(param4, "", "md_ice_panic_music");
           DualLinkNode.field_s = MusicTrack.load(param4, "", "md_win");
@@ -200,7 +200,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           km.field_a.prepareTrackSamples(false, ClientTextAndRasterSupport.field_d, var6, 0, param2);
           stackIn_4_0 = km.field_a;
           stackIn_5_1 = !(param3);
-          ((MidiPcmStream) (Object) stackIn_4_0).prepareTrackSamples(stackIn_5_1, df.field_b, var6, 0, param2);
+          ((MidiPcmStream) (Object) stackIn_4_0).prepareTrackSamples(stackIn_5_1, MineMenuPageSwitch.field_b, var6, 0, param2);
           km.field_a.prepareTrackSamples(false, DefaultTextWidgetRenderer.field_p, var6, 0, param2);
           km.field_a.prepareTrackSamples(false, PlaceBouldersEditorTool.field_a, var6, 0, param2);
           km.field_a.prepareTrackSamples(false, DualLinkNode.field_s, var6, 0, param2);
@@ -235,7 +235,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 

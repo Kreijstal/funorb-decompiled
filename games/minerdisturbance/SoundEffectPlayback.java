@@ -58,7 +58,7 @@ final class SoundEffectPlayback extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var3), "sa.A(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var3), "sa.A(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -69,7 +69,7 @@ final class SoundEffectPlayback extends IntrusiveNode {
           this.field_p = param1;
           this.field_n.setVolume(128 + this.field_q * EmailLoginCredentials.field_f >> 8);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "sa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "sa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

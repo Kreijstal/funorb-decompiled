@@ -37,7 +37,7 @@ final class MusicPatchEnvelope {
         if (CachedArchiveSource.field_o != null) {
           CachedArchiveSource.field_o.restoreWindowedSize(-86);
         }
-        ef.field_c.requestFocus();
+        GameCanvasState.field_c.requestFocus();
         int var1 = 24 % ((-32 - param0) / 49);
     }
 
@@ -74,7 +74,7 @@ final class MusicPatchEnvelope {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var5), "ng.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var5), "ng.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 

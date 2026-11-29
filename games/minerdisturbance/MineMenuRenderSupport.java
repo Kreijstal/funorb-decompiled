@@ -17,17 +17,17 @@ final class MineMenuRenderSupport {
         if (AlphaWidgetContainer.field_J > 11) {
           if (AlphaWidgetContainer.field_J < 9) {
             WidgetAppearance.field_i[MinerMarket.field_w].drawMenuPage(AlternateEncodedNameLoginCredentials.field_q, -22674, 0);
-            nj.a(!param0);
+            MineMenuBackdrop.drawMineMenuBackdrop(!param0);
           } else {
             if (GzipDecompressor.field_b.field_K &&
               MineGridAndClientState.field_c <= 11) {
-              nj.a(true);
+              MineMenuBackdrop.drawMineMenuBackdrop(true);
             }
           }
         } else {
           if (GzipDecompressor.field_b.field_K &&
             MineGridAndClientState.field_c <= 11) {
-            nj.a(true);
+            MineMenuBackdrop.drawMineMenuBackdrop(true);
           }
         }
         if (AlphaWidgetContainer.field_J >= 0) {
@@ -190,7 +190,7 @@ final class MineMenuRenderSupport {
             } else {
               stackIn_46_2 = "{...}";
             }
-            throw lj.wrapClientException((Throwable) ((Object) stackIn_42_0), ((StringBuilder) (Object) stackIn_45_1).append(stackIn_46_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+            throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_42_0), ((StringBuilder) (Object) stackIn_45_1).append(stackIn_46_2).append(',').append(param2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

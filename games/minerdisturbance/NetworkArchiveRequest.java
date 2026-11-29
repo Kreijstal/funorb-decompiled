@@ -56,7 +56,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     final static void i(int param0) {
         int var1 = DraggableWidgetContainer.o(-14933);
         int var2 = NameSuggestionsPanel.n(param0 ^ param0);
-        MineFluidGrid.field_e.drawFrame(var2 + (rf.field_b << 1), lj.field_p - rf.field_b, var1 + (ProxyAuthenticationRequiredException.field_c << 1), 26202, MusicPatchNode.field_o - ProxyAuthenticationRequiredException.field_c);
+        MineFluidGrid.field_e.drawFrame(var2 + (rf.field_b << 1), DelimitedTextField.field_p - rf.field_b, var1 + (ProxyAuthenticationRequiredException.field_c << 1), 26202, MusicPatchNode.field_o - ProxyAuthenticationRequiredException.field_c);
         AccountRegistrationPanel.n(-107);
     }
 
@@ -107,7 +107,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -120,7 +120,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         MineEditorShortcut var2 = null;
         var3 = MinerDisturbance.field_ab;
         try {
-          if (53 == lj.field_t) {
+          if (53 == DelimitedTextField.field_t) {
             stackIn_5_0 = !(fn.field_o);
             fn.field_o = stackIn_5_0;
             return true;
@@ -128,7 +128,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           if (!fn.field_o) {
             return false;
           }
-          if (lj.field_t == 13) {
+          if (DelimitedTextField.field_t == 13) {
             fn.field_o = false;
             return true;
           }
@@ -148,7 +148,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           var2 = (MineEditorShortcut) (ii.field_b.beginForward(103));
           while (var2 != null) {
             if (var1_int == var2.field_q &&
-              var2.field_w == lj.field_t) {
+              var2.field_w == DelimitedTextField.field_t) {
               var2.field_u.activateEditorAction(false);
               fn.field_o = false;
               return true;
@@ -163,7 +163,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "ee.D(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "ee.D(" + param0 + ')');
         }
     }
 

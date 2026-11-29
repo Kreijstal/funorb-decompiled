@@ -69,7 +69,7 @@ final class QuickChatPhrase extends DualLinkNode {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 
@@ -155,7 +155,7 @@ final class QuickChatPhrase extends DualLinkNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -181,8 +181,8 @@ final class QuickChatPhrase extends DualLinkNode {
         if (null != km.field_a) {
           km.field_a.setMasterVolume((byte) -95, param0);
         }
-        if (null != nj.field_e) {
-          nj.field_e.setVolume(81, param0);
+        if (null != MineMenuBackdrop.field_e) {
+          MineMenuBackdrop.field_e.setVolume(81, param0);
         }
     }
 

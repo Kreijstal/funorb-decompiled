@@ -6,10 +6,10 @@ final class CanvasSupport {
     static QuickChatParameterType field_b;
     static String field_a;
 
-    final static void a(int param0, int param1, wb param2) {
+    final static void writeHighscoreSubmissionPacket(int param0, int param1, HighscoreSubmission param2) {
         int var5 = 0;
         int var6 = MinerDisturbance.field_ab;
-        CipherPacketBuffer var7 = sn.field_c;
+        CipherPacketBuffer var7 = OutgoingGamePacketState.field_c;
         CipherPacketBuffer var8 = var7;
         var8.writeCipheredByte((byte) -82, param1);
         var8.position = var8.position + 1;
@@ -33,7 +33,7 @@ final class CanvasSupport {
           var8.appendCrc32(-118, var4);
           var8.backpatchByteLength(-1, -var4 + var8.position);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "ab.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "ab.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -132,7 +132,7 @@ final class CanvasSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1_ref), "ab.A(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1_ref), "ab.A(" + param0 + ')');
         }
     }
 
@@ -143,7 +143,7 @@ final class CanvasSupport {
           RuntimeException var4_ref2 = null;
           AwtRasterBuffer var5 = null;
           ImageProducerRasterBuffer var5_ref = null;
-          wb var6 = null;
+          HighscoreSubmission var6 = null;
           AwtRasterBuffer stackIn_3_0 = null;
           ImageProducerRasterBuffer stackIn_5_0 = null;
           RuntimeException stackIn_8_0 = null;
@@ -154,8 +154,8 @@ final class CanvasSupport {
             try {
               var4 = Class.forName("BufferedImageRasterBuffer");
               if (param0 >= -76) {
-                var6 = (wb) null;
-                CanvasSupport.a(-60, -22, (wb) null);
+                var6 = (HighscoreSubmission) null;
+                CanvasSupport.writeHighscoreSubmissionPacket(-60, -22, (HighscoreSubmission) null);
               }
               var5 = (AwtRasterBuffer) (var4.newInstance());
               var5.initialize(param2, param3, 13961, param1);
@@ -179,7 +179,7 @@ final class CanvasSupport {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw lj.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
+            throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -214,7 +214,7 @@ final class CanvasSupport {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 

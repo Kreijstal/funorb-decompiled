@@ -17,16 +17,16 @@ final class fi {
         try {
           kc.field_d = param3 * ViewportSizingController.getTickRate((byte) -116) / 1000;
           StartupMediaSupport.loadLogoJingle(param1, (byte) -101);
-          ArchiveLoadRequirement.a(param1, 347664612);
+          ArchiveLoadRequirement.loadStartupLogoMeshesAndMaterials(param1, 347664612);
           if (param0 <= 94) {
             field_a = (boolean[]) null;
           }
           MineDebrisParticle.loadFinalFrameArtwork(param1, (byte) 29);
-          ul.initializeLogoShadingTable(8);
-          ii.a(140);
+          HuffmanDecoder.initializeLogoShadingTable(8);
+          ii.prepareStartupLogoGlow(140);
           LoadingProgressSupport.field_x = 0 - kc.field_d;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "fi.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "fi.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 

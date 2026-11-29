@@ -54,7 +54,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
             }
             MineDebrisParticles.updateBrowserNavigationLinks(param1, true);
           } catch (RuntimeException runtimeException) {
-            throw lj.wrapClientException((Throwable) ((Object) runtimeException), "tk.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+            throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "tk.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -66,7 +66,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
     final static void a(bi param0, int param1, byte param2) {
         CipherPacketBuffer var3 = null;
         try {
-          var3 = sn.field_c;
+          var3 = OutgoingGamePacketState.field_c;
           var3.writeCipheredByte((byte) -82, param1);
           var3.writeByte(param0.field_o, 25564);
           if (param2 != -102) {
@@ -74,7 +74,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
           }
           var3.writeShort((byte) 124, param0.field_n);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "tk.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "tk.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -152,7 +152,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 
@@ -218,7 +218,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 

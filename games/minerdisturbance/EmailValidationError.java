@@ -12,7 +12,7 @@ final class EmailValidationError {
           return true;
         }
         if (param0 == 18740) {
-          return (ef.field_a & 1 << param1) != 0 ? true : false;
+          return (GameCanvasState.field_a & 1 << param1) != 0 ? true : false;
         }
         return true;
     }
@@ -26,7 +26,7 @@ final class EmailValidationError {
             EmailValidationError.a(83, 12);
           }
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "gj.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "gj.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -31,16 +31,16 @@ final class AchievementPopupEntry extends IntrusiveNode {
           CachedArchiveSource.a(true, rf.field_c);
           rf.field_c.writeShort((byte) 125, param2);
           param3.writeCredentials(rf.field_c, (byte) -87);
-          sn.field_c.position = 0;
+          OutgoingGamePacketState.field_c.position = 0;
           if (param1) {
-            sn.field_c.writeByte(18, 25564);
+            OutgoingGamePacketState.field_c.writeByte(18, 25564);
           } else {
-            sn.field_c.writeByte(16, 25564);
+            OutgoingGamePacketState.field_c.writeByte(16, 25564);
           }
-          sn.field_c.position = sn.field_c.position + 2;
-          var5_int = sn.field_c.position;
-          sn.field_c.writeInt((byte) 106, PlaceSilverOreEditorTool.field_c);
-          sn.field_c.writeLong(-1, ResourceArchive.field_a);
+          OutgoingGamePacketState.field_c.position = OutgoingGamePacketState.field_c.position + 2;
+          var5_int = OutgoingGamePacketState.field_c.position;
+          OutgoingGamePacketState.field_c.writeInt((byte) 106, PlaceSilverOreEditorTool.field_c);
+          OutgoingGamePacketState.field_c.writeLong(-1, ResourceArchive.field_a);
           var6 = 0;
           if (PlaceBonesEditorTool.field_e) {
             var6 = var6 | 1;
@@ -54,7 +54,7 @@ final class AchievementPopupEntry extends IntrusiveNode {
           if (MineHintAndSpriteState.field_d != null) {
             var6 = var6 | 16;
           }
-          sn.field_c.writeByte(var6, 25564);
+          OutgoingGamePacketState.field_c.writeByte(var6, 25564);
           if (param0 != 6) {
             return;
           }
@@ -62,12 +62,12 @@ final class AchievementPopupEntry extends IntrusiveNode {
           if (var7 == null) {
             var7 = "";
           }
-          sn.field_c.writeString(23446, var7);
+          OutgoingGamePacketState.field_c.writeString(23446, var7);
           if (null != MineHintAndSpriteState.field_d) {
-            sn.field_c.writePrefixedString(8, MineHintAndSpriteState.field_d);
+            OutgoingGamePacketState.field_c.writePrefixedString(8, MineHintAndSpriteState.field_d);
           }
-          MatchingFieldValidator.a(kc.field_b, param0 - 108, rf.field_c, ph.field_g, sn.field_c);
-          sn.field_c.backpatchShortLength(sn.field_c.position - var5_int, param0 - 506270862);
+          MatchingFieldValidator.a(kc.field_b, param0 - 108, rf.field_c, ph.field_g, OutgoingGamePacketState.field_c);
+          OutgoingGamePacketState.field_c.backpatchShortLength(OutgoingGamePacketState.field_c.position - var5_int, param0 - 506270862);
           ArchiveSourceManager.flushOutgoingPackets((byte) -64, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -80,7 +80,7 @@ final class AchievementPopupEntry extends IntrusiveNode {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param4).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -108,20 +108,20 @@ final class AchievementPopupEntry extends IntrusiveNode {
           if (param0 != 24683) {
             return;
           }
-          var1 = sn.field_c;
+          var1 = OutgoingGamePacketState.field_c;
           while (ShowMinerAndLightAction.a(14921)) {
             var1.writeCipheredByte((byte) -51, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
             PlaceMythEditorTool.a((byte) 119, var1);
-            sn.field_c.backpatchByteLength(-1, var1.position - var2);
+            OutgoingGamePacketState.field_c.backpatchByteLength(-1, var1.position - var2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1_ref), "cm.A(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1_ref), "cm.A(" + param0 + ')');
         }
     }
 

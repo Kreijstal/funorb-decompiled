@@ -29,7 +29,7 @@ final class ii {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -49,7 +49,7 @@ final class ii {
         field_b = null;
     }
 
-    final static void a(int param0) {
+    final static void prepareStartupLogoGlow(int param0) {
         int var3 = 0;
         int var4 = MinerDisturbance.field_ab;
         Sprite var1 = new Sprite(540, 140);
@@ -57,7 +57,7 @@ final class ii {
         SoftwareRasterProjection.syncProjectionToRasterClip();
         SoftwareRasterizer.clearRaster();
         LoadingProgressSupport.field_x = 0;
-        AlphaWidgetContainer.o(param0 - 1236579268);
+        AlphaWidgetContainer.drawStartupLogoMeshes(param0 - 1236579268);
         Sprite var2 = var1.copy();
         if (param0 != 140) {
           return;
@@ -71,7 +71,7 @@ final class ii {
           var1.drawHalfSize(0, 0);
           PlaceEffluviumOreEditorTool.popRasterTarget(true);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "ii.C(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "ii.C(" + param0 + ')');
         }
     }
 

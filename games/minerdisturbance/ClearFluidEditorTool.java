@@ -64,7 +64,7 @@ final class ClearFluidEditorTool implements MineEditorAction {
               }
             } else {
               SoftwareRasterizer.clearRaster();
-              GzipDecompressor.a(10853, 320, 240);
+              GzipDecompressor.drawStartupLogoAnimation(10853, 320, 240);
               LoginPanel.drawRasterToCanvas(param1, 0, 0, 310);
             }
           } else {
@@ -89,7 +89,7 @@ final class ClearFluidEditorTool implements MineEditorAction {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -120,7 +120,7 @@ final class ClearFluidEditorTool implements MineEditorAction {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "wc.H(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "wc.H(" + param0 + ')');
         }
     }
 

@@ -218,7 +218,7 @@ final class PlaceMythEditorTool implements MineEditorAction {
             } else {
               stackIn_71_2 = "{...}";
             }
-            throw lj.wrapClientException((Throwable) ((Object) stackIn_70_0), ((StringBuilder) (Object) stackIn_70_1).append(stackIn_71_2).append(')').toString());
+            throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_70_0), ((StringBuilder) (Object) stackIn_70_1).append(stackIn_71_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -250,7 +250,7 @@ final class PlaceMythEditorTool implements MineEditorAction {
             kf.field_d = ContactListEntry.createFullscreenFocusCanvas((byte) -124, 640, 0, 480, 0, qa.field_a);
           } else {
             kf.field_d = CachedArchiveSource.field_o.enterFullscreen((byte) -70);
-            ClearRockEditorTool.a((byte) -128, 2);
+            ClearRockEditorTool.notifyBrowserResizeState((byte) -128, 2);
           }
           if (null != kf.field_d) {
             var2 = 2;
@@ -304,7 +304,7 @@ final class PlaceMythEditorTool implements MineEditorAction {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 

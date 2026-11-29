@@ -65,7 +65,7 @@ final class FinishEditingAction implements MineEditorAction {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "bn.D(" + param0 + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "bn.D(" + param0 + ',' + param1 + ')');
         }
     }
 

@@ -41,10 +41,10 @@ final class IncomingGamePacketState {
           for (var2 = 0; var2 < 35; var2++) {
             ValidatedTextField.field_X[var2] = false;
           }
-          RankingResponseHandler.resetMineHintHistory(0);
+          DelayedGamePacket.resetMineHintHistory(0);
           ja.field_u = 150;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "kj.B(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "kj.B(" + param0 + ')');
         }
     }
 
@@ -66,7 +66,7 @@ final class IncomingGamePacketState {
 
     final static boolean readPendingPacketPayload(int param0) {
         if (-1 == PlaceRockEditorTool.field_d) {
-          if (!IntrusiveDeque.a(0, 1)) {
+          if (!IntrusiveDeque.readIncomingBytes(0, 1)) {
             return false;
           }
           PlaceRockEditorTool.field_d = field_a.readUnsignedByte((byte) -54);
@@ -75,22 +75,22 @@ final class IncomingGamePacketState {
         if (param0 != -9319) {
           field_b = (String) null;
           if (-2 != PlaceRockEditorTool.field_d) {
-            return IntrusiveDeque.a(0, PlaceRockEditorTool.field_d);
+            return IntrusiveDeque.readIncomingBytes(0, PlaceRockEditorTool.field_d);
           }
-          if (IntrusiveDeque.a(0, 2)) {
+          if (IntrusiveDeque.readIncomingBytes(0, 2)) {
             PlaceRockEditorTool.field_d = field_a.readUnsignedShort(-81);
             field_a.position = 0;
-            return IntrusiveDeque.a(0, PlaceRockEditorTool.field_d);
+            return IntrusiveDeque.readIncomingBytes(0, PlaceRockEditorTool.field_d);
           }
           return false;
         }
         if (-2 != PlaceRockEditorTool.field_d) {
-          return IntrusiveDeque.a(0, PlaceRockEditorTool.field_d);
+          return IntrusiveDeque.readIncomingBytes(0, PlaceRockEditorTool.field_d);
         }
-        if (IntrusiveDeque.a(0, 2)) {
+        if (IntrusiveDeque.readIncomingBytes(0, 2)) {
           PlaceRockEditorTool.field_d = field_a.readUnsignedShort(-81);
           field_a.position = 0;
-          return IntrusiveDeque.a(0, PlaceRockEditorTool.field_d);
+          return IntrusiveDeque.readIncomingBytes(0, PlaceRockEditorTool.field_d);
         }
         return false;
     }

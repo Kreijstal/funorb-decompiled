@@ -9,7 +9,7 @@ final class PlaceSilverOreEditorTool implements MineEditorAction {
     static int field_c;
     static MineTile[][] field_e;
 
-    final static boolean a(int[] param0, int param1) {
+    final static boolean hasNonzeroAchievementWord(int[] param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -23,7 +23,7 @@ final class PlaceSilverOreEditorTool implements MineEditorAction {
           var2_int = 0;
           if (param1 != -1) {
             var4 = (int[]) null;
-            PlaceSilverOreEditorTool.a((int[]) null, -37);
+            PlaceSilverOreEditorTool.hasNonzeroAchievementWord((int[]) null, -37);
           }
           while (true) {
             if (var2_int >= 8) {
@@ -46,7 +46,7 @@ final class PlaceSilverOreEditorTool implements MineEditorAction {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -58,7 +58,7 @@ final class PlaceSilverOreEditorTool implements MineEditorAction {
         }
     }
 
-    final static void b(int param0) {
+    final static void applyQueuedKeyboardChanges(int param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;
@@ -94,7 +94,7 @@ final class PlaceSilverOreEditorTool implements MineEditorAction {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = (RuntimeException) (Object) decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1_ref), "mh.C(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1_ref), "mh.C(" + param0 + ')');
         }
     }
 

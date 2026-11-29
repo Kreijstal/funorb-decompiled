@@ -92,7 +92,7 @@ class RichTextWidget extends InteractiveWidget {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -152,7 +152,7 @@ class RichTextWidget extends InteractiveWidget {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -249,7 +249,7 @@ class RichTextWidget extends InteractiveWidget {
         try {
           this.field_A = param1;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "tn.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "tn.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -272,14 +272,14 @@ class RichTextWidget extends InteractiveWidget {
     final static void c(byte param0) {
         int var1 = -9 / ((param0 - 56) / 37);
         MusicPatchEnvelope.leaveFullscreenAndRestoreCanvasFocus((byte) -99);
-        if (ef.field_c != null) {
-          AwtRasterBuffer.detachCanvasInputListeners(ef.field_c, 0);
+        if (GameCanvasState.field_c != null) {
+          AwtRasterBuffer.detachCanvasInputListeners(GameCanvasState.field_c, 0);
         }
         MineEditorTools.c(109);
         BufferedSocket.a(-118);
         CacheValueEntry.a(true);
         if (NetworkGameClient.isGameConnectionReady(-1)) {
-          sn.field_c.writeCipheredByte((byte) -75, 1);
+          OutgoingGamePacketState.field_c.writeCipheredByte((byte) -75, 1);
           ArchiveSourceManager.flushOutgoingPackets((byte) 83, 0);
         }
         ClientConnectionSupport.closeGameConnection(-126);
@@ -307,7 +307,7 @@ class RichTextWidget extends InteractiveWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 

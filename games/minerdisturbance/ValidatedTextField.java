@@ -48,7 +48,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -77,7 +77,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         try {
           this.field_S = param0;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "ke.W(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "ke.W(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -93,20 +93,20 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           if (param3) {
             ValidatedTextField.resetStaticState(-5);
           }
-          if (nj.field_e != null) {
+          if (MineMenuBackdrop.field_e != null) {
             dl.switchSecondaryMidiTrack(param1, param0, -32532, 1048576, param2);
           }
           if (km.field_a == null) {
             return;
           }
-          var4 = mj.field_o;
+          var4 = RankingQuery.field_o;
           synchronized (var4) {
             km.field_a.setChannelGain(param2, true, -1);
             if (param0 == de.field_b) {
               return;
             }
             km.field_a.stopPlayback((byte) 108);
-            mj.field_o.flushAndMarkDrainCheck();
+            RankingQuery.field_o.flushAndMarkDrainCheck();
             de.field_b = param0;
             if (de.field_b != null) {
               km.field_a.playTrack(param1, de.field_b, (byte) 2);
@@ -123,7 +123,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -197,7 +197,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -210,7 +210,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             ValidatedTextField.a(-45, -96, (Random) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "ke.V(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "ke.V(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -86,7 +86,7 @@ final class jb extends IntrusiveNode {
           }
           ArchiveIndex.drawNineSliceFrame(80, 262 + 32 * var9Lifetime1, param3 + (640 - var7) / 2, var7, (byte) 16, IndexedSpriteState.field_d);
           if (param0 &&
-            !PlaceSilverOreEditorTool.a(var30, -1)) {
+            !PlaceSilverOreEditorTool.hasNonzeroAchievementWord(var30, -1)) {
             DisplaySupport.field_b.drawString(Bzip2State.field_K, 110 + param3 + 60, 166, 16610816, -1);
             return false;
           }
@@ -96,7 +96,7 @@ final class jb extends IntrusiveNode {
           for (var18 = 0; CipherPacketBuffer.field_A.length > var18; var18++) {
             boolean decompiledFrameRemainder0 = true;
             if (DiskCacheWorker.isBitSet(var18, var33, -827843803)) {
-              nj.field_c[var18].drawQuarterSize(var12, var13);
+              MineMenuBackdrop.field_c[var18].drawQuarterSize(var12, var13);
             } else {
               decompiledFrameRemainder0 = !(param0);
               if ((decompiledFrameRemainder0) &&
@@ -168,7 +168,7 @@ final class jb extends IntrusiveNode {
               var21 += 30;
               PrintMineValueAction.field_a.drawString(MinerMarket.field_e, 150 + var19, var21, 33023, -1);
             } else {
-              nj.field_c[var15].draw(var19 + 30, 7 + var21);
+              MineMenuBackdrop.field_c[var15].draw(var19 + 30, 7 + var21);
               var21 += 30;
               PrintMineValueAction.field_a.drawString(dl.field_f, 50 + (var19 + 150), var21, 33023, -1);
             }
@@ -274,7 +274,7 @@ final class jb extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var5), "jb.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var5), "jb.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -373,7 +373,7 @@ final class jb extends IntrusiveNode {
           }
           ArchiveIndex.drawNineSliceFrame(80, 262 + 32 * var9Lifetime1, param3 + (640 - var7) / 2, var7, (byte) 16, IndexedSpriteState.field_d);
           if (param0 &&
-            !PlaceSilverOreEditorTool.a(var30, -1)) {
+            !PlaceSilverOreEditorTool.hasNonzeroAchievementWord(var30, -1)) {
             DisplaySupport.field_b.drawString(Bzip2State.field_K, 110 + param3 + 60, 166, 16610816, -1);
             return false;
           }
@@ -383,7 +383,7 @@ final class jb extends IntrusiveNode {
           for (var18 = 0; CipherPacketBuffer.field_A.length > var18; var18++) {
             boolean decompiledFrameRemainder0 = true;
             if (DiskCacheWorker.isBitSet(var18, var33, -827843803)) {
-              nj.field_c[var18].drawQuarterSize(var12, var13);
+              MineMenuBackdrop.field_c[var18].drawQuarterSize(var12, var13);
             } else {
               decompiledFrameRemainder0 = !(param0);
               if ((decompiledFrameRemainder0) &&
@@ -455,7 +455,7 @@ final class jb extends IntrusiveNode {
               var21 += 30;
               PrintMineValueAction.field_a.drawString(MinerMarket.field_e, 150 + var19, var21, 33023, -1);
             } else {
-              nj.field_c[var15].draw(var19 + 30, 7 + var21);
+              MineMenuBackdrop.field_c[var15].draw(var19 + 30, 7 + var21);
               var21 += 30;
               PrintMineValueAction.field_a.drawString(dl.field_f, 50 + (var19 + 150), var21, 33023, -1);
             }
@@ -561,7 +561,7 @@ final class jb extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var5), "jb.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var5), "jb.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 }

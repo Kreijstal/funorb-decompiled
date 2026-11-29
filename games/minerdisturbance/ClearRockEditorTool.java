@@ -9,7 +9,7 @@ final class ClearRockEditorTool implements MineEditorAction {
     public static void a(int param0) {
         field_c = null;
         if (param0 != -9392) {
-          ClearRockEditorTool.a((byte) -55, 29);
+          ClearRockEditorTool.notifyBrowserResizeState((byte) -55, 29);
           field_a = null;
           field_b = null;
           return;
@@ -18,12 +18,12 @@ final class ClearRockEditorTool implements MineEditorAction {
         field_b = null;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void notifyBrowserResizeState(byte param0, int param1) {
         try {
           Throwable decompiledCaughtException = null;
           Throwable var2 = null;
           if (param0 >= -95) {
-            ClearRockEditorTool.a((byte) 52, -104);
+            ClearRockEditorTool.notifyBrowserResizeState((byte) 52, -104);
           }
           try {
             JavaScriptBridge.callWithArguments("resizing", RichTextLayout.getActiveApplet(-117), 16715, new Object[]{new Integer(param1)});
@@ -38,7 +38,7 @@ final class ClearRockEditorTool implements MineEditorAction {
         }
     }
 
-    final static void a(int param0, PacketBuffer param1, int param2, int param3, int param4) {
+    final static void writeConnectionPreamble(int param0, PacketBuffer param1, int param2, int param3, int param4) {
         param1.writeByte(12, 25564);
         param1.writeShort((byte) 121, 17);
         param1.writeShort((byte) 122, param0);
@@ -49,7 +49,7 @@ final class ClearRockEditorTool implements MineEditorAction {
         try {
           param1.writeByte(param2, 25564);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "le.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "le.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -61,21 +61,21 @@ final class ClearRockEditorTool implements MineEditorAction {
         }
     }
 
-    final static hf a(int param0, byte[] param1, int param2) {
-        hf var3 = null;
+    final static SavedDataWriteRequest queueSavedDataWrite(int param0, byte[] param1, int param2) {
+        SavedDataWriteRequest var3 = null;
         RuntimeException var3_ref = null;
-        hf stackIn_3_0 = null;
+        SavedDataWriteRequest stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = new hf(param1);
+          var3 = new SavedDataWriteRequest(param1);
           DecodedSpriteFrames.field_a.addLast((byte) -92, var3);
           if (param0 != 0) {
             field_a = (String) null;
           }
-          MineHintAndSpriteState.a(var3, param2, param0 ^ -123);
+          MineHintAndSpriteState.writeSavedDataPacket(var3, param2, param0 ^ -123);
           stackIn_3_0 = var3;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -88,7 +88,7 @@ final class ClearRockEditorTool implements MineEditorAction {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
         }
     }
 

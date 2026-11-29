@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class RankingResponseHandler extends IntrusiveNode {
+final class DelayedGamePacket extends IntrusiveNode {
     byte[] field_s;
     long field_o;
     static ae field_r;
@@ -26,7 +26,7 @@ final class RankingResponseHandler extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        mj var3 = null;
+        RankingQuery var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -50,10 +50,10 @@ final class RankingResponseHandler extends IntrusiveNode {
           if (param0 != -105) {
             return;
           }
-          var3 = (mj) (nh.field_a.beginForward(100));
+          var3 = (RankingQuery) (PendingRankingQueries.field_a.beginForward(100));
           while (var3 != null) {
             if (var3.field_r != var2) {
-              var3 = (mj) (nh.field_a.nextForward((byte) 56));
+              var3 = (RankingQuery) (PendingRankingQueries.field_a.nextForward((byte) 56));
               continue;
             }
             break;
@@ -73,9 +73,9 @@ final class RankingResponseHandler extends IntrusiveNode {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               CsvAndClientPacketSupport.readPackedScoreRow((byte) -86, (PacketBuffer) (var14));
               if (var6_intLifetime1 != 0) {
-                WhirlpoolHasher.a(MarkerSliderRenderer.field_c, PlaceEffluviumOreEditorTool.field_h, var6_intLifetime1, true, ah.field_b, ArchiveProvider.field_b);
+                WhirlpoolHasher.appendRankingRow(MarkerSliderRenderer.field_c, PlaceEffluviumOreEditorTool.field_h, var6_intLifetime1, true, ah.field_b, ArchiveProvider.field_b);
               } else {
-                WhirlpoolHasher.a(MarkerSliderRenderer.field_c, PlaceEffluviumOreEditorTool.field_h, var6_intLifetime1, true, ah.field_b, ArchiveProvider.field_b);
+                WhirlpoolHasher.appendRankingRow(MarkerSliderRenderer.field_c, PlaceEffluviumOreEditorTool.field_h, var6_intLifetime1, true, ah.field_b, ArchiveProvider.field_b);
               }
             }
             ClientConnectionSupport.sortRankingRows(var5, -14391);
@@ -125,7 +125,7 @@ final class RankingResponseHandler extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "jn.C(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "jn.C(" + param0 + ')');
         }
     }
 
@@ -146,7 +146,7 @@ final class RankingResponseHandler extends IntrusiveNode {
         try {
           if (param1 != -29553) {
             var6 = (ResourceArchive) null;
-            RankingResponseHandler.loadNamedRgbSprite((String) null, -42, (String) null, (ResourceArchive) null);
+            DelayedGamePacket.loadNamedRgbSprite((String) null, -42, (String) null, (ResourceArchive) null);
           }
           var4_int = param3.getGroupIdByName(-118, param2);
           var5 = param3.getFileIdByName(param0, var4_int, param1 ^ 29451);
@@ -174,7 +174,7 @@ final class RankingResponseHandler extends IntrusiveNode {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -185,13 +185,13 @@ final class RankingResponseHandler extends IntrusiveNode {
         field_t = (String[][]) null;
     }
 
-    RankingResponseHandler(long param0, int param1, byte[] param2) {
+    DelayedGamePacket(long param0, int param1, byte[] param2) {
         try {
           this.field_s = param2;
           this.field_o = param0;
           this.field_q = param1;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "jn.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "jn.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

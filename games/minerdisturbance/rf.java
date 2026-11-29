@@ -45,7 +45,7 @@ final class rf {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -57,7 +57,7 @@ final class rf {
         if (PlaceRockEditorTool.field_f == 13) {
           stackIn_7_0 = true;
         } else {
-          if (ul.field_b > 0) {
+          if (HuffmanDecoder.field_b > 0) {
             return true;
           }
           stackIn_7_0 = false;

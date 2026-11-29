@@ -51,7 +51,7 @@ final class MineEntity {
             this.field_d = this.field_d - 1;
           }
           var5 = this.field_k / 10 + (32 * this.field_n - 32 * NanoFrameTimer.field_k) - PlaceSnowEditorTool.field_d / 10;
-          var6 = -(hf.field_t * 32) - (IsaacRandom.field_i / 10 - this.field_p * 32 - this.field_f / 10);
+          var6 = -(SavedDataWriteRequest.field_t * 32) - (IsaacRandom.field_i / 10 - this.field_p * 32 - this.field_f / 10);
           var7 = (int)Math.sqrt((double)(var6 * var6 + var5 * var5)) / this.field_d;
           var2_int = (int)((double)var2_int + (double)var7 * Math.sin((double)LoadingStatusDisplay.field_d * 3.14 / 16384.0) / 3.0);
           var3 = (int)((double)var3 + Math.cos((double)LoadingStatusDisplay.field_d * 3.14 / 16384.0) * (double)var7 / 3.0);
@@ -62,7 +62,7 @@ final class MineEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "gf.H(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "gf.H(" + param0 + ')');
         }
     }
 
@@ -104,7 +104,7 @@ final class MineEntity {
             }
             if (this.field_d > 0) {
               var2_int = 32 * this.field_n + (this.field_k / 10 - PlaceSnowEditorTool.field_d / 10 - 32 * NanoFrameTimer.field_k);
-              var3 = this.field_f / 10 + (32 * this.field_p + (-(IsaacRandom.field_i / 10) - 32 * hf.field_t));
+              var3 = this.field_f / 10 + (32 * this.field_p + (-(IsaacRandom.field_i / 10) - 32 * SavedDataWriteRequest.field_t));
               var4 = (int)Math.sqrt((double)(var2_int * var2_int + var3 * var3)) / this.field_d;
               if (var4 > 100) {
                 return;
@@ -179,7 +179,7 @@ final class MineEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "gf.C(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "gf.C(" + param0 + ')');
         }
     }
 
@@ -348,7 +348,7 @@ final class MineEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "gf.F(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "gf.F(" + param0 + ')');
         }
     }
 
@@ -365,7 +365,7 @@ final class MineEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "gf.A(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "gf.A(" + param0 + ')');
         }
     }
 
@@ -382,7 +382,7 @@ final class MineEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "gf.I(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "gf.I(" + param0 + ')');
         }
     }
 
@@ -519,7 +519,7 @@ final class MineEntity {
               this.field_i < 40) {
               this.field_i = this.field_i + 2;
             }
-            if (hf.field_t < this.field_p &&
+            if (SavedDataWriteRequest.field_t < this.field_p &&
               param1) {
               this.field_m = -40;
             }
@@ -532,7 +532,7 @@ final class MineEntity {
               MineHintAndSpriteState.queueMineHintIfEligible(true, 1, 32 * this.field_p, 32 * this.field_n);
             }
             if (NanoFrameTimer.field_k == this.field_n &&
-              this.field_p == hf.field_t &&
+              this.field_p == SavedDataWriteRequest.field_t &&
               !il.e(param0 ^ -10296)) {
               PlaceRockEditorTool.a((byte) -38, 7);
             }
@@ -575,7 +575,7 @@ final class MineEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var3), "gf.G(" + param0 + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var3), "gf.G(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -632,7 +632,7 @@ final class MineEntity {
           stackIn_23_1 = (var2_int != 0);
           this.field_e = stackIn_23_1;
           if (var2_int != 0) {
-            stackIn_29_0 = (this.field_p < hf.field_t) ? 1 : 0;
+            stackIn_29_0 = (this.field_p < SavedDataWriteRequest.field_t) ? 1 : 0;
           } else {
             stackIn_29_0 = 0;
           }
@@ -775,7 +775,7 @@ final class MineEntity {
               }
             }
           } else {
-            if (-1 + this.field_p > hf.field_t &&
+            if (-1 + this.field_p > SavedDataWriteRequest.field_t &&
               var6Lifetime1 == 0) {
               stackIn_121_0 = 1;
             } else {
@@ -835,12 +835,12 @@ final class MineEntity {
             if (var4Lifetime1 < this.field_i) {
               this.field_i = var4Lifetime1;
             }
-            if (hf.field_t < this.field_p &&
+            if (SavedDataWriteRequest.field_t < this.field_p &&
               var6Lifetime1 != 0 &&
               this.field_m > -var4Lifetime1) {
               this.field_m = this.field_m - 1;
               if (var7Lifetime1 == 0) {
-                if (-hf.field_t + this.field_p <= 2 &&
+                if (-SavedDataWriteRequest.field_t + this.field_p <= 2 &&
                   Math.abs(NanoFrameTimer.field_k - this.field_n) <= 3) {
                   this.field_m = 3 * -var4Lifetime1 / 2;
                 } else {
@@ -851,7 +851,7 @@ final class MineEntity {
             if (this.field_m < -var4Lifetime1 * 4) {
               this.field_m = 4 * -var4Lifetime1;
             }
-            if (hf.field_t > this.field_p &&
+            if (SavedDataWriteRequest.field_t > this.field_p &&
               var6Lifetime1 != 0 &&
               var4Lifetime1 > this.field_m) {
               this.field_m = this.field_m + 1;
@@ -861,7 +861,7 @@ final class MineEntity {
               MineHintAndSpriteState.queueMineHintIfEligible(true, 32, this.field_p * 32, 32 * this.field_n);
             }
             if (this.field_n == NanoFrameTimer.field_k &&
-              hf.field_t == this.field_p &&
+              SavedDataWriteRequest.field_t == this.field_p &&
               !il.e(-31391)) {
               PlaceRockEditorTool.a((byte) -38, 10);
             }
@@ -878,7 +878,7 @@ final class MineEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "gf.D(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "gf.D(" + param0 + ')');
         }
     }
 
@@ -889,7 +889,7 @@ final class MineEntity {
         try {
           field_a = null;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "gf.E(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "gf.E(" + param0 + ')');
         }
     }
 
@@ -1082,13 +1082,13 @@ final class MineEntity {
               15 != this.field_h &&
               !ByteStorage.a(13, 11764)) {
               var4Lifetime1 = -this.field_n + NanoFrameTimer.field_k;
-              var5 = -this.field_p + hf.field_t;
+              var5 = -this.field_p + SavedDataWriteRequest.field_t;
               if (var4Lifetime1 * var4Lifetime1 + var5 * var5 < 25) {
                 MineHintAndSpriteState.queueMineHintIfEligible(true, 13, 32 * this.field_p, this.field_n * 32);
               }
             }
             if (this.field_n == NanoFrameTimer.field_k &&
-              hf.field_t == this.field_p) {
+              SavedDataWriteRequest.field_t == this.field_p) {
               LoginPanel.field_I = 0;
               if (!this.isGemstone((byte) 125)) {
                 MidiNoteMask.field_p = MidiNoteMask.field_p + 1;
@@ -1247,7 +1247,7 @@ final class MineEntity {
               this.updateWalrusMovement(true);
             } else {
               if (this.field_h == 21) {
-                var4Lifetime2 = (hf.field_t - this.field_p) * (hf.field_t - this.field_p) + (-this.field_n + NanoFrameTimer.field_k) * (NanoFrameTimer.field_k - this.field_n);
+                var4Lifetime2 = (SavedDataWriteRequest.field_t - this.field_p) * (SavedDataWriteRequest.field_t - this.field_p) + (-this.field_n + NanoFrameTimer.field_k) * (NanoFrameTimer.field_k - this.field_n);
                 if (120 < MineGridAndClientState.field_b[this.field_n][this.field_p].field_i) {
                   stackIn_246_0 = (25 > var4Lifetime2) ? 1 : 0;
                 } else {
@@ -1306,7 +1306,7 @@ final class MineEntity {
                     }
                   }
                 } else {
-                  if (-1 + this.field_p > hf.field_t &&
+                  if (-1 + this.field_p > SavedDataWriteRequest.field_t &&
                     var8 == 0) {
                     stackIn_271_0 = 1;
                   } else {
@@ -1331,12 +1331,12 @@ final class MineEntity {
                   if (var6Lifetime1 < this.field_i) {
                     this.field_i = var6Lifetime1;
                   }
-                  if (this.field_p > hf.field_t &&
+                  if (this.field_p > SavedDataWriteRequest.field_t &&
                     var8 != 0 &&
                     this.field_m < var6Lifetime1) {
                     this.field_m = this.field_m + 1;
                   } else {
-                    if (this.field_p < hf.field_t &&
+                    if (this.field_p < SavedDataWriteRequest.field_t &&
                       var8 != 0 &&
                       this.field_m > -var6Lifetime1) {
                       this.field_m = this.field_m - 1;
@@ -1346,7 +1346,7 @@ final class MineEntity {
                     this.field_m = 4 * -var6Lifetime1;
                   }
                   if (NanoFrameTimer.field_k == this.field_n &&
-                    this.field_p == hf.field_t) {
+                    this.field_p == SavedDataWriteRequest.field_t) {
                     fn.unlockMineAchievement(23, 232, 3);
                     var12 = 1000 * var3Lifetime1;
                     a.field_c = a.field_c + var12;
@@ -1434,7 +1434,7 @@ final class MineEntity {
               if (this.field_h == 16) {
                 this.field_h = 6;
               }
-              lj.field_r = lj.field_r + 25;
+              DelimitedTextField.field_r = DelimitedTextField.field_r + 25;
               this.field_b = 0;
               this.field_g = 1;
               ProgressMessageDialog.field_sb = ProgressMessageDialog.field_sb - 40;
@@ -1490,7 +1490,7 @@ final class MineEntity {
               for (var5Lifetime2 = -var4Lifetime3Lifetime1 + this.field_n; var5Lifetime2 <= this.field_n + var4Lifetime3Lifetime1; var5Lifetime2++) {
                 for (var6Lifetime2 = this.field_p - var4Lifetime3Lifetime1; var4Lifetime3Lifetime1 + this.field_p >= var6Lifetime2; var6Lifetime2++) {
                   if (~var5Lifetime2 == ~NanoFrameTimer.field_k &&
-                    hf.field_t == var6Lifetime2 &&
+                    SavedDataWriteRequest.field_t == var6Lifetime2 &&
                     !il.e(-31391)) {
                     if (rf.a(13) &&
                       NanoFrameTimer.c(-2302)) {
@@ -1567,7 +1567,7 @@ final class MineEntity {
                 for (var10Lifetime1 = var7Lifetime2Lifetime1; var10Lifetime1 < var8Lifetime1Lifetime1; var10Lifetime1++) {
                   if (MineTile.field_O.hasGasAtSubtile(-120, var9Lifetime1, var10Lifetime1) &&
                     !MineTile.field_O.hasWaterAtSubtile(var9Lifetime1, var10Lifetime1, 2)) {
-                    lj.field_r = lj.field_r + 25;
+                    DelimitedTextField.field_r = DelimitedTextField.field_r + 25;
                     if ((3 & var9Lifetime1) == 1 &&
                       1 == (3 & var10Lifetime1)) {
                       ProgressMessageDialog.field_sb = ProgressMessageDialog.field_sb - 15;
@@ -1587,7 +1587,7 @@ final class MineEntity {
                     if (!MineTile.field_O.hasOilAtSubtile(var9Lifetime1Lifetime1, var10Lifetime1Lifetime1, (byte) 61)) {
                       continue;
                     }
-                    lj.field_r = lj.field_r + 10;
+                    DelimitedTextField.field_r = DelimitedTextField.field_r + 10;
                     MineTile.field_O.igniteOilAcrossTile(false, (byte) 63, var9Lifetime1Lifetime1 >> 2, var10Lifetime1Lifetime1 >> 2);
                     break;
                   }
@@ -1722,14 +1722,14 @@ final class MineEntity {
               this.field_g = 1;
               this.field_b = 0;
               var4Lifetime7 = NanoFrameTimer.field_k - this.field_n;
-              var5Lifetime6 = -this.field_p + hf.field_t;
+              var5Lifetime6 = -this.field_p + SavedDataWriteRequest.field_t;
               if (var4Lifetime7 * var4Lifetime7 <= 1 &&
                 1 >= var5Lifetime6 * var5Lifetime6 &&
                 !il.e(-31391)) {
                 PlaceRockEditorTool.a((byte) -38, 9);
-                MineGridAndClientState.field_b[NanoFrameTimer.field_k][hf.field_t].field_a = true;
-                MineGridAndClientState.field_b[NanoFrameTimer.field_k][hf.field_t].field_E = true;
-                MineGridAndClientState.field_b[NanoFrameTimer.field_k][hf.field_t].field_q = -400;
+                MineGridAndClientState.field_b[NanoFrameTimer.field_k][SavedDataWriteRequest.field_t].field_a = true;
+                MineGridAndClientState.field_b[NanoFrameTimer.field_k][SavedDataWriteRequest.field_t].field_E = true;
+                MineGridAndClientState.field_b[NanoFrameTimer.field_k][SavedDataWriteRequest.field_t].field_q = -400;
               }
               var6Lifetime6 = 0;
               for (var7Lifetime6 = 0; var7Lifetime6 < 1000; var7Lifetime6++) {
@@ -1819,7 +1819,7 @@ final class MineEntity {
             if (BeveledFrameFactory.field_b &&
               MineGridAndClientState.field_b[this.field_n][this.field_p].field_i == 0) {
               var4Lifetime8 = NanoFrameTimer.field_k - this.field_n;
-              var5Lifetime7 = -this.field_p + hf.field_t;
+              var5Lifetime7 = -this.field_p + SavedDataWriteRequest.field_t;
               if (64 > var4Lifetime8 * var4Lifetime8 + var5Lifetime7 * var5Lifetime7) {
                 MineHintAndSpriteState.queueMineHintIfEligible(param0, 21, this.field_p * 32, this.field_n * 32);
               }
@@ -1955,7 +1955,7 @@ final class MineEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "gf.J(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "gf.J(" + param0 + ')');
         }
     }
 
@@ -1979,7 +1979,7 @@ final class MineEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var3), "gf.B(" + param0 + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var3), "gf.B(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -2010,7 +2010,7 @@ final class MineEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var4), "gf.<init>(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var4), "gf.<init>(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 

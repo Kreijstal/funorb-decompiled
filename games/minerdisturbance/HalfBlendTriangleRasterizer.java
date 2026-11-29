@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class of {
+final class HalfBlendTriangleRasterizer {
     static java.applet.Applet field_b;
     static boolean field_a;
 
@@ -10,7 +10,7 @@ final class of {
         field_b = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int[] param11, int param12, int param13, int param14, int param15, int param16) {
+    final static void rasterizeHalfBlendedRgbTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int[] param11, int param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -207,7 +207,7 @@ final class of {
                     if (var38 == 0) {
                       if (var37 >= 0 &&
                         var37 < SoftwareRasterProjection.field_b) {
-                        nj.a(var29, var38, 0, var37 + var36Lifetime2, 0, 255, param11, var25, var21, 0);
+                        MineMenuBackdrop.blendHalfRgbGradientSpan(var29, var38, 0, var37 + var36Lifetime2, 0, 255, param11, var25, var21, 0);
                       }
                     } else {
                       var39 = (-var21 + var22) / var38;
@@ -217,9 +217,9 @@ final class of {
                         var38 = -var37 + SoftwareRasterProjection.field_b - 1;
                       }
                       if (var37 >= 0) {
-                        nj.a(var29, var38, var39, var36Lifetime2 + var37, var41, 255, param11, var25, var21, var40);
+                        MineMenuBackdrop.blendHalfRgbGradientSpan(var29, var38, var39, var36Lifetime2 + var37, var41, 255, param11, var25, var21, var40);
                       } else {
-                        nj.a(-(var37 * var41) + var29, var38 + var37, var39, var36Lifetime2, var41, param1 ^ -5307, param11, var25 - var37 * var40, var21 - var39 * var37, var40);
+                        MineMenuBackdrop.blendHalfRgbGradientSpan(-(var37 * var41) + var29, var38 + var37, var39, var36Lifetime2, var41, param1 ^ -5307, param11, var25 - var37 * var40, var21 - var39 * var37, var40);
                       }
                     }
                   }
@@ -299,14 +299,14 @@ final class of {
                     var37Lifetime1 = SoftwareRasterProjection.field_b - var36Lifetime1 - 1;
                   }
                   if (var36Lifetime1 >= 0) {
-                    nj.a(var29, var37Lifetime1, var38Lifetime1, var35Lifetime1 + var36Lifetime1, var40Lifetime1, 255, param11, var25, var21, var39Lifetime1);
+                    MineMenuBackdrop.blendHalfRgbGradientSpan(var29, var37Lifetime1, var38Lifetime1, var35Lifetime1 + var36Lifetime1, var40Lifetime1, 255, param11, var25, var21, var39Lifetime1);
                   } else {
-                    nj.a(var29 - var40Lifetime1 * var36Lifetime1, var37Lifetime1 + var36Lifetime1, var38Lifetime1, var35Lifetime1, var40Lifetime1, param1 ^ -5307, param11, var25 - var39Lifetime1 * var36Lifetime1, -(var36Lifetime1 * var38Lifetime1) + var21, var39Lifetime1);
+                    MineMenuBackdrop.blendHalfRgbGradientSpan(var29 - var40Lifetime1 * var36Lifetime1, var37Lifetime1 + var36Lifetime1, var38Lifetime1, var35Lifetime1, var40Lifetime1, param1 ^ -5307, param11, var25 - var39Lifetime1 * var36Lifetime1, -(var36Lifetime1 * var38Lifetime1) + var21, var39Lifetime1);
                   }
                 } else {
                   if (0 <= var36Lifetime1 &&
                     SoftwareRasterProjection.field_b > var36Lifetime1) {
-                    nj.a(var29, var37Lifetime1, 0, var36Lifetime1 + var35Lifetime1, 0, 255, param11, var25, var21, 0);
+                    MineMenuBackdrop.blendHalfRgbGradientSpan(var29, var37Lifetime1, 0, var36Lifetime1 + var35Lifetime1, 0, 255, param11, var25, var21, 0);
                   }
                 }
               }
@@ -325,7 +325,7 @@ final class of {
               var18 = var18 + var20;
             }
             if (param1 != -5190) {
-              of.clearStaticReferences(83);
+              HalfBlendTriangleRasterizer.clearStaticReferences(83);
             }
             return;
           }
@@ -340,7 +340,7 @@ final class of {
           } else {
             stackIn_77_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_76_0), ((StringBuilder) (Object) stackIn_76_1).append(stackIn_77_2).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_76_0), ((StringBuilder) (Object) stackIn_76_1).append(stackIn_77_2).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(')').toString());
         }
     }
 

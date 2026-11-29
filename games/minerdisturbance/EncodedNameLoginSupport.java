@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kl {
+final class EncodedNameLoginSupport {
     static LoginCredentialKind field_a;
 
     final static String joinTextRange(CharSequence[] param0, int param1, int param2, boolean param3) {
@@ -32,7 +32,7 @@ final class kl {
             return stackIn_3_0;
           }
           if (param3) {
-            kl.a(false);
+            EncodedNameLoginSupport.a(false);
           }
           if (1 == param1) {
             var10 = param0[param2];
@@ -74,7 +74,7 @@ final class kl {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -82,7 +82,7 @@ final class kl {
         field_a = null;
         if (!param0) {
           CharSequence[] var2 = (CharSequence[]) null;
-          kl.joinTextRange((CharSequence[]) null, 11, -126, false);
+          EncodedNameLoginSupport.joinTextRange((CharSequence[]) null, 11, -126, false);
         }
     }
 

@@ -50,7 +50,7 @@ final class fn extends IntrusiveNode {
             if (AlternateEncodedNameLoginCredentials.field_m == 2) {
               mb.field_c = new BufferedSocket((java.net.Socket) (ArchiveRequest.field_B.result), ProgressDialog.field_fb);
               var2 = new PacketBuffer(13);
-              ClearRockEditorTool.a(IntHashTable.field_a, var2, ph.field_f, PlaceDiamondOreEditorTool.field_a, -91);
+              ClearRockEditorTool.writeConnectionPreamble(IntHashTable.field_a, var2, ph.field_f, PlaceDiamondOreEditorTool.field_a, -91);
               var2.writeByte(15, 25564);
               var2.writeInt((byte) 120, MusicPatchPcmStream.field_y);
               mb.field_c.queueWrite((byte) 104, var2.payload, 13, 0);
@@ -106,7 +106,7 @@ final class fn extends IntrusiveNode {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        wb var4 = null;
+        HighscoreSubmission var4 = null;
         HighscoreRequest var4_ref = null;
         int var5 = 0;
         int var6 = 0;
@@ -235,10 +235,10 @@ final class fn extends IntrusiveNode {
           if (var2 == 1) {
             var3Lifetime1 = var27.readUnsignedShort(param0 - 89);
             var27.readLong(99);
-            var4 = (wb) (ArchiveLoadRequirement.field_k.beginForward(71));
+            var4 = (HighscoreSubmission) (ArchiveLoadRequirement.field_k.beginForward(71));
             while (var4 != null) {
               if (~var4.field_w != ~var3Lifetime1) {
-                var4 = (wb) (ArchiveLoadRequirement.field_k.nextForward((byte) 56));
+                var4 = (HighscoreSubmission) (ArchiveLoadRequirement.field_k.nextForward((byte) 56));
                 continue;
               }
               break;
@@ -250,13 +250,13 @@ final class fn extends IntrusiveNode {
             var4.unlink(34);
             return;
           }
-          MidiPcmStream.a((Throwable) null, 1, "HS1: " + ArchiveLoadRequirement.a((byte) 68));
+          MidiPcmStream.reportClientError((Throwable) null, 1, "HS1: " + ArchiveLoadRequirement.formatInboundPacketDebug((byte) 68));
           ClientConnectionSupport.closeGameConnection(-108);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "fn.B(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "fn.B(" + param0 + ')');
         }
     }
 
@@ -316,7 +316,7 @@ final class fn extends IntrusiveNode {
           byte[] var2 = (byte[]) null;
           fn.decodeMineHintHistory((byte[]) null, false);
         }
-        return MineTile.field_O.hasOilInTile(hf.field_t, 2, NanoFrameTimer.field_k);
+        return MineTile.field_O.hasOilInTile(SavedDataWriteRequest.field_t, 2, NanoFrameTimer.field_k);
     }
 
     final static void startTrackedMineHiss(int param0, int param1) {
@@ -351,7 +351,7 @@ final class fn extends IntrusiveNode {
         try {
           GrowableIntArray.field_j = new MineHintHistory(var2);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "fn.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "fn.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -369,7 +369,7 @@ final class fn extends IntrusiveNode {
         try {
           this.field_n = param0;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "fn.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "fn.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

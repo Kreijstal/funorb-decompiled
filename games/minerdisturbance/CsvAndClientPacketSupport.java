@@ -87,9 +87,9 @@ final class CsvAndClientPacketSupport {
         return stackIn_50_0;
     }
 
-    final static void a(byte param0, AchievementSubmission param1, int param2) {
+    final static void writeAchievementSubmissionPacket(byte param0, AchievementSubmission param1, int param2) {
         int var4 = 0;
-        CipherPacketBuffer var5 = sn.field_c;
+        CipherPacketBuffer var5 = OutgoingGamePacketState.field_c;
         if (param0 != 5) {
           return;
         }
@@ -107,7 +107,7 @@ final class CsvAndClientPacketSupport {
           var5.appendCrc32(86, var4);
           var5.backpatchByteLength(-1, var5.position - var4);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "fg.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "fg.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -147,7 +147,7 @@ final class CsvAndClientPacketSupport {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -173,7 +173,7 @@ final class CsvAndClientPacketSupport {
           MarkerSliderRenderer.field_c = var2_intLifetime2 << 16 & 65536;
           MarkerSliderRenderer.field_c = MarkerSliderRenderer.field_c + param1.readUnsignedShort(param0 + 40);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "fg.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "fg.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -186,7 +186,7 @@ final class CsvAndClientPacketSupport {
           return;
         }
         AchievementSubmission var2 = (AchievementSubmission) null;
-        CsvAndClientPacketSupport.a((byte) 10, (AchievementSubmission) null, 95);
+        CsvAndClientPacketSupport.writeAchievementSubmissionPacket((byte) 10, (AchievementSubmission) null, 95);
         field_c = null;
         field_d = null;
         field_h = null;

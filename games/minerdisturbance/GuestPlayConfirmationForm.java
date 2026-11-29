@@ -48,7 +48,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -92,7 +92,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           }
           AlphaWidgetContainer.a(12, 3);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "qd.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "qd.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -127,7 +127,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -393,7 +393,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             }
           }
           ClientConnectionSupport.field_d = -(var3_intLifetime1 >> 1) + (PlaceRockEditorTool.field_e + var3_intLifetime1);
-          LoginCredentials.field_b = PlaceIceEditorTool.field_a.field_i * (sn.field_d + SpriteState.field_z << 1);
+          LoginCredentials.field_b = PlaceIceEditorTool.field_a.field_i * (OutgoingGamePacketState.field_d + SpriteState.field_z << 1);
           MusicPatchNode.field_o = -(var3_intLifetime1 >> 1) + PlaceRockEditorTool.field_e;
           for (var4Lifetime2 = 0; var4Lifetime2 < MarkerSlider.field_K.length; var4Lifetime2++) {
             stackIn_115_0 = LoginCredentials.field_b;
@@ -405,10 +405,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             LoginCredentials.field_b = stackIn_115_0 + stackIn_116_1;
           }
           var4Lifetime3 = 86 % ((72 - param0) / 52);
-          lj.field_p = GrowableIntArray.field_d - (LoginCredentials.field_b >> 1);
+          DelimitedTextField.field_p = GrowableIntArray.field_d - (LoginCredentials.field_b >> 1);
           AccountServiceResult.field_a = new int[MarkerSlider.field_K.length][];
           var5Lifetime3 = 0;
-          var6Lifetime1 = lj.field_p;
+          var6Lifetime1 = DelimitedTextField.field_p;
           while (MarkerSlider.field_K.length > var5Lifetime3) {
             var7Lifetime2 = IsaacRandom.field_m[var5Lifetime3];
             if (0 > var7Lifetime2) {
@@ -421,8 +421,8 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               AccountServiceResult.field_a[var5Lifetime3][0] = -FillWaterEditorTool.field_a + var9;
               AccountServiceResult.field_a[var5Lifetime3][1] = var6Lifetime1;
               AccountServiceResult.field_a[var5Lifetime3][2] = (FillWaterEditorTool.field_a << 1) + var8Lifetime1;
-              var6Lifetime1 = var6Lifetime1 + (RasterTargetSnapshot.field_u + SpriteState.field_z + (sn.field_d << 1));
-              AccountServiceResult.field_a[var5Lifetime3][3] = (sn.field_d << 1) + RasterTargetSnapshot.field_u;
+              var6Lifetime1 = var6Lifetime1 + (RasterTargetSnapshot.field_u + SpriteState.field_z + (OutgoingGamePacketState.field_d << 1));
+              AccountServiceResult.field_a[var5Lifetime3][3] = (OutgoingGamePacketState.field_d << 1) + RasterTargetSnapshot.field_u;
             }
             var5Lifetime3++;
           }
@@ -435,7 +435,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var3), "qd.D(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var3), "qd.D(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -445,9 +445,9 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (param1 >= -18) {
             field_J = -12;
           }
-          CsvAndClientPacketSupport.a((byte) 5, param2, param0);
+          CsvAndClientPacketSupport.writeAchievementSubmissionPacket((byte) 5, param2, param0);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "qd.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "qd.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -461,7 +461,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         try {
           var4 = (AchievementSubmission) (MineEditorShortcut.field_v.beginForward(112));
           while (var4 != null) {
-            CsvAndClientPacketSupport.a((byte) 5, var4, param0);
+            CsvAndClientPacketSupport.writeAchievementSubmissionPacket((byte) 5, var4, param0);
             var4 = (AchievementSubmission) (MineEditorShortcut.field_v.nextForward((byte) 56));
           }
           if (param1 >= -81) {
@@ -476,7 +476,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2_ref), "qd.G(" + param0 + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2_ref), "qd.G(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -543,11 +543,11 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         PasswordValidator.field_i[3] = WidgetTheme.field_c;
         PasswordValidator.field_i[param0] = MusicPatchNode.field_K;
         PasswordValidator.field_i[19] = SavedDataReadRequest.field_n;
-        PasswordValidator.field_i[18] = lj.field_u;
+        PasswordValidator.field_i[18] = DelimitedTextField.field_u;
         PasswordValidator.field_i[7] = il.field_t;
         PasswordValidator.field_i[26] = SocketConnector.field_d;
-        PasswordValidator.field_i[24] = RankingResponseHandler.field_t;
-        PasswordValidator.field_i[34] = nj.field_b;
+        PasswordValidator.field_i[24] = DelayedGamePacket.field_t;
+        PasswordValidator.field_i[34] = MineMenuBackdrop.field_b;
         PasswordValidator.field_i[28] = AccountTextInput.field_g;
         PasswordValidator.field_i[33] = PlaceDiamondOreEditorTool.field_b;
         PasswordValidator.field_i[32] = NetworkGameClient.field_n;

@@ -54,7 +54,7 @@ final class ClientTextAndRasterSupport {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -266,7 +266,7 @@ final class ClientTextAndRasterSupport {
           } else {
             stackIn_81_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_80_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_80_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -277,13 +277,13 @@ final class ClientTextAndRasterSupport {
         GuestPlayConfirmationForm.showClientNotice(126, false, param0);
     }
 
-    final static void b(int param0) {
+    final static void handleSavedDataReply(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        hf var4_ref_hf = null;
+        SavedDataWriteRequest var4_ref_hf = null;
         Object var5 = null;
         int var6 = 0;
         int[] var7 = null;
@@ -327,10 +327,10 @@ final class ClientTextAndRasterSupport {
           } else {
             if (var2 == 1) {
               var3 = var10.readInt((byte) 119);
-              var4_ref_hf = (hf) (DecodedSpriteFrames.field_a.beginForward(109));
+              var4_ref_hf = (SavedDataWriteRequest) (DecodedSpriteFrames.field_a.beginForward(109));
               while (var4_ref_hf != null) {
                 if (var3 != var4_ref_hf.field_o) {
-                  var4_ref_hf = (hf) (DecodedSpriteFrames.field_a.nextForward((byte) 56));
+                  var4_ref_hf = (SavedDataWriteRequest) (DecodedSpriteFrames.field_a.nextForward((byte) 56));
                   continue;
                 }
                 break;
@@ -342,14 +342,14 @@ final class ClientTextAndRasterSupport {
               var4_ref_hf.unlink(34);
               return;
             }
-            MidiPcmStream.a((Throwable) null, 1, "A1: " + ArchiveLoadRequirement.a((byte) 118));
+            MidiPcmStream.reportClientError((Throwable) null, 1, "A1: " + ArchiveLoadRequirement.formatInboundPacketDebug((byte) 118));
             ClientConnectionSupport.closeGameConnection(-56);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "h.D(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "h.D(" + param0 + ')');
         }
     }
 

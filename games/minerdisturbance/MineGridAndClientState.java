@@ -33,7 +33,7 @@ final class MineGridAndClientState {
           SocketArchiveNetworkClient.field_r = new DiskCacheWorker(param1);
           ValidatedTextField.field_U = new ArchiveSourceManager(CenterCameraOnMinerAction.field_c, SocketArchiveNetworkClient.field_r);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "q.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "q.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 

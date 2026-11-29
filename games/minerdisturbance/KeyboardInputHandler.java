@@ -44,22 +44,22 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
     final static void a(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        hf var4 = null;
+        SavedDataWriteRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = MinerDisturbance.field_ab;
         try {
-          var4 = (hf) (DecodedSpriteFrames.field_a.beginForward(96));
+          var4 = (SavedDataWriteRequest) (DecodedSpriteFrames.field_a.beginForward(96));
           while (var4 != null) {
-            MineHintAndSpriteState.a(var4, param1, param0 - 195);
-            var4 = (hf) (DecodedSpriteFrames.field_a.nextForward((byte) 56));
+            MineHintAndSpriteState.writeSavedDataPacket(var4, param1, param0 - 195);
+            var4 = (SavedDataWriteRequest) (DecodedSpriteFrames.field_a.nextForward((byte) 56));
           }
           if (param0 != 85) {
             KeyboardInputHandler.a(-40, 0);
@@ -73,7 +73,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2_ref), "gi.B(" + param0 + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2_ref), "gi.B(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -91,7 +91,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             MusicPatchNode.field_H = -1;
           }
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "gi.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "gi.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -116,7 +116,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           }
           param0.consume();
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "gi.keyTyped(" + (param0 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "gi.keyTyped(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -178,7 +178,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 

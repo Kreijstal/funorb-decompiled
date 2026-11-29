@@ -27,16 +27,16 @@ final class MineEditorShortcut extends IntrusiveNode {
         MusicPatchEnvelope.field_l = -1;
         if (param0 == 9358) {
           il.field_n = false;
-          lj.field_q = -1;
+          DelimitedTextField.field_q = -1;
           return;
         }
         field_s = -106;
         il.field_n = false;
-        lj.field_q = -1;
+        DelimitedTextField.field_q = -1;
     }
 
     final static void a(int param0, int param1) {
-        CipherPacketBuffer var2 = sn.field_c;
+        CipherPacketBuffer var2 = OutgoingGamePacketState.field_c;
         var2.writeCipheredByte((byte) -87, param1);
         var2.writeByte(param0, 25564);
         var2.writeByte(2, 25564);
@@ -49,7 +49,7 @@ final class MineEditorShortcut extends IntrusiveNode {
           this.field_q = param1;
           this.field_w = param2;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "tc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "tc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

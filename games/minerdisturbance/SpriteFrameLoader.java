@@ -45,7 +45,7 @@ final class SpriteFrameLoader {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -74,13 +74,13 @@ final class SpriteFrameLoader {
         if (param0 == -30833) {
           var2 = AccountNameSuggestionSupport.encodeMineHintHistory((byte) -92);
           var1 = var2;
-          ClearRockEditorTool.a(0, var2, 6);
+          ClearRockEditorTool.queueSavedDataWrite(0, var2, 6);
           return;
         }
         field_e = (String) null;
         var2Lifetime1 = AccountNameSuggestionSupport.encodeMineHintHistory((byte) -92);
         var1Lifetime1 = var2Lifetime1;
-        ClearRockEditorTool.a(0, var2Lifetime1, 6);
+        ClearRockEditorTool.queueSavedDataWrite(0, var2Lifetime1, 6);
     }
 
     static {

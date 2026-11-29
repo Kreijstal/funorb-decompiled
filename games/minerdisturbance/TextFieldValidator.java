@@ -18,7 +18,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             field_f = (long[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "cb.N(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "cb.N(" + param0 + ')');
         }
     }
 
@@ -43,7 +43,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -69,7 +69,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -92,7 +92,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -175,7 +175,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
               return;
             }
             if (var2 != 4) {
-              MidiPcmStream.a((Throwable) null, 1, "F1: " + ArchiveLoadRequirement.a((byte) 104));
+              MidiPcmStream.reportClientError((Throwable) null, 1, "F1: " + ArchiveLoadRequirement.formatInboundPacketDebug((byte) 104));
               ClientConnectionSupport.closeGameConnection(-26);
               if (param0) {
                 TextFieldValidator.a((byte) 60);
@@ -256,7 +256,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1_ref), "cb.H(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1_ref), "cb.H(" + param0 + ')');
         }
     }
 
@@ -275,7 +275,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "cb.M(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "cb.M(" + param0 + ')');
         }
     }
 
@@ -292,7 +292,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "cb.I(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "cb.I(" + param0 + ')');
         }
     }
 
@@ -308,7 +308,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "cb.F(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "cb.F(" + param0 + ')');
         }
     }
 
@@ -330,7 +330,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "cb.G(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "cb.G(" + param0 + ')');
         }
     }
 

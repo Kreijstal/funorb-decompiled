@@ -18,7 +18,7 @@ final class ArchiveLoadRequirement {
     static PcmStreamMixer field_o;
     static ResourceArchive field_i;
 
-    final static String a(byte param0) {
+    final static String formatInboundPacketDebug(byte param0) {
         int var2 = 0;
         String var1;
         int var3;
@@ -58,7 +58,7 @@ final class ArchiveLoadRequirement {
         return var1;
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void loadStartupLogoMeshesAndMaterials(ResourceArchive param0, int param1) {
         int var3 = 0;
         int var4 = 0;
         SoftwareMesh var5 = null;
@@ -86,7 +86,7 @@ final class ArchiveLoadRequirement {
           CenterCameraOnMinerAction.field_b = new SoftwareMesh[var3];
           LoadingStatusDisplay.field_b = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {
-            CenterCameraOnMinerAction.field_b[var4] = lj.a(var8, (byte) -62);
+            CenterCameraOnMinerAction.field_b[var4] = DelimitedTextField.decodePackedMesh(var8, (byte) -62);
           }
           var10.endBitAccess(-98);
           var9 = 0;
@@ -111,7 +111,7 @@ final class ArchiveLoadRequirement {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -23,9 +23,9 @@ class EncodedNameLoginCredentials extends LoginCredentials {
     LoginCredentialKind getCredentialKind(int param0) {
         if (param0 != 0) {
           field_e = (String[][]) null;
-          return kl.field_a;
+          return EncodedNameLoginSupport.field_a;
         }
-        return kl.field_a;
+        return EncodedNameLoginSupport.field_a;
     }
 
     final static void b(boolean param0, byte param1) {
@@ -43,7 +43,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
             field_k = -121;
           }
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "pc.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "pc.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -52,7 +52,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           this.field_j = param0;
           this.field_h = param1;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "pc.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "pc.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

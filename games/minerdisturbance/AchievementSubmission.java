@@ -171,7 +171,7 @@ final class AchievementSubmission extends IntrusiveNode {
               var32 = 65280 & var30;
               var33 = (var28 * var31 & -16711816) >>> 8 | (var28 * var32 & 16711867) >>> 8;
               var33 = var33 + var29 * 65793;
-              Bzip2State.a(var27, ~param0, var22, var25, var26, var23, var24, (16711422 & var33) >> 1);
+              Bzip2State.drawHalfBlendedFlatTriangle(var27, ~param0, var22, var25, var26, var23, var24, (16711422 & var33) >> 1);
             } else {
               var28 = var54[var18];
               var29 = var54[var19];
@@ -193,7 +193,7 @@ final class AchievementSubmission extends IntrusiveNode {
               var38 = var38 + 65793 * var32;
               var37 = var37 + 65793 * var31;
               var39 = var39 + 65793 * var33;
-              GzipDecompressor.a(var38 >> 16, var27, var38 & 255, (var37 & 65456) >> 8, var39 >> 8 & 255, var37 >> 16, var24, var22, var23, (byte) -60, var39 & 255, 255 & var37, var26, var25, var39 >> 16, (var38 & 65441) >> 8);
+              GzipDecompressor.drawHalfBlendedRgbTriangle(var38 >> 16, var27, var38 & 255, (var37 & 65456) >> 8, var39 >> 8 & 255, var37 >> 16, var24, var22, var23, (byte) -60, var39 & 255, 255 & var37, var26, var25, var39 >> 16, (var38 & 65441) >> 8);
             }
           }
           return;
@@ -207,7 +207,7 @@ final class AchievementSubmission extends IntrusiveNode {
           } else {
             stackIn_55_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_54_0), ((StringBuilder) (Object) stackIn_54_1).append(stackIn_55_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_54_0), ((StringBuilder) (Object) stackIn_54_1).append(stackIn_55_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -282,7 +282,7 @@ final class AchievementSubmission extends IntrusiveNode {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
         }
     }
 

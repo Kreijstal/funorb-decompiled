@@ -46,7 +46,7 @@ final class HighscoreRequest extends IntrusiveNode {
     final static void writeHighscoreRequestPacket(byte param0, int param1, HighscoreRequest param2) {
         CipherPacketBuffer var3 = null;
         try {
-          var3 = sn.field_c;
+          var3 = OutgoingGamePacketState.field_c;
           var3.writeCipheredByte((byte) -111, param1);
           var3.writeByte(5, param0 + 25438);
           var3.writeByte(0, 25564);
@@ -54,7 +54,7 @@ final class HighscoreRequest extends IntrusiveNode {
           var3.writeByte(param2.field_r, 25564);
           var3.writeByte(param2.field_v, 25564);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "lc.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "lc.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

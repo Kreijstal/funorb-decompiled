@@ -40,7 +40,7 @@ final class MineMenuPage {
         }
         var3 = this.field_r[param1];
         var4 = -2;
-        var5 = (lj.field_t + ProgressMessageDialog.field_sb + (RasterTargetSnapshot.field_w + GameAppletShell.field_e)) % 8;
+        var5 = (DelimitedTextField.field_t + ProgressMessageDialog.field_sb + (RasterTargetSnapshot.field_w + GameAppletShell.field_e)) % 8;
         if (var5 != 0) {
           if (var5 == 1) {
             MidiPcmStream.field_X = MidiPcmStream.field_X + NineSliceFrame.field_b;
@@ -80,7 +80,7 @@ final class MineMenuPage {
           MidiPcmStream.field_X = MidiPcmStream.field_X + GuestPlayConfirmationForm.field_M;
           NineSliceFrame.field_b = NineSliceFrame.field_b - 1;
         }
-        var5 = (lj.field_t + (ProgressMessageDialog.field_sb + (RasterTargetSnapshot.field_w + GameAppletShell.field_e))) % 4;
+        var5 = (DelimitedTextField.field_t + (ProgressMessageDialog.field_sb + (RasterTargetSnapshot.field_w + GameAppletShell.field_e))) % 4;
         if (var5 != 0) {
           if (1 == var5) {
             PlaceIceEditorTool.field_b = PlaceIceEditorTool.field_b - GrowableIntArray.field_b;
@@ -154,7 +154,7 @@ final class MineMenuPage {
                                             MineHintPopup.field_v = 3;
                                           } else {
                                             if (this.field_n == 6 &&
-                                              ig.a(-20144)) {
+                                              ig.hasNewAchievementFlags(-20144)) {
                                               MineHintPopup.field_v = 5;
                                             } else {
                                               if (9 == this.field_n) {
@@ -293,14 +293,14 @@ final class MineMenuPage {
                                                           BeveledFrameFactory.field_b = stackIn_209_0;
                                                         }
                                                       }
-                                                      sn.field_b[1] = null;
-                                                      sn.field_b[0] = null;
+                                                      OutgoingGamePacketState.field_b[1] = null;
+                                                      OutgoingGamePacketState.field_b[0] = null;
                                                       GzipDecompressor.field_b.field_Q = new MinerMarket(GzipDecompressor.field_b, this.field_o.field_d);
                                                       var4 = -1;
                                                       el.field_c = true;
                                                     } else {
-                                                      sn.field_b[1] = null;
-                                                      sn.field_b[0] = null;
+                                                      OutgoingGamePacketState.field_b[1] = null;
+                                                      OutgoingGamePacketState.field_b[0] = null;
                                                       GzipDecompressor.field_b.field_Q = new MinerMarket(GzipDecompressor.field_b, this.field_o.field_d);
                                                       var4 = -1;
                                                       el.field_c = true;
@@ -721,7 +721,7 @@ final class MineMenuPage {
           } else {
             stackIn_81_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_77_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_77_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(')').toString());
         }
     }
 
@@ -984,13 +984,13 @@ final class MineMenuPage {
               if (var13 != 3 &&
                 7 != var13) {
                 if (var13 == 0) {
-                  MarkerSliderRenderer.field_j[0].c(var6 + 180, var11Lifetime1 - 20);
-                  MarkerSliderRenderer.field_j[1].c(214 + var6, var11Lifetime1 - 20);
-                  MarkerSliderRenderer.field_j[2].c(var6 + 180, 14 + var11Lifetime1);
+                  MarkerSliderRenderer.field_j[0].drawOpaque(var6 + 180, var11Lifetime1 - 20);
+                  MarkerSliderRenderer.field_j[1].drawOpaque(214 + var6, var11Lifetime1 - 20);
+                  MarkerSliderRenderer.field_j[2].drawOpaque(var6 + 180, 14 + var11Lifetime1);
                 } else {
                   if (var13 == 4) {
-                    MarkerSliderRenderer.field_j[13].c(var6 + 180, -20 + var11Lifetime1);
-                    MarkerSliderRenderer.field_j[14].c(var6 + 180, 14 + var11Lifetime1);
+                    MarkerSliderRenderer.field_j[13].drawOpaque(var6 + 180, -20 + var11Lifetime1);
+                    MarkerSliderRenderer.field_j[14].drawOpaque(var6 + 180, 14 + var11Lifetime1);
                   }
                 }
                 var14 = var6;
@@ -1020,11 +1020,11 @@ final class MineMenuPage {
             5 != param0) {
             var12 = var6;
             if (param0 == 3) {
-              MarkerSliderRenderer.field_j[3].c(-33 + var6, 139);
-              MarkerSliderRenderer.field_j[4].c(-33 + var6, 180);
-              MarkerSliderRenderer.field_j[5].c(-33 + var6, 222);
-              MarkerSliderRenderer.field_j[7].c(var6 - 33, 258);
-              MarkerSliderRenderer.field_j[6].c(var6 - 33, 291);
+              MarkerSliderRenderer.field_j[3].drawOpaque(-33 + var6, 139);
+              MarkerSliderRenderer.field_j[4].drawOpaque(-33 + var6, 180);
+              MarkerSliderRenderer.field_j[5].drawOpaque(-33 + var6, 222);
+              MarkerSliderRenderer.field_j[7].drawOpaque(var6 - 33, 258);
+              MarkerSliderRenderer.field_j[6].drawOpaque(var6 - 33, 291);
               var12 += 5;
               var6 -= 32;
             }
@@ -1049,8 +1049,8 @@ final class MineMenuPage {
               var11Lifetime1 = var11Lifetime1 + var8 * MineAchievementMenu.field_d.drawParagraph(var19[var12], var6, -MineAchievementMenu.field_d.field_I + var11Lifetime1, var7Lifetime1, 480, 1, -1, 0, 0, var8);
               var12++;
             }
-            MarkerSliderRenderer.field_j[8].c(-1 + var6, var30[0]);
-            MarkerSliderRenderer.field_j[9].c(-1 + var6, var30[1]);
+            MarkerSliderRenderer.field_j[8].drawOpaque(-1 + var6, var30[0]);
+            MarkerSliderRenderer.field_j[9].drawOpaque(-1 + var6, var30[1]);
           } else {
             if (param0 != 5) {
               var26 = param0 + 1 + "/" + 7;
@@ -1081,10 +1081,10 @@ final class MineMenuPage {
               var12++;
             }
             var6 -= 32;
-            MarkerSliderRenderer.field_j[10].c(var6 - 1, var23[0]);
-            MarkerSliderRenderer.field_j[11].c(-1 + var6, var23[1]);
-            MarkerSliderRenderer.field_j[12].c(-1 + var6, var23[2]);
-            MarkerSliderRenderer.field_j[15].c(-1 + var6, var23[3]);
+            MarkerSliderRenderer.field_j[10].drawOpaque(var6 - 1, var23[0]);
+            MarkerSliderRenderer.field_j[11].drawOpaque(-1 + var6, var23[1]);
+            MarkerSliderRenderer.field_j[12].drawOpaque(-1 + var6, var23[2]);
+            MarkerSliderRenderer.field_j[15].drawOpaque(-1 + var6, var23[3]);
           }
           var29 = param0 + 1 + "/" + 7;
           var28 = PrintMineValueAction.field_a;
@@ -1133,7 +1133,7 @@ final class MineMenuPage {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -1147,7 +1147,7 @@ final class MineMenuPage {
           stackIn_5_0 = (this.field_n != 2) ? 0 : 1;
           boolean decompiledFrameRemainder0 = true;
           var2 = stackIn_5_0;
-          if (lj.field_t == 98 &&
+          if (DelimitedTextField.field_t == 98 &&
             var2 != 0) {
             this.field_o.captureCurrentKey((byte) 126);
             if (!(this.field_o.isPointerHeld((byte) 77))) {
@@ -1172,7 +1172,7 @@ final class MineMenuPage {
             decompiledFrameRemainder0 = false;
           }
           else {
-            if (lj.field_t == 98 &&
+            if (DelimitedTextField.field_t == 98 &&
               1 == this.field_n &&
               this.field_k == 6) {
               this.field_o.captureCurrentKey((byte) 94);
@@ -1190,7 +1190,7 @@ final class MineMenuPage {
               decompiledFrameRemainder0 = false;
             }
             else {
-              if (lj.field_t == 99 &&
+              if (DelimitedTextField.field_t == 99 &&
                 var2 != 0) {
                 this.field_o.captureCurrentKey((byte) 93);
                 if (!(this.field_o.isPointerHeld((byte) 77))) {
@@ -1213,7 +1213,7 @@ final class MineMenuPage {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (99 == lj.field_t &&
+                if (99 == DelimitedTextField.field_t &&
                   1 == this.field_n &&
                   6 == this.field_k) {
                   this.field_o.captureCurrentKey((byte) 118);
@@ -1239,7 +1239,7 @@ final class MineMenuPage {
           if (this.field_n == 1) {
             if (this.field_o.field_e == 3 &&
               this.field_k != 6) {
-              if (lj.field_t == 97) {
+              if (DelimitedTextField.field_t == 97) {
                 this.field_o.field_e = 0;
               } else {
                 this.field_o.field_e = 2;
@@ -1247,7 +1247,7 @@ final class MineMenuPage {
             }
             if (2 == this.field_o.field_e &&
               this.field_k == 6 &&
-              97 == lj.field_t) {
+              97 == DelimitedTextField.field_t) {
               this.field_o.field_e = 3;
             }
           }
@@ -1631,7 +1631,7 @@ final class MineMenuPage {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
         }
     }
 
@@ -1772,10 +1772,10 @@ final class MineMenuPage {
           this.field_j == 3) {
           var5 = (1 + this.field_i) % 2;
         }
-        if (sn.field_b[var5] == null) {
+        if (OutgoingGamePacketState.field_b[var5] == null) {
           stackIn_17_0 = (0 == var5) ? 6 : 7;
           var6 = stackIn_17_0;
-          sn.field_b[var5] = GradientBorderTextRenderer.getOrRequestHighscoreRows(3, 1, var6, DefaultTextWidgetRenderer.bitwiseXor((int) param3, -18), 10);
+          OutgoingGamePacketState.field_b[var5] = GradientBorderTextRenderer.getOrRequestHighscoreRows(3, 1, var6, DefaultTextWidgetRenderer.bitwiseXor((int) param3, -18), 10);
         }
         if (!this.field_p) {
           stackIn_26_0 = (param1) ? 0 : 640;
@@ -1826,7 +1826,7 @@ final class MineMenuPage {
           stackIn_46_0 = StartupMediaSupport.field_a;
         }
         AccountRequestState.a(stackIn_46_0, var9 + var8 / 2, param3 - 121, 109);
-        this.drawHighscoreRows(param3 ^ 110, var5, var8, sn.field_b[var5], var9, param2);
+        this.drawHighscoreRows(param3 ^ 110, var5, var8, OutgoingGamePacketState.field_b[var5], var9, param2);
         MineAchievementMenu.field_d.drawParagraph(LabeledWidgetContainer.field_N, 0 - param0 + 130 + var6Lifetime1, 310, 380, 30, 1, -1, 1, 1, 0);
         return;
     }
@@ -1858,7 +1858,7 @@ final class MineMenuPage {
         var17 = MinerDisturbance.field_ab;
         try {
           if (!param3.field_t) {
-            var7 = nj.field_d;
+            var7 = MineMenuBackdrop.field_d;
             var8 = 100 + DisplaySupport.field_b.field_I + 76;
             DisplaySupport.field_b.drawCentred(var7, param2 / 2 + param4, var8, 16689702, -1);
           } else {
@@ -1928,7 +1928,7 @@ final class MineMenuPage {
           } else {
             stackIn_35_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -2137,7 +2137,7 @@ final class MineMenuPage {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -2186,7 +2186,7 @@ final class MineMenuPage {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 

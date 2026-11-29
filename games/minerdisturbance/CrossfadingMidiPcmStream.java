@@ -122,12 +122,12 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           } else {
             stackIn_57_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_56_0), ((StringBuilder) (Object) stackIn_56_1).append(stackIn_57_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_56_0), ((StringBuilder) (Object) stackIn_56_1).append(stackIn_57_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
     private final void configureSynthesizer(int param0, int param1, byte param2, MidiPcmStream param3) {
-        mj var6 = null;
+        RankingQuery var6 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -136,8 +136,8 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         try {
           param3.setChannelGain(param0, true, -1);
           if (param2 != -117) {
-            var6 = (mj) null;
-            CrossfadingMidiPcmStream.a(36, 70, (mj) null);
+            var6 = (RankingQuery) null;
+            CrossfadingMidiPcmStream.a(36, 70, (RankingQuery) null);
             param3.setMidiTimeScale(param1, -102);
           } else {
             param3.setMidiTimeScale(param1, -102);
@@ -153,7 +153,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -174,7 +174,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
             field_z = 13;
           }
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "vd.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "vd.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -460,14 +460,14 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           } else {
             stackIn_73_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
-    final static void a(int param0, int param1, mj param2) {
+    final static void a(int param0, int param1, RankingQuery param2) {
         CipherPacketBuffer var3 = null;
         try {
-          var3 = sn.field_c;
+          var3 = OutgoingGamePacketState.field_c;
           if (param1 != -3450) {
             field_y = -61;
           }
@@ -475,7 +475,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           var3.writeByte(param2.field_r, 25564);
           var3.writeByte(param2.field_q, 25564);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "vd.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "vd.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

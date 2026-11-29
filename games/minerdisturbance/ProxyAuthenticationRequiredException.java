@@ -27,7 +27,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         super(param0);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, Sprite[] param4) {
+    final static void drawHorizontalThreeSlice(int param0, int param1, int param2, int param3, Sprite[] param4) {
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;
@@ -53,7 +53,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           }
           SoftwareRasterizer.restoreClip(AccountNameSuggestionSupport.field_b);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "pm.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "pm.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hf extends IntrusiveNode {
+final class SavedDataWriteRequest extends IntrusiveNode {
     static int field_r;
     static String field_p;
     static String field_s;
     static AsyncUrlDownload field_u;
     int field_o;
     static int field_t;
-    static ul field_q;
+    static HuffmanDecoder field_q;
     byte[] field_n;
 
     public static void clearDeclaredStaticReferences(int param0) {
@@ -21,11 +21,11 @@ final class hf extends IntrusiveNode {
         field_s = null;
     }
 
-    hf(byte[] param0) {
+    SavedDataWriteRequest(byte[] param0) {
         try {
           this.field_n = param0;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "hf.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "hf.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -14,7 +14,7 @@ final class GamePacketInput {
           }
           wk.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "im.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "im.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -35,9 +35,9 @@ final class GamePacketInput {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        RankingResponseHandler var4_ref_jn = null;
+        DelayedGamePacket var4_ref_jn = null;
         int var4 = 0;
-        RankingResponseHandler var5 = null;
+        DelayedGamePacket var5 = null;
         int var7 = 0;
         var7 = MinerDisturbance.field_ab;
         try {
@@ -47,7 +47,7 @@ final class GamePacketInput {
           var2_long = MonotonicClientClock.correctedCurrentTimeMillis((byte) 116);
           if (SecondaryNodeDeque.field_f != param1 &&
             CheckboxWidgetRenderer.field_a < 0) {
-            var4_ref_jn = (RankingResponseHandler) (MinerMarket.field_m.beginForward(74));
+            var4_ref_jn = (DelayedGamePacket) (MinerMarket.field_m.beginForward(74));
             if (var4_ref_jn != null &&
               var2_long > var4_ref_jn.field_o) {
               var4_ref_jn.unlink(34);
@@ -66,7 +66,7 @@ final class GamePacketInput {
           while (true) {
             if (0 > CheckboxWidgetRenderer.field_a) {
               IncomingGamePacketState.field_a.position = 0;
-              if (!IntrusiveDeque.a(param1 ^ 0, 1)) {
+              if (!IntrusiveDeque.readIncomingBytes(param1 ^ 0, 1)) {
                 return false;
               }
               CheckboxWidgetRenderer.field_a = IncomingGamePacketState.field_a.readCipheredByte((byte) 0);
@@ -91,7 +91,7 @@ final class GamePacketInput {
                 var4 = 0;
               }
             }
-            var5 = new RankingResponseHandler((long)var4 + var2_long, CheckboxWidgetRenderer.field_a, new byte[PlaceRockEditorTool.field_d]);
+            var5 = new DelayedGamePacket((long)var4 + var2_long, CheckboxWidgetRenderer.field_a, new byte[PlaceRockEditorTool.field_d]);
             for (var6 = 0; PlaceRockEditorTool.field_d > var6; var6++) {
               var5.field_s[var6] = IncomingGamePacketState.field_a.payload[var6];
             }
@@ -108,7 +108,7 @@ final class GamePacketInput {
           } else {
             stackIn_38_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -155,7 +155,7 @@ final class GamePacketInput {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -311,7 +311,7 @@ final class GamePacketInput {
           } else {
             stackIn_56_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(')').toString());
         }
     }
 

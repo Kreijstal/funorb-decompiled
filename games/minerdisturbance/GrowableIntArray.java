@@ -18,7 +18,7 @@ final class GrowableIntArray {
     final static void configureNoticeFrameStyle(int param0, NineSliceFrame param1, int param2, int param3, NineSliceFrame param4, int param5) {
         try {
           RadialSelectorWidget.field_O = param1;
-          sn.field_d = param5;
+          OutgoingGamePacketState.field_d = param5;
           IsaacRandom.field_j = param4;
           if (param2 != -1) {
             NineSliceFrame var7 = (NineSliceFrame) null;
@@ -27,7 +27,7 @@ final class GrowableIntArray {
           FillWaterEditorTool.field_a = param3;
           SpriteState.field_z = param0;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "aa.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "aa.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }
     }
 

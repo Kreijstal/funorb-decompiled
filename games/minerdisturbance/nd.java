@@ -13,16 +13,16 @@ final class nd {
         if (param1 != 1) {
           return false;
         }
-        if (sn.field_b[param0] == null) {
+        if (OutgoingGamePacketState.field_b[param0] == null) {
           return false;
         }
-        if (!sn.field_b[param0].field_t) {
+        if (!OutgoingGamePacketState.field_b[param0].field_t) {
           return false;
         }
-        if (null == sn.field_b[param0].field_p) {
+        if (null == OutgoingGamePacketState.field_b[param0].field_p) {
           return false;
         }
-        if (null != sn.field_b[param0].field_p[1][0]) {
+        if (null != OutgoingGamePacketState.field_b[param0].field_p[1][0]) {
           return true;
         }
         return false;
@@ -83,7 +83,7 @@ final class nd {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 

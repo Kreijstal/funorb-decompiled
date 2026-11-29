@@ -44,7 +44,7 @@ final class ClientStartupSupport {
         if (param0 > -2) {
           field_d = (FrameTimer) null;
         }
-        ul.field_a = true;
+        HuffmanDecoder.field_a = true;
     }
 
     final static boolean a(ResourceArchive param0, byte param1) {
@@ -70,7 +70,7 @@ final class ClientStartupSupport {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 

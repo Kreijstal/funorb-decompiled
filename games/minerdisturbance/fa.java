@@ -47,7 +47,7 @@ final class fa {
         field_d = null;
     }
 
-    final static void b(int param0) {
+    final static void clearNewAchievementFlags(int param0) {
         int var2 = 0;
         int[] var1 = null;
         int var3 = 0;
@@ -71,7 +71,7 @@ final class fa {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1_ref), "fa.B(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1_ref), "fa.B(" + param0 + ')');
         }
     }
 
@@ -98,7 +98,7 @@ final class fa {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -8,7 +8,7 @@ final class GzipDecompressor {
     private java.util.zip.Inflater field_c;
     static MinerDisturbance field_b;
 
-    final static void a(int param0, int param1, int param2) {
+    final static void drawStartupLogoAnimation(int param0, int param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -33,7 +33,7 @@ final class GzipDecompressor {
         ArchiveProvider.a(MenuSelectionInput.field_c, 127);
         SoftwareRasterProjection.syncProjectionToRasterClip();
         SoftwareRasterizer.clearRaster();
-        AlphaWidgetContainer.o(-1236579128);
+        AlphaWidgetContainer.drawStartupLogoMeshes(-1236579128);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_g, SoftwareRasterizer.field_c, 0, 256 - var5);
         }
@@ -59,7 +59,7 @@ final class GzipDecompressor {
           }
         }
         if (param0 != 10853) {
-          GzipDecompressor.a(89, 110, 71, 81, 114, -10, -60, 118, 22, (byte) -120, -27, 90, 69, -93, 21, -7);
+          GzipDecompressor.drawHalfBlendedRgbTriangle(89, 110, 71, 81, 114, -10, -60, 118, 22, (byte) -120, -27, 90, 69, -93, 21, -7);
         }
         var6Lifetime1 = -140 + LoadingProgressSupport.field_x;
         if (var6Lifetime1 > 0) {
@@ -122,7 +122,7 @@ final class GzipDecompressor {
             } else {
               stackIn_19_2 = "{...}";
             }
-            throw lj.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+            throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -133,7 +133,7 @@ final class GzipDecompressor {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 != 117) {
-          GzipDecompressor.a(34, -67, -113, -64, 55, -59, 121, -65, 67, (byte) -89, -110, -95, 58, 93, -30, -64);
+          GzipDecompressor.drawHalfBlendedRgbTriangle(34, -67, -113, -64, 55, -59, 121, -65, 67, (byte) -89, -110, -95, 58, 93, -30, -64);
         }
         field_b = null;
         field_a = null;
@@ -220,36 +220,36 @@ final class GzipDecompressor {
           } else {
             stackIn_46_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_45_0), ((StringBuilder) (Object) stackIn_45_1).append(stackIn_46_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_45_0), ((StringBuilder) (Object) stackIn_45_1).append(stackIn_46_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, byte param9, int param10, int param11, int param12, int param13, int param14, int param15) {
+    final static void drawHalfBlendedRgbTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, byte param9, int param10, int param11, int param12, int param13, int param14, int param15) {
         int var17;
         var17 = MinerDisturbance.field_ab;
         if (param8 >= param13) {
           if (param8 >= param1) {
             if (param13 >= param1) {
-              of.a(param5, -5190, param0, param6, param7, param3, param1, param8, param13, param11, param10, SoftwareRasterizer.field_f, param4, param12, param14, param15, param2);
+              HalfBlendTriangleRasterizer.rasterizeHalfBlendedRgbTriangle(param5, -5190, param0, param6, param7, param3, param1, param8, param13, param11, param10, SoftwareRasterizer.field_f, param4, param12, param14, param15, param2);
             } else {
-              of.a(param5, -5190, param14, param12, param7, param3, param13, param8, param1, param11, param2, SoftwareRasterizer.field_f, param15, param6, param0, param4, param10);
+              HalfBlendTriangleRasterizer.rasterizeHalfBlendedRgbTriangle(param5, -5190, param14, param12, param7, param3, param13, param8, param1, param11, param2, SoftwareRasterizer.field_f, param15, param6, param0, param4, param10);
             }
           } else {
-            of.a(param14, -5190, param5, param7, param12, param4, param13, param1, param8, param10, param2, SoftwareRasterizer.field_f, param15, param6, param0, param3, param11);
+            HalfBlendTriangleRasterizer.rasterizeHalfBlendedRgbTriangle(param14, -5190, param5, param7, param12, param4, param13, param1, param8, param10, param2, SoftwareRasterizer.field_f, param15, param6, param0, param3, param11);
           }
         } else {
           if (param1 <= param13) {
             if (param1 <= param8) {
-              of.a(param0, param9 - 5130, param5, param7, param6, param15, param1, param13, param8, param2, param10, SoftwareRasterizer.field_f, param4, param12, param14, param3, param11);
+              HalfBlendTriangleRasterizer.rasterizeHalfBlendedRgbTriangle(param0, param9 - 5130, param5, param7, param6, param15, param1, param13, param8, param2, param10, SoftwareRasterizer.field_f, param4, param12, param14, param3, param11);
             } else {
-              of.a(param0, param9 - 5130, param14, param12, param6, param15, param8, param13, param1, param2, param11, SoftwareRasterizer.field_f, param3, param7, param5, param4, param10);
+              HalfBlendTriangleRasterizer.rasterizeHalfBlendedRgbTriangle(param0, param9 - 5130, param14, param12, param6, param15, param8, param13, param1, param2, param11, SoftwareRasterizer.field_f, param3, param7, param5, param4, param10);
             }
           } else {
-            of.a(param14, param9 ^ 5246, param0, param6, param12, param4, param8, param1, param13, param10, param11, SoftwareRasterizer.field_f, param3, param7, param5, param15, param2);
+            HalfBlendTriangleRasterizer.rasterizeHalfBlendedRgbTriangle(param14, param9 ^ 5246, param0, param6, param12, param4, param8, param1, param13, param10, param11, SoftwareRasterizer.field_f, param3, param7, param5, param15, param2);
           }
         }
         if (param9 != -60) {
-          GzipDecompressor.a(-121, 90, -65, -124, -127, -119, 17, 110, 25, (byte) 107, -103, 4, 28, 90, 43, -66);
+          GzipDecompressor.drawHalfBlendedRgbTriangle(-121, 90, -65, -124, -127, -119, 17, 110, 25, (byte) 107, -103, 4, 28, 90, 43, -66);
         }
     }
 
@@ -339,7 +339,7 @@ final class GzipDecompressor {
           } else {
             stackIn_46_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_45_0), ((StringBuilder) (Object) stackIn_45_1).append(stackIn_46_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_45_0), ((StringBuilder) (Object) stackIn_45_1).append(stackIn_46_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

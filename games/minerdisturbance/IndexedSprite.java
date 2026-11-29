@@ -31,7 +31,7 @@ final class IndexedSprite extends IndexedSpriteState {
         }
     }
 
-    final void c(int param0, int param1) {
+    final void drawOpaque(int param0, int param1) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;
@@ -301,7 +301,7 @@ final class IndexedSprite extends IndexedSpriteState {
         }
     }
 
-    final void b(int param0, int param1) {
+    final void drawWithIndexedSkipRuns(int param0, int param1) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;

@@ -14,9 +14,9 @@ final class dl {
           return;
         }
         try {
-          nj.field_e.switchTrack(false, param1, !param0 ? true : false, 1000000, param3, param4);
+          MineMenuBackdrop.field_e.switchTrack(false, param1, !param0 ? true : false, 1000000, param3, param4);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "dl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "dl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -47,7 +47,7 @@ final class dl {
               var3_int = param1;
             }
             var4 = new byte[var3_int];
-            param0.position = param0.position + hf.field_q.a(param0.position, 0, var3_int, param0.payload, var4, 256);
+            param0.position = param0.position + SavedDataWriteRequest.field_q.decodeHuffmanBytes(param0.position, 0, var3_int, param0.payload, var4, 256);
             var5 = ph.decodeCp1252String((byte) 54, var3_int, var4, 0);
             if (param2 != -27898) {
               dl.handleClientNoticeInput(48);
@@ -70,7 +70,7 @@ final class dl {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -109,7 +109,7 @@ final class dl {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -132,12 +132,12 @@ final class dl {
           }
           var1_int = 0;
           var2 = 0;
-          while (PrintMineValueAction.b((byte) 102)) {
+          while (PrintMineValueAction.pollKeyboardEvent((byte) 102)) {
             PlaceIceEditorTool.field_a.handleVerticalNavigation((byte) 117);
             if (PlaceIceEditorTool.field_a.isClickOrConfirmRequested(true)) {
               var1_int = 1;
             }
-            if (13 != lj.field_t) {
+            if (13 != DelimitedTextField.field_t) {
               continue;
             }
             var2 = 1;
@@ -175,7 +175,7 @@ final class dl {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "dl.B(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "dl.B(" + param0 + ')');
         }
     }
 
@@ -188,7 +188,7 @@ final class dl {
             field_a = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "dl.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "dl.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

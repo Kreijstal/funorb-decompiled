@@ -16,7 +16,7 @@ final class NamedRgbSpriteLoader {
           if (bi.containsNonAsciiAlphanumeric(0, param2)) {
             return false;
           }
-          if (nj.isRepeatedCharacterString(param2, (byte) 120)) {
+          if (MineMenuBackdrop.isRepeatedCharacterString(param2, (byte) 120)) {
             return false;
           }
           if (FrameTimer.hasInvalidPasswordLength(-123, param2)) {
@@ -54,7 +54,7 @@ final class NamedRgbSpriteLoader {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(')').toString());
         }
     }
 
@@ -110,7 +110,7 @@ final class NamedRgbSpriteLoader {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
         }
     }
 

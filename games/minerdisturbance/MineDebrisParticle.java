@@ -97,7 +97,7 @@ final class MineDebrisParticle extends IntrusiveNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -124,7 +124,7 @@ final class MineDebrisParticle extends IntrusiveNode {
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = new Sprite(param0.getFileByName("", 0, "final_frame.jpg"), (java.awt.Component) ((Object) ef.field_c));
+          var2 = new Sprite(param0.getFileByName("", 0, "final_frame.jpg"), (java.awt.Component) ((Object) GameCanvasState.field_c));
           var3 = var2.field_y;
           var4 = var2.field_C;
           ti.pushRasterTarget((byte) -4);
@@ -151,7 +151,7 @@ final class MineDebrisParticle extends IntrusiveNode {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -207,7 +207,7 @@ final class MineDebrisParticle extends IntrusiveNode {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 

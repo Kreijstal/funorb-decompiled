@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class df {
+final class MineMenuPageSwitch {
     static RawPcmStream field_a;
     static String field_c;
     static MusicTrack field_b;
 
-    final static void a(int param0, int param1, int param2) {
+    final static void switchMineMenuPage(int param0, int param1, int param2) {
         WidgetAppearance.field_i[param0].initializeMenuSelection(param1 ^ -5495, param2);
         WidgetAppearance.field_i[param0].resetMenuPage((byte) -81);
         MinerMarket.field_w = param2;
@@ -15,7 +15,7 @@ final class df {
           AlphaWidgetContainer.field_J = param0;
           return;
         }
-        df.clearStaticReferences((byte) -76);
+        MineMenuPageSwitch.clearStaticReferences((byte) -76);
         MineGridAndClientState.field_c = param0;
         AlphaWidgetContainer.field_J = param0;
     }

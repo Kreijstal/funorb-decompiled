@@ -57,7 +57,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -339,7 +339,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             } else {
               stackIn_18_2 = "{...}";
             }
-            throw lj.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+            throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -489,7 +489,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (this.field_w.field_l != null &&
                 this.field_w.field_l[param2] != null) {
                 var27 = this.field_w.field_l[param2];
-                var28 = wb.whirlpoolDigest(var18.length - 2, 0, var18, 18738);
+                var28 = HighscoreSubmission.whirlpoolDigest(var18.length - 2, 0, var18, 18738);
                 for (var9 = 0; var9 < 64; var9++) {
                   if (var27[var9] != var28[var9]) {
                     throw new RuntimeException();
@@ -539,7 +539,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             if (null != this.field_w.field_l &&
               null != this.field_w.field_l[param2]) {
               var30 = this.field_w.field_l[param2];
-              var29 = wb.whirlpoolDigest(var18.length - 2, 0, var18, 18738);
+              var29 = HighscoreSubmission.whirlpoolDigest(var18.length - 2, 0, var18, 18738);
               var11 = 0;
               var9 = var11;
               while (64 > var11) {
@@ -676,7 +676,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wb extends IntrusiveNode {
+final class HighscoreSubmission extends IntrusiveNode {
     int[] field_r;
     int field_u;
     int field_v;
@@ -24,7 +24,7 @@ final class wb extends IntrusiveNode {
         try {
           if (!param1) {
             var5 = (byte[]) null;
-            wb.whirlpoolDigest(17, -87, (byte[]) null, 80);
+            HighscoreSubmission.whirlpoolDigest(17, -87, (byte[]) null, 80);
           }
           var3_int = 0;
           while (param2 > 0) {
@@ -37,7 +37,7 @@ final class wb extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var3), "wb.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var3), "wb.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -94,11 +94,11 @@ final class wb extends IntrusiveNode {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
         }
     }
 
-    wb(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    HighscoreSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           this.field_r = param6;
@@ -112,7 +112,7 @@ final class wb extends IntrusiveNode {
           this.field_s = param1;
           this.field_n = param5;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "wb.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "wb.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 

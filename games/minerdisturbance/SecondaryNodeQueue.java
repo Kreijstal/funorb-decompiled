@@ -73,7 +73,7 @@ final class SecondaryNodeQueue {
           param0.field_q.field_t = param0;
           param0.field_t.field_q = param0;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "wa.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "wa.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

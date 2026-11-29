@@ -64,8 +64,8 @@ final class EmailLoginCredentials extends LoginCredentials {
                 if (MineGridAndClientState.field_c != AlphaWidgetContainer.field_J) {
                   ah.field_e = -1;
                   if (AlphaWidgetContainer.field_J == 2) {
-                    sn.field_b[0] = null;
-                    sn.field_b[1] = null;
+                    OutgoingGamePacketState.field_b[0] = null;
+                    OutgoingGamePacketState.field_b[1] = null;
                   }
                   MinerMarket.field_w = AlphaWidgetContainer.field_J;
                   AlphaWidgetContainer.field_J = MineGridAndClientState.field_c;
@@ -95,8 +95,8 @@ final class EmailLoginCredentials extends LoginCredentials {
           }
           var2 = stackIn_40_0;
           if (AlphaWidgetContainer.field_J != 11) {
-            while (PrintMineValueAction.b((byte) 70)) {
-              if (lj.field_t == 13 &&
+            while (PrintMineValueAction.pollKeyboardEvent((byte) 70)) {
+              if (DelimitedTextField.field_t == 13 &&
                 AlphaWidgetContainer.field_J != 4 &&
                 AlphaWidgetContainer.field_J != 6) {
                 if (0 == AlphaWidgetContainer.field_J) {
@@ -126,7 +126,7 @@ final class EmailLoginCredentials extends LoginCredentials {
                   }
                 }
               }
-              if (lj.field_t != 12) {
+              if (DelimitedTextField.field_t != 12) {
                 continue;
               }
               if (AgeValidator.field_j < 2) {
@@ -203,7 +203,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;
           var1 = (RuntimeException) (Object) decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "oc.B(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "oc.B(" + param0 + ')');
         }
     }
 
@@ -260,7 +260,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -288,7 +288,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           this.field_k = param1;
           this.field_g = param0;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "oc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "oc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -300,7 +300,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           param0.writePrefixedString(8, this.field_g);
           param0.writeBase38String((byte) 97, this.field_k);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "oc.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "oc.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

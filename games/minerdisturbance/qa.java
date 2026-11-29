@@ -17,12 +17,12 @@ final class qa {
         AchievementSubmission var8 = new AchievementSubmission(param2, param6, param3, param0, param7, param1);
         if (param4 == 56) {
           MineEditorShortcut.field_v.addLast((byte) -98, var8);
-          CsvAndClientPacketSupport.a((byte) 5, var8, param5);
+          CsvAndClientPacketSupport.writeAchievementSubmissionPacket((byte) 5, var8, param5);
           return var8;
         }
         field_a = (PlatformTaskDispatcher) null;
         MineEditorShortcut.field_v.addLast((byte) -98, var8);
-        CsvAndClientPacketSupport.a((byte) 5, var8, param5);
+        CsvAndClientPacketSupport.writeAchievementSubmissionPacket((byte) 5, var8, param5);
         return var8;
     }
 
@@ -60,7 +60,7 @@ final class qa {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 

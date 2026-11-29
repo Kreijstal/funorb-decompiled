@@ -44,7 +44,7 @@ final class NodeHashTableIterator implements Iterator {
         SoundEffectPlayback var1Lifetime1;
         var2 = MinerDisturbance.field_ab;
         try {
-          mj.field_o.serviceOutput();
+          RankingQuery.field_o.serviceOutput();
           GamePacketInput.field_b.serviceOutput();
           SoundEffectPlayback.field_s = SoundEffectPlayback.field_s - 1;
           if (SoundEffectPlayback.field_s == 0) {
@@ -79,7 +79,7 @@ final class NodeHashTableIterator implements Iterator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1_ref), "gb.D(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1_ref), "gb.D(" + param0 + ')');
         }
     }
 
@@ -137,7 +137,7 @@ final class NodeHashTableIterator implements Iterator {
         try {
           DirectByteStorage.a(false, rf.field_a, 0);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "gb.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "gb.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -147,7 +147,7 @@ final class NodeHashTableIterator implements Iterator {
           this.table = param0;
           this.reset(123);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "gb.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "gb.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

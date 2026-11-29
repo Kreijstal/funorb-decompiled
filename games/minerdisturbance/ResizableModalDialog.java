@@ -40,7 +40,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           }
           ig.field_b = 0;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "wf.T(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "wf.T(" + param0 + ')');
         }
     }
 
@@ -144,8 +144,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           return;
         }
         fh.field_a.draw(-90 + param2 + this.field_v, param1 + 10);
-        ProxyAuthenticationRequiredException.a(param1 + 35, param0 - 21532, 5 + param2, -10 + this.field_v, DisplayMode.field_e);
-        ProxyAuthenticationRequiredException.a(-22 + this.field_q + param1, param0 - 21532, param2, this.field_v, PlaceBonesEditorTool.field_d);
+        ProxyAuthenticationRequiredException.drawHorizontalThreeSlice(param1 + 35, param0 - 21532, 5 + param2, -10 + this.field_v, DisplayMode.field_e);
+        ProxyAuthenticationRequiredException.drawHorizontalThreeSlice(-22 + this.field_q + param1, param0 - 21532, param2, this.field_v, PlaceBonesEditorTool.field_d);
         var6Lifetime2 = 127;
         var5Lifetime2 = 169;
         var4Lifetime2 = -79 + this.field_q;

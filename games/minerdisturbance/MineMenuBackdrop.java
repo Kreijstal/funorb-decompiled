@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nj {
+final class MineMenuBackdrop {
     static String field_a;
     static CrossfadingMidiPcmStream field_e;
     static String field_d;
     static String[][] field_b;
     static Sprite[] field_c;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6, int param7, int param8, int param9) {
+    final static void blendHalfRgbGradientSpan(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6, int param7, int param8, int param9) {
         int var16 = 0;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -51,7 +51,7 @@ final class nj {
             } else {
               stackIn_11_2 = "{...}";
             }
-            throw lj.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(')').toString());
+            throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(')').toString());
           }
           param1--;
         }
@@ -86,7 +86,7 @@ final class nj {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void drawMineMenuBackdrop(boolean param0) {
         int var1;
         int var1Lifetime1;
         if (param0) {
@@ -262,7 +262,7 @@ final class nj {
         var4 = MinerDisturbance.field_ab;
         try {
           if (param1 < 104) {
-            nj.a((byte) -21);
+            MineMenuBackdrop.a((byte) -21);
           }
           var2_int = param0.charAt(0);
           for (var3 = 1; param0.length() > var3; var3++) {
@@ -281,7 +281,7 @@ final class nj {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sn {
+final class OutgoingGamePacketState {
     static HighscoreRequest[] field_b;
     static String field_e;
     static int field_d;
     static CipherPacketBuffer field_c;
     static Sprite field_a;
 
-    final static byte[] a(byte[] param0, CipherPacketBuffer param1, int param2, int param3) {
+    final static byte[] readPackedByteArray(byte[] param0, CipherPacketBuffer param1, int param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -33,7 +33,7 @@ final class sn {
             param0 = new byte[var4_int];
           }
           if (param3 >= -78) {
-            sn.a((byte) 80);
+            OutgoingGamePacketState.isMasterArchiveIndexReady((byte) 80);
           }
           var5 = param1.readBits((byte) -114, 3);
           var6 = (byte)param1.readBits((byte) -96, 8);
@@ -64,11 +64,11 @@ final class sn {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isMasterArchiveIndexReady(byte param0) {
         if (param0 < 81) {
           return false;
         }
@@ -81,7 +81,7 @@ final class sn {
         field_b = null;
         field_a = null;
         if (param0 != -18) {
-          sn.clearStaticReferences((byte) 110);
+          OutgoingGamePacketState.clearStaticReferences((byte) 110);
         }
     }
 

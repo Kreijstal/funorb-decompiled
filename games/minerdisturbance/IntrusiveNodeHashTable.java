@@ -92,7 +92,7 @@ final class IntrusiveNodeHashTable {
                 }
               }
             }
-            lj.field_q = CrossfadingMidiPcmStream.field_y;
+            DelimitedTextField.field_q = CrossfadingMidiPcmStream.field_y;
             MusicPatchEnvelope.field_l = ClientTextAndRasterSupport.field_b;
             if (param1 != null) {
               il.field_n = false;
@@ -105,7 +105,7 @@ final class IntrusiveNodeHashTable {
           if (!il.field_n &&
             ArchiveNetworkClient.field_f > ContactListEntry.field_pb &&
             EmailFormatValidator.field_i) {
-            lj.field_q = CrossfadingMidiPcmStream.field_y;
+            DelimitedTextField.field_q = CrossfadingMidiPcmStream.field_y;
             ContactListEntry.field_pb = 0;
             MusicPatchEnvelope.field_l = ClientTextAndRasterSupport.field_b;
           }
@@ -130,7 +130,7 @@ final class IntrusiveNodeHashTable {
           } else {
             stackIn_44_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(')').toString());
         }
     }
 
@@ -331,7 +331,7 @@ final class IntrusiveNodeHashTable {
           param2.field_f.field_c = param2;
           param2.field_d = param1;
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "tg.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "tg.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -367,7 +367,7 @@ final class IntrusiveNodeHashTable {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw lj.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+            throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

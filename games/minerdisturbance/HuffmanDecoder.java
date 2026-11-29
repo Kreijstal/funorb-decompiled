@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ul {
+final class HuffmanDecoder {
     static int field_b;
     static boolean field_a;
     static String field_d;
@@ -25,7 +25,7 @@ final class ul {
             ValidationStatusWidget.field_R[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));
           }
           if (param0 != 8) {
-            ul.resetStaticState((byte) 48);
+            HuffmanDecoder.resetStaticState((byte) 48);
           }
           var5 = 256;
           var1_intLifetime1 = var5;
@@ -37,11 +37,11 @@ final class ul {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "ul.C(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "ul.C(" + param0 + ')');
         }
     }
 
-    final int a(int param0, int param1, int param2, byte[] param3, byte[] param4, int param5) {
+    final int decodeHuffmanBytes(int param0, int param1, int param2, byte[] param3, byte[] param4, int param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;
@@ -245,7 +245,7 @@ final class ul {
           } else {
             stackIn_74_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_70_0), ((StringBuilder) (Object) stackIn_73_1).append(stackIn_74_2).append(',').append(param5).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_70_0), ((StringBuilder) (Object) stackIn_73_1).append(stackIn_74_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -256,7 +256,7 @@ final class ul {
         }
     }
 
-    private ul() throws Throwable {
+    private HuffmanDecoder() throws Throwable {
         throw new Error();
     }
 

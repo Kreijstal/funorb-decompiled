@@ -63,7 +63,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -106,7 +106,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -154,14 +154,14 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
               } else {
                 PlaceGoldOreEditorTool.field_d = AchievementSubmission.createLoginCredentialsFromText((byte) 86, param3, param5, false);
               }
-              sn.field_c.position = 0;
-              sn.field_c.writeByte(14, 25564);
-              sn.field_c.writeByte(PlaceGoldOreEditorTool.field_d.getCredentialKind(0).field_a, 25564);
+              OutgoingGamePacketState.field_c.position = 0;
+              OutgoingGamePacketState.field_c.writeByte(14, 25564);
+              OutgoingGamePacketState.field_c.writeByte(PlaceGoldOreEditorTool.field_d.getCredentialKind(0).field_a, 25564);
               ArchiveSourceManager.flushOutgoingPackets((byte) -104, -1);
               GuestPlayConfirmationForm.field_Q = ra.field_c;
             }
             if (GuestPlayConfirmationForm.field_Q == ra.field_c &&
-              IntrusiveDeque.a(0, 1)) {
+              IntrusiveDeque.readIncomingBytes(0, 1)) {
               var6_int = IncomingGamePacketState.field_a.readUnsignedByte((byte) -54);
               IncomingGamePacketState.field_a.position = 0;
               if (var6_int == 0) {
@@ -173,7 +173,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
               }
             }
             if (GuestPlayConfirmationForm.field_Q == FillWaterEditorTool.field_d &&
-              IntrusiveDeque.a(0, 8)) {
+              IntrusiveDeque.readIncomingBytes(0, 8)) {
               MusicPatchPcmStream.field_s = IncomingGamePacketState.field_a.readLong(81);
               IncomingGamePacketState.field_a.position = 0;
               AchievementPopupEntry.a((byte) 6, param4, param0, PlaceGoldOreEditorTool.field_d, param2);
@@ -181,7 +181,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
             }
             boolean decompiledFrameRemainder0 = true;
             if (GuestPlayConfirmationForm.field_Q == MenuSelectionInput.field_m &&
-              IntrusiveDeque.a(0, 1)) {
+              IntrusiveDeque.readIncomingBytes(0, 1)) {
               var6_intLifetime1 = IncomingGamePacketState.field_a.readUnsignedByte((byte) -54);
               MineHintAndSpriteState.field_d = null;
               AlphaWidgetContainer.field_K = var6_intLifetime1;
@@ -214,7 +214,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
               var11 = IncomingGamePacketState.field_a.readNullableString(103);
               var7 = IncomingGamePacketState.field_a.readUnsignedByte((byte) -54);
               if ((1 & var7) != 0) {
-                nj.a((byte) 89);
+                MineMenuBackdrop.a((byte) 89);
               }
               if (!param4) {
                 stackIn_42_0 = ((8 & var7) != 0);
@@ -242,7 +242,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
               if (PlaceGoldOreEditorTool.field_d.getCredentialKind(0) == WeightedLruCache.field_i) {
                 ak.field_b.rememberLoginMethod(RichTextLayout.getActiveApplet(-122), 447616545);
               } else {
-                if (PlaceGoldOreEditorTool.field_d.getCredentialKind(0) == kl.field_a) {
+                if (PlaceGoldOreEditorTool.field_d.getCredentialKind(0) == EncodedNameLoginSupport.field_a) {
                   ArchiveLoadRequirement.field_e.rememberLoginMethod(RichTextLayout.getActiveApplet(-116), 447616545);
                 }
               }
@@ -269,7 +269,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
               if (PlaceMythEditorTool.field_a > 0) {
                 PlaceBonesEditorTool.field_e = true;
               }
-              sn.field_c.setCipherSeed(PlaceBonesEditorTool.field_b, -97);
+              OutgoingGamePacketState.field_c.setCipherSeed(PlaceBonesEditorTool.field_b, -97);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
                 PlaceBonesEditorTool.field_b[var8Lifetime1] = PlaceBonesEditorTool.field_b[var8Lifetime1] + 50;
               }
@@ -332,7 +332,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
             } else {
               stackIn_104_2 = "{...}";
             }
-            throw lj.wrapClientException((Throwable) ((Object) stackIn_100_0), ((StringBuilder) (Object) stackIn_103_1).append(stackIn_104_2).append(')').toString());
+            throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_100_0), ((StringBuilder) (Object) stackIn_103_1).append(stackIn_104_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

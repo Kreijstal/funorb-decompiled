@@ -9,7 +9,7 @@ final class kf {
     static int[] field_e;
     static FullscreenFocusCanvas field_d;
 
-    final static void a(MinerDisturbance param0, int param1) {
+    final static void initializeMainMenu(MinerDisturbance param0, int param1) {
         int[] var9 = null;
         int[] var10 = null;
         int[] var11 = null;
@@ -51,7 +51,7 @@ final class kf {
           var2 = var12;
           WidgetAppearance.field_i[10] = new MineMenuPage(10, var2, 10, 326, 310, 320, 140 / var12.length, true, 1);
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "kf.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "kf.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -62,7 +62,7 @@ final class kf {
             kf.clearStaticReferences(96);
           }
         } catch (RuntimeException runtimeException) {
-          throw lj.wrapClientException((Throwable) ((Object) runtimeException), "kf.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "kf.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

@@ -21,7 +21,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "li.B(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "li.B(" + param0 + ')');
         }
     }
 
@@ -37,7 +37,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var2), "li.A(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var2), "li.A(" + param0 + ')');
         }
     }
 
@@ -1070,7 +1070,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(67, "toserverlist");
                 if (var2 != null) {
-                  wb.field_q = FullscreenStatusDialog.a(var2, 84);
+                  HighscoreSubmission.field_q = FullscreenStatusDialog.a(var2, 84);
                 }
                 var2 = PasswordValidator.a(62, "tocustomersupport");
                 if (var2 != null) {
@@ -1096,7 +1096,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-122, "login");
                 if (var2 != null) {
-                  lj.field_o = FullscreenStatusDialog.a(var2, param0 - 9383);
+                  DelimitedTextField.field_o = FullscreenStatusDialog.a(var2, param0 - 9383);
                 }
                 var2 = PasswordValidator.a(69, "goback");
                 if (null != var2) {
@@ -1788,7 +1788,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(param0 ^ 9290, "waitingfor_graphics");
                 if (var2 != null) {
-                  ul.field_d = FullscreenStatusDialog.a(var2, 27);
+                  HuffmanDecoder.field_d = FullscreenStatusDialog.a(var2, 27);
                 }
                 var2 = PasswordValidator.a(74, "waitingfor_models");
                 if (var2 != null) {
@@ -2609,7 +2609,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-125, "members_expansion_price_bottom");
                 if (var2 != null) {
-                  sn.field_e = FullscreenStatusDialog.a(var2, -124);
+                  OutgoingGamePacketState.field_e = FullscreenStatusDialog.a(var2, -124);
                 }
                 var2 = PasswordValidator.a(param0 - 9370, "reconnect_lost_seq,0");
                 if (var2 != null) {
@@ -2849,7 +2849,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-114, "pleasewait_dotdotdot");
                 if (null != var2) {
-                  nj.field_d = FullscreenStatusDialog.a(var2, 43);
+                  MineMenuBackdrop.field_d = FullscreenStatusDialog.a(var2, 43);
                 }
                 var2 = PasswordValidator.a(param0 ^ -9288, "serviceunavailable");
                 if (null != var2) {
@@ -3076,7 +3076,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                   } else {
                     stackIn_2630_2 = "{...}";
                   }
-                  throw lj.wrapClientException((Throwable) ((Object) stackIn_2629_0), ((StringBuilder) (Object) stackIn_2629_1).append(stackIn_2630_2).append(')').toString());
+                  throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_2629_0), ((StringBuilder) (Object) stackIn_2629_1).append(stackIn_2630_2).append(')').toString());
                 }
                 if (var3 != 0) {
                   stackIn_2638_0 = (!GameAppletShell.field_h);
@@ -3102,7 +3102,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "li.C(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "li.C(" + param0 + ')');
         }
     }
 

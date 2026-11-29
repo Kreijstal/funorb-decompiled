@@ -62,7 +62,7 @@ final class AlternateEncodedNameLoginCredentials extends EncodedNameLoginCredent
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw lj.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -75,8 +75,8 @@ final class AlternateEncodedNameLoginCredentials extends EncodedNameLoginCredent
 
     final static void disposeGameAudioOutputs(byte param0) {
         if (param0 > 67) {
-          if (mj.field_o != null) {
-            mj.field_o.dispose();
+          if (RankingQuery.field_o != null) {
+            RankingQuery.field_o.dispose();
           }
           if (null != GamePacketInput.field_b) {
             GamePacketInput.field_b.dispose();
@@ -84,8 +84,8 @@ final class AlternateEncodedNameLoginCredentials extends EncodedNameLoginCredent
           return;
         }
         AlternateEncodedNameLoginCredentials.disposeGameAudioOutputs((byte) 89);
-        if (mj.field_o != null) {
-          mj.field_o.dispose();
+        if (RankingQuery.field_o != null) {
+          RankingQuery.field_o.dispose();
         }
         if (null != GamePacketInput.field_b) {
           GamePacketInput.field_b.dispose();

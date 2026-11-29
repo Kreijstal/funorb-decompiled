@@ -97,7 +97,7 @@ abstract class ArchiveRequest extends DualLinkNode {
               decompiledFrameRemainder0 = false;
             }
             else {
-              MidiPcmStream.a((Throwable) null, 1, "LR1: " + ArchiveLoadRequirement.a((byte) 55));
+              MidiPcmStream.reportClientError((Throwable) null, 1, "LR1: " + ArchiveLoadRequirement.formatInboundPacketDebug((byte) 55));
               ClientConnectionSupport.closeGameConnection(param0 ^ 1);
             }
           }
@@ -109,7 +109,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw lj.wrapClientException((Throwable) ((Object) var1), "em.G(" + param0 + ')');
+          throw DelimitedTextField.wrapClientException((Throwable) ((Object) var1), "em.G(" + param0 + ')');
         }
     }
 
