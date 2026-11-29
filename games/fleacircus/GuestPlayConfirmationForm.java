@@ -86,7 +86,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           int var8Lifetime1;
           var9 = fleas.field_A ? 1 : 0;
           try {
-            if (null == sg.field_h &&
+            if (null == ChatMessage.field_h &&
               !GrowableIntArray.pollLoginSocketConnection(false, param2)) {
               stackIn_4_0 = -1;
               return stackIn_4_0;
@@ -112,7 +112,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               } else {
                 ResourceArchive.field_k = TextLineMetrics.field_g;
                 be.field_a = var6_int;
-                pd.field_l = -1;
+                SoundEffectPlayback.field_l = -1;
               }
               AccountRequestState.field_a.position = 0;
             }
@@ -134,7 +134,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
                   ResourceArchive.field_k = TextLineMetrics.field_g;
-                  pd.field_l = -1;
+                  SoundEffectPlayback.field_l = -1;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -145,7 +145,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 }
               }
               if (decompiledFrameRemainder0) {
-                pd.field_l = -1;
+                SoundEffectPlayback.field_l = -1;
                 ResourceArchive.field_k = HighscoreTableRequest.field_r;
               }
             }
@@ -182,7 +182,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               var12 = (CharSequence) ((Object) b.field_e);
               ma.field_a = uk.a(92, var12);
               nb.field_h = AccountRequestState.field_a.readUnsignedByte(false);
-              ResourceArchive.field_k = fh.field_b;
+              ResourceArchive.field_k = QuickChatParameterType.field_b;
               if (cf.field_c.getCredentialType(true) == WhirlpoolHasher.field_g) {
                 LabeledWidgetContainer.field_F.rememberLoginMethod(true, BoundedRandomAccessFile.getApplet((byte) -111));
               } else {
@@ -237,17 +237,17 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               if (be.field_a == 7) {
                 be.field_a = 3;
               }
-              fh.field_a = AccountRequestState.field_a.readString(0);
+              QuickChatParameterType.field_a = AccountRequestState.field_a.readString(0);
               aa.field_q = false;
               stackIn_90_0 = be.field_a;
               return stackIn_90_0;
             }
-            if (sg.field_h == null) {
+            if (ChatMessage.field_h == null) {
               if (aa.field_q) {
                 if (ContextualRuntimeException.b(102) <= 30000L) {
-                  fh.field_a = jc.field_d;
+                  QuickChatParameterType.field_a = jc.field_d;
                 } else {
-                  fh.field_a = FadingTooltip.field_B;
+                  QuickChatParameterType.field_a = FadingTooltip.field_B;
                 }
                 aa.field_q = false;
                 stackIn_98_0 = 3;
@@ -352,7 +352,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_J.setBounds(this.field_u - var3 >> 1, var3, this.field_j - (78 + var2 * 2), 30, 80);
         this.field_F.field_s = (WidgetEventListener) (this);
         this.field_J.field_s = (WidgetEventListener) (this);
-        this.field_J.field_m = se.field_f;
+        this.field_J.field_m = TerrainBackdropSprites.field_f;
         this.field_I.field_s = (WidgetEventListener) (this);
         this.field_I.field_m = AgeValidator.field_n;
         this.addChild((UiComponent) (this.field_F), (byte) -39);

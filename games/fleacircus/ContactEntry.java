@@ -16,12 +16,12 @@ final class ContactEntry extends hl {
         Throwable var3 = null;
         Throwable decompiledCaughtException = null;
         var1 = 61 % ((7 - param0) / 35);
-        if (sg.field_i == null) {
+        if (ChatMessage.field_i == null) {
           return;
         }
-        var2 = sg.field_i;
+        var2 = ChatMessage.field_i;
         synchronized (var2) {
-          sg.field_i = null;
+          ChatMessage.field_i = null;
         }
     }
 

@@ -24,13 +24,13 @@ final class StandardContentDialog extends ContentTransitionDialog {
 
     final static void detachMouseListeners(java.awt.Component param0, int param1) {
         try {
-          param0.removeMouseListener(sg.field_i);
+          param0.removeMouseListener(ChatMessage.field_i);
           if (param1 < 106) {
             java.awt.Component var3 = (java.awt.Component) null;
             StandardContentDialog.detachMouseListeners((java.awt.Component) null, -120);
           }
-          param0.removeMouseMotionListener(sg.field_i);
-          param0.removeFocusListener(sg.field_i);
+          param0.removeMouseMotionListener(ChatMessage.field_i);
+          param0.removeFocusListener(ChatMessage.field_i);
           StripedProgressWidget.field_J = 0;
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ui.BA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

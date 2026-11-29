@@ -9,7 +9,7 @@ final class BeveledMenuButton extends MenuControl {
     private BitmapFont field_G;
     int field_w;
     static DiskCacheWorker field_r;
-    static sg[] field_H;
+    static ChatMessage[] field_H;
     static String[] field_u;
     private boolean field_s;
     int field_F;

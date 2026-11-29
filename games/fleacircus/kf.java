@@ -25,7 +25,7 @@ final class kf extends IntrusiveNode {
         if (param1 >= -110) {
           field_l = (String) null;
         }
-        return s.field_c[var4];
+        return GameSubmissionPackets.field_c[var4];
     }
 
     final static void a(PacketBuffer param0, int param1, int param2, PlatformTaskDispatcher param3) {

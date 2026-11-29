@@ -19,7 +19,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (param0 != 160) {
             field_o = (String) null;
           }
-          stackIn_5_0 = (pd.a(-94, param1) != null) ? 0 : 1;
+          stackIn_5_0 = (SoundEffectPlayback.validateEmailAddress(-94, param1) != null) ? 0 : 1;
           var3_int = stackIn_5_0;
           if (var3_int != 0) {
             stackIn_9_0 = SocketConnector.field_b;
@@ -101,12 +101,12 @@ final class EmailFormatValidator extends TextFieldValidator {
     }
 
     final static void e(int param0) {
-        pd var1 = null;
+        SoundEffectPlayback var1 = null;
         int var2 = 0;
         boolean stackIn_21_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1_ref = null;
-        pd var1Lifetime1;
+        SoundEffectPlayback var1Lifetime1;
         var2 = fleas.field_A ? 1 : 0;
         try {
           ModalDialog.field_J.serviceOutput();
@@ -117,20 +117,20 @@ final class EmailFormatValidator extends TextFieldValidator {
           }
           if (DebouncedFieldValidator.field_g == 0) {
             DebouncedFieldValidator.field_g = 200;
-            var1 = (pd) (bk.field_d.beginForward((byte) 47));
+            var1 = (SoundEffectPlayback) (bk.field_d.beginForward((byte) 47));
             while (var1 != null) {
               if (!var1.field_n.isLinked((byte) -54)) {
                 var1.unlink(param0 + 20845);
               }
-              var1 = (pd) (bk.field_d.nextForward((byte) -105));
+              var1 = (SoundEffectPlayback) (bk.field_d.nextForward((byte) -105));
             }
             if (jc.field_c != null) {
-              var1Lifetime1 = (pd) (jc.field_c.beginForward((byte) 47));
+              var1Lifetime1 = (SoundEffectPlayback) (jc.field_c.beginForward((byte) 47));
               while (var1Lifetime1 != null) {
                 if (!var1Lifetime1.field_n.isLinked((byte) -54)) {
                   var1Lifetime1.unlink(-1);
                 }
-                var1Lifetime1 = (pd) (jc.field_c.nextForward((byte) -105));
+                var1Lifetime1 = (SoundEffectPlayback) (jc.field_c.nextForward((byte) -105));
               }
             }
           }

@@ -25,7 +25,7 @@ final class pb {
           }
           var4 = (HighscoreSubmission) (MenuControl.field_j.beginForward((byte) 47));
           while (var4 != null) {
-            s.writeHighscoreSubmission(param1 ^ -4471, param0, var4);
+            GameSubmissionPackets.writeHighscoreSubmission(param1 ^ -4471, param0, var4);
             var4 = (HighscoreSubmission) (MenuControl.field_j.nextForward((byte) -105));
           }
           var5 = (HighscoreTableRequest) (ResizableModalDialog.field_S.beginForward((byte) 47));

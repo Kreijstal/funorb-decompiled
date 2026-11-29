@@ -234,8 +234,8 @@ final class BoundedRandomAccessFile {
     }
 
     final static java.applet.Applet getApplet(byte param0) {
-        if (null != sd.field_j) {
-          return sd.field_j;
+        if (null != LoginBufferState.field_j) {
+          return LoginBufferState.field_j;
         }
         if (param0 > -49) {
           field_d = (ResourceArchive) null;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pd extends IntrusiveNode {
+final class SoundEffectPlayback extends IntrusiveNode {
     RawPcmStream field_m;
     static RgbSprite[] field_k;
     int field_j;
@@ -9,7 +9,7 @@ final class pd extends IntrusiveNode {
     static int field_l;
     IntrusiveNode field_n;
 
-    final static ob a(int param0, String param1) {
+    final static ob validateEmailAddress(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
@@ -63,14 +63,14 @@ final class pd extends IntrusiveNode {
     public static void clearStaticReferences(byte param0) {
         field_k = null;
         if (param0 != -89) {
-          pd.clearStaticReferences((byte) 62);
+          SoundEffectPlayback.clearStaticReferences((byte) 62);
           field_i = null;
           return;
         }
         field_i = null;
     }
 
-    final static void a(boolean param0, boolean param1, int param2) {
+    final static void drawDialogOverlay(boolean param0, boolean param1, int param2) {
         if (param1) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_d, SoftwareRasterizer.field_k, 0, 192);
           RecentAwardUnlock.drawDialogLayers(param2, param1);
@@ -80,7 +80,7 @@ final class pd extends IntrusiveNode {
         RecentAwardUnlock.drawDialogLayers(param2, param1);
     }
 
-    final static CoverageBitmapFont a(byte[] param0, boolean param1) {
+    final static CoverageBitmapFont buildDecodedAlphaBitmapFont(byte[] param0, boolean param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         CoverageBitmapFont stackIn_6_0 = null;
@@ -96,7 +96,7 @@ final class pd extends IntrusiveNode {
             field_i = (String) null;
           }
           var2 = new CoverageBitmapFont(param0, BeveledMenuButton.field_I, b.field_b, NameSuggestionsPanel.field_H, ob.field_a, MouseInputHandler.field_d, ArchiveLoadProgress.field_d);
-          EditableTextField.o(-28210);
+          EditableTextField.clearDecodedSpriteSheetBuffers(-28210);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -113,7 +113,7 @@ final class pd extends IntrusiveNode {
         }
     }
 
-    pd(RawPcmStream param0, IntrusiveNode param1) {
+    SoundEffectPlayback(RawPcmStream param0, IntrusiveNode param1) {
         try {
           this.field_m = param0;
           this.field_j = param0.getTargetVolume();

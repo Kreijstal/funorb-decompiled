@@ -39,9 +39,9 @@ final class ak {
         }
         String var6 = "(" + IntrusiveNodeHashTable.field_j + " " + EmailLoginCredentials.field_k + " " + vi.field_a + ") " + be.field_a;
         String var1 = var6;
-        if (pd.field_l > 0) {
+        if (SoundEffectPlayback.field_l > 0) {
           var1 = var6 + ":";
-          for (var2 = 0; pd.field_l > var2; var2++) {
+          for (var2 = 0; SoundEffectPlayback.field_l > var2; var2++) {
             var7 = var1 + ' ';
             var3 = 255 & AccountRequestState.field_a.payload[var2];
             var4 = var3 >> 4;
@@ -135,7 +135,7 @@ final class ak {
           var8 = param6.getText(-127);
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
-          if (null == sg.field_h &&
+          if (null == ChatMessage.field_h &&
             !GrowableIntArray.pollLoginSocketConnection(false, false)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;
@@ -147,17 +147,17 @@ final class ak {
             InteractiveWidget.field_A = null;
             ud.field_b.position = 0;
             if (param5 == null) {
-              sd.field_i.position = 0;
-              sd.field_i.writeInt(ResizableModalDialog.field_R.nextInt(), (byte) -102);
-              sd.field_i.writeInt(ResizableModalDialog.field_R.nextInt(), (byte) -98);
-              stackIn_18_0 = sd.field_i;
+              LoginBufferState.field_i.position = 0;
+              LoginBufferState.field_i.writeInt(ResizableModalDialog.field_R.nextInt(), (byte) -102);
+              LoginBufferState.field_i.writeInt(ResizableModalDialog.field_R.nextInt(), (byte) -98);
+              stackIn_18_0 = LoginBufferState.field_i;
               if (!param3.shouldIncludeInHandshake(47)) {
                 stackIn_19_1 = "";
               } else {
                 stackIn_19_1 = var14;
               }
               ((PacketBuffer) (Object) stackIn_18_0).writePrefixedString(stackIn_19_1, (byte) -109);
-              stackIn_21_0 = sd.field_i;
+              stackIn_21_0 = LoginBufferState.field_i;
               if (!param6.shouldIncludeInHandshake(42)) {
                 stackIn_22_1 = "";
               } else {
@@ -167,23 +167,23 @@ final class ak {
               ud.field_b.writeByte(-11, 16);
               ud.field_b.position = ud.field_b.position + 1;
               var9 = ud.field_b.position;
-              CachedArchiveSource.a(fj.field_c, -120, sd.field_i, ud.field_b, MusicPatchEnvelope.field_k);
+              CachedArchiveSource.a(fj.field_c, -120, LoginBufferState.field_i, ud.field_b, MusicPatchEnvelope.field_k);
               ud.field_b.backpatchByteLength((byte) -31, ud.field_b.position - var9);
             } else {
               var9 = 0;
-              sd.field_i.position = 0;
+              LoginBufferState.field_i.position = 0;
               if (param2) {
                 var9 = var9 | 1;
               }
-              sd.field_i.writeInt(ResizableModalDialog.field_R.nextInt(), (byte) -63);
-              sd.field_i.writeInt(ResizableModalDialog.field_R.nextInt(), (byte) -15);
-              sd.field_i.writePrefixedString(var14, (byte) 61);
-              sd.field_i.writePrefixedString(var8, (byte) -113);
+              LoginBufferState.field_i.writeInt(ResizableModalDialog.field_R.nextInt(), (byte) -63);
+              LoginBufferState.field_i.writeInt(ResizableModalDialog.field_R.nextInt(), (byte) -15);
+              LoginBufferState.field_i.writePrefixedString(var14, (byte) 61);
+              LoginBufferState.field_i.writePrefixedString(var8, (byte) -113);
               var15 = (CharSequence) ((Object) param5);
-              sd.field_i.writePrefixedString(qb.normalizeAsciiAccountIdentifier(var15, (byte) -76), (byte) 75);
-              sd.field_i.writeShort((byte) 111, param4);
-              sd.field_i.writeByte(param1 - 15032, param0);
-              sd.field_i.writeByte(-11, var9);
+              LoginBufferState.field_i.writePrefixedString(qb.normalizeAsciiAccountIdentifier(var15, (byte) -76), (byte) 75);
+              LoginBufferState.field_i.writeShort((byte) 111, param4);
+              LoginBufferState.field_i.writeByte(param1 - 15032, param0);
+              LoginBufferState.field_i.writeByte(-11, var9);
               ud.field_b.writeByte(-11, 18);
               ud.field_b.position = ud.field_b.position + 2;
               var10 = ud.field_b.position;
@@ -192,7 +192,7 @@ final class ak {
                 var11_ref_StringLifetime4 = "";
               }
               ud.field_b.writeString(param1 - 15147, var11_ref_StringLifetime4);
-              CachedArchiveSource.a(fj.field_c, -126, sd.field_i, ud.field_b, MusicPatchEnvelope.field_k);
+              CachedArchiveSource.a(fj.field_c, -126, LoginBufferState.field_i, ud.field_b, MusicPatchEnvelope.field_k);
               ud.field_b.backpatchShortLength((byte) 121, -var10 + ud.field_b.position);
             }
             SingleChildWidgetContainer.b((byte) 41, -1);
@@ -209,7 +209,7 @@ final class ak {
             } else {
               if (248 == var9Lifetime1) {
                 ImageProducerRasterBuffer.setAppletStartupMarker(14, BoundedRandomAccessFile.getApplet((byte) -80));
-                fh.field_a = ArchiveIndex.field_q;
+                QuickChatParameterType.field_a = ArchiveIndex.field_q;
                 BufferedRandomAccessFile.c(-28354);
                 aa.field_q = false;
                 stackIn_35_0 = var9Lifetime1;
@@ -217,11 +217,11 @@ final class ak {
               }
               if (var9Lifetime1 != 99) {
                 ResourceArchive.field_k = gd.field_b;
-                pd.field_l = -1;
+                SoundEffectPlayback.field_l = -1;
                 be.field_a = var9Lifetime1;
               } else {
                 ArchiveProvider.a(IndexedSpriteState.b(param1 ^ 15059), true);
-                InteractiveWidget.field_A = new Boolean(sd.readBooleanByte(AccountRequestState.field_a, 16448));
+                InteractiveWidget.field_A = new Boolean(LoginBufferState.readBooleanByte(AccountRequestState.field_a, 16448));
                 AccountRequestState.field_a.position = 0;
               }
             }
@@ -246,7 +246,7 @@ final class ak {
           if (ResourceArchive.field_k == gd.field_b &&
             ByteArrayPoolSupport.hasCompleteIncomingPacket(param1 - 14911)) {
             if (be.field_a != 255) {
-              fh.field_a = AccountRequestState.field_a.readString(param1 - 15021);
+              QuickChatParameterType.field_a = AccountRequestState.field_a.readString(param1 - 15021);
             } else {
               var9_ref_String = AccountRequestState.field_a.readNullableString((byte) -115);
               if (var9_ref_String != null) {
@@ -258,12 +258,12 @@ final class ak {
             stackIn_57_0 = be.field_a;
             return stackIn_57_0;
           }
-          if (sg.field_h == null) {
+          if (ChatMessage.field_h == null) {
             if (aa.field_q) {
               if (ContextualRuntimeException.b(param1 ^ 15050) <= 30000L) {
-                fh.field_a = jc.field_d;
+                QuickChatParameterType.field_a = jc.field_d;
               } else {
-                fh.field_a = FadingTooltip.field_B;
+                QuickChatParameterType.field_a = FadingTooltip.field_B;
               }
               aa.field_q = false;
               stackIn_65_0 = 249;

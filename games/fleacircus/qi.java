@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class qi {
-    static fh field_b;
+    static QuickChatParameterType field_b;
     static String field_d;
     static String field_e;
     static RgbSprite field_c;
@@ -159,9 +159,9 @@ final class qi {
               if (var3 == 1) {
                 Bzip2Decompressor.decompress(var13, var5_int, param0, var4, 9);
               } else {
-                var7 = se.field_c;
+                var7 = TerrainBackdropSprites.field_c;
                 synchronized (var7) {
-                  se.field_c.decompress((byte) -126, var13, var10);
+                  TerrainBackdropSprites.field_c.decompress((byte) -126, var13, var10);
                 }
               }
               stackIn_21_0 = var6;
@@ -187,6 +187,6 @@ final class qi {
     static {
         field_e = "Service unavailable";
         field_a = "Friends can be added in multiplayer<nbsp>games";
-        field_b = new fh(8, 0, 4, 1);
+        field_b = new QuickChatParameterType(8, 0, 4, 1);
     }
 }

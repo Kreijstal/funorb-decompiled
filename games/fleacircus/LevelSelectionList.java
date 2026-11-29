@@ -32,20 +32,20 @@ final class LevelSelectionList extends MenuControl {
     private RgbSprite field_E;
     private int field_N;
 
-    final static pd playSoundEffect(PcmSample param0, byte param1) {
+    final static SoundEffectPlayback playSoundEffect(PcmSample param0, byte param1) {
         RuntimeException var2 = null;
-        pd stackIn_2_0 = null;
-        pd stackIn_4_0 = null;
+        SoundEffectPlayback stackIn_2_0 = null;
+        SoundEffectPlayback stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == -84) {
-            stackIn_4_0 = sg.a((byte) 20, RawPcmStream.createForPlaybackRate(param0, 100, 96));
+            stackIn_4_0 = ChatMessage.registerSoundEffectPlayback((byte) 20, RawPcmStream.createForPlaybackRate(param0, 100, 96));
             return stackIn_4_0;
           }
-          stackIn_2_0 = (pd) null;
+          stackIn_2_0 = (SoundEffectPlayback) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

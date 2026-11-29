@@ -96,14 +96,14 @@ final class BitPacketBuffer extends PacketBuffer {
         return var5Lifetime1;
     }
 
-    final static void l(int param0) {
+    final static void submitRetainedLoginCredentials(int param0) {
         if (param0 == 255) {
-          DiskCacheWorker.a(UsernameLoginCredentials.field_j, true, PendingBinarySubmission.field_o, (byte) 54);
+          DiskCacheWorker.beginLoginWithCredentials(UsernameLoginCredentials.field_j, true, PendingBinarySubmission.field_o, (byte) 54);
           ud.field_c = true;
           return;
         }
         field_l = (PcmSample) null;
-        DiskCacheWorker.a(UsernameLoginCredentials.field_j, true, PendingBinarySubmission.field_o, (byte) 54);
+        DiskCacheWorker.beginLoginWithCredentials(UsernameLoginCredentials.field_j, true, PendingBinarySubmission.field_o, (byte) 54);
         ud.field_c = true;
     }
 

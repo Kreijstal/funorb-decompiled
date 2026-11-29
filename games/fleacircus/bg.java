@@ -30,7 +30,7 @@ final class bg {
             if (0 > var5) {
               var4 = var4 + IndexedSpriteState.field_f;
             } else {
-              var6 = se.a(3, fb.field_d[var3_int], true);
+              var6 = TerrainBackdropSprites.measureMenuTextWidth(3, fb.field_d[var3_int], true);
               var7 = DiskCacheWorker.field_b - (var6 >> 1);
               var4 = var4 + GrowableIntArray.field_c;
               if (IntrusiveNode.a(var4, StatefulWidgetPainter.field_t + (ge.field_h << 1), var6 + (AccountRequestState.field_c << 1), true, var7 - AccountRequestState.field_c, param0, param1)) {
@@ -61,7 +61,7 @@ final class bg {
           if (11 == HighscoreSubmission.field_t) {
             MenuSelectionInput.clearStaticReferences(64);
           }
-          se.a(DropTargetWidgetContainer.field_I, (byte) 121, EmailLoginCredentials.field_m, WhirlpoolHasher.field_l);
+          TerrainBackdropSprites.drawLoadingProgressDialog(DropTargetWidgetContainer.field_I, (byte) 121, EmailLoginCredentials.field_m, WhirlpoolHasher.field_l);
           be.drawRasterToCanvas(0, param1, (byte) -68, 0);
           if (param0 >= -12) {
             var3 = (AchievementUnlockRequest) null;

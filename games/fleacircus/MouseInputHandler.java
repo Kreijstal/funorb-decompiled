@@ -37,7 +37,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     }
 
     final static void queueLevelProgressUpdate(LevelProgressUpdate param0, int param1, int param2) {
-        sd.field_d.addLast(false, param0);
+        LoginBufferState.field_d.addLast(false, param0);
         if (param1 < 57) {
           return;
         }
@@ -66,7 +66,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (sg.field_i != null) {
+          if (ChatMessage.field_i != null) {
             m.field_a = 0;
             fb.field_b = param0.getX();
             CrossfadingMidiPcmStream.field_s = param0.getY();
@@ -108,7 +108,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
-          if (sg.field_i != null) {
+          if (ChatMessage.field_i != null) {
             m.field_a = 0;
             gd.field_a = param0.getX();
             AccountNameAvailabilityValidator.field_p = param0.getY();
@@ -126,7 +126,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (sg.field_i == null) {
+          if (ChatMessage.field_i == null) {
             return;
           }
           StripedProgressWidget.field_J = 0;
@@ -152,7 +152,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (sg.field_i == null) {
+          if (ChatMessage.field_i == null) {
             return;
           }
           m.field_a = 0;
@@ -181,7 +181,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (sg.field_i == null) {
+          if (ChatMessage.field_i == null) {
             return;
           }
           m.field_a = 0;
@@ -205,7 +205,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseDragged(java.awt.event.MouseEvent param0) {
         try {
-          if (null != sg.field_i) {
+          if (null != ChatMessage.field_i) {
             m.field_a = 0;
             gd.field_a = param0.getX();
             AccountNameAvailabilityValidator.field_p = param0.getY();
@@ -224,7 +224,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (sg.field_i != null) {
+          if (ChatMessage.field_i != null) {
             m.field_a = 0;
             StripedProgressWidget.field_J = 0;
             WeightedLruCache.field_a = true;

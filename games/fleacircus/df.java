@@ -6,7 +6,7 @@ final class df {
     static String field_c;
     static int field_a;
 
-    final static void a(int param0, String param1) {
+    final static void updateTooltipState(int param0, String param1) {
         int stackIn_17_0 = 0;
         RuntimeException stackIn_42_0 = null;
         StringBuilder stackIn_42_1 = null;

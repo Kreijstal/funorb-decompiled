@@ -144,7 +144,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
                   var25Lifetime1 = param1.field_d[var23Lifetime2];
                   var26Lifetime1 = param1.field_v[var23Lifetime2];
                   di.field_a[var23Lifetime2] = (var18 * var26Lifetime1 + (var24Lifetime1 * var12 + var15 * var25Lifetime1) >> 16) + var9;
-                  kl.field_c[var23Lifetime2] = var10 + (var16 * var25Lifetime1 + (var13 * var24Lifetime1 + var26Lifetime1 * var19) >> 16);
+                  TutorialHintText.field_c[var23Lifetime2] = var10 + (var16 * var25Lifetime1 + (var13 * var24Lifetime1 + var26Lifetime1 * var19) >> 16);
                   q.field_a[var23Lifetime2] = var11 + (var14 * var24Lifetime1 - (-(var25Lifetime1 * var17) - var26Lifetime1 * var20) >> 16);
                   var23Lifetime2++;
                   if (var30 != 0) {
@@ -241,7 +241,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               var2_int >= 0) {
               SecondaryNodeHashTable.field_b[ProxyAuthenticationRequiredException.field_f] = ~var2_int;
               ProxyAuthenticationRequiredException.field_f = 127 & ProxyAuthenticationRequiredException.field_f + 1;
-              if (ProxyAuthenticationRequiredException.field_f == sd.field_a) {
+              if (ProxyAuthenticationRequiredException.field_f == LoginBufferState.field_a) {
                 ProxyAuthenticationRequiredException.field_f = -1;
               }
             }
@@ -475,7 +475,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               0 <= var2_int) {
               SecondaryNodeHashTable.field_b[ProxyAuthenticationRequiredException.field_f] = var2_int;
               ProxyAuthenticationRequiredException.field_f = 127 & ProxyAuthenticationRequiredException.field_f + 1;
-              if (ProxyAuthenticationRequiredException.field_f == sd.field_a) {
+              if (ProxyAuthenticationRequiredException.field_f == LoginBufferState.field_a) {
                 ProxyAuthenticationRequiredException.field_f = -1;
               }
             }

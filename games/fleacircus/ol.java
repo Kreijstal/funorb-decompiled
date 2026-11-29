@@ -9,7 +9,7 @@ final class ol {
     static String[] field_b;
     static SpriteToggleButton field_f;
 
-    final static LoginHandshakeValue a(int param0) {
+    final static LoginHandshakeValue createSessionHandshakeValue(int param0) {
         if (param0 >= -98) {
           return (LoginHandshakeValue) null;
         }
@@ -28,7 +28,7 @@ final class ol {
         field_f = null;
     }
 
-    final static SocketConnector a(String param0, int param1, int param2) {
+    final static SocketConnector createProxySocketConnector(String param0, int param1, int param2) {
         ProxySocketConnector var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
@@ -40,7 +40,7 @@ final class ol {
         try {
           if (param1 <= 55) {
             var4 = (String) null;
-            ol.a((String) null, 81, 32);
+            ol.createProxySocketConnector((String) null, 81, 32);
           }
           var3 = new ProxySocketConnector();
           ((SocketConnector) ((Object) var3)).field_a = param0;
@@ -79,7 +79,7 @@ final class ol {
               return true;
             }
             if (param0 != 0) {
-              var6 = fh.field_e;
+              var6 = QuickChatParameterType.field_e;
               var2 = var6;
               for (var3 = 0; var3 < var6.length; var3++) {
                 var4 = var6[var3];

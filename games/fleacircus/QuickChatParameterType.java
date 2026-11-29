@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fh {
+final class QuickChatParameterType {
     int field_c;
     int field_d;
     static LoginProtocolState field_b;
@@ -10,7 +10,7 @@ final class fh {
     static String field_f;
     static char[] field_e;
 
-    final static void a(int param0) {
+    final static void resetLoginDialogState(int param0) {
         SectorCacheStore.field_c = false;
         MouseWheelInput.field_d = false;
         CachedArchiveSource.a((byte) -105, -1);
@@ -33,22 +33,22 @@ final class fh {
         field_b = null;
     }
 
-    fh(int param0, int param1, int param2, int param3) {
+    QuickChatParameterType(int param0, int param1, int param2, int param3) {
         this.field_c = param3;
         this.field_d = param0;
     }
 
-    final static pd startPcmSamplePlayback(byte param0, PcmSample param1, int param2, int param3) {
+    final static SoundEffectPlayback startPcmSamplePlayback(byte param0, PcmSample param1, int param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
-        pd stackIn_1_0 = null;
+        SoundEffectPlayback stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var4_int = -79 % ((25 - param0) / 61);
-          stackIn_1_0 = sg.a((byte) 20, RawPcmStream.createForPlaybackRate(param1, param2, param3));
+          stackIn_1_0 = ChatMessage.registerSoundEffectPlayback((byte) 20, RawPcmStream.createForPlaybackRate(param1, param2, param3));
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -75,17 +75,17 @@ final class fh {
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */
-    final static pd startPcmSamplePlaybackWithIntGuard(int param0, PcmSample param1, int param2, int param3) {
+    final static SoundEffectPlayback startPcmSamplePlaybackWithIntGuard(int param0, PcmSample param1, int param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
-        pd stackIn_1_0 = null;
+        SoundEffectPlayback stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var4_int = -79 % ((25 - param0) / 61);
-          stackIn_1_0 = sg.a((byte) 20, RawPcmStream.createForPlaybackRate(param1, param2, param3));
+          stackIn_1_0 = ChatMessage.registerSoundEffectPlayback((byte) 20, RawPcmStream.createForPlaybackRate(param1, param2, param3));
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

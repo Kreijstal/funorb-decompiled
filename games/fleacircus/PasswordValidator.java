@@ -188,7 +188,7 @@ final class PasswordValidator extends TextFieldValidator {
           var2 = 0;
           var3 = -21 / ((param0 - 22) / 57);
           if (2 == IntrusiveDeque.field_a) {
-            var4_long = lj.correctedCurrentTimeMillis((byte) -48) - sd.field_h;
+            var4_long = lj.correctedCurrentTimeMillis((byte) -48) - LoginBufferState.field_h;
             var2 = (int)((10999L - var4_long) / 1000L);
             if (var2 < 0) {
               var2 = 0;
@@ -245,7 +245,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_39_0 = 3;
             stackIn_39_1 = var7;
             stackIn_40_2 = !(var5 < 0);
-            var8Lifetime1 = se.a(stackIn_39_0, stackIn_39_1, stackIn_40_2);
+            var8Lifetime1 = TerrainBackdropSprites.measureMenuTextWidth(stackIn_39_0, stackIn_39_1, stackIn_40_2);
             var9Lifetime1 = -(var8Lifetime1 >> 1) + DiskCacheWorker.field_b;
             if (var5 >= 0) {
               var1_int = var1_int + GrowableIntArray.field_c;

@@ -4,7 +4,7 @@
 import java.util.*;
 
 final class LoginPacketSupport {
-    static wh field_b;
+    static LoginMethodCookie field_b;
     static BeveledMenuButton field_a;
     static int field_c;
 
@@ -55,16 +55,16 @@ final class LoginPacketSupport {
           ue.field_a[0] = ResizableModalDialog.field_R.nextInt();
           ue.field_a[1] = ResizableModalDialog.field_R.nextInt();
           ue.field_a[2] = (int)(ug.field_a >> 32);
-          sd.field_i.position = 0;
+          LoginBufferState.field_i.position = 0;
           ue.field_a[3] = (int)ug.field_a;
-          sd.field_i.writeInt(ue.field_a[0], (byte) -23);
-          sd.field_i.writeInt(ue.field_a[1], (byte) -100);
-          sd.field_i.writeInt(ue.field_a[2], (byte) -96);
+          LoginBufferState.field_i.writeInt(ue.field_a[0], (byte) -23);
+          LoginBufferState.field_i.writeInt(ue.field_a[1], (byte) -100);
+          LoginBufferState.field_i.writeInt(ue.field_a[2], (byte) -96);
           var5_int = 27 % ((-65 - param1) / 51);
-          sd.field_i.writeInt(ue.field_a[3], (byte) -104);
-          lc.a(sd.field_i, (byte) -113);
-          sd.field_i.writeShort((byte) 99, param3);
-          param2.writeCredentialPayload(sd.field_i, (byte) -100);
+          LoginBufferState.field_i.writeInt(ue.field_a[3], (byte) -104);
+          lc.writeClientRandomSeed(LoginBufferState.field_i, (byte) -113);
+          LoginBufferState.field_i.writeShort((byte) 99, param3);
+          param2.writeCredentialPayload(LoginBufferState.field_i, (byte) -100);
           ud.field_b.position = 0;
           if (param0) {
             ud.field_b.writeByte(-11, 18);
@@ -97,7 +97,7 @@ final class LoginPacketSupport {
           if (null != MusicPatch.field_p) {
             ud.field_b.writePrefixedString(MusicPatch.field_p, (byte) -87);
           }
-          CachedArchiveSource.a(fj.field_c, -111, sd.field_i, ud.field_b, MusicPatchEnvelope.field_k);
+          CachedArchiveSource.a(fj.field_c, -111, LoginBufferState.field_i, ud.field_b, MusicPatchEnvelope.field_k);
           ud.field_b.backpatchShortLength((byte) 119, -var6 + ud.field_b.position);
           SingleChildWidgetContainer.b((byte) 41, -1);
           return;
@@ -148,6 +148,6 @@ final class LoginPacketSupport {
     }
 
     static {
-        field_b = new wh("usename");
+        field_b = new LoginMethodCookie("usename");
     }
 }

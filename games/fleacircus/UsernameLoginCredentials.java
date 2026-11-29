@@ -37,7 +37,7 @@ class UsernameLoginCredentials extends LoginCredentials {
         return DialogMessagePane.field_K - MidiPcmStream.field_M;
     }
 
-    final static void appendBoundedChatHistory(sg param0, byte param1) {
+    final static void appendBoundedChatHistory(ChatMessage param0, byte param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -60,11 +60,11 @@ class UsernameLoginCredentials extends LoginCredentials {
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < qb.field_a; var2_intLifetime1++) {
             if (~param0.field_j == ~BeveledMenuButton.field_H[var2_intLifetime1].field_j) {
-              dupTemp$3 = BeveledMenuButton.field_H[var2_intLifetime1].b(0);
+              dupTemp$3 = BeveledMenuButton.field_H[var2_intLifetime1].getChatHistoryCategory(0);
               ProgressMessageDialog.field_ob[dupTemp$3] = ProgressMessageDialog.field_ob[dupTemp$3] + 1;
             }
           }
-          dupTemp$0 = param0.b(0);
+          dupTemp$0 = param0.getChatHistoryCategory(0);
           ProgressMessageDialog.field_ob[dupTemp$0] = ProgressMessageDialog.field_ob[dupTemp$0] + 1;
           if (param1 >= -27) {
             field_h = (LoginProtocolState) null;
@@ -73,7 +73,7 @@ class UsernameLoginCredentials extends LoginCredentials {
           for (var3 = 0; qb.field_a > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_j == BeveledMenuButton.field_H[var3].field_j) {
-              var4 = BeveledMenuButton.field_H[var3].b(0);
+              var4 = BeveledMenuButton.field_H[var3].getChatHistoryCategory(0);
               if (SecondaryNodeQueue.field_h < ProgressMessageDialog.field_ob[var4]) {
                 ProgressMessageDialog.field_ob[var4] = ProgressMessageDialog.field_ob[var4] - 1;
                 decompiledFrameRemainder0 = false;

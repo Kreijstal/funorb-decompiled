@@ -28,7 +28,7 @@ final class bk {
             return stackIn_5_0;
           }
           var2 = new PalettedBitmapFont(param1, BeveledMenuButton.field_I, b.field_b, NameSuggestionsPanel.field_H, ob.field_a, MouseInputHandler.field_d, ArchiveLoadProgress.field_d);
-          EditableTextField.o(-28210);
+          EditableTextField.clearDecodedSpriteSheetBuffers(-28210);
           stackIn_7_0 = var2;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

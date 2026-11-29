@@ -700,7 +700,7 @@ final class ResourceArchive {
 
     final static void initializeArchiveNetworkServices(int param0, int param1, int param2, int param3, int param4, String param5, int param6, int param7, PlatformTaskDispatcher param8) {
         try {
-          fh.field_g = param5;
+          QuickChatParameterType.field_g = param5;
           FrameTimer.field_d = param1;
           il.field_g = param4;
           ArchiveLoadProgress.field_b = param3;

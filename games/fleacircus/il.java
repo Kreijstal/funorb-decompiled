@@ -12,7 +12,7 @@ final class il {
     static int field_g;
     boolean field_i;
 
-    final static void b(int param0) {
+    final static void drawBenefitsScreenshotPreview(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2_int = 0;
@@ -89,7 +89,7 @@ final class il {
         return uk.b(15000);
     }
 
-    public static void a(int param0) {
+    public static void clearMembershipBenefitsReferences(int param0) {
         field_a = null;
         field_d = null;
         field_c = null;
@@ -105,9 +105,9 @@ final class il {
           return;
         }
         try {
-          param1.addMouseListener(sg.field_i);
-          param1.addMouseMotionListener(sg.field_i);
-          param1.addFocusListener(sg.field_i);
+          param1.addMouseListener(ChatMessage.field_i);
+          param1.addMouseMotionListener(ChatMessage.field_i);
+          param1.addFocusListener(ChatMessage.field_i);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "il.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

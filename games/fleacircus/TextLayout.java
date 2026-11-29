@@ -5,7 +5,7 @@ abstract class TextLayout {
     static ResourceArchive field_a;
     TextLineMetrics[] field_c;
     static int[] field_b;
-    static fh field_d;
+    static QuickChatParameterType field_d;
 
     final int computeJustificationStep(int param0, String param1, int param2, int param3) {
         int var8 = 0;
@@ -190,6 +190,6 @@ abstract class TextLayout {
 
     static {
         field_b = new int[256];
-        field_d = new fh(0, 2, 2, 1);
+        field_d = new QuickChatParameterType(0, 2, 2, 1);
     }
 }

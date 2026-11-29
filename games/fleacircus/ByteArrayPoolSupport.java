@@ -213,24 +213,24 @@ final class ByteArrayPoolSupport {
     final static boolean hasCompleteIncomingPacket(int param0) {
         int var1 = 0;
         int var1Lifetime1;
-        if (pd.field_l == -1) {
+        if (SoundEffectPlayback.field_l == -1) {
           if (!ArchiveProvider.a(1, true)) {
             return false;
           }
-          pd.field_l = AccountRequestState.field_a.readUnsignedByte(false);
+          SoundEffectPlayback.field_l = AccountRequestState.field_a.readUnsignedByte(false);
           AccountRequestState.field_a.position = 0;
         }
-        if (pd.field_l == -2) {
+        if (SoundEffectPlayback.field_l == -2) {
           if (ArchiveProvider.a(2, true)) {
-            pd.field_l = AccountRequestState.field_a.readUnsignedShort((byte) -65);
+            SoundEffectPlayback.field_l = AccountRequestState.field_a.readUnsignedShort((byte) -65);
             AccountRequestState.field_a.position = 0;
             var1 = -114 % ((param0 - 53) / 54);
-            return ArchiveProvider.a(pd.field_l, true);
+            return ArchiveProvider.a(SoundEffectPlayback.field_l, true);
           }
           return false;
         }
         var1Lifetime1 = -114 % ((param0 - 53) / 54);
-        return ArchiveProvider.a(pd.field_l, true);
+        return ArchiveProvider.a(SoundEffectPlayback.field_l, true);
     }
 
     static {

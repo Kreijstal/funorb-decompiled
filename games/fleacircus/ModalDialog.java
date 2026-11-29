@@ -233,7 +233,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           if (param2 <= 0) {
             throw new IllegalArgumentException();
           }
-          if (mc.a(param2, (byte) -124)) {
+          if (mc.hasAtMostOneSetBit(param2, (byte) -124)) {
             stackIn_6_0 = (int)(((long)param1.nextInt() & 4294967295L) * (long)param2 >> 32);
             return stackIn_6_0;
           }
@@ -244,7 +244,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           do {
             var4 = param1.nextInt();
           } while (var4 >= var3_int);
-          stackIn_11_0 = Bzip2State.a(param2, true, var4);
+          stackIn_11_0 = Bzip2State.floorModPositiveDivisor(param2, true, var4);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

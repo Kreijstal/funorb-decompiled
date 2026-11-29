@@ -24,7 +24,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        fh var7 = null;
+        QuickChatParameterType var7 = null;
         int var9 = 0;
         var9 = fleas.field_A ? 1 : 0;
         try {
@@ -44,7 +44,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               this.field_u = new int[var4_int];
               for (var5 = 0; var4_int > var5; var5++) {
                 var6 = param0.readUnsignedShort((byte) -75);
-                var7 = LevelProgressUpdate.a(param2 ^ -22467, var6);
+                var7 = LevelProgressUpdate.lookupQuickChatParameterType(param2 ^ -22467, var6);
                 if (var7 != null) {
                   this.field_u[var5] = var6;
                   array$0 = new int[var7.field_c];
@@ -172,7 +172,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
     final static void snapshotPointerInput(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
-        var1 = sg.field_i;
+        var1 = ChatMessage.field_i;
         synchronized (var1) {
           LoginCredentials.field_f = StripedProgressWidget.field_J;
           m.field_a = m.field_a + 1;

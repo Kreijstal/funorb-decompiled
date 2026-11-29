@@ -126,7 +126,7 @@ final class RichTextLayout extends TextLayout {
           return;
         }
         try {
-          DelayedInboundPacket.field_i = kl.a(252, param0, "commonui", "jagex_logo_grey");
+          DelayedInboundPacket.field_i = TutorialHintText.loadFirstBitmapSpriteByName(252, param0, "commonui", "jagex_logo_grey");
           SoundCache.field_h = ArchiveLoadProgress.loadBitmapSpriteFramesByName("button", "commonui", param0, 61);
           GameMenuController.field_h = bg.loadNamedBitmapSpriteFrames("validation", param0, (byte) 7, "commonui");
           nb.field_c = (BitmapFont) ((Object) LevelProgressRequest.loadAlphaBitmapFontByName(param0, param1, "commonui", "arezzo12", (byte) 82));

@@ -18,9 +18,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         if (null != WeightedCacheEntry.field_t) {
           return null;
         }
-        if (sd.field_j != null &&
-          this != sd.field_j) {
-          return sd.field_j.getCodeBase();
+        if (LoginBufferState.field_j != null &&
+          this != LoginBufferState.field_j) {
+          return LoginBufferState.field_j.getCodeBase();
         }
         return super.getCodeBase();
     }
@@ -38,9 +38,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_2_0 = null;
             return (java.applet.AppletContext) (stackIn_2_0);
           }
-          if (null != sd.field_j &&
-            this != sd.field_j) {
-            stackIn_10_0 = sd.field_j.getAppletContext();
+          if (null != LoginBufferState.field_j &&
+            this != LoginBufferState.field_j) {
+            stackIn_10_0 = LoginBufferState.field_j.getAppletContext();
             return stackIn_10_0;
           }
           stackIn_12_0 = super.getAppletContext();
@@ -67,8 +67,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             }
             NanoFrameTimer.field_l = true;
           }
-          if (sd.field_j != null) {
-            sd.field_j.destroy();
+          if (LoginBufferState.field_j != null) {
+            LoginBufferState.field_j.destroy();
           }
           try {
             this.disposeClient((byte) -61);
@@ -201,7 +201,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          sd.field_g = true;
+          LoginBufferState.field_g = true;
           RichTextLayout.field_e = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -260,16 +260,16 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             if (WeightedCacheEntry.field_t != null) {
               var2 = WeightedCacheEntry.field_t;
               if (var5 != 0) {
-                if (sd.field_j != null) {
-                  var2 = sd.field_j;
+                if (LoginBufferState.field_j != null) {
+                  var2 = LoginBufferState.field_j;
                   var2 = pf.field_c;
                 } else {
                   var2 = pf.field_c;
                 }
               }
             } else {
-              if (sd.field_j != null) {
-                var2 = sd.field_j;
+              if (LoginBufferState.field_j != null) {
+                var2 = LoginBufferState.field_j;
                 if (var5 != 0) {
                   var2 = pf.field_c;
                 }
@@ -296,7 +296,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ol.field_e.addFocusListener((java.awt.event.FocusListener) (this));
           ol.field_e.requestFocus();
           DelayedInboundPacket.field_k = true;
-          sd.field_g = true;
+          LoginBufferState.field_g = true;
           RichTextLayout.field_e = true;
           ContextualRuntimeException.field_h = false;
           CachedArchiveSource.field_z = lj.correctedCurrentTimeMillis((byte) -127);
@@ -395,7 +395,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          sd.field_g = false;
+          LoginBufferState.field_g = false;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -411,7 +411,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setTooltipAnchor(int param0, int param1, int param2) {
         try {
           RecentAwardUnlock.field_r = param2;
           ArchiveIndex.field_a = param1;
@@ -663,8 +663,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               }
               if (decompiledFrameRemainder3) {
                 var1 = pf.field_c;
-                if (sd.field_j != null) {
-                  var1 = sd.field_j;
+                if (LoginBufferState.field_j != null) {
+                  var1 = LoginBufferState.field_j;
                 }
                 var2_ref = PlatformTaskDispatcher.field_b;
                 if (var2_ref != null) {
@@ -761,9 +761,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_2_0 = null;
             return (String) (stackIn_2_0);
           }
-          if (sd.field_j != null &&
-            sd.field_j != this) {
-            stackIn_8_0 = sd.field_j.getParameter(param0);
+          if (LoginBufferState.field_j != null &&
+            LoginBufferState.field_j != this) {
+            stackIn_8_0 = LoginBufferState.field_j.getParameter(param0);
             return stackIn_8_0;
           }
           stackIn_10_0 = super.getParameter(param0);
@@ -793,9 +793,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_4_0 = null;
             return (java.net.URL) (stackIn_4_0);
           }
-          if (null != sd.field_j &&
-            this != sd.field_j) {
-            stackIn_10_0 = sd.field_j.getDocumentBase();
+          if (null != LoginBufferState.field_j &&
+            this != LoginBufferState.field_j) {
+            stackIn_10_0 = LoginBufferState.field_j.getDocumentBase();
             return stackIn_10_0;
           }
           stackIn_12_0 = super.getDocumentBase();
@@ -875,7 +875,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           var6 = this;
           synchronized (var6) {
-            DelayedInboundPacket.field_k = sd.field_g;
+            DelayedInboundPacket.field_k = LoginBufferState.field_g;
           }
           this.updateClient(21434);
           return;
@@ -940,7 +940,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          sd.field_j = param0;
+          LoginBufferState.field_j = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -335,7 +335,7 @@ final class GameMenuController {
         var4 = 164;
         var5 = 110;
         this.drawMenuPreviewSprite(2, AccountRequestState.field_e);
-        RegistrationAgreementPane.drawNineSliceFrame(var5 - pd.field_k[0].field_r, pd.field_k, 91, var4 - pd.field_k[0].field_x, pd.field_k[6].field_r + (pd.field_k[0].field_r + 80) - 8, 312 - (-pd.field_k[0].field_x - pd.field_k[2].field_x));
+        RegistrationAgreementPane.drawNineSliceFrame(var5 - SoundEffectPlayback.field_k[0].field_r, SoundEffectPlayback.field_k, 91, var4 - SoundEffectPlayback.field_k[0].field_x, SoundEffectPlayback.field_k[6].field_r + (SoundEffectPlayback.field_k[0].field_r + 80) - 8, 312 - (-SoundEffectPlayback.field_k[0].field_x - SoundEffectPlayback.field_k[2].field_x));
         if (!param0) {
           stackIn_5_0 = LevelDefinition.field_b;
         } else {
@@ -545,7 +545,7 @@ final class GameMenuController {
                   this.drawGuestProgressNotice(2758);
                 } else {
                   if (this.field_i == 7) {
-                    LoginProtocolState.c(param0 ^ -110);
+                    LoginProtocolState.drawMembershipBenefitsScreen(param0 ^ -110);
                     return;
                   }
                   if (8 != this.field_i) {
@@ -670,7 +670,7 @@ final class GameMenuController {
         var9.drawCentred(ResourceArchive.field_c.field_z[ResourceArchive.field_c.field_x], var4 + var6Lifetime1 / 2, var5, 1, -1);
         if (var2 != 0) {
           var5 = var5 + (var9.field_N + 15);
-          var9.drawCentred(ModalDialog.substituteIndexedPlaceholders(kl.field_b, new String[]{Integer.toString((int) var8.field_f)}, true), var4 + var6Lifetime1 / 2, var5, 1, -1);
+          var9.drawCentred(ModalDialog.substituteIndexedPlaceholders(TutorialHintText.field_b, new String[]{Integer.toString((int) var8.field_f)}, true), var4 + var6Lifetime1 / 2, var5, 1, -1);
           var5 = var5 + var9.field_N;
           var9.drawCentred(ModalDialog.substituteIndexedPlaceholders(fleas.field_H, new String[]{Integer.toString((int) var8.field_e)}, true), var4 + var6Lifetime1 / 2, var5, 1, -1);
         } else {
@@ -874,7 +874,7 @@ final class GameMenuController {
                               lg.a(-99, 256);
                             }
                             if (this.field_b.isLeftPressed(96)) {
-                              nc.a((byte) -102);
+                              nc.decreaseMusicVolume((byte) -102);
                             }
                             if (this.field_b.isRightPressed(-23670)) {
                               DualLinkNode.a((byte) 93);
@@ -1090,7 +1090,7 @@ final class GameMenuController {
                             FireworkBurst.decreaseSoundEffectVolume(-9340);
                           }
                           if (this.field_b.isRightPressed(-23670)) {
-                            ContextualRuntimeException.a(-32);
+                            ContextualRuntimeException.increaseSoundEffectVolume(-32);
                           }
                           if (this.field_b.isPointerHeld(false)) {
                             ModalDialogHost.field_G.updateSliderDrag(103);
@@ -1372,7 +1372,7 @@ final class GameMenuController {
         }
         stackIn_6_0 = ((19 & PacketBuffer.field_j) >>> 4 != 0) ? 0 : 1;
         var3Lifetime1 = stackIn_6_0;
-        var4 = (PacketBuffer.field_j >>> 5) % se.field_a.length;
+        var4 = (PacketBuffer.field_j >>> 5) % TerrainBackdropSprites.field_a.length;
         if (param0 > -82) {
           discarded$0 = this.getMenuOptionRight(-42, 28);
         }
@@ -1472,7 +1472,7 @@ final class GameMenuController {
                   stackIn_27_1 = 31;
                 }
                 ((RgbSprite) (Object) stackIn_26_0[stackIn_27_1]).draw(95, 3 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][6]);
-                LevelProgressUpdate.a(var4, -121, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][7] + 3, 95);
+                LevelProgressUpdate.drawShadedTerrainTilePreview(var4, -121, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][7] + 3, 95);
               }
             }
           }

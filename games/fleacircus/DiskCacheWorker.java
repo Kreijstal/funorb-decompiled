@@ -58,11 +58,11 @@ final class DiskCacheWorker implements Runnable {
             return;
           }
           if (MarkerSliderPainter.field_k >= 10) {
-            if (wh.b(27415)) {
+            if (LoginMethodCookie.hasStartupLogoFinished(27415)) {
               if (HighscoreSubmission.field_t != 0) {
                 bg.drawStartupProgressFrame((byte) -66, param0);
               } else {
-                pd.a(param1, false, 0);
+                SoundEffectPlayback.drawDialogOverlay(param1, false, 0);
                 be.drawRasterToCanvas(0, param0, (byte) -61, 0);
               }
             } else {
@@ -76,7 +76,7 @@ final class DiskCacheWorker implements Runnable {
               var3_int = 1;
               RichTextLayout.field_e = false;
             }
-            se.drawStartupProgressBar(hl.d((byte) -85), AgeValidator.field_p, Bzip2State.a(-1917), var3_int != 0, (byte) -81);
+            TerrainBackdropSprites.drawStartupProgressBar(hl.d((byte) -85), AgeValidator.field_p, Bzip2State.a(-1917), var3_int != 0, (byte) -81);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -473,7 +473,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void a(String param0, boolean param1, String param2, byte param3) {
+    final static void beginLoginWithCredentials(String param0, boolean param1, String param2, byte param3) {
         try {
           if (param3 <= 26) {
             field_b = 37;

@@ -125,7 +125,7 @@ final class FireworkParticle {
             return stackIn_2_0;
           }
           if (DelayedInboundPacket.decodeSpriteSheetFromArchive(param0, param2 ^ 11872, param1, param3)) {
-            stackIn_7_0 = kl.a(-88);
+            stackIn_7_0 = TutorialHintText.takeFirstDecodedIndexedSprite(-88);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;

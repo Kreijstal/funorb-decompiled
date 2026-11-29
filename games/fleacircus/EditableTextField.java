@@ -40,7 +40,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static void o(int param0) {
+    final static void clearDecodedSpriteSheetBuffers(int param0) {
         NameSuggestionsPanel.field_H = null;
         ArchiveLoadProgress.field_d = (byte[][]) null;
         if (param0 != -28210) {

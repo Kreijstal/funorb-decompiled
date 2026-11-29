@@ -4,7 +4,7 @@
 final class SecondaryNodeQueue {
     static IntrusiveDeque field_e;
     private DualLinkNode field_c;
-    static wh field_a;
+    static LoginMethodCookie field_a;
     static int field_b;
     private DualLinkNode field_g;
     static PcmSample field_d;
@@ -226,7 +226,7 @@ final class SecondaryNodeQueue {
     static {
         field_e = new IntrusiveDeque();
         field_b = 0;
-        field_a = new wh("");
+        field_a = new LoginMethodCookie("");
         field_f = "Waiting for graphics";
     }
 }

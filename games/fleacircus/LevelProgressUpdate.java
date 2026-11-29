@@ -24,26 +24,26 @@ final class LevelProgressUpdate extends IntrusiveNode {
         field_k = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void drawShadedTerrainTilePreview(int param0, int param1, int param2, int param3) {
         SoftwareRasterizer.saveClip(TriangleMesh.field_R);
         int var4 = param3;
         int var5 = param2;
         int var6 = 26 % ((-63 - param1) / 50);
         SoftwareRasterizer.setClip(var4, var5, 16 + var4, 16 + var5);
-        se.field_a[param0].drawWithIntensity(-4, -4, 128);
+        TerrainBackdropSprites.field_a[param0].drawWithIntensity(-4, -4, 128);
         SoftwareRasterizer.restoreClip(TriangleMesh.field_R);
     }
 
-    final static fh a(int param0, int param1) {
+    final static QuickChatParameterType lookupQuickChatParameterType(int param0, int param1) {
         int var3 = 0;
-        fh[] var2;
+        QuickChatParameterType[] var2;
         int var4;
-        fh[] var5;
+        QuickChatParameterType[] var5;
         var4 = fleas.field_A ? 1 : 0;
         if (param0 != -22471) {
           field_l = (AccountRequestState) null;
         }
-        var5 = al.b(true);
+        var5 = al.getQuickChatParameterTypes(true);
         var2 = var5;
         for (var3 = 0; var3 < var5.length; var3++) {
           if (var5[var3].field_d == param1) {

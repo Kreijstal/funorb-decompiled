@@ -4,7 +4,7 @@
 abstract class LoginCredentials {
     static String field_g;
     static SecondaryNodeHashTable field_c;
-    static fh field_a;
+    static QuickChatParameterType field_a;
     static PcmSample field_e;
     static int field_f;
     static int field_b;
@@ -31,7 +31,7 @@ abstract class LoginCredentials {
     static {
         field_z = "kc.L(";
         field_g = "Password: ";
-        field_a = new fh(14, 0, 4, 1);
+        field_a = new QuickChatParameterType(14, 0, 4, 1);
         field_f = 0;
         field_b = 0;
     }

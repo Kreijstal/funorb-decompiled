@@ -7,7 +7,7 @@ final class tg {
     static boolean field_g;
     static int field_d;
     static double[] field_c;
-    static fh field_f;
+    static QuickChatParameterType field_f;
     static boolean field_j;
     static String field_a;
     static long field_k;
@@ -77,6 +77,6 @@ final class tg {
           field_c[var0] = Math.cos(3.141592653589793 * (double)var0 / 32768.0);
         }
         field_a = "Fullscreen mode was cancelled after a delay of 10 seconds. If you were unable to accept fullscreen mode during this time, there may be a problem with your configuration. You could try restarting your browser and trying again.";
-        field_f = new fh(11, 0, 1, 2);
+        field_f = new QuickChatParameterType(11, 0, 1, 2);
     }
 }

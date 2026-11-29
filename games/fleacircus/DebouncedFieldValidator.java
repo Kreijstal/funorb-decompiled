@@ -3,7 +3,7 @@
  */
 abstract class DebouncedFieldValidator implements FieldValidator {
     static String field_a;
-    static fh field_b;
+    static QuickChatParameterType field_b;
     static int field_f;
     static int field_g;
     static boolean[] field_i;
@@ -70,7 +70,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         field_a = "Player";
         field_g = 200;
         field_f = -1;
-        field_b = new fh(13, 0, 1, 0);
+        field_b = new QuickChatParameterType(13, 0, 1, 0);
         field_d = "<%0>Blue Switches:<%1> Removes yellow barrier tiles from the level.";
     }
 }

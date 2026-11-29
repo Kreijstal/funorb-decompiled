@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sd {
+final class LoginBufferState {
     static IndexedSprite field_e;
     static PacketBuffer field_i;
     static RgbSprite field_c;
@@ -13,7 +13,7 @@ final class sd {
     static long field_h;
     static IntrusiveDeque field_d;
 
-    public static void a(int param0) {
+    public static void clearLoginBufferState(int param0) {
         field_i = null;
         field_e = null;
         field_d = null;
@@ -21,7 +21,7 @@ final class sd {
         field_b = null;
         field_j = null;
         if (param0 != 9330) {
-          sd.clearStaticReferences((byte) -123);
+          LoginBufferState.clearStaticReferences((byte) -123);
         }
     }
 

@@ -25,7 +25,7 @@ final class tb {
         CharSequence var8 = null;
         var7 = fleas.field_A ? 1 : 0;
         try {
-          if (ResourceArchive.field_k != fh.field_b) {
+          if (ResourceArchive.field_k != QuickChatParameterType.field_b) {
             return false;
           }
           var2_long = lj.correctedCurrentTimeMillis((byte) -83);
@@ -35,9 +35,9 @@ final class tb {
             if (var4_ref_ha != null &&
               var4_ref_ha.field_q < var2_long) {
               var4_ref_ha.unlink(-1);
-              pd.field_l = var4_ref_ha.field_r.length;
+              SoundEffectPlayback.field_l = var4_ref_ha.field_r.length;
               AccountRequestState.field_a.position = 0;
-              for (var5_int = 0; pd.field_l > var5_int; var5_int++) {
+              for (var5_int = 0; SoundEffectPlayback.field_l > var5_int; var5_int++) {
                 AccountRequestState.field_a.payload[var5_int] = var4_ref_ha.field_r[var5_int];
               }
               IntrusiveNodeHashTable.field_j = EmailLoginCredentials.field_k;
@@ -59,7 +59,7 @@ final class tb {
               }
               il.field_h = AccountRequestState.field_a.readCipheredUnsignedByte((byte) 47);
               AccountRequestState.field_a.position = 0;
-              pd.field_l = param1[il.field_h];
+              SoundEffectPlayback.field_l = param1[il.field_h];
             }
             if (!ByteArrayPoolSupport.hasCompleteIncomingPacket(-9)) {
               return false;
@@ -79,8 +79,8 @@ final class tb {
                 var4 = 0;
               }
             }
-            var5 = new DelayedInboundPacket((long)var4 + var2_long, il.field_h, new byte[pd.field_l]);
-            for (var6 = 0; pd.field_l > var6; var6++) {
+            var5 = new DelayedInboundPacket((long)var4 + var2_long, il.field_h, new byte[SoundEffectPlayback.field_l]);
+            for (var6 = 0; SoundEffectPlayback.field_l > var6; var6++) {
               var5.field_r[var6] = AccountRequestState.field_a.payload[var6];
             }
             ImageProducerRasterBuffer.field_n.addLast(false, var5);

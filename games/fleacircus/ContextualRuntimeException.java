@@ -30,13 +30,13 @@ final class ContextualRuntimeException extends RuntimeException {
 
     final static int[] a(byte param0) {
         if (param0 > -109) {
-          ContextualRuntimeException.a(7);
+          ContextualRuntimeException.increaseSoundEffectVolume(7);
           return new int[8];
         }
         return new int[8];
     }
 
-    final static void a(int param0) {
+    final static void increaseSoundEffectVolume(int param0) {
         int var1 = 0;
         if (224 <= ByteArrayPoolSupport.field_d) {
           AwardListRequest.setSoundEffectVolume(true, 256);

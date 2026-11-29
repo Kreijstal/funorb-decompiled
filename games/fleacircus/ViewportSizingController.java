@@ -214,7 +214,7 @@ final class ViewportSizingController {
           var10 = -124 % ((param5 - 37) / 55);
           var9 = new HighscoreSubmission(param1, param3, param4, param2, param0, param8, param7);
           MenuControl.field_j.addLast(false, var9);
-          s.writeHighscoreSubmission(-4471, param6, var9);
+          GameSubmissionPackets.writeHighscoreSubmission(-4471, param6, var9);
           stackIn_1_0 = var9;
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

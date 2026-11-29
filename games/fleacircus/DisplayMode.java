@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DisplayMode {
-    static fh field_h;
+    static QuickChatParameterType field_h;
     int field_a;
     int field_j;
     int field_i;
@@ -108,7 +108,7 @@ final class DisplayMode {
     static {
         field_e = new MusicTrack[3];
         field_f = "At the bottom of the screen, there are counters showing how many fleas are currently in the level, and how many you need to save. On some levels, you must save all the fleas; on other levels, only some must be saved.";
-        field_h = new fh(7, 0, 1, 1);
+        field_h = new QuickChatParameterType(7, 0, 1, 1);
         field_d = new int[40];
     }
 }

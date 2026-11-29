@@ -8,7 +8,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     boolean field_r;
     static String field_u;
     volatile boolean field_q;
-    static fh field_t;
+    static QuickChatParameterType field_t;
 
     abstract int getProgressPercent(int param0);
 
@@ -24,7 +24,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     abstract byte[] getData(int param0);
 
-    final static CoverageBitmapFont a(int param0, int param1, int param2, ResourceArchive param3, ResourceArchive param4) {
+    final static CoverageBitmapFont loadAlphaBitmapFontById(int param0, int param1, int param2, ResourceArchive param3, ResourceArchive param4) {
         RuntimeException var5 = null;
         CoverageBitmapFont stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -40,7 +40,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           if (!DelayedInboundPacket.decodeSpriteSheetFromArchive(param4, -32180, param2, param0)) {
             return null;
           }
-          stackIn_6_0 = pd.a(param3.getFile(param2, (byte) 122, param0), true);
+          stackIn_6_0 = SoundEffectPlayback.buildDecodedAlphaBitmapFont(param3.getFile(param2, (byte) 122, param0), true);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -69,6 +69,6 @@ abstract class ArchiveRequest extends DualLinkNode {
     static {
         field_w = new LoginProtocolState();
         field_u = "<%0>Balloons & landing pad:<%1> will carry one flea upwards until it reaches the landing pad. On its way, it will not affect anything and will pass in front of any obstacles. One use only.";
-        field_t = new fh(10, 2, 2, 0);
+        field_t = new QuickChatParameterType(10, 2, 2, 0);
     }
 }

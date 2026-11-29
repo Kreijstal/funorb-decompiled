@@ -11,7 +11,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     private int field_A;
     static String field_v;
     private byte[] field_i;
-    static fh field_h;
+    static QuickChatParameterType field_h;
     static volatile long field_z;
     private int field_e;
     private byte[] field_u;
@@ -28,7 +28,7 @@ final class CachedArchiveSource extends ArchiveProvider {
 
     final static void a(byte param0, int param1) {
         if (param0 != -105) {
-          field_h = (fh) null;
+          field_h = (QuickChatParameterType) null;
         }
         cl.field_b = param1;
     }
@@ -610,6 +610,6 @@ final class CachedArchiveSource extends ArchiveProvider {
     static {
         field_v = "Type your email address again to make sure it's correct";
         field_z = 0L;
-        field_h = new fh(4, 1, 1, 1);
+        field_h = new QuickChatParameterType(4, 1, 1, 1);
     }
 }

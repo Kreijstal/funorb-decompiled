@@ -44,7 +44,7 @@ final class mc {
         return false;
     }
 
-    final static boolean a(int param0, byte param1) {
+    final static boolean hasAtMostOneSetBit(int param0, byte param1) {
         if (param1 == -124) {
           return (-param0 & param0) == param0 ? true : false;
         }

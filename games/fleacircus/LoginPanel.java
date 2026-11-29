@@ -267,7 +267,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        wh var9 = null;
+        LoginMethodCookie var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {
@@ -318,7 +318,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_N.field_p = (ComponentLayout) ((Object) var6);
           }
           if (this.field_N != null) {
-            this.field_N.field_m = se.field_f;
+            this.field_N.field_m = TerrainBackdropSprites.field_f;
           }
           if (!this.field_P) {
             if (this.field_K) {
@@ -335,7 +335,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (this.field_O != null) {
             this.field_z = this.field_z + (var7.textHeight(this.field_O, this.field_u - 40, var7.field_H) + 5);
           }
-          var8 = se.field_e;
+          var8 = TerrainBackdropSprites.field_e;
           var9 = ByteStorage.readRememberedLoginMethod(true, BoundedRandomAccessFile.getApplet((byte) -107));
           if (LabeledWidgetContainer.field_F != var9) {
             if (LoginPacketSupport.field_b == var9) {

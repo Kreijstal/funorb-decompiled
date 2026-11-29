@@ -32,7 +32,7 @@ final class MusicPatchEnvelope {
         field_k = null;
     }
 
-    final static void a(byte param0, int param1, int param2, int param3) {
+    final static void drawTerrainBackdropTile(byte param0, int param1, int param2, int param3) {
         if (param0 != 88) {
           field_h = (ResourceArchive) null;
         }
@@ -40,7 +40,7 @@ final class MusicPatchEnvelope {
         int var4 = param1 * 16;
         int var5 = 16 * param3;
         SoftwareRasterizer.setClip(var4, var5, var4 + 16, var5 + 16);
-        se.field_a[param2].drawOpaque(0, 0);
+        TerrainBackdropSprites.field_a[param2].drawOpaque(0, 0);
         SoftwareRasterizer.restoreClip(TriangleMesh.field_R);
     }
 

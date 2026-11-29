@@ -13,7 +13,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     static long field_P;
     private boolean field_E;
     static String[] field_N;
-    static wh field_F;
+    static LoginMethodCookie field_F;
 
     LabeledWidgetContainer(int param0, int param1, int param2, int param3, UiComponent param4, boolean param5, int param6, int param7, BitmapFont param8, int param9, String param10) {
         super(param0, param1, param2, param3, (ComponentLayout) null, (WidgetEventListener) null);
@@ -116,7 +116,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           if (param1 == 960240129) {
             return;
           }
-          field_F = (wh) null;
+          field_F = (LoginMethodCookie) null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -224,6 +224,6 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         field_O = 40;
         field_N = new String[]{null, "To store your progress, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and score, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue."};
         field_K = new LoginPacketSupport();
-        field_F = new wh("email");
+        field_F = new LoginMethodCookie("email");
     }
 }

@@ -162,7 +162,7 @@ final class TriangleMesh {
         var5 = fleas.field_A ? 1 : 0;
         try {
           MarkerSliderPainter.field_g = MarkerSliderPainter.field_g + 65536;
-          while (a.a(ByteStorage.field_b, MarkerSliderPainter.field_g, (byte) -17) >= 65536) {
+          while (a.multiplyFixedPoint16(ByteStorage.field_b, MarkerSliderPainter.field_g, (byte) -17) >= 65536) {
             MarkerSliderPainter.field_g = MarkerSliderPainter.field_g - ByteStorage.field_b;
             SecondaryNodeQueue.field_b = SecondaryNodeQueue.field_b + 1;
           }

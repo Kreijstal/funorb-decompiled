@@ -11,7 +11,7 @@ final class a {
     static String field_h;
     static String field_c;
 
-    final static int a(int param0, int param1, byte param2) {
+    final static int multiplyFixedPoint16(int param0, int param1, byte param2) {
         int var5 = 27 / ((param2 - 22) / 37);
         int var3 = param1 >> 16;
         int var4 = 65535 & param1;
@@ -20,7 +20,7 @@ final class a {
         return var3 * param0 + var6 * var4 + (var4 * var7 >> 16);
     }
 
-    public static void a(byte param0) {
+    public static void clearAppletDrawingReferences(byte param0) {
         if (param0 >= 118) {
           field_d = null;
           field_e = null;
@@ -32,7 +32,7 @@ final class a {
           field_g = null;
           return;
         }
-        a.a(1, -121, (byte) -67);
+        a.multiplyFixedPoint16(1, -121, (byte) -67);
         field_d = null;
         field_e = null;
         field_b = null;

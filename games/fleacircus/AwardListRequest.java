@@ -89,31 +89,31 @@ final class AwardListRequest extends IntrusiveNode {
     }
 
     final static void setSoundEffectVolume(boolean param0, int param1) {
-        pd var2 = null;
+        SoundEffectPlayback var2 = null;
         int var3 = 0;
         boolean stackIn_15_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
-        pd var2Lifetime1;
+        SoundEffectPlayback var2Lifetime1;
         var3 = fleas.field_A ? 1 : 0;
         try {
           ByteArrayPoolSupport.field_d = param1;
           if (!param0) {
             AwardListRequest.generateSineToneSample(17, 35, -72);
           }
-          var2 = (pd) (bk.field_d.beginForward((byte) 47));
+          var2 = (SoundEffectPlayback) (bk.field_d.beginForward((byte) 47));
           while (var2 != null) {
             if (!var2.field_n.isLinked((byte) -54)) {
               var2.unlink(-1);
             } else {
               var2.field_m.setVolume(ByteArrayPoolSupport.field_d * var2.field_j + 128 >> 8);
             }
-            var2 = (pd) (bk.field_d.nextForward((byte) -105));
+            var2 = (SoundEffectPlayback) (bk.field_d.nextForward((byte) -105));
           }
           if (jc.field_c == null) {
             return;
           }
-          var2Lifetime1 = (pd) (jc.field_c.beginForward((byte) 47));
+          var2Lifetime1 = (SoundEffectPlayback) (jc.field_c.beginForward((byte) 47));
           while (var2Lifetime1 != null) {
             stackIn_15_0 = var2Lifetime1.field_n.isLinked((byte) -54);
             if (stackIn_15_0) {
@@ -121,7 +121,7 @@ final class AwardListRequest extends IntrusiveNode {
             } else {
               var2Lifetime1.unlink(-1);
             }
-            var2Lifetime1 = (pd) (jc.field_c.nextForward((byte) -105));
+            var2Lifetime1 = (SoundEffectPlayback) (jc.field_c.nextForward((byte) -105));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

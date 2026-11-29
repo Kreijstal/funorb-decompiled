@@ -10,7 +10,7 @@ final class IntHashTable {
     static char[][] field_c;
 
     final static void openLoginDialog(boolean param0, boolean param1, String param2, int param3) {
-        fh.a(-55);
+        QuickChatParameterType.resetLoginDialogState(-55);
         if (param3 != -22175) {
           return;
         }

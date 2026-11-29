@@ -21,7 +21,7 @@ final class lg {
         int var4 = 16 * param3 - 4;
         int var5 = 16 * param1 - 4;
         SoftwareRasterizer.setClip(var4, var5, var4 + 16, var5 + 16);
-        se.field_a[param2].drawWithIntensity(param0, -4, 128);
+        TerrainBackdropSprites.field_a[param2].drawWithIntensity(param0, -4, 128);
         SoftwareRasterizer.restoreClip(TriangleMesh.field_R);
     }
 
@@ -53,9 +53,9 @@ final class lg {
         }
     }
 
-    final static void a(sg param0, int param1) {
+    final static void a(ChatMessage param0, int param1) {
         int var2_int = 0;
-        sg var3 = null;
+        ChatMessage var3 = null;
         int var4 = 0;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;

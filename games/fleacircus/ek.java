@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ek {
-    static fh field_a;
+    static QuickChatParameterType field_a;
     static RgbSprite field_c;
     static int[] field_d;
     static int[] field_b;
@@ -174,12 +174,12 @@ final class ek {
         if (param0 != 10) {
           return;
         }
-        sg.field_a = RankingRequest.field_p[param1];
+        ChatMessage.field_a = RankingRequest.field_p[param1];
         AccountServiceResult.field_a = sa.field_c[param1];
     }
 
     static {
-        field_a = new fh(15, 0, 1, 0);
+        field_a = new QuickChatParameterType(15, 0, 1, 0);
         field_d = new int[]{0, 1, 3, 7, 15, 31, 63, 127, 255, 511, 1023, 2047, 4095, 8191, 16383, 32767, 65535, 131071, 262143, 524287, 1048575, 2097151, 4194303, 8388607, 16777215, 33554431, 67108863, 134217727, 268435455, 536870911, 1073741823, 2147483647, -1};
         field_b = new int[10];
     }

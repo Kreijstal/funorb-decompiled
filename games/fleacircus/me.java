@@ -147,7 +147,7 @@ final class me implements ComponentLayout {
           }
           var2[var3] = new RgbSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[var3], b.field_b[var3], NameSuggestionsPanel.field_H[var3], ob.field_a[var3], var6);
         }
-        EditableTextField.o(-28210);
+        EditableTextField.clearDecodedSpriteSheetBuffers(-28210);
         return var2;
     }
 

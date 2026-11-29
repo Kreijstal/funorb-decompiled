@@ -243,7 +243,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static boolean d(int param0) {
+    final static boolean isSavedProgressReady(int param0) {
         boolean stackIn_9_0 = false;
         if (param0 >= -79) {
           field_j = (MusicTrack) null;
@@ -413,10 +413,10 @@ final class BufferedSocket implements Runnable {
         RuntimeException var2 = null;
         var3 = fleas.field_A ? 1 : 0;
         try {
-          var4 = (LevelProgressUpdate) (sd.field_d.beginForward((byte) 47));
+          var4 = (LevelProgressUpdate) (LoginBufferState.field_d.beginForward((byte) 47));
           while (var4 != null) {
             qb.writeLevelProgressUpdate(param0, (byte) 90, var4);
-            var4 = (LevelProgressUpdate) (sd.field_d.nextForward((byte) -105));
+            var4 = (LevelProgressUpdate) (LoginBufferState.field_d.nextForward((byte) -105));
           }
           var5 = (LevelProgressRequest) (StripedProgressWidget.field_O.beginForward((byte) 47));
           if (param1 != -1115925337) {

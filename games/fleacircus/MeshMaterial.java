@@ -6,7 +6,7 @@ final class MeshMaterial {
     static String field_b;
 
     final static void showConnectionLostNotice(int param0) {
-        fh.a(-55);
+        QuickChatParameterType.resetLoginDialogState(-55);
         if (param0 != -17634) {
           return;
         }

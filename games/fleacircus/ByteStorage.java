@@ -79,17 +79,17 @@ abstract class ByteStorage {
 
     abstract void setBytes(int param0, byte[] param1);
 
-    final static wh readRememberedLoginMethod(boolean param0, java.applet.Applet param1) {
+    final static LoginMethodCookie readRememberedLoginMethod(boolean param0, java.applet.Applet param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
-        wh[] var3 = null;
+        LoginMethodCookie[] var3 = null;
         int var4 = 0;
-        wh var5 = null;
+        LoginMethodCookie var5 = null;
         int var6 = 0;
         java.awt.Component var7 = null;
-        wh stackIn_6_0 = null;
-        wh stackIn_11_0 = null;
-        wh stackIn_14_0 = null;
+        LoginMethodCookie stackIn_6_0 = null;
+        LoginMethodCookie stackIn_11_0 = null;
+        LoginMethodCookie stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -113,7 +113,7 @@ abstract class ByteStorage {
               return stackIn_14_0;
             }
             var5 = var3[var4];
-            if (!var5.a((byte) -38, var2)) {
+            if (!var5.matchesLoginMethod((byte) -38, var2)) {
               var4++;
               continue;
             }

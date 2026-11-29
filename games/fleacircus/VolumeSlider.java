@@ -39,7 +39,7 @@ final class VolumeSlider extends MenuControl {
 
     final static boolean b(byte param0) {
         int var1 = -14 % ((param0 - 73) / 47);
-        if (sg.field_h == null) {
+        if (ChatMessage.field_h == null) {
           return false;
         }
         if (ResourceArchive.field_k.b(0)) {

@@ -305,9 +305,9 @@ final class BufferedRandomAccessFile {
         if (param0 != -28354) {
           return;
         }
-        if (sg.field_h != null) {
-          sg.field_h.close(param0 ^ -28354);
-          sg.field_h = null;
+        if (ChatMessage.field_h != null) {
+          ChatMessage.field_h.close(param0 ^ -28354);
+          ChatMessage.field_h = null;
         }
     }
 

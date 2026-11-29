@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sg {
+final class ChatMessage {
     private String field_m;
     String field_l;
     static RgbSprite field_f;
@@ -16,21 +16,21 @@ final class sg {
     private long field_g;
     static BufferedSocket field_h;
 
-    final static pd a(byte param0, RawPcmStream param1) {
-        pd var2 = null;
+    final static SoundEffectPlayback registerSoundEffectPlayback(byte param0, RawPcmStream param1) {
+        SoundEffectPlayback var2 = null;
         RuntimeException var2_ref = null;
-        pd stackIn_2_0 = null;
-        pd stackIn_4_0 = null;
+        SoundEffectPlayback stackIn_2_0 = null;
+        SoundEffectPlayback stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 20) {
-            stackIn_2_0 = (pd) null;
+            stackIn_2_0 = (SoundEffectPlayback) null;
             return stackIn_2_0;
           }
-          var2 = new pd(param1, param1);
+          var2 = new SoundEffectPlayback(param1, param1);
           bk.field_d.addLast(false, var2);
           qg.field_f.addChildStream(param1);
           stackIn_4_0 = var2;
@@ -49,7 +49,7 @@ final class sg {
         }
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAllowedNameCharacter(char param0, byte param1) {
         char[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -70,7 +70,7 @@ final class sg {
           var2 = MidiPcmStream.field_m;
           var3 = 0;
           if (param1 != -95) {
-            sg.a(false, -117);
+            ChatMessage.readIncomingChatMessage(false, -117);
           }
           while (var2.length > var3) {
             var4 = var2[var3];
@@ -101,7 +101,7 @@ final class sg {
         }
     }
 
-    final static sg a(boolean param0, int param1) {
+    final static ChatMessage readIncomingChatMessage(boolean param0, int param1) {
         boolean stackIn_3_0 = false;
         int stackIn_9_0 = 0;
         int[] stackIn_24_0 = null;
@@ -166,10 +166,10 @@ final class sg {
           SecondaryNodeDeque.field_d = AlphaWidgetContainer.readHuffmanCompressedText(var8, 0, 80);
           l.field_c = null;
         }
-        return new sg(param0);
+        return new ChatMessage(param0);
     }
 
-    final int b(int param0) {
+    final int getChatHistoryCategory(int param0) {
         if (!this.field_k && (this.field_j != 2 ||
           0 >= this.field_d)) {
           if (jc.field_b == this.field_g) {
@@ -182,7 +182,7 @@ final class sg {
           if (param0 == 0) {
             return 0;
           }
-          this.b(53);
+          this.getChatHistoryCategory(53);
           return 0;
         }
         return 2;
@@ -192,13 +192,13 @@ final class sg {
         field_i = null;
         field_f = null;
         if (param0 != -3) {
-          sg.clearStaticReferences(-59);
+          ChatMessage.clearStaticReferences(-59);
         }
         field_h = null;
         field_a = null;
     }
 
-    private sg(boolean param0) {
+    private ChatMessage(boolean param0) {
         if (!param0) {
           this.field_c = null;
         } else {

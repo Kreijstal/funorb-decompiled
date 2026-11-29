@@ -82,7 +82,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           }
           try {
             if (lc.field_r == 0) {
-              FireworkBurst.field_a = mh.field_x.requestDirectSocket(il.field_g, (byte) 32, fh.field_g);
+              FireworkBurst.field_a = mh.field_x.requestDirectSocket(il.field_g, (byte) 32, QuickChatParameterType.field_g);
               lc.field_r = lc.field_r + 1;
             }
             if (lc.field_r == 1) {
@@ -235,7 +235,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             var3_int = param0.length;
             this.field_K = new String[var3_int];
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
-              this.field_K[var4_int] = al.a((CharSequence) ((Object) param0[var4_int]), (byte) 111).replace(' ', ' ');
+              this.field_K[var4_int] = al.formatCanonicalDisplayName((CharSequence) ((Object) param0[var4_int]), (byte) 111).replace(' ', ' ');
             }
             var4 = new me(ug.field_e, 0, 1);
             this.field_M = new InteractiveWidget[var3_int + 1];

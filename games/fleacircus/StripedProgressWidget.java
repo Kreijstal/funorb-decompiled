@@ -15,7 +15,7 @@ final class StripedProgressWidget extends UiComponent {
     static BeveledMenuButton field_D;
     static volatile int field_J;
     private int field_G;
-    static fh field_A;
+    static QuickChatParameterType field_A;
     private RgbSprite field_M;
     static BitmapFont field_Q;
     boolean field_H;
@@ -213,7 +213,7 @@ final class StripedProgressWidget extends UiComponent {
           }
           if (var3 == 0 &&
             2 == IntrusiveDeque.field_a) {
-            var4 = -sd.field_h + lj.correctedCurrentTimeMillis((byte) -38);
+            var4 = -LoginBufferState.field_h + lj.correctedCurrentTimeMillis((byte) -38);
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (var6 <= 0) {
               pf.a(5, 1, true);
@@ -281,7 +281,7 @@ final class StripedProgressWidget extends UiComponent {
           TextHotspotBounds.saveRasterStateAndIntersectClip((byte) -52, var5_int - this.field_P.field_w, param3 + this.field_P.field_w, param1 + this.field_j, param1);
           var6 = -this.field_B + param3;
           if (param2 != 0) {
-            field_A = (fh) null;
+            field_A = (QuickChatParameterType) null;
           }
           while (var5_int > var6) {
             param0.draw(var6, param1);
@@ -389,6 +389,6 @@ final class StripedProgressWidget extends UiComponent {
     static {
         field_O = new IntrusiveDeque();
         field_J = 0;
-        field_A = new fh(6, 0, 4, 2);
+        field_A = new QuickChatParameterType(6, 0, 4, 2);
     }
 }

@@ -778,7 +778,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime116 = AlphaWidgetContainer.a(0, "TRAPDOOR_TIP");
           if (null != var2Lifetime116) {
-            wh.field_c = ab.decodeCp1252Bytes(0, var2Lifetime116);
+            LoginMethodCookie.field_c = ab.decodeCp1252Bytes(0, var2Lifetime116);
           }
           var2Lifetime117 = AlphaWidgetContainer.a(0, "WATER_TIP");
           if (var2Lifetime117 != null) {
@@ -802,7 +802,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime122 = AlphaWidgetContainer.a(0, "EXIT_TIP");
           if (var2Lifetime122 != null) {
-            fh.field_f = ab.decodeCp1252Bytes(0, var2Lifetime122);
+            QuickChatParameterType.field_f = ab.decodeCp1252Bytes(0, var2Lifetime122);
           }
           var2Lifetime123 = AlphaWidgetContainer.a(0, "RECESSED_WALL_TIP");
           if (var2Lifetime123 != null) {
@@ -842,63 +842,63 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime132 = AlphaWidgetContainer.a(0, "TUTORIAL_TEXT,0");
           if (var2Lifetime132 != null) {
-            kl.field_a[0] = ab.decodeCp1252Bytes(0, var2Lifetime132);
+            TutorialHintText.field_a[0] = ab.decodeCp1252Bytes(0, var2Lifetime132);
           }
           var2Lifetime133 = AlphaWidgetContainer.a(0, "TUTORIAL_TEXT,1");
           if (var2Lifetime133 != null) {
-            kl.field_a[1] = ab.decodeCp1252Bytes(0, var2Lifetime133);
+            TutorialHintText.field_a[1] = ab.decodeCp1252Bytes(0, var2Lifetime133);
           }
           var2Lifetime134 = AlphaWidgetContainer.a(0, "TUTORIAL_TEXT,2");
           if (var2Lifetime134 != null) {
-            kl.field_a[2] = ab.decodeCp1252Bytes(0, var2Lifetime134);
+            TutorialHintText.field_a[2] = ab.decodeCp1252Bytes(0, var2Lifetime134);
           }
           var2Lifetime135 = AlphaWidgetContainer.a(0, "TUTORIAL_TEXT,3");
           if (null != var2Lifetime135) {
-            kl.field_a[3] = ab.decodeCp1252Bytes(0, var2Lifetime135);
+            TutorialHintText.field_a[3] = ab.decodeCp1252Bytes(0, var2Lifetime135);
           }
           var2Lifetime136 = AlphaWidgetContainer.a(0, "TUTORIAL_TEXT,4");
           if (var2Lifetime136 != null) {
-            kl.field_a[4] = ab.decodeCp1252Bytes(0, var2Lifetime136);
+            TutorialHintText.field_a[4] = ab.decodeCp1252Bytes(0, var2Lifetime136);
           }
           var2Lifetime137 = AlphaWidgetContainer.a(0, "TUTORIAL_TEXT,5");
           if (var2Lifetime137 != null) {
-            kl.field_a[5] = ab.decodeCp1252Bytes(0, var2Lifetime137);
+            TutorialHintText.field_a[5] = ab.decodeCp1252Bytes(0, var2Lifetime137);
           }
           var2Lifetime138 = AlphaWidgetContainer.a(0, "TUTORIAL_TEXT,6");
           if (var2Lifetime138 != null) {
-            kl.field_a[6] = ab.decodeCp1252Bytes(0, var2Lifetime138);
+            TutorialHintText.field_a[6] = ab.decodeCp1252Bytes(0, var2Lifetime138);
           }
           var2Lifetime139 = AlphaWidgetContainer.a(0, "TUTORIAL_TEXT,7");
           if (null != var2Lifetime139) {
-            kl.field_a[7] = ab.decodeCp1252Bytes(0, var2Lifetime139);
+            TutorialHintText.field_a[7] = ab.decodeCp1252Bytes(0, var2Lifetime139);
           }
           var2Lifetime140 = AlphaWidgetContainer.a(0, "TUTORIAL_TEXT,8");
           if (var2Lifetime140 != null) {
-            kl.field_a[8] = ab.decodeCp1252Bytes(0, var2Lifetime140);
+            TutorialHintText.field_a[8] = ab.decodeCp1252Bytes(0, var2Lifetime140);
           }
           var2Lifetime141 = AlphaWidgetContainer.a(0, "TUTORIAL_TEXT,9");
           if (null != var2Lifetime141) {
-            kl.field_a[9] = ab.decodeCp1252Bytes(0, var2Lifetime141);
+            TutorialHintText.field_a[9] = ab.decodeCp1252Bytes(0, var2Lifetime141);
           }
           var2Lifetime142 = AlphaWidgetContainer.a(0, "TUTORIAL_TEXT,10");
           if (var2Lifetime142 != null) {
-            kl.field_a[10] = ab.decodeCp1252Bytes(0, var2Lifetime142);
+            TutorialHintText.field_a[10] = ab.decodeCp1252Bytes(0, var2Lifetime142);
           }
           var2Lifetime143 = AlphaWidgetContainer.a(0, "TUTORIAL_TEXT,11");
           if (var2Lifetime143 != null) {
-            kl.field_a[11] = ab.decodeCp1252Bytes(0, var2Lifetime143);
+            TutorialHintText.field_a[11] = ab.decodeCp1252Bytes(0, var2Lifetime143);
           }
           var2Lifetime144 = AlphaWidgetContainer.a(0, "TUTORIAL_TEXT,12");
           if (var2Lifetime144 != null) {
-            kl.field_a[12] = ab.decodeCp1252Bytes(0, var2Lifetime144);
+            TutorialHintText.field_a[12] = ab.decodeCp1252Bytes(0, var2Lifetime144);
           }
           var2Lifetime145 = AlphaWidgetContainer.a(0, "TUTORIAL_TEXT,13");
           if (null != var2Lifetime145) {
-            kl.field_a[13] = ab.decodeCp1252Bytes(0, var2Lifetime145);
+            TutorialHintText.field_a[13] = ab.decodeCp1252Bytes(0, var2Lifetime145);
           }
           var2Lifetime146 = AlphaWidgetContainer.a(0, "TUTORIAL_TEXT,14");
           if (var2Lifetime146 != null) {
-            kl.field_a[14] = ab.decodeCp1252Bytes(0, var2Lifetime146);
+            TutorialHintText.field_a[14] = ab.decodeCp1252Bytes(0, var2Lifetime146);
           }
           var2Lifetime147 = AlphaWidgetContainer.a(0, "NEW_GAME");
           if (null != var2Lifetime147) {
@@ -1006,7 +1006,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime173 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_3_5");
           if (var2Lifetime173 != null) {
-            kl.field_d = ab.decodeCp1252Bytes(0, var2Lifetime173);
+            TutorialHintText.field_d = ab.decodeCp1252Bytes(0, var2Lifetime173);
           }
           var2Lifetime174 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_3_6");
           if (null != var2Lifetime174) {
@@ -1135,7 +1135,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime205 = AlphaWidgetContainer.a(0, "LABEL_FLEAINFO_LEVELSELECT");
           if (var2Lifetime205 != null) {
-            kl.field_b = ab.decodeCp1252Bytes(0, var2Lifetime205);
+            TutorialHintText.field_b = ab.decodeCp1252Bytes(0, var2Lifetime205);
           }
           var2Lifetime206 = AlphaWidgetContainer.a(0, "LABEL_MUSTSAVE");
           if (var2Lifetime206 != null) {
@@ -1151,7 +1151,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime209 = AlphaWidgetContainer.a(0, "LABEL_SCORE_THIS_LEVEL");
           if (null != var2Lifetime209) {
-            pd.field_i = ab.decodeCp1252Bytes(0, var2Lifetime209);
+            SoundEffectPlayback.field_i = ab.decodeCp1252Bytes(0, var2Lifetime209);
           }
           var2Lifetime210 = AlphaWidgetContainer.a(0, "BONUS");
           if (null != var2Lifetime210) {

@@ -7,7 +7,7 @@ final class PcmOutputWorker implements Runnable {
     volatile boolean field_h;
     PlatformTaskDispatcher field_f;
     volatile boolean field_g;
-    static fh field_b;
+    static QuickChatParameterType field_b;
     volatile AudioOutput[] field_c;
     static String field_d;
     static String field_e;
@@ -273,7 +273,7 @@ final class PcmOutputWorker implements Runnable {
     }
 
     static {
-        field_b = new fh(1, 2, 2, 0);
+        field_b = new QuickChatParameterType(1, 2, 2, 0);
         field_d = "Hints (1/2)";
         field_e = "Unfortunately there was a focus problem while setting fullscreen mode. You could try disabling any multiple monitor drivers or window enhancements, if you have any enabled, or try a different resolution.";
         field_a = "Start new levels";

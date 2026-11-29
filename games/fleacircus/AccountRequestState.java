@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AccountRequestState {
-    static fh field_d;
+    static QuickChatParameterType field_d;
     static MusicTrack field_b;
     static int field_c;
     static int field_e;
@@ -40,6 +40,6 @@ final class AccountRequestState {
     }
 
     static {
-        field_d = new fh(2, 4, 4, 0);
+        field_d = new QuickChatParameterType(2, 4, 4, 0);
     }
 }

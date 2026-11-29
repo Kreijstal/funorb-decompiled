@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class se {
+final class TerrainBackdropSprites {
     static RgbSprite[] field_a;
     static GzipDecompressor field_c;
     static String field_e;
@@ -9,7 +9,7 @@ final class se {
     static boolean[] field_d;
     static int field_b;
 
-    final static int a(int param0, String param1, boolean param2) {
+    final static int measureMenuTextWidth(int param0, String param1, boolean param2) {
         RuntimeException var3 = null;
         int stackIn_4_0 = 0;
         int stackIn_6_0 = 0;
@@ -41,7 +41,7 @@ final class se {
         }
     }
 
-    final static void a(String param0, byte param1, boolean param2, float param3) {
+    final static void drawLoadingProgressDialog(String param0, byte param1, boolean param2, float param3) {
         if (param1 < 108) {
           return;
         }
@@ -58,7 +58,7 @@ final class se {
         }
     }
 
-    final static void a(int param0) {
+    final static void handleLevelProgressResponse(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -87,7 +87,7 @@ final class se {
               BufferedRandomAccessFile.c(-28354);
               return;
             }
-            var5_int = -var10.position + pd.field_l;
+            var5_int = -var10.position + SoundEffectPlayback.field_l;
             var12 = var4_ref_fi.field_m;
             var11 = var12;
             var6 = var11;
@@ -103,11 +103,11 @@ final class se {
           }
           if (var2 == 1) {
             var4 = var10.readSignedSmart(255);
-            var5 = (LevelProgressUpdate) (sd.field_d.beginForward((byte) 47));
+            var5 = (LevelProgressUpdate) (LoginBufferState.field_d.beginForward((byte) 47));
             while (var5 != null) {
               if (var5.field_i != var3 ||
                 var5.field_m != var4) {
-                var5 = (LevelProgressUpdate) (sd.field_d.nextForward((byte) -105));
+                var5 = (LevelProgressUpdate) (LoginBufferState.field_d.nextForward((byte) -105));
                 continue;
               }
               break;

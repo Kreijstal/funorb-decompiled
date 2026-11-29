@@ -309,7 +309,7 @@ class UiComponent extends IntrusiveNode {
                   if (param1 < 38) {
                     return false;
                   }
-                  df.a(0, this.getTooltipText(4));
+                  df.updateTooltipState(0, this.getTooltipText(4));
                   return param2;
                 }
               }
@@ -343,7 +343,7 @@ class UiComponent extends IntrusiveNode {
                     if (param1 < 38) {
                       return false;
                     }
-                    df.a(0, this.getTooltipText(4));
+                    df.updateTooltipState(0, this.getTooltipText(4));
                     return param2;
                   }
                 }
@@ -353,7 +353,7 @@ class UiComponent extends IntrusiveNode {
                 if (param1 < 38) {
                   return false;
                 }
-                df.a(0, this.getTooltipText(4));
+                df.updateTooltipState(0, this.getTooltipText(4));
                 return param2;
               }
               if (SpriteGeometry.field_u == 0) {
@@ -361,7 +361,7 @@ class UiComponent extends IntrusiveNode {
                 if (param1 < 38) {
                   return false;
                 }
-                df.a(0, this.getTooltipText(4));
+                df.updateTooltipState(0, this.getTooltipText(4));
                 return param2;
               }
               this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, LoginCredentials.field_b, param0);
@@ -381,7 +381,7 @@ class UiComponent extends IntrusiveNode {
               if (param1 < 38) {
                 return false;
               }
-              df.a(0, this.getTooltipText(4));
+              df.updateTooltipState(0, this.getTooltipText(4));
               return param2;
             }
             if (ProxySocketConnector.field_r != 0) {
@@ -396,7 +396,7 @@ class UiComponent extends IntrusiveNode {
                 if (param1 < 38) {
                   return false;
                 }
-                df.a(0, this.getTooltipText(4));
+                df.updateTooltipState(0, this.getTooltipText(4));
                 return param2;
               }
               this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, LoginCredentials.field_b, param0);
@@ -415,7 +415,7 @@ class UiComponent extends IntrusiveNode {
                 if (param1 < 38) {
                   return false;
                 }
-                df.a(0, this.getTooltipText(4));
+                df.updateTooltipState(0, this.getTooltipText(4));
                 return param2;
               }
             }
@@ -425,7 +425,7 @@ class UiComponent extends IntrusiveNode {
         if (param1 < 38) {
           return false;
         }
-        df.a(0, this.getTooltipText(4));
+        df.updateTooltipState(0, this.getTooltipText(4));
         return param2;
     }
 
@@ -435,7 +435,7 @@ class UiComponent extends IntrusiveNode {
         }
     }
 
-    final static RgbSprite h(int param0) {
+    final static RgbSprite takeFirstDecodedRgbSprite(int param0) {
         int var1;
         byte[] var2;
         int[] var3;
@@ -456,7 +456,7 @@ class UiComponent extends IntrusiveNode {
           break;
         }
         var4 = new RgbSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[0], b.field_b[0], NameSuggestionsPanel.field_H[0], ob.field_a[0], var3);
-        EditableTextField.o(-28210);
+        EditableTextField.clearDecodedSpriteSheetBuffers(-28210);
         if (param0 > 75) {
           return var4;
         }
@@ -607,7 +607,7 @@ class UiComponent extends IntrusiveNode {
           }
           break;
         }
-        var5 = oe.a(param0 ^ 19007);
+        var5 = oe.getActiveTooltipText(param0 ^ 19007);
         if (var5 != null) {
           DisplayNameSelectionPanel.field_M.drawTooltip(param0 + 13421772, aa.field_t, var5, DebouncedFieldValidator.field_f);
         }
@@ -655,7 +655,7 @@ class UiComponent extends IntrusiveNode {
         int var4Lifetime2;
         int var4Lifetime3;
         if (param1 > -15) {
-          UiComponent.h(111);
+          UiComponent.takeFirstDecodedRgbSprite(111);
           if (!this.isFocused(1)) {
             var4 = param2;
             if (80 != var4) {

@@ -86,9 +86,9 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
           Throwable decompiledCaughtException = null;
           IOException var2 = null;
           boolean decompiledFrameRemainder0 = true;
-          if (sg.field_h != null) {
+          if (ChatMessage.field_h != null) {
             if (0 <= param1) {
-              decompiledFrameRemainder0 = (ResourceArchive.field_k == fh.field_b);
+              decompiledFrameRemainder0 = (ResourceArchive.field_k == QuickChatParameterType.field_b);
               if ((decompiledFrameRemainder0) && (ud.field_b.position == 0 &&
                 lj.correctedCurrentTimeMillis((byte) -116) > WidgetTheme.field_n + 10000L)) {
                 ud.field_b.writeCipheredByte(8, param1);
@@ -102,7 +102,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
             if (decompiledFrameRemainder0) {
               if (ud.field_b.position > 0) {
                 try {
-                  sg.field_h.enqueueWrite((byte) -97, ud.field_b.position, 0, ud.field_b.payload);
+                  ChatMessage.field_h.enqueueWrite((byte) -97, ud.field_b.position, 0, ud.field_b.payload);
                   WidgetTheme.field_n = lj.correctedCurrentTimeMillis((byte) -82);
                 } catch (java.io.IOException decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;

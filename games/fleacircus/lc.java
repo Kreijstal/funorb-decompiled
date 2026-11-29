@@ -11,7 +11,7 @@ class lc extends DualLinkNode {
     static RgbSprite field_t;
     static int field_u;
 
-    final static void a(PacketBuffer param0, byte param1) {
+    final static void writeClientRandomSeed(PacketBuffer param0, byte param1) {
         try {
           int var4 = 0;
           byte[] var2 = null;
@@ -84,7 +84,7 @@ class lc extends DualLinkNode {
     lc() {
     }
 
-    final static String f(int param0) {
+    final static String getLoginPasswordText(int param0) {
         if (MenuControl.field_f == WeightedCacheEntry.field_v) {
           return UsernameLoginCredentials.field_j;
         }
@@ -104,7 +104,7 @@ class lc extends DualLinkNode {
         field_v = null;
     }
 
-    final static BinaryBitmapFont a(byte[] param0, boolean param1) {
+    final static BinaryBitmapFont buildDecodedBinaryBitmapFont(byte[] param0, boolean param1) {
         BinaryBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;
@@ -119,9 +119,9 @@ class lc extends DualLinkNode {
             return (BinaryBitmapFont) (stackIn_2_0);
           }
           var2 = new BinaryBitmapFont(param0, BeveledMenuButton.field_I, b.field_b, NameSuggestionsPanel.field_H, ob.field_a, ArchiveLoadProgress.field_d);
-          EditableTextField.o(-28210);
+          EditableTextField.clearDecodedSpriteSheetBuffers(-28210);
           if (param1) {
-            lc.f(105);
+            lc.getLoginPasswordText(105);
           }
           stackIn_6_0 = var2;
           return stackIn_6_0;

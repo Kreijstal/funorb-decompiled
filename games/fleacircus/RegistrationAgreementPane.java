@@ -27,7 +27,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
         try {
           if (param4 == this.field_G) {
-            BitPacketBuffer.l(255);
+            BitPacketBuffer.submitRetainedLoginCredentials(255);
             this.field_F.closeDialog(-22645);
           }
         } catch (RuntimeException runtimeException) {

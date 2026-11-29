@@ -84,7 +84,7 @@ final class nc {
         }
     }
 
-    final static void a(byte param0) {
+    final static void decreaseMusicVolume(byte param0) {
         int var2 = 0;
         int var1 = -126 / ((-26 - param0) / 54);
         if (CrossfadingMidiPcmStream.field_D <= 32) {

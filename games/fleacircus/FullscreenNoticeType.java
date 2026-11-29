@@ -7,7 +7,7 @@ final class FullscreenNoticeType {
     static MeshMaterial[] field_a;
     static String field_b;
 
-    final static RgbSprite[] b(int param0) {
+    final static RgbSprite[] buildDecodedRgbOrArgbSprites(int param0) {
         int var2 = 0;
         int var6_int = 0;
         int var7 = 0;
@@ -47,7 +47,7 @@ final class FullscreenNoticeType {
         if (param0 >= -127) {
           field_a = (MeshMaterial[]) null;
         }
-        EditableTextField.o(-28210);
+        EditableTextField.clearDecodedSpriteSheetBuffers(-28210);
         return var1;
     }
 
@@ -184,7 +184,7 @@ final class FullscreenNoticeType {
           if (LevelBackgroundSprites.field_c[fleas.field_E].length <= tj.field_a) {
             var1_int = LevelBackgroundSprites.field_c[fleas.field_E].length - 1;
           }
-          var2 = var1_int * se.field_a.length / AwardListRequest.field_m[fleas.field_E].length;
+          var2 = var1_int * TerrainBackdropSprites.field_a.length / AwardListRequest.field_m[fleas.field_E].length;
           var8 = LevelBackgroundSprites.field_c[fleas.field_E][var1_int];
           var8.draw(0, 0);
           DualLinkNode.a(111);
@@ -197,7 +197,7 @@ final class FullscreenNoticeType {
                   lg.a(-4, var4, var2, var3);
                 }
               } else {
-                MusicPatchEnvelope.a((byte) 88, var3, var2, var4);
+                MusicPatchEnvelope.drawTerrainBackdropTile((byte) 88, var3, var2, var4);
               }
               if (var7 != 0) {
                 QuickChatPhraseDefinition.field_t[var7].draw(16 * var3 - 4, 16 * var4 - 4);
@@ -228,7 +228,7 @@ final class FullscreenNoticeType {
                   QuickChatPhraseDefinition.field_t[var7Lifetime1 + 36].draw(16 * var3Lifetime1 - 4, -4 + 16 * var4Lifetime1);
                 }
               } else {
-                MusicPatchEnvelope.a((byte) 88, var3Lifetime1, var2, var4Lifetime1);
+                MusicPatchEnvelope.drawTerrainBackdropTile((byte) 88, var3Lifetime1, var2, var4Lifetime1);
               }
             }
           }
@@ -271,7 +271,7 @@ final class FullscreenNoticeType {
               if (var13_int == 2) {
                 SoftwareRasterizer.saveClip(TriangleMesh.field_R);
                 SoftwareRasterizer.setClip(4 + var11, var12_int + 4, 4 + var11 + 16, var12_int + 20);
-                se.field_a[var2].drawAdditive(0, 0, 64);
+                TerrainBackdropSprites.field_a[var2].drawAdditive(0, 0, 64);
                 SoftwareRasterizer.restoreClip(TriangleMesh.field_R);
               }
             }
@@ -357,7 +357,7 @@ final class FullscreenNoticeType {
           var12 = ModalDialog.substituteIndexedPlaceholders(fb.field_f, new String[]{Integer.toString(DiskArchiveRequest.field_z), Integer.toString((int) AwardListRequest.field_m[fleas.field_E][var1_int].field_f)}, true);
           var13 = ModalDialog.substituteIndexedPlaceholders(ViewportSizingController.field_s, new String[]{Integer.toString(MenuSelectionInput.field_f), Integer.toString((int) AwardListRequest.field_m[fleas.field_E][var1_int].field_e)}, true);
           var14 = ModalDialog.substituteIndexedPlaceholders(SocketConnector.field_h, new String[]{Integer.toString(MenuControl.field_b)}, true);
-          var15 = ModalDialog.substituteIndexedPlaceholders(pd.field_i, new String[]{Integer.toString(RichTextLayout.field_f ^ MenuControl.field_p.field_b)}, true);
+          var15 = ModalDialog.substituteIndexedPlaceholders(SoundEffectPlayback.field_i, new String[]{Integer.toString(RichTextLayout.field_f ^ MenuControl.field_p.field_b)}, true);
           var16 = ve.field_d;
           var17 = 3 + (int)(1.5 * (double)var16.field_H);
           var18 = 0;
@@ -552,14 +552,14 @@ final class FullscreenNoticeType {
 
     final static LoginHandshakeValue createAccountNameHandshakeValue(int param0) {
         if (param0 != 64) {
-          FullscreenNoticeType.b(-31);
+          FullscreenNoticeType.buildDecodedRgbOrArgbSprites(-31);
         }
-        String var1 = vi.b((byte) -55);
+        String var1 = vi.getAccountServiceIdentifier((byte) -55);
         if (var1 != null &&
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
-        return new LoginHandshakeValue(vi.b((byte) -55), GrowableIntArray.a(param0 - 5999));
+        return new LoginHandshakeValue(vi.getAccountServiceIdentifier((byte) -55), GrowableIntArray.a(param0 - 5999));
     }
 
     static {

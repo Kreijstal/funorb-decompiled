@@ -188,7 +188,7 @@ final class vi {
           return (char)var2;
         }
         if (var2 < 160) {
-          var4 = fh.field_e[var2 - 128];
+          var4 = QuickChatParameterType.field_e[var2 - 128];
           if (var4 == 0) {
             var4 = 63;
           }
@@ -198,7 +198,7 @@ final class vi {
         return (char)var2;
     }
 
-    final static String b(byte param0) {
+    final static String getAccountServiceIdentifier(byte param0) {
         if (WeightedCacheEntry.field_v == MenuControl.field_f) {
           return WeightedLruCache.field_e;
         }
@@ -225,7 +225,7 @@ final class vi {
     final static void c(byte param0) {
         CachedArchiveSource.a((byte) -105, 17);
         if (param0 >= -77) {
-          vi.b((byte) -17);
+          vi.getAccountServiceIdentifier((byte) -17);
         }
     }
 

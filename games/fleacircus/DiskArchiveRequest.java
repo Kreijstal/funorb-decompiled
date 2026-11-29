@@ -116,18 +116,18 @@ final class DiskArchiveRequest extends ArchiveRequest {
     final static boolean j(int param0) {
         if (param0 != 32391) {
           DiskArchiveRequest.a(1, 113);
-          if (null == sg.field_h) {
+          if (null == ChatMessage.field_h) {
             return false;
           }
-          if (fh.field_b == ResourceArchive.field_k) {
+          if (QuickChatParameterType.field_b == ResourceArchive.field_k) {
             return true;
           }
           return false;
         }
-        if (null == sg.field_h) {
+        if (null == ChatMessage.field_h) {
           return false;
         }
-        if (fh.field_b == ResourceArchive.field_k) {
+        if (QuickChatParameterType.field_b == ResourceArchive.field_k) {
           return true;
         }
         return false;

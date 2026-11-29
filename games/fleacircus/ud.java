@@ -132,14 +132,14 @@ final class ud {
             stackIn_13_2 = null;
             stackIn_13_3 = tb.field_d.getCodeBase();
             stackIn_13_4 = new StringBuilder().append("clienterror.ws?c=").append(SecondaryNodeDequeIterator.field_a).append("&u=");
-            if (s.field_b == null) {
+            if (GameSubmissionPackets.field_b == null) {
               stackIn_14_1 = null;
               stackIn_14_2 = null;
               stackIn_14_5 = "" + ArchiveLoadProgress.field_c;
             } else {
               stackIn_14_1 = null;
               stackIn_14_2 = null;
-              stackIn_14_5 = s.field_b;
+              stackIn_14_5 = GameSubmissionPackets.field_b;
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_13_0).requestUrlStream(new java.net.URL(stackIn_13_3, ((StringBuilder) (Object) stackIn_13_4).append(stackIn_14_5).append("&v1=").append(PlatformTaskDispatcher.field_r).append("&v2=").append(PlatformTaskDispatcher.field_n).append("&e=").append(var10).toString()), -34);
             while (0 == var4.status) {
@@ -202,10 +202,10 @@ final class ud {
         try {
           var7 = MatchingFieldValidator.field_p;
           var8 = var7;
-          sd.field_f = var8.stringWidth(DualLinkNode.field_i[12]);
+          LoginBufferState.field_f = var8.stringWidth(DualLinkNode.field_i[12]);
           var2 = var8.stringWidth(DualLinkNode.field_i[13]);
-          if (var2 > sd.field_f) {
-            sd.field_f = var2;
+          if (var2 > LoginBufferState.field_f) {
+            LoginBufferState.field_f = var2;
           }
           ContextualRuntimeException.field_g = new RgbSprite[b.field_d.length];
           AccountCreationResultPanel.field_tb = new RgbSprite[b.field_d.length];

@@ -34,17 +34,17 @@ final class oe {
         try {
           if (param2 >= 0 &&
             param1 >= 0) {
-            var3_int = param1 * se.field_a.length / AwardListRequest.field_m[fleas.field_E].length;
+            var3_int = param1 * TerrainBackdropSprites.field_a.length / AwardListRequest.field_m[fleas.field_E].length;
             var13 = AwardListRequest.field_m[param2][param1].field_c;
             LevelBackgroundSprites.field_c[param2][param1].draw(0, 0);
             for (var5 = 39; var5 >= 0; var5--) {
               for (var6 = 20; var6 >= 0; var6--) {
                 var7 = var13[var5][var6];
                 if (var7 == 2) {
-                  MusicPatchEnvelope.a((byte) 88, var5, var3_int, var6);
+                  MusicPatchEnvelope.drawTerrainBackdropTile((byte) 88, var5, var3_int, var6);
                 } else {
                   if (var7 == 7) {
-                    MusicPatchEnvelope.a((byte) 88, var5, var3_int, var6);
+                    MusicPatchEnvelope.drawTerrainBackdropTile((byte) 88, var5, var3_int, var6);
                   } else {
                     if (var7 == 18) {
                       lg.a(-4, var6, var3_int, var5);
@@ -60,10 +60,10 @@ final class oe {
               for (var6Lifetime1 = 20; var6Lifetime1 >= 0; var6Lifetime1--) {
                 var7Lifetime1 = var13[var5Lifetime1][var6Lifetime1];
                 if (var7Lifetime1 == 2) {
-                  MusicPatchEnvelope.a((byte) 88, var5Lifetime1, var3_int, var6Lifetime1);
+                  MusicPatchEnvelope.drawTerrainBackdropTile((byte) 88, var5Lifetime1, var3_int, var6Lifetime1);
                 } else {
                   if (var7Lifetime1 == 7) {
-                    MusicPatchEnvelope.a((byte) 88, var5Lifetime1, var3_int, var6Lifetime1);
+                    MusicPatchEnvelope.drawTerrainBackdropTile((byte) 88, var5Lifetime1, var3_int, var6Lifetime1);
                   } else {
                     if (var7Lifetime1 != 0) {
                       QuickChatPhraseDefinition.field_t[36 + var7Lifetime1].draw(var5Lifetime1 * 16 - 4, 16 * var6Lifetime1 - 4);
@@ -94,17 +94,17 @@ final class oe {
         }
     }
 
-    final static String a(int param0) {
+    final static String getActiveTooltipText(int param0) {
         if (FadingTooltip.field_w) {
           if (param0 != 19007) {
-            oe.a(-82);
+            oe.getActiveTooltipText(-82);
             return null;
           }
           return null;
         }
         if (ContentTransitionDialog.field_db > EditableTextField.field_S) {
           if (param0 != 19007) {
-            oe.a(-82);
+            oe.getActiveTooltipText(-82);
             return null;
           }
           return null;
@@ -113,7 +113,7 @@ final class oe {
           return ByteArrayPoolSupport.field_b;
         }
         if (param0 != 19007) {
-          oe.a(-82);
+          oe.getActiveTooltipText(-82);
           return null;
         }
         return null;

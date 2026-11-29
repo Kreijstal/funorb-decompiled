@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wh {
+final class LoginMethodCookie {
     static String field_c;
     static RgbSprite field_b;
     static ResourceArchive field_e;
@@ -12,14 +12,14 @@ final class wh {
         throw new IllegalStateException();
     }
 
-    final static boolean b(int param0) {
+    final static boolean hasStartupLogoFinished(int param0) {
         if (param0 != 27415) {
           return true;
         }
         return BeveledMenuButton.field_z > 250 ? true : false;
     }
 
-    final boolean a(byte param0, String param1) {
+    final boolean matchesLoginMethod(byte param0, String param1) {
         RuntimeException var3 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -60,7 +60,7 @@ final class wh {
         field_c = null;
     }
 
-    wh(String param0) {
+    LoginMethodCookie(String param0) {
         try {
           this.field_a = param0;
         } catch (RuntimeException runtimeException) {
@@ -68,10 +68,10 @@ final class wh {
         }
     }
 
-    final static void a(int param0) {
+    final static void dismissProgressDialog(int param0) {
         AlphaWidgetContainer.d(true);
         if (param0 >= -71) {
-          wh.a(-58);
+          LoginMethodCookie.dismissProgressDialog(-58);
         }
     }
 

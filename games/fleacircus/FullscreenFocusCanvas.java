@@ -95,11 +95,11 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         field_a = null;
         if (param0 != -29039) {
           ResourceArchive var2 = (ResourceArchive) null;
-          FullscreenFocusCanvas.a(92, (ResourceArchive) null, -70, -1);
+          FullscreenFocusCanvas.loadFirstBitmapSpriteById(92, (ResourceArchive) null, -70, -1);
         }
     }
 
-    final static RgbSprite a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static RgbSprite loadFirstBitmapSpriteById(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -110,7 +110,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             field_a = (RgbSprite) null;
           }
           if (DelayedInboundPacket.decodeSpriteSheetFromArchive(param1, -32180, param2, param3)) {
-            return UiComponent.h(114);
+            return UiComponent.takeFirstDecodedRgbSprite(114);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

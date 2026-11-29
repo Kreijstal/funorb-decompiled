@@ -60,11 +60,11 @@ final class sc {
                 MidiPcmStream.field_H[var5] = false;
                 var5++;
               }
-              ProxyAuthenticationRequiredException.field_f = sd.field_a;
+              ProxyAuthenticationRequiredException.field_f = LoginBufferState.field_a;
             } else {
-              while (ProxyAuthenticationRequiredException.field_f != sd.field_a) {
-                var2 = SecondaryNodeHashTable.field_b[sd.field_a];
-                sd.field_a = 127 & 1 + sd.field_a;
+              while (ProxyAuthenticationRequiredException.field_f != LoginBufferState.field_a) {
+                var2 = SecondaryNodeHashTable.field_b[LoginBufferState.field_a];
+                LoginBufferState.field_a = 127 & 1 + LoginBufferState.field_a;
                 if (0 <= var2) {
                   MidiPcmStream.field_H[var2] = true;
                   continue;

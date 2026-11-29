@@ -42,18 +42,18 @@ final class Bzip2State {
         field_G = null;
         field_e = null;
         if (!param0) {
-          Bzip2State.a(-115, true, 120);
+          Bzip2State.floorModPositiveDivisor(-115, true, 120);
         }
     }
 
-    final static int a(int param0, boolean param1, int param2) {
+    final static int floorModPositiveDivisor(int param0, boolean param1, int param2) {
         int var3 = 0;
         int var3Lifetime1;
         if (param1) {
           var3 = param0 - 1 & param2 >> 31;
           return (param2 + (param2 >>> 31)) % param0 + var3;
         }
-        Bzip2State.a(-119, true, -99);
+        Bzip2State.floorModPositiveDivisor(-119, true, -99);
         var3Lifetime1 = param0 - 1 & param2 >> 31;
         return (param2 + (param2 >>> 31)) % param0 + var3Lifetime1;
     }
@@ -76,7 +76,7 @@ final class Bzip2State {
         }
         if (il.field_a != null) {
           if (!il.field_a.ensureIndexLoaded((byte) -98)) {
-            return sg.field_a;
+            return ChatMessage.field_a;
           }
           return AccountServiceResult.field_a;
         }

@@ -242,7 +242,7 @@ final class pf {
                 fb.field_d[var5] = sc.field_d[var5];
               }
               fb.field_d[var4 - 3] = "";
-              fb.field_d[var4 - 2] = s.field_a;
+              fb.field_d[var4 - 2] = GameSubmissionPackets.field_a;
               m.field_c[var4 - 2] = 0;
               ProxyAuthenticationRequiredException.field_e[0] = 3;
               fb.field_d[-1 + var4] = RichTextWidget.field_O;
@@ -335,7 +335,7 @@ final class pf {
               }
               stackIn_44_0[stackIn_44_1] = stackIn_47_2;
             }
-            sd.field_h = lj.correctedCurrentTimeMillis((byte) -52);
+            LoginBufferState.field_h = lj.correctedCurrentTimeMillis((byte) -52);
           }
           if (param1 != 1) {
             field_a = (RgbSprite) null;
@@ -346,7 +346,7 @@ final class pf {
             stackIn_90_0 = 3;
             stackIn_90_1 = fb.field_d[var4Lifetime1];
             stackIn_91_2 = !(m.field_c[var4Lifetime1] < 0);
-            var5Lifetime1 = se.a(stackIn_90_0, stackIn_90_1, stackIn_91_2);
+            var5Lifetime1 = TerrainBackdropSprites.measureMenuTextWidth(stackIn_90_0, stackIn_90_1, stackIn_91_2);
             if (var5Lifetime1 > var3_intLifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -356,7 +356,7 @@ final class pf {
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var5Lifetime2 < var10.length; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
-              var7Lifetime1 = se.a(3, var11, false);
+              var7Lifetime1 = TerrainBackdropSprites.measureMenuTextWidth(3, var11, false);
               if (var3_intLifetime1 < var7Lifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
@@ -364,7 +364,7 @@ final class pf {
             var4_ref_String__Lifetime1 = oe.field_c;
             for (var5Lifetime2Lifetime1 = 0; var4_ref_String__Lifetime1.length > var5Lifetime2Lifetime1; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = se.a(param1 ^ 2, var12, false);
+              var7Lifetime1Lifetime1 = TerrainBackdropSprites.measureMenuTextWidth(param1 ^ 2, var12, false);
               if (var7Lifetime1Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
@@ -389,7 +389,7 @@ final class pf {
           while (fb.field_d.length > var4Lifetime3) {
             var6Lifetime1 = m.field_c[var4Lifetime3];
             if (var6Lifetime1 >= 0) {
-              var7Lifetime2 = se.a(3, fb.field_d[var4Lifetime3], true);
+              var7Lifetime2 = TerrainBackdropSprites.measureMenuTextWidth(3, fb.field_d[var4Lifetime3], true);
               var5Lifetime3 = var5Lifetime3 + GrowableIntArray.field_c;
               var8Lifetime1 = DiskCacheWorker.field_b - (var7Lifetime2 >> 1);
               vh.field_j[var4Lifetime3] = new int[4];

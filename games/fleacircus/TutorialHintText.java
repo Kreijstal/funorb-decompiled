@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kl {
+final class TutorialHintText {
     static String field_d;
     static String field_b;
     static int[] field_c;
     static String[] field_a;
 
-    final static IndexedSprite a(int param0) {
+    final static IndexedSprite takeFirstDecodedIndexedSprite(int param0) {
         IndexedSprite var1 = new IndexedSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[0], b.field_b[0], NameSuggestionsPanel.field_H[0], ob.field_a[0], ArchiveLoadProgress.field_d[0], MouseInputHandler.field_d);
-        EditableTextField.o(-28210);
+        EditableTextField.clearDecodedSpriteSheetBuffers(-28210);
         int var2 = -70 / ((param0 - 76) / 39);
         return var1;
     }
 
-    final static RgbSprite a(int param0, ResourceArchive param1, String param2, String param3) {
+    final static RgbSprite loadFirstBitmapSpriteByName(int param0, ResourceArchive param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -29,11 +29,11 @@ final class kl {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 252) {
-            kl.a(122);
+            TutorialHintText.takeFirstDecodedIndexedSprite(122);
           }
           var4_int = param1.getGroupIdByName(param2, (byte) -100);
           var5 = param1.getFileIdByName(param3, (byte) -15, var4_int);
-          stackIn_3_0 = FullscreenFocusCanvas.a(param0 ^ -141, param1, var4_int, var5);
+          stackIn_3_0 = FullscreenFocusCanvas.loadFirstBitmapSpriteById(param0 ^ -141, param1, var4_int, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -61,7 +61,7 @@ final class kl {
         }
     }
 
-    final static void b(int param0) {
+    final static void initializeLogoShadingTable(int param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;
@@ -76,7 +76,7 @@ final class kl {
           ContextualRuntimeException.field_b = new int[260];
           var1_int = 0;
           if (param0 != 31207) {
-            kl.a(38);
+            TutorialHintText.takeFirstDecodedIndexedSprite(38);
           }
           while (var1_int < 256) {
             var2 = 15.0;

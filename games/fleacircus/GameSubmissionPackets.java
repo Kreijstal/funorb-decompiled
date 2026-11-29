@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class s {
+final class GameSubmissionPackets {
     static String field_b;
     static String[] field_c;
     static String field_a;
@@ -55,7 +55,7 @@ final class s {
           var4 = var9.position;
           if (param0 != -4471) {
             HighscoreSubmission var7 = (HighscoreSubmission) null;
-            s.writeHighscoreSubmission(120, -80, (HighscoreSubmission) null);
+            GameSubmissionPackets.writeHighscoreSubmission(120, -80, (HighscoreSubmission) null);
           }
           var9.writeByte(-11, 1);
           var9.writeShort((byte) 76, param2.field_s);

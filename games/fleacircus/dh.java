@@ -10,10 +10,10 @@ final class dh {
     final static void a(boolean param0, byte param1) {
         if (param1 < 65) {
           dh.a(true, (byte) 62);
-          pd.a(param0, true, 0);
+          SoundEffectPlayback.drawDialogOverlay(param0, true, 0);
           return;
         }
-        pd.a(param0, true, 0);
+        SoundEffectPlayback.drawDialogOverlay(param0, true, 0);
     }
 
     public static void resetStaticState(int param0) {

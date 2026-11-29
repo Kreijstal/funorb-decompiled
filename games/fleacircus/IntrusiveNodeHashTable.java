@@ -7,7 +7,7 @@ final class IntrusiveNodeHashTable {
     private IntrusiveNode field_i;
     private int field_e;
     static String field_c;
-    static fh field_b;
+    static QuickChatParameterType field_b;
     private IntrusiveNode[] field_g;
     static String field_f;
     static String field_d;
@@ -59,12 +59,12 @@ final class IntrusiveNodeHashTable {
         return var5;
     }
 
-    final static wh[] a(byte param0) {
+    final static LoginMethodCookie[] a(byte param0) {
         if (param0 == -116) {
-          return new wh[]{LabeledWidgetContainer.field_F, LoginPacketSupport.field_b, SecondaryNodeQueue.field_a};
+          return new LoginMethodCookie[]{LabeledWidgetContainer.field_F, LoginPacketSupport.field_b, SecondaryNodeQueue.field_a};
         }
         field_j = 101;
-        return new wh[]{LabeledWidgetContainer.field_F, LoginPacketSupport.field_b, SecondaryNodeQueue.field_a};
+        return new LoginMethodCookie[]{LabeledWidgetContainer.field_F, LoginPacketSupport.field_b, SecondaryNodeQueue.field_a};
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -76,7 +76,7 @@ final class IntrusiveNodeHashTable {
           field_f = null;
           return;
         }
-        field_b = (fh) null;
+        field_b = (QuickChatParameterType) null;
         field_d = null;
         field_b = null;
         field_k = null;
@@ -173,7 +173,7 @@ final class IntrusiveNodeHashTable {
     static {
         field_c = "<%0>Bomb:<%1> when hit by a flea, the bomb explodes, destroying itself and the eight surrounding tiles. No fleas are harmed.";
         field_f = "There are three different types of tile you can place to help the fleas escape:";
-        field_b = new fh(9, 0, 4, 1);
+        field_b = new QuickChatParameterType(9, 0, 4, 1);
         field_j = -1;
     }
 }

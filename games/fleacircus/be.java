@@ -20,7 +20,7 @@ final class be {
           if (param2 != -1) {
             be.clearStaticReferences(true);
           }
-          stackIn_6_0 = pg.b(0);
+          stackIn_6_0 = pg.buildDecodedIndexedSpriteFrames(0);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

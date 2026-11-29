@@ -78,7 +78,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 this.var4 = 0;
             }
             void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
-                wh.field_e = param0;
+                LoginMethodCookie.field_e = param0;
                 var2 = LoginHandshakeValue.readNamedTextResource("loginm3", 0);
                 if (var2 != null) {
                   FadingTooltip.field_B = ab.decodeCp1252Bytes(0, var2);
@@ -1511,7 +1511,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("login_username_email", 0);
                 if (null != var2) {
-                  se.field_e = ab.decodeCp1252Bytes(0, var2);
+                  TerrainBackdropSprites.field_e = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("login_username", 0);
                 if (null != var2) {
@@ -1535,7 +1535,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("login_create_tooltip", 0);
                 if (var2 != null) {
-                  se.field_f = ab.decodeCp1252Bytes(0, var2);
+                  TerrainBackdropSprites.field_f = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("login_justplay_tooltip", 0);
                 if (var2 != null) {
@@ -1631,7 +1631,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("create_alert_namechars", 0);
                 if (var2 != null) {
-                  sd.field_b = ab.decodeCp1252Bytes(0, var2);
+                  LoginBufferState.field_b = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("create_alert_nameleadingspace", 0);
                 if (null != var2) {
@@ -2745,7 +2745,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("fs_button_tryagain", 0);
                 if (var2 != null) {
-                  s.field_a = ab.decodeCp1252Bytes(0, var2);
+                  GameSubmissionPackets.field_a = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("graphics_ui_fs_countdown", 0);
                 if (var2 != null) {
@@ -2914,31 +2914,31 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("mustlogin3,1", 0);
                 if (null != var2) {
-                  s.field_c[1] = ab.decodeCp1252Bytes(0, var2);
+                  GameSubmissionPackets.field_c[1] = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("mustlogin3,2", 0);
                 if (var2 != null) {
-                  s.field_c[2] = ab.decodeCp1252Bytes(0, var2);
+                  GameSubmissionPackets.field_c[2] = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("mustlogin3,3", 0);
                 if (null != var2) {
-                  s.field_c[3] = ab.decodeCp1252Bytes(0, var2);
+                  GameSubmissionPackets.field_c[3] = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("mustlogin3,4", 0);
                 if (null != var2) {
-                  s.field_c[4] = ab.decodeCp1252Bytes(0, var2);
+                  GameSubmissionPackets.field_c[4] = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("mustlogin3,5", 0);
                 if (var2 != null) {
-                  s.field_c[5] = ab.decodeCp1252Bytes(0, var2);
+                  GameSubmissionPackets.field_c[5] = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("mustlogin3,6", 0);
                 if (var2 != null) {
-                  s.field_c[6] = ab.decodeCp1252Bytes(0, var2);
+                  GameSubmissionPackets.field_c[6] = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("mustlogin3,7", 0);
                 if (var2 != null) {
-                  s.field_c[7] = ab.decodeCp1252Bytes(0, var2);
+                  GameSubmissionPackets.field_c[7] = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("discard", 0);
                 if (var2 != null) {
@@ -3060,7 +3060,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 if (var2 != null) {
                   ab.decodeCp1252Bytes(0, var2);
                 }
-                wh.field_e = null;
+                LoginMethodCookie.field_e = null;
             }
             void run() {
                 var4 = fleas.field_A ? 1 : 0;

@@ -4,7 +4,7 @@
 final class RecentAwardUnlock extends IntrusiveNode {
     static int field_i;
     int field_q;
-    static fh field_l;
+    static QuickChatParameterType field_l;
     static String[][] field_k;
     static int[] field_o;
     static String field_j;
@@ -22,7 +22,7 @@ final class RecentAwardUnlock extends IntrusiveNode {
         try {
           IntrusiveDeque.loadStartupLogoMeshesAndMaterials((byte) 125, param2);
           LoginProtocolState.loadStartupFinalFrameSlices(param2, (byte) -111);
-          kl.b(param0 ^ -31208);
+          TutorialHintText.initializeLogoShadingTable(param0 ^ -31208);
           aa.c((byte) -65);
           BeveledMenuButton.field_z = -SecondaryNodeDeque.field_c + 0;
         } catch (RuntimeException runtimeException) {
@@ -164,7 +164,7 @@ final class RecentAwardUnlock extends IntrusiveNode {
 
     static {
         field_i = 0;
-        field_l = new fh(12, 0, 1, 0);
+        field_l = new QuickChatParameterType(12, 0, 1, 0);
         field_r = -1;
         field_m = "Connection restored.";
         field_n = "If you get stuck and can't solve a puzzle, don't give up. Every level IS possible! Often a seemingly pointless tile will help you win if you think what it might be there for. Some levels can be beaten in several different ways. Sometimes an approach will almost but not quite work, and a fresh approach might be the best way to proceed!";

@@ -126,7 +126,7 @@ final class PlatformTaskDispatcher implements Runnable {
                     }
                     try {
                       if (false) throw (ProxyAuthenticationRequiredException) null;
-                      var8.result = ol.a((String) (var8.objectArgument), 89, var8.intArgument).openSocket(true);
+                      var8.result = ol.createProxySocketConnector((String) (var8.objectArgument), 89, var8.intArgument).openSocket(true);
                     } catch (ProxyAuthenticationRequiredException decompiledCaughtParameter1) {
                       decompiledCaughtException = decompiledCaughtParameter1;
                       var3_ref = (ProxyAuthenticationRequiredException) (Object) decompiledCaughtException;

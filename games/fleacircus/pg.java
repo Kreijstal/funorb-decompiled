@@ -22,7 +22,7 @@ final class pg {
           }
           var4 = (PendingBinarySubmission) (cf.field_d.beginForward((byte) 47));
           while (var4 != null) {
-            s.writeBinarySubmission(var4, param1, false);
+            GameSubmissionPackets.writeBinarySubmission(var4, param1, false);
             var4 = (PendingBinarySubmission) (cf.field_d.nextForward((byte) -105));
           }
           var2 = ByteStorage.field_a.beginForward((byte) 47);
@@ -65,7 +65,7 @@ final class pg {
             if (var7 != 0) {
               if (128 <= var7 &&
                 var7 < 160) {
-                var8 = fh.field_e[var7 - 128];
+                var8 = QuickChatParameterType.field_e[var7 - 128];
                 if (var8 == 0) {
                   var8 = 63;
                 }
@@ -92,14 +92,14 @@ final class pg {
         }
     }
 
-    final static IndexedSprite[] b(int param0) {
+    final static IndexedSprite[] buildDecodedIndexedSpriteFrames(int param0) {
         int var2 = 0;
         int var3 = fleas.field_A ? 1 : 0;
         IndexedSprite[] var1 = new IndexedSprite[UsernameLoginCredentials.field_l];
         for (var2 = param0; UsernameLoginCredentials.field_l > var2; var2++) {
           var1[var2] = new IndexedSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[var2], b.field_b[var2], NameSuggestionsPanel.field_H[var2], ob.field_a[var2], ArchiveLoadProgress.field_d[var2], MouseInputHandler.field_d);
         }
-        EditableTextField.o(-28210);
+        EditableTextField.clearDecodedSpriteSheetBuffers(-28210);
         return var1;
     }
 

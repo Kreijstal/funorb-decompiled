@@ -39,7 +39,7 @@ final class GrowableIntArray {
             ResourceArchive.field_k = NetworkGameClient.field_q;
           } else {
             try {
-              sg.field_h = new BufferedSocket((java.net.Socket) (DebouncedFieldValidator.field_e.result), DiskCacheWorker.field_f);
+              ChatMessage.field_h = new BufferedSocket((java.net.Socket) (DebouncedFieldValidator.field_e.result), DiskCacheWorker.field_f);
               ud.field_b.position = 0;
               var4 = AccountRequestState.field_a;
               var5 = var4;

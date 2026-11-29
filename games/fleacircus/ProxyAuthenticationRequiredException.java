@@ -61,7 +61,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         super(param0);
     }
 
-    final static String c(int param0) {
+    final static String getCurrentPlayerDisplayName(int param0) {
         if (b.field_e == null) {
           return "";
         }

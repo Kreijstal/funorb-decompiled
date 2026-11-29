@@ -124,9 +124,9 @@ final class LevelDefinition {
           !(param0 + param1 <= mh.field_y.length)) {
           mh.field_y = new int[(param1 + param0) * 2];
         }
-        if (null == se.field_d ||
-          !(se.field_d.length >= param1)) {
-          se.field_d = new boolean[param1 * 2];
+        if (null == TerrainBackdropSprites.field_d ||
+          !(TerrainBackdropSprites.field_d.length >= param1)) {
+          TerrainBackdropSprites.field_d = new boolean[param1 * 2];
         }
         lc.field_u = -2147483648;
         FadingTooltip.field_L = -2147483648;
