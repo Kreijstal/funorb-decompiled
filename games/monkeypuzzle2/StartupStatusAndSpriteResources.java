@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dj {
+final class StartupStatusAndSpriteResources {
     static int[] field_c;
     static Sprite[] field_a;
     static Sprite field_b;
 
     final static void b(int param0) {
         if (param0 != -25376) {
-          dj.b(-79);
+          StartupStatusAndSpriteResources.b(-79);
         }
     }
 
-    final static String a(byte param0) {
+    final static String getStartupLoadingStatus(byte param0) {
         int var1;
-        if (2 > mc.field_a) {
+        if (2 > SliderPainter.field_a) {
           return MonkeyPuzzle2.field_E;
         }
         if (null != ClientStartupAndDialogSupport.field_a) {
@@ -40,7 +40,7 @@ final class dj {
           return h.field_f;
         }
         if (!WidgetStyleProperties.field_m.tryLoadAllGroups(0)) {
-          return db.field_b + " - " + WidgetStyleProperties.field_m.getArchiveLoadPercent(true) + "%";
+          return CircularSelectorPainter.field_b + " - " + WidgetStyleProperties.field_m.getArchiveLoadPercent(true) + "%";
         }
         return DisplayMode.field_h;
     }

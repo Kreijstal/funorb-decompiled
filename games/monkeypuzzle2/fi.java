@@ -7,7 +7,7 @@ final class fi {
     static ResourceArchive field_b;
     static Sprite[] field_a;
 
-    final static void b(int param0) {
+    final static void shutdownClientServices(int param0) {
         ArchiveNetworkClient.e((byte) 102);
         if (IntHashTable.field_e != null) {
           ValidationStatusIcon.a(IntHashTable.field_e, (byte) -118);
@@ -15,7 +15,7 @@ final class fi {
         GameSocketAndFontSupport.clearSharedInputHandler(true);
         MatchingFieldValidator.c(false);
         sc.b(param0);
-        if (!bd.hasLoginOrGameSocket(param0 + 25951)) {
+        if (!LoginDialogAndPreviewState.hasLoginOrGameSocket(param0 + 25951)) {
           PacketBuffer.a(-1);
           return;
         }

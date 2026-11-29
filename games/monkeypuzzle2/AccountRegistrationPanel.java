@@ -548,12 +548,12 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_F.setFieldValidator(new AgeValidator(this.field_F), true);
         this.field_z.field_w = false;
         this.field_z.field_h = (WidgetRenderer) ((Object) new hd());
-        this.field_K.field_h = (WidgetRenderer) ((Object) new lc());
-        this.field_N.field_h = (WidgetRenderer) ((Object) new mg(10000536));
-        mg dupTemp$0 = new mg(10000536);
+        this.field_K.field_h = (WidgetRenderer) ((Object) new UnderlinedLinkPainter());
+        this.field_N.field_h = (WidgetRenderer) ((Object) new BeveledTextWidget(10000536));
+        BeveledTextWidget dupTemp$0 = new BeveledTextWidget(10000536);
         this.field_I.field_h = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_D.field_h = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_F.field_h = (WidgetRenderer) ((Object) new mg(10000536));
+        this.field_F.field_h = (WidgetRenderer) ((Object) new BeveledTextWidget(10000536));
         this.field_O.field_h = (WidgetRenderer) ((Object) new wi());
         ve dupTemp$1 = new ve(10000536);
         this.field_J.field_h = (WidgetRenderer) ((Object) dupTemp$1);
@@ -565,7 +565,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         var3 = var3 + this.addLabeledField(-112, ClientStartupAndDialogSupport.field_c, this.field_H, 170, var3);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage((byte) 98, 170, this.field_J, ce.field_a, var3, RichTextWidget.field_B));
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage((byte) 122, 170, this.field_N, ke.field_e, var3, TextFieldValidator.field_l));
-        var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, 93, 170, mg.field_v, this.field_F);
+        var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, 93, 170, BeveledTextWidget.field_v, this.field_F);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_l, 25, this.field_O, true, -120 + this.field_l, 5, pf.field_c, 11579568, WeightedObjectCache.field_f);
         this.addChild((byte) -52, var4);
         var3 = var3 + var4.field_p;

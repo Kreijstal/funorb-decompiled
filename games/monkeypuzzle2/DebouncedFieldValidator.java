@@ -29,7 +29,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           var1 = j.field_e.getAccountIdentifier(32);
         }
         if (0 == var1.length()) {
-          var1 = ByteStorage.c(10367);
+          var1 = ByteStorage.getLocalDisplayName(10367);
         }
         if (param0 == var1.length()) {
           var1 = ProxyAuthenticationRequiredException.field_c;

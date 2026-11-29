@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lc implements WidgetRenderer {
+final class UnderlinedLinkPainter implements WidgetRenderer {
     static int field_e;
     static boolean field_f;
     private int field_c;
@@ -29,7 +29,7 @@ final class lc implements WidgetRenderer {
         try {
           if (param4 < 19) {
             var12 = (java.applet.Applet) null;
-            lc.readSavedAppletSettings((java.applet.Applet) null, (byte) 96);
+            UnderlinedLinkPainter.readSavedAppletSettings((java.applet.Applet) null, (byte) 96);
           }
           if (!param1.field_g &&
             !param1.isFocused((byte) 127)) {
@@ -156,13 +156,13 @@ final class lc implements WidgetRenderer {
         }
     }
 
-    public lc() {
+    public UnderlinedLinkPainter() {
         this.field_a = 1;
         this.field_c = 1;
         this.field_g = ButtonWidget.field_z;
     }
 
-    lc(BitmapFont param0, int param1, int param2) {
+    UnderlinedLinkPainter(BitmapFont param0, int param1, int param2) {
         try {
           this.field_c = param2;
           this.field_g = param0;

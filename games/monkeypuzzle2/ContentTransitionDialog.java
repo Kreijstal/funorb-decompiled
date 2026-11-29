@@ -87,7 +87,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             this.resizeCompleted((byte) 67);
           }
           this.field_T = param1;
-          if (q.field_c != this.field_O) {
+          if (AccountNameAndNoticeHitTesting.field_c != this.field_O) {
             if (this.field_O == VineAndMusicSupport.field_c) {
               return;
             }
@@ -134,7 +134,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (fieldTemp$4 != this.field_S) {
             this.field_Y.field_F = -((this.field_X << 8) / this.field_S) + 256;
           } else {
-            this.field_O = q.field_c;
+            this.field_O = AccountNameAndNoticeHitTesting.field_c;
             this.resizeDialog(this.field_T.field_p + (12 + this.field_V), 0, this.field_T.field_l + 12, this.field_Q);
             this.field_X = 0;
             this.field_Y.field_F = 0;
@@ -165,7 +165,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             fieldTemp$7 = this.field_X + 1;
             this.field_X = this.field_X + 1;
             if (fieldTemp$7 == this.field_S) {
-              this.field_O = q.field_c;
+              this.field_O = AccountNameAndNoticeHitTesting.field_c;
               this.resizeDialog(this.field_T.field_p + (12 + this.field_V), 0, this.field_T.field_l + 12, this.field_Q);
               this.field_X = 0;
               this.field_Y.field_F = 0;
@@ -191,7 +191,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (fieldTemp$6 != this.field_S) {
           this.field_Y.field_F = -((this.field_X << 8) / this.field_S) + 256;
         } else {
-          this.field_O = q.field_c;
+          this.field_O = AccountNameAndNoticeHitTesting.field_c;
           this.resizeDialog(this.field_T.field_p + (12 + this.field_V), 0, this.field_T.field_l + 12, this.field_Q);
           this.field_X = 0;
           this.field_Y.field_F = 0;

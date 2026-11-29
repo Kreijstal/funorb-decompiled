@@ -146,7 +146,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          this.field_h[this.field_d] = (byte)bd.bitwiseOr((int) this.field_h[this.field_d], 128 >>> BufferedRandomAccessFile.bitwiseAnd(this.field_g, 7));
+          this.field_h[this.field_d] = (byte)LoginDialogAndPreviewState.bitwiseOr((int) this.field_h[this.field_d], 128 >>> BufferedRandomAccessFile.bitwiseAnd(this.field_g, 7));
           this.field_d = this.field_d + 1;
           if (this.field_d > 32) {
             while (this.field_d < 64) {
@@ -246,7 +246,7 @@ final class WhirlpoolHasher {
             var8 = param2[var5_int] << var6 & 255 | (param2[var5_int + 1] & 255) >>> -var6 + 8;
             if (0 <= var8 &&
               var8 < 256) {
-              this.field_h[this.field_d] = (byte)bd.bitwiseOr((int) this.field_h[this.field_d], var8 >>> var7);
+              this.field_h[this.field_d] = (byte)LoginDialogAndPreviewState.bitwiseOr((int) this.field_h[this.field_d], var8 >>> var7);
               this.field_d = this.field_d + 1;
               this.field_g = this.field_g + (8 - var7);
               if (512 == this.field_g) {
@@ -266,7 +266,7 @@ final class WhirlpoolHasher {
             var8Lifetime1 = 0;
           } else {
             var8Lifetime1 = param2[var5_int] << var6 & 255;
-            this.field_h[this.field_d] = (byte)bd.bitwiseOr((int) this.field_h[this.field_d], var8Lifetime1 >>> var7);
+            this.field_h[this.field_d] = (byte)LoginDialogAndPreviewState.bitwiseOr((int) this.field_h[this.field_d], var8Lifetime1 >>> var7);
           }
           if (param0 + (long)var7 >= 8L) {
             this.field_g = this.field_g + (-var7 + 8);

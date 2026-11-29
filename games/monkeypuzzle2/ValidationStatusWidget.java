@@ -17,7 +17,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (k.field_g < 10) {
           return false;
         }
-        if (mc.field_a >= 13) {
+        if (SliderPainter.field_a >= 13) {
           return true;
         }
         return false;
@@ -152,17 +152,17 @@ final class ValidationStatusWidget extends RichTextWidget {
             var12 = var31.field_n << 1;
             if (this.field_I == null) {
               this.field_I = new Sprite(var11, var12);
-              mc.a(param0 ^ -8495, this.field_I);
+              SliderPainter.pushSpriteRasterTarget(param0 ^ -8495, this.field_I);
             } else {
               if (this.field_I.field_k < var11) {
                 this.field_I = new Sprite(var11, var12);
-                mc.a(param0 ^ -8495, this.field_I);
+                SliderPainter.pushSpriteRasterTarget(param0 ^ -8495, this.field_I);
               } else {
                 if (this.field_I.field_j < var12) {
                   this.field_I = new Sprite(var11, var12);
-                  mc.a(param0 ^ -8495, this.field_I);
+                  SliderPainter.pushSpriteRasterTarget(param0 ^ -8495, this.field_I);
                 } else {
-                  mc.a(-8497, this.field_I);
+                  SliderPainter.pushSpriteRasterTarget(-8497, this.field_I);
                   SoftwareRasterizer.clearRaster();
                 }
               }
@@ -186,11 +186,11 @@ final class ValidationStatusWidget extends RichTextWidget {
             if (this.field_I != null &&
               this.field_I.field_k >= var11Lifetime2 &&
               this.field_I.field_j >= var12Lifetime2) {
-              mc.a(-8497, this.field_I);
+              SliderPainter.pushSpriteRasterTarget(-8497, this.field_I);
               SoftwareRasterizer.clearRaster();
             } else {
               this.field_I = new Sprite(var11Lifetime2, var12Lifetime2);
-              mc.a(param0 ^ -8495, this.field_I);
+              SliderPainter.pushSpriteRasterTarget(param0 ^ -8495, this.field_I);
             }
             var23.drawRotatedAboutBilinear(112, 144, var23.field_m << 4, var23.field_n << 4, -this.field_L << 10, 4096);
             tj.b(param0 ^ 659);
@@ -216,17 +216,17 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime3 = var26.field_n << 1;
           if (this.field_I == null) {
             this.field_I = new Sprite(var11Lifetime3, var12Lifetime3);
-            mc.a(param0 ^ -8495, this.field_I);
+            SliderPainter.pushSpriteRasterTarget(param0 ^ -8495, this.field_I);
           } else {
             if (this.field_I.field_k < var11Lifetime3) {
               this.field_I = new Sprite(var11Lifetime3, var12Lifetime3);
-              mc.a(param0 ^ -8495, this.field_I);
+              SliderPainter.pushSpriteRasterTarget(param0 ^ -8495, this.field_I);
             } else {
               if (this.field_I.field_j < var12Lifetime3) {
                 this.field_I = new Sprite(var11Lifetime3, var12Lifetime3);
-                mc.a(param0 ^ -8495, this.field_I);
+                SliderPainter.pushSpriteRasterTarget(param0 ^ -8495, this.field_I);
               } else {
-                mc.a(-8497, this.field_I);
+                SliderPainter.pushSpriteRasterTarget(-8497, this.field_I);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -253,11 +253,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (this.field_I != null &&
             this.field_I.field_k >= var11Lifetime1 &&
             this.field_I.field_j >= var12Lifetime1) {
-            mc.a(-8497, this.field_I);
+            SliderPainter.pushSpriteRasterTarget(-8497, this.field_I);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_I = new Sprite(var11Lifetime1, var12Lifetime1);
-            mc.a(param0 ^ -8495, this.field_I);
+            SliderPainter.pushSpriteRasterTarget(param0 ^ -8495, this.field_I);
           }
         } else {
           if (var6Lifetime1 != AccountIdCredentials.field_g) {
@@ -279,11 +279,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (this.field_I != null &&
             this.field_I.field_k >= var11Lifetime1 &&
             this.field_I.field_j >= var12Lifetime1) {
-            mc.a(-8497, this.field_I);
+            SliderPainter.pushSpriteRasterTarget(-8497, this.field_I);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_I = new Sprite(var11Lifetime1, var12Lifetime1);
-            mc.a(param0 ^ -8495, this.field_I);
+            SliderPainter.pushSpriteRasterTarget(param0 ^ -8495, this.field_I);
           }
         }
         var21.drawRotatedAboutBilinear(112, 144, var21.field_m << 4, var21.field_n << 4, -this.field_L << 10, 4096);

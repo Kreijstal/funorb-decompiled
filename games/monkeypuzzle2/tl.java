@@ -56,7 +56,7 @@ final class tl {
           }
           if (param1 != null &&
             param1.length() >= HighscoreSubmission.field_e) {
-            if (param1.length() > af.field_d) {
+            if (param1.length() > CanvasInputAndNoticeSupport.field_d) {
               return true;
             }
             return false;

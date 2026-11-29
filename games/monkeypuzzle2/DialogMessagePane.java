@@ -228,7 +228,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           if (var1 > 255) {
             var1 = 255;
           }
-          field_D[var0] = bd.bitwiseOr(bd.bitwiseOr(BufferedRandomAccessFile.bitwiseAnd(var1, 251723775) << 8, BufferedRandomAccessFile.bitwiseAnd(var1 << 16, 16738534)), BufferedRandomAccessFile.bitwiseAnd(var1, 16777215));
+          field_D[var0] = LoginDialogAndPreviewState.bitwiseOr(LoginDialogAndPreviewState.bitwiseOr(BufferedRandomAccessFile.bitwiseAnd(var1, 251723775) << 8, BufferedRandomAccessFile.bitwiseAnd(var1 << 16, 16738534)), BufferedRandomAccessFile.bitwiseAnd(var1, 16777215));
         }
         field_F = "to return to the normal view.";
     }

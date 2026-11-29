@@ -124,7 +124,7 @@ final class RichTextLayout extends TextLayout {
           var9 = var8;
           var9.field_c[0] = -param1.stringWidth(param2) + param4;
           var9.field_c[param2.length()] = param4;
-          dk.a(param2, 0, -25006, var9, param1);
+          TooltipAndWidgetTheme.computeJustifiedCaretPositions(param2, 0, -25006, var9, param1);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "sb.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
@@ -256,7 +256,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_43_1 = this.computeJustificationStep(param0, var13, param4.stringWidth(var13), (byte) -79);
               }
-              dk.a(stackIn_42_0, stackIn_43_1, -25006, var14, param4);
+              TooltipAndWidgetTheme.computeJustifiedCaretPositions(stackIn_42_0, stackIn_43_1, -25006, var14, param4);
             }
             var11 = var11 + param1;
             this.field_c[var12Lifetime1] = var14;
@@ -317,7 +317,7 @@ final class RichTextLayout extends TextLayout {
           var7 = param3.stringWidth(param0);
           var9.field_c[0] = -(var7 >> 1) + param1;
           var9.field_c[param0.length()] = param1 + (var7 >> 1);
-          dk.a(param0, 0, -25006, var9, param3);
+          TooltipAndWidgetTheme.computeJustifiedCaretPositions(param0, 0, -25006, var9, param3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -365,7 +365,7 @@ final class RichTextLayout extends TextLayout {
           if (param4 <= 66) {
             this.field_h = false;
           }
-          dk.a(param0, 0, -25006, var8, param3);
+          TooltipAndWidgetTheme.computeJustifiedCaretPositions(param0, 0, -25006, var8, param3);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "sb.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
@@ -403,7 +403,7 @@ final class RichTextLayout extends TextLayout {
             if (param0 != 28079) {
               field_f = 55;
             }
-            stackIn_14_0 = ne.a(var4, (byte) -98);
+            stackIn_14_0 = ne.validateEmailDomain(var4, (byte) -98);
             return stackIn_14_0;
           }
           stackIn_4_0 = qb.field_a;
@@ -535,7 +535,7 @@ final class RichTextLayout extends TextLayout {
             }
             ModalDialog.field_C = 2147483647;
             ModalDialogHost.field_G = -2147483648;
-            fe.field_g = -2147483648;
+            ClientNoticeTextResources.field_g = -2147483648;
             ah.field_j = 2147483647;
             ConfirmedEmailAvailabilityValidator.field_n = 0;
             return;
@@ -668,7 +668,7 @@ final class RichTextLayout extends TextLayout {
         }
         ModalDialog.field_C = 2147483647;
         ModalDialogHost.field_G = -2147483648;
-        fe.field_g = -2147483648;
+        ClientNoticeTextResources.field_g = -2147483648;
         ah.field_j = 2147483647;
         ConfirmedEmailAvailabilityValidator.field_n = 0;
     }

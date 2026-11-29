@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class db implements WidgetRenderer {
+final class CircularSelectorPainter implements WidgetRenderer {
     private int field_f;
     private int field_d;
     private int field_j;
@@ -19,7 +19,7 @@ final class db implements WidgetRenderer {
         var1 = UiWidget.field_n;
         synchronized (var1) {
           SecondaryNodeDeque.field_a = lf.field_a;
-          mg.field_s = mg.field_s + 1;
+          BeveledTextWidget.field_s = BeveledTextWidget.field_s + 1;
           ei.field_a = CacheValueEntry.field_k;
           p.field_a = dh.field_b;
           ViewportSizingController.field_d = oh.field_b;
@@ -45,7 +45,7 @@ final class db implements WidgetRenderer {
             if (var1 != 1) {
               TextAccountCredentials.field_i = NineSliceFrame.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, IntrusiveDeque.field_d, true);
             } else {
-              TextAccountCredentials.field_i = mc.field_i;
+              TextAccountCredentials.field_i = SliderPainter.field_i;
             }
             TextAccountCredentials.field_i = vd.a(new CharSequence[]{(CharSequence) ((Object) TextAccountCredentials.field_i), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) VineDistanceConstraint.field_n)}, (byte) -125);
           }
@@ -157,25 +157,25 @@ final class db implements WidgetRenderer {
         field_b = null;
     }
 
-    final static void b(byte param0) {
+    final static void initializeMenuPageLayouts(byte param0) {
         int var2 = 0;
         int var3 = 0;
         int var1 = 8;
         int var2Lifetime1;
         int var3Lifetime1;
-        ci.a(param0 ^ 30460, 176, 464, var1 + 40 - 2, 0, new int[]{0, 3, 11, 12, 4, 2, 13, 10}, 100);
-        ci.a(30380, 176, 464, var1 + 40, 1, new int[]{1, 11, 12, 4, 3, 6}, 145);
+        VineAndMenuLayoutSupport.defineMenuPageLayout(param0 ^ 30460, 176, 464, var1 + 40 - 2, 0, new int[]{0, 3, 11, 12, 4, 2, 13, 10}, 100);
+        VineAndMenuLayoutSupport.defineMenuPageLayout(30380, 176, 464, var1 + 40, 1, new int[]{1, 11, 12, 4, 3, 6}, 145);
         if (param0 != 80) {
           field_e = (String) null;
-          ci.a(30380, fe.field_h != 2 ? 75 : 65, 2 == fe.field_h ? 575 : 565, var1 + 40, 2, new int[]{7, 8, 9, 5}, 380);
-          ci.a(30380, 255, 385, var1 + 40, 3, new int[]{16, 17, 19}, 380);
-          ci.a(30380, 255, 385, var1 + 40, 4, new int[]{16, 17, 18}, 380);
-          ci.a(30380, 166, 474, var1 + 40, 5, new int[]{5}, 370);
-          ci.a(param0 + 30300, 180, 460, 40 + var1, 6, new int[]{2, 5}, 370);
-          ci.a(param0 + 30300, 164, 476, 40 + var1, 7, new int[]{14, 15}, 200);
-          ci.a(param0 + 30300, 166, 474, 40 + var1, 8, new int[]{14, 5}, 370);
-          ci.a(30380, 166, 474, var1 + 40, 9, new int[]{14, 5}, 380);
-          ci.a(param0 + 30300, 180, 460, 40 + var1, 10, new int[]{5}, 370);
+          VineAndMenuLayoutSupport.defineMenuPageLayout(30380, ClientNoticeTextResources.field_h != 2 ? 75 : 65, 2 == ClientNoticeTextResources.field_h ? 575 : 565, var1 + 40, 2, new int[]{7, 8, 9, 5}, 380);
+          VineAndMenuLayoutSupport.defineMenuPageLayout(30380, 255, 385, var1 + 40, 3, new int[]{16, 17, 19}, 380);
+          VineAndMenuLayoutSupport.defineMenuPageLayout(30380, 255, 385, var1 + 40, 4, new int[]{16, 17, 18}, 380);
+          VineAndMenuLayoutSupport.defineMenuPageLayout(30380, 166, 474, var1 + 40, 5, new int[]{5}, 370);
+          VineAndMenuLayoutSupport.defineMenuPageLayout(param0 + 30300, 180, 460, 40 + var1, 6, new int[]{2, 5}, 370);
+          VineAndMenuLayoutSupport.defineMenuPageLayout(param0 + 30300, 164, 476, 40 + var1, 7, new int[]{14, 15}, 200);
+          VineAndMenuLayoutSupport.defineMenuPageLayout(param0 + 30300, 166, 474, 40 + var1, 8, new int[]{14, 5}, 370);
+          VineAndMenuLayoutSupport.defineMenuPageLayout(30380, 166, 474, var1 + 40, 9, new int[]{14, 5}, 380);
+          VineAndMenuLayoutSupport.defineMenuPageLayout(param0 + 30300, 180, 460, 40 + var1, 10, new int[]{5}, 370);
           lh.field_b = BoundedRandomAccessFile.field_e.stringWidth(ma.field_a[11]);
           var2 = BoundedRandomAccessFile.field_e.stringWidth(ma.field_a[12]);
           if (!(var2 <= lh.field_b)) {
@@ -183,18 +183,18 @@ final class db implements WidgetRenderer {
           }
           var3 = 4 + BoundedRandomAccessFile.field_e.field_j + BoundedRandomAccessFile.field_e.field_D;
           ReflectionCheckRequest.field_r[7] = BoundedRandomAccessFile.field_e.field_D + 200 + (BoundedRandomAccessFile.field_e.field_C + var3);
-          mc.field_b[7] = 40 + var3;
+          SliderPainter.field_b[7] = 40 + var3;
           return;
         }
-        ci.a(30380, fe.field_h != 2 ? 75 : 65, 2 == fe.field_h ? 575 : 565, var1 + 40, 2, new int[]{7, 8, 9, 5}, 380);
-        ci.a(30380, 255, 385, var1 + 40, 3, new int[]{16, 17, 19}, 380);
-        ci.a(30380, 255, 385, var1 + 40, 4, new int[]{16, 17, 18}, 380);
-        ci.a(30380, 166, 474, var1 + 40, 5, new int[]{5}, 370);
-        ci.a(param0 + 30300, 180, 460, 40 + var1, 6, new int[]{2, 5}, 370);
-        ci.a(param0 + 30300, 164, 476, 40 + var1, 7, new int[]{14, 15}, 200);
-        ci.a(param0 + 30300, 166, 474, 40 + var1, 8, new int[]{14, 5}, 370);
-        ci.a(30380, 166, 474, var1 + 40, 9, new int[]{14, 5}, 380);
-        ci.a(param0 + 30300, 180, 460, 40 + var1, 10, new int[]{5}, 370);
+        VineAndMenuLayoutSupport.defineMenuPageLayout(30380, ClientNoticeTextResources.field_h != 2 ? 75 : 65, 2 == ClientNoticeTextResources.field_h ? 575 : 565, var1 + 40, 2, new int[]{7, 8, 9, 5}, 380);
+        VineAndMenuLayoutSupport.defineMenuPageLayout(30380, 255, 385, var1 + 40, 3, new int[]{16, 17, 19}, 380);
+        VineAndMenuLayoutSupport.defineMenuPageLayout(30380, 255, 385, var1 + 40, 4, new int[]{16, 17, 18}, 380);
+        VineAndMenuLayoutSupport.defineMenuPageLayout(30380, 166, 474, var1 + 40, 5, new int[]{5}, 370);
+        VineAndMenuLayoutSupport.defineMenuPageLayout(param0 + 30300, 180, 460, 40 + var1, 6, new int[]{2, 5}, 370);
+        VineAndMenuLayoutSupport.defineMenuPageLayout(param0 + 30300, 164, 476, 40 + var1, 7, new int[]{14, 15}, 200);
+        VineAndMenuLayoutSupport.defineMenuPageLayout(param0 + 30300, 166, 474, 40 + var1, 8, new int[]{14, 5}, 370);
+        VineAndMenuLayoutSupport.defineMenuPageLayout(30380, 166, 474, var1 + 40, 9, new int[]{14, 5}, 380);
+        VineAndMenuLayoutSupport.defineMenuPageLayout(param0 + 30300, 180, 460, 40 + var1, 10, new int[]{5}, 370);
         lh.field_b = BoundedRandomAccessFile.field_e.stringWidth(ma.field_a[11]);
         var2Lifetime1 = BoundedRandomAccessFile.field_e.stringWidth(ma.field_a[12]);
         if (!(var2Lifetime1 <= lh.field_b)) {
@@ -202,10 +202,10 @@ final class db implements WidgetRenderer {
         }
         var3Lifetime1 = 4 + BoundedRandomAccessFile.field_e.field_j + BoundedRandomAccessFile.field_e.field_D;
         ReflectionCheckRequest.field_r[7] = BoundedRandomAccessFile.field_e.field_D + 200 + (BoundedRandomAccessFile.field_e.field_C + var3Lifetime1);
-        mc.field_b[7] = 40 + var3Lifetime1;
+        SliderPainter.field_b[7] = 40 + var3Lifetime1;
     }
 
-    db(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    CircularSelectorPainter(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_a = param0;
           this.field_f = param3;

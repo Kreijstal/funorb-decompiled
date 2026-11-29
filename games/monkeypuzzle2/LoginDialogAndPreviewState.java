@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bd {
+final class LoginDialogAndPreviewState {
     static IntrusiveDeque field_b;
     static IntrusiveDeque field_c;
     static String field_a;
@@ -12,7 +12,7 @@ final class bd {
         field_c = null;
         if (param0 >= -4) {
           String var2 = (String) null;
-          bd.showLoginDialogWithIntGuard(true, 37, false, (String) null);
+          LoginDialogAndPreviewState.showLoginDialogWithIntGuard(true, 37, false, (String) null);
         }
     }
 
@@ -23,7 +23,7 @@ final class bd {
     final static void showLoginDialog(boolean param0, byte param1, boolean param2, String param3) {
         try {
           if (param1 != 98) {
-            bd.clearLoginDialogReferences((byte) 46);
+            LoginDialogAndPreviewState.clearLoginDialogReferences((byte) 46);
           }
           RememberedLoginMethod.resetAccountFlowState(param1 ^ -99);
           VineParticle.field_j.closeAllDialogs(param1 ^ 25);
@@ -42,7 +42,7 @@ final class bd {
         if (null == IsaacRandom.field_g) {
           return false;
         }
-        if (dk.field_h.canReadLoginReplyOrGamePackets(param0 - 25949)) {
+        if (TooltipAndWidgetTheme.field_h.canReadLoginReplyOrGamePackets(param0 - 25949)) {
           return true;
         }
         return false;
@@ -58,7 +58,7 @@ final class bd {
     final static void showLoginDialogWithIntGuard(boolean param0, int param1, boolean param2, String param3) {
         try {
           if (param1 != 98) {
-            bd.clearLoginDialogReferences((byte) 46);
+            LoginDialogAndPreviewState.clearLoginDialogReferences((byte) 46);
           }
           RememberedLoginMethod.resetAccountFlowState(param1 ^ -99);
           VineParticle.field_j.closeAllDialogs(param1 ^ 25);

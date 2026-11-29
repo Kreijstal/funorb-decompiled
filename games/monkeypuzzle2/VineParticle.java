@@ -228,7 +228,7 @@ final class VineParticle extends IntrusiveNode {
     final void integratePosition(int param0) {
         float var2 = this.field_e[0];
         float var3 = this.field_e[1];
-        TextFieldValidator.addVectorInPlace(this.field_e, -110, vj.a(uh.scaleVector(this.field_f, 0.00009999999747378752f, (byte) 40), (byte) -2, ClientRasterAndVectorSupport.subtractVectors(this.field_i, 117, this.field_e)));
+        TextFieldValidator.addVectorInPlace(this.field_e, -110, ClientNoticeAndLevelHeaderSupport.addVectors(uh.scaleVector(this.field_f, 0.00009999999747378752f, (byte) 40), (byte) -2, ClientRasterAndVectorSupport.subtractVectors(this.field_i, 117, this.field_e)));
         this.field_i[0] = var2;
         this.field_i[1] = var3;
         if (param0 >= -81) {

@@ -11,7 +11,7 @@ final class j {
     static String field_b;
     static String field_h;
 
-    public static void b(int param0) {
+    public static void clearMenuArtworkAndSupportReferences(int param0) {
         field_d = null;
         field_b = null;
         field_c = null;
@@ -22,11 +22,11 @@ final class j {
           field_h = null;
           return;
         }
-        j.a(-51);
+        j.pollClientNoticeAction(-51);
         field_h = null;
     }
 
-    final static int a(int param0) {
+    final static int pollClientNoticeAction(int param0) {
         int stackIn_10_0 = 0;
         int stackIn_29_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -55,7 +55,7 @@ final class j {
             stackIn_10_0 = 127;
             return stackIn_10_0;
           }
-          ModelMesh.field_f.a(q.a(p.field_a, (byte) -36, ei.field_a), q.a(DirectByteStorage.field_e, (byte) -36, qg.field_c), true);
+          ModelMesh.field_f.a(AccountNameAndNoticeHitTesting.findNoticeActionAt(p.field_a, (byte) -36, ei.field_a), AccountNameAndNoticeHitTesting.findNoticeActionAt(DirectByteStorage.field_e, (byte) -36, qg.field_c), true);
           if (ModelMesh.field_f.c((byte) -99)) {
             var1_int = 1;
           }

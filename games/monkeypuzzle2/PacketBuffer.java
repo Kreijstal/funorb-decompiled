@@ -412,10 +412,10 @@ class PacketBuffer extends IntrusiveNode {
         int var3_intLifetime1;
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          if (mc.field_a >= 10) {
+          if (SliderPainter.field_a >= 10) {
             if (!RasterBufferAndIntroSupport.hasStartupIntroFinished(true)) {
               SoftwareRasterizer.clearRaster();
-              ByteArrayPoolSupport.a(-21639, 320, 240);
+              ByteArrayPoolSupport.drawStartupLogoAnimation(-21639, 320, 240);
               oh.drawRasterToCanvas(0, (byte) 76, 0, param0);
             } else {
               if (k.field_g != 0) {
@@ -431,7 +431,7 @@ class PacketBuffer extends IntrusiveNode {
               var3_int = 1;
               VineDistanceConstraint.field_j = false;
             }
-            PlayerStatsRequest.drawStartupProgressBar(dj.a((byte) 125), BufferedRandomAccessFile.field_i, SocialContactEntry.getStartupLoadingPercent((byte) 86), var3_int != 0, -3);
+            PlayerStatsRequest.drawStartupProgressBar(StartupStatusAndSpriteResources.getStartupLoadingStatus((byte) 125), BufferedRandomAccessFile.field_i, SocialContactEntry.getStartupLoadingPercent((byte) 86), var3_int != 0, -3);
           }
           var3_intLifetime1 = -27 % ((-35 - param1) / 56);
           return;

@@ -25,7 +25,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (param1 != IntrusiveNodeHashTable.field_c) {
               if (ma.field_b == param1) {
                 this.field_p = this.field_p + 30;
-                var3 = mg.field_r;
+                var3 = BeveledTextWidget.field_r;
               }
             } else {
               var3 = pd.field_e;
@@ -45,7 +45,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.field_r = 0;
           var4.field_h = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(pf.field_c, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild((byte) -75, var4);
-          this.field_P = this.createCloseButton(false, (WidgetEventListener) (this), db.field_e);
+          this.field_P = this.createCloseButton(false, (WidgetEventListener) (this), CircularSelectorPainter.field_e);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

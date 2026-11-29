@@ -141,7 +141,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     final static boolean d(int param0) {
         int var1 = 96 / ((37 - param0) / 53);
-        if (mc.field_a < 20) {
+        if (SliderPainter.field_a < 20) {
           return true;
         }
         if (!ValidationStatusWidget.c(false)) {

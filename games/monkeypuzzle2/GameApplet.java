@@ -295,7 +295,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              GameMenuPage.a((String) null, (byte) 124, (Throwable) (var1));
+              GameMenuPage.reportClientError((String) null, (byte) 124, (Throwable) (var1));
               this.showErrorPage((byte) 98, "crash");
             }
             this.shutdownApplet(false, true);
@@ -825,14 +825,14 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         Object var6 = null;
         try {
           var2_long = pf.correctedCurrentTimeMillis(0);
-          var4 = ve.field_w[fe.field_d];
-          ve.field_w[fe.field_d] = var2_long;
+          var4 = ve.field_w[ClientNoticeTextResources.field_d];
+          ve.field_w[ClientNoticeTextResources.field_d] = var2_long;
           if (var4 != 0L &&
             var2_long > var4) {
             var6_int = (int)(-var4 + var2_long);
             jf.field_g = (32000 + (var6_int >> 1)) / var6_int;
           }
-          fe.field_d = 1 + fe.field_d & 31;
+          ClientNoticeTextResources.field_d = 1 + ClientNoticeTextResources.field_d & 31;
           var6 = this;
           synchronized (var6) {
             ke.field_a = AccountNameAvailabilityValidator.field_o;
@@ -923,7 +923,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              GameMenuPage.a((String) null, (byte) 78, var8_ref);
+              GameMenuPage.reportClientError((String) null, (byte) 78, var8_ref);
               this.showErrorPage((byte) 79, "crash");
             }
             return;

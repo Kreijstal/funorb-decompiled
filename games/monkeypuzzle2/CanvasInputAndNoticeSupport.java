@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class af {
+final class CanvasInputAndNoticeSupport {
     static int field_d;
     static String field_b;
     static Sprite field_e;
     static int field_c;
     static IntrusiveDeque field_a;
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_a = null;
         if (param0 > 116) {
           field_e = null;
@@ -16,12 +16,12 @@ final class af {
           return;
         }
         Sprite[] var2 = (Sprite[]) null;
-        af.a(-67, (Sprite[]) null, -37, -110);
+        CanvasInputAndNoticeSupport.configureNoticePanelFrame(-67, (Sprite[]) null, -37, -110);
         field_e = null;
         field_b = null;
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void attachCanvasInputListeners(int param0, java.awt.Canvas param1) {
         RuntimeException var2 = null;
         java.awt.Canvas var3 = null;
         RuntimeException stackIn_7_0 = null;
@@ -38,7 +38,7 @@ final class af {
             return;
           }
           var3 = (java.awt.Canvas) null;
-          af.a(-123, (java.awt.Canvas) null);
+          CanvasInputAndNoticeSupport.attachCanvasInputListeners(-123, (java.awt.Canvas) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -54,13 +54,13 @@ final class af {
         }
     }
 
-    final static void a(int param0, Sprite[] param1, int param2, int param3) {
+    final static void configureNoticePanelFrame(int param0, Sprite[] param1, int param2, int param3) {
         try {
           AccountNameAvailabilityValidator.field_u = new NineSliceFrame(param1);
           VineParticle.field_h = param0;
           SocialContactEntry.field_cb = param2;
           int var4_int = 69 / ((param3 + 60) / 41);
-          vj.a((byte) -123);
+          ClientNoticeAndLevelHeaderSupport.drawClientNoticeFrame((byte) -123);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "af.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

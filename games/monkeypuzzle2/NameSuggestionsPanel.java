@@ -44,7 +44,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        lc var4 = null;
+        UnderlinedLinkPainter var4 = null;
         int var6 = 0;
         var6 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
@@ -56,7 +56,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_C[var4_int] = IntrusiveDeque.a((byte) 83, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
             }
-            var4 = new lc(ButtonWidget.field_z, 0, 1);
+            var4 = new UnderlinedLinkPainter(ButtonWidget.field_z, 0, 1);
             this.field_A = new ButtonWidget[var3_int + 1];
             if (param1 != 560186724) {
               return;
@@ -205,7 +205,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           var1 = new Sprite(540, 140);
-          mc.a(param0 - 8512, var1);
+          SliderPainter.pushSpriteRasterTarget(param0 - 8512, var1);
           MeshViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
           DiskCacheWorker.field_i = 0;

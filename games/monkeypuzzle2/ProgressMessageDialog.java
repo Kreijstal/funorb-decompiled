@@ -101,7 +101,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final static void a(int param0, int param1, int param2, int param3, Sprite[] param4, Sprite[] param5, int param6, int param7, int param8, int param9, BitmapFont param10) {
         try {
-          cf.a((byte) 66);
+          cf.enterConnectionLostState((byte) 66);
           int var11_int = -74 / ((68 - param1) / 47);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ha.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ',' + (param10 != null ? "{...}" : "null") + ')');

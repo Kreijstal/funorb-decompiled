@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fe {
+final class ClientNoticeTextResources {
     static String field_c;
     static BitmapFont field_a;
     static int field_d;

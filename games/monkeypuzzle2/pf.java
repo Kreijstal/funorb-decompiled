@@ -22,7 +22,7 @@ final class pf {
         return var1 + bb.field_b;
     }
 
-    final static int b(int param0) {
+    final static int getNoticeContentWidth(int param0) {
         if (param0 != 1) {
           return -78;
         }

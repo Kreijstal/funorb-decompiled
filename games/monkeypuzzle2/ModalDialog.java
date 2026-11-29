@@ -104,7 +104,7 @@ abstract class ModalDialog extends WidgetContainer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 1) {
-            stackIn_4_0 = mg.field_s;
+            stackIn_4_0 = BeveledTextWidget.field_s;
             return stackIn_4_0;
           }
           stackIn_2_0 = -111;
@@ -136,7 +136,7 @@ abstract class ModalDialog extends WidgetContainer {
             !(ValidationStatusWidget.field_M.field_j >= this.field_p)) {
             ValidationStatusWidget.field_M = new Sprite(this.field_l, this.field_p);
           }
-          mc.a(param0 ^ -8495, ValidationStatusWidget.field_M);
+          SliderPainter.pushSpriteRasterTarget(param0 ^ -8495, ValidationStatusWidget.field_M);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(false, 0, 0);
           super.drawWidget(param0, param1, -param2 - this.field_e, -this.field_r - param3);
@@ -263,7 +263,7 @@ abstract class ModalDialog extends WidgetContainer {
           }
           var2Lifetime11 = PcmResampler.a((byte) 76, "youScored");
           if (var2Lifetime11 != null) {
-            cl.field_b = TextLineMetrics.a(var2Lifetime11, (byte) -66);
+            HighscoreAndMeshSupport.field_b = TextLineMetrics.a(var2Lifetime11, (byte) -66);
           }
           var2Lifetime12 = PcmResampler.a((byte) 76, "pressEnter");
           if (null != var2Lifetime12) {
@@ -492,23 +492,23 @@ abstract class ModalDialog extends WidgetContainer {
           }
           if (var3 != 1) {
             if (var3 == 2) {
-              if (ci.field_b == 1) {
-                ci.field_b = 2;
+              if (VineAndMenuLayoutSupport.field_b == 1) {
+                VineAndMenuLayoutSupport.field_b = 2;
               }
               return;
             }
             if (3 == var3) {
-              if (ci.field_b == 2) {
-                ci.field_b = 1;
+              if (VineAndMenuLayoutSupport.field_b == 2) {
+                VineAndMenuLayoutSupport.field_b = 1;
               }
               return;
             }
             if (var3 != 4) {
-              GameMenuPage.a("F1: " + IndexedSpriteState.a((byte) -109), (byte) 115, (Throwable) null);
+              GameMenuPage.reportClientError("F1: " + IndexedSpriteState.a((byte) -109), (byte) 115, (Throwable) null);
               PacketBuffer.a(-1);
               return;
             }
-            ci.field_b = 1;
+            VineAndMenuLayoutSupport.field_b = 1;
             var4 = var1.readString(-1);
             NameSuggestionsPanel.field_G = ((String) (var4)).intern();
             var5 = var1.readUnsignedByte((byte) 114);

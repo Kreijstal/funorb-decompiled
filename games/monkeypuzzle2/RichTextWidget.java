@@ -191,7 +191,7 @@ class RichTextWidget extends ButtonWidget {
         }
     }
 
-    final static boolean a(int param0, PuzzlePiece param1, int param2, int param3) {
+    final static boolean testPieceAgainstCollisionMask(int param0, PuzzlePiece param1, int param2, int param3) {
         int stackIn_4_0 = 0;
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;
@@ -477,24 +477,24 @@ class RichTextWidget extends ButtonWidget {
         int var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         int var1_intLifetime1;
         try {
-          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 0, 0));
-          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 0, 0));
-          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 1, 0));
-          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 1, 0));
-          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 2, 0));
-          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 2, 0));
-          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 3, 0));
-          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 3, 0));
-          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 4, 0));
-          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 4, 0));
-          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 0, 0));
-          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 0, 0));
+          LoginDialogAndPreviewState.field_b.addFirst(-8212, new PuzzlePiece(1, 0, 0));
+          LoginDialogAndPreviewState.field_b.addFirst(-8212, new PuzzlePiece(1, 0, 0));
+          LoginDialogAndPreviewState.field_b.addFirst(-8212, new PuzzlePiece(1, 1, 0));
+          LoginDialogAndPreviewState.field_b.addFirst(-8212, new PuzzlePiece(1, 1, 0));
+          LoginDialogAndPreviewState.field_b.addFirst(-8212, new PuzzlePiece(1, 2, 0));
+          LoginDialogAndPreviewState.field_b.addFirst(-8212, new PuzzlePiece(1, 2, 0));
+          LoginDialogAndPreviewState.field_b.addFirst(-8212, new PuzzlePiece(1, 3, 0));
+          LoginDialogAndPreviewState.field_b.addFirst(-8212, new PuzzlePiece(1, 3, 0));
+          LoginDialogAndPreviewState.field_b.addFirst(-8212, new PuzzlePiece(1, 4, 0));
+          LoginDialogAndPreviewState.field_b.addFirst(-8212, new PuzzlePiece(1, 4, 0));
+          LoginDialogAndPreviewState.field_b.addFirst(-8212, new PuzzlePiece(1, 0, 0));
+          LoginDialogAndPreviewState.field_b.addFirst(-8212, new PuzzlePiece(1, 0, 0));
           var1_int = 0;
-          var2_ref_ki = (PuzzlePiece) (bd.field_b.beginBackward((byte) -117));
+          var2_ref_ki = (PuzzlePiece) (LoginDialogAndPreviewState.field_b.beginBackward((byte) -117));
           while (var2_ref_ki != null) {
             var2_ref_ki.field_B = rl.field_c[var1_int][0];
             var2_ref_ki.field_q = rl.field_c[var1_int][1];
-            var2_ref_ki = (PuzzlePiece) (bd.field_b.nextBackward((byte) 63));
+            var2_ref_ki = (PuzzlePiece) (LoginDialogAndPreviewState.field_b.nextBackward((byte) 63));
           }
           var4 = 0;
           var1_intLifetime1 = var4;

@@ -9,18 +9,18 @@ final class da {
     final static boolean a(int param0) {
         if (param0 != 352) {
           field_b = (float[][]) null;
-          if (ci.field_a == null) {
+          if (VineAndMenuLayoutSupport.field_a == null) {
             return false;
           }
-          if (ci.field_a.canUseAdaptiveSize(-1)) {
+          if (VineAndMenuLayoutSupport.field_a.canUseAdaptiveSize(-1)) {
             return true;
           }
           return false;
         }
-        if (ci.field_a == null) {
+        if (VineAndMenuLayoutSupport.field_a == null) {
           return false;
         }
-        if (ci.field_a.canUseAdaptiveSize(-1)) {
+        if (VineAndMenuLayoutSupport.field_a.canUseAdaptiveSize(-1)) {
           return true;
         }
         return false;

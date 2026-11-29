@@ -227,13 +227,13 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(pf.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, ButtonWidget.field_z.field_C, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(ValidationStatusIcon.field_K, var1, (WidgetEventListener) null);
         this.field_D = new ButtonWidget(wi.field_a, (WidgetEventListener) null);
-        this.field_z = new ButtonWidget(af.field_b, (WidgetEventListener) null);
+        this.field_z = new ButtonWidget(CanvasInputAndNoticeSupport.field_b, (WidgetEventListener) null);
         this.field_G.field_m = DropTargetWidgetContainer.field_E;
         this.field_G.setFieldValidator(new AccountNameAvailabilityValidator(this.field_G), true);
         this.field_D.field_w = false;
         this.field_D.field_h = (WidgetRenderer) ((Object) new hd());
-        this.field_z.field_h = (WidgetRenderer) ((Object) new lc());
-        this.field_G.field_h = (WidgetRenderer) ((Object) new mg(10000536));
+        this.field_z.field_h = (WidgetRenderer) ((Object) new UnderlinedLinkPainter());
+        this.field_G.field_h = (WidgetRenderer) ((Object) new BeveledTextWidget(10000536));
         int var3 = 20;
         int var4 = 4;
         int var5 = 200;
@@ -343,7 +343,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                   for (var5_int = 0; var4.field_m > var5_int; var5_int++) {
                     if (var4.field_o[var5_int].field_w == 4) {
                       var4.field_o[var5_int].field_t = hd.field_u;
-                      lc.field_f = true;
+                      UnderlinedLinkPainter.field_f = true;
                       if (!var4.field_o[var5_int].field_A) {
                         var4.field_o[var5_int].field_A = true;
                         var3++;
@@ -356,7 +356,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                     if (1 == var4.field_o[var5_intLifetime1].field_w ||
                       6 == var4.field_o[var5_intLifetime1].field_w) {
                       var4.field_o[var5_intLifetime1].field_t = hd.field_u;
-                      lc.field_f = true;
+                      UnderlinedLinkPainter.field_f = true;
                       if (!var4.field_o[var5_intLifetime1].field_A) {
                         var4.field_o[var5_intLifetime1].field_A = true;
                         var3++;

@@ -144,7 +144,7 @@ final class BoundedRandomAccessFile {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              GameMenuPage.a("MGR1: " + param3, (byte) 123, (Throwable) null);
+              GameMenuPage.reportClientError("MGR1: " + param3, (byte) 123, (Throwable) null);
               return;
             }
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

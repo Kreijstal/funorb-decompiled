@@ -1,22 +1,22 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vj {
+final class ClientNoticeAndLevelHeaderSupport {
     static te field_a;
     static IndexedSprite[] field_d;
     static String field_e;
     static String field_c;
     static String[] field_b;
 
-    final static void a(byte param0) {
-        int var1 = pf.b(1);
-        int var2 = SocketConnector.a((byte) 113);
+    final static void drawClientNoticeFrame(byte param0) {
+        int var1 = pf.getNoticeContentWidth(1);
+        int var2 = SocketConnector.getNoticeContentHeight((byte) 113);
         AccountNameAvailabilityValidator.field_u.drawFrame(var1 + (SocialContactEntry.field_cb << 1), -SocialContactEntry.field_cb + sc.field_g, false, -VineParticle.field_h + ArchiveRequest.field_k, (VineParticle.field_h << 1) + var2);
-        ne.a((byte) -107);
+        ne.drawClientNoticeRows((byte) -107);
         if (param0 == -123) {
           return;
         }
-        vj.a(42, -55);
+        ClientNoticeAndLevelHeaderSupport.readLevelSceneIndex(42, -55);
     }
 
     public static void a(int param0) {
@@ -27,11 +27,11 @@ final class vj {
         field_a = null;
         if (param0 != 17812) {
           float[] var2 = (float[]) null;
-          vj.a((float[]) null, (byte) 107, (float[]) null);
+          ClientNoticeAndLevelHeaderSupport.addVectors((float[]) null, (byte) 107, (float[]) null);
         }
     }
 
-    final static float[] a(float[] param0, byte param1, float[] param2) {
+    final static float[] addVectors(float[] param0, byte param1, float[] param2) {
         float[] var3 = null;
         RuntimeException var3_ref = null;
         float[] var4 = null;
@@ -74,7 +74,7 @@ final class vj {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int readLevelSceneIndex(int param0, int param1) {
         byte[] var4 = NodeHashTableIterator.field_d.getFileByName("level" + (param1 + param0), "", -125);
         byte[] var2 = var4;
         if (var4 == null) {
@@ -85,13 +85,13 @@ final class vj {
         return var3.readUnsignedByte((byte) 114);
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawAllDialogLayers(int param0, boolean param1) {
         if (param0 == 1) {
           VineParticle.field_j.drawAllLayers(0, 0, 112);
           return;
         }
         float[] var3 = (float[]) null;
-        vj.a((float[]) null, (byte) 50, (float[]) null);
+        ClientNoticeAndLevelHeaderSupport.addVectors((float[]) null, (byte) 50, (float[]) null);
         VineParticle.field_j.drawAllLayers(0, 0, 112);
     }
 

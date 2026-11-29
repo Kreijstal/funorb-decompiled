@@ -29,7 +29,7 @@ final class lh {
         try {
           pe.field_a = GuestPlayConfirmationForm.a(false, "commonui", param1, "frame_top");
           StandardContentDialog.field_Z = GuestPlayConfirmationForm.a(false, "commonui", param1, "frame_bottom");
-          af.field_e = ma.a(param1, "jagex_logo_grey", 16711680, "commonui");
+          CanvasInputAndNoticeSupport.field_e = ma.a(param1, "jagex_logo_grey", 16711680, "commonui");
           qj.field_C = GuestPlayConfirmationForm.a(false, "commonui", param1, "button");
           hk.field_i = MatchingFieldValidator.a("validation", param1, 0, "commonui");
           pf.field_c = (BitmapFont) ((Object) GameSocketAndFontSupport.loadCoverageBitmapFontByName("commonui", param0, -103, param1, "arezzo12"));
@@ -38,10 +38,10 @@ final class lh {
           var18 = new Sprite(param2.getFileByName("", "button.gif", -128), (java.awt.Component) ((Object) IntHashTable.field_e));
           PasswordValidator.loadFirstIndexedSpriteByName("commonui", param1, (byte) 118, "dropdown");
           var5 = DiskCacheWorker.loadIndexedSpriteFramesByName("commonui", "screen_options", param1, false);
-          vj.field_d = new IndexedSprite[4];
+          ClientNoticeAndLevelHeaderSupport.field_d = new IndexedSprite[4];
           DropTargetWidgetContainer.field_D = new IndexedSprite[4];
           tf.field_a = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{vj.field_d, tf.field_a, DropTargetWidgetContainer.field_D};
+          var6 = new IndexedSprite[][]{ClientNoticeAndLevelHeaderSupport.field_d, tf.field_a, DropTargetWidgetContainer.field_D};
           var20 = new int[4][];
           var17 = var20;
           var7 = var17;

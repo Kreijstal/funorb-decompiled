@@ -85,7 +85,7 @@ final class ll {
                 }
                 var2 = te.a("create_ineligible", -34);
                 if (null != var2) {
-                  fe.field_e = TextLineMetrics.a(var2, (byte) 116);
+                  ClientNoticeTextResources.field_e = TextLineMetrics.a(var2, (byte) 116);
                 }
                 var2 = te.a("usernameprompt", -76);
                 if (null != var2) {
@@ -109,7 +109,7 @@ final class ll {
                 }
                 var2 = te.a("ticketing_oneunread", -79);
                 if (null != var2) {
-                  mc.field_i = TextLineMetrics.a(var2, (byte) -128);
+                  SliderPainter.field_i = TextLineMetrics.a(var2, (byte) -128);
                 }
                 var2 = te.a("ticketing_xunread", param0 ^ -36);
                 if (var2 != null) {
@@ -1014,7 +1014,7 @@ final class ll {
             void loadAccountFormsAndLoadingText() throws java.lang.RuntimeException {
                 var2 = te.a("cancel", -120);
                 if (var2 != null) {
-                  af.field_b = TextLineMetrics.a(var2, (byte) -116);
+                  CanvasInputAndNoticeSupport.field_b = TextLineMetrics.a(var2, (byte) -116);
                 }
                 var2 = te.a("pleaselogintoplay", -127);
                 if (var2 != null) {
@@ -1074,7 +1074,7 @@ final class ll {
                 }
                 var2 = te.a("login", -37);
                 if (var2 != null) {
-                  fe.field_c = TextLineMetrics.a(var2, (byte) 96);
+                  ClientNoticeTextResources.field_c = TextLineMetrics.a(var2, (byte) 96);
                 }
                 var2 = te.a("goback", -67);
                 if (var2 != null) {
@@ -1426,7 +1426,7 @@ final class ll {
                 }
                 var2 = te.a("create_age", param0 ^ -36);
                 if (null != var2) {
-                  mg.field_v = TextLineMetrics.a(var2, (byte) 95);
+                  BeveledTextWidget.field_v = TextLineMetrics.a(var2, (byte) 95);
                 }
                 var2 = te.a("create_u13_email", -27);
                 if (null != var2) {
@@ -1822,7 +1822,7 @@ final class ll {
                 }
                 var2 = te.a("loading_soundeffects", -86);
                 if (null != var2) {
-                  fe.field_b = TextLineMetrics.a(var2, (byte) 79);
+                  ClientNoticeTextResources.field_b = TextLineMetrics.a(var2, (byte) 79);
                 }
                 var2 = te.a("loading_music", -15);
                 if (var2 != null) {
@@ -1838,7 +1838,7 @@ final class ll {
                 }
                 var2 = te.a("loading_extradata", -112);
                 if (var2 != null) {
-                  db.field_b = TextLineMetrics.a(var2, (byte) -43);
+                  CircularSelectorPainter.field_b = TextLineMetrics.a(var2, (byte) -43);
                 }
                 var2 = te.a("loading_languages", -11);
                 if (null != var2) {
@@ -1862,7 +1862,7 @@ final class ll {
                 }
                 var2 = te.a("unpacking_soundeffects", param0 - 16);
                 if (var2 != null) {
-                  bd.field_a = TextLineMetrics.a(var2, (byte) -122);
+                  LoginDialogAndPreviewState.field_a = TextLineMetrics.a(var2, (byte) -122);
                 }
                 var2 = te.a("unpacking_music", -109);
                 if (null != var2) {
@@ -1870,7 +1870,7 @@ final class ll {
                 }
                 var2 = te.a("unpacking_levels", param0 ^ -82);
                 if (null != var2) {
-                  q.field_b = TextLineMetrics.a(var2, (byte) -33);
+                  AccountNameAndNoticeHitTesting.field_b = TextLineMetrics.a(var2, (byte) -33);
                 }
                 var2 = te.a("unpacking_languages", -61);
                 if (null != var2) {
@@ -1952,7 +1952,7 @@ final class ll {
                 }
                 var2 = te.a("returntomainmenu", -45);
                 if (null != var2) {
-                  vj.field_c = TextLineMetrics.a(var2, (byte) -27);
+                  ClientNoticeAndLevelHeaderSupport.field_c = TextLineMetrics.a(var2, (byte) -27);
                 }
                 var2 = te.a("returntopausemenu", param0 - 78);
                 if (var2 != null) {
@@ -2272,7 +2272,7 @@ final class ll {
                 }
                 var2 = te.a("achieved", -96);
                 if (var2 != null) {
-                  vj.field_e = TextLineMetrics.a(var2, (byte) -51);
+                  ClientNoticeAndLevelHeaderSupport.field_e = TextLineMetrics.a(var2, (byte) -51);
                 }
                 var2 = te.a("orbpoints", -101);
                 if (null != var2) {
@@ -2684,7 +2684,7 @@ final class ll {
                 }
                 var2 = te.a("fs_button_close", -11);
                 if (null != var2) {
-                  db.field_e = TextLineMetrics.a(var2, (byte) 117);
+                  CircularSelectorPainter.field_e = TextLineMetrics.a(var2, (byte) 117);
                 }
                 var2 = te.a("fs_button_members", -99);
                 if (null != var2) {
@@ -2708,7 +2708,7 @@ final class ll {
                 }
                 var2 = te.a("fs_timeout", -56);
                 if (var2 != null) {
-                  mg.field_r = TextLineMetrics.a(var2, (byte) 125);
+                  BeveledTextWidget.field_r = TextLineMetrics.a(var2, (byte) 125);
                 }
                 var2 = te.a("fs_button_tryagain", param0 - 110);
                 if (var2 != null) {
@@ -2946,83 +2946,83 @@ final class ll {
                 }
                 var2 = te.a("mustlogin_alternate,1", param0 ^ -15);
                 if (var2 != null) {
-                  vj.field_b[1] = TextLineMetrics.a(var2, (byte) -78);
+                  ClientNoticeAndLevelHeaderSupport.field_b[1] = TextLineMetrics.a(var2, (byte) -78);
                 }
                 var2 = te.a("mustlogin_alternate,2", -125);
                 if (null != var2) {
-                  vj.field_b[2] = TextLineMetrics.a(var2, (byte) 71);
+                  ClientNoticeAndLevelHeaderSupport.field_b[2] = TextLineMetrics.a(var2, (byte) 71);
                 }
                 var2 = te.a("mustlogin_alternate,3", -75);
                 if (null != var2) {
-                  vj.field_b[3] = TextLineMetrics.a(var2, (byte) 81);
+                  ClientNoticeAndLevelHeaderSupport.field_b[3] = TextLineMetrics.a(var2, (byte) 81);
                 }
                 var2 = te.a("mustlogin_alternate,4", param0 ^ -42);
                 if (var2 != null) {
-                  vj.field_b[4] = TextLineMetrics.a(var2, (byte) -70);
+                  ClientNoticeAndLevelHeaderSupport.field_b[4] = TextLineMetrics.a(var2, (byte) -70);
                 }
                 var2 = te.a("mustlogin_alternate,5", -65);
                 if (null != var2) {
-                  vj.field_b[5] = TextLineMetrics.a(var2, (byte) 100);
+                  ClientNoticeAndLevelHeaderSupport.field_b[5] = TextLineMetrics.a(var2, (byte) 100);
                 }
                 var2 = te.a("mustlogin_alternate,6", -80);
                 if (null != var2) {
-                  vj.field_b[6] = TextLineMetrics.a(var2, (byte) -39);
+                  ClientNoticeAndLevelHeaderSupport.field_b[6] = TextLineMetrics.a(var2, (byte) -39);
                 }
                 var2 = te.a("mustlogin_alternate,7", -22);
                 if (var2 != null) {
-                  vj.field_b[7] = TextLineMetrics.a(var2, (byte) 125);
+                  ClientNoticeAndLevelHeaderSupport.field_b[7] = TextLineMetrics.a(var2, (byte) 125);
                 }
                 var2 = te.a("subscription_cost_monthly,0", param0 - 101);
                 if (null != var2) {
-                  gj.field_b[0] = TextLineMetrics.a(var2, (byte) 122);
+                  ClientNoticeAndMenuTransitions.field_b[0] = TextLineMetrics.a(var2, (byte) 122);
                 }
                 var2 = te.a("subscription_cost_monthly,1", param0 - 31);
                 if (var2 != null) {
-                  gj.field_b[1] = TextLineMetrics.a(var2, (byte) 91);
+                  ClientNoticeAndMenuTransitions.field_b[1] = TextLineMetrics.a(var2, (byte) 91);
                 }
                 var2 = te.a("subscription_cost_monthly,2", param0 ^ -50);
                 if (var2 != null) {
-                  gj.field_b[2] = TextLineMetrics.a(var2, (byte) -111);
+                  ClientNoticeAndMenuTransitions.field_b[2] = TextLineMetrics.a(var2, (byte) -111);
                 }
                 var2 = te.a("subscription_cost_monthly,3", -81);
                 if (var2 != null) {
-                  gj.field_b[3] = TextLineMetrics.a(var2, (byte) 111);
+                  ClientNoticeAndMenuTransitions.field_b[3] = TextLineMetrics.a(var2, (byte) 111);
                 }
                 var2 = te.a("subscription_cost_monthly,4", -11);
                 if (var2 != null) {
-                  gj.field_b[4] = TextLineMetrics.a(var2, (byte) 80);
+                  ClientNoticeAndMenuTransitions.field_b[4] = TextLineMetrics.a(var2, (byte) 80);
                 }
                 var2 = te.a("subscription_cost_monthly,5", -14);
                 if (var2 != null) {
-                  gj.field_b[5] = TextLineMetrics.a(var2, (byte) 104);
+                  ClientNoticeAndMenuTransitions.field_b[5] = TextLineMetrics.a(var2, (byte) 104);
                 }
                 var2 = te.a("subscription_cost_monthly,6", -95);
                 if (var2 != null) {
-                  gj.field_b[6] = TextLineMetrics.a(var2, (byte) 95);
+                  ClientNoticeAndMenuTransitions.field_b[6] = TextLineMetrics.a(var2, (byte) 95);
                 }
                 var2 = te.a("subscription_cost_monthly,7", param0 - 63);
                 if (var2 != null) {
-                  gj.field_b[7] = TextLineMetrics.a(var2, (byte) -101);
+                  ClientNoticeAndMenuTransitions.field_b[7] = TextLineMetrics.a(var2, (byte) -101);
                 }
                 var2 = te.a("subscription_cost_monthly,8", param0 ^ -29);
                 if (null != var2) {
-                  gj.field_b[8] = TextLineMetrics.a(var2, (byte) -100);
+                  ClientNoticeAndMenuTransitions.field_b[8] = TextLineMetrics.a(var2, (byte) -100);
                 }
                 var2 = te.a("subscription_cost_monthly,9", -71);
                 if (var2 != null) {
-                  gj.field_b[9] = TextLineMetrics.a(var2, (byte) -85);
+                  ClientNoticeAndMenuTransitions.field_b[9] = TextLineMetrics.a(var2, (byte) -85);
                 }
                 var2 = te.a("subscription_cost_monthly,10", -91);
                 if (var2 != null) {
-                  gj.field_b[10] = TextLineMetrics.a(var2, (byte) -93);
+                  ClientNoticeAndMenuTransitions.field_b[10] = TextLineMetrics.a(var2, (byte) -93);
                 }
                 var2 = te.a("subscription_cost_monthly,11", -55);
                 if (var2 != null) {
-                  gj.field_b[11] = TextLineMetrics.a(var2, (byte) -49);
+                  ClientNoticeAndMenuTransitions.field_b[11] = TextLineMetrics.a(var2, (byte) -49);
                 }
                 var2 = te.a("subscription_cost_monthly,12", -70);
                 if (var2 != null) {
-                  gj.field_b[12] = TextLineMetrics.a(var2, (byte) 110);
+                  ClientNoticeAndMenuTransitions.field_b[12] = TextLineMetrics.a(var2, (byte) 110);
                 }
                 var2 = te.a("sentence_separator", param0 - 122);
                 if (var2 != null) {
@@ -3068,7 +3068,7 @@ final class ll {
           return;
         }
         try {
-          bd.showLoginDialogWithIntGuard(param2, 98, param1, (String) null);
+          LoginDialogAndPreviewState.showLoginDialogWithIntGuard(param2, 98, param1, (String) null);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ll.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }

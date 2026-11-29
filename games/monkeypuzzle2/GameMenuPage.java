@@ -97,7 +97,7 @@ final class GameMenuPage {
         }
     }
 
-    final void b(byte param0) {
+    final void drawMenuPage(byte param0) {
         int discarded$0 = 0;
         int stackIn_23_0 = 0;
         BinaryBitmapFont stackIn_60_0 = null;
@@ -150,7 +150,7 @@ final class GameMenuPage {
         } while (var6 == 0);
         var2_int = 0;
         scanLoop1: while (true) {
-          if (var2_int < dk.field_j) {
+          if (var2_int < TooltipAndWidgetTheme.field_j) {
             stackIn_23_0 = 0;
             if (var6 != 0) {
               break scanLoop1;
@@ -168,7 +168,7 @@ final class GameMenuPage {
           break;
         }
         if (stackIn_23_0 < 119) {
-          discarded$0 = this.a((byte) 24, -74);
+          discarded$0 = this.getOptionTop((byte) 24, -74);
         }
         if (this.field_g != 8 &&
           10 != this.field_g) {
@@ -245,36 +245,36 @@ final class GameMenuPage {
                   }
                   if (decompiledFrameRemainder0) {
                     if (this.field_g == 9) {
-                      this.c(119);
+                      this.drawAccountRequiredPanel(119);
                       decompiledFrameRemainder0 = (var6 != 0);
                     }
                     if ((decompiledFrameRemainder0) &&
                       (this.field_g == 8)) {
-                      GameAssetsAndSpriteSupport.a((byte) -122, this.field_i, false);
+                      GameAssetsAndSpriteSupport.drawAchievementPanel((byte) -122, this.field_i, false);
                       if (var6 != 0) {
-                        GameAssetsAndSpriteSupport.a((byte) -101, this.field_i, true);
-                        GameAssetsAndSpriteSupport.a((byte) -100, this.field_i, false);
-                        this.b(69);
+                        GameAssetsAndSpriteSupport.drawAchievementPanel((byte) -101, this.field_i, true);
+                        GameAssetsAndSpriteSupport.drawAchievementPanel((byte) -100, this.field_i, false);
+                        this.drawHighscorePanel(69);
                       }
                     }
                   }
                 } else {
-                  GameAssetsAndSpriteSupport.a((byte) -101, this.field_i, true);
+                  GameAssetsAndSpriteSupport.drawAchievementPanel((byte) -101, this.field_i, true);
                   if (var6 != 0) {
-                    GameAssetsAndSpriteSupport.a((byte) -100, this.field_i, false);
-                    this.b(69);
+                    GameAssetsAndSpriteSupport.drawAchievementPanel((byte) -100, this.field_i, false);
+                    this.drawHighscorePanel(69);
                   }
                 }
               } else {
-                GameAssetsAndSpriteSupport.a((byte) -100, this.field_i, false);
+                GameAssetsAndSpriteSupport.drawAchievementPanel((byte) -100, this.field_i, false);
                 if (var6 != 0) {
-                  this.b(69);
+                  this.drawHighscorePanel(69);
                 }
               }
             }
           }
         } else {
-          this.b(69);
+          this.drawHighscorePanel(69);
         }
         var3Lifetime2 = 0;
         while (true) {
@@ -289,7 +289,7 @@ final class GameMenuPage {
             stackIn_93_1 = -1;
             stackIn_93_2 = var3Lifetime2;
             stackIn_94_3 = (this.field_c.field_a == var3Lifetime2);
-            this.a(stackIn_93_1, stackIn_93_2, stackIn_94_3);
+            this.drawMenuOption(stackIn_93_1, stackIn_93_2, stackIn_94_3);
             var3Lifetime2++;
             continue;
           }
@@ -378,7 +378,7 @@ final class GameMenuPage {
         return;
     }
 
-    private final int a(int param0, byte param1) {
+    private final int getOptionLeft(int param0, byte param1) {
         int var3;
         boolean decompiledFrameRemainder0 = true;
         if (2 != this.field_g) {
@@ -407,14 +407,14 @@ final class GameMenuPage {
         return 20 + this.field_f[param0].field_m + VineAndMusicSupport.field_a[this.field_g];
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void updatePointerSelection(boolean param0, boolean param1) {
         if (param1) {
-          this.b((byte) -56);
+          this.drawMenuPage((byte) -56);
         }
-        this.field_c.a((byte) 60, this.a(-6, p.field_a, ei.field_a), param0);
+        this.field_c.a((byte) 60, this.findOptionAt(-6, p.field_a, ei.field_a), param0);
     }
 
-    private final void b(int param0) {
+    private final void drawHighscorePanel(int param0) {
         int stackIn_23_0 = 0;
         int stackIn_23_1 = 0;
         int var2;
@@ -439,7 +439,7 @@ final class GameMenuPage {
         }
         if (param0 < 39) {
           var15 = (Throwable) null;
-          GameMenuPage.a((String) null, (byte) -126, (Throwable) null);
+          GameMenuPage.reportClientError((String) null, (byte) -126, (Throwable) null);
         }
         regionExit1: {
           this.field_a.bindAsRenderTarget();
@@ -497,7 +497,7 @@ final class GameMenuPage {
               }
               if (stackIn_23_0 == stackIn_23_1 &&
                 0 != DebouncedFieldValidator.field_f.field_A) {
-                var4.drawString(cl.field_e, 30, var10, 5683782, -1);
+                var4.drawString(HighscoreAndMeshSupport.field_e, 30, var10, 5683782, -1);
                 var4.drawRightAligned(Integer.toString(DebouncedFieldValidator.field_f.field_A), 360, var10, 5683782, -1);
               }
               break;
@@ -520,7 +520,7 @@ final class GameMenuPage {
         this.field_a.drawScaled(130, (-var8 + var3 >> 1) + 90, var2, var8);
     }
 
-    final void a(int param0) {
+    final void tickMenuPage(int param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -541,7 +541,7 @@ final class GameMenuPage {
               this.field_g == 8) {
               DraggableWidgetContainer.field_F = -1;
             }
-            ProxyAuthenticationRequiredException.field_d[this.field_e].c((byte) -122);
+            ProxyAuthenticationRequiredException.field_d[this.field_e].resetPageTransition((byte) -122);
             if (this.field_e == 2) {
               FullscreenStatusDialog.field_S = null;
             }
@@ -587,7 +587,7 @@ final class GameMenuPage {
             if (-1 == this.field_e) {
               continue;
             }
-            ProxyAuthenticationRequiredException.field_d[this.field_e].c((byte) -89);
+            ProxyAuthenticationRequiredException.field_d[this.field_e].resetPageTransition((byte) -89);
             if (var4 == 0) {
               continue;
             }
@@ -630,7 +630,7 @@ final class GameMenuPage {
           if (this.field_c.field_a == -1) {
             continue;
           }
-          this.a(this.field_c.field_a, false, 77);
+          this.activateMenuOption(this.field_c.field_a, false, 77);
           if (var4 == 0) {
             continue;
           }
@@ -638,28 +638,28 @@ final class GameMenuPage {
         }
         if ((decompiledNaturalLoopExit0) &&
           (~this.field_e == ~this.field_g)) {
-          this.field_c.a(this.a(-6, p.field_a, ei.field_a), this.a(-6, DirectByteStorage.field_e, qg.field_c), true);
+          this.field_c.a(this.findOptionAt(-6, p.field_a, ei.field_a), this.findOptionAt(-6, DirectByteStorage.field_e, qg.field_c), true);
           if (this.field_c.field_a != -1) {
-            this.a(this.field_c.field_a, true, 59);
+            this.activateMenuOption(this.field_c.field_a, true, 59);
           }
           if (this.field_e != MouseInputHandler.field_b) {
             this.field_i = 20;
             if (this.field_e != -1) {
-              ProxyAuthenticationRequiredException.field_d[this.field_e].a(true, false);
+              ProxyAuthenticationRequiredException.field_d[this.field_e].updatePointerSelection(true, false);
             }
             this.field_d = true;
           }
           return;
         }
         if (this.field_e != -1) {
-          ProxyAuthenticationRequiredException.field_d[this.field_e].a(false, false);
+          ProxyAuthenticationRequiredException.field_d[this.field_e].updatePointerSelection(false, false);
         }
         this.field_d = true;
         this.field_i = 20;
         return;
     }
 
-    final static void a(String param0, byte param1, Throwable param2) {
+    final static void reportClientError(String param0, byte param1, Throwable param2) {
         try {
           PlatformTaskDispatcher stackIn_14_0;
           int stackIn_14_1;
@@ -746,7 +746,7 @@ final class GameMenuPage {
         }
     }
 
-    private final void a(int param0, int param1, boolean param2) {
+    private final void drawMenuOption(int param0, int param1, boolean param2) {
         String[] array$0 = null;
         String[] stackIn_6_0 = null;
         String[] stackIn_6_1 = null;
@@ -767,8 +767,8 @@ final class GameMenuPage {
         int var14;
         int var11Lifetime1;
         var14 = MonkeyPuzzle2.field_F ? 1 : 0;
-        var4 = this.a((byte) -128, param1);
-        var5 = this.a(param1, (byte) 52);
+        var4 = this.getOptionTop((byte) -128, param1);
+        var5 = this.getOptionLeft(param1, (byte) 52);
         var6 = CacheValueEntry.field_j[this.field_g][param1];
         var7 = ma.field_a[var6];
         if (var7 == null) {
@@ -813,7 +813,7 @@ final class GameMenuPage {
           var12 = -var11 + var8 >> 1;
           var12 = var12 + (lh.field_b + 13);
           var10.drawRightAligned(var7, var12, var10.field_C, var9, -1);
-          sd.field_f.draw(var12, -6 + mc.field_b[this.field_g] / 2);
+          sd.field_f.draw(var12, -6 + SliderPainter.field_b[this.field_g] / 2);
           if (var6 == 11) {
             stackIn_25_0 = DistortionFalloffTables.field_e;
           } else {
@@ -837,14 +837,14 @@ final class GameMenuPage {
         return;
     }
 
-    private final int a(int param0, boolean param1) {
+    private final int getOptionHeight(int param0, boolean param1) {
         if (!param1) {
           return -16;
         }
         return 40;
     }
 
-    private final void c(int param0) {
+    private final void drawAccountRequiredPanel(int param0) {
         this.field_a.bindAsRenderTarget();
         int var2 = 380;
         int var3 = 275;
@@ -866,7 +866,7 @@ final class GameMenuPage {
         int var3;
         var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (param0 < 93) {
-          this.a(121, true, 108);
+          this.activateMenuOption(121, true, 108);
         }
         boolean decompiledFrameRemainder0 = true;
         var2 = this.field_c.field_a;
@@ -959,7 +959,7 @@ final class GameMenuPage {
         return var2;
     }
 
-    private final int a(int param0, int param1, int param2) {
+    private final int findOptionAt(int param0, int param1, int param2) {
         int var4;
         int var5;
         int var6;
@@ -970,15 +970,15 @@ final class GameMenuPage {
         }
         var4 = 0;
         while (CacheValueEntry.field_j[this.field_g].length > var4) {
-          var5 = this.a((byte) -128, var4);
-          stackIn_12_0 = this.a(var4, (byte) 52);
+          var5 = this.getOptionTop((byte) -128, var4);
+          stackIn_12_0 = this.getOptionLeft(var4, (byte) 52);
           if (var6 != 0) {
             return stackIn_12_0;
           }
           if (stackIn_12_0 <= param2 &&
-            param2 < this.b(-6162, var4) &&
+            param2 < this.getOptionRight(-6162, var4) &&
             param1 >= var5 &&
-            param1 < this.a(var4, true) + var5) {
+            param1 < this.getOptionHeight(var4, true) + var5) {
             return var4;
           }
           var4++;
@@ -986,7 +986,7 @@ final class GameMenuPage {
         return -1;
     }
 
-    private final void a(int param0, boolean param1, int param2) {
+    private final void activateMenuOption(int param0, boolean param1, int param2) {
         int fieldTemp$0 = 0;
         boolean stackIn_61_0 = false;
         boolean stackIn_201_0 = false;
@@ -1118,7 +1118,7 @@ final class GameMenuPage {
               }
               if (this.field_c.a((byte) 10)) {
                 var5 = lh.field_b + 137;
-                var6 = (-var5 + (this.a(param0, (byte) 52) + this.b(-6162, param0)) >> 1) - (-lh.field_b - 30);
+                var6 = (-var5 + (this.getOptionLeft(param0, (byte) 52) + this.getOptionRight(-6162, param0)) >> 1) - (-lh.field_b - 30);
                 var7 = ((-var6 + ei.field_a) * 256 + 4608) / 146;
                 if (var7 <= 0) {
                   qb.a(256, 0);
@@ -1169,7 +1169,7 @@ final class GameMenuPage {
               {
                 if (this.field_c.a((byte) 10)) {
                   var5 = lh.field_b + 128 + 9;
-                  var6 = 30 + (this.a(param0, (byte) 52) - (-this.b(-6162, param0) + var5) >> 1) + lh.field_b;
+                  var6 = 30 + (this.getOptionLeft(param0, (byte) 52) - (-this.getOptionRight(-6162, param0) + var5) >> 1) + lh.field_b;
                   var7 = 256 * (ei.field_a - (var6 - 18)) / 146;
                   if (var7 <= 0) {
                     w.setMusicVolume(-1, 0);
@@ -1239,20 +1239,20 @@ final class GameMenuPage {
                 if (var6 != 0) {
                   if (var6 != 1) {
                     var7 = var5 / 3;
-                    cl.field_d = cl.field_d + var7;
+                    HighscoreAndMeshSupport.field_d = HighscoreAndMeshSupport.field_d + var7;
                     ByteArrayPoolSupport.field_b = ByteArrayPoolSupport.field_b - (-var7 + var5);
                     if (var8 != 0) {
                       ByteArrayPoolSupport.field_b = ByteArrayPoolSupport.field_b - var5;
-                      cl.field_d = cl.field_d + var5;
+                      HighscoreAndMeshSupport.field_d = HighscoreAndMeshSupport.field_d + var5;
                     }
                   } else {
                     ByteArrayPoolSupport.field_b = ByteArrayPoolSupport.field_b - var5;
                     if (var8 != 0) {
-                      cl.field_d = cl.field_d + var5;
+                      HighscoreAndMeshSupport.field_d = HighscoreAndMeshSupport.field_d + var5;
                     }
                   }
                 } else {
-                  cl.field_d = cl.field_d + var5;
+                  HighscoreAndMeshSupport.field_d = HighscoreAndMeshSupport.field_d + var5;
                 }
                 DebouncedFieldValidator.field_f.updateScoreText(-19921);
                 DebouncedFieldValidator.field_f.field_I = -1;
@@ -1349,7 +1349,7 @@ final class GameMenuPage {
                 break;
               }
               if (8 == this.field_g) {
-                gj.a(0, 8, 5);
+                ClientNoticeAndMenuTransitions.beginMenuPageTransition(0, 8, 5);
                 if (var8 == 0) {
                   break;
                 }
@@ -1371,7 +1371,7 @@ final class GameMenuPage {
                 } else {
                   var5 = 2;
                 }
-                gj.a(0, 7, var5);
+                ClientNoticeAndMenuTransitions.beginMenuPageTransition(0, 7, var5);
                 if (var8 == 0) {
                   break;
                 }
@@ -1379,7 +1379,7 @@ final class GameMenuPage {
               if (this.field_g != 9) {
                 break;
               }
-              gj.a(0, 9, 2);
+              ClientNoticeAndMenuTransitions.beginMenuPageTransition(0, 9, 2);
               if (var8 == 0) {
                 break;
               }
@@ -1521,7 +1521,7 @@ final class GameMenuPage {
             if (param6 < 0) {
               param6 = 0;
             }
-            SoftwareRasterizer.field_i[param4] = bd.bitwiseOr(param7, bd.bitwiseOr(param2 << 16, param6 << 8));
+            SoftwareRasterizer.field_i[param4] = LoginDialogAndPreviewState.bitwiseOr(param7, LoginDialogAndPreviewState.bitwiseOr(param2 << 16, param6 << 8));
             param4--;
             continue;
           }
@@ -1529,7 +1529,7 @@ final class GameMenuPage {
         }
     }
 
-    final void c(byte param0) {
+    final void resetPageTransition(byte param0) {
         this.field_d = false;
         this.field_i = 0;
         int var2 = -55 % ((param0 + 6) / 62);
@@ -1593,34 +1593,34 @@ final class GameMenuPage {
 
     }
 
-    private final int b(int param0, int param1) {
+    private final int getOptionRight(int param0, int param1) {
         if (this.field_g != 2 && (3 != this.field_g &&
           this.field_g != 4 ||
           param1 < 2)) {
           return tj.field_c[this.field_g];
         }
         if (param0 != -6162) {
-          this.a(false, true);
+          this.updatePointerSelection(false, true);
         }
-        return this.a(param1, (byte) 52) + this.field_f[param1].field_m;
+        return this.getOptionLeft(param1, (byte) 52) + this.field_f[param1].field_m;
     }
 
-    private final int a(byte param0, int param1) {
+    private final int getOptionTop(byte param0, int param1) {
         if (this.field_g == 2) {
           if (param1 < 3) {
             return ReflectionCheckRequest.field_r[this.field_g];
           }
           if (param0 > -127) {
-            this.a(false, false);
+            this.updatePointerSelection(false, false);
           }
-          return mc.field_b[this.field_g] + ReflectionCheckRequest.field_r[this.field_g];
+          return SliderPainter.field_b[this.field_g] + ReflectionCheckRequest.field_r[this.field_g];
         }
         if ((this.field_g == 3 ||
           this.field_g == 4) &&
           param1 >= 2) {
-          return mc.field_b[this.field_g] + ReflectionCheckRequest.field_r[this.field_g];
+          return SliderPainter.field_b[this.field_g] + ReflectionCheckRequest.field_r[this.field_g];
         }
-        return mc.field_b[this.field_g] * param1 + ReflectionCheckRequest.field_r[this.field_g];
+        return SliderPainter.field_b[this.field_g] * param1 + ReflectionCheckRequest.field_r[this.field_g];
     }
 
     static {

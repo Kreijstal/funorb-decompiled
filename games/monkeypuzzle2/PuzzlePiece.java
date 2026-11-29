@@ -241,7 +241,7 @@ final class PuzzlePiece extends DualLinkNode {
             var6 = var6 | 16;
           }
           SectorCacheStore.field_c.writeByte(var6, -49152);
-          var7 = lc.readSavedAppletSettings(WidgetStyleProperties.getActiveApplet(false), (byte) -89);
+          var7 = UnderlinedLinkPainter.readSavedAppletSettings(WidgetStyleProperties.getActiveApplet(false), (byte) -89);
           if (var7 == null) {
             var7 = "";
           }

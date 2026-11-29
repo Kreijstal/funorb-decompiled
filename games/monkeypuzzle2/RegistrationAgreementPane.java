@@ -289,7 +289,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           if (null != var45.field_N &&
             var45.field_D > 1) {
             var61 = var45.field_N;
-            NineSliceFrame.groupMeshFacesByPriority(cl.field_g, 0, var61, 0, 115);
+            NineSliceFrame.groupMeshFacesByPriority(HighscoreAndMeshSupport.field_g, 0, var61, 0, 115);
           } else {
             bb.a(121);
           }
@@ -298,7 +298,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           var41 = var50;
           var8 = var41;
           var65 = new int[param5.field_r];
-          var64 = gj.field_c;
+          var64 = ClientNoticeAndMenuTransitions.field_c;
           var63 = vd.field_a;
           var62 = TextAccountCredentials.field_j;
           for (var13 = 0; var13 < param5.field_r; var13++) {
@@ -334,23 +334,23 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           var44 = 0;
           var13Lifetime1 = var44;
           while (var44 < FullscreenStatusDialog.field_R) {
-            var14Lifetime1 = dj.field_c[var44];
+            var14Lifetime1 = StartupStatusAndSpriteResources.field_c[var44];
             var15Lifetime1 = param5.field_u[var14Lifetime1];
             var16 = param5.field_L[var14Lifetime1];
             var17 = param5.field_C[var14Lifetime1];
-            if (gj.field_c.length > param5.field_d[var14Lifetime1]) {
+            if (ClientNoticeAndMenuTransitions.field_c.length > param5.field_d[var14Lifetime1]) {
               stackIn_25_0 = param5.field_d[var14Lifetime1];
             } else {
               stackIn_25_0 = -1;
             }
             var18 = stackIn_25_0;
-            if (gj.field_c.length <= param5.field_n[var14Lifetime1]) {
+            if (ClientNoticeAndMenuTransitions.field_c.length <= param5.field_n[var14Lifetime1]) {
               stackIn_28_0 = -1;
             } else {
               stackIn_28_0 = param5.field_n[var14Lifetime1];
             }
             var19 = stackIn_28_0;
-            if (gj.field_c.length <= param5.field_A[var14Lifetime1]) {
+            if (ClientNoticeAndMenuTransitions.field_c.length <= param5.field_A[var14Lifetime1]) {
               stackIn_31_0 = -1;
             } else {
               stackIn_31_0 = param5.field_A[var14Lifetime1];

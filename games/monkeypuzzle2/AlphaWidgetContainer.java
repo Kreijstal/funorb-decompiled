@@ -59,7 +59,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           return;
         }
         Sprite var6 = new Sprite(this.field_v.field_l, this.field_v.field_p);
-        mc.a(-8497, var6);
+        SliderPainter.pushSpriteRasterTarget(-8497, var6);
         this.field_v.drawWidget(param0, param1, 0, 0);
         tj.b(param0 ^ 659);
         var6.drawWithOpacity(param3 + this.field_r, param2 + this.field_e, this.field_F);
@@ -99,7 +99,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         int var2Lifetime1Lifetime1;
         if (param0 != 122) {
           field_D = 13;
-          if (af.field_c <= 0) {
+          if (CanvasInputAndNoticeSupport.field_c <= 0) {
             if (!ok.a(false)) {
               var2 = 1;
               var3 = BoundedRandomAccessFile.field_e;
@@ -118,13 +118,13 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             PcmOutputWorker.a(RichTextLayout.field_r, DelegatingCanvas.field_b, 480, ((BitmapFont) ((Object) var3Lifetime4)).field_j + ((BitmapFont) ((Object) var3Lifetime4)).field_D, (RichTextLayout.field_r.field_C + RichTextLayout.field_r.field_D) / 2, SpriteState.field_o, 8, 2, var2Lifetime4, param1, 240, ((BitmapFont) ((Object) var3Lifetime4)).field_j, RichTextLayout.field_r.field_j, 8, 320, var3Lifetime4);
             return;
           }
-          af.a(20, AwtRasterBuffer.field_f);
+          CanvasInputAndNoticeSupport.attachCanvasInputListeners(20, AwtRasterBuffer.field_f);
           var2Lifetime5 = 2;
           var3Lifetime5 = BoundedRandomAccessFile.field_e;
           PcmOutputWorker.a(RichTextLayout.field_r, DelegatingCanvas.field_b, 480, ((BitmapFont) ((Object) var3Lifetime5)).field_j + ((BitmapFont) ((Object) var3Lifetime5)).field_D, (RichTextLayout.field_r.field_C + RichTextLayout.field_r.field_D) / 2, SpriteState.field_o, 8, 2, var2Lifetime5, param1, 240, ((BitmapFont) ((Object) var3Lifetime5)).field_j, RichTextLayout.field_r.field_j, 8, 320, var3Lifetime5);
           return;
         }
-        if (af.field_c <= 0) {
+        if (CanvasInputAndNoticeSupport.field_c <= 0) {
           if (!ok.a(false)) {
             var2Lifetime1 = 1;
             var3Lifetime1 = BoundedRandomAccessFile.field_e;
@@ -143,7 +143,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           PcmOutputWorker.a(RichTextLayout.field_r, DelegatingCanvas.field_b, 480, ((BitmapFont) ((Object) var3Lifetime2)).field_j + ((BitmapFont) ((Object) var3Lifetime2)).field_D, (RichTextLayout.field_r.field_C + RichTextLayout.field_r.field_D) / 2, SpriteState.field_o, 8, 2, var2Lifetime2, param1, 240, ((BitmapFont) ((Object) var3Lifetime2)).field_j, RichTextLayout.field_r.field_j, 8, 320, var3Lifetime2);
           return;
         }
-        af.a(20, AwtRasterBuffer.field_f);
+        CanvasInputAndNoticeSupport.attachCanvasInputListeners(20, AwtRasterBuffer.field_f);
         var2Lifetime3 = 2;
         var3Lifetime3 = BoundedRandomAccessFile.field_e;
         PcmOutputWorker.a(RichTextLayout.field_r, DelegatingCanvas.field_b, 480, ((BitmapFont) ((Object) var3Lifetime3)).field_j + ((BitmapFont) ((Object) var3Lifetime3)).field_D, (RichTextLayout.field_r.field_C + RichTextLayout.field_r.field_D) / 2, SpriteState.field_o, 8, 2, var2Lifetime3, param1, 240, ((BitmapFont) ((Object) var3Lifetime3)).field_j, RichTextLayout.field_r.field_j, 8, 320, var3Lifetime3);

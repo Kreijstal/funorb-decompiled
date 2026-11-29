@@ -42,7 +42,7 @@ final class PasswordValidator extends TextFieldValidator {
         var5 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           var1_int = -126 / ((param0 - 64) / 47);
-          var2 = cl.field_g;
+          var2 = HighscoreAndMeshSupport.field_g;
           var3 = 0;
           var4 = var2.length;
           while (var3 < var4) {

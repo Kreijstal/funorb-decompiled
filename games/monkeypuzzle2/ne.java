@@ -6,7 +6,7 @@ final class ne {
     static FrameTimer field_c;
     static int field_b;
 
-    final static EmailValidationError a(String param0, byte param1) {
+    final static EmailValidationError validateEmailDomain(String param0, byte param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -68,7 +68,7 @@ final class ne {
         }
     }
 
-    final static void a(byte param0) {
+    final static void drawClientNoticeRows(byte param0) {
         int var3 = 0;
         int stackIn_19_0 = 0;
         int stackIn_22_0 = 0;
@@ -109,7 +109,7 @@ final class ne {
           for (var3 = 0; BoundedRandomAccessFile.field_k.length > var3; var3++) {
             var4 = gh.field_a[var3];
             if (0 > var4) {
-              var5 = lc.field_e;
+              var5 = UnderlinedLinkPainter.field_e;
             } else {
               if (ModelMesh.field_f.field_a != var4) {
                 var5 = qj.field_D;
@@ -161,7 +161,7 @@ final class ne {
             var8Lifetime1 = -(var7Lifetime1 >> 1) + jc.field_b;
             if (var4 >= 0) {
               if (var4 == ModelMesh.field_f.field_a) {
-                stackIn_44_0 = mg.field_u;
+                stackIn_44_0 = BeveledTextWidget.field_u;
               } else {
                 stackIn_44_0 = HighscoreTableRequest.field_j;
               }
@@ -176,7 +176,7 @@ final class ne {
               ImageProducerRasterBuffer.field_o.drawString(var6, var8Lifetime1, da.field_a + var1_int, var5, -1);
               var1_int = var1_int + (GamePacketBuffer.field_n + vf.field_b + SoundCache.field_a);
             } else {
-              fe.field_a.drawString(var6, var8Lifetime1, ResizableModalDialog.field_M + var1_int, var5, -1);
+              ClientNoticeTextResources.field_a.drawString(var6, var8Lifetime1, ResizableModalDialog.field_M + var1_int, var5, -1);
               var1_int = var1_int + WhirlpoolHasher.field_a;
             }
           }
@@ -208,7 +208,7 @@ final class ne {
           VineParticle.field_j.snapAndPruneDialogs(true);
         }
         if (!param0) {
-          ne.a((byte) -120);
+          ne.drawClientNoticeRows((byte) -120);
         }
         if (null != PendingGameProgressWrite.field_f) {
           PendingGameProgressWrite.field_f.freezeNormalProgressAnimation(true);

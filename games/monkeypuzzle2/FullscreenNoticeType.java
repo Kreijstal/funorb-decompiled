@@ -37,7 +37,7 @@ final class FullscreenNoticeType {
           }
           PendingGameProgressWrite.field_f.setProgress(param1, param0, 4210752, param2);
           SoftwareRasterizer.clearRaster();
-          vj.a(1, true);
+          ClientNoticeAndLevelHeaderSupport.drawAllDialogLayers(1, true);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "kg.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

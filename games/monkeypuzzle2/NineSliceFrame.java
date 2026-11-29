@@ -156,11 +156,11 @@ final class NineSliceFrame {
               }
               incrementValue$1 = var6;
               var6++;
-              param1 = dj.field_c[incrementValue$1];
+              param1 = StartupStatusAndSpriteResources.field_c[incrementValue$1];
               dupTemp$2 = param2[param1];
               dupTemp$3 = param0[dupTemp$2];
               param0[dupTemp$2] = dupTemp$3 + 1;
-              dj.field_c[dupTemp$3] = param1;
+              StartupStatusAndSpriteResources.field_c[dupTemp$3] = param1;
             }
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -204,13 +204,13 @@ final class NineSliceFrame {
         return (int)(1000000000L / ed.field_d);
     }
 
-    final static dk b(int param0) {
+    final static TooltipAndWidgetTheme b(int param0) {
         if (param0 != -11451) {
-          return (dk) null;
+          return (TooltipAndWidgetTheme) null;
         }
         if (null == ok.field_f) {
-          ok.field_f = new dk();
-          ok.field_f.a(ButtonWidget.field_z, false);
+          ok.field_f = new TooltipAndWidgetTheme();
+          ok.field_f.initializeDefaultWidgetStyles(ButtonWidget.field_z, false);
           ok.field_f.field_m = pf.field_c;
           ok.field_f.field_p = 6;
           ok.field_f.field_f = 4;

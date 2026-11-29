@@ -159,8 +159,8 @@ abstract class ArchiveNetworkClient {
         ValidationStatusIcon.a(AwtRasterBuffer.field_f, (byte) 9);
         AwtRasterBuffer.field_f.exitFullscreen((byte) -107, TextAccountCredentials.field_k);
         AwtRasterBuffer.field_f = null;
-        if (ci.field_a != null) {
-          ci.field_a.restoreWindowedSize(0);
+        if (VineAndMenuLayoutSupport.field_a != null) {
+          VineAndMenuLayoutSupport.field_a.restoreWindowedSize(0);
         }
         if (param0 > 98) {
           IntHashTable.field_e.requestFocus();

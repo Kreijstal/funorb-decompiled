@@ -262,7 +262,7 @@ final class PlayerStatsRequest extends IntrusiveNode {
           var4 = var15.readUnsignedByte((byte) 114);
           if (var4 != 0) {
             var5 = var3.field_j;
-            SecondaryNodeDeque.field_d[0] = cl.field_e;
+            SecondaryNodeDeque.field_d[0] = HighscoreAndMeshSupport.field_e;
             for (var6_int = 1; var6_int < var4; var6_int++) {
               SecondaryNodeDeque.field_d[var6_int] = var13.readString(-1);
             }

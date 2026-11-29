@@ -103,7 +103,7 @@ final class sc {
               PacketBuffer.a(-1);
               return;
             }
-            GameMenuPage.a("A1: " + IndexedSpriteState.a((byte) -21), (byte) 126, (Throwable) null);
+            GameMenuPage.reportClientError("A1: " + IndexedSpriteState.a((byte) -21), (byte) 126, (Throwable) null);
             PacketBuffer.a(-1);
           } else {
             var3_ref_uh = (uh) (ButtonWidget.field_v.beginBackward((byte) -117));

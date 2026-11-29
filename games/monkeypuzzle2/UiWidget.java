@@ -357,7 +357,7 @@ class UiWidget extends IntrusiveNode {
             if (param2 >= 105) {
               var12 = SecondaryNodeDequeIterator.a((byte) -128);
               if (var12 != null) {
-                GzipDecompressor.field_b.a(ByteArrayPoolSupport.field_a, 68, DropTargetWidgetContainer.field_G, var12);
+                GzipDecompressor.field_b.drawTooltip(ByteArrayPoolSupport.field_a, 68, DropTargetWidgetContainer.field_G, var12);
               }
               return;
             }
@@ -365,7 +365,7 @@ class UiWidget extends IntrusiveNode {
             this.pointerReleased(88, 31, (UiWidget) null, -103, 118, -124);
             var11 = SecondaryNodeDequeIterator.a((byte) -128);
             if (var11 != null) {
-              GzipDecompressor.field_b.a(ByteArrayPoolSupport.field_a, 68, DropTargetWidgetContainer.field_G, var11);
+              GzipDecompressor.field_b.drawTooltip(ByteArrayPoolSupport.field_a, 68, DropTargetWidgetContainer.field_G, var11);
             }
             return;
           }
@@ -374,7 +374,7 @@ class UiWidget extends IntrusiveNode {
           if (var6 != 0) {
             var8 = SecondaryNodeDequeIterator.a((byte) -128);
             if (var8 != null) {
-              GzipDecompressor.field_b.a(ByteArrayPoolSupport.field_a, 68, DropTargetWidgetContainer.field_G, var8);
+              GzipDecompressor.field_b.drawTooltip(ByteArrayPoolSupport.field_a, 68, DropTargetWidgetContainer.field_G, var8);
             }
             return;
           }
@@ -656,12 +656,12 @@ class UiWidget extends IntrusiveNode {
               }
             }
             if (SecondaryNodeDeque.field_a != 0) {
-              q.field_a = SecondaryNodeDeque.field_a;
+              AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
               ef.a(107, this.getTooltipText((byte) 54));
               return param3;
             }
-            if (0 == q.field_a) {
-              q.field_a = SecondaryNodeDeque.field_a;
+            if (0 == AccountNameAndNoticeHitTesting.field_a) {
+              AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
               ef.a(107, this.getTooltipText((byte) 54));
               return param3;
             }
@@ -673,23 +673,23 @@ class UiWidget extends IntrusiveNode {
               }
               AlternateAccountIdCredentials.field_n = null;
             }
-            q.field_a = SecondaryNodeDeque.field_a;
+            AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
             ef.a(107, this.getTooltipText((byte) 54));
             return param3;
           }
           if (var5 == 0) {
-            q.field_a = SecondaryNodeDeque.field_a;
+            AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
             ef.a(107, this.getTooltipText((byte) 54));
             return param3;
           }
           if (LoginCredentials.field_d == 0) {
-            q.field_a = SecondaryNodeDeque.field_a;
+            AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
             ef.a(107, this.getTooltipText((byte) 54));
             return param3;
           }
           this.blur(13104);
           if (var7 == 0) {
-            q.field_a = SecondaryNodeDeque.field_a;
+            AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
             ef.a(107, this.getTooltipText((byte) 54));
             return param3;
           }
@@ -708,12 +708,12 @@ class UiWidget extends IntrusiveNode {
             }
           }
           if (SecondaryNodeDeque.field_a != 0) {
-            q.field_a = SecondaryNodeDeque.field_a;
+            AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
             ef.a(107, this.getTooltipText((byte) 54));
             return param3;
           }
-          if (0 == q.field_a) {
-            q.field_a = SecondaryNodeDeque.field_a;
+          if (0 == AccountNameAndNoticeHitTesting.field_a) {
+            AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
             ef.a(107, this.getTooltipText((byte) 54));
             return param3;
           }
@@ -725,25 +725,25 @@ class UiWidget extends IntrusiveNode {
             }
             AlternateAccountIdCredentials.field_n = null;
           }
-          q.field_a = SecondaryNodeDeque.field_a;
+          AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
           ef.a(107, this.getTooltipText((byte) 54));
           return param3;
         }
         var5Lifetime1 = this.isFocused((byte) 74) ? 1 : 0;
         if (!param3) {
           if (var5Lifetime1 == 0) {
-            q.field_a = SecondaryNodeDeque.field_a;
+            AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
             ef.a(107, this.getTooltipText((byte) 54));
             return param3;
           }
           if (LoginCredentials.field_d == 0) {
-            q.field_a = SecondaryNodeDeque.field_a;
+            AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
             ef.a(107, this.getTooltipText((byte) 54));
             return param3;
           }
           this.blur(13104);
           if (var7 == 0) {
-            q.field_a = SecondaryNodeDeque.field_a;
+            AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
             ef.a(107, this.getTooltipText((byte) 54));
             return param3;
           }
@@ -758,12 +758,12 @@ class UiWidget extends IntrusiveNode {
             param3 = false;
           }
           if (SecondaryNodeDeque.field_a != 0) {
-            q.field_a = SecondaryNodeDeque.field_a;
+            AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
             ef.a(107, this.getTooltipText((byte) 54));
             return param3;
           }
-          if (0 == q.field_a) {
-            q.field_a = SecondaryNodeDeque.field_a;
+          if (0 == AccountNameAndNoticeHitTesting.field_a) {
+            AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
             ef.a(107, this.getTooltipText((byte) 54));
             return param3;
           }
@@ -775,7 +775,7 @@ class UiWidget extends IntrusiveNode {
             }
             AlternateAccountIdCredentials.field_n = null;
           }
-          q.field_a = SecondaryNodeDeque.field_a;
+          AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
           ef.a(107, this.getTooltipText((byte) 54));
           return param3;
         }
@@ -783,12 +783,12 @@ class UiWidget extends IntrusiveNode {
           if (var5Lifetime1 == 0) {
             if (LoginCredentials.field_d == 0) {
               if (SecondaryNodeDeque.field_a != 0) {
-                q.field_a = SecondaryNodeDeque.field_a;
+                AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
                 ef.a(107, this.getTooltipText((byte) 54));
                 return param3;
               }
-              if (0 == q.field_a) {
-                q.field_a = SecondaryNodeDeque.field_a;
+              if (0 == AccountNameAndNoticeHitTesting.field_a) {
+                AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
                 ef.a(107, this.getTooltipText((byte) 54));
                 return param3;
               }
@@ -801,7 +801,7 @@ class UiWidget extends IntrusiveNode {
                 }
                 AlternateAccountIdCredentials.field_n = null;
               }
-              q.field_a = SecondaryNodeDeque.field_a;
+              AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
               ef.a(107, this.getTooltipText((byte) 54));
               return param3;
             }
@@ -810,12 +810,12 @@ class UiWidget extends IntrusiveNode {
             } else {
             }
             if (SecondaryNodeDeque.field_a != 0) {
-              q.field_a = SecondaryNodeDeque.field_a;
+              AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
               ef.a(107, this.getTooltipText((byte) 54));
               return param3;
             }
-            if (0 == q.field_a) {
-              q.field_a = SecondaryNodeDeque.field_a;
+            if (0 == AccountNameAndNoticeHitTesting.field_a) {
+              AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
               ef.a(107, this.getTooltipText((byte) 54));
               return param3;
             }
@@ -828,7 +828,7 @@ class UiWidget extends IntrusiveNode {
               }
               AlternateAccountIdCredentials.field_n = null;
             }
-            q.field_a = SecondaryNodeDeque.field_a;
+            AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
             ef.a(107, this.getTooltipText((byte) 54));
             return param3;
           }
@@ -837,7 +837,7 @@ class UiWidget extends IntrusiveNode {
         regionExit1: {
           if (LoginCredentials.field_d == 0) {
             if (((SecondaryNodeDeque.field_a == 0)) &&
-              ((0 != q.field_a))) {
+              ((0 != AccountNameAndNoticeHitTesting.field_a))) {
               this.pointerReleased(param1, ei.field_a, this, p.field_a, 0, param0);
               var30 = AlternateAccountIdCredentials.field_n;
               var6Lifetime1 = var30;
@@ -859,7 +859,7 @@ class UiWidget extends IntrusiveNode {
                 if (var7 != 0) {
                   param3 = false;
                   if (SecondaryNodeDeque.field_a == 0 &&
-                    0 != q.field_a) {
+                    0 != AccountNameAndNoticeHitTesting.field_a) {
                     this.pointerReleased(param1, ei.field_a, this, p.field_a, 0, param0);
                     var31 = AlternateAccountIdCredentials.field_n;
                     var6Lifetime1Lifetime1 = var31;
@@ -876,7 +876,7 @@ class UiWidget extends IntrusiveNode {
               }
             }
             if (SecondaryNodeDeque.field_a == 0 &&
-              0 != q.field_a) {
+              0 != AccountNameAndNoticeHitTesting.field_a) {
               this.pointerReleased(param1, ei.field_a, this, p.field_a, 0, param0);
               var32 = AlternateAccountIdCredentials.field_n;
               if (var32 == null) {
@@ -889,7 +889,7 @@ class UiWidget extends IntrusiveNode {
             }
           }
         }
-        q.field_a = SecondaryNodeDeque.field_a;
+        AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
         ef.a(107, this.getTooltipText((byte) 54));
         return param3;
     }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ve extends mg {
+final class ve extends BeveledTextWidget {
     static ResourceArchive field_z;
     static te field_A;
     static int[][] field_x;

@@ -52,11 +52,11 @@ final class ValidationStatusIcon extends ButtonWidget {
           if (null != wi.field_e &&
             wi.field_e.field_k >= var9 &&
             wi.field_e.field_j >= var10) {
-            mc.a(param0 ^ -8495, wi.field_e);
+            SliderPainter.pushSpriteRasterTarget(param0 ^ -8495, wi.field_e);
             SoftwareRasterizer.clearRaster();
           } else {
             wi.field_e = new Sprite(var9, var10);
-            mc.a(-8497, wi.field_e);
+            SliderPainter.pushSpriteRasterTarget(-8497, wi.field_e);
           }
           var12.drawRotatedAboutBilinear(112, 144, var12.field_m << 4, var12.field_n << 4, -this.field_D << 10, 4096);
           tj.b(653);
@@ -90,7 +90,7 @@ final class ValidationStatusIcon extends ButtonWidget {
         int var7 = 0;
         var7 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          if (wh.field_b != dk.field_h) {
+          if (wh.field_b != TooltipAndWidgetTheme.field_h) {
             return false;
           }
           var2_long = pf.correctedCurrentTimeMillis(0);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class q {
+final class AccountNameAndNoticeHitTesting {
     static sd field_c;
     static String field_b;
     static int field_a;
@@ -79,7 +79,7 @@ final class q {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1) {
-            q.a(111, (byte) -112, -29);
+            AccountNameAndNoticeHitTesting.findNoticeActionAt(111, (byte) -112, -29);
           }
           stackIn_3_0 = EditableTextField.a(false, param0, (byte) 20);
           return stackIn_3_0;
@@ -97,7 +97,7 @@ final class q {
         }
     }
 
-    final static int a(int param0, byte param1, int param2) {
+    final static int findNoticeActionAt(int param0, byte param1, int param2) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;

@@ -78,7 +78,7 @@ final class StripedProgressWidget extends UiWidget {
         int var12Lifetime1;
         var13 = MonkeyPuzzle2.field_F ? 1 : 0;
         var14 = new Sprite(this.field_v * 2, this.field_p);
-        mc.a(param0 ^ -8551, var14);
+        SliderPainter.pushSpriteRasterTarget(param0 ^ -8551, var14);
         var5 = this.field_p >> 1;
         for (var6 = 0; this.field_p > var6; var6++) {
           var7 = (var6 >> 1) * (2 * this.field_v - 1) % (this.field_v * 2);
@@ -140,7 +140,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           tj.b(653);
           if (SoftwareRasterizer.field_a <= param2 + this.field_w.field_k) {
-            mc.a(-8497, this.field_B);
+            SliderPainter.pushSpriteRasterTarget(-8497, this.field_B);
             param1.draw(-this.field_u, 0);
             param1.draw(this.field_v * 2 - this.field_u, 0);
             this.field_A.drawMultiply(0, 0);
@@ -148,7 +148,7 @@ final class StripedProgressWidget extends UiWidget {
             this.field_B.draw(param2, param3);
           }
           if (-this.field_w.field_k + var5_int <= SoftwareRasterizer.field_j) {
-            mc.a(-8497, this.field_B);
+            SliderPainter.pushSpriteRasterTarget(-8497, this.field_B);
             for (var7 = this.field_u + (this.field_l - this.field_w.field_k); var7 > 2 * this.field_v; var7 = var7 - this.field_v * 2) {
             }
             param1.draw(-var7, 0);
@@ -216,7 +216,7 @@ final class StripedProgressWidget extends UiWidget {
         }
         int var2 = this.field_p >> 1;
         Sprite var3 = new Sprite(var2, this.field_p);
-        mc.a(-8497, var3);
+        SliderPainter.pushSpriteRasterTarget(-8497, var3);
         for (var4 = 0; var4 < this.field_p; var4++) {
           for (var5 = 0; var2 > var5; var5++) {
             var6 = (double)var5 * (double)var5 / (double)(var4 * (this.field_p - var4));

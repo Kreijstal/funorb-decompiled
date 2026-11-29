@@ -83,7 +83,7 @@ abstract class TextLayout {
         return this.field_c.length;
     }
 
-    final static int a(BitmapFont param0, int param1, String param2, boolean param3, String[] param4) {
+    final static int wrapNoticeText(BitmapFont param0, int param1, String param2, boolean param3, String[] param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -262,7 +262,7 @@ abstract class TextLayout {
         return stackIn_7_0;
     }
 
-    final static void a(int param0) {
+    final static void disposeClientFrames(int param0) {
         if (ValidationStatusIcon.field_B != null) {
           ValidationStatusIcon.field_B.dispose();
         }
@@ -319,7 +319,7 @@ abstract class TextLayout {
         int var4 = 0;
         int var5 = 0;
         if (param2 > -100) {
-          TextLayout.a(-27);
+          TextLayout.disposeClientFrames(-27);
         }
         while (var5 < this.field_c.length) {
           var6 = this.field_c[var5];

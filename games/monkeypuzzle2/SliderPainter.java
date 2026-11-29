@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mc implements WidgetRenderer {
+final class SliderPainter implements WidgetRenderer {
     private int field_h;
     private int field_d;
     private int field_c;
@@ -77,14 +77,14 @@ final class mc implements WidgetRenderer {
           return;
         }
         Sprite var2 = (Sprite) null;
-        mc.a(0, (Sprite) null);
+        SliderPainter.pushSpriteRasterTarget(0, (Sprite) null);
         field_i = null;
     }
 
-    final static void a(int param0, Sprite param1) {
+    final static void pushSpriteRasterTarget(int param0, Sprite param1) {
         try {
           if (param0 != -8497) {
-            mc.a(100);
+            SliderPainter.a(100);
           }
           vf.a((byte) 109);
           SoftwareRasterizer.setRasterBuffer(param1.field_s, param1.field_m, param1.field_n);
@@ -93,7 +93,7 @@ final class mc implements WidgetRenderer {
         }
     }
 
-    mc(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    SliderPainter(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_f = param0;
           this.field_c = param2;

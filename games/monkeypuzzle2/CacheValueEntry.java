@@ -161,7 +161,7 @@ abstract class CacheValueEntry extends DualLinkNode {
                   var24Lifetime1 = param4.field_B[var23Lifetime2];
                   var25Lifetime1 = param4.field_E[var23Lifetime2];
                   var26Lifetime1 = param4.field_s[var23Lifetime2];
-                  ci.field_c[var23Lifetime2] = var9 + (var12 * var24Lifetime1 + var25Lifetime1 * var15 + var26Lifetime1 * var18 >> 16);
+                  VineAndMenuLayoutSupport.field_c[var23Lifetime2] = var9 + (var12 * var24Lifetime1 + var25Lifetime1 * var15 + var26Lifetime1 * var18 >> 16);
                   p.field_d[var23Lifetime2] = var10 + (var25Lifetime1 * var16 + (var24Lifetime1 * var13 + var19 * var26Lifetime1) >> 16);
                   ea.field_d[var23Lifetime2] = (var25Lifetime1 * var17 + (var14 * var24Lifetime1 + var20 * var26Lifetime1) >> 16) + var11;
                   var24Lifetime1 = param4.field_F[var23Lifetime2];
@@ -203,7 +203,7 @@ abstract class CacheValueEntry extends DualLinkNode {
             var17Lifetime1 = param0[11];
             var18Lifetime1 = 0;
             while (!(var18Lifetime1 >= param4.field_r)) {
-              stackIn_67_0 = ~gj.field_c.length;
+              stackIn_67_0 = ~ClientNoticeAndMenuTransitions.field_c.length;
               stackIn_67_1 = ~var18Lifetime1;
               if (var30 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -215,7 +215,7 @@ abstract class CacheValueEntry extends DualLinkNode {
               var19Lifetime1 = param4.field_y[var18Lifetime1];
               var20Lifetime1 = param4.field_p[var18Lifetime1];
               var21Lifetime3 = param4.field_K[var18Lifetime1];
-              gj.field_c[var18Lifetime1] = var12Lifetime1 * var20Lifetime1 + var19Lifetime1 * var9Lifetime1 + var15Lifetime1 * var21Lifetime3 >> 16;
+              ClientNoticeAndMenuTransitions.field_c[var18Lifetime1] = var12Lifetime1 * var20Lifetime1 + var19Lifetime1 * var9Lifetime1 + var15Lifetime1 * var21Lifetime3 >> 16;
               vd.field_a[var18Lifetime1] = var20Lifetime1 * var13Lifetime1 + (var19Lifetime1 * var10Lifetime1 + var21Lifetime3 * var16Lifetime1) >> 16;
               TextAccountCredentials.field_j[var18Lifetime1] = var21Lifetime3 * var17Lifetime1 + (var11Lifetime1 * var19Lifetime1 + var20Lifetime1 * var14Lifetime1) >> 16;
               var18Lifetime1++;

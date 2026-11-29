@@ -5,22 +5,22 @@ abstract class ByteStorage {
     static int field_a;
     static Sprite field_b;
 
-    final static void b(int param0) {
+    final static void drawRiverBorder(int param0) {
         DisplayMode.field_d[TextLayout.field_a].drawOpaque(param0, 0);
     }
 
-    final static String c(int param0) {
+    final static String getLocalDisplayName(int param0) {
         if (param0 != 10367) {
           field_a = -49;
-          if (null == cl.field_e) {
+          if (null == HighscoreAndMeshSupport.field_e) {
             return "";
           }
-          return cl.field_e;
+          return HighscoreAndMeshSupport.field_e;
         }
-        if (null == cl.field_e) {
+        if (null == HighscoreAndMeshSupport.field_e) {
           return "";
         }
-        return cl.field_e;
+        return HighscoreAndMeshSupport.field_e;
     }
 
     abstract byte[] getBytes(int param0);

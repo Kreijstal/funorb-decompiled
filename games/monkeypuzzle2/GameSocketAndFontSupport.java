@@ -26,7 +26,7 @@ final class GameSocketAndFontSupport {
           qg.field_d = dupTemp$1;
           HighscoreSubmission.field_k = dupTemp$1;
           if (qg.field_a.status != 1) {
-            dk.field_h = ed.field_b;
+            TooltipAndWidgetTheme.field_h = ed.field_b;
           } else {
             try {
               IsaacRandom.field_g = new BufferedSocket((java.net.Socket) (qg.field_a.result), IntrusiveDeque.field_g);
@@ -36,14 +36,14 @@ final class GameSocketAndFontSupport {
               PendingIntegerArrayRead.field_f = stackIn_10_0;
               PuzzlePieceConnection.field_e = stackIn_10_0;
               hk.field_l = stackIn_10_0;
-              dk.field_h = WidgetStyleProperties.field_r;
+              TooltipAndWidgetTheme.field_h = WidgetStyleProperties.field_r;
               var2_ref_hb.position = 0;
               LoginPanel.a(j.field_a, SectorCacheStore.field_c, LoginCredentials.field_c, false, rl.field_a);
               SocketConnector.flushGamePackets((byte) -71, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref_IOException = (IOException) (Object) decompiledCaughtException;
-              dk.field_h = ed.field_b;
+              TooltipAndWidgetTheme.field_h = ed.field_b;
               var2 = 82 / ((param0 + 53) / 63);
               qg.field_a = null;
               return true;
@@ -90,7 +90,7 @@ final class GameSocketAndFontSupport {
           if (null == IsaacRandom.field_g) {
             return false;
           }
-          if (wh.field_b == dk.field_h) {
+          if (wh.field_b == TooltipAndWidgetTheme.field_h) {
             return true;
           }
           return false;
@@ -98,7 +98,7 @@ final class GameSocketAndFontSupport {
         if (null == IsaacRandom.field_g) {
           return false;
         }
-        if (wh.field_b == dk.field_h) {
+        if (wh.field_b == TooltipAndWidgetTheme.field_h) {
           return true;
         }
         return false;

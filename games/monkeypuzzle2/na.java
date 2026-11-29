@@ -14,7 +14,7 @@ final class na {
           return;
         }
         try {
-          bd.field_c.addFirst(-8212, new hk(param1, param1));
+          LoginDialogAndPreviewState.field_c.addFirst(-8212, new hk(param1, param1));
           qb.field_c.addChildStream(param1);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "na.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

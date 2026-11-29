@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class cl {
+final class HighscoreAndMeshSupport {
     static String field_b;
     static Sprite[] field_c;
     static ResourceArchive field_a;

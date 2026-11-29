@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gj {
+final class ClientNoticeAndMenuTransitions {
     static String[] field_b;
     static PcmSampleStream field_a;
     static int[] field_c;
 
-    final static void a(byte param0) {
+    final static void allocateAchievementPanelBuffers(byte param0) {
         ke.field_f = new Sprite[3];
         ke.field_f[0] = new Sprite(410, 67);
         if (param0 == -31) {
@@ -19,7 +19,7 @@ final class gj {
         ke.field_f[2] = new Sprite(178, 190);
     }
 
-    public static void a(int param0) {
+    public static void clearNoticeSupportReferences(int param0) {
         field_c = null;
         field_b = null;
         if (param0 == 1) {
@@ -27,11 +27,11 @@ final class gj {
           return;
         }
         NineSliceFrame var2 = (NineSliceFrame) null;
-        gj.a(-38, -19, -44, 117, -100, -28, 19, -46, 44, (BitmapFont) null, 126, -70, (BitmapFont) null, 108, (NineSliceFrame) null, 59, 98, 43, 6, (NineSliceFrame) null, (NineSliceFrame) null);
+        ClientNoticeAndMenuTransitions.configureClientNoticeTheme(-38, -19, -44, 117, -100, -28, 19, -46, 44, (BitmapFont) null, 126, -70, (BitmapFont) null, 108, (NineSliceFrame) null, 59, 98, 43, 6, (NineSliceFrame) null, (NineSliceFrame) null);
         field_a = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, BitmapFont param9, int param10, int param11, BitmapFont param12, int param13, NineSliceFrame param14, int param15, int param16, int param17, int param18, NineSliceFrame param19, NineSliceFrame param20) {
+    final static void configureClientNoticeTheme(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, BitmapFont param9, int param10, int param11, BitmapFont param12, int param13, NineSliceFrame param14, int param15, int param16, int param17, int param18, NineSliceFrame param19, NineSliceFrame param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -94,7 +94,7 @@ final class gj {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void beginMenuPageTransition(int param0, int param1, int param2) {
         HighscoreSubmissionAndStartupSupport.field_c = param1;
         sc.field_e = 1;
         ej.field_b = param0;

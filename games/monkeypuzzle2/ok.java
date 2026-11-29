@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ok {
-    static dk field_f;
+    static TooltipAndWidgetTheme field_f;
     static IntrusiveDeque field_a;
     static boolean field_e;
     static boolean field_d;
@@ -65,7 +65,7 @@ final class ok {
         ma.field_a[4] = ValidationStatusIcon.field_F;
         ma.field_a[13] = AccountNameAvailabilityValidator.field_t;
         ma.field_a[11] = rk.field_a;
-        ma.field_a[5] = vj.field_c;
+        ma.field_a[5] = ClientNoticeAndLevelHeaderSupport.field_c;
         ma.field_a[14] = NineSliceFrame.field_b;
         ma.field_a[6] = me.field_n;
         ma.field_a[15] = lh.field_a;

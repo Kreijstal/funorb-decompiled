@@ -167,32 +167,32 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             if (196 < PlayerStatsRequest.field_h &&
               PlayerStatsRequest.field_h < 297) {
               if (ReflectionCheckRequest.field_i) {
-                mg.field_q = mg.field_q - 1;
+                BeveledTextWidget.field_q = BeveledTextWidget.field_q - 1;
               } else {
-                mg.field_q = mg.field_q + 1;
+                BeveledTextWidget.field_q = BeveledTextWidget.field_q + 1;
               }
               if (ReflectionCheckRequest.field_i &&
-                mg.field_q == 4) {
+                BeveledTextWidget.field_q == 4) {
                 ReflectionCheckRequest.field_i = false;
               } else {
-                if ((mg.field_q == 6)) {
+                if ((BeveledTextWidget.field_q == 6)) {
                   ReflectionCheckRequest.field_i = true;
                 }
               }
               decompiledFrameRemainder0 = false;
             }
             else {
-              mg.field_q = mg.field_q + 1;
+              BeveledTextWidget.field_q = BeveledTextWidget.field_q + 1;
               if (PlayerStatsRequest.field_h < 196 &&
-                mg.field_q == 4) {
-                mg.field_q = 0;
+                BeveledTextWidget.field_q == 4) {
+                BeveledTextWidget.field_q = 0;
               }
               if (PlayerStatsRequest.field_h > 304 &&
                 PlayerStatsRequest.field_h < 330) {
-                mg.field_q = 7;
+                BeveledTextWidget.field_q = 7;
               } else {
-                if (mg.field_q >= UiWidget.field_f.length) {
-                  mg.field_q = UiWidget.field_f.length - 1 - 3;
+                if (BeveledTextWidget.field_q >= UiWidget.field_f.length) {
+                  BeveledTextWidget.field_q = UiWidget.field_f.length - 1 - 3;
                 }
               }
             }
@@ -200,7 +200,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           if (102 < PlayerStatsRequest.field_h) {
             var7 = 0;
             var2Lifetime1 = var7;
-            var3 = (PuzzlePiece) (bd.field_b.beginBackward((byte) -117));
+            var3 = (PuzzlePiece) (LoginDialogAndPreviewState.field_b.beginBackward((byte) -117));
             while (var3 != null) {
               var4 = PlayerStatsRequest.field_h - (102 + DequeCursor.field_g[var7]);
               stackIn_56_0 = ~var4;
@@ -221,7 +221,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               } else {
                 var7++;
               }
-              var3 = (PuzzlePiece) (bd.field_b.nextBackward((byte) 63));
+              var3 = (PuzzlePiece) (LoginDialogAndPreviewState.field_b.nextBackward((byte) 63));
             }
           }
           if (param0 < 120) {
@@ -257,7 +257,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         int var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (this.field_q != null) {
           for (var2 = 0; var2 < this.field_q.length; var2++) {
-            this.field_q[var2] = bd.bitwiseOr(this.field_q[var2], 32768);
+            this.field_q[var2] = LoginDialogAndPreviewState.bitwiseOr(this.field_q[var2], 32768);
           }
         }
         if (param0 != 0) {

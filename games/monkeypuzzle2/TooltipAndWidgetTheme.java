@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dk {
+final class TooltipAndWidgetTheme {
     int field_p;
     WidgetRenderer field_l;
     int field_n;
@@ -22,7 +22,7 @@ final class dk {
     static GameConnectionPhase field_h;
     static PcmStreamMixer field_e;
 
-    private final void a(int param0, String param1, int param2, int param3) {
+    private final void drawWrappedTooltip(int param0, String param1, int param2, int param3) {
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
@@ -103,7 +103,7 @@ final class dk {
         }
     }
 
-    final static void a(String param0, int param1, int param2, TextLineMetrics param3, BitmapFont param4) {
+    final static void computeJustifiedCaretPositions(String param0, int param1, int param2, TextLineMetrics param3, BitmapFont param4) {
         int var7 = 0;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
@@ -169,9 +169,9 @@ final class dk {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void fillWidgetRectangleAlpha(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param4 < 82) {
-          dk.clearStaticReferences(41);
+          TooltipAndWidgetTheme.clearStaticReferences(41);
         }
         SoftwareRasterizer.fillRectangleAlpha(param0, param6, param5, param3, param1, param2);
     }
@@ -185,12 +185,12 @@ final class dk {
         }
     }
 
-    final static boolean a(int param0, byte param1) {
+    final static boolean hasAtMostOneSetBit(int param0, byte param1) {
         int var2 = -89 % ((param1 - 64) / 61);
         return (-param0 & param0) == param0 ? true : false;
     }
 
-    final void a(BitmapFont param0, boolean param1) {
+    final void initializeDefaultWidgetStyles(BitmapFont param0, boolean param1) {
         DefaultTextWidgetRenderer var17 = null;
         StatefulStyledWidget var4 = null;
         Sprite[] var5 = null;
@@ -199,8 +199,8 @@ final class dk {
         int var7_int = 0;
         StatefulStyledWidget var6 = null;
         StatefulStyledWidget var7 = null;
-        db discarded$0 = null;
-        mc discarded$1 = null;
+        CircularSelectorPainter discarded$0 = null;
+        SliderPainter discarded$1 = null;
         StatefulStyledWidget var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
@@ -230,9 +230,9 @@ final class dk {
           this.field_k = 3;
           var4.field_k = 15658734;
           this.field_c = 15658734;
-          var4.createAppearanceForState((byte) -102, 0).setTextColor(15658734, (byte) -3).setFrameSprites(-20433, PendingGameProgressWrite.a(10066329, 7829367, 8947848, true));
-          var4.createAppearanceForState((byte) -102, 1).setFrameSprites(-20433, PendingGameProgressWrite.a(10066329, 13421772, 11184810, true));
-          var4.createAppearanceForState((byte) -102, 3).setFrameSprites(-20433, PendingGameProgressWrite.a(7829367, 10066329, 8947848, !param1 ? true : false)).setHorizontalContentOffset(122, 1).setVerticalContentOffset(1, 215650672);
+          var4.createAppearanceForState((byte) -102, 0).setTextColor(15658734, (byte) -3).setFrameSprites(-20433, PendingGameProgressWrite.createBeveledSinglePixelFrame(10066329, 7829367, 8947848, true));
+          var4.createAppearanceForState((byte) -102, 1).setFrameSprites(-20433, PendingGameProgressWrite.createBeveledSinglePixelFrame(10066329, 13421772, 11184810, true));
+          var4.createAppearanceForState((byte) -102, 3).setFrameSprites(-20433, PendingGameProgressWrite.createBeveledSinglePixelFrame(7829367, 10066329, 8947848, !param1 ? true : false)).setHorizontalContentOffset(122, 1).setVerticalContentOffset(1, 215650672);
           var5 = new Sprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -250,11 +250,11 @@ final class dk {
           var7.setFrameSpritesForAllStates(DequeCursor.createSolidCenterNineSlice(8947848, -14377), 250);
           var7.createAppearanceForState((byte) -102, 1).setFrameSprites(-20433, DequeCursor.createSolidCenterNineSlice(11184810, -14377)).setTextColor(2236962, (byte) -3);
           this.field_l = (WidgetRenderer) ((Object) new pb(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new db(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new mc(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          discarded$0 = new CircularSelectorPainter(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$1 = new SliderPainter(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulStyledWidget();
           var17.copyStyleTo(param1, var8);
-          var8.createAppearanceForState((byte) -102, 0).setFrameSprites(-20433, PendingGameProgressWrite.a(7829367, 10066329, 15658734, true)).setTextColor(1118481, (byte) -3).setTextShadowColor(true, -1);
+          var8.createAppearanceForState((byte) -102, 0).setFrameSprites(-20433, PendingGameProgressWrite.createBeveledSinglePixelFrame(7829367, 10066329, 15658734, true)).setTextColor(1118481, (byte) -3).setTextShadowColor(true, -1);
           var8.createAppearanceForState((byte) -102, 4).setPaintBeforeApplying((byte) -48, true).setFrameSprites(-20433, var5);
           this.field_o = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];
@@ -286,7 +286,7 @@ final class dk {
         }
     }
 
-    private final void a(int param0, String param1, byte param2, int param3) {
+    private final void drawSingleLineTooltip(int param0, String param1, byte param2, int param3) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -328,7 +328,7 @@ final class dk {
         }
     }
 
-    final void a(int param0, int param1, int param2, String param3) {
+    final void drawTooltip(int param0, int param1, int param2, String param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -339,9 +339,9 @@ final class dk {
             return;
           }
           if (!this.field_q) {
-            this.a(param0, param3, (byte) -87, param2);
+            this.drawSingleLineTooltip(param0, param3, (byte) -87, param2);
           } else {
-            this.a(96, param3, param0, param2);
+            this.drawWrappedTooltip(96, param3, param0, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -358,14 +358,14 @@ final class dk {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawWidgetLine(int param0, int param1, int param2, int param3, int param4, int param5) {
         SoftwareRasterizer.drawLine(param2, param3, param5, param4, param1);
         if (param0 != 13421772) {
-          this.a(126, 26, -59, -95, -111, -126);
+          this.drawWidgetLine(126, 26, -59, -95, -111, -126);
         }
     }
 
-    public dk() {
+    public TooltipAndWidgetTheme() {
         this.field_q = true;
     }
 

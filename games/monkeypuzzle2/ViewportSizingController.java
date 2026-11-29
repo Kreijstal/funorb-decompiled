@@ -57,7 +57,7 @@ final class ViewportSizingController {
         if (null != AwtRasterBuffer.field_f) {
           return;
         }
-        if (af.field_c <= 0) {
+        if (CanvasInputAndNoticeSupport.field_c <= 0) {
           this.field_n = false;
         }
         if (!this.field_n) {
@@ -99,7 +99,7 @@ final class ViewportSizingController {
         if (param0 != -1) {
           return false;
         }
-        stackIn_6_0 = (this.field_h <= VineDistanceConstraint.field_i) && (af.field_c > 0);
+        stackIn_6_0 = (this.field_h <= VineDistanceConstraint.field_i) && (CanvasInputAndNoticeSupport.field_c > 0);
         return stackIn_6_0;
     }
 

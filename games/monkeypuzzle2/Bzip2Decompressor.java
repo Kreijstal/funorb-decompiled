@@ -161,8 +161,8 @@ final class Bzip2Decompressor {
         var24 = null;
         var25 = null;
         param0.field_c = 1;
-        if (lc.field_b == null) {
-          lc.field_b = new int[param0.field_c * 100000];
+        if (UnderlinedLinkPainter.field_b == null) {
+          UnderlinedLinkPainter.field_b = new int[param0.field_c * 100000];
         }
         var26 = 1;
         while (true) {
@@ -333,14 +333,14 @@ final class Bzip2Decompressor {
                 param0.field_r[var4] = param0.field_r[var4] + param0.field_r[var4 - 1];
               }
               for (var4 = 0; var4 < var14; var4++) {
-                var1 = (byte)(lc.field_b[var4] & 255);
+                var1 = (byte)(UnderlinedLinkPainter.field_b[var4] & 255);
                 dupTemp$1 = param0.field_r[var1 & 255];
-                lc.field_b[dupTemp$1] = lc.field_b[dupTemp$1] | var4 << 8;
+                UnderlinedLinkPainter.field_b[dupTemp$1] = UnderlinedLinkPainter.field_b[dupTemp$1] | var4 << 8;
                 param0.field_r[var1 & 255] = param0.field_r[var1 & 255] + 1;
               }
-              param0.field_I = lc.field_b[param0.field_m] >> 8;
+              param0.field_I = UnderlinedLinkPainter.field_b[param0.field_m] >> 8;
               param0.field_E = 0;
-              param0.field_I = lc.field_b[param0.field_I];
+              param0.field_I = UnderlinedLinkPainter.field_b[param0.field_I];
               param0.field_i = (byte)(param0.field_I & 255);
               param0.field_I = param0.field_I >> 8;
               param0.field_E = param0.field_E + 1;
@@ -404,7 +404,7 @@ final class Bzip2Decompressor {
               }
               dupTemp$0 = param0.field_b[var1 & 255] & 255;
               param0.field_s[dupTemp$0] = param0.field_s[dupTemp$0] + 1;
-              lc.field_b[var14] = param0.field_b[var1 & 255] & 255;
+              UnderlinedLinkPainter.field_b[var14] = param0.field_b[var1 & 255] & 255;
               var14++;
               if (var12 == 0) {
                 var11++;
@@ -461,7 +461,7 @@ final class Bzip2Decompressor {
             var1 = param0.field_b[param0.field_h[param0.field_v[0]] & 255];
             param0.field_s[var1 & 255] = param0.field_s[var1 & 255] + var15;
             while (var15 > 0) {
-              lc.field_b[var14] = var1 & 255;
+              UnderlinedLinkPainter.field_b[var14] = var1 & 255;
               var14++;
               var15--;
             }
@@ -490,7 +490,7 @@ final class Bzip2Decompressor {
         var3 = param0.field_B;
         var4 = param0.field_E;
         var5 = param0.field_i;
-        var15 = lc.field_b;
+        var15 = UnderlinedLinkPainter.field_b;
         var14 = var15;
         var6 = var14;
         var7 = param0.field_I;
@@ -592,7 +592,7 @@ final class Bzip2Decompressor {
         param0.field_B = var3;
         param0.field_E = var4;
         param0.field_i = var5;
-        lc.field_b = var6;
+        UnderlinedLinkPainter.field_b = var6;
         param0.field_I = var7;
         param0.field_G = var8;
         param0.field_n = var9;

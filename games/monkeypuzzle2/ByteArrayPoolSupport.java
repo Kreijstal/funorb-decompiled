@@ -61,7 +61,7 @@ final class ByteArrayPoolSupport {
         return new byte[param1];
     }
 
-    final static int a(boolean param0, int param1, String param2, String param3, boolean param4, int param5, String param6) {
+    final static int pollAccountCreation(boolean param0, int param1, String param2, String param3, boolean param4, int param5, String param6) {
         AccountFormTextValue var7 = null;
         RuntimeException var7_ref = null;
         AccountFormTextValue var8 = null;
@@ -115,7 +115,7 @@ final class ByteArrayPoolSupport {
         field_c = null;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void drawStartupLogoAnimation(int param0, int param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -140,7 +140,7 @@ final class ByteArrayPoolSupport {
         if (DiskCacheWorker.field_i > 200) {
           var5 = (-DiskCacheWorker.field_i + 250 << 8) / 50;
         }
-        mc.a(-8497, EditableTextField.field_H);
+        SliderPainter.pushSpriteRasterTarget(-8497, EditableTextField.field_H);
         MeshViewport.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
         ClientStartupAndDialogSupport.drawStartupLogoMeshes(-128);
@@ -174,7 +174,7 @@ final class ByteArrayPoolSupport {
           if (var6Lifetime1 < 20) {
             var7Lifetime1 = 256 * var6Lifetime1 / 20;
           }
-          dj.field_b.drawWithOpacity(var3 + 15, 10 + var4, var5 * var7Lifetime1 >> 8);
+          StartupStatusAndSpriteResources.field_b.drawWithOpacity(var3 + 15, 10 + var4, var5 * var7Lifetime1 >> 8);
         }
         return;
     }

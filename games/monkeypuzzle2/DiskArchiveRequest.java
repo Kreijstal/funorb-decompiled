@@ -53,11 +53,11 @@ final class DiskArchiveRequest extends ArchiveRequest {
         }
         stackIn_11_0 = (var8.readUnsignedByte((byte) 114) != 1) ? 0 : 1;
         var4 = stackIn_11_0;
-        lc.field_h = var8.readString(-1);
+        UnderlinedLinkPainter.field_h = var8.readString(-1);
         if (var4 != 0) {
           ReflectionCheckRequest.field_h = var8.readString(-1);
         } else {
-          ReflectionCheckRequest.field_h = lc.field_h;
+          ReflectionCheckRequest.field_h = UnderlinedLinkPainter.field_h;
         }
         if (lf.field_c == 1) {
           var8.readUnsignedShort(17277);
@@ -77,7 +77,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         try {
           var9 = GzipDecompressor.field_a.a(var5, param1 ^ -32769);
           AwtRasterBuffer.field_h = var9.getPhrasePreviewText((byte) -54);
-          if (!ReflectionCheckRequest.field_h.equals(cl.field_e)) {
+          if (!ReflectionCheckRequest.field_h.equals(HighscoreAndMeshSupport.field_e)) {
             stackIn_25_0 = var9.field_q;
           } else {
             stackIn_25_0 = null;
@@ -86,7 +86,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          GameMenuPage.a("CC1", (byte) 123, (Throwable) ((Object) var6));
+          GameMenuPage.reportClientError("CC1", (byte) 123, (Throwable) ((Object) var6));
           AwtRasterBuffer.field_h = null;
           wh.field_e = null;
           return new ChatMessage(param0);

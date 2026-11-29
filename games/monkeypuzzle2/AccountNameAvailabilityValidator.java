@@ -12,8 +12,8 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     static volatile boolean field_o;
 
     final static void f(int param0) {
-        RasterBufferAndIntroSupport.field_a = lc.field_f;
-        lc.field_f = false;
+        RasterBufferAndIntroSupport.field_a = UnderlinedLinkPainter.field_f;
+        UnderlinedLinkPainter.field_f = false;
         ImageProducerRasterBuffer.b(true);
         DropTargetWidgetContainer.j(-118);
         GrowableIntArray.c(106);
@@ -38,7 +38,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!q.a(var4, false)) {
+          if (!AccountNameAndNoticeHitTesting.a(var4, false)) {
             stackIn_2_0 = IsaacRandom.field_h;
             return stackIn_2_0;
           }
@@ -93,7 +93,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var3_int = -38 / ((param0 + 45) / 58);
           if (!param2) {
-            stackIn_4_0 = fe.field_a.stringWidth(param1);
+            stackIn_4_0 = ClientNoticeTextResources.field_a.stringWidth(param1);
             return stackIn_4_0;
           }
           stackIn_2_0 = ImageProducerRasterBuffer.field_o.stringWidth(param1);
@@ -247,7 +247,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return;
           }
           if (var2 != 2) {
-            GameMenuPage.a("A1: " + IndexedSpriteState.a((byte) -31), (byte) 101, (Throwable) null);
+            GameMenuPage.reportClientError("A1: " + IndexedSpriteState.a((byte) -31), (byte) 101, (Throwable) null);
             PacketBuffer.a(-1);
             return;
           }
@@ -289,7 +289,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var3_int = -38 / ((param0 + 45) / 58);
           if (!param2) {
-            stackIn_4_0 = fe.field_a.stringWidth(param1);
+            stackIn_4_0 = ClientNoticeTextResources.field_a.stringWidth(param1);
             return stackIn_4_0;
           }
           stackIn_2_0 = ImageProducerRasterBuffer.field_o.stringWidth(param1);

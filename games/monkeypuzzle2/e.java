@@ -177,13 +177,13 @@ final class e {
           if (param0 != 117) {
             return;
           }
-          UiWidget.field_f[mg.field_q].draw(var2 + (-(UiWidget.field_f[mg.field_q].field_m >> 1) + 320), var6 - (UiWidget.field_f[mg.field_q].field_n - 40));
-          var7_ref_ki = (PuzzlePiece) (bd.field_b.beginBackward((byte) -117));
+          UiWidget.field_f[BeveledTextWidget.field_q].draw(var2 + (-(UiWidget.field_f[BeveledTextWidget.field_q].field_m >> 1) + 320), var6 - (UiWidget.field_f[BeveledTextWidget.field_q].field_n - 40));
+          var7_ref_ki = (PuzzlePiece) (LoginDialogAndPreviewState.field_b.beginBackward((byte) -117));
           while (var7_ref_ki != null) {
             var7_ref_ki.field_q = var7_ref_ki.field_q + (float)var1_int;
             var7_ref_ki.field_B = var7_ref_ki.field_B + (float)var2;
             var7_ref_ki.drawPiece((byte) -65);
-            var7_ref_ki = (PuzzlePiece) (bd.field_b.nextBackward((byte) 63));
+            var7_ref_ki = (PuzzlePiece) (LoginDialogAndPreviewState.field_b.nextBackward((byte) 63));
           }
           for (var7 = 0; WidgetStyleProperties.field_E > var7; var7++) {
             if (WidgetStyleProperties.field_U[var7] >= 0) {
@@ -201,7 +201,7 @@ final class e {
 
     final static void a(NineSliceFrame param0, int param1, int param2, int param3, int param4, NineSliceFrame param5) {
         try {
-          mg.field_u = param5;
+          BeveledTextWidget.field_u = param5;
           vf.field_b = param3;
           BoundedRandomAccessFile.field_h = param2;
           SoundCache.field_a = param1;

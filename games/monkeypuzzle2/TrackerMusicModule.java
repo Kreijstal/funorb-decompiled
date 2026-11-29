@@ -58,8 +58,8 @@ final class TrackerMusicModule {
         if (param0 < 62) {
           TrackerMusicModule.readLocalDisplayName((byte) 84);
         }
-        cl.field_e = MonkeyPuzzle2.field_D.readString(-1);
-        CharSequence var2 = (CharSequence) ((Object) cl.field_e);
+        HighscoreAndMeshSupport.field_e = MonkeyPuzzle2.field_D.readString(-1);
+        CharSequence var2 = (CharSequence) ((Object) HighscoreAndMeshSupport.field_e);
         DiskCacheWorker.field_f = BoundedRandomAccessFile.a((byte) 112, var2);
     }
 

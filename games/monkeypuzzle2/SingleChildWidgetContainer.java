@@ -449,7 +449,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           ArchiveIndex.field_g = true;
           SoundCache.field_b = param2;
           if (0 == SoundCache.field_b) {
-            var3_int = TextLayout.a(fe.field_a, rk.field_h, ContentTransitionDialog.field_P, true, vi.field_b);
+            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, ContentTransitionDialog.field_P, true, vi.field_b);
             var4 = 3 + var3_int;
             gh.field_a = new int[var4];
             BoundedRandomAccessFile.field_k = new String[var4];
@@ -464,11 +464,11 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             BoundedRandomAccessFile.field_k[var4 - 2] = qd.field_d;
             gh.field_a[-2 + var4] = 0;
             NetworkGameClient.field_B[0] = 4;
-            BoundedRandomAccessFile.field_k[-1 + var4] = db.field_e;
+            BoundedRandomAccessFile.field_k[-1 + var4] = CircularSelectorPainter.field_e;
             gh.field_a[-1 + var4] = 1;
             NetworkGameClient.field_B[1] = 5;
           } else if (SoundCache.field_b == 1) {
-            var3_int = TextLayout.a(fe.field_a, rk.field_h, ContentTransitionDialog.field_P, true, vi.field_b);
+            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, ContentTransitionDialog.field_P, true, vi.field_b);
             var4 = var3_int + 2;
             BoundedRandomAccessFile.field_k = new String[var4];
             gh.field_a = new int[var4];
@@ -480,15 +480,15 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               BoundedRandomAccessFile.field_k[var5] = vi.field_b[var5];
             }
             BoundedRandomAccessFile.field_k[-2 + var4] = "";
-            BoundedRandomAccessFile.field_k[-1 + var4] = db.field_e;
+            BoundedRandomAccessFile.field_k[-1 + var4] = CircularSelectorPainter.field_e;
             gh.field_a[var4 - 1] = 0;
             NetworkGameClient.field_B[0] = 5;
           } else if (SoundCache.field_b != 2) {
             if (SoundCache.field_b == 3) {
               if (TextAccountCredentials.field_k.privilegedTasksEnabled) {
-                var3_int = TextLayout.a(fe.field_a, rk.field_h, uc.field_d, true, vi.field_b);
+                var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, uc.field_d, true, vi.field_b);
               } else {
-                var3_int = TextLayout.a(fe.field_a, rk.field_h, ld.field_b, true, vi.field_b);
+                var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, ld.field_b, true, vi.field_b);
               }
               var4 = 2 + var3_int;
               gh.field_a = new int[var4];
@@ -501,11 +501,11 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
                 BoundedRandomAccessFile.field_k[var5] = vi.field_b[var5];
               }
               BoundedRandomAccessFile.field_k[var4 - 2] = "";
-              BoundedRandomAccessFile.field_k[var4 - 1] = db.field_e;
+              BoundedRandomAccessFile.field_k[var4 - 1] = CircularSelectorPainter.field_e;
               gh.field_a[-1 + var4] = 0;
               NetworkGameClient.field_B[0] = 5;
             } else if (SoundCache.field_b == 4) {
-              var3_int = TextLayout.a(fe.field_a, rk.field_h, pd.field_e, true, vi.field_b);
+              var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, pd.field_e, true, vi.field_b);
               var4 = var3_int + 2;
               BoundedRandomAccessFile.field_k = new String[var4];
               gh.field_a = new int[var4];
@@ -517,14 +517,14 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
                 BoundedRandomAccessFile.field_k[var5] = vi.field_b[var5];
               }
               BoundedRandomAccessFile.field_k[-2 + var4] = "";
-              BoundedRandomAccessFile.field_k[-1 + var4] = db.field_e;
+              BoundedRandomAccessFile.field_k[-1 + var4] = CircularSelectorPainter.field_e;
               gh.field_a[-1 + var4] = 0;
               NetworkGameClient.field_B[0] = 5;
             } else {
               if (SoundCache.field_b != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = TextLayout.a(fe.field_a, rk.field_h, mg.field_r, true, vi.field_b);
+              var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, BeveledTextWidget.field_r, true, vi.field_b);
               var4 = 3 + var3_int;
               gh.field_a = new int[var4];
               BoundedRandomAccessFile.field_k = new String[var4];
@@ -539,12 +539,12 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               BoundedRandomAccessFile.field_k[var4 - 2] = j.field_b;
               gh.field_a[var4 - 2] = 0;
               NetworkGameClient.field_B[0] = 3;
-              BoundedRandomAccessFile.field_k[var4 - 1] = db.field_e;
+              BoundedRandomAccessFile.field_k[var4 - 1] = CircularSelectorPainter.field_e;
               gh.field_a[-1 + var4] = 1;
               NetworkGameClient.field_B[1] = 5;
             }
           } else {
-            var3_int = TextLayout.a(fe.field_a, rk.field_h, NineSliceFrame.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, pd.field_h, true), true, vi.field_b);
+            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, NineSliceFrame.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, pd.field_h, true), true, vi.field_b);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(vi.field_b[var5])) {
@@ -560,7 +560,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             ArrayBlockSupport.copyObjectRange(vi.field_b, 0, wi.field_b, 0, var4);
             SoundCache.field_e = new String[-1 + var3_int - var4];
             ArrayBlockSupport.copyObjectRange(vi.field_b, 1 + var4, SoundCache.field_e, 0, var3_int - var4 - 1);
-            var3_int = TextLayout.a(fe.field_a, rk.field_h, NineSliceFrame.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, wa.field_d, true), true, vi.field_b);
+            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, NineSliceFrame.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, wa.field_d, true), true, vi.field_b);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(vi.field_b[var5])) {
@@ -700,7 +700,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           if (SoundCache.field_b == 2) {
             ModelMesh.field_f.a(-1, -1, 0, param1);
           } else {
-            ModelMesh.field_f.a(0, q.a(p.field_a, (byte) -36, ei.field_a), 0, param1);
+            ModelMesh.field_f.a(0, AccountNameAndNoticeHitTesting.findNoticeActionAt(p.field_a, (byte) -36, ei.field_a), 0, param1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

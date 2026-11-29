@@ -17,7 +17,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
           if (UiWidget.field_n != null) {
-            mg.field_s = 0;
+            BeveledTextWidget.field_s = 0;
             CacheValueEntry.field_k = -1;
             dh.field_b = -1;
             oh.field_b = true;
@@ -35,7 +35,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException var2 = null;
         try {
           if (null != UiWidget.field_n) {
-            mg.field_s = 0;
+            BeveledTextWidget.field_s = 0;
             CacheValueEntry.field_k = param0.getX();
             dh.field_b = param0.getY();
             oh.field_b = true;
@@ -66,7 +66,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
           if (null != UiWidget.field_n) {
-            mg.field_s = 0;
+            BeveledTextWidget.field_s = 0;
             CacheValueEntry.field_k = param0.getX();
             dh.field_b = param0.getY();
             oh.field_b = true;
@@ -84,7 +84,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException var2 = null;
         try {
           if (UiWidget.field_n != null) {
-            mg.field_s = 0;
+            BeveledTextWidget.field_s = 0;
             CacheValueEntry.field_k = param0.getX();
             dh.field_b = param0.getY();
             oh.field_b = true;
@@ -158,7 +158,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             stackIn_8_0 = -1;
             return stackIn_8_0;
           }
-          if (WidgetStyleProperties.field_r == dk.field_h) {
+          if (WidgetStyleProperties.field_r == TooltipAndWidgetTheme.field_h) {
             LoginCredentials.field_b = null;
             SectorCacheStore.field_c.position = 0;
             if (param6 == null) {
@@ -195,14 +195,14 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               uc.field_a.writePrefixedString(var14, param2 ^ 103);
               uc.field_a.writePrefixedString(var8, -64);
               var15 = (CharSequence) ((Object) param6);
-              uc.field_a.writePrefixedString(q.a(var15, 20), 122);
+              uc.field_a.writePrefixedString(AccountNameAndNoticeHitTesting.a(var15, 20), 122);
               uc.field_a.writeShort(param0, 127);
               uc.field_a.writeByte(param5, param2 - 49151);
               uc.field_a.writeByte(var9, -49152);
               SectorCacheStore.field_c.writeByte(18, param2 - 49151);
               SectorCacheStore.field_c.position = SectorCacheStore.field_c.position + 2;
               var10 = SectorCacheStore.field_c.position;
-              var11_ref_StringLifetime4 = lc.readSavedAppletSettings(WidgetStyleProperties.getActiveApplet(false), (byte) -89);
+              var11_ref_StringLifetime4 = UnderlinedLinkPainter.readSavedAppletSettings(WidgetStyleProperties.getActiveApplet(false), (byte) -89);
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
@@ -211,16 +211,16 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               SectorCacheStore.field_c.backpatchShortLength(6903, SectorCacheStore.field_c.position - var10);
             }
             SocketConnector.flushGamePackets((byte) -71, -1);
-            dk.field_h = vd.field_e;
+            TooltipAndWidgetTheme.field_h = vd.field_e;
           }
-          if (vd.field_e == dk.field_h &&
+          if (vd.field_e == TooltipAndWidgetTheme.field_h &&
             MonkeyPuzzleGame.pollIncomingBytes(1, true)) {
             var9Lifetime1 = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
             MonkeyPuzzle2.field_D.position = 0;
             if (var9Lifetime1 >= 100 &&
               105 >= var9Lifetime1) {
               NameSuggestionsPanel.field_E = new String[-100 + var9Lifetime1];
-              dk.field_h = MonkeyPuzzle2.field_C;
+              TooltipAndWidgetTheme.field_h = MonkeyPuzzle2.field_C;
             } else {
               if (var9Lifetime1 == 248) {
                 DelayedIncomingPacket.setAppletStartupMarker((byte) 99, WidgetStyleProperties.getActiveApplet(false));
@@ -235,13 +235,13 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 LoginCredentials.field_b = new Boolean(NetworkGameClient.a((byte) 122, MonkeyPuzzle2.field_D));
                 MonkeyPuzzle2.field_D.position = 0;
               } else {
-                dk.field_h = ma.field_d;
+                TooltipAndWidgetTheme.field_h = ma.field_d;
                 TextAccountCredentials.field_f = -1;
                 wk.field_a = var9Lifetime1;
               }
             }
           }
-          if (MonkeyPuzzle2.field_C == dk.field_h) {
+          if (MonkeyPuzzle2.field_C == TooltipAndWidgetTheme.field_h) {
             var9Lifetime2 = 2;
             if (MonkeyPuzzleGame.pollIncomingBytes(var9Lifetime2, true)) {
               var10Lifetime1 = MonkeyPuzzle2.field_D.readUnsignedShort(17277);
@@ -258,7 +258,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               }
             }
           }
-          if (dk.field_h == ma.field_d &&
+          if (TooltipAndWidgetTheme.field_h == ma.field_d &&
             VineDistanceConstraint.pollVariableLengthPacket(true)) {
             if (wk.field_a != 255) {
               ImageProducerRasterBuffer.field_n = MonkeyPuzzle2.field_D.readString(-1);
@@ -403,7 +403,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException var2 = null;
         try {
           if (UiWidget.field_n != null) {
-            mg.field_s = 0;
+            BeveledTextWidget.field_s = 0;
             AccountServiceResult.field_d = param0.getX();
             ek.field_a = param0.getY();
             pf.correctedCurrentTimeMillis(0);
@@ -478,7 +478,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException var2 = null;
         try {
           if (UiWidget.field_n != null) {
-            mg.field_s = 0;
+            BeveledTextWidget.field_s = 0;
             lf.field_a = 0;
             oh.field_b = true;
             var2_int = param0.getModifiers();

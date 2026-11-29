@@ -38,7 +38,7 @@ final class GamePacketBuffer extends PacketBuffer {
         ChatMessage.field_f[ConfirmedEmailAvailabilityValidator.field_n] = ConfirmedEmailAvailabilityValidator.field_n;
         WhirlpoolHasher.field_e[ConfirmedEmailAvailabilityValidator.field_n] = param3;
         if (param3 > ModalDialogHost.field_G) {
-          fe.field_g = param3;
+          ClientNoticeTextResources.field_g = param3;
         }
         if (ah.field_j > param3) {
           ModalDialog.field_C = param3;
@@ -55,8 +55,8 @@ final class GamePacketBuffer extends PacketBuffer {
         if (!(var7 >= ModalDialog.field_C)) {
           ModalDialog.field_C = var7;
         }
-        if (fe.field_g < var7) {
-          fe.field_g = var7;
+        if (ClientNoticeTextResources.field_g < var7) {
+          ClientNoticeTextResources.field_g = var7;
         }
         ConfirmedEmailAvailabilityValidator.field_n = ConfirmedEmailAvailabilityValidator.field_n + 1;
     }
@@ -161,7 +161,7 @@ final class GamePacketBuffer extends PacketBuffer {
           if (param0 <= 90) {
             GamePacketBuffer.appendRankingRow(-29, -107, -3, 17, 7, 5);
           }
-          w.sortRankingRowRange((byte) -78, fe.field_g, param1 + ConfirmedEmailAvailabilityValidator.field_n, param1, false, ModalDialog.field_C, param1 + param1);
+          w.sortRankingRowRange((byte) -78, ClientNoticeTextResources.field_g, param1 + ConfirmedEmailAvailabilityValidator.field_n, param1, false, ModalDialog.field_C, param1 + param1);
           if (ConfirmedEmailAvailabilityValidator.field_n > param1) {
             ConfirmedEmailAvailabilityValidator.field_n = param1;
           }

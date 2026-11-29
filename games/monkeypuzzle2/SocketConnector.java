@@ -7,7 +7,7 @@ abstract class SocketConnector {
     int field_a;
     String field_b;
 
-    final static boolean a(ResourceArchive param0, byte param1) {
+    final static boolean tryLoadAllArchiveGroups(ResourceArchive param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -62,7 +62,7 @@ abstract class SocketConnector {
         ne.field_a[0].b(0, 0, var3);
         SoftwareRasterizer.setClip(80, 0, 560, 480);
         SpriteState.field_p[ReflectionCheckRequest.field_n].drawWithOpacity(100, 0, 70);
-        cl.field_c[DialogMessagePane.field_G].drawWithOpacity(0, 0, 100);
+        HighscoreAndMeshSupport.field_c[DialogMessagePane.field_G].drawWithOpacity(0, 0, 100);
         SoftwareRasterizer.resetClip();
         return;
     }
@@ -90,7 +90,7 @@ abstract class SocketConnector {
             SocketConnector.buildCharacterFilledString('ﾑ', -120, -100);
           }
           if (null != IsaacRandom.field_g && (0 > param1 ||
-            dk.field_h == wh.field_b)) {
+            TooltipAndWidgetTheme.field_h == wh.field_b)) {
             if (SectorCacheStore.field_c.position == 0 &&
               10000L + qg.field_d < pf.correctedCurrentTimeMillis(0)) {
               SectorCacheStore.field_c.writeCipheredByte(true, param1);
@@ -116,7 +116,7 @@ abstract class SocketConnector {
         }
     }
 
-    final static int a(byte param0) {
+    final static int getNoticeContentHeight(byte param0) {
         if (param0 != 113) {
           SocketConnector.drawLevelBackground(-92, (byte) 8);
           return ConfirmedEmailAvailabilityValidator.field_s;
@@ -124,7 +124,7 @@ abstract class SocketConnector {
         return ConfirmedEmailAvailabilityValidator.field_s;
     }
 
-    final static void c(byte param0) {
+    final static void playRandomLevelAmbientSound(byte param0) {
         int var1 = pf.a((byte) -92, 3);
         AccountServiceResult.a((byte) 108, ke.field_h[25 + var1]);
         if (param0 > -80) {

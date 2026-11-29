@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kl {
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+final class SceneRasterEffects {
+    final static void blendRasterRegionWithLuminanceTint(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var12 = 0;
         int var13 = 0;
         int var14 = 0;
@@ -38,7 +38,7 @@ final class kl {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void shiftRasterRowsBySine(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var10 = 0;
         int var7;
         float var8;

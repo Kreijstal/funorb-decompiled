@@ -23,7 +23,7 @@ final class PendingGameProgressWrite extends IntrusiveNode {
         field_h = null;
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, boolean param3) {
+    final static Sprite[] createBeveledSinglePixelFrame(int param0, int param1, int param2, boolean param3) {
         if (param3) {
           return AchievementNotificationEntry.createBeveledNineSlice((byte) 67, 1, param1, param0, param2);
         }

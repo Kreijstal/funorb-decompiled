@@ -227,7 +227,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_C = new ButtonWidget(ValidationStatusIcon.field_L, (WidgetEventListener) null);
             this.field_L.field_w = false;
           } else {
-            this.field_I = new ButtonWidget(fe.field_c, (WidgetEventListener) null);
+            this.field_I = new ButtonWidget(ClientNoticeTextResources.field_c, (WidgetEventListener) null);
             stackIn_17_1 = null;
             stackIn_17_2 = null;
             if (!this.field_F) {
@@ -244,7 +244,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
               this.field_D = new ButtonWidget(GrowableIntArray.field_g, (WidgetEventListener) (this));
             }
           }
-          this.field_L.field_h = (WidgetRenderer) ((Object) new mg(10000536));
+          this.field_L.field_h = (WidgetRenderer) ((Object) new BeveledTextWidget(10000536));
           this.field_H.field_h = (WidgetRenderer) ((Object) new ve(10000536));
           var6 = new hd();
           this.field_I.field_h = (WidgetRenderer) ((Object) var6);
@@ -262,10 +262,10 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_C.field_m = AwtRasterBuffer.field_c;
           } else {
             if (!this.field_F) {
-              this.field_C.field_h = (WidgetRenderer) ((Object) new lc());
+              this.field_C.field_h = (WidgetRenderer) ((Object) new UnderlinedLinkPainter());
             } else {
               this.field_C.field_m = CachedArchiveSource.field_n;
-              this.field_C.field_h = (WidgetRenderer) ((Object) new lc());
+              this.field_C.field_h = (WidgetRenderer) ((Object) new UnderlinedLinkPainter());
             }
           }
           this.field_e = 15;

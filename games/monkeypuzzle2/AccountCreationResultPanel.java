@@ -40,7 +40,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 if (!param2) {
                   AccountCreationResultPanel.i((byte) 100);
                 }
-                var4 = fe.field_e;
+                var4 = ClientNoticeTextResources.field_e;
                 this.field_nb = true;
               }
             } else {
@@ -99,11 +99,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     final void showAccountCreationConnectionFailure(byte param0) {
         if (param0 >= 79) {
-          this.showAccountCreationResult(lh.createAccountErrorResult(true, fe.field_e, 248), 9, true);
+          this.showAccountCreationResult(lh.createAccountErrorResult(true, ClientNoticeTextResources.field_e, 248), 9, true);
           return;
         }
         field_kb = (String) null;
-        this.showAccountCreationResult(lh.createAccountErrorResult(true, fe.field_e, 248), 9, true);
+        this.showAccountCreationResult(lh.createAccountErrorResult(true, ClientNoticeTextResources.field_e, 248), 9, true);
     }
 
     public static void releaseDeclaredStaticReferences(int param0) {
@@ -197,7 +197,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (param1 <= 0) {
             throw new IllegalArgumentException();
           }
-          if (dk.a(param1, (byte) -15)) {
+          if (TooltipAndWidgetTheme.hasAtMostOneSetBit(param1, (byte) -15)) {
             stackIn_6_0 = (int)(((long)param2.nextInt() & 4294967295L) * (long)param1 >> 32);
             return stackIn_6_0;
           }

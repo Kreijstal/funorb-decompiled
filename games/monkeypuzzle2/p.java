@@ -68,7 +68,7 @@ final class p {
             if (var5 != 0) {
               var6 = var4.field_h;
               var7 = var4.field_e;
-              ah.field_a[0].field_d = cl.field_e;
+              ah.field_a[0].field_d = HighscoreAndMeshSupport.field_e;
               ah.field_a[0].field_c = null;
               ah.field_a[0].field_a = false;
               for (var8_int = 1; var8_int < var5; var8_int++) {
@@ -116,7 +116,7 @@ final class p {
                   }
                   if (var21 != null &&
                     AccountIdCredentials.matchesLocalDisplayName(-15189, var21)) {
-                    var8[1][var13] = cl.field_e;
+                    var8[1][var13] = HighscoreAndMeshSupport.field_e;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
                     var13++;
@@ -164,7 +164,7 @@ final class p {
             var6_ref_d.field_g = var4_long;
             var6_ref_d.unlink(-19822);
           } else {
-            GameMenuPage.a("HS1: " + IndexedSpriteState.a((byte) -105), (byte) 115, (Throwable) null);
+            GameMenuPage.reportClientError("HS1: " + IndexedSpriteState.a((byte) -105), (byte) 115, (Throwable) null);
             PacketBuffer.a(-1);
           }
           if (param0 >= -62) {

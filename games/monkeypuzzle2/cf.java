@@ -14,7 +14,7 @@ final class cf {
         field_a = null;
     }
 
-    final static void a(byte param0) {
+    final static void enterConnectionLostState(byte param0) {
         if (k.field_g == 10 ||
           !ej.a(12931)) {
           ModalDialog.d((byte) -117);
@@ -45,7 +45,7 @@ final class cf {
         int[] var22;
         var8 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (param0 != 16) {
-          cf.a((byte) 37);
+          cf.enterConnectionLostState((byte) 37);
         }
         var1 = new Sprite[DisplayMode.field_c];
         for (var2 = 0; var2 < DisplayMode.field_c; var2++) {
@@ -67,7 +67,7 @@ final class cf {
             var13 = var17;
             var6_ref_int__ = var13;
             for (var7 = 0; var7 < var3; var7++) {
-              var6_ref_int__[var7] = bd.bitwiseOr(LoginCredentialKind.field_d[BufferedRandomAccessFile.bitwiseAnd(255, (int) var21[var7])], BufferedRandomAccessFile.bitwiseAnd(var16[var7] << 24, -16777216));
+              var6_ref_int__[var7] = LoginDialogAndPreviewState.bitwiseOr(LoginCredentialKind.field_d[BufferedRandomAccessFile.bitwiseAnd(255, (int) var21[var7])], BufferedRandomAccessFile.bitwiseAnd(var16[var7] << 24, -16777216));
             }
             var1[var2] = (Sprite) ((Object) new ArgbSprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[var2], mb.field_b[var2], da.field_c[var2], StandardContentDialog.field_ab[var2], var17));
           }
@@ -110,7 +110,7 @@ final class cf {
             var1 = 255;
           }
           field_a[var0] = BufferedRandomAccessFile.bitwiseAnd(16746712, var1 << 16);
-          field_a[var0] = bd.bitwiseOr(field_a[var0], BufferedRandomAccessFile.bitwiseAnd(var0 * var0 >> 5, 1962934527) << 8);
+          field_a[var0] = LoginDialogAndPreviewState.bitwiseOr(field_a[var0], BufferedRandomAccessFile.bitwiseAnd(var0 * var0 >> 5, 1962934527) << 8);
         }
     }
 }

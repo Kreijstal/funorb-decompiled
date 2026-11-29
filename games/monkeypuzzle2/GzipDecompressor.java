@@ -7,13 +7,13 @@ final class GzipDecompressor {
     private java.util.zip.Inflater field_d;
     static wh field_a;
     static int field_c;
-    static dk field_b;
+    static TooltipAndWidgetTheme field_b;
 
     public static void clearStaticReferences(int param0) {
         field_a = null;
         field_b = null;
         if (param0 != -32) {
-          field_b = (dk) null;
+          field_b = (TooltipAndWidgetTheme) null;
         }
     }
 

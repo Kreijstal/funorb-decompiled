@@ -14,10 +14,10 @@ final class SocialContactEntry extends WidgetStyleProperties {
         if (param0 < 5) {
           SocialContactEntry.exitFullscreen(-39);
         }
-        if (mc.field_a < 2) {
+        if (SliderPainter.field_a < 2) {
           return 0;
         }
-        if (fe.field_h != 0) {
+        if (ClientNoticeTextResources.field_h != 0) {
           if (ClientStartupAndDialogSupport.field_a != null) {
             if (!ClientStartupAndDialogSupport.field_a.ensureIndexLoaded(-58)) {
               return 14;
@@ -185,17 +185,17 @@ final class SocialContactEntry extends WidgetStyleProperties {
           var10Lifetime1 = var23[0];
           pd.field_f = new int[32];
           GameConnectionPhase.field_c = 0;
-          mc.field_e = new int[32][4];
+          SliderPainter.field_e = new int[32][4];
           var11Lifetime1 = var24[0];
           var12 = 0;
           for (var13 = 1; var13 < var5; var13++) {
             if (var8Lifetime2 < var23[var13] - var9Lifetime1) {
               pd.field_f[var12] = (var9Lifetime1 + var10Lifetime1) / 2;
-              var14 = var11Lifetime1 / dj.field_a[0].field_n + 1;
+              var14 = var11Lifetime1 / StartupStatusAndSpriteResources.field_a[0].field_n + 1;
               array$1 = new int[var14];
-              mc.field_e[var12] = array$1;
+              SliderPainter.field_e[var12] = array$1;
               for (var15 = 0; var14 > var15; var15++) {
-                mc.field_e[var12][var15] = pf.a((byte) -128, 16);
+                SliderPainter.field_e[var12][var15] = pf.a((byte) -128, 16);
               }
               var11Lifetime1 = var24[var13];
               var12++;
@@ -207,11 +207,11 @@ final class SocialContactEntry extends WidgetStyleProperties {
             var10Lifetime1 = var23[var13];
           }
           pd.field_f[var12] = (var10Lifetime1 + var9Lifetime1) / 2;
-          var13Lifetime1 = var11Lifetime1 / dj.field_a[0].field_n + 1;
+          var13Lifetime1 = var11Lifetime1 / StartupStatusAndSpriteResources.field_a[0].field_n + 1;
           array$0 = new int[var13Lifetime1];
-          mc.field_e[var12] = array$0;
+          SliderPainter.field_e[var12] = array$0;
           for (var14Lifetime1 = 0; var14Lifetime1 < var13Lifetime1; var14Lifetime1++) {
-            mc.field_e[var12][var14Lifetime1] = pf.a((byte) 92, 16);
+            SliderPainter.field_e[var12][var14Lifetime1] = pf.a((byte) 92, 16);
           }
           var12++;
           GameConnectionPhase.field_c = var12;

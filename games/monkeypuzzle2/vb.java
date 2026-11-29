@@ -39,7 +39,7 @@ class vb extends DualLinkNode {
           }
           if ((!(ah.field_d >= 1300) ||
             !(ah.field_d <= 1800)) &&
-            (dk.field_j == 0 &&
+            (TooltipAndWidgetTheme.field_j == 0 &&
             Math.random() > 0.99)) {
             stackIn_17_0 = (480 >= ne.field_b) ? 0 : 1;
             var1_int = stackIn_17_0;
@@ -81,17 +81,17 @@ class vb extends DualLinkNode {
               if (ah.field_d < 1305) {
                 AccountServiceResult.a((byte) 124, ke.field_h[15]);
               }
-              if (!(dk.field_j >= 200)) {
-                ve.field_x[dk.field_j][0] = pf.a((byte) 104, 640);
-                ve.field_x[dk.field_j][1] = pf.a((byte) -100, 480);
-                dk.field_j = dk.field_j + 1;
+              if (!(TooltipAndWidgetTheme.field_j >= 200)) {
+                ve.field_x[TooltipAndWidgetTheme.field_j][0] = pf.a((byte) 104, 640);
+                ve.field_x[TooltipAndWidgetTheme.field_j][1] = pf.a((byte) -100, 480);
+                TooltipAndWidgetTheme.field_j = TooltipAndWidgetTheme.field_j + 1;
               }
             } else {
-              if (dk.field_j > 0) {
-                dk.field_j = dk.field_j - 1;
+              if (TooltipAndWidgetTheme.field_j > 0) {
+                TooltipAndWidgetTheme.field_j = TooltipAndWidgetTheme.field_j - 1;
               }
             }
-            for (var3 = 0; var3 < dk.field_j; var3++) {
+            for (var3 = 0; var3 < TooltipAndWidgetTheme.field_j; var3++) {
               dupTemp$1 = ve.field_x[var3];
               dupTemp$1[0] = dupTemp$1[0] + (pf.a((byte) -122, 3) - 1);
               dupTemp$2 = ve.field_x[var3];

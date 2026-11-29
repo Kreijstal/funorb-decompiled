@@ -98,12 +98,12 @@ abstract class ArchiveProvider {
                         }
                         stackIn_41_0Lifetime1 = var17 + (var16 << 4);
                         var18 = stackIn_41_0Lifetime1;
-                        dj.field_c[var18] = var8;
+                        StartupStatusAndSpriteResources.field_c[var18] = var8;
                         GamePacketBuffer.field_l[var16] = 1 + var17;
                         if (param4.field_D > 0 &&
                           param4.field_N != null) {
                           dupTemp$0 = param4.field_N[var8];
-                          cl.field_g[dupTemp$0] = cl.field_g[dupTemp$0] + 1;
+                          HighscoreAndMeshSupport.field_g[dupTemp$0] = HighscoreAndMeshSupport.field_g[dupTemp$0] + 1;
                         }
                         FullscreenStatusDialog.field_R = FullscreenStatusDialog.field_R + 1;
                         break;
@@ -124,9 +124,9 @@ abstract class ArchiveProvider {
             null != param4.field_N) {
             var8Lifetime1 = 0;
             var9Lifetime1 = 0;
-            while (!(cl.field_g.length <= var9Lifetime1)) {
-              var10Lifetime1 = cl.field_g[var9Lifetime1];
-              cl.field_g[var9Lifetime1] = var8Lifetime1;
+            while (!(HighscoreAndMeshSupport.field_g.length <= var9Lifetime1)) {
+              var10Lifetime1 = HighscoreAndMeshSupport.field_g[var9Lifetime1];
+              HighscoreAndMeshSupport.field_g[var9Lifetime1] = var8Lifetime1;
               var8Lifetime1 = var8Lifetime1 + var10Lifetime1;
               var9Lifetime1++;
               if (var19 != 0) {

@@ -52,7 +52,7 @@ final class GameAssetsAndSpriteSupport {
         }
     }
 
-    final static void a(byte param0, int param1, boolean param2) {
+    final static void drawAchievementPanel(byte param0, int param1, boolean param2) {
         int stackIn_4_0 = 0;
         Sprite stackIn_34_0 = null;
         int stackIn_43_0 = 0;
@@ -186,7 +186,7 @@ final class GameAssetsAndSpriteSupport {
             stackIn_54_0 = ((1 << var5 & var4) == 0) ? 0 : 1;
             var15 = stackIn_54_0;
             if (var15 != 0) {
-              var20.drawCentred(vj.field_e, 110, var14, 1, 16343907);
+              var20.drawCentred(ClientNoticeAndLevelHeaderSupport.field_e, 110, var14, 1, 16343907);
             } else {
               var20.drawCentred(NanoFrameTimer.field_e, 110, var14, 16711681, 16343907);
             }

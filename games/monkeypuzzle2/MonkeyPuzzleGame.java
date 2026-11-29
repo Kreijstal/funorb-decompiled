@@ -301,7 +301,7 @@ final class MonkeyPuzzleGame {
           if (this.field_A > 0 &&
             !this.field_o &&
             null == ProxyAuthenticationRequiredException.field_b) {
-            ProxyAuthenticationRequiredException.field_b = HighscoreSubmissionAndStartupSupport.queueHighscoreSubmission(rk.field_d, 65494, h.field_a, ByteArrayPoolSupport.field_b, new int[]{this.field_A}, 41, cl.field_d, 3, (byte) 100);
+            ProxyAuthenticationRequiredException.field_b = HighscoreSubmissionAndStartupSupport.queueHighscoreSubmission(rk.field_d, 65494, h.field_a, ByteArrayPoolSupport.field_b, new int[]{this.field_A}, 41, HighscoreAndMeshSupport.field_d, 3, (byte) 100);
           }
           int var2_int = -67 / ((param0 + 63) / 42);
         } catch (RuntimeException runtimeException) {
@@ -613,7 +613,7 @@ final class MonkeyPuzzleGame {
           if (0 != LoginCredentials.field_d &&
             13 == this.field_jb) {
             this.selectPostGameMenu(false);
-            ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].c((byte) -87);
+            ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].resetPageTransition((byte) -87);
             ej.field_b = 0;
             return;
           }
@@ -646,15 +646,15 @@ final class MonkeyPuzzleGame {
               if (0 != var4) {
                 if (var4 == 1) {
                   rk.field_d = rk.field_d - 1;
-                  cl.field_d = cl.field_d + h.field_a;
+                  HighscoreAndMeshSupport.field_d = HighscoreAndMeshSupport.field_d + h.field_a;
                 } else {
                   if (var4 == 2) {
                     h.field_a = h.field_a + 1;
-                    cl.field_d = cl.field_d - rk.field_d;
+                    HighscoreAndMeshSupport.field_d = HighscoreAndMeshSupport.field_d - rk.field_d;
                   } else {
                     if (var4 == 3) {
                       rk.field_d = rk.field_d + 1;
-                      cl.field_d = cl.field_d - h.field_a;
+                      HighscoreAndMeshSupport.field_d = HighscoreAndMeshSupport.field_d - h.field_a;
                     } else {
                       if (var4 == 4) {
                         h.field_a = h.field_a + 1;
@@ -679,7 +679,7 @@ final class MonkeyPuzzleGame {
                   }
                 }
               } else {
-                cl.field_d = cl.field_d + rk.field_d;
+                HighscoreAndMeshSupport.field_d = HighscoreAndMeshSupport.field_d + rk.field_d;
                 h.field_a = h.field_a - 1;
               }
               var4Lifetime4 = (DebouncedFieldValidator.field_f.field_d ^ DropTargetWidgetContainer.field_H + DebouncedFieldValidator.field_f.field_A) % 5;
@@ -713,8 +713,8 @@ final class MonkeyPuzzleGame {
               } else {
                 this.selectPostGameMenu(false);
               }
-              ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].c((byte) 73);
-              ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].a(false, false);
+              ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].resetPageTransition((byte) 73);
+              ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].updatePointerSelection(false, false);
               ej.field_b = 0;
               return;
             }
@@ -828,7 +828,7 @@ final class MonkeyPuzzleGame {
               this.field_t > 500 &&
               !ok.field_d &&
               hd.field_u.isEmpty(11253)) {
-              SocketConnector.c((byte) -103);
+              SocketConnector.playRandomLevelAmbientSound((byte) -103);
               this.field_t = 0;
               this.field_r = -1;
             }
@@ -982,7 +982,7 @@ final class MonkeyPuzzleGame {
                 if (13 == var7) {
                   if (this.field_nb == 0) {
                     TextHotspotBounds.a(50, TextHotspotBounds.field_g);
-                    SocketConnector.c((byte) -84);
+                    SocketConnector.playRandomLevelAmbientSound((byte) -84);
                   }
                   this.field_nb = this.field_nb + 4;
                   if (this.field_nb > 2120) {
@@ -1002,7 +1002,7 @@ final class MonkeyPuzzleGame {
                         Bzip2State.field_f = 6;
                       }
                     }
-                    ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].c((byte) -98);
+                    ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].resetPageTransition((byte) -98);
                     ej.field_b = 0;
                   }
                   if ((this.field_d & 15) == 0) {
@@ -1033,13 +1033,13 @@ final class MonkeyPuzzleGame {
                           if (0 != var8Lifetime2) {
                             if (var8Lifetime2 != 1) {
                               var9 = var7 / 3;
-                              cl.field_d = cl.field_d + var9;
+                              HighscoreAndMeshSupport.field_d = HighscoreAndMeshSupport.field_d + var9;
                               ByteArrayPoolSupport.field_b = ByteArrayPoolSupport.field_b - (var7 - var9);
                             } else {
                               ByteArrayPoolSupport.field_b = ByteArrayPoolSupport.field_b - var7;
                             }
                           } else {
-                            cl.field_d = cl.field_d + var7;
+                            HighscoreAndMeshSupport.field_d = HighscoreAndMeshSupport.field_d + var7;
                           }
                           this.updateScoreText(-19921);
                           this.field_k = 480;
@@ -1092,7 +1092,7 @@ final class MonkeyPuzzleGame {
                             } else {
                               Bzip2State.field_f = 7;
                             }
-                            ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].c((byte) 93);
+                            ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].resetPageTransition((byte) 93);
                             this.field_nb = 0;
                             ej.field_b = 0;
                             this.field_d = 0;
@@ -1157,7 +1157,7 @@ final class MonkeyPuzzleGame {
                     TextAccountCredentials.a(this.field_mb, this.field_s, (byte) -111);
                     if (0 > LabeledWidgetContainer.field_D &&
                       this.field_u == 2) {
-                      if (vj.a(IterableNodeHashTable.field_c, 1) == TextLayout.field_a) {
+                      if (ClientNoticeAndLevelHeaderSupport.readLevelSceneIndex(IterableNodeHashTable.field_c, 1) == TextLayout.field_a) {
                         IntHashTable.a(TextLayout.field_a, 119);
                         this.field_jb = 2;
                         this.field_d = 0;
@@ -1452,7 +1452,7 @@ final class MonkeyPuzzleGame {
             stackIn_45_0 = (this.field_ib >= 170) ? 1 : 0;
             var2_intLifetime1 = stackIn_45_0;
             var3Lifetime1 = -AsyncUrlDownload.field_i.field_n + (this.field_ib - 220);
-            fe.field_f[this.field_c].drawWithOpacity(0, 0, 100);
+            ClientNoticeTextResources.field_f[this.field_c].drawWithOpacity(0, 0, 100);
             var4Lifetime1 = 255 * (-11 + this.field_ib) / 306;
             if (var4Lifetime1 > 100) {
               var4Lifetime1 = 100;
@@ -1517,7 +1517,7 @@ final class MonkeyPuzzleGame {
               }
               this.field_N.flipHorizontal();
               SoftwareRasterizer.setRasterBuffer(this.field_N.field_s, this.field_N.field_k, this.field_N.field_j);
-              kl.a(100, 5, this.field_d, 0, 0, this.field_N.field_k, this.field_N.field_j);
+              SceneRasterEffects.shiftRasterRowsBySine(100, 5, this.field_d, 0, 0, this.field_N.field_k, this.field_N.field_j);
               this.field_q.bindAsRenderTarget();
               this.field_N.drawRotatedAboutNearest(this.field_N.field_m << 3, this.field_N.field_n << 3, 3200, 1600, 63535, 4096);
               ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 116);
@@ -1544,15 +1544,15 @@ final class MonkeyPuzzleGame {
             ContentTransitionDialog.field_U[this.field_x].draw(this.field_X, this.field_h);
           }
           for (var2_intLifetime2 = 0; var2_intLifetime2 < GameConnectionPhase.field_c; var2_intLifetime2++) {
-            var3Lifetime2 = pd.field_f[var2_intLifetime2] - (dj.field_a[0].field_m >> 1);
+            var3Lifetime2 = pd.field_f[var2_intLifetime2] - (StartupStatusAndSpriteResources.field_a[0].field_m >> 1);
             var4Lifetime2 = 0;
-            for (var5Lifetime2 = 0; var5Lifetime2 < mc.field_e[var2_intLifetime2].length; var5Lifetime2++) {
-              dj.field_a[mc.field_e[var2_intLifetime2][var5Lifetime2]].draw(var3Lifetime2, var4Lifetime2);
-              var4Lifetime2 = var4Lifetime2 + (dj.field_a[var5Lifetime2].field_n - 1);
+            for (var5Lifetime2 = 0; var5Lifetime2 < SliderPainter.field_e[var2_intLifetime2].length; var5Lifetime2++) {
+              StartupStatusAndSpriteResources.field_a[SliderPainter.field_e[var2_intLifetime2][var5Lifetime2]].draw(var3Lifetime2, var4Lifetime2);
+              var4Lifetime2 = var4Lifetime2 + (StartupStatusAndSpriteResources.field_a[var5Lifetime2].field_n - 1);
             }
           }
           ll.a(24733);
-          ci.a(-2865);
+          VineAndMenuLayoutSupport.drawVine(-2865);
           DequeCursor.field_a[1].draw(20 + this.field_M, -ArchiveNetworkClient.field_f[0].field_n + (this.field_k - 13));
           if (!ArchiveIndex.field_h.isEmpty(11253)) {
             var22_ref = (PuzzlePiece) (ArchiveIndex.field_h.beginBackward((byte) -117));
@@ -1668,7 +1668,7 @@ final class MonkeyPuzzleGame {
           SoftwareRasterizer.setClip(0, 0, 640, 480);
           SoftwareRasterizer.fillRectangleAlpha(70, var5Lifetime3, 10, -var5Lifetime3 + 480, var3Lifetime4, 120);
           SoftwareRasterizer.fillRectangleAlpha(560, var6Lifetime1, 10, -var6Lifetime1 + 480, var3Lifetime4, 120);
-          ByteStorage.b(0);
+          ByteStorage.drawRiverBorder(0);
           var7 = MouseInputHandler.field_a[this.field_ab];
           var7.drawRotatedAboutBilinear(var7.field_m << 3, var7.field_n << 3, (int)this.field_B << 4, (int)this.field_Z << 4, this.field_g, 4096);
           GuestPlayConfirmationForm.field_E[0].draw(0, 0);
@@ -1749,7 +1749,7 @@ final class MonkeyPuzzleGame {
           boolean decompiledFrameRemainder1 = true;
           ArchiveNetworkClient.field_f[this.field_U].draw(-70 + this.field_M, this.field_k + (-13 - ArchiveNetworkClient.field_f[0].field_n));
           var10Lifetime3 = -this.field_z;
-          ci.field_d.drawRotatedAboutNearest(0, ci.field_d.field_n << 3, this.field_M << 4, this.field_k - 48 << 4, var10Lifetime3, 4096);
+          VineAndMenuLayoutSupport.field_d.drawRotatedAboutNearest(0, VineAndMenuLayoutSupport.field_d.field_n << 3, this.field_M << 4, this.field_k - 48 << 4, var10Lifetime3, 4096);
           DequeCursor.field_a[0].draw(20 + this.field_M, this.field_k - 13 - ArchiveNetworkClient.field_f[0].field_n);
           SocketArchiveNetworkClient.f(1);
           BoundedRandomAccessFile.field_e.drawCentred(this.field_j.toString(), 40, 124, 16777215, -1);
@@ -1783,14 +1783,14 @@ final class MonkeyPuzzleGame {
                           stackIn_291_0 = 255;
                         }
                         var12 = stackIn_291_0;
-                        kl.a(0, 0, 640, 480, 12163403, var12);
+                        SceneRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 480, 12163403, var12);
                         RichTextLayout.field_r.drawCentred(TextFieldValidator.field_h, 321, 170, 6776679, -1);
                         RichTextLayout.field_r.drawCentred(TextFieldValidator.field_h, 319, 170, 6776679, -1);
                         RichTextLayout.field_r.drawCentred(TextFieldValidator.field_h, 320, 171, 6776679, -1);
                         RichTextLayout.field_r.drawCentred(TextFieldValidator.field_h, 320, 169, 6776679, -1);
                         RichTextLayout.field_r.drawCentred(TextFieldValidator.field_h, 320, 170, 16724736, -1);
                         RichTextLayout.field_r.drawCentredAlpha(TextFieldValidator.field_h, 330, 180, 6776679, -1, 50);
-                        var13 = NineSliceFrame.substituteIndexedPlaceholders(new String[]{this.field_j.toString()}, cl.field_b, true);
+                        var13 = NineSliceFrame.substituteIndexedPlaceholders(new String[]{this.field_j.toString()}, HighscoreAndMeshSupport.field_b, true);
                         RichTextLayout.field_r.drawCentred(var13, 321, 320, 6776679, -1);
                         RichTextLayout.field_r.drawCentred(var13, 319, 320, 6776679, -1);
                         RichTextLayout.field_r.drawCentred(var13, 320, 321, 6776679, -1);
@@ -1953,7 +1953,7 @@ final class MonkeyPuzzleGame {
           h.field_a = 9170;
           sd.field_e = 4180;
           IndexedSpriteState.field_g = 0;
-          cl.field_d = 8768;
+          HighscoreAndMeshSupport.field_d = 8768;
           jc.field_e = 9419;
           ByteArrayPoolSupport.field_b = 617;
           this.field_M = 320;

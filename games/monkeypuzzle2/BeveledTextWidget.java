@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class mg extends DefaultTextWidgetRenderer {
+class BeveledTextWidget extends DefaultTextWidgetRenderer {
     static volatile int field_s;
     static boolean field_t;
     static int field_q;
@@ -9,7 +9,7 @@ class mg extends DefaultTextWidgetRenderer {
     static NineSliceFrame field_u;
     static String field_v;
 
-    mg(BitmapFont param0, int param1) {
+    BeveledTextWidget(BitmapFont param0, int param1) {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.field_C, -1, 2147483647, false);
     }
 
@@ -19,7 +19,7 @@ class mg extends DefaultTextWidgetRenderer {
             DisplayNameSelectionPanel.drawBeveledWidgetBorder(param3 + param1.field_r, 0, param1.field_p, param1.field_l, param2 + param1.field_e);
           }
           if (param4 < 19) {
-            mg.clearStaticReferences(88);
+            BeveledTextWidget.clearStaticReferences(88);
           }
           super.paintWidget(param0, param1, param2, param3, 49);
         } catch (RuntimeException runtimeException) {
@@ -27,7 +27,7 @@ class mg extends DefaultTextWidgetRenderer {
         }
     }
 
-    mg(int param0) {
+    BeveledTextWidget(int param0) {
         this(ButtonWidget.field_z, param0);
     }
 

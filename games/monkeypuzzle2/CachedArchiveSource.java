@@ -524,9 +524,9 @@ final class CachedArchiveSource extends ArchiveProvider {
           try {
             if (var5 != null &&
               var18.length > 2) {
-              cl.field_f.reset();
-              cl.field_f.update(var5, 0, var18.length - 2);
-              var6_int = (int)cl.field_f.getValue();
+              HighscoreAndMeshSupport.field_f.reset();
+              HighscoreAndMeshSupport.field_f.update(var5, 0, var18.length - 2);
+              var6_int = (int)HighscoreAndMeshSupport.field_f.getValue();
               if (var6_int != this.field_c.field_j[param2]) {
                 throw new RuntimeException();
               }
@@ -577,9 +577,9 @@ final class CachedArchiveSource extends ArchiveProvider {
         try {
           if (var5 != null &&
             var18.length > 2) {
-            cl.field_f.reset();
-            cl.field_f.update(var5, 0, -2 + var18.length);
-            var6_int = (int)cl.field_f.getValue();
+            HighscoreAndMeshSupport.field_f.reset();
+            HighscoreAndMeshSupport.field_f.update(var5, 0, -2 + var18.length);
+            var6_int = (int)HighscoreAndMeshSupport.field_f.getValue();
             if (var6_int != this.field_c.field_j[param2]) {
               throw new RuntimeException();
             }

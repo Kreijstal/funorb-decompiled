@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ci {
+final class VineAndMenuLayoutSupport {
     static ViewportSizingController field_a;
     static int[] field_c;
     static int field_b;
     static Sprite field_d;
 
-    final static void a(int param0) {
+    final static void drawVine(int param0) {
         int var1_int = 0;
         float var2 = 0.0f;
         float var3 = 0.0f;
@@ -15,14 +15,14 @@ final class ci {
         int var5 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           if (param0 != -2865) {
-            ci.clearStaticReferences((byte) -111);
+            VineAndMenuLayoutSupport.clearStaticReferences((byte) -111);
           }
           SoftwareRasterizer.setClip(80, 0, 560, 480);
           for (var1_int = 0; var1_int < 16; var1_int++) {
             var2 = -pe.field_d[1 + var1_int].field_e[0] + pe.field_d[var1_int].field_e[0];
             var3 = -pe.field_d[1 + var1_int].field_e[1] + pe.field_d[var1_int].field_e[1];
             var4 = (int)(65535.0 * (TextLineMetrics.field_b - Math.atan2((double)var3, (double)var2) - 1.5707963267948966) / 6.283185307179586);
-            dj.field_a[0].drawRotatedAboutNearest(dj.field_a[0].field_m << 3, 0, (int)pe.field_d[var1_int].field_e[0] << 4, (int)pe.field_d[var1_int].field_e[1] << 4, var4, 4096);
+            StartupStatusAndSpriteResources.field_a[0].drawRotatedAboutNearest(StartupStatusAndSpriteResources.field_a[0].field_m << 3, 0, (int)pe.field_d[var1_int].field_e[0] << 4, (int)pe.field_d[var1_int].field_e[1] << 4, var4, 4096);
           }
           SoftwareRasterizer.setClip(0, 0, 640, 480);
         } catch (RuntimeException runtimeException) {
@@ -30,7 +30,7 @@ final class ci {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6) {
+    final static void defineMenuPageLayout(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6) {
         if (param0 != 30380) {
           return;
         }
@@ -39,7 +39,7 @@ final class ci {
           VineAndMusicSupport.field_a[param4] = param1;
           tj.field_c[param4] = param2;
           ReflectionCheckRequest.field_r[param4] = param6;
-          mc.field_b[param4] = param3;
+          SliderPainter.field_b[param4] = param3;
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ci.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ')');
         }
@@ -52,9 +52,9 @@ final class ci {
         field_c = null;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean getAccountRegistrationOption(byte param0) {
         if (param0 != 78) {
-          ci.clearStaticReferences((byte) -103);
+          VineAndMenuLayoutSupport.clearStaticReferences((byte) -103);
         }
         return v.field_c;
     }

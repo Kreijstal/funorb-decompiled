@@ -24,13 +24,13 @@ final class TextLineMetrics {
     }
 
     final static void b(int param0) {
-        if (gj.field_a != null &&
-          !gj.field_a.isSamplePositionOutOfRange()) {
+        if (ClientNoticeAndMenuTransitions.field_a != null &&
+          !ClientNoticeAndMenuTransitions.field_a.isSamplePositionOutOfRange()) {
           return;
         }
-        gj.field_a = PcmSampleStream.createForPlaybackRate(ke.field_h[5], 100, 96);
+        ClientNoticeAndMenuTransitions.field_a = PcmSampleStream.createForPlaybackRate(ke.field_h[5], 100, 96);
         int var1 = 39 / ((param0 + 87) / 39);
-        na.a((byte) 125, gj.field_a);
+        na.a((byte) 125, ClientNoticeAndMenuTransitions.field_a);
     }
 
     final int findNearestCharacterIndex(int param0, int param1) {

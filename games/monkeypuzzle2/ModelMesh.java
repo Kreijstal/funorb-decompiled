@@ -139,15 +139,15 @@ final class ModelMesh {
           AccountFormTextValue.field_e = ma.a(param1, "orbcoin", 16711680, "basic");
           ma.a(param1, "locked", 16711680, "basic");
           GuestPlayConfirmationForm.field_E = GuestPlayConfirmationForm.a(false, "", param3, "totems");
-          dj.field_a = GuestPlayConfirmationForm.a(false, "", param3, "vines");
+          StartupStatusAndSpriteResources.field_a = GuestPlayConfirmationForm.a(false, "", param3, "vines");
           j.field_f = GuestPlayConfirmationForm.a(false, "", param3, "birds");
           LoginPanel.field_K = GuestPlayConfirmationForm.a(false, "", param3, "blocks");
-          for (var6_intLifetime2 = 0; dj.field_a.length > var6_intLifetime2; var6_intLifetime2++) {
-            var14 = new Sprite(2 + dj.field_a[var6_intLifetime2].field_m, dj.field_a[var6_intLifetime2].field_n + 1);
+          for (var6_intLifetime2 = 0; StartupStatusAndSpriteResources.field_a.length > var6_intLifetime2; var6_intLifetime2++) {
+            var14 = new Sprite(2 + StartupStatusAndSpriteResources.field_a[var6_intLifetime2].field_m, StartupStatusAndSpriteResources.field_a[var6_intLifetime2].field_n + 1);
             var14.bindAsRenderTarget();
-            dj.field_a[var6_intLifetime2].draw(1, 0);
+            StartupStatusAndSpriteResources.field_a[var6_intLifetime2].draw(1, 0);
             var14.addOutline(1);
-            dj.field_a[var6_intLifetime2] = var14;
+            StartupStatusAndSpriteResources.field_a[var6_intLifetime2] = var14;
           }
           ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 120);
           AwtRasterBuffer.field_a[param4] = GuestPlayConfirmationForm.a(false, "", param3, "sprite_explorer_idle");
@@ -212,11 +212,11 @@ final class ModelMesh {
           }
           DequeCursor.field_a = GuestPlayConfirmationForm.a(false, "", param3, "basket");
           j.field_g = ma.a(param3, "raft", 16711680, "");
-          ci.field_d = ma.a(param3, "arrow", 16711680, "");
+          VineAndMenuLayoutSupport.field_d = ma.a(param3, "arrow", 16711680, "");
           StatefulStyledWidget.field_t = GuestPlayConfirmationForm.a(false, "", param3, "sprite_coconuts");
           MouseInputHandler.field_a = GuestPlayConfirmationForm.a(false, "", param3, "gecko");
           SpriteState.field_p = GuestPlayConfirmationForm.a(false, "", param3, "waterfall_central");
-          cl.field_c = GuestPlayConfirmationForm.a(false, "", param3, "waterfall_bottom");
+          HighscoreAndMeshSupport.field_c = GuestPlayConfirmationForm.a(false, "", param3, "waterfall_bottom");
           MouseWheelInput.field_a[0] = GuestPlayConfirmationForm.a(false, "", param3, "fish_a");
           MouseWheelInput.field_a[1] = GuestPlayConfirmationForm.a(false, "", param3, "fish_b");
           MouseWheelInput.field_a[2] = GuestPlayConfirmationForm.a(false, "", param3, "fish_c");
@@ -230,7 +230,7 @@ final class ModelMesh {
           w.field_b = GuestPlayConfirmationForm.a(false, "", param3, "title_flashes");
           j.field_c = ma.a(param3, "intro_screen", 16711680, "");
           EmailFormatValidator.field_n = ma.a(param3, "title_2", 16711680, "");
-          fe.field_f = GuestPlayConfirmationForm.a(false, "", param3, "river");
+          ClientNoticeTextResources.field_f = GuestPlayConfirmationForm.a(false, "", param3, "river");
           HighscoreTableRequest.field_f = ma.a(param3, "slider", param4 ^ 16711680, "");
           sd.field_f = ma.a(param3, "bar", 16711680, "");
           NodeHashTableIterator.field_h = ma.a(param3, "web", 16711680, "");

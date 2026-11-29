@@ -26,7 +26,7 @@ final class ChatMessage {
           if (~this.field_j == ~RichTextLayout.field_e) {
             return 1;
           }
-          if (2 != ci.field_b) {
+          if (2 != VineAndMenuLayoutSupport.field_b) {
             return 0;
           }
           if (!em.a((byte) 119, this.field_h)) {
@@ -40,7 +40,7 @@ final class ChatMessage {
         if (~this.field_j == ~RichTextLayout.field_e) {
           return 1;
         }
-        if (2 != ci.field_b) {
+        if (2 != VineAndMenuLayoutSupport.field_b) {
           return 0;
         }
         if (em.a((byte) 119, this.field_h)) {

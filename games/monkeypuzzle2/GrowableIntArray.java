@@ -190,7 +190,7 @@ final class GrowableIntArray {
           if (ArchiveIndex.field_h.size(-113) < 6 &&
             hd.field_u.isEmpty(11253) &&
             !RasterBufferAndIntroSupport.field_a &&
-            !lc.field_f) {
+            !UnderlinedLinkPainter.field_f) {
             var4 = 0;
             var5 = 0;
             var6 = 0;
