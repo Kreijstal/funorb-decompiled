@@ -142,14 +142,14 @@ final class HalfBlendRgbTriangleRasterizer {
                         var38 = -var37 + (RasterProjectionViewport.field_g - 1);
                       }
                       if (0 > var37) {
-                        UiWidget.a(var41, var37 + var38, var21 - var37 * var39, var29 - var41 * var37, var40, var39, param15, -1, var36Lifetime2, -(var40 * var37) + var25);
+                        UiWidget.drawHalfBlendedColorSpan(var41, var37 + var38, var21 - var37 * var39, var29 - var41 * var37, var40, var39, param15, -1, var36Lifetime2, -(var40 * var37) + var25);
                       } else {
-                        UiWidget.a(var41, var38, var21, var29, var40, var39, param15, -1, var37 + var36Lifetime2, var25);
+                        UiWidget.drawHalfBlendedColorSpan(var41, var38, var21, var29, var40, var39, param15, -1, var37 + var36Lifetime2, var25);
                       }
                     } else {
                       if (var37 >= 0 &&
                         RasterProjectionViewport.field_g > var37) {
-                        UiWidget.a(0, var38, var21, var29, 0, 0, param15, -1, var37 + var36Lifetime2, var25);
+                        UiWidget.drawHalfBlendedColorSpan(0, var38, var21, var29, 0, 0, param15, -1, var37 + var36Lifetime2, var25);
                       }
                     }
                   }
@@ -293,7 +293,7 @@ final class HalfBlendRgbTriangleRasterizer {
                 if (0 == var37Lifetime1) {
                   if (var36Lifetime1 >= 0 &&
                     var36Lifetime1 < RasterProjectionViewport.field_g) {
-                    UiWidget.a(0, var37Lifetime1, var21, var29, 0, 0, param15, -1, var35Lifetime1 + var36Lifetime1, var25);
+                    UiWidget.drawHalfBlendedColorSpan(0, var37Lifetime1, var21, var29, 0, 0, param15, -1, var35Lifetime1 + var36Lifetime1, var25);
                   }
                 } else {
                   var38Lifetime1 = (-var21 + var22) / var37Lifetime1;
@@ -303,9 +303,9 @@ final class HalfBlendRgbTriangleRasterizer {
                     var37Lifetime1 = -1 - var36Lifetime1 + RasterProjectionViewport.field_g;
                   }
                   if (var36Lifetime1 < 0) {
-                    UiWidget.a(var40Lifetime1, var36Lifetime1 + var37Lifetime1, var21 - var36Lifetime1 * var38Lifetime1, -(var40Lifetime1 * var36Lifetime1) + var29, var39Lifetime1, var38Lifetime1, param15, -1, var35Lifetime1, -(var36Lifetime1 * var39Lifetime1) + var25);
+                    UiWidget.drawHalfBlendedColorSpan(var40Lifetime1, var36Lifetime1 + var37Lifetime1, var21 - var36Lifetime1 * var38Lifetime1, -(var40Lifetime1 * var36Lifetime1) + var29, var39Lifetime1, var38Lifetime1, param15, -1, var35Lifetime1, -(var36Lifetime1 * var39Lifetime1) + var25);
                   } else {
-                    UiWidget.a(var40Lifetime1, var37Lifetime1, var21, var29, var39Lifetime1, var38Lifetime1, param15, -1, var36Lifetime1 + var35Lifetime1, var25);
+                    UiWidget.drawHalfBlendedColorSpan(var40Lifetime1, var37Lifetime1, var21, var29, var39Lifetime1, var38Lifetime1, param15, -1, var36Lifetime1 + var35Lifetime1, var25);
                   }
                 }
               }

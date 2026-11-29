@@ -112,7 +112,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int param1, String param2) {
+    final static void handleGameLoginResult(int param0, int param1, String param2) {
         int var3_int = 0;
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;

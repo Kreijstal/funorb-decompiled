@@ -154,7 +154,7 @@ final class IntrusiveDeque {
         field_a = null;
     }
 
-    final static void c(int param0) {
+    final static void restoreLoginFormWithRetainedIdentifier(int param0) {
         String var2 = (String) null;
         PackedTrackCellDirection.replaceContentWithLoginForm(TextHotspotBounds.field_l, (byte) 79, (String) null);
         if (param0 == 1) {

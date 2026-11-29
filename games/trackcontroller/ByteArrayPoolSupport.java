@@ -228,7 +228,7 @@ final class ByteArrayPoolSupport {
         return new byte[param0];
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingValueRequests(int param0, int param1) {
         int var3 = 0;
         GameStringTable var4 = null;
         RuntimeException decompiledCaughtException = null;

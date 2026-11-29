@@ -89,7 +89,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isMainUiReady(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 1) {
           return false;
@@ -708,7 +708,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean isStartupLogoAnimationFinished(boolean param0) {
         if (param0) {
           field_g = (String) null;
         }

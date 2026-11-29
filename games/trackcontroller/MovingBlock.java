@@ -155,7 +155,7 @@ final class MovingBlock extends IntrusiveNode {
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
           if (null == CanvasInputAndProgressSupport.field_i &&
-            !WhirlpoolDigest.a(false, (byte) 106)) {
+            !WhirlpoolDigest.pollGameConnectionRequest(false, (byte) 106)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;
           }
@@ -203,7 +203,7 @@ final class MovingBlock extends IntrusiveNode {
               LevelView.field_C.writeByte(18, (byte) -92);
               LevelView.field_C.position = LevelView.field_C.position + 2;
               var10 = LevelView.field_C.position;
-              var11_ref_StringLifetime4 = AppletSettingsAndProjectionState.readSavedAppletSettings(CachedArchiveSource.b((byte) 77), -22004);
+              var11_ref_StringLifetime4 = AppletSettingsAndProjectionState.readSavedAppletSettings(CachedArchiveSource.getActiveApplet((byte) 77), -22004);
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
@@ -215,7 +215,7 @@ final class MovingBlock extends IntrusiveNode {
             SoundCache.field_a = EmailFormatValidator.field_m;
           }
           if (SoundCache.field_a == EmailFormatValidator.field_m &&
-            DiskArchiveStore.a(1, false)) {
+            DiskArchiveStore.readPendingGameSocketBytes(1, false)) {
             var9Lifetime1 = HyperlinkRenderer.field_a.readUnsignedByte(16383);
             HyperlinkRenderer.field_a.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -224,7 +224,7 @@ final class MovingBlock extends IntrusiveNode {
               SoundCache.field_a = EmailConfirmationResources.field_a;
             } else {
               if (var9Lifetime1 == 248) {
-                QuickChatPhraseDefinition.setAppletStartupMarker(209, CachedArchiveSource.b((byte) 77));
+                QuickChatPhraseDefinition.setAppletStartupMarker(209, CachedArchiveSource.getActiveApplet((byte) 77));
                 TextHotspotBounds.field_t = RotarySelectorRenderer.field_c;
                 GameKeyHandler.a((byte) 125);
                 GameKeyboardAndMusicState.field_f = false;
@@ -232,7 +232,7 @@ final class MovingBlock extends IntrusiveNode {
                 return stackIn_33_0;
               }
               if (var9Lifetime1 == 99) {
-                DiskArchiveStore.a(TextLineMetrics.a(93), false);
+                DiskArchiveStore.readPendingGameSocketBytes(TextLineMetrics.a(93), false);
                 SpriteBackedWidgetStyle.field_c = new Boolean(AppletSettingsAndProjectionState.readBooleanByte(HyperlinkRenderer.field_a, -2));
                 HyperlinkRenderer.field_a.position = 0;
               } else {
@@ -244,10 +244,10 @@ final class MovingBlock extends IntrusiveNode {
           }
           if (EmailConfirmationResources.field_a == SoundCache.field_a) {
             var9Lifetime2 = 2;
-            if (DiskArchiveStore.a(var9Lifetime2, false)) {
+            if (DiskArchiveStore.readPendingGameSocketBytes(var9Lifetime2, false)) {
               var10Lifetime1 = HyperlinkRenderer.field_a.readUnsignedShort((byte) -94);
               HyperlinkRenderer.field_a.position = 0;
-              if (DiskArchiveStore.a(var10Lifetime1, false)) {
+              if (DiskArchiveStore.readPendingGameSocketBytes(var10Lifetime1, false)) {
                 var11 = AccountValidationAndDecoderState.field_a.length;
                 for (var12 = 0; var11 > var12; var12++) {
                   AccountValidationAndDecoderState.field_a[var12] = HyperlinkRenderer.field_a.readPrefixedString(-1);
@@ -265,7 +265,7 @@ final class MovingBlock extends IntrusiveNode {
             if (255 == InboundPacketAndTextSupport.field_c) {
               var10_ref_String = HyperlinkRenderer.field_a.readOptionalString(19016);
               if (var10_ref_String != null) {
-                PendingProgressSubmission.writeAppletSettingsCookie(-19136, var10_ref_String, CachedArchiveSource.b((byte) 77));
+                PendingProgressSubmission.writeAppletSettingsCookie(-19136, var10_ref_String, CachedArchiveSource.getActiveApplet((byte) 77));
               }
             } else {
               TextHotspotBounds.field_t = HyperlinkRenderer.field_a.readString(0);

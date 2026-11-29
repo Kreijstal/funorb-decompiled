@@ -41,13 +41,13 @@ final class DisplayMode {
             }
             StartupProgressPainter.drawStartupProgressBar(var3_int != 0, AccountIdentifierAndResourceSupport.getClientLoadingPercent(122), StripedProgressWidget.field_E, PendingByteArrayWrite.formatClientLoadingStatus((byte) 116), (byte) -103);
           } else {
-            if (!DefaultTextWidgetRenderer.a(false)) {
+            if (!DefaultTextWidgetRenderer.isStartupLogoAnimationFinished(false)) {
               SoftwareRasterizer.clearRaster();
-              NetworkArchiveRequest.b(320, -122, 240);
+              NetworkArchiveRequest.drawStartupLogoAnimation(320, -122, 240);
               CanvasAndMusicOutput.drawRasterToCanvas(param2, 0, 0, 2901);
             } else {
               if (LoginPanel.field_N == 0) {
-                QuickChatPhraseCache.a(false, 0, param1);
+                QuickChatPhraseCache.drawDialogOverlay(false, 0, param1);
                 CanvasAndMusicOutput.drawRasterToCanvas(param2, 0, 0, 2901);
               } else {
                 EmailFormatValidator.presentClientRaster((byte) 85, param2);
@@ -96,13 +96,13 @@ final class DisplayMode {
             }
             StartupProgressPainter.drawStartupProgressBar(var3_int != 0, AccountIdentifierAndResourceSupport.getClientLoadingPercent(122), StripedProgressWidget.field_E, PendingByteArrayWrite.formatClientLoadingStatus((byte) 116), (byte) -103);
           } else {
-            if (!DefaultTextWidgetRenderer.a(false)) {
+            if (!DefaultTextWidgetRenderer.isStartupLogoAnimationFinished(false)) {
               SoftwareRasterizer.clearRaster();
-              NetworkArchiveRequest.b(320, -122, 240);
+              NetworkArchiveRequest.drawStartupLogoAnimation(320, -122, 240);
               CanvasAndMusicOutput.drawRasterToCanvas(param2, 0, 0, 2901);
             } else {
               if (LoginPanel.field_N == 0) {
-                QuickChatPhraseCache.a(false, 0, param1);
+                QuickChatPhraseCache.drawDialogOverlay(false, 0, param1);
                 CanvasAndMusicOutput.drawRasterToCanvas(param2, 0, 0, 2901);
               } else {
                 EmailFormatValidator.presentClientRaster((byte) 85, param2);

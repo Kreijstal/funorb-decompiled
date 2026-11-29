@@ -9,7 +9,7 @@ abstract class SocketConnector {
     static Sprite[] field_a;
     static int field_d;
 
-    final static int a(CharSequence param0, int param1) {
+    final static int hashCp1252Text(CharSequence param0, int param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -51,11 +51,11 @@ abstract class SocketConnector {
         return new java.net.Socket(this.field_b, this.field_c);
     }
 
-    public static void a(int param0) {
+    public static void clearSocketConnectorReferences(int param0) {
         field_a = null;
         if (param0 >= -19) {
           CharSequence var2 = (CharSequence) null;
-          SocketConnector.a((CharSequence) null, 33);
+          SocketConnector.hashCp1252Text((CharSequence) null, 33);
         }
     }
 

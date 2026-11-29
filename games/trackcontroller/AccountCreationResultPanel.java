@@ -69,7 +69,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param1.message;
               if (248 == param1.statusCode) {
                 if (!param0) {
-                  ContentTransitionDialog.b(true);
+                  ContentTransitionDialog.setAppletStartupMarker(true);
                 }
                 var4 = DirectByteStorage.field_h;
                 this.field_lb = true;

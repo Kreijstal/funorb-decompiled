@@ -50,7 +50,7 @@ final class MidiVoice extends IntrusiveNode {
         int var9Lifetime1;
         var10 = TrackController.field_F ? 1 : 0;
         try {
-          var7_int = ArchiveRequestConnection.a((byte) -39, param2);
+          var7_int = ArchiveRequestConnection.roundUpToMultipleOfEight((byte) -39, param2);
           if (null == FullscreenAndProjectionSupport.field_b) {
             FullscreenAndProjectionSupport.field_b = new java.security.SecureRandom();
           }

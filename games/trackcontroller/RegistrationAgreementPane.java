@@ -11,7 +11,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
     private final String getAgreementLinkClosingTag(int param0) {
         if (param0 != 11844) {
           int[] var3 = (int[]) null;
-          RegistrationAgreementPane.a((int[]) null, true);
+          RegistrationAgreementPane.pollIncomingGamePacket((int[]) null, true);
         }
         return "</col></u>";
     }
@@ -39,7 +39,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           }
           if (param3 != 1) {
             var7 = (int[]) null;
-            RegistrationAgreementPane.a((int[]) null, false);
+            RegistrationAgreementPane.pollIncomingGamePacket((int[]) null, false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -165,7 +165,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    final static boolean a(int[] param0, boolean param1) {
+    final static boolean pollIncomingGamePacket(int[] param0, boolean param1) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException stackIn_37_0 = null;
@@ -205,7 +205,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           while (true) {
             if (AccountRegistrationPanel.field_K < 0) {
               HyperlinkRenderer.field_a.position = 0;
-              if (!DiskArchiveStore.a(1, false)) {
+              if (!DiskArchiveStore.readPendingGameSocketBytes(1, false)) {
                 return false;
               }
               AccountRegistrationPanel.field_K = HyperlinkRenderer.field_a.readCipheredByte(false);

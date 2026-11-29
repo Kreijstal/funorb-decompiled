@@ -3349,7 +3349,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
           }
           if (param0 != this.field_E) {
             if (param0 == this.field_G) {
-              EditableTextField.o(-109);
+              EditableTextField.showAccountCreationForm(-109);
               if (var7 == 0) {
                 return;
               }

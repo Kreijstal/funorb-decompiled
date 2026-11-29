@@ -122,9 +122,9 @@ final class DialogMessagePane extends DequeWidgetContainer implements ButtonList
         }
     }
 
-    final static int[] b(boolean param0) {
+    final static int[] newAchievementValueArray(boolean param0) {
         if (param0) {
-          DialogMessagePane.b(true);
+          DialogMessagePane.newAchievementValueArray(true);
         }
         return new int[8];
     }

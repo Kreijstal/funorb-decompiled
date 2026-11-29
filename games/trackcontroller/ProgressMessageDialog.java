@@ -93,7 +93,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements ButtonLis
         RuntimeException decompiledCaughtException = null;
         try {
           if (!this.field_jb) {
-            RankingResponseHandler.openAppletRelativePage("tochangedisplayname.ws", CachedArchiveSource.b((byte) 77), -110);
+            RankingResponseHandler.openAppletRelativePage("tochangedisplayname.ws", CachedArchiveSource.getActiveApplet((byte) 77), -110);
           } else {
             ProxySocketConnector.b(3, (byte) -42);
             this.closeDialog(20252);
@@ -145,7 +145,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements ButtonLis
             return;
           }
           if (this.field_kb) {
-            IntrusiveDeque.c(1);
+            IntrusiveDeque.restoreLoginFormWithRetainedIdentifier(1);
             return;
           }
           return;
@@ -156,12 +156,12 @@ class ProgressMessageDialog extends ContentTransitionDialog implements ButtonLis
           return;
         }
         if (this.field_kb) {
-          IntrusiveDeque.c(1);
+          IntrusiveDeque.restoreLoginFormWithRetainedIdentifier(1);
           return;
         }
     }
 
-    final static boolean s(int param0) {
+    final static boolean isGuestSession(int param0) {
         if (param0 <= 22) {
           field_fb = (int[]) null;
           return RegistrationAgreementPane.field_D;

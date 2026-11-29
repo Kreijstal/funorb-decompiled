@@ -5,7 +5,7 @@ final class StrongObjectCacheEntry extends WeightedObjectCacheEntry {
     static String field_s;
     private Object field_r;
 
-    final static void a(int param0, int param1, byte param2) {
+    final static void beginGameScreenTransition(int param0, int param1, byte param2) {
         HighlightedTextWidgetRenderer.field_o = 1;
         IsaacRandom.field_e = param1;
         if (param2 > -22) {

@@ -204,7 +204,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_m = this.field_m + (var7.textHeight(this.field_M, -40 + this.field_x, var7.field_G) + 5);
           }
           var8 = FrameTimingAndBoardControlState.field_i;
-          var9 = LevelCatalog.readRememberedLoginMethod(100, CachedArchiveSource.b((byte) 77));
+          var9 = LevelCatalog.readRememberedLoginMethod(100, CachedArchiveSource.getActiveApplet((byte) 77));
           if (WidgetThemeAndTooltipStyle.field_o != var9) {
             if (SpriteBackedWidgetStyle.field_f == var9) {
               var8 = MidiPlayer.field_q;
@@ -366,7 +366,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 }
               }
             } else {
-              EditableTextField.o(-127);
+              EditableTextField.showAccountCreationForm(-127);
             }
           }
           if (param4 != -27322) {

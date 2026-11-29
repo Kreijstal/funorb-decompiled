@@ -419,7 +419,7 @@ class PacketBuffer extends IntrusiveNode {
         if (null != TrackTileSprites.field_s) {
           return (java.awt.Container) ((Object) TrackTileSprites.field_s);
         }
-        return (java.awt.Container) ((Object) CachedArchiveSource.b((byte) 77));
+        return (java.awt.Container) ((Object) CachedArchiveSource.getActiveApplet((byte) 77));
     }
 
     final void writeMedium(byte param0, int param1) {
@@ -626,7 +626,7 @@ class PacketBuffer extends IntrusiveNode {
           for (var3 = 0; var1_int > var3; var3++) {
             var4_ref_pf = StartupLogoModels.field_a[var3];
             var4_ref_pf.ensureMeshBounds(14702);
-            MouseWheelInput.a((byte) -103, var3);
+            MouseWheelInput.updateStartupLogoModelTransform((byte) -103, var3);
             var5 = var4_ref_pf.field_i + var4_ref_pf.field_u >> 1;
             var6 = var4_ref_pf.field_n + var4_ref_pf.field_p >> 1;
             var7 = var4_ref_pf.field_k + var4_ref_pf.field_w >> 1;
@@ -674,7 +674,7 @@ class PacketBuffer extends IntrusiveNode {
             }
             var2[var16] = -2147483648;
             var17 = StartupLogoModels.field_a[var16];
-            MouseWheelInput.a((byte) -107, var16);
+            MouseWheelInput.updateStartupLogoModelTransform((byte) -107, var16);
             for (var18 = 0; var18 < 3; var18++) {
               GameServiceMode.field_a[var18] = GameServiceMode.field_a[var18] + AchievementResponsesAndAudioSettings.field_c[var15][var18];
             }

@@ -176,7 +176,7 @@ final class GameScreen {
               var6 = GameScreenState.measureSelectedFontTextWidth(true, param1 ^ 10, LabeledWidgetContainer.field_I[var3_int]);
               var7 = -(var6 >> 1) + GuestPlayConfirmationForm.field_F;
               var4 = var4 + NineSliceFrame.field_e;
-              if (NanoFrameTimer.a(-SecondaryNodeQueueWithCursor.field_c + var7, param0, param1 ^ 10, (SecondaryNodeQueueWithCursor.field_c << 1) + var6, var4, param2, ArchiveIndex.field_m + (AlternateBase37LoginCredentials.field_f << 1))) {
+              if (NanoFrameTimer.containsPointInRectangle(-SecondaryNodeQueueWithCursor.field_c + var7, param0, param1 ^ 10, (SecondaryNodeQueueWithCursor.field_c << 1) + var6, var4, param2, ArchiveIndex.field_m + (AlternateBase37LoginCredentials.field_f << 1))) {
                 stackIn_8_0 = var5;
                 return stackIn_8_0;
               }
@@ -315,7 +315,7 @@ final class GameScreen {
         }
         SoftwareRasterizer.drawRectangleOutline(152, 75, 206, 284, 3352864);
         SoftwareRasterizer.drawRectangleOutline(386, 75, 102, 284, 3352864);
-        if (ProgressMessageDialog.s(23)) {
+        if (ProgressMessageDialog.isGuestSession(23)) {
           var2 = NameSuggestionsPanel.field_I;
           DisplayNameSelectionPanel.font.drawCentred(SecondaryNodeDequeIterator.field_b, 320, 406, 0, -1);
         } else {
@@ -932,7 +932,7 @@ final class GameScreen {
           return;
         }
         DisplayNameSelectionPanel.font.drawCentred(NodeHashTable.field_a, 320, 302, 0, -1);
-        if (ProgressMessageDialog.s(39)) {
+        if (ProgressMessageDialog.isGuestSession(39)) {
           DisplayNameSelectionPanel.font.drawCentred(SecondaryNodeDequeIterator.field_b, 320, 354, 0, -1);
         }
         return;
@@ -1171,7 +1171,7 @@ final class GameScreen {
                       UiWidget.field_z[3].drawTransparent(-UiWidget.field_z[3].field_t + 640 >> 1, 1);
                       if (GrowableIntArray.field_b.levelIndex > (1 + ArchiveIndex.field_i)) {
                         NineSliceFramePainter.drawNineSliceFrame(NameSuggestionsPanel.field_L, 90, 254, 57, 176, 4);
-                        if (!ProgressMessageDialog.s(param0 + 54)) {
+                        if (!ProgressMessageDialog.isGuestSession(param0 + 54)) {
                           var4_ref_String = Archive.field_a;
                           var12 = var4_ref_String;
                           var12Lifetime2 = var4_ref_String;
@@ -1430,7 +1430,7 @@ final class GameScreen {
                                                   if (AccountCreationResultPanel.field_rb != null) {
                                                     FullscreenAndProjectionSupport.exitFullscreenAndRestoreCanvas(param3 ^ -499);
                                                   }
-                                                  AlternateBase37LoginCredentials.openSubscriptionPage(-80, CachedArchiveSource.b((byte) 77));
+                                                  AlternateBase37LoginCredentials.openSubscriptionPage(-80, CachedArchiveSource.getActiveApplet((byte) 77));
                                                 }
                                                 decompiledFrameRemainder0 = false;
                                               }
@@ -1442,18 +1442,18 @@ final class GameScreen {
                                                         if (this.field_e.isSelectionActivated(false)) {
                                                           IndexedSoundEffects.playIndexedSoundEffectWithIntGuard(-68, 5);
                                                           if (this.field_c == 8) {
-                                                            StrongObjectCacheEntry.a(this.field_c, 9, (byte) -120);
+                                                            StrongObjectCacheEntry.beginGameScreenTransition(this.field_c, 9, (byte) -120);
                                                           } else {
                                                             if (10 == this.field_c) {
-                                                              StrongObjectCacheEntry.a(this.field_c, 11, (byte) -109);
+                                                              StrongObjectCacheEntry.beginGameScreenTransition(this.field_c, 11, (byte) -109);
                                                             } else {
                                                               if (this.field_c == 15) {
-                                                                StrongObjectCacheEntry.a(this.field_c, -3, (byte) -47);
+                                                                StrongObjectCacheEntry.beginGameScreenTransition(this.field_c, -3, (byte) -47);
                                                               } else {
                                                                 if (2 != this.field_c) {
                                                                   throw new RuntimeException();
                                                                 }
-                                                                StrongObjectCacheEntry.a(this.field_c, 3, (byte) -78);
+                                                                StrongObjectCacheEntry.beginGameScreenTransition(this.field_c, 3, (byte) -78);
                                                               }
                                                             }
                                                           }
@@ -1462,7 +1462,7 @@ final class GameScreen {
                                                         if (var6 == 16) {
                                                           if (!(!this.field_e.isSelectionActivated(false))) {
                                                             IndexedSoundEffects.playIndexedSoundEffectWithIntGuard(-68, 5);
-                                                            AccountNameAvailabilityValidator.openQuitPage(CachedArchiveSource.b((byte) 77), (byte) -9);
+                                                            AccountNameAvailabilityValidator.openQuitPage(CachedArchiveSource.getActiveApplet((byte) 77), (byte) -9);
                                                           }
                                                           decompiledFrameRemainder0 = false;
                                                         }
@@ -1478,7 +1478,7 @@ final class GameScreen {
                                                             if (var6 == 27) {
                                                               if (this.field_e.isSelectionActivated(false)) {
                                                                 IndexedSoundEffects.playIndexedSoundEffectWithIntGuard(-68, 5);
-                                                                if (ProgressMessageDialog.s(49)) {
+                                                                if (ProgressMessageDialog.isGuestSession(49)) {
                                                                   if ((ValidationStatusIcon.field_L.score | IntHashTable.field_e) == 0) {
                                                                     EmailLoginCredentials.field_g = 0;
                                                                   } else {

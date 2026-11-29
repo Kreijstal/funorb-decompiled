@@ -242,7 +242,7 @@ final class StripedProgressWidget extends UiWidget {
         }
     }
 
-    final static Sprite[] a(boolean param0, int param1, int param2, Archive param3) {
+    final static Sprite[] loadRgbSpriteFramesById(boolean param0, int param1, int param2, Archive param3) {
         RuntimeException var4 = null;
         Archive var5 = null;
         Sprite[] stackIn_6_0 = null;
@@ -256,7 +256,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           if (param0) {
             var5 = (Archive) null;
-            StripedProgressWidget.a(true, 90, -7, (Archive) null);
+            StripedProgressWidget.loadRgbSpriteFramesById(true, 90, -7, (Archive) null);
           }
           stackIn_6_0 = MidiPlayer.buildDecodedRgbSpriteFrames((byte) -100);
           return stackIn_6_0;

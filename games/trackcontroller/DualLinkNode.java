@@ -27,7 +27,7 @@ class DualLinkNode extends IntrusiveNode {
           }
           var2 = HyperlinkRenderer.field_b.first(2);
           while (var2 != null) {
-            RichTextLayout.a(param1, false);
+            RichTextLayout.writeSavedDataQueryPacket(param1, false);
             var2 = HyperlinkRenderer.field_b.next(10);
           }
           return;

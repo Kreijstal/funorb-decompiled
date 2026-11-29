@@ -14,7 +14,7 @@ abstract class MouseWheelInput {
         field_a = null;
         field_c = null;
         if (param0 != -31279) {
-          MouseWheelInput.a((byte) -80, 8);
+          MouseWheelInput.updateStartupLogoModelTransform((byte) -80, 8);
         }
     }
 
@@ -22,7 +22,7 @@ abstract class MouseWheelInput {
 
     abstract void detach(java.awt.Component param0, int param1);
 
-    final static void a(byte param0, int param1) {
+    final static void updateStartupLogoModelTransform(byte param0, int param1) {
         int var2;
         int var3;
         int var4;
@@ -262,7 +262,7 @@ abstract class MouseWheelInput {
 
     abstract int pollRotation(int param0);
 
-    final static int a(byte param0, BitmapFont param1, int param2, String param3, String[] param4) {
+    final static int wrapBalancedText(byte param0, BitmapFont param1, int param2, String param3, String[] param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;

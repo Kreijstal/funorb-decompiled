@@ -69,7 +69,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static int b(int param0, int param1) {
+    final static int decodeBase62Digit(int param0, int param1) {
         int stackIn_7_0 = 0;
         int stackIn_13_0 = 0;
         int stackIn_21_0 = 0;

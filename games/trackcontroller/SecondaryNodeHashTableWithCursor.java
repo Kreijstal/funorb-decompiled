@@ -15,7 +15,7 @@ final class SecondaryNodeHashTableWithCursor {
         return -MenuLevelViews.field_a + ChatHistoryUpdates.correctedCurrentTimeMillis(false);
     }
 
-    final static void a(int param0, int param1) {
+    final static void sortAndLimitRankingRows(int param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -38,10 +38,10 @@ final class SecondaryNodeHashTableWithCursor {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearRankingTextReference(boolean param0) {
         field_c = null;
         if (param0) {
-          SecondaryNodeHashTableWithCursor.a(84, -97);
+          SecondaryNodeHashTableWithCursor.sortAndLimitRankingRows(84, -97);
         }
     }
 

@@ -55,7 +55,7 @@ final class LoginAndAchievementPackets {
             var6 = var6 | 16;
           }
           LevelView.field_C.writeByte(var6, (byte) -77);
-          var7 = AppletSettingsAndProjectionState.readSavedAppletSettings(CachedArchiveSource.b((byte) 77), -22004);
+          var7 = AppletSettingsAndProjectionState.readSavedAppletSettings(CachedArchiveSource.getActiveApplet((byte) 77), -22004);
           if (var7 == null) {
             var7 = "";
           }

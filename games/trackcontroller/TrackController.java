@@ -14,7 +14,7 @@ public final class TrackController extends GameShell {
         this.startWithDefaultSize((byte) -123, "trackcontroller", 12);
     }
 
-    private final void s(int param0) {
+    private final void tickGameplayAndScreenTransitions(int param0) {
         int fieldTemp$0 = 0;
         int stackIn_21_0 = 0;
         int stackIn_50_0 = 0;
@@ -100,7 +100,7 @@ public final class TrackController extends GameShell {
         } else {
           if (1 != HighlightedTextWidgetRenderer.field_o) {
             if (HighlightedTextWidgetRenderer.field_o == 2) {
-              if (!ProgressMessageDialog.s(106)) {
+              if (!ProgressMessageDialog.isGuestSession(106)) {
                 if (null != ValidationStatusIcon.field_L) {
                   ValidationStatusIcon.field_L.showScoreSubmissionDialog(param0 + 122);
                 }
@@ -109,12 +109,12 @@ public final class TrackController extends GameShell {
                 GameScreenState.field_a = AccountDialogLayout.field_a;
               }
               if (GameScreenState.field_a == -4) {
-                stackIn_21_0 = (ProgressMessageDialog.s(96)) ? 0 : 1;
+                stackIn_21_0 = (ProgressMessageDialog.isGuestSession(96)) ? 0 : 1;
                 GameScreenState.field_a = stackIn_21_0;
                 EmailValidationResult.configureOverlayThemeAndDisplay(26, DualLinkNode.field_l, 26, DisplayNameSelectionPanel.font, DisplayNameSelectionPanel.font, 10, 320, 20, 240, DualLinkNode.field_l, -3748, true, 18, 0, 0);
               }
               if (GameScreenState.field_a == -3) {
-                if (ProgressMessageDialog.s(123)) {
+                if (ProgressMessageDialog.isGuestSession(123)) {
                   GameScreenState.field_a = 15;
                 } else {
                   if (IntHashTable.field_e != 0) {
@@ -193,7 +193,7 @@ public final class TrackController extends GameShell {
         }
         var7 = stackIn_3_0;
         var2 = var7;
-        if (IterableNodeHashTable.a(-122)) {
+        if (IterableNodeHashTable.shouldContinueClientStartup(-122)) {
           stackIn_6_0 = -128;
           if (AccountCreationResultPanel.field_rb == null) {
             stackIn_7_1 = EditableTextField.field_M;
@@ -219,7 +219,7 @@ public final class TrackController extends GameShell {
             SoftwareRasterizer.setClip(320 - var3, -var4 + 240, var3 + 320, 240 + var4);
           }
           boolean decompiledFrameRemainder0 = true;
-          ContentTransitionDialog.a(480, 0, NineSliceFrame.field_c, 640, 0, (byte) -128);
+          ContentTransitionDialog.drawTiledSprite(480, 0, NineSliceFrame.field_c, 640, 0, (byte) -128);
           CachedArchiveSource.field_x = false;
           if (~EmailLoginCredentials.field_g == ~GameScreenState.field_a && (!(0 < NodeHashTable.field_g) ||
             HighlightedTextWidgetRenderer.field_o != 0)) {
@@ -293,7 +293,7 @@ public final class TrackController extends GameShell {
 
     final void clearStatics(int param0) {
         TrackController.clearStaticReferences(-29224);
-        MouseInputHandler.a((byte) 120);
+        MouseInputHandler.clearMouseAndPromptReferences((byte) 120);
         IntrusiveDeque.clearStaticReferences(false);
         Archive.clearStaticReferences(-1);
         AppletSettingsAndProjectionState.clearStaticReferences(61);
@@ -398,9 +398,9 @@ public final class TrackController extends GameShell {
         SocketArchiveRequestConnection.clearStaticReferences(80);
         SecondaryNodeQueueWithCursor.clearStaticReferences((byte) -36);
         NetworkArchiveRequest.clearStaticReferences((byte) -81);
-        DiskArchiveStore.a(6);
+        DiskArchiveStore.clearDiskArchiveStoreReferences(6);
         DiskArchiveRequest.clearStaticReferences((byte) -44);
-        CachedArchiveSource.c(-3);
+        CachedArchiveSource.clearCachedArchiveSourceReferences(-3);
         RandomAccessCacheFile.clearStaticReferences((byte) -121);
         ClientPlatformState.clearStaticReferences(17883);
         AsyncRequest.clearStaticReferences(48);
@@ -419,7 +419,7 @@ public final class TrackController extends GameShell {
         CommonInterfaceAssets.clearStaticReferences(119);
         GameKeyboardAndMusicState.resetStaticState(-1);
         InheritableWidgetStyle.g(param0 ^ -13);
-        SecondaryNodeHashTableWithCursor.a(false);
+        SecondaryNodeHashTableWithCursor.clearRankingTextReference(false);
         DelegatingCanvas.clearStaticReferences(param0 ^ -18);
         PrimaryAudioOutputState.clearStaticReferences((byte) 123);
         PendingReflectionCheck.clearStaticReferences(false);
@@ -446,7 +446,7 @@ public final class TrackController extends GameShell {
         IndexedSoundEffects.clearStaticReferences((byte) 47);
         HuffmanTextDecoder.clearStaticReferences(-1);
         DisplayModeAndClientState.clearDisplayModeReferences(0);
-        SocketConnector.a(-88);
+        SocketConnector.clearSocketConnectorReferences(-88);
         ProxyAuthenticationRequiredException.clearStaticReferences(-60);
         ImageProducerRasterBuffer.clearStaticReferences((byte) 12);
         AccountValidationAndDecoderState.clearStaticReferences(118);
@@ -457,11 +457,11 @@ public final class TrackController extends GameShell {
         MidiInstrumentPatch.resetStaticState(-24011);
         MidiInstrumentEnvelope.clearStaticReferences((byte) 104);
         LabeledWidgetContainer.clearStaticReferences(true);
-        ValidatedTextField.f((byte) -71);
+        ValidatedTextField.clearValidatedTextFieldReferences((byte) -71);
         EditableTextField.clearStaticReferences(-85);
         StripedProgressWidget.clearStaticReferences((byte) 16);
         NameSuggestionsPanel.b(false);
-        RichTextWidget.c(false);
+        RichTextWidget.clearRichTextWidgetReferences(false);
         ValidationStatusIcon.clearStaticReferences(param0 - 219);
         CheckboxButton.clearGameStringArchiveReference(param0 - 3726);
         TextFieldValidator.clearStaticReferences((byte) 73);
@@ -559,19 +559,19 @@ public final class TrackController extends GameShell {
         stackIn_6_2 = (null != AccountCreationResultPanel.field_rb);
         this.serviceFramework((byte) stackIn_5_1, stackIn_6_2);
         if (LeaderboardPlayerName.field_e) {
-          this.r(-23);
+          this.openGameArchivesAndLoadText(-23);
           LeaderboardPlayerName.field_e = false;
         }
-        if (IterableNodeHashTable.a(43)) {
+        if (IterableNodeHashTable.shouldContinueClientStartup(43)) {
           this.updateLoginFlow(-122);
-          if (IterableNodeHashTable.a(114)) {
-            if (!DefaultTextWidgetRenderer.a(1)) {
+          if (IterableNodeHashTable.shouldContinueClientStartup(114)) {
+            if (!DefaultTextWidgetRenderer.isMainUiReady(1)) {
               return;
             }
             discarded$0 = this.loadAssets(467, false);
             return;
           }
-          if (!ProgressMessageDialog.s(109)) {
+          if (!ProgressMessageDialog.isGuestSession(109)) {
             BufferedCacheFile.field_e = LevelGrid.queueAchievementQuery(4, -124);
             AccountRegistrationPanel.field_G = PendingProgressSubmission.createAndQueueProgressQuery(5, -1, 0, 1);
           }
@@ -581,7 +581,7 @@ public final class TrackController extends GameShell {
             if (AccountRegistrationPanel.field_G == null) {
               if (!LeaderboardPlayerName.isSessionMenuActive(116)) {
                 if (!QuickChatPhraseDefinition.beginSessionRetryAndCheckStageEleven(-26998)) {
-                  this.s(0);
+                  this.tickGameplayAndScreenTransitions(0);
                 } else {
                   stackIn_47_1 = (null != AccountCreationResultPanel.field_rb);
                   var2 = this.pollAccountUiActions(stackIn_47_1, 119);
@@ -594,13 +594,13 @@ public final class TrackController extends GameShell {
                       if (null != AccountCreationResultPanel.field_rb) {
                         FullscreenAndProjectionSupport.exitFullscreenAndRestoreCanvas(-84);
                       }
-                      AccountNameAvailabilityValidator.openQuitPage(CachedArchiveSource.b((byte) 77), (byte) -9);
+                      AccountNameAvailabilityValidator.openQuitPage(CachedArchiveSource.getActiveApplet((byte) 77), (byte) -9);
                     }
                   }
                 }
               } else {
                 if (HighlightedTextWidgetRenderer.field_o != 0) {
-                  this.s(0);
+                  this.tickGameplayAndScreenTransitions(0);
                 } else {
                   var2 = ProgressDialog.s(-1);
                   if (var2 == 3) {
@@ -608,7 +608,7 @@ public final class TrackController extends GameShell {
                   } else {
                     if (2 != var2) {
                       if (var2 == 4) {
-                        StrongObjectCacheEntry.a(-4, -4, (byte) -110);
+                        StrongObjectCacheEntry.beginGameScreenTransition(-4, -4, (byte) -110);
                       }
                     } else {
                       FullscreenAndProjectionSupport.exitFullscreenAndRestoreCanvas(-77);
@@ -649,7 +649,7 @@ public final class TrackController extends GameShell {
         if (param0) {
           return;
         }
-        if (!ProgressMessageDialog.s(47)) {
+        if (!ProgressMessageDialog.isGuestSession(47)) {
           while (true) {
             var5 = (PendingAchievementSubmission) (PlayerNameAndScoreState.field_d.removeFirst((byte) -105));
             if (var5 != null) {
@@ -670,14 +670,14 @@ public final class TrackController extends GameShell {
           null == GameShell.field_n) {
           RotarySelectionButton.playMidiScore(true, Model.field_P[0], 256);
         }
-        while (RegistrationAgreementPane.a(GameKeyboardAndMusicState.field_b, param0)) {
+        while (RegistrationAgreementPane.pollIncomingGamePacket(GameKeyboardAndMusicState.field_b, param0)) {
           this.dispatchCommonPacket((byte) 85);
         }
         MovingBlock.flushPendingGamePackets(-1, 0);
         if (IntrusiveNode.isGameSessionConnected(72)) {
           var2Lifetime1 = this.reconnectAndResendRequests((byte) 103);
           if (2 == var2Lifetime1) {
-            SecondaryNodeDequeIterator.a(-28717);
+            SecondaryNodeDequeIterator.beginReconnectFlow(-28717);
           }
         }
     }
@@ -685,7 +685,7 @@ public final class TrackController extends GameShell {
     public TrackController() {
     }
 
-    private final void r(int param0) {
+    private final void openGameArchivesAndLoadText(int param0) {
         if (null != CheckboxButton.field_I) {
           GameStringTable.a(3, CheckboxButton.field_I);
           CheckboxButton.field_I = null;
@@ -990,7 +990,7 @@ public final class TrackController extends GameShell {
               for (var5 = 0; var5 < 17; var5++) {
                 AsyncRequest.field_p[var5] = new GameScreen(this, var5);
               }
-              if (ProgressMessageDialog.s(125)) {
+              if (ProgressMessageDialog.isGuestSession(125)) {
                 GameScreenState.field_a = 0;
                 EmailLoginCredentials.field_g = 0;
               } else {

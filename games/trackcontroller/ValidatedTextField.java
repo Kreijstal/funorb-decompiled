@@ -42,7 +42,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         return this.field_V;
     }
 
-    final static int a(int param0, int param1, byte param2, boolean param3) {
+    final static int pollAccountDialogAction(int param0, int param1, byte param2, boolean param3) {
         if (param2 != 95) {
           return 57;
         }
@@ -56,7 +56,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    public static void f(byte param0) {
+    public static void clearValidatedTextFieldReferences(byte param0) {
         field_X = null;
         field_W = null;
         field_U = null;
@@ -65,7 +65,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           field_Y = null;
           return;
         }
-        ValidatedTextField.a(68, 38, (byte) -50, true);
+        ValidatedTextField.pollAccountDialogAction(68, 38, (byte) -50, true);
         field_Y = null;
     }
 
@@ -104,11 +104,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (param0 == 0) {
-          RichTextLayout.a(true, this.field_x - this.field_S + MouseXAndInputSupport.mouseX, MouseYAndWeekdayNames.mouseY);
+          RichTextLayout.setHoverAnchorPosition(true, this.field_x - this.field_S + MouseXAndInputSupport.mouseX, MouseYAndWeekdayNames.mouseY);
           return this.field_n;
         }
-        ValidatedTextField.a(34, 125, (byte) -88, true);
-        RichTextLayout.a(true, this.field_x - this.field_S + MouseXAndInputSupport.mouseX, MouseYAndWeekdayNames.mouseY);
+        ValidatedTextField.pollAccountDialogAction(34, 125, (byte) -88, true);
+        RichTextLayout.setHoverAnchorPosition(true, this.field_x - this.field_S + MouseXAndInputSupport.mouseX, MouseYAndWeekdayNames.mouseY);
         return this.field_n;
     }
 

@@ -37,7 +37,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           var10 = new LabeledWidgetContainer(20, param2, param1 + 120, 25, param3, false, 120, 3, RankingResponseHandler.field_c, 16777215, param6);
           this.addChild(false, var10);
           if (param4 != 19753) {
-            DisplayNameSelectionPanel.j(-14);
+            DisplayNameSelectionPanel.readLocalDisplayNamePacket(-14);
           }
           var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param3)).getFieldValidator((byte) -100), param5, 126, param2 + var10.field_u, param1 + 25, param0);
           var9.field_l = (WidgetEventListener) (this);
@@ -260,7 +260,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static void j(int param0) {
+    final static void readLocalDisplayNamePacket(int param0) {
         IntrusiveDequeCursor.field_a = HyperlinkRenderer.field_a.readString(param0 + param0);
         CharSequence var2 = (CharSequence) ((Object) IntrusiveDequeCursor.field_a);
         HighlightedTextWidgetRenderer.field_p = CanvasInputAndProgressSupport.normalizeAccountName(var2, param0 - 11133);

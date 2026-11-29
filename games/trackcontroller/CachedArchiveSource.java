@@ -94,12 +94,12 @@ final class CachedArchiveSource extends ArchiveSource {
         }
     }
 
-    final static java.applet.Applet b(byte param0) {
+    final static java.applet.Applet getActiveApplet(byte param0) {
         if (null != ChatMessageRecord.field_c) {
           return ChatMessageRecord.field_c;
         }
         if (param0 != 77) {
-          CachedArchiveSource.b((byte) -108);
+          CachedArchiveSource.getActiveApplet((byte) -108);
         }
         return (java.applet.Applet) ((Object) AppletEventSupport.field_c);
     }
@@ -117,10 +117,10 @@ final class CachedArchiveSource extends ArchiveSource {
         return var4;
     }
 
-    public static void c(int param0) {
+    public static void clearCachedArchiveSourceReferences(int param0) {
         field_p = null;
         if (param0 != -3) {
-          CachedArchiveSource.b((byte) -10);
+          CachedArchiveSource.getActiveApplet((byte) -10);
         }
         field_q = null;
         field_f = null;

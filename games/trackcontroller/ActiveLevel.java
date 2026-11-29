@@ -243,7 +243,7 @@ final class ActiveLevel extends LevelGrid {
           if (ArchiveIndex.field_i + 1 == this.level.levelIndex) {
             ArchiveIndex.field_i = this.level.levelIndex;
             var7_ref_dh = new PendingProgressSubmission(0, -1 + this.level.levelIndex, this.field_R, this.field_bb, this.field_cb, this.field_E);
-            if (!ProgressMessageDialog.s(param0 - 205)) {
+            if (!ProgressMessageDialog.isGuestSession(param0 - 205)) {
               CrossMarkCheckboxRenderer.enqueueAndWriteProgressSubmission(var7_ref_dh, 5, -124);
             } else {
               MenuSelectionState.field_h.addLast((byte) -97, var7_ref_dh);
@@ -609,7 +609,7 @@ final class ActiveLevel extends LevelGrid {
         if (param1 <= 110) {
           this.setPhase(27, 2);
         }
-        if (!ProgressMessageDialog.s(24)) {
+        if (!ProgressMessageDialog.isGuestSession(24)) {
           this.showScoreSubmissionDialog(18);
           if (IntHashTable.field_e != 0) {
             EmailLoginCredentials.field_g = 16;
@@ -727,7 +727,7 @@ final class ActiveLevel extends LevelGrid {
             var3 < 156 &&
             var4_int >= 0) {
             IndexedSoundEffects.playIndexedSoundEffectWithIntGuard(-68, 5);
-            stackIn_20_0 = (!ProgressMessageDialog.s(29)) ? 12 : 13;
+            stackIn_20_0 = (!ProgressMessageDialog.isGuestSession(29)) ? 12 : 13;
             EmailLoginCredentials.field_g = stackIn_20_0;
             return;
           }
@@ -1730,7 +1730,7 @@ final class ActiveLevel extends LevelGrid {
         if (this.score <= 0) {
           return;
         }
-        if (!ProgressMessageDialog.s(51) &&
+        if (!ProgressMessageDialog.isGuestSession(51) &&
           ProgressDialog.field_bb == null) {
           SpriteState.field_w = null;
           ProgressDialog.field_bb = DiskCacheWorker.a(this.field_cb, 3, 65525, 10, true, this.field_R, this.field_bb, new int[]{this.score}, this.field_E);
@@ -1780,7 +1780,7 @@ final class ActiveLevel extends LevelGrid {
         while (this.floorKind.length > var3) {
           var5 = this.field_a;
           for (var6 = 0; this.floorKind[0].length > var6; var6++) {
-            if (NanoFrameTimer.a(var5, MouseYAndWeekdayNames.mouseY, 10, 26, var2, MouseXAndInputSupport.mouseX, 26)) {
+            if (NanoFrameTimer.containsPointInRectangle(var5, MouseYAndWeekdayNames.mouseY, 10, 26, var2, MouseXAndInputSupport.mouseX, 26)) {
               if (this.floorKind[var3][var6] != 1) {
                 if (this.floorKind[var3][var6] != 2) {
                   if (this.floorKind[var3][var6] >= 3 &&
@@ -1810,11 +1810,11 @@ final class ActiveLevel extends LevelGrid {
           var3++;
         }
         if (this.field_u == null) {
-          if (NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 229, MouseXAndInputSupport.mouseX, 208)) {
+          if (NanoFrameTimer.containsPointInRectangle(467, MouseYAndWeekdayNames.mouseY, 10, 156, 229, MouseXAndInputSupport.mouseX, 208)) {
             CommonInterfaceAssets.field_b = 5;
           } else {
-            if (!NanoFrameTimer.a(FrameTimingAndBoardControlState.field_a.field_r, MouseYAndWeekdayNames.mouseY, 10, FrameTimingAndBoardControlState.field_a.field_t, FrameTimingAndBoardControlState.field_a.field_o, MouseXAndInputSupport.mouseX, FrameTimingAndBoardControlState.field_a.field_q)) {
-              if (NanoFrameTimer.a(WhirlpoolDigest.field_o.field_r, MouseYAndWeekdayNames.mouseY, 10, WhirlpoolDigest.field_o.field_t, WhirlpoolDigest.field_o.field_o, MouseXAndInputSupport.mouseX, WhirlpoolDigest.field_o.field_q)) {
+            if (!NanoFrameTimer.containsPointInRectangle(FrameTimingAndBoardControlState.field_a.field_r, MouseYAndWeekdayNames.mouseY, 10, FrameTimingAndBoardControlState.field_a.field_t, FrameTimingAndBoardControlState.field_a.field_o, MouseXAndInputSupport.mouseX, FrameTimingAndBoardControlState.field_a.field_q)) {
+              if (NanoFrameTimer.containsPointInRectangle(WhirlpoolDigest.field_o.field_r, MouseYAndWeekdayNames.mouseY, 10, WhirlpoolDigest.field_o.field_t, WhirlpoolDigest.field_o.field_o, MouseXAndInputSupport.mouseX, WhirlpoolDigest.field_o.field_q)) {
                 CommonInterfaceAssets.field_b = 7;
               }
             } else {
@@ -1823,7 +1823,7 @@ final class ActiveLevel extends LevelGrid {
           }
           if (this.level.levelIndex != 1) {
             if (3 == this.level.levelIndex &&
-              NanoFrameTimer.a(68, MouseYAndWeekdayNames.mouseY, 10, 312, 386, MouseXAndInputSupport.mouseX, 78)) {
+              NanoFrameTimer.containsPointInRectangle(68, MouseYAndWeekdayNames.mouseY, 10, 312, 386, MouseXAndInputSupport.mouseX, 78)) {
               var3Lifetime1 = 1;
               if (this.playerRow == -2) {
                 var4 = (MovingBlock) (this.movingBlocks.first(2));
@@ -1843,8 +1843,8 @@ final class ActiveLevel extends LevelGrid {
               }
             }
           } else {
-            if (!NanoFrameTimer.a(68, MouseYAndWeekdayNames.mouseY, 10, 312, 74, MouseXAndInputSupport.mouseX, 52)) {
-              if (NanoFrameTimer.a(120, MouseYAndWeekdayNames.mouseY, 10, 208, 386, MouseXAndInputSupport.mouseX, 78)) {
+            if (!NanoFrameTimer.containsPointInRectangle(68, MouseYAndWeekdayNames.mouseY, 10, 312, 74, MouseXAndInputSupport.mouseX, 52)) {
+              if (NanoFrameTimer.containsPointInRectangle(120, MouseYAndWeekdayNames.mouseY, 10, 208, 386, MouseXAndInputSupport.mouseX, 78)) {
                 CommonInterfaceAssets.field_b = 11;
               }
             } else {
@@ -1852,9 +1852,9 @@ final class ActiveLevel extends LevelGrid {
             }
           }
         }
-        if (!NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 20, MouseXAndInputSupport.mouseX, 26)) {
-          if (!NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 46, MouseXAndInputSupport.mouseX, 26)) {
-            if (NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 72, MouseXAndInputSupport.mouseX, 26)) {
+        if (!NanoFrameTimer.containsPointInRectangle(467, MouseYAndWeekdayNames.mouseY, 10, 156, 20, MouseXAndInputSupport.mouseX, 26)) {
+          if (!NanoFrameTimer.containsPointInRectangle(467, MouseYAndWeekdayNames.mouseY, 10, 156, 46, MouseXAndInputSupport.mouseX, 26)) {
+            if (NanoFrameTimer.containsPointInRectangle(467, MouseYAndWeekdayNames.mouseY, 10, 156, 72, MouseXAndInputSupport.mouseX, 26)) {
               CommonInterfaceAssets.field_b = 9;
             }
           } else {
@@ -1863,7 +1863,7 @@ final class ActiveLevel extends LevelGrid {
         } else {
           CommonInterfaceAssets.field_b = 8;
         }
-        if (NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 98, MouseXAndInputSupport.mouseX, 26)) {
+        if (NanoFrameTimer.containsPointInRectangle(467, MouseYAndWeekdayNames.mouseY, 10, 156, 98, MouseXAndInputSupport.mouseX, 26)) {
           CommonInterfaceAssets.field_b = 10;
         }
         if (SavedRasterState.field_p ||

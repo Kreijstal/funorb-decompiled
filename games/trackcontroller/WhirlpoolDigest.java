@@ -120,7 +120,7 @@ final class WhirlpoolDigest {
         field_c = null;
     }
 
-    final static boolean a(boolean param0, byte param1) {
+    final static boolean pollGameConnectionRequest(boolean param0, byte param1) {
         long dupTemp$2 = 0L;
         if (null == IterableNodeHashTable.field_d) {
           IterableNodeHashTable.field_d = ViewportSizingController.field_o.requestDirectSocket(79, ByteArrayPoolSupport.field_c, SpriteBackedButtonRenderer.field_o);
@@ -224,7 +224,7 @@ final class WhirlpoolDigest {
         }
     }
 
-    final static void a(byte param0, String param1) {
+    final static void setOptionalLoginText(byte param0, String param1) {
         try {
           GameKeyboardAndMusicState.field_a = param1;
           if (param0 >= -23) {

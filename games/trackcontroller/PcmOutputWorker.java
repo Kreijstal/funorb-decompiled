@@ -12,14 +12,14 @@ final class PcmOutputWorker implements Runnable {
     public static void clearStaticReferences(int param0) {
         field_c = null;
         if (param0 != -3968) {
-          PcmOutputWorker.a((byte) 102, -80);
+          PcmOutputWorker.decodePackedChatFilters((byte) 102, -80);
           field_f = null;
           return;
         }
         field_f = null;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void decodePackedChatFilters(byte param0, int param1) {
         ConfirmedEmailAvailabilityValidator.field_s = 3 & param1 >> 4;
         MenuLevelViews.field_d = param1 >> 2 & 3;
         if (param0 != 100) {

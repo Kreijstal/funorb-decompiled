@@ -57,7 +57,7 @@ final class AchievementResponsesAndAudioSettings {
           var12 = HyperlinkRenderer.field_a;
           var2 = var12.readUnsignedByte(16383);
           if (var2 == 0) {
-            var10 = DialogMessagePane.b(false);
+            var10 = DialogMessagePane.newAchievementValueArray(false);
             var16 = var10;
             var13 = var16;
             var3 = var13;
@@ -98,7 +98,7 @@ final class AchievementResponsesAndAudioSettings {
             GameKeyHandler.a((byte) 125);
             return;
           }
-          var15.field_k = DialogMessagePane.b(false);
+          var15.field_k = DialogMessagePane.newAchievementValueArray(false);
           var15.field_m = var15.field_k[0];
           var15.field_j = true;
           var15.unlink(-54);

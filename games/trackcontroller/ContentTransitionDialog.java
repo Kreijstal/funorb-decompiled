@@ -123,7 +123,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (null == this.field_ab) {
           if (param0 > -18) {
             var4 = (Sprite) null;
-            ContentTransitionDialog.a(99, 48, (Sprite) null, -61, 106, (byte) 90);
+            ContentTransitionDialog.drawTiledSprite(99, 48, (Sprite) null, -61, 106, (byte) 90);
             return super.advanceDialogAnimation(-94);
           }
           return super.advanceDialogAnimation(-94);
@@ -135,7 +135,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             this.field_cb.field_H = -((this.field_U << 8) / this.field_Y) + 256;
             if (param0 > -18) {
               var4Lifetime1 = (Sprite) null;
-              ContentTransitionDialog.a(99, 48, (Sprite) null, -61, 106, (byte) 90);
+              ContentTransitionDialog.drawTiledSprite(99, 48, (Sprite) null, -61, 106, (byte) 90);
               return super.advanceDialogAnimation(-94);
             }
             return super.advanceDialogAnimation(-94);
@@ -148,7 +148,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             return super.advanceDialogAnimation(-94);
           }
           var4Lifetime1Lifetime1 = (Sprite) null;
-          ContentTransitionDialog.a(99, 48, (Sprite) null, -61, 106, (byte) 90);
+          ContentTransitionDialog.drawTiledSprite(99, 48, (Sprite) null, -61, 106, (byte) 90);
           return super.advanceDialogAnimation(-94);
         }
         if (GameConnectionSetup.field_b == this.field_ab) {
@@ -161,7 +161,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               return super.advanceDialogAnimation(-94);
             }
             var4Lifetime2 = (Sprite) null;
-            ContentTransitionDialog.a(99, 48, (Sprite) null, -61, 106, (byte) 90);
+            ContentTransitionDialog.drawTiledSprite(99, 48, (Sprite) null, -61, 106, (byte) 90);
             return super.advanceDialogAnimation(-94);
           }
           this.field_cb.field_H = (this.field_U << 8) / this.field_T;
@@ -169,14 +169,14 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             return super.advanceDialogAnimation(-94);
           }
           var4Lifetime2Lifetime1 = (Sprite) null;
-          ContentTransitionDialog.a(99, 48, (Sprite) null, -61, 106, (byte) 90);
+          ContentTransitionDialog.drawTiledSprite(99, 48, (Sprite) null, -61, 106, (byte) 90);
           return super.advanceDialogAnimation(-94);
         }
         if (param0 <= -18) {
           return super.advanceDialogAnimation(-94);
         }
         var4Lifetime3 = (Sprite) null;
-        ContentTransitionDialog.a(99, 48, (Sprite) null, -61, 106, (byte) 90);
+        ContentTransitionDialog.drawTiledSprite(99, 48, (Sprite) null, -61, 106, (byte) 90);
         return super.advanceDialogAnimation(-94);
     }
 
@@ -194,13 +194,13 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void setAppletStartupMarker(boolean param0) {
         if (!param0) {
           field_Z = -47;
-          QuickChatPhraseDefinition.setAppletStartupMarker(209, CachedArchiveSource.b((byte) 77));
+          QuickChatPhraseDefinition.setAppletStartupMarker(209, CachedArchiveSource.getActiveApplet((byte) 77));
           return;
         }
-        QuickChatPhraseDefinition.setAppletStartupMarker(209, CachedArchiveSource.b((byte) 77));
+        QuickChatPhraseDefinition.setAppletStartupMarker(209, CachedArchiveSource.getActiveApplet((byte) 77));
     }
 
     boolean handleKey(byte param0, char param1, UiWidget param2, int param3) {
@@ -239,7 +239,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
     }
 
-    final static void a(int param0, int param1, Sprite param2, int param3, int param4, byte param5) {
+    final static void drawTiledSprite(int param0, int param1, Sprite param2, int param3, int param4, byte param5) {
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;

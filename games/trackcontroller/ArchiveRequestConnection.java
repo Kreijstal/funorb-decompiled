@@ -15,7 +15,7 @@ abstract class ArchiveRequestConnection {
     volatile int field_e;
     NetworkArchiveRequest field_l;
 
-    final static int a(byte param0, int param1) {
+    final static int roundUpToMultipleOfEight(byte param0, int param1) {
         int var2 = -94 / ((55 - param0) / 54);
         int var3 = 0;
         if ((param1 & 7) != 0) {

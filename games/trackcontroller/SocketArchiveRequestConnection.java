@@ -79,7 +79,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
           var9 = TrackController.field_F ? 1 : 0;
           try {
             if (CanvasInputAndProgressSupport.field_i == null &&
-              !WhirlpoolDigest.a(param1, (byte) 104)) {
+              !WhirlpoolDigest.pollGameConnectionRequest(param1, (byte) 104)) {
               stackIn_6_0 = -1;
               return stackIn_6_0;
             }
@@ -101,7 +101,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               SoundCache.field_a = ArchiveLoadingStage.field_d;
             }
             if (SoundCache.field_a == ArchiveLoadingStage.field_d &&
-              DiskArchiveStore.a(1, false)) {
+              DiskArchiveStore.readPendingGameSocketBytes(1, false)) {
               var6_int = HyperlinkRenderer.field_a.readUnsignedByte(16383);
               if (var6_int == 0) {
                 SoundCache.field_a = LoginAndAchievementPackets.field_e;
@@ -113,7 +113,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               HyperlinkRenderer.field_a.position = 0;
             }
             if (SoundCache.field_a == LoginAndAchievementPackets.field_e &&
-              DiskArchiveStore.a(8, false)) {
+              DiskArchiveStore.readPendingGameSocketBytes(8, false)) {
               MouseWheelInput.field_d = HyperlinkRenderer.field_a.readLong((byte) 110);
               HyperlinkRenderer.field_a.position = 0;
               LoginAndAchievementPackets.writeLoginPacket(AccountNameAvailabilityValidator.field_o, param5, param1, -1, param0);
@@ -121,7 +121,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
             }
             boolean decompiledFrameRemainder0 = true;
             if (AccountValidationAndDecoderState.field_b == SoundCache.field_a &&
-              DiskArchiveStore.a(1, false)) {
+              DiskArchiveStore.readPendingGameSocketBytes(1, false)) {
               var6_intLifetime1 = HyperlinkRenderer.field_a.readUnsignedByte(16383);
               GameKeyboardAndMusicState.field_a = null;
               InboundPacketAndTextSupport.field_c = var6_intLifetime1;
@@ -181,26 +181,26 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               SoundCache.field_a = PlayerNameAndScoreState.field_b;
               if (AccountNameAvailabilityValidator.field_o.getCredentialKind(false) != NameSuggestionsPanel.field_M) {
                 if (AccountNameAvailabilityValidator.field_o.getCredentialKind(false) == DisplayMode.field_a) {
-                  SpriteBackedWidgetStyle.field_f.rememberLoginMethod(CachedArchiveSource.b((byte) 77), -4);
+                  SpriteBackedWidgetStyle.field_f.rememberLoginMethod(CachedArchiveSource.getActiveApplet((byte) 77), -4);
                 }
               } else {
-                WidgetThemeAndTooltipStyle.field_o.rememberLoginMethod(CachedArchiveSource.b((byte) 77), -4);
+                WidgetThemeAndTooltipStyle.field_o.rememberLoginMethod(CachedArchiveSource.getActiveApplet((byte) 77), -4);
               }
               GameKeyboardAndMusicState.field_f = false;
               if (var6 != null) {
-                PendingProgressSubmission.writeAppletSettingsCookie(-19136, var6, CachedArchiveSource.b((byte) 77));
+                PendingProgressSubmission.writeAppletSettingsCookie(-19136, var6, CachedArchiveSource.getActiveApplet((byte) 77));
               }
               if (SocketConnector.field_d <= 0 &&
                 !IndexedSpriteState.field_i) {
                 try {
-                  JavaScriptBridge.callWithoutArguments((byte) -128, "unzap", CachedArchiveSource.b((byte) 77));
+                  JavaScriptBridge.callWithoutArguments((byte) -128, "unzap", CachedArchiveSource.getActiveApplet((byte) 77));
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(CachedArchiveSource.b((byte) 77), new Object[]{IntrusiveDequeCursor.decodeBase37DisplayName(ClientException.field_e, (byte) 114)}, 7648, "zap");
+                  JavaScriptBridge.callWithArguments(CachedArchiveSource.getActiveApplet((byte) 77), new Object[]{IntrusiveDequeCursor.decodeBase37DisplayName(ClientException.field_e, (byte) 114)}, 7648, "zap");
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

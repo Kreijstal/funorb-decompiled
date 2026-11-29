@@ -298,7 +298,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             this.field_e = true;
             System.out.println("error_game_" + param0);
             try {
-              JavaScriptBridge.callWithoutArguments((byte) -7, "loggedout", CachedArchiveSource.b((byte) 77));
+              JavaScriptBridge.callWithoutArguments((byte) -7, "loggedout", CachedArchiveSource.getActiveApplet((byte) 77));
               if (param1 != 100) {
                 this.getAppletContext();
               }
@@ -787,7 +787,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               DualLinkNode.field_i = 0;
               AccountCreationAndLoadingSupport.field_b = param5;
               GameScreenMenuLayout.field_g = param5;
-              AppletAndFaceSortState.field_b = CachedArchiveSource.b((byte) 77);
+              AppletAndFaceSortState.field_b = CachedArchiveSource.getActiveApplet((byte) 77);
               dupTemp$0 = new PlatformTaskDispatcher(param0, param3, param1, true);
               ClientPlatformState.field_c = dupTemp$0;
               field_f = dupTemp$0;

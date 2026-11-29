@@ -125,7 +125,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
             var3 = var1.readString(param0 ^ 128);
             BitPacketBuffer.field_q = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(16383);
-            PcmOutputWorker.a((byte) 100, var4);
+            PcmOutputWorker.decodePackedChatFilters((byte) 100, var4);
             return;
           }
           if (LeaderboardPlayerName.field_d == null) {
@@ -263,7 +263,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         }
     }
 
-    final static void a(int param0) {
+    final static void beginReconnectFlow(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {

@@ -8,7 +8,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
     static int[] field_A;
     PacketBuffer field_x;
 
-    final static void b(int param0, int param1, int param2) {
+    final static void drawStartupLogoAnimation(int param0, int param1, int param2) {
         int var3;
         int var4;
         int var5;

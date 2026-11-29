@@ -40,7 +40,7 @@ final class DiskArchiveRequest extends AsyncRequest {
         return 100;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void drawAllDialogLayers(boolean param0, int param1) {
         int var2 = 89 / ((param1 - 11) / 33);
         AlphaWidgetContainer.field_E.drawAllLayers(0, 0, 0);
     }

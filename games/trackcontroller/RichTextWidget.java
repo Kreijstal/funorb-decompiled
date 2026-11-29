@@ -18,9 +18,9 @@ class RichTextWidget extends ButtonWidget {
         this.rebuildHotspotBounds(true);
     }
 
-    public static void c(boolean param0) {
+    public static void clearRichTextWidgetReferences(boolean param0) {
         if (param0) {
-          RichTextWidget.j(40);
+          RichTextWidget.takeAccountResponseFlag(40);
         }
         field_L = null;
         field_O = null;
@@ -28,7 +28,7 @@ class RichTextWidget extends ButtonWidget {
         field_K = null;
     }
 
-    final static Boolean j(int param0) {
+    final static Boolean takeAccountResponseFlag(int param0) {
         Boolean var1 = SpriteBackedWidgetStyle.field_c;
         SpriteBackedWidgetStyle.field_c = null;
         if (param0 != 2) {

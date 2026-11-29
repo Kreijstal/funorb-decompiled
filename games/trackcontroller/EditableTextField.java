@@ -359,7 +359,7 @@ class EditableTextField extends ButtonWidget {
           return this.field_Q;
         }
         if (param0 != 0) {
-          EditableTextField.o(54);
+          EditableTextField.showAccountCreationForm(54);
         }
         for (var3 = 1 + this.field_Q; var3 < var2; var3++) {
           if (32 != this.field_s.charAt(-1 + var3)) {
@@ -469,7 +469,7 @@ class EditableTextField extends ButtonWidget {
         }
     }
 
-    final static String a(CharSequence param0, boolean param1, int param2) {
+    final static String getDisplayNameFormatError(CharSequence param0, boolean param1, int param2) {
         int var6 = 0;
         String stackIn_3_0 = null;
         String stackIn_8_0 = null;
@@ -614,12 +614,12 @@ class EditableTextField extends ButtonWidget {
         }
     }
 
-    final static void o(int param0) {
+    final static void showAccountCreationForm(int param0) {
         DropTargetWidgetContainer.field_H = new AccountRegistrationPanel();
         GameApplet.field_g.replaceContent(DropTargetWidgetContainer.field_H, -103);
         if (param0 > -78) {
           CharSequence var2 = (CharSequence) null;
-          EditableTextField.a((CharSequence) null, false, -68);
+          EditableTextField.getDisplayNameFormatError((CharSequence) null, false, -68);
         }
     }
 

@@ -42,7 +42,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         this.field_H = 256;
     }
 
-    final static void a(String param0, String[] param1, int param2, byte param3) {
+    final static void handleAccountCreationResponse(String param0, String[] param1, int param2, byte param3) {
         int var5 = 0;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_16_0 = null;
@@ -94,7 +94,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static Sprite[] b(int param0, int param1, int param2, int param3, int param4) {
+    final static Sprite[] buildSolidColorNineSliceSprites(int param0, int param1, int param2, int param3, int param4) {
         Sprite[] var7 = new Sprite[9];
         Sprite[] var5 = var7;
         Sprite dupTemp$0 = NodeHashTableIterator.createSolidSquareSprite(param0, param1, (byte) 104);

@@ -5,7 +5,7 @@ final class AccountDialogLayout {
     static int field_a;
 
     final static void initializeAccountDialogHost(int param0) {
-        EditableTextField.field_O = AccountRequestState.a(-1461);
+        EditableTextField.field_O = AccountRequestState.getDefaultAccountWidgetTheme(-1461);
         if (param0 >= -54) {
           return;
         }

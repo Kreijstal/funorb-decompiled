@@ -25,12 +25,12 @@ final class IterableNodeHashTable implements Iterable {
         return (Iterator) ((Object) new NodeHashTableIterator(this));
     }
 
-    final static boolean a(int param0) {
+    final static boolean shouldContinueClientStartup(int param0) {
         int var1 = 3 % ((param0 + 50) / 53);
         if (AlphaWidgetContainer.field_I < 20) {
           return true;
         }
-        if (!DefaultTextWidgetRenderer.a(1)) {
+        if (!DefaultTextWidgetRenderer.isMainUiReady(1)) {
           return true;
         }
         if (0 >= IndexedSoundEffects.field_d) {

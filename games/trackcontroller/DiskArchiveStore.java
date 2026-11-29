@@ -13,7 +13,7 @@ final class DiskArchiveStore {
     static byte[][] field_b;
     static int field_d;
 
-    final static void a(BitmapFont param0, int param1, int param2, int param3, boolean param4, int param5, int param6, BitmapFont param7, int param8, int param9, NineSliceFrame param10, int param11, int param12, int param13, NineSliceFrame param14, int param15, int param16, int param17, NineSliceFrame param18, int param19, int param20) {
+    final static void configureSessionOverlay(BitmapFont param0, int param1, int param2, int param3, boolean param4, int param5, int param6, BitmapFont param7, int param8, int param9, NineSliceFrame param10, int param11, int param12, int param13, NineSliceFrame param14, int param15, int param16, int param17, NineSliceFrame param18, int param19, int param20) {
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -37,7 +37,7 @@ final class DiskArchiveStore {
           MenuLevelViews.setPopupMenuGeometry(param9, 0, param3, param6);
           if (param4) {
             var22 = (NineSliceFrame) null;
-            DiskArchiveStore.a((BitmapFont) null, 9, -29, 58, false, 115, 108, (BitmapFont) null, 122, -19, (NineSliceFrame) null, -127, 114, -93, (NineSliceFrame) null, -79, 80, -6, (NineSliceFrame) null, 93, 114);
+            DiskArchiveStore.configureSessionOverlay((BitmapFont) null, 9, -29, 58, false, 115, 108, (BitmapFont) null, 122, -19, (NineSliceFrame) null, -127, 114, -93, (NineSliceFrame) null, -79, 80, -6, (NineSliceFrame) null, 93, 114);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -78,7 +78,7 @@ final class DiskArchiveStore {
         }
     }
 
-    final static boolean a(int param0, boolean param1) {
+    final static boolean readPendingGameSocketBytes(int param0, boolean param1) {
         try {
           int var2_int = 0;
           Throwable decompiledCaughtException = null;
@@ -91,7 +91,7 @@ final class DiskArchiveStore {
           }
           try {
             if (param1) {
-              DiskArchiveStore.a(99);
+              DiskArchiveStore.clearDiskArchiveStoreReferences(99);
             }
             var2_int = CanvasInputAndProgressSupport.field_i.availableBytes(0);
             if (var2_int > 0) {
@@ -257,11 +257,11 @@ final class DiskArchiveStore {
         return "" + this.field_c;
     }
 
-    public static void a(int param0) {
+    public static void clearDiskArchiveStoreReferences(int param0) {
         field_b = (byte[][]) null;
         if (param0 != 6) {
           NineSliceFrame var2 = (NineSliceFrame) null;
-          DiskArchiveStore.a((BitmapFont) null, 27, 98, -128, true, -24, 31, (BitmapFont) null, 112, -78, (NineSliceFrame) null, -60, 114, 126, (NineSliceFrame) null, -28, 7, 29, (NineSliceFrame) null, -35, -108);
+          DiskArchiveStore.configureSessionOverlay((BitmapFont) null, 27, 98, -128, true, -24, 31, (BitmapFont) null, 112, -78, (NineSliceFrame) null, -60, 114, 126, (NineSliceFrame) null, -28, 7, 29, (NineSliceFrame) null, -35, -108);
         }
         field_a = null;
         field_f = null;

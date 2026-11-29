@@ -58,7 +58,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
         var5 = var8.readUnsignedShort((byte) -67);
         try {
-          var9 = CameraDepthAndAccountState.field_a.a(98, var5);
+          var9 = CameraDepthAndAccountState.field_a.getQuickChatPhrase(98, var5);
           PcmSoundEffectVolumeEntry.field_l = var9.formatPhrasePreview((byte) 2);
           if (GameMenuText.field_b.equals(IntrusiveDequeCursor.field_a)) {
             stackIn_24_0 = null;

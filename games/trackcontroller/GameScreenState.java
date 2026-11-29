@@ -126,7 +126,7 @@ final class GameScreenState {
           }
           var4_int = param2.getGroupIdByName(true, param1);
           var5 = param2.getFileIdByName(param3, var4_int, param0 - 11);
-          stackIn_3_0 = StripedProgressWidget.a(false, var4_int, var5, param2);
+          stackIn_3_0 = StripedProgressWidget.loadRgbSpriteFramesById(false, var4_int, var5, param2);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

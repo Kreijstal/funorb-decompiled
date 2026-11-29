@@ -124,7 +124,7 @@ final class RankingResponseHandler {
                 ArchiveLoadingStage.appendRankingWorkspaceRow(MouseXAndInputSupport.field_c, var6_intLifetime1, FrameTimingAndBoardControlState.field_d, RotarySelectionButton.field_Q, LoginCredentialKind.field_a, -733);
               }
             }
-            SecondaryNodeHashTableWithCursor.a(0, var5);
+            SecondaryNodeHashTableWithCursor.sortAndLimitRankingRows(0, var5);
             var6 = new String[2][var5];
             var19 = new int[2][4 * var5];
             var8 = IntHashTable.field_c;

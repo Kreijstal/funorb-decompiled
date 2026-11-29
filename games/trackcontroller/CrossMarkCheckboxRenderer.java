@@ -253,7 +253,7 @@ final class CrossMarkCheckboxRenderer implements WidgetRenderer {
           TextFieldValidator.field_h = param1;
           MidiInstrumentPatch.field_i = true;
           if (TextFieldValidator.field_h == 0) {
-            var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, FullscreenSubscriptionMessage.field_a, SingleChildWidgetContainer.field_C);
+            var3_int = MouseWheelInput.wrapBalancedText((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, FullscreenSubscriptionMessage.field_a, SingleChildWidgetContainer.field_C);
             var4 = var3_int + 3;
             LabeledWidgetContainer.field_I = new String[var4];
             RotatedTrackSpriteFrames.field_b = new int[var4];
@@ -272,7 +272,7 @@ final class CrossMarkCheckboxRenderer implements WidgetRenderer {
             RotatedTrackSpriteFrames.field_b[-1 + var4] = 1;
             PasswordLengthRules.field_c[1] = 5;
           } else if (TextFieldValidator.field_h == 1) {
-            var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, FullscreenSubscriptionMessage.field_a, SingleChildWidgetContainer.field_C);
+            var3_int = MouseWheelInput.wrapBalancedText((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, FullscreenSubscriptionMessage.field_a, SingleChildWidgetContainer.field_C);
             var4 = var3_int + 2;
             LabeledWidgetContainer.field_I = new String[var4];
             RotatedTrackSpriteFrames.field_b = new int[var4];
@@ -290,9 +290,9 @@ final class CrossMarkCheckboxRenderer implements WidgetRenderer {
           } else if (TextFieldValidator.field_h != 2) {
             if (TextFieldValidator.field_h == 3) {
               if (!ClientPlatformState.field_c.privilegedTasksEnabled) {
-                var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, WhirlpoolDigest.field_c, SingleChildWidgetContainer.field_C);
+                var3_int = MouseWheelInput.wrapBalancedText((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, WhirlpoolDigest.field_c, SingleChildWidgetContainer.field_C);
               } else {
-                var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, GameKeyHandler.field_b, SingleChildWidgetContainer.field_C);
+                var3_int = MouseWheelInput.wrapBalancedText((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, GameKeyHandler.field_b, SingleChildWidgetContainer.field_C);
               }
               var4 = var3_int + 2;
               RotatedTrackSpriteFrames.field_b = new int[var4];
@@ -309,7 +309,7 @@ final class CrossMarkCheckboxRenderer implements WidgetRenderer {
               RotatedTrackSpriteFrames.field_b[var4 - 1] = 0;
               PasswordLengthRules.field_c[0] = 5;
             } else if (TextFieldValidator.field_h == 4) {
-              var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, DraggableWidgetContainer.field_O, SingleChildWidgetContainer.field_C);
+              var3_int = MouseWheelInput.wrapBalancedText((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, DraggableWidgetContainer.field_O, SingleChildWidgetContainer.field_C);
               var4 = 2 + var3_int;
               LabeledWidgetContainer.field_I = new String[var4];
               RotatedTrackSpriteFrames.field_b = new int[var4];
@@ -328,7 +328,7 @@ final class CrossMarkCheckboxRenderer implements WidgetRenderer {
               if (TextFieldValidator.field_h != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, MeshMaterial.field_e, SingleChildWidgetContainer.field_C);
+              var3_int = MouseWheelInput.wrapBalancedText((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, MeshMaterial.field_e, SingleChildWidgetContainer.field_C);
               var4 = var3_int + 3;
               LabeledWidgetContainer.field_I = new String[var4];
               RotatedTrackSpriteFrames.field_b = new int[var4];
@@ -348,7 +348,7 @@ final class CrossMarkCheckboxRenderer implements WidgetRenderer {
               PasswordLengthRules.field_c[1] = 5;
             }
           } else {
-            var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, PendingProgressSubmission.substituteIndexedPlaceholders((byte) -64, new String[]{"<br><%0><br>"}, DropTargetWidgetContainer.field_J), SingleChildWidgetContainer.field_C);
+            var3_int = MouseWheelInput.wrapBalancedText((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, PendingProgressSubmission.substituteIndexedPlaceholders((byte) -64, new String[]{"<br><%0><br>"}, DropTargetWidgetContainer.field_J), SingleChildWidgetContainer.field_C);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(SingleChildWidgetContainer.field_C[var5])) {
@@ -364,7 +364,7 @@ final class CrossMarkCheckboxRenderer implements WidgetRenderer {
             ArrayBlockSupport.copyObjectRange(SingleChildWidgetContainer.field_C, 0, RichTextWidget.field_O, 0, var4);
             DisplayNameSelectionPanel.field_J = new String[-1 + var3_int - var4];
             ArrayBlockSupport.copyObjectRange(SingleChildWidgetContainer.field_C, var4 + 1, DisplayNameSelectionPanel.field_J, 0, var3_int - var4 - 1);
-            var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, PendingProgressSubmission.substituteIndexedPlaceholders((byte) -61, new String[]{"<br><%0><br>"}, AccountRequestState.field_a), SingleChildWidgetContainer.field_C);
+            var3_int = MouseWheelInput.wrapBalancedText((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, PendingProgressSubmission.substituteIndexedPlaceholders((byte) -61, new String[]{"<br><%0><br>"}, AccountRequestState.field_a), SingleChildWidgetContainer.field_C);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(SingleChildWidgetContainer.field_C[var5])) {

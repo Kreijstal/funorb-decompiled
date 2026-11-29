@@ -10,9 +10,9 @@ final class NanoFrameTimer extends FrameTimer {
     private int field_h;
     private long field_d;
 
-    final static boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static boolean containsPointInRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param2 != 10) {
-          NanoFrameTimer.a(74, -120, 53, -42, -35, 107, -25);
+          NanoFrameTimer.containsPointInRectangle(74, -120, 53, -42, -35, 107, -25);
           if (param5 < param0) {
             return false;
           }
@@ -68,7 +68,7 @@ final class NanoFrameTimer extends FrameTimer {
         long var6Lifetime4;
         int var8Lifetime4;
         if (param0 != -14942) {
-          NanoFrameTimer.a(-86, 37, 79, 90, 127, -32, 104);
+          NanoFrameTimer.containsPointInRectangle(-86, 37, 79, 90, 127, -32, 104);
           var4 = var2 - this.field_c;
           this.field_c = var2;
           if (var4 > -5000000000L) {

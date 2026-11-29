@@ -11,11 +11,11 @@ final class AccountRequestState {
     public static void releaseStatics(int param0) {
         field_a = null;
         if (param0 > -90) {
-          AccountRequestState.a(18);
+          AccountRequestState.getDefaultAccountWidgetTheme(18);
         }
     }
 
-    final static WidgetThemeAndTooltipStyle a(int param0) {
+    final static WidgetThemeAndTooltipStyle getDefaultAccountWidgetTheme(int param0) {
         if (param0 != -1461) {
           field_a = (String) null;
           if (null == GameConnectionSetup.field_c) {

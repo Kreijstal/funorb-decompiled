@@ -12,25 +12,25 @@ final class QuickChatPhraseCache {
     static int[] field_c;
     static String field_a;
 
-    final static void a(boolean param0, int param1, boolean param2) {
+    final static void drawDialogOverlay(boolean param0, int param1, boolean param2) {
         if (param1 != 0) {
-          QuickChatPhraseCache.a(false, -67, false);
+          QuickChatPhraseCache.drawDialogOverlay(false, -67, false);
           if (param0) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.stride, SoftwareRasterizer.field_k, 0, 192);
-            DiskArchiveRequest.a(param0, -94);
+            DiskArchiveRequest.drawAllDialogLayers(param0, -94);
             return;
           }
           SoftwareRasterizer.clearRaster();
-          DiskArchiveRequest.a(param0, -94);
+          DiskArchiveRequest.drawAllDialogLayers(param0, -94);
           return;
         }
         if (param0) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.stride, SoftwareRasterizer.field_k, 0, 192);
-          DiskArchiveRequest.a(param0, -94);
+          DiskArchiveRequest.drawAllDialogLayers(param0, -94);
           return;
         }
         SoftwareRasterizer.clearRaster();
-        DiskArchiveRequest.a(param0, -94);
+        DiskArchiveRequest.drawAllDialogLayers(param0, -94);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -46,7 +46,7 @@ final class QuickChatPhraseCache {
         field_c = null;
     }
 
-    final QuickChatPhraseDefinition a(int param0, int param1) {
+    final QuickChatPhraseDefinition getQuickChatPhrase(int param0, int param1) {
         QuickChatPhraseDefinition var3;
         byte[] var4;
         QuickChatPhraseDefinition var5;

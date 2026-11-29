@@ -388,7 +388,7 @@ final class SpriteBackedWidgetStyle {
           if (param1 != 0) {
             SpriteBackedWidgetStyle.persistSessionSeedBytes(-93);
           }
-          WhirlpoolDigest.a((byte) -26, param0);
+          WhirlpoolDigest.setOptionalLoginText((byte) -26, param0);
           MidiPlayer.showAccountLoginDialog(ProgressDialog.field_Z, false, -16257);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "qi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

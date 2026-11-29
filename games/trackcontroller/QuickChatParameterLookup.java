@@ -12,7 +12,7 @@ final class QuickChatParameterLookup {
         field_b = null;
     }
 
-    final static void a(int param0) {
+    final static void checkQuickChatInitializationGuard(int param0) {
         if (param0 == 9888) {
           return;
         }

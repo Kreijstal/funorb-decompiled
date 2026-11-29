@@ -228,7 +228,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void setHoverAnchorPosition(boolean param0, int param1, int param2) {
         PendingProgressQuery.field_l = param2;
         if (!param0) {
           RichTextLayout.clearDeclaredStaticReferences(-89);
@@ -236,7 +236,7 @@ final class RichTextLayout extends TextLayout {
         AccountNameValidationResult.field_c = param1;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void writeSavedDataQueryPacket(int param0, boolean param1) {
         BitPacketBuffer var2 = LevelView.field_C;
         var2.writeCipheredByte(param0, 7);
         var2.writeByte(1, (byte) -104);
@@ -323,7 +323,7 @@ final class RichTextLayout extends TextLayout {
         try {
           this.field_n = param1;
           if (param0 <= 73) {
-            RichTextLayout.a(false, -40, 22);
+            RichTextLayout.setHoverAnchorPosition(false, -40, 22);
           }
           this.field_m = 1;
           this.field_l = true;

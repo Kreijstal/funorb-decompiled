@@ -58,7 +58,7 @@ abstract class ByteStorage {
     abstract byte[] getBytes(byte param0);
 
     final static int decodeLevelTileCharacter(int param0, int param1) {
-        param1 = DraggableWidgetContainer.b(param0 ^ -48, param1);
+        param1 = DraggableWidgetContainer.decodeBase62Digit(param0 ^ -48, param1);
         if (param1 == 32) {
           return 38;
         }
@@ -88,36 +88,36 @@ abstract class ByteStorage {
         if (param0 != 520) {
           field_e = (EmailValidationResult) null;
           if (-1 == ConfirmedEmailAvailabilityValidator.field_o) {
-            if (!DiskArchiveStore.a(1, false)) {
+            if (!DiskArchiveStore.readPendingGameSocketBytes(1, false)) {
               return false;
             }
             ConfirmedEmailAvailabilityValidator.field_o = HyperlinkRenderer.field_a.readUnsignedByte(16383);
             HyperlinkRenderer.field_a.position = 0;
           }
           if (ConfirmedEmailAvailabilityValidator.field_o == -2) {
-            if (!DiskArchiveStore.a(2, false)) {
+            if (!DiskArchiveStore.readPendingGameSocketBytes(2, false)) {
               return false;
             }
             ConfirmedEmailAvailabilityValidator.field_o = HyperlinkRenderer.field_a.readUnsignedShort((byte) -76);
             HyperlinkRenderer.field_a.position = 0;
           }
-          return DiskArchiveStore.a(ConfirmedEmailAvailabilityValidator.field_o, false);
+          return DiskArchiveStore.readPendingGameSocketBytes(ConfirmedEmailAvailabilityValidator.field_o, false);
         }
         if (-1 == ConfirmedEmailAvailabilityValidator.field_o) {
-          if (!DiskArchiveStore.a(1, false)) {
+          if (!DiskArchiveStore.readPendingGameSocketBytes(1, false)) {
             return false;
           }
           ConfirmedEmailAvailabilityValidator.field_o = HyperlinkRenderer.field_a.readUnsignedByte(16383);
           HyperlinkRenderer.field_a.position = 0;
         }
         if (ConfirmedEmailAvailabilityValidator.field_o == -2) {
-          if (!DiskArchiveStore.a(2, false)) {
+          if (!DiskArchiveStore.readPendingGameSocketBytes(2, false)) {
             return false;
           }
           ConfirmedEmailAvailabilityValidator.field_o = HyperlinkRenderer.field_a.readUnsignedShort((byte) -76);
           HyperlinkRenderer.field_a.position = 0;
         }
-        return DiskArchiveStore.a(ConfirmedEmailAvailabilityValidator.field_o, false);
+        return DiskArchiveStore.readPendingGameSocketBytes(ConfirmedEmailAvailabilityValidator.field_o, false);
     }
 
     static {
