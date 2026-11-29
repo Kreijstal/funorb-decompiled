@@ -49,7 +49,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         try {
           this.field_F = param0;
           this.field_E = new InteractiveWidget(WidgetStateStyle.field_h, (WidgetEventListener) null);
-          this.field_E.field_i = (WidgetRenderer) ((Object) new v());
+          this.field_E.field_i = (WidgetRenderer) ((Object) new TintedButtonPainter());
           var7 = MouseInputHandler.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(true), this.getAgreementLinkClosingTag(-6724)}, AccountNameAvailabilityValidator.field_p, false);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(ResizableModalDialog.field_Q, 0, 0, 0, 0, 16777215, -1, 3, 0, ResizableModalDialog.field_Q.field_E, -1, 2147483647, true);
@@ -84,7 +84,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         if (param0 != 0) {
           return (String) null;
         }
-        return ig.field_a.readString(false);
+        return IntroAnimationDecoder.field_a.readString(false);
     }
 
     public final void onTextHotspotActivated(int param0, RichTextWidget param1, int param2, int param3) {

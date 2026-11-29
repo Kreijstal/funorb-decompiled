@@ -1,15 +1,15 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qk {
+final class ArchiveContainerDecoder {
     static String field_b;
     static String field_a;
 
-    public static void a(boolean param0) {
+    public static void clearContainerSupportText(boolean param0) {
         field_a = null;
         if (param0) {
           byte[] var2 = (byte[]) null;
-          qk.decompressArchiveContainer(29, (byte[]) null);
+          ArchiveContainerDecoder.decompressArchiveContainer(29, (byte[]) null);
           field_b = null;
           return;
         }
@@ -85,7 +85,7 @@ final class qk {
         }
     }
 
-    final static int a(int param0, boolean param1, int param2, int param3) {
+    final static int pollAccountMenuAction(int param0, boolean param1, int param2, int param3) {
         if (param2 != 0) {
           return 118;
         }

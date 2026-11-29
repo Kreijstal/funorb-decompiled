@@ -264,7 +264,7 @@ final class MusicPatchPcmStream extends PcmStream {
             if (null != LitMeshRenderer.field_b &&
               LitMeshRenderer.field_b.focusLost) {
               FullscreenExitController.exitFullscreen(-98);
-              LoginPanel.field_L.showDialog(-14579, new FullscreenStatusDialog(LoginPanel.field_L, qg.field_a));
+              LoginPanel.field_L.showDialog(-14579, new FullscreenStatusDialog(LoginPanel.field_L, MeshDepthBuckets.field_a));
             }
             return;
           }

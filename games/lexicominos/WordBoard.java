@@ -63,7 +63,7 @@ final class WordBoard {
           this.drawBoardStatusPanel((byte) 119);
         }
         regionExit1: {
-          var2 = oe.field_a;
+          var2 = HalfBlendTriangleRasterizer.field_a;
           if (0 != var2) {
             switch (var2) {
               case 1:
@@ -105,7 +105,7 @@ final class WordBoard {
                     this.setScriptedBoardAndPiece(new String[]{" STR    HT", "  SSTRENG H", "X  TRENGTHT", "X X STRENG H"}, (byte) 50, 0, "ENGT");
                     break;
                   default:
-                    oe.field_a = oe.field_a + 1;
+                    HalfBlendTriangleRasterizer.field_a = HalfBlendTriangleRasterizer.field_a + 1;
                     break regionExit1;
                   case 25:
                     this.setScriptedBoardAndPiece(new String[]{"    KSK", " KSKUN SXXX", "S UNKSU   X", "XX USK NKSX", "XSK NKSK  X", "XX SKUN S X"}, (byte) -115, 0, "SKUN");
@@ -152,7 +152,7 @@ final class WordBoard {
           } else {
             this.setScriptedBoardAndPiece(new String[]{"XU", "TO", "SE", "SE", "XXO", "XXN"}, (byte) 110, 0, "NOTT");
           }
-          oe.field_a = oe.field_a + 1;
+          HalfBlendTriangleRasterizer.field_a = HalfBlendTriangleRasterizer.field_a + 1;
         }
     }
 
@@ -221,7 +221,7 @@ final class WordBoard {
           return;
         }
         boolean decompiledFrameCompleted0 = true;
-        oe.field_a = oe.field_a - 1;
+        HalfBlendTriangleRasterizer.field_a = HalfBlendTriangleRasterizer.field_a - 1;
         var3 = 0;
         if (param1 == 0) {
           var27 = this.field_w;

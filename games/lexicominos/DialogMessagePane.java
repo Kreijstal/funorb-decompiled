@@ -33,7 +33,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4) {
-        fb.field_g = param2;
+        CheckboxLabelPainter.field_g = param2;
         RichTextLayout.field_o = param1;
         SocialContactEntry.field_fb = param4;
         ClientConnectionSetup.field_f = param3;
@@ -55,7 +55,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param1, param2);
-          var4.field_i = (WidgetRenderer) ((Object) new v());
+          var4.field_i = (WidgetRenderer) ((Object) new TintedButtonPainter());
           if (param0 != -1) {
             field_G = (String) null;
           }

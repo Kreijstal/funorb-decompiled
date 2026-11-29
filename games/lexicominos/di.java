@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class di extends id {
+final class di extends GradientPanelPainter {
     static String field_y;
     static StandardContentDialog field_x;
 

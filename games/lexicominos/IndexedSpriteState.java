@@ -39,24 +39,24 @@ abstract class IndexedSpriteState {
         int var7Lifetime1;
         int var8Lifetime1;
         int var9Lifetime1;
-        ad.field_b.setTime(new Date(param0));
-        int var3 = ad.field_b.get(7);
-        int var4 = ad.field_b.get(5);
+        LogoRotationTransform.field_b.setTime(new Date(param0));
+        int var3 = LogoRotationTransform.field_b.get(7);
+        int var4 = LogoRotationTransform.field_b.get(5);
         if (param1 == 28) {
-          var5 = ad.field_b.get(2);
-          var6 = ad.field_b.get(1);
-          var7 = ad.field_b.get(11);
-          var8 = ad.field_b.get(12);
-          var9 = ad.field_b.get(13);
-          return PendingControlRequest.field_i[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + ig.field_c[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
+          var5 = LogoRotationTransform.field_b.get(2);
+          var6 = LogoRotationTransform.field_b.get(1);
+          var7 = LogoRotationTransform.field_b.get(11);
+          var8 = LogoRotationTransform.field_b.get(12);
+          var9 = LogoRotationTransform.field_b.get(13);
+          return PendingControlRequest.field_i[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + IntroAnimationDecoder.field_c[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
         }
         IndexedSpriteState.a((byte) 75, false);
-        var5Lifetime1 = ad.field_b.get(2);
-        var6Lifetime1 = ad.field_b.get(1);
-        var7Lifetime1 = ad.field_b.get(11);
-        var8Lifetime1 = ad.field_b.get(12);
-        var9Lifetime1 = ad.field_b.get(13);
-        return PendingControlRequest.field_i[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + ig.field_c[var5Lifetime1] + "-" + var6Lifetime1 + " " + var7Lifetime1 / 10 + var7Lifetime1 % 10 + ":" + var8Lifetime1 / 10 + var8Lifetime1 % 10 + ":" + var9Lifetime1 / 10 + var9Lifetime1 % 10 + " GMT";
+        var5Lifetime1 = LogoRotationTransform.field_b.get(2);
+        var6Lifetime1 = LogoRotationTransform.field_b.get(1);
+        var7Lifetime1 = LogoRotationTransform.field_b.get(11);
+        var8Lifetime1 = LogoRotationTransform.field_b.get(12);
+        var9Lifetime1 = LogoRotationTransform.field_b.get(13);
+        return PendingControlRequest.field_i[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + IntroAnimationDecoder.field_c[var5Lifetime1] + "-" + var6Lifetime1 + " " + var7Lifetime1 / 10 + var7Lifetime1 % 10 + ":" + var8Lifetime1 / 10 + var8Lifetime1 % 10 + ":" + var9Lifetime1 / 10 + var9Lifetime1 % 10 + " GMT";
     }
 
     abstract void drawWithOpacity(int param0, int param1, int param2);

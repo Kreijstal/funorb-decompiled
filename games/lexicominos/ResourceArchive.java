@@ -679,7 +679,7 @@ final class ResourceArchive {
             var10 = ByteStorage.extractBytes(this.field_j[param0], (byte) -74, false);
           }
           try {
-            var37 = qk.decompressArchiveContainer(65, var10);
+            var37 = ArchiveContainerDecoder.decompressArchiveContainer(65, var10);
             var28 = var37;
             var24 = var28;
             var44 = var24;
@@ -689,7 +689,7 @@ final class ResourceArchive {
             stackIn_34_0 = var12_ref_RuntimeException;
             stackIn_34_1 = new StringBuilder();
             stackIn_35_2 = (param2 != null);
-            throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(" ").append(param0).append(" ").append(var10.length).append(" ").append(oe.computeCrc32Prefix(88, var10, var10.length)).append(" ").append(oe.computeCrc32Prefix(-91, var10, -2 + var10.length)).append(" ").append(this.field_g.field_r[param0]).append(" ").append(this.field_g.field_i).toString());
+            throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(" ").append(param0).append(" ").append(var10.length).append(" ").append(HalfBlendTriangleRasterizer.computeCrc32Prefix(88, var10, var10.length)).append(" ").append(HalfBlendTriangleRasterizer.computeCrc32Prefix(-91, var10, -2 + var10.length)).append(" ").append(this.field_g.field_r[param0]).append(" ").append(this.field_g.field_i).toString());
           }
           if (this.field_i) {
             this.field_j[param0] = null;
@@ -851,7 +851,7 @@ final class ResourceArchive {
           }
           while (var2_int < param0.length()) {
             var3 = param0.charAt(var2_int);
-            if (!hi.a(18670, (char) var3) &&
+            if (!GameOverlayRenderer.isAsciiLetter(18670, (char) var3) &&
               !ne.isAsciiDigit((byte) 94, (char) var3)) {
               return true;
             }

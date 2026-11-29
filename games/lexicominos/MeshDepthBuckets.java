@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qg {
+final class MeshDepthBuckets {
     static boolean field_d;
     static int[] field_b;
     static FullscreenNoticeType field_a;
@@ -11,32 +11,32 @@ final class qg {
         return param0 ^ param1;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawHalfBlendedFlatTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9 = Lexicominos.field_L ? 1 : 0;
         if (param5 >= -25) {
           return;
         }
         if (param2 <= param7) {
           if (param4 > param7) {
-            oe.a((byte) 74, param6, SoftwareRasterizer.field_b, param0, param1, param2, param4, param3, param7);
+            HalfBlendTriangleRasterizer.rasterizeHalfBlendedFlatTriangle((byte) 74, param6, SoftwareRasterizer.field_b, param0, param1, param2, param4, param3, param7);
             return;
           }
           if (param4 > param2) {
-            oe.a((byte) 113, param1, SoftwareRasterizer.field_b, param0, param6, param2, param7, param3, param4);
+            HalfBlendTriangleRasterizer.rasterizeHalfBlendedFlatTriangle((byte) 113, param1, SoftwareRasterizer.field_b, param0, param6, param2, param7, param3, param4);
             return;
           }
-          oe.a((byte) 91, param1, SoftwareRasterizer.field_b, param0, param3, param4, param7, param6, param2);
+          HalfBlendTriangleRasterizer.rasterizeHalfBlendedFlatTriangle((byte) 91, param1, SoftwareRasterizer.field_b, param0, param3, param4, param7, param6, param2);
           return;
         }
         if (param2 < param4) {
-          oe.a((byte) 113, param6, SoftwareRasterizer.field_b, param0, param3, param7, param4, param1, param2);
+          HalfBlendTriangleRasterizer.rasterizeHalfBlendedFlatTriangle((byte) 113, param6, SoftwareRasterizer.field_b, param0, param3, param7, param4, param1, param2);
           return;
         }
         if (param7 >= param4) {
-          oe.a((byte) 106, param3, SoftwareRasterizer.field_b, param0, param1, param4, param2, param6, param7);
+          HalfBlendTriangleRasterizer.rasterizeHalfBlendedFlatTriangle((byte) 106, param3, SoftwareRasterizer.field_b, param0, param1, param4, param2, param6, param7);
           return;
         }
-        oe.a((byte) 106, param3, SoftwareRasterizer.field_b, param0, param6, param7, param2, param1, param4);
+        HalfBlendTriangleRasterizer.rasterizeHalfBlendedFlatTriangle((byte) 106, param3, SoftwareRasterizer.field_b, param0, param6, param7, param2, param1, param4);
     }
 
     public static void resetStaticState(byte param0) {
@@ -47,7 +47,7 @@ final class qg {
         }
     }
 
-    final static String a(byte param0, ResourceArchive param1, String param2, int param3, String param4) {
+    final static String formatArchiveGroupProgressById(byte param0, ResourceArchive param1, String param2, int param3, String param4) {
         RuntimeException var5 = null;
         String stackIn_5_0 = null;
         String stackIn_7_0 = null;

@@ -43,7 +43,7 @@ final class ClientConnectionSetup {
           IOException var15 = null;
           RuntimeException var15_ref = null;
           try {
-            ig.field_a = new BitPacketBuffer(param8);
+            IntroAnimationDecoder.field_a = new BitPacketBuffer(param8);
             SpriteGeometry.field_q = new BitPacketBuffer(param11);
             bk.field_a = param12;
             GameAppletShell.field_c = param4;
@@ -51,8 +51,8 @@ final class ClientConnectionSetup {
             vl.field_a = param1;
             fa.field_a = param0;
             AccountNameAvailabilityValidator.field_n = param10;
-            bl.field_b = param6;
-            ig.field_b = param7;
+            DisplayModeController.field_b = param6;
+            IntroAnimationDecoder.field_b = param7;
             SingleChildWidgetContainer.field_y = param2;
             MidiPcmStream.field_F = param13;
             nj.field_a = param9;

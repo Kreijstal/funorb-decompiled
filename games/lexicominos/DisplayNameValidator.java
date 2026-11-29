@@ -65,7 +65,7 @@ final class DisplayNameValidator {
           }
           for (var5 = 0; param1.length() > var5; var5++) {
             if (!MouseWheelInput.isDisplayNameCharacter(37, param1.charAt(var5))) {
-              stackIn_11_0 = wh.field_c;
+              stackIn_11_0 = NineSliceFrame.field_c;
               return stackIn_11_0;
             }
           }

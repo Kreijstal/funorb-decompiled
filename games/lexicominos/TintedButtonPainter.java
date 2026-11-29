@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class v extends DefaultTextWidgetRenderer {
+final class TintedButtonPainter extends DefaultTextWidgetRenderer {
     private int field_x;
     static RgbSprite field_z;
     private int field_y;
@@ -49,7 +49,7 @@ final class v extends DefaultTextWidgetRenderer {
           }
           stackIn_18_0 = (!param2) ? 7105644 : 16777215;
           var8 = stackIn_18_0;
-          fe.a(this.field_C, var7, param3.field_j, param4 ^ -3283, param1 + param3.field_t, param0 + param3.field_o + (param3.field_v - this.field_C[0].field_x >> 1));
+          GradientCheckboxPainter.drawTintedHorizontalThreeSlice(this.field_C, var7, param3.field_j, param4 ^ -3283, param1 + param3.field_t, param0 + param3.field_o + (param3.field_v - this.field_C[0].field_x >> 1));
           this.field_f.drawParagraph(param3.field_u, param3.field_t + param1, param3.field_o + (param0 - 2), param3.field_j, param3.field_v, var8, -1, 1, 1, this.field_f.field_E);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -66,19 +66,19 @@ final class v extends DefaultTextWidgetRenderer {
         }
     }
 
-    public v() {
+    public TintedButtonPainter() {
         this(2188450, 2591221, 9543);
     }
 
-    final static FrameTimer c(int param0) {
+    final static FrameTimer createFrameClock(int param0) {
         if (param0 != 65476) {
-          v.c(62);
+          TintedButtonPainter.createFrameClock(62);
           return (FrameTimer) ((Object) new NanoFrameTimer());
         }
         return (FrameTimer) ((Object) new NanoFrameTimer());
     }
 
-    final static SocketConnector a(String param0, int param1, byte param2) {
+    final static SocketConnector createProxySocketConnector(String param0, int param1, byte param2) {
         ProxySocketConnector var3 = null;
         RuntimeException var3_ref = null;
         SocketConnector stackIn_2_0 = null;
@@ -123,7 +123,7 @@ final class v extends DefaultTextWidgetRenderer {
         field_z = null;
     }
 
-    private v(int param0, int param1, int param2) {
+    private TintedButtonPainter(int param0, int param1, int param2) {
         this.field_y = param2;
         this.field_v = param1;
         this.field_x = param0;

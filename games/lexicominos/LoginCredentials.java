@@ -681,7 +681,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "loading");
                 if (var2 != null) {
-                  qk.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  ArchiveContainerDecoder.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "offline");
                 if (null != var2) {
@@ -1037,7 +1037,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "pleasetryagain");
                 if (null != var2) {
-                  id.field_u = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  GradientPanelPainter.field_u = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "pleasereenterpass");
                 if (var2 != null) {
@@ -1059,7 +1059,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "tocustomersupport");
                 if (null != var2) {
-                  lb.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  OverlayMenuInput.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "changedisplayname");
                 if (null != var2) {
@@ -1159,7 +1159,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "warning_ifyouquit");
                 if (var2 != null) {
-                  ig.field_d = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  IntroAnimationDecoder.field_d = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "warning_ifyouquitorleavepage");
                 if (var2 != null) {
@@ -1507,7 +1507,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "login_create_tooltip");
                 if (var2 != null) {
-                  hi.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  GameOverlayRenderer.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "login_justplay_tooltip");
                 if (null != var2) {
@@ -1599,11 +1599,11 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "create_alert_namelength");
                 if (var2 != null) {
-                  wh.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  NineSliceFrame.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_alert_namechars");
                 if (null != var2) {
-                  wh.field_c = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  NineSliceFrame.field_c = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_alert_nameleadingspace");
                 if (var2 != null) {
@@ -1823,7 +1823,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "loading_fonts");
                 if (null != var2) {
-                  v.field_t = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  TintedButtonPainter.field_t = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "loading_soundeffects");
                 if (var2 != null) {
@@ -1867,7 +1867,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "unpacking_soundeffects");
                 if (var2 != null) {
-                  qk.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  ArchiveContainerDecoder.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "unpacking_music");
                 if (var2 != null) {
@@ -2701,7 +2701,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "fs_unavailable_try_signed_applet");
                 if (var2 != null) {
-                  lb.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  OverlayMenuInput.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "fs_focus");
                 if (var2 != null) {
@@ -2949,31 +2949,31 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "mustlogin_alternate,1");
                 if (null != var2) {
-                  ad.field_a[1] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  LogoRotationTransform.field_a[1] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "mustlogin_alternate,2");
                 if (null != var2) {
-                  ad.field_a[2] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  LogoRotationTransform.field_a[2] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "mustlogin_alternate,3");
                 if (var2 != null) {
-                  ad.field_a[3] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  LogoRotationTransform.field_a[3] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "mustlogin_alternate,4");
                 if (null != var2) {
-                  ad.field_a[4] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  LogoRotationTransform.field_a[4] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "mustlogin_alternate,5");
                 if (null != var2) {
-                  ad.field_a[5] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  LogoRotationTransform.field_a[5] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "mustlogin_alternate,6");
                 if (var2 != null) {
-                  ad.field_a[6] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  LogoRotationTransform.field_a[6] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "mustlogin_alternate,7");
                 if (var2 != null) {
-                  ad.field_a[7] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  LogoRotationTransform.field_a[7] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "subscription_cost_monthly,0");
             }

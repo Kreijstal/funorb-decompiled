@@ -31,8 +31,8 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           if (!EmailLoginCredentials.pollIncomingBytes(1, 10343)) {
             return false;
           }
-          EmailLoginCredentials.field_c = ig.field_a.readUnsignedByte(true);
-          ig.field_a.position = 0;
+          EmailLoginCredentials.field_c = IntroAnimationDecoder.field_a.readUnsignedByte(true);
+          IntroAnimationDecoder.field_a.position = 0;
         }
         if (param0 != 2) {
           return false;
@@ -41,8 +41,8 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           if (!EmailLoginCredentials.pollIncomingBytes(2, 10343)) {
             return false;
           }
-          EmailLoginCredentials.field_c = ig.field_a.readUnsignedShort(-1698573656);
-          ig.field_a.position = 0;
+          EmailLoginCredentials.field_c = IntroAnimationDecoder.field_a.readUnsignedShort(-1698573656);
+          IntroAnimationDecoder.field_a.position = 0;
         }
         return EmailLoginCredentials.pollIncomingBytes(EmailLoginCredentials.field_c, 10343);
     }

@@ -43,7 +43,7 @@ final class ClientRuntimeException extends RuntimeException {
           HyperlinkWidgetPainter.field_f = new int[var3][];
           RadialSelectorWidget.field_J = new TriangleMesh[var3];
           for (var4 = 0; var4 < var3; var4++) {
-            RadialSelectorWidget.field_J[var4] = FrameTimer.a(var8, ClientStateMarker.bitwiseXor(param0, -114));
+            RadialSelectorWidget.field_J[var4] = FrameTimer.decodeStartupLogoMesh(var8, ClientStateMarker.bitwiseXor(param0, -114));
           }
           var10.endBitAccess(8);
           var9 = param0;

@@ -164,7 +164,7 @@ final class DialogTransitionPhase {
           ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-120);
           return;
         }
-        BitPacketBuffer var2 = ig.field_a;
+        BitPacketBuffer var2 = IntroAnimationDecoder.field_a;
         if (param0) {
           String var3 = (String) null;
           DialogTransitionPhase.submitIdentifierAndStartLogin((byte) -12, (String) null);

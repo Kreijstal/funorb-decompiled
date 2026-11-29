@@ -366,14 +366,14 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             GzipDecompressor.field_b = param0.getY();
             rf.correctedCurrentTimeMillis(0);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
-              lj.field_a = 1;
+              ClientRasterPresenter.field_a = 1;
               NameSuggestionsPanel.field_I = 1;
               if (Lexicominos.field_L) {
-                lj.field_a = 2;
+                ClientRasterPresenter.field_a = 2;
                 NameSuggestionsPanel.field_I = 2;
               }
             } else {
-              lj.field_a = 2;
+              ClientRasterPresenter.field_a = 2;
               NameSuggestionsPanel.field_I = 2;
             }
             var2_int = param0.getModifiers();
@@ -621,7 +621,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                   var21Lifetime2 = param5.field_c[var18];
                   SocketArchiveNetworkClient.field_q[var18] = var21Lifetime2 * var15 + (var9 * var19 + var12 * var20) >> 16;
                   MouseWheelInput.field_b[var18] = var21Lifetime2 * var16 + (var10 * var19 + var20 * var13) >> 16;
-                  wh.field_e[var18] = var21Lifetime2 * var17 + (var19 * var11 + var14 * var20) >> 16;
+                  NineSliceFrame.field_e[var18] = var21Lifetime2 * var17 + (var19 * var11 + var14 * var20) >> 16;
                   var18++;
                 }
               }

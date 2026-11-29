@@ -47,7 +47,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           return ValidationStatusWidget.field_P;
         }
         if (!GzipDecompressor.field_a.tryLoadGroupByName("commonui", 10762)) {
-          return v.field_t + " - " + GzipDecompressor.field_a.getGroupLoadPercentByName("commonui", (byte) 118) + "%";
+          return TintedButtonPainter.field_t + " - " + GzipDecompressor.field_a.getGroupLoadPercentByName("commonui", (byte) 118) + "%";
         }
         if (!ej.field_d.ensureIndexLoaded(-116)) {
           return LoginCredentialsFactory.field_c;

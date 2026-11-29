@@ -93,9 +93,9 @@ final class ArchiveLoadingProgress {
               var2_long > var4_ref_c.field_l) {
               var4_ref_c.unlink((byte) -119);
               EmailLoginCredentials.field_c = var4_ref_c.field_h.length;
-              ig.field_a.position = 0;
+              IntroAnimationDecoder.field_a.position = 0;
               for (var5_int = 0; EmailLoginCredentials.field_c > var5_int; var5_int++) {
-                ig.field_a.payload[var5_int] = var4_ref_c.field_h[var5_int];
+                IntroAnimationDecoder.field_a.payload[var5_int] = var4_ref_c.field_h[var5_int];
               }
               PendingGameQueryQueue.field_b = ChatMessage.field_a;
               ChatMessage.field_a = TextHotspotBounds.field_i;
@@ -106,12 +106,12 @@ final class ArchiveLoadingProgress {
           }
           while (true) {
             if (RichTextLayout.field_r < 0) {
-              ig.field_a.position = 0;
+              IntroAnimationDecoder.field_a.position = 0;
               if (!EmailLoginCredentials.pollIncomingBytes(1, 10343)) {
                 return false;
               }
-              RichTextLayout.field_r = ig.field_a.readCipheredByte((byte) -76);
-              ig.field_a.position = 0;
+              RichTextLayout.field_r = IntroAnimationDecoder.field_a.readCipheredByte((byte) -76);
+              IntroAnimationDecoder.field_a.position = 0;
               EmailLoginCredentials.field_c = param0[RichTextLayout.field_r];
             }
             if (!NetworkArchiveRequest.d(2)) {
@@ -134,7 +134,7 @@ final class ArchiveLoadingProgress {
             }
             var5 = new c((long)var4 + var2_long, RichTextLayout.field_r, new byte[EmailLoginCredentials.field_c]);
             for (var6 = 0; EmailLoginCredentials.field_c > var6; var6++) {
-              var5.field_h[var6] = ig.field_a.payload[var6];
+              var5.field_h[var6] = IntroAnimationDecoder.field_a.payload[var6];
             }
             PackedWordDictionary.field_f.addLast(125, var5);
             RichTextLayout.field_r = -1;
@@ -172,10 +172,10 @@ final class ArchiveLoadingProgress {
         try {
           var5_int = param0;
           while (true) {
-            if (qg.field_b.length <= var5_int) {
+            if (MeshDepthBuckets.field_b.length <= var5_int) {
               return;
             }
-            param2 = qg.field_b[var5_int];
+            param2 = MeshDepthBuckets.field_b[var5_int];
             var6 = var5_int << 4;
             while (true) {
               incrementValue$0 = param2;

@@ -72,7 +72,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_E = new InteractiveWidget(DebouncedFieldValidator.field_d, (WidgetEventListener) null);
         this.field_G = new InteractiveWidget(ProxySocketConnector.field_g, (WidgetEventListener) null);
         this.field_C = new InteractiveWidget(EmailLoginCredentials.field_f, (WidgetEventListener) null);
-        v var1 = new v();
+        TintedButtonPainter var1 = new TintedButtonPainter();
         this.field_E.field_i = (WidgetRenderer) ((Object) var1);
         this.field_G.field_i = (WidgetRenderer) ((Object) var1);
         this.field_C.field_i = (WidgetRenderer) ((Object) var1);
@@ -85,7 +85,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_G.field_r = (WidgetEventListener) (this);
         this.field_E.field_r = (WidgetEventListener) (this);
         this.field_C.field_r = (WidgetEventListener) (this);
-        this.field_E.field_q = hi.field_a;
+        this.field_E.field_q = GameOverlayRenderer.field_a;
         this.field_C.field_q = CachedArchiveFactory.field_a;
         this.addChild((byte) -107, this.field_G);
         this.addChild((byte) 72, this.field_E);

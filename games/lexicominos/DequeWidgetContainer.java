@@ -164,15 +164,15 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         return var2;
     }
 
-    final static int a(int param0, int param1) {
+    final static int sampleFixedPointCosine(int param0, int param1) {
         if (param0 >= -40) {
           return 43;
         }
         param1 = param1 & 8191;
         if (4096 <= param1) {
-          return param1 >= 6144 ? v.field_w[param1 - 6144] : -v.field_w[6144 - param1];
+          return param1 >= 6144 ? TintedButtonPainter.field_w[param1 - 6144] : -TintedButtonPainter.field_w[6144 - param1];
         }
-        return param1 < 2048 ? v.field_w[-param1 + 2048] : -v.field_w[param1 - 2048];
+        return param1 < 2048 ? TintedButtonPainter.field_w[-param1 + 2048] : -TintedButtonPainter.field_w[param1 - 2048];
     }
 
     final boolean focusPreviousChild(int param0, UiWidget param1) {
@@ -265,10 +265,10 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         this.field_A = new IntrusiveDeque();
     }
 
-    public static void d(boolean param0) {
+    public static void clearWidgetThemeReferences(boolean param0) {
         if (param0) {
           ResourceArchive var2 = (ResourceArchive) null;
-          DequeWidgetContainer.a(82, 41, (byte) -49, (ResourceArchive) null);
+          DequeWidgetContainer.decodeArchivedSpriteSheet(82, 41, (byte) -49, (ResourceArchive) null);
         }
         field_y = null;
         field_z = null;
@@ -498,7 +498,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static boolean a(int param0, int param1, byte param2, ResourceArchive param3) {
+    final static boolean decodeArchivedSpriteSheet(int param0, int param1, byte param2, ResourceArchive param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;

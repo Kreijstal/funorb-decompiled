@@ -116,7 +116,7 @@ final class PendingPayloadRequest extends IntrusiveNode {
         }
     }
 
-    final static void configureMenuFrameStyles(wh param0, int param1, wh param2, int param3, int param4, int param5) {
+    final static void configureMenuFrameStyles(NineSliceFrame param0, int param1, NineSliceFrame param2, int param3, int param4, int param5) {
         try {
           FullscreenFrameSupport.field_b = param5;
           DisplayMode.field_l = param3;

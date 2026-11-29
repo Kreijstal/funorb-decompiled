@@ -178,7 +178,7 @@ final class NodeHashTableIterator implements Iterator {
 
     final static void handleLoginCapabilityReset(byte param0) {
         RasterState.field_k = false;
-        ig.field_a.readUnsignedByte(true);
+        IntroAnimationDecoder.field_a.readUnsignedByte(true);
         int var1 = -124 % ((param0 - 77) / 38);
     }
 

@@ -21,7 +21,7 @@ final class EmailLoginCredentials extends LoginCredentials {
 
     final static boolean pollIncomingBytes(int param0, int param1) {
         try {
-          if (!(param0 > ig.field_a.position)) {
+          if (!(param0 > IntroAnimationDecoder.field_a.position)) {
             return true;
           }
           if (null == DelegatingCanvas.field_b) {
@@ -32,16 +32,16 @@ final class EmailLoginCredentials extends LoginCredentials {
             return false;
           }
           if (var2_int > 0) {
-            if (param0 - ig.field_a.position < var2_int) {
-              var2_int = param0 - ig.field_a.position;
+            if (param0 - IntroAnimationDecoder.field_a.position < var2_int) {
+              var2_int = param0 - IntroAnimationDecoder.field_a.position;
             }
-            DelegatingCanvas.field_b.readFully(ig.field_a.payload, (byte) -109, var2_int, ig.field_a.position);
+            DelegatingCanvas.field_b.readFully(IntroAnimationDecoder.field_a.payload, (byte) -109, var2_int, IntroAnimationDecoder.field_a.position);
             IntrusiveDequeCursor.field_e = rf.correctedCurrentTimeMillis(0);
-            ig.field_a.position = ig.field_a.position + var2_int;
-            if (param0 > ig.field_a.position) {
+            IntroAnimationDecoder.field_a.position = IntroAnimationDecoder.field_a.position + var2_int;
+            if (param0 > IntroAnimationDecoder.field_a.position) {
               return false;
             }
-            ig.field_a.position = 0;
+            IntroAnimationDecoder.field_a.position = 0;
             return true;
           }
           try {

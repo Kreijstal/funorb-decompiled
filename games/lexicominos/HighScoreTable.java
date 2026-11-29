@@ -78,7 +78,7 @@ final class HighScoreTable extends IntrusiveNode {
           PendingHighScoreSubmission.field_p = param1;
           Base37LoginCredentials.field_e = -1;
           if (FullscreenExitController.field_b &&
-            CachedArchiveSource.field_m == v.field_u) {
+            CachedArchiveSource.field_m == TintedButtonPainter.field_u) {
             FullscreenExitController.field_b = false;
             CachedArchiveSource.field_m = 0;
           }

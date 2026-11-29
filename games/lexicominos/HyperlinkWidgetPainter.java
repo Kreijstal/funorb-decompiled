@@ -32,7 +32,7 @@ final class HyperlinkWidgetPainter implements WidgetRenderer {
             MouseWheelInput.runLoadingFrameHook(95);
           }
           ClientRuntimeException.showLoadingProgressDialog(WidgetThemeAndTooltipStyle.field_i, PieceAxisMotion.field_g, PendingLookupQuery.field_j, true);
-          lj.drawRasterToCanvas(0, param1, 0, (byte) -128);
+          ClientRasterPresenter.drawRasterToCanvas(0, param1, 0, (byte) -128);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "uj.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -71,11 +71,11 @@ final class HyperlinkWidgetPainter implements WidgetRenderer {
               }
               var3 = var3 + param0;
             }
-            oe.a(var3, true);
-            var7 = FrameTimer.a(":", var3, true, "%3a");
-            var8 = FrameTimer.a("@", var7, true, "%40");
-            var9 = FrameTimer.a("&", var8, true, "%26");
-            var10 = FrameTimer.a("#", var9, true, "%23");
+            HalfBlendTriangleRasterizer.printClientError(var3, true);
+            var7 = FrameTimer.replaceTextOccurrences(":", var3, true, "%3a");
+            var8 = FrameTimer.replaceTextOccurrences("@", var7, true, "%40");
+            var9 = FrameTimer.replaceTextOccurrences("&", var8, true, "%26");
+            var10 = FrameTimer.replaceTextOccurrences("#", var9, true, "%23");
             if (null == PendingPayloadRequest.field_i) {
               return;
             }

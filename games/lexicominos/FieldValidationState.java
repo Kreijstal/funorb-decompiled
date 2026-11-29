@@ -4,7 +4,7 @@
 final class FieldValidationState {
     static int field_f;
     static int field_b;
-    static wh field_d;
+    static NineSliceFrame field_d;
     static String field_a;
     static boolean field_e;
     static int field_g;
@@ -38,7 +38,7 @@ final class FieldValidationState {
                 param2 = MouseInputHandler.substituteIndexedPlaceholders(new String[]{param2}, Lexicominos.field_F, false);
               }
               if (StatefulSpriteWidgetStyle.field_w) {
-                param2 = id.field_u;
+                param2 = GradientPanelPainter.field_u;
               }
               jj.field_a.showResult(-109, param0, param2);
             }

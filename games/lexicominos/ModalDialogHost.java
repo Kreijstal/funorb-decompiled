@@ -162,14 +162,14 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!DequeWidgetContainer.a(param1, param0, (byte) -122, param2)) {
+          if (!DequeWidgetContainer.decodeArchivedSpriteSheet(param1, param0, (byte) -122, param2)) {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }
           if (param4 <= 15) {
             ModalDialogHost.clearStaticReferences(69);
           }
-          stackIn_6_0 = lj.a(22076, param3.getFile(param1, -27493, param0));
+          stackIn_6_0 = ClientRasterPresenter.buildDecodedSpriteFont(22076, param3.getFile(param1, -27493, param0));
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

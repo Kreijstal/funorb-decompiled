@@ -76,7 +76,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var5 = 1;
               var4 = 1;
             }
-            WordBoardDictionary.field_l = ad.a(false, var4 * var2, var2 * var5);
+            WordBoardDictionary.field_l = LogoRotationTransform.buildFixedPointRotationMatrix(false, var4 * var2, var2 * var5);
             return;
           }
           if (120 > var3) {
@@ -135,7 +135,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           var5Lifetime1 = 1;
           var4Lifetime1 = 1;
         }
-        WordBoardDictionary.field_l = ad.a(false, var4Lifetime1 * var2, var2 * var5Lifetime1);
+        WordBoardDictionary.field_l = LogoRotationTransform.buildFixedPointRotationMatrix(false, var4Lifetime1 * var2, var2 * var5Lifetime1);
     }
 
     final boolean advanceDialogAnimation(byte param0) {
@@ -239,7 +239,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 this.replaceContent(127, var5);
                 return;
               }
-              var5.addActionButton(lb.field_b, 9, 118);
+              var5.addActionButton(OverlayMenuInput.field_b, 9, 118);
             }
           }
           this.replaceContent(127, var5);
@@ -289,7 +289,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         int[] var12 = null;
         var8 = Lexicominos.field_L ? 1 : 0;
         try {
-          var10 = ig.field_a;
+          var10 = IntroAnimationDecoder.field_a;
           var2 = var10.readUnsignedByte(true);
           if (param0 >= -79) {
             return;

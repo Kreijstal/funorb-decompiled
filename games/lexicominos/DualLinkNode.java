@@ -24,7 +24,7 @@ class DualLinkNode extends IntrusiveNode {
               return;
             }
             SpriteGeometry.field_q.writeCipheredByte(1, 0);
-            WhirlpoolHasher.a(0, -1);
+            WhirlpoolHasher.flushGameSocketWrites(0, -1);
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
             return;
           }
@@ -34,7 +34,7 @@ class DualLinkNode extends IntrusiveNode {
           PendingGameSubmission.closeArchiveAndCacheServices(-45);
           if (IntHashTable.a(1)) {
             SpriteGeometry.field_q.writeCipheredByte(1, 0);
-            WhirlpoolHasher.a(0, -1);
+            WhirlpoolHasher.flushGameSocketWrites(0, -1);
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
             return;
           }
@@ -51,7 +51,7 @@ class DualLinkNode extends IntrusiveNode {
             return;
           }
           SpriteGeometry.field_q.writeCipheredByte(1, 0);
-          WhirlpoolHasher.a(0, -1);
+          WhirlpoolHasher.flushGameSocketWrites(0, -1);
           ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
           return;
         }
@@ -63,7 +63,7 @@ class DualLinkNode extends IntrusiveNode {
           return;
         }
         SpriteGeometry.field_q.writeCipheredByte(1, 0);
-        WhirlpoolHasher.a(0, -1);
+        WhirlpoolHasher.flushGameSocketWrites(0, -1);
         ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
     }
 
@@ -166,7 +166,7 @@ class DualLinkNode extends IntrusiveNode {
         int var2;
         int var3;
         var3 = Lexicominos.field_L ? 1 : 0;
-        lj.field_b = null;
+        ClientRasterPresenter.field_b = null;
         ContentTransitionDialog.field_X = null;
         StrongCacheEntry.field_t = 0;
         var2 = MusicPatchEnvelope.field_i;

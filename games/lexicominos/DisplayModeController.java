@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class bl {
+class DisplayModeController {
     static int field_b;
     static String field_a;
 
-    final static boolean a(byte param0, SocialContactEntry param1, SocialContactEntry param2) {
+    final static boolean contactSortsAfter(byte param0, SocialContactEntry param1, SocialContactEntry param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -33,7 +33,7 @@ class bl {
             var3_int += 200;
           }
           if (param0 <= 108) {
-            bl.createMouseWheelInput(75);
+            DisplayModeController.createMouseWheelInput(75);
           }
           return !(0 >= var3_int);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -65,7 +65,7 @@ class bl {
         field_a = null;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void applyDisplayMode(boolean param0, int param1) {
         int var2;
         int var3;
         var3 = Lexicominos.field_L ? 1 : 0;
@@ -125,7 +125,7 @@ class bl {
         if (!ne.field_c) {
           return;
         }
-        id.a(var2, param0, (byte) 116);
+        GradientPanelPainter.showGameOverlay(var2, param0, (byte) 116);
     }
 
     final static MouseWheelInput createMouseWheelInput(int param0) {
@@ -135,7 +135,7 @@ class bl {
           Throwable decompiledCaughtException = null;
           try {
             if (param0 < 87) {
-              bl.createMouseWheelInput(65);
+              DisplayModeController.createMouseWheelInput(65);
             }
             stackIn_3_0 = (MouseWheelInput) (Class.forName("MouseWheelHandler").newInstance());
             return stackIn_3_0;

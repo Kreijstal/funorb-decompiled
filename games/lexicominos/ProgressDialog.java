@@ -118,7 +118,7 @@ final class ProgressDialog extends ResizableModalDialog {
         RuntimeException decompiledCaughtException = null;
         try {
           var4_int = 45 / ((62 - param0) / 60);
-          if (DequeWidgetContainer.a(param2, param3, (byte) -45, param1)) {
+          if (DequeWidgetContainer.decodeArchivedSpriteSheet(param2, param3, (byte) -45, param1)) {
             return ResizableModalDialog.e(false);
           }
           return null;
@@ -203,7 +203,7 @@ final class ProgressDialog extends ResizableModalDialog {
           if (!param0) {
             ProgressDialog.g(false);
           }
-          while (InteractiveWidget.d(true)) {
+          while (InteractiveWidget.isPendingReflectionCheckReady(true)) {
             var1.writeCipheredByte(8, 0);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;

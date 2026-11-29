@@ -130,7 +130,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static boolean d(boolean param0) {
+    final static boolean isPendingReflectionCheckReady(boolean param0) {
         int var2 = 0;
         ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
@@ -181,30 +181,30 @@ class InteractiveWidget extends UiWidget {
         return this.field_B;
     }
 
-    final static void f(int param0) {
+    final static void initializeAccountDialogs(int param0) {
         DequeWidgetContainer.field_z = DraggableWidgetContainer.a((byte) 115);
         CachedArchiveSource.field_A = new ModalDialogHost();
         if (param0 == 1) {
           AppletCanvasSupport.showLoginPanel(true, true, 37);
           return;
         }
-        InteractiveWidget.h(-103);
+        InteractiveWidget.handleDisplayNameUpdate(-103);
         AppletCanvasSupport.showLoginPanel(true, true, 37);
     }
 
-    final static int g(int param0) {
+    final static int getLogoAnimationDuration(int param0) {
         if (param0 != 0) {
-          InteractiveWidget.f(-4);
+          InteractiveWidget.initializeAccountDialogs(-4);
           return ProgressDialog.field_V;
         }
         return ProgressDialog.field_V;
     }
 
-    final static void h(int param0) {
+    final static void handleDisplayNameUpdate(int param0) {
         if (param0 != -1) {
           return;
         }
-        SliderWidgetPainter.field_c = ig.field_a.readString(false);
+        SliderWidgetPainter.field_c = IntroAnimationDecoder.field_a.readString(false);
         CharSequence var2 = (CharSequence) ((Object) SliderWidgetPainter.field_c);
         MusicPatchNode.field_t = ProxyAuthenticationRequiredException.a(var2, (byte) -48);
     }

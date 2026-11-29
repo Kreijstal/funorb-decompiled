@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lj {
+final class ClientRasterPresenter {
     static PlatformTask field_b;
     static volatile int field_a;
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void clearSessionCookieAndReload(java.applet.Applet param0, byte param1) {
         try {
           gg.writeAppletSessionCookie(true, param0, "");
           rf.reloadAppletPage(20104, param0);
@@ -28,7 +28,7 @@ final class lj {
         try {
           try {
             var4 = param1.getGraphics();
-            v.field_B.drawImage(param0, var4, (byte) -88, param2);
+            TintedButtonPainter.field_B.drawImage(param0, var4, (byte) -88, param2);
             var4.dispose();
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -54,7 +54,7 @@ final class lj {
         }
     }
 
-    final static CoverageBitmapFont a(int param0, byte[] param1) {
+    final static CoverageBitmapFont buildDecodedSpriteFont(int param0, byte[] param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         CoverageBitmapFont stackIn_5_0 = null;

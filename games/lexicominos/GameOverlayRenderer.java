@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hi {
+final class GameOverlayRenderer {
     static String field_a;
     static int[] field_c;
     static QuickChatPhraseLoader field_d;
     static RgbSprite[] field_b;
 
-    final static short[] a(BitPacketBuffer param0, byte param1, int param2, short[] param3) {
+    final static short[] readPackedShortArray(BitPacketBuffer param0, byte param1, int param2, short[] param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -71,7 +71,7 @@ final class hi {
         }
     }
 
-    final static void b(int param0) {
+    final static void drawGameOverlayChoices(int param0) {
         int var3 = 0;
         int stackIn_16_0 = 0;
         int stackIn_19_0 = 0;
@@ -79,7 +79,7 @@ final class hi {
         String stackIn_32_0 = null;
         String stackIn_37_0 = null;
         boolean stackIn_38_1 = false;
-        wh stackIn_43_0 = null;
+        NineSliceFrame stackIn_43_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -90,7 +90,7 @@ final class hi {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        wh var9 = null;
+        NineSliceFrame var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -166,7 +166,7 @@ final class hi {
               var9 = stackIn_43_0;
               var1_int = var1_int + DisplayMode.field_l;
               if (var9 != null) {
-                var9.a(var1_int, (FullscreenFrameSupport.field_b << 1) + fb.field_g, var7Lifetime1 + (jh.field_e << 1), var8Lifetime1 - jh.field_e, -1160208572);
+                var9.drawFrame(var1_int, (FullscreenFrameSupport.field_b << 1) + CheckboxLabelPainter.field_g, var7Lifetime1 + (jh.field_e << 1), var8Lifetime1 - jh.field_e, -1160208572);
               }
               var1_int = var1_int + FullscreenFrameSupport.field_b;
             }
@@ -174,8 +174,8 @@ final class hi {
               PendingLookupQuery.field_i.drawString(var6, var8Lifetime1, var1_int + ClientConnectionSetup.field_f, var5, -1);
               var1_int = var1_int + SocialContactEntry.field_fb;
             } else {
-              fb.field_m.drawString(var6, var8Lifetime1, var1_int + RichTextLayout.field_o, var5, -1);
-              var1_int = var1_int + (FullscreenFrameSupport.field_b + DisplayMode.field_l + fb.field_g);
+              CheckboxLabelPainter.field_m.drawString(var6, var8Lifetime1, var1_int + RichTextLayout.field_o, var5, -1);
+              var1_int = var1_int + (FullscreenFrameSupport.field_b + DisplayMode.field_l + CheckboxLabelPainter.field_g);
             }
           }
           return;
@@ -196,7 +196,7 @@ final class hi {
         }
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiLetter(int param0, char param1) {
         boolean stackIn_10_0 = false;
         if (param0 != 18670) {
           field_d = (QuickChatPhraseLoader) null;

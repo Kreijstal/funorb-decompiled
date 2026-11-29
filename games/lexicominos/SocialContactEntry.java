@@ -59,7 +59,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
           }
           if (AgeValidator.field_m == RadialSelectorWidget.field_E) {
             SpriteGeometry.field_q.position = 0;
-            wh.field_d = null;
+            NineSliceFrame.field_d = null;
             if (param5 != null) {
               var9 = 0;
               TileDropGraphBuilder.field_a.position = 0;
@@ -111,7 +111,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
               wc.a(ArchiveNetworkClient.field_m, SpriteGeometry.field_q, ContentTransitionDialog.field_T, (byte) 111, TileDropGraphBuilder.field_a);
               SpriteGeometry.field_q.backpatchByteLength(SpriteGeometry.field_q.position - var9, (byte) -128);
             }
-            WhirlpoolHasher.a(-1, param3 ^ 30761);
+            WhirlpoolHasher.flushGameSocketWrites(-1, param3 ^ 30761);
             AgeValidator.field_m = TextLayout.field_e;
           }
           if (param3 != -30762) {
@@ -119,8 +119,8 @@ final class SocialContactEntry extends WidgetStyleProperties {
           }
           if (AgeValidator.field_m == TextLayout.field_e &&
             EmailLoginCredentials.pollIncomingBytes(1, 10343)) {
-            var9Lifetime1 = ig.field_a.readUnsignedByte(true);
-            ig.field_a.position = 0;
+            var9Lifetime1 = IntroAnimationDecoder.field_a.readUnsignedByte(true);
+            IntroAnimationDecoder.field_a.position = 0;
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
               WordBoard.field_S = new String[var9Lifetime1 - 100];
@@ -130,7 +130,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
                 ArchiveLoadStep.setAppletStartupMarker((byte) 108, RichTextLayout.c(-14047));
                 MusicPatch.field_p = IntHashTable.field_d;
                 ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-88);
-                fb.field_p = false;
+                CheckboxLabelPainter.field_p = false;
                 stackIn_33_0 = var9Lifetime1;
                 return stackIn_33_0;
               }
@@ -140,23 +140,23 @@ final class SocialContactEntry extends WidgetStyleProperties {
                 AgeValidator.field_m = RichTextWidget.field_F;
               } else {
                 EmailLoginCredentials.pollIncomingBytes(AsyncUrlDownload.b(param3 ^ -19296), 10343);
-                wh.field_d = new Boolean(f.a(ig.field_a, 25444));
-                ig.field_a.position = 0;
+                NineSliceFrame.field_d = new Boolean(f.a(IntroAnimationDecoder.field_a, 25444));
+                IntroAnimationDecoder.field_a.position = 0;
               }
             }
           }
           if (AgeValidator.field_m == GameMenuController.field_l) {
             var9Lifetime2 = 2;
             if (EmailLoginCredentials.pollIncomingBytes(var9Lifetime2, 10343)) {
-              var10Lifetime1 = ig.field_a.readUnsignedShort(-1698573656);
-              ig.field_a.position = 0;
+              var10Lifetime1 = IntroAnimationDecoder.field_a.readUnsignedShort(-1698573656);
+              IntroAnimationDecoder.field_a.position = 0;
               if (EmailLoginCredentials.pollIncomingBytes(var10Lifetime1, 10343)) {
                 var11 = WordBoard.field_S.length;
                 for (var12 = 0; var12 < var11; var12++) {
-                  WordBoard.field_S[var12] = ig.field_a.readPrefixedString(0);
+                  WordBoard.field_S[var12] = IntroAnimationDecoder.field_a.readPrefixedString(0);
                 }
                 ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-36);
-                fb.field_p = false;
+                CheckboxLabelPainter.field_p = false;
                 stackIn_47_0 = 100 + var11;
                 return stackIn_47_0;
               }
@@ -165,33 +165,33 @@ final class SocialContactEntry extends WidgetStyleProperties {
           if (RichTextWidget.field_F == AgeValidator.field_m &&
             NetworkArchiveRequest.d(2)) {
             if (ArchiveSourceManager.field_d == 255) {
-              var9_ref_String = ig.field_a.readNullableString((byte) -49);
+              var9_ref_String = IntroAnimationDecoder.field_a.readNullableString((byte) -49);
               if (var9_ref_String != null) {
                 MouseWheelInput.writeAppletSettingsCookie(var9_ref_String, -11971, RichTextLayout.c(-14047));
               }
             } else {
-              MusicPatch.field_p = ig.field_a.readString(false);
+              MusicPatch.field_p = IntroAnimationDecoder.field_a.readString(false);
             }
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-85);
-            fb.field_p = false;
+            CheckboxLabelPainter.field_p = false;
             stackIn_57_0 = ArchiveSourceManager.field_d;
             return stackIn_57_0;
           }
           if (null == DelegatingCanvas.field_b) {
-            if (fb.field_p) {
+            if (CheckboxLabelPainter.field_p) {
               if (vl.b(-116) <= 30000L) {
                 MusicPatch.field_p = ArchiveLoadStep.field_h;
               } else {
                 MusicPatch.field_p = NetworkGameClient.field_t;
               }
-              fb.field_p = false;
+              CheckboxLabelPainter.field_p = false;
               stackIn_65_0 = 249;
               return stackIn_65_0;
             }
             var9Lifetime3 = nj.field_a;
             nj.field_a = SingleChildWidgetContainer.field_y;
             SingleChildWidgetContainer.field_y = var9Lifetime3;
-            fb.field_p = true;
+            CheckboxLabelPainter.field_p = true;
           }
           stackIn_68_0 = -1;
           return stackIn_68_0;
@@ -232,7 +232,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!DequeWidgetContainer.a(param4, param3, (byte) 124, param1)) {
+          if (!DequeWidgetContainer.decodeArchivedSpriteSheet(param4, param3, (byte) 124, param1)) {
             stackIn_2_0 = null;
             return (PalettedBitmapFont) (stackIn_2_0);
           }

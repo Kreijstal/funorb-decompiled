@@ -18,7 +18,7 @@ final class WhirlpoolHasher {
     private long[] field_h;
     private long[] field_e;
 
-    final static void a(int param0, int param1) {
+    final static void flushGameSocketWrites(int param0, int param1) {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
@@ -58,7 +58,7 @@ final class WhirlpoolHasher {
         field_l = null;
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int[] param8, int param9) {
+    final static void drawBrightnessLimitedSpritePixels(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int[] param8, int param9) {
         int var11 = 0;
         int stackIn_15_0 = 0;
         int stackIn_22_0 = 0;
@@ -329,7 +329,7 @@ final class WhirlpoolHasher {
         }
         var3 = 0;
         while (8 > var2) {
-          this.field_h[var2] = qg.bitwiseXor(qg.bitwiseXor(tf.bitwiseAnd(255L, (long)this.field_k[var3 + 6]) << 8, qg.bitwiseXor(qg.bitwiseXor(qg.bitwiseXor(qg.bitwiseXor(tf.bitwiseAnd((long)this.field_k[2 + var3] << 40, 280375465082880L), qg.bitwiseXor((long)this.field_k[var3] << 56, tf.bitwiseAnd(71776119061217280L, (long)this.field_k[var3 + 1] << 48))), tf.bitwiseAnd(1095216660480L, (long)this.field_k[var3 + 3] << 32)), tf.bitwiseAnd((long)this.field_k[var3 + 4], 255L) << 24), tf.bitwiseAnd((long)this.field_k[var3 + 5] << 16, 16711680L))), tf.bitwiseAnd((long)this.field_k[7 + var3], 255L));
+          this.field_h[var2] = MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(tf.bitwiseAnd(255L, (long)this.field_k[var3 + 6]) << 8, MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(tf.bitwiseAnd((long)this.field_k[2 + var3] << 40, 280375465082880L), MeshDepthBuckets.bitwiseXor((long)this.field_k[var3] << 56, tf.bitwiseAnd(71776119061217280L, (long)this.field_k[var3 + 1] << 48))), tf.bitwiseAnd(1095216660480L, (long)this.field_k[var3 + 3] << 32)), tf.bitwiseAnd((long)this.field_k[var3 + 4], 255L) << 24), tf.bitwiseAnd((long)this.field_k[var3 + 5] << 16, 16711680L))), tf.bitwiseAnd((long)this.field_k[7 + var3], 255L));
           var3 += 8;
           var2++;
         }
@@ -337,7 +337,7 @@ final class WhirlpoolHasher {
           dupTemp$0 = this.field_e[var2Lifetime1];
           arrayValue$1 = this.field_h[var2Lifetime1];
           this.field_j[var2Lifetime1] = dupTemp$0;
-          this.field_f[var2Lifetime1] = qg.bitwiseXor(arrayValue$1, dupTemp$0);
+          this.field_f[var2Lifetime1] = MeshDepthBuckets.bitwiseXor(arrayValue$1, dupTemp$0);
         }
         for (var2Lifetime2 = 1; var2Lifetime2 <= 10; var2Lifetime2++) {
           for (var3Lifetime1 = 0; var3Lifetime1 < 8; var3Lifetime1++) {
@@ -345,7 +345,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (8 > var4) {
-              this.field_a[var3Lifetime1] = qg.bitwiseXor(this.field_a[var3Lifetime1], fb.field_j[var4][vg.bitwiseAnd((int)(this.field_j[vg.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5), 255)]);
+              this.field_a[var3Lifetime1] = MeshDepthBuckets.bitwiseXor(this.field_a[var3Lifetime1], CheckboxLabelPainter.field_j[var4][vg.bitwiseAnd((int)(this.field_j[vg.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5), 255)]);
               var4++;
               var5 -= 8;
             }
@@ -353,14 +353,14 @@ final class WhirlpoolHasher {
           for (var3Lifetime1Lifetime1 = 0; var3Lifetime1Lifetime1 < 8; var3Lifetime1Lifetime1++) {
             this.field_j[var3Lifetime1Lifetime1] = this.field_a[var3Lifetime1Lifetime1];
           }
-          this.field_j[0] = qg.bitwiseXor(this.field_j[0], fb.field_o[var2Lifetime2]);
+          this.field_j[0] = MeshDepthBuckets.bitwiseXor(this.field_j[0], CheckboxLabelPainter.field_o[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; var3Lifetime1Lifetime2 < 8; var3Lifetime1Lifetime2++) {
             this.field_a[var3Lifetime1Lifetime2] = this.field_j[var3Lifetime1Lifetime2];
             var8 = 0;
             var4Lifetime1 = var8;
             var5Lifetime1 = 56;
             while (var8 < 8) {
-              this.field_a[var3Lifetime1Lifetime2] = qg.bitwiseXor(this.field_a[var3Lifetime1Lifetime2], fb.field_j[var8][vg.bitwiseAnd(255, (int)(this.field_f[vg.bitwiseAnd(var3Lifetime1Lifetime2 - var8, 7)] >>> var5Lifetime1))]);
+              this.field_a[var3Lifetime1Lifetime2] = MeshDepthBuckets.bitwiseXor(this.field_a[var3Lifetime1Lifetime2], CheckboxLabelPainter.field_j[var8][vg.bitwiseAnd(255, (int)(this.field_f[vg.bitwiseAnd(var3Lifetime1Lifetime2 - var8, 7)] >>> var5Lifetime1))]);
               var5Lifetime1 -= 8;
               var8++;
             }
@@ -370,7 +370,7 @@ final class WhirlpoolHasher {
           }
         }
         for (var2Lifetime3 = 0; 8 > var2Lifetime3; var2Lifetime3++) {
-          this.field_e[var2Lifetime3] = qg.bitwiseXor(this.field_e[var2Lifetime3], qg.bitwiseXor(this.field_h[var2Lifetime3], this.field_f[var2Lifetime3]));
+          this.field_e[var2Lifetime3] = MeshDepthBuckets.bitwiseXor(this.field_e[var2Lifetime3], MeshDepthBuckets.bitwiseXor(this.field_h[var2Lifetime3], this.field_f[var2Lifetime3]));
         }
     }
 

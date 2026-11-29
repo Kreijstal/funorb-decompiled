@@ -115,13 +115,13 @@ abstract class TextLayout {
               SpriteGeometry.field_q.position = 0;
               SpriteGeometry.field_q.writeByte(14, param1 + 24);
               SpriteGeometry.field_q.writeByte(fa.field_b.getCredentialKind((byte) 45).field_b, -1);
-              WhirlpoolHasher.a(-1, -1);
+              WhirlpoolHasher.flushGameSocketWrites(-1, -1);
               AgeValidator.field_m = DialogTransitionPhase.field_d;
             }
             if (AgeValidator.field_m == DialogTransitionPhase.field_d &&
               EmailLoginCredentials.pollIncomingBytes(1, 10343)) {
-              var6_int = ig.field_a.readUnsignedByte(true);
-              ig.field_a.position = 0;
+              var6_int = IntroAnimationDecoder.field_a.readUnsignedByte(true);
+              IntroAnimationDecoder.field_a.position = 0;
               if (var6_int == 0) {
                 AgeValidator.field_m = InteractiveWidget.field_z;
               } else {
@@ -136,16 +136,16 @@ abstract class TextLayout {
             }
             if (InteractiveWidget.field_z == AgeValidator.field_m &&
               EmailLoginCredentials.pollIncomingBytes(8, 10343)) {
-              LoginPanel.field_M = ig.field_a.readLong((byte) 49);
-              ig.field_a.position = 0;
+              LoginPanel.field_M = IntroAnimationDecoder.field_a.readLong((byte) 49);
+              IntroAnimationDecoder.field_a.position = 0;
               DebouncedFieldValidator.a(param2, param3, fa.field_b, (byte) -82, param5);
               AgeValidator.field_m = DualLinkHashTable.field_h;
             }
             boolean decompiledFrameRemainder0 = true;
             if (AgeValidator.field_m == DualLinkHashTable.field_h &&
               EmailLoginCredentials.pollIncomingBytes(1, 10343)) {
-              var6_intLifetime1 = ig.field_a.readUnsignedByte(true);
-              ig.field_a.position = 0;
+              var6_intLifetime1 = IntroAnimationDecoder.field_a.readUnsignedByte(true);
+              IntroAnimationDecoder.field_a.position = 0;
               ArchiveSourceManager.field_d = var6_intLifetime1;
               SliderWidgetPainter.field_b = null;
               if (0 != var6_intLifetime1 &&
@@ -157,7 +157,7 @@ abstract class TextLayout {
                 }
                 else {
                   ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-30);
-                  fb.field_p = false;
+                  CheckboxLabelPainter.field_p = false;
                   stackIn_30_0 = var6_intLifetime1;
                   return stackIn_30_0;
                 }
@@ -169,12 +169,12 @@ abstract class TextLayout {
             }
             if (AgeValidator.field_m == CachedArchiveSource.field_q &&
               NetworkArchiveRequest.d(param1 ^ -27)) {
-              MusicPatchEnvelope.field_f = ig.field_a.readLong((byte) -110);
-              PendingAchievementSubmission.field_i = ig.field_a.readUnsignedByte(true);
-              ig.field_a.readUnsignedByte(true);
-              AppletCanvasSupport.field_c = ig.field_a.readUnsignedShort(param1 - 1698573631);
-              var6 = ig.field_a.readNullableString((byte) -90);
-              var7 = ig.field_a.readUnsignedByte(true);
+              MusicPatchEnvelope.field_f = IntroAnimationDecoder.field_a.readLong((byte) -110);
+              PendingAchievementSubmission.field_i = IntroAnimationDecoder.field_a.readUnsignedByte(true);
+              IntroAnimationDecoder.field_a.readUnsignedByte(true);
+              AppletCanvasSupport.field_c = IntroAnimationDecoder.field_a.readUnsignedShort(param1 - 1698573631);
+              var6 = IntroAnimationDecoder.field_a.readNullableString((byte) -90);
+              var7 = IntroAnimationDecoder.field_a.readUnsignedByte(true);
               if ((1 & var7) != 0) {
                 GamePacketLengthTable.storeClientSeedFromPacket((byte) 120);
               }
@@ -187,19 +187,19 @@ abstract class TextLayout {
                 }
               }
               if (GameAppletShell.field_c) {
-                ig.field_a.readUnsignedByte(true);
-                ig.field_a.readUnsignedByte(true);
-                ig.field_a.readInt((byte) 19);
-                LoginCredentialsFactory.field_f = ig.field_a.readUnsignedShort(-1698573656);
+                IntroAnimationDecoder.field_a.readUnsignedByte(true);
+                IntroAnimationDecoder.field_a.readUnsignedByte(true);
+                IntroAnimationDecoder.field_a.readInt((byte) 19);
+                LoginCredentialsFactory.field_f = IntroAnimationDecoder.field_a.readUnsignedShort(-1698573656);
                 WhirlpoolHasher.field_d = new byte[LoginCredentialsFactory.field_f];
                 for (var8 = 0; LoginCredentialsFactory.field_f > var8; var8++) {
-                  WhirlpoolHasher.field_d[var8] = ig.field_a.readByte(true);
+                  WhirlpoolHasher.field_d[var8] = IntroAnimationDecoder.field_a.readByte(true);
                 }
               }
-              SliderWidgetPainter.field_c = ig.field_a.readString(false);
+              SliderWidgetPainter.field_c = IntroAnimationDecoder.field_a.readString(false);
               var11 = (CharSequence) ((Object) SliderWidgetPainter.field_c);
               MusicPatchNode.field_t = ProxyAuthenticationRequiredException.a(var11, (byte) -48);
-              BufferedRandomAccessFile.field_l = ig.field_a.readUnsignedByte(true);
+              BufferedRandomAccessFile.field_l = IntroAnimationDecoder.field_a.readUnsignedByte(true);
               AgeValidator.field_m = gg.field_b;
               if (fa.field_b.getCredentialKind((byte) 45) == LabeledWidgetContainer.field_M) {
                 NameSuggestionsPanel.field_J.rememberLoginMethod(RichTextLayout.c(-14047), 4096);
@@ -208,7 +208,7 @@ abstract class TextLayout {
                   GuestPlayConfirmationForm.field_B.rememberLoginMethod(RichTextLayout.c(-14047), 4096);
                 }
               }
-              fb.field_p = false;
+              CheckboxLabelPainter.field_p = false;
               if (var6 != null) {
                 MouseWheelInput.writeAppletSettingsCookie(var6, -11971, RichTextLayout.c(-14047));
               }
@@ -235,7 +235,7 @@ abstract class TextLayout {
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
                 DropTargetWidgetContainer.field_F[var8Lifetime1] = DropTargetWidgetContainer.field_F[var8Lifetime1] + 50;
               }
-              ig.field_a.setCipherSeed(DropTargetWidgetContainer.field_F, 16);
+              IntroAnimationDecoder.field_a.setCipherSeed(DropTargetWidgetContainer.field_F, 16);
               stackIn_73_0 = ArchiveSourceManager.field_d;
               return stackIn_73_0;
             }
@@ -243,33 +243,33 @@ abstract class TextLayout {
               NetworkArchiveRequest.d(param1 + 27)) {
               ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-96);
               if (7 == ArchiveSourceManager.field_d &&
-                !fb.field_p) {
-                fb.field_p = true;
+                !CheckboxLabelPainter.field_p) {
+                CheckboxLabelPainter.field_p = true;
                 stackIn_86_0 = -1;
                 return stackIn_86_0;
               }
               if (ArchiveSourceManager.field_d == 7) {
                 ArchiveSourceManager.field_d = 3;
               }
-              MusicPatch.field_p = ig.field_a.readString(false);
-              fb.field_p = false;
+              MusicPatch.field_p = IntroAnimationDecoder.field_a.readString(false);
+              CheckboxLabelPainter.field_p = false;
               stackIn_84_0 = ArchiveSourceManager.field_d;
               return stackIn_84_0;
             }
             if (DelegatingCanvas.field_b == null) {
-              if (fb.field_p) {
+              if (CheckboxLabelPainter.field_p) {
                 if (vl.b(-92) <= 30000L) {
                   MusicPatch.field_p = ArchiveLoadStep.field_h;
                 } else {
                   MusicPatch.field_p = NetworkGameClient.field_t;
                 }
-                fb.field_p = false;
+                CheckboxLabelPainter.field_p = false;
                 stackIn_93_0 = 3;
                 return stackIn_93_0;
               }
               var6_intLifetime2 = nj.field_a;
               nj.field_a = SingleChildWidgetContainer.field_y;
-              fb.field_p = true;
+              CheckboxLabelPainter.field_p = true;
               SingleChildWidgetContainer.field_y = var6_intLifetime2;
             }
             stackIn_96_0 = -1;

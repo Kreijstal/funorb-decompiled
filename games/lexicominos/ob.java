@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ob extends bl {
+final class ob extends DisplayModeController {
     static RgbSprite field_e;
     static String[] field_f;
     static boolean field_c;

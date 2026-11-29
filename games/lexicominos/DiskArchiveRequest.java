@@ -54,7 +54,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         var8 = Lexicominos.field_L ? 1 : 0;
         try {
           if (param0 == null) {
-            stackIn_3_0 = wh.field_a;
+            stackIn_3_0 = NineSliceFrame.field_a;
             return stackIn_3_0;
           }
           var3_int = param0.length();
@@ -92,10 +92,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
               stackIn_21_0 = HorizontalFrameRenderer.field_a;
               return stackIn_21_0;
             }
-            stackIn_16_0 = wh.field_a;
+            stackIn_16_0 = NineSliceFrame.field_a;
             return stackIn_16_0;
           }
-          stackIn_11_0 = wh.field_a;
+          stackIn_11_0 = NineSliceFrame.field_a;
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

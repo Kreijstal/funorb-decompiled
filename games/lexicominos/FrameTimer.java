@@ -7,7 +7,7 @@ abstract class FrameTimer {
 
     abstract long getDelayMillis(int param0);
 
-    final static String a(String param0, String param1, boolean param2, String param3) {
+    final static String replaceTextOccurrences(String param0, String param1, boolean param2, String param3) {
         String stackIn_7_0 = null;
         String stackIn_13_0 = null;
         int var4 = 0;
@@ -49,9 +49,9 @@ abstract class FrameTimer {
         return stackIn_13_0;
     }
 
-    public static void a(int param0) {
+    public static void clearScoreFontReference(int param0) {
         if (param0 != 255) {
-          FrameTimer.a((String) null, (String) null, true, (String) null);
+          FrameTimer.replaceTextOccurrences((String) null, (String) null, true, (String) null);
           field_a = null;
           return;
         }
@@ -62,7 +62,7 @@ abstract class FrameTimer {
 
     abstract void resetTiming(byte param0);
 
-    final static TriangleMesh a(BitPacketBuffer param0, int param1) {
+    final static TriangleMesh decodeStartupLogoMesh(BitPacketBuffer param0, int param1) {
         TriangleMesh stackIn_5_0 = null;
         TriangleMesh stackIn_29_0 = null;
         RuntimeException stackIn_32_0 = null;
@@ -93,32 +93,32 @@ abstract class FrameTimer {
           var4 = MidiPcmStream.readBooleanBit(true, param0) ? 1 : 0;
           var5 = new TriangleMesh();
           var5.field_w = (short)param0.readBits(16, 26527);
-          var5.field_h = hi.a(param0, (byte) -94, 16, var5.field_h);
-          var5.field_I = hi.a(param0, (byte) -70, 16, var5.field_I);
-          var5.field_g = hi.a(param0, (byte) -83, 16, var5.field_g);
+          var5.field_h = GameOverlayRenderer.readPackedShortArray(param0, (byte) -94, 16, var5.field_h);
+          var5.field_I = GameOverlayRenderer.readPackedShortArray(param0, (byte) -70, 16, var5.field_I);
+          var5.field_g = GameOverlayRenderer.readPackedShortArray(param0, (byte) -83, 16, var5.field_g);
           var5.field_H = (short)param0.readBits(16, 26527);
-          var5.field_a = hi.a(param0, (byte) -46, 16, var5.field_a);
-          var5.field_k = hi.a(param0, (byte) -41, 16, var5.field_k);
-          var5.field_B = hi.a(param0, (byte) -114, 16, var5.field_B);
+          var5.field_a = GameOverlayRenderer.readPackedShortArray(param0, (byte) -46, 16, var5.field_a);
+          var5.field_k = GameOverlayRenderer.readPackedShortArray(param0, (byte) -41, 16, var5.field_k);
+          var5.field_B = GameOverlayRenderer.readPackedShortArray(param0, (byte) -114, 16, var5.field_B);
           if (var3 != 0) {
             var5.field_A = (short)param0.readBits(16, 26527);
-            var5.field_z = hi.a(param0, (byte) -87, 16, var5.field_z);
-            var5.field_b = hi.a(param0, (byte) -97, 16, var5.field_b);
-            var5.field_c = hi.a(param0, (byte) -42, 16, var5.field_c);
-            var5.field_j = hi.a(param0, (byte) -52, 16, var5.field_j);
-            var5.field_K = hi.a(param0, (byte) -35, 16, var5.field_K);
-            var5.field_E = hi.a(param0, (byte) -98, 16, var5.field_E);
+            var5.field_z = GameOverlayRenderer.readPackedShortArray(param0, (byte) -87, 16, var5.field_z);
+            var5.field_b = GameOverlayRenderer.readPackedShortArray(param0, (byte) -97, 16, var5.field_b);
+            var5.field_c = GameOverlayRenderer.readPackedShortArray(param0, (byte) -42, 16, var5.field_c);
+            var5.field_j = GameOverlayRenderer.readPackedShortArray(param0, (byte) -52, 16, var5.field_j);
+            var5.field_K = GameOverlayRenderer.readPackedShortArray(param0, (byte) -35, 16, var5.field_K);
+            var5.field_E = GameOverlayRenderer.readPackedShortArray(param0, (byte) -98, 16, var5.field_E);
           }
           if (var4 != 0) {
             param0.readBits(16, 26527);
-            var5.field_d = hi.a(param0, (byte) -70, 16, var5.field_d);
-            var5.field_s = hi.a(param0, (byte) -96, 16, var5.field_s);
-            var5.field_e = hi.a(param0, (byte) -128, 16, var5.field_e);
-            var5.field_x = hi.a(param0, (byte) -127, 16, var5.field_x);
-            var5.field_P = hi.a(param0, (byte) -124, 16, var5.field_P);
+            var5.field_d = GameOverlayRenderer.readPackedShortArray(param0, (byte) -70, 16, var5.field_d);
+            var5.field_s = GameOverlayRenderer.readPackedShortArray(param0, (byte) -96, 16, var5.field_s);
+            var5.field_e = GameOverlayRenderer.readPackedShortArray(param0, (byte) -128, 16, var5.field_e);
+            var5.field_x = GameOverlayRenderer.readPackedShortArray(param0, (byte) -127, 16, var5.field_x);
+            var5.field_P = GameOverlayRenderer.readPackedShortArray(param0, (byte) -124, 16, var5.field_P);
           }
           if (MidiPcmStream.readBooleanBit(true, param0)) {
-            var5.field_q = hi.a(param0, (byte) -77, 16, var5.field_q);
+            var5.field_q = GameOverlayRenderer.readPackedShortArray(param0, (byte) -77, 16, var5.field_q);
           }
           if (MidiPcmStream.readBooleanBit(true, param0)) {
             var5.field_J = NodeHashTableIterator.readPackedByteArray(0, param0, 16, var5.field_J);

@@ -5,7 +5,7 @@ final class GamePacketLengthTable {
     static RgbSprite[] field_e;
     static String field_a;
     static int[] field_f;
-    static wh field_c;
+    static NineSliceFrame field_c;
     static String field_d;
     static boolean field_b;
 
@@ -33,13 +33,13 @@ final class GamePacketLengthTable {
           if (InteractiveWidget.field_y != null) {
             try {
               InteractiveWidget.field_y.seek((byte) 40, 0L);
-              InteractiveWidget.field_y.write(ig.field_a.position, ig.field_a.payload, 24, -31593);
+              InteractiveWidget.field_y.write(IntroAnimationDecoder.field_a.position, IntroAnimationDecoder.field_a.payload, 24, -31593);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (Exception) (Object) decompiledCaughtException;
             }
           }
-          ig.field_a.position = ig.field_a.position + 24;
+          IntroAnimationDecoder.field_a.position = IntroAnimationDecoder.field_a.position + 24;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {

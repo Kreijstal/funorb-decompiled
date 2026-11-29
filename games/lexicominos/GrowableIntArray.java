@@ -60,7 +60,7 @@ final class GrowableIntArray {
         this.field_f = this.field_f - 1;
     }
 
-    final static void a(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, wh param6, int param7, BitmapFont param8, wh param9, int param10, int param11, int param12, int param13, int param14, int param15, wh param16, int param17, int param18, int param19, int param20) {
+    final static void a(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, NineSliceFrame param6, int param7, BitmapFont param8, NineSliceFrame param9, int param10, int param11, int param12, int param13, int param14, int param15, NineSliceFrame param16, int param17, int param18, int param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -82,7 +82,7 @@ final class GrowableIntArray {
           DialogMessagePane.a(-5094, param20, param10, param15, param2);
           Lexicominos.setOverlayCenter(param7, param12 ^ 102, param18);
           PendingPayloadRequest.configureMenuFrameStyles(param6, param11, param16, param13, -109, param4);
-          ByteArrayPoolSupport.a(param14, (byte) 126, param1, param9);
+          ByteArrayPoolSupport.configureChoicePopupFrame(param14, (byte) 126, param1, param9);
           FieldValidationState.setInterfaceThemeColors(param12 - 72, param3, param17, param19);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

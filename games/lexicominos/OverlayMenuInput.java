@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lb {
+final class OverlayMenuInput {
     static String field_a;
     static String field_b;
 
-    final static int b(int param0) {
+    final static int pollOverlayMenuSelection(int param0) {
         int stackIn_31_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -56,7 +56,7 @@ final class lb {
             var4 = -CachedArchiveSource.field_x + rf.correctedCurrentTimeMillis(0);
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {
-              id.a(5, true, (byte) 115);
+              GradientPanelPainter.showGameOverlay(5, true, (byte) 115);
               var3 = 2;
             }
           }

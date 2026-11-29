@@ -92,7 +92,7 @@ final class LitMeshRenderer {
           var65 = new int[param7.field_A];
           var63 = SocketArchiveNetworkClient.field_q;
           var62 = MouseWheelInput.field_b;
-          var64 = wh.field_e;
+          var64 = NineSliceFrame.field_e;
           for (var13 = 0; var13 < param7.field_A; var13++) {
             var14 = param2 * var62[var13] + (var63[var13] * param1 + var64[var13] * param5) >> 8;
             if (var14 < 0) {
@@ -175,7 +175,7 @@ final class LitMeshRenderer {
               var32 = var30 & 65280;
               var33 = (16711773 & var32 * var28) >>> 8 | (-16711764 & var31 * var28) >>> 8;
               var33 = var33 + 65793 * var29;
-              qg.a((var33 & 16711422) >> 1, var22, var25, var24, var27, -74, var26, var23);
+              MeshDepthBuckets.drawHalfBlendedFlatTriangle((var33 & 16711422) >> 1, var22, var25, var24, var27, -74, var26, var23);
             } else {
               var28 = var55[var18];
               var29 = var55[var19];

@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fe implements WidgetRenderer {
-    final static void a(RgbSprite[] param0, int param1, int param2, int param3, int param4, int param5) {
+final class GradientCheckboxPainter implements WidgetRenderer {
+    final static void drawTintedHorizontalThreeSlice(RgbSprite[] param0, int param1, int param2, int param3, int param4, int param5) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -60,7 +60,7 @@ final class fe implements WidgetRenderer {
         try {
           var6_int = param1 + param3.field_t;
           var7 = param3.field_o + param0;
-          RadialSelectorWidget.a(true, param3.field_j, var7, param3.field_v, var6_int);
+          RadialSelectorWidget.drawVerticalGrayGradientPanel(true, param3.field_j, var7, param3.field_v, var6_int);
           var8 = BufferedRandomAccessFile.field_b[1];
           if (param3 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param3)).field_C) {

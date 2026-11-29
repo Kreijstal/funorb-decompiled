@@ -216,9 +216,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         Object var6 = null;
         try {
           var2_long = rf.correctedCurrentTimeMillis(param0 - 1);
-          var4 = f.field_i[qg.field_c];
-          f.field_i[qg.field_c] = var2_long;
-          qg.field_c = 31 & qg.field_c + param0;
+          var4 = f.field_i[MeshDepthBuckets.field_c];
+          f.field_i[MeshDepthBuckets.field_c] = var2_long;
+          MeshDepthBuckets.field_c = 31 & MeshDepthBuckets.field_c + param0;
           if (var4 != 0L &&
             var4 < var2_long) {
             var6_int = (int)(var2_long - var4);
@@ -676,9 +676,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 IntrusiveNodeHashTable.recordMaximumHeapMegabytes((byte) 114);
                 this.f(467);
-                v.field_B = AccountRegistrationPanel.a(bk.field_d, (byte) 99, AccountCreationResultPanel.field_sb, (java.awt.Component) ((Object) CachedArchiveSource.field_y));
+                TintedButtonPainter.field_B = AccountRegistrationPanel.a(bk.field_d, (byte) 99, AccountCreationResultPanel.field_sb, (java.awt.Component) ((Object) CachedArchiveSource.field_y));
                 this.initializeClient(false);
-                SecondaryNodeDeque.field_a = v.c(65476);
+                SecondaryNodeDeque.field_a = TintedButtonPainter.createFrameClock(65476);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (rf.field_a != 0L) {

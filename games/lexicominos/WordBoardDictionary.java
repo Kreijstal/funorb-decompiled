@@ -28,7 +28,7 @@ final class WordBoardDictionary {
         RuntimeException var1_ref = null;
         var5 = Lexicominos.field_L ? 1 : 0;
         try {
-          var6 = qg.field_b;
+          var6 = MeshDepthBuckets.field_b;
           var1 = var6;
           var2 = 0;
           var4 = -47 / ((param0 - 44) / 52);

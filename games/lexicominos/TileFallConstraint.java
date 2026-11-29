@@ -10,7 +10,7 @@ final class TileFallConstraint extends IntrusiveNode {
     static BinaryBitmapFont field_h;
 
     final static void finishOfflineStartup(int param0) {
-        if (!qg.field_d) {
+        if (!MeshDepthBuckets.field_d) {
           throw new IllegalStateException();
         }
         if (param0 == 14891) {

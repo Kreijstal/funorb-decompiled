@@ -772,7 +772,7 @@ final class MidiPcmStream extends PcmStream {
           if (param0 != 0) {
             return;
           }
-          var27 = ig.field_a;
+          var27 = IntroAnimationDecoder.field_a;
           var28 = var27;
           var2 = var28.readUnsignedByte(true);
           if (var2 != 0) {

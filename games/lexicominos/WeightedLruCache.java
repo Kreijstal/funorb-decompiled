@@ -22,10 +22,10 @@ final class WeightedLruCache {
           ResourceArchive.field_e = TileDropComponent.field_h;
           ob.field_c = ResizableModalDialog.field_K;
           ResizableModalDialog.field_K = false;
-          NetworkGameClient.field_z = lj.field_a;
+          NetworkGameClient.field_z = ClientRasterPresenter.field_a;
           LoginCredentialsFactory.field_a = GameAppletShell.field_j;
           ProxyAuthenticationRequiredException.field_a = GzipDecompressor.field_b;
-          lj.field_a = 0;
+          ClientRasterPresenter.field_a = 0;
           var2 = -8 / ((param0 - 30) / 41);
         }
     }

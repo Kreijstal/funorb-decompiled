@@ -12,7 +12,7 @@ final class LocalizedGameTextLoader {
           return;
         }
         try {
-          id.a(param0, false, (byte) -36);
+          GradientPanelPainter.showGameOverlay(param0, false, (byte) -36);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "ce.D(" + param0 + ')');
         }
@@ -359,7 +359,7 @@ final class LocalizedGameTextLoader {
           }
           var2Lifetime47 = ArchiveIndex.a("_3of4", true);
           if (null != var2Lifetime47) {
-            bl.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime47);
+            DisplayModeController.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime47);
           }
           var2Lifetime48 = ArchiveIndex.a("_4of4", true);
           if (var2Lifetime48 != null) {
@@ -403,7 +403,7 @@ final class LocalizedGameTextLoader {
           }
           var2Lifetime56 = ArchiveIndex.a("xquest", true);
           if (null != var2Lifetime56) {
-            id.field_t = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime56);
+            GradientPanelPainter.field_t = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime56);
           }
           var2Lifetime57 = ArchiveIndex.a("tutorialp1_word1", true);
           if (var2Lifetime57 != null) {

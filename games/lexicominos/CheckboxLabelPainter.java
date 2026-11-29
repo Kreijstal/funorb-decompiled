@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fb implements WidgetRenderer {
+final class CheckboxLabelPainter implements WidgetRenderer {
     private int field_c;
     private int field_i;
     private int field_e;
@@ -90,14 +90,14 @@ final class fb implements WidgetRenderer {
         }
     }
 
-    final static PcmStreamMixer b(int param0) {
+    final static PcmStreamMixer getAudioMixer(int param0) {
         if (param0 != 12898) {
-          fb.b(-114);
+          CheckboxLabelPainter.getAudioMixer(-114);
         }
         return RegistrationAgreementPane.field_G;
     }
 
-    final static void a(byte param0, int param1, int param2) {
+    final static void ensureRankingRowCapacity(byte param0, int param1, int param2) {
         if (null == PayloadRequestWriter.field_d ||
           !(param2 <= PayloadRequestWriter.field_d.length)) {
           PayloadRequestWriter.field_d = new int[param2 * 2];
@@ -140,7 +140,7 @@ final class fb implements WidgetRenderer {
         TextLayout.field_d = 2147483647;
     }
 
-    fb(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    CheckboxLabelPainter(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_s = 1;
         this.field_d = 1;
         try {
@@ -199,7 +199,7 @@ final class fb implements WidgetRenderer {
         field_o[0] = 0L;
         for (var0 = 1; var0 <= 10; var0++) {
             var1 = -8 + 8 * var0;
-            field_o[var0] = qg.bitwiseXor(qg.bitwiseXor(tf.bitwiseAnd(65280L, field_j[6][6 + var1]), qg.bitwiseXor(qg.bitwiseXor(tf.bitwiseAnd(4278190080L, field_j[4][var1 + 4]), qg.bitwiseXor(qg.bitwiseXor(qg.bitwiseXor(tf.bitwiseAnd(-72057594037927936L, field_j[0][var1]), tf.bitwiseAnd(71776119061217280L, field_j[1][1 + var1])), tf.bitwiseAnd(280375465082880L, field_j[2][var1 + 2])), tf.bitwiseAnd(field_j[3][3 + var1], 1095216660480L))), tf.bitwiseAnd(field_j[5][var1 + 5], 16711680L))), tf.bitwiseAnd(255L, field_j[7][var1 + 7]));
+            field_o[var0] = MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(tf.bitwiseAnd(65280L, field_j[6][6 + var1]), MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(tf.bitwiseAnd(4278190080L, field_j[4][var1 + 4]), MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(tf.bitwiseAnd(-72057594037927936L, field_j[0][var1]), tf.bitwiseAnd(71776119061217280L, field_j[1][1 + var1])), tf.bitwiseAnd(280375465082880L, field_j[2][var1 + 2])), tf.bitwiseAnd(field_j[3][3 + var1], 1095216660480L))), tf.bitwiseAnd(field_j[5][var1 + 5], 16711680L))), tf.bitwiseAnd(255L, field_j[7][var1 + 7]));
         }
     }
 }

@@ -54,12 +54,12 @@ final class ClientCanvasRenderer {
                 HyperlinkWidgetPainter.drawLoadingFrame(param0 - 126, param2);
               } else {
                 PendingPayloadRequest.drawAccountOverlay(param1, false, param0 + 49);
-                lj.drawRasterToCanvas(0, param2, 0, (byte) -128);
+                ClientRasterPresenter.drawRasterToCanvas(0, param2, 0, (byte) -128);
               }
             } else {
               SoftwareRasterizer.clearRaster();
               FullscreenFocusCanvas.a(320, 150, 240);
-              lj.drawRasterToCanvas(0, param2, 0, (byte) -128);
+              ClientRasterPresenter.drawRasterToCanvas(0, param2, 0, (byte) -128);
             }
           } else {
             var3_int = 0;
@@ -126,12 +126,12 @@ final class ClientCanvasRenderer {
                 HyperlinkWidgetPainter.drawLoadingFrame(param0 - 126, param2);
               } else {
                 PendingPayloadRequest.drawAccountOverlay(param1, false, param0 + 49);
-                lj.drawRasterToCanvas(0, param2, 0, (byte) -128);
+                ClientRasterPresenter.drawRasterToCanvas(0, param2, 0, (byte) -128);
               }
             } else {
               SoftwareRasterizer.clearRaster();
               FullscreenFocusCanvas.a(320, 150, 240);
-              lj.drawRasterToCanvas(0, param2, 0, (byte) -128);
+              ClientRasterPresenter.drawRasterToCanvas(0, param2, 0, (byte) -128);
             }
           } else {
             var3_int = 0;

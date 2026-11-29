@@ -276,7 +276,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        v var6 = null;
+        TintedButtonPainter var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -319,9 +319,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               this.field_H = new InteractiveWidget(DebouncedFieldValidator.field_d, (WidgetEventListener) (this));
             }
           }
-          this.field_G.field_i = (WidgetRenderer) ((Object) new id(10000536));
+          this.field_G.field_i = (WidgetRenderer) ((Object) new GradientPanelPainter(10000536));
           this.field_B.field_i = (WidgetRenderer) ((Object) new di(10000536));
-          var6 = new v();
+          var6 = new TintedButtonPainter();
           this.field_N.field_i = (WidgetRenderer) ((Object) var6);
           if (this.field_E != null) {
             this.field_E.field_i = (WidgetRenderer) ((Object) var6);
@@ -331,7 +331,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_H.field_i = (WidgetRenderer) ((Object) var6);
           }
           if (null != this.field_H) {
-            this.field_H.field_q = hi.field_a;
+            this.field_H.field_q = GameOverlayRenderer.field_a;
           }
           if (!this.field_J) {
             if (!this.field_D) {
@@ -341,7 +341,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               this.field_E.field_i = (WidgetRenderer) ((Object) new HyperlinkWidgetPainter());
             }
           } else {
-            this.field_E.field_q = ig.field_d;
+            this.field_E.field_q = IntroAnimationDecoder.field_d;
           }
           this.field_o = 15;
           var7 = ResizableModalDialog.field_Q;

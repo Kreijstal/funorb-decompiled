@@ -8,7 +8,7 @@ final class AccountRequestState {
     static int field_f;
     static PendingHighScoreSubmission field_d;
     static int field_g;
-    static wh field_a;
+    static NineSliceFrame field_a;
     static RgbSprite field_c;
     static boolean field_e;
 
@@ -56,7 +56,7 @@ final class AccountRequestState {
           Random var2 = (Random) null;
           AccountRequestState.a(-45, (Random) null, 72);
         }
-        return qg.field_d;
+        return MeshDepthBuckets.field_d;
     }
 
     final static void postAwtWakeupEvent(Object param0, PlatformTaskDispatcher param1, int param2) {

@@ -5,7 +5,7 @@ final class ByteArrayPoolSupport {
     static String[] field_a;
     static int field_b;
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean hasInvalidPasswordLength(byte param0, String param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -47,7 +47,7 @@ final class ByteArrayPoolSupport {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearMouseSupportText(int param0) {
         field_a = null;
         if (param0 <= 35) {
           java.awt.Component var2 = (java.awt.Component) null;
@@ -55,11 +55,11 @@ final class ByteArrayPoolSupport {
         }
     }
 
-    final static void a(int param0, byte param1, int param2, wh param3) {
+    final static void configureChoicePopupFrame(int param0, byte param1, int param2, NineSliceFrame param3) {
         try {
-          wh.field_f = param0;
+          NineSliceFrame.field_f = param0;
           int var4_int = 10 / ((69 - param1) / 55);
-          id.field_v = param2;
+          GradientPanelPainter.field_v = param2;
           AccountRequestState.field_a = param3;
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "ph.E(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

@@ -98,7 +98,7 @@ final class QuickChatPhrase extends DualLinkNode {
         int[] var16 = null;
         var8 = Lexicominos.field_L ? 1 : 0;
         try {
-          var1 = ig.field_a;
+          var1 = IntroAnimationDecoder.field_a;
           stackIn_3_0 = var1;
           stackIn_4_1 = !(param0);
           var2 = ((BitPacketBuffer) (Object) stackIn_3_0).readUnsignedByte(stackIn_4_1);

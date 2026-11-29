@@ -79,7 +79,7 @@ final class WidgetThemeAndTooltipStyle {
           var7.field_p = 0;
           var7.setFrameSpritesForAllStates(ConfirmedEmailAvailabilityValidator.a(8947848, 4), (byte) -112);
           var7.createStateStyle(false, 1).setFrameSprites((byte) -119, ConfirmedEmailAvailabilityValidator.a(11184810, 4)).setTextColor(2236962, (byte) -86);
-          this.field_b = (WidgetRenderer) ((Object) new fb(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          this.field_b = (WidgetRenderer) ((Object) new CheckboxLabelPainter(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new ib(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new SliderWidgetPainter(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulSpriteWidgetStyle();

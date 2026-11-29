@@ -187,8 +187,8 @@ abstract class ModalDialog extends DequeWidgetContainer {
         if (param0 >= -109) {
           return (Boolean) null;
         }
-        Boolean var1 = wh.field_d;
-        wh.field_d = null;
+        Boolean var1 = NineSliceFrame.field_d;
+        NineSliceFrame.field_d = null;
         return var1;
     }
 

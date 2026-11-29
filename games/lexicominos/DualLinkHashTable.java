@@ -129,8 +129,8 @@ final class DualLinkHashTable {
                       } else {
                         stackIn_29_0 = var15 >> var7;
                       }
-                      var16 = -stackIn_29_0 + qg.field_b.length - 1;
-                      var17 = qg.field_b[var16];
+                      var16 = -stackIn_29_0 + MeshDepthBuckets.field_b.length - 1;
+                      var17 = MeshDepthBuckets.field_b[var16];
                       while (true) {
                         if (var17 >> 4 != 0) {
                           var16--;
@@ -140,14 +140,14 @@ final class DualLinkHashTable {
                             System.err.println("Out of range!");
                             break;
                           }
-                          var17 = qg.field_b[var16];
+                          var17 = MeshDepthBuckets.field_b[var16];
                           continue;
                         }
                         stackIn_40_0Lifetime1 = var16 << 4;
                         stackIn_40_1Lifetime1 = -var17;
                         var18 = stackIn_40_0Lifetime1 - stackIn_40_1Lifetime1;
                         WeightedLruCache.field_a[var18] = var8;
-                        qg.field_b[var16] = var17 + 1;
+                        MeshDepthBuckets.field_b[var16] = var17 + 1;
                         if (param1.field_N > 0 &&
                           param1.field_J != null) {
                           dupTemp$0 = param1.field_J[var8];

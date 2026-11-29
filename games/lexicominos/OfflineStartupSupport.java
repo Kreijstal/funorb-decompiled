@@ -19,7 +19,7 @@ final class OfflineStartupSupport {
     }
 
     final static void completeOfflineLoginTransition(byte param0) {
-        if (!qg.field_d) {
+        if (!MeshDepthBuckets.field_d) {
           throw new IllegalStateException();
         }
         AccountCreationResultPanel.field_tb = true;

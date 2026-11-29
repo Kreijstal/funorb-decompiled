@@ -106,7 +106,7 @@ class WidgetStyleProperties extends cf {
           if (StartupProgressRenderer.hasUniformCharacters(param1, 17)) {
             return false;
           }
-          if (ByteArrayPoolSupport.a((byte) 107, param1)) {
+          if (ByteArrayPoolSupport.hasInvalidPasswordLength((byte) 107, param1)) {
             return false;
           }
           if (param0.length() == 0) {

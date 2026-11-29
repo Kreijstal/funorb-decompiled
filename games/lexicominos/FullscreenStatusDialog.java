@@ -17,9 +17,9 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           var3 = null;
           if (DebouncedFieldValidator.field_c == param1) {
-            var3 = lb.field_a;
+            var3 = OverlayMenuInput.field_a;
           } else {
-            if (qg.field_a == param1) {
+            if (MeshDepthBuckets.field_a == param1) {
               this.field_v = this.field_v + 10;
               var3 = AccountRegistrationPanel.field_B;
               if (WidgetStateStyle.isAdaptiveCanvasResizeAvailable(-2147483648)) {
@@ -90,7 +90,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             stackIn_7_0 = PendingLookupQuery.field_i.stringWidth(param0);
             return stackIn_7_0;
           }
-          stackIn_5_0 = fb.field_m.stringWidth(param0);
+          stackIn_5_0 = CheckboxLabelPainter.field_m.stringWidth(param0);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -151,7 +151,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param2, param0);
-          var4.field_i = (WidgetRenderer) ((Object) new v());
+          var4.field_i = (WidgetRenderer) ((Object) new TintedButtonPainter());
           var5 = this.field_v - 6;
           this.field_v = this.field_v + 38;
           var4.setBounds(30, -30 + this.field_j, param1, var5, 15);

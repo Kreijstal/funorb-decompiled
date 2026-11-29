@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oe {
+final class HalfBlendTriangleRasterizer {
     static String field_b;
     static int field_a;
 
@@ -34,11 +34,11 @@ final class oe {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearChatTextReference(int param0) {
         field_b = null;
         if (param0 != 32113) {
           String[] var2 = (String[]) null;
-          oe.createAccountSuggestionsResult(65, (String[]) null);
+          HalfBlendTriangleRasterizer.createAccountSuggestionsResult(65, (String[]) null);
         }
     }
 
@@ -68,7 +68,7 @@ final class oe {
         }
     }
 
-    final static void a(byte param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void rasterizeHalfBlendedFlatTriangle(byte param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         RuntimeException stackIn_78_0 = null;
         StringBuilder stackIn_78_1 = null;
         String stackIn_79_2 = null;
@@ -108,7 +108,7 @@ final class oe {
             }
             if (param0 < 58) {
               var20 = (String) null;
-              oe.a((String) null, true);
+              HalfBlendTriangleRasterizer.printClientError((String) null, true);
             }
             var14 = param6 - param5;
             if (param5 != param8) {
@@ -266,8 +266,8 @@ final class oe {
         }
     }
 
-    final static void a(String param0, boolean param1) {
-        System.out.println("Error: " + FrameTimer.a("%0a", param0, param1, "\n"));
+    final static void printClientError(String param0, boolean param1) {
+        System.out.println("Error: " + FrameTimer.replaceTextOccurrences("%0a", param0, param1, "\n"));
     }
 
     static {

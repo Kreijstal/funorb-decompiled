@@ -60,7 +60,7 @@ final class SocialUpdateHandler {
         String var4_ref_StringLifetime1;
         var8 = Lexicominos.field_L ? 1 : 0;
         try {
-          var1 = ig.field_a;
+          var1 = IntroAnimationDecoder.field_a;
           var2 = var1.readUnsignedByte(true);
           if (var2 == 0) {
             if (null == ValidatedTextField.field_P) {
@@ -114,7 +114,7 @@ final class SocialUpdateHandler {
               var3 = var1.readString(false);
               IterableNodeHashTable.field_b = ((String) (var3)).intern();
               var4 = var1.readUnsignedByte(true);
-              wh.a(var4, (byte) 63);
+              NineSliceFrame.applyPackedSocialOptions(var4, (byte) 63);
               return;
             }
             HyperlinkWidgetPainter.reportClientError("F1: " + StandardContentDialog.h(-124), (Throwable) null, param0 ^ 14);
@@ -126,7 +126,7 @@ final class SocialUpdateHandler {
           }
           if (null == AlternateBase37LoginCredentials.field_n) {
             AlternateBase37LoginCredentials.field_n = new DualLinkHashTable(128);
-            ad.field_c = 0;
+            LogoRotationTransform.field_c = 0;
           }
           var3Lifetime1 = var1.readString(false);
           if (((String) (var3Lifetime1)).equals("")) {
@@ -144,8 +144,8 @@ final class SocialUpdateHandler {
           if (var6 == null) {
             var6 = new SocialContactEntry();
             AlternateBase37LoginCredentials.field_n.put(var6, (long)ProxyAuthenticationRequiredException.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) -48).hashCode(), (byte) 64);
-            fieldTemp$0 = ad.field_c;
-            ad.field_c = ad.field_c + 1;
+            fieldTemp$0 = LogoRotationTransform.field_c;
+            LogoRotationTransform.field_c = LogoRotationTransform.field_c + 1;
             var6.field_hb = fieldTemp$0;
             SecondaryNodeDequeIterator.field_e.addLast(105, var6);
           }
@@ -157,7 +157,7 @@ final class SocialUpdateHandler {
           var6.unlink((byte) -117);
           var7 = (SocialContactEntry) (SecondaryNodeDequeIterator.field_e.beginForward(true));
           while (var7 != null) {
-            if (bl.a((byte) 111, var7, var6)) {
+            if (DisplayModeController.contactSortsAfter((byte) 111, var7, var6)) {
               var7 = (SocialContactEntry) (SecondaryNodeDequeIterator.field_e.nextForward(2));
               if (var8 == 0) {
                 continue;

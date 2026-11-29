@@ -143,7 +143,7 @@ final class EmailLocalPartValidator {
         if (param0 != -55) {
           return (QuickChatParameterType[]) null;
         }
-        return new QuickChatParameterType[]{StrongCacheEntry.field_w, IndexedSpriteState.field_d, NanoFrameTimer.field_n, PendingAchievementSubmission.field_l, NanoFrameTimer.field_d, HyperlinkWidgetPainter.field_c, TextLineMetrics.field_b, ValidationStatusWidget.field_R, ByteStorage.field_b, DualLinkHashTable.field_c, UiWidget.field_n, WordTileAnimation.field_m, fb.field_l, GameAppletShell.field_d};
+        return new QuickChatParameterType[]{StrongCacheEntry.field_w, IndexedSpriteState.field_d, NanoFrameTimer.field_n, PendingAchievementSubmission.field_l, NanoFrameTimer.field_d, HyperlinkWidgetPainter.field_c, TextLineMetrics.field_b, ValidationStatusWidget.field_R, ByteStorage.field_b, DualLinkHashTable.field_c, UiWidget.field_n, WordTileAnimation.field_m, CheckboxLabelPainter.field_l, GameAppletShell.field_d};
     }
 
     static {

@@ -73,7 +73,7 @@ final class AccountServiceResult {
           }
           var8 = param3;
           BitPacketBuffer.updateOptionLists((byte) 85, var8);
-          WidgetStateStyle.field_k = oe.createAccountSuggestionsResult(-118, param3);
+          WidgetStateStyle.field_k = HalfBlendTriangleRasterizer.createAccountSuggestionsResult(-118, param3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -104,9 +104,9 @@ final class AccountServiceResult {
         RuntimeException var1 = null;
         var4 = Lexicominos.field_L ? 1 : 0;
         try {
-          var1_int = qg.field_b[param0];
-          for (var2 = 1; qg.field_b.length > var2; var2++) {
-            var3 = qg.field_b[var2];
+          var1_int = MeshDepthBuckets.field_b[param0];
+          for (var2 = 1; MeshDepthBuckets.field_b.length > var2; var2++) {
+            var3 = MeshDepthBuckets.field_b[var2];
             ArrayBlockSupport.copyIntRange(WeightedLruCache.field_a, var2 << 4, WeightedLruCache.field_a, var1_int, var3);
             var1_int = var1_int + var3;
           }

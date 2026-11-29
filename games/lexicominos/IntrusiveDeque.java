@@ -9,7 +9,7 @@ final class IntrusiveDeque {
         try {
           int var4_int = 88 % ((35 - param2) / 55);
           DequeWidgetContainer.field_x = param0;
-          fb.field_m = param1;
+          CheckboxLabelPainter.field_m = param1;
           PendingLookupQuery.field_i = param3;
           Lexicominos.setOverlayCenter(SoftwareRasterizer.field_f / 2, 67, SoftwareRasterizer.field_a / 2);
           DialogMessagePane.a(-5094, param1.field_t, param1.field_t + param1.field_G, param3.field_t, param3.field_G + param3.field_t);

@@ -20,7 +20,7 @@ final class FullscreenNoticeType {
           if (param3 != 20) {
             FullscreenNoticeType.clearStaticReferences(-29);
           }
-          if (DequeWidgetContainer.a(param2, param1, (byte) 125, param0)) {
+          if (DequeWidgetContainer.decodeArchivedSpriteSheet(param2, param1, (byte) 125, param0)) {
             stackIn_6_0 = LoginPanel.a((byte) 108);
             return stackIn_6_0;
           }

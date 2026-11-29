@@ -144,7 +144,7 @@ final class ChatMessage {
         this.field_i = PcmOutputWorker.field_g;
         this.field_f = LabeledWidgetContainer.field_P;
         this.field_j = GzipDecompressor.field_c;
-        this.field_h = oe.field_b;
+        this.field_h = HalfBlendTriangleRasterizer.field_b;
         this.field_e = tf.field_a;
     }
 

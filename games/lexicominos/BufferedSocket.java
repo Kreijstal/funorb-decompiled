@@ -95,7 +95,7 @@ final class BufferedSocket implements Runnable {
         int var11Lifetime1;
         var12 = Lexicominos.field_L ? 1 : 0;
         try {
-          var13 = ig.field_a;
+          var13 = IntroAnimationDecoder.field_a;
           var15 = var13;
           var2 = var15.readUnsignedByte(true);
           if (param0 <= 105) {
@@ -120,7 +120,7 @@ final class BufferedSocket implements Runnable {
             for (var6_int = 1; var4 > var6_int; var6_int++) {
               ByteArrayPoolSupport.field_a[var6_int] = var13.readString(false);
             }
-            fb.a((byte) -107, var5, var4);
+            CheckboxLabelPainter.ensureRankingRowCapacity((byte) -107, var5, var4);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               StatefulSpriteWidgetStyle.readPackedRankingRow(var15, -95);
               if (var6_intLifetime1 == 0) {
@@ -480,8 +480,8 @@ final class BufferedSocket implements Runnable {
           field_e = (String) null;
         }
         int var2 = PackedWordDictionary.getStartupProgressLabelWidth((byte) -6);
-        AccountRequestState.field_a.a(rf.field_c - id.field_v, (id.field_v << 1) + var2, var1 + (wh.field_f << 1), QuickChatPhrase.field_v - wh.field_f, -1160208572);
-        hi.b(0);
+        AccountRequestState.field_a.drawFrame(rf.field_c - GradientPanelPainter.field_v, (GradientPanelPainter.field_v << 1) + var2, var1 + (NineSliceFrame.field_f << 1), QuickChatPhrase.field_v - NineSliceFrame.field_f, -1160208572);
+        GameOverlayRenderer.drawGameOverlayChoices(0);
     }
 
     final int readSingleByte(int param0) throws IOException {

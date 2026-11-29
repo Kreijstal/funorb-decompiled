@@ -47,7 +47,7 @@ final class ChatPacketDecoder {
         BitPacketBuffer var8 = null;
         QuickChatPhrase var9 = null;
         var7 = Lexicominos.field_L ? 1 : 0;
-        var8 = ig.field_a;
+        var8 = IntroAnimationDecoder.field_a;
         var2 = var8;
         var3 = var8.readUnsignedByte(true);
         stackIn_3_0 = ((128 & var3) != param0);
@@ -80,14 +80,14 @@ final class ChatPacketDecoder {
           }
         }
         if (!param1) {
-          oe.field_b = TileDropComponent.readHuffmanCompressedText(80, -22651, var8);
+          HalfBlendTriangleRasterizer.field_b = TileDropComponent.readHuffmanCompressedText(80, -22651, var8);
           PackedWordDictionary.field_d = null;
           return new ChatMessage(param1);
         }
         var5 = var8.readUnsignedShort(-1698573656);
         try {
-          var9 = hi.field_d.getPhrase(param0 + 27467, var5);
-          oe.field_b = var9.getPreviewText(-97);
+          var9 = GameOverlayRenderer.field_d.getPhrase(param0 + 27467, var5);
+          HalfBlendTriangleRasterizer.field_b = var9.getPreviewText(-97);
           if (GzipDecompressor.field_c.equals(SliderWidgetPainter.field_c)) {
             stackIn_22_0 = null;
           } else {
@@ -99,7 +99,7 @@ final class ChatPacketDecoder {
           var6 = (Exception) (Object) decompiledCaughtException;
           HyperlinkWidgetPainter.reportClientError("CC1", (Throwable) ((Object) var6), 1);
           PackedWordDictionary.field_d = null;
-          oe.field_b = null;
+          HalfBlendTriangleRasterizer.field_b = null;
           return new ChatMessage(param1);
         }
         return new ChatMessage(param1);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wh {
+final class NineSliceFrame {
     static int field_f;
     private RgbSprite[] field_b;
     static int[] field_e;
@@ -17,7 +17,7 @@ final class wh {
         field_d = null;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void applyPackedSocialOptions(int param0, byte param1) {
         IntrusiveNode.field_a = (param0 & 52) >> 4;
         LabeledWidgetContainer.field_K = param0 >> 2 & 3;
         if (IntrusiveNode.field_a > 2) {
@@ -30,12 +30,12 @@ final class wh {
             if (param1 == 63) {
               return;
             }
-            wh.clearStaticReferences(44);
+            NineSliceFrame.clearStaticReferences(44);
             return;
           }
           MenuSelectionInput.field_b = 2;
           if (param1 != 63) {
-            wh.clearStaticReferences(44);
+            NineSliceFrame.clearStaticReferences(44);
             return;
           }
           return;
@@ -49,16 +49,16 @@ final class wh {
           if (param1 == 63) {
             return;
           }
-          wh.clearStaticReferences(44);
+          NineSliceFrame.clearStaticReferences(44);
           return;
         }
         if (param1 == 63) {
           return;
         }
-        wh.clearStaticReferences(44);
+        NineSliceFrame.clearStaticReferences(44);
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void drawFrame(int param0, int param1, int param2, int param3, int param4) {
         if (param4 == -1160208572) {
           ViewportSizingController.drawNineSlice(param3, param1, this.field_b, param2, param0, (byte) 107);
           return;
@@ -67,7 +67,7 @@ final class wh {
         ViewportSizingController.drawNineSlice(param3, param1, this.field_b, param2, param0, (byte) 107);
     }
 
-    wh(RgbSprite[] param0) {
+    NineSliceFrame(RgbSprite[] param0) {
         try {
           this.field_b = param0;
         } catch (RuntimeException runtimeException) {

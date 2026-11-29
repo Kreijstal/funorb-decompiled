@@ -49,7 +49,7 @@ class Base37LoginCredentials extends LoginCredentials {
           if (param2 != 40) {
             Base37LoginCredentials.clearStaticReferences(false);
           }
-          InteractiveWidget.f(1);
+          InteractiveWidget.initializeAccountDialogs(1);
           bk.field_c = c.field_m;
           MouseWheelInput.field_c = c.field_m;
         } catch (RuntimeException runtimeException) {

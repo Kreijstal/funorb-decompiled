@@ -95,7 +95,7 @@ final class ArchiveSourceManager {
           if (param0 != 1) {
             field_d = 66;
           }
-          var9 = ig.field_a;
+          var9 = IntroAnimationDecoder.field_a;
           var2 = var9.readUnsignedByte(true);
           if (0 == var2) {
             var3_ref_pb = (PendingLookupQuery) (PieceAxisMotion.field_h.beginForward(true));

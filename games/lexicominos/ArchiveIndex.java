@@ -180,7 +180,7 @@ final class ArchiveIndex {
           if (param0) {
             this.field_m = (int[]) null;
           }
-          var17 = new PacketBuffer(qk.decompressArchiveContainer(-121, param1));
+          var17 = new PacketBuffer(ArchiveContainerDecoder.decompressArchiveContainer(-121, param1));
           stackIn_5_0 = var17;
           stackIn_6_1 = !(param0);
           var4 = ((PacketBuffer) (Object) stackIn_5_0).readUnsignedByte(stackIn_6_1);
@@ -355,7 +355,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_i = oe.computeCrc32Prefix(101, param0, param0.length);
+          this.field_i = HalfBlendTriangleRasterizer.computeCrc32Prefix(101, param0, param0.length);
           if (param1 != this.field_i) {
             throw new RuntimeException();
           }

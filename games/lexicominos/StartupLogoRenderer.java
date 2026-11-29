@@ -8,13 +8,13 @@ final class StartupLogoRenderer {
     static String field_a;
 
     final static void configurePopupFrame(RgbSprite[] param0, int param1, byte param2, int param3) {
-        AccountRequestState.field_a = new wh(param0);
-        wh.field_f = param3;
+        AccountRequestState.field_a = new NineSliceFrame(param0);
+        NineSliceFrame.field_f = param3;
         if (param2 != -105) {
           return;
         }
         try {
-          id.field_v = param1;
+          GradientPanelPainter.field_v = param1;
           BufferedSocket.f(72);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "rg.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
@@ -108,7 +108,7 @@ final class StartupLogoRenderer {
           var6Lifetime1 = PendingIntArrayQuery.field_k << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = LoginMethod.sampleFixedPointSine(var6Lifetime1, (byte) 30) >> 8;
-          var9Lifetime1 = DequeWidgetContainer.a(-95, var6Lifetime1) >> 8;
+          var9Lifetime1 = DequeWidgetContainer.sampleFixedPointCosine(-95, var6Lifetime1) >> 8;
           if (-1 != bk.field_b &&
             ResourceArchive.field_e != -1) {
             var8Lifetime1 = -ResourceArchive.field_e + 240;

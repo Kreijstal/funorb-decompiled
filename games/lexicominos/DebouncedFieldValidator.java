@@ -155,7 +155,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (param3 != -82) {
             field_f = (String) null;
           }
-          WhirlpoolHasher.a(-1, -1);
+          WhirlpoolHasher.flushGameSocketWrites(-1, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

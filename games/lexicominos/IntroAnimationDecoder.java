@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ig {
+final class IntroAnimationDecoder {
     static String field_d;
     static String[] field_c;
     static int field_b;
@@ -14,7 +14,7 @@ final class ig {
         field_d = null;
     }
 
-    final static IndexedSprite[] a(byte[] param0, int param1) {
+    final static IndexedSprite[] decodeIntroAnimationFrames(byte[] param0, int param1) {
         int var6 = 0;
         byte[] dupTemp$0 = null;
         IndexedSprite[] stackIn_23_0 = null;

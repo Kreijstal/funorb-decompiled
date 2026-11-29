@@ -12,7 +12,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
     int field_F;
     static TriangleMesh[] field_J;
 
-    final static void a(boolean param0, int param1, int param2, int param3, int param4) {
+    final static void drawVerticalGrayGradientPanel(boolean param0, int param1, int param2, int param3, int param4) {
         int var7 = 0;
         int var5_int = 0;
         RuntimeException var5 = null;
@@ -51,7 +51,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    final static boolean i(int param0) {
+    final static boolean isReconnectFlowActive(int param0) {
         if (param0 != 0) {
           return true;
         }

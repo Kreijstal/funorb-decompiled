@@ -123,20 +123,20 @@ final class EmailFormatValidator extends TextFieldValidator {
           }
           try {
             if (StrongCacheEntry.field_t == param0) {
-              lj.field_b = ArchiveLoadStep.field_g.requestDirectSocket(MusicPatchEnvelope.field_i, (byte) 121, CoverageFontBuilder.field_d);
+              ClientRasterPresenter.field_b = ArchiveLoadStep.field_g.requestDirectSocket(MusicPatchEnvelope.field_i, (byte) 121, CoverageFontBuilder.field_d);
               StrongCacheEntry.field_t = StrongCacheEntry.field_t + 1;
             }
             if (StrongCacheEntry.field_t == 1) {
-              if (lj.field_b.status == 2) {
+              if (ClientRasterPresenter.field_b.status == 2) {
                 stackIn_13_0 = DualLinkNode.handleAccountServiceConnectionFailure(-51, -1);
                 return stackIn_13_0;
               }
-              if (lj.field_b.status == 1) {
+              if (ClientRasterPresenter.field_b.status == 1) {
                 StrongCacheEntry.field_t = StrongCacheEntry.field_t + 1;
               }
             }
             if (StrongCacheEntry.field_t == 2) {
-              ContentTransitionDialog.field_X = new BufferedSocket((java.net.Socket) (lj.field_b.result), ArchiveLoadStep.field_g);
+              ContentTransitionDialog.field_X = new BufferedSocket((java.net.Socket) (ClientRasterPresenter.field_b.result), ArchiveLoadStep.field_g);
               var2 = new PacketBuffer(13);
               LoginIdentifier.writeAccountServiceHandshakeHeader((byte) -48, AccountTextSupport.field_e, var2, WordBoard.field_q, ChatPacketDecoder.field_b);
               var2.writeByte(15, ~param0);
@@ -165,7 +165,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               return stackIn_31_0;
             }
             LoginCredentials.field_b.attachSocket(Lexicominos.field_E, param0 - 110, ContentTransitionDialog.field_X);
-            lj.field_b = null;
+            ClientRasterPresenter.field_b = null;
             ContentTransitionDialog.field_X = null;
             StrongCacheEntry.field_t = 0;
             stackIn_29_0 = 0;

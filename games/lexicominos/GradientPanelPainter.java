@@ -1,24 +1,24 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class id extends DefaultTextWidgetRenderer {
+class GradientPanelPainter extends DefaultTextWidgetRenderer {
     static WordBoardDictionary[] field_w;
     static int field_v;
     static String field_u;
     static String field_t;
 
-    id(BitmapFont param0, int param1) {
+    GradientPanelPainter(BitmapFont param0, int param1) {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.field_E, -1, 2147483647, false);
     }
 
-    id(int param0) {
+    GradientPanelPainter(int param0) {
         this(ResizableModalDialog.field_Q, param0);
     }
 
     public final void paintWidget(int param0, int param1, boolean param2, UiWidget param3, int param4) {
         try {
           if (param2) {
-            RadialSelectorWidget.a(true, param3.field_j, param3.field_o + param0, param3.field_v, param1 + param3.field_t);
+            RadialSelectorWidget.drawVerticalGrayGradientPanel(true, param3.field_j, param3.field_o + param0, param3.field_v, param1 + param3.field_t);
           }
           super.paintWidget(param0, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {
@@ -26,7 +26,7 @@ class id extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, boolean param1, byte param2) {
+    final static void showGameOverlay(int param0, boolean param1, byte param2) {
         int stackIn_29_0 = 0;
         int stackIn_32_0 = 0;
         String[] stackIn_39_0 = null;
@@ -113,7 +113,7 @@ class id extends DefaultTextWidgetRenderer {
               if (jh.field_a.privilegedTasksEnabled) {
                 var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, PendingLookupQuery.field_i, (byte) 91, GameAppletShell.field_m, DequeWidgetContainer.field_x);
               } else {
-                var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, PendingLookupQuery.field_i, (byte) 91, lb.field_a, DequeWidgetContainer.field_x);
+                var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, PendingLookupQuery.field_i, (byte) 91, OverlayMenuInput.field_a, DequeWidgetContainer.field_x);
               }
               var4 = var3_int + 2;
               AccountTextSupport.field_a = new int[var4];
@@ -292,7 +292,7 @@ class id extends DefaultTextWidgetRenderer {
             if (AccountTextSupport.field_a[var5Lifetime2] < 0) {
               stackIn_113_1 = SocialContactEntry.field_fb;
             } else {
-              stackIn_113_1 = fb.field_g;
+              stackIn_113_1 = CheckboxLabelPainter.field_g;
             }
             ByteArrayPoolSupport.field_b = stackIn_112_0 + stackIn_113_1;
           }
@@ -312,8 +312,8 @@ class id extends DefaultTextWidgetRenderer {
               DisplayNameValidator.field_a[var5Lifetime3][0] = -jh.field_e + var9;
               DisplayNameValidator.field_a[var5Lifetime3][1] = var6Lifetime3;
               DisplayNameValidator.field_a[var5Lifetime3][2] = (jh.field_e << 1) + var8Lifetime2;
-              var6Lifetime3 = var6Lifetime3 + (fb.field_g + DisplayMode.field_l + (FullscreenFrameSupport.field_b << 1));
-              DisplayNameValidator.field_a[var5Lifetime3][3] = fb.field_g + (FullscreenFrameSupport.field_b << 1);
+              var6Lifetime3 = var6Lifetime3 + (CheckboxLabelPainter.field_g + DisplayMode.field_l + (FullscreenFrameSupport.field_b << 1));
+              DisplayNameValidator.field_a[var5Lifetime3][3] = CheckboxLabelPainter.field_g + (FullscreenFrameSupport.field_b << 1);
             }
             var5Lifetime3++;
           }

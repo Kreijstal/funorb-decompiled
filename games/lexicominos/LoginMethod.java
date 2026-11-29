@@ -18,9 +18,9 @@ final class LoginMethod {
         int var2 = 70 / ((param1 + 35) / 38);
         param0 = param0 & 8191;
         if (param0 >= 4096) {
-          return param0 < 6144 ? -v.field_w[-4096 + param0] : -v.field_w[-param0 + 8192];
+          return param0 < 6144 ? -TintedButtonPainter.field_w[-4096 + param0] : -TintedButtonPainter.field_w[-param0 + 8192];
         }
-        return param0 >= 2048 ? v.field_w[4096 - param0] : v.field_w[param0];
+        return param0 >= 2048 ? TintedButtonPainter.field_w[4096 - param0] : TintedButtonPainter.field_w[param0];
     }
 
     final boolean matchesLoginMethod(int param0, String param1) {

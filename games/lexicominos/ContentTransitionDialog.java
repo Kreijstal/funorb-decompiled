@@ -32,7 +32,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (fieldTemp$0 != this.field_S) {
             this.field_U.field_E = -((this.field_V << 8) / this.field_S) + 256;
           } else {
-            this.field_R = fb.field_f;
+            this.field_R = CheckboxLabelPainter.field_f;
             this.resizeDialog(12 + this.field_W.field_j, (byte) -91, this.field_Y, this.field_ab + 12 + this.field_W.field_v);
             this.field_U.field_E = 0;
             this.field_V = 0;
@@ -205,7 +205,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             return;
           }
           this.field_W = param1;
-          if (fb.field_f == this.field_R) {
+          if (CheckboxLabelPainter.field_f == this.field_R) {
             this.resizeDialog(this.field_W.field_j + 12, (byte) -125, this.field_Y, this.field_W.field_v + (12 + this.field_ab));
             this.field_V = 0;
             return;
