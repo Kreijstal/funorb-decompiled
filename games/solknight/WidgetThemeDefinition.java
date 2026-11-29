@@ -184,7 +184,7 @@ final class WidgetThemeDefinition {
         }
     }
 
-    final void a(byte param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawRasterLine(byte param0, int param1, int param2, int param3, int param4, int param5) {
         int var7 = 126 % ((param0 - 40) / 51);
         SoftwareRasterizer.drawLine(param3, param1, param5, param2, param4);
     }
@@ -250,8 +250,8 @@ final class WidgetThemeDefinition {
           var6.field_g = 0;
           var7 = new StatefulWidgetTheme(var4, true);
           var7.field_g = 0;
-          var7.setSharedFrameSprites((byte) -94, ArchiveIndex.a(8947848, 118));
-          var7.createStateStyle((byte) -80, 1).setFrameSprites(ArchiveIndex.a(11184810, -96), (byte) 119).withStyleColor(-128, 2236962);
+          var7.setSharedFrameSprites((byte) -94, ArchiveIndex.createSolidCenterTileSet(8947848, 118));
+          var7.createStateStyle((byte) -80, 1).setFrameSprites(ArchiveIndex.createSolidCenterTileSet(11184810, -96), (byte) 119).withStyleColor(-128, 2236962);
           this.field_r = (WidgetRenderer) ((Object) new MenuPainterAndWeaponResources(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new AccountMenuPainter(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new TextLabelFramePainter(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);

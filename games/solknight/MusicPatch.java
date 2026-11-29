@@ -111,7 +111,7 @@ final class MusicPatch extends IntrusiveNode {
               }
             }
             if (NanoFrameTimer.field_h == AccountRequestState.field_e &&
-              IntrusiveNodeHashTable.b((byte) 127)) {
+              IntrusiveNodeHashTable.readIncomingPacketLength((byte) 127)) {
               ValidationStatusIcon.field_P = AlphaWidgetContainer.field_N.readLong(10526);
               MusicPatchPcmStream.field_s = AlphaWidgetContainer.field_N.readUnsignedByte(255);
               AlphaWidgetContainer.field_N.readUnsignedByte(param5 + 255);
@@ -183,7 +183,7 @@ final class MusicPatch extends IntrusiveNode {
               return stackIn_74_0;
             }
             if (SecondaryNodeDeque.field_e == AccountRequestState.field_e &&
-              IntrusiveNodeHashTable.b((byte) 125)) {
+              IntrusiveNodeHashTable.readIncomingPacketLength((byte) 125)) {
               ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
               if (ComboAndFullscreenStatusState.field_h == 7 &&
                 !ClientClockAndMusicLoadingText.field_c) {
@@ -249,11 +249,11 @@ final class MusicPatch extends IntrusiveNode {
     final void releaseSampleIds(int param0) {
         this.field_k = null;
         if (param0 != 6890) {
-          MusicPatch.a((byte) 62);
+          MusicPatch.clearMusicPatchSupportReferences((byte) 62);
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearMusicPatchSupportReferences(byte param0) {
         field_n = null;
         field_l = null;
         if (param0 != 124) {

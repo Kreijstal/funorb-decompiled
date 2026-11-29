@@ -78,7 +78,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var10 = var15.field_r << 1;
           if (null == ValidationStatusWidget.field_Y) {
             ValidationStatusWidget.field_Y = new Sprite(var9, var10);
-            AgeValidator.a(-116, ValidationStatusWidget.field_Y);
+            AgeValidator.pushRasterTargetForSprite(-116, ValidationStatusWidget.field_Y);
             var15.drawRotatedAbout(112, 144, var15.field_q << 4, var15.field_r << 4, -this.field_N << 10, 4096);
             MidiPcmStream.popRasterState(param3 + 4096);
             ValidationStatusWidget.field_Y.drawAdditive(-var15.field_q + var5, -var15.field_r + var6, 256);
@@ -86,14 +86,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
           if (var9 > ValidationStatusWidget.field_Y.field_p) {
             ValidationStatusWidget.field_Y = new Sprite(var9, var10);
-            AgeValidator.a(-116, ValidationStatusWidget.field_Y);
+            AgeValidator.pushRasterTargetForSprite(-116, ValidationStatusWidget.field_Y);
             var15.drawRotatedAbout(112, 144, var15.field_q << 4, var15.field_r << 4, -this.field_N << 10, 4096);
             MidiPcmStream.popRasterState(param3 + 4096);
             ValidationStatusWidget.field_Y.drawAdditive(-var15.field_q + var5, -var15.field_r + var6, 256);
             return;
           }
           if (ValidationStatusWidget.field_Y.field_t >= var10) {
-            AgeValidator.a(-97, ValidationStatusWidget.field_Y);
+            AgeValidator.pushRasterTargetForSprite(-97, ValidationStatusWidget.field_Y);
             SoftwareRasterizer.clearRaster();
             var15.drawRotatedAbout(112, 144, var15.field_q << 4, var15.field_r << 4, -this.field_N << 10, 4096);
             MidiPcmStream.popRasterState(param3 + 4096);
@@ -101,7 +101,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             return;
           }
           ValidationStatusWidget.field_Y = new Sprite(var9, var10);
-          AgeValidator.a(-116, ValidationStatusWidget.field_Y);
+          AgeValidator.pushRasterTargetForSprite(-116, ValidationStatusWidget.field_Y);
           var15.drawRotatedAbout(112, 144, var15.field_q << 4, var15.field_r << 4, -this.field_N << 10, 4096);
           MidiPcmStream.popRasterState(param3 + 4096);
           ValidationStatusWidget.field_Y.drawAdditive(-var15.field_q + var5, -var15.field_r + var6, 256);
@@ -113,7 +113,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var10Lifetime1 = var16.field_r << 1;
           if (null == ValidationStatusWidget.field_Y) {
             ValidationStatusWidget.field_Y = new Sprite(var9Lifetime1, var10Lifetime1);
-            AgeValidator.a(-116, ValidationStatusWidget.field_Y);
+            AgeValidator.pushRasterTargetForSprite(-116, ValidationStatusWidget.field_Y);
             var16.drawRotatedAbout(112, 144, var16.field_q << 4, var16.field_r << 4, -this.field_N << 10, 4096);
             MidiPcmStream.popRasterState(param3 + 4096);
             ValidationStatusWidget.field_Y.drawAdditive(-var16.field_q + var5, -var16.field_r + var6, 256);
@@ -121,14 +121,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
           if (var9Lifetime1 > ValidationStatusWidget.field_Y.field_p) {
             ValidationStatusWidget.field_Y = new Sprite(var9Lifetime1, var10Lifetime1);
-            AgeValidator.a(-116, ValidationStatusWidget.field_Y);
+            AgeValidator.pushRasterTargetForSprite(-116, ValidationStatusWidget.field_Y);
             var16.drawRotatedAbout(112, 144, var16.field_q << 4, var16.field_r << 4, -this.field_N << 10, 4096);
             MidiPcmStream.popRasterState(param3 + 4096);
             ValidationStatusWidget.field_Y.drawAdditive(-var16.field_q + var5, -var16.field_r + var6, 256);
             return;
           }
           if (ValidationStatusWidget.field_Y.field_t >= var10Lifetime1) {
-            AgeValidator.a(-97, ValidationStatusWidget.field_Y);
+            AgeValidator.pushRasterTargetForSprite(-97, ValidationStatusWidget.field_Y);
             SoftwareRasterizer.clearRaster();
             var16.drawRotatedAbout(112, 144, var16.field_q << 4, var16.field_r << 4, -this.field_N << 10, 4096);
             MidiPcmStream.popRasterState(param3 + 4096);
@@ -136,7 +136,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             return;
           }
           ValidationStatusWidget.field_Y = new Sprite(var9Lifetime1, var10Lifetime1);
-          AgeValidator.a(-116, ValidationStatusWidget.field_Y);
+          AgeValidator.pushRasterTargetForSprite(-116, ValidationStatusWidget.field_Y);
           var16.drawRotatedAbout(112, 144, var16.field_q << 4, var16.field_r << 4, -this.field_N << 10, 4096);
           MidiPcmStream.popRasterState(param3 + 4096);
           ValidationStatusWidget.field_Y.drawAdditive(-var16.field_q + var5, -var16.field_r + var6, 256);

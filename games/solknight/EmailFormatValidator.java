@@ -11,7 +11,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     static Sprite field_j;
     static java.awt.Canvas field_q;
 
-    final static void d(byte param0) {
+    final static void openDisplayNameSelectionPanel(byte param0) {
         if (null != AccountAndGameInputState.field_e) {
           AccountAndGameInputState.field_e.closeDialog(true);
         }

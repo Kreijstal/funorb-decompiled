@@ -358,7 +358,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                 }
               }
             } else {
-              DebouncedFieldValidator.d(350);
+              DebouncedFieldValidator.openAccountRegistrationPanel(350);
             }
           }
           return;

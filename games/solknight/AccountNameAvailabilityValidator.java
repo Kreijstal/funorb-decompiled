@@ -11,7 +11,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         ArchiveSource.field_a = 0;
         HighscoreMenuResources.field_e = RegistrationTextAndFrameState.field_e;
         GameKeyHandler.field_b = new AccountServiceAndBytePoolSupport(2);
-        GameKeyHandler.field_b.a(param1, -1, BufferedSocket.a(BufferedSocket.field_m, PacketBuffer.field_j, param0), param0 + 121);
+        GameKeyHandler.field_b.resetSelectionMode(param1, -1, BufferedSocket.a(BufferedSocket.field_m, PacketBuffer.field_j, param0), param0 + 121);
     }
 
     final String getValidationMessage(String param0, boolean param1) {

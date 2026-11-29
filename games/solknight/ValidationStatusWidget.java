@@ -154,18 +154,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12 = var21.field_r << 1;
           if (null == this.field_W) {
             this.field_W = new Sprite(var11, var12);
-            AgeValidator.a(-94, this.field_W);
+            AgeValidator.pushRasterTargetForSprite(-94, this.field_W);
           } else {
             if (var11 > this.field_W.field_p) {
               this.field_W = new Sprite(var11, var12);
-              AgeValidator.a(-94, this.field_W);
+              AgeValidator.pushRasterTargetForSprite(-94, this.field_W);
             } else {
               if (var12 <= this.field_W.field_t) {
-                AgeValidator.a(-125, this.field_W);
+                AgeValidator.pushRasterTargetForSprite(-125, this.field_W);
                 SoftwareRasterizer.clearRaster();
               } else {
                 this.field_W = new Sprite(var11, var12);
-                AgeValidator.a(-94, this.field_W);
+                AgeValidator.pushRasterTargetForSprite(-94, this.field_W);
               }
             }
           }
@@ -204,17 +204,17 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime1 = var26.field_r << 1;
           if (null == this.field_W) {
             this.field_W = new Sprite(var11Lifetime1, var12Lifetime1);
-            AgeValidator.a(-94, this.field_W);
+            AgeValidator.pushRasterTargetForSprite(-94, this.field_W);
           } else {
             if (var11Lifetime1 > this.field_W.field_p) {
               this.field_W = new Sprite(var11Lifetime1, var12Lifetime1);
-              AgeValidator.a(-94, this.field_W);
+              AgeValidator.pushRasterTargetForSprite(-94, this.field_W);
             } else {
               if (var12Lifetime1 > this.field_W.field_t) {
                 this.field_W = new Sprite(var11Lifetime1, var12Lifetime1);
-                AgeValidator.a(-94, this.field_W);
+                AgeValidator.pushRasterTargetForSprite(-94, this.field_W);
               } else {
-                AgeValidator.a(-125, this.field_W);
+                AgeValidator.pushRasterTargetForSprite(-125, this.field_W);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -255,18 +255,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime2 = var31.field_r << 1;
           if (null == this.field_W) {
             this.field_W = new Sprite(var11Lifetime2, var12Lifetime2);
-            AgeValidator.a(-94, this.field_W);
+            AgeValidator.pushRasterTargetForSprite(-94, this.field_W);
           } else {
             if (var11Lifetime2 > this.field_W.field_p) {
               this.field_W = new Sprite(var11Lifetime2, var12Lifetime2);
-              AgeValidator.a(-94, this.field_W);
+              AgeValidator.pushRasterTargetForSprite(-94, this.field_W);
             } else {
               if (var12Lifetime2 <= this.field_W.field_t) {
-                AgeValidator.a(-125, this.field_W);
+                AgeValidator.pushRasterTargetForSprite(-125, this.field_W);
                 SoftwareRasterizer.clearRaster();
               } else {
                 this.field_W = new Sprite(var11Lifetime2, var12Lifetime2);
-                AgeValidator.a(-94, this.field_W);
+                AgeValidator.pushRasterTargetForSprite(-94, this.field_W);
               }
             }
           }
@@ -304,18 +304,18 @@ final class ValidationStatusWidget extends RichTextWidget {
         var12Lifetime3 = var36.field_r << 1;
         if (null == this.field_W) {
           this.field_W = new Sprite(var11Lifetime3, var12Lifetime3);
-          AgeValidator.a(-94, this.field_W);
+          AgeValidator.pushRasterTargetForSprite(-94, this.field_W);
         } else {
           if (var11Lifetime3 > this.field_W.field_p) {
             this.field_W = new Sprite(var11Lifetime3, var12Lifetime3);
-            AgeValidator.a(-94, this.field_W);
+            AgeValidator.pushRasterTargetForSprite(-94, this.field_W);
           } else {
             if (var12Lifetime3 <= this.field_W.field_t) {
-              AgeValidator.a(-125, this.field_W);
+              AgeValidator.pushRasterTargetForSprite(-125, this.field_W);
               SoftwareRasterizer.clearRaster();
             } else {
               this.field_W = new Sprite(var11Lifetime3, var12Lifetime3);
-              AgeValidator.a(-94, this.field_W);
+              AgeValidator.pushRasterTargetForSprite(-94, this.field_W);
             }
           }
         }
@@ -405,7 +405,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             ModalDialog.field_G[0] = param1;
           }
           if (param0 != 32) {
-            ValidationStatusWidget.a((byte) 49, 75);
+            ValidationStatusWidget.unpackServiceStatusFlags((byte) 49, 75);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -480,7 +480,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static void c(boolean param0) {
+    final static void shutdownGameClientServices(boolean param0) {
         ProxySocketConnector.d(14995);
         if (null == EmailFormatValidator.field_q) {
           ProxyAuthenticationRequiredException.clearGlobalInputListener((byte) -15);
@@ -527,7 +527,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void unpackServiceStatusFlags(byte param0, int param1) {
         RichTextLayout.field_g = (param1 & 57) >> 4;
         MusicPatchPcmStream.field_q = (15 & param1) >> 2;
         if (RichTextLayout.field_g > 2) {

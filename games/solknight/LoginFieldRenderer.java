@@ -7,7 +7,7 @@ final class LoginFieldRenderer extends InsetInputFieldRenderer {
     static String field_t;
     static int[][] field_v;
 
-    public static void f(int param0) {
+    public static void clearLoginFieldRenderingResources(int param0) {
         field_t = null;
         field_w = null;
         if (param0 == -24631) {
@@ -28,7 +28,7 @@ final class LoginFieldRenderer extends InsetInputFieldRenderer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 0) {
-            LoginFieldRenderer.f(57);
+            LoginFieldRenderer.clearLoginFieldRenderingResources(57);
           }
           stackIn_3_0 = RegistrationTextAndFrameState.repeatCharacter(param1 - 110, '*', param0.field_i.length());
           return stackIn_3_0;

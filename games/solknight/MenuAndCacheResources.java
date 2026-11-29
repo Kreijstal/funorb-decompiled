@@ -327,9 +327,9 @@ final class MenuAndCacheResources {
             var4Lifetime3++;
           }
           if (AlphaWidgetContainer.field_M == 2) {
-            DraggableWidgetContainer.field_K.a(param0, -1, -1, 125);
+            DraggableWidgetContainer.field_K.resetSelectionMode(param0, -1, -1, 125);
           } else {
-            DraggableWidgetContainer.field_K.a(param0, 0, RegistrationTextAndFrameState.a(PacketBuffer.field_j, 1691746689, BufferedSocket.field_m), 122);
+            DraggableWidgetContainer.field_K.resetSelectionMode(param0, 0, RegistrationTextAndFrameState.a(PacketBuffer.field_j, 1691746689, BufferedSocket.field_m), 122);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

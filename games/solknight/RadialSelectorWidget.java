@@ -56,7 +56,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           return;
         }
         if (param0) {
-          RadialSelectorWidget.a(-111);
+          RadialSelectorWidget.clearRadialSelectorReference(-111);
         }
         regionExit2: {
           var6 = ClientProtocolPhaseAndLevelState.field_b;
@@ -359,7 +359,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
             }
           }
           if (param0 != 63) {
-            RadialSelectorWidget.a(-63);
+            RadialSelectorWidget.clearRadialSelectorReference(-63);
           }
           stackIn_18_0 = (byte[]) (param1);
           return stackIn_18_0;
@@ -419,7 +419,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearRadialSelectorReference(int param0) {
         field_J = null;
         if (param0 != -3) {
           BitPacketBuffer var2 = (BitPacketBuffer) null;

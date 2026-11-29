@@ -177,22 +177,22 @@ final class SoundCache {
 
     final static void a(boolean param0) {
         if (ResultsAndAccountStatusState.field_e >= 10000) {
-          RichTextLayout.a(255, (byte) 89, 0);
+          RichTextLayout.recordAchievementUnlock(255, (byte) 89, 0);
         }
         if (param0) {
           field_g = true;
         }
         if (ResultsAndAccountStatusState.field_e >= 20000) {
-          RichTextLayout.a(254, (byte) 89, 1);
+          RichTextLayout.recordAchievementUnlock(254, (byte) 89, 1);
         }
         if (ResultsAndAccountStatusState.field_e >= 30000) {
-          RichTextLayout.a(253, (byte) 89, 2);
+          RichTextLayout.recordAchievementUnlock(253, (byte) 89, 2);
         }
         if (ResultsAndAccountStatusState.field_e >= 40000) {
-          RichTextLayout.a(252, (byte) 89, 3);
+          RichTextLayout.recordAchievementUnlock(252, (byte) 89, 3);
         }
         if (50000 <= ResultsAndAccountStatusState.field_e) {
-          RichTextLayout.a(251, (byte) 89, 4);
+          RichTextLayout.recordAchievementUnlock(251, (byte) 89, 4);
         }
     }
 

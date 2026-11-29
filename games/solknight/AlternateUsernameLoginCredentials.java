@@ -170,7 +170,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
             }
           }
           if (AccountRequestPhaseState.field_a == AccountRequestState.field_e &&
-            IntrusiveNodeHashTable.b((byte) 125)) {
+            IntrusiveNodeHashTable.readIncomingPacketLength((byte) 125)) {
             if (ComboAndFullscreenStatusState.field_h != 255) {
               DiskArchiveRequest.field_v = AlphaWidgetContainer.field_N.readString(15);
             } else {

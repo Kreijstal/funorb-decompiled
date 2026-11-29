@@ -55,7 +55,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    public static void e(byte param0) {
+    public static void clearAgeValidationSupportReferences(byte param0) {
         if (param0 <= -96) {
           field_j = null;
           field_k = null;
@@ -63,7 +63,7 @@ final class AgeValidator extends TextFieldValidator {
           return;
         }
         Sprite var2 = (Sprite) null;
-        AgeValidator.a(16, (Sprite) null);
+        AgeValidator.pushRasterTargetForSprite(16, (Sprite) null);
         field_j = null;
         field_k = null;
         field_l = null;
@@ -112,11 +112,11 @@ final class AgeValidator extends TextFieldValidator {
         return (LoginRetryAndKeyboardState[]) null;
     }
 
-    final static void a(int param0, Sprite param1) {
+    final static void pushRasterTargetForSprite(int param0, Sprite param1) {
         try {
           ByteArrayPoolSupport.pushRasterState((byte) 91);
           if (param0 > -91) {
-            AgeValidator.e((byte) 101);
+            AgeValidator.clearAgeValidationSupportReferences((byte) 101);
           }
           SoftwareRasterizer.setRasterBuffer(param1.field_v, param1.field_q, param1.field_r);
         } catch (RuntimeException runtimeException) {

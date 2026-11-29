@@ -8,7 +8,7 @@ final class ButtonFrameRenderer extends DefaultTextWidgetRenderer {
     private Sprite[] field_t;
     private int field_p;
 
-    public static void d(int param0) {
+    public static void clearDisplayNameChangeLabel(int param0) {
         if (param0 != -1) {
           ButtonFrameRenderer.writeQueuedClientRecords(9, 116);
           field_r = null;

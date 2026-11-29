@@ -107,7 +107,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         return var2;
     }
 
-    public static void d(boolean param0) {
+    public static void clearArchiveAndMenuResources(boolean param0) {
         field_p = null;
         if (param0) {
           SocketArchiveNetworkClient.takeFirstDecodedIndexedSprite((byte) 96);
@@ -137,7 +137,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             }
             ((PacketBuffer) (Object) stackIn_5_0).writeByte(stackIn_5_1, stackIn_6_2);
             if (param1) {
-              SocketArchiveNetworkClient.d(false);
+              SocketArchiveNetworkClient.clearArchiveAndMenuResources(false);
             }
             this.field_e.writeLong40(0L, 25576);
             this.field_r.enqueueWrite(-28748, 0, this.field_e.payload.length, this.field_e.payload);
@@ -226,7 +226,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               var2 = (NetworkArchiveRequest) (this.field_m.b(~param0));
             }
             if (param0 != 0) {
-              SocketArchiveNetworkClient.d(false);
+              SocketArchiveNetworkClient.clearArchiveAndMenuResources(false);
             }
             var2Lifetime1 = (NetworkArchiveRequest) (this.field_d.nextBackward(123));
             while (var2Lifetime1 != null) {

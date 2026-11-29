@@ -205,21 +205,21 @@ final class RichTextLayout extends TextLayout {
           ArchiveRequest.field_o = (ArchiveRequest.field_o * 9 + var1_int) / 10;
           if (1 * GameKeyHandler.field_a[7] / 10 > var3 &&
             FinalScoreAndPlayfieldState.field_k >= GameKeyHandler.field_a[7] * 1 / 10) {
-            RichTextLayout.a(250, (byte) 89, 5);
+            RichTextLayout.recordAchievementUnlock(250, (byte) 89, 5);
           }
           if (var3 < GameKeyHandler.field_a[7] * 3 / 10 &&
             FinalScoreAndPlayfieldState.field_k >= GameKeyHandler.field_a[7] * 3 / 10) {
-            RichTextLayout.a(249, (byte) 89, 6);
+            RichTextLayout.recordAchievementUnlock(249, (byte) 89, 6);
           }
           if (6 * GameKeyHandler.field_a[7] / 10 > var3 &&
             GameKeyHandler.field_a[7] * 6 / 10 <= FinalScoreAndPlayfieldState.field_k) {
-            RichTextLayout.a(248, (byte) 89, 7);
+            RichTextLayout.recordAchievementUnlock(248, (byte) 89, 7);
           }
           if (var3 < GameKeyHandler.field_a[7]) {
             if (FinalScoreAndPlayfieldState.field_k < GameKeyHandler.field_a[7]) {
               return;
             }
-            RichTextLayout.a(247, (byte) 89, 8);
+            RichTextLayout.recordAchievementUnlock(247, (byte) 89, 8);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -240,7 +240,7 @@ final class RichTextLayout extends TextLayout {
         field_i = null;
     }
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void recordAchievementUnlock(int param0, byte param1, int param2) {
         int var3 = 1 << param2;
         if ((AccountAndGameInputState.field_f & var3) != 0) {
           return;

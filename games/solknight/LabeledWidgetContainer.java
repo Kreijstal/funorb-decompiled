@@ -197,8 +197,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           if (!param0) {
             return 0;
           }
-          GameKeyHandler.field_b.a(-117, BufferedSocket.a(BufferedSocket.field_m, PacketBuffer.field_j, 0), BufferedSocket.a(StandardContentDialog.field_gb, SpriteState.field_o, 0));
-          if (GameKeyHandler.field_b.d((byte) -8)) {
+          GameKeyHandler.field_b.updatePointerSelection(-117, BufferedSocket.a(BufferedSocket.field_m, PacketBuffer.field_j, 0), BufferedSocket.a(StandardContentDialog.field_gb, SpriteState.field_o, 0));
+          if (GameKeyHandler.field_b.wasSelectionActivated((byte) -8)) {
             if (GameKeyHandler.field_b.field_f == 0) {
               stackIn_62_0 = 3;
               return stackIn_62_0;
@@ -213,8 +213,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               stackIn_81_0 = 0;
               return stackIn_81_0;
             }
-            GameKeyHandler.field_b.a(0, false);
-            if (GameKeyHandler.field_b.d((byte) -33)) {
+            GameKeyHandler.field_b.handleHorizontalSelectionKey(0, false);
+            if (GameKeyHandler.field_b.wasSelectionActivated((byte) -33)) {
               if (GameKeyHandler.field_b.field_f == 0) {
                 stackIn_72_0 = 3;
                 return stackIn_72_0;

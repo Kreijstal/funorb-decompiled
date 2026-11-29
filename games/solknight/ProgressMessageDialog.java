@@ -159,7 +159,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           LevelIntroAndArchiveRecord.a((byte) 85);
         } else {
           if (this.field_rb) {
-            MenuScreen.b(-102);
+            MenuScreen.showLoginForStoredIdentifier(-102);
           }
         }
         if (!param0) {
@@ -304,7 +304,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static void a(Archive param0, boolean param1, Archive param2, Archive param3) {
+    final static void loadSharedDialogArtwork(Archive param0, boolean param1, Archive param2, Archive param3) {
         int var11_int = 0;
         Archive stackIn_3_0 = null;
         String stackIn_3_1 = null;
@@ -382,7 +382,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           if (param1) {
             var14 = (Archive) null;
-            ProgressMessageDialog.a((Archive) null, false, (Archive) null, (Archive) null);
+            ProgressMessageDialog.loadSharedDialogArtwork((Archive) null, false, (Archive) null, (Archive) null);
           }
           var9Lifetime1 = var18.field_t;
           ByteArrayPoolSupport.pushRasterState((byte) 91);

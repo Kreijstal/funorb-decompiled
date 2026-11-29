@@ -15,7 +15,7 @@ final class AccountServiceAndBytePoolSupport {
     static String field_b;
     private int field_l;
 
-    final boolean d(byte param0) {
+    final boolean wasSelectionActivated(byte param0) {
         boolean stackIn_8_0 = false;
         if (param0 >= 0) {
           return false;
@@ -24,7 +24,7 @@ final class AccountServiceAndBytePoolSupport {
         return stackIn_8_0;
     }
 
-    final boolean e(byte param0) {
+    final boolean isIncreaseKey(byte param0) {
         if (param0 > -25) {
           return true;
         }
@@ -60,7 +60,7 @@ final class AccountServiceAndBytePoolSupport {
         return var1;
     }
 
-    final void a(int param0, boolean param1) {
+    final void handleHorizontalSelectionKey(int param0, boolean param1) {
         this.field_d = 0;
         this.field_e = 0;
         this.field_a = 0;
@@ -107,7 +107,7 @@ final class AccountServiceAndBytePoolSupport {
         }
     }
 
-    final void a(boolean param0) {
+    final void handleVerticalSelectionKey(boolean param0) {
         this.field_e = 0;
         this.field_d = 0;
         this.field_a = 0;
@@ -135,7 +135,7 @@ final class AccountServiceAndBytePoolSupport {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void updatePointerSelection(int param0, int param1, int param2) {
         if (param0 > -114) {
           AccountServiceAndBytePoolSupport.createFirstDecodedRgbSprite(54);
         }
@@ -183,16 +183,16 @@ final class AccountServiceAndBytePoolSupport {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean isPointerHeld(int param0) {
         if (param0 <= 46) {
           return false;
         }
         return 0 != this.field_l ? true : false;
     }
 
-    final void a(byte param0, int param1) {
+    final void selectItemByKeyboard(byte param0, int param1) {
         if (param0 != 111) {
-          this.c(-3);
+          this.isDecreaseKey(-3);
         }
         if (this.field_l == 0) {
           this.field_f = param1;
@@ -200,7 +200,7 @@ final class AccountServiceAndBytePoolSupport {
         }
     }
 
-    final void b(byte param0) {
+    final void recordSelectionKey(byte param0) {
         int var2 = 57 / ((param0 - 45) / 60);
         this.field_e = 0;
         this.field_a = 0;
@@ -210,7 +210,7 @@ final class AccountServiceAndBytePoolSupport {
         }
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void resetSelectionMode(boolean param0, int param1, int param2, int param3) {
         this.field_l = 0;
         this.field_k = param0 ? true : false;
         if (param3 < 119) {
@@ -223,7 +223,7 @@ final class AccountServiceAndBytePoolSupport {
         }
     }
 
-    final boolean f(int param0) {
+    final boolean hasSelectionActivationEvent(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 != 0) {
           this.field_e = 92;
@@ -232,7 +232,7 @@ final class AccountServiceAndBytePoolSupport {
         return stackIn_8_0;
     }
 
-    final boolean e(int param0) {
+    final boolean isSliderMaximumKey(int param0) {
         if (param0 != 12542) {
           this.field_h = -69;
         }
@@ -267,14 +267,14 @@ final class AccountServiceAndBytePoolSupport {
         }
     }
 
-    final boolean c(int param0) {
+    final boolean isDecreaseKey(int param0) {
         if (param0 != 0) {
           this.field_a = 110;
         }
         return 96 == this.field_a ? true : false;
     }
 
-    final boolean c(byte param0) {
+    final boolean isSliderMinimumKey(byte param0) {
         if (param0 != 11) {
           return true;
         }

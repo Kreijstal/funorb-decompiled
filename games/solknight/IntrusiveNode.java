@@ -10,7 +10,7 @@ class IntrusiveNode {
     static boolean[] field_f;
     static String field_c;
 
-    final static void a(int param0, int param1) {
+    final static void setMusicVolume(int param0, int param1) {
         MenuPainterAndWeaponResources.field_l = param0;
         if (param1 != 10) {
           IntrusiveNode.b((byte) -29);

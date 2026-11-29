@@ -76,7 +76,7 @@ abstract class MouseWheelInput {
               AlphaWidgetContainer.field_N.position = 0;
               AlphaWidgetContainer.field_O = param0[IntHashTable.field_a];
             }
-            if (!IntrusiveNodeHashTable.b((byte) 127)) {
+            if (!IntrusiveNodeHashTable.readIncomingPacketLength((byte) 127)) {
               return false;
             }
             if (MouseAndDialogRasterState.field_i == 0) {

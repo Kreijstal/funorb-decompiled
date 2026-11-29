@@ -247,12 +247,12 @@ final class BufferedCacheFile {
             LogoSpriteAndProjectionState.field_f = LogoSpriteAndProjectionState.field_f | 1 << ClientProtocolPhaseAndLevelState.field_b;
             ClientRequestAndFrameState.field_h = ClientRequestAndFrameState.field_h | 1 << ClientProtocolPhaseAndLevelState.field_b;
             var1_int = IterableNodeHashTable.countSetBits(LogoSpriteAndProjectionState.field_f & 255, 126);
-            RichTextLayout.a(246, (byte) 89, 9);
+            RichTextLayout.recordAchievementUnlock(246, (byte) 89, 9);
             if (var1_int == 4) {
-              RichTextLayout.a(245, (byte) 89, 10);
+              RichTextLayout.recordAchievementUnlock(245, (byte) 89, 10);
             }
             if (8 == var1_int) {
-              RichTextLayout.a(244, (byte) 89, 11);
+              RichTextLayout.recordAchievementUnlock(244, (byte) 89, 11);
             }
           }
           if (25 <= RichTextLayout.field_p &&
@@ -261,12 +261,12 @@ final class BufferedCacheFile {
             LogoSpriteAndProjectionState.field_f = LogoSpriteAndProjectionState.field_f | 1 << ClientProtocolPhaseAndLevelState.field_b + 8;
             ClientRequestAndFrameState.field_h = ClientRequestAndFrameState.field_h | 1 << ClientProtocolPhaseAndLevelState.field_b + 8;
             var1_intLifetime1 = IterableNodeHashTable.countSetBits(LogoSpriteAndProjectionState.field_f & 65280, 127);
-            RichTextLayout.a(243, (byte) 89, 12);
+            RichTextLayout.recordAchievementUnlock(243, (byte) 89, 12);
             if (var1_intLifetime1 == 4) {
-              RichTextLayout.a(242, (byte) 89, 13);
+              RichTextLayout.recordAchievementUnlock(242, (byte) 89, 13);
             }
             if (var1_intLifetime1 == 8) {
-              RichTextLayout.a(241, (byte) 89, 14);
+              RichTextLayout.recordAchievementUnlock(241, (byte) 89, 14);
             }
           }
           if (RichTextLayout.field_p >= 50 &&
@@ -274,7 +274,7 @@ final class BufferedCacheFile {
             ClientRequestAndFrameState.field_h = ClientRequestAndFrameState.field_h | 65536;
             LogoSpriteAndProjectionState.field_f = LogoSpriteAndProjectionState.field_f | 65536;
             NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + (SectorCacheStore.field_i >>> 11 << 16);
-            RichTextLayout.a(240, (byte) 89, 15);
+            RichTextLayout.recordAchievementUnlock(240, (byte) 89, 15);
           }
           if (RichTextLayout.field_p > ImageProducerRasterBuffer.field_m) {
             ImageProducerRasterBuffer.field_m = RichTextLayout.field_p;
@@ -304,7 +304,7 @@ final class BufferedCacheFile {
               ReconnectAndVictoryState.field_d = 255;
               if (ClientProtocolPhaseAndLevelState.field_b != 7 && (ClientProtocolPhaseAndLevelState.field_b != 2 ||
                 !(ComboAndFullscreenStatusState.field_l <= 0))) {
-                PacketBuffer.a(true, 5, -128);
+                PacketBuffer.switchMenuScreen(true, 5, -128);
                 decompiledFrameRemainder0 = false;
               }
               else {
@@ -315,7 +315,7 @@ final class BufferedCacheFile {
                   NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - 5000;
                 }
                 SoundCache.a(false);
-                PacketBuffer.a(true, 6, -128);
+                PacketBuffer.switchMenuScreen(true, 6, -128);
                 ValidationStatusWidget.a((byte) -96, 5, false);
               }
               RichTextLayout.field_p = 0;
@@ -424,14 +424,14 @@ final class BufferedCacheFile {
                 !(0 <= InsetInputFieldRenderer.field_p)) {
                 ReconnectAndVictoryState.field_d = 255;
                 if (UsernameLoginCredentials.isGuestSessionMode(507)) {
-                  PacketBuffer.a(true, 8, -128);
+                  PacketBuffer.switchMenuScreen(true, 8, -128);
                 } else {
                   AccountAndGameInputState.b(true);
                   ReconnectAndVictoryState.field_c = null;
                   if (SecondaryNodeDequeIterator.field_d != 0) {
-                    PacketBuffer.a(true, 7, -127);
+                    PacketBuffer.switchMenuScreen(true, 7, -127);
                   } else {
-                    PacketBuffer.a(true, 2, -128);
+                    PacketBuffer.switchMenuScreen(true, 2, -128);
                   }
                 }
                 stackIn_142_0 = (ComboAndFullscreenStatusState.field_l <= 0) ? 9 : 0;
@@ -600,7 +600,7 @@ final class BufferedCacheFile {
                 continue;
               }
               if (!FrameHistoryAndPlayfieldResources.field_e) {
-                PacketBuffer.a(true, 1, -128);
+                PacketBuffer.switchMenuScreen(true, 1, -128);
                 continue;
               }
               DirectByteStorage.field_d = 0;
@@ -613,7 +613,7 @@ final class BufferedCacheFile {
             -1 == MenuSelectionAndLevelParameters.currentScreenIndex &&
             MusicPatchPcmStream.field_s >= 2) {
             ReconnectAndVictoryState.field_d = 255;
-            PacketBuffer.a(false, 5, -127);
+            PacketBuffer.switchMenuScreen(false, 5, -127);
             ClientRequestAndFrameState.field_p = ClientRequestAndFrameState.field_p + 1;
             NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - 1;
             RichTextLayout.field_p = 0;
@@ -633,7 +633,7 @@ final class BufferedCacheFile {
                 AccountAndGameInputState.b(param0);
                 ReconnectAndVictoryState.field_c = null;
               }
-              PacketBuffer.a(true, 6, -127);
+              PacketBuffer.switchMenuScreen(true, 6, -127);
               ValidationStatusWidget.a((byte) -96, 5, false);
             }
             ResultsAndAccountStatusState.field_f = 0;

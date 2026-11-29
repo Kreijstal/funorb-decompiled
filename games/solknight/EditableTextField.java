@@ -41,7 +41,7 @@ class EditableTextField extends InteractiveWidget {
         if (BufferedSocket.field_h > 200) {
           var5 = (250 - BufferedSocket.field_h << 8) / 50;
         }
-        AgeValidator.a(-118, ActionLinkButton.field_J);
+        AgeValidator.pushRasterTargetForSprite(-118, ActionLinkButton.field_J);
         RasterProjectionTables.syncRasterClip();
         SoftwareRasterizer.clearRaster();
         MidiNoteMask.g(95);

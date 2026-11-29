@@ -12,35 +12,35 @@ final class MenuScreen {
     private int field_d;
     private int field_a;
 
-    private final int a(byte param0, int param1) {
+    private final int getMenuItemHeight(byte param0, int param1) {
         if (param0 >= -100) {
-          this.c(11);
+          this.processMenuInput(11);
         }
         return 37;
     }
 
-    private final int a(int param0, byte param1, int param2) {
+    private final int findMenuItemAt(int param0, byte param1, int param2) {
         int var4 = 0;
         int var5;
         int var6;
         var6 = SolKnight.field_L ? 1 : 0;
         for (var4 = 0; NetworkGameClient.field_s[this.field_d].length > var4; var4++) {
-          var5 = this.b(param1 - 225, var4);
-          if (this.b((byte) -4, var4) &&
-            this.a(var4, -3) <= param0 &&
-            param0 < this.a(var4, (byte) 55) &&
+          var5 = this.getMenuItemTopEdge(param1 - 225, var4);
+          if (this.isMenuItemSelectable((byte) -4, var4) &&
+            this.getMenuItemLeftEdge(var4, -3) <= param0 &&
+            param0 < this.getMenuItemRightEdge(var4, (byte) 55) &&
             param2 >= var5 &&
-            this.a((byte) -113, var4) + var5 > param2) {
+            this.getMenuItemHeight((byte) -113, var4) + var5 > param2) {
             return var4;
           }
         }
         if (param1 != 111) {
-          this.a(113);
+          this.drawHighscoreTable(113);
         }
         return -1;
     }
 
-    private final void a(boolean param0, int param1, int param2) {
+    private final void handleMenuItemInput(boolean param0, int param1, int param2) {
         int stackIn_40_0 = 0;
         int stackIn_46_0 = 0;
         int stackIn_151_0 = 0;
@@ -60,35 +60,35 @@ final class MenuScreen {
             if (var5 != 1) {
               if (var5 != 5) {
                 if (var5 == 16) {
-                  if (this.field_f.f(0)) {
-                    PacketBuffer.a(param0, 9, -128);
+                  if (this.field_f.hasSelectionActivationEvent(0)) {
+                    PacketBuffer.switchMenuScreen(param0, 9, -128);
                     LoginIdentifier.a(true, 14, 256);
                   }
                 } else {
                   if (var5 != 14) {
                     if (var5 == 3) {
-                      if (!(!this.field_f.f(0))) {
-                        PacketBuffer.a(param0, 4, param1 - 2774);
+                      if (!(!this.field_f.hasSelectionActivationEvent(0))) {
+                        PacketBuffer.switchMenuScreen(param0, 4, param1 - 2774);
                         MenuAndAccountFlowState.field_c = this.field_d;
                         LoginIdentifier.a(true, 14, 256);
                       }
                       break regionExit1;
                     }
                     if (6 == var5) {
-                      if (this.field_f.f(0)) {
-                        PacketBuffer.a(param0, MenuAndAccountFlowState.field_c, param1 - 2775);
+                      if (this.field_f.hasSelectionActivationEvent(0)) {
+                        PacketBuffer.switchMenuScreen(param0, MenuAndAccountFlowState.field_c, param1 - 2775);
                         LoginIdentifier.a(true, 14, 256);
                       }
                     } else {
                       if (var5 == 2) {
-                        if (!(!this.field_f.f(0))) {
-                          PacketBuffer.a(param0, 2, -127);
+                        if (!(!this.field_f.hasSelectionActivationEvent(0))) {
+                          PacketBuffer.switchMenuScreen(param0, 2, -127);
                           LoginIdentifier.a(true, 14, 256);
                         }
                         break regionExit1;
                       }
                       if (17 == var5) {
-                        if (!(!this.field_f.f(param1 ^ 2647))) {
+                        if (!(!this.field_f.hasSelectionActivationEvent(param1 ^ 2647))) {
                           if (!FrameHistoryAndPlayfieldResources.field_e) {
                             AchievementArchiveAndSessionState.field_a = AchievementArchiveAndSessionState.field_a + ImageProducerRasterBuffer.field_m * 100;
                           }
@@ -116,13 +116,13 @@ final class MenuScreen {
                             FullscreenStatusDialog.field_W[var5] = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(1280, EmailLoginCredentials.field_g, (byte) -116) - 640;
                             FullscreenStatusDialog.field_W[var5 + 1] = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(720, EmailLoginCredentials.field_g, (byte) 83);
                           }
-                          PacketBuffer.a(param0, -1, -128);
+                          PacketBuffer.switchMenuScreen(param0, -1, -128);
                           LoginIdentifier.a(true, 14, 256);
                         }
                         break regionExit1;
                       }
                       if (var5 == 18) {
-                        if (!(!this.field_f.f(0))) {
+                        if (!(!this.field_f.hasSelectionActivationEvent(0))) {
                           DirectByteStorage.field_d = 0;
                           ClientException.field_b = 0;
                           ReconnectAndVictoryState.field_d = 255;
@@ -133,13 +133,13 @@ final class MenuScreen {
                           }
                           ReconnectAndVictoryState.field_c = null;
                           if (UsernameLoginCredentials.isGuestSessionMode(507)) {
-                            PacketBuffer.a(param0, 8, -128);
+                            PacketBuffer.switchMenuScreen(param0, 8, -128);
                           } else {
                             if (SecondaryNodeDequeIterator.field_d != 0) {
-                              PacketBuffer.a(param0, 7, -127);
+                              PacketBuffer.switchMenuScreen(param0, 7, -127);
                               LoginIdentifier.a(true, 14, 256);
                             } else {
-                              PacketBuffer.a(param0, 2, -127);
+                              PacketBuffer.switchMenuScreen(param0, 2, -127);
                               LoginIdentifier.a(true, 14, 256);
                             }
                           }
@@ -148,49 +148,49 @@ final class MenuScreen {
                       }
                       if (var5 != 12) {
                         if (var5 == 13) {
-                          if (this.field_f.c((byte) 11)) {
-                            IntrusiveNode.a(0, 10);
+                          if (this.field_f.isSliderMinimumKey((byte) 11)) {
+                            IntrusiveNode.setMusicVolume(0, 10);
                           }
-                          if (this.field_f.e(12542)) {
-                            IntrusiveNode.a(256, 10);
+                          if (this.field_f.isSliderMaximumKey(12542)) {
+                            IntrusiveNode.setMusicVolume(256, 10);
                           }
-                          if (this.field_f.a(param1 ^ 2570)) {
+                          if (this.field_f.isPointerHeld(param1 ^ 2570)) {
                             var5 = 64 + (LoginCredentialType.field_a + 9);
-                            var6 = (this.a(param2, -3) + (this.a(param2, (byte) 55) - var5) >> 1) + LoginCredentialType.field_a + 8;
+                            var6 = (this.getMenuItemLeftEdge(param2, -3) + (this.getMenuItemRightEdge(param2, (byte) 55) - var5) >> 1) + LoginCredentialType.field_a + 8;
                             var7 = PacketBuffer.field_j - var6 << 2;
                             if (var7 <= 0) {
-                              IntrusiveNode.a(0, 10);
+                              IntrusiveNode.setMusicVolume(0, 10);
                             } else {
                               if (var7 < 256) {
-                                IntrusiveNode.a(var7, param1 - 2637);
+                                IntrusiveNode.setMusicVolume(var7, param1 - 2637);
                               } else {
-                                IntrusiveNode.a(256, 10);
+                                IntrusiveNode.setMusicVolume(256, 10);
                               }
                             }
                           }
-                          if (this.field_f.c(0)) {
+                          if (this.field_f.isDecreaseKey(0)) {
                             if (MenuPainterAndWeaponResources.field_l > 32) {
                               var5 = MenuPainterAndWeaponResources.field_l % 32;
                               if (var5 == 0) {
                                 var5 = 32;
                               }
-                              IntrusiveNode.a(MenuPainterAndWeaponResources.field_l - var5, 10);
+                              IntrusiveNode.setMusicVolume(MenuPainterAndWeaponResources.field_l - var5, 10);
                             } else {
-                              IntrusiveNode.a(0, param1 - 2637);
+                              IntrusiveNode.setMusicVolume(0, param1 - 2637);
                             }
                           }
-                          if (!(!this.field_f.e((byte) -72))) {
+                          if (!(!this.field_f.isIncreaseKey((byte) -72))) {
                             if (MenuPainterAndWeaponResources.field_l >= 224) {
-                              IntrusiveNode.a(256, param1 ^ 2653);
+                              IntrusiveNode.setMusicVolume(256, param1 ^ 2653);
                             } else {
                               var5 = MenuPainterAndWeaponResources.field_l % 32;
-                              IntrusiveNode.a(32 + (MenuPainterAndWeaponResources.field_l - var5), 10);
+                              IntrusiveNode.setMusicVolume(32 + (MenuPainterAndWeaponResources.field_l - var5), 10);
                             }
                           }
                           break regionExit1;
                         }
                         if (4 == var5) {
-                          if (!(!this.field_f.d((byte) -107))) {
+                          if (!(!this.field_f.wasSelectionActivated((byte) -107))) {
                             if (FullscreenCanvasState.field_k != null) {
                               ProxySocketConnector.d(14995);
                               LoginIdentifier.a(true, 14, 256);
@@ -204,7 +204,7 @@ final class MenuScreen {
                         }
                         switch (var5) {
                           case 7:
-                            if (!this.field_f.d((byte) -49)) {
+                            if (!this.field_f.wasSelectionActivated((byte) -49)) {
                               break;
                             }
                             if (!UsernameLoginCredentials.isGuestSessionMode(507)) {
@@ -213,15 +213,15 @@ final class MenuScreen {
                               }
                               ReconnectAndVictoryState.field_c = null;
                               if (0 == SecondaryNodeDequeIterator.field_d) {
-                                PacketBuffer.a(param0, 2, -128);
+                                PacketBuffer.switchMenuScreen(param0, 2, -128);
                               } else {
-                                PacketBuffer.a(param0, 7, -127);
+                                PacketBuffer.switchMenuScreen(param0, 7, -127);
                               }
                             } else {
                               if (ResultsAndAccountStatusState.field_e != 0) {
-                                PacketBuffer.a(param0, 8, -128);
+                                PacketBuffer.switchMenuScreen(param0, 8, -128);
                               } else {
-                                PacketBuffer.a(param0, 0, -127);
+                                PacketBuffer.switchMenuScreen(param0, 0, -127);
                               }
                             }
                             stackIn_151_0 = (0 < ComboAndFullscreenStatusState.field_l) ? 0 : 9;
@@ -230,20 +230,20 @@ final class MenuScreen {
                             ValidationStatusWidget.a((byte) -96, 0, true);
                             break;
                           case 8:
-                            if (!this.field_f.d((byte) -94)) {
+                            if (!this.field_f.wasSelectionActivated((byte) -94)) {
                               break;
                             }
                             NameValidationAndGameOverResources.field_c = 0;
                             LoginIdentifier.a(true, 14, 256);
                             break;
                           case 9:
-                            if (this.field_f.d((byte) -17)) {
+                            if (this.field_f.wasSelectionActivated((byte) -17)) {
                               NameValidationAndGameOverResources.field_c = 1;
                               LoginIdentifier.a(true, 14, 256);
                             }
                             break;
                           case 15:
-                            if (!this.field_f.d((byte) -58)) {
+                            if (!this.field_f.wasSelectionActivated((byte) -58)) {
                               break;
                             }
                             if (this.field_d != 3 &&
@@ -262,7 +262,7 @@ final class MenuScreen {
                           default:
                             break;
                           case 11:
-                            if (!this.field_f.f(0)) {
+                            if (!this.field_f.hasSelectionActivationEvent(0)) {
                               break;
                             }
                             if (FullscreenCanvasState.field_k != null) {
@@ -272,7 +272,7 @@ final class MenuScreen {
                             LoginIdentifier.a(true, 14, 256);
                             break;
                           case 19:
-                            if (this.field_f.f(0)) {
+                            if (this.field_f.hasSelectionActivationEvent(0)) {
                               if (null != FullscreenCanvasState.field_k) {
                                 ProxySocketConnector.d(14995);
                               }
@@ -281,22 +281,22 @@ final class MenuScreen {
                             }
                             break;
                           case 10:
-                            if (this.field_f.d((byte) -42)) {
+                            if (this.field_f.wasSelectionActivated((byte) -42)) {
                               NameValidationAndGameOverResources.field_c = 2;
                               LoginIdentifier.a(true, 14, 256);
                             }
                             break;
                         }
                       } else {
-                        if (this.field_f.c((byte) 11)) {
+                        if (this.field_f.isSliderMinimumKey((byte) 11)) {
                           AccountAndGameInputState.setSoundVolume((byte) -88, 0);
                         }
-                        if (this.field_f.e(12542)) {
+                        if (this.field_f.isSliderMaximumKey(12542)) {
                           AccountAndGameInputState.setSoundVolume((byte) -52, 256);
                         }
-                        if (this.field_f.a(65)) {
+                        if (this.field_f.isPointerHeld(65)) {
                           var5 = 64 + (LoginCredentialType.field_a + 9);
-                          var6 = 8 + (-var5 + (this.a(param2, -3) + this.a(param2, (byte) 55)) >> 1) + LoginCredentialType.field_a;
+                          var6 = 8 + (-var5 + (this.getMenuItemLeftEdge(param2, -3) + this.getMenuItemRightEdge(param2, (byte) 55)) >> 1) + LoginCredentialType.field_a;
                           var7 = -var6 + PacketBuffer.field_j << 2;
                           if (0 >= var7) {
                             AccountAndGameInputState.setSoundVolume((byte) -86, 0);
@@ -308,38 +308,38 @@ final class MenuScreen {
                             }
                           }
                         }
-                        if (this.field_f.c(0)) {
+                        if (this.field_f.isDecreaseKey(0)) {
                           EmailValidationError.decreaseSoundVolumeStep(121);
                         }
-                        if (this.field_f.e((byte) -57)) {
+                        if (this.field_f.isIncreaseKey((byte) -57)) {
                           ProxyAuthenticationRequiredException.increaseSoundVolumeStep((byte) -39);
                         }
                       }
                     }
                   } else {
-                    if (this.field_f.f(param1 - 2647)) {
-                      PacketBuffer.a(param0, 3, -128);
+                    if (this.field_f.hasSelectionActivationEvent(param1 - 2647)) {
+                      PacketBuffer.switchMenuScreen(param0, 3, -128);
                       MenuAndAccountFlowState.field_c = this.field_d;
                       LoginIdentifier.a(true, 14, 256);
                     }
                   }
                 }
               } else {
-                if (this.field_f.f(0)) {
-                  PacketBuffer.a(param0, 0, -128);
+                if (this.field_f.hasSelectionActivationEvent(0)) {
+                  PacketBuffer.switchMenuScreen(param0, 0, -128);
                   LoginIdentifier.a(true, 14, 256);
                 }
               }
             } else {
-              if (this.field_f.f(0)) {
-                PacketBuffer.a(param0, -1, -128);
+              if (this.field_f.hasSelectionActivationEvent(0)) {
+                PacketBuffer.switchMenuScreen(param0, -1, -128);
                 stackIn_46_0 = (ComboAndFullscreenStatusState.field_l > 0) ? 0 : 9;
                 MenuAndAccountFlowState.field_c = stackIn_46_0;
                 LoginIdentifier.a(true, 14, 256);
               }
             }
           } else {
-            if (this.field_f.f(0)) {
+            if (this.field_f.hasSelectionActivationEvent(0)) {
               ImageProducerRasterBuffer.field_n = false;
               ClientException.field_b = -1;
               NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + ClientRequestAndFrameState.field_p;
@@ -376,7 +376,7 @@ final class MenuScreen {
               FinalScoreAndPlayfieldState.field_k = 0;
               ModalDialog.field_G = null;
               ValidationStatusWidget.a((byte) -96, 1, true);
-              PacketBuffer.a(param0, -1, param1 ^ -2601);
+              PacketBuffer.switchMenuScreen(param0, -1, param1 ^ -2601);
               stackIn_40_0 = (ComboAndFullscreenStatusState.field_l > 0) ? 0 : 9;
               MenuAndAccountFlowState.field_c = stackIn_40_0;
               LoginIdentifier.a(true, 14, 256);
@@ -385,7 +385,7 @@ final class MenuScreen {
         }
     }
 
-    private final void e(int param0) {
+    private final void updateMenuKeyboardSelection(int param0) {
         int var3;
         var3 = SolKnight.field_L ? 1 : 0;
         if (this.field_d == 2 &&
@@ -393,57 +393,57 @@ final class MenuScreen {
           if (MatchingFieldValidator.field_n == 96) {
             if (this.field_f.field_f > 0) {
               if (3 != this.field_f.field_f) {
-                this.field_f.a((byte) 111, this.field_f.field_f - 1);
+                this.field_f.selectItemByKeyboard((byte) 111, this.field_f.field_f - 1);
               }
             } else {
-              this.field_f.a((byte) 111, 2);
+              this.field_f.selectItemByKeyboard((byte) 111, 2);
             }
           }
           if (97 == MatchingFieldValidator.field_n) {
             if (2 > this.field_f.field_f) {
-              this.field_f.a((byte) 111, 1 + this.field_f.field_f);
+              this.field_f.selectItemByKeyboard((byte) 111, 1 + this.field_f.field_f);
             } else {
               if (2 == this.field_f.field_f) {
-                this.field_f.a((byte) 111, 0);
+                this.field_f.selectItemByKeyboard((byte) 111, 0);
               }
             }
           }
           if (MatchingFieldValidator.field_n == 99) {
             if (this.field_f.field_f >= 0 &&
               this.field_f.field_f <= 2) {
-              this.field_f.a((byte) 111, 3);
+              this.field_f.selectItemByKeyboard((byte) 111, 3);
             } else {
-              this.field_f.a((byte) 111, NameValidationAndGameOverResources.field_c);
+              this.field_f.selectItemByKeyboard((byte) 111, NameValidationAndGameOverResources.field_c);
             }
           }
           if (MatchingFieldValidator.field_n == 98) {
             if (this.field_f.field_f == 3) {
-              this.field_f.a((byte) 111, NameValidationAndGameOverResources.field_c);
+              this.field_f.selectItemByKeyboard((byte) 111, NameValidationAndGameOverResources.field_c);
             } else {
-              this.field_f.a((byte) 111, 3);
+              this.field_f.selectItemByKeyboard((byte) 111, 3);
             }
           }
-          this.field_f.b((byte) 108);
+          this.field_f.recordSelectionKey((byte) 108);
           return;
         }
         if (param0 != -257) {
-          MenuScreen.a(49, -110, -117);
+          MenuScreen.drawRedCursorMarker(49, -110, -117);
         }
         if (9 == this.field_d) {
-          this.field_f.a(0, false);
+          this.field_f.handleHorizontalSelectionKey(0, false);
         } else {
-          this.field_f.a(true);
+          this.field_f.handleVerticalSelectionKey(true);
         }
     }
 
-    private final int a(int param0, byte param1) {
+    private final int getMenuItemRightEdge(int param0, byte param1) {
         int var3 = 0;
         String var4 = null;
         int var5 = 0;
         int discarded$0 = 0;
         if (2 == this.field_d &&
           !UsernameLoginCredentials.isGuestSessionMode(507)) {
-          return 180 + this.a(param0, param1 ^ -54);
+          return 180 + this.getMenuItemLeftEdge(param0, param1 ^ -54);
         }
         if (!IntrusiveNode.field_f[this.field_d]) {
           var3 = NetworkGameClient.field_s[this.field_d][param0];
@@ -455,7 +455,7 @@ final class MenuScreen {
           return LoginPanel.field_P[this.field_d] + (EmailLoginCredentials.field_a[this.field_d] + var5) >> 1;
         }
         if (param1 != 55) {
-          discarded$0 = this.a((byte) -96, -95);
+          discarded$0 = this.getMenuItemHeight((byte) -96, -95);
         }
         return LoginPanel.field_P[this.field_d];
     }
@@ -468,7 +468,7 @@ final class MenuScreen {
         field_g = null;
     }
 
-    private final void a(boolean param0, boolean param1, int param2) {
+    private final void drawMenuItem(boolean param0, boolean param1, int param2) {
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;
         int stackIn_24_0 = 0;
@@ -485,8 +485,8 @@ final class MenuScreen {
         int var14;
         int var15;
         int var16;
-        var4 = this.b(123, param2);
-        var5 = this.a(param2, -3);
+        var4 = this.getMenuItemTopEdge(123, param2);
+        var5 = this.getMenuItemLeftEdge(param2, -3);
         var6 = NetworkGameClient.field_s[this.field_d][param2];
         var7 = AlphaWidgetContainer.field_I[var6];
         if (param0) {
@@ -499,8 +499,8 @@ final class MenuScreen {
         var8 = stackIn_7_0;
         stackIn_10_0 = (!param1) ? 8421504 : 1134591;
         var9 = stackIn_10_0;
-        var10 = -var5 + this.a(param2, (byte) 55);
-        var11 = this.a((byte) -125, param2);
+        var10 = -var5 + this.getMenuItemRightEdge(param2, (byte) 55);
+        var11 = this.getMenuItemHeight((byte) -125, param2);
         if (8 <= var6 &&
           var6 <= 10 &&
           NameValidationAndGameOverResources.field_c == param2) {
@@ -533,7 +533,7 @@ final class MenuScreen {
         return;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void drawRedCursorMarker(int param0, int param1, int param2) {
         if (param2 < 20) {
           field_c = (long[][]) null;
         }
@@ -544,7 +544,7 @@ final class MenuScreen {
         SoftwareRasterizer.drawVerticalLine(param0, -4 + param1 + 8, 4, 16711680);
     }
 
-    final void c(int param0) {
+    final void processMenuInput(int param0) {
         int stackIn_23_0 = 0;
         int var2;
         int var3;
@@ -564,18 +564,18 @@ final class MenuScreen {
             GameAssetsAndFrameTimerState.openSubscriptionPage(62, ContactListEntry.getActiveApplet(param0 ^ -89));
           }
           if (var2 == 1) {
-            PacketBuffer.a(false, 0, -128);
+            PacketBuffer.switchMenuScreen(false, 0, -128);
             this.field_f.field_f = 0;
           }
           if (2 == var2) {
-            PacketBuffer.a(true, 0, param0 ^ -128);
+            PacketBuffer.switchMenuScreen(true, 0, param0 ^ -128);
           }
         }
         while (DelegatingCanvas.pollKeyboardEvent((byte) -56)) {
           if (13 == MatchingFieldValidator.field_n &&
             5 != this.field_d) {
             if (this.field_d == 1) {
-              PacketBuffer.a(false, -1, param0 ^ -127);
+              PacketBuffer.switchMenuScreen(false, -1, param0 ^ -127);
               stackIn_23_0 = (ComboAndFullscreenStatusState.field_l > 0) ? 0 : 9;
               MenuAndAccountFlowState.field_c = stackIn_23_0;
               continue;
@@ -583,18 +583,18 @@ final class MenuScreen {
             if (8 == this.field_d) {
               continue;
             }
-            PacketBuffer.a(false, MenuAndAccountFlowState.field_c, -127);
+            PacketBuffer.switchMenuScreen(false, MenuAndAccountFlowState.field_c, -127);
             continue;
           }
-          this.e(-257);
+          this.updateMenuKeyboardSelection(-257);
           if (this.field_f.field_f == -1) {
             continue;
           }
-          this.a(false, 2647, this.field_f.field_f);
+          this.handleMenuItemInput(false, 2647, this.field_f.field_f);
         }
-        this.field_f.a(param0 - 125, this.a(PacketBuffer.field_j, (byte) 111, BufferedSocket.field_m), this.a(SpriteState.field_o, (byte) 111, StandardContentDialog.field_gb));
+        this.field_f.updatePointerSelection(param0 - 125, this.findMenuItemAt(PacketBuffer.field_j, (byte) 111, BufferedSocket.field_m), this.findMenuItemAt(SpriteState.field_o, (byte) 111, StandardContentDialog.field_gb));
         if (-1 != this.field_f.field_f) {
-          this.a(true, 2647, this.field_f.field_f);
+          this.handleMenuItemInput(true, 2647, this.field_f.field_f);
         }
         if (param0 != MusicPatchNode.field_F) {
           this.field_b = StandardContentDialog.field_gb;
@@ -602,7 +602,7 @@ final class MenuScreen {
         }
     }
 
-    private final int b(int param0, int param1) {
+    private final int getMenuItemTopEdge(int param0, int param1) {
         if (2 == this.field_d &&
           !UsernameLoginCredentials.isGuestSessionMode(507)) {
           if (3 > param1) {
@@ -614,7 +614,7 @@ final class MenuScreen {
         return AccountAndGameInputState.field_i[this.field_d] + SingleChildWidgetContainer.field_F[this.field_d] * param1;
     }
 
-    private final boolean b(byte param0, int param1) {
+    private final boolean isMenuItemSelectable(byte param0, int param1) {
         if (param0 != -4) {
           this.field_b = -115;
           return true;
@@ -622,7 +622,7 @@ final class MenuScreen {
         return true;
     }
 
-    private final int a(int param0, int param1) {
+    private final int getMenuItemLeftEdge(int param0, int param1) {
         int var3 = 0;
         String var4 = null;
         int var5 = 0;
@@ -645,7 +645,7 @@ final class MenuScreen {
         return EmailLoginCredentials.field_a[this.field_d];
     }
 
-    final void b(boolean param0, int param1) {
+    final void initializeMenuLayout(boolean param0, int param1) {
         int stackIn_5_0;
         int stackIn_5_1;
         BinaryBitmapFont stackIn_5_2;
@@ -718,11 +718,11 @@ final class MenuScreen {
           -1 != MenuSelectionAndLevelParameters.currentScreenIndex) {
           var3Lifetime1 = this.field_f.field_f;
         }
-        this.field_f.a(param0, var3Lifetime1, this.a(PacketBuffer.field_j, (byte) 111, BufferedSocket.field_m), 127);
+        this.field_f.resetSelectionMode(param0, var3Lifetime1, this.findMenuItemAt(PacketBuffer.field_j, (byte) 111, BufferedSocket.field_m), 127);
         this.field_e = -1;
     }
 
-    final void d(int param0) {
+    final void drawMenuScreen(int param0) {
         boolean stackIn_37_1 = false;
         int stackIn_59_0 = 0;
         BinaryBitmapFont stackIn_59_1 = null;
@@ -785,7 +785,7 @@ final class MenuScreen {
         }
         if (!FrameHistoryAndPlayfieldResources.field_e &&
           PacketBuffer.field_j != -1) {
-          MenuScreen.a(PacketBuffer.field_j, BufferedSocket.field_m, param0 ^ 520);
+          MenuScreen.drawRedCursorMarker(PacketBuffer.field_j, BufferedSocket.field_m, param0 ^ 520);
         }
         if (400 <= ClientException.field_b) {
           var2 = (-ClientException.field_b + 500) * 96 / 100;
@@ -852,7 +852,7 @@ final class MenuScreen {
         }
         regionExit1: {
           if (2 == this.field_d) {
-            this.a(-56);
+            this.drawHighscoreTable(-56);
           } else {
             if (4 != this.field_d) {
               if (this.field_d != 3 &&
@@ -953,9 +953,9 @@ final class MenuScreen {
               }
               WhirlpoolHasher.a(118, true, 1, 398, 638, 277, 129);
               stackIn_37_1 = (7 == this.field_d);
-              this.a(stackIn_37_1, param0 - 590);
+              this.drawAchievementGrid(stackIn_37_1, param0 - 590);
             } else {
-              this.b((byte) 101);
+              this.drawGameInstructions((byte) 101);
             }
           }
         }
@@ -963,16 +963,16 @@ final class MenuScreen {
           return;
         }
         for (var8 = 0; var8 < this.field_f.field_g; var8++) {
-          if (this.b((byte) -4, var8)) {
+          if (this.isMenuItemSelectable((byte) -4, var8)) {
             stackIn_86_1 = false;
             stackIn_87_2 = (var8 == this.field_f.field_f);
-            this.a(stackIn_86_1, stackIn_87_2, var8);
+            this.drawMenuItem(stackIn_86_1, stackIn_87_2, var8);
           }
         }
         return;
     }
 
-    private final void b(byte param0) {
+    private final void drawGameInstructions(byte param0) {
         int var2 = SocketConnector.field_g.field_F + SocketConnector.field_g.field_s;
         int var3 = SocketConnector.field_g.lineCount(StripedProgressWidget.field_E, 600);
         int var4 = (4 + var3) * var2 + 60;
@@ -991,7 +991,7 @@ final class MenuScreen {
         SocketConnector.field_g.drawCentred(PlayfieldAndMenuResources.field_c, 320, var5, 16776960, -1);
     }
 
-    private final void a(int param0) {
+    private final void drawHighscoreTable(int param0) {
         int var9 = 0;
         String stackIn_29_0 = null;
         String var2;
@@ -1075,7 +1075,7 @@ final class MenuScreen {
         var3.drawCentred(var2Lifetime1, 320, 106 + var3.field_F + 252, 1134591, -1);
     }
 
-    private final void a(boolean param0, int param1) {
+    private final void drawAchievementGrid(boolean param0, int param1) {
         int incrementValue$0 = 0;
         int stackIn_5_0 = 0;
         int stackIn_46_0 = 0;
@@ -1219,11 +1219,11 @@ final class MenuScreen {
         this.field_f = new AccountServiceAndBytePoolSupport(NetworkGameClient.field_s[param0].length);
     }
 
-    final static void b(int param0) {
+    final static void showLoginForStoredIdentifier(int param0) {
         String var2 = (String) null;
         TextLineMetrics.replaceLoginPanel(-88, SocketConnector.field_d, (String) null);
         if (param0 > -98) {
-          MenuScreen.a(-121, 32, 65);
+          MenuScreen.drawRedCursorMarker(-121, 32, 65);
         }
     }
 

@@ -10,7 +10,7 @@ final class PlayfieldAndMenuResources {
     static String field_c;
     static int field_g;
 
-    public static void a(int param0) {
+    public static void clearPlayfieldMenuResources(int param0) {
         field_c = null;
         field_e = null;
         field_b = null;
@@ -43,7 +43,7 @@ final class PlayfieldAndMenuResources {
         }
     }
 
-    final static void a(byte param0) {
+    final static void initializeMenuScreens(byte param0) {
         NetworkGameClient.field_s[3] = new int[]{5};
         MenuScreensAndTextLoading.screens[3] = new MenuScreen(3);
         LevelIntroAndArchiveRecord.a(37, new int[]{8, 9, 10, 5}, 468, (byte) 15, 0, 2, 30);

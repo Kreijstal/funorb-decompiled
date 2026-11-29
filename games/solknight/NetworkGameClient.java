@@ -592,7 +592,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (param0 != 31156) {
           this.enablePacketOne(80);
         }
-        String var2 = DialogTextMetricsAndLoginReply.a(0);
+        String var2 = DialogTextMetricsAndLoginReply.readIncomingPacketText(0);
         MusicPatchEnvelope.writeAppletSessionCookie(ContactListEntry.getActiveApplet(-22), var2, -3603);
     }
 

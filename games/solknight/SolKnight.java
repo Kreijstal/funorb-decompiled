@@ -21,7 +21,7 @@ public final class SolKnight extends NetworkGameClient {
           if (param0 != -1) {
             discarded$0 = this.advanceGameAssetLoading(-29, true);
           }
-          ValidationStatusWidget.c(false);
+          ValidationStatusWidget.shutdownGameClientServices(false);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "SolKnight.M(" + param0 + ')');
         }
@@ -98,11 +98,11 @@ public final class SolKnight extends NetworkGameClient {
                 AccountAndGameInputState.field_f = AccountAndGameInputState.field_f | ConfirmedEmailAvailabilityValidator.field_q.field_m;
                 ConfirmedEmailAvailabilityValidator.field_q = null;
                 FullscreenFocusCanvas.a((byte) 81);
-                PlayfieldAndMenuResources.a((byte) 92);
+                PlayfieldAndMenuResources.initializeMenuScreens((byte) 92);
                 if (7 == MenuSelectionAndLevelParameters.currentScreenIndex &&
                   SecondaryNodeDequeIterator.field_d == 0) {
                   MenuSelectionAndLevelParameters.currentScreenIndex = 2;
-                  PacketBuffer.a(false, 2, -127);
+                  PacketBuffer.switchMenuScreen(false, 2, -127);
                 }
               }
             } else {
@@ -144,7 +144,7 @@ public final class SolKnight extends NetworkGameClient {
                   }
                 }
                 if (!RandomAccessCacheFile.b((byte) -106)) {
-                  MenuScreensAndTextLoading.screens[MenuSelectionAndLevelParameters.currentScreenIndex].b(true, 3367);
+                  MenuScreensAndTextLoading.screens[MenuSelectionAndLevelParameters.currentScreenIndex].initializeMenuLayout(true, 3367);
                 }
               }
             }
@@ -205,7 +205,7 @@ public final class SolKnight extends NetworkGameClient {
           NameValidationAndGameOverResources.clearStaticReferences((byte) -40);
           NetworkGameClient.clearStaticReferences((byte) -99);
           ClientException.resetStaticState((byte) 125);
-          GameApplet.d((byte) -41);
+          GameApplet.clearAppletSupportReferences((byte) -41);
           AsyncUrlDownload.clearDownloadSupportReference(-13357);
           MouseWheelInput.clearInputAndConnectionReferences(18609);
           SoftwareRasterizer.clearStaticReferences();
@@ -249,7 +249,7 @@ public final class SolKnight extends NetworkGameClient {
           AccountServiceAndBytePoolSupport.clearStaticReferences((byte) 123);
           ComboAndScoreRowState.clearStaticReferences(true);
           AchievementQueueAndMenuFrameResources.clearStaticReferences((byte) 53);
-          PlayfieldHudAndArchiveSupport.a(-121);
+          PlayfieldHudAndArchiveSupport.clearPlayfieldSupportReferences(-121);
           MenuScreensAndTextLoading.clearStaticReferences((byte) 57);
           AppletSessionAndPoolState.clearStaticReferences(-1);
           MainMenuSpriteAndAccountReset.clearSharedMenuSprite((byte) -43);
@@ -267,7 +267,7 @@ public final class SolKnight extends NetworkGameClient {
           AccountRegistrationPanel.clearStaticReferences(false);
           GuestPlayConfirmationForm.e((byte) -102);
           LoginPanel.clearStaticReferences((byte) 97);
-          DisplayNameSelectionPanel.h(60);
+          DisplayNameSelectionPanel.clearNameSelectionSupportReferences(60);
           LoginIdentifier.b(-694484242);
           WidgetThemeDefinition.clearStaticReferences((byte) -63);
           VorbisSample.clearStaticReferences();
@@ -289,7 +289,7 @@ public final class SolKnight extends NetworkGameClient {
           IsaacRandom.clearStaticReferences(-122);
           HighscoreMenuResources.clearStaticReferences(103);
           PcmOutputWorker.clearStaticReferences((byte) -90);
-          SocketArchiveNetworkClient.d(false);
+          SocketArchiveNetworkClient.clearArchiveAndMenuResources(false);
           PacketBitMaskTable.a((byte) -113);
           NetworkArchiveRequest.resetStaticState(-74);
           SectorCacheStore.resetStaticState((byte) 102);
@@ -339,7 +339,7 @@ public final class SolKnight extends NetworkGameClient {
           DisplayNameAndConnectionText.clearDeclaredStaticReferences(8192);
           QuickChatPhraseLoader.clearStaticReferences(255);
           WeightedObjectCache.clearStaticReferences((byte) -97);
-          PlayfieldAndMenuResources.a(-94);
+          PlayfieldAndMenuResources.clearPlayfieldMenuResources(-94);
           KeyQueueAndTickInterval.clearFrameAndMenuState((byte) 14);
           GameAssetsAndFrameTimerState.clearDeclaredStaticReferences((byte) 58);
           SocketConnector.b(100);
@@ -349,8 +349,8 @@ public final class SolKnight extends NetworkGameClient {
           DisplayMode.clearStaticReferences(1);
           MidiNoteMask.clearDeclaredStaticReferences(-120);
           WhirlpoolHasher.clearStaticReferences(-18120);
-          MusicPatch.a((byte) 124);
-          MusicPatchEnvelope.a(-6960);
+          MusicPatch.clearMusicPatchSupportReferences((byte) 124);
+          MusicPatchEnvelope.clearMusicEnvelopeSupportReferences(-6960);
           LabeledWidgetContainer.clearLabeledWidgetResources((byte) -61);
           ValidatedTextField.clearStaticReferences((byte) -80);
           EditableTextField.releaseDeclaredStaticReferences(106);
@@ -364,7 +364,7 @@ public final class SolKnight extends NetworkGameClient {
           TextFieldValidator.clearDeclaredStaticReferences(30514);
           NameSuggestionAndLockedAchievementResources.clearStaticReferences(19161);
           RegistrationAgreementPane.clearAgreementPaneStaticReferences(-28528);
-          RadialSelectorWidget.a(-3);
+          RadialSelectorWidget.clearRadialSelectorReference(-3);
           AccountLinkButton.clearStaticReferences((byte) 54);
           SoundFilter.clearStaticReferences();
           MenuAndAccountFlowState.a(true);
@@ -387,16 +387,16 @@ public final class SolKnight extends NetworkGameClient {
           LogoSpriteAndProjectionState.resetStaticState(true);
           FinalScoreAndPlayfieldState.resetStaticState(5010);
           AchievementSubmissionQueueSupport.clearDeclaredStaticReferences(0);
-          ButtonFrameRenderer.d(-1);
+          ButtonFrameRenderer.clearDisplayNameChangeLabel(-1);
           MenuPainterAndFontLoadingState.resetStaticState(false);
           InsetInputFieldRenderer.clearDeclaredStaticReferences(22645);
-          LoginFieldRenderer.f(-24631);
+          LoginFieldRenderer.clearLoginFieldRenderingResources(-24631);
           InputFieldPainterAndLoginFactory.clearStaticReferences(83);
           AlphaWidgetContainer.clearStaticReferences((byte) 45);
           FullscreenCanvasState.clearDeclaredStaticReferences(-77);
           MouseAndDialogRasterState.resetStaticState(0);
           AppletInputAndLoginRandomState.clearDeclaredStaticReferences(0);
-          PendingAchievementSubmission.a(0);
+          PendingAchievementSubmission.clearPendingAchievementReference(0);
           AccountRequestState.clearStaticReferences(11051);
           AccountServiceResult.a(true);
           AccountValidationResult.clearStaticReferences(true);
@@ -414,10 +414,10 @@ public final class SolKnight extends NetworkGameClient {
           ComboAndFullscreenStatusState.clearStaticReferences(false);
           SpriteBackedWidgetStyle.clearStaticReferences((byte) 119);
           TextLineMetrics.clearStaticReferences(-3390);
-          PasswordValidator.j(8191);
+          PasswordValidator.clearPasswordValidationResources(8191);
           EmailFormatValidator.clearStaticReferences((byte) 82);
           ConfirmedEmailAvailabilityValidator.clearStaticReferences(true);
-          AgeValidator.e((byte) -123);
+          AgeValidator.clearAgeValidationSupportReferences((byte) -123);
           MatchingFieldValidator.releaseDeclaredStaticReferences(732);
           DialogPhaseAndAppletAudioState.clearStaticReferences(25817);
           TextHotspotBounds.clearStaticHotspotReferences(26333);
@@ -804,7 +804,7 @@ public final class SolKnight extends NetworkGameClient {
               }
             } else {
               if (MenuSelectionAndLevelParameters.currentScreenIndex != -1) {
-                MenuScreensAndTextLoading.screens[MenuSelectionAndLevelParameters.currentScreenIndex].c(0);
+                MenuScreensAndTextLoading.screens[MenuSelectionAndLevelParameters.currentScreenIndex].processMenuInput(0);
                 if (MenuSelectionAndLevelParameters.currentScreenIndex == 0) {
                   BufferedCacheFile.a(true);
                 }
@@ -965,20 +965,20 @@ public final class SolKnight extends NetworkGameClient {
             if (MenuSelectionAndLevelParameters.currentScreenIndex == -1) {
               PlayfieldHudAndArchiveSupport.drawPlayfieldAndHud(true, (byte) -48);
             } else {
-              MenuScreensAndTextLoading.screens[MenuSelectionAndLevelParameters.currentScreenIndex].d(582);
+              MenuScreensAndTextLoading.screens[MenuSelectionAndLevelParameters.currentScreenIndex].drawMenuScreen(582);
             }
           } else {
             if (16 > NameSuggestionsPanel.field_H) {
               if (MenuSelectionAndLevelParameters.currentScreenIndex == -1) {
                 PlayfieldHudAndArchiveSupport.drawPlayfieldAndHud(false, (byte) -48);
               } else {
-                MenuScreensAndTextLoading.screens[MenuSelectionAndLevelParameters.currentScreenIndex].d(582);
+                MenuScreensAndTextLoading.screens[MenuSelectionAndLevelParameters.currentScreenIndex].drawMenuScreen(582);
               }
               PixelBlockEffect.applyPixelBlockEffect(1 + NameSuggestionsPanel.field_H, 256, false, false);
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 16769381, NameSuggestionsPanel.field_H << 4);
             } else {
               if (MenuPainterAndFontLoadingState.field_f != -1) {
-                MenuScreensAndTextLoading.screens[MenuPainterAndFontLoadingState.field_f].d(582);
+                MenuScreensAndTextLoading.screens[MenuPainterAndFontLoadingState.field_f].drawMenuScreen(582);
               } else {
                 PlayfieldHudAndArchiveSupport.drawPlayfieldAndHud(false, (byte) -48);
               }

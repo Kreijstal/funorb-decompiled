@@ -149,7 +149,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
                 ProxySocketConnector.f(4);
               }
             } else {
-              DebouncedFieldValidator.d(350);
+              DebouncedFieldValidator.openAccountRegistrationPanel(350);
             }
           } else {
             ContactLookupAndLoadingProgress.showBlankLoginPanel((byte) 96);

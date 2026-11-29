@@ -108,7 +108,7 @@ final class DialogNoticeAndContinueResources {
             }
             var4 = 1;
             if (10 == param2) {
-              EmailFormatValidator.d((byte) 127);
+              EmailFormatValidator.openDisplayNameSelectionPanel((byte) 127);
               var4 = 0;
             }
             if (var4 != 0) {

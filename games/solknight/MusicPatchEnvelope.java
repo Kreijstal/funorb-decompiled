@@ -16,7 +16,7 @@ final class MusicPatchEnvelope {
     int field_c;
     int field_m;
 
-    public static void a(int param0) {
+    public static void clearMusicEnvelopeSupportReferences(int param0) {
         field_e = null;
         field_k = null;
         if (param0 != -6960) {

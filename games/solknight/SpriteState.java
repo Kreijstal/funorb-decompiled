@@ -253,7 +253,7 @@ abstract class SpriteState extends DualLinkNode {
           var11 = AlphaWidgetContainer.field_N;
           var2 = var11.readUnsignedByte(255);
           if (var2 == 0) {
-            var10 = PasswordValidator.i(-1);
+            var10 = PasswordValidator.createEightElementWorkArray(-1);
             var16 = var10;
             var14 = var16;
             var3 = var14;
@@ -288,7 +288,7 @@ abstract class SpriteState extends DualLinkNode {
                   ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
                   return;
                 }
-                var12.field_n = PasswordValidator.i(-1);
+                var12.field_n = PasswordValidator.createEightElementWorkArray(-1);
                 var12.field_k = true;
                 var12.field_m = var12.field_n[0];
                 var12.unlink(10);

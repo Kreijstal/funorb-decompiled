@@ -25,7 +25,7 @@ final class PlayfieldHudAndArchiveSupport {
           ClientClockAndMusicLoadingText.updateRegisteredDialogBounds(-76, BufferedSocket.field_m, PacketBuffer.field_j);
           if (!FrameHistoryAndPlayfieldResources.field_e &&
             PacketBuffer.field_j != -1) {
-            MenuScreen.a(PacketBuffer.field_j, BufferedSocket.field_m, 57);
+            MenuScreen.drawRedCursorMarker(PacketBuffer.field_j, BufferedSocket.field_m, 57);
           }
           if (ProxyAuthenticationRequiredException.field_a > 0 &&
             ComboAndFullscreenStatusState.field_j > 1) {
@@ -133,7 +133,7 @@ final class PlayfieldHudAndArchiveSupport {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearPlayfieldSupportReferences(int param0) {
         field_b = null;
         field_a = null;
         if (param0 > -96) {
@@ -144,7 +144,7 @@ final class PlayfieldHudAndArchiveSupport {
     final static void a(Archive param0, boolean param1, byte param2, Archive param3, Archive param4) {
         MenuPainterAndWeaponResources.field_h = AccountLinkButton.a("", false);
         MenuPainterAndWeaponResources.field_h.recordValidationResponse(false, (byte) -75);
-        ProgressMessageDialog.a(param0, false, param3, param4);
+        ProgressMessageDialog.loadSharedDialogArtwork(param0, false, param3, param4);
         if (param2 != -110) {
           return;
         }

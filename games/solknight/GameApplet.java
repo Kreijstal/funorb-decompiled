@@ -747,7 +747,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1) {
-            GameApplet.d((byte) 96);
+            GameApplet.clearAppletSupportReferences((byte) 96);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -799,7 +799,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    public static void d(byte param0) {
+    public static void clearAppletSupportReferences(byte param0) {
         field_j = null;
         if (param0 != -41) {
           return;

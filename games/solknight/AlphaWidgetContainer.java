@@ -37,13 +37,13 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           return;
         }
         Sprite var6 = new Sprite(this.field_G.field_t, this.field_G.field_x);
-        AgeValidator.a(-119, var6);
+        AgeValidator.pushRasterTargetForSprite(-119, var6);
         this.field_G.drawWidget(0, param1, 0, param3);
         MidiPcmStream.popRasterState(4096);
         var6.drawWithOpacity(param2 + this.field_m, this.field_j + param0, this.field_H);
     }
 
-    final static int b(int param0, int param1, int param2) {
+    final static int nonnegativeModulo(int param0, int param1, int param2) {
         int var3 = 0;
         if (param0 == 25403) {
           var3 = -1 + param1 & param2 >> 31;

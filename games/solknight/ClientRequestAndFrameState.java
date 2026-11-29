@@ -30,7 +30,7 @@ final class ClientRequestAndFrameState extends IntrusiveNode {
         try {
           for (var2_int = param0; param1.length() > var2_int; var2_int++) {
             var3 = param1.charAt(var2_int);
-            if (!DualLinkNode.a((char) var3, false) &&
+            if (!DualLinkNode.isAsciiLetter((char) var3, false) &&
               !ButtonFrameRenderer.isAsciiDigit((char) var3, (byte) -124)) {
               return true;
             }

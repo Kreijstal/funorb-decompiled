@@ -42,7 +42,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     abstract String evaluateValidationMessage(int param0);
 
-    final static void d(int param0) {
+    final static void openAccountRegistrationPanel(int param0) {
         RegistrationAndAchievementState.field_d = new AccountRegistrationPanel();
         if (param0 == 350) {
           ContentTransitionDialog.field_cb.replaceContent(-3399, RegistrationAndAchievementState.field_d);

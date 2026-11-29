@@ -40,7 +40,7 @@ class DualLinkNode extends IntrusiveNode {
         this.secondaryNext = null;
     }
 
-    final static boolean a(char param0, boolean param1) {
+    final static boolean isAsciiLetter(char param0, boolean param1) {
         boolean stackIn_10_0 = false;
         if (param1) {
           field_h = 22;

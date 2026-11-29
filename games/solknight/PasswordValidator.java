@@ -134,7 +134,7 @@ final class PasswordValidator extends TextFieldValidator {
         if (param0 == 250) {
           return 250 < BufferedSocket.field_h ? true : false;
         }
-        PasswordValidator.i(78);
+        PasswordValidator.createEightElementWorkArray(78);
         return 250 < BufferedSocket.field_h ? true : false;
     }
 
@@ -208,7 +208,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static int[] i(int param0) {
+    final static int[] createEightElementWorkArray(int param0) {
         if (param0 != -1) {
           PasswordValidator.isStartupLogoAnimationFinished(48);
           return new int[8];
@@ -216,7 +216,7 @@ final class PasswordValidator extends TextFieldValidator {
         return new int[8];
     }
 
-    public static void j(int param0) {
+    public static void clearPasswordValidationResources(int param0) {
         field_k = null;
         if (param0 != 8191) {
           PasswordValidator.sampleFixedPointSine((byte) -70, 101);

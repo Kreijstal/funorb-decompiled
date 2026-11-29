@@ -10,7 +10,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     static IntrusiveDeque field_E;
     private ValidatedTextField field_K;
 
-    public static void h(int param0) {
+    public static void clearNameSelectionSupportReferences(int param0) {
         if (param0 != 60) {
           DisplayNameSelectionPanel.b(-12, -36, false, 71);
           field_E = null;

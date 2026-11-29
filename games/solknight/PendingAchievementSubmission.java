@@ -13,7 +13,7 @@ final class PendingAchievementSubmission extends IntrusiveNode {
     int field_o;
     static int field_k;
 
-    public static void a(int param0) {
+    public static void clearPendingAchievementReference(int param0) {
         field_m = null;
         if (param0 != 0) {
           PendingAchievementSubmission.a((byte) 16);

@@ -465,8 +465,8 @@ final class BufferedSocket implements Runnable {
             field_b = (BinaryBitmapFont) null;
           }
           while (DelegatingCanvas.pollKeyboardEvent((byte) -56)) {
-            DraggableWidgetContainer.field_K.a(true);
-            if (DraggableWidgetContainer.field_K.d((byte) -38)) {
+            DraggableWidgetContainer.field_K.handleVerticalSelectionKey(true);
+            if (DraggableWidgetContainer.field_K.wasSelectionActivated((byte) -38)) {
               var1_int = 1;
             }
             if (13 != MatchingFieldValidator.field_n) {
@@ -474,8 +474,8 @@ final class BufferedSocket implements Runnable {
             }
             var2 = 1;
           }
-          DraggableWidgetContainer.field_K.a(-121, RegistrationTextAndFrameState.a(PacketBuffer.field_j, 1691746689, field_m), RegistrationTextAndFrameState.a(SpriteState.field_o, 1691746689, StandardContentDialog.field_gb));
-          if (DraggableWidgetContainer.field_K.d((byte) -36)) {
+          DraggableWidgetContainer.field_K.updatePointerSelection(-121, RegistrationTextAndFrameState.a(PacketBuffer.field_j, 1691746689, field_m), RegistrationTextAndFrameState.a(SpriteState.field_o, 1691746689, StandardContentDialog.field_gb));
+          if (DraggableWidgetContainer.field_K.wasSelectionActivated((byte) -36)) {
             var1_int = 1;
           }
           var3 = 0;

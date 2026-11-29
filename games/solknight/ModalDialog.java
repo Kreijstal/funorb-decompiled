@@ -172,7 +172,7 @@ abstract class ModalDialog extends WidgetContainer {
         }
         if (InheritableWidgetStyle.field_x == null) {
           InheritableWidgetStyle.field_x = new Sprite(this.field_t, this.field_x);
-          AgeValidator.a(-100, InheritableWidgetStyle.field_x);
+          AgeValidator.pushRasterTargetForSprite(-100, InheritableWidgetStyle.field_x);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(param3, (byte) 94, 0);
           super.drawWidget(-this.field_j - param0, param1, -this.field_m - param2, 0);
@@ -182,7 +182,7 @@ abstract class ModalDialog extends WidgetContainer {
         }
         if (InheritableWidgetStyle.field_x.field_p < this.field_t) {
           InheritableWidgetStyle.field_x = new Sprite(this.field_t, this.field_x);
-          AgeValidator.a(-100, InheritableWidgetStyle.field_x);
+          AgeValidator.pushRasterTargetForSprite(-100, InheritableWidgetStyle.field_x);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(param3, (byte) 94, 0);
           super.drawWidget(-this.field_j - param0, param1, -this.field_m - param2, 0);
@@ -192,7 +192,7 @@ abstract class ModalDialog extends WidgetContainer {
         }
         if (InheritableWidgetStyle.field_x.field_t < this.field_x) {
           InheritableWidgetStyle.field_x = new Sprite(this.field_t, this.field_x);
-          AgeValidator.a(-100, InheritableWidgetStyle.field_x);
+          AgeValidator.pushRasterTargetForSprite(-100, InheritableWidgetStyle.field_x);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(param3, (byte) 94, 0);
           super.drawWidget(-this.field_j - param0, param1, -this.field_m - param2, 0);
@@ -200,7 +200,7 @@ abstract class ModalDialog extends WidgetContainer {
           InheritableWidgetStyle.field_x.drawWithOpacity(this.field_m + param2, this.field_j + param0, this.field_I);
           return;
         }
-        AgeValidator.a(-100, InheritableWidgetStyle.field_x);
+        AgeValidator.pushRasterTargetForSprite(-100, InheritableWidgetStyle.field_x);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(param3, (byte) 94, 0);
         super.drawWidget(-this.field_j - param0, param1, -this.field_m - param2, 0);

@@ -263,7 +263,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static Sprite[] a(int param0, int param1) {
+    final static Sprite[] createSolidCenterTileSet(int param0, int param1) {
         int var3 = 115 / ((param1 - 7) / 63);
         Sprite[] var4 = new Sprite[9];
         Sprite[] var2 = var4;

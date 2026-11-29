@@ -133,7 +133,7 @@ final class IntrusiveNodeHashTable {
         }
     }
 
-    final static boolean b(byte param0) {
+    final static boolean readIncomingPacketLength(byte param0) {
         if (AlphaWidgetContainer.field_O == -1) {
           if (!SpriteBackedWidgetStyle.fillIncomingPacketBuffer(79, 1)) {
             return false;

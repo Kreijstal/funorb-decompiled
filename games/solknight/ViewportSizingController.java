@@ -222,7 +222,7 @@ final class ViewportSizingController {
         int var4 = SolKnight.field_L ? 1 : 0;
         try {
           var1 = new Sprite(540, 140);
-          AgeValidator.a(-104, var1);
+          AgeValidator.pushRasterTargetForSprite(-104, var1);
           RasterProjectionTables.syncRasterClip();
           SoftwareRasterizer.clearRaster();
           BufferedSocket.field_h = 0;

@@ -457,14 +457,14 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void switchMenuScreen(boolean param0, int param1, int param2) {
         NameSuggestionsPanel.field_H = 0;
         MenuPainterAndFontLoadingState.field_f = param1;
         if (param2 >= -126) {
           field_h = (EmailValidationError) null;
         }
         if (MenuPainterAndFontLoadingState.field_f >= 0) {
-          MenuScreensAndTextLoading.screens[MenuPainterAndFontLoadingState.field_f].b(param0, 3367);
+          MenuScreensAndTextLoading.screens[MenuPainterAndFontLoadingState.field_f].initializeMenuLayout(param0, 3367);
         }
     }
 
@@ -680,7 +680,7 @@ class PacketBuffer extends IntrusiveNode {
     public static void clearBufferStatics(int param0) {
         field_k = null;
         if (param0 != -11) {
-          PacketBuffer.a(false, -86, 67);
+          PacketBuffer.switchMenuScreen(false, -86, 67);
         }
         field_h = null;
         field_i = null;
