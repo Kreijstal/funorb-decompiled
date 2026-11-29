@@ -48,7 +48,7 @@ final class LobbySessionSupport {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3_ref = decompiledCaughtException;
             }
-            od.a(false, param2);
+            WhirlpoolAndBrowserSupport.updateBrowserNavigationLinks(false, param2);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

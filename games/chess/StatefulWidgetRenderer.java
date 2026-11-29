@@ -248,7 +248,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
     final static void configurePopupFrame(RgbSprite[] param0, byte param1, int param2, int param3) {
         try {
           IterableNodeHashTable.field_d = new NineSlicePanelSprites(param0);
-          tn.field_m = param3;
+          ActiveMusicStream.field_m = param3;
           DisplayMode.field_d = param2;
           StartupArchiveAndPanelStyle.drawNoticePanelFrameAndContent(115);
           if (param1 != -17) {
@@ -274,10 +274,10 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           }
           var4 = AgeValidator.field_o.field_xb.textHeight(param1, 272, AgeValidator.field_o.field_K);
           var5 = -(var4 / 2) + 7 + (var3 / 2 - 110);
-          la.field_c.setWidgetBounds((-320 + var2_int) / 2, 320, -2147483648, -(var5 * 2) + var3 - 120, var5);
-          la.field_c.field_Ab = wh.a(-82, la.field_c.field_pb, 3, 11579568, 8421504, 2105376);
-          AgeValidator.field_o.setWidgetBounds(24, -24 + la.field_c.field_M - 24, -2147483648, -20 + la.field_c.field_pb - 24, 16);
-          MenuSelectionInput.field_i.setWidgetBounds(120, 80, -2147483648, 24, la.field_c.field_pb - 44);
+          AccountAndClientServiceSupport.field_c.setWidgetBounds((-320 + var2_int) / 2, 320, -2147483648, -(var5 * 2) + var3 - 120, var5);
+          AccountAndClientServiceSupport.field_c.field_Ab = ChatColorAndFrameSupport.createGradientNineSliceFrame(-82, AccountAndClientServiceSupport.field_c.field_pb, 3, 11579568, 8421504, 2105376);
+          AgeValidator.field_o.setWidgetBounds(24, -24 + AccountAndClientServiceSupport.field_c.field_M - 24, -2147483648, -20 + AccountAndClientServiceSupport.field_c.field_pb - 24, 16);
+          MenuSelectionInput.field_i.setWidgetBounds(120, 80, -2147483648, 24, AccountAndClientServiceSupport.field_c.field_pb - 44);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "nj.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

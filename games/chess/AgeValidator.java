@@ -27,7 +27,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param1);
-          if (!lg.isDecimalInteger((byte) 108, var5)) {
+          if (!ChatVisibilityAndAccountResultState.isDecimalInteger((byte) 108, var5)) {
             stackIn_3_0 = AsyncUrlDownload.field_b;
             return stackIn_3_0;
           }

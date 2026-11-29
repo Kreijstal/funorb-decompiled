@@ -115,7 +115,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           }
           var8.unlink(-2193);
           var8.unlinkSecondary(-1);
-          wg.field_w = wg.field_w - 1;
+          HorizontalSpriteSlider.field_w = HorizontalSpriteSlider.field_w - 1;
           var9 = EditableTextField.field_U;
           var9.writeCipheredByte(param0, -104);
           var9.position = var9.position + 1;
@@ -148,8 +148,8 @@ abstract class ArchiveRequest extends DualLinkNode {
         var2 = Chess.field_G;
         try {
           ByteStorage.field_a = null;
-          wc.field_v = 0;
-          wg.field_w = 0;
+          TextFieldFrameRenderer.field_v = 0;
+          HorizontalSpriteSlider.field_w = 0;
           ContactRosterAndTextSupport.field_e.clear(-31023);
           AudioAndLogoMaterialSupport.field_e.clear(-31023);
           var1 = DateInputWidget.field_M.first(false);
@@ -186,7 +186,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         ModalDialogHost.field_R[28] = RichTextWidget.field_Z;
         ModalDialogHost.field_R[6] = BirthDateChatEnableForm.field_L;
         ModalDialogHost.field_R[34] = LobbyRosterAndInterfaceSupport.field_e;
-        ModalDialogHost.field_R[33] = qm.field_a;
+        ModalDialogHost.field_R[33] = ChessScreenAndThemeSupport.field_a;
         ModalDialogHost.field_R[13] = ChatAndFontSupport.field_b;
         ModalDialogHost.field_R[21] = PasswordLoginCredentials.field_g;
         ModalDialogHost.field_R[30] = DequeWidgetContainer.field_H;
@@ -201,14 +201,14 @@ abstract class ArchiveRequest extends DualLinkNode {
         ModalDialogHost.field_R[0] = ChessMenuAndNotationSupport.field_e;
         ModalDialogHost.field_R[11] = IntrusiveNodeHashTable.field_f;
         ModalDialogHost.field_R[23] = LoginPanel.field_P;
-        ModalDialogHost.field_R[31] = ue.field_b;
+        ModalDialogHost.field_R[31] = LobbyActionPackets.field_b;
         ModalDialogHost.field_R[19] = ArchiveErrorAndLobbyText.field_a;
         ModalDialogHost.field_R[26] = ChessSceneryCatalog.field_c;
         ModalDialogHost.field_R[37] = LobbyPlayerRow.field_Zb;
         ModalDialogHost.field_R[2] = DiskArchiveRequest.field_y;
         ModalDialogHost.field_R[9] = PasswordValidationSupport.field_a;
         ModalDialogHost.field_R[param0] = FullscreenNoticeType.field_d;
-        ModalDialogHost.field_R[10] = oh.field_d;
+        ModalDialogHost.field_R[10] = LobbyActionAndArchiveSupport.field_d;
         ModalDialogHost.field_R[5] = KeyboardInputHandler.field_c;
         ModalDialogHost.field_R[25] = ChessAchievementSubmission.field_p;
         ModalDialogHost.field_R[1] = LobbySessionSupport.field_a;

@@ -29,10 +29,10 @@ final class AccountNameCheck {
     }
 
     final static void unpackChatVisibilityPreferences(int param0, int param1) {
-        sg.field_d = 3 & param1 >> 4;
+        ChatTextAndNavigationSupport.field_d = 3 & param1 >> 4;
         GuestPlayConfirmationForm.field_Q = (param1 & 13) >> 2;
-        if (!(sg.field_d <= 2)) {
-          sg.field_d = 2;
+        if (!(ChatTextAndNavigationSupport.field_d <= 2)) {
+          ChatTextAndNavigationSupport.field_d = 2;
         }
         WeightedLruCache.field_d = 3 & param1;
         if (2 >= GuestPlayConfirmationForm.field_Q) {

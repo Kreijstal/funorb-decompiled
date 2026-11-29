@@ -60,7 +60,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         int var12Lifetime1;
         int var13Lifetime1;
         var5 = BufferedSocket.field_k;
-        var6 = rf.field_b;
+        var6 = ClientAudioAndRenderSupport.field_b;
         this.field_j = -1;
         if (AsyncUrlDownload.field_k == null) {
           AsyncUrlDownload.field_k = new RgbSprite(0, 0);
@@ -76,7 +76,7 @@ final class ChessBoardRenderer extends ChessBoardState {
           IndexedSpriteState.field_f.bindAsRenderTarget();
         }
         this.renderBoardTileMesh(param3, param1, 64, -13147);
-        if (rn.field_b != 0 &&
+        if (AccountOverlayLayout.field_b != 0 &&
           NameSuggestionsPanel.field_Q) {
           this.field_A.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
@@ -104,11 +104,11 @@ final class ChessBoardRenderer extends ChessBoardState {
           var19 = var17 & -16773121;
           if (var18 != 0) {
             var20 = DualLinkDeque.field_f[var19];
-            var21 = ig.field_f[var19];
+            var21 = ChessPieceAndFontSupport.field_f[var19];
             var22 = GzipInflater.field_c[var19];
           } else {
             var20 = RichTextWidget.field_N[var19];
-            var21 = jj.field_c[var19];
+            var21 = ClientOverlayAndReplySupport.field_c[var19];
             var22 = ChessTextAndInterfaceSupport.field_b[var19];
           }
           boolean decompiledFrameRemainder0 = true;
@@ -118,7 +118,7 @@ final class ChessBoardRenderer extends ChessBoardState {
             param0 -= 4;
             param2 -= 4;
             var23 = new int[]{64 + (param0 << 7), param1 << 7, 64 + (param2 << 7), 65536, 0, 0, 0, 65536, 0, 0, 0, 65536};
-            if (rn.field_b != 0 &&
+            if (AccountOverlayLayout.field_b != 0 &&
               NameSuggestionsPanel.field_Q &&
               var16 != var8) {
               this.field_A.bindAsRenderTarget();
@@ -214,7 +214,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         var11 = Chess.field_G;
         this.applyBoardShadowLayer(-73);
         this.field_S.draw(0, 0);
-        if (rn.field_b != 0) {
+        if (AccountOverlayLayout.field_b != 0) {
           this.field_A.drawWithOpacity(0, 0, 128);
         }
         var4 = 0;
@@ -517,7 +517,7 @@ final class ChessBoardRenderer extends ChessBoardState {
             var13.projectAndDrawWithTransforms(param0, var12);
             if (IntrusiveDeque.field_f == -1 &&
               this.field_j == -1 &&
-              this.field_S.isOpaqueAtScreenPosition(0, 0, BufferedSocket.field_k, rf.field_b)) {
+              this.field_S.isOpaqueAtScreenPosition(0, 0, BufferedSocket.field_k, ClientAudioAndRenderSupport.field_b)) {
               this.field_j = var11;
             }
           }
@@ -626,13 +626,13 @@ final class ChessBoardRenderer extends ChessBoardState {
           stackIn_5_0 = 0;
           stackIn_5_1 = var5_int;
           stackIn_5_2 = 640;
-          if (rn.field_b == 2) {
+          if (AccountOverlayLayout.field_b == 2) {
             stackIn_6_3 = 126;
           } else {
             stackIn_6_3 = 480 - var5_int;
           }
-          SoftwareRasterizer.fillRectangle(stackIn_5_0, stackIn_5_1, stackIn_5_2, stackIn_6_3, ArchiveLoadingProgress.field_a[qm.field_g]);
-          if (0 != rn.field_b) {
+          SoftwareRasterizer.fillRectangle(stackIn_5_0, stackIn_5_1, stackIn_5_2, stackIn_6_3, ArchiveLoadingProgress.field_a[ChessScreenAndThemeSupport.field_g]);
+          if (0 != AccountOverlayLayout.field_b) {
             for (var6_int = -16; var6_int <= 16; var6_int += 4) {
               for (var7 = -16; var7 <= 16; var7 += 4) {
                 var8_ref_int__ = new int[]{var7 + param1 << 7, 42, var6_int + param3 << 7, 65536, 0, 0, 0, 65536, 0, 0, 0, 65536};
@@ -640,17 +640,17 @@ final class ChessBoardRenderer extends ChessBoardState {
               }
             }
           }
-          if (2 == rn.field_b) {
+          if (2 == AccountOverlayLayout.field_b) {
             for (var6_int = 0; var6_int < 2; var6_int++) {
               for (var7 = -16; var7 <= 16; var7++) {
                 for (var8 = -16; var8 <= 16; var8++) {
                   if (!(6 > Math.abs(var7)) ||
                     !(Math.abs(var8) < 6)) {
-                    var9 = wc.field_z[qm.field_g][16 + var8][var7 + 16];
+                    var9 = TextFieldFrameRenderer.field_z[ChessScreenAndThemeSupport.field_g][16 + var8][var7 + 16];
                     if ((0 != var6_int ||
                       11 > var9) && (var6_int != 1 ||
                       var9 >= 11) && (var9 > 0 &&
-                      var9 < QuickChatMenuSupport.field_h[qm.field_g])) {
+                      var9 < QuickChatMenuSupport.field_h[ChessScreenAndThemeSupport.field_g])) {
                       var13 = LobbyContactSupport.field_c[var9];
                       var14 = var13;
                       var14Lifetime1 = var13;
@@ -669,7 +669,7 @@ final class ChessBoardRenderer extends ChessBoardState {
             }
           }
           var6 = new int[]{param2, -6, 0, 63488, 0, 0, 0, 63488, 0, 0, 0, 63488};
-          if (rn.field_b != 0) {
+          if (AccountOverlayLayout.field_b != 0) {
             LobbyActionAndBoardResources.field_g.projectAndDrawWithTransforms(param0, var6);
           }
           AsyncUrlDownload.field_k.bindAsRenderTarget();
@@ -748,7 +748,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         int var3 = param1 / 8;
         int var4 = param1 % 8;
         int var5 = -65 % ((55 - param0) / 50);
-        return sj.chessFileLabels[var4] + (1 + var3);
+        return MarkerSliderRenderer.chessFileLabels[var4] + (1 + var3);
     }
 
     final int drawFlatChessBoard(boolean param0, boolean param1, int param2, int param3, byte param4, boolean param5) {
@@ -870,7 +870,7 @@ final class ChessBoardRenderer extends ChessBoardState {
               var23 = stackIn_52_0;
               AudioAndLogoMaterialSupport.field_c[var22][var23][var19][var18].drawOpaque(var11Lifetime1, var12Lifetime1);
             } else {
-              if (rn.field_b != 0) {
+              if (AccountOverlayLayout.field_b != 0) {
                 var26 = MouseInputHandler.field_d[var19][var18].copy();
                 for (var22 = 0; 4 > var22; var22++) {
                   var26.addOutline(16711680);
@@ -885,8 +885,8 @@ final class ChessBoardRenderer extends ChessBoardState {
             if (param1 &&
               BufferedSocket.field_k >= var11Lifetime1 &&
               BufferedSocket.field_k < 45 + var11Lifetime1 &&
-              rf.field_b >= var12Lifetime1 &&
-              45 + var12Lifetime1 > rf.field_b) {
+              ClientAudioAndRenderSupport.field_b >= var12Lifetime1 &&
+              45 + var12Lifetime1 > ClientAudioAndRenderSupport.field_b) {
               this.field_j = var15;
               var21 = 128 + (int)(63.0 * Math.sin((double)SettingsTextAndOverlayState.field_a / 10.0));
               SoftwareRasterizer.fillRectangleAlpha(var11Lifetime1, var12Lifetime1, 45, 45, var20, var21);
@@ -897,7 +897,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         for (var14Lifetime1 = 0; var14Lifetime1 < 8; var14Lifetime1++) {
           var11Lifetime2 = -180 + 45 * var14Lifetime1 + 320;
           var12Lifetime2 = 45 + var10;
-          stackIn_75_0 = jj.field_b;
+          stackIn_75_0 = ClientOverlayAndReplySupport.field_b;
           stackIn_75_1 = var13;
           if (param0) {
             stackIn_76_2 = 7 - var14Lifetime1;
@@ -907,7 +907,7 @@ final class ChessBoardRenderer extends ChessBoardState {
           ((BinaryBitmapFont) (Object) stackIn_75_0).drawCentred(stackIn_75_1[stackIn_76_2], 22 + var11Lifetime2, var12Lifetime2 + 14, 15794175, 1);
           var12Lifetime2Lifetime1 = var10 - 45 * var14Lifetime1;
           var11Lifetime2Lifetime1 = 140;
-          stackIn_78_0 = jj.field_b;
+          stackIn_78_0 = ClientOverlayAndReplySupport.field_b;
           if (!param0) {
             stackIn_79_1 = var14Lifetime1 + 1;
           } else {
@@ -1139,7 +1139,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         }
         for (var6 = 0; var6 < this.field_z.length; var6++) {
           var7 = this.field_r[this.field_z.length + (-var6 - 1)];
-          if (rn.field_b != 0 &&
+          if (AccountOverlayLayout.field_b != 0 &&
             this.field_N[var6] != null &&
             param1 != var7) {
             this.field_N[var6].draw(0, 0);
@@ -1175,12 +1175,12 @@ final class ChessBoardRenderer extends ChessBoardState {
           if (param3 != -40) {
             this.field_K = (ChessBoardRenderer) null;
           }
-          var13 = rd.a(16, param3 ^ 39, param0);
+          var13 = FixedPointAndSpriteSupport.toFixedPointArray(16, param3 ^ 39, param0);
           var10 = var13;
           var9 = var10;
           var5 = var9;
-          var18 = rd.a(16, -1, param1);
-          var19 = rd.a(16, -1, param2);
+          var18 = FixedPointAndSpriteSupport.toFixedPointArray(16, -1, param1);
+          var19 = FixedPointAndSpriteSupport.toFixedPointArray(16, -1, param2);
           var8 = new int[]{this.field_I, this.field_C, this.field_Q, var13[0], var13[1], var13[2], var18[0], var18[1], var18[2], var19[0], var19[1], var19[2]};
           stackIn_3_0 = var8;
           return stackIn_3_0;

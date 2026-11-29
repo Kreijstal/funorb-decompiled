@@ -142,7 +142,7 @@ final class SpriteDecodeAndDisplaySupport {
                   var9 = 0;
                   break;
                 }
-                param2 = param2 + (255 & wk.field_e[param3]);
+                param2 = param2 + (255 & NamedSpriteAndAccountUiSupport.field_e[param3]);
               }
             }
             var10Lifetime1 = 0;

@@ -27,7 +27,7 @@ final class FramedTextWidgetRenderer implements WidgetRenderer {
         int var11 = 0;
         int var12 = 0;
         int var13 = 0;
-        od var14 = null;
+        WhirlpoolAndBrowserSupport var14 = null;
         UiWidget stackIn_3_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -37,12 +37,12 @@ final class FramedTextWidgetRenderer implements WidgetRenderer {
         int var11Lifetime1;
         int var12Lifetime1;
         try {
-          if (param4 instanceof od) {
+          if (param4 instanceof WhirlpoolAndBrowserSupport) {
             stackIn_3_0 = (UiWidget) (param4);
           } else {
             stackIn_3_0 = null;
           }
-          var14 = (od) (stackIn_3_0);
+          var14 = (WhirlpoolAndBrowserSupport) (stackIn_3_0);
           SoftwareRasterizer.fillRectangle(param1 + param4.field_u, param2 + param4.field_r, param4.field_y, param4.field_C, this.field_l);
           if (param0 < 58) {
             this.field_p = (BitmapFont) null;
@@ -96,7 +96,7 @@ final class FramedTextWidgetRenderer implements WidgetRenderer {
             return;
           }
           while (var5 != null) {
-            sj.writeHighscoreSubmissionPacket(0, param1, var5);
+            MarkerSliderRenderer.writeHighscoreSubmissionPacket(0, param1, var5);
             var5 = (ChessMatchStatsSubmission) (MultiMarkerSliderWidget.field_O.nextBackward((byte) -112));
           }
           var4 = (HighscoreQuery) (InteractiveWidget.field_L.beginBackward(-18110));

@@ -52,7 +52,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         try {
           var4_int = 76 / ((param0 - 9) / 61);
           if (EmailFormatValidator.decodeSpriteSheetFromArchive(param3, param1, param2, (byte) 83)) {
-            return rf.buildDecodedRgbOrArgbSprites((byte) 8);
+            return ClientAudioAndRenderSupport.buildDecodedRgbOrArgbSprites((byte) 8);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -77,9 +77,9 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
 
     BirthDateChatEnableForm(int param0, int param1, int param2, int param3) {
         super(param0, param1, param2, param3, (WidgetRenderer) null);
-        this.field_J = new NumericDateInputWidget(new wc(10000536), LobbyNoticeAndLoadingText.field_f, 0, 0, 140, 25);
+        this.field_J = new NumericDateInputWidget(new TextFieldFrameRenderer(10000536), LobbyNoticeAndLoadingText.field_f, 0, 0, 140, 25);
         this.field_J.setDateValidator(false, new BirthDateValidator());
-        this.field_N = new InteractiveWidget(sg.field_e, (WidgetEventListener) (this));
+        this.field_N = new InteractiveWidget(ChatTextAndNavigationSupport.field_e, (WidgetEventListener) (this));
         this.field_E = new UiWidget[]{(UiWidget) ((Object) this.field_J), (UiWidget) ((Object) this.field_N)};
         this.field_N.field_n = (WidgetRenderer) ((Object) new AccountActionButtonRenderer());
         this.refreshLayout((byte) 113);
@@ -127,10 +127,10 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
 
     final static int packChatVisibilityPreferences(int param0) {
         if (param0 >= 32) {
-          return WeightedLruCache.field_d + ((GuestPlayConfirmationForm.field_Q << 2) + (sg.field_d << 4));
+          return WeightedLruCache.field_d + ((GuestPlayConfirmationForm.field_Q << 2) + (ChatTextAndNavigationSupport.field_d << 4));
         }
         BirthDateChatEnableForm.clearDeclaredStaticReferences(5);
-        return WeightedLruCache.field_d + ((GuestPlayConfirmationForm.field_Q << 2) + (sg.field_d << 4));
+        return WeightedLruCache.field_d + ((GuestPlayConfirmationForm.field_Q << 2) + (ChatTextAndNavigationSupport.field_d << 4));
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

@@ -87,7 +87,7 @@ final class NineSlicePanelSprites {
             return stackIn_3_0;
           }
           if (ChatAndSpriteState.field_g == 0 &&
-            null != ib.field_d) {
+            null != LobbySelectionState.field_d) {
             var2 = BufferedRandomAccessFile.field_l;
           }
           if (ChatAndSpriteState.field_g == 2 &&
@@ -122,7 +122,7 @@ final class NineSlicePanelSprites {
             if (var6 == 2) {
               var4 = MatchingFieldValidator.substituteIndexedPlaceholders(AccountCheckboxRenderer.field_d, new String[]{FullscreenNoticeType.field_c}, (byte) -97);
               var8 = MatchingFieldValidator.substituteIndexedPlaceholders(EmailSyntaxResult.field_d, new String[]{var3}, (byte) -110);
-              var7 = BoundedRandomAccessFile.field_f.field_M - (-uc.field_c.field_M + 485) - (-LobbyAssetsAndRequests.field_a.stringWidth(var8) + LobbyAssetsAndRequests.field_a.stringWidth(var4));
+              var7 = BoundedRandomAccessFile.field_f.field_M - (-AccountResultAndMouseInputState.field_c.field_M + 485) - (-LobbyAssetsAndRequests.field_a.stringWidth(var8) + LobbyAssetsAndRequests.field_a.stringWidth(var4));
               if (var7 < 0) {
                 var7 = 0;
               }
@@ -147,7 +147,7 @@ final class NineSlicePanelSprites {
                   var6 = 1;
                 }
               }
-              if (!wk.a((byte) 119)) {
+              if (!NamedSpriteAndAccountUiSupport.a((byte) 119)) {
                 stackIn_65_0 = "<img=3>: ";
               } else {
                 stackIn_65_0 = ": ";
@@ -168,7 +168,7 @@ final class NineSlicePanelSprites {
                 var5 = "";
               }
               var9 = LobbyAssetsAndRequests.field_a.stringWidth(var4);
-              if (!wk.a((byte) 118)) {
+              if (!NamedSpriteAndAccountUiSupport.a((byte) 118)) {
                 if (BoundedRandomAccessFile.field_f.field_F &&
                   var9 > (-BoundedRandomAccessFile.field_f.field_U + BufferedSocket.field_k)) {
                   if (LobbyChatMenuState.field_b) {
@@ -184,11 +184,11 @@ final class NineSlicePanelSprites {
                 }
               }
             }
-            TextLineMetrics.a(var4 + BitmapFont.escapeMarkup(sg.field_c.toString()), var7, -1, var5, TextFieldValidator.field_i[var6]);
+            TextLineMetrics.a(var4 + BitmapFont.escapeMarkup(ChatTextAndNavigationSupport.field_c.toString()), var7, -1, var5, TextFieldValidator.field_i[var6]);
             if (!SingleChildWidgetContainer.field_L) {
-              uc.field_c.field_F = false;
+              AccountResultAndMouseInputState.field_c.field_F = false;
             }
-            if (uc.field_c.field_F) {
+            if (AccountResultAndMouseInputState.field_c.field_F) {
               var1 = MatchingFieldValidator.substituteIndexedPlaceholders(ChatAndSpriteState.field_h, new String[]{var3, FullscreenNoticeType.field_c}, (byte) -50);
             }
           }
@@ -260,9 +260,9 @@ final class NineSlicePanelSprites {
         int var10 = 0;
         var10 = Chess.field_G;
         try {
-          var1_int = -vh.field_g + DelayedGamePacket.field_o;
-          vh.field_g = -(var1_int >> 1) + MenuSelectionInput.field_k;
-          DelayedGamePacket.field_o = var1_int + vh.field_g;
+          var1_int = -LobbyOutputAndQuickChatSupport.field_g + DelayedGamePacket.field_o;
+          LobbyOutputAndQuickChatSupport.field_g = -(var1_int >> 1) + MenuSelectionInput.field_k;
+          DelayedGamePacket.field_o = var1_int + LobbyOutputAndQuickChatSupport.field_g;
           LobbyTabLayout.field_c = -(LobbyMenuAndPiecePreviewResources.field_d >> 1) + LobbyScrollbar.field_Fb;
           var2 = LobbyTabLayout.field_c;
           var3 = 0;
@@ -276,7 +276,7 @@ final class NineSlicePanelSprites {
                 if (~StatefulWidgetRenderer.field_u.field_h == ~var4) {
                   var5 = CacheEntry.field_w;
                 } else {
-                  var5 = ni.field_d;
+                  var5 = AccountPayloadAndStartupSupport.field_d;
                 }
               } else {
                 var5 = SettingsTextAndOverlayState.field_b;
@@ -289,9 +289,9 @@ final class NineSlicePanelSprites {
               var8 = MenuSelectionInput.field_k - (var7 >> 1);
               if (var4 >= 0) {
                 if (~StatefulWidgetRenderer.field_u.field_h == ~var4) {
-                  stackIn_24_0 = ig.field_b;
+                  stackIn_24_0 = ChessPieceAndFontSupport.field_b;
                 } else {
-                  stackIn_24_0 = uc.field_g;
+                  stackIn_24_0 = AccountResultAndMouseInputState.field_g;
                 }
                 var9 = stackIn_24_0;
                 var2 = var2 + UiWidget.field_z;
@@ -301,10 +301,10 @@ final class NineSlicePanelSprites {
                 var2 = var2 + FaceNormal.field_e;
               }
               if (var4 >= 0) {
-                MidiPcmStream.field_M.drawString(var6, var8, var2 + th.field_a, var5, -1);
+                MidiPcmStream.field_M.drawString(var6, var8, var2 + QuickChatCacheSupport.field_a, var5, -1);
                 var2 = var2 + (LoginCredentialType.field_a + (UiWidget.field_z + FaceNormal.field_e));
               } else {
-                sj.field_d.drawString(var6, var8, var2 + DebouncedFieldValidator.field_f, var5, -1);
+                MarkerSliderRenderer.field_d.drawString(var6, var8, var2 + DebouncedFieldValidator.field_f, var5, -1);
                 var2 = var2 + MusicPatchNode.field_r;
               }
               var3++;

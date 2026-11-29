@@ -269,10 +269,10 @@ class UiWidget extends IntrusiveNode {
           if (param3) {
             if (0 != ReflectionCheckRequest.field_p) {
               if (var5 == 0) {
-                if (0 == th.field_d) {
-                  if (((wh.field_f == 0)) &&
+                if (0 == QuickChatCacheSupport.field_d) {
+                  if (((ChatColorAndFrameSupport.field_f == 0)) &&
                     ((DiskCacheWorker.field_h != 0))) {
-                    this.pointerReleased(rf.field_b, this, param2, BufferedSocket.field_k, 0, param1);
+                    this.pointerReleased(ClientAudioAndRenderSupport.field_b, this, param2, BufferedSocket.field_k, 0, param1);
                     var8 = AwtRasterBuffer.field_a;
                     if (var8 != null) {
                       if (!(var8.field_p instanceof WidgetDropListener)) {
@@ -284,17 +284,17 @@ class UiWidget extends IntrusiveNode {
                     }
                     if (var7 != 0 &&
                       var5 != 0 &&
-                      th.field_d != 0) {
+                      QuickChatCacheSupport.field_d != 0) {
                       this.blur(102);
                     }
                   }
                 } else {
-                  if (this.pointerPressed(th.field_d, TextHotspotBounds.field_m, StartupProgressSupport.field_f, (byte) 88, this, param1, param2)) {
+                  if (this.pointerPressed(QuickChatCacheSupport.field_d, TextHotspotBounds.field_m, StartupProgressSupport.field_f, (byte) 88, this, param1, param2)) {
                     param3 = false;
                   }
-                  if (((wh.field_f == 0)) &&
+                  if (((ChatColorAndFrameSupport.field_f == 0)) &&
                     ((DiskCacheWorker.field_h != 0))) {
-                    this.pointerReleased(rf.field_b, this, param2, BufferedSocket.field_k, 0, param1);
+                    this.pointerReleased(ClientAudioAndRenderSupport.field_b, this, param2, BufferedSocket.field_k, 0, param1);
                     var9 = AwtRasterBuffer.field_a;
                     if (var9 != null) {
                       if (!(var9.field_p instanceof WidgetDropListener)) {
@@ -308,17 +308,17 @@ class UiWidget extends IntrusiveNode {
                 }
                 break regionExit1;
               }
-              this.handleWheel(78, ReflectionCheckRequest.field_p, param1, this, param2, rf.field_b, BufferedSocket.field_k);
+              this.handleWheel(78, ReflectionCheckRequest.field_p, param1, this, param2, ClientAudioAndRenderSupport.field_b, BufferedSocket.field_k);
             }
-            if (0 == th.field_d) {
-              if (((wh.field_f == 0)) &&
+            if (0 == QuickChatCacheSupport.field_d) {
+              if (((ChatColorAndFrameSupport.field_f == 0)) &&
                 ((DiskCacheWorker.field_h != 0))) {
-                this.pointerReleased(rf.field_b, this, param2, BufferedSocket.field_k, 0, param1);
+                this.pointerReleased(ClientAudioAndRenderSupport.field_b, this, param2, BufferedSocket.field_k, 0, param1);
                 var11 = AwtRasterBuffer.field_a;
                 if (var11 == null) {
                   if (((var7 != 0)) &&
                     ((var5 != 0)) &&
-                    ((th.field_d != 0))) {
+                    ((QuickChatCacheSupport.field_d != 0))) {
                     this.blur(102);
                   }
                 } else {
@@ -326,7 +326,7 @@ class UiWidget extends IntrusiveNode {
                     AwtRasterBuffer.field_a = null;
                     if (((var7 != 0)) &&
                       ((var5 != 0)) &&
-                      ((th.field_d != 0))) {
+                      ((QuickChatCacheSupport.field_d != 0))) {
                       this.blur(102);
                     }
                   } else {
@@ -334,7 +334,7 @@ class UiWidget extends IntrusiveNode {
                     AwtRasterBuffer.field_a = null;
                     if (((var7 != 0)) &&
                       ((var5 != 0)) &&
-                      ((th.field_d != 0))) {
+                      ((QuickChatCacheSupport.field_d != 0))) {
                       this.blur(102);
                     }
                   }
@@ -342,16 +342,16 @@ class UiWidget extends IntrusiveNode {
               }
               break regionExit1;
             }
-            if (!this.pointerPressed(th.field_d, TextHotspotBounds.field_m, StartupProgressSupport.field_f, (byte) 88, this, param1, param2)) {
+            if (!this.pointerPressed(QuickChatCacheSupport.field_d, TextHotspotBounds.field_m, StartupProgressSupport.field_f, (byte) 88, this, param1, param2)) {
               if (var5 == 0) {
-                if (((wh.field_f == 0)) &&
+                if (((ChatColorAndFrameSupport.field_f == 0)) &&
                   ((DiskCacheWorker.field_h != 0))) {
-                  this.pointerReleased(rf.field_b, this, param2, BufferedSocket.field_k, 0, param1);
+                  this.pointerReleased(ClientAudioAndRenderSupport.field_b, this, param2, BufferedSocket.field_k, 0, param1);
                   var12 = AwtRasterBuffer.field_a;
                   if (var12 == null) {
                     if (var7 != 0 &&
                       var5 != 0 &&
-                      th.field_d != 0) {
+                      QuickChatCacheSupport.field_d != 0) {
                       this.blur(102);
                       break regionExit1;
                     }
@@ -360,7 +360,7 @@ class UiWidget extends IntrusiveNode {
                       AwtRasterBuffer.field_a = null;
                       if (var7 != 0 &&
                         var5 != 0 &&
-                        th.field_d != 0) {
+                        QuickChatCacheSupport.field_d != 0) {
                         this.blur(102);
                       }
                     } else {
@@ -378,16 +378,16 @@ class UiWidget extends IntrusiveNode {
             } else {
               param3 = false;
             }
-            if ((wh.field_f == 0) &&
+            if ((ChatColorAndFrameSupport.field_f == 0) &&
               (DiskCacheWorker.field_h != 0)) {
-              this.pointerReleased(rf.field_b, this, param2, BufferedSocket.field_k, 0, param1);
+              this.pointerReleased(ClientAudioAndRenderSupport.field_b, this, param2, BufferedSocket.field_k, 0, param1);
               var19 = AwtRasterBuffer.field_a;
               if (var19 != null) {
                 if (!(var19.field_p instanceof WidgetDropListener)) {
                   AwtRasterBuffer.field_a = null;
                   if (var7 != 0 &&
                     var5 != 0 &&
-                    th.field_d != 0) {
+                    QuickChatCacheSupport.field_d != 0) {
                     this.blur(102);
                     break regionExit1;
                   }
@@ -396,7 +396,7 @@ class UiWidget extends IntrusiveNode {
                   AwtRasterBuffer.field_a = null;
                   if (var7 != 0 &&
                     var5 != 0 &&
-                    th.field_d != 0) {
+                    QuickChatCacheSupport.field_d != 0) {
                     this.blur(102);
                     break regionExit1;
                   }
@@ -404,18 +404,18 @@ class UiWidget extends IntrusiveNode {
                 break regionExit1;
               }
               if ((var7 != 0) && (var5 != 0 &&
-                th.field_d != 0)) {
+                QuickChatCacheSupport.field_d != 0)) {
                 this.blur(102);
               }
             }
           } else {
             if (var5 != 0 &&
-              th.field_d != 0) {
+              QuickChatCacheSupport.field_d != 0) {
               this.blur(102);
             }
           }
         }
-        DiskCacheWorker.field_h = wh.field_f;
+        DiskCacheWorker.field_h = ChatColorAndFrameSupport.field_f;
         StandardContentDialog.updateTooltipState(this.getTooltipText(0), true);
         return param3;
     }
@@ -439,7 +439,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          var5_int = this.containsPointer(rf.field_b, param3, param0, (byte) -117, BufferedSocket.field_k) ? 1 : 0;
+          var5_int = this.containsPointer(ClientAudioAndRenderSupport.field_b, param3, param0, (byte) -117, BufferedSocket.field_k) ? 1 : 0;
           stackIn_2_0 = this.field_w;
           if (var5_int != 0) {
             stackIn_3_1 = 0;

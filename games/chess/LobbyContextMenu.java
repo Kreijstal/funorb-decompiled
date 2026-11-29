@@ -202,7 +202,7 @@ final class LobbyContextMenu extends LobbyWidget {
           RichTextLayout.field_i.setWidgetBounds(SoftwareRasterizer.field_h - 360 >> 1, 360, -2147483648, -10 + (-120 + SoftwareRasterizer.field_c - 14), 10);
           LobbyChatMenuState.field_f.setWidgetBounds(0, RichTextLayout.field_i.field_M, -2147483648, 24, 0);
           QuickChatMenuSupport.field_c.setWidgetBounds(0, RichTextLayout.field_i.field_M, -2147483648, -24 + RichTextLayout.field_i.field_pb, 24);
-          QuickChatMenuSupport.field_c.field_Ab = wh.a(67, QuickChatMenuSupport.field_c.field_pb, 3, 11579568, 8421504, 1);
+          QuickChatMenuSupport.field_c.field_Ab = ChatColorAndFrameSupport.createGradientNineSliceFrame(67, QuickChatMenuSupport.field_c.field_pb, 3, 11579568, 8421504, 1);
           ArrayWidgetContainer.field_G.setWidgetBounds(5, -10 + QuickChatMenuSupport.field_c.field_M, -2147483648, -2 + (-24 + (-10 + QuickChatMenuSupport.field_c.field_pb)), 5);
           BufferedSocket.field_d.setWidgetBounds((-80 + QuickChatMenuSupport.field_c.field_M) / 2, 80, -2147483648, 24, -24 + QuickChatMenuSupport.field_c.field_pb - 5);
           QuickChatPhraseDefinition.layoutLobbyContactPane(2);
@@ -236,7 +236,7 @@ final class LobbyContextMenu extends LobbyWidget {
         if (param1 > -11) {
           return -5;
         }
-        if (0 != th.field_d) {
+        if (0 != QuickChatCacheSupport.field_d) {
           return -1;
         }
         return this.field_Pb;
@@ -402,7 +402,7 @@ final class LobbyContextMenu extends LobbyWidget {
         var6 = var6 + 2 * this.field_Ib;
         var7Lifetime1 = this.field_Eb - (-(this.field_Fb * this.field_Sb) - this.field_Eb);
         var8Lifetime1 = HighscorePlayerEntry.fitPopupWidth(var6, param0, param1, param4);
-        var9 = sg.a(param3, var7Lifetime1, param2, 0);
+        var9 = ChatTextAndNavigationSupport.fitPopupVerticalPosition(param3, var7Lifetime1, param2, 0);
         this.setWidgetBounds(var8Lifetime1, var6, -2147483648, var7Lifetime1, var9);
         for (var10 = 0; this.field_Sb > var10; var10++) {
           this.field_Gb[var10].setBoundsAndLayoutContents(-(2 * this.field_Ib) + var6, this.field_Mb, this.field_Fb, this.field_Ib, this.field_Fb * var10 + this.field_Eb, (byte) -22, this.field_Rb);

@@ -80,7 +80,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(17, 39, HuffmanCodec.field_b);
               }
             } else {
-              var5.addListenerButton((byte) -114, (WidgetEventListener) (this), sg.field_e);
+              var5.addListenerButton((byte) -114, (WidgetEventListener) (this), ChatTextAndNavigationSupport.field_e);
             }
             if (param1.statusCode != 3) {
               if (param1.statusCode == 6) {
@@ -94,7 +94,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent(new RegistrationAgreementPane(this), param2 ^ -101);
               return;
             }
-            var5.addListenerButton((byte) -114, (WidgetEventListener) (this), sg.field_e);
+            var5.addListenerButton((byte) -114, (WidgetEventListener) (this), ChatTextAndNavigationSupport.field_e);
           }
           this.replaceContent(var5, 108);
           return;

@@ -102,7 +102,7 @@ final class AccountAndMenuSupport {
           }
           var6 = stackIn_4_0;
           if (TextLineMetrics.field_g == 0) {
-            var7 = TextFieldValidator.a(var11, -9224, sj.field_d, CachedArchiveSource.field_A, 480);
+            var7 = TextFieldValidator.a(var11, -9224, MarkerSliderRenderer.field_d, CachedArchiveSource.field_A, 480);
             var8 = 3 + var7;
             LobbyMenuAndPiecePreviewResources.field_e = new String[var8];
             PasswordLoginCredentials.field_l = new int[var8];
@@ -117,14 +117,14 @@ final class AccountAndMenuSupport {
             LobbyMenuAndPiecePreviewResources.field_e[var8 - 2] = var6;
             PasswordLoginCredentials.field_l[-2 + var8] = 0;
             ModalDialog.field_L[0] = 1;
-            LobbyMenuAndPiecePreviewResources.field_e[-1 + var8] = sj.field_m;
+            LobbyMenuAndPiecePreviewResources.field_e[-1 + var8] = MarkerSliderRenderer.field_m;
             PasswordLoginCredentials.field_l[-1 + var8] = 1;
             ModalDialog.field_L[1] = 2;
           } else {
             if (TextLineMetrics.field_g != 1) {
               throw new IllegalArgumentException();
             }
-            var7 = TextFieldValidator.a(var11, -9224, sj.field_d, CachedArchiveSource.field_A, 480);
+            var7 = TextFieldValidator.a(var11, -9224, MarkerSliderRenderer.field_d, CachedArchiveSource.field_A, 480);
             var8 = var7 + 2;
             LobbyMenuAndPiecePreviewResources.field_e = new String[var8];
             PasswordLoginCredentials.field_l = new int[var8];
@@ -136,7 +136,7 @@ final class AccountAndMenuSupport {
               LobbyMenuAndPiecePreviewResources.field_e[var9] = CachedArchiveSource.field_A[var9];
             }
             LobbyMenuAndPiecePreviewResources.field_e[-2 + var8] = "";
-            LobbyMenuAndPiecePreviewResources.field_e[var8 - 1] = sj.field_m;
+            LobbyMenuAndPiecePreviewResources.field_e[var8 - 1] = MarkerSliderRenderer.field_m;
             PasswordLoginCredentials.field_l[-1 + var8] = 0;
             ModalDialog.field_L[0] = 2;
           }
@@ -155,7 +155,7 @@ final class AccountAndMenuSupport {
             }
           }
           LobbyMenuAndPiecePreviewResources.field_d = StatefulWidgetRenderer.field_u.field_f * (UiWidget.field_z + FaceNormal.field_e << 1);
-          vh.field_g = -(var7Lifetime1 >> 1) + MenuSelectionInput.field_k;
+          LobbyOutputAndQuickChatSupport.field_g = -(var7Lifetime1 >> 1) + MenuSelectionInput.field_k;
           DelayedGamePacket.field_o = -(var7Lifetime1 >> 1) + var7Lifetime1 + MenuSelectionInput.field_k;
           if (param0 != -25) {
             field_b = (byte[][]) null;
@@ -170,7 +170,7 @@ final class AccountAndMenuSupport {
             LobbyMenuAndPiecePreviewResources.field_d = stackIn_38_0 + stackIn_39_1;
           }
           LobbyTabLayout.field_c = LobbyScrollbar.field_Fb - (LobbyMenuAndPiecePreviewResources.field_d >> 1);
-          StatefulWidgetRenderer.field_u.initializeSelection(0, EditableTextField.a((byte) 107, BufferedSocket.field_k, rf.field_b), param4, 0);
+          StatefulWidgetRenderer.field_u.initializeSelection(0, EditableTextField.a((byte) 107, BufferedSocket.field_k, ClientAudioAndRenderSupport.field_b), param4, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

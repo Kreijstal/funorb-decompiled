@@ -13,7 +13,7 @@ final class AccountAndArchiveBootstrapSupport {
         AccountSessionState.resetAccountDialogState((byte) 33);
         if (param0 == -59) {
           SecondaryNodeHashTable.field_g = true;
-          bc.field_d = true;
+          AudioVolumeAndLobbyText.field_d = true;
           LobbyOverlayState.field_e.closeAllDialogs(param0 ^ -59);
           MusicPatchNode.showAccountProgressDialog(-1845, AgeValidator.field_n, false);
           return;
@@ -140,7 +140,7 @@ final class AccountAndArchiveBootstrapSupport {
             }
             if (TextFieldValidator.field_k == 1) {
               if (LoginCredentials.field_b.status == 2) {
-                stackIn_14_0 = ic.handleArchiveConnectionFailure(125, -1);
+                stackIn_14_0 = LobbyFrameAndArchiveSupport.handleArchiveConnectionFailure(125, -1);
                 return stackIn_14_0;
               }
               if (LoginCredentials.field_b.status == 1) {
@@ -148,26 +148,26 @@ final class AccountAndArchiveBootstrapSupport {
               }
             }
             if (TextFieldValidator.field_k == 2) {
-              jj.field_a = new BufferedSocket((java.net.Socket) (LoginCredentials.field_b.result), AccountRegistrationPanel.field_N);
+              ClientOverlayAndReplySupport.field_a = new BufferedSocket((java.net.Socket) (LoginCredentials.field_b.result), AccountRegistrationPanel.field_N);
               var2 = new PacketBuffer(13);
-              LobbyContextMenuController.writeLobbyConnectionHandshake(ue.field_e, 11, uj.field_n, WidgetThemeAndTooltipStyle.field_t, var2);
+              LobbyContextMenuController.writeLobbyConnectionHandshake(LobbyActionPackets.field_e, 11, ProgressReplyAndPointerSupport.field_n, WidgetThemeAndTooltipStyle.field_t, var2);
               var2.writeByte(15, (byte) 95);
               var2.writeInt(LobbyTableRow.field_oc, (byte) -81);
-              jj.field_a.queueWrite(0, 13, (byte) -92, var2.data);
+              ClientOverlayAndReplySupport.field_a.queueWrite(0, 13, (byte) -92, var2.data);
               TextFieldValidator.field_k = TextFieldValidator.field_k + 1;
               ContactListRow.field_Pb = 30000L + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
             }
             if (TextFieldValidator.field_k == 3) {
-              if (jj.field_a.availableBytes(0) > 0) {
-                var1_int = jj.field_a.readSingleByte((byte) -103);
+              if (ClientOverlayAndReplySupport.field_a.availableBytes(0) > 0) {
+                var1_int = ClientOverlayAndReplySupport.field_a.readSingleByte((byte) -103);
                 if (0 != var1_int) {
-                  stackIn_26_0 = ic.handleArchiveConnectionFailure(118, var1_int);
+                  stackIn_26_0 = LobbyFrameAndArchiveSupport.handleArchiveConnectionFailure(118, var1_int);
                   return stackIn_26_0;
                 }
                 TextFieldValidator.field_k = TextFieldValidator.field_k + 1;
               } else {
                 if (ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2) > ContactListRow.field_Pb) {
-                  stackIn_23_0 = ic.handleArchiveConnectionFailure(-92, -2);
+                  stackIn_23_0 = LobbyFrameAndArchiveSupport.handleArchiveConnectionFailure(-92, -2);
                   return stackIn_23_0;
                 }
               }
@@ -179,8 +179,8 @@ final class AccountAndArchiveBootstrapSupport {
               stackIn_34_0 = -1;
               return stackIn_34_0;
             }
-            IntHashTable.field_c.attachSocket((byte) 45, jj.field_a, oh.field_b);
-            jj.field_a = null;
+            IntHashTable.field_c.attachSocket((byte) 45, ClientOverlayAndReplySupport.field_a, LobbyActionAndArchiveSupport.field_b);
+            ClientOverlayAndReplySupport.field_a = null;
             LoginCredentials.field_b = null;
             TextFieldValidator.field_k = 0;
             stackIn_32_0 = 0;
@@ -188,7 +188,7 @@ final class AccountAndArchiveBootstrapSupport {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return ic.handleArchiveConnectionFailure(-18, -3);
+            return LobbyFrameAndArchiveSupport.handleArchiveConnectionFailure(-18, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

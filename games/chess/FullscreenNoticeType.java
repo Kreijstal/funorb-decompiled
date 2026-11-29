@@ -11,7 +11,7 @@ final class FullscreenNoticeType {
 
     final static void a(ResourceArchive param0, boolean param1, ResourceArchive param2, byte param3) {
         try {
-          CachedArchiveSource.initializeChatWidgets(ContextMenuOverlayState.field_b, LobbyPlayerRow.field_Tb, ic.field_c, ContentTransitionDialog.field_eb, Bzip2State.field_o, EditableTextField.field_P, ChessMatchState.field_o, GameConnectionStage.field_d, param1, false, sj.field_k, MatchPointerControl.field_a);
+          CachedArchiveSource.initializeChatWidgets(ContextMenuOverlayState.field_b, LobbyPlayerRow.field_Tb, LobbyFrameAndArchiveSupport.field_c, ContentTransitionDialog.field_eb, Bzip2State.field_o, EditableTextField.field_P, ChessMatchState.field_o, GameConnectionStage.field_d, param1, false, MarkerSliderRenderer.field_k, MatchPointerControl.field_a);
           StrongCacheEntry.field_z = HighscorePlayerEntry.loadSpriteFramesByName(param2, "chatfilter", 2993, "lobby");
           BitPacketBuffer.field_x[2] = GuestPlayConfirmationForm.field_K;
           BitPacketBuffer.field_x[1] = ViewportSizingController.field_g;
@@ -43,7 +43,7 @@ final class FullscreenNoticeType {
     }
 
     final static void a(int param0) {
-        i.a(true, MatchingFieldValidator.field_o, -5136, NumericDateInputWidget.field_Q);
+        LoginProgressAndTextSupport.showLoginProgressForCredentials(true, MatchingFieldValidator.field_o, -5136, NumericDateInputWidget.field_Q);
         if (param0 > -127) {
           field_d = (String) null;
           StartupProgressSupport.field_e = true;

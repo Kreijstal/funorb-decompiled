@@ -104,11 +104,11 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           }
           if (ClientLoadingAndRosterSupport.field_a < 10) {
             var3_int = 0;
-            if (od.field_W) {
-              od.field_W = false;
+            if (WhirlpoolAndBrowserSupport.field_W) {
+              WhirlpoolAndBrowserSupport.field_W = false;
               var3_int = 1;
             }
-            wc.drawStartupProgressBar(LobbyInterfaceSupport.field_e, var3_int != 0, BrowserLoginMethod.getStartupLoadingStatusText(false), AlphaWidgetContainer.getStartupResourceProgressPercent(120), false);
+            TextFieldFrameRenderer.drawStartupProgressBar(LobbyInterfaceSupport.field_e, var3_int != 0, BrowserLoginMethod.getStartupLoadingStatusText(false), AlphaWidgetContainer.getStartupResourceProgressPercent(120), false);
             return;
           }
           if (!FieldValidationResult.isStartupLogoAnimationFinished((byte) 109)) {
@@ -185,7 +185,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
             TriangleRasterizer.field_m = true;
             return;
           }
-          if (rn.field_b == 2) {
+          if (AccountOverlayLayout.field_b == 2) {
             TriangleRasterizer.field_m = false;
             return;
           }
@@ -196,7 +196,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           TriangleRasterizer.field_m = true;
           return;
         }
-        if (rn.field_b == 2) {
+        if (AccountOverlayLayout.field_b == 2) {
           TriangleRasterizer.field_m = false;
           return;
         }

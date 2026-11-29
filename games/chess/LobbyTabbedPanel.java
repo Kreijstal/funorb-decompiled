@@ -26,7 +26,7 @@ final class LobbyTabbedPanel extends LobbyWidget {
           SavedRasterState.field_s = new PcmStreamMixer();
           SingleChildWidgetContainer.field_F.setRootStream(SavedRasterState.field_s);
           SpriteGeometry.field_q = param2;
-          SpriteGeometry.field_q.setMasterVolume(64 * bc.field_b / 80, (byte) -100);
+          SpriteGeometry.field_q.setMasterVolume(64 * AudioVolumeAndLobbyText.field_b / 80, (byte) -100);
           AccountNameCheck.field_d.setRootStream(SpriteGeometry.field_q);
           if (param6 > -21) {
             field_Mb = (SecondaryNodeHashTable) null;

@@ -574,7 +574,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
     }
 
     final static void a(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int param7, boolean param8, boolean param9, boolean param10, boolean param11) {
-        ic.a(param11, param10, false, param3, param4, param7, param6, param9, param2, param5, param8, 16777215, param1, 16777215);
+        LobbyFrameAndArchiveSupport.updateLobbyInterfaceFrame(param11, param10, false, param3, param4, param7, param6, param9, param2, param5, param8, 16777215, param1, 16777215);
         if (param0 >= -102) {
           field_D = (IntrusiveDeque) null;
         }

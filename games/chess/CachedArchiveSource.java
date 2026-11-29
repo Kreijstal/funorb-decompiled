@@ -107,11 +107,11 @@ final class CachedArchiveSource extends ArchiveProvider {
           BoundedRandomAccessFile.field_f.field_xb = LobbyAssetsAndRequests.field_a;
           IntrusiveDequeIterator.field_e.addChildWidget((byte) 125, BoundedRandomAccessFile.field_f);
           IntrusiveDequeIterator.field_e.hideDescendantAppearances(0);
-          uc.field_c = new LobbyWidget(0L, (LobbyWidget) null);
-          uc.field_c.field_Ab = var16;
-          IntrusiveDequeIterator.field_e.addChildWidget((byte) 124, uc.field_c);
+          AccountResultAndMouseInputState.field_c = new LobbyWidget(0L, (LobbyWidget) null);
+          AccountResultAndMouseInputState.field_c.field_Ab = var16;
+          IntrusiveDequeIterator.field_e.addChildWidget((byte) 124, AccountResultAndMouseInputState.field_c);
           NameSuggestionsPanel.field_K = new LobbyWidget[5];
-          ig.field_i = new LobbyWidget[5];
+          ChessPieceAndFontSupport.field_i = new LobbyWidget[5];
           UiWidget.field_l = new LobbyWidget[5];
           DelegatingCanvas.field_d = new LobbyWidget[5];
           var18 = 0;
@@ -123,7 +123,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (stackIn_31_0 != var18) {
                 if (var18 == 1 &&
                   QuickChatMenuSupport.field_b) {
-                  var19 = sg.field_b;
+                  var19 = ChatTextAndNavigationSupport.field_b;
                 } else {
                   decompiledFrameRemainder0 = (var18 == 2);
                   if (decompiledFrameRemainder0) {
@@ -141,16 +141,16 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (decompiledFrameRemainder0) {
                 DelegatingCanvas.field_d[var18] = new LobbyWidget(0L, param0);
                 NameSuggestionsPanel.field_K[var18] = new LobbyWidget(0L, ModalDialog.field_M, var19);
-                ig.field_i[var18] = new LobbyWidget(0L, (LobbyWidget) null);
-                ig.field_i[var18].field_cb = 1;
+                ChessPieceAndFontSupport.field_i[var18] = new LobbyWidget(0L, (LobbyWidget) null);
+                ChessPieceAndFontSupport.field_i[var18].field_cb = 1;
                 UiWidget.field_l[var18] = new LobbyWidget(0L, ModalDialog.field_M);
                 UiWidget.field_l[var18].field_cb = 1;
                 DelegatingCanvas.field_d[var18].addChildWidget((byte) 125, NameSuggestionsPanel.field_K[var18]);
-                DelegatingCanvas.field_d[var18].addChildWidget((byte) 123, ig.field_i[var18]);
+                DelegatingCanvas.field_d[var18].addChildWidget((byte) 123, ChessPieceAndFontSupport.field_i[var18]);
                 DelegatingCanvas.field_d[var18].addChildWidget((byte) 127, UiWidget.field_l[var18]);
                 DelegatingCanvas.field_d[var18].hideDescendantAppearances(0);
                 AccountNameAvailabilityValidator.field_m.addChildWidget((byte) 127, DelegatingCanvas.field_d[var18]);
-                qm.field_d = qm.field_d + 1;
+                ChessScreenAndThemeSupport.field_d = ChessScreenAndThemeSupport.field_d + 1;
               }
               var18++;
               continue;
@@ -284,10 +284,10 @@ final class CachedArchiveSource extends ArchiveProvider {
               return stackIn_9_0;
             }
           }
-          if (tb.field_f == LobbyRosterAndInterfaceSupport.field_h) {
+          if (ConnectionStageAndAccountUiSupport.field_f == LobbyRosterAndInterfaceSupport.field_h) {
             boolean decompiledFrameRemainder0 = true;
             EditableTextField.field_U.position = 0;
-            uc.field_b = null;
+            AccountResultAndMouseInputState.field_b = null;
             if (param2 != null) {
               var9 = 0;
               ProxySocketConnector.field_h.position = 0;
@@ -340,10 +340,10 @@ final class CachedArchiveSource extends ArchiveProvider {
               AccountAndLobbyOverlaySupport.writeEncryptedCredentialPayload(SecondaryNodeHashTable.field_k, ProxySocketConnector.field_h, EditableTextField.field_U, 55, RichTextWidget.field_M);
               EditableTextField.field_U.backpatchByteLength(EditableTextField.field_U.position - var9, -1);
             }
-            vh.a(-1, (byte) -27);
-            tb.field_f = SecondaryNodeHashTable.field_f;
+            LobbyOutputAndQuickChatSupport.flushLobbyPackets(-1, (byte) -27);
+            ConnectionStageAndAccountUiSupport.field_f = SecondaryNodeHashTable.field_f;
           }
-          if (tb.field_f == SecondaryNodeHashTable.field_f &&
+          if (ConnectionStageAndAccountUiSupport.field_f == SecondaryNodeHashTable.field_f &&
             GameConnectionStage.readIncomingBytes(82, 1)) {
             var9 = GameConnectionStage.field_h.readUnsignedByte(-115);
             GameConnectionStage.field_h.position = 0;
@@ -351,7 +351,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               var9 > 105) {
               if (var9 == 248) {
                 AccountSessionState.setAppletStartupMarker(ArrayWidgetContainer.getActiveApplet(81), (byte) -12);
-                LoginBootstrapSupport.field_c = rb.field_d;
+                LoginBootstrapSupport.field_c = AccountUiAndPackedDataSupport.field_d;
                 ImageProducerRasterBuffer.closeLobbySocket(param5 + 65350);
                 DirectByteStorage.field_f = false;
                 stackIn_49_0 = var9;
@@ -359,30 +359,30 @@ final class CachedArchiveSource extends ArchiveProvider {
               }
               if (var9 != 99) {
                 StandardContentDialog.field_sb = -1;
-                tb.field_f = GuestPlayConfirmationForm.field_P;
-                wg.field_B = var9;
+                ConnectionStageAndAccountUiSupport.field_f = GuestPlayConfirmationForm.field_P;
+                HorizontalSpriteSlider.field_B = var9;
                 if (var13 != 0) {
-                  GameConnectionStage.readIncomingBytes(50, lg.getAccountReplyFlagLength((byte) -122));
-                  uc.field_b = new Boolean(ContextMenuOverlayState.readBooleanByte(param5 + 68, GameConnectionStage.field_h));
+                  GameConnectionStage.readIncomingBytes(50, ChatVisibilityAndAccountResultState.getAccountReplyFlagLength((byte) -122));
+                  AccountResultAndMouseInputState.field_b = new Boolean(ContextMenuOverlayState.readBooleanByte(param5 + 68, GameConnectionStage.field_h));
                   GameConnectionStage.field_h.position = 0;
                   EmailSyntaxResult.field_b = new String[-100 + var9];
-                  tb.field_f = AccountCheckboxRenderer.field_a;
+                  ConnectionStageAndAccountUiSupport.field_f = AccountCheckboxRenderer.field_a;
                 }
               } else {
-                GameConnectionStage.readIncomingBytes(50, lg.getAccountReplyFlagLength((byte) -122));
-                uc.field_b = new Boolean(ContextMenuOverlayState.readBooleanByte(param5 + 68, GameConnectionStage.field_h));
+                GameConnectionStage.readIncomingBytes(50, ChatVisibilityAndAccountResultState.getAccountReplyFlagLength((byte) -122));
+                AccountResultAndMouseInputState.field_b = new Boolean(ContextMenuOverlayState.readBooleanByte(param5 + 68, GameConnectionStage.field_h));
                 GameConnectionStage.field_h.position = 0;
                 if (var13 != 0) {
                   EmailSyntaxResult.field_b = new String[-100 + var9];
-                  tb.field_f = AccountCheckboxRenderer.field_a;
+                  ConnectionStageAndAccountUiSupport.field_f = AccountCheckboxRenderer.field_a;
                 }
               }
             } else {
               EmailSyntaxResult.field_b = new String[-100 + var9];
-              tb.field_f = AccountCheckboxRenderer.field_a;
+              ConnectionStageAndAccountUiSupport.field_f = AccountCheckboxRenderer.field_a;
             }
           }
-          if (AccountCheckboxRenderer.field_a == tb.field_f) {
+          if (AccountCheckboxRenderer.field_a == ConnectionStageAndAccountUiSupport.field_f) {
             var9 = 2;
             if (GameConnectionStage.readIncomingBytes(param5 + 103, var9)) {
               var10 = GameConnectionStage.field_h.readUnsignedShort(674914976);
@@ -404,9 +404,9 @@ final class CachedArchiveSource extends ArchiveProvider {
               }
             }
           }
-          if (GuestPlayConfirmationForm.field_P == tb.field_f &&
+          if (GuestPlayConfirmationForm.field_P == ConnectionStageAndAccountUiSupport.field_f &&
             AccountReplyFraming.pollLengthPrefixedAccountReply(false)) {
-            boolean decompiledSharedTail0 = (wg.field_B == 255);
+            boolean decompiledSharedTail0 = (HorizontalSpriteSlider.field_B == 255);
             if (!decompiledSharedTail0) {
               LoginBootstrapSupport.field_c = GameConnectionStage.field_h.readString(0);
               decompiledSharedTail0 = (var13 != 0);
@@ -419,7 +419,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
             ImageProducerRasterBuffer.closeLobbySocket(65280);
             DirectByteStorage.field_f = false;
-            stackIn_91_0 = wg.field_B;
+            stackIn_91_0 = HorizontalSpriteSlider.field_B;
             return stackIn_91_0;
           }
           if (null == ArchiveIndex.field_a) {

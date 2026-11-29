@@ -25,7 +25,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         MusicPatchPcmStream.field_t[17] = ReflectionCheckRequest.field_s;
         MusicPatchPcmStream.field_t[6] = SingleChildWidgetContainer.field_E;
         MusicPatchPcmStream.field_t[20] = ProxySocketConnector.field_j;
-        MusicPatchPcmStream.field_t[9] = sj.field_f;
+        MusicPatchPcmStream.field_t[9] = MarkerSliderRenderer.field_f;
         MusicPatchPcmStream.field_t[4] = BirthDateValidator.field_h;
         MusicPatchPcmStream.field_t[19] = SingleChildWidgetContainer.field_K;
         MusicPatchPcmStream.field_t[15] = AccountAndContactSupport.field_e;
@@ -173,7 +173,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             if (param0 != 4) {
               if (param0 != 6) {
                 if (param0 == 9) {
-                  var6.addListenerButton((byte) -114, (WidgetEventListener) (this), rn.field_c);
+                  var6.addListenerButton((byte) -114, (WidgetEventListener) (this), AccountOverlayLayout.field_c);
                 }
               } else {
                 var6.addActionButton(9, 31, ViewportSizingController.field_e);
@@ -252,7 +252,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             ChessBoardState.setAccountDialogAction(false, 3);
             this.closeDialog((byte) -121);
           } else {
-            sg.a(ArrayWidgetContainer.getActiveApplet(param4 ^ -24270), (byte) 120, "tochangedisplayname.ws");
+            ChatTextAndNavigationSupport.openAppletRelativePage(ArrayWidgetContainer.getActiveApplet(param4 ^ -24270), (byte) 120, "tochangedisplayname.ws");
           }
           if (param4 == -24221) {
             return;

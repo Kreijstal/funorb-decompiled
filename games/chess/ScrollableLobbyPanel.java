@@ -8,7 +8,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
     LobbyWidget field_Kb;
     static String field_Hb;
     LobbyScrollbar field_Eb;
-    static wg field_Fb;
+    static HorizontalSpriteSlider field_Fb;
 
     public static void f(byte param0) {
         field_Ib = null;
@@ -95,7 +95,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
           if (param0 == 0) {
             return;
           }
-          field_Fb = (wg) null;
+          field_Fb = (HorizontalSpriteSlider) null;
           return;
         }
         var3 = null;
@@ -125,10 +125,10 @@ final class ScrollableLobbyPanel extends LobbyWidget {
           var6 = 32 + (10 - (-param1 - WeightedLruCache.field_j.field_C / 2));
           WeightedLruCache.field_j.drawCentred(var8, 120, var6, 16777215, -1);
           if (var3 != null) {
-            jj.field_b.drawCentred((String) (var3), 120, var6 - (-WeightedLruCache.field_j.field_C - WeightedLruCache.field_j.field_t), 16777215, -1);
+            ClientOverlayAndReplySupport.field_b.drawCentred((String) (var3), 120, var6 - (-WeightedLruCache.field_j.field_C - WeightedLruCache.field_j.field_t), 16777215, -1);
           }
           if (param0 != 0) {
-            field_Fb = (wg) null;
+            field_Fb = (HorizontalSpriteSlider) null;
           }
           return;
         }
@@ -138,12 +138,12 @@ final class ScrollableLobbyPanel extends LobbyWidget {
           var6 = 32 + (10 - (-param1 - WeightedLruCache.field_j.field_C / 2));
           WeightedLruCache.field_j.drawCentred(var9, 120, var6, 16777215, -1);
           if (var3 != null) {
-            jj.field_b.drawCentred((String) (var3), 120, var6 - (-WeightedLruCache.field_j.field_C - WeightedLruCache.field_j.field_t), 16777215, -1);
+            ClientOverlayAndReplySupport.field_b.drawCentred((String) (var3), 120, var6 - (-WeightedLruCache.field_j.field_C - WeightedLruCache.field_j.field_t), 16777215, -1);
           }
           if (param0 == 0) {
             return;
           }
-          field_Fb = (wg) null;
+          field_Fb = (HorizontalSpriteSlider) null;
           return;
         }
         if (var6 == -1) {
@@ -152,12 +152,12 @@ final class ScrollableLobbyPanel extends LobbyWidget {
           var6 = 32 + (10 - (-param1 - WeightedLruCache.field_j.field_C / 2));
           WeightedLruCache.field_j.drawCentred(var10, 120, var6, 16777215, -1);
           if (var3 != null) {
-            jj.field_b.drawCentred((String) (var3), 120, var6 - (-WeightedLruCache.field_j.field_C - WeightedLruCache.field_j.field_t), 16777215, -1);
+            ClientOverlayAndReplySupport.field_b.drawCentred((String) (var3), 120, var6 - (-WeightedLruCache.field_j.field_C - WeightedLruCache.field_j.field_t), 16777215, -1);
           }
           if (param0 == 0) {
             return;
           }
-          field_Fb = (wg) null;
+          field_Fb = (HorizontalSpriteSlider) null;
           return;
         }
         if (var6 != -3) {
@@ -166,12 +166,12 @@ final class ScrollableLobbyPanel extends LobbyWidget {
           var6 = 32 + (10 - (-param1 - WeightedLruCache.field_j.field_C / 2));
           WeightedLruCache.field_j.drawCentred(var12, 120, var6, 16777215, -1);
           if (var3 != null) {
-            jj.field_b.drawCentred((String) (var3), 120, var6 - (-WeightedLruCache.field_j.field_C - WeightedLruCache.field_j.field_t), 16777215, -1);
+            ClientOverlayAndReplySupport.field_b.drawCentred((String) (var3), 120, var6 - (-WeightedLruCache.field_j.field_C - WeightedLruCache.field_j.field_t), 16777215, -1);
           }
           if (param0 == 0) {
             return;
           }
-          field_Fb = (wg) null;
+          field_Fb = (HorizontalSpriteSlider) null;
           return;
         }
         var11 = ScrollableLobbyPane.field_Nb;
@@ -179,12 +179,12 @@ final class ScrollableLobbyPanel extends LobbyWidget {
         var6Lifetime1 = 32 + (10 - (-param1 - WeightedLruCache.field_j.field_C / 2));
         WeightedLruCache.field_j.drawCentred(var11, 120, var6Lifetime1, 16777215, -1);
         if (var3 != null) {
-          jj.field_b.drawCentred((String) (var3), 120, var6Lifetime1 - (-WeightedLruCache.field_j.field_C - WeightedLruCache.field_j.field_t), 16777215, -1);
+          ClientOverlayAndReplySupport.field_b.drawCentred((String) (var3), 120, var6Lifetime1 - (-WeightedLruCache.field_j.field_C - WeightedLruCache.field_j.field_t), 16777215, -1);
         }
         if (param0 == 0) {
           return;
         }
-        field_Fb = (wg) null;
+        field_Fb = (HorizontalSpriteSlider) null;
         return;
     }
 
@@ -259,7 +259,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
               var13.field_m = true;
               var13.unlink(-2193);
             } else {
-              fg.reportClientError((Throwable) null, (byte) -77, "A1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -122));
+              ClientErrorAndIgnoreListSupport.reportClientError((Throwable) null, (byte) -77, "A1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -122));
               ImageProducerRasterBuffer.closeLobbySocket(65280);
             }
           } else {
@@ -292,7 +292,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
     final void updateLobbyScrollPosition(byte param0, int param1, boolean param2, int param3) {
         this.scrollAndClampLobbyContent(param2, 114, param1, param3, this.field_Jb.field_pb);
         if (param0 > -71) {
-          field_Fb = (wg) null;
+          field_Fb = (HorizontalSpriteSlider) null;
         }
     }
 

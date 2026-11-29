@@ -63,7 +63,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             stackIn_13_0 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyContextMenuController.field_g, new String[]{param1}, (byte) -94);
             return stackIn_13_0;
           }
-          if (wc.field_v >= 100) {
+          if (TextFieldFrameRenderer.field_v >= 100) {
             stackIn_16_0 = ScrollableLobbyPanel.field_Hb;
             return stackIn_16_0;
           }
@@ -170,7 +170,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 3) {
-            stackIn_2_0 = uj.field_o;
+            stackIn_2_0 = ProgressReplyAndPointerSupport.field_o;
             return stackIn_2_0;
           }
           if (param0 == 6) {
@@ -226,8 +226,8 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         try {
           param1.setFocusTraversalKeysEnabled(false);
           int var2_int = 15 / ((param0 - 36) / 59);
-          param1.addKeyListener(lg.field_d);
-          param1.addFocusListener(lg.field_d);
+          param1.addKeyListener(ChatVisibilityAndAccountResultState.field_d);
+          param1.addFocusListener(ChatVisibilityAndAccountResultState.field_d);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "a.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

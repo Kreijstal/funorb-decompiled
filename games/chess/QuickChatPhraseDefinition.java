@@ -144,7 +144,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
     final static void layoutLobbyContactPane(int param0) {
         IndexedSpriteState.field_c.setWidgetBounds(0, -(AccountSessionState.field_c ? 44 + LobbyAssetsAndRequests.field_e : 0) + ArrayWidgetContainer.field_G.field_M, -2147483648, 18, 0);
         ChessBoardState.field_c.setWidgetBounds(-40 + (ArrayWidgetContainer.field_G.field_M + (-LobbyAssetsAndRequests.field_e - 2)), 42 + LobbyAssetsAndRequests.field_e, -2147483648, 18, 0);
-        ib.field_c.setScrollablePanelBounds(param0, ArrayWidgetContainer.field_G.field_pb - 20, 20, -3, LobbyAssetsAndRequests.field_e, 0, ArrayWidgetContainer.field_G.field_M);
+        LobbySelectionState.field_c.setScrollablePanelBounds(param0, ArrayWidgetContainer.field_G.field_pb - 20, 20, -3, LobbyAssetsAndRequests.field_e, 0, ArrayWidgetContainer.field_G.field_M);
     }
 
     final static FrameTimer createStartupLogoScreen(int param0) {

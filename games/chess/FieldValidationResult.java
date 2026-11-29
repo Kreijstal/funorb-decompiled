@@ -21,8 +21,8 @@ final class FieldValidationResult {
         if (param0 != -28850) {
           return (Boolean) null;
         }
-        Boolean var1 = uc.field_b;
-        uc.field_b = null;
+        Boolean var1 = AccountResultAndMouseInputState.field_b;
+        AccountResultAndMouseInputState.field_b = null;
         return var1;
     }
 
@@ -223,9 +223,9 @@ final class FieldValidationResult {
               var12.field_gc.field_fb = 2;
               var12.field_Nb = new LobbyWidget(0L, QuickChatParameterType.field_f);
               var12.addChildWidget((byte) 127, var12.field_Nb);
-              var12.field_mc = new LobbyWidget(0L, sj.field_k);
+              var12.field_mc = new LobbyWidget(0L, MarkerSliderRenderer.field_k);
               var12.addChildWidget((byte) 127, var12.field_mc);
-              var12.field_Lb = new LobbyWidget(0L, sj.field_k);
+              var12.field_Lb = new LobbyWidget(0L, MarkerSliderRenderer.field_k);
               var12.addChildWidget((byte) 127, var12.field_Lb);
               var12.field_Sb = new LobbyWidget(0L, EditableTextField.field_P);
               var12.addChildWidget((byte) 123, var12.field_Sb);
@@ -332,7 +332,7 @@ final class FieldValidationResult {
                 if (!var12.field_Pb &&
                   !var12.field_dc) {
                   if (var12.field_Yb) {
-                    var12.field_Qb.field_db = bc.field_a;
+                    var12.field_Qb.field_db = AudioVolumeAndLobbyText.field_a;
                   } else {
                     var12.field_Qb.field_db = FullscreenAndMenuSupport.field_h;
                   }
@@ -483,7 +483,7 @@ final class FieldValidationResult {
             if (var33 != null) {
               var34_intLifetime1 = var12.field_Sb.field_xb.lineCount(var33, var12.field_M - BirthDateValidator.field_g - BirthDateValidator.field_g);
               var12.field_Sb.field_db = var33;
-              var12.field_Sb.field_eb = var12.field_Hb * 256 / ig.field_g;
+              var12.field_Sb.field_eb = var12.field_Hb * 256 / ChessPieceAndFontSupport.field_g;
               var12.field_Sb.setWidgetBounds(BirthDateValidator.field_g, -(BirthDateValidator.field_g * 2) + var12.field_M, -2147483648, var34_intLifetime1 * SoundCache.field_g, var31);
               var31 = var31 + SoundCache.field_g * var34_intLifetime1;
             }
@@ -542,7 +542,7 @@ final class FieldValidationResult {
             }
             if (var12.field_Ib.field_F) {
               if (2 == var12.field_Mb) {
-                stackIn_170_0 = wc.field_G;
+                stackIn_170_0 = TextFieldFrameRenderer.field_G;
               } else {
                 stackIn_170_0 = LobbyAndAccountResources.field_b;
               }
@@ -558,7 +558,7 @@ final class FieldValidationResult {
                 if (var12.field_Vb && (!var12.field_ac ||
                   !var12.field_Pb &&
                   !var12.field_dc)) {
-                  la.a(param0, (byte) 126, var12.getLobbyTableId((byte) -98));
+                  AccountAndClientServiceSupport.writeSpectateTableRequest(param0, (byte) 126, var12.getLobbyTableId((byte) -98));
                   decompiledFrameRemainder0 = false;
                 }
                 else {

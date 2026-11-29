@@ -24,7 +24,7 @@ final class PasswordValidationSupport {
         var9 = Chess.field_G;
         try {
           var10 = (CharSequence) ((Object) param2);
-          var3_int = sg.countCharacterOccurrences(var10, (byte) 124, param1);
+          var3_int = ChatTextAndNavigationSupport.countCharacterOccurrences(var10, (byte) 124, param1);
           var4 = new String[var3_int + 1];
           var5 = 0;
           var6 = 0;
@@ -70,7 +70,7 @@ final class PasswordValidationSupport {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != null &&
-            param1.length() >= ig.field_c) {
+            param1.length() >= ChessPieceAndFontSupport.field_c) {
             if (param1.length() > MidiNoteMask.field_k) {
               return true;
             }

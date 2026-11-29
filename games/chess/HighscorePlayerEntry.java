@@ -87,25 +87,25 @@ final class HighscorePlayerEntry {
         MouseInputHandler.a(76);
         if (param0 != -25220) {
           field_i = (String) null;
-          uc.clearMouseInputHandler((byte) -72);
+          AccountResultAndMouseInputState.clearMouseInputHandler((byte) -72);
           BrowserLoginMethod.closeArchiveAndCacheServices((byte) -91);
           if (ChessBoardAndScoreSupport.isLobbyConnectionReady(param0 ^ 25329)) {
             EditableTextField.field_U.writeCipheredByte(1, param0 ^ 25285);
-            vh.a(0, (byte) -58);
+            LobbyOutputAndQuickChatSupport.flushLobbyPackets(0, (byte) -58);
             ImageProducerRasterBuffer.closeLobbySocket(65280);
             return;
           }
           ImageProducerRasterBuffer.closeLobbySocket(65280);
           return;
         }
-        uc.clearMouseInputHandler((byte) -72);
+        AccountResultAndMouseInputState.clearMouseInputHandler((byte) -72);
         BrowserLoginMethod.closeArchiveAndCacheServices((byte) -91);
         if (!ChessBoardAndScoreSupport.isLobbyConnectionReady(param0 ^ 25329)) {
           ImageProducerRasterBuffer.closeLobbySocket(65280);
           return;
         }
         EditableTextField.field_U.writeCipheredByte(1, param0 ^ 25285);
-        vh.a(0, (byte) -58);
+        LobbyOutputAndQuickChatSupport.flushLobbyPackets(0, (byte) -58);
         ImageProducerRasterBuffer.closeLobbySocket(65280);
     }
 

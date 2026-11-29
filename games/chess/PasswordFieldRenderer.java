@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class PasswordFieldRenderer extends wc {
+final class PasswordFieldRenderer extends TextFieldFrameRenderer {
     static String field_L;
     static String field_N;
     static int field_H;
@@ -11,7 +11,7 @@ final class PasswordFieldRenderer extends wc {
     static int field_I;
 
     PasswordFieldRenderer(int param0) {
-        this(rb.field_b, param0);
+        this(AccountUiAndPackedDataSupport.field_b, param0);
     }
 
     final String resolveDisplayText(int param0, UiWidget param1) {

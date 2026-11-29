@@ -14,7 +14,7 @@ final class QuickChatHelpOverlay extends LobbyWidget {
         }
         boolean decompiledFrameRemainder0 = true;
         this.updateRootWidgetInput(true, (byte) 88);
-        if ((th.field_d == 0 ||
+        if ((QuickChatCacheSupport.field_d == 0 ||
           this.field_L != 0) && this.field_Eb.field_L == 0) {
           stackIn_9_0 = false;
           decompiledFrameRemainder0 = false;
@@ -61,7 +61,7 @@ final class QuickChatHelpOverlay extends LobbyWidget {
           var10 = 50;
           var11 = 0;
           for (var12 = 0; var12 < FrameAndChatAssets.field_b.length; var12++) {
-            var13 = new LobbyWidget(0L, param3, vh.field_b[var12]);
+            var13 = new LobbyWidget(0L, param3, LobbyOutputAndQuickChatSupport.field_b[var12]);
             var14 = new LobbyWidget(0L, param3, FrameAndChatAssets.field_b[var12]);
             var15 = param3.field_xb.stringWidth(FrameAndChatAssets.field_b[var12]);
             if (var15 > var11) {
@@ -79,7 +79,7 @@ final class QuickChatHelpOverlay extends LobbyWidget {
           this.field_Eb.setWidgetBounds(-20 + var17.field_M, 15, -2147483648, 15, 5);
           var8.setWidgetBounds(0, this.field_M, -2147483648, this.field_pb - var17.field_pb, var17.field_pb);
           var9.setWidgetBounds(0, this.field_M, -2147483648, 15, 20);
-          var8.field_Ab = wh.a(-104, var8.field_pb, 3, 11579568, 8421504, 2105376);
+          var8.field_Ab = ChatColorAndFrameSupport.createGradientNineSliceFrame(-104, var8.field_pb, 3, 11579568, 8421504, 2105376);
           var17.addChildWidget((byte) 124, this.field_Eb);
           var8.addChildWidget((byte) 126, var9);
           this.addChildWidget((byte) 123, var17);

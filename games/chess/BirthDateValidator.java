@@ -27,12 +27,12 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           var5 = LobbyRosterAndInterfaceSupport.getCurrentCalendarYear(13421568);
           if (1890 <= var4 &&
             var4 <= -3 + var5) {
-            if (tn.a(var2_int, var3, -25042, var4)) {
+            if (ActiveMusicStream.isValidCalendarDay(var2_int, var3, -25042, var4)) {
               stackIn_9_0 = null;
               return (String) (stackIn_9_0);
             }
           } else {
-            stackIn_6_0 = MatchingFieldValidator.substituteIndexedPlaceholders(od.field_X, new String[]{"1890", Integer.toString(-3 + var5)}, (byte) -59);
+            stackIn_6_0 = MatchingFieldValidator.substituteIndexedPlaceholders(WhirlpoolAndBrowserSupport.field_X, new String[]{"1890", Integer.toString(-3 + var5)}, (byte) -59);
             return stackIn_6_0;
           }
         } catch (java.lang.NumberFormatException decompiledCaughtParameter0) {
@@ -88,7 +88,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
             stackIn_8_0 = AsyncUrlDownload.field_b;
             return stackIn_8_0;
           }
-          if (!tn.a(var2_int, var3, param0 - 25046, var4)) {
+          if (!ActiveMusicStream.isValidCalendarDay(var2_int, var3, param0 - 25046, var4)) {
             stackIn_11_0 = AsyncUrlDownload.field_b;
             return stackIn_11_0;
           }

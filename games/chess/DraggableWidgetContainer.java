@@ -72,7 +72,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             ((InteractiveWidget) (this.field_M)).field_H) &&
             this.field_q == 1) {
             var5_int = -this.field_W + (BufferedSocket.field_k - param0);
-            var6 = -param3 + (rf.field_b - this.field_V);
+            var6 = -param3 + (ClientAudioAndRenderSupport.field_b - this.field_V);
             if (var5_int != this.field_u ||
               var6 != this.field_r) {
               this.field_r = var6;

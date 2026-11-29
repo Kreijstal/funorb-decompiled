@@ -113,7 +113,7 @@ final class LogoMaterialRecord {
           return AccountRegistrationPanel.field_O.processKeyInput(LobbyTabbedPanel.field_Ib, 73, AccountRequestText.field_a);
         }
         if (MusicVolumeAndChatState.field_c) {
-          return vh.a(83, param3, param2);
+          return LobbyOutputAndQuickChatSupport.handleQuickChatMenuKey(83, param3, param2);
         }
         if (LobbyScrollbar.a(-26057, param3, param2)) {
           return true;

@@ -197,7 +197,7 @@ final class NanoFrameTimer extends FrameTimer {
                   var29.unlink(-2193);
                 } else {
                   var29.field_Mb = var5;
-                  var29.field_Sb = ig.field_g;
+                  var29.field_Sb = ChessPieceAndFontSupport.field_g;
                 }
                 var29.unlinkSecondary(-1);
               }
@@ -235,7 +235,7 @@ final class NanoFrameTimer extends FrameTimer {
               if (0 == var4) {
                 var21.unlink(param0 ^ -2178);
               } else {
-                var12.field_Hb = ig.field_g;
+                var12.field_Hb = ChessPieceAndFontSupport.field_g;
                 var12.field_jc = var4;
               }
               var21.unlinkSecondary(-1);
@@ -265,7 +265,7 @@ final class NanoFrameTimer extends FrameTimer {
                 var13.field_dc = false;
                 if (var4Lifetime1 != 0) {
                   var27_ref.field_jc = var4Lifetime1;
-                  var27_ref.field_Hb = ig.field_g;
+                  var27_ref.field_Hb = ChessPieceAndFontSupport.field_g;
                 }
                 FaceNormal.insertSortedLobbyTable((byte) -127, var27_ref);
                 return;
@@ -304,7 +304,7 @@ final class NanoFrameTimer extends FrameTimer {
                     }
                     if (var5Lifetime1 != 0) {
                       var23.field_Mb = var5Lifetime1;
-                      var23.field_Sb = ig.field_g;
+                      var23.field_Sb = ChessPieceAndFontSupport.field_g;
                     } else {
                       var23.unlink(param0 ^ -2178);
                     }
@@ -334,7 +334,7 @@ final class NanoFrameTimer extends FrameTimer {
                     NetworkGameClient.field_t = ((PacketBuffer) ((Object) var1)).readLong((byte) 116);
                     return;
                   }
-                  fg.reportClientError((Throwable) null, (byte) -77, "L1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -123));
+                  ClientErrorAndIgnoreListSupport.reportClientError((Throwable) null, (byte) -77, "L1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -123));
                   ImageProducerRasterBuffer.closeLobbySocket(param0 ^ 65297);
                   return;
                 }
@@ -354,7 +354,7 @@ final class NanoFrameTimer extends FrameTimer {
                 }
                 if (var5Lifetime1Lifetime1 != 0) {
                   var26.field_Mb = var5Lifetime1Lifetime1;
-                  var26.field_Sb = ig.field_g;
+                  var26.field_Sb = ChessPieceAndFontSupport.field_g;
                 }
                 SpriteStateButton.insertLobbyPlayerInOrder(var26, -122);
                 return;
@@ -408,7 +408,7 @@ final class NanoFrameTimer extends FrameTimer {
           }
           if (var2 == 1 &&
             LobbyScrollbar.field_Rb != null) {
-            i.field_c = LobbyScrollbar.field_Rb.field_Gb;
+            LoginProgressAndTextSupport.field_c = LobbyScrollbar.field_Rb.field_Gb;
           }
           if (4 != var2) {
             LobbyScrollbar.field_Rb = null;
@@ -421,10 +421,10 @@ final class NanoFrameTimer extends FrameTimer {
           }
           if (var2 != 2 &&
             3 != var2) {
-            ib.field_d = null;
+            LobbySelectionState.field_d = null;
           } else {
-            if (null == ib.field_d) {
-              ib.field_d = new LobbyTableRow(LobbySessionSupport.field_e);
+            if (null == LobbySelectionState.field_d) {
+              LobbySelectionState.field_d = new LobbyTableRow(LobbySessionSupport.field_e);
             }
           }
           if (var2 != 3) {
@@ -498,7 +498,7 @@ final class NanoFrameTimer extends FrameTimer {
           ChessScreenController.loadChessLogoMeshes(-8428, param3);
           ChessReplayButton.loadLogoFinalFrame((byte) 127, param3);
           LobbyTextIconWidget.initializeLogoShadingTable(false);
-          ie.buildStartupLogoGlowSprite(540);
+          LobbyAndLogoSupport.buildStartupLogoGlowSprite(540);
           if (param0 > -121) {
             NanoFrameTimer.clearStaticReferences(115);
           }

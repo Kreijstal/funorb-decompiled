@@ -55,12 +55,12 @@ final class TextLineMetrics {
           if (param2 != -1) {
             field_h = (String) null;
           }
-          BoundedRandomAccessFile.field_f.field_M = BoundedRandomAccessFile.field_f.field_M + uc.field_c.field_M;
+          BoundedRandomAccessFile.field_f.field_M = BoundedRandomAccessFile.field_f.field_M + AccountResultAndMouseInputState.field_c.field_M;
           BoundedRandomAccessFile.field_f.field_db = param0;
-          uc.field_c.field_mb = uc.field_c.field_mb + uc.field_c.field_M;
-          uc.field_c.field_M = param1;
-          BoundedRandomAccessFile.field_f.field_M = BoundedRandomAccessFile.field_f.field_M - uc.field_c.field_M;
-          uc.field_c.field_mb = uc.field_c.field_mb - uc.field_c.field_M;
+          AccountResultAndMouseInputState.field_c.field_mb = AccountResultAndMouseInputState.field_c.field_mb + AccountResultAndMouseInputState.field_c.field_M;
+          AccountResultAndMouseInputState.field_c.field_M = param1;
+          BoundedRandomAccessFile.field_f.field_M = BoundedRandomAccessFile.field_f.field_M - AccountResultAndMouseInputState.field_c.field_M;
+          AccountResultAndMouseInputState.field_c.field_mb = AccountResultAndMouseInputState.field_c.field_mb - AccountResultAndMouseInputState.field_c.field_M;
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "fj.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
@@ -124,7 +124,7 @@ final class TextLineMetrics {
           var9 = 0;
           if (!LobbyChatMenuState.field_b &&
             FaceNormal.field_b > var5) {
-            var10_int = lg.getChatVisibilityPreference(param3 ^ -43, var8_ref_ld.field_k);
+            var10_int = ChatVisibilityAndAccountResultState.getChatVisibilityPreference(param3 ^ -43, var8_ref_ld.field_k);
             if (var10_int <= var8_ref_ld.b(2) && (var8_ref_ld.field_d ||
               !AccountAndContactSupport.isIgnoredPlayerName(var8_ref_ld.field_i, -19554))) {
               var9 = 1;
@@ -139,7 +139,7 @@ final class TextLineMetrics {
               }
               var10 = ProxySocketConnector.a((byte) -30, var8_ref_ld);
               var11 = var10 + BitmapFont.escapeMarkup(var8_ref_ld.field_n);
-              var12 = wh.a(param3 ^ -9, var8_ref_ld);
+              var12 = ChatColorAndFrameSupport.getChatMessageColor(param3 ^ -9, var8_ref_ld);
               var8_ref_ld.field_f = new LobbyWidget(0L, ModalDialog.field_M, var11);
               var8_ref_ld.field_f.field_ib = var12;
               var8_ref_ld.field_f.field_xb = LobbyAssetsAndRequests.field_a;

@@ -35,12 +35,12 @@ class InteractiveWidget extends UiWidget {
         try {
           super.updatePointer(param0, -91, param2, param3);
           if (this.field_q != 0 &&
-            wh.field_f != this.field_q) {
-            if (this.containsPointer(rf.field_b, param3, param0, (byte) -117, BufferedSocket.field_k) &&
-              wh.field_f == 0) {
-              this.activateFromInput(-param3 + rf.field_b, false, this.field_q, -param0 + BufferedSocket.field_k);
+            ChatColorAndFrameSupport.field_f != this.field_q) {
+            if (this.containsPointer(ClientAudioAndRenderSupport.field_b, param3, param0, (byte) -117, BufferedSocket.field_k) &&
+              ChatColorAndFrameSupport.field_f == 0) {
+              this.activateFromInput(-param3 + ClientAudioAndRenderSupport.field_b, false, this.field_q, -param0 + BufferedSocket.field_k);
             }
-            this.pointerReleased(rf.field_b, param2, param0, BufferedSocket.field_k, 0, param3);
+            this.pointerReleased(ClientAudioAndRenderSupport.field_b, param2, param0, BufferedSocket.field_k, 0, param3);
           }
           if (param1 < -6) {
             return;

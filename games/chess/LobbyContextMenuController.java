@@ -16,7 +16,7 @@ final class LobbyContextMenuController {
 
     private final boolean openPlayerReportIfRequested(int param0, int param1, int param2) {
         if (17 == param1) {
-          GzipInflater.field_h = new ReportPlayerPanel(this.field_k.field_U, this.field_k.field_wb, this.field_k.field_M, this.field_k.field_pb, param0, ToggleCheckboxWidget.field_P, PendingProgressSubmission.field_s, SectorCacheStore.field_b, EditableTextField.field_P, QuickChatCategoryCache.field_g, sj.field_k, this.field_i, this.field_j);
+          GzipInflater.field_h = new ReportPlayerPanel(this.field_k.field_U, this.field_k.field_wb, this.field_k.field_M, this.field_k.field_pb, param0, ToggleCheckboxWidget.field_P, PendingProgressSubmission.field_s, SectorCacheStore.field_b, EditableTextField.field_P, QuickChatCategoryCache.field_g, MarkerSliderRenderer.field_k, this.field_i, this.field_j);
           return true;
         }
         if (param2 == 13563) {
@@ -198,7 +198,7 @@ final class LobbyContextMenuController {
           return false;
         }
         if (param0 == 8) {
-          wg.a(this.field_i, (byte) -118, this.field_j);
+          HorizontalSpriteSlider.beginPrivateChatWithPlayer(this.field_i, (byte) -118, this.field_j);
           return true;
         }
         if (param0 == 18) {
@@ -239,7 +239,7 @@ final class LobbyContextMenuController {
         try {
           this.field_a = param1.field_k;
           if (0 == param1.field_k) {
-            if (sg.field_d == 0) {
+            if (ChatTextAndNavigationSupport.field_d == 0) {
               this.field_b.addContextMenuItem((byte) -12, MusicPatchEnvelope.field_m, 12);
             }
             this.field_b.addContextMenuItem((byte) -12, ArchiveProvider.field_e, 13);
@@ -322,7 +322,7 @@ final class LobbyContextMenuController {
               if (!LobbyContactSupport.isActivePrivateChatRecipient(false, this.field_i) &&
                 !LobbyChatMenuState.field_b) {
                 if (!NanoFrameTimer.field_o) {
-                  this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(bc.field_c, new String[]{var8}, (byte) -57), 8);
+                  this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(AudioVolumeAndLobbyText.field_c, new String[]{var8}, (byte) -57), 8);
                 }
                 this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(CheckboxWidgetRenderer.field_b, new String[]{var8}, (byte) -89), 18);
                 if (param1 != null) {
@@ -333,7 +333,7 @@ final class LobbyContextMenuController {
               this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ChessMatchSession.field_h, new String[]{var8}, (byte) -100), 5);
             }
             if (var6 != 0) {
-              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(tb.field_b, new String[]{var8}, (byte) -119), 7);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ConnectionStageAndAccountUiSupport.field_b, new String[]{var8}, (byte) -119), 7);
             }
           }
           if (param0 == 17) {
@@ -393,7 +393,7 @@ final class LobbyContextMenuController {
           }
           var3 = var5.field_Gb;
           if (var5.field_dc) {
-            this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(sj.field_p, new String[]{var3}, (byte) -76), 2);
+            this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(MarkerSliderRenderer.field_p, new String[]{var3}, (byte) -76), 2);
             this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(NanoFrameTimer.field_p, new String[]{var3}, (byte) -101), 3);
             return;
           }
@@ -503,7 +503,7 @@ final class LobbyContextMenuController {
             this.field_j != NetworkGameClient.field_t) {
             var4 = this.getTargetDisplayName(72);
             var2 = var4;
-            this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(oh.field_c, new String[]{var4}, (byte) -127), 17);
+            this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyActionAndArchiveSupport.field_c, new String[]{var4}, (byte) -127), 17);
           }
           return;
         }
@@ -513,7 +513,7 @@ final class LobbyContextMenuController {
           this.field_j != NetworkGameClient.field_t) {
           var4 = this.getTargetDisplayName(72);
           var2Lifetime1 = var4;
-          this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(oh.field_c, new String[]{var4}, (byte) -127), 17);
+          this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyActionAndArchiveSupport.field_c, new String[]{var4}, (byte) -127), 17);
         }
     }
 
@@ -563,7 +563,7 @@ final class LobbyContextMenuController {
           return false;
         }
         if (param1 == 0) {
-          ue.a(this.field_j, 16581, param2);
+          LobbyActionPackets.a(this.field_j, 16581, param2);
         } else {
           if (param1 == 1) {
             HighscoreQuery.a(param2, -125, this.field_j);
@@ -578,7 +578,7 @@ final class LobbyContextMenuController {
             return true;
           }
           if (10 == param1) {
-            la.a(param2, (byte) 127, this.field_d);
+            AccountAndClientServiceSupport.writeSpectateTableRequest(param2, (byte) 127, this.field_d);
             return true;
           }
           if (param1 == 15) {
@@ -682,7 +682,7 @@ final class LobbyContextMenuController {
           AccountAndArchiveBootstrapSupport.openAccountProgressDialog((byte) -59);
           StripedProgressWidget.field_Q = 11;
         } else {
-          if (!tb.a((byte) 87)) {
+          if (!ConnectionStageAndAccountUiSupport.a((byte) 87)) {
             AccountAndArchiveBootstrapSupport.openAccountProgressDialog((byte) -59);
             StripedProgressWidget.field_Q = 11;
           }

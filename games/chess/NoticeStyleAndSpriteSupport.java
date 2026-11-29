@@ -24,7 +24,7 @@ final class NoticeStyleAndSpriteSupport {
           if (param1 != 3807) {
             field_b = (String) null;
           }
-          stackIn_6_0 = th.takeFirstDecodedIndexedSprite(param1 ^ 3807);
+          stackIn_6_0 = QuickChatCacheSupport.takeFirstDecodedIndexedSprite(param1 ^ 3807);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -48,7 +48,7 @@ final class NoticeStyleAndSpriteSupport {
             NoticeStyleAndSpriteSupport.configureNoticeFrameStyle(-26, (NineSlicePanelSprites) null, 18, false, (NineSlicePanelSprites) null, 96);
           }
           IntrusiveNodeHashTable.field_i = param2;
-          ie.field_b = param4;
+          LobbyAndLogoSupport.field_b = param4;
           FullscreenAndMenuSupport.field_d = param1;
           ChessBoardAndScoreSupport.field_d = param0;
         } catch (RuntimeException runtimeException) {

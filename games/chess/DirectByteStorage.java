@@ -38,15 +38,15 @@ final class DirectByteStorage extends ByteStorage {
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          wk.field_g = wk.a(param0, 1, "display_name_changed", "basic");
-          ValidationStatusWidget.field_bb = new ScrollableLobbyPane(0L, SecondaryNodeDeque.field_b, tn.field_l, AchievementNotification.field_m);
-          fg.field_d = new ScrollableLobbyPane(0L, SecondaryNodeDeque.field_b, LobbyTabbedPanel.field_Lb, KeyboardInputHandler.field_b);
+          NamedSpriteAndAccountUiSupport.field_g = NamedSpriteAndAccountUiSupport.loadFirstSpriteByName(param0, 1, "display_name_changed", "basic");
+          ValidationStatusWidget.field_bb = new ScrollableLobbyPane(0L, SecondaryNodeDeque.field_b, ActiveMusicStream.field_l, AchievementNotification.field_m);
+          ClientErrorAndIgnoreListSupport.field_d = new ScrollableLobbyPane(0L, SecondaryNodeDeque.field_b, LobbyTabbedPanel.field_Lb, KeyboardInputHandler.field_b);
           LoginMethodsAndMeshSupport.field_a = new LobbyWidget(0L, (LobbyWidget) null);
           ChessMoveRecord.field_c = new LobbyWidget(0L, EditableTextField.field_P);
           ChessMoveRecord.field_c.field_fb = param1;
           NineSlicePanelSprites.field_e = new LobbyWidget(0L, AccountSessionState.field_e, LobbyWidgetNode.field_s);
           MusicPatch.field_t = new LobbyWidget(0L, DualLinkNode.field_j, DefaultWidgetThemeSupport.field_b);
-          SecondaryNodeHashTable.field_h = new LobbyWidget(0L, sj.field_k);
+          SecondaryNodeHashTable.field_h = new LobbyWidget(0L, MarkerSliderRenderer.field_k);
           LoginMethodsAndMeshSupport.field_a.addChildWidget((byte) 123, ChessMoveRecord.field_c);
           LoginMethodsAndMeshSupport.field_a.addChildWidget((byte) 124, NineSlicePanelSprites.field_e);
           LoginMethodsAndMeshSupport.field_a.addChildWidget((byte) 123, MusicPatch.field_t);
@@ -56,9 +56,9 @@ final class DirectByteStorage extends ByteStorage {
           var2 = ValidationStatusWidget.field_bb.field_Kb.field_Jb;
           ValidationStatusWidget.field_bb.field_Kb.field_Jb.field_cb = 1;
           var2.field_fb = 1;
-          fg.field_d.field_Kb.field_Jb.inheritDefinedStyleProperties(EditableTextField.field_P, -2147483648);
-          var3 = fg.field_d.field_Kb.field_Jb;
-          fg.field_d.field_Kb.field_Jb.field_cb = 1;
+          ClientErrorAndIgnoreListSupport.field_d.field_Kb.field_Jb.inheritDefinedStyleProperties(EditableTextField.field_P, -2147483648);
+          var3 = ClientErrorAndIgnoreListSupport.field_d.field_Kb.field_Jb;
+          ClientErrorAndIgnoreListSupport.field_d.field_Kb.field_Jb.field_cb = 1;
           var3.field_fb = 1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -187,10 +187,10 @@ final class DirectByteStorage extends ByteStorage {
             stackIn_14_0 = stackOut_13_0;
             if (var19 == 0) {
               if (stackIn_14_0) {
-                var12 = qm.field_c[var9];
+                var12 = ChessScreenAndThemeSupport.field_c[var9];
                 var13 = DiskArchiveRequest.field_w[var9];
-                var14 = qm.field_c[var10] - var12;
-                var15 = -var12 + qm.field_c[var11];
+                var14 = ChessScreenAndThemeSupport.field_c[var10] - var12;
+                var15 = -var12 + ChessScreenAndThemeSupport.field_c[var11];
                 var16 = DiskArchiveRequest.field_w[var10] - var13;
                 var17 = -var13 + DiskArchiveRequest.field_w[var11];
               }

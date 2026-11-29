@@ -13,7 +13,7 @@ final class AccountCheckboxRenderer implements WidgetRenderer {
         int var2 = Chess.field_G;
         ClientClockAndDisplaySupport.field_b = false;
         LobbyScrollbar.field_Rb = null;
-        ib.field_d = null;
+        LobbySelectionState.field_d = null;
         if (!param0) {
           return;
         }

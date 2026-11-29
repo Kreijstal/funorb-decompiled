@@ -122,22 +122,22 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           ArrayWidgetContainer.field_G.setWidgetBounds(0, PendingProgressSubmission.field_q.field_M, -2147483648, PendingProgressSubmission.field_q.field_pb - (AccountSessionState.field_c ? var1 : 0), AccountSessionState.field_c ? var1 : 0);
           QuickChatPhraseDefinition.layoutLobbyContactPane(2);
           LobbyTableRow.field_cc.setWidgetBounds(0, ByteArrayPoolSupport.field_d.field_M, -2147483648, 40, ByteArrayPoolSupport.field_d.field_pb - 40);
-          LobbyCheckbox.field_Hb.setWidgetBounds(0, rb.field_c.field_M, -2147483648, 30, 0);
-          oh.field_a.setWidgetBounds(0, rb.field_c.field_M, -2147483648, -42 + rb.field_c.field_pb - 30, 30);
-          ue.field_d.setWidgetBounds(5, 68, -2147483648, 30, 5);
+          LobbyCheckbox.field_Hb.setWidgetBounds(0, AccountUiAndPackedDataSupport.field_c.field_M, -2147483648, 30, 0);
+          LobbyActionAndArchiveSupport.field_a.setWidgetBounds(0, AccountUiAndPackedDataSupport.field_c.field_M, -2147483648, -42 + AccountUiAndPackedDataSupport.field_c.field_pb - 30, 30);
+          LobbyActionPackets.field_d.setWidgetBounds(5, 68, -2147483648, 30, 5);
           FullscreenAndMenuSupport.field_b.setWidgetBounds(75, 78, -2147483648, 30, 5);
           LobbyRosterAndInterfaceSupport.field_g.setWidgetBounds(155, 48, -2147483648, 30, 5);
           NanoFrameTimer.field_l.setWidgetBounds(205, 48, -2147483648, 30, 5);
           var2 = !AccountSessionState.field_c ? 200 : 250;
-          lg.field_c.setWidgetBounds(5 + var2, -var2 + 363, -2147483648, 30, 5);
-          ChatAndSpriteState.field_i.setWidgetBounds(370, -5 + rb.field_c.field_M - 370, -2147483648, 30, 5);
-          LobbyWidget.field_zb.setScrollablePanelBounds(2, -5 + (oh.field_a.field_pb - 37), 37, -3, LobbyAssetsAndRequests.field_e, 5, -5 + (-5 + oh.field_a.field_M));
-          var3 = (2 + rb.field_c.field_M) / 2;
-          ImageProducerRasterBuffer.field_l.setWidgetBounds(0, -2 + var3, -2147483648, 40, rb.field_c.field_pb - 40);
+          ChatVisibilityAndAccountResultState.field_c.setWidgetBounds(5 + var2, -var2 + 363, -2147483648, 30, 5);
+          ChatAndSpriteState.field_i.setWidgetBounds(370, -5 + AccountUiAndPackedDataSupport.field_c.field_M - 370, -2147483648, 30, 5);
+          LobbyWidget.field_zb.setScrollablePanelBounds(2, -5 + (LobbyActionAndArchiveSupport.field_a.field_pb - 37), 37, -3, LobbyAssetsAndRequests.field_e, 5, -5 + (-5 + LobbyActionAndArchiveSupport.field_a.field_M));
+          var3 = (2 + AccountUiAndPackedDataSupport.field_c.field_M) / 2;
+          ImageProducerRasterBuffer.field_l.setWidgetBounds(0, -2 + var3, -2147483648, 40, AccountUiAndPackedDataSupport.field_c.field_pb - 40);
           if (!AccountSessionState.field_c) {
             var3 = 0;
           }
-          wj.field_g.setWidgetBounds(var3, -var3 + rb.field_c.field_M, -2147483648, 40, rb.field_c.field_pb - 40);
+          WidgetTextLinkRenderer.field_g.setWidgetBounds(var3, -var3 + AccountUiAndPackedDataSupport.field_c.field_M, -2147483648, 40, AccountUiAndPackedDataSupport.field_c.field_pb - 40);
           return;
         }
         field_M = (LobbyWidget) null;
@@ -145,22 +145,22 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         ArrayWidgetContainer.field_G.setWidgetBounds(0, PendingProgressSubmission.field_q.field_M, -2147483648, PendingProgressSubmission.field_q.field_pb - (AccountSessionState.field_c ? var1Lifetime1 : 0), AccountSessionState.field_c ? var1Lifetime1 : 0);
         QuickChatPhraseDefinition.layoutLobbyContactPane(2);
         LobbyTableRow.field_cc.setWidgetBounds(0, ByteArrayPoolSupport.field_d.field_M, -2147483648, 40, ByteArrayPoolSupport.field_d.field_pb - 40);
-        LobbyCheckbox.field_Hb.setWidgetBounds(0, rb.field_c.field_M, -2147483648, 30, 0);
-        oh.field_a.setWidgetBounds(0, rb.field_c.field_M, -2147483648, -42 + rb.field_c.field_pb - 30, 30);
-        ue.field_d.setWidgetBounds(5, 68, -2147483648, 30, 5);
+        LobbyCheckbox.field_Hb.setWidgetBounds(0, AccountUiAndPackedDataSupport.field_c.field_M, -2147483648, 30, 0);
+        LobbyActionAndArchiveSupport.field_a.setWidgetBounds(0, AccountUiAndPackedDataSupport.field_c.field_M, -2147483648, -42 + AccountUiAndPackedDataSupport.field_c.field_pb - 30, 30);
+        LobbyActionPackets.field_d.setWidgetBounds(5, 68, -2147483648, 30, 5);
         FullscreenAndMenuSupport.field_b.setWidgetBounds(75, 78, -2147483648, 30, 5);
         LobbyRosterAndInterfaceSupport.field_g.setWidgetBounds(155, 48, -2147483648, 30, 5);
         NanoFrameTimer.field_l.setWidgetBounds(205, 48, -2147483648, 30, 5);
         var2Lifetime1 = !AccountSessionState.field_c ? 200 : 250;
-        lg.field_c.setWidgetBounds(5 + var2Lifetime1, -var2Lifetime1 + 363, -2147483648, 30, 5);
-        ChatAndSpriteState.field_i.setWidgetBounds(370, -5 + rb.field_c.field_M - 370, -2147483648, 30, 5);
-        LobbyWidget.field_zb.setScrollablePanelBounds(2, -5 + (oh.field_a.field_pb - 37), 37, -3, LobbyAssetsAndRequests.field_e, 5, -5 + (-5 + oh.field_a.field_M));
-        var3Lifetime1 = (2 + rb.field_c.field_M) / 2;
-        ImageProducerRasterBuffer.field_l.setWidgetBounds(0, -2 + var3Lifetime1, -2147483648, 40, rb.field_c.field_pb - 40);
+        ChatVisibilityAndAccountResultState.field_c.setWidgetBounds(5 + var2Lifetime1, -var2Lifetime1 + 363, -2147483648, 30, 5);
+        ChatAndSpriteState.field_i.setWidgetBounds(370, -5 + AccountUiAndPackedDataSupport.field_c.field_M - 370, -2147483648, 30, 5);
+        LobbyWidget.field_zb.setScrollablePanelBounds(2, -5 + (LobbyActionAndArchiveSupport.field_a.field_pb - 37), 37, -3, LobbyAssetsAndRequests.field_e, 5, -5 + (-5 + LobbyActionAndArchiveSupport.field_a.field_M));
+        var3Lifetime1 = (2 + AccountUiAndPackedDataSupport.field_c.field_M) / 2;
+        ImageProducerRasterBuffer.field_l.setWidgetBounds(0, -2 + var3Lifetime1, -2147483648, 40, AccountUiAndPackedDataSupport.field_c.field_pb - 40);
         if (!AccountSessionState.field_c) {
           var3Lifetime1 = 0;
         }
-        wj.field_g.setWidgetBounds(var3Lifetime1, -var3Lifetime1 + rb.field_c.field_M, -2147483648, 40, rb.field_c.field_pb - 40);
+        WidgetTextLinkRenderer.field_g.setWidgetBounds(var3Lifetime1, -var3Lifetime1 + AccountUiAndPackedDataSupport.field_c.field_M, -2147483648, 40, AccountUiAndPackedDataSupport.field_c.field_pb - 40);
     }
 
     final void addActionButton(int param0, int param1, String param2) {

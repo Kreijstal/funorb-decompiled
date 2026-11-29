@@ -57,7 +57,7 @@ class EditableTextField extends InteractiveWidget {
           if (!(this.field_n instanceof TextWidgetRenderer)) {
             return false;
           }
-          var8_int = ((TextWidgetRenderer) ((Object) this.field_n)).findTextOffsetAtScreenPosition(rf.field_b, param5, -4, param6, (UiWidget) (this), BufferedSocket.field_k);
+          var8_int = ((TextWidgetRenderer) ((Object) this.field_n)).findTextOffsetAtScreenPosition(ClientAudioAndRenderSupport.field_b, param5, -4, param6, (UiWidget) (this), BufferedSocket.field_k);
           if (-1 != var8_int) {
             stackIn_7_1 = var8_int;
           } else {
@@ -522,21 +522,21 @@ class EditableTextField extends InteractiveWidget {
         if (param7 <= param6) {
           if (param6 >= param4) {
             if (param7 < param4) {
-              lg.rasterizeHalfBlendedRgbTriangle(SoftwareRasterizer.field_d, false, param10, param7, param9, param1, param6, param15, param12, param11, param2, param8, param4, param5, param0, param13, param14);
+              ChatVisibilityAndAccountResultState.rasterizeHalfBlendedRgbTriangle(SoftwareRasterizer.field_d, false, param10, param7, param9, param1, param6, param15, param12, param11, param2, param8, param4, param5, param0, param13, param14);
             } else {
-              lg.rasterizeHalfBlendedRgbTriangle(SoftwareRasterizer.field_d, false, param0, param4, param15, param1, param6, param9, param11, param12, param2, param14, param7, param5, param10, param13, param8);
+              ChatVisibilityAndAccountResultState.rasterizeHalfBlendedRgbTriangle(SoftwareRasterizer.field_d, false, param0, param4, param15, param1, param6, param9, param11, param12, param2, param14, param7, param5, param10, param13, param8);
             }
           } else {
-            lg.rasterizeHalfBlendedRgbTriangle(SoftwareRasterizer.field_d, false, param10, param7, param9, param15, param4, param1, param2, param11, param12, param8, param6, param14, param13, param0, param5);
+            ChatVisibilityAndAccountResultState.rasterizeHalfBlendedRgbTriangle(SoftwareRasterizer.field_d, false, param10, param7, param9, param15, param4, param1, param2, param11, param12, param8, param6, param14, param13, param0, param5);
           }
         } else {
           if (param4 > param7) {
-            lg.rasterizeHalfBlendedRgbTriangle(SoftwareRasterizer.field_d, false, param13, param6, param1, param15, param4, param9, param11, param2, param12, param5, param7, param14, param10, param0, param8);
+            ChatVisibilityAndAccountResultState.rasterizeHalfBlendedRgbTriangle(SoftwareRasterizer.field_d, false, param13, param6, param1, param15, param4, param9, param11, param2, param12, param5, param7, param14, param10, param0, param8);
           } else {
             if (param4 <= param6) {
-              lg.rasterizeHalfBlendedRgbTriangle(SoftwareRasterizer.field_d, false, param0, param4, param15, param9, param7, param1, param2, param12, param11, param14, param6, param8, param13, param10, param5);
+              ChatVisibilityAndAccountResultState.rasterizeHalfBlendedRgbTriangle(SoftwareRasterizer.field_d, false, param0, param4, param15, param9, param7, param1, param2, param12, param11, param14, param6, param8, param13, param10, param5);
             } else {
-              lg.rasterizeHalfBlendedRgbTriangle(SoftwareRasterizer.field_d, false, param13, param6, param1, param9, param7, param15, param12, param2, param11, param5, param4, param8, param0, param10, param14);
+              ChatVisibilityAndAccountResultState.rasterizeHalfBlendedRgbTriangle(SoftwareRasterizer.field_d, false, param13, param6, param1, param9, param7, param15, param12, param2, param11, param5, param4, param8, param0, param10, param14);
             }
           }
         }
@@ -604,7 +604,7 @@ class EditableTextField extends InteractiveWidget {
           if (1 == this.field_q) {
             if (this.field_n instanceof TextWidgetRenderer) {
               var5 = (TextWidgetRenderer) ((Object) this.field_n);
-              var6 = var5.findTextOffsetAtScreenPosition(rf.field_b, param3, -4, param0, (UiWidget) (this), BufferedSocket.field_k);
+              var6 = var5.findTextOffsetAtScreenPosition(ClientAudioAndRenderSupport.field_b, param3, -4, param0, (UiWidget) (this), BufferedSocket.field_k);
               if (var6 != -1) {
                 if (this.field_S &&
                   this.field_N > var6 &&

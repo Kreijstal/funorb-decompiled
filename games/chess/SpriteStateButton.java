@@ -21,7 +21,7 @@ final class SpriteStateButton extends MatchPointerControl {
         if (!this.containsPointer((byte) -9)) {
           return false;
         }
-        if (wh.field_f != 1) {
+        if (ChatColorAndFrameSupport.field_f != 1) {
           return false;
         }
         if (this.field_p) {
@@ -36,10 +36,10 @@ final class SpriteStateButton extends MatchPointerControl {
     final void drawSpriteButton(boolean param0) {
         int var3;
         var3 = Chess.field_G;
-        if (this.field_q == wk.field_b) {
+        if (this.field_q == NamedSpriteAndAccountUiSupport.field_b) {
           this.field_o.draw(this.field_i, this.field_k);
         } else {
-          if (uc.field_a != this.field_q) {
+          if (AccountResultAndMouseInputState.field_a != this.field_q) {
             this.field_m.draw(this.field_i, this.field_k);
           } else {
             if (this.field_v == null) {
@@ -61,7 +61,7 @@ final class SpriteStateButton extends MatchPointerControl {
     final void updateSpriteButtonInput(int param0) {
         int var2 = 80 / ((param0 - 24) / 51);
         this.updateSpriteButtonState((byte) 19);
-        this.field_n = wh.field_f == 1 ? true : false;
+        this.field_n = ChatColorAndFrameSupport.field_f == 1 ? true : false;
     }
 
     private final void updateSpriteButtonState(byte param0) {
@@ -72,7 +72,7 @@ final class SpriteStateButton extends MatchPointerControl {
         int var3;
         var3 = Chess.field_G;
         if (this.field_d) {
-          this.field_q = wk.field_b;
+          this.field_q = NamedSpriteAndAccountUiSupport.field_b;
           if (!this.field_s) {
             if (!this.c((byte) -126)) {
               this.field_d = false;
@@ -102,8 +102,8 @@ final class SpriteStateButton extends MatchPointerControl {
               }
             }
           } else {
-            if (wh.field_f == 1) {
-              this.field_q = wk.field_b;
+            if (ChatColorAndFrameSupport.field_f == 1) {
+              this.field_q = NamedSpriteAndAccountUiSupport.field_b;
               if (!this.field_s) {
                 if (!this.c((byte) -126)) {
                   this.field_d = false;
@@ -124,7 +124,7 @@ final class SpriteStateButton extends MatchPointerControl {
               }
             }
             if (decompiledFrameRemainder0) {
-              this.field_q = uc.field_a;
+              this.field_q = AccountResultAndMouseInputState.field_a;
               if (!this.field_s) {
                 if (!this.c((byte) -126)) {
                   this.field_d = false;
@@ -148,10 +148,10 @@ final class SpriteStateButton extends MatchPointerControl {
 
     final boolean containsPointer(byte param0) {
         if (param0 == -9) {
-          return this.field_m.isOpaqueAtScreenPosition(this.field_i, this.field_k, BufferedSocket.field_k, rf.field_b);
+          return this.field_m.isOpaqueAtScreenPosition(this.field_i, this.field_k, BufferedSocket.field_k, ClientAudioAndRenderSupport.field_b);
         }
         this.field_v = (RgbSprite) null;
-        return this.field_m.isOpaqueAtScreenPosition(this.field_i, this.field_k, BufferedSocket.field_k, rf.field_b);
+        return this.field_m.isOpaqueAtScreenPosition(this.field_i, this.field_k, BufferedSocket.field_k, ClientAudioAndRenderSupport.field_b);
     }
 
     final static void insertLobbyPlayerInOrder(LobbyPlayerRow param0, int param1) {

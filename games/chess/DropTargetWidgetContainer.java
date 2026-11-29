@@ -159,50 +159,50 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               stackIn_6_0 = -1;
               return stackIn_6_0;
             }
-            if (tb.field_f == LobbyRosterAndInterfaceSupport.field_h) {
+            if (ConnectionStageAndAccountUiSupport.field_f == LobbyRosterAndInterfaceSupport.field_h) {
               if (!param1) {
                 ModalDialog.field_K = BitPacketBuffer.createLoginRequest(false, param2, param3, true);
               } else {
                 var11 = (String) null;
-                ModalDialog.field_K = DualLinkNode.createLoginCredentials(false, param2, (byte) 118, (String) null, sj.field_i);
+                ModalDialog.field_K = DualLinkNode.createLoginCredentials(false, param2, (byte) 118, (String) null, MarkerSliderRenderer.field_i);
               }
               EditableTextField.field_U.position = 0;
               EditableTextField.field_U.writeByte(14, (byte) 61);
               EditableTextField.field_U.writeByte(ModalDialog.field_K.getCredentialType((byte) 70).field_c, (byte) -73);
-              vh.a(-1, (byte) 83);
-              tb.field_f = StripedProgressWidget.field_J;
+              LobbyOutputAndQuickChatSupport.flushLobbyPackets(-1, (byte) 83);
+              ConnectionStageAndAccountUiSupport.field_f = StripedProgressWidget.field_J;
             }
-            if (StripedProgressWidget.field_J == tb.field_f &&
+            if (StripedProgressWidget.field_J == ConnectionStageAndAccountUiSupport.field_f &&
               GameConnectionStage.readIncomingBytes(5, 1)) {
               var7 = GameConnectionStage.field_h.readUnsignedByte(-89);
               GameConnectionStage.field_h.position = 0;
               if (0 == var7) {
-                tb.field_f = WidgetThemeAndTooltipStyle.field_d;
+                ConnectionStageAndAccountUiSupport.field_f = WidgetThemeAndTooltipStyle.field_d;
               } else {
-                tb.field_f = MusicPatchNode.field_m;
-                wg.field_B = var7;
+                ConnectionStageAndAccountUiSupport.field_f = MusicPatchNode.field_m;
+                HorizontalSpriteSlider.field_B = var7;
                 StandardContentDialog.field_sb = -1;
               }
             }
-            if (tb.field_f == WidgetThemeAndTooltipStyle.field_d &&
+            if (ConnectionStageAndAccountUiSupport.field_f == WidgetThemeAndTooltipStyle.field_d &&
               GameConnectionStage.readIncomingBytes(120, 8)) {
-              sj.field_h = GameConnectionStage.field_h.readLong((byte) 116);
+              MarkerSliderRenderer.field_h = GameConnectionStage.field_h.readLong((byte) 116);
               GameConnectionStage.field_h.position = 0;
               GzipInflater.a(param5, -27359, param1, param0, ModalDialog.field_K);
-              tb.field_f = MusicPatchEnvelope.field_j;
+              ConnectionStageAndAccountUiSupport.field_f = MusicPatchEnvelope.field_j;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (tb.field_f == MusicPatchEnvelope.field_j &&
+            if (ConnectionStageAndAccountUiSupport.field_f == MusicPatchEnvelope.field_j &&
               GameConnectionStage.readIncomingBytes(81, 1)) {
               var7Lifetime1 = GameConnectionStage.field_h.readUnsignedByte(-106);
-              wg.field_B = var7Lifetime1;
+              HorizontalSpriteSlider.field_B = var7Lifetime1;
               GameConnectionStage.field_h.position = 0;
               AlphaWidgetContainer.field_N = null;
               if (var7Lifetime1 != 0 &&
                 var7Lifetime1 != 1) {
                 if (8 != var7Lifetime1) {
                   StandardContentDialog.field_sb = -1;
-                  tb.field_f = MusicPatchNode.field_m;
+                  ConnectionStageAndAccountUiSupport.field_f = MusicPatchNode.field_m;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -214,12 +214,12 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               }
               if (decompiledFrameRemainder0) {
                 StandardContentDialog.field_sb = -1;
-                tb.field_f = NoticeStyleAndSpriteSupport.field_d;
+                ConnectionStageAndAccountUiSupport.field_f = NoticeStyleAndSpriteSupport.field_d;
               }
             }
-            if (tb.field_f == NoticeStyleAndSpriteSupport.field_d &&
+            if (ConnectionStageAndAccountUiSupport.field_f == NoticeStyleAndSpriteSupport.field_d &&
               AccountReplyFraming.pollLengthPrefixedAccountReply(false)) {
-              sj.field_i = GameConnectionStage.field_h.readLong((byte) 123);
+              MarkerSliderRenderer.field_i = GameConnectionStage.field_h.readLong((byte) 123);
               NoticeStyleAndSpriteSupport.field_g = param2;
               sk.field_t = GameConnectionStage.field_h.readUnsignedByte(-79);
               StandardContentDialog.field_rb = GameConnectionStage.field_h.readUnsignedByte(-113);
@@ -256,7 +256,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               var12 = (CharSequence) ((Object) LobbyWidget.field_J);
               NetworkArchiveRequest.field_A = DualLinkDeque.normalizeDisplayName(var12, -2);
               FrameTimer.field_d = GameConnectionStage.field_h.readUnsignedByte(-114);
-              tb.field_f = NodeHashTableIterator.field_e;
+              ConnectionStageAndAccountUiSupport.field_f = NodeHashTableIterator.field_e;
               if (ModalDialog.field_K.getCredentialType((byte) 31) == PasswordLoginCredentials.field_i) {
                 EncodedNameLoginCredentials.field_g.rememberLoginMethod(25799, ArrayWidgetContainer.getActiveApplet(81));
               } else {
@@ -278,7 +278,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(ArrayWidgetContainer.getActiveApplet(81), true, new Object[]{DelayedGamePacket.decodeBase37DisplayName(37, sj.field_i)}, "zap");
+                  JavaScriptBridge.callWithArguments(ArrayWidgetContainer.getActiveApplet(81), true, new Object[]{DelayedGamePacket.decodeBase37DisplayName(37, MarkerSliderRenderer.field_i)}, "zap");
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var9_ref_Throwable = decompiledCaughtException;
@@ -292,24 +292,24 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                 AccountRegistrationPanel.field_S[var9Lifetime1] = AccountRegistrationPanel.field_S[var9Lifetime1] + 50;
               }
               GameConnectionStage.field_h.setCipherSeed(AccountRegistrationPanel.field_S, (byte) -92);
-              stackIn_82_0 = wg.field_B;
+              stackIn_82_0 = HorizontalSpriteSlider.field_B;
               return stackIn_82_0;
             }
-            if (MusicPatchNode.field_m == tb.field_f &&
+            if (MusicPatchNode.field_m == ConnectionStageAndAccountUiSupport.field_f &&
               AccountReplyFraming.pollLengthPrefixedAccountReply(false)) {
               ImageProducerRasterBuffer.closeLobbySocket(65280);
-              if (wg.field_B == 7 &&
+              if (HorizontalSpriteSlider.field_B == 7 &&
                 !DirectByteStorage.field_f) {
                 DirectByteStorage.field_f = true;
                 stackIn_95_0 = -1;
                 return stackIn_95_0;
               }
-              if (wg.field_B == 7) {
-                wg.field_B = 3;
+              if (HorizontalSpriteSlider.field_B == 7) {
+                HorizontalSpriteSlider.field_B = 3;
               }
               LoginBootstrapSupport.field_c = GameConnectionStage.field_h.readString(0);
               DirectByteStorage.field_f = false;
-              stackIn_93_0 = wg.field_B;
+              stackIn_93_0 = HorizontalSpriteSlider.field_B;
               return stackIn_93_0;
             }
             if (ArchiveIndex.field_a == null) {

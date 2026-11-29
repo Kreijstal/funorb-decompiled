@@ -15,7 +15,7 @@ final class LobbyContactSupport {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (la.isAsciiLetterOrDigit(0, param1)) {
+          if (AccountAndClientServiceSupport.isAsciiLetterOrDigit(0, param1)) {
             return true;
           }
           if (param1 != 45 &&
@@ -54,7 +54,7 @@ final class LobbyContactSupport {
             }
             var4 = new byte[var3_int];
             param0.position = param0.position + AccountAndMenuSupport.field_c.decompress((byte) 115, param0.data, var3_int, param0.position, 0, var4);
-            var5 = gh.decodeCp1252String(var4, 0, -161, var3_int);
+            var5 = TextDecodingAndLobbyAssets.decodeCp1252String(var4, 0, -161, var3_int);
             if (param2 >= 54) {
               stackIn_8_0 = var5;
               return stackIn_8_0;
@@ -207,7 +207,7 @@ final class LobbyContactSupport {
           if (var2 == 0) {
             if (null == LobbyPlayerRow.field_Ib) {
               LobbyPlayerRow.field_Ib = new SecondaryNodeHashTable(128);
-              wc.field_v = 0;
+              TextFieldFrameRenderer.field_v = 0;
             }
             stackIn_14_0 = (var1.readUnsignedByte(param0 ^ -40) != 1) ? 0 : 1;
             var3_int = stackIn_14_0;
@@ -234,8 +234,8 @@ final class LobbyContactSupport {
             if (null == var6) {
               var6 = new ContactListRow();
               LobbyPlayerRow.field_Ib.put(true, var6, (long)var8.hashCode());
-              fieldTemp$0 = wc.field_v;
-              wc.field_v = wc.field_v + 1;
+              fieldTemp$0 = TextFieldFrameRenderer.field_v;
+              TextFieldFrameRenderer.field_v = TextFieldFrameRenderer.field_v + 1;
               var6.field_Ib = fieldTemp$0;
               AudioAndLogoMaterialSupport.field_e.addFirst((IntrusiveNode) (var6), (byte) 127);
             }
@@ -258,7 +258,7 @@ final class LobbyContactSupport {
               return;
             }
             if (var2 != 4) {
-              fg.reportClientError((Throwable) null, (byte) -77, "F1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -128));
+              ClientErrorAndIgnoreListSupport.reportClientError((Throwable) null, (byte) -77, "F1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -128));
               ImageProducerRasterBuffer.closeLobbySocket(65280);
               return;
             }
@@ -271,7 +271,7 @@ final class LobbyContactSupport {
           }
           if (DateInputWidget.field_M == null) {
             DateInputWidget.field_M = new SecondaryNodeHashTable(128);
-            wg.field_w = 0;
+            HorizontalSpriteSlider.field_w = 0;
           }
           var3Lifetime1 = var1.readString(0);
           if (((String) (var3Lifetime1)).equals("")) {
@@ -289,8 +289,8 @@ final class LobbyContactSupport {
           if (null == var6Lifetime1) {
             var6Lifetime1 = new ContactListRow();
             DateInputWidget.field_M.put(true, var6Lifetime1, (long)DualLinkDeque.normalizeDisplayName((CharSequence) ((Object) var4_ref_StringLifetime1), -2).hashCode());
-            fieldTemp$1 = wg.field_w;
-            wg.field_w = wg.field_w + 1;
+            fieldTemp$1 = HorizontalSpriteSlider.field_w;
+            HorizontalSpriteSlider.field_w = HorizontalSpriteSlider.field_w + 1;
             var6Lifetime1.field_Ib = fieldTemp$1;
             ContactRosterAndTextSupport.field_e.addFirst((IntrusiveNode) (var6Lifetime1), (byte) 126);
           }

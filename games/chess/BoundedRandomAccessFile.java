@@ -40,9 +40,9 @@ final class BoundedRandomAccessFile {
     }
 
     final static void configureNoticeChoiceFrames(int param0, int param1, int param2, NineSlicePanelSprites param3, NineSlicePanelSprites param4, int param5) {
-        ig.field_b = param3;
+        ChessPieceAndFontSupport.field_b = param3;
         UiWidget.field_z = param1;
-        uc.field_g = param4;
+        AccountResultAndMouseInputState.field_g = param4;
         FaceNormal.field_e = param2;
         if (param5 != 4) {
           return;

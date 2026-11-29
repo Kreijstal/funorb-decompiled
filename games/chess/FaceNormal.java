@@ -20,7 +20,7 @@ final class FaceNormal {
         RuntimeException decompiledCaughtException = null;
         var5 = Chess.field_G;
         try {
-          if (!qm.hasValidAccountNameStructure(param2, param0, (byte) 97)) {
+          if (!ChessScreenAndThemeSupport.hasValidAccountNameStructure(param2, param0, (byte) 97)) {
             return false;
           }
           for (var3_int = 0; param0.length() > var3_int; var3_int++) {

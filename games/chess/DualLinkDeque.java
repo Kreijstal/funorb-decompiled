@@ -58,7 +58,7 @@ final class DualLinkDeque {
           if (param0 != -29410) {
             field_a = 13;
           }
-          stackIn_3_0 = gh.decodeCp1252String(param1, 0, param0 + 29249, param1.length);
+          stackIn_3_0 = TextDecodingAndLobbyAssets.decodeCp1252String(param1, 0, param0 + 29249, param1.length);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -236,7 +236,7 @@ final class DualLinkDeque {
           for (var6 = var2_int; var3 > var6; var6++) {
             var7 = param0.charAt(var6);
             if (FrameTimer.a((char) var7, (byte) -84)) {
-              var8 = uj.normalizeAccountNameCharacter((char) var7, (byte) 118);
+              var8 = ProgressReplyAndPointerSupport.normalizeAccountNameCharacter((char) var7, (byte) 118);
               if (var8 != 0) {
                 discarded$0 = var5.append((char) var8);
               }

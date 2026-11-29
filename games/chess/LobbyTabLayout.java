@@ -26,7 +26,7 @@ final class LobbyTabLayout {
           NineSlicePanelSprites.field_e.setWidgetBounds(0, -82 - LobbyAssetsAndRequests.field_e + (LoginMethodsAndMeshSupport.field_a.field_M - 2), -2147483648, 18, SoundCache.field_g + 2);
           MusicPatch.field_t.setWidgetBounds(-80 + (-2 + (-LobbyAssetsAndRequests.field_e + LoginMethodsAndMeshSupport.field_a.field_M)), 82 + LobbyAssetsAndRequests.field_e, -2147483648, 18, SoundCache.field_g + 2);
           ValidationStatusWidget.field_bb.setLobbyPaneBounds(LoginMethodsAndMeshSupport.field_a.field_M, 20, 20 + (2 + SoundCache.field_g), -20 + (LoginMethodsAndMeshSupport.field_a.field_pb - SoundCache.field_g - 2), 28267, LobbyAssetsAndRequests.field_e, 2, 0);
-          fg.field_d.layoutScrollViewportAndFooter(20, 2, LobbyAssetsAndRequests.field_e, 0);
+          ClientErrorAndIgnoreListSupport.field_d.layoutScrollViewportAndFooter(20, 2, LobbyAssetsAndRequests.field_e, 0);
           return;
         }
         LobbyTabLayout.a((byte) 117);
@@ -34,7 +34,7 @@ final class LobbyTabLayout {
         NineSlicePanelSprites.field_e.setWidgetBounds(0, -82 - LobbyAssetsAndRequests.field_e + (LoginMethodsAndMeshSupport.field_a.field_M - 2), -2147483648, 18, SoundCache.field_g + 2);
         MusicPatch.field_t.setWidgetBounds(-80 + (-2 + (-LobbyAssetsAndRequests.field_e + LoginMethodsAndMeshSupport.field_a.field_M)), 82 + LobbyAssetsAndRequests.field_e, -2147483648, 18, SoundCache.field_g + 2);
         ValidationStatusWidget.field_bb.setLobbyPaneBounds(LoginMethodsAndMeshSupport.field_a.field_M, 20, 20 + (2 + SoundCache.field_g), -20 + (LoginMethodsAndMeshSupport.field_a.field_pb - SoundCache.field_g - 2), 28267, LobbyAssetsAndRequests.field_e, 2, 0);
-        fg.field_d.layoutScrollViewportAndFooter(20, 2, LobbyAssetsAndRequests.field_e, 0);
+        ClientErrorAndIgnoreListSupport.field_d.layoutScrollViewportAndFooter(20, 2, LobbyAssetsAndRequests.field_e, 0);
     }
 
     LobbyTabLayout(String param0, LobbyWidget param1) {
@@ -42,7 +42,7 @@ final class LobbyTabLayout {
         LobbyWidget[] var4 = null;
         try {
           var3 = new String[]{param0, ViewportSizingController.field_g, IsaacCipher.field_b};
-          var4 = new LobbyWidget[]{param1, LoginMethodsAndMeshSupport.field_a, (LobbyWidget) ((Object) fg.field_d)};
+          var4 = new LobbyWidget[]{param1, LoginMethodsAndMeshSupport.field_a, (LobbyWidget) ((Object) ClientErrorAndIgnoreListSupport.field_d)};
           this.field_a = new LobbyTabbedPanel(0L, HighscorePlayerEntry.field_a, var3, IndexedSpriteState.field_b, var4, 0);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "id.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');

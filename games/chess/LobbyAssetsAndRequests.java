@@ -91,34 +91,34 @@ final class LobbyAssetsAndRequests {
         RgbSprite[] var6 = new RgbSprite[9];
         RgbSprite[] var5 = var6;
         if (param1 >= 120) {
-          dupTemp$0 = rd.a(param3, param2, 14727);
+          dupTemp$0 = FixedPointAndSpriteSupport.createSolidSquareSprite(param3, param2, 14727);
           var6[6] = dupTemp$0;
           var5[3] = dupTemp$0;
           var5[2] = dupTemp$0;
           var5[1] = dupTemp$0;
           var5[0] = dupTemp$0;
-          dupTemp$1 = rd.a(param3, param0, 14727);
+          dupTemp$1 = FixedPointAndSpriteSupport.createSolidSquareSprite(param3, param0, 14727);
           var6[8] = dupTemp$1;
           var5[7] = dupTemp$1;
           var5[5] = dupTemp$1;
           if (0 != param4) {
-            var6[4] = rd.a(64, param4, 14727);
+            var6[4] = FixedPointAndSpriteSupport.createSolidSquareSprite(64, param4, 14727);
           }
           return var5;
         }
         field_e = -99;
-        RgbSprite dupTemp$2 = rd.a(param3, param2, 14727);
+        RgbSprite dupTemp$2 = FixedPointAndSpriteSupport.createSolidSquareSprite(param3, param2, 14727);
         var6[6] = dupTemp$2;
         var5[3] = dupTemp$2;
         var5[2] = dupTemp$2;
         var5[1] = dupTemp$2;
         var5[0] = dupTemp$2;
-        RgbSprite dupTemp$3 = rd.a(param3, param0, 14727);
+        RgbSprite dupTemp$3 = FixedPointAndSpriteSupport.createSolidSquareSprite(param3, param0, 14727);
         var6[8] = dupTemp$3;
         var5[7] = dupTemp$3;
         var5[5] = dupTemp$3;
         if (0 != param4) {
-          var6[4] = rd.a(64, param4, 14727);
+          var6[4] = FixedPointAndSpriteSupport.createSolidSquareSprite(64, param4, 14727);
         }
         return var5;
     }
@@ -146,7 +146,7 @@ final class LobbyAssetsAndRequests {
           }
           var5 = (PendingLobbyRequest) (ModalDialog.field_R.beginBackward(-18110));
           while (var5 != null) {
-            ue.writePendingLobbyRequest(param1, var5, (byte) 126);
+            LobbyActionPackets.writePendingLobbyRequest(param1, var5, (byte) 126);
             var5 = (PendingLobbyRequest) (ModalDialog.field_R.nextBackward((byte) -128));
           }
           return;

@@ -60,8 +60,8 @@ final class RoundedTextButton extends MatchPointerControl {
           field_y = 58;
         }
         if (0 != param0) {
-          ib.field_a = bc.field_b;
-          rf.setMasterVolumeFromLevel(80, bc.field_b / 3);
+          LobbySelectionState.field_a = AudioVolumeAndLobbyText.field_b;
+          ClientAudioAndRenderSupport.setMasterVolumeFromLevel(80, AudioVolumeAndLobbyText.field_b / 3);
           UiWidget.a(PasswordValidationSupport.field_b, 0);
         } else {
           if (param1 != 0) {
@@ -100,9 +100,9 @@ final class RoundedTextButton extends MatchPointerControl {
             this.field_d = false;
             return;
           }
-          stackIn_23_1 = (this.containsPointer((byte) -9)) && (wh.field_f == 0) && (this.field_f);
+          stackIn_23_1 = (this.containsPointer((byte) -9)) && (ChatColorAndFrameSupport.field_f == 0) && (this.field_f);
           this.field_d = stackIn_23_1;
-          stackIn_26_1 = (wh.field_f != 0);
+          stackIn_26_1 = (ChatColorAndFrameSupport.field_f != 0);
           this.field_f = stackIn_26_1;
           return;
         }
@@ -117,9 +117,9 @@ final class RoundedTextButton extends MatchPointerControl {
           this.field_d = false;
           return;
         }
-        stackIn_10_1 = (this.containsPointer((byte) -9)) && (wh.field_f == 0) && (this.field_f);
+        stackIn_10_1 = (this.containsPointer((byte) -9)) && (ChatColorAndFrameSupport.field_f == 0) && (this.field_f);
         this.field_d = stackIn_10_1;
-        stackIn_13_1 = (wh.field_f != 0);
+        stackIn_13_1 = (ChatColorAndFrameSupport.field_f != 0);
         this.field_f = stackIn_13_1;
     }
 
@@ -164,39 +164,39 @@ final class RoundedTextButton extends MatchPointerControl {
         int var9 = 56 % ((-64 - param0) / 58);
         if (!this.containsPointer((byte) -9)) {
           var5 = this.field_z & PendingAccountFlagQuery.field_k;
-          var3 = this.field_B >>> uc.field_d;
+          var3 = this.field_B >>> AccountResultAndMouseInputState.field_d;
           var4 = this.field_M;
           var2 = PendingAccountFlagQuery.field_k & this.field_B;
-          var6 = this.field_z >>> uc.field_d;
+          var6 = this.field_z >>> AccountResultAndMouseInputState.field_d;
           var7 = PendingAccountFlagQuery.field_k & this.field_H;
-          var8 = this.field_H >>> uc.field_d;
+          var8 = this.field_H >>> AccountResultAndMouseInputState.field_d;
           var10 = this.field_F;
           var11 = this.field_r;
           this.drawRoundedButtonFace(var10, var11, var3, var6, var5, var8, 12054, var4, var7, var2);
           return;
         }
-        if (wh.field_f == 0) {
+        if (ChatColorAndFrameSupport.field_f == 0) {
           var5Lifetime1 = this.field_o & PendingAccountFlagQuery.field_k;
           var2Lifetime1 = PendingAccountFlagQuery.field_k & this.field_D;
           var4Lifetime1 = this.field_O;
-          var3Lifetime1 = this.field_D >>> uc.field_d;
-          var6Lifetime1 = this.field_o >>> uc.field_d;
+          var3Lifetime1 = this.field_D >>> AccountResultAndMouseInputState.field_d;
+          var6Lifetime1 = this.field_o >>> AccountResultAndMouseInputState.field_d;
           var7Lifetime1 = PendingAccountFlagQuery.field_k & this.field_s;
           var11Lifetime1 = this.field_I;
           var10Lifetime1 = this.field_A;
-          var8Lifetime1 = this.field_s >>> uc.field_d;
+          var8Lifetime1 = this.field_s >>> AccountResultAndMouseInputState.field_d;
           this.drawRoundedButtonFace(var10Lifetime1, var11Lifetime1, var3Lifetime1, var6Lifetime1, var5Lifetime1, var8Lifetime1, 12054, var4Lifetime1, var7Lifetime1, var2Lifetime1);
           return;
         }
         var5Lifetime2 = PendingAccountFlagQuery.field_k & this.field_u;
         var2Lifetime2 = this.field_p & PendingAccountFlagQuery.field_k;
         var4Lifetime2 = this.field_E;
-        var3Lifetime2 = this.field_p >>> uc.field_d;
+        var3Lifetime2 = this.field_p >>> AccountResultAndMouseInputState.field_d;
         var7Lifetime2 = PendingAccountFlagQuery.field_k & this.field_N;
-        var6Lifetime2 = this.field_u >>> uc.field_d;
+        var6Lifetime2 = this.field_u >>> AccountResultAndMouseInputState.field_d;
         var10Lifetime2 = this.field_v;
         var11Lifetime2 = this.field_w;
-        var8Lifetime2 = this.field_N >>> uc.field_d;
+        var8Lifetime2 = this.field_N >>> AccountResultAndMouseInputState.field_d;
         this.drawRoundedButtonFace(var10Lifetime2, var11Lifetime2, var3Lifetime2, var6Lifetime2, var5Lifetime2, var8Lifetime2, 12054, var4Lifetime2, var7Lifetime2, var2Lifetime2);
     }
 

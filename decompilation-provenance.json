@@ -10636,17 +10636,17 @@
       "inputTreeSha256": "5a55523b5fe369605ee71ac95590ed6ba3be73f5726fddf8dc9d044a752bb4c1",
       "sources": {
         "files": 346,
-        "sha256": "04499cdcfd00f2a57678ff10dcb636f80fe50738666d013ca16e3526ccbf544f"
+        "sha256": "6a8aeb2e33ef426a942f5281fc51aae05be1ede8bc828af5879b2ecff8a303c9"
       },
       "dictionary": {
         "path": "decompilation/chess-naming.json",
-        "sha256": "7d1329bea7c421554e105cf74e9c0812431a2af210d176737e55ef76abba1b0b"
+        "sha256": "0c961bef5a1215b54a6a649583dd536f27830e23f8d55a7a8a5e1a0e42e5f064"
       },
       "readingGuide": {
         "path": "games/chess/README.md",
-        "sha256": "ab9dd4499e1193a5d2bce56d93396d1533141936902e5272b7eed3cd67f86017"
+        "sha256": "b0c8a7d200d0234ead1b013d167c0e17ca266c5566a39e595403570a48a8d4f9"
       },
-      "rulesSha256": "db65bd8cc8c8525e0fb270e89a2754b3cb889f8fe42ae9b2f328a3e90685d01b",
+      "rulesSha256": "0b0cc4f96655a5f80214b7a99d1c80e824f1b64e8240769f742f37adbf5bb622",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -11893,7 +11893,7 @@
         },
         "publishedSources": {
           "files": 346,
-          "sha256": "04499cdcfd00f2a57678ff10dcb636f80fe50738666d013ca16e3526ccbf544f"
+          "sha256": "6a8aeb2e33ef426a942f5281fc51aae05be1ede8bc828af5879b2ecff8a303c9"
         }
       },
       "confined": {

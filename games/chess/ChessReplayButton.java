@@ -72,7 +72,7 @@ final class ChessReplayButton extends MatchPointerControl {
         if (!this.containsPointer((byte) -9)) {
           return false;
         }
-        if (wh.field_f != 1) {
+        if (ChatColorAndFrameSupport.field_f != 1) {
           return false;
         }
         if (this.field_w) {
@@ -86,10 +86,10 @@ final class ChessReplayButton extends MatchPointerControl {
 
     final boolean containsPointer(byte param0) {
         if (param0 == -9) {
-          return this.field_q.containsOpaquePixel(this.field_i, this.field_k, BufferedSocket.field_k, rf.field_b);
+          return this.field_q.containsOpaquePixel(this.field_i, this.field_k, BufferedSocket.field_k, ClientAudioAndRenderSupport.field_b);
         }
         this.field_t = (BitmapFont) null;
-        return this.field_q.containsOpaquePixel(this.field_i, this.field_k, BufferedSocket.field_k, rf.field_b);
+        return this.field_q.containsOpaquePixel(this.field_i, this.field_k, BufferedSocket.field_k, ClientAudioAndRenderSupport.field_b);
     }
 
     static long bitwiseAnd(long param0, long param1) {
@@ -160,7 +160,7 @@ final class ChessReplayButton extends MatchPointerControl {
             }
           }
         } else {
-          if (1 == wh.field_f) {
+          if (1 == ChatColorAndFrameSupport.field_f) {
             this.field_v = StartupArchiveAndPanelStyle.field_f;
             if (!this.field_y) {
               if (!this.isReplayButtonPressActive(91)) {
@@ -276,7 +276,7 @@ final class ChessReplayButton extends MatchPointerControl {
 
     final void updateReplayButtonInput(int param0) {
         this.updateReplayButtonState((byte) 34);
-        this.field_u = wh.field_f == 1 ? true : false;
+        this.field_u = ChatColorAndFrameSupport.field_f == 1 ? true : false;
         if (param0 > -70) {
           ChessReplayButton.resetStaticState(18);
           return;

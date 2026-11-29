@@ -309,17 +309,17 @@ final class ReportPlayerPanel extends LobbyWidget {
             var28[2].setWidgetBounds(26 + 2 * var16Lifetime2 + 13, var16Lifetime2, -2147483648, var17Lifetime4, var21);
             var22 = var21;
             this.field_Eb.setWidgetBounds(0, 13 + var19 + 13, -2147483648, var22 - (-var17Lifetime4 - 10), 24);
-            this.field_Eb.field_Ab = wh.a(-116, this.field_Eb.field_pb, 3, 11579568, 8421504, 2105376);
+            this.field_Eb.field_Ab = ChatColorAndFrameSupport.createGradientNineSliceFrame(-116, this.field_Eb.field_pb, 3, 11579568, 8421504, 2105376);
             var23 = var19 + 13 + 13;
             var24 = 24 + var22 + (var17Lifetime4 + 10);
             var25 = HighscorePlayerEntry.fitPopupWidth(var23, true, param0, param2);
-            var26 = sg.a(param1, var24, param3, 0);
+            var26 = ChatTextAndNavigationSupport.fitPopupVerticalPosition(param1, var24, param3, 0);
             this.setWidgetBounds(var25, var23, -2147483648, var24, var26);
             if (var27 == 0) {
               return;
             }
           }
-          this.field_Hb = new LobbyWidget(0L, param8, rf.field_c);
+          this.field_Hb = new LobbyWidget(0L, param8, ClientAudioAndRenderSupport.field_c);
           this.field_Hb.field_ib = 11184810;
           this.field_Hb.field_fb = 1;
           this.field_Eb.addChildWidget((byte) 125, this.field_Hb);
@@ -329,11 +329,11 @@ final class ReportPlayerPanel extends LobbyWidget {
           this.field_Hb.setWidgetBounds(13, var15_int, -2147483648, SoundCache.field_g * var17Lifetime1, var16Lifetime1);
           var16Lifetime1 = var16Lifetime1 + SoundCache.field_g * var17Lifetime1;
           this.field_Eb.setWidgetBounds(0, 13 + var15_int + 13, -2147483648, var16Lifetime1 + 10, 24);
-          this.field_Eb.field_Ab = wh.a(93, this.field_Eb.field_pb, 3, 11579568, 8421504, 2105376);
+          this.field_Eb.field_Ab = ChatColorAndFrameSupport.createGradientNineSliceFrame(93, this.field_Eb.field_pb, 3, 11579568, 8421504, 2105376);
           var18Lifetime1 = 26 + var15_int;
           var19Lifetime1 = var16Lifetime1 + 34;
           var20Lifetime1 = HighscorePlayerEntry.fitPopupWidth(var18Lifetime1, true, param0, param2);
-          var21Lifetime1 = sg.a(param1, var19Lifetime1, param3, 0);
+          var21Lifetime1 = ChatTextAndNavigationSupport.fitPopupVerticalPosition(param1, var19Lifetime1, param3, 0);
           this.setWidgetBounds(var20Lifetime1, var18Lifetime1, -2147483648, var19Lifetime1, var21Lifetime1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -481,7 +481,7 @@ final class ReportPlayerPanel extends LobbyWidget {
         if ((decompiledFrameCompleted0) &&
           (this.field_Fb.field_L == 0)) {
           if (param0 &&
-            0 != th.field_d &&
+            0 != QuickChatCacheSupport.field_d &&
             this.field_L == 0) {
             return -1;
           }
@@ -584,31 +584,31 @@ final class ReportPlayerPanel extends LobbyWidget {
           ByteStorage.a(AccountRequestState.field_c, true);
           if (null != LobbyScrollbar.field_Rb) {
             LobbyAssetsAndRequests.field_d.field_tb = true;
-            uj.field_j.field_pb = 0;
-            var5 = uj.field_j;
+            ProgressReplyAndPointerSupport.field_j.field_pb = 0;
+            var5 = ProgressReplyAndPointerSupport.field_j;
             var5.field_M = 0;
             ChessScreenController.field_g.field_pb = 0;
             var6 = ChessScreenController.field_g;
             var6.field_M = 0;
-            tn.field_j.field_pb = 0;
-            var7 = tn.field_j;
+            ActiveMusicStream.field_j.field_pb = 0;
+            var7 = ActiveMusicStream.field_j;
             var7.field_M = 0;
             if (LobbyWidget.isLocalLobbyTableHost(-12)) {
               LobbyAssetsAndRequests.field_f.field_db = FullscreenStatusDialog.field_cb.toUpperCase();
               var9 = (2 + BirthDateValidator.field_k.field_M) / 2;
-              uj.field_j.setWidgetBounds(0, var9 - 2, -2147483648, 40, -40 + BirthDateValidator.field_k.field_pb);
+              ProgressReplyAndPointerSupport.field_j.setWidgetBounds(0, var9 - 2, -2147483648, 40, -40 + BirthDateValidator.field_k.field_pb);
               if (LobbyScrollbar.field_Rb.field_Xb < LobbyScrollbar.field_Rb.field_hc) {
-                uj.field_j.field_db = AccountNameAvailabilityValidator.field_v.toUpperCase();
-                uj.field_j.field_tb = true;
+                ProgressReplyAndPointerSupport.field_j.field_db = AccountNameAvailabilityValidator.field_v.toUpperCase();
+                ProgressReplyAndPointerSupport.field_j.field_tb = true;
                 if (var19 != 0) {
-                  uj.field_j.field_db = ChessMoveRecord.field_b.toUpperCase();
-                  uj.field_j.field_tb = false;
+                  ProgressReplyAndPointerSupport.field_j.field_db = ChessMoveRecord.field_b.toUpperCase();
+                  ProgressReplyAndPointerSupport.field_j.field_tb = false;
                 }
               } else {
-                uj.field_j.field_db = ChessMoveRecord.field_b.toUpperCase();
-                uj.field_j.field_tb = false;
+                ProgressReplyAndPointerSupport.field_j.field_db = ChessMoveRecord.field_b.toUpperCase();
+                ProgressReplyAndPointerSupport.field_j.field_tb = false;
               }
-              uj.field_j.field_Ab = StatefulWidgetRenderer.field_x.field_Ab;
+              ProgressReplyAndPointerSupport.field_j.field_Ab = StatefulWidgetRenderer.field_x.field_Ab;
               if (VertexNormalAccumulator.field_f > 0) {
                 boolean decompiledSharedTail2 = (1 != VertexNormalAccumulator.field_f);
                 if (!decompiledSharedTail2) {
@@ -618,10 +618,10 @@ final class ReportPlayerPanel extends LobbyWidget {
                 if (decompiledSharedTail2) {
                   var10_ref_String = MatchingFieldValidator.substituteIndexedPlaceholders(WidgetThemeAndTooltipStyle.field_b, new String[]{Integer.toString(VertexNormalAccumulator.field_f)}, (byte) -119);
                 }
-                uj.field_j.field_db = uj.field_j.field_db + "<br>" + var10_ref_String;
+                ProgressReplyAndPointerSupport.field_j.field_db = ProgressReplyAndPointerSupport.field_j.field_db + "<br>" + var10_ref_String;
                 if ((16 & DelegatingCanvas.field_c) == 0 &&
                   !LobbyOverlayState.field_a) {
-                  uj.field_j.field_Ab = StatefulWidgetRenderer.field_x.field_Q;
+                  ProgressReplyAndPointerSupport.field_j.field_Ab = StatefulWidgetRenderer.field_x.field_Q;
                 }
               }
               ChessScreenController.field_g.setWidgetBounds(var9, BirthDateValidator.field_k.field_M - var9, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
@@ -734,7 +734,7 @@ final class ReportPlayerPanel extends LobbyWidget {
               boolean decompiledFrameRemainder3 = true;
               if ((var10 >= 2) &&
                 (decompiledFrameRemainder0 = (null != NameSuggestionsPanel.field_L ||
-                uj.field_k != null ||
+                ProgressReplyAndPointerSupport.field_k != null ||
                 ClientLoadingAndRosterSupport.field_b != null ||
                 BitPacketBuffer.field_r != null))) {
                 var11_int = 0;
@@ -752,9 +752,9 @@ final class ReportPlayerPanel extends LobbyWidget {
                       NameSuggestionsPanel.field_L[var16][var17_int]) {
                       var11_int = 1;
                     }
-                    if (null != uj.field_k &&
-                      null != uj.field_k[var16]) {
-                      var18_int = uj.field_k[var16][var17_int];
+                    if (null != ProgressReplyAndPointerSupport.field_k &&
+                      null != ProgressReplyAndPointerSupport.field_k[var16]) {
+                      var18_int = ProgressReplyAndPointerSupport.field_k[var16][var17_int];
                       if (var18_int > var13_int) {
                         var13_int = var18_int;
                       }
@@ -864,11 +864,11 @@ final class ReportPlayerPanel extends LobbyWidget {
                   if (ChessScreenController.field_g.field_Db) {
                     boolean decompiledSharedTail1 = (LobbySessionSupport.field_f.field_a.field_Hb != 0);
                     if (!decompiledSharedTail1) {
-                      field_Mb = gh.field_e;
+                      field_Mb = TextDecodingAndLobbyAssets.field_e;
                       decompiledSharedTail1 = (var19 != 0);
                     }
                     if (decompiledSharedTail1) {
-                      field_Mb = MatchingFieldValidator.substituteIndexedPlaceholders(ArchiveNetworkClient.field_j, new String[]{sg.field_b}, (byte) -119);
+                      field_Mb = MatchingFieldValidator.substituteIndexedPlaceholders(ArchiveNetworkClient.field_j, new String[]{ChatTextAndNavigationSupport.field_b}, (byte) -119);
                     }
                   }
                   decompiledFrameRemainder0 = (var19 != 0);
@@ -914,7 +914,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                   var13_ref = IsaacCipher.field_c;
                   boolean decompiledSharedTail0 = (var12 == 0);
                   if (!decompiledSharedTail0) {
-                    var14 = ic.field_d + (String) (var11);
+                    var14 = LobbyFrameAndArchiveSupport.field_d + (String) (var11);
                     decompiledSharedTail0 = (var19 != 0);
                   }
                   if (decompiledSharedTail0) {
@@ -936,16 +936,16 @@ final class ReportPlayerPanel extends LobbyWidget {
               if (var19 != 0) {
                 var9_ref_String = LobbyScrollbar.field_Rb.field_Gb;
                 LobbyAssetsAndRequests.field_f.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{var9_ref_String}, (byte) -88).toUpperCase();
-                tn.field_j.setWidgetBounds(0, BirthDateValidator.field_k.field_M, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
-                tn.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(DraggableWidgetContainer.field_R, new String[]{var9_ref_String}, (byte) -93);
-                var8 = tn.field_j;
+                ActiveMusicStream.field_j.setWidgetBounds(0, BirthDateValidator.field_k.field_M, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
+                ActiveMusicStream.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(DraggableWidgetContainer.field_R, new String[]{var9_ref_String}, (byte) -93);
+                var8 = ActiveMusicStream.field_j;
               }
             } else {
               var9_ref_String = LobbyScrollbar.field_Rb.field_Gb;
               LobbyAssetsAndRequests.field_f.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{var9_ref_String}, (byte) -88).toUpperCase();
-              tn.field_j.setWidgetBounds(0, BirthDateValidator.field_k.field_M, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
-              tn.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(DraggableWidgetContainer.field_R, new String[]{var9_ref_String}, (byte) -93);
-              var8 = tn.field_j;
+              ActiveMusicStream.field_j.setWidgetBounds(0, BirthDateValidator.field_k.field_M, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
+              ActiveMusicStream.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(DraggableWidgetContainer.field_R, new String[]{var9_ref_String}, (byte) -93);
+              var8 = ActiveMusicStream.field_j;
             }
             if (BoundedRandomAccessFile.field_e != 0L) {
               var9 = (int)(BoundedRandomAccessFile.field_e - ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2));
@@ -975,7 +975,7 @@ final class ReportPlayerPanel extends LobbyWidget {
             if (ChessScreenController.field_g.field_L != 0) {
               SocketArchiveNetworkClient.field_w = true;
             }
-            if (uj.field_j.field_L != 0) {
+            if (ProgressReplyAndPointerSupport.field_j.field_L != 0) {
               LobbyOverlayState.field_a = true;
             }
             if (BufferedSocket.field_d.field_L != 0) {

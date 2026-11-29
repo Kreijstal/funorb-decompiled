@@ -34,7 +34,7 @@ final class LoginBootstrapSupport {
     final static void configureAccountOverlayDisplay(BitmapFont param0, int param1, boolean param2, RgbSprite[] param3, int param4, int param5, int param6, int param7, int param8, BitmapFont param9, int param10, int param11, int param12, int param13, RgbSprite[] param14) {
         try {
           RgbSprite[] var16 = (RgbSprite[]) null;
-          tb.a(NineSlicePanelSprites.field_f, param9, -26472, param3, param0, param12, (RgbSprite[]) null, param8, LabeledWidgetContainer.field_V, param4, param13, param14, 480, 0, param5, QuickChatCategoryCache.field_h, 0, param7, param6, param10, param1);
+          ConnectionStageAndAccountUiSupport.configureAccountThemeFromSprites(NineSlicePanelSprites.field_f, param9, -26472, param3, param0, param12, (RgbSprite[]) null, param8, LabeledWidgetContainer.field_V, param4, param13, param14, 480, 0, param5, QuickChatCategoryCache.field_h, 0, param7, param6, param10, param1);
           if (param11 < 123) {
             field_d = (String[]) null;
           }
@@ -63,7 +63,7 @@ final class LoginBootstrapSupport {
 
     final static void initializeLoginInterface(ResourceArchive param0, ResourceArchive param1, boolean param2, int param3, ResourceArchive param4) {
         try {
-          LobbyMenuAndLeaderboardState.field_c = la.createAccountNameCheck(true, "");
+          LobbyMenuAndLeaderboardState.field_c = AccountAndClientServiceSupport.createAccountNameCheck(true, "");
           LobbyMenuAndLeaderboardState.field_c.completeNameCheck(false, -1730123902);
           BufferedSocket.a(param3 ^ 86, param4, param1, param0);
           ChessMatchStatsSubmission.initializeWidgetThemeAndDialogHost((byte) -128);

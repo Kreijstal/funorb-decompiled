@@ -94,7 +94,7 @@ final class LobbyPlayerRow extends LobbyWidget {
     final static void pushRasterTarget(int param0) {
         SavedRasterState var1 = null;
         if (param0 == 3029) {
-          var1 = (SavedRasterState) (ni.field_c.removeFirst(101));
+          var1 = (SavedRasterState) (AccountPayloadAndStartupSupport.field_c.removeFirst(101));
           if (var1 == null) {
             var1 = new SavedRasterState();
           }

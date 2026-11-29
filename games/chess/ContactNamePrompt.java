@@ -32,7 +32,7 @@ final class ContactNamePrompt extends LobbyWidget {
           if (!param1) {
             return this.field_Gb;
           }
-          if (th.field_d != 0) {
+          if (QuickChatCacheSupport.field_d != 0) {
             if (this.field_L != 0) {
               return this.field_Gb;
             }
@@ -46,7 +46,7 @@ final class ContactNamePrompt extends LobbyWidget {
             if (!param1) {
               return this.field_Gb;
             }
-            if (th.field_d == 0) {
+            if (QuickChatCacheSupport.field_d == 0) {
               return this.field_Gb;
             }
             if (this.field_L != 0) {
@@ -57,7 +57,7 @@ final class ContactNamePrompt extends LobbyWidget {
           }
           if (85 == AccountRequestText.field_a &&
             this.field_Jb.length() > 0) {
-            rb.resizeBuilderWithPadding(' ', this.field_Jb, this.field_Jb.length() - 1, (byte) -105);
+            AccountUiAndPackedDataSupport.resizeBuilderWithPadding(' ', this.field_Jb, this.field_Jb.length() - 1, (byte) -105);
           }
           if (PacketBuffer.a((CharSequence) ((Object) this.field_Jb), LobbyTabbedPanel.field_Ib, -13)) {
             discarded$1 = this.field_Jb.append(LobbyTabbedPanel.field_Ib);
@@ -178,7 +178,7 @@ final class ContactNamePrompt extends LobbyWidget {
           return true;
         }
         if (this.field_Jb.length() > 0) {
-          rb.resizeBuilderWithPadding(' ', this.field_Jb, this.field_Jb.length() - 1, (byte) 116);
+          AccountUiAndPackedDataSupport.resizeBuilderWithPadding(' ', this.field_Jb, this.field_Jb.length() - 1, (byte) 116);
         }
         if (12 <= this.field_Jb.length()) {
           if (84 == AccountRequestText.field_a) {
@@ -342,7 +342,7 @@ final class ContactNamePrompt extends LobbyWidget {
           var10 = 5 + var9_int + 5;
           var11 = 3 + SoundCache.field_g * 2 + 3;
           var12 = HighscorePlayerEntry.fitPopupWidth(var10, true, param0, param2);
-          var13 = sg.a(param1, var11, param3, 0);
+          var13 = ChatTextAndNavigationSupport.fitPopupVerticalPosition(param1, var11, param3, 0);
           this.setWidgetBounds(var12, var10, -2147483648, var11, var13);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -134,15 +134,15 @@ final class ArchiveLoadingTask {
             return stackIn_11_0;
           }
           if (RichTextLayout.a(param2, 54)) {
-            stackIn_14_0 = MatchingFieldValidator.substituteIndexedPlaceholders(i.field_b, new String[]{param2}, (byte) -108);
+            stackIn_14_0 = MatchingFieldValidator.substituteIndexedPlaceholders(LoginProgressAndTextSupport.field_b, new String[]{param2}, (byte) -108);
             return stackIn_14_0;
           }
-          if (100 <= wg.field_w &&
+          if (100 <= HorizontalSpriteSlider.field_w &&
             AudioAndLogoMaterialSupport.field_d <= 0) {
             stackIn_18_0 = WhirlpoolHasher.field_c;
             return stackIn_18_0;
           }
-          if (wg.field_w >= 200) {
+          if (HorizontalSpriteSlider.field_w >= 200) {
             stackIn_22_0 = WhirlpoolHasher.field_c;
             return stackIn_22_0;
           }

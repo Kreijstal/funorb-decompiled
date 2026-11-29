@@ -78,7 +78,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             field_o = 22;
           }
           if (this.getValidationStatus((byte) -121, param0) != AsyncUrlDownload.field_b) {
-            stackIn_6_0 = ie.field_c;
+            stackIn_6_0 = LobbyAndLogoSupport.field_c;
             return stackIn_6_0;
           }
           stackIn_4_0 = LobbyMenuAndPiecePreviewResources.field_c;
@@ -102,7 +102,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           int[] var2 = (int[]) null;
           EmailFormatValidator.pollIncomingGamePacket((byte) -38, (int[]) null);
         }
-        return null == StripedProgressWidget.field_R ? wc.field_x : true;
+        return null == StripedProgressWidget.field_R ? TextFieldFrameRenderer.field_x : true;
     }
 
     final static boolean decodeSpriteSheetFromArchive(int param0, int param1, ResourceArchive param2, byte param3) {
@@ -156,7 +156,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         int var7 = 0;
         var7 = Chess.field_G;
         try {
-          if (NodeHashTableIterator.field_e != tb.field_f) {
+          if (NodeHashTableIterator.field_e != ConnectionStageAndAccountUiSupport.field_f) {
             return false;
           }
           if (param0 != 103) {
@@ -174,10 +174,10 @@ final class EmailFormatValidator extends TextFieldValidator {
               for (var5_int = 0; var5_int < StandardContentDialog.field_sb; var5_int++) {
                 GameConnectionStage.field_h.data[var5_int] = var4_ref_tf.field_j[var5_int];
               }
-              AlphaWidgetContainer.field_T = wc.field_u;
-              wc.field_u = PendingLobbyRequest.field_o;
-              PendingLobbyRequest.field_o = wg.field_B;
-              wg.field_B = var4_ref_tf.field_n;
+              AlphaWidgetContainer.field_T = TextFieldFrameRenderer.field_u;
+              TextFieldFrameRenderer.field_u = PendingLobbyRequest.field_o;
+              PendingLobbyRequest.field_o = HorizontalSpriteSlider.field_B;
+              HorizontalSpriteSlider.field_B = var4_ref_tf.field_n;
               return true;
             }
           }
@@ -209,10 +209,10 @@ final class EmailFormatValidator extends TextFieldValidator {
               return false;
             }
             if (FaceNormal.field_d == 0) {
-              AlphaWidgetContainer.field_T = wc.field_u;
-              wc.field_u = PendingLobbyRequest.field_o;
-              PendingLobbyRequest.field_o = wg.field_B;
-              wg.field_B = CachedArchiveSource.field_p;
+              AlphaWidgetContainer.field_T = TextFieldFrameRenderer.field_u;
+              TextFieldFrameRenderer.field_u = PendingLobbyRequest.field_o;
+              PendingLobbyRequest.field_o = HorizontalSpriteSlider.field_B;
+              HorizontalSpriteSlider.field_B = CachedArchiveSource.field_p;
               CachedArchiveSource.field_p = -1;
               return true;
             }

@@ -87,9 +87,9 @@ final class MusicPatchNode extends IntrusiveNode {
     final static int a(boolean param0) {
         if (param0) {
           field_I = (String) null;
-          return DelayedGamePacket.field_o - vh.field_g;
+          return DelayedGamePacket.field_o - LobbyOutputAndQuickChatSupport.field_g;
         }
-        return DelayedGamePacket.field_o - vh.field_g;
+        return DelayedGamePacket.field_o - LobbyOutputAndQuickChatSupport.field_g;
     }
 
     public static void a(int param0) {

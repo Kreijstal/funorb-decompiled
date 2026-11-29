@@ -28,7 +28,7 @@ final class AccountRequestState {
         RuntimeException decompiledCaughtException = null;
         var3 = Chess.field_G;
         try {
-          if (!qm.hasValidAccountNameStructure(true, param0, (byte) 94)) {
+          if (!ChessScreenAndThemeSupport.hasValidAccountNameStructure(true, param0, (byte) 94)) {
             return false;
           }
           var2_int = 0;

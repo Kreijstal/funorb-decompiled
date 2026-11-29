@@ -47,7 +47,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (param1 > -58) {
             field_Q = (byte[]) null;
           }
-          sj.writeHighscoreSubmissionPacket(0, param2, param0);
+          MarkerSliderRenderer.writeHighscoreSubmissionPacket(0, param2, param0);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "ba.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
@@ -95,7 +95,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var3 = 0;
         }
         if (ChatAndSpriteState.field_g == 0 &&
-          ib.field_d != null) {
+          LobbySelectionState.field_d != null) {
           var3 = 0;
         }
         if (2 == ChatAndSpriteState.field_g &&
@@ -108,15 +108,15 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               return true;
             }
           } else {
-            if (sg.field_c.length() > 0) {
-              var5_ref_String = sg.field_c.toString();
+            if (ChatTextAndNavigationSupport.field_c.length() > 0) {
+              var5_ref_String = ChatTextAndNavigationSupport.field_c.toString();
               if (!EncodedNameLoginCredentials.a((byte) -125, var5_ref_String)) {
                 var6 = ChatAndSpriteState.field_g;
                 if (var6 == 0 &&
                   LobbyScrollbar.field_Rb != null) {
                   var6 = 1;
                 }
-                if (lg.getChatVisibilityPreference(-74, var6) == 2) {
+                if (ChatVisibilityAndAccountResultState.getChatVisibilityPreference(-74, var6) == 2) {
                   ChessMoveRecord.setContactVisibilityPreference(var6, (byte) -99, 1, param1);
                 }
                 IsaacCipher.a(9822, ChatAndSpriteState.field_g, FullscreenNoticeType.field_c, param0, -1, var5_ref_String);
@@ -135,22 +135,22 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
         if (85 == AccountRequestText.field_a) {
           if (var3 != 0 &&
-            sg.field_c.length() > 0) {
-            rb.resizeBuilderWithPadding(' ', sg.field_c, sg.field_c.length() - 1, (byte) 104);
+            ChatTextAndNavigationSupport.field_c.length() > 0) {
+            AccountUiAndPackedDataSupport.resizeBuilderWithPadding(' ', ChatTextAndNavigationSupport.field_c, ChatTextAndNavigationSupport.field_c.length() - 1, (byte) 104);
           }
           return true;
         }
         var5 = LobbyTabbedPanel.field_Ib;
-        if (!sj.isAcceptedTextInputCharacter((byte) -122, (char) var5)) {
+        if (!MarkerSliderRenderer.isAcceptedTextInputCharacter((byte) -122, (char) var5)) {
           return false;
         }
         if (var3 == 0) {
           return true;
         }
-        if (80 <= sg.field_c.length()) {
+        if (80 <= ChatTextAndNavigationSupport.field_c.length()) {
           return true;
         }
-        discarded$0 = sg.field_c.append((char) var5);
+        discarded$0 = ChatTextAndNavigationSupport.field_c.append((char) var5);
         var6Lifetime1 = 485;
         var18 = LobbyWidget.field_J;
         var17 = DiskCacheWorker.a(-11307, var18);
@@ -163,10 +163,10 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var11 = LobbyAssetsAndRequests.field_a.stringWidth(var9);
           if (var10 <= var11) {
             var6Lifetime1 = var6Lifetime1 - var11;
-            if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(sg.field_c.toString())) {
+            if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(ChatTextAndNavigationSupport.field_c.toString())) {
               return true;
             }
-            rb.resizeBuilderWithPadding(' ', sg.field_c, -1 + sg.field_c.length(), (byte) 116);
+            AccountUiAndPackedDataSupport.resizeBuilderWithPadding(' ', ChatTextAndNavigationSupport.field_c, -1 + ChatTextAndNavigationSupport.field_c.length(), (byte) 116);
             return true;
           }
           var6Lifetime1 = var6Lifetime1 - var10;
@@ -178,8 +178,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
                 if (null == LobbyScrollbar.field_Rb) {
                   var23 = var8 + var19 + ": ";
                   var6Lifetime1 = var6Lifetime1 - LobbyAssetsAndRequests.field_a.stringWidth(var23);
-                  if (var6Lifetime1 < LobbyAssetsAndRequests.field_a.stringWidth(sg.field_c.toString())) {
-                    rb.resizeBuilderWithPadding(' ', sg.field_c, -1 + sg.field_c.length(), (byte) 116);
+                  if (var6Lifetime1 < LobbyAssetsAndRequests.field_a.stringWidth(ChatTextAndNavigationSupport.field_c.toString())) {
+                    AccountUiAndPackedDataSupport.resizeBuilderWithPadding(' ', ChatTextAndNavigationSupport.field_c, -1 + ChatTextAndNavigationSupport.field_c.length(), (byte) 116);
                   }
                   return true;
                 }
@@ -190,8 +190,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
                     var24 = "[" + MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{LobbyScrollbar.field_Rb.field_Gb}, (byte) -125) + "] ";
                     var25 = var24 + var19 + ": ";
                     var6Lifetime1 = var6Lifetime1 - LobbyAssetsAndRequests.field_a.stringWidth(var25);
-                    if (var6Lifetime1 < LobbyAssetsAndRequests.field_a.stringWidth(sg.field_c.toString())) {
-                      rb.resizeBuilderWithPadding(' ', sg.field_c, -1 + sg.field_c.length(), (byte) 116);
+                    if (var6Lifetime1 < LobbyAssetsAndRequests.field_a.stringWidth(ChatTextAndNavigationSupport.field_c.toString())) {
+                      AccountUiAndPackedDataSupport.resizeBuilderWithPadding(' ', ChatTextAndNavigationSupport.field_c, -1 + ChatTextAndNavigationSupport.field_c.length(), (byte) 116);
                     }
                     return true;
                   }
@@ -199,10 +199,10 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
                 }
                 var26 = var8 + var19 + ": ";
                 var6Lifetime1 = var6Lifetime1 - LobbyAssetsAndRequests.field_a.stringWidth(var26);
-                if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(sg.field_c.toString())) {
+                if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(ChatTextAndNavigationSupport.field_c.toString())) {
                   return true;
                 }
-                rb.resizeBuilderWithPadding(' ', sg.field_c, -1 + sg.field_c.length(), (byte) 116);
+                AccountUiAndPackedDataSupport.resizeBuilderWithPadding(' ', ChatTextAndNavigationSupport.field_c, -1 + ChatTextAndNavigationSupport.field_c.length(), (byte) 116);
                 return true;
               }
               var8 = "[" + DirectByteStorage.field_c + "] ";
@@ -212,39 +212,39 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
                 var29 = "[" + MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{LobbyScrollbar.field_Rb.field_Gb}, (byte) -125) + "] ";
                 var30 = var29 + var19 + ": ";
                 var6Lifetime1 = var6Lifetime1 - LobbyAssetsAndRequests.field_a.stringWidth(var30);
-                if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(sg.field_c.toString())) {
+                if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(ChatTextAndNavigationSupport.field_c.toString())) {
                   return true;
                 }
-                rb.resizeBuilderWithPadding(' ', sg.field_c, -1 + sg.field_c.length(), (byte) 116);
+                AccountUiAndPackedDataSupport.resizeBuilderWithPadding(' ', ChatTextAndNavigationSupport.field_c, -1 + ChatTextAndNavigationSupport.field_c.length(), (byte) 116);
                 return true;
               }
               if (null == DraggableWidgetContainer.field_P) {
                 var27 = "[" + MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{LobbyScrollbar.field_Rb.field_Gb}, (byte) -125) + "] ";
                 var28 = var27 + var19 + ": ";
                 var6Lifetime1 = var6Lifetime1 - LobbyAssetsAndRequests.field_a.stringWidth(var28);
-                if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(sg.field_c.toString())) {
+                if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(ChatTextAndNavigationSupport.field_c.toString())) {
                   return true;
                 }
-                rb.resizeBuilderWithPadding(' ', sg.field_c, -1 + sg.field_c.length(), (byte) 116);
+                AccountUiAndPackedDataSupport.resizeBuilderWithPadding(' ', ChatTextAndNavigationSupport.field_c, -1 + ChatTextAndNavigationSupport.field_c.length(), (byte) 116);
                 return true;
               }
               var8 = "[" + DraggableWidgetContainer.field_P + "] ";
             }
             var31 = var8 + var19 + ": ";
             var6Lifetime1 = var6Lifetime1 - LobbyAssetsAndRequests.field_a.stringWidth(var31);
-            if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(sg.field_c.toString())) {
+            if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(ChatTextAndNavigationSupport.field_c.toString())) {
               return true;
             }
-            rb.resizeBuilderWithPadding(' ', sg.field_c, -1 + sg.field_c.length(), (byte) 116);
+            AccountUiAndPackedDataSupport.resizeBuilderWithPadding(' ', ChatTextAndNavigationSupport.field_c, -1 + ChatTextAndNavigationSupport.field_c.length(), (byte) 116);
             return true;
           }
           var22 = var8 + var19 + ": ";
           var6Lifetime1 = var6Lifetime1 - LobbyAssetsAndRequests.field_a.stringWidth(var22);
         }
-        if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(sg.field_c.toString())) {
+        if (var6Lifetime1 >= LobbyAssetsAndRequests.field_a.stringWidth(ChatTextAndNavigationSupport.field_c.toString())) {
           return true;
         }
-        rb.resizeBuilderWithPadding(' ', sg.field_c, -1 + sg.field_c.length(), (byte) 116);
+        AccountUiAndPackedDataSupport.resizeBuilderWithPadding(' ', ChatTextAndNavigationSupport.field_c, -1 + ChatTextAndNavigationSupport.field_c.length(), (byte) 116);
         return true;
     }
 
@@ -257,11 +257,11 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         int var6 = 0;
         try {
           this.field_K = param0;
-          this.field_T = new InteractiveWidget(sg.field_e, (WidgetEventListener) null);
+          this.field_T = new InteractiveWidget(ChatTextAndNavigationSupport.field_e, (WidgetEventListener) null);
           this.field_T.field_n = (WidgetRenderer) ((Object) new AccountActionButtonRenderer());
           var7 = MatchingFieldValidator.substituteIndexedPlaceholders(IntrusiveNodeHashTable.field_g, new String[]{this.getAgreementLinkOpeningTag(29917), this.getAgreementLinkClosingTag((byte) -11)}, (byte) -114);
           var3 = 20;
-          var4 = new DefaultTextWidgetRenderer(rb.field_b, 0, 0, 0, 0, 16777215, -1, 3, 0, rb.field_b.field_C, -1, 2147483647, true);
+          var4 = new DefaultTextWidgetRenderer(AccountUiAndPackedDataSupport.field_b, 0, 0, 0, 0, 16777215, -1, 3, 0, AccountUiAndPackedDataSupport.field_b.field_C, -1, 2147483647, true);
           this.field_S = new RichTextWidget(var7, var4);
           this.field_S.field_j = "";
           this.field_S.setHotspotTooltip(-23750, 0, ScrollableLobbyPane.field_Gb);

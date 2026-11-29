@@ -40,11 +40,11 @@ final class IntrusiveDeque {
 
     final static void showPendingLoginNotice(int param0) {
         String var3 = null;
-        if (null != i.field_c) {
-          var3 = i.field_c;
+        if (null != LoginProgressAndTextSupport.field_c) {
+          var3 = LoginProgressAndTextSupport.field_c;
           String var1 = var3;
-          StatefulWidgetRenderer.a((byte) -101, MatchingFieldValidator.substituteIndexedPlaceholders(vh.field_a, new String[]{var3}, (byte) -121));
-          i.field_c = null;
+          StatefulWidgetRenderer.a((byte) -101, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyOutputAndQuickChatSupport.field_a, new String[]{var3}, (byte) -121));
+          LoginProgressAndTextSupport.field_c = null;
         }
         if (param0 != -26285) {
           String var2 = (String) null;
@@ -143,7 +143,7 @@ final class IntrusiveDeque {
         try {
           var3_int = -95 % ((param2 - 19) / 49);
           LobbyContextMenu.field_Nb = false;
-          bc.field_d = false;
+          AudioVolumeAndLobbyText.field_d = false;
           if (null != ArchiveProvider.field_d) {
             if (!ArchiveProvider.field_d.field_P) {
               return;
@@ -163,11 +163,11 @@ final class IntrusiveDeque {
               ChessMoveRecord.openDisplayNameSelectionPanel(124);
             }
             if (var4 != 0) {
-              if (bc.field_d) {
+              if (AudioVolumeAndLobbyText.field_d) {
                 param1 = MatchingFieldValidator.substituteIndexedPlaceholders(AccountServiceResult.field_b, new String[]{param1}, (byte) -92);
               }
               if (StartupProgressSupport.field_e) {
-                param1 = rd.field_a;
+                param1 = FixedPointAndSpriteSupport.field_a;
               }
               ArchiveProvider.field_d.showResult(param0, param1, (byte) 33);
             }

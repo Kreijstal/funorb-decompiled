@@ -22,7 +22,7 @@ final class HighscoreQuery extends IntrusiveNode {
           SoftwareRasterizer.setRasterBuffer(var1_ref.field_q, var1_ref.field_j, var1_ref.field_r);
           SoftwareRasterizer.setClip(var1_ref.field_l, var1_ref.field_o, var1_ref.field_p, var1_ref.field_k);
           var1_ref.field_q = null;
-          ni.field_c.addFirst((IntrusiveNode) (var1_ref), (byte) 105);
+          AccountPayloadAndStartupSupport.field_c.addFirst((IntrusiveNode) (var1_ref), (byte) 105);
           return;
         }
         var1_refLifetime1 = (SavedRasterState) (DisplayMode.field_a.removeFirst(56));
@@ -32,7 +32,7 @@ final class HighscoreQuery extends IntrusiveNode {
         SoftwareRasterizer.setRasterBuffer(var1_refLifetime1.field_q, var1_refLifetime1.field_j, var1_refLifetime1.field_r);
         SoftwareRasterizer.setClip(var1_refLifetime1.field_l, var1_refLifetime1.field_o, var1_refLifetime1.field_p, var1_refLifetime1.field_k);
         var1_refLifetime1.field_q = null;
-        ni.field_c.addFirst((IntrusiveNode) (var1_refLifetime1), (byte) 105);
+        AccountPayloadAndStartupSupport.field_c.addFirst((IntrusiveNode) (var1_refLifetime1), (byte) 105);
     }
 
     final static void a(int param0, int param1, int param2, int param3) {

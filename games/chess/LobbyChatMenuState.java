@@ -93,7 +93,7 @@ final class LobbyChatMenuState {
             var23Lifetime1 = StrongCacheEntry.field_z[0];
             var32Lifetime1 = var23Lifetime1;
             var32Lifetime1Lifetime1 = var23Lifetime1;
-            var22 = th.field_e;
+            var22 = QuickChatCacheSupport.field_e;
             var21.field_b.addContextMenuItemWithIcon((byte) -110, var22, var23Lifetime1, 11);
             var24 = LobbyMenuAndLeaderboardState.field_d;
             var26 = StrongCacheEntry.field_z[1];
@@ -111,7 +111,7 @@ final class LobbyChatMenuState {
           if (param0 == 2) {
             var30 = LobbyMenuAndLeaderboardState.field_d;
             var32Lifetime2 = StrongCacheEntry.field_z[0];
-            var31 = fg.field_a;
+            var31 = ClientErrorAndIgnoreListSupport.field_a;
             var30.field_b.addContextMenuItemWithIcon((byte) -110, var31, var32Lifetime2, 11);
             var33 = LobbyMenuAndLeaderboardState.field_d;
             var35 = StrongCacheEntry.field_z[1];

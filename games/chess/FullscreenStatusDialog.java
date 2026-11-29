@@ -83,7 +83,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               return;
             }
           } else {
-            if (null != ib.field_d) {
+            if (null != LobbySelectionState.field_d) {
               if (MusicVolumeAndChatState.field_e > 0) {
                 MusicVolumeAndChatState.field_e = MusicVolumeAndChatState.field_e - 1;
                 return;
@@ -263,7 +263,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (NanoFrameTimer.field_k == param1) {
               this.field_C = this.field_C + 10;
               var5 = NineSlicePanelSprites.field_c;
-              if (!jj.canUseAdaptiveDisplaySize(124)) {
+              if (!ClientOverlayAndReplySupport.canUseAdaptiveDisplaySize(124)) {
                 var6 = new UiWidget(var5, (WidgetEventListener) null);
                 var6.field_C = 80;
                 var6.field_y = this.field_y;
@@ -271,7 +271,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 var6.field_u = 0;
                 var6.field_n = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(ChatAndFontSupport.field_a, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
                 this.addChild(var6, 95);
-                this.field_gb = this.createCloseButton(sj.field_m, (WidgetEventListener) (this), 30);
+                this.field_gb = this.createCloseButton(MarkerSliderRenderer.field_m, (WidgetEventListener) (this), 30);
                 return;
               }
               var3 = NineSlicePanelSprites.field_d;
@@ -290,7 +290,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var7.field_u = 0;
           var7.field_n = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(ChatAndFontSupport.field_a, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(var7, 95);
-          this.field_gb = this.createCloseButton(sj.field_m, (WidgetEventListener) (this), 30);
+          this.field_gb = this.createCloseButton(MarkerSliderRenderer.field_m, (WidgetEventListener) (this), 30);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

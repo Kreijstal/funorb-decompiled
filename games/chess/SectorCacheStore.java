@@ -201,7 +201,7 @@ final class SectorCacheStore {
           SpriteStateButton.field_t = dupTemp$0;
           GrowableIntArray.field_d = dupTemp$0;
           if (LobbyTextIconWidget.field_Gb.status != 1) {
-            tb.field_f = gh.field_c;
+            ConnectionStageAndAccountUiSupport.field_f = TextDecodingAndLobbyAssets.field_c;
           } else {
             try {
               ArchiveIndex.field_a = new BufferedSocket((java.net.Socket) (LobbyTextIconWidget.field_Gb.result), TextHotspotBounds.field_n);
@@ -209,14 +209,14 @@ final class SectorCacheStore {
               var4 = GameConnectionStage.field_h;
               var5 = var4;
               AlphaWidgetContainer.field_T = param1 ? -2 : -1;
-              wc.field_u = param1 ? -2 : -1;
+              TextFieldFrameRenderer.field_u = param1 ? -2 : -1;
               PendingLobbyRequest.field_o = param1 ? -2 : -1;
               var5.position = 0;
-              tb.field_f = LobbyRosterAndInterfaceSupport.field_h;
+              ConnectionStageAndAccountUiSupport.field_f = LobbyRosterAndInterfaceSupport.field_h;
               LobbyContextMenuController.writeLobbyConnectionHandshake(LogoMaterialRecord.field_b, 11, CacheEntry.field_u, TextLayout.field_e, EditableTextField.field_U);
-              vh.a(-1, (byte) -35);
+              LobbyOutputAndQuickChatSupport.flushLobbyPackets(-1, (byte) -35);
             } catch (IOException iOException) {
-              tb.field_f = gh.field_c;
+              ConnectionStageAndAccountUiSupport.field_f = TextDecodingAndLobbyAssets.field_c;
             }
           }
           LobbyTextIconWidget.field_Gb = null;

@@ -64,12 +64,12 @@ final class ByteArrayPoolSupport {
           if (null != RichTextWidget.field_Y) {
             for (var2_int = 0; LobbyCheckbox.field_Fb.length > var2_int; var2_int++) {
               if (LobbyCheckbox.field_Fb[var2_int] == param1 &&
-                sg.field_g[var2_int] > 0) {
-                dupTemp$4 = sg.field_g[var2_int] - 1;
+                ChatTextAndNavigationSupport.field_g[var2_int] > 0) {
+                dupTemp$4 = ChatTextAndNavigationSupport.field_g[var2_int] - 1;
                 arrayValue$5 = RichTextWidget.field_Y[var2_int];
-                sg.field_g[var2_int] = dupTemp$4;
+                ChatTextAndNavigationSupport.field_g[var2_int] = dupTemp$4;
                 var3 = arrayValue$5[dupTemp$4];
-                RichTextWidget.field_Y[var2_int][sg.field_g[var2_int]] = null;
+                RichTextWidget.field_Y[var2_int][ChatTextAndNavigationSupport.field_g[var2_int]] = null;
                 return var3;
               }
             }
@@ -87,12 +87,12 @@ final class ByteArrayPoolSupport {
             if (null != RichTextWidget.field_Y) {
               for (var2_int = 0; LobbyCheckbox.field_Fb.length > var2_int; var2_int++) {
                 if (LobbyCheckbox.field_Fb[var2_int] == param1 &&
-                  sg.field_g[var2_int] > 0) {
-                  dupTemp$13 = sg.field_g[var2_int] - 1;
+                  ChatTextAndNavigationSupport.field_g[var2_int] > 0) {
+                  dupTemp$13 = ChatTextAndNavigationSupport.field_g[var2_int] - 1;
                   arrayValue$14 = RichTextWidget.field_Y[var2_int];
-                  sg.field_g[var2_int] = dupTemp$13;
+                  ChatTextAndNavigationSupport.field_g[var2_int] = dupTemp$13;
                   var3 = arrayValue$14[dupTemp$13];
-                  RichTextWidget.field_Y[var2_int][sg.field_g[var2_int]] = null;
+                  RichTextWidget.field_Y[var2_int][ChatTextAndNavigationSupport.field_g[var2_int]] = null;
                   return var3;
                 }
               }
@@ -109,12 +109,12 @@ final class ByteArrayPoolSupport {
               if (null != RichTextWidget.field_Y) {
                 for (var2_int = 0; LobbyCheckbox.field_Fb.length > var2_int; var2_int++) {
                   if (LobbyCheckbox.field_Fb[var2_int] == param1 &&
-                    sg.field_g[var2_int] > 0) {
-                    dupTemp$9 = sg.field_g[var2_int] - 1;
+                    ChatTextAndNavigationSupport.field_g[var2_int] > 0) {
+                    dupTemp$9 = ChatTextAndNavigationSupport.field_g[var2_int] - 1;
                     arrayValue$10 = RichTextWidget.field_Y[var2_int];
-                    sg.field_g[var2_int] = dupTemp$9;
+                    ChatTextAndNavigationSupport.field_g[var2_int] = dupTemp$9;
                     var3 = arrayValue$10[dupTemp$9];
-                    RichTextWidget.field_Y[var2_int][sg.field_g[var2_int]] = null;
+                    RichTextWidget.field_Y[var2_int][ChatTextAndNavigationSupport.field_g[var2_int]] = null;
                     return var3;
                   }
                 }
@@ -130,12 +130,12 @@ final class ByteArrayPoolSupport {
               if (null != RichTextWidget.field_Y) {
                 for (var2_int = 0; LobbyCheckbox.field_Fb.length > var2_int; var2_int++) {
                   if (LobbyCheckbox.field_Fb[var2_int] == param1 &&
-                    sg.field_g[var2_int] > 0) {
-                    dupTemp$7 = sg.field_g[var2_int] - 1;
+                    ChatTextAndNavigationSupport.field_g[var2_int] > 0) {
+                    dupTemp$7 = ChatTextAndNavigationSupport.field_g[var2_int] - 1;
                     arrayValue$8 = RichTextWidget.field_Y[var2_int];
-                    sg.field_g[var2_int] = dupTemp$7;
+                    ChatTextAndNavigationSupport.field_g[var2_int] = dupTemp$7;
                     var3 = arrayValue$8[dupTemp$7];
-                    RichTextWidget.field_Y[var2_int][sg.field_g[var2_int]] = null;
+                    RichTextWidget.field_Y[var2_int][ChatTextAndNavigationSupport.field_g[var2_int]] = null;
                     return var3;
                   }
                 }
@@ -151,7 +151,7 @@ final class ByteArrayPoolSupport {
     }
 
     final static void setSharedMenuLineMetrics(int param0, int param1, int param2, int param3, byte param4) {
-        th.field_a = param3;
+        QuickChatCacheSupport.field_a = param3;
         LoginCredentialType.field_a = param2;
         MusicPatchNode.field_r = param1;
         DebouncedFieldValidator.field_f = param0;

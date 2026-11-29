@@ -82,7 +82,7 @@ final class BufferedRandomAccessFile {
 
     final static String d(byte param0) {
         if (!ChessBoardState.field_e && FrameAndChatAssets.field_f <= LobbyWidgetNode.field_u &&
-          !(LobbyWidgetNode.field_u >= FrameAndChatAssets.field_f + sj.field_n)) {
+          !(LobbyWidgetNode.field_u >= FrameAndChatAssets.field_f + MarkerSliderRenderer.field_n)) {
           return BoundedRandomAccessFile.field_j;
         }
         if (param0 != 60) {
@@ -93,7 +93,7 @@ final class BufferedRandomAccessFile {
     }
 
     final static void openQuickChatHelpOverlay(int param0) {
-        ChessReplayButton.field_x = new QuickChatHelpOverlay(ToggleCheckboxWidget.field_P, PendingProgressSubmission.field_s, SectorCacheStore.field_b, EditableTextField.field_P, QuickChatCategoryCache.field_g, sj.field_k);
+        ChessReplayButton.field_x = new QuickChatHelpOverlay(ToggleCheckboxWidget.field_P, PendingProgressSubmission.field_s, SectorCacheStore.field_b, EditableTextField.field_P, QuickChatCategoryCache.field_g, MarkerSliderRenderer.field_k);
         int var1 = -28 % ((param0 - 15) / 59);
     }
 

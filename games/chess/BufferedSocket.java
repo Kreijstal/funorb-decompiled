@@ -153,7 +153,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             var1_ref = (Exception) (Object) decompiledCaughtException;
             var7 = (String) null;
-            fg.reportClientError((Throwable) ((Object) var1_ref), (byte) -77, (String) null);
+            ClientErrorAndIgnoreListSupport.reportClientError((Throwable) ((Object) var1_ref), (byte) -77, (String) null);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -211,7 +211,7 @@ final class BufferedSocket implements Runnable {
           }
           if (null != this.field_f) {
             while (this.field_f.status == 0) {
-              bc.sleepMillis(1L, (byte) 60);
+              AudioVolumeAndLobbyText.sleepMillis(1L, (byte) 60);
             }
             if (this.field_f.status == 1) {
               try {
@@ -242,15 +242,15 @@ final class BufferedSocket implements Runnable {
         int var9Lifetime1;
         IntrusiveDeque.field_d = HighscorePlayerEntry.loadSpriteFramesByName(param3, "frame_top", 2993, "commonui");
         LobbyNoticeAndLoadingText.field_e = HighscorePlayerEntry.loadSpriteFramesByName(param3, "frame_bottom", 2993, "commonui");
-        ChatAndSpriteState.field_a = wk.a(param3, 1, "jagex_logo_grey", "commonui");
+        ChatAndSpriteState.field_a = NamedSpriteAndAccountUiSupport.loadFirstSpriteByName(param3, 1, "jagex_logo_grey", "commonui");
         ContentTransitionDialog.field_db = HighscorePlayerEntry.loadSpriteFramesByName(param3, "button", 2993, "commonui");
         AccountNameAvailabilityValidator.field_p = AccountRegistrationPanel.loadSpriteFramesByName(param3, "validation", "commonui", (byte) -117);
         ChatAndFontSupport.field_a = (BitmapFont) ((Object) ChatAndFontSupport.loadAlphaBitmapFontByName("commonui", 19131, "arezzo12", param3, param1));
-        rb.field_b = (BitmapFont) ((Object) ChatAndFontSupport.loadAlphaBitmapFontByName("commonui", 19131, "arezzo14", param3, param1));
+        AccountUiAndPackedDataSupport.field_b = (BitmapFont) ((Object) ChatAndFontSupport.loadAlphaBitmapFontByName("commonui", 19131, "arezzo14", param3, param1));
         GameConnectionStage.field_a = (BitmapFont) ((Object) ChatAndFontSupport.loadAlphaBitmapFontByName("commonui", 19131, "arezzo14bold", param3, param1));
         RgbSprite var17 = new RgbSprite(param2.getFileByName("button.gif", 30045, ""), (java.awt.Component) ((Object) DirectByteStorage.field_h));
         ValidationStatusIcon.a("dropdown", 8221, "commonui", param3);
-        IndexedSprite[] var5 = qm.loadIndexedSpriteFramesByName(1, "commonui", "screen_options", param3);
+        IndexedSprite[] var5 = ChessScreenAndThemeSupport.loadIndexedSpriteFramesByName(1, "commonui", "screen_options", param3);
         UiWidget.field_s = new IndexedSprite[4];
         Bzip2State.field_e = new IndexedSprite[4];
         QuickChatMenuSupport.field_g = new IndexedSprite[4];

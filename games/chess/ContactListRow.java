@@ -77,8 +77,8 @@ final class ContactListRow extends LobbyWidget {
           while (MusicPatch.d(param0 ^ -19010)) {
             LobbyOverlayState.field_e.processKeyInput(LobbyTabbedPanel.field_Ib, 57, AccountRequestText.field_a);
           }
-          if (rn.field_a != -1) {
-            var1_int = rn.field_a;
+          if (AccountOverlayLayout.field_a != -1) {
+            var1_int = AccountOverlayLayout.field_a;
             ChessBoardState.setAccountDialogAction(false, -1);
             stackIn_7_0 = var1_int;
             return stackIn_7_0;

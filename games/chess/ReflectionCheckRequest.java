@@ -22,7 +22,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
         if (param0 != 70) {
           return (LobbyWidget) null;
         }
-        return fg.field_d.field_Fb;
+        return ClientErrorAndIgnoreListSupport.field_d.field_Fb;
     }
 
     final static void snapshotPointerInput(boolean param0) {
@@ -30,16 +30,16 @@ final class ReflectionCheckRequest extends IntrusiveNode {
         Object var1 = null;
         var1 = ContentTransitionDialog.field_cb;
         synchronized (var1) {
-          wh.field_f = CheckboxWidgetRenderer.field_l;
+          ChatColorAndFrameSupport.field_f = CheckboxWidgetRenderer.field_l;
           LobbyChatMenuState.field_a = LobbyChatMenuState.field_a + 1;
           BufferedSocket.field_k = IntrusiveNode.field_b;
           if (!param0) {
             ReflectionCheckRequest.clearStaticReferences(true);
           }
-          rf.field_b = VertexNormalAccumulator.field_b;
+          ClientAudioAndRenderSupport.field_b = VertexNormalAccumulator.field_b;
           AlphaWidgetContainer.field_O = ChatAndFontSupport.field_d;
           ChatAndFontSupport.field_d = false;
-          th.field_d = IterableNodeHashTable.field_g;
+          QuickChatCacheSupport.field_d = IterableNodeHashTable.field_g;
           TextHotspotBounds.field_m = TextLayout.field_b;
           StartupProgressSupport.field_f = LobbyScrollbar.field_Eb;
           IterableNodeHashTable.field_g = 0;
@@ -82,7 +82,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
           var8 = (CharSequence) ((Object) param3);
           PasswordLoginCredentials.field_f = DualLinkDeque.normalizeDisplayName(var8, -2);
           TextHotspotBounds.field_p = param1;
-          var6 = QuickChatMenuSupport.buildQuickChatPhraseMenu(AccountAndContactSupport.field_d, param0, AwtRasterBuffer.field_g, wk.field_c, 13911);
+          var6 = QuickChatMenuSupport.buildQuickChatPhraseMenu(AccountAndContactSupport.field_d, param0, AwtRasterBuffer.field_g, NamedSpriteAndAccountUiSupport.field_c, 13911);
           LeaderboardQuery.showQuickChatMenu((byte) -18, var6);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

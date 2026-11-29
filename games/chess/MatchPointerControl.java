@@ -46,13 +46,13 @@ abstract class MatchPointerControl {
         if (BufferedSocket.field_k < this.field_i) {
           return false;
         }
-        if (this.field_k > rf.field_b) {
+        if (this.field_k > ClientAudioAndRenderSupport.field_b) {
           return false;
         }
         if (this.field_l + this.field_i < BufferedSocket.field_k) {
           return false;
         }
-        if (this.field_c + this.field_k >= rf.field_b) {
+        if (this.field_c + this.field_k >= ClientAudioAndRenderSupport.field_b) {
           return true;
         }
         return false;

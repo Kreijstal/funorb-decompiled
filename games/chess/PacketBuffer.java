@@ -42,7 +42,7 @@ class PacketBuffer extends IntrusiveNode {
         } while (this.data[fieldTemp$0] != 0);
         var3 = this.position - var2 - 1;
         if (param0 != var3) {
-          return gh.decodeCp1252String(this.data, var2, param0 ^ -161, var3);
+          return TextDecodingAndLobbyAssets.decodeCp1252String(this.data, var2, param0 ^ -161, var3);
         }
         return "";
     }
@@ -534,7 +534,7 @@ class PacketBuffer extends IntrusiveNode {
         if (var4 == 0) {
           return "";
         }
-        return gh.decodeCp1252String(this.data, var3, -161, var4);
+        return TextDecodingAndLobbyAssets.decodeCp1252String(this.data, var3, -161, var4);
     }
 
     final int readUnsignedByte(int param0) {

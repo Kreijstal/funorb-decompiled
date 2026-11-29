@@ -143,7 +143,7 @@ final class IterableNodeHashTable implements Iterable {
           }
           ProgressMessageDialog.l(param2 - 25);
           EmailFormatValidator.b((byte) -108);
-          th.c(106);
+          QuickChatCacheSupport.refreshAccountOverlayLayout(106);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

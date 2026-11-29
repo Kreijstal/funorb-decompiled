@@ -23,7 +23,7 @@ final class LobbyRosterAndInterfaceSupport {
           if (param1 != 107) {
             LobbyRosterAndInterfaceSupport.getCurrentCalendarYear(-24);
           }
-          ni.field_d = param0;
+          AccountPayloadAndStartupSupport.field_d = param0;
           CacheEntry.field_w = param3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -191,10 +191,10 @@ final class LobbyRosterAndInterfaceSupport {
                   var12 = 0;
                   if (null != var7.field_Ob &&
                     !var7.field_Ob.equals("")) {
-                    var7.field_Eb.field_jb = wk.field_g;
+                    var7.field_Eb.field_jb = NamedSpriteAndAccountUiSupport.field_g;
                     var7.field_Eb.field_O = var11;
                     var12 = 1;
-                    var7.field_Eb.setWidgetBounds(0, 3 + wk.field_g.field_v, -2147483648, SoundCache.field_g, var9);
+                    var7.field_Eb.setWidgetBounds(0, 3 + NamedSpriteAndAccountUiSupport.field_g.field_v, -2147483648, SoundCache.field_g, var9);
                   }
                   var7.field_Jb.field_ib = var10;
                   var7.field_Mb.field_ib = var10;
@@ -207,7 +207,7 @@ final class LobbyRosterAndInterfaceSupport {
                   var13 = 0;
                   var14 = var7.field_M - 82;
                   if (var12 != 0) {
-                    var13 = 3 + wk.field_g.field_v;
+                    var13 = 3 + NamedSpriteAndAccountUiSupport.field_g.field_v;
                     var14 = var14 - var13;
                   }
                   stackIn_46_0 = var7.field_Mb;
@@ -245,7 +245,7 @@ final class LobbyRosterAndInterfaceSupport {
                         !LobbyChatMenuState.field_b) {
                         if (!NanoFrameTimer.field_o) {
                           var17 = LobbyMenuAndLeaderboardState.field_d;
-                          var18 = MatchingFieldValidator.substituteIndexedPlaceholders(bc.field_c, new String[]{var16}, (byte) -97);
+                          var18 = MatchingFieldValidator.substituteIndexedPlaceholders(AudioVolumeAndLobbyText.field_c, new String[]{var16}, (byte) -97);
                           var17.field_b.addContextMenuItem((byte) -12, var18, 8);
                         }
                         var17Lifetime1 = LobbyMenuAndLeaderboardState.field_d;
@@ -267,7 +267,7 @@ final class LobbyRosterAndInterfaceSupport {
               } else {
                 decompiledFrameRemainder0 = (0 != ValidationStatusWidget.field_bb.field_Hb.field_L);
                 if (decompiledFrameRemainder0) {
-                  ContactRosterAndTextSupport.field_a = new ContactNamePrompt(ValidationStatusWidget.field_bb.field_Hb.field_U, ValidationStatusWidget.field_bb.field_Hb.field_wb, ValidationStatusWidget.field_bb.field_Hb.field_M, ValidationStatusWidget.field_bb.field_Hb.field_pb, MatchingFieldValidator.field_r, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
+                  ContactRosterAndTextSupport.field_a = new ContactNamePrompt(ValidationStatusWidget.field_bb.field_Hb.field_U, ValidationStatusWidget.field_bb.field_Hb.field_wb, ValidationStatusWidget.field_bb.field_Hb.field_M, ValidationStatusWidget.field_bb.field_Hb.field_pb, MatchingFieldValidator.field_r, WhirlpoolAndBrowserSupport.field_V, EditableTextField.field_P, EditableTextField.field_P);
                 }
               }
               if (decompiledFrameRemainder0) {
@@ -276,7 +276,7 @@ final class LobbyRosterAndInterfaceSupport {
               if (ValidationStatusWidget.field_bb.field_Mb.field_L == 0) {
                 break;
               }
-              ContactRosterAndTextSupport.field_a = new ContactNamePrompt(ValidationStatusWidget.field_bb.field_Mb.field_U, ValidationStatusWidget.field_bb.field_Mb.field_wb, ValidationStatusWidget.field_bb.field_Mb.field_M, ValidationStatusWidget.field_bb.field_Mb.field_pb, FullscreenFocusCanvas.field_i, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
+              ContactRosterAndTextSupport.field_a = new ContactNamePrompt(ValidationStatusWidget.field_bb.field_Mb.field_U, ValidationStatusWidget.field_bb.field_Mb.field_wb, ValidationStatusWidget.field_bb.field_Mb.field_M, ValidationStatusWidget.field_bb.field_Mb.field_pb, FullscreenFocusCanvas.field_i, WhirlpoolAndBrowserSupport.field_V, EditableTextField.field_P, EditableTextField.field_P);
               MatchPointerControl.field_b = 1;
               break;
             }
@@ -306,7 +306,7 @@ final class LobbyRosterAndInterfaceSupport {
           if (param4 != 113) {
             field_e = (String) null;
           }
-          ArchiveLoadingProgress.configureInterfaceTheme(CacheEntry.field_w, param9, param11, param1, param13, param1, param6, IntrusiveNode.field_f, new NineSlicePanelSprites(param7), param2, ChessScreenTransitionSupport.field_c, new NineSlicePanelSprites(param3), param10, param2, SettingsTextAndOverlayState.field_b, param11, ni.field_d, (byte) -123, param5, LobbyInterfaceSupport.field_b);
+          ArchiveLoadingProgress.configureInterfaceTheme(CacheEntry.field_w, param9, param11, param1, param13, param1, param6, IntrusiveNode.field_f, new NineSlicePanelSprites(param7), param2, ChessScreenTransitionSupport.field_c, new NineSlicePanelSprites(param3), param10, param2, SettingsTextAndOverlayState.field_b, param11, AccountPayloadAndStartupSupport.field_d, (byte) -123, param5, LobbyInterfaceSupport.field_b);
           AccountAndMenuSupport.a((byte) -25, param8, param0, param14, param12);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

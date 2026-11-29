@@ -33,8 +33,8 @@ abstract class MouseWheelInput {
             !(MatchingFieldValidator.field_n.length >= param1)) {
             MatchingFieldValidator.field_n = new int[2 * param1];
           }
-          if (null == gh.field_a) {
-            gh.field_a = new int[param1 * 2];
+          if (null == TextDecodingAndLobbyAssets.field_a) {
+            TextDecodingAndLobbyAssets.field_a = new int[param1 * 2];
             if (null == ProgressMessageDialog.field_Ab ||
               !(param0 + param1 <= ProgressMessageDialog.field_Ab.length)) {
               ProgressMessageDialog.field_Ab = new int[(param0 + param1) * 2];
@@ -44,7 +44,7 @@ abstract class MouseWheelInput {
               ScrollableLobbyPane.field_Lb = new boolean[2 * param1];
             }
           } else {
-            if (param1 <= gh.field_a.length) {
+            if (param1 <= TextDecodingAndLobbyAssets.field_a.length) {
               if (null == ProgressMessageDialog.field_Ab ||
                 !(param0 + param1 <= ProgressMessageDialog.field_Ab.length)) {
                 ProgressMessageDialog.field_Ab = new int[(param0 + param1) * 2];
@@ -54,7 +54,7 @@ abstract class MouseWheelInput {
                 ScrollableLobbyPane.field_Lb = new boolean[2 * param1];
               }
             } else {
-              gh.field_a = new int[param1 * 2];
+              TextDecodingAndLobbyAssets.field_a = new int[param1 * 2];
               if (null == ProgressMessageDialog.field_Ab ||
                 !(param0 + param1 <= ProgressMessageDialog.field_Ab.length)) {
                 ProgressMessageDialog.field_Ab = new int[(param0 + param1) * 2];
@@ -83,9 +83,9 @@ abstract class MouseWheelInput {
               !(MatchingFieldValidator.field_n.length >= param1)) {
               MatchingFieldValidator.field_n = new int[2 * param1];
             }
-            if (null == gh.field_a ||
-              !(param1 <= gh.field_a.length)) {
-              gh.field_a = new int[param1 * 2];
+            if (null == TextDecodingAndLobbyAssets.field_a ||
+              !(param1 <= TextDecodingAndLobbyAssets.field_a.length)) {
+              TextDecodingAndLobbyAssets.field_a = new int[param1 * 2];
             }
             if (null == ProgressMessageDialog.field_Ab ||
               !(param0 + param1 <= ProgressMessageDialog.field_Ab.length)) {
@@ -112,8 +112,8 @@ abstract class MouseWheelInput {
                 !(MatchingFieldValidator.field_n.length >= param1)) {
                 MatchingFieldValidator.field_n = new int[2 * param1];
               }
-              if (null == gh.field_a) {
-                gh.field_a = new int[param1 * 2];
+              if (null == TextDecodingAndLobbyAssets.field_a) {
+                TextDecodingAndLobbyAssets.field_a = new int[param1 * 2];
                 if (null == ProgressMessageDialog.field_Ab ||
                   !(param0 + param1 <= ProgressMessageDialog.field_Ab.length)) {
                   ProgressMessageDialog.field_Ab = new int[(param0 + param1) * 2];
@@ -123,7 +123,7 @@ abstract class MouseWheelInput {
                   ScrollableLobbyPane.field_Lb = new boolean[2 * param1];
                 }
               } else {
-                if (param1 <= gh.field_a.length) {
+                if (param1 <= TextDecodingAndLobbyAssets.field_a.length) {
                   if (null == ProgressMessageDialog.field_Ab ||
                     !(param0 + param1 <= ProgressMessageDialog.field_Ab.length)) {
                     ProgressMessageDialog.field_Ab = new int[(param0 + param1) * 2];
@@ -133,7 +133,7 @@ abstract class MouseWheelInput {
                     ScrollableLobbyPane.field_Lb = new boolean[2 * param1];
                   }
                 } else {
-                  gh.field_a = new int[param1 * 2];
+                  TextDecodingAndLobbyAssets.field_a = new int[param1 * 2];
                   if (null == ProgressMessageDialog.field_Ab ||
                     !(param0 + param1 <= ProgressMessageDialog.field_Ab.length)) {
                     ProgressMessageDialog.field_Ab = new int[(param0 + param1) * 2];
@@ -154,8 +154,8 @@ abstract class MouseWheelInput {
                   !(MatchingFieldValidator.field_n.length >= param1)) {
                   MatchingFieldValidator.field_n = new int[2 * param1];
                 }
-                if (null == gh.field_a) {
-                  gh.field_a = new int[param1 * 2];
+                if (null == TextDecodingAndLobbyAssets.field_a) {
+                  TextDecodingAndLobbyAssets.field_a = new int[param1 * 2];
                   if (null == ProgressMessageDialog.field_Ab ||
                     !(param0 + param1 <= ProgressMessageDialog.field_Ab.length)) {
                     ProgressMessageDialog.field_Ab = new int[(param0 + param1) * 2];
@@ -165,7 +165,7 @@ abstract class MouseWheelInput {
                     ScrollableLobbyPane.field_Lb = new boolean[2 * param1];
                   }
                 } else {
-                  if (param1 <= gh.field_a.length) {
+                  if (param1 <= TextDecodingAndLobbyAssets.field_a.length) {
                     if (null == ProgressMessageDialog.field_Ab ||
                       !(param0 + param1 <= ProgressMessageDialog.field_Ab.length)) {
                       ProgressMessageDialog.field_Ab = new int[(param0 + param1) * 2];
@@ -175,7 +175,7 @@ abstract class MouseWheelInput {
                       ScrollableLobbyPane.field_Lb = new boolean[2 * param1];
                     }
                   } else {
-                    gh.field_a = new int[param1 * 2];
+                    TextDecodingAndLobbyAssets.field_a = new int[param1 * 2];
                     if (null == ProgressMessageDialog.field_Ab ||
                       !(param0 + param1 <= ProgressMessageDialog.field_Ab.length)) {
                       ProgressMessageDialog.field_Ab = new int[(param0 + param1) * 2];
@@ -196,8 +196,8 @@ abstract class MouseWheelInput {
                   !(MatchingFieldValidator.field_n.length >= param1)) {
                   MatchingFieldValidator.field_n = new int[2 * param1];
                 }
-                if (null == gh.field_a) {
-                  gh.field_a = new int[param1 * 2];
+                if (null == TextDecodingAndLobbyAssets.field_a) {
+                  TextDecodingAndLobbyAssets.field_a = new int[param1 * 2];
                   if (null == ProgressMessageDialog.field_Ab ||
                     !(param0 + param1 <= ProgressMessageDialog.field_Ab.length)) {
                     ProgressMessageDialog.field_Ab = new int[(param0 + param1) * 2];
@@ -207,7 +207,7 @@ abstract class MouseWheelInput {
                     ScrollableLobbyPane.field_Lb = new boolean[2 * param1];
                   }
                 } else {
-                  if (param1 <= gh.field_a.length) {
+                  if (param1 <= TextDecodingAndLobbyAssets.field_a.length) {
                     if (null == ProgressMessageDialog.field_Ab ||
                       !(param0 + param1 <= ProgressMessageDialog.field_Ab.length)) {
                       ProgressMessageDialog.field_Ab = new int[(param0 + param1) * 2];
@@ -217,7 +217,7 @@ abstract class MouseWheelInput {
                       ScrollableLobbyPane.field_Lb = new boolean[2 * param1];
                     }
                   } else {
-                    gh.field_a = new int[param1 * 2];
+                    TextDecodingAndLobbyAssets.field_a = new int[param1 * 2];
                     if (null == ProgressMessageDialog.field_Ab ||
                       !(param0 + param1 <= ProgressMessageDialog.field_Ab.length)) {
                       ProgressMessageDialog.field_Ab = new int[(param0 + param1) * 2];

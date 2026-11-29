@@ -97,12 +97,12 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         if (param0 < 59) {
           field_b = -0.663807600848664;
         }
-        if (lg.field_d == null) {
+        if (ChatVisibilityAndAccountResultState.field_d == null) {
           return;
         }
-        var1 = lg.field_d;
+        var1 = ChatVisibilityAndAccountResultState.field_d;
         synchronized (var1) {
-          lg.field_d = null;
+          ChatVisibilityAndAccountResultState.field_d = null;
         }
     }
 

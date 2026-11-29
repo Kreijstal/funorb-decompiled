@@ -24,12 +24,12 @@ final class AudioAndLogoMaterialSupport {
     final static void increaseMasterVolume(byte param0) {
         int var1 = 0;
         int var1Lifetime1;
-        if (bc.field_b >= 70) {
-          rf.setMasterVolumeFromLevel(80, 80);
+        if (AudioVolumeAndLobbyText.field_b >= 70) {
+          ClientAudioAndRenderSupport.setMasterVolumeFromLevel(80, 80);
           var1 = -102 % ((param0 + 89) / 32);
           return;
         }
-        rf.setMasterVolumeFromLevel(80, 10 + bc.field_b);
+        ClientAudioAndRenderSupport.setMasterVolumeFromLevel(80, 10 + AudioVolumeAndLobbyText.field_b);
         var1Lifetime1 = -102 % ((param0 + 89) / 32);
     }
 

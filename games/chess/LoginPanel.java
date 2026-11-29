@@ -110,7 +110,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_O = new InteractiveWidget(HuffmanCodec.field_b, (WidgetEventListener) null);
             this.field_N.field_H = false;
           }
-          this.field_N.field_n = (WidgetRenderer) ((Object) new wc(10000536));
+          this.field_N.field_n = (WidgetRenderer) ((Object) new TextFieldFrameRenderer(10000536));
           this.field_U.field_n = (WidgetRenderer) ((Object) new PasswordFieldRenderer(10000536));
           var6 = new AccountActionButtonRenderer();
           this.field_M.field_n = (WidgetRenderer) ((Object) var6);
@@ -126,16 +126,16 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           if (!this.field_T) {
             if (!this.field_K) {
-              this.field_O.field_n = (WidgetRenderer) ((Object) new wj());
+              this.field_O.field_n = (WidgetRenderer) ((Object) new WidgetTextLinkRenderer());
             } else {
               this.field_O.field_j = MusicPatchNode.field_I;
-              this.field_O.field_n = (WidgetRenderer) ((Object) new wj());
+              this.field_O.field_n = (WidgetRenderer) ((Object) new WidgetTextLinkRenderer());
             }
           } else {
             this.field_O.field_j = HighscorePlayerEntry.field_i;
           }
           this.field_r = 15;
-          var7 = rb.field_b;
+          var7 = AccountUiAndPackedDataSupport.field_b;
           if (this.field_V != null) {
             this.field_r = this.field_r + (5 + var7.textHeight(this.field_V, this.field_y - 40, var7.field_C));
           }
@@ -218,7 +218,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           LoginPanel.clearDeclaredStaticReferences(-118);
         }
         if (this.field_V != null) {
-          rb.field_b.drawParagraph(this.field_V, 20 + (this.field_u + param3), this.field_r + param0 + 15, -40 + this.field_y, this.field_C, 16777215, -1, 1, 0, rb.field_b.field_C);
+          AccountUiAndPackedDataSupport.field_b.drawParagraph(this.field_V, 20 + (this.field_u + param3), this.field_r + param0 + 15, -40 + this.field_y, this.field_C, 16777215, -1, 1, 0, AccountUiAndPackedDataSupport.field_b.field_C);
         }
         if (null != this.field_L) {
           SoftwareRasterizer.drawHorizontalLine(param3 + 10, 134 + param0, -20 + this.field_y, 4210752);
@@ -331,10 +331,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           while (true) {
             var3 = param1.requestFullscreenExit(param0, false);
             while (0 == var3.status) {
-              bc.sleepMillis(10L, (byte) 17);
+              AudioVolumeAndLobbyText.sleepMillis(10L, (byte) 17);
             }
             if (var3.status != 1) {
-              bc.sleepMillis(100L, (byte) -104);
+              AudioVolumeAndLobbyText.sleepMillis(100L, (byte) -104);
               continue;
             }
             break;
@@ -424,7 +424,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
             var2 = 1;
           }
-          AccountRegistrationPanel.field_R.updatePointerSelection(SoundCache.findMenuActionAt(TextHotspotBounds.field_m, 1, StartupProgressSupport.field_f), 99, SoundCache.findMenuActionAt(BufferedSocket.field_k, 1, rf.field_b));
+          AccountRegistrationPanel.field_R.updatePointerSelection(SoundCache.findMenuActionAt(TextHotspotBounds.field_m, 1, StartupProgressSupport.field_f), 99, SoundCache.findMenuActionAt(BufferedSocket.field_k, 1, ClientAudioAndRenderSupport.field_b));
           if (AccountRegistrationPanel.field_R.isClickOrConfirmRequested((byte) 124)) {
             var1_int = 1;
           }

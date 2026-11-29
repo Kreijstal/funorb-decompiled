@@ -15,7 +15,7 @@ final class ChessBoardAndScoreSupport {
           var2 = (java.applet.Applet) null;
           ChessBoardAndScoreSupport.readSavedAppletSettings((java.applet.Applet) null, (byte) 61);
         }
-        stackIn_6_0 = (null != ArchiveIndex.field_a) && (tb.field_f.canCommunicate((byte) -121));
+        stackIn_6_0 = (null != ArchiveIndex.field_a) && (ConnectionStageAndAccountUiSupport.field_f.canCommunicate((byte) -121));
         return stackIn_6_0;
     }
 
@@ -60,10 +60,10 @@ final class ChessBoardAndScoreSupport {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = decompiledCaughtException;
             }
-            if (wg.field_p == null) {
+            if (HorizontalSpriteSlider.field_p == null) {
               return param0.getParameter("settings");
             }
-            stackIn_17_0 = wg.field_p;
+            stackIn_17_0 = HorizontalSpriteSlider.field_p;
             return stackIn_17_0;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

@@ -48,7 +48,7 @@ final class WhirlpoolHasher {
         var2 = param0;
         var3 = 0;
         while (8 > var2) {
-          this.field_m[var2] = la.bitwiseXor(la.bitwiseXor(la.bitwiseXor(la.bitwiseXor(ChessReplayButton.bitwiseAnd(4278190080L, (long)this.field_j[4 + var3] << 24), la.bitwiseXor(ChessReplayButton.bitwiseAnd(1095216660480L, (long)this.field_j[var3 + 3] << 32), la.bitwiseXor(la.bitwiseXor(ChessReplayButton.bitwiseAnd(71776119061217280L, (long)this.field_j[1 + var3] << 48), (long)this.field_j[var3] << 56), ChessReplayButton.bitwiseAnd(280375465082880L, (long)this.field_j[2 + var3] << 40)))), ChessReplayButton.bitwiseAnd((long)this.field_j[var3 + 5], 255L) << 16), ChessReplayButton.bitwiseAnd((long)this.field_j[var3 + 6], 255L) << 8), ChessReplayButton.bitwiseAnd(255L, (long)this.field_j[var3 + 7]));
+          this.field_m[var2] = AccountAndClientServiceSupport.bitwiseXor(AccountAndClientServiceSupport.bitwiseXor(AccountAndClientServiceSupport.bitwiseXor(AccountAndClientServiceSupport.bitwiseXor(ChessReplayButton.bitwiseAnd(4278190080L, (long)this.field_j[4 + var3] << 24), AccountAndClientServiceSupport.bitwiseXor(ChessReplayButton.bitwiseAnd(1095216660480L, (long)this.field_j[var3 + 3] << 32), AccountAndClientServiceSupport.bitwiseXor(AccountAndClientServiceSupport.bitwiseXor(ChessReplayButton.bitwiseAnd(71776119061217280L, (long)this.field_j[1 + var3] << 48), (long)this.field_j[var3] << 56), ChessReplayButton.bitwiseAnd(280375465082880L, (long)this.field_j[2 + var3] << 40)))), ChessReplayButton.bitwiseAnd((long)this.field_j[var3 + 5], 255L) << 16), ChessReplayButton.bitwiseAnd((long)this.field_j[var3 + 6], 255L) << 8), ChessReplayButton.bitwiseAnd(255L, (long)this.field_j[var3 + 7]));
           var3 += 8;
           var2++;
         }
@@ -56,7 +56,7 @@ final class WhirlpoolHasher {
           dupTemp$0 = this.field_d[var2Lifetime1];
           arrayValue$1 = this.field_m[var2Lifetime1];
           this.field_g[var2Lifetime1] = dupTemp$0;
-          this.field_h[var2Lifetime1] = la.bitwiseXor(arrayValue$1, dupTemp$0);
+          this.field_h[var2Lifetime1] = AccountAndClientServiceSupport.bitwiseXor(arrayValue$1, dupTemp$0);
         }
         for (var2Lifetime2 = 1; var2Lifetime2 <= 10; var2Lifetime2++) {
           for (var3Lifetime1 = 0; var3Lifetime1 < 8; var3Lifetime1++) {
@@ -64,7 +64,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_l[var3Lifetime1] = la.bitwiseXor(this.field_l[var3Lifetime1], od.field_O[var4][ChatContextAndLeaderboardSupport.bitwiseAnd(255, (int)(this.field_g[ChatContextAndLeaderboardSupport.bitwiseAnd(-var4 + var3Lifetime1, 7)] >>> var5))]);
+              this.field_l[var3Lifetime1] = AccountAndClientServiceSupport.bitwiseXor(this.field_l[var3Lifetime1], WhirlpoolAndBrowserSupport.field_O[var4][ChatContextAndLeaderboardSupport.bitwiseAnd(255, (int)(this.field_g[ChatContextAndLeaderboardSupport.bitwiseAnd(-var4 + var3Lifetime1, 7)] >>> var5))]);
               var4++;
               var5 -= 8;
             }
@@ -72,14 +72,14 @@ final class WhirlpoolHasher {
           for (var3Lifetime1Lifetime1 = 0; var3Lifetime1Lifetime1 < 8; var3Lifetime1Lifetime1++) {
             this.field_g[var3Lifetime1Lifetime1] = this.field_l[var3Lifetime1Lifetime1];
           }
-          this.field_g[0] = la.bitwiseXor(this.field_g[0], od.field_N[var2Lifetime2]);
+          this.field_g[0] = AccountAndClientServiceSupport.bitwiseXor(this.field_g[0], WhirlpoolAndBrowserSupport.field_N[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; var3Lifetime1Lifetime2 < 8; var3Lifetime1Lifetime2++) {
             this.field_l[var3Lifetime1Lifetime2] = this.field_g[var3Lifetime1Lifetime2];
             var7 = 0;
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (var7 < 8) {
-              this.field_l[var3Lifetime1Lifetime2] = la.bitwiseXor(this.field_l[var3Lifetime1Lifetime2], od.field_O[var7][ChatContextAndLeaderboardSupport.bitwiseAnd((int)(this.field_h[ChatContextAndLeaderboardSupport.bitwiseAnd(-var7 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1), 255)]);
+              this.field_l[var3Lifetime1Lifetime2] = AccountAndClientServiceSupport.bitwiseXor(this.field_l[var3Lifetime1Lifetime2], WhirlpoolAndBrowserSupport.field_O[var7][ChatContextAndLeaderboardSupport.bitwiseAnd((int)(this.field_h[ChatContextAndLeaderboardSupport.bitwiseAnd(-var7 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1), 255)]);
               var7++;
               var5Lifetime1 -= 8;
             }
@@ -89,7 +89,7 @@ final class WhirlpoolHasher {
           }
         }
         for (var2Lifetime3 = 0; 8 > var2Lifetime3; var2Lifetime3++) {
-          this.field_d[var2Lifetime3] = la.bitwiseXor(this.field_d[var2Lifetime3], la.bitwiseXor(this.field_m[var2Lifetime3], this.field_h[var2Lifetime3]));
+          this.field_d[var2Lifetime3] = AccountAndClientServiceSupport.bitwiseXor(this.field_d[var2Lifetime3], AccountAndClientServiceSupport.bitwiseXor(this.field_m[var2Lifetime3], this.field_h[var2Lifetime3]));
         }
     }
 
@@ -108,7 +108,7 @@ final class WhirlpoolHasher {
           param0.field_w = 2;
           param0.field_H = -2147483647;
           param0.field_c = 24;
-          param0.field_J = (BitmapFont) ((Object) jj.field_b);
+          param0.field_J = (BitmapFont) ((Object) ClientOverlayAndReplySupport.field_b);
           param0.field_B = -1;
           param0.field_K = 2;
           param0.field_r = 1;
@@ -304,7 +304,7 @@ final class WhirlpoolHasher {
         if (!param0) {
           WhirlpoolHasher.clearStaticReferences(43);
         }
-        LeaderboardQuery.showQuickChatMenu((byte) -18, ng.field_c);
+        LeaderboardQuery.showQuickChatMenu((byte) -18, PlayerReportPacketSupport.field_c);
     }
 
     final void reset(int param0) {

@@ -51,8 +51,8 @@ final class GzipInflater {
           AccountRegistrationPanel.field_S[0] = EncodedNameLoginCredentials.field_d.nextInt();
           AccountRegistrationPanel.field_S[1] = EncodedNameLoginCredentials.field_d.nextInt();
           ProxySocketConnector.field_h.position = 0;
-          AccountRegistrationPanel.field_S[2] = (int)(sj.field_h >> 32);
-          AccountRegistrationPanel.field_S[3] = (int)sj.field_h;
+          AccountRegistrationPanel.field_S[2] = (int)(MarkerSliderRenderer.field_h >> 32);
+          AccountRegistrationPanel.field_S[3] = (int)MarkerSliderRenderer.field_h;
           ProxySocketConnector.field_h.writeInt(AccountRegistrationPanel.field_S[0], (byte) -81);
           ProxySocketConnector.field_h.writeInt(AccountRegistrationPanel.field_S[1], (byte) -81);
           ProxySocketConnector.field_h.writeInt(AccountRegistrationPanel.field_S[2], (byte) -81);
@@ -97,7 +97,7 @@ final class GzipInflater {
           }
           AccountAndLobbyOverlaySupport.writeEncryptedCredentialPayload(SecondaryNodeHashTable.field_k, ProxySocketConnector.field_h, EditableTextField.field_U, 91, RichTextWidget.field_M);
           EditableTextField.field_U.backpatchShortLength(EditableTextField.field_U.position - var5_int, 111);
-          vh.a(-1, (byte) -42);
+          LobbyOutputAndQuickChatSupport.flushLobbyPackets(-1, (byte) -42);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

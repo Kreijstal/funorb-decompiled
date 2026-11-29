@@ -180,7 +180,7 @@ final class NumericDateInputWidget extends DateInputWidget {
     }
 
     final static void a(int param0, boolean param1, int param2, int param3) {
-        rf.a((byte) -122, param1);
+        ClientAudioAndRenderSupport.dismissQuickChatHelpIfRequested((byte) -122, param1);
         if (param3 == -1) {
           LobbyInterfaceSupport.a(param1, param3 ^ -70, param0, param2);
           return;

@@ -131,7 +131,7 @@ final class LoginMethodsAndMeshSupport {
                 break scanLoop1;
               }
               if (stackIn_63_0 <= stackIn_63_1) {
-                qm.field_c[var23] = var27 / var29 + var21;
+                ChessScreenAndThemeSupport.field_c[var23] = var27 / var29 + var21;
                 DiskArchiveRequest.field_w[var23] = var28 / var29 + var22;
                 BrowserLoginMethod.field_i[var23] = var29;
                 if (var29 < var7_int) {
@@ -166,7 +166,7 @@ final class LoginMethodsAndMeshSupport {
                 var24 = param5.field_q[var23];
                 var25 = param5.field_Q[var23];
                 var26 = param5.field_w[var23];
-                wj.field_d[var23] = (var25 * var15 + var24 * var12 + var26 * var18 >> 16) + var9;
+                WidgetTextLinkRenderer.field_d[var23] = (var25 * var15 + var24 * var12 + var26 * var18 >> 16) + var9;
                 LobbyCheckbox.field_Gb[var23] = (var25 * var16 + (var24 * var13 + var19 * var26) >> 16) + var10;
                 IntHashTable.field_e[var23] = var11 + (var25 * var17 + var24 * var14 + var20 * var26 >> 16);
                 var24 = param5.field_h[var23];
@@ -174,12 +174,12 @@ final class LoginMethodsAndMeshSupport {
                 var26 = param5.field_u[var23];
                 ConfirmedEmailAvailabilityValidator.field_n[var23] = var9 + (var26 * var18 + (var15 * var25 + var12 * var24) >> 16);
                 NameSuggestionsPanel.field_M[var23] = var10 + (var26 * var19 + var24 * var13 + var16 * var25 >> 16);
-                uc.field_e[var23] = var11 + (var25 * var17 + (var24 * var14 + var26 * var20) >> 16);
+                AccountResultAndMouseInputState.field_e[var23] = var11 + (var25 * var17 + (var24 * var14 + var26 * var20) >> 16);
                 var24 = param5.field_p[var23];
                 var25 = param5.field_D[var23];
                 var26 = param5.field_s[var23];
                 DualLinkNode.field_n[var23] = var9 + (var26 * var18 + (var12 * var24 + var15 * var25) >> 16);
-                wk.field_d[var23] = var10 + (var26 * var19 + var13 * var24 + var25 * var16 >> 16);
+                NamedSpriteAndAccountUiSupport.field_d[var23] = var10 + (var26 * var19 + var13 * var24 + var25 * var16 >> 16);
                 LobbyChatMessage.field_p[var23] = (var14 * var24 + (var17 * var25 + var20 * var26) >> 16) + var11;
                 var23++;
                 if (var30 != 0) {

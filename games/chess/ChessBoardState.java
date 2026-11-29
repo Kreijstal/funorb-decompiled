@@ -104,7 +104,7 @@ class ChessBoardState {
 
     final static void setAccountDialogAction(boolean param0, int param1) {
         try {
-          rn.field_a = param1;
+          AccountOverlayLayout.field_a = param1;
           if (param0) {
             ChessBoardState.switchChessScreen(83, false, 26, 15);
           }

@@ -60,7 +60,7 @@ final class LobbyChatMessage {
     }
 
     LobbyChatMessage(boolean param0) {
-        this.field_i = oh.field_e;
+        this.field_i = LobbyActionAndArchiveSupport.field_e;
         this.field_b = ArrayWidgetContainer.field_H;
         this.field_e = AccountAndContactSupport.field_a;
         this.field_o = MusicVolumeAndChatState.field_a;
@@ -74,7 +74,7 @@ final class LobbyChatMessage {
         } else {
           this.field_l = FieldValidationResult.field_d;
         }
-        this.field_d = ue.field_c;
+        this.field_d = LobbyActionPackets.field_c;
         this.field_h = TextLineMetrics.field_a;
     }
 

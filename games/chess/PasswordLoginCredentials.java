@@ -94,10 +94,10 @@ final class PasswordLoginCredentials extends LoginCredentials {
           if (QuickChatParameterType.field_d[param1] > QuickChatParameterType.field_d[param2]) {
             return false;
           }
-          if (gh.field_a[param1] < gh.field_a[param2]) {
+          if (TextDecodingAndLobbyAssets.field_a[param1] < TextDecodingAndLobbyAssets.field_a[param2]) {
             return true;
           }
-          if (gh.field_a[param1] > gh.field_a[param2]) {
+          if (TextDecodingAndLobbyAssets.field_a[param1] > TextDecodingAndLobbyAssets.field_a[param2]) {
             return false;
           }
           var5 = 28 / ((param0 - 59) / 61);
@@ -111,10 +111,10 @@ final class PasswordLoginCredentials extends LoginCredentials {
           }
           return !(param2 <= param1);
         }
-        if (gh.field_a[param2] > gh.field_a[param1]) {
+        if (TextDecodingAndLobbyAssets.field_a[param2] > TextDecodingAndLobbyAssets.field_a[param1]) {
           return true;
         }
-        if (gh.field_a[param1] > gh.field_a[param2]) {
+        if (TextDecodingAndLobbyAssets.field_a[param1] > TextDecodingAndLobbyAssets.field_a[param2]) {
           return false;
         }
         if (QuickChatParameterType.field_d[param2] > QuickChatParameterType.field_d[param1]) {

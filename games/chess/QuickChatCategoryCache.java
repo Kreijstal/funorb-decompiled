@@ -25,7 +25,7 @@ final class QuickChatCategoryCache {
             }
             if (var3 != -1) {
               var4 = GzipInflater.field_h.isReportMuteSelected(false) ? 1 : 0;
-              ng.a(param1, var4 != 0, GzipInflater.field_h.field_Lb, var3, GzipInflater.field_h.getReportComment(true), 79);
+              PlayerReportPacketSupport.writePlayerReportPacket(param1, var4 != 0, GzipInflater.field_h.field_Lb, var3, GzipInflater.field_h.getReportComment(true), 79);
             }
             GzipInflater.field_h = null;
             ContextMenuOverlayState.closeLobbyContextMenu(-393711775);
@@ -39,7 +39,7 @@ final class QuickChatCategoryCache {
         if (var3Lifetime1 != -2) {
           if (var3Lifetime1 != -1) {
             var4Lifetime1 = GzipInflater.field_h.isReportMuteSelected(false) ? 1 : 0;
-            ng.a(param1, var4Lifetime1 != 0, GzipInflater.field_h.field_Lb, var3Lifetime1, GzipInflater.field_h.getReportComment(true), 79);
+            PlayerReportPacketSupport.writePlayerReportPacket(param1, var4Lifetime1 != 0, GzipInflater.field_h.field_Lb, var3Lifetime1, GzipInflater.field_h.getReportComment(true), 79);
           }
           GzipInflater.field_h = null;
           ContextMenuOverlayState.closeLobbyContextMenu(-393711775);

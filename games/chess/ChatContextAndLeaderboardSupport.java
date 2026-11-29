@@ -64,7 +64,7 @@ final class ChatContextAndLeaderboardSupport {
           if (0 == param0.field_k &&
             !StandardContentDialog.isLobbyChatSelected((byte) 78) &&
             null == LobbyScrollbar.field_Rb &&
-            null == ib.field_d) {
+            null == LobbySelectionState.field_d) {
             if (!NanoFrameTimer.field_o) {
               var5 = LobbyMenuAndLeaderboardState.field_d;
               var6 = HuffmanCodec.field_e;
@@ -84,7 +84,7 @@ final class ChatContextAndLeaderboardSupport {
               var9.field_b.addContextMenuItem((byte) -12, var10, 14);
             }
             var11 = LobbyMenuAndLeaderboardState.field_d;
-            var12 = uj.field_m;
+            var12 = ProgressReplyAndPointerSupport.field_m;
             var11.field_b.addContextMenuItem((byte) -12, var12, 20);
           }
           LobbyMenuAndLeaderboardState.field_d.addInvitationAndTableActions((byte) -121);

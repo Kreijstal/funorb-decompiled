@@ -47,7 +47,7 @@ final class ResourceArchive {
           this.field_d.field_o[param1] != 0) {
           return true;
         }
-        if (!om.field_j) {
+        if (!HighscoreAndSpriteSupport.field_j) {
           return false;
         }
         throw new IllegalArgumentException(Integer.toString(param1));
@@ -595,7 +595,7 @@ final class ResourceArchive {
           param1 < 0 ||
           this.field_d.field_o.length <= param0 ||
           param1 >= this.field_d.field_o[param0]) {
-          if (om.field_j) {
+          if (HighscoreAndSpriteSupport.field_j) {
             throw new IllegalArgumentException(param0 + " " + param1);
           }
           return false;
@@ -671,8 +671,8 @@ final class ResourceArchive {
           if (null == MusicPatchNode.field_w) {
             MusicPatchNode.field_w = new ChessBoardRenderer();
           }
-          MusicPatchPcmStream.field_q = new wg(100, 100, 150, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], QuickChatPhraseDefinition.field_t, (RgbSprite) null);
-          QuickChatParameterType.field_b = new wg(100, 100, 150, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], QuickChatPhraseDefinition.field_t, (RgbSprite) null);
+          MusicPatchPcmStream.field_q = new HorizontalSpriteSlider(100, 100, 150, ContentTransitionDialog.field_bb[0], ChatColorAndFrameSupport.field_c, ContentTransitionDialog.field_bb[1], QuickChatPhraseDefinition.field_t, (RgbSprite) null);
+          QuickChatParameterType.field_b = new HorizontalSpriteSlider(100, 100, 150, ContentTransitionDialog.field_bb[0], ChatColorAndFrameSupport.field_c, ContentTransitionDialog.field_bb[1], QuickChatPhraseDefinition.field_t, (RgbSprite) null);
           MusicPatchPcmStream.field_q.field_y = 80;
           QuickChatParameterType.field_b.field_y = 80;
           if (param0 != 640) {

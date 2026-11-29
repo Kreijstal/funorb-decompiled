@@ -127,20 +127,20 @@ final class QuickChatMenu extends LobbyWidget {
             var8Lifetime1 = -(var7Lifetime1 >> 1) + SocketArchiveNetworkClient.field_C;
             if (0 <= var4) {
               if (var4 != AccountRegistrationPanel.field_R.field_h) {
-                stackIn_45_0 = ie.field_b;
+                stackIn_45_0 = LobbyAndLogoSupport.field_b;
               } else {
                 stackIn_45_0 = FullscreenAndMenuSupport.field_d;
               }
               var9 = stackIn_45_0;
               var1_int = var1_int + MouseWheelInput.field_b;
               if (var9 != null) {
-                var9.drawNineSlicePanelFrame(-ChessBoardAndScoreSupport.field_d + var8Lifetime1, var7Lifetime1 + (ChessBoardAndScoreSupport.field_d << 1), (IntrusiveNodeHashTable.field_i << 1) + vh.field_c, true, var1_int);
+                var9.drawNineSlicePanelFrame(-ChessBoardAndScoreSupport.field_d + var8Lifetime1, var7Lifetime1 + (ChessBoardAndScoreSupport.field_d << 1), (IntrusiveNodeHashTable.field_i << 1) + LobbyOutputAndQuickChatSupport.field_c, true, var1_int);
               }
               var1_int = var1_int + IntrusiveNodeHashTable.field_i;
             }
             if (var4 >= 0) {
               ChatContextAndLeaderboardSupport.field_a.drawString(var6, var8Lifetime1, var1_int + StripedProgressWidget.field_S, var5, -1);
-              var1_int = var1_int + (vh.field_c + IntrusiveNodeHashTable.field_i + MouseWheelInput.field_b);
+              var1_int = var1_int + (LobbyOutputAndQuickChatSupport.field_c + IntrusiveNodeHashTable.field_i + MouseWheelInput.field_b);
             } else {
               AwtRasterBuffer.field_d.drawString(var6, var8Lifetime1, var1_int + SpriteDecodeAndDisplaySupport.field_d, var5, -1);
               var1_int = var1_int + HighscoreQuery.field_n;
@@ -228,7 +228,7 @@ final class QuickChatMenu extends LobbyWidget {
                 null != LobbyScrollbar.field_Rb) {
                 var6 = 1;
               }
-              if (lg.getChatVisibilityPreference(105, var6) == 2) {
+              if (ChatVisibilityAndAccountResultState.getChatVisibilityPreference(105, var6) == 2) {
                 ChessMoveRecord.setContactVisibilityPreference(var6, (byte) -99, 1, param3);
               }
               var8 = (String) null;
@@ -539,7 +539,7 @@ final class QuickChatMenu extends LobbyWidget {
         int var13Lifetime1;
         var19 = Chess.field_G;
         try {
-          th.field_c = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
+          QuickChatCacheSupport.field_c = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
           var1_int = LobbyWidgetNode.field_v.length;
           var21 = new int[var1_int];
           var20 = var21;
@@ -551,24 +551,24 @@ final class QuickChatMenu extends LobbyWidget {
             var5 = var4_ref_em.field_K + var4_ref_em.field_P >> 1;
             var6 = var4_ref_em.field_v + var4_ref_em.field_I >> 1;
             var7 = var4_ref_em.field_n + var4_ref_em.field_x >> 1;
-            var8 = th.field_c[9] >> 2;
-            var9 = th.field_c[10] >> 2;
-            var10_int = th.field_c[11] >> 2;
+            var8 = QuickChatCacheSupport.field_c[9] >> 2;
+            var9 = QuickChatCacheSupport.field_c[10] >> 2;
+            var10_int = QuickChatCacheSupport.field_c[11] >> 2;
             var11 = var9 * ArchiveProvider.field_b[4] + (ArchiveProvider.field_b[3] * var8 + ArchiveProvider.field_b[5] * var10_int) >> 14;
             var12 = var10_int * ArchiveProvider.field_b[8] + var8 * ArchiveProvider.field_b[6] + ArchiveProvider.field_b[7] * var9 >> 14;
             var13 = var10_int * ArchiveProvider.field_b[11] + var8 * ArchiveProvider.field_b[9] + var9 * ArchiveProvider.field_b[10] >> 14;
             var2[var3] = var6 * var12 + (var11 * var5 + var13 * var7) >> 16;
           }
-          var3Lifetime1 = th.field_c[param0] >> 8;
-          var4 = th.field_c[10] >> 8;
-          var5Lifetime1 = th.field_c[11] >> 8;
+          var3Lifetime1 = QuickChatCacheSupport.field_c[param0] >> 8;
+          var4 = QuickChatCacheSupport.field_c[10] >> 8;
+          var5Lifetime1 = QuickChatCacheSupport.field_c[11] >> 8;
           var6Lifetime1 = LobbyActionAndBoardResources.field_a << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = GzipInflater.sampleFixedPointSine(106, var6Lifetime1) >> 8;
-          var9Lifetime1 = rf.a(var6Lifetime1, 255) >> 8;
+          var9Lifetime1 = ClientAudioAndRenderSupport.sampleFixedPointCosine(var6Lifetime1, 255) >> 8;
           if (BufferedSocket.field_k != -1 &&
-            rf.field_b != -1) {
-            var8Lifetime1 = -rf.field_b + 240;
+            ClientAudioAndRenderSupport.field_b != -1) {
+            var8Lifetime1 = -ClientAudioAndRenderSupport.field_b + 240;
             var9Lifetime1 = -128;
             var7Lifetime1 = -320 + BufferedSocket.field_k;
           }
@@ -596,7 +596,7 @@ final class QuickChatMenu extends LobbyWidget {
             for (var18 = 0; var18 < 3; var18++) {
               ArchiveProvider.field_b[var18] = ArchiveProvider.field_b[var18] + ByteArrayPoolSupport.field_a[var15][var18];
             }
-            LoginMethodsAndMeshSupport.projectMeshAndBucketFaces(false, th.field_c, (byte) -98, ArchiveProvider.field_b, false, var17, true);
+            LoginMethodsAndMeshSupport.projectMeshAndBucketFaces(false, QuickChatCacheSupport.field_c, (byte) -98, ArchiveProvider.field_b, false, var17, true);
             AlphaWidgetContainer.a(var8Lifetime1, var17, var14, var9Lifetime1, 29521, var12Lifetime1, var13Lifetime1, var7Lifetime1);
           }
           return;

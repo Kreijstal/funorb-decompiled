@@ -10,7 +10,7 @@ final class ContextMenuOverlayState {
     final static void drawContextMenuFrame(byte param0) {
         int var1 = MusicPatchNode.a(false);
         int var2 = StatefulWidgetRenderer.b(3);
-        ChessScreenTransitionSupport.field_c.drawNineSlicePanelFrame(vh.field_g - IntrusiveNode.field_f, (IntrusiveNode.field_f << 1) + var1, var2 + (LobbyInterfaceSupport.field_b << 1), true, -LobbyInterfaceSupport.field_b + LobbyTabLayout.field_c);
+        ChessScreenTransitionSupport.field_c.drawNineSlicePanelFrame(LobbyOutputAndQuickChatSupport.field_g - IntrusiveNode.field_f, (IntrusiveNode.field_f << 1) + var1, var2 + (LobbyInterfaceSupport.field_b << 1), true, -LobbyInterfaceSupport.field_b + LobbyTabLayout.field_c);
         NineSlicePanelSprites.drawAlignedMenuEntries((byte) -115);
         if (param0 == 6) {
           return;

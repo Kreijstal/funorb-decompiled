@@ -4,7 +4,7 @@
 import java.util.*;
 
 final class MusicPatchPcmStream extends PcmStream {
-    static wg field_q;
+    static HorizontalSpriteSlider field_q;
     static Calendar field_u;
     static int field_v;
     IntrusiveDeque field_x;

@@ -12,8 +12,8 @@ final class ChessMoveRecord {
 
     final static void setContactVisibilityPreference(int param0, byte param1, int param2, int param3) {
         if (0 == param0 &&
-          sg.field_d != param2) {
-          sg.field_d = param2;
+          ChatTextAndNavigationSupport.field_d != param2) {
+          ChatTextAndNavigationSupport.field_d = param2;
           EmailFormatValidator.field_l = true;
           GzipInflater.b(-6446, param3);
         }
@@ -83,11 +83,11 @@ final class ChessMoveRecord {
           var5 = 0;
           while (true) {
             if (var5 >= var4.length) {
-              stackIn_21_0 = ib.rejectNumericEmailDomainLabel(var3[var3.length - 1], false);
+              stackIn_21_0 = LobbySelectionState.rejectNumericEmailDomainLabel(var3[var3.length - 1], false);
               return stackIn_21_0;
             }
             var6 = var4[var5];
-            var7 = ie.validateEmailDomainLabel(var6, (byte) -55);
+            var7 = LobbyAndLogoSupport.validateEmailDomainLabel(var6, (byte) -55);
             if (var7 == null) {
               var5++;
               continue;

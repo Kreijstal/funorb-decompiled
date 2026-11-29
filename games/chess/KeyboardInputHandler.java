@@ -10,7 +10,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         int var2_int = 0;
         int var3 = 0;
         try {
-          if (lg.field_d != null) {
+          if (ChatVisibilityAndAccountResultState.field_d != null) {
             var2_int = param0.getKeyChar();
             if (0 != var2_int &&
               var2_int != 65535 &&
@@ -37,7 +37,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != lg.field_d) {
+          if (null != ChatVisibilityAndAccountResultState.field_d) {
             ImageProducerRasterBuffer.field_o = 0;
             var2_int = param0.getKeyCode();
             if (0 <= var2_int &&
@@ -84,7 +84,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         RuntimeException var2 = null;
         int var3Lifetime1;
         try {
-          if (null != lg.field_d) {
+          if (null != ChatVisibilityAndAccountResultState.field_d) {
             ImageProducerRasterBuffer.field_o = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
@@ -137,7 +137,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
 
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
-          if (null != lg.field_d) {
+          if (null != ChatVisibilityAndAccountResultState.field_d) {
             AccountAndLobbyOverlaySupport.field_e = -1;
           }
         } catch (RuntimeException runtimeException) {
@@ -191,19 +191,19 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           if (param0 != 68) {
             field_c = (String) null;
           }
-          stackIn_5_0 = fg.field_d.field_Kb;
-          stackIn_6_1 = (fg.field_d.field_Kb == ClientClockAndDisplaySupport.field_d);
+          stackIn_5_0 = ClientErrorAndIgnoreListSupport.field_d.field_Kb;
+          stackIn_6_1 = (ClientErrorAndIgnoreListSupport.field_d.field_Kb == ClientClockAndDisplaySupport.field_d);
           var3_int = ((ScrollableLobbyPanel) (Object) stackIn_5_0).updateScrollablePanel(stackIn_6_1, param1, 2, param2 * (6 + 3 * SoundCache.field_g), 2 + SoundCache.field_g, param0 ^ 68) ? 1 : 0;
-          var4 = fg.field_d.field_Fb.field_I;
+          var4 = ClientErrorAndIgnoreListSupport.field_d.field_Fb.field_I;
           if (2 != LobbyChatMessage.field_g &&
             LobbyChatMessage.field_g != 1) {
-            fg.field_d.field_Kb.field_Jb.field_db = LobbyRosterAndInterfaceSupport.field_c;
-            fg.field_d.field_tb = false;
-            ModalDialogHost.a(fg.field_d.field_Fb, -120);
+            ClientErrorAndIgnoreListSupport.field_d.field_Kb.field_Jb.field_db = LobbyRosterAndInterfaceSupport.field_c;
+            ClientErrorAndIgnoreListSupport.field_d.field_tb = false;
+            ModalDialogHost.a(ClientErrorAndIgnoreListSupport.field_d.field_Fb, -120);
             return;
           }
-          fg.field_d.field_Kb.field_Jb.field_db = null;
-          fg.field_d.field_tb = true;
+          ClientErrorAndIgnoreListSupport.field_d.field_Kb.field_Jb.field_db = null;
+          ClientErrorAndIgnoreListSupport.field_d.field_tb = true;
           var5 = null;
           var6 = (ContactListRow) (var4.beginBackward(-18110));
           while (var6 != null) {
@@ -216,20 +216,20 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               var7 = 1;
               var6.hideDescendantAppearances(0);
             }
-            var6.field_M = fg.field_d.field_Fb.field_M;
+            var6.field_M = ClientErrorAndIgnoreListSupport.field_d.field_Fb.field_M;
             var6.field_Mb.setWidgetBounds(0, var6.field_M, -2147483648, SoundCache.field_g, 0);
             var8 = 0;
             if (null != var6.field_Ob &&
               !var6.field_Ob.equals("")) {
-              var6.field_Eb.field_jb = wk.field_g;
+              var6.field_Eb.field_jb = NamedSpriteAndAccountUiSupport.field_g;
               var6.field_Eb.field_O = 16737894;
               var8 = 1;
-              var6.field_Eb.setWidgetBounds(0, 3 + wk.field_g.field_v, -2147483648, SoundCache.field_g, 0);
+              var6.field_Eb.setWidgetBounds(0, 3 + NamedSpriteAndAccountUiSupport.field_g.field_v, -2147483648, SoundCache.field_g, 0);
             }
             var9 = 0;
             var10 = var6.field_M;
             if (var8 != 0) {
-              var9 = 3 + wk.field_g.field_v;
+              var9 = 3 + NamedSpriteAndAccountUiSupport.field_g.field_v;
               var10 = var10 - var9;
             }
             stackIn_22_0 = var6.field_Mb;
@@ -246,7 +246,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               var6.field_N = -var6.field_pb + SoundCache.field_g;
             }
             if (var7 != 0) {
-              fg.field_d.field_Fb.positionWidgetBelow(true, (LobbyWidget) (var5), 2, var6);
+              ClientErrorAndIgnoreListSupport.field_d.field_Fb.positionWidgetBelow(true, (LobbyWidget) (var5), 2, var6);
             }
             if (null != var6.field_Eb &&
               var6.field_Eb.field_F) {
@@ -259,7 +259,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
             var5 = var6;
             if (var6.field_L != 0) {
-              DirectByteStorage.createPlayerActionContextWithIntGuard(0L, var6.field_Fb, -97, fg.field_d.field_Kb, -1, var6, (int[]) null, -1, var6.field_Kb);
+              DirectByteStorage.createPlayerActionContextWithIntGuard(0L, var6.field_Fb, -97, ClientErrorAndIgnoreListSupport.field_d.field_Kb, -1, var6, (int[]) null, -1, var6.field_Kb);
               var16 = LobbyMenuAndLeaderboardState.field_d;
               var13_ref_String = field_b;
               var16.field_b.addContextMenuItem((byte) -12, var13_ref_String, 7);
@@ -270,14 +270,14 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
             var6 = (ContactListRow) (var4.nextBackward((byte) -106));
           }
-          if (fg.field_d.field_Hb.field_L != 0) {
-            ContactRosterAndTextSupport.field_a = new ContactNamePrompt(fg.field_d.field_Hb.field_U, fg.field_d.field_Hb.field_wb, fg.field_d.field_Hb.field_M, fg.field_d.field_Hb.field_pb, ToggleCheckboxWidget.field_N, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
+          if (ClientErrorAndIgnoreListSupport.field_d.field_Hb.field_L != 0) {
+            ContactRosterAndTextSupport.field_a = new ContactNamePrompt(ClientErrorAndIgnoreListSupport.field_d.field_Hb.field_U, ClientErrorAndIgnoreListSupport.field_d.field_Hb.field_wb, ClientErrorAndIgnoreListSupport.field_d.field_Hb.field_M, ClientErrorAndIgnoreListSupport.field_d.field_Hb.field_pb, ToggleCheckboxWidget.field_N, WhirlpoolAndBrowserSupport.field_V, EditableTextField.field_P, EditableTextField.field_P);
             MatchPointerControl.field_b = 2;
           }
-          if (fg.field_d.field_Mb.field_L == 0) {
+          if (ClientErrorAndIgnoreListSupport.field_d.field_Mb.field_L == 0) {
             return;
           }
-          ContactRosterAndTextSupport.field_a = new ContactNamePrompt(fg.field_d.field_Mb.field_U, fg.field_d.field_Mb.field_wb, fg.field_d.field_Mb.field_M, fg.field_d.field_Mb.field_pb, LobbyAssetsAndRequests.field_b, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
+          ContactRosterAndTextSupport.field_a = new ContactNamePrompt(ClientErrorAndIgnoreListSupport.field_d.field_Mb.field_U, ClientErrorAndIgnoreListSupport.field_d.field_Mb.field_wb, ClientErrorAndIgnoreListSupport.field_d.field_Mb.field_M, ClientErrorAndIgnoreListSupport.field_d.field_Mb.field_pb, LobbyAssetsAndRequests.field_b, WhirlpoolAndBrowserSupport.field_V, EditableTextField.field_P, EditableTextField.field_P);
           MatchPointerControl.field_b = 3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

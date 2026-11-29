@@ -398,7 +398,7 @@ class AudioOutput {
           if (var1 != 0) {
             field_e.field_f = true;
             while (field_e.field_e) {
-              bc.sleepMillis(50L, (byte) 87);
+              AudioVolumeAndLobbyText.sleepMillis(50L, (byte) 87);
             }
             field_e = null;
           }

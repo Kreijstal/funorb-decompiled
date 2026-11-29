@@ -114,7 +114,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9 = new LabeledWidgetContainer(20, param4, 120 + param1, 25, param0, false, 120, 3, rb.field_b, 16777215, param3);
+          var9 = new LabeledWidgetContainer(20, param4, 120 + param1, 25, param0, false, 120, 3, AccountUiAndPackedDataSupport.field_b, 16777215, param3);
           this.addChild(var9, 95);
           var8 = 114 % ((param2 + 74) / 46);
           var7 = new ValidationStatusIcon(((FieldValidatorProvider) ((Object) param0)).getFieldValidator(-109));
@@ -409,7 +409,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var11 = new LabeledWidgetContainer(20, param6, param0 + 120, 25, param4, false, 120, 3, rb.field_b, 16777215, param1);
+          var11 = new LabeledWidgetContainer(20, param6, param0 + 120, 25, param4, false, 120, 3, AccountUiAndPackedDataSupport.field_b, 16777215, param1);
           if (param2 != -71) {
             var10 = (String) null;
             discarded$1 = this.addLabeledFieldWithValidationIcon((UiWidget) null, 100, 24, (String) null, -11);
@@ -462,7 +462,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_Q.field_j = MusicPatchPcmStream.field_o;
         this.field_L.field_j = DefaultTextWidgetRenderer.field_q;
         this.field_U.field_j = DiskArchiveRequest.field_A;
-        this.field_Z.field_j = wk.field_a;
+        this.field_Z.field_j = NamedSpriteAndAccountUiSupport.field_a;
         this.field_W.field_j = ModalDialogHost.field_P;
         this.field_P.field_j = PendingProgressQuery.field_k;
         this.field_T.setFieldValidator(-96, new AccountNameAvailabilityValidator(this.field_T));
@@ -473,28 +473,28 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_W.setFieldValidator(-86, new AgeValidator(this.field_W));
         this.field_V.field_H = false;
         this.field_V.field_n = (WidgetRenderer) ((Object) new AccountActionButtonRenderer());
-        this.field_M.field_n = (WidgetRenderer) ((Object) new wj());
-        this.field_T.field_n = (WidgetRenderer) ((Object) new wc(10000536));
-        wc dupTemp$0 = new wc(10000536);
+        this.field_M.field_n = (WidgetRenderer) ((Object) new WidgetTextLinkRenderer());
+        this.field_T.field_n = (WidgetRenderer) ((Object) new TextFieldFrameRenderer(10000536));
+        TextFieldFrameRenderer dupTemp$0 = new TextFieldFrameRenderer(10000536);
         this.field_L.field_n = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_Q.field_n = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_W.field_n = (WidgetRenderer) ((Object) new wc(10000536));
+        this.field_W.field_n = (WidgetRenderer) ((Object) new TextFieldFrameRenderer(10000536));
         this.field_P.field_n = (WidgetRenderer) ((Object) new AccountCheckboxRenderer());
         PasswordFieldRenderer dupTemp$1 = new PasswordFieldRenderer(10000536);
         this.field_Z.field_n = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_U.field_n = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = MatchingFieldValidator.substituteIndexedPlaceholders(la.field_a, new String[]{this.getLinkOpenMarkup(25), this.getLinkCloseMarkup((byte) 79)}, (byte) -120);
+        String var2 = MatchingFieldValidator.substituteIndexedPlaceholders(AccountAndClientServiceSupport.field_a, new String[]{this.getLinkOpenMarkup(25), this.getLinkCloseMarkup((byte) 79)}, (byte) -120);
         int var3 = 20;
-        var3 = var3 + this.addLabeledField(true, wh.field_e, var3, 170, this.field_Q);
+        var3 = var3 + this.addLabeledField(true, ChatColorAndFrameSupport.field_e, var3, 170, this.field_Q);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(170, IntrusiveDequeIterator.field_g, (byte) -71, 20, this.field_L, "", var3) + 5);
         var3 = var3 + this.addLabeledField(true, QuickChatMenu.field_Qb, var3, 170, this.field_U);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(LogoMaterialRecord.field_e, 170, AccountNameAvailabilityValidator.field_q, this.field_Z, 170, var3) + 5);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(GameConnectionStage.field_c, 170, ng.field_d, this.field_T, 170, var3));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(GameConnectionStage.field_c, 170, PlayerReportPacketSupport.field_d, this.field_T, 170, var3));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(this.field_W, 170, 115, ChessSceneryCatalog.field_a, var3);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_y - 90, 25, this.field_P, true, this.field_y - 120, 5, ChatAndFontSupport.field_a, 11579568, QuickChatParameterAndSpriteSupport.field_a);
         this.addChild(var4, 95);
         var3 = var3 + var4.field_C;
-        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(rb.field_b, 0, 0, 0, 0, 16777215, -1, 0, 0, rb.field_b.field_C, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(AccountUiAndPackedDataSupport.field_b, 0, 0, 0, 0, 16777215, -1, 0, 0, AccountUiAndPackedDataSupport.field_b.field_C, -1, 2147483647, true);
         this.field_K = new RichTextWidget(var2, var5);
         this.field_K.field_j = "";
         this.field_K.setHotspotTooltip(-23750, 0, ScrollableLobbyPane.field_Gb);
@@ -531,7 +531,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (!param0) {
             field_S = (int[]) null;
           }
-          var6 = new LabeledWidgetContainer(20, param2, 120 + param3, 25, param4, false, 120, 3, rb.field_b, 16777215, param1);
+          var6 = new LabeledWidgetContainer(20, param2, 120 + param3, 25, param4, false, 120, 3, AccountUiAndPackedDataSupport.field_b, 16777215, param1);
           this.addChild(var6, 95);
           stackIn_3_0 = var6.field_C;
           return stackIn_3_0;
@@ -615,8 +615,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
 
     final static void detachKeyboardListeners(java.awt.Component param0, int param1) {
         try {
-          param0.removeKeyListener(lg.field_d);
-          param0.removeFocusListener(lg.field_d);
+          param0.removeKeyListener(ChatVisibilityAndAccountResultState.field_d);
+          param0.removeFocusListener(ChatVisibilityAndAccountResultState.field_d);
           AccountAndLobbyOverlaySupport.field_e = -1;
           if (param1 != 20) {
             field_R = (MenuSelectionInput) null;

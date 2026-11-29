@@ -664,7 +664,7 @@ final class MusicPatch extends IntrusiveNode {
         java.awt.Canvas var3 = null;
         boolean stackIn_7_0 = false;
         Throwable decompiledCaughtException = null;
-        var1_ref = lg.field_d;
+        var1_ref = ChatVisibilityAndAccountResultState.field_d;
         synchronized (var1_ref) {
           if (EncodedNameLoginCredentials.field_h == SpriteStateButton.field_y) {
             return false;

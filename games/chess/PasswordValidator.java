@@ -84,16 +84,16 @@ final class PasswordValidator extends TextFieldValidator {
 
     final static DefaultTextWidgetRenderer getDefaultTextRenderer(boolean param0) {
         if (!param0) {
-          if (ic.field_e == null) {
-            ic.field_e = new DefaultTextWidgetRenderer(ChatAndFontSupport.field_a, 20, 0, 0, 0, 11579568, -1, 0, 0, ChatAndFontSupport.field_a.field_C, -1, 2147483647, true);
+          if (LobbyFrameAndArchiveSupport.field_e == null) {
+            LobbyFrameAndArchiveSupport.field_e = new DefaultTextWidgetRenderer(ChatAndFontSupport.field_a, 20, 0, 0, 0, 11579568, -1, 0, 0, ChatAndFontSupport.field_a.field_C, -1, 2147483647, true);
           }
-          return ic.field_e;
+          return LobbyFrameAndArchiveSupport.field_e;
         }
         PasswordValidator.getDefaultTextRenderer(false);
-        if (ic.field_e == null) {
-          ic.field_e = new DefaultTextWidgetRenderer(ChatAndFontSupport.field_a, 20, 0, 0, 0, 11579568, -1, 0, 0, ChatAndFontSupport.field_a.field_C, -1, 2147483647, true);
+        if (LobbyFrameAndArchiveSupport.field_e == null) {
+          LobbyFrameAndArchiveSupport.field_e = new DefaultTextWidgetRenderer(ChatAndFontSupport.field_a, 20, 0, 0, 0, 11579568, -1, 0, 0, ChatAndFontSupport.field_a.field_C, -1, 2147483647, true);
         }
-        return ic.field_e;
+        return LobbyFrameAndArchiveSupport.field_e;
     }
 
     private final boolean containsEmailComponent(byte param0, String param1) {
@@ -203,7 +203,7 @@ final class PasswordValidator extends TextFieldValidator {
         if (FrameTimer.field_d <= 0) {
           return false;
         }
-        if (!tb.a((byte) 61)) {
+        if (!ConnectionStageAndAccountUiSupport.a((byte) 61)) {
           return true;
         }
         return false;

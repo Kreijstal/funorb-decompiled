@@ -28,7 +28,7 @@ class RichTextWidget extends InteractiveWidget {
           this.field_R = null;
           if (this.field_w) {
             var5_int = BufferedSocket.field_k - param0 - this.field_u;
-            var6 = -this.field_r + (rf.field_b - param3);
+            var6 = -this.field_r + (ClientAudioAndRenderSupport.field_b - param3);
             this.field_R = this.findHotspotAt((byte) 126, var6, var5_int);
           }
         } catch (RuntimeException runtimeException) {

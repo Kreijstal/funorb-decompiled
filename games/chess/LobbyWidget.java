@@ -690,30 +690,30 @@ class LobbyWidget extends LobbyWidgetNode {
         var11 = SoftwareRasterizer.field_b;
         SoftwareRasterizer.intersectClip(this.field_U, this.field_wb, this.field_U + this.field_M, this.field_pb + this.field_wb);
         var12 = 0;
-        if (!fg.field_b &&
+        if (!ClientErrorAndIgnoreListSupport.field_b &&
           param1 &&
-          th.field_d != 0 &&
+          QuickChatCacheSupport.field_d != 0 &&
           SoftwareRasterizer.field_i <= TextHotspotBounds.field_m &&
           TextHotspotBounds.field_m < SoftwareRasterizer.field_j &&
           StartupProgressSupport.field_f >= SoftwareRasterizer.field_a &&
           SoftwareRasterizer.field_b > StartupProgressSupport.field_f) {
-          this.field_L = th.field_d;
-          this.field_kb = th.field_d;
+          this.field_L = QuickChatCacheSupport.field_d;
+          this.field_kb = QuickChatCacheSupport.field_d;
           this.field_qb = -this.field_U + TextHotspotBounds.field_m;
           this.field_lb = StartupProgressSupport.field_f - this.field_wb;
           var12 = 1;
         } else {
-          if (th.field_d != 0) {
+          if (QuickChatCacheSupport.field_d != 0) {
             this.field_kb = 0;
           }
           this.field_L = 0;
         }
-        stackIn_32_1 = (!SectorCacheStore.field_e) && (SoftwareRasterizer.field_i <= BufferedSocket.field_k) && (SoftwareRasterizer.field_j > BufferedSocket.field_k) && (rf.field_b >= SoftwareRasterizer.field_a) && (SoftwareRasterizer.field_b > rf.field_b);
+        stackIn_32_1 = (!SectorCacheStore.field_e) && (SoftwareRasterizer.field_i <= BufferedSocket.field_k) && (SoftwareRasterizer.field_j > BufferedSocket.field_k) && (ClientAudioAndRenderSupport.field_b >= SoftwareRasterizer.field_a) && (SoftwareRasterizer.field_b > ClientAudioAndRenderSupport.field_b);
         this.field_Db = stackIn_32_1;
-        if (wh.field_f == 0) {
+        if (ChatColorAndFrameSupport.field_f == 0) {
           this.field_kb = 0;
         }
-        stackIn_40_1 = (this.field_Db) && (this.field_kb == wh.field_f) && (param1);
+        stackIn_40_1 = (this.field_Db) && (this.field_kb == ChatColorAndFrameSupport.field_f) && (param1);
         this.field_F = stackIn_40_1;
         if (this.field_I != null) {
           var13 = (LobbyWidget) (this.field_I.beginForward(28937));
@@ -723,7 +723,7 @@ class LobbyWidget extends LobbyWidgetNode {
           }
         }
         if (var12 != 0) {
-          fg.field_b = true;
+          ClientErrorAndIgnoreListSupport.field_b = true;
         }
         if (this.field_Db) {
           SectorCacheStore.field_e = true;
@@ -732,7 +732,7 @@ class LobbyWidget extends LobbyWidgetNode {
         if (this.field_kb != 0 &&
           this.field_rb) {
           this.field_mb = -this.field_qb + BufferedSocket.field_k - param0;
-          this.field_V = rf.field_b + (-this.field_lb - param3);
+          this.field_V = ClientAudioAndRenderSupport.field_b + (-this.field_lb - param3);
           if (this.field_mb < 0) {
             this.field_mb = 0;
           }
@@ -808,7 +808,7 @@ class LobbyWidget extends LobbyWidgetNode {
         if (param1 != 88) {
           this.field_I = (IntrusiveDeque) null;
         }
-        fg.field_b = !param0 ? true : false;
+        ClientErrorAndIgnoreListSupport.field_b = !param0 ? true : false;
         this.updateWidgetTree(0, true, SoftwareRasterizer.field_h, 0, SoftwareRasterizer.field_c, 122);
     }
 

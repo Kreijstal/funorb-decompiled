@@ -108,7 +108,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         if (!DualLinkDeque.field_b) {
           throw new IllegalStateException();
         }
-        vh.field_e = true;
+        LobbyOutputAndQuickChatSupport.field_e = true;
         AccountCheckboxRenderer.openLoginDialogWithBackButton(false, -128);
         StripedProgressWidget.field_Q = 0;
     }

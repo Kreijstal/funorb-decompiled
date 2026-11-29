@@ -3,7 +3,7 @@
  */
 final class QuickChatParameterType {
     static LobbyWidget field_f;
-    static wg field_b;
+    static HorizontalSpriteSlider field_b;
     static String field_a;
     static int[] field_d;
     int field_c;
@@ -47,16 +47,16 @@ final class QuickChatParameterType {
         var12 = Chess.field_G;
         try {
           IntHashTable.field_g = param0;
-          wk.field_e = param9;
+          NamedSpriteAndAccountUiSupport.field_e = param9;
           NetworkGameClient.field_t = -1L;
           LobbySessionSupport.field_e = param9.length;
           DelegatingCanvas.field_f = new byte[(IntHashTable.field_g + 7) / 8];
           ClientClockAndDisplaySupport.field_b = false;
           LobbyScrollbar.field_Rb = null;
-          ib.field_d = null;
+          LobbySelectionState.field_d = null;
           var10_int = 0;
-          for (var11 = 0; wk.field_e.length > var11; var11++) {
-            var10_int = var10_int + (wk.field_e[var11] & 255);
+          for (var11 = 0; NamedSpriteAndAccountUiSupport.field_e.length > var11; var11++) {
+            var10_int = var10_int + (NamedSpriteAndAccountUiSupport.field_e[var11] & 255);
           }
           var10_int = (var10_int + 7) / 8;
           SoundCache.field_d = new byte[var10_int];
@@ -86,7 +86,7 @@ final class QuickChatParameterType {
           LobbyScrollbar.field_Sb.clear(-31023);
           CacheEntry.field_v = new SecondaryNodeHashTable(param3);
           BoundedRandomAccessFile.field_e = 0L;
-          ig.field_g = param7;
+          ChessPieceAndFontSupport.field_g = param7;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

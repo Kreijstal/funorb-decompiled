@@ -151,7 +151,7 @@ final class LobbyScrollbar extends LobbyWidget {
     }
 
     final static boolean a(int param0, int param1, int param2) {
-        int var3 = ib.field_d != null ? 1 : 0;
+        int var3 = LobbySelectionState.field_d != null ? 1 : 0;
         if (9 == AccountRequestText.field_a &&
           EncodedNameLoginCredentials.a(BufferedSocket.field_s, (byte) -43, WeightedLruCache.field_b, FullscreenFocusCanvas.field_f, LobbyRosterAndInterfaceSupport.field_i)) {
           if (BufferedSocket.field_s != 2 &&
@@ -214,7 +214,7 @@ final class LobbyScrollbar extends LobbyWidget {
             this.field_Pb = this.field_Pb - 1;
           }
           if (this.field_Pb == 0 &&
-            rf.field_b < this.field_Qb.field_wb + this.field_Qb.field_vb) {
+            ClientAudioAndRenderSupport.field_b < this.field_Qb.field_wb + this.field_Qb.field_vb) {
             this.field_Pb = 3;
             return true;
           }
@@ -245,7 +245,7 @@ final class LobbyScrollbar extends LobbyWidget {
           this.field_Pb = this.field_Pb - 1;
         }
         if (this.field_Pb == 0 &&
-          this.field_Qb.field_pb + this.field_Qb.field_vb + (this.field_Qb.field_wb + this.field_Qb.field_N) <= rf.field_b) {
+          this.field_Qb.field_pb + this.field_Qb.field_vb + (this.field_Qb.field_wb + this.field_Qb.field_N) <= ClientAudioAndRenderSupport.field_b) {
           this.field_Pb = 3;
           return true;
         }

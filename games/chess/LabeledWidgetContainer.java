@@ -43,7 +43,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             }
             var1_int = 1;
           }
-          StatefulWidgetRenderer.field_u.updatePointerSelection(EditableTextField.a((byte) 107, TextHotspotBounds.field_m, StartupProgressSupport.field_f), 99, EditableTextField.a((byte) 107, BufferedSocket.field_k, rf.field_b));
+          StatefulWidgetRenderer.field_u.updatePointerSelection(EditableTextField.a((byte) 107, TextHotspotBounds.field_m, StartupProgressSupport.field_f), 99, EditableTextField.a((byte) 107, BufferedSocket.field_k, ClientAudioAndRenderSupport.field_b));
           if (StatefulWidgetRenderer.field_u.isClickOrConfirmRequested((byte) 55)) {
             var1_int = 1;
           }

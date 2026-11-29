@@ -198,7 +198,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              fg.reportClientError((Throwable) ((Object) var2_ref), (byte) -77, (String) null);
+              ClientErrorAndIgnoreListSupport.reportClientError((Throwable) ((Object) var2_ref), (byte) -77, (String) null);
               decompiledRegionSelector1 = 0;
             }
             if (decompiledRegionSelector1 != 0) {
@@ -282,7 +282,7 @@ final class DiskCacheWorker implements Runnable {
         try {
           var2 = param0.requestThreadStart(5, true, (Runnable) (this));
           while (var2.status == 0) {
-            bc.sleepMillis(10L, (byte) -109);
+            AudioVolumeAndLobbyText.sleepMillis(10L, (byte) -109);
           }
           if (var2.status == 2) {
             throw new RuntimeException();

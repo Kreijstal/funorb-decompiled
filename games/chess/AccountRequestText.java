@@ -64,20 +64,20 @@ final class AccountRequestText {
         var12 = Chess.field_G;
         try {
           ByteStorage.a(AccountServiceResult.field_c, true);
-          if (ib.field_d != null) {
-            var15 = uj.field_j;
+          if (LobbySelectionState.field_d != null) {
+            var15 = ProgressReplyAndPointerSupport.field_j;
             var17 = var15;
-            uj.field_j.field_pb = 0;
+            ProgressReplyAndPointerSupport.field_j.field_pb = 0;
             var17.field_M = 0;
             var5 = ChessScreenController.field_g;
             ChessScreenController.field_g.field_pb = 0;
             var5.field_M = 0;
-            var6 = tn.field_j;
-            tn.field_j.field_pb = 0;
+            var6 = ActiveMusicStream.field_j;
+            ActiveMusicStream.field_j.field_pb = 0;
             var6.field_M = 0;
             LobbyAssetsAndRequests.field_f.field_db = LoginBootstrapSupport.field_h.toUpperCase();
             var7 = (2 + BirthDateValidator.field_k.field_M) / 2;
-            tn.field_j.setWidgetBounds(0, -2 + var7, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
+            ActiveMusicStream.field_j.setWidgetBounds(0, -2 + var7, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
             ChessScreenController.field_g.setWidgetBounds(var7, BirthDateValidator.field_k.field_M - var7, -2147483648, 40, -40 + BirthDateValidator.field_k.field_pb);
             if (SocketConnector.field_d.length == 1 &&
               2 == SocketConnector.field_d[0]) {
@@ -125,7 +125,7 @@ final class AccountRequestText {
               }
               stackIn_39_0.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(stackIn_40_1, new String[]{ChessScreenController.field_g.field_db}, (byte) -77);
               LobbyAssetsAndRequests.field_d.field_tb = true;
-              tn.field_j.field_db = AccountReplyFraming.field_b;
+              ActiveMusicStream.field_j.field_db = AccountReplyFraming.field_b;
               MatchPointerControl.field_g = true;
               if (IndexedSpriteState.field_n != null) {
                 LobbyTabbedPanel.field_Gb = false;
@@ -140,7 +140,7 @@ final class AccountRequestText {
                   StartupArchiveAndPanelStyle.field_d[var13] = false;
                   var13++;
                 }
-                SpriteDecodeAndDisplaySupport.a(-1, -43, 0, -1, LobbySessionSupport.field_e, -1, ib.field_d, true);
+                SpriteDecodeAndDisplaySupport.a(-1, -43, 0, -1, LobbySessionSupport.field_e, -1, LobbySelectionState.field_d, true);
                 if (!(2 > sk.field_t) &&
                   ScrollableLobbyPane.field_Jb[12]) {
                   MatchPointerControl.field_g = true;
@@ -184,20 +184,20 @@ final class AccountRequestText {
               var9 = var16;
               var9 = var16;
               var9 = var16;
-              var10Lifetime1 = tn.field_j.field_xb.stringWidth(var16) + 3 * tn.field_j.field_xb.charWidth('.');
+              var10Lifetime1 = ActiveMusicStream.field_j.field_xb.stringWidth(var16) + 3 * ActiveMusicStream.field_j.field_xb.charWidth('.');
               if (16 == (DelegatingCanvas.field_c & 48)) {
                 var9 = var16 + ".";
               }
-              tn.field_j.field_fb = 0;
-              tn.field_j.field_z = (-var10Lifetime1 + tn.field_j.field_M) / 2;
+              ActiveMusicStream.field_j.field_fb = 0;
+              ActiveMusicStream.field_j.field_z = (-var10Lifetime1 + ActiveMusicStream.field_j.field_M) / 2;
               if (32 == (48 & DelegatingCanvas.field_c)) {
                 var9 = (String) (var9) + "..";
               }
               if ((DelegatingCanvas.field_c & 48) == 48) {
                 var9 = (String) (var9) + "...";
               }
-              tn.field_j.field_db = (String) (var9);
-              ChessScreenController.field_g.field_db = ue.field_b.toUpperCase();
+              ActiveMusicStream.field_j.field_db = (String) (var9);
+              ChessScreenController.field_g.field_db = LobbyActionPackets.field_b.toUpperCase();
             }
           }
           stackIn_68_0 = ModalDialogHost.field_T;
@@ -213,7 +213,7 @@ final class AccountRequestText {
           stackIn_81_1 = (param3) && (!param0) && (LobbyOverlayState.field_a);
           ((LobbyWidget) (Object) stackIn_80_0).updateRootWidgetInput(stackIn_81_1, (byte) 88);
           LobbySessionSupport.field_f.field_a.processTabSelection((byte) 109);
-          if (null != ib.field_d) {
+          if (null != LobbySelectionState.field_d) {
             if (LobbyAssetsAndRequests.field_d.field_L != 0) {
               SecondaryNodeDequeIterator.a(param1, (byte) -128);
             }
@@ -224,7 +224,7 @@ final class AccountRequestText {
                 QuickChatMenuSupport.a((byte) 72, param1);
               }
             }
-            NameSuggestionsPanel.a(ib.field_d, true, param1, true);
+            NameSuggestionsPanel.a(LobbySelectionState.field_d, true, param1, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

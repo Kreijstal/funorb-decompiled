@@ -66,7 +66,7 @@ final class FullscreenAndMenuSupport {
           }
           stackIn_32_0 = var11;
           while (stackIn_32_0.status == 0) {
-            bc.sleepMillis(10L, (byte) -106);
+            AudioVolumeAndLobbyText.sleepMillis(10L, (byte) -106);
             stackIn_32_0 = var11;
           }
           var7 = (java.awt.Frame) (var11.result);
@@ -132,7 +132,7 @@ final class FullscreenAndMenuSupport {
         try {
           var3_int = -96 % ((-37 - param1) / 60);
           if (!param2) {
-            stackIn_4_0 = sj.field_d.stringWidth(param0);
+            stackIn_4_0 = MarkerSliderRenderer.field_d.stringWidth(param0);
             return stackIn_4_0;
           }
           stackIn_2_0 = MidiPcmStream.field_M.stringWidth(param0);

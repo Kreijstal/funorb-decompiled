@@ -85,11 +85,11 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         try {
           MenuSelectionInput.field_g = param4;
           GrowableIntArray.field_h = param1;
-          lg.field_f = param8;
+          ChatVisibilityAndAccountResultState.field_f = param8;
           LobbyTableRow.field_oc = param6;
-          uj.field_n = param7;
+          ProgressReplyAndPointerSupport.field_n = param7;
           WidgetThemeAndTooltipStyle.field_t = param2;
-          ue.field_e = param3;
+          LobbyActionPackets.field_e = param3;
           AccountRegistrationPanel.field_N = param5;
           IntHashTable.field_c = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           if (param0 != 350) {

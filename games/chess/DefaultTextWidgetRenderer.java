@@ -337,21 +337,21 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
         LobbyContextMenu.pushAndIntersectClip(SoftwareRasterizer.field_c, SoftwareRasterizer.field_h + 640 >> 1, 0, param0 ^ -416228335, -640 + SoftwareRasterizer.field_h >> 1);
         if (MusicVolumeAndChatState.field_e > 0) {
-          if (null != ig.field_h) {
-            ig.field_h.drawOpaque(ByteArrayPoolSupport.field_d.field_mb, 0);
+          if (null != ChessPieceAndFontSupport.field_h) {
+            ChessPieceAndFontSupport.field_h.drawOpaque(ByteArrayPoolSupport.field_d.field_mb, 0);
           }
           stackIn_9_0 = ByteArrayPoolSupport.field_d;
           stackIn_9_1 = false;
           stackIn_10_2 = (param1) && (!ModalDialogHost.field_V);
           ((LobbyWidget) (Object) stackIn_9_0).drawWidgetFromRoot(stackIn_9_1, stackIn_10_2);
-          stackIn_13_0 = rb.field_c;
+          stackIn_13_0 = AccountUiAndPackedDataSupport.field_c;
           stackIn_13_1 = false;
           stackIn_14_2 = (param1) && (!ModalDialogHost.field_V);
           ((LobbyWidget) (Object) stackIn_13_0).drawWidgetFromRoot(stackIn_13_1, stackIn_14_2);
         }
         if (AccountServiceResult.field_c > 0) {
-          if (ig.field_h != null) {
-            ig.field_h.drawOpaque(ModalDialogHost.field_T.field_mb, 0);
+          if (ChessPieceAndFontSupport.field_h != null) {
+            ChessPieceAndFontSupport.field_h.drawOpaque(ModalDialogHost.field_T.field_mb, 0);
           }
           stackIn_36_0 = ModalDialogHost.field_T;
           stackIn_36_1 = false;
@@ -363,8 +363,8 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           ((LobbyWidget) (Object) stackIn_40_0).drawWidgetFromRoot(stackIn_40_1, stackIn_41_2);
         } else {
           if (AccountRequestState.field_c > 0) {
-            if (ig.field_h != null) {
-              ig.field_h.drawOpaque(ModalDialogHost.field_T.field_mb, 0);
+            if (ChessPieceAndFontSupport.field_h != null) {
+              ChessPieceAndFontSupport.field_h.drawOpaque(ModalDialogHost.field_T.field_mb, 0);
             }
             stackIn_23_0 = ModalDialogHost.field_T;
             stackIn_23_1 = false;

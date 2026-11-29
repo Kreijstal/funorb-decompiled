@@ -118,8 +118,8 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param0 = qm.replaceCharacter('_', param0, "", (byte) -51);
-          var3 = i.reverseString(0, param2);
+          param0 = ChessScreenAndThemeSupport.replaceCharacter('_', param0, "", (byte) -51);
+          var3 = LoginProgressAndTextSupport.reverseString(0, param2);
           var4 = 79 / ((param1 + 66) / 51);
           stackIn_5_0 = (-1 != param0.indexOf(param2)) || (-1 != param0.indexOf(var3));
           return stackIn_5_0;

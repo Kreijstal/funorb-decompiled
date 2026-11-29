@@ -64,7 +64,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
                 break;
               }
               var7_ref_String = param0.substring(var6_int + 2, var5);
-              if (!lg.isDecimalInteger((byte) 72, (CharSequence) ((Object) var7_ref_String))) {
+              if (!ChatVisibilityAndAccountResultState.isDecimalInteger((byte) 72, (CharSequence) ((Object) var7_ref_String))) {
                 continue;
               }
               if (var5 >= var3_int) {
@@ -100,7 +100,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
               break;
             }
             var9 = param0.substring(2 + var8Lifetime1, var5Lifetime1);
-            if (!lg.isDecimalInteger((byte) 74, (CharSequence) ((Object) var9))) {
+            if (!ChatVisibilityAndAccountResultState.isDecimalInteger((byte) 74, (CharSequence) ((Object) var9))) {
               continue;
             }
             if (var3_int <= var5Lifetime1) {
@@ -192,12 +192,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param2 = qm.replaceCharacter('_', param2, "", (byte) -51);
+          param2 = ChessScreenAndThemeSupport.replaceCharacter('_', param2, "", (byte) -51);
           if (param1 >= -114) {
             var4 = (String[]) null;
             MatchingFieldValidator.substituteIndexedPlaceholders((String) null, (String[]) null, (byte) -72);
           }
-          var3 = i.reverseString(0, param2);
+          var3 = LoginProgressAndTextSupport.reverseString(0, param2);
           stackIn_7_0 = (param0.indexOf(param2) != -1) || (param0.indexOf(var3) != -1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

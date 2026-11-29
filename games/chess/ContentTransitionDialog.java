@@ -69,7 +69,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           field_bb = (IndexedSprite[]) null;
           return super.advanceDialogAnimation((byte) -52);
         }
-        if (sg.field_f == this.field_lb) {
+        if (ChatTextAndNavigationSupport.field_f == this.field_lb) {
           fieldTemp$0 = this.field_fb + 1;
           this.field_fb = this.field_fb + 1;
           if (fieldTemp$0 == this.field_hb) {
@@ -162,7 +162,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (param0 != 194) {
           return;
         }
-        if (this.field_lb == sg.field_f) {
+        if (this.field_lb == ChatTextAndNavigationSupport.field_f) {
           return;
         }
         this.field_fb = 0;
@@ -257,7 +257,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return;
         }
         try {
-          AchievementNotification.field_n.addFirst((IntrusiveNode) (new tn(param0, param0)), (byte) -57);
+          AchievementNotification.field_n.addFirst((IntrusiveNode) (new ActiveMusicStream(param0, param0)), (byte) -57);
           SavedRasterState.field_s.addChildStream(param0);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "bj.S(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -280,10 +280,10 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             this.field_fb = 0;
             return;
           }
-          if (this.field_lb == sg.field_f) {
+          if (this.field_lb == ChatTextAndNavigationSupport.field_f) {
             return;
           }
-          this.field_lb = sg.field_f;
+          this.field_lb = ChatTextAndNavigationSupport.field_f;
           this.field_fb = 0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

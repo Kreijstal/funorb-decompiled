@@ -93,7 +93,7 @@ final class NodeHashTableIterator implements Iterator {
         }
         if (SingleChildWidgetContainer.field_D == DelegatingCanvas.field_a) {
           DelegatingCanvas.field_a = DropTargetWidgetContainer.field_T;
-          return lg.field_a;
+          return ChatVisibilityAndAccountResultState.field_a;
         }
         if (param0 != 6792) {
           field_b = (String) null;

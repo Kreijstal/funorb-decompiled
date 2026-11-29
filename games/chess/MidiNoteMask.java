@@ -18,7 +18,7 @@ final class MidiNoteMask extends IntrusiveNode {
             MidiNoteMask.resetStaticState(40);
           }
           DisplayMode.field_d = param2;
-          tn.field_m = param1;
+          ActiveMusicStream.field_m = param1;
           IterableNodeHashTable.field_d = param0;
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "td.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
@@ -29,12 +29,12 @@ final class MidiNoteMask extends IntrusiveNode {
         RgbSprite[] var4 = new RgbSprite[9];
         RgbSprite[] var2 = var4;
         if (param0 == -31056) {
-          var4[4] = rd.a(64, param1, 14727);
+          var4[4] = FixedPointAndSpriteSupport.createSolidSquareSprite(64, param1, 14727);
           return var2;
         }
         NineSlicePanelSprites var3 = (NineSlicePanelSprites) null;
         MidiNoteMask.configureMenuFrameAndSpacing((NineSlicePanelSprites) null, -77, -59, -123);
-        var4[4] = rd.a(64, param1, 14727);
+        var4[4] = FixedPointAndSpriteSupport.createSolidSquareSprite(64, param1, 14727);
         return var2;
     }
 

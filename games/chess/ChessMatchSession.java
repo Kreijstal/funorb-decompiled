@@ -38,7 +38,7 @@ final class ChessMatchSession {
     private final void updateBoardOrbitFromPointerDrag(boolean param0) {
         int var3;
         var3 = Chess.field_G;
-        if (2 != wh.field_f) {
+        if (2 != ChatColorAndFrameSupport.field_f) {
           this.field_w = -1;
           this.field_n = -1;
         } else {
@@ -52,17 +52,17 @@ final class ChessMatchSession {
               this.field_t.decreaseCameraYaw(-28628);
               this.field_w = this.field_w - 8;
             }
-            while (this.field_n - rf.field_b < -16) {
+            while (this.field_n - ClientAudioAndRenderSupport.field_b < -16) {
               this.field_t.decreaseCameraTilt(117);
               this.field_n = this.field_n + 8;
             }
-            while (16 < -rf.field_b + this.field_n) {
+            while (16 < -ClientAudioAndRenderSupport.field_b + this.field_n) {
               this.field_t.increaseCameraTilt(-4083);
               this.field_n = this.field_n - 8;
             }
           } else {
             this.field_w = BufferedSocket.field_k;
-            this.field_n = rf.field_b;
+            this.field_n = ClientAudioAndRenderSupport.field_b;
           }
         }
         if (param0) {
@@ -164,9 +164,9 @@ final class ChessMatchSession {
           stackIn_6_2 = array$0;
           stackIn_6_3 = 0;
           if (this.field_C != 0) {
-            stackIn_7_4 = wj.field_e;
+            stackIn_7_4 = WidgetTextLinkRenderer.field_e;
           } else {
-            stackIn_7_4 = lg.field_e;
+            stackIn_7_4 = ChatVisibilityAndAccountResultState.field_e;
           }
           stackIn_6_2[stackIn_6_3] = stackIn_7_4;
           var11 = MatchingFieldValidator.substituteIndexedPlaceholders(stackIn_6_0, stackIn_6_1, (byte) -92);
@@ -350,7 +350,7 @@ final class ChessMatchSession {
         var9 = var4;
         var10 = 218;
         for (var12 = this.field_t.field_g.length - 1; var12 >= 0; var12--) {
-          if (rn.field_b == 0) {
+          if (AccountOverlayLayout.field_b == 0) {
             var27 = QuickChatPhraseCache.field_d[0][this.field_t.field_g[var12]];
             var27.draw(var9, var10);
             var9 = var9 + var27.field_w / 3;
@@ -370,7 +370,7 @@ final class ChessMatchSession {
         }
         for (var12Lifetime1 = -1 + this.field_t.field_i.length; 0 <= var12Lifetime1; var12Lifetime1--) {
           boolean decompiledFrameRemainder0 = true;
-          if (0 == rn.field_b) {
+          if (0 == AccountOverlayLayout.field_b) {
             var29 = QuickChatPhraseCache.field_d[1][this.field_t.field_i[var12Lifetime1]];
             var29.draw(var7, var8);
             var7 = var7 + var29.field_w / 3;
@@ -407,9 +407,9 @@ final class ChessMatchSession {
             SoftwareRasterizer.fillRoundedRectangleAlpha(var16, var18_int, var17 - var16, -var18_int + var19, 3, 2105376, 128);
             SoftwareRasterizer.saveClip(this.field_F);
             SoftwareRasterizer.setClip(0, 0, 640, var18_int);
-            var20 = -2 + rf.field_d.field_i;
-            var22 = -2 + rf.field_d.field_k;
-            var21 = rf.field_d.field_m.field_v + 4;
+            var20 = -2 + ClientAudioAndRenderSupport.field_d.field_i;
+            var22 = -2 + ClientAudioAndRenderSupport.field_d.field_k;
+            var21 = ClientAudioAndRenderSupport.field_d.field_m.field_v + 4;
             var23 = 4 + (SpriteDecodeAndDisplaySupport.field_b.field_k + SpriteDecodeAndDisplaySupport.field_b.field_m.field_u);
             var23 = var23 - (2 + var22);
             SoftwareRasterizer.fillRoundedRectangleAlpha(var20, var22, var21, var23, 3, 2105376, 128);
@@ -418,10 +418,10 @@ final class ChessMatchSession {
             SoftwareRasterizer.restoreClip(this.field_F);
             EmailFormatValidator.field_n.drawSpriteButton(true);
             IndexedSpriteState.field_g.drawSpriteButton(true);
-            rf.field_d.drawSpriteButton(true);
+            ClientAudioAndRenderSupport.field_d.drawSpriteButton(true);
             SpriteDecodeAndDisplaySupport.field_b.drawSpriteButton(true);
           }
-          wc.field_s.drawButtonForPointerState((byte) 66);
+          TextFieldFrameRenderer.field_s.drawButtonForPointerState((byte) 66);
           stackIn_59_0 = (this.field_b) ? 40 : 20;
           var16Lifetime2 = stackIn_59_0;
           var17Lifetime2 = 150 + var16Lifetime2;
@@ -433,7 +433,7 @@ final class ChessMatchSession {
           if (this.field_t.isKingInCheck(4096, param0 + 217)) {
             SoftwareRasterizer.fillRoundedRectangleAlpha(548, var17Lifetime2, 89, 50, 9, 16777215, 128);
             SoftwareRasterizer.drawRoundedRectangleOutline(548, var17Lifetime2, 89, 50, 9, 16777215);
-            WeightedLruCache.field_j.drawParagraphAlpha(sj.field_c, 548, var17Lifetime2, 89, 50, 0, 16777215, var15, 1, 1, WeightedLruCache.field_j.field_C);
+            WeightedLruCache.field_j.drawParagraphAlpha(MarkerSliderRenderer.field_c, 548, var17Lifetime2, 89, 50, 0, 16777215, var15, 1, 1, WeightedLruCache.field_j.field_C);
           }
           if (!this.field_b) {
             if (this.field_B.field_l != 0) {
@@ -441,9 +441,9 @@ final class ChessMatchSession {
             } else {
               var18 = AccountNameCheck.field_e;
             }
-            SoftwareRasterizer.fillRoundedRectangleAlpha(548, -jj.field_b.field_C + 150, 89, var16Lifetime2, 9, var13, 128);
-            SoftwareRasterizer.drawRoundedRectangleOutline(548, -jj.field_b.field_C + 150, 89, var16Lifetime2, 9, var13);
-            jj.field_b.drawCentredAlpha(var18, 592, 152, var14, var13, var15);
+            SoftwareRasterizer.fillRoundedRectangleAlpha(548, -ClientOverlayAndReplySupport.field_b.field_C + 150, 89, var16Lifetime2, 9, var13, 128);
+            SoftwareRasterizer.drawRoundedRectangleOutline(548, -ClientOverlayAndReplySupport.field_b.field_C + 150, 89, var16Lifetime2, 9, var13);
+            ClientOverlayAndReplySupport.field_b.drawCentredAlpha(var18, 592, 152, var14, var13, var15);
           } else {
             if (0 <= this.field_B.field_l) {
               var19_ref_c = WeightedLruCache.field_k;
@@ -451,8 +451,8 @@ final class ChessMatchSession {
               var30 = MatchingFieldValidator.substituteIndexedPlaceholders(ChatAndFontSupport.field_f, new String[]{var20_ref_String}, (byte) -43);
               var18 = var30;
               var18 = var30;
-              SoftwareRasterizer.fillRoundedRectangleAlpha(548, -jj.field_b.field_C + 150, 89, var16Lifetime2, 9, var13, 128);
-              SoftwareRasterizer.drawRoundedRectangleOutline(548, -jj.field_b.field_C + 150, 89, var16Lifetime2, 9, var13);
+              SoftwareRasterizer.fillRoundedRectangleAlpha(548, -ClientOverlayAndReplySupport.field_b.field_C + 150, 89, var16Lifetime2, 9, var13, 128);
+              SoftwareRasterizer.drawRoundedRectangleOutline(548, -ClientOverlayAndReplySupport.field_b.field_C + 150, 89, var16Lifetime2, 9, var13);
               ((BitmapFont) ((Object) var19_ref_c)).drawParagraphAlpha(var30, 549, 150 - ((BitmapFont) ((Object) var19_ref_c)).field_C, 87, var16Lifetime2, var14, -1, var15, 1, 1, ((BitmapFont) ((Object) var19_ref_c)).field_C);
             }
           }
@@ -488,7 +488,7 @@ final class ChessMatchSession {
         var17Lifetime1 = var16Lifetime1 + 4;
         SoftwareRasterizer.fillRoundedRectangleAlpha(548, var16Lifetime1, 89, 50, 8, 65793, 64);
         SoftwareRasterizer.fillRoundedRectangleAlpha(552, var17Lifetime1, 81, 42, 8, 65793, 128);
-        jj.field_b.drawParagraph(ViewportSizingController.field_k, 552, var17Lifetime1, 81, 42, 16777215, -1, 1, 1, jj.field_b.field_C);
+        ClientOverlayAndReplySupport.field_b.drawParagraph(ViewportSizingController.field_k, 552, var17Lifetime1, 81, 42, 16777215, -1, 1, 1, ClientOverlayAndReplySupport.field_b.field_C);
         if (var3 != 0) {
           AudioAndLogoMaterialSupport.field_g.bindAsRenderTarget();
           if (this.isMatchResultTransitionActive(param0 + 131)) {
@@ -727,7 +727,7 @@ final class ChessMatchSession {
             }
           }
           IntHashTable.field_b.field_q = IntHashTable.field_b.field_q.toUpperCase();
-          var3 = 10 + jj.field_b.stringWidth(IntHashTable.field_b.field_q);
+          var3 = 10 + ClientOverlayAndReplySupport.field_b.stringWidth(IntHashTable.field_b.field_q);
           var4 = -IntHashTable.field_b.field_c + 108;
           if (var3 < var4) {
             IntHashTable.field_b.field_l = var4;
@@ -779,7 +779,7 @@ final class ChessMatchSession {
           if (IndexedSpriteState.field_g.field_d) {
             this.field_t.decreaseCameraYaw(-28628);
           }
-          if (rf.field_d.field_d) {
+          if (ClientAudioAndRenderSupport.field_d.field_d) {
             this.field_t.decreaseCameraTilt(91);
           }
           if (SpriteDecodeAndDisplaySupport.field_b.field_d) {
@@ -788,13 +788,13 @@ final class ChessMatchSession {
         }
         if (-2 != this.field_B.field_f) {
         } else {
-          if (!wc.field_s.field_d) {
+          if (!TextFieldFrameRenderer.field_s.field_d) {
           } else {
             if (this.field_g) {
               this.field_t.saveCameraOrbit(1);
-              wc.field_s.field_q = NodeHashTableIterator.field_f;
+              TextFieldFrameRenderer.field_s.field_q = NodeHashTableIterator.field_f;
             } else {
-              wc.field_s.field_q = vh.field_f;
+              TextFieldFrameRenderer.field_s.field_q = LobbyOutputAndQuickChatSupport.field_f;
             }
             this.field_g = !this.field_g ? true : false;
             this.field_y = true;
@@ -857,7 +857,7 @@ final class ChessMatchSession {
         } else {
           this.drawMatchStatusPanels((byte) -106);
         }
-        var6 = jj.field_b.field_C + (2 + jj.field_b.field_t);
+        var6 = ClientOverlayAndReplySupport.field_b.field_C + (2 + ClientOverlayAndReplySupport.field_b.field_t);
         var7 = var6 / 2;
         for (var8 = 0; var8 < this.field_B.field_h; var8++) {
           regionExit1: {
@@ -869,7 +869,7 @@ final class ChessMatchSession {
                 if (0 == (this.field_B.field_m & 1 << var8)) {
                   break regionExit1;
                 }
-                var9 = ue.field_a;
+                var9 = LobbyActionPackets.field_a;
               } else {
                 var9 = WidgetThemeAndTooltipStyle.field_i;
               }
@@ -887,7 +887,7 @@ final class ChessMatchSession {
                   }
                 } else {
                   if ((this.field_B.field_e & 1 << var8) != 0) {
-                    var9 = MatchingFieldValidator.substituteIndexedPlaceholders(ig.field_a, new String[]{var20}, (byte) -71);
+                    var9 = MatchingFieldValidator.substituteIndexedPlaceholders(ChessPieceAndFontSupport.field_a, new String[]{var20}, (byte) -71);
                   } else {
                     if (this.field_B.field_d) {
                       break regionExit1;
@@ -960,17 +960,17 @@ final class ChessMatchSession {
           }
         }
         if (!DefaultTextWidgetRenderer.field_h) {
-          PasswordLoginCredentials.field_d.field_i = wc.field_s.field_i - (-wc.field_s.field_l + PasswordLoginCredentials.field_d.field_l);
+          PasswordLoginCredentials.field_d.field_i = TextFieldFrameRenderer.field_s.field_i - (-TextFieldFrameRenderer.field_s.field_l + PasswordLoginCredentials.field_d.field_l);
           PasswordLoginCredentials.field_d.field_k = IntHashTable.field_b.field_k;
           if (PasswordLoginCredentials.field_d.field_q == null) {
-            rf.applyMatchButtonStyle(-124);
+            ClientAudioAndRenderSupport.applyMatchButtonStyle(-124);
           }
           WhirlpoolHasher.applyMatchButtonStyle(PasswordLoginCredentials.field_d, param0 - 16777215);
           PasswordLoginCredentials.field_d.drawButtonForPointerState((byte) 126);
         }
         if (sk.field_t >= 2 &&
           ByteArrayPoolSupport.field_c) {
-          jj.field_b.drawString("FPS: " + ie.field_a, 0, jj.field_b.field_q, 1, -1);
+          ClientOverlayAndReplySupport.field_b.drawString("FPS: " + LobbyAndLogoSupport.field_a, 0, ClientOverlayAndReplySupport.field_b.field_q, 1, -1);
         }
     }
 
@@ -982,11 +982,11 @@ final class ChessMatchSession {
           return;
         }
         int var4 = 1 << param1;
-        if ((wc.field_w & var4) != 0) {
+        if ((TextFieldFrameRenderer.field_w & var4) != 0) {
           return;
         }
         ChatAndSpriteState.field_b = ChatAndSpriteState.field_b | var4;
-        wc.field_w = wc.field_w | var4;
+        TextFieldFrameRenderer.field_w = TextFieldFrameRenderer.field_w | var4;
         IndexedSpriteState.field_l.addFirst((IntrusiveNode) (new AchievementNotification(param1)), (byte) 98);
         WidgetThemeAndTooltipStyle.field_e.addFirst((IntrusiveNode) (new ChessAchievementSubmission(param1, param2, this.field_D, this.field_E, this.field_j, this.field_r)), (byte) 98);
     }
@@ -1051,9 +1051,9 @@ final class ChessMatchSession {
         if (param1) {
           EmailFormatValidator.field_n.updateSpriteButtonInput(125);
           IndexedSpriteState.field_g.updateSpriteButtonInput(-108);
-          rf.field_d.updateSpriteButtonInput(-88);
+          ClientAudioAndRenderSupport.field_d.updateSpriteButtonInput(-88);
           SpriteDecodeAndDisplaySupport.field_b.updateSpriteButtonInput(87);
-          wc.field_s.updateButtonClickState((byte) -95);
+          TextFieldFrameRenderer.field_s.updateButtonClickState((byte) -95);
           this.processBoardOrbitControls((byte) -126);
           this.updateBoardOrbitFromPointerDrag(false);
           if (this.field_y) {
@@ -1075,7 +1075,7 @@ final class ChessMatchSession {
             }
           }
           if (!AccountAndLobbyOverlaySupport.isLobbyOverlayActive((byte) 113) &&
-            th.field_d == 1) {
+            QuickChatCacheSupport.field_d == 1) {
             this.field_o = this.field_o ^ 5 << this.field_x;
             this.field_E = this.field_E - StartupProgressSupport.field_f;
             this.field_j = this.field_j + StartupProgressSupport.field_f;
@@ -1194,13 +1194,13 @@ final class ChessMatchSession {
           stackIn_10_0 = (DefaultTextWidgetRenderer.field_h) ? 400 : 0;
           SettingsTextAndOverlayState.field_a = stackIn_10_0;
           this.field_w = -1;
-          wc.field_s = new RoundedTextButton(552, 10, 81, 24, vh.field_f);
-          WhirlpoolHasher.applyMatchButtonStyle(wc.field_s, 0);
-          EmailFormatValidator.field_n = new SpriteStateButton(554, 62, ng.field_b, ContactRosterAndTextSupport.field_d, (RgbSprite) null, false, true);
-          IndexedSpriteState.field_g = new SpriteStateButton(606, 62, tb.field_c, ProgressMessageDialog.field_rb, (RgbSprite) null, false, true);
-          rf.field_d = new SpriteStateButton(580, 37, FrameAndChatAssets.field_d, WhirlpoolHasher.field_e, (RgbSprite) null, false, true);
+          TextFieldFrameRenderer.field_s = new RoundedTextButton(552, 10, 81, 24, LobbyOutputAndQuickChatSupport.field_f);
+          WhirlpoolHasher.applyMatchButtonStyle(TextFieldFrameRenderer.field_s, 0);
+          EmailFormatValidator.field_n = new SpriteStateButton(554, 62, PlayerReportPacketSupport.field_b, ContactRosterAndTextSupport.field_d, (RgbSprite) null, false, true);
+          IndexedSpriteState.field_g = new SpriteStateButton(606, 62, ConnectionStageAndAccountUiSupport.field_c, ProgressMessageDialog.field_rb, (RgbSprite) null, false, true);
+          ClientAudioAndRenderSupport.field_d = new SpriteStateButton(580, 37, FrameAndChatAssets.field_d, WhirlpoolHasher.field_e, (RgbSprite) null, false, true);
           SpriteDecodeAndDisplaySupport.field_b = new SpriteStateButton(580, 89, SingleChildWidgetContainer.field_G, ProgressMessageDialog.field_xb, (RgbSprite) null, false, true);
-          ScrollableLobbyPanel.field_Fb = new wg(100, 100, 108, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], QuickChatPhraseDefinition.field_t, (RgbSprite) null);
+          ScrollableLobbyPanel.field_Fb = new HorizontalSpriteSlider(100, 100, 108, ContentTransitionDialog.field_bb[0], ChatColorAndFrameSupport.field_c, ContentTransitionDialog.field_bb[1], QuickChatPhraseDefinition.field_t, (RgbSprite) null);
           this.field_a = param3;
           this.field_C = param4;
           stackIn_13_1 = (param0);

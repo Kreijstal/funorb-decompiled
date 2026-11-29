@@ -237,7 +237,7 @@ final class ChessScreenTransitionSupport {
           ChessScreenTransitionSupport.a((BitPacketBuffer) null, (byte) -114);
         }
         if (ReportPlayerPanel.field_Mb != null) {
-          sj.drawLobbyTooltip(ReportPlayerPanel.field_Mb, (byte) 85);
+          MarkerSliderRenderer.drawLobbyTooltip(ReportPlayerPanel.field_Mb, (byte) 85);
         }
         if (null != LobbyMenuAndLeaderboardState.field_d) {
           LobbyMenuAndLeaderboardState.field_d.drawContextMenuOverlay(-65, param1);
@@ -269,7 +269,7 @@ final class ChessScreenTransitionSupport {
         if (UiWidget.field_o) {
           VertexNormalAccumulator.field_e = null;
           WidgetThemeAndTooltipStyle.field_e = new IntrusiveDeque();
-          wc.field_w = 0;
+          TextFieldFrameRenderer.field_w = 0;
           UiWidget.field_o = false;
           ChatAndSpriteState.field_b = 0;
         }

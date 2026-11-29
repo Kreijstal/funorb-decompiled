@@ -202,7 +202,7 @@ final class AccountAndContactSupport {
           }
           if (LobbyMenuAndLeaderboardState.field_c.isNameCheckComplete((byte) 108) &&
             !param1.equals(LobbyMenuAndLeaderboardState.field_c.getCheckedAccountName((byte) -91))) {
-            LobbyMenuAndLeaderboardState.field_c = la.createAccountNameCheck(true, param1);
+            LobbyMenuAndLeaderboardState.field_c = AccountAndClientServiceSupport.createAccountNameCheck(true, param1);
           }
           stackIn_7_0 = LobbyMenuAndLeaderboardState.field_c;
           return stackIn_7_0;

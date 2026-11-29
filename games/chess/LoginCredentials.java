@@ -48,7 +48,7 @@ abstract class LoginCredentials {
         try {
           var5_int = param1.getGroupIdByName(param4, param0 ^ param0);
           var6 = param1.getFileIdByName(param2, param0 + 7, var5_int);
-          stackIn_1_0 = ig.loadBitmapFontById(var6, param3, -122, var5_int, param1);
+          stackIn_1_0 = ChessPieceAndFontSupport.loadBitmapFontById(var6, param3, -122, var5_int, param1);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -108,23 +108,23 @@ abstract class LoginCredentials {
           ArchiveLoadingProgress.field_c = new LobbyWidget(0L, (LobbyWidget) null);
           if (param1 == null) {
             var10 = (Throwable) null;
-            fg.reportClientError((Throwable) null, (byte) -77, "QC1");
+            ClientErrorAndIgnoreListSupport.reportClientError((Throwable) null, (byte) -77, "QC1");
             return;
           }
           param1.field_f = 0;
           param1.field_k = false;
           ChessMatchStatsSubmission.field_u = new QuickChatCategoryCache(var3_int, param1, param1);
-          ProxyAuthenticationRequiredException.field_b = new QuickChatPhraseCache(var3_int, param1, param1, new th());
+          ProxyAuthenticationRequiredException.field_b = new QuickChatPhraseCache(var3_int, param1, param1, new QuickChatCacheSupport());
           var4 = PacketBuffer.a(param2 - 1529624);
           if (var4 == null) {
             var11 = (Throwable) null;
-            fg.reportClientError((Throwable) null, (byte) -77, "QC2");
+            ClientErrorAndIgnoreListSupport.reportClientError((Throwable) null, (byte) -77, "QC2");
             return;
           }
           LobbyContextMenuController.setUnknownQuickChatPhrase(121, var4);
           var12 = (BitmapFont) null;
           AwtRasterBuffer.field_g = AccountServiceResult.createStyledLobbyLabel(1513239, 65793, 2245737, 65793, 0, 5138823, (BitmapFont) null, 4020342, 65793, (byte) 116, param2, 8947848, 1127256);
-          wk.field_c = AccountServiceResult.createStyledLobbyLabel(0, 0, 0, 0, 16764006, 0, param0, 0, 0, (byte) -95, 0, 0, 0);
+          NamedSpriteAndAccountUiSupport.field_c = AccountServiceResult.createStyledLobbyLabel(0, 0, 0, 0, 16764006, 0, param0, 0, 0, (byte) -95, 0, 0, 0);
           AccountAndContactSupport.field_d = AccountServiceResult.createStyledLobbyLabel(0, 0, 0, 0, 16777215, 0, param0, 0, 0, (byte) -28, 0, 0, 0);
           var5 = SoftwareRasterizer.field_h;
           var6 = SoftwareRasterizer.field_c;
@@ -135,7 +135,7 @@ abstract class LoginCredentials {
             SoftwareRasterizer.drawVerticalLine(var8, var8 + 1, 14 - (var8 << 1), 16777215);
           }
           SoftwareRasterizer.setRasterBuffer(var16, var5, var6);
-          ng.field_c = KeyboardInputHandler.buildQuickChatCategoryMenu((byte) 88, AwtRasterBuffer.field_g, AccountAndContactSupport.field_d, wk.field_c, var4);
+          PlayerReportPacketSupport.field_c = KeyboardInputHandler.buildQuickChatCategoryMenu((byte) 88, AwtRasterBuffer.field_g, AccountAndContactSupport.field_d, NamedSpriteAndAccountUiSupport.field_c, var4);
           ArchiveLoadingProgress.field_c.field_I = new IntrusiveDeque();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

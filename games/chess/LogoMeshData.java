@@ -119,7 +119,7 @@ final class LogoMeshData {
           if (LobbyScrollbar.field_Rb != null) {
             LobbyContextMenu.layoutLobbyInterface(127, false);
           } else {
-            if (ib.field_d != null) {
+            if (LobbySelectionState.field_d != null) {
               LobbyContextMenu.layoutLobbyInterface(122, true);
             } else {
               DialogMessagePane.g((byte) -127);
@@ -136,10 +136,10 @@ final class LogoMeshData {
           field_m = (String[]) null;
         }
         if (MusicVolumeAndChatState.field_e > 0) {
-          tb.a(param7, param2, param5, (byte) -120);
+          ConnectionStageAndAccountUiSupport.updateAccountOverlayInput(param7, param2, param5, (byte) -120);
         }
-        tn.field_j.field_fb = 1;
-        tn.field_j.field_z = ic.field_c.field_z;
+        ActiveMusicStream.field_j.field_fb = 1;
+        ActiveMusicStream.field_j.field_z = LobbyFrameAndArchiveSupport.field_c.field_z;
         if (AccountServiceResult.field_c > 0) {
           AccountRequestText.updateLobbyTabsAndTableActions(param2, param7, (byte) -84, param5);
         }
@@ -149,12 +149,12 @@ final class LogoMeshData {
         if (LobbyOverlayState.field_a &&
           LobbyScrollbar.field_Rb.field_hc <= LobbyScrollbar.field_Rb.field_Xb) {
           ArrayWidgetContainer.field_G.field_tb = false;
-          ib.field_c.field_Jb.field_db = ChessMoveRecord.field_b;
-          ModalDialogHost.a(ib.field_c.field_Kb, -128);
+          LobbySelectionState.field_c.field_Jb.field_db = ChessMoveRecord.field_b;
+          ModalDialogHost.a(LobbySelectionState.field_c.field_Kb, -128);
         } else {
-          ib.field_c.field_Jb.field_db = null;
+          LobbySelectionState.field_c.field_Jb.field_db = null;
           ArrayWidgetContainer.field_G.field_tb = true;
-          DisplayNameSelectionPanel.a(21487, ib.field_c, param9, param7, param3);
+          DisplayNameSelectionPanel.a(21487, LobbySelectionState.field_c, param9, param7, param3);
         }
         FieldValidationResult.updateLobbyGameRows(param7, param4, param9, (byte) -68, param0, param3, param8);
         DisplayNameSelectionPanel.a(param1 + 21485, RichTextWidget.field_S, param9, param7, param3);

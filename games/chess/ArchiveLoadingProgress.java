@@ -27,9 +27,9 @@ final class ArchiveLoadingProgress {
         Object var4Lifetime2;
         try {
           var3 = null;
-          if (null != wg.field_p &&
-            !wg.field_p.equals(param1.getParameter("settings"))) {
-            var3 = wg.field_p;
+          if (null != HorizontalSpriteSlider.field_p &&
+            !HorizontalSpriteSlider.field_p.equals(param1.getParameter("settings"))) {
+            var3 = HorizontalSpriteSlider.field_p;
             var4 = var3;
             var4Lifetime2 = var3;
           }
@@ -212,7 +212,7 @@ final class ArchiveLoadingProgress {
             return;
           }
           MidiPcmStream.field_M = param15;
-          sj.field_d = param2;
+          MarkerSliderRenderer.field_d = param2;
           ByteArrayPoolSupport.setSharedMenuLineMetrics(param13, param3, param5, param9, (byte) 66);
           LobbyPlayerRow.a(param19, (byte) -87, param7, param10);
           BoundedRandomAccessFile.configureNoticeChoiceFrames(param4, param12, param1, param8, param11, 4);

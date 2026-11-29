@@ -64,7 +64,7 @@ final class ClientClockAndDisplaySupport {
           }
           var9 = param1.requestDisplayModes(param0 - 624985114);
           while (var9.status == 0) {
-            bc.sleepMillis(10L, (byte) 95);
+            AudioVolumeAndLobbyText.sleepMillis(10L, (byte) 95);
           }
           if (var9.status == 2) {
             stackIn_10_0 = new DisplayMode[]{};

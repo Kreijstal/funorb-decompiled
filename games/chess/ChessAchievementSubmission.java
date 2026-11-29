@@ -81,7 +81,7 @@ final class ChessAchievementSubmission extends IntrusiveNode {
             var5.field_G = GrowableIntArray.readPackedShortArray(var5.field_G, 16, param0, 107);
           }
           if (LobbyPlayerRow.readBooleanBit(param1, param0)) {
-            var5.field_y = rb.readPackedByteArray(var5.field_y, (byte) -105, param0, 16);
+            var5.field_y = AccountUiAndPackedDataSupport.readPackedByteArray(var5.field_y, (byte) -105, param0, 16);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_y.length; var7++) {
               if ((255 & var5.field_y[var7]) > var6) {

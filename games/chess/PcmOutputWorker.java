@@ -98,7 +98,7 @@ final class PcmOutputWorker implements Runnable {
                   var2.serviceOutput();
                 }
               }
-              bc.sleepMillis(10L, (byte) -121);
+              AudioVolumeAndLobbyText.sleepMillis(10L, (byte) -121);
               var5 = (Object) null;
               ChessMatchStatsSubmission.postAwtWakeupEvent(this.field_b, (byte) -37, (Object) null);
             }
@@ -107,7 +107,7 @@ final class PcmOutputWorker implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (Exception) (Object) decompiledCaughtException;
             var6 = (String) null;
-            fg.reportClientError((Throwable) ((Object) var1), (byte) -77, (String) null);
+            ClientErrorAndIgnoreListSupport.reportClientError((Throwable) ((Object) var1), (byte) -77, (String) null);
             decompiledRegionSelector0 = 1;
           }
           if (decompiledRegionSelector0 == 0) {

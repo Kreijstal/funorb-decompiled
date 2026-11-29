@@ -48,7 +48,7 @@ final class WidgetThemeAndTooltipStyle {
         StatefulWidgetRenderer var6 = null;
         StatefulWidgetRenderer var7 = null;
         FramedTextWidgetRenderer discarded$0 = null;
-        sj discarded$1 = null;
+        MarkerSliderRenderer discarded$1 = null;
         StatefulWidgetRenderer var8 = null;
         RgbSprite[] var9 = null;
         RgbSprite[] var10 = null;
@@ -99,7 +99,7 @@ final class WidgetThemeAndTooltipStyle {
           var7.createStateAppearance(81, 1).setFrameSprites((byte) 86, MidiNoteMask.a(-31056, 11184810)).setTextColor(2236962, false);
           this.field_k = (WidgetRenderer) ((Object) new CheckboxWidgetRenderer(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new FramedTextWidgetRenderer(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new sj(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          discarded$1 = new MarkerSliderRenderer(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetRenderer();
           var17.copyStyleTo(var8, -1053);
           var8.createStateAppearance(110, 0).setFrameSprites((byte) 84, PasswordFieldRenderer.createBorderedFrameSprites(15658734, param1 ^ 7829366, 10066329, 7829367)).setTextColor(1118481, false).setTextShadowColor(-1, (byte) -82);
@@ -231,14 +231,14 @@ final class WidgetThemeAndTooltipStyle {
               var13 = var9 / var8;
               var12 = var8 + (var9 % var8 + var13 - 1) / var13 * 2;
             }
-            if (null == sj.field_e) {
-              sj.field_e = new String[16];
+            if (null == MarkerSliderRenderer.field_e) {
+              MarkerSliderRenderer.field_e = new String[16];
             }
-            var11Lifetime1 = this.field_h.wrapText(param0, new int[]{var12}, sj.field_e);
+            var11Lifetime1 = this.field_h.wrapText(param0, new int[]{var12}, MarkerSliderRenderer.field_e);
             var9 = 0;
             var10 = var10 + (-1 + var11Lifetime1) * var7;
             for (var13Lifetime2 = 0; var13Lifetime2 < var11Lifetime1; var13Lifetime2++) {
-              var14 = this.field_h.stringWidth(sj.field_e[var13Lifetime2]);
+              var14 = this.field_h.stringWidth(MarkerSliderRenderer.field_e[var13Lifetime2]);
               if (var9 < var14) {
                 var9 = var14;
               }

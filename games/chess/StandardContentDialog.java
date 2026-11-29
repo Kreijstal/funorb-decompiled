@@ -78,7 +78,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           if (-1 == ChessAchievementSubmission.field_k &&
             QuickChatCategoryCache.field_c == -1) {
             ChessAchievementSubmission.field_k = BufferedSocket.field_k;
-            QuickChatCategoryCache.field_c = rf.field_b;
+            QuickChatCategoryCache.field_c = ClientAudioAndRenderSupport.field_b;
           }
           LobbyWidgetNode.field_u = LobbyWidgetNode.field_u + 1;
           if (!param1) {
@@ -94,7 +94,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           if (decompiledFrameRemainder0) {
             if (!ChessBoardState.field_e) {
               if (LobbyWidgetNode.field_u >= FrameAndChatAssets.field_f) {
-                stackIn_19_0 = (LobbyWidgetNode.field_u < sj.field_n + FrameAndChatAssets.field_f) ? 1 : 0;
+                stackIn_19_0 = (LobbyWidgetNode.field_u < MarkerSliderRenderer.field_n + FrameAndChatAssets.field_f) ? 1 : 0;
               } else {
                 stackIn_19_0 = 0;
               }

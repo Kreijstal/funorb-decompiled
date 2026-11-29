@@ -26,7 +26,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               return;
             }
             if (MatchingFieldValidator.field_p.field_B.field_c != 0) {
-              ModalDialogHost.field_R[36] = ig.field_e;
+              ModalDialogHost.field_R[36] = ChessPieceAndFontSupport.field_e;
               return;
             }
             if ((MatchingFieldValidator.field_p.field_A | 1 << MatchingFieldValidator.field_p.field_a) == -1 + (1 << MatchingFieldValidator.field_p.field_B.field_h)) {
@@ -45,10 +45,10 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return;
           }
           if ((1 << MatchingFieldValidator.field_p.field_B.field_h) - 1 == (MatchingFieldValidator.field_p.field_A | 1 << MatchingFieldValidator.field_p.field_a)) {
-            ModalDialogHost.field_R[36] = vh.field_h;
+            ModalDialogHost.field_R[36] = LobbyOutputAndQuickChatSupport.field_h;
             return;
           }
-          ModalDialogHost.field_R[36] = od.field_U;
+          ModalDialogHost.field_R[36] = WhirlpoolAndBrowserSupport.field_U;
           return;
         }
         ConfirmedEmailAvailabilityValidator.clearStaticReferences(false);
@@ -58,7 +58,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return;
           }
           if (MatchingFieldValidator.field_p.field_B.field_c != 0) {
-            ModalDialogHost.field_R[36] = ig.field_e;
+            ModalDialogHost.field_R[36] = ChessPieceAndFontSupport.field_e;
             return;
           }
           if ((MatchingFieldValidator.field_p.field_A | 1 << MatchingFieldValidator.field_p.field_a) == -1 + (1 << MatchingFieldValidator.field_p.field_B.field_h)) {
@@ -77,10 +77,10 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           return;
         }
         if ((1 << MatchingFieldValidator.field_p.field_B.field_h) - 1 == (MatchingFieldValidator.field_p.field_A | 1 << MatchingFieldValidator.field_p.field_a)) {
-          ModalDialogHost.field_R[36] = vh.field_h;
+          ModalDialogHost.field_R[36] = LobbyOutputAndQuickChatSupport.field_h;
           return;
         }
-        ModalDialogHost.field_R[36] = od.field_U;
+        ModalDialogHost.field_R[36] = WhirlpoolAndBrowserSupport.field_U;
     }
 
     final static void h(int param0) {
@@ -90,7 +90,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         if (!DualLinkDeque.field_b) {
           throw new IllegalStateException();
         }
-        vh.field_e = true;
+        LobbyOutputAndQuickChatSupport.field_e = true;
         AccountCheckboxRenderer.openLoginDialogWithBackButton(true, -125);
         StripedProgressWidget.field_Q = 0;
     }
@@ -115,7 +115,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           if (this.getValidationStatus((byte) -117, param0) != AsyncUrlDownload.field_b) {
-            stackIn_10_0 = ie.field_c;
+            stackIn_10_0 = LobbyAndLogoSupport.field_c;
             return stackIn_10_0;
           }
           stackIn_8_0 = WeightedLruCache.field_h;

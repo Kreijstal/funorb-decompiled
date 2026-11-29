@@ -10,12 +10,12 @@ final class ChessBoardAndInterfaceAssets {
 
     final static int[] buildRotationTransform(int param0, int param1, int param2) {
         int var3 = GzipInflater.sampleFixedPointSine(param1 ^ -105, param0);
-        int var4 = rf.a(param0, 255);
+        int var4 = ClientAudioAndRenderSupport.sampleFixedPointCosine(param0, 255);
         int var5 = GzipInflater.sampleFixedPointSine(110, param2);
         if (param1 != -1) {
           ChessBoardAndInterfaceAssets.clearStaticReferences(44);
         }
-        int var6 = rf.a(param2, 255);
+        int var6 = ClientAudioAndRenderSupport.sampleFixedPointCosine(param2, 255);
         int var7 = (int)((long)var5 * (long)var3 >> 16);
         int var8 = (int)((long)var6 * (long)var3 >> 16);
         int var9 = (int)((long)var4 * (long)var5 >> 16);

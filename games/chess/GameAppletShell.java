@@ -120,8 +120,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (BitPacketBuffer.field_w == this &&
             !ChessMenuAndNotationSupport.field_a) {
-            od.field_W = true;
-            if (om.field_l &&
+            WhirlpoolAndBrowserSupport.field_W = true;
+            if (HighscoreAndSpriteSupport.field_l &&
               ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2) - GzipInflater.field_g > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
@@ -159,7 +159,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         try {
           SpriteDecodeAndDisplaySupport.field_f = true;
-          od.field_W = true;
+          WhirlpoolAndBrowserSupport.field_W = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -319,7 +319,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           var2 = GameConnectionStage.field_h;
           var3 = var2.readUnsignedByte(-118);
           stackIn_5_0 = ((128 & var3) != 0);
-          ue.field_c = stackIn_5_0;
+          LobbyActionPackets.field_c = stackIn_5_0;
           GameConnectionStage.field_b = var3 & 127;
           TextLineMetrics.field_a = var2.readUnsignedByte(-118);
           EmailSyntaxResult.field_e = var2.readLong((byte) 115);
@@ -338,11 +338,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           var4 = stackIn_15_0;
           MusicVolumeAndChatState.field_a = var2.readString(param0 + param0);
           if (var4 == 0) {
-            oh.field_e = MusicVolumeAndChatState.field_a;
+            LobbyActionAndArchiveSupport.field_e = MusicVolumeAndChatState.field_a;
           }
           if (var4 != 0 ||
             var7 != 0) {
-            oh.field_e = var2.readString(0);
+            LobbyActionAndArchiveSupport.field_e = var2.readString(0);
           }
           if (1 != GameConnectionStage.field_b &&
             GameConnectionStage.field_b != 4) {
@@ -366,7 +366,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             try {
               var6 = ProxyAuthenticationRequiredException.field_b.getQuickChatPhraseDefinition((byte) 79, var5);
               HuffmanCodec.field_g = var6.getPhrasePreviewText((byte) -125);
-              if (!oh.field_e.equals(LobbyWidget.field_J)) {
+              if (!LobbyActionAndArchiveSupport.field_e.equals(LobbyWidget.field_J)) {
                 stackIn_39_0 = var6.field_u;
               } else {
                 stackIn_39_0 = null;
@@ -375,7 +375,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6_ref = (Exception) (Object) decompiledCaughtException;
-              fg.reportClientError((Throwable) ((Object) var6_ref), (byte) -77, "CC1");
+              ClientErrorAndIgnoreListSupport.reportClientError((Throwable) ((Object) var6_ref), (byte) -77, "CC1");
               FieldValidationResult.field_d = null;
               HuffmanCodec.field_g = null;
             }
@@ -450,7 +450,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (lg.isDecimalInteger((byte) 88, (CharSequence) ((Object) var4)) &&
+                      if (ChatVisibilityAndAccountResultState.isDecimalInteger((byte) 88, (CharSequence) ((Object) var4)) &&
                         !(LogoMaterialRecord.parseDecimalInteger((CharSequence) ((Object) var4), 0) >= 10)) {
                         this.showErrorPage("wrongjava", -58);
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -489,7 +489,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   if (stackIn_76_0 > stackIn_76_1) {
                     break;
                   }
-                  om.field_l = true;
+                  HighscoreAndSpriteSupport.field_l = true;
                   break;
                 }
               }
@@ -541,7 +541,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              fg.reportClientError((Throwable) (var1), (byte) -77, (String) null);
+              ClientErrorAndIgnoreListSupport.reportClientError((Throwable) (var1), (byte) -77, (String) null);
               this.showErrorPage("crash", -58);
             }
             this.shutdownApplet((byte) 33, true);
@@ -568,9 +568,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         Object var6 = null;
         try {
           var2_long = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
-          var4 = ContextMenuOverlayState.field_d[qm.field_b];
-          ContextMenuOverlayState.field_d[qm.field_b] = var2_long;
-          qm.field_b = qm.field_b + 1 & 31;
+          var4 = ContextMenuOverlayState.field_d[ChessScreenAndThemeSupport.field_b];
+          ContextMenuOverlayState.field_d[ChessScreenAndThemeSupport.field_b] = var2_long;
+          ChessScreenAndThemeSupport.field_b = ChessScreenAndThemeSupport.field_b + 1 & 31;
           if (param0 > -87) {
             return;
           }
@@ -579,7 +579,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           var6 = this;
           synchronized (var6) {
-            wc.field_x = SpriteDecodeAndDisplaySupport.field_f;
+            TextFieldFrameRenderer.field_x = SpriteDecodeAndDisplaySupport.field_f;
           }
           this.updateGameTick((byte) 122);
           return;
@@ -743,7 +743,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               var9 = 75 % ((-48 - param1) / 46);
               while (true) {
                 if (var8.status == 0) {
-                  bc.sleepMillis(10L, (byte) 62);
+                  AudioVolumeAndLobbyText.sleepMillis(10L, (byte) 62);
                   if (var10 == 0) {
                     continue;
                   }
@@ -753,7 +753,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              fg.reportClientError(var8_ref, (byte) -77, (String) null);
+              ClientErrorAndIgnoreListSupport.reportClientError(var8_ref, (byte) -77, (String) null);
               this.showErrorPage("crash", -58);
             }
             return;
@@ -833,14 +833,14 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (var4 != 0L &&
             var4 < var2_long) {
             var6_int = (int)(-var4 + var2_long);
-            ie.field_a = ((var6_int >> 1) + 32000) / var6_int;
+            LobbyAndLogoSupport.field_a = ((var6_int >> 1) + 32000) / var6_int;
           }
           AsyncUrlDownload.field_e = AsyncUrlDownload.field_e + 1 & 31;
           fieldTemp$1 = MidiNoteMask.field_p;
           MidiNoteMask.field_p = MidiNoteMask.field_p + 1;
           if (50 < fieldTemp$1) {
             MidiNoteMask.field_p = MidiNoteMask.field_p - 50;
-            od.field_W = true;
+            WhirlpoolAndBrowserSupport.field_W = true;
             DirectByteStorage.field_h.setSize(DisplayMode.field_c, LogoMeshData.field_O);
             DirectByteStorage.field_h.setVisible(true);
             boolean decompiledSharedTail0 = (null != AccountAndLobbyOverlaySupport.field_a &&
@@ -873,7 +873,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (this == BitPacketBuffer.field_w &&
             !ChessMenuAndNotationSupport.field_a) {
             FieldValidationResult.field_b = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
-            bc.sleepMillis(5000L, (byte) -92);
+            AudioVolumeAndLobbyText.sleepMillis(5000L, (byte) -92);
             ResourceArchive.field_g = null;
             this.shutdownApplet((byte) 33, false);
             return;
@@ -940,9 +940,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           DirectByteStorage.field_h.addFocusListener((java.awt.event.FocusListener) (this));
           DirectByteStorage.field_h.requestFocus();
-          wc.field_x = true;
+          TextFieldFrameRenderer.field_x = true;
           SpriteDecodeAndDisplaySupport.field_f = true;
-          od.field_W = true;
+          WhirlpoolAndBrowserSupport.field_W = true;
           ArchiveLoadingTask.field_a = false;
           GzipInflater.field_g = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
           if (param0 != 125) {

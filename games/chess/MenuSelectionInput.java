@@ -49,24 +49,24 @@ final class MenuSelectionInput {
         this.field_l = 0;
         this.field_a = 0;
         this.field_j = 0;
-        if (th.field_d != 0) {
+        if (QuickChatCacheSupport.field_d != 0) {
           this.field_e = true;
           this.field_d = DropTargetWidgetContainer.field_R;
-          this.field_l = th.field_d;
-          this.field_a = th.field_d;
+          this.field_l = QuickChatCacheSupport.field_d;
+          this.field_a = QuickChatCacheSupport.field_d;
           this.field_h = param0;
-          this.field_c = th.field_d;
+          this.field_c = QuickChatCacheSupport.field_d;
         }
         if (this.field_c != 0 &&
-          0 != wh.field_f) {
+          0 != ChatColorAndFrameSupport.field_f) {
           if (this.field_d <= 0) {
             this.field_d = LobbyOverlayState.field_f;
             this.field_l = this.field_c;
           }
           this.field_d = this.field_d - 1;
         }
-        if (th.field_d == 0 &&
-          0 == wh.field_f) {
+        if (QuickChatCacheSupport.field_d == 0 &&
+          0 == ChatColorAndFrameSupport.field_f) {
           this.field_c = 0;
         }
         if (this.field_c == 0 && (this.field_e ||
@@ -85,7 +85,7 @@ final class MenuSelectionInput {
     }
 
     final void updatePointerSelectionFromBounds(int param0, int param1, int param2, int param3, int param4) {
-        int var6 = this.findOptionAt(-1, param4, param2, param1, rf.field_b, BufferedSocket.field_k, param3);
+        int var6 = this.findOptionAt(-1, param4, param2, param1, ClientAudioAndRenderSupport.field_b, BufferedSocket.field_k, param3);
         int var7 = this.findOptionAt(param0 - 62, param4, param2, param1, StartupProgressSupport.field_f, TextHotspotBounds.field_m, param3);
         if (param0 != 61) {
           this.initializeSelection(-57, 37, false, 100);
@@ -142,7 +142,7 @@ final class MenuSelectionInput {
           }
           var7.unlink(-2193);
           var7.unlinkSecondary(param3);
-          wc.field_v = wc.field_v - 1;
+          TextFieldFrameRenderer.field_v = TextFieldFrameRenderer.field_v - 1;
           var5 = EditableTextField.field_U;
           var5.writeCipheredByte(param1, -123);
           var5.position = var5.position + 1;
@@ -364,7 +364,7 @@ final class MenuSelectionInput {
             return stackIn_6_0;
           }
           if (param0 == 3) {
-            stackIn_9_0 = MatchingFieldValidator.substituteIndexedPlaceholders(ng.field_a, new String[]{param2}, (byte) -121);
+            stackIn_9_0 = MatchingFieldValidator.substituteIndexedPlaceholders(PlayerReportPacketSupport.field_a, new String[]{param2}, (byte) -121);
             return stackIn_9_0;
           }
           if (param1 != -26564) {
@@ -380,7 +380,7 @@ final class MenuSelectionInput {
             return stackIn_18_0;
           }
           if (param0 == 6) {
-            stackIn_21_0 = MatchingFieldValidator.substituteIndexedPlaceholders(wc.field_y, new String[]{param2}, (byte) -93);
+            stackIn_21_0 = MatchingFieldValidator.substituteIndexedPlaceholders(TextFieldFrameRenderer.field_y, new String[]{param2}, (byte) -93);
             return stackIn_21_0;
           }
           if (7 == param0) {

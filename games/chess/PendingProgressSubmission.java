@@ -67,7 +67,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
             for (var11 = param6; var11 < param5; var11++) {
               var12 = ProgressMessageDialog.field_Ab[var11];
               if (!param2) {
-                stackIn_26_0 = gh.field_a[var12];
+                stackIn_26_0 = TextDecodingAndLobbyAssets.field_a[var12];
               } else {
                 stackIn_26_0 = QuickChatParameterType.field_d[var12];
               }

@@ -320,10 +320,10 @@ final class ViewportSizingController {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        om var4_ref_om = null;
+        HighscoreAndSpriteSupport var4_ref_om = null;
         Object var5 = null;
         int var6 = 0;
-        uj var8 = null;
+        ProgressReplyAndPointerSupport var8 = null;
         BitPacketBuffer var9 = null;
         byte[] var13 = null;
         var6 = Chess.field_G;
@@ -334,7 +334,7 @@ final class ViewportSizingController {
           }
           var2 = var9.readUnsignedByte(param0 ^ -46);
           if (var2 == 0) {
-            var8 = (uj) (TextFieldValidator.field_h.beginBackward(param0 ^ -18154));
+            var8 = (ProgressReplyAndPointerSupport) (TextFieldValidator.field_h.beginBackward(param0 ^ -18154));
             if (var8 == null) {
               ImageProducerRasterBuffer.closeLobbySocket(65280);
               return;
@@ -355,10 +355,10 @@ final class ViewportSizingController {
           } else {
             if (var2 == 1) {
               var3 = var9.readInt((byte) -117);
-              var4_ref_om = (om) (fg.field_c.beginBackward(-18110));
+              var4_ref_om = (HighscoreAndSpriteSupport) (ClientErrorAndIgnoreListSupport.field_c.beginBackward(-18110));
               while (var4_ref_om != null) {
                 if (var3 != var4_ref_om.field_k) {
-                  var4_ref_om = (om) (fg.field_c.nextBackward((byte) -125));
+                  var4_ref_om = (HighscoreAndSpriteSupport) (ClientErrorAndIgnoreListSupport.field_c.nextBackward((byte) -125));
                   continue;
                 }
                 break;
@@ -370,7 +370,7 @@ final class ViewportSizingController {
               var4_ref_om.unlink(-2193);
               return;
             }
-            fg.reportClientError((Throwable) null, (byte) -77, "A1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -124));
+            ClientErrorAndIgnoreListSupport.reportClientError((Throwable) null, (byte) -77, "A1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -124));
             ImageProducerRasterBuffer.closeLobbySocket(65280);
           }
           return;

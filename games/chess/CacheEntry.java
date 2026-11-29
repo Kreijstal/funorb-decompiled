@@ -17,12 +17,12 @@ abstract class CacheEntry extends DualLinkNode {
     final static void d(byte param0) {
         int var1 = 0;
         int var1Lifetime1;
-        if (bc.field_b <= 10) {
-          rf.setMasterVolumeFromLevel(80, 0);
+        if (AudioVolumeAndLobbyText.field_b <= 10) {
+          ClientAudioAndRenderSupport.setMasterVolumeFromLevel(80, 0);
           var1 = 4 % ((-52 - param0) / 51);
           return;
         }
-        rf.setMasterVolumeFromLevel(80, bc.field_b - 10);
+        ClientAudioAndRenderSupport.setMasterVolumeFromLevel(80, AudioVolumeAndLobbyText.field_b - 10);
         var1Lifetime1 = 4 % ((-52 - param0) / 51);
     }
 

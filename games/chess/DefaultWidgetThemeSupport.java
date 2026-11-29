@@ -14,7 +14,7 @@ final class DefaultWidgetThemeSupport {
         if (param0 <= -54) {
           if (SocketConnector.field_b == null) {
             SocketConnector.field_b = new WidgetThemeAndTooltipStyle();
-            SocketConnector.field_b.initializeWidgetThemeStyles(rb.field_b, 7829367);
+            SocketConnector.field_b.initializeWidgetThemeStyles(AccountUiAndPackedDataSupport.field_b, 7829367);
             SocketConnector.field_b.field_n = 6;
             SocketConnector.field_b.field_h = ChatAndFontSupport.field_a;
             SocketConnector.field_b.field_l = 0;

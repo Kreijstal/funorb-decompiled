@@ -35,7 +35,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         MatchingFieldValidator.field_n[AccountRequestState.field_b] = param4;
         int var6 = param4 + param2 + param0;
         int var7 = var6 == 0 ? 0 : 1000 * param0 / var6;
-        gh.field_a[AccountRequestState.field_b] = var7;
+        TextDecodingAndLobbyAssets.field_a[AccountRequestState.field_b] = var7;
         if (ArrayWidgetContainer.field_F > var7) {
           ArrayWidgetContainer.field_F = var7;
         }
@@ -187,11 +187,11 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
               stackIn_40_0 = null;
             }
             var21 = stackIn_40_0;
-            var22 = qm.field_c[var15Lifetime1];
+            var22 = ChessScreenAndThemeSupport.field_c[var15Lifetime1];
             var23 = DiskArchiveRequest.field_w[var15Lifetime1];
-            var24 = qm.field_c[var16];
+            var24 = ChessScreenAndThemeSupport.field_c[var16];
             var25 = DiskArchiveRequest.field_w[var16];
-            var26 = qm.field_c[var17];
+            var26 = ChessScreenAndThemeSupport.field_c[var17];
             var27 = DiskArchiveRequest.field_w[var17];
             if (var18 == var19 &&
               var19 == var20) {
@@ -285,7 +285,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         if (0 < MusicVolumeAndChatState.field_e &&
           ModalDialogHost.field_V) {
           SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_h, AccountNameAvailabilityValidator.field_m.field_wb);
-          la.field_c.drawWidgetFromRoot(false, param1);
+          AccountAndClientServiceSupport.field_c.drawWidgetFromRoot(false, param1);
         }
         if ((0 < AccountServiceResult.field_c || AccountRequestState.field_c > 0) &&
           LobbyOverlayState.field_a) {

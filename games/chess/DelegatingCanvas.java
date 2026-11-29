@@ -51,7 +51,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         HighscoreQuery.field_n = param2;
         StripedProgressWidget.field_S = param1;
         int var5 = -117 % ((param0 - 0) / 54);
-        vh.field_c = param3;
+        LobbyOutputAndQuickChatSupport.field_c = param3;
     }
 
     DelegatingCanvas(java.awt.Component param0) {

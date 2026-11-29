@@ -63,7 +63,7 @@ final class ChessMatchStatsSubmission extends IntrusiveNode {
           var3_int = -60 % ((param1 - 44) / 55);
           for (var4_int = 0; var4_int < 50; var4_int++) {
             if (param0.field_x.peekEvent() != null) {
-              bc.sleepMillis(1L, (byte) -123);
+              AudioVolumeAndLobbyText.sleepMillis(1L, (byte) -123);
               continue;
             }
             break;
@@ -319,8 +319,8 @@ final class ChessMatchStatsSubmission extends IntrusiveNode {
         try {
           this.field_w = param1;
           this.field_p = param4;
-          fieldTemp$0 = th.field_b;
-          th.field_b = th.field_b + 1;
+          fieldTemp$0 = QuickChatCacheSupport.field_b;
+          QuickChatCacheSupport.field_b = QuickChatCacheSupport.field_b + 1;
           this.field_s = fieldTemp$0 & 65535;
           this.field_v = param2;
           this.field_l = param5;

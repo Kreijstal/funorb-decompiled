@@ -18,7 +18,7 @@ final class MusicVolumeAndChatState {
     }
 
     final static void setMusicVolume(int param0, byte param1) {
-        tn var2 = null;
+        ActiveMusicStream var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -26,14 +26,14 @@ final class MusicVolumeAndChatState {
         try {
           AlphaWidgetContainer.field_S = param0;
           FramedTextWidgetRenderer.field_a.setMasterVolume(AlphaWidgetContainer.field_S * 64 / 80, (byte) -100);
-          var2 = (tn) (AchievementNotification.field_n.beginBackward(-18110));
+          var2 = (ActiveMusicStream) (AchievementNotification.field_n.beginBackward(-18110));
           while (var2 != null) {
             if (!var2.field_n.isLinked(20478)) {
               var2.unlink(-2193);
             } else {
               var2.field_k.setVolume(AlphaWidgetContainer.field_S * var2.field_o / 80);
             }
-            var2 = (tn) (AchievementNotification.field_n.nextBackward((byte) -119));
+            var2 = (ActiveMusicStream) (AchievementNotification.field_n.nextBackward((byte) -119));
           }
           if (param1 >= 80) {
             return;

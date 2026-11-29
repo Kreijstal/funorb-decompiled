@@ -51,13 +51,13 @@ final class PendingAccountFlagQuery extends IntrusiveNode {
           if (ValidationStatusIcon.a(32359)) {
             var8.showAccountCreationConnectionFailure(-10896);
           } else {
-            lg.field_a = null;
+            ChatVisibilityAndAccountResultState.field_a = null;
             NumericDateInputWidget.field_Q = param6;
             DelegatingCanvas.field_a = LobbyWidget.field_ub;
             SecondaryNodeDeque.field_f = param5;
             BrowserLoginMethod.field_d = param2;
             MatchingFieldValidator.field_o = param4;
-            wc.field_E = param1;
+            TextFieldFrameRenderer.field_E = param1;
           }
           if (param0 > 71) {
             return true;

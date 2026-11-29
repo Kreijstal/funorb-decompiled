@@ -14,7 +14,7 @@ final class AccountAndLobbyOverlaySupport {
           return;
         }
         try {
-          ni.a(0, param1.position, param0, param2, -21105, param4, param1.data);
+          AccountPayloadAndStartupSupport.writeEncryptedCredentialBlocks(0, param1.position, param0, param2, -21105, param4, param1.data);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "lk.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -49,15 +49,15 @@ final class AccountAndLobbyOverlaySupport {
           if (param1 != param2) {
             if (100 <= param2 &&
               param2 <= 105) {
-              lg.field_a = FullscreenFocusCanvas.createAccountSuggestionsResult(args, param1 ^ -183);
+              ChatVisibilityAndAccountResultState.field_a = FullscreenFocusCanvas.createAccountSuggestionsResult(args, param1 ^ -183);
               return;
             }
-            lg.field_a = LobbyAssetsAndRequests.createAccountErrorResult(param3, param2, (byte) 90);
+            ChatVisibilityAndAccountResultState.field_a = LobbyAssetsAndRequests.createAccountErrorResult(param3, param2, (byte) 90);
             return;
           }
           stackIn_4_0 = 18621;
           stackIn_5_1 = !(SecondaryNodeDeque.field_f >= 13);
-          lg.field_a = LobbyContextMenu.createAccountSuccessResult(stackIn_4_0, stackIn_5_1);
+          ChatVisibilityAndAccountResultState.field_a = LobbyContextMenu.createAccountSuccessResult(stackIn_4_0, stackIn_5_1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -92,7 +92,7 @@ final class AccountAndLobbyOverlaySupport {
         if (null != GzipInflater.field_h) {
           return true;
         }
-        if (!jj.isQuickChatOverlayOpen(7)) {
+        if (!ClientOverlayAndReplySupport.isQuickChatOverlayOpen(7)) {
           return false;
         }
         return true;

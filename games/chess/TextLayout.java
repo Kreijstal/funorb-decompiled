@@ -126,7 +126,7 @@ abstract class TextLayout {
         if (param0 != 21549) {
           return true;
         }
-        stackIn_6_0 = (null != ArchiveIndex.field_a) && (tb.field_f == NodeHashTableIterator.field_e);
+        stackIn_6_0 = (null != ArchiveIndex.field_a) && (ConnectionStageAndAccountUiSupport.field_f == NodeHashTableIterator.field_e);
         return stackIn_6_0;
     }
 

@@ -66,7 +66,7 @@ abstract class SpriteGeometry extends DualLinkNode {
 
     final static void configureDefaultAccountOverlayTheme(boolean param0, int param1) {
         FullscreenFocusCanvas.field_d = false;
-        LobbyTabLayout.applyAccountOverlayTheme(240, 320, 2, gh.field_b, param0, (byte) -105, WeightedLruCache.field_j, 8, gh.field_b, 8, -4 + (WeightedLruCache.field_j.field_t + WeightedLruCache.field_j.field_H), WeightedLruCache.field_j.field_H);
+        LobbyTabLayout.applyAccountOverlayTheme(240, 320, 2, TextDecodingAndLobbyAssets.field_b, param0, (byte) -105, WeightedLruCache.field_j, 8, TextDecodingAndLobbyAssets.field_b, 8, -4 + (WeightedLruCache.field_j.field_t + WeightedLruCache.field_j.field_H), WeightedLruCache.field_j.field_H);
         if (param1 != 15) {
           field_q = (MidiPcmStream) null;
         }

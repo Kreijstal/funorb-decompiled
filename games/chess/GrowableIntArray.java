@@ -327,7 +327,7 @@ final class GrowableIntArray {
     }
 
     final static void resetChatTextInput(int param0) {
-        sg.field_c.setLength(param0);
+        ChatTextAndNavigationSupport.field_c.setLength(param0);
         ChatAndSpriteState.field_g = 0;
     }
 
@@ -374,7 +374,7 @@ final class GrowableIntArray {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          var3 = i.reverseString(param2, param0);
+          var3 = LoginProgressAndTextSupport.reverseString(param2, param0);
           if (param1.indexOf(param0) != -1) {
             return true;
           }

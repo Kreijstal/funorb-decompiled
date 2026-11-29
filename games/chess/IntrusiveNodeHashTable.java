@@ -127,7 +127,7 @@ final class IntrusiveNodeHashTable {
           if (param1 != -114) {
             return;
           }
-          uj.detachMouseListeners(param1 + 114, (java.awt.Component) ((Object) param0));
+          ProgressReplyAndPointerSupport.detachMouseListeners(param1 + 114, (java.awt.Component) ((Object) param0));
           if (GuestPlayConfirmationForm.field_L != null) {
             GuestPlayConfirmationForm.field_L.detach((java.awt.Component) ((Object) param0), param1 + 116);
           }

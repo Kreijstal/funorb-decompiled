@@ -16,7 +16,7 @@ final class VertexNormalAccumulator {
 
     final static void beginLoginWithEnteredCredentials(int param0, String param1, String param2) {
         try {
-          i.a(false, param2, -5136, param1);
+          LoginProgressAndTextSupport.showLoginProgressForCredentials(false, param2, -5136, param1);
           int var3_int = 59 % ((param0 - 43) / 38);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "cb.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
@@ -40,7 +40,7 @@ final class VertexNormalAccumulator {
         RuntimeException var1_ref = null;
         var4 = Chess.field_G;
         try {
-          var1 = lg.field_d;
+          var1 = ChatVisibilityAndAccountResultState.field_d;
           synchronized (var1) {
             EncodedNameLoginCredentials.field_h = SpriteStateButton.field_y;
             ImageProducerRasterBuffer.field_o = ImageProducerRasterBuffer.field_o + 1;

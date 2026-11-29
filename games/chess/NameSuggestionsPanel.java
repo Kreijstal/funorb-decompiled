@@ -149,7 +149,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             }
             if (RegistrationAgreementPane.field_P[0][2].field_Db) {
               if (LobbyWidget.isLocalLobbyTableHost(-48)) {
-                ReportPlayerPanel.field_Mb = th.field_f;
+                ReportPlayerPanel.field_Mb = QuickChatCacheSupport.field_f;
               } else {
                 ReportPlayerPanel.field_Mb = MatchingFieldValidator.substituteIndexedPlaceholders(BrowserLoginMethod.field_e, new String[]{LobbyScrollbar.field_Rb.field_Gb}, (byte) -54);
               }
@@ -311,7 +311,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 if (null != BitPacketBuffer.field_r &&
                   null != BitPacketBuffer.field_r[var7] &&
                   (BitPacketBuffer.field_r[var7][var9] & ~VertexNormalAccumulator.field_c) > 0) {
-                  var15 = ie.highestOneBit(BitPacketBuffer.field_r[var7][var9] & ~VertexNormalAccumulator.field_c, (byte) -59);
+                  var15 = LobbyAndLogoSupport.highestOneBit(BitPacketBuffer.field_r[var7][var9] & ~VertexNormalAccumulator.field_c, (byte) -59);
                   var14 = 1;
                 }
                 if (field_L != null &&
@@ -320,9 +320,9 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                   field_L[var7][var9]) {
                   var10 = 1;
                 }
-                if (null != uj.field_k &&
-                  uj.field_k[var7] != null) {
-                  var16 = uj.field_k[var7][var9];
+                if (null != ProgressReplyAndPointerSupport.field_k &&
+                  ProgressReplyAndPointerSupport.field_k[var7] != null) {
+                  var16 = ProgressReplyAndPointerSupport.field_k[var7][var9];
                   if (var16 > 0 &&
                     var16 > ModalDialogHost.field_W) {
                     var12 = 1;
@@ -472,7 +472,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                       }
                     }
                     if (var12 != 0) {
-                      var31 = MatchingFieldValidator.substituteIndexedPlaceholders(CachedArchiveSource.field_B, new String[]{Integer.toString(ModalDialogHost.field_W), Integer.toString(uj.field_k[var7][var9])}, (byte) -74);
+                      var31 = MatchingFieldValidator.substituteIndexedPlaceholders(CachedArchiveSource.field_B, new String[]{Integer.toString(ModalDialogHost.field_W), Integer.toString(ProgressReplyAndPointerSupport.field_k[var7][var9])}, (byte) -74);
                       var22 = var31;
                       var25 = var22;
                       var22 = var25;
@@ -487,10 +487,10 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                     if (var14 != 0) {
                       var22 = ProgressMessageDialog.field_Eb;
                       if (var15 > 0 &&
-                        null != la.field_b &&
-                        var15 <= la.field_b.length &&
-                        la.field_b[var15 - 1] != null) {
-                        var22 = la.field_b[-1 + var15][0];
+                        null != AccountAndClientServiceSupport.field_b &&
+                        var15 <= AccountAndClientServiceSupport.field_b.length &&
+                        AccountAndClientServiceSupport.field_b[var15 - 1] != null) {
+                        var22 = AccountAndClientServiceSupport.field_b[-1 + var15][0];
                       }
                       if (var21 != null) {
                         var21 = (String) (var21) + "<br>" + (String) (var22);
@@ -578,7 +578,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               stackIn_334_1 = (var4_int != 0) && (var16Lifetime1 == 0);
               stackIn_333_0.field_tb = stackIn_334_1;
             }
-            var6Lifetime4 = var6Lifetime4 + (255 & wk.field_e[var7]);
+            var6Lifetime4 = var6Lifetime4 + (255 & NamedSpriteAndAccountUiSupport.field_e[var7]);
           }
           if (var5 != 0) {
             if (param1) {
@@ -610,9 +610,9 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           UiWidget var6 = (UiWidget) null;
           this.handleKey('￩', -83, 68, (UiWidget) null);
         }
-        BitmapFont var5 = rb.field_b;
+        BitmapFont var5 = AccountUiAndPackedDataSupport.field_b;
         if (null != this.field_O) {
-          var5.drawParagraph(ic.field_f, this.field_u + param3, param0 + this.field_r, this.field_y, 20, 16777215, -1, 0, 0, var5.field_t + var5.field_C);
+          var5.drawParagraph(LobbyFrameAndArchiveSupport.field_f, this.field_u + param3, param0 + this.field_r, this.field_y, 20, 16777215, -1, 0, 0, var5.field_t + var5.field_C);
         }
     }
 
@@ -634,7 +634,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        wj var4 = null;
+        WidgetTextLinkRenderer var4 = null;
         int var6 = 0;
         var6 = Chess.field_G;
         try {
@@ -649,7 +649,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             if (param1 != -1) {
               field_P = (int[]) null;
             }
-            var4 = new wj(rb.field_b, 0, 1);
+            var4 = new WidgetTextLinkRenderer(AccountUiAndPackedDataSupport.field_b, 0, 1);
             this.field_R = new InteractiveWidget[1 + var3_int];
             for (var5 = 0; var3_int > var5; var5++) {
               this.field_R[var5] = new InteractiveWidget(this.field_O[var5], (WidgetEventListener) (this));
