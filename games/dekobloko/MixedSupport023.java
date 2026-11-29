@@ -98,7 +98,7 @@ final class MixedSupport023 {
         RuntimeException caughtExceptionLocal7 = null;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          if (!MixedSupport014.computeBoolean0198(true, charSequenceArgument1, 4564)) {
+          if (!StartupArchiveLoadQueue.computeBoolean0198(true, charSequenceArgument1, 4564)) {
             return false;
           }
           for (integerLocal1 = 0; charSequenceArgument1.length() > integerLocal1; integerLocal1++) {

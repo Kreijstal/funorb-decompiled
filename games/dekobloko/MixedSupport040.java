@@ -55,7 +55,7 @@ final class MixedSupport040 {
         MixedSupport042.rgbSpriteState0016.drawWithIntensity(integerArgument1, integerArgument4 + 35, integerArgument2);
         TextFieldValidator.rgbSpriteState0076.drawWithIntensity(integerArgument1 + 605, integerArgument4 + 35, integerArgument2);
         if (integerArgument3 <= -7) {
-          MixedSupport138.rgbSpriteState0064.drawWithIntensity(integerArgument1, 445 + integerArgument4, integerArgument2);
+          VertexMesh.rgbSpriteState0064.drawWithIntensity(integerArgument1, 445 + integerArgument4, integerArgument2);
           MixedSupport100.rgbSpriteState0041.drawWithIntensity(integerArgument1 + 35, integerArgument4 + 445, integerArgument2);
           MixedSupport144.rgbSpriteState0071.drawWithIntensity(integerArgument1 + 605, integerArgument4 + 445, integerArgument2);
           return;

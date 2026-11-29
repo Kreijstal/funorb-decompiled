@@ -55,7 +55,7 @@ final class MixedSupport090 extends MixedSupport043 {
         if (integerArgument1 != 18) {
           return (MixedSupport048) null;
         }
-        return GameDomainSupport005.mixedSupport048State0002;
+        return StartupArchiveLoadStep.mixedSupport048State0002;
     }
 
     final static void performAction1144(int integerArgument1, MusicTrack musicTrackArgument2, byte byteArgument3) {

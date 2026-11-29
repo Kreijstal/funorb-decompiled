@@ -68,7 +68,7 @@ abstract class ArchiveRequest extends DualNode {
             if (integerLocal10 == 2) {
               stringLocal8 = NodeHashTableIterator.substituteIndexedPlaceholders(81, NetworkSupport009.stringState0388, new String[]{MixedSupport029.stringState0149});
               stringLocal12 = NodeHashTableIterator.substituteIndexedPlaceholders(125, CacheWorkQueue.stringState0266, new String[]{stringLocal6});
-              integerLocal11 = -485 + DiagnosticSupport002.sceneWidgetState0057.integerState0896 + AccountCreationResultPanel.sceneWidgetState0150.integerState0896 - (-MixedSupport038.bitmapFontState0013.stringWidth(stringLocal12) + MixedSupport038.bitmapFontState0013.stringWidth(stringLocal8));
+              integerLocal11 = -485 + ContextualClientException.sceneWidgetState0057.integerState0896 + AccountCreationResultPanel.sceneWidgetState0150.integerState0896 - (-MixedSupport038.bitmapFontState0013.stringWidth(stringLocal12) + MixedSupport038.bitmapFontState0013.stringWidth(stringLocal8));
               if (0 > integerLocal11) {
                 integerLocal11 = 0;
               }
@@ -106,12 +106,12 @@ abstract class ArchiveRequest extends DualNode {
                   stringLocal8 = "<col=999999>" + stringLocal8 + MixedSupport018.stringState0092 + "</col>";
                   if (integerLocal14 != 0) {
                     stringLocal9 = "";
-                    stringLocal8 = "<col=999999>" + stringLocal8 + MixedSupport138.stringState0591 + "</col>";
+                    stringLocal8 = "<col=999999>" + stringLocal8 + VertexMesh.stringState0591 + "</col>";
                   }
                 }
               } else {
                 stringLocal9 = "";
-                stringLocal8 = "<col=999999>" + stringLocal8 + MixedSupport138.stringState0591 + "</col>";
+                stringLocal8 = "<col=999999>" + stringLocal8 + VertexMesh.stringState0591 + "</col>";
               }
               integerLocal13 = MixedSupport038.bitmapFontState0013.stringWidth(stringLocal8);
               if (!PcmPlayerService.hasSceneWidgetState(false)) {
@@ -132,9 +132,9 @@ abstract class ArchiveRequest extends DualNode {
             }
             MixedSupport020.performAction0298(stringLocal9, integerLocal11, ConfirmedEmailAvailabilityValidator.integerArrayState0207[integerLocal10], stringLocal8 + BitmapFont.escapeMarkup(DialogMessagePane.stringBuilderState0001.toString()), -24503);
             if (!LoginCredentials.booleanState0085) {
-              DiagnosticSupport002.sceneWidgetState0057.booleanState0218 = false;
+              ContextualClientException.sceneWidgetState0057.booleanState0218 = false;
             }
-            if (DiagnosticSupport002.sceneWidgetState0057.booleanState0218) {
+            if (ContextualClientException.sceneWidgetState0057.booleanState0218) {
               objectLocal4 = NodeHashTableIterator.substituteIndexedPlaceholders(126, MixedSupport137.stringState0590, new String[]{stringLocal6, MixedSupport029.stringState0149});
             }
           }

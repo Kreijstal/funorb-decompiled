@@ -59,7 +59,7 @@ final class MixedSupport099 {
 
     private final boolean computeBoolean1227(int integerArgument1, int integerArgument2, int integerArgument3) {
         if (integerArgument1 == ~integerArgument2) {
-          MixedSupport097.sceneWidgetPart007State0001 = new SceneWidgetPart007(this.sceneWidgetState0097.integerState0892, this.sceneWidgetState0097.integerState0886, this.sceneWidgetState0097.integerState0896, this.sceneWidgetState0097.integerState0915, integerArgument3, MusicTrack.sceneWidgetState0127, MixedSupport121.sceneWidgetState0119, FullscreenStatusDialog.sceneWidgetState0053, MixedSupport125.sceneWidgetState0125, InputAdapter001.sceneWidgetPart003State0001, NameSuggestionsPanel.sceneWidgetState0019, this.stringState0418, this.longState0041);
+          MixedSupport097.sceneWidgetPart007State0001 = new SceneWidgetPart007(this.sceneWidgetState0097.integerState0892, this.sceneWidgetState0097.integerState0886, this.sceneWidgetState0097.integerState0896, this.sceneWidgetState0097.integerState0915, integerArgument3, MusicTrack.sceneWidgetState0127, MixedSupport121.sceneWidgetState0119, FullscreenStatusDialog.sceneWidgetState0053, StrongObjectCacheEntry.sceneWidgetState0125, InputAdapter001.sceneWidgetPart003State0001, NameSuggestionsPanel.sceneWidgetState0019, this.stringState0418, this.longState0041);
           return true;
         }
         return false;
@@ -99,13 +99,13 @@ final class MixedSupport099 {
             return true;
           }
           if (integerArgument3 == 15) {
-            MixedSupport138.performAction1721(-20974, integerArgument1, this.integerState0581);
+            VertexMesh.performAction1721(-20974, integerArgument1, this.integerState0581);
             return true;
           }
           if (integerArgument3 != 16) {
             return false;
           }
-          MixedSupport138.performAction1721(-20974, integerArgument1, 0);
+          VertexMesh.performAction1721(-20974, integerArgument1, 0);
           return true;
         }
         return true;
@@ -288,7 +288,7 @@ final class MixedSupport099 {
           return true;
         }
         if (14 == integerArgument1) {
-          RenderingSupport007.performAction0889(0);
+          GameMenuPanel.performAction0889(0);
           return true;
         }
         if (integerArgument1 == 20) {
@@ -430,7 +430,7 @@ final class MixedSupport099 {
           this.integerState0580 = mixedSupport056Argument2.integerState0290;
           if (mixedSupport056Argument2.integerState0290 == 0) {
             if (BufferedSocket.integerState0667 == 0) {
-              this.sceneWidgetPart002State0002.performAction0560(MixedSupport138.stringState0592, 12, 95);
+              this.sceneWidgetPart002State0002.performAction0560(VertexMesh.stringState0592, 12, 95);
             }
             this.sceneWidgetPart002State0002.performAction0560(MixedSupport047.stringState0201, 13, -65);
           }
@@ -442,7 +442,7 @@ final class MixedSupport099 {
           }
           if (2 == mixedSupport056Argument2.integerState0290) {
             if (PacketBuffer.integerState0936 == 0) {
-              this.sceneWidgetPart002State0002.performAction0560(GameDomainSupport002.stringState0143, 12, byteArgument1 ^ -10);
+              this.sceneWidgetPart002State0002.performAction0560(GameMenuOption.stringState0143, 12, byteArgument1 ^ -10);
             }
             this.sceneWidgetPart002State0002.performAction0560(MixedSupport018.stringState0088, 13, -77);
           }

@@ -27,7 +27,7 @@ class MixedSupport024 extends DefaultTextWidgetRenderer {
 
     public final void paintWidget(boolean booleanArgument1, int integerArgument2, int integerArgument3, byte byteArgument4, UiComponent uiComponentArgument5) {
         if (booleanArgument1) {
-          RenderingSupport007.performAction0848(uiComponentArgument5.integerState0110 + integerArgument2, integerArgument3 + uiComponentArgument5.integerState0104, uiComponentArgument5.integerState0107, uiComponentArgument5.integerState0108, (byte) 112);
+          GameMenuPanel.performAction0848(uiComponentArgument5.integerState0110 + integerArgument2, integerArgument3 + uiComponentArgument5.integerState0104, uiComponentArgument5.integerState0107, uiComponentArgument5.integerState0108, (byte) 112);
         }
         if (byteArgument4 > -60) {
           return;

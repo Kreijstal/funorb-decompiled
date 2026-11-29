@@ -70,7 +70,7 @@ final class GameDomainSupport004 {
           }
           asyncTaskLocal14 = platformServiceArgument2.requestEnterFullscreen((byte) 107, integerArgument1, integerArgument4, integerArgument3, integerArgument6);
           while (0 == asyncTaskLocal14.integerState0510) {
-            MixedSupport125.sleepMillis(10L, -128);
+            StrongObjectCacheEntry.sleepMillis(10L, -128);
           }
           frameLocal11 = (java.awt.Frame) (asyncTaskLocal14.objectState0004);
           if (frameLocal11 == null) {
@@ -136,7 +136,7 @@ final class GameDomainSupport004 {
           EmailValidationError.performAction0769(mixedSupport003Local10, -1);
           bitmapFontLocal16 = (BitmapFont) null;
           MixedSupport040.sceneWidgetState0031 = MixedSupport143.computeSceneWidget1779(2245737, 1513239, 0, 8947848, 5138823, 1127256, 65793, 65793, 4020342, 1513239, 65793, -24447, (BitmapFont) null);
-          MixedSupport108.sceneWidgetState0103 = MixedSupport143.computeSceneWidget1779(0, 0, 16764006, 0, 0, 0, 0, 0, 0, 0, 0, -24447, bitmapFontArgument2);
+          NodeDequeCursor.sceneWidgetState0103 = MixedSupport143.computeSceneWidget1779(0, 0, 16764006, 0, 0, 0, 0, 0, 0, 0, 0, -24447, bitmapFontArgument2);
           ArchiveIndex.sceneWidgetState0001 = MixedSupport143.computeSceneWidget1779(0, 0, 16777215, 0, 0, 0, 0, 0, 0, 0, 0, -24447, bitmapFontArgument2);
           integerLocal11 = SoftwareRaster.integerState0285;
           integerLocal12 = SoftwareRaster.integerState0284;
@@ -147,7 +147,7 @@ final class GameDomainSupport004 {
             SoftwareRaster.drawVerticalLine(integerLocal1, integerLocal1 + 1, 14 - (integerLocal1 << 1), 16777215);
           }
           SoftwareRaster.setRasterBuffer(integerArrayLocal17, integerLocal11, integerLocal12);
-          GameplayControls.sceneWidgetPart005State0003 = MixedSupport079.computeSceneWidgetPart0051001(ArchiveIndex.sceneWidgetState0001, MixedSupport108.sceneWidgetState0103, mixedSupport003Local10, MixedSupport040.sceneWidgetState0031, 0);
+          GameplayControls.sceneWidgetPart005State0003 = MixedSupport079.computeSceneWidgetPart0051001(ArchiveIndex.sceneWidgetState0001, NodeDequeCursor.sceneWidgetState0103, mixedSupport003Local10, MixedSupport040.sceneWidgetState0031, 0);
           if (byteArgument1 <= 61) {
             return;
           }

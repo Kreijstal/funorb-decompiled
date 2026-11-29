@@ -37,7 +37,7 @@ final class MixedSupport121 implements WidgetRenderer {
         try {
           integerLocal5 = integerArgument2 + uiComponentArgument5.integerState0110;
           integerLocal7 = uiComponentArgument5.integerState0104 + integerArgument3;
-          RenderingSupport007.performAction0848(integerLocal5, integerLocal7, uiComponentArgument5.integerState0107, uiComponentArgument5.integerState0108, (byte) 101);
+          GameMenuPanel.performAction0848(integerLocal5, integerLocal7, uiComponentArgument5.integerState0107, uiComponentArgument5.integerState0108, (byte) 101);
           rgbSpriteLocal8 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[1];
           if (uiComponentArgument5 instanceof InteractiveComponent &&
             ((InteractiveComponent) (uiComponentArgument5)).booleanState0034) {

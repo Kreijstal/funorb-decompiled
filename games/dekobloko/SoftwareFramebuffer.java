@@ -172,7 +172,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
     }
 
     final static boolean computeBoolean1798(boolean booleanArgument1) {
-        if (MixedSupport074.booleanState0097) {
+        if (WeightedObjectCache.booleanState0097) {
           return true;
         }
         if (!EmailFormatValidator.resourceArchiveState0008.tryLoadGroupByName("benefits", (byte) -75)) {
@@ -189,7 +189,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
         DropTargetWidgetContainer.performAction0703(103, 92, 2, -2400, 35, 13, 8192, rgbSpriteLocal2, 15);
         FullscreenStatusDialog.performAction0697((byte) -108, rgbSpriteArrayLocal4);
         AccountCreationResultPanel.performAction1815(rgbSpriteLocal3, 369179521);
-        MixedSupport074.booleanState0097 = true;
+        WeightedObjectCache.booleanState0097 = true;
         return true;
     }
 
@@ -219,7 +219,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
               MixedSupport147.integerState0933 = PcmPlayerService.integerState0685;
             } else {
               while (MixedSupport147.integerState0933 != PcmPlayerService.integerState0685) {
-                integerLocal2 = MixedSupport074.integerArrayState0141[PcmPlayerService.integerState0685];
+                integerLocal2 = WeightedObjectCache.integerArrayState0141[PcmPlayerService.integerState0685];
                 PcmPlayerService.integerState0685 = 1 + PcmPlayerService.integerState0685 & 127;
                 if (0 > integerLocal2) {
                   MixedSupport011.booleanArrayState0002[~integerLocal2] = false;

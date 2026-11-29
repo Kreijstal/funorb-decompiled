@@ -108,7 +108,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           }
           if (MixedSupport147.integerState0933 >= 0 &&
             integerLocal1 >= 0) {
-            MixedSupport074.integerArrayState0141[MixedSupport147.integerState0933] = integerLocal1;
+            WeightedObjectCache.integerArrayState0141[MixedSupport147.integerState0933] = integerLocal1;
             MixedSupport147.integerState0933 = MixedSupport147.integerState0933 + 1 & 127;
             if (MixedSupport147.integerState0933 == PcmPlayerService.integerState0685) {
               MixedSupport147.integerState0933 = -1;
@@ -204,7 +204,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
             if (MixedSupport147.integerState0933 >= 0 &&
               integerLocal2 >= 0) {
-              MixedSupport074.integerArrayState0141[MixedSupport147.integerState0933] = ~integerLocal2;
+              WeightedObjectCache.integerArrayState0141[MixedSupport147.integerState0933] = ~integerLocal2;
               MixedSupport147.integerState0933 = 127 & MixedSupport147.integerState0933 + 1;
               if (PcmPlayerService.integerState0685 == MixedSupport147.integerState0933) {
                 MixedSupport147.integerState0933 = -1;

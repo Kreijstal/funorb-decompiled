@@ -254,13 +254,13 @@ final class RenderingSupport003 {
 
     final static void performAction0568(byte byteArgument1) {
         BirthDateTextFields.stringArrayState0032 = new String[NetworkArchiveRequestManager.integerState0598];
-        BirthDateTextFields.stringArrayState0032[18] = RenderingSupport004.stringState0202;
+        BirthDateTextFields.stringArrayState0032[18] = AbstractSprite.stringState0202;
         BirthDateTextFields.stringArrayState0032[17] = MixedSupport128.stringState0555;
         BirthDateTextFields.stringArrayState0032[5] = NineSliceSprite.stringState0073;
         BirthDateTextFields.stringArrayState0032[4] = CacheWorkQueue.stringState0264;
         BirthDateTextFields.stringArrayState0032[9] = SceneWidgetPart002.stringState0194;
         BirthDateTextFields.stringArrayState0032[15] = TranslatedUiText.stringState0353;
-        BirthDateTextFields.stringArrayState0032[21] = MixedSupport014.stringState0067;
+        BirthDateTextFields.stringArrayState0032[21] = StartupArchiveLoadQueue.stringState0067;
         BirthDateTextFields.stringArrayState0032[11] = SceneWidgetNode.stringState0319;
         BirthDateTextFields.stringArrayState0032[7] = MixedSupport048.stringState0203;
         BirthDateTextFields.stringArrayState0032[20] = MixedSupport053.stringState0222;

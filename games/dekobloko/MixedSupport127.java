@@ -103,7 +103,7 @@ final class MixedSupport127 {
                       MixedSupport046.booleanState0052 = true;
                     } else {
                       if (integerLocal19 < integerArgument3) {
-                        MixedSupport108.booleanArrayState0009[integerLocal19] = true;
+                        NodeDequeCursor.booleanArrayState0009[integerLocal19] = true;
                       }
                     }
                   }

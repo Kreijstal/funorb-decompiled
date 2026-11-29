@@ -89,7 +89,7 @@ final class MixedSupport006 {
         try {
           stringArrayLocal1 = new String[]{stringArgument1, InputAdapter001.stringState0033, ConfirmedEmailAvailabilityValidator.stringState0536};
           sceneWidgetArrayLocal2 = new SceneWidget[]{sceneWidgetArgument2, ValidationStatus.sceneWidgetState0112, (SceneWidget) ((Object) RenderingSupport003.sceneWidgetPart010State0001)};
-          this.sceneWidgetPart011State0001 = new SceneWidgetPart011(0L, GameDomainSupport002.sceneWidgetState0022, stringArrayLocal1, MixedSupport035.sceneWidgetState0026, sceneWidgetArrayLocal2, 0);
+          this.sceneWidgetPart011State0001 = new SceneWidgetPart011(0L, GameMenuOption.sceneWidgetState0022, stringArrayLocal1, MixedSupport035.sceneWidgetState0026, sceneWidgetArrayLocal2, 0);
         } catch (RuntimeException runtimeException) {
           throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ak.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ')');
         }
@@ -120,7 +120,7 @@ final class MixedSupport006 {
           }
           asyncTaskLocal14 = platformServiceArgument2.computeAsyncTask0509((byte) 123);
           while (asyncTaskLocal14.integerState0510 == 0) {
-            MixedSupport125.sleepMillis(10L, -128);
+            StrongObjectCacheEntry.sleepMillis(10L, -128);
           }
           if (asyncTaskLocal14.integerState0510 == 2) {
             stackMixedSupport023ArrayLocal3 = new MixedSupport023[]{};

@@ -192,7 +192,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               asyncTaskLocal2 = GzipDecompressor.platformServiceState0003.startThread((byte) -126, 1, (Runnable) (this));
               while (true) {
                 if (0 == asyncTaskLocal2.integerState0510) {
-                  MixedSupport125.sleepMillis(10L, -128);
+                  StrongObjectCacheEntry.sleepMillis(10L, -128);
                   if (integerLocal3 == 0) {
                     continue;
                   }
@@ -262,7 +262,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (MixedSupport119.gameAppletState0001 == this &&
             !MixedSupport031.booleanState0032) {
             MixedSupport073.longState0025 = MixedSupport062.correctedCurrentTimeMillis(4);
-            MixedSupport125.sleepMillis(5000L, -128);
+            StrongObjectCacheEntry.sleepMillis(5000L, -128);
             MixedSupport088.platformServiceState0004 = null;
             this.shutdownApplet(false, -124);
             return;
@@ -285,8 +285,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         int integerLocal7 = 0;
         try {
           longLocal2 = MixedSupport062.correctedCurrentTimeMillis(4);
-          longLocal3 = ArchiveRequest.longArrayState0009[GameDomainSupport002.integerState0180];
-          ArchiveRequest.longArrayState0009[GameDomainSupport002.integerState0180] = longLocal2;
+          longLocal3 = ArchiveRequest.longArrayState0009[GameMenuOption.integerState0180];
+          ArchiveRequest.longArrayState0009[GameMenuOption.integerState0180] = longLocal2;
           if (longLocal3 != 0L &&
             longLocal3 < longLocal2) {
             integerLocal7 = (int)(-longLocal3 + longLocal2);
@@ -295,12 +295,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (booleanArgument1) {
             return;
           }
-          GameDomainSupport002.integerState0180 = GameDomainSupport002.integerState0180 + 1 & 31;
-          integerLocal1 = DiagnosticSupport002.integerState0339;
-          DiagnosticSupport002.integerState0339 = DiagnosticSupport002.integerState0339 + 1;
+          GameMenuOption.integerState0180 = GameMenuOption.integerState0180 + 1 & 31;
+          integerLocal1 = ContextualClientException.integerState0339;
+          ContextualClientException.integerState0339 = ContextualClientException.integerState0339 + 1;
           if (integerLocal1 > 50) {
             MixedSupport016.booleanState0016 = true;
-            DiagnosticSupport002.integerState0339 = DiagnosticSupport002.integerState0339 - 50;
+            ContextualClientException.integerState0339 = ContextualClientException.integerState0339 - 50;
             GameDomainSupport004.canvasState0001.setSize(LabeledWidgetContainer.integerState0133, MixedSupport090.integerState0548);
             GameDomainSupport004.canvasState0001.setVisible(true);
             boolean sharedTailLocal8 = (null != MixedSupport054.frameState0001 &&
@@ -628,7 +628,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     if (frameCompletedLocal17) {
                       stringLocal13 = stringLocal8.substring(6, integerLocal11);
                       if (DualNode.computeBoolean0128((byte) 98, (CharSequence) ((Object) stringLocal13)) &&
-                        !(MixedSupport014.computeInteger0191((byte) 51, (CharSequence) ((Object) stringLocal13)) >= 10)) {
+                        !(StartupArchiveLoadQueue.computeInteger0191((byte) 51, (CharSequence) ((Object) stringLocal13)) >= 10)) {
                         this.showErrorPage(true, "wrongjava");
                         frameRemainderLocal15 = (integerLocal14 != 0);
                       }

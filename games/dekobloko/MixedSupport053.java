@@ -38,7 +38,7 @@ final class MixedSupport053 extends HashNode {
           if (sceneWidgetPart013Argument3.booleanState0204 && (2 == sceneWidgetPart013Argument3.integerState0845 ||
             !(PasswordValidator.integerState0776 < 2))) {
             mixedSupport099Local10 = SceneWidget.mixedSupport099State0001;
-            stringLocal11 = NodeHashTableIterator.substituteIndexedPlaceholders(86, GameDomainSupport002.stringState0145, new String[]{stringArgument4});
+            stringLocal11 = NodeHashTableIterator.substituteIndexedPlaceholders(86, GameMenuOption.stringState0145, new String[]{stringArgument4});
             mixedSupport099Local10.sceneWidgetPart002State0002.performAction0560(stringLocal11, 10, 126);
           }
           SceneWidget.mixedSupport099State0001.performAction1233(-119);

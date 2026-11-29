@@ -266,7 +266,7 @@ final class CacheWorkQueue implements Runnable {
         try {
           asyncTaskLocal1 = platformServiceArgument1.startThread((byte) -104, 5, (Runnable) (this));
           while (0 == asyncTaskLocal1.integerState0510) {
-            MixedSupport125.sleepMillis(10L, -128);
+            StrongObjectCacheEntry.sleepMillis(10L, -128);
           }
           if (asyncTaskLocal1.integerState0510 == 2) {
             throw new RuntimeException();

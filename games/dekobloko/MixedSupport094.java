@@ -50,7 +50,7 @@ final class MixedSupport094 implements WidgetRenderer {
         }
     }
 
-    final static void performAction1200(boolean booleanArgument1, int[] integerArrayArgument2, boolean booleanArgument3, int[] integerArrayArgument4, boolean booleanArgument5, boolean booleanArgument6, MixedSupport138 mixedSupport138Argument7) {
+    final static void performAction1200(boolean booleanArgument1, int[] integerArrayArgument2, boolean booleanArgument3, int[] integerArrayArgument4, boolean booleanArgument5, boolean booleanArgument6, VertexMesh mixedSupport138Argument7) {
         int stackIntegerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -152,12 +152,12 @@ final class MixedSupport094 implements WidgetRenderer {
                 if (integerLocal11 > integerLocal34) {
                   integerLocal11 = integerLocal34;
                 }
-                MixedSupport138.integerArrayState0248[integerLocal28] = integerLocal34;
+                VertexMesh.integerArrayState0248[integerLocal28] = integerLocal34;
                 if (integerLocal34 > integerLocal13) {
                   integerLocal13 = integerLocal34;
                 }
               } else {
-                MixedSupport138.integerArrayState0248[integerLocal28] = -2147483648;
+                VertexMesh.integerArrayState0248[integerLocal28] = -2147483648;
               }
               if (booleanArgument6) {
                 ArchiveNetworkClient.integerArrayState0031[integerLocal28] = integerLocal32 >> NetworkSupport007.integerState0503;
@@ -181,7 +181,7 @@ final class MixedSupport094 implements WidgetRenderer {
                 integerLocal29 = mixedSupport138Argument7.integerArrayState0249[integerLocal28];
                 integerLocal30 = mixedSupport138Argument7.integerArrayState0240[integerLocal28];
                 integerLocal31 = mixedSupport138Argument7.integerArrayState0246[integerLocal28];
-                GameDomainSupport002.integerArrayState0035[integerLocal28] = integerLocal14 + (integerLocal20 * integerLocal30 + (integerLocal29 * integerLocal17 + integerLocal31 * integerLocal23) >> 16);
+                GameMenuOption.integerArrayState0035[integerLocal28] = integerLocal14 + (integerLocal20 * integerLocal30 + (integerLocal29 * integerLocal17 + integerLocal31 * integerLocal23) >> 16);
                 MixedSupport036.integerArrayState0044[integerLocal28] = integerLocal15 + (integerLocal30 * integerLocal21 + integerLocal29 * integerLocal18 + integerLocal24 * integerLocal31 >> 16);
                 LoginCredentials.integerArrayState0116[integerLocal28] = integerLocal16 + (integerLocal22 * integerLocal30 + (integerLocal29 * integerLocal19 + integerLocal25 * integerLocal31) >> 16);
                 integerLocal29 = mixedSupport138Argument7.integerArrayState0241[integerLocal28];
@@ -193,7 +193,7 @@ final class MixedSupport094 implements WidgetRenderer {
                 integerLocal29 = mixedSupport138Argument7.integerArrayState0244[integerLocal28];
                 integerLocal30 = mixedSupport138Argument7.integerArrayState0247[integerLocal28];
                 integerLocal31 = mixedSupport138Argument7.integerArrayState0243[integerLocal28];
-                RenderingSupport007.integerArrayState0122[integerLocal28] = integerLocal14 + (integerLocal23 * integerLocal31 + (integerLocal17 * integerLocal29 + integerLocal30 * integerLocal20) >> 16);
+                GameMenuPanel.integerArrayState0122[integerLocal28] = integerLocal14 + (integerLocal23 * integerLocal31 + (integerLocal17 * integerLocal29 + integerLocal30 * integerLocal20) >> 16);
                 UiComponentPart002.integerArrayState0013[integerLocal28] = integerLocal15 + (integerLocal24 * integerLocal31 + integerLocal18 * integerLocal29 + integerLocal30 * integerLocal21 >> 16);
                 MixedSupport021.integerArrayState0029[integerLocal28] = integerLocal16 + (integerLocal31 * integerLocal25 + integerLocal22 * integerLocal30 + integerLocal19 * integerLocal29 >> 16);
                 integerLocal28++;

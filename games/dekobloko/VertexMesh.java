@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport138 {
+final class VertexMesh {
     int[] integerArrayState0240;
     short[] shortArrayState0001;
     short[] shortArrayState0002;
@@ -49,7 +49,7 @@ final class MixedSupport138 {
     short[] shortArrayState0018;
     int integerState0854;
 
-    final void performAction1718(int integerArgument1) {
+    final void computeVertexBounds(int integerArgument1) {
         int integerLocal1 = 0;
         int integerLocal2;
         int integerLocal3;
@@ -70,7 +70,7 @@ final class MixedSupport138 {
         integerLocal3 = 32767;
         integerLocal4 = 32767;
         if (integerArgument1 != -14200) {
-          this.performAction1720(70, 90, (byte) -86, 59, -78);
+          this.scaleVertices(70, 90, (byte) -86, 59, -78);
         }
         integerLocal5 = -32768;
         integerLocal6 = -32768;
@@ -167,7 +167,7 @@ final class MixedSupport138 {
         int integerLocal36;
         integerLocal29 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          BirthDateValidator.performAction1350(RenderingSupport001.integerState0064, 109);
+          BirthDateValidator.performAction1350(DelayedOutboundPacket.integerState0064, 109);
           if (ValidationStatusIcon.sceneWidgetPart013State0002 != null) {
             MixedSupport039.sceneWidgetState0030.integerState0915 = 0;
             sceneWidgetLocal31 = MixedSupport039.sceneWidgetState0030;
@@ -262,13 +262,13 @@ final class MixedSupport138 {
                 MixedSupport046.booleanState0052 = false;
                 if (SceneWidgetNode.byteArrayState0012 == null) {
                   SceneWidgetNode.byteArrayState0012 = new byte[MixedSupport063.integerState0336];
-                  MixedSupport108.booleanArrayState0009 = new boolean[MixedSupport063.integerState0336];
+                  NodeDequeCursor.booleanArrayState0009 = new boolean[MixedSupport063.integerState0336];
                 }
                 LobbyRoomRow.booleanState0207 = false;
                 integerLocal30 = 0;
                 integerLocal35 = integerLocal30;
                 while (integerLocal30 < MixedSupport063.integerState0336) {
-                  MixedSupport108.booleanArrayState0009[integerLocal30] = false;
+                  NodeDequeCursor.booleanArrayState0009[integerLocal30] = false;
                   integerLocal30++;
                 }
                 MixedSupport127.performAction1629(-1, true, -1, 0, -1, MixedSupport063.integerState0336, ValidationStatusIcon.sceneWidgetPart013State0002, false);
@@ -289,7 +289,7 @@ final class MixedSupport138 {
                     objectLocal24 = objectLocal34;
                   }
                   for (integerLocal36 = 0; MixedSupport063.integerState0336 > integerLocal36; integerLocal36++) {
-                    if (MixedSupport108.booleanArrayState0009[integerLocal36]) {
+                    if (NodeDequeCursor.booleanArrayState0009[integerLocal36]) {
                       stringLocal28 = "<col=A00000>" + AccountFieldStatusIndicator.stringArrayState0026[integerLocal36] + "</col>";
                       objectLocal24 = stringLocal28;
                       objectLocal24 = stringLocal28;
@@ -319,7 +319,7 @@ final class MixedSupport138 {
           ((SceneWidget) (Object) stackSceneWidgetLocal14).performAction1772(stackBooleanLocal15, stackBooleanLocal16);
           PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.performAction1574(false);
           if (integerArgument4 != 48) {
-            MixedSupport138.performAction1721(49, 2, 67);
+            VertexMesh.performAction1721(49, 2, 67);
           }
           if (ValidationStatusIcon.sceneWidgetPart013State0002 != null) {
             if (ComponentDecorator.sceneWidgetState0078.integerState0891 != 0) {
@@ -342,7 +342,7 @@ final class MixedSupport138 {
         }
     }
 
-    private final void performAction1723(boolean booleanArgument1) {
+    private final void setVertexBoundsValid(boolean booleanArgument1) {
         this.booleanState0210 = booleanArgument1 ? true : false;
     }
 
@@ -353,7 +353,7 @@ final class MixedSupport138 {
         return MixedSupport068.computeResourceArchive0841(true, 1, integerArgument1, false, false, false);
     }
 
-    final void performAction1717(byte byteArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final void translateVertices(byte byteArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         int integerLocal1 = 0;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         for (integerLocal1 = 0; this.shortState0003 > integerLocal1; integerLocal1++) {
@@ -364,10 +364,10 @@ final class MixedSupport138 {
         if (byteArgument1 > -62) {
           this.byteState0004 = (byte) 59;
         }
-        this.performAction1723(false);
+        this.setVertexBoundsValid(false);
     }
 
-    final void performAction1720(int integerArgument1, int integerArgument2, byte byteArgument3, int integerArgument4, int integerArgument5) {
+    final void scaleVertices(int integerArgument1, int integerArgument2, byte byteArgument3, int integerArgument4, int integerArgument5) {
         int integerLocal1 = 0;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         int integerLocal3 = 19 % ((68 - byteArgument3) / 34);
@@ -376,7 +376,7 @@ final class MixedSupport138 {
           this.shortArrayState0004[integerLocal1] = (short)(integerArgument1 * this.shortArrayState0004[integerLocal1] / integerArgument5);
           this.shortArrayState0009[integerLocal1] = (short)(this.shortArrayState0009[integerLocal1] * integerArgument4 / integerArgument5);
         }
-        this.performAction1723(false);
+        this.setVertexBoundsValid(false);
     }
 
     public static void clearStaticReferences(byte byteArgument1) {
@@ -390,7 +390,7 @@ final class MixedSupport138 {
         networkSupport008State0001 = null;
     }
 
-    MixedSupport138() {
+    VertexMesh() {
         this.booleanState0210 = false;
         this.byteState0004 = (byte) 0;
     }

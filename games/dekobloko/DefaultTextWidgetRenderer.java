@@ -192,8 +192,8 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               stackIntegerLocal12 = textLineMetricsLocal2.bottomY;
             }
             integerLocal6 = stackIntegerLocal9 + Math.min(stackIntegerLocal10, Math.min(stackIntegerLocal11, stackIntegerLocal12));
-            RenderingSupport004.performAction0579(integerArgument5 + uiComponentArgument1.integerState0104, 20763, uiComponentArgument1.integerState0110 + (integerArgument4 + uiComponentArgument1.integerState0107), uiComponentArgument1.integerState0110 + integerArgument4, uiComponentArgument1.integerState0104 + integerArgument5 + uiComponentArgument1.integerState0108);
-            RenderingSupport001.networkSupport002State0001.performAction0176(integerLocal4, integerLocal5, integerLocal4, this.integerState0012, (byte) 64, integerLocal6);
+            AbstractSprite.performAction0579(integerArgument5 + uiComponentArgument1.integerState0104, 20763, uiComponentArgument1.integerState0110 + (integerArgument4 + uiComponentArgument1.integerState0107), uiComponentArgument1.integerState0110 + integerArgument4, uiComponentArgument1.integerState0104 + integerArgument5 + uiComponentArgument1.integerState0108);
+            DelayedOutboundPacket.networkSupport002State0001.performAction0176(integerLocal4, integerLocal5, integerLocal4, this.integerState0012, (byte) 64, integerLocal6);
             ByteStorage.performAction1060((byte) -5);
           }
           if (integerArgument3 != 1) {
@@ -443,7 +443,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             integerLocal11 = textLayoutLocal18.getLineIndexForTextOffset(false, integerLocal9);
             integerLocal12 = textLayoutLocal18.getLineIndexForTextOffset(false, integerLocal10);
-            RenderingSupport004.performAction0579(integerArgument3 + uiComponentArgument6.integerState0104, 20763, uiComponentArgument6.integerState0107 + integerArgument4 + uiComponentArgument6.integerState0110, uiComponentArgument6.integerState0110 + integerArgument4, integerArgument3 + (uiComponentArgument6.integerState0104 + uiComponentArgument6.integerState0108));
+            AbstractSprite.performAction0579(integerArgument3 + uiComponentArgument6.integerState0104, 20763, uiComponentArgument6.integerState0107 + integerArgument4 + uiComponentArgument6.integerState0110, uiComponentArgument6.integerState0110 + integerArgument4, integerArgument3 + (uiComponentArgument6.integerState0104 + uiComponentArgument6.integerState0108));
             for (integerLocal1 = integerLocal11; integerLocal1 <= integerLocal12; integerLocal1++) {
               textLineMetricsLocal13 = textLayoutLocal17.lines[integerLocal1];
               if (integerLocal1 == integerLocal11) {
@@ -462,7 +462,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                 stackIntegerLocal3 = textLayoutLocal18.getXForTextOffset((byte) -94, integerLocal10);
               }
               integerLocal15 = stackIntegerLocal3;
-              RenderingSupport001.networkSupport002State0001.performAction0174((byte) -115, textLineMetricsLocal13.topY + uiComponentArgument6.integerState0105 + (integerArgument3 - (-uiComponentArgument6.integerState0104 - this.integerState0003)), this.integerState0007 >>> 24, -integerLocal14 + integerLocal15, textLineMetricsLocal13.bottomY, this.integerState0007, this.getUnalignedTextOriginX(uiComponentArgument6, integerLocal14, 96, integerArgument4));
+              DelayedOutboundPacket.networkSupport002State0001.performAction0174((byte) -115, textLineMetricsLocal13.topY + uiComponentArgument6.integerState0105 + (integerArgument3 - (-uiComponentArgument6.integerState0104 - this.integerState0003)), this.integerState0007 >>> 24, -integerLocal14 + integerLocal15, textLineMetricsLocal13.bottomY, this.integerState0007, this.getUnalignedTextOriginX(uiComponentArgument6, integerLocal14, 96, integerArgument4));
             }
             ByteStorage.performAction1060((byte) -5);
           }
@@ -626,7 +626,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int integerLocal11;
         integerLocal10 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          RenderingSupport004.performAction0579(uiComponentArgument5.integerState0104 + integerArgument8, 20763, uiComponentArgument5.integerState0107 + (uiComponentArgument5.integerState0110 + integerArgument4), integerArgument4 + uiComponentArgument5.integerState0110, integerArgument8 + uiComponentArgument5.integerState0104 + uiComponentArgument5.integerState0108);
+          AbstractSprite.performAction0579(uiComponentArgument5.integerState0104 + integerArgument8, 20763, uiComponentArgument5.integerState0107 + (uiComponentArgument5.integerState0110 + integerArgument4), integerArgument4 + uiComponentArgument5.integerState0110, integerArgument8 + uiComponentArgument5.integerState0104 + uiComponentArgument5.integerState0108);
           if (!booleanArgument6) {
             return;
           }
@@ -826,7 +826,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int integerLocal1 = 0;
         try {
           integerLocal1 = (int)(0.5 + (double)(integerArgument5 * rawSoundArgument3.integerState0794) * Math.pow(2.0, 0.0008333333333333334 * (double)integerArgument1) / (double)PcmPlayer.integerState0209);
-          SecondaryNodeDequeIterator.pcmStreamMixerState0001.addSampleStream(rawSoundArgument3, integerLocal1, GameDomainSupport005.integerState0578 * integerArgument2, integerArgument4 << 6);
+          SecondaryNodeDequeIterator.pcmStreamMixerState0001.addSampleStream(rawSoundArgument3, integerLocal1, StartupArchiveLoadStep.integerState0578 * integerArgument2, integerArgument4 << 6);
         } catch (RuntimeException runtimeException) {
           throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "a.O(" + integerArgument1 + ',' + integerArgument2 + ',' + (rawSoundArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + integerArgument5 + ')');
         }

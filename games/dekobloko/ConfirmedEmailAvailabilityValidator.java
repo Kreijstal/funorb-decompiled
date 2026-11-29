@@ -48,7 +48,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!stringArgument1.equals(this.stringState0538)) {
             mixedSupport119Local1 = MixedSupport062.getEmailAvailabilityRequest(103, stringArgument1);
             if (!mixedSupport119Local1.computeBoolean1561(103)) {
-              stackValidationStatusLocal4 = DiagnosticSupport002.validationStatusState0002;
+              stackValidationStatusLocal4 = ContextualClientException.validationStatusState0002;
               return stackValidationStatusLocal4;
             }
             this.stringState0538 = stringArgument1;

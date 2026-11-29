@@ -13,7 +13,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
     public GuestPlayConfirmationForm() {
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.interactiveComponentState0009 = new InteractiveComponent(MixedSupport057.stringState0246, (WidgetEventListener) null);
-        this.interactiveComponentState0008 = new InteractiveComponent(GameDomainSupport002.stringState0146, (WidgetEventListener) null);
+        this.interactiveComponentState0008 = new InteractiveComponent(GameMenuOption.stringState0146, (WidgetEventListener) null);
         this.interactiveComponentState0007 = new InteractiveComponent(MixedSupport058.stringState0250, (WidgetEventListener) null);
         MixedSupport041 mixedSupport041Local1 = new MixedSupport041();
         this.interactiveComponentState0009.callbackContract004State0006 = (WidgetRenderer) ((Object) mixedSupport041Local1);
@@ -72,8 +72,8 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
           if (null != MixedSupport021.rgbSpriteArrayState0008) {
             integerLocal10 = MixedSupport021.rgbSpriteArrayState0008.length;
           } else {
-            if (MixedSupport140.rgbSpriteArrayState0031 != null) {
-              integerLocal10 = MixedSupport140.rgbSpriteArrayState0031.length;
+            if (ObjectCacheEntry.rgbSpriteArrayState0031 != null) {
+              integerLocal10 = ObjectCacheEntry.rgbSpriteArrayState0031.length;
             }
           }
           if (-1 != integerLocal10) {

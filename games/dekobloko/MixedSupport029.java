@@ -72,7 +72,7 @@ final class MixedSupport029 {
         }
         try {
           MixedSupport147.performAction1808((byte) -51, resourceArchiveArgument1);
-          GameDomainSupport005.performAction1210(resourceArchiveArgument1, -2);
+          StartupArchiveLoadStep.performAction1210(resourceArchiveArgument1, -2);
           MixedSupport032.performAction0471((byte) -113, resourceArchiveArgument1);
           MixedSupport010.performAction0141(-120);
           GameDomainSupport001.performAction0095(true);

@@ -253,7 +253,7 @@ final class SceneWidgetPart008 extends SceneWidget {
           stringLocal29 = stringLocal17;
           if (TextHotspotBounds.integerState0585 == 2) {
             charSequenceLocal21 = (CharSequence) ((Object) MixedSupport029.stringState0149);
-            stringLocal19 = NodeHashTableIterator.substituteIndexedPlaceholders(94, NetworkSupport009.stringState0388, new String[]{MixedSupport125.computeString1621(charSequenceLocal21, true)});
+            stringLocal19 = NodeHashTableIterator.substituteIndexedPlaceholders(94, NetworkSupport009.stringState0388, new String[]{StrongObjectCacheEntry.computeString1621(charSequenceLocal21, true)});
             stringLocal7 = NodeHashTableIterator.substituteIndexedPlaceholders(108, CacheWorkQueue.stringState0266, new String[]{stringLocal15});
             integerLocal8 = MixedSupport038.bitmapFontState0013.stringWidth(stringLocal19);
             integerLocal9 = MixedSupport038.bitmapFontState0013.stringWidth(stringLocal7);

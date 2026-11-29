@@ -239,8 +239,8 @@ final class LabeledWidgetContainer extends ComponentDecorator {
         int[] integerArrayLocal4 = null;
         int integerLocal5 = 0;
         int integerLocal6 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        RgbSprite[] rgbSpriteArrayLocal7 = new RgbSprite[GameDomainSupport002.integerState0177];
-        for (integerLocal1 = 0; integerLocal1 < GameDomainSupport002.integerState0177; integerLocal1++) {
+        RgbSprite[] rgbSpriteArrayLocal7 = new RgbSprite[GameMenuOption.integerState0177];
+        for (integerLocal1 = 0; integerLocal1 < GameMenuOption.integerState0177; integerLocal1++) {
           integerLocal2 = MixedSupport052.integerArrayState0054[integerLocal1] * MixedSupport123.integerArrayState0208[integerLocal1];
           byteArrayLocal3 = SceneWidgetPart011.byteArrayArrayState0008[integerLocal1];
           integerArrayLocal4 = new int[integerLocal2];

@@ -158,7 +158,7 @@ final class SceneWidgetPart012 extends SceneWidget {
         }
         NetworkSupport001.sceneWidgetState0003 = new SceneWidget(0L, (SceneWidget) null);
         if (!MixedSupport097.booleanState0133) {
-          NetworkSupport001.sceneWidgetState0003.performAction1768(RenderingSupport004.sceneWidgetState0039, -16834);
+          NetworkSupport001.sceneWidgetState0003.performAction1768(AbstractSprite.sceneWidgetState0039, -16834);
           MixedSupport023.mixedSupport006State0001 = new MixedSupport006(MixedSupport127.stringState0554, NetworkSupport001.sceneWidgetState0003);
           ValidationStatusIcon.sceneWidgetState0035 = new SceneWidget(0L, (SceneWidget) null);
           ValidationStatusIcon.sceneWidgetState0035.performAction1768(MixedSupport023.mixedSupport006State0001.sceneWidgetPart011State0001, -16834);
@@ -167,7 +167,7 @@ final class SceneWidgetPart012 extends SceneWidget {
           return;
         }
         NetworkSupport001.sceneWidgetState0003.performAction1768(DirectByteStorage.sceneWidgetState0034, -16834);
-        NetworkSupport001.sceneWidgetState0003.performAction1768(RenderingSupport004.sceneWidgetState0039, -16834);
+        NetworkSupport001.sceneWidgetState0003.performAction1768(AbstractSprite.sceneWidgetState0039, -16834);
         MixedSupport023.mixedSupport006State0001 = new MixedSupport006(MixedSupport127.stringState0554, NetworkSupport001.sceneWidgetState0003);
         ValidationStatusIcon.sceneWidgetState0035 = new SceneWidget(0L, (SceneWidget) null);
         ValidationStatusIcon.sceneWidgetState0035.performAction1768(MixedSupport023.mixedSupport006State0001.sceneWidgetPart011State0001, -16834);

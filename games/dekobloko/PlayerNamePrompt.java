@@ -312,12 +312,12 @@ final class PlayerNamePrompt extends SceneWidget {
         RuntimeException runtimeExceptionLocal33 = null;
         try {
           GameDomainSupport001.performAction0096(false, resourceArchiveArgument16, indexedSpriteArrayArgument3, integerArrayArgument12, resourceArchiveArgument8);
-          MixedSupport074.performAction0928(resourceArchiveArgument16, 32373);
+          WeightedObjectCache.performAction0928(resourceArchiveArgument16, 32373);
           BirthDateChatEnableForm.performAction1046(integerArgument7, stringArrayArgument20, byteArrayArgument1, resourceArchiveArgument16, -8894, stringArrayArrayArgument9, rgbSpriteArrayArrayArgument10, integerArgument2, stringArrayArrayArgument15, stringArrayArgument18, stringArrayArgument5, rgbSpriteArrayArrayArgument13, integerArgument17, byteArrayArgument14, integerArrayArgument19);
           if (integerArgument6 != 3) {
             PlayerNamePrompt.discardDeclaredStaticReferences(-36);
           }
-          MixedSupport125.performAction1619(46, resourceArchiveArgument16, booleanArgument11, resourceArchiveArgument4);
+          StrongObjectCacheEntry.performAction1619(46, resourceArchiveArgument16, booleanArgument11, resourceArchiveArgument4);
           RenderingSupport003.performAction0568((byte) 123);
           SceneWidgetPart012.performAction1612((byte) -27);
           MixedSupport033.performAction0499(18);

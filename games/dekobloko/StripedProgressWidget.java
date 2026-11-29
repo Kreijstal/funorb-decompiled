@@ -55,7 +55,7 @@ final class StripedProgressWidget extends UiComponent {
         int integerLocal2 = integerArgument4 + this.integerState0104;
         this.drawStripeTexture(-2044, integerLocal2, integerLocal1, this.rgbSpriteArrayState0023[0]);
         if (65536 > this.integerState0680) {
-          RenderingSupport004.performAction0579(integerLocal2, 20763, integerLocal1 + this.integerState0107, integerLocal1 + (this.integerState0680 * this.integerState0107 >> 16), this.integerState0108 + integerLocal2);
+          AbstractSprite.performAction0579(integerLocal2, 20763, integerLocal1 + this.integerState0107, integerLocal1 + (this.integerState0680 * this.integerState0107 >> 16), this.integerState0108 + integerLocal2);
           this.drawStripeTexture(-2044, integerLocal2, integerLocal1, this.rgbSpriteArrayState0023[1]);
           ByteStorage.performAction1060((byte) -5);
         }
@@ -185,7 +185,7 @@ final class StripedProgressWidget extends UiComponent {
           if (integerArgument1 != -2044) {
             StripedProgressWidget.performAction1398(true, 38);
           }
-          RenderingSupport004.performAction0579(integerArgument2, 20763, integerLocal6 - this.rgbSpriteState0048.integerState0258, this.rgbSpriteState0048.integerState0258 + integerArgument3, this.integerState0108 + integerArgument2);
+          AbstractSprite.performAction0579(integerArgument2, 20763, integerLocal6 - this.rgbSpriteState0048.integerState0258, this.rgbSpriteState0048.integerState0258 + integerArgument3, this.integerState0108 + integerArgument2);
           for (integerLocal1 = integerArgument3 - this.integerState0679; integerLocal6 > integerLocal1; integerLocal1 = integerLocal1 + rgbSpriteArgument4.integerState0258) {
             rgbSpriteArgument4.draw(integerLocal1, integerArgument2);
           }

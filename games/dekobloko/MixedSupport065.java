@@ -39,7 +39,7 @@ final class MixedSupport065 {
               integerLocal1 = 1;
               MixedSupport016.booleanState0016 = false;
             }
-            RenderingSupport001.drawStartupProgressBar(DisplayNameSelectionPanel.computeInteger0320(true), integerLocal1 != 0, 6, TextLayout.computeString0231(-11777), MixedSupport035.colorState0001);
+            DelayedOutboundPacket.drawStartupProgressBar(DisplayNameSelectionPanel.computeInteger0320(true), integerLocal1 != 0, 6, TextLayout.computeString0231(-11777), MixedSupport035.colorState0001);
           }
           if (integerArgument3 == -6351) {
             return;

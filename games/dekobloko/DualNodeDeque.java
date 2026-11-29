@@ -17,8 +17,8 @@ final class DualNodeDeque {
         if (!(GuestPlayConfirmationForm.integerState0437 <= integerLocal1)) {
           integerLocal1 = GuestPlayConfirmationForm.integerState0437;
         }
-        if (integerLocal1 < RenderingSupport001.integerState0064) {
-          integerLocal1 = RenderingSupport001.integerState0064;
+        if (integerLocal1 < DelayedOutboundPacket.integerState0064) {
+          integerLocal1 = DelayedOutboundPacket.integerState0064;
         }
         if (integerArgument1 != -28199) {
           integerState0015 = -18;

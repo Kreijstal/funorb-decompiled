@@ -81,7 +81,7 @@ final class MixedSupport041 extends DefaultTextWidgetRenderer {
 
     private MixedSupport041(int integerArgument1, int integerArgument2, int integerArgument3) {
         this.integerState0236 = integerArgument1;
-        this.bitmapFontState0001 = GameDomainSupport002.bitmapFontState0012;
+        this.bitmapFontState0001 = GameMenuOption.bitmapFontState0012;
         this.rgbSpriteArrayState0012 = MixedSupport110.rgbSpriteArrayState0024;
         this.integerState0235 = integerArgument3;
         this.integerState0237 = integerArgument2;

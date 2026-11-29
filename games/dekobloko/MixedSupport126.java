@@ -37,7 +37,7 @@ final class MixedSupport126 {
               }
               integerLocal2 = integerLocal2 + (BufferedSocket.integerState0665 + ((AccountFieldStatusIndicator.integerState0575 << 1) + NineSliceSprite.integerState0100));
             } else {
-              integerLocal2 = integerLocal2 + RenderingSupport007.integerState0362;
+              integerLocal2 = integerLocal2 + GameMenuPanel.integerState0362;
             }
             integerLocal1++;
           }

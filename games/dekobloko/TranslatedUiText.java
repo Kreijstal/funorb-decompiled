@@ -246,7 +246,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("mu_lobby_name", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport014.stringState0069 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  StartupArchiveLoadQueue.stringState0069 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("mu_lobby_rating", -15192);
                 if (null != byteArrayState0015) {
@@ -434,7 +434,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("mu_chat_lobby_friends_only", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport138.stringState0592 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  VertexMesh.stringState0592 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("mu_chat_lobby_friends", -15192);
                 if (byteArrayState0015 != null) {
@@ -466,7 +466,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("mu_chat_pm_friends_only", -15192);
                 if (byteArrayState0015 != null) {
-                  GameDomainSupport002.stringState0143 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringState0143 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("mu_chat_pm_friends", -15192);
                 if (null != byteArrayState0015) {
@@ -482,7 +482,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("your_rating_is_x", -15192);
                 if (null != byteArrayState0015) {
-                  RenderingSupport007.stringState0306 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuPanel.stringState0306 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("you_are_on_x_server", -15192);
                 if (null != byteArrayState0015) {
@@ -534,11 +534,11 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("game_full", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport014.stringState0066 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  StartupArchiveLoadQueue.stringState0066 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("join_requests_one", -15192);
                 if (null != byteArrayState0015) {
-                  GameDomainSupport002.stringState0141 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringState0141 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("join_requests_many", -15192);
                 if (byteArrayState0015 != null) {
@@ -654,7 +654,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("you_cannot_join_in_progress", -15192);
                 if (null != byteArrayState0015) {
-                  GameDomainSupport002.stringState0144 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringState0144 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("you_can_spectate", -15192);
                 if (null != byteArrayState0015) {
@@ -666,7 +666,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("spectate_xs_game", -15192);
                 if (byteArrayState0015 != null) {
-                  GameDomainSupport002.stringState0145 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringState0145 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("hide_players_in_xs_game", -15192);
                 if (byteArrayState0015 != null) {
@@ -726,7 +726,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("dob_chatdisabled", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport138.stringState0591 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  VertexMesh.stringState0591 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("dob_enterforchat", -15192);
                 if (byteArrayState0015 != null) {
@@ -866,7 +866,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("gameopt_trychanging2", -15192);
                 if (byteArrayState0015 != null) {
-                  GameDomainSupport005.stringState0405 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  StartupArchiveLoadStep.stringState0405 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("gameopt_needchanging1", -15192);
                 if (byteArrayState0015 != null) {
@@ -988,7 +988,7 @@ final class TranslatedUiText {
             void loadAccountFormsAndLoadingText() throws java.lang.RuntimeException {
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("rule_1_2", -15192);
                 if (byteArrayState0015 != null) {
-                  RenderingSupport004.stringState0202 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  AbstractSprite.stringState0202 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("rule_1_3", -15192);
                 if (null != byteArrayState0015) {
@@ -1008,7 +1008,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("rule_2_1", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport014.stringState0067 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  StartupArchiveLoadQueue.stringState0067 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("rule_2_2", -15192);
                 if (null != byteArrayState0015) {
@@ -1052,7 +1052,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("reloadgame", -15192);
                 if (byteArrayState0015 != null) {
-                  GameDomainSupport005.stringState0406 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  StartupArchiveLoadStep.stringState0406 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("toserverlist", -15192);
                 if (byteArrayState0015 != null) {
@@ -1084,7 +1084,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("goback", -15192);
                 if (null != byteArrayState0015) {
-                  GameDomainSupport002.stringState0146 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringState0146 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("otheroptions", -15192);
                 if (null != byteArrayState0015) {
@@ -1348,51 +1348,51 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("monthnames,0", -15192);
                 if (byteArrayState0015 != null) {
-                  GameDomainSupport002.stringArrayState0010[0] = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringArrayState0010[0] = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("monthnames,1", -15192);
                 if (null != byteArrayState0015) {
-                  GameDomainSupport002.stringArrayState0010[1] = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringArrayState0010[1] = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("monthnames,2", -15192);
                 if (byteArrayState0015 != null) {
-                  GameDomainSupport002.stringArrayState0010[2] = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringArrayState0010[2] = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("monthnames,3", -15192);
                 if (null != byteArrayState0015) {
-                  GameDomainSupport002.stringArrayState0010[3] = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringArrayState0010[3] = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("monthnames,4", -15192);
                 if (null != byteArrayState0015) {
-                  GameDomainSupport002.stringArrayState0010[4] = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringArrayState0010[4] = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("monthnames,5", -15192);
                 if (byteArrayState0015 != null) {
-                  GameDomainSupport002.stringArrayState0010[5] = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringArrayState0010[5] = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("monthnames,6", -15192);
                 if (byteArrayState0015 != null) {
-                  GameDomainSupport002.stringArrayState0010[6] = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringArrayState0010[6] = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("monthnames,7", -15192);
                 if (null != byteArrayState0015) {
-                  GameDomainSupport002.stringArrayState0010[7] = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringArrayState0010[7] = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("monthnames,8", -15192);
                 if (byteArrayState0015 != null) {
-                  GameDomainSupport002.stringArrayState0010[8] = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringArrayState0010[8] = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("monthnames,9", -15192);
                 if (null != byteArrayState0015) {
-                  GameDomainSupport002.stringArrayState0010[9] = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringArrayState0010[9] = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("monthnames,10", -15192);
                 if (null != byteArrayState0015) {
-                  GameDomainSupport002.stringArrayState0010[10] = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringArrayState0010[10] = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("monthnames,11", -15192);
                 if (null != byteArrayState0015) {
-                  GameDomainSupport002.stringArrayState0010[11] = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  GameMenuOption.stringArrayState0010[11] = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("create_welcome", -15192);
                 if (byteArrayState0015 != null) {
@@ -1484,7 +1484,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("login_username_email", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport125.stringState0548 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  StrongObjectCacheEntry.stringState0548 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("login_username", -15192);
                 if (byteArrayState0015 != null) {
@@ -1548,7 +1548,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("create_password_confirm_tooltip", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport125.stringState0547 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  StrongObjectCacheEntry.stringState0547 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("create_email_tooltip", -15192);
                 if (byteArrayState0015 != null) {
@@ -1652,7 +1652,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("create_alert_invaliddate", -15192);
                 if (null != byteArrayState0015) {
-                  RenderingSupport001.stringState0045 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  DelayedOutboundPacket.stringState0045 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("create_alert_invalidage", -15192);
                 if (null != byteArrayState0015) {
@@ -2033,7 +2033,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("endgame", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport074.stringState0322 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  WeightedObjectCache.stringState0322 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("endtutorial", -15192);
                 if (byteArrayState0015 != null) {
@@ -2053,7 +2053,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("previous", -15192);
                 if (byteArrayState0015 != null) {
-                  DiagnosticSupport002.stringState0271 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  ContextualClientException.stringState0271 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("prev", -15192);
                 if (null != byteArrayState0015) {
@@ -2537,7 +2537,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("keychar_the_character_under_questionmark", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport002.characterState0001 = DiagnosticSupport002.decodeCp1252Byte(byteArrayState0015[0], (byte) 96);
+                  MixedSupport002.characterState0001 = ContextualClientException.decodeCp1252Byte(byteArrayState0015[0], (byte) 96);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("rating_noratings", -15192);
                 if (byteArrayState0015 != null) {

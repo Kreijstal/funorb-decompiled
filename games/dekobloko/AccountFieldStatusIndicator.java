@@ -103,7 +103,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
             this.takeFocus(true, (UiComponent) null);
             integerLocal3 = callbackContract012Local12.getTextOriginY(integerArgument4, 0, (UiComponent) (this)) + (callbackContract012Local12.getTextLayout((UiComponent) (this), (byte) 44).getLayoutHeight(-1) >> 1);
             if (CachedArchiveSource.validationStatusState0004 != validationStatusLocal1 &&
-              DiagnosticSupport002.validationStatusState0002 != validationStatusLocal1) {
+              ContextualClientException.validationStatusState0002 != validationStatusLocal1) {
               if (validationStatusLocal1 == ReturnedShapeUpdate.validationStatusState0005) {
                 rgbSpriteLocal8 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[2];
                 rgbSpriteLocal8.drawAdditive(integerLocal2, integerLocal3 - (rgbSpriteLocal8.integerState0255 >> 1), 256);
@@ -135,7 +135,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
           }
           integerLocal46 = callbackContract012Local12.getTextOriginY(integerArgument4, 0, (UiComponent) (this)) + (callbackContract012Local12.getTextLayout((UiComponent) (this), (byte) 44).getLayoutHeight(-1) >> 1);
           if (CachedArchiveSource.validationStatusState0004 != validationStatusLocal1 &&
-            DiagnosticSupport002.validationStatusState0002 != validationStatusLocal1) {
+            ContextualClientException.validationStatusState0002 != validationStatusLocal1) {
             if (validationStatusLocal1 == ReturnedShapeUpdate.validationStatusState0005) {
               rgbSpriteLocal18 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[2];
               rgbSpriteLocal18.drawAdditive(integerLocal2, integerLocal46 - (rgbSpriteLocal18.integerState0255 >> 1), 256);
@@ -173,7 +173,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
           this.rgbSpriteState0039.drawAdditive(integerLocal2 - (rgbSpriteLocal20.integerState0254 >> 1), integerLocal46 - rgbSpriteLocal20.integerState0260, 256);
           return;
         }
-        if (DiagnosticSupport002.validationStatusState0002 != validationStatusLocal1) {
+        if (ContextualClientException.validationStatusState0002 != validationStatusLocal1) {
           stringLocal13 = this.callbackContract011State0003.getValidationMessage((byte) 107);
           if (stringLocal13 == null) {
             stringLocal13 = this.stringState0400;
@@ -191,7 +191,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
             this.takeFocus(true, (UiComponent) null);
             integerLocal37 = callbackContract012Local33.getTextOriginY(integerArgument4, 0, (UiComponent) (this)) + (callbackContract012Local33.getTextLayout((UiComponent) (this), (byte) 44).getLayoutHeight(-1) >> 1);
             if (CachedArchiveSource.validationStatusState0004 != validationStatusLocal52 &&
-              DiagnosticSupport002.validationStatusState0002 != validationStatusLocal52) {
+              ContextualClientException.validationStatusState0002 != validationStatusLocal52) {
               if (validationStatusLocal52 == ReturnedShapeUpdate.validationStatusState0005) {
                 rgbSpriteLocal21 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[2];
                 rgbSpriteLocal21.drawAdditive(integerLocal35, integerLocal37 - (rgbSpriteLocal21.integerState0255 >> 1), 256);
@@ -223,7 +223,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
           }
           integerLocal49 = callbackContract012Local33.getTextOriginY(integerArgument4, 0, (UiComponent) (this)) + (callbackContract012Local33.getTextLayout((UiComponent) (this), (byte) 44).getLayoutHeight(-1) >> 1);
           if (CachedArchiveSource.validationStatusState0004 != validationStatusLocal52 &&
-            DiagnosticSupport002.validationStatusState0002 != validationStatusLocal52) {
+            ContextualClientException.validationStatusState0002 != validationStatusLocal52) {
             if (validationStatusLocal52 == ReturnedShapeUpdate.validationStatusState0005) {
               rgbSpriteLocal24 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[2];
               rgbSpriteLocal24.drawAdditive(integerLocal35, integerLocal49 - (rgbSpriteLocal24.integerState0255 >> 1), 256);
@@ -270,7 +270,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
         if (integerArgument2 < -103) {
           integerLocal38 = callbackContract012Local34.getTextOriginY(integerArgument4, 0, (UiComponent) (this)) + (callbackContract012Local34.getTextLayout((UiComponent) (this), (byte) 44).getLayoutHeight(-1) >> 1);
           if (CachedArchiveSource.validationStatusState0004 != validationStatusLocal53 &&
-            DiagnosticSupport002.validationStatusState0002 != validationStatusLocal53) {
+            ContextualClientException.validationStatusState0002 != validationStatusLocal53) {
             if (validationStatusLocal53 == ReturnedShapeUpdate.validationStatusState0005) {
               rgbSpriteLocal30 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[2];
               rgbSpriteLocal30.drawAdditive(integerLocal36, integerLocal38 - (rgbSpriteLocal30.integerState0255 >> 1), 256);
@@ -312,7 +312,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
         this.takeFocus(true, (UiComponent) null);
         integerLocal39 = callbackContract012Local34.getTextOriginY(integerArgument4, 0, (UiComponent) (this)) + (callbackContract012Local34.getTextLayout((UiComponent) (this), (byte) 44).getLayoutHeight(-1) >> 1);
         if (CachedArchiveSource.validationStatusState0004 != validationStatusLocal53 &&
-          DiagnosticSupport002.validationStatusState0002 != validationStatusLocal53) {
+          ContextualClientException.validationStatusState0002 != validationStatusLocal53) {
           if (validationStatusLocal53 == ReturnedShapeUpdate.validationStatusState0005) {
             rgbSpriteLocal27 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[2];
             rgbSpriteLocal27.drawAdditive(integerLocal36, integerLocal39 - (rgbSpriteLocal27.integerState0255 >> 1), 256);

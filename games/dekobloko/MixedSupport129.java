@@ -7,7 +7,7 @@ final class MixedSupport129 extends HashNode {
     static String stringState0559;
     int integerState0801;
 
-    final static void performAction1653(MixedSupport138 mixedSupport138Argument1, int integerArgument2, int integerArgument3, int integerArgument4, boolean booleanArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
+    final static void performAction1653(VertexMesh mixedSupport138Argument1, int integerArgument2, int integerArgument3, int integerArgument4, boolean booleanArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
         int stackIntegerLocal1 = 0;
         int[] stackIntegerArrayLocal2 = null;
         int stackIntegerLocal3 = 0;
@@ -65,7 +65,7 @@ final class MixedSupport129 extends HashNode {
         int integerLocal55 = 0;
         int integerLocal56 = 0;
         int[] integerArrayLocal57 = null;
-        MixedSupport138 mixedSupport138Local58 = null;
+        VertexMesh mixedSupport138Local58 = null;
         int[] integerArrayLocal59 = null;
         int[] integerArrayLocal60 = null;
         byte[] byteArrayLocal61 = null;
@@ -243,7 +243,7 @@ final class MixedSupport129 extends HashNode {
         RuntimeException caughtExceptionLocal8 = null;
         integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          if (!MixedSupport014.computeBoolean0198(booleanArgument2, charSequenceArgument1, 4564)) {
+          if (!StartupArchiveLoadQueue.computeBoolean0198(booleanArgument2, charSequenceArgument1, 4564)) {
             return false;
           }
           for (integerLocal1 = 0; integerLocal1 < charSequenceArgument1.length(); integerLocal1++) {

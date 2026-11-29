@@ -6,7 +6,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int integerState0089;
     private int integerState0090;
     static int integerState0091;
-    static RenderingSupport007 renderingSupport007State0002;
+    static GameMenuPanel renderingSupport007State0002;
     private int integerState0092;
     private UiComponent uiComponentState0001;
     private MixedSupport057 mixedSupport057State0001;
@@ -275,10 +275,10 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         byte[] byteArrayLocal14 = null;
         byte[] byteArrayLocal15 = null;
         integerLocal10 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        rgbSpriteArrayLocal4 = new RgbSprite[GameDomainSupport002.integerState0177];
+        rgbSpriteArrayLocal4 = new RgbSprite[GameMenuOption.integerState0177];
         integerLocal5 = integerArgument1;
         boolean naturalLoopExitLocal16 = false;
-        while (!(naturalLoopExitLocal16 = (!(integerLocal5 < GameDomainSupport002.integerState0177)))) {
+        while (!(naturalLoopExitLocal16 = (!(integerLocal5 < GameMenuOption.integerState0177)))) {
           integerLocal6 = MixedSupport052.integerArrayState0054[integerLocal5] * MixedSupport123.integerArrayState0208[integerLocal5];
           byteArrayLocal14 = SceneWidgetPart011.byteArrayArrayState0008[integerLocal5];
           stackOut_2_0 = MixedSupport022.booleanArrayState0004[integerLocal5];

@@ -216,7 +216,7 @@ class UiComponent extends HashNode {
     }
 
     UiComponent(String stringArgument1, WidgetEventListener callbackContract006Argument2) {
-        this(stringArgument1, RenderingSupport001.networkSupport002State0001.callbackContract004State0005, callbackContract006Argument2);
+        this(stringArgument1, DelayedOutboundPacket.networkSupport002State0001.callbackContract004State0005, callbackContract006Argument2);
     }
 
     final static void performAction0208(int integerArgument1, byte byteArgument2, int integerArgument3, String stringArgument4, int integerArgument5, String stringArgument6) {
@@ -295,7 +295,7 @@ class UiComponent extends HashNode {
     }
 
     final static void performAction0212(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, String stringArgument6, PlatformService platformServiceArgument7, int integerArgument8, int integerArgument9) {
-        MixedSupport014.integerState0099 = integerArgument5;
+        StartupArchiveLoadQueue.integerState0099 = integerArgument5;
         MixedSupport039.integerState0233 = integerArgument3;
         ModalDialog.platformServiceState0001 = platformServiceArgument7;
         MixedSupport050.integerState0265 = integerArgument1;
@@ -325,7 +325,7 @@ class UiComponent extends HashNode {
         if (null != MixedSupport126.stringState0552) {
           stringLocal1 = MixedSupport126.stringState0552;
           String stringLocal2 = stringLocal1;
-          DiagnosticSupport002.performAction0763((byte) 107, NodeHashTableIterator.substituteIndexedPlaceholders(117, MixedSupport117.stringState0517, new String[]{stringLocal1}));
+          ContextualClientException.performAction0763((byte) 107, NodeHashTableIterator.substituteIndexedPlaceholders(117, MixedSupport117.stringState0517, new String[]{stringLocal1}));
           MixedSupport126.stringState0552 = null;
         }
         if (integerArgument1 <= 99) {
@@ -428,7 +428,7 @@ class UiComponent extends HashNode {
           }
           stringLocal4 = RichTextLayout.computeString0397(true);
           if (stringLocal4 != null) {
-            RenderingSupport001.networkSupport002State0001.performAction0180(stringLocal4, byteArgument3 + 71, ClientException.integerState0142, AccountFieldStatusIndicator.integerState0573);
+            DelayedOutboundPacket.networkSupport002State0001.performAction0180(stringLocal4, byteArgument3 + 71, ClientException.integerState0142, AccountFieldStatusIndicator.integerState0573);
           }
           return;
         }
@@ -443,7 +443,7 @@ class UiComponent extends HashNode {
         }
         stringLocal5 = RichTextLayout.computeString0397(true);
         if (stringLocal5 != null) {
-          RenderingSupport001.networkSupport002State0001.performAction0180(stringLocal5, byteArgument3 + 71, ClientException.integerState0142, AccountFieldStatusIndicator.integerState0573);
+          DelayedOutboundPacket.networkSupport002State0001.performAction0180(stringLocal5, byteArgument3 + 71, ClientException.integerState0142, AccountFieldStatusIndicator.integerState0573);
         }
     }
 

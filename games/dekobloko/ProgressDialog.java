@@ -34,7 +34,7 @@ final class ProgressDialog extends ResizableModalDialog {
         try {
           this.stringState0458 = stringArgument2;
           if (this.stringState0458 != null) {
-            integerLocal1 = GameDomainSupport002.bitmapFontState0012.textHeight(this.stringState0458, 260, GameDomainSupport002.bitmapFontState0012.integerState0518);
+            integerLocal1 = GameMenuOption.bitmapFontState0012.textHeight(this.stringState0458, 260, GameMenuOption.bitmapFontState0012.integerState0518);
             this.setCenteredSize(112, 300, integerLocal1 + 150);
           }
           this.uiComponentPart027State0002 = new StripedProgressWidget(13, 50, 274, 30, 15, 2113632, 4210752);
@@ -347,13 +347,13 @@ final class ProgressDialog extends ResizableModalDialog {
 
     final void drawDialogBackground(int integerArgument1, int integerArgument2, int integerArgument3) {
         super.drawDialogBackground(-128, integerArgument2, integerArgument3);
-        GameDomainSupport002.bitmapFontState0012.drawCentred(this.stringState0459, (this.integerState0107 >> 1) + integerArgument3, 103 + integerArgument2, 16777215, -1);
+        GameMenuOption.bitmapFontState0012.drawCentred(this.stringState0459, (this.integerState0107 >> 1) + integerArgument3, 103 + integerArgument2, 16777215, -1);
         if (integerArgument1 >= -127) {
           return;
         }
         if (null != this.stringState0458) {
           SoftwareRaster.drawHorizontalLine(integerArgument3 + 20, integerArgument2 + 113, 260, 8421504);
-          GameDomainSupport002.bitmapFontState0012.drawParagraph(this.stringState0458, integerArgument3 + 20, 128 + integerArgument2, 260, 100, 16777215, -1, 1, 0, GameDomainSupport002.bitmapFontState0012.integerState0518);
+          GameMenuOption.bitmapFontState0012.drawParagraph(this.stringState0458, integerArgument3 + 20, 128 + integerArgument2, 260, 100, 16777215, -1, 1, 0, GameMenuOption.bitmapFontState0012.integerState0518);
         }
     }
 

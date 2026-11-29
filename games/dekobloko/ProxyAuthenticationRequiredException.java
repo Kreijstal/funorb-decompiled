@@ -115,7 +115,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           }
           for (integerLocal1 = 0; integerLocal1 < 50; integerLocal1++) {
             if (null != platformServiceArgument3.eventQueueState0001.peekEvent()) {
-              MixedSupport125.sleepMillis(1L, -128);
+              StrongObjectCacheEntry.sleepMillis(1L, -128);
               continue;
             }
             break;

@@ -32,12 +32,12 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         int integerLocal1 = 1;
         this.uiComponentPart009State0001 = new UiComponentPart009("", (WidgetEventListener) null, integerLocal1 != 0);
         this.interactiveComponentState0012 = new InteractiveComponent(DraggableWidgetContainer.stringState0497, (WidgetEventListener) null);
-        this.interactiveComponentState0013 = new InteractiveComponent(GameDomainSupport002.stringState0146, (WidgetEventListener) null);
+        this.interactiveComponentState0013 = new InteractiveComponent(GameMenuOption.stringState0146, (WidgetEventListener) null);
         this.uiComponentPart021State0002.stringState0080 = RichTextLayout.stringState0136;
         this.uiComponentPart021State0007.stringState0080 = ArchiveIndex.stringState0011;
         this.uiComponentPart021State0004.stringState0080 = MixedSupport002.stringState0004;
         this.uiComponentPart021State0005.stringState0080 = MixedSupport145.stringState0609;
-        this.uiComponentPart021State0006.stringState0080 = MixedSupport125.stringState0547;
+        this.uiComponentPart021State0006.stringState0080 = StrongObjectCacheEntry.stringState0547;
         this.uiComponentPart021State0003.stringState0080 = MixedSupport035.stringState0165;
         this.uiComponentPart009State0001.stringState0080 = InputAdapter001.stringState0034;
         this.uiComponentPart021State0002.setFieldValidator(new PlayerNameAvailabilityValidator(this.uiComponentPart021State0002), -5362);
@@ -523,11 +523,11 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
             }
           }
           if (NetworkArchiveRequestManager.sceneWidgetState0098.integerState0891 != 0) {
-            MixedSupport097.sceneWidgetPart007State0001 = new SceneWidgetPart007(NetworkArchiveRequestManager.sceneWidgetState0098.integerState0892, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0886, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0896, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0915, integerArgument1, MusicTrack.sceneWidgetState0127, MixedSupport121.sceneWidgetState0119, FullscreenStatusDialog.sceneWidgetState0053, MixedSupport125.sceneWidgetState0125, InputAdapter001.sceneWidgetPart003State0001, NameSuggestionsPanel.sceneWidgetState0019, (String) null, 0L);
+            MixedSupport097.sceneWidgetPart007State0001 = new SceneWidgetPart007(NetworkArchiveRequestManager.sceneWidgetState0098.integerState0892, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0886, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0896, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0915, integerArgument1, MusicTrack.sceneWidgetState0127, MixedSupport121.sceneWidgetState0119, FullscreenStatusDialog.sceneWidgetState0053, StrongObjectCacheEntry.sceneWidgetState0125, InputAdapter001.sceneWidgetPart003State0001, NameSuggestionsPanel.sceneWidgetState0019, (String) null, 0L);
           }
           mixedSupport056Local8 = AccountCreationResultPanel.computeMixedSupport0561813((byte) 55, ComponentContainer.integerState0377, integerArgument4, SecondaryNodeHashTable.integerState0540);
           if (mixedSupport056Local8 != null) {
-            MixedSupport014.performAction0193(mixedSupport056Local8, false);
+            StartupArchiveLoadQueue.performAction0193(mixedSupport056Local8, false);
           }
           stringLocal7 = ArchiveRequest.computeString1487(-36);
           if (stringLocal7 != null) {

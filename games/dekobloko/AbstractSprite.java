@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-abstract class RenderingSupport004 extends DualNode {
+abstract class AbstractSprite extends DualNode {
     int integerState0254;
     static Random randomState0002;
     int integerState0255;
@@ -49,7 +49,7 @@ abstract class RenderingSupport004 extends DualNode {
             throw new IllegalArgumentException();
           }
           if (integerArgument2 <= 48) {
-            RenderingSupport004.clearStaticReferences(-68);
+            AbstractSprite.clearStaticReferences(-68);
           }
           integerArrayLocal22 = new int[256];
           integerArrayLocal17 = integerArrayLocal22;
@@ -109,7 +109,7 @@ abstract class RenderingSupport004 extends DualNode {
           SoftwareRaster.intersectClip(integerArgument4, integerArgument1, integerArgument3, integerArgument5);
           return;
         }
-        RenderingSupport004.computeInteger0581(119, 2);
+        AbstractSprite.computeInteger0581(119, 2);
         SoftwareRaster.intersectClip(integerArgument4, integerArgument1, integerArgument3, integerArgument5);
     }
 
@@ -119,11 +119,11 @@ abstract class RenderingSupport004 extends DualNode {
         sceneWidgetState0040 = null;
         sceneWidgetState0039 = null;
         if (integerArgument1 != 0) {
-          RenderingSupport004.clearStaticReferences(-109);
+          AbstractSprite.clearStaticReferences(-109);
         }
     }
 
-    RenderingSupport004() {
+    AbstractSprite() {
     }
 
     static {

@@ -345,11 +345,11 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                 stackSceneWidgetPart014Local6 = stackOut_20_0;
                 if (integerLocal33 == 0) {
                   if (stackSceneWidgetPart014Local6.nodeDequeState0034 == null) {
-                    sceneWidgetPart014Local21.sceneWidgetState0147 = new SceneWidget(0L, RenderingSupport004.sceneWidgetState0040);
+                    sceneWidgetPart014Local21.sceneWidgetState0147 = new SceneWidget(0L, AbstractSprite.sceneWidgetState0040);
                     sceneWidgetPart014Local21.performAction1768(sceneWidgetPart014Local21.sceneWidgetState0147, -16834);
                     sceneWidgetPart014Local21.sceneWidgetState0149 = new SceneWidget(0L, MixedSupport036.sceneWidgetState0027);
                     sceneWidgetPart014Local21.performAction1768(sceneWidgetPart014Local21.sceneWidgetState0149, -16834);
-                    sceneWidgetPart014Local21.sceneWidgetState0148 = new SceneWidget(0L, RenderingSupport004.sceneWidgetState0040);
+                    sceneWidgetPart014Local21.sceneWidgetState0148 = new SceneWidget(0L, AbstractSprite.sceneWidgetState0040);
                     sceneWidgetPart014Local21.performAction1768(sceneWidgetPart014Local21.sceneWidgetState0148, -16834);
                     sceneWidgetPart014Local21.sceneWidgetState0149.integerState0916 = 2;
                     sceneWidgetPart014Local21.performAction1774(-112);
@@ -447,13 +447,13 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                 stackObjectLocal12 = MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106;
               }
               if (((SceneWidget) (stackObjectLocal12)).integerState0891 != 0) {
-                MixedSupport139.sceneWidgetPart004State0001 = new PlayerNamePrompt(MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0892, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0886, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0896, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0915, MixedSupport051.stringState0213, MixedSupport005.sceneWidgetState0002, MixedSupport125.sceneWidgetState0125, MixedSupport125.sceneWidgetState0125);
+                MixedSupport139.sceneWidgetPart004State0001 = new PlayerNamePrompt(MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0892, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0886, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0896, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0915, MixedSupport051.stringState0213, MixedSupport005.sceneWidgetState0002, StrongObjectCacheEntry.sceneWidgetState0125, StrongObjectCacheEntry.sceneWidgetState0125);
                 ArchiveProvider.integerState0555 = 0;
               }
               if (MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0891 == 0) {
                 break;
               }
-              MixedSupport139.sceneWidgetPart004State0001 = new PlayerNamePrompt(MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0892, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0886, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0896, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0915, MixedSupport040.stringState0180, MixedSupport005.sceneWidgetState0002, MixedSupport125.sceneWidgetState0125, MixedSupport125.sceneWidgetState0125);
+              MixedSupport139.sceneWidgetPart004State0001 = new PlayerNamePrompt(MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0892, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0886, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0896, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0915, MixedSupport040.stringState0180, MixedSupport005.sceneWidgetState0002, StrongObjectCacheEntry.sceneWidgetState0125, StrongObjectCacheEntry.sceneWidgetState0125);
               ArchiveProvider.integerState0555 = 1;
               break;
             }

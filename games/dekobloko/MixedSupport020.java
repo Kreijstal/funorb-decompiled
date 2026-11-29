@@ -3,7 +3,7 @@
  */
 final class MixedSupport020 extends HashNode {
     static SceneWidget sceneWidgetState0012;
-    static RenderingSupport007 renderingSupport007State0003;
+    static GameMenuPanel renderingSupport007State0003;
     int integerState0115;
     int integerState0116;
     int integerState0117;
@@ -93,15 +93,15 @@ final class MixedSupport020 extends HashNode {
           }
           integerLocal19 = 0;
           integerLocal20 = 0;
-          if (MixedSupport016.sceneWidgetPart013State0001 != null && (MixedSupport014.booleanArrayArrayState0001 != null ||
+          if (MixedSupport016.sceneWidgetPart013State0001 != null && (StartupArchiveLoadQueue.booleanArrayArrayState0001 != null ||
             SceneWidgetPart007.integerArrayArrayState0017 != null ||
             MixedSupport062.integerArrayArrayState0012 != null ||
             null != MixedSupport004.integerArrayArrayState0003)) {
             for (integerLocal21 = 0; MixedSupport063.integerState0336 > integerLocal21; integerLocal21++) {
               integerLocal22 = 255 & MixedSupport016.sceneWidgetPart013State0001.byteArrayState0032[integerLocal21];
-              if (MixedSupport014.booleanArrayArrayState0001 != null &&
-                MixedSupport014.booleanArrayArrayState0001[integerLocal21] != null &&
-                MixedSupport014.booleanArrayArrayState0001[integerLocal21][integerLocal22]) {
+              if (StartupArchiveLoadQueue.booleanArrayArrayState0001 != null &&
+                StartupArchiveLoadQueue.booleanArrayArrayState0001[integerLocal21] != null &&
+                StartupArchiveLoadQueue.booleanArrayArrayState0001[integerLocal21][integerLocal22]) {
                 integerLocal16 = 1;
               }
               if (SceneWidgetPart007.integerArrayArrayState0017 != null &&
@@ -145,14 +145,14 @@ final class MixedSupport020 extends HashNode {
           while (sceneWidgetPart012Local26 != null) {
             integerLocal27 = 0;
             if (sceneWidgetPart012Local26.nodeDequeState0034 == null) {
-              sceneWidgetPart012Local26.sceneWidgetState0122 = new SceneWidget(0L, RenderingSupport004.sceneWidgetState0040);
+              sceneWidgetPart012Local26.sceneWidgetState0122 = new SceneWidget(0L, AbstractSprite.sceneWidgetState0040);
               sceneWidgetPart012Local26.performAction1768(sceneWidgetPart012Local26.sceneWidgetState0122, -16834);
               sceneWidgetPart012Local26.sceneWidgetState0121 = new SceneWidget(0L, MixedSupport036.sceneWidgetState0027);
               if (MixedSupport097.booleanState0133) {
                 sceneWidgetPart012Local26.performAction1768(sceneWidgetPart012Local26.sceneWidgetState0121, -16834);
               }
               sceneWidgetPart012Local26.sceneWidgetState0121.integerState0916 = 2;
-              sceneWidgetPart012Local26.sceneWidgetState0123 = new SceneWidget(0L, MixedSupport125.sceneWidgetState0125);
+              sceneWidgetPart012Local26.sceneWidgetState0123 = new SceneWidget(0L, StrongObjectCacheEntry.sceneWidgetState0125);
               sceneWidgetPart012Local26.performAction1768(sceneWidgetPart012Local26.sceneWidgetState0123, -16834);
               sceneWidgetPart012Local26.performAction1774(-117);
               sceneWidgetPart012Local26.sceneWidgetState0124 = new SceneWidget(0L, MixedSupport078.sceneWidgetState0076);
@@ -185,7 +185,7 @@ final class MixedSupport020 extends HashNode {
             integerLocal33 = 0;
             stringLocal51 = sceneWidgetPart012Local26.stringState0534;
             integerLocal35 = 72;
-            if (GameDomainSupport002.sceneWidgetPart008State0002 == sceneWidgetPart008Argument4) {
+            if (GameMenuOption.sceneWidgetPart008State0002 == sceneWidgetPart008Argument4) {
               integerLocal35 += 42;
             }
             stringLocal52 = BitmapFont.truncateWithEllipsis(sceneWidgetPart012Local26.sceneWidgetState0122.bitmapFontState0020, stringLocal51, integerLocal35);
@@ -387,9 +387,9 @@ final class MixedSupport020 extends HashNode {
                 for (integerLocal1 = 0; integerLocal1 < MixedSupport063.integerState0336; integerLocal1++) {
                   integerLocal45 = MixedSupport016.sceneWidgetPart013State0001.byteArrayState0032[integerLocal1] & 255;
                   integerLocal46 = 0;
-                  if (MixedSupport014.booleanArrayArrayState0001 != null &&
-                    null != MixedSupport014.booleanArrayArrayState0001[integerLocal1] &&
-                    MixedSupport014.booleanArrayArrayState0001[integerLocal1][integerLocal45] &&
+                  if (StartupArchiveLoadQueue.booleanArrayArrayState0001 != null &&
+                    null != StartupArchiveLoadQueue.booleanArrayArrayState0001[integerLocal1] &&
+                    StartupArchiveLoadQueue.booleanArrayArrayState0001[integerLocal1][integerLocal45] &&
                     !sceneWidgetPart012Local26.booleanState0186) {
                     integerLocal46 = 1;
                   }
@@ -440,7 +440,7 @@ final class MixedSupport020 extends HashNode {
                 if (sceneWidgetPart008Argument4 == ValidationStatus.sceneWidgetPart008State0006 &&
                   SceneWidgetPart005.computeBoolean0716(true)) {
                   if (integerLocal61 != 0) {
-                    objectLocal55 = stringLocal53 + "<br>" + GameDomainSupport005.stringState0405 + (String) (objectLocal42);
+                    objectLocal55 = stringLocal53 + "<br>" + StartupArchiveLoadStep.stringState0405 + (String) (objectLocal42);
                   } else {
                     objectLocal55 = stringLocal53 + "<br>" + NodeHashTableIterator.substituteIndexedPlaceholders(111, MixedSupport018.stringState0091, new String[]{(String) (objectLocal42)});
                   }
@@ -479,16 +479,16 @@ final class MixedSupport020 extends HashNode {
     final static void performAction0298(String stringArgument1, int integerArgument2, int integerArgument3, String stringArgument4, int integerArgument5) {
         AccountCreationResultPanel.sceneWidgetState0150.integerState0910 = integerArgument3;
         AccountCreationResultPanel.sceneWidgetState0150.stringState0599 = stringArgument1;
-        AccountCreationResultPanel.sceneWidgetState0150.integerState0896 = AccountCreationResultPanel.sceneWidgetState0150.integerState0896 + DiagnosticSupport002.sceneWidgetState0057.integerState0896;
+        AccountCreationResultPanel.sceneWidgetState0150.integerState0896 = AccountCreationResultPanel.sceneWidgetState0150.integerState0896 + ContextualClientException.sceneWidgetState0057.integerState0896;
         AccountCreationResultPanel.sceneWidgetState0150.stringState0598 = stringArgument4;
-        DiagnosticSupport002.sceneWidgetState0057.integerState0890 = DiagnosticSupport002.sceneWidgetState0057.integerState0890 + DiagnosticSupport002.sceneWidgetState0057.integerState0896;
+        ContextualClientException.sceneWidgetState0057.integerState0890 = ContextualClientException.sceneWidgetState0057.integerState0890 + ContextualClientException.sceneWidgetState0057.integerState0896;
         if (integerArgument5 != -24503) {
           return;
         }
         try {
-          DiagnosticSupport002.sceneWidgetState0057.integerState0896 = integerArgument2;
-          AccountCreationResultPanel.sceneWidgetState0150.integerState0896 = AccountCreationResultPanel.sceneWidgetState0150.integerState0896 - DiagnosticSupport002.sceneWidgetState0057.integerState0896;
-          DiagnosticSupport002.sceneWidgetState0057.integerState0890 = DiagnosticSupport002.sceneWidgetState0057.integerState0890 - DiagnosticSupport002.sceneWidgetState0057.integerState0896;
+          ContextualClientException.sceneWidgetState0057.integerState0896 = integerArgument2;
+          AccountCreationResultPanel.sceneWidgetState0150.integerState0896 = AccountCreationResultPanel.sceneWidgetState0150.integerState0896 - ContextualClientException.sceneWidgetState0057.integerState0896;
+          ContextualClientException.sceneWidgetState0057.integerState0890 = ContextualClientException.sceneWidgetState0057.integerState0890 - ContextualClientException.sceneWidgetState0057.integerState0896;
         } catch (RuntimeException runtimeException) {
           throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "cl.E(" + (stringArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ',' + (stringArgument4 != null ? "{...}" : "null") + ',' + integerArgument5 + ')');
         }
@@ -544,7 +544,7 @@ final class MixedSupport020 extends HashNode {
           }
           integerLocal14 = 0;
           if (!booleanArgument1) {
-            renderingSupport007State0003 = (RenderingSupport007) null;
+            renderingSupport007State0003 = (GameMenuPanel) null;
           }
           while (integerLocal14 < EditableTextField.stringArrayState0039.length) {
             integerLocal15 = MixedSupport066.integerArrayState0119[integerLocal14];
@@ -617,7 +617,7 @@ final class MixedSupport020 extends HashNode {
               integerLocal10 = integerLocal10 + (AccountFieldStatusIndicator.integerState0575 - (-BufferedSocket.integerState0665 - NineSliceSprite.integerState0100));
             } else {
               EditableTextField.bitmapFontState0019.drawString(stringLocal17, integerLocal23, MixedSupport085.integerState0531 + integerLocal10, integerLocal16, -1);
-              integerLocal10 = integerLocal10 + RenderingSupport007.integerState0362;
+              integerLocal10 = integerLocal10 + GameMenuPanel.integerState0362;
             }
             integerLocal14++;
           }

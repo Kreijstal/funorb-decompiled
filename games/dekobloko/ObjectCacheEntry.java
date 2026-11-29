@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class MixedSupport140 extends DualNode {
+abstract class ObjectCacheEntry extends DualNode {
     int integerState0858;
     static PacketBuffer packetBufferState0008;
     static RgbSprite[] rgbSpriteArrayState0031;
@@ -11,15 +11,15 @@ abstract class MixedSupport140 extends DualNode {
         rgbSpriteArrayState0031 = null;
         if (byteArgument1 != 46) {
           String stringLocal1 = (String) null;
-          MixedSupport140.computeRenderingSupport0111727((ResourceArchive) null, (ResourceArchive) null, (String) null, (byte) -124, (String) null);
+          ObjectCacheEntry.computeRenderingSupport0111727((ResourceArchive) null, (ResourceArchive) null, (String) null, (byte) -124, (String) null);
         }
     }
 
-    abstract Object computeObject1622(int integerArgument1);
+    abstract Object getValue(int integerArgument1);
 
-    abstract boolean computeBoolean1623(byte byteArgument1);
+    abstract boolean isSoftReference(byte byteArgument1);
 
-    MixedSupport140(int integerArgument1) {
+    ObjectCacheEntry(int integerArgument1) {
         this.integerState0858 = integerArgument1;
     }
 
@@ -94,9 +94,9 @@ abstract class MixedSupport140 extends DualNode {
         RuntimeException caughtExceptionLocal6 = null;
         long longLocal7 = 0L;
         RuntimeException runtimeExceptionLocal8 = null;
-        RenderingSupport001 renderingSupport001Local9 = null;
+        DelayedOutboundPacket renderingSupport001Local9 = null;
         int integerLocal10 = 0;
-        RenderingSupport001 renderingSupport001Local11 = null;
+        DelayedOutboundPacket renderingSupport001Local11 = null;
         int integerLocal12 = 0;
         integerLocal12 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
@@ -106,7 +106,7 @@ abstract class MixedSupport140 extends DualNode {
           longLocal7 = MixedSupport062.correctedCurrentTimeMillis(integerArgument2 + 4);
           if (MixedSupport126.integerState0792 != 0 &&
             UiComponentPart009.integerState0150 < 0) {
-            renderingSupport001Local9 = (RenderingSupport001) (MixedSupport018.nodeDequeState0006.beginBackward((byte) -98));
+            renderingSupport001Local9 = (DelayedOutboundPacket) (MixedSupport018.nodeDequeState0006.beginBackward((byte) -98));
             if (renderingSupport001Local9 != null &&
               renderingSupport001Local9.longState0004 < longLocal7) {
               renderingSupport001Local9.unlink((byte) 112);
@@ -123,7 +123,7 @@ abstract class MixedSupport140 extends DualNode {
             }
           }
           if (integerArgument2 != 0) {
-            MixedSupport140.computeInteger1729(-63);
+            ObjectCacheEntry.computeInteger1729(-63);
           }
           while (true) {
             if (0 > UiComponentPart009.integerState0150) {
@@ -148,12 +148,12 @@ abstract class MixedSupport140 extends DualNode {
             }
             integerLocal10 = MixedSupport126.integerState0792;
             if (0.0 != MixedSupport100.doubleState0002) {
-              integerLocal10 = (int)((double)integerLocal10 + RenderingSupport004.randomState0002.nextGaussian() * MixedSupport100.doubleState0002);
+              integerLocal10 = (int)((double)integerLocal10 + AbstractSprite.randomState0002.nextGaussian() * MixedSupport100.doubleState0002);
               if (integerLocal10 < 0) {
                 integerLocal10 = 0;
               }
             }
-            renderingSupport001Local11 = new RenderingSupport001(longLocal7 + (long)integerLocal10, UiComponentPart009.integerState0150, new byte[NetworkSupport012.integerState0759]);
+            renderingSupport001Local11 = new DelayedOutboundPacket(longLocal7 + (long)integerLocal10, UiComponentPart009.integerState0150, new byte[NetworkSupport012.integerState0759]);
             for (integerLocal2 = 0; NetworkSupport012.integerState0759 > integerLocal2; integerLocal2++) {
               renderingSupport001Local11.byteArrayState0003[integerLocal2] = LabeledWidgetContainer.cipherPacketBufferState0001.payload[integerLocal2];
             }

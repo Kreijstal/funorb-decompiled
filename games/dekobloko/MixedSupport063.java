@@ -10,7 +10,7 @@ final class MixedSupport063 {
     static int integerState0336;
 
     final static void performAction0752(int integerArgument1) {
-        DiagnosticSupport002.performAction0767(MixedSupport121.sceneWidgetState0119, MixedSupport125.sceneWidgetState0125, MixedSupport047.sceneWidgetState0038, -47, MusicTrack.sceneWidgetState0127);
+        ContextualClientException.performAction0767(MixedSupport121.sceneWidgetState0119, StrongObjectCacheEntry.sceneWidgetState0125, MixedSupport047.sceneWidgetState0038, -47, MusicTrack.sceneWidgetState0127);
         if (integerArgument1 != 8225) {
           stringState0269 = (String) null;
         }
@@ -162,7 +162,7 @@ final class MixedSupport063 {
         String stringLocal6;
         int integerLocal7;
         int integerLocal8;
-        DiagnosticSupport002 diagnosticSupport002Local9;
+        ContextualClientException diagnosticSupport002Local9;
         StringWriter stringWriterLocal10;
         BufferedReader bufferedReaderLocal11;
         String stringLocal12;
@@ -210,8 +210,8 @@ final class MixedSupport063 {
         String stringLocal54;
         String stringLocal55;
         integerLocal8 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        if (throwableArgument1 instanceof DiagnosticSupport002) {
-          diagnosticSupport002Local9 = (DiagnosticSupport002) ((Object) throwableArgument1);
+        if (throwableArgument1 instanceof ContextualClientException) {
+          diagnosticSupport002Local9 = (ContextualClientException) ((Object) throwableArgument1);
           stringLocal1 = diagnosticSupport002Local9.stringState0270 + " | ";
           stringLocal6 = stringLocal1;
           throwableArgument1 = diagnosticSupport002Local9.throwableState0001;

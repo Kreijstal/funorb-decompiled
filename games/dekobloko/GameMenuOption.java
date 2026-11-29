@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class GameDomainSupport002 {
+final class GameMenuOption {
     static String stringState0141;
     String stringState0142;
     static String stringState0143;
@@ -58,7 +58,7 @@ final class GameDomainSupport002 {
           if (integerArgument1 <= -91) {
             return;
           }
-          GameDomainSupport002.performAction0404(-123);
+          GameMenuOption.performAction0404(-123);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal2 = caughtParameterLocal7;
@@ -67,7 +67,7 @@ final class GameDomainSupport002 {
         }
     }
 
-    GameDomainSupport002(int integerArgument1, String stringArgument2, BitmapFont bitmapFontArgument3) {
+    GameMenuOption(int integerArgument1, String stringArgument2, BitmapFont bitmapFontArgument3) {
         try {
           this.integerState0179 = integerArgument1;
           this.stringState0142 = stringArgument2;
@@ -78,7 +78,7 @@ final class GameDomainSupport002 {
         }
     }
 
-    GameDomainSupport002(int integerArgument1) {
+    GameMenuOption(int integerArgument1) {
         this.integerState0175 = 30;
         this.integerState0179 = integerArgument1;
     }

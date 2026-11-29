@@ -42,20 +42,20 @@ final class SectorCacheStore {
     final static void performAction0902(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
-        MixedSupport140.packetBufferState0008.position = 0;
-        MixedSupport140.packetBufferState0008.writeByte(true, 12);
-        MixedSupport140.packetBufferState0008.writeInt(RenderingSupport004.randomState0002.nextInt(), false);
+        ObjectCacheEntry.packetBufferState0008.position = 0;
+        ObjectCacheEntry.packetBufferState0008.writeByte(true, 12);
+        ObjectCacheEntry.packetBufferState0008.writeInt(AbstractSprite.randomState0002.nextInt(), false);
         if (integerArgument1 < -17) {
-          MixedSupport140.packetBufferState0008.writeInt(RenderingSupport004.randomState0002.nextInt(), false);
-          MixedSupport140.packetBufferState0008.writeByte(true, integerArgument2);
-          MixedSupport140.packetBufferState0008.writeByte(true, integerArgument4);
-          MixedSupport140.packetBufferState0008.writeShort(-1, integerArgument3);
-          MixedSupport140.packetBufferState0008.rsaEncrypt(RichTextLayout.bigIntegerState0001, AnimatedTileRegion.bigIntegerState0004, true);
+          ObjectCacheEntry.packetBufferState0008.writeInt(AbstractSprite.randomState0002.nextInt(), false);
+          ObjectCacheEntry.packetBufferState0008.writeByte(true, integerArgument2);
+          ObjectCacheEntry.packetBufferState0008.writeByte(true, integerArgument4);
+          ObjectCacheEntry.packetBufferState0008.writeShort(-1, integerArgument3);
+          ObjectCacheEntry.packetBufferState0008.rsaEncrypt(RichTextLayout.bigIntegerState0001, AnimatedTileRegion.bigIntegerState0004, true);
           SocketFactory.cipherPacketBufferState0002.writeCipheredByte(18, -4);
           integerLocal1 = SocketFactory.cipherPacketBufferState0002.position + 1;
           SocketFactory.cipherPacketBufferState0002.position = SocketFactory.cipherPacketBufferState0002.position + 1;
           integerLocal2 = integerLocal1;
-          SocketFactory.cipherPacketBufferState0002.writeBytes(false, MixedSupport140.packetBufferState0008.position, MixedSupport140.packetBufferState0008.payload, 0);
+          SocketFactory.cipherPacketBufferState0002.writeBytes(false, ObjectCacheEntry.packetBufferState0008.position, ObjectCacheEntry.packetBufferState0008.payload, 0);
           SocketFactory.cipherPacketBufferState0002.writeLengthByte(SocketFactory.cipherPacketBufferState0002.position - integerLocal2, true);
           return;
         }
@@ -140,8 +140,8 @@ final class SectorCacheStore {
                     return false;
                   }
                   this.bufferedFileState0002.seek((long)(6 * integerArgument3), (byte) -109);
-                  this.bufferedFileState0002.readFully(0, DiagnosticSupport002.byteArrayState0008, 741, 6);
-                  integerLocal9 = (255 & DiagnosticSupport002.byteArrayState0008[5]) + (((255 & DiagnosticSupport002.byteArrayState0008[3]) << 16) + (DiagnosticSupport002.byteArrayState0008[4] << 8 & 65280));
+                  this.bufferedFileState0002.readFully(0, ContextualClientException.byteArrayState0008, 741, 6);
+                  integerLocal9 = (255 & ContextualClientException.byteArrayState0008[5]) + (((255 & ContextualClientException.byteArrayState0008[3]) << 16) + (ContextualClientException.byteArrayState0008[4] << 8 & 65280));
                   if (0 >= integerLocal9 ||
                     !((this.bufferedFileState0003.length(-94) / 520L) >= (long)integerLocal9)) {
                     return false;
@@ -152,14 +152,14 @@ final class SectorCacheStore {
                     integerLocal9 = 1;
                   }
                 }
-                DiagnosticSupport002.byteArrayState0008[0] = (byte)(integerArgument4 >> 16);
-                DiagnosticSupport002.byteArrayState0008[2] = (byte)integerArgument4;
-                DiagnosticSupport002.byteArrayState0008[5] = (byte)integerLocal9;
-                DiagnosticSupport002.byteArrayState0008[1] = (byte)(integerArgument4 >> 8);
-                DiagnosticSupport002.byteArrayState0008[3] = (byte)(integerLocal9 >> 16);
-                DiagnosticSupport002.byteArrayState0008[4] = (byte)(integerLocal9 >> 8);
+                ContextualClientException.byteArrayState0008[0] = (byte)(integerArgument4 >> 16);
+                ContextualClientException.byteArrayState0008[2] = (byte)integerArgument4;
+                ContextualClientException.byteArrayState0008[5] = (byte)integerLocal9;
+                ContextualClientException.byteArrayState0008[1] = (byte)(integerArgument4 >> 8);
+                ContextualClientException.byteArrayState0008[3] = (byte)(integerLocal9 >> 16);
+                ContextualClientException.byteArrayState0008[4] = (byte)(integerLocal9 >> 8);
                 this.bufferedFileState0002.seek((long)(6 * integerArgument3), (byte) -109);
-                this.bufferedFileState0002.write(DiagnosticSupport002.byteArrayState0008, (byte) 118, 0, 6);
+                this.bufferedFileState0002.write(ContextualClientException.byteArrayState0008, (byte) 118, 0, 6);
                 integerLocal11 = 0;
                 integerLocal12 = 0;
                 scanLoop1: while (true) {
@@ -170,7 +170,7 @@ final class SectorCacheStore {
                       this.bufferedFileState0003.seek((long)(520 * integerLocal9), (byte) -109);
                       if (integerArgument3 <= 65535) {
                         try {
-                          this.bufferedFileState0003.readFully(0, DiagnosticSupport002.byteArrayState0008, 741, 8);
+                          this.bufferedFileState0003.readFully(0, ContextualClientException.byteArrayState0008, 741, 8);
                           regionSelectorLocal4 = 0;
                         } catch (java.io.EOFException caughtParameterLocal20) {
                           caughtExceptionLocal6 = caughtParameterLocal20;
@@ -180,13 +180,13 @@ final class SectorCacheStore {
                         if (regionSelectorLocal4 != 0) {
                           break scanLoop1;
                         }
-                        integerLocal13 = (255 & DiagnosticSupport002.byteArrayState0008[6]) + (16711680 & DiagnosticSupport002.byteArrayState0008[4] << 16) + ((255 & DiagnosticSupport002.byteArrayState0008[5]) << 8);
-                        integerLocal16 = 255 & DiagnosticSupport002.byteArrayState0008[7];
-                        integerLocal15 = (255 & DiagnosticSupport002.byteArrayState0008[3]) + ((DiagnosticSupport002.byteArrayState0008[2] & 255) << 8);
-                        integerLocal14 = (255 & DiagnosticSupport002.byteArrayState0008[1]) + ((255 & DiagnosticSupport002.byteArrayState0008[0]) << 8);
+                        integerLocal13 = (255 & ContextualClientException.byteArrayState0008[6]) + (16711680 & ContextualClientException.byteArrayState0008[4] << 16) + ((255 & ContextualClientException.byteArrayState0008[5]) << 8);
+                        integerLocal16 = 255 & ContextualClientException.byteArrayState0008[7];
+                        integerLocal15 = (255 & ContextualClientException.byteArrayState0008[3]) + ((ContextualClientException.byteArrayState0008[2] & 255) << 8);
+                        integerLocal14 = (255 & ContextualClientException.byteArrayState0008[1]) + ((255 & ContextualClientException.byteArrayState0008[0]) << 8);
                       } else {
                         try {
-                          this.bufferedFileState0003.readFully(0, DiagnosticSupport002.byteArrayState0008, 741, 10);
+                          this.bufferedFileState0003.readFully(0, ContextualClientException.byteArrayState0008, 741, 10);
                           regionSelectorLocal5 = 0;
                         } catch (java.io.EOFException caughtParameterLocal21) {
                           caughtExceptionLocal6 = caughtParameterLocal21;
@@ -196,10 +196,10 @@ final class SectorCacheStore {
                         if (regionSelectorLocal5 != 0) {
                           break scanLoop1;
                         }
-                        integerLocal15 = ((DiagnosticSupport002.byteArrayState0008[4] & 255) << 8) + (DiagnosticSupport002.byteArrayState0008[5] & 255);
-                        integerLocal16 = 255 & DiagnosticSupport002.byteArrayState0008[9];
-                        integerLocal14 = (255 & DiagnosticSupport002.byteArrayState0008[3]) + (-16777216 & DiagnosticSupport002.byteArrayState0008[0] << 24) + ((DiagnosticSupport002.byteArrayState0008[1] & 255) << 16) + ((DiagnosticSupport002.byteArrayState0008[2] & 255) << 8);
-                        integerLocal13 = ((255 & DiagnosticSupport002.byteArrayState0008[6]) << 16) + (65280 & DiagnosticSupport002.byteArrayState0008[7] << 8) + (DiagnosticSupport002.byteArrayState0008[8] & 255);
+                        integerLocal15 = ((ContextualClientException.byteArrayState0008[4] & 255) << 8) + (ContextualClientException.byteArrayState0008[5] & 255);
+                        integerLocal16 = 255 & ContextualClientException.byteArrayState0008[9];
+                        integerLocal14 = (255 & ContextualClientException.byteArrayState0008[3]) + (-16777216 & ContextualClientException.byteArrayState0008[0] << 24) + ((ContextualClientException.byteArrayState0008[1] & 255) << 16) + ((ContextualClientException.byteArrayState0008[2] & 255) << 8);
+                        integerLocal13 = ((255 & ContextualClientException.byteArrayState0008[6]) << 16) + (65280 & ContextualClientException.byteArrayState0008[7] << 8) + (ContextualClientException.byteArrayState0008[8] & 255);
                       }
                       if ((integerLocal14 == integerArgument3 &&
                         integerLocal12 == integerLocal15 &&
@@ -226,18 +226,18 @@ final class SectorCacheStore {
                       integerLocal13 = 0;
                     }
                     if (integerArgument3 > 65535) {
-                      DiagnosticSupport002.byteArrayState0008[3] = (byte)integerArgument3;
-                      DiagnosticSupport002.byteArrayState0008[1] = (byte)(integerArgument3 >> 16);
-                      DiagnosticSupport002.byteArrayState0008[8] = (byte)integerLocal13;
-                      DiagnosticSupport002.byteArrayState0008[6] = (byte)(integerLocal13 >> 16);
-                      DiagnosticSupport002.byteArrayState0008[4] = (byte)(integerLocal12 >> 8);
-                      DiagnosticSupport002.byteArrayState0008[9] = (byte)this.integerState0380;
-                      DiagnosticSupport002.byteArrayState0008[0] = (byte)(integerArgument3 >> 24);
-                      DiagnosticSupport002.byteArrayState0008[5] = (byte)integerLocal12;
-                      DiagnosticSupport002.byteArrayState0008[7] = (byte)(integerLocal13 >> 8);
-                      DiagnosticSupport002.byteArrayState0008[2] = (byte)(integerArgument3 >> 8);
+                      ContextualClientException.byteArrayState0008[3] = (byte)integerArgument3;
+                      ContextualClientException.byteArrayState0008[1] = (byte)(integerArgument3 >> 16);
+                      ContextualClientException.byteArrayState0008[8] = (byte)integerLocal13;
+                      ContextualClientException.byteArrayState0008[6] = (byte)(integerLocal13 >> 16);
+                      ContextualClientException.byteArrayState0008[4] = (byte)(integerLocal12 >> 8);
+                      ContextualClientException.byteArrayState0008[9] = (byte)this.integerState0380;
+                      ContextualClientException.byteArrayState0008[0] = (byte)(integerArgument3 >> 24);
+                      ContextualClientException.byteArrayState0008[5] = (byte)integerLocal12;
+                      ContextualClientException.byteArrayState0008[7] = (byte)(integerLocal13 >> 8);
+                      ContextualClientException.byteArrayState0008[2] = (byte)(integerArgument3 >> 8);
                       this.bufferedFileState0003.seek((long)(integerLocal9 * 520), (byte) -109);
-                      this.bufferedFileState0003.write(DiagnosticSupport002.byteArrayState0008, (byte) 96, 0, 10);
+                      this.bufferedFileState0003.write(ContextualClientException.byteArrayState0008, (byte) 96, 0, 10);
                       integerLocal14 = integerArgument4 - integerLocal11;
                       if (integerLocal14 > 510) {
                         integerLocal14 = 510;
@@ -245,16 +245,16 @@ final class SectorCacheStore {
                       this.bufferedFileState0003.write(byteArrayArgument5, (byte) 126, integerLocal11, integerLocal14);
                       integerLocal11 = integerLocal11 + integerLocal14;
                     } else {
-                      DiagnosticSupport002.byteArrayState0008[0] = (byte)(integerArgument3 >> 8);
-                      DiagnosticSupport002.byteArrayState0008[7] = (byte)this.integerState0380;
-                      DiagnosticSupport002.byteArrayState0008[3] = (byte)integerLocal12;
-                      DiagnosticSupport002.byteArrayState0008[5] = (byte)(integerLocal13 >> 8);
-                      DiagnosticSupport002.byteArrayState0008[4] = (byte)(integerLocal13 >> 16);
-                      DiagnosticSupport002.byteArrayState0008[1] = (byte)integerArgument3;
-                      DiagnosticSupport002.byteArrayState0008[2] = (byte)(integerLocal12 >> 8);
-                      DiagnosticSupport002.byteArrayState0008[6] = (byte)integerLocal13;
+                      ContextualClientException.byteArrayState0008[0] = (byte)(integerArgument3 >> 8);
+                      ContextualClientException.byteArrayState0008[7] = (byte)this.integerState0380;
+                      ContextualClientException.byteArrayState0008[3] = (byte)integerLocal12;
+                      ContextualClientException.byteArrayState0008[5] = (byte)(integerLocal13 >> 8);
+                      ContextualClientException.byteArrayState0008[4] = (byte)(integerLocal13 >> 16);
+                      ContextualClientException.byteArrayState0008[1] = (byte)integerArgument3;
+                      ContextualClientException.byteArrayState0008[2] = (byte)(integerLocal12 >> 8);
+                      ContextualClientException.byteArrayState0008[6] = (byte)integerLocal13;
                       this.bufferedFileState0003.seek((long)(integerLocal9 * 520), (byte) -109);
-                      this.bufferedFileState0003.write(DiagnosticSupport002.byteArrayState0008, (byte) 124, 0, 8);
+                      this.bufferedFileState0003.write(ContextualClientException.byteArrayState0008, (byte) 124, 0, 8);
                       integerLocal14 = integerArgument4 - integerLocal11;
                       if (integerLocal14 > 512) {
                         integerLocal14 = 512;
@@ -387,13 +387,13 @@ final class SectorCacheStore {
                 return null;
               }
               this.bufferedFileState0002.seek((long)(6 * integerArgument1), (byte) -109);
-              this.bufferedFileState0002.readFully(0, DiagnosticSupport002.byteArrayState0008, 741, 6);
-              integerLocal5 = (DiagnosticSupport002.byteArrayState0008[2] & 255) + (DiagnosticSupport002.byteArrayState0008[1] << 8 & 65280) + (DiagnosticSupport002.byteArrayState0008[0] << 16 & 16711680);
+              this.bufferedFileState0002.readFully(0, ContextualClientException.byteArrayState0008, 741, 6);
+              integerLocal5 = (ContextualClientException.byteArrayState0008[2] & 255) + (ContextualClientException.byteArrayState0008[1] << 8 & 65280) + (ContextualClientException.byteArrayState0008[0] << 16 & 16711680);
               if (byteArgument2 <= 38) {
                 stackByteArrayLocal20 = (byte[]) null;
                 return stackByteArrayLocal20;
               }
-              integerLocal7 = (16711680 & DiagnosticSupport002.byteArrayState0008[3] << 16) - (-((DiagnosticSupport002.byteArrayState0008[4] & 255) << 8) - (255 & DiagnosticSupport002.byteArrayState0008[5]));
+              integerLocal7 = (16711680 & ContextualClientException.byteArrayState0008[3] << 16) - (-((ContextualClientException.byteArrayState0008[4] & 255) << 8) - (255 & ContextualClientException.byteArrayState0008[5]));
               if (integerLocal5 < 0) {
                 return null;
               }
@@ -422,21 +422,21 @@ final class SectorCacheStore {
                     integerLocal11 = 510;
                   }
                   integerLocal16 = 10;
-                  this.bufferedFileState0003.readFully(0, DiagnosticSupport002.byteArrayState0008, 741, integerLocal11 + integerLocal16);
-                  integerLocal13 = ((255 & DiagnosticSupport002.byteArrayState0008[4]) << 8) + (DiagnosticSupport002.byteArrayState0008[5] & 255);
-                  integerLocal14 = ((DiagnosticSupport002.byteArrayState0008[6] & 255) << 16) + (DiagnosticSupport002.byteArrayState0008[7] << 8 & 65280) + (DiagnosticSupport002.byteArrayState0008[8] & 255);
-                  integerLocal15 = DiagnosticSupport002.byteArrayState0008[9] & 255;
-                  integerLocal12 = (-16777216 & DiagnosticSupport002.byteArrayState0008[0] << 24) + ((DiagnosticSupport002.byteArrayState0008[1] & 255) << 16) + ((DiagnosticSupport002.byteArrayState0008[2] & 255) << 8) + (255 & DiagnosticSupport002.byteArrayState0008[3]);
+                  this.bufferedFileState0003.readFully(0, ContextualClientException.byteArrayState0008, 741, integerLocal11 + integerLocal16);
+                  integerLocal13 = ((255 & ContextualClientException.byteArrayState0008[4]) << 8) + (ContextualClientException.byteArrayState0008[5] & 255);
+                  integerLocal14 = ((ContextualClientException.byteArrayState0008[6] & 255) << 16) + (ContextualClientException.byteArrayState0008[7] << 8 & 65280) + (ContextualClientException.byteArrayState0008[8] & 255);
+                  integerLocal15 = ContextualClientException.byteArrayState0008[9] & 255;
+                  integerLocal12 = (-16777216 & ContextualClientException.byteArrayState0008[0] << 24) + ((ContextualClientException.byteArrayState0008[1] & 255) << 16) + ((ContextualClientException.byteArrayState0008[2] & 255) << 8) + (255 & ContextualClientException.byteArrayState0008[3]);
                 } else {
                   integerLocal16 = 8;
                   if (512 < integerLocal11) {
                     integerLocal11 = 512;
                   }
-                  this.bufferedFileState0003.readFully(0, DiagnosticSupport002.byteArrayState0008, 741, integerLocal16 + integerLocal11);
-                  integerLocal14 = (DiagnosticSupport002.byteArrayState0008[4] << 16 & 16711680) + (DiagnosticSupport002.byteArrayState0008[5] << 8 & 65280) + (255 & DiagnosticSupport002.byteArrayState0008[6]);
-                  integerLocal13 = (255 & DiagnosticSupport002.byteArrayState0008[3]) + ((DiagnosticSupport002.byteArrayState0008[2] & 255) << 8);
-                  integerLocal15 = DiagnosticSupport002.byteArrayState0008[7] & 255;
-                  integerLocal12 = (DiagnosticSupport002.byteArrayState0008[1] & 255) + (65280 & DiagnosticSupport002.byteArrayState0008[0] << 8);
+                  this.bufferedFileState0003.readFully(0, ContextualClientException.byteArrayState0008, 741, integerLocal16 + integerLocal11);
+                  integerLocal14 = (ContextualClientException.byteArrayState0008[4] << 16 & 16711680) + (ContextualClientException.byteArrayState0008[5] << 8 & 65280) + (255 & ContextualClientException.byteArrayState0008[6]);
+                  integerLocal13 = (255 & ContextualClientException.byteArrayState0008[3]) + ((ContextualClientException.byteArrayState0008[2] & 255) << 8);
+                  integerLocal15 = ContextualClientException.byteArrayState0008[7] & 255;
+                  integerLocal12 = (ContextualClientException.byteArrayState0008[1] & 255) + (65280 & ContextualClientException.byteArrayState0008[0] << 8);
                 }
                 if (integerLocal12 != integerArgument1) {
                   return null;
@@ -457,7 +457,7 @@ final class SectorCacheStore {
                 for (integerLocal1 = integerLocal16; integerLocal17 > integerLocal1; integerLocal1++) {
                   previousIntegerLocal2 = integerLocal9;
                   integerLocal9++;
-                  byteArrayLocal8[previousIntegerLocal2] = DiagnosticSupport002.byteArrayState0008[integerLocal1];
+                  byteArrayLocal8[previousIntegerLocal2] = ContextualClientException.byteArrayState0008[integerLocal1];
                 }
                 integerLocal10++;
                 integerLocal7 = integerLocal14;

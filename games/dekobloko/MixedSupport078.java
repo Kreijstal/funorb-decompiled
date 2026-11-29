@@ -18,7 +18,7 @@ final class MixedSupport078 {
         MixedSupport090.performAction1146(integerArgument3, -299374302, integerArgument1, integerArgument2);
         MixedSupport039.performAction0527(integerArgument2, integerArgument1, booleanArgument4, integerArgument3);
         if (ComponentContainer.renderingSupport007State0006 != null) {
-          GameDomainSupport005.performAction1211(true);
+          StartupArchiveLoadStep.performAction1211(true);
         }
     }
 

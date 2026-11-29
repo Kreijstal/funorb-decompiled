@@ -90,7 +90,7 @@ final class PcmPlayerService implements Runnable {
                 pcmPlayerLocal2.serviceOutput();
               }
             }
-            MixedSupport125.sleepMillis(10L, -128);
+            StrongObjectCacheEntry.sleepMillis(10L, -128);
             ProxyAuthenticationRequiredException.postAwtWakeupEvent(-68, (Object) null, this.platformServiceState0007);
           }
         } catch (Exception exception) {
@@ -108,22 +108,22 @@ final class PcmPlayerService implements Runnable {
         return ComponentContainer.sceneWidgetState0069 != null ? true : false;
     }
 
-    final static RenderingSupport007 computeRenderingSupport0071410(boolean booleanArgument1, boolean booleanArgument2, boolean booleanArgument3, byte byteArgument4, boolean booleanArgument5) {
-        RenderingSupport007 stackRenderingSupport007Local1 = null;
+    final static GameMenuPanel computeRenderingSupport0071410(boolean booleanArgument1, boolean booleanArgument2, boolean booleanArgument3, byte byteArgument4, boolean booleanArgument5) {
+        GameMenuPanel stackRenderingSupport007Local1 = null;
         boolean stackBooleanLocal2 = false;
-        RenderingSupport007 stackRenderingSupport007Local3 = null;
+        GameMenuPanel stackRenderingSupport007Local3 = null;
         boolean stackBooleanLocal4 = false;
-        RenderingSupport007 stackRenderingSupport007Local5 = null;
+        GameMenuPanel stackRenderingSupport007Local5 = null;
         boolean stackBooleanLocal6 = false;
         int integerLocal7;
         int integerLocal8;
-        RenderingSupport007 renderingSupport007Local9;
-        RenderingSupport007 renderingSupport007Local10;
+        GameMenuPanel renderingSupport007Local9;
+        GameMenuPanel renderingSupport007Local10;
         int integerLocal11;
         int integerLocal12;
         int integerLocal13;
         int integerLocal14;
-        renderingSupport007Local9 = new RenderingSupport007(2);
+        renderingSupport007Local9 = new GameMenuPanel(2);
         renderingSupport007Local10 = renderingSupport007Local9;
         stackRenderingSupport007Local1 = renderingSupport007Local10;
         stackBooleanLocal2 = (!booleanArgument2) ? false : true;
@@ -137,8 +137,8 @@ final class PcmPlayerService implements Runnable {
         stackRenderingSupport007Local5 = renderingSupport007Local10;
         stackBooleanLocal6 = (!booleanArgument1) ? false : true;
         stackRenderingSupport007Local5.booleanState0095 = stackBooleanLocal6;
-        renderingSupport007Local10.performAction0852(new GameDomainSupport002(20, ProgressDialog.stringState0461, DefaultTextWidgetRenderer.renderingSupport009State0001), 115);
-        renderingSupport007Local10.performAction0852(new GameDomainSupport002(21, GuestPlayConfirmationForm.stringState0329, DefaultTextWidgetRenderer.renderingSupport009State0001), 102);
+        renderingSupport007Local10.addMenuOption(new GameMenuOption(20, ProgressDialog.stringState0461, DefaultTextWidgetRenderer.renderingSupport009State0001), 115);
+        renderingSupport007Local10.addMenuOption(new GameMenuOption(21, GuestPlayConfirmationForm.stringState0329, DefaultTextWidgetRenderer.renderingSupport009State0001), 102);
         renderingSupport007Local9.gameDomainSupport002ArrayState0001[0].integerState0174 = 320 - renderingSupport007Local9.gameDomainSupport002ArrayState0001[0].integerState0176 / 2;
         renderingSupport007Local9.gameDomainSupport002ArrayState0001[0].integerState0178 = 150;
         renderingSupport007Local9.gameDomainSupport002ArrayState0001[1].integerState0178 = 250;

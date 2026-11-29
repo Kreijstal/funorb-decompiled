@@ -140,7 +140,7 @@ final class RenderingSupport002 {
         if (!booleanArgument1) {
           integerState0112 = 78;
         }
-        RenderingSupport001.integerState0065 = 8;
+        DelayedOutboundPacket.integerState0065 = 8;
     }
 
     final static void performAction0249(boolean booleanArgument1, int integerArgument2) {
@@ -149,7 +149,7 @@ final class RenderingSupport002 {
           SoftwareRaster.darkenRectangleHalf(0, 0, SoftwareRaster.integerState0285, RichTextLayout.sceneWidgetState0021.integerState0886);
           SceneWidgetPart011.sceneWidgetState0115.performAction1767(integerArgument2 ^ 1141039779, booleanArgument1);
         }
-        if ((!(RenderingSupport001.integerState0064 <= 0) ||
+        if ((!(DelayedOutboundPacket.integerState0064 <= 0) ||
           !(MixedSupport121.integerState0778 <= 0)) &&
           NanoFrameTimer.booleanState0028) {
           SoftwareRaster.darkenRectangleHalf(0, 0, SoftwareRaster.integerState0285, RichTextLayout.sceneWidgetState0021.integerState0886);

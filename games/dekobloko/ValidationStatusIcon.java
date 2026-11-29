@@ -59,7 +59,7 @@ final class ValidationStatusIcon extends InteractiveComponent {
             MixedSupport071.rgbSpriteState0027.drawAdditive(integerLocal1 - rgbSpriteLocal8.integerState0254, -rgbSpriteLocal8.integerState0260 + integerLocal2, 256);
             return;
           }
-          if (DiagnosticSupport002.validationStatusState0002 != validationStatusLocal3) {
+          if (ContextualClientException.validationStatusState0002 != validationStatusLocal3) {
             if (validationStatusLocal3 == ReturnedShapeUpdate.validationStatusState0005) {
               rgbSpriteLocal10 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[2];
               rgbSpriteLocal10.drawAdditive(integerLocal1 - (rgbSpriteLocal10.integerState0258 >> 1), integerLocal2 - (rgbSpriteLocal10.integerState0255 >> 1), 256);
@@ -100,7 +100,7 @@ final class ValidationStatusIcon extends InteractiveComponent {
         }
         validationStatusLocal19 = this.callbackContract011State0001.getValidationStatus(20350);
         if (CachedArchiveSource.validationStatusState0004 != validationStatusLocal19 &&
-          DiagnosticSupport002.validationStatusState0002 != validationStatusLocal19) {
+          ContextualClientException.validationStatusState0002 != validationStatusLocal19) {
           if (validationStatusLocal19 == ReturnedShapeUpdate.validationStatusState0005) {
             rgbSpriteLocal12 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[2];
             rgbSpriteLocal12.drawAdditive(integerLocal1 - (rgbSpriteLocal12.integerState0258 >> 1), integerLocal2 - (rgbSpriteLocal12.integerState0255 >> 1), 256);

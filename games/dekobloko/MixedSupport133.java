@@ -196,9 +196,9 @@ final class MixedSupport133 {
         return false;
     }
 
-    final static MixedSupport138 computeMixedSupport1381681(int integerArgument1, CipherPacketBuffer cipherPacketBufferArgument2) {
+    final static VertexMesh computeMixedSupport1381681(int integerArgument1, CipherPacketBuffer cipherPacketBufferArgument2) {
         int integerLocal1 = 0;
-        MixedSupport138 stackMixedSupport138Local2 = null;
+        VertexMesh stackMixedSupport138Local2 = null;
         RuntimeException stackRuntimeExceptionLocal3 = null;
         StringBuilder stackStringBuilderLocal4 = null;
         String stackStringLocal5 = null;
@@ -207,7 +207,7 @@ final class MixedSupport133 {
         RuntimeException runtimeExceptionLocal8 = null;
         int integerLocal9 = 0;
         int integerLocal10 = 0;
-        MixedSupport138 mixedSupport138Local11 = null;
+        VertexMesh mixedSupport138Local11 = null;
         int integerLocal12 = 0;
         int integerLocal13 = 0;
         CipherPacketBuffer cipherPacketBufferLocal14 = null;
@@ -223,7 +223,7 @@ final class MixedSupport133 {
             MixedSupport133.computeMixedSupport1381681(36, (CipherPacketBuffer) null);
           }
           integerLocal10 = MouseInput.computeBoolean1804(cipherPacketBufferArgument2, (byte) -112) ? 1 : 0;
-          mixedSupport138Local11 = new MixedSupport138();
+          mixedSupport138Local11 = new VertexMesh();
           mixedSupport138Local11.shortState0003 = (short)cipherPacketBufferArgument2.readBits(16, (byte) 103);
           mixedSupport138Local11.shortArrayState0001 = MixedSupport134.computeShortArray1684(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0001, 16);
           mixedSupport138Local11.shortArrayState0004 = MixedSupport134.computeShortArray1684(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0004, 16);

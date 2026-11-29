@@ -8,21 +8,21 @@ final class MixedSupport051 {
     static String stringState0213;
     static NodeDeque nodeDequeState0009;
     static String stringState0214;
-    static RenderingSupport007 renderingSupport007State0005;
+    static GameMenuPanel renderingSupport007State0005;
 
     final static void performAction0602(int integerArgument1) {
         int integerLocal1 = -63 % ((integerArgument1 + 6) / 38);
         MixedSupport070.integerState0396 = MixedSupport070.integerState0396 + 1;
         if (MixedSupport070.integerState0396 >= 140) {
           MixedSupport070.integerState0396 = 0;
-          MixedSupport014.performAction0199((byte) 71);
+          StartupArchiveLoadQueue.performAction0199((byte) 71);
           if (0 == MixedSupport070.integerState0396 % 20) {
             RenderingSupport002.performAction0247(true);
             return;
           }
           return;
         }
-        MixedSupport014.performAction0199((byte) 71);
+        StartupArchiveLoadQueue.performAction0199((byte) 71);
         if (0 != MixedSupport070.integerState0396 % 20) {
           return;
         }
@@ -105,7 +105,7 @@ final class MixedSupport051 {
         return stackBooleanLocal1;
     }
 
-    final static void performAction0606(RenderingSupport007 renderingSupport007Argument1, byte byteArgument2) {
+    final static void performAction0606(GameMenuPanel renderingSupport007Argument1, byte byteArgument2) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;

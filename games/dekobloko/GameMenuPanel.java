@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class RenderingSupport007 {
+final class GameMenuPanel {
     boolean booleanState0092;
     static int integerState0362;
     int integerState0363;
@@ -15,7 +15,7 @@ final class RenderingSupport007 {
     private int integerState0367;
     private MixedSupport020 mixedSupport020State0001;
     int integerState0368;
-    GameDomainSupport002[] gameDomainSupport002ArrayState0001;
+    GameMenuOption[] gameDomainSupport002ArrayState0001;
     boolean booleanState0095;
     boolean booleanState0096;
     private int integerState0369;
@@ -181,10 +181,10 @@ final class RenderingSupport007 {
           if (integerLocal13 == 1) {
             integerLocal39 = cipherPacketBufferLocal38.readUnsignedShort(3);
             longLocal16 = cipherPacketBufferLocal38.readLong((byte) -108);
-            mixedSupport072Local19 = (MixedSupport072) (GameDomainSupport005.nodeDequeState0023.beginBackward((byte) 114));
+            mixedSupport072Local19 = (MixedSupport072) (StartupArchiveLoadStep.nodeDequeState0023.beginBackward((byte) 114));
             while (mixedSupport072Local19 != null) {
               if (mixedSupport072Local19.integerState0411 != integerLocal39) {
-                mixedSupport072Local19 = (MixedSupport072) (GameDomainSupport005.nodeDequeState0023.nextBackward(true));
+                mixedSupport072Local19 = (MixedSupport072) (StartupArchiveLoadStep.nodeDequeState0023.nextBackward(true));
                 continue;
               }
               break;
@@ -305,7 +305,7 @@ final class RenderingSupport007 {
     private final int computeInteger0847(int integerArgument1, int integerArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         int integerLocal2;
-        GameDomainSupport002 gameDomainSupport002Local3;
+        GameMenuOption gameDomainSupport002Local3;
         int integerLocal4;
         integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         integerLocal2 = 640 - (640 * this.integerState0363 * this.integerState0363 / integerArgument1 + (this.integerState0369 >> 2));
@@ -385,14 +385,14 @@ final class RenderingSupport007 {
                   integerLocal5 <= MixedSupport101.integerState0590 &&
                   MixedSupport101.integerState0590 < 32 + integerLocal5) {
                   if (!MixedSupport107.computeBoolean1404(-113, integerLocal1, this.integerArrayState0121)) {
-                    MixedSupport138.rgbSpriteState0063.drawDownscaledAreaBlended(-2 + integerLocal4, integerLocal5 - 2, 36, 36);
+                    VertexMesh.rgbSpriteState0063.drawDownscaledAreaBlended(-2 + integerLocal4, integerLocal5 - 2, 36, 36);
                   } else {
                     CipherPacketBuffer.rgbSpriteArrayState0030[integerLocal1].drawDownscaledAreaAveraged(integerLocal4 - 2, -2 + integerLocal5, 36, 36);
                   }
                   integerLocal3 = integerLocal1;
                 } else {
                   if (!MixedSupport107.computeBoolean1404(byteArgument2 + 23, integerLocal1, this.integerArrayState0121)) {
-                    MixedSupport138.rgbSpriteState0063.drawDownscaledAreaBlended(integerLocal4, integerLocal5, 32, 32);
+                    VertexMesh.rgbSpriteState0063.drawDownscaledAreaBlended(integerLocal4, integerLocal5, 32, 32);
                   } else {
                     ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0029[integerLocal1].draw(integerLocal4, integerLocal5);
                   }
@@ -401,7 +401,7 @@ final class RenderingSupport007 {
                 if (MixedSupport107.computeBoolean1404(-112, integerLocal1, this.integerArrayState0121)) {
                   CipherPacketBuffer.rgbSpriteArrayState0030[integerLocal1].drawDownscaledAreaAveraged(integerLocal4 - 4, -4 + integerLocal5, 40, 40);
                 } else {
-                  MixedSupport138.rgbSpriteState0063.drawDownscaledAreaBlended(-4 + integerLocal4, integerLocal5 - 4, 40, 40);
+                  VertexMesh.rgbSpriteState0063.drawDownscaledAreaBlended(-4 + integerLocal4, integerLocal5 - 4, 40, 40);
                 }
               }
             }
@@ -498,7 +498,7 @@ final class RenderingSupport007 {
         LoginCredentials.booleanState0085 = true;
     }
 
-    final void performAction0852(GameDomainSupport002 gameDomainSupport002Argument1, int integerArgument2) {
+    final void addMenuOption(GameMenuOption gameDomainSupport002Argument1, int integerArgument2) {
         int integerLocal1 = 0;
         try {
           if (integerArgument2 <= 98) {
@@ -551,8 +551,8 @@ final class RenderingSupport007 {
     }
 
     final void performAction0859(int integerArgument1, int integerArgument2) {
-        GameDomainSupport002 cachedGameDomainSupport002Local1 = null;
-        GameDomainSupport002 cachedGameDomainSupport002Local2 = null;
+        GameMenuOption cachedGameDomainSupport002Local1 = null;
+        GameMenuOption cachedGameDomainSupport002Local2 = null;
         int integerLocal3 = 0;
         int integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         int integerLocal5;
@@ -625,7 +625,7 @@ final class RenderingSupport007 {
           }
           integerLocal12 = stackIntegerLocal3;
           if (integerLocal11 == 0) {
-            MixedSupport138.rgbSpriteState0063.draw(256 + integerLocal8, 210);
+            VertexMesh.rgbSpriteState0063.draw(256 + integerLocal8, 210);
           } else {
             CipherPacketBuffer.rgbSpriteArrayState0030[integerLocal10].draw(integerLocal8 + 256, 210);
           }
@@ -727,7 +727,7 @@ final class RenderingSupport007 {
           !StandardContentDialog.computeBoolean1242(-30146)) {
           this.mixedSupport068State0001 = MixedSupport007.computeMixedSupport0680070(3, false, 1, 0, 10);
         }
-        integerLocal4 = RenderingSupport001.computeInteger0135((byte) 107, MixedSupport048.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
+        integerLocal4 = DelayedOutboundPacket.computeInteger0135((byte) 107, MixedSupport048.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
         MixedSupport042.performAction0537(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, integerLocal2 + 125, SceneWidget.renderingSupport009State0007);
         MixedSupport042.performAction0537(105, 256, 16777215, DefaultTextWidgetRenderer.stringState0002, 333 + integerLocal2, SceneWidget.renderingSupport009State0007);
         MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, MixedSupport117.stringState0516, 16777215, 545 + integerLocal2);
@@ -963,7 +963,7 @@ final class RenderingSupport007 {
 
     final void performAction0854(boolean booleanArgument1) {
         if (booleanArgument1) {
-          RenderingSupport007.performAction0871((byte) -98);
+          GameMenuPanel.performAction0871((byte) -98);
         }
         this.performAction0856(true, 15764);
         int integerLocal1 = -(this.integerState0363 * this.integerState0363 * 640 / 400) + (640 - (this.integerState0369 >> 2));
@@ -974,7 +974,7 @@ final class RenderingSupport007 {
         int integerLocal1;
         int integerLocal2;
         int integerLocal3;
-        GameDomainSupport002 gameDomainSupport002Local4;
+        GameMenuOption gameDomainSupport002Local4;
         int integerLocal5;
         int integerLocal6;
         int integerLocal7;
@@ -1013,7 +1013,7 @@ final class RenderingSupport007 {
         this.integerState0365 = 7 * this.integerState0365 / 8;
         this.integerState0365 = this.integerState0365 - this.integerState0369;
         if (byteArgument1 <= 107) {
-          RenderingSupport007.performAction0848(103, -21, -87, 6, (byte) -30);
+          GameMenuPanel.performAction0848(103, -21, -87, 6, (byte) -30);
         }
     }
 
@@ -1074,7 +1074,7 @@ final class RenderingSupport007 {
     private final void performAction0872(int integerArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
-        GameDomainSupport002 gameDomainSupport002Local3 = null;
+        GameMenuOption gameDomainSupport002Local3 = null;
         String stringLocal4 = null;
         int integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         int integerLocal6 = -(this.integerState0369 >> 2) + (640 - 640 * (this.integerState0363 * this.integerState0363) / 400);
@@ -1493,7 +1493,7 @@ final class RenderingSupport007 {
             MixedSupport070.byteArrayState0011[integerLocal51] = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readByte((byte) -101);
           }
           MixedSupport103.integerState0595 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedByte((byte) -95);
-          DiagnosticSupport002.integerState0340 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedByte((byte) -128);
+          ContextualClientException.integerState0340 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedByte((byte) -128);
           for (integerLocal52 = 0; MixedSupport134.byteArrayState0029.length > integerLocal52; integerLocal52++) {
             MixedSupport134.byteArrayState0029[integerLocal52] = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readByte((byte) -119);
           }
@@ -1554,7 +1554,7 @@ final class RenderingSupport007 {
           this.mixedSupport068State0001 = MixedSupport007.computeMixedSupport0680070(3, false, 1, 1, 10);
         }
         integerLocal4 = -44 / ((63 - integerArgument1) / 44);
-        integerLocal5 = RenderingSupport001.computeInteger0135((byte) 107, MixedSupport048.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
+        integerLocal5 = DelayedOutboundPacket.computeInteger0135((byte) 107, MixedSupport048.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
         MixedSupport042.performAction0537(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, 125 + integerLocal2, SceneWidget.renderingSupport009State0007);
         MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, IntrusiveNodeHashTable.stringState0362, 16777215, integerLocal2 + 400);
         MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, MixedSupport117.stringState0516, 16777215, 545 + integerLocal2);
@@ -1628,7 +1628,7 @@ final class RenderingSupport007 {
         int stackIntegerLocal3 = 0;
         int stackIntegerLocal4 = 0;
         int integerLocal5;
-        GameDomainSupport002 gameDomainSupport002Local6;
+        GameMenuOption gameDomainSupport002Local6;
         String stringLocal7;
         int integerLocal8;
         int integerLocal9;
@@ -1753,7 +1753,7 @@ final class RenderingSupport007 {
             if (gameDomainSupport002Local6.integerState0179 != 6) {
               stackIntegerLocal3 = DefaultTextWidgetRenderer.integerState0011 * 128 / 128;
             } else {
-              stackIntegerLocal3 = GameDomainSupport005.integerState0578 * 128 / 128;
+              stackIntegerLocal3 = StartupArchiveLoadStep.integerState0578 * 128 / 128;
             }
             integerLocal15 = stackIntegerLocal3;
             MixedSupport045.computeInteger0552(-5 + integerLocal14 - gameDomainSupport002Local6.integerState0174, 1, integerLocal8, stringLocal7, 20, integerLocal9, integerLocal18, DefaultTextWidgetRenderer.renderingSupport009State0001, (byte) -124, 2, gameDomainSupport002Local6.integerState0174 + integerLocal5);
@@ -1845,8 +1845,8 @@ final class RenderingSupport007 {
     }
 
     final void performAction0845(int integerArgument1, byte byteArgument2) {
-        GameDomainSupport002 cachedGameDomainSupport002Local1 = null;
-        GameDomainSupport002 cachedGameDomainSupport002Local2 = null;
+        GameMenuOption cachedGameDomainSupport002Local1 = null;
+        GameMenuOption cachedGameDomainSupport002Local2 = null;
         int integerLocal3 = 0;
         int integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         int integerLocal5;
@@ -2123,8 +2123,8 @@ final class RenderingSupport007 {
               integerLocal7 = 0;
             } else {
               if (integerLocal7 <= 128) {
-                if ((GameDomainSupport005.integerState0578 != integerLocal7)) {
-                  GameDomainSupport005.integerState0578 = integerLocal7;
+                if ((StartupArchiveLoadStep.integerState0578 != integerLocal7)) {
+                  StartupArchiveLoadStep.integerState0578 = integerLocal7;
                   if (!(CipherPacketBuffer.integerState0799 - this.integerState0373 < 5)) {
                     MixedSupport062.performAction0737(106);
                     this.integerState0373 = CipherPacketBuffer.integerState0799;
@@ -2137,8 +2137,8 @@ final class RenderingSupport007 {
               }
             }
             if ((frameRemainderLocal14) &&
-              (GameDomainSupport005.integerState0578 != integerLocal7)) {
-              GameDomainSupport005.integerState0578 = integerLocal7;
+              (StartupArchiveLoadStep.integerState0578 != integerLocal7)) {
+              StartupArchiveLoadStep.integerState0578 = integerLocal7;
               if (CipherPacketBuffer.integerState0799 - this.integerState0373 >= 5) {
                 MixedSupport062.performAction0737(106);
                 this.integerState0373 = CipherPacketBuffer.integerState0799;
@@ -2150,21 +2150,21 @@ final class RenderingSupport007 {
             }
           }
           if (this.mixedSupport116State0002.isHomePressed(114)) {
-            GameDomainSupport005.integerState0578 = 0;
+            StartupArchiveLoadStep.integerState0578 = 0;
             MixedSupport062.performAction0737(64);
           }
           if (this.mixedSupport116State0002.isEndPressed((byte) -51)) {
-            GameDomainSupport005.integerState0578 = 128;
+            StartupArchiveLoadStep.integerState0578 = 128;
             MixedSupport062.performAction0737(111);
           }
           if (this.mixedSupport116State0002.isLeftPressed(true) &&
-            GameDomainSupport005.integerState0578 > 0) {
-            GameDomainSupport005.integerState0578 = -16 & -1 + GameDomainSupport005.integerState0578;
+            StartupArchiveLoadStep.integerState0578 > 0) {
+            StartupArchiveLoadStep.integerState0578 = -16 & -1 + StartupArchiveLoadStep.integerState0578;
             MixedSupport062.performAction0737(98);
           }
           if (this.mixedSupport116State0002.isRightPressed(-20) &&
-            GameDomainSupport005.integerState0578 < 128) {
-            GameDomainSupport005.integerState0578 = 16 + GameDomainSupport005.integerState0578 & -16;
+            StartupArchiveLoadStep.integerState0578 < 128) {
+            StartupArchiveLoadStep.integerState0578 = 16 + StartupArchiveLoadStep.integerState0578 & -16;
             MixedSupport062.performAction0737(120);
           }
         }
@@ -2330,7 +2330,7 @@ final class RenderingSupport007 {
         stringState0306 = null;
         integerArrayState0122 = null;
         if (integerArgument1 < 106) {
-          RenderingSupport007.performAction0871((byte) 27);
+          GameMenuPanel.performAction0871((byte) 27);
         }
     }
 
@@ -2373,9 +2373,9 @@ final class RenderingSupport007 {
         return false;
     }
 
-    RenderingSupport007(int integerArgument1) {
+    GameMenuPanel(int integerArgument1) {
         this.integerState0364 = -1;
-        this.gameDomainSupport002ArrayState0001 = new GameDomainSupport002[integerArgument1];
+        this.gameDomainSupport002ArrayState0001 = new GameMenuOption[integerArgument1];
         this.mixedSupport116State0002 = new MenuSelectionInput();
     }
 

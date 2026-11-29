@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class GameDomainSupport005 {
+final class StartupArchiveLoadStep {
     static String[] stringArrayState0028;
     ResourceArchive resourceArchiveState0013;
     String stringState0402;
@@ -16,7 +16,7 @@ final class GameDomainSupport005 {
 
     public static void clearStaticReferences(byte byteArgument1) {
         if (byteArgument1 != 78) {
-          GameDomainSupport005.clearStaticReferences((byte) -103);
+          StartupArchiveLoadStep.clearStaticReferences((byte) -103);
         }
         stringArrayState0028 = null;
         mixedSupport048State0002 = null;
@@ -35,7 +35,7 @@ final class GameDomainSupport005 {
         SoftwareRaster.drawHorizontalLine(0, integerLocal1 + 435, 640, 0);
         SoftwareRaster.drawHorizontalLine(0, integerLocal1 + 462, 640, 0);
         if (!booleanArgument1) {
-          GameDomainSupport005.performAction1211(true);
+          StartupArchiveLoadStep.performAction1211(true);
         }
         if (DropTargetWidgetContainer.integerState0319 == 0) {
           stringLocal2 = stringArrayState0028[0];
@@ -143,9 +143,9 @@ final class GameDomainSupport005 {
             MixedSupport054.rgbSpriteState0019.bindAsRenderTarget();
             rgbSpriteLocal24.draw(18 - MixedSupport054.rgbSpriteState0019.integerState0259, 241 - MixedSupport054.rgbSpriteState0019.integerState0256);
             for (integerLocal18 = 0; integerLocal18 < UiComponentPart009.stringArrayState0008.length; integerLocal18++) {
-              MixedSupport140.rgbSpriteArrayState0031[integerLocal18].bindAsRenderTarget();
-              MixedSupport013.bitmapFontState0007.drawParagraph(UiComponentPart009.stringArrayState0008[integerLocal18], 3, 3, -6 + MixedSupport140.rgbSpriteArrayState0031[integerLocal18].integerState0258, -6 + MixedSupport140.rgbSpriteArrayState0031[integerLocal18].integerState0255, MixedSupport088.integerState0546, -1, 1, 1, MixedSupport013.bitmapFontState0007.integerState0518 + MixedSupport013.bitmapFontState0007.integerState0523);
-              MatchingFieldValidator.performAction1425(3, 1, 0, 2, MixedSupport140.rgbSpriteArrayState0031[integerLocal18], 0, MixedSupport140.rgbSpriteArrayState0031[integerLocal18].integerState0258, MixedSupport140.rgbSpriteArrayState0031[integerLocal18].integerState0255);
+              ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal18].bindAsRenderTarget();
+              MixedSupport013.bitmapFontState0007.drawParagraph(UiComponentPart009.stringArrayState0008[integerLocal18], 3, 3, -6 + ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal18].integerState0258, -6 + ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal18].integerState0255, MixedSupport088.integerState0546, -1, 1, 1, MixedSupport013.bitmapFontState0007.integerState0518 + MixedSupport013.bitmapFontState0007.integerState0523);
+              MatchingFieldValidator.performAction1425(3, 1, 0, 2, ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal18], 0, ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal18].integerState0258, ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal18].integerState0255);
             }
             UiComponentPart009.stringArrayState0008 = null;
             AsyncUrlDownload.rgbSpriteState0037 = NetworkArchiveRequest.rgbSpriteState0043.copy();
@@ -266,7 +266,7 @@ final class GameDomainSupport005 {
           }
           SoftwareRaster.saveClip(LoginPanel.integerArrayState0055);
           if (integerArgument1 != 390) {
-            GameDomainSupport005.clearStaticReferences((byte) 100);
+            StartupArchiveLoadStep.clearStaticReferences((byte) 100);
           }
           SoftwareRaster.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ProgressDialog.integerState0673, SceneWidget.integerState0909);
           SoftwareRaster.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, ProgressDialog.integerState0673, SceneWidget.integerState0909);
@@ -340,7 +340,7 @@ final class GameDomainSupport005 {
                   if (586 < HashNode.integerState0069) {
                     if (586 + RenderingSupport003.rgbSpriteState0017.integerState0258 <= HashNode.integerState0069) {
                       MixedSupport052.performAction0619(73);
-                      MixedSupport140.rgbSpriteArrayState0031[MixedSupport146.integerState0930].draw(269, 340);
+                      ObjectCacheEntry.rgbSpriteArrayState0031[MixedSupport146.integerState0930].draw(269, 340);
                       return;
                     }
                     MixedSupport073.rgbSpriteState0028.drawAdditive(585, -1 + integerLocal11, integerLocal36);
@@ -353,7 +353,7 @@ final class GameDomainSupport005 {
             }
           }
           MixedSupport052.performAction0619(73);
-          MixedSupport140.rgbSpriteArrayState0031[MixedSupport146.integerState0930].draw(269, 340);
+          ObjectCacheEntry.rgbSpriteArrayState0031[MixedSupport146.integerState0930].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal49) {
           caughtExceptionLocal9 = caughtParameterLocal49;
@@ -365,7 +365,7 @@ final class GameDomainSupport005 {
     final static void performAction1210(ResourceArchive resourceArchiveArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
-        MixedSupport138 mixedSupport138Local3 = null;
+        VertexMesh mixedSupport138Local3 = null;
         int[] integerArrayLocal4 = null;
         int integerLocal5 = 0;
         CipherPacketBuffer cipherPacketBufferLocal6 = null;
@@ -385,9 +385,9 @@ final class GameDomainSupport005 {
           cipherPacketBufferLocal8.beginBitAccess((byte) -108);
           MixedSupport073.clientExceptionArrayState0001 = ReturnedShape.computeClientExceptionArray1431(122, cipherPacketBufferLocal8);
           NameSuggestionsPanel.integerArrayArrayState0006 = new int[integerLocal1][];
-          DiagnosticSupport002.mixedSupport138ArrayState0001 = new MixedSupport138[integerLocal1];
+          ContextualClientException.mixedSupport138ArrayState0001 = new VertexMesh[integerLocal1];
           for (integerLocal2 = 0; integerLocal2 < integerLocal1; integerLocal2++) {
-            DiagnosticSupport002.mixedSupport138ArrayState0001[integerLocal2] = MixedSupport133.computeMixedSupport1381681(-128, cipherPacketBufferLocal6);
+            ContextualClientException.mixedSupport138ArrayState0001[integerLocal2] = MixedSupport133.computeMixedSupport1381681(-128, cipherPacketBufferLocal6);
           }
           cipherPacketBufferLocal8.endBitAccess((byte) -124);
           if (integerArgument2 >= -1) {
@@ -396,12 +396,12 @@ final class GameDomainSupport005 {
           integerLocal7 = 0;
           integerLocal14 = integerLocal7;
           while (integerLocal1 > integerLocal7) {
-            mixedSupport138Local3 = DiagnosticSupport002.mixedSupport138ArrayState0001[integerLocal7];
-            mixedSupport138Local3.performAction1720(6, 6, (byte) 31, 6, 1);
-            mixedSupport138Local3.performAction1718(-14200);
+            mixedSupport138Local3 = ContextualClientException.mixedSupport138ArrayState0001[integerLocal7];
+            mixedSupport138Local3.scaleVertices(6, 6, (byte) 31, 6, 1);
+            mixedSupport138Local3.computeVertexBounds(-14200);
             integerArrayLocal4 = new int[]{mixedSupport138Local3.integerState0849 + mixedSupport138Local3.integerState0851 >> 1, mixedSupport138Local3.integerState0852 + mixedSupport138Local3.integerState0850 >> 1, mixedSupport138Local3.integerState0853 + mixedSupport138Local3.integerState0854 >> 1};
             NameSuggestionsPanel.integerArrayArrayState0006[integerLocal7] = integerArrayLocal4;
-            mixedSupport138Local3.performAction1717((byte) -111, -integerArrayLocal4[0], -integerArrayLocal4[1], -integerArrayLocal4[2]);
+            mixedSupport138Local3.translateVertices((byte) -111, -integerArrayLocal4[0], -integerArrayLocal4[1], -integerArrayLocal4[2]);
             integerLocal7++;
           }
           return;

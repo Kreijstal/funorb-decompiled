@@ -4,7 +4,7 @@
 final class MixedSupport097 {
     static String stringState0412;
     static boolean booleanState0133;
-    static RenderingSupport007 renderingSupport007State0007;
+    static GameMenuPanel renderingSupport007State0007;
     static String stringState0413;
     static int[] integerArrayState0179;
     static int[] integerArrayState0180;

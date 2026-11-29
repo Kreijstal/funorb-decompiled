@@ -33,7 +33,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
             PlayerNameAvailabilityValidator.replaceCharacter('�', (String) null, (String) null, 32);
           }
           charSequenceLocal4 = (CharSequence) ((Object) stringArgument1);
-          if (!MixedSupport108.computeBoolean1418(charSequenceLocal4, byteArgument2 ^ 27418)) {
+          if (!NodeDequeCursor.computeBoolean1418(charSequenceLocal4, byteArgument2 ^ 27418)) {
             stackValidationStatusLocal5 = ReturnedShapeUpdate.validationStatusState0005;
             return stackValidationStatusLocal5;
           }
@@ -44,7 +44,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
               this.booleanState0089 = mixedSupport016Local1.booleanState0014;
               this.stringState0290 = stringArgument1;
             } else {
-              stackValidationStatusLocal6 = DiagnosticSupport002.validationStatusState0002;
+              stackValidationStatusLocal6 = ContextualClientException.validationStatusState0002;
               return stackValidationStatusLocal6;
             }
           }
@@ -245,21 +245,21 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
         int integerLocal7 = 0;
         String stringLocal8 = null;
         try {
-          MixedSupport097.integerArrayState0179[0] = RenderingSupport004.randomState0002.nextInt();
-          MixedSupport097.integerArrayState0179[1] = RenderingSupport004.randomState0002.nextInt();
+          MixedSupport097.integerArrayState0179[0] = AbstractSprite.randomState0002.nextInt();
+          MixedSupport097.integerArrayState0179[1] = AbstractSprite.randomState0002.nextInt();
           MixedSupport097.integerArrayState0179[2] = (int)(Sprite.longState0027 >> 32);
-          MixedSupport140.packetBufferState0008.position = 0;
+          ObjectCacheEntry.packetBufferState0008.position = 0;
           MixedSupport097.integerArrayState0179[3] = (int)Sprite.longState0027;
-          MixedSupport140.packetBufferState0008.writeInt(MixedSupport097.integerArrayState0179[0], false);
-          MixedSupport140.packetBufferState0008.writeInt(MixedSupport097.integerArrayState0179[1], false);
+          ObjectCacheEntry.packetBufferState0008.writeInt(MixedSupport097.integerArrayState0179[0], false);
+          ObjectCacheEntry.packetBufferState0008.writeInt(MixedSupport097.integerArrayState0179[1], false);
           if (byteArgument4 < 123) {
             PlayerNameAvailabilityValidator.clearStaticReferences(2);
           }
-          MixedSupport140.packetBufferState0008.writeInt(MixedSupport097.integerArrayState0179[2], false);
-          MixedSupport140.packetBufferState0008.writeInt(MixedSupport097.integerArrayState0179[3], false);
-          MixedSupport057.performAction0684(MixedSupport140.packetBufferState0008, 0);
-          MixedSupport140.packetBufferState0008.writeShort(-1, integerArgument3);
-          mixedSupport043Argument2.performAction0545(MixedSupport140.packetBufferState0008, (byte) 124);
+          ObjectCacheEntry.packetBufferState0008.writeInt(MixedSupport097.integerArrayState0179[2], false);
+          ObjectCacheEntry.packetBufferState0008.writeInt(MixedSupport097.integerArrayState0179[3], false);
+          MixedSupport057.performAction0684(ObjectCacheEntry.packetBufferState0008, 0);
+          ObjectCacheEntry.packetBufferState0008.writeShort(-1, integerArgument3);
+          mixedSupport043Argument2.performAction0545(ObjectCacheEntry.packetBufferState0008, (byte) 124);
           SocketFactory.cipherPacketBufferState0002.position = 0;
           if (!booleanArgument1) {
             SocketFactory.cipherPacketBufferState0002.writeByte(true, 16);
@@ -292,7 +292,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
           if (MixedSupport139.stringState0594 != null) {
             SocketFactory.cipherPacketBufferState0002.writeNullCircumfixedString(8, MixedSupport139.stringState0594);
           }
-          MatchingFieldValidator.writeEncryptedBuffer(AnimatedTileRegion.bigIntegerState0004, RichTextLayout.bigIntegerState0001, SocketFactory.cipherPacketBufferState0002, MixedSupport140.packetBufferState0008, 0);
+          MatchingFieldValidator.writeEncryptedBuffer(AnimatedTileRegion.bigIntegerState0004, RichTextLayout.bigIntegerState0001, SocketFactory.cipherPacketBufferState0002, ObjectCacheEntry.packetBufferState0008, 0);
           SocketFactory.cipherPacketBufferState0002.writeLengthShort(true, SocketFactory.cipherPacketBufferState0002.position - integerLocal5);
           AccountCreationResultPanel.performAction1818(4792, -1);
           return;

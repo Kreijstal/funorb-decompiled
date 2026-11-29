@@ -22,8 +22,8 @@ final class MixedSupport054 {
             if (0 < GuestPlayConfirmationForm.integerState0437) {
               GuestPlayConfirmationForm.integerState0437 = GuestPlayConfirmationForm.integerState0437 - 1;
             } else {
-              if (RenderingSupport001.integerState0064 > 0) {
-                RenderingSupport001.integerState0064 = RenderingSupport001.integerState0064 - 1;
+              if (DelayedOutboundPacket.integerState0064 > 0) {
+                DelayedOutboundPacket.integerState0064 = DelayedOutboundPacket.integerState0064 - 1;
               } else {
                 if (MixedSupport121.integerState0778 > 0) {
                   MixedSupport121.integerState0778 = MixedSupport121.integerState0778 - 1;
@@ -34,8 +34,8 @@ final class MixedSupport054 {
             if (null == MixedSupport016.sceneWidgetPart013State0001) {
               if (null == ValidationStatusIcon.sceneWidgetPart013State0002) {
                 NanoFrameTimer.booleanState0028 = false;
-                if (RenderingSupport001.integerState0064 > 0) {
-                  RenderingSupport001.integerState0064 = RenderingSupport001.integerState0064 - 1;
+                if (DelayedOutboundPacket.integerState0064 > 0) {
+                  DelayedOutboundPacket.integerState0064 = DelayedOutboundPacket.integerState0064 - 1;
                 } else {
                   if (MixedSupport121.integerState0778 > 0) {
                     MixedSupport121.integerState0778 = MixedSupport121.integerState0778 - 1;
@@ -55,11 +55,11 @@ final class MixedSupport054 {
                   if (MixedSupport121.integerState0778 > 0) {
                     MixedSupport121.integerState0778 = MixedSupport121.integerState0778 - 1;
                   } else {
-                    if (UiComponentPart009.integerState0149 > RenderingSupport001.integerState0064) {
-                      if (0 == RenderingSupport001.integerState0064) {
+                    if (UiComponentPart009.integerState0149 > DelayedOutboundPacket.integerState0064) {
+                      if (0 == DelayedOutboundPacket.integerState0064) {
                         SceneWidgetPart007.performAction1053(integerArgument2 + 1843, true);
                       }
-                      RenderingSupport001.integerState0064 = RenderingSupport001.integerState0064 + 1;
+                      DelayedOutboundPacket.integerState0064 = DelayedOutboundPacket.integerState0064 + 1;
                     }
                   }
                 }
@@ -68,8 +68,8 @@ final class MixedSupport054 {
               if (0 < GuestPlayConfirmationForm.integerState0437) {
                 GuestPlayConfirmationForm.integerState0437 = GuestPlayConfirmationForm.integerState0437 - 1;
               } else {
-                if (0 < RenderingSupport001.integerState0064) {
-                  RenderingSupport001.integerState0064 = RenderingSupport001.integerState0064 - 1;
+                if (0 < DelayedOutboundPacket.integerState0064) {
+                  DelayedOutboundPacket.integerState0064 = DelayedOutboundPacket.integerState0064 - 1;
                 } else {
                   if (MixedSupport121.integerState0778 < UiComponentPart009.integerState0149) {
                     if (MixedSupport121.integerState0778 == 0) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport108 {
+final class NodeDequeCursor {
     private HashNode hashNodeState0007;
     private NodeDeque nodeDequeState0029;
     static boolean[] booleanArrayState0009;
@@ -10,13 +10,13 @@ final class MixedSupport108 {
 
     final static SceneWidget computeSceneWidget1421(int integerArgument1) {
         if (integerArgument1 > -26) {
-          MixedSupport108.reverseLowBits((byte) -21, 73, 124);
+          NodeDequeCursor.reverseLowBits((byte) -21, 73, 124);
           return NameSuggestionsPanel.computeSceneWidget0360(119);
         }
         return NameSuggestionsPanel.computeSceneWidget0360(119);
     }
 
-    final HashNode computeHashNode1416(HashNode hashNodeArgument1, boolean booleanArgument2) {
+    final HashNode beginBackwardFrom(HashNode hashNodeArgument1, boolean booleanArgument2) {
         HashNode hashNodeLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         HashNode stackHashNodeLocal3 = null;
@@ -69,7 +69,7 @@ final class MixedSupport108 {
         sceneWidgetState0103 = null;
     }
 
-    final HashNode computeHashNode1414(int integerArgument1) {
+    final HashNode nextBackward(int integerArgument1) {
         HashNode hashNodeLocal1 = this.hashNodeState0007;
         if (integerArgument1 >= -40) {
           booleanArrayState0009 = (boolean[]) null;
@@ -137,11 +137,11 @@ final class MixedSupport108 {
         }
     }
 
-    final HashNode computeHashNode1420(boolean booleanArgument1) {
+    final HashNode beginForward(boolean booleanArgument1) {
         HashNode hashNodeLocal1 = this.nodeDequeState0029.hashNodeState0009.next;
         if (!booleanArgument1) {
           String stringLocal2 = (String) null;
-          MixedSupport108.computeInteger1419((String) null, 14, (String) null, (String) null, -52, 96, false);
+          NodeDequeCursor.computeInteger1419((String) null, 14, (String) null, (String) null, -52, 96, false);
           if (hashNodeLocal1 == this.nodeDequeState0029.hashNodeState0009) {
             this.hashNodeState0007 = null;
             return null;
@@ -157,7 +157,7 @@ final class MixedSupport108 {
         return hashNodeLocal1;
     }
 
-    final HashNode computeHashNode1415(HashNode hashNodeArgument1, byte byteArgument2) {
+    final HashNode beginForwardFrom(HashNode hashNodeArgument1, byte byteArgument2) {
         HashNode hashNodeLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         Object stackObjectLocal3 = null;
@@ -199,7 +199,7 @@ final class MixedSupport108 {
         }
     }
 
-    MixedSupport108(NodeDeque nodeDequeArgument1) {
+    NodeDequeCursor(NodeDeque nodeDequeArgument1) {
         try {
           this.nodeDequeState0029 = nodeDequeArgument1;
         } catch (RuntimeException runtimeException) {
@@ -207,7 +207,7 @@ final class MixedSupport108 {
         }
     }
 
-    final HashNode computeHashNode1423(int integerArgument1) {
+    final HashNode nextForward(int integerArgument1) {
         HashNode hashNodeLocal1 = this.hashNodeState0007;
         if (hashNodeLocal1 == this.nodeDequeState0029.hashNodeState0009) {
           this.hashNodeState0007 = null;
@@ -217,16 +217,16 @@ final class MixedSupport108 {
           this.hashNodeState0007 = hashNodeLocal1.next;
           return hashNodeLocal1;
         }
-        MixedSupport108.computeSceneWidget1421(-96);
+        NodeDequeCursor.computeSceneWidget1421(-96);
         this.hashNodeState0007 = hashNodeLocal1.next;
         return hashNodeLocal1;
     }
 
-    final HashNode computeHashNode1412(byte byteArgument1) {
+    final HashNode beginBackward(byte byteArgument1) {
         HashNode hashNodeLocal1 = this.nodeDequeState0029.hashNodeState0009.previous;
         if (byteArgument1 != 71) {
           String stringLocal2 = (String) null;
-          MixedSupport108.computeInteger1419((String) null, -87, (String) null, (String) null, -5, -114, false);
+          NodeDequeCursor.computeInteger1419((String) null, -87, (String) null, (String) null, -5, -114, false);
           if (hashNodeLocal1 != this.nodeDequeState0029.hashNodeState0009) {
             this.hashNodeState0007 = hashNodeLocal1.previous;
             return hashNodeLocal1;
@@ -252,7 +252,7 @@ final class MixedSupport108 {
         RuntimeException caughtExceptionLocal7 = null;
         try {
           if (booleanArgument2) {
-            MixedSupport108.performAction1422(-42);
+            NodeDequeCursor.performAction1422(-42);
           }
           stringLocal1 = appletArgument1.getParameter("username");
           if (stringLocal1 != null) {
@@ -285,7 +285,7 @@ final class MixedSupport108 {
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (byteArgument1 != 16) {
-            MixedSupport108.computeSceneWidget1421(15);
+            NodeDequeCursor.computeSceneWidget1421(15);
           }
           integerLocal1 = 0;
           while (0 < integerArgument2) {

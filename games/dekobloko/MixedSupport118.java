@@ -332,7 +332,7 @@ final class MixedSupport118 {
               MixedSupport051.stringState0212 = ComponentContainer.computeString0894(charSequenceLocal27, (byte) 2);
               GameDomainSupport001.integerState0052 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -49);
               StandardContentDialog.mixedSupport132State0009 = SoftwareFramebuffer.mixedSupport132State0012;
-              if (SceneWidgetPart014.mixedSupport043State0001.computeMixedSupport0480543(18) != GameDomainSupport005.mixedSupport048State0002) {
+              if (SceneWidgetPart014.mixedSupport043State0001.computeMixedSupport0480543(18) != StartupArchiveLoadStep.mixedSupport048State0002) {
                 if (SceneWidgetPart014.mixedSupport043State0001.computeMixedSupport0480543(18) == MusicTrack.mixedSupport048State0003) {
                   RenderingSupport003.mixedSupport061State0002.rememberLoginMethod(-117, DraggableWidgetContainer.computeApplet1485(25144));
                 }

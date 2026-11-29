@@ -109,7 +109,7 @@ final class SceneWidgetPart010 extends SceneWidget {
         if (byteArgument3 != -91) {
           SceneWidgetPart010.bitLength((byte) 18, 119);
         }
-        RenderingSupport007.integerState0362 = integerArgument5;
+        GameMenuPanel.integerState0362 = integerArgument5;
         NineSliceSprite.integerState0100 = integerArgument2;
     }
 

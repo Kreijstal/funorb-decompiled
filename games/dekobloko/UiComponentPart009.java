@@ -17,9 +17,9 @@ final class UiComponentPart009 extends InteractiveComponent {
     }
 
     private UiComponentPart009(String stringArgument1, WidgetEventListener callbackContract006Argument2) {
-        this(stringArgument1, RenderingSupport001.networkSupport002State0001.callbackContract004State0001, callbackContract006Argument2);
+        this(stringArgument1, DelayedOutboundPacket.networkSupport002State0001.callbackContract004State0001, callbackContract006Argument2);
         try {
-          this.callbackContract004State0006 = RenderingSupport001.networkSupport002State0001.callbackContract004State0004;
+          this.callbackContract004State0006 = DelayedOutboundPacket.networkSupport002State0001.callbackContract004State0004;
         } catch (RuntimeException runtimeException) {
           throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "dl.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (callbackContract006Argument2 != null ? "{...}" : "null") + ')');
         }
@@ -102,7 +102,7 @@ final class UiComponentPart009 extends InteractiveComponent {
     private UiComponentPart009(String stringArgument1, WidgetRenderer callbackContract004Argument2, WidgetEventListener callbackContract006Argument3) {
         super(stringArgument1, callbackContract004Argument2, callbackContract006Argument3);
         try {
-          this.callbackContract004State0006 = RenderingSupport001.networkSupport002State0001.callbackContract004State0004;
+          this.callbackContract004State0006 = DelayedOutboundPacket.networkSupport002State0001.callbackContract004State0004;
         } catch (RuntimeException runtimeException) {
           throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "dl.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (callbackContract004Argument2 != null ? "{...}" : "null") + ',' + (callbackContract006Argument3 != null ? "{...}" : "null") + ')');
         }

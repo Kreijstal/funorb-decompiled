@@ -11,12 +11,12 @@ final class ModalDialogHost extends ComponentDecorator {
     static SoundCache networkSupport011State0001;
 
     final ModalDialog getTopOpenDialog(byte byteArgument1) {
-        MixedSupport108 mixedSupport108Local1;
+        NodeDequeCursor mixedSupport108Local1;
         ModalDialog uiComponentPart003Local2;
         int integerLocal3;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        mixedSupport108Local1 = new MixedSupport108(this.nodeDequeState0012);
-        uiComponentPart003Local2 = (ModalDialog) (mixedSupport108Local1.computeHashNode1412((byte) 71));
+        mixedSupport108Local1 = new NodeDequeCursor(this.nodeDequeState0012);
+        uiComponentPart003Local2 = (ModalDialog) (mixedSupport108Local1.beginBackward((byte) 71));
         if (byteArgument1 > -73) {
           ModalDialogHost.clearStaticReferences((byte) 44);
         }
@@ -24,7 +24,7 @@ final class ModalDialogHost extends ComponentDecorator {
           if (uiComponentPart003Local2.booleanState0011) {
             return uiComponentPart003Local2;
           }
-          uiComponentPart003Local2 = (ModalDialog) (mixedSupport108Local1.computeHashNode1414(-93));
+          uiComponentPart003Local2 = (ModalDialog) (mixedSupport108Local1.nextBackward(-93));
         }
         return null;
     }
@@ -34,11 +34,11 @@ final class ModalDialogHost extends ComponentDecorator {
         if (!booleanArgument1) {
           stringState0297 = (String) null;
         }
-        MixedSupport108 mixedSupport108Local2 = new MixedSupport108(this.nodeDequeState0012);
-        ModalDialog uiComponentPart003Local3 = (ModalDialog) (mixedSupport108Local2.computeHashNode1412((byte) 71));
+        NodeDequeCursor mixedSupport108Local2 = new NodeDequeCursor(this.nodeDequeState0012);
+        ModalDialog uiComponentPart003Local3 = (ModalDialog) (mixedSupport108Local2.beginBackward((byte) 71));
         while (uiComponentPart003Local3 != null) {
           uiComponentPart003Local3.booleanState0011 = false;
-          uiComponentPart003Local3 = (ModalDialog) (mixedSupport108Local2.computeHashNode1414(-48));
+          uiComponentPart003Local3 = (ModalDialog) (mixedSupport108Local2.nextBackward(-48));
         }
         this.uiComponentState0002 = null;
     }
@@ -136,7 +136,7 @@ final class ModalDialogHost extends ComponentDecorator {
           return;
         }
         if (MixedSupport118.booleanState0181) {
-          DiagnosticSupport002.performAction0763((byte) 126, ByteArrayPoolSupport.stringState0562);
+          ContextualClientException.performAction0763((byte) 126, ByteArrayPoolSupport.stringState0562);
           MixedSupport118.booleanState0181 = false;
         }
         if (MixedSupport050.booleanState0064) {
@@ -154,13 +154,13 @@ final class ModalDialogHost extends ComponentDecorator {
         if (integerArgument1 != 0) {
           stringState0297 = (String) null;
         }
-        MixedSupport108 mixedSupport108Local2 = new MixedSupport108(this.nodeDequeState0012);
-        ModalDialog uiComponentPart003Local3 = (ModalDialog) (mixedSupport108Local2.computeHashNode1412((byte) 71));
+        NodeDequeCursor mixedSupport108Local2 = new NodeDequeCursor(this.nodeDequeState0012);
+        ModalDialog uiComponentPart003Local3 = (ModalDialog) (mixedSupport108Local2.beginBackward((byte) 71));
         while (uiComponentPart003Local3 != null) {
           if (uiComponentPart003Local3.advanceDialogAnimation((byte) 39)) {
             uiComponentPart003Local3.unlink((byte) 124);
           }
-          uiComponentPart003Local3 = (ModalDialog) (mixedSupport108Local2.computeHashNode1414(integerArgument1 - 70));
+          uiComponentPart003Local3 = (ModalDialog) (mixedSupport108Local2.nextBackward(integerArgument1 - 70));
         }
         this.uiComponentState0002 = (UiComponent) ((Object) this.getTopOpenDialog((byte) -87));
     }
@@ -174,20 +174,20 @@ final class ModalDialogHost extends ComponentDecorator {
     }
 
     final UiComponent getFocusedChild(int integerArgument1) {
-        MixedSupport108 mixedSupport108Local1;
+        NodeDequeCursor mixedSupport108Local1;
         ModalDialog uiComponentPart003Local2;
         int integerLocal3;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        mixedSupport108Local1 = new MixedSupport108(this.nodeDequeState0012);
+        mixedSupport108Local1 = new NodeDequeCursor(this.nodeDequeState0012);
         if (integerArgument1 != 14) {
           return (UiComponent) null;
         }
-        uiComponentPart003Local2 = (ModalDialog) (mixedSupport108Local1.computeHashNode1412((byte) 71));
+        uiComponentPart003Local2 = (ModalDialog) (mixedSupport108Local1.beginBackward((byte) 71));
         while (uiComponentPart003Local2 != null) {
           if (uiComponentPart003Local2.booleanState0011) {
             return uiComponentPart003Local2.getFocusedChild((byte) -74);
           }
-          uiComponentPart003Local2 = (ModalDialog) (mixedSupport108Local1.computeHashNode1414(-93));
+          uiComponentPart003Local2 = (ModalDialog) (mixedSupport108Local1.nextBackward(-93));
         }
         return null;
     }
@@ -197,13 +197,13 @@ final class ModalDialogHost extends ComponentDecorator {
         if (byteArgument1 != -66) {
           mixedSupport004State0001 = (MixedSupport004) null;
         }
-        MixedSupport108 mixedSupport108Local2 = new MixedSupport108(this.nodeDequeState0012);
-        ModalDialog uiComponentPart003Local3 = (ModalDialog) (mixedSupport108Local2.computeHashNode1412((byte) 71));
+        NodeDequeCursor mixedSupport108Local2 = new NodeDequeCursor(this.nodeDequeState0012);
+        ModalDialog uiComponentPart003Local3 = (ModalDialog) (mixedSupport108Local2.beginBackward((byte) 71));
         while (uiComponentPart003Local3 != null) {
           if (uiComponentPart003Local3.snapDialogAnimation((byte) 110)) {
             uiComponentPart003Local3.unlink((byte) 120);
           }
-          uiComponentPart003Local3 = (ModalDialog) (mixedSupport108Local2.computeHashNode1414(byteArgument1 ^ 8));
+          uiComponentPart003Local3 = (ModalDialog) (mixedSupport108Local2.nextBackward(byteArgument1 ^ 8));
         }
     }
 
@@ -231,14 +231,14 @@ final class ModalDialogHost extends ComponentDecorator {
         if (null != this.callbackContract004State0006) {
           this.callbackContract004State0006.paintWidget(true, integerArgument1, integerArgument4, (byte) -100, (UiComponent) (this));
         }
-        MixedSupport108 mixedSupport108Local2 = new MixedSupport108(this.nodeDequeState0012);
+        NodeDequeCursor mixedSupport108Local2 = new NodeDequeCursor(this.nodeDequeState0012);
         if (integerArgument2 > -103) {
           return;
         }
-        UiComponent uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.computeHashNode1420(true));
+        UiComponent uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.beginForward(true));
         while (uiComponentLocal3 != null) {
           uiComponentLocal3.drawWidget(integerArgument1 + this.integerState0110, -116, integerArgument3, this.integerState0104 + integerArgument4);
-          uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.computeHashNode1423(2078965185));
+          uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.nextForward(2078965185));
         }
     }
 

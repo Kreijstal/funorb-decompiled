@@ -102,10 +102,10 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           while (true) {
             asyncTaskLocal1 = platformServiceArgument3.requestExitFullscreen(75254128, frameArgument2);
             while (asyncTaskLocal1.integerState0510 == 0) {
-              MixedSupport125.sleepMillis(10L, -128);
+              StrongObjectCacheEntry.sleepMillis(10L, -128);
             }
             if (asyncTaskLocal1.integerState0510 != 1) {
-              MixedSupport125.sleepMillis(100L, -128);
+              StrongObjectCacheEntry.sleepMillis(100L, -128);
               continue;
             }
             break;
@@ -168,7 +168,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost uiComponentPart016Argument1, AccountRegistrationPanel uiComponentPart031Argument2) {
-        super(uiComponentPart016Argument1, GameDomainSupport002.bitmapFontState0012, NodeHashTableIterator.stringState0098, false, false);
+        super(uiComponentPart016Argument1, GameMenuOption.bitmapFontState0012, NodeHashTableIterator.stringState0098, false, false);
         try {
           this.uiComponentPart031State0002 = uiComponentPart031Argument2;
         } catch (RuntimeException runtimeException) {
@@ -207,11 +207,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
             }
           }
-          uiComponentPart008Local7 = new DialogMessagePane((ProgressMessageDialog) (this), GameDomainSupport002.bitmapFontState0012, stringLocal5);
+          uiComponentPart008Local7 = new DialogMessagePane((ProgressMessageDialog) (this), GameMenuOption.bitmapFontState0012, stringLocal5);
           if (!mixedSupport016Argument2.booleanState0014) {
             if (!this.booleanState0226) {
               if (mixedSupport016Argument2.integerState0101 == 5) {
-                uiComponentPart008Local7.addActionButton(GameDomainSupport005.stringState0406, 11, 14);
+                uiComponentPart008Local7.addActionButton(StartupArchiveLoadStep.stringState0406, 11, 14);
                 uiComponentPart008Local7.addActionButton(SceneWidgetPart005.stringState0255, 17, 14);
               } else {
                 uiComponentPart008Local7.addActionButton(ModalDialog.stringState0060, -1, 14);

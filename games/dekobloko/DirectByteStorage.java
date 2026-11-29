@@ -41,9 +41,9 @@ final class DirectByteStorage extends ByteStorage {
           PlayerNameAvailabilityValidator.rgbSpriteState0025 = DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument1, "jagex_logo_grey", "commonui", 8192);
           MixedSupport110.rgbSpriteArrayState0024 = MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument1, "commonui", "button");
           ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028 = MixedSupport003.computeRgbSpriteArray0039(0, "commonui", "validation", resourceArchiveArgument1);
-          MixedSupport011.bitmapFontState0006 = (BitmapFont) ((Object) MixedSupport140.computeRenderingSupport0111727(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) 110, "arezzo12"));
-          GameDomainSupport003.bitmapFontState0015 = (BitmapFont) ((Object) MixedSupport140.computeRenderingSupport0111727(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) 93, "arezzo14"));
-          GameDomainSupport002.bitmapFontState0012 = (BitmapFont) ((Object) MixedSupport140.computeRenderingSupport0111727(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) -121, "arezzo14bold"));
+          MixedSupport011.bitmapFontState0006 = (BitmapFont) ((Object) ObjectCacheEntry.computeRenderingSupport0111727(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) 110, "arezzo12"));
+          GameDomainSupport003.bitmapFontState0015 = (BitmapFont) ((Object) ObjectCacheEntry.computeRenderingSupport0111727(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) 93, "arezzo14"));
+          GameMenuOption.bitmapFontState0012 = (BitmapFont) ((Object) ObjectCacheEntry.computeRenderingSupport0111727(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) -121, "arezzo14bold"));
           rgbSpriteLocal1 = new RgbSprite(resourceArchiveArgument2.getFileByName(0, "", "button.gif"), (java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
           GameApplet.computeIndexedSprite0676("dropdown", resourceArchiveArgument1, "commonui", (byte) 73);
           indexedSpriteArrayLocal2 = ResizableModalDialog.computeIndexedSpriteArray1554("screen_options", resourceArchiveArgument1, false, "commonui");

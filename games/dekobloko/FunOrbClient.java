@@ -75,7 +75,7 @@ abstract class FunOrbClient extends GameApplet {
               }
             }
             if (integerLocal7 == 2) {
-              integerLocal16 = MixedSupport108.computeInteger1419(MixedSupport096.computeString1212(2), NetworkSupport012.computeInteger1531((byte) -97), MixedSupport033.computeString0493(116), MixedSupport002.computeString0025(-48), 0, this.integerState0056, NetworkSupport012.computeBoolean1537(1));
+              integerLocal16 = NodeDequeCursor.computeInteger1419(MixedSupport096.computeString1212(2), NetworkSupport012.computeInteger1531((byte) -97), MixedSupport033.computeString0493(116), MixedSupport002.computeString0025(-48), 0, this.integerState0056, NetworkSupport012.computeBoolean1537(1));
               if (integerLocal16 != -1) {
                 EmailValidationError.performAction0770(StandardContentDialog.stringArrayState0030, integerLocal16, EditableTextField.stringState0483, 0);
                 EditableTextField.stringState0483 = null;
@@ -95,7 +95,7 @@ abstract class FunOrbClient extends GameApplet {
                     ArchiveNetworkClient.performAction0345(EditableTextField.stringState0483, 0, integerLocal17);
                     EditableTextField.stringState0483 = null;
                   } else {
-                    MixedSupport125.longState0049 = GameAssets.longState0046;
+                    StrongObjectCacheEntry.longState0049 = GameAssets.longState0046;
                     KeyboardInputHandler.performAction1090(1);
                     MixedSupport134.booleanState0194 = false;
                     MixedSupport052.integerState0269 = 10;
@@ -140,27 +140,27 @@ abstract class FunOrbClient extends GameApplet {
             }
             if (13 == integerLocal7) {
               try {
-                if (MixedSupport138.networkSupport008State0001 == null) {
-                  MixedSupport138.networkSupport008State0001 = new AsyncUrlDownload(GzipDecompressor.platformServiceState0003, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                if (VertexMesh.networkSupport008State0001 == null) {
+                  VertexMesh.networkSupport008State0001 = new AsyncUrlDownload(GzipDecompressor.platformServiceState0003, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
                 }
-                if (MixedSupport138.networkSupport008State0001.pollDownloadCompletion(-125)) {
-                  packetBufferLocal15 = MixedSupport138.networkSupport008State0001.getDownloadedResponse(false);
+                if (VertexMesh.networkSupport008State0001.pollDownloadCompletion(-125)) {
+                  packetBufferLocal15 = VertexMesh.networkSupport008State0001.getDownloadedResponse(false);
                   if (packetBufferLocal15 != null) {
                     stringLocal10 = MixedSupport133.decodeCp1252(packetBufferLocal15.payload, 0, 0, packetBufferLocal15.position);
-                    DiagnosticSupport002.performAction0766(stringLocal10, (byte) 45);
+                    ContextualClientException.performAction0766(stringLocal10, (byte) 45);
                   } else {
                     stringLocal12 = (String) null;
-                    DiagnosticSupport002.performAction0766((String) null, (byte) 45);
+                    ContextualClientException.performAction0766((String) null, (byte) 45);
                   }
-                  MixedSupport138.networkSupport008State0001 = null;
+                  VertexMesh.networkSupport008State0001 = null;
                 }
               } catch (java.lang.Exception caughtParameterLocal18) {
                 caughtExceptionLocal4 = caughtParameterLocal18;
                 exceptionLocal9 = (Exception) (Object) caughtExceptionLocal4;
                 NetworkArchiveRequestManager.performAction1289((Throwable) ((Object) exceptionLocal9), 16408, "S1");
                 stringLocal13 = (String) null;
-                DiagnosticSupport002.performAction0766((String) null, (byte) 45);
-                MixedSupport138.networkSupport008State0001 = null;
+                ContextualClientException.performAction0766((String) null, (byte) 45);
+                VertexMesh.networkSupport008State0001 = null;
               }
             }
             if (integerLocal7 == 15) {
@@ -224,7 +224,7 @@ abstract class FunOrbClient extends GameApplet {
           } else {
             if (ContentTransitionDialog.integerState0091 >= 10) {
               if (!UiComponentPart009.computeBoolean0376(480)) {
-                MixedSupport125.performAction1624((byte) -70);
+                StrongObjectCacheEntry.performAction1624((byte) -70);
                 return;
               }
               if (MixedSupport052.integerState0269 == 0) {
@@ -387,7 +387,7 @@ abstract class FunOrbClient extends GameApplet {
           }
           if (ContentTransitionDialog.integerState0091 == 1) {
             if (0 != AgeValidator.integerState0360) {
-              NodeDeque.resourceArchiveState0025 = MixedSupport138.computeResourceArchive1719(MixedSupport139.integerState0856, 34);
+              NodeDeque.resourceArchiveState0025 = VertexMesh.computeResourceArchive1719(MixedSupport139.integerState0856, 34);
             }
             MenuSelectionInput.resourceArchiveState0021 = AccountRegistrationPanel.computeResourceArchive1587(1, integerArgument2 + 131, false, true, RenderingSupport002.integerState0112);
             PcmPlayerService.resourceArchiveState0020 = AccountRegistrationPanel.computeResourceArchive1587(1, 127, false, true, DefaultTextWidgetRenderer.integerState0014);
@@ -447,13 +447,13 @@ abstract class FunOrbClient extends GameApplet {
             MenuSelectionInput.resourceArchiveState0021 = null;
             PcmPlayerService.resourceArchiveState0020 = null;
             StandardContentDialog.resourceArchiveState0016 = null;
-            MixedSupport108.performAction1417((java.applet.Applet) (this), false);
+            NodeDequeCursor.performAction1417((java.applet.Applet) (this), false);
             NodeDeque.performAction1737(true);
             ContentTransitionDialog.integerState0091 = 10;
           }
           if (~ContentTransitionDialog.integerState0091 == integerArgument2) {
             if (0 != AgeValidator.integerState0360) {
-              GameDomainSupport006.resourceArchiveState0027 = MixedSupport138.computeResourceArchive1719(MixedSupport049.integerState0262, 112);
+              GameDomainSupport006.resourceArchiveState0027 = VertexMesh.computeResourceArchive1719(MixedSupport049.integerState0262, 112);
             }
             ContentTransitionDialog.integerState0091 = 11;
           }
@@ -476,7 +476,7 @@ abstract class FunOrbClient extends GameApplet {
           if (ContentTransitionDialog.integerState0091 == 13) {
             integerLocal16 = 1;
             if (GameAssets.mixedSupport014State0001 != null) {
-              stackIntegerLocal8 = (!GameAssets.mixedSupport014State0001.computeBoolean0192(-57)) ? 0 : 1;
+              stackIntegerLocal8 = (!GameAssets.mixedSupport014State0001.pollArchiveLoads(-57)) ? 0 : 1;
               integerLocal16 = stackIntegerLocal8;
               RichTextWidget.performAction1359(GameAssets.mixedSupport014State0001.floatState0001, integerArgument2 + 82, GameAssets.mixedSupport014State0001.stringState0068);
             }
@@ -491,7 +491,7 @@ abstract class FunOrbClient extends GameApplet {
             MixedSupport056.performAction0668(GameDomainSupport004.canvasState0001, (byte) -97);
           }
           if (PasswordValidator.booleanArrayState0010[8]) {
-            GameDomainSupport002.performAction0404(integerArgument2 - 82);
+            GameMenuOption.performAction0404(integerArgument2 - 82);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal18) {
@@ -590,10 +590,10 @@ abstract class FunOrbClient extends GameApplet {
                   }
                 }
               } else {
-                RenderingSupport007.performAction0871((byte) 48);
+                GameMenuPanel.performAction0871((byte) 48);
               }
             } else {
-              MixedSupport125.performAction1625((byte) -21);
+              StrongObjectCacheEntry.performAction1625((byte) -21);
             }
             return;
           }

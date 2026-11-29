@@ -55,14 +55,14 @@ final class MixedSupport106 {
           }
           if (0 != MixedSupport088.sceneWidgetState0092.integerState0891) {
             if (MixedSupport127.booleanState0191) {
-              RenderingSupport001.performAction0138(-20861, integerArgument2);
+              DelayedOutboundPacket.performAction0138(-20861, integerArgument2);
             } else {
               if (0 < Framebuffer.integerState0192) {
-                RenderingSupport001.performAction0138(-20861, integerArgument2);
+                DelayedOutboundPacket.performAction0138(-20861, integerArgument2);
               } else {
                 if (2 <= PasswordValidator.integerState0776 &&
                   MixedSupport011.booleanArrayState0002[12]) {
-                  RenderingSupport001.performAction0138(-20861, integerArgument2);
+                  DelayedOutboundPacket.performAction0138(-20861, integerArgument2);
                 } else {
                   MixedSupport118.booleanState0181 = true;
                 }
@@ -70,7 +70,7 @@ final class MixedSupport106 {
             }
           }
         } else {
-          DirectByteStorage.sceneWidgetState0034.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(94, RenderingSupport007.stringState0306, new String[]{Integer.toString(LabeledWidgetContainer.integerState0137)});
+          DirectByteStorage.sceneWidgetState0034.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(94, GameMenuPanel.stringState0306, new String[]{Integer.toString(LabeledWidgetContainer.integerState0137)});
           stackSceneWidgetLocal1 = ValidationStatusIcon.sceneWidgetState0035;
           stackBooleanLocal2 = false;
           stackBooleanLocal3 = (booleanArgument1) && (!booleanArgument3) && (!LobbyRoomRow.booleanState0202) && (null == MixedSupport016.sceneWidgetPart013State0001) && (ValidationStatusIcon.sceneWidgetPart013State0002 == null);
@@ -92,14 +92,14 @@ final class MixedSupport106 {
           }
           if (0 != MixedSupport088.sceneWidgetState0092.integerState0891) {
             if (MixedSupport127.booleanState0191) {
-              RenderingSupport001.performAction0138(-20861, integerArgument2);
+              DelayedOutboundPacket.performAction0138(-20861, integerArgument2);
             } else {
               if (0 < Framebuffer.integerState0192) {
-                RenderingSupport001.performAction0138(-20861, integerArgument2);
+                DelayedOutboundPacket.performAction0138(-20861, integerArgument2);
               } else {
                 if (2 <= PasswordValidator.integerState0776) {
                   if (MixedSupport011.booleanArrayState0002[12]) {
-                    RenderingSupport001.performAction0138(-20861, integerArgument2);
+                    DelayedOutboundPacket.performAction0138(-20861, integerArgument2);
                   } else {
                     MixedSupport118.booleanState0181 = true;
                   }

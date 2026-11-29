@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class DiagnosticSupport002 extends RuntimeException {
+final class ContextualClientException extends RuntimeException {
     Throwable throwableState0001;
-    static MixedSupport138[] mixedSupport138ArrayState0001;
+    static VertexMesh[] mixedSupport138ArrayState0001;
     static ValidationStatus validationStatusState0002;
     static int integerState0339;
     static SceneWidget sceneWidgetState0057;
@@ -21,9 +21,9 @@ final class DiagnosticSupport002 extends RuntimeException {
         try {
           MixedSupport066.sceneWidgetState0068.stringState0598 = stringArgument8;
           if (2 == TextHotspotBounds.integerState0585) {
-            RenderingSupport001.sceneWidgetState0004.stringState0598 = ArchiveProvider.stringState0382;
+            DelayedOutboundPacket.sceneWidgetState0004.stringState0598 = ArchiveProvider.stringState0382;
           } else {
-            RenderingSupport001.sceneWidgetState0004.stringState0598 = SceneWidgetNode.stringState0318;
+            DelayedOutboundPacket.sceneWidgetState0004.stringState0598 = SceneWidgetNode.stringState0318;
           }
           integerLocal1 = 495;
           int integerLocal5 = -66 % ((14 - integerArgument3) / 34);
@@ -33,8 +33,8 @@ final class DiagnosticSupport002 extends RuntimeException {
           integerLocal2 = integerLocal2 + (integerArgument7 + integerArgument9);
           sceneWidgetState0057.performAction1764(sceneWidgetState0057.integerState0896, 0, 0, integerArgument7, AccountCreationResultPanel.sceneWidgetState0150.integerState0896);
           LobbyRoomRow.sceneWidgetState0139.performAction1764(LobbyRoomRow.sceneWidgetState0139.computeInteger1770(true), 0, integerLocal2, integerArgument6, 5);
-          integerLocal3 = RenderingSupport001.sceneWidgetState0004.computeInteger1770(true);
-          RenderingSupport001.sceneWidgetState0004.performAction1764(integerLocal3, 0, integerLocal2, integerArgument6, -5 + (integerLocal1 - integerLocal3));
+          integerLocal3 = DelayedOutboundPacket.sceneWidgetState0004.computeInteger1770(true);
+          DelayedOutboundPacket.sceneWidgetState0004.performAction1764(integerLocal3, 0, integerLocal2, integerArgument6, -5 + (integerLocal1 - integerLocal3));
           MixedSupport066.sceneWidgetState0068.performAction1764(integerLocal1, 0, 0, integerArgument1, 0);
           integerLocal4 = 5 + (integerArgument6 + integerLocal2);
           FullscreenStatusDialog.sceneWidgetState0052.performAction1764(integerLocal1, 0, integerArgument1, integerLocal4, 0);
@@ -49,7 +49,7 @@ final class DiagnosticSupport002 extends RuntimeException {
     final static void performAction0766(String stringArgument1, byte byteArgument2) {
         try {
           if (byteArgument2 != 45) {
-            DiagnosticSupport002.resetStaticState((byte) 96);
+            ContextualClientException.resetStaticState((byte) 96);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "jb.F(" + (stringArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
@@ -178,7 +178,7 @@ final class DiagnosticSupport002 extends RuntimeException {
           }
           LoginCredentials.booleanState0085 = false;
           if (MixedSupport144.booleanState0221) {
-            stringLocal11 = MixedSupport138.stringState0591;
+            stringLocal11 = VertexMesh.stringState0591;
           } else {
             if (PacketBuffer.booleanState0228) {
               stringLocal11 = FullscreenNoticeType.stringState0338;
@@ -203,7 +203,7 @@ final class DiagnosticSupport002 extends RuntimeException {
           sceneWidgetState0057 = new SceneWidget(0L, MixedSupport065.sceneWidgetState0067);
           MouseWheelInput.sceneWidgetState0050.performAction1768(sceneWidgetState0057, -16834);
           LobbyRoomRow.sceneWidgetState0139 = new SceneWidget(0L, MixedSupport040.sceneWidgetState0032, MixedSupport100.stringState0420);
-          RenderingSupport001.sceneWidgetState0004 = new SceneWidget(0L, MixedSupport040.sceneWidgetState0032);
+          DelayedOutboundPacket.sceneWidgetState0004 = new SceneWidget(0L, MixedSupport040.sceneWidgetState0032);
           AccountRegistrationPanel.sceneWidgetState0116.performAction1768(MixedSupport066.sceneWidgetState0068, -16834);
           if (integerArgument4 >= -32) {
             validationStatusState0002 = (ValidationStatus) null;
@@ -211,7 +211,7 @@ final class DiagnosticSupport002 extends RuntimeException {
           AccountRegistrationPanel.sceneWidgetState0116.performAction1768(FullscreenStatusDialog.sceneWidgetState0052, -16834);
           FullscreenStatusDialog.sceneWidgetState0052.performAction1768(MouseWheelInput.sceneWidgetState0050, -16834);
           FullscreenStatusDialog.sceneWidgetState0052.performAction1768(LobbyRoomRow.sceneWidgetState0139, -16834);
-          FullscreenStatusDialog.sceneWidgetState0052.performAction1768(RenderingSupport001.sceneWidgetState0004, -16834);
+          FullscreenStatusDialog.sceneWidgetState0052.performAction1768(DelayedOutboundPacket.sceneWidgetState0004, -16834);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal15) {
           caughtExceptionLocal10 = caughtParameterLocal15;
@@ -245,7 +245,7 @@ final class DiagnosticSupport002 extends RuntimeException {
         }
     }
 
-    DiagnosticSupport002(Throwable throwableArgument1, String stringArgument2) {
+    ContextualClientException(Throwable throwableArgument1, String stringArgument2) {
         this.throwableState0001 = throwableArgument1;
         this.stringState0270 = stringArgument2;
     }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport125 extends MixedSupport140 {
+final class StrongObjectCacheEntry extends ObjectCacheEntry {
     static String stringState0546;
     static long longState0049;
     static SceneWidget sceneWidgetState0125;
@@ -44,7 +44,7 @@ final class MixedSupport125 extends MixedSupport140 {
         }
     }
 
-    final Object computeObject1622(int integerArgument1) {
+    final Object getValue(int integerArgument1) {
         if (integerArgument1 != -1) {
           integerArrayState0209 = (int[]) null;
           return this.objectState0005;
@@ -62,7 +62,7 @@ final class MixedSupport125 extends MixedSupport140 {
             return;
           }
           resourceArchiveLocal1 = (ResourceArchive) null;
-          MixedSupport125.performAction1619(-119, (ResourceArchive) null, false, (ResourceArchive) null);
+          StrongObjectCacheEntry.performAction1619(-119, (ResourceArchive) null, false, (ResourceArchive) null);
           return;
         }
         if (MixedSupport046.integerState0250 != -GameAssets.integerState0747 + 250) {
@@ -71,7 +71,7 @@ final class MixedSupport125 extends MixedSupport140 {
             return;
           }
           resourceArchiveLocal2 = (ResourceArchive) null;
-          MixedSupport125.performAction1619(-119, (ResourceArchive) null, false, (ResourceArchive) null);
+          StrongObjectCacheEntry.performAction1619(-119, (ResourceArchive) null, false, (ResourceArchive) null);
           return;
         }
         MixedSupport046.integerState0250 = MixedSupport046.integerState0250 + 1;
@@ -79,12 +79,12 @@ final class MixedSupport125 extends MixedSupport140 {
           return;
         }
         resourceArchiveLocal3 = (ResourceArchive) null;
-        MixedSupport125.performAction1619(-119, (ResourceArchive) null, false, (ResourceArchive) null);
+        StrongObjectCacheEntry.performAction1619(-119, (ResourceArchive) null, false, (ResourceArchive) null);
     }
 
     final static void performAction1619(int integerArgument1, ResourceArchive resourceArchiveArgument2, boolean booleanArgument3, ResourceArchive resourceArchiveArgument4) {
         try {
-          MatchingFieldValidator.performAction1426(MixedSupport036.sceneWidgetState0028, NameSuggestionsPanel.sceneWidgetState0019, sceneWidgetState0125, MixedSupport108.sceneWidgetState0104, InputAdapter003.sceneWidgetState0110, booleanArgument3, MixedSupport143.sceneWidgetState0146, ProxyAuthenticationRequiredException.sceneWidgetState0017, TextLineMetrics.renderingSupport009State0004, AsyncUrlDownload.sceneWidgetState0094, (byte) 103, MixedSupport123.sceneWidgetPart006State0002);
+          MatchingFieldValidator.performAction1426(MixedSupport036.sceneWidgetState0028, NameSuggestionsPanel.sceneWidgetState0019, sceneWidgetState0125, NodeDequeCursor.sceneWidgetState0104, InputAdapter003.sceneWidgetState0110, booleanArgument3, MixedSupport143.sceneWidgetState0146, ProxyAuthenticationRequiredException.sceneWidgetState0017, TextLineMetrics.renderingSupport009State0004, AsyncUrlDownload.sceneWidgetState0094, (byte) 103, MixedSupport123.sceneWidgetPart006State0002);
           AlphaWidgetContainer.rgbSpriteArrayState0010 = MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "chatfilter");
           InputAdapter003.stringArrayState0044[2] = MixedSupport081.stringState0341;
           InputAdapter003.stringArrayState0044[0] = MixedSupport105.stringState0452;
@@ -136,7 +136,7 @@ final class MixedSupport125 extends MixedSupport140 {
         mixedSupport129Local1.unlink((byte) 124);
     }
 
-    final boolean computeBoolean1623(byte byteArgument1) {
+    final boolean isSoftReference(byte byteArgument1) {
         if (byteArgument1 != -83) {
           stringState0547 = (String) null;
           return false;
@@ -144,7 +144,7 @@ final class MixedSupport125 extends MixedSupport140 {
         return false;
     }
 
-    MixedSupport125(Object objectArgument1, int integerArgument2) {
+    StrongObjectCacheEntry(Object objectArgument1, int integerArgument2) {
         super(integerArgument2);
         try {
           this.objectState0005 = objectArgument1;

@@ -130,8 +130,8 @@ final class CipherPacketBuffer extends PacketBuffer {
         if (GuestPlayConfirmationForm.integerState0437 > 0) {
           GuestPlayConfirmationForm.integerState0437 = GuestPlayConfirmationForm.integerState0437 - 1;
         } else {
-          if (RenderingSupport001.integerState0064 > 0) {
-            RenderingSupport001.integerState0064 = RenderingSupport001.integerState0064 - 1;
+          if (DelayedOutboundPacket.integerState0064 > 0) {
+            DelayedOutboundPacket.integerState0064 = DelayedOutboundPacket.integerState0064 - 1;
           } else {
             if (MixedSupport121.integerState0778 > 0) {
               MixedSupport121.integerState0778 = MixedSupport121.integerState0778 - 1;
@@ -141,8 +141,8 @@ final class CipherPacketBuffer extends PacketBuffer {
         if (!(GuestPlayConfirmationForm.integerState0437 <= 0)) {
           AccountFieldStatusIndicator.performAction1206((byte) -89);
         }
-        if (RenderingSupport001.integerState0064 > 0) {
-          BirthDateValidator.performAction1350(RenderingSupport001.integerState0064, 114);
+        if (DelayedOutboundPacket.integerState0064 > 0) {
+          BirthDateValidator.performAction1350(DelayedOutboundPacket.integerState0064, 114);
         }
         if (!(MixedSupport121.integerState0778 <= 0)) {
           BirthDateValidator.performAction1350(MixedSupport121.integerState0778, 112);

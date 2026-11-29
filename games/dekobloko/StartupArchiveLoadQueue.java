@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport014 {
+final class StartupArchiveLoadQueue {
     static String stringState0066;
-    private GameDomainSupport005[] gameDomainSupport005ArrayState0001;
+    private StartupArchiveLoadStep[] gameDomainSupport005ArrayState0001;
     static boolean[][] booleanArrayArrayState0001;
     static String stringState0067;
     private int integerState0096;
@@ -15,21 +15,21 @@ final class MixedSupport014 {
     private int integerState0098;
     static int integerState0099;
 
-    private final void performAction0195(String stringArgument1, int integerArgument2, String stringArgument3, String stringArgument4, int integerArgument5, ResourceArchive resourceArchiveArgument6) {
-        GameDomainSupport005[] gameDomainSupport005ArrayLocal1 = null;
-        GameDomainSupport005 gameDomainSupport005Local2 = null;
-        GameDomainSupport005 gameDomainSupport005Local3 = null;
+    private final void enqueueArchiveLoad(String stringArgument1, int integerArgument2, String stringArgument3, String stringArgument4, int integerArgument5, ResourceArchive resourceArchiveArgument6) {
+        StartupArchiveLoadStep[] gameDomainSupport005ArrayLocal1 = null;
+        StartupArchiveLoadStep gameDomainSupport005Local2 = null;
+        StartupArchiveLoadStep gameDomainSupport005Local3 = null;
         int integerLocal4 = 0;
         try {
           if (this.integerState0098 >= this.gameDomainSupport005ArrayState0001.length) {
-            gameDomainSupport005ArrayLocal1 = new GameDomainSupport005[2 * this.integerState0098];
-            GameDomainSupport005[] gameDomainSupport005ArrayLocal5 = gameDomainSupport005ArrayLocal1;
+            gameDomainSupport005ArrayLocal1 = new StartupArchiveLoadStep[2 * this.integerState0098];
+            StartupArchiveLoadStep[] gameDomainSupport005ArrayLocal5 = gameDomainSupport005ArrayLocal1;
             ArrayBlockSupport.copyObjectRange(this.gameDomainSupport005ArrayState0001, 0, gameDomainSupport005ArrayLocal1, 0, this.integerState0098);
             this.gameDomainSupport005ArrayState0001 = gameDomainSupport005ArrayLocal1;
           }
-          gameDomainSupport005Local2 = new GameDomainSupport005();
+          gameDomainSupport005Local2 = new StartupArchiveLoadStep();
           gameDomainSupport005Local3 = gameDomainSupport005Local2;
-          GameDomainSupport005 gameDomainSupport005Local6 = gameDomainSupport005Local3;
+          StartupArchiveLoadStep gameDomainSupport005Local6 = gameDomainSupport005Local3;
           gameDomainSupport005Local3.stringState0403 = stringArgument4;
           if (integerArgument2 != 2) {
             this.stringState0068 = (String) null;
@@ -57,36 +57,36 @@ final class MixedSupport014 {
         stringState0067 = null;
     }
 
-    final boolean computeBoolean0192(int integerArgument1) {
-        GameDomainSupport005 gameDomainSupport005Local1;
+    final boolean pollArchiveLoads(int integerArgument1) {
+        StartupArchiveLoadStep gameDomainSupport005Local1;
         int integerLocal2;
-        GameDomainSupport005 gameDomainSupport005Local3;
+        StartupArchiveLoadStep gameDomainSupport005Local3;
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (integerArgument1 > -48) {
-          this.computeBoolean0192(88);
+          this.pollArchiveLoads(88);
         }
         while (this.integerState0097 < this.integerState0098) {
           gameDomainSupport005Local3 = this.gameDomainSupport005ArrayState0001[this.integerState0097];
           gameDomainSupport005Local1 = gameDomainSupport005Local3;
           if (!gameDomainSupport005Local3.resourceArchiveState0013.ensureIndexLoaded((byte) 121)) {
-            this.performAction0197(gameDomainSupport005Local3, 30993, 0);
+            this.updateArchiveLoadProgress(gameDomainSupport005Local3, 30993, 0);
             return false;
           }
           if (gameDomainSupport005Local3.integerState0577 >= 0 &&
             !gameDomainSupport005Local3.resourceArchiveState0013.tryLoadGroup(gameDomainSupport005Local3.integerState0577, (byte) -106)) {
-            this.performAction0197(gameDomainSupport005Local1, 30993, gameDomainSupport005Local3.resourceArchiveState0013.getGroupLoadPercent((byte) 34, gameDomainSupport005Local3.integerState0577));
+            this.updateArchiveLoadProgress(gameDomainSupport005Local1, 30993, gameDomainSupport005Local3.resourceArchiveState0013.getGroupLoadPercent((byte) 34, gameDomainSupport005Local3.integerState0577));
             return false;
           }
           if (null != gameDomainSupport005Local3.stringState0402 &&
             !gameDomainSupport005Local3.resourceArchiveState0013.tryLoadGroupByName(gameDomainSupport005Local3.stringState0402, (byte) -103)) {
-            this.performAction0197(gameDomainSupport005Local1, 30993, gameDomainSupport005Local3.resourceArchiveState0013.getGroupLoadPercentByName(20, gameDomainSupport005Local3.stringState0402));
+            this.updateArchiveLoadProgress(gameDomainSupport005Local1, 30993, gameDomainSupport005Local3.resourceArchiveState0013.getGroupLoadPercentByName(20, gameDomainSupport005Local3.stringState0402));
             return false;
           }
           if (gameDomainSupport005Local3.integerState0577 < 0 &&
             gameDomainSupport005Local3.stringState0402 == null &&
             null != gameDomainSupport005Local3.stringState0404 &&
             !gameDomainSupport005Local3.resourceArchiveState0013.tryLoadAllGroups(false)) {
-            this.performAction0197(gameDomainSupport005Local1, 30993, gameDomainSupport005Local3.resourceArchiveState0013.getArchiveLoadPercent((byte) -100));
+            this.updateArchiveLoadProgress(gameDomainSupport005Local1, 30993, gameDomainSupport005Local3.resourceArchiveState0013.getArchiveLoadPercent((byte) -100));
             return false;
           }
           this.integerState0097 = this.integerState0097 + 1;
@@ -97,7 +97,7 @@ final class MixedSupport014 {
     final static boolean computeBoolean0190(byte byteArgument1) {
         if (byteArgument1 != -128) {
           CharSequence charSequenceLocal1 = (CharSequence) null;
-          MixedSupport014.computeInteger0191((byte) 49, (CharSequence) null);
+          StartupArchiveLoadQueue.computeInteger0191((byte) 49, (CharSequence) null);
           if (!MixedSupport016.computeBoolean0203(8192)) {
             return false;
           }
@@ -115,7 +115,7 @@ final class MixedSupport014 {
         return false;
     }
 
-    private final void performAction0197(GameDomainSupport005 gameDomainSupport005Argument1, int integerArgument2, int integerArgument3) {
+    private final void updateArchiveLoadProgress(StartupArchiveLoadStep gameDomainSupport005Argument1, int integerArgument2, int integerArgument3) {
         float floatLocal1 = 0.0f;
         RuntimeException runtimeExceptionLocal2 = null;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -148,10 +148,10 @@ final class MixedSupport014 {
         }
     }
 
-    final void performAction0196(String stringArgument1, ResourceArchive resourceArchiveArgument2, String stringArgument3, byte byteArgument4, String stringArgument5) {
+    final void enqueueNamedArchiveGroup(String stringArgument1, ResourceArchive resourceArchiveArgument2, String stringArgument3, byte byteArgument4, String stringArgument5) {
         try {
           int integerLocal1 = -19 / ((byteArgument4 - 43) / 42);
-          this.performAction0195(stringArgument1, 2, stringArgument3, stringArgument5, -1, resourceArchiveArgument2);
+          this.enqueueArchiveLoad(stringArgument1, 2, stringArgument3, stringArgument5, -1, resourceArchiveArgument2);
         } catch (RuntimeException runtimeException) {
           throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "cb.F(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (resourceArchiveArgument2 != null ? "{...}" : "null") + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + byteArgument4 + ',' + (stringArgument5 != null ? "{...}" : "null") + ')');
         }
@@ -248,9 +248,9 @@ final class MixedSupport014 {
         }
     }
 
-    final void performAction0194(String stringArgument1, byte byteArgument2, ResourceArchive resourceArchiveArgument3, String stringArgument4) {
+    final void enqueueWholeArchive(String stringArgument1, byte byteArgument2, ResourceArchive resourceArchiveArgument3, String stringArgument4) {
         try {
-          this.performAction0195((String) null, 2, stringArgument4, stringArgument1, -1, resourceArchiveArgument3);
+          this.enqueueArchiveLoad((String) null, 2, stringArgument4, stringArgument1, -1, resourceArchiveArgument3);
           int integerLocal1 = 73 / ((6 - byteArgument2) / 37);
         } catch (RuntimeException runtimeException) {
           throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "cb.B(" + (stringArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ',' + (resourceArchiveArgument3 != null ? "{...}" : "null") + ',' + (stringArgument4 != null ? "{...}" : "null") + ')');
@@ -322,8 +322,8 @@ final class MixedSupport014 {
         }
     }
 
-    MixedSupport014(int integerArgument1) {
-        this.gameDomainSupport005ArrayState0001 = new GameDomainSupport005[16];
+    StartupArchiveLoadQueue(int integerArgument1) {
+        this.gameDomainSupport005ArrayState0001 = new StartupArchiveLoadStep[16];
         this.integerState0096 = integerArgument1;
     }
 
@@ -335,11 +335,11 @@ final class MixedSupport014 {
         MixedSupport056 mixedSupport056Local5;
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (MixedSupport049.integerState0264 < 0) {
-          RenderingSupport001.integerState0065 = RenderingSupport001.integerState0065 - (MixedSupport049.integerState0264 >> 1);
+          DelayedOutboundPacket.integerState0065 = DelayedOutboundPacket.integerState0065 - (MixedSupport049.integerState0264 >> 1);
         } else {
-          RenderingSupport001.integerState0065 = RenderingSupport001.integerState0065 + (-MixedSupport049.integerState0264 >> 1);
+          DelayedOutboundPacket.integerState0065 = DelayedOutboundPacket.integerState0065 + (-MixedSupport049.integerState0264 >> 1);
         }
-        MixedSupport049.integerState0264 = MixedSupport049.integerState0264 + RenderingSupport001.integerState0065;
+        MixedSupport049.integerState0264 = MixedSupport049.integerState0264 + DelayedOutboundPacket.integerState0065;
         if (0 > MixedSupport049.integerState0264) {
           MixedSupport049.integerState0264 = MixedSupport049.integerState0264 - (MixedSupport049.integerState0264 >> 4);
           if (0 <= TextLineMetrics.integerState0534) {
@@ -355,7 +355,7 @@ final class MixedSupport014 {
           }
           if (byteArgument1 != 71) {
             mixedSupport056Local2 = (MixedSupport056) null;
-            MixedSupport014.performAction0193((MixedSupport056) null, false);
+            StartupArchiveLoadQueue.performAction0193((MixedSupport056) null, false);
           }
           if (TextLineMetrics.integerState0534 > 0) {
             if (MouseInput.integerState0929 > 0) {
@@ -376,7 +376,7 @@ final class MixedSupport014 {
           }
           if (byteArgument1 != 71) {
             mixedSupport056Local3 = (MixedSupport056) null;
-            MixedSupport014.performAction0193((MixedSupport056) null, false);
+            StartupArchiveLoadQueue.performAction0193((MixedSupport056) null, false);
           }
           if (TextLineMetrics.integerState0534 > 0) {
             if (MouseInput.integerState0929 > 0) {
@@ -392,7 +392,7 @@ final class MixedSupport014 {
           TextLineMetrics.integerState0534 = TextLineMetrics.integerState0534 + (-TextLineMetrics.integerState0534 >> 4);
           if (byteArgument1 != 71) {
             mixedSupport056Local4 = (MixedSupport056) null;
-            MixedSupport014.performAction0193((MixedSupport056) null, false);
+            StartupArchiveLoadQueue.performAction0193((MixedSupport056) null, false);
           }
           if (TextLineMetrics.integerState0534 > 0) {
             if (MouseInput.integerState0929 > 0) {
@@ -413,7 +413,7 @@ final class MixedSupport014 {
           return;
         }
         mixedSupport056Local5 = (MixedSupport056) null;
-        MixedSupport014.performAction0193((MixedSupport056) null, false);
+        StartupArchiveLoadQueue.performAction0193((MixedSupport056) null, false);
         if (TextLineMetrics.integerState0534 > 0) {
           if (MouseInput.integerState0929 > 0) {
             MouseInput.integerState0929 = -MouseInput.integerState0929;

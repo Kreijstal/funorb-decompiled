@@ -69,21 +69,21 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
           MixedSupport121.sceneWidgetState0117.integerState0893 = MixedSupport036.sceneWidgetState0028.integerState0893;
-          if (RenderingSupport001.integerState0064 > 0) {
-            MixedSupport138.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
+          if (DelayedOutboundPacket.integerState0064 > 0) {
+            VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
           }
           if (0 < MixedSupport121.integerState0778) {
             MixedSupport083.performAction1088(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
           }
           if (NanoFrameTimer.booleanState0028 &&
             MixedSupport016.sceneWidgetPart013State0001.integerState0840 <= MixedSupport016.sceneWidgetPart013State0001.integerState0843) {
-            RenderingSupport004.sceneWidgetState0039.booleanState0212 = false;
-            GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = MixedSupport014.stringState0066;
-            ProgressMessageDialog.performAction0591(GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0090, true);
+            AbstractSprite.sceneWidgetState0039.booleanState0212 = false;
+            GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = StartupArchiveLoadQueue.stringState0066;
+            ProgressMessageDialog.performAction0591(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
           } else {
-            RenderingSupport004.sceneWidgetState0039.booleanState0212 = true;
-            GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
-            MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, GameDomainSupport002.sceneWidgetPart008State0002, booleanArgument1);
+            AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
+            GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
+            MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
           }
         } else {
           if (AccountCreationResultPanel.integerState0934 == SoftwareRaster.integerState0285 &&
@@ -96,21 +96,21 @@ final class StandardContentDialog extends ContentTransitionDialog {
               }
               MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
               MixedSupport121.sceneWidgetState0117.integerState0893 = MixedSupport036.sceneWidgetState0028.integerState0893;
-              if (RenderingSupport001.integerState0064 > 0) {
-                MixedSupport138.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
+              if (DelayedOutboundPacket.integerState0064 > 0) {
+                VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
               }
               if (0 < MixedSupport121.integerState0778) {
                 MixedSupport083.performAction1088(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
               }
               if (NanoFrameTimer.booleanState0028 &&
                 MixedSupport016.sceneWidgetPart013State0001.integerState0840 <= MixedSupport016.sceneWidgetPart013State0001.integerState0843) {
-                RenderingSupport004.sceneWidgetState0039.booleanState0212 = false;
-                GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = MixedSupport014.stringState0066;
-                ProgressMessageDialog.performAction0591(GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0090, true);
+                AbstractSprite.sceneWidgetState0039.booleanState0212 = false;
+                GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = StartupArchiveLoadQueue.stringState0066;
+                ProgressMessageDialog.performAction0591(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
               } else {
-                RenderingSupport004.sceneWidgetState0039.booleanState0212 = true;
-                GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
-                MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, GameDomainSupport002.sceneWidgetPart008State0002, booleanArgument1);
+                AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
+                GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
+                MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
               }
             } else {
               MixedSupport139.integerState0857 = RichTextLayout.integerState0162;
@@ -120,21 +120,21 @@ final class StandardContentDialog extends ContentTransitionDialog {
               }
               MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
               MixedSupport121.sceneWidgetState0117.integerState0893 = MixedSupport036.sceneWidgetState0028.integerState0893;
-              if (RenderingSupport001.integerState0064 > 0) {
-                MixedSupport138.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
+              if (DelayedOutboundPacket.integerState0064 > 0) {
+                VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
               }
               if (0 < MixedSupport121.integerState0778) {
                 MixedSupport083.performAction1088(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
               }
               if (NanoFrameTimer.booleanState0028 &&
                 MixedSupport016.sceneWidgetPart013State0001.integerState0840 <= MixedSupport016.sceneWidgetPart013State0001.integerState0843) {
-                RenderingSupport004.sceneWidgetState0039.booleanState0212 = false;
-                GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = MixedSupport014.stringState0066;
-                ProgressMessageDialog.performAction0591(GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0090, true);
+                AbstractSprite.sceneWidgetState0039.booleanState0212 = false;
+                GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = StartupArchiveLoadQueue.stringState0066;
+                ProgressMessageDialog.performAction0591(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
               } else {
-                RenderingSupport004.sceneWidgetState0039.booleanState0212 = true;
-                GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
-                MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, GameDomainSupport002.sceneWidgetPart008State0002, booleanArgument1);
+                AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
+                GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
+                MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
               }
             }
             DekoBlokoClient.updateLobbyRoomRows(integerArgument2, integerArgument3, booleanArgument1, integerArgument9, booleanArgument4, integerArgument10, (byte) -119);
@@ -158,21 +158,21 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 }
                 MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
                 MixedSupport121.sceneWidgetState0117.integerState0893 = MixedSupport036.sceneWidgetState0028.integerState0893;
-                if (RenderingSupport001.integerState0064 > 0) {
-                  MixedSupport138.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
+                if (DelayedOutboundPacket.integerState0064 > 0) {
+                  VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
                 }
                 if (0 < MixedSupport121.integerState0778) {
                   MixedSupport083.performAction1088(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
                 }
                 if (NanoFrameTimer.booleanState0028 &&
                   MixedSupport016.sceneWidgetPart013State0001.integerState0840 <= MixedSupport016.sceneWidgetPart013State0001.integerState0843) {
-                  RenderingSupport004.sceneWidgetState0039.booleanState0212 = false;
-                  GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = MixedSupport014.stringState0066;
-                  ProgressMessageDialog.performAction0591(GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0090, true);
+                  AbstractSprite.sceneWidgetState0039.booleanState0212 = false;
+                  GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = StartupArchiveLoadQueue.stringState0066;
+                  ProgressMessageDialog.performAction0591(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
                 } else {
-                  RenderingSupport004.sceneWidgetState0039.booleanState0212 = true;
-                  GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
-                  MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, GameDomainSupport002.sceneWidgetPart008State0002, booleanArgument1);
+                  AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
+                  GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
+                  MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
                 }
                 DekoBlokoClient.updateLobbyRoomRows(integerArgument2, integerArgument3, booleanArgument1, integerArgument9, booleanArgument4, integerArgument10, (byte) -119);
                 MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, ValidationStatus.sceneWidgetPart008State0006, booleanArgument1);
@@ -192,21 +192,21 @@ final class StandardContentDialog extends ContentTransitionDialog {
             }
             MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
             MixedSupport121.sceneWidgetState0117.integerState0893 = MixedSupport036.sceneWidgetState0028.integerState0893;
-            if (RenderingSupport001.integerState0064 > 0) {
-              MixedSupport138.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
+            if (DelayedOutboundPacket.integerState0064 > 0) {
+              VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
             }
             if (0 < MixedSupport121.integerState0778) {
               MixedSupport083.performAction1088(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
             }
             if (NanoFrameTimer.booleanState0028 &&
               MixedSupport016.sceneWidgetPart013State0001.integerState0840 <= MixedSupport016.sceneWidgetPart013State0001.integerState0843) {
-              RenderingSupport004.sceneWidgetState0039.booleanState0212 = false;
-              GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = MixedSupport014.stringState0066;
-              ProgressMessageDialog.performAction0591(GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0090, true);
+              AbstractSprite.sceneWidgetState0039.booleanState0212 = false;
+              GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = StartupArchiveLoadQueue.stringState0066;
+              ProgressMessageDialog.performAction0591(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
             } else {
-              RenderingSupport004.sceneWidgetState0039.booleanState0212 = true;
-              GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
-              MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, GameDomainSupport002.sceneWidgetPart008State0002, booleanArgument1);
+              AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
+              GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
+              MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
             }
           } else {
             MixedSupport139.integerState0857 = RichTextLayout.integerState0162;
@@ -215,44 +215,44 @@ final class StandardContentDialog extends ContentTransitionDialog {
               MixedSupport106.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
               MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
               MixedSupport121.sceneWidgetState0117.integerState0893 = MixedSupport036.sceneWidgetState0028.integerState0893;
-              if (RenderingSupport001.integerState0064 > 0) {
-                MixedSupport138.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
+              if (DelayedOutboundPacket.integerState0064 > 0) {
+                VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
               }
               if (0 < MixedSupport121.integerState0778) {
                 MixedSupport083.performAction1088(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
               }
               if (NanoFrameTimer.booleanState0028 &&
                 MixedSupport016.sceneWidgetPart013State0001.integerState0840 <= MixedSupport016.sceneWidgetPart013State0001.integerState0843) {
-                RenderingSupport004.sceneWidgetState0039.booleanState0212 = false;
-                GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = MixedSupport014.stringState0066;
-                ProgressMessageDialog.performAction0591(GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0090, true);
+                AbstractSprite.sceneWidgetState0039.booleanState0212 = false;
+                GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = StartupArchiveLoadQueue.stringState0066;
+                ProgressMessageDialog.performAction0591(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
               } else {
-                RenderingSupport004.sceneWidgetState0039.booleanState0212 = true;
-                GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
-                MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, GameDomainSupport002.sceneWidgetPart008State0002, booleanArgument1);
+                AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
+                GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
+                MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
               }
             } else {
               MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
               MixedSupport121.sceneWidgetState0117.integerState0893 = MixedSupport036.sceneWidgetState0028.integerState0893;
-              if (RenderingSupport001.integerState0064 > 0) {
-                MixedSupport138.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
+              if (DelayedOutboundPacket.integerState0064 > 0) {
+                VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
               }
               if (0 < MixedSupport121.integerState0778) {
                 MixedSupport083.performAction1088(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
               }
               if (!NanoFrameTimer.booleanState0028) {
-                RenderingSupport004.sceneWidgetState0039.booleanState0212 = true;
-                GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
-                MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, GameDomainSupport002.sceneWidgetPart008State0002, booleanArgument1);
+                AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
+                GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
+                MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
               } else {
                 if (MixedSupport016.sceneWidgetPart013State0001.integerState0840 <= MixedSupport016.sceneWidgetPart013State0001.integerState0843) {
-                  RenderingSupport004.sceneWidgetState0039.booleanState0212 = false;
-                  GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = MixedSupport014.stringState0066;
-                  ProgressMessageDialog.performAction0591(GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0090, true);
+                  AbstractSprite.sceneWidgetState0039.booleanState0212 = false;
+                  GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = StartupArchiveLoadQueue.stringState0066;
+                  ProgressMessageDialog.performAction0591(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
                 } else {
-                  RenderingSupport004.sceneWidgetState0039.booleanState0212 = true;
-                  GameDomainSupport002.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
-                  MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, GameDomainSupport002.sceneWidgetPart008State0002, booleanArgument1);
+                  AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
+                  GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
+                  MixedSupport020.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
                 }
               }
             }

@@ -107,7 +107,7 @@ final class EmailValidationError {
 
     final static void performAction0768(byte byteArgument1) {
         MouseWheelInput.sceneWidgetState0050 = null;
-        RenderingSupport001.sceneWidgetState0004 = null;
+        DelayedOutboundPacket.sceneWidgetState0004 = null;
         LobbyRoomRow.sceneWidgetState0139 = null;
         AccountRegistrationPanel.sceneWidgetState0116 = null;
         LoginCredentials.booleanState0085 = true;
@@ -118,7 +118,7 @@ final class EmailValidationError {
           MixedSupport066.sceneWidgetState0068 = null;
           return;
         }
-        DiagnosticSupport002.sceneWidgetState0057 = MixedSupport065.sceneWidgetState0067;
+        ContextualClientException.sceneWidgetState0057 = MixedSupport065.sceneWidgetState0067;
         AccountCreationResultPanel.sceneWidgetState0150 = ComponentContainer.sceneWidgetState0069;
         MixedSupport065.sceneWidgetState0067 = null;
         ComponentContainer.sceneWidgetState0069 = null;

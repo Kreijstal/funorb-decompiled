@@ -189,7 +189,7 @@ final class MixedSupport009 extends DefaultTextWidgetRenderer {
             stackUiComponentLocal1 = null;
           }
           interactiveComponentLocal10 = (InteractiveComponent) (stackUiComponentLocal1);
-          RenderingSupport004.performAction0579(uiComponentArgument5.integerState0104 + integerArgument3, 20763, uiComponentArgument5.integerState0107 + uiComponentArgument5.integerState0110 + integerArgument2, integerArgument2 + uiComponentArgument5.integerState0110, uiComponentArgument5.integerState0104 + integerArgument3 + uiComponentArgument5.integerState0108);
+          AbstractSprite.performAction0579(uiComponentArgument5.integerState0104 + integerArgument3, 20763, uiComponentArgument5.integerState0107 + uiComponentArgument5.integerState0110 + integerArgument2, integerArgument2 + uiComponentArgument5.integerState0110, uiComponentArgument5.integerState0104 + integerArgument3 + uiComponentArgument5.integerState0108);
           if (interactiveComponentLocal10 != null) {
             booleanArgument1 = booleanArgument1 & interactiveComponentLocal10.booleanState0035;
           }

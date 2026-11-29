@@ -76,10 +76,10 @@ final class SecondaryNodeDequeIterator implements Iterator {
         RuntimeException runtimeExceptionLocal5 = null;
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          mixedSupport072Local2 = (MixedSupport072) (GameDomainSupport005.nodeDequeState0023.beginBackward((byte) -80));
+          mixedSupport072Local2 = (MixedSupport072) (StartupArchiveLoadStep.nodeDequeState0023.beginBackward((byte) -80));
           while (mixedSupport072Local2 != null) {
             MixedSupport043.performAction0541((byte) -125, integerArgument2, mixedSupport072Local2);
-            mixedSupport072Local2 = (MixedSupport072) (GameDomainSupport005.nodeDequeState0023.nextBackward(true));
+            mixedSupport072Local2 = (MixedSupport072) (StartupArchiveLoadStep.nodeDequeState0023.nextBackward(true));
           }
           if (integerArgument1 > -47) {
             integerState0138 = 100;

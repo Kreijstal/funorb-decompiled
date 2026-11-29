@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MixedSupport032 {
-    private MixedSupport074 mixedSupport074State0001;
+    private WeightedObjectCache mixedSupport074State0001;
     static String stringState0157;
     private ResourceArchive resourceArchiveState0006;
     private ResourceArchive resourceArchiveState0007;
@@ -70,7 +70,7 @@ final class MixedSupport032 {
         RuntimeException caughtExceptionLocal7 = null;
         MixedSupport003 mixedSupport003Local8;
         try {
-          mixedSupport003Local1 = (MixedSupport003) (this.mixedSupport074State0001.computeObject0925((long)integerArgument2, (byte) -30));
+          mixedSupport003Local1 = (MixedSupport003) (this.mixedSupport074State0001.get((long)integerArgument2, (byte) -30));
           if (null != mixedSupport003Local1) {
             stackMixedSupport003Local5 = mixedSupport003Local1;
             return stackMixedSupport003Local5;
@@ -90,7 +90,7 @@ final class MixedSupport032 {
           if (integerArgument2 >= 32768) {
             mixedSupport003Local8.performAction0041(-1);
           }
-          this.mixedSupport074State0001.performAction0927(mixedSupport003Local8, (long)integerArgument2, 69);
+          this.mixedSupport074State0001.put(mixedSupport003Local8, (long)integerArgument2, 69);
           stackMixedSupport003Local6 = mixedSupport003Local8;
           return stackMixedSupport003Local6;
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
@@ -100,7 +100,7 @@ final class MixedSupport032 {
         }
     }
 
-    final static void performAction0475(MixedSupport138 mixedSupport138Argument1, boolean booleanArgument2, int integerArgument3, byte byteArgument4, int integerArgument5) {
+    final static void performAction0475(VertexMesh mixedSupport138Argument1, boolean booleanArgument2, int integerArgument3, byte byteArgument4, int integerArgument5) {
         byte cachedByteLocal1 = 0;
         boolean stackBooleanLocal2 = false;
         int stackIntegerLocal3 = 0;
@@ -140,7 +140,7 @@ final class MixedSupport032 {
           integerLocal12 = SceneWidgetPart010.bitLength((byte) 127, (-integerArgument5 + integerArgument3) * 3);
           integerLocal14 = integerArgument5 * 3;
           integerLocal15 = integerLocal12 - 10;
-          MixedSupport108.performAction1422(0);
+          NodeDequeCursor.performAction1422(0);
           if (0 < mixedSupport138Argument1.byteState0004 &&
             null != mixedSupport138Argument1.byteArrayState0033) {
             MixedSupport018.performAction0251((byte) 127);
@@ -166,11 +166,11 @@ final class MixedSupport032 {
               }
               if (!stackBooleanLocal2 ||
                 !(integerLocal25 * integerLocal22 - integerLocal23 * integerLocal24 >= 0)) {
-                integerLocal33 = MixedSupport138.integerArrayState0248[integerLocal17];
+                integerLocal33 = VertexMesh.integerArrayState0248[integerLocal17];
                 if (integerLocal33 != -2147483648) {
-                  integerLocal34 = MixedSupport138.integerArrayState0248[integerLocal18];
+                  integerLocal34 = VertexMesh.integerArrayState0248[integerLocal18];
                   if (integerLocal34 != -2147483648) {
-                    integerLocal22 = MixedSupport138.integerArrayState0248[integerLocal19];
+                    integerLocal22 = VertexMesh.integerArrayState0248[integerLocal19];
                     if (integerLocal22 != -2147483648) {
                       integerLocal23 = integerLocal22 + (integerLocal34 + integerLocal33) - integerLocal14;
                       if (0 > integerLocal15) {
@@ -330,7 +330,7 @@ final class MixedSupport032 {
         StringBuilder stackStringBuilderLocal5 = null;
         String stackStringLocal6 = null;
         RuntimeException caughtExceptionLocal7 = null;
-        this.mixedSupport074State0001 = new MixedSupport074(64);
+        this.mixedSupport074State0001 = new WeightedObjectCache(64);
         try {
           this.resourceArchiveState0006 = resourceArchiveArgument3;
           this.resourceArchiveState0007 = resourceArchiveArgument2;

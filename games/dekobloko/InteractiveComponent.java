@@ -264,7 +264,7 @@ class InteractiveComponent extends UiComponent {
     }
 
     InteractiveComponent(String stringArgument1, WidgetEventListener callbackContract006Argument2) {
-        this(stringArgument1, RenderingSupport001.networkSupport002State0001.callbackContract004State0001, callbackContract006Argument2);
+        this(stringArgument1, DelayedOutboundPacket.networkSupport002State0001.callbackContract004State0001, callbackContract006Argument2);
     }
 
     boolean handleKey(int integerArgument1, int integerArgument2, UiComponent uiComponentArgument3, char characterArgument4) {
@@ -296,22 +296,22 @@ class InteractiveComponent extends UiComponent {
         }
     }
 
-    final static RenderingSupport007 computeRenderingSupport0070464(boolean booleanArgument1, boolean booleanArgument2, int integerArgument3) {
-        RenderingSupport007 renderingSupport007Local1 = new RenderingSupport007(3);
-        RenderingSupport007 renderingSupport007Local2 = renderingSupport007Local1;
-        renderingSupport007Local2.performAction0852(new GameDomainSupport002(25, DiagnosticSupport002.stringState0271, DefaultTextWidgetRenderer.renderingSupport009State0001), 110);
-        renderingSupport007Local2.performAction0852(new GameDomainSupport002(13, booleanArgument2 ? MixedSupport094.stringState0396 : MixedSupport096.stringState0411, DefaultTextWidgetRenderer.renderingSupport009State0001), 120);
-        renderingSupport007Local2.performAction0852(new GameDomainSupport002(26, ValidatedTextField.stringState0384, DefaultTextWidgetRenderer.renderingSupport009State0001), 122);
+    final static GameMenuPanel computeRenderingSupport0070464(boolean booleanArgument1, boolean booleanArgument2, int integerArgument3) {
+        GameMenuPanel renderingSupport007Local1 = new GameMenuPanel(3);
+        GameMenuPanel renderingSupport007Local2 = renderingSupport007Local1;
+        renderingSupport007Local2.addMenuOption(new GameMenuOption(25, ContextualClientException.stringState0271, DefaultTextWidgetRenderer.renderingSupport009State0001), 110);
+        renderingSupport007Local2.addMenuOption(new GameMenuOption(13, booleanArgument2 ? MixedSupport094.stringState0396 : MixedSupport096.stringState0411, DefaultTextWidgetRenderer.renderingSupport009State0001), 120);
+        renderingSupport007Local2.addMenuOption(new GameMenuOption(26, ValidatedTextField.stringState0384, DefaultTextWidgetRenderer.renderingSupport009State0001), 122);
         renderingSupport007Local1.gameDomainSupport002ArrayState0001[1].integerState0176 = 40 + DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(renderingSupport007Local1.gameDomainSupport002ArrayState0001[1].stringState0142);
-        GameDomainSupport002 gameDomainSupport002Local3 = renderingSupport007Local1.gameDomainSupport002ArrayState0001[0];
+        GameMenuOption gameDomainSupport002Local3 = renderingSupport007Local1.gameDomainSupport002ArrayState0001[0];
         renderingSupport007Local1.gameDomainSupport002ArrayState0001[2].integerState0176 = 120;
         gameDomainSupport002Local3.integerState0176 = 120;
         renderingSupport007Local1.gameDomainSupport002ArrayState0001[1].integerState0174 = -(renderingSupport007Local1.gameDomainSupport002ArrayState0001[1].integerState0176 / 2) + 320;
         renderingSupport007Local1.gameDomainSupport002ArrayState0001[0].integerState0174 = 32;
         renderingSupport007Local1.gameDomainSupport002ArrayState0001[2].integerState0174 = integerArgument3 + (-renderingSupport007Local1.gameDomainSupport002ArrayState0001[2].integerState0176 - 32);
-        GameDomainSupport002 gameDomainSupport002Local4 = renderingSupport007Local1.gameDomainSupport002ArrayState0001[0];
+        GameMenuOption gameDomainSupport002Local4 = renderingSupport007Local1.gameDomainSupport002ArrayState0001[0];
         renderingSupport007Local1.gameDomainSupport002ArrayState0001[2].integerState0178 = 400;
-        GameDomainSupport002 gameDomainSupport002Local5 = renderingSupport007Local1.gameDomainSupport002ArrayState0001[1];
+        GameMenuOption gameDomainSupport002Local5 = renderingSupport007Local1.gameDomainSupport002ArrayState0001[1];
         gameDomainSupport002Local5.integerState0178 = 400;
         renderingSupport007Local2.integerState0368 = 520;
         renderingSupport007Local2.integerState0374 = 60;
@@ -373,7 +373,7 @@ class InteractiveComponent extends UiComponent {
         this.booleanState0036 = false;
         this.booleanState0035 = true;
         this.booleanState0037 = true;
-        this.callbackContract004State0006 = RenderingSupport001.networkSupport002State0001.callbackContract004State0003;
+        this.callbackContract004State0006 = DelayedOutboundPacket.networkSupport002State0001.callbackContract004State0003;
     }
 
     static {

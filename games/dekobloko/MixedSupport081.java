@@ -300,9 +300,9 @@ final class MixedSupport081 {
                 }
               } else {
                 if (integerLocal97 != 0) {
-                  DiagnosticSupport002.integerState0340 = DiagnosticSupport002.integerState0340 ^ integerLocal97;
+                  ContextualClientException.integerState0340 = ContextualClientException.integerState0340 ^ integerLocal97;
                 } else {
-                  DiagnosticSupport002.integerState0340 = 0;
+                  ContextualClientException.integerState0340 = 0;
                 }
               }
             }
@@ -313,11 +313,11 @@ final class MixedSupport081 {
             } else {
               if (integerLocal97 == 0) {
                 stackSceneWidgetPart009Local29 = sceneWidgetPart009Local89;
-                stackBooleanLocal30 = (DiagnosticSupport002.integerState0340 == 0);
+                stackBooleanLocal30 = (ContextualClientException.integerState0340 == 0);
                 stackSceneWidgetPart009Local29.booleanState0217 = stackBooleanLocal30;
               } else {
                 stackSceneWidgetPart009Local27 = sceneWidgetPart009Local89;
-                stackBooleanLocal28 = (0 != (integerLocal97 & DiagnosticSupport002.integerState0340));
+                stackBooleanLocal28 = (0 != (integerLocal97 & ContextualClientException.integerState0340));
                 stackSceneWidgetPart009Local27.booleanState0217 = stackBooleanLocal28;
               }
             }
@@ -373,10 +373,10 @@ final class MixedSupport081 {
                   integerLocal73 = SceneWidgetPart014.computeInteger1784((byte) -93, ~MixedSupport127.integerState0793 & MixedSupport004.integerArrayArrayState0003[integerLocal63][integerLocal67]);
                   integerLocal72 = 1;
                 }
-                if (null != MixedSupport014.booleanArrayArrayState0001 &&
-                  null != MixedSupport014.booleanArrayArrayState0001[integerLocal63] &&
+                if (null != StartupArchiveLoadQueue.booleanArrayArrayState0001 &&
+                  null != StartupArchiveLoadQueue.booleanArrayArrayState0001[integerLocal63] &&
                   0 >= Framebuffer.integerState0192 &&
-                  MixedSupport014.booleanArrayArrayState0001[integerLocal63][integerLocal67]) {
+                  StartupArchiveLoadQueue.booleanArrayArrayState0001[integerLocal63][integerLocal67]) {
                   integerLocal68 = 1;
                 }
                 if (SceneWidgetPart007.integerArrayArrayState0017 != null &&
@@ -444,13 +444,13 @@ final class MixedSupport081 {
                 MixedSupport009.integerArrayArrayState0004 != null && (!booleanArgument2 ||
                 !MixedSupport040.booleanState0047)) {
                 if (null == SceneWidgetNode.byteArrayState0012) {
-                  MixedSupport108.booleanArrayState0009 = new boolean[MixedSupport063.integerState0336];
+                  NodeDequeCursor.booleanArrayState0009 = new boolean[MixedSupport063.integerState0336];
                   SceneWidgetNode.byteArrayState0012 = new byte[MixedSupport063.integerState0336];
                 }
                 MixedSupport046.booleanState0052 = false;
                 LobbyRoomRow.booleanState0207 = false;
                 for (integerLocal2 = 0; integerLocal63 > integerLocal2; integerLocal2++) {
-                  MixedSupport108.booleanArrayState0009[integerLocal2] = false;
+                  NodeDequeCursor.booleanArrayState0009[integerLocal2] = false;
                 }
                 MixedSupport127.performAction1629(-1, booleanArgument2, -1, 0, integerLocal67, integerLocal63, sceneWidgetPart013Argument1, false);
                 if (2 <= PasswordValidator.integerState0776 &&
@@ -577,7 +577,7 @@ final class MixedSupport081 {
                     objectLocal80 = objectLocal81;
                   }
                   for (integerLocal3 = 0; integerLocal63 > integerLocal3; integerLocal3++) {
-                    if (MixedSupport108.booleanArrayState0009[integerLocal3]) {
+                    if (NodeDequeCursor.booleanArrayState0009[integerLocal3]) {
                       stringLocal95 = "</col>" + AccountFieldStatusIndicator.stringArrayState0026[integerLocal3] + "<col=A00000>";
                       objectLocal81 = stringLocal95;
                       objectLocal80 = objectLocal81;

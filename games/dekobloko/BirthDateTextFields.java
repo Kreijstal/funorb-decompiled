@@ -61,7 +61,7 @@ final class BirthDateTextFields extends BirthDateInput {
             }
           }
           if (LoginCredentials.booleanState0085) {
-            DiagnosticSupport002.performAction0764(20, integerArgument4, 113, integerArgument2, integerArgument8, integerArgument7, integerArgument7, stringArgument5, integerArgument1);
+            ContextualClientException.performAction0764(20, integerArgument4, 113, integerArgument2, integerArgument8, integerArgument7, integerArgument7, stringArgument5, integerArgument1);
             AccountRegistrationPanel.sceneWidgetState0116.performAction1772(false, booleanArgument3);
             if (!booleanArgument3) {
               return;
@@ -69,7 +69,7 @@ final class BirthDateTextFields extends BirthDateInput {
             if (LobbyRoomRow.sceneWidgetState0139.integerState0891 != 0) {
               LoginCredentials.booleanState0085 = false;
             }
-            if (RenderingSupport001.sceneWidgetState0004.integerState0891 != 0) {
+            if (DelayedOutboundPacket.sceneWidgetState0004.integerState0891 != 0) {
               BufferedSocket.performAction1371((byte) 94);
               LoginCredentials.booleanState0085 = false;
               return;

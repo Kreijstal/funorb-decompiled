@@ -3,7 +3,7 @@
  */
 final class MixedSupport007 {
     static String stringState0035;
-    static RenderingSupport007 renderingSupport007State0001;
+    static GameMenuPanel renderingSupport007State0001;
     static String stringState0036;
     static boolean booleanState0005;
 

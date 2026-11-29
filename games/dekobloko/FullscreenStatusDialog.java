@@ -287,30 +287,30 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         this.booleanState0011 = false;
     }
 
-    final static RenderingSupport007 computeRenderingSupport0070696(byte byteArgument1, boolean booleanArgument2) {
-        GameDomainSupport002 gameDomainSupport002Local1 = null;
-        GameDomainSupport002 gameDomainSupport002Local2 = null;
-        GameDomainSupport002 cachedGameDomainSupport002Local3 = null;
-        GameDomainSupport002 cachedGameDomainSupport002Local4 = null;
-        GameDomainSupport002 gameDomainSupport002Local5 = null;
-        GameDomainSupport002 gameDomainSupport002Local6 = null;
-        RenderingSupport007 renderingSupport007Local7 = new RenderingSupport007(5);
-        RenderingSupport007 renderingSupport007Local8 = renderingSupport007Local7;
+    final static GameMenuPanel computeRenderingSupport0070696(byte byteArgument1, boolean booleanArgument2) {
+        GameMenuOption gameDomainSupport002Local1 = null;
+        GameMenuOption gameDomainSupport002Local2 = null;
+        GameMenuOption cachedGameDomainSupport002Local3 = null;
+        GameMenuOption cachedGameDomainSupport002Local4 = null;
+        GameMenuOption gameDomainSupport002Local5 = null;
+        GameMenuOption gameDomainSupport002Local6 = null;
+        GameMenuPanel renderingSupport007Local7 = new GameMenuPanel(5);
+        GameMenuPanel renderingSupport007Local8 = renderingSupport007Local7;
         int integerLocal9 = 372;
         if (LoginPanel.booleanState0066) {
           integerLocal9 -= 12;
         }
         if (StandardContentDialog.computeBoolean1242(-30146)) {
-          gameDomainSupport002Local6 = new GameDomainSupport002(20, ProgressDialog.stringState0461, DefaultTextWidgetRenderer.renderingSupport009State0001);
+          gameDomainSupport002Local6 = new GameMenuOption(20, ProgressDialog.stringState0461, DefaultTextWidgetRenderer.renderingSupport009State0001);
           gameDomainSupport002Local6.integerState0178 = integerLocal9;
           gameDomainSupport002Local6.integerState0174 = -(gameDomainSupport002Local6.integerState0176 / 2) + 320;
-          renderingSupport007Local8.performAction0852(gameDomainSupport002Local6, 118);
+          renderingSupport007Local8.addMenuOption(gameDomainSupport002Local6, 118);
         } else {
-          renderingSupport007Local7.performAction0852(new GameDomainSupport002(22, ArchiveRequest.stringArrayState0041[0], DefaultTextWidgetRenderer.renderingSupport009State0001), 123);
-          renderingSupport007Local7.performAction0852(new GameDomainSupport002(22, ArchiveRequest.stringArrayState0041[1], DefaultTextWidgetRenderer.renderingSupport009State0001), 118);
-          renderingSupport007Local7.performAction0852(new GameDomainSupport002(22, ArchiveRequest.stringArrayState0041[2], DefaultTextWidgetRenderer.renderingSupport009State0001), 111);
+          renderingSupport007Local7.addMenuOption(new GameMenuOption(22, ArchiveRequest.stringArrayState0041[0], DefaultTextWidgetRenderer.renderingSupport009State0001), 123);
+          renderingSupport007Local7.addMenuOption(new GameMenuOption(22, ArchiveRequest.stringArrayState0041[1], DefaultTextWidgetRenderer.renderingSupport009State0001), 118);
+          renderingSupport007Local7.addMenuOption(new GameMenuOption(22, ArchiveRequest.stringArrayState0041[2], DefaultTextWidgetRenderer.renderingSupport009State0001), 111);
           gameDomainSupport002Local1 = renderingSupport007Local7.gameDomainSupport002ArrayState0001[0];
-          GameDomainSupport002 gameDomainSupport002Local10 = gameDomainSupport002Local1;
+          GameMenuOption gameDomainSupport002Local10 = gameDomainSupport002Local1;
           renderingSupport007Local7.gameDomainSupport002ArrayState0001[2].integerState0176 = 185;
           gameDomainSupport002Local2 = renderingSupport007Local7.gameDomainSupport002ArrayState0001[1];
           gameDomainSupport002Local2.integerState0176 = 185;
@@ -326,16 +326,16 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
         integerLocal9 += 43;
         if (LoginPanel.booleanState0066) {
-          gameDomainSupport002Local5 = new GameDomainSupport002(3, MixedSupport089.stringState0373, DefaultTextWidgetRenderer.renderingSupport009State0001);
+          gameDomainSupport002Local5 = new GameMenuOption(3, MixedSupport089.stringState0373, DefaultTextWidgetRenderer.renderingSupport009State0001);
           gameDomainSupport002Local5.integerState0178 = integerLocal9;
           gameDomainSupport002Local5.integerState0174 = -(gameDomainSupport002Local5.integerState0176 / 2) + 320;
           integerLocal9 += 28;
-          renderingSupport007Local8.performAction0852(gameDomainSupport002Local5, 122);
+          renderingSupport007Local8.addMenuOption(gameDomainSupport002Local5, 122);
         }
-        GameDomainSupport002 gameDomainSupport002Local11 = new GameDomainSupport002(13, MixedSupport096.stringState0411, DefaultTextWidgetRenderer.renderingSupport009State0001);
+        GameMenuOption gameDomainSupport002Local11 = new GameMenuOption(13, MixedSupport096.stringState0411, DefaultTextWidgetRenderer.renderingSupport009State0001);
         gameDomainSupport002Local11.integerState0174 = 320 - gameDomainSupport002Local11.integerState0176 / 2;
         gameDomainSupport002Local11.integerState0178 = integerLocal9;
-        renderingSupport007Local8.performAction0852(gameDomainSupport002Local11, 126);
+        renderingSupport007Local8.addMenuOption(gameDomainSupport002Local11, 126);
         renderingSupport007Local8.integerState0372 = 272;
         renderingSupport007Local8.integerState0368 = 500;
         renderingSupport007Local8.integerState0374 = 70;

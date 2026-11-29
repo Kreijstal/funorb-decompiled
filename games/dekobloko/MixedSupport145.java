@@ -86,11 +86,11 @@ final class MixedSupport145 {
         }
     }
 
-    final static RenderingSupport007 computeRenderingSupport0071790(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3) {
+    final static GameMenuPanel computeRenderingSupport0071790(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
-        RenderingSupport007 renderingSupport007Local3 = new RenderingSupport007(2);
-        RenderingSupport007 renderingSupport007Local4 = renderingSupport007Local3;
+        GameMenuPanel renderingSupport007Local3 = new GameMenuPanel(2);
+        GameMenuPanel renderingSupport007Local4 = renderingSupport007Local3;
         int integerLocal5;
         int integerLocal6;
         int integerLocal7;
@@ -98,7 +98,7 @@ final class MixedSupport145 {
         int integerLocal9;
         int integerLocal10;
         if (!booleanArgument3) {
-          renderingSupport007Local4.performAction0852(new GameDomainSupport002(17), integerArgument1 + 10);
+          renderingSupport007Local4.addMenuOption(new GameMenuOption(17), integerArgument1 + 10);
           integerLocal1 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(ResourceArchive.stringState0287);
           integerLocal2 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(MixedSupport062.stringState0261);
           if (integerLocal2 > integerLocal1) {
@@ -130,7 +130,7 @@ final class MixedSupport145 {
           }
           renderingSupport007Local4.gameDomainSupport002ArrayState0001[-1 + renderingSupport007Local3.mixedSupport116State0002.integerState0756].integerState0176 = 46 + integerLocal1;
         }
-        renderingSupport007Local4.performAction0852(new GameDomainSupport002(18, MixedSupport093.stringState0389, DefaultTextWidgetRenderer.renderingSupport009State0001), 104);
+        renderingSupport007Local4.addMenuOption(new GameMenuOption(18, MixedSupport093.stringState0389, DefaultTextWidgetRenderer.renderingSupport009State0001), 104);
         renderingSupport007Local4.performAction0851(-1, booleanArgument2, -129);
         renderingSupport007Local4.performAction0849(integerArgument1, 320, false, -117, 28);
         return renderingSupport007Local4;

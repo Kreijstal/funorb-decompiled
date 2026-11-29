@@ -66,31 +66,31 @@ abstract class Framebuffer {
           packetBufferLocal25 = new PacketBuffer(byteArrayArgument2);
           packetBufferLocal26 = packetBufferLocal25;
           packetBufferLocal26.position = -2 + byteArrayArgument2.length;
-          GameDomainSupport002.integerState0177 = packetBufferLocal26.readUnsignedShort(3);
-          MixedSupport022.booleanArrayState0004 = new boolean[GameDomainSupport002.integerState0177];
-          InputAdapter003.integerArrayState0206 = new int[GameDomainSupport002.integerState0177];
-          MixedSupport039.integerArrayState0047 = new int[GameDomainSupport002.integerState0177];
-          MixedSupport123.integerArrayState0208 = new int[GameDomainSupport002.integerState0177];
-          MixedSupport052.integerArrayState0054 = new int[GameDomainSupport002.integerState0177];
-          MixedSupport097.byteArrayArrayState0007 = new byte[GameDomainSupport002.integerState0177][];
-          SceneWidgetPart011.byteArrayArrayState0008 = new byte[GameDomainSupport002.integerState0177][];
-          packetBufferLocal26.position = -(GameDomainSupport002.integerState0177 * 8) + (byteArrayArgument2.length - 7);
+          GameMenuOption.integerState0177 = packetBufferLocal26.readUnsignedShort(3);
+          MixedSupport022.booleanArrayState0004 = new boolean[GameMenuOption.integerState0177];
+          InputAdapter003.integerArrayState0206 = new int[GameMenuOption.integerState0177];
+          MixedSupport039.integerArrayState0047 = new int[GameMenuOption.integerState0177];
+          MixedSupport123.integerArrayState0208 = new int[GameMenuOption.integerState0177];
+          MixedSupport052.integerArrayState0054 = new int[GameMenuOption.integerState0177];
+          MixedSupport097.byteArrayArrayState0007 = new byte[GameMenuOption.integerState0177][];
+          SceneWidgetPart011.byteArrayArrayState0008 = new byte[GameMenuOption.integerState0177][];
+          packetBufferLocal26.position = -(GameMenuOption.integerState0177 * 8) + (byteArrayArgument2.length - 7);
           MixedSupport029.integerState0181 = packetBufferLocal26.readUnsignedShort(3);
           MixedSupport057.integerState0297 = packetBufferLocal26.readUnsignedShort(3);
           integerLocal12 = 1 + (packetBufferLocal26.readUnsignedByte((byte) -104) & 255);
-          for (integerLocal13 = 0; integerLocal13 < GameDomainSupport002.integerState0177; integerLocal13++) {
+          for (integerLocal13 = 0; integerLocal13 < GameMenuOption.integerState0177; integerLocal13++) {
             InputAdapter003.integerArrayState0206[integerLocal13] = packetBufferLocal25.readUnsignedShort(MixedSupport106.bitwiseXor((int) byteArgument1, -69));
           }
-          for (integerLocal31 = 0; GameDomainSupport002.integerState0177 > integerLocal31; integerLocal31++) {
+          for (integerLocal31 = 0; GameMenuOption.integerState0177 > integerLocal31; integerLocal31++) {
             MixedSupport039.integerArrayState0047[integerLocal31] = packetBufferLocal26.readUnsignedShort(MixedSupport106.bitwiseXor((int) byteArgument1, -69));
           }
-          for (integerLocal32 = 0; integerLocal32 < GameDomainSupport002.integerState0177; integerLocal32++) {
+          for (integerLocal32 = 0; integerLocal32 < GameMenuOption.integerState0177; integerLocal32++) {
             MixedSupport123.integerArrayState0208[integerLocal32] = packetBufferLocal26.readUnsignedShort(3);
           }
-          for (integerLocal33 = 0; GameDomainSupport002.integerState0177 > integerLocal33; integerLocal33++) {
+          for (integerLocal33 = 0; GameMenuOption.integerState0177 > integerLocal33; integerLocal33++) {
             MixedSupport052.integerArrayState0054[integerLocal33] = packetBufferLocal26.readUnsignedShort(3);
           }
-          packetBufferLocal26.position = -(3 * (integerLocal12 - 1)) + (byteArrayArgument2.length - (7 + GameDomainSupport002.integerState0177 * 8));
+          packetBufferLocal26.position = -(3 * (integerLocal12 - 1)) + (byteArrayArgument2.length - (7 + GameMenuOption.integerState0177 * 8));
           GrowableIntArray.integerArrayState0152 = new int[integerLocal12];
           for (integerLocal34 = 1; integerLocal12 > integerLocal34; integerLocal34++) {
             GrowableIntArray.integerArrayState0152[integerLocal34] = packetBufferLocal26.readUnsignedMedium(byteArgument1 + 65352);
@@ -99,7 +99,7 @@ abstract class Framebuffer {
             }
           }
           packetBufferLocal26.position = 0;
-          for (integerLocal35 = 0; GameDomainSupport002.integerState0177 > integerLocal35; integerLocal35++) {
+          for (integerLocal35 = 0; GameMenuOption.integerState0177 > integerLocal35; integerLocal35++) {
             integerLocal14 = MixedSupport123.integerArrayState0208[integerLocal35];
             integerLocal15 = MixedSupport052.integerArrayState0054[integerLocal35];
             integerLocal16 = integerLocal14 * integerLocal15;

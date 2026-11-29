@@ -13,7 +13,7 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
     static int integerState0377;
     static int integerState0378;
     NodeDeque nodeDequeState0013;
-    static RenderingSupport007 renderingSupport007State0006;
+    static GameMenuPanel renderingSupport007State0006;
     static String stringState0309;
     static int integerState0379;
 
@@ -26,7 +26,7 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
 
     void updatePointer(UiComponent uiComponentArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         RuntimeException runtimeException = null;
-        MixedSupport108 mixedSupport108Local2 = null;
+        NodeDequeCursor mixedSupport108Local2 = null;
         UiComponent uiComponentLocal3 = null;
         int integerLocal4 = 0;
         RuntimeException stackRuntimeExceptionLocal5 = null;
@@ -39,12 +39,12 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
             this.isFocused(false);
           }
           super.updatePointer(uiComponentArgument1, 68, integerArgument3, integerArgument4);
-          mixedSupport108Local2 = new MixedSupport108(this.nodeDequeState0013);
-          uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.computeHashNode1412((byte) 71));
+          mixedSupport108Local2 = new NodeDequeCursor(this.nodeDequeState0013);
+          uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.beginBackward((byte) 71));
           while (uiComponentLocal3 != null) {
             if (uiComponentLocal3.isLinked((byte) 38)) {
               uiComponentLocal3.updatePointer(uiComponentArgument1, 47, this.integerState0104 + integerArgument3, integerArgument4 + this.integerState0110);
-              uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.computeHashNode1414(-62));
+              uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.nextBackward(-62));
               continue;
             }
             break;
@@ -82,7 +82,7 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
         int integerLocal3 = 0;
         int integerLocal4 = 0;
         UiComponent uiComponentLocal5 = null;
-        MixedSupport108 mixedSupport108Local6 = null;
+        NodeDequeCursor mixedSupport108Local6 = null;
         boolean stackBooleanLocal7 = false;
         RuntimeException stackRuntimeExceptionLocal8 = null;
         StringBuilder stackStringBuilderLocal9 = null;
@@ -90,16 +90,16 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
         RuntimeException caughtExceptionLocal11 = null;
         integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          mixedSupport108Local6 = new MixedSupport108(this.nodeDequeState0013);
+          mixedSupport108Local6 = new NodeDequeCursor(this.nodeDequeState0013);
           integerLocal2 = 18 % ((-22 - integerArgument1) / 49);
-          uiComponentLocal5 = (UiComponent) (mixedSupport108Local6.computeHashNode1412((byte) 71));
+          uiComponentLocal5 = (UiComponent) (mixedSupport108Local6.beginBackward((byte) 71));
           while (uiComponentLocal5 != null) {
             if (uiComponentLocal5.isLinked((byte) 124)) {
               if (uiComponentLocal5.isFocused(true) &&
                 uiComponentLocal5.handleKey(-79, integerArgument2, uiComponentArgument3, characterArgument4)) {
                 return true;
               }
-              uiComponentLocal5 = (UiComponent) (mixedSupport108Local6.computeHashNode1414(-78));
+              uiComponentLocal5 = (UiComponent) (mixedSupport108Local6.nextBackward(-78));
               continue;
             }
             break;
@@ -129,7 +129,7 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
     }
 
     final void pointerReleased(int integerArgument1, int integerArgument2, int integerArgument3, UiComponent uiComponentArgument4, int integerArgument5, int integerArgument6) {
-        MixedSupport108 mixedSupport108Local1 = null;
+        NodeDequeCursor mixedSupport108Local1 = null;
         UiComponent uiComponentLocal2 = null;
         int integerLocal3 = 0;
         RuntimeException stackRuntimeExceptionLocal4 = null;
@@ -139,12 +139,12 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
         RuntimeException runtimeExceptionLocal8 = null;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          mixedSupport108Local1 = new MixedSupport108(this.nodeDequeState0013);
-          uiComponentLocal2 = (UiComponent) (mixedSupport108Local1.computeHashNode1412((byte) 71));
+          mixedSupport108Local1 = new NodeDequeCursor(this.nodeDequeState0013);
+          uiComponentLocal2 = (UiComponent) (mixedSupport108Local1.beginBackward((byte) 71));
           while (uiComponentLocal2 != null) {
             if (uiComponentLocal2.isLinked((byte) 119)) {
               uiComponentLocal2.pointerReleased(integerArgument1, integerArgument2 ^ 0, this.integerState0110 + integerArgument3, uiComponentArgument4, this.integerState0104 + integerArgument5, integerArgument6);
-              uiComponentLocal2 = (UiComponent) (mixedSupport108Local1.computeHashNode1414(-126));
+              uiComponentLocal2 = (UiComponent) (mixedSupport108Local1.nextBackward(-126));
               continue;
             }
             break;
@@ -253,29 +253,29 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
         int integerLocal1 = 0;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         int integerLocal3 = 0;
-        MixedSupport108 mixedSupport108Local4 = new MixedSupport108(this.nodeDequeState0013);
-        UiComponent uiComponentLocal5 = (UiComponent) (mixedSupport108Local4.computeHashNode1412((byte) 71));
+        NodeDequeCursor mixedSupport108Local4 = new NodeDequeCursor(this.nodeDequeState0013);
+        UiComponent uiComponentLocal5 = (UiComponent) (mixedSupport108Local4.beginBackward((byte) 71));
         int integerLocal6;
         while (uiComponentLocal5 != null) {
           integerLocal1 = uiComponentLocal5.getMaximumRenderLayer(-31);
           if (integerLocal3 < integerLocal1) {
             integerLocal3 = integerLocal1;
           }
-          uiComponentLocal5 = (UiComponent) (mixedSupport108Local4.computeHashNode1414(-61));
+          uiComponentLocal5 = (UiComponent) (mixedSupport108Local4.nextBackward(-61));
         }
         integerLocal6 = -18 / ((36 - integerArgument1) / 51);
         return integerLocal3;
     }
 
     String getTooltipText(byte byteArgument1) {
-        MixedSupport108 mixedSupport108Local1;
+        NodeDequeCursor mixedSupport108Local1;
         UiComponent uiComponentLocal2;
         String stringLocal3;
         int integerLocal4;
         UiComponent uiComponentLocal5;
         integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        mixedSupport108Local1 = new MixedSupport108(this.nodeDequeState0013);
-        uiComponentLocal2 = (UiComponent) (mixedSupport108Local1.computeHashNode1412((byte) 71));
+        mixedSupport108Local1 = new NodeDequeCursor(this.nodeDequeState0013);
+        uiComponentLocal2 = (UiComponent) (mixedSupport108Local1.beginBackward((byte) 71));
         if (byteArgument1 != 113) {
           uiComponentLocal5 = (UiComponent) null;
           this.handleWheel(59, 12, 76, (UiComponent) null, -65, -4, true);
@@ -285,7 +285,7 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
           if (stringLocal3 != null) {
             return stringLocal3;
           }
-          uiComponentLocal2 = (UiComponent) (mixedSupport108Local1.computeHashNode1414(-47));
+          uiComponentLocal2 = (UiComponent) (mixedSupport108Local1.nextBackward(-47));
         }
         return null;
     }
@@ -295,11 +295,11 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
         if (integerArgument1 != 0) {
           integerState0378 = -109;
         }
-        MixedSupport108 mixedSupport108Local2 = new MixedSupport108(this.nodeDequeState0013);
-        UiComponent uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.computeHashNode1412((byte) 71));
+        NodeDequeCursor mixedSupport108Local2 = new NodeDequeCursor(this.nodeDequeState0013);
+        UiComponent uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.beginBackward((byte) 71));
         while (uiComponentLocal3 != null) {
           uiComponentLocal3.refreshLayout(121);
-          uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.computeHashNode1414(integerArgument1 - 57));
+          uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.nextBackward(integerArgument1 - 57));
         }
     }
 
@@ -315,10 +315,10 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
     final boolean focusPreviousChild(UiComponent uiComponentArgument1, byte byteArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         UiComponent uiComponentLocal2 = null;
-        MixedSupport108 mixedSupport108Local3 = null;
+        NodeDequeCursor mixedSupport108Local3 = null;
         UiComponent uiComponentLocal4 = null;
         int integerLocal5 = 0;
-        MixedSupport108 mixedSupport108Local6 = null;
+        NodeDequeCursor mixedSupport108Local6 = null;
         RuntimeException stackRuntimeExceptionLocal7 = null;
         StringBuilder stackStringBuilderLocal8 = null;
         String stackStringLocal9 = null;
@@ -328,21 +328,21 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
           if (this.nodeDequeState0013.isEmpty(-105)) {
             return false;
           }
-          mixedSupport108Local6 = new MixedSupport108(this.nodeDequeState0013);
-          uiComponentLocal2 = (UiComponent) (mixedSupport108Local6.computeHashNode1420(true));
+          mixedSupport108Local6 = new NodeDequeCursor(this.nodeDequeState0013);
+          uiComponentLocal2 = (UiComponent) (mixedSupport108Local6.beginForward(true));
           while (uiComponentLocal2 != null) {
             if (uiComponentLocal2.isFocused(true)) {
-              mixedSupport108Local3 = new MixedSupport108(this.nodeDequeState0013);
-              mixedSupport108Local3.computeHashNode1415(uiComponentLocal2, (byte) -88);
-              uiComponentLocal4 = (UiComponent) (mixedSupport108Local3.computeHashNode1423(2078965185));
+              mixedSupport108Local3 = new NodeDequeCursor(this.nodeDequeState0013);
+              mixedSupport108Local3.beginForwardFrom(uiComponentLocal2, (byte) -88);
+              uiComponentLocal4 = (UiComponent) (mixedSupport108Local3.nextForward(2078965185));
               while (uiComponentLocal4 != null) {
                 if (uiComponentLocal4.takeFocus(false, uiComponentArgument1)) {
                   return true;
                 }
-                uiComponentLocal4 = (UiComponent) (mixedSupport108Local3.computeHashNode1423(2078965185));
+                uiComponentLocal4 = (UiComponent) (mixedSupport108Local3.nextForward(2078965185));
               }
             }
-            uiComponentLocal2 = (UiComponent) (mixedSupport108Local6.computeHashNode1423(2078965185));
+            uiComponentLocal2 = (UiComponent) (mixedSupport108Local6.nextForward(2078965185));
           }
           if (byteArgument2 < -16) {
             return false;
@@ -365,19 +365,19 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
 
     final void blur(byte byteArgument1) {
         int integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        MixedSupport108 mixedSupport108Local2 = new MixedSupport108(this.nodeDequeState0013);
+        NodeDequeCursor mixedSupport108Local2 = new NodeDequeCursor(this.nodeDequeState0013);
         if (byteArgument1 != -95) {
           this.getTooltipText((byte) 50);
         }
-        UiComponent uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.computeHashNode1412((byte) 71));
+        UiComponent uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.beginBackward((byte) 71));
         while (uiComponentLocal3 != null) {
           uiComponentLocal3.blur((byte) -95);
-          uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.computeHashNode1414(-98));
+          uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.nextBackward(-98));
         }
     }
 
     final boolean pointerPressed(int integerArgument1, int integerArgument2, UiComponent uiComponentArgument3, int integerArgument4, int integerArgument5, int integerArgument6, byte byteArgument7) {
-        MixedSupport108 mixedSupport108Local1 = null;
+        NodeDequeCursor mixedSupport108Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         UiComponent uiComponentLocal3 = null;
         int integerLocal4 = 0;
@@ -387,8 +387,8 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
         RuntimeException caughtExceptionLocal8 = null;
         integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          mixedSupport108Local1 = new MixedSupport108(this.nodeDequeState0013);
-          uiComponentLocal3 = (UiComponent) (mixedSupport108Local1.computeHashNode1412((byte) 71));
+          mixedSupport108Local1 = new NodeDequeCursor(this.nodeDequeState0013);
+          uiComponentLocal3 = (UiComponent) (mixedSupport108Local1.beginBackward((byte) 71));
           if (byteArgument7 != -55) {
             return true;
           }
@@ -397,7 +397,7 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
               if (uiComponentLocal3.pointerPressed(integerArgument1, integerArgument2, uiComponentArgument3, integerArgument4, this.integerState0104 + integerArgument5, this.integerState0110 + integerArgument6, (byte) -55)) {
                 return true;
               }
-              uiComponentLocal3 = (UiComponent) (mixedSupport108Local1.computeHashNode1414(-113));
+              uiComponentLocal3 = (UiComponent) (mixedSupport108Local1.nextBackward(-113));
               continue;
             }
             break;
@@ -427,26 +427,26 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
         UiComponent uiComponentLocal2 = null;
         int integerLocal3 = 0;
         UiComponent uiComponentLocal4 = null;
-        MixedSupport108 mixedSupport108Local5 = null;
+        NodeDequeCursor mixedSupport108Local5 = null;
         RuntimeException stackRuntimeExceptionLocal6 = null;
         StringBuilder stackStringBuilderLocal7 = null;
         String stackStringLocal8 = null;
         RuntimeException caughtExceptionLocal9 = null;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          mixedSupport108Local5 = new MixedSupport108(this.nodeDequeState0013);
+          mixedSupport108Local5 = new NodeDequeCursor(this.nodeDequeState0013);
           if (booleanArgument7) {
             uiComponentLocal4 = (UiComponent) null;
             this.takeFocus(true, (UiComponent) null);
           }
-          uiComponentLocal2 = (UiComponent) (mixedSupport108Local5.computeHashNode1412((byte) 71));
+          uiComponentLocal2 = (UiComponent) (mixedSupport108Local5.beginBackward((byte) 71));
           while (uiComponentLocal2 != null) {
             if (uiComponentLocal2.isLinked((byte) 67)) {
               if (uiComponentLocal2.isFocused(true) &&
                 uiComponentLocal2.handleWheel(integerArgument1, integerArgument2, integerArgument3, uiComponentArgument4, integerArgument5, integerArgument6, booleanArgument7)) {
                 return true;
               }
-              uiComponentLocal2 = (UiComponent) (mixedSupport108Local5.computeHashNode1414(-128));
+              uiComponentLocal2 = (UiComponent) (mixedSupport108Local5.nextBackward(-128));
               continue;
             }
             break;
@@ -473,7 +473,7 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
         UiComponent uiComponentLocal4 = null;
         int integerLocal5 = 0;
         StringBuilder stringBuilderLocal6 = null;
-        MixedSupport108 mixedSupport108Local7 = null;
+        NodeDequeCursor mixedSupport108Local7 = null;
         RuntimeException stackRuntimeExceptionLocal8 = null;
         StringBuilder stackStringBuilderLocal9 = null;
         String stackStringLocal10 = null;
@@ -487,15 +487,15 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
             stringBuilderLocal6 = (StringBuilder) null;
             this.appendDebugTree((Hashtable) null, -83, (StringBuilder) null, true);
           }
-          mixedSupport108Local7 = new MixedSupport108(this.nodeDequeState0013);
-          uiComponentLocal4 = (UiComponent) (mixedSupport108Local7.computeHashNode1412((byte) 71));
+          mixedSupport108Local7 = new NodeDequeCursor(this.nodeDequeState0013);
+          uiComponentLocal4 = (UiComponent) (mixedSupport108Local7.beginBackward((byte) 71));
           while (uiComponentLocal4 != null) {
             discarded$3 = stringBuilderArgument3.append('\n');
             for (integerLocal2 = 0; integerLocal2 <= integerArgument1; integerLocal2++) {
               discarded$4 = stringBuilderArgument3.append(' ');
             }
             uiComponentLocal4.appendDebugTree(hashtableArgument4, 1 + integerArgument1, stringBuilderArgument3, true);
-            uiComponentLocal4 = (UiComponent) (mixedSupport108Local7.computeHashNode1414(-113));
+            uiComponentLocal4 = (UiComponent) (mixedSupport108Local7.nextBackward(-113));
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal15) {
@@ -524,11 +524,11 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
           this.callbackContract004State0006 != null) {
           this.callbackContract004State0006.paintWidget(true, integerArgument1, integerArgument4, (byte) -108, (UiComponent) (this));
         }
-        MixedSupport108 mixedSupport108Local2 = new MixedSupport108(this.nodeDequeState0013);
-        UiComponent uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.computeHashNode1420(true));
+        NodeDequeCursor mixedSupport108Local2 = new NodeDequeCursor(this.nodeDequeState0013);
+        UiComponent uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.beginForward(true));
         while (uiComponentLocal3 != null) {
           uiComponentLocal3.drawWidget(integerArgument1 + this.integerState0110, -124, integerArgument3, integerArgument4 + this.integerState0104);
-          uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.computeHashNode1423(2078965185));
+          uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.nextForward(2078965185));
         }
         if (integerArgument2 > -103) {
           this.drawWidget(59, -115, 20, 76);
@@ -577,10 +577,10 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
     final boolean focusNextChild(int integerArgument1, UiComponent uiComponentArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         UiComponent uiComponentLocal2 = null;
-        MixedSupport108 mixedSupport108Local3 = null;
+        NodeDequeCursor mixedSupport108Local3 = null;
         UiComponent uiComponentLocal4 = null;
         int integerLocal5 = 0;
-        MixedSupport108 mixedSupport108Local6 = null;
+        NodeDequeCursor mixedSupport108Local6 = null;
         RuntimeException stackRuntimeExceptionLocal7 = null;
         StringBuilder stackStringBuilderLocal8 = null;
         String stackStringLocal9 = null;
@@ -590,21 +590,21 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
           if (this.nodeDequeState0013.isEmpty(-15)) {
             return false;
           }
-          mixedSupport108Local6 = new MixedSupport108(this.nodeDequeState0013);
-          uiComponentLocal2 = (UiComponent) (mixedSupport108Local6.computeHashNode1412((byte) 71));
+          mixedSupport108Local6 = new NodeDequeCursor(this.nodeDequeState0013);
+          uiComponentLocal2 = (UiComponent) (mixedSupport108Local6.beginBackward((byte) 71));
           while (uiComponentLocal2 != null) {
             if (uiComponentLocal2.isFocused(true)) {
-              mixedSupport108Local3 = new MixedSupport108(this.nodeDequeState0013);
-              mixedSupport108Local3.computeHashNode1416(uiComponentLocal2, false);
-              uiComponentLocal4 = (UiComponent) (mixedSupport108Local3.computeHashNode1414(integerArgument1 ^ -24));
+              mixedSupport108Local3 = new NodeDequeCursor(this.nodeDequeState0013);
+              mixedSupport108Local3.beginBackwardFrom(uiComponentLocal2, false);
+              uiComponentLocal4 = (UiComponent) (mixedSupport108Local3.nextBackward(integerArgument1 ^ -24));
               while (uiComponentLocal4 != null) {
                 if (uiComponentLocal4.takeFocus(false, uiComponentArgument2)) {
                   return true;
                 }
-                uiComponentLocal4 = (UiComponent) (mixedSupport108Local3.computeHashNode1414(integerArgument1 - 119));
+                uiComponentLocal4 = (UiComponent) (mixedSupport108Local3.nextBackward(integerArgument1 - 119));
               }
             }
-            uiComponentLocal2 = (UiComponent) (mixedSupport108Local6.computeHashNode1414(-109));
+            uiComponentLocal2 = (UiComponent) (mixedSupport108Local6.nextBackward(-109));
           }
           if (integerArgument1 != 32) {
             ComponentContainer.releaseDeclaredStaticReferences(-42);
@@ -639,13 +639,13 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
 
     UiComponent getFocusedChild(byte byteArgument1) {
         int integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        MixedSupport108 mixedSupport108Local2 = new MixedSupport108(this.nodeDequeState0013);
-        UiComponent uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.computeHashNode1412((byte) 71));
+        NodeDequeCursor mixedSupport108Local2 = new NodeDequeCursor(this.nodeDequeState0013);
+        UiComponent uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.beginBackward((byte) 71));
         while (uiComponentLocal3 != null) {
           if (uiComponentLocal3.isFocused(true)) {
             return uiComponentLocal3;
           }
-          uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.computeHashNode1414(-92));
+          uiComponentLocal3 = (UiComponent) (mixedSupport108Local2.nextBackward(-92));
         }
         if (byteArgument1 == -74) {
           return null;
@@ -655,7 +655,7 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
     }
 
     final boolean takeFocus(boolean booleanArgument1, UiComponent uiComponentArgument2) {
-        MixedSupport108 mixedSupport108Local1 = null;
+        NodeDequeCursor mixedSupport108Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         UiComponent uiComponentLocal3 = null;
         int integerLocal4 = 0;
@@ -668,14 +668,14 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
           if (booleanArgument1) {
             integerState0377 = -99;
           }
-          mixedSupport108Local1 = new MixedSupport108(this.nodeDequeState0013);
-          uiComponentLocal3 = (UiComponent) (mixedSupport108Local1.computeHashNode1412((byte) 71));
+          mixedSupport108Local1 = new NodeDequeCursor(this.nodeDequeState0013);
+          uiComponentLocal3 = (UiComponent) (mixedSupport108Local1.beginBackward((byte) 71));
           while (true) {
             if (uiComponentLocal3 == null) {
               return false;
             }
             if (!uiComponentLocal3.takeFocus(false, uiComponentArgument2)) {
-              uiComponentLocal3 = (UiComponent) (mixedSupport108Local1.computeHashNode1414(-69));
+              uiComponentLocal3 = (UiComponent) (mixedSupport108Local1.nextBackward(-69));
               continue;
             }
             break;

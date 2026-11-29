@@ -47,7 +47,7 @@ final class MixedSupport122 {
         cipherPacketBufferLocal1.writeByte(true, 2);
         cipherPacketBufferLocal1.writeBytes(false, MixedSupport070.byteArrayState0011.length, MixedSupport070.byteArrayState0011, 0);
         cipherPacketBufferLocal1.writeByte(true, MixedSupport103.integerState0595);
-        cipherPacketBufferLocal1.writeByte(booleanArgument2, DiagnosticSupport002.integerState0340);
+        cipherPacketBufferLocal1.writeByte(booleanArgument2, ContextualClientException.integerState0340);
         cipherPacketBufferLocal1.writeBytes(false, MixedSupport134.byteArrayState0029.length, MixedSupport134.byteArrayState0029, 0);
         cipherPacketBufferLocal1.writeLengthByte(cipherPacketBufferLocal1.position - integerLocal2, booleanArgument2);
     }

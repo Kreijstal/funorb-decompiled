@@ -353,7 +353,7 @@ final class SceneWidgetPart007 extends SceneWidget {
         MixedSupport020.sceneWidgetState0013 = new SceneWidget(0L, (SceneWidget) null);
         MixedSupport083.sceneWidgetState0087.performAction1768(FrameTimer.sceneWidgetState0054, -16834);
         MixedSupport083.sceneWidgetState0087.performAction1768(MixedSupport020.sceneWidgetState0013, -16834);
-        MixedSupport020.sceneWidgetState0013.performAction1768(RenderingSupport004.sceneWidgetState0039, -16834);
+        MixedSupport020.sceneWidgetState0013.performAction1768(AbstractSprite.sceneWidgetState0039, -16834);
         MixedSupport020.sceneWidgetState0013.performAction1768(GameSession.sceneWidgetState0099, -16834);
         BirthDateInput.performAction1700(booleanArgument2, -2);
     }

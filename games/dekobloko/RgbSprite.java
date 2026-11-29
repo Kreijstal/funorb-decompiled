@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class RgbSprite extends RenderingSupport004 {
+class RgbSprite extends AbstractSprite {
     int[] integerArrayState0024;
 
     private final void writeBilinearPixel(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {

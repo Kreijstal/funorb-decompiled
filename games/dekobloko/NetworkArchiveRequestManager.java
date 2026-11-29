@@ -218,10 +218,10 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
             SceneWidgetPart014.booleanState0220 = null;
             SocketFactory.cipherPacketBufferState0002.position = 0;
             if (stringArgument7 == null) {
-              MixedSupport140.packetBufferState0008.position = 0;
-              MixedSupport140.packetBufferState0008.writeInt(RenderingSupport004.randomState0002.nextInt(), false);
-              MixedSupport140.packetBufferState0008.writeInt(RenderingSupport004.randomState0002.nextInt(), false);
-              stackPacketBufferLocal3 = MixedSupport140.packetBufferState0008;
+              ObjectCacheEntry.packetBufferState0008.position = 0;
+              ObjectCacheEntry.packetBufferState0008.writeInt(AbstractSprite.randomState0002.nextInt(), false);
+              ObjectCacheEntry.packetBufferState0008.writeInt(AbstractSprite.randomState0002.nextInt(), false);
+              stackPacketBufferLocal3 = ObjectCacheEntry.packetBufferState0008;
               stackIntegerLocal4 = 8;
               if (!loginCredentialsArgument3.computeBoolean0791(true)) {
                 stackStringLocal5 = "";
@@ -229,7 +229,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
                 stackStringLocal5 = stringLocal31;
               }
               ((PacketBuffer) (Object) stackPacketBufferLocal3).writeNullCircumfixedString(stackIntegerLocal4, stackStringLocal5);
-              stackPacketBufferLocal6 = MixedSupport140.packetBufferState0008;
+              stackPacketBufferLocal6 = ObjectCacheEntry.packetBufferState0008;
               stackIntegerLocal7 = 8;
               if (loginCredentialsArgument6.computeBoolean0791(true)) {
                 stackStringLocal8 = stringLocal24;
@@ -240,23 +240,23 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               SocketFactory.cipherPacketBufferState0002.writeByte(true, 16);
               SocketFactory.cipherPacketBufferState0002.position = SocketFactory.cipherPacketBufferState0002.position + 1;
               integerLocal25 = SocketFactory.cipherPacketBufferState0002.position;
-              MatchingFieldValidator.writeEncryptedBuffer(AnimatedTileRegion.bigIntegerState0004, RichTextLayout.bigIntegerState0001, SocketFactory.cipherPacketBufferState0002, MixedSupport140.packetBufferState0008, 0);
+              MatchingFieldValidator.writeEncryptedBuffer(AnimatedTileRegion.bigIntegerState0004, RichTextLayout.bigIntegerState0001, SocketFactory.cipherPacketBufferState0002, ObjectCacheEntry.packetBufferState0008, 0);
               SocketFactory.cipherPacketBufferState0002.writeLengthByte(-integerLocal25 + SocketFactory.cipherPacketBufferState0002.position, true);
             } else {
               integerLocal25 = 0;
               if (booleanArgument1) {
                 integerLocal25 = integerLocal25 | 1;
               }
-              MixedSupport140.packetBufferState0008.position = 0;
-              MixedSupport140.packetBufferState0008.writeInt(RenderingSupport004.randomState0002.nextInt(), false);
-              MixedSupport140.packetBufferState0008.writeInt(RenderingSupport004.randomState0002.nextInt(), false);
-              MixedSupport140.packetBufferState0008.writeNullCircumfixedString(8, stringLocal31);
-              MixedSupport140.packetBufferState0008.writeNullCircumfixedString(8, stringLocal24);
+              ObjectCacheEntry.packetBufferState0008.position = 0;
+              ObjectCacheEntry.packetBufferState0008.writeInt(AbstractSprite.randomState0002.nextInt(), false);
+              ObjectCacheEntry.packetBufferState0008.writeInt(AbstractSprite.randomState0002.nextInt(), false);
+              ObjectCacheEntry.packetBufferState0008.writeNullCircumfixedString(8, stringLocal31);
+              ObjectCacheEntry.packetBufferState0008.writeNullCircumfixedString(8, stringLocal24);
               charSequenceLocal33 = (CharSequence) ((Object) stringArgument7);
-              MixedSupport140.packetBufferState0008.writeNullCircumfixedString(8, MixedSupport009.computeString0102(charSequenceLocal33, 65));
-              MixedSupport140.packetBufferState0008.writeShort(-1, integerArgument5);
-              MixedSupport140.packetBufferState0008.writeByte(true, integerArgument2);
-              MixedSupport140.packetBufferState0008.writeByte(true, integerLocal25);
+              ObjectCacheEntry.packetBufferState0008.writeNullCircumfixedString(8, MixedSupport009.computeString0102(charSequenceLocal33, 65));
+              ObjectCacheEntry.packetBufferState0008.writeShort(-1, integerArgument5);
+              ObjectCacheEntry.packetBufferState0008.writeByte(true, integerArgument2);
+              ObjectCacheEntry.packetBufferState0008.writeByte(true, integerLocal25);
               SocketFactory.cipherPacketBufferState0002.writeByte(true, 18);
               SocketFactory.cipherPacketBufferState0002.position = SocketFactory.cipherPacketBufferState0002.position + 2;
               integerLocal27 = SocketFactory.cipherPacketBufferState0002.position;
@@ -265,7 +265,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
                 stringLocal37 = "";
               }
               SocketFactory.cipherPacketBufferState0002.writeNullTerminatedString(0, stringLocal37);
-              MatchingFieldValidator.writeEncryptedBuffer(AnimatedTileRegion.bigIntegerState0004, RichTextLayout.bigIntegerState0001, SocketFactory.cipherPacketBufferState0002, MixedSupport140.packetBufferState0008, 0);
+              MatchingFieldValidator.writeEncryptedBuffer(AnimatedTileRegion.bigIntegerState0004, RichTextLayout.bigIntegerState0001, SocketFactory.cipherPacketBufferState0002, ObjectCacheEntry.packetBufferState0008, 0);
               SocketFactory.cipherPacketBufferState0002.writeLengthShort(true, -integerLocal27 + SocketFactory.cipherPacketBufferState0002.position);
             }
             AccountCreationResultPanel.performAction1818(4792, -1);
@@ -289,7 +289,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
                 return stackIntegerLocal9;
               }
               if (99 == integerLocal39) {
-                MixedSupport098.computeBoolean1219(25973, MixedSupport140.computeInteger1729(1));
+                MixedSupport098.computeBoolean1219(25973, ObjectCacheEntry.computeInteger1729(1));
                 SceneWidgetPart014.booleanState0220 = new Boolean(MixedSupport033.computeBoolean0496(LabeledWidgetContainer.cipherPacketBufferState0001, 19));
                 LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
               } else {
@@ -654,7 +654,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
 
     final static void performAction1287(int integerArgument1, byte byteArgument2, MixedSupport072 mixedSupport072Argument3) {
         try {
-          GameDomainSupport005.nodeDequeState0023.addFirst(mixedSupport072Argument3, 2777);
+          StartupArchiveLoadStep.nodeDequeState0023.addFirst(mixedSupport072Argument3, 2777);
           if (byteArgument2 != 85) {
             stringState0438 = (String) null;
           }
@@ -713,11 +713,11 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
             } else {
               stackURLLocal6 = null;
               stackURLLocal7 = null;
-              stackStringLocal8 = "" + MixedSupport125.longState0049;
+              stackStringLocal8 = "" + StrongObjectCacheEntry.longState0049;
             }
             asyncTaskLocal12 = ((PlatformService) (Object) stackPlatformServiceLocal1).computeAsyncTask0517(new java.net.URL(stackURLLocal4, ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal8).append("&v1=").append(PlatformService.stringState0168).append("&v2=").append(PlatformService.stringState0170).append("&e=").append(stringLocal15).toString()), (byte) 42);
             while (asyncTaskLocal12.integerState0510 == 0) {
-              MixedSupport125.sleepMillis(1L, -128);
+              StrongObjectCacheEntry.sleepMillis(1L, -128);
             }
             if (1 == asyncTaskLocal12.integerState0510) {
               dataInputStreamLocal13 = (DataInputStream) (asyncTaskLocal12.objectState0004);

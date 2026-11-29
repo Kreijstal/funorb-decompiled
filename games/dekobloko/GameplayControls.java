@@ -228,7 +228,7 @@ final class GameplayControls {
         int integerLocal4 = 0;
         int[] integerArrayLocal5 = null;
         int integerLocal6 = 0;
-        MixedSupport138 mixedSupport138Local7 = null;
+        VertexMesh mixedSupport138Local7 = null;
         int integerLocal8 = 0;
         int integerLocal9 = 0;
         int integerLocal10 = 0;
@@ -242,7 +242,7 @@ final class GameplayControls {
         int integerLocal18 = 0;
         int integerLocal19 = 0;
         int integerLocal20 = 0;
-        MixedSupport138 mixedSupport138Local21 = null;
+        VertexMesh mixedSupport138Local21 = null;
         int integerLocal22 = 0;
         int[] integerArrayLocal23 = null;
         int[] integerArrayLocal24 = null;
@@ -260,13 +260,13 @@ final class GameplayControls {
         integerLocal22 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           SceneWidgetPart002.integerArrayState0049 = new int[]{0, integerArgument1, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
-          integerLocal4 = DiagnosticSupport002.mixedSupport138ArrayState0001.length;
+          integerLocal4 = ContextualClientException.mixedSupport138ArrayState0001.length;
           integerArrayLocal24 = new int[integerLocal4];
           integerArrayLocal23 = integerArrayLocal24;
           integerArrayLocal5 = integerArrayLocal23;
           for (integerLocal6 = 0; integerLocal4 > integerLocal6; integerLocal6++) {
-            mixedSupport138Local7 = DiagnosticSupport002.mixedSupport138ArrayState0001[integerLocal6];
-            mixedSupport138Local7.performAction1718(integerArgument1 - 14200);
+            mixedSupport138Local7 = ContextualClientException.mixedSupport138ArrayState0001[integerLocal6];
+            mixedSupport138Local7.computeVertexBounds(integerArgument1 - 14200);
             MixedSupport068.performAction0842(8192, integerLocal6);
             integerLocal9 = mixedSupport138Local7.integerState0849 + mixedSupport138Local7.integerState0851 >> 1;
             integerLocal10 = mixedSupport138Local7.integerState0852 + mixedSupport138Local7.integerState0850 >> 1;
@@ -303,15 +303,15 @@ final class GameplayControls {
           integerLocal34 = (int)((double)integerLocal34 * doubleLocal33);
           integerLocal35 = (int)((double)integerLocal35 * doubleLocal33);
           integerLocal19 = (int)((double)integerLocal19 * doubleLocal33);
-          for (integerLocal1 = 0; DiagnosticSupport002.mixedSupport138ArrayState0001.length > integerLocal1; integerLocal1++) {
+          for (integerLocal1 = 0; ContextualClientException.mixedSupport138ArrayState0001.length > integerLocal1; integerLocal1++) {
             integerLocal20 = 0;
-            for (integerLocal2 = 1; integerLocal2 < DiagnosticSupport002.mixedSupport138ArrayState0001.length; integerLocal2++) {
+            for (integerLocal2 = 1; integerLocal2 < ContextualClientException.mixedSupport138ArrayState0001.length; integerLocal2++) {
               if (integerArrayLocal24[integerLocal20] < integerArrayLocal24[integerLocal2]) {
                 integerLocal20 = integerLocal2;
               }
             }
             integerArrayLocal24[integerLocal20] = -2147483648;
-            mixedSupport138Local21 = DiagnosticSupport002.mixedSupport138ArrayState0001[integerLocal20];
+            mixedSupport138Local21 = ContextualClientException.mixedSupport138ArrayState0001[integerLocal20];
             MixedSupport068.performAction0842(8192, integerLocal20);
             for (integerLocal3 = 0; 3 > integerLocal3; integerLocal3++) {
               MixedSupport088.integerArrayState0171[integerLocal3] = MixedSupport088.integerArrayState0171[integerLocal3] + NameSuggestionsPanel.integerArrayArrayState0006[integerLocal1][integerLocal3];

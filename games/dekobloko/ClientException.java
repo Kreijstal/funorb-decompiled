@@ -81,13 +81,13 @@ final class ClientException {
         }
     }
 
-    final static DiagnosticSupport002 computeDiagnosticSupport0020365(Throwable throwableArgument1, String stringArgument2) {
-        DiagnosticSupport002 diagnosticSupport002Local1 = null;
-        if (throwableArgument1 instanceof DiagnosticSupport002) {
-          diagnosticSupport002Local1 = (DiagnosticSupport002) ((Object) throwableArgument1);
+    final static ContextualClientException computeDiagnosticSupport0020365(Throwable throwableArgument1, String stringArgument2) {
+        ContextualClientException diagnosticSupport002Local1 = null;
+        if (throwableArgument1 instanceof ContextualClientException) {
+          diagnosticSupport002Local1 = (ContextualClientException) ((Object) throwableArgument1);
           diagnosticSupport002Local1.stringState0270 = diagnosticSupport002Local1.stringState0270 + ' ' + stringArgument2;
         } else {
-          diagnosticSupport002Local1 = new DiagnosticSupport002(throwableArgument1, stringArgument2);
+          diagnosticSupport002Local1 = new ContextualClientException(throwableArgument1, stringArgument2);
         }
         return diagnosticSupport002Local1;
     }

@@ -410,7 +410,7 @@ class PcmPlayer {
           if (integerLocal2 != 0) {
             pcmPlayerServiceState0001.booleanState0161 = true;
             while (pcmPlayerServiceState0001.booleanState0160) {
-              MixedSupport125.sleepMillis(50L, -128);
+              StrongObjectCacheEntry.sleepMillis(50L, -128);
             }
             pcmPlayerServiceState0001 = null;
           }

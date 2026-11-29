@@ -87,7 +87,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           if (!booleanArgument1) {
             stackIntegerLocal3 = MixedSupport121.integerState0778;
           } else {
-            stackIntegerLocal3 = RenderingSupport001.integerState0064;
+            stackIntegerLocal3 = DelayedOutboundPacket.integerState0064;
           }
           BirthDateValidator.performAction1350(stackIntegerLocal3, 97);
           PcmResampler.mixedSupport006State0002.performAction0066(-42 + IsaacRandom.sceneWidgetState0023.integerState0915, IsaacRandom.sceneWidgetState0023.integerState0896, 0, integerArgument2 + 117, 0);
@@ -204,9 +204,9 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           FrameTimer.sceneWidgetState0054.performAction1764(MixedSupport083.sceneWidgetState0087.integerState0896, 0, 0, 24, 0);
           MixedSupport020.sceneWidgetState0013.performAction1764(MixedSupport083.sceneWidgetState0087.integerState0896, 0, 24, MixedSupport083.sceneWidgetState0087.integerState0915 - 24, 0);
           MixedSupport020.sceneWidgetState0013.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(1, -20982, 3, MixedSupport020.sceneWidgetState0013.integerState0915, 8421504, 11579568);
-          RenderingSupport004.sceneWidgetState0039.performAction1764(-10 + MixedSupport020.sceneWidgetState0013.integerState0896, 0, 5, -10 + MixedSupport020.sceneWidgetState0013.integerState0915 - 24 - 2, 5);
+          AbstractSprite.sceneWidgetState0039.performAction1764(-10 + MixedSupport020.sceneWidgetState0013.integerState0896, 0, 5, -10 + MixedSupport020.sceneWidgetState0013.integerState0915 - 24 - 2, 5);
           GameSession.sceneWidgetState0099.performAction1764(80, 0, -29 + MixedSupport020.sceneWidgetState0013.integerState0915, 24, (-80 + MixedSupport020.sceneWidgetState0013.integerState0896) / 2);
-          RenderingSupport001.performAction0139((byte) -81);
+          DelayedOutboundPacket.performAction0139((byte) -81);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal25) {
           caughtExceptionLocal8 = caughtParameterLocal25;

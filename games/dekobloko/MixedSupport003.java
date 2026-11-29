@@ -143,7 +143,7 @@ final class MixedSupport003 extends DualNode {
                 if (0 == integerLocal14) {
                   stackCharacterLocal3 = (char)0;
                 } else {
-                  stackCharacterLocal3 = DiagnosticSupport002.decodeCp1252Byte((byte) integerLocal14, (byte) 78);
+                  stackCharacterLocal3 = ContextualClientException.decodeCp1252Byte((byte) integerLocal14, (byte) 78);
                 }
                 stackCharacterArrayLocal1[stackIntegerLocal2] = stackCharacterLocal3;
               }
@@ -160,7 +160,7 @@ final class MixedSupport003 extends DualNode {
                   if (integerLocal14 == 0) {
                     stackCharacterLocal6 = (char)0;
                   } else {
-                    stackCharacterLocal6 = DiagnosticSupport002.decodeCp1252Byte((byte) integerLocal14, (byte) 88);
+                    stackCharacterLocal6 = ContextualClientException.decodeCp1252Byte((byte) integerLocal14, (byte) 88);
                   }
                   stackCharacterArrayLocal4[stackIntegerLocal5] = stackCharacterLocal6;
                 }

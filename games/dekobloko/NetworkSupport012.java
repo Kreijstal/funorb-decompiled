@@ -4,7 +4,7 @@
 final class NetworkSupport012 {
     static int integerState0758;
     private ResourceArchive resourceArchiveState0022;
-    private MixedSupport074 mixedSupport074State0002;
+    private WeightedObjectCache mixedSupport074State0002;
     private ResourceArchive resourceArchiveState0023;
     static DefaultTextWidgetRenderer mixedSupport001State0001;
     static int integerState0759;
@@ -140,7 +140,7 @@ final class NetworkSupport012 {
         StringBuilder stackStringBuilderLocal7 = null;
         String stackStringLocal8 = null;
         RuntimeException caughtExceptionLocal9 = null;
-        this.mixedSupport074State0002 = new MixedSupport074(64);
+        this.mixedSupport074State0002 = new WeightedObjectCache(64);
         try {
           this.resourceArchiveState0022 = resourceArchiveArgument2;
           this.resourceArchiveState0023 = resourceArchiveArgument3;
@@ -180,7 +180,7 @@ final class NetworkSupport012 {
 
     final NetworkSupport007 computeNetworkSupport0071535(int integerArgument1, int integerArgument2) {
         byte[] byteArrayLocal1 = null;
-        NetworkSupport007 networkSupport007Local2 = (NetworkSupport007) (this.mixedSupport074State0002.computeObject0925((long)integerArgument2, (byte) -63));
+        NetworkSupport007 networkSupport007Local2 = (NetworkSupport007) (this.mixedSupport074State0002.get((long)integerArgument2, (byte) -63));
         if (networkSupport007Local2 != null) {
           return networkSupport007Local2;
         }
@@ -195,14 +195,14 @@ final class NetworkSupport012 {
         }
         if (32768 <= integerArgument2) {
           networkSupport007Local2.performAction1042(19423);
-          this.mixedSupport074State0002.performAction0927(networkSupport007Local2, (long)integerArgument2, 125);
+          this.mixedSupport074State0002.put(networkSupport007Local2, (long)integerArgument2, 125);
           if (integerArgument1 < 123) {
             NetworkSupport012.computeInteger1531((byte) 69);
             return networkSupport007Local2;
           }
           return networkSupport007Local2;
         }
-        this.mixedSupport074State0002.performAction0927(networkSupport007Local2, (long)integerArgument2, 125);
+        this.mixedSupport074State0002.put(networkSupport007Local2, (long)integerArgument2, 125);
         if (integerArgument1 >= 123) {
           return networkSupport007Local2;
         }

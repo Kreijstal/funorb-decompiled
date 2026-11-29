@@ -235,7 +235,7 @@ class EditableTextField extends InteractiveComponent {
         this.booleanState0165 = false;
         try {
           this.integerState0719 = integerArgument3;
-          this.callbackContract004State0006 = RenderingSupport001.networkSupport002State0001.callbackContract004State0002;
+          this.callbackContract004State0006 = DelayedOutboundPacket.networkSupport002State0001.callbackContract004State0002;
           this.setText(stringArgument1, (byte) 114, true);
           this.booleanState0164 = true;
           this.longState0043 = MixedSupport062.correctedCurrentTimeMillis(4);

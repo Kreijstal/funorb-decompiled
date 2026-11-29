@@ -128,7 +128,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               uiComponentPart008Local10.addListenerButton(116, GameAssets.stringState0504, (WidgetEventListener) (this));
             }
           } else {
-            uiComponentPart008Local10.addActionButton(GameDomainSupport005.stringState0406, 11, 14);
+            uiComponentPart008Local10.addActionButton(StartupArchiveLoadStep.stringState0406, 11, 14);
             uiComponentPart008Local10.addActionButton(SceneWidgetPart005.stringState0255, 17, byteArgument1 ^ 62);
           }
           if (3 != integerArgument3) {

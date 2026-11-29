@@ -212,7 +212,7 @@ final class NodeHashTableIterator implements Iterator {
                 continue;
               }
               integerLocal14++;
-              integerLocal19 = MixedSupport014.computeInteger0191((byte) -72, (CharSequence) ((Object) stringLocal17));
+              integerLocal19 = StartupArchiveLoadQueue.computeInteger0191((byte) -72, (CharSequence) ((Object) stringLocal17));
               integerLocal13 = integerLocal13 + (integerLocal15 - (integerLocal14 - stringArrayArgument3[integerLocal19].length()));
               continue;
             }
@@ -248,7 +248,7 @@ final class NodeHashTableIterator implements Iterator {
               continue;
             }
             integerLocal23++;
-            integerLocal21 = MixedSupport014.computeInteger0191((byte) 100, (CharSequence) ((Object) stringLocal20));
+            integerLocal21 = StartupArchiveLoadQueue.computeInteger0191((byte) 100, (CharSequence) ((Object) stringLocal20));
             discarded$0 = stringBuilderLocal16.append(stringArgument2.substring(integerLocal18, integerLocal24));
             integerLocal18 = integerLocal23;
             discarded$1 = stringBuilderLocal16.append(stringArrayArgument3[integerLocal21]);
@@ -369,7 +369,7 @@ final class NodeHashTableIterator implements Iterator {
                 continue;
               }
               integerLocal14++;
-              integerLocal19 = MixedSupport014.computeInteger0191((byte) -72, (CharSequence) ((Object) stringLocal17));
+              integerLocal19 = StartupArchiveLoadQueue.computeInteger0191((byte) -72, (CharSequence) ((Object) stringLocal17));
               integerLocal13 = integerLocal13 + (integerLocal15 - (integerLocal14 - stringArrayArgument3[integerLocal19].length()));
               continue;
             }
@@ -405,7 +405,7 @@ final class NodeHashTableIterator implements Iterator {
               continue;
             }
             integerLocal23++;
-            integerLocal21 = MixedSupport014.computeInteger0191((byte) 100, (CharSequence) ((Object) stringLocal20));
+            integerLocal21 = StartupArchiveLoadQueue.computeInteger0191((byte) 100, (CharSequence) ((Object) stringLocal20));
             discarded$0 = stringBuilderLocal16.append(stringArgument2.substring(integerLocal18, integerLocal24));
             integerLocal18 = integerLocal23;
             discarded$1 = stringBuilderLocal16.append(stringArrayArgument3[integerLocal21]);

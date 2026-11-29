@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class GameAssets {
-    static MixedSupport014 mixedSupport014State0001;
+    static StartupArchiveLoadQueue mixedSupport014State0001;
     static String stringState0501;
     static boolean booleanState0176;
     static String stringState0502;
@@ -1452,11 +1452,11 @@ final class GameAssets {
           }
           byteArrayLocal258 = MixedSupport067.computeByteArray0840(-100, "well_done");
           if (null != byteArrayLocal258) {
-            MixedSupport125.stringState0546 = MixedSupport105.computeString1370(byteArrayLocal258, 2);
+            StrongObjectCacheEntry.stringState0546 = MixedSupport105.computeString1370(byteArrayLocal258, 2);
           }
           byteArrayLocal259 = MixedSupport067.computeByteArray0840(-101, "oh_no");
           if (byteArrayLocal259 != null) {
-            MixedSupport014.stringState0070 = MixedSupport105.computeString1370(byteArrayLocal259, 2);
+            StartupArchiveLoadQueue.stringState0070 = MixedSupport105.computeString1370(byteArrayLocal259, 2);
           }
           byteArrayLocal260 = MixedSupport067.computeByteArray0840(-61, "thefinal");
           if (byteArrayLocal260 != null) {
@@ -1468,19 +1468,19 @@ final class GameAssets {
           }
           byteArrayLocal262 = MixedSupport067.computeByteArray0840(-40, "main_menu_ticker,0");
           if (null != byteArrayLocal262) {
-            GameDomainSupport005.stringArrayState0028[0] = MixedSupport105.computeString1370(byteArrayLocal262, 2);
+            StartupArchiveLoadStep.stringArrayState0028[0] = MixedSupport105.computeString1370(byteArrayLocal262, 2);
           }
           byteArrayLocal263 = MixedSupport067.computeByteArray0840(-59, "main_menu_ticker,1");
           if (null != byteArrayLocal263) {
-            GameDomainSupport005.stringArrayState0028[1] = MixedSupport105.computeString1370(byteArrayLocal263, 2);
+            StartupArchiveLoadStep.stringArrayState0028[1] = MixedSupport105.computeString1370(byteArrayLocal263, 2);
           }
           byteArrayLocal264 = MixedSupport067.computeByteArray0840(-34, "main_menu_ticker,2");
           if (null != byteArrayLocal264) {
-            GameDomainSupport005.stringArrayState0028[2] = MixedSupport105.computeString1370(byteArrayLocal264, 2);
+            StartupArchiveLoadStep.stringArrayState0028[2] = MixedSupport105.computeString1370(byteArrayLocal264, 2);
           }
           byteArrayLocal265 = MixedSupport067.computeByteArray0840(-87, "main_menu_ticker,3");
           if (null != byteArrayLocal265) {
-            GameDomainSupport005.stringArrayState0028[3] = MixedSupport105.computeString1370(byteArrayLocal265, 2);
+            StartupArchiveLoadStep.stringArrayState0028[3] = MixedSupport105.computeString1370(byteArrayLocal265, 2);
           }
           byteArrayLocal266 = MixedSupport067.computeByteArray0840(-101, "devquote");
           if (byteArrayLocal266 != null) {

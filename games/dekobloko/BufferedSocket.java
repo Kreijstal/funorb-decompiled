@@ -140,7 +140,7 @@ final class BufferedSocket implements Runnable {
           }
           if (null != this.asyncTaskState0009) {
             while (this.asyncTaskState0009.integerState0510 == 0) {
-              MixedSupport125.sleepMillis(1L, integerArgument1 ^ -128);
+              StrongObjectCacheEntry.sleepMillis(1L, integerArgument1 ^ -128);
             }
             if (1 == this.asyncTaskState0009.integerState0510) {
               try {

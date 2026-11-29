@@ -108,8 +108,8 @@ final class InputAdapter001 implements WidgetRenderer {
         MixedSupport021.asyncTaskState0001 = null;
         MixedSupport053.integerState0273 = integerArgument1;
         EditableTextField.bufferedSocketState0003 = null;
-        int integerLocal2 = MixedSupport014.integerState0099;
-        MixedSupport014.integerState0099 = MixedSupport050.integerState0265;
+        int integerLocal2 = StartupArchiveLoadQueue.integerState0099;
+        StartupArchiveLoadQueue.integerState0099 = MixedSupport050.integerState0265;
         if (51 == integerArgument2) {
           MixedSupport119.networkSupport003State0003.integerState0131 = 2;
           MixedSupport119.networkSupport003State0003.integerState0132 = MixedSupport119.networkSupport003State0003.integerState0132 + 1;

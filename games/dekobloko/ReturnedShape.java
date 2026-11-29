@@ -194,15 +194,15 @@ final class ReturnedShape {
             if (!DualNode.computeBoolean0128((byte) 98, (CharSequence) ((Object) stringLocal2))) {
               MixedSupport107.integerState0683 = 2;
             } else {
-              MixedSupport107.integerState0683 = MixedSupport014.computeInteger0191((byte) -33, (CharSequence) ((Object) stringLocal2));
+              MixedSupport107.integerState0683 = StartupArchiveLoadQueue.computeInteger0191((byte) -33, (CharSequence) ((Object) stringLocal2));
             }
           }
           SceneWidget.integerState0909 = integerArgument3;
           MixedSupport088.integerState0546 = integerArgument5;
           ProgressDialog.integerState0673 = integerArgument2;
-          MixedSupport140.rgbSpriteArrayState0031 = new RgbSprite[args.length];
+          ObjectCacheEntry.rgbSpriteArrayState0031 = new RgbSprite[args.length];
           for (integerLocal1 = 0; integerLocal1 < args.length; integerLocal1++) {
-            MixedSupport140.rgbSpriteArrayState0031[integerLocal1] = new RgbSprite(317, 34);
+            ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal1] = new RgbSprite(317, 34);
           }
           UiComponentPart009.stringArrayState0008 = args;
           return;

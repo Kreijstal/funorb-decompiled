@@ -89,7 +89,7 @@ final class UiComponentPart001 extends InteractiveComponent {
             integerState0034 = -82;
           }
           integerLocal1 = (int)(0.5 + (double)(rawSoundArgument3.integerState0794 * 256) * Math.pow(2.0, (double)integerArgument2 * 0.08333333333333333) / (double)PcmPlayer.integerState0209);
-          SecondaryNodeDequeIterator.pcmStreamMixerState0001.addSampleStream(rawSoundArgument3, integerLocal1, integerArgument5 * GameDomainSupport005.integerState0578, integerArgument4 << 6);
+          SecondaryNodeDequeIterator.pcmStreamMixerState0001.addSampleStream(rawSoundArgument3, integerLocal1, integerArgument5 * StartupArchiveLoadStep.integerState0578, integerArgument4 << 6);
         } catch (RuntimeException runtimeException) {
           throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ai.G(" + integerArgument1 + ',' + integerArgument2 + ',' + (rawSoundArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + integerArgument5 + ')');
         }

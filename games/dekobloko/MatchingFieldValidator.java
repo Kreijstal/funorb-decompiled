@@ -414,9 +414,9 @@ final class MatchingFieldValidator extends TextFieldValidator {
           AccountCreationResultPanel.sceneWidgetState0150.bitmapFontState0020 = MixedSupport038.bitmapFontState0013;
           MenuSelectionInput.sceneWidgetState0111.performAction1768(AccountCreationResultPanel.sceneWidgetState0150, -16834);
           MenuSelectionInput.sceneWidgetState0111.performAction1774(-25);
-          DiagnosticSupport002.sceneWidgetState0057 = new SceneWidget(0L, (SceneWidget) null);
-          DiagnosticSupport002.sceneWidgetState0057.rgbSpriteArrayState0033 = rgbSpriteArrayLocal31;
-          MenuSelectionInput.sceneWidgetState0111.performAction1768(DiagnosticSupport002.sceneWidgetState0057, -16834);
+          ContextualClientException.sceneWidgetState0057 = new SceneWidget(0L, (SceneWidget) null);
+          ContextualClientException.sceneWidgetState0057.rgbSpriteArrayState0033 = rgbSpriteArrayLocal31;
+          MenuSelectionInput.sceneWidgetState0111.performAction1768(ContextualClientException.sceneWidgetState0057, -16834);
           ClientException.sceneWidgetArrayState0001 = new SceneWidget[5];
           MusicTrack.sceneWidgetArrayState0007 = new SceneWidget[5];
           NodeHashTable.sceneWidgetArrayState0004 = new SceneWidget[5];

@@ -31,9 +31,9 @@ final class ByteArrayPoolSupport {
           MatchingFieldValidator.sceneWidgetState0105.performAction1764(-6 + integerLocal2, 0, 3, -6 + RichTextLayout.sceneWidgetState0021.integerState0915, 3);
           integerLocal4 = -5 + MatchingFieldValidator.sceneWidgetState0105.integerState0915;
           MenuSelectionInput.sceneWidgetState0111.performAction1764(2 + (485 + integerArgument5) + integerArgument2, 0, -integerArgument1 + integerLocal4, integerArgument1, 5);
-          AccountCreationResultPanel.sceneWidgetState0150.performAction1764(MenuSelectionInput.sceneWidgetState0111.integerState0896 - (integerArgument5 + DiagnosticSupport002.sceneWidgetState0057.integerState0896), 0, 0, integerArgument1, integerArgument5);
+          AccountCreationResultPanel.sceneWidgetState0150.performAction1764(MenuSelectionInput.sceneWidgetState0111.integerState0896 - (integerArgument5 + ContextualClientException.sceneWidgetState0057.integerState0896), 0, 0, integerArgument1, integerArgument5);
           integerLocal4 = integerLocal4 - (integerArgument1 + 2);
-          DiagnosticSupport002.sceneWidgetState0057.performAction1764(DiagnosticSupport002.sceneWidgetState0057.integerState0896, 0, 0, integerArgument1, integerArgument5 + AccountCreationResultPanel.sceneWidgetState0150.integerState0896);
+          ContextualClientException.sceneWidgetState0057.performAction1764(ContextualClientException.sceneWidgetState0057.integerState0896, 0, 0, integerArgument1, integerArgument5 + AccountCreationResultPanel.sceneWidgetState0150.integerState0896);
           NanoFrameTimer.sceneWidgetPart008State0001.performAction1122(6, 5, integerArgument2, 5, integerLocal4 - 5, 487 + integerArgument5 + integerArgument2, 2);
           if (null != MixedSupport009.uiComponentPart019State0001) {
             MixedSupport009.uiComponentPart019State0001.setBounds(NanoFrameTimer.sceneWidgetPart008State0001.integerState0915, NanoFrameTimer.sceneWidgetPart008State0001.integerState0896, NanoFrameTimer.sceneWidgetPart008State0001.integerState0890, NanoFrameTimer.sceneWidgetPart008State0001.integerState0903, -16555);
@@ -98,11 +98,11 @@ final class ByteArrayPoolSupport {
           return byteArrayLocal7;
         }
         if (integerArgument2 == 5000 &&
-          MixedSupport074.integerState0418 > 0) {
-          integerLocal2 = MixedSupport074.integerState0418 - 1;
-          MixedSupport074.integerState0418 = MixedSupport074.integerState0418 - 1;
+          WeightedObjectCache.integerState0418 > 0) {
+          integerLocal2 = WeightedObjectCache.integerState0418 - 1;
+          WeightedObjectCache.integerState0418 = WeightedObjectCache.integerState0418 - 1;
           byteArrayLocal9 = GameplayControls.byteArrayArrayState0011[integerLocal2];
-          GameplayControls.byteArrayArrayState0011[MixedSupport074.integerState0418] = null;
+          GameplayControls.byteArrayArrayState0011[WeightedObjectCache.integerState0418] = null;
           return byteArrayLocal9;
         }
         if (integerArgument1 != 5) {

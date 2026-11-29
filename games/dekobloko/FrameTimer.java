@@ -92,14 +92,14 @@ abstract class FrameTimer {
         if (integerArgument2 == 4) {
           longLocal1 = this.getDelayMillis(integerArgument2 ^ -22966);
           if (0L < longLocal1) {
-            MixedSupport125.sleepMillis(longLocal1, integerArgument2 ^ -124);
+            StrongObjectCacheEntry.sleepMillis(longLocal1, integerArgument2 ^ -124);
           }
           return this.advanceTicks((byte) 109, longArgument1);
         }
         rawSoundState0011 = (RawSound) null;
         longLocal2 = this.getDelayMillis(integerArgument2 ^ -22966);
         if (0L < longLocal2) {
-          MixedSupport125.sleepMillis(longLocal2, integerArgument2 ^ -124);
+          StrongObjectCacheEntry.sleepMillis(longLocal2, integerArgument2 ^ -124);
         }
         return this.advanceTicks((byte) 109, longArgument1);
     }

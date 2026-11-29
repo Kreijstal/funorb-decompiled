@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class RenderingSupport001 extends HashNode {
+final class DelayedOutboundPacket extends HashNode {
     static SceneWidget sceneWidgetState0004;
     byte[] byteArrayState0003;
     static NetworkSupport002 networkSupport002State0001;
@@ -189,10 +189,10 @@ final class RenderingSupport001 extends HashNode {
     }
 
     final static void performAction0139(byte byteArgument1) {
-        MixedSupport048.sceneWidgetState0041.performAction1764(RenderingSupport004.sceneWidgetState0039.integerState0896 - (!MixedSupport097.booleanState0133 ? 0 : 44 + MixedSupport139.integerState0855), 0, 0, 18, 0);
+        MixedSupport048.sceneWidgetState0041.performAction1764(AbstractSprite.sceneWidgetState0039.integerState0896 - (!MixedSupport097.booleanState0133 ? 0 : 44 + MixedSupport139.integerState0855), 0, 0, 18, 0);
         int integerLocal1 = 44 / ((-28 - byteArgument1) / 43);
-        MixedSupport072.sceneWidgetState0071.performAction1764(MixedSupport139.integerState0855 + 42, 0, 0, 18, -2 + RenderingSupport004.sceneWidgetState0039.integerState0896 - MixedSupport139.integerState0855 - 40);
-        GameDomainSupport002.sceneWidgetPart008State0002.performAction1122(6, 20, MixedSupport139.integerState0855, 0, -20 + RenderingSupport004.sceneWidgetState0039.integerState0915, RenderingSupport004.sceneWidgetState0039.integerState0896, 2);
+        MixedSupport072.sceneWidgetState0071.performAction1764(MixedSupport139.integerState0855 + 42, 0, 0, 18, -2 + AbstractSprite.sceneWidgetState0039.integerState0896 - MixedSupport139.integerState0855 - 40);
+        GameMenuOption.sceneWidgetPart008State0002.performAction1122(6, 20, MixedSupport139.integerState0855, 0, -20 + AbstractSprite.sceneWidgetState0039.integerState0915, AbstractSprite.sceneWidgetState0039.integerState0896, 2);
     }
 
     final static void performAction0138(int integerArgument1, int integerArgument2) {
@@ -213,7 +213,7 @@ final class RenderingSupport001 extends HashNode {
         MixedSupport121.stringArrayState0047 = null;
     }
 
-    RenderingSupport001(long longArgument1, int integerArgument2, byte[] byteArrayArgument3) {
+    DelayedOutboundPacket(long longArgument1, int integerArgument2, byte[] byteArrayArgument3) {
         try {
           this.byteArrayState0003 = byteArrayArgument3;
           this.integerState0063 = integerArgument2;
