@@ -26,15 +26,15 @@ final class SecondaryNodeDequeIterator implements Iterator {
         CommonUiAndMeshRenderingSupport.field_a = true;
     }
 
-    final static void b(int param0) {
+    final static void showAccountActionsPanel(int param0) {
         CachedArchiveSource.field_h.replaceContent(20317, new GuestPlayConfirmationForm());
         if (param0 != 11) {
           ResourceArchive var2 = (ResourceArchive) null;
-          SecondaryNodeDequeIterator.a((String) null, 17, (String) null, (ResourceArchive) null);
+          SecondaryNodeDequeIterator.loadNamedSpriteFrames((String) null, 17, (String) null, (ResourceArchive) null);
         }
     }
 
-    final static Sprite[] a(String param0, int param1, String param2, ResourceArchive param3) {
+    final static Sprite[] loadNamedSpriteFrames(String param0, int param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -92,7 +92,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return this.field_e.sentinel != this.field_i;
     }
 
-    public static void d(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_d = null;
         field_g = null;
         field_c = null;
@@ -102,7 +102,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         }
     }
 
-    final static String c(int param0) {
+    final static String getAccountIdentifierWithFallback(int param0) {
         String var1 = "";
         if (null != EmailValidationAndDialogState.field_c) {
           var1 = EmailValidationAndDialogState.field_c.getAccountIdentifier(190);

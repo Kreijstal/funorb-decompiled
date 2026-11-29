@@ -552,7 +552,7 @@ class UiWidget extends IntrusiveNode {
         }
         String var5 = MeshVertexData.a(-110);
         if (var5 != null) {
-          ArchiveNetworkClient.field_j.b(Windows1252AndPowerupState.field_a, -128, var5, ArchiveProvider.field_c);
+          ArchiveNetworkClient.field_j.drawTooltip(Windows1252AndPowerupState.field_a, -128, var5, ArchiveProvider.field_c);
         }
     }
 

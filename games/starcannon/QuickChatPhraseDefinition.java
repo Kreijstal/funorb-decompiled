@@ -10,7 +10,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
     private int[][] field_n;
     private int[] field_r;
 
-    final static String g(int param0) {
+    final static String getCurrentLoginIdentifier(int param0) {
         int var1 = 31 % ((param0 - 57) / 43);
         if (MenuScreen.field_a == DualLinkNode.field_k) {
           return MenuScreen.field_c;
@@ -75,7 +75,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         }
     }
 
-    private final void a(PacketBuffer param0, int param1, byte param2) {
+    private final void decodePhraseField(PacketBuffer param0, int param1, byte param2) {
         int[] array$0 = null;
         int var9 = 0;
         RuntimeException stackIn_20_0 = null;
@@ -138,7 +138,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         }
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void decode(PacketBuffer param0, int param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -151,7 +151,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           while (true) {
             var3_int = param0.readUnsignedByte(7909);
             if (var3_int != 0) {
-              this.a(param0, var3_int, (byte) 99);
+              this.decodePhraseField(param0, var3_int, (byte) 99);
               continue;
             }
             break;
@@ -174,7 +174,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         }
     }
 
-    final void d(int param0) {
+    final void markLinkedPhrasesAsExtended(int param0) {
         int var2 = 0;
         int var3 = StarCannon.field_A;
         if (null != this.field_s) {
@@ -183,11 +183,11 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           }
         }
         if (param0 > -33) {
-          this.e(-31);
+          this.formatPhrasePreview(-31);
         }
     }
 
-    final String e(int param0) {
+    final String formatPhrasePreview(int param0) {
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
         int var4 = StarCannon.field_A;
@@ -210,11 +210,11 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         return var7.toString();
     }
 
-    public static void f(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_q = null;
         field_p = null;
         if (param0 > -32) {
-          QuickChatPhraseDefinition.g(-95);
+          QuickChatPhraseDefinition.getCurrentLoginIdentifier(-95);
         }
     }
 

@@ -98,7 +98,7 @@ final class ChatRecordAndNameSuggestionText {
           if (param0 != 10) {
             return;
           }
-          while (LoginIdentifier.a(0)) {
+          while (LoginIdentifier.isFirstReflectionCheckReady(0)) {
             var1.writeCipheredByte((byte) 84, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
@@ -234,7 +234,7 @@ final class ChatRecordAndNameSuggestionText {
                 break;
               }
               var8_ref_String = param0.substring(var7_int + 2, var6);
-              if (!IntrusiveDequeIterator.a(6, (CharSequence) ((Object) var8_ref_String))) {
+              if (!IntrusiveDequeIterator.isDecimalInteger(6, (CharSequence) ((Object) var8_ref_String))) {
                 continue;
               }
               if (var3_int <= var6) {
@@ -267,7 +267,7 @@ final class ChatRecordAndNameSuggestionText {
               break;
             }
             var10 = param0.substring(2 + var9Lifetime1, var6Lifetime1);
-            if (!IntrusiveDequeIterator.a(6, (CharSequence) ((Object) var10))) {
+            if (!IntrusiveDequeIterator.isDecimalInteger(6, (CharSequence) ((Object) var10))) {
               continue;
             }
             if (var6Lifetime1 >= var3_int) {

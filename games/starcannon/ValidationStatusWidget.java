@@ -11,7 +11,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     static Sprite[] field_I;
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, MeshVertexData.b((byte) -127));
+        super(param1, MeshVertexData.getDefaultTextWidgetRenderer((byte) -127));
         try {
           this.field_M = param1;
           this.field_O = param0;

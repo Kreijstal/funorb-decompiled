@@ -7,7 +7,7 @@ final class MediumDifficultyPromptAndScratchBuffer {
 
     final static void a(boolean param0, int param1) {
         int var2 = -122 % ((param1 - 1) / 51);
-        NodeHashTableWithCursor.a(param0, true, (byte) 124);
+        NodeHashTableWithCursor.drawLoadingOverlay(param0, true, (byte) 124);
     }
 
     public static void clearDifficultyPromptSupport(boolean param0) {

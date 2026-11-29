@@ -9,7 +9,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     static int field_q;
     private BufferedSocket field_r;
 
-    final static MeshVertexData a(BitPacketBuffer param0, int param1) {
+    final static MeshVertexData decodeMeshVertexData(BitPacketBuffer param0, int param1) {
         int stackIn_31_0 = 0;
         int stackIn_31_1 = 0;
         MeshVertexData stackIn_38_0 = null;
@@ -32,7 +32,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             throw new IllegalStateException("" + var2_int);
           }
           if (param1 < 85) {
-            SocketArchiveNetworkClient.h((byte) 12);
+            SocketArchiveNetworkClient.clearStaticReferences((byte) 12);
           }
           var3 = UsernameLoginCredentials.a(-2, param0) ? 1 : 0;
           var4 = UsernameLoginCredentials.a(-2, param0) ? 1 : 0;
@@ -124,7 +124,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             }
             try {
               if (param0 != -100) {
-                SocketArchiveNetworkClient.a(0, false, (MeshVertexData) null, -73, 33);
+                SocketArchiveNetworkClient.bucketVisibleMeshFacesByDepth(0, false, (MeshVertexData) null, -73, 33);
               }
               this.field_g.position = 0;
               stackIn_9_0 = this.field_g;
@@ -333,7 +333,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    public static void h(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -349,7 +349,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static void a(int param0, boolean param1, MeshVertexData param2, int param3, int param4) {
+    final static void bucketVisibleMeshFacesByDepth(int param0, boolean param1, MeshVertexData param2, int param3, int param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_14_0 = false;
         int stackIn_30_0 = 0;
@@ -390,7 +390,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         try {
           var5_int = BufferedRandomAccessFile.bitLength(3 * (-param0 + param4), (byte) 41);
           if (param3 != -6787) {
-            SocketArchiveNetworkClient.a((BitPacketBuffer) null, -87);
+            SocketArchiveNetworkClient.decodeMeshVertexData((BitPacketBuffer) null, -87);
           }
           var6 = 3 * param0;
           var7 = var5_int - 10;
@@ -877,7 +877,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     public SocketArchiveNetworkClient() {
     }
 
-    final static String a(String param0, int param1) {
+    final static String reverseString(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         char[] var3 = null;

@@ -16,7 +16,7 @@ abstract class SpriteState extends DualLinkNode {
     int field_v;
     static int[] field_r;
 
-    public static void d(byte param0) {
+    public static void clearSpriteStateReferences(byte param0) {
         field_z = null;
         field_r = null;
         field_s = null;
@@ -30,7 +30,7 @@ abstract class SpriteState extends DualLinkNode {
         field_n = null;
     }
 
-    private final void a(int param0, int param1, int param2, byte param3, int param4) {
+    private final void drawTransformedAboutCenter(int param0, int param1, int param2, byte param3, int param4) {
         int var6 = 0;
         int var7 = 0;
         int var6Lifetime1;
@@ -59,13 +59,13 @@ abstract class SpriteState extends DualLinkNode {
         return BrowserCookieAndGameResources.field_c;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void drawScaledAndRotatedAt(int param0, int param1, int param2, int param3, int param4) {
         if (param2 <= -108) {
-          this.a(param4 << 5, param1 << 8, param0, (byte) 23, param3);
+          this.drawTransformedAboutCenter(param4 << 5, param1 << 8, param0, (byte) 23, param3);
           return;
         }
         this.field_w = -67;
-        this.a(param4 << 5, param1 << 8, param0, (byte) 23, param3);
+        this.drawTransformedAboutCenter(param4 << 5, param1 << 8, param0, (byte) 23, param3);
     }
 
     abstract void drawRotatedAboutNearest(int param0, int param1, int param2, int param3, int param4, int param5);

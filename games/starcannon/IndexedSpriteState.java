@@ -15,7 +15,7 @@ abstract class IndexedSpriteState {
     static String field_a;
     static long field_j;
 
-    final static void a(boolean param0, String param1, String param2, int param3) {
+    final static void setCredentialsAndStartLogin(boolean param0, String param1, String param2, int param3) {
         try {
           if (param3 != 150) {
             IndexedSpriteState.a(-9, -29);
@@ -36,11 +36,11 @@ abstract class IndexedSpriteState {
           return;
         }
         String var3 = (String) null;
-        IndexedSpriteState.a(false, (String) null, (String) null, 49);
+        IndexedSpriteState.setCredentialsAndStartLogin(false, (String) null, (String) null, 49);
         ImageProducerRasterBuffer.a((byte) -78);
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_l = null;
         field_c = null;
         if (param0 <= -83) {
@@ -49,7 +49,7 @@ abstract class IndexedSpriteState {
           return;
         }
         String var2 = (String) null;
-        IndexedSpriteState.a(false, (String) null, (String) null, -118);
+        IndexedSpriteState.setCredentialsAndStartLogin(false, (String) null, (String) null, -118);
         field_i = null;
         field_a = null;
     }
@@ -69,7 +69,7 @@ abstract class IndexedSpriteState {
 
     abstract void drawAlpha(int param0, int param1, int param2);
 
-    final static int a(boolean param0, CharSequence param1) {
+    final static int hashCp1252Text(boolean param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

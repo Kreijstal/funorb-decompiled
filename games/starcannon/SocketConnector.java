@@ -11,7 +11,7 @@ abstract class SocketConnector {
 
     abstract java.net.Socket openSocket(byte param0) throws IOException;
 
-    final static void a(int param0, int param1, PacketBuffer param2, int param3, int param4) {
+    final static void writeClientVersionHeader(int param0, int param1, PacketBuffer param2, int param3, int param4) {
         PacketBuffer var6 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -25,7 +25,7 @@ abstract class SocketConnector {
           param2.writeShort(param0, -306);
           if (param1 != 32) {
             var6 = (PacketBuffer) null;
-            SocketConnector.a(-101, 110, (PacketBuffer) null, -119, 60);
+            SocketConnector.writeClientVersionHeader(-101, 110, (PacketBuffer) null, -119, 60);
             param2.writeByte(param4, -61);
           } else {
             param2.writeByte(param4, -61);
@@ -45,7 +45,7 @@ abstract class SocketConnector {
         }
     }
 
-    final static String a(int param0) {
+    final static String formatIncomingPacketDiagnostic(int param0) {
         String var1;
         int var2;
         int var3;
@@ -105,7 +105,7 @@ abstract class SocketConnector {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1) {
-            SocketConnector.b(71);
+            SocketConnector.clearSocketConnectorReferences(71);
           }
           if (param0.equals("B")) {
             stackIn_5_0 = Byte.TYPE;
@@ -162,7 +162,7 @@ abstract class SocketConnector {
         return new java.net.Socket(this.field_c, this.field_d);
     }
 
-    final static CoverageBitmapFont a(int param0, byte[] param1) {
+    final static CoverageBitmapFont createBitmapFontFromDecodedGlyphs(int param0, byte[] param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;
@@ -199,10 +199,10 @@ abstract class SocketConnector {
         }
     }
 
-    final static WidgetThemeAndAccountAlphabet c(int param0) {
+    final static WidgetThemeAndAccountAlphabet getSharedWidgetTheme(int param0) {
         if (LoginCredentialType.field_i == null) {
           LoginCredentialType.field_i = new WidgetThemeAndAccountAlphabet();
-          LoginCredentialType.field_i.a((byte) 123, LogoMeshAndSoftwareDrawing.field_c);
+          LoginCredentialType.field_i.initializeDefaultWidgetTheme((byte) 123, LogoMeshAndSoftwareDrawing.field_c);
           LoginCredentialType.field_i.field_u = 0;
           LoginCredentialType.field_i.field_m = 4;
           LoginCredentialType.field_i.field_h = 7697781;
@@ -222,10 +222,10 @@ abstract class SocketConnector {
         return (WidgetThemeAndAccountAlphabet) null;
     }
 
-    public static void b(int param0) {
+    public static void clearSocketConnectorReferences(int param0) {
         field_b = null;
         if (param0 != 12) {
-          SocketConnector.a(75);
+          SocketConnector.formatIncomingPacketDiagnostic(75);
         }
     }
 

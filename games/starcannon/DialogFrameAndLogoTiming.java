@@ -52,14 +52,14 @@ final class DialogFrameAndLogoTiming {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          DelayedPcmStream.field_o = SecondaryNodeDequeIterator.a("frame_top", 112, "commonui", param3);
-          ArchiveProvider.field_e = SecondaryNodeDequeIterator.a("frame_bottom", 122, "commonui", param3);
+          DelayedPcmStream.field_o = SecondaryNodeDequeIterator.loadNamedSpriteFrames("frame_top", 112, "commonui", param3);
+          ArchiveProvider.field_e = SecondaryNodeDequeIterator.loadNamedSpriteFrames("frame_bottom", 122, "commonui", param3);
           DisplayMode.field_g = DequeWidgetContainer.a("commonui", 63, "jagex_logo_grey", param3);
-          CachedArchiveSource.field_r = SecondaryNodeDequeIterator.a("button", 94, "commonui", param3);
+          CachedArchiveSource.field_r = SecondaryNodeDequeIterator.loadNamedSpriteFrames("button", 94, "commonui", param3);
           FrameTimer.field_g = PendingAchievementSubmission.loadRgbSpriteFramesByName(-990, "commonui", param3, "validation");
-          LogoMeshAndSoftwareDrawing.field_b = (BitmapFont) ((Object) NodeHashTableWithCursor.a(param3, "commonui", true, "arezzo12", param1));
-          LogoMeshAndSoftwareDrawing.field_c = (BitmapFont) ((Object) NodeHashTableWithCursor.a(param3, "commonui", true, "arezzo14", param1));
-          AwtRasterBuffer.field_a = (BitmapFont) ((Object) NodeHashTableWithCursor.a(param3, "commonui", true, "arezzo14bold", param1));
+          LogoMeshAndSoftwareDrawing.field_b = (BitmapFont) ((Object) NodeHashTableWithCursor.loadNamedBitmapFont(param3, "commonui", true, "arezzo12", param1));
+          LogoMeshAndSoftwareDrawing.field_c = (BitmapFont) ((Object) NodeHashTableWithCursor.loadNamedBitmapFont(param3, "commonui", true, "arezzo14", param1));
+          AwtRasterBuffer.field_a = (BitmapFont) ((Object) NodeHashTableWithCursor.loadNamedBitmapFont(param3, "commonui", true, "arezzo14bold", param1));
           var18 = new Sprite(param0.getFileByName("button.gif", (byte) -95, ""), (java.awt.Component) ((Object) DialogMessagePane.field_E));
           PowerupType.a(param3, "commonui", "dropdown", false);
           var5 = IndexedSpriteLoadingAndMenuGraphics.loadIndexedSpriteFramesByName(param3, "screen_options", "commonui", false);

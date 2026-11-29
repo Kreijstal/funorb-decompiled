@@ -146,7 +146,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (var2 == null) {
             return null;
           }
-          var3 = (ContactListEntry) (StartupAndTriangleRenderingSupport.field_d.a((long)var2.hashCode(), 26));
+          var3 = (ContactListEntry) (StartupAndTriangleRenderingSupport.field_d.getFirstNodeWithMatchingKey((long)var2.hashCode(), 26));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_kb);
             var4 = CheckBoxRenderer.a(108, var7);

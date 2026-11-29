@@ -12,7 +12,7 @@ final class LoginIdentifier {
     static String field_f;
     static Sprite[] field_a;
 
-    final static boolean a(int param0) {
+    final static boolean isFirstReflectionCheckReady(int param0) {
         int var2 = 0;
         ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
@@ -45,7 +45,7 @@ final class LoginIdentifier {
     final static void a(boolean param0, int param1) {
         IntrusiveDequeIterator.a(false, param0, param1 ^ 2);
         if (param1 != 0) {
-          LoginIdentifier.a(-10);
+          LoginIdentifier.isFirstReflectionCheckReady(-10);
         }
     }
 
@@ -59,7 +59,7 @@ final class LoginIdentifier {
     final static byte encodeCp1252Character(int param0, char param1) {
         int var2;
         if (param0 > -126) {
-          LoginIdentifier.a(100);
+          LoginIdentifier.isFirstReflectionCheckReady(100);
         }
         {
           if ((param1 <= 0 ||
@@ -141,7 +141,7 @@ final class LoginIdentifier {
         field_g = null;
     }
 
-    final String b(int param0) {
+    final String getIdentifier(int param0) {
         int var2 = 41 / ((59 - param0) / 58);
         return this.field_i;
     }
@@ -178,7 +178,7 @@ final class LoginIdentifier {
         }
     }
 
-    final static void a(String param0, int param1, float param2) {
+    final static void setLoadingProgress(String param0, int param1, float param2) {
         if (param1 != -13923) {
           return;
         }

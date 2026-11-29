@@ -316,7 +316,7 @@ final class AccountServiceResult {
     }
 
     final static LoginIdentifier b(int param0) {
-        String var1 = QuickChatPhraseDefinition.g(param0 ^ -1006262947);
+        String var1 = QuickChatPhraseDefinition.getCurrentLoginIdentifier(param0 ^ -1006262947);
         if (param0 != -1006263007) {
           field_h = -54;
         }
@@ -324,7 +324,7 @@ final class AccountServiceResult {
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
-        return new LoginIdentifier(QuickChatPhraseDefinition.g(119), AchievementUnlockNotice.d(-15200));
+        return new LoginIdentifier(QuickChatPhraseDefinition.getCurrentLoginIdentifier(119), AchievementUnlockNotice.d(-15200));
     }
 
     public static void clearStaticReferences(int param0) {

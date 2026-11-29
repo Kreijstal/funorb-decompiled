@@ -109,7 +109,7 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
           if (var7 == null) {
             DialogFrameAndLogoTiming.field_c = 2;
           } else {
-            if (IntrusiveDequeIterator.a(6, (CharSequence) ((Object) var7))) {
+            if (IntrusiveDequeIterator.isDecimalInteger(6, (CharSequence) ((Object) var7))) {
               DialogFrameAndLogoTiming.field_c = AccountFeedbackMessages.a((CharSequence) ((Object) var7), 10);
             } else {
               DialogFrameAndLogoTiming.field_c = 2;
@@ -202,7 +202,7 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
               decompiledFrameRemainder0 = false;
             }
             else {
-              ClientErrorReportingAndSignupText.a((Throwable) null, "LR1: " + SocketConnector.a(59), (byte) 85);
+              ClientErrorReportingAndSignupText.a((Throwable) null, "LR1: " + SocketConnector.formatIncomingPacketDiagnostic(59), (byte) 85);
               SignupAndLowGraphicsResources.a((byte) 27);
             }
           }

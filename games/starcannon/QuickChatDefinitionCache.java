@@ -40,12 +40,12 @@ final class QuickChatDefinitionCache {
         }
         var3Lifetime1 = new QuickChatPhraseDefinition();
         if (var4 != null) {
-          var3Lifetime1.a(new PacketBuffer(var4), 125);
+          var3Lifetime1.decode(new PacketBuffer(var4), 125);
         }
         if (param0 >= 32768) {
-          var3Lifetime1.d(-73);
+          var3Lifetime1.markLinkedPhrasesAsExtended(-73);
         }
-        this.field_f.a(var3Lifetime1, 1, (long)param0);
+        this.field_f.put(var3Lifetime1, 1, (long)param0);
         return var3Lifetime1;
     }
 

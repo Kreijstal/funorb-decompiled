@@ -280,7 +280,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_43_4 = 0;
               }
-              MeshVertexData.a(stackIn_42_0, stackIn_42_1, stackIn_42_2, stackIn_42_3, stackIn_43_4);
+              MeshVertexData.populateTextCharacterOffsets(stackIn_42_0, stackIn_42_1, stackIn_42_2, stackIn_42_3, stackIn_43_4);
             }
             this.field_d[var12Lifetime1] = var14;
             var11 = var11 + param6;
@@ -337,7 +337,7 @@ final class RichTextLayout extends TextLayout {
           var9 = var8;
           var9.field_d[0] = param1 - param4.stringWidth(param0);
           var9.field_d[param0.length()] = param1;
-          MeshVertexData.a(var9, param4, 3853, param0, 0);
+          MeshVertexData.populateTextCharacterOffsets(var9, param4, 3853, param0, 0);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "se.R(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -368,7 +368,7 @@ final class RichTextLayout extends TextLayout {
           if (param2 != 466572161) {
             field_u = 97;
           }
-          MeshVertexData.a(var8, param0, 3853, param1, 0);
+          MeshVertexData.populateTextCharacterOffsets(var8, param0, 3853, param1, 0);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "se.P(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
@@ -400,7 +400,7 @@ final class RichTextLayout extends TextLayout {
           var8 = var7;
           var7.field_d[0] = param1;
           var8.field_d[param3.length()] = param4.stringWidth(param3) + param1;
-          MeshVertexData.a(var8, param4, 3853, param3, 0);
+          MeshVertexData.populateTextCharacterOffsets(var8, param4, 3853, param3, 0);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "se.S(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

@@ -34,7 +34,7 @@ final class SpriteBackedWidgetStyle {
         }
     }
 
-    final SpriteBackedWidgetStyle a(int param0, int param1) {
+    final SpriteBackedWidgetStyle setContentVerticalOffset(int param0, int param1) {
         if (param0 != 256) {
           this.field_d = (Sprite) null;
           this.field_j = param1;
@@ -44,7 +44,7 @@ final class SpriteBackedWidgetStyle {
         return this;
     }
 
-    final void a(SpriteBackedWidgetStyle param0, int param1, int param2, UiWidget param3, int param4, StatefulWidgetTheme param5) {
+    final void applyStyleOverrides(SpriteBackedWidgetStyle param0, int param1, int param2, UiWidget param3, int param4, StatefulWidgetTheme param5) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -59,8 +59,8 @@ final class SpriteBackedWidgetStyle {
             SpriteBackedWidgetStyle.clearStaticReferences(111);
           }
           if (this.field_m) {
-            param0.a(param1, 21, param2, param5, param3);
-            param0.a(30644);
+            param0.drawWidgetAppearance(param1, 21, param2, param5, param3);
+            param0.resetStyleDefaults(30644);
           }
           if (this.field_a >= -1) {
             param0.field_a = this.field_a;
@@ -115,7 +115,7 @@ final class SpriteBackedWidgetStyle {
         this.field_l = param1;
         if (param0 > -77) {
           Sprite[] var4 = (Sprite[]) null;
-          this.a((Sprite[]) null, (byte) -15);
+          this.setFrameSprites((Sprite[]) null, (byte) -15);
           return this;
         }
         return this;
@@ -129,17 +129,17 @@ final class SpriteBackedWidgetStyle {
         return this;
     }
 
-    final SpriteBackedWidgetStyle a(int param0, boolean param1) {
+    final SpriteBackedWidgetStyle setFlushBeforeApply(int param0, boolean param1) {
         if (param0 <= -29) {
           this.field_m = param1 ? true : false;
           return this;
         }
-        this.a(52, true);
+        this.setFlushBeforeApply(52, true);
         this.field_m = param1 ? true : false;
         return this;
     }
 
-    final void a(int param0, int param1, int param2, StatefulWidgetTheme param3, UiWidget param4) {
+    final void drawWidgetAppearance(int param0, int param1, int param2, StatefulWidgetTheme param3, UiWidget param4) {
         BitmapFont stackIn_18_0 = null;
         String stackIn_18_1 = null;
         int stackIn_19_2 = 0;
@@ -162,7 +162,7 @@ final class SpriteBackedWidgetStyle {
         RuntimeException var6_ref = null;
         int var7 = 0;
         try {
-          IntrusiveDequeIterator.a(param4.field_f, this.field_c, (byte) 86, param4.field_s + param0, param4.field_i, param4.field_j + param2);
+          IntrusiveDequeIterator.drawNineSliceFrame(param4.field_f, this.field_c, (byte) 86, param4.field_s + param0, param4.field_i, param4.field_j + param2);
           if (null != this.field_d) {
             var6_int = param0 + param4.field_s + this.field_h;
             if (param3.field_h == 1) {
@@ -233,7 +233,7 @@ final class SpriteBackedWidgetStyle {
         }
     }
 
-    final SpriteBackedWidgetStyle a(Sprite[] param0, byte param1) {
+    final SpriteBackedWidgetStyle setFrameSprites(Sprite[] param0, byte param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -278,7 +278,7 @@ final class SpriteBackedWidgetStyle {
         field_e = null;
     }
 
-    final void a(int param0) {
+    final void resetStyleDefaults(int param0) {
         this.field_l = -1;
         this.field_h = 0;
         this.field_a = 0;
@@ -289,7 +289,7 @@ final class SpriteBackedWidgetStyle {
           this.field_b = 256;
           return;
         }
-        this.a(8, true);
+        this.setFlushBeforeApply(8, true);
         this.field_j = 0;
         this.field_d = null;
         this.field_c = null;

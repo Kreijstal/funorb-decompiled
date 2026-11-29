@@ -17,7 +17,7 @@ final class WeightedObjectCache {
         return 1;
     }
 
-    final void a(Object param0, int param1, long param2) {
+    final void put(Object param0, int param1, long param2) {
         try {
           this.putWeightedValue((byte) 121, param0, param2, param1);
         } catch (RuntimeException runtimeException) {
@@ -53,7 +53,7 @@ final class WeightedObjectCache {
         return null;
     }
 
-    final static void a(int param0) {
+    final static void persistSessionSeedBytes(int param0) {
         try {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;
@@ -84,7 +84,7 @@ final class WeightedObjectCache {
           if (this.field_c < param3) {
             throw new IllegalStateException();
           }
-          this.b(param2, -31649);
+          this.removeByKey(param2, -31649);
           if (param0 < 113) {
             this.field_c = 73;
           }
@@ -106,7 +106,7 @@ final class WeightedObjectCache {
         throw new Error();
     }
 
-    private final void b(long param0, int param1) {
+    private final void removeByKey(long param0, int param1) {
         WeightedCacheEntry var4 = (WeightedCacheEntry) (this.field_b.get(param0, 1));
         if (param1 == -31649) {
           this.removeEntry((byte) 23, var4);
@@ -147,10 +147,10 @@ final class WeightedObjectCache {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_a = null;
         if (param0 <= 82) {
-          WeightedObjectCache.a(87);
+          WeightedObjectCache.persistSessionSeedBytes(87);
         }
     }
 

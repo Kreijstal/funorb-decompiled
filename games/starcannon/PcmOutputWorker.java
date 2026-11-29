@@ -77,7 +77,7 @@ final class PcmOutputWorker implements Runnable {
             if (KeyboardInput.field_a == 2) {
               AccountCreationResultPanel.field_sb = new BufferedSocket((java.net.Socket) (AccountTextComparisonAndLayout.field_d.result), DirectByteStorage.field_f);
               var2 = new PacketBuffer(13);
-              SocketConnector.a(LoginAccountCreationResources.field_b, 32, var2, ResizableModalDialog.field_M, ContactListEntry.field_fb);
+              SocketConnector.writeClientVersionHeader(LoginAccountCreationResources.field_b, 32, var2, ResizableModalDialog.field_M, ContactListEntry.field_fb);
               var2.writeByte(15, -122);
               var2.writeInt((byte) -113, PowerOrbAndMembershipResources.field_e);
               AccountCreationResultPanel.field_sb.enqueueWrite(0, var2.payload, (byte) 87, 13);

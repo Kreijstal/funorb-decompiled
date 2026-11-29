@@ -383,7 +383,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               if (this.field_F == param0) {
                 if (!this.field_z) {
                   if (this.field_A) {
-                    SecondaryNodeDequeIterator.b(11);
+                    SecondaryNodeDequeIterator.showAccountActionsPanel(11);
                   } else {
                     DequeWidgetContainer.e(-59);
                   }

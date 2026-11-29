@@ -24,7 +24,7 @@ final class WidgetThemeAndAccountAlphabet {
     int field_m;
     int field_h;
 
-    private final void a(int param0, int param1, String param2, int param3) {
+    private final void drawWrappedTooltip(int param0, int param1, String param2, int param3) {
         RuntimeException stackIn_29_0 = null;
         StringBuilder stackIn_29_1 = null;
         String stackIn_30_2 = null;
@@ -110,7 +110,7 @@ final class WidgetThemeAndAccountAlphabet {
         SoftwareRasterizer.fillRectangleAlpha(param4, param2, param3, param5, param1, param0);
     }
 
-    private final void a(int param0, boolean param1, String param2, int param3) {
+    private final void drawSingleLineTooltip(int param0, boolean param1, String param2, int param3) {
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;
@@ -137,7 +137,7 @@ final class WidgetThemeAndAccountAlphabet {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, boolean param5) {
+    final void drawWidgetLine(int param0, int param1, int param2, int param3, int param4, boolean param5) {
         if (param5) {
           this.field_f = false;
         }
@@ -153,7 +153,7 @@ final class WidgetThemeAndAccountAlphabet {
         field_i = null;
     }
 
-    final void b(int param0, int param1, String param2, int param3) {
+    final void drawTooltip(int param0, int param1, String param2, int param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -161,9 +161,9 @@ final class WidgetThemeAndAccountAlphabet {
         RuntimeException var5 = null;
         try {
           if (this.field_f) {
-            this.a(-2, param0, param2, param3);
+            this.drawWrappedTooltip(-2, param0, param2, param3);
           } else {
-            this.a(param3, true, param2, param0);
+            this.drawSingleLineTooltip(param3, true, param2, param0);
           }
           if (param1 > -20) {
             this.field_a = 81;
@@ -183,7 +183,7 @@ final class WidgetThemeAndAccountAlphabet {
         }
     }
 
-    final void a(byte param0, BitmapFont param1) {
+    final void initializeDefaultWidgetTheme(byte param0, BitmapFont param1) {
         DefaultTextWidgetRenderer var18 = null;
         StatefulWidgetTheme var4 = null;
         Sprite[] var5 = null;
@@ -218,7 +218,7 @@ final class WidgetThemeAndAccountAlphabet {
           this.field_s = 5592405;
           if (param0 < 102) {
             String var16 = (String) null;
-            this.a(-47, -18, (String) null, 92);
+            this.drawWrappedTooltip(-47, -18, (String) null, 92);
           }
           this.field_u = 3;
           this.field_h = 15658734;
@@ -227,9 +227,9 @@ final class WidgetThemeAndAccountAlphabet {
           this.field_l = param1;
           this.field_b = -1;
           this.field_r = 3;
-          var4.a(0, (byte) -76).c(15658734, 2).a(RadialSelectorWidget.b(10066329, 22396, 7829367, 8947848), (byte) -74);
-          var4.a(1, (byte) -76).a(RadialSelectorWidget.b(10066329, 22396, 13421772, 11184810), (byte) -74);
-          var4.a(3, (byte) -76).a(RadialSelectorWidget.b(7829367, 22396, 10066329, 8947848), (byte) -74).setTextLeftInset(1, -86).a(256, 1);
+          var4.createStateStyle(0, (byte) -76).c(15658734, 2).setFrameSprites(RadialSelectorWidget.b(10066329, 22396, 7829367, 8947848), (byte) -74);
+          var4.createStateStyle(1, (byte) -76).setFrameSprites(RadialSelectorWidget.b(10066329, 22396, 13421772, 11184810), (byte) -74);
+          var4.createStateStyle(3, (byte) -76).setFrameSprites(RadialSelectorWidget.b(7829367, 22396, 10066329, 8947848), (byte) -74).setTextLeftInset(1, -86).setContentVerticalOffset(256, 1);
           var5 = new Sprite[9];
           var17 = new ArgbSprite(32, 32);
           var19 = var17;
@@ -237,22 +237,22 @@ final class WidgetThemeAndAccountAlphabet {
             var17.field_B[var7_int] = 1077952576;
           }
           var5[4] = (Sprite) ((Object) var19);
-          var4.a(4, (byte) -76).a(-38, true).a(var5, (byte) -74);
-          var4.a(5, (byte) -76).a(RichTextWidget.b(0, -25343, 0, 0, 65793), (byte) -74).a(-52, true).c(-1, 2);
+          var4.createStateStyle(4, (byte) -76).setFlushBeforeApply(-38, true).setFrameSprites(var5, (byte) -74);
+          var4.createStateStyle(5, (byte) -76).setFrameSprites(RichTextWidget.b(0, -25343, 0, 0, 65793), (byte) -74).setFlushBeforeApply(-52, true).c(-1, 2);
           this.field_d = (WidgetRenderer) ((Object) var4);
           var6 = new StatefulWidgetTheme(var4, true);
           var6.field_h = 0;
           var7 = new StatefulWidgetTheme(var4, true);
           var7.field_h = 0;
-          var7.a((byte) 68, HighscoreAndBackdropResources.a(4477, 8947848));
-          var7.a(1, (byte) -76).a(HighscoreAndBackdropResources.a(4477, 11184810), (byte) -74).c(2236962, 2);
+          var7.setSharedFrameSprites((byte) 68, HighscoreAndBackdropResources.a(4477, 8947848));
+          var7.createStateStyle(1, (byte) -76).setFrameSprites(HighscoreAndBackdropResources.a(4477, 11184810), (byte) -74).c(2236962, 2);
           this.field_p = (WidgetRenderer) ((Object) new CheckBoxRenderer(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new RotarySelectorRenderer(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new SliderTrackRenderer(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetTheme();
           var18.copyStyleTo(-121, var8);
-          var8.a(0, (byte) -76).a(RadialSelectorWidget.b(7829367, 22396, 10066329, 15658734), (byte) -74).c(1118481, 2).a((byte) -104, -1);
-          var8.a(4, (byte) -76).a(-120, true).a(var5, (byte) -74);
+          var8.createStateStyle(0, (byte) -76).setFrameSprites(RadialSelectorWidget.b(7829367, 22396, 10066329, 15658734), (byte) -74).c(1118481, 2).a((byte) -104, -1);
+          var8.createStateStyle(4, (byte) -76).setFlushBeforeApply(-120, true).setFrameSprites(var5, (byte) -74);
           this.field_c = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];
           var10 = new Sprite[9];
@@ -263,8 +263,8 @@ final class WidgetThemeAndAccountAlphabet {
           var10[4].field_B = new int[]{6710886, 7829367};
           var11 = new StatefulWidgetTheme();
           var12 = new StatefulWidgetTheme();
-          var11.a(4, 0, var9);
-          var12.a(4, 0, var10);
+          var11.setStateFrameSprites(4, 0, var9);
+          var12.setStateFrameSprites(4, 0, var10);
           var13 = new Sprite(7, 4);
           var13.field_B = new int[]{8947848, 8947848, 8947848, 13421772, 8947848, 8947848, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772};
           var14 = new StatefulWidgetTheme(var4, true);

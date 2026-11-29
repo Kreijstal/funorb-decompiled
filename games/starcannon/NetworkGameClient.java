@@ -244,14 +244,14 @@ abstract class NetworkGameClient extends GameApplet {
                                 InheritableWidgetStyle.f(0);
                                 return;
                               }
-                              ClientErrorReportingAndSignupText.a((Throwable) null, "MGS1: " + SocketConnector.a(46), (byte) 108);
+                              ClientErrorReportingAndSignupText.a((Throwable) null, "MGS1: " + SocketConnector.formatIncomingPacketDiagnostic(46), (byte) 108);
                               SignupAndLowGraphicsResources.a((byte) 27);
                               return;
                             }
                             stackIn_30_0 = 13607;
                             stackIn_31_1 = (var2 == 12);
                             var3 = IncomingChatAndAccountDialog.readIncomingChatRecord(stackIn_30_0, stackIn_31_1);
-                            FullscreenFocusCanvas.a(var3, (byte) -89);
+                            FullscreenFocusCanvas.appendUniqueChatMessage(var3, (byte) -89);
                           }
                         } else {
                           MouseInput.a(SpriteBackedWidgetStyle.field_g, RichTextLayout.field_p, LogoMeshAndSoftwareDrawing.field_e, false);
@@ -269,7 +269,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
           return;
         }
-        ClientErrorReportingAndSignupText.a((Throwable) null, "MGS2: " + SocketConnector.a(-62), (byte) 84);
+        ClientErrorReportingAndSignupText.a((Throwable) null, "MGS2: " + SocketConnector.formatIncomingPacketDiagnostic(-62), (byte) 84);
         SignupAndLowGraphicsResources.a((byte) 27);
     }
 
@@ -327,7 +327,7 @@ abstract class NetworkGameClient extends GameApplet {
             AccountValidationResult.field_j == 0 &&
             11 == LoginScreenState.field_a &&
             !RichTextLayout.b((byte) -91)) {
-            StatefulWidgetTheme.b((byte) 14);
+            StatefulWidgetTheme.finishConnectionAttempt((byte) 14);
           }
           if (-1 != AccountValidationResult.field_j &&
             AccountValidationResult.field_j != 0) {
@@ -401,9 +401,9 @@ abstract class NetworkGameClient extends GameApplet {
           if (InstructionsAndAchievementResources.field_b != 0) {
             LastLoginAndArchiveState.field_b = HuffmanDecoder.a(false, IntrusiveNode.field_c);
           }
-          PlayfieldEntity.field_y = BufferedSocket.a(1, true, false, BossMusicAndConnectionState.field_a, (byte) 104);
-          Bzip2State.field_k = BufferedSocket.a(1, true, false, SecondaryNodeDequeIterator.field_j, (byte) 104);
-          SpriteAlignmentAndEntityQueue.field_b = BufferedSocket.a(1, true, false, WeaponInstructionsAndLoginMethod.field_c, (byte) 103);
+          PlayfieldEntity.field_y = BufferedSocket.createConfiguredArchive(1, true, false, BossMusicAndConnectionState.field_a, (byte) 104);
+          Bzip2State.field_k = BufferedSocket.createConfiguredArchive(1, true, false, SecondaryNodeDequeIterator.field_j, (byte) 104);
+          SpriteAlignmentAndEntityQueue.field_b = BufferedSocket.createConfiguredArchive(1, true, false, WeaponInstructionsAndLoginMethod.field_c, (byte) 103);
           FrameTimer.field_f = PlayfieldEntity.field_y;
           IntrusiveDeque.field_d = 2;
           ProgressDialog.field_eb = Bzip2State.field_k;
@@ -466,7 +466,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (IntrusiveDeque.field_d == 11) {
           if (null != ChatRecordAndNameSuggestionText.field_g && (!ChatRecordAndNameSuggestionText.field_g.ensureIndexLoaded((byte) 101) ||
             !ChatRecordAndNameSuggestionText.field_g.tryLoadAllGroups(param1 + 29742))) {
-            LoginIdentifier.a(MeshVertexData.a(ChatRecordAndNameSuggestionText.field_g, HuffmanDecoder.field_e, MeshVertexData.field_L, (byte) -116), param1 ^ 13922, 0.0f);
+            LoginIdentifier.setLoadingProgress(MeshVertexData.formatArchiveLoadingProgress(ChatRecordAndNameSuggestionText.field_g, HuffmanDecoder.field_e, MeshVertexData.field_L, (byte) -116), param1 ^ 13922, 0.0f);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -483,7 +483,7 @@ abstract class NetworkGameClient extends GameApplet {
           if (null != MeshVertexData.field_t) {
             stackIn_138_0 = (!MeshVertexData.field_t.advanceArchiveLoadingSequence((byte) 15)) ? 0 : 1;
             var3Lifetime2 = stackIn_138_0;
-            LoginIdentifier.a(MeshVertexData.field_t.field_h, -13923, MeshVertexData.field_t.field_i);
+            LoginIdentifier.setLoadingProgress(MeshVertexData.field_t.field_h, -13923, MeshVertexData.field_t.field_i);
           }
           if (var3Lifetime2 != 0) {
             IntrusiveDeque.field_d = 20;
@@ -568,11 +568,11 @@ abstract class NetworkGameClient extends GameApplet {
             }
             var9 = ByteStorage.c((byte) 95);
             if (var9 != null) {
-              BufferedSocket.a(var9.booleanValue(), (byte) 122);
+              BufferedSocket.recordAccountValidationResponse(var9.booleanValue(), (byte) 122);
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = FrameTimer.a(ByteStorage.b((byte) 123), this.field_x, QuickChatPhraseDefinition.g(111), ClientErrorReportingAndSignupText.a((byte) 96), FullscreenCountdownAndTooltipState.b((byte) -18), AccountIdentifierAndBytePoolState.a(29084), (byte) -3);
+            var5_intLifetime1 = FrameTimer.a(ByteStorage.b((byte) 123), this.field_x, QuickChatPhraseDefinition.getCurrentLoginIdentifier(111), ClientErrorReportingAndSignupText.a((byte) 96), FullscreenCountdownAndTooltipState.b((byte) -18), AccountIdentifierAndBytePoolState.a(29084), (byte) -3);
             if (var5_intLifetime1 != -1) {
               LoadingTextAndDialogState.a(var5_intLifetime1, ProgressMessageDialog.field_nb, UiWidget.field_r, (byte) 70);
               ProgressMessageDialog.field_nb = null;
@@ -588,14 +588,14 @@ abstract class NetworkGameClient extends GameApplet {
             if (param1) {
               FrameTimer.field_h = false;
             } else {
-              var5_intLifetime2 = FullscreenFocusCanvas.a(ClientErrorReportingAndSignupText.a((byte) 117), this.field_r, this.field_x, false, -1, QuickChatPhraseDefinition.g(9));
+              var5_intLifetime2 = FullscreenFocusCanvas.a(ClientErrorReportingAndSignupText.a((byte) 117), this.field_r, this.field_x, false, -1, QuickChatPhraseDefinition.getCurrentLoginIdentifier(9));
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 != 0) {
                   AccountFeedbackMessages.showAccountOutcome(UiWidget.field_r, var5_intLifetime2, (byte) -77);
                   UiWidget.field_r = null;
                 } else {
                   IndexedSpriteState.field_j = BoundedRandomAccessFile.field_a;
-                  StatefulWidgetTheme.b((byte) 14);
+                  StatefulWidgetTheme.finishConnectionAttempt((byte) 14);
                   LoginScreenState.field_a = 10;
                   NodeHashTableWithCursor.field_c = false;
                 }
@@ -778,7 +778,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (FrameTimer.field_h) {
           return -1;
         }
-        var2 = FullscreenFocusCanvas.a(ClientErrorReportingAndSignupText.a((byte) 108), this.field_r, this.field_x, true, -1, QuickChatPhraseDefinition.g(114));
+        var2 = FullscreenFocusCanvas.a(ClientErrorReportingAndSignupText.a((byte) 108), this.field_r, this.field_x, true, -1, QuickChatPhraseDefinition.getCurrentLoginIdentifier(114));
         if (var2 == -1) {
           return -1;
         }
@@ -796,7 +796,7 @@ abstract class NetworkGameClient extends GameApplet {
         }
         if (LoginScreenState.field_a == 11 &&
           AccountValidationResult.field_j == 0) {
-          StatefulWidgetTheme.b((byte) 14);
+          StatefulWidgetTheme.finishConnectionAttempt((byte) 14);
         }
         return var2;
     }

@@ -236,7 +236,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             field_y = (IntrusiveDeque) null;
           }
           if (this.field_I == param0) {
-            SecondaryNodeDequeIterator.b(11);
+            SecondaryNodeDequeIterator.showAccountActionsPanel(11);
           } else {
             if (param0 == this.field_M) {
               discarded$1 = this.submitRegistration(-1);

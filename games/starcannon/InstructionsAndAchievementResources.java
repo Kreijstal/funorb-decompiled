@@ -13,7 +13,7 @@ final class InstructionsAndAchievementResources {
         if (null != StripedProgressWidget.field_G) {
           StripedProgressWidget.field_G.closeDialog(-125);
         }
-        String var1 = SecondaryNodeDequeIterator.c(param0 ^ 32013);
+        String var1 = SecondaryNodeDequeIterator.getAccountIdentifierWithFallback(param0 ^ 32013);
         EmailValidationAndDialogState.field_c = new LoginPanel(var1, (String) null, true, false, false);
         ArchiveProvider.field_b.showDialog((byte) 86, (UiWidget) (CachedArchiveSource.field_h));
         CachedArchiveSource.field_h.replaceContent(param0 ^ 12814, EmailValidationAndDialogState.field_c);

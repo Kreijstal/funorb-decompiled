@@ -10,7 +10,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
     static FullscreenAndMenuSpriteState field_w;
     static int field_v;
 
-    final void a(int param0, int param1, Sprite[] param2) {
+    final void setStateFrameSprites(int param0, int param1, Sprite[] param2) {
         int var4_int = 0;
         try {
           var4_int = param1;
@@ -54,24 +54,24 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
           }
           var7 = 121 / ((param2 - 2) / 54);
           var8 = this.field_s[0];
-          this.field_t.a(30644);
-          var8.a(this.field_t, param0, param3, param4, -1, this);
+          this.field_t.resetStyleDefaults(30644);
+          var8.applyStyleOverrides(this.field_t, param0, param3, param4, -1, this);
           if (var11 != null) {
             if (var11.field_z) {
               var12 = this.field_s[1];
               if (var12 != null) {
-                var12.a(this.field_t, param0, param3, param4, -1, this);
+                var12.applyStyleOverrides(this.field_t, param0, param3, param4, -1, this);
               }
             }
             if (var11.field_h) {
               var13 = this.field_s[3];
               if (var11.field_l != 0 &&
                 var13 != null) {
-                var13.a(this.field_t, param0, param3, param4, -1, this);
+                var13.applyStyleOverrides(this.field_t, param0, param3, param4, -1, this);
               } else {
                 var10 = this.field_s[2];
                 if (var10 != null) {
-                  var10.a(this.field_t, param0, param3, param4, -1, this);
+                  var10.applyStyleOverrides(this.field_t, param0, param3, param4, -1, this);
                 }
               }
             }
@@ -79,16 +79,16 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
           if (param4.isFocused(true)) {
             var14 = this.field_s[5];
             if (var14 != null) {
-              var14.a(this.field_t, param0, param3, param4, -1, this);
+              var14.applyStyleOverrides(this.field_t, param0, param3, param4, -1, this);
             }
           }
           if (!param1) {
             var15 = this.field_s[4];
             if (var15 != null) {
-              var15.a(this.field_t, param0, param3, param4, -1, this);
+              var15.applyStyleOverrides(this.field_t, param0, param3, param4, -1, this);
             }
           }
-          this.field_t.a(param0, 56, param3, this, param4);
+          this.field_t.drawWidgetAppearance(param0, 56, param3, this, param4);
           AchievementUnlockNotice.a(-107);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -105,7 +105,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
         }
     }
 
-    final SpriteBackedWidgetStyle a(int param0, byte param1) {
+    final SpriteBackedWidgetStyle createStateStyle(int param0, byte param1) {
         if (param1 != -76) {
           StatefulWidgetTheme.clearStaticReferences(-56);
         }
@@ -190,7 +190,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
         field_q = null;
     }
 
-    final static void b(byte param0) {
+    final static void finishConnectionAttempt(byte param0) {
         int var1 = 0;
         if (param0 != 14) {
           return;
@@ -220,10 +220,10 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
         SpriteBackedWidgetStyle dupTemp$0 = new SpriteBackedWidgetStyle();
         this.field_s[0] = dupTemp$0;
         SpriteBackedWidgetStyle var1 = dupTemp$0;
-        var1.a(30644);
+        var1.resetStyleDefaults(30644);
     }
 
-    final static void a(String param0, byte param1, boolean param2, float param3) {
+    final static void showLoadingProgressDialog(String param0, byte param1, boolean param2, float param3) {
         if (param1 != 86) {
           return;
         }
@@ -240,7 +240,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(byte param0, Sprite[] param1) {
+    final void setSharedFrameSprites(byte param0, Sprite[] param1) {
         SpriteBackedWidgetStyle[] var3 = null;
         int var4 = 0;
         SpriteBackedWidgetStyle var5 = null;
@@ -255,7 +255,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
           var3 = this.field_s;
           var4 = 0;
           if (param0 != 68) {
-            this.a(73, (byte) -45);
+            this.createStateStyle(73, (byte) -45);
           }
           while (var4 < var3.length) {
             var5 = var3[var4];

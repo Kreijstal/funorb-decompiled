@@ -247,9 +247,9 @@ final class MenuScreen {
         SoftwareRasterizer.saveClip(LoadingTextAndAchievementArtwork.field_b);
         SoftwareRasterizer.intersectClip(var4Lifetime1, var6, var8Lifetime2 + var4Lifetime1, var10Lifetime1 + var6);
         SoftwareRasterizer.fillRectangleAlpha(19 + var4Lifetime1, var6 + 14, -38 + var8Lifetime2, var10Lifetime1 - 28, 0, 128);
-        IntrusiveDequeIterator.a(var10Lifetime1, BaseMenuWidgetStyle.field_p, (byte) 28, var4Lifetime1, var8Lifetime2, var6);
-        BufferedSocket.a(true, var8Lifetime2, 10596798, 0, var6, 16711680, var4Lifetime1, var10Lifetime1 >> 1);
-        BufferedSocket.a(true, var8Lifetime2, 0, 10596798, (var10Lifetime1 >> 1) + var6, 16711680, var4Lifetime1, var10Lifetime1 - (var10Lifetime1 >> 1));
+        IntrusiveDequeIterator.drawNineSliceFrame(var10Lifetime1, BaseMenuWidgetStyle.field_p, (byte) 28, var4Lifetime1, var8Lifetime2, var6);
+        BufferedSocket.fillMatchingPixelsWithVerticalGradient(true, var8Lifetime2, 10596798, 0, var6, 16711680, var4Lifetime1, var10Lifetime1 >> 1);
+        BufferedSocket.fillMatchingPixelsWithVerticalGradient(true, var8Lifetime2, 0, 10596798, (var10Lifetime1 >> 1) + var6, 16711680, var4Lifetime1, var10Lifetime1 - (var10Lifetime1 >> 1));
         SoftwareRasterizer.intersectClip(var4Lifetime1 + 19, var6 + 14, var8Lifetime2 + var4Lifetime1 - 19, var6 + var10Lifetime1 - 14);
         if (this.field_f != 2) {
           if (this.field_f != 3) {
@@ -1048,7 +1048,7 @@ final class MenuScreen {
         int stackIn_40_0Lifetime1;
         int stackIn_40_1Lifetime1;
         var12 = StarCannon.field_A;
-        IntrusiveDequeIterator.a(95, DisplayMode.field_f, (byte) 44, 136, 368, 122);
+        IntrusiveDequeIterator.drawNineSliceFrame(95, DisplayMode.field_f, (byte) 44, 136, 368, 122);
         var3 = 164;
         var4 = 134;
         if (param0) {
@@ -1119,7 +1119,7 @@ final class MenuScreen {
         if (stackIn_40_0Lifetime1 >= stackIn_40_1Lifetime1) {
           var6 = this.field_g;
         }
-        IntrusiveDequeIterator.a(128 + ((DropTargetWidgetContainer.field_y.field_r + DropTargetWidgetContainer.field_y.field_q << 1) + DropTargetWidgetContainer.field_y.field_p), DisplayMode.field_f, (byte) 14, 118, 408, 241 - DropTargetWidgetContainer.field_y.field_p);
+        IntrusiveDequeIterator.drawNineSliceFrame(128 + ((DropTargetWidgetContainer.field_y.field_r + DropTargetWidgetContainer.field_y.field_q << 1) + DropTargetWidgetContainer.field_y.field_p), DisplayMode.field_f, (byte) 14, 118, 408, 241 - DropTargetWidgetContainer.field_y.field_p);
         if (var6 != -1) {
           var7Lifetime1 = DropTargetWidgetContainer.field_y.field_q + DropTargetWidgetContainer.field_y.field_r;
           DropTargetWidgetContainer.field_y.drawCentred(AgeValidator.field_j[var6], 320, 247, 16777215, -1);

@@ -1413,8 +1413,8 @@ final class PlayfieldEntity extends IntrusiveNode {
         int var9Lifetime2;
         int var9Lifetime3;
         try {
-          var13 = param5.b(123);
-          var8 = param4.b(123);
+          var13 = param5.getIdentifier(123);
+          var8 = param4.getIdentifier(123);
           if (StartupAndTriangleRenderingSupport.field_b == null &&
             !LoginAndLeaderboardMenuState.a((byte) -68, false)) {
             stackIn_4_0 = -1;

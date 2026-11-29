@@ -241,7 +241,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
             stackIn_69_1 = param1 ? 1 : 0;
             break;
           }
-          SocketArchiveNetworkClient.a(stackIn_69_0, stackIn_69_1 != 0, param4, -6787, var8);
+          SocketArchiveNetworkClient.bucketVisibleMeshFacesByDepth(stackIn_69_0, stackIn_69_1 != 0, param4, -6787, var8);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

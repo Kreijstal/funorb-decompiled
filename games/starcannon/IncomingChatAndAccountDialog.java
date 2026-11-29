@@ -67,7 +67,7 @@ final class IncomingChatAndAccountDialog {
         var5 = var8.readUnsignedShort(param0 - 1174065599);
         try {
           var9 = LabeledWidgetContainer.field_C.loadQuickChatPhrase(var5, -32769);
-          EmailLoginCredentials.field_e = var9.e(-95);
+          EmailLoginCredentials.field_e = var9.formatPhrasePreview(-95);
           if (ChatRecordAndNameSuggestionText.field_e.equals(AccountIdentifierAndBytePoolState.field_i)) {
             stackIn_24_0 = null;
           } else {

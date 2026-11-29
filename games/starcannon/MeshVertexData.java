@@ -47,7 +47,7 @@ final class MeshVertexData {
     static String field_L;
     int field_k;
 
-    final static String a(ResourceArchive param0, String param1, String param2, byte param3) {
+    final static String formatArchiveLoadingProgress(ResourceArchive param0, String param1, String param2, byte param3) {
         RuntimeException var4 = null;
         String stackIn_5_0 = null;
         String stackIn_7_0 = null;
@@ -189,7 +189,7 @@ final class MeshVertexData {
         }
     }
 
-    final static void a(TextLineMetrics param0, BitmapFont param1, int param2, String param3, int param4) {
+    final static void populateTextCharacterOffsets(TextLineMetrics param0, BitmapFont param1, int param2, String param3, int param4) {
         int var7 = 0;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
@@ -255,7 +255,7 @@ final class MeshVertexData {
         }
     }
 
-    final void c(byte param0) {
+    final void ensureBounds(byte param0) {
         int var8 = 0;
         int var2;
         int var3;
@@ -312,7 +312,7 @@ final class MeshVertexData {
         this.field_v = var7;
     }
 
-    final static DefaultTextWidgetRenderer b(byte param0) {
+    final static DefaultTextWidgetRenderer getDefaultTextWidgetRenderer(byte param0) {
         if (param0 != -127) {
           MeshVertexData.a(-62);
         }
@@ -322,7 +322,7 @@ final class MeshVertexData {
         return PlayfieldEffect.field_l;
     }
 
-    final void a(int param0, int param1, int param2, int param3, byte param4) {
+    final void scaleVertices(int param0, int param1, int param2, int param3, byte param4) {
         int var6 = 0;
         int var7 = StarCannon.field_A;
         for (var6 = 0; this.field_R > var6; var6++) {
@@ -333,20 +333,20 @@ final class MeshVertexData {
         if (param4 != -72) {
           this.translateMeshVertices(-86, 117, (byte) 99, 54);
         }
-        this.b(param4 + 153);
+        this.invalidateBounds(param4 + 153);
     }
 
-    private final void b(int param0) {
+    private final void invalidateBounds(int param0) {
         if (param0 <= 48) {
-          this.b(83);
+          this.invalidateBounds(83);
         }
         this.field_H = false;
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         if (param0 != -49) {
           String var2 = (String) null;
-          MeshVertexData.a((TextLineMetrics) null, (BitmapFont) null, -33, (String) null, -39);
+          MeshVertexData.populateTextCharacterOffsets((TextLineMetrics) null, (BitmapFont) null, -33, (String) null, -39);
         }
         field_d = null;
         field_l = null;
@@ -365,7 +365,7 @@ final class MeshVertexData {
           this.field_x[var5] = (short)(this.field_x[var5] + param3);
           this.field_q[var5] = (short)(this.field_q[var5] + param1);
         }
-        this.b(104);
+        this.invalidateBounds(104);
     }
 
     final static String a(int param0) {

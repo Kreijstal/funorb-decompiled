@@ -65,7 +65,7 @@ final class BufferedSocket implements Runnable {
         field_g = null;
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void fillMatchingPixelsWithVerticalGradient(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var12 = 0;
         int var16 = 0;
         int incrementValue$0 = 0;
@@ -150,7 +150,7 @@ final class BufferedSocket implements Runnable {
         return this.field_d.read();
     }
 
-    final static LastLoginAndArchiveState[] a(BitPacketBuffer param0, byte param1) {
+    final static LastLoginAndArchiveState[] decodeLogoMaterialTable(BitPacketBuffer param0, byte param1) {
         int var5 = 0;
         LastLoginAndArchiveState[] stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
@@ -339,7 +339,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void a(int param0, byte param1, PendingAchievementSubmission param2) {
+    final static void enqueueAchievementSubmission(int param0, byte param1, PendingAchievementSubmission param2) {
         try {
           DelegatingCanvas.field_f.addLast(105, param2);
           PendingAchievementSubmission.writeAchievementSubmission(-114, param0, param2);
@@ -351,7 +351,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void recordAccountValidationResponse(boolean param0, byte param1) {
         if (param1 < 93) {
           field_f = (String) null;
         }
@@ -418,12 +418,12 @@ final class BufferedSocket implements Runnable {
           return 0;
         }
         if (param0 < 45) {
-          BufferedSocket.a(false, 123, -100, 77, -90, -56, 113, -109);
+          BufferedSocket.fillMatchingPixelsWithVerticalGradient(false, 123, -100, 77, -90, -56, 113, -109);
         }
         return this.field_d.available();
     }
 
-    final static ResourceArchive a(int param0, boolean param1, boolean param2, int param3, byte param4) {
+    final static ResourceArchive createConfiguredArchive(int param0, boolean param1, boolean param2, int param3, byte param4) {
         if (param4 < 100) {
           field_g = (AccountRegistrationPanel) null;
         }

@@ -35,7 +35,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_b.field_l.findIndex((byte) 0, IndexedSpriteState.a(param1, var4));
+          var3_int = this.field_b.field_l.findIndex((byte) 0, IndexedSpriteState.hashCp1252Text(param1, var4));
           if (this.validateGroupId((byte) -76, var3_int)) {
             stackIn_11_0 = var3_int;
             return stackIn_11_0;
@@ -78,7 +78,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var6 = (CharSequence) ((Object) param0);
-          var4_int = this.field_b.field_s[param2].findIndex((byte) 127, IndexedSpriteState.a(false, var6));
+          var4_int = this.field_b.field_s[param2].findIndex((byte) 127, IndexedSpriteState.hashCp1252Text(false, var6));
           if (this.validateFileId(var4_int, 117, param2)) {
             return var4_int;
           }
@@ -197,13 +197,13 @@ final class ResourceArchive {
           param0 = param0.toLowerCase();
           param2 = param2.toLowerCase();
           var7 = (CharSequence) ((Object) param0);
-          var4_int = this.field_b.field_l.findIndex((byte) 21, IndexedSpriteState.a(false, var7));
+          var4_int = this.field_b.field_l.findIndex((byte) 21, IndexedSpriteState.hashCp1252Text(false, var7));
           if (!this.validateGroupId((byte) -76, var4_int)) {
             return null;
           }
           var5 = -85 / ((param1 + 35) / 41);
           var8 = (CharSequence) ((Object) param2);
-          var6 = this.field_b.field_s[var4_int].findIndex((byte) -128, IndexedSpriteState.a(false, var8));
+          var6 = this.field_b.field_s[var4_int].findIndex((byte) -128, IndexedSpriteState.hashCp1252Text(false, var8));
           stackIn_7_0 = this.getFile(var4_int, true, var6);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -243,7 +243,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_b.field_l.findIndex((byte) -126, IndexedSpriteState.a(false, var4));
+          var3_int = this.field_b.field_l.findIndex((byte) -126, IndexedSpriteState.hashCp1252Text(false, var4));
           if (var3_int >= 0) {
             return true;
           }
@@ -282,7 +282,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_b.field_l.findIndex((byte) -21, IndexedSpriteState.a(false, var4));
+          var3_int = this.field_b.field_l.findIndex((byte) -21, IndexedSpriteState.hashCp1252Text(false, var4));
           stackIn_7_0 = this.getGroupLoadPercent(100, var3_int);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -373,12 +373,12 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param0);
-          var4_int = this.field_b.field_l.findIndex((byte) -125, IndexedSpriteState.a(false, var6));
+          var4_int = this.field_b.field_l.findIndex((byte) -125, IndexedSpriteState.hashCp1252Text(false, var6));
           if (!this.validateGroupId((byte) -76, var4_int)) {
             return false;
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_b.field_s[var4_int].findIndex((byte) 9, IndexedSpriteState.a(false, var7));
+          var5 = this.field_b.field_s[var4_int].findIndex((byte) 9, IndexedSpriteState.hashCp1252Text(false, var7));
           stackIn_9_0 = this.tryLoadFile((byte) -93, var4_int, var5);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -803,7 +803,7 @@ final class ResourceArchive {
           if (!AccountValidationResult.a((byte) -106, param3, param2, param4)) {
             return null;
           }
-          stackIn_6_0 = SocketConnector.a(5, param0.getFile(param3, true, param2));
+          stackIn_6_0 = SocketConnector.createBitmapFontFromDecodedGlyphs(5, param0.getFile(param3, true, param2));
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -877,7 +877,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_b.field_l.findIndex((byte) -117, IndexedSpriteState.a(false, var4));
+          var3_int = this.field_b.field_l.findIndex((byte) -117, IndexedSpriteState.hashCp1252Text(false, var4));
           stackIn_7_0 = this.tryLoadGroup(var3_int, -116);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

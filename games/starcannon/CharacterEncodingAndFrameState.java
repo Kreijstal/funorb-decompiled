@@ -36,7 +36,7 @@ final class CharacterEncodingAndFrameState {
               if (LoginScreenState.field_a != 0) {
                 TextHotspotBounds.a(param1, (byte) 67);
               } else {
-                NodeHashTableWithCursor.a(param2, false, (byte) 114);
+                NodeHashTableWithCursor.drawLoadingOverlay(param2, false, (byte) 114);
                 ClientClockAndFramePresentation.drawRasterToCanvas(param1, 0, 0, -23466);
               }
             } else {

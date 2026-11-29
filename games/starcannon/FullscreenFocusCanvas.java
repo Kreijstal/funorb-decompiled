@@ -21,7 +21,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    final static void a(ChatRecordAndNameSuggestionText param0, byte param1) {
+    final static void appendUniqueChatMessage(ChatRecordAndNameSuggestionText param0, byte param1) {
         int var2_int = 0;
         ChatRecordAndNameSuggestionText var3 = null;
         int var4 = 0;
@@ -49,7 +49,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           if (param1 >= -36) {
             var5 = (ChatRecordAndNameSuggestionText) null;
-            FullscreenFocusCanvas.a((ChatRecordAndNameSuggestionText) null, (byte) -81);
+            FullscreenFocusCanvas.appendUniqueChatMessage((ChatRecordAndNameSuggestionText) null, (byte) -81);
           }
           if (null == param0.field_a) {
           }
@@ -226,7 +226,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               var6 = RichTextLayout.field_p.readNullableString((byte) 108);
               var7 = RichTextLayout.field_p.readUnsignedByte(7909);
               if ((1 & var7) != 0) {
-                WeightedObjectCache.a(24);
+                WeightedObjectCache.persistSessionSeedBytes(24);
               }
               if (!param3) {
                 stackIn_43_0 = ((8 & var7) != 0);
@@ -349,12 +349,12 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_a = null;
         field_c = null;
         if (param0 != -1) {
           ChatRecordAndNameSuggestionText var2 = (ChatRecordAndNameSuggestionText) null;
-          FullscreenFocusCanvas.a((ChatRecordAndNameSuggestionText) null, (byte) -51);
+          FullscreenFocusCanvas.appendUniqueChatMessage((ChatRecordAndNameSuggestionText) null, (byte) -51);
         }
         field_e = null;
     }

@@ -8,7 +8,7 @@ final class IntrusiveDequeIterator {
     private IntrusiveNode field_b;
     static String field_e;
 
-    final IntrusiveNode a(IntrusiveNode param0, int param1) {
+    final IntrusiveNode beginTowardNextAt(IntrusiveNode param0, int param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         IntrusiveNode var4 = null;
@@ -21,7 +21,7 @@ final class IntrusiveDequeIterator {
         try {
           if (param1 != 0) {
             var4 = (IntrusiveNode) null;
-            this.a(-43, (IntrusiveNode) null);
+            this.beginTowardPreviousAt(-43, (IntrusiveNode) null);
           }
           if (param0 != null) {
             var3 = param0;
@@ -84,7 +84,7 @@ final class IntrusiveDequeIterator {
         FullscreenNoticeType.a((String) null, param1, 0, param0);
     }
 
-    final static boolean a(int param0, CharSequence param1) {
+    final static boolean isDecimalInteger(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -137,7 +137,7 @@ final class IntrusiveDequeIterator {
         field_c = null;
     }
 
-    final IntrusiveNode a(int param0, IntrusiveNode param1) {
+    final IntrusiveNode beginTowardPreviousAt(int param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_8_0 = null;
@@ -185,7 +185,7 @@ final class IntrusiveDequeIterator {
         }
     }
 
-    final static void a(int param0, Sprite[] param1, byte param2, int param3, int param4, int param5) {
+    final static void drawNineSliceFrame(int param0, Sprite[] param1, byte param2, int param3, int param4, int param5) {
         int var22 = 0;
         int stackIn_10_0 = 0;
         int stackIn_13_0 = 0;

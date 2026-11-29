@@ -10948,17 +10948,17 @@
       "inputTreeSha256": "62d58dee4b5bd30b4448218ec4c4d9343522e4b4bdf5dd76d9dedff97892ea7c",
       "sources": {
         "files": 287,
-        "sha256": "7647895ded761e73a960e32f3e4c6df101c562a13f04a7a4b17696318fa5e128"
+        "sha256": "d838d07168de525d62fa3c4639b141f4ccb98b94f3910313ae20c087a41bb55f"
       },
       "dictionary": {
         "path": "decompilation/starcannon-naming.json",
-        "sha256": "ff57989fd29d428d38d2dded1cd9145c009bddfd3276589d8384294463654828"
+        "sha256": "740c112213934063419841a4211fb8e6431d50581886a97e20878427bb412613"
       },
       "readingGuide": {
         "path": "games/starcannon/README.md",
         "sha256": "f23ab57230c2880c3e5cd05d25f6769d0e9dc9027b9237bbf971747b4d9bad6a"
       },
-      "rulesSha256": "d85ef0f8482ad5986b12c0978e7f804c7218d6fa88a29b7a71bee0a0a6b602eb",
+      "rulesSha256": "63b5c0fbf48d44fd3424409440d9211bc2dc4fd987ecae7782a79e4ef9869bdc",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -13028,7 +13028,7 @@
         },
         "publishedSources": {
           "files": 287,
-          "sha256": "7647895ded761e73a960e32f3e4c6df101c562a13f04a7a4b17696318fa5e128"
+          "sha256": "d838d07168de525d62fa3c4639b141f4ccb98b94f3910313ae20c087a41bb55f"
         }
       },
       "steelsentinels": {

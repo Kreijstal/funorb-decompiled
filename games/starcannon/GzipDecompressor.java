@@ -58,7 +58,7 @@ final class GzipDecompressor {
           var2 = var20;
           for (var3 = 0; var3 < var1_int; var3++) {
             var4_ref_lb = SliderTrackRenderer.field_g[var3];
-            var4_ref_lb.c((byte) -3);
+            var4_ref_lb.ensureBounds((byte) -3);
             RegistrationAndArchiveErrorText.a(var3, 8710);
             var5 = var4_ref_lb.field_p + var4_ref_lb.field_M >> 1;
             var6 = var4_ref_lb.field_w + var4_ref_lb.field_F >> 1;

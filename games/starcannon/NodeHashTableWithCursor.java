@@ -11,7 +11,7 @@ final class NodeHashTableWithCursor {
     static boolean field_c;
     static BitmapFont field_h;
 
-    final static void a(boolean param0, boolean param1, byte param2) {
+    final static void drawLoadingOverlay(boolean param0, boolean param1, byte param2) {
         BitmapFont var4 = null;
         BitmapFont var4Lifetime1;
         if (!param1) {
@@ -69,7 +69,7 @@ final class NodeHashTableWithCursor {
         return false;
     }
 
-    final static CoverageBitmapFont a(ResourceArchive param0, String param1, boolean param2, String param3, ResourceArchive param4) {
+    final static CoverageBitmapFont loadNamedBitmapFont(ResourceArchive param0, String param1, boolean param2, String param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -138,7 +138,7 @@ final class NodeHashTableWithCursor {
         }
     }
 
-    final DualLinkNode a(long param0, int param1) {
+    final DualLinkNode getFirstNodeWithMatchingKey(long param0, int param1) {
         DualLinkNode var4;
         DualLinkNode var5;
         int var6;
@@ -164,7 +164,7 @@ final class NodeHashTableWithCursor {
           this.field_e = this.field_e.secondaryNext;
           return var5;
         }
-        this.a(-91L, 63);
+        this.getFirstNodeWithMatchingKey(-91L, 63);
         var4Lifetime1 = this.field_f[(int)((long)(this.field_b - 1) & param0)];
         this.field_e = var4Lifetime1.secondaryNext;
         while (true) {
@@ -486,7 +486,7 @@ final class NodeHashTableWithCursor {
         field_h = null;
     }
 
-    final void a(int param0, long param1, DualLinkNode param2) {
+    final void put(int param0, long param1, DualLinkNode param2) {
         DualLinkNode var5 = null;
         try {
           if (param2.secondaryPrevious != null) {

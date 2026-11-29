@@ -342,7 +342,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (ContactListEntry) (BufferedRandomAccessFile.field_o.a((long)var2.hashCode(), 55));
+          var3 = (ContactListEntry) (BufferedRandomAccessFile.field_o.getFirstNodeWithMatchingKey((long)var2.hashCode(), 55));
           if (param1 < 44) {
             stackIn_9_0 = (ContactListEntry) null;
             return stackIn_9_0;

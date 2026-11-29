@@ -406,7 +406,7 @@ final class ArchiveIndex {
             var7_ref_re.unlink(4);
             return;
           }
-          ClientErrorReportingAndSignupText.a((Throwable) null, "HS1: " + SocketConnector.a(-109), (byte) 70);
+          ClientErrorReportingAndSignupText.a((Throwable) null, "HS1: " + SocketConnector.formatIncomingPacketDiagnostic(-109), (byte) 70);
           SignupAndLowGraphicsResources.a((byte) 27);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
