@@ -68,10 +68,10 @@ final class ViewportSizingController {
         }
         if (this.field_x <= ProceduralTextureArchive.field_d) {
           if (this.field_x > 0) {
-            aq.field_d = 0;
+            AccountFlowState.field_d = 0;
           }
         } else {
-          aq.field_d = (this.field_x - ProceduralTextureArchive.field_d) / 2;
+          AccountFlowState.field_d = (this.field_x - ProceduralTextureArchive.field_d) / 2;
         }
         if (ProceduralTextureArchive.field_d != this.field_f ||
           MouseInputHandler.field_a != this.field_e) {
@@ -104,7 +104,7 @@ final class ViewportSizingController {
     }
 
     final static void showAccountRetryMessage(int param0) {
-        GuestPlayConfirmationForm.a(true, -78, on.field_d, ol.field_a);
+        GuestPlayConfirmationForm.a(true, -78, MenuBackdropState.field_d, ol.field_a);
         if (param0 >= -51) {
           return;
         }
@@ -238,7 +238,7 @@ final class ViewportSizingController {
           this.field_p.resizeViewport(var3, -6714, var2);
         }
         if (this.field_x > 0) {
-          aq.field_d = (this.field_x - ProceduralTextureArchive.field_d) / 2;
+          AccountFlowState.field_d = (this.field_x - ProceduralTextureArchive.field_d) / 2;
         }
     }
 

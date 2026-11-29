@@ -106,7 +106,7 @@ public final class Torquing extends NetworkGameClient {
           ol.clearStaticReferences((byte) -51);
           GameKeyHandler.clearStaticReferences(-51);
           ke.clearStaticReferences(-18242);
-          vi.clearStaticReferences();
+          DitheredSpriteRenderer.clearStaticReferences();
           FullscreenOverlayInput.clearStaticReferences(param0 - 10);
           MenuTransitionSupport.resetStaticState(param0 - 4);
           ClientException.resetStaticState(2712);
@@ -123,7 +123,7 @@ public final class Torquing extends NetworkGameClient {
           SpriteSheetDecoder.a((byte) 81);
           MeshTextureMappingSupport.clearStaticReferences((byte) -62);
           LocalizedTextFormatter.clearStaticReferences(-61);
-          aq.clearStaticReferences(1);
+          AccountFlowState.clearStaticReferences(1);
           bq.clearStaticReferences((byte) 74);
           ChatMessage.clearStaticReferences(2);
           ClientMusicState.clearStaticReferences(false);
@@ -165,7 +165,7 @@ public final class Torquing extends NetworkGameClient {
           TextureProjectionBasis.clearStaticReferences();
           Model.a(param0 ^ 24993);
           TriangleShadowMask.clearStaticReferences(false);
-          jn.clearStaticReferences((byte) 60);
+          MenuAndRankingLayout.clearStaticReferences((byte) 60);
           ShapeLineRasterizer.clearStaticReferences(20269);
           eo.clearStaticReferences(6);
           DialogHostState.clearStaticReferences(false);
@@ -194,7 +194,7 @@ public final class Torquing extends NetworkGameClient {
           ClippedEllipseRasterizer.clearStaticReferences(param0 ^ 4);
           LevelObject.resetStaticState((byte) -110);
           IntrusiveNodeHashTable.clearStaticReferences((byte) -31);
-          jl.clearStaticReferences(2);
+          FootballSkinMesh.clearStaticReferences(2);
           VectorMath3D.clearStaticReferences();
           MeshDataBase.clearStaticReferences((byte) -126);
           MeshFaceNormal.clearStaticReferences(-92);
@@ -227,7 +227,7 @@ public final class Torquing extends NetworkGameClient {
           RandomAccessCacheFile.clearStaticReferences(param0 - 82);
           ArchiveConnectionProgress.clearStaticReferences(false);
           ArchiveRequest.releaseDeclaredStaticReferences(param0 + 252);
-          ra.resetStaticState(376);
+          AccountNameCharacterRules.resetStaticState(376);
           FullscreenStatusDialog.clearDeclaredStaticReferences(50);
           ip.clearStaticReferences(108);
           DefaultTextWidgetRenderer.clearStaticReferences(4252);
@@ -240,7 +240,7 @@ public final class Torquing extends NetworkGameClient {
           DelayedPacketQueue.clearStaticReferences((byte) 102);
           ByteArrayPoolStorage.clearStaticReferences((byte) -83);
           LoginRequestBuilder.clearStaticReferences(-72);
-          w.clearStaticReferences(param0 + 2147483644);
+          InheritedWidgetStyle.clearStaticReferences(param0 + 2147483644);
           SecondaryNodeHashTable.clearStaticReferences(0);
           DelegatingCanvas.a(-137);
           AchievementRequirements.resetStaticState(-1581);
@@ -267,15 +267,15 @@ public final class Torquing extends NetworkGameClient {
           AccountValidationSupport.clearStaticReferences(2);
           QuickChatPhraseCache.clearStaticReferences(118);
           WeightedLruCache.clearStaticReferences((byte) 20);
-          ie.clearStaticReferences(-1674);
+          FixedPointTrigSupport.clearStaticReferences(-1674);
           HuffmanDecoder.clearStaticReferences(param0 + 4508);
           ef.clearStaticReferences(param0 - 1);
-          ob.clearStaticReferences((byte) -12);
+          OutlinedBitmapFontFactory.clearStaticReferences((byte) -12);
           SocketConnector.clearStaticReferences(23116);
           ProxyAuthenticationRequiredException.clearStaticReferences((byte) -102);
           NanoFrameTimer.clearDeclaredStaticReferences(0);
           mk.a(115);
-          qm.clearStaticReferences(param0 ^ 35);
+          ContactLookupSupport.clearStaticReferences(param0 ^ 35);
           ShadowTexture.clearStaticReferences();
           LevelWorldIndex.clearStaticReferences(-126);
           FloatingLevelText.clearStaticReferences(31238);
@@ -297,7 +297,7 @@ public final class Torquing extends NetworkGameClient {
           MonochromeRowCache.clearStaticReferences(121);
           SpriteSampleTextureOperation.resetStaticState((byte) 123);
           TextureSampleOperation.clearStaticReferences(11860);
-          jf.clearStaticReferences(37);
+          StartupLogoRenderer.clearStaticReferences(37);
           SoundFilter.clearStaticReferences();
           ConstantMonochromeTextureOperation.clearDeclaredStaticReferences((byte) -47);
           ConstantColorTextureOperation.clearDeclaredStaticReferences((byte) 0);
@@ -350,7 +350,7 @@ public final class Torquing extends NetworkGameClient {
           qf.clearStaticReferences(true);
           TrackerModuleArchiveAccess.clearStaticReferences((byte) -45);
           OutgoingPacketState.clearStaticReferences(-117);
-          on.a(160);
+          MenuBackdropState.clearStaticReferences(160);
           IncomingPacketSupport.clearStaticReferences(param0 - 3);
           NodeHashTableIterator.clearStaticReferences(true);
           SecondaryNodeDequeIterator.a(true);
@@ -364,7 +364,7 @@ public final class Torquing extends NetworkGameClient {
           PasswordFieldRenderer.clearStaticReferences((byte) -113);
           DottedFocusRenderer.clearStaticReferences(param0 ^ 6);
           AlphaWidgetContainer.clearStaticReferences((byte) -118);
-          ae.clearStaticReferences((byte) 112);
+          ContactRosterEntry.clearStaticReferences((byte) 112);
           RankingRequest.clearStaticReferences((byte) 125);
           ArchiveLoadStage.clearStaticReferences(-28607);
           AchievementStateRequest.clearStaticReferences(false);
@@ -398,7 +398,7 @@ public final class Torquing extends NetworkGameClient {
           MatchingFieldValidator.clearStaticReferences((byte) -121);
           ShapeRasterState.clearStaticReferences(15);
           TextHotspotBounds.clearStaticReferences((byte) 103);
-          cd.clearStaticReferences((byte) -11);
+          MeshVertexCapacitySupport.clearStaticReferences((byte) -11);
           DebouncedFieldValidator.clearDeclaredStaticReferences((byte) 62);
           ColorCacheRow.clearStaticReferences(101);
           MonochromeCacheRow.a(-22677);
@@ -467,7 +467,7 @@ public final class Torquing extends NetworkGameClient {
           ShapeRasterState.field_b.setRootStream(var3);
           MaskBlendTextureOperation.setClientAudioMixers(param0 ^ 1618865635, var3, var2);
           this.a(true, false, true, true, false);
-          GzipDecompressor.field_b = vi.field_a.length;
+          GzipDecompressor.field_b = DitheredSpriteRenderer.field_a.length;
           LevelFileLoadState.field_c = 1;
           TooltipPanel.field_c = 0;
           if (param0 != -593) {
@@ -494,7 +494,7 @@ public final class Torquing extends NetworkGameClient {
             this.field_t.addFlexibleVerticalSpace((byte) -19, 30);
             this.field_t.appendCenteredText(false, LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{Integer.toString(param1 + 1)}, 0, DefaultTextWidgetRenderer.field_n));
             this.field_t.addFlexibleVerticalSpace((byte) 120, 40);
-            this.field_t.appendCenteredText(false, LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{Integer.toString(ie.field_b.field_b[param1]), Integer.toString(MenuScreen.field_k[param1])}, 0, ColorCacheRow.field_l));
+            this.field_t.appendCenteredText(false, LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{Integer.toString(FixedPointTrigSupport.field_b.field_b[param1]), Integer.toString(MenuScreen.field_k[param1])}, 0, ColorCacheRow.field_l));
             this.field_t.addFlexibleVerticalSpace((byte) 97, 30);
             this.field_t.justifyPanelContents(0);
           }
@@ -624,17 +624,17 @@ public final class Torquing extends NetworkGameClient {
         int var9Lifetime1Lifetime2;
         var27 = field_u;
         try {
-          ArchiveClientState.a(-98);
+          ArchiveClientState.initializeLocalizedMenuLabels(-98);
           if (MembershipPriceTable.field_a != null) {
             if (MonochromeRowCache.field_a == null) {
               if (ArchiveLoadStage.field_d.ensureIndexLoaded(-12749) &&
                 ArchiveLoadStage.field_d.tryLoadGroupByName(true, "basic")) {
                 if (!ArchiveLoadStage.field_d.tryLoadGroupByName(true, "benefits")) {
-                  IsaacPacketBuffer.setStartupProgress(1.0f, -93, c.a(param1 ^ -117, ArchiveSourceManager.field_i, "basic", MenuSelectionInput.field_d, ArchiveLoadStage.field_d));
+                  IsaacPacketBuffer.setStartupProgress(1.0f, -93, MenuScreenInitializer.formatArchiveGroupLoadingProgress(param1 ^ -117, ArchiveSourceManager.field_i, "basic", MenuSelectionInput.field_d, ArchiveLoadStage.field_d));
                   return false;
                 }
                 if (!ArchiveLoadStage.field_d.tryLoadGroupByName(true, "kartika13")) {
-                  IsaacPacketBuffer.setStartupProgress(2.0f, 117, c.a(17, ol.field_e, "kartika13", l.field_c, ArchiveLoadStage.field_d));
+                  IsaacPacketBuffer.setStartupProgress(2.0f, 117, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, ol.field_e, "kartika13", l.field_c, ArchiveLoadStage.field_d));
                   return false;
                 }
                 if (UsernameLoginCredentials.field_b.ensureIndexLoaded(-12749) &&
@@ -659,11 +659,11 @@ public final class Torquing extends NetworkGameClient {
                                     LoginMethod.field_b.tryLoadAllGroups(-19375)) {
                                     if (StripePatternTextureOperation.field_w > 0 && (!CrossGradientTextureOperation.field_t.ensureIndexLoaded(-12749) ||
                                       !CrossGradientTextureOperation.field_t.tryLoadAllGroups(param1 - 19273))) {
-                                      IsaacPacketBuffer.setStartupProgress(29.0f, -63, c.a(17, MeshDataBase.field_a, "", ArchiveConnectionProgress.field_a, CrossGradientTextureOperation.field_t));
+                                      IsaacPacketBuffer.setStartupProgress(29.0f, -63, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, MeshDataBase.field_a, "", ArchiveConnectionProgress.field_a, CrossGradientTextureOperation.field_t));
                                       return false;
                                     }
                                     ReflectionCheckRequest.refreshAccountDialogInput((byte) 80);
-                                    IsaacPacketBuffer.setStartupProgress(30.0f, param1 + 116, jn.field_d);
+                                    IsaacPacketBuffer.setStartupProgress(30.0f, param1 + 116, MenuAndRankingLayout.field_d);
                                     this.renderFrame((byte) 73);
                                     if (!param0) {
                                       return false;
@@ -672,16 +672,16 @@ public final class Torquing extends NetworkGameClient {
                                     LruNodeCache.resetFrameTimingHistory(param1 ^ -6539);
                                     return false;
                                   }
-                                  IsaacPacketBuffer.setStartupProgress(28.0f, 101, c.a(17, MeshDataBase.field_a, "", ArchiveConnectionProgress.field_a, LoginMethod.field_b));
+                                  IsaacPacketBuffer.setStartupProgress(28.0f, 101, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, MeshDataBase.field_a, "", ArchiveConnectionProgress.field_a, LoginMethod.field_b));
                                   return false;
                                 }
-                                IsaacPacketBuffer.setStartupProgress(27.0f, -72, c.a(17, SpriteSheetDecoder.field_a, "", NetworkArchiveRequest.field_A, DisplayNameSelectionPanel.field_C));
+                                IsaacPacketBuffer.setStartupProgress(27.0f, -72, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, SpriteSheetDecoder.field_a, "", NetworkArchiveRequest.field_A, DisplayNameSelectionPanel.field_C));
                                 return false;
                               }
-                              IsaacPacketBuffer.setStartupProgress(26.0f, param1 ^ 59, c.a(17, NineSliceSprite.field_a, "", WidgetContainer.field_A, ClientMusicState.field_e));
+                              IsaacPacketBuffer.setStartupProgress(26.0f, param1 ^ 59, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, NineSliceSprite.field_a, "", WidgetContainer.field_A, ClientMusicState.field_e));
                               return false;
                             }
-                            IsaacPacketBuffer.setStartupProgress(23.0f, param1 ^ 41, c.a(17, NineSliceSprite.field_a, "", WidgetContainer.field_A, EmailValidationError.field_c));
+                            IsaacPacketBuffer.setStartupProgress(23.0f, param1 ^ 41, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, NineSliceSprite.field_a, "", WidgetContainer.field_A, EmailValidationError.field_c));
                             return false;
                           }
                           IsaacPacketBuffer.setStartupProgress(20.0f, param1 + 110, AccountNameAvailabilityValidator.formatArchiveLoadingProgress(ArchiveConnectionSupport.field_a, NoisePermutationEntry.field_q, ByteArrayPoolStorage.field_c, (byte) 33));
@@ -690,19 +690,19 @@ public final class Torquing extends NetworkGameClient {
                         IsaacPacketBuffer.setStartupProgress(20.0f, 5, AccountNameAvailabilityValidator.formatArchiveLoadingProgress(ArchiveConnectionSupport.field_a, NameSuggestionsPanel.field_D, ByteArrayPoolStorage.field_c, (byte) 113));
                         return false;
                       }
-                      IsaacPacketBuffer.setStartupProgress(19.0f, 28, c.a(param1 + 119, ol.field_e, "", l.field_c, TooltipPanel.field_l));
+                      IsaacPacketBuffer.setStartupProgress(19.0f, 28, MenuScreenInitializer.formatArchiveGroupLoadingProgress(param1 + 119, ol.field_e, "", l.field_c, TooltipPanel.field_l));
                       return false;
                     }
-                    IsaacPacketBuffer.setStartupProgress(10.0f, -99, c.a(17, ArchiveSourceManager.field_i, "", MenuSelectionInput.field_d, RandomBlockTextureOperation.field_v));
+                    IsaacPacketBuffer.setStartupProgress(10.0f, -99, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, ArchiveSourceManager.field_i, "", MenuSelectionInput.field_d, RandomBlockTextureOperation.field_v));
                     return false;
                   }
-                  IsaacPacketBuffer.setStartupProgress(3.0f, -102, c.a(17, ArchiveLoadProgress.field_g, "", DottedFocusRenderer.field_c, MembershipPriceTable.field_a));
+                  IsaacPacketBuffer.setStartupProgress(3.0f, -102, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, ArchiveLoadProgress.field_g, "", DottedFocusRenderer.field_c, MembershipPriceTable.field_a));
                   return false;
                 }
-                IsaacPacketBuffer.setStartupProgress(2.0f, -80, c.a(17, ol.field_e, "kartika13", l.field_c, ArchiveLoadStage.field_d));
+                IsaacPacketBuffer.setStartupProgress(2.0f, -80, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, ol.field_e, "kartika13", l.field_c, ArchiveLoadStage.field_d));
                 return false;
               }
-              IsaacPacketBuffer.setStartupProgress(1.0f, 84, c.a(17, ArchiveSourceManager.field_i, "basic", MenuSelectionInput.field_d, ArchiveLoadStage.field_d));
+              IsaacPacketBuffer.setStartupProgress(1.0f, 84, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, ArchiveSourceManager.field_i, "basic", MenuSelectionInput.field_d, ArchiveLoadStage.field_d));
               return false;
             }
             if (MouseWheelInput.field_c == null) {
@@ -737,7 +737,7 @@ public final class Torquing extends NetworkGameClient {
               MouseWheelInput.field_c[16] = UnderlinedTextRenderer.loadModelByName(MembershipPriceTable.field_a, "", "powerups/letter_g", (byte) -128);
               MouseWheelInput.field_c[17] = UnderlinedTextRenderer.loadModelByName(MembershipPriceTable.field_a, "", "powerups/skin_tennisball", (byte) -124);
               MeshScalingSupport.scaleMeshToRadius(MouseWheelInput.field_c[17].field_l, (byte) 13, 31);
-              MouseWheelInput.field_c[18] = new Model(new jl(30, false));
+              MouseWheelInput.field_c[18] = new Model(new FootballSkinMesh(30, false));
               MouseWheelInput.field_c[19] = UnderlinedTextRenderer.loadModelByName(MembershipPriceTable.field_a, "", "powerups/skin_marble", (byte) -126);
               MeshScalingSupport.scaleMeshToRadius(MouseWheelInput.field_c[19].field_l, (byte) 13, 31);
               MouseWheelInput.field_c[20] = UnderlinedTextRenderer.loadModelByName(MembershipPriceTable.field_a, "", "powerups/skin_ballbearing", (byte) -119);
@@ -781,7 +781,7 @@ public final class Torquing extends NetworkGameClient {
               var3 = var32;
               for (var4_int = 0; var4_int < var60.length; var4_int++) {
                 var5 = var60[var4_int];
-                var3[var4_int] = (short)(ie.bitwiseAnd(127, var5) + 8704);
+                var3[var4_int] = (short)(FixedPointTrigSupport.bitwiseAnd(127, var5) + 8704);
               }
               MouseWheelInput.field_c[30] = UnderlinedTextRenderer.loadModelByName(MembershipPriceTable.field_a, "", "obstacles/traffic_cone", (byte) -123);
               MouseWheelInput.field_c[31] = UnderlinedTextRenderer.loadModelByName(MembershipPriceTable.field_a, "", "obstacles/traffic_lights_tall", (byte) -121);
@@ -979,7 +979,7 @@ public final class Torquing extends NetworkGameClient {
                 var24 = var62[var20];
                 var25 = var24 & 16711935;
                 var26 = var24 & 65280;
-                var19[var20] = UiWidget.intOr(ie.bitwiseAnd(65280 * var22 + var26 * var23, 16711865) >> 8, ie.bitwiseAnd(16711935, var25 * var23 + var22 * 16711935 >> 8));
+                var19[var20] = UiWidget.intOr(FixedPointTrigSupport.bitwiseAnd(65280 * var22 + var26 * var23, 16711865) >> 8, FixedPointTrigSupport.bitwiseAnd(16711935, var25 * var23 + var22 * 16711935 >> 8));
               }
             }
             AchievementUnlockEvent.field_n[11].trimTransparentBorders();
@@ -1327,7 +1327,7 @@ public final class Torquing extends NetworkGameClient {
                 }
               }
               if (PacketReceiveState.field_b >> 1 == GzipDecompressor.field_b) {
-                ie.field_b.field_e.clear(param0 + 108);
+                FixedPointTrigSupport.field_b.field_e.clear(param0 + 108);
                 SpriteBase.field_h = -1;
                 NineSliceSprite.field_c = GzipDecompressor.field_c;
                 MenuScreenState.field_f[NineSliceSprite.field_c].field_i = 0;
@@ -1338,25 +1338,25 @@ public final class Torquing extends NetworkGameClient {
                   if (3 != var11) {
                     if (var11 == 7) {
                       if (250 <= PacketReceiveState.field_b) {
-                        this.transitionGameScreen(true, ie.field_b.field_L, 5, var6 != 0);
+                        this.transitionGameScreen(true, FixedPointTrigSupport.field_b.field_L, 5, var6 != 0);
                       } else {
                         if (PacketReceiveState.field_b > 2 * GzipDecompressor.field_b &&
                           var5 != 0) {
-                          this.transitionGameScreen(true, ie.field_b.field_L, 5, true);
+                          this.transitionGameScreen(true, FixedPointTrigSupport.field_b.field_L, 5, true);
                         } else {
                           if (2 * GzipDecompressor.field_b < PacketReceiveState.field_b &&
                             var4 != 0) {
-                            this.transitionGameScreen(true, ie.field_b.field_L, 5, false);
+                            this.transitionGameScreen(true, FixedPointTrigSupport.field_b.field_L, 5, false);
                           }
                         }
                       }
                     } else {
                       if (var11 == 4) {
                         var11 = 0;
-                        if (ie.field_b.field_L != GzipDecompressor.field_c) {
-                          var12 = ie.field_b.field_d.field_m;
+                        if (FixedPointTrigSupport.field_b.field_L != GzipDecompressor.field_c) {
+                          var12 = FixedPointTrigSupport.field_b.field_d.field_m;
                         } else {
-                          var12 = ie.field_b.field_d;
+                          var12 = FixedPointTrigSupport.field_b.field_d;
                         }
                         if (var12.field_e != null) {
                           var11 = 2 * var12.field_e.getContentHeight(false);
@@ -1364,14 +1364,14 @@ public final class Torquing extends NetworkGameClient {
                         if (2 * GzipDecompressor.field_b < PacketReceiveState.field_b) {
                           if (var11 > PacketReceiveState.field_b) {
                             if (var5 != 0) {
-                              this.transitionGameScreen(true, ie.field_b.field_L, 5, true);
+                              this.transitionGameScreen(true, FixedPointTrigSupport.field_b.field_L, 5, true);
                             } else {
                               if (var4 != 0) {
-                                this.transitionGameScreen(true, ie.field_b.field_L, 5, false);
+                                this.transitionGameScreen(true, FixedPointTrigSupport.field_b.field_L, 5, false);
                               }
                             }
                           } else {
-                            this.transitionGameScreen(true, ie.field_b.field_L, 5, var6 != 0);
+                            this.transitionGameScreen(true, FixedPointTrigSupport.field_b.field_L, 5, var6 != 0);
                           }
                         }
                       } else {
@@ -1381,7 +1381,7 @@ public final class Torquing extends NetworkGameClient {
                               if (var11 == 5) {
                                 if (GzipDecompressor.field_b <= PacketReceiveState.field_b / 2) {
                                   SpriteBase.field_h = -1;
-                                  SingleChildWidgetContainer.restartMusicWithPlayer(ResourceArchive.field_k[ie.field_b.field_q], 0);
+                                  SingleChildWidgetContainer.restartMusicWithPlayer(ResourceArchive.field_k[FixedPointTrigSupport.field_b.field_q], 0);
                                 }
                               } else {
                                 if (var11 == 8) {
@@ -1414,11 +1414,11 @@ public final class Torquing extends NetworkGameClient {
                                   if (var10 == 0) {
                                     if (var7 != 0 &&
                                       GzipDecompressor.field_b * 2 == PacketReceiveState.field_b) {
-                                      ie.field_b.advanceToNextLevel(1);
+                                      FixedPointTrigSupport.field_b.advanceToNextLevel(1);
                                     }
                                   } else {
                                     if (var8 != 0) {
-                                      ie.field_b.prepareRunScoreDisplay(9);
+                                      FixedPointTrigSupport.field_b.prepareRunScoreDisplay(9);
                                       this.transitionGameScreen(true, 10, 12, var9 != 0);
                                     } else {
                                       if (var7 != 0) {
@@ -1431,21 +1431,21 @@ public final class Torquing extends NetworkGameClient {
                                 } else {
                                   if (9 == var11) {
                                     if (PacketReceiveState.field_b == 2 * GzipDecompressor.field_b) {
-                                      ie.field_b.advanceToNextLevel(param0 + 109);
+                                      FixedPointTrigSupport.field_b.advanceToNextLevel(param0 + 109);
                                       LruNodeCache.resetFrameTimingHistory(6639);
                                     } else {
                                       if (250 > PacketReceiveState.field_b) {
                                         if (GzipDecompressor.field_b * 2 < PacketReceiveState.field_b &&
                                           var5 != 0) {
-                                          this.transitionGameScreen(true, ie.field_b.field_L, 4, true);
+                                          this.transitionGameScreen(true, FixedPointTrigSupport.field_b.field_L, 4, true);
                                         } else {
                                           if (2 * GzipDecompressor.field_b < PacketReceiveState.field_b &&
                                             var4 != 0) {
-                                            this.transitionGameScreen(true, ie.field_b.field_L, 4, false);
+                                            this.transitionGameScreen(true, FixedPointTrigSupport.field_b.field_L, 4, false);
                                           }
                                         }
                                       } else {
-                                        this.transitionGameScreen(true, ie.field_b.field_L, 4, var6 != 0);
+                                        this.transitionGameScreen(true, FixedPointTrigSupport.field_b.field_L, 4, var6 != 0);
                                       }
                                     }
                                   }
@@ -1469,15 +1469,15 @@ public final class Torquing extends NetworkGameClient {
                           } else {
                             if (GzipDecompressor.field_b <= PacketReceiveState.field_b / 2) {
                               SpriteBase.field_h = -1;
-                              SingleChildWidgetContainer.restartMusicWithPlayer(ResourceArchive.field_k[ie.field_b.field_q], 0);
+                              SingleChildWidgetContainer.restartMusicWithPlayer(ResourceArchive.field_k[FixedPointTrigSupport.field_b.field_q], 0);
                             }
                           }
                         } else {
                           var11 = 0;
-                          if (GzipDecompressor.field_c == ie.field_b.field_L) {
-                            var12 = ie.field_b.field_d;
+                          if (GzipDecompressor.field_c == FixedPointTrigSupport.field_b.field_L) {
+                            var12 = FixedPointTrigSupport.field_b.field_d;
                           } else {
-                            var12 = ie.field_b.field_d.field_m;
+                            var12 = FixedPointTrigSupport.field_b.field_d.field_m;
                           }
                           if (var12.field_e != null) {
                             var11 = 2 * var12.field_e.getContentHeight(false);
@@ -1498,7 +1498,7 @@ public final class Torquing extends NetworkGameClient {
                               }
                             }
                           } else {
-                            ie.field_b.advanceToNextLevel(1);
+                            FixedPointTrigSupport.field_b.advanceToNextLevel(1);
                             LruNodeCache.resetFrameTimingHistory(6639);
                           }
                         }
@@ -1509,17 +1509,17 @@ public final class Torquing extends NetworkGameClient {
                       if (GzipDecompressor.field_b * 2 < PacketReceiveState.field_b &&
                         var5 != 0) {
                         NineSliceSprite.field_c = -1;
-                        this.transitionGameScreen(true, ie.field_b.field_L, 4, true);
+                        this.transitionGameScreen(true, FixedPointTrigSupport.field_b.field_L, 4, true);
                       } else {
                         if (2 * GzipDecompressor.field_b < PacketReceiveState.field_b &&
                           var4 != 0) {
                           NineSliceSprite.field_c = -1;
-                          this.transitionGameScreen(true, ie.field_b.field_L, 4, false);
+                          this.transitionGameScreen(true, FixedPointTrigSupport.field_b.field_L, 4, false);
                         }
                       }
                     } else {
                       NineSliceSprite.field_c = -1;
-                      this.transitionGameScreen(true, ie.field_b.field_L, 4, var6 != 0);
+                      this.transitionGameScreen(true, FixedPointTrigSupport.field_b.field_L, 4, var6 != 0);
                     }
                   }
                 } else {
@@ -1546,7 +1546,7 @@ public final class Torquing extends NetworkGameClient {
                   }
                   if (11 == GzipDecompressor.field_c &&
                     UnderlinedTextRenderer.isGuestSession((byte) 76)) {
-                    ie.field_b = null;
+                    FixedPointTrigSupport.field_b = null;
                     SingleChildWidgetContainer.field_y.clear(0);
                     AchievementStateRequest.field_k = 0;
                     AchievementUnlockState.field_b = 0;
@@ -1631,7 +1631,7 @@ public final class Torquing extends NetworkGameClient {
           var2_int = GzipDecompressor.field_b;
           MouseInputHandler.field_b = new int[var2_int];
           for (var3 = 1; var3 < var2_int; var3++) {
-            MouseInputHandler.field_b[var3] = FullscreenStatusDialog.bitwiseXor(65535, vi.field_a[-var3 + var2_int]);
+            MouseInputHandler.field_b[var3] = FullscreenStatusDialog.bitwiseXor(65535, DitheredSpriteRenderer.field_a[-var3 + var2_int]);
           }
           if (param0 <= 69) {
             this.field_t = (TooltipPanel) null;
@@ -1673,7 +1673,7 @@ public final class Torquing extends NetworkGameClient {
             stackIn_9_0 = var2;
             if (TranslucentSpriteLayer.field_i == null) {
               stackIn_11_0 = stackIn_9_0;
-              if (!ae.field_ib) {
+              if (!ContactRosterEntry.field_ib) {
                 stackIn_12_0 = stackIn_11_0;
                 stackIn_12_1 = false;
                 decompiledFrameRemainder0 = false;
@@ -1696,15 +1696,15 @@ public final class Torquing extends NetworkGameClient {
               if (NineSliceSprite.field_c != -1) {
                 MenuScreenState.field_f[NineSliceSprite.field_c].renderMenuScreen(93);
               } else {
-                ie.field_b.renderLevelRun(false);
+                FixedPointTrigSupport.field_b.renderLevelRun(false);
               }
             } else {
               this.drawScreenTransition(3);
             }
-            if (ie.field_b != null) {
-              var3_ref_tj = (AchievementUnlockEvent) (ie.field_b.field_B.beginBackward(0));
+            if (FixedPointTrigSupport.field_b != null) {
+              var3_ref_tj = (AchievementUnlockEvent) (FixedPointTrigSupport.field_b.field_B.beginBackward(0));
               if (var3_ref_tj != null) {
-                var5 = ie.field_b.field_n;
+                var5 = FixedPointTrigSupport.field_b.field_n;
                 if (var5 >= 80) {
                   if (var5 < 230) {
                     var4 = 8;
@@ -1722,7 +1722,7 @@ public final class Torquing extends NetworkGameClient {
             if (param0 != 73) {
               return;
             }
-            if (on.b(160)) {
+            if (MenuBackdropState.isMenuOverlayVisible(160)) {
               SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_j, SoftwareRasterizer.field_d);
               LevelCompletionUpdate.a(14, 14, ShapeRasterTextureOperation.field_t, (byte) -4);
             }
@@ -1733,8 +1733,8 @@ public final class Torquing extends NetworkGameClient {
               }
             }
             if (FullscreenNoticeType.a(64) &&
-              !on.b(160)) {
-              stackIn_57_0 = (TranslucentSpriteLayer.field_i != null) || (ae.field_ib);
+              !MenuBackdropState.isMenuOverlayVisible(160)) {
+              stackIn_57_0 = (TranslucentSpriteLayer.field_i != null) || (ContactRosterEntry.field_ib);
               PacketReceiveState.a(stackIn_57_0, -25564);
             }
             ChecksummedPayloadRequest.drawRasterToCanvas((java.awt.Canvas) (var2), 0, 0, -122);
@@ -1767,10 +1767,10 @@ public final class Torquing extends NetworkGameClient {
             this.loadInterfaceFonts(-66);
           }
           GameKeyHandler.field_a[var3_int].drawOpaque(0, 0);
-          if (ie.field_b.field_L == param0) {
-            var4 = ie.field_b.field_d;
+          if (FixedPointTrigSupport.field_b.field_L == param0) {
+            var4 = FixedPointTrigSupport.field_b.field_d;
           } else {
-            var4 = ie.field_b.field_d.field_m;
+            var4 = FixedPointTrigSupport.field_b.field_d.field_m;
           }
           if (var4.field_e == null) {
             dupTemp$0 = new TooltipPanel(FullscreenStatusDialog.field_Q, 0, 372, 286, GameKeyHandler.field_a[var3_int], -34, -159);
@@ -1822,9 +1822,9 @@ public final class Torquing extends NetworkGameClient {
           stackIn_9_1 = 23;
           stackIn_10_2 = (null != TranslucentSpriteLayer.field_i);
           this.updateClientServices((byte) stackIn_9_1, stackIn_10_2);
-          if (w.field_F) {
+          if (InheritedWidgetStyle.field_F) {
             this.initializeAssetArchives(26418);
-            w.field_F = false;
+            InheritedWidgetStyle.field_F = false;
           }
           var2_int = 0;
           if (!DisplayMode.a(-1)) {
@@ -1837,7 +1837,7 @@ public final class Torquing extends NetworkGameClient {
             } else {
               if (null == MeshSlotEffect.field_c) {
                 if (DottedFocusRenderer.field_f == null) {
-                  if (on.b(160)) {
+                  if (MenuBackdropState.isMenuOverlayVisible(160)) {
                     if (SectorCacheStore.field_e == -1) {
                       var3 = FullscreenOverlayInput.pollFullscreenOverlayAction(false);
                       if (var3 != 3) {
@@ -1852,7 +1852,7 @@ public final class Torquing extends NetworkGameClient {
                       } else {
                         ColorGradientTextureOperation.a(true, MatchingFieldValidator.field_m.field_x, (Sprite[]) null, 0, FullscreenStatusDialog.field_Q, 0, (Sprite[]) null, 3, 320, 0, MatchingFieldValidator.field_m.field_x * 3 / 2, 240);
                       }
-                      if (!on.b(160)) {
+                      if (!MenuBackdropState.isMenuOverlayVisible(160)) {
                         MenuScreenState.field_f[NineSliceSprite.field_c].initializeMenuScreen((byte) 82, true);
                       }
                     } else {
@@ -1902,7 +1902,7 @@ public final class Torquing extends NetworkGameClient {
                     SocketConnector.field_f == 0) {
                     NineSliceSprite.field_c = 2;
                   }
-                  c.a(this, 9072);
+                  MenuScreenInitializer.initializeMenuScreens(this, 9072);
                 }
               }
             }
@@ -1927,7 +1927,7 @@ public final class Torquing extends NetworkGameClient {
               SceneMeshBatch.field_o = SceneMeshBatch.field_o + 1;
               if (-1 == SpriteBase.field_h) {
                 if (NineSliceSprite.field_c == -1) {
-                  ie.field_b.updateLevelRun(40);
+                  FixedPointTrigSupport.field_b.updateLevelRun(40);
                 } else {
                   dupTemp$1 = MenuScreenState.field_f[NineSliceSprite.field_c];
                   dupTemp$1.field_i = dupTemp$1.field_i + 1;
@@ -1944,7 +1944,7 @@ public final class Torquing extends NetworkGameClient {
                 fieldTemp$2 = PacketReceiveState.field_b + 1;
                 PacketReceiveState.field_b = PacketReceiveState.field_b + 1;
                 if (32 == fieldTemp$2) {
-                  if (on.b(160)) {
+                  if (MenuBackdropState.isMenuOverlayVisible(160)) {
                     RangeRemapTextureOperation.a(true);
                   } else {
                     IntrusiveNodeHashTable.returnToLoginScreen(-124);
@@ -1974,7 +1974,7 @@ public final class Torquing extends NetworkGameClient {
                         }
                       }
                     } else {
-                      ie.field_b.prepareRunScoreDisplay(9);
+                      FixedPointTrigSupport.field_b.prepareRunScoreDisplay(9);
                       if (NineSliceSprite.field_c == 7) {
                         NineSliceSprite.field_c = 2;
                       }
@@ -1988,13 +1988,13 @@ public final class Torquing extends NetworkGameClient {
               }
             }
           }
-          if (null != ie.field_b &&
-            ie.field_b.field_B.beginBackward(0) != null) {
-            fieldTemp$4 = ie.field_b.field_n + 1;
-            ie.field_b.field_n = ie.field_b.field_n + 1;
+          if (null != FixedPointTrigSupport.field_b &&
+            FixedPointTrigSupport.field_b.field_B.beginBackward(0) != null) {
+            fieldTemp$4 = FixedPointTrigSupport.field_b.field_n + 1;
+            FixedPointTrigSupport.field_b.field_n = FixedPointTrigSupport.field_b.field_n + 1;
             if (fieldTemp$4 == 335) {
-              ie.field_b.field_n = 0;
-              ie.field_b.field_B.removeLast((byte) -86);
+              FixedPointTrigSupport.field_b.field_n = 0;
+              FixedPointTrigSupport.field_b.field_B.removeLast((byte) -86);
             }
           }
           while (MeshSlotEffect.pollSimulatedPacketDelay(ArchiveRequest.field_s, (byte) 21)) {
@@ -2062,7 +2062,7 @@ public final class Torquing extends NetworkGameClient {
               var3 != 3 &&
               var3 != 7) {
               if (var3 == 2) {
-                ie.field_b.renderLevelRun(false);
+                FixedPointTrigSupport.field_b.renderLevelRun(false);
               } else if (6 != var3 &&
                 8 != var3) {
                 if (var3 == 4) {
@@ -2077,7 +2077,7 @@ public final class Torquing extends NetworkGameClient {
                   this.drawWorldProgressScreen(96, 1);
                 }
               } else {
-                ie.field_b.renderLevelRun(false);
+                FixedPointTrigSupport.field_b.renderLevelRun(false);
               }
             } else {
               MenuScreenState.field_f[NineSliceSprite.field_c].renderMenuScreen(93);
@@ -2113,11 +2113,11 @@ public final class Torquing extends NetworkGameClient {
                 MenuScreenState.field_f[GzipDecompressor.field_c].renderMenuScreen(93);
               }
             } else {
-              ie.field_b.renderLevelRun(false);
+              FixedPointTrigSupport.field_b.renderLevelRun(false);
             }
             if (GzipDecompressor.field_b > var2_int) {
               mk.field_b.setAsRasterTarget(-86);
-              vi.a(var2_int, AccountRequestState.field_b, 0, 0, vi.field_a);
+              DitheredSpriteRenderer.drawRgbSpriteWithDither(var2_int, AccountRequestState.field_b, 0, 0, DitheredSpriteRenderer.field_a);
             }
           }
           return;
@@ -2250,7 +2250,7 @@ public final class Torquing extends NetworkGameClient {
           var20 = TooltipPanel.field_l.getFileByName(param0 - 116, "smallfont", "");
           FullscreenStatusDialog.field_N = CheckboxWidget.buildIndexedGlyphFont(var9, 256, var20);
           MatchingFieldValidator.field_m = PasswordFieldRenderer.buildTrimmedAlphaBitmapFont(var9, -1, var20);
-          FullscreenStatusDialog.field_Q = ob.a(1579032, new int[]{4473924, 12632256, 13421772}, var20, true, var9);
+          FullscreenStatusDialog.field_Q = OutlinedBitmapFontFactory.buildOutlinedBitmapFont(1579032, new int[]{4473924, 12632256, 13421772}, var20, true, var9);
           var15 = FullscreenStatusDialog.field_Q.field_O[0];
           var11 = var15;
           var4 = var11;
@@ -2285,7 +2285,7 @@ public final class Torquing extends NetworkGameClient {
           var5 = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -121, "", "minifont");
           var21 = TooltipPanel.field_l.getFileByName(-114, "minifont", "");
           MeshVertexNormal.field_c = CheckboxWidget.buildIndexedGlyphFont(var5, 256, var21);
-          CubicCurveRasterizer.field_c = ob.a(1579032, new int[]{4473924, 8421504}, var21, true, var5);
+          CubicCurveRasterizer.field_c = OutlinedBitmapFontFactory.buildOutlinedBitmapFont(1579032, new int[]{4473924, 8421504}, var21, true, var5);
           CubicCurveRasterizer.field_c.field_x = CubicCurveRasterizer.field_c.field_x - 1;
           var17 = CubicCurveRasterizer.field_c.field_O[0];
           var13 = var17;

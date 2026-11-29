@@ -45,12 +45,12 @@ final class GrayscaleTintTextureOperation extends TextureOperation {
             var4 = AccountNameNormalizer.normalizeAccountName(param2, 116);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!ra.isAccountNameSeparator(var4.charAt(0), 252) &&
-                !ra.isAccountNameSeparator(var4.charAt(var4.length() - 1), 252)) {
+              if (!AccountNameCharacterRules.isAccountNameSeparator(var4.charAt(0), 252) &&
+                !AccountNameCharacterRules.isAccountNameSeparator(var4.charAt(var4.length() - 1), 252)) {
                 var5 = 0;
                 for (var6 = 0; var6 < param2.length(); var6++) {
                   var7 = param2.charAt(var6);
-                  if (ra.isAccountNameSeparator((char) var7, 252)) {
+                  if (AccountNameCharacterRules.isAccountNameSeparator((char) var7, 252)) {
                     var5++;
                   } else {
                     var5 = 0;

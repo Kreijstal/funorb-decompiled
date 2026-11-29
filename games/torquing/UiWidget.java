@@ -187,7 +187,7 @@ class UiWidget extends IntrusiveNode {
           param8[11] = param4[1] / var12_double;
           param8[12] = param4[2] / var12_double;
           CombineTextureOperation.assembleContactConstraintMatrices(param0, param1, param7, param3, param5, 93);
-          var14 = ScaledRectangle.solveLinearComplementarity(jl.field_O, TileTextureOperation.field_w, (byte) 119);
+          var14 = ScaledRectangle.solveLinearComplementarity(FootballSkinMesh.field_O, TileTextureOperation.field_w, (byte) 119);
           if (var14 != null) {
             var15 = 0;
             while (!(var15 >= FramedPanelLayer.field_i)) {
@@ -217,7 +217,7 @@ class UiWidget extends IntrusiveNode {
               var16[4] = 0.0;
               var15_ref_double__[3] = 0.0;
               CombineTextureOperation.assembleContactConstraintMatrices(param0, param1, param7, param3, param5, 74);
-              var14 = ScaledRectangle.solveLinearComplementarity(jl.field_O, TileTextureOperation.field_w, (byte) 121);
+              var14 = ScaledRectangle.solveLinearComplementarity(FootballSkinMesh.field_O, TileTextureOperation.field_w, (byte) 121);
               if (var14 != null) {
                 var17_int = 0;
                 while (!(FramedPanelLayer.field_i <= var17_int)) {
@@ -250,10 +250,10 @@ class UiWidget extends IntrusiveNode {
             stackIn_58_0 = compareDoublesNaNResultNegative(0.0, var17);
             if (var19 == 0) {
               if (stackIn_58_0 != 0) {
-                param8[4] = param8[4] + ie.field_a[var16_int][1] * var17;
+                param8[4] = param8[4] + FixedPointTrigSupport.field_a[var16_int][1] * var17;
                 if (!param6) {
-                  param8[3] = param8[3] + var17 * ie.field_a[var16_int][0];
-                  param8[5] = param8[5] + var17 * ie.field_a[var16_int][2];
+                  param8[3] = param8[3] + var17 * FixedPointTrigSupport.field_a[var16_int][0];
+                  param8[5] = param8[5] + var17 * FixedPointTrigSupport.field_a[var16_int][2];
                 }
                 param8[10] = param8[10] + var17 * TranslucentSpriteLayer.field_f[var16_int][0];
                 param8[11] = param8[11] + TranslucentSpriteLayer.field_f[var16_int][1] * var17;

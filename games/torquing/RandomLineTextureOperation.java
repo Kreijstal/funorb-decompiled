@@ -297,7 +297,7 @@ final class RandomLineTextureOperation extends TextureOperation {
           TextLineMetrics var3 = (TextLineMetrics) null;
           RandomLineTextureOperation.a((BitmapFont) null, -27, 36, (String) null, (TextLineMetrics) null);
         }
-        ie.a(14837);
+        FixedPointTrigSupport.initializeTextureTrigTables(14837);
     }
 
     public static void clearStaticReferences(int param0) {

@@ -208,7 +208,7 @@ final class CrossedWaveMaskTextureOperation extends TextureOperation {
         if (param0 < 123) {
           return;
         }
-        ie.a(14837);
+        FixedPointTrigSupport.initializeTextureTrigTables(14837);
     }
 
     final void decodeParameter(PacketBuffer param0, int param1, int param2) {

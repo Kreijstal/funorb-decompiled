@@ -20,7 +20,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     final void drawWidget(int param0, byte param1, int param2, int param3) {
-        cd var6;
+        MeshVertexCapacitySupport var6;
         int var9;
         int var10;
         int var13;
@@ -54,7 +54,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var10Lifetime2;
         int var11Lifetime2;
         int var12Lifetime2;
-        cd var6Lifetime1;
+        MeshVertexCapacitySupport var6Lifetime1;
         Sprite var17Lifetime1;
         var19 = null;
         var26 = null;

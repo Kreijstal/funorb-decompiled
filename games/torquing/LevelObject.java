@@ -96,7 +96,7 @@ final class LevelObject extends LevelEntity {
             }
             return MouseWheelInput.field_c[this.field_r];
           }
-          var2 = (Model) (on.field_e.findByKey((long)this.field_k, (byte) 94));
+          var2 = (Model) (MenuBackdropState.field_e.findByKey((long)this.field_k, (byte) 94));
           if (var2 == null) {
             var8 = new Model(MouseWheelInput.field_c[this.field_r], true, false, true, true);
             var10 = var8;
@@ -119,7 +119,7 @@ final class LevelObject extends LevelEntity {
                 var8.field_l.field_m[var4] = (short)var3;
               }
             }
-            on.field_e.put(false, (long)this.field_k, var10);
+            MenuBackdropState.field_e.put(false, (long)this.field_k, var10);
           }
           return var2;
         }
@@ -162,7 +162,7 @@ final class LevelObject extends LevelEntity {
           }
           for (var5 = var9.field_l.faceCount - 1; var5 >= 0; var5--) {
             if (var7.field_l.field_m[var5] != 127) {
-              var9.field_l.field_m[var5] = (short)UiWidget.intOr(ie.bitwiseAnd((int) var7.field_l.field_m[var5], var4Lifetime1), var3Lifetime1);
+              var9.field_l.field_m[var5] = (short)UiWidget.intOr(FixedPointTrigSupport.bitwiseAnd((int) var7.field_l.field_m[var5], var4Lifetime1), var3Lifetime1);
             }
           }
           RankingRequest.field_k.put(false, (long)this.field_k, var9);

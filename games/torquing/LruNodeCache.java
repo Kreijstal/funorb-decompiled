@@ -21,7 +21,7 @@ final class LruNodeCache {
           MonochromeCacheRow.field_l[var1_int] = 0L;
         }
         for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
-          jl.field_V[var1_intLifetime1] = 0L;
+          FootballSkinMesh.field_V[var1_intLifetime1] = 0L;
         }
         if (param0 != 6639) {
           return;

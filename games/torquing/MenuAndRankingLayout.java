@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jn {
+final class MenuAndRankingLayout {
     static String field_a;
     static String field_b;
     static IndexedSprite[] field_c;
     static String field_d;
 
-    final static void a(int param0, int param1, int param2) {
+    final static void ensureRankingScratchCapacity(int param0, int param1, int param2) {
         if (null == SecondaryNodeHashTable.field_a ||
           !(param2 <= SecondaryNodeHashTable.field_a.length)) {
           SecondaryNodeHashTable.field_a = new int[2 * param2];
@@ -75,7 +75,7 @@ final class jn {
           var3_int = 0;
           if (param1 < 97) {
             var5 = (CharSequence) null;
-            jn.a((CharSequence) null, (byte) 7, true);
+            MenuAndRankingLayout.a((CharSequence) null, (byte) 7, true);
           }
           while (true) {
             if (var3_int >= param0.length()) {
@@ -102,7 +102,7 @@ final class jn {
         }
     }
 
-    final static void b(byte param0) {
+    final static void drawMenuOverlayOptions(byte param0) {
         int var3 = 0;
         int stackIn_18_0 = 0;
         String stackIn_24_0 = null;
@@ -196,7 +196,7 @@ final class jn {
               var9 = stackIn_43_0;
               var1_int = var1_int + WidgetContainer.field_z;
               if (var9 != null) {
-                var9.draw(-aq.field_b + var8Lifetime1, (ModalDialogHost.field_D << 1) + TextLineMetrics.field_d, (aq.field_b << 1) + var7Lifetime1, (byte) 119, var1_int);
+                var9.draw(-AccountFlowState.field_b + var8Lifetime1, (ModalDialogHost.field_D << 1) + TextLineMetrics.field_d, (AccountFlowState.field_b << 1) + var7Lifetime1, (byte) 119, var1_int);
               }
               var1_int = var1_int + ModalDialogHost.field_D;
             }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class w extends to {
+class InheritedWidgetStyle extends to {
     private int field_u;
     private BitmapFont field_x;
     private boolean field_z;
@@ -44,7 +44,7 @@ class w extends to {
     static boolean field_F;
     static String field_gb;
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void drawUnclippedShapeRectangleOutline(byte param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         RuntimeException decompiledCaughtException = null;
         int var7_int = 0;
         RuntimeException var7 = null;
@@ -83,7 +83,7 @@ class w extends to {
         }
     }
 
-    private final void a(int param0, w param1) {
+    private final void inheritStyle(int param0, InheritedWidgetStyle param1) {
         RuntimeException stackIn_100_0 = null;
         StringBuilder stackIn_100_1 = null;
         String stackIn_101_2 = null;
@@ -204,7 +204,7 @@ class w extends to {
             }
           }
           if (param0 != -1) {
-            w.a((byte) -63, 4, -50, -116, 122, 88, -38);
+            InheritedWidgetStyle.drawUnclippedShapeRectangleOutline((byte) -63, 4, -50, -116, 122, 88, -38);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -221,7 +221,7 @@ class w extends to {
         }
     }
 
-    w(long param0, w param1) {
+    InheritedWidgetStyle(long param0, InheritedWidgetStyle param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
@@ -234,17 +234,17 @@ class w extends to {
         field_gb = null;
     }
 
-    final static void c(byte param0) {
+    final static void drawMenuOverlayBackdrop(byte param0) {
         int var1 = MenuScreenState.getMenuContentWidth(-14225);
         int var2 = HashNoiseTextureOperation.g((byte) 124);
         if (param0 < 14) {
-          w.clearStaticReferences(-77);
+          InheritedWidgetStyle.clearStaticReferences(-77);
         }
         QuickChatPhrase.field_x.draw(WidgetVisualStyle.field_a - AccountServiceResult.field_h, var2 + (StripePatternTextureOperation.field_y << 1), (AccountServiceResult.field_h << 1) + var1, (byte) 79, ClippedEllipseRasterizer.field_d - StripePatternTextureOperation.field_y);
-        jn.b((byte) 122);
+        MenuAndRankingLayout.drawMenuOverlayOptions((byte) 122);
     }
 
-    private w(long param0, w param1, int param2, int param3, int param4, int param5, String param6) {
+    private InheritedWidgetStyle(long param0, InheritedWidgetStyle param1, int param2, int param3, int param4, int param5, String param6) {
         this.field_Q = true;
         this.field_J = -1;
         this.field_ab = -1;
@@ -260,7 +260,7 @@ class w extends to {
         this.field_w = false;
         try {
           this.key = param0;
-          this.a(-1, param1);
+          this.inheritStyle(-1, param1);
           if (param6 != null) {
             this.field_L = param6;
           }

@@ -149,7 +149,7 @@ final class IntHashTable {
                 IntrusiveDequeCursor.field_e = ScaledVectorShape.field_d.readString((byte) 126);
                 AchievementUnlockEvent.field_j = AccountNameNormalizer.normalizeAccountName((CharSequence) ((Object) IntrusiveDequeCursor.field_e), param2 + 82);
                 MeshDataBase.field_c = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
-                ef.field_a = w.field_cb;
+                ef.field_a = InheritedWidgetStyle.field_cb;
               }
               if (LevelEntity.field_i.getCredentialKind(false) != ResizableModalDialog.field_J) {
                 if (LevelEntity.field_i.getCredentialKind(false) == hg.field_f) {
@@ -708,7 +708,7 @@ final class IntHashTable {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         try {
-          km.a(30);
+          km.resetAccountFlowState(30);
           DialogHostState.field_a.closeAllDialogs(63);
           TextureMetadata.field_k = new LoginPanel(eo.field_a, (String) null, LocalizedTextFormatter.field_a, param0, param2);
           if (param3 != 4805) {

@@ -18,7 +18,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         try {
           if (null != ef.field_b) {
-            jl.field_S = 0;
+            FootballSkinMesh.field_S = 0;
             SliderScaleRenderer.field_f = 0;
             NoisePermutationEntry.field_x = true;
             var2_int = param0.getModifiers();
@@ -58,7 +58,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null == ef.field_b) {
             return;
           }
-          jl.field_S = 0;
+          FootballSkinMesh.field_S = 0;
           qi.field_b = param0.getX();
           SliderScaleRenderer.field_b = param0.getY();
           NoisePermutationEntry.field_x = true;
@@ -110,7 +110,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         try {
           if (ef.field_b != null) {
-            jl.field_S = 0;
+            FootballSkinMesh.field_S = 0;
             SocketJs5Transport.field_u = param0.getX();
             PolygonShadowCaster.field_r = param0.getY();
             km.correctedCurrentTimeMillis(-1);
@@ -213,7 +213,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
           if (ef.field_b != null) {
-            jl.field_S = 0;
+            FootballSkinMesh.field_S = 0;
             qi.field_b = -1;
             SliderScaleRenderer.field_b = -1;
             NoisePermutationEntry.field_x = true;
@@ -226,7 +226,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseDragged(java.awt.event.MouseEvent param0) {
         try {
           if (ef.field_b != null) {
-            jl.field_S = 0;
+            FootballSkinMesh.field_S = 0;
             qi.field_b = param0.getX();
             SliderScaleRenderer.field_b = param0.getY();
             NoisePermutationEntry.field_x = true;
@@ -246,7 +246,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (ef.field_b == null) {
             return;
           }
-          jl.field_S = 0;
+          FootballSkinMesh.field_S = 0;
           qi.field_b = param0.getX();
           SliderScaleRenderer.field_b = param0.getY();
           NoisePermutationEntry.field_x = true;

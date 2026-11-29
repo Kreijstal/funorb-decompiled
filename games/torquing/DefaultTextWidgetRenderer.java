@@ -96,7 +96,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var24 == 0 &&
             var25 != 0 &&
             var26 == 0) {
-            cd.a(var31, param1 ^ -22914, 2);
+            MeshVertexCapacitySupport.ensureMeshVertexCapacity(var31, param1 ^ -22914, 2);
             var27 = var31.findOrAddVertex((var11 + var10) / 2, (var15 + var14) / 2, (var19 + var18) / 2);
             var28 = var31.findOrAddVertex((var12 + var13) / 2, (var17 + var16) / 2, (var21 + var20) / 2);
             DefaultTextWidgetRenderer.a(var27, 5265, var28, param3, param4, param5, param6, param7, param8);
@@ -107,7 +107,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var24 != 0 &&
             var25 == 0 &&
             var26 != 0) {
-            cd.a(var31, -19729, 2);
+            MeshVertexCapacitySupport.ensureMeshVertexCapacity(var31, -19729, 2);
             var27Lifetime1 = var31.findOrAddVertex((var12 + var11) / 2, (var16 + var15) / 2, (var20 + var19) / 2);
             var28Lifetime1 = var31.findOrAddVertex((var13 + var10) / 2, (var14 + var17) / 2, (var18 + var21) / 2);
             DefaultTextWidgetRenderer.a(var27Lifetime1, 5265, var28Lifetime1, param4, param0, param5, param6, param7, param8);
@@ -475,10 +475,10 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           Exception var1 = null;
           int decompiledRegionSelector0 = 0;
           Throwable decompiledCaughtException = null;
-          if (jl.field_W != null) {
+          if (FootballSkinMesh.field_W != null) {
             try {
-              jl.field_W.seek(false, 0L);
-              jl.field_W.write(-1, 24, ScaledVectorShape.field_d.position, ScaledVectorShape.field_d.payload);
+              FootballSkinMesh.field_W.seek(false, 0L);
+              FootballSkinMesh.field_W.write(-1, 24, ScaledVectorShape.field_d.position, ScaledVectorShape.field_d.payload);
               decompiledRegionSelector0 = 0;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

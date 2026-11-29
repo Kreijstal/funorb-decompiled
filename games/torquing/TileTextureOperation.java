@@ -186,7 +186,7 @@ final class TileTextureOperation extends TextureOperation {
         try {
           var2 = FlipTextureOperation.getCookieValue("jagex-last-login-method", param1, (byte) -118);
           if (var2 == null) {
-            stackIn_4_0 = jf.field_c;
+            stackIn_4_0 = StartupLogoRenderer.field_c;
             return stackIn_4_0;
           }
           var3 = ji.b(21169);
@@ -196,7 +196,7 @@ final class TileTextureOperation extends TextureOperation {
               if (param0) {
                 TileTextureOperation.clearDecodedSpriteData(104);
               }
-              stackIn_14_0 = jf.field_c;
+              stackIn_14_0 = StartupLogoRenderer.field_c;
               return stackIn_14_0;
             }
             var5 = var3[var4];

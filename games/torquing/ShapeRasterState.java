@@ -62,7 +62,7 @@ final class ShapeRasterState {
               var6 = MenuScreen.measureMenuText(true, -90, NormalMapTextureOperation.field_z[var3_int]);
               var4 = var4 + WidgetContainer.field_z;
               var7 = -(var6 >> 1) + CrossedWaveMaskTextureOperation.field_A;
-              if (l.containsPointInRectangle((ModalDialogHost.field_D << 1) + TextLineMetrics.field_d, param2, param0 + 6821, param1, (aq.field_b << 1) + var6, var7 - aq.field_b, var4)) {
+              if (l.containsPointInRectangle((ModalDialogHost.field_D << 1) + TextLineMetrics.field_d, param2, param0 + 6821, param1, (AccountFlowState.field_b << 1) + var6, var7 - AccountFlowState.field_b, var4)) {
                 stackIn_9_0 = var5;
                 return stackIn_9_0;
               }
@@ -82,8 +82,8 @@ final class ShapeRasterState {
     }
 
     final static Boolean a(int param0) {
-        Boolean var1 = jl.field_T;
-        jl.field_T = null;
+        Boolean var1 = FootballSkinMesh.field_T;
+        FootballSkinMesh.field_T = null;
         if (param0 >= -12) {
           field_g = 126;
         }

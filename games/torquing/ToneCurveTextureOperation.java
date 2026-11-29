@@ -268,7 +268,7 @@ final class ToneCurveTextureOperation extends TextureOperation {
           ResourceArchive var3 = (ResourceArchive) null;
           ToneCurveTextureOperation.a(76, (ResourceArchive) null, (ResourceArchive) null);
         }
-        ie.a(14837);
+        FixedPointTrigSupport.initializeTextureTrigTables(14837);
         this.buildToneCurveLookup(false);
     }
 
@@ -326,8 +326,8 @@ final class ToneCurveTextureOperation extends TextureOperation {
             String var4 = (String) null;
             ToneCurveTextureOperation.a('\021', (String) null, -20);
           }
-          qm.field_a = param1;
-          ae.field_mb = param2;
+          ContactLookupSupport.field_a = param1;
+          ContactRosterEntry.field_mb = param2;
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "kc.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

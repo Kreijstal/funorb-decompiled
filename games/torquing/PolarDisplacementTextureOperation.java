@@ -118,7 +118,7 @@ final class PolarDisplacementTextureOperation extends TextureOperation {
         if (param0 < 123) {
           this.getMonochromeRow((byte) -2, 21);
         }
-        ie.a(14837);
+        FixedPointTrigSupport.initializeTextureTrigTables(14837);
     }
 
     final int[][] getColorRow(int param0, int param1) {

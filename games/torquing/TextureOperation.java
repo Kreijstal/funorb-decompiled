@@ -84,7 +84,7 @@ abstract class TextureOperation extends IntrusiveNode {
             TextureOperation.clearStaticReferences((byte) 72);
             return;
           }
-          ValidationStatusIcon.field_E = ValidationStatusIcon.field_E + ra.field_c;
+          ValidationStatusIcon.field_E = ValidationStatusIcon.field_E + AccountNameCharacterRules.field_c;
           AchievementUnlockEvent.field_l = AchievementUnlockEvent.field_l + ScaledRectangle.field_g;
           if (param0 >= 53) {
             return;

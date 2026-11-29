@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class c {
-    final static void a(Torquing param0, int param1) {
+final class MenuScreenInitializer {
+    final static void initializeMenuScreens(Torquing param0, int param1) {
         if (param1 != 9072) {
           return;
         }
@@ -27,7 +27,7 @@ final class c {
         }
     }
 
-    final static String a(int param0, String param1, String param2, String param3, ResourceArchive param4) {
+    final static String formatArchiveGroupLoadingProgress(int param0, String param1, String param2, String param3, ResourceArchive param4) {
         RuntimeException var5 = null;
         String stackIn_2_0 = null;
         String stackIn_6_0 = null;
@@ -88,7 +88,7 @@ final class c {
     final static int a(int param0) {
         if (param0 != 24852) {
           Torquing var2 = (Torquing) null;
-          c.a((Torquing) null, -37);
+          MenuScreenInitializer.initializeMenuScreens((Torquing) null, -37);
           return MeshDataBase.field_b;
         }
         return MeshDataBase.field_b;
@@ -105,7 +105,7 @@ final class c {
         try {
           if (param0 != 11) {
             var3 = (ResourceArchive) null;
-            c.a(18, (String) null, (String) null, (String) null, (ResourceArchive) null);
+            MenuScreenInitializer.formatArchiveGroupLoadingProgress(18, (String) null, (String) null, (String) null, (ResourceArchive) null);
           }
           stackIn_3_0 = new ScaledRectangle(param1.readShort(65536), param1.readShort(65536), param1.readShort(param0 ^ 65547), param1.readShort(65536), param1.readUnsignedMedium((byte) 62), param1.readUnsignedMedium((byte) 62), param1.readUnsignedByte((byte) -101));
           return stackIn_3_0;

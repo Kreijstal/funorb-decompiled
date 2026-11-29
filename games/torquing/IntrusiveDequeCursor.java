@@ -167,10 +167,10 @@ final class IntrusiveDequeCursor {
           var17 = new Sprite(param2.getFileByName(-126, "", "button.gif"), (java.awt.Component) ((Object) k.field_d));
           DelegatingCanvas.a("dropdown", 31094, param3, "commonui");
           var5 = ip.loadIndexedSpritesByName(param3, -126, "commonui", "screen_options");
-          jn.field_c = new IndexedSprite[4];
+          MenuAndRankingLayout.field_c = new IndexedSprite[4];
           ShapeRasterTextureOperation.field_s = new IndexedSprite[4];
           ChecksummedPayloadRequest.field_l = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{ChecksummedPayloadRequest.field_l, ShapeRasterTextureOperation.field_s, jn.field_c};
+          var6 = new IndexedSprite[][]{ChecksummedPayloadRequest.field_l, ShapeRasterTextureOperation.field_s, MenuAndRankingLayout.field_c};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;
@@ -186,7 +186,7 @@ final class IntrusiveDequeCursor {
             var14 = var6[var9];
             var10 = var14;
             for (var11_int = 0; var11_int < var14.length; var11_int++) {
-              var14[var11_int] = jj.a(var5[var9], var19[var11_int], 0);
+              var14[var11_int] = FullscreenFrameSupport.copyIndexedSpriteWithPalette(var5[var9], var19[var11_int], 0);
             }
           }
           var9Lifetime1 = var17.field_t;

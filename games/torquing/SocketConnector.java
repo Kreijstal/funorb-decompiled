@@ -11,9 +11,9 @@ abstract class SocketConnector {
     static Sprite[] field_a;
     static int field_f;
 
-    final static int b(int param0, int param1) {
+    final static int sampleFixedPointCosine(int param0, int param1) {
         if (param0 != 2048) {
-          SocketConnector.b(1, 62);
+          SocketConnector.sampleFixedPointCosine(1, 62);
         }
         param1 = param1 & 8191;
         if (param1 < 4096) {

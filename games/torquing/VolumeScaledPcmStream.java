@@ -30,7 +30,7 @@ final class VolumeScaledPcmStream extends PcmStream {
     }
 
     final int getSchedulingPriority() {
-        return 255 * on.field_c / 160;
+        return 255 * MenuBackdropState.field_c / 160;
     }
 
     final void skipFrames(int param0) {
@@ -73,7 +73,7 @@ final class VolumeScaledPcmStream extends PcmStream {
             param1++;
             incrementValue$1 = var5;
             var5++;
-            param0[incrementValue$0] = param0[incrementValue$0] + on.field_c * this.field_p[incrementValue$1] / 160;
+            param0[incrementValue$0] = param0[incrementValue$0] + MenuBackdropState.field_c * this.field_p[incrementValue$1] / 160;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

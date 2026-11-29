@@ -44,7 +44,7 @@ final class LevelCompletionUpdate extends IntrusiveNode {
           }
           AccountServiceResult.field_h = param0;
           StripePatternTextureOperation.field_y = param1;
-          w.c((byte) 109);
+          InheritedWidgetStyle.drawMenuOverlayBackdrop((byte) 109);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "qk.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

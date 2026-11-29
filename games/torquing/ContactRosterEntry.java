@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ae extends w {
+final class ContactRosterEntry extends InheritedWidgetStyle {
     int field_kb;
     static ResourceArchive field_mb;
     String field_ob;
@@ -10,8 +10,8 @@ final class ae extends w {
     static boolean field_ib;
     static String field_lb;
 
-    ae() {
-        super(0L, (w) null);
+    ContactRosterEntry() {
+        super(0L, (InheritedWidgetStyle) null);
     }
 
     final static void setAppletStartupMarker(java.applet.Applet param0, byte param1) {

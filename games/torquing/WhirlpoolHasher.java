@@ -59,7 +59,7 @@ final class WhirlpoolHasher {
                 this.field_b = 0;
                 this.field_e = 0;
               }
-              this.field_h[this.field_e] = (byte)ie.bitwiseAnd(255, var8 << 8 - var7);
+              this.field_h[this.field_e] = (byte)FixedPointTrigSupport.bitwiseAnd(255, var8 << 8 - var7);
               var5_int++;
               this.field_b = this.field_b + var7;
               param1 = param1 - 8L;
@@ -84,7 +84,7 @@ final class WhirlpoolHasher {
               this.field_b = 0;
               this.field_e = 0;
             }
-            this.field_h[this.field_e] = (byte)ie.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
+            this.field_h[this.field_e] = (byte)FixedPointTrigSupport.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
             this.field_b = this.field_b + (int)param1;
           }
           return;
@@ -116,7 +116,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = Torquing.field_u;
         try {
-          this.field_h[this.field_e] = (byte)UiWidget.intOr((int) this.field_h[this.field_e], param2 >>> ie.bitwiseAnd(7, this.field_b));
+          this.field_h[this.field_e] = (byte)UiWidget.intOr((int) this.field_h[this.field_e], param2 >>> FixedPointTrigSupport.bitwiseAnd(7, this.field_b));
           this.field_e = this.field_e + 1;
           if (this.field_e > 32) {
             while (64 > this.field_e) {
@@ -187,7 +187,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_j[var2] = IntHashTable.bitXorLong(IntHashTable.bitXorLong(on.bitwiseAnd((long)this.field_h[6 + var3], 255L) << 8, IntHashTable.bitXorLong(IntHashTable.bitXorLong(on.bitwiseAnd((long)this.field_h[4 + var3], 255L) << 24, IntHashTable.bitXorLong(on.bitwiseAnd(255L, (long)this.field_h[var3 + 3]) << 32, IntHashTable.bitXorLong(IntHashTable.bitXorLong(on.bitwiseAnd(255L, (long)this.field_h[var3 + 1]) << 48, (long)this.field_h[var3] << 56), on.bitwiseAnd((long)this.field_h[var3 + 2] << 40, 280375465082880L)))), on.bitwiseAnd((long)this.field_h[var3 + 5] << 16, 16711680L))), on.bitwiseAnd((long)this.field_h[var3 + 7], 255L));
+          this.field_j[var2] = IntHashTable.bitXorLong(IntHashTable.bitXorLong(MenuBackdropState.bitwiseAnd((long)this.field_h[6 + var3], 255L) << 8, IntHashTable.bitXorLong(IntHashTable.bitXorLong(MenuBackdropState.bitwiseAnd((long)this.field_h[4 + var3], 255L) << 24, IntHashTable.bitXorLong(MenuBackdropState.bitwiseAnd(255L, (long)this.field_h[var3 + 3]) << 32, IntHashTable.bitXorLong(IntHashTable.bitXorLong(MenuBackdropState.bitwiseAnd(255L, (long)this.field_h[var3 + 1]) << 48, (long)this.field_h[var3] << 56), MenuBackdropState.bitwiseAnd((long)this.field_h[var3 + 2] << 40, 280375465082880L)))), MenuBackdropState.bitwiseAnd((long)this.field_h[var3 + 5] << 16, 16711680L))), MenuBackdropState.bitwiseAnd((long)this.field_h[var3 + 7], 255L));
           var2++;
           var3 += 8;
         }
@@ -207,7 +207,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_a[var3Lifetime1] = IntHashTable.bitXorLong(this.field_a[var3Lifetime1], MonochromeRowCache.field_e[var4][ie.bitwiseAnd((int)(this.field_g[ie.bitwiseAnd(7, var3Lifetime1 - var4)] >>> var5), 255)]);
+              this.field_a[var3Lifetime1] = IntHashTable.bitXorLong(this.field_a[var3Lifetime1], MonochromeRowCache.field_e[var4][FixedPointTrigSupport.bitwiseAnd((int)(this.field_g[FixedPointTrigSupport.bitwiseAnd(7, var3Lifetime1 - var4)] >>> var5), 255)]);
               var5 -= 8;
               var4++;
             }
@@ -222,7 +222,7 @@ final class WhirlpoolHasher {
             var4Lifetime1 = var8;
             var5Lifetime1 = 56;
             while (8 > var8) {
-              this.field_a[var3Lifetime1Lifetime2] = IntHashTable.bitXorLong(this.field_a[var3Lifetime1Lifetime2], MonochromeRowCache.field_e[var8][ie.bitwiseAnd((int)(this.field_i[ie.bitwiseAnd(7, -var8 + var3Lifetime1Lifetime2)] >>> var5Lifetime1), 255)]);
+              this.field_a[var3Lifetime1Lifetime2] = IntHashTable.bitXorLong(this.field_a[var3Lifetime1Lifetime2], MonochromeRowCache.field_e[var8][FixedPointTrigSupport.bitwiseAnd((int)(this.field_i[FixedPointTrigSupport.bitwiseAnd(7, -var8 + var3Lifetime1Lifetime2)] >>> var5Lifetime1), 255)]);
               var5Lifetime1 -= 8;
               var8++;
             }

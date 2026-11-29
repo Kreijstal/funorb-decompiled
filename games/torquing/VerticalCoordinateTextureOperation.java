@@ -3,12 +3,12 @@
  */
 final class VerticalCoordinateTextureOperation extends TextureOperation {
     static IntrusiveDeque field_t;
-    static cd field_s;
-    static cd field_u;
+    static MeshVertexCapacitySupport field_s;
+    static MeshVertexCapacitySupport field_u;
 
     public static void clearDeclaredStaticReferences(byte param0) {
         if (param0 <= 104) {
-          field_s = (cd) null;
+          field_s = (MeshVertexCapacitySupport) null;
         }
         field_t = null;
         field_s = null;
@@ -17,7 +17,7 @@ final class VerticalCoordinateTextureOperation extends TextureOperation {
 
     final int[] getMonochromeRow(byte param0, int param1) {
         if (param0 <= 86) {
-          field_s = (cd) null;
+          field_s = (MeshVertexCapacitySupport) null;
         }
         int[] var4 = this.field_l.getRow(param1, 25657);
         int[] var3 = var4;
@@ -95,7 +95,7 @@ final class VerticalCoordinateTextureOperation extends TextureOperation {
           var6Lifetime1 = SingleChildWidgetContainer.field_z << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = IncomingPacketSupport.sampleFixedPointSine((byte) 127, var6Lifetime1) >> 8;
-          var9Lifetime1 = SocketConnector.b(2048, var6Lifetime1) >> 8;
+          var9Lifetime1 = SocketConnector.sampleFixedPointCosine(2048, var6Lifetime1) >> 8;
           if (NoisePermutationEntry.field_t != -1 &&
             -1 != k.field_e) {
             var9Lifetime1 = -128;
@@ -142,7 +142,7 @@ final class VerticalCoordinateTextureOperation extends TextureOperation {
 
     static {
         field_t = new IntrusiveDeque();
-        field_s = new cd();
-        field_u = new cd();
+        field_s = new MeshVertexCapacitySupport();
+        field_u = new MeshVertexCapacitySupport();
     }
 }

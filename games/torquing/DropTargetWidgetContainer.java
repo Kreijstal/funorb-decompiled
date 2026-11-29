@@ -13,7 +13,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
           if (null != CrossedWaveMaskTextureOperation.field_E && (param1 < 0 ||
-            w.field_cb == ef.field_a)) {
+            InheritedWidgetStyle.field_cb == ef.field_a)) {
             if (OutgoingPacketState.field_d.position == 0 &&
               km.correctedCurrentTimeMillis(-1) > 10000L + ScaledLine.field_k) {
               OutgoingPacketState.field_d.writeCipheredOpcode(-44, param1);

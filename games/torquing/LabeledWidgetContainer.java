@@ -125,7 +125,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             return stackIn_5_0;
           }
           if (ef.field_a == TextHotspotBounds.field_o) {
-            jl.field_T = null;
+            FootballSkinMesh.field_T = null;
             OutgoingPacketState.field_d.position = 0;
             if (param1 != null) {
               var9 = 0;
@@ -193,7 +193,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               ef.field_a = ColorToGrayscaleTextureOperation.field_s;
             } else {
               if (248 == var9Lifetime1) {
-                ae.setAppletStartupMarker(ip.getCurrentApplet(9), (byte) 25);
+                ContactRosterEntry.setAppletStartupMarker(ip.getCurrentApplet(9), (byte) 25);
                 ColorToGrayscaleTextureOperation.field_u = TextureSampleOperation.field_u;
                 TrackerModuleArchiveAccess.closeAccountSocket(true);
                 TrackerModule.field_J = false;
@@ -202,7 +202,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               }
               if (var9Lifetime1 == 99) {
                 BufferedSocket.a(ol.b(-92), param2 ^ -25978);
-                jl.field_T = new Boolean(NetworkArchiveRequest.a(ScaledVectorShape.field_d, 28066));
+                FootballSkinMesh.field_T = new Boolean(NetworkArchiveRequest.a(ScaledVectorShape.field_d, 28066));
                 ScaledVectorShape.field_d.position = 0;
               } else {
                 AchievementUnlockState.field_e = var9Lifetime1;

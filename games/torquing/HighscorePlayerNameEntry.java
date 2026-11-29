@@ -412,7 +412,7 @@ final class HighscorePlayerNameEntry {
 
     final static void playDelayedGameSound(int param0, int param1, int param2, PcmSample param3) {
         try {
-          TextHotspotBounds.field_l.playSampleWithDelay(param3, 100, on.field_c * param2 / 160, param0);
+          TextHotspotBounds.field_l.playSampleWithDelay(param3, 100, MenuBackdropState.field_c * param2 / 160, param0);
           if (param1 != -5205) {
             field_b = (String) null;
           }

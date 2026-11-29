@@ -39,7 +39,7 @@ final class ScrollingCircleCluster extends IntrusiveNode {
           if (OutgoingPacketState.isAsciiLetterOrDigit(param0, (byte) 34)) {
             return true;
           }
-          var8 = ra.field_d;
+          var8 = AccountNameCharacterRules.field_d;
           var7 = var8;
           var6 = var7;
           var2 = var6;

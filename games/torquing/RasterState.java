@@ -28,15 +28,15 @@ final class RasterState extends IntrusiveNode {
         NineSliceSprite var22 = null;
         try {
           MatchingFieldValidator.a(param9, param7, param8, 70);
-          FlipTextureOperation.a(param1, -89, param18, param19, param0);
+          FlipTextureOperation.configureMenuOptionDimensions(param1, -89, param18, param19, param0);
           LogoIntroResources.a(-101, param20, param15);
           if (param11 < 100) {
             var22 = (NineSliceSprite) null;
             RasterState.configureInterfaceTheme(-119, 8, (NineSliceSprite) null, 71, -79, -3, -11, -80, (BitmapFont) null, (BitmapFont) null, -94, (byte) -56, (NineSliceSprite) null, (NineSliceSprite) null, 94, 13, 54, -116, 49, -64, 124);
           }
           CrossGradientTextureOperation.configureInterfaceFrameSpacing(param17, param3, param13, param10, param2, true);
-          on.a(param16, param4, param12, (byte) -58);
-          RankingRequestQueue.a(param6, (byte) 23, param14, param5);
+          MenuBackdropState.configureMenuBackdrop(param16, param4, param12, (byte) -58);
+          RankingRequestQueue.configureOverlayColors(param6, (byte) 23, param14, param5);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

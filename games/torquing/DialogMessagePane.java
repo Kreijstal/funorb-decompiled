@@ -83,7 +83,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
 
     final static String i(int param0) {
         if (RankingRequestQueue.field_a == ByteArrayPoolSupport.field_b) {
-          return on.field_d;
+          return MenuBackdropState.field_d;
         }
         if (param0 != 17543) {
           field_E = (String) null;

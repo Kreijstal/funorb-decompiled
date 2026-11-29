@@ -282,7 +282,7 @@ final class TooltipPanel {
     }
 
     final static void readArchiveFileKeyResponse(int param0) {
-        ArchiveFileKeyRequest var1 = (ArchiveFileKeyRequest) (ae.field_nb.beginBackward(0));
+        ArchiveFileKeyRequest var1 = (ArchiveFileKeyRequest) (ContactRosterEntry.field_nb.beginBackward(0));
         if (var1 == null) {
           TrackerModuleArchiveAccess.closeAccountSocket(true);
           return;

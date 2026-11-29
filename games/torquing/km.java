@@ -4,17 +4,17 @@
 final class km {
     static String field_a;
 
-    final static void a(int param0) {
+    final static void resetAccountFlowState(int param0) {
         LocalizedTextFormatter.field_a = false;
         if (param0 > 28) {
-          aq.field_c = false;
+          AccountFlowState.field_c = false;
           TextureSampleOperation.b(128, -1);
           Model.field_o = MonochromeRowCache.field_h;
           RankingRequestQueue.field_a = MonochromeRowCache.field_h;
           return;
         }
         field_a = (String) null;
-        aq.field_c = false;
+        AccountFlowState.field_c = false;
         TextureSampleOperation.b(128, -1);
         Model.field_o = MonochromeRowCache.field_h;
         RankingRequestQueue.field_a = MonochromeRowCache.field_h;

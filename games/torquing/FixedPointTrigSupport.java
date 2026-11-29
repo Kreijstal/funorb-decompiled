@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ie {
+final class FixedPointTrigSupport {
     static double[][] field_a;
     static LevelRun field_b;
 
@@ -13,7 +13,7 @@ final class ie {
         field_b = null;
     }
 
-    final static void a(int param0) {
+    final static void initializeTextureTrigTables(int param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = Torquing.field_u;

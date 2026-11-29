@@ -50,10 +50,10 @@ final class HashNoiseTextureOperation extends TextureOperation {
         if (param0 <= 8) {
           field_x = -106;
         }
-        if (on.field_c <= 20) {
+        if (MenuBackdropState.field_c <= 20) {
           DiagonalTileMaskTextureOperation.a(false, 0);
         } else {
-          DiagonalTileMaskTextureOperation.a(false, on.field_c - 20);
+          DiagonalTileMaskTextureOperation.a(false, MenuBackdropState.field_c - 20);
         }
     }
 

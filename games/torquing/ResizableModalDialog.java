@@ -156,7 +156,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         if (param0 != 169) {
           return false;
         }
-        stackIn_6_0 = (w.field_G != null) && (null != w.field_G.getTopOpenDialog(0));
+        stackIn_6_0 = (InheritedWidgetStyle.field_G != null) && (null != InheritedWidgetStyle.field_G.getTopOpenDialog(0));
         return stackIn_6_0;
     }
 

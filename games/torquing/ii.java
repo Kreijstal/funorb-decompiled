@@ -59,7 +59,7 @@ final class ii extends IntrusiveNode {
           }
           if (!ColorToGrayscaleTextureOperation.hasStartupLogoFinished(-109)) {
             SoftwareRasterizer.clearRaster();
-            jf.a(param2 ^ -527, 320, 240);
+            StartupLogoRenderer.drawStartupLogoFrame(param2 ^ -527, 320, 240);
             ChecksummedPayloadRequest.drawRasterToCanvas(param0, 0, 0, -109);
             return;
           }
@@ -215,7 +215,7 @@ final class ii extends IntrusiveNode {
             return;
           }
           if (param2 <= LevelCompletionUpdate.field_p) {
-            qm.fillUnclippedBorderedRectangle(param2, (byte) 54, param0, param7, param1, param3, param4, param6);
+            ContactLookupSupport.fillUnclippedBorderedRectangle(param2, (byte) 54, param0, param7, param1, param3, param4, param6);
             return;
           }
           ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
@@ -234,7 +234,7 @@ final class ii extends IntrusiveNode {
           return;
         }
         if (param2 <= LevelCompletionUpdate.field_p) {
-          qm.fillUnclippedBorderedRectangle(param2, (byte) 54, param0, param7, param1, param3, param4, param6);
+          ContactLookupSupport.fillUnclippedBorderedRectangle(param2, (byte) 54, param0, param7, param1, param3, param4, param6);
           return;
         }
         ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);

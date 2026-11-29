@@ -36,9 +36,9 @@ final class SelectiveColorScaleTextureOperation extends TextureOperation {
                 if (var5 != 3) {
                   if (var5 == 4) {
                     var4_int = param0.readUnsignedMedium((byte) 62);
-                    this.field_z[0] = ie.bitwiseAnd(var4_int << 4, 267386880);
-                    this.field_z[1] = ie.bitwiseAnd(4080, var4_int >> 4);
-                    this.field_z[2] = ie.bitwiseAnd(255, var4_int) >> 12;
+                    this.field_z[0] = FixedPointTrigSupport.bitwiseAnd(var4_int << 4, 267386880);
+                    this.field_z[1] = FixedPointTrigSupport.bitwiseAnd(4080, var4_int >> 4);
+                    this.field_z[2] = FixedPointTrigSupport.bitwiseAnd(255, var4_int) >> 12;
                   }
                 } else {
                   this.field_v = param0.readUnsignedShort(7088);

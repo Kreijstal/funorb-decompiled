@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ob {
+final class OutlinedBitmapFontFactory {
     static byte[] field_a;
     static String field_b;
 
     public static void clearStaticReferences(byte param0) {
         field_b = null;
         if (param0 != -12) {
-          ob.clearStaticReferences((byte) -1);
+          OutlinedBitmapFontFactory.clearStaticReferences((byte) -1);
         }
         field_a = null;
     }
 
-    final static PalettedBitmapFont a(int param0, int[] param1, byte[] param2, boolean param3, IndexedSprite[] param4) {
+    final static PalettedBitmapFont buildOutlinedBitmapFont(int param0, int[] param1, byte[] param2, boolean param3, IndexedSprite[] param4) {
         int var12_int = 0;
         byte[] array$0 = null;
         int var24_int = 0;

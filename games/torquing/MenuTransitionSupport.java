@@ -28,19 +28,19 @@ final class MenuTransitionSupport {
                   var5.drawMenuOption(false, var5.getOptionTop(23, var2) + ArchiveClientState.field_e, var2, 0);
                 }
               }
-              AlphaWidgetContainer.field_F.drawTranslucentSprite(false, MandelbrotTextureOperation.field_s, ra.field_e);
-              VertexMesh.field_l.draw(MandelbrotTextureOperation.field_s, ra.field_e);
+              AlphaWidgetContainer.field_F.drawTranslucentSprite(false, MandelbrotTextureOperation.field_s, AccountNameCharacterRules.field_e);
+              VertexMesh.field_l.draw(MandelbrotTextureOperation.field_s, AccountNameCharacterRules.field_e);
               SelectiveColorScaleTextureOperation.field_w.draw(0, ArchiveClientState.field_e);
             } else {
-              AlphaWidgetContainer.field_F.drawTranslucentSprite(false, MandelbrotTextureOperation.field_s, ra.field_e);
-              VertexMesh.field_l.draw(MandelbrotTextureOperation.field_s, ra.field_e);
+              AlphaWidgetContainer.field_F.drawTranslucentSprite(false, MandelbrotTextureOperation.field_s, AccountNameCharacterRules.field_e);
+              VertexMesh.field_l.draw(MandelbrotTextureOperation.field_s, AccountNameCharacterRules.field_e);
               var1_int = ResourceArchive.field_j.field_s * MouseWheelInput.field_d / 100;
               var2 = ResourceArchive.field_j.field_t * MouseWheelInput.field_d / 100;
               ResourceArchive.field_j.drawScaled(-(var1_int / 2) + UnderlinedTextRenderer.field_a, -(var2 / 2) + ToneCurveTextureOperation.field_v, var1_int, var2);
             }
           } else {
-            AlphaWidgetContainer.field_F.drawTranslucentSprite(false, ValidationStatusIcon.field_E, ra.field_e);
-            VertexMesh.field_l.b(4096, 1326547364, AchievementUnlockEvent.field_l, ra.field_e + VertexMesh.field_l.field_t / 2, VertexMesh.field_l.field_s / 2 + ValidationStatusIcon.field_E);
+            AlphaWidgetContainer.field_F.drawTranslucentSprite(false, ValidationStatusIcon.field_E, AccountNameCharacterRules.field_e);
+            VertexMesh.field_l.b(4096, 1326547364, AchievementUnlockEvent.field_l, AccountNameCharacterRules.field_e + VertexMesh.field_l.field_t / 2, VertexMesh.field_l.field_s / 2 + ValidationStatusIcon.field_E);
           }
           SoftwareRasterizer.drawRectangleOutline(0, 0, 640, 480, 16777215);
           if (param0 >= -32) {
@@ -61,7 +61,7 @@ final class MenuTransitionSupport {
             MenuTransitionSupport.resetStaticState(81);
           }
           ArchiveRequest.field_t = param2;
-          aq.field_c = true;
+          AccountFlowState.field_c = true;
           IsaacCipher.field_m = new ProgressMessageDialog(DialogHostState.field_a, LoginPanel.field_E, param0, LocalizedTextFormatter.field_a, ArchiveRequest.field_t);
           DialogHostState.field_a.showDialog(IsaacCipher.field_m, (byte) 112);
         } catch (RuntimeException runtimeException) {

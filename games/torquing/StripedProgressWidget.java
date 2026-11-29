@@ -173,10 +173,10 @@ final class StripedProgressWidget extends UiWidget {
         RuntimeException var2 = null;
         var3 = Torquing.field_u;
         try {
-          var5 = (ArchiveFileKeyRequest) (ae.field_nb.beginBackward(0));
+          var5 = (ArchiveFileKeyRequest) (ContactRosterEntry.field_nb.beginBackward(0));
           while (var5 != null) {
             ArchiveConnectionProgress.sendArchiveFileKeyRequest(var5, true, param0);
-            var5 = (ArchiveFileKeyRequest) (ae.field_nb.nextBackward(-24059));
+            var5 = (ArchiveFileKeyRequest) (ContactRosterEntry.field_nb.nextBackward(-24059));
           }
           if (param1 != -8190) {
             var4 = (String) null;

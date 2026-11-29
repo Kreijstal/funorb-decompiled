@@ -26,7 +26,7 @@ final class AccountConnectionPhase {
         if (QuickChatPhrase.field_t == this) {
           return true;
         }
-        if (this != w.field_cb) {
+        if (this != InheritedWidgetStyle.field_cb) {
           return false;
         }
         return true;

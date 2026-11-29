@@ -8,7 +8,7 @@ final class ShapeRasterTextureOperation extends TextureOperation {
     static String field_u;
 
     final static void b(int param0) {
-        if (!on.b(160)) {
+        if (!MenuBackdropState.isMenuOverlayVisible(160)) {
           return;
         }
         if (param0 != -23658) {
@@ -131,7 +131,7 @@ final class ShapeRasterTextureOperation extends TextureOperation {
               } else {
                 if (var6 != 1) {
                   if (var6 == 2) {
-                    this.field_v[var4_int] = (ScaledVectorShape) ((Object) c.readScaledRectangle(FullscreenStatusDialog.bitwiseXor(param1, 40), param0));
+                    this.field_v[var4_int] = (ScaledVectorShape) ((Object) MenuScreenInitializer.readScaledRectangle(FullscreenStatusDialog.bitwiseXor(param1, 40), param0));
                   } else {
                     if (var6 == 3) {
                       this.field_v[var4_int] = (ScaledVectorShape) ((Object) LevelRun.readScaledEllipse(param0, (byte) 13));
@@ -196,9 +196,9 @@ final class ShapeRasterTextureOperation extends TextureOperation {
             var13 = var31[2];
             for (var14 = 0; AccountValidationSupport.field_c > var14; var14++) {
               var15 = var32[var14];
-              var13[var14] = ie.bitwiseAnd(var15 << 4, 4080);
-              var12[var14] = ie.bitwiseAnd(65280, var15) >> 4;
-              var11[var14] = ie.bitwiseAnd(var15 >> 12, 4080);
+              var13[var14] = FixedPointTrigSupport.bitwiseAnd(var15 << 4, 4080);
+              var12[var14] = FixedPointTrigSupport.bitwiseAnd(65280, var15) >> 4;
+              var11[var14] = FixedPointTrigSupport.bitwiseAnd(var15 >> 12, 4080);
             }
           }
         }

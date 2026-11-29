@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jl extends MeshGeometry {
+final class FootballSkinMesh extends MeshGeometry {
     static volatile int field_S;
     static Boolean field_T;
     static String field_U;
@@ -9,7 +9,7 @@ final class jl extends MeshGeometry {
     static BufferedRandomAccessFile field_W;
     static double[][] field_O;
 
-    final static void b(byte param0) {
+    final static void resetArchiveConnectionErrors(byte param0) {
         if (param0 != 106) {
           return;
         }
@@ -28,14 +28,14 @@ final class jl extends MeshGeometry {
         }
     }
 
-    private final int a(double param0, double param1, double param2, byte param3) {
+    private final int addRoundedVertex(double param0, double param1, double param2, byte param3) {
         if (param3 >= -12) {
           return 109;
         }
         return this.findOrAddVertex(WeightedLruCache.roundToInt(param0, (byte) -126), WeightedLruCache.roundToInt(param2, (byte) 120), WeightedLruCache.roundToInt(param1, (byte) 62));
     }
 
-    jl(int param0, boolean param1) {
+    FootballSkinMesh(int param0, boolean param1) {
         super(92, 180, 0);
         int var8_int = 0;
         int discarded$6 = 0;
@@ -109,7 +109,7 @@ final class jl extends MeshGeometry {
           var9 = var5[var8_int * 3];
           var11_double = var5[1 + var8_int * 3];
           var13_double = var5[var8_int * 3 + 2];
-          discarded$6 = this.a(var6 * var9, var13_double * var6, var11_double * var6, (byte) -100);
+          discarded$6 = this.addRoundedVertex(var6 * var9, var13_double * var6, var11_double * var6, (byte) -100);
         }
         var8 = Double.POSITIVE_INFINITY;
         for (var10 = 1; var10 < 60; var10++) {
@@ -180,14 +180,14 @@ final class jl extends MeshGeometry {
                 if (param1) {
                   var6 = (double)param0 / Math.sqrt(var36 * var36 + (var32 * var32 + var34 * var34));
                 }
-                var38 = this.a(var32 * var6, var36 * var6, var6 * var34, (byte) -116);
+                var38 = this.addRoundedVertex(var32 * var6, var36 * var6, var6 * var34, (byte) -116);
                 var64 = new double[3];
                 VectorMath3D.crossProductSecondByFirst(var5, 3 * var14Lifetime1, var5, 3 * var11Lifetime1, var64, 0);
                 var40 = var34 * var64[1] + var32 * var64[0] + var64[2] * var36;
                 if (var40 > 0.0) {
-                  discarded$4 = this.a(var14Lifetime1, var38, 0, var11Lifetime1, false, 127);
+                  discarded$4 = this.findOrAddTriangle(var14Lifetime1, var38, 0, var11Lifetime1, false, 127);
                 } else {
-                  discarded$5 = this.a(var38, var14Lifetime1, 0, var11Lifetime1, false, 127);
+                  discarded$5 = this.findOrAddTriangle(var38, var14Lifetime1, 0, var11Lifetime1, false, 127);
                 }
               }
             }
@@ -230,14 +230,14 @@ final class jl extends MeshGeometry {
         }
     }
 
-    private final int a(int param0, int param1, int param2, int param3, boolean param4, int param5) {
+    private final int findOrAddTriangle(int param0, int param1, int param2, int param3, boolean param4, int param5) {
         int discarded$1 = 0;
         int var7;
         int var8;
         var8 = Torquing.field_u;
         var7 = 0;
         if (param4) {
-          discarded$1 = this.a(-98, 102, 31, -9, false, 113);
+          discarded$1 = this.findOrAddTriangle(-98, 102, 31, -9, false, 113);
         }
         while (true) {
           if (var7 >= this.faceCount) {

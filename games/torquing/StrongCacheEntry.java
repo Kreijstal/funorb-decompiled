@@ -63,7 +63,7 @@ final class StrongCacheEntry extends CacheEntry {
             for (var6_int = 1; var4 > var6_int; var6_int++) {
               IterableNodeHashTable.field_d[var6_int] = var14.readString((byte) 124);
             }
-            jn.a(var5, 3328, var4);
+            MenuAndRankingLayout.ensureRankingScratchCapacity(var5, 3328, var4);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               ke.readPackedRankingMetrics(225225318, var14);
               if (var6_intLifetime1 == 0) {

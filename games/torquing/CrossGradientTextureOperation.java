@@ -49,7 +49,7 @@ final class CrossGradientTextureOperation extends TextureOperation {
         try {
           WidgetContainer.field_z = param1;
           LoginRequestBuilder.field_b = param4;
-          aq.field_b = param3;
+          AccountFlowState.field_b = param3;
           ModalDialogHost.field_D = param0;
           ToneCurveTextureOperation.field_x = param2;
           if (!param5) {

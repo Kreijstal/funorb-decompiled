@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jf {
+final class StartupLogoRenderer {
     static LoginMethod field_c;
     static String field_b;
     private static Sprite field_a;
 
-    final static void a(int param0, int param1, int param2) {
+    final static void drawStartupLogoFrame(int param0, int param1, int param2) {
         int var6 = 0;
         int var7 = 0;
         int var8 = Torquing.field_u;

@@ -122,8 +122,8 @@ final class VoronoiTextureOperation extends TextureOperation {
                 var7_int = (int)(0.5 + 96.0 * param3 / var9);
                 var8 = 100;
               }
-              if (null != ie.field_b) {
-                var11 = VectorMath3D.distanceBetweenPoints(ie.field_b.field_P.field_g, 0, param1, 0);
+              if (null != FixedPointTrigSupport.field_b) {
+                var11 = VectorMath3D.distanceBetweenPoints(FixedPointTrigSupport.field_b.field_P.field_g, 0, param1, 0);
                 if (var11 > 200.0) {
                   var7_int = (int)((double)(var7_int * 200) / var11);
                 }

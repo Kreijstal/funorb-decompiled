@@ -123,7 +123,7 @@ final class ProxySocketConnector extends SocketConnector {
             field_i = (int[]) null;
           }
           MouseInputHandler.field_d = SliderScaleRenderer.field_f;
-          jl.field_S = jl.field_S + 1;
+          FootballSkinMesh.field_S = FootballSkinMesh.field_S + 1;
           NoisePermutationEntry.field_t = qi.field_b;
           k.field_e = SliderScaleRenderer.field_b;
           LoginMethod.field_a = NoisePermutationEntry.field_x;

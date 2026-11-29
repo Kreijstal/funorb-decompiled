@@ -69,7 +69,7 @@ final class DialogHostState {
         String stackIn_27_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          aq.field_c = false;
+          AccountFlowState.field_c = false;
           LruNodeCache.field_f = false;
           if (IsaacCipher.field_m != null &&
             IsaacCipher.field_m.field_D) {

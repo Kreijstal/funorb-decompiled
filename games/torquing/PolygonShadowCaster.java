@@ -134,7 +134,7 @@ final class PolygonShadowCaster extends IntrusiveNode implements ShadowCasterSha
         var7 = Torquing.field_u;
         var5 = 0;
         for (var6 = param0; var6 < this.field_n; var6++) {
-          if (0 < qm.classifyPointAgainstPlane(true, param2, param3, 6 * var6, this.field_p, param1)) {
+          if (0 < ContactLookupSupport.classifyPointAgainstPlane(true, param2, param3, 6 * var6, this.field_p, param1)) {
             var5 = var5 + (1 << var6);
           }
         }
@@ -242,7 +242,7 @@ final class PolygonShadowCaster extends IntrusiveNode implements ShadowCasterSha
           this.field_p[4] = -((-param0[0] + param0[1]) * (-param2[0] + param2[var5])) + (-param2[0] + param2[1]) * (param0[var5] - param0[0]);
           this.field_p[5] = -((param0[var5] - param0[0]) * (param1[1] - param1[0])) + (param1[var5] - param1[0]) * (-param0[0] + param0[1]);
           SecondaryNodeDequeIterator.a((byte) 49, 3, this.field_p);
-          if (0 > qm.classifyPointAgainstPlane(true, param1[0] + 12, 1 + param0[0], 0, this.field_p, -12 + param2[0])) {
+          if (0 > ContactLookupSupport.classifyPointAgainstPlane(true, param1[0] + 12, 1 + param0[0], 0, this.field_p, -12 + param2[0])) {
             this.field_p[4] = this.field_p[4] * -1;
             this.field_p[5] = this.field_p[5] * -1;
             this.field_p[3] = this.field_p[3] * -1;
@@ -259,7 +259,7 @@ final class PolygonShadowCaster extends IntrusiveNode implements ShadowCasterSha
             this.field_p[5 + var7] = (param0[var9] - param0[var8]) * -12 - (param1[var9] - param1[var8]) * -1;
             SecondaryNodeDequeIterator.a((byte) 49, 3 + var7, this.field_p);
             var10 = (1 + var6) % var4_int;
-            if (qm.classifyPointAgainstPlane(true, param1[var10], param0[var10], var7, this.field_p, param2[var10]) < 0) {
+            if (ContactLookupSupport.classifyPointAgainstPlane(true, param1[var10], param0[var10], var7, this.field_p, param2[var10]) < 0) {
               this.field_p[var7 + 3] = this.field_p[var7 + 3] * -1;
               this.field_p[4 + var7] = this.field_p[4 + var7] * -1;
               this.field_p[var7 + 5] = this.field_p[var7 + 5] * -1;

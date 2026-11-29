@@ -80,7 +80,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           if (param0 != -21369) {
             field_H = (EmailValidationError) null;
           }
-          stackIn_3_0 = jn.a(param1, (byte) 100, false);
+          stackIn_3_0 = MenuAndRankingLayout.a(param1, (byte) 100, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

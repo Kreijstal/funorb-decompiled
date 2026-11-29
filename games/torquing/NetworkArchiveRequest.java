@@ -45,9 +45,9 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         if (param0 != -97) {
           String var2 = (String) null;
           NetworkArchiveRequest.a((String) null, -50);
-          return jl.field_S;
+          return FootballSkinMesh.field_S;
         }
-        return jl.field_S;
+        return FootballSkinMesh.field_S;
     }
 
     final byte[] getData(byte param0) {
@@ -70,14 +70,14 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         throw new RuntimeException();
     }
 
-    final static ae a(String param0, int param1) {
+    final static ContactRosterEntry a(String param0, int param1) {
         String var2 = null;
-        ae var3 = null;
+        ContactRosterEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
-        ae stackIn_16_0 = null;
+        ContactRosterEntry stackIn_16_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -96,7 +96,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           if (param1 != 0) {
             field_A = (String) null;
           }
-          var3 = (ae) (RotationQuaternion.field_c.get((long)var2.hashCode(), param1 - 56));
+          var3 = (ContactRosterEntry) (RotationQuaternion.field_c.get((long)var2.hashCode(), param1 - 56));
           while (true) {
             if (var3 == null) {
               return null;
@@ -107,7 +107,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               var4 = var3.field_ob;
             }
             if (!var4.equals(var2)) {
-              var3 = (ae) (RotationQuaternion.field_c.findNextByKey(-1));
+              var3 = (ContactRosterEntry) (RotationQuaternion.field_c.findNextByKey(-1));
               continue;
             }
             break;

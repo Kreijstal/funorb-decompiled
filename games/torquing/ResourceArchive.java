@@ -963,7 +963,7 @@ final class ResourceArchive {
                 var16 = 65280 & var14;
                 incrementValue$1 = param7;
                 param7++;
-                param4[incrementValue$1] = UiWidget.intOr(ie.bitwiseAnd(16711855, var13 * var16) >> 8, ie.bitwiseAnd(16711935, var13 * var15 >> 8));
+                param4[incrementValue$1] = UiWidget.intOr(FixedPointTrigSupport.bitwiseAnd(16711855, var13 * var16) >> 8, FixedPointTrigSupport.bitwiseAnd(16711935, var13 * var15 >> 8));
               } else {
                 param7++;
               }

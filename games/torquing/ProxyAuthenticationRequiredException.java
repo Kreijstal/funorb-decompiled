@@ -62,7 +62,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           if (1 == param2) {
             SecondaryNodeDequeIterator.a(param6, param0, param1, param3, true, param4);
           } else {
-            w.a((byte) 72, param6, param2, param3, param4, param1, param0);
+            InheritedWidgetStyle.drawUnclippedShapeRectangleOutline((byte) 72, param6, param2, param3, param4, param1, param0);
           }
         } else {
           if (param2 != 1) {

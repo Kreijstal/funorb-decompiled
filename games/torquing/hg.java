@@ -423,7 +423,7 @@ final class hg {
           }
           var2Lifetime75 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 119, "highscores_all");
           if (null != var2Lifetime75) {
-            ae.field_lb = SecondaryNodeDeque.a(var2Lifetime75, false);
+            ContactRosterEntry.field_lb = SecondaryNodeDeque.a(var2Lifetime75, false);
           }
           var2Lifetime76 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -55, "highscores_mine");
           if (var2Lifetime76 != null) {
@@ -479,7 +479,7 @@ final class hg {
           }
           var2Lifetime89 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 116, "amazing");
           if (var2Lifetime89 != null) {
-            w.field_gb = SecondaryNodeDeque.a(var2Lifetime89, false);
+            InheritedWidgetStyle.field_gb = SecondaryNodeDeque.a(var2Lifetime89, false);
           }
           var2Lifetime90 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 106, "circuitous_route");
           if (null != var2Lifetime90) {

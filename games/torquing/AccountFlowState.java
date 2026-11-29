@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aq {
+final class AccountFlowState {
     static k field_a;
     static int field_b;
     static boolean field_c;

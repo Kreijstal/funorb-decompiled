@@ -238,7 +238,7 @@ final class MonochromeRowCache {
         var0 = var15;
         while (var15 <= 10) {
             var1 = var15 * 8 - 8;
-            field_m[var15] = IntHashTable.bitXorLong(on.bitwiseAnd(field_e[7][7 + var1], 255L), IntHashTable.bitXorLong(on.bitwiseAnd(65280L, field_e[6][var1 + 6]), IntHashTable.bitXorLong(on.bitwiseAnd(field_e[5][5 + var1], 16711680L), IntHashTable.bitXorLong(on.bitwiseAnd(4278190080L, field_e[4][4 + var1]), IntHashTable.bitXorLong(on.bitwiseAnd(field_e[3][3 + var1], 1095216660480L), IntHashTable.bitXorLong(IntHashTable.bitXorLong(on.bitwiseAnd(field_e[0][var1], -72057594037927936L), on.bitwiseAnd(71776119061217280L, field_e[1][1 + var1])), on.bitwiseAnd(280375465082880L, field_e[2][var1 + 2])))))));
+            field_m[var15] = IntHashTable.bitXorLong(MenuBackdropState.bitwiseAnd(field_e[7][7 + var1], 255L), IntHashTable.bitXorLong(MenuBackdropState.bitwiseAnd(65280L, field_e[6][var1 + 6]), IntHashTable.bitXorLong(MenuBackdropState.bitwiseAnd(field_e[5][5 + var1], 16711680L), IntHashTable.bitXorLong(MenuBackdropState.bitwiseAnd(4278190080L, field_e[4][4 + var1]), IntHashTable.bitXorLong(MenuBackdropState.bitwiseAnd(field_e[3][3 + var1], 1095216660480L), IntHashTable.bitXorLong(IntHashTable.bitXorLong(MenuBackdropState.bitwiseAnd(field_e[0][var1], -72057594037927936L), MenuBackdropState.bitwiseAnd(71776119061217280L, field_e[1][1 + var1])), MenuBackdropState.bitwiseAnd(280375465082880L, field_e[2][var1 + 2])))))));
             var15++;
         }
     }

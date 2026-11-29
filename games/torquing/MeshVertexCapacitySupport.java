@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cd {
+final class MeshVertexCapacitySupport {
     static String field_a;
     static String field_b;
 
-    final static void a(MeshGeometry param0, int param1, int param2) {
+    final static void ensureMeshVertexCapacity(MeshGeometry param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int[] var4 = null;
@@ -124,9 +124,9 @@ final class cd {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int sampleSine2048(int param0, int param1) {
         if (param0 > -100) {
-          cd.clearStaticReferences((byte) 111);
+          MeshVertexCapacitySupport.clearStaticReferences((byte) 111);
           return TriangleRasterizer.field_l[param1 & 2047];
         }
         return TriangleRasterizer.field_l[param1 & 2047];

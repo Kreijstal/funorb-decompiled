@@ -34,7 +34,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
     private final boolean isFieldReadyForRegistration(int param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        cd var4 = null;
+        MeshVertexCapacitySupport var4 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -424,19 +424,19 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           return ThemedButtonRenderer.field_u;
         }
         if (Model.field_o == ByteArrayPoolSupport.field_b) {
-          return on.field_b;
+          return MenuBackdropState.field_b;
         }
         if (param0 != 20) {
           field_D = (ViewportSizingController) null;
           if (LevelCompletionUpdate.field_q.isComplete(param0 ^ 496)) {
             return eo.field_a;
           }
-          return on.field_b;
+          return MenuBackdropState.field_b;
         }
         if (LevelCompletionUpdate.field_q.isComplete(param0 ^ 496)) {
           return eo.field_a;
         }
-        return on.field_b;
+        return MenuBackdropState.field_b;
     }
 
     final boolean handleKey(int param0, UiWidget param1, char param2, int param3) {

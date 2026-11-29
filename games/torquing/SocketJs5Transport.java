@@ -37,7 +37,7 @@ final class SocketJs5Transport extends Js5Transport {
               var13 = param4;
               var14 = param3;
               var15 = (var10[var11] & 16711422) >> 1;
-              var10[var11] = var15 + ie.bitwiseAnd(var12 >> 1, 16711680) + (ie.bitwiseAnd(33423600, var13) >> 9) + (ie.bitwiseAnd(var14, 33511660) >> 17);
+              var10[var11] = var15 + FixedPointTrigSupport.bitwiseAnd(var12 >> 1, 16711680) + (FixedPointTrigSupport.bitwiseAnd(33423600, var13) >> 9) + (FixedPointTrigSupport.bitwiseAnd(var14, 33511660) >> 17);
               param3 = param3 + param6;
               param4 = param4 + param5;
               param1 = param1 + param8;
@@ -565,7 +565,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "error_js5connect_full");
                 if (var2 != null) {
-                  ra.field_b = SecondaryNodeDeque.a(var2, false);
+                  AccountNameCharacterRules.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "error_js5connect");
                 if (var2 != null) {
@@ -1535,7 +1535,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "playfreeversion");
                 if (var2 != null) {
-                  cd.field_a = SecondaryNodeDeque.a(var2, false);
+                  MeshVertexCapacitySupport.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reloadgame");
                 if (var2 != null) {
@@ -1627,7 +1627,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "retry");
                 if (var2 != null) {
-                  qm.field_b = SecondaryNodeDeque.a(var2, false);
+                  ContactLookupSupport.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "back");
                 if (var2 != null) {
@@ -1886,7 +1886,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_welcome");
                 if (var2 != null) {
-                  jl.field_U = SecondaryNodeDeque.a(var2, false);
+                  FootballSkinMesh.field_U = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_u13_welcome");
                 if (null != var2) {
@@ -1954,7 +1954,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_more_suggestions");
                 if (null != var2) {
-                  jf.field_b = SecondaryNodeDeque.a(var2, false);
+                  StartupLogoRenderer.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_select_alternative");
                 if (var2 != null) {
@@ -2118,7 +2118,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_passcontainsname");
                 if (null != var2) {
-                  jn.field_a = SecondaryNodeDeque.a(var2, false);
+                  MenuAndRankingLayout.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_passcontainsemail");
                 if (var2 != null) {
@@ -2354,7 +2354,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unpacking_models");
                 if (var2 != null) {
-                  jn.field_d = SecondaryNodeDeque.a(var2, false);
+                  MenuAndRankingLayout.field_d = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unpacking_soundeffects");
                 if (null != var2) {
@@ -2402,7 +2402,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fullscreen");
                 if (var2 != null) {
-                  cd.field_b = SecondaryNodeDeque.a(var2, false);
+                  MeshVertexCapacitySupport.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "screensize");
                 if (null != var2) {
@@ -3120,7 +3120,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_resume");
                 if (var2 != null) {
-                  jn.field_b = SecondaryNodeDeque.a(var2, false);
+                  MenuAndRankingLayout.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_or");
                 if (null != var2) {

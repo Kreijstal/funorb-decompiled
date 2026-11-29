@@ -214,7 +214,7 @@ final class BufferedSocket implements Runnable {
         if (hj.field_b) {
           return;
         }
-        ra.field_e = VertexMesh.field_l.field_r;
+        AccountNameCharacterRules.field_e = VertexMesh.field_l.field_r;
         AlphaWidgetContainer.field_F.field_d = AlphaWidgetContainer.field_F.field_d - VertexMesh.field_l.field_r;
         AlphaWidgetContainer.field_F.field_c = AlphaWidgetContainer.field_F.field_c - VertexMesh.field_l.field_v;
         MandelbrotTextureOperation.field_s = VertexMesh.field_l.field_v;
@@ -225,7 +225,7 @@ final class BufferedSocket implements Runnable {
         VertexMesh.field_l.field_w = VertexMesh.field_l.field_s;
         ValidationStatusIcon.field_E = -200;
         var5.field_v = 0;
-        ra.field_c = (MandelbrotTextureOperation.field_s - ValidationStatusIcon.field_E) / 35;
+        AccountNameCharacterRules.field_c = (MandelbrotTextureOperation.field_s - ValidationStatusIcon.field_E) / 35;
         ToneCurveTextureOperation.field_v = ResourceArchive.field_j.field_r + ResourceArchive.field_j.field_t / 2;
         if (param0 > -68) {
           return;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class qm {
+abstract class ContactLookupSupport {
     static ResourceArchive field_a;
     static String field_b;
 
@@ -70,17 +70,17 @@ abstract class qm {
         return 1 + param1;
     }
 
-    final static ae a(String param0, byte param1) {
+    final static ContactRosterEntry findContactByName(String param0, byte param1) {
         String var2 = null;
-        ae var3 = null;
+        ContactRosterEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_7_0 = null;
-        ae stackIn_10_0 = null;
+        ContactRosterEntry stackIn_10_0 = null;
         Object stackIn_13_0 = null;
-        ae stackIn_19_0 = null;
+        ContactRosterEntry stackIn_19_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -96,19 +96,19 @@ abstract class qm {
           }
           if (0 == param0.length()) {
             stackIn_7_0 = null;
-            return (ae) (stackIn_7_0);
+            return (ContactRosterEntry) (stackIn_7_0);
           }
           if (param1 != 45) {
-            stackIn_10_0 = (ae) null;
+            stackIn_10_0 = (ContactRosterEntry) null;
             return stackIn_10_0;
           }
           var6 = (CharSequence) ((Object) param0);
           var2 = AccountNameNormalizer.normalizeAccountName(var6, 118);
           if (var2 == null) {
             stackIn_13_0 = null;
-            return (ae) (stackIn_13_0);
+            return (ContactRosterEntry) (stackIn_13_0);
           }
-          var3 = (ae) (AccountDialogInput.field_a.get((long)var2.hashCode(), param1 ^ -8));
+          var3 = (ContactRosterEntry) (AccountDialogInput.field_a.get((long)var2.hashCode(), param1 ^ -8));
           while (true) {
             if (var3 == null) {
               return null;
@@ -116,7 +116,7 @@ abstract class qm {
             var7 = (CharSequence) ((Object) var3.field_ob);
             var4 = AccountNameNormalizer.normalizeAccountName(var7, param1 + 68);
             if (!var4.equals(var2)) {
-              var3 = (ae) (AccountDialogInput.field_a.findNextByKey(-1));
+              var3 = (ContactRosterEntry) (AccountDialogInput.field_a.findNextByKey(-1));
               continue;
             }
             break;

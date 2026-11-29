@@ -179,7 +179,7 @@ final class DirectionalLightingTextureOperation extends TextureOperation {
         int[] var3 = new int[var1];
         Sprite var4Lifetime1;
         for (var4_int = 0; var1 > var4_int; var4_int++) {
-          var3[var4_int] = SelectiveColorScaleTextureOperation.field_y[ie.bitwiseAnd(255, (int) var2[var4_int])];
+          var3[var4_int] = SelectiveColorScaleTextureOperation.field_y[FixedPointTrigSupport.bitwiseAnd(255, (int) var2[var4_int])];
         }
         if (param0 == -8791) {
           var4 = new Sprite(GuestPlayConfirmationForm.field_E, NineSliceSpriteSupport.field_d, PacketBuffer.field_o[0], LabeledWidgetContainer.field_G[0], MenuScreenState.field_b[0], PasswordValidator.field_o[0], var3);

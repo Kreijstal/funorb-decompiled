@@ -9,7 +9,7 @@ final class LoginCredentialKind {
         if (param0 < 106) {
           return;
         }
-        km.a(117);
+        km.resetAccountFlowState(117);
         LocalizedTextFormatter.field_a = true;
         LruNodeCache.field_f = true;
         DialogHostState.field_a.closeAllDialogs(21);
@@ -113,25 +113,25 @@ final class LoginCredentialKind {
               if (var7 < 4 ||
                 var7 > 60) {
                 if (var3_int != 0) {
-                  param0[var6] = UiWidget.intOr(ie.bitwiseAnd(65408, param0[var6]), 64);
+                  param0[var6] = UiWidget.intOr(FixedPointTrigSupport.bitwiseAnd(65408, param0[var6]), 64);
                 } else {
-                  param0[var6] = UiWidget.intOr(ie.bitwiseAnd(65408, param0[var6]), 6);
+                  param0[var6] = UiWidget.intOr(FixedPointTrigSupport.bitwiseAnd(65408, param0[var6]), 6);
                 }
               }
               if (var7 > 4 &&
                 var7 < 12) {
                 if (var5 == 0) {
-                  param0[var6] = UiWidget.intOr(6, ie.bitwiseAnd(param0[var6], 65408));
+                  param0[var6] = UiWidget.intOr(6, FixedPointTrigSupport.bitwiseAnd(param0[var6], 65408));
                 } else {
-                  param0[var6] = UiWidget.intOr(64, ie.bitwiseAnd(param0[var6], 65408));
+                  param0[var6] = UiWidget.intOr(64, FixedPointTrigSupport.bitwiseAnd(param0[var6], 65408));
                 }
               }
               if (var7 > 17 &&
                 var7 < 25) {
                 if (var4 != 0) {
-                  param0[var6] = UiWidget.intOr(64, ie.bitwiseAnd(65408, param0[var6]));
+                  param0[var6] = UiWidget.intOr(64, FixedPointTrigSupport.bitwiseAnd(65408, param0[var6]));
                 } else {
-                  param0[var6] = UiWidget.intOr(6, ie.bitwiseAnd(65408, param0[var6]));
+                  param0[var6] = UiWidget.intOr(6, FixedPointTrigSupport.bitwiseAnd(65408, param0[var6]));
                 }
               }
             }

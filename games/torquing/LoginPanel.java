@@ -118,7 +118,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
               this.field_D = new InteractiveWidget(CubicCurveRasterizer.field_e, (WidgetEventListener) (this));
             }
           } else {
-            this.field_K = new InteractiveWidget(qm.field_b, (WidgetEventListener) null);
+            this.field_K = new InteractiveWidget(ContactLookupSupport.field_b, (WidgetEventListener) null);
             this.field_B = new InteractiveWidget(PolygonShadowCaster.field_q, (WidgetEventListener) null);
             this.field_C.field_x = false;
           }

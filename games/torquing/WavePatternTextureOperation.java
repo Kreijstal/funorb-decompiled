@@ -11,7 +11,7 @@ final class WavePatternTextureOperation extends TextureOperation {
         if (param0 <= 123) {
           return;
         }
-        ie.a(14837);
+        FixedPointTrigSupport.initializeTextureTrigTables(14837);
     }
 
     final int[] getMonochromeRow(byte param0, int param1) {

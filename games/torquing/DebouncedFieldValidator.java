@@ -44,9 +44,9 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     abstract String evaluateValidationMessage(int param0);
 
-    abstract cd evaluateValidationStatus(int param0);
+    abstract MeshVertexCapacitySupport evaluateValidationStatus(int param0);
 
-    public final cd getValidationStatus(byte param0) {
+    public final MeshVertexCapacitySupport getValidationStatus(byte param0) {
         if (this.hasMissingInput(true)) {
           return IsaacPacketBuffer.field_r;
         }

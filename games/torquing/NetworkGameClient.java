@@ -104,7 +104,7 @@ abstract class NetworkGameClient extends GameApplet {
         ProxySocketConnector.c(24417);
         if (!DisplayMode.a(param0 ^ -24) &&
           11 != CachedTextureProvider.field_i) {
-          ra.a((byte) 75);
+          AccountNameCharacterRules.pollLoadingDialogInput((byte) 75);
         }
         if (SlopeMagnitudeTextureOperation.field_u != null) {
           AccountIdentifierState.field_g = SlopeMagnitudeTextureOperation.field_u.pollRotation(0);
@@ -167,7 +167,7 @@ abstract class NetworkGameClient extends GameApplet {
                   DialogHostState.showAccountDialogResult(256, ib.field_a, 2);
                 } else {
                   if (DraggableWidgetContainer.field_J == 2) {
-                    DialogHostState.showAccountDialogResult(256, ra.field_b, param0 - 21);
+                    DialogHostState.showAccountDialogResult(256, AccountNameCharacterRules.field_b, param0 - 21);
                   } else {
                     if (DraggableWidgetContainer.field_J != 5) {
                       DialogHostState.showAccountDialogResult(256, MenuTransitionSupport.field_b, 2);
@@ -191,7 +191,7 @@ abstract class NetworkGameClient extends GameApplet {
           if (DraggableWidgetContainer.field_J != -1 &&
             DraggableWidgetContainer.field_J != 0) {
             DraggableWidgetContainer.field_J = -1;
-            jl.b((byte) 106);
+            FootballSkinMesh.resetArchiveConnectionErrors((byte) 106);
           }
         }
         if (DraggableWidgetContainer.field_J == 0 &&
@@ -235,14 +235,14 @@ abstract class NetworkGameClient extends GameApplet {
           ArchiveConnectionSupport.isArchiveFullyAvailable(true, DottedFocusRenderer.field_a)) {
           TextureSampleOperation.c(-8431868);
           mk.a(true);
-          ob.field_b = MenuScreenState.field_e;
+          OutlinedBitmapFontFactory.field_b = MenuScreenState.field_e;
           RasterStateSupport.field_c = false;
           ArchiveIndex.a(SocketConnector.field_b, AppletHostSupport.field_a, 0, DottedFocusRenderer.field_a, CrossGradientTextureOperation.field_v);
-          if (ra.field_a ||
+          if (AccountNameCharacterRules.field_a ||
             null != MenuScreenState.field_c) {
-            stackIn_100_0 = !(ra.field_a);
+            stackIn_100_0 = !(AccountNameCharacterRules.field_a);
             stackIn_102_1 = MenuScreenState.field_c;
-            stackIn_103_2 = !(ra.field_a);
+            stackIn_103_2 = !(AccountNameCharacterRules.field_a);
             IntHashTable.showLoginForm(stackIn_100_0, stackIn_102_1, stackIn_103_2, param0 ^ 4818);
           }
           if (ii.field_n) {
@@ -250,7 +250,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
           if (DottedFocusRenderer.field_d == null) {
             DottedFocusRenderer.field_d = RandomBlockTextureOperation.getStartupPcmMixer(true);
-            StandardContentDialog.field_Z = c.a(24852);
+            StandardContentDialog.field_Z = MenuScreenInitializer.a(24852);
           }
           LogoIntroResources.initializeLogoIntro(StandardContentDialog.field_Z, false, DottedFocusRenderer.field_d, DottedFocusRenderer.field_a);
           CrossGradientTextureOperation.field_v = null;
@@ -275,11 +275,11 @@ abstract class NetworkGameClient extends GameApplet {
           }
           else {
             HashNoiseTextureOperation.field_x = 12;
-            w.field_F = true;
+            InheritedWidgetStyle.field_F = true;
           }
         }
         if (HashNoiseTextureOperation.field_x == 12 &&
-          !w.field_F) {
+          !InheritedWidgetStyle.field_F) {
           HashNoiseTextureOperation.field_x = 13;
         }
         if (HashNoiseTextureOperation.field_x == 13) {
@@ -701,7 +701,7 @@ abstract class NetworkGameClient extends GameApplet {
             if (DraggableWidgetContainer.field_J != -1 &&
               0 != DraggableWidgetContainer.field_J) {
               DraggableWidgetContainer.field_J = -1;
-              jl.b((byte) 106);
+              FootballSkinMesh.resetArchiveConnectionErrors((byte) 106);
             }
             if (!param1) {
               var5_intLifetime2 = IntHashTable.a(DialogMessagePane.i(17543), AccountRegistrationPanel.i(20), (byte) 27, false, this.field_j, this.field_q);

@@ -90,12 +90,12 @@ final class DialWidgetRenderer implements WidgetRenderer {
         Object var3 = null;
         String var4_ref_String = null;
         int var4 = 0;
-        ae var5 = null;
+        ContactRosterEntry var5 = null;
         String var5_ref = null;
         String var6 = null;
-        ae var6_ref = null;
+        ContactRosterEntry var6_ref = null;
         String var7 = null;
-        ae var7_ref = null;
+        ContactRosterEntry var7_ref = null;
         int var8 = 0;
         Object var3Lifetime1;
         String var4_ref_StringLifetime1;
@@ -130,7 +130,7 @@ final class DialWidgetRenderer implements WidgetRenderer {
               }
             }
             if (null == var5) {
-              var5 = new ae();
+              var5 = new ContactRosterEntry();
               RotationQuaternion.field_c.put(var5, (long)var7.hashCode(), 0);
               fieldTemp$0 = ArchiveLoadProgress.field_d;
               ArchiveLoadProgress.field_d = ArchiveLoadProgress.field_d + 1;
@@ -175,15 +175,15 @@ final class DialWidgetRenderer implements WidgetRenderer {
           }
           var4_ref_StringLifetime1 = var1.readString((byte) 122);
           var5_ref = var1.readString((byte) 124);
-          var6_ref = qm.a(var4_ref_StringLifetime1, (byte) 45);
+          var6_ref = ContactLookupSupport.findContactByName(var4_ref_StringLifetime1, (byte) 45);
           if (null == var6_ref) {
-            var6_ref = qm.a(var5_ref, (byte) 45);
+            var6_ref = ContactLookupSupport.findContactByName(var5_ref, (byte) 45);
             if (var6_ref != null) {
               AccountDialogInput.field_a.put(var6_ref, (long)AccountNameNormalizer.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), 114).hashCode(), 0);
             }
           }
           if (null == var6_ref) {
-            var6_ref = new ae();
+            var6_ref = new ContactRosterEntry();
             AccountDialogInput.field_a.put(var6_ref, (long)AccountNameNormalizer.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), 118).hashCode(), 0);
             fieldTemp$1 = UrlRequest.field_g;
             UrlRequest.field_g = UrlRequest.field_g + 1;
@@ -196,10 +196,10 @@ final class DialWidgetRenderer implements WidgetRenderer {
           var6_ref.field_jb = (String) (var3Lifetime1);
           var6_ref.field_ob = var4_ref_StringLifetime1;
           var6_ref.unlink(param0 - 123);
-          var7_ref = (ae) (SpriteState.field_x.beginBackward(0));
+          var7_ref = (ContactRosterEntry) (SpriteState.field_x.beginBackward(0));
           while (null != var7_ref) {
             if (FrameTimer.a((byte) 75, var6_ref, var7_ref)) {
-              var7_ref = (ae) (SpriteState.field_x.nextBackward(-24059));
+              var7_ref = (ContactRosterEntry) (SpriteState.field_x.nextBackward(-24059));
               if (var8 == 0) {
                 continue;
               }

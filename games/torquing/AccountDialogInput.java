@@ -27,7 +27,7 @@ final class AccountDialogInput {
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
           }
-          if (aq.field_c) {
+          if (AccountFlowState.field_c) {
             stackIn_11_0 = 3;
             return stackIn_11_0;
           }

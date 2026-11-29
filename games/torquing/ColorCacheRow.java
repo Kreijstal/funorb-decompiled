@@ -292,9 +292,9 @@ final class ColorCacheRow extends IntrusiveNode {
               var5Lifetime3 = var5Lifetime3 + WidgetContainer.field_z;
               var8Lifetime1 = CrossedWaveMaskTextureOperation.field_A - (var7Lifetime2 >> 1);
               DottedFocusRenderer.field_e[var4Lifetime3] = new int[4];
-              DottedFocusRenderer.field_e[var4Lifetime3][0] = -aq.field_b + var8Lifetime1;
+              DottedFocusRenderer.field_e[var4Lifetime3][0] = -AccountFlowState.field_b + var8Lifetime1;
               DottedFocusRenderer.field_e[var4Lifetime3][1] = var5Lifetime3;
-              DottedFocusRenderer.field_e[var4Lifetime3][2] = var7Lifetime2 + (aq.field_b << 1);
+              DottedFocusRenderer.field_e[var4Lifetime3][2] = var7Lifetime2 + (AccountFlowState.field_b << 1);
               DottedFocusRenderer.field_e[var4Lifetime3][3] = (ModalDialogHost.field_D << 1) + TextLineMetrics.field_d;
               var5Lifetime3 = var5Lifetime3 + (WidgetContainer.field_z + ((ModalDialogHost.field_D << 1) + TextLineMetrics.field_d));
             }

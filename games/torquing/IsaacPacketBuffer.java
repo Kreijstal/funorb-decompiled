@@ -6,7 +6,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
     static FrameTimer field_q;
     private IsaacCipher field_t;
     private int field_s;
-    static cd field_r;
+    static MeshVertexCapacitySupport field_r;
     static String field_p;
 
     final void setCipherSeed(byte param0, int[] param1) {
@@ -54,7 +54,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
     final static void setStartupProgress(float param0, int param1, String param2) {
         try {
           DraggableWidgetContainer.field_E = param0;
-          ob.field_b = param2;
+          OutlinedBitmapFontFactory.field_b = param2;
           int var3_int = -112 % ((-29 - param1) / 32);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "df.L(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
@@ -239,7 +239,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
           this.position = (7 + this.field_s) / 8;
           return;
         }
-        field_r = (cd) null;
+        field_r = (MeshVertexCapacitySupport) null;
         this.position = (7 + this.field_s) / 8;
     }
 
@@ -263,7 +263,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
 
     static {
         field_u = 64;
-        field_r = new cd();
+        field_r = new MeshVertexCapacitySupport();
         field_p = "Type your age in years";
     }
 }

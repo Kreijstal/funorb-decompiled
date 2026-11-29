@@ -261,12 +261,12 @@ final class SceneMeshBatch {
           var5.draw(var3 - (var5.field_w >> 1), var4 - (var5.field_u >> 1));
           return;
         }
-        if (ie.field_b == null) {
+        if (FixedPointTrigSupport.field_b == null) {
           return;
         }
-        var5_int = ie.field_b.field_P.field_f[3];
-        var6 = ie.field_b.field_P.field_f[4];
-        var7 = ie.field_b.field_P.field_f[5];
+        var5_int = FixedPointTrigSupport.field_b.field_P.field_f[3];
+        var6 = FixedPointTrigSupport.field_b.field_P.field_f[4];
+        var7 = FixedPointTrigSupport.field_b.field_P.field_f[5];
         var11 = field_o >> 1 & 7;
         if (var5_int < 0) {
           var8 = field_a[24 + var11];

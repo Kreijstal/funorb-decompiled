@@ -78,9 +78,9 @@ final class AppletHostSupport {
 
     final static int[] createPitchYawTransform(int param0, boolean param1, int param2) {
         int var3 = IncomingPacketSupport.sampleFixedPointSine((byte) 127, param0);
-        int var4 = SocketConnector.b(2048, param0);
+        int var4 = SocketConnector.sampleFixedPointCosine(2048, param0);
         int var5 = IncomingPacketSupport.sampleFixedPointSine((byte) 127, param2);
-        int var6 = SocketConnector.b(2048, param2);
+        int var6 = SocketConnector.sampleFixedPointCosine(2048, param2);
         int var7 = (int)((long)var3 * (long)var5 >> 16);
         int var8 = (int)((long)var3 * (long)var6 >> 16);
         if (param1) {

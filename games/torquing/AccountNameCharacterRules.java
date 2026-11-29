@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ra {
+final class AccountNameCharacterRules {
     static int field_c;
     static char[] field_d;
     static int field_e;
     static String field_b;
     static boolean field_a;
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAsciiLetter(char param0, byte param1) {
         if (param1 != -55) {
           return false;
         }
@@ -43,27 +43,27 @@ final class ra {
         field_b = null;
     }
 
-    final static void a(byte param0) {
+    final static void pollLoadingDialogInput(byte param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         var2 = Torquing.field_u;
         try {
           if (param0 < 0) {
-            ra.a((byte) 101);
+            AccountNameCharacterRules.pollLoadingDialogInput((byte) 101);
           }
           if (ResizableModalDialog.l(169)) {
-            w.field_G.processPointerInput(true, FrameTimer.field_e, oe.field_a, false);
-            w.field_G.advanceDialogs((byte) -107);
+            InheritedWidgetStyle.field_G.processPointerInput(true, FrameTimer.field_e, oe.field_a, false);
+            InheritedWidgetStyle.field_G.advanceDialogs((byte) -107);
             while (NanoFrameTimer.pollKeyEvent((byte) -13)) {
-              w.field_G.processKeyInput(UsernameLoginCredentials.field_f, 24454, ViewportSizingController.field_t);
+              InheritedWidgetStyle.field_G.processKeyInput(UsernameLoginCredentials.field_f, 24454, ViewportSizingController.field_t);
             }
             return;
           }
           if (TranslucentSpriteLayer.field_i != null &&
             TranslucentSpriteLayer.field_i.focusLost) {
             ug.a(-116);
-            w.field_G.showDialog(new FullscreenStatusDialog(w.field_G, MeshFaceNormal.field_b), (byte) 100);
+            InheritedWidgetStyle.field_G.showDialog(new FullscreenStatusDialog(InheritedWidgetStyle.field_G, MeshFaceNormal.field_b), (byte) 100);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -75,7 +75,7 @@ final class ra {
 
     final static boolean isAccountNameSeparator(char param0, int param1) {
         if (param1 != 252) {
-          ra.isAccountNameSeparator('ﾷ', -121);
+          AccountNameCharacterRules.isAccountNameSeparator('ﾷ', -121);
           if (param0 == 160) {
             return true;
           }

@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jj {
-    final static java.awt.Frame a(PlatformTaskDispatcher param0, int param1, int param2, int param3, int param4, int param5) {
+final class FullscreenFrameSupport {
+    final static java.awt.Frame openFullscreenFrame(PlatformTaskDispatcher param0, int param1, int param2, int param3, int param4, int param5) {
         int var8 = 0;
         Object stackIn_3_0 = null;
         Object stackIn_32_0 = null;
@@ -53,7 +53,7 @@ final class jj {
           }
           if (param3 != 0) {
             var10 = (PlatformTaskDispatcher) null;
-            jj.a((PlatformTaskDispatcher) null, 19, 84, -43, 52, 100);
+            FullscreenFrameSupport.openFullscreenFrame((PlatformTaskDispatcher) null, 19, 84, -43, 52, 100);
           }
           var7 = (java.awt.Frame) (var12.result);
           if (var7 == null) {
@@ -81,7 +81,7 @@ final class jj {
         }
     }
 
-    final static IndexedSprite a(IndexedSprite param0, int[] param1, int param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(IndexedSprite param0, int[] param1, int param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         IndexedSprite stackIn_1_0 = null;

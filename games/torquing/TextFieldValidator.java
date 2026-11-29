@@ -27,9 +27,9 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationMessage((byte) -121, this.field_i.text);
     }
 
-    final cd evaluateValidationStatus(int param0) {
+    final MeshVertexCapacitySupport evaluateValidationStatus(int param0) {
         if (param0 != 0) {
-          return (cd) null;
+          return (MeshVertexCapacitySupport) null;
         }
         return this.getValidationStatus(111, this.field_i.text);
     }
@@ -63,7 +63,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    abstract cd getValidationStatus(int param0, String param1);
+    abstract MeshVertexCapacitySupport getValidationStatus(int param0, String param1);
 
     public final boolean hasMissingInput(boolean param0) {
         if (!param0) {

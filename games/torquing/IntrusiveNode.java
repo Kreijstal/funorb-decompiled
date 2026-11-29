@@ -10,7 +10,7 @@ class IntrusiveNode {
     IntrusiveNode previous;
     static int field_d;
     static int[] field_b;
-    static cd field_a;
+    static MeshVertexCapacitySupport field_a;
 
     final static void writeUpdateHandshakeHeader(int param0, int param1, int param2, PacketBuffer param3, int param4) {
         try {
@@ -72,6 +72,6 @@ class IntrusiveNode {
         field_g = 0;
         field_d = 0;
         field_c = new AccountConnectionPhase();
-        field_a = new cd();
+        field_a = new MeshVertexCapacitySupport();
     }
 }

@@ -138,7 +138,7 @@ final class FlipTextureOperation extends TextureOperation {
         return var3;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void configureMenuOptionDimensions(int param0, int param1, int param2, int param3, int param4) {
         LevelRun.field_p = param0;
         if (param1 >= -87) {
           return;

@@ -361,15 +361,15 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         Object var6 = null;
         try {
           var2_long = km.correctedCurrentTimeMillis(-1);
-          var4 = jl.field_V[ArchiveSourceManager.field_k];
-          jl.field_V[ArchiveSourceManager.field_k] = var2_long;
+          var4 = FootballSkinMesh.field_V[ArchiveSourceManager.field_k];
+          FootballSkinMesh.field_V[ArchiveSourceManager.field_k] = var2_long;
           if (0L != var4 &&
             var4 < var2_long) {
           }
           ArchiveSourceManager.field_k = 31 & ArchiveSourceManager.field_k - param0;
           var6 = this;
           synchronized (var6) {
-            ae.field_ib = SpriteBase.field_b;
+            ContactRosterEntry.field_ib = SpriteBase.field_b;
           }
           this.updateGameTick((byte) -30);
           return;
@@ -448,17 +448,17 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           k.field_d.setVisible(true);
           boolean decompiledSharedTail0 = (var2 == TextureMetadata.field_b);
           if (!decompiledSharedTail0) {
-            k.field_d.setLocation(aq.field_d, hg.field_a);
+            k.field_d.setLocation(AccountFlowState.field_d, hg.field_a);
             decompiledSharedTail0 = (var4 != 0);
           }
           if (decompiledSharedTail0) {
             var3 = TextureMetadata.field_b.getInsets();
-            k.field_d.setLocation(aq.field_d + var3.left, hg.field_a + var3.top);
+            k.field_d.setLocation(AccountFlowState.field_d + var3.left, hg.field_a + var3.top);
           }
           k.field_d.addFocusListener((java.awt.event.FocusListener) (this));
           k.field_d.requestFocus();
           SpriteBase.field_b = true;
-          ae.field_ib = true;
+          ContactRosterEntry.field_ib = true;
           LruNodeCache.field_c = true;
           HashNoiseTextureOperation.field_v = param0;
           ContentTransitionDialog.field_Q = km.correctedCurrentTimeMillis(-1);
@@ -731,12 +731,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             boolean decompiledSharedTail0 = (TextureMetadata.field_b != null &&
               null == AccountNameAvailabilityValidator.field_q);
             if (!decompiledSharedTail0) {
-              k.field_d.setLocation(aq.field_d, hg.field_a);
+              k.field_d.setLocation(AccountFlowState.field_d, hg.field_a);
               decompiledSharedTail0 = (Torquing.field_u != 0);
             }
             if (decompiledSharedTail0) {
               var6 = TextureMetadata.field_b.getInsets();
-              k.field_d.setLocation(aq.field_d + var6.left, hg.field_a + var6.top);
+              k.field_d.setLocation(AccountFlowState.field_d + var6.left, hg.field_a + var6.top);
             }
           }
           this.renderFrame((byte) 73);
@@ -767,7 +767,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(var2_int < param1.length())))) {
             var3 = param1.charAt(var2_int);
-            stackIn_16_0 = ra.a((char) var3, (byte) -55);
+            stackIn_16_0 = AccountNameCharacterRules.isAsciiLetter((char) var3, (byte) -55);
             if (var4 == 0) {
               if (!stackIn_16_0 &&
                 !MonochromeCacheRow.isAsciiDigit(-59, (char) var3)) {
@@ -989,7 +989,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               hg.field_a = 0;
               MouseInputHandler.field_a = param3;
               PolarDisplacementTextureOperation.field_s = param3;
-              aq.field_d = 0;
+              AccountFlowState.field_d = 0;
               InteractiveWidget.field_B = ip.getCurrentApplet(9);
               dupTemp$0 = new PlatformTaskDispatcher(param5, param2, param6, true);
               ArchiveRequest.field_u = dupTemp$0;

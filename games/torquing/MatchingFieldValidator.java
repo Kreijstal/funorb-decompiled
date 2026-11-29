@@ -19,12 +19,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final cd getValidationStatus(int param0, String param1) {
+    final MeshVertexCapacitySupport getValidationStatus(int param0, String param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        cd stackIn_5_0 = null;
-        cd stackIn_8_0 = null;
-        cd stackIn_12_0 = null;
+        MeshVertexCapacitySupport stackIn_5_0 = null;
+        MeshVertexCapacitySupport stackIn_8_0 = null;
+        MeshVertexCapacitySupport stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -39,7 +39,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             }
           }
           if (param0 < 62) {
-            stackIn_8_0 = (cd) null;
+            stackIn_8_0 = (MeshVertexCapacitySupport) null;
             return stackIn_8_0;
           }
           if (!param1.equals(this.field_n.text)) {
@@ -116,7 +116,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           ArchiveSourceManager.field_e = param0;
           ColorCacheRow.field_j = param1;
           LogoIntroResources.a(-67, SoftwareRasterizer.field_j / 2, SoftwareRasterizer.field_d / 2);
-          FlipTextureOperation.a(param2.field_s, -108, param0.field_s, param0.field_t + param0.field_s, param2.field_t + param2.field_s);
+          FlipTextureOperation.configureMenuOptionDimensions(param2.field_s, -108, param0.field_s, param0.field_t + param0.field_s, param2.field_t + param2.field_s);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "um.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -153,7 +153,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           return;
         }
         if (var7 == 0) {
-          ef.a(param3, param1, param2, param0, 115);
+          ef.drawClippedShapeHorizontalLine(param3, param1, param2, param0, 115);
           return;
         }
         var12 = (var7 << 12) / var6;

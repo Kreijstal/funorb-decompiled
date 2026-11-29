@@ -104,7 +104,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
 
     final static void playGameSound(int param0, PcmSample param1) {
         try {
-          TextHotspotBounds.field_l.playSample(param1, param0, on.field_c * 96 / 160);
+          TextHotspotBounds.field_l.playSample(param1, param0, MenuBackdropState.field_c * 96 / 160);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "th.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -154,7 +154,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
-        cd var5 = null;
+        MeshVertexCapacitySupport var5 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;

@@ -38,7 +38,7 @@ final class GameConnectionSetup {
               return;
             }
             try {
-              jl.field_W = new BufferedRandomAccessFile(ConstantMonochromeTextureOperation.field_t.field_c, 64, 0);
+              FootballSkinMesh.field_W = new BufferedRandomAccessFile(ConstantMonochromeTextureOperation.field_t.field_c, 64, 0);
               return;
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

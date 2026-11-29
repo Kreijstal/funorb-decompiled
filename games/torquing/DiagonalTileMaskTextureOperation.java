@@ -20,7 +20,7 @@ final class DiagonalTileMaskTextureOperation extends TextureOperation {
     }
 
     final static void a(boolean param0, int param1) {
-        on.field_c = param1;
+        MenuBackdropState.field_c = param1;
         if (!param0) {
           return;
         }

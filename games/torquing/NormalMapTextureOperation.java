@@ -182,7 +182,7 @@ final class NormalMapTextureOperation extends TextureOperation {
               var5_int = var12.length << 2;
             }
             for (var7 = 0; var7 < var5_int; var7++) {
-              var6[var7 >> 2] = var6[var7 >> 2] + (var10.readUnsignedByte((byte) -101) << ie.bitwiseAnd(768, var7 << 8));
+              var6[var7 >> 2] = var6[var7 >> 2] + (var10.readUnsignedByte((byte) -101) << FixedPointTrigSupport.bitwiseAnd(768, var7 << 8));
             }
             var4_ref_h.field_n = true;
             var4_ref_h.unlink(0);
@@ -335,7 +335,7 @@ final class NormalMapTextureOperation extends TextureOperation {
                 var15 = param6[param9];
                 incrementValue$1 = param9;
                 param9++;
-                param6[incrementValue$1] = ie.bitwiseAnd(16711680, var12_int * ie.bitwiseAnd(var15, 65280)) + ie.bitwiseAnd(ie.bitwiseAnd(16711935, var15) * var12_int, -16711936) >> 8;
+                param6[incrementValue$1] = FixedPointTrigSupport.bitwiseAnd(16711680, var12_int * FixedPointTrigSupport.bitwiseAnd(var15, 65280)) + FixedPointTrigSupport.bitwiseAnd(FixedPointTrigSupport.bitwiseAnd(16711935, var15) * var12_int, -16711936) >> 8;
               }
             }
             param1 = param1 + param8;

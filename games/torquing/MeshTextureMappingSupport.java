@@ -41,7 +41,7 @@ final class MeshTextureMappingSupport {
           AccountNameAvailabilityValidator.field_p[0] = param10;
           AccountNameAvailabilityValidator.field_p[2] = param6;
           TextureProjectionBasis.computeTextureBasis(ConstantColorTextureOperation.field_x, LogoIntroResources.field_e, DirectByteStorage.field_e, GameKeyHandler.field_d, AccountNameAvailabilityValidator.field_p);
-          cd.a(param3, -19729, 3);
+          MeshVertexCapacitySupport.ensureMeshVertexCapacity(param3, -19729, 3);
           var20 = TextureProjectionBasis.field_b;
           var17 = var20;
           var16 = var17;

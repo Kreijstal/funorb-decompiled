@@ -137,11 +137,11 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var4 = var6;
           if (param0 != 5) {
             if (param0 == 256) {
-              var6.addListenerButton(0, qm.field_b, (WidgetEventListener) (this));
+              var6.addListenerButton(0, ContactLookupSupport.field_b, (WidgetEventListener) (this));
             } else {
               stackIn_13_0 = var6;
               if (this.field_eb) {
-                stackIn_14_1 = qm.field_b;
+                stackIn_14_1 = ContactLookupSupport.field_b;
               } else {
                 stackIn_14_1 = CubicCurveRasterizer.field_a;
               }
@@ -165,7 +165,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                 var6.addListenerButton(0, GameKeyHandler.field_c, (WidgetEventListener) (this));
               }
             } else {
-              var6.addActionButton(cd.field_a, 5177, 8);
+              var6.addActionButton(MeshVertexCapacitySupport.field_a, 5177, 8);
             }
           }
           this.replaceContent(var6, 33);
@@ -214,12 +214,12 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var4 = AccountNameNormalizer.normalizeAccountName(param0, 114);
           if (var4 != null &&
             var4.length() >= 1) {
-            if (!ra.isAccountNameSeparator(var4.charAt(0), 252) &&
-              !ra.isAccountNameSeparator(var4.charAt(var4.length() - 1), 252)) {
+            if (!AccountNameCharacterRules.isAccountNameSeparator(var4.charAt(0), 252) &&
+              !AccountNameCharacterRules.isAccountNameSeparator(var4.charAt(var4.length() - 1), 252)) {
               var5 = 0;
               for (var6 = 0; param0.length() > var6; var6++) {
                 var7 = param0.charAt(var6);
-                if (!ra.isAccountNameSeparator((char) var7, 252)) {
+                if (!AccountNameCharacterRules.isAccountNameSeparator((char) var7, 252)) {
                   var5 = 0;
                 } else {
                   var5++;

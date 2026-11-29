@@ -13,14 +13,14 @@ final class AchievementUnlockState {
         if (param2 == 27375) {
           var4.field_k = param1;
           var4.field_l = param3;
-          ae.field_nb.addFirst((byte) 54, var4);
+          ContactRosterEntry.field_nb.addFirst((byte) 54, var4);
           ArchiveConnectionProgress.sendArchiveFileKeyRequest(var4, true, param0);
           return var4;
         }
         AchievementUnlockState.queueArchiveFileKeyRequest(5, -19, -58, -17);
         var4.field_k = param1;
         var4.field_l = param3;
-        ae.field_nb.addFirst((byte) 54, var4);
+        ContactRosterEntry.field_nb.addFirst((byte) 54, var4);
         ArchiveConnectionProgress.sendArchiveFileKeyRequest(var4, true, param0);
         return var4;
     }

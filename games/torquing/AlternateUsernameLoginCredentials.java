@@ -11,15 +11,15 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
     final static void a(int param0) {
         if (param0 < 26) {
           field_j = (String) null;
-          if (on.field_c < 140) {
-            DiagonalTileMaskTextureOperation.a(false, 20 + on.field_c);
+          if (MenuBackdropState.field_c < 140) {
+            DiagonalTileMaskTextureOperation.a(false, 20 + MenuBackdropState.field_c);
             return;
           }
           DiagonalTileMaskTextureOperation.a(false, 160);
           return;
         }
-        if (on.field_c < 140) {
-          DiagonalTileMaskTextureOperation.a(false, 20 + on.field_c);
+        if (MenuBackdropState.field_c < 140) {
+          DiagonalTileMaskTextureOperation.a(false, 20 + MenuBackdropState.field_c);
           return;
         }
         DiagonalTileMaskTextureOperation.a(false, 160);

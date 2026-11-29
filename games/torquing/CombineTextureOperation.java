@@ -879,14 +879,14 @@ final class CombineTextureOperation extends TextureOperation {
         try {
           for (var8_int = 0; var8_int < FramedPanelLayer.field_i; var8_int++) {
             TranslucentSpriteLayer.field_f[var8_int] = new double[3];
-            field_t[var8_int] = hj.computeContactForceResponse(param2, TranslucentSpriteLayer.field_f[var8_int], 0, ie.field_a[var8_int], param4, param3, SpriteBase.field_f[var8_int], param0, param1, var8_int);
-            var9_double = Math.sqrt(VectorMath3D.dotProduct3(ie.field_a[var8_int], 0, ie.field_a[var8_int], 0));
+            field_t[var8_int] = hj.computeContactForceResponse(param2, TranslucentSpriteLayer.field_f[var8_int], 0, FixedPointTrigSupport.field_a[var8_int], param4, param3, SpriteBase.field_f[var8_int], param0, param1, var8_int);
+            var9_double = Math.sqrt(VectorMath3D.dotProduct3(FixedPointTrigSupport.field_a[var8_int], 0, FixedPointTrigSupport.field_a[var8_int], 0));
             if (0.0 != var9_double) {
-              dupTemp$3 = ie.field_a[var8_int];
+              dupTemp$3 = FixedPointTrigSupport.field_a[var8_int];
               dupTemp$3[0] = dupTemp$3[0] / var9_double;
-              dupTemp$4 = ie.field_a[var8_int];
+              dupTemp$4 = FixedPointTrigSupport.field_a[var8_int];
               dupTemp$4[1] = dupTemp$4[1] / var9_double;
-              dupTemp$5 = ie.field_a[var8_int];
+              dupTemp$5 = FixedPointTrigSupport.field_a[var8_int];
               dupTemp$5[2] = dupTemp$5[2] / var9_double;
               dupTemp$6 = TranslucentSpriteLayer.field_f[var8_int];
               dupTemp$6[0] = dupTemp$6[0] / var9_double;
@@ -914,10 +914,10 @@ final class CombineTextureOperation extends TextureOperation {
           }
           for (var8_intLifetime1 = 0; FramedPanelLayer.field_i > var8_intLifetime1; var8_intLifetime1++) {
             for (var9 = 0; FramedPanelLayer.field_i > var9; var9++) {
-              jl.field_O[var8_intLifetime1][var9] = VectorMath3D.dotProduct3(ie.field_a[var8_intLifetime1], 0, ie.field_a[var9], 0);
+              FootballSkinMesh.field_O[var8_intLifetime1][var9] = VectorMath3D.dotProduct3(FixedPointTrigSupport.field_a[var8_intLifetime1], 0, FixedPointTrigSupport.field_a[var9], 0);
               ByteArrayPoolSupport.field_a[var8_intLifetime1][var9] = VectorMath3D.dotProduct3(SpriteBase.field_f[var8_intLifetime1], 6, SpriteBase.field_f[var9], 6);
             }
-            var12 = jl.field_O[var8_intLifetime1];
+            var12 = FootballSkinMesh.field_O[var8_intLifetime1];
             var10 = var8_intLifetime1;
             ByteArrayPoolSupport.field_a[var8_intLifetime1][var8_intLifetime1] = 1.0;
             var12[var10] = 1.0;

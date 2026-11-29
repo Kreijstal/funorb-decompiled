@@ -52,7 +52,7 @@ final class JavaSoundAudioOutput extends AudioOutput {
           this.field_z = param0;
         } catch (javax.sound.sampled.LineUnavailableException lineUnavailableException) {
           if (IntrusiveDequeCursor.countSetBits(252645135, param0) != 1) {
-            this.openDevice(qm.roundUpPowerOfTwo((byte) -106, param0));
+            this.openDevice(ContactLookupSupport.roundUpPowerOfTwo((byte) -106, param0));
             return;
           }
           this.field_v = null;

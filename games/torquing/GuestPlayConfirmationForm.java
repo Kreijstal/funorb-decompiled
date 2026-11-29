@@ -51,7 +51,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         if (param1 > -7) {
           field_E = 119;
         }
-        TranslucentSpriteLayer.field_e.drawParagraph(jl.field_U, 20 + var5, var6 + 20, -40 + this.width, -50 + this.height, 16777215, -1, 1, 0, TranslucentSpriteLayer.field_e.field_x);
+        TranslucentSpriteLayer.field_e.drawParagraph(FootballSkinMesh.field_U, 20 + var5, var6 + 20, -40 + this.width, -50 + this.height, 16777215, -1, 1, 0, TranslucentSpriteLayer.field_e.field_x);
         super.drawWidget(param0, (byte) -112, param2, param3);
     }
 

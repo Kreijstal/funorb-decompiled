@@ -161,10 +161,10 @@ final class Level {
                   if (0 < var21_int &&
                     -1 != this.field_o[-1 + var21_int][var22] &&
                     !this.field_h[var21_int - 1][var22]) {
-                    var67 = ie.a(this.field_w, var22, 1 + var22, param1, this.field_w, var21_int, var22, var21_int, this.field_x[var21_int][var22], var21_int, (byte) 109);
+                    var67 = FixedPointTrigSupport.a(this.field_w, var22, 1 + var22, param1, this.field_w, var21_int, var22, var21_int, this.field_x[var21_int][var22], var21_int, (byte) 109);
                     var49 = var67;
                     var23_ref_double__ = var49;
-                    var68 = ie.a(this.field_x[var21_int][1 + var22], 1 + var22, var22, param1, this.field_x[var21_int][var22], var21_int, 1 + var22, var21_int, this.field_w, var21_int, (byte) -11);
+                    var68 = FixedPointTrigSupport.a(this.field_x[var21_int][1 + var22], 1 + var22, var22, param1, this.field_x[var21_int][var22], var21_int, 1 + var22, var21_int, this.field_w, var21_int, (byte) -11);
                     var50 = var68;
                     var24_ref_double__ = var50;
                     var24_ref_double__[5] = param3;
@@ -182,10 +182,10 @@ final class Level {
                   if (var22 > 0 &&
                     this.field_o[var21_int][var22 - 1] != -1 &&
                     !this.field_h[var21_int][var22 - 1]) {
-                    var69 = ie.a(this.field_w, var22, var22, param1, this.field_x[var21_int][var22], var21_int, var22, var21_int, this.field_w, 1 + var21_int, (byte) -92);
+                    var69 = FixedPointTrigSupport.a(this.field_w, var22, var22, param1, this.field_x[var21_int][var22], var21_int, var22, var21_int, this.field_w, 1 + var21_int, (byte) -92);
                     var51 = var69;
                     var23_ref_double__Lifetime1 = var51;
-                    var70 = ie.a(this.field_x[var21_int + 1][var22], var22, var22, param1, this.field_w, 1 + var21_int, var22, 1 + var21_int, this.field_x[var21_int][var22], var21_int, (byte) -24);
+                    var70 = FixedPointTrigSupport.a(this.field_x[var21_int + 1][var22], var22, var22, param1, this.field_w, 1 + var21_int, var22, 1 + var21_int, this.field_x[var21_int][var22], var21_int, (byte) -24);
                     var52 = var70;
                     var24_ref_double__Lifetime1 = var52;
                     var24_ref_double__Lifetime1[5] = param3;
@@ -203,10 +203,10 @@ final class Level {
                   if (var21_int < this.field_r - 1 &&
                     -1 != this.field_o[1 + var21_int][var22] &&
                     !this.field_h[var21_int + 1][var22]) {
-                    var71 = ie.a(this.field_w, var22 + 1, var22, param1, this.field_x[1 + var21_int][var22], var21_int + 1, var22, 1 + var21_int, this.field_w, var21_int + 1, (byte) 110);
+                    var71 = FixedPointTrigSupport.a(this.field_w, var22 + 1, var22, param1, this.field_x[1 + var21_int][var22], var21_int + 1, var22, 1 + var21_int, this.field_w, var21_int + 1, (byte) 110);
                     var53 = var71;
                     var23_ref_double__Lifetime2 = var53;
-                    var72 = ie.a(this.field_x[1 + var21_int][1 + var22], var22, 1 + var22, param1, this.field_w, 1 + var21_int, 1 + var22, 1 + var21_int, this.field_x[var21_int + 1][var22], var21_int + 1, (byte) 112);
+                    var72 = FixedPointTrigSupport.a(this.field_x[1 + var21_int][1 + var22], var22, 1 + var22, param1, this.field_w, 1 + var21_int, 1 + var22, 1 + var21_int, this.field_x[var21_int + 1][var22], var21_int + 1, (byte) 112);
                     var54 = var72;
                     var24_ref_double__Lifetime2 = var54;
                     var24_ref_double__Lifetime2[5] = param3;
@@ -224,10 +224,10 @@ final class Level {
                   if (-1 + this.field_v > var22 &&
                     this.field_o[var21_int][1 + var22] != -1 &&
                     !this.field_h[var21_int][1 + var22]) {
-                    var73 = ie.a(this.field_w, var22 + 1, 1 + var22, param1, this.field_w, var21_int + 1, 1 + var22, var21_int, this.field_x[var21_int][1 + var22], var21_int, (byte) 119);
+                    var73 = FixedPointTrigSupport.a(this.field_w, var22 + 1, 1 + var22, param1, this.field_w, var21_int + 1, 1 + var22, var21_int, this.field_x[var21_int][1 + var22], var21_int, (byte) 119);
                     var55 = var73;
                     var23_ref_double__Lifetime3 = var55;
-                    var74 = ie.a(this.field_x[1 + var21_int][1 + var22], var22 + 1, var22 + 1, param1, this.field_x[var21_int][1 + var22], var21_int, var22 + 1, 1 + var21_int, this.field_w, var21_int + 1, (byte) -98);
+                    var74 = FixedPointTrigSupport.a(this.field_x[1 + var21_int][1 + var22], var22 + 1, var22 + 1, param1, this.field_x[var21_int][1 + var22], var21_int, var22 + 1, 1 + var21_int, this.field_w, var21_int + 1, (byte) -98);
                     var56 = var74;
                     var24_ref_double__Lifetime3 = var56;
                     var24_ref_double__Lifetime3[5] = param3;
@@ -646,11 +646,11 @@ final class Level {
               var2++;
               var16Lifetime1 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$18), 97);
               var6_ref_int__[var9Lifetime1] = (var10Lifetime1 << 7) + ((var11 << 1) + (var12 >> 5));
-              var7_ref_int__[var9Lifetime1] = -((ie.bitwiseAnd(31, var12) << 8) + ((var13 << 2) + (var14Lifetime1 >> 4)));
+              var7_ref_int__[var9Lifetime1] = -((FixedPointTrigSupport.bitwiseAnd(31, var12) << 8) + ((var13 << 2) + (var14Lifetime1 >> 4)));
               if (-8172 == var22[var9Lifetime1]) {
                 var22[var9Lifetime1] = 20;
               }
-              var8_ref_int__[var9Lifetime1] = (var16Lifetime1 >> 3) + (var15Lifetime1 << 3) + (ie.bitwiseAnd(var14Lifetime1, 15) << 9);
+              var8_ref_int__[var9Lifetime1] = (var16Lifetime1 >> 3) + (var15Lifetime1 << 3) + (FixedPointTrigSupport.bitwiseAnd(var14Lifetime1, 15) << 9);
             }
             this.field_a.addFirst((byte) 54, new PolygonShadowCaster(var23, var22, var24));
           }
@@ -966,7 +966,7 @@ final class Level {
                     if (decompiledFrameRemainder0) {
                       var21Lifetime1 = this.field_w;
                       var22 = this.field_w;
-                      cd.a(var29, -19729, 2);
+                      MeshVertexCapacitySupport.ensureMeshVertexCapacity(var29, -19729, 2);
                       var23 = var29.findOrAddVertex(var17, var21Lifetime1, var19);
                       var24 = var29.findOrAddVertex(var18, var22, var20);
                       while (var15 < var21Lifetime1 ||
@@ -978,7 +978,7 @@ final class Level {
                           if (var15 > var21Lifetime1) {
                             var21Lifetime1 = var15;
                           }
-                          cd.a(var29, -19729, 1);
+                          MeshVertexCapacitySupport.ensureMeshVertexCapacity(var29, -19729, 1);
                           var25 = var29.findOrAddVertex(var17, var21Lifetime1, var19);
                         } else {
                           var25 = var23;
@@ -988,7 +988,7 @@ final class Level {
                           if (var22 < var16) {
                             var22 = var16;
                           }
-                          cd.a(var29, -19729, 1);
+                          MeshVertexCapacitySupport.ensureMeshVertexCapacity(var29, -19729, 1);
                           var26 = var29.findOrAddVertex(var18, var22, var20);
                         } else {
                           var26 = var24;
@@ -1136,11 +1136,11 @@ final class Level {
                 var7 = -1;
               } else {
                 if (var7 == -1) {
-                  cd.a(var16, param0 ^ 19827, 2);
+                  MeshVertexCapacitySupport.ensureMeshVertexCapacity(var16, param0 ^ 19827, 2);
                   var7 = var16.findOrAddVertex(var9 * 100, this.field_x[var9][var6], var6 * 100);
                   var8 = var16.findOrAddVertex(100 * var9, this.field_x[var9][var6 + 1], var6 * 100 + 100);
                 }
-                cd.a(var16, param0 - 19629, 2);
+                MeshVertexCapacitySupport.ensureMeshVertexCapacity(var16, param0 - 19629, 2);
                 var10 = var16.findOrAddVertex(100 * var9 + 100, this.field_x[var9 + 1][var6], var6 * 100);
                 var11 = var16.findOrAddVertex((1 + var9) * 100, this.field_x[var9 + 1][1 + var6], 100 + var6 * 100);
                 var12 = 3;
@@ -1172,9 +1172,9 @@ final class Level {
           this.field_y.field_k.field_m = var16.field_k;
           this.field_y.field_k.field_h = new int[var16.field_k];
           for (var6Lifetime1 = 0; var16.field_k > var6Lifetime1; var6Lifetime1++) {
-            this.field_y.field_k.field_h[var6Lifetime1] = ie.bitwiseAnd(65535, (int) var16.field_u[var6Lifetime1]);
-            this.field_y.field_k.field_g[var6Lifetime1] = ie.bitwiseAnd((int) var16.field_n[var6Lifetime1], 65535);
-            this.field_y.field_k.field_i[var6Lifetime1] = ie.bitwiseAnd((int) var16.field_x[var6Lifetime1], 65535);
+            this.field_y.field_k.field_h[var6Lifetime1] = FixedPointTrigSupport.bitwiseAnd(65535, (int) var16.field_u[var6Lifetime1]);
+            this.field_y.field_k.field_g[var6Lifetime1] = FixedPointTrigSupport.bitwiseAnd((int) var16.field_n[var6Lifetime1], 65535);
+            this.field_y.field_k.field_i[var6Lifetime1] = FixedPointTrigSupport.bitwiseAnd((int) var16.field_x[var6Lifetime1], 65535);
           }
           this.field_y.field_k.field_F = null;
           this.field_y.field_l.field_D = null;

@@ -22,7 +22,7 @@ final class TriangleContactSupport extends IntrusiveNode {
         int var1;
         int var2;
         var2 = Torquing.field_u;
-        aq.field_c = false;
+        AccountFlowState.field_c = false;
         LevelRun.field_u = null;
         if (LocalizedTextFormatter.field_a) {
           IsaacCipher.field_m.showConnectionFailure(-20041);

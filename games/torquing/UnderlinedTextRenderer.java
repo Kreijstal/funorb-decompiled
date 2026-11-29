@@ -183,7 +183,7 @@ final class UnderlinedTextRenderer implements WidgetRenderer {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var8 = jj.a(param2, param1, param0, 0, param3, param4);
+          var8 = FullscreenFrameSupport.openFullscreenFrame(param2, param1, param0, 0, param3, param4);
           var6 = var8;
           if (var8 == null) {
             return null;

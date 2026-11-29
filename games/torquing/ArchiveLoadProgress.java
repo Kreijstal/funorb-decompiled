@@ -349,7 +349,7 @@ final class ArchiveLoadProgress {
             ThemedButtonRenderer.field_u = param6;
             ol.field_a = param5;
             ShapeLineRasterizer.field_d = param2;
-            on.field_d = param1;
+            MenuBackdropState.field_d = param1;
             FullscreenOverlayInput.field_b = null;
           }
           return true;

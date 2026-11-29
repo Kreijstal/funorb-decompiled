@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vi {
+final class DitheredSpriteRenderer {
     static int[] field_a;
 
-    final static void a(int param0, IndexedSprite param1, int param2, int param3, int[] param4) {
+    final static void drawIndexedSpriteWithDither(int param0, IndexedSprite param1, int param2, int param3, int[] param4) {
         int var12 = 0;
         int var12Lifetime1;
         int var12Lifetime2;
@@ -56,14 +56,14 @@ final class vi {
         }
         var12Lifetime3 = param3 - 1 << 2;
         int var13 = param2;
-        vi.a(SoftwareRasterizer.field_e, param1.field_l, param1.field_k, 0, var7, var6, var5, var12Lifetime3, var13, var9, var8, var10, var11);
+        DitheredSpriteRenderer.blitDitheredIndexedPixels(SoftwareRasterizer.field_e, param1.field_l, param1.field_k, 0, var7, var6, var5, var12Lifetime3, var13, var9, var8, var10, var11);
     }
 
     public static void clearStaticReferences() {
         field_a = null;
     }
 
-    final static void a(int param0, Sprite param1, int param2, int param3, int[] param4) {
+    final static void drawRgbSpriteWithDither(int param0, Sprite param1, int param2, int param3, int[] param4) {
         int var12 = 0;
         int var12Lifetime1;
         int var12Lifetime2;
@@ -115,10 +115,10 @@ final class vi {
         }
         var12Lifetime3 = param3 - 1 << 2;
         int var13 = param2;
-        vi.a(SoftwareRasterizer.field_e, param1.field_y, var7, var6, var5, var12Lifetime3, var13, var9, var8, var10, var11);
+        DitheredSpriteRenderer.blitDitheredRgbPixels(SoftwareRasterizer.field_e, param1.field_y, var7, var6, var5, var12Lifetime3, var13, var9, var8, var10, var11);
     }
 
-    private final static void a(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10) {
+    private final static void blitDitheredRgbPixels(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10) {
         int var11 = 0;
         int var12;
         for (var11 = -param8; var11 < 0; var11++) {
@@ -175,7 +175,7 @@ final class vi {
         }
     }
 
-    private final static void a(int[] param0, byte[] param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12) {
+    private final static void blitDitheredIndexedPixels(int[] param0, byte[] param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12) {
         int var14 = 0;
         int incrementValue$2 = 0;
         int incrementValue$3 = 0;

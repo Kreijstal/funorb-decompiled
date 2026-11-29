@@ -151,21 +151,21 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
         int var9_intLifetime3;
         var10 = Torquing.field_u;
         try {
-          if (qm.field_a != null &&
-            qm.field_a.ensureIndexLoaded(-12749) &&
-            qm.field_a.tryLoadGroupByName(true, "benefits") &&
-            ae.field_mb != null &&
-            ae.field_mb.ensureIndexLoaded(-12749) &&
-            ae.field_mb.tryLoadGroupByName(true, "benefits")) {
-            RasterBuffer.field_f = ProgressMessageDialog.a(qm.field_a, "benefits", "headline", 86);
-            mk.field_a = ProgressMessageDialog.a(qm.field_a, "benefits", "blurbpane", param0 ^ -88);
-            CrossedWaveMaskTextureOperation.field_s = ProgressMessageDialog.a(qm.field_a, "benefits", "button", 89);
-            UnderlinedTextRenderer.field_e = ProgressMessageDialog.a(qm.field_a, "benefits", "signup_text", 113);
-            AccountRegistrationPanel.field_H = ProgressMessageDialog.a(qm.field_a, "benefits", "menu_text", 111);
-            ThresholdTextureOperation.field_t = ProgressMessageDialog.a(qm.field_a, "benefits", "button_frame", 112);
-            StandardContentDialog.field_db = ProgressMessageDialog.a(qm.field_a, "benefits", "arrow", 110);
-            TrackerModule.field_O = (BitmapFont) ((Object) VoronoiTextureOperation.a(ae.field_mb, qm.field_a, "benefits", "large_font", 255));
-            DelayedPcmStream.field_o = (BitmapFont) ((Object) VoronoiTextureOperation.a(ae.field_mb, qm.field_a, "benefits", "small_font", param0 + 256));
+          if (ContactLookupSupport.field_a != null &&
+            ContactLookupSupport.field_a.ensureIndexLoaded(-12749) &&
+            ContactLookupSupport.field_a.tryLoadGroupByName(true, "benefits") &&
+            ContactRosterEntry.field_mb != null &&
+            ContactRosterEntry.field_mb.ensureIndexLoaded(-12749) &&
+            ContactRosterEntry.field_mb.tryLoadGroupByName(true, "benefits")) {
+            RasterBuffer.field_f = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "headline", 86);
+            mk.field_a = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "blurbpane", param0 ^ -88);
+            CrossedWaveMaskTextureOperation.field_s = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "button", 89);
+            UnderlinedTextRenderer.field_e = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "signup_text", 113);
+            AccountRegistrationPanel.field_H = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "menu_text", 111);
+            ThresholdTextureOperation.field_t = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "button_frame", 112);
+            StandardContentDialog.field_db = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "arrow", 110);
+            TrackerModule.field_O = (BitmapFont) ((Object) VoronoiTextureOperation.a(ContactRosterEntry.field_mb, ContactLookupSupport.field_a, "benefits", "large_font", 255));
+            DelayedPcmStream.field_o = (BitmapFont) ((Object) VoronoiTextureOperation.a(ContactRosterEntry.field_mb, ContactLookupSupport.field_a, "benefits", "small_font", param0 + 256));
             var27 = SoftwareRasterizer.field_e;
             var2 = SoftwareRasterizer.field_j;
             var3 = SoftwareRasterizer.field_d;
@@ -199,7 +199,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             TextLineMetrics.a(SoftwareRasterizer.field_j, 2 * SoftwareRasterizer.field_d / 3, 0, (byte) 16, 64, 0);
             SoftwareRasterizer.setRasterBuffer(var27, var2, var3);
             SoftwareRasterizer.restoreClip(HslAdjustTextureOperation.field_w);
-            qm.field_a = null;
+            ContactLookupSupport.field_a = null;
             LabeledWidgetContainer.field_E = 231 + (CrossedWaveMaskTextureOperation.field_s.field_s - ThresholdTextureOperation.field_t.field_s) / 2;
             MenuSelectionInput.field_j = (-ThresholdTextureOperation.field_t.field_s + CrossedWaveMaskTextureOperation.field_s.field_s) / 2 + 434;
             ScaledEllipse.field_h = 390 + (-ThresholdTextureOperation.field_t.field_t + CrossedWaveMaskTextureOperation.field_s.field_t) / 2;
@@ -341,7 +341,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             } else {
               stackIn_53_2 = 4;
             }
-            var2Lifetime4 = (cd.a(stackIn_52_0, stackIn_52_1 << stackIn_53_2) * 40 >> 16) + 40;
+            var2Lifetime4 = (MeshVertexCapacitySupport.sampleSine2048(stackIn_52_0, stackIn_52_1 << stackIn_53_2) * 40 >> 16) + 40;
             if (var2Lifetime4 > 0) {
               CrossedWaveMaskTextureOperation.field_s.drawAdditive(230, 389, var2Lifetime4);
               CrossedWaveMaskTextureOperation.field_s.drawAdditive(232, 389, var2Lifetime4);
@@ -377,7 +377,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             QuickChatPhrase.field_w.draw(586, var1_int);
             if (k.field_e > var1_int &&
               k.field_e < StandardContentDialog.field_db.field_t + var1_int) {
-              var2Lifetime5 = (cd.a(-118, ke.field_c << 4) * 40 >> 16) + 40;
+              var2Lifetime5 = (MeshVertexCapacitySupport.sampleSine2048(-118, ke.field_c << 4) * 40 >> 16) + 40;
               if (0 < var2Lifetime5) {
                 if (NoisePermutationEntry.field_t > -StandardContentDialog.field_db.field_s + 269 &&
                   NoisePermutationEntry.field_t < 269) {

@@ -240,7 +240,7 @@ final class MenuScreen {
           if (var8 != 2) {
             stackIn_19_0 = VertexMesh.field_m;
           } else {
-            stackIn_19_0 = on.field_c;
+            stackIn_19_0 = MenuBackdropState.field_c;
           }
           var14 = stackIn_19_0;
           FullscreenFocusCanvas.a(var13 + 3, (byte) -128, 14145495, 5 + param1, 14145495);
@@ -1015,11 +1015,11 @@ final class MenuScreen {
           if (this.field_h == 0) {
             StripedProgressWidget.field_F = 0;
             if (var8 != 0) {
-              StripedProgressWidget.field_F = -1 + ie.field_b.field_q;
+              StripedProgressWidget.field_F = -1 + FixedPointTrigSupport.field_b.field_q;
             }
           }
         } else {
-          StripedProgressWidget.field_F = -1 + ie.field_b.field_q;
+          StripedProgressWidget.field_F = -1 + FixedPointTrigSupport.field_b.field_q;
         }
         RotationQuaternion.tickQueuedNotifications(param1 ^ param1);
         if (11 == this.field_h) {
@@ -1762,7 +1762,7 @@ final class MenuScreen {
                                 stackIn_60_0 = 0;
                               }
                               var7_int = stackIn_60_0;
-                              ie.field_b = new LevelRun(this.field_c, var7_int);
+                              FixedPointTrigSupport.field_b = new LevelRun(this.field_c, var7_int);
                               this.field_c.transitionGameScreen(true, LevelWorldIndex.field_a[var7_int], 3, param1);
                               stackIn_63_0 = (StripePatternTextureOperation.field_w <= 0) ? 11 : 0;
                               DualLinkNode.field_n = stackIn_63_0;
@@ -1894,9 +1894,9 @@ final class MenuScreen {
                         }
                         ((Torquing) (Object) stackIn_96_0).transitionGameScreen(stackIn_96_1, stackIn_97_2, 1, param1);
                         if (var11 != 0) {
-                          if (0 == ie.field_b.field_s &&
+                          if (0 == FixedPointTrigSupport.field_b.field_s &&
                             SocketConnector.field_f == 0 &&
-                            0 == ie.field_b.field_L) {
+                            0 == FixedPointTrigSupport.field_b.field_L) {
                             stackIn_104_0 = 0;
                           } else {
                             stackIn_104_0 = 1;
@@ -1912,9 +1912,9 @@ final class MenuScreen {
                           ((Torquing) (Object) stackIn_106_0).transitionGameScreen(stackIn_106_1, stackIn_107_2, 1, param1);
                         }
                       } else {
-                        if (0 == ie.field_b.field_s &&
+                        if (0 == FixedPointTrigSupport.field_b.field_s &&
                           SocketConnector.field_f == 0 &&
-                          0 == ie.field_b.field_L) {
+                          0 == FixedPointTrigSupport.field_b.field_L) {
                           stackIn_104_0 = 0;
                         } else {
                           stackIn_104_0 = 1;
@@ -2145,7 +2145,7 @@ final class MenuScreen {
                   !param3) {
                   break regionExit1;
                 }
-                ie.field_b.leaveLevelRun((byte) -103);
+                FixedPointTrigSupport.field_b.leaveLevelRun((byte) -103);
                 DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                 stackIn_171_0 = (0 >= StripePatternTextureOperation.field_w) ? 11 : 0;
                 DualLinkNode.field_n = stackIn_171_0;
@@ -2183,10 +2183,10 @@ final class MenuScreen {
                   !param3) {
                   break regionExit1;
                 }
-                ie.field_b.restartLevelRun(1000);
+                FixedPointTrigSupport.field_b.restartLevelRun(1000);
                 this.field_c.transitionGameScreen(true, -1, 10, param1);
                 DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
-                SingleChildWidgetContainer.restartMusicWithPlayer(ResourceArchive.field_k[ie.field_b.field_q], 0);
+                SingleChildWidgetContainer.restartMusicWithPlayer(ResourceArchive.field_k[FixedPointTrigSupport.field_b.field_q], 0);
                 if (var11 == 0) {
                   break regionExit2;
                 }
@@ -2256,7 +2256,7 @@ final class MenuScreen {
               }
               if ((decompiledFrameRemainder12) &&
                 (decompiledFrameRemainder1)) {
-                var6 = on.field_c;
+                var6 = MenuBackdropState.field_c;
                 if (this.field_a.isHomePressed((byte) 110)) {
                   DiagonalTileMaskTextureOperation.a(false, 0);
                 }
@@ -2288,7 +2288,7 @@ final class MenuScreen {
                 if (this.field_a.isRightPressed(7632)) {
                   AlternateUsernameLoginCredentials.a(123);
                 }
-                if (var6 == on.field_c) {
+                if (var6 == MenuBackdropState.field_c) {
                   break regionExit2;
                 }
                 if (AccountTextFieldRenderer.field_r[25] == null) {
@@ -2482,11 +2482,11 @@ final class MenuScreen {
           if (this.field_h == 0) {
             StripedProgressWidget.field_F = 0;
             if (var8 != 0) {
-              StripedProgressWidget.field_F = -1 + ie.field_b.field_q;
+              StripedProgressWidget.field_F = -1 + FixedPointTrigSupport.field_b.field_q;
             }
           }
         } else {
-          StripedProgressWidget.field_F = -1 + ie.field_b.field_q;
+          StripedProgressWidget.field_F = -1 + FixedPointTrigSupport.field_b.field_q;
         }
         if (FramedPanelLayer.a(-22426, 0)) {
           StripedProgressWidget.field_F = 6;
@@ -2525,7 +2525,7 @@ final class MenuScreen {
             }
             var11 = ColorRowCache.field_e;
             CubicCurveRasterizer.field_c.drawString(var11, 148, MatchingFieldValidator.field_m.field_x + 34, 2, -1);
-            var12 = Integer.toString(ie.field_b.field_s);
+            var12 = Integer.toString(FixedPointTrigSupport.field_b.field_s);
             CubicCurveRasterizer.field_c.drawRightAligned(var12, 517, 34 + MatchingFieldValidator.field_m.field_x, 2, -1);
             var4 = 135;
             var5 = IntrusiveDequeCursor.countSetBits(252645135, SocketConnector.field_f);
@@ -2539,9 +2539,9 @@ final class MenuScreen {
             while (true) {
               if (!(var7 < k.field_b.length)) {
                 stackIn_35_0 = CubicCurveRasterizer.field_c;
-                stackIn_36_1 = (0 != ie.field_b.field_s);
+                stackIn_36_1 = (0 != FixedPointTrigSupport.field_b.field_s);
                 stackIn_38_2 = 100;
-                stackIn_39_3 = (ie.field_b.field_L != 0);
+                stackIn_39_3 = (FixedPointTrigSupport.field_b.field_L != 0);
                 stackIn_42_4 = (AchievementUnlockState.field_b != 0);
                 stackIn_43_0 = ((PalettedBitmapFont) (Object) stackIn_35_0).drawParagraph(ProxyAuthenticationRequiredException.getSaveResultsLoginPromptWithIntGuard(stackIn_36_1, stackIn_38_2, stackIn_39_3, stackIn_42_4), 135, 169 - FullscreenStatusDialog.field_N.field_x, 370, 1000, 0, -1, 1, 0, FullscreenStatusDialog.field_N.field_x);
                 break;
@@ -2618,21 +2618,21 @@ final class MenuScreen {
                   if (7 == this.field_h) {
                     CubicCurveRasterizer.field_c.drawCentred(RangeRemapTextureOperation.field_s, 321, 1 + (MeshVertexNormal.field_c.field_x + 167), 0, -1);
                     stackIn_58_0 = CubicCurveRasterizer.field_c;
-                    stackIn_59_1 = (0 != ie.field_b.field_s);
+                    stackIn_59_1 = (0 != FixedPointTrigSupport.field_b.field_s);
                     stackIn_61_2 = 0;
-                    stackIn_62_3 = (ie.field_b.field_L != 0);
+                    stackIn_62_3 = (FixedPointTrigSupport.field_b.field_L != 0);
                     stackIn_65_4 = (AchievementUnlockState.field_b != 0);
                     ((PalettedBitmapFont) (Object) stackIn_58_0).drawCentred(SpriteSheetDecoder.a(stackIn_59_1, stackIn_61_2, stackIn_62_3, stackIn_65_4), 321, 190 + MeshVertexNormal.field_c.field_x + 1, 0, -1);
                     stackIn_67_0 = CubicCurveRasterizer.field_c;
-                    stackIn_68_1 = (ie.field_b.field_s != 0);
+                    stackIn_68_1 = (FixedPointTrigSupport.field_b.field_s != 0);
                     stackIn_71_2 = (AchievementUnlockState.field_b != 0);
                     stackIn_73_3 = param0 ^ 95;
-                    stackIn_74_4 = (ie.field_b.field_L != 0);
+                    stackIn_74_4 = (FixedPointTrigSupport.field_b.field_L != 0);
                     ((PalettedBitmapFont) (Object) stackIn_67_0).drawCentred(FullscreenFocusCanvas.a(stackIn_68_1, stackIn_71_2, stackIn_73_3, stackIn_74_4), 321, 280 + MeshVertexNormal.field_c.field_x + 1, 0, -1);
                     stackIn_76_0 = CubicCurveRasterizer.field_c;
-                    stackIn_77_1 = (0 != ie.field_b.field_s);
+                    stackIn_77_1 = (0 != FixedPointTrigSupport.field_b.field_s);
                     stackIn_79_2 = 2;
-                    stackIn_80_3 = (ie.field_b.field_L != 0);
+                    stackIn_80_3 = (FixedPointTrigSupport.field_b.field_L != 0);
                     stackIn_83_4 = (AchievementUnlockState.field_b != 0);
                     ((PalettedBitmapFont) (Object) stackIn_76_0).drawCentred(BrickPatternTextureOperation.a(stackIn_77_1, stackIn_79_2, stackIn_80_3, stackIn_83_4), 321, 329 + MeshVertexNormal.field_c.field_x, 0, -1);
                     if (var8 == 0) {
@@ -2650,8 +2650,8 @@ final class MenuScreen {
                   }
                   SlopeMagnitudeTextureOperation.b(-1);
                   AccountRequestState.field_a[AccountIdentifierState.field_a].drawTransparent(245, 199);
-                  if (RangeRemapTextureOperation.field_t < vi.field_a.length << 2) {
-                    vi.a(-(RangeRemapTextureOperation.field_t >> 2) + vi.field_a.length, AccountRequestState.field_a[TextFieldValidator.field_h], 245, 199, vi.field_a);
+                  if (RangeRemapTextureOperation.field_t < DitheredSpriteRenderer.field_a.length << 2) {
+                    DitheredSpriteRenderer.drawIndexedSpriteWithDither(-(RangeRemapTextureOperation.field_t >> 2) + DitheredSpriteRenderer.field_a.length, AccountRequestState.field_a[TextFieldValidator.field_h], 245, 199, DitheredSpriteRenderer.field_a);
                   }
                   SoftwareRasterizer.drawRectangleOutline(243, 197, AccountRequestState.field_a[0].field_j + 4, 4 + AccountRequestState.field_a[0].field_e, 1);
                   return;
@@ -3015,7 +3015,7 @@ final class MenuScreen {
                         var9 == 0 &&
                         null != IsaacCipher.field_l &&
                         ~var27[var11] == ~IsaacCipher.field_l.field_l &&
-                        ~var28[var11] == ~ie.field_b.field_s) {
+                        ~var28[var11] == ~FixedPointTrigSupport.field_b.field_s) {
                         var12 = 2;
                         var9 = 1;
                       }
@@ -3025,7 +3025,7 @@ final class MenuScreen {
                       var14 = var6[var11];
                     }
                   } else {
-                    if (ie.field_b == null) {
+                    if (FixedPointTrigSupport.field_b == null) {
                       break scanLoop2;
                     }
                     if (var9 != 0) {
@@ -3033,7 +3033,7 @@ final class MenuScreen {
                     }
                     var12 = 2;
                     var14 = IntrusiveDequeCursor.field_e;
-                    var13 = ie.field_b.field_s;
+                    var13 = FixedPointTrigSupport.field_b.field_s;
                     var15 = "";
                   }
                   if (decompiledFrameRemainder1) {

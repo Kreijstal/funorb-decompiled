@@ -40,9 +40,9 @@ final class ColorGradientTextureOperation extends TextureOperation {
               var4 = 256;
             }
             var4 = this.field_x[var4];
-            var6[var9] = ie.bitwiseAnd(4080, var4 >> 12);
-            var7[var9] = ie.bitwiseAnd(var4, 65280) >> 4;
-            var8[var9] = ie.bitwiseAnd(var4, 255) << 4;
+            var6[var9] = FixedPointTrigSupport.bitwiseAnd(4080, var4 >> 12);
+            var7[var9] = FixedPointTrigSupport.bitwiseAnd(var4, 65280) >> 4;
+            var8[var9] = FixedPointTrigSupport.bitwiseAnd(var4, 255) << 4;
           }
         }
         return var11;

@@ -7,7 +7,7 @@ final class ef {
     static AccountConnectionPhase field_a;
     static char[] field_c;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawClippedShapeHorizontalLine(int param0, int param1, int param2, int param3, int param4) {
         if (param4 >= 88) {
           if (Bzip2State.field_q <= param2 &&
             param2 <= LevelCompletionUpdate.field_p) {
