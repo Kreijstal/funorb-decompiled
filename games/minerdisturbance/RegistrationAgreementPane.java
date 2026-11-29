@@ -64,17 +64,17 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             discarded$1 = this.getAgreementLinkOpeningTag(true);
           }
           if (param3 == 0) {
-            GuestPlayConfirmationForm.a(5, "terms.ws");
+            GuestPlayConfirmationForm.queueAppletPageNavigation(5, "terms.ws");
             return;
           }
           if (param3 == 1) {
-            GuestPlayConfirmationForm.a(5, "privacy.ws");
+            GuestPlayConfirmationForm.queueAppletPageNavigation(5, "privacy.ws");
             return;
           }
           if (2 != param3) {
             return;
           }
-          GuestPlayConfirmationForm.a(5, "conduct.ws");
+          GuestPlayConfirmationForm.queueAppletPageNavigation(5, "conduct.ws");
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -169,7 +169,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, boolean param3, ResourceArchive param4) {
+    final static void loadMineMusicTracks(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, boolean param3, ResourceArchive param4) {
         MidiPcmStream stackIn_4_0 = null;
         boolean stackIn_5_1 = false;
         RuntimeException stackIn_9_0 = null;
@@ -186,7 +186,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         SoundCache var6 = null;
         try {
           ph.field_a = MusicTrack.load(param4, "", "md_title_music");
-          h.field_d = MusicTrack.load(param4, "", "md_game_music");
+          ClientTextAndRasterSupport.field_d = MusicTrack.load(param4, "", "md_game_music");
           df.field_b = MusicTrack.load(param4, "", "md_volcano_music");
           DefaultTextWidgetRenderer.field_p = MusicTrack.load(param4, "", "md_ice_music");
           PlaceBouldersEditorTool.field_a = MusicTrack.load(param4, "", "md_ice_panic_music");
@@ -197,7 +197,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (!param3) {
             return;
           }
-          km.field_a.prepareTrackSamples(false, h.field_d, var6, 0, param2);
+          km.field_a.prepareTrackSamples(false, ClientTextAndRasterSupport.field_d, var6, 0, param2);
           stackIn_4_0 = km.field_a;
           stackIn_5_1 = !(param3);
           ((MidiPcmStream) (Object) stackIn_4_0).prepareTrackSamples(stackIn_5_1, df.field_b, var6, 0, param2);

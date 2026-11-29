@@ -58,7 +58,7 @@ abstract class FrameTimer {
 
     abstract int advanceTicks(int param0, long param1);
 
-    final static boolean a(int param0, String param1) {
+    final static boolean hasInvalidPasswordLength(int param0, String param1) {
         RuntimeException var2 = null;
         ResourceArchive var3 = null;
         RuntimeException stackIn_12_0 = null;

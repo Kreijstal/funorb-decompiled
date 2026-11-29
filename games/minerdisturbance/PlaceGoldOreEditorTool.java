@@ -35,7 +35,7 @@ final class PlaceGoldOreEditorTool implements MineEditorAction {
         CipherPacketBuffer var8 = null;
         QuickChatPhrase var9 = null;
         var7 = MinerDisturbance.field_ab;
-        var8 = kj.field_a;
+        var8 = IncomingGamePacketState.field_a;
         var3 = var8.readUnsignedByte((byte) -54);
         AccountTextInput.field_i = var3 & 127;
         stackIn_3_0 = ((128 & var3) != 0);

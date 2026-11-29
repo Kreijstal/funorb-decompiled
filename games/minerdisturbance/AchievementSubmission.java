@@ -87,10 +87,10 @@ final class AchievementSubmission extends IntrusiveNode {
           var64 = new int[param4.field_g];
           var62 = fb.field_b;
           if (param0 != -1) {
-            AchievementSubmission.e(-76);
+            AchievementSubmission.getDefaultWidgetTheme(-76);
           }
-          var63 = sf.field_a;
-          var61 = h.field_a;
+          var63 = MonotonicClientClock.field_a;
+          var61 = ClientTextAndRasterSupport.field_a;
           for (var13 = 0; param4.field_g > var13; var13++) {
             var14 = param6 * var61[var13] + param3 * var62[var13] + param1 * var63[var13] >> 8;
             if (var14 < 0) {
@@ -220,7 +220,7 @@ final class AchievementSubmission extends IntrusiveNode {
         }
     }
 
-    final static WidgetTheme e(int param0) {
+    final static WidgetTheme getDefaultWidgetTheme(int param0) {
         if (Bzip2State.field_v == null) {
           Bzip2State.field_v = new WidgetTheme();
           Bzip2State.field_v.initializeDefaultWidgetTheme(65793, FinishEditingAction.field_d);
@@ -255,7 +255,7 @@ final class AchievementSubmission extends IntrusiveNode {
         try {
           var4_long = 0L;
           if (param0 != 86) {
-            AchievementSubmission.e(78);
+            AchievementSubmission.getDefaultWidgetTheme(78);
           }
           var6 = null;
           if (param1.indexOf('@') == -1) {
@@ -264,7 +264,7 @@ final class AchievementSubmission extends IntrusiveNode {
           } else {
             var6 = param1;
           }
-          stackIn_6_0 = qg.createLoginCredentials(var4_long, param2, 0, (String) (var6), param3);
+          stackIn_6_0 = DialWidgetRenderer.createLoginCredentials(var4_long, param2, 0, (String) (var6), param3);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

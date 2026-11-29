@@ -30,10 +30,10 @@ final class WidgetAppearance {
             var5 = (wb) (ArchiveLoadRequirement.field_k.nextForward((byte) 56));
           }
           var3 = -120 % ((14 - param0) / 44);
-          var6 = (HighscoreRequest) (sj.field_g.beginForward(77));
+          var6 = (HighscoreRequest) (LoginMethodPreference.field_g.beginForward(77));
           while (var6 != null) {
             HighscoreRequest.writeHighscoreRequestPacket((byte) 126, param1, var6);
-            var6 = (HighscoreRequest) (sj.field_g.nextForward((byte) 56));
+            var6 = (HighscoreRequest) (LoginMethodPreference.field_g.nextForward((byte) 56));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

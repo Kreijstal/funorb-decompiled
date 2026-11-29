@@ -353,7 +353,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         if (param0 <= 19) {
           DefaultTextWidgetRenderer.b(122);
         }
-        stackIn_7_0 = (kj.a(false)) || !(PlaceMythEditorTool.field_a > 0);
+        stackIn_7_0 = (IncomingGamePacketState.isGuestSession(false)) || !(PlaceMythEditorTool.field_a > 0);
         return stackIn_7_0;
     }
 
@@ -684,7 +684,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               var7Lifetime2 = var10;
               var7Lifetime3 = var10;
               if (param3 >= 0L) {
-                var7Lifetime4 = var10 + "; Expires=" + PasswordValidator.formatCookieExpiryDate(sf.correctedCurrentTimeMillis((byte) 99) + 1000L * param3, -128) + "; Max-Age=" + param3;
+                var7Lifetime4 = var10 + "; Expires=" + PasswordValidator.formatCookieExpiryDate(MonotonicClientClock.correctedCurrentTimeMillis((byte) 99) + 1000L * param3, -128) + "; Max-Age=" + param3;
               } else {
                 var7Lifetime4 = var10 + "; Discard;";
               }

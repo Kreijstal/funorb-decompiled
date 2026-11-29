@@ -41,7 +41,7 @@ class AudioOutput {
             this.flushDevice();
           } catch (Exception exception) {
             this.closeDevice();
-            this.field_o = sf.correctedCurrentTimeMillis((byte) 100) + 2000L;
+            this.field_o = MonotonicClientClock.correctedCurrentTimeMillis((byte) 100) + 2000L;
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -64,7 +64,7 @@ class AudioOutput {
           if (this.field_p) {
             return;
           }
-          var1 = sf.correctedCurrentTimeMillis((byte) -55);
+          var1 = MonotonicClientClock.correctedCurrentTimeMillis((byte) -55);
           try {
             if (var1 > this.field_g + 6000L) {
               this.field_g = var1 - 6000L;
@@ -72,7 +72,7 @@ class AudioOutput {
             while (var1 > this.field_g + 5000L) {
               this.skipFrames(256);
               this.field_g = this.field_g + (long)(256000 / field_r);
-              var1 = sf.correctedCurrentTimeMillis((byte) 99);
+              var1 = MonotonicClientClock.correctedCurrentTimeMillis((byte) 99);
             }
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -371,7 +371,7 @@ class AudioOutput {
         if (this.field_k != null) {
           this.field_k.mixInto(param0, 0, param1);
         }
-        this.field_g = sf.correctedCurrentTimeMillis((byte) 107);
+        this.field_g = MonotonicClientClock.correctedCurrentTimeMillis((byte) 107);
     }
 
     void openDevice(int param0) throws Exception {
@@ -423,7 +423,7 @@ class AudioOutput {
     AudioOutput() {
         this.field_p = false;
         this.field_q = 32;
-        this.field_g = sf.correctedCurrentTimeMillis((byte) 114);
+        this.field_g = MonotonicClientClock.correctedCurrentTimeMillis((byte) 114);
         this.field_j = new PcmStream[8];
         this.field_o = 0L;
         this.field_e = 0;

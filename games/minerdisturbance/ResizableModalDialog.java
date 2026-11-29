@@ -31,12 +31,12 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (param0 != 4462) {
             field_Q = (String[][]) null;
           }
-          eb.field_d.resetTiming(true);
+          ClientStartupSupport.field_d.resetTiming(true);
           for (var1_int = 0; var1_int < 32; var1_int++) {
             fb.field_e[var1_int] = 0L;
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
-            si.field_f[var1_intLifetime1] = 0L;
+            ClientConnectionSupport.field_f[var1_intLifetime1] = 0L;
           }
           ig.field_b = 0;
         } catch (RuntimeException runtimeException) {

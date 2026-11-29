@@ -75,7 +75,7 @@ final class NanoFrameTimer extends FrameTimer {
 
     final static String b(byte param0) {
         int var1 = -47 % ((-77 - param0) / 39);
-        return kj.field_a.readString(false);
+        return IncomingGamePacketState.field_a.readString(false);
     }
 
     final static boolean c(int param0) {

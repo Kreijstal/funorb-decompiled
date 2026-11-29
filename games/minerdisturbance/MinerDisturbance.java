@@ -245,9 +245,9 @@ public final class MinerDisturbance extends NetworkGameClient {
               var3 += 30;
               MineAchievementMenu.field_d.drawRightAligned("WALRUS KILLED: " + LoginCredentials.field_c, 630, var3, 65535, -1);
               var3 += 30;
-              MineAchievementMenu.field_d.drawRightAligned("POINTS WITHOUT KILLING PINNIPED: " + eb.field_e, 630, var3, 65535, -1);
+              MineAchievementMenu.field_d.drawRightAligned("POINTS WITHOUT KILLING PINNIPED: " + ClientStartupSupport.field_e, 630, var3, 65535, -1);
               var3 += 30;
-              MineAchievementMenu.field_d.drawRightAligned("POINTS EARNED COVERED IN OIL: " + eb.field_b, 630, var3, 65535, -1);
+              MineAchievementMenu.field_d.drawRightAligned("POINTS EARNED COVERED IN OIL: " + ClientStartupSupport.field_b, 630, var3, 65535, -1);
               var3 += 30;
               MineAchievementMenu.field_d.drawRightAligned("SNOWTILES MINED: " + TextHotspotBounds.field_r, 630, var3, 65535, -1);
               var3 += 30;
@@ -307,57 +307,57 @@ public final class MinerDisturbance extends NetworkGameClient {
         IndexedSprite[] var2Lifetime1;
         var5 = field_ab;
         try {
-          if (null != fl.field_f &&
-            fl.field_f.tryLoadGroupByName(false, "supervolcano")) {
+          if (null != MarkerSliderRenderer.field_f &&
+            MarkerSliderRenderer.field_f.tryLoadGroupByName(false, "supervolcano")) {
             if (null == MineTile.field_k) {
-              MineTile.field_k = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("permaice", fl.field_f, "supervolcano", (byte) 122);
-              MineTile.field_y = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedpermaice", fl.field_f, "supervolcano", (byte) 123);
-              MineTile.field_n = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedpermaice2", fl.field_f, "supervolcano", (byte) 120);
-              MineTile.field_G = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedpermaice3", fl.field_f, "supervolcano", (byte) 116);
+              MineTile.field_k = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("permaice", MarkerSliderRenderer.field_f, "supervolcano", (byte) 122);
+              MineTile.field_y = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedpermaice", MarkerSliderRenderer.field_f, "supervolcano", (byte) 123);
+              MineTile.field_n = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedpermaice2", MarkerSliderRenderer.field_f, "supervolcano", (byte) 120);
+              MineTile.field_G = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedpermaice3", MarkerSliderRenderer.field_f, "supervolcano", (byte) 116);
               return false;
             }
             if (null == MineTile.field_L) {
-              MineTile.field_L = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("snow", fl.field_f, "supervolcano", (byte) 119);
-              MineTile.field_c = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedsnow", fl.field_f, "supervolcano", (byte) 119);
-              MineTile.field_C = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedsnow2", fl.field_f, "supervolcano", (byte) 123);
-              MineTile.field_g = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedsnow3", fl.field_f, "supervolcano", (byte) 120);
+              MineTile.field_L = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("snow", MarkerSliderRenderer.field_f, "supervolcano", (byte) 119);
+              MineTile.field_c = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedsnow", MarkerSliderRenderer.field_f, "supervolcano", (byte) 119);
+              MineTile.field_C = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedsnow2", MarkerSliderRenderer.field_f, "supervolcano", (byte) 123);
+              MineTile.field_g = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedsnow3", MarkerSliderRenderer.field_f, "supervolcano", (byte) 120);
               return false;
             }
             if (param0 <= 0) {
               this.loadCommonMineAssets(58);
             }
             if (null == MineTile.field_d[1]) {
-              MineTile.field_d[1] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("rock", fl.field_f, "supervolcano", (byte) 113);
-              MineTile.field_P[1] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedrock", fl.field_f, "supervolcano", (byte) 118);
-              MineTile.field_R[1] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedrock2", fl.field_f, "supervolcano", (byte) 115);
-              MineTile.field_p[1] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedrock3", fl.field_f, "supervolcano", (byte) 123);
+              MineTile.field_d[1] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("rock", MarkerSliderRenderer.field_f, "supervolcano", (byte) 113);
+              MineTile.field_P[1] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedrock", MarkerSliderRenderer.field_f, "supervolcano", (byte) 118);
+              MineTile.field_R[1] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedrock2", MarkerSliderRenderer.field_f, "supervolcano", (byte) 115);
+              MineTile.field_p[1] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedrock3", MarkerSliderRenderer.field_f, "supervolcano", (byte) 123);
               return false;
             }
             if (null == MineTile.field_z[0]) {
-              MineTile.field_z[0] = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("snowleft", fl.field_f, 10, "supervolcano");
-              MineTile.field_z[2] = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("snowright", fl.field_f, 10, "supervolcano");
-              MineTile.field_z[1] = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("snowtop", fl.field_f, 10, "supervolcano");
-              MineTile.field_z[3] = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("snowbottom", fl.field_f, 10, "supervolcano");
+              MineTile.field_z[0] = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("snowleft", MarkerSliderRenderer.field_f, 10, "supervolcano");
+              MineTile.field_z[2] = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("snowright", MarkerSliderRenderer.field_f, 10, "supervolcano");
+              MineTile.field_z[1] = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("snowtop", MarkerSliderRenderer.field_f, 10, "supervolcano");
+              MineTile.field_z[3] = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("snowbottom", MarkerSliderRenderer.field_f, 10, "supervolcano");
               return false;
             }
             if (null == WeightedLruCache.field_a) {
-              MineTile.field_x[1] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("slopes", fl.field_f, "supervolcano", (byte) 115);
-              MineTile.field_j[1] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("sky", fl.field_f, "supervolcano", (byte) 120);
-              ph.field_e = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("walrus", fl.field_f, "supervolcano", (byte) 122);
-              fi.field_b = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("penguin", fl.field_f, "supervolcano", (byte) 124);
-              ArchiveIndex.field_j = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("icebomb", fl.field_f, "supervolcano", (byte) 118);
-              WeightedLruCache.field_a = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("freezeexplosion", fl.field_f, "supervolcano", (byte) 113);
-              BufferedRandomAccessFile.field_k[1] = RankingResponseHandler.loadNamedRgbSprite("levelbackground", -29553, "supervolcano", fl.field_f);
+              MineTile.field_x[1] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("slopes", MarkerSliderRenderer.field_f, "supervolcano", (byte) 115);
+              MineTile.field_j[1] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("sky", MarkerSliderRenderer.field_f, "supervolcano", (byte) 120);
+              ph.field_e = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("walrus", MarkerSliderRenderer.field_f, "supervolcano", (byte) 122);
+              fi.field_b = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("penguin", MarkerSliderRenderer.field_f, "supervolcano", (byte) 124);
+              ArchiveIndex.field_j = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("icebomb", MarkerSliderRenderer.field_f, "supervolcano", (byte) 118);
+              WeightedLruCache.field_a = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("freezeexplosion", MarkerSliderRenderer.field_f, "supervolcano", (byte) 113);
+              BufferedRandomAccessFile.field_k[1] = RankingResponseHandler.loadNamedRgbSprite("levelbackground", -29553, "supervolcano", MarkerSliderRenderer.field_f);
               return false;
             }
             if (SoundEffectPlayback.field_t[1][0] == null) {
-              SoundEffectPlayback.field_t[1][0] = SoftwareMesh.loadNamedIndexedSprite("supervolcano", fl.field_f, "rankings1", (byte) -77);
-              var2 = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("rankings2", "supervolcano", fl.field_f, 1);
+              SoundEffectPlayback.field_t[1][0] = SoftwareMesh.loadNamedIndexedSprite("supervolcano", MarkerSliderRenderer.field_f, "rankings1", (byte) -77);
+              var2 = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("rankings2", "supervolcano", MarkerSliderRenderer.field_f, 1);
               ArrayBlockSupport.copyObjectRange(var2, 0, SoundEffectPlayback.field_t[1], 1, var2.length);
-              var2Lifetime1 = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("rankings3", "supervolcano", fl.field_f, 1);
+              var2Lifetime1 = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("rankings3", "supervolcano", MarkerSliderRenderer.field_f, 1);
               ArrayBlockSupport.copyObjectRange(var2Lifetime1, 0, SoundEffectPlayback.field_t[1], 6, var2Lifetime1.length);
-              SoundEffectPlayback.field_t[1][8] = SoftwareMesh.loadNamedIndexedSprite("supervolcano", fl.field_f, "rankings4", (byte) -77);
-              SoundEffectPlayback.field_t[1][9] = SoftwareMesh.loadNamedIndexedSprite("supervolcano", fl.field_f, "rankings5", (byte) -77);
+              SoundEffectPlayback.field_t[1][8] = SoftwareMesh.loadNamedIndexedSprite("supervolcano", MarkerSliderRenderer.field_f, "rankings4", (byte) -77);
+              SoundEffectPlayback.field_t[1][9] = SoftwareMesh.loadNamedIndexedSprite("supervolcano", MarkerSliderRenderer.field_f, "rankings5", (byte) -77);
               var3_int = 0;
               while (var3_int < SoundEffectPlayback.field_t[1].length) {
                 SoundEffectPlayback.field_t[1][var3_int].encodeTransparentRuns();
@@ -370,31 +370,31 @@ public final class MinerDisturbance extends NetworkGameClient {
               return false;
             }
             if (null == MidiNoteMask.field_o[1][8]) {
-              MenuSelectionInput.field_h[1] = RankingResponseHandler.loadNamedRgbSprite("gravestone", -29553, "supervolcano", fl.field_f);
-              dl.field_d[1] = RankingResponseHandler.loadNamedRgbSprite("certificate_pattern", -29553, "supervolcano", fl.field_f);
-              MidiNoteMask.field_o[1][0] = RankingResponseHandler.loadNamedRgbSprite("certificate_topleft", -29553, "supervolcano", fl.field_f);
-              MidiNoteMask.field_o[1][1] = RankingResponseHandler.loadNamedRgbSprite("certificate_top", -29553, "supervolcano", fl.field_f);
-              MidiNoteMask.field_o[1][2] = RankingResponseHandler.loadNamedRgbSprite("certificate_topright", -29553, "supervolcano", fl.field_f);
-              MidiNoteMask.field_o[1][3] = RankingResponseHandler.loadNamedRgbSprite("certificate_left", -29553, "supervolcano", fl.field_f);
-              MidiNoteMask.field_o[1][4] = RankingResponseHandler.loadNamedRgbSprite("certificate_centre", -29553, "supervolcano", fl.field_f);
-              MidiNoteMask.field_o[1][5] = RankingResponseHandler.loadNamedRgbSprite("certificate_right", -29553, "supervolcano", fl.field_f);
-              MidiNoteMask.field_o[1][6] = RankingResponseHandler.loadNamedRgbSprite("certificate_bottomleft", -29553, "supervolcano", fl.field_f);
-              MidiNoteMask.field_o[1][7] = RankingResponseHandler.loadNamedRgbSprite("certificate_bottom", -29553, "supervolcano", fl.field_f);
-              MidiNoteMask.field_o[1][8] = RankingResponseHandler.loadNamedRgbSprite("certificate_bottomright", -29553, "supervolcano", fl.field_f);
+              MenuSelectionInput.field_h[1] = RankingResponseHandler.loadNamedRgbSprite("gravestone", -29553, "supervolcano", MarkerSliderRenderer.field_f);
+              dl.field_d[1] = RankingResponseHandler.loadNamedRgbSprite("certificate_pattern", -29553, "supervolcano", MarkerSliderRenderer.field_f);
+              MidiNoteMask.field_o[1][0] = RankingResponseHandler.loadNamedRgbSprite("certificate_topleft", -29553, "supervolcano", MarkerSliderRenderer.field_f);
+              MidiNoteMask.field_o[1][1] = RankingResponseHandler.loadNamedRgbSprite("certificate_top", -29553, "supervolcano", MarkerSliderRenderer.field_f);
+              MidiNoteMask.field_o[1][2] = RankingResponseHandler.loadNamedRgbSprite("certificate_topright", -29553, "supervolcano", MarkerSliderRenderer.field_f);
+              MidiNoteMask.field_o[1][3] = RankingResponseHandler.loadNamedRgbSprite("certificate_left", -29553, "supervolcano", MarkerSliderRenderer.field_f);
+              MidiNoteMask.field_o[1][4] = RankingResponseHandler.loadNamedRgbSprite("certificate_centre", -29553, "supervolcano", MarkerSliderRenderer.field_f);
+              MidiNoteMask.field_o[1][5] = RankingResponseHandler.loadNamedRgbSprite("certificate_right", -29553, "supervolcano", MarkerSliderRenderer.field_f);
+              MidiNoteMask.field_o[1][6] = RankingResponseHandler.loadNamedRgbSprite("certificate_bottomleft", -29553, "supervolcano", MarkerSliderRenderer.field_f);
+              MidiNoteMask.field_o[1][7] = RankingResponseHandler.loadNamedRgbSprite("certificate_bottom", -29553, "supervolcano", MarkerSliderRenderer.field_f);
+              MidiNoteMask.field_o[1][8] = RankingResponseHandler.loadNamedRgbSprite("certificate_bottomright", -29553, "supervolcano", MarkerSliderRenderer.field_f);
               return false;
             }
             if (ViewportSizingController.field_k == null) {
-              ViewportSizingController.field_k = RankingResponseHandler.loadNamedRgbSprite("sub", -29553, "supervolcano", fl.field_f);
-              il.field_s = RankingResponseHandler.loadNamedRgbSprite("theking", -29553, "supervolcano", fl.field_f);
-              SecondaryNodeDequeIterator.field_b = RankingResponseHandler.loadNamedRgbSprite("obylisk", -29553, "supervolcano", fl.field_f);
-              GrowableIntArray.field_i = RankingResponseHandler.loadNamedRgbSprite("mammoth", -29553, "supervolcano", fl.field_f);
-              gh.field_a = RankingResponseHandler.loadNamedRgbSprite("skeleton", -29553, "supervolcano", fl.field_f);
-              rd.field_b = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("miner2oily", fl.field_f, "supervolcano", (byte) 109);
-              CsvAndClientPacketSupport.field_c = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("miner_stash_oily", fl.field_f, "supervolcano", (byte) 122);
-              ProgressMessageDialog.field_tb = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("jetpack", fl.field_f, "supervolcano", (byte) 112);
-              EncodedNameLoginCredentials.field_f = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("jetpack_onfire", fl.field_f, "supervolcano", (byte) 110);
-              NetworkGameClient.field_w = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("miner_pickup_freezium", fl.field_f, "supervolcano", (byte) 117);
-              FullscreenFrameDisposer.field_c = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("miner_pickup_freezium_oily", fl.field_f, "supervolcano", (byte) 122);
+              ViewportSizingController.field_k = RankingResponseHandler.loadNamedRgbSprite("sub", -29553, "supervolcano", MarkerSliderRenderer.field_f);
+              il.field_s = RankingResponseHandler.loadNamedRgbSprite("theking", -29553, "supervolcano", MarkerSliderRenderer.field_f);
+              SecondaryNodeDequeIterator.field_b = RankingResponseHandler.loadNamedRgbSprite("obylisk", -29553, "supervolcano", MarkerSliderRenderer.field_f);
+              GrowableIntArray.field_i = RankingResponseHandler.loadNamedRgbSprite("mammoth", -29553, "supervolcano", MarkerSliderRenderer.field_f);
+              gh.field_a = RankingResponseHandler.loadNamedRgbSprite("skeleton", -29553, "supervolcano", MarkerSliderRenderer.field_f);
+              rd.field_b = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("miner2oily", MarkerSliderRenderer.field_f, "supervolcano", (byte) 109);
+              CsvAndClientPacketSupport.field_c = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("miner_stash_oily", MarkerSliderRenderer.field_f, "supervolcano", (byte) 122);
+              ProgressMessageDialog.field_tb = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("jetpack", MarkerSliderRenderer.field_f, "supervolcano", (byte) 112);
+              EncodedNameLoginCredentials.field_f = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("jetpack_onfire", MarkerSliderRenderer.field_f, "supervolcano", (byte) 110);
+              NetworkGameClient.field_w = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("miner_pickup_freezium", MarkerSliderRenderer.field_f, "supervolcano", (byte) 117);
+              FullscreenFrameDisposer.field_c = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("miner_pickup_freezium_oily", MarkerSliderRenderer.field_f, "supervolcano", (byte) 122);
               TextHotspotBounds.field_x = new Sprite[NetworkGameClient.field_w.length];
               var2_int = 0;
               while (true) {
@@ -429,11 +429,11 @@ public final class MinerDisturbance extends NetworkGameClient {
                 AwtRasterBuffer.field_b = true;
                 return true;
               }
-              rf.field_d = RankingResponseHandler.loadNamedRgbSprite("thermometer", -29553, "supervolcano", fl.field_f);
+              rf.field_d = RankingResponseHandler.loadNamedRgbSprite("thermometer", -29553, "supervolcano", MarkerSliderRenderer.field_f);
               rf.field_d.trimTransparentBorders();
-              PlaceIceEditorTool.field_c = SoftwareMesh.loadNamedIndexedSprite("supervolcano", fl.field_f, "thermometer_mask", (byte) -77);
+              PlaceIceEditorTool.field_c = SoftwareMesh.loadNamedIndexedSprite("supervolcano", MarkerSliderRenderer.field_f, "thermometer_mask", (byte) -77);
               kc.field_a = rf.field_d.copy();
-              AccountTextInput.field_a = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("oildrips", fl.field_f, "supervolcano", (byte) 123);
+              AccountTextInput.field_a = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("oildrips", MarkerSliderRenderer.field_f, "supervolcano", (byte) 123);
               MusicPatch.field_o = new Sprite[ph.field_e.length];
               var2_int = 0;
               while (true) {
@@ -510,7 +510,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             LoadingStatusDisplay.field_d = LoadingStatusDisplay.field_d - 65536;
           }
           if (null != this.field_Q &&
-            fl.field_d) {
+            MarkerSliderRenderer.field_d) {
             this.field_Q.updateMarketScreen(ContentTransitionDialog.field_ab, param0 - 12, NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w);
             if (null != this.field_Q &&
               !this.field_Q.field_o) {
@@ -570,7 +570,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               this.field_D[this.field_I] = 25 * this.field_M;
             }
             this.field_M = this.field_M * -1;
-            if (fl.field_d) {
+            if (MarkerSliderRenderer.field_d) {
               IntrusiveNode.updateMineHintPopups(this.field_K, 2);
             }
             if (BeveledFrameFactory.field_b) {
@@ -628,7 +628,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           if ((decompiledSharedTail0) &&
             (BeveledFrameFactory.field_b)) {
             if (!this.field_Y &&
-              fl.field_d) {
+              MarkerSliderRenderer.field_d) {
               IntrusiveNode.updateMineHintPopups(this.field_K, 2);
             }
             MineTile.refreshVisibleTileLighting();
@@ -636,7 +636,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           if (PlaceFreeziumOreEditorTool.field_a != null) {
             PlaceFreeziumOreEditorTool.field_a.applyEditorToolToTile(32);
           }
-          if (fl.field_d) {
+          if (MarkerSliderRenderer.field_d) {
             this.handleMineKeyboardShortcuts((byte) -116);
           }
           if (ViewportSizingController.field_h == 15) {
@@ -701,7 +701,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           }
           if (MidiPcmStream.field_Z == 20) {
             if (ViewportSizingController.field_h != 0) {
-              kj.playMineDefeatMusic((byte) -123);
+              IncomingGamePacketState.playMineDefeatMusic((byte) -123);
               if (var5 != 0) {
                 NineSliceFrame.playMineVictoryMusic((byte) -116);
               }
@@ -1135,14 +1135,14 @@ public final class MinerDisturbance extends NetworkGameClient {
             fh.field_c = null;
             ResizableModalDialog.p(param0 + 4440);
           }
-          fl.field_f = TextHotspotBounds.a(param0 - 21, 1);
+          MarkerSliderRenderer.field_f = TextHotspotBounds.a(param0 - 21, 1);
           NameSuggestionsPanel.field_Q = TextHotspotBounds.a(1, 2);
           DisplaySupport.field_g = TextHotspotBounds.a(1, 3);
           ig.field_c = TextHotspotBounds.a(1, 4);
           ge.field_e = TextHotspotBounds.a(1, 5);
           MarkerSlider.field_L = TextHotspotBounds.a(param0 ^ 23, 6);
           ChatHistoryEntry.field_c = TextHotspotBounds.a(param0 - 21, 11);
-          im.setExpansionPanelArchives(NetworkGameClient.field_q, (byte) 82, RadialSelectorWidget.field_P);
+          GamePacketInput.setExpansionPanelArchives(NetworkGameClient.field_q, (byte) 82, RadialSelectorWidget.field_P);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1169,7 +1169,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               PlaceRockEditorTool.field_b = false;
               qe.field_b[0] = true;
               qe.field_b[5] = true;
-              dg.field_b = false;
+              InteractiveLoginLauncher.field_b = false;
               BoundedRandomAccessFile.field_d = false;
               RasterTargetSnapshot.field_p = false;
               break;
@@ -1849,10 +1849,10 @@ public final class MinerDisturbance extends NetworkGameClient {
                 if (var21 == 0) {
                   field_J = 0;
                   MarkerSlider.playMineSound(36, 57);
-                  kj.field_d = kj.field_d + 1;
-                  if (kj.field_d > 5) {
+                  IncomingGamePacketState.field_d = IncomingGamePacketState.field_d + 1;
+                  if (IncomingGamePacketState.field_d > 5) {
                     PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
-                    kj.field_d = 0;
+                    IncomingGamePacketState.field_d = 0;
                   }
                   if (PlaceGoldOreEditorTool.field_c >= EncodedNameLoginCredentials.field_f.length) {
                     PlaceGoldOreEditorTool.field_c = 0;
@@ -2242,7 +2242,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                   if (decompiledSharedTail5) {
                     PlaceRockEditorTool.field_f = 10;
                     ProgressMessageDialog.field_wb = -50;
-                    kj.field_d = 0;
+                    IncomingGamePacketState.field_d = 0;
                     AccountRequestState.field_k = -10;
                     MineEditorShortcut.field_t = 0;
                   }
@@ -2281,7 +2281,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                     MineEditorShortcut.field_t = 0;
                     PlaceRockEditorTool.field_f = 10;
                     ProgressMessageDialog.field_wb = 50;
-                    kj.field_d = 0;
+                    IncomingGamePacketState.field_d = 0;
                     if (var21 != 0) {
                       MineEditorShortcut.field_t = MineEditorShortcut.field_t + 2;
                     }
@@ -2397,7 +2397,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                   PlaceRockEditorTool.field_f = 10;
                   ProgressMessageDialog.field_wb = 50;
                   AccountRequestState.field_k = -10;
-                  kj.field_d = 0;
+                  IncomingGamePacketState.field_d = 0;
                   if (var21 != 0) {
                     MineEditorShortcut.field_t = MineEditorShortcut.field_t + 2;
                   }
@@ -2420,7 +2420,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                 if (decompiledSharedTail4) {
                   AccountRequestState.field_k = -10;
                   ProgressMessageDialog.field_wb = 50;
-                  kj.field_d = 0;
+                  IncomingGamePacketState.field_d = 0;
                   PlaceRockEditorTool.field_f = 10;
                 }
               }
@@ -2968,14 +2968,14 @@ public final class MinerDisturbance extends NetworkGameClient {
               (decompiledFrameRemainder21) &&
               (decompiledFrameRemainder20)) {
               PlaceGoldOreEditorTool.field_c = 48;
-              if (kj.field_d > 3) {
+              if (IncomingGamePacketState.field_d > 3) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              if (7 < kj.field_d) {
+              if (7 < IncomingGamePacketState.field_d) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              kj.field_d = kj.field_d + 1;
-              if (kj.field_d == 4) {
+              IncomingGamePacketState.field_d = IncomingGamePacketState.field_d + 1;
+              if (IncomingGamePacketState.field_d == 4) {
                 if (PlaceSilverOreEditorTool.field_e[this.field_db][this.field_N].field_a &&
                   !PlaceSilverOreEditorTool.field_e[this.field_db][this.field_N].field_b) {
                   if (AchievementPopupEntry.field_o == 1) {
@@ -3022,7 +3022,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                   }
                 }
               }
-              if (7 == kj.field_d &&
+              if (7 == IncomingGamePacketState.field_d &&
                 PlaceSilverOreEditorTool.field_e[this.field_db][this.field_N].field_a &&
                 !PlaceSilverOreEditorTool.field_e[this.field_db][this.field_N].field_b) {
                 boolean decompiledSharedTail3 = (PlaceSilverOreEditorTool.field_e[this.field_db][this.field_N].field_S ||
@@ -3044,7 +3044,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                   ProgressMessageDialog.field_sb = ProgressMessageDialog.field_sb - 3;
                 }
               }
-              if (kj.field_d <= 10) {
+              if (IncomingGamePacketState.field_d <= 10) {
                 break regionExit2;
               }
               PlaceRockEditorTool.field_f = 0;
@@ -3057,14 +3057,14 @@ public final class MinerDisturbance extends NetworkGameClient {
               (decompiledFrameRemainder22) &&
               (decompiledFrameRemainder21)) {
               PlaceGoldOreEditorTool.field_c = 56;
-              if (kj.field_d > 3) {
+              if (IncomingGamePacketState.field_d > 3) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              if (7 < kj.field_d) {
+              if (7 < IncomingGamePacketState.field_d) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              kj.field_d = kj.field_d + 1;
-              if (kj.field_d == 5 &&
+              IncomingGamePacketState.field_d = IncomingGamePacketState.field_d + 1;
+              if (IncomingGamePacketState.field_d == 5 &&
                 PlaceSilverOreEditorTool.field_e[this.field_db][this.field_N].field_a &&
                 !PlaceSilverOreEditorTool.field_e[this.field_db][this.field_N].field_b) {
                 boolean decompiledSharedTail2 = (PlaceSilverOreEditorTool.field_e[this.field_db][this.field_N].field_S ||
@@ -3085,7 +3085,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                   ProgressMessageDialog.field_sb = ProgressMessageDialog.field_sb - 3;
                 }
               }
-              if (kj.field_d <= 10) {
+              if (IncomingGamePacketState.field_d <= 10) {
                 break regionExit2;
               }
               PlaceRockEditorTool.field_f = 3;
@@ -3097,14 +3097,14 @@ public final class MinerDisturbance extends NetworkGameClient {
               (decompiledFrameRemainder23) &&
               (decompiledFrameRemainder22)) {
               PlaceGoldOreEditorTool.field_c = 96;
-              kj.field_d = kj.field_d + 1;
-              if (5 < kj.field_d) {
+              IncomingGamePacketState.field_d = IncomingGamePacketState.field_d + 1;
+              if (5 < IncomingGamePacketState.field_d) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              if (kj.field_d > 10) {
+              if (IncomingGamePacketState.field_d > 10) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              if (kj.field_d == 16) {
+              if (IncomingGamePacketState.field_d == 16) {
                 var13Lifetime2 = EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 52);
                 SocketArchiveNetworkClient.field_p[var13Lifetime2] = new MineEntity(NanoFrameTimer.field_k, hf.field_t, 11);
                 SocketArchiveNetworkClient.field_p[var13Lifetime2].field_i = MidiPcmStream.field_K;
@@ -3113,15 +3113,15 @@ public final class MinerDisturbance extends NetworkGameClient {
                 }
                 MarkerSlider.playMineSound(0, param0 + 16391);
               }
-              if (kj.field_d > 15) {
+              if (IncomingGamePacketState.field_d > 15) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              if (kj.field_d > 20) {
+              if (IncomingGamePacketState.field_d > 20) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              if (kj.field_d > 34) {
+              if (IncomingGamePacketState.field_d > 34) {
                 if (GuestPlayConfirmationForm.field_O[81]) {
-                  kj.field_d = 15;
+                  IncomingGamePacketState.field_d = 15;
                   PlaceGoldOreEditorTool.field_c = 98;
                   if (var21 != 0) {
                     PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
@@ -3130,7 +3130,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                   PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
                 }
               }
-              if (kj.field_d <= 40) {
+              if (IncomingGamePacketState.field_d <= 40) {
                 break regionExit2;
               }
               PlaceRockEditorTool.field_f = 0;
@@ -3153,20 +3153,20 @@ public final class MinerDisturbance extends NetworkGameClient {
                 !((-1 + MineTile.field_t) > hf.field_t) ||
                 !(hf.field_t > var11Lifetime1 / 2)) {
                 PlaceRockEditorTool.field_f = 0;
-                kj.field_d = 0;
+                IncomingGamePacketState.field_d = 0;
                 if (var21 == 0) {
                   break regionExit2;
                 }
               }
-              kj.field_d = kj.field_d + 1;
+              IncomingGamePacketState.field_d = IncomingGamePacketState.field_d + 1;
               PlaceGoldOreEditorTool.field_c = 88;
-              if (kj.field_d > 5) {
+              if (IncomingGamePacketState.field_d > 5) {
                 PlaceGoldOreEditorTool.field_c = 89;
               }
-              if (15 < kj.field_d) {
+              if (15 < IncomingGamePacketState.field_d) {
                 PlaceGoldOreEditorTool.field_c = 90;
               }
-              if (18 == kj.field_d) {
+              if (18 == IncomingGamePacketState.field_d) {
                 boolean decompiledSharedTail1 = !(PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k + MidiPcmStream.field_K][hf.field_t].field_S);
                 if (!decompiledSharedTail1) {
                   boolean decompiledSharedTail0 = !(!PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k + 2 * MidiPcmStream.field_K][hf.field_t].field_a);
@@ -3194,7 +3194,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                 }
                 SocketArchiveNetworkClient.field_p[EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 60)] = new MineEntity(MidiPcmStream.field_K * 1 + NanoFrameTimer.field_k, hf.field_t, 8);
               }
-              if (kj.field_d <= 20) {
+              if (IncomingGamePacketState.field_d <= 20) {
                 break regionExit2;
               }
               PlaceRockEditorTool.field_f = 0;
@@ -3204,38 +3204,38 @@ public final class MinerDisturbance extends NetworkGameClient {
             }
             if (decompiledFrameRemainder24) {
               PlaceGoldOreEditorTool.field_c = 128;
-              kj.field_d = kj.field_d + 1;
-              if (kj.field_d > 5) {
+              IncomingGamePacketState.field_d = IncomingGamePacketState.field_d + 1;
+              if (IncomingGamePacketState.field_d > 5) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              if (kj.field_d > 10) {
+              if (IncomingGamePacketState.field_d > 10) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              if (15 < kj.field_d) {
+              if (15 < IncomingGamePacketState.field_d) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              if (kj.field_d > 20) {
+              if (IncomingGamePacketState.field_d > 20) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              if (30 < kj.field_d) {
+              if (30 < IncomingGamePacketState.field_d) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              if (35 < kj.field_d) {
+              if (35 < IncomingGamePacketState.field_d) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              if (kj.field_d > 40) {
+              if (IncomingGamePacketState.field_d > 40) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              if (kj.field_d > 45) {
+              if (IncomingGamePacketState.field_d > 45) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c - 2;
               }
-              if (kj.field_d > 50) {
+              if (IncomingGamePacketState.field_d > 50) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              if (kj.field_d > 55) {
+              if (IncomingGamePacketState.field_d > 55) {
                 PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
               }
-              if (kj.field_d <= 60) {
+              if (IncomingGamePacketState.field_d <= 60) {
                 break regionExit2;
               }
               PlaceRockEditorTool.field_f = 0;
@@ -3244,10 +3244,10 @@ public final class MinerDisturbance extends NetworkGameClient {
               }
             }
             MarkerSlider.playMineSound(35, param0 + 16440);
-            kj.field_d = kj.field_d + 1;
-            if (kj.field_d > 5) {
+            IncomingGamePacketState.field_d = IncomingGamePacketState.field_d + 1;
+            if (IncomingGamePacketState.field_d > 5) {
               PlaceGoldOreEditorTool.field_c = PlaceGoldOreEditorTool.field_c + 1;
-              kj.field_d = 0;
+              IncomingGamePacketState.field_d = 0;
             }
             if (!(PlaceGoldOreEditorTool.field_c >= 0) ||
               !(ProgressMessageDialog.field_tb.length > PlaceGoldOreEditorTool.field_c)) {
@@ -3758,7 +3758,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             PlaceSilverOreEditorTool.field_e[-1 + NanoFrameTimer.field_k][hf.field_t].field_a &&
             PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k][-1 + hf.field_t].field_a)) {
             PlaceRockEditorTool.field_f = 7;
-            kj.field_d = 0;
+            IncomingGamePacketState.field_d = 0;
             var19 = 0;
             var9Lifetime4 = NanoFrameTimer.field_k - 1;
             var10Lifetime2 = hf.field_t;
@@ -3770,7 +3770,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             PlaceSilverOreEditorTool.field_e[-1 + NanoFrameTimer.field_k][hf.field_t].field_a &&
             PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k][hf.field_t + 1].field_a)) {
             var10Lifetime2 = hf.field_t;
-            kj.field_d = 0;
+            IncomingGamePacketState.field_d = 0;
             MidiPcmStream.field_K = -1;
             var19 = 0;
             var9Lifetime4 = NanoFrameTimer.field_k - 1;
@@ -3782,7 +3782,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k + 1][hf.field_t].field_a &&
             PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k][-1 + hf.field_t].field_a)) {
             PlaceRockEditorTool.field_f = 7;
-            kj.field_d = 0;
+            IncomingGamePacketState.field_d = 0;
             MidiPcmStream.field_K = 1;
             var19 = 0;
             var10Lifetime2 = hf.field_t;
@@ -3793,7 +3793,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             PlaceSilverOreEditorTool.field_e[1 + NanoFrameTimer.field_k][hf.field_t].field_a &&
             PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k][hf.field_t + 1].field_a) {
             var19 = 0;
-            kj.field_d = 0;
+            IncomingGamePacketState.field_d = 0;
             MidiPcmStream.field_K = 1;
             var9Lifetime4 = NanoFrameTimer.field_k + 1;
             PlaceRockEditorTool.field_f = 7;
@@ -3804,7 +3804,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             (var19 != 0 &&
             PlaceSilverOreEditorTool.field_e[-1 + NanoFrameTimer.field_k][hf.field_t - 1].field_a)) {
             var9Lifetime4 = NanoFrameTimer.field_k - 1;
-            kj.field_d = 0;
+            IncomingGamePacketState.field_d = 0;
             MidiPcmStream.field_K = -1;
             var10Lifetime2 = -1 + hf.field_t;
             PlaceRockEditorTool.field_f = 7;
@@ -3817,14 +3817,14 @@ public final class MinerDisturbance extends NetworkGameClient {
             var9Lifetime4 = NanoFrameTimer.field_k - 1;
             var10Lifetime2 = hf.field_t;
             PlaceRockEditorTool.field_f = 7;
-            kj.field_d = 0;
+            IncomingGamePacketState.field_d = 0;
           }
           if ((var14Lifetime1 != 0 ||
             this.field_U == 3) &&
             (var19 != 0 &&
             PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k - 1][hf.field_t + 1].field_a)) {
             var9Lifetime4 = NanoFrameTimer.field_k - 1;
-            kj.field_d = 0;
+            IncomingGamePacketState.field_d = 0;
             PlaceRockEditorTool.field_f = 7;
             MidiPcmStream.field_K = -1;
             var10Lifetime2 = hf.field_t + 1;
@@ -3836,7 +3836,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             PlaceRockEditorTool.field_f = 7;
             MidiPcmStream.field_K = 1;
             var10Lifetime2 = hf.field_t - 1;
-            kj.field_d = 0;
+            IncomingGamePacketState.field_d = 0;
             var9Lifetime4 = 1 + NanoFrameTimer.field_k;
           }
           if ((var18 != 0 ||
@@ -3844,7 +3844,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             (var19 != 0 &&
             PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k + 1][hf.field_t].field_a)) {
             MidiPcmStream.field_K = 1;
-            kj.field_d = 0;
+            IncomingGamePacketState.field_d = 0;
             var9Lifetime4 = 1 + NanoFrameTimer.field_k;
             var10Lifetime2 = hf.field_t;
             PlaceRockEditorTool.field_f = 7;
@@ -3855,7 +3855,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             var9Lifetime4 = NanoFrameTimer.field_k + 1;
             var10Lifetime2 = hf.field_t + 1;
             MidiPcmStream.field_K = 1;
-            kj.field_d = 0;
+            IncomingGamePacketState.field_d = 0;
             PlaceRockEditorTool.field_f = 7;
           }
           if ((var12Lifetime1 != 0 ||
@@ -3866,7 +3866,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             var9Lifetime4 = NanoFrameTimer.field_k;
             MidiPcmStream.field_K = 1;
             PlaceRockEditorTool.field_f = 7;
-            kj.field_d = 0;
+            IncomingGamePacketState.field_d = 0;
           }
           if ((var15 != 0 ||
             this.field_U == 2) &&
@@ -3874,7 +3874,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k][hf.field_t + 1].field_a)) {
             var10Lifetime2 = 1 + hf.field_t;
             PlaceRockEditorTool.field_f = 7;
-            kj.field_d = 0;
+            IncomingGamePacketState.field_d = 0;
             var9Lifetime4 = NanoFrameTimer.field_k;
           }
           if (qe.field_b[5]) {
@@ -3886,7 +3886,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               MarkerSlider.playMineSound(22, 30);
               var9Lifetime4 = -1 + NanoFrameTimer.field_k;
               var10Lifetime2 = hf.field_t;
-              kj.field_d = 0;
+              IncomingGamePacketState.field_d = 0;
               PlaceRockEditorTool.field_f = 8;
               MidiPcmStream.field_K = -1;
             }
@@ -3894,7 +3894,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               var20 != 0 &&
               PlaceSilverOreEditorTool.field_e[1 + NanoFrameTimer.field_k][hf.field_t].field_a) {
               MarkerSlider.playMineSound(22, 33);
-              kj.field_d = 0;
+              IncomingGamePacketState.field_d = 0;
               PlaceRockEditorTool.field_f = 8;
               var9Lifetime4 = 1 + NanoFrameTimer.field_k;
               var10Lifetime2 = hf.field_t;
@@ -3992,38 +3992,38 @@ public final class MinerDisturbance extends NetworkGameClient {
         var13 = field_ab;
         try {
           if (PlaceMythEditorTool.field_a <= 0) {
-            FillGasEditorTool.field_c = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("screenshots", "membersexpansion", fl.field_f, 1);
+            FillGasEditorTool.field_c = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("screenshots", "membersexpansion", MarkerSliderRenderer.field_f, 1);
           }
-          MineAchievementMenu.field_d = rd.loadNamedBinaryBitmapFont("", -90, MarkerSlider.field_L, fl.field_f, "b12");
-          DisplaySupport.field_b = rd.loadNamedBinaryBitmapFont("", -116, MarkerSlider.field_L, fl.field_f, "big_font");
-          PrintMineValueAction.field_a = rd.loadNamedBinaryBitmapFont("", -79, MarkerSlider.field_L, fl.field_f, "small_font");
-          PacketBuffer.field_n = AlternateEncodedNameLoginCredentials.loadNamedPalettedBitmapFont("grave_font", fl.field_f, 2, "", MarkerSlider.field_L);
+          MineAchievementMenu.field_d = rd.loadNamedBinaryBitmapFont("", -90, MarkerSlider.field_L, MarkerSliderRenderer.field_f, "b12");
+          DisplaySupport.field_b = rd.loadNamedBinaryBitmapFont("", -116, MarkerSlider.field_L, MarkerSliderRenderer.field_f, "big_font");
+          PrintMineValueAction.field_a = rd.loadNamedBinaryBitmapFont("", -79, MarkerSlider.field_L, MarkerSliderRenderer.field_f, "small_font");
+          PacketBuffer.field_n = AlternateEncodedNameLoginCredentials.loadNamedPalettedBitmapFont("grave_font", MarkerSliderRenderer.field_f, 2, "", MarkerSlider.field_L);
           wd.field_e = PacketBuffer.field_n.findClosestBasePaletteIndex(16777215);
           if (param0 > -29) {
             this.field_M = 19;
           }
           bi.field_p = PacketBuffer.field_n.findClosestBasePaletteIndex(65280);
           PlaceIronOreEditorTool.field_b = PacketBuffer.field_n.findClosestBasePaletteIndex(16711680);
-          nj.field_c = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("achievements", fl.field_f, "", (byte) 110);
-          PlaceWalrusEditorTool.field_d = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("dinamite", fl.field_f, "", (byte) 127);
-          AgeValidator.field_k = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("smoke", fl.field_f, "", (byte) 126);
-          MarkerSlider.field_O = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("charge", fl.field_f, "", (byte) 111);
-          AgeValidator.field_l = RankingResponseHandler.loadNamedRgbSprite("minersplat", -29553, "", fl.field_f);
-          ArchiveLoadRequirement.field_h = RankingResponseHandler.loadNamedRgbSprite("rope", -29553, "", fl.field_f);
-          GameAppletShell.field_m = RankingResponseHandler.loadNamedRgbSprite("title1", -29553, "", fl.field_f);
-          FullscreenFocusCanvas.field_c = RankingResponseHandler.loadNamedRgbSprite("title_dwarf", -29553, "", fl.field_f);
-          ak.field_c = LoginDialogSupport.loadNamedRgbOrArgbSprite("iphone_ad", fl.field_f, -127, "");
-          KeyboardInputHandler.field_a = LoginDialogSupport.loadNamedRgbOrArgbSprite("iphone_ad_mouseover", fl.field_f, -120, "");
-          RankingResponseHandler.loadNamedRgbSprite("locked_option", -29553, "", fl.field_f);
-          RankingResponseHandler.loadNamedRgbSprite("locked_option_end", -29553, "", fl.field_f);
-          DisplaySupport.field_d = RankingResponseHandler.loadNamedRgbSprite("gold", -29553, "shop", fl.field_f);
-          NodeHashTableIterator.field_a = RankingResponseHandler.loadNamedRgbSprite("sold", -29553, "shop", fl.field_f);
-          MembershipExpansionPanel.field_r = RankingResponseHandler.loadNamedRgbSprite("green_frame", -29553, "shop", fl.field_f);
-          FillGasEditorTool.field_a = RankingResponseHandler.loadNamedRgbSprite("controls", -29553, "", fl.field_f);
+          nj.field_c = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("achievements", MarkerSliderRenderer.field_f, "", (byte) 110);
+          PlaceWalrusEditorTool.field_d = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("dinamite", MarkerSliderRenderer.field_f, "", (byte) 127);
+          AgeValidator.field_k = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("smoke", MarkerSliderRenderer.field_f, "", (byte) 126);
+          MarkerSlider.field_O = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("charge", MarkerSliderRenderer.field_f, "", (byte) 111);
+          AgeValidator.field_l = RankingResponseHandler.loadNamedRgbSprite("minersplat", -29553, "", MarkerSliderRenderer.field_f);
+          ArchiveLoadRequirement.field_h = RankingResponseHandler.loadNamedRgbSprite("rope", -29553, "", MarkerSliderRenderer.field_f);
+          GameAppletShell.field_m = RankingResponseHandler.loadNamedRgbSprite("title1", -29553, "", MarkerSliderRenderer.field_f);
+          FullscreenFocusCanvas.field_c = RankingResponseHandler.loadNamedRgbSprite("title_dwarf", -29553, "", MarkerSliderRenderer.field_f);
+          ak.field_c = LoginDialogSupport.loadNamedRgbOrArgbSprite("iphone_ad", MarkerSliderRenderer.field_f, -127, "");
+          KeyboardInputHandler.field_a = LoginDialogSupport.loadNamedRgbOrArgbSprite("iphone_ad_mouseover", MarkerSliderRenderer.field_f, -120, "");
+          RankingResponseHandler.loadNamedRgbSprite("locked_option", -29553, "", MarkerSliderRenderer.field_f);
+          RankingResponseHandler.loadNamedRgbSprite("locked_option_end", -29553, "", MarkerSliderRenderer.field_f);
+          DisplaySupport.field_d = RankingResponseHandler.loadNamedRgbSprite("gold", -29553, "shop", MarkerSliderRenderer.field_f);
+          NodeHashTableIterator.field_a = RankingResponseHandler.loadNamedRgbSprite("sold", -29553, "shop", MarkerSliderRenderer.field_f);
+          MembershipExpansionPanel.field_r = RankingResponseHandler.loadNamedRgbSprite("green_frame", -29553, "shop", MarkerSliderRenderer.field_f);
+          FillGasEditorTool.field_a = RankingResponseHandler.loadNamedRgbSprite("controls", -29553, "", MarkerSliderRenderer.field_f);
           MusicPatch.field_p = new Sprite[9];
           var2_int = 0;
           while (var2_int < 9) {
-            MusicPatch.field_p[var2_int] = RankingResponseHandler.loadNamedRgbSprite("fs_button" + var2_int, -29553, "", fl.field_f);
+            MusicPatch.field_p[var2_int] = RankingResponseHandler.loadNamedRgbSprite("fs_button" + var2_int, -29553, "", MarkerSliderRenderer.field_f);
             var2_int++;
             if (var13 == 0) {
               continue;
@@ -4034,7 +4034,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           var4 = 2.356194490192345;
           var6 = 0.7853981633974483;
           ef.field_b = new Sprite[8];
-          ef.field_b[3] = RankingResponseHandler.loadNamedRgbSprite("arrow", -29553, "", fl.field_f);
+          ef.field_b[3] = RankingResponseHandler.loadNamedRgbSprite("arrow", -29553, "", MarkerSliderRenderer.field_f);
           var8_int = 0;
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
@@ -4070,8 +4070,8 @@ public final class MinerDisturbance extends NetworkGameClient {
               ResourceArchive.field_e.setAsRasterTarget((byte) -45);
               ha.field_c = RankingResponseHandler.loadNamedRgbSprite("unachieved", -29553, "basic", NetworkGameClient.field_q);
               TextFieldValidator.field_e = RankingResponseHandler.loadNamedRgbSprite("orbcoin", -29553, "basic", NetworkGameClient.field_q);
-              a.field_a = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("miner2", fl.field_f, "", (byte) 118);
-              MineHintAndSpriteState.field_a = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("miner_stash", fl.field_f, "", (byte) 121);
+              a.field_a = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("miner2", MarkerSliderRenderer.field_f, "", (byte) 118);
+              MineHintAndSpriteState.field_a = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("miner_stash", MarkerSliderRenderer.field_f, "", (byte) 121);
               DisplaySupport.field_h = new Sprite[a.field_a.length];
               var8_int = 0;
               while (true) {
@@ -4128,9 +4128,9 @@ public final class MinerDisturbance extends NetworkGameClient {
                 continue;
               }
             } else {
-              PlaceMythEditorTool.field_e = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("shadow", fl.field_f, 10, "");
-              RichTextWidget.field_K = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("shop_illustrations", fl.field_f, "shop", (byte) 118);
-              ClearFluidEditorTool.field_c[0] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("powerups_volc", fl.field_f, "shop", (byte) 109);
+              PlaceMythEditorTool.field_e = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("shadow", MarkerSliderRenderer.field_f, 10, "");
+              RichTextWidget.field_K = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("shop_illustrations", MarkerSliderRenderer.field_f, "shop", (byte) 118);
+              ClearFluidEditorTool.field_c[0] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("powerups_volc", MarkerSliderRenderer.field_f, "shop", (byte) 109);
               array$2 = new Sprite[ClearFluidEditorTool.field_c[0].length];
               PlaceWalrusEditorTool.field_e[0] = array$2;
               stackIn_53_0 = 0;
@@ -4138,7 +4138,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             var8_int = stackIn_53_0;
             do {
               if (!(var8_int < PlaceWalrusEditorTool.field_e[0].length)) {
-                ClearFluidEditorTool.field_c[1] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("powerups_super", fl.field_f, "shop", (byte) 127);
+                ClearFluidEditorTool.field_c[1] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("powerups_super", MarkerSliderRenderer.field_f, "shop", (byte) 127);
                 array$3 = new Sprite[ClearFluidEditorTool.field_c[1].length];
                 PlaceWalrusEditorTool.field_e[1] = array$3;
                 break;
@@ -4152,63 +4152,63 @@ public final class MinerDisturbance extends NetworkGameClient {
             do {
               if (!(PlaceWalrusEditorTool.field_e[1].length > var8_int)) {
                 ResourceArchive.field_e.setAsRasterTarget((byte) -45);
-                he.field_b = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("shopframe", fl.field_f, "shop", (byte) 125);
+                he.field_b = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("shopframe", MarkerSliderRenderer.field_f, "shop", (byte) 125);
                 FillOilEditorTool.field_a = new Sprite[2];
-                FillOilEditorTool.field_a[0] = RankingResponseHandler.loadNamedRgbSprite("shop_background", -29553, "shop", fl.field_f);
-                FillOilEditorTool.field_a[1] = RankingResponseHandler.loadNamedRgbSprite("shop_background_ice", -29553, "shop", fl.field_f);
-                SecondaryNodeDeque.field_d = RankingResponseHandler.loadNamedRgbSprite("shop_sign", -29553, "shop", fl.field_f);
+                FillOilEditorTool.field_a[0] = RankingResponseHandler.loadNamedRgbSprite("shop_background", -29553, "shop", MarkerSliderRenderer.field_f);
+                FillOilEditorTool.field_a[1] = RankingResponseHandler.loadNamedRgbSprite("shop_background_ice", -29553, "shop", MarkerSliderRenderer.field_f);
+                SecondaryNodeDeque.field_d = RankingResponseHandler.loadNamedRgbSprite("shop_sign", -29553, "shop", MarkerSliderRenderer.field_f);
                 IndexedSpriteState.field_d = new Sprite[9];
-                IndexedSpriteState.field_d[0] = RankingResponseHandler.loadNamedRgbSprite("frame_topleft", -29553, "", fl.field_f);
-                IndexedSpriteState.field_d[1] = RankingResponseHandler.loadNamedRgbSprite("frame_top", -29553, "", fl.field_f);
-                IndexedSpriteState.field_d[2] = RankingResponseHandler.loadNamedRgbSprite("frame_topright", -29553, "", fl.field_f);
-                IndexedSpriteState.field_d[3] = RankingResponseHandler.loadNamedRgbSprite("frame_left", -29553, "", fl.field_f);
-                IndexedSpriteState.field_d[4] = RankingResponseHandler.loadNamedRgbSprite("frame_centre", -29553, "", fl.field_f);
-                IndexedSpriteState.field_d[5] = RankingResponseHandler.loadNamedRgbSprite("frame_right", -29553, "", fl.field_f);
-                IndexedSpriteState.field_d[6] = RankingResponseHandler.loadNamedRgbSprite("frame_bottomleft", -29553, "", fl.field_f);
-                IndexedSpriteState.field_d[7] = RankingResponseHandler.loadNamedRgbSprite("frame_bottom", -29553, "", fl.field_f);
-                IndexedSpriteState.field_d[8] = RankingResponseHandler.loadNamedRgbSprite("frame_bottomright", -29553, "", fl.field_f);
+                IndexedSpriteState.field_d[0] = RankingResponseHandler.loadNamedRgbSprite("frame_topleft", -29553, "", MarkerSliderRenderer.field_f);
+                IndexedSpriteState.field_d[1] = RankingResponseHandler.loadNamedRgbSprite("frame_top", -29553, "", MarkerSliderRenderer.field_f);
+                IndexedSpriteState.field_d[2] = RankingResponseHandler.loadNamedRgbSprite("frame_topright", -29553, "", MarkerSliderRenderer.field_f);
+                IndexedSpriteState.field_d[3] = RankingResponseHandler.loadNamedRgbSprite("frame_left", -29553, "", MarkerSliderRenderer.field_f);
+                IndexedSpriteState.field_d[4] = RankingResponseHandler.loadNamedRgbSprite("frame_centre", -29553, "", MarkerSliderRenderer.field_f);
+                IndexedSpriteState.field_d[5] = RankingResponseHandler.loadNamedRgbSprite("frame_right", -29553, "", MarkerSliderRenderer.field_f);
+                IndexedSpriteState.field_d[6] = RankingResponseHandler.loadNamedRgbSprite("frame_bottomleft", -29553, "", MarkerSliderRenderer.field_f);
+                IndexedSpriteState.field_d[7] = RankingResponseHandler.loadNamedRgbSprite("frame_bottom", -29553, "", MarkerSliderRenderer.field_f);
+                IndexedSpriteState.field_d[8] = RankingResponseHandler.loadNamedRgbSprite("frame_bottomright", -29553, "", MarkerSliderRenderer.field_f);
                 ak.field_a = new Sprite[9];
-                ak.field_a[0] = RankingResponseHandler.loadNamedRgbSprite("bigframe_topleft", -29553, "", fl.field_f);
-                ak.field_a[1] = RankingResponseHandler.loadNamedRgbSprite("bigframe_top", -29553, "", fl.field_f);
-                ak.field_a[2] = RankingResponseHandler.loadNamedRgbSprite("bigframe_topright", -29553, "", fl.field_f);
-                ak.field_a[3] = RankingResponseHandler.loadNamedRgbSprite("bigframe_left", -29553, "", fl.field_f);
-                ak.field_a[4] = RankingResponseHandler.loadNamedRgbSprite("bigframe_centre", -29553, "", fl.field_f);
-                ak.field_a[5] = RankingResponseHandler.loadNamedRgbSprite("bigframe_right", -29553, "", fl.field_f);
-                ak.field_a[6] = RankingResponseHandler.loadNamedRgbSprite("bigframe_bottomleft", -29553, "", fl.field_f);
-                ak.field_a[7] = RankingResponseHandler.loadNamedRgbSprite("bigframe_bottom", -29553, "", fl.field_f);
-                ak.field_a[8] = RankingResponseHandler.loadNamedRgbSprite("bigframe_bottomright", -29553, "", fl.field_f);
+                ak.field_a[0] = RankingResponseHandler.loadNamedRgbSprite("bigframe_topleft", -29553, "", MarkerSliderRenderer.field_f);
+                ak.field_a[1] = RankingResponseHandler.loadNamedRgbSprite("bigframe_top", -29553, "", MarkerSliderRenderer.field_f);
+                ak.field_a[2] = RankingResponseHandler.loadNamedRgbSprite("bigframe_topright", -29553, "", MarkerSliderRenderer.field_f);
+                ak.field_a[3] = RankingResponseHandler.loadNamedRgbSprite("bigframe_left", -29553, "", MarkerSliderRenderer.field_f);
+                ak.field_a[4] = RankingResponseHandler.loadNamedRgbSprite("bigframe_centre", -29553, "", MarkerSliderRenderer.field_f);
+                ak.field_a[5] = RankingResponseHandler.loadNamedRgbSprite("bigframe_right", -29553, "", MarkerSliderRenderer.field_f);
+                ak.field_a[6] = RankingResponseHandler.loadNamedRgbSprite("bigframe_bottomleft", -29553, "", MarkerSliderRenderer.field_f);
+                ak.field_a[7] = RankingResponseHandler.loadNamedRgbSprite("bigframe_bottom", -29553, "", MarkerSliderRenderer.field_f);
+                ak.field_a[8] = RankingResponseHandler.loadNamedRgbSprite("bigframe_bottomright", -29553, "", MarkerSliderRenderer.field_f);
                 ah.field_c = new Sprite[9];
-                ah.field_c[0] = RankingResponseHandler.loadNamedRgbSprite("danger_topleft", -29553, "", fl.field_f);
-                ah.field_c[1] = RankingResponseHandler.loadNamedRgbSprite("danger_top", -29553, "", fl.field_f);
-                ah.field_c[2] = RankingResponseHandler.loadNamedRgbSprite("danger_topright", -29553, "", fl.field_f);
-                ah.field_c[3] = RankingResponseHandler.loadNamedRgbSprite("danger_left", -29553, "", fl.field_f);
-                ah.field_c[4] = RankingResponseHandler.loadNamedRgbSprite("danger_centre", -29553, "", fl.field_f);
-                ah.field_c[5] = RankingResponseHandler.loadNamedRgbSprite("danger_right", -29553, "", fl.field_f);
-                ah.field_c[6] = RankingResponseHandler.loadNamedRgbSprite("danger_bottomleft", -29553, "", fl.field_f);
-                ah.field_c[7] = RankingResponseHandler.loadNamedRgbSprite("danger_bottom", -29553, "", fl.field_f);
-                ah.field_c[8] = RankingResponseHandler.loadNamedRgbSprite("danger_bottomright", -29553, "", fl.field_f);
-                CacheValueEntry.field_w = RankingResponseHandler.loadNamedRgbSprite("highscore_arrow", -29553, "", fl.field_f);
-                h.field_c = RankingResponseHandler.loadNamedRgbSprite("highscore_arrow_highlight", -29553, "", fl.field_f);
-                MineMenuRenderSupport.field_f = RankingResponseHandler.loadNamedRgbSprite("highscore_plaque", -29553, "", fl.field_f);
+                ah.field_c[0] = RankingResponseHandler.loadNamedRgbSprite("danger_topleft", -29553, "", MarkerSliderRenderer.field_f);
+                ah.field_c[1] = RankingResponseHandler.loadNamedRgbSprite("danger_top", -29553, "", MarkerSliderRenderer.field_f);
+                ah.field_c[2] = RankingResponseHandler.loadNamedRgbSprite("danger_topright", -29553, "", MarkerSliderRenderer.field_f);
+                ah.field_c[3] = RankingResponseHandler.loadNamedRgbSprite("danger_left", -29553, "", MarkerSliderRenderer.field_f);
+                ah.field_c[4] = RankingResponseHandler.loadNamedRgbSprite("danger_centre", -29553, "", MarkerSliderRenderer.field_f);
+                ah.field_c[5] = RankingResponseHandler.loadNamedRgbSprite("danger_right", -29553, "", MarkerSliderRenderer.field_f);
+                ah.field_c[6] = RankingResponseHandler.loadNamedRgbSprite("danger_bottomleft", -29553, "", MarkerSliderRenderer.field_f);
+                ah.field_c[7] = RankingResponseHandler.loadNamedRgbSprite("danger_bottom", -29553, "", MarkerSliderRenderer.field_f);
+                ah.field_c[8] = RankingResponseHandler.loadNamedRgbSprite("danger_bottomright", -29553, "", MarkerSliderRenderer.field_f);
+                CacheValueEntry.field_w = RankingResponseHandler.loadNamedRgbSprite("highscore_arrow", -29553, "", MarkerSliderRenderer.field_f);
+                ClientTextAndRasterSupport.field_c = RankingResponseHandler.loadNamedRgbSprite("highscore_arrow_highlight", -29553, "", MarkerSliderRenderer.field_f);
+                MineMenuRenderSupport.field_f = RankingResponseHandler.loadNamedRgbSprite("highscore_plaque", -29553, "", MarkerSliderRenderer.field_f);
                 RadialSelectorWidget.field_L = new Sprite[3];
-                RadialSelectorWidget.field_L[0] = RankingResponseHandler.loadNamedRgbSprite("scroll_top", -29553, "", fl.field_f);
-                RadialSelectorWidget.field_L[1] = RankingResponseHandler.loadNamedRgbSprite("scroll_middle", -29553, "", fl.field_f);
-                RadialSelectorWidget.field_L[2] = RankingResponseHandler.loadNamedRgbSprite("scroll_bottom", -29553, "", fl.field_f);
-                SpriteFrameLoader.field_a = RankingResponseHandler.loadNamedRgbSprite("seismograph_base", -29553, "", fl.field_f);
-                DraggableWidgetContainer.field_O = RankingResponseHandler.loadNamedRgbSprite("seismograph_grid", -29553, "", fl.field_f);
+                RadialSelectorWidget.field_L[0] = RankingResponseHandler.loadNamedRgbSprite("scroll_top", -29553, "", MarkerSliderRenderer.field_f);
+                RadialSelectorWidget.field_L[1] = RankingResponseHandler.loadNamedRgbSprite("scroll_middle", -29553, "", MarkerSliderRenderer.field_f);
+                RadialSelectorWidget.field_L[2] = RankingResponseHandler.loadNamedRgbSprite("scroll_bottom", -29553, "", MarkerSliderRenderer.field_f);
+                SpriteFrameLoader.field_a = RankingResponseHandler.loadNamedRgbSprite("seismograph_base", -29553, "", MarkerSliderRenderer.field_f);
+                DraggableWidgetContainer.field_O = RankingResponseHandler.loadNamedRgbSprite("seismograph_grid", -29553, "", MarkerSliderRenderer.field_f);
                 ResourceArchive.field_e.setAsRasterTarget((byte) -45);
-                MineStoryText.field_a = RankingResponseHandler.loadNamedRgbSprite("seismograph_needle", -29553, "", fl.field_f);
-                MineStoryText.field_c = RankingResponseHandler.loadNamedRgbSprite("title_achievements", -29553, "", fl.field_f);
-                StatefulWidgetRenderer.field_x = RankingResponseHandler.loadNamedRgbSprite("title_allscores", -29553, "", fl.field_f);
-                PlaceSnowEditorTool.field_e = RankingResponseHandler.loadNamedRgbSprite("title_bestscores", -29553, "", fl.field_f);
-                CipherPacketBuffer.field_x = RankingResponseHandler.loadNamedRgbSprite("title_myscores", -29553, "", fl.field_f);
-                ha.field_a = RankingResponseHandler.loadNamedRgbSprite("title_instructions", -29553, "", fl.field_f);
-                SingleChildWidgetContainer.field_G = RankingResponseHandler.loadNamedRgbSprite("title_choose", -29553, "", fl.field_f);
-                GzipDecompressor.field_a = RankingResponseHandler.loadNamedRgbSprite("bubble", -29553, "", fl.field_f);
-                RankingResponseHandler.loadNamedRgbSprite("highscorearrow", -29553, "", fl.field_f);
-                ValidationStatusIcon.field_J = LoginDialogSupport.loadNamedRgbOrArgbSprite("worm_gums", fl.field_f, -123, "");
-                CachedArchiveSource.field_t = LoginDialogSupport.loadNamedRgbOrArgbSprite("worm_skin", fl.field_f, -102, "");
-                PlaceWalrusEditorTool.field_c = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("worm_teeth", fl.field_f, 10, "");
+                MineStoryText.field_a = RankingResponseHandler.loadNamedRgbSprite("seismograph_needle", -29553, "", MarkerSliderRenderer.field_f);
+                MineStoryText.field_c = RankingResponseHandler.loadNamedRgbSprite("title_achievements", -29553, "", MarkerSliderRenderer.field_f);
+                StatefulWidgetRenderer.field_x = RankingResponseHandler.loadNamedRgbSprite("title_allscores", -29553, "", MarkerSliderRenderer.field_f);
+                PlaceSnowEditorTool.field_e = RankingResponseHandler.loadNamedRgbSprite("title_bestscores", -29553, "", MarkerSliderRenderer.field_f);
+                CipherPacketBuffer.field_x = RankingResponseHandler.loadNamedRgbSprite("title_myscores", -29553, "", MarkerSliderRenderer.field_f);
+                ha.field_a = RankingResponseHandler.loadNamedRgbSprite("title_instructions", -29553, "", MarkerSliderRenderer.field_f);
+                SingleChildWidgetContainer.field_G = RankingResponseHandler.loadNamedRgbSprite("title_choose", -29553, "", MarkerSliderRenderer.field_f);
+                GzipDecompressor.field_a = RankingResponseHandler.loadNamedRgbSprite("bubble", -29553, "", MarkerSliderRenderer.field_f);
+                RankingResponseHandler.loadNamedRgbSprite("highscorearrow", -29553, "", MarkerSliderRenderer.field_f);
+                ValidationStatusIcon.field_J = LoginDialogSupport.loadNamedRgbOrArgbSprite("worm_gums", MarkerSliderRenderer.field_f, -123, "");
+                CachedArchiveSource.field_t = LoginDialogSupport.loadNamedRgbOrArgbSprite("worm_skin", MarkerSliderRenderer.field_f, -102, "");
+                PlaceWalrusEditorTool.field_c = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("worm_teeth", MarkerSliderRenderer.field_f, 10, "");
                 WidgetAppearance.field_a = new Sprite[PlaceWalrusEditorTool.field_c.length];
                 break;
               }
@@ -4220,7 +4220,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             var8_int = 0;
             do {
               if (!(PlaceWalrusEditorTool.field_c.length > var8_int)) {
-                fl.field_j = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("instruction_pics", "", fl.field_f, 1);
+                MarkerSliderRenderer.field_j = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("instruction_pics", "", MarkerSliderRenderer.field_f, 1);
                 break;
               }
               WidgetAppearance.field_a[var8_int] = (Sprite) ((Object) ((ArgbSprite) (PlaceWalrusEditorTool.field_c[var8_int])).copyArgb());
@@ -4233,7 +4233,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             while (!(decompiledNaturalLoopExit0 = (var9_int >= var8.length))) {
               stackIn_81_0 = var8;
               if (var13 == 0) {
-                stackIn_81_0[var9_int] = fl.field_j[-var8.length + fl.field_j.length + var9_int];
+                stackIn_81_0[var9_int] = MarkerSliderRenderer.field_j[-var8.length + MarkerSliderRenderer.field_j.length + var9_int];
                 var9_int++;
                 continue;
               }
@@ -4243,26 +4243,26 @@ public final class MinerDisturbance extends NetworkGameClient {
               stackIn_81_0 = new IndexedSprite[14];
             }
             var9_array = stackIn_81_0;
-            var9_array[0] = SoftwareMesh.loadNamedIndexedSprite("", fl.field_f, "keys_esc", (byte) -77);
-            var9_array[1] = SoftwareMesh.loadNamedIndexedSprite("", fl.field_f, "keys_right", (byte) -77);
-            var9_array[2] = SoftwareMesh.loadNamedIndexedSprite("", fl.field_f, "keys_left", (byte) -77);
-            var9_array[3] = SoftwareMesh.loadNamedIndexedSprite("", fl.field_f, "keys_down", (byte) -77);
-            var9_array[4] = SoftwareMesh.loadNamedIndexedSprite("", fl.field_f, "keys_up", (byte) -77);
-            var9_array[5] = SoftwareMesh.loadNamedIndexedSprite("", fl.field_f, "keys_space", (byte) -77);
-            var9_array[6] = SoftwareMesh.loadNamedIndexedSprite("", fl.field_f, "keys_ctrl", (byte) -77);
-            var9_array[7] = SoftwareMesh.loadNamedIndexedSprite("", fl.field_f, "keys_enter", (byte) -77);
-            var9_array[8] = SoftwareMesh.loadNamedIndexedSprite("", fl.field_f, "keys_shift", (byte) -77);
-            var9_array[9] = SoftwareMesh.loadNamedIndexedSprite("", fl.field_f, "keys_w", (byte) -77);
-            var9_array[10] = SoftwareMesh.loadNamedIndexedSprite("", fl.field_f, "keys_d", (byte) -77);
-            var9_array[11] = SoftwareMesh.loadNamedIndexedSprite("", fl.field_f, "keys_c", (byte) -77);
-            var9_array[12] = SoftwareMesh.loadNamedIndexedSprite("", fl.field_f, "keys_s", (byte) -77);
-            var9_array[13] = SoftwareMesh.loadNamedIndexedSprite("", fl.field_f, "keys_alt", (byte) -77);
-            var10 = new IndexedSprite[var8.length + fl.field_j.length + var9_array.length];
-            ArrayBlockSupport.copyObjectRange(fl.field_j, 0, var10, 0, fl.field_j.length);
-            ArrayBlockSupport.copyObjectRange(var9_array, 0, var10, fl.field_j.length - var8.length, var9_array.length);
-            ArrayBlockSupport.copyObjectRange(var8, 0, var10, -var8.length + fl.field_j.length + var9_array.length, var8.length);
+            var9_array[0] = SoftwareMesh.loadNamedIndexedSprite("", MarkerSliderRenderer.field_f, "keys_esc", (byte) -77);
+            var9_array[1] = SoftwareMesh.loadNamedIndexedSprite("", MarkerSliderRenderer.field_f, "keys_right", (byte) -77);
+            var9_array[2] = SoftwareMesh.loadNamedIndexedSprite("", MarkerSliderRenderer.field_f, "keys_left", (byte) -77);
+            var9_array[3] = SoftwareMesh.loadNamedIndexedSprite("", MarkerSliderRenderer.field_f, "keys_down", (byte) -77);
+            var9_array[4] = SoftwareMesh.loadNamedIndexedSprite("", MarkerSliderRenderer.field_f, "keys_up", (byte) -77);
+            var9_array[5] = SoftwareMesh.loadNamedIndexedSprite("", MarkerSliderRenderer.field_f, "keys_space", (byte) -77);
+            var9_array[6] = SoftwareMesh.loadNamedIndexedSprite("", MarkerSliderRenderer.field_f, "keys_ctrl", (byte) -77);
+            var9_array[7] = SoftwareMesh.loadNamedIndexedSprite("", MarkerSliderRenderer.field_f, "keys_enter", (byte) -77);
+            var9_array[8] = SoftwareMesh.loadNamedIndexedSprite("", MarkerSliderRenderer.field_f, "keys_shift", (byte) -77);
+            var9_array[9] = SoftwareMesh.loadNamedIndexedSprite("", MarkerSliderRenderer.field_f, "keys_w", (byte) -77);
+            var9_array[10] = SoftwareMesh.loadNamedIndexedSprite("", MarkerSliderRenderer.field_f, "keys_d", (byte) -77);
+            var9_array[11] = SoftwareMesh.loadNamedIndexedSprite("", MarkerSliderRenderer.field_f, "keys_c", (byte) -77);
+            var9_array[12] = SoftwareMesh.loadNamedIndexedSprite("", MarkerSliderRenderer.field_f, "keys_s", (byte) -77);
+            var9_array[13] = SoftwareMesh.loadNamedIndexedSprite("", MarkerSliderRenderer.field_f, "keys_alt", (byte) -77);
+            var10 = new IndexedSprite[var8.length + MarkerSliderRenderer.field_j.length + var9_array.length];
+            ArrayBlockSupport.copyObjectRange(MarkerSliderRenderer.field_j, 0, var10, 0, MarkerSliderRenderer.field_j.length);
+            ArrayBlockSupport.copyObjectRange(var9_array, 0, var10, MarkerSliderRenderer.field_j.length - var8.length, var9_array.length);
+            ArrayBlockSupport.copyObjectRange(var8, 0, var10, -var8.length + MarkerSliderRenderer.field_j.length + var9_array.length, var8.length);
             var11 = new int[var10.length];
-            var12 = fl.field_j.length - var8.length;
+            var12 = MarkerSliderRenderer.field_j.length - var8.length;
             while (var12 < var10.length) {
               var11[var12] = 12;
               var12++;
@@ -4478,11 +4478,11 @@ public final class MinerDisturbance extends NetworkGameClient {
                                 var10 = 300;
                                 break;
                               }
-                              MineAchievementMenu.field_d.drawParagraph(qh.field_b, -1 - var10 / 2 + param2, param3, var10, 35, 6776679, -1, 1, 0, 16);
-                              MineAchievementMenu.field_d.drawParagraph(qh.field_b, 1 - var10 / 2 + param2, param3, var10, 35, 6776679, -1, 1, 0, 16);
-                              MineAchievementMenu.field_d.drawParagraph(qh.field_b, param2 - var10 / 2, param3 - 1, var10, 35, 6776679, -1, 1, 0, 16);
-                              MineAchievementMenu.field_d.drawParagraph(qh.field_b, param2 - var10 / 2, param3 + 1, var10, 35, 6776679, -1, 1, 0, 16);
-                              MineAchievementMenu.field_d.drawParagraph(qh.field_b, -(var10 / 2) + param2, param3, var10, 35, 16159517, 1, 1, 0, 16);
+                              MineAchievementMenu.field_d.drawParagraph(CheckboxWidgetRenderer.field_b, -1 - var10 / 2 + param2, param3, var10, 35, 6776679, -1, 1, 0, 16);
+                              MineAchievementMenu.field_d.drawParagraph(CheckboxWidgetRenderer.field_b, 1 - var10 / 2 + param2, param3, var10, 35, 6776679, -1, 1, 0, 16);
+                              MineAchievementMenu.field_d.drawParagraph(CheckboxWidgetRenderer.field_b, param2 - var10 / 2, param3 - 1, var10, 35, 6776679, -1, 1, 0, 16);
+                              MineAchievementMenu.field_d.drawParagraph(CheckboxWidgetRenderer.field_b, param2 - var10 / 2, param3 + 1, var10, 35, 6776679, -1, 1, 0, 16);
+                              MineAchievementMenu.field_d.drawParagraph(CheckboxWidgetRenderer.field_b, -(var10 / 2) + param2, param3, var10, 35, 16159517, 1, 1, 0, 16);
                               stackIn_123_0 = -7;
                               stackIn_124_1 = !(param1);
                               boolean decompiledSharedTail1 = (stackIn_123_0 == ~MarkerSlider.getGameScoreMultiplier(stackIn_124_1) ||
@@ -4694,7 +4694,7 @@ public final class MinerDisturbance extends NetworkGameClient {
         try {
           KeyboardInputHandler.clearStaticReferences(0);
           df.clearStaticReferences((byte) 125);
-          im.clearStaticReferences(param0 ^ 6777);
+          GamePacketInput.clearStaticReferences(param0 ^ 6777);
           GameAppletShell.f(-1);
           MouseInputHandler.a(true);
           SoftwareRasterizer.clearStaticReferences();
@@ -4702,13 +4702,13 @@ public final class MinerDisturbance extends NetworkGameClient {
           ResourceArchive.clearStaticReferences((byte) -125);
           BitmapFont.clearStaticReferences();
           MidiPcmStream.a((byte) 98);
-          eb.clearStaticReferences((byte) 127);
+          ClientStartupSupport.clearStaticReferences((byte) 127);
           CanvasSupport.clearStaticReferences(-14839);
           ii.clearStaticReferences((byte) 105);
           qa.a((byte) -61);
           nd.clearStaticReferences(111);
           MembershipExpansionPanel.clearExpansionArtworkAndText(94);
-          en.a(10);
+          AccountNameSuggestionSupport.a(10);
           NetworkGameClient.clearStaticReferences(124);
           tj.clearStaticReferences(false);
           ge.resetStaticState(111);
@@ -4725,10 +4725,10 @@ public final class MinerDisturbance extends NetworkGameClient {
           MouseWheelInput.clearStaticReferences((byte) 124);
           de.clearStaticReferences((byte) 34);
           fi.clearStaticReferences((byte) 125);
-          sf.a(param0 + 8191);
+          MonotonicClientClock.a(param0 + 8191);
           rd.clearStaticReferences((byte) 69);
           fa.clearStaticReferences(26686);
-          dg.clearStaticReferences((byte) 83);
+          InteractiveLoginLauncher.clearStaticReferences((byte) 83);
           kf.clearStaticReferences(42959);
           NamedSpriteLoader.clearStaticReferences(98);
           ChatHistoryEntry.clearStaticReferences(8192);
@@ -4765,7 +4765,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           BufferedSocket.b((byte) -121);
           ha.a((byte) 28);
           d.a((byte) 109);
-          h.b(true);
+          ClientTextAndRasterSupport.b(true);
           MenuSelectionInput.clearStaticReferences(true);
           ig.b(119);
           ModalDialogHost.clearStaticReferences((byte) 112);
@@ -4796,7 +4796,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           IndexedSpriteState.clearStaticReferences((byte) 123);
           u.clearStaticReferences(33);
           MineMenuPage.clearStaticReferences((byte) 119);
-          kj.b(false);
+          IncomingGamePacketState.clearIncomingPacketReferences(false);
           he.clearStaticReferences((byte) -124);
           AchievementPopupEntry.clearDeclaredStaticReferences(param0 + 17);
           fh.clearStaticReferences(param0 ^ -12662);
@@ -4810,7 +4810,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           DiskArchiveRequest.releaseDeclaredStaticReferences(param0 + 125);
           CachedArchiveSource.clearStaticReferences(true);
           BoundedRandomAccessFile.clearStaticReferences(param0);
-          si.clearStaticReferences((byte) -128);
+          ClientConnectionSupport.clearStaticReferences((byte) -128);
           kc.clearStaticReferences(param0 ^ 16575);
           ArchiveRequest.clearStaticReferences((byte) -86);
           IsaacRandom.clearStaticReferences((byte) 81);
@@ -4828,8 +4828,8 @@ public final class MinerDisturbance extends NetworkGameClient {
           SpriteFrameLoader.a((byte) -100);
           mk.clearStaticReferences((byte) -91);
           StatefulWidgetRenderer.clearDeclaredStaticReferences(-112);
-          qg.clearStaticReferences(0);
-          fl.resetStaticState(-1);
+          DialWidgetRenderer.clearStaticReferences(0);
+          MarkerSliderRenderer.resetStaticState(-1);
           IntrusiveDequeCursor.clearStaticReferences(-125);
           UiWidget.l(-95);
           SingleChildWidgetContainer.resetStaticState(0);
@@ -4910,7 +4910,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           SavedDataReadRequest.clearDeclaredStaticReferences(param0 - 12708);
           hf.clearDeclaredStaticReferences(-16935);
           AccountRequestState.releaseStatics((byte) 126);
-          AccountServiceResult.c(-20613);
+          AccountServiceResult.clearAccountAndNoticeResources(-20613);
           HighscoreRequest.resetStaticState(param0 - 52);
           wb.clearDeclaredStaticReferences(param0 ^ 1);
           CsvAndClientPacketSupport.a(-114);
@@ -4940,9 +4940,9 @@ public final class MinerDisturbance extends NetworkGameClient {
           ToggleEndGameScreenAction.b((byte) -90);
           TintedButtonRenderer.clearStaticReferences((byte) -9);
           nc.clearStaticReferences(param0 - 117);
-          gk.clearStaticReferences((byte) -61);
-          mn.d(42);
-          qh.clearStaticReferences((byte) 110);
+          GradientBorderTextRenderer.clearStaticReferences((byte) -61);
+          LoadingProgressSupport.d(42);
+          CheckboxWidgetRenderer.clearStaticReferences((byte) 110);
           AlphaWidgetContainer.n(65536);
           ContactListEntry.clearStaticReferences((byte) -30);
           mj.clearStaticReferences((byte) -118);
@@ -4950,7 +4950,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           MineDebrisParticle.clearStaticReferences((byte) -100);
           RasterTargetSnapshot.resetStaticState(0);
           DialogMessagePane.clearDeclaredStaticReferences((byte) -123);
-          sj.resetStaticState((byte) 22);
+          LoginMethodPreference.resetStaticState((byte) 22);
           EncodedNameLoginCredentials.d(12);
           AlternateEncodedNameLoginCredentials.clearStaticReferences((byte) -121);
           EmailLoginCredentials.clearEmailCredentialSharedReferences(-640);
@@ -5403,7 +5403,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             var12 = var12 + var13;
             var14 = 15724527;
             mb.field_d[3].draw(var11, var12);
-            MineAchievementMenu.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -120, fl.field_h, new String[]{Integer.toString(DiskCacheWorker.field_g[3]), Integer.toString(DiskCacheWorker.field_g[3] * 750)}), var6 + 32, var7 + 30, var14, -1);
+            MineAchievementMenu.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -120, MarkerSliderRenderer.field_h, new String[]{Integer.toString(DiskCacheWorker.field_g[3]), Integer.toString(DiskCacheWorker.field_g[3] * 750)}), var6 + 32, var7 + 30, var14, -1);
             if (AchievementPopupEntry.field_o == 1) {
               var12 = var12 + var13;
               var7 = var7 + var13;
@@ -5485,7 +5485,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             if (ViewportSizingController.field_h == 0) {
               var14 = 3092271;
             }
-            MineAchievementMenu.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -115, fl.field_h, new String[]{Integer.toString(DiskCacheWorker.field_g[3]), Integer.toString(750 * DiskCacheWorker.field_g[3])}), 32 + var6, 30 + var7, var14, -1);
+            MineAchievementMenu.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -115, MarkerSliderRenderer.field_h, new String[]{Integer.toString(DiskCacheWorker.field_g[3]), Integer.toString(750 * DiskCacheWorker.field_g[3])}), 32 + var6, 30 + var7, var14, -1);
             var7 = var7 + var13;
             if (1 == AchievementPopupEntry.field_o) {
               var14 = 15724527;
@@ -5742,7 +5742,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           hf.field_r = 50;
           ValidatedTextField.field_V = false;
           lj.field_r = 0;
-          kj.a(1, -22156);
+          IncomingGamePacketState.setGameScoreMultiplier(1, -22156);
           var2 = new MidiPcmStream();
           var2.setChannelProgram(128, -6242, 9);
           ContactListEntry.initializeGameAudioOutputs(qa.field_a, 22050, 512, (byte) -124, true, (java.awt.Component) ((Object) ef.field_c), var2, 22050);
@@ -5760,7 +5760,7 @@ public final class MinerDisturbance extends NetworkGameClient {
         RuntimeException var3 = null;
         try {
           if (param1 > 0 &&
-            !kj.a(false) &&
+            !IncomingGamePacketState.isGuestSession(false) &&
             !WhirlpoolHasher.field_f) {
             boolean decompiledSharedTail0 = (0 != AchievementPopupEntry.field_o);
             if (!decompiledSharedTail0) {
@@ -5794,29 +5794,29 @@ public final class MinerDisturbance extends NetworkGameClient {
         IndexedSprite[] var2_arrayLifetime1;
         var4 = field_ab;
         try {
-          if (fl.field_f != null &&
-            fl.field_f.tryLoadGroupByName(false, "volcano")) {
+          if (MarkerSliderRenderer.field_f != null &&
+            MarkerSliderRenderer.field_f.tryLoadGroupByName(false, "volcano")) {
             if (MineTile.field_j[0] == null) {
-              MineTile.field_w = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("ores", fl.field_f, "volcano", (byte) 127);
-              MineTile.field_d[0] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("rocks", fl.field_f, "volcano", (byte) 125);
-              MineTile.field_P[0] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedrocks", fl.field_f, "volcano", (byte) 122);
-              MineTile.field_R[0] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedrocks2", fl.field_f, "volcano", (byte) 109);
-              MineTile.field_p[0] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedrocks3", fl.field_f, "volcano", (byte) 125);
-              mb.field_d = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("gemstones", fl.field_f, "volcano", (byte) 113);
-              MineTile.field_B = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("boulders", fl.field_f, "volcano", (byte) 117);
-              MineTile.field_x[0] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("slopes", fl.field_f, "volcano", (byte) 121);
-              MineTile.field_j[0] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("sky", fl.field_f, "volcano", (byte) 119);
+              MineTile.field_w = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("ores", MarkerSliderRenderer.field_f, "volcano", (byte) 127);
+              MineTile.field_d[0] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("rocks", MarkerSliderRenderer.field_f, "volcano", (byte) 125);
+              MineTile.field_P[0] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedrocks", MarkerSliderRenderer.field_f, "volcano", (byte) 122);
+              MineTile.field_R[0] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedrocks2", MarkerSliderRenderer.field_f, "volcano", (byte) 109);
+              MineTile.field_p[0] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("damagedrocks3", MarkerSliderRenderer.field_f, "volcano", (byte) 125);
+              mb.field_d = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("gemstones", MarkerSliderRenderer.field_f, "volcano", (byte) 113);
+              MineTile.field_B = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("boulders", MarkerSliderRenderer.field_f, "volcano", (byte) 117);
+              MineTile.field_x[0] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("slopes", MarkerSliderRenderer.field_f, "volcano", (byte) 121);
+              MineTile.field_j[0] = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("sky", MarkerSliderRenderer.field_f, "volcano", (byte) 119);
               return false;
             }
             if (null == SoundEffectPlayback.field_t[0][0]) {
-              MineMenuRenderSupport.field_c = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("interface_items", fl.field_f, "volcano", (byte) 119);
-              SoundEffectPlayback.field_t[0][0] = SoftwareMesh.loadNamedIndexedSprite("volcano", fl.field_f, "rankings1", (byte) -77);
-              var2_array = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("rankings2", "volcano", fl.field_f, 1);
+              MineMenuRenderSupport.field_c = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("interface_items", MarkerSliderRenderer.field_f, "volcano", (byte) 119);
+              SoundEffectPlayback.field_t[0][0] = SoftwareMesh.loadNamedIndexedSprite("volcano", MarkerSliderRenderer.field_f, "rankings1", (byte) -77);
+              var2_array = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("rankings2", "volcano", MarkerSliderRenderer.field_f, 1);
               ArrayBlockSupport.copyObjectRange(var2_array, 0, SoundEffectPlayback.field_t[0], 1, var2_array.length);
-              var2_arrayLifetime1 = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("rankings3", "volcano", fl.field_f, 1);
+              var2_arrayLifetime1 = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("rankings3", "volcano", MarkerSliderRenderer.field_f, 1);
               ArrayBlockSupport.copyObjectRange(var2_arrayLifetime1, 0, SoundEffectPlayback.field_t[0], 6, var2_arrayLifetime1.length);
-              SoundEffectPlayback.field_t[0][8] = SoftwareMesh.loadNamedIndexedSprite("volcano", fl.field_f, "rankings4", (byte) -77);
-              SoundEffectPlayback.field_t[0][9] = SoftwareMesh.loadNamedIndexedSprite("volcano", fl.field_f, "rankings5", (byte) -77);
+              SoundEffectPlayback.field_t[0][8] = SoftwareMesh.loadNamedIndexedSprite("volcano", MarkerSliderRenderer.field_f, "rankings4", (byte) -77);
+              SoundEffectPlayback.field_t[0][9] = SoftwareMesh.loadNamedIndexedSprite("volcano", MarkerSliderRenderer.field_f, "rankings5", (byte) -77);
               var3 = 0;
               while (var3 < SoundEffectPlayback.field_t[0].length) {
                 SoundEffectPlayback.field_t[0][var3].encodeTransparentRuns();
@@ -5831,32 +5831,32 @@ public final class MinerDisturbance extends NetworkGameClient {
             var2_int = 13 % ((param0 + 15) / 50);
             if (null != MidiNoteMask.field_o[0][8]) {
               if (null == MinerMarket.field_u) {
-                MinerMarket.field_u = RankingResponseHandler.loadNamedRgbSprite("screen_box_left", -29553, "volcano", fl.field_f);
-                PlaceSilverOreEditorTool.field_d = RankingResponseHandler.loadNamedRgbSprite("screen_box_right", -29553, "volcano", fl.field_f);
-                fh.field_e = RankingResponseHandler.loadNamedRgbSprite("screen_box_top", -29553, "volcano", fl.field_f);
-                NameSuggestionsPanel.field_M = RankingResponseHandler.loadNamedRgbSprite("screen_box_bottom", -29553, "volcano", fl.field_f);
-                IntrusiveNode.field_b = RankingResponseHandler.loadNamedRgbSprite("score_box", -29553, "volcano", fl.field_f);
-                BufferedRandomAccessFile.field_k[0] = RankingResponseHandler.loadNamedRgbSprite("levelbackground", -29553, "volcano", fl.field_f);
+                MinerMarket.field_u = RankingResponseHandler.loadNamedRgbSprite("screen_box_left", -29553, "volcano", MarkerSliderRenderer.field_f);
+                PlaceSilverOreEditorTool.field_d = RankingResponseHandler.loadNamedRgbSprite("screen_box_right", -29553, "volcano", MarkerSliderRenderer.field_f);
+                fh.field_e = RankingResponseHandler.loadNamedRgbSprite("screen_box_top", -29553, "volcano", MarkerSliderRenderer.field_f);
+                NameSuggestionsPanel.field_M = RankingResponseHandler.loadNamedRgbSprite("screen_box_bottom", -29553, "volcano", MarkerSliderRenderer.field_f);
+                IntrusiveNode.field_b = RankingResponseHandler.loadNamedRgbSprite("score_box", -29553, "volcano", MarkerSliderRenderer.field_f);
+                BufferedRandomAccessFile.field_k[0] = RankingResponseHandler.loadNamedRgbSprite("levelbackground", -29553, "volcano", MarkerSliderRenderer.field_f);
               }
               GuestPlayConfirmationForm.field_S = true;
               return true;
             }
-            MenuSelectionInput.field_h[0] = RankingResponseHandler.loadNamedRgbSprite("gravestone", -29553, "volcano", fl.field_f);
-            dl.field_d[0] = RankingResponseHandler.loadNamedRgbSprite("certificate_pattern", -29553, "volcano", fl.field_f);
-            DiskArchiveRequest.field_E = RankingResponseHandler.loadNamedRgbSprite("certificate_iron", -29553, "volcano", fl.field_f);
-            ArchiveRequest.field_y = RankingResponseHandler.loadNamedRgbSprite("certificate_silver", -29553, "volcano", fl.field_f);
-            sn.field_a = RankingResponseHandler.loadNamedRgbSprite("certificate_gold", -29553, "volcano", fl.field_f);
-            MidiPcmStream.field_ab = RankingResponseHandler.loadNamedRgbSprite("certificate_efluvium", -29553, "volcano", fl.field_f);
-            FillOilEditorTool.field_c = RankingResponseHandler.loadNamedRgbSprite("certificate_diamond", -29553, "volcano", fl.field_f);
-            MidiNoteMask.field_o[0][0] = RankingResponseHandler.loadNamedRgbSprite("certificate_topleft", -29553, "volcano", fl.field_f);
-            MidiNoteMask.field_o[0][1] = RankingResponseHandler.loadNamedRgbSprite("certificate_top", -29553, "volcano", fl.field_f);
-            MidiNoteMask.field_o[0][2] = RankingResponseHandler.loadNamedRgbSprite("certificate_topright", -29553, "volcano", fl.field_f);
-            MidiNoteMask.field_o[0][3] = RankingResponseHandler.loadNamedRgbSprite("certificate_left", -29553, "volcano", fl.field_f);
-            MidiNoteMask.field_o[0][4] = RankingResponseHandler.loadNamedRgbSprite("certificate_centre", -29553, "volcano", fl.field_f);
-            MidiNoteMask.field_o[0][5] = RankingResponseHandler.loadNamedRgbSprite("certificate_right", -29553, "volcano", fl.field_f);
-            MidiNoteMask.field_o[0][6] = RankingResponseHandler.loadNamedRgbSprite("certificate_bottomleft", -29553, "volcano", fl.field_f);
-            MidiNoteMask.field_o[0][7] = RankingResponseHandler.loadNamedRgbSprite("certificate_bottom", -29553, "volcano", fl.field_f);
-            MidiNoteMask.field_o[0][8] = RankingResponseHandler.loadNamedRgbSprite("certificate_bottomright", -29553, "volcano", fl.field_f);
+            MenuSelectionInput.field_h[0] = RankingResponseHandler.loadNamedRgbSprite("gravestone", -29553, "volcano", MarkerSliderRenderer.field_f);
+            dl.field_d[0] = RankingResponseHandler.loadNamedRgbSprite("certificate_pattern", -29553, "volcano", MarkerSliderRenderer.field_f);
+            DiskArchiveRequest.field_E = RankingResponseHandler.loadNamedRgbSprite("certificate_iron", -29553, "volcano", MarkerSliderRenderer.field_f);
+            ArchiveRequest.field_y = RankingResponseHandler.loadNamedRgbSprite("certificate_silver", -29553, "volcano", MarkerSliderRenderer.field_f);
+            sn.field_a = RankingResponseHandler.loadNamedRgbSprite("certificate_gold", -29553, "volcano", MarkerSliderRenderer.field_f);
+            MidiPcmStream.field_ab = RankingResponseHandler.loadNamedRgbSprite("certificate_efluvium", -29553, "volcano", MarkerSliderRenderer.field_f);
+            FillOilEditorTool.field_c = RankingResponseHandler.loadNamedRgbSprite("certificate_diamond", -29553, "volcano", MarkerSliderRenderer.field_f);
+            MidiNoteMask.field_o[0][0] = RankingResponseHandler.loadNamedRgbSprite("certificate_topleft", -29553, "volcano", MarkerSliderRenderer.field_f);
+            MidiNoteMask.field_o[0][1] = RankingResponseHandler.loadNamedRgbSprite("certificate_top", -29553, "volcano", MarkerSliderRenderer.field_f);
+            MidiNoteMask.field_o[0][2] = RankingResponseHandler.loadNamedRgbSprite("certificate_topright", -29553, "volcano", MarkerSliderRenderer.field_f);
+            MidiNoteMask.field_o[0][3] = RankingResponseHandler.loadNamedRgbSprite("certificate_left", -29553, "volcano", MarkerSliderRenderer.field_f);
+            MidiNoteMask.field_o[0][4] = RankingResponseHandler.loadNamedRgbSprite("certificate_centre", -29553, "volcano", MarkerSliderRenderer.field_f);
+            MidiNoteMask.field_o[0][5] = RankingResponseHandler.loadNamedRgbSprite("certificate_right", -29553, "volcano", MarkerSliderRenderer.field_f);
+            MidiNoteMask.field_o[0][6] = RankingResponseHandler.loadNamedRgbSprite("certificate_bottomleft", -29553, "volcano", MarkerSliderRenderer.field_f);
+            MidiNoteMask.field_o[0][7] = RankingResponseHandler.loadNamedRgbSprite("certificate_bottom", -29553, "volcano", MarkerSliderRenderer.field_f);
+            MidiNoteMask.field_o[0][8] = RankingResponseHandler.loadNamedRgbSprite("certificate_bottomright", -29553, "volcano", MarkerSliderRenderer.field_f);
             return false;
           }
           return false;
@@ -6172,13 +6172,13 @@ public final class MinerDisturbance extends NetworkGameClient {
                 ge.field_e.tryLoadAllGroups(-1)) {
                 if (ig.field_c.ensureIndexLoaded((byte) 108) &&
                   ig.field_c.tryLoadAllGroups(-1)) {
-                  if (fl.field_f.ensureIndexLoaded((byte) 84) &&
-                    fl.field_f.tryLoadGroupByName(false, "")) {
-                    if (fl.field_f.ensureIndexLoaded((byte) 96) &&
-                      fl.field_f.tryLoadGroupByName(false, "shop")) {
-                      if (0 >= PlaceMythEditorTool.field_a && (!fl.field_f.ensureIndexLoaded((byte) 86) ||
-                        !fl.field_f.tryLoadGroupByName(false, "membersexpansion"))) {
-                        LoadingStatusDisplay.setStartupProgress(true, u.formatArchiveGroupLoadingProgress(ShowMinerAndLightAction.field_c, fl.field_f, ul.field_d, -7157, "membersexpansion"), 29.0f);
+                  if (MarkerSliderRenderer.field_f.ensureIndexLoaded((byte) 84) &&
+                    MarkerSliderRenderer.field_f.tryLoadGroupByName(false, "")) {
+                    if (MarkerSliderRenderer.field_f.ensureIndexLoaded((byte) 96) &&
+                      MarkerSliderRenderer.field_f.tryLoadGroupByName(false, "shop")) {
+                      if (0 >= PlaceMythEditorTool.field_a && (!MarkerSliderRenderer.field_f.ensureIndexLoaded((byte) 86) ||
+                        !MarkerSliderRenderer.field_f.tryLoadGroupByName(false, "membersexpansion"))) {
+                        LoadingStatusDisplay.setStartupProgress(true, u.formatArchiveGroupLoadingProgress(ShowMinerAndLightAction.field_c, MarkerSliderRenderer.field_f, ul.field_d, -7157, "membersexpansion"), 29.0f);
                         return;
                       }
                       if (MarkerSlider.field_L.ensureIndexLoaded((byte) 108) &&
@@ -6197,13 +6197,13 @@ public final class MinerDisturbance extends NetworkGameClient {
                             ResizableModalDialog.p(4462);
                             LoadingStatusDisplay.setStartupProgress(true, AccountRegistrationPanel.field_S, 60.0f);
                             this.renderClientFrame(false);
-                            RegistrationAgreementPane.a(NameSuggestionsPanel.field_Q, DisplaySupport.field_g, ge.field_e, true, ig.field_c);
+                            RegistrationAgreementPane.loadMineMusicTracks(NameSuggestionsPanel.field_Q, DisplaySupport.field_g, ge.field_e, true, ig.field_c);
                             ig.field_c = null;
                             DisplaySupport.field_g = null;
                             ge.field_e = null;
                             NameSuggestionsPanel.field_Q = null;
                             ResizableModalDialog.p(4462);
-                            LoadingStatusDisplay.setStartupProgress(true, qg.field_e, 75.0f);
+                            LoadingStatusDisplay.setStartupProgress(true, DialWidgetRenderer.field_e, 75.0f);
                             this.renderClientFrame(false);
                             this.loadCommonMineAssets(-33);
                             NetworkGameClient.field_q = null;
@@ -6239,11 +6239,11 @@ public final class MinerDisturbance extends NetworkGameClient {
                             }
                             this.initializeMineEditorTools((byte) 101);
                             MembershipExpansionPanel.initializeLocalHintHistory((byte) 48);
-                            if (!kj.a(false)) {
-                              sn.field_b[1] = gk.getOrRequestHighscoreRows(3, 1, 7, -65, 10);
-                              sn.field_b[0] = gk.getOrRequestHighscoreRows(3, 1, 6, -12, 10);
+                            if (!IncomingGamePacketState.isGuestSession(false)) {
+                              sn.field_b[1] = GradientBorderTextRenderer.getOrRequestHighscoreRows(3, 1, 7, -65, 10);
+                              sn.field_b[0] = GradientBorderTextRenderer.getOrRequestHighscoreRows(3, 1, 6, -12, 10);
                               ArchiveLoadProgress.field_f = fn.requestSavedData(0, 6);
-                              FullscreenNoticeType.field_d = gk.requestAchievementFlags(4, 1);
+                              FullscreenNoticeType.field_d = GradientBorderTextRenderer.requestAchievementFlags(4, 1);
                             }
                             return;
                           }
@@ -6256,10 +6256,10 @@ public final class MinerDisturbance extends NetworkGameClient {
                       LoadingStatusDisplay.setStartupProgress(true, u.formatArchiveGroupLoadingProgress(mb.field_a, MarkerSlider.field_L, GameCanvas.field_a, -7157, ""), 30.0f);
                       return;
                     }
-                    LoadingStatusDisplay.setStartupProgress(true, u.formatArchiveGroupLoadingProgress(ShowMinerAndLightAction.field_c, fl.field_f, ul.field_d, -7157, "shop"), 26.0f);
+                    LoadingStatusDisplay.setStartupProgress(true, u.formatArchiveGroupLoadingProgress(ShowMinerAndLightAction.field_c, MarkerSliderRenderer.field_f, ul.field_d, -7157, "shop"), 26.0f);
                     return;
                   }
-                  LoadingStatusDisplay.setStartupProgress(true, u.formatArchiveGroupLoadingProgress(ShowMinerAndLightAction.field_c, fl.field_f, ul.field_d, -7157, ""), 20.0f);
+                  LoadingStatusDisplay.setStartupProgress(true, u.formatArchiveGroupLoadingProgress(ShowMinerAndLightAction.field_c, MarkerSliderRenderer.field_f, ul.field_d, -7157, ""), 20.0f);
                   return;
                 }
                 LoadingStatusDisplay.setStartupProgress(true, u.formatArchiveGroupLoadingProgress(MineSplashSound.field_c, ig.field_c, ValidationStatusWidget.field_X, -7157, ""), 16.0f);
@@ -6348,7 +6348,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           ArchiveNetworkClient.field_h = -1;
           LoginPanel.field_I = 0;
           IntrusiveNode.field_a = 0;
-          eb.field_e = 0;
+          ClientStartupSupport.field_e = 0;
           BufferedRandomAccessFile.field_h = 0;
           LoginCredentials.field_c = false;
           field_J = -1;
@@ -6357,7 +6357,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           WidgetTheme.field_q = 0;
           PlaceIronOreEditorTool.field_d = 0;
           DiskCacheWorker.field_g[5] = 0;
-          eb.field_b = 0;
+          ClientStartupSupport.field_b = 0;
           DiskCacheWorker.field_g[3] = 0;
           DiskCacheWorker.field_g[1] = 0;
           DiskCacheWorker.field_g[4] = 0;
@@ -6383,7 +6383,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               hf.field_t = 4;
               NanoFrameTimer.field_g = 0;
               NanoFrameTimer.field_k = 16;
-              kj.field_d = 0;
+              IncomingGamePacketState.field_d = 0;
               this.field_Y = false;
               IsaacRandom.field_i = 0;
               PlaceSnowEditorTool.field_d = 0;
@@ -6438,7 +6438,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           if (kf.field_d != null &&
             kf.field_d.field_b) {
             MusicPatchEnvelope.leaveFullscreenAndRestoreCanvasFocus((byte) -122);
-            h.a(4);
+            ClientTextAndRasterSupport.showNoticeIfVisible(4);
           }
           if (!PlaceBouldersEditorTool.b((byte) -61)) {
             boolean decompiledFrameRemainder1 = true;
@@ -6451,7 +6451,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                 this.loadVolcanoAssets(127) &&
                 this.loadSupervolcanoAssets((byte) 80) &&
                 wd.field_f) {
-                fl.field_f = null;
+                MarkerSliderRenderer.field_f = null;
                 ah.field_i = true;
               }
               c.a((byte) -98);
@@ -6465,12 +6465,12 @@ public final class MinerDisturbance extends NetworkGameClient {
                     MusicPatch.a(true)) {
                     if (MineHintPopup.field_v != 4 ||
                       !EmailLoginCredentials.isClientNoticeVisible(63)) {
-                      AccountServiceResult.a(true);
+                      AccountServiceResult.beginGuestUpgradeLogin(true);
                       if (var4 != 0) {
-                        FullscreenNoticeType.a(-14475);
+                        FullscreenNoticeType.beginGuestUpgradeWithExistingAccount(-14475);
                       }
                     } else {
-                      FullscreenNoticeType.a(-14475);
+                      FullscreenNoticeType.beginGuestUpgradeWithExistingAccount(-14475);
                     }
                     PlaceSilverOreEditorTool.field_f = true;
                     ge.field_c = false;
@@ -6491,7 +6491,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                         if (StatefulWidgetRenderer.field_u > 50) {
                           StatefulWidgetRenderer.field_u = 50;
                         }
-                        var3 = dl.b(-123);
+                        var3 = dl.handleClientNoticeInput(-123);
                         switch (var3) {
                           case 4:
                             MineHintPopup.field_v = 4;
@@ -6530,7 +6530,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                             continue;
                           }
                         } else {
-                          if (kj.a(false)) {
+                          if (IncomingGamePacketState.isGuestSession(false)) {
                             SingleChildWidgetContainer.a(false, -105, EmailAvailabilityQuery.field_b);
                             if (var4 == 0) {
                               break scanLoop1;
@@ -6587,13 +6587,13 @@ public final class MinerDisturbance extends NetworkGameClient {
               }
             }
             while (true) {
-              if (im.a(ge.field_g, 0)) {
+              if (GamePacketInput.pollIncomingGamePacket(ge.field_g, 0)) {
                 this.dispatchCommonPacket(22);
                 if (var4 == 0) {
                   continue;
                 }
               } else {
-                ArchiveSourceManager.a((byte) -69, 0);
+                ArchiveSourceManager.flushOutgoingPackets((byte) -69, 0);
               }
               break;
             }
@@ -6602,7 +6602,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             }
             var3 = this.reconnectAndResendRequests((byte) -119);
             if (var3 == 2) {
-              eb.a((byte) -106);
+              ClientStartupSupport.enterInteractiveLoginStage((byte) -106);
             }
             if (var4 == 0) {
               return;
@@ -6740,7 +6740,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               this.submitScoreAndResetMine(-46);
               ResourceArchive.playMusicTrack(-6358, ph.field_a);
               DialogMessagePane.f((byte) 81);
-              if (!kj.a(false)) {
+              if (!IncomingGamePacketState.isGuestSession(false)) {
                 if (ig.a(-20144)) {
                   SingleChildWidgetContainer.a(true, -126, 5);
                   decompiledFrameRemainder0 = (var10 != 0);
@@ -6834,8 +6834,8 @@ public final class MinerDisturbance extends NetworkGameClient {
                 WhirlpoolHasher.field_f = true;
               }
               if (ConfirmedEmailAvailabilityValidator.field_i.equalsIgnoreCase("watrbmb")) {
-                stackIn_213_0 = !(dg.field_b);
-                dg.field_b = stackIn_213_0;
+                stackIn_213_0 = !(InteractiveLoginLauncher.field_b);
+                InteractiveLoginLauncher.field_b = stackIn_213_0;
                 WhirlpoolHasher.field_f = true;
               }
               if (ConfirmedEmailAvailabilityValidator.field_i.equalsIgnoreCase("fartbmb")) {
@@ -6938,7 +6938,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                 this.submitScoreAndResetMine(-46);
                 ResourceArchive.playMusicTrack(-6358, ph.field_a);
                 DialogMessagePane.f((byte) 81);
-                if (!kj.a(false)) {
+                if (!IncomingGamePacketState.isGuestSession(false)) {
                   SingleChildWidgetContainer.a(false, -107, 2);
                   MembershipExpansionPanel.initializeExpansionMenuSelection(AchievementPopupEntry.field_o, (byte) -106);
                   if (!(!ig.a(-20144))) {
@@ -6994,7 +6994,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               } else {
                 PlaceRockEditorTool.field_f = 11;
               }
-              kj.field_d = 0;
+              IncomingGamePacketState.field_d = 0;
             }
             if (2 <= AgeValidator.field_j) {
               if (d.field_b &&
@@ -7002,7 +7002,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                 KeyboardInputHandler.field_c <= 0 &&
                 ValidatedTextField.field_V) {
                 KeyboardInputHandler.field_c = 25;
-                if (dg.field_b) {
+                if (InteractiveLoginLauncher.field_b) {
                   MarkerSlider.playMineSound(17, -126);
                   SocketArchiveNetworkClient.field_p[EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 78)] = new MineEntity(NanoFrameTimer.field_k, hf.field_t, 15);
                 }
@@ -7059,13 +7059,13 @@ public final class MinerDisturbance extends NetworkGameClient {
             if (lj.field_t == 84) {
               this.field_K = WeightedLruCache.acknowledgeActiveMineHint(27);
               if (!ValidatedTextField.field_V &&
-                fl.field_d &&
+                MarkerSliderRenderer.field_d &&
                 il.e(-31391)) {
                 this.field_O = false;
                 this.submitScoreAndResetMine(-46);
                 ResourceArchive.playMusicTrack(-6358, ph.field_a);
                 DialogMessagePane.f((byte) 81);
-                if (kj.a(false)) {
+                if (IncomingGamePacketState.isGuestSession(false)) {
                   SingleChildWidgetContainer.a(false, -125, 6);
                 } else {
                   SingleChildWidgetContainer.a(false, -107, 2);

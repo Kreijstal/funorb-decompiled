@@ -78,8 +78,8 @@ final class AlternateEncodedNameLoginCredentials extends EncodedNameLoginCredent
           if (mj.field_o != null) {
             mj.field_o.dispose();
           }
-          if (null != im.field_b) {
-            im.field_b.dispose();
+          if (null != GamePacketInput.field_b) {
+            GamePacketInput.field_b.dispose();
           }
           return;
         }
@@ -87,8 +87,8 @@ final class AlternateEncodedNameLoginCredentials extends EncodedNameLoginCredent
         if (mj.field_o != null) {
           mj.field_o.dispose();
         }
-        if (null != im.field_b) {
-          im.field_b.dispose();
+        if (null != GamePacketInput.field_b) {
+          GamePacketInput.field_b.dispose();
         }
     }
 

@@ -35,8 +35,8 @@ final class IntHashTable {
         try {
           ClearFluidEditorTool.field_b = false;
           TintedButtonRenderer.field_C = false;
-          if (null != sj.field_h &&
-            sj.field_h.field_K) {
+          if (null != LoginMethodPreference.field_h &&
+            LoginMethodPreference.field_h.field_K) {
             if (param2 == 8) {
               if (MusicPatchPcmStream.field_B) {
                 param1 = PlaceMythEditorTool.field_d;
@@ -58,7 +58,7 @@ final class IntHashTable {
               if (StrongCacheValueEntry.field_F) {
                 param1 = MatchingFieldValidator.field_j;
               }
-              sj.field_h.showResult(param1, param2, (byte) -115);
+              LoginMethodPreference.field_h.showResult(param1, param2, (byte) -115);
             }
             if (256 != param2 &&
               param2 != 10 &&

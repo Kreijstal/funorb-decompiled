@@ -157,7 +157,7 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void flushOutgoingPackets(byte param0, int param1) {
         try {
           IOException iOException = null;
           int var2 = 0;
@@ -166,17 +166,17 @@ final class ArchiveSourceManager {
             SoftwareMesh.field_c == GuestPlayConfirmationForm.field_Q)) {
             var2 = -19 % ((-8 - param0) / 45);
             if (sn.field_c.position == 0 &&
-              10000L + SpriteFrameLoader.field_d < sf.correctedCurrentTimeMillis((byte) 116)) {
+              10000L + SpriteFrameLoader.field_d < MonotonicClientClock.correctedCurrentTimeMillis((byte) 116)) {
               sn.field_c.writeCipheredByte((byte) -69, param1);
             }
             if (sn.field_c.position > 0) {
               try {
                 AwtRasterBuffer.field_i.queueWrite((byte) 124, sn.field_c.payload, sn.field_c.position, 0);
-                SpriteFrameLoader.field_d = sf.correctedCurrentTimeMillis((byte) 115);
+                SpriteFrameLoader.field_d = MonotonicClientClock.correctedCurrentTimeMillis((byte) 115);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                si.a(-95);
+                ClientConnectionSupport.closeGameConnection(-95);
               }
               sn.field_c.position = 0;
             }

@@ -74,7 +74,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (PcmOutputWorker.field_h == this &&
             !RichTextWidget.field_J) {
-            IsaacRandom.field_k = sf.correctedCurrentTimeMillis((byte) 124);
+            IsaacRandom.field_k = MonotonicClientClock.correctedCurrentTimeMillis((byte) 124);
             MineEntity.sleepMillis(5000L, -10309);
             IndexedSpriteState.field_g = null;
             this.shutdownApplet(true, false);
@@ -100,9 +100,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         Throwable decompiledCaughtException = null;
         Object var6 = null;
         try {
-          var2_long = sf.correctedCurrentTimeMillis((byte) 100);
-          var4 = si.field_f[PlaceIceEditorTool.field_e];
-          si.field_f[PlaceIceEditorTool.field_e] = var2_long;
+          var2_long = MonotonicClientClock.correctedCurrentTimeMillis((byte) 100);
+          var4 = ClientConnectionSupport.field_f[PlaceIceEditorTool.field_e];
+          ClientConnectionSupport.field_f[PlaceIceEditorTool.field_e] = var2_long;
           PlaceIceEditorTool.field_e = 31 & 1 + PlaceIceEditorTool.field_e;
           if (var4 != 0L &&
             var2_long > var4) {
@@ -167,7 +167,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             !RichTextWidget.field_J) {
             FullscreenStatusDialog.field_cb = true;
             if (dh.field_e &&
-              -DisplaySupport.field_e + sf.correctedCurrentTimeMillis((byte) 113) > 1000L) {
+              -DisplaySupport.field_e + MonotonicClientClock.correctedCurrentTimeMillis((byte) 113) > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
                 if (var2.width < TextLayout.field_h) {
@@ -361,11 +361,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.recreateGameCanvas(-10);
                 ResourceArchive.field_e = CanvasSupport.createComponentRasterBuffer((byte) -98, RasterTargetSnapshot.field_x, (java.awt.Component) ((Object) ef.field_c), MineMenuPage.field_a);
                 this.initializeClient(47);
-                eb.field_d = AccountRegistrationPanel.f((byte) -2);
+                ClientStartupSupport.field_d = AccountRegistrationPanel.f((byte) -2);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (IsaacRandom.field_k != 0L) {
-                    stackIn_101_0 = compareLongs(IsaacRandom.field_k, sf.correctedCurrentTimeMillis((byte) -74));
+                    stackIn_101_0 = compareLongs(IsaacRandom.field_k, MonotonicClientClock.correctedCurrentTimeMillis((byte) -74));
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_101_0 <= 0)) {
@@ -373,7 +373,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    ig.field_b = eb.field_d.waitAndCountTicks(PlaceRockEditorTool.field_c, -114);
+                    ig.field_b = ClientStartupSupport.field_d.waitAndCountTicks(PlaceRockEditorTool.field_c, -114);
                     stackIn_101_0 = 0;
                   }
                   var3 = stackIn_101_0;
@@ -502,7 +502,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (param0 != -23036) {
             return;
           }
-          var2_long = sf.correctedCurrentTimeMillis((byte) -26);
+          var2_long = MonotonicClientClock.correctedCurrentTimeMillis((byte) -26);
           var4 = fb.field_e[wb.field_p];
           fb.field_e[wb.field_p] = var2_long;
           wb.field_p = wb.field_p + 1 & 31;
@@ -671,7 +671,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ContactListEntry.field_rb = true;
           FullscreenStatusDialog.field_cb = true;
           fa.field_a = false;
-          DisplaySupport.field_e = sf.correctedCurrentTimeMillis((byte) 113);
+          DisplaySupport.field_e = MonotonicClientClock.correctedCurrentTimeMillis((byte) 113);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -698,7 +698,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           return;
         }
         try {
-          IsaacRandom.field_k = sf.correctedCurrentTimeMillis((byte) -2) + 4000L;
+          IsaacRandom.field_k = MonotonicClientClock.correctedCurrentTimeMillis((byte) -2) + 4000L;
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "m.stop()");
         }

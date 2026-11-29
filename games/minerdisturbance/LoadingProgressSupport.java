@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mn extends gk {
+final class LoadingProgressSupport extends GradientBorderTextRenderer {
     static Sprite field_t;
     static int field_x;
     static String[] field_w;
     static String[] field_u;
     static String field_v;
 
-    private mn(BitmapFont param0, int param1) {
+    private LoadingProgressSupport(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 
@@ -38,11 +38,11 @@ final class mn extends gk {
         }
     }
 
-    mn(int param0) {
+    LoadingProgressSupport(int param0) {
         this(FinishEditingAction.field_d, param0);
     }
 
-    final static void a(byte param0, float param1, boolean param2, String param3) {
+    final static void updateLoadingProgressDialog(byte param0, float param1, boolean param2, String param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -59,7 +59,7 @@ final class mn extends gk {
           if (param0 == -63) {
             return;
           }
-          mn.d(122);
+          LoadingProgressSupport.d(122);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -84,7 +84,7 @@ final class mn extends gk {
           return;
         }
         String var2 = (String) null;
-        mn.a((byte) 86, 0.39803603291511536f, true, (String) null);
+        LoadingProgressSupport.updateLoadingProgressDialog((byte) 86, 0.39803603291511536f, true, (String) null);
         field_t = null;
     }
 

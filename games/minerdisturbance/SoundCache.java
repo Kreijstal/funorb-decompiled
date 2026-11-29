@@ -254,7 +254,7 @@ final class SoundCache {
     final static void a(boolean param0) {
         try {
           AccountRequestState.field_b = false;
-          kj.field_a.readUnsignedByte((byte) -54);
+          IncomingGamePacketState.field_a.readUnsignedByte((byte) -54);
           if (!param0) {
             SoundCache.bucketVisibleMeshFacesByDepth(true, 81, 23, (SoftwareMesh) null, -39);
           }

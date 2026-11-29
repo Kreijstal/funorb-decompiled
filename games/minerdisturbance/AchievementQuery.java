@@ -27,7 +27,7 @@ final class AchievementQuery extends IntrusiveNode {
           if (param0 != -15003) {
             field_n = -89;
           }
-          var13 = kj.field_a;
+          var13 = IncomingGamePacketState.field_a;
           var2 = var13.readUnsignedByte((byte) -54);
           if (0 == var2) {
             var10 = WeightedLruCache.createAchievementBitTable(0);
@@ -41,7 +41,7 @@ final class AchievementQuery extends IntrusiveNode {
             }
             var12 = (AchievementQuery) (StatefulWidgetRenderer.field_v.beginForward(110));
             if (var12 == null) {
-              si.a(param0 + 14967);
+              ClientConnectionSupport.closeGameConnection(param0 + 14967);
               return;
             }
             var12.field_p = var3;
@@ -52,7 +52,7 @@ final class AchievementQuery extends IntrusiveNode {
           if (var2 == 1) {
             var11 = (AchievementSubmission) (MineEditorShortcut.field_v.beginForward(101));
             if (var11 == null) {
-              si.a(param0 + 14908);
+              ClientConnectionSupport.closeGameConnection(param0 + 14908);
               return;
             }
             var11.unlink(param0 + 15037);
@@ -60,12 +60,12 @@ final class AchievementQuery extends IntrusiveNode {
           }
           if (var2 != 2) {
             MidiPcmStream.a((Throwable) null, param0 ^ -15004, "A1: " + ArchiveLoadRequirement.a((byte) 116));
-            si.a(-110);
+            ClientConnectionSupport.closeGameConnection(-110);
             return;
           }
           var14 = (AchievementQuery) (StatefulWidgetRenderer.field_v.beginForward(64));
           if (var14 == null) {
-            si.a(-79);
+            ClientConnectionSupport.closeGameConnection(-79);
             return;
           }
           var14.field_p = WeightedLruCache.createAchievementBitTable(param0 + 15003);

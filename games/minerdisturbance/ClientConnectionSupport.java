@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class si {
+final class ClientConnectionSupport {
     static long[] field_f;
     static String field_c;
     static RawPcmStream[] field_b;
@@ -9,12 +9,12 @@ final class si {
     static String field_e;
     static boolean field_a;
 
-    final static void a(int param0) {
+    final static void closeGameConnection(int param0) {
         if (null != AwtRasterBuffer.field_i) {
           AwtRasterBuffer.field_i.close(127);
           AwtRasterBuffer.field_i = null;
           if (param0 >= -23) {
-            si.a((byte) -22);
+            ClientConnectionSupport.pollArchiveNetwork((byte) -22);
             return;
           }
           return;
@@ -22,21 +22,21 @@ final class si {
         if (param0 < -23) {
           return;
         }
-        si.a((byte) -22);
+        ClientConnectionSupport.pollArchiveNetwork((byte) -22);
     }
 
-    final static int a(byte param0) {
+    final static int pollArchiveNetwork(byte param0) {
         if (param0 >= -28) {
           field_d = 17;
           ValidatedTextField.field_U.pollArchiveSources(0);
           if (!CenterCameraOnMinerAction.field_c.pollNetwork((byte) -53)) {
-            return fn.b(true);
+            return fn.pollArchiveConnection(true);
           }
           return 0;
         }
         ValidatedTextField.field_U.pollArchiveSources(0);
         if (!CenterCameraOnMinerAction.field_c.pollNetwork((byte) -53)) {
-          return fn.b(true);
+          return fn.pollArchiveConnection(true);
         }
         return 0;
     }
@@ -60,7 +60,7 @@ final class si {
         try {
           SingleChildWidgetContainer.a(0, AccountRequestState.field_g, fb.field_c, -125, true, he.field_e, param0);
           if (param1 != -14391) {
-            si.a(-79);
+            ClientConnectionSupport.closeGameConnection(-79);
           }
           for (var2_int = 0; fb.field_c > var2_int; var2_int++) {
             BoundedRandomAccessFile.field_a[param0 + var2_int] = var2_int;

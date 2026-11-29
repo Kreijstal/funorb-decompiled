@@ -96,7 +96,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         if (param0 != 81) {
           return;
         }
-        fl.field_d = false;
+        MarkerSliderRenderer.field_d = false;
         el.field_c = false;
         PlaceEffluviumOreEditorTool.field_a = false;
     }

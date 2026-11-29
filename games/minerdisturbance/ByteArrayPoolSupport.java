@@ -74,11 +74,11 @@ final class ByteArrayPoolSupport {
             }
             return new byte[param1];
           }
-          if (qg.field_f > 0) {
-            fieldTemp$8 = qg.field_f - 1;
-            qg.field_f = qg.field_f - 1;
+          if (DialWidgetRenderer.field_f > 0) {
+            fieldTemp$8 = DialWidgetRenderer.field_f - 1;
+            DialWidgetRenderer.field_f = DialWidgetRenderer.field_f - 1;
             var2_ref_byte__ = MineHintPopup.field_u[fieldTemp$8];
-            MineHintPopup.field_u[qg.field_f] = null;
+            MineHintPopup.field_u[DialWidgetRenderer.field_f] = null;
             return var2_ref_byte__;
           }
           var2Lifetime3 = -83 % ((-16 - param0) / 34);
@@ -107,12 +107,12 @@ final class ByteArrayPoolSupport {
           }
           return new byte[param1];
         }
-        if (qh.field_e > 0) {
+        if (CheckboxWidgetRenderer.field_e > 0) {
           fieldTemp$24 = MouseWheelInput.field_e;
-          fieldTemp$25 = qh.field_e - 1;
-          qh.field_e = qh.field_e - 1;
+          fieldTemp$25 = CheckboxWidgetRenderer.field_e - 1;
+          CheckboxWidgetRenderer.field_e = CheckboxWidgetRenderer.field_e - 1;
           var2_ref_byte__Lifetime1 = fieldTemp$24[fieldTemp$25];
-          MouseWheelInput.field_e[qh.field_e] = null;
+          MouseWheelInput.field_e[CheckboxWidgetRenderer.field_e] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (param1 != 5000) {
@@ -142,11 +142,11 @@ final class ByteArrayPoolSupport {
           }
           return new byte[param1];
         }
-        if (qg.field_f > 0) {
-          fieldTemp$13 = qg.field_f - 1;
-          qg.field_f = qg.field_f - 1;
+        if (DialWidgetRenderer.field_f > 0) {
+          fieldTemp$13 = DialWidgetRenderer.field_f - 1;
+          DialWidgetRenderer.field_f = DialWidgetRenderer.field_f - 1;
           var2_ref_byte__Lifetime2 = MineHintPopup.field_u[fieldTemp$13];
-          MineHintPopup.field_u[qg.field_f] = null;
+          MineHintPopup.field_u[DialWidgetRenderer.field_f] = null;
           return var2_ref_byte__Lifetime2;
         }
         var2Lifetime2 = -83 % ((-16 - param0) / 34);

@@ -344,111 +344,111 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,0");
                 if (null != var2) {
-                  en.field_a[0] = FullscreenStatusDialog.a(var2, -123);
+                  AccountNameSuggestionSupport.field_a[0] = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,1");
                 if (null != var2) {
-                  en.field_a[1] = FullscreenStatusDialog.a(var2, -1);
+                  AccountNameSuggestionSupport.field_a[1] = FullscreenStatusDialog.a(var2, -1);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,2");
                 if (var2 != null) {
-                  en.field_a[2] = FullscreenStatusDialog.a(var2, 123);
+                  AccountNameSuggestionSupport.field_a[2] = FullscreenStatusDialog.a(var2, 123);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,3");
                 if (var2 != null) {
-                  en.field_a[3] = FullscreenStatusDialog.a(var2, 45);
+                  AccountNameSuggestionSupport.field_a[3] = FullscreenStatusDialog.a(var2, 45);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,4");
                 if (var2 != null) {
-                  en.field_a[4] = FullscreenStatusDialog.a(var2, 114);
+                  AccountNameSuggestionSupport.field_a[4] = FullscreenStatusDialog.a(var2, 114);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,5");
                 if (null != var2) {
-                  en.field_a[5] = FullscreenStatusDialog.a(var2, 72);
+                  AccountNameSuggestionSupport.field_a[5] = FullscreenStatusDialog.a(var2, 72);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,6");
                 if (var2 != null) {
-                  en.field_a[6] = FullscreenStatusDialog.a(var2, -128);
+                  AccountNameSuggestionSupport.field_a[6] = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,7");
                 if (var2 != null) {
-                  en.field_a[7] = FullscreenStatusDialog.a(var2, -123);
+                  AccountNameSuggestionSupport.field_a[7] = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,8");
                 if (null != var2) {
-                  en.field_a[8] = FullscreenStatusDialog.a(var2, 29);
+                  AccountNameSuggestionSupport.field_a[8] = FullscreenStatusDialog.a(var2, 29);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,9");
                 if (var2 != null) {
-                  en.field_a[9] = FullscreenStatusDialog.a(var2, 119);
+                  AccountNameSuggestionSupport.field_a[9] = FullscreenStatusDialog.a(var2, 119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,11");
                 if (null != var2) {
-                  en.field_a[11] = FullscreenStatusDialog.a(var2, 11);
+                  AccountNameSuggestionSupport.field_a[11] = FullscreenStatusDialog.a(var2, 11);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,12");
                 if (null != var2) {
-                  en.field_a[12] = FullscreenStatusDialog.a(var2, -126);
+                  AccountNameSuggestionSupport.field_a[12] = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,13");
                 if (null != var2) {
-                  en.field_a[13] = FullscreenStatusDialog.a(var2, -118);
+                  AccountNameSuggestionSupport.field_a[13] = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,14");
                 if (var2 != null) {
-                  en.field_a[14] = FullscreenStatusDialog.a(var2, 109);
+                  AccountNameSuggestionSupport.field_a[14] = FullscreenStatusDialog.a(var2, 109);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,15");
                 if (var2 != null) {
-                  en.field_a[15] = FullscreenStatusDialog.a(var2, -128);
+                  AccountNameSuggestionSupport.field_a[15] = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,16");
                 if (null != var2) {
-                  en.field_a[16] = FullscreenStatusDialog.a(var2, -118);
+                  AccountNameSuggestionSupport.field_a[16] = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,17");
                 if (null != var2) {
-                  en.field_a[17] = FullscreenStatusDialog.a(var2, 95);
+                  AccountNameSuggestionSupport.field_a[17] = FullscreenStatusDialog.a(var2, 95);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,18");
                 if (null != var2) {
-                  en.field_a[18] = FullscreenStatusDialog.a(var2, -126);
+                  AccountNameSuggestionSupport.field_a[18] = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,19");
                 if (var2 != null) {
-                  en.field_a[19] = FullscreenStatusDialog.a(var2, -119);
+                  AccountNameSuggestionSupport.field_a[19] = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,21");
                 if (null != var2) {
-                  en.field_a[21] = FullscreenStatusDialog.a(var2, 57);
+                  AccountNameSuggestionSupport.field_a[21] = FullscreenStatusDialog.a(var2, 57);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,24");
                 if (var2 != null) {
-                  en.field_a[24] = FullscreenStatusDialog.a(var2, -127);
+                  AccountNameSuggestionSupport.field_a[24] = FullscreenStatusDialog.a(var2, -127);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,25");
                 if (null != var2) {
-                  en.field_a[25] = FullscreenStatusDialog.a(var2, 67);
+                  AccountNameSuggestionSupport.field_a[25] = FullscreenStatusDialog.a(var2, 67);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,26");
                 if (var2 != null) {
-                  en.field_a[26] = FullscreenStatusDialog.a(var2, -127);
+                  AccountNameSuggestionSupport.field_a[26] = FullscreenStatusDialog.a(var2, -127);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,27");
                 if (var2 != null) {
-                  en.field_a[27] = FullscreenStatusDialog.a(var2, 97);
+                  AccountNameSuggestionSupport.field_a[27] = FullscreenStatusDialog.a(var2, 97);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,28");
                 if (null != var2) {
-                  en.field_a[28] = FullscreenStatusDialog.a(var2, 68);
+                  AccountNameSuggestionSupport.field_a[28] = FullscreenStatusDialog.a(var2, 68);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,31");
                 if (null != var2) {
-                  en.field_a[31] = FullscreenStatusDialog.a(var2, 95);
+                  AccountNameSuggestionSupport.field_a[31] = FullscreenStatusDialog.a(var2, 95);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievement_completion,33");
                 if (var2 != null) {
-                  en.field_a[33] = FullscreenStatusDialog.a(var2, -125);
+                  AccountNameSuggestionSupport.field_a[33] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "noAchievements");
                 if (var2 != null) {
@@ -731,7 +731,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingMhor");
                 if (null != var2) {
-                  qh.field_b = FullscreenStatusDialog.a(var2, 58);
+                  CheckboxWidgetRenderer.field_b = FullscreenStatusDialog.a(var2, 58);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingFrozen");
                 if (null != var2) {
@@ -1745,11 +1745,11 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopScanner,0");
                 if (null != var2) {
-                  mn.field_w[0] = FullscreenStatusDialog.a(var2, -119);
+                  LoadingProgressSupport.field_w[0] = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopScanner,1");
                 if (var2 != null) {
-                  mn.field_w[1] = FullscreenStatusDialog.a(var2, 101);
+                  LoadingProgressSupport.field_w[1] = FullscreenStatusDialog.a(var2, 101);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopCharge");
                 if (var2 != null) {
@@ -1781,7 +1781,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shop3X");
                 if (null != var2) {
-                  qh.field_d = FullscreenStatusDialog.a(var2, -128);
+                  CheckboxWidgetRenderer.field_d = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopMap,0");
                 if (var2 != null) {
@@ -1837,7 +1837,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "pleaselogin");
                 if (null != var2) {
-                  si.field_e = FullscreenStatusDialog.a(var2, -122);
+                  ClientConnectionSupport.field_e = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "times100");
                 if (var2 != null) {
@@ -1853,7 +1853,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "times750");
                 if (var2 != null) {
-                  fl.field_h = FullscreenStatusDialog.a(var2, -126);
+                  MarkerSliderRenderer.field_h = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "times1000");
                 if (var2 != null) {

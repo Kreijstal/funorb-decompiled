@@ -57,13 +57,13 @@ abstract class ArchiveRequest extends DualLinkNode {
         var8 = MinerDisturbance.field_ab;
         try {
           boolean decompiledFrameRemainder0 = true;
-          var9 = kj.field_a;
+          var9 = IncomingGamePacketState.field_a;
           var2 = var9.readUnsignedByte((byte) -54);
           var3 = var9.readUnsignedByte((byte) -54);
           if (var2 == 0) {
             var4 = (jb) (IterableNodeHashTable.field_a.beginForward(param0 ^ -62));
             if (var4 == null) {
-              si.a(-36);
+              ClientConnectionSupport.closeGameConnection(-36);
               return;
             }
             var5 = PlaceRockEditorTool.field_d - var9.position;
@@ -90,7 +90,7 @@ abstract class ArchiveRequest extends DualLinkNode {
                 break;
               }
               if (var5_ref_il == null) {
-                si.a(param0 ^ 117);
+                ClientConnectionSupport.closeGameConnection(param0 ^ 117);
                 return;
               }
               var5_ref_il.unlink(34);
@@ -98,7 +98,7 @@ abstract class ArchiveRequest extends DualLinkNode {
             }
             else {
               MidiPcmStream.a((Throwable) null, 1, "LR1: " + ArchiveLoadRequirement.a((byte) 55));
-              si.a(param0 ^ 1);
+              ClientConnectionSupport.closeGameConnection(param0 ^ 1);
             }
           }
           if (param0 == -67) {

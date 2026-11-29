@@ -25,14 +25,14 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         try {
           if (param2 != this.field_L) {
             if (param2 == this.field_I) {
-              UiWidget.e(param1 + 26307);
+              UiWidget.openAccountCreationForm(param1 + 26307);
             } else {
               if (param2 == this.field_N) {
                 km.a((byte) -63);
               }
             }
           } else {
-            fl.a((byte) -122);
+            MarkerSliderRenderer.resetLoginPanelText((byte) -122);
           }
           if (param1 != 6) {
             field_O = (boolean[]) null;
@@ -78,13 +78,13 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_I.field_y = (WidgetEventListener) (this);
         this.field_I.field_n = ha.field_f;
         this.field_N.field_y = (WidgetEventListener) (this);
-        this.field_N.field_n = si.field_c;
+        this.field_N.field_n = ClientConnectionSupport.field_c;
         this.addChild(-1, this.field_L);
         this.addChild(-1, this.field_I);
         this.addChild(-1, this.field_N);
     }
 
-    final static void a(int param0, String param1) {
+    final static void queueAppletPageNavigation(int param0, String param1) {
         try {
           ProxyAuthenticationRequiredException.field_b = param1;
           if (param0 != 5) {
@@ -131,7 +131,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         }
     }
 
-    final static void a(int param0, boolean param1, int param2) {
+    final static void showClientNotice(int param0, boolean param1, int param2) {
         int stackIn_23_0 = 0;
         int stackIn_26_0 = 0;
         String[] stackIn_33_0 = null;
@@ -361,7 +361,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               }
               stackIn_38_0[stackIn_38_1] = stackIn_41_2;
             }
-            AlternateEncodedNameLoginCredentials.field_o = sf.correctedCurrentTimeMillis((byte) -24);
+            AlternateEncodedNameLoginCredentials.field_o = MonotonicClientClock.correctedCurrentTimeMillis((byte) -24);
           }
           PlaceIceEditorTool.field_a.field_i = ResizableModalDialog.field_P.length;
           var3_intLifetime1 = 0;
@@ -392,7 +392,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               }
             }
           }
-          si.field_d = -(var3_intLifetime1 >> 1) + (PlaceRockEditorTool.field_e + var3_intLifetime1);
+          ClientConnectionSupport.field_d = -(var3_intLifetime1 >> 1) + (PlaceRockEditorTool.field_e + var3_intLifetime1);
           LoginCredentials.field_b = PlaceIceEditorTool.field_a.field_i * (sn.field_d + SpriteState.field_z << 1);
           MusicPatchNode.field_o = -(var3_intLifetime1 >> 1) + PlaceRockEditorTool.field_e;
           for (var4Lifetime2 = 0; var4Lifetime2 < MarkerSlider.field_K.length; var4Lifetime2++) {
@@ -429,7 +429,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (ti.field_M == 2) {
             PlaceIceEditorTool.field_a.initializeSelection(0, -1, -1, param1);
           } else {
-            PlaceIceEditorTool.field_a.initializeSelection(0, 0, sj.a(RasterTargetSnapshot.field_w, (byte) 126, NodeHashTableIterator.field_e), param1);
+            PlaceIceEditorTool.field_a.initializeSelection(0, 0, LoginMethodPreference.a(RasterTargetSnapshot.field_w, (byte) 126, NodeHashTableIterator.field_e), param1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -491,7 +491,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     final static void n(int param0) {
         MineMenuRenderSupport.field_e = oa.substituteIndexedPlaceholders((byte) -81, MineMenuRenderSupport.field_e, new String[]{"<br><shad=000001><%0></shad><br>"});
         fb.field_h = oa.substituteIndexedPlaceholders((byte) -72, fb.field_h, new String[]{"<br><shad=000001><%0></shad><br>"});
-        GameAppletShell.field_g[0] = mn.field_v;
+        GameAppletShell.field_g[0] = LoadingProgressSupport.field_v;
         GameAppletShell.field_g[3] = ArchiveRequest.field_u;
         GameAppletShell.field_g[1] = MusicPatch.field_w;
         GameAppletShell.field_g[6] = ModalDialog.field_M;

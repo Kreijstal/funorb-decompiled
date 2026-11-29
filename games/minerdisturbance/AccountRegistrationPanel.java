@@ -92,13 +92,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (param3 != 0) {
             if (param3 != 1) {
               if (param3 == 2) {
-                GuestPlayConfirmationForm.a(5, "conduct.ws");
+                GuestPlayConfirmationForm.queueAppletPageNavigation(5, "conduct.ws");
               }
             } else {
-              GuestPlayConfirmationForm.a(5, "privacy.ws");
+              GuestPlayConfirmationForm.queueAppletPageNavigation(5, "privacy.ws");
             }
           } else {
-            GuestPlayConfirmationForm.a(5, "terms.ws");
+            GuestPlayConfirmationForm.queueAppletPageNavigation(5, "terms.ws");
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -385,16 +385,16 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_K.field_E = false;
         this.field_K.field_A = (WidgetRenderer) ((Object) new TintedButtonRenderer());
         this.field_R.field_A = (WidgetRenderer) ((Object) new nc());
-        this.field_I.field_A = (WidgetRenderer) ((Object) new gk(10000536));
-        gk dupTemp$0 = new gk(10000536);
+        this.field_I.field_A = (WidgetRenderer) ((Object) new GradientBorderTextRenderer(10000536));
+        GradientBorderTextRenderer dupTemp$0 = new GradientBorderTextRenderer(10000536);
         this.field_M.field_A = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_P.field_A = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_Q.field_A = (WidgetRenderer) ((Object) new gk(10000536));
-        this.field_V.field_A = (WidgetRenderer) ((Object) new qh());
-        mn dupTemp$1 = new mn(10000536);
+        this.field_Q.field_A = (WidgetRenderer) ((Object) new GradientBorderTextRenderer(10000536));
+        this.field_V.field_A = (WidgetRenderer) ((Object) new CheckboxWidgetRenderer());
+        LoadingProgressSupport dupTemp$1 = new LoadingProgressSupport(10000536);
         this.field_O.field_A = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_J.field_A = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = oa.substituteIndexedPlaceholders((byte) -120, eb.field_g, new String[]{this.getLinkOpenMarkup((byte) 88), this.getLinkCloseMarkup(4979)});
+        String var2 = oa.substituteIndexedPlaceholders((byte) -120, ClientStartupSupport.field_g, new String[]{this.getLinkOpenMarkup((byte) 88), this.getLinkCloseMarkup(4979)});
         int var3 = 20;
         var3 = var3 + this.addLabeledField(170, var3, ChatHistoryEntry.field_i, this.field_P, -2791);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(20, MidiPcmStream.field_cb, "", this.field_M, var3, (byte) -116, 170));
@@ -454,7 +454,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var2 = Integer.parseInt(this.field_Q.field_s);
         } catch (NumberFormatException numberFormatException) {
         }
-        return AccountNameAvailabilityValidator.a(this.field_I.field_s, var2, this, this.field_V.field_H, param0 ^ 82, this.field_J.field_s, this.field_P.field_s);
+        return AccountNameAvailabilityValidator.beginAccountCreation(this.field_I.field_s, var2, this, this.field_V.field_H, param0 ^ 82, this.field_J.field_s, this.field_P.field_s);
     }
 
     final static void n(int param0) {
@@ -485,7 +485,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var1_int = lj.field_p;
           var2 = 0;
           if (ti.field_M == 2) {
-            var3_long = sf.correctedCurrentTimeMillis((byte) 121) - AlternateEncodedNameLoginCredentials.field_o;
+            var3_long = MonotonicClientClock.correctedCurrentTimeMillis((byte) 121) - AlternateEncodedNameLoginCredentials.field_o;
             var2 = (int)((10999L - var3_long) / 1000L);
             if (0 > var2) {
               var2 = 0;

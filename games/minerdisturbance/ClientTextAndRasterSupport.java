@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class h {
+final class ClientTextAndRasterSupport {
     static Sprite field_c;
     static int field_b;
     static int[] field_a;
@@ -60,7 +60,7 @@ final class h {
 
     public static void b(boolean param0) {
         if (!param0) {
-          h.a(true);
+          ClientTextAndRasterSupport.a(true);
         }
         field_a = null;
         field_c = null;
@@ -70,7 +70,7 @@ final class h {
     final static void a(boolean param0) {
         SoundCache.setAppletStartupMarker((byte) -112, RichTextLayout.getActiveApplet(-125));
         if (param0) {
-          h.b(true);
+          ClientTextAndRasterSupport.b(true);
         }
     }
 
@@ -270,11 +270,11 @@ final class h {
         }
     }
 
-    final static void a(int param0) {
+    final static void showNoticeIfVisible(int param0) {
         if (!EmailLoginCredentials.isClientNoticeVisible(param0 + 59)) {
           return;
         }
-        GuestPlayConfirmationForm.a(126, false, param0);
+        GuestPlayConfirmationForm.showClientNotice(126, false, param0);
     }
 
     final static void b(int param0) {
@@ -294,16 +294,16 @@ final class h {
         byte[] var12 = null;
         var6 = MinerDisturbance.field_ab;
         try {
-          var10 = kj.field_a;
+          var10 = IncomingGamePacketState.field_a;
           if (param0 <= 105) {
             var7 = (int[]) null;
-            h.rasterizeHalfBlendedFlatTriangle(66, 0, (int[]) null, -109, -10, 74, -76, 25, -33);
+            ClientTextAndRasterSupport.rasterizeHalfBlendedFlatTriangle(66, 0, (int[]) null, -109, -10, 74, -76, 25, -33);
           }
           var2 = var10.readUnsignedByte((byte) -54);
           if (0 == var2) {
             var9 = (SavedDataReadRequest) (MineHintAndSpriteState.field_b.beginForward(108));
             if (var9 == null) {
-              si.a(-37);
+              ClientConnectionSupport.closeGameConnection(-37);
               return;
             }
             var4 = var10.readUnsignedByte((byte) -54);
@@ -318,7 +318,7 @@ final class h {
             }
             var10.position = var10.position + 4;
             if (!var10.verifyCrc32(0)) {
-              si.a(-56);
+              ClientConnectionSupport.closeGameConnection(-56);
               return;
             }
             var9.field_t = (byte[]) (var5);
@@ -336,14 +336,14 @@ final class h {
                 break;
               }
               if (var4_ref_hf == null) {
-                si.a(-60);
+                ClientConnectionSupport.closeGameConnection(-60);
                 return;
               }
               var4_ref_hf.unlink(34);
               return;
             }
             MidiPcmStream.a((Throwable) null, 1, "A1: " + ArchiveLoadRequirement.a((byte) 118));
-            si.a(-56);
+            ClientConnectionSupport.closeGameConnection(-56);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

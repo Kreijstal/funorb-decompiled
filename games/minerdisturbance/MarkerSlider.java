@@ -264,13 +264,13 @@ final class MarkerSlider extends InteractiveWidget {
     }
 
     final static boolean isMineAchievementUnlocked(byte param0, int param1) {
-        if (sj.field_d == null) {
+        if (LoginMethodPreference.field_d == null) {
           return false;
         }
         if (param0 != 10) {
           return false;
         }
-        return DiskCacheWorker.isBitSet(param1, sj.field_d, -827843803);
+        return DiskCacheWorker.isBitSet(param1, LoginMethodPreference.field_d, -827843803);
     }
 
     final int getMarkerValue(int param0, boolean param1) {

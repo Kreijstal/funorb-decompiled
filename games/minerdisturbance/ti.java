@@ -23,7 +23,7 @@ final class ti extends InteractiveWidget {
         }
         var1.captureRasterState(SoftwareRasterizer.field_c, SoftwareRasterizer.field_a, SoftwareRasterizer.field_k, 0, SoftwareRasterizer.field_g, SoftwareRasterizer.field_e, SoftwareRasterizer.field_d, SoftwareRasterizer.field_f);
         int var2 = -89 % ((66 - param0) / 60);
-        eb.field_f.addLast((byte) 121, var1);
+        ClientStartupSupport.field_f.addLast((byte) 121, var1);
     }
 
     final static void setNoticeCenter(byte param0, int param1, int param2) {

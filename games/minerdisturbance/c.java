@@ -22,14 +22,14 @@ final class c {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int fieldTemp$2 = 0;
-        if (kj.a(false)) {
+        if (IncomingGamePacketState.isGuestSession(false)) {
           if (!InteractiveWidget.field_D &&
             null != FullscreenNoticeType.field_d &&
             FullscreenNoticeType.field_d.field_o) {
             PlaceDiamondOreEditorTool.field_c = FullscreenNoticeType.field_d.field_p;
-            sj.field_d = new int[PlaceDiamondOreEditorTool.field_c.length];
+            LoginMethodPreference.field_d = new int[PlaceDiamondOreEditorTool.field_c.length];
             MidiPcmStream.field_x = new int[PlaceDiamondOreEditorTool.field_c.length];
-            sj.field_d = PlaceDiamondOreEditorTool.a(-111, PlaceDiamondOreEditorTool.field_c, sj.field_d);
+            LoginMethodPreference.field_d = PlaceDiamondOreEditorTool.a(-111, PlaceDiamondOreEditorTool.field_c, LoginMethodPreference.field_d);
             MidiPcmStream.field_x = BufferedRandomAccessFile.a(8, MidiPcmStream.field_x, PlaceDiamondOreEditorTool.field_c);
             InteractiveWidget.field_D = true;
             AccountServiceResult.flushDeferredAchievementSubmissions(4);
@@ -48,18 +48,18 @@ final class c {
             ph.field_c = ph.field_c + 1;
             if (0 == (fieldTemp$14 & 3)) {
               if (0 <= ah.field_e &&
-                0 > qh.field_c) {
+                0 > CheckboxWidgetRenderer.field_c) {
                 return;
               }
-              qh.field_c = qh.field_c + 1;
+              CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
               if (ah.field_e < 0) {
                 if (ah.field_e < 0 &&
-                  qh.field_c == 5) {
-                  qh.field_c = 2;
+                  CheckboxWidgetRenderer.field_c == 5) {
+                  CheckboxWidgetRenderer.field_c = 2;
                 }
               } else {
-                if (10 == qh.field_c) {
-                  qh.field_c = -1;
+                if (10 == CheckboxWidgetRenderer.field_c) {
+                  CheckboxWidgetRenderer.field_c = -1;
                 }
               }
             }
@@ -75,18 +75,18 @@ final class c {
               ph.field_c = ph.field_c + 1;
               if (0 == (fieldTemp$11 & 3)) {
                 if (0 <= ah.field_e &&
-                  0 > qh.field_c) {
+                  0 > CheckboxWidgetRenderer.field_c) {
                   return;
                 }
-                qh.field_c = qh.field_c + 1;
+                CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
                 if (ah.field_e < 0) {
                   if (ah.field_e < 0 &&
-                    qh.field_c == 5) {
-                    qh.field_c = 2;
+                    CheckboxWidgetRenderer.field_c == 5) {
+                    CheckboxWidgetRenderer.field_c = 2;
                   }
                 } else {
-                  if (10 == qh.field_c) {
-                    qh.field_c = -1;
+                  if (10 == CheckboxWidgetRenderer.field_c) {
+                    CheckboxWidgetRenderer.field_c = -1;
                   }
                 }
               }
@@ -97,30 +97,30 @@ final class c {
           ph.field_c = ph.field_c + 1;
           if (0 == (fieldTemp$12 & 3)) {
             if (0 > ah.field_e) {
-              qh.field_c = qh.field_c + 1;
+              CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
               if (ah.field_e >= 0) {
-                if (10 != qh.field_c) {
+                if (10 != CheckboxWidgetRenderer.field_c) {
                   return;
                 }
-                qh.field_c = -1;
+                CheckboxWidgetRenderer.field_c = -1;
                 return;
               }
               if (ah.field_e < 0 &&
-                qh.field_c == 5) {
-                qh.field_c = 2;
+                CheckboxWidgetRenderer.field_c == 5) {
+                CheckboxWidgetRenderer.field_c = 2;
                 return;
               }
             } else {
-              if (0 <= qh.field_c) {
-                qh.field_c = qh.field_c + 1;
+              if (0 <= CheckboxWidgetRenderer.field_c) {
+                CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
                 if (ah.field_e < 0) {
                   if (ah.field_e < 0 &&
-                    qh.field_c == 5) {
-                    qh.field_c = 2;
+                    CheckboxWidgetRenderer.field_c == 5) {
+                    CheckboxWidgetRenderer.field_c = 2;
                   }
                 } else {
-                  if (10 == qh.field_c) {
-                    qh.field_c = -1;
+                  if (10 == CheckboxWidgetRenderer.field_c) {
+                    CheckboxWidgetRenderer.field_c = -1;
                   }
                 }
                 return;
@@ -130,7 +130,7 @@ final class c {
           return;
         }
         if (null == FullscreenNoticeType.field_d) {
-          FullscreenNoticeType.field_d = gk.requestAchievementFlags(4, 1);
+          FullscreenNoticeType.field_d = GradientBorderTextRenderer.requestAchievementFlags(4, 1);
         }
         if (InteractiveWidget.field_D) {
           if (param0 > -94) {
@@ -147,18 +147,18 @@ final class c {
             ph.field_c = ph.field_c + 1;
             if (0 == (fieldTemp$9 & 3)) {
               if (0 <= ah.field_e &&
-                0 > qh.field_c) {
+                0 > CheckboxWidgetRenderer.field_c) {
                 return;
               }
-              qh.field_c = qh.field_c + 1;
+              CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
               if (ah.field_e < 0) {
                 if (ah.field_e < 0 &&
-                  qh.field_c == 5) {
-                  qh.field_c = 2;
+                  CheckboxWidgetRenderer.field_c == 5) {
+                  CheckboxWidgetRenderer.field_c = 2;
                 }
               } else {
-                if (10 == qh.field_c) {
-                  qh.field_c = -1;
+                if (10 == CheckboxWidgetRenderer.field_c) {
+                  CheckboxWidgetRenderer.field_c = -1;
                 }
               }
             }
@@ -174,18 +174,18 @@ final class c {
               ph.field_c = ph.field_c + 1;
               if (0 == (fieldTemp$6 & 3)) {
                 if (0 <= ah.field_e &&
-                  0 > qh.field_c) {
+                  0 > CheckboxWidgetRenderer.field_c) {
                   return;
                 }
-                qh.field_c = qh.field_c + 1;
+                CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
                 if (ah.field_e < 0) {
                   if (ah.field_e < 0 &&
-                    qh.field_c == 5) {
-                    qh.field_c = 2;
+                    CheckboxWidgetRenderer.field_c == 5) {
+                    CheckboxWidgetRenderer.field_c = 2;
                   }
                 } else {
-                  if (10 == qh.field_c) {
-                    qh.field_c = -1;
+                  if (10 == CheckboxWidgetRenderer.field_c) {
+                    CheckboxWidgetRenderer.field_c = -1;
                   }
                 }
               }
@@ -198,33 +198,33 @@ final class c {
             return;
           }
           if (0 > ah.field_e) {
-            qh.field_c = qh.field_c + 1;
+            CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
             if (ah.field_e >= 0) {
-              if (10 != qh.field_c) {
+              if (10 != CheckboxWidgetRenderer.field_c) {
                 return;
               }
-              qh.field_c = -1;
+              CheckboxWidgetRenderer.field_c = -1;
               return;
             }
             if (ah.field_e < 0 &&
-              qh.field_c == 5) {
-              qh.field_c = 2;
+              CheckboxWidgetRenderer.field_c == 5) {
+              CheckboxWidgetRenderer.field_c = 2;
               return;
             }
             return;
           }
-          if (0 > qh.field_c) {
+          if (0 > CheckboxWidgetRenderer.field_c) {
             return;
           }
-          qh.field_c = qh.field_c + 1;
+          CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
           if (ah.field_e < 0) {
             if (ah.field_e < 0 &&
-              qh.field_c == 5) {
-              qh.field_c = 2;
+              CheckboxWidgetRenderer.field_c == 5) {
+              CheckboxWidgetRenderer.field_c = 2;
             }
           } else {
-            if (10 == qh.field_c) {
-              qh.field_c = -1;
+            if (10 == CheckboxWidgetRenderer.field_c) {
+              CheckboxWidgetRenderer.field_c = -1;
             }
           }
           return;
@@ -232,9 +232,9 @@ final class c {
         if (null != FullscreenNoticeType.field_d &&
           FullscreenNoticeType.field_d.field_o) {
           PlaceDiamondOreEditorTool.field_c = FullscreenNoticeType.field_d.field_p;
-          sj.field_d = new int[PlaceDiamondOreEditorTool.field_c.length];
+          LoginMethodPreference.field_d = new int[PlaceDiamondOreEditorTool.field_c.length];
           MidiPcmStream.field_x = new int[PlaceDiamondOreEditorTool.field_c.length];
-          sj.field_d = PlaceDiamondOreEditorTool.a(-111, PlaceDiamondOreEditorTool.field_c, sj.field_d);
+          LoginMethodPreference.field_d = PlaceDiamondOreEditorTool.a(-111, PlaceDiamondOreEditorTool.field_c, LoginMethodPreference.field_d);
           MidiPcmStream.field_x = BufferedRandomAccessFile.a(8, MidiPcmStream.field_x, PlaceDiamondOreEditorTool.field_c);
           InteractiveWidget.field_D = true;
           AccountServiceResult.flushDeferredAchievementSubmissions(4);
@@ -253,18 +253,18 @@ final class c {
           ph.field_c = ph.field_c + 1;
           if (0 == (fieldTemp$4 & 3)) {
             if (0 <= ah.field_e &&
-              0 > qh.field_c) {
+              0 > CheckboxWidgetRenderer.field_c) {
               return;
             }
-            qh.field_c = qh.field_c + 1;
+            CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
             if (ah.field_e < 0) {
               if (ah.field_e < 0 &&
-                qh.field_c == 5) {
-                qh.field_c = 2;
+                CheckboxWidgetRenderer.field_c == 5) {
+                CheckboxWidgetRenderer.field_c = 2;
               }
             } else {
-              if (10 == qh.field_c) {
-                qh.field_c = -1;
+              if (10 == CheckboxWidgetRenderer.field_c) {
+                CheckboxWidgetRenderer.field_c = -1;
               }
             }
           }
@@ -280,20 +280,20 @@ final class c {
             ph.field_c = ph.field_c + 1;
             if (0 == (fieldTemp$1 & 3)) {
               if (0 <= ah.field_e &&
-                0 > qh.field_c) {
+                0 > CheckboxWidgetRenderer.field_c) {
                 return;
               }
-              qh.field_c = qh.field_c + 1;
+              CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
               if (ah.field_e >= 0) {
-                if (10 != qh.field_c) {
+                if (10 != CheckboxWidgetRenderer.field_c) {
                   return;
                 }
-                qh.field_c = -1;
+                CheckboxWidgetRenderer.field_c = -1;
                 return;
               }
               if (ah.field_e < 0 &&
-                qh.field_c == 5) {
-                qh.field_c = 2;
+                CheckboxWidgetRenderer.field_c == 5) {
+                CheckboxWidgetRenderer.field_c = 2;
                 return;
               }
             }
@@ -306,20 +306,20 @@ final class c {
           return;
         }
         if (0 <= ah.field_e &&
-          0 > qh.field_c) {
+          0 > CheckboxWidgetRenderer.field_c) {
           return;
         }
-        qh.field_c = qh.field_c + 1;
+        CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
         if (ah.field_e >= 0) {
-          if (10 != qh.field_c) {
+          if (10 != CheckboxWidgetRenderer.field_c) {
             return;
           }
-          qh.field_c = -1;
+          CheckboxWidgetRenderer.field_c = -1;
           return;
         }
         if (ah.field_e < 0 &&
-          qh.field_c == 5) {
-          qh.field_c = 2;
+          CheckboxWidgetRenderer.field_c == 5) {
+          CheckboxWidgetRenderer.field_c = 2;
           return;
         }
         return;

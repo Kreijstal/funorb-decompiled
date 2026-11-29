@@ -64,21 +64,21 @@ final class nj {
           if (null != ValidationStatusWidget.field_W) {
             try {
               ValidationStatusWidget.field_W.seek((byte) 115, 0L);
-              ValidationStatusWidget.field_W.write(kj.field_a.payload, 24, kj.field_a.position, true);
+              ValidationStatusWidget.field_W.write(IncomingGamePacketState.field_a.payload, 24, IncomingGamePacketState.field_a.position, true);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var1 = (Exception) (Object) decompiledCaughtException;
               if (param0 != 89) {
                 return;
               }
-              kj.field_a.position = kj.field_a.position + 24;
+              IncomingGamePacketState.field_a.position = IncomingGamePacketState.field_a.position + 24;
               return;
             }
           }
           if (param0 != 89) {
             return;
           }
-          kj.field_a.position = kj.field_a.position + 24;
+          IncomingGamePacketState.field_a.position = IncomingGamePacketState.field_a.position + 24;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {

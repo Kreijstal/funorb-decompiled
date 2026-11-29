@@ -23,9 +23,9 @@ final class dl {
     final static String formatUnlockedAchievementBits(byte param0) {
         if (param0 > -8) {
           field_a = (String) null;
-          return bi.formatHexWordArray(sj.field_d, true);
+          return bi.formatHexWordArray(LoginMethodPreference.field_d, true);
         }
-        return bi.formatHexWordArray(sj.field_d, true);
+        return bi.formatHexWordArray(LoginMethodPreference.field_d, true);
     }
 
     final static String readHuffmanCompressedText(PacketBuffer param0, int param1, int param2) {
@@ -50,7 +50,7 @@ final class dl {
             param0.position = param0.position + hf.field_q.a(param0.position, 0, var3_int, param0.payload, var4, 256);
             var5 = ph.decodeCp1252String((byte) 54, var3_int, var4, 0);
             if (param2 != -27898) {
-              dl.b(48);
+              dl.handleClientNoticeInput(48);
             }
             stackIn_5_0 = var5;
             return stackIn_5_0;
@@ -113,7 +113,7 @@ final class dl {
         }
     }
 
-    final static int b(int param0) {
+    final static int handleClientNoticeInput(int param0) {
         int stackIn_29_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -142,7 +142,7 @@ final class dl {
             }
             var2 = 1;
           }
-          PlaceIceEditorTool.field_a.updatePointerSelection(sj.a(RasterTargetSnapshot.field_w, (byte) 126, NodeHashTableIterator.field_e), sj.a(TintedButtonRenderer.field_w, (byte) 124, GameAppletShell.field_e), -1);
+          PlaceIceEditorTool.field_a.updatePointerSelection(LoginMethodPreference.a(RasterTargetSnapshot.field_w, (byte) 126, NodeHashTableIterator.field_e), LoginMethodPreference.a(TintedButtonRenderer.field_w, (byte) 124, GameAppletShell.field_e), -1);
           if (PlaceIceEditorTool.field_a.isClickOrConfirmRequested(true)) {
             var1_int = 1;
           }
@@ -163,11 +163,11 @@ final class dl {
           }
           if (var3 == 0 &&
             ti.field_M == 2) {
-            var4 = -AlternateEncodedNameLoginCredentials.field_o + sf.correctedCurrentTimeMillis((byte) -57);
+            var4 = -AlternateEncodedNameLoginCredentials.field_o + MonotonicClientClock.correctedCurrentTimeMillis((byte) -57);
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {
               var3 = 2;
-              GuestPlayConfirmationForm.a(-63, true, 5);
+              GuestPlayConfirmationForm.showClientNotice(-63, true, 5);
             }
           }
           stackIn_29_0 = var3;
@@ -192,7 +192,7 @@ final class dl {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isInteractiveLoginEnabled(int param0) {
         if (param0 < 52) {
           field_a = (String) null;
           return MusicPatchPcmStream.field_B;

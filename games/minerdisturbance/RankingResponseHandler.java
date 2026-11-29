@@ -45,7 +45,7 @@ final class RankingResponseHandler extends IntrusiveNode {
         int var11Lifetime1;
         var12 = MinerDisturbance.field_ab;
         try {
-          var14 = kj.field_a;
+          var14 = IncomingGamePacketState.field_a;
           var2 = var14.readUnsignedByte((byte) -54);
           if (param0 != -105) {
             return;
@@ -59,26 +59,26 @@ final class RankingResponseHandler extends IntrusiveNode {
             break;
           }
           if (var3 == null) {
-            si.a(-68);
+            ClientConnectionSupport.closeGameConnection(-68);
             return;
           }
           var4 = var14.readUnsignedByte((byte) -54);
           if (0 != var4) {
             var5 = var3.field_q;
-            fl.field_b[0] = ti.field_J;
+            MarkerSliderRenderer.field_b[0] = ti.field_J;
             for (var6_int = 1; var6_int < var4; var6_int++) {
-              fl.field_b[var6_int] = var14.readString(false);
+              MarkerSliderRenderer.field_b[var6_int] = var14.readString(false);
             }
             PlaceIceEditorTool.a(var4, 11760, var5);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               CsvAndClientPacketSupport.readPackedScoreRow((byte) -86, (PacketBuffer) (var14));
               if (var6_intLifetime1 != 0) {
-                WhirlpoolHasher.a(fl.field_c, PlaceEffluviumOreEditorTool.field_h, var6_intLifetime1, true, ah.field_b, ArchiveProvider.field_b);
+                WhirlpoolHasher.a(MarkerSliderRenderer.field_c, PlaceEffluviumOreEditorTool.field_h, var6_intLifetime1, true, ah.field_b, ArchiveProvider.field_b);
               } else {
-                WhirlpoolHasher.a(fl.field_c, PlaceEffluviumOreEditorTool.field_h, var6_intLifetime1, true, ah.field_b, ArchiveProvider.field_b);
+                WhirlpoolHasher.a(MarkerSliderRenderer.field_c, PlaceEffluviumOreEditorTool.field_h, var6_intLifetime1, true, ah.field_b, ArchiveProvider.field_b);
               }
             }
-            si.sortRankingRows(var5, -14391);
+            ClientConnectionSupport.sortRankingRows(var5, -14391);
             var6 = new String[2][var5];
             var18 = new int[2][4 * var5];
             var8 = fb.field_c;
@@ -86,12 +86,12 @@ final class RankingResponseHandler extends IntrusiveNode {
             var10 = 0;
             while (var9 < var8) {
               var11 = BoundedRandomAccessFile.field_a[var9];
-              var6[0][var10] = fl.field_b[var11];
+              var6[0][var10] = MarkerSliderRenderer.field_b[var11];
               var18[0][var10 * 4] = IntrusiveNode.field_h[var11];
               var18[0][4 * var10 + 1] = ContentTransitionDialog.field_db[var11];
               var18[0][2 + 4 * var10] = qa.field_c[var11];
               var18[0][var10 * 4 + 3] = ToggleEndGameScreenAction.field_a[var11];
-              if (AwtRasterBuffer.matchesLocalDisplayName(-27933, fl.field_b[var11]) &&
+              if (AwtRasterBuffer.matchesLocalDisplayName(-27933, MarkerSliderRenderer.field_b[var11]) &&
                 ToggleEndGameScreenAction.field_a[var11] + (ContentTransitionDialog.field_db[var11] + qa.field_c[var11]) == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -104,12 +104,12 @@ final class RankingResponseHandler extends IntrusiveNode {
             var10Lifetime1 = var13;
             while (var9Lifetime1 < var8) {
               var11Lifetime1 = BoundedRandomAccessFile.field_a[var9Lifetime1 + var5];
-              var6[1][var13] = fl.field_b[var11Lifetime1];
+              var6[1][var13] = MarkerSliderRenderer.field_b[var11Lifetime1];
               var18[1][4 * var13] = IntrusiveNode.field_h[var11Lifetime1];
               var18[1][4 * var13 + 1] = ContentTransitionDialog.field_db[var11Lifetime1];
               var18[1][var13 * 4 + 2] = qa.field_c[var11Lifetime1];
               var18[1][3 + var13 * 4] = ToggleEndGameScreenAction.field_a[var11Lifetime1];
-              if (AwtRasterBuffer.matchesLocalDisplayName(-27933, fl.field_b[var11Lifetime1]) &&
+              if (AwtRasterBuffer.matchesLocalDisplayName(-27933, MarkerSliderRenderer.field_b[var11Lifetime1]) &&
                 ToggleEndGameScreenAction.field_a[var11Lifetime1] + qa.field_c[var11Lifetime1] + ContentTransitionDialog.field_db[var11Lifetime1] == 0) {
                 var6[1][var13] = null;
                 var13--;

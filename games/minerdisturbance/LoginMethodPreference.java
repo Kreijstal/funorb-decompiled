@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sj {
+final class LoginMethodPreference {
     private String field_b;
     static int[] field_d;
     static QuickChatParameterType field_a;
@@ -37,7 +37,7 @@ final class sj {
         try {
           if (param0 != 2) {
             var4 = (String) null;
-            sj.a((String) null, 17, (String) null);
+            LoginMethodPreference.a((String) null, 17, (String) null);
           }
           stackIn_3_0 = this.field_b.equals(param1);
           return stackIn_3_0;
@@ -66,7 +66,7 @@ final class sj {
         field_a = null;
     }
 
-    sj(String param0) {
+    LoginMethodPreference(String param0) {
         try {
           this.field_b = param0;
         } catch (RuntimeException runtimeException) {
@@ -106,7 +106,7 @@ final class sj {
             var3_int++;
           }
           if (param1 <= 123) {
-            sj.a(-11, (byte) 112, -37);
+            LoginMethodPreference.a(-11, (byte) 112, -37);
           }
           stackIn_16_0 = -1;
           return stackIn_16_0;

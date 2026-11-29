@@ -8,7 +8,7 @@ final class mj extends IntrusiveNode {
     static int field_p;
     int field_q;
 
-    final static void a(boolean param0, ResourceArchive param1, int param2, ResourceArchive param3, ResourceArchive param4) {
+    final static void initializeStartupInterface(boolean param0, ResourceArchive param1, int param2, ResourceArchive param3, ResourceArchive param4) {
         PcmResampler.field_f = DualLinkNode.createEmailAvailabilityQuery(-10218, "");
         if (param2 < 34) {
           return;
@@ -16,7 +16,7 @@ final class mj extends IntrusiveNode {
         try {
           PcmResampler.field_f.setAvailabilityResult(false, false);
           EmailAvailabilityQuery.loadSharedInterfaceAssets(param1, param3, (byte) 18, param4);
-          im.a((byte) 79);
+          GamePacketInput.initializeAccountDialogs((byte) 79);
           AccountRequestState.field_h = MinerMarket.field_t;
           ProxySocketConnector.field_l = MinerMarket.field_t;
         } catch (RuntimeException runtimeException) {

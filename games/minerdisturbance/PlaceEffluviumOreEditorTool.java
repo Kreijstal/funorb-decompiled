@@ -12,7 +12,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
     static String field_c;
 
     final static void popRasterTarget(boolean param0) {
-        RasterTargetSnapshot var1 = (RasterTargetSnapshot) (eb.field_f.removeLast(51510));
+        RasterTargetSnapshot var1 = (RasterTargetSnapshot) (ClientStartupSupport.field_f.removeLast(51510));
         if (var1 == null) {
           throw new IllegalStateException();
         }

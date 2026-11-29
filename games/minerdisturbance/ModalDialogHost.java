@@ -206,7 +206,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             stackIn_6_0 = LoginCredentialKind.field_d;
             return stackIn_6_0;
           }
-          var3 = h.splitOnCharacter('.', param1, param0);
+          var3 = ClientTextAndRasterSupport.splitOnCharacter('.', param1, param0);
           if (var3.length < 2) {
             stackIn_9_0 = dh.field_d;
             return stackIn_9_0;
@@ -245,17 +245,17 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
     }
 
-    final static sj readRememberedLoginMethod(int param0, java.applet.Applet param1) {
+    final static LoginMethodPreference readRememberedLoginMethod(int param0, java.applet.Applet param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
-        sj[] var4 = null;
+        LoginMethodPreference[] var4 = null;
         int var5 = 0;
-        sj var6 = null;
+        LoginMethodPreference var6 = null;
         int var7 = 0;
-        sj stackIn_4_0 = null;
-        sj stackIn_9_0 = null;
-        sj stackIn_12_0 = null;
+        LoginMethodPreference stackIn_4_0 = null;
+        LoginMethodPreference stackIn_9_0 = null;
+        LoginMethodPreference stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -268,7 +268,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             return stackIn_4_0;
           }
           var3 = 121 % ((-63 - param0) / 48);
-          var4 = im.getLoginMethodPreferences(111);
+          var4 = GamePacketInput.getLoginMethodPreferences(111);
           var5 = 0;
           while (true) {
             if (var5 >= var4.length) {

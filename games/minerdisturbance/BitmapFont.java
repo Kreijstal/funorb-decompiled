@@ -145,7 +145,7 @@ abstract class BitmapFont extends DualLinkNode {
             }
             if ((decompiledFrameRemainder0) &&
               (var2 == -1)) {
-              var7 = (char)(kj.encodeCp1252Character((char) var7, -8251) & 255);
+              var7 = (char)(IncomingGamePacketState.encodeCp1252Character((char) var7, -8251) & 255);
               var4 = var4 + this.field_u[var7];
               if (this.field_L != null &&
                 var3 != 0) {
@@ -508,7 +508,7 @@ abstract class BitmapFont extends DualLinkNode {
             if (var9 == -1) {
               if (var14 != 0) {
                 discarded$3 = field_v.append((char) var14);
-                var14 = (char)(kj.encodeCp1252Character((char) var14, -8251) & 255);
+                var14 = (char)(IncomingGamePacketState.encodeCp1252Character((char) var14, -8251) & 255);
                 var4 = var4 + this.field_u[var14];
                 if (this.field_L != null &&
                   var10 != 0) {
@@ -672,7 +672,7 @@ abstract class BitmapFont extends DualLinkNode {
             }
             if ((decompiledFrameRemainder0) &&
               (var4 == -1)) {
-              var8 = (char)(kj.encodeCp1252Character((char) var8, -8251) & 255);
+              var8 = (char)(IncomingGamePacketState.encodeCp1252Character((char) var8, -8251) & 255);
               if (this.field_L != null &&
                 var5 != 0) {
                 param1 = param1 + this.field_L[(var5 << 8) + var8];
@@ -715,7 +715,7 @@ abstract class BitmapFont extends DualLinkNode {
     }
 
     final int charWidth(char param0) {
-        return this.field_u[kj.encodeCp1252Character(param0, -8251) & 255];
+        return this.field_u[IncomingGamePacketState.encodeCp1252Character(param0, -8251) & 255];
     }
 
     private final void decodeMetrics(byte[] param0) {

@@ -176,7 +176,7 @@ final class SoftwareMesh {
         this.field_l = var6;
     }
 
-    final static void a(int param0) {
+    final static void showProgressDialog(int param0) {
         mb.field_b.closeAllDialogs(21974);
         if (AccountRequestState.field_e == null) {
           AccountRequestState.field_e = new ProgressDialog(mb.field_b, ProxySocketConnector.field_i);

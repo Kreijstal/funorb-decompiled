@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sf {
+final class MonotonicClientClock {
     static int[] field_a;
 
     public static void a(int param0) {
         if (param0 != 8192) {
-          sf.correctedCurrentTimeMillis((byte) 91);
+          MonotonicClientClock.correctedCurrentTimeMillis((byte) 91);
           field_a = null;
           return;
         }

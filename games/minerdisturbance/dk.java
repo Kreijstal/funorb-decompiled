@@ -54,10 +54,10 @@ final class dk {
     final static void a(int param0) {
         bi var1 = (bi) (LoginDialogSupport.field_a.beginForward(param0 - 22211));
         if (var1 == null) {
-          si.a(param0 ^ -22307);
+          ClientConnectionSupport.closeGameConnection(param0 ^ -22307);
           return;
         }
-        CipherPacketBuffer var2 = kj.field_a;
+        CipherPacketBuffer var2 = IncomingGamePacketState.field_a;
         var2.readInt((byte) 46);
         var2.readInt((byte) 19);
         var2.readInt((byte) 117);

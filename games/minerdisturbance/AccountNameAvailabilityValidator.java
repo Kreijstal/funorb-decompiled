@@ -9,25 +9,25 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     final static boolean f(int param0) {
         if (param0 != -9202) {
           String var2 = (String) null;
-          AccountNameAvailabilityValidator.a((String) null, -46, (AccountRegistrationPanel) null, true, -5, (String) null, (String) null);
-          if (kj.a(false)) {
+          AccountNameAvailabilityValidator.beginAccountCreation((String) null, -46, (AccountRegistrationPanel) null, true, -5, (String) null, (String) null);
+          if (IncomingGamePacketState.isGuestSession(false)) {
             return false;
           }
-          if (!si.field_a) {
+          if (!ClientConnectionSupport.field_a) {
             return true;
           }
           return false;
         }
-        if (kj.a(false)) {
+        if (IncomingGamePacketState.isGuestSession(false)) {
           return false;
         }
-        if (!si.field_a) {
+        if (!ClientConnectionSupport.field_a) {
           return true;
         }
         return false;
     }
 
-    final static boolean a(String param0, int param1, AccountRegistrationPanel param2, boolean param3, int param4, String param5, String param6) {
+    final static boolean beginAccountCreation(String param0, int param1, AccountRegistrationPanel param2, boolean param3, int param4, String param5, String param6) {
         RuntimeException var7 = null;
         AccountCreationResultPanel var8 = null;
         RuntimeException stackIn_17_0 = null;
@@ -175,7 +175,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var6 = (CharSequence) ((Object) param1);
-          var3 = qa.a((byte) 31, var6);
+          var3 = qa.getAccountNameValidationError((byte) 31, var6);
           var4 = 98 / ((49 - param0) / 56);
           if (var3 != null) {
             stackIn_2_0 = var3;

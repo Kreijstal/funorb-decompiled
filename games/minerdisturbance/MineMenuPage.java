@@ -104,7 +104,7 @@ final class MineMenuPage {
         var5 = var3;
         if (var5 == 3) {
           if (this.field_o.isActivationRequested((byte) 113)) {
-            if (kj.a(false) &&
+            if (IncomingGamePacketState.isGuestSession(false) &&
               this.field_n != 0) {
               var4 = 8;
             } else {
@@ -190,7 +190,7 @@ final class MineMenuPage {
                                             }
                                           }
                                           if (this.field_o.isLeftPressed(-95)) {
-                                            LoginPanel.p(param0 - 403);
+                                            LoginPanel.decreaseMusicVolumeStep(param0 - 403);
                                           }
                                           if (this.field_o.isRightPressed((byte) 126)) {
                                             MineStoryText.increaseMusicVolumeStep((byte) -94);
@@ -361,7 +361,7 @@ final class MineMenuPage {
                         } else {
                           if (this.field_o.isActivationRequested((byte) 126)) {
                             if (this.field_n != 5) {
-                              var4 = (!kj.a(false)) ? 2 : 7;
+                              var4 = (!IncomingGamePacketState.isGuestSession(false)) ? 2 : 7;
                             } else {
                               var4 = 2;
                               MembershipExpansionPanel.initializeExpansionMenuSelection(AchievementPopupEntry.field_o, (byte) -93);
@@ -389,7 +389,7 @@ final class MineMenuPage {
                     }
                   } else {
                     if (this.field_o.isActivationRequested((byte) 112)) {
-                      kj.a(-62);
+                      IncomingGamePacketState.resetTutorialHints(-62);
                     }
                   }
                 } else {
@@ -859,7 +859,7 @@ final class MineMenuPage {
             stackIn_37_3 = param2;
             stackIn_38_4 = (MinerMarket.field_w == 0);
             if (!jb.drawAchievementGridWithIntGuard(stackIn_37_0, stackIn_37_1, stackIn_37_2, stackIn_37_3, stackIn_38_4) &&
-              kj.a(false)) {
+              IncomingGamePacketState.isGuestSession(false)) {
               if (this.field_n != 8) {
                 MineAchievementMenu.field_d.drawParagraph(kc.field_c, 170 - param2, 230, 300, 60, 1, -1, 1, 0, 0);
               } else {
@@ -984,13 +984,13 @@ final class MineMenuPage {
               if (var13 != 3 &&
                 7 != var13) {
                 if (var13 == 0) {
-                  fl.field_j[0].c(var6 + 180, var11Lifetime1 - 20);
-                  fl.field_j[1].c(214 + var6, var11Lifetime1 - 20);
-                  fl.field_j[2].c(var6 + 180, 14 + var11Lifetime1);
+                  MarkerSliderRenderer.field_j[0].c(var6 + 180, var11Lifetime1 - 20);
+                  MarkerSliderRenderer.field_j[1].c(214 + var6, var11Lifetime1 - 20);
+                  MarkerSliderRenderer.field_j[2].c(var6 + 180, 14 + var11Lifetime1);
                 } else {
                   if (var13 == 4) {
-                    fl.field_j[13].c(var6 + 180, -20 + var11Lifetime1);
-                    fl.field_j[14].c(var6 + 180, 14 + var11Lifetime1);
+                    MarkerSliderRenderer.field_j[13].c(var6 + 180, -20 + var11Lifetime1);
+                    MarkerSliderRenderer.field_j[14].c(var6 + 180, 14 + var11Lifetime1);
                   }
                 }
                 var14 = var6;
@@ -1020,11 +1020,11 @@ final class MineMenuPage {
             5 != param0) {
             var12 = var6;
             if (param0 == 3) {
-              fl.field_j[3].c(-33 + var6, 139);
-              fl.field_j[4].c(-33 + var6, 180);
-              fl.field_j[5].c(-33 + var6, 222);
-              fl.field_j[7].c(var6 - 33, 258);
-              fl.field_j[6].c(var6 - 33, 291);
+              MarkerSliderRenderer.field_j[3].c(-33 + var6, 139);
+              MarkerSliderRenderer.field_j[4].c(-33 + var6, 180);
+              MarkerSliderRenderer.field_j[5].c(-33 + var6, 222);
+              MarkerSliderRenderer.field_j[7].c(var6 - 33, 258);
+              MarkerSliderRenderer.field_j[6].c(var6 - 33, 291);
               var12 += 5;
               var6 -= 32;
             }
@@ -1049,8 +1049,8 @@ final class MineMenuPage {
               var11Lifetime1 = var11Lifetime1 + var8 * MineAchievementMenu.field_d.drawParagraph(var19[var12], var6, -MineAchievementMenu.field_d.field_I + var11Lifetime1, var7Lifetime1, 480, 1, -1, 0, 0, var8);
               var12++;
             }
-            fl.field_j[8].c(-1 + var6, var30[0]);
-            fl.field_j[9].c(-1 + var6, var30[1]);
+            MarkerSliderRenderer.field_j[8].c(-1 + var6, var30[0]);
+            MarkerSliderRenderer.field_j[9].c(-1 + var6, var30[1]);
           } else {
             if (param0 != 5) {
               var26 = param0 + 1 + "/" + 7;
@@ -1081,10 +1081,10 @@ final class MineMenuPage {
               var12++;
             }
             var6 -= 32;
-            fl.field_j[10].c(var6 - 1, var23[0]);
-            fl.field_j[11].c(-1 + var6, var23[1]);
-            fl.field_j[12].c(-1 + var6, var23[2]);
-            fl.field_j[15].c(-1 + var6, var23[3]);
+            MarkerSliderRenderer.field_j[10].c(var6 - 1, var23[0]);
+            MarkerSliderRenderer.field_j[11].c(-1 + var6, var23[1]);
+            MarkerSliderRenderer.field_j[12].c(-1 + var6, var23[2]);
+            MarkerSliderRenderer.field_j[15].c(-1 + var6, var23[3]);
           }
           var29 = param0 + 1 + "/" + 7;
           var28 = PrintMineValueAction.field_a;
@@ -1454,7 +1454,7 @@ final class MineMenuPage {
               var16_ref_ea = CacheValueEntry.field_w;
               break regionExit1;
             }
-            var16_ref_ea = h.field_c;
+            var16_ref_ea = ClientTextAndRasterSupport.field_c;
           }
           regionExit2: {
             var16_ref_ea.drawOpaque(var10, 83);
@@ -1465,7 +1465,7 @@ final class MineMenuPage {
               var16_ref_ea = CacheValueEntry.field_w;
               break regionExit2;
             }
-            var16_ref_ea = h.field_c;
+            var16_ref_ea = ClientTextAndRasterSupport.field_c;
           }
           var16_ref_ea.flipHorizontal();
           var16_ref_ea.drawOpaque(var10, 83);
@@ -1762,7 +1762,7 @@ final class MineMenuPage {
         int var12;
         int var6Lifetime1;
         var12 = MinerDisturbance.field_ab;
-        if (kj.a(false)) {
+        if (IncomingGamePacketState.isGuestSession(false)) {
           return;
         }
         var5 = this.field_i;
@@ -1775,7 +1775,7 @@ final class MineMenuPage {
         if (sn.field_b[var5] == null) {
           stackIn_17_0 = (0 == var5) ? 6 : 7;
           var6 = stackIn_17_0;
-          sn.field_b[var5] = gk.getOrRequestHighscoreRows(3, 1, var6, DefaultTextWidgetRenderer.bitwiseXor((int) param3, -18), 10);
+          sn.field_b[var5] = GradientBorderTextRenderer.getOrRequestHighscoreRows(3, 1, var6, DefaultTextWidgetRenderer.bitwiseXor((int) param3, -18), 10);
         }
         if (!this.field_p) {
           stackIn_26_0 = (param1) ? 0 : 640;
@@ -2076,7 +2076,7 @@ final class MineMenuPage {
         ArchiveIndex.drawNineSliceFrame(var4, var6 + 30, var3 - 20, 40 + var5, (byte) 80, IndexedSpriteState.field_d);
         int var7 = MineAchievementMenu.field_d.field_I + MineAchievementMenu.field_d.field_E;
         var4 += 50;
-        DisplaySupport.field_b.drawCentred(si.field_e, 320 + param0, var4, 0, -1);
+        DisplaySupport.field_b.drawCentred(ClientConnectionSupport.field_e, 320 + param0, var4, 0, -1);
         var4 = var4 + var7;
         MineAchievementMenu.field_d.drawParagraph(AwtRasterBuffer.field_j, var3 + 10, var4, -20 + var5, 300, 0, -1, 1, 0, 14);
         ArchiveIndex.drawNineSliceFrame(285, 90, var3 - 20, var5 + 40, (byte) 47, IndexedSpriteState.field_d);

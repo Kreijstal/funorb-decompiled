@@ -10,7 +10,7 @@ final class fn extends IntrusiveNode {
     static String field_q;
     static int field_p;
 
-    final static int b(boolean param0) {
+    final static int pollArchiveConnection(boolean param0) {
         try {
           int stackIn_15_0 = 0;
           int stackIn_26_0 = 0;
@@ -55,7 +55,7 @@ final class fn extends IntrusiveNode {
               var2.writeInt((byte) 120, MusicPatchPcmStream.field_y);
               mb.field_c.queueWrite((byte) 104, var2.payload, 13, 0);
               AlternateEncodedNameLoginCredentials.field_m = AlternateEncodedNameLoginCredentials.field_m + 1;
-              PlaceSnowEditorTool.field_a = 30000L + sf.correctedCurrentTimeMillis((byte) -54);
+              PlaceSnowEditorTool.field_a = 30000L + MonotonicClientClock.correctedCurrentTimeMillis((byte) -54);
             }
             if (AlternateEncodedNameLoginCredentials.field_m == 3) {
               if (mb.field_c.availableBytes(0) > 0) {
@@ -66,7 +66,7 @@ final class fn extends IntrusiveNode {
                 }
                 AlternateEncodedNameLoginCredentials.field_m = AlternateEncodedNameLoginCredentials.field_m + 1;
               } else {
-                if (sf.correctedCurrentTimeMillis((byte) -5) > PlaceSnowEditorTool.field_a) {
+                if (MonotonicClientClock.correctedCurrentTimeMillis((byte) -5) > PlaceSnowEditorTool.field_a) {
                   stackIn_26_0 = IntrusiveNodeHashTable.a(-2, -115);
                   return stackIn_26_0;
                 }
@@ -134,20 +134,20 @@ final class fn extends IntrusiveNode {
         int var25Lifetime2;
         var26 = MinerDisturbance.field_ab;
         try {
-          var27 = kj.field_a;
+          var27 = IncomingGamePacketState.field_a;
           var2 = var27.readUnsignedByte((byte) -54);
           if (var2 == param0) {
             var3 = var27.readUnsignedShort(-78);
-            var4_ref = (HighscoreRequest) (sj.field_g.beginForward(115));
+            var4_ref = (HighscoreRequest) (LoginMethodPreference.field_g.beginForward(115));
             while (var4_ref != null) {
               if (~var4_ref.field_q != ~var3) {
-                var4_ref = (HighscoreRequest) (sj.field_g.nextForward((byte) 56));
+                var4_ref = (HighscoreRequest) (LoginMethodPreference.field_g.nextForward((byte) 56));
                 continue;
               }
               break;
             }
             if (var4_ref == null) {
-              si.a(param0 ^ -32);
+              ClientConnectionSupport.closeGameConnection(param0 ^ -32);
               return;
             }
             var5 = var27.readUnsignedByte((byte) -54);
@@ -244,14 +244,14 @@ final class fn extends IntrusiveNode {
               break;
             }
             if (var4 == null) {
-              si.a(param0 - 41);
+              ClientConnectionSupport.closeGameConnection(param0 - 41);
               return;
             }
             var4.unlink(34);
             return;
           }
           MidiPcmStream.a((Throwable) null, 1, "HS1: " + ArchiveLoadRequirement.a((byte) 68));
-          si.a(-108);
+          ClientConnectionSupport.closeGameConnection(-108);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -274,11 +274,11 @@ final class fn extends IntrusiveNode {
         if (WhirlpoolHasher.field_f) {
           return;
         }
-        if (null == sj.field_d) {
-          sj.field_d = WeightedLruCache.createAchievementBitTable(param2 ^ 3);
+        if (null == LoginMethodPreference.field_d) {
+          LoginMethodPreference.field_d = WeightedLruCache.createAchievementBitTable(param2 ^ 3);
           MidiPcmStream.field_x = WeightedLruCache.createAchievementBitTable(0);
         }
-        if (DiskCacheWorker.isBitSet(param0, sj.field_d, -827843803)) {
+        if (DiskCacheWorker.isBitSet(param0, LoginMethodPreference.field_d, -827843803)) {
           return;
         }
         var3_int = param0;
@@ -292,7 +292,7 @@ final class fn extends IntrusiveNode {
           ContactListEntry.field_sb = (var5 | 1 << var3_int) ^ 1633100126;
           PlaceIceEditorTool.field_b = PlaceIceEditorTool.field_b - (1 << var3_int);
         }
-        var6 = sj.field_d;
+        var6 = LoginMethodPreference.field_d;
         var3 = var6;
         var4Lifetime1 = param0;
         var3[var4Lifetime1 >> 5] = SpriteState.bitwiseOr(var6[var4Lifetime1 >> 5], 1 << c.bitwiseAnd(31, var4Lifetime1));
@@ -301,10 +301,10 @@ final class fn extends IntrusiveNode {
         var4Lifetime2 = param0;
         var3Lifetime1[var4Lifetime2 >> 5] = SpriteState.bitwiseOr(var7[var4Lifetime2 >> 5], 1 << c.bitwiseAnd(var4Lifetime2, 31));
         MineAchievementMenu.field_a.addLast((byte) 40, new AchievementPopupEntry(param0));
-        if (!kj.a(false) &&
+        if (!IncomingGamePacketState.isGuestSession(false) &&
           ResizableModalDialog.q(89)) {
           qa.submitMineAchievement(PlaceIceEditorTool.field_b, PlaceBouldersEditorTool.field_b, param0, ContactListEntry.field_sb, (byte) 56, 4, param1, GrowableIntArray.field_b);
-          FullscreenNoticeType.field_d = gk.requestAchievementFlags(4, 1);
+          FullscreenNoticeType.field_d = GradientBorderTextRenderer.requestAchievementFlags(4, 1);
           return;
         }
         ArchiveProvider.field_c.addLast((byte) -116, new AchievementSubmission(param0, param1, ContactListEntry.field_sb, PlaceIceEditorTool.field_b, GrowableIntArray.field_b, PlaceBouldersEditorTool.field_b));
@@ -320,13 +320,13 @@ final class fn extends IntrusiveNode {
     }
 
     final static void startTrackedMineHiss(int param0, int param1) {
-        sj.field_f = sj.field_f + 1;
-        if (25 == sj.field_f) {
-          sj.field_f = 0;
+        LoginMethodPreference.field_f = LoginMethodPreference.field_f + 1;
+        if (25 == LoginMethodPreference.field_f) {
+          LoginMethodPreference.field_f = 0;
         }
-        MineDebrisParticle.field_t[sj.field_f] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[18], param1, EmailLoginCredentials.field_f);
-        TextLineMetrics.registerSoundEffectStream(1963987425, MineDebrisParticle.field_t[sj.field_f]);
-        MineFluidGrid.field_l[sj.field_f] = param0;
+        MineDebrisParticle.field_t[LoginMethodPreference.field_f] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[18], param1, EmailLoginCredentials.field_f);
+        TextLineMetrics.registerSoundEffectStream(1963987425, MineDebrisParticle.field_t[LoginMethodPreference.field_f]);
+        MineFluidGrid.field_l[LoginMethodPreference.field_f] = param0;
     }
 
     public static void clearStaticReferences(byte param0) {

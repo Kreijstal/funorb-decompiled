@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kj {
+final class IncomingGamePacketState {
     static int field_d;
     static CipherPacketBuffer field_a;
     static String field_b;
     static DefaultTextWidgetRenderer field_c;
 
-    final static void a(int param0) {
+    final static void resetTutorialHints(int param0) {
         MineHintPopup dupTemp$0 = null;
         MineHintPopup var4 = null;
         MineHintPopup dupTemp$1 = null;
@@ -48,7 +48,7 @@ final class kj {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setGameScoreMultiplier(int param0, int param1) {
         if (param1 != -22156) {
           field_b = (String) null;
           PlaceMythEditorTool.field_b = param0 ^ -1422590333;
@@ -64,7 +64,7 @@ final class kj {
         mk.playMusicAtFullVolume(false, GrowableIntArray.field_e, 0);
     }
 
-    final static boolean b(int param0) {
+    final static boolean readPendingPacketPayload(int param0) {
         if (-1 == PlaceRockEditorTool.field_d) {
           if (!IntrusiveDeque.a(0, 1)) {
             return false;
@@ -95,19 +95,19 @@ final class kj {
         return false;
     }
 
-    public static void b(boolean param0) {
+    public static void clearIncomingPacketReferences(boolean param0) {
         field_a = null;
         field_b = null;
         field_c = null;
         if (!param0) {
           return;
         }
-        kj.encodeCp1252Character('[', 105);
+        IncomingGamePacketState.encodeCp1252Character('[', 105);
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean isGuestSession(boolean param0) {
         if (param0) {
-          kj.a(-55);
+          IncomingGamePacketState.resetTutorialHints(-55);
           return SecondaryNodeDeque.field_b;
         }
         return SecondaryNodeDeque.field_b;

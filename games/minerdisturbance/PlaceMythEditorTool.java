@@ -259,14 +259,14 @@ final class PlaceMythEditorTool implements MineEditorAction {
             var2 = 3;
           }
         } else {
-          var2 = (!kj.a(false)) ? 1 : 0;
+          var2 = (!IncomingGamePacketState.isGuestSession(false)) ? 1 : 0;
         }
         if (param1 > -117) {
           return;
         }
         if (CachedArchiveSource.field_o == null &&
           ArchiveRequest.field_w) {
-          GuestPlayConfirmationForm.a(126, param0, var2);
+          GuestPlayConfirmationForm.showClientNotice(126, param0, var2);
         }
     }
 

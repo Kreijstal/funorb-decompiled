@@ -68,7 +68,7 @@ final class AchievementPopupEntry extends IntrusiveNode {
           }
           MatchingFieldValidator.a(kc.field_b, param0 - 108, rf.field_c, ph.field_g, sn.field_c);
           sn.field_c.backpatchShortLength(sn.field_c.position - var5_int, param0 - 506270862);
-          ArchiveSourceManager.a((byte) -64, -1);
+          ArchiveSourceManager.flushOutgoingPackets((byte) -64, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

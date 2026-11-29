@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class qg implements WidgetRenderer {
+final class DialWidgetRenderer implements WidgetRenderer {
     static int[] field_n;
     static ArchiveLoadProgress field_d;
     private int field_i;
@@ -30,7 +30,7 @@ final class qg implements WidgetRenderer {
         field_d = null;
     }
 
-    qg(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    DialWidgetRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_j = param3;
           this.field_c = param0;
@@ -73,7 +73,7 @@ final class qg implements WidgetRenderer {
           SoftwareRasterizer.fillCircle(var7, var8, 2, 1);
           var9Lifetime1 = (double)var14.field_S * 3.141592653589793 * 2.0 / (double)var14.field_N;
           if (param0 != 12088) {
-            qg.clearStaticReferences(-31);
+            DialWidgetRenderer.clearStaticReferences(-31);
           }
           var11Lifetime1 = (int)(-Math.sin(var9Lifetime1) * (double)var14.field_J);
           var12Lifetime1 = (int)(Math.cos(var9Lifetime1) * (double)var14.field_J);
@@ -100,7 +100,7 @@ final class qg implements WidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 != 0) {
-            qg.clearStaticReferences(-13);
+            DialWidgetRenderer.clearStaticReferences(-13);
           }
           if (param0 == 0L &&
             param3 != null) {
@@ -133,7 +133,7 @@ final class qg implements WidgetRenderer {
         }
     }
 
-    final static void a(PlatformTaskDispatcher param0, int param1, int param2, int param3, int param4, long param5, int param6, String param7, boolean param8, int param9, boolean param10, boolean param11, int param12, int param13) {
+    final static void initializeGameConnectionState(PlatformTaskDispatcher param0, int param1, int param2, int param3, int param4, long param5, int param6, String param7, boolean param8, int param9, boolean param10, boolean param11, int param12, int param13) {
         try {
           RuntimeException stackIn_16_0 = null;
           StringBuilder stackIn_16_1 = null;
@@ -144,12 +144,12 @@ final class qg implements WidgetRenderer {
           IOException var15 = null;
           RuntimeException var15_ref = null;
           try {
-            kj.field_a = new CipherPacketBuffer(param9);
+            IncomingGamePacketState.field_a = new CipherPacketBuffer(param9);
             sn.field_c = new CipherPacketBuffer(param12);
             ProxySocketConnector.field_h = param6;
             AchievementPopupEntry.field_q = param3;
             NameSuggestionsPanel.field_L = param11;
-            sj.field_c = param13;
+            LoginMethodPreference.field_c = param13;
             PrintMineValueAction.field_b = param0;
             ResizableModalDialog.field_U = param7;
             ii.field_a = param1;

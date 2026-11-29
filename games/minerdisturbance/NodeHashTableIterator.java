@@ -45,7 +45,7 @@ final class NodeHashTableIterator implements Iterator {
         var2 = MinerDisturbance.field_ab;
         try {
           mj.field_o.serviceOutput();
-          im.field_b.serviceOutput();
+          GamePacketInput.field_b.serviceOutput();
           SoundEffectPlayback.field_s = SoundEffectPlayback.field_s - 1;
           if (SoundEffectPlayback.field_s == 0) {
             SoundEffectPlayback.field_s = 200;

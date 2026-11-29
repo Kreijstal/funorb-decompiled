@@ -349,7 +349,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param0.field_f != 0 ||
             param0.field_d != 0) {
             for (var2_int = 0; var2_int < PacketBuffer.field_p; var2_int++) {
-              var3 = im.field_a[var2_int];
+              var3 = GamePacketInput.field_a[var2_int];
               if (var3.field_g == 2 &&
                 param0.field_f == var3.field_f &&
                 param0.field_d == var3.field_d) {
@@ -532,7 +532,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           try {
             try {
               var3 = (String) (JavaScriptBridge.callWithoutArguments((byte) 18, "getcookies", param2));
-              var4 = h.splitOnCharacter(';', true, var3);
+              var4 = ClientTextAndRasterSupport.splitOnCharacter(';', true, var3);
               if (param1 != 114) {
                 field_D = (String[][]) null;
               }

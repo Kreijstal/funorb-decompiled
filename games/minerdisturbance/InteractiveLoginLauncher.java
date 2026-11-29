@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dg {
+final class InteractiveLoginLauncher {
     static boolean field_b;
     static QuickChatParameterType field_a;
 
-    final static void a(byte param0) {
+    final static void launchInteractiveLogin(byte param0) {
         DiskArchiveRequest.h(-1);
         TintedButtonRenderer.field_C = true;
         MusicPatchPcmStream.field_B = true;

@@ -13,7 +13,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     final byte[] getData(byte param0) {
         if (param0 != -115) {
           String[] var3 = (String[]) null;
-          NetworkArchiveRequest.a((String) null, (String[]) null, (byte) -97, -80);
+          NetworkArchiveRequest.completeAccountCreationRequest((String) null, (String[]) null, (byte) -97, -80);
           if (this.field_C) {
             throw new RuntimeException();
           }
@@ -60,7 +60,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         AccountRegistrationPanel.n(-107);
     }
 
-    final static void a(String param0, String[] param1, byte param2, int param3) {
+    final static void completeAccountCreationRequest(String param0, String[] param1, byte param2, int param3) {
         RuntimeException var4 = null;
         int var5 = 0;
         boolean stackIn_7_0 = false;

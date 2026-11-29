@@ -33,7 +33,7 @@ final class MineAchievementMenu {
         try {
           param0 = 0 - param0;
           if (!param3) {
-            stackIn_4_0 = sj.field_d;
+            stackIn_4_0 = LoginMethodPreference.field_d;
           } else {
             stackIn_4_0 = MidiPcmStream.field_x;
           }
@@ -86,7 +86,7 @@ final class MineAchievementMenu {
                 TintedButtonRenderer.field_w <= var8Lifetime1 + 32 &&
                 GameAppletShell.field_e >= var9Lifetime1 &&
                 GameAppletShell.field_e <= 32 + var9Lifetime1) {
-                qh.field_c = 0;
+                CheckboxWidgetRenderer.field_c = 0;
                 if (ah.field_e != var12) {
                   ah.field_e = var12;
                 } else {

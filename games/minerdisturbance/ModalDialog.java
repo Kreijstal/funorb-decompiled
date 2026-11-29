@@ -20,42 +20,42 @@ abstract class ModalDialog extends DequeWidgetContainer {
           }
           return;
         }
-        if (null == mn.field_t) {
-          mn.field_t = new Sprite(this.field_v, this.field_q);
-          ArchiveProvider.a(mn.field_t, 127);
+        if (null == LoadingProgressSupport.field_t) {
+          LoadingProgressSupport.field_t = new Sprite(this.field_v, this.field_q);
+          ArchiveProvider.a(LoadingProgressSupport.field_t, 127);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(21533, 0, 0);
           super.drawWidget(param0, -param1 - this.field_u, -param2 - this.field_t, param3);
           PlaceEffluviumOreEditorTool.popRasterTarget(true);
-          mn.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
+          LoadingProgressSupport.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
           return;
         }
-        if (this.field_v > mn.field_t.field_y) {
-          mn.field_t = new Sprite(this.field_v, this.field_q);
-          ArchiveProvider.a(mn.field_t, 127);
+        if (this.field_v > LoadingProgressSupport.field_t.field_y) {
+          LoadingProgressSupport.field_t = new Sprite(this.field_v, this.field_q);
+          ArchiveProvider.a(LoadingProgressSupport.field_t, 127);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(21533, 0, 0);
           super.drawWidget(param0, -param1 - this.field_u, -param2 - this.field_t, param3);
           PlaceEffluviumOreEditorTool.popRasterTarget(true);
-          mn.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
+          LoadingProgressSupport.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
           return;
         }
-        if (mn.field_t.field_C >= this.field_q) {
-          ArchiveProvider.a(mn.field_t, 127);
+        if (LoadingProgressSupport.field_t.field_C >= this.field_q) {
+          ArchiveProvider.a(LoadingProgressSupport.field_t, 127);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(21533, 0, 0);
           super.drawWidget(param0, -param1 - this.field_u, -param2 - this.field_t, param3);
           PlaceEffluviumOreEditorTool.popRasterTarget(true);
-          mn.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
+          LoadingProgressSupport.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
           return;
         }
-        mn.field_t = new Sprite(this.field_v, this.field_q);
-        ArchiveProvider.a(mn.field_t, 127);
+        LoadingProgressSupport.field_t = new Sprite(this.field_v, this.field_q);
+        ArchiveProvider.a(LoadingProgressSupport.field_t, 127);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(21533, 0, 0);
         super.drawWidget(param0, -param1 - this.field_u, -param2 - this.field_t, param3);
         PlaceEffluviumOreEditorTool.popRasterTarget(true);
-        mn.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
+        LoadingProgressSupport.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
     }
 
     final static void startTrackedMineBeep(int param0, int param1) {

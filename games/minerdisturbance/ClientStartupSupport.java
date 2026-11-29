@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eb {
+final class ClientStartupSupport {
     static IntrusiveDeque field_f;
     static int field_b;
     static FrameTimer field_d;
@@ -31,13 +31,13 @@ final class eb {
         field_c = null;
     }
 
-    final static void a(byte param0) {
+    final static void enterInteractiveLoginStage(byte param0) {
         if (fh.field_b == 10) {
-          dg.a((byte) 117);
+          InteractiveLoginLauncher.launchInteractiveLogin((byte) 117);
           fh.field_b = 11;
         } else {
           if (!ClearFluidEditorTool.b(false)) {
-            dg.a((byte) 117);
+            InteractiveLoginLauncher.launchInteractiveLogin((byte) 117);
             fh.field_b = 11;
           }
         }
@@ -56,7 +56,7 @@ final class eb {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 <= 122) {
-            eb.clearStaticReferences((byte) 53);
+            ClientStartupSupport.clearStaticReferences((byte) 53);
           }
           stackIn_3_0 = param0.tryLoadAllGroups(-1);
           return stackIn_3_0;

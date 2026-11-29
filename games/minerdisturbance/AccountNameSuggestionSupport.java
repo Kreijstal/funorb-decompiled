@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class en {
+final class AccountNameSuggestionSupport {
     static String[] field_a;
     static int[] field_b;
 
@@ -21,7 +21,7 @@ final class en {
         return var1Lifetime1.payload;
     }
 
-    final static void a(String[] args, int param1) {
+    final static void publishAccountNameSuggestions(String[] args, int param1) {
         RuntimeException var2 = null;
         String[] var3 = null;
         RuntimeException stackIn_11_0 = null;
@@ -34,7 +34,7 @@ final class en {
           }
           if (param1 != 18423) {
             var3 = (String[]) null;
-            en.a((String[]) null, 63);
+            AccountNameSuggestionSupport.publishAccountNameSuggestions((String[]) null, 63);
           }
           if (FullscreenStatusDialog.field_Z == null) {
             return;
@@ -59,7 +59,7 @@ final class en {
         field_a = null;
         field_b = null;
         if (param0 != 10) {
-          en.encodeMineHintHistory((byte) -13);
+          AccountNameSuggestionSupport.encodeMineHintHistory((byte) -13);
         }
     }
 

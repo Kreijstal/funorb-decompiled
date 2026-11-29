@@ -61,7 +61,7 @@ final class PasswordValidator extends TextFieldValidator {
             return (String) (stackIn_2_0);
           }
           var5 = var4;
-          if (FrameTimer.a(-78, var5)) {
+          if (FrameTimer.hasInvalidPasswordLength(-78, var5)) {
             stackIn_6_0 = MineGridAndClientState.field_a;
             return stackIn_6_0;
           }
@@ -75,18 +75,18 @@ final class PasswordValidator extends TextFieldValidator {
           }
           var6 = -127 % ((param0 - 49) / 56);
           if (this.containsEmailComponent(0, param1)) {
-            stackIn_16_0 = sj.field_e;
+            stackIn_16_0 = LoginMethodPreference.field_e;
             return stackIn_16_0;
           }
           if (0 >= var7.length()) {
             stackIn_19_0 = EmailValidationError.field_c;
             return stackIn_19_0;
           }
-          if (im.a(var5, 0, var7)) {
+          if (GamePacketInput.excludesTextAndItsReverse(var5, 0, var7)) {
             stackIn_22_0 = MineEditorShortcut.field_r;
             return stackIn_22_0;
           }
-          if (a.a((byte) 121, var5, var7)) {
+          if (a.containsTextOrReverseIgnoringUnderscores((byte) 121, var5, var7)) {
             stackIn_26_0 = MineFluidGrid.field_f;
             return stackIn_26_0;
           }
@@ -155,7 +155,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_2_0 = CsvAndClientPacketSupport.field_d;
             return stackIn_2_0;
           }
-          if (!NamedRgbSpriteLoader.a(var3, (byte) -76, var4)) {
+          if (!NamedRgbSpriteLoader.passesPasswordRestrictions(var3, (byte) -76, var4)) {
             stackIn_5_0 = CsvAndClientPacketSupport.field_d;
             return stackIn_5_0;
           }

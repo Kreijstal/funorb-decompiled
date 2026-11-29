@@ -1149,15 +1149,15 @@ final class MineEntity {
               }
               if (ValidatedTextField.field_V) {
                 if (MineEditorShortcut.field_s > 0) {
-                  eb.field_b = eb.field_b + var4Lifetime1Lifetime1;
-                  if (eb.field_b > 100000 &&
+                  ClientStartupSupport.field_b = ClientStartupSupport.field_b + var4Lifetime1Lifetime1;
+                  if (ClientStartupSupport.field_b > 100000 &&
                     AchievementPopupEntry.field_o == 1) {
                     fn.unlockMineAchievement(19, 236, 3);
                   }
                 }
                 if (!LoginCredentials.field_c) {
-                  eb.field_e = eb.field_e + var4Lifetime1Lifetime1;
-                  if (eb.field_e > 100000 &&
+                  ClientStartupSupport.field_e = ClientStartupSupport.field_e + var4Lifetime1Lifetime1;
+                  if (ClientStartupSupport.field_e > 100000 &&
                     1 == AchievementPopupEntry.field_o) {
                     fn.unlockMineAchievement(21, 234, 3);
                   }

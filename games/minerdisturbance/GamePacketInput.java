@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class im {
+final class GamePacketInput {
     static AudioOutput field_b;
     static int field_c;
     static ChatHistoryEntry[] field_a;
@@ -10,7 +10,7 @@ final class im {
         try {
           AccountCreationResultPanel.field_xb = param2;
           if (param1 <= 68) {
-            im.clearStaticReferences(-65);
+            GamePacketInput.clearStaticReferences(-65);
           }
           wk.field_c = param0;
         } catch (RuntimeException runtimeException) {
@@ -26,7 +26,7 @@ final class im {
         field_b = null;
     }
 
-    final static boolean a(int[] param0, int param1) {
+    final static boolean pollIncomingGamePacket(int[] param0, int param1) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException stackIn_37_0 = null;
@@ -44,17 +44,17 @@ final class im {
           if (GuestPlayConfirmationForm.field_Q != SoftwareMesh.field_c) {
             return false;
           }
-          var2_long = sf.correctedCurrentTimeMillis((byte) 116);
+          var2_long = MonotonicClientClock.correctedCurrentTimeMillis((byte) 116);
           if (SecondaryNodeDeque.field_f != param1 &&
-            qh.field_a < 0) {
+            CheckboxWidgetRenderer.field_a < 0) {
             var4_ref_jn = (RankingResponseHandler) (MinerMarket.field_m.beginForward(74));
             if (var4_ref_jn != null &&
               var2_long > var4_ref_jn.field_o) {
               var4_ref_jn.unlink(34);
               PlaceRockEditorTool.field_d = var4_ref_jn.field_s.length;
-              kj.field_a.position = 0;
+              IncomingGamePacketState.field_a.position = 0;
               for (var5_int = 0; PlaceRockEditorTool.field_d > var5_int; var5_int++) {
-                kj.field_a.payload[var5_int] = var4_ref_jn.field_s[var5_int];
+                IncomingGamePacketState.field_a.payload[var5_int] = var4_ref_jn.field_s[var5_int];
               }
               HighscoreRequest.field_s = rd.field_a;
               rd.field_a = MeshMaterial.field_a;
@@ -64,24 +64,24 @@ final class im {
             }
           }
           while (true) {
-            if (0 > qh.field_a) {
-              kj.field_a.position = 0;
+            if (0 > CheckboxWidgetRenderer.field_a) {
+              IncomingGamePacketState.field_a.position = 0;
               if (!IntrusiveDeque.a(param1 ^ 0, 1)) {
                 return false;
               }
-              qh.field_a = kj.field_a.readCipheredByte((byte) 0);
-              kj.field_a.position = 0;
-              PlaceRockEditorTool.field_d = param0[qh.field_a];
+              CheckboxWidgetRenderer.field_a = IncomingGamePacketState.field_a.readCipheredByte((byte) 0);
+              IncomingGamePacketState.field_a.position = 0;
+              PlaceRockEditorTool.field_d = param0[CheckboxWidgetRenderer.field_a];
             }
-            if (!kj.b(-9319)) {
+            if (!IncomingGamePacketState.readPendingPacketPayload(-9319)) {
               return false;
             }
             if (0 == SecondaryNodeDeque.field_f) {
               HighscoreRequest.field_s = rd.field_a;
               rd.field_a = MeshMaterial.field_a;
               MeshMaterial.field_a = AlphaWidgetContainer.field_K;
-              AlphaWidgetContainer.field_K = qh.field_a;
-              qh.field_a = -1;
+              AlphaWidgetContainer.field_K = CheckboxWidgetRenderer.field_a;
+              CheckboxWidgetRenderer.field_a = -1;
               return true;
             }
             var4 = SecondaryNodeDeque.field_f;
@@ -91,12 +91,12 @@ final class im {
                 var4 = 0;
               }
             }
-            var5 = new RankingResponseHandler((long)var4 + var2_long, qh.field_a, new byte[PlaceRockEditorTool.field_d]);
+            var5 = new RankingResponseHandler((long)var4 + var2_long, CheckboxWidgetRenderer.field_a, new byte[PlaceRockEditorTool.field_d]);
             for (var6 = 0; PlaceRockEditorTool.field_d > var6; var6++) {
-              var5.field_s[var6] = kj.field_a.payload[var6];
+              var5.field_s[var6] = IncomingGamePacketState.field_a.payload[var6];
             }
             MinerMarket.field_m.addLast((byte) 50, var5);
-            qh.field_a = -1;
+            CheckboxWidgetRenderer.field_a = -1;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -112,16 +112,16 @@ final class im {
         }
     }
 
-    final static void a(byte param0) {
-        AccountRequestState.field_c = AchievementSubmission.e(105);
+    final static void initializeAccountDialogs(byte param0) {
+        AccountRequestState.field_c = AchievementSubmission.getDefaultWidgetTheme(105);
         if (param0 != 79) {
           return;
         }
         mb.field_b = new ModalDialogHost();
-        MineDebrisParticles.a(true, true, -57);
+        MineDebrisParticles.openLoginPanelWithMode(true, true, -57);
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean excludesTextAndItsReverse(String param0, int param1, String param2) {
         String var3 = null;
         boolean stackIn_12_0 = false;
         RuntimeException stackIn_15_0 = null;
@@ -159,11 +159,11 @@ final class im {
         }
     }
 
-    final static sj[] getLoginMethodPreferences(int param0) {
+    final static LoginMethodPreference[] getLoginMethodPreferences(int param0) {
         if (param0 <= 103) {
-          return (sj[]) null;
+          return (LoginMethodPreference[]) null;
         }
-        return new sj[]{ak.field_b, ArchiveLoadRequirement.field_e, ToggleEndGameScreenAction.field_d};
+        return new LoginMethodPreference[]{ak.field_b, ArchiveLoadRequirement.field_e, ToggleEndGameScreenAction.field_d};
     }
 
     final static void decodeIndexedSpriteSheet(int param0, byte[] param1) {

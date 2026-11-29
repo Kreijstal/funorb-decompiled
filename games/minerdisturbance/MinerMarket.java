@@ -157,7 +157,7 @@ final class MinerMarket {
               this.field_f = this.field_f + this.field_g[var5Lifetime1];
             }
           }
-          kj.a(1, param1 - 22174);
+          IncomingGamePacketState.setGameScoreMultiplier(1, param1 - 22174);
           qe.field_b[7] = true;
           qe.field_b[2] = true;
           qe.field_b[3] = true;
@@ -226,19 +226,19 @@ final class MinerMarket {
             if (param2 == 12) {
               if (!qe.field_b[12]) {
                 if (var5Lifetime2 != 0) {
-                  kj.a(MarkerSlider.getGameScoreMultiplier(false) * 2, -22156);
+                  IncomingGamePacketState.setGameScoreMultiplier(MarkerSlider.getGameScoreMultiplier(false) * 2, -22156);
                 }
               } else {
-                kj.a(MarkerSlider.getGameScoreMultiplier(false) / 2, -22156);
+                IncomingGamePacketState.setGameScoreMultiplier(MarkerSlider.getGameScoreMultiplier(false) / 2, -22156);
               }
             } else {
               if (param2 == 13) {
                 if (!qe.field_b[13]) {
                   if (var5Lifetime2 != 0) {
-                    kj.a(3 * MarkerSlider.getGameScoreMultiplier(false), -22156);
+                    IncomingGamePacketState.setGameScoreMultiplier(3 * MarkerSlider.getGameScoreMultiplier(false), -22156);
                   }
                 } else {
-                  kj.a(MarkerSlider.getGameScoreMultiplier(false) / 3, -22156);
+                  IncomingGamePacketState.setGameScoreMultiplier(MarkerSlider.getGameScoreMultiplier(false) / 3, -22156);
                 }
               }
             }
@@ -345,19 +345,19 @@ final class MinerMarket {
         ClearFluidEditorTool.field_b = false;
         ProxySocketConnector.field_i = null;
         if (MusicPatchPcmStream.field_B) {
-          sj.field_h.showConnectionFailure((byte) -97);
+          LoginMethodPreference.field_h.showConnectionFailure((byte) -97);
         } else {
           var1 = a.field_d;
           if (var1 > 0) {
             if (1 != var1) {
               ProxySocketConnector.field_i = oa.substituteIndexedPlaceholders((byte) -99, SoftwareMesh.field_A, new String[]{Integer.toString(var1)});
             } else {
-              ProxySocketConnector.field_i = qg.field_g;
+              ProxySocketConnector.field_i = DialWidgetRenderer.field_g;
             }
-            ProxySocketConnector.field_i = in.a(new CharSequence[]{(CharSequence) ((Object) ProxySocketConnector.field_i), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) eb.field_a)}, -1);
+            ProxySocketConnector.field_i = in.joinText(new CharSequence[]{(CharSequence) ((Object) ProxySocketConnector.field_i), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ClientStartupSupport.field_a)}, -1);
           }
-          sj.field_h.closeDialog(2121792);
-          SoftwareMesh.a(53);
+          LoginMethodPreference.field_h.closeDialog(2121792);
+          SoftwareMesh.showProgressDialog(53);
         }
     }
 
@@ -378,17 +378,17 @@ final class MinerMarket {
         if (qe.field_b[12] &&
           qe.field_b[13]) {
           if (MarkerSlider.getGameScoreMultiplier(false) != 6) {
-            kj.a(6, -22156);
+            IncomingGamePacketState.setGameScoreMultiplier(6, -22156);
           }
         } else {
           if (!qe.field_b[12]) {
             if (qe.field_b[13] &&
               MarkerSlider.getGameScoreMultiplier(false) != 3) {
-              kj.a(3, -22156);
+              IncomingGamePacketState.setGameScoreMultiplier(3, -22156);
             }
           } else {
             if (2 != MarkerSlider.getGameScoreMultiplier(false)) {
-              kj.a(2, param0 ^ 22157);
+              IncomingGamePacketState.setGameScoreMultiplier(2, param0 ^ 22157);
             }
           }
         }
@@ -1009,7 +1009,7 @@ final class MinerMarket {
         this.drawMarketActionLabel(stackIn_89_1, stackIn_90_2, ((StringBuilder) (Object) stackIn_92_3).append(stackIn_93_4).toString(), 315, (byte) -66, false);
         stackIn_95_1 = 450;
         stackIn_96_2 = (-3 == this.field_a);
-        this.drawMarketActionLabel(stackIn_95_1, stackIn_96_2, mn.field_v, 40, (byte) -66, false);
+        this.drawMarketActionLabel(stackIn_95_1, stackIn_96_2, LoadingProgressSupport.field_v, 40, (byte) -66, false);
         if (0 == this.field_f) {
           a.field_a[this.field_b + 16].draw(this.field_v + 590, -a.field_a[0].field_u - a.field_a[0].field_C + 480);
         }
@@ -1114,7 +1114,7 @@ final class MinerMarket {
                                       }
                                     } else {
                                       RichTextWidget.field_K[12].drawOpaque(487, 326);
-                                      var13_ref = qh.field_d;
+                                      var13_ref = CheckboxWidgetRenderer.field_d;
                                     }
                                   } else {
                                     RichTextWidget.field_K[12].drawOpaque(487, 326);
@@ -1137,7 +1137,7 @@ final class MinerMarket {
                       }
                     } else {
                       RichTextWidget.field_K[9].drawOpaque(487, 326);
-                      var13_ref = mn.field_w[ah.field_f];
+                      var13_ref = LoadingProgressSupport.field_w[ah.field_f];
                     }
                   } else {
                     RichTextWidget.field_K[7].drawOpaque(487, 326);
@@ -1214,7 +1214,7 @@ final class MinerMarket {
           if (ah.field_f == 1) {
             this.field_f = 6;
           }
-          kj.a(1, -22156);
+          IncomingGamePacketState.setGameScoreMultiplier(1, -22156);
           if (ah.field_f != AchievementPopupEntry.field_o) {
             for (var3_int = 0; var3_int < 21; var3_int++) {
               qe.field_b[var3_int] = false;
@@ -1227,10 +1227,10 @@ final class MinerMarket {
               if (qe.field_b[var5]) {
                 this.field_f = this.field_f - this.field_g[var5];
                 if (var5 == 12) {
-                  kj.a(2 * MarkerSlider.getGameScoreMultiplier(false), -22156);
+                  IncomingGamePacketState.setGameScoreMultiplier(2 * MarkerSlider.getGameScoreMultiplier(false), -22156);
                 }
                 if (13 == var5) {
-                  kj.a(MarkerSlider.getGameScoreMultiplier(false) * 3, -22156);
+                  IncomingGamePacketState.setGameScoreMultiplier(MarkerSlider.getGameScoreMultiplier(false) * 3, -22156);
                 }
               }
               var5++;

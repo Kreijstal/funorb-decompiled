@@ -118,7 +118,7 @@ final class MineHintAndSpriteState {
               var9 = param0.getParameter("cookieprefix");
               var3 = var9 + "settings";
               var4 = (String) (JavaScriptBridge.callWithoutArguments((byte) 18, "getcookies", param0));
-              var5 = h.splitOnCharacter(';', param1, var4);
+              var5 = ClientTextAndRasterSupport.splitOnCharacter(';', param1, var4);
               for (var6 = 0; var6 < var5.length; var6++) {
                 var7 = var5[var6].indexOf('=');
                 if (var7 >= 0 &&

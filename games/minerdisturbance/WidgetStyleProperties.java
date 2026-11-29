@@ -187,8 +187,8 @@ class WidgetStyleProperties extends ja {
     final static void a(boolean param0) {
         String var1 = null;
         if (MusicPatchPcmStream.field_B) {
-          if (sj.field_h != null) {
-            sj.field_h.closeDialog(2121792);
+          if (LoginMethodPreference.field_h != null) {
+            LoginMethodPreference.field_h.closeDialog(2121792);
           }
           var1 = LoginCredentials.c(105);
           MidiPcmStream.field_D = new LoginPanel(var1, (String) null, param0, false, false);
@@ -212,7 +212,7 @@ class WidgetStyleProperties extends ja {
         int var6;
         var6 = MinerDisturbance.field_ab;
         var2 = 0;
-        var3 = mn.field_x;
+        var3 = LoadingProgressSupport.field_x;
         if (5 > var3) {
           var2 = 8192 * (var3 * var3) / 1100;
         } else {

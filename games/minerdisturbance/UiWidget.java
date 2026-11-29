@@ -163,20 +163,20 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static AccountTextInput f(int param0) {
+    final static AccountTextInput getAccountNameInput(int param0) {
         String var1 = null;
         if (param0 == 0) {
-          var1 = QuickChatPhrase.b((byte) 121);
+          var1 = QuickChatPhrase.getAccountNameForCurrentFlow((byte) 121);
           if (var1 != null &&
             var1.indexOf('@') >= 0) {
             var1 = "";
           }
-          return new AccountTextInput(QuickChatPhrase.b((byte) 126), PcmOutputWorker.a((byte) -110));
+          return new AccountTextInput(QuickChatPhrase.getAccountNameForCurrentFlow((byte) 126), PcmOutputWorker.a((byte) -110));
         }
         return (AccountTextInput) null;
     }
 
-    final static void e(int param0) {
+    final static void openAccountCreationForm(int param0) {
         if (param0 == 26313) {
           kb.field_b = new AccountRegistrationPanel();
           de.field_a.replaceContent((byte) -65, (UiWidget) (kb.field_b));
@@ -514,7 +514,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param1) {
-            UiWidget.f(63);
+            UiWidget.getAccountNameInput(63);
           }
           if (param3.containsKey(this)) {
             discarded$1 = param0.append("<circular [0x").append(Integer.toHexString(this.hashCode())).append("]>");
@@ -562,9 +562,9 @@ class UiWidget extends IntrusiveNode {
         return false;
     }
 
-    final static boolean j(int param0) {
+    final static boolean hasStartupIntroFinished(int param0) {
         int var1 = 95 % ((param0 - 10) / 57);
-        return 250 < mn.field_x ? true : false;
+        return 250 < LoadingProgressSupport.field_x ? true : false;
     }
 
     final static int countCharacterOccurrences(byte param0, char param1, CharSequence param2) {
@@ -657,7 +657,7 @@ class UiWidget extends IntrusiveNode {
             discarded$2 = param1.append(" mouseover");
           }
           if (param2 != 34) {
-            UiWidget.j(27);
+            UiWidget.hasStartupIntroFinished(27);
           }
           if (this.isFocused(48)) {
             discarded$3 = param1.append(" focused");

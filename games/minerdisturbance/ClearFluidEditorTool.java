@@ -55,7 +55,7 @@ final class ClearFluidEditorTool implements MineEditorAction {
         var4 = MinerDisturbance.field_ab;
         try {
           if (SavedDataReadRequest.field_u >= 10) {
-            if (UiWidget.j(-63)) {
+            if (UiWidget.hasStartupIntroFinished(-63)) {
               if (fh.field_b != 0) {
                 IsaacRandom.a(-752960408, param1);
               } else {

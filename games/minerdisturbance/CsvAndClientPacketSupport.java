@@ -170,8 +170,8 @@ final class CsvAndClientPacketSupport {
           }
           var2_intLifetime2 = param1.readUnsignedByte((byte) -54);
           PlaceEffluviumOreEditorTool.field_h = PlaceEffluviumOreEditorTool.field_h + (var2_intLifetime2 >> 1);
-          fl.field_c = var2_intLifetime2 << 16 & 65536;
-          fl.field_c = fl.field_c + param1.readUnsignedShort(param0 + 40);
+          MarkerSliderRenderer.field_c = var2_intLifetime2 << 16 & 65536;
+          MarkerSliderRenderer.field_c = MarkerSliderRenderer.field_c + param1.readUnsignedShort(param0 + 40);
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "fg.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

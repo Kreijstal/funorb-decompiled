@@ -39,7 +39,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           field_xb = (ResourceArchive) null;
         }
         if (this.field_zb) {
-          MineDebrisParticles.a(false, true, -84);
+          MineDebrisParticles.openLoginPanelWithMode(false, true, -84);
           return;
         }
         try {
@@ -80,7 +80,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param0.message;
               if (param0.statusCode == 248) {
                 if (!param2) {
-                  h.a(false);
+                  ClientTextAndRasterSupport.a(false);
                 }
                 var4 = StartupMediaSupport.field_c;
                 this.field_zb = true;

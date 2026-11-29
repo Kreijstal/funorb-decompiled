@@ -53,7 +53,7 @@ final class QuickChatPhrase extends DualLinkNode {
               }
             }
           } else {
-            this.field_w = h.splitOnCharacter('<', true, param2.readString(false));
+            this.field_w = ClientTextAndRasterSupport.splitOnCharacter('<', true, param2.readString(false));
           }
           if (param1 <= 91) {
             this.field_v = (int[][]) null;
@@ -76,7 +76,7 @@ final class QuickChatPhrase extends DualLinkNode {
     final static void decreaseSoundEffectVolumeStep(boolean param0) {
         int var1 = 0;
         if (param0) {
-          QuickChatPhrase.b((byte) -36);
+          QuickChatPhrase.getAccountNameForCurrentFlow((byte) -36);
         }
         if (EmailLoginCredentials.field_f > 32) {
           var1 = EmailLoginCredentials.field_f % 32;
@@ -89,7 +89,7 @@ final class QuickChatPhrase extends DualLinkNode {
         }
     }
 
-    final static String b(byte param0) {
+    final static String getAccountNameForCurrentFlow(byte param0) {
         if (param0 <= 115) {
           return (String) null;
         }
@@ -142,7 +142,7 @@ final class QuickChatPhrase extends DualLinkNode {
             break;
           }
           if (param0 != 32768) {
-            QuickChatPhrase.b((byte) -29);
+            QuickChatPhrase.getAccountNameForCurrentFlow((byte) -29);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

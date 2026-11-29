@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class gk extends DefaultTextWidgetRenderer {
+class GradientBorderTextRenderer extends DefaultTextWidgetRenderer {
     static QuickChatParameterType field_s;
 
     public final void paintWidget(int param0, int param1, UiWidget param2, int param3, boolean param4) {
@@ -24,7 +24,7 @@ class gk extends DefaultTextWidgetRenderer {
           MineEditorShortcut.a(param1 + 0, param0);
           return var2;
         }
-        gk.requestAchievementFlags(-117, -125);
+        GradientBorderTextRenderer.requestAchievementFlags(-117, -125);
         var2Lifetime1 = new AchievementQuery();
         StatefulWidgetRenderer.field_v.addLast((byte) 103, var2Lifetime1);
         MineEditorShortcut.a(param1 + 0, param0);
@@ -40,11 +40,11 @@ class gk extends DefaultTextWidgetRenderer {
         field_s = null;
     }
 
-    gk(int param0) {
+    GradientBorderTextRenderer(int param0) {
         this(FinishEditingAction.field_d, param0);
     }
 
-    gk(BitmapFont param0, int param1) {
+    GradientBorderTextRenderer(BitmapFont param0, int param1) {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.field_I, -1, 2147483647, false);
     }
 
@@ -54,18 +54,18 @@ class gk extends DefaultTextWidgetRenderer {
         int var7;
         HighscoreRequest var5Lifetime1;
         var7 = MinerDisturbance.field_ab;
-        var5 = (HighscoreRequest) (sj.field_g.beginForward(107));
+        var5 = (HighscoreRequest) (LoginMethodPreference.field_g.beginForward(107));
         while (var5 != null) {
           if (~param2 == ~var5.field_q) {
             return var5;
           }
-          var5 = (HighscoreRequest) (sj.field_g.nextForward((byte) 56));
+          var5 = (HighscoreRequest) (LoginMethodPreference.field_g.nextForward((byte) 56));
         }
         var5Lifetime1 = new HighscoreRequest();
         var5Lifetime1.field_q = param2;
         var5Lifetime1.field_r = param4;
         var5Lifetime1.field_v = param1;
-        sj.field_g.addLast((byte) -94, var5Lifetime1);
+        LoginMethodPreference.field_g.addLast((byte) -94, var5Lifetime1);
         var6 = 51 / ((50 - param3) / 50);
         HighscoreRequest.writeHighscoreRequestPacket((byte) 126, param0, var5Lifetime1);
         return var5Lifetime1;

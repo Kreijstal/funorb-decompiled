@@ -75,10 +75,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     private final void submitLogin(int param0) {
         int var2;
-        if (dl.a(55) ||
+        if (dl.isInteractiveLoginEnabled(55) ||
           !(this.field_P.field_s.length() <= 0) &&
           !(0 >= this.field_L.field_s.length())) {
-          sj.a(this.field_L.field_s, 19260, this.field_P.field_s);
+          LoginMethodPreference.a(this.field_L.field_s, 19260, this.field_P.field_s);
         }
         var2 = 33 % ((param0 - 78) / 45);
     }
@@ -131,7 +131,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        sj var9 = null;
+        LoginMethodPreference var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {
@@ -170,8 +170,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_Q = new InteractiveWidget(o.field_b, (WidgetEventListener) null);
             this.field_P.field_E = false;
           }
-          this.field_P.field_A = (WidgetRenderer) ((Object) new gk(10000536));
-          this.field_L.field_A = (WidgetRenderer) ((Object) new mn(10000536));
+          this.field_P.field_A = (WidgetRenderer) ((Object) new GradientBorderTextRenderer(10000536));
+          this.field_L.field_A = (WidgetRenderer) ((Object) new LoadingProgressSupport(10000536));
           var6 = new TintedButtonRenderer();
           this.field_S.field_A = (WidgetRenderer) ((Object) var6);
           if (null != this.field_Q) {
@@ -185,12 +185,12 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_J.field_n = ha.field_f;
           }
           if (this.field_N) {
-            this.field_Q.field_n = eb.field_c;
+            this.field_Q.field_n = ClientStartupSupport.field_c;
           } else {
             if (!this.field_O) {
               this.field_Q.field_A = (WidgetRenderer) ((Object) new nc());
             } else {
-              this.field_Q.field_n = si.field_c;
+              this.field_Q.field_n = ClientConnectionSupport.field_c;
               this.field_Q.field_A = (WidgetRenderer) ((Object) new nc());
             }
           }
@@ -308,7 +308,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static void p(int param0) {
+    final static void decreaseMusicVolumeStep(int param0) {
         int var1 = 0;
         if (NetworkArchiveRequest.field_J <= 32) {
           QuickChatPhrase.setGameMusicVolume(0, (byte) 44);
@@ -332,7 +332,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String normalizeAccountName(int param0, CharSequence param1) {
         int var6 = 0;
         StringBuilder discarded$0 = null;
         Object stackIn_3_0 = null;
@@ -421,7 +421,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         try {
           if (param2 != this.field_S) {
             if (param2 == this.field_J) {
-              UiWidget.e(param1 ^ 26319);
+              UiWidget.openAccountCreationForm(param1 ^ 26319);
             } else {
               if (param2 == this.field_Q) {
                 if (this.field_N) {

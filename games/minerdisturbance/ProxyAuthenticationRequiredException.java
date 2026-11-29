@@ -17,10 +17,10 @@ final class ProxyAuthenticationRequiredException extends IOException {
 
     final static QuickChatParameterType[] getQuickChatParameterTypes(int param0) {
         if (param0 == -5596) {
-          return new QuickChatParameterType[]{gk.field_s, kb.field_e, MineMenuRenderSupport.field_a, CanvasSupport.field_b, AlternateEncodedNameLoginCredentials.field_l, ContentTransitionDialog.field_jb, SecondaryNodeDeque.field_a, EmailLoginCredentials.field_i, sj.field_a, WhirlpoolHasher.field_h, dl.field_e, IndexedSpriteState.field_i, dg.field_a, MatchingFieldValidator.field_l};
+          return new QuickChatParameterType[]{GradientBorderTextRenderer.field_s, kb.field_e, MineMenuRenderSupport.field_a, CanvasSupport.field_b, AlternateEncodedNameLoginCredentials.field_l, ContentTransitionDialog.field_jb, SecondaryNodeDeque.field_a, EmailLoginCredentials.field_i, LoginMethodPreference.field_a, WhirlpoolHasher.field_h, dl.field_e, IndexedSpriteState.field_i, InteractiveLoginLauncher.field_a, MatchingFieldValidator.field_l};
         }
         field_c = -6;
-        return new QuickChatParameterType[]{gk.field_s, kb.field_e, MineMenuRenderSupport.field_a, CanvasSupport.field_b, AlternateEncodedNameLoginCredentials.field_l, ContentTransitionDialog.field_jb, SecondaryNodeDeque.field_a, EmailLoginCredentials.field_i, sj.field_a, WhirlpoolHasher.field_h, dl.field_e, IndexedSpriteState.field_i, dg.field_a, MatchingFieldValidator.field_l};
+        return new QuickChatParameterType[]{GradientBorderTextRenderer.field_s, kb.field_e, MineMenuRenderSupport.field_a, CanvasSupport.field_b, AlternateEncodedNameLoginCredentials.field_l, ContentTransitionDialog.field_jb, SecondaryNodeDeque.field_a, EmailLoginCredentials.field_i, LoginMethodPreference.field_a, WhirlpoolHasher.field_h, dl.field_e, IndexedSpriteState.field_i, InteractiveLoginLauncher.field_a, MatchingFieldValidator.field_l};
     }
 
     ProxyAuthenticationRequiredException(String param0) {
@@ -44,14 +44,14 @@ final class ProxyAuthenticationRequiredException extends IOException {
           var7 = param4[param1].field_x;
           param4[0].draw(param2, param0);
           param4[2].draw(param3 + param2 - var6, param0);
-          SoftwareRasterizer.saveClip(en.field_b);
+          SoftwareRasterizer.saveClip(AccountNameSuggestionSupport.field_b);
           SoftwareRasterizer.intersectClip(param2 + var5_int, param0, param2 - (-param3 + var6), param0 + param4[1].field_A);
           var8 = param2 + var5_int;
           var9 = param3 + param2 - var6;
           for (param2 = var8; var9 > param2; param2 = param2 + var7) {
             param4[1].draw(param2, param0);
           }
-          SoftwareRasterizer.restoreClip(en.field_b);
+          SoftwareRasterizer.restoreClip(AccountNameSuggestionSupport.field_b);
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "pm.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

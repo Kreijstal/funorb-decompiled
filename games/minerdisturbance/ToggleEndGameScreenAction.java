@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ToggleEndGameScreenAction implements MineEditorAction {
-    static sj field_d;
+    static LoginMethodPreference field_d;
     static int field_c;
     static String field_b;
     static int[] field_a;
@@ -98,7 +98,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-111, "error_js5connect");
                 if (var2 != null) {
-                  kj.field_b = FullscreenStatusDialog.a(var2, -118);
+                  IncomingGamePacketState.field_b = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = PasswordValidator.a(param0 - 9363, "login_gameupdated");
                 if (var2 != null) {
@@ -134,7 +134,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-124, "ticketing_oneunread");
                 if (var2 != null) {
-                  qg.field_g = FullscreenStatusDialog.a(var2, 62);
+                  DialWidgetRenderer.field_g = FullscreenStatusDialog.a(var2, 62);
                 }
                 var2 = PasswordValidator.a(-107, "ticketing_xunread");
                 if (var2 != null) {
@@ -142,7 +142,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-125, "ticketing_gotowebsite");
                 if (var2 != null) {
-                  eb.field_a = FullscreenStatusDialog.a(var2, 22);
+                  ClientStartupSupport.field_a = FullscreenStatusDialog.a(var2, 22);
                 }
                 var2 = PasswordValidator.a(param0 ^ 9312, "ticketing_waitingformessages");
                 if (var2 != null) {
@@ -1176,7 +1176,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(78, "warning_ifyouquit");
                 if (null != var2) {
-                  eb.field_c = FullscreenStatusDialog.a(var2, param0 - 9200);
+                  ClientStartupSupport.field_c = FullscreenStatusDialog.a(var2, param0 - 9200);
                 }
                 var2 = PasswordValidator.a(43, "warning_ifyouquitorleavepage");
                 if (null != var2) {
@@ -1492,7 +1492,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(param0 - 9373, "create_agreeterms");
                 if (var2 != null) {
-                  eb.field_g = FullscreenStatusDialog.a(var2, 78);
+                  ClientStartupSupport.field_g = FullscreenStatusDialog.a(var2, 78);
                 }
                 var2 = PasswordValidator.a(param0 ^ -9302, "create_u13terms");
                 if (null != var2) {
@@ -1528,7 +1528,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-114, "login_justplay_tooltip");
                 if (var2 != null) {
-                  si.field_c = FullscreenStatusDialog.a(var2, 49);
+                  ClientConnectionSupport.field_c = FullscreenStatusDialog.a(var2, 49);
                 }
                 var2 = PasswordValidator.a(param0 - 9158, "login_back_tooltip");
                 if (null != var2) {
@@ -1648,7 +1648,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-104, "create_alert_passcontainsemail");
                 if (var2 != null) {
-                  sj.field_e = FullscreenStatusDialog.a(var2, -125);
+                  LoginMethodPreference.field_e = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = PasswordValidator.a(23, "create_alert_passcontainsname_partial");
                 if (null != var2) {
@@ -1879,7 +1879,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-115, "unpacking_graphics");
                 if (null != var2) {
-                  qg.field_e = FullscreenStatusDialog.a(var2, 9);
+                  DialWidgetRenderer.field_e = FullscreenStatusDialog.a(var2, 9);
                 }
                 var2 = PasswordValidator.a(param0 - 9199, "unpacking_models");
                 if (null != var2) {
@@ -1987,7 +1987,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(21, "mainmenu");
                 if (var2 != null) {
-                  mn.field_v = FullscreenStatusDialog.a(var2, 42);
+                  LoadingProgressSupport.field_v = FullscreenStatusDialog.a(var2, 42);
                 }
                 var2 = PasswordValidator.a(-124, "pausemenu");
                 if (var2 != null) {
@@ -2529,27 +2529,27 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-110, "quickchat_shortcut_keys,0");
                 if (null != var2) {
-                  mn.field_u[0] = FullscreenStatusDialog.a(var2, param0 - 9155);
+                  LoadingProgressSupport.field_u[0] = FullscreenStatusDialog.a(var2, param0 - 9155);
                 }
                 var2 = PasswordValidator.a(param0 - 9386, "quickchat_shortcut_keys,1");
                 if (var2 != null) {
-                  mn.field_u[1] = FullscreenStatusDialog.a(var2, -122);
+                  LoadingProgressSupport.field_u[1] = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = PasswordValidator.a(param0 - 9362, "quickchat_shortcut_keys,2");
                 if (var2 != null) {
-                  mn.field_u[2] = FullscreenStatusDialog.a(var2, -120);
+                  LoadingProgressSupport.field_u[2] = FullscreenStatusDialog.a(var2, -120);
                 }
                 var2 = PasswordValidator.a(-125, "quickchat_shortcut_keys,3");
                 if (var2 != null) {
-                  mn.field_u[3] = FullscreenStatusDialog.a(var2, -123);
+                  LoadingProgressSupport.field_u[3] = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = PasswordValidator.a(-114, "quickchat_shortcut_keys,4");
                 if (var2 != null) {
-                  mn.field_u[4] = FullscreenStatusDialog.a(var2, 45);
+                  LoadingProgressSupport.field_u[4] = FullscreenStatusDialog.a(var2, 45);
                 }
                 var2 = PasswordValidator.a(-117, "quickchat_shortcut_keys,5");
                 if (var2 != null) {
-                  mn.field_u[5] = FullscreenStatusDialog.a(var2, DefaultTextWidgetRenderer.bitwiseXor(param0, -9259));
+                  LoadingProgressSupport.field_u[5] = FullscreenStatusDialog.a(var2, DefaultTextWidgetRenderer.bitwiseXor(param0, -9259));
                 }
                 var2 = PasswordValidator.a(param0 ^ 9269, "keychar_the_character_under_questionmark");
                 if (var2 != null) {
@@ -3107,7 +3107,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
     }
 
     static {
-        field_d = new sj("");
+        field_d = new LoginMethodPreference("");
         field_b = "Try again";
     }
 }

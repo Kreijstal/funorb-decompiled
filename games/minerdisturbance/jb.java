@@ -49,7 +49,7 @@ final class jb extends IntrusiveNode {
           MineStoryText.field_c.draw(param3 + (320 - (MineStoryText.field_c.field_x >> 1)), 15);
           var6 = -33 % ((-13 - param1) / 33);
           if (!param0) {
-            stackIn_4_0 = sj.field_d;
+            stackIn_4_0 = LoginMethodPreference.field_d;
           } else {
             stackIn_4_0 = MidiPcmStream.field_x;
           }
@@ -116,21 +116,21 @@ final class jb extends IntrusiveNode {
                 var12 + 32 >= RasterTargetSnapshot.field_w &&
                 var13 <= NodeHashTableIterator.field_e &&
                 NodeHashTableIterator.field_e <= 32 + var13) {
-                if (qh.field_c < 0) {
+                if (CheckboxWidgetRenderer.field_c < 0) {
                   PlaceWalrusEditorTool.field_d[0].draw(var12 - 16, -8 + var13);
-                  if (qh.field_c < 10) {
+                  if (CheckboxWidgetRenderer.field_c < 10) {
                     PlaceWalrusEditorTool.field_d[ph.field_c / 4 % 5].draw(-16 + var12, -8 + var13);
                   }
                 }
                 var15 = var18;
               }
               if (ah.field_e == var18) {
-                if (qh.field_c >= 0) {
-                  if (qh.field_c >= 5) {
-                    PlaceWalrusEditorTool.field_d[qh.field_c].draw(var12 - 16, -8 + var13);
+                if (CheckboxWidgetRenderer.field_c >= 0) {
+                  if (CheckboxWidgetRenderer.field_c >= 5) {
+                    PlaceWalrusEditorTool.field_d[CheckboxWidgetRenderer.field_c].draw(var12 - 16, -8 + var13);
                   } else {
                     PlaceWalrusEditorTool.field_d[0].draw(-16 + var12, var13 - 8);
-                    PlaceWalrusEditorTool.field_d[qh.field_c].draw(var12 - 16, -8 + var13);
+                    PlaceWalrusEditorTool.field_d[CheckboxWidgetRenderer.field_c].draw(var12 - 16, -8 + var13);
                   }
                 } else {
                   mb.field_d[4].draw(var12 - 1, -4 + var13);
@@ -181,81 +181,81 @@ final class jb extends IntrusiveNode {
             } else {
               var21 = var21 + MineAchievementMenu.field_d.field_N * MineAchievementMenu.field_d.drawParagraph(fb.field_g[var15], 290 + param3, var21 - var20, 215, 480, 1, -1, 0, 0, var20);
               if (param4 &&
-                en.field_a[var15] != null) {
+                AccountNameSuggestionSupport.field_a[var15] != null) {
                 var21 += 10;
                 var25_ref = null;
                 if (var16 == 0 && (var15 == 3 ||
                   var15 == 1 ||
                   var15 == 0 ||
                   var15 == 2)) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -118, en.field_a[var15], new String[]{CanvasSupport.a(0, kb.field_c, true, (long)a.field_c, true)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -118, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.a(0, kb.field_c, true, (long)a.field_c, true)});
                 }
                 if (var16 != 0 && (var15 == 14 ||
                   var15 == 15 ||
                   16 == var15 ||
                   var15 == 17 ||
                   25 == var15)) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -119, en.field_a[var15], new String[]{CanvasSupport.a(0, kb.field_c, true, (long)a.field_c, true)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -119, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.a(0, kb.field_c, true, (long)a.field_c, true)});
                 }
                 if (var15 == 4) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -73, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[0]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -73, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[0]});
                 }
                 if (5 == var15) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -95, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[1]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -95, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[1]});
                 }
                 if (var15 == 6) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -84, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[2]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -84, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[2]});
                 }
                 if (var15 == 7) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -77, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[3]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -77, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[3]});
                 }
                 if (8 == var15 ||
                   13 == var15) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -121, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[4]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -121, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[4]});
                 }
                 if (var16 != 0 &&
                   var15 == 18) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -113, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[5]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -113, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[5]});
                 }
                 if (var15 == 9) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -113, en.field_a[var15], new String[]{"" + MidiNoteMask.field_p});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -113, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + MidiNoteMask.field_p});
                 }
                 if (var15 == 11) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -127, en.field_a[var15], new String[]{"" + WidgetTheme.field_q});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -127, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + WidgetTheme.field_q});
                 }
                 if (var15 == 12) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -81, en.field_a[var15], new String[]{"" + SingleChildWidgetContainer.field_H});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -81, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + SingleChildWidgetContainer.field_H});
                 }
                 if (var16 != 0 &&
                   var15 == 19) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -124, en.field_a[var15], new String[]{"" + eb.field_b});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -124, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + ClientStartupSupport.field_b});
                 }
                 if (var16 != 0 &&
                   var15 == 21) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -73, en.field_a[var15], new String[]{"" + eb.field_e});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -73, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + ClientStartupSupport.field_e});
                 }
                 if (var16 != 0 &&
                   24 == var15) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -107, en.field_a[var15], new String[]{"" + TextHotspotBounds.field_r});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -107, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + TextHotspotBounds.field_r});
                 }
                 if (var16 != 0 &&
                   28 == var15) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -124, en.field_a[var15], new String[]{"" + PlaceIronOreEditorTool.field_d});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -124, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + PlaceIronOreEditorTool.field_d});
                 }
                 if (var16 != 0 &&
                   var15 == 27) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -75, en.field_a[var15], new String[]{"" + LabeledWidgetContainer.c((byte) -50), "35"});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -75, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + LabeledWidgetContainer.c((byte) -50), "35"});
                 }
                 if (var16 != 0 &&
                   var15 == 31) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -92, en.field_a[var15], new String[]{"" + BufferedRandomAccessFile.field_h / 50});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -92, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + BufferedRandomAccessFile.field_h / 50});
                 }
                 if (var16 != 0 &&
                   var15 == 26) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -83, en.field_a[var15], new String[]{"" + IntrusiveNode.field_a * 100 / 2800});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -83, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + IntrusiveNode.field_a * 100 / 2800});
                 }
                 if (33 == var15) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -121, en.field_a[var15], new String[]{SoundCache.formatElapsedTime((byte) 115)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -121, AccountNameSuggestionSupport.field_a[var15], new String[]{SoundCache.formatElapsedTime((byte) 115)});
                 }
                 if (var25_ref != null) {
                   MineAchievementMenu.field_d.drawParagraph((String) (var25_ref), 290 + param3, -var20 + var24, 215, 480, 8947848, -1, 0, 0, var20);
@@ -336,7 +336,7 @@ final class jb extends IntrusiveNode {
           MineStoryText.field_c.draw(param3 + (320 - (MineStoryText.field_c.field_x >> 1)), 15);
           var6 = -33 % ((-13 - param1) / 33);
           if (!param0) {
-            stackIn_4_0 = sj.field_d;
+            stackIn_4_0 = LoginMethodPreference.field_d;
           } else {
             stackIn_4_0 = MidiPcmStream.field_x;
           }
@@ -403,21 +403,21 @@ final class jb extends IntrusiveNode {
                 var12 + 32 >= RasterTargetSnapshot.field_w &&
                 var13 <= NodeHashTableIterator.field_e &&
                 NodeHashTableIterator.field_e <= 32 + var13) {
-                if (qh.field_c < 0) {
+                if (CheckboxWidgetRenderer.field_c < 0) {
                   PlaceWalrusEditorTool.field_d[0].draw(var12 - 16, -8 + var13);
-                  if (qh.field_c < 10) {
+                  if (CheckboxWidgetRenderer.field_c < 10) {
                     PlaceWalrusEditorTool.field_d[ph.field_c / 4 % 5].draw(-16 + var12, -8 + var13);
                   }
                 }
                 var15 = var18;
               }
               if (ah.field_e == var18) {
-                if (qh.field_c >= 0) {
-                  if (qh.field_c >= 5) {
-                    PlaceWalrusEditorTool.field_d[qh.field_c].draw(var12 - 16, -8 + var13);
+                if (CheckboxWidgetRenderer.field_c >= 0) {
+                  if (CheckboxWidgetRenderer.field_c >= 5) {
+                    PlaceWalrusEditorTool.field_d[CheckboxWidgetRenderer.field_c].draw(var12 - 16, -8 + var13);
                   } else {
                     PlaceWalrusEditorTool.field_d[0].draw(-16 + var12, var13 - 8);
-                    PlaceWalrusEditorTool.field_d[qh.field_c].draw(var12 - 16, -8 + var13);
+                    PlaceWalrusEditorTool.field_d[CheckboxWidgetRenderer.field_c].draw(var12 - 16, -8 + var13);
                   }
                 } else {
                   mb.field_d[4].draw(var12 - 1, -4 + var13);
@@ -468,81 +468,81 @@ final class jb extends IntrusiveNode {
             } else {
               var21 = var21 + MineAchievementMenu.field_d.field_N * MineAchievementMenu.field_d.drawParagraph(fb.field_g[var15], 290 + param3, var21 - var20, 215, 480, 1, -1, 0, 0, var20);
               if (param4 &&
-                en.field_a[var15] != null) {
+                AccountNameSuggestionSupport.field_a[var15] != null) {
                 var21 += 10;
                 var25_ref = null;
                 if (var16 == 0 && (var15 == 3 ||
                   var15 == 1 ||
                   var15 == 0 ||
                   var15 == 2)) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -118, en.field_a[var15], new String[]{CanvasSupport.a(0, kb.field_c, true, (long)a.field_c, true)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -118, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.a(0, kb.field_c, true, (long)a.field_c, true)});
                 }
                 if (var16 != 0 && (var15 == 14 ||
                   var15 == 15 ||
                   16 == var15 ||
                   var15 == 17 ||
                   25 == var15)) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -119, en.field_a[var15], new String[]{CanvasSupport.a(0, kb.field_c, true, (long)a.field_c, true)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -119, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.a(0, kb.field_c, true, (long)a.field_c, true)});
                 }
                 if (var15 == 4) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -73, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[0]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -73, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[0]});
                 }
                 if (5 == var15) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -95, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[1]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -95, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[1]});
                 }
                 if (var15 == 6) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -84, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[2]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -84, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[2]});
                 }
                 if (var15 == 7) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -77, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[3]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -77, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[3]});
                 }
                 if (8 == var15 ||
                   13 == var15) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -121, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[4]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -121, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[4]});
                 }
                 if (var16 != 0 &&
                   var15 == 18) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -113, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[5]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -113, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[5]});
                 }
                 if (var15 == 9) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -113, en.field_a[var15], new String[]{"" + MidiNoteMask.field_p});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -113, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + MidiNoteMask.field_p});
                 }
                 if (var15 == 11) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -127, en.field_a[var15], new String[]{"" + WidgetTheme.field_q});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -127, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + WidgetTheme.field_q});
                 }
                 if (var15 == 12) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -81, en.field_a[var15], new String[]{"" + SingleChildWidgetContainer.field_H});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -81, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + SingleChildWidgetContainer.field_H});
                 }
                 if (var16 != 0 &&
                   var15 == 19) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -124, en.field_a[var15], new String[]{"" + eb.field_b});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -124, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + ClientStartupSupport.field_b});
                 }
                 if (var16 != 0 &&
                   var15 == 21) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -73, en.field_a[var15], new String[]{"" + eb.field_e});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -73, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + ClientStartupSupport.field_e});
                 }
                 if (var16 != 0 &&
                   24 == var15) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -107, en.field_a[var15], new String[]{"" + TextHotspotBounds.field_r});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -107, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + TextHotspotBounds.field_r});
                 }
                 if (var16 != 0 &&
                   28 == var15) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -124, en.field_a[var15], new String[]{"" + PlaceIronOreEditorTool.field_d});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -124, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + PlaceIronOreEditorTool.field_d});
                 }
                 if (var16 != 0 &&
                   var15 == 27) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -75, en.field_a[var15], new String[]{"" + LabeledWidgetContainer.c((byte) -50), "35"});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -75, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + LabeledWidgetContainer.c((byte) -50), "35"});
                 }
                 if (var16 != 0 &&
                   var15 == 31) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -92, en.field_a[var15], new String[]{"" + BufferedRandomAccessFile.field_h / 50});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -92, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + BufferedRandomAccessFile.field_h / 50});
                 }
                 if (var16 != 0 &&
                   var15 == 26) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -83, en.field_a[var15], new String[]{"" + IntrusiveNode.field_a * 100 / 2800});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -83, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + IntrusiveNode.field_a * 100 / 2800});
                 }
                 if (33 == var15) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -121, en.field_a[var15], new String[]{SoundCache.formatElapsedTime((byte) 115)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -121, AccountNameSuggestionSupport.field_a[var15], new String[]{SoundCache.formatElapsedTime((byte) 115)});
                 }
                 if (var25_ref != null) {
                   MineAchievementMenu.field_d.drawParagraph((String) (var25_ref), 290 + param3, -var20 + var24, 215, 480, 8947848, -1, 0, 0, var20);

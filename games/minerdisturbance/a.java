@@ -32,7 +32,7 @@ final class a {
         return null;
     }
 
-    final static boolean a(byte param0, String param1, String param2) {
+    final static boolean containsTextOrReverseIgnoringUnderscores(byte param0, String param1, String param2) {
         String var3 = null;
         int var4 = 0;
         boolean stackIn_5_0 = false;

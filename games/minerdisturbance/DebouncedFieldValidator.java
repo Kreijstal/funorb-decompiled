@@ -11,7 +11,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 != -11) {
           return;
         }
-        this.field_c = sf.correctedCurrentTimeMillis((byte) -87);
+        this.field_c = MonotonicClientClock.correctedCurrentTimeMillis((byte) -87);
     }
 
     public final MineHintAndSpriteState getValidationStatus(int param0) {
@@ -20,7 +20,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (this.hasMissingInput(false)) {
             return ValidatedTextField.field_W;
           }
-          if (!(sf.correctedCurrentTimeMillis((byte) 105) >= 350L + this.field_c)) {
+          if (!(MonotonicClientClock.correctedCurrentTimeMillis((byte) 105) >= 350L + this.field_c)) {
             return MenuSelectionInput.field_f;
           }
           return this.evaluateValidationStatus(false);
@@ -28,7 +28,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(false)) {
           return ValidatedTextField.field_W;
         }
-        if (!(sf.correctedCurrentTimeMillis((byte) 105) >= 350L + this.field_c)) {
+        if (!(MonotonicClientClock.correctedCurrentTimeMillis((byte) 105) >= 350L + this.field_c)) {
           return MenuSelectionInput.field_f;
         }
         return this.evaluateValidationStatus(false);
@@ -38,7 +38,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(false)) {
           return null;
         }
-        if (sf.correctedCurrentTimeMillis((byte) 107) < (this.field_c + 350L)) {
+        if (MonotonicClientClock.correctedCurrentTimeMillis((byte) 107) < (this.field_c + 350L)) {
           return null;
         }
         if (param0 == 7320) {
@@ -74,7 +74,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (12 < var3_int) {
             return false;
           }
-          var4 = LoginPanel.a(-95, param1);
+          var4 = LoginPanel.normalizeAccountName(-95, param1);
           if (var4 != null &&
             1 <= var4.length()) {
             if (!ra.isAccountNameSeparator(121, var4.charAt(0)) &&

@@ -34,7 +34,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         int var1_intLifetime1;
         var6 = MinerDisturbance.field_ab;
         try {
-          if (fl.field_d) {
+          if (MarkerSliderRenderer.field_d) {
             return;
           }
           AlternateEncodedNameLoginCredentials.field_q = AlternateEncodedNameLoginCredentials.field_q + 1;
@@ -52,7 +52,7 @@ final class EmailLoginCredentials extends LoginCredentials {
                 PlaceEffluviumOreEditorTool.field_a = false;
                 if (el.field_c) {
                   TextHotspotBounds.field_q = false;
-                  fl.field_d = true;
+                  MarkerSliderRenderer.field_d = true;
                   MinerMarket.field_w = -1;
                   PlaceGoldOreEditorTool.field_e = true;
                   if (null != GzipDecompressor.field_b) {
@@ -187,7 +187,7 @@ final class EmailLoginCredentials extends LoginCredentials {
                 0 == GuestPlayConfirmationForm.field_R) {
                 try {
                   GuestPlayConfirmationForm.field_R = 25;
-                  Bzip2State.a(RichTextLayout.getActiveApplet(-125), "http://itunes.apple.com/us/app/miner-disturbance/id374275550?mt=8", 11050, true);
+                  Bzip2State.openExternalUrl(RichTextLayout.getActiveApplet(-125), "http://itunes.apple.com/us/app/miner-disturbance/id374275550?mt=8", 11050, true);
                 } catch (java.lang.Exception decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var5 = (Exception) (Object) decompiledCaughtException;

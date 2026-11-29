@@ -107,7 +107,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          stackIn_3_0 = (dg.validateEmailAddress(param0, -115) != null) ? 0 : 1;
+          stackIn_3_0 = (InteractiveLoginLauncher.validateEmailAddress(param0, -115) != null) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (param1 != 5) {
             var4 = (String) null;

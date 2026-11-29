@@ -37,8 +37,8 @@ final class WidgetTheme {
         int var7_int = 0;
         StatefulWidgetRenderer var6 = null;
         StatefulWidgetRenderer var7 = null;
-        qg discarded$0 = null;
-        fl discarded$1 = null;
+        DialWidgetRenderer discarded$0 = null;
+        MarkerSliderRenderer discarded$1 = null;
         StatefulWidgetRenderer var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
@@ -88,8 +88,8 @@ final class WidgetTheme {
           var7.setFrameSpritesForAllStates(SpriteFrameLoader.createSolidCenterNineSlice((byte) 126, 8947848), true);
           var7.createStateAppearance((byte) -99, 1).setFrameSprites(SpriteFrameLoader.createSolidCenterNineSlice((byte) 126, 11184810), 7392).setTextColor(param0 ^ 65917, 2236962);
           this.field_e = (WidgetRenderer) ((Object) new mk(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new qg(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new fl(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          discarded$0 = new DialWidgetRenderer(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$1 = new MarkerSliderRenderer(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetRenderer();
           var17.copyStyleTo(28, var8);
           var8.createStateAppearance((byte) -120, 0).setFrameSprites(StartupMediaSupport.createSinglePixelBorderNineSlice(10066329, 7829367, 15658734, false), 7392).setTextColor(101, 1118481).setTextShadowColor(-1, true);

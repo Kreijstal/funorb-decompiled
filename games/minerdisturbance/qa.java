@@ -6,11 +6,11 @@ final class qa {
     static int[] field_c;
     static byte[][] field_b;
 
-    final static long a(int param0) {
+    final static long getConnectionElapsedMillis(int param0) {
         if (param0 > -103) {
           return -13L;
         }
-        return sf.correctedCurrentTimeMillis((byte) -23) - PlaceSnowEditorTool.field_c;
+        return MonotonicClientClock.correctedCurrentTimeMillis((byte) -23) - PlaceSnowEditorTool.field_c;
     }
 
     final static AchievementSubmission submitMineAchievement(int param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7) {
@@ -31,11 +31,11 @@ final class qa {
         field_b = (byte[][]) null;
         field_c = null;
         if (param0 >= -40) {
-          qa.a(-65);
+          qa.getConnectionElapsedMillis(-65);
         }
     }
 
-    final static String a(byte param0, CharSequence param1) {
+    final static String getAccountNameValidationError(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;
@@ -45,7 +45,7 @@ final class qa {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= 27) {
-            stackIn_4_0 = fl.a((byte) 93, param1, false);
+            stackIn_4_0 = MarkerSliderRenderer.getDisplayNameValidationError((byte) 93, param1, false);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;

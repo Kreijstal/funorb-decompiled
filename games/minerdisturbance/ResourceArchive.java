@@ -36,7 +36,7 @@ final class ResourceArchive {
         if (this.field_d) {
           this.field_i[param1] = this.field_g.takeGroupData(113, param1);
         } else {
-          this.field_i[param1] = qh.storeBytes((byte) 112, false, this.field_g.takeGroupData(-125, param1));
+          this.field_i[param1] = CheckboxWidgetRenderer.storeBytes((byte) 112, false, this.field_g.takeGroupData(-125, param1));
         }
     }
 
@@ -399,7 +399,7 @@ final class ResourceArchive {
               if (this.field_j != 0) {
                 var7[var18Lifetime2] = var40[var17Lifetime3];
               } else {
-                var7[var18Lifetime2] = qh.storeBytes((byte) 112, false, var40[var17Lifetime3]);
+                var7[var18Lifetime2] = CheckboxWidgetRenderer.storeBytes((byte) 112, false, var40[var17Lifetime3]);
               }
             }
           } else {
@@ -409,7 +409,7 @@ final class ResourceArchive {
               var11 = var34[0];
             }
             if (this.field_j == 0) {
-              var7[var11] = qh.storeBytes((byte) 112, false, var43);
+              var7[var11] = CheckboxWidgetRenderer.storeBytes((byte) 112, false, var43);
             } else {
               var7[var11] = var36;
             }
@@ -818,8 +818,8 @@ final class ResourceArchive {
     }
 
     final static void showPlayerNamePrompt(int param0) {
-        if (sj.field_h != null) {
-          sj.field_h.closeDialog(2121792);
+        if (LoginMethodPreference.field_h != null) {
+          LoginMethodPreference.field_h.closeDialog(2121792);
         }
         FullscreenStatusDialog.field_Z = new DisplayNameSelectionPanel();
         if (param0 != 0) {

@@ -65,20 +65,20 @@ final class SpriteFrameLoader {
         byte[] var1 = null;
         byte[] var2Lifetime1;
         byte[] var1Lifetime1;
-        if (kj.a(false)) {
+        if (IncomingGamePacketState.isGuestSession(false)) {
           return;
         }
         if (GrowableIntArray.field_j == null) {
           return;
         }
         if (param0 == -30833) {
-          var2 = en.encodeMineHintHistory((byte) -92);
+          var2 = AccountNameSuggestionSupport.encodeMineHintHistory((byte) -92);
           var1 = var2;
           ClearRockEditorTool.a(0, var2, 6);
           return;
         }
         field_e = (String) null;
-        var2Lifetime1 = en.encodeMineHintHistory((byte) -92);
+        var2Lifetime1 = AccountNameSuggestionSupport.encodeMineHintHistory((byte) -92);
         var1Lifetime1 = var2Lifetime1;
         ClearRockEditorTool.a(0, var2Lifetime1, 6);
     }

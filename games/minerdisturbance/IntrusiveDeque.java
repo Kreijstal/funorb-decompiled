@@ -14,7 +14,7 @@ final class IntrusiveDeque {
 
     final static boolean a(int param0, int param1) {
         try {
-          if (kj.field_a.position >= param1) {
+          if (IncomingGamePacketState.field_a.position >= param1) {
             return true;
           }
           if (AwtRasterBuffer.field_i == null) {
@@ -22,27 +22,27 @@ final class IntrusiveDeque {
           }
           int var2_int = AwtRasterBuffer.field_i.availableBytes(0);
           if (var2_int > 0) {
-            if (var2_int > param1 - kj.field_a.position) {
-              var2_int = -kj.field_a.position + param1;
+            if (var2_int > param1 - IncomingGamePacketState.field_a.position) {
+              var2_int = -IncomingGamePacketState.field_a.position + param1;
             }
-            AwtRasterBuffer.field_i.readFully(false, kj.field_a.payload, kj.field_a.position, var2_int);
-            PlaceSnowEditorTool.field_c = sf.correctedCurrentTimeMillis((byte) -15);
-            kj.field_a.position = kj.field_a.position + var2_int;
-            if (kj.field_a.position < param1) {
+            AwtRasterBuffer.field_i.readFully(false, IncomingGamePacketState.field_a.payload, IncomingGamePacketState.field_a.position, var2_int);
+            PlaceSnowEditorTool.field_c = MonotonicClientClock.correctedCurrentTimeMillis((byte) -15);
+            IncomingGamePacketState.field_a.position = IncomingGamePacketState.field_a.position + var2_int;
+            if (IncomingGamePacketState.field_a.position < param1) {
               return false;
             }
-            kj.field_a.position = 0;
+            IncomingGamePacketState.field_a.position = 0;
             return true;
           }
           try {
             if (false) throw (IOException) null;
             if (var2_int >= param0 &&
-              qa.a(param0 - 125) <= 30000L) {
+              qa.getConnectionElapsedMillis(param0 - 125) <= 30000L) {
               return false;
             }
-            si.a(-124);
+            ClientConnectionSupport.closeGameConnection(-124);
           } catch (IOException iOException) {
-            si.a(param0 - 80);
+            ClientConnectionSupport.closeGameConnection(param0 - 80);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {

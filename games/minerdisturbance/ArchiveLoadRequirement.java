@@ -3,7 +3,7 @@
  */
 final class ArchiveLoadRequirement {
     String field_l;
-    static sj field_e;
+    static LoginMethodPreference field_e;
     String field_g;
     int field_d;
     ResourceArchive field_j;
@@ -35,7 +35,7 @@ final class ArchiveLoadRequirement {
           for (var2 = 0; PlaceRockEditorTool.field_d > var2; var2++) {
             var7 = var1 + ' ';
             var1 = var7;
-            var3 = kj.field_a.payload[var2] & 255;
+            var3 = IncomingGamePacketState.field_a.payload[var2] & 255;
             var4 = var3 >> 4;
             var3 = var3 & 15;
             if (var4 >= 10) {
@@ -53,7 +53,7 @@ final class ArchiveLoadRequirement {
           }
         }
         if (param0 <= 48) {
-          field_e = (sj) null;
+          field_e = (LoginMethodPreference) null;
         }
         return var1;
     }
@@ -142,7 +142,7 @@ final class ArchiveLoadRequirement {
         int var2 = 0;
         int var3 = 0;
         int var1 = 0;
-        field_e = new sj("usename");
+        field_e = new LoginMethodPreference("usename");
         field_a = "Just play";
         field_k = new IntrusiveDeque();
         field_c = new int[98304];

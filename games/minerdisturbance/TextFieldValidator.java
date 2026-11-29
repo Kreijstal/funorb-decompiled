@@ -125,7 +125,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         String var4_ref_StringLifetime1;
         var8 = MinerDisturbance.field_ab;
         try {
-          var1 = kj.field_a;
+          var1 = IncomingGamePacketState.field_a;
           var2 = var1.readUnsignedByte((byte) -54);
           if (var2 == 0) {
             if (MineEditorShortcut.field_o == null) {
@@ -140,7 +140,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             }
             var5_ref = BoundedRandomAccessFile.findPrimaryContactByName((byte) -97, var4_ref_String);
             var6_ref = var1.readString(false);
-            var7_ref = LoginPanel.a(-95, (CharSequence) ((Object) var4_ref_String));
+            var7_ref = LoginPanel.normalizeAccountName(-95, (CharSequence) ((Object) var4_ref_String));
             if (null == var7_ref) {
               var7_ref = var4_ref_String;
             }
@@ -176,7 +176,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             }
             if (var2 != 4) {
               MidiPcmStream.a((Throwable) null, 1, "F1: " + ArchiveLoadRequirement.a((byte) 104));
-              si.a(-26);
+              ClientConnectionSupport.closeGameConnection(-26);
               if (param0) {
                 TextFieldValidator.a((byte) 60);
               }
@@ -203,13 +203,13 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           if (var6 == null) {
             var6 = nd.findSecondaryContactByName(1, var5);
             if (null != var6) {
-              ae.field_a.put((long)LoginPanel.a(-95, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), true, var6);
+              ae.field_a.put((long)LoginPanel.normalizeAccountName(-95, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), true, var6);
             }
           }
           if (var6 == null) {
             var6 = new ContactListEntry();
             stackIn_47_0 = ae.field_a;
-            stackIn_47_1 = (long)LoginPanel.a(-95, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode();
+            stackIn_47_1 = (long)LoginPanel.normalizeAccountName(-95, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode();
             stackIn_48_2 = !(param0);
             ((SecondaryNodeHashTable) (Object) stackIn_47_0).put(stackIn_47_1, stackIn_48_2, var6);
             fieldTemp$0 = FullscreenNoticeType.field_c;

@@ -4,7 +4,7 @@
 final class NamedRgbSpriteLoader {
     static String field_a;
 
-    final static boolean a(String param0, byte param1, String param2) {
+    final static boolean passesPasswordRestrictions(String param0, byte param1, String param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_32_0 = null;
         StringBuilder stackIn_32_1 = null;
@@ -19,16 +19,16 @@ final class NamedRgbSpriteLoader {
           if (nj.isRepeatedCharacterString(param2, (byte) 120)) {
             return false;
           }
-          if (FrameTimer.a(-123, param2)) {
+          if (FrameTimer.hasInvalidPasswordLength(-123, param2)) {
             return false;
           }
           if (0 == param0.length()) {
             return true;
           }
-          if (im.a(param2, 0, param0)) {
+          if (GamePacketInput.excludesTextAndItsReverse(param2, 0, param0)) {
             return false;
           }
-          if (a.a((byte) -33, param2, param0)) {
+          if (a.containsTextOrReverseIgnoringUnderscores((byte) -33, param2, param0)) {
             return false;
           }
           if (DisplayNameSelectionPanel.a(param0, param2, 14965)) {

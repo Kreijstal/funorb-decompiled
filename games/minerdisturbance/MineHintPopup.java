@@ -225,7 +225,7 @@ final class MineHintPopup extends IntrusiveNode {
                   var24Lifetime1Lifetime1 = param0.field_m[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param0.field_L[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param0.field_k[var23Lifetime2];
-                  qg.field_n[var23Lifetime2] = var9 + (var15 * var25Lifetime1Lifetime1 + var24Lifetime1Lifetime1 * var12 + var18 * var26Lifetime1Lifetime1 >> 16);
+                  DialWidgetRenderer.field_n[var23Lifetime2] = var9 + (var15 * var25Lifetime1Lifetime1 + var24Lifetime1Lifetime1 * var12 + var18 * var26Lifetime1Lifetime1 >> 16);
                   DisplaySupport.field_f[var23Lifetime2] = (var25Lifetime1Lifetime1 * var16 + var13 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var19 >> 16) + var10;
                   ClearFluidEditorTool.field_a[var23Lifetime2] = (var20 * var26Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var17 + var24Lifetime1Lifetime1 * var14 >> 16) + var11;
                   var23Lifetime2++;
@@ -267,8 +267,8 @@ final class MineHintPopup extends IntrusiveNode {
                   var20 = param0.field_q[var18];
                   var21Lifetime2 = param0.field_B[var18];
                   fb.field_b[var18] = var15 * var21Lifetime2 + (var20 * var12 + var9 * var19) >> 16;
-                  sf.field_a[var18] = var10 * var19 + (var20 * var13 + var16 * var21Lifetime2) >> 16;
-                  h.field_a[var18] = var17 * var21Lifetime2 + (var14 * var20 + var19 * var11) >> 16;
+                  MonotonicClientClock.field_a[var18] = var10 * var19 + (var20 * var13 + var16 * var21Lifetime2) >> 16;
+                  ClientTextAndRasterSupport.field_a[var18] = var17 * var21Lifetime2 + (var14 * var20 + var19 * var11) >> 16;
                   var18++;
                 }
               }
@@ -567,35 +567,35 @@ final class MineHintPopup extends IntrusiveNode {
           }
           boolean decompiledFrameRemainder1 = true;
           if (stackIn_99_0 == stackIn_99_1) {
-            fl.field_j[7].c(var10Lifetime2, var11Lifetime2 + 35);
+            MarkerSliderRenderer.field_j[7].c(var10Lifetime2, var11Lifetime2 + 35);
           }
           if (stackIn_99_0 != stackIn_99_1 ||
             var28 != 0) {
             if (this.field_s == 9) {
-              fl.field_j[3].c(var10Lifetime2, 35 + var11Lifetime2);
-              var13Lifetime1 = fl.field_j[3].field_j;
+              MarkerSliderRenderer.field_j[3].c(var10Lifetime2, 35 + var11Lifetime2);
+              var13Lifetime1 = MarkerSliderRenderer.field_j[3].field_j;
               decompiledFrameRemainder1 = (var28 != 0);
             }
             if (decompiledFrameRemainder1) {
               if (this.field_s != 2) {
                 if (0 == this.field_s ||
                   16 == this.field_s) {
-                  fl.field_j[5].c(var10Lifetime2, var11Lifetime2 + 20);
-                  var13Lifetime1 = fl.field_j[5].field_j;
+                  MarkerSliderRenderer.field_j[5].c(var10Lifetime2, var11Lifetime2 + 20);
+                  var13Lifetime1 = MarkerSliderRenderer.field_j[5].field_j;
                   decompiledFrameRemainder1 = (var28 != 0);
                 }
                 if ((decompiledFrameRemainder1) &&
                   (this.field_s == 13)) {
-                  fl.field_j[9].c(var10Lifetime2, 15 + var11Lifetime2);
-                  var13Lifetime1 = fl.field_j[9].field_j;
+                  MarkerSliderRenderer.field_j[9].c(var10Lifetime2, 15 + var11Lifetime2);
+                  var13Lifetime1 = MarkerSliderRenderer.field_j[9].field_j;
                   if (var28 != 0) {
-                    fl.field_j[8].c(var10Lifetime2, var11Lifetime2);
-                    var13Lifetime1 = fl.field_j[8].field_j;
+                    MarkerSliderRenderer.field_j[8].c(var10Lifetime2, var11Lifetime2);
+                    var13Lifetime1 = MarkerSliderRenderer.field_j[8].field_j;
                   }
                 }
               } else {
-                fl.field_j[8].c(var10Lifetime2, var11Lifetime2);
-                var13Lifetime1 = fl.field_j[8].field_j;
+                MarkerSliderRenderer.field_j[8].c(var10Lifetime2, var11Lifetime2);
+                var13Lifetime1 = MarkerSliderRenderer.field_j[8].field_j;
               }
             }
           }

@@ -18,17 +18,17 @@ final class GzipDecompressor {
         int var6Lifetime1;
         int var7Lifetime1;
         var8 = MinerDisturbance.field_ab;
-        if (mn.field_x < 0) {
+        if (LoadingProgressSupport.field_x < 0) {
           return;
         }
         var3 = param1 - 135;
         var4 = -35 + param2;
         var5 = 256;
-        if (75 > mn.field_x) {
-          var5 = (mn.field_x << 8) / 75;
+        if (75 > LoadingProgressSupport.field_x) {
+          var5 = (LoadingProgressSupport.field_x << 8) / 75;
         }
-        if (mn.field_x > 200) {
-          var5 = (-mn.field_x + 250 << 8) / 50;
+        if (LoadingProgressSupport.field_x > 200) {
+          var5 = (-LoadingProgressSupport.field_x + 250 << 8) / 50;
         }
         ArchiveProvider.a(MenuSelectionInput.field_c, 127);
         SoftwareRasterProjection.syncProjectionToRasterClip();
@@ -38,12 +38,12 @@ final class GzipDecompressor {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_g, SoftwareRasterizer.field_c, 0, 256 - var5);
         }
         PlaceEffluviumOreEditorTool.popRasterTarget(true);
-        if (mn.field_x >= 150) {
+        if (LoadingProgressSupport.field_x >= 150) {
           CacheValueEntry.field_x.drawWithOpacity(15 + var3, 10 + var4, var5);
         } else {
           MenuSelectionInput.field_c.drawHalfSize(var3, var4);
         }
-        var6 = mn.field_x - 125;
+        var6 = LoadingProgressSupport.field_x - 125;
         if (var6 > 0 &&
           var6 < 50) {
           if (var6 >= 20) {
@@ -61,7 +61,7 @@ final class GzipDecompressor {
         if (param0 != 10853) {
           GzipDecompressor.a(89, 110, 71, 81, 114, -10, -60, 118, 22, (byte) -120, -27, 90, 69, -93, 21, -7);
         }
-        var6Lifetime1 = -140 + mn.field_x;
+        var6Lifetime1 = -140 + LoadingProgressSupport.field_x;
         if (var6Lifetime1 > 0) {
           var7Lifetime1 = 256;
           if (var6Lifetime1 < 20) {

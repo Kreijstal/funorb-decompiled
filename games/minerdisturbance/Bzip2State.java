@@ -55,10 +55,10 @@ final class Bzip2State {
           if (var6 == null) {
             return false;
           }
-          im.decodeIndexedSpriteSheet(param1 ^ -339, var6);
+          GamePacketInput.decodeIndexedSpriteSheet(param1 ^ -339, var6);
           if (param1 != 258) {
             var5 = (String) null;
-            Bzip2State.a((java.applet.Applet) null, (String) null, -57, false);
+            Bzip2State.openExternalUrl((java.applet.Applet) null, (String) null, -57, false);
           }
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -89,7 +89,7 @@ final class Bzip2State {
         field_F = null;
     }
 
-    final static void a(java.applet.Applet param0, String param1, int param2, boolean param3) {
+    final static void openExternalUrl(java.applet.Applet param0, String param1, int param2, boolean param3) {
         try {
           java.net.MalformedURLException var4 = null;
           RuntimeException var4_ref = null;
@@ -146,50 +146,50 @@ final class Bzip2State {
         if (param1 == 0) {
           if (param3 > param5) {
             if (param0 > param3) {
-              h.rasterizeHalfBlendedFlatTriangle(param3, param5, SoftwareRasterizer.field_f, param6, param0, param4, -13612, param7, param2);
+              ClientTextAndRasterSupport.rasterizeHalfBlendedFlatTriangle(param3, param5, SoftwareRasterizer.field_f, param6, param0, param4, -13612, param7, param2);
               return;
             }
             if (param5 >= param0) {
-              h.rasterizeHalfBlendedFlatTriangle(param5, param0, SoftwareRasterizer.field_f, param2, param3, param6, param1 - 13612, param7, param4);
+              ClientTextAndRasterSupport.rasterizeHalfBlendedFlatTriangle(param5, param0, SoftwareRasterizer.field_f, param2, param3, param6, param1 - 13612, param7, param4);
               return;
             }
-            h.rasterizeHalfBlendedFlatTriangle(param0, param5, SoftwareRasterizer.field_f, param4, param3, param6, -13612, param7, param2);
+            ClientTextAndRasterSupport.rasterizeHalfBlendedFlatTriangle(param0, param5, SoftwareRasterizer.field_f, param4, param3, param6, -13612, param7, param2);
             return;
           }
           if (param5 < param0) {
-            h.rasterizeHalfBlendedFlatTriangle(param5, param3, SoftwareRasterizer.field_f, param2, param0, param4, -13612, param7, param6);
+            ClientTextAndRasterSupport.rasterizeHalfBlendedFlatTriangle(param5, param3, SoftwareRasterizer.field_f, param2, param0, param4, -13612, param7, param6);
             return;
           }
           if (param3 < param0) {
-            h.rasterizeHalfBlendedFlatTriangle(param0, param3, SoftwareRasterizer.field_f, param4, param5, param2, param1 ^ -13612, param7, param6);
+            ClientTextAndRasterSupport.rasterizeHalfBlendedFlatTriangle(param0, param3, SoftwareRasterizer.field_f, param4, param5, param2, param1 ^ -13612, param7, param6);
             return;
           }
-          h.rasterizeHalfBlendedFlatTriangle(param3, param0, SoftwareRasterizer.field_f, param6, param5, param2, -13612, param7, param4);
+          ClientTextAndRasterSupport.rasterizeHalfBlendedFlatTriangle(param3, param0, SoftwareRasterizer.field_f, param6, param5, param2, -13612, param7, param4);
           return;
         }
         ResourceArchive var10 = (ResourceArchive) null;
         Bzip2State.decodeSpriteSheetFromArchive(-102, -75, -127, (ResourceArchive) null);
         if (param3 > param5) {
           if (param0 > param3) {
-            h.rasterizeHalfBlendedFlatTriangle(param3, param5, SoftwareRasterizer.field_f, param6, param0, param4, -13612, param7, param2);
+            ClientTextAndRasterSupport.rasterizeHalfBlendedFlatTriangle(param3, param5, SoftwareRasterizer.field_f, param6, param0, param4, -13612, param7, param2);
             return;
           }
           if (param5 >= param0) {
-            h.rasterizeHalfBlendedFlatTriangle(param5, param0, SoftwareRasterizer.field_f, param2, param3, param6, param1 - 13612, param7, param4);
+            ClientTextAndRasterSupport.rasterizeHalfBlendedFlatTriangle(param5, param0, SoftwareRasterizer.field_f, param2, param3, param6, param1 - 13612, param7, param4);
             return;
           }
-          h.rasterizeHalfBlendedFlatTriangle(param0, param5, SoftwareRasterizer.field_f, param4, param3, param6, -13612, param7, param2);
+          ClientTextAndRasterSupport.rasterizeHalfBlendedFlatTriangle(param0, param5, SoftwareRasterizer.field_f, param4, param3, param6, -13612, param7, param2);
           return;
         }
         if (param5 < param0) {
-          h.rasterizeHalfBlendedFlatTriangle(param5, param3, SoftwareRasterizer.field_f, param2, param0, param4, -13612, param7, param6);
+          ClientTextAndRasterSupport.rasterizeHalfBlendedFlatTriangle(param5, param3, SoftwareRasterizer.field_f, param2, param0, param4, -13612, param7, param6);
           return;
         }
         if (param3 < param0) {
-          h.rasterizeHalfBlendedFlatTriangle(param0, param3, SoftwareRasterizer.field_f, param4, param5, param2, param1 ^ -13612, param7, param6);
+          ClientTextAndRasterSupport.rasterizeHalfBlendedFlatTriangle(param0, param3, SoftwareRasterizer.field_f, param4, param5, param2, param1 ^ -13612, param7, param6);
           return;
         }
-        h.rasterizeHalfBlendedFlatTriangle(param3, param0, SoftwareRasterizer.field_f, param6, param5, param2, -13612, param7, param4);
+        ClientTextAndRasterSupport.rasterizeHalfBlendedFlatTriangle(param3, param0, SoftwareRasterizer.field_f, param6, param5, param2, -13612, param7, param4);
     }
 
     Bzip2State() {

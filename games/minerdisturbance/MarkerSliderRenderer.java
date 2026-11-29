@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fl implements WidgetRenderer {
+final class MarkerSliderRenderer implements WidgetRenderer {
     private int field_i;
     private int field_m;
     static ResourceArchive field_f;
@@ -78,13 +78,13 @@ final class fl implements WidgetRenderer {
         field_b = null;
     }
 
-    final static void a(byte param0) {
+    final static void resetLoginPanelText(byte param0) {
         int var1 = -104 % ((param0 + 15) / 41);
         String var2 = (String) null;
-        AccountServiceResult.a((String) null, "", -1);
+        AccountServiceResult.replaceLoginPanel((String) null, "", -1);
     }
 
-    final static String a(byte param0, CharSequence param1, boolean param2) {
+    final static String getDisplayNameValidationError(byte param0, CharSequence param1, boolean param2) {
         String var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -99,7 +99,7 @@ final class fl implements WidgetRenderer {
         int var4Lifetime1;
         var5 = MinerDisturbance.field_ab;
         try {
-          var3 = qh.a(param2, param1, false);
+          var3 = CheckboxWidgetRenderer.getAccountNameFormatError(param2, param1, false);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;
@@ -127,7 +127,7 @@ final class fl implements WidgetRenderer {
         }
     }
 
-    fl(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    MarkerSliderRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_a = param5;
           this.field_i = param6;

@@ -56,7 +56,7 @@ final class ii {
         ArchiveProvider.a(var1, 127);
         SoftwareRasterProjection.syncProjectionToRasterClip();
         SoftwareRasterizer.clearRaster();
-        mn.field_x = 0;
+        LoadingProgressSupport.field_x = 0;
         AlphaWidgetContainer.o(param0 - 1236579268);
         Sprite var2 = var1.copy();
         if (param0 != 140) {

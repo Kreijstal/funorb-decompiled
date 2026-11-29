@@ -278,11 +278,11 @@ class RichTextWidget extends InteractiveWidget {
         MineEditorTools.c(109);
         BufferedSocket.a(-118);
         CacheValueEntry.a(true);
-        if (NetworkGameClient.l(-1)) {
+        if (NetworkGameClient.isGameConnectionReady(-1)) {
           sn.field_c.writeCipheredByte((byte) -75, 1);
-          ArchiveSourceManager.a((byte) 83, 0);
+          ArchiveSourceManager.flushOutgoingPackets((byte) 83, 0);
         }
-        si.a(-126);
+        ClientConnectionSupport.closeGameConnection(-126);
     }
 
     boolean takeFocus(UiWidget param0, int param1) {

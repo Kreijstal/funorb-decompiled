@@ -57,9 +57,9 @@ final class IntrusiveNodeHashTable {
             field_d = -5;
           }
           ContactListEntry.field_pb = ContactListEntry.field_pb + 1;
-          if (h.field_b == -1 &&
+          if (ClientTextAndRasterSupport.field_b == -1 &&
             CrossfadingMidiPcmStream.field_y == -1) {
-            h.field_b = RasterTargetSnapshot.field_w;
+            ClientTextAndRasterSupport.field_b = RasterTargetSnapshot.field_w;
             CrossfadingMidiPcmStream.field_y = NodeHashTableIterator.field_e;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -93,7 +93,7 @@ final class IntrusiveNodeHashTable {
               }
             }
             lj.field_q = CrossfadingMidiPcmStream.field_y;
-            MusicPatchEnvelope.field_l = h.field_b;
+            MusicPatchEnvelope.field_l = ClientTextAndRasterSupport.field_b;
             if (param1 != null) {
               il.field_n = false;
             } else {
@@ -107,11 +107,11 @@ final class IntrusiveNodeHashTable {
             EmailFormatValidator.field_i) {
             lj.field_q = CrossfadingMidiPcmStream.field_y;
             ContactListEntry.field_pb = 0;
-            MusicPatchEnvelope.field_l = h.field_b;
+            MusicPatchEnvelope.field_l = ClientTextAndRasterSupport.field_b;
           }
           fa.field_c = param1;
           CrossfadingMidiPcmStream.field_y = -1;
-          h.field_b = -1;
+          ClientTextAndRasterSupport.field_b = -1;
           if (il.field_n) {
             if (StrongCacheValueEntry.field_E != ContactListEntry.field_pb) {
               return;

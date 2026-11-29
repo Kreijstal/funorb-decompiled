@@ -13,7 +13,7 @@ final class FullscreenNoticeType {
 
     final static void a(byte param0) {
         String var2 = (String) null;
-        AccountServiceResult.a((String) null, km.field_b, -1);
+        AccountServiceResult.replaceLoginPanel((String) null, km.field_b, -1);
         if (param0 >= -93) {
           field_c = 16;
         }
@@ -171,7 +171,7 @@ final class FullscreenNoticeType {
         return BeveledFrameFactory.createBeveledFrameSprites(3, param1, 1, param3, param4, 1, (byte) -81, param2, 1);
     }
 
-    final static void a(int param0) {
+    final static void beginGuestUpgradeWithExistingAccount(int param0) {
         if (!SecondaryNodeDeque.field_b) {
           throw new IllegalStateException();
         }
@@ -179,7 +179,7 @@ final class FullscreenNoticeType {
           return;
         }
         jb.field_q = true;
-        AccountServiceResult.a((byte) -101, false);
+        AccountServiceResult.openLoginPanelForGuestUpgrade((byte) -101, false);
         fh.field_b = 0;
     }
 

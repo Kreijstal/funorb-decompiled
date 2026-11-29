@@ -221,7 +221,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (null == this.field_n) {
           return null;
         }
-        qh.a(NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w + (-this.field_T + this.field_v), 1);
+        CheckboxWidgetRenderer.a(NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w + (-this.field_T + this.field_v), 1);
         if (param0 == -27867) {
           return this.field_n;
         }

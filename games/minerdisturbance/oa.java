@@ -3,13 +3,13 @@
  */
 final class oa {
     final static DefaultTextWidgetRenderer a(int param0) {
-        if (null == kj.field_c) {
-          kj.field_c = new DefaultTextWidgetRenderer(AchievementSubmission.field_q, 20, 0, 0, 0, 11579568, -1, 0, 0, AchievementSubmission.field_q.field_I, -1, 2147483647, true);
+        if (null == IncomingGamePacketState.field_c) {
+          IncomingGamePacketState.field_c = new DefaultTextWidgetRenderer(AchievementSubmission.field_q, 20, 0, 0, 0, 11579568, -1, 0, 0, AchievementSubmission.field_q.field_I, -1, 2147483647, true);
         }
         if (param0 != 0) {
           return (DefaultTextWidgetRenderer) null;
         }
-        return kj.field_c;
+        return IncomingGamePacketState.field_c;
     }
 
     final static String substituteIndexedPlaceholders(byte param0, String param1, String[] param2) {

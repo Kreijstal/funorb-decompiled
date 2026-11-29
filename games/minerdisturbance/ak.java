@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ak {
-    static sj field_b;
+    static LoginMethodPreference field_b;
     static Sprite[] field_a;
     static Sprite field_c;
 
@@ -21,6 +21,6 @@ final class ak {
     }
 
     static {
-        field_b = new sj("email");
+        field_b = new LoginMethodPreference("email");
     }
 }

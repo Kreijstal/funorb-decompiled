@@ -12,7 +12,7 @@ final class PcmOutputWorker implements Runnable {
     static DraggableWidgetContainer field_d;
     volatile boolean field_i;
 
-    final static int a(int param0, int param1, boolean param2, int param3, AccountTextInput param4, String param5, AccountTextInput param6) {
+    final static int pollAccountServiceRequest(int param0, int param1, boolean param2, int param3, AccountTextInput param4, String param5, AccountTextInput param6) {
         int var12 = 0;
         int stackIn_6_0 = 0;
         PacketBuffer stackIn_12_0 = null;
@@ -56,7 +56,7 @@ final class PcmOutputWorker implements Runnable {
           }
           var8 = param4.getText((byte) 80);
           if (null == AwtRasterBuffer.field_i &&
-            !AccountServiceResult.a(false, (byte) 38)) {
+            !AccountServiceResult.pollLoginSocketConnection(false, (byte) 38)) {
             stackIn_6_0 = -1;
             return stackIn_6_0;
           }
@@ -114,13 +114,13 @@ final class PcmOutputWorker implements Runnable {
               MatchingFieldValidator.a(kc.field_b, -127, rf.field_c, ph.field_g, sn.field_c);
               sn.field_c.backpatchByteLength(-1, sn.field_c.position - var9);
             }
-            ArchiveSourceManager.a((byte) -114, -1);
+            ArchiveSourceManager.flushOutgoingPackets((byte) -114, -1);
             GuestPlayConfirmationForm.field_Q = RankingResponseHandler.field_r;
           }
           if (GuestPlayConfirmationForm.field_Q == RankingResponseHandler.field_r &&
             IntrusiveDeque.a(0, 1)) {
-            var9Lifetime1 = kj.field_a.readUnsignedByte((byte) -54);
-            kj.field_a.position = 0;
+            var9Lifetime1 = IncomingGamePacketState.field_a.readUnsignedByte((byte) -54);
+            IncomingGamePacketState.field_a.position = 0;
             if (var9Lifetime1 >= 100 &&
               105 >= var9Lifetime1) {
               GuestPlayConfirmationForm.field_Q = DisplayNameSelectionPanel.field_M;
@@ -129,7 +129,7 @@ final class PcmOutputWorker implements Runnable {
               if (248 == var9Lifetime1) {
                 SoundCache.setAppletStartupMarker((byte) -125, RichTextLayout.getActiveApplet(-99));
                 TextLayout.field_g = d.field_a;
-                si.a(-98);
+                ClientConnectionSupport.closeGameConnection(-98);
                 FrameTimer.field_c = false;
                 stackIn_35_0 = var9Lifetime1;
                 return stackIn_35_0;
@@ -140,22 +140,22 @@ final class PcmOutputWorker implements Runnable {
                 GuestPlayConfirmationForm.field_Q = GrowableIntArray.field_l;
               } else {
                 IntrusiveDeque.a(0, PlaceBouldersEditorTool.a(-92));
-                IsaacRandom.field_a = new Boolean(FullscreenStatusDialog.readBooleanByte(kj.field_a, -29320));
-                kj.field_a.position = 0;
+                IsaacRandom.field_a = new Boolean(FullscreenStatusDialog.readBooleanByte(IncomingGamePacketState.field_a, -29320));
+                IncomingGamePacketState.field_a.position = 0;
               }
             }
           }
           if (DisplayNameSelectionPanel.field_M == GuestPlayConfirmationForm.field_Q) {
             var9Lifetime2 = 2;
             if (IntrusiveDeque.a(0, var9Lifetime2)) {
-              var10Lifetime1 = kj.field_a.readUnsignedShort(-25);
-              kj.field_a.position = 0;
+              var10Lifetime1 = IncomingGamePacketState.field_a.readUnsignedShort(-25);
+              IncomingGamePacketState.field_a.position = 0;
               if (IntrusiveDeque.a(0, var10Lifetime1)) {
                 var11 = FillOilEditorTool.field_i.length;
                 for (var12 = 0; var12 < var11; var12++) {
-                  FillOilEditorTool.field_i[var12] = kj.field_a.readPrefixedString(-1);
+                  FillOilEditorTool.field_i[var12] = IncomingGamePacketState.field_a.readPrefixedString(-1);
                 }
-                si.a(-34);
+                ClientConnectionSupport.closeGameConnection(-34);
                 FrameTimer.field_c = false;
                 stackIn_44_0 = var11 + 100;
                 return stackIn_44_0;
@@ -163,23 +163,23 @@ final class PcmOutputWorker implements Runnable {
             }
           }
           if (GuestPlayConfirmationForm.field_Q == GrowableIntArray.field_l &&
-            kj.b(-9319)) {
+            IncomingGamePacketState.readPendingPacketPayload(-9319)) {
             if (AlphaWidgetContainer.field_K != 255) {
-              TextLayout.field_g = kj.field_a.readString(false);
+              TextLayout.field_g = IncomingGamePacketState.field_a.readString(false);
             } else {
-              var9_ref_String = kj.field_a.readNullableString(81);
+              var9_ref_String = IncomingGamePacketState.field_a.readNullableString(81);
               if (var9_ref_String != null) {
                 nc.writeAppletSettingsCookie(RichTextLayout.getActiveApplet(-76), var9_ref_String, (byte) 115);
               }
             }
-            si.a(-82);
+            ClientConnectionSupport.closeGameConnection(-82);
             FrameTimer.field_c = false;
             stackIn_53_0 = AlphaWidgetContainer.field_K;
             return stackIn_53_0;
           }
           if (AwtRasterBuffer.field_i == null) {
             if (FrameTimer.field_c) {
-              if (qa.a(-112) > 30000L) {
+              if (qa.getConnectionElapsedMillis(-112) > 30000L) {
                 TextLayout.field_g = StripedProgressWidget.field_K;
               } else {
                 TextLayout.field_g = FullscreenFocusCanvas.field_a;

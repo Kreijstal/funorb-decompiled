@@ -14,28 +14,28 @@ final class AccountServiceResult {
     int statusCode;
     String message;
 
-    final static void a(int param0) {
+    final static void advanceStartupIntroFrame(int param0) {
         int var1 = 0;
         int var1Lifetime1;
         int var1Lifetime2;
-        if (mn.field_x == -kc.field_d + 0) {
+        if (LoadingProgressSupport.field_x == -kc.field_d + 0) {
           var1 = 122 % ((43 - param0) / 55);
-          mn.field_x = mn.field_x + 1;
+          LoadingProgressSupport.field_x = LoadingProgressSupport.field_x + 1;
           return;
         }
-        if (250 - kc.field_d != mn.field_x) {
+        if (250 - kc.field_d != LoadingProgressSupport.field_x) {
           var1Lifetime1 = 122 % ((43 - param0) / 55);
-          mn.field_x = mn.field_x + 1;
+          LoadingProgressSupport.field_x = LoadingProgressSupport.field_x + 1;
           return;
         }
         var1Lifetime2 = 122 % ((43 - param0) / 55);
-        mn.field_x = mn.field_x + 1;
+        LoadingProgressSupport.field_x = LoadingProgressSupport.field_x + 1;
     }
 
-    final static void a(byte param0, boolean param1) {
-        MineDebrisParticles.a(param1, false, 81);
+    final static void openLoginPanelForGuestUpgrade(byte param0, boolean param1) {
+        MineDebrisParticles.openLoginPanelWithMode(param1, false, 81);
         if (param0 > -100) {
-          AccountServiceResult.a(false);
+          AccountServiceResult.beginGuestUpgradeLogin(false);
         }
     }
 
@@ -63,7 +63,7 @@ final class AccountServiceResult {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearAccountAndNoticeResources(int param0) {
         field_f = null;
         if (param0 == -20613) {
           field_b = (String[][]) null;
@@ -71,13 +71,13 @@ final class AccountServiceResult {
           field_g = null;
           return;
         }
-        AccountServiceResult.a(false, (byte) -8);
+        AccountServiceResult.pollLoginSocketConnection(false, (byte) -8);
         field_b = (String[][]) null;
         field_a = (int[][]) null;
         field_g = null;
     }
 
-    final static void a(String param0, String param1, int param2) {
+    final static void replaceLoginPanel(String param0, String param1, int param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -86,8 +86,8 @@ final class AccountServiceResult {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (sj.field_h != null) {
-            sj.field_h.closeDialog(2121792);
+          if (LoginMethodPreference.field_h != null) {
+            LoginMethodPreference.field_h.closeDialog(2121792);
           }
           MidiPcmStream.field_D = new LoginPanel(param1, param0, false, true, true);
           de.field_a.replaceContent((byte) -126, (UiWidget) (MidiPcmStream.field_D));
@@ -116,7 +116,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static boolean a(boolean param0, byte param1) {
+    final static boolean pollLoginSocketConnection(boolean param0, byte param1) {
         try {
           long dupTemp$1 = 0L;
           int var2 = 0;
@@ -131,7 +131,7 @@ final class AccountServiceResult {
           if (dk.field_b.status == 0) {
             return false;
           }
-          dupTemp$1 = sf.correctedCurrentTimeMillis((byte) -121);
+          dupTemp$1 = MonotonicClientClock.correctedCurrentTimeMillis((byte) -121);
           SpriteFrameLoader.field_d = dupTemp$1;
           PlaceSnowEditorTool.field_c = dupTemp$1;
           if (dk.field_b.status != 1) {
@@ -139,7 +139,7 @@ final class AccountServiceResult {
           } else {
             try {
               AwtRasterBuffer.field_i = new BufferedSocket((java.net.Socket) (dk.field_b.result), PrintMineValueAction.field_b);
-              var4 = kj.field_a;
+              var4 = IncomingGamePacketState.field_a;
               sn.field_c.position = 0;
               var4.position = 0;
               stackIn_9_0 = (!param0) ? -1 : -2;
@@ -147,8 +147,8 @@ final class AccountServiceResult {
               rd.field_a = stackIn_9_0;
               MeshMaterial.field_a = stackIn_9_0;
               GuestPlayConfirmationForm.field_Q = AchievementPopupEntry.field_p;
-              ClearRockEditorTool.a(AchievementPopupEntry.field_q, sn.field_c, sj.field_c, ii.field_a, -80);
-              ArchiveSourceManager.a((byte) 124, -1);
+              ClearRockEditorTool.a(AchievementPopupEntry.field_q, sn.field_c, LoginMethodPreference.field_c, ii.field_a, -80);
+              ArchiveSourceManager.flushOutgoingPackets((byte) 124, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = (IOException) (Object) decompiledCaughtException;
@@ -170,12 +170,12 @@ final class AccountServiceResult {
         this.success = param0 ? true : false;
     }
 
-    final static void a(boolean param0) {
+    final static void beginGuestUpgradeLogin(boolean param0) {
         if (!SecondaryNodeDeque.field_b) {
           throw new IllegalStateException();
         }
         jb.field_q = param0;
-        AccountServiceResult.a((byte) -122, true);
+        AccountServiceResult.openLoginPanelForGuestUpgrade((byte) -122, true);
         fh.field_b = 0;
     }
 

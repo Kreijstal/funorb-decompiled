@@ -20,7 +20,7 @@ final class LoginDialogSupport {
         try {
           var5_int = param2.stringWidth(param0);
           var6 = param2.field_N + param2.field_E;
-          var7 = im.field_c;
+          var7 = GamePacketInput.field_c;
           if (var5_int + (var7 - param4) > SoftwareRasterizer.field_g) {
             var7 = -6 + (SoftwareRasterizer.field_g - var5_int);
           }

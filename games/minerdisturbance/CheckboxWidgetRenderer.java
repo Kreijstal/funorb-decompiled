@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qh implements WidgetRenderer {
+final class CheckboxWidgetRenderer implements WidgetRenderer {
     static String field_d;
     static int field_e;
     static int field_a;
@@ -92,7 +92,7 @@ final class qh implements WidgetRenderer {
         }
     }
 
-    final static String a(boolean param0, CharSequence param1, boolean param2) {
+    final static String getAccountNameFormatError(boolean param0, CharSequence param1, boolean param2) {
         int var6 = 0;
         String stackIn_4_0 = null;
         String stackIn_7_0 = null;
@@ -124,7 +124,7 @@ final class qh implements WidgetRenderer {
           }
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = LoginPanel.a(-95, param1);
+            var4 = LoginPanel.normalizeAccountName(-95, param1);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!ra.isAccountNameSeparator(118, var4.charAt(0)) &&
@@ -176,7 +176,7 @@ final class qh implements WidgetRenderer {
           return;
         }
         CrossfadingMidiPcmStream.field_y = param0;
-        h.field_b = param1;
+        ClientTextAndRasterSupport.field_b = param1;
     }
 
     public static void clearStaticReferences(byte param0) {

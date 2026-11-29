@@ -16,7 +16,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             DirectByteStorage.field_c = 0;
             DualLinkNode.field_n = param0.getX();
             DiskArchiveRequest.field_G = param0.getY();
-            sf.correctedCurrentTimeMillis((byte) -42);
+            MonotonicClientClock.correctedCurrentTimeMillis((byte) -42);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               ProxySocketConnector.field_n = 1;
               GuestPlayConfirmationForm.field_J = 1;
@@ -221,8 +221,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             c.field_c[var2_int] = 0;
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < PacketBuffer.field_p; var2_intLifetime1++) {
-            if (param0.field_g == im.field_a[var2_intLifetime1].field_g) {
-              dupTemp$3 = im.field_a[var2_intLifetime1].a(126);
+            if (param0.field_g == GamePacketInput.field_a[var2_intLifetime1].field_g) {
+              dupTemp$3 = GamePacketInput.field_a[var2_intLifetime1].a(126);
               c.field_c[dupTemp$3] = c.field_c[dupTemp$3] + 1;
             }
           }
@@ -231,8 +231,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           var2_intLifetime2 = 0;
           for (var3 = 0; PacketBuffer.field_p > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
-            if (param0.field_g == im.field_a[var3].field_g) {
-              var4 = im.field_a[var3].a(60);
+            if (param0.field_g == GamePacketInput.field_a[var3].field_g) {
+              var4 = GamePacketInput.field_a[var3].a(60);
               if (FinishEditingAction.field_c < c.field_c[var4]) {
                 c.field_c[var4] = c.field_c[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -241,7 +241,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             if (decompiledFrameRemainder0) {
               incrementValue$2 = var2_intLifetime2;
               var2_intLifetime2++;
-              im.field_a[incrementValue$2] = im.field_a[var3];
+              GamePacketInput.field_a[incrementValue$2] = GamePacketInput.field_a[var3];
             }
           }
           if (param1 != 14288) {
@@ -251,7 +251,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           PacketBuffer.field_p = var2_intLifetime2;
           fieldTemp$1 = PacketBuffer.field_p;
           PacketBuffer.field_p = PacketBuffer.field_p + 1;
-          im.field_a[fieldTemp$1] = param0;
+          GamePacketInput.field_a[fieldTemp$1] = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

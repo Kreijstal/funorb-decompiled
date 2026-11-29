@@ -122,7 +122,7 @@ final class MusicPatch extends IntrusiveNode {
     final static void recordMineHintAcknowledgement(int param0, int param1, int param2) {
         int var3;
         var3 = 88 / ((param0 - 55) / 51);
-        if (!kj.a(false) &&
+        if (!IncomingGamePacketState.isGuestSession(false) &&
           null != GrowableIntArray.field_j) {
           if (!GrowableIntArray.field_j.hasSeenHint(param2, param1, (byte) 113)) {
             GrowableIntArray.field_j.markHintSeen(param2, param1, -117);
