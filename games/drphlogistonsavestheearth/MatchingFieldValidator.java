@@ -72,7 +72,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         return dk.field_c;
     }
 
-    final static String e(byte param0) {
+    final static String getCurrentEmailIdentifier(byte param0) {
         if (hg.field_ub == TextHotspotBounds.field_q) {
           return HighscoreSubmissionRequest.field_q;
         }
@@ -146,22 +146,22 @@ final class MatchingFieldValidator extends TextFieldValidator {
           field_q = null;
           return;
         }
-        MatchingFieldValidator.b(true);
+        MatchingFieldValidator.getAppletContainer(true);
         field_p = null;
         field_v = null;
         field_q = null;
     }
 
-    final static java.awt.Container b(boolean param0) {
+    final static java.awt.Container getAppletContainer(boolean param0) {
         if (param0) {
           field_v = (IndexedSprite) null;
           if (null == ClientConnectionPhase.field_a) {
-            return (java.awt.Container) ((Object) nb.a(119));
+            return (java.awt.Container) ((Object) nb.getActiveApplet(119));
           }
           return (java.awt.Container) ((Object) ClientConnectionPhase.field_a);
         }
         if (null == ClientConnectionPhase.field_a) {
-          return (java.awt.Container) ((Object) nb.a(119));
+          return (java.awt.Container) ((Object) nb.getActiveApplet(119));
         }
         return (java.awt.Container) ((Object) ClientConnectionPhase.field_a);
     }

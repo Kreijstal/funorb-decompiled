@@ -153,7 +153,7 @@ final class LevelActor {
                     break;
                   }
                 }
-                th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(param0 + 115, (int)this.field_o), GameProgressUpdate.field_r[var2_int]);
+                th.playSoundEffectAtVolumeAndPan(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(param0 + 115, (int)this.field_o), GameProgressUpdate.field_r[var2_int]);
                 break;
               }
             }
@@ -193,7 +193,7 @@ final class LevelActor {
             }
           }
           if (var2_int != -1) {
-            th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(116, (int)this.field_o), GameProgressUpdate.field_r[var2_int]);
+            th.playSoundEffectAtVolumeAndPan(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(116, (int)this.field_o), GameProgressUpdate.field_r[var2_int]);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -446,7 +446,7 @@ final class LevelActor {
             2 == LoginMethod.field_e &&
             0 < AgeValidator.field_s[this.field_Q]) {
             if (0 == (1 & this.field_e)) {
-              this.field_f = ValidationStatusIcon.a(this.field_f, PcmOutputWorker.field_c[this.field_Q], AgeValidator.field_s[this.field_Q], GuestPlayConfirmationForm.field_Q[this.field_Q][this.field_E], TextHotspotBounds.field_t[this.field_Q], true);
+              this.field_f = ValidationStatusIcon.updateMaskedGlowTexture(this.field_f, PcmOutputWorker.field_c[this.field_Q], AgeValidator.field_s[this.field_Q], GuestPlayConfirmationForm.field_Q[this.field_Q][this.field_E], TextHotspotBounds.field_t[this.field_Q], true);
             }
             if (this.field_f != null) {
               this.field_f.drawAdditive((int)this.field_o, (int)this.field_N, 382);
@@ -757,7 +757,7 @@ final class LevelActor {
             decompiledFrameRemainder15 = (this.field_Q == 47);
             if (decompiledFrameRemainder15) {
               this.field_l = this.field_l * -1.0;
-              this.field_j = this.field_j - vh.field_a[this.field_Q] * ji.a(65535, (double)this.field_e / 50.0);
+              this.field_j = this.field_j - vh.field_a[this.field_Q] * ji.sampleCosine(65535, (double)this.field_e / 50.0);
               decompiledFrameRemainder15 = (var5 != 0);
             }
           }
@@ -1531,10 +1531,10 @@ final class LevelActor {
               var12 = var10 + 3.141592653589793;
               var10 = var10 + (double)ActorParticleTrail.nextBoundedRandomInt(10, 4, this.field_T) / 30.0;
               var12 = var12 + (double)ActorParticleTrail.nextBoundedRandomInt(10, param0 ^ 4, this.field_T) / 30.0;
-              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, -60.0 + var2_double, var4, ji.a(param0 ^ 65535, var10) * var14, var14 * DequeWidgetContainer.a(var10, 32768), -10.0, this.field_N));
-              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, var14 * ji.a(65535, var12), var14 * DequeWidgetContainer.a(var12, param0 ^ 32768), -10.0, this.field_N));
-              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double - 60.0, var4, ji.a(65535, var10) * -var14, DequeWidgetContainer.a(var10, 32768) * var14, -10.0, this.field_N));
-              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.a(65535, var12) * -var14, DequeWidgetContainer.a(var12, 32768) * var14, -10.0, this.field_N));
+              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, -60.0 + var2_double, var4, ji.sampleCosine(param0 ^ 65535, var10) * var14, var14 * DequeWidgetContainer.sampleSine(var10, 32768), -10.0, this.field_N));
+              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, var14 * ji.sampleCosine(65535, var12), var14 * DequeWidgetContainer.sampleSine(var12, param0 ^ 32768), -10.0, this.field_N));
+              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double - 60.0, var4, ji.sampleCosine(65535, var10) * -var14, DequeWidgetContainer.sampleSine(var10, 32768) * var14, -10.0, this.field_N));
+              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.sampleCosine(65535, var12) * -var14, DequeWidgetContainer.sampleSine(var12, 32768) * var14, -10.0, this.field_N));
               return;
             }
             if ((var23 == 18)) {
@@ -1579,8 +1579,8 @@ final class LevelActor {
             var10Lifetime1 = (double)this.field_V / 10.0;
             var16 = 18;
             var10Lifetime1 = var10Lifetime1 + 1.5707963267948966;
-            LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double - 60.0, var4, var14 * ji.a(65535, var10Lifetime1), DequeWidgetContainer.a(var10Lifetime1, 32768) * var14, -10.0, this.field_N));
-            LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.a(65535, -var10Lifetime1) * var14, DequeWidgetContainer.a(-var10Lifetime1, 32768) * var14, -10.0, this.field_N));
+            LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double - 60.0, var4, var14 * ji.sampleCosine(65535, var10Lifetime1), DequeWidgetContainer.sampleSine(var10Lifetime1, 32768) * var14, -10.0, this.field_N));
+            LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.sampleCosine(65535, -var10Lifetime1) * var14, DequeWidgetContainer.sampleSine(-var10Lifetime1, 32768) * var14, -10.0, this.field_N));
             return;
           }
           if (var16 != -1) {
@@ -1700,8 +1700,8 @@ final class LevelActor {
                         var10 = LoginMethod.field_a.field_D - this.field_N;
                         var21 = Math.atan2(var8, var10);
                         var21 = var21 + (Math.random() - 0.5) / 32.0;
-                        var8 = ji.a(65535, var21) * 15.0;
-                        var10 = DequeWidgetContainer.a(var21, param0 ^ 32831) * 15.0;
+                        var8 = ji.sampleCosine(65535, var21) * 15.0;
+                        var10 = DequeWidgetContainer.sampleSine(var21, param0 ^ 32831) * 15.0;
                         if (var24 == 0) {
                           break regionExit1;
                         }
@@ -1912,7 +1912,7 @@ final class LevelActor {
             if (MidiNoteMask.field_j[this.field_Q] != -1) {
               var3_int = ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(param1 + 104, this.field_I + (int)this.field_o);
               if (MidiNoteMask.field_j[this.field_Q] != 69) {
-                th.a(-27610, 48, var3_int, GameProgressUpdate.field_r[MidiNoteMask.field_j[this.field_Q]]);
+                th.playSoundEffectAtVolumeAndPan(-27610, 48, var3_int, GameProgressUpdate.field_r[MidiNoteMask.field_j[this.field_Q]]);
               }
             }
             boolean decompiledFrameRemainder1 = true;
@@ -1925,8 +1925,8 @@ final class LevelActor {
                 var4 = LoginMethod.field_a.spawnLevelActor((int)(this.field_N + (double)(this.field_t / 2)), true, 8, (int)(this.field_o + (double)(this.field_I / 2)), 0, true);
                 var5 = (1.0 + Math.random()) / 2.0;
                 var7 = Math.random() * 6.283185307179586;
-                var4.field_l = this.field_l + var5 * ji.a(65535, var7);
-                var4.field_j = this.field_j + var5 * DequeWidgetContainer.a(var7, 32768);
+                var4.field_l = this.field_l + var5 * ji.sampleCosine(65535, var7);
+                var4.field_j = this.field_j + var5 * DequeWidgetContainer.sampleSine(var7, 32768);
                 var3_intLifetime1++;
                 if (var9 != 0) {
                   decompiledFrameCompleted1 = false;
@@ -1945,8 +1945,8 @@ final class LevelActor {
                 var4Lifetime1 = LoginMethod.field_a.spawnLevelActor((int)(this.field_N + (double)(this.field_t / 2)), true, 9, (int)(this.field_o + (double)(this.field_I / 2)), 0, true);
                 var5Lifetime1 = (1.0 + Math.random()) / 2.0;
                 var7Lifetime1 = Math.random() * 6.283185307179586;
-                var4Lifetime1.field_l = this.field_l + var5Lifetime1 * ji.a(param1 + 65525, var7Lifetime1);
-                var4Lifetime1.field_j = this.field_j + DequeWidgetContainer.a(var7Lifetime1, 32768) * var5Lifetime1;
+                var4Lifetime1.field_l = this.field_l + var5Lifetime1 * ji.sampleCosine(param1 + 65525, var7Lifetime1);
+                var4Lifetime1.field_j = this.field_j + DequeWidgetContainer.sampleSine(var7Lifetime1, 32768) * var5Lifetime1;
                 var3_intLifetime1Lifetime1++;
                 if (var9 != 0) {
                   decompiledFrameCompleted0 = false;
@@ -2152,7 +2152,7 @@ final class LevelActor {
             LoginMethod.field_a.spawnLevelActor((int)((double)this.field_t + this.field_N), true, 4, (int)((double)this.field_I + this.field_o), 0, true);
           }
           if (var2_int != -1) {
-            th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(112, (int)this.field_o), GameProgressUpdate.field_r[var2_int]);
+            th.playSoundEffectAtVolumeAndPan(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(112, (int)this.field_o), GameProgressUpdate.field_r[var2_int]);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -2192,14 +2192,14 @@ final class LevelActor {
             this.field_l = 0.0;
             this.field_j = 0.0;
             this.field_o = -(0.5 * (double)this.field_e * MouseWheelInput.field_b[this.field_Q]) + (double)(640 + this.field_m);
-            this.field_N = 100.0 + 75.0 * ji.a(65535, (double)this.field_e / 18.0);
+            this.field_N = 100.0 + 75.0 * ji.sampleCosine(65535, (double)this.field_e / 18.0);
             return;
           }
           if (var11 == 38) {
             this.field_j = 0.0;
             this.field_l = 0.0;
-            this.field_o = (double)(-(this.field_e / 2) + this.field_m + 640 + 160) - 150.0 * ji.a(65535, (double)this.field_e / 60.0);
-            this.field_N = 100.0 + ji.a(65535, (double)this.field_e / 18.0) * 75.0;
+            this.field_o = (double)(-(this.field_e / 2) + this.field_m + 640 + 160) - 150.0 * ji.sampleCosine(65535, (double)this.field_e / 60.0);
+            this.field_N = 100.0 + ji.sampleCosine(65535, (double)this.field_e / 18.0) * 75.0;
             return;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -2239,7 +2239,7 @@ final class LevelActor {
             this.field_j = 0.0;
             this.field_o = -(var7 * (double)this.field_e) + (double)(this.field_m + 640);
             this.field_l = 0.0;
-            this.field_N = ji.a(65535, (double)this.field_e / 24.0) * 75.0 + 100.0;
+            this.field_N = ji.sampleCosine(65535, (double)this.field_e / 24.0) * 75.0 + 100.0;
             return;
           }
           this.field_l = this.field_l - this.field_l / 10.0;

@@ -85,7 +85,7 @@ final class hb implements WidgetRenderer {
         field_a = null;
     }
 
-    final static void a(byte[] param0, java.math.BigInteger param1, java.math.BigInteger param2, byte param3, int param4, int param5, PacketBuffer param6) {
+    final static void writeHybridEncryptedPayload(byte[] param0, java.math.BigInteger param1, java.math.BigInteger param2, byte param3, int param4, int param5, PacketBuffer param6) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -212,7 +212,7 @@ final class hb implements WidgetRenderer {
           var8 = 85 % ((param0 - 53) / 54);
           var7 = new AccountCredentialValue(param5);
           var9 = new AccountCredentialValue(param3);
-          stackIn_1_0 = DequeWidgetContainer.a(param1, param4, var9, var7, 0, param2, param6);
+          stackIn_1_0 = DequeWidgetContainer.pollAccountRequest(param1, param4, var9, var7, 0, param2, param6);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

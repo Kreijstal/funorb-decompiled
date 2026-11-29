@@ -16,7 +16,7 @@ final class ClientException extends RuntimeException {
             field_e = (RgbSprite[]) null;
           }
           ph.field_e = param6;
-          af.field_d = param0;
+          ClientDisplaySupport.field_d = param0;
           InteractiveWidget.field_z = param5;
           ResizableModalDialog.field_db = param1;
           QuickChatPhraseRepository.field_a = param3;

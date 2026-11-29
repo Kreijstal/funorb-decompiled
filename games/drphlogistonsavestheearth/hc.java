@@ -203,7 +203,7 @@ class hc extends of {
         if (!GuestSessionSupport.isGuestSession(param0 ^ -51)) {
           if (!MouseInput.field_e) {
             if (MusicPatchEnvelope.field_f == null) {
-              MusicPatchEnvelope.field_f = BufferedRandomAccessFile.a(4, (byte) -109);
+              MusicPatchEnvelope.field_f = BufferedRandomAccessFile.queueAndSendGameProgressQuery(4, (byte) -109);
             }
             if (MusicPatchEnvelope.field_f.field_l) {
               ej.field_h = ej.field_h & ~MusicPatchEnvelope.field_f.field_j;

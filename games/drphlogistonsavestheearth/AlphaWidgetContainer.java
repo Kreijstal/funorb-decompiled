@@ -40,7 +40,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             var3_int = 1;
             if (param1 != 8) {
             } else {
-              if (sg.field_a) {
+              if (AppletSessionSupport.field_a) {
                 param0 = ProgressDialog.field_ib;
               } else {
                 param0 = FrameTimer.field_c;
@@ -65,7 +65,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
               if (param1 == 10) {
                 return;
               }
-              if (sg.field_a) {
+              if (AppletSessionSupport.field_a) {
                 return;
               }
               DraggableWidgetContainer.field_O.clearCredentials(134);

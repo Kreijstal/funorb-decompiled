@@ -2295,7 +2295,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("no_highscores", 0);
                 if (null != var2) {
-                  bc.field_g = mj.decodeCp1252Bytes((byte) 31, var2);
+                  EmailAddressValidator.field_g = mj.decodeCp1252Bytes((byte) 31, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("hs_name", 0);
                 if (var2 != null) {
@@ -2941,31 +2941,31 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin_alternate,1", 0);
                 if (null != var2) {
-                  sg.field_c[1] = mj.decodeCp1252Bytes((byte) -97, var2);
+                  AppletSessionSupport.field_c[1] = mj.decodeCp1252Bytes((byte) -97, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin_alternate,2", 0);
                 if (null != var2) {
-                  sg.field_c[2] = mj.decodeCp1252Bytes((byte) -114, var2);
+                  AppletSessionSupport.field_c[2] = mj.decodeCp1252Bytes((byte) -114, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin_alternate,3", 0);
                 if (var2 != null) {
-                  sg.field_c[3] = mj.decodeCp1252Bytes((byte) -101, var2);
+                  AppletSessionSupport.field_c[3] = mj.decodeCp1252Bytes((byte) -101, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin_alternate,4", 0);
                 if (var2 != null) {
-                  sg.field_c[4] = mj.decodeCp1252Bytes((byte) -120, var2);
+                  AppletSessionSupport.field_c[4] = mj.decodeCp1252Bytes((byte) -120, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin_alternate,5", 0);
                 if (null != var2) {
-                  sg.field_c[5] = mj.decodeCp1252Bytes((byte) 10, var2);
+                  AppletSessionSupport.field_c[5] = mj.decodeCp1252Bytes((byte) 10, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin_alternate,6", 0);
                 if (var2 != null) {
-                  sg.field_c[6] = mj.decodeCp1252Bytes((byte) -119, var2);
+                  AppletSessionSupport.field_c[6] = mj.decodeCp1252Bytes((byte) -119, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin_alternate,7", 0);
                 if (var2 != null) {
-                  sg.field_c[7] = mj.decodeCp1252Bytes((byte) -110, var2);
+                  AppletSessionSupport.field_c[7] = mj.decodeCp1252Bytes((byte) -110, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("subscription_cost_monthly,0", 0);
                 if (null != var2) {
@@ -3112,7 +3112,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static void g(byte param0) {
+    final static void decreaseMusicVolume(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -3120,12 +3120,12 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             return;
           }
           if (SecondaryNodeDequeIterator.field_b <= 10) {
-            wk.a(80, 0);
+            wk.setMusicVolume(80, 0);
             if (!DrPhlogistonSavesTheEarth.field_D) {
               return;
             }
           }
-          wk.a(80, SecondaryNodeDequeIterator.field_b - 10);
+          wk.setMusicVolume(80, SecondaryNodeDequeIterator.field_b - 10);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

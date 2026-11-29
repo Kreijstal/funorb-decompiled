@@ -70,7 +70,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (param0 != 8192) {
             field_s = (cd) null;
           }
-          stackIn_5_0 = (bc.a(param1, -3303) != null) ? 0 : 1;
+          stackIn_5_0 = (EmailAddressValidator.validateEmailAddress(param1, -3303) != null) ? 0 : 1;
           var3_int = stackIn_5_0;
           if (var3_int != 0) {
             return ce.field_e;

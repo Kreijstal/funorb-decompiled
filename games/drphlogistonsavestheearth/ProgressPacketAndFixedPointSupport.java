@@ -39,7 +39,7 @@ final class ProgressPacketAndFixedPointSupport {
     final static boolean isClientAndArchiveStartupReady(int param0) {
         if (param0 != 13) {
           ProgressPacketAndFixedPointSupport.writeInitialProgressMarkerPacket(4, -20);
-          if (af.field_b < 10) {
+          if (ClientDisplaySupport.field_b < 10) {
             return false;
           }
           if (SocketConnector.field_f >= 13) {
@@ -47,7 +47,7 @@ final class ProgressPacketAndFixedPointSupport {
           }
           return false;
         }
-        if (af.field_b < 10) {
+        if (ClientDisplaySupport.field_b < 10) {
           return false;
         }
         if (SocketConnector.field_f >= 13) {

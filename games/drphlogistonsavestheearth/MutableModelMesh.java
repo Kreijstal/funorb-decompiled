@@ -83,17 +83,17 @@ final class MutableModelMesh {
           var2_intLifetime1 = 96 / ((80 - param1) / 36);
           for (var3 = 0; var3 < TooltipAndWidgetTheme.field_e; var3++) {
             if (param0.field_a == TextLineMetrics.field_c[var3].field_a) {
-              dupTemp$3 = TextLineMetrics.field_c[var3].a((byte) -93);
+              dupTemp$3 = TextLineMetrics.field_c[var3].getChatMessagePriority((byte) -93);
               fm.field_e[dupTemp$3] = fm.field_e[dupTemp$3] + 1;
             }
           }
-          dupTemp$0 = param0.a((byte) -99);
+          dupTemp$0 = param0.getChatMessagePriority((byte) -99);
           fm.field_e[dupTemp$0] = fm.field_e[dupTemp$0] + 1;
           var3Lifetime1 = 0;
           for (var4 = 0; var4 < TooltipAndWidgetTheme.field_e; var4++) {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_a == TextLineMetrics.field_c[var4].field_a) {
-              var5 = TextLineMetrics.field_c[var4].a((byte) -79);
+              var5 = TextLineMetrics.field_c[var4].getChatMessagePriority((byte) -79);
               if (fm.field_e[var5] > ee.field_a) {
                 fm.field_e[var5] = fm.field_e[var5] - 1;
                 decompiledFrameRemainder0 = false;

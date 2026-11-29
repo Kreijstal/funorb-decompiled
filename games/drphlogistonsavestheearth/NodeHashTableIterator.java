@@ -78,9 +78,9 @@ final class NodeHashTableIterator implements Iterator {
         return var3;
     }
 
-    final static void a(boolean param0) {
-        SoundCache.a((byte) -107);
-        sg.field_a = param0 ? true : false;
+    final static void openFreshAccountDialog(boolean param0) {
+        SoundCache.resetAccountDialogState((byte) -107);
+        AppletSessionSupport.field_a = param0 ? true : false;
         DequeWidgetContainer.field_F = true;
         PcmResampler.field_c.closeAllDialogs(300);
         nc.showAccountDialog(field_c, false, (byte) 79);
@@ -103,7 +103,7 @@ final class NodeHashTableIterator implements Iterator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 < 121) {
-            NodeHashTableIterator.a(true);
+            NodeHashTableIterator.openFreshAccountDialog(true);
           }
           stackIn_3_0 = RichTextLayout.field_l.getFileByName("", param0, 24874);
           return stackIn_3_0;

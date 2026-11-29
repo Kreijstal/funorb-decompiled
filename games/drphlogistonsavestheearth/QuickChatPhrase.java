@@ -108,7 +108,7 @@ final class QuickChatPhrase extends DualLinkNode {
               }
             }
           } else {
-            this.field_z = ki.a((byte) -123, '<', param0.readString((byte) -56));
+            this.field_z = ki.splitOnCharacter((byte) -123, '<', param0.readString((byte) -56));
           }
           if (param1 >= -6) {
             var10 = (PacketBuffer) null;

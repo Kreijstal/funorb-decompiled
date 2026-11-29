@@ -17,7 +17,7 @@ final class ResourceLoadingProgress {
         if (param0 != -11) {
           return false;
         }
-        if (af.field_b < 10) {
+        if (ClientDisplaySupport.field_b < 10) {
           return false;
         }
         if (!LevelProjectile.field_G) {
@@ -116,11 +116,11 @@ final class ResourceLoadingProgress {
     }
 
     final static void shutDownDisplayAndSession(byte param0) {
-        af.exitFullscreen(6);
+        ClientDisplaySupport.exitFullscreen(6);
         if (DiskCacheWorker.field_g != null) {
           hb.detachCanvasInputListeners(param0 ^ -72, DiskCacheWorker.field_g);
           oe.clearSharedKeyboardHandler(-19495);
-          CachedArchiveSource.e(-86);
+          CachedArchiveSource.clearMouseInputHandler(-86);
           MouseWheelInput.closeArchiveAndCacheServices((byte) -120);
           if (param0 != 67) {
             field_d = (PlatformTaskDispatcher) null;
@@ -139,7 +139,7 @@ final class ResourceLoadingProgress {
           return;
         }
         oe.clearSharedKeyboardHandler(-19495);
-        CachedArchiveSource.e(-86);
+        CachedArchiveSource.clearMouseInputHandler(-86);
         MouseWheelInput.closeArchiveAndCacheServices((byte) -120);
         if (param0 == 67) {
           if (DrPhlogistonSavesTheEarth.canUseAdaptiveCanvasResize(18137)) {

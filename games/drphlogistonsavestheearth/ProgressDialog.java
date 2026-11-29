@@ -91,7 +91,7 @@ final class ProgressDialog extends ResizableModalDialog {
           if (param0 != 17077) {
             field_mb = 118;
           }
-          for (var3 = 0; sg.field_f.length > var3; var3++) {
+          for (var3 = 0; AppletSessionSupport.field_f.length > var3; var3++) {
             var4 = lg.field_a[var3];
             if (0 > var4) {
               var5 = b.field_h;
@@ -102,7 +102,7 @@ final class ProgressDialog extends ResizableModalDialog {
                 var5 = DequeWidgetContainer.field_E;
               }
             }
-            var6 = sg.field_f[var3];
+            var6 = AppletSessionSupport.field_f[var3];
             if (NodeHashTableIterator.field_g == 2 &&
               var2 == 1) {
               if (UsernameLoginCredentials.field_i.length < PcmResampler.field_d.length) {

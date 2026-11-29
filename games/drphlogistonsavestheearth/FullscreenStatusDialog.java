@@ -74,7 +74,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         field_lb = null;
         field_ib = null;
         if (param0 != 1) {
-          FullscreenStatusDialog.a(53, -128, 35, 24, true, 96, 70);
+          FullscreenStatusDialog.sortRankingRowIndices(53, -128, 35, 24, true, 96, 70);
         }
         field_hb = null;
         field_jb = null;
@@ -111,7 +111,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6) {
+    final static void sortRankingRowIndices(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_24_0 = 0;
@@ -164,8 +164,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 }
               }
             }
-            FullscreenStatusDialog.a(param0 + 0, param1, var9, var8, param4, param5, param6);
-            FullscreenStatusDialog.a(param0, var10, param2, param3, param4, var8, param6);
+            FullscreenStatusDialog.sortRankingRowIndices(param0 + 0, param1, var9, var8, param4, param5, param6);
+            FullscreenStatusDialog.sortRankingRowIndices(param0, var10, param2, param3, param4, var8, param6);
             return;
           }
           for (var7_intLifetime1 = -1 + param3; param5 < var7_intLifetime1; var7_intLifetime1--) {

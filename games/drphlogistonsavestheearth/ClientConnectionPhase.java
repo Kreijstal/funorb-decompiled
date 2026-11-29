@@ -17,7 +17,7 @@ final class ClientConnectionPhase {
           if (this == uf.field_c) {
             return true;
           }
-          if (this != sg.field_d) {
+          if (this != AppletSessionSupport.field_d) {
             return this == SectorCacheStore.field_d ? true : false;
           }
           return true;
@@ -25,7 +25,7 @@ final class ClientConnectionPhase {
         if (this == uf.field_c) {
           return true;
         }
-        if (this == sg.field_d) {
+        if (this == AppletSessionSupport.field_d) {
           return true;
         }
         if (this != SectorCacheStore.field_d) {
@@ -38,10 +38,10 @@ final class ClientConnectionPhase {
         GuestSessionSupport.field_a = true;
         BalancedTextWrapper.field_a = 15000L + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
         if (param0 == -103) {
-          return af.field_b == 11 ? true : false;
+          return ClientDisplaySupport.field_b == 11 ? true : false;
         }
         field_g = -116;
-        return af.field_b == 11 ? true : false;
+        return ClientDisplaySupport.field_b == 11 ? true : false;
     }
 
     public final String toString() {

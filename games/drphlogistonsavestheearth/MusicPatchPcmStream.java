@@ -450,10 +450,10 @@ final class MusicPatchPcmStream extends PcmStream {
         if (param0 != 11) {
           MusicPatchPcmStream.readCurrentDisplayName(115);
         }
-        if (af.field_b == 10 ||
+        if (ClientDisplaySupport.field_b == 10 ||
           !hc.a(true)) {
-          NodeHashTableIterator.a(true);
-          af.field_b = 11;
+          NodeHashTableIterator.openFreshAccountDialog(true);
+          ClientDisplaySupport.field_b = 11;
         }
         EditableTextField.field_S = true;
     }

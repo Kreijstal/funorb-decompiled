@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class af {
+final class ClientDisplaySupport {
     static IndexedSprite[] field_e;
     static int[] field_f;
     static ProgressDialog field_g;
@@ -44,7 +44,7 @@ final class af {
 
     final static void exitFullscreen(int param0) {
         if (param0 != 6) {
-          af.clearStaticReferences(-44);
+          ClientDisplaySupport.clearStaticReferences(-44);
           if (null == ArchiveSourceManager.field_l) {
             return;
           }

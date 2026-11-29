@@ -114,7 +114,7 @@ final class pa {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (CachedArchiveSource.a(param1, -17321)) {
+          if (CachedArchiveSource.isAsciiLetterOrDigit(param1, -17321)) {
             return true;
           }
           if (param1 != 45 &&
@@ -130,7 +130,7 @@ final class pa {
         if (Character.isISOControl(param1)) {
           return false;
         }
-        if (CachedArchiveSource.a(param1, -17321)) {
+        if (CachedArchiveSource.isAsciiLetterOrDigit(param1, -17321)) {
           return true;
         }
         if (param1 == 45) {

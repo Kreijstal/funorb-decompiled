@@ -44,7 +44,7 @@ final class nc extends InteractiveWidget {
         }
     }
 
-    final static void a(byte param0, BitPacketBuffer param1) {
+    final static void writeReflectionCheckResults(byte param0, BitPacketBuffer param1) {
         try {
           int var6 = 0;
           int var11_int = 0;
@@ -318,7 +318,7 @@ final class nc extends InteractiveWidget {
         }
         try {
           CursorBackedSecondaryDeque.field_b = param1;
-          WeightedReferenceCache.field_a = new ProgressMessageDialog(PcmResampler.field_c, AccountAndArchiveServices.field_e, param0, sg.field_a, CursorBackedSecondaryDeque.field_b);
+          WeightedReferenceCache.field_a = new ProgressMessageDialog(PcmResampler.field_c, AccountAndArchiveServices.field_e, param0, AppletSessionSupport.field_a, CursorBackedSecondaryDeque.field_b);
           PcmResampler.field_c.showDialog((byte) -110, (UiWidget) (WeightedReferenceCache.field_a));
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "nc.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');

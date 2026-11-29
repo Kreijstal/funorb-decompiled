@@ -453,7 +453,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime66 = NodeHashTableIterator.readNamedGameTextBytes("HUMAN_SURVIVAL_BONUS_X_OF_Y", 124);
           if (null != var2Lifetime66) {
-            af.field_c = mj.decodeCp1252Bytes((byte) -97, var2Lifetime66);
+            ClientDisplaySupport.field_c = mj.decodeCp1252Bytes((byte) -97, var2Lifetime66);
           }
           var2Lifetime67 = NodeHashTableIterator.readNamedGameTextBytes("HUMAN_SURVIVAL_BONUS_BUILDINGS", param1 - 129);
           if (var2Lifetime67 != null) {
@@ -692,7 +692,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime125 = NodeHashTableIterator.readNamedGameTextBytes("LEVEL_CLICK_TO_START", 125);
           if (var2Lifetime125 != null) {
-            af.field_a = mj.decodeCp1252Bytes((byte) -14, var2Lifetime125);
+            ClientDisplaySupport.field_a = mj.decodeCp1252Bytes((byte) -14, var2Lifetime125);
           }
           var2Lifetime126 = NodeHashTableIterator.readNamedGameTextBytes("LEVEL_SELECT_WORLD", 122);
           if (var2Lifetime126 != null) {
@@ -779,7 +779,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static void a(int param0, int param1, int param2, int param3, PacketBuffer param4) {
+    final static void writeClientVersionHeader(int param0, int param1, int param2, int param3, PacketBuffer param4) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;

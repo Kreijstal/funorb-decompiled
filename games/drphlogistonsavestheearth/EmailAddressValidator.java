@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bc {
+final class EmailAddressValidator {
     static RgbSprite field_d;
     static String[] field_e;
     static NineSliceFrame field_c;
@@ -25,7 +25,7 @@ final class bc {
         field_a = null;
     }
 
-    final static EmailValidationError a(String param0, int param1) {
+    final static EmailValidationError validateEmailAddress(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;

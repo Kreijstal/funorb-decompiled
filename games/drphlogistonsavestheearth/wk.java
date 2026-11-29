@@ -10,7 +10,7 @@ final class wk extends IntrusiveNode {
     static String field_l;
     byte[] field_j;
 
-    final static void a(int param0, int param1) {
+    final static void setMusicVolume(int param0, int param1) {
         SecondaryNodeDequeIterator.field_b = param1;
         StartupPresentation.field_a.setMidiMasterVolume(param1 * 128 / param0, (byte) -13);
     }

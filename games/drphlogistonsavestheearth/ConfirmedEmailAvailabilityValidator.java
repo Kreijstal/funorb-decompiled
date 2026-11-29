@@ -10,7 +10,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     final static void finishDialogAnimationsAndResetTooltip(int param0) {
         if (null != PcmResampler.field_c) {
           PcmResampler.field_c.snapAndPruneDialogs((byte) -20);
-          if (null == af.field_g) {
+          if (null == ClientDisplaySupport.field_g) {
             if (param0 == -20480) {
               GrowableIntArray.a((byte) -102);
               return;
@@ -19,7 +19,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             GrowableIntArray.a((byte) -102);
             return;
           }
-          af.field_g.freezeNormalProgressAnimation((byte) 23);
+          ClientDisplaySupport.field_g.freezeNormalProgressAnimation((byte) 23);
           if (param0 != -20480) {
             field_q = 79;
             GrowableIntArray.a((byte) -102);
@@ -28,8 +28,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           GrowableIntArray.a((byte) -102);
           return;
         }
-        if (null != af.field_g) {
-          af.field_g.freezeNormalProgressAnimation((byte) 23);
+        if (null != ClientDisplaySupport.field_g) {
+          ClientDisplaySupport.field_g.freezeNormalProgressAnimation((byte) 23);
           if (param0 == -20480) {
             GrowableIntArray.a((byte) -102);
             return;

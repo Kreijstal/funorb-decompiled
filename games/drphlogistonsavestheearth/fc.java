@@ -34,7 +34,7 @@ final class fc {
             var5 = 0;
             if (param1 != -44) {
               var12 = (GameProgressUpdate) null;
-              fc.a(92, (GameProgressUpdate) null, 82);
+              fc.writeProgressUpdatePacket(92, (GameProgressUpdate) null, 82);
             }
             var6 = 0;
             var7 = param2.length();
@@ -92,7 +92,7 @@ final class fc {
         }
     }
 
-    final static void a(int param0, GameProgressUpdate param1, int param2) {
+    final static void writeProgressUpdatePacket(int param0, GameProgressUpdate param1, int param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {

@@ -88,10 +88,10 @@ final class eg {
 
     final static RgbSprite[] createDefaultNineSliceFrame(byte param0, int param1, int param2, int param3) {
         if (param0 >= 66) {
-          return af.buildSolidNineSliceFrame(param1, 1, param2, (byte) 32, param3);
+          return ClientDisplaySupport.buildSolidNineSliceFrame(param1, 1, param2, (byte) 32, param3);
         }
         eg.getSupportedLoginMethods((byte) 0);
-        return af.buildSolidNineSliceFrame(param1, 1, param2, (byte) 32, param3);
+        return ClientDisplaySupport.buildSolidNineSliceFrame(param1, 1, param2, (byte) 32, param3);
     }
 
     static {

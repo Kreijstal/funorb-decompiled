@@ -44,7 +44,7 @@ final class MembershipOfferSupport {
           for (var7 = 0; var7 < param4.length; var7++) {
             ByteStorage.field_c[var7] = new RgbSprite(317, 34);
           }
-          bc.field_b = param4;
+          EmailAddressValidator.field_b = param4;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

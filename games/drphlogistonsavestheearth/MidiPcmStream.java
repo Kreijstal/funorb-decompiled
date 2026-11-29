@@ -1528,7 +1528,7 @@ final class MidiPcmStream extends PcmStream {
         if (param0 != -23) {
           field_m = (Random) null;
         }
-        return new sa[]{GuestSessionSupport.field_c, TextFieldValidator.field_n, cd.field_c, DraggableWidgetContainer.field_N, vb.field_q, qj.field_b, LoginPacketMethod.field_d, b.field_i, ArchiveProvider.field_d, ByteArrayPoolSupport.field_d, NetworkArchiveRequest.field_P, ArchiveRequest.field_z, bc.field_a, ResourceArchive.field_d};
+        return new sa[]{GuestSessionSupport.field_c, TextFieldValidator.field_n, cd.field_c, DraggableWidgetContainer.field_N, vb.field_q, qj.field_b, LoginPacketMethod.field_d, b.field_i, ArchiveProvider.field_d, ByteArrayPoolSupport.field_d, NetworkArchiveRequest.field_P, ArchiveRequest.field_z, EmailAddressValidator.field_a, ResourceArchive.field_d};
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

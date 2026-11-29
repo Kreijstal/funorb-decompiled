@@ -24,16 +24,16 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static void a(byte param0, float param1, String param2, boolean param3) {
+    final static void drawLoadingProgressDialog(byte param0, float param1, String param2, boolean param3) {
         try {
           if (param0 < 3) {
             field_J = 66;
           }
-          if (af.field_g == null) {
-            af.field_g = new ProgressDialog(PcmResampler.field_c, SpriteGeometry.field_u);
-            PcmResampler.field_c.showDialog((byte) -111, (UiWidget) (af.field_g));
+          if (ClientDisplaySupport.field_g == null) {
+            ClientDisplaySupport.field_g = new ProgressDialog(PcmResampler.field_c, SpriteGeometry.field_u);
+            PcmResampler.field_c.showDialog((byte) -111, (UiWidget) (ClientDisplaySupport.field_g));
           }
-          af.field_g.setProgress(param2, param3, 6, param1);
+          ClientDisplaySupport.field_g.setProgress(param2, param3, 6, param1);
           SoftwareRasterizer.clearRaster();
           AccountCredentialValue.drawDialogLayers((byte) -121, true);
         } catch (RuntimeException runtimeException) {
@@ -178,7 +178,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static RgbSprite a(RgbSprite param0, int param1, int param2, IndexedSprite param3, int param4, boolean param5) {
+    final static RgbSprite updateMaskedGlowTexture(RgbSprite param0, int param1, int param2, IndexedSprite param3, int param4, boolean param5) {
         RgbSprite stackIn_23_0 = null;
         RgbSprite stackIn_25_0 = null;
         RuntimeException stackIn_28_0 = null;

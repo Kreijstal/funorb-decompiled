@@ -249,7 +249,7 @@ final class LevelSession {
         }
         if (decompiledFrameRemainder5) {
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 430, 262656, 11754240);
-          var3 = sg.field_e.field_d;
+          var3 = AppletSessionSupport.field_e.field_d;
           var4 = (int)((double)((var3 - 640) * -var9) / var7);
           if (LoginMethod.field_e == 2) {
             this.drawBackgroundStreaksAndImpacts((byte) -101);
@@ -258,7 +258,7 @@ final class LevelSession {
             this.drawCloudSilhouetteAndLightning((byte) -120, var4);
           }
           this.drawAdditiveBackgroundGlows((byte) 0, var4);
-          sg.field_e.drawWithIndexedSkipRuns(var4, 0);
+          AppletSessionSupport.field_e.drawWithIndexedSkipRuns(var4, 0);
           var3 = WhirlpoolHasher.field_o.field_d * 2;
           WhirlpoolHasher.field_o.drawWithIndexedSkipRuns((int)((double)(-var9 * (-640 + var3)) / var7), 0);
           WhirlpoolHasher.field_o.drawWithIndexedSkipRuns((int)((double)(var3 / 2) - (double)(var9 * (var3 - 640)) / var7), 0);
@@ -339,7 +339,7 @@ final class LevelSession {
         if (this.field_z.isSamplePositionOutOfRange() &&
           this.field_z.getSamplePosition() == ((PcmSample) (this.field_z.field_i)).field_i.length) {
           this.field_z.setSamplePosition(-1);
-          th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(105, (int)this.field_N), GameProgressUpdate.field_r[8]);
+          th.playSoundEffectAtVolumeAndPan(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(105, (int)this.field_N), GameProgressUpdate.field_r[8]);
         }
     }
 
@@ -503,12 +503,12 @@ final class LevelSession {
             return;
           }
         }
-        bc.field_d.bindAsRenderTarget();
+        EmailAddressValidator.field_d.bindAsRenderTarget();
         SoftwareRasterizer.clearRaster();
         ArchiveRequest.field_C.setAsRasterTarget(119);
         fc.field_a = 0;
         this.field_b = 0;
-        bc.field_f = 0;
+        EmailAddressValidator.field_f = 0;
         HighscoreSubmissionRequest.field_k = 0;
         this.field_U = false;
         MatchingFieldValidator.field_u = 0;
@@ -536,7 +536,7 @@ final class LevelSession {
         while (var2 < 160) {
           if (var3 == 0) {
             if (null != this.field_d[var2]) {
-              bc.field_f = bc.field_f | 1 << this.levelNumber;
+              EmailAddressValidator.field_f = EmailAddressValidator.field_f | 1 << this.levelNumber;
               if (this.field_d[var2].advancePickupAndCheckExpiry((byte) -127)) {
                 this.field_d[var2] = null;
                 MatchingFieldValidator.field_u = MatchingFieldValidator.field_u | 1 << this.levelNumber;
@@ -738,7 +738,7 @@ final class LevelSession {
             }
             ByteArrayPoolSupport.switchMusicTrack(param0 + 6110, false, dm.field_x);
             this.field_eb = true;
-            th.a(-27610, 64, var2, GameProgressUpdate.field_r[9]);
+            th.playSoundEffectAtVolumeAndPan(-27610, 64, var2, GameProgressUpdate.field_r[9]);
             this.checkLevelPerformanceAchievements(param0 ^ -6049);
             break;
           }
@@ -790,8 +790,8 @@ final class LevelSession {
         var2 = (double)this.field_gb / 256.0 * 3.141592653589793;
         var4 = 89;
         var5 = 464;
-        var6 = var4 - (int)(DequeWidgetContainer.a(var2, param0 + 35407) * 27.0);
-        var7 = -(int)(27.0 * ji.a(65535, var2)) + var5;
+        var6 = var4 - (int)(DequeWidgetContainer.sampleSine(var2, param0 + 35407) * 27.0);
+        var7 = -(int)(27.0 * ji.sampleCosine(65535, var2)) + var5;
         var8 = -1;
         scanLoop1: while (true) {
           if (var8 <= 1) {
@@ -882,8 +882,8 @@ final class LevelSession {
         var4Lifetime1 = 551;
         var5Lifetime1 = 464;
         var13 = (double)this.field_u / 200.0 * 3.141592653589793;
-        var6Lifetime1 = -(int)(27.0 * DequeWidgetContainer.a(var13, 32768)) + var4Lifetime1;
-        var7Lifetime1 = -(int)(ji.a(param0 + 68174, var13) * 27.0) + var5Lifetime1;
+        var6Lifetime1 = -(int)(27.0 * DequeWidgetContainer.sampleSine(var13, 32768)) + var4Lifetime1;
+        var7Lifetime1 = -(int)(ji.sampleCosine(param0 + 68174, var13) * 27.0) + var5Lifetime1;
         var15_int = -1;
         scanLoop2: while (true) {
           if (var15_int <= 1) {
@@ -904,7 +904,7 @@ final class LevelSession {
           break;
         }
         if (stackIn_52_0 != 0) {
-          ji.field_d.drawCentred("lvl: " + Integer.toString(this.levelNumber) + "; fps: " + pc.field_a, 112, 32, 65280, 65280);
+          ji.field_d.drawCentred("lvl: " + Integer.toString(this.levelNumber) + "; fps: " + AccountFormSupport.field_a, 112, 32, 65280, 65280);
           ji.field_d.drawRightAligned("Bonus: " + this.field_R, 630, 32, 16777215, 16777215);
           var15 = Runtime.getRuntime();
           var16Lifetime1 = (int)(var15.totalMemory() - var15.freeMemory()) >> 20;
@@ -923,7 +923,7 @@ final class LevelSession {
         if ((this.field_J & 1) == 0) {
           return;
         }
-        bc.field_d = ValidationStatusIcon.a(bc.field_d, 65280, (-8096 + this.field_J) / 20, FullscreenFocusCanvas.field_f, 16711680, true);
+        EmailAddressValidator.field_d = ValidationStatusIcon.updateMaskedGlowTexture(EmailAddressValidator.field_d, 65280, (-8096 + this.field_J) / 20, FullscreenFocusCanvas.field_f, 16711680, true);
     }
 
     private final void drawPlayerProjectilesAndArc(int param0) {
@@ -1407,12 +1407,12 @@ final class LevelSession {
           this.unlockAchievement(6, 249, (byte) -99);
         }
         var2 = 125 / ((param0 - 82) / 34);
-        if ((1 & bc.field_f >> this.levelNumber) != 0 &&
+        if ((1 & EmailAddressValidator.field_f >> this.levelNumber) != 0 &&
           0 == (MatchingFieldValidator.field_u >> this.levelNumber & 1) &&
           this.field_w > 0) {
           this.unlockAchievement(7, 248, (byte) -125);
         }
-        if ((bc.field_f >> this.levelNumber & 1) != 0 &&
+        if ((EmailAddressValidator.field_f >> this.levelNumber & 1) != 0 &&
           0 == (1 & HighscoreSubmissionRequest.field_k >> this.levelNumber) &&
           this.field_w > 0) {
           this.unlockAchievement(8, 247, (byte) -90);
@@ -2442,7 +2442,7 @@ final class LevelSession {
           return;
         }
         if (1 == this.levelNumber) {
-          var2 = sg.field_e;
+          var2 = AppletSessionSupport.field_e;
         }
         if (2 == this.levelNumber) {
           var2 = uk.field_h;
@@ -2467,8 +2467,8 @@ final class LevelSession {
           break;
         }
         if (decompiledNaturalLoopExit0) {
-          bc.field_d.bindAsRenderTarget();
-          SoftwareRasterizer.fillRectangle(0, 0, bc.field_d.field_y, bc.field_d.field_w, 0);
+          EmailAddressValidator.field_d.bindAsRenderTarget();
+          SoftwareRasterizer.fillRectangle(0, 0, EmailAddressValidator.field_d.field_y, EmailAddressValidator.field_d.field_w, 0);
           ArchiveRequest.field_C.setAsRasterTarget(124);
           stackIn_20_0 = this.levelNumber;
         }
@@ -2600,7 +2600,7 @@ final class LevelSession {
             var4 = sa.field_g + this.field_H;
             cb.field_b.drawCentredAlpha(var4, 320, 250, 16777215, -1, var2Lifetime1);
             if (0 < this.field_R) {
-              var5 = ArchiveIndex.field_o + this.field_T + af.field_c + this.field_X + DefaultTextWidgetRenderer.field_h + this.field_R;
+              var5 = ArchiveIndex.field_o + this.field_T + ClientDisplaySupport.field_c + this.field_X + DefaultTextWidgetRenderer.field_h + this.field_R;
               cb.field_b.drawCentredAlpha(var5, 320, 255 + cb.field_b.field_x, 16777215, -1, var2Lifetime1);
               if (var2Lifetime1 > 200) {
                 if (this.field_R <= 29) {
@@ -2638,7 +2638,7 @@ final class LevelSession {
         if (var2 == 2) {
           var2 = 0;
           while (var2 < 64) {
-            SoftwareRasterizer.drawVerticalLineAlpha(var2 * 10, i.field_c[var2], 20, 16777215, 64);
+            SoftwareRasterizer.drawVerticalLineAlpha(var2 * 10, ClientPacketSupport.field_c[var2], 20, 16777215, 64);
             var2++;
             if (var3 != 0) {
               decompiledFrameCompleted0 = false;
@@ -2819,8 +2819,8 @@ final class LevelSession {
                       var7.field_p = var7.field_p * var17;
                     } else {
                       var17 = Math.random() * 6.283185307179586;
-                      var7.field_b = ji.a(65535, var17);
-                      var7.field_p = DequeWidgetContainer.a(var17, 32768);
+                      var7.field_b = ji.sampleCosine(65535, var17);
+                      var7.field_p = DequeWidgetContainer.sampleSine(var17, 32768);
                     }
                   }
                   var9++;
@@ -3189,9 +3189,9 @@ final class LevelSession {
                 var15 = (double)var32 * 0.15 / 2.0 + 1.5707963267948966;
                 var33 = 0;
                 while (var33 < 5) {
-                  var34_double = ji.a(65535, (double)this.field_J / 5.0) * var13 * ji.a(65535, var17[var33] + var15);
-                  var36 = var13 * ji.a(65535, (double)this.field_J / 5.0) * DequeWidgetContainer.a(var17[var33] + var15, 32768);
-                  this.field_m[this.findFreePlayerProjectileSlot((byte) 119)] = new LevelProjectile(param0, var34_double + (-15.0 + var3), var36 + var5, ji.a(65535, var15 + var17[var33]) * var13, DequeWidgetContainer.a(var15 + var17[var33], 32768) * var13, 800.0, this.field_D);
+                  var34_double = ji.sampleCosine(65535, (double)this.field_J / 5.0) * var13 * ji.sampleCosine(65535, var17[var33] + var15);
+                  var36 = var13 * ji.sampleCosine(65535, (double)this.field_J / 5.0) * DequeWidgetContainer.sampleSine(var17[var33] + var15, 32768);
+                  this.field_m[this.findFreePlayerProjectileSlot((byte) 119)] = new LevelProjectile(param0, var34_double + (-15.0 + var3), var36 + var5, ji.sampleCosine(65535, var15 + var17[var33]) * var13, DequeWidgetContainer.sampleSine(var15 + var17[var33], 32768) * var13, 800.0, this.field_D);
                   var33++;
                 }
                 var32++;
@@ -3469,7 +3469,7 @@ final class LevelSession {
           this.updateBackgroundGlowTexture(-74);
         }
         if (this.field_W) {
-          cb.field_b.drawCentredAlpha("Cheating!", 270, 465, 16777215, -1, (int)(ji.a(65535, (double)this.field_J / 50.0) * 128.0 + 128.0));
+          cb.field_b.drawCentredAlpha("Cheating!", 270, 465, 16777215, -1, (int)(ji.sampleCosine(65535, (double)this.field_J / 50.0) * 128.0 + 128.0));
         }
     }
 
@@ -3492,12 +3492,12 @@ final class LevelSession {
         var2 = param0;
         boolean decompiledNaturalLoopExit0 = false;
         while (!(decompiledNaturalLoopExit0 = (64 <= var2))) {
-          i.field_c[var2] = i.field_c[var2] + 10;
+          ClientPacketSupport.field_c[var2] = ClientPacketSupport.field_c[var2] + 10;
           stackIn_7_0 = 430;
-          stackIn_7_1 = i.field_c[var2];
+          stackIn_7_1 = ClientPacketSupport.field_c[var2];
           if (var4 == 0) {
             if (stackIn_7_0 < stackIn_7_1) {
-              i.field_c[var2] = -20;
+              ClientPacketSupport.field_c[var2] = -20;
             }
             var2++;
             continue;
@@ -3816,7 +3816,7 @@ final class LevelSession {
         var3 = stackIn_5_0;
         var4 = 0;
         while (var4 < 20) {
-          bc.field_d.drawAdditive(ClientResourceFactories.field_g[var4], var3 - bc.field_d.field_w, 256);
+          EmailAddressValidator.field_d.drawAdditive(ClientResourceFactories.field_g[var4], var3 - EmailAddressValidator.field_d.field_w, 256);
           var4++;
           if (var5 != 0) {
             return;
@@ -4255,7 +4255,7 @@ final class LevelSession {
             var2 = 0;
             break;
           }
-          i.field_c[var2] = ActorParticleTrail.nextBoundedRandomInt(430, 4, this.field_l);
+          ClientPacketSupport.field_c[var2] = ActorParticleTrail.nextBoundedRandomInt(430, 4, this.field_l);
           var2++;
         } while (var4 == 0);
         scanLoop1: while (true) {

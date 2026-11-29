@@ -19,13 +19,13 @@ final class cj {
         if (param0 == 8227) {
           ValidationStatusIcon.field_M = true;
           AccountRequestState.a(param0 ^ 8258, true);
-          af.field_b = 0;
+          ClientDisplaySupport.field_b = 0;
           return;
         }
         field_c = (boolean[]) null;
         ValidationStatusIcon.field_M = true;
         AccountRequestState.a(param0 ^ 8258, true);
-        af.field_b = 0;
+        ClientDisplaySupport.field_b = 0;
     }
 
     public static void clearStaticReferences(int param0) {

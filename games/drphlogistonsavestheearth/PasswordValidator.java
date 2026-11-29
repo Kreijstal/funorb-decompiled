@@ -132,7 +132,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_26_0 = UiWidget.field_x;
             return stackIn_26_0;
           }
-          if (!pc.a((byte) -115, var6, var5)) {
+          if (!AccountFormSupport.containsNameOrReverseWithoutUnderscores((byte) -115, var6, var5)) {
             stackIn_31_0 = WhirlpoolHasher.field_e;
             return stackIn_31_0;
           }
@@ -152,7 +152,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static hg a(String param0, int param1) {
+    final static hg findIgnoredContactByName(String param0, int param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         hg var3 = null;

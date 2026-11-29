@@ -152,7 +152,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static void a(boolean param0, String param1, String param2, byte param3) {
+    final static void submitAccountCredentials(boolean param0, String param1, String param2, byte param3) {
         try {
           IntHashTable.field_c = param1;
           RadialSelectorWidget.field_K = param2;
@@ -181,12 +181,12 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         try {
           var3_int = 0;
           var4 = NameSuggestionsPanel.field_N;
-          while (var3_int < sg.field_f.length) {
+          while (var3_int < AppletSessionSupport.field_f.length) {
             var5 = lg.field_a[var3_int];
             if (0 > var5) {
               var4 = var4 + StartupPresentation.field_g;
             } else {
-              var6 = LoginCredentials.measureMenuTextWidth(sg.field_f[var3_int], true, true);
+              var6 = LoginCredentials.measureMenuTextWidth(AppletSessionSupport.field_f[var3_int], true, true);
               var4 = var4 + MusicPatch.field_h;
               var7 = -(var6 >> 1) + ji.field_f;
               if (AgeValidator.containsPointInRectangle((SecondaryNodeDeque.field_d << 1) + var6, (byte) -108, EmailFormatValidator.field_p + (LoginPanel.field_N << 1), var4, var7 - SecondaryNodeDeque.field_d, param0, param2)) {
@@ -441,7 +441,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         GuestSessionSupport.setTooltipAnchor(26500, ob.field_g, this.field_w - this.field_I + ParticleTrail.field_c);
         if (param0 >= -39) {
           String var3 = (String) null;
-          ValidatedTextField.a(false, (String) null, (String) null, (byte) 23);
+          ValidatedTextField.submitAccountCredentials(false, (String) null, (String) null, (byte) 23);
         }
         return this.field_v;
     }

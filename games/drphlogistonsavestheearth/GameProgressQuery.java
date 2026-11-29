@@ -67,9 +67,9 @@ final class GameProgressQuery extends IntrusiveNode {
               WhirlpoolHasher.field_p.writeByte(14, (byte) -107);
               WhirlpoolHasher.field_p.writeByte(AlphaWidgetContainer.field_H.getLoginMethod((byte) -98).field_c, (byte) -115);
               qj.flushOutgoingClientPackets(-1, 14656);
-              MarkerSliderWidget.field_O = i.field_b;
+              MarkerSliderWidget.field_O = ClientPacketSupport.field_b;
             }
-            if (i.field_b == MarkerSliderWidget.field_O &&
+            if (ClientPacketSupport.field_b == MarkerSliderWidget.field_O &&
               NameSuggestionsPanel.pollIncomingBytes(1, 5929)) {
               var7 = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               if (var7 == 0) {
@@ -85,7 +85,7 @@ final class GameProgressQuery extends IntrusiveNode {
               NameSuggestionsPanel.pollIncomingBytes(8, 5929)) {
               StartupPresentation.field_c = LabeledWidgetContainer.field_N.readLong((byte) -53);
               LabeledWidgetContainer.field_N.position = 0;
-              le.a(AlphaWidgetContainer.field_H, param5, param0, param2, 16);
+              le.writeGameLoginPacket(AlphaWidgetContainer.field_H, param5, param0, param2, 16);
               MarkerSliderWidget.field_O = uf.field_c;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -110,11 +110,11 @@ final class GameProgressQuery extends IntrusiveNode {
                 }
               }
               if (decompiledFrameRemainder0) {
-                MarkerSliderWidget.field_O = sg.field_d;
+                MarkerSliderWidget.field_O = AppletSessionSupport.field_d;
                 LevelProjectile.field_C = -1;
               }
             }
-            if (sg.field_d == MarkerSliderWidget.field_O &&
+            if (AppletSessionSupport.field_d == MarkerSliderWidget.field_O &&
               GameAppletShell.pollLengthPrefixedAccountPacket(-29427)) {
               GameMenuPage.field_b = LabeledWidgetContainer.field_N.readLong((byte) -53);
               WhirlpoolHasher.field_j = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
@@ -123,7 +123,7 @@ final class GameProgressQuery extends IntrusiveNode {
               var7_ref_String = LabeledWidgetContainer.field_N.readNullableString(715718304);
               var8 = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               if ((1 & var8) != 0) {
-                cd.a(4);
+                cd.storeLoginRandomSeed(4);
               }
               if (!param2) {
                 stackIn_43_0 = (0 != (8 & var8));
@@ -149,27 +149,27 @@ final class GameProgressQuery extends IntrusiveNode {
               DequeCursor.field_a = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               MarkerSliderWidget.field_O = SectorCacheStore.field_d;
               if (AlphaWidgetContainer.field_H.getLoginMethod((byte) -98) == AlternateUsernameLoginCredentials.field_p) {
-                p.field_d.rememberLoginMethod(nb.a(108), (byte) -50);
+                p.field_d.rememberLoginMethod(nb.getActiveApplet(108), (byte) -50);
               } else {
                 if (AlphaWidgetContainer.field_H.getLoginMethod((byte) -98) == SingleChildWidgetContainer.field_A) {
-                  ProxySocketConnector.field_q.rememberLoginMethod(nb.a(124), (byte) -50);
+                  ProxySocketConnector.field_q.rememberLoginMethod(nb.getActiveApplet(124), (byte) -50);
                 }
               }
               dk.field_b = false;
               if (var7_ref_String != null) {
-                MouseInput.writeAppletSettingsCookie(nb.a(113), 110, var7_ref_String);
+                MouseInput.writeAppletSettingsCookie(nb.getActiveApplet(113), 110, var7_ref_String);
               }
               if (hb.field_g <= 0 &&
                 !ProxySocketConnector.field_r) {
                 try {
-                  JavaScriptBridge.callWithoutArguments("unzap", nb.a(-114), true);
+                  JavaScriptBridge.callWithoutArguments("unzap", nb.getActiveApplet(-114), true);
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var9_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(nb.a(-128), -11455, new Object[]{lf.decodeBase37DisplayName(GameMenuPage.field_b, (byte) 105)}, "zap");
+                  JavaScriptBridge.callWithArguments(nb.getActiveApplet(-128), -11455, new Object[]{lf.decodeBase37DisplayName(GameMenuPage.field_b, (byte) 105)}, "zap");
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var9_ref_Throwable = decompiledCaughtException;

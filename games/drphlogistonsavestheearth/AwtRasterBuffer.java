@@ -16,9 +16,9 @@ abstract class AwtRasterBuffer {
     final static boolean b(int param0) {
         if (param0 != -1) {
           AwtRasterBuffer.a((byte) 110);
-          return sg.field_a;
+          return AppletSessionSupport.field_a;
         }
-        return sg.field_a;
+        return AppletSessionSupport.field_a;
     }
 
     final static boolean shouldAdvancePastRosterEntry(hg param0, byte param1, hg param2) {

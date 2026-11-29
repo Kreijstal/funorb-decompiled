@@ -76,7 +76,7 @@ final class StartupPresentation {
             ArchiveSourceManager.field_l = DiskCacheWorker.createFullscreenCanvas(0, ResourceLoadingProgress.field_d, 640, 9764, 480, 0);
             if (ArchiveSourceManager.field_l != null) {
               var2_int = 2;
-              ej.a(ArchiveSourceManager.field_l, (byte) 57);
+              ej.attachCanvasInputListeners(ArchiveSourceManager.field_l, (byte) 57);
               decompiledFrameRemainder0 = (var3 != 0);
             }
             if (decompiledFrameRemainder0) {

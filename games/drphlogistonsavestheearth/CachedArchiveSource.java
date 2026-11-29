@@ -95,7 +95,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         return var3.getProgressPercent(-58);
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAsciiLetterOrDigit(char param0, int param1) {
         boolean stackIn_13_0 = false;
         if (param1 != -17321) {
           return true;
@@ -514,7 +514,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         return this.field_g;
     }
 
-    final static void e(int param0) {
+    final static void clearMouseInputHandler(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         if (DequeWidgetContainer.field_G != null) {
@@ -524,7 +524,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
         }
         if (param0 > -83) {
-          CachedArchiveSource.e(56);
+          CachedArchiveSource.clearMouseInputHandler(56);
         }
     }
 

@@ -13,7 +13,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            stackIn_4_0 = WhirlpoolHasher.isAppletStartupMarkerSet(nb.a(73), 8);
+            stackIn_4_0 = WhirlpoolHasher.isAppletStartupMarkerSet(nb.getActiveApplet(73), 8);
             return stackIn_4_0;
           }
           return true;
@@ -33,7 +33,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         try {
           SpriteGeometry.field_u = null;
           MouseWheelInput.field_c = false;
-          boolean decompiledSharedTail0 = !(sg.field_a);
+          boolean decompiledSharedTail0 = !(AppletSessionSupport.field_a);
           if (!decompiledSharedTail0) {
             WeightedReferenceCache.field_a.showConnectionFailure(false);
             decompiledSharedTail0 = (var2 != 0);

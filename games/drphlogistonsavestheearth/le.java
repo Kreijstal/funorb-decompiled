@@ -39,7 +39,7 @@ final class le {
         return (char)var2;
     }
 
-    final static void a(LoginCredentials param0, boolean param1, int param2, boolean param3, int param4) {
+    final static void writeGameLoginPacket(LoginCredentials param0, boolean param1, int param2, boolean param3, int param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -85,7 +85,7 @@ final class le {
             var6 = var6 | 16;
           }
           WhirlpoolHasher.field_p.writeByte(var6, (byte) -107);
-          var7 = ob.readSavedAppletSettings((byte) 117, nb.a(-109));
+          var7 = ob.readSavedAppletSettings((byte) 117, nb.getActiveApplet(-109));
           if (var7 == null) {
             var7 = "";
           }
@@ -93,7 +93,7 @@ final class le {
           if (cj.field_i != null) {
             WhirlpoolHasher.field_p.writePrefixedString(-23805, cj.field_i);
           }
-          i.a(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, AccountCredentialValue.field_b, d.field_a, 0);
+          ClientPacketSupport.writeEncryptedPayload(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, AccountCredentialValue.field_b, d.field_a, 0);
           WhirlpoolHasher.field_p.backpatchShortLength(-2, WhirlpoolHasher.field_p.position - var5_int);
           if (param4 != 16) {
             return;
@@ -137,7 +137,7 @@ final class le {
             try {
               var3_int = -108 % ((param2 + 47) / 54);
               var4 = (String) (JavaScriptBridge.callWithoutArguments("getcookies", param0, true));
-              var5 = ki.a((byte) -113, ';', var4);
+              var5 = ki.splitOnCharacter((byte) -113, ';', var4);
               for (var6 = 0; var6 < var5.length; var6++) {
                 var7 = var5[var6].indexOf('=');
                 if (var7 >= 0 &&

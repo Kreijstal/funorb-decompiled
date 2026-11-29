@@ -8,7 +8,7 @@ final class th {
     static TooltipAndWidgetTheme field_c;
     static IndexedSprite[] field_b;
 
-    final static void a(int param0, int param1, int param2, PcmSample param3) {
+    final static void playSoundEffectAtVolumeAndPan(int param0, int param1, int param2, PcmSample param3) {
         if (param0 != -27610) {
           return;
         }

@@ -16,7 +16,7 @@ final class d {
         }
     }
 
-    final static boolean a(int param0, CharSequence param1) {
+    final static boolean isValidDisplayName(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         boolean stackIn_3_0 = false;
@@ -27,7 +27,7 @@ final class d {
         try {
           if (param0 != -18254) {
             var3 = (CharSequence) null;
-            d.a(23, (CharSequence) null);
+            d.isValidDisplayName(23, (CharSequence) null);
           }
           stackIn_3_0 = pa.hasValidDisplayNameCharacters(param1, false, 0);
           return stackIn_3_0;

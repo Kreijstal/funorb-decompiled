@@ -11,8 +11,8 @@ final class SoundCache {
     private ResourceArchive field_d;
     private IntrusiveNodeHashTable field_f;
 
-    final static void a(byte param0) {
-        sg.field_a = false;
+    final static void resetAccountDialogState(byte param0) {
+        AppletSessionSupport.field_a = false;
         MouseWheelInput.field_c = false;
         TooltipAndWidgetTheme.setPendingDialogAction(-1, 11649);
         lc.field_h = DequeWidgetContainer.field_D;
@@ -41,7 +41,7 @@ final class SoundCache {
           var5_int = (param1 >>> 12 | (4095 & param1) << 4) ^ param0;
           var5_int = var5_int | param1 << 16;
           if (param3 >= -88) {
-            SoundCache.a((byte) -46);
+            SoundCache.resetAccountDialogState((byte) -46);
           }
           var6 = (long)var5_int ^ 4294967296L;
           var8 = (PcmSample) (this.field_f.findByKey(true, var6));

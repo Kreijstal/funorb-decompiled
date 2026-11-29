@@ -158,7 +158,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
     }
 
-    final static String b(boolean param0) {
+    final static String readSessionCookieValue(boolean param0) {
         if (param0) {
           return (String) null;
         }
@@ -170,7 +170,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         field_bb = null;
         field_Y = null;
         if (param0 != -2110416344) {
-          ResizableModalDialog.b(false);
+          ResizableModalDialog.readSessionCookieValue(false);
         }
         field_W = null;
     }

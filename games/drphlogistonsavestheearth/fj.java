@@ -123,10 +123,10 @@ final class fj extends IntrusiveNode {
 
     final static AccountCredentialValue getEmailCredential(int param0) {
         if (param0 == 36) {
-          return new AccountCredentialValue(MatchingFieldValidator.e((byte) 127), mj.isEmailValidationPending((byte) 114));
+          return new AccountCredentialValue(MatchingFieldValidator.getCurrentEmailIdentifier((byte) 127), mj.isEmailValidationPending((byte) 114));
         }
         field_i = (String[]) null;
-        return new AccountCredentialValue(MatchingFieldValidator.e((byte) 127), mj.isEmailValidationPending((byte) 114));
+        return new AccountCredentialValue(MatchingFieldValidator.getCurrentEmailIdentifier((byte) 127), mj.isEmailValidationPending((byte) 114));
     }
 
     static {

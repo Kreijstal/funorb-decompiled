@@ -20,7 +20,7 @@ final class ji {
         field_c = null;
     }
 
-    final static double a(int param0, double param1) {
+    final static double sampleCosine(int param0, double param1) {
         if (param0 == 65535) {
           return oj.field_a[(int)(param1 * 32768.0 / 3.141592653589793) & 65535];
         }
@@ -60,7 +60,7 @@ final class ji {
             return stackIn_12_0;
           }
           if (param0 != 23436) {
-            ji.a(52, 1.1461485280701165);
+            ji.sampleCosine(52, 1.1461485280701165);
           }
           throw new IllegalArgumentException();
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

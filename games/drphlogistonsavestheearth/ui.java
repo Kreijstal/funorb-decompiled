@@ -4,7 +4,7 @@
 final class ui {
     static ResourceArchive field_a;
 
-    final static void a(int param0, int param1) {
+    final static void pollAccountDialog(int param0, int param1) {
         AccountAndArchiveServices.pollAccountDialogAction(-1);
         if (param1 != 1) {
           ResourceArchive var3 = (ResourceArchive) null;
@@ -44,7 +44,7 @@ final class ui {
             return stackIn_3_0;
           }
           if (param2 != -3) {
-            ui.a(116, 53);
+            ui.pollAccountDialog(116, 53);
           }
           var3_int = param1.length();
           if (1 <= var3_int &&

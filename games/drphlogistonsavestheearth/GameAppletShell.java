@@ -57,7 +57,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (var4 != 0L &&
             var2_long > var4) {
             var6_int = (int)(-var4 + var2_long);
-            pc.field_a = ((var6_int >> 1) + 32000) / var6_int;
+            AccountFormSupport.field_a = ((var6_int >> 1) + 32000) / var6_int;
           }
           if (param0 != 31180) {
             field_d = (String) null;
@@ -792,7 +792,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               field_d = (String) null;
             }
             try {
-              JavaScriptBridge.callWithoutArguments("loggedout", nb.a(param0 - 64), true);
+              JavaScriptBridge.callWithoutArguments("loggedout", nb.getActiveApplet(param0 - 64), true);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
@@ -909,7 +909,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               }
               ChatMessage.field_h = param6;
               WidgetStyleLayer.field_a = param6;
-              LevelSession.field_K = nb.a(-84);
+              LevelSession.field_K = nb.getActiveApplet(-84);
               dupTemp$0 = new PlatformTaskDispatcher(param3, param5, param1, true);
               ResourceLoadingProgress.field_d = dupTemp$0;
               DiskCacheWorker.field_h = dupTemp$0;

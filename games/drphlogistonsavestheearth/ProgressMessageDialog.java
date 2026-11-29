@@ -25,7 +25,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             ProgressMessageDialog.resetStaticState(30);
           }
           if (!this.field_Bb) {
-            GuestPlayConfirmationForm.openAppletRelativePage(-27, "tochangedisplayname.ws", nb.a(71));
+            GuestPlayConfirmationForm.openAppletRelativePage(-27, "tochangedisplayname.ws", nb.getActiveApplet(71));
             return;
           }
           TooltipAndWidgetTheme.setPendingDialogAction(3, 11649);

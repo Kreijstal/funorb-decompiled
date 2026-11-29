@@ -91,7 +91,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             field_N = -49;
           }
           while (var5 != null) {
-            fc.a(-105, var5, param1);
+            fc.writeProgressUpdatePacket(-105, var5, param1);
             var5 = (GameProgressUpdate) (LevelProjectile.field_A.nextForward(0));
           }
           var4 = (ProgressLoadRequest) (eg.field_c.beginForward(-11151));

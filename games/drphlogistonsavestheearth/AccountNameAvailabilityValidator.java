@@ -15,10 +15,10 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     final static void e(int param0) {
         int var1 = -27 / ((param0 + 25) / 53);
         if (SecondaryNodeDequeIterator.field_b >= 70) {
-          wk.a(80, 80);
+          wk.setMusicVolume(80, 80);
           return;
         }
-        wk.a(80, 10 + SecondaryNodeDequeIterator.field_b);
+        wk.setMusicVolume(80, 10 + SecondaryNodeDequeIterator.field_b);
     }
 
     final vh getValidationStatus(int param0, String param1) {
@@ -34,7 +34,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param1);
-          if (!d.a(-18254, var4)) {
+          if (!d.isValidDisplayName(-18254, var4)) {
             stackIn_2_0 = LoginCredentials.field_b;
             return stackIn_2_0;
           }

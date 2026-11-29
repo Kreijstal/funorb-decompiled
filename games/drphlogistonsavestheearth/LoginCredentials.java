@@ -54,7 +54,7 @@ abstract class LoginCredentials {
           if (NineSliceFrame.containsTextOrReverseIgnoringUnderscores(-1, param2, param0)) {
             return false;
           }
-          if (!pc.a((byte) -123, param2, param0)) {
+          if (!AccountFormSupport.containsNameOrReverseWithoutUnderscores((byte) -123, param2, param0)) {
             return true;
           }
           return false;

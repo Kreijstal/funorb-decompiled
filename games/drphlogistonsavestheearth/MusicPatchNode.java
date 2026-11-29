@@ -37,7 +37,7 @@ final class MusicPatchNode extends IntrusiveNode {
         }
     }
 
-    final static IndexedSprite a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static IndexedSprite loadFirstIndexedSpriteById(int param0, int param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         IndexedSprite stackIn_2_0 = null;
         RuntimeException stackIn_9_0 = null;

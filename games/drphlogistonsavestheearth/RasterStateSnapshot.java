@@ -59,7 +59,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           ParticleTrail.field_e = dupTemp$0;
           StandardContentDialog.field_rb = dupTemp$0;
           if (CachedArchiveSource.field_q.status != 1) {
-            MarkerSliderWidget.field_O = sg.field_b;
+            MarkerSliderWidget.field_O = AppletSessionSupport.field_b;
           } else {
             try {
               uj.field_j = new BufferedSocket((java.net.Socket) (CachedArchiveSource.field_q.result), DraggableWidgetContainer.field_I);
@@ -72,12 +72,12 @@ final class RasterStateSnapshot extends IntrusiveNode {
               field_h = stackIn_10_0;
               var5.position = 0;
               MarkerSliderWidget.field_O = hh.field_b;
-              FullscreenFocusCanvas.a(ValidationStatusWidget.field_W, ArchiveRequest.field_v, 26800, DebouncedFieldValidator.field_e, WhirlpoolHasher.field_p);
+              FullscreenFocusCanvas.writeClientVersionHeader(ValidationStatusWidget.field_W, ArchiveRequest.field_v, 26800, DebouncedFieldValidator.field_e, WhirlpoolHasher.field_p);
               qj.flushOutgoingClientPackets(-1, 14656);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
-              MarkerSliderWidget.field_O = sg.field_b;
+              MarkerSliderWidget.field_O = AppletSessionSupport.field_b;
               if (!param0) {
                 return false;
               }

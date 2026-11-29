@@ -59,7 +59,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (AwtRasterBuffer.b(-1) ||
           !(0 >= this.field_L.field_p.length()) &&
           !(this.field_M.field_p.length() <= 0)) {
-          pc.a(param0 ^ 32, this.field_L.field_p, this.field_M.field_p);
+          AccountFormSupport.submitLoginFields(param0 ^ 32, this.field_L.field_p, this.field_M.field_p);
         }
         if (param0 != -121) {
           this.submitLogin((byte) -63);
@@ -246,7 +246,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_m = this.field_m + (var7.textHeight(this.field_J, -40 + this.field_w, var7.field_x) + 5);
           }
           var8 = IndexedSpriteFrameLoader.field_b;
-          var9 = SecondaryNodeDeque.readRememberedLoginMethod(nb.a(-117), (byte) -87);
+          var9 = SecondaryNodeDeque.readRememberedLoginMethod(nb.getActiveApplet(-117), (byte) -87);
           if (var9 == p.field_d) {
             var8 = rc.field_c;
           } else {
@@ -373,7 +373,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               if (this.field_P == param3) {
                 if (this.field_T) {
-                  sg.a(param2);
+                  AppletSessionSupport.requestAlternateLoginAction(param2);
                 } else {
                   if (this.field_U) {
                     LevelProjectile.showAlternateAccountPanel((byte) 89);

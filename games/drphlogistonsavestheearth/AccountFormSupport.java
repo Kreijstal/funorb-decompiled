@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pc {
+final class AccountFormSupport {
     static IndexedSprite[] field_c;
     static int field_a;
     static String field_d;
@@ -12,13 +12,13 @@ final class pc {
         field_c = null;
         field_b = null;
         if (param0 != 13302) {
-          pc.clearStaticReferences(-19);
+          AccountFormSupport.clearStaticReferences(-19);
         }
     }
 
-    final static void a(int param0, String param1, String param2) {
+    final static void submitLoginFields(int param0, String param1, String param2) {
         try {
-          ValidatedTextField.a(false, param1, param2, (byte) -11);
+          ValidatedTextField.submitAccountCredentials(false, param1, param2, (byte) -11);
           if (param0 > -39) {
             field_b = (IndexedSprite[]) null;
           }
@@ -27,7 +27,7 @@ final class pc {
         }
     }
 
-    final static boolean a(byte param0, String param1, String param2) {
+    final static boolean containsNameOrReverseWithoutUnderscores(byte param0, String param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;

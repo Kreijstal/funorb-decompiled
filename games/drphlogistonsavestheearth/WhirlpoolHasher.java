@@ -134,7 +134,7 @@ final class WhirlpoolHasher {
               }
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments("getcookies", param0, true));
-              var4 = ki.a((byte) -95, ';', var3);
+              var4 = ki.splitOnCharacter((byte) -95, ';', var3);
               for (var5 = 0; var4.length > var5; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&
@@ -253,7 +253,7 @@ final class WhirlpoolHasher {
     public static void b(int param0) {
         field_e = null;
         if (param0 != 0) {
-          WhirlpoolHasher.a(false, true, -15, true);
+          WhirlpoolHasher.getSaveResultsLoginPrompt(false, true, -15, true);
         }
         field_c = null;
         field_f = null;
@@ -262,7 +262,7 @@ final class WhirlpoolHasher {
         field_p = null;
     }
 
-    final static String a(boolean param0, boolean param1, int param2, boolean param3) {
+    final static String getSaveResultsLoginPrompt(boolean param0, boolean param1, int param2, boolean param3) {
         int var4 = 0;
         if (param0) {
           var4 += 4;
@@ -279,7 +279,7 @@ final class WhirlpoolHasher {
         return ProgressDialog.field_nb[var4];
     }
 
-    final static java.awt.Frame a(int param0, int param1, PlatformTaskDispatcher param2, boolean param3, int param4, int param5) {
+    final static java.awt.Frame enterFullscreenFrame(int param0, int param1, PlatformTaskDispatcher param2, boolean param3, int param4, int param5) {
         int var8 = 0;
         Object stackIn_8_0 = null;
         Object stackIn_34_0 = null;
@@ -421,7 +421,7 @@ final class WhirlpoolHasher {
         }
         if (param0 != 8) {
           var7 = (PlatformTaskDispatcher) null;
-          WhirlpoolHasher.a(118, 34, (PlatformTaskDispatcher) null, false, -72, 58);
+          WhirlpoolHasher.enterFullscreenFrame(118, 34, (PlatformTaskDispatcher) null, false, -72, 58);
         }
         for (var2Lifetime3 = 0; var2Lifetime3 < 8; var2Lifetime3++) {
           this.field_n[var2Lifetime3] = GuestPlayConfirmationForm.bitwiseXor(this.field_n[var2Lifetime3], GuestPlayConfirmationForm.bitwiseXor(this.field_l[var2Lifetime3], this.field_h[var2Lifetime3]));

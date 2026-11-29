@@ -11,7 +11,7 @@ final class cd {
         field_c = null;
         field_a = null;
         if (param0 != -47) {
-          cd.a(115);
+          cd.storeLoginRandomSeed(115);
         }
     }
 
@@ -66,7 +66,7 @@ final class cd {
         throw new IllegalStateException();
     }
 
-    final static void a(int param0) {
+    final static void storeLoginRandomSeed(int param0) {
         try {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;
@@ -81,13 +81,13 @@ final class cd {
               if (param0 == 4) {
                 return;
               }
-              cd.a(4);
+              cd.storeLoginRandomSeed(4);
               return;
             }
           }
           LabeledWidgetContainer.field_N.position = LabeledWidgetContainer.field_N.position + 24;
           if (param0 != 4) {
-            cd.a(4);
+            cd.storeLoginRandomSeed(4);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

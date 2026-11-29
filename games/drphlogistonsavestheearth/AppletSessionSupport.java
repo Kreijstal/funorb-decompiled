@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sg {
+final class AppletSessionSupport {
     static IndexedSprite field_e;
     static ClientConnectionPhase field_d;
     static ClientConnectionPhase field_b;
@@ -9,10 +9,10 @@ final class sg {
     static boolean field_a;
     static String[] field_c;
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void clearSessionCookieAndReload(int param0, java.applet.Applet param1) {
         try {
           if (param0 != -6988) {
-            sg.clearStaticReferences((byte) -81);
+            AppletSessionSupport.clearStaticReferences((byte) -81);
           }
           hg.writeAppletSessionCookie(param1, -1, "");
           LevelActor.reloadAppletPage(63, param1);
@@ -32,9 +32,9 @@ final class sg {
         field_e = null;
     }
 
-    final static void a(boolean param0) {
+    final static void requestAlternateLoginAction(boolean param0) {
         if (!param0) {
-          sg.clearStaticReferences((byte) 45);
+          AppletSessionSupport.clearStaticReferences((byte) 45);
           TooltipAndWidgetTheme.setPendingDialogAction(17, 11649);
           return;
         }

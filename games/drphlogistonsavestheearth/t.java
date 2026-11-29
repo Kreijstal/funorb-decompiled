@@ -64,12 +64,12 @@ final class t {
               var9.setColor(java.awt.Color.white);
               var9.drawString(param2, var7 + (304 - param2.length() * 6) / 2, var8 + 22);
             }
-            if (null == pc.field_d) {
+            if (null == AccountFormSupport.field_d) {
               return;
             }
             var9.setFont(ModalDialog.field_S);
             var9.setColor(java.awt.Color.white);
-            var9.drawString(pc.field_d, ChatMessage.field_h / 2 - pc.field_d.length() * 6 / 2, ByteStorage.field_a / 2 - 26);
+            var9.drawString(AccountFormSupport.field_d, ChatMessage.field_h / 2 - AccountFormSupport.field_d.length() * 6 / 2, ByteStorage.field_a / 2 - 26);
             return;
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

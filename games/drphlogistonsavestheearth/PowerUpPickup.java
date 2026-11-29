@@ -252,7 +252,7 @@ final class PowerUpPickup {
             this.field_n.draw((int)this.field_d, (int)this.field_k);
             return;
           }
-          var2Lifetime3 = (int)(128.0 * ji.a(65535, (double)this.field_s / 5.0) + 127.0);
+          var2Lifetime3 = (int)(128.0 * ji.sampleCosine(65535, (double)this.field_s / 5.0) + 127.0);
           this.field_n.drawAlpha((int)this.field_d, (int)this.field_k, var2Lifetime3);
           return;
         }
@@ -269,7 +269,7 @@ final class PowerUpPickup {
           this.field_n.draw((int)this.field_d, (int)this.field_k);
           return;
         }
-        var2Lifetime2 = (int)(128.0 * ji.a(65535, (double)this.field_s / 5.0) + 127.0);
+        var2Lifetime2 = (int)(128.0 * ji.sampleCosine(65535, (double)this.field_s / 5.0) + 127.0);
         this.field_n.drawAlpha((int)this.field_d, (int)this.field_k, var2Lifetime2);
     }
 
@@ -301,8 +301,8 @@ final class PowerUpPickup {
         this.field_c = 0;
         if (this.field_q) {
           var8_double = 6.283185307179586 * Math.random();
-          this.field_b = 3.5 * ji.a(65535, var8_double);
-          this.field_p = 3.5 * DequeWidgetContainer.a(var8_double, 32768);
+          this.field_b = 3.5 * ji.sampleCosine(65535, var8_double);
+          this.field_p = 3.5 * DequeWidgetContainer.sampleSine(var8_double, 32768);
         }
         if (this.field_h) {
           this.field_p = -3.0;

@@ -119,7 +119,7 @@ final class AccountAndArchiveServices {
           var4 = var3.field_i;
           var5 = (double)param1 * 6.283185307179586 / 22050.0;
           for (var7 = -1 + param0; var7 >= 0; var7--) {
-            var4[var7] = (byte)(int)(100.0 * ji.a(65535, var5 * (double)var7) + ji.a(65535, 2.0 * ((double)var7 * var5)) * 27.0);
+            var4[var7] = (byte)(int)(100.0 * ji.sampleCosine(65535, var5 * (double)var7) + ji.sampleCosine(65535, 2.0 * ((double)var7 * var5)) * 27.0);
           }
           return var3;
         }
@@ -127,7 +127,7 @@ final class AccountAndArchiveServices {
         var4Lifetime1 = var3.field_i;
         var5Lifetime1 = (double)param1 * 6.283185307179586 / 22050.0;
         for (var7Lifetime1 = -1 + param0; var7Lifetime1 >= 0; var7Lifetime1--) {
-          var4Lifetime1[var7Lifetime1] = (byte)(int)(100.0 * ji.a(65535, var5Lifetime1 * (double)var7Lifetime1) + ji.a(65535, 2.0 * ((double)var7Lifetime1 * var5Lifetime1)) * 27.0);
+          var4Lifetime1[var7Lifetime1] = (byte)(int)(100.0 * ji.sampleCosine(65535, var5Lifetime1 * (double)var7Lifetime1) + ji.sampleCosine(65535, 2.0 * ((double)var7Lifetime1 * var5Lifetime1)) * 27.0);
         }
         return var3;
     }

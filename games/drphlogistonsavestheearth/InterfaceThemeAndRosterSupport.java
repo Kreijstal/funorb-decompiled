@@ -216,14 +216,14 @@ final class InterfaceThemeAndRosterSupport {
             if (var3_int != 0) {
               var1.readString((byte) -128);
             }
-            var5 = PasswordValidator.a(var4_ref_String, -122);
+            var5 = PasswordValidator.findIgnoredContactByName(var4_ref_String, -122);
             var6 = var1.readString((byte) -79);
             var7 = DequeCursor.normalizeDisplayName(-77, (CharSequence) ((Object) var4_ref_String));
             if (null == var7) {
               var7 = var4_ref_String;
             }
             if (null == var5) {
-              var5 = PasswordValidator.a(var6, param0 - 115);
+              var5 = PasswordValidator.findIgnoredContactByName(var6, param0 - 115);
               if (var5 != null) {
                 UiWidget.field_j.put((long)var7.hashCode(), param0 ^ -13, var5);
               }

@@ -31,12 +31,12 @@ final class mk {
         RuntimeException var2 = null;
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          FullscreenStatusDialog.a(1, BoundedRandomAccessFile.field_f, MusicPatchNode.field_B, BranchingArcEffect.field_b, true, 0, param1);
+          FullscreenStatusDialog.sortRankingRowIndices(1, BoundedRandomAccessFile.field_f, MusicPatchNode.field_B, BranchingArcEffect.field_b, true, 0, param1);
           var3 = 77 / ((param0 - 21) / 63);
           for (var2_int = 0; BranchingArcEffect.field_b > var2_int; var2_int++) {
             ProgressPacketAndFixedPointSupport.field_a[var2_int + param1] = var2_int;
           }
-          FullscreenStatusDialog.a(1, mh.field_b, ha.field_c, BranchingArcEffect.field_b + param1, false, param1, param1 + param1);
+          FullscreenStatusDialog.sortRankingRowIndices(1, mh.field_b, ha.field_c, BranchingArcEffect.field_b + param1, false, param1, param1 + param1);
           if (BranchingArcEffect.field_b > param1) {
             BranchingArcEffect.field_b = param1;
           }

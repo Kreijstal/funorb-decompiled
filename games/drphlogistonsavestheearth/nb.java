@@ -7,7 +7,7 @@ final class nb {
     static String field_c;
     static RgbSprite field_b;
 
-    final static java.applet.Applet a(int param0) {
+    final static java.applet.Applet getActiveApplet(int param0) {
         if (null != AccountAndArchiveServices.field_d) {
           return AccountAndArchiveServices.field_d;
         }

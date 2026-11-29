@@ -155,7 +155,7 @@ final class BufferedRandomAccessFile {
         try {
           this.readFully(0, param1, param1.length, -101);
           if (param0 != -111) {
-            BufferedRandomAccessFile.a(-11, (byte) 68);
+            BufferedRandomAccessFile.queueAndSendGameProgressQuery(-11, (byte) 68);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -172,7 +172,7 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static String a(byte param0, boolean param1, CharSequence param2) {
+    final static String getDisplayNameValidationError(byte param0, boolean param1, CharSequence param2) {
         String var3 = null;
         int var4 = 0;
         int var5 = 0;
@@ -193,7 +193,7 @@ final class BufferedRandomAccessFile {
           }
           if (param0 < 82) {
             var6 = (CharSequence) null;
-            BufferedRandomAccessFile.a((byte) -112, false, (CharSequence) null);
+            BufferedRandomAccessFile.getDisplayNameValidationError((byte) -112, false, (CharSequence) null);
           }
           var4 = 0;
           while (true) {
@@ -473,11 +473,11 @@ final class BufferedRandomAccessFile {
 
     }
 
-    final static GameProgressQuery a(int param0, byte param1) {
+    final static GameProgressQuery queueAndSendGameProgressQuery(int param0, byte param1) {
         GameProgressQuery var2 = new GameProgressQuery();
         MenuSelectionInput.field_i.addLast(var2, 255);
         if (param1 >= -74) {
-          BufferedRandomAccessFile.a(103, (byte) 124);
+          BufferedRandomAccessFile.queueAndSendGameProgressQuery(103, (byte) 124);
         }
         ProgressPacketAndFixedPointSupport.writeInitialProgressMarkerPacket(2591, param0);
         return var2;

@@ -23,7 +23,7 @@ final class StripedProgressWidget extends UiWidget {
         this.field_K = (param2 & 16711422) >> 1;
         if (param0) {
           PlatformTaskDispatcher var5 = (PlatformTaskDispatcher) null;
-          StripedProgressWidget.a((byte) 69, (PacketBuffer) null, (PlatformTaskDispatcher) null, 110);
+          StripedProgressWidget.readAndQueueReflectionCheckRequest((byte) 69, (PacketBuffer) null, (PlatformTaskDispatcher) null, 110);
         }
         this.field_N = param1;
         this.field_A = param2;
@@ -101,7 +101,7 @@ final class StripedProgressWidget extends UiWidget {
         }
     }
 
-    final static void a(byte param0, PacketBuffer param1, PlatformTaskDispatcher param2, int param3) {
+    final static void readAndQueueReflectionCheckRequest(byte param0, PacketBuffer param1, PlatformTaskDispatcher param2, int param3) {
         try {
           int var5 = 0;
           int var11_int = 0;
@@ -181,10 +181,10 @@ final class StripedProgressWidget extends UiWidget {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var9 > var17) {
-                      var12[var17] = i.resolveTypeDescriptor(-32512, var10[var17]);
+                      var12[var17] = ClientPacketSupport.resolveTypeDescriptor(-32512, var10[var17]);
                       var17++;
                     }
-                    var18.field_o[var5] = param2.requestDeclaredMethod(var8, i.resolveTypeDescriptor(-32512, var20), var12, (byte) -39);
+                    var18.field_o[var5] = param2.requestDeclaredMethod(var8, ClientPacketSupport.resolveTypeDescriptor(-32512, var20), var12, (byte) -39);
                     var18.field_t[var5] = var21;
                   }
                 } else {
@@ -198,7 +198,7 @@ final class StripedProgressWidget extends UiWidget {
                   }
                   var18.field_j[var5] = var6_int;
                   var18.field_w[var5] = var9;
-                  var18.field_n[var5] = param2.requestDeclaredField(i.resolveTypeDescriptor(-32512, var15), var16, (byte) 14);
+                  var18.field_n[var5] = param2.requestDeclaredField(ClientPacketSupport.resolveTypeDescriptor(-32512, var15), var16, (byte) 14);
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

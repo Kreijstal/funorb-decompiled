@@ -68,7 +68,7 @@ final class fm implements WidgetRenderer {
         }
     }
 
-    final static void a(byte param0) {
+    final static void handleRankingResponsePacket(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;

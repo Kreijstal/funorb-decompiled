@@ -45,7 +45,7 @@ final class CursorBackedSecondaryDeque {
           DirectByteStorage.field_i = -(ActorParticleTrail.field_a >> 1) + StrongCacheEntry.field_B;
           uk.field_e = var1_int + hg.field_rb;
           var2 = DirectByteStorage.field_i;
-          for (var3 = param0; var3 < bc.field_e.length; var3++) {
+          for (var3 = param0; var3 < EmailAddressValidator.field_e.length; var3++) {
             var4 = vh.field_c[var3];
             if (0 > var4) {
               var5 = HighscoreSubmissionRequest.field_r;
@@ -56,14 +56,14 @@ final class CursorBackedSecondaryDeque {
                 var5 = ClientConnectionPhase.field_g;
               }
             }
-            var6 = bc.field_e[var3];
+            var6 = EmailAddressValidator.field_e[var3];
             stackIn_10_0 = 12286;
             stackIn_11_1 = !(var4 < 0);
             var7 = SocketConnector.a(stackIn_10_0, stackIn_11_1, var6);
             var8 = -(var7 >> 1) + ProgressMessageDialog.field_wb;
             if (var4 >= 0) {
               if (var4 == ProgressMessageDialog.field_tb.field_f) {
-                stackIn_15_0 = bc.field_c;
+                stackIn_15_0 = EmailAddressValidator.field_c;
               } else {
                 stackIn_15_0 = SocketConnector.field_i;
               }

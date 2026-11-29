@@ -110,7 +110,7 @@ final class LevelProjectile {
                           var20 != 16) {
                           if (var20 == 26) {
                             this.field_a = this.field_a - 4;
-                            this.field_t = (int)Math.round((double)(this.field_a * af.field_f[this.field_I]) / 255.0);
+                            this.field_t = (int)Math.round((double)(this.field_a * ClientDisplaySupport.field_f[this.field_I]) / 255.0);
                             stackIn_61_0 = !(this.field_a > 0);
                             return stackIn_61_0;
                           }
@@ -189,7 +189,7 @@ final class LevelProjectile {
                       if (this.field_I == 16) {
                         this.field_a = this.field_a - 2;
                       }
-                      this.field_t = (int)Math.round((double)(af.field_f[this.field_I] * this.field_a) / 255.0);
+                      this.field_t = (int)Math.round((double)(ClientDisplaySupport.field_f[this.field_I] * this.field_a) / 255.0);
                       stackIn_57_0 = !(0 < this.field_a);
                       return stackIn_57_0;
                     }
@@ -207,8 +207,8 @@ final class LevelProjectile {
                 } else {
                   var14 = var14 - 0.05;
                 }
-                this.field_c = var6 * ji.a(65535, var14);
-                this.field_z = DequeWidgetContainer.a(var14, 32768) * var6;
+                this.field_c = var6 * ji.sampleCosine(65535, var14);
+                this.field_z = DequeWidgetContainer.sampleSine(var14, 32768) * var6;
                 this.field_j[0].advanceAndEmitTrailParticle((int)this.field_m + this.field_u, 7, 6291456, 120, 1, (int)this.field_i + this.field_q);
                 this.field_j[1].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m + 2, 7, 48, -120, 1, (int)this.field_i + this.field_q);
                 this.field_j[2].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m, 7, 6291456, param0 - 16395, 1, this.field_q + ((int)this.field_i + 2));
@@ -294,7 +294,7 @@ final class LevelProjectile {
     }
 
     LevelProjectile(int param0, double param1, double param2, double param3, double param4, double param5, double param6) {
-        this(param0, param1, param2, param3, param4, param5, param6, af.field_f[param0]);
+        this(param0, param1, param2, param3, param4, param5, param6, ClientDisplaySupport.field_f[param0]);
     }
 
     public static void clearStaticReferences(boolean param0) {
@@ -430,7 +430,7 @@ final class LevelProjectile {
         this.field_F = param6;
         if (ej.field_g[this.field_I] != -1) {
           var15 = ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(127, (int)param1);
-          th.a(-27610, DualLinkNode.field_s[this.field_I], var15, GameProgressUpdate.field_r[ej.field_g[this.field_I]]);
+          th.playSoundEffectAtVolumeAndPan(-27610, DualLinkNode.field_s[this.field_I], var15, GameProgressUpdate.field_r[ej.field_g[this.field_I]]);
         }
         var15Lifetime1 = this.field_I;
         if (var15Lifetime1 != 5 &&

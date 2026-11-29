@@ -23,7 +23,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         super(param0, param1, 33, 20, 30);
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void resendPendingProgressQueries(boolean param0, int param1) {
         int var3 = 0;
         kc var4 = null;
         RuntimeException decompiledCaughtException = null;
@@ -46,7 +46,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    final static SocketConnector a(String param0, int param1, byte param2) {
+    final static SocketConnector createProxySocketConnector(String param0, int param1, byte param2) {
         ProxySocketConnector var3 = null;
         RuntimeException var3_ref = null;
         ProxySocketConnector stackIn_3_0 = null;
@@ -58,7 +58,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           var3 = new ProxySocketConnector();
           ((SocketConnector) ((Object) var3)).field_b = param0;
           if (param2 <= 20) {
-            StandardContentDialog.a(true, 81);
+            StandardContentDialog.resendPendingProgressQueries(true, 81);
           }
           ((SocketConnector) ((Object) var3)).field_d = param1;
           stackIn_3_0 = var3;

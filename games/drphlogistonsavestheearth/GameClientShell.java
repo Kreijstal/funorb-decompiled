@@ -34,7 +34,7 @@ abstract class GameClientShell extends GameAppletShell {
         var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (null != DraggableWidgetContainer.field_V) {
           if (null == ArchiveSourceManager.field_l) {
-            var6 = MatchingFieldValidator.b(false);
+            var6 = MatchingFieldValidator.getAppletContainer(false);
             var4 = var6.getSize();
             DraggableWidgetContainer.field_V.setRequestedSize(var4.height, var4.width, 2);
           }
@@ -43,7 +43,7 @@ abstract class GameClientShell extends GameAppletShell {
         GameAppletShell.b((byte) -81);
         FullscreenNoticeType.snapshotPointerInputForFrame(-116);
         if (!ArchiveIndex.a(false) &&
-          af.field_b != 11) {
+          ClientDisplaySupport.field_b != 11) {
           lg.a(2);
         }
         if (param1 < 34) {
@@ -73,7 +73,7 @@ abstract class GameClientShell extends GameAppletShell {
           mh.field_d = dm.pollArchiveConnection(-106);
           if (var3Lifetime1 != 0 &&
             0 == mh.field_d &&
-            11 == af.field_b &&
+            11 == ClientDisplaySupport.field_b &&
             !ResourceLoadingProgress.canAttemptAutomaticReconnect(-11)) {
             WeightedCacheEntry.handleConnectionProgressNotice(true);
           }
@@ -103,7 +103,7 @@ abstract class GameClientShell extends GameAppletShell {
               }
             }
           } else {
-            if (10 <= af.field_b) {
+            if (10 <= ClientDisplaySupport.field_b) {
               MusicPatchPcmStream.showLoginAfterConnectionReset(11);
               if (mh.field_d != 3) {
                 if (4 == mh.field_d) {
@@ -240,7 +240,7 @@ abstract class GameClientShell extends GameAppletShell {
           ValidationStatusWidget.field_U) {
           hb.detachCanvasInputListeners(-5, DiskCacheWorker.field_g);
           this.rebuildGameCanvas(118);
-          ej.a(DiskCacheWorker.field_g, (byte) 95);
+          ej.attachCanvasInputListeners(DiskCacheWorker.field_g, (byte) 95);
         }
         if (AgeValidator.field_p[8]) {
           UiWidget.b((byte) 75);
@@ -254,11 +254,11 @@ abstract class GameClientShell extends GameAppletShell {
         this.setBackground(java.awt.Color.black);
         ob.field_c = this.field_n;
         NameSuggestionsPanel.a((byte) 119, ob.field_c);
-        DelegatingCanvas.a(this.field_t, this.field_A, (byte) 34, this.field_v, 5000, ResourceLoadingProgress.field_d, ob.field_c, 5000, this.field_z, this.field_m, this.field_p, param2, this.field_w, param1);
+        DelegatingCanvas.initializeGameConnectionState(this.field_t, this.field_A, (byte) 34, this.field_v, 5000, ResourceLoadingProgress.field_d, ob.field_c, 5000, this.field_z, this.field_m, this.field_p, param2, this.field_w, param1);
         AccountAndArchiveServices.initializeArchiveServices(this.field_v, param1, ob.field_c, this.field_m, this.field_z, this.field_p, ResourceLoadingProgress.field_d, this.field_A, 111);
         rg.initializePunctuationKeyMappings(param3 ^ -11603);
         ByteArrayPoolSupport.field_e = vb.createMouseWheelInput((byte) 65);
-        ej.a(DiskCacheWorker.field_g, (byte) 71);
+        ej.attachCanvasInputListeners(DiskCacheWorker.field_g, (byte) 71);
         md.field_d = param7;
         p.field_f = param6;
         if (param3 != 7320) {
@@ -275,8 +275,8 @@ abstract class GameClientShell extends GameAppletShell {
         if (param0 >= -106) {
           field_o = (BitmapFont) null;
         }
-        String var2 = ResizableModalDialog.b(false);
-        hg.writeAppletSessionCookie(nb.a(-102), -1, var2);
+        String var2 = ResizableModalDialog.readSessionCookieValue(false);
+        hg.writeAppletSessionCookie(nb.getActiveApplet(-102), -1, var2);
     }
 
     private final void enablePacketFour(int param0) {
@@ -312,7 +312,7 @@ abstract class GameClientShell extends GameAppletShell {
           BalancedTextWrapper.field_a = 15000L + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(param0);
           return var2;
         }
-        if (af.field_b != 11) {
+        if (ClientDisplaySupport.field_b != 11) {
           return var2;
         }
         if (mh.field_d != 0) {
@@ -408,7 +408,7 @@ abstract class GameClientShell extends GameAppletShell {
             return;
           }
           if (var2 == 1) {
-            af.a((byte) 59);
+            ClientDisplaySupport.a((byte) 59);
           } else {
             if (var2 != 2) {
               if (3 != var2) {
@@ -443,13 +443,13 @@ abstract class GameClientShell extends GameAppletShell {
                             NineSliceFrame.appendUniqueChatMessage(var3, -15980);
                           }
                         } else {
-                          StripedProgressWidget.a((byte) 109, LabeledWidgetContainer.field_N, ResourceLoadingProgress.field_d, LevelProjectile.field_C);
+                          StripedProgressWidget.readAndQueueReflectionCheckRequest((byte) 109, LabeledWidgetContainer.field_N, ResourceLoadingProgress.field_d, LevelProjectile.field_C);
                         }
                       } else {
                         this.readSessionCookieUpdate(-115);
                       }
                     } else {
-                      fm.a((byte) 124);
+                      fm.handleRankingResponsePacket((byte) 124);
                     }
                   } else {
                     IsaacRandom.c(4);
@@ -570,8 +570,8 @@ abstract class GameClientShell extends GameAppletShell {
             if (!StartupPresentation.hasStartupLogoFinished((byte) -81)) {
               sa.b(0);
             } else {
-              if (af.field_b != 0) {
-                ui.a(ProgressMessageDialog.field_sb, 1);
+              if (ClientDisplaySupport.field_b != 0) {
+                ui.pollAccountDialog(ProgressMessageDialog.field_sb, 1);
               } else {
                 discarded$0 = this.processAccountUiActions(false, false, 10);
               }
@@ -616,7 +616,7 @@ abstract class GameClientShell extends GameAppletShell {
         int var4 = LevelProjectile.field_C - 1;
         byte[] var5 = new byte[var4];
         LabeledWidgetContainer.field_N.readCipheredBytes(var4, 0, var5, (byte) -118);
-        LoginPanel.openExternalUrl(mj.decodeCp1252Bytes((byte) 127, var5), var3 != 0, nb.a(89), (byte) 9);
+        LoginPanel.openExternalUrl(mj.decodeCp1252Bytes((byte) 127, var5), var3 != 0, nb.getActiveApplet(89), (byte) 9);
     }
 
     final void configureOptionalPacketHandlers(boolean param0, boolean param1, boolean param2, boolean param3, int param4) {
@@ -670,7 +670,7 @@ abstract class GameClientShell extends GameAppletShell {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = hb.pollAccountCreationRequest(-60, DisplayMode.getLoginPasswordText(false), this.field_u, MatchingFieldValidator.e((byte) 127), MidiPcmStream.getAccountCreationAge(109), IntrusiveDeque.getCurrentLoginIdentifier(-51), ImageProducerRasterBuffer.a(true));
+            var5_intLifetime1 = hb.pollAccountCreationRequest(-60, DisplayMode.getLoginPasswordText(false), this.field_u, MatchingFieldValidator.getCurrentEmailIdentifier((byte) 127), MidiPcmStream.getAccountCreationAge(109), IntrusiveDeque.getCurrentLoginIdentifier(-51), ImageProducerRasterBuffer.a(true));
             if (var5_intLifetime1 != -1) {
               WeightedCacheEntry.completeAccountCreationRequest(var5_intLifetime1, MusicPatchNode.field_p, (byte) 117, LevelImpactEffect.field_m);
               MusicPatchNode.field_p = null;
@@ -695,43 +695,43 @@ abstract class GameClientShell extends GameAppletShell {
                   TooltipAndWidgetTheme.field_l = GameMenuPage.field_b;
                   WeightedCacheEntry.handleConnectionProgressNotice(true);
                   LevelProjectile.field_G = false;
-                  af.field_b = 10;
+                  ClientDisplaySupport.field_b = 10;
                 }
               }
             }
           }
           if (4 == var4) {
             if (!ModalDialog.field_N) {
-              af.field_b = 10;
+              ClientDisplaySupport.field_b = 10;
               LevelProjectile.field_G = true;
             } else {
-              sg.a(param2 - 6998, nb.a(-71));
+              AppletSessionSupport.clearSessionCookieAndReload(param2 - 6998, nb.getActiveApplet(-71));
             }
           }
           if (var4 == 5) {
-            DrPhlogistonSavesTheEarth.openQuitPage(nb.a(120), param2 ^ -127);
+            DrPhlogistonSavesTheEarth.openQuitPage(nb.getActiveApplet(120), param2 ^ -127);
           }
           if (var4 == 6 &&
             ValidationStatusIcon.field_M) {
-            af.field_b = 10;
+            ClientDisplaySupport.field_b = 10;
           }
           if (var4 == 7) {
-            TextFieldValidator.openServerListPage(false, nb.a(param2 ^ 101));
+            TextFieldValidator.openServerListPage(false, nb.getActiveApplet(param2 ^ 101));
           }
           if (var4 == 8) {
-            sg.a(-6988, nb.a(param2 ^ 99));
+            AppletSessionSupport.clearSessionCookieAndReload(-6988, nb.getActiveApplet(param2 ^ 99));
           }
           if (var4 == 9) {
-            ClientResourceFactories.openSupportPage(nb.a(param2 + 107), 75);
+            ClientResourceFactories.openSupportPage(nb.getActiveApplet(param2 + 107), 75);
           }
           if (var4 == 10) {
             WhirlpoolHasher.field_p.writeCipheredByte(17, -18392);
           }
           if (var4 == 11) {
-            LevelActor.reloadAppletPage(63, nb.a(param2 - 75));
+            LevelActor.reloadAppletPage(63, nb.getActiveApplet(param2 - 75));
           }
           if (var4 == 12) {
-            GuestPlayConfirmationForm.openAppletRelativePage(-76, SecondaryNodeHashTable.getPendingAccountPagePath(22812), nb.a(param2 ^ 110));
+            GuestPlayConfirmationForm.openAppletRelativePage(-76, SecondaryNodeHashTable.getPendingAccountPagePath(22812), nb.getActiveApplet(param2 ^ 110));
           }
           if (13 == var4) {
             try {
@@ -759,7 +759,7 @@ abstract class GameClientShell extends GameAppletShell {
             }
           }
           if (var4 == 15) {
-            af.field_b = 10;
+            ClientDisplaySupport.field_b = 10;
           }
           if (var4 == 16) {
             return 1;

@@ -48,7 +48,7 @@ final class pd {
             stackIn_7_0 = ej.field_f;
             return stackIn_7_0;
           }
-          var3 = ki.a((byte) -97, '.', param0);
+          var3 = ki.splitOnCharacter((byte) -97, '.', param0);
           if (2 > var3.length) {
             stackIn_10_0 = qj.field_e;
             return stackIn_10_0;

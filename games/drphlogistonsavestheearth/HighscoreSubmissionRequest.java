@@ -18,7 +18,7 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
     long field_n;
 
     final static void setActiveAppletStartupMarker(boolean param0) {
-        EmailLoginCredentials.setAppletStartupMarker((byte) 123, nb.a(-100));
+        EmailLoginCredentials.setAppletStartupMarker((byte) 123, nb.getActiveApplet(-100));
         if (param0) {
           field_t = (IndexedSprite[]) null;
         }
@@ -110,12 +110,12 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
             p.a(var12.field_y, 3, 0, var12.field_w, 1, 0, 0, var12);
             t.field_d.bindAsRenderTarget();
             var12.draw(18 - t.field_d.field_D, -t.field_d.field_v + 241);
-            for (var7 = 0; var7 < bc.field_b.length; var7++) {
+            for (var7 = 0; var7 < EmailAddressValidator.field_b.length; var7++) {
               ByteStorage.field_c[var7].bindAsRenderTarget();
-              ByteArrayPoolSupport.field_f.drawParagraph(bc.field_b[var7], 3, 3, -6 + ByteStorage.field_c[var7].field_y, ByteStorage.field_c[var7].field_w - 6, DequeCursor.field_e, -1, 1, 1, ByteArrayPoolSupport.field_f.field_x + ByteArrayPoolSupport.field_f.field_S);
+              ByteArrayPoolSupport.field_f.drawParagraph(EmailAddressValidator.field_b[var7], 3, 3, -6 + ByteStorage.field_c[var7].field_y, ByteStorage.field_c[var7].field_w - 6, DequeCursor.field_e, -1, 1, 1, ByteArrayPoolSupport.field_f.field_x + ByteArrayPoolSupport.field_f.field_S);
               p.a(ByteStorage.field_c[var7].field_y, 3, 0, ByteStorage.field_c[var7].field_w, 1, 0, 0, ByteStorage.field_c[var7]);
             }
-            bc.field_b = null;
+            EmailAddressValidator.field_b = null;
             ul.field_c = eg.field_d.copy();
             ul.field_c.bindAsRenderTarget();
             TextHotspotBounds.a(2 * SoftwareRasterizer.field_c / 3, SoftwareRasterizer.field_k, 0, 64, (byte) 104, 0);
@@ -142,7 +142,7 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
             var7Lifetime1 = (ResizableModalDialog.field_db - var5) / 2 + KeyboardInput.field_a;
             var5 += 6;
             var7Lifetime1 -= 3;
-            var8 = ph.field_e + (-var6Lifetime1 + af.field_d) / 2;
+            var8 = ph.field_e + (-var6Lifetime1 + ClientDisplaySupport.field_d) / 2;
             if (var7Lifetime1 < 0) {
               var9_int = -var7Lifetime1;
               var5 = var5 + 2 * var9_int;
@@ -184,7 +184,7 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
             InteractiveWidget.field_z.normalizeCanvas();
             var9 = new RgbSprite(InteractiveWidget.field_z.field_z, InteractiveWidget.field_z.field_C);
             var9.bindAsRenderTarget();
-            md.field_a.drawParagraph(var14, KeyboardInput.field_a, ph.field_e, ResizableModalDialog.field_db, af.field_d, 16777215, -1, 1, 1, md.field_a.field_x + md.field_a.field_S);
+            md.field_a.drawParagraph(var14, KeyboardInput.field_a, ph.field_e, ResizableModalDialog.field_db, ClientDisplaySupport.field_d, 16777215, -1, 1, 1, md.field_a.field_x + md.field_a.field_S);
             p.a(var9.field_z, 3, 0, var9.field_C, 1, 0, 0, var9);
             InteractiveWidget.field_z.bindAsRenderTarget();
             var9.draw(0, 0);

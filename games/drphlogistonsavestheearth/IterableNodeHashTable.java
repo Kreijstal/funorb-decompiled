@@ -41,7 +41,7 @@ final class IterableNodeHashTable implements Iterable {
             return (CoverageBitmapFont) (stackIn_2_0);
           }
           if (param4 == 65245) {
-            stackIn_7_0 = af.createBitmapFontFromDecodedGlyphs(119, param3.getFile(param2, param0, (byte) 35));
+            stackIn_7_0 = ClientDisplaySupport.createBitmapFontFromDecodedGlyphs(119, param3.getFile(param2, param0, (byte) 35));
             return stackIn_7_0;
           }
           stackIn_5_0 = (CoverageBitmapFont) null;

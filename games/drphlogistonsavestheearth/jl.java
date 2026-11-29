@@ -7,7 +7,7 @@ final class jl extends IntrusiveNode {
     static ResourceLoadingProgress field_k;
     static IndexedSprite field_h;
 
-    final static String a(boolean param0, boolean param1, boolean param2, boolean param3) {
+    final static String getDiscardResultsPromptSuffix(boolean param0, boolean param1, boolean param2, boolean param3) {
         int var4;
         var4 = 0;
         if (param0) {
@@ -89,7 +89,7 @@ final class jl extends IntrusiveNode {
           field_h = null;
           return;
         }
-        jl.a(false, true, false, false);
+        jl.getDiscardResultsPromptSuffix(false, true, false, false);
         field_k = null;
         field_i = null;
         field_h = null;

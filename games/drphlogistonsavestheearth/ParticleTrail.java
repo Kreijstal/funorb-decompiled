@@ -17,7 +17,7 @@ final class ParticleTrail {
     static IndexedSprite[] field_d;
 
     final static void showLoginFormAfterNotice(int param0) {
-        if (!sg.field_a) {
+        if (!AppletSessionSupport.field_a) {
           throw new IllegalStateException();
         }
         if (WeightedReferenceCache.field_a != null) {

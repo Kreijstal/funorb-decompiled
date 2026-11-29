@@ -221,10 +221,10 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           if (param0 < 8) {
             field_N = (BitPacketBuffer) null;
           }
-          if (af.field_b == 11) {
+          if (ClientDisplaySupport.field_b == 11) {
             LoginPanel.a((byte) -43);
           }
-          ValidationStatusIcon.a((byte) 32, oe.field_d, DequeCursor.field_d, EditableTextField.field_S);
+          ValidationStatusIcon.drawLoadingProgressDialog((byte) 32, oe.field_d, DequeCursor.field_d, EditableTextField.field_S);
           DrPhlogistonSavesTheEarth.drawRasterToCanvas(0, -118, param1, 0);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "dh.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

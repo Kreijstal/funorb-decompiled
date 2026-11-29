@@ -80,7 +80,7 @@ final class AccountServiceResult {
         ValidationStatusIcon.field_M = true;
         AccountRequestState.a(-127, false);
         if (param0 >= 55) {
-          af.field_b = 0;
+          ClientDisplaySupport.field_b = 0;
           return;
         }
     }

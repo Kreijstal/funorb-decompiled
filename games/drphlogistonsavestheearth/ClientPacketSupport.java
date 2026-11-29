@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class i {
+final class ClientPacketSupport {
     static ClientConnectionPhase field_b;
     static int field_a;
     static int[] field_c;
@@ -15,15 +15,15 @@ final class i {
         field_b = (ClientConnectionPhase) null;
     }
 
-    final static void a(PacketBuffer param0, PacketBuffer param1, java.math.BigInteger param2, java.math.BigInteger param3, int param4) {
+    final static void writeEncryptedPayload(PacketBuffer param0, PacketBuffer param1, java.math.BigInteger param2, java.math.BigInteger param3, int param4) {
         try {
-          hb.a(param1.payload, param3, param2, (byte) -41, param1.position, param4, param0);
+          hb.writeHybridEncryptedPayload(param1.payload, param3, param2, (byte) -41, param1.position, param4, param0);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "i.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingGameProgressRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         je var4 = null;
@@ -91,7 +91,7 @@ final class i {
           }
           if (param0 != -32512) {
             var3 = (java.math.BigInteger) null;
-            i.a((PacketBuffer) null, (PacketBuffer) null, (java.math.BigInteger) null, (java.math.BigInteger) null, -76);
+            ClientPacketSupport.writeEncryptedPayload((PacketBuffer) null, (PacketBuffer) null, (java.math.BigInteger) null, (java.math.BigInteger) null, -76);
           }
           if (param1.equals("F")) {
             stackIn_22_0 = Float.TYPE;

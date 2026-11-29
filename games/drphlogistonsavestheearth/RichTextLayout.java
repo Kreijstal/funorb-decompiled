@@ -38,7 +38,7 @@ final class RichTextLayout extends TextLayout {
               SectorCacheStore.drawStartupLogoAnimation(param1 + 11435, 320, 240);
               DrPhlogistonSavesTheEarth.drawRasterToCanvas(0, param1 - 423, param2, 0);
             } else {
-              if (af.field_b != 0) {
+              if (ClientDisplaySupport.field_b != 0) {
                 LabeledWidgetContainer.drawAccountInterfaceToCanvas(107, param2);
               } else {
                 kf.drawDialogScene(param0, false, (byte) -125);

@@ -14,7 +14,7 @@ final class ChatMessage {
     int field_a;
     private long field_c;
 
-    final static String a(CharSequence param0, int param1) {
+    final static String normalizeRegistrationPassword(CharSequence param0, int param1) {
         int var2_int = 0;
         char[] var3 = null;
         int var4 = 0;
@@ -88,7 +88,7 @@ final class ChatMessage {
           return th.field_c;
         }
         CharSequence var2 = (CharSequence) null;
-        ChatMessage.a((CharSequence) null, 84);
+        ChatMessage.normalizeRegistrationPassword((CharSequence) null, 84);
         if (null == th.field_c) {
           th.field_c = new TooltipAndWidgetTheme();
           th.field_c.initializeWidgetTheme(42, DualLinkNode.field_i);
@@ -120,7 +120,7 @@ final class ChatMessage {
         this.field_d = ob.field_a;
     }
 
-    final int a(byte param0) {
+    final int getChatMessagePriority(byte param0) {
         int var2 = 0;
         int var2Lifetime1;
         if (this.field_f) {

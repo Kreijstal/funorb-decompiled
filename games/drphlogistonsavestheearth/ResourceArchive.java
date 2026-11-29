@@ -853,7 +853,7 @@ final class ResourceArchive {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0) {
-            stackIn_4_0 = BufferedRandomAccessFile.a((byte) 88, false, param1);
+            stackIn_4_0 = BufferedRandomAccessFile.getDisplayNameValidationError((byte) 88, false, param1);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;
@@ -967,7 +967,7 @@ final class ResourceArchive {
             if (InteractiveWidget.field_C == 2) {
               ea.field_a = new BufferedSocket((java.net.Socket) (IterableNodeHashTable.field_e.result), MouseWheelInput.field_e);
               var3 = new PacketBuffer(13);
-              FullscreenFocusCanvas.a(tb.field_a, IntrusiveNode.field_c, 26800, AccountNameAvailabilityValidator.field_q, var3);
+              FullscreenFocusCanvas.writeClientVersionHeader(tb.field_a, IntrusiveNode.field_c, 26800, AccountNameAvailabilityValidator.field_q, var3);
               var3.writeByte(15, (byte) -92);
               var3.writeInt(TextLineMetrics.field_j, (byte) 107);
               ea.field_a.queueWrite(13, -30537, var3.payload, 0);
