@@ -38,9 +38,9 @@ final class MineAudioAndAssetSupport {
           var3_intLifetime1 = var5;
           while (var5 < 25) {
             if (IterableNodeHashTable.field_c[var5] == param0 &&
-              null != gl.field_u[var5]) {
-              MineMenuInitialization.removeSoundEffectFromMixer(gl.field_u[var5], (byte) -111);
-              gl.field_u[var5] = null;
+              null != ReflectionCheckRequest.field_u[var5]) {
+              MineMenuInitialization.removeSoundEffectFromMixer(ReflectionCheckRequest.field_u[var5], (byte) -111);
+              ReflectionCheckRequest.field_u[var5] = null;
               return;
             }
             var5++;

@@ -28,9 +28,9 @@ final class EmailAvailabilityQuery {
         SoftwareMesh.loadNamedIndexedSprite("commonui", param0, "dropdown", (byte) -77);
         IndexedSprite[] var5 = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("screen_options", "commonui", param0, 1);
         DequeWidgetContainer.field_F = new IndexedSprite[4];
-        kc.field_f = new IndexedSprite[4];
+        AccountConnectionResources.field_f = new IndexedSprite[4];
         MineEquipmentState.field_c = new IndexedSprite[4];
-        IndexedSprite[][] var6 = new IndexedSprite[][]{DequeWidgetContainer.field_F, kc.field_f, MineEquipmentState.field_c};
+        IndexedSprite[][] var6 = new IndexedSprite[][]{DequeWidgetContainer.field_F, AccountConnectionResources.field_f, MineEquipmentState.field_c};
         int[][] var19 = new int[4][];
         int[][] var16 = var19;
         int[][] var7 = var16;

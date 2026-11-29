@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ph {
+final class TitleMusicAndTextSupport {
     static MusicTrack field_a;
     static java.math.BigInteger field_g;
     static int field_f;
@@ -18,7 +18,7 @@ final class ph {
           return;
         }
         byte[] var2 = (byte[]) null;
-        ph.decodeCp1252String((byte) 20, -27, (byte[]) null, 126);
+        TitleMusicAndTextSupport.decodeCp1252String((byte) 20, -27, (byte[]) null, 126);
         field_a = null;
     }
 

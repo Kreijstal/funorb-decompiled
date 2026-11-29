@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class u {
+final class LoadingTextAndAccountLabels {
     static String field_b;
     static String field_a;
 
@@ -25,7 +25,7 @@ final class u {
             return stackIn_2_0;
           }
           if (param3 != -7157) {
-            u.a(20);
+            LoadingTextAndAccountLabels.deferReconnectAndCheckLoadingStage(20);
           }
           stackIn_6_0 = param0 + " - " + param1.getGroupLoadPercentByName(param4, -118) + "%";
           return stackIn_6_0;
@@ -79,11 +79,11 @@ final class u {
         field_a = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean deferReconnectAndCheckLoadingStage(int param0) {
         if (param0 != 27443) {
           return true;
         }
-        return ArchiveIndex.a((byte) -128);
+        return ArchiveIndex.armReconnectDelayAndCheckLoadingStage((byte) -128);
     }
 
     static {

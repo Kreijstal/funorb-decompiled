@@ -97,7 +97,7 @@ final class CheckboxWidget extends InteractiveWidget {
         for (var4_int = param0; var1 > var4_int; var4_int++) {
           var3[var4_int] = SavedDataReadRequest.field_p[MineResultsProcessor.bitwiseAnd(255, (int) var2[var4_int])];
         }
-        Sprite var4 = new Sprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[0], EmailLoginCredentials.field_e[0], SpriteDecodeWidths.field_b[0], MusicPatchEnvelope.field_e[0], var3);
+        Sprite var4 = new Sprite(AccountTextInput.field_c, SpriteAndAccountValidationState.field_a, QuickChatParameterType.field_d[0], EmailLoginCredentials.field_e[0], SpriteDecodeWidths.field_b[0], MusicPatchEnvelope.field_e[0], var3);
         LoginCredentialKind.clearSpriteDecodeBuffers((byte) -106);
         return var4;
     }

@@ -79,14 +79,14 @@ final class MineMenuRenderSupport {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          gl var18 = null;
+          ReflectionCheckRequest var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           byte[][] var21 = null;
           int var13Lifetime1;
           var14 = MinerDisturbance.field_ab;
           try {
-            var18 = new gl();
+            var18 = new ReflectionCheckRequest();
             var18.field_y = param1.readUnsignedByte((byte) -54);
             var18.field_n = param1.readInt((byte) 27);
             var18.field_r = new PlatformTask[var18.field_y];

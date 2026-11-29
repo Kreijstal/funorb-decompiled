@@ -47,14 +47,14 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (param4 > -81) {
             return false;
           }
-          var8 = new AccountCreationResultPanel(mb.field_b, param2);
-          mb.field_b.showDialog(1, var8);
+          var8 = new AccountCreationResultPanel(AccountDialogHostState.field_b, param2);
+          AccountDialogHostState.field_b.showDialog(1, var8);
           if (AchievementPopupEntry.hasAppletStartupMarker(true)) {
             var8.showAccountCreationConnectionFailure(23101);
             return true;
           }
           MidiNoteMask.field_r = param5;
-          km.field_b = param6;
+          MineMusicAndScoreState.field_b = param6;
           PcmResampler.field_d = param0;
           ProxySocketConnector.field_l = AwtRasterBuffer.field_e;
           ArchiveIndex.field_o = param3;
@@ -117,7 +117,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (!param0.equals(this.checkedName)) {
-            var3 = rf.pollAccountNameCheck((byte) -75, param0);
+            var3 = LoginAndMineState.pollAccountNameCheck((byte) -75, param0);
             if (var3 != null &&
               var3.message == null) {
               this.checkedName = param0;
@@ -182,7 +182,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (!param1.equals(this.checkedName)) {
-            var5 = rf.pollAccountNameCheck((byte) -75, param1);
+            var5 = LoginAndMineState.pollAccountNameCheck((byte) -75, param1);
             if (var5 == null) {
               return null;
             }
@@ -194,7 +194,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.checkedName = param1;
           }
           if (this.nameAvailable) {
-            return lg.field_a;
+            return GameTextResources.field_a;
           }
           stackIn_13_0 = ModalDialogHost.field_L;
           return stackIn_13_0;

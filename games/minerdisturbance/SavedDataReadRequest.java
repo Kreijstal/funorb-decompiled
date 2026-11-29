@@ -57,7 +57,7 @@ final class SavedDataReadRequest extends IntrusiveNode {
                 var4 != 0) &&
                 (!MarkerSlider.matchesDelimiterAtBufferedPosition(var5, SocketArchiveNetworkClient.field_q, param0, (byte) -99) ||
                 var4 != 0)) {
-                if (var5 != el.field_d) {
+                if (var5 != MineMusicSelection.field_d) {
                   discarded$0 = var8.append((char)var5);
                   continue;
                 }
@@ -69,7 +69,7 @@ final class SavedDataReadRequest extends IntrusiveNode {
                   var6 = param0.readByte(4);
                   if (!MarkerSlider.matchesDelimiterAtBufferedPosition(var6, SocketArchiveNetworkClient.field_q, param0, (byte) -81) &&
                     MenuSelectionInput.field_l != var6) {
-                    if (var6 == el.field_d) {
+                    if (var6 == MineMusicSelection.field_d) {
                       discarded$1 = var8.append((char)var6);
                     } else {
                       param0.position = param0.position - 1;

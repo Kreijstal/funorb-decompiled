@@ -8,7 +8,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     static String field_N;
     private IntrusiveDeque field_K;
 
-    final static void d(byte param0) {
+    final static void processOverlayDialogInput(byte param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;

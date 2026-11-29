@@ -350,7 +350,7 @@ class UiWidget extends IntrusiveNode {
                 if (param3 != 0) {
                   return true;
                 }
-                IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
+                IntrusiveNodeHashTable.updateTooltipState(-95, this.getTooltipText(-27867));
                 return param0;
               }
               if (WidgetAppearance.field_f == 0) {
@@ -358,7 +358,7 @@ class UiWidget extends IntrusiveNode {
                 if (param3 != 0) {
                   return true;
                 }
-                IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
+                IntrusiveNodeHashTable.updateTooltipState(-95, this.getTooltipText(-27867));
                 return param0;
               }
               this.pointerReleased(param2, NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w, param1, this, 0);
@@ -373,7 +373,7 @@ class UiWidget extends IntrusiveNode {
               if (param3 != 0) {
                 return true;
               }
-              IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
+              IntrusiveNodeHashTable.updateTooltipState(-95, this.getTooltipText(-27867));
               return param0;
             }
             this.handleWheel(param1, AchievementQuery.field_n, NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w, (byte) -123, this, param2);
@@ -397,7 +397,7 @@ class UiWidget extends IntrusiveNode {
                     if (param3 != 0) {
                       return true;
                     }
-                    IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
+                    IntrusiveNodeHashTable.updateTooltipState(-95, this.getTooltipText(-27867));
                     return param0;
                   }
                   if (!(var10.field_y instanceof WidgetDropListener)) {
@@ -406,7 +406,7 @@ class UiWidget extends IntrusiveNode {
                     if (param3 != 0) {
                       return true;
                     }
-                    IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
+                    IntrusiveNodeHashTable.updateTooltipState(-95, this.getTooltipText(-27867));
                     return param0;
                   }
                   ((WidgetDropListener) (var10.field_y)).widgetDropped(27055, (DropTargetWidgetContainer) null, var10);
@@ -415,14 +415,14 @@ class UiWidget extends IntrusiveNode {
                   if (param3 != 0) {
                     return true;
                   }
-                  IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
+                  IntrusiveNodeHashTable.updateTooltipState(-95, this.getTooltipText(-27867));
                   return param0;
                 }
                 WidgetAppearance.field_f = CipherPacketBuffer.field_B;
                 if (param3 != 0) {
                   return true;
                 }
-                IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
+                IntrusiveNodeHashTable.updateTooltipState(-95, this.getTooltipText(-27867));
                 return param0;
               }
             }
@@ -441,7 +441,7 @@ class UiWidget extends IntrusiveNode {
             if (param3 != 0) {
               return true;
             }
-            IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
+            IntrusiveNodeHashTable.updateTooltipState(-95, this.getTooltipText(-27867));
             return param0;
           }
         }
@@ -449,7 +449,7 @@ class UiWidget extends IntrusiveNode {
         if (param3 != 0) {
           return true;
         }
-        IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
+        IntrusiveNodeHashTable.updateTooltipState(-95, this.getTooltipText(-27867));
         return param0;
     }
 
@@ -497,7 +497,7 @@ class UiWidget extends IntrusiveNode {
           }
           break;
         }
-        var6 = MineScoreAndPlayerAssets.a(true);
+        var6 = MineScoreAndPlayerAssets.getVisibleTooltip(true);
         if (var6 != null) {
           AccountRequestState.field_c.drawTooltip(MusicPatchEnvelope.field_l, DelimitedTextField.field_q, var6, (byte) 49);
         }

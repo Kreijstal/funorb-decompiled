@@ -178,8 +178,8 @@ final class QuickChatPhrase extends DualLinkNode {
           QuickChatPhrase.setGameMusicVolume(-84, (byte) 24);
         }
         NetworkArchiveRequest.field_J = param0;
-        if (null != km.field_a) {
-          km.field_a.setMasterVolume((byte) -95, param0);
+        if (null != MineMusicAndScoreState.field_a) {
+          MineMusicAndScoreState.field_a.setMasterVolume((byte) -95, param0);
         }
         if (null != MineMenuBackdrop.field_e) {
           MineMenuBackdrop.field_e.setVolume(81, param0);

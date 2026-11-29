@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class d {
+final class HintAndKeyboardSupport {
     static int[] field_d;
     static boolean field_b;
     static int field_e;
@@ -10,7 +10,7 @@ final class d {
 
     final static boolean hasSeenMineHint(int param0, int param1, byte param2) {
         if (param2 != 68) {
-          d.hasSeenMineHint(9, -76, (byte) 7);
+          HintAndKeyboardSupport.hasSeenMineHint(9, -76, (byte) 7);
           if (null == GrowableIntArray.field_j) {
             if (null != GrowableIntArray.field_j) {
               return false;
@@ -86,11 +86,11 @@ final class d {
         return var2 + param0;
     }
 
-    public static void a(byte param0) {
+    public static void clearHintAndKeyboardReferences(byte param0) {
         field_a = null;
         field_d = null;
         if (param0 != 109) {
-          d.hasSeenMineHint(-41, -22, (byte) -35);
+          HintAndKeyboardSupport.hasSeenMineHint(-41, -22, (byte) -35);
         }
     }
 

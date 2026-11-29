@@ -13,7 +13,7 @@ final class FullscreenNoticeType {
 
     final static void a(byte param0) {
         String var2 = (String) null;
-        AccountServiceResult.replaceLoginPanel((String) null, km.field_b, -1);
+        AccountServiceResult.replaceLoginPanel((String) null, MineMusicAndScoreState.field_b, -1);
         if (param0 >= -93) {
           field_c = 16;
         }

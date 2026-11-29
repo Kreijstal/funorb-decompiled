@@ -18,12 +18,12 @@ final class AccountServiceResult {
         int var1 = 0;
         int var1Lifetime1;
         int var1Lifetime2;
-        if (LoadingProgressSupport.field_x == -kc.field_d + 0) {
+        if (LoadingProgressSupport.field_x == -AccountConnectionResources.field_d + 0) {
           var1 = 122 % ((43 - param0) / 55);
           LoadingProgressSupport.field_x = LoadingProgressSupport.field_x + 1;
           return;
         }
-        if (250 - kc.field_d != LoadingProgressSupport.field_x) {
+        if (250 - AccountConnectionResources.field_d != LoadingProgressSupport.field_x) {
           var1Lifetime1 = 122 % ((43 - param0) / 55);
           LoadingProgressSupport.field_x = LoadingProgressSupport.field_x + 1;
           return;
@@ -147,7 +147,7 @@ final class AccountServiceResult {
               AppletStartupSupport.field_a = stackIn_9_0;
               MeshMaterial.field_a = stackIn_9_0;
               GuestPlayConfirmationForm.field_Q = AchievementPopupEntry.field_p;
-              ClearRockEditorTool.writeConnectionPreamble(AchievementPopupEntry.field_q, OutgoingGamePacketState.field_c, LoginMethodPreference.field_c, ii.field_a, -80);
+              ClearRockEditorTool.writeConnectionPreamble(AchievementPopupEntry.field_q, OutgoingGamePacketState.field_c, LoginMethodPreference.field_c, ClientSoundAndShortcutSupport.field_a, -80);
               ArchiveSourceManager.flushOutgoingPackets((byte) 124, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

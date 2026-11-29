@@ -14,7 +14,7 @@ final class PlaceIceEditorTool implements MineEditorAction {
         return "Make Rock Ice";
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void ensureRankingWorkspace(int param0, int param1, int param2) {
         if (null == CheckboxWidget.field_I ||
           !(CheckboxWidget.field_I.length >= param0)) {
           CheckboxWidget.field_I = new int[param0 * 2];
@@ -250,32 +250,32 @@ final class PlaceIceEditorTool implements MineEditorAction {
         SecondaryNodeDequeIterator.field_d = 2147483647;
         MineAchievementDescriptions.field_c = 0;
         AccountRequestState.field_g = -2147483648;
-        he.field_e = 2147483647;
+        AccountStatusText.field_e = 2147483647;
         if (param1 != 11760) {
           return;
         }
         PlaceBonesEditorTool.field_c = -2147483648;
     }
 
-    final static void b(int param0) {
+    final static void increaseSoundEffectVolume(int param0) {
         int var1 = 0;
         if (EmailLoginCredentials.field_f < 224) {
           var1 = EmailLoginCredentials.field_f % 32;
           DraggableWidgetContainer.setSoundEffectVolume(param0 - 181, 32 + EmailLoginCredentials.field_f - var1);
           if (param0 != 60) {
-            PlaceIceEditorTool.a(-31, -49, 109);
+            PlaceIceEditorTool.ensureRankingWorkspace(-31, -49, 109);
             return;
           }
           return;
         }
         DraggableWidgetContainer.setSoundEffectVolume(-121, 256);
         if (param0 != 60) {
-          PlaceIceEditorTool.a(-31, -49, 109);
+          PlaceIceEditorTool.ensureRankingWorkspace(-31, -49, 109);
           return;
         }
     }
 
-    final static void b(byte param0) {
+    final static void drawKeyboardShortcutOverlay(byte param0) {
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -302,7 +302,7 @@ final class PlaceIceEditorTool implements MineEditorAction {
           TintedButtonRenderer.field_A.drawString("Press 'H' to close this screen", var3, var2, 16777215, -1);
           var2 = var2 + var1_int;
           var4 = var2;
-          var5 = (MineEditorShortcut) (ii.field_b.beginForward(80));
+          var5 = (MineEditorShortcut) (ClientSoundAndShortcutSupport.field_b.beginForward(80));
           while (var5 != null) {
             var7 = var5.field_q;
             if (var7 == 2) {
@@ -330,7 +330,7 @@ final class PlaceIceEditorTool implements MineEditorAction {
               var3 += 220;
               var2 = var4;
             }
-            var5 = (MineEditorShortcut) (ii.field_b.nextForward((byte) 56));
+            var5 = (MineEditorShortcut) (ClientSoundAndShortcutSupport.field_b.nextForward((byte) 56));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -346,7 +346,7 @@ final class PlaceIceEditorTool implements MineEditorAction {
         field_a = null;
         field_f = null;
         if (param0 != 16777215) {
-          PlaceIceEditorTool.a(-105, -121, -58);
+          PlaceIceEditorTool.ensureRankingWorkspace(-105, -121, -58);
         }
     }
 

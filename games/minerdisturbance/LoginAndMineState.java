@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rf {
+final class LoginAndMineState {
     static PacketBuffer field_c;
     static Sprite field_d;
     static int field_b;
@@ -18,7 +18,7 @@ final class rf {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -75) {
-            rf.clearStaticReferences((byte) -48);
+            LoginAndMineState.clearStaticReferences((byte) -48);
           }
           if (AccountRequestState.field_h == AwtRasterBuffer.field_e) {
             stackIn_4_0 = null;
@@ -49,7 +49,7 @@ final class rf {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean shouldUseBurningJetpackSprites(int param0) {
         boolean stackIn_7_0 = false;
         if (param0 != 13) {
           return false;
@@ -69,7 +69,7 @@ final class rf {
         field_a = null;
         field_d = null;
         if (param0 != -56) {
-          rf.clearStaticReferences((byte) -36);
+          LoginAndMineState.clearStaticReferences((byte) -36);
           field_c = null;
           return;
         }

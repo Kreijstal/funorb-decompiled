@@ -108,7 +108,7 @@ final class AccountTextInput {
     }
 
     final static void drawDialogLayers(int param0, boolean param1) {
-        mb.field_b.drawAllLayers(0, param0, -114);
+        AccountDialogHostState.field_b.drawAllLayers(0, param0, -114);
     }
 
     AccountTextInput(String param0, boolean param1) {

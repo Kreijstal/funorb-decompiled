@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class he {
+final class AccountStatusText {
     static String field_d;
     static int field_a;
     static String field_c;
@@ -12,7 +12,7 @@ final class he {
     public static void clearStaticReferences(byte param0) {
         field_b = null;
         if (param0 >= -118) {
-          he.clearStaticReferences((byte) -126);
+          AccountStatusText.clearStaticReferences((byte) -126);
           field_c = null;
           field_d = null;
           return;

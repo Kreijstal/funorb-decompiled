@@ -19,7 +19,7 @@ final class MineHintAndSpriteState {
         if (!ValidatedTextField.field_X[param1] &&
           ValidatedTextField.field_V &&
           BeveledFrameFactory.field_b &&
-          !d.hasSeenMineHint(param1, AchievementPopupEntry.field_o, (byte) 68)) {
+          !HintAndKeyboardSupport.hasSeenMineHint(param1, AchievementPopupEntry.field_o, (byte) 68)) {
           boolean decompiledFrameRemainder0 = true;
           if (0 <= param3 &&
             param2 >= 0 &&
@@ -39,10 +39,10 @@ final class MineHintAndSpriteState {
           if (!MineIntroAndHintSupport.field_a[param1]) {
             if (DebouncedFieldValidator.field_b.isEmpty((byte) 119) &&
               CacheValueEntry.g(0) &&
-              ja.field_u > 150) {
+              MineHintTimingNode.field_u > 150) {
               DebouncedFieldValidator.field_b.addLast((byte) -93, new MineHintPopup(param1, param3, param2, false));
               AccountNameRules.suppressRelatedMineHints(param1, (byte) -59);
-              ja.field_u = 0;
+              MineHintTimingNode.field_u = 0;
             } else {
               ValidatedTextField.field_X[param1] = false;
             }

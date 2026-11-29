@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nd {
+final class HighscoreAndContactSupport {
     static String field_a;
     static boolean field_e;
     static MineDebrisParticles field_d;
@@ -9,7 +9,7 @@ final class nd {
     static java.awt.Frame field_f;
     static String[][] field_c;
 
-    final static boolean a(int param0, int param1) {
+    final static boolean hasLoadedHighscoreEntry(int param0, int param1) {
         if (param1 != 1) {
           return false;
         }

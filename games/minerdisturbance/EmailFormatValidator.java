@@ -39,7 +39,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final static void f(int param0) {
+    final static void snapshotPointerInput(int param0) {
         Object var1 = null;
         Throwable decompiledCaughtException = null;
         Object var1_ref = null;
@@ -81,7 +81,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           return GameCanvas.field_a;
         }
         if (!SoftwareMesh.field_r.tryLoadGroupByName(false, "commonui")) {
-          return mb.field_a + " - " + SoftwareMesh.field_r.getGroupLoadPercentByName("commonui", -121) + "%";
+          return AccountDialogHostState.field_a + " - " + SoftwareMesh.field_r.getGroupLoadPercentByName("commonui", -121) + "%";
         }
         if (!StrongCacheValueEntry.field_C.ensureIndexLoaded((byte) 85)) {
           return FullscreenFocusCanvas.field_e;

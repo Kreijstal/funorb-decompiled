@@ -22,7 +22,7 @@ final class WhirlpoolHasher {
         CheckboxWidget.field_I[MineAchievementDescriptions.field_c] = param2;
         BoundedRandomAccessFile.field_a[MineAchievementDescriptions.field_c] = MineAchievementDescriptions.field_c;
         IntrusiveNode.field_h[MineAchievementDescriptions.field_c] = param0;
-        if (!(he.field_e <= param0)) {
+        if (!(AccountStatusText.field_e <= param0)) {
           SecondaryNodeDequeIterator.field_d = param0;
         }
         if (param0 > AccountRequestState.field_g) {

@@ -95,7 +95,7 @@ final class MineMenuBackdrop {
             var1 = 0;
           }
           if (TextHotspotBounds.field_q) {
-            if (el.field_c) {
+            if (MineMusicSelection.field_c) {
               if (var1 >= 255) {
                 var1 = 255;
               }
@@ -107,7 +107,7 @@ final class MineMenuBackdrop {
               if (PlaceGoldOreEditorTool.field_e) {
                 IsaacRandom.field_c.drawWithOpacity(0, 0, var1);
               } else {
-                if (el.field_c) {
+                if (MineMusicSelection.field_c) {
                   IsaacRandom.field_c.drawWithOpacity(0, 0, var1);
                 } else {
                   if (AlphaWidgetContainer.field_J <= 11) {
@@ -119,7 +119,7 @@ final class MineMenuBackdrop {
               }
             }
           } else {
-            if (!el.field_c) {
+            if (!MineMusicSelection.field_c) {
               ArrayBlockSupport.copyIntRange(ResourceArchive.field_e.field_f, 0, IsaacRandom.field_c.field_D, 0, 307200);
               IsaacRandom.field_c.bindAsRenderTarget();
               SoftwareRasterizer.blurRectangle(4, 4, 0, 0, 640, 480);
@@ -127,7 +127,7 @@ final class MineMenuBackdrop {
               ResourceArchive.field_e.setAsRasterTarget((byte) -45);
               TextHotspotBounds.field_q = true;
             }
-            if (el.field_c) {
+            if (MineMusicSelection.field_c) {
               if (var1 >= 255) {
                 var1 = 255;
               }
@@ -139,7 +139,7 @@ final class MineMenuBackdrop {
               if (PlaceGoldOreEditorTool.field_e) {
                 IsaacRandom.field_c.drawWithOpacity(0, 0, var1);
               } else {
-                if (el.field_c) {
+                if (MineMusicSelection.field_c) {
                   IsaacRandom.field_c.drawWithOpacity(0, 0, var1);
                 } else {
                   if (AlphaWidgetContainer.field_J > 11) {
@@ -159,7 +159,7 @@ final class MineMenuBackdrop {
           var1Lifetime1 = 0;
         }
         if (TextHotspotBounds.field_q) {
-          if (el.field_c) {
+          if (MineMusicSelection.field_c) {
             if (var1Lifetime1 >= 255) {
               var1Lifetime1 = 255;
             }
@@ -169,7 +169,7 @@ final class MineMenuBackdrop {
             if (PlaceGoldOreEditorTool.field_e) {
               IsaacRandom.field_c.drawWithOpacity(0, 0, var1Lifetime1);
             } else {
-              if (el.field_c) {
+              if (MineMusicSelection.field_c) {
                 IsaacRandom.field_c.drawWithOpacity(0, 0, var1Lifetime1);
               } else {
                 if (AlphaWidgetContainer.field_J > 11) {
@@ -183,8 +183,8 @@ final class MineMenuBackdrop {
             IsaacRandom.field_c.drawOpaque(0, 0);
           }
         } else {
-          if (el.field_c) {
-            if (el.field_c) {
+          if (MineMusicSelection.field_c) {
+            if (MineMusicSelection.field_c) {
               if (var1Lifetime1 >= 255) {
                 var1Lifetime1 = 255;
               }
@@ -194,7 +194,7 @@ final class MineMenuBackdrop {
               if (PlaceGoldOreEditorTool.field_e) {
                 IsaacRandom.field_c.drawWithOpacity(0, 0, var1Lifetime1);
               } else {
-                if (el.field_c) {
+                if (MineMusicSelection.field_c) {
                   IsaacRandom.field_c.drawWithOpacity(0, 0, var1Lifetime1);
                 } else {
                   if (AlphaWidgetContainer.field_J > 11) {
@@ -214,7 +214,7 @@ final class MineMenuBackdrop {
             IsaacRandom.field_c.drawAdditive(0, 0, 50);
             ResourceArchive.field_e.setAsRasterTarget((byte) -45);
             TextHotspotBounds.field_q = true;
-            if (el.field_c) {
+            if (MineMusicSelection.field_c) {
               if (var1Lifetime1 >= 255) {
                 var1Lifetime1 = 255;
               }
@@ -226,7 +226,7 @@ final class MineMenuBackdrop {
               if (PlaceGoldOreEditorTool.field_e) {
                 IsaacRandom.field_c.drawWithOpacity(0, 0, var1Lifetime1);
               } else {
-                if (el.field_c) {
+                if (MineMusicSelection.field_c) {
                   IsaacRandom.field_c.drawWithOpacity(0, 0, var1Lifetime1);
                 } else {
                   if (AlphaWidgetContainer.field_J <= 11) {

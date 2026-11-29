@@ -26,7 +26,7 @@ final class MineGridAndClientState {
           }
           AccountFormState.field_a = param8;
           IntHashTable.field_a = param5;
-          ph.field_f = param2;
+          TitleMusicAndTextSupport.field_f = param2;
           BeveledFrameFactory.field_c = param4;
           PlaceDiamondOreEditorTool.field_a = param0;
           CenterCameraOnMinerAction.field_c = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());

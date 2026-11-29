@@ -27,14 +27,14 @@ final class ShowMinerAndLightAction implements MineEditorAction {
 
     final static boolean a(int param0) {
         int var2 = 0;
-        gl var1 = null;
+        ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
-        gl var4 = null;
+        ReflectionCheckRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = MinerDisturbance.field_ab;
         try {
-          var4 = (gl) (StatefulWidgetRenderer.field_t.beginForward(123));
+          var4 = (ReflectionCheckRequest) (StatefulWidgetRenderer.field_t.beginForward(123));
           var1 = var4;
           if (var1 == null) {
             return false;
@@ -60,7 +60,7 @@ final class ShowMinerAndLightAction implements MineEditorAction {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int approximateIntegerSquareRoot(int param0, int param1) {
         if ((long)param1 >= 65536L) {
           if ((long)param1 >= 16777216L) {
             if (268435456L <= (long)param1) {

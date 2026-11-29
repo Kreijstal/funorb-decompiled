@@ -29,8 +29,8 @@ final class MineResultsProcessor {
             PlaceDiamondOreEditorTool.field_c = FullscreenNoticeType.field_d.field_p;
             LoginMethodPreference.field_d = new int[PlaceDiamondOreEditorTool.field_c.length];
             MidiPcmStream.field_x = new int[PlaceDiamondOreEditorTool.field_c.length];
-            LoginMethodPreference.field_d = PlaceDiamondOreEditorTool.a(-111, PlaceDiamondOreEditorTool.field_c, LoginMethodPreference.field_d);
-            MidiPcmStream.field_x = BufferedRandomAccessFile.a(8, MidiPcmStream.field_x, PlaceDiamondOreEditorTool.field_c);
+            LoginMethodPreference.field_d = PlaceDiamondOreEditorTool.mergeAchievementFlags(-111, PlaceDiamondOreEditorTool.field_c, LoginMethodPreference.field_d);
+            MidiPcmStream.field_x = BufferedRandomAccessFile.removeAchievementFlags(8, MidiPcmStream.field_x, PlaceDiamondOreEditorTool.field_c);
             InteractiveWidget.field_D = true;
             AccountServiceResult.flushDeferredAchievementSubmissions(4);
           }
@@ -44,8 +44,8 @@ final class MineResultsProcessor {
                 MineAchievementMenu.field_a.removeFirst(63854);
               }
             }
-            fieldTemp$14 = ph.field_c;
-            ph.field_c = ph.field_c + 1;
+            fieldTemp$14 = TitleMusicAndTextSupport.field_c;
+            TitleMusicAndTextSupport.field_c = TitleMusicAndTextSupport.field_c + 1;
             if (0 == (fieldTemp$14 & 3)) {
               if (0 <= DialogFadeOutState.field_e &&
                 0 > CheckboxWidgetRenderer.field_c) {
@@ -71,8 +71,8 @@ final class MineResultsProcessor {
             if (fieldTemp$10 == 370) {
               FullscreenFrameDisposer.field_a = 0;
               MineAchievementMenu.field_a.removeFirst(63854);
-              fieldTemp$11 = ph.field_c;
-              ph.field_c = ph.field_c + 1;
+              fieldTemp$11 = TitleMusicAndTextSupport.field_c;
+              TitleMusicAndTextSupport.field_c = TitleMusicAndTextSupport.field_c + 1;
               if (0 == (fieldTemp$11 & 3)) {
                 if (0 <= DialogFadeOutState.field_e &&
                   0 > CheckboxWidgetRenderer.field_c) {
@@ -93,8 +93,8 @@ final class MineResultsProcessor {
               return;
             }
           }
-          fieldTemp$12 = ph.field_c;
-          ph.field_c = ph.field_c + 1;
+          fieldTemp$12 = TitleMusicAndTextSupport.field_c;
+          TitleMusicAndTextSupport.field_c = TitleMusicAndTextSupport.field_c + 1;
           if (0 == (fieldTemp$12 & 3)) {
             if (0 > DialogFadeOutState.field_e) {
               CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
@@ -143,8 +143,8 @@ final class MineResultsProcessor {
                 MineAchievementMenu.field_a.removeFirst(63854);
               }
             }
-            fieldTemp$9 = ph.field_c;
-            ph.field_c = ph.field_c + 1;
+            fieldTemp$9 = TitleMusicAndTextSupport.field_c;
+            TitleMusicAndTextSupport.field_c = TitleMusicAndTextSupport.field_c + 1;
             if (0 == (fieldTemp$9 & 3)) {
               if (0 <= DialogFadeOutState.field_e &&
                 0 > CheckboxWidgetRenderer.field_c) {
@@ -170,8 +170,8 @@ final class MineResultsProcessor {
             if (fieldTemp$5 == 370) {
               FullscreenFrameDisposer.field_a = 0;
               MineAchievementMenu.field_a.removeFirst(63854);
-              fieldTemp$6 = ph.field_c;
-              ph.field_c = ph.field_c + 1;
+              fieldTemp$6 = TitleMusicAndTextSupport.field_c;
+              TitleMusicAndTextSupport.field_c = TitleMusicAndTextSupport.field_c + 1;
               if (0 == (fieldTemp$6 & 3)) {
                 if (0 <= DialogFadeOutState.field_e &&
                   0 > CheckboxWidgetRenderer.field_c) {
@@ -192,8 +192,8 @@ final class MineResultsProcessor {
               return;
             }
           }
-          fieldTemp$7 = ph.field_c;
-          ph.field_c = ph.field_c + 1;
+          fieldTemp$7 = TitleMusicAndTextSupport.field_c;
+          TitleMusicAndTextSupport.field_c = TitleMusicAndTextSupport.field_c + 1;
           if (0 != (fieldTemp$7 & 3)) {
             return;
           }
@@ -234,8 +234,8 @@ final class MineResultsProcessor {
           PlaceDiamondOreEditorTool.field_c = FullscreenNoticeType.field_d.field_p;
           LoginMethodPreference.field_d = new int[PlaceDiamondOreEditorTool.field_c.length];
           MidiPcmStream.field_x = new int[PlaceDiamondOreEditorTool.field_c.length];
-          LoginMethodPreference.field_d = PlaceDiamondOreEditorTool.a(-111, PlaceDiamondOreEditorTool.field_c, LoginMethodPreference.field_d);
-          MidiPcmStream.field_x = BufferedRandomAccessFile.a(8, MidiPcmStream.field_x, PlaceDiamondOreEditorTool.field_c);
+          LoginMethodPreference.field_d = PlaceDiamondOreEditorTool.mergeAchievementFlags(-111, PlaceDiamondOreEditorTool.field_c, LoginMethodPreference.field_d);
+          MidiPcmStream.field_x = BufferedRandomAccessFile.removeAchievementFlags(8, MidiPcmStream.field_x, PlaceDiamondOreEditorTool.field_c);
           InteractiveWidget.field_D = true;
           AccountServiceResult.flushDeferredAchievementSubmissions(4);
         }
@@ -249,8 +249,8 @@ final class MineResultsProcessor {
               MineAchievementMenu.field_a.removeFirst(63854);
             }
           }
-          fieldTemp$4 = ph.field_c;
-          ph.field_c = ph.field_c + 1;
+          fieldTemp$4 = TitleMusicAndTextSupport.field_c;
+          TitleMusicAndTextSupport.field_c = TitleMusicAndTextSupport.field_c + 1;
           if (0 == (fieldTemp$4 & 3)) {
             if (0 <= DialogFadeOutState.field_e &&
               0 > CheckboxWidgetRenderer.field_c) {
@@ -276,8 +276,8 @@ final class MineResultsProcessor {
           if (fieldTemp$0 == 370) {
             FullscreenFrameDisposer.field_a = 0;
             MineAchievementMenu.field_a.removeFirst(63854);
-            fieldTemp$1 = ph.field_c;
-            ph.field_c = ph.field_c + 1;
+            fieldTemp$1 = TitleMusicAndTextSupport.field_c;
+            TitleMusicAndTextSupport.field_c = TitleMusicAndTextSupport.field_c + 1;
             if (0 == (fieldTemp$1 & 3)) {
               if (0 <= DialogFadeOutState.field_e &&
                 0 > CheckboxWidgetRenderer.field_c) {
@@ -300,8 +300,8 @@ final class MineResultsProcessor {
             return;
           }
         }
-        fieldTemp$2 = ph.field_c;
-        ph.field_c = ph.field_c + 1;
+        fieldTemp$2 = TitleMusicAndTextSupport.field_c;
+        TitleMusicAndTextSupport.field_c = TitleMusicAndTextSupport.field_c + 1;
         if (0 != (fieldTemp$2 & 3)) {
           return;
         }

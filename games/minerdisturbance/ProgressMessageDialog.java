@@ -48,7 +48,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                 return stackIn_17_0;
               }
             } else {
-              if (wd.field_d.indexOf(var4) == -1) {
+              if (SpriteAndAccountValidationState.field_d.indexOf(var4) == -1) {
                 stackIn_20_0 = FillOilEditorTool.field_f;
                 return stackIn_20_0;
               }
@@ -112,7 +112,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             AlphaWidgetContainer.a(3, 3);
             this.closeDialog(2121792);
           } else {
-            ContentTransitionDialog.a(RichTextLayout.getActiveApplet(-121), 78, "tochangedisplayname.ws");
+            ContentTransitionDialog.openAppletRelativePage(RichTextLayout.getActiveApplet(-121), 78, "tochangedisplayname.ws");
           }
           if (param1 != 6) {
             var7 = (String) null;

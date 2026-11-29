@@ -42,7 +42,7 @@ final class IncomingGamePacketState {
             ValidatedTextField.field_X[var2] = false;
           }
           DelayedGamePacket.resetMineHintHistory(0);
-          ja.field_u = 150;
+          MineHintTimingNode.field_u = 150;
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "kj.B(" + param0 + ')');
         }

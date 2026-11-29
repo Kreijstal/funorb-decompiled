@@ -51,7 +51,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
 
     final static String n(int param0) {
         if (ProxySocketConnector.field_l == AwtRasterBuffer.field_e) {
-          return km.field_b;
+          return MineMusicAndScoreState.field_b;
         }
         if (!PcmResampler.field_f.isComplete(0)) {
           return PcmResampler.field_f.getRequestedEmail(false);
@@ -215,8 +215,8 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_N = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(AchievementSubmission.field_q, 0, 0, 0, 0, 16777215, -1, 3, 0, FinishEditingAction.field_d.field_I, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(BufferedRandomAccessFile.field_l, var1, (WidgetEventListener) null);
-        this.field_P = new InteractiveWidget(he.field_c, (WidgetEventListener) null);
-        this.field_J = new InteractiveWidget(u.field_b, (WidgetEventListener) null);
+        this.field_P = new InteractiveWidget(AccountStatusText.field_c, (WidgetEventListener) null);
+        this.field_J = new InteractiveWidget(LoadingTextAndAccountLabels.field_b, (WidgetEventListener) null);
         this.field_N.field_n = ImageProducerRasterBuffer.field_l;
         this.field_N.setFieldValidator(new AccountNameAvailabilityValidator(this.field_N), 1048576);
         this.field_P.field_E = false;

@@ -152,7 +152,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (this.field_I != param2) {
             return;
           }
-          SoftwareMesh.d(-94);
+          SoftwareMesh.startLoginWithRegistrationCredentials(-94);
           this.field_J.closeDialog(2121792);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -185,7 +185,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         RuntimeException var5 = null;
         SoundCache var6 = null;
         try {
-          ph.field_a = MusicTrack.load(param4, "", "md_title_music");
+          TitleMusicAndTextSupport.field_a = MusicTrack.load(param4, "", "md_title_music");
           ClientTextAndRasterSupport.field_d = MusicTrack.load(param4, "", "md_game_music");
           MineMenuPageSwitch.field_b = MusicTrack.load(param4, "", "md_volcano_music");
           DefaultTextWidgetRenderer.field_p = MusicTrack.load(param4, "", "md_ice_music");
@@ -193,19 +193,19 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           DualLinkNode.field_s = MusicTrack.load(param4, "", "md_win");
           GrowableIntArray.field_e = MusicTrack.load(param4, "", "md_lose");
           var6 = new SoundCache(param0, param1);
-          km.field_a.prepareTrackSamples(false, ph.field_a, var6, 0, param2);
+          MineMusicAndScoreState.field_a.prepareTrackSamples(false, TitleMusicAndTextSupport.field_a, var6, 0, param2);
           if (!param3) {
             return;
           }
-          km.field_a.prepareTrackSamples(false, ClientTextAndRasterSupport.field_d, var6, 0, param2);
-          stackIn_4_0 = km.field_a;
+          MineMusicAndScoreState.field_a.prepareTrackSamples(false, ClientTextAndRasterSupport.field_d, var6, 0, param2);
+          stackIn_4_0 = MineMusicAndScoreState.field_a;
           stackIn_5_1 = !(param3);
           ((MidiPcmStream) (Object) stackIn_4_0).prepareTrackSamples(stackIn_5_1, MineMenuPageSwitch.field_b, var6, 0, param2);
-          km.field_a.prepareTrackSamples(false, DefaultTextWidgetRenderer.field_p, var6, 0, param2);
-          km.field_a.prepareTrackSamples(false, PlaceBouldersEditorTool.field_a, var6, 0, param2);
-          km.field_a.prepareTrackSamples(false, DualLinkNode.field_s, var6, 0, param2);
-          km.field_a.prepareTrackSamples(false, GrowableIntArray.field_e, var6, 0, param2);
-          km.field_a.releasePatchSampleIds(100);
+          MineMusicAndScoreState.field_a.prepareTrackSamples(false, DefaultTextWidgetRenderer.field_p, var6, 0, param2);
+          MineMusicAndScoreState.field_a.prepareTrackSamples(false, PlaceBouldersEditorTool.field_a, var6, 0, param2);
+          MineMusicAndScoreState.field_a.prepareTrackSamples(false, DualLinkNode.field_s, var6, 0, param2);
+          MineMusicAndScoreState.field_a.prepareTrackSamples(false, GrowableIntArray.field_e, var6, 0, param2);
+          MineMusicAndScoreState.field_a.releasePatchSampleIds(100);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

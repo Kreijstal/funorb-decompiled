@@ -50,7 +50,7 @@ final class EmailLoginCredentials extends LoginCredentials {
                 var1_int != 0) {
                 EditableTextField.field_L = -640;
                 PlaceEffluviumOreEditorTool.field_a = false;
-                if (el.field_c) {
+                if (MineMusicSelection.field_c) {
                   TextHotspotBounds.field_q = false;
                   MarkerSliderRenderer.field_d = true;
                   MinerMarket.field_w = -1;
@@ -100,7 +100,7 @@ final class EmailLoginCredentials extends LoginCredentials {
                 AlphaWidgetContainer.field_J != 4 &&
                 AlphaWidgetContainer.field_J != 6) {
                 if (0 == AlphaWidgetContainer.field_J) {
-                  el.field_c = true;
+                  MineMusicSelection.field_c = true;
                   var1_intLifetime1 = -1;
                 }
                 if (AlphaWidgetContainer.field_J != 2) {

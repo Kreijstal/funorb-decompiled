@@ -48,7 +48,7 @@ final class ClientNoticeAndMouseSupport {
             }
             var4 = new byte[var3_int];
             param0.position = param0.position + SavedDataWriteRequest.field_q.decodeHuffmanBytes(param0.position, 0, var3_int, param0.payload, var4, 256);
-            var5 = ph.decodeCp1252String((byte) 54, var3_int, var4, 0);
+            var5 = TitleMusicAndTextSupport.decodeCp1252String((byte) 54, var3_int, var4, 0);
             if (param2 != -27898) {
               ClientNoticeAndMouseSupport.handleClientNoticeInput(48);
             }

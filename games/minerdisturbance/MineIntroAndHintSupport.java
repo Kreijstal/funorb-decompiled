@@ -15,7 +15,7 @@ final class MineIntroAndHintSupport {
 
     final static void loadStartupIntroAssets(byte param0, ResourceArchive param1, PcmStreamMixer param2, int param3) {
         try {
-          kc.field_d = param3 * ViewportSizingController.getTickRate((byte) -116) / 1000;
+          AccountConnectionResources.field_d = param3 * ViewportSizingController.getTickRate((byte) -116) / 1000;
           StartupMediaSupport.loadLogoJingle(param1, (byte) -101);
           ArchiveLoadRequirement.loadStartupLogoMeshesAndMaterials(param1, 347664612);
           if (param0 <= 94) {
@@ -23,8 +23,8 @@ final class MineIntroAndHintSupport {
           }
           MineDebrisParticle.loadFinalFrameArtwork(param1, (byte) 29);
           HuffmanDecoder.initializeLogoShadingTable(8);
-          ii.prepareStartupLogoGlow(140);
-          LoadingProgressSupport.field_x = 0 - kc.field_d;
+          ClientSoundAndShortcutSupport.prepareStartupLogoGlow(140);
+          LoadingProgressSupport.field_x = 0 - AccountConnectionResources.field_d;
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "fi.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

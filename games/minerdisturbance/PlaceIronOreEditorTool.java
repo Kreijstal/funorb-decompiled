@@ -229,9 +229,9 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
                 IncomingGamePacketState.field_a.readUnsignedByte((byte) -54);
                 IncomingGamePacketState.field_a.readInt((byte) 33);
                 ArchiveIndex.field_k = IncomingGamePacketState.field_a.readUnsignedShort(-47);
-                ja.field_v = new byte[ArchiveIndex.field_k];
+                MineHintTimingNode.field_v = new byte[ArchiveIndex.field_k];
                 for (var8 = 0; ArchiveIndex.field_k > var8; var8++) {
-                  ja.field_v[var8] = IncomingGamePacketState.field_a.readByte(4);
+                  MineHintTimingNode.field_v[var8] = IncomingGamePacketState.field_a.readByte(4);
                 }
               }
               CheckboxWidget.field_J = IncomingGamePacketState.field_a.readString(false);

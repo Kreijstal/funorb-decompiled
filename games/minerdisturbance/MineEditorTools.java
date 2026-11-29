@@ -20,7 +20,7 @@ final class MineEditorTools {
 
     public static void clearMineEditorSharedText(int param0) {
         if (param0 != 48) {
-          MineEditorTools.c(-40);
+          MineEditorTools.clearSharedKeyboardHandler(-40);
           field_c = null;
           field_a = null;
           return;
@@ -64,7 +64,7 @@ final class MineEditorTools {
         field_d = -48;
     }
 
-    final static void c(int param0) {
+    final static void clearSharedKeyboardHandler(int param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;

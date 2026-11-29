@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ii {
+final class ClientSoundAndShortcutSupport {
     static String field_c;
     static IntrusiveDeque field_b;
     static int field_a;
@@ -15,7 +15,7 @@ final class ii {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1) {
-            ii.clearStaticReferences((byte) -103);
+            ClientSoundAndShortcutSupport.clearStaticReferences((byte) -103);
           }
           stackIn_3_0 = TextLineMetrics.registerSoundEffectStream(1963987425, RawPcmStream.createForPlaybackRate(param0, 100, 96));
           return stackIn_3_0;
@@ -53,7 +53,7 @@ final class ii {
         int var3 = 0;
         int var4 = MinerDisturbance.field_ab;
         Sprite var1 = new Sprite(540, 140);
-        ArchiveProvider.a(var1, 127);
+        ArchiveProvider.pushSpriteRasterTarget(var1, 127);
         SoftwareRasterProjection.syncProjectionToRasterClip();
         SoftwareRasterizer.clearRaster();
         LoadingProgressSupport.field_x = 0;

@@ -21,16 +21,16 @@ final class AchievementPopupEntry extends IntrusiveNode {
         try {
           PlaceBonesEditorTool.field_b[0] = ClientSocketRequestState.field_a.nextInt();
           PlaceBonesEditorTool.field_b[1] = ClientSocketRequestState.field_a.nextInt();
-          rf.field_c.position = 0;
+          LoginAndMineState.field_c.position = 0;
           PlaceBonesEditorTool.field_b[2] = (int)(MusicPatchPcmStream.field_s >> 32);
           PlaceBonesEditorTool.field_b[3] = (int)MusicPatchPcmStream.field_s;
-          rf.field_c.writeInt((byte) 81, PlaceBonesEditorTool.field_b[0]);
-          rf.field_c.writeInt((byte) 125, PlaceBonesEditorTool.field_b[1]);
-          rf.field_c.writeInt((byte) 119, PlaceBonesEditorTool.field_b[2]);
-          rf.field_c.writeInt((byte) 114, PlaceBonesEditorTool.field_b[3]);
-          CachedArchiveSource.a(true, rf.field_c);
-          rf.field_c.writeShort((byte) 125, param2);
-          param3.writeCredentials(rf.field_c, (byte) -87);
+          LoginAndMineState.field_c.writeInt((byte) 81, PlaceBonesEditorTool.field_b[0]);
+          LoginAndMineState.field_c.writeInt((byte) 125, PlaceBonesEditorTool.field_b[1]);
+          LoginAndMineState.field_c.writeInt((byte) 119, PlaceBonesEditorTool.field_b[2]);
+          LoginAndMineState.field_c.writeInt((byte) 114, PlaceBonesEditorTool.field_b[3]);
+          CachedArchiveSource.a(true, LoginAndMineState.field_c);
+          LoginAndMineState.field_c.writeShort((byte) 125, param2);
+          param3.writeCredentials(LoginAndMineState.field_c, (byte) -87);
           OutgoingGamePacketState.field_c.position = 0;
           if (param1) {
             OutgoingGamePacketState.field_c.writeByte(18, 25564);
@@ -66,7 +66,7 @@ final class AchievementPopupEntry extends IntrusiveNode {
           if (null != MineHintAndSpriteState.field_d) {
             OutgoingGamePacketState.field_c.writePrefixedString(8, MineHintAndSpriteState.field_d);
           }
-          MatchingFieldValidator.a(kc.field_b, param0 - 108, rf.field_c, ph.field_g, OutgoingGamePacketState.field_c);
+          MatchingFieldValidator.a(AccountConnectionResources.field_b, param0 - 108, LoginAndMineState.field_c, TitleMusicAndTextSupport.field_g, OutgoingGamePacketState.field_c);
           OutgoingGamePacketState.field_c.backpatchShortLength(OutgoingGamePacketState.field_c.position - var5_int, param0 - 506270862);
           ArchiveSourceManager.flushOutgoingPackets((byte) -64, -1);
           return;

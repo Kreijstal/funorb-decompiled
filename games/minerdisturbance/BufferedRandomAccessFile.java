@@ -30,7 +30,7 @@ final class BufferedRandomAccessFile {
         this.field_g = param1;
     }
 
-    final static int[] a(int param0, int[] param1, int[] param2) {
+    final static int[] removeAchievementFlags(int param0, int[] param1, int[] param2) {
         int var4 = 0;
         int[] var3 = null;
         RuntimeException var3_ref = null;
@@ -457,10 +457,10 @@ final class BufferedRandomAccessFile {
 
     final static void a(int param0, boolean param1) {
         if (param0 == 0) {
-          PrintMineValueAction.a(false, MineMenuPageSwitch.field_b, 2, 1, true, 2);
+          PrintMineValueAction.switchMidiTrack(false, MineMenuPageSwitch.field_b, 2, 1, true, 2);
         }
         if (1 == param0) {
-          PrintMineValueAction.a(false, PlaceBouldersEditorTool.field_a, 2, 1, true, 2);
+          PrintMineValueAction.switchMidiTrack(false, PlaceBouldersEditorTool.field_a, 2, 1, true, 2);
         }
         if (param1) {
           BufferedRandomAccessFile.a(7, false);

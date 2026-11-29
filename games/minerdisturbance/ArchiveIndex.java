@@ -518,7 +518,7 @@ final class ArchiveIndex {
           }
           for (var1_int = 0; var1_int < 35; var1_int++) {
             if (MineHintHistory.field_b[var1_int][AchievementPopupEntry.field_o] &&
-              d.hasSeenMineHint(var1_int, AchievementPopupEntry.field_o, (byte) 68)) {
+              HintAndKeyboardSupport.hasSeenMineHint(var1_int, AchievementPopupEntry.field_o, (byte) 68)) {
               return false;
             }
           }
@@ -541,7 +541,7 @@ final class ArchiveIndex {
         return stackIn_6_0;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean armReconnectDelayAndCheckLoadingStage(byte param0) {
         RichTextWidget.field_M = true;
         if (param0 > -125) {
           return true;

@@ -90,7 +90,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(82, "error_js5io");
                 if (var2 != null) {
-                  kc.field_e = FullscreenStatusDialog.decodeCp1252Bytes(var2, -123);
+                  AccountConnectionResources.field_e = FullscreenStatusDialog.decodeCp1252Bytes(var2, -123);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(55, "error_js5connect_full");
                 if (null != var2) {
@@ -106,7 +106,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(90, "create_unable");
                 if (var2 != null) {
-                  d.field_a = FullscreenStatusDialog.decodeCp1252Bytes(var2, -126);
+                  HintAndKeyboardSupport.field_a = FullscreenStatusDialog.decodeCp1252Bytes(var2, -126);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(82, "create_ineligible");
                 if (var2 != null) {
@@ -1034,7 +1034,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(57, "cancel");
                 if (null != var2) {
-                  u.field_b = FullscreenStatusDialog.decodeCp1252Bytes(var2, param0 ^ 9294);
+                  LoadingTextAndAccountLabels.field_b = FullscreenStatusDialog.decodeCp1252Bytes(var2, param0 ^ 9294);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(30, "pleaselogintoplay");
                 if (var2 != null) {
@@ -1120,7 +1120,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-104, "logging_in");
                 if (var2 != null) {
-                  rf.field_a = FullscreenStatusDialog.decodeCp1252Bytes(var2, 14);
+                  LoginAndMineState.field_a = FullscreenStatusDialog.decodeCp1252Bytes(var2, 14);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(39, "reconnect");
                 if (null != var2) {
@@ -1420,7 +1420,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-106, "create_createanaccount");
                 if (var2 != null) {
-                  u.field_a = FullscreenStatusDialog.decodeCp1252Bytes(var2, param0 ^ 9229);
+                  LoadingTextAndAccountLabels.field_a = FullscreenStatusDialog.decodeCp1252Bytes(var2, param0 ^ 9229);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(86, "create_username");
                 if (null != var2) {
@@ -1480,7 +1480,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(60, "create_more_suggestions");
                 if (null != var2) {
-                  gl.field_t = FullscreenStatusDialog.decodeCp1252Bytes(var2, param0 ^ -9299);
+                  ReflectionCheckRequest.field_t = FullscreenStatusDialog.decodeCp1252Bytes(var2, param0 ^ -9299);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-126, "create_select_alternative");
                 if (null != var2) {
@@ -1572,7 +1572,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-116, "create_email_confirm_tooltip");
                 if (var2 != null) {
-                  lg.field_b = FullscreenStatusDialog.decodeCp1252Bytes(var2, 14);
+                  GameTextResources.field_b = FullscreenStatusDialog.decodeCp1252Bytes(var2, 14);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-117, "create_age_tooltip");
                 if (null != var2) {
@@ -1612,7 +1612,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(38, "create_username_available");
                 if (var2 != null) {
-                  lg.field_a = FullscreenStatusDialog.decodeCp1252Bytes(var2, 50);
+                  GameTextResources.field_a = FullscreenStatusDialog.decodeCp1252Bytes(var2, 50);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(116, "create_alert_namelength");
                 if (var2 != null) {
@@ -1692,7 +1692,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(104, "create_account_success");
                 if (var2 != null) {
-                  he.field_d = FullscreenStatusDialog.decodeCp1252Bytes(var2, 53);
+                  AccountStatusText.field_d = FullscreenStatusDialog.decodeCp1252Bytes(var2, 53);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(param0 - 9387, "invalid_name");
                 if (var2 != null) {
@@ -1843,7 +1843,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(84, "loading_fonts");
                 if (var2 != null) {
-                  mb.field_a = FullscreenStatusDialog.decodeCp1252Bytes(var2, param0 ^ -9300);
+                  AccountDialogHostState.field_a = FullscreenStatusDialog.decodeCp1252Bytes(var2, param0 ^ -9300);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(18, "loading_soundeffects");
                 if (null != var2) {
@@ -2055,7 +2055,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-108, "ok");
                 if (var2 != null) {
-                  he.field_c = FullscreenStatusDialog.decodeCp1252Bytes(var2, 20);
+                  AccountStatusText.field_c = FullscreenStatusDialog.decodeCp1252Bytes(var2, 20);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(89, "on");
                 if (var2 != null) {
@@ -2553,7 +2553,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(param0 ^ 9269, "keychar_the_character_under_questionmark");
                 if (var2 != null) {
-                  mb.decodeCp1252Byte(false, var2[0]);
+                  AccountDialogHostState.decodeCp1252Byte(false, var2[0]);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(113, "rating_noratings");
                 if (var2 != null) {

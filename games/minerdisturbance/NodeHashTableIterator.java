@@ -69,8 +69,8 @@ final class NodeHashTableIterator implements Iterator {
           if (param0 != -6129) {
             return;
           }
-          if (null != km.field_a) {
-            if (km.field_a.isMidiReady((byte) -114)) {
+          if (null != MineMusicAndScoreState.field_a) {
+            if (MineMusicAndScoreState.field_a.isMidiReady((byte) -114)) {
               return;
             }
             ActiveDialogState.field_b = null;
@@ -135,7 +135,7 @@ final class NodeHashTableIterator implements Iterator {
           return;
         }
         try {
-          DirectByteStorage.showLoginProgressDialog(false, rf.field_a, 0);
+          DirectByteStorage.showLoginProgressDialog(false, LoginAndMineState.field_a, 0);
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "gb.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

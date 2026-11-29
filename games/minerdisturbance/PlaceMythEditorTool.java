@@ -48,11 +48,11 @@ final class PlaceMythEditorTool implements MineEditorAction {
           Object var10 = null;
           ObjectInputStream var11 = null;
           int var12 = 0;
-          gl var13 = null;
+          ReflectionCheckRequest var13 = null;
           java.lang.reflect.Field var15 = null;
           Object var16 = null;
           java.lang.reflect.Field var16_ref = null;
-          gl var17 = null;
+          ReflectionCheckRequest var17 = null;
           Object var18 = null;
           java.lang.reflect.Field var19 = null;
           Object var20 = null;
@@ -68,7 +68,7 @@ final class PlaceMythEditorTool implements MineEditorAction {
           var22 = null;
           var12 = MinerDisturbance.field_ab;
           try {
-            var13 = (gl) (StatefulWidgetRenderer.field_t.beginForward(105));
+            var13 = (ReflectionCheckRequest) (StatefulWidgetRenderer.field_t.beginForward(105));
             var17 = var13;
             if (param0 != 119) {
               field_e = (Sprite[]) null;
@@ -286,7 +286,7 @@ final class PlaceMythEditorTool implements MineEditorAction {
           if (!Bzip2State.decodeSpriteSheetFromArchive(param3, 258, param1, param2)) {
             return null;
           }
-          stackIn_6_0 = lg.buildDecodedSpriteBitmapFont(param4.getFile(false, param1, param3), param0 - 6623);
+          stackIn_6_0 = GameTextResources.buildDecodedSpriteBitmapFont(param4.getFile(false, param1, param3), param0 - 6623);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -55,7 +55,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               this.field_N[var6].setBounds(15, -52, 0, 80, 20 + var6 * 16);
               this.addChild(-1, this.field_N[var6]);
             }
-            this.field_N[var3_int] = new InteractiveWidget(gl.field_t, (WidgetEventListener) (this));
+            this.field_N[var3_int] = new InteractiveWidget(ReflectionCheckRequest.field_t, (WidgetEventListener) (this));
             this.field_N[var3_int].field_A = (WidgetRenderer) ((Object) var4);
             this.field_N[var3_int].setBounds(15, -112, 0, 100, 16 * (var3_int + 1) + 20);
             this.addChild(-1, this.field_N[var3_int]);

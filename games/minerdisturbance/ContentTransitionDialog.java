@@ -17,7 +17,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     static int field_ab;
     private AlphaWidgetContainer field_bb;
 
-    final static void a(java.applet.Applet param0, int param1, String param2) {
+    final static void openAppletRelativePage(java.applet.Applet param0, int param1, String param2) {
         try {
           java.net.URL var3 = null;
           Exception var3_ref = null;

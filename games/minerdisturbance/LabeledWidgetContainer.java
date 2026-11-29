@@ -37,7 +37,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         return var3;
     }
 
-    final static int c(byte param0) {
+    final static int countSeenMineHints(byte param0) {
         int var5 = 0;
         int var1_int = 0;
         int var2 = 0;
@@ -62,14 +62,14 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             scanLoop1: while (true) {
               if (var4 < 2) {
                 if (MineHintHistory.field_b[var2][var4]) {
-                  if (d.hasSeenMineHint(var2, var4, (byte) 68)) {
+                  if (HintAndKeyboardSupport.hasSeenMineHint(var2, var4, (byte) 68)) {
                     var3 = 1;
                     break scanLoop1;
                   }
                   if (CrossfadingMidiPcmStream.field_s[var2]) {
                     for (var5 = 0; var5 < 2; var5++) {
                       if (~var5 != ~var4 &&
-                        d.hasSeenMineHint(var2, var5, (byte) 68)) {
+                        HintAndKeyboardSupport.hasSeenMineHint(var2, var5, (byte) 68)) {
                         var3 = 1;
                         break;
                       }
@@ -159,7 +159,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void loadMineSoundEffects(ResourceArchive param0, int param1) {
         PcmResampler var4 = null;
         PcmResampler var5 = null;
         try {

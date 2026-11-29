@@ -18,8 +18,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             QuickChatPhraseRepository.field_b = 0;
             var2_int = param0.getKeyCode();
             if (0 <= var2_int &&
-              d.field_d.length > var2_int) {
-              var2_int = d.field_d[var2_int] & -129;
+              HintAndKeyboardSupport.field_d.length > var2_int) {
+              var2_int = HintAndKeyboardSupport.field_d[var2_int] & -129;
             } else {
               var2_int = -1;
             }
@@ -48,7 +48,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingSavedDataPackets(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         SavedDataWriteRequest var4 = null;
@@ -62,7 +62,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             var4 = (SavedDataWriteRequest) (DecodedSpriteFrames.field_a.nextForward((byte) 56));
           }
           if (param0 != 85) {
-            KeyboardInputHandler.a(-40, 0);
+            KeyboardInputHandler.resendPendingSavedDataPackets(-40, 0);
           }
           var2 = MineHintAndSpriteState.field_b.beginForward(param0 - 8);
           while (var2 != null) {
@@ -136,8 +136,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           QuickChatPhraseRepository.field_b = 0;
           var2_int = param0.getKeyCode();
           if (var2_int >= 0 &&
-            d.field_d.length > var2_int) {
-            var2_int = d.field_d[var2_int];
+            HintAndKeyboardSupport.field_d.length > var2_int) {
+            var2_int = HintAndKeyboardSupport.field_d[var2_int];
             if ((128 & var2_int) != 0) {
               var2_int = -1;
             }

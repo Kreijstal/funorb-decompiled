@@ -42,7 +42,7 @@ final class IntrusiveNodeHashTable {
         return null;
     }
 
-    final static void a(int param0, String param1) {
+    final static void updateTooltipState(int param0, String param1) {
         int stackIn_20_0 = 0;
         RuntimeException stackIn_43_0 = null;
         StringBuilder stackIn_43_1 = null;
@@ -140,7 +140,7 @@ final class IntrusiveNodeHashTable {
         int var2Lifetime1;
         var3 = MinerDisturbance.field_ab;
         AlternateEncodedNameLoginCredentials.field_m = 0;
-        mb.field_c = null;
+        AccountDialogHostState.field_c = null;
         if (param1 >= -44) {
           field_f = 31;
           ArchiveRequest.field_B = null;

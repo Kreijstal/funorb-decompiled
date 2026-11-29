@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class WidgetStyleProperties extends ja {
+class WidgetStyleProperties extends MineHintTimingNode {
     private int field_A;
     private Sprite[] field_gb;
     private boolean field_G;
@@ -190,9 +190,9 @@ class WidgetStyleProperties extends ja {
           if (LoginMethodPreference.field_h != null) {
             LoginMethodPreference.field_h.closeDialog(2121792);
           }
-          var1 = LoginCredentials.c(105);
+          var1 = LoginCredentials.getAccountIdentifierWithFallback(105);
           MidiPcmStream.field_D = new LoginPanel(var1, (String) null, param0, false, false);
-          mb.field_b.showDialog(1, ActiveDialogState.field_a);
+          AccountDialogHostState.field_b.showDialog(1, ActiveDialogState.field_a);
           ActiveDialogState.field_a.replaceContent((byte) -127, (UiWidget) (MidiPcmStream.field_D));
           ActiveDialogState.field_a.finishResize(24619);
           return;

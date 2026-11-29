@@ -130,7 +130,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           if (var2 == 0) {
             if (MineEditorShortcut.field_o == null) {
               MineEditorShortcut.field_o = new SecondaryNodeHashTable(128);
-              wd.field_c = 0;
+              SpriteAndAccountValidationState.field_c = 0;
             }
             stackIn_12_0 = (var1.readUnsignedByte((byte) -54) != 1) ? 0 : 1;
             var3_int = stackIn_12_0;
@@ -153,8 +153,8 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             if (null == var5_ref) {
               var5_ref = new ContactListEntry();
               MineEditorShortcut.field_o.put((long)var7_ref.hashCode(), true, var5_ref);
-              fieldTemp$1 = wd.field_c;
-              wd.field_c = wd.field_c + 1;
+              fieldTemp$1 = SpriteAndAccountValidationState.field_c;
+              SpriteAndAccountValidationState.field_c = SpriteAndAccountValidationState.field_c + 1;
               var5_ref.field_tb = fieldTemp$1;
               SecondaryNodeHashTable.field_c.addLast((byte) -93, var5_ref);
             }
@@ -199,9 +199,9 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           }
           var4_ref_StringLifetime1 = var1.readString(false);
           var5 = var1.readString(false);
-          var6 = nd.findSecondaryContactByName(1, var4_ref_StringLifetime1);
+          var6 = HighscoreAndContactSupport.findSecondaryContactByName(1, var4_ref_StringLifetime1);
           if (var6 == null) {
-            var6 = nd.findSecondaryContactByName(1, var5);
+            var6 = HighscoreAndContactSupport.findSecondaryContactByName(1, var5);
             if (null != var6) {
               ClientConnectionState.field_a.put((long)LoginPanel.normalizeAccountName(-95, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), true, var6);
             }
@@ -232,7 +232,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
               stackIn_63_2 = -73;
               decompiledFrameRemainder0 = (var8 == 0);
               if ((decompiledFrameRemainder0) &&
-                (DiskArchiveRequest.a(stackIn_63_0, stackIn_63_1, stackIn_63_2))) {
+                (DiskArchiveRequest.sortsAfterContact(stackIn_63_0, stackIn_63_1, stackIn_63_2))) {
                 var7 = (ContactListEntry) (ContactListEntry.field_qb.nextForward((byte) 56));
                 continue;
               }

@@ -65,19 +65,19 @@ final class PcmOutputWorker implements Runnable {
             OutgoingGamePacketState.field_c.position = 0;
             if (param5 != null) {
               var9 = 0;
-              rf.field_c.position = 0;
+              LoginAndMineState.field_c.position = 0;
               if (param2) {
                 var9 = var9 | 1;
               }
-              rf.field_c.writeInt((byte) 106, ClientSocketRequestState.field_a.nextInt());
-              rf.field_c.writeInt((byte) 96, ClientSocketRequestState.field_a.nextInt());
-              rf.field_c.writePrefixedString(8, var14);
-              rf.field_c.writePrefixedString(8, var8);
+              LoginAndMineState.field_c.writeInt((byte) 106, ClientSocketRequestState.field_a.nextInt());
+              LoginAndMineState.field_c.writeInt((byte) 96, ClientSocketRequestState.field_a.nextInt());
+              LoginAndMineState.field_c.writePrefixedString(8, var14);
+              LoginAndMineState.field_c.writePrefixedString(8, var8);
               var15 = (CharSequence) ((Object) param5);
-              rf.field_c.writePrefixedString(8, PlaceEffluviumOreEditorTool.a(732, var15));
-              rf.field_c.writeShort((byte) 123, param3);
-              rf.field_c.writeByte(param0, 25564);
-              rf.field_c.writeByte(var9, 25564);
+              LoginAndMineState.field_c.writePrefixedString(8, PlaceEffluviumOreEditorTool.a(732, var15));
+              LoginAndMineState.field_c.writeShort((byte) 123, param3);
+              LoginAndMineState.field_c.writeByte(param0, 25564);
+              LoginAndMineState.field_c.writeByte(var9, 25564);
               OutgoingGamePacketState.field_c.writeByte(18, 25564);
               OutgoingGamePacketState.field_c.position = OutgoingGamePacketState.field_c.position + 2;
               var10 = OutgoingGamePacketState.field_c.position;
@@ -86,13 +86,13 @@ final class PcmOutputWorker implements Runnable {
                 var11_ref_String = "";
               }
               OutgoingGamePacketState.field_c.writeString(23446, var11_ref_String);
-              MatchingFieldValidator.a(kc.field_b, -121, rf.field_c, ph.field_g, OutgoingGamePacketState.field_c);
+              MatchingFieldValidator.a(AccountConnectionResources.field_b, -121, LoginAndMineState.field_c, TitleMusicAndTextSupport.field_g, OutgoingGamePacketState.field_c);
               OutgoingGamePacketState.field_c.backpatchShortLength(-var10 + OutgoingGamePacketState.field_c.position, -506270856);
             } else {
-              rf.field_c.position = 0;
-              rf.field_c.writeInt((byte) 124, ClientSocketRequestState.field_a.nextInt());
-              rf.field_c.writeInt((byte) 127, ClientSocketRequestState.field_a.nextInt());
-              stackIn_12_0 = rf.field_c;
+              LoginAndMineState.field_c.position = 0;
+              LoginAndMineState.field_c.writeInt((byte) 124, ClientSocketRequestState.field_a.nextInt());
+              LoginAndMineState.field_c.writeInt((byte) 127, ClientSocketRequestState.field_a.nextInt());
+              stackIn_12_0 = LoginAndMineState.field_c;
               stackIn_12_1 = 8;
               if (!param6.shouldSubmitText((byte) 112)) {
                 stackIn_13_2 = "";
@@ -100,7 +100,7 @@ final class PcmOutputWorker implements Runnable {
                 stackIn_13_2 = var14;
               }
               ((PacketBuffer) (Object) stackIn_12_0).writePrefixedString(stackIn_12_1, stackIn_13_2);
-              stackIn_15_0 = rf.field_c;
+              stackIn_15_0 = LoginAndMineState.field_c;
               stackIn_15_1 = 8;
               if (param4.shouldSubmitText((byte) 88)) {
                 stackIn_16_2 = var8;
@@ -111,7 +111,7 @@ final class PcmOutputWorker implements Runnable {
               OutgoingGamePacketState.field_c.writeByte(16, 25564);
               OutgoingGamePacketState.field_c.position = OutgoingGamePacketState.field_c.position + 1;
               var9 = OutgoingGamePacketState.field_c.position;
-              MatchingFieldValidator.a(kc.field_b, -127, rf.field_c, ph.field_g, OutgoingGamePacketState.field_c);
+              MatchingFieldValidator.a(AccountConnectionResources.field_b, -127, LoginAndMineState.field_c, TitleMusicAndTextSupport.field_g, OutgoingGamePacketState.field_c);
               OutgoingGamePacketState.field_c.backpatchByteLength(-1, OutgoingGamePacketState.field_c.position - var9);
             }
             ArchiveSourceManager.flushOutgoingPackets((byte) -114, -1);
@@ -128,7 +128,7 @@ final class PcmOutputWorker implements Runnable {
             } else {
               if (248 == var9Lifetime1) {
                 SoundCache.setAppletStartupMarker((byte) -125, RichTextLayout.getActiveApplet(-99));
-                TextLayout.field_g = d.field_a;
+                TextLayout.field_g = HintAndKeyboardSupport.field_a;
                 ClientConnectionSupport.closeGameConnection(-98);
                 FrameTimer.field_c = false;
                 stackIn_35_0 = var9Lifetime1;

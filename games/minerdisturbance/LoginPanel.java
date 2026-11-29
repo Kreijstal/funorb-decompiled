@@ -163,7 +163,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
             this.field_Q = new InteractiveWidget(stackIn_19_3, (WidgetEventListener) null);
             if (this.field_K) {
-              this.field_J = new InteractiveWidget(u.field_a, (WidgetEventListener) (this));
+              this.field_J = new InteractiveWidget(LoadingTextAndAccountLabels.field_a, (WidgetEventListener) (this));
             }
           } else {
             this.field_S = new InteractiveWidget(SavedDataReadRequest.field_s, (WidgetEventListener) null);
@@ -326,7 +326,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     }
 
     final static void requestFullscreenFromMenu(int param0) {
-        PlaceMythEditorTool.requestFullscreenAndShowStatus(u.getTicksSinceMouseInput(-4440) < LabeledCheckboxRenderer.getKeyboardTickCount(45) ? true : false, (byte) -119);
+        PlaceMythEditorTool.requestFullscreenAndShowStatus(LoadingTextAndAccountLabels.getTicksSinceMouseInput(-4440) < LabeledCheckboxRenderer.getKeyboardTickCount(45) ? true : false, (byte) -119);
         if (param0 > -59) {
           field_I = 80;
         }

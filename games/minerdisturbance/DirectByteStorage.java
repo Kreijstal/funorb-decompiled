@@ -27,12 +27,12 @@ final class DirectByteStorage extends ByteStorage {
     final static void showLoginProgressDialog(boolean param0, String param1, int param2) {
         ClearFluidEditorTool.field_b = true;
         StrongCacheValueEntry.field_F = param0 ? true : false;
-        LoginMethodPreference.field_h = new ProgressMessageDialog(mb.field_b, Bzip2State.field_g, param1, MusicPatchPcmStream.field_B, StrongCacheValueEntry.field_F);
+        LoginMethodPreference.field_h = new ProgressMessageDialog(AccountDialogHostState.field_b, Bzip2State.field_g, param1, MusicPatchPcmStream.field_B, StrongCacheValueEntry.field_F);
         if (param2 != 0) {
           return;
         }
         try {
-          mb.field_b.showDialog(1, LoginMethodPreference.field_h);
+          AccountDialogHostState.field_b.showDialog(1, LoginMethodPreference.field_h);
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "t.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

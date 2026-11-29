@@ -35,7 +35,7 @@ final class ClearFluidEditorTool implements MineEditorAction {
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = SavedDataReadRequest.field_p[MineResultsProcessor.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new Sprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[var2], EmailLoginCredentials.field_e[var2], SpriteDecodeWidths.field_b[var2], MusicPatchEnvelope.field_e[var2], var5);
+          var1[var2] = new Sprite(AccountTextInput.field_c, SpriteAndAccountValidationState.field_a, QuickChatParameterType.field_d[var2], EmailLoginCredentials.field_e[var2], SpriteDecodeWidths.field_b[var2], MusicPatchEnvelope.field_e[var2], var5);
         }
         if (param0 > -27) {
           ClearFluidEditorTool.buildDecodedRgbSpriteFrames(-122);

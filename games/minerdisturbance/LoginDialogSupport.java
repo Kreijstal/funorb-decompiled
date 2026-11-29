@@ -109,14 +109,14 @@ final class LoginDialogSupport {
 
     final static void openLoginPanelDialog(int param0, boolean param1, String param2, boolean param3) {
         try {
-          DiskArchiveRequest.h(param0 ^ -19932);
-          mb.field_b.closeAllDialogs(21974);
+          DiskArchiveRequest.resetAccountFlowState(param0 ^ -19932);
+          AccountDialogHostState.field_b.closeAllDialogs(21974);
           if (param0 != 19931) {
             field_a = (IntrusiveDeque) null;
           }
           MidiPcmStream.field_D = new LoginPanel(ViewportSizingController.field_a, (String) null, MusicPatchPcmStream.field_B, param1, param3);
-          ActiveDialogState.field_a = new StandardContentDialog(mb.field_b, MidiPcmStream.field_D);
-          mb.field_b.showDialog(1, ActiveDialogState.field_a);
+          ActiveDialogState.field_a = new StandardContentDialog(AccountDialogHostState.field_b, MidiPcmStream.field_D);
+          AccountDialogHostState.field_b.showDialog(1, ActiveDialogState.field_a);
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "bb.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

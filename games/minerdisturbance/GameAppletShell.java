@@ -224,7 +224,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.applet.AppletContext stackIn_14_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (nd.field_f != null) {
+          if (HighscoreAndContactSupport.field_f != null) {
             stackIn_4_0 = null;
             return (java.applet.AppletContext) (stackIn_4_0);
           }
@@ -357,7 +357,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                mb.recordMaximumHeapMegabytes((byte) -71);
+                AccountDialogHostState.recordMaximumHeapMegabytes((byte) -71);
                 this.recreateGameCanvas(-10);
                 ResourceArchive.field_e = CanvasSupport.createComponentRasterBuffer((byte) -98, RasterTargetSnapshot.field_x, (java.awt.Component) ((Object) GameCanvasState.field_c), MineMenuPage.field_a);
                 this.initializeClient(47);
@@ -450,7 +450,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             }
           }
           this.clearClientResources(1);
-          if (nd.field_f != null) {
+          if (HighscoreAndContactSupport.field_f != null) {
             try {
               System.exit(0);
             } catch (java.lang.Throwable decompiledCaughtParameter3) {
@@ -509,7 +509,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (var4 != 0L &&
             var2_long > var4) {
             var6_int = (int)(-var4 + var2_long);
-            nd.field_b = ((var6_int >> 1) + 32000) / var6_int;
+            HighscoreAndContactSupport.field_b = ((var6_int >> 1) + 32000) / var6_int;
           }
           fieldTemp$1 = IntegerArrayQuery.field_p;
           IntegerArrayQuery.field_p = IntegerArrayQuery.field_p + 1;
@@ -518,14 +518,14 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             FullscreenStatusDialog.field_cb = true;
             GameCanvasState.field_c.setSize(RasterTargetSnapshot.field_x, MineMenuPage.field_a);
             GameCanvasState.field_c.setVisible(true);
-            boolean decompiledSharedTail0 = (null != nd.field_f &&
+            boolean decompiledSharedTail0 = (null != HighscoreAndContactSupport.field_f &&
               null == IndexedSpriteState.field_h);
             if (!decompiledSharedTail0) {
               GameCanvasState.field_c.setLocation(IntrusiveNodeHashTable.field_f, AccountNameAvailabilityValidator.field_j);
               decompiledSharedTail0 = (MinerDisturbance.field_ab != 0);
             }
             if (decompiledSharedTail0) {
-              var6 = nd.field_f.getInsets();
+              var6 = HighscoreAndContactSupport.field_f.getInsets();
               GameCanvasState.field_c.setLocation(var6.left + IntrusiveNodeHashTable.field_f, var6.top + AccountNameAvailabilityValidator.field_j);
             }
           }
@@ -571,7 +571,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.net.URL stackIn_12_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (nd.field_f != null) {
+          if (HighscoreAndContactSupport.field_f != null) {
             stackIn_2_0 = null;
             return (java.net.URL) (stackIn_2_0);
           }
@@ -633,21 +633,21 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             decompiledFrameRemainder0 = (var5 != 0);
           }
           if (decompiledFrameRemainder0) {
-            if (nd.field_f == null) {
+            if (HighscoreAndContactSupport.field_f == null) {
               if (null == HalfBlendTriangleRasterizer.field_b) {
                 var2 = PcmOutputWorker.field_h;
                 if (var5 != 0) {
                   var2 = HalfBlendTriangleRasterizer.field_b;
-                  var2 = nd.field_f;
+                  var2 = HighscoreAndContactSupport.field_f;
                 }
               } else {
                 var2 = HalfBlendTriangleRasterizer.field_b;
                 if (var5 != 0) {
-                  var2 = nd.field_f;
+                  var2 = HighscoreAndContactSupport.field_f;
                 }
               }
             } else {
-              var2 = nd.field_f;
+              var2 = HighscoreAndContactSupport.field_f;
             }
           }
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
@@ -656,8 +656,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           GameCanvasState.field_c.setSize(RasterTargetSnapshot.field_x, MineMenuPage.field_a);
           var3 = 9 / ((53 - param0) / 42);
           GameCanvasState.field_c.setVisible(true);
-          if (var2 == nd.field_f) {
-            var4 = nd.field_f.getInsets();
+          if (var2 == HighscoreAndContactSupport.field_f) {
+            var4 = HighscoreAndContactSupport.field_f.getInsets();
             GameCanvasState.field_c.setLocation(var4.left + IntrusiveNodeHashTable.field_f, var4.top + AccountNameAvailabilityValidator.field_j);
             if (var5 != 0) {
               GameCanvasState.field_c.setLocation(IntrusiveNodeHashTable.field_f, AccountNameAvailabilityValidator.field_j);
@@ -682,7 +682,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     public final java.net.URL getCodeBase() {
         RuntimeException var1;
-        if (nd.field_f != null) {
+        if (HighscoreAndContactSupport.field_f != null) {
           return null;
         }
         if (null != HalfBlendTriangleRasterizer.field_b &&
@@ -767,7 +767,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (nd.field_f != null) {
+          if (HighscoreAndContactSupport.field_f != null) {
             stackIn_2_0 = null;
             return (String) (stackIn_2_0);
           }

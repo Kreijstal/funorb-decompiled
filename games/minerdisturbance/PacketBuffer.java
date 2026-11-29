@@ -435,7 +435,7 @@ class PacketBuffer extends IntrusiveNode {
         } while (0 != this.payload[fieldTemp$0]);
         var3 = -var2 + (this.position - 1);
         if (var3 != 0) {
-          return ph.decodeCp1252String((byte) 34, var3, this.payload, var2);
+          return TitleMusicAndTextSupport.decodeCp1252String((byte) 34, var3, this.payload, var2);
         }
         return "";
     }
@@ -529,7 +529,7 @@ class PacketBuffer extends IntrusiveNode {
         } while (this.payload[fieldTemp$1] != 0);
         var4 = -var3 + (this.position - 1);
         if (~var4 != param0) {
-          return ph.decodeCp1252String((byte) 116, var4, this.payload, var3);
+          return TitleMusicAndTextSupport.decodeCp1252String((byte) 116, var4, this.payload, var3);
         }
         return "";
     }

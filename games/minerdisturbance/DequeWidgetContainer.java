@@ -331,7 +331,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void a(ChatHistoryEntry param0, byte param1) {
+    final static void appendUniqueChatMessage(ChatHistoryEntry param0, byte param1) {
         int var2_int = 0;
         ChatHistoryEntry var3 = null;
         int var4 = 0;
@@ -457,7 +457,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         this.field_G = new IntrusiveDeque();
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void clearAppletSession(int param0, java.applet.Applet param1) {
         if (param0 != 13569) {
           return;
         }

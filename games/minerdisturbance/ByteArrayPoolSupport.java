@@ -192,7 +192,7 @@ final class ByteArrayPoolSupport {
         return new byte[param1];
     }
 
-    final static byte[] b(int param0, String param1) {
+    final static byte[] readLocalizedGameTextResource(int param0, String param1) {
         RuntimeException var2 = null;
         String var3 = null;
         byte[] stackIn_3_0 = null;

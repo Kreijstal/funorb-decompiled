@@ -119,7 +119,7 @@ final class IntegerArrayQuery extends IntrusiveNode {
                 if (CheckboxWidgetRenderer.field_c < 0) {
                   PlaceWalrusEditorTool.field_d[0].draw(var12 - 16, -8 + var13);
                   if (CheckboxWidgetRenderer.field_c < 10) {
-                    PlaceWalrusEditorTool.field_d[ph.field_c / 4 % 5].draw(-16 + var12, -8 + var13);
+                    PlaceWalrusEditorTool.field_d[TitleMusicAndTextSupport.field_c / 4 % 5].draw(-16 + var12, -8 + var13);
                   }
                 }
                 var15 = var18;
@@ -133,7 +133,7 @@ final class IntegerArrayQuery extends IntrusiveNode {
                     PlaceWalrusEditorTool.field_d[CheckboxWidgetRenderer.field_c].draw(var12 - 16, -8 + var13);
                   }
                 } else {
-                  mb.field_d[4].draw(var12 - 1, -4 + var13);
+                  AccountDialogHostState.field_d[4].draw(var12 - 1, -4 + var13);
                 }
               }
               var14++;
@@ -244,7 +244,7 @@ final class IntegerArrayQuery extends IntrusiveNode {
                 }
                 if (var16 != 0 &&
                   var15 == 27) {
-                  var25_ref = DefaultTextStyle.substituteIndexedPlaceholders((byte) -75, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + LabeledWidgetContainer.c((byte) -50), "35"});
+                  var25_ref = DefaultTextStyle.substituteIndexedPlaceholders((byte) -75, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + LabeledWidgetContainer.countSeenMineHints((byte) -50), "35"});
                 }
                 if (var16 != 0 &&
                   var15 == 31) {
@@ -406,7 +406,7 @@ final class IntegerArrayQuery extends IntrusiveNode {
                 if (CheckboxWidgetRenderer.field_c < 0) {
                   PlaceWalrusEditorTool.field_d[0].draw(var12 - 16, -8 + var13);
                   if (CheckboxWidgetRenderer.field_c < 10) {
-                    PlaceWalrusEditorTool.field_d[ph.field_c / 4 % 5].draw(-16 + var12, -8 + var13);
+                    PlaceWalrusEditorTool.field_d[TitleMusicAndTextSupport.field_c / 4 % 5].draw(-16 + var12, -8 + var13);
                   }
                 }
                 var15 = var18;
@@ -420,7 +420,7 @@ final class IntegerArrayQuery extends IntrusiveNode {
                     PlaceWalrusEditorTool.field_d[CheckboxWidgetRenderer.field_c].draw(var12 - 16, -8 + var13);
                   }
                 } else {
-                  mb.field_d[4].draw(var12 - 1, -4 + var13);
+                  AccountDialogHostState.field_d[4].draw(var12 - 1, -4 + var13);
                 }
               }
               var14++;
@@ -531,7 +531,7 @@ final class IntegerArrayQuery extends IntrusiveNode {
                 }
                 if (var16 != 0 &&
                   var15 == 27) {
-                  var25_ref = DefaultTextStyle.substituteIndexedPlaceholders((byte) -75, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + LabeledWidgetContainer.c((byte) -50), "35"});
+                  var25_ref = DefaultTextStyle.substituteIndexedPlaceholders((byte) -75, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + LabeledWidgetContainer.countSeenMineHints((byte) -50), "35"});
                 }
                 if (var16 != 0 &&
                   var15 == 31) {

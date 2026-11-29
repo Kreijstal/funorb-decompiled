@@ -201,7 +201,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                   }
                   if ((decompiledFrameRemainder0) &&
                     (decompiledFrameCompleted0)) {
-                    ii.playSoundEffect(PlaceIronOreEditorTool.field_a[param1], false);
+                    ClientSoundAndShortcutSupport.playSoundEffect(PlaceIronOreEditorTool.field_a[param1], false);
                   }
                 }
               } else {

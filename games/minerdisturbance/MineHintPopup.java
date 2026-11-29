@@ -427,7 +427,7 @@ final class MineHintPopup extends IntrusiveNode {
         int var18Lifetime1;
         var28 = MinerDisturbance.field_ab;
         try {
-          if (!d.field_b) {
+          if (!HintAndKeyboardSupport.field_b) {
             return;
           }
           var2_int = MineAchievementMenu.field_d.field_I + (MineAchievementMenu.field_d.field_E - 2);

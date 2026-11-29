@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class el {
+final class MineMusicSelection {
     static boolean field_c;
     static String field_a;
     static String field_b;
@@ -11,13 +11,13 @@ final class el {
         if (DualLinkNode.field_s != ActiveDialogState.field_b &&
           GrowableIntArray.field_e != ActiveDialogState.field_b) {
           if (param1 != -5629) {
-            el.playMusicForMine(53, -55);
+            MineMusicSelection.playMusicForMine(53, -55);
           }
           if (param0 == 0) {
-            PrintMineValueAction.a(false, ClientTextAndRasterSupport.field_d, 2, param1 + 5630, true, 2);
+            PrintMineValueAction.switchMidiTrack(false, ClientTextAndRasterSupport.field_d, 2, param1 + 5630, true, 2);
           }
           if (param0 == 1) {
-            PrintMineValueAction.a(false, DefaultTextWidgetRenderer.field_p, 2, 1, true, 2);
+            PrintMineValueAction.switchMidiTrack(false, DefaultTextWidgetRenderer.field_p, 2, 1, true, 2);
           }
           return;
         }
@@ -33,7 +33,7 @@ final class el {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 != 2) {
-            el.playMusicForMine(115, 46);
+            MineMusicSelection.playMusicForMine(115, 46);
           }
           if (Bzip2State.decodeSpriteSheetFromArchive(param0, param3 + 256, param1, param2)) {
             stackIn_6_0 = CheckboxWidget.buildFirstDecodedRgbSprite(0);

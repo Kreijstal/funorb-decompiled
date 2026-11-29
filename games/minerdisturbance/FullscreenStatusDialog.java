@@ -162,7 +162,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -110 / ((-64 - param1) / 54);
-          stackIn_1_0 = ph.decodeCp1252String((byte) 41, param0.length, param0, 0);
+          stackIn_1_0 = TitleMusicAndTextSupport.decodeCp1252String((byte) 41, param0.length, param0, 0);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -180,7 +180,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
 
     final static void registerMineEditorShortcut(MineEditorAction param0, byte param1) {
         int var4 = 0;
-        int var2_int = ii.field_b.size((byte) 66);
+        int var2_int = ClientSoundAndShortcutSupport.field_b.size((byte) 66);
         int var3 = var2_int / 12;
         if (param1 != -115) {
           PacketBuffer var5 = (PacketBuffer) null;
@@ -191,7 +191,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
         try {
           var4 = var2_int + (1 - var3 * 12);
-          ii.field_b.addLast((byte) -105, new MineEditorShortcut(param0, var3, var4));
+          ClientSoundAndShortcutSupport.field_b.addLast((byte) -105, new MineEditorShortcut(param0, var3, var4));
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "bh.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

@@ -15,7 +15,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
     static int[] field_I;
     static ResourceArchive field_P;
 
-    final static int a(int param0) {
+    final static int pollAccountDialogInputResult(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -33,10 +33,10 @@ final class RadialSelectorWidget extends InteractiveWidget {
             stackIn_3_0 = 65;
             return stackIn_3_0;
           }
-          mb.field_b.processPointerInput(true, IntHashTable.field_d, TextLineMetrics.field_a, 0);
-          mb.field_b.advanceDialogs(param0 + 27655);
+          AccountDialogHostState.field_b.processPointerInput(true, IntHashTable.field_d, TextLineMetrics.field_a, 0);
+          AccountDialogHostState.field_b.advanceDialogs(param0 + 27655);
           while (PrintMineValueAction.pollKeyboardEvent((byte) 76)) {
-            mb.field_b.processKeyInput((byte) -65, DelimitedTextField.field_t, MeshMaterial.field_c);
+            AccountDialogHostState.field_b.processKeyInput((byte) -65, DelimitedTextField.field_t, MeshMaterial.field_c);
           }
           if (ArchiveLoadProgress.field_j != -1) {
             var1_int = ArchiveLoadProgress.field_j;
@@ -119,7 +119,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    final static void a(int[] param0, int param1, int param2, int param3, int param4) {
+    final static void blendHalfOpacityColorSpan(int[] param0, int param1, int param2, int param3, int param4) {
         int var8 = 0;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;

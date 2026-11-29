@@ -25,7 +25,7 @@ final class LabeledCheckboxRenderer implements WidgetRenderer {
     final static IndexedSprite buildFirstDecodedIndexedSprite(int param0) {
         IndexedSprite var1 = null;
         if (param0 > 76) {
-          var1 = new IndexedSprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[0], EmailLoginCredentials.field_e[0], SpriteDecodeWidths.field_b[0], MusicPatchEnvelope.field_e[0], ClientException.field_b[0], SavedDataReadRequest.field_p);
+          var1 = new IndexedSprite(AccountTextInput.field_c, SpriteAndAccountValidationState.field_a, QuickChatParameterType.field_d[0], EmailLoginCredentials.field_e[0], SpriteDecodeWidths.field_b[0], MusicPatchEnvelope.field_e[0], ClientException.field_b[0], SavedDataReadRequest.field_p);
           LoginCredentialKind.clearSpriteDecodeBuffers((byte) 24);
           return var1;
         }
@@ -98,7 +98,7 @@ final class LabeledCheckboxRenderer implements WidgetRenderer {
 
     final static void playMusicAtFullVolume(boolean param0, MusicTrack param1, int param2) {
         try {
-          ValidatedTextField.a(param1, param0, 256, false);
+          ValidatedTextField.changeMusicTrack(param1, param0, 256, false);
           if (param2 != 0) {
             field_b = (boolean[]) null;
           }

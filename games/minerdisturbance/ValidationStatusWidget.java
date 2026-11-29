@@ -204,17 +204,17 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12 = var21.field_A << 1;
           if (null == this.field_Q) {
             this.field_Q = new Sprite(var11, var12);
-            ArchiveProvider.a(this.field_Q, 126);
+            ArchiveProvider.pushSpriteRasterTarget(this.field_Q, 126);
           } else {
             if (this.field_Q.field_y < var11) {
               this.field_Q = new Sprite(var11, var12);
-              ArchiveProvider.a(this.field_Q, 126);
+              ArchiveProvider.pushSpriteRasterTarget(this.field_Q, 126);
             } else {
               if (this.field_Q.field_C < var12) {
                 this.field_Q = new Sprite(var11, var12);
-                ArchiveProvider.a(this.field_Q, 126);
+                ArchiveProvider.pushSpriteRasterTarget(this.field_Q, 126);
               } else {
-                ArchiveProvider.a(this.field_Q, 127);
+                ArchiveProvider.pushSpriteRasterTarget(this.field_Q, 127);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -254,17 +254,17 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime1 = var26.field_A << 1;
           if (null == this.field_Q) {
             this.field_Q = new Sprite(var11Lifetime1, var12Lifetime1);
-            ArchiveProvider.a(this.field_Q, 126);
+            ArchiveProvider.pushSpriteRasterTarget(this.field_Q, 126);
           } else {
             if (this.field_Q.field_y < var11Lifetime1) {
               this.field_Q = new Sprite(var11Lifetime1, var12Lifetime1);
-              ArchiveProvider.a(this.field_Q, 126);
+              ArchiveProvider.pushSpriteRasterTarget(this.field_Q, 126);
             } else {
               if (this.field_Q.field_C < var12Lifetime1) {
                 this.field_Q = new Sprite(var11Lifetime1, var12Lifetime1);
-                ArchiveProvider.a(this.field_Q, 126);
+                ArchiveProvider.pushSpriteRasterTarget(this.field_Q, 126);
               } else {
-                ArchiveProvider.a(this.field_Q, 127);
+                ArchiveProvider.pushSpriteRasterTarget(this.field_Q, 127);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -304,18 +304,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime2 = var31.field_A << 1;
           if (null == this.field_Q) {
             this.field_Q = new Sprite(var11Lifetime2, var12Lifetime2);
-            ArchiveProvider.a(this.field_Q, 126);
+            ArchiveProvider.pushSpriteRasterTarget(this.field_Q, 126);
           } else {
             if (this.field_Q.field_y < var11Lifetime2) {
               this.field_Q = new Sprite(var11Lifetime2, var12Lifetime2);
-              ArchiveProvider.a(this.field_Q, 126);
+              ArchiveProvider.pushSpriteRasterTarget(this.field_Q, 126);
             } else {
               if (this.field_Q.field_C >= var12Lifetime2) {
-                ArchiveProvider.a(this.field_Q, 127);
+                ArchiveProvider.pushSpriteRasterTarget(this.field_Q, 127);
                 SoftwareRasterizer.clearRaster();
               } else {
                 this.field_Q = new Sprite(var11Lifetime2, var12Lifetime2);
-                ArchiveProvider.a(this.field_Q, 126);
+                ArchiveProvider.pushSpriteRasterTarget(this.field_Q, 126);
               }
             }
           }
@@ -354,18 +354,18 @@ final class ValidationStatusWidget extends RichTextWidget {
         var12Lifetime3 = var36.field_A << 1;
         if (null == this.field_Q) {
           this.field_Q = new Sprite(var11Lifetime3, var12Lifetime3);
-          ArchiveProvider.a(this.field_Q, 126);
+          ArchiveProvider.pushSpriteRasterTarget(this.field_Q, 126);
         } else {
           if (this.field_Q.field_y < var11Lifetime3) {
             this.field_Q = new Sprite(var11Lifetime3, var12Lifetime3);
-            ArchiveProvider.a(this.field_Q, 126);
+            ArchiveProvider.pushSpriteRasterTarget(this.field_Q, 126);
           } else {
             if (this.field_Q.field_C >= var12Lifetime3) {
-              ArchiveProvider.a(this.field_Q, 127);
+              ArchiveProvider.pushSpriteRasterTarget(this.field_Q, 127);
               SoftwareRasterizer.clearRaster();
             } else {
               this.field_Q = new Sprite(var11Lifetime3, var12Lifetime3);
-              ArchiveProvider.a(this.field_Q, 126);
+              ArchiveProvider.pushSpriteRasterTarget(this.field_Q, 126);
             }
           }
         }

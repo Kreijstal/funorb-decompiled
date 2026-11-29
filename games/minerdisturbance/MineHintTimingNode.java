@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ja extends DualLinkNode {
+class MineHintTimingNode extends DualLinkNode {
     static int field_u;
     static byte[] field_v;
     private static String field_z;
@@ -13,7 +13,7 @@ class ja extends DualLinkNode {
         }
     }
 
-    ja() {
+    MineHintTimingNode() {
     }
 
     static {

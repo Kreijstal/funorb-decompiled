@@ -69,7 +69,7 @@ final class DelayedGamePacket extends IntrusiveNode {
             for (var6_int = 1; var6_int < var4; var6_int++) {
               MarkerSliderRenderer.field_b[var6_int] = var14.readString(false);
             }
-            PlaceIceEditorTool.a(var4, 11760, var5);
+            PlaceIceEditorTool.ensureRankingWorkspace(var4, 11760, var5);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               CsvAndClientPacketSupport.readPackedScoreRow((byte) -86, (PacketBuffer) (var14));
               if (var6_intLifetime1 != 0) {
@@ -150,7 +150,7 @@ final class DelayedGamePacket extends IntrusiveNode {
           }
           var4_int = param3.getGroupIdByName(-118, param2);
           var5 = param3.getFileIdByName(param0, var4_int, param1 ^ 29451);
-          stackIn_3_0 = el.loadFirstRgbSpriteById(var5, var4_int, param3, 2);
+          stackIn_3_0 = MineMusicSelection.loadFirstRgbSpriteById(var5, var4_int, param3, 2);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

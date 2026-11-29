@@ -217,7 +217,7 @@ final class MineDebrisParticle extends IntrusiveNode {
         this.field_q = param0;
         this.field_r = -param1 + param3 << 4;
         this.field_p = param1 << 4;
-        int var6 = ShowMinerAndLightAction.a(-1237818874, this.field_v * this.field_v + this.field_r * this.field_r >> 4);
+        int var6 = ShowMinerAndLightAction.approximateIntegerSquareRoot(-1237818874, this.field_v * this.field_v + this.field_r * this.field_r >> 4);
         this.field_r = (this.field_r << 3) / var6;
         this.field_v = -32;
     }

@@ -879,7 +879,7 @@ final class MineTile {
           }
         }
         MineTile.drawWormLayers(param0, param1, true);
-        nd.field_d.drawDebrisParticles((byte) -19);
+        HighscoreAndContactSupport.field_d.drawDebrisParticles((byte) -19);
         MineTile.drawTileLighting(param0, param1);
         MineTile.drawMinerLightingAndForeground(param0, param1, var3);
     }
@@ -1158,7 +1158,7 @@ final class MineTile {
             stackIn_16_0 = 0;
           }
           var9 = stackIn_16_0;
-          var10 = rf.a(13) ? 1 : 0;
+          var10 = LoginAndMineState.shouldUseBurningJetpackSprites(13) ? 1 : 0;
           if (var6 == 0) {
             if (var5 == 0) {
               var7 = MineHintAndSpriteState.field_a[-PlaceGoldOreEditorTool.field_c];
@@ -1849,22 +1849,22 @@ final class MineTile {
               var12Lifetime1 = var6 + 28;
               var13Lifetime1 = var7 - 1;
               var14Lifetime1 = var11Lifetime2 * 16 / -300;
-              var15Lifetime1 = kc.field_a.field_C;
+              var15Lifetime1 = AccountConnectionResources.field_a.field_C;
               var16 = var15Lifetime1 - var14Lifetime1;
-              kc.field_a.bindAsRenderTarget();
+              AccountConnectionResources.field_a.bindAsRenderTarget();
               SoftwareRasterizer.clearRaster();
-              SoftwareRasterizer.setClip(0, var14Lifetime1, kc.field_a.field_y, var15Lifetime1);
+              SoftwareRasterizer.setClip(0, var14Lifetime1, AccountConnectionResources.field_a.field_y, var15Lifetime1);
               SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 8, var15Lifetime1, 16722703, 1562103);
               SoftwareRasterizer.resetClip();
               if (var16 < var15Lifetime1 / 2 &&
                 MineAchievementMenu.field_b % 10 < 5) {
-                rf.field_d.drawGrayModulated(0, 0, 16711680);
+                LoginAndMineState.field_d.drawGrayModulated(0, 0, 16711680);
               } else {
-                rf.field_d.draw(0, 0);
+                LoginAndMineState.field_d.draw(0, 0);
               }
               ResourceArchive.field_e.setAsRasterTarget((byte) -45);
               SoftwareRasterizer.setClip(var12Lifetime1, var13Lifetime1, var12Lifetime1 + PlaceIceEditorTool.field_c.field_a, var13Lifetime1 + PlaceIceEditorTool.field_c.field_f);
-              kc.field_a.drawMasked(PlaceIceEditorTool.field_c, var12Lifetime1, var13Lifetime1);
+              AccountConnectionResources.field_a.drawMasked(PlaceIceEditorTool.field_c, var12Lifetime1, var13Lifetime1);
               SoftwareRasterizer.resetClip();
             }
           }
@@ -2077,7 +2077,7 @@ final class MineTile {
         PlaceSilverOreEditorTool.field_e = field_I;
         MineGridAndClientState.field_b = field_I;
         if (field_u != field_N[AchievementPopupEntry.field_o] &&
-          d.field_b &&
+          HintAndKeyboardSupport.field_b &&
           ValidatedTextField.field_V) {
           if (field_u > 1) {
             MineTile.spawnCreaturesForDepthBand(var1);
@@ -2816,7 +2816,7 @@ final class MineTile {
               field_I[var2][var0].field_b = false;
               field_I[var2][var0].field_S = false;
               field_I[var2][var0].field_U = -1;
-              nd.field_d.spawnDebrisBetweenPoints((var0 - 1) * 32, var2 * 32, false, var0 * 32, var2 * 32);
+              HighscoreAndContactSupport.field_d.spawnDebrisBetweenPoints((var0 - 1) * 32, var2 * 32, false, var0 * 32, var2 * 32);
               DelimitedTextField.field_r = DelimitedTextField.field_r + 10;
               ProgressMessageDialog.field_sb = ProgressMessageDialog.field_sb - 10;
               var1 = 1;
@@ -2925,61 +2925,61 @@ final class MineTile {
                     var5Lifetime2Lifetime1 = SavedDataWriteRequest.field_t - var2Lifetime2;
                     if (var4Lifetime2Lifetime1 * var4Lifetime2Lifetime1 + var5Lifetime2Lifetime1 * var5Lifetime2Lifetime1 < 40) {
                       if (!field_I[var3_intLifetime2][var2Lifetime2].field_a) {
-                        if (!ByteStorage.a(0, 11764) &&
+                        if (!ByteStorage.isMineHintShownOrSaved(0, 11764) &&
                           field_O.hasGasAtSubtile(-62, var3_intLifetime2 << 2, var2Lifetime2 << 2) &&
                           field_O.getGasTrailIntensity(-126, var2Lifetime2 << 2, var3_intLifetime2 << 2) > 50) {
                           MineHintAndSpriteState.queueMineHintIfEligible(true, 0, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                         }
                         if (AchievementPopupEntry.field_o == 1) {
-                          if (!ByteStorage.a(24, 11764)) {
+                          if (!ByteStorage.isMineHintShownOrSaved(24, 11764)) {
                             if (field_I[var3_intLifetime2][var2Lifetime2].field_A) {
                               if (MineTile.hasWaterAtTileOffset(var3_intLifetime2, var2Lifetime2, 1, 1)) {
                                 MineHintAndSpriteState.queueMineHintIfEligible(true, 24, var2Lifetime2 * 32, var3_intLifetime2 * 32);
-                                if (!ByteStorage.a(30, 11764) &&
+                                if (!ByteStorage.isMineHintShownOrSaved(30, 11764) &&
                                   field_O.hasOilInTile(var2Lifetime2, 2, var3_intLifetime2)) {
                                   MineHintAndSpriteState.queueMineHintIfEligible(true, 30, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                                 }
                               } else {
-                                if (!ByteStorage.a(30, 11764) &&
+                                if (!ByteStorage.isMineHintShownOrSaved(30, 11764) &&
                                   field_O.hasOilInTile(var2Lifetime2, 2, var3_intLifetime2)) {
                                   MineHintAndSpriteState.queueMineHintIfEligible(true, 30, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                                 }
                               }
                             } else {
-                              if (!ByteStorage.a(30, 11764) &&
+                              if (!ByteStorage.isMineHintShownOrSaved(30, 11764) &&
                                 field_O.hasOilInTile(var2Lifetime2, 2, var3_intLifetime2)) {
                                 MineHintAndSpriteState.queueMineHintIfEligible(true, 30, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                               }
                             }
                           } else {
-                            if (!ByteStorage.a(30, 11764) &&
+                            if (!ByteStorage.isMineHintShownOrSaved(30, 11764) &&
                               field_O.hasOilInTile(var2Lifetime2, 2, var3_intLifetime2)) {
                               MineHintAndSpriteState.queueMineHintIfEligible(true, 30, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                             }
                           }
-                          if (!ByteStorage.a(34, 11764) &&
+                          if (!ByteStorage.isMineHintShownOrSaved(34, 11764) &&
                             field_O.hasBurningOilInTile(var3_intLifetime2, var2Lifetime2, (byte) 76)) {
                             MineHintAndSpriteState.queueMineHintIfEligible(true, 34, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                           }
                         }
                       }
                       if (field_I[var3_intLifetime2][var2Lifetime2].field_U >= 0) {
-                        if (!ByteStorage.a(5, 11764)) {
+                        if (!ByteStorage.isMineHintShownOrSaved(5, 11764)) {
                           if (field_I[var3_intLifetime2][var2Lifetime2].field_b) {
                             MineHintAndSpriteState.queueMineHintIfEligible(true, 5, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                             if (field_I[var3_intLifetime2][var2Lifetime2].field_U < 3 &&
-                              ByteStorage.a(8, 11764)) {
+                              ByteStorage.isMineHintShownOrSaved(8, 11764)) {
                               MineHintAndSpriteState.queueMineHintIfEligible(true, 3, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                             }
                           } else {
                             if (field_I[var3_intLifetime2][var2Lifetime2].field_U < 3 &&
-                              ByteStorage.a(8, 11764)) {
+                              ByteStorage.isMineHintShownOrSaved(8, 11764)) {
                               MineHintAndSpriteState.queueMineHintIfEligible(true, 3, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                             }
                           }
                         } else {
                           if (field_I[var3_intLifetime2][var2Lifetime2].field_U < 3 &&
-                            ByteStorage.a(8, 11764)) {
+                            ByteStorage.isMineHintShownOrSaved(8, 11764)) {
                             MineHintAndSpriteState.queueMineHintIfEligible(true, 3, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                           }
                         }

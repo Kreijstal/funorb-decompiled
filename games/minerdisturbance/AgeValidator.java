@@ -9,7 +9,7 @@ final class AgeValidator extends TextFieldValidator {
 
     public static void clearCanvasAndAchievementReferences(int param0) {
         if (param0 != -27836) {
-          AgeValidator.g(-60);
+          AgeValidator.haveAllApplicableMineHintsBeenSeen(-60);
         }
         field_k = null;
         field_l = null;
@@ -65,7 +65,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean g(int param0) {
+    final static boolean haveAllApplicableMineHintsBeenSeen(int param0) {
         int var2 = 0;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -76,7 +76,7 @@ final class AgeValidator extends TextFieldValidator {
           var1_int = 17 / ((param0 - 60) / 57);
           for (var2 = 0; var2 < 35; var2++) {
             if (MineHintHistory.field_b[var2][AchievementPopupEntry.field_o] &&
-              !d.hasSeenMineHint(var2, AchievementPopupEntry.field_o, (byte) 68)) {
+              !HintAndKeyboardSupport.hasSeenMineHint(var2, AchievementPopupEntry.field_o, (byte) 68)) {
               return false;
             }
           }

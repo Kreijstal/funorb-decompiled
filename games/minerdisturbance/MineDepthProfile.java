@@ -52,7 +52,7 @@ final class MineDepthProfile {
         }
     }
 
-    final static void a(int param0) {
+    final static void resetArchiveNetworkReadOffsets(int param0) {
         if (param0 < -64) {
           CenterCameraOnMinerAction.field_c.field_o = 0;
           CenterCameraOnMinerAction.field_c.field_j = 0;

@@ -22,7 +22,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (null == LoadingProgressSupport.field_t) {
           LoadingProgressSupport.field_t = new Sprite(this.field_v, this.field_q);
-          ArchiveProvider.a(LoadingProgressSupport.field_t, 127);
+          ArchiveProvider.pushSpriteRasterTarget(LoadingProgressSupport.field_t, 127);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(21533, 0, 0);
           super.drawWidget(param0, -param1 - this.field_u, -param2 - this.field_t, param3);
@@ -32,7 +32,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (this.field_v > LoadingProgressSupport.field_t.field_y) {
           LoadingProgressSupport.field_t = new Sprite(this.field_v, this.field_q);
-          ArchiveProvider.a(LoadingProgressSupport.field_t, 127);
+          ArchiveProvider.pushSpriteRasterTarget(LoadingProgressSupport.field_t, 127);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(21533, 0, 0);
           super.drawWidget(param0, -param1 - this.field_u, -param2 - this.field_t, param3);
@@ -41,7 +41,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           return;
         }
         if (LoadingProgressSupport.field_t.field_C >= this.field_q) {
-          ArchiveProvider.a(LoadingProgressSupport.field_t, 127);
+          ArchiveProvider.pushSpriteRasterTarget(LoadingProgressSupport.field_t, 127);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(21533, 0, 0);
           super.drawWidget(param0, -param1 - this.field_u, -param2 - this.field_t, param3);
@@ -50,7 +50,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           return;
         }
         LoadingProgressSupport.field_t = new Sprite(this.field_v, this.field_q);
-        ArchiveProvider.a(LoadingProgressSupport.field_t, 127);
+        ArchiveProvider.pushSpriteRasterTarget(LoadingProgressSupport.field_t, 127);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(21533, 0, 0);
         super.drawWidget(param0, -param1 - this.field_u, -param2 - this.field_t, param3);
@@ -63,8 +63,8 @@ abstract class ModalDialog extends DequeWidgetContainer {
         if (25 == ClientSocketRequestState.field_e) {
           ClientSocketRequestState.field_e = 0;
         }
-        gl.field_u[ClientSocketRequestState.field_e] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[17], 100, EmailLoginCredentials.field_f);
-        TextLineMetrics.registerSoundEffectStream(1963987425, gl.field_u[ClientSocketRequestState.field_e]);
+        ReflectionCheckRequest.field_u[ClientSocketRequestState.field_e] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[17], 100, EmailLoginCredentials.field_f);
+        TextLineMetrics.registerSoundEffectStream(1963987425, ReflectionCheckRequest.field_u[ClientSocketRequestState.field_e]);
         IterableNodeHashTable.field_c[ClientSocketRequestState.field_e] = param0;
         if (param1 == 136989569) {
           return;
@@ -110,7 +110,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           if (var3 < 100) {
             var2 = 480 + (32 + (-var3 / 2 - 38));
             var4 = MineAchievementMenu.field_d.maxLineWidth(CipherPacketBuffer.field_A[var6.field_s], 640);
-            ArchiveIndex.drawNineSliceFrame(var2 - 10, 60, -var4 + 570, var4 + 60, (byte) 60, he.field_b);
+            ArchiveIndex.drawNineSliceFrame(var2 - 10, 60, -var4 + 570, var4 + 60, (byte) 60, AccountStatusText.field_b);
             MineMenuBackdrop.field_c[var6.field_s].drawQuarterSize(590, var2);
             MineAchievementMenu.field_d.drawRightAligned(CipherPacketBuffer.field_A[var6.field_s], 582, var2 + MineAchievementMenu.field_d.field_I, 1, -1);
             if (param0 >= -79) {
@@ -122,7 +122,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           if (var3 >= 250) {
             var2Lifetime1 = -123 - (-(var3 / 2) - 480) - 58;
             var4Lifetime1 = MineAchievementMenu.field_d.maxLineWidth(CipherPacketBuffer.field_A[var6.field_s], 640);
-            ArchiveIndex.drawNineSliceFrame(var2Lifetime1 - 10, 60, -var4Lifetime1 + 570, var4Lifetime1 + 60, (byte) 60, he.field_b);
+            ArchiveIndex.drawNineSliceFrame(var2Lifetime1 - 10, 60, -var4Lifetime1 + 570, var4Lifetime1 + 60, (byte) 60, AccountStatusText.field_b);
             MineMenuBackdrop.field_c[var6.field_s].drawQuarterSize(590, var2Lifetime1);
             MineAchievementMenu.field_d.drawRightAligned(CipherPacketBuffer.field_A[var6.field_s], 582, var2Lifetime1 + MineAchievementMenu.field_d.field_I, 1, -1);
             if (param0 >= -79) {
@@ -133,7 +133,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           }
           var2Lifetime2 = 424;
           var4Lifetime2 = MineAchievementMenu.field_d.maxLineWidth(CipherPacketBuffer.field_A[var6.field_s], 640);
-          ArchiveIndex.drawNineSliceFrame(var2Lifetime2 - 10, 60, -var4Lifetime2 + 570, var4Lifetime2 + 60, (byte) 60, he.field_b);
+          ArchiveIndex.drawNineSliceFrame(var2Lifetime2 - 10, 60, -var4Lifetime2 + 570, var4Lifetime2 + 60, (byte) 60, AccountStatusText.field_b);
           MineMenuBackdrop.field_c[var6.field_s].drawQuarterSize(590, var2Lifetime2);
           MineAchievementMenu.field_d.drawRightAligned(CipherPacketBuffer.field_A[var6.field_s], 582, var2Lifetime2 + MineAchievementMenu.field_d.field_I, 1, -1);
         }

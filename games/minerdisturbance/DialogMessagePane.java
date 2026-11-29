@@ -83,7 +83,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
 
     final static boolean a(byte param0) {
         int var1 = 99 / ((-61 - param0) / 56);
-        return LabeledWidgetContainer.c((byte) 111) == 35 ? true : false;
+        return LabeledWidgetContainer.countSeenMineHints((byte) 111) == 35 ? true : false;
     }
 
     final void drawWidget(byte param0, int param1, int param2, int param3) {
@@ -97,7 +97,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           return;
         }
         MarkerSliderRenderer.field_d = false;
-        el.field_c = false;
+        MineMusicSelection.field_c = false;
         PlaceEffluviumOreEditorTool.field_a = false;
     }
 

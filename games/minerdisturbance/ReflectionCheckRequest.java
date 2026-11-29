@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gl extends IntrusiveNode {
+final class ReflectionCheckRequest extends IntrusiveNode {
     static RawPcmStream[] field_u;
     int[] field_s;
     int field_n;
@@ -15,40 +15,40 @@ final class gl extends IntrusiveNode {
     PlatformTask[] field_q;
     static String[] field_x;
 
-    final static void a(int param0, int param1) {
+    final static void markMineHintShownDuringRun(int param0, int param1) {
         if (!ValidatedTextField.field_V) {
           if (param1 == 25) {
             return;
           }
-          gl.clearMineSoundAndTextReferences(-79);
+          ReflectionCheckRequest.clearMineSoundAndTextReferences(-79);
           return;
         }
         if (!BeveledFrameFactory.field_b) {
           if (param1 == 25) {
             return;
           }
-          gl.clearMineSoundAndTextReferences(-79);
+          ReflectionCheckRequest.clearMineSoundAndTextReferences(-79);
           return;
         }
         ValidatedTextField.field_X[param0] = true;
         if (param1 == 25) {
           return;
         }
-        gl.clearMineSoundAndTextReferences(-79);
+        ReflectionCheckRequest.clearMineSoundAndTextReferences(-79);
     }
 
     public static void clearMineSoundAndTextReferences(int param0) {
         field_u = null;
         field_x = null;
         if (param0 != -2869) {
-          gl.a(30, 98);
+          ReflectionCheckRequest.markMineHintShownDuringRun(30, 98);
           field_t = null;
           return;
         }
         field_t = null;
     }
 
-    gl() {
+    ReflectionCheckRequest() {
     }
 
     static {

@@ -48,18 +48,18 @@ final class DelimitedTextRecord extends IntrusiveNode {
               }
             }
             if (AlternateEncodedNameLoginCredentials.field_m == 2) {
-              mb.field_c = new BufferedSocket((java.net.Socket) (ArchiveRequest.field_B.result), ProgressDialog.field_fb);
+              AccountDialogHostState.field_c = new BufferedSocket((java.net.Socket) (ArchiveRequest.field_B.result), ProgressDialog.field_fb);
               var2 = new PacketBuffer(13);
-              ClearRockEditorTool.writeConnectionPreamble(IntHashTable.field_a, var2, ph.field_f, PlaceDiamondOreEditorTool.field_a, -91);
+              ClearRockEditorTool.writeConnectionPreamble(IntHashTable.field_a, var2, TitleMusicAndTextSupport.field_f, PlaceDiamondOreEditorTool.field_a, -91);
               var2.writeByte(15, 25564);
               var2.writeInt((byte) 120, MusicPatchPcmStream.field_y);
-              mb.field_c.queueWrite((byte) 104, var2.payload, 13, 0);
+              AccountDialogHostState.field_c.queueWrite((byte) 104, var2.payload, 13, 0);
               AlternateEncodedNameLoginCredentials.field_m = AlternateEncodedNameLoginCredentials.field_m + 1;
               PlaceSnowEditorTool.field_a = 30000L + MonotonicClientClock.correctedCurrentTimeMillis((byte) -54);
             }
             if (AlternateEncodedNameLoginCredentials.field_m == 3) {
-              if (mb.field_c.availableBytes(0) > 0) {
-                var1_int = mb.field_c.readSingleByte(false);
+              if (AccountDialogHostState.field_c.availableBytes(0) > 0) {
+                var1_int = AccountDialogHostState.field_c.readSingleByte(false);
                 if (var1_int != 0) {
                   stackIn_29_0 = IntrusiveNodeHashTable.a(var1_int, -118);
                   return stackIn_29_0;
@@ -76,10 +76,10 @@ final class DelimitedTextRecord extends IntrusiveNode {
               stackIn_35_0 = -1;
               return stackIn_35_0;
             }
-            CenterCameraOnMinerAction.field_c.attachSocket(mb.field_c, gl.field_o, 24458);
+            CenterCameraOnMinerAction.field_c.attachSocket(AccountDialogHostState.field_c, ReflectionCheckRequest.field_o, 24458);
             AlternateEncodedNameLoginCredentials.field_m = 0;
             ArchiveRequest.field_B = null;
-            mb.field_c = null;
+            AccountDialogHostState.field_c = null;
             stackIn_33_0 = 0;
             return stackIn_33_0;
           } catch (java.io.IOException decompiledCaughtParameter0) {

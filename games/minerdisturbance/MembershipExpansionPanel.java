@@ -79,7 +79,7 @@ final class MembershipExpansionPanel {
             return;
           }
           this.field_q = new Sprite(622, 47);
-          ArchiveProvider.a(this.field_q, 125);
+          ArchiveProvider.pushSpriteRasterTarget(this.field_q, 125);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 622, 47, 4540749, 65793);
           if (param0 > -69) {
             MembershipExpansionPanel.initializeExpansionMenuSelection(28, (byte) 95);
@@ -95,7 +95,7 @@ final class MembershipExpansionPanel {
           var11 = var13;
           var9 = var11;
           var5 = new Sprite(121, 122);
-          ArchiveProvider.a(var5, 127);
+          ArchiveProvider.pushSpriteRasterTarget(var5, 127);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, var5.field_y, var5.field_C / 2, 16180917, 16306250);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, var5.field_C / 2, var5.field_y, var5.field_C, 16306250, 15568919);
           var6 = MineDebrisParticle.field_s;
@@ -105,7 +105,7 @@ final class MembershipExpansionPanel {
           this.drawScaledGradientText((byte) 100, 0.699999988079071f, var5, var9, DualLinkNode.field_r, 12 + (-DualLinkNode.field_r.field_I + var5.field_C / 2), var5.field_y, ShowMinerAndLightAction.field_a[this.field_m], var5.field_C / 3, 0);
           PlaceEffluviumOreEditorTool.popRasterTarget(true);
           this.field_g = new Sprite(121, 122);
-          ArchiveProvider.a(this.field_g, 127);
+          ArchiveProvider.pushSpriteRasterTarget(this.field_g, 127);
           var5.drawRotated(this.field_g.field_y / 2, this.field_g.field_C / 2, -2048, 4096);
           PlaceEffluviumOreEditorTool.popRasterTarget(true);
           return;
@@ -445,11 +445,11 @@ final class MembershipExpansionPanel {
           var12 = (int)((float)param8 / param1);
           var14 = 84 % ((42 - param0) / 57);
           var13 = new Sprite(var11_int, var12);
-          ArchiveProvider.a(var13, 126);
+          ArchiveProvider.pushSpriteRasterTarget(var13, 126);
           param2.drawScaled((int)((float)(-param9) / param1), (int)((float)(-param5) / param1), (int)((float)param2.field_y / param1), (int)((float)param2.field_C / param1));
           this.drawVerticalGradientText(var11_int, param7, param4, (byte) 116, param3, 0, var12, 0);
           PlaceEffluviumOreEditorTool.popRasterTarget(true);
-          ArchiveProvider.a(param2, 127);
+          ArchiveProvider.pushSpriteRasterTarget(param2, 127);
           var13.drawScaledAveraged(param9, param5, param6, param8);
           PlaceEffluviumOreEditorTool.popRasterTarget(true);
           return;

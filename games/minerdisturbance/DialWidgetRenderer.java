@@ -152,7 +152,7 @@ final class DialWidgetRenderer implements WidgetRenderer {
             LoginMethodPreference.field_c = param13;
             PrintMineValueAction.field_b = param0;
             ResizableModalDialog.field_U = param7;
-            ii.field_a = param1;
+            ClientSoundAndShortcutSupport.field_a = param1;
             PlaceBonesEditorTool.field_e = param8;
             if (!param10) {
               return;

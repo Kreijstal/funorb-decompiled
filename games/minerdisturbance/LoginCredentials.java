@@ -7,7 +7,7 @@ abstract class LoginCredentials {
     static String field_d;
     static boolean field_c;
 
-    final static String c(int param0) {
+    final static String getAccountIdentifierWithFallback(int param0) {
         String var1 = "";
         if (MidiPcmStream.field_D != null) {
           var1 = MidiPcmStream.field_D.getAccountIdentifier((byte) 117);
@@ -53,7 +53,7 @@ abstract class LoginCredentials {
         return (AccountServiceResult) null;
     }
 
-    final static void a(byte param0) {
+    final static void readAndNormalizeAccountIdentifier(byte param0) {
         CheckboxWidget.field_J = IncomingGamePacketState.field_a.readString(false);
         CharSequence var2 = (CharSequence) ((Object) CheckboxWidget.field_J);
         ClientTextSupport.field_b = LoginPanel.normalizeAccountName(-95, var2);

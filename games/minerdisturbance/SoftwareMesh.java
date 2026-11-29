@@ -55,8 +55,8 @@ final class SoftwareMesh {
         this.field_t = false;
     }
 
-    final static void d(int param0) {
-        MatchingFieldValidator.a(MidiNoteMask.field_r, km.field_b, -115, true);
+    final static void startLoginWithRegistrationCredentials(int param0) {
+        MatchingFieldValidator.a(MidiNoteMask.field_r, MineMusicAndScoreState.field_b, -115, true);
         int var1 = 108 / ((param0 + 30) / 55);
         StrongCacheValueEntry.field_F = true;
     }
@@ -177,12 +177,12 @@ final class SoftwareMesh {
     }
 
     final static void showProgressDialog(int param0) {
-        mb.field_b.closeAllDialogs(21974);
+        AccountDialogHostState.field_b.closeAllDialogs(21974);
         if (AccountRequestState.field_e == null) {
-          AccountRequestState.field_e = new ProgressDialog(mb.field_b, ProxySocketConnector.field_i);
+          AccountRequestState.field_e = new ProgressDialog(AccountDialogHostState.field_b, ProxySocketConnector.field_i);
         }
         int var1 = 67 / ((-18 - param0) / 56);
-        mb.field_b.showDialog(1, AccountRequestState.field_e);
+        AccountDialogHostState.field_b.showDialog(1, AccountRequestState.field_e);
     }
 
     public static void clearStaticReferences(int param0) {

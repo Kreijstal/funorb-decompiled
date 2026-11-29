@@ -19,7 +19,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         return this.field_F;
     }
 
-    final static boolean a(ContactListEntry param0, ContactListEntry param1, int param2) {
+    final static boolean sortsAfterContact(ContactListEntry param0, ContactListEntry param1, int param2) {
         int var3_int = 0;
         int var4 = 0;
         ContactListEntry var5 = null;
@@ -35,7 +35,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           var3_int = param0.field_tb - param1.field_tb;
           if (param2 > -66) {
             var5 = (ContactListEntry) null;
-            DiskArchiveRequest.a((ContactListEntry) null, (ContactListEntry) null, 95);
+            DiskArchiveRequest.sortsAfterContact((ContactListEntry) null, (ContactListEntry) null, 95);
           }
           if (param0.field_nb == AccountRequestState.field_j) {
             var3_int -= 200;
@@ -72,7 +72,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static void h(int param0) {
+    final static void resetAccountFlowState(int param0) {
         MusicPatchPcmStream.field_B = false;
         ClearFluidEditorTool.field_b = false;
         AlphaWidgetContainer.a(param0, 3);
@@ -86,7 +86,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         }
         DiskCacheWorker.field_e = param4;
         CrossfadingMidiPcmStream.field_z = param0;
-        he.field_a = param1;
+        AccountStatusText.field_a = param1;
         RasterTargetSnapshot.field_u = param3;
     }
 

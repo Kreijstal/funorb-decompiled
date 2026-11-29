@@ -70,9 +70,9 @@ final class ContactListEntry extends WidgetStyleProperties {
           ArchiveLoadRequirement.field_f = new PcmStreamMixer();
           RankingQuery.field_p = param2 * 1000 / param7;
           GamePacketInput.field_b.setRootStream(ArchiveLoadRequirement.field_f);
-          km.field_a = param6;
-          km.field_a.setMasterVolume((byte) -127, NetworkArchiveRequest.field_J);
-          RankingQuery.field_o.setRootStream(km.field_a);
+          MineMusicAndScoreState.field_a = param6;
+          MineMusicAndScoreState.field_a.setMasterVolume((byte) -127, NetworkArchiveRequest.field_J);
+          RankingQuery.field_o.setRootStream(MineMusicAndScoreState.field_a);
           int var8_int = -122 % ((param3 + 69) / 50);
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "pe.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ')');

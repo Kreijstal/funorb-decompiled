@@ -49,7 +49,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     abstract MineHintAndSpriteState evaluateValidationStatus(boolean param0);
 
-    final static boolean a(int param0, CharSequence param1, boolean param2) {
+    final static boolean hasValidAccountNameStructure(int param0, CharSequence param1, boolean param2) {
         int var6 = 0;
         RuntimeException stackIn_37_0 = null;
         StringBuilder stackIn_37_1 = null;

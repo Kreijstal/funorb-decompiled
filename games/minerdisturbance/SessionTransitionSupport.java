@@ -9,8 +9,8 @@ final class SessionTransitionSupport {
     static String field_c;
 
     final static void prepareDialogsForSessionTransition(int param0) {
-        if (null != mb.field_b) {
-          mb.field_b.snapAndPruneDialogs(true);
+        if (null != AccountDialogHostState.field_b) {
+          AccountDialogHostState.field_b.snapAndPruneDialogs(true);
           if (null != AccountRequestState.field_e) {
             AccountRequestState.field_e.freezeNormalProgressAnimation(4595);
           }
@@ -84,7 +84,7 @@ final class SessionTransitionSupport {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= 44) {
-            stackIn_6_0 = (nd.findSecondaryContactByName(1, param0) != null);
+            stackIn_6_0 = (HighscoreAndContactSupport.findSecondaryContactByName(1, param0) != null);
             return stackIn_6_0;
           }
           return true;

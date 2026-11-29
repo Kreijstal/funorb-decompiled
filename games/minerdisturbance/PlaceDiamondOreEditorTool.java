@@ -19,7 +19,7 @@ final class PlaceDiamondOreEditorTool implements MineEditorAction {
           return;
         }
         int[] var3 = (int[]) null;
-        PlaceDiamondOreEditorTool.a(-114, (int[]) null, (int[]) null);
+        PlaceDiamondOreEditorTool.mergeAchievementFlags(-114, (int[]) null, (int[]) null);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -35,7 +35,7 @@ final class PlaceDiamondOreEditorTool implements MineEditorAction {
         field_d = null;
     }
 
-    final static int[] a(int param0, int[] param1, int[] param2) {
+    final static int[] mergeAchievementFlags(int param0, int[] param1, int[] param2) {
         int[] var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;

@@ -56,7 +56,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     final static void drawClientNotice(int param0) {
         int var1 = DraggableWidgetContainer.o(-14933);
         int var2 = NameSuggestionsPanel.n(param0 ^ param0);
-        MineFluidGrid.field_e.drawFrame(var2 + (rf.field_b << 1), DelimitedTextField.field_p - rf.field_b, var1 + (ProxyAuthenticationRequiredException.field_c << 1), 26202, MusicPatchNode.field_o - ProxyAuthenticationRequiredException.field_c);
+        MineFluidGrid.field_e.drawFrame(var2 + (LoginAndMineState.field_b << 1), DelimitedTextField.field_p - LoginAndMineState.field_b, var1 + (ProxyAuthenticationRequiredException.field_c << 1), 26202, MusicPatchNode.field_o - ProxyAuthenticationRequiredException.field_c);
         AccountRegistrationPanel.drawClientNoticeContents(-107);
     }
 
@@ -145,7 +145,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               var1_int = 2;
             }
           }
-          var2 = (MineEditorShortcut) (ii.field_b.beginForward(103));
+          var2 = (MineEditorShortcut) (ClientSoundAndShortcutSupport.field_b.beginForward(103));
           while (var2 != null) {
             if (var1_int == var2.field_q &&
               var2.field_w == DelimitedTextField.field_t) {
@@ -153,7 +153,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               DelimitedTextRecord.field_o = false;
               return true;
             }
-            var2 = (MineEditorShortcut) (ii.field_b.nextForward((byte) 56));
+            var2 = (MineEditorShortcut) (ClientSoundAndShortcutSupport.field_b.nextForward((byte) 56));
           }
           if (param0 == 75) {
             return false;

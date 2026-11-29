@@ -151,7 +151,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static int a(byte param0, BitmapFont param1, String[] param2, int param3, String param4) {
+    final static int wrapBalancedText(byte param0, BitmapFont param1, String[] param2, int param3, String param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -440,7 +440,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -70) {
-            SingleChildWidgetContainer.a(50, -27, 49, 55, true, 1, 91);
+            SingleChildWidgetContainer.sortRankingRowRange(50, -27, 49, 55, true, 1, 91);
           }
           if (this.beginDebugTreeEntry(param3, true, param2, param1)) {
             this.appendDebugProperties(param1, param3, 34, param2);
@@ -468,7 +468,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6) {
+    final static void sortRankingRowRange(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6) {
         int var12 = 0;
         int incrementValue$0 = 0;
         int stackIn_24_0 = 0;
@@ -523,8 +523,8 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
                 }
               }
             }
-            SingleChildWidgetContainer.a(param0, param1, var8, 87, param4, var9, param6);
-            SingleChildWidgetContainer.a(var8, var10, param2, -123, param4, param5, param6);
+            SingleChildWidgetContainer.sortRankingRowRange(param0, param1, var8, 87, param4, var9, param6);
+            SingleChildWidgetContainer.sortRankingRowRange(var8, var10, param2, -123, param4, param5, param6);
             return;
           }
           for (var7_intLifetime1 = -1 + param2; var7_intLifetime1 > param0; var7_intLifetime1--) {

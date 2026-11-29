@@ -222,12 +222,12 @@ final class BufferedSocket implements Runnable {
     final static int nextGameRandomInt(byte param0, int param1) {
         if (param0 != -73) {
           BufferedSocket.nextGameRandomInt((byte) -58, -86);
-          return ValidatedTextField.a(param1, -21937, PacketBuffer.field_t);
+          return ValidatedTextField.nextBoundedRandomInt(param1, -21937, PacketBuffer.field_t);
         }
-        return ValidatedTextField.a(param1, -21937, PacketBuffer.field_t);
+        return ValidatedTextField.nextBoundedRandomInt(param1, -21937, PacketBuffer.field_t);
     }
 
-    final static void a(int param0) {
+    final static void clearSharedMouseHandler(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         if (param0 > -46) {
@@ -253,13 +253,13 @@ final class BufferedSocket implements Runnable {
         return this.field_i.available();
     }
 
-    public static void b(byte param0) {
+    public static void clearMouseAndDialogReferences(byte param0) {
         field_e = null;
         field_a = null;
         if (param0 == -121) {
           return;
         }
-        BufferedSocket.a(-77);
+        BufferedSocket.clearSharedMouseHandler(-77);
     }
 
     final void readFully(boolean param0, byte[] param1, int param2, int param3) throws IOException {

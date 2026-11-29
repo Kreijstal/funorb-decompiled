@@ -205,7 +205,7 @@ final class MineEntity {
           var2_int = this.field_k / 10 + (this.field_n * 32 - ToggleEndGameScreenAction.field_c);
           var3 = -ClientException.field_d + (32 * this.field_p + this.field_f / 10);
           if (this.isGemstone((byte) 103)) {
-            mb.field_d[this.field_h].draw(var2_int, var3);
+            AccountDialogHostState.field_d[this.field_h].draw(var2_int, var3);
           }
           if (param0 != -12) {
             this.drawEntityGlow(false);
@@ -278,9 +278,9 @@ final class MineEntity {
                       var5 = 0;
                     }
                     if (var4Lifetime2 != 0) {
-                      stackIn_87_0 = ph.field_e[var5 + 4];
+                      stackIn_87_0 = TitleMusicAndTextSupport.field_e[var5 + 4];
                     } else {
-                      stackIn_87_0 = ph.field_e[var5 + 0];
+                      stackIn_87_0 = TitleMusicAndTextSupport.field_e[var5 + 0];
                     }
                     var6 = stackIn_87_0;
                     if (this.field_i < 0) {
@@ -1080,7 +1080,7 @@ final class MineEntity {
             this.field_h >= 12) && this.field_h < 15) {
             if (12 <= this.field_h &&
               15 != this.field_h &&
-              !ByteStorage.a(13, 11764)) {
+              !ByteStorage.isMineHintShownOrSaved(13, 11764)) {
               var4Lifetime1 = -this.field_n + NanoFrameTimer.field_k;
               var5 = -this.field_p + SavedDataWriteRequest.field_t;
               if (var4Lifetime1 * var4Lifetime1 + var5 * var5 < 25) {
@@ -1492,7 +1492,7 @@ final class MineEntity {
                   if (~var5Lifetime2 == ~NanoFrameTimer.field_k &&
                     SavedDataWriteRequest.field_t == var6Lifetime2 &&
                     !ProgressRecordSubmission.isOutsideMineRun(-31391)) {
-                    if (rf.a(13) &&
+                    if (LoginAndMineState.shouldUseBurningJetpackSprites(13) &&
                       NanoFrameTimer.c(-2302)) {
                       PlaceRockEditorTool.a((byte) -38, 13);
                     } else {

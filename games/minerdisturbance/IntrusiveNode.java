@@ -61,8 +61,8 @@ class IntrusiveNode {
           }
           return;
         }
-        ja.field_u = ja.field_u + 1;
-        if (ja.field_u <= 1500) {
+        MineHintTimingNode.field_u = MineHintTimingNode.field_u + 1;
+        if (MineHintTimingNode.field_u <= 1500) {
           return;
         }
         if (!ValidatedTextField.field_X[23]) {

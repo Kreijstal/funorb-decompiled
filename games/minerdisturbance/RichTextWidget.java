@@ -9,7 +9,7 @@ class RichTextWidget extends InteractiveWidget {
     private String[] field_L;
     private IntrusiveDeque field_I;
 
-    final static boolean a(int param0, int param1) {
+    final static boolean hasAtMostOneBitSet(int param0, int param1) {
         if (param1 != -3236) {
           field_K = (Sprite[]) null;
         }
@@ -102,7 +102,7 @@ class RichTextWidget extends InteractiveWidget {
         int var6;
         var6 = MinerDisturbance.field_ab;
         if (param1 != -2) {
-          RichTextWidget.a(53, 94);
+          RichTextWidget.hasAtMostOneBitSet(53, 94);
         }
         var4 = (TextHotspotBounds) (this.field_I.beginForward(82));
         while (var4 != null) {
@@ -275,8 +275,8 @@ class RichTextWidget extends InteractiveWidget {
         if (GameCanvasState.field_c != null) {
           AwtRasterBuffer.detachCanvasInputListeners(GameCanvasState.field_c, 0);
         }
-        MineEditorTools.c(109);
-        BufferedSocket.a(-118);
+        MineEditorTools.clearSharedKeyboardHandler(109);
+        BufferedSocket.clearSharedMouseHandler(-118);
         CacheValueEntry.closeArchiveAndCacheServices(true);
         if (NetworkGameClient.isGameConnectionReady(-1)) {
           OutgoingGamePacketState.field_c.writeCipheredByte((byte) -75, 1);

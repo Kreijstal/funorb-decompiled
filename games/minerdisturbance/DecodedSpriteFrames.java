@@ -38,7 +38,7 @@ final class DecodedSpriteFrames {
             for (var6 = 0; var6 < var3; var6++) {
               var10[var6] = SavedDataReadRequest.field_p[MineResultsProcessor.bitwiseAnd(255, (int) var21[var6])];
             }
-            var1[var2] = new Sprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[var2], EmailLoginCredentials.field_e[var2], SpriteDecodeWidths.field_b[var2], MusicPatchEnvelope.field_e[var2], var22);
+            var1[var2] = new Sprite(AccountTextInput.field_c, SpriteAndAccountValidationState.field_a, QuickChatParameterType.field_d[var2], EmailLoginCredentials.field_e[var2], SpriteDecodeWidths.field_b[var2], MusicPatchEnvelope.field_e[var2], var22);
           } else {
             var16 = AwtRasterBuffer.field_a[var2];
             var12 = var16;
@@ -50,7 +50,7 @@ final class DecodedSpriteFrames {
             for (var7 = 0; var3 > var7; var7++) {
               var6_ref_int__[var7] = SpriteState.bitwiseOr(SavedDataReadRequest.field_p[MineResultsProcessor.bitwiseAnd(255, (int) var21[var7])], MineResultsProcessor.bitwiseAnd(-16777216, var16[var7] << 24));
             }
-            var1[var2] = (Sprite) ((Object) new ArgbSprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[var2], EmailLoginCredentials.field_e[var2], SpriteDecodeWidths.field_b[var2], MusicPatchEnvelope.field_e[var2], var17));
+            var1[var2] = (Sprite) ((Object) new ArgbSprite(AccountTextInput.field_c, SpriteAndAccountValidationState.field_a, QuickChatParameterType.field_d[var2], EmailLoginCredentials.field_e[var2], SpriteDecodeWidths.field_b[var2], MusicPatchEnvelope.field_e[var2], var17));
           }
         }
         LoginCredentialKind.clearSpriteDecodeBuffers((byte) -120);

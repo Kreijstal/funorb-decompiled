@@ -11,7 +11,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     private int field_T;
     private FieldValidator field_S;
 
-    final static int a(int param0, int param1, Random param2) {
+    final static int nextBoundedRandomInt(int param0, int param1, Random param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -28,7 +28,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           if (0 >= param0) {
             throw new IllegalArgumentException();
           }
-          if (RichTextWidget.a(param0, -3236)) {
+          if (RichTextWidget.hasAtMostOneBitSet(param0, -3236)) {
             stackIn_6_0 = (int)((4294967295L & (long)param2.nextInt()) * (long)param0 >> 32);
             return stackIn_6_0;
           }
@@ -81,7 +81,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static void a(MusicTrack param0, boolean param1, int param2, boolean param3) {
+    final static void changeMusicTrack(MusicTrack param0, boolean param1, int param2, boolean param3) {
         Object var4 = null;
         RuntimeException var4_ref = null;
         Throwable var5 = null;
@@ -96,20 +96,20 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           if (MineMenuBackdrop.field_e != null) {
             ClientNoticeAndMouseSupport.switchSecondaryMidiTrack(param1, param0, -32532, 1048576, param2);
           }
-          if (km.field_a == null) {
+          if (MineMusicAndScoreState.field_a == null) {
             return;
           }
           var4 = RankingQuery.field_o;
           synchronized (var4) {
-            km.field_a.setChannelGain(param2, true, -1);
+            MineMusicAndScoreState.field_a.setChannelGain(param2, true, -1);
             if (param0 == ActiveDialogState.field_b) {
               return;
             }
-            km.field_a.stopPlayback((byte) 108);
+            MineMusicAndScoreState.field_a.stopPlayback((byte) 108);
             RankingQuery.field_o.flushAndMarkDrainCheck();
             ActiveDialogState.field_b = param0;
             if (ActiveDialogState.field_b != null) {
-              km.field_a.playTrack(param1, ActiveDialogState.field_b, (byte) 2);
+              MineMusicAndScoreState.field_a.playTrack(param1, ActiveDialogState.field_b, (byte) 2);
             }
           }
           return;
@@ -207,7 +207,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           this.field_T = -param1 + (RasterTargetSnapshot.field_w - this.field_u);
           if (param2 <= 49) {
             Random var6 = (Random) null;
-            ValidatedTextField.a(-45, -96, (Random) null);
+            ValidatedTextField.nextBoundedRandomInt(-45, -96, (Random) null);
           }
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "ke.V(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

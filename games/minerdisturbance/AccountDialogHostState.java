@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mb {
+final class AccountDialogHostState {
     static BufferedSocket field_c;
     static Sprite[] field_d;
     static ModalDialogHost field_b;
@@ -14,7 +14,7 @@ final class mb {
         int var2Lifetime2;
         int var3Lifetime1;
         if (param0) {
-          mb.recordMaximumHeapMegabytes((byte) 124);
+          AccountDialogHostState.recordMaximumHeapMegabytes((byte) 124);
           var2 = 255 & param1;
           if (0 == var2) {
             throw new IllegalArgumentException("" + Integer.toString(var2, 16));
@@ -49,7 +49,7 @@ final class mb {
         return (char)var2Lifetime2;
     }
 
-    final static int b(byte param0) {
+    final static int getPendingRegistrationAge(byte param0) {
         if (param0 > -65) {
           return 51;
         }

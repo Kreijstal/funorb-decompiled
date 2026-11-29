@@ -42,7 +42,7 @@ final class PrintMineValueAction implements MineEditorAction {
         }
     }
 
-    final static void a(boolean param0, MusicTrack param1, int param2, int param3, boolean param4, int param5) {
+    final static void switchMidiTrack(boolean param0, MusicTrack param1, int param2, int param3, boolean param4, int param5) {
         Object var6 = null;
         Throwable var7 = null;
         Object stackIn_16_0 = null;
@@ -60,7 +60,7 @@ final class PrintMineValueAction implements MineEditorAction {
             }
             ActiveDialogState.field_b = param1;
             if (null != ActiveDialogState.field_b) {
-              km.field_a.scheduleMidiTrackSwitch(ActiveDialogState.field_b, param4, param0, param5, param2, -22604);
+              MineMusicAndScoreState.field_a.scheduleMidiTrackSwitch(ActiveDialogState.field_b, param4, param0, param5, param2, -22604);
             }
           }
           return;

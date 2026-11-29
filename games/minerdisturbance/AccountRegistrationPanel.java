@@ -371,7 +371,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_R = new InteractiveWidget(WeightedLruCache.field_c, (WidgetEventListener) null);
         this.field_I.field_n = ImageProducerRasterBuffer.field_l;
         this.field_P.field_n = DialogMessagePane.field_I;
-        this.field_M.field_n = lg.field_b;
+        this.field_M.field_n = GameTextResources.field_b;
         this.field_J.field_n = UiWidget.field_C;
         this.field_O.field_n = AchievementSubmission.field_v;
         this.field_Q.field_n = SocketArchiveNetworkClient.field_t;
@@ -560,7 +560,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
               IntrusiveDeque.field_b.drawString(var6, var8Lifetime1, DiskCacheWorker.field_e + var1_int, var5, -1);
               var1_int = var1_int + (SpriteState.field_z + (OutgoingGamePacketState.field_d + RasterTargetSnapshot.field_u));
             } else {
-              DialogTransitionStage.field_b.drawString(var6, var8Lifetime1, var1_int + he.field_a, var5, -1);
+              DialogTransitionStage.field_b.drawString(var6, var8Lifetime1, var1_int + AccountStatusText.field_a, var5, -1);
               var1_int = var1_int + CrossfadingMidiPcmStream.field_z;
             }
           }

@@ -5,14 +5,14 @@ abstract class ByteStorage {
     static int field_a;
     static String field_b;
 
-    final static boolean a(int param0, int param1) {
+    final static boolean isMineHintShownOrSaved(int param0, int param1) {
         if (param1 != 11764) {
           return false;
         }
         if (ValidatedTextField.field_X[param0]) {
           return true;
         }
-        if (!d.hasSeenMineHint(param0, AchievementPopupEntry.field_o, (byte) 68)) {
+        if (!HintAndKeyboardSupport.hasSeenMineHint(param0, AchievementPopupEntry.field_o, (byte) 68)) {
           return false;
         }
         return true;

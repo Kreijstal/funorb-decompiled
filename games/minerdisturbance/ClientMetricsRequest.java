@@ -17,7 +17,7 @@ final class ClientMetricsRequest extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         var4 = MinerDisturbance.field_ab;
         try {
-          if (!DebouncedFieldValidator.a(111, param2, param1)) {
+          if (!DebouncedFieldValidator.hasValidAccountNameStructure(111, param2, param1)) {
             return false;
           }
           if (param0) {

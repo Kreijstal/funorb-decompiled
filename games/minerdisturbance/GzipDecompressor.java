@@ -30,7 +30,7 @@ final class GzipDecompressor {
         if (LoadingProgressSupport.field_x > 200) {
           var5 = (-LoadingProgressSupport.field_x + 250 << 8) / 50;
         }
-        ArchiveProvider.a(MenuSelectionInput.field_c, 127);
+        ArchiveProvider.pushSpriteRasterTarget(MenuSelectionInput.field_c, 127);
         SoftwareRasterProjection.syncProjectionToRasterClip();
         SoftwareRasterizer.clearRaster();
         AlphaWidgetContainer.drawStartupLogoMeshes(-1236579128);

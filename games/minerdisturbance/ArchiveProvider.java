@@ -25,7 +25,7 @@ abstract class ArchiveProvider {
 
     abstract int getGroupRequestProgressPercent(byte param0, int param1);
 
-    final static void a(Sprite param0, int param1) {
+    final static void pushSpriteRasterTarget(Sprite param0, int param1) {
         try {
           CheckboxWidget.pushRasterTarget((byte) 126);
           SoftwareRasterizer.setRasterBuffer(param0.field_D, param0.field_x, param0.field_A);

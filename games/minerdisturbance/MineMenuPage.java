@@ -222,7 +222,7 @@ final class MineMenuPage {
                                                       if (var5 == 13) {
                                                         if (!(!this.field_o.isActivationRequested((byte) -57))) {
                                                           var4 = -1;
-                                                          el.field_c = true;
+                                                          MineMusicSelection.field_c = true;
                                                         }
                                                       } else {
                                                         if ((var5 == 5)) {
@@ -252,7 +252,7 @@ final class MineMenuPage {
                                                             QuickChatPhrase.decreaseSoundEffectVolumeStep(false);
                                                           }
                                                           if (!(!this.field_o.isRightPressed((byte) 127))) {
-                                                            PlaceIceEditorTool.b(60);
+                                                            PlaceIceEditorTool.increaseSoundEffectVolume(60);
                                                           }
                                                         }
                                                       }
@@ -280,16 +280,16 @@ final class MineMenuPage {
                                                     }
                                                   }
                                                   if (decompiledFrameRemainder0) {
-                                                    if (nd.a(DialogFadeOutState.field_f, param0 ^ 469) ||
+                                                    if (HighscoreAndContactSupport.hasLoadedHighscoreEntry(DialogFadeOutState.field_f, param0 ^ 469) ||
                                                       MarkerSlider.isMineAchievementUnlocked((byte) 10, 27)) {
                                                       AchievementPopupEntry.field_n = AchievementPopupEntry.field_n + 1;
                                                     }
-                                                    if (!d.field_c) {
+                                                    if (!HintAndKeyboardSupport.field_c) {
                                                       BeveledFrameFactory.field_b = false;
                                                       if (0 == AchievementPopupEntry.field_n) {
                                                         BeveledFrameFactory.field_b = true;
                                                         if (BeveledFrameFactory.field_b) {
-                                                          stackIn_209_0 = !(AgeValidator.g(122));
+                                                          stackIn_209_0 = !(AgeValidator.haveAllApplicableMineHintsBeenSeen(122));
                                                           BeveledFrameFactory.field_b = stackIn_209_0;
                                                         }
                                                       }
@@ -297,13 +297,13 @@ final class MineMenuPage {
                                                       OutgoingGamePacketState.field_b[0] = null;
                                                       GzipDecompressor.field_b.field_Q = new MinerMarket(GzipDecompressor.field_b, this.field_o.field_d);
                                                       var4 = -1;
-                                                      el.field_c = true;
+                                                      MineMusicSelection.field_c = true;
                                                     } else {
                                                       OutgoingGamePacketState.field_b[1] = null;
                                                       OutgoingGamePacketState.field_b[0] = null;
                                                       GzipDecompressor.field_b.field_Q = new MinerMarket(GzipDecompressor.field_b, this.field_o.field_d);
                                                       var4 = -1;
-                                                      el.field_c = true;
+                                                      MineMusicSelection.field_c = true;
                                                     }
                                                   }
                                                 }
@@ -328,7 +328,7 @@ final class MineMenuPage {
                                       var4 = 4;
                                       PlaceEffluviumOreEditorTool.field_a = true;
                                       stackIn_142_0 = ExpansionPanelState.field_a;
-                                      stackIn_143_1 = !(u.getTicksSinceMouseInput(-4440) >= LabeledCheckboxRenderer.getKeyboardTickCount(58));
+                                      stackIn_143_1 = !(LoadingTextAndAccountLabels.getTicksSinceMouseInput(-4440) >= LabeledCheckboxRenderer.getKeyboardTickCount(58));
                                       ((MembershipExpansionPanel) (Object) stackIn_142_0).resetExpansionSlideshow(stackIn_143_1, true);
                                     }
                                   }
@@ -412,7 +412,7 @@ final class MineMenuPage {
               }
             } else {
               if (this.field_o.isActivationRequested((byte) 16)) {
-                d.field_c = true;
+                HintAndKeyboardSupport.field_c = true;
                 if (BeveledFrameFactory.field_b) {
                   TextLineMetrics.clearMineHintPopups((byte) -125);
                 }
@@ -425,7 +425,7 @@ final class MineMenuPage {
               PlaceRockEditorTool.a((byte) -38, 6);
               GzipDecompressor.field_b.captureReplayPromptPointer(param0 ^ 428);
               var4 = -1;
-              el.field_c = true;
+              MineMusicSelection.field_c = true;
             }
           }
         }
@@ -861,7 +861,7 @@ final class MineMenuPage {
             if (!IntegerArrayQuery.drawAchievementGridWithIntGuard(stackIn_37_0, stackIn_37_1, stackIn_37_2, stackIn_37_3, stackIn_38_4) &&
               IncomingGamePacketState.isGuestSession(false)) {
               if (this.field_n != 8) {
-                MineAchievementMenu.field_d.drawParagraph(kc.field_c, 170 - param2, 230, 300, 60, 1, -1, 1, 0, 0);
+                MineAchievementMenu.field_d.drawParagraph(AccountConnectionResources.field_c, 170 - param2, 230, 300, 60, 1, -1, 1, 0, 0);
               } else {
                 MineAchievementMenu.field_d.drawParagraph(ArchiveProvider.field_d, 220 - param2, 320, 200, 60, 1, -1, 1, 0, 0);
               }
@@ -1650,7 +1650,7 @@ final class MineMenuPage {
           }
         }
         stackIn_11_0 = this.field_o;
-        stackIn_12_1 = (u.getTicksSinceMouseInput(-4440) >= LabeledCheckboxRenderer.getKeyboardTickCount(117)) ? false : true;
+        stackIn_12_1 = (LoadingTextAndAccountLabels.getTicksSinceMouseInput(-4440) >= LabeledCheckboxRenderer.getKeyboardTickCount(117)) ? false : true;
         ((MenuSelectionInput) (Object) stackIn_11_0).resetPointerSelection(stackIn_12_1, param0, 116);
     }
 

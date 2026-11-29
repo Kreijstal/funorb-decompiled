@@ -6,16 +6,16 @@ final class InteractiveLoginLauncher {
     static QuickChatParameterType field_a;
 
     final static void launchInteractiveLogin(byte param0) {
-        DiskArchiveRequest.h(-1);
+        DiskArchiveRequest.resetAccountFlowState(-1);
         TintedButtonRenderer.field_C = true;
         MusicPatchPcmStream.field_B = true;
         if (param0 == 117) {
-          mb.field_b.closeAllDialogs(21974);
+          AccountDialogHostState.field_b.closeAllDialogs(21974);
           DirectByteStorage.showLoginProgressDialog(false, ArchiveProvider.field_a, param0 ^ 117);
           return;
         }
         field_b = false;
-        mb.field_b.closeAllDialogs(21974);
+        AccountDialogHostState.field_b.closeAllDialogs(21974);
         DirectByteStorage.showLoginProgressDialog(false, ArchiveProvider.field_a, param0 ^ 117);
     }
 

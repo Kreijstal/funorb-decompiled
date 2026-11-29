@@ -343,11 +343,11 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 TextLineMetrics.registerSoundEffectStream(1963987425, MineDebrisParticle.field_t[var1_int]);
               }
             }
-            if (gl.field_u[var1_int] != null) {
-              if (gl.field_u[var1_int].isSamplePositionOutOfRange()) {
-                gl.field_u[var1_int] = null;
+            if (ReflectionCheckRequest.field_u[var1_int] != null) {
+              if (ReflectionCheckRequest.field_u[var1_int].isSamplePositionOutOfRange()) {
+                ReflectionCheckRequest.field_u[var1_int] = null;
               } else {
-                TextLineMetrics.registerSoundEffectStream(param0 ^ 1963987389, gl.field_u[var1_int]);
+                TextLineMetrics.registerSoundEffectStream(param0 ^ 1963987389, ReflectionCheckRequest.field_u[var1_int]);
               }
             }
           }

@@ -186,7 +186,7 @@ final class MinerMarket {
           } else {
             stackIn_80_0 = !(BeveledFrameFactory.field_b);
             BeveledFrameFactory.field_b = stackIn_80_0;
-            d.field_c = true;
+            HintAndKeyboardSupport.field_c = true;
           }
         }
         if (param1 != 18) {
@@ -460,7 +460,7 @@ final class MinerMarket {
           if (this.field_v < -640) {
             this.field_q.field_Q = null;
             if (ValidatedTextField.field_V) {
-              el.playMusicForMine(DialogFadeOutState.field_f, param1 - 5624);
+              MineMusicSelection.playMusicForMine(DialogFadeOutState.field_f, param1 - 5624);
               SessionTransitionSupport.clearNewAchievementFlags(param1 + 15262);
             } else {
               DialogMessagePane.returnToMineMenu((byte) 81);
@@ -1038,8 +1038,8 @@ final class MinerMarket {
         var11Lifetime2 = -101 / ((-70 - param0) / 32);
         ResourceArchive.field_e.setAsRasterTarget((byte) -45);
         this.field_r.drawScaled(39 + (var7Lifetime2 - (this.field_p[21] >> 1)), 315, MembershipExpansionPanel.field_r.field_x + this.field_p[21], MembershipExpansionPanel.field_r.field_A);
-        ArchiveIndex.drawNineSliceFrame(316, 113, var7Lifetime2 + 190, 414, (byte) 83, he.field_b);
-        ArchiveIndex.drawNineSliceFrame(391, 38, var7Lifetime2 + 39, 142, (byte) 109, he.field_b);
+        ArchiveIndex.drawNineSliceFrame(316, 113, var7Lifetime2 + 190, 414, (byte) 83, AccountStatusText.field_b);
+        ArchiveIndex.drawNineSliceFrame(391, 38, var7Lifetime2 + 39, 142, (byte) 109, AccountStatusText.field_b);
         if (this.field_v == 0) {
           var12 = -1;
           if (this.field_a >= 0 &&
@@ -1054,7 +1054,7 @@ final class MinerMarket {
             if (var12 != 0) {
               if (var12 == 2) {
                 RichTextWidget.field_K[2].drawOpaque(487, 326);
-                var13_ref = gl.field_x[DialogFadeOutState.field_f];
+                var13_ref = ReflectionCheckRequest.field_x[DialogFadeOutState.field_f];
               } else {
                 if (var12 != 3) {
                   if (var12 != 7) {
@@ -1141,7 +1141,7 @@ final class MinerMarket {
                     }
                   } else {
                     RichTextWidget.field_K[7].drawOpaque(487, 326);
-                    var13_ref = ii.field_c;
+                    var13_ref = ClientSoundAndShortcutSupport.field_c;
                   }
                 } else {
                   RichTextWidget.field_K[3].drawOpaque(487, 326);

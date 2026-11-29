@@ -7,7 +7,7 @@ final class MineScoreAndPlayerAssets {
     static int field_c;
     static int field_d;
 
-    final static String a(boolean param0) {
+    final static String getVisibleTooltip(boolean param0) {
         if (ProgressRecordSubmission.field_n) {
           if (!param0) {
             field_d = -59;

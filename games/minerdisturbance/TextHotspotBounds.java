@@ -15,14 +15,14 @@ final class TextHotspotBounds extends IntrusiveNode {
     static int field_w;
     int field_u;
 
-    final static ResourceArchive a(int param0, int param1) {
+    final static ResourceArchive openCachedResourceArchive(int param0, int param1) {
         if (param0 != 1) {
           return (ResourceArchive) null;
         }
         return DefaultTextWidgetRenderer.createCachedResourceArchive(74, param1, false, false, true, 1);
     }
 
-    final static int a(boolean param0, int param1, int param2) {
+    final static int floorDivideByPositiveInt(boolean param0, int param1, int param2) {
         int var3 = 0;
         int var3Lifetime1;
         if (!param0) {

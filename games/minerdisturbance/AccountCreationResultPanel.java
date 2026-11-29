@@ -43,7 +43,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         try {
-          SoftwareMesh.d(25);
+          SoftwareMesh.startLoginWithRegistrationCredentials(25);
           this.closeDialog(param1 ^ 2121798);
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "uk.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
@@ -87,7 +87,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
             }
           } else {
-            var4 = he.field_d;
+            var4 = AccountStatusText.field_d;
           }
           var5 = new DialogMessagePane((ProgressMessageDialog) (this), Bzip2State.field_g, var4);
           if (param0.success) {

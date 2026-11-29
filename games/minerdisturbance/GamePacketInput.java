@@ -117,7 +117,7 @@ final class GamePacketInput {
         if (param0 != 79) {
           return;
         }
-        mb.field_b = new ModalDialogHost();
+        AccountDialogHostState.field_b = new ModalDialogHost();
         MineDebrisParticles.openLoginPanelWithMode(true, true, -57);
     }
 
@@ -217,7 +217,7 @@ final class GamePacketInput {
           AwtRasterBuffer.field_a = new byte[BeveledFrameFactory.field_d][];
           var17.position = -(8 * BeveledFrameFactory.field_d) + param1.length - 7;
           AccountTextInput.field_c = var17.readUnsignedShort(-72);
-          wd.field_a = var17.readUnsignedShort(-68);
+          SpriteAndAccountValidationState.field_a = var17.readUnsignedShort(-68);
           var3 = 1 + (var17.readUnsignedByte((byte) -54) & 255);
           for (var4 = 0; BeveledFrameFactory.field_d > var4; var4++) {
             QuickChatParameterType.field_d[var4] = var16.readUnsignedShort(-89);

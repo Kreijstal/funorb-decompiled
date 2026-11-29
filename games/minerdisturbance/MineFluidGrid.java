@@ -172,7 +172,7 @@ final class MineFluidGrid {
                   var12 = -(var6 >> 2) + SavedDataWriteRequest.field_t;
                   var13 = var11 * var11 + var12 * var12;
                   if (BeveledFrameFactory.field_b &&
-                    !ByteStorage.a(6, 11764) &&
+                    !ByteStorage.isMineHintShownOrSaved(6, 11764) &&
                     var13 < 40) {
                     MineHintAndSpriteState.queueMineHintIfEligible(true, 6, 8 * var6, var8 * 8);
                   }

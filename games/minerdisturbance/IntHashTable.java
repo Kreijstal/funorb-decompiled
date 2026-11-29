@@ -11,8 +11,8 @@ final class IntHashTable {
         if (param0 != 24255) {
           field_c = -116;
         }
-        if (null != nd.field_f) {
-          return (java.awt.Container) ((Object) nd.field_f);
+        if (null != HighscoreAndContactSupport.field_f) {
+          return (java.awt.Container) ((Object) HighscoreAndContactSupport.field_f);
         }
         return (java.awt.Container) ((Object) RichTextLayout.getActiveApplet(-74));
     }
