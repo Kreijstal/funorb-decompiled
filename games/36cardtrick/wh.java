@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class wh {
-    static lb field_a;
+    static AccountNameValidationResult field_a;
 
     final static boolean a(String param0, boolean param1) {
         RuntimeException var2 = null;
@@ -57,7 +57,7 @@ final class wh {
             param3.field_r == param0.field_g) {
             var4_int = param3.field_o.length;
             if (param2 > -12) {
-              field_a = (lb) null;
+              field_a = (AccountNameValidationResult) null;
             }
             var5 = param0.field_q[param1].length / var4_int;
             for (var6 = 0; var5 > var6; var6++) {
@@ -112,7 +112,7 @@ final class wh {
             db.field_a.field_L.setNameSuggestions(param1 ^ -84, args);
           }
           if (param1 != 61) {
-            field_a = (lb) null;
+            field_a = (AccountNameValidationResult) null;
           }
           if (ti.field_e != null) {
             ti.field_e.field_I.setNameSuggestions(-102, args);
@@ -184,18 +184,18 @@ final class wh {
     }
 
     final static void a(int param0) {
-        mi.field_c[91] = 42;
-        mi.field_c[45] = 26;
-        mi.field_c[47] = 73;
-        mi.field_c[61] = 27;
-        mi.field_c[92] = 74;
-        mi.field_c[44] = 71;
-        mi.field_c[59] = 57;
-        mi.field_c[93] = 43;
-        mi.field_c[46] = 72;
-        mi.field_c[520] = 59;
-        mi.field_c[param0] = 28;
-        mi.field_c[222] = 58;
+        UsernameLoginCredentials.field_c[91] = 42;
+        UsernameLoginCredentials.field_c[45] = 26;
+        UsernameLoginCredentials.field_c[47] = 73;
+        UsernameLoginCredentials.field_c[61] = 27;
+        UsernameLoginCredentials.field_c[92] = 74;
+        UsernameLoginCredentials.field_c[44] = 71;
+        UsernameLoginCredentials.field_c[59] = 57;
+        UsernameLoginCredentials.field_c[93] = 43;
+        UsernameLoginCredentials.field_c[46] = 72;
+        UsernameLoginCredentials.field_c[520] = 59;
+        UsernameLoginCredentials.field_c[param0] = 28;
+        UsernameLoginCredentials.field_c[222] = 58;
     }
 
     final static void a(byte[] param0, int param1, int param2, int[] param3, byte param4) {
@@ -265,7 +265,7 @@ final class wh {
 
     public static void clearStaticReferences(int param0) {
         if (param0 <= 115) {
-          field_a = (lb) null;
+          field_a = (AccountNameValidationResult) null;
         }
         field_a = null;
     }

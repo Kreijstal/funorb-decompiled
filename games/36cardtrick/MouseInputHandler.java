@@ -13,9 +13,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
           if (DropTargetWidgetContainer.field_B != null) {
-            qd.field_a = 0;
+            IntrusiveDequeIterator.field_a = 0;
             r.field_s = -1;
-            vd.field_s = -1;
+            QuickChatPhraseDefinition.field_s = -1;
             oa.field_d = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -27,7 +27,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         ve.field_e = true;
         if (param0 < -81) {
           mf.field_j = id.correctedCurrentTimeMillis(62) + 15000L;
-          return cd.field_e == 11 ? true : false;
+          return SecondaryLinkDeque.field_e == 11 ? true : false;
         }
         return true;
     }
@@ -35,8 +35,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     final static void a(int param0, int param1) {
         if (param1 != 0) {
           field_f = -41;
-          if (fe.field_a != param0) {
-            fe.field_a = param0;
+          if (LoginCredentialType.field_a != param0) {
+            LoginCredentialType.field_a = param0;
             if (null != ProxyAuthenticationRequiredException.field_a) {
               ProxyAuthenticationRequiredException.field_a.setMusicVolume(param0 * 64 / 80);
             }
@@ -44,8 +44,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           }
           return;
         }
-        if (fe.field_a != param0) {
-          fe.field_a = param0;
+        if (LoginCredentialType.field_a != param0) {
+          LoginCredentialType.field_a = param0;
           if (null != ProxyAuthenticationRequiredException.field_a) {
             ProxyAuthenticationRequiredException.field_a.setMusicVolume(param0 * 64 / 80);
           }
@@ -62,7 +62,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         try {
           if (DropTargetWidgetContainer.field_B != null) {
-            qd.field_a = 0;
+            IntrusiveDequeIterator.field_a = 0;
             GzipInflater.field_a = 0;
             oa.field_d = true;
             var2_int = param0.getModifiers();
@@ -115,9 +115,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
           if (DropTargetWidgetContainer.field_B != null) {
-            qd.field_a = 0;
+            IntrusiveDequeIterator.field_a = 0;
             r.field_s = param0.getX();
-            vd.field_s = param0.getY();
+            QuickChatPhraseDefinition.field_s = param0.getY();
             oa.field_d = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -134,7 +134,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         try {
           if (DropTargetWidgetContainer.field_B != null) {
-            qd.field_a = 0;
+            IntrusiveDequeIterator.field_a = 0;
             nl.field_d = param0.getX();
             FrameTimer.field_b = param0.getY();
             id.correctedCurrentTimeMillis(39);
@@ -198,9 +198,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseMoved(java.awt.event.MouseEvent param0) {
         try {
           if (null != DropTargetWidgetContainer.field_B) {
-            qd.field_a = 0;
+            IntrusiveDequeIterator.field_a = 0;
             r.field_s = param0.getX();
-            vd.field_s = param0.getY();
+            QuickChatPhraseDefinition.field_s = param0.getY();
             oa.field_d = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -244,9 +244,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null == DropTargetWidgetContainer.field_B) {
             return;
           }
-          qd.field_a = 0;
+          IntrusiveDequeIterator.field_a = 0;
           r.field_s = param0.getX();
-          vd.field_s = param0.getY();
+          QuickChatPhraseDefinition.field_s = param0.getY();
           oa.field_d = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

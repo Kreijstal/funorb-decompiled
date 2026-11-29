@@ -13,26 +13,26 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (null != this.field_v) {
           this.field_v.paintWidget(param0, (UiWidget) (this), 11447, param1, true);
         }
-        qd var5 = new qd(this.field_D);
+        IntrusiveDequeIterator var5 = new IntrusiveDequeIterator(this.field_D);
         if (param2 != -1) {
           field_A = (String) null;
         }
-        UiWidget var6 = (UiWidget) (var5.c((byte) -13));
+        UiWidget var6 = (UiWidget) (var5.beginBackward((byte) -13));
         while (var6 != null) {
           var6.drawWidget(this.field_o + param0, param1 + this.field_i, -1, param3);
-          var6 = (UiWidget) (var5.a((byte) 108));
+          var6 = (UiWidget) (var5.nextBackward((byte) 108));
         }
     }
 
     final UiWidget getFocusedChild(boolean param0) {
         int var4 = Main.field_T;
-        qd var2 = new qd(this.field_D);
-        ModalDialog var3 = (ModalDialog) (var2.b((byte) -33));
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_D);
+        ModalDialog var3 = (ModalDialog) (var2.beginForward((byte) -33));
         while (var3 != null) {
           if (var3.field_E) {
             return var3.getFocusedChild(-1);
           }
-          var3 = (ModalDialog) (var2.a(28869));
+          var3 = (ModalDialog) (var2.nextForward(28869));
         }
         if (!param0) {
           return null;
@@ -43,16 +43,16 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void advanceDialogs(int param0) {
         int var4 = Main.field_T;
-        qd var2 = new qd(this.field_D);
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_D);
         if (param0 != -2054) {
           this.advanceDialogs(102);
         }
-        ModalDialog var3 = (ModalDialog) (var2.b((byte) -33));
+        ModalDialog var3 = (ModalDialog) (var2.beginForward((byte) -33));
         while (var3 != null) {
           if (var3.advanceDialogAnimation(true)) {
             var3.unlink(105);
           }
-          var3 = (ModalDialog) (var2.a(28869));
+          var3 = (ModalDialog) (var2.nextForward(28869));
         }
         this.field_y = (UiWidget) ((Object) this.getTopOpenDialog((byte) 61));
     }
@@ -75,20 +75,20 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     final ModalDialog getTopOpenDialog(byte param0) {
-        qd var2;
+        IntrusiveDequeIterator var2;
         ModalDialog var3;
         int var4;
         var4 = Main.field_T;
         if (param0 < 7) {
           ModalDialogHost.releaseDeclaredStaticReferences(65);
         }
-        var2 = new qd(this.field_D);
-        var3 = (ModalDialog) (var2.b((byte) -33));
+        var2 = new IntrusiveDequeIterator(this.field_D);
+        var3 = (ModalDialog) (var2.beginForward((byte) -33));
         while (var3 != null) {
           if (var3.field_E) {
             return var3;
           }
-          var3 = (ModalDialog) (var2.a(28869));
+          var3 = (ModalDialog) (var2.nextForward(28869));
         }
         return null;
     }
@@ -111,33 +111,33 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void closeAllDialogs(int param0) {
         int var5 = Main.field_T;
-        qd var2 = new qd(this.field_D);
-        ModalDialog var3 = (ModalDialog) (var2.b((byte) -33));
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_D);
+        ModalDialog var3 = (ModalDialog) (var2.beginForward((byte) -33));
         while (var3 != null) {
           var3.field_E = false;
-          var3 = (ModalDialog) (var2.a(28869));
+          var3 = (ModalDialog) (var2.nextForward(28869));
         }
         this.field_y = null;
         int var4 = 14 % ((param0 - 55) / 61);
     }
 
     public ModalDialogHost() {
-        super(0, 0, lb.field_g, kb.field_d, (WidgetRenderer) null, (WidgetEventListener) null);
+        super(0, 0, AccountNameValidationResult.field_g, kb.field_d, (WidgetRenderer) null, (WidgetEventListener) null);
         this.field_D = new IntrusiveDeque();
     }
 
     final void snapAndPruneDialogs(boolean param0) {
         int var4 = Main.field_T;
-        qd var2 = new qd(this.field_D);
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_D);
         if (!param0) {
           field_E = (int[]) null;
         }
-        ModalDialog var3 = (ModalDialog) (var2.b((byte) -33));
+        ModalDialog var3 = (ModalDialog) (var2.beginForward((byte) -33));
         while (var3 != null) {
           if (var3.snapDialogAnimation(928516712)) {
             var3.unlink(120);
           }
-          var3 = (ModalDialog) (var2.a(28869));
+          var3 = (ModalDialog) (var2.nextForward(28869));
         }
     }
 

@@ -33,7 +33,7 @@ class DualLinkNode extends IntrusiveNode {
                 stackIn_3_0 = (String) null;
                 return stackIn_3_0;
               }
-              var4 = rh.a(';', var3, -85);
+              var4 = rh.splitOnCharacter(';', var3, -85);
               for (var5 = 0; var5 < var4.length; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&

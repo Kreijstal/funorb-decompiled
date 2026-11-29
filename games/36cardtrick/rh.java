@@ -39,7 +39,7 @@ final class rh extends IntrusiveNode {
           var2 = var1.readUnsignedByte(-102);
           if (var2 == 0) {
             if (sl.field_b == null) {
-              sl.field_b = new ph(128);
+              sl.field_b = new SecondaryNodeHashTable(128);
               de.field_b = 0;
             }
             stackIn_14_0 = (var1.readUnsignedByte(15) != 1) ? 0 : 1;
@@ -50,23 +50,23 @@ final class rh extends IntrusiveNode {
             }
             var5_ref = hb.a((byte) -118, var4_ref_String);
             var6_ref = var1.readString(false);
-            var7_ref = ff.a((byte) 116, (CharSequence) ((Object) var4_ref_String));
+            var7_ref = LoginCredentials.normalizeAccountName((byte) 116, (CharSequence) ((Object) var4_ref_String));
             if (null == var7_ref) {
               var7_ref = var4_ref_String;
             }
             if (var5_ref == null) {
               var5_ref = hb.a((byte) -41, var6_ref);
               if (null != var5_ref) {
-                sl.field_b.a(var5_ref, (long)var7_ref.hashCode(), 6144);
+                sl.field_b.put(var5_ref, (long)var7_ref.hashCode(), 6144);
               }
             }
             if (var5_ref == null) {
               var5_ref = new aa();
-              sl.field_b.a(var5_ref, (long)var7_ref.hashCode(), 6144);
+              sl.field_b.put(var5_ref, (long)var7_ref.hashCode(), 6144);
               fieldTemp$1 = de.field_b;
               de.field_b = de.field_b + 1;
               var5_ref.field_eb = fieldTemp$1;
-              cd.field_b.addLast(var5_ref, 27362);
+              SecondaryLinkDeque.field_b.addLast(var5_ref, 27362);
             }
             var5_ref.field_gb = var4_ref_String;
             return;
@@ -85,7 +85,7 @@ final class rh extends IntrusiveNode {
               return;
             }
             if (var2 != 4) {
-              DebouncedFieldValidator.a((Throwable) null, (byte) -108, "F1: " + TooltipStyle.a((byte) 92));
+              DebouncedFieldValidator.a((Throwable) null, (byte) -108, "F1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
               mc.a((byte) -125);
               return;
             }
@@ -97,7 +97,7 @@ final class rh extends IntrusiveNode {
             return;
           }
           if (AsyncUrlDownload.field_d == null) {
-            AsyncUrlDownload.field_d = new ph(128);
+            AsyncUrlDownload.field_d = new SecondaryNodeHashTable(128);
             ok.field_b = 0;
           }
           var3Lifetime1 = var1.readString(false);
@@ -110,12 +110,12 @@ final class rh extends IntrusiveNode {
           if (var6 == null) {
             var6 = ImageProducerRasterBuffer.a(param0 + 0, var5);
             if (null != var6) {
-              AsyncUrlDownload.field_d.a(var6, (long)ff.a((byte) 116, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 6144);
+              AsyncUrlDownload.field_d.put(var6, (long)LoginCredentials.normalizeAccountName((byte) 116, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 6144);
             }
           }
           if (var6 == null) {
             var6 = new aa();
-            AsyncUrlDownload.field_d.a(var6, (long)ff.a((byte) 116, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 6144);
+            AsyncUrlDownload.field_d.put(var6, (long)LoginCredentials.normalizeAccountName((byte) 116, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 6144);
             fieldTemp$0 = ok.field_b;
             ok.field_b = ok.field_b + 1;
             var6.field_eb = fieldTemp$0;
@@ -178,7 +178,7 @@ final class rh extends IntrusiveNode {
         }
     }
 
-    final static String[] a(char param0, String param1, int param2) {
+    final static String[] splitOnCharacter(char param0, String param1, int param2) {
         int incrementValue$1 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;
@@ -195,7 +195,7 @@ final class rh extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         var9 = Main.field_T;
         try {
-          var3_int = qd.a((byte) -118, param0, (CharSequence) ((Object) param1));
+          var3_int = IntrusiveDequeIterator.countCharacterOccurrences((byte) -118, param0, (CharSequence) ((Object) param1));
           var4 = new String[var3_int + 1];
           var5 = 0;
           if (param2 >= -24) {

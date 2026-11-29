@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lb {
+final class AccountNameValidationResult {
     private boolean field_c;
     private boolean field_d;
     static int field_g;
@@ -15,11 +15,11 @@ final class lb {
         field_f = null;
         field_a = null;
         if (param0 != 640) {
-          lb.clearStaticReferences(76);
+          AccountNameValidationResult.clearStaticReferences(76);
         }
     }
 
-    final void a(int param0, boolean param1) {
+    final void setValidationResult(int param0, boolean param1) {
         this.field_d = true;
         this.field_c = param1 ? true : false;
         if (param0 != 16511) {
@@ -27,28 +27,28 @@ final class lb {
         }
     }
 
-    final String d(int param0) {
+    final String getRequestedName(int param0) {
         if (param0 != 640) {
           return (String) null;
         }
         return this.field_b;
     }
 
-    final boolean a(int param0) {
+    final boolean hasValidationResult(int param0) {
         if (param0 != 640) {
           return true;
         }
         return this.field_d;
     }
 
-    final boolean b(int param0) {
+    final boolean isNameAvailable(int param0) {
         if (param0 != 640) {
           return false;
         }
         return this.field_c;
     }
 
-    lb(String param0) {
+    AccountNameValidationResult(String param0) {
         this.field_d = false;
         this.field_c = false;
         try {

@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tf extends pd {
+final class StrongCacheEntry extends WeightedCacheEntry {
     private Object field_n;
-    static fe field_o;
+    static LoginCredentialType field_o;
     static IntrusiveDeque field_q;
     static String field_m;
     static String[] field_p;
     static BufferedSocket field_r;
     static AccountServiceResult field_s;
 
-    final boolean f(int param0) {
+    final boolean isSoftReference(int param0) {
         RuntimeException var2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
@@ -40,7 +40,7 @@ final class tf extends pd {
           ue.a(SoftwareRasterizer.field_g / 2, -2694, SoftwareRasterizer.field_l / 2);
           kj.a(param2.field_q, param0.field_x + param0.field_q, param2.field_x + param2.field_q, -88, param0.field_q);
           if (param1 != -114) {
-            tf.a((BitmapFont) null, (byte) -45, (BitmapFont) null, -84);
+            StrongCacheEntry.a((BitmapFont) null, (byte) -45, (BitmapFont) null, -84);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -212,7 +212,7 @@ final class tf extends pd {
         }
     }
 
-    final Object e(int param0) {
+    final Object getValue(int param0) {
         RuntimeException var2 = null;
         Object stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;
@@ -229,7 +229,7 @@ final class tf extends pd {
         }
     }
 
-    public static void g(int param0) {
+    public static void clearStaticReferences(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -239,7 +239,7 @@ final class tf extends pd {
           field_q = null;
           field_r = null;
           if (param0 != -1) {
-            tf.g(-64);
+            StrongCacheEntry.clearStaticReferences(-64);
           }
           field_p = null;
           return;
@@ -250,7 +250,7 @@ final class tf extends pd {
         }
     }
 
-    tf(Object param0, int param1) {
+    StrongCacheEntry(Object param0, int param1) {
         super(param1);
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
@@ -275,7 +275,7 @@ final class tf extends pd {
     }
 
     static {
-        field_o = new fe(3);
+        field_o = new LoginCredentialType(3);
         field_q = new IntrusiveDeque();
         field_m = "End Game";
     }

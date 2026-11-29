@@ -8,7 +8,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
     private GrowableIntArray field_H;
     private int field_G;
     int field_K;
-    static fe field_I;
+    static LoginCredentialType field_I;
     static int field_F;
     static boolean[] field_E;
 
@@ -199,7 +199,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
     public static void clearDeclaredStaticReferences(int param0) {
         field_E = null;
         if (param0 != -26526) {
-          field_I = (fe) null;
+          field_I = (LoginCredentialType) null;
         }
         field_I = null;
     }
@@ -223,7 +223,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
     }
 
     static {
-        field_I = new fe(0);
+        field_I = new LoginCredentialType(0);
         field_E = new boolean[]{false, false, false, false, false, true, true, true, true, true, true};
     }
 }

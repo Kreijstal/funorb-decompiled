@@ -76,7 +76,7 @@ final class gi extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          var3 = gi.a(124, param2);
+          var3 = gi.reverseString(124, param2);
           if (param1 >= -122) {
             return false;
           }
@@ -108,7 +108,7 @@ final class gi extends IntrusiveNode {
         }
     }
 
-    final static String a(int param0, String param1) {
+    final static String reverseString(int param0, String param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

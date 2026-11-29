@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qd {
+final class IntrusiveDequeIterator {
     static int field_c;
     private IntrusiveNode field_d;
     private IntrusiveDeque field_e;
     static String field_b;
     static volatile int field_a;
 
-    final IntrusiveNode b(byte param0) {
+    final IntrusiveNode beginForward(byte param0) {
         IntrusiveNode var2 = this.field_e.sentinel.next;
         if (var2 == this.field_e.sentinel) {
           this.field_d = null;
@@ -28,7 +28,7 @@ final class qd {
         }
     }
 
-    final IntrusiveNode a(int param0, IntrusiveNode param1) {
+    final IntrusiveNode beginForwardAt(int param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         IntrusiveNode var4 = null;
@@ -46,7 +46,7 @@ final class qd {
           }
           if (param0 != 25755) {
             var4 = (IntrusiveNode) null;
-            this.a((byte) 72, (IntrusiveNode) null);
+            this.beginBackwardAt((byte) 72, (IntrusiveNode) null);
           }
           if (this.field_e.sentinel == var3) {
             this.field_d = null;
@@ -70,7 +70,7 @@ final class qd {
         }
     }
 
-    final IntrusiveNode a(byte param0, IntrusiveNode param1) {
+    final IntrusiveNode beginBackwardAt(byte param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -109,7 +109,7 @@ final class qd {
         }
     }
 
-    final static int a(byte param0, char param1, CharSequence param2) {
+    final static int countCharacterOccurrences(byte param0, char param1, CharSequence param2) {
         int var5 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;
@@ -125,7 +125,7 @@ final class qd {
           var3_int = 0;
           var4 = param2.length();
           if (param0 > -54) {
-            qd.resetStaticState(-56);
+            IntrusiveDequeIterator.resetStaticState(-56);
           }
           for (var5 = 0; var5 < var4; var5++) {
             if (param1 == param2.charAt(var5)) {
@@ -148,7 +148,7 @@ final class qd {
         }
     }
 
-    final IntrusiveNode a(byte param0) {
+    final IntrusiveNode nextBackward(byte param0) {
         IntrusiveNode var2 = this.field_d;
         if (this.field_e.sentinel == var2) {
           this.field_d = null;
@@ -161,7 +161,7 @@ final class qd {
         return var2;
     }
 
-    final IntrusiveNode c(byte param0) {
+    final IntrusiveNode beginBackward(byte param0) {
         IntrusiveNode var2 = this.field_e.sentinel.previous;
         if (this.field_e.sentinel == var2) {
           this.field_d = null;
@@ -174,7 +174,7 @@ final class qd {
         return var2;
     }
 
-    final IntrusiveNode a(int param0) {
+    final IntrusiveNode nextForward(int param0) {
         IntrusiveNode var2 = this.field_d;
         if (param0 != 28869) {
           return (IntrusiveNode) null;
@@ -199,7 +199,7 @@ final class qd {
         return mh.field_a;
     }
 
-    qd(IntrusiveDeque param0) {
+    IntrusiveDequeIterator(IntrusiveDeque param0) {
         try {
           this.field_e = param0;
         } catch (RuntimeException runtimeException) {

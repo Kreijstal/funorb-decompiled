@@ -10,7 +10,7 @@ final class AsyncUrlDownload implements Runnable {
     private PlatformTask field_j;
     private PlatformTaskDispatcher field_f;
     static String field_e;
-    static ph field_d;
+    static SecondaryNodeHashTable field_d;
     static String field_g;
     private PlatformTask field_b;
     private java.net.URL field_a;
@@ -63,10 +63,10 @@ final class AsyncUrlDownload implements Runnable {
         Object var1 = null;
         var1 = DropTargetWidgetContainer.field_B;
         synchronized (var1) {
-          qd.field_a = qd.field_a + 1;
+          IntrusiveDequeIterator.field_a = IntrusiveDequeIterator.field_a + 1;
           DebouncedFieldValidator.field_c = GzipInflater.field_a;
           eg.field_b = r.field_s;
-          ij.field_e = vd.field_s;
+          ij.field_e = QuickChatPhraseDefinition.field_s;
           ArchiveIndex.field_s = oa.field_d;
           if (param0 > -48) {
             AsyncUrlDownload.clearStaticReferences(-41);
@@ -169,7 +169,7 @@ final class AsyncUrlDownload implements Runnable {
           if (Character.isISOControl(param0)) {
             return false;
           }
-          if (ph.isAsciiLetterOrDigit(param0, false)) {
+          if (SecondaryNodeHashTable.isAsciiLetterOrDigit(param0, false)) {
             return true;
           }
           var6 = AwtRasterBuffer.field_f;

@@ -45,7 +45,7 @@ final class SoftwareMeshGeometry {
     byte field_E;
     int[] field_y;
 
-    private final void a(int param0) {
+    private final void invalidateGeometryBounds(int param0) {
         this.field_L = false;
         int var2 = -31 / ((-56 - param0) / 59);
     }
@@ -61,7 +61,7 @@ final class SoftwareMeshGeometry {
         if (param0) {
           field_K = (String) null;
         }
-        this.a(99);
+        this.invalidateGeometryBounds(99);
     }
 
     final static void a(int param0, boolean param1) {
@@ -69,7 +69,7 @@ final class SoftwareMeshGeometry {
           throw new IllegalArgumentException();
         }
         if (!param1) {
-          SoftwareMeshGeometry.c((byte) -99);
+          SoftwareMeshGeometry.buildMenuLayoutsAndSprites((byte) -99);
         }
     }
 
@@ -137,7 +137,7 @@ final class SoftwareMeshGeometry {
         return;
     }
 
-    final static void c(byte param0) {
+    final static void buildMenuLayoutsAndSprites(byte param0) {
         int var1_int = 0;
         int var2 = 0;
         String var6 = null;
@@ -196,7 +196,7 @@ final class SoftwareMeshGeometry {
         }
     }
 
-    final static void b(byte param0) {
+    final static void handleHighscoreResponsePacket(byte param0) {
         int var8_int = 0;
         String[][] dupTemp$0 = null;
         long[][] dupTemp$1 = null;
@@ -360,7 +360,7 @@ final class SoftwareMeshGeometry {
             var6.unlink(83);
             return;
           }
-          DebouncedFieldValidator.a((Throwable) null, (byte) -101, "HS1: " + TooltipStyle.a((byte) 92));
+          DebouncedFieldValidator.a((Throwable) null, (byte) -101, "HS1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
           mc.a((byte) -126);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -382,7 +382,7 @@ final class SoftwareMeshGeometry {
           this.field_O[var6] = (short)(this.field_O[var6] * param1 / param3);
           var6++;
         }
-        this.a(param2 ^ -6671);
+        this.invalidateGeometryBounds(param2 ^ -6671);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -393,7 +393,7 @@ final class SoftwareMeshGeometry {
         field_K = null;
     }
 
-    final void a(byte param0) {
+    final void computeGeometryBounds(byte param0) {
         int var8 = 0;
         int var2;
         int var3;

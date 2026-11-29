@@ -35,7 +35,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           if (param1 != -115) {
             return true;
           }
-          var3 = gi.a(98, param2);
+          var3 = gi.reverseString(98, param2);
           stackIn_8_0 = (-1 != param0.indexOf(param2)) || (-1 != param0.indexOf(var3));
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

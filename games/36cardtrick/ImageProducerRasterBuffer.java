@@ -53,7 +53,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             ll.drawRasterToCanvas(0, (byte) 115, param0, 0);
             return;
           }
-          if (cd.field_e != 0) {
+          if (SecondaryLinkDeque.field_e != 0) {
             nl.a(param0, -125);
             return;
           }
@@ -207,24 +207,24 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             return (aa) (stackIn_7_0);
           }
           var6 = (CharSequence) ((Object) param1);
-          var2 = ff.a((byte) 116, var6);
+          var2 = LoginCredentials.normalizeAccountName((byte) 116, var6);
           if (var2 == null) {
             stackIn_10_0 = null;
             return (aa) (stackIn_10_0);
           }
-          var3 = (aa) (AsyncUrlDownload.field_d.a(-78, (long)var2.hashCode()));
+          var3 = (aa) (AsyncUrlDownload.field_d.findFirstByKey(-78, (long)var2.hashCode()));
           if (param0 != 0) {
             stackIn_13_0 = (aa) null;
             return stackIn_13_0;
           }
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_gb);
-            var4 = ff.a((byte) 116, var7);
+            var4 = LoginCredentials.normalizeAccountName((byte) 116, var7);
             if (var4.equals(var2)) {
               stackIn_19_0 = var3;
               return stackIn_19_0;
             }
-            var3 = (aa) (AsyncUrlDownload.field_d.a(26847));
+            var3 = (aa) (AsyncUrlDownload.field_d.findNextByKey(26847));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

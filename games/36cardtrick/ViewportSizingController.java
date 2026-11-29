@@ -34,7 +34,7 @@ final class ViewportSizingController {
           this.enterFullscreen(-67);
         }
         this.field_q.resizeViewport(-23603, this.field_p, this.field_v);
-        vd.field_w = false;
+        QuickChatPhraseDefinition.field_w = false;
         FullscreenFocusCanvas var2 = qa.createFullscreenCanvas(0, this.field_p, 0, 17651, jk.field_a, this.field_v);
         if (var2 == null) {
           this.restoreWindowedSize((byte) 10);

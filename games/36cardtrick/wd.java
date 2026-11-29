@@ -237,30 +237,30 @@ final class wd {
     final static void a(int param0) {
         if (param0 != 31668) {
           field_e = (AudioOutput) null;
-          if (cd.field_e == 10) {
+          if (SecondaryLinkDeque.field_e == 10) {
             DebouncedFieldValidator.c(-128);
-            cd.field_e = 11;
+            SecondaryLinkDeque.field_e = 11;
             sg.field_b = true;
             return;
           }
           if (!NetworkGameClient.b(true)) {
             DebouncedFieldValidator.c(-128);
-            cd.field_e = 11;
+            SecondaryLinkDeque.field_e = 11;
             sg.field_b = true;
             return;
           }
           sg.field_b = true;
           return;
         }
-        if (cd.field_e == 10) {
+        if (SecondaryLinkDeque.field_e == 10) {
           DebouncedFieldValidator.c(-128);
-          cd.field_e = 11;
+          SecondaryLinkDeque.field_e = 11;
           sg.field_b = true;
           return;
         }
         if (!NetworkGameClient.b(true)) {
           DebouncedFieldValidator.c(-128);
-          cd.field_e = 11;
+          SecondaryLinkDeque.field_e = 11;
           sg.field_b = true;
           return;
         }

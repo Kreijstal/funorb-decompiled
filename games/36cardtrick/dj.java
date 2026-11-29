@@ -14,7 +14,7 @@ final class dj {
         if (param0 != 0) {
           return -27;
         }
-        return qd.field_a;
+        return IntrusiveDequeIterator.field_a;
     }
 
     public static void clearStaticReferences(int param0) {

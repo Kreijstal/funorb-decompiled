@@ -21,7 +21,7 @@ final class ha {
         RuntimeException var3_ref = null;
         var5 = Main.field_T;
         try {
-          var3 = jl.a(false, param0, param2);
+          var3 = EmailLoginCredentials.a(false, param0, param2);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;
@@ -96,17 +96,17 @@ final class ha {
             if (ByteArrayStore.field_a == ra.field_b) {
               if (param3) {
                 var10 = (String) null;
-                sh.field_k = AccountServiceResult.a(-108, false, cd.field_a, (String) null, param1);
+                sh.field_k = AccountServiceResult.a(-108, false, SecondaryLinkDeque.field_a, (String) null, param1);
               } else {
                 sh.field_k = tb.a(param1, param5, (byte) -18, false);
               }
               NetworkArchiveRequest.field_r.position = 0;
               NetworkArchiveRequest.field_r.writeByte(-9469, 14);
-              NetworkArchiveRequest.field_r.writeByte(-9469, sh.field_k.a((byte) -24).field_b);
-              fe.a((byte) -118, -1);
-              ra.field_b = vd.field_q;
+              NetworkArchiveRequest.field_r.writeByte(-9469, sh.field_k.getCredentialType((byte) -24).field_b);
+              LoginCredentialType.a((byte) -118, -1);
+              ra.field_b = QuickChatPhraseDefinition.field_q;
             }
-            if (ra.field_b == vd.field_q &&
+            if (ra.field_b == QuickChatPhraseDefinition.field_q &&
               r.a(1, (byte) 122)) {
               var6_int = EmailFormatValidator.field_j.readUnsignedByte(94);
               if (var6_int == 0) {
@@ -114,7 +114,7 @@ final class ha {
               } else {
                 ra.field_b = field_a;
                 al.field_a = -1;
-                pd.field_l = var6_int;
+                WeightedCacheEntry.field_l = var6_int;
               }
               EmailFormatValidator.field_j.position = 0;
             }
@@ -129,7 +129,7 @@ final class ha {
             if (ProgressDialog.field_eb == ra.field_b &&
               r.a(1, (byte) 121)) {
               var6_intLifetime1 = EmailFormatValidator.field_j.readUnsignedByte(34);
-              pd.field_l = var6_intLifetime1;
+              WeightedCacheEntry.field_l = var6_intLifetime1;
               ia.field_b = null;
               EmailFormatValidator.field_j.position = 0;
               if (0 != var6_intLifetime1 &&
@@ -153,7 +153,7 @@ final class ha {
             }
             if (ra.field_b == vg.field_a &&
               ValidationStatusIcon.a(false)) {
-              cd.field_a = EmailFormatValidator.field_j.readLong(true);
+              SecondaryLinkDeque.field_a = EmailFormatValidator.field_j.readLong(true);
               NanoFrameTimer.field_f = EmailFormatValidator.field_j.readUnsignedByte(-109);
               EmailFormatValidator.field_j.readUnsignedByte(-103);
               ArchiveIndex.field_c = EmailFormatValidator.field_j.readUnsignedShort((byte) 72);
@@ -182,11 +182,11 @@ final class ha {
               }
               ri.field_c = EmailFormatValidator.field_j.readString(false);
               var12 = (CharSequence) ((Object) ri.field_c);
-              aa.field_fb = ff.a((byte) 116, var12);
+              aa.field_fb = LoginCredentials.normalizeAccountName((byte) 116, var12);
               IntrusiveNode.field_b = EmailFormatValidator.field_j.readUnsignedByte(-117);
               ra.field_b = ad.field_q;
-              if (sh.field_k.a((byte) -24) != tf.field_o) {
-                if (sh.field_k.a((byte) -24) == SectorCacheStore.field_h) {
+              if (sh.field_k.getCredentialType((byte) -24) != StrongCacheEntry.field_o) {
+                if (sh.field_k.getCredentialType((byte) -24) == SectorCacheStore.field_h) {
                   oj.field_e.rememberLoginMethod(PasswordValidator.g(-120), 0);
                 }
               } else {
@@ -206,7 +206,7 @@ final class ha {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(new Object[]{eh.decodeBase37DisplayName(0, cd.field_a)}, "zap", (byte) 111, PasswordValidator.g(-125));
+                  JavaScriptBridge.callWithArguments(new Object[]{eh.decodeBase37DisplayName(0, SecondaryLinkDeque.field_a)}, "zap", (byte) 111, PasswordValidator.g(-125));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
@@ -220,24 +220,24 @@ final class ha {
                 kb.field_e[var8Lifetime1] = kb.field_e[var8Lifetime1] + 50;
               }
               EmailFormatValidator.field_j.setCipherSeed(kb.field_e, 8);
-              stackIn_73_0 = pd.field_l;
+              stackIn_73_0 = WeightedCacheEntry.field_l;
               return stackIn_73_0;
             }
             if (field_a == ra.field_b &&
               ValidationStatusIcon.a(false)) {
               mc.a((byte) -125);
-              if (7 == pd.field_l &&
+              if (7 == WeightedCacheEntry.field_l &&
                 !UiWidget.field_w) {
                 UiWidget.field_w = true;
                 stackIn_79_0 = -1;
                 return stackIn_79_0;
               }
-              if (pd.field_l == 7) {
-                pd.field_l = 3;
+              if (WeightedCacheEntry.field_l == 7) {
+                WeightedCacheEntry.field_l = 3;
               }
               e.field_a = EmailFormatValidator.field_j.readString(false);
               UiWidget.field_w = false;
-              stackIn_84_0 = pd.field_l;
+              stackIn_84_0 = WeightedCacheEntry.field_l;
               return stackIn_84_0;
             }
             if (param2 < 7) {

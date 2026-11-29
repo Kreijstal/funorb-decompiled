@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class vd extends DualLinkNode {
+final class QuickChatPhraseDefinition extends DualLinkNode {
     static cc field_q;
     static volatile int field_s;
     private int[][] field_v;
@@ -18,7 +18,7 @@ final class vd extends DualLinkNode {
     static int field_u;
     static String field_n;
 
-    private final void a(int param0, PacketBuffer param1, byte param2) {
+    private final void decodeField(int param0, PacketBuffer param1, byte param2) {
         int[] array$0 = null;
         int var9 = 0;
         RuntimeException stackIn_21_0 = null;
@@ -64,7 +64,7 @@ final class vd extends DualLinkNode {
               }
             }
           } else {
-            this.field_o = rh.a('<', param1.readString(false), -124);
+            this.field_o = rh.splitOnCharacter('<', param1.readString(false), -124);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -81,7 +81,7 @@ final class vd extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void notifyBrowserOfResize(int param0, int param1) {
         try {
           try {
             JavaScriptBridge.callWithArguments(new Object[]{new Integer(param0)}, "resizing", (byte) 115, PasswordValidator.g(-123));
@@ -122,7 +122,7 @@ final class vd extends DualLinkNode {
             RichTextWidget.field_F = param13;
             kj.field_t = param1;
             if (param5 < 44) {
-              vd.clearStaticReferences(65);
+              QuickChatPhraseDefinition.clearStaticReferences(65);
             }
             if (null != td.field_b.field_x) {
               try {
@@ -159,7 +159,7 @@ final class vd extends DualLinkNode {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void decode(byte param0, PacketBuffer param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -173,14 +173,14 @@ final class vd extends DualLinkNode {
           while (true) {
             var3_int = param1.readUnsignedByte(91);
             if (0 != var3_int) {
-              this.a(var3_int, param1, (byte) 117);
+              this.decodeField(var3_int, param1, (byte) 117);
               continue;
             }
             break;
           }
           if (param0 < 29) {
             var5 = (PlatformTaskDispatcher) null;
-            vd.a(73, -78, true, -52L, -55, -9, (String) null, -34, -78, -25, -16, 3, (PlatformTaskDispatcher) null, false);
+            QuickChatPhraseDefinition.a(73, -78, true, -52L, -55, -9, (String) null, -34, -78, -25, -16, 3, (PlatformTaskDispatcher) null, false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -197,7 +197,7 @@ final class vd extends DualLinkNode {
         }
     }
 
-    final String b(byte param0) {
+    final String getTemplatePreview(byte param0) {
         int var3 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -230,7 +230,7 @@ final class vd extends DualLinkNode {
         field_l = null;
     }
 
-    final void c(byte param0) {
+    final void markLinkedPhraseIdsGlobal(byte param0) {
         int var2 = 0;
         int var3 = Main.field_T;
         int var2Lifetime1;
@@ -242,7 +242,7 @@ final class vd extends DualLinkNode {
         var2Lifetime1 = -85 % ((param0 - 62) / 63);
     }
 
-    vd() {
+    QuickChatPhraseDefinition() {
     }
 
     static {

@@ -59,10 +59,10 @@ final class ProgressDialog extends ResizableModalDialog {
 
     final void drawDialogBackground(int param0, byte param1, int param2) {
         super.drawDialogBackground(param0, param1, param2);
-        vd.field_p.drawCentred(this.field_bb, param0 + (this.field_h >> 1), param2 + 103, 16777215, -1);
+        QuickChatPhraseDefinition.field_p.drawCentred(this.field_bb, param0 + (this.field_h >> 1), param2 + 103, 16777215, -1);
         if (this.field_db != null) {
           SoftwareRasterizer.drawHorizontalLine(20 + param0, -7 + param2 + 120, 260, 8421504);
-          vd.field_p.drawParagraph(this.field_db, 20 + param0, 120 + (param2 + 8), 260, 100, 16777215, -1, 1, 0, vd.field_p.field_s);
+          QuickChatPhraseDefinition.field_p.drawParagraph(this.field_db, 20 + param0, 120 + (param2 + 8), 260, 100, 16777215, -1, 1, 0, QuickChatPhraseDefinition.field_p.field_s);
         }
     }
 
@@ -71,7 +71,7 @@ final class ProgressDialog extends ResizableModalDialog {
           ProxyAuthenticationRequiredException.field_a == param1) {
           return;
         }
-        param1.setMusicVolume(fe.field_a * 64 / 80);
+        param1.setMusicVolume(LoginCredentialType.field_a * 64 / 80);
         if (param0) {
           param1.resetWhileDetached();
         }
@@ -125,7 +125,7 @@ final class ProgressDialog extends ResizableModalDialog {
         try {
           this.field_db = param1;
           if (null != this.field_db) {
-            var3_int = vd.field_p.textHeight(this.field_db, 260, vd.field_p.field_s);
+            var3_int = QuickChatPhraseDefinition.field_p.textHeight(this.field_db, 260, QuickChatPhraseDefinition.field_p.field_s);
             this.setCenteredSize(var3_int + 150, 300, -1);
           }
           this.field_Y = new StripedProgressWidget(13, 50, 274, 30, 15, 2113632, 4210752);

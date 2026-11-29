@@ -141,7 +141,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!pg.a(false, var4)) {
+          if (!WeightedObjectCache.isValidDecimalInteger(false, var4)) {
             stackIn_3_0 = ArchiveProvider.field_b;
             return stackIn_3_0;
           }

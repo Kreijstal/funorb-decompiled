@@ -136,7 +136,7 @@ final class db implements WidgetRenderer {
           NetworkArchiveRequest.field_q = new int[SpriteTextureProvider.field_c];
           FullscreenNoticeType.field_b = new int[SpriteTextureProvider.field_c];
           InteractiveWidget.field_y = new boolean[SpriteTextureProvider.field_c];
-          vd.field_r = new byte[SpriteTextureProvider.field_c][];
+          QuickChatPhraseDefinition.field_r = new byte[SpriteTextureProvider.field_c][];
           var18.position = -(8 * SpriteTextureProvider.field_c) + param1.length - 7;
           ConfirmedEmailAvailabilityValidator.field_l = var18.readUnsignedShort((byte) 72);
           if (!param0) {
@@ -178,7 +178,7 @@ final class db implements WidgetRenderer {
               var22 = new byte[var7];
               var20 = var22;
               var9 = var20;
-              vd.field_r[var4Lifetime5] = var22;
+              QuickChatPhraseDefinition.field_r[var4Lifetime5] = var22;
               var10 = 0;
               var11 = var18.readUnsignedByte(-102);
               if ((var11 & 1) == 0) {

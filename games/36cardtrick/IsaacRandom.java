@@ -180,21 +180,21 @@ final class IsaacRandom {
         this.field_a = 256;
     }
 
-    final static lb a(String param0, byte param1) {
+    final static AccountNameValidationResult a(String param0, byte param1) {
         RuntimeException var2 = null;
-        lb stackIn_2_0 = null;
-        lb stackIn_8_0 = null;
+        AccountNameValidationResult stackIn_2_0 = null;
+        AccountNameValidationResult stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= -43) {
-            stackIn_2_0 = (lb) null;
+            stackIn_2_0 = (AccountNameValidationResult) null;
             return stackIn_2_0;
           }
-          if (wh.field_a.a(640) &&
-            !param0.equals(wh.field_a.d(640))) {
+          if (wh.field_a.hasValidationResult(640) &&
+            !param0.equals(wh.field_a.getRequestedName(640))) {
             wh.field_a = AccountServiceResult.a(false, param0);
           }
           stackIn_8_0 = wh.field_a;
@@ -236,7 +236,7 @@ final class IsaacRandom {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = eh.decodeBase37DisplayName(0, fe.encodeBase37AccountName(param0, 75));
+          var2 = eh.decodeBase37DisplayName(0, LoginCredentialType.encodeBase37AccountName(param0, 75));
           if (var2 == null) {
             var2 = "";
           }

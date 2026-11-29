@@ -125,7 +125,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             var3 = ll.field_a;
           } else {
             if (param1 == BufferedRandomAccessFile.field_b) {
-              var3 = fe.field_d;
+              var3 = LoginCredentialType.field_d;
               this.field_q = this.field_q + 10;
               if (kb.a(false)) {
                 this.field_q = this.field_q + 20;
@@ -207,7 +207,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             }
             var1[var2] = new RgbSprite(ConfirmedEmailAvailabilityValidator.field_l, FrameTimer.field_a, kb.field_c[var2], FullscreenNoticeType.field_b[var2], NetworkArchiveRequest.field_q[var2], hb.field_a[var2], var22);
           } else {
-            var15 = vd.field_r[var2];
+            var15 = QuickChatPhraseDefinition.field_r[var2];
             var11 = var15;
             var9 = var11;
             var5 = var9;

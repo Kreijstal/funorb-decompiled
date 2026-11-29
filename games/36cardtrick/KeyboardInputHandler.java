@@ -19,8 +19,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             mh.field_b = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              var2_int < mi.field_c.length) {
-              var2_int = mi.field_c[var2_int];
+              var2_int < UsernameLoginCredentials.field_c.length) {
+              var2_int = UsernameLoginCredentials.field_c[var2_int];
               if (0 != (var2_int & 128)) {
                 var2_int = -1;
               }
@@ -110,8 +110,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             mh.field_b = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              mi.field_c.length > var2_int) {
-              var2_int = -129 & mi.field_c[var2_int];
+              UsernameLoginCredentials.field_c.length > var2_int) {
+              var2_int = -129 & UsernameLoginCredentials.field_c[var2_int];
             } else {
               var2_int = -1;
             }

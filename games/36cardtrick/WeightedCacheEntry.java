@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class pd extends DualLinkNode {
+abstract class WeightedCacheEntry extends DualLinkNode {
     int field_k;
     static int field_l;
     private static String field_z;
 
-    abstract boolean f(int param0);
+    abstract boolean isSoftReference(int param0);
 
-    abstract Object e(int param0);
+    abstract Object getValue(int param0);
 
-    pd(int param0) {
+    WeightedCacheEntry(int param0) {
         this.field_k = param0;
     }
 

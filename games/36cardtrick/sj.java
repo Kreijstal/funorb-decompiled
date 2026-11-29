@@ -140,7 +140,7 @@ final class sj {
           var1_int = RegistrationAgreementPane.field_E;
           var2 = 0;
           if (ValidatedTextField.field_R == 2) {
-            var3_long = -jl.field_c + id.correctedCurrentTimeMillis(87);
+            var3_long = -EmailLoginCredentials.field_c + id.correctedCurrentTimeMillis(87);
             var2 = (int)((10999L - var3_long) / 1000L);
             if (var2 < 0) {
               var2 = 0;
@@ -160,10 +160,10 @@ final class sj {
             var6 = me.field_a[var3];
             if (ValidatedTextField.field_R == 2 &&
               var2 == 1) {
-              if (tf.field_p.length <= ia.field_d.length) {
+              if (StrongCacheEntry.field_p.length <= ia.field_d.length) {
                 stackIn_19_0 = ia.field_d.length;
               } else {
-                stackIn_19_0 = tf.field_p.length;
+                stackIn_19_0 = StrongCacheEntry.field_p.length;
               }
               var7 = stackIn_19_0;
               if (ValidationStatusIcon.field_G.length > SoundCache.field_c.length) {

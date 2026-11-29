@@ -208,7 +208,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           var2 = param0.getParameter("username");
           if (var2 != null) {
             var3 = (CharSequence) ((Object) var2);
-            if (0L != fe.encodeBase37AccountName(var3, param1 ^ 18519)) {
+            if (0L != LoginCredentialType.encodeBase37AccountName(var3, param1 ^ 18519)) {
               return;
             }
           }

@@ -3,7 +3,7 @@
  */
 final class sl {
     static String field_c;
-    static ph field_b;
+    static SecondaryNodeHashTable field_b;
     static boolean field_a;
 
     public static void clearStaticReferences(int param0) {
@@ -18,13 +18,13 @@ final class sl {
         ia.field_a = (59 & param1) >> 4;
         if (param0 <= 77) {
           field_c = (String) null;
-          qd.field_c = param1 >> 2 & 3;
+          IntrusiveDequeIterator.field_c = param1 >> 2 & 3;
           if (!(2 >= ia.field_a)) {
             ia.field_a = 2;
           }
           AlphaWidgetContainer.field_E = param1 & 3;
-          if (!(qd.field_c <= 2)) {
-            qd.field_c = 2;
+          if (!(IntrusiveDequeIterator.field_c <= 2)) {
+            IntrusiveDequeIterator.field_c = 2;
           }
           if (AlphaWidgetContainer.field_E > 2) {
             AlphaWidgetContainer.field_E = 2;
@@ -32,13 +32,13 @@ final class sl {
           }
           return;
         }
-        qd.field_c = param1 >> 2 & 3;
+        IntrusiveDequeIterator.field_c = param1 >> 2 & 3;
         if (!(2 >= ia.field_a)) {
           ia.field_a = 2;
         }
         AlphaWidgetContainer.field_E = param1 & 3;
-        if (!(qd.field_c <= 2)) {
-          qd.field_c = 2;
+        if (!(IntrusiveDequeIterator.field_c <= 2)) {
+          IntrusiveDequeIterator.field_c = 2;
         }
         if (AlphaWidgetContainer.field_E <= 2) {
           return;

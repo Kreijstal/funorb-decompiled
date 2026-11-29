@@ -57,7 +57,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             stackIn_7_0 = dj.field_f;
             return stackIn_7_0;
           }
-          var3 = rh.a('.', param0, -68);
+          var3 = rh.splitOnCharacter('.', param0, -68);
           var4 = 17 % ((param1 + 44) / 33);
           if (2 > var3.length) {
             stackIn_11_0 = NanoFrameTimer.field_j;

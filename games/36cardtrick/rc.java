@@ -51,7 +51,7 @@ final class rc extends IntrusiveNode {
             rc.resetStaticState((byte) -48);
           }
           var3 = (CharSequence) ((Object) param1);
-          stackIn_3_0 = aa.field_fb.equals(ff.a((byte) 116, var3));
+          stackIn_3_0 = aa.field_fb.equals(LoginCredentials.normalizeAccountName((byte) 116, var3));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

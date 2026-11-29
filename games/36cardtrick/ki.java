@@ -83,7 +83,7 @@ final class ki extends DefaultTextWidgetRenderer {
     private ki(int param0, int param1, int param2) {
         this.field_s = param2;
         this.field_p = param0;
-        this.field_c = vd.field_p;
+        this.field_c = QuickChatPhraseDefinition.field_p;
         this.field_q = param1;
         this.field_r = eg.field_c;
     }

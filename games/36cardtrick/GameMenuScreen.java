@@ -12,7 +12,7 @@ final class GameMenuScreen {
     private Main field_d;
     private MenuSelectionState field_f;
 
-    final void a(byte param0) {
+    final void tickMenuPage(byte param0) {
         int var2;
         int var3;
         var3 = Main.field_T;
@@ -22,13 +22,13 @@ final class GameMenuScreen {
         }
         if (this.field_i == 2 &&
           this.field_b >= 150) {
-          this.a(false, (byte) 122, true, 0);
+          this.activateMenuItem(false, (byte) 122, true, 0);
         }
         while (true) {
           if (!GzipInflater.b((byte) -114)) {
             this.field_f.updatePointerSelection(this.findMenuItemAtPoint((byte) -22, ij.field_e, eg.field_b), (byte) 115, this.findMenuItemAtPoint((byte) -22, ResizableModalDialog.field_N, MouseInputHandler.field_a));
             if (this.field_f.field_k != -1) {
-              this.a(true, (byte) 122, this.field_f.c(-1), this.field_f.field_k);
+              this.activateMenuItem(true, (byte) 122, this.field_f.hasMenuActivationInput(-1), this.field_f.field_k);
             }
             if (dl.field_h != 0) {
               this.field_a = MouseInputHandler.field_a;
@@ -39,24 +39,24 @@ final class GameMenuScreen {
           if (tb.field_d != 13) {
             if (DisplayNameSelectionPanel.field_G[this.field_i].length == 1 &&
               tb.field_d == 84) {
-              this.a(false, (byte) 122, true, 0);
+              this.activateMenuItem(false, (byte) 122, true, 0);
               continue;
             }
-            this.a(true);
+            this.updateHighscoresAndMenuNavigation(true);
             if (this.field_f.field_k == -1) {
               continue;
             }
-            this.a(false, (byte) 121, this.field_f.c(-1), this.field_f.field_k);
+            this.activateMenuItem(false, (byte) 121, this.field_f.hasMenuActivationInput(-1), this.field_f.field_k);
             continue;
           }
           if (this.field_i == 1) {
-            this.a(false, (byte) 119, true, 0);
+            this.activateMenuItem(false, (byte) 119, true, 0);
             continue;
           }
           var2 = 0;
           while (var2 < DisplayNameSelectionPanel.field_G[this.field_i].length) {
             if (DisplayNameSelectionPanel.field_G[this.field_i][var2] == 17) {
-              this.a(false, (byte) 119, true, var2);
+              this.activateMenuItem(false, (byte) 119, true, var2);
               break;
             }
             var2++;
@@ -140,7 +140,7 @@ final class GameMenuScreen {
         }
     }
 
-    private final void d(int param0) {
+    private final void drawHighscores(int param0) {
         String var2;
         uh var3;
         int var4;
@@ -279,7 +279,7 @@ final class GameMenuScreen {
         ArchiveSourceManager.field_c.field_J[0][2] = 16777215;
         ArchiveSourceManager.field_c.field_J[0][1] = 6697779;
         if (param0 < 82) {
-          this.a(-8, -35, -46);
+          this.drawMenuPage(-8, -35, -46);
         }
         ArchiveSourceManager.field_c.drawParagraph(var2, 211, 166, 389, qa.field_b.field_s * 8, 0, -1, 1, 1, qa.field_b.field_s + qa.field_b.field_x);
         ArchiveSourceManager.field_c.field_J[0][2] = 1;
@@ -296,9 +296,9 @@ final class GameMenuScreen {
           discarded$1 = this.findMenuItemAtPoint((byte) 37, -63, 74);
         }
         for (var4 = 0; DisplayNameSelectionPanel.field_G[this.field_i].length > var4; var4++) {
-          var5 = this.b(var4, 9996);
+          var5 = this.getMenuItemTop(var4, 9996);
           var6 = ia.field_c[DisplayNameSelectionPanel.field_G[this.field_i][var4]];
-          if (this.a(var4, (byte) -33) + var6.field_q <= param2 &&
+          if (this.getMenuItemLeft(var4, (byte) -33) + var6.field_q <= param2 &&
             param2 < this.getMenuItemRightEdge(param0 - 24111, var4) &&
             param1 >= var5 &&
             this.getMenuItemHeight(var4, (byte) 17) + var5 > param1) {
@@ -352,7 +352,7 @@ final class GameMenuScreen {
                 break;
               }
               var7_ref_String = param0.substring(var6_int + 2, var5);
-              if (!pg.a(false, (CharSequence) ((Object) var7_ref_String))) {
+              if (!WeightedObjectCache.isValidDecimalInteger(false, (CharSequence) ((Object) var7_ref_String))) {
                 continue;
               }
               if (var3_int <= var5) {
@@ -386,7 +386,7 @@ final class GameMenuScreen {
               break;
             }
             var9 = param0.substring(2 + var8Lifetime1, var5Lifetime1);
-            if (!pg.a(false, (CharSequence) ((Object) var9))) {
+            if (!WeightedObjectCache.isValidDecimalInteger(false, (CharSequence) ((Object) var9))) {
               continue;
             }
             if (var3_int <= var5Lifetime1) {
@@ -421,7 +421,7 @@ final class GameMenuScreen {
         }
     }
 
-    private final int b(int param0, int param1) {
+    private final int getMenuItemTop(int param0, int param1) {
         int var3;
         int var4;
         var4 = Main.field_T;
@@ -462,12 +462,12 @@ final class GameMenuScreen {
           field_c = (int[]) null;
         }
         RgbSprite var3 = ia.field_c[DisplayNameSelectionPanel.field_G[this.field_i][param1]];
-        return this.a(param1, (byte) 119) + var3.field_q + var3.field_p;
+        return this.getMenuItemLeft(param1, (byte) 119) + var3.field_q + var3.field_p;
     }
 
-    final static void c(int param0) {
+    final static void resetMenuAndDialogState(int param0) {
         gh.field_g = false;
-        tf.field_p = null;
+        StrongCacheEntry.field_p = null;
         ValidationStatusIcon.field_G = null;
         if (param0 != 3) {
           return;
@@ -484,7 +484,7 @@ final class GameMenuScreen {
         field_c = null;
     }
 
-    private final void a(boolean param0) {
+    private final void updateHighscoresAndMenuNavigation(boolean param0) {
         int var3;
         var3 = Main.field_T;
         if (!param0) {
@@ -548,13 +548,13 @@ final class GameMenuScreen {
           }
         } else if (this.field_i != 5 &&
           this.field_i != 10) {
-          this.field_f.b((byte) 76);
+          this.field_f.applyHorizontalKeyboardNavigation((byte) 76);
         } else {
-          this.field_f.c((byte) 111);
+          this.field_f.applyVerticalKeyboardNavigation((byte) 111);
         }
     }
 
-    final void a(int param0, boolean param1) {
+    final void initializeMenuPageSelection(int param0, boolean param1) {
         if (param0 != -31102) {
           this.field_g = -20;
         }
@@ -568,12 +568,12 @@ final class GameMenuScreen {
           dj.field_a != -1) {
           var3 = this.field_f.field_k;
         }
-        this.field_f.a(param0 + 31007, this.findMenuItemAtPoint((byte) -22, ij.field_e, eg.field_b), var3, param1);
+        this.field_f.initializeSelection(param0 + 31007, this.findMenuItemAtPoint((byte) -22, ij.field_e, eg.field_b), var3, param1);
         this.field_b = 0;
         this.field_g = -1;
     }
 
-    private final void a(boolean param0, byte param1, boolean param2, int param3) {
+    private final void activateMenuItem(boolean param0, byte param1, boolean param2, int param3) {
         Throwable decompiledCaughtException = null;
         int var5 = 0;
         int var6 = 0;
@@ -600,18 +600,18 @@ final class GameMenuScreen {
                 regionExit2: {
                   if (var8 == 5) {
                     if (param2) {
-                      this.field_d.a(11246, 3, 6, param0);
+                      this.field_d.startMenuTransition(11246, 3, 6, param0);
                     }
                   } else {
                     if (var8 == 6) {
                       if ((param2)) {
-                        this.field_d.a(11246, 5, 8, param0);
+                        this.field_d.startMenuTransition(11246, 5, 8, param0);
                       }
                       break regionExit1;
                     }
                     if (21 == var8) {
                       if (param2) {
-                        this.field_d.a(11246, 5, 7, param0);
+                        this.field_d.startMenuTransition(11246, 5, 7, param0);
                       }
                     } else {
                       if (var8 != 8) {
@@ -619,7 +619,7 @@ final class GameMenuScreen {
                           17 != var8) {
                           if (11 == var8) {
                             if ((param2)) {
-                              this.field_d.a(11246, 0, 6, param0);
+                              this.field_d.startMenuTransition(11246, 0, 6, param0);
                             }
                           } else {
                             if (var8 == 12) {
@@ -634,17 +634,17 @@ final class GameMenuScreen {
                                 if (!param2) {
                                   break regionExit2;
                                 }
-                                this.field_d.a(11246, 4, 6, param0);
+                                this.field_d.startMenuTransition(11246, 4, 6, param0);
                               } else {
                                 if (var8 != 13 &&
                                   var8 != 16) {
                                   if (var8 == 1) {
-                                    if (this.field_f.e(14354)) {
+                                    if (this.field_f.isNextOptionRequested(14354)) {
                                       this.field_d.field_cb = null;
                                       this.field_d.field_P = null;
                                       this.field_d.field_C = (1 + this.field_d.field_C) % 2;
                                     }
-                                    if (!this.field_f.b(2)) {
+                                    if (!this.field_f.isPreviousOptionRequested(2)) {
                                       break regionExit2;
                                     }
                                     if (this.field_d.field_C == 0) {
@@ -656,20 +656,20 @@ final class GameMenuScreen {
                                   } else {
                                     if (3 == var8) {
                                       var6 = mf.field_i;
-                                      if (this.field_f.e(14354)) {
+                                      if (this.field_f.isNextOptionRequested(14354)) {
                                         DequeWidgetContainer.a(-114);
                                       }
-                                      if (this.field_f.b(2)) {
+                                      if (this.field_f.isPreviousOptionRequested(2)) {
                                         id.a((byte) 100);
                                       }
-                                      if (this.field_f.d((byte) 68)) {
-                                        wf.a(0, -124);
+                                      if (this.field_f.isHomePressed((byte) 68)) {
+                                        wf.setMusicVolume(0, -124);
                                       }
-                                      if (this.field_f.d(-12819)) {
-                                        wf.a(80, -122);
+                                      if (this.field_f.isEndPressed(-12819)) {
+                                        wf.setMusicVolume(80, -122);
                                       }
                                       if (this.field_f.isPointerPressActive((byte) -127)) {
-                                        var8 = eg.field_b - this.a(param3, (byte) 97) - t.field_i;
+                                        var8 = eg.field_b - this.getMenuItemLeft(param3, (byte) 97) - t.field_i;
                                         if (var8 > 0) {
                                           if (var8 >= 80) {
                                             var9 = 80;
@@ -679,7 +679,7 @@ final class GameMenuScreen {
                                         } else {
                                           var9 = 0;
                                         }
-                                        wf.a(var9, -28);
+                                        wf.setMusicVolume(var9, -28);
                                       }
                                       if (mf.field_i == var6) {
                                         var8_ref_Object = AccountCreationResultPanel.field_tb;
@@ -727,40 +727,40 @@ final class GameMenuScreen {
                                             nb.field_e = 0;
                                             db.field_m = 0;
                                             ij.field_h.clear(29026);
-                                            this.field_d.a(11246, 0, 5, param0);
+                                            this.field_d.startMenuTransition(11246, 0, 5, param0);
                                             break regionExit1;
                                         }
                                       }
-                                      var7 = fe.field_a;
-                                      if (this.field_f.e(14354)) {
+                                      var7 = LoginCredentialType.field_a;
+                                      if (this.field_f.isNextOptionRequested(14354)) {
                                         if (var7 >= 70) {
                                           var7 = 80;
                                         } else {
                                           var7 += 10;
                                         }
                                       }
-                                      if (this.field_f.b(2)) {
+                                      if (this.field_f.isPreviousOptionRequested(2)) {
                                         if (var7 > 10) {
                                           var7 -= 10;
                                         } else {
                                           var7 = 0;
                                         }
                                       }
-                                      if (this.field_f.d((byte) 68)) {
+                                      if (this.field_f.isHomePressed((byte) 68)) {
                                         var7 = 0;
                                       }
-                                      if (this.field_f.d(-12819)) {
+                                      if (this.field_f.isEndPressed(-12819)) {
                                         var7 = 80;
                                       }
                                       if (this.field_f.isPointerPressActive((byte) -54)) {
-                                        var8 = eg.field_b - (this.a(param3, (byte) 69) + t.field_i);
+                                        var8 = eg.field_b - (this.getMenuItemLeft(param3, (byte) 69) + t.field_i);
                                         if (var8 > 0) {
                                           var7 = (var8 < 80) ? var8 : 80;
                                         } else {
                                           var7 = 0;
                                         }
                                       }
-                                      if (fe.field_a == var7) {
+                                      if (LoginCredentialType.field_a == var7) {
                                         break regionExit2;
                                       }
                                       MouseInputHandler.a(var7, 0);
@@ -776,9 +776,9 @@ final class GameMenuScreen {
                                       if (this.field_i != 9) {
                                         break regionExit2;
                                       }
-                                      this.field_d.a(this.field_i, param0, 10, -112);
+                                      this.field_d.startPackedMenuTransition(this.field_i, param0, 10, -112);
                                     } else {
-                                      this.field_d.a(this.field_i, param0, this.field_i, -123);
+                                      this.field_d.startPackedMenuTransition(this.field_i, param0, this.field_i, -123);
                                     }
                                   }
                                 }
@@ -790,15 +790,15 @@ final class GameMenuScreen {
                         if (param2) {
                           if (this.field_i != 6) {
                             if (10 == this.field_i) {
-                              this.field_d.a(11246, 0, 5, param0);
+                              this.field_d.startMenuTransition(11246, 0, 5, param0);
                             } else {
                               if (this.field_i == 5) {
-                                this.field_d.a(11246, 0, 5, param0);
+                                this.field_d.startMenuTransition(11246, 0, 5, param0);
                               } else {
                                 if (MarkerSliderWidget.field_E[this.field_i]) {
-                                  this.field_d.a(11246, this.field_i, 4, param0);
+                                  this.field_d.startMenuTransition(11246, this.field_i, 4, param0);
                                 } else {
-                                  this.field_d.a(11246, ProgressDialog.field_X, 6, param0);
+                                  this.field_d.startMenuTransition(11246, ProgressDialog.field_X, 6, param0);
                                 }
                               }
                             }
@@ -807,19 +807,19 @@ final class GameMenuScreen {
                           if (dl.d(0)) {
                             if (nb.field_e <= 0 &&
                               AgeValidator.field_m <= 0) {
-                              this.field_d.a(11246, 0, 5, param0);
+                              this.field_d.startMenuTransition(11246, 0, 5, param0);
                             } else {
-                              this.field_d.a(11246, 9, 7, param0);
+                              this.field_d.startMenuTransition(11246, 9, 7, param0);
                             }
                             break regionExit1;
                           }
                           if (nb.field_e > 0) {
-                            this.field_d.a(11246, 10, 7, param0);
+                            this.field_d.startMenuTransition(11246, 10, 7, param0);
                           } else {
                             if (AgeValidator.field_m == 0) {
-                              this.field_d.a(11246, 0, 5, param0);
+                              this.field_d.startMenuTransition(11246, 0, 5, param0);
                             } else {
-                              this.field_d.a(11246, 5, 7, param0);
+                              this.field_d.startMenuTransition(11246, 5, 7, param0);
                             }
                           }
                         }
@@ -838,44 +838,44 @@ final class GameMenuScreen {
                 }
               } else {
                 if (param2) {
-                  this.field_d.c(76, 0);
+                  this.field_d.setRoundState(76, 0);
                   if (!dl.d(0)) {
                     if (0 >= nb.field_e) {
                       if (AgeValidator.field_m == 0) {
-                        this.field_d.a(11246, 0, 6, param0);
+                        this.field_d.startMenuTransition(11246, 0, 6, param0);
                       } else {
-                        this.field_d.a(11246, 5, 8, param0);
+                        this.field_d.startMenuTransition(11246, 5, 8, param0);
                       }
                     } else {
-                      this.field_d.a(11246, 10, 8, param0);
+                      this.field_d.startMenuTransition(11246, 10, 8, param0);
                     }
                   } else {
                     if (nb.field_e <= 0 &&
                       AgeValidator.field_m <= 0) {
-                      this.field_d.a(11246, 0, 6, param0);
+                      this.field_d.startMenuTransition(11246, 0, 6, param0);
                     } else {
-                      this.field_d.a(11246, 9, 8, param0);
+                      this.field_d.startMenuTransition(11246, 9, 8, param0);
                     }
                   }
                 }
               }
             } else {
               if (param2) {
-                this.field_d.c(126, 1);
+                this.field_d.setRoundState(126, 1);
                 ProgressDialog.a(false, lc.field_a[1], false);
-                this.field_d.a(11246, 1, 1, param0);
+                this.field_d.startMenuTransition(11246, 1, 1, param0);
               }
             }
           } else {
             if (param2) {
-              this.field_d.l(0);
-              this.field_d.a(11246, 0, 1, param0);
+              this.field_d.resetGameSession(0);
+              this.field_d.startMenuTransition(11246, 0, 1, param0);
             }
           }
         }
     }
 
-    private final void a(int param0, int param1, boolean param2, int param3, int param4) {
+    private final void drawMenuItem(int param0, int param1, boolean param2, int param3, int param4) {
         int stackIn_3_0 = 0;
         int stackIn_27_0 = 0;
         int stackIn_34_0 = 0;
@@ -899,8 +899,8 @@ final class GameMenuScreen {
         int var14Lifetime1;
         var19 = Main.field_T;
         var7 = 62 % ((param4 + 48) / 48);
-        var6 = this.b(param1, 9996) + param3;
-        var8 = this.a(param1, (byte) 125);
+        var6 = this.getMenuItemTop(param1, 9996) + param3;
+        var8 = this.getMenuItemLeft(param1, (byte) 125);
         param1 = DisplayNameSelectionPanel.field_G[this.field_i][param1];
         stackIn_3_0 = (param2) ? 4086842 : 4405028;
         var9 = stackIn_3_0;
@@ -919,8 +919,8 @@ final class GameMenuScreen {
           var9 = 3684698;
           var10 = 1;
         }
-        var11 = ia.field_c[this.a((byte) -121, param1) + param1];
-        ae.a(var11, var8, var6, var9, 32, param0);
+        var11 = ia.field_c[this.getMenuItemSpriteVariant((byte) -121, param1) + param1];
+        GridMaskedRaster.drawGridMaskedGrayModulatedSprite(var11, var8, var6, var9, 32, param0);
         if (var10 != 0) {
           var12 = var11.field_p;
           var13 = var11.field_o;
@@ -939,37 +939,37 @@ final class GameMenuScreen {
             var18 = 5059597;
           }
           if (var11.field_p == ia.field_c[0].field_p) {
-            ae.a(var14, var6, var12, var15, 32, param0);
-            ae.a(var14, var6 + 1, var12, var15, 32, param0);
-            ae.b(var14, 2 + var6, var13 - 2, var15, 32, param0);
-            ae.b(1 + var14, 2 + var6, -2 + var13, var15, 32, param0);
-            ae.a(2 + var14, -2 + var6 + var13, var12 - 2, var17, 32, param0);
-            ae.a(2 + var14, var13 + var6 - 1, var12 - 2, var17, 32, param0);
-            ae.b(-1 + var14 + var12, var6 + 2, -2 + var13, var17, 32, param0);
-            ae.b(var14 + (var12 - 2), var6 + 2, -2 + var13, var17, 32, param0);
-            ae.a(2 + var14, 2 + var6, var12 - 4, var16, 32, param0);
-            ae.a(var14 + 2, 3 + var6, -4 + var12, var16, 32, param0);
-            ae.b(2 + var14, var6 + 4, -6 + var13, var16, 32, param0);
-            ae.b(3 + var14, var6 + 4, -6 + var13, var16, 32, param0);
-            ae.a(4 + var14, var6 - (-var13 + 4), -6 + var12, var18, 32, param0);
-            ae.a(4 + var14, -3 + var6 + var13, -6 + var12, var18, 32, param0);
-            ae.b(-4 + (var14 + var12), 4 + var6, -8 + var13, var18, 32, param0);
-            ae.b(-3 + var14 + var12, var6 + 4, -8 + var13, var18, 32, param0);
+            GridMaskedRaster.drawGridMaskedHorizontalLine(var14, var6, var12, var15, 32, param0);
+            GridMaskedRaster.drawGridMaskedHorizontalLine(var14, var6 + 1, var12, var15, 32, param0);
+            GridMaskedRaster.drawGridMaskedVerticalLine(var14, 2 + var6, var13 - 2, var15, 32, param0);
+            GridMaskedRaster.drawGridMaskedVerticalLine(1 + var14, 2 + var6, -2 + var13, var15, 32, param0);
+            GridMaskedRaster.drawGridMaskedHorizontalLine(2 + var14, -2 + var6 + var13, var12 - 2, var17, 32, param0);
+            GridMaskedRaster.drawGridMaskedHorizontalLine(2 + var14, var13 + var6 - 1, var12 - 2, var17, 32, param0);
+            GridMaskedRaster.drawGridMaskedVerticalLine(-1 + var14 + var12, var6 + 2, -2 + var13, var17, 32, param0);
+            GridMaskedRaster.drawGridMaskedVerticalLine(var14 + (var12 - 2), var6 + 2, -2 + var13, var17, 32, param0);
+            GridMaskedRaster.drawGridMaskedHorizontalLine(2 + var14, 2 + var6, var12 - 4, var16, 32, param0);
+            GridMaskedRaster.drawGridMaskedHorizontalLine(var14 + 2, 3 + var6, -4 + var12, var16, 32, param0);
+            GridMaskedRaster.drawGridMaskedVerticalLine(2 + var14, var6 + 4, -6 + var13, var16, 32, param0);
+            GridMaskedRaster.drawGridMaskedVerticalLine(3 + var14, var6 + 4, -6 + var13, var16, 32, param0);
+            GridMaskedRaster.drawGridMaskedHorizontalLine(4 + var14, var6 - (-var13 + 4), -6 + var12, var18, 32, param0);
+            GridMaskedRaster.drawGridMaskedHorizontalLine(4 + var14, -3 + var6 + var13, -6 + var12, var18, 32, param0);
+            GridMaskedRaster.drawGridMaskedVerticalLine(-4 + (var14 + var12), 4 + var6, -8 + var13, var18, 32, param0);
+            GridMaskedRaster.drawGridMaskedVerticalLine(-3 + var14 + var12, var6 + 4, -8 + var13, var18, 32, param0);
           } else {
-            ae.a(var14, var6, var12, var15, 32, param0);
-            ae.b(var14, var6 + 1, -1 + var13, var15, 32, param0);
-            ae.a(1 + var14, var6 + var13 - 1, var12 - 1, var17, 32, param0);
-            ae.b(var14 + var12 - 1, var6 + 1, var13 - 1, var17, 32, param0);
-            ae.a(var14 + 1, 1 + var6, var12 - 2, var16, 32, param0);
-            ae.b(1 + var14, 2 + var6, -3 + var13, var16, 32, param0);
-            ae.a(var14 + 2, -2 + (var6 + var13), -3 + var12, var18, 32, param0);
-            ae.b(-2 + (var12 + var14), var6 + 2, -4 + var13, var18, 32, param0);
+            GridMaskedRaster.drawGridMaskedHorizontalLine(var14, var6, var12, var15, 32, param0);
+            GridMaskedRaster.drawGridMaskedVerticalLine(var14, var6 + 1, -1 + var13, var15, 32, param0);
+            GridMaskedRaster.drawGridMaskedHorizontalLine(1 + var14, var6 + var13 - 1, var12 - 1, var17, 32, param0);
+            GridMaskedRaster.drawGridMaskedVerticalLine(var14 + var12 - 1, var6 + 1, var13 - 1, var17, 32, param0);
+            GridMaskedRaster.drawGridMaskedHorizontalLine(var14 + 1, 1 + var6, var12 - 2, var16, 32, param0);
+            GridMaskedRaster.drawGridMaskedVerticalLine(1 + var14, 2 + var6, -3 + var13, var16, 32, param0);
+            GridMaskedRaster.drawGridMaskedHorizontalLine(var14 + 2, -2 + (var6 + var13), -3 + var12, var18, 32, param0);
+            GridMaskedRaster.drawGridMaskedVerticalLine(-2 + (var12 + var14), var6 + 2, -4 + var13, var18, 32, param0);
           }
         }
         if (param1 == 4 ||
           param1 == 3) {
           if (param1 == 4) {
-            stackIn_27_0 = fe.field_a;
+            stackIn_27_0 = LoginCredentialType.field_a;
           } else {
             stackIn_27_0 = mf.field_i;
           }
@@ -987,26 +987,26 @@ final class GameMenuScreen {
                 stackIn_37_1 = -var13Lifetime1;
               }
               if (stackIn_34_0 + stackIn_37_1 <= 4) {
-                ae.a(var13Lifetime1 + var8 + t.field_i, var14Lifetime1 + (16 + var6), 80, 16777215, 32, param0);
-                ae.a(t.field_i + var8 + var13Lifetime1, 1 + var6 + (16 + var14Lifetime1), 80, 16777215, 32, param0);
-                ae.a(-1 + var8 + t.field_i + (var12Lifetime1 + var13Lifetime1), var14Lifetime1 + 16 + (var6 - 6), 3, 14, 16777215, 32, param0);
+                GridMaskedRaster.drawGridMaskedHorizontalLine(var13Lifetime1 + var8 + t.field_i, var14Lifetime1 + (16 + var6), 80, 16777215, 32, param0);
+                GridMaskedRaster.drawGridMaskedHorizontalLine(t.field_i + var8 + var13Lifetime1, 1 + var6 + (16 + var14Lifetime1), 80, 16777215, 32, param0);
+                GridMaskedRaster.fillGridMaskedRectangle(-1 + var8 + t.field_i + (var12Lifetime1 + var13Lifetime1), var14Lifetime1 + 16 + (var6 - 6), 3, 14, 16777215, 32, param0);
               }
             }
           }
-          ae.a(t.field_i + var8, var6 + 16, 80, var9, 32, param0);
-          ae.a(t.field_i + var8, var6 + 17, 80, var9, 32, param0);
-          ae.a(var12Lifetime1 + (-1 + var8) + t.field_i, -6 + (16 + var6), 3, 14, var9, 32, param0);
+          GridMaskedRaster.drawGridMaskedHorizontalLine(t.field_i + var8, var6 + 16, 80, var9, 32, param0);
+          GridMaskedRaster.drawGridMaskedHorizontalLine(t.field_i + var8, var6 + 17, 80, var9, 32, param0);
+          GridMaskedRaster.fillGridMaskedRectangle(var12Lifetime1 + (-1 + var8) + t.field_i, -6 + (16 + var6), 3, 14, var9, 32, param0);
         }
         if (this.field_i == 0) {
-          ae.a(TextFieldValidator.field_i, 9 + var8, 11 + var6, 32, param0);
-          ae.a(TextFieldValidator.field_i, var8 + 187, 10 + var6, 32, param0);
+          GridMaskedRaster.drawGridMaskedSprite(TextFieldValidator.field_i, 9 + var8, 11 + var6, 32, param0);
+          GridMaskedRaster.drawGridMaskedSprite(TextFieldValidator.field_i, var8 + 187, 10 + var6, 32, param0);
         }
     }
 
-    private final int a(byte param0, int param1) {
+    private final int getMenuItemSpriteVariant(byte param0, int param1) {
         int discarded$0 = 0;
         if (param0 > -119) {
-          discarded$0 = this.a(-32, (byte) -114);
+          discarded$0 = this.getMenuItemLeft(-32, (byte) -114);
         }
         int var3 = param1;
         if (1 != var3) {
@@ -1015,7 +1015,7 @@ final class GameMenuScreen {
         return this.field_d.field_C;
     }
 
-    final void b(int param0) {
+    final void updateSaveResultsMenuLayout(int param0) {
         int var3 = 0;
         int var2 = 0;
         int var2Lifetime1;
@@ -1030,7 +1030,7 @@ final class GameMenuScreen {
         var2Lifetime1 = -26 / ((param0 - 2) / 51);
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawMenuPage(int param0, int param1, int param2) {
         int var16 = 0;
         int stackIn_14_1 = 0;
         int stackIn_14_2 = 0;
@@ -1110,15 +1110,15 @@ final class GameMenuScreen {
         int var10Lifetime1Lifetime2;
         var17 = Main.field_T;
         if (MarkerSliderWidget.field_E[this.field_i]) {
-          if (cd.field_h != -1 &&
-            cd.field_h != 1) {
+          if (SecondaryLinkDeque.field_h != -1 &&
+            SecondaryLinkDeque.field_h != 1) {
             f.field_a.drawOpaque(0, 0);
           } else {
-            this.field_d.b(this.field_b, 2);
+            this.field_d.drawGameBoard(this.field_b, 2);
           }
           td.field_c[-5 + this.field_i].drawOpaque(198, 33);
         } else {
-          ae.a(ArchiveIndex.field_u[this.field_i], 0, param2, 32, param0);
+          GridMaskedRaster.drawGridMaskedSprite(ArchiveIndex.field_u[this.field_i], 0, param2, 32, param0);
         }
         if (param1 != 0) {
           return;
@@ -1134,7 +1134,7 @@ final class GameMenuScreen {
               stackIn_15_0 = this;
               stackIn_15_3 = true;
             }
-            this.a(stackIn_14_1, stackIn_14_2, stackIn_15_3, param2, param1 - 102);
+            this.drawMenuItem(stackIn_14_1, stackIn_14_2, stackIn_15_3, param2, param1 - 102);
           }
         }
         regionExit1: {
@@ -1199,7 +1199,7 @@ final class GameMenuScreen {
                   var7Lifetime2 = var7Lifetime2 + var6;
                   stackIn_62_0 = qa.field_b;
                   if (var8 == 0) {
-                    stackIn_63_1 = vd.field_n;
+                    stackIn_63_1 = QuickChatPhraseDefinition.field_n;
                   } else {
                     stackIn_63_1 = pk.field_b;
                   }
@@ -1411,12 +1411,12 @@ final class GameMenuScreen {
               qa.field_b.drawParagraph(rc.field_n, 176, param2 + 140, 292, 222, 2753797, -1, 1, 3, 20);
             }
           } else {
-            this.d(104);
+            this.drawHighscores(104);
           }
         }
     }
 
-    private final int a(int param0, byte param1) {
+    private final int getMenuItemLeft(int param0, byte param1) {
         int var3;
         int var4;
         int var5;
@@ -1460,7 +1460,7 @@ final class GameMenuScreen {
         }
     }
 
-    final static boolean a(boolean param0, int param1, CharSequence param2) {
+    final static boolean isValidPlayerName(boolean param0, int param1, CharSequence param2) {
         RuntimeException stackIn_38_0 = null;
         StringBuilder stackIn_38_1 = null;
         String stackIn_39_2 = null;
@@ -1481,7 +1481,7 @@ final class GameMenuScreen {
           var3_int = param2.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = ff.a((byte) 116, param2);
+            var4 = LoginCredentials.normalizeAccountName((byte) 116, param2);
             if (var4 == null) {
               return false;
             }

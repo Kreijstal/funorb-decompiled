@@ -8,17 +8,17 @@ final class ja {
     static String field_a;
     static String field_c;
     private ResourceArchive field_g;
-    private pg field_f;
+    private WeightedObjectCache field_f;
 
     final static String a(int param0) {
         if (hh.field_g == ResizableModalDialog.field_P) {
           return MenuSelectionState.field_c;
         }
-        if (!wh.field_a.a(640)) {
-          return wh.field_a.d(640);
+        if (!wh.field_a.hasValidationResult(640)) {
+          return wh.field_a.getRequestedName(640);
         }
         if (hh.field_g == DirectByteArrayStore.field_d) {
-          return wh.field_a.d(640);
+          return wh.field_a.getRequestedName(640);
         }
         if (param0 == -7705) {
           return StripedProgressWidget.field_y;
@@ -37,9 +37,9 @@ final class ja {
         }
     }
 
-    final vd a(int param0, int param1) {
+    final QuickChatPhraseDefinition a(int param0, int param1) {
         byte[] var4 = null;
-        vd var3 = (vd) (this.field_f.a((long)param0, -1));
+        QuickChatPhraseDefinition var3 = (QuickChatPhraseDefinition) (this.field_f.get((long)param0, -1));
         if (var3 != null) {
           return var3;
         }
@@ -48,16 +48,16 @@ final class ja {
         } else {
           var4 = this.field_g.getFile(param0, (byte) -115, 1);
         }
-        var3 = new vd();
+        var3 = new QuickChatPhraseDefinition();
         if (var4 != null) {
-          var3.a((byte) 48, new PacketBuffer(var4));
+          var3.decode((byte) 48, new PacketBuffer(var4));
         }
         if (param0 < 32768) {
-          this.field_f.a(param1 ^ -32889, var3, (long)param0);
+          this.field_f.put(param1 ^ -32889, var3, (long)param0);
           return var3;
         }
-        var3.c((byte) -43);
-        this.field_f.a(param1 ^ -32889, var3, (long)param0);
+        var3.markLinkedPhraseIdsGlobal((byte) -43);
+        this.field_f.put(param1 ^ -32889, var3, (long)param0);
         return var3;
     }
 

@@ -88,7 +88,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     final static TooltipStyle b(boolean param0) {
         if (TooltipStyle.field_a == null) {
           TooltipStyle.field_a = new TooltipStyle();
-          TooltipStyle.field_a.a(-1, ModalDialogHost.field_C);
+          TooltipStyle.field_a.initializeTooltipStyle(-1, ModalDialogHost.field_C);
           TooltipStyle.field_a.field_d = 2763306;
           TooltipStyle.field_a.field_e = 0;
           TooltipStyle.field_a.field_l = 6;

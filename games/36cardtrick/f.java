@@ -35,7 +35,7 @@ final class f {
           var2 = var9.readUnsignedByte(-98);
           var3 = var9.readUnsignedByte(92);
           if (param0 == ~var2) {
-            var4 = (dl) (tf.field_q.beginForward((byte) 74));
+            var4 = (dl) (StrongCacheEntry.field_q.beginForward((byte) 74));
             if (var4 == null) {
               mc.a((byte) -126);
               return;
@@ -54,7 +54,7 @@ final class f {
             return;
           }
           if (1 != var2) {
-            DebouncedFieldValidator.a((Throwable) null, (byte) 79, "LR1: " + TooltipStyle.a((byte) 92));
+            DebouncedFieldValidator.a((Throwable) null, (byte) 79, "LR1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
             mc.a((byte) -127);
             return;
           }

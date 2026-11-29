@@ -90,7 +90,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
             }
           }
-          var5 = new DialogMessagePane((ProgressMessageDialog) (this), vd.field_p, var4);
+          var5 = new DialogMessagePane((ProgressMessageDialog) (this), QuickChatPhraseDefinition.field_p, var4);
           if (param2 != 117) {
             field_tb = (PcmStreamMixer) null;
           }
@@ -106,7 +106,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(CachedArchiveSource.field_r, -1, param2 ^ -121);
               } else {
                 var5.addActionButton(NetworkArchiveRequest.field_p, 11, -14);
-                var5.addActionButton(pg.field_f, 17, -14);
+                var5.addActionButton(WeightedObjectCache.field_f, 17, -14);
               }
             } else {
               var5.addListenerButton((WidgetEventListener) (this), true, ViewportSizingController.field_b);
@@ -136,7 +136,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, vd.field_p, ResizableModalDialog.field_R, false, false);
+        super(param0, QuickChatPhraseDefinition.field_p, ResizableModalDialog.field_R, false, false);
         try {
           this.field_vb = param1;
         } catch (RuntimeException runtimeException) {
@@ -179,7 +179,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (this.field_sb) {
             return super.advanceDialogAnimation(true);
           }
-          var2 = qd.pollAccountCreationResult(-86);
+          var2 = IntrusiveDequeIterator.pollAccountCreationResult(-86);
           if (var2 != null) {
             this.showAccountCreationResult(var2, false, (byte) 117);
             return super.advanceDialogAnimation(true);
@@ -192,7 +192,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (this.field_sb) {
           return super.advanceDialogAnimation(true);
         }
-        var2Lifetime1 = qd.pollAccountCreationResult(-86);
+        var2Lifetime1 = IntrusiveDequeIterator.pollAccountCreationResult(-86);
         if (var2Lifetime1 != null) {
           this.showAccountCreationResult(var2Lifetime1, false, (byte) 117);
           return super.advanceDialogAnimation(true);
@@ -202,7 +202,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     final static de[] v(int param0) {
         int var1 = 5 / ((param0 - 40) / 58);
-        return new de[]{uh.field_n, ArchiveSourceManager.field_l, NetworkGameClient.field_k, kg.field_b, RegistrationAgreementPane.field_H, RegistrationAgreementPane.field_J, nf.field_d, DraggableWidgetContainer.field_A, rc.field_g, MenuSelectionState.field_a, ra.field_a, vk.field_e, RichTextWidget.field_G, jl.field_g};
+        return new de[]{uh.field_n, ArchiveSourceManager.field_l, NetworkGameClient.field_k, kg.field_b, RegistrationAgreementPane.field_H, RegistrationAgreementPane.field_J, nf.field_d, DraggableWidgetContainer.field_A, rc.field_g, MenuSelectionState.field_a, ra.field_a, vk.field_e, RichTextWidget.field_G, EmailLoginCredentials.field_g};
     }
 
     final static int a(int param0, int param1, IsaacRandom param2) {

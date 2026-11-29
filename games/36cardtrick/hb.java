@@ -40,14 +40,14 @@ final class hb {
           }
           var2_int = -89 / ((param0 - 27) / 60);
           var7 = (CharSequence) ((Object) param1);
-          var3 = ff.a((byte) 116, var7);
+          var3 = LoginCredentials.normalizeAccountName((byte) 116, var7);
           if (var3 == null) {
             var3 = param1;
           }
-          var4 = (aa) (sl.field_b.a(-126, (long)var3.hashCode()));
+          var4 = (aa) (sl.field_b.findFirstByKey(-126, (long)var3.hashCode()));
           while (var4 != null) {
             var8 = (CharSequence) ((Object) var4.field_gb);
-            var5 = ff.a((byte) 116, var8);
+            var5 = LoginCredentials.normalizeAccountName((byte) 116, var8);
             if (var5 == null) {
               var5 = var4.field_gb;
             }
@@ -55,7 +55,7 @@ final class hb {
               stackIn_15_0 = var4;
               return stackIn_15_0;
             }
-            var4 = (aa) (sl.field_b.a(26847));
+            var4 = (aa) (sl.field_b.findNextByKey(26847));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

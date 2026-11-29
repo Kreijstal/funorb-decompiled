@@ -12,7 +12,7 @@ final class WidgetStyleDefinition {
     private int field_d;
     private int field_i;
 
-    final WidgetStyleDefinition c(int param0, byte param1) {
+    final WidgetStyleDefinition setTextColor(int param0, byte param1) {
         this.field_e = param0;
         if (param1 <= 32) {
           this.field_g = false;
@@ -34,13 +34,13 @@ final class WidgetStyleDefinition {
         }
     }
 
-    final WidgetStyleDefinition a(int param0, int param1) {
+    final WidgetStyleDefinition setVerticalOffset(int param0, int param1) {
         this.field_c = param0;
         int var3 = 78 / ((-24 - param1) / 37);
         return this;
     }
 
-    final WidgetStyleDefinition a(int param0, byte param1) {
+    final WidgetStyleDefinition setTextShadowColor(int param0, byte param1) {
         if (param1 > -96) {
           this.field_g = true;
           this.field_a = param0;
@@ -50,7 +50,7 @@ final class WidgetStyleDefinition {
         return this;
     }
 
-    final void a(byte param0) {
+    final void resetStyle(byte param0) {
         this.field_i = 256;
         this.field_c = 0;
         this.field_d = 0;
@@ -71,7 +71,7 @@ final class WidgetStyleDefinition {
         return this;
     }
 
-    final void a(int param0, UiWidget param1, int param2, byte param3, nd param4) {
+    final void drawStyledWidget(int param0, UiWidget param1, int param2, byte param3, LayeredWidgetRenderer param4) {
         BitmapFont stackIn_21_0 = null;
         String stackIn_21_1 = null;
         int stackIn_22_2 = 0;
@@ -178,13 +178,13 @@ final class WidgetStyleDefinition {
         }
     }
 
-    final WidgetStyleDefinition b(int param0, byte param1) {
+    final WidgetStyleDefinition setHorizontalOffset(int param0, byte param1) {
         this.field_d = param0;
         int var3 = 86 % ((9 - param1) / 58);
         return this;
     }
 
-    final void a(int param0, WidgetStyleDefinition param1) {
+    final void copyStyleTo(int param0, WidgetStyleDefinition param1) {
         try {
           if (param0 >= -48) {
             this.field_d = 60;
@@ -268,7 +268,7 @@ final class WidgetStyleDefinition {
         }
     }
 
-    final void a(int param0, UiWidget param1, int param2, nd param3, WidgetStyleDefinition param4, byte param5) {
+    final void applyDefinedStyleTo(int param0, UiWidget param1, int param2, LayeredWidgetRenderer param3, WidgetStyleDefinition param4, byte param5) {
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -280,8 +280,8 @@ final class WidgetStyleDefinition {
         RuntimeException var7 = null;
         try {
           if (this.field_g) {
-            param4.a(param2, param1, param0, (byte) 88, param3);
-            param4.a((byte) -80);
+            param4.drawStyledWidget(param2, param1, param0, (byte) 88, param3);
+            param4.resetStyle((byte) -80);
           }
           if (this.field_e >= -1) {
             param4.field_e = this.field_e;

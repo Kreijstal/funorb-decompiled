@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class pg {
+final class WeightedObjectCache {
     private SecondaryNodeDeque field_g;
     private int field_d;
     static Random field_a;
@@ -21,7 +21,7 @@ final class pg {
         var3 = Main.field_T;
         try {
           if (!param0) {
-            pg.a(false, 127);
+            WeightedObjectCache.a(false, 127);
           }
           var4 = (ad) (od.field_b.beginForward((byte) 74));
           while (var4 != null) {
@@ -41,9 +41,9 @@ final class pg {
         }
     }
 
-    final void a(int param0, Object param1, long param2) {
+    final void put(int param0, Object param1, long param2) {
         try {
-          this.a(param2, 1, 10, param1);
+          this.putWeighted(param2, 1, 10, param1);
           if (param0 <= 118) {
             field_a = (Random) null;
           }
@@ -55,7 +55,7 @@ final class pg {
     public static void clearStaticReferences(byte param0) {
         field_f = null;
         if (param0 != -85) {
-          pg.clearStaticReferences((byte) -89);
+          WeightedObjectCache.clearStaticReferences((byte) -89);
           field_b = null;
           field_a = null;
           return;
@@ -64,9 +64,9 @@ final class pg {
         field_a = null;
     }
 
-    private final void a(long param0, int param1, int param2, Object param3) {
-        pd var8 = null;
-        tf var6 = null;
+    private final void putWeighted(long param0, int param1, int param2, Object param3) {
+        WeightedCacheEntry var8 = null;
+        StrongCacheEntry var6 = null;
         int var7 = Main.field_T;
         if (param2 != 10) {
           return;
@@ -75,22 +75,22 @@ final class pg {
           if (param1 > this.field_d) {
             throw new IllegalStateException();
           }
-          this.a(param0, (byte) 124);
+          this.removeByKey(param0, (byte) 124);
           this.field_e = this.field_e - param1;
           while (this.field_e < 0) {
-            var8 = (pd) (this.field_g.removeFirst(false));
-            this.a((byte) 107, var8);
+            var8 = (WeightedCacheEntry) (this.field_g.removeFirst(false));
+            this.removeEntry((byte) 107, var8);
           }
-          var6 = new tf(param3, param1);
+          var6 = new StrongCacheEntry(param3, param1);
           this.field_c.put(-102, param0, var6);
           this.field_g.addLast(param2 - 112, var6);
-          ((pd) ((Object) var6)).field_j = 0L;
+          ((WeightedCacheEntry) ((Object) var6)).field_j = 0L;
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "pg.H(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
-    private final void a(byte param0, pd param1) {
+    private final void removeEntry(byte param0, WeightedCacheEntry param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -121,7 +121,7 @@ final class pg {
         }
     }
 
-    final static boolean a(boolean param0, CharSequence param1) {
+    final static boolean isValidDecimalInteger(boolean param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -148,42 +148,42 @@ final class pg {
         }
     }
 
-    final Object a(long param0, int param1) {
-        pd var7 = (pd) (this.field_c.get((byte) 120, param0));
+    final Object get(long param0, int param1) {
+        WeightedCacheEntry var7 = (WeightedCacheEntry) (this.field_c.get((byte) 120, param0));
         if (var7 == null) {
           return null;
         }
-        Object var5 = var7.e(param1);
+        Object var5 = var7.getValue(param1);
         if (var5 == null) {
           var7.unlink(100);
           var7.unlinkSecondary(12);
           this.field_e = this.field_e + var7.field_k;
           return null;
         }
-        if (!var7.f(param1 ^ 0)) {
+        if (!var7.isSoftReference(param1 ^ 0)) {
           this.field_g.addLast(-91, var7);
           var7.field_j = 0L;
           return var5;
         }
-        tf var6 = new tf(var5, var7.field_k);
+        StrongCacheEntry var6 = new StrongCacheEntry(var5, var7.field_k);
         this.field_c.put(-96, var7.key, var6);
         this.field_g.addLast(-82, var6);
-        ((pd) ((Object) var6)).field_j = 0L;
+        ((WeightedCacheEntry) ((Object) var6)).field_j = 0L;
         var7.unlink(105);
         var7.unlinkSecondary(12);
         return var5;
     }
 
-    private pg() throws Throwable {
+    private WeightedObjectCache() throws Throwable {
         throw new Error();
     }
 
-    private final void a(long param0, byte param1) {
+    private final void removeByKey(long param0, byte param1) {
         if (param1 != 124) {
           return;
         }
-        pd var4 = (pd) (this.field_c.get((byte) 83, param0));
-        this.a((byte) 107, var4);
+        WeightedCacheEntry var4 = (WeightedCacheEntry) (this.field_c.get((byte) 83, param0));
+        this.removeEntry((byte) 107, var4);
     }
 
     static {

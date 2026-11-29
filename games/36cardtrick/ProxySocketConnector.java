@@ -33,7 +33,7 @@ final class ProxySocketConnector extends SocketConnector {
           if (255 == param1) {
             stackIn_11_0 = -1;
             stackIn_12_1 = !(ok.field_c >= 13);
-            tf.field_s = NodeHashTableIterator.createAccountSuccessResult(stackIn_11_0, stackIn_12_1);
+            StrongCacheEntry.field_s = NodeHashTableIterator.createAccountSuccessResult(stackIn_11_0, stackIn_12_1);
             var6 = (String[]) null;
             wh.a((String[]) null, 61);
           } else {
@@ -41,10 +41,10 @@ final class ProxySocketConnector extends SocketConnector {
               param1 <= 105) {
               var4 = args;
               wh.a(var4, param2 + 167);
-              tf.field_s = pf.createAccountSuggestionsResult(param2 ^ 28, args);
+              StrongCacheEntry.field_s = pf.createAccountSuggestionsResult(param2 ^ 28, args);
               return;
             }
-            tf.field_s = EmailValidationError.createAccountErrorResult(param1, 0, param3);
+            StrongCacheEntry.field_s = EmailValidationError.createAccountErrorResult(param1, 0, param3);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

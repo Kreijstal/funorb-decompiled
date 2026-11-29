@@ -14,7 +14,7 @@ final class MenuSelectionState {
     private int field_f;
     static String field_c;
 
-    final boolean c(int param0) {
+    final boolean hasMenuActivationInput(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 != -1) {
           this.field_h = true;
@@ -37,7 +37,7 @@ final class MenuSelectionState {
 
     final boolean isPointerPressActive(byte param0) {
         if (param0 >= -34) {
-          this.d(110);
+          this.isEndPressed(110);
         }
         return 0 != this.field_j ? true : false;
     }
@@ -93,7 +93,7 @@ final class MenuSelectionState {
         return;
     }
 
-    final void c(byte param0) {
+    final void applyVerticalKeyboardNavigation(byte param0) {
         this.field_b = 0;
         this.field_f = 0;
         this.field_e = 0;
@@ -121,7 +121,7 @@ final class MenuSelectionState {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean isPreviousOptionRequested(int param0) {
         boolean stackIn_7_0 = false;
         if (param0 != 2) {
           return true;
@@ -140,7 +140,7 @@ final class MenuSelectionState {
         }
     }
 
-    final void b(byte param0) {
+    final void applyHorizontalKeyboardNavigation(byte param0) {
         this.field_e = 0;
         this.field_b = 0;
         this.field_f = 0;
@@ -235,21 +235,21 @@ final class MenuSelectionState {
         }
     }
 
-    final boolean d(int param0) {
+    final boolean isEndPressed(int param0) {
         if (param0 != -12819) {
-          this.d((byte) -69);
+          this.isHomePressed((byte) -69);
         }
         return this.field_e == 103 ? true : false;
     }
 
-    final boolean d(byte param0) {
+    final boolean isHomePressed(byte param0) {
         if (param0 != 68) {
           this.field_k = 95;
         }
         return this.field_e == 102 ? true : false;
     }
 
-    final boolean f(int param0) {
+    final boolean hasNewMenuActivationInput(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 != -85) {
           field_a = (de) null;
@@ -273,7 +273,7 @@ final class MenuSelectionState {
         field_d = null;
     }
 
-    final boolean e(int param0) {
+    final boolean isNextOptionRequested(int param0) {
         boolean stackIn_9_0 = false;
         if (param0 != 14354) {
           return false;
@@ -282,7 +282,7 @@ final class MenuSelectionState {
         return stackIn_9_0;
     }
 
-    final static IndexedSprite a(String param0, ResourceArchive param1, String param2, int param3) {
+    final static IndexedSprite loadIndexedSpriteByName(String param0, ResourceArchive param1, String param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -328,7 +328,7 @@ final class MenuSelectionState {
         }
     }
 
-    final void a(int param0, int param1, int param2, boolean param3) {
+    final void initializeSelection(int param0, int param1, int param2, boolean param3) {
         this.field_j = 0;
         int var5 = 124 / ((param0 - 42) / 55);
         this.field_h = param3 ? true : false;

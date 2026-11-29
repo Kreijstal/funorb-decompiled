@@ -96,7 +96,7 @@ final class ma {
             stackIn_4_0 = bf.field_c;
             return stackIn_4_0;
           }
-          var3 = ff.a(param1 - 17914);
+          var3 = LoginCredentials.a(param1 - 17914);
           var4 = 0;
           while (true) {
             if (var3.length <= var4) {
@@ -155,7 +155,7 @@ final class ma {
         var3 = Main.field_T;
         ArchiveIndex.field_a = null;
         IterableNodeHashTable.field_c = 0;
-        tf.field_r = null;
+        StrongCacheEntry.field_r = null;
         var2 = LoginPanel.field_O;
         LoginPanel.field_O = StandardContentDialog.field_kb;
         if (51 == param1) {

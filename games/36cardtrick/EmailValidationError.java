@@ -87,7 +87,7 @@ final class EmailValidationError {
           if (param2 < 99) {
             return false;
           }
-          if (!GameMenuScreen.a(param0, -102, param1)) {
+          if (!GameMenuScreen.isValidPlayerName(param0, -102, param1)) {
             return false;
           }
           for (var3_int = 0; param1.length() > var3_int; var3_int++) {

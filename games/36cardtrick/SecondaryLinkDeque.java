@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cd {
+final class SecondaryLinkDeque {
     static int field_h;
     private DualLinkNode field_d;
     static String field_f;
@@ -11,7 +11,7 @@ final class cd {
     static int field_e;
     static String field_g;
 
-    final DualLinkNode b(byte param0) {
+    final DualLinkNode nextForward(byte param0) {
         DualLinkNode var2 = this.field_c;
         if (param0 != -122) {
           return (DualLinkNode) null;
@@ -24,7 +24,7 @@ final class cd {
         return var2;
     }
 
-    final static void a(RgbSprite[] param0, int param1, byte param2, int param3, int param4) {
+    final static void drawHorizontalThreeSlice(RgbSprite[] param0, int param1, byte param2, int param3, int param4) {
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -73,7 +73,7 @@ final class cd {
         }
     }
 
-    final int b(int param0) {
+    final int countNodes(int param0) {
         int var4 = Main.field_T;
         int var2 = 0;
         DualLinkNode var3 = this.field_d.secondaryNext;
@@ -92,7 +92,7 @@ final class cd {
         return var2;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawTriangleWithTopVertexFirst(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9;
         var9 = Main.field_T;
         if (param0 >= param2) {
@@ -122,7 +122,7 @@ final class cd {
         field_f = (String) null;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode removeFirst(int param0) {
         DualLinkNode var2 = this.field_d.secondaryNext;
         if (this.field_d != var2) {
           var2.unlinkSecondary(12);
@@ -132,7 +132,7 @@ final class cd {
         return null;
     }
 
-    final DualLinkNode c(byte param0) {
+    final DualLinkNode beginForward(byte param0) {
         if (param0 > -96) {
           return (DualLinkNode) null;
         }
@@ -145,7 +145,7 @@ final class cd {
         return null;
     }
 
-    final void a(byte param0, DualLinkNode param1) {
+    final void addLast(byte param0, DualLinkNode param1) {
         if (null != param1.secondaryPrevious) {
           param1.unlinkSecondary(12);
         }
@@ -162,7 +162,7 @@ final class cd {
         }
     }
 
-    public cd() {
+    public SecondaryLinkDeque() {
         this.field_d = new DualLinkNode();
         this.field_d.secondaryPrevious = this.field_d;
         this.field_d.secondaryNext = this.field_d;

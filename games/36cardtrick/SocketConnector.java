@@ -41,7 +41,7 @@ abstract class SocketConnector {
         Exception var6 = null;
         int var7 = 0;
         BitPacketBuffer var8 = null;
-        vd var9 = null;
+        QuickChatPhraseDefinition var9 = null;
         var7 = Main.field_T;
         if (param0 != 24881) {
           return (vk) null;
@@ -53,7 +53,7 @@ abstract class SocketConnector {
         gg.field_a = stackIn_5_0;
         IsaacRandom.field_b = 127 & var3;
         KeyboardInputHandler.field_a = var8.readUnsignedByte(102);
-        ff.field_a = var8.readLong(true);
+        LoginCredentials.field_a = var8.readLong(true);
         if (IsaacRandom.field_b == 2) {
           MatchingFieldValidator.field_l = var8.readUnsignedShort((byte) 72);
           bi.field_a = var8.readUnsignedMedium(true);
@@ -63,11 +63,11 @@ abstract class SocketConnector {
         }
         stackIn_11_0 = (var8.readUnsignedByte(76) != 1) ? 0 : 1;
         var4 = stackIn_11_0;
-        cd.field_g = var8.readString(false);
+        SecondaryLinkDeque.field_g = var8.readString(false);
         if (var4 != 0) {
           GameApplet.field_c = var8.readString(false);
         } else {
-          GameApplet.field_c = cd.field_g;
+          GameApplet.field_c = SecondaryLinkDeque.field_g;
         }
         if (IsaacRandom.field_b == 1) {
           var8.readUnsignedShort((byte) 72);
@@ -86,7 +86,7 @@ abstract class SocketConnector {
         var5 = var8.readUnsignedShort((byte) 72);
         try {
           var9 = mh.field_d.a(var5, -32769);
-          hi.field_b = var9.b((byte) 28);
+          hi.field_b = var9.getTemplatePreview((byte) 28);
           if (!GameApplet.field_c.equals(ri.field_c)) {
             stackIn_24_0 = var9.field_m;
           } else {

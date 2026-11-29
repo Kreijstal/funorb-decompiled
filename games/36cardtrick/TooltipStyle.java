@@ -22,7 +22,7 @@ final class TooltipStyle {
     static java.awt.Color field_p;
     static td field_q;
 
-    private final void a(int param0, String param1, int param2, byte param3) {
+    private final void drawWrappedTooltip(int param0, String param1, int param2, byte param3) {
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
@@ -103,11 +103,11 @@ final class TooltipStyle {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawTooltipLine(int param0, int param1, int param2, int param3, int param4, int param5) {
         SoftwareRasterizer.drawLine(param2, param0, param1, param5, param3);
         if (param4 != 0) {
           BitmapFont var8 = (BitmapFont) null;
-          this.a(-29, (BitmapFont) null);
+          this.initializeTooltipStyle(-29, (BitmapFont) null);
         }
     }
 
@@ -121,14 +121,14 @@ final class TooltipStyle {
         field_s = null;
     }
 
-    final static ResourceArchive a(int param0, int param1) {
+    final static ResourceArchive openStartupArchive(int param0, int param1) {
         if (param0 != 1) {
-          TooltipStyle.a(38, 2);
+          TooltipStyle.openStartupArchive(38, 2);
         }
         return lf.a(true, false, 1, param1, (byte) -70, false);
     }
 
-    private final void b(int param0, String param1, int param2, byte param3) {
+    private final void drawSingleLineTooltip(int param0, String param1, int param2, byte param3) {
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;
@@ -153,34 +153,34 @@ final class TooltipStyle {
         }
     }
 
-    final void a(int param0, BitmapFont param1) {
+    final void initializeTooltipStyle(int param0, BitmapFont param1) {
         DefaultTextWidgetRenderer var17 = null;
-        nd var4 = null;
+        LayeredWidgetRenderer var4 = null;
         RgbSprite[] var5 = null;
         ArgbSprite var16 = null;
         ArgbSprite var18 = null;
         int var7_int = 0;
-        nd var6 = null;
-        nd var7 = null;
+        LayeredWidgetRenderer var6 = null;
+        LayeredWidgetRenderer var7 = null;
         ug discarded$0 = null;
         tb discarded$1 = null;
-        nd var8 = null;
+        LayeredWidgetRenderer var8 = null;
         RgbSprite[] var9 = null;
         RgbSprite[] var10 = null;
         RgbSprite dupTemp$2 = null;
-        nd var11 = null;
-        nd var12 = null;
+        LayeredWidgetRenderer var11 = null;
+        LayeredWidgetRenderer var12 = null;
         RgbSprite var13 = null;
-        nd var14 = null;
-        nd var19 = null;
+        LayeredWidgetRenderer var14 = null;
+        LayeredWidgetRenderer var19 = null;
         int var15 = Main.field_T;
-        nd var14Lifetime1;
-        nd var14Lifetime2;
+        LayeredWidgetRenderer var14Lifetime1;
+        LayeredWidgetRenderer var14Lifetime2;
         try {
           var17 = new DefaultTextWidgetRenderer(param1, 2, 2, 2236962, 1, 1, 1, param1.field_x + param1.field_s + 2);
           this.field_h = (WidgetRenderer) ((Object) var17);
           var17.field_h = 16777215;
-          var4 = new nd();
+          var4 = new LayeredWidgetRenderer();
           var17.copyStyleTo(var4, (byte) 113);
           this.field_e = 3;
           this.field_l = 3;
@@ -193,9 +193,9 @@ final class TooltipStyle {
           this.field_o = param1;
           this.field_f = 3;
           var4.field_o = 11711154;
-          var4.a((byte) -1, 0).c(15658734, (byte) 52).setFrameSprites(fb.a(18457, 8947848, 10066329, 7829367), true);
-          var4.a((byte) -1, 1).setFrameSprites(fb.a(18457, 11184810, 10066329, 13421772), true);
-          var4.a((byte) -1, 3).setFrameSprites(fb.a(18457, 8947848, 7829367, 10066329), true).b(1, (byte) -51).a(1, -99);
+          var4.createStyleAtIndex((byte) -1, 0).setTextColor(15658734, (byte) 52).setFrameSprites(fb.a(18457, 8947848, 10066329, 7829367), true);
+          var4.createStyleAtIndex((byte) -1, 1).setFrameSprites(fb.a(18457, 11184810, 10066329, 13421772), true);
+          var4.createStyleAtIndex((byte) -1, 3).setFrameSprites(fb.a(18457, 8947848, 7829367, 10066329), true).setHorizontalOffset(1, (byte) -51).setVerticalOffset(1, -99);
           var5 = new RgbSprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -203,22 +203,22 @@ final class TooltipStyle {
             var16.field_r[var7_int] = 1077952576;
           }
           var5[4] = (RgbSprite) ((Object) var18);
-          var4.a((byte) -1, 4).a(true, (byte) -74).setFrameSprites(var5, true);
-          var4.a((byte) -1, 5).setFrameSprites(wf.a(0, 1, 0, 0, 65793), true).a(true, (byte) -104).c(-1, (byte) 73);
+          var4.createStyleAtIndex((byte) -1, 4).a(true, (byte) -74).setFrameSprites(var5, true);
+          var4.createStyleAtIndex((byte) -1, 5).setFrameSprites(wf.a(0, 1, 0, 0, 65793), true).a(true, (byte) -104).setTextColor(-1, (byte) 73);
           this.field_i = (WidgetRenderer) ((Object) var4);
-          var6 = new nd(var4, true);
+          var6 = new LayeredWidgetRenderer(var4, true);
           var6.field_i = 0;
-          var7 = new nd(var4, true);
+          var7 = new LayeredWidgetRenderer(var4, true);
           var7.field_i = 0;
-          var7.a(we.a(102, 8947848), -120);
-          var7.a((byte) -1, 1).setFrameSprites(we.a(param0 + 48, 11184810), true).c(2236962, (byte) 48);
+          var7.setBackgroundSlicesForAllStyles(we.a(102, 8947848), -120);
+          var7.createStyleAtIndex((byte) -1, 1).setFrameSprites(we.a(param0 + 48, 11184810), true).setTextColor(2236962, (byte) 48);
           this.field_m = (WidgetRenderer) ((Object) new db(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new ug(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new tb(param1, 16777215, param0, 125269879, 4473924, 3, 268435455);
-          var8 = new nd();
+          var8 = new LayeredWidgetRenderer();
           var17.copyStyleTo(var8, (byte) -101);
-          var8.a((byte) -1, 0).setFrameSprites(fb.a(18457, 15658734, 7829367, 10066329), true).c(1118481, (byte) 68).a(-1, (byte) -118);
-          var8.a((byte) -1, 4).a(true, (byte) -93).setFrameSprites(var5, true);
+          var8.createStyleAtIndex((byte) -1, 0).setFrameSprites(fb.a(18457, 15658734, 7829367, 10066329), true).setTextColor(1118481, (byte) 68).setTextShadowColor(-1, (byte) -118);
+          var8.createStyleAtIndex((byte) -1, 4).a(true, (byte) -93).setFrameSprites(var5, true);
           this.field_r = (WidgetRenderer) ((Object) var8);
           var9 = new RgbSprite[9];
           var9[4] = new RgbSprite(2, 1);
@@ -227,36 +227,36 @@ final class TooltipStyle {
           dupTemp$2 = var9[4];
           dupTemp$2.field_r = new int[]{6710886, 7829367};
           var10[4].field_r = new int[]{6710886, 7829367};
-          var11 = new nd();
-          var12 = new nd();
-          var11.a(true, 0, var9);
-          var12.a(true, 0, var10);
+          var11 = new LayeredWidgetRenderer();
+          var12 = new LayeredWidgetRenderer();
+          var11.setStyleBackgroundSlices(true, 0, var9);
+          var12.setStyleBackgroundSlices(true, 0, var10);
           var13 = new RgbSprite(7, 4);
           var13.field_r = new int[]{8947848, 8947848, 8947848, 13421772, 8947848, 8947848, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772};
-          var14 = new nd(var4, true);
-          var14.a(var13.copy(), (byte) -78);
+          var14 = new LayeredWidgetRenderer(var4, true);
+          var14.setOverlaySpriteForAllStyles(var13.copy(), (byte) -78);
           var13.rotateClockwise();
-          var14Lifetime1 = new nd(var4, true);
-          var14Lifetime1.a(var13.copy(), (byte) -103);
+          var14Lifetime1 = new LayeredWidgetRenderer(var4, true);
+          var14Lifetime1.setOverlaySpriteForAllStyles(var13.copy(), (byte) -103);
           var13.rotateClockwise();
-          var14Lifetime2 = new nd(var4, true);
-          var14Lifetime2.a(var13.copy(), (byte) -53);
+          var14Lifetime2 = new LayeredWidgetRenderer(var4, true);
+          var14Lifetime2.setOverlaySpriteForAllStyles(var13.copy(), (byte) -53);
           var13.rotateClockwise();
-          var19 = new nd(var4, true);
-          var19.a(var13, (byte) 109);
+          var19 = new LayeredWidgetRenderer(var4, true);
+          var19.setOverlaySpriteForAllStyles(var13, (byte) 109);
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "aj.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void drawTooltipBackgroundAlpha(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         SoftwareRasterizer.fillRectangleAlpha(param2, param3, param5, param4, param0, param6);
         if (param1 != 10066329) {
           this.field_g = -24;
         }
     }
 
-    final static String a(byte param0) {
+    final static String formatIncomingPacketDiagnostics(byte param0) {
         int var2 = 0;
         String var1;
         int var3;
@@ -269,7 +269,7 @@ final class TooltipStyle {
         if (param0 != 92) {
           return (String) null;
         }
-        var6 = "(" + ni.field_d + " " + SectorCacheStore.field_f + " " + sb.field_a + ") " + pd.field_l;
+        var6 = "(" + ni.field_d + " " + SectorCacheStore.field_f + " " + sb.field_a + ") " + WeightedCacheEntry.field_l;
         var1 = var6;
         if (al.field_a > 0) {
           var1 = var6 + ":";
@@ -299,7 +299,7 @@ final class TooltipStyle {
         this.field_b = true;
     }
 
-    final void a(int param0, byte param1, String param2, int param3) {
+    final void drawTooltip(int param0, byte param1, String param2, int param3) {
         BitmapFont var6 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -309,12 +309,12 @@ final class TooltipStyle {
         try {
           if (param1 != -53) {
             var6 = (BitmapFont) null;
-            this.a(-126, (BitmapFont) null);
+            this.initializeTooltipStyle(-126, (BitmapFont) null);
           }
           if (this.field_b) {
-            this.a(param3, param2, param0, (byte) 115);
+            this.drawWrappedTooltip(param3, param2, param0, (byte) 115);
           } else {
-            this.b(param3, param2, param0, (byte) -115);
+            this.drawSingleLineTooltip(param3, param2, param0, (byte) -115);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

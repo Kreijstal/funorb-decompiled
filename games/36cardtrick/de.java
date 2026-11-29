@@ -64,7 +64,7 @@ final class de {
           var2 = var20;
           for (var3 = 0; var3 < var1_int; var3++) {
             var4_ref_mg = NodeHashTableIterator.field_a[var3];
-            var4_ref_mg.a((byte) 116);
+            var4_ref_mg.computeGeometryBounds((byte) 116);
             kj.a((byte) 104, var3);
             var5 = var4_ref_mg.field_f + var4_ref_mg.field_e >> 1;
             var6 = var4_ref_mg.field_s + var4_ref_mg.field_u >> 1;
@@ -82,7 +82,7 @@ final class de {
           var5Lifetime1 = rh.field_h[11] >> 8;
           var6Lifetime1 = MarkerSliderWidget.field_F << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = ph.sampleFixedPointSine(-35, var6Lifetime1) >> 8;
+          var8Lifetime1 = SecondaryNodeHashTable.sampleFixedPointSine(-35, var6Lifetime1) >> 8;
           var9Lifetime1 = AwtRasterBuffer.a(95, var6Lifetime1) >> 8;
           if (eg.field_b != -1 &&
             ij.field_e != -1) {

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class mi extends ff {
+class UsernameLoginCredentials extends LoginCredentials {
     private String field_e;
     private long field_d;
     static int[] field_c;
 
-    fe a(byte param0) {
+    LoginCredentialType getCredentialType(byte param0) {
         if (param0 != -24) {
-          return (fe) null;
+          return (LoginCredentialType) null;
         }
         return SectorCacheStore.field_h;
     }
@@ -20,7 +20,7 @@ class mi extends ff {
         field_c = null;
     }
 
-    final void a(int param0, PacketBuffer param1) {
+    final void writeCredentials(int param0, PacketBuffer param1) {
         if (param0 != -1) {
           return;
         }
@@ -41,7 +41,7 @@ class mi extends ff {
         }
     }
 
-    mi(long param0, String param1) {
+    UsernameLoginCredentials(long param0, String param1) {
         try {
           this.field_d = param0;
           this.field_e = param1;

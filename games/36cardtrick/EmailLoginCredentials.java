@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jl extends ff {
+final class EmailLoginCredentials extends LoginCredentials {
     private String field_d;
     static int field_h;
     static IntrusiveDeque field_e;
@@ -17,7 +17,7 @@ final class jl extends ff {
         field_g = null;
     }
 
-    final void a(int param0, PacketBuffer param1) {
+    final void writeCredentials(int param0, PacketBuffer param1) {
         try {
           if (param0 != -1) {
             field_e = (IntrusiveDeque) null;
@@ -29,7 +29,7 @@ final class jl extends ff {
         }
     }
 
-    final static void b(byte param0) {
+    final static void disposeDialogs(byte param0) {
         if (param0 != 22) {
           return;
         }
@@ -41,11 +41,11 @@ final class jl extends ff {
         }
     }
 
-    final fe a(byte param0) {
+    final LoginCredentialType getCredentialType(byte param0) {
         if (param0 != -24) {
           this.field_d = (String) null;
         }
-        return tf.field_o;
+        return StrongCacheEntry.field_o;
     }
 
     final static String a(boolean param0, CharSequence param1, boolean param2) {
@@ -75,14 +75,14 @@ final class jl extends ff {
           var3_int = param1.length();
           if (1 <= var3_int &&
             12 >= var3_int) {
-            var4 = ff.a((byte) 116, param1);
+            var4 = LoginCredentials.normalizeAccountName((byte) 116, param1);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!tg.a((byte) -63, var4.charAt(0)) &&
                 !tg.a((byte) -63, var4.charAt(var4.length() - 1))) {
                 var5 = 0;
                 if (param0) {
-                  jl.clearStaticReferences((byte) 94);
+                  EmailLoginCredentials.clearStaticReferences((byte) 94);
                 }
                 for (var6 = 0; var6 < param1.length(); var6++) {
                   var7 = param1.charAt(var6);
@@ -125,7 +125,7 @@ final class jl extends ff {
         }
     }
 
-    jl(String param0, String param1) {
+    EmailLoginCredentials(String param0, String param1) {
         try {
           this.field_d = param1;
           this.field_f = param0;

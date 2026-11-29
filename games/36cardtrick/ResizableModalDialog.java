@@ -46,7 +46,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         this.resizeCompleted((byte) -120);
     }
 
-    final static void a(int param0, byte param1, boolean param2, ff param3, boolean param4) {
+    final static void a(int param0, byte param1, boolean param2, LoginCredentials param3, boolean param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -57,8 +57,8 @@ abstract class ResizableModalDialog extends ModalDialog {
         int var7 = 0;
         String var8 = null;
         try {
-          kb.field_e[0] = pg.field_a.nextInt();
-          kb.field_e[1] = pg.field_a.nextInt();
+          kb.field_e[0] = WeightedObjectCache.field_a.nextInt();
+          kb.field_e[1] = WeightedObjectCache.field_a.nextInt();
           kb.field_e[3] = (int)hb.field_b;
           gh.field_h.position = 0;
           kb.field_e[2] = (int)(hb.field_b >> 32);
@@ -68,7 +68,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           gh.field_h.writeInt(-246, kb.field_e[3]);
           ViewportSizingController.writeClientRandomSeed(gh.field_h, -25);
           gh.field_h.writeShort(param0, 26040);
-          param3.a(-1, gh.field_h);
+          param3.writeCredentials(-1, gh.field_h);
           NetworkArchiveRequest.field_r.position = 0;
           if (param2) {
             NetworkArchiveRequest.field_r.writeByte(-9469, 18);
@@ -104,7 +104,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           }
           lf.a(wd.field_c, NetworkArchiveRequest.field_r, id.field_c, (byte) -75, gh.field_h);
           NetworkArchiveRequest.field_r.backpatchShortLength(NetworkArchiveRequest.field_r.position - var6, -27308);
-          fe.a((byte) -75, -1);
+          LoginCredentialType.a((byte) -75, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -307,8 +307,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           field_O = (SoftwareModelMesh) null;
         }
         PacketBuffer.field_k.draw(-90 + (param0 + this.field_h), 10 + param2);
-        cd.a(RadialSelectorWidget.field_G, this.field_h - 10, (byte) -94, param0 + 5, param2 + 35);
-        cd.a(rc.field_k, this.field_h, (byte) -94, param0, -22 + this.field_q + param2);
+        SecondaryLinkDeque.drawHorizontalThreeSlice(RadialSelectorWidget.field_G, this.field_h - 10, (byte) -94, param0 + 5, param2 + 35);
+        SecondaryLinkDeque.drawHorizontalThreeSlice(rc.field_k, this.field_h, (byte) -94, param0, -22 + this.field_q + param2);
         var4Lifetime2 = this.field_q - 79;
         var6Lifetime2 = 127;
         var5Lifetime2 = 169;

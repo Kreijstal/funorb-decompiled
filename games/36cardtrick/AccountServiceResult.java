@@ -10,12 +10,12 @@ final class AccountServiceResult {
     static int[] field_a;
     static String[] field_f;
 
-    final static ff a(int param0, boolean param1, long param2, String param3, String param4) {
+    final static LoginCredentials a(int param0, boolean param1, long param2, String param3, String param4) {
         RuntimeException var6 = null;
-        ff stackIn_2_0 = null;
-        jl stackIn_6_0 = null;
-        rb stackIn_10_0 = null;
-        mi stackIn_12_0 = null;
+        LoginCredentials stackIn_2_0 = null;
+        EmailLoginCredentials stackIn_6_0 = null;
+        AlternateUsernameLoginCredentials stackIn_10_0 = null;
+        UsernameLoginCredentials stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -24,20 +24,20 @@ final class AccountServiceResult {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= -78) {
-            stackIn_2_0 = (ff) null;
+            stackIn_2_0 = (LoginCredentials) null;
             return stackIn_2_0;
           }
           if (param2 == 0L &&
             param3 != null) {
-            stackIn_6_0 = new jl(param3, param4);
-            return (ff) ((Object) stackIn_6_0);
+            stackIn_6_0 = new EmailLoginCredentials(param3, param4);
+            return (LoginCredentials) ((Object) stackIn_6_0);
           }
           if (param1) {
-            stackIn_10_0 = new rb(param2, param4);
-            return (ff) ((Object) stackIn_10_0);
+            stackIn_10_0 = new AlternateUsernameLoginCredentials(param2, param4);
+            return (LoginCredentials) ((Object) stackIn_10_0);
           }
-          stackIn_12_0 = new mi(param2, param4);
-          return (ff) ((Object) stackIn_12_0);
+          stackIn_12_0 = new UsernameLoginCredentials(param2, param4);
+          return (LoginCredentials) ((Object) stackIn_12_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
@@ -100,7 +100,7 @@ final class AccountServiceResult {
                 param2 = GameMenuScreen.substituteIndexedPlaceholders(UiWidget.field_p, new String[]{param2}, (byte) -50);
               }
               if (ij.field_g) {
-                param2 = ph.field_a;
+                param2 = SecondaryNodeHashTable.field_a;
               }
               Crc32Table.field_a.showResult(param2, (byte) -109, param0);
             }
@@ -133,9 +133,9 @@ final class AccountServiceResult {
         this.success = param0 ? true : false;
     }
 
-    final static lb a(boolean param0, String param1) {
+    final static AccountNameValidationResult a(boolean param0, String param1) {
         RuntimeException var2 = null;
-        lb stackIn_3_0 = null;
+        AccountNameValidationResult stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -144,7 +144,7 @@ final class AccountServiceResult {
           if (param0) {
             field_f = (String[]) null;
           }
-          stackIn_3_0 = new lb(param1);
+          stackIn_3_0 = new AccountNameValidationResult(param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

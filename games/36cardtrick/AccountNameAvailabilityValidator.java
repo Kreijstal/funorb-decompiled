@@ -228,7 +228,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.checkedName = param0;
           }
           if (this.nameAvailable) {
-            stackIn_17_0 = vd.field_k;
+            stackIn_17_0 = QuickChatPhraseDefinition.field_k;
             return stackIn_17_0;
           }
           stackIn_15_0 = DialogMessagePane.field_K;

@@ -91,7 +91,7 @@ final class we {
               }
             }
             if (decompiledFrameRemainder0) {
-              if (rb.field_f.indexOf(var5Lifetime1) == -1) {
+              if (AlternateUsernameLoginCredentials.field_f.indexOf(var5Lifetime1) == -1) {
                 stackIn_48_0 = ij.field_i;
                 return stackIn_48_0;
               }
@@ -138,14 +138,14 @@ final class we {
         if (param0 < -117) {
           GuestPlayConfirmationForm.field_K = true;
           gh.a((byte) 59, false);
-          cd.field_e = 0;
+          SecondaryLinkDeque.field_e = 0;
           return;
         }
         String var2 = (String) null;
         we.validateEmailLocalPart((String) null, 15);
         GuestPlayConfirmationForm.field_K = true;
         gh.a((byte) 59, false);
-        cd.field_e = 0;
+        SecondaryLinkDeque.field_e = 0;
     }
 
     final static void a(int param0) {

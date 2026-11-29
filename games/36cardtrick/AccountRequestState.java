@@ -112,7 +112,7 @@ final class AccountRequestState {
               wd.field_d[var4 - 1] = 0;
               WhirlpoolHasher.field_j[0] = 5;
             } else if (ValidatedTextField.field_R == 4) {
-              var3_int = mh.a(false, rc.field_o, mb.field_a, fe.field_d, ij.field_a);
+              var3_int = mh.a(false, rc.field_o, mb.field_a, LoginCredentialType.field_d, ij.field_a);
               var4 = var3_int + 2;
               me.field_a = new String[var4];
               wd.field_d = new int[var4];
@@ -179,14 +179,14 @@ final class AccountRequestState {
             if (-1 == var4) {
               throw new IllegalStateException();
             }
-            tf.field_p = new String[var4];
-            ArrayBlockSupport.copyObjectRange(ij.field_a, 0, tf.field_p, 0, var4);
+            StrongCacheEntry.field_p = new String[var4];
+            ArrayBlockSupport.copyObjectRange(ij.field_a, 0, StrongCacheEntry.field_p, 0, var4);
             ValidationStatusIcon.field_G = new String[var3_int + (-var4 - 1)];
             ArrayBlockSupport.copyObjectRange(ij.field_a, var4 + 1, ValidationStatusIcon.field_G, 0, -var4 + (var3_int - 1));
-            if (ia.field_d.length >= tf.field_p.length) {
+            if (ia.field_d.length >= StrongCacheEntry.field_p.length) {
               stackIn_31_0 = ia.field_d.length;
             } else {
-              stackIn_31_0 = tf.field_p.length;
+              stackIn_31_0 = StrongCacheEntry.field_p.length;
             }
             var5 = stackIn_31_0;
             if (SoundCache.field_c.length < ValidationStatusIcon.field_G.length) {
@@ -202,7 +202,7 @@ final class AccountRequestState {
               wd.field_d[var8] = -1;
             }
             wd.field_d[1] = 0;
-            me.field_a[1] = qd.field_b;
+            me.field_a[1] = IntrusiveDequeIterator.field_b;
             WhirlpoolHasher.field_j = new int[2];
             me.field_a[0] = oa.field_c;
             me.field_a[3] = gf.field_a;
@@ -215,10 +215,10 @@ final class AccountRequestState {
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
               stackIn_41_0 = me.field_a;
               stackIn_41_1 = 6 + var8Lifetime2;
-              if (-var5 + var8Lifetime2 + tf.field_p.length < 0) {
+              if (-var5 + var8Lifetime2 + StrongCacheEntry.field_p.length < 0) {
                 stackIn_42_2 = "";
               } else {
-                stackIn_42_2 = tf.field_p[tf.field_p.length + var8Lifetime2 - var5];
+                stackIn_42_2 = StrongCacheEntry.field_p[StrongCacheEntry.field_p.length + var8Lifetime2 - var5];
               }
               stackIn_41_0[stackIn_41_1] = stackIn_42_2;
             }
@@ -236,7 +236,7 @@ final class AccountRequestState {
               }
               stackIn_46_0[stackIn_46_1] = stackIn_49_2;
             }
-            jl.field_c = id.correctedCurrentTimeMillis(79);
+            EmailLoginCredentials.field_c = id.correctedCurrentTimeMillis(79);
           }
           TextFieldValidator.field_e.field_i = WhirlpoolHasher.field_j.length;
           var3_intLifetime1 = 0;
@@ -302,9 +302,9 @@ final class AccountRequestState {
             var4Lifetime3++;
           }
           if (2 != ValidatedTextField.field_R) {
-            TextFieldValidator.field_e.a(-91, ProgressMessageDialog.a(ij.field_e, true, eg.field_b), 0, param2);
+            TextFieldValidator.field_e.initializeSelection(-91, ProgressMessageDialog.a(ij.field_e, true, eg.field_b), 0, param2);
           } else {
-            TextFieldValidator.field_e.a(-88, -1, -1, param2);
+            TextFieldValidator.field_e.initializeSelection(-88, -1, -1, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class ff {
+abstract class LoginCredentials {
     static int field_b;
     static long field_a;
 
-    abstract void a(int param0, PacketBuffer param1);
+    abstract void writeCredentials(int param0, PacketBuffer param1);
 
-    abstract fe a(byte param0);
+    abstract LoginCredentialType getCredentialType(byte param0);
 
     final static qa[] a(int param0) {
         if (param0 != -21739) {
@@ -24,7 +24,7 @@ abstract class ff {
         IndexedSpriteState.a(MenuSelectionState.field_c, -23804, (String) null);
     }
 
-    final static String a(byte param0, CharSequence param1) {
+    final static String normalizeAccountName(byte param0, CharSequence param1) {
         int var6 = 0;
         StringBuilder discarded$0 = null;
         RuntimeException stackIn_32_0 = null;
@@ -61,7 +61,7 @@ abstract class ff {
             break;
           }
           if (param0 != 116) {
-            ff.b(-19);
+            LoginCredentials.b(-19);
           }
           var4 = -var2_int + var3;
           if (var4 < 1) {

@@ -26,7 +26,7 @@ final class hh extends IntrusiveNode {
             var1 = sg.b(param0 + 91);
           }
           if (var1.length() == 0) {
-            var1 = vd.field_l;
+            var1 = QuickChatPhraseDefinition.field_l;
           }
           return var1;
         }
@@ -39,7 +39,7 @@ final class hh extends IntrusiveNode {
           var1Lifetime1 = sg.b(param0 + 91);
         }
         if (var1Lifetime1.length() == 0) {
-          var1Lifetime1 = vd.field_l;
+          var1Lifetime1 = QuickChatPhraseDefinition.field_l;
         }
         return var1Lifetime1;
     }

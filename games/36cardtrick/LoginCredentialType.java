@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class fe {
+final class LoginCredentialType {
     int field_b;
     static int field_a;
     static PlatformTask field_c;
@@ -46,7 +46,7 @@ final class fe {
             break;
           }
           if (param1 <= 57) {
-            fe.a((byte) 61, -85);
+            LoginCredentialType.a((byte) 61, -85);
           }
           while (0L == var2_long % 37L) {
             if (var2_long != 0L) {
@@ -119,7 +119,7 @@ final class fe {
         }
     }
 
-    fe(int param0) {
+    LoginCredentialType(int param0) {
         this.field_b = param0;
     }
 
@@ -127,7 +127,7 @@ final class fe {
         field_d = null;
         field_c = null;
         if (param0 != 17449) {
-          fe.a((byte) 108, 62);
+          LoginCredentialType.a((byte) 108, 62);
         }
     }
 

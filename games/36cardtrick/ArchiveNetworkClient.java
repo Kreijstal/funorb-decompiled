@@ -2,10 +2,10 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ArchiveNetworkClient {
-    cd field_g;
-    cd field_h;
-    cd field_a;
-    cd field_e;
+    SecondaryLinkDeque field_g;
+    SecondaryLinkDeque field_h;
+    SecondaryLinkDeque field_a;
+    SecondaryLinkDeque field_e;
     PacketBuffer field_c;
     long field_d;
     int field_k;
@@ -33,10 +33,10 @@ abstract class ArchiveNetworkClient {
 
     final int getPrefetchRequestCount(int param0) {
         if (param0 == -21040) {
-          return this.field_a.b(1) + this.field_e.b(1);
+          return this.field_a.countNodes(1) + this.field_e.countNodes(1);
         }
         this.close(85);
-        return this.field_a.b(1) + this.field_e.b(1);
+        return this.field_a.countNodes(1) + this.field_e.countNodes(1);
     }
 
     final boolean isPriorityQueueFull(boolean param0) {
@@ -64,10 +64,10 @@ abstract class ArchiveNetworkClient {
           if (!(this.getPrefetchRequestCount(param1 ^ 1640300272) < 20)) {
             throw new RuntimeException();
           }
-          this.field_a.a((byte) -78, var8);
+          this.field_a.addLast((byte) -78, var8);
         } else {
           if (this.getPriorityRequestCount((byte) 107) < 20) {
-            this.field_g.a((byte) -75, var8);
+            this.field_g.addLast((byte) -75, var8);
             return var8;
           }
           throw new RuntimeException();
@@ -77,7 +77,7 @@ abstract class ArchiveNetworkClient {
 
     final int getPriorityRequestCount(byte param0) {
         int var2 = -71 / ((30 - param0) / 40);
-        return this.field_g.b(1) + this.field_h.b(1);
+        return this.field_g.countNodes(1) + this.field_h.countNodes(1);
     }
 
     final boolean isPrefetchQueueFull(int param0) {
@@ -86,10 +86,10 @@ abstract class ArchiveNetworkClient {
     }
 
     ArchiveNetworkClient() {
-        this.field_g = new cd();
-        this.field_h = new cd();
-        this.field_a = new cd();
-        this.field_e = new cd();
+        this.field_g = new SecondaryLinkDeque();
+        this.field_h = new SecondaryLinkDeque();
+        this.field_a = new SecondaryLinkDeque();
+        this.field_e = new SecondaryLinkDeque();
         this.field_c = new PacketBuffer(6);
         this.field_b = 0;
         this.field_l = 0;

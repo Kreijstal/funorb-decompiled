@@ -15,7 +15,7 @@ final class ca {
             PcmStreamMixer var4 = (PcmStreamMixer) null;
             ca.a((ResourceArchive) null, (PcmStreamMixer) null, -27, -28);
           }
-          Crc32Table.field_a = new ProgressMessageDialog(sd.field_c, vd.field_p, param0, DirectByteArrayStore.field_e, ij.field_g);
+          Crc32Table.field_a = new ProgressMessageDialog(sd.field_c, QuickChatPhraseDefinition.field_p, param0, DirectByteArrayStore.field_e, ij.field_g);
           sd.field_c.showDialog(Crc32Table.field_a, (byte) -98);
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "ca.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
@@ -62,9 +62,9 @@ final class ca {
           gh.field_n = ProxyAuthenticationRequiredException.a("validation", "commonui", 0, param1);
           me.field_c = (BitmapFont) ((Object) NanoFrameTimer.a("commonui", param2, false, "arezzo12", param1));
           ModalDialogHost.field_C = (BitmapFont) ((Object) NanoFrameTimer.a("commonui", param2, false, "arezzo14", param1));
-          vd.field_p = (BitmapFont) ((Object) NanoFrameTimer.a("commonui", param2, false, "arezzo14bold", param1));
+          QuickChatPhraseDefinition.field_p = (BitmapFont) ((Object) NanoFrameTimer.a("commonui", param2, false, "arezzo14bold", param1));
           var17 = new RgbSprite(param0.getFileByName((byte) 7, "", "button.gif"), (java.awt.Component) ((Object) tb.field_c));
-          MenuSelectionState.a("dropdown", param1, "commonui", 105);
+          MenuSelectionState.loadIndexedSpriteByName("dropdown", param1, "commonui", 105);
           var5 = UiWidget.a("screen_options", "commonui", (byte) 98, param1);
           ri.field_d = new IndexedSprite[4];
           fb.field_b = new IndexedSprite[4];

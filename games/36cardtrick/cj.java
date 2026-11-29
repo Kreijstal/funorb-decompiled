@@ -21,7 +21,7 @@ class cj extends DualLinkNode {
     final static void a(ResourceArchive param0, boolean param1, ResourceArchive param2, ResourceArchive param3, int param4) {
         try {
           wh.field_a = AccountServiceResult.a(false, "");
-          wh.field_a.a(16511, false);
+          wh.field_a.setValidationResult(16511, false);
           ca.a(param2, param3, param0, -25188);
           we.a(0);
           if (param4 < 125) {

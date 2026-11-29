@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ae {
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+final class GridMaskedRaster {
+    final static void drawGridMaskedHorizontalLine(int param0, int param1, int param2, int param3, int param4, int param5) {
         int incrementValue$0 = 0;
         int var6;
         int var7;
@@ -62,7 +62,7 @@ final class ae {
         return;
     }
 
-    final static void b(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void drawGridMaskedVerticalLine(int param0, int param1, int param2, int param3, int param4, int param5) {
         int incrementValue$0 = 0;
         int var6;
         int var7;
@@ -121,7 +121,7 @@ final class ae {
         return;
     }
 
-    private final static void a(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12) {
+    private final static void blitGridMaskedPixels(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12) {
         int incrementValue$3 = 0;
         int incrementValue$4 = 0;
         int var13;
@@ -176,7 +176,7 @@ final class ae {
         }
     }
 
-    final static void a(RgbSprite param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void drawGridMaskedGrayModulatedSprite(RgbSprite param0, int param1, int param2, int param3, int param4, int param5) {
         int var6;
         int var7;
         int var8;
@@ -238,13 +238,13 @@ final class ae {
           if ((param2 + var8 - 1) % param4 >= var6) {
             var8 = var8 - (1 + (param2 + var8 - 1) % param4 - var6);
           }
-          ae.a(SoftwareRasterizer.field_j, param0.field_r, 0, var7, param1 + param2 * SoftwareRasterizer.field_l, var9, var8, param1 % param4, param2 % param4, var6, param5, SoftwareRasterizer.field_l - var9, param0.field_p - var9, param3);
+          GridMaskedRaster.blitGridMaskedGrayModulatedPixels(SoftwareRasterizer.field_j, param0.field_r, 0, var7, param1 + param2 * SoftwareRasterizer.field_l, var9, var8, param1 % param4, param2 % param4, var6, param5, SoftwareRasterizer.field_l - var9, param0.field_p - var9, param3);
           return;
         }
         return;
     }
 
-    final static void a(RgbSprite param0, int param1, int param2, int param3, int param4) {
+    final static void drawGridMaskedSprite(RgbSprite param0, int param1, int param2, int param3, int param4) {
         int var5;
         int var6;
         int var7;
@@ -312,13 +312,13 @@ final class ae {
           var9Lifetime2Lifetime2 = param1 + param2 * SoftwareRasterizer.field_l;
           var10 = SoftwareRasterizer.field_l - var8;
           var11 = param0.field_p - var8;
-          ae.a(SoftwareRasterizer.field_j, param0.field_r, 0, var6, var9Lifetime2Lifetime2, var8, var7, param1 % param3, param2 % param3, var5, param4, var10, var11);
+          GridMaskedRaster.blitGridMaskedPixels(SoftwareRasterizer.field_j, param0.field_r, 0, var6, var9Lifetime2Lifetime2, var8, var7, param1 % param3, param2 % param3, var5, param4, var10, var11);
           return;
         }
         return;
     }
 
-    private final static void a(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
+    private final static void blitGridMaskedGrayModulatedPixels(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$4 = 0;
@@ -385,7 +385,7 @@ final class ae {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void fillGridMaskedRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var7;
         int var8;
         int var8Lifetime1;
@@ -431,13 +431,13 @@ final class ae {
           if ((param1 + param3 - 1) % param5 >= var7) {
             param3 = param3 - (1 + (param1 + param3 - 1) % param5 - var7);
           }
-          ae.a(SoftwareRasterizer.field_j, param4, param0 + param1 * SoftwareRasterizer.field_l, param2, param3, param0 % param5, param1 % param5, var7, param6, SoftwareRasterizer.field_l - param2);
+          GridMaskedRaster.fillGridMaskedPixels(SoftwareRasterizer.field_j, param4, param0 + param1 * SoftwareRasterizer.field_l, param2, param3, param0 % param5, param1 % param5, var7, param6, SoftwareRasterizer.field_l - param2);
           return;
         }
         return;
     }
 
-    private final static void a(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    private final static void fillGridMaskedPixels(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         int incrementValue$3 = 0;
         int incrementValue$4 = 0;
         int var10;

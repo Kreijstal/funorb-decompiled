@@ -61,7 +61,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return true;
         }
         if (null != this.field_Y) {
-          if (rb.field_h != this.field_Y) {
+          if (AlternateUsernameLoginCredentials.field_h != this.field_Y) {
             if (this.field_Y == jk.field_b) {
               fieldTemp$6 = this.field_ab + 1;
               this.field_ab = this.field_ab + 1;
@@ -155,7 +155,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     }
 
     final void resizeCompleted(byte param0) {
-        if (this.field_Y == rb.field_h) {
+        if (this.field_Y == AlternateUsernameLoginCredentials.field_h) {
           return;
         }
         this.field_Y = jk.field_b;
@@ -221,8 +221,8 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           }
           this.field_db = param0;
           if (this.field_Y != TooltipStyle.field_q) {
-            if (rb.field_h != this.field_Y) {
-              this.field_Y = rb.field_h;
+            if (AlternateUsernameLoginCredentials.field_h != this.field_Y) {
+              this.field_Y = AlternateUsernameLoginCredentials.field_h;
               this.field_ab = 0;
             }
           } else {

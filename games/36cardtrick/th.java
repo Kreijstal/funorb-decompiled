@@ -58,10 +58,10 @@ final class th {
           return true;
         }
         if (!dl.d(0)) {
-          uh.a(BufferedRandomAccessFile.field_a, (byte) 119, 4, param0, FullscreenStatusDialog.field_W, param2, jl.field_h, bc.field_a);
+          uh.a(BufferedRandomAccessFile.field_a, (byte) 119, 4, param0, FullscreenStatusDialog.field_W, param2, EmailLoginCredentials.field_h, bc.field_a);
           return true;
         }
-        ij.field_h.addLast(new AchievementSubmission(param2, param0, BufferedRandomAccessFile.field_a, jl.field_h, FullscreenStatusDialog.field_W, bc.field_a), 27362);
+        ij.field_h.addLast(new AchievementSubmission(param2, param0, BufferedRandomAccessFile.field_a, EmailLoginCredentials.field_h, FullscreenStatusDialog.field_W, bc.field_a), 27362);
         return true;
     }
 

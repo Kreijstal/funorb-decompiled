@@ -42,7 +42,7 @@ final class oj {
         if (param0 <= 84) {
           return false;
         }
-        return !wh.field_a.a(640) ? true : false;
+        return !wh.field_a.hasValidationResult(640) ? true : false;
     }
 
     public static void resetStaticState(byte param0) {

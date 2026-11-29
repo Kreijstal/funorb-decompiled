@@ -23,7 +23,7 @@ class mh {
         if (ArchiveIndex.field_c > param0) {
           if (DropTargetWidgetContainer.field_A != null) {
             DiskCacheWorker.field_a = DropTargetWidgetContainer.field_A.enterFullscreen(-1);
-            vd.a(2, -1);
+            QuickChatPhraseDefinition.notifyBrowserOfResize(2, -1);
           } else {
             DiskCacheWorker.field_a = qa.createFullscreenCanvas(0, 480, 0, 17651, jk.field_a, 640);
           }
@@ -160,11 +160,11 @@ class mh {
           if (DirectByteArrayStore.field_d == gg.field_b &&
             param1.equals(dj.field_e)) {
             DirectByteArrayStore.field_d = GuestPlayConfirmationForm.field_F;
-            stackIn_8_0 = tf.field_s;
+            stackIn_8_0 = StrongCacheEntry.field_s;
             return stackIn_8_0;
           }
           DirectByteArrayStore.field_d = hh.field_g;
-          tf.field_s = null;
+          StrongCacheEntry.field_s = null;
           dj.field_e = param1;
           stackIn_10_0 = null;
           return (AccountServiceResult) (stackIn_10_0);

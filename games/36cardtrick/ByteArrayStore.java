@@ -68,7 +68,7 @@ abstract class ByteArrayStore {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }
-          if (!wh.field_a.a(640)) {
+          if (!wh.field_a.hasValidationResult(640)) {
             stackIn_21_0 = 1;
             return stackIn_21_0;
           }

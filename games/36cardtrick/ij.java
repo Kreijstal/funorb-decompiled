@@ -19,7 +19,7 @@ final class ij {
         if (hh.field_g == DirectByteArrayStore.field_d) {
           return dj.field_e;
         }
-        if (!wh.field_a.a(640)) {
+        if (!wh.field_a.hasValidationResult(640)) {
           return dj.field_e;
         }
         if (param0 > 109) {

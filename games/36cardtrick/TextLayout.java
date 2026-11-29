@@ -34,8 +34,8 @@ abstract class TextLayout {
         if (param0 != -1) {
           TextLayout.a(30);
         }
-        if (lb.field_a != null) {
-          if (!lb.field_a.ensureIndexLoaded(4)) {
+        if (AccountNameValidationResult.field_a != null) {
+          if (!AccountNameValidationResult.field_a.ensureIndexLoaded(4)) {
             return FullscreenFocusCanvas.field_d;
           }
           return MatchingFieldValidator.field_j;

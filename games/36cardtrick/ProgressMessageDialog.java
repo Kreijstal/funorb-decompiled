@@ -121,7 +121,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           MouseInputHandler.a(-9145);
         } else {
           if (this.field_nb) {
-            ff.b(-96);
+            LoginCredentials.b(-96);
           }
         }
     }
@@ -289,7 +289,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var6 = new DialogMessagePane(this, this.field_pb, param0);
           if (param2 == 5) {
             var6.addActionButton(NetworkArchiveRequest.field_p, 11, -14);
-            var6.addActionButton(pg.field_f, 17, -14);
+            var6.addActionButton(WeightedObjectCache.field_f, 17, -14);
           } else {
             if (param2 != 256) {
               stackIn_13_0 = var6;

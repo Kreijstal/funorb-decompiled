@@ -10,7 +10,7 @@ final class nl {
 
     final static void a(java.awt.Canvas param0, int param1) {
         try {
-          if (cd.field_e == 11) {
+          if (SecondaryLinkDeque.field_e == 11) {
             SpriteGeometry.f(-11);
           }
           int var2_int = -107 % ((param1 + 26) / 62);
@@ -45,8 +45,8 @@ final class nl {
           var1_int = 0;
           var2 = 0;
           while (GzipInflater.b((byte) -114)) {
-            TextFieldValidator.field_e.b((byte) 76);
-            if (TextFieldValidator.field_e.f(-85)) {
+            TextFieldValidator.field_e.applyHorizontalKeyboardNavigation((byte) 76);
+            if (TextFieldValidator.field_e.hasNewMenuActivationInput(-85)) {
               var1_int = 1;
             }
             if (tb.field_d != 13) {
@@ -55,7 +55,7 @@ final class nl {
             var2 = 1;
           }
           TextFieldValidator.field_e.updatePointerSelection(ProgressMessageDialog.a(ij.field_e, true, eg.field_b), (byte) 123, ProgressMessageDialog.a(ResizableModalDialog.field_N, param0, MouseInputHandler.field_a));
-          if (TextFieldValidator.field_e.f(-85)) {
+          if (TextFieldValidator.field_e.hasNewMenuActivationInput(-85)) {
             var1_int = 1;
           }
           var3 = 0;
@@ -63,19 +63,19 @@ final class nl {
             TextFieldValidator.field_e.field_k >= 0) {
             var3 = WhirlpoolHasher.field_j[TextFieldValidator.field_e.field_k];
             if (var3 == 2) {
-              GameMenuScreen.c(3);
+              GameMenuScreen.resetMenuAndDialogState(3);
             } else if (var3 == 5) {
-              GameMenuScreen.c(3);
+              GameMenuScreen.resetMenuAndDialogState(3);
             }
           } else {
             if (var2 != 0 &&
               ValidatedTextField.field_R != 2) {
-              GameMenuScreen.c(3);
+              GameMenuScreen.resetMenuAndDialogState(3);
             }
           }
           if (var3 == 0 &&
             ValidatedTextField.field_R == 2) {
-            var4 = -jl.field_c + id.correctedCurrentTimeMillis(54);
+            var4 = -EmailLoginCredentials.field_c + id.correctedCurrentTimeMillis(54);
             var6 = (int)((10999L - var4) / 1000L);
             if (0 >= var6) {
               var3 = 2;

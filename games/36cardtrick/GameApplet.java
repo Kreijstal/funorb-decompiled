@@ -223,7 +223,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (pg.a(false, (CharSequence) ((Object) var4)) &&
+                      if (WeightedObjectCache.isValidDecimalInteger(false, (CharSequence) ((Object) var4)) &&
                         !(SpriteGeometry.a(false, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage((byte) -41, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -303,7 +303,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   do {
                     if (!(de.field_c > var3)) {
                       this.renderAppletFrame(5);
-                      Main.a(tb.field_c, jk.field_a, (byte) 119);
+                      Main.postAwtWakeupEvent(tb.field_c, jk.field_a, (byte) 119);
                       break;
                     }
                     this.processClientTick(31);
@@ -493,7 +493,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           gh.field_j = true;
           r.field_q = true;
           ii.field_a = true;
-          vd.field_w = false;
+          QuickChatPhraseDefinition.field_w = false;
           StandardContentDialog.field_jb = id.correctedCurrentTimeMillis(33);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -661,7 +661,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   return;
                 }
               }
-              vd.field_w = true;
+              QuickChatPhraseDefinition.field_w = true;
             }
             return;
           }
@@ -968,7 +968,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               var32 = 65280 & var30;
               var33 = var28 * var32 >>> 8 & -1308557568 | (var31 * var28 & -16711773) >>> 8;
               var33 = var33 + 65793 * var29;
-              cd.a(var23, var27, var25, -1, var22, var24, (var33 & 16711422) >> 1, var26);
+              SecondaryLinkDeque.drawTriangleWithTopVertexFirst(var23, var27, var25, -1, var22, var24, (var33 & 16711422) >> 1, var26);
             } else {
               var28 = var8_array[var18];
               var29 = var8_array[var19];

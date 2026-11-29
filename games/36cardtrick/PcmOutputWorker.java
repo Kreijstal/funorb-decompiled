@@ -130,7 +130,7 @@ final class PcmOutputWorker implements Runnable {
               }
             }
             BoundedRandomAccessFile.sleepMillis((byte) -123, 10L);
-            Main.a((Object) null, this.field_a, (byte) 109);
+            Main.postAwtWakeupEvent((Object) null, this.field_a, (byte) 109);
           }
         } catch (Exception exception) {
           String var5 = (String) null;

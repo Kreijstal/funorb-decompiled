@@ -18,7 +18,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(-param1 + lb.field_g >> 1, kb.field_d - param2 >> 1, param1, param2, (WidgetRenderer) null);
+        super(-param1 + AccountNameValidationResult.field_g >> 1, kb.field_d - param2 >> 1, param1, param2, (WidgetRenderer) null);
         try {
           this.field_D = param0;
           this.field_E = false;
@@ -29,7 +29,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     final void setCenteredSize(int param0, int param1, int param2) {
-        this.setBounds(param0, -param0 + kb.field_d >> 1, param1, -param1 + lb.field_g >> 1, true);
+        this.setBounds(param0, -param0 + kb.field_d >> 1, param1, -param1 + AccountNameValidationResult.field_g >> 1, true);
         if (param2 != -1) {
           field_J = (ue) null;
         }

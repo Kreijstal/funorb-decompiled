@@ -25,23 +25,23 @@ final class DisplayMode {
           BitPacketBuffer var5 = null;
           int stackIn_13_0 = 0;
           Throwable decompiledCaughtException = null;
-          if (null == fe.field_c) {
-            fe.field_c = td.field_b.requestDirectSocket(PasswordValidator.field_k, (byte) -108, MouseInputHandler.field_e);
+          if (null == LoginCredentialType.field_c) {
+            LoginCredentialType.field_c = td.field_b.requestDirectSocket(PasswordValidator.field_k, (byte) -108, MouseInputHandler.field_e);
           }
           if (param0 <= 47) {
             return true;
           }
-          if (0 == fe.field_c.status) {
+          if (0 == LoginCredentialType.field_c.status) {
             return false;
           }
           dupTemp$1 = id.correctedCurrentTimeMillis(94);
           ua.field_E = dupTemp$1;
           IndexedSpriteState.field_a = dupTemp$1;
-          if (fe.field_c.status != 1) {
+          if (LoginCredentialType.field_c.status != 1) {
             ra.field_b = ProgressDialog.field_fb;
           } else {
             try {
-              cb.field_j = new BufferedSocket((java.net.Socket) (fe.field_c.result), td.field_b);
+              cb.field_j = new BufferedSocket((java.net.Socket) (LoginCredentialType.field_c.result), td.field_b);
               var4 = EmailFormatValidator.field_j;
               var5 = var4;
               NetworkArchiveRequest.field_r.position = 0;
@@ -52,16 +52,16 @@ final class DisplayMode {
               sb.field_a = stackIn_13_0;
               ra.field_b = ByteArrayStore.field_a;
               nf.a(NetworkArchiveRequest.field_r, false, MouseInputHandler.field_d, AwtRasterBuffer.field_g, kj.field_t);
-              fe.a((byte) -36, -1);
+              LoginCredentialType.a((byte) -36, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
               ra.field_b = ProgressDialog.field_fb;
-              fe.field_c = null;
+              LoginCredentialType.field_c = null;
               return true;
             }
           }
-          fe.field_c = null;
+          LoginCredentialType.field_c = null;
           return true;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

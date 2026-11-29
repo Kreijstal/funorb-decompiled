@@ -84,7 +84,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final sg getValidationStatus(String param0, int param1) {
-        lb var3 = null;
+        AccountNameValidationResult var3 = null;
         RuntimeException var3_ref = null;
         sg stackIn_5_0 = null;
         sg stackIn_11_0 = null;
@@ -103,12 +103,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (!param0.equals(this.field_j)) {
             var3 = IsaacRandom.a(param0, (byte) -125);
-            if (!var3.a(640)) {
+            if (!var3.hasValidationResult(640)) {
               stackIn_11_0 = SocketArchiveNetworkClient.field_n;
               return stackIn_11_0;
             }
             this.field_j = param0;
-            this.field_m = var3.b(640);
+            this.field_m = var3.isNameAvailable(640);
           }
           if (this.field_m) {
             stackIn_16_0 = ii.field_e;

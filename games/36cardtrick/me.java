@@ -191,7 +191,7 @@ final class me {
             }
             break;
           }
-          tf.a(stackIn_67_0 != 0, stackIn_67_1, param4, (byte) 23, var7_int);
+          StrongCacheEntry.a(stackIn_67_0 != 0, stackIn_67_1, param4, (byte) 23, var7_int);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -248,7 +248,7 @@ final class me {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          tf.a(param2, (byte) -114, param0, param9);
+          StrongCacheEntry.a(param2, (byte) -114, param0, param9);
           kj.a(param15, param8, param10, -112, param11);
           ue.a(param6, -2694, param19);
           if (param12 != -26024) {

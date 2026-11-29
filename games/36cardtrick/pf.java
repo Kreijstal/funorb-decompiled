@@ -121,7 +121,7 @@ final class pf extends IntrusiveNode {
         }
         GuestPlayConfirmationForm.field_K = true;
         gh.a((byte) 59, true);
-        cd.field_e = 0;
+        SecondaryLinkDeque.field_e = 0;
         if (param0 <= 126) {
           field_g = (String) null;
         }

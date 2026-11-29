@@ -19,7 +19,7 @@ final class fd extends IntrusiveNode {
         if (Character.isISOControl(param1)) {
           return false;
         }
-        if (ph.isAsciiLetterOrDigit(param1, !param0 ? true : false)) {
+        if (SecondaryNodeHashTable.isAsciiLetterOrDigit(param1, !param0 ? true : false)) {
           return true;
         }
         if (param1 == 45) {

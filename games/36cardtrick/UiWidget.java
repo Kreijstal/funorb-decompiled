@@ -637,7 +637,7 @@ class UiWidget extends IntrusiveNode {
         }
         String var6 = wh.a((byte) -108);
         if (var6 != null) {
-          pj.field_a.a(ConfirmedEmailAvailabilityValidator.field_k, (byte) -53, var6, ti.field_a);
+          pj.field_a.drawTooltip(ConfirmedEmailAvailabilityValidator.field_k, (byte) -53, var6, ti.field_a);
         }
     }
 

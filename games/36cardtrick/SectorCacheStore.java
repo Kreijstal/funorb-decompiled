@@ -6,7 +6,7 @@ import java.io.*;
 final class SectorCacheStore {
     private BufferedRandomAccessFile field_g;
     static int field_f;
-    static fe field_h;
+    static LoginCredentialType field_h;
     private int field_i;
     static String field_a;
     private BufferedRandomAccessFile field_d;
@@ -36,14 +36,14 @@ final class SectorCacheStore {
           IntrusiveDeque.field_c[14] = gg.field_c;
           IntrusiveDeque.field_c[16] = ProxySocketConnector.field_f;
           IntrusiveDeque.field_c[17] = db.field_b;
-          IntrusiveDeque.field_c[10] = tf.field_m;
+          IntrusiveDeque.field_c[10] = StrongCacheEntry.field_m;
           if (!param0) {
             return;
           }
           IntrusiveDeque.field_c[2] = AsyncUrlDownload.field_e;
           IntrusiveDeque.field_c[4] = lf.field_d;
           IntrusiveDeque.field_c[11] = Main.field_y;
-          IntrusiveDeque.field_c[8] = pg.field_b;
+          IntrusiveDeque.field_c[8] = WeightedObjectCache.field_b;
           IntrusiveDeque.field_c[7] = id.field_f;
           IntrusiveDeque.field_c[6] = AlphaWidgetContainer.field_D;
           IntrusiveDeque.field_c[20] = jk.field_d[2];
@@ -494,7 +494,7 @@ final class SectorCacheStore {
     static {
         field_a = "Achievements";
         field_f = -1;
-        field_h = new fe(2);
+        field_h = new LoginCredentialType(2);
         field_b = new EmailValidationError();
         field_e = "Instructions";
     }

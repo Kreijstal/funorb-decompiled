@@ -14,7 +14,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         if (param0 != 34) {
           CharSequence var2 = (CharSequence) null;
           SpriteGeometry.a(false, (CharSequence) null);
-          if (cd.field_e < 10) {
+          if (SecondaryLinkDeque.field_e < 10) {
             return false;
           }
           if (!vg.field_d) {
@@ -22,7 +22,7 @@ abstract class SpriteGeometry extends DualLinkNode {
           }
           return false;
         }
-        if (cd.field_e < 10) {
+        if (SecondaryLinkDeque.field_e < 10) {
           return false;
         }
         if (!vg.field_d) {

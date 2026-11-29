@@ -96,13 +96,13 @@ final class tb implements WidgetRenderer {
         }
     }
 
-    final static ff a(String param0, String param1, byte param2, boolean param3) {
+    final static LoginCredentials a(String param0, String param1, byte param2, boolean param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         CharSequence var7 = null;
-        ff stackIn_2_0 = null;
-        ff stackIn_7_0 = null;
+        LoginCredentials stackIn_2_0 = null;
+        LoginCredentials stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -112,13 +112,13 @@ final class tb implements WidgetRenderer {
         try {
           var4_long = 0L;
           if (param2 != -18) {
-            stackIn_2_0 = (ff) null;
+            stackIn_2_0 = (LoginCredentials) null;
             return stackIn_2_0;
           }
           var6 = null;
           if (param1.indexOf('@') == -1) {
             var7 = (CharSequence) ((Object) param1);
-            var4_long = fe.encodeBase37AccountName(var7, 109);
+            var4_long = LoginCredentialType.encodeBase37AccountName(var7, 109);
           } else {
             var6 = param1;
           }

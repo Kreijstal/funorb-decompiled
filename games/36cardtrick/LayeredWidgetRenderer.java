@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nd extends DefaultTextWidgetRenderer {
+final class LayeredWidgetRenderer extends DefaultTextWidgetRenderer {
     private WidgetStyleDefinition field_p;
     private WidgetStyleDefinition[] field_q;
 
-    final void a(RgbSprite param0, byte param1) {
+    final void setOverlaySpriteForAllStyles(RgbSprite param0, byte param1) {
         WidgetStyleDefinition[] var3 = null;
         int var4 = 0;
         int var5 = 0;
@@ -45,7 +45,7 @@ final class nd extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(RgbSprite[] param0, int param1) {
+    final void setBackgroundSlicesForAllStyles(RgbSprite[] param0, int param1) {
         WidgetStyleDefinition[] var3 = null;
         int var4 = 0;
         WidgetStyleDefinition var5 = null;
@@ -84,7 +84,7 @@ final class nd extends DefaultTextWidgetRenderer {
         }
     }
 
-    final WidgetStyleDefinition a(byte param0, int param1) {
+    final WidgetStyleDefinition createStyleAtIndex(byte param0, int param1) {
         if (param0 != -1) {
           UiWidget var4 = (UiWidget) null;
           this.paintWidget(8, (UiWidget) null, 72, -15, true);
@@ -94,7 +94,7 @@ final class nd extends DefaultTextWidgetRenderer {
         return dupTemp$0;
     }
 
-    final void a(boolean param0, int param1, RgbSprite[] param2) {
+    final void setStyleBackgroundSlices(boolean param0, int param1, RgbSprite[] param2) {
         int var4_int = param1;
         if (this.field_q[var4_int] == null) {
           this.field_q[var4_int] = new WidgetStyleDefinition();
@@ -109,7 +109,7 @@ final class nd extends DefaultTextWidgetRenderer {
         }
     }
 
-    private final void a(boolean param0, boolean param1, nd param2) {
+    private final void copyLayersTo(boolean param0, boolean param1, LayeredWidgetRenderer param2) {
         int var4_int = 0;
         WidgetStyleDefinition dupTemp$0 = null;
         WidgetStyleDefinition stackIn_9_0 = null;
@@ -145,7 +145,7 @@ final class nd extends DefaultTextWidgetRenderer {
                 } else {
                   stackIn_10_2 = var6;
                 }
-                ((WidgetStyleDefinition) (Object) stackIn_9_0).a(stackIn_9_1, stackIn_10_2);
+                ((WidgetStyleDefinition) (Object) stackIn_9_0).copyStyleTo(stackIn_9_1, stackIn_10_2);
               }
             }
             return;
@@ -166,19 +166,19 @@ final class nd extends DefaultTextWidgetRenderer {
         }
     }
 
-    public nd() {
+    public LayeredWidgetRenderer() {
         this.field_q = new WidgetStyleDefinition[6];
         this.field_p = new WidgetStyleDefinition();
         WidgetStyleDefinition dupTemp$0 = new WidgetStyleDefinition();
         this.field_q[0] = dupTemp$0;
         WidgetStyleDefinition var1 = dupTemp$0;
-        var1.a((byte) 44);
+        var1.resetStyle((byte) 44);
     }
 
-    nd(nd param0, boolean param1) {
+    LayeredWidgetRenderer(LayeredWidgetRenderer param0, boolean param1) {
         this();
         try {
-          param0.a(param1, false, this);
+          param0.copyLayersTo(param1, false, this);
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "nd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -210,8 +210,8 @@ final class nd extends DefaultTextWidgetRenderer {
             param4 = param4 & var10.field_B;
           }
           var7 = this.field_q[0];
-          this.field_p.a((byte) 117);
-          var7.a(param3, param1, param0, this, this.field_p, (byte) -10);
+          this.field_p.resetStyle((byte) 117);
+          var7.applyDefinedStyleTo(param3, param1, param0, this, this.field_p, (byte) -10);
           if (param2 != 11447) {
             return;
           }
@@ -219,18 +219,18 @@ final class nd extends DefaultTextWidgetRenderer {
             if (var10.field_D) {
               var11 = this.field_q[1];
               if (var11 != null) {
-                var11.a(param3, param1, param0, this, this.field_p, (byte) -105);
+                var11.applyDefinedStyleTo(param3, param1, param0, this, this.field_p, (byte) -105);
               }
             }
             if (var10.field_j) {
               var12 = this.field_q[3];
               if (var10.field_x != 0 &&
                 var12 != null) {
-                var12.a(param3, param1, param0, this, this.field_p, (byte) -61);
+                var12.applyDefinedStyleTo(param3, param1, param0, this, this.field_p, (byte) -61);
               } else {
                 var9 = this.field_q[2];
                 if (var9 != null) {
-                  var9.a(param3, param1, param0, this, this.field_p, (byte) -19);
+                  var9.applyDefinedStyleTo(param3, param1, param0, this, this.field_p, (byte) -19);
                 }
               }
             }
@@ -238,16 +238,16 @@ final class nd extends DefaultTextWidgetRenderer {
           if (param1.isFocused(88)) {
             var13 = this.field_q[5];
             if (var13 != null) {
-              var13.a(param3, param1, param0, this, this.field_p, (byte) -120);
+              var13.applyDefinedStyleTo(param3, param1, param0, this, this.field_p, (byte) -120);
             }
           }
           if (!param4) {
             var14 = this.field_q[4];
             if (var14 != null) {
-              var14.a(param3, param1, param0, this, this.field_p, (byte) -85);
+              var14.applyDefinedStyleTo(param3, param1, param0, this, this.field_p, (byte) -85);
             }
           }
-          this.field_p.a(param0, param1, param3, (byte) 88, this);
+          this.field_p.drawStyledWidget(param0, param1, param3, (byte) 88, this);
           gg.a(14756);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

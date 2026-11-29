@@ -4,7 +4,7 @@
 final class wf {
     static String field_a;
 
-    final static byte[] a(String param0, int param1) {
+    final static byte[] getNamedTextResource(String param0, int param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -31,7 +31,7 @@ final class wf {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setMusicVolume(int param0, int param1) {
         gi var2 = null;
         int var3 = 0;
         java.applet.Applet var4 = null;
@@ -72,7 +72,7 @@ final class wf {
           var4 = -1L;
           if (param0 > -81) {
             String var6 = (String) null;
-            wf.a((String) null, -37);
+            wf.getNamedTextResource((String) null, -37);
           }
           uh.a(var4, 100, var2, var3, param1);
         } catch (RuntimeException runtimeException) {
@@ -93,7 +93,7 @@ final class wf {
         if (param1 == 1) {
           return ma.a(param2, 1, param3, 1, 3, param4, 1, param0, (byte) -22);
         }
-        wf.a(120, -107);
+        wf.setMusicVolume(120, -107);
         return ma.a(param2, 1, param3, 1, 3, param4, 1, param0, (byte) -22);
     }
 

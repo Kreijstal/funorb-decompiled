@@ -226,7 +226,7 @@ final class kk {
           while (var9 < var3) {
             var5 = NodeHashTableIterator.field_a[var9];
             var5.scaleVertices(6, 6, param0 + 10328, 1, 6);
-            var5.a((byte) 124);
+            var5.computeGeometryBounds((byte) 124);
             var6 = new int[]{var5.field_f + var5.field_e >> 1, var5.field_u + var5.field_s >> 1, var5.field_i + var5.field_z >> 1};
             sk.field_b[var9] = var6;
             var5.translateVertices(false, -var6[0], -var6[1], -var6[2]);

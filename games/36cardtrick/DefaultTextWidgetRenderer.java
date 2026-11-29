@@ -224,7 +224,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                 }
               }
               var15 = stackIn_20_0;
-              pj.field_a.a(this.field_o, 10066329, this.getUnalignedTextOriginX(param0, var14, param3, -3), param2 - (-param0.field_i - (this.field_m + param0.field_m) - var13.field_b), var13.field_c, var15 - var14, this.field_o >>> 24);
+              pj.field_a.drawTooltipBackgroundAlpha(this.field_o, 10066329, this.getUnalignedTextOriginX(param0, var14, param3, -3), param2 - (-param0.field_i - (this.field_m + param0.field_m) - var13.field_b), var13.field_c, var15 - var14, this.field_o >>> 24);
             }
             gg.a(14756);
             return;
@@ -311,7 +311,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var12 = stackIn_6_0 + Math.min(stackIn_6_1, Math.min(stackIn_6_2, stackIn_7_3));
             DefaultTextWidgetRenderer.a(param2 + param4.field_i, param0 - (-param4.field_o - param4.field_h), param4.field_o + param0, (byte) 55, param2 + param4.field_i + param4.field_q);
-            pj.field_a.a(var11, var10, var10, this.field_l, 0, var12);
+            pj.field_a.drawTooltipLine(var11, var10, var10, this.field_l, 0, var12);
             gg.a(14756);
           }
           return;

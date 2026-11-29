@@ -21,14 +21,14 @@ final class StandardContentDialog extends ContentTransitionDialog {
           return 0;
         }
         if (0 != EditableTextField.field_I) {
-          if (null != lb.field_a) {
-            if (!lb.field_a.ensureIndexLoaded(4)) {
+          if (null != AccountNameValidationResult.field_a) {
+            if (!AccountNameValidationResult.field_a.ensureIndexLoaded(4)) {
               return 14;
             }
-            if (!lb.field_a.hasGroupName(0, "")) {
+            if (!AccountNameValidationResult.field_a.hasGroupName(0, "")) {
               return 29;
             }
-            if (!lb.field_a.tryLoadGroupByName(4, "")) {
+            if (!AccountNameValidationResult.field_a.tryLoadGroupByName(4, "")) {
               return 29;
             }
           }

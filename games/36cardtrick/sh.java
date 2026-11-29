@@ -4,7 +4,7 @@
 final class sh extends mh {
     static byte[] field_j;
     static String field_f;
-    static ff field_k;
+    static LoginCredentials field_k;
     static DraggableWidgetContainer field_i;
     static int[] field_l;
     static PcmStreamMixer field_e;

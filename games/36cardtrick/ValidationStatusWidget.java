@@ -121,8 +121,8 @@ final class ValidationStatusWidget extends RichTextWidget {
               if (param6) {
                 var9 = var9 | 1;
               }
-              gh.field_h.writeInt(-246, pg.field_a.nextInt());
-              gh.field_h.writeInt(-246, pg.field_a.nextInt());
+              gh.field_h.writeInt(-246, WeightedObjectCache.field_a.nextInt());
+              gh.field_h.writeInt(-246, WeightedObjectCache.field_a.nextInt());
               gh.field_h.writePrefixedString(744825352, var14);
               gh.field_h.writePrefixedString(744825352, var8);
               var15 = (CharSequence) ((Object) param0);
@@ -142,8 +142,8 @@ final class ValidationStatusWidget extends RichTextWidget {
               NetworkArchiveRequest.field_r.backpatchShortLength(NetworkArchiveRequest.field_r.position - var10, -27308);
             } else {
               gh.field_h.position = 0;
-              gh.field_h.writeInt(-246, pg.field_a.nextInt());
-              gh.field_h.writeInt(param5 - 264, pg.field_a.nextInt());
+              gh.field_h.writeInt(-246, WeightedObjectCache.field_a.nextInt());
+              gh.field_h.writeInt(param5 - 264, WeightedObjectCache.field_a.nextInt());
               stackIn_10_0 = gh.field_h;
               stackIn_10_1 = 744825352;
               if (!param1.b(true)) {
@@ -166,7 +166,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               lf.a(wd.field_c, NetworkArchiveRequest.field_r, id.field_c, (byte) -75, gh.field_h);
               NetworkArchiveRequest.field_r.backpatchByteLength(NetworkArchiveRequest.field_r.position - var9, 8049);
             }
-            fe.a((byte) -97, -1);
+            LoginCredentialType.a((byte) -97, -1);
             ra.field_b = kg.field_c;
           }
           if (kg.field_c == ra.field_b &&
@@ -189,7 +189,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               if (var9Lifetime1 != 99) {
                 ra.field_b = kb.field_a;
                 al.field_a = -1;
-                pd.field_l = var9Lifetime1;
+                WeightedCacheEntry.field_l = var9Lifetime1;
               } else {
                 r.a(ia.b(param5 - 23), (byte) 119);
                 ni.field_f = new Boolean(tg.a(-2, EmailFormatValidator.field_j));
@@ -216,7 +216,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
           if (kb.field_a == ra.field_b &&
             ValidationStatusIcon.a(false)) {
-            if (255 != pd.field_l) {
+            if (255 != WeightedCacheEntry.field_l) {
               e.field_a = EmailFormatValidator.field_j.readString(false);
             } else {
               var9_ref_String = EmailFormatValidator.field_j.readNullableString((byte) 29);
@@ -226,7 +226,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
             mc.a((byte) -128);
             UiWidget.field_w = false;
-            stackIn_52_0 = pd.field_l;
+            stackIn_52_0 = WeightedCacheEntry.field_l;
             return stackIn_52_0;
           }
           if (cb.field_j == null) {
@@ -409,7 +409,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var15.unlink(param0 ^ 121);
           } else {
             if (var2 != 2) {
-              DebouncedFieldValidator.a((Throwable) null, (byte) 70, "A1: " + TooltipStyle.a((byte) 92));
+              DebouncedFieldValidator.a((Throwable) null, (byte) 70, "A1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
               mc.a((byte) -128);
             } else {
               var14 = (rc) (ue.field_b.beginForward((byte) 74));

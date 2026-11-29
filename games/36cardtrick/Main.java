@@ -38,7 +38,7 @@ public final class Main extends NetworkGameClient {
     private int field_A;
     public static int field_T;
 
-    private final void r(int param0) {
+    private final void drawAnimatedHintSwap(int param0) {
         double stackIn_7_1 = 0.0;
         int stackIn_8_2 = 0;
         double stackIn_17_1 = 0.0;
@@ -65,12 +65,12 @@ public final class Main extends NetworkGameClient {
         var18 = field_T;
         try {
           var2_double = (double)(AchievementSubmission.field_m - this.field_z) / (double)this.field_ab;
-          var4 = this.q(param0 - 16777142) * 69 + 36;
-          var5 = this.m(124) * 69 + 201;
-          var6 = this.field_H[this.s(param0 ^ -16751697)];
-          var7 = 36 + this.m((byte) 45) * 69;
-          var8 = this.j(0) * 69 + 201;
-          var9 = this.field_H[this.n(128)];
+          var4 = this.getHintFirstRow(param0 - 16777142) * 69 + 36;
+          var5 = this.getHintFirstColumn(124) * 69 + 201;
+          var6 = this.field_H[this.getHintFirstCardIndex(param0 ^ -16751697)];
+          var7 = 36 + this.getHintSecondRow((byte) 45) * 69;
+          var8 = this.getHintSecondColumn(0) * 69 + 201;
+          var9 = this.field_H[this.getHintSecondCardIndex(128)];
           if (-1 == var6) {
             stackIn_7_1 = (double)var7 * (1.0 - var2_double) + var2_double * (double)var4;
             if (this.field_L) {
@@ -78,7 +78,7 @@ public final class Main extends NetworkGameClient {
             } else {
               stackIn_8_2 = 0;
             }
-            this.a(stackIn_7_1, stackIn_8_2, (double)var8 * (1.0 - var2_double) + (double)var5 * var2_double, param0 ^ 16777215);
+            this.drawCardSpriteAtRoundedPosition(stackIn_7_1, stackIn_8_2, (double)var8 * (1.0 - var2_double) + (double)var5 * var2_double, param0 ^ 16777215);
           }
           if (-1 != var6 ||
             var18 != 0) {
@@ -89,7 +89,7 @@ public final class Main extends NetworkGameClient {
               } else {
                 stackIn_18_2 = 0;
               }
-              this.a(stackIn_17_1, stackIn_18_2, (double)var8 * var2_double + (1.0 - var2_double) * (double)var5, 0);
+              this.drawCardSpriteAtRoundedPosition(stackIn_17_1, stackIn_18_2, (double)var8 * var2_double + (1.0 - var2_double) * (double)var5, 0);
             }
             if (var9 != -1 ||
               var18 != 0) {
@@ -104,14 +104,14 @@ public final class Main extends NetworkGameClient {
               } else {
                 stackIn_23_2 = var6;
               }
-              this.a(stackIn_22_1, stackIn_23_2, var12 * (double)(var4 - var16) + ((double)var17 + var14 * (double)(-var17 + var5)), 0);
+              this.drawCardSpriteAtRoundedPosition(stackIn_22_1, stackIn_23_2, var12 * (double)(var4 - var16) + ((double)var17 + var14 * (double)(-var17 + var5)), 0);
               stackIn_26_1 = (double)var16 - var12 * (double)(-var17 + var8) + var14 * (double)(-var16 + var7);
               if (!this.field_L) {
                 stackIn_27_2 = 0;
               } else {
                 stackIn_27_2 = var9;
               }
-              this.a(stackIn_26_1, stackIn_27_2, (double)var17 + var14 * (double)(-var17 + var8) + var12 * (double)(-var16 + var7), 0);
+              this.drawCardSpriteAtRoundedPosition(stackIn_26_1, stackIn_27_2, (double)var17 + var14 * (double)(-var17 + var8) + var12 * (double)(-var16 + var7), 0);
             }}
           if (param0 != 16777215) {
             this.field_X = (IntrusiveDeque) null;
@@ -124,14 +124,14 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final int s(int param0) {
+    private final int getHintFirstCardIndex(int param0) {
         RuntimeException var2 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == -25520) {
-            stackIn_4_0 = this.q(7) * 6 + this.m(param0 ^ -25567);
+            stackIn_4_0 = this.getHintFirstRow(7) * 6 + this.getHintFirstColumn(param0 ^ -25567);
             return stackIn_4_0;
           }
           stackIn_2_0 = 120;
@@ -143,7 +143,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    final void l(int param0) {
+    final void resetGameSession(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
@@ -159,7 +159,7 @@ public final class Main extends NetworkGameClient {
             ImageProducerRasterBuffer.field_n = false;
           }
           ProxySocketConnector.field_i = 255;
-          this.p((byte) 99);
+          this.startNextRound((byte) 99);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -168,7 +168,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final void a(double param0, int param1, double param2, int param3) {
+    private final void drawCardSpriteAtRoundedPosition(double param0, int param1, double param2, int param3) {
         try {
           this.field_I[param1].drawOpaque((int)(param2 + 0.5), (int)(param0 + 0.5));
           if (param3 != 0) {
@@ -179,16 +179,16 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final int n(int param0) {
+    private final int getHintSecondCardIndex(int param0) {
         int discarded$1 = 0;
         RuntimeException var2 = null;
         int stackIn_4_0 = 0;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 128) {
-            discarded$1 = this.s(41);
+            discarded$1 = this.getHintFirstCardIndex(41);
           }
-          stackIn_4_0 = this.m((byte) 75) * 6 + this.j(0);
+          stackIn_4_0 = this.getHintSecondRow((byte) 75) * 6 + this.getHintSecondColumn(0);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -197,23 +197,23 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final void n(byte param0) {
+    private final void openStartupArchives(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
           if (param0 != 7) {
-            this.l(40);
+            this.resetGameSession(40);
           }
           if (null != ue.field_a) {
             DraggableWidgetContainer.a((byte) -87, ue.field_a);
             ue.field_a = null;
             AccountNameAvailabilityValidator.b((byte) -20);
           }
-          mh.field_c = TooltipStyle.a(1, 1);
-          id.field_a = TooltipStyle.a(1, 5);
-          sh.field_g = TooltipStyle.a(param0 ^ 6, 2);
-          fb.field_a = TooltipStyle.a(1, 3);
-          ll.field_e = TooltipStyle.a(param0 - 6, 4);
+          mh.field_c = TooltipStyle.openStartupArchive(1, 1);
+          id.field_a = TooltipStyle.openStartupArchive(1, 5);
+          sh.field_g = TooltipStyle.openStartupArchive(param0 ^ 6, 2);
+          fb.field_a = TooltipStyle.openStartupArchive(1, 3);
+          ll.field_e = TooltipStyle.openStartupArchive(param0 - 6, 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -233,7 +233,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final void p(int param0) {
+    private final void advancePendingScreenTransition(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -254,7 +254,7 @@ public final class Main extends NetworkGameClient {
                 boolean decompiledFrameRemainder1 = true;
                 boolean decompiledFrameRemainder0 = true;
                 BufferedRandomAccessFile.field_c = BufferedRandomAccessFile.field_c + 2;
-                var2_int = ff.field_b;
+                var2_int = LoginCredentials.field_b;
                 if ((var2_int != 9 ||
                   var3 != 0) &&
                   (decompiledFrameRemainder0 = (var2_int != 1 ||
@@ -293,7 +293,7 @@ public final class Main extends NetworkGameClient {
                         return;
                       }
                       ProgressDialog.field_X = 0;
-                      ff.field_b = -1;
+                      LoginCredentials.field_b = -1;
                       if (var3 == 0) {
                         return;
                       }
@@ -342,7 +342,7 @@ public final class Main extends NetworkGameClient {
                   if (hb.field_d != 32) {
                     return;
                   }
-                  ff.field_b = -1;
+                  LoginCredentials.field_b = -1;
                   dj.field_a = -1;
                   if (var3 == 0) {
                     return;
@@ -353,7 +353,7 @@ public final class Main extends NetworkGameClient {
                   if (hb.field_d != 32) {
                     return;
                   }
-                  ff.field_b = -1;
+                  LoginCredentials.field_b = -1;
                   dj.field_a = ProgressDialog.field_X;
                   if (var3 == 0) {
                     return;
@@ -365,14 +365,14 @@ public final class Main extends NetworkGameClient {
                       !dl.d(param0 + 97283608)) {
                       this.field_cb = NodeHashTableIterator.a(8, 3, 25404, fb.field_c[this.field_C], 1);
                     }
-                    if (ff.field_b == 3) {
-                      cd.field_h = -1;
+                    if (LoginCredentials.field_b == 3) {
+                      SecondaryLinkDeque.field_h = -1;
                     }
                   }
                   if (32 != hb.field_d) {
                     return;
                   }
-                  ff.field_b = -1;
+                  LoginCredentials.field_b = -1;
                   dj.field_a = ProgressDialog.field_X;
                   if (var3 == 0) {
                     return;
@@ -383,12 +383,12 @@ public final class Main extends NetworkGameClient {
                     !dl.d(0)) {
                     this.field_cb = NodeHashTableIterator.a(8, 3, 25404, fb.field_c[this.field_C], 1);
                   }
-                  cd.field_h = dj.field_a;
+                  SecondaryLinkDeque.field_h = dj.field_a;
                 }
                 if (32 != hb.field_d) {
                   return;
                 }
-                ff.field_b = -1;
+                LoginCredentials.field_b = -1;
                 dj.field_a = ProgressDialog.field_X;
                 if (var3 == 0) {
                   return;
@@ -397,17 +397,17 @@ public final class Main extends NetworkGameClient {
               if (32 != hb.field_d) {
                 return;
               }
-              ff.field_b = -1;
+              LoginCredentials.field_b = -1;
               if (ProgressDialog.field_X != 7) {
                 if ((this.field_U == 4) &&
                   (!(this.field_K <= 0))) {
                   gh.a(ve.field_c, (byte) -78);
                   if (var3 != 0) {
-                    this.p((byte) -101);
+                    this.startNextRound((byte) -101);
                   }
                 }
               } else {
-                this.p((byte) -101);
+                this.startNextRound((byte) -101);
               }
               dj.field_a = -1;
               if (var3 == 0) {
@@ -417,14 +417,14 @@ public final class Main extends NetworkGameClient {
             if (hb.field_d != 32) {
               return;
             }
-            ff.field_b = -1;
+            LoginCredentials.field_b = -1;
             dj.field_a = ProgressDialog.field_X;
             if (var3 == 0) {
               return;
             }
           }
           if (hb.field_d == 32) {
-            ff.field_b = -1;
+            LoginCredentials.field_b = -1;
             var2_int = dj.field_a;
             dj.field_a = ProgressDialog.field_X;
             ProgressDialog.field_X = var2_int;
@@ -437,13 +437,13 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final int j(int param0) {
+    private final int getHintSecondColumn(int param0) {
         RuntimeException var2 = null;
         int stackIn_4_0 = 0;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 0) {
-            Main.a((byte) -61, (int[]) null);
+            Main.pollIncomingGamePacket((byte) -61, (int[]) null);
           }
           stackIn_4_0 = this.field_Y & 15;
           return stackIn_4_0;
@@ -458,11 +458,11 @@ public final class Main extends NetworkGameClient {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          jl.b((byte) 22);
+          EmailLoginCredentials.disposeDialogs((byte) 22);
           if (null != DiskCacheWorker.field_a) {
             PcmOutputWorker.exitFullscreenAndRestoreFocus(true);
           }
-          ph.c(1);
+          SecondaryNodeHashTable.c(1);
           if (param0 >= -36) {
             this.setCountdownText(53, -62);
           }
@@ -474,7 +474,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final void p(byte param0) {
+    private final void startNextRound(byte param0) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -488,7 +488,7 @@ public final class Main extends NetworkGameClient {
         int var6 = 0;
         var6 = field_T;
         try {
-          jl.field_h = jl.field_h + ((bc.field_a << 1) + bc.field_a);
+          EmailLoginCredentials.field_h = EmailLoginCredentials.field_h + ((bc.field_a << 1) + bc.field_a);
           BufferedRandomAccessFile.field_a = BufferedRandomAccessFile.field_a + 3;
           FullscreenStatusDialog.field_W = FullscreenStatusDialog.field_W + (BufferedRandomAccessFile.field_a << 1);
           nb.field_e = nb.field_e | ue.field_d;
@@ -544,7 +544,7 @@ public final class Main extends NetworkGameClient {
             this.field_bb = this.field_bb + 10000;
           }
           this.field_F = 0;
-          this.c(-115, 1);
+          this.setRoundState(-115, 1);
           this.field_db = this.field_bb;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -554,7 +554,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final int m(int param0) {
+    private final int getHintFirstColumn(int param0) {
         RuntimeException var2 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -597,7 +597,7 @@ public final class Main extends NetworkGameClient {
           stackIn_16_2 = (DiskCacheWorker.field_a != null);
           this.serviceFramework((byte) stackIn_15_1, stackIn_16_2);
           if (kj.field_P) {
-            this.n((byte) 7);
+            this.openStartupArchives((byte) 7);
             kj.field_P = false;
           }
           stackIn_24_0 = !param0;
@@ -606,7 +606,7 @@ public final class Main extends NetworkGameClient {
             this.updateLoginFlow((byte) -100);
             decompiledFrameRemainder0 = !(!ri.b((byte) 38));
             if (decompiledFrameRemainder0) {
-              discarded$0 = this.b(false, (byte) -59);
+              discarded$0 = this.loadStartupAssetsStep(false, (byte) -59);
               decompiledFrameRemainder0 = (var3 != 0);
             }
           }
@@ -642,21 +642,21 @@ public final class Main extends NetworkGameClient {
                 if (!eh.d(19314)) {
                   if (!MouseInputHandler.b(-109)) {
                     AchievementSubmission.field_m = AchievementSubmission.field_m + 20L;
-                    if (ff.field_b == -1) {
+                    if (LoginCredentials.field_b == -1) {
                       if (dj.field_a != -1) {
-                        this.field_E[dj.field_a].a((byte) -114);
+                        this.field_E[dj.field_a].tickMenuPage((byte) -114);
                         if (var3 != 0) {
-                          this.o(1);
-                          this.p(-97283608);
+                          this.tickGameRound(1);
+                          this.advancePendingScreenTransition(-97283608);
                         }
                       } else {
-                        this.o(1);
+                        this.tickGameRound(1);
                         if (var3 != 0) {
-                          this.p(-97283608);
+                          this.advancePendingScreenTransition(-97283608);
                         }
                       }
                     } else {
-                      this.p(-97283608);
+                      this.advancePendingScreenTransition(-97283608);
                     }
                     if (this.field_X.beginForward((byte) 74) != null) {
                       fieldTemp$1 = this.field_B + 1;
@@ -670,7 +670,7 @@ public final class Main extends NetworkGameClient {
                     if (decompiledFrameRemainder0) {
                       var2_int = eg.field_b * (640 ^ ij.field_e);
                       BufferedRandomAccessFile.field_c = BufferedRandomAccessFile.field_c + 8;
-                      jl.field_h = jl.field_h + var2_int;
+                      EmailLoginCredentials.field_h = EmailLoginCredentials.field_h + var2_int;
                       FullscreenStatusDialog.field_W = FullscreenStatusDialog.field_W - var2_int;
                       ByteArrayStore.field_b = ByteArrayStore.field_b + (ProgressMessageDialog.field_ob << 3);
                       rj.field_p = rj.field_p - (ProgressMessageDialog.field_ob << 3);
@@ -693,7 +693,7 @@ public final class Main extends NetworkGameClient {
                   }
                 }
                 if (decompiledFrameRemainder0) {
-                  if (ff.field_b == -1) {
+                  if (LoginCredentials.field_b == -1) {
                     var2_int = nl.a(true);
                     switch (var2_int) {
                       case 3:
@@ -701,7 +701,7 @@ public final class Main extends NetworkGameClient {
                       default:
                         break;
                       case 4:
-                        this.a(-2, false, -2, -112);
+                        this.startPackedMenuTransition(-2, false, -2, -112);
                         if (var3 == 0) {
                           break;
                         }
@@ -710,19 +710,19 @@ public final class Main extends NetworkGameClient {
                         break;
                     }
                     if (!eh.d(19314)) {
-                      this.field_E[dj.field_a].a(-31102, true);
+                      this.field_E[dj.field_a].initializeMenuPageSelection(-31102, true);
                     }
                   }
-                  if (ff.field_b == 9) {
-                    this.p(-97283608);
+                  if (LoginCredentials.field_b == 9) {
+                    this.advancePendingScreenTransition(-97283608);
                     if (var3 != 0) {
                       AccountNameAvailabilityValidator.a(2, eg.field_f);
-                      var2_int = this.b(true, (byte) -51);
+                      var2_int = this.loadStartupAssetsStep(true, (byte) -51);
                       if (2 == var2_int) {
                         bc.field_a = -2073859829;
                         FullscreenStatusDialog.field_W = -2073859829;
                         ok.b(63);
-                        this.v(256);
+                        this.enterTitleScreen(256);
                         MatchingFieldValidator.field_k = true;
                       }
                       if (var2_int == 2 ||
@@ -735,12 +735,12 @@ public final class Main extends NetworkGameClient {
               }
             } else {
               AccountNameAvailabilityValidator.a(2, eg.field_f);
-              var2_int = this.b(true, (byte) -51);
+              var2_int = this.loadStartupAssetsStep(true, (byte) -51);
               if (2 == var2_int) {
                 bc.field_a = -2073859829;
                 FullscreenStatusDialog.field_W = -2073859829;
                 ok.b(63);
-                this.v(256);
+                this.enterTitleScreen(256);
                 MatchingFieldValidator.field_k = true;
               }
               if (var2_int == 2 ||
@@ -750,11 +750,11 @@ public final class Main extends NetworkGameClient {
             }
           }
           do {
-            if (!Main.a((byte) 30, ad.field_t)) {
+            if (!Main.pollIncomingGamePacket((byte) 30, ad.field_t)) {
               if (param0) {
                 this.field_K = -119;
               }
-              fe.a((byte) -102, 0);
+              LoginCredentialType.a((byte) -102, 0);
               break;
             }
             this.dispatchCommonPacket((byte) 99);
@@ -763,7 +763,7 @@ public final class Main extends NetworkGameClient {
             var2_int = this.attemptReconnect(false);
             if (var2_int == 0 ||
               var2_int == 1) {
-              pg.a(true, 3);
+              WeightedObjectCache.a(true, 3);
               tb.a(4, 78);
             }
             if (2 == var2_int) {
@@ -778,14 +778,14 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    final void a(int param0, boolean param1, int param2, int param3) {
+    final void startPackedMenuTransition(int param0, boolean param1, int param2, int param3) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
           if (param3 > -49) {
             this.renderClientFrame((byte) 32);
           }
-          this.a(11246, ((255 & param2) << 8) + (param0 & 255), 9, param1);
+          this.startMenuTransition(11246, ((255 & param2) << 8) + (param0 & 255), 9, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -794,7 +794,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final void d(boolean param0) {
+    private final void chooseHintPair(boolean param0) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -905,7 +905,7 @@ public final class Main extends NetworkGameClient {
               stackIn_49_0 = 118;
               break;
             }
-            mi.a(stackIn_49_0, BufferedSocket.field_c[9], 100 * Bzip2State.field_I[9] / this.field_ab, ca.field_c[9]);
+            UsernameLoginCredentials.a(stackIn_49_0, BufferedSocket.field_c[9], 100 * Bzip2State.field_I[9] / this.field_ab, ca.field_c[9]);
             return;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -915,7 +915,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final void t(int param0) {
+    private final void refreshCountdownDisplay(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
@@ -924,7 +924,7 @@ public final class Main extends NetworkGameClient {
           }
           if (this.field_db < 0) {
             if (this.field_U == 1) {
-              this.c(85, 0);
+              this.setRoundState(85, 0);
             }
             this.field_db = 0;
           }
@@ -937,7 +937,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final void a(byte param0, int param1, int param2, int param3, long param4, long param5) {
+    private final void drawCardFlipTransition(byte param0, int param1, int param2, int param3, long param4, long param5) {
         RuntimeException decompiledCaughtException = null;
         int var9_int = 0;
         RuntimeException var9 = null;
@@ -995,7 +995,7 @@ public final class Main extends NetworkGameClient {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -49) {
-            Main.u(-128);
+            Main.clearGameStaticResources(-128);
           }
           stackIn_10_0 = (param1 >= 48) && (57 >= param1);
           return stackIn_10_0;
@@ -1019,7 +1019,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    final void c(int param0, int param1) {
+    final void setRoundState(int param0, int param1) {
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
@@ -1078,7 +1078,7 @@ public final class Main extends NetworkGameClient {
               th.a(244, 1, 11);
             }
             if (ue.field_d != 0) {
-              this.a(11246, 8, 3, false);
+              this.startMenuTransition(11246, 8, 3, false);
               if (var6 == 0) {
                 return;
               }
@@ -1097,7 +1097,7 @@ public final class Main extends NetworkGameClient {
             this.field_P = pk.a(fb.field_c[this.field_C], new int[]{(AgeValidator.field_m << 8) + RichTextWidget.field_J}, ProgressMessageDialog.field_ob, IntrusiveNodeHashTable.field_a[this.field_C], ByteArrayStore.field_b, rj.field_p, BufferedRandomAccessFile.field_c, (byte) 70, 3);
           }
           AccountRequestState.a((byte) 53, lc.field_a[0]);
-          this.a(11246, 6, 3, false);
+          this.startMenuTransition(11246, 6, 3, false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1106,7 +1106,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    public static void u(int param0) {
+    public static void clearGameStaticResources(int param0) {
         field_M = null;
         field_W = null;
         field_V = null;
@@ -1120,14 +1120,14 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final int m(byte param0) {
+    private final int getHintSecondRow(byte param0) {
         int discarded$1 = 0;
         RuntimeException var2 = null;
         int stackIn_4_0 = 0;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= 33) {
-            discarded$1 = this.m(-92);
+            discarded$1 = this.getHintFirstColumn(-92);
           }
           stackIn_4_0 = this.field_Y >> 4 & 15;
           return stackIn_4_0;
@@ -1138,15 +1138,15 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final void k(int param0) {
+    private final void applyHintPairSwap(int param0) {
         RuntimeException runtimeException = null;
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2_int = this.s(-25520);
-          var3 = this.n(128);
+          var2_int = this.getHintFirstCardIndex(-25520);
+          var3 = this.getHintSecondCardIndex(128);
           if (param0 <= 16) {
             this.field_ab = 96;
           }
@@ -1164,7 +1164,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    final static void a(Object param0, PlatformTaskDispatcher param1, byte param2) {
+    final static void postAwtWakeupEvent(Object param0, PlatformTaskDispatcher param1, byte param2) {
         java.awt.AWTEvent stackIn_8_1 = null;
         Object stackIn_15_0 = null;
         Object stackIn_15_1 = null;
@@ -1242,7 +1242,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    final void b(int param0, int param1) {
+    final void drawGameBoard(int param0, int param1) {
         BinaryBitmapFont stackIn_4_0;
         String stackIn_4_1;
         int stackIn_4_2;
@@ -1340,7 +1340,7 @@ public final class Main extends NetworkGameClient {
           }
           if ((decompiledSharedTail0) && (this.field_U != 0 &&
             -1 == dj.field_a)) {
-            this.t(0);
+            this.refreshCountdownDisplay(0);
           }
           if (this.field_db > 0 ||
             (param0 & 16) < 8) {
@@ -1352,19 +1352,19 @@ public final class Main extends NetworkGameClient {
           if (this.field_U == 3) {
             if ((-this.field_z + AchievementSubmission.field_m) > (long)this.field_ab) {
               this.field_z = this.field_z + (long)this.field_ab;
-              this.k(param1 ^ 17);
+              this.applyHintPairSwap(param1 ^ 17);
               this.field_F = this.field_F - 2;
               if (this.field_F < 2) {
-                this.c(param1 ^ 23, 1);
+                this.setRoundState(param1 ^ 23, 1);
                 decompiledFrameRemainder0 = (var14 != 0);
               }
               if (decompiledFrameRemainder0) {
-                this.d(true);
+                this.chooseHintPair(true);
               }
             }
             if (decompiledFrameRemainder0) {
-              var5Lifetime1 = this.s(-25520);
-              var6Lifetime1 = this.n(param1 + 126);
+              var5Lifetime1 = this.getHintFirstCardIndex(-25520);
+              var6Lifetime1 = this.getHintSecondCardIndex(param1 + 126);
             }
           }
           var7 = 36;
@@ -1427,7 +1427,7 @@ public final class Main extends NetworkGameClient {
                       } else {
                         stackIn_106_6 = this.field_S;
                       }
-                      this.a((byte) stackIn_101_1, stackIn_101_2, (int) stackIn_101_3, stackIn_101_4, stackIn_102_5, stackIn_106_6);
+                      this.drawCardFlipTransition((byte) stackIn_101_1, stackIn_101_2, (int) stackIn_101_3, stackIn_101_4, stackIn_102_5, stackIn_106_6);
                     } else {
                       stackIn_113_0 = (~var8 != ~this.field_N) ? 0 : 1;
                       var13 = stackIn_113_0;
@@ -1446,7 +1446,7 @@ public final class Main extends NetworkGameClient {
               stackIn_117_0 = ~this.field_U;
             }
             if (stackIn_117_0 == -4) {
-              this.r(param1 + 16777213);
+              this.drawAnimatedHintSwap(param1 + 16777213);
             }
             return;
           }
@@ -1457,7 +1457,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final void v(int param0) {
+    private final void enterTitleScreen(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
@@ -1478,7 +1478,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final int b(boolean param0, byte param1) {
+    private final int loadStartupAssetsStep(boolean param0, byte param1) {
         RgbSprite dupTemp$0 = null;
         RgbSprite dupTemp$1 = null;
         RgbSprite dupTemp$2 = null;
@@ -1691,12 +1691,12 @@ public final class Main extends NetworkGameClient {
           }
           if (null == mh.field_c) {
             ji.a((byte) -119, this.field_I);
-            SoftwareMeshGeometry.c((byte) 96);
+            SoftwareMeshGeometry.buildMenuLayoutsAndSprites((byte) 96);
             this.field_E = new GameMenuScreen[11];
             var3_int = 0;
             do {
               if (var3_int >= 11) {
-                ff.field_b = -1;
+                LoginCredentials.field_b = -1;
                 dj.field_a = 2;
                 break;
               }
@@ -1712,7 +1712,7 @@ public final class Main extends NetworkGameClient {
             stackIn_115_0 = 2;
             return stackIn_115_0;
           }
-          ug.a(95.0f, 77, lb.field_f);
+          ug.a(95.0f, 77, AccountNameValidationResult.field_f);
           this.renderClientFrame((byte) 59);
           var3_array = id.field_a.getFileByName((byte) 7, "font", "");
           var4_ref_wb__ = UiWidget.a("font", "", (byte) 49, mh.field_c);
@@ -1725,7 +1725,7 @@ public final class Main extends NetworkGameClient {
           DraggableWidgetContainer.field_D = null;
           gf.field_e.setAsRasterTarget(200);
           this.field_I = ValidationStatusIcon.a("tiles", mh.field_c, "", -13244);
-          var6_ref = MenuSelectionState.a("canyonmask2", mh.field_c, "", 120);
+          var6_ref = MenuSelectionState.loadIndexedSpriteByName("canyonmask2", mh.field_c, "", 120);
           var7 = var6_ref.field_c;
           var6_ref.field_c = 0;
           var6_ref.field_f = var6_ref.field_b;
@@ -1735,28 +1735,28 @@ public final class Main extends NetworkGameClient {
           var6_ref.field_j[1] = 8024722;
           var6_ref.draw(0, var7);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 261, 415, 154, 8090514, 11373689);
-          MenuSelectionState.a("hs", mh.field_c, "", -89).draw(0, 0);
+          MenuSelectionState.loadIndexedSpriteByName("hs", mh.field_c, "", -89).draw(0, 0);
           td.field_c[3] = new RgbSprite(415, 415);
           td.field_c[3].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 415, 415, 10932727);
           var6_ref.field_j[1] = 9675196;
           var6_ref.draw(0, var7);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 261, 415, 154, 9675196, 11645356);
-          MenuSelectionState.a("atl", mh.field_c, "", -108).draw(0, 0);
+          MenuSelectionState.loadIndexedSpriteByName("atl", mh.field_c, "", -108).draw(0, 0);
           td.field_c[5] = new RgbSprite(415, 415);
           td.field_c[5].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 415, 415, 13869944);
           var6_ref.field_j[1] = 11698531;
           var6_ref.draw(0, var7);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 261, 415, 154, 11698531, 13734228);
-          MenuSelectionState.a("atg", mh.field_c, "", -21).draw(0, 0);
+          MenuSelectionState.loadIndexedSpriteByName("atg", mh.field_c, "", -21).draw(0, 0);
           td.field_c[4] = new RgbSprite(415, 415);
           td.field_c[4].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 415, 415, 10211583);
           var6_ref.field_j[1] = 5081598;
           var6_ref.draw(0, var7);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 261, 415, 154, 5081598, 11974562);
-          MenuSelectionState.a("ld", mh.field_c, "", -96).draw(0, 0);
+          MenuSelectionState.loadIndexedSpriteByName("ld", mh.field_c, "", -96).draw(0, 0);
           td.field_c[2] = DelegatingCanvas.a(-127, "lc", "", mh.field_c);
           td.field_c[1] = DelegatingCanvas.a(-127, "go", "", mh.field_c);
           db.field_o = DelegatingCanvas.a(-126, "gunsight", "", mh.field_c);
@@ -1837,7 +1837,7 @@ public final class Main extends NetworkGameClient {
           var12 = new RgbSprite(640, 480);
           var12.bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 300, 21670, 39641);
-          var13 = MenuSelectionState.a("canyonmask", mh.field_c, "", 127);
+          var13 = MenuSelectionState.loadIndexedSpriteByName("canyonmask", mh.field_c, "", 127);
           var14Lifetime1 = var13.field_c;
           var13.field_f = var13.field_b;
           var13.field_c = 0;
@@ -2062,7 +2062,7 @@ public final class Main extends NetworkGameClient {
         RuntimeException decompiledCaughtException = null;
         var3 = field_T;
         try {
-          Main.u(-24711);
+          Main.clearGameStaticResources(-24711);
           hh.a(20364);
           IntrusiveDeque.clearStaticReferences(false);
           ResourceArchive.clearStaticReferences(124);
@@ -2146,7 +2146,7 @@ public final class Main extends NetworkGameClient {
           oa.clearStaticReferences((byte) 109);
           nl.a(10000);
           od.clearStaticReferences(-28178);
-          fe.a(17449);
+          LoginCredentialType.a(17449);
           BitPacketBuffer.clearStaticReferences(106);
           i.clearStaticReferences(62);
           sk.clearStaticReferences(-12865);
@@ -2156,7 +2156,7 @@ public final class Main extends NetworkGameClient {
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences(param0 + 18002);
           SocketArchiveNetworkClient.resetStaticState(param0 ^ -14282);
-          cd.clearStaticReferences((byte) 104);
+          SecondaryLinkDeque.clearStaticReferences((byte) 104);
           NetworkArchiveRequest.clearStaticReferences(false);
           SectorCacheStore.clearStaticReferences(true);
           DiskArchiveRequest.clearStaticReferences(-78);
@@ -2177,7 +2177,7 @@ public final class Main extends NetworkGameClient {
           mb.clearStaticReferences(1024);
           ma.clearStaticReferences(-47);
           kj.clearDeclaredStaticReferences((byte) 45);
-          ph.clearStaticReferences(param0 + 62);
+          SecondaryNodeHashTable.clearStaticReferences(param0 + 62);
           wd.clearStaticReferences(true);
           fd.b((byte) 3);
           ti.clearStaticReferences(true);
@@ -2190,13 +2190,13 @@ public final class Main extends NetworkGameClient {
           ResizableModalDialog.clearDeclaredStaticReferences(42);
           ModalDialog.n(param0 + 8736);
           DequeWidgetContainer.clearStaticReferences(true);
-          qd.resetStaticState(param0 ^ -2057);
+          IntrusiveDequeIterator.resetStaticState(param0 ^ -2057);
           ji.a(-61);
           kb.clearStaticReferences(480);
-          vd.clearStaticReferences(69);
+          QuickChatPhraseDefinition.clearStaticReferences(69);
           ra.resetStaticState(250);
           ja.clearStaticReferences((byte) -113);
-          pg.clearStaticReferences((byte) -85);
+          WeightedObjectCache.clearStaticReferences((byte) -85);
           ni.clearStaticReferences((byte) -35);
           ue.clearStaticReferences(4);
           f.a(-663255224);
@@ -2235,7 +2235,7 @@ public final class Main extends NetworkGameClient {
           DropTargetWidgetContainer.releaseDeclaredStaticReferences(param0 - 21693);
           de.resetStaticState(false);
           IterableNodeHashTable.resetStaticState(3663);
-          tf.g(-1);
+          StrongCacheEntry.clearStaticReferences(-1);
           ProxySocketConnector.c(0);
           Crc32Table.clearStaticReferences(120);
           NodeHashTableIterator.b((byte) 38);
@@ -2253,14 +2253,14 @@ public final class Main extends NetworkGameClient {
           AchievementSubmission.resetStaticState((byte) -36);
           AccountRequestState.clearStaticReferences(178313985);
           AccountServiceResult.clearStaticReferences(2);
-          lb.clearStaticReferences(640);
+          AccountNameValidationResult.clearStaticReferences(640);
           cc.resetStaticState((byte) 107);
           kf.clearStaticReferences((byte) 110);
           DialogMessagePane.clearDeclaredStaticReferences(-22742);
           qa.clearStaticReferences((byte) -31);
-          mi.clearStaticReferences(-3731);
-          rb.clearDeclaredStaticReferences(-107);
-          jl.clearStaticReferences((byte) 126);
+          UsernameLoginCredentials.clearStaticReferences(-3731);
+          AlternateUsernameLoginCredentials.clearDeclaredStaticReferences(-107);
+          EmailLoginCredentials.clearStaticReferences((byte) 126);
           FullscreenNoticeType.clearStaticReferences(param0 + 107);
           pf.clearStaticReferences(param0 ^ -26);
           rh.b((byte) -109);
@@ -2342,24 +2342,24 @@ public final class Main extends NetworkGameClient {
             return;
           }
           SoftwareRasterizer.clearRaster();
-          if (ff.field_b != -1) {
-            this.q((byte) -111);
+          if (LoginCredentials.field_b != -1) {
+            this.drawMenuTransition((byte) -111);
             if (var6 != 0) {
               if (-1 == dj.field_a) {
-                this.b(0, param0 - 57);
-                this.field_E[dj.field_a].a(0, param0 ^ 59, 0);
+                this.drawGameBoard(0, param0 - 57);
+                this.field_E[dj.field_a].drawMenuPage(0, param0 ^ 59, 0);
               } else {
-                this.field_E[dj.field_a].a(0, param0 ^ 59, 0);
+                this.field_E[dj.field_a].drawMenuPage(0, param0 ^ 59, 0);
               }
             }
           } else {
             if (-1 == dj.field_a) {
-              this.b(0, param0 - 57);
+              this.drawGameBoard(0, param0 - 57);
               if (var6 != 0) {
-                this.field_E[dj.field_a].a(0, param0 ^ 59, 0);
+                this.field_E[dj.field_a].drawMenuPage(0, param0 ^ 59, 0);
               }
             } else {
-              this.field_E[dj.field_a].a(0, param0 ^ 59, 0);
+              this.field_E[dj.field_a].drawMenuPage(0, param0 ^ 59, 0);
             }
           }
           if (!eh.d(19314)) {
@@ -2373,7 +2373,7 @@ public final class Main extends NetworkGameClient {
               if (var6 != 0) {
                 SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_g);
                 tc.a(param0 ^ -17180, Crc32Table.field_d, 26 + TextFieldValidator.field_i.field_o, 1 + (23 + TextFieldValidator.field_i.field_p));
-                if (ff.field_b == 9) {
+                if (LoginCredentials.field_b == 9) {
                   var3 = hb.field_d << 3;
                   var4 = ModalDialog.m(-32749);
                   var5 = ValidatedTextField.g((byte) -111);
@@ -2386,7 +2386,7 @@ public final class Main extends NetworkGameClient {
           } else {
             SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_g);
             tc.a(param0 ^ -17180, Crc32Table.field_d, 26 + TextFieldValidator.field_i.field_o, 1 + (23 + TextFieldValidator.field_i.field_p));
-            if (ff.field_b == 9) {
+            if (LoginCredentials.field_b == 9) {
               var3 = hb.field_d << 3;
               var4 = ModalDialog.m(-32749);
               var5 = ValidatedTextField.g((byte) -111);
@@ -2405,7 +2405,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final int o(byte param0) {
+    private final int getPressedCardIndex(byte param0) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int stackIn_9_0 = 0;
@@ -2457,7 +2457,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final void q(byte param0) {
+    private final void drawMenuTransition(byte param0) {
         int stackIn_86_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
@@ -2479,7 +2479,7 @@ public final class Main extends NetworkGameClient {
           boolean decompiledFrameRemainder2 = true;
           boolean decompiledFrameRemainder1 = true;
           boolean decompiledFrameRemainder0 = true;
-          var3 = ff.field_b;
+          var3 = LoginCredentials.field_b;
           if ((9 != var3) &&
             (decompiledFrameRemainder1 = (var3 != 1)) &&
             (decompiledFrameRemainder2 = (var3 != 2 ||
@@ -2490,7 +2490,7 @@ public final class Main extends NetworkGameClient {
             var8 != 0))) {
             if (var3 == 7 &&
               var8 == 0) {
-              this.field_E[ProgressDialog.field_X].a(0, 0, 0);
+              this.field_E[ProgressDialog.field_X].drawMenuPage(0, 0, 0);
               td.field_c[-5 + dj.field_a].drawWithOpacity(198, 33, -hb.field_d + 32 << 3);
               ArchiveRequest.field_k.drawOpaque(347, 401);
               decompiledFrameRemainder5 = false;
@@ -2499,9 +2499,9 @@ public final class Main extends NetworkGameClient {
               if (6 == var3) {
                 var3 = 24 * hb.field_d;
                 SoftwareRasterizer.setClip(0, 0, 640, var3);
-                this.field_E[ProgressDialog.field_X].a(0, 0, 0);
+                this.field_E[ProgressDialog.field_X].drawMenuPage(0, 0, 0);
                 SoftwareRasterizer.setClip(0, var3, 640, 480);
-                this.field_E[dj.field_a].a(0, 0, var3);
+                this.field_E[dj.field_a].drawMenuPage(0, 0, var3);
                 SoftwareRasterizer.resetClip();
                 decompiledFrameRemainder5 = (var8 != 0);
               } else {
@@ -2512,14 +2512,14 @@ public final class Main extends NetworkGameClient {
               }
               if ((decompiledFrameRemainder5) &&
                 (decompiledFrameRemainder0)) {
-                this.field_E[ProgressDialog.field_X].a(0, 0, 0);
-                this.field_E[dj.field_a].a(hb.field_d, 0, 0);
+                this.field_E[ProgressDialog.field_X].drawMenuPage(0, 0, 0);
+                this.field_E[dj.field_a].drawMenuPage(hb.field_d, 0, 0);
                 decompiledFrameRemainder5 = false;
               }
             }
             if ((decompiledFrameRemainder5) &&
               (decompiledFrameRemainder0)) {
-              this.b(0, 2);
+              this.drawGameBoard(0, 2);
               if (ProgressDialog.field_X == 7) {
                 var3 = -hb.field_d + 68;
                 var4 = hb.field_d * 2;
@@ -2549,12 +2549,12 @@ public final class Main extends NetworkGameClient {
             (decompiledFrameRemainder2) &&
             (decompiledFrameRemainder1)) {
             if (-1 == dj.field_a) {
-              this.b(0, 2);
+              this.drawGameBoard(0, 2);
               if (var8 != 0) {
-                this.field_E[dj.field_a].a(0, 0, 0);
+                this.field_E[dj.field_a].drawMenuPage(0, 0, 0);
               }
             } else {
-              this.field_E[dj.field_a].a(0, 0, 0);
+              this.field_E[dj.field_a].drawMenuPage(0, 0, 0);
             }
             var2_int = hb.field_d << 3;
             decompiledFrameRemainder5 = !(0 >= var2_int);
@@ -2567,25 +2567,25 @@ public final class Main extends NetworkGameClient {
             (decompiledFrameRemainder4) &&
             (decompiledFrameRemainder3) &&
             (decompiledFrameRemainder2)) {
-            this.b(0, 2);
-            this.field_E[ProgressDialog.field_X].a(hb.field_d, 0, 0);
+            this.drawGameBoard(0, 2);
+            this.field_E[ProgressDialog.field_X].drawMenuPage(hb.field_d, 0, 0);
             decompiledFrameRemainder5 = (var8 != 0);
           }
           if ((decompiledFrameRemainder5) &&
             (decompiledFrameRemainder4) &&
             (decompiledFrameRemainder3)) {
-            this.b(0, 2);
-            this.field_E[ProgressDialog.field_X].a(-hb.field_d + 32, 0, 0);
+            this.drawGameBoard(0, 2);
+            this.field_E[ProgressDialog.field_X].drawMenuPage(-hb.field_d + 32, 0, 0);
             decompiledFrameRemainder5 = (var8 != 0);
           }
           if ((decompiledFrameRemainder5) &&
             (decompiledFrameRemainder4)) {
-            this.field_E[dj.field_a].a(0, 0, 0);
-            this.field_E[ProgressDialog.field_X].a(32 - hb.field_d, 0, 0);
+            this.field_E[dj.field_a].drawMenuPage(0, 0, 0);
+            this.field_E[ProgressDialog.field_X].drawMenuPage(32 - hb.field_d, 0, 0);
             decompiledFrameRemainder5 = (var8 != 0);
           }
           if (decompiledFrameRemainder5) {
-            this.b(0, 2);
+            this.drawGameBoard(0, 2);
             var3_ref_kcLifetime1 = td.field_c[-5 + ProgressDialog.field_X];
             var3_ref_kcLifetime1.drawScaled(198 + (32 - hb.field_d) * var3_ref_kcLifetime1.field_p / 64, 33 + var3_ref_kcLifetime1.field_o * (-hb.field_d + 32) / 64, hb.field_d * var3_ref_kcLifetime1.field_p / 32, var3_ref_kcLifetime1.field_o * hb.field_d / 32);
             ArchiveRequest.field_k.drawScaled(var3_ref_kcLifetime1.field_p / 2 + (-var3_ref_kcLifetime1.field_p + 298) * hb.field_d / 64 + 198, 33 + ((-var3_ref_kcLifetime1.field_o + 736) * hb.field_d / 64 + var3_ref_kcLifetime1.field_o / 2), hb.field_d * ArchiveRequest.field_k.field_p / 32, hb.field_d * ArchiveRequest.field_k.field_o / 32);
@@ -2602,7 +2602,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    final static void l(byte param0) {
+    final static void writePendingReflectionCheckReplies(byte param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         BitPacketBuffer var1 = null;
@@ -2624,7 +2624,7 @@ public final class Main extends NetworkGameClient {
             }
           }
           if (param0 <= 75) {
-            Main.a((Object) null, (PlatformTaskDispatcher) null, (byte) 100);
+            Main.postAwtWakeupEvent((Object) null, (PlatformTaskDispatcher) null, (byte) 100);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -2634,7 +2634,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final static boolean a(byte param0, int[] param1) {
+    private final static boolean pollIncomingGamePacket(byte param0, int[] param1) {
         boolean stackIn_36_0 = false;
         RuntimeException stackIn_61_0 = null;
         StringBuilder stackIn_61_1 = null;
@@ -2657,8 +2657,8 @@ public final class Main extends NetworkGameClient {
           var2_int = -64 % ((-32 - param0) / 49);
           var3 = id.correctedCurrentTimeMillis(96);
           if (ModalDialog.field_G != 0 &&
-            vd.field_u < 0) {
-            var5_ref_kf = (kf) (jl.field_e.beginForward((byte) 74));
+            QuickChatPhraseDefinition.field_u < 0) {
+            var5_ref_kf = (kf) (EmailLoginCredentials.field_e.beginForward((byte) 74));
             if (var5_ref_kf != null &&
               var3 > var5_ref_kf.field_g) {
               var5_ref_kf.unlink(119);
@@ -2669,8 +2669,8 @@ public final class Main extends NetworkGameClient {
                 if (!(var6_int < al.field_a)) {
                   ni.field_d = SectorCacheStore.field_f;
                   SectorCacheStore.field_f = sb.field_a;
-                  sb.field_a = pd.field_l;
-                  pd.field_l = var5_ref_kf.field_h;
+                  sb.field_a = WeightedCacheEntry.field_l;
+                  WeightedCacheEntry.field_l = var5_ref_kf.field_h;
                   break;
                 }
                 EmailFormatValidator.field_j.payload[var6_int] = var5_ref_kf.field_i[var6_int];
@@ -2681,7 +2681,7 @@ public final class Main extends NetworkGameClient {
           }
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
-            if (0 > vd.field_u) {
+            if (0 > QuickChatPhraseDefinition.field_u) {
               EmailFormatValidator.field_j.position = 0;
               stackIn_36_0 = r.a(1, (byte) 126);
               decompiledFrameRemainder0 = (var8 == 0);
@@ -2689,9 +2689,9 @@ public final class Main extends NetworkGameClient {
                 if (!stackIn_36_0) {
                   return false;
                 }
-                vd.field_u = EmailFormatValidator.field_j.readCipheredByte((byte) -35);
+                QuickChatPhraseDefinition.field_u = EmailFormatValidator.field_j.readCipheredByte((byte) -35);
                 EmailFormatValidator.field_j.position = 0;
-                al.field_a = param1[vd.field_u];
+                al.field_a = param1[QuickChatPhraseDefinition.field_u];
               }
             }
             if (decompiledFrameRemainder0) {
@@ -2703,12 +2703,12 @@ public final class Main extends NetworkGameClient {
             if (ModalDialog.field_G != 0) {
               var5 = ModalDialog.field_G;
               if (DebouncedFieldValidator.field_a != 0.0) {
-                var5 = (int)((double)var5 + pg.field_a.nextGaussian() * DebouncedFieldValidator.field_a);
+                var5 = (int)((double)var5 + WeightedObjectCache.field_a.nextGaussian() * DebouncedFieldValidator.field_a);
                 if (var5 < 0) {
                   var5 = 0;
                 }
               }
-              var6 = new kf(var3 + (long)var5, vd.field_u, new byte[al.field_a]);
+              var6 = new kf(var3 + (long)var5, QuickChatPhraseDefinition.field_u, new byte[al.field_a]);
               var7 = 0;
               while (true) {
                 if (al.field_a > var7) {
@@ -2718,8 +2718,8 @@ public final class Main extends NetworkGameClient {
                     continue;
                   }
                 } else {
-                  jl.field_e.addLast(var6, 27362);
-                  vd.field_u = -1;
+                  EmailLoginCredentials.field_e.addLast(var6, 27362);
+                  QuickChatPhraseDefinition.field_u = -1;
                 }
                 break;
               }
@@ -2731,9 +2731,9 @@ public final class Main extends NetworkGameClient {
           }
           ni.field_d = SectorCacheStore.field_f;
           SectorCacheStore.field_f = sb.field_a;
-          sb.field_a = pd.field_l;
-          pd.field_l = vd.field_u;
-          vd.field_u = -1;
+          sb.field_a = WeightedCacheEntry.field_l;
+          WeightedCacheEntry.field_l = QuickChatPhraseDefinition.field_u;
+          QuickChatPhraseDefinition.field_u = -1;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -2757,7 +2757,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    final void a(int param0, int param1, int param2, boolean param3) {
+    final void startMenuTransition(int param0, int param1, int param2, boolean param3) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
@@ -2765,9 +2765,9 @@ public final class Main extends NetworkGameClient {
             return;
           }
           hb.field_d = 0;
-          ff.field_b = param2;
+          LoginCredentials.field_b = param2;
           ProgressDialog.field_X = param1;
-          this.p(-97283608);
+          this.advancePendingScreenTransition(-97283608);
           if (2 != param2 &&
             6 != param2 &&
             5 != param2 &&
@@ -2776,8 +2776,8 @@ public final class Main extends NetworkGameClient {
             param2 != 7) {
             return;
           }
-          this.field_E[param1].a(-31102, param3);
-          this.field_E[param1].b(param0 - 11139);
+          this.field_E[param1].initializeMenuPageSelection(-31102, param3);
+          this.field_E[param1].updateSaveResultsMenuLayout(param0 - 11139);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -2786,7 +2786,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final int q(int param0) {
+    private final int getHintFirstRow(int param0) {
         int stackIn_1_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
@@ -2802,7 +2802,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final void o(int param0) {
+    private final void tickGameRound(int param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_117_0 = 0;
@@ -2838,7 +2838,7 @@ public final class Main extends NetworkGameClient {
                   rj.field_p = rj.field_p + (BufferedRandomAccessFile.field_c << 9);
                 } else {
                   PacketBuffer.a(ve.field_c, param0 ^ 13426);
-                  this.a(11246, 7, 3, false);
+                  this.startMenuTransition(11246, 7, 3, false);
                 }
               } else {
                 ByteArrayStore.field_b = ByteArrayStore.field_b - (BufferedRandomAccessFile.field_c * RichTextWidget.field_J << 7);
@@ -2859,10 +2859,10 @@ public final class Main extends NetworkGameClient {
             }
             if ((decompiledFrameRemainder2) &&
               (decompiledFrameRemainder1)) {
-              var2_int = this.o((byte) 30);
+              var2_int = this.getPressedCardIndex((byte) 30);
               if (-1 != var2_int) {
                 BufferedRandomAccessFile.field_a = BufferedRandomAccessFile.field_a + 1;
-                jl.field_h = jl.field_h + bc.field_a;
+                EmailLoginCredentials.field_h = EmailLoginCredentials.field_h + bc.field_a;
                 if (this.field_N == -1) {
                   this.field_N = var2_int;
                   this.field_R = AchievementSubmission.field_m;
@@ -2878,7 +2878,7 @@ public final class Main extends NetworkGameClient {
                   }
                 } else {
                   this.field_A = var2_int;
-                  this.c(-1, 2);
+                  this.setRoundState(-1, 2);
                   this.field_S = AchievementSubmission.field_m;
                   if (this.field_C == 0) {
                     this.field_R = AchievementSubmission.field_m;
@@ -2886,10 +2886,10 @@ public final class Main extends NetworkGameClient {
                   rc.a((byte) 111, 0);
                   if (this.field_H[this.field_A] != this.field_H[this.field_N]) {
                     var3 = 4 + sj.a(param0 + 10998, 4, uh.field_l);
-                    if (var3 >= rb.field_g) {
+                    if (var3 >= AlternateUsernameLoginCredentials.field_g) {
                       var3++;
                     }
-                    rb.field_g = var3;
+                    AlternateUsernameLoginCredentials.field_g = var3;
                     if (this.field_J <= 0) {
                       stackIn_117_0 = 124;
                       if (1 != RichTextWidget.field_J) {
@@ -2915,7 +2915,7 @@ public final class Main extends NetworkGameClient {
                   if (tb.field_d != 13) {
                     continue;
                   }
-                  this.a(11246, 1, 2, false);
+                  this.startMenuTransition(11246, 1, 2, false);
                   ProgressDialog.a(false, lc.field_a[2], false);
                 }
               }
@@ -2956,7 +2956,7 @@ public final class Main extends NetworkGameClient {
               this.field_J = this.field_J - 1;
               decompiledFrameRemainder0 = !(0 <= fieldTemp$0);
               if (decompiledFrameRemainder0) {
-                this.c(param0 - 36, 0);
+                this.setRoundState(param0 - 36, 0);
                 decompiledFrameRemainder0 = (var5 != 0);
               }
             }
@@ -2982,7 +2982,7 @@ public final class Main extends NetworkGameClient {
                 AgeValidator.field_m = AgeValidator.field_m + 50;
                 rj.field_p = rj.field_p + 6400;
                 rj.field_p = rj.field_p + (BufferedRandomAccessFile.field_c * 50 << 7);
-                this.c(-117, 4);
+                this.setRoundState(-117, 4);
                 return;
               }
               if (this.field_Q > 1) {
@@ -2998,14 +2998,14 @@ public final class Main extends NetworkGameClient {
               this.field_F = this.field_F + this.field_eb;
               if (1 != this.field_Q &&
                 2 <= this.field_F) {
-                this.d(true);
+                this.chooseHintPair(true);
                 this.field_z = AchievementSubmission.field_m;
-                this.c(param0 - 15, 3);
+                this.setRoundState(param0 - 15, 3);
                 if (var5 != 0) {
-                  this.c(-119, 1);
+                  this.setRoundState(-119, 1);
                 }
               } else {
-                this.c(-119, 1);
+                this.setRoundState(-119, 1);
               }
             }
           }

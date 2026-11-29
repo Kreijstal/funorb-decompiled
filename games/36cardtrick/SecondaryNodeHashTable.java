@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ph {
+final class SecondaryNodeHashTable {
     private DualLinkNode[] field_e;
     private long field_d;
     private int field_c;
@@ -13,7 +13,7 @@ final class ph {
         field_a = null;
     }
 
-    final DualLinkNode a(int param0, long param1) {
+    final DualLinkNode findFirstByKey(int param0, long param1) {
         DualLinkNode var4;
         DualLinkNode var5;
         int var6;
@@ -39,7 +39,7 @@ final class ph {
           this.field_b = this.field_b.secondaryNext;
           return var5;
         }
-        ph.sampleFixedPointSine(22, 12);
+        SecondaryNodeHashTable.sampleFixedPointSine(22, 12);
         var4Lifetime1 = this.field_e[(int)(param1 & (long)(-1 + this.field_c))];
         this.field_b = var4Lifetime1.secondaryNext;
         while (true) {
@@ -67,7 +67,7 @@ final class ph {
           DialogMessagePane.d((byte) -122);
           if (BoundedRandomAccessFile.b((byte) -112)) {
             NetworkArchiveRequest.field_r.writeCipheredByte(1, 0);
-            fe.a((byte) -38, 0);
+            LoginCredentialType.a((byte) -38, 0);
             mc.a((byte) -126);
             return;
           }
@@ -82,11 +82,11 @@ final class ph {
           return;
         }
         NetworkArchiveRequest.field_r.writeCipheredByte(1, 0);
-        fe.a((byte) -38, 0);
+        LoginCredentialType.a((byte) -38, 0);
         mc.a((byte) -126);
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode findNextByKey(int param0) {
         DualLinkNode var2;
         DualLinkNode var3;
         int var4;
@@ -114,7 +114,7 @@ final class ph {
         return var3;
     }
 
-    ph(int param0) {
+    SecondaryNodeHashTable(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$0 = null;
         DualLinkNode var3 = null;
@@ -164,7 +164,7 @@ final class ph {
         return true;
     }
 
-    final void a(DualLinkNode param0, long param1, int param2) {
+    final void put(DualLinkNode param0, long param1, int param2) {
         DualLinkNode var5 = null;
         try {
           if (param0.secondaryPrevious != null) {

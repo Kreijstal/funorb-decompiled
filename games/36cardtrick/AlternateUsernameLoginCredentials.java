@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rb extends mi {
+final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
     static String field_f;
     static td field_h;
     static int field_g;
 
-    rb(long param0, String param1) {
+    AlternateUsernameLoginCredentials(long param0, String param1) {
         super(param0, param1);
     }
 
-    final fe a(byte param0) {
+    final LoginCredentialType getCredentialType(byte param0) {
         if (param0 != -24) {
-          rb.clearDeclaredStaticReferences(-84);
+          AlternateUsernameLoginCredentials.clearDeclaredStaticReferences(-84);
           return MarkerSliderWidget.field_I;
         }
         return MarkerSliderWidget.field_I;
@@ -22,7 +22,7 @@ final class rb extends mi {
         field_h = null;
         field_f = null;
         if (param0 >= -70) {
-          rb.clearDeclaredStaticReferences(69);
+          AlternateUsernameLoginCredentials.clearDeclaredStaticReferences(69);
         }
     }
 
