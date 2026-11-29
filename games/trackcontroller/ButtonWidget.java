@@ -115,18 +115,18 @@ class ButtonWidget extends UiWidget {
         }
     }
 
-    public static void i(int param0) {
+    public static void clearButtonWidgetReferences(int param0) {
         field_H = null;
         if (param0 < -108) {
           field_E = null;
           return;
         }
         String var2 = (String) null;
-        ButtonWidget.a(31, (String) null, (String) null);
+        ButtonWidget.containsTextOrReverseAfterRemovingUnderscores(31, (String) null, (String) null);
         field_E = null;
     }
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void checkAppletUsernameParameter(java.applet.Applet param0, byte param1) {
         RuntimeException runtimeException = null;
         String var2 = null;
         CharSequence var3 = null;
@@ -160,7 +160,7 @@ class ButtonWidget extends UiWidget {
         }
     }
 
-    final static boolean a(int param0, String param1, String param2) {
+    final static boolean containsTextOrReverseAfterRemovingUnderscores(int param0, String param1, String param2) {
         String var3 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;

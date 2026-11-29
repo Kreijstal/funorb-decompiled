@@ -17,7 +17,7 @@ final class CrossMarkCheckboxRenderer implements WidgetRenderer {
     private int field_g;
     static ArchiveSourceManager field_d;
 
-    final static void sortFaceIndicesByDepth(byte param0, int param1, int param2, int param3, int param4, boolean param5, int param6) {
+    final static void sortRankingRowIndices(byte param0, int param1, int param2, int param3, int param4, boolean param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_26_0 = 0;
@@ -73,15 +73,15 @@ final class CrossMarkCheckboxRenderer implements WidgetRenderer {
                 }
               }
             }
-            CrossMarkCheckboxRenderer.sortFaceIndicesByDepth((byte) 125, var9, param2, param3, var8, param5, param6);
-            CrossMarkCheckboxRenderer.sortFaceIndicesByDepth((byte) 116, param1, param2, var10, param4, param5, var8);
+            CrossMarkCheckboxRenderer.sortRankingRowIndices((byte) 125, var9, param2, param3, var8, param5, param6);
+            CrossMarkCheckboxRenderer.sortRankingRowIndices((byte) 116, param1, param2, var10, param4, param5, var8);
             return;
           }
           for (var7_intLifetime1 = param4 - 1; param6 < var7_intLifetime1; var7_intLifetime1--) {
             for (var8Lifetime1 = param6; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
               var9Lifetime1 = ValidatedTextField.field_Y[var8Lifetime1];
               var10Lifetime1 = ValidatedTextField.field_Y[1 + var8Lifetime1];
-              if (ProgressDialog.a(var9Lifetime1, (byte) 86, var10Lifetime1, param5)) {
+              if (ProgressDialog.rankingRowPrecedes(var9Lifetime1, (byte) 86, var10Lifetime1, param5)) {
                 ValidatedTextField.field_Y[var8Lifetime1] = var10Lifetime1;
                 ValidatedTextField.field_Y[1 + var8Lifetime1] = var9Lifetime1;
               }

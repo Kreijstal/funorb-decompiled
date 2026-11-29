@@ -162,7 +162,7 @@ final class PendingByteArrayWrite extends IntrusiveNode {
         }
         PasswordValidator.releaseKeyHandler(95);
         CrossMarkCheckboxRenderer.releaseMouseInputHandler(13809);
-        ValidationStatusWidget.k(10228);
+        ValidationStatusWidget.closeArchiveNetworkAndCache(10228);
         if (AccountCreationAndLoadingSupport.isAdaptiveCanvasResizeAllowed(-28510)) {
           LevelView.field_C.writeCipheredByte(1, 7);
           MovingBlock.flushPendingGamePackets(param0 + 18600, 0);
@@ -170,7 +170,7 @@ final class PendingByteArrayWrite extends IntrusiveNode {
         if (param0 != -18601) {
           return;
         }
-        GameKeyHandler.a((byte) 117);
+        GameKeyHandler.closeGameSocket((byte) 117);
     }
 
     private PendingByteArrayWrite() throws Throwable {

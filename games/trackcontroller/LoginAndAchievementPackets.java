@@ -28,7 +28,7 @@ final class LoginAndAchievementPackets {
           PasswordValidator.field_p.writeInt(false, LeaderboardAndDisplayNameSupport.field_a[1]);
           PasswordValidator.field_p.writeInt(false, LeaderboardAndDisplayNameSupport.field_a[2]);
           PasswordValidator.field_p.writeInt(false, LeaderboardAndDisplayNameSupport.field_a[3]);
-          AccountRegistrationPanel.a(PasswordValidator.field_p, (byte) -69);
+          AccountRegistrationPanel.writeClientRandomSeed(PasswordValidator.field_p, (byte) -69);
           PasswordValidator.field_p.writeShort(param1, (byte) -124);
           param0.writeCredentials((byte) -6, PasswordValidator.field_p);
           LevelView.field_C.position = 0;

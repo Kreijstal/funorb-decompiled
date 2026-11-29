@@ -26,7 +26,7 @@ final class DiskCacheWorker implements Runnable {
           var4.field_y = 3;
           if (!param0) {
             var5 = (String) null;
-            DiskCacheWorker.a((String) null, (byte) -25);
+            DiskCacheWorker.containsNonAsciiAlphanumeric((String) null, (byte) -25);
           }
           var4.field_q = false;
           this.enqueue(false, var4);
@@ -46,7 +46,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static PendingHighscoreSubmission a(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int[] param7, int param8) {
+    final static PendingHighscoreSubmission queueScoreSubmission(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int[] param7, int param8) {
         PendingHighscoreSubmission var9 = null;
         RuntimeException var9_ref = null;
         PendingHighscoreSubmission stackIn_3_0 = null;
@@ -60,7 +60,7 @@ final class DiskCacheWorker implements Runnable {
           }
           var9 = new PendingHighscoreSubmission(param3, param2, param5, param6, param0, param8, param7);
           ImageProducerRasterBuffer.field_e.addLast((byte) -114, var9);
-          LeaderboardRequestAndAccountSupport.writeLeaderboardQueryPacket(param1, var9, (byte) 125);
+          LeaderboardRequestAndAccountSupport.writeScoreSubmissionPacket(param1, var9, (byte) 125);
           stackIn_3_0 = var9;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -291,7 +291,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean containsNonAsciiAlphanumeric(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -307,7 +307,7 @@ final class DiskCacheWorker implements Runnable {
           }
           for (var2_int = 0; var2_int < param0.length(); var2_int++) {
             var3 = param0.charAt(var2_int);
-            if (!SecondaryNodeDeque.a((char) var3, 122) &&
+            if (!SecondaryNodeDeque.isAsciiLetter((char) var3, 122) &&
               !ConfirmedEmailAvailabilityValidator.isAsciiDigit(-124, (char) var3)) {
               return true;
             }

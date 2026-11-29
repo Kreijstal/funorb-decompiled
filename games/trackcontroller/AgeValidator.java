@@ -82,9 +82,9 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void drawDimmedDialogOverlay(boolean param0, int param1) {
         if (param1 != -131) {
-          AgeValidator.a(false, 96);
+          AgeValidator.drawDimmedDialogOverlay(false, 96);
           QuickChatPhraseCache.drawDialogOverlay(true, 0, param0);
           return;
         }

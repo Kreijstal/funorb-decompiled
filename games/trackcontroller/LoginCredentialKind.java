@@ -19,8 +19,8 @@ final class LoginCredentialKind {
         throw new IllegalStateException();
     }
 
-    final static void a(byte param0) {
-        IsaacRandom.a(true, WhirlpoolDigest.field_f, TextHotspotBounds.field_l, (byte) -105);
+    final static void showLoginForAccountCreation(byte param0) {
+        IsaacRandom.showLoginDialogWithCredentials(true, WhirlpoolDigest.field_f, TextHotspotBounds.field_l, (byte) -105);
         ArchiveIndex.field_h = true;
         int var1 = -113 % ((param0 - 15) / 60);
     }

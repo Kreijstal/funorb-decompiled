@@ -113,7 +113,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         field_n = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void notifyBrowserResizeState(int param0, int param1) {
         try {
           Throwable decompiledCaughtException = null;
           Throwable var2 = null;

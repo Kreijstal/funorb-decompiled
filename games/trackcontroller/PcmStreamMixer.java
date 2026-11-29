@@ -88,7 +88,7 @@ final class PcmStreamMixer extends PcmStream {
     private final void insertListenerByDeadline(IntrusiveNode param0, PcmMixerListener param1) {
         while (true) {
           if (param0 == this.field_o.field_d) {
-            GameKeyHandler.a(param0, param1, -126);
+            GameKeyHandler.insertNodeBefore(param0, param1, -126);
             this.field_n = ((PcmMixerListener) (this.field_o.field_d.next)).field_i;
             return;
           }
@@ -98,7 +98,7 @@ final class PcmStreamMixer extends PcmStream {
           }
           break;
         }
-        GameKeyHandler.a(param0, param1, -126);
+        GameKeyHandler.insertNodeBefore(param0, param1, -126);
         this.field_n = ((PcmMixerListener) (this.field_o.field_d.next)).field_i;
         return;
     }

@@ -85,7 +85,7 @@ final class TextLineMetrics {
         return this.field_b.length - 1;
     }
 
-    public static void c(int param0) {
+    public static void clearTextMetricsAndSoundReferences(int param0) {
         field_d = null;
         if (param0 == 20300) {
           field_a = null;
@@ -132,7 +132,7 @@ final class TextLineMetrics {
         }
     }
 
-    final static int a(int param0) {
+    final static int getAccountReplyHeaderLength(int param0) {
         if (param0 < 70) {
           field_a = (String) null;
           return 1;

@@ -188,7 +188,7 @@ final class FullscreenAndProjectionSupport {
             }
             break;
           }
-          SocialContactEntry.a(stackIn_62_0, stackIn_62_1, var8, param3, param2);
+          SocialContactEntry.bucketVisibleMeshFacesByDepth(stackIn_62_0, stackIn_62_1, var8, param3, param2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

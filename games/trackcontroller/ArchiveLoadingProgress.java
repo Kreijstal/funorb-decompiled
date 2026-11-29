@@ -93,7 +93,7 @@ final class ArchiveLoadingProgress {
           if (var6 == null) {
             return false;
           }
-          SocialContactEntry.a((byte) -28, var6);
+          SocialContactEntry.decodeSpriteSheet((byte) -28, var6);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

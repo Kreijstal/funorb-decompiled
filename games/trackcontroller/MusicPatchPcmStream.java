@@ -249,7 +249,7 @@ final class MusicPatchPcmStream extends PcmStream {
         field_n = null;
     }
 
-    final static void e(int param0) {
+    final static void raiseSoundEffectsVolume(int param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (param0 == 256) {

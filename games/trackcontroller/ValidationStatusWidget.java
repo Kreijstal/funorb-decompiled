@@ -9,7 +9,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     private int field_Q;
     private String field_R;
 
-    final static int a(int param0, int param1) {
+    final static int sampleFixedPointCosine(int param0, int param1) {
         if (param0 != 2048) {
           return -107;
         }
@@ -20,7 +20,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         return param1 >= 6144 ? Cp1252AndAccountSupport.field_b[-6144 + param1] : -Cp1252AndAccountSupport.field_b[6144 - param1];
     }
 
-    final static void k(int param0) {
+    final static void closeArchiveNetworkAndCache(int param0) {
         try {
           int var1_int = 0;
           int var3 = TrackController.field_F ? 1 : 0;

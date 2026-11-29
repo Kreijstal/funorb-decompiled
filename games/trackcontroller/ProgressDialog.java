@@ -37,7 +37,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static void r(int param0) {
+    final static void initializeMenuLevelViews(int param0) {
         LevelView dupTemp$3 = null;
         LevelView dupTemp$4 = null;
         LevelView dupTemp$5 = null;
@@ -79,7 +79,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static boolean a(int param0, byte param1, int param2, boolean param3) {
+    final static boolean rankingRowPrecedes(int param0, byte param1, int param2, boolean param3) {
         int var4;
         int var5;
         int var4Lifetime1;
@@ -102,8 +102,8 @@ final class ProgressDialog extends ResizableModalDialog {
             return false;
           }
           if (param1 > 60) {
-            var4 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + AppletAndFaceSortState.field_a[param0]);
-            var5 = SpriteBackedWidgetStyle.field_b[param2] + (AppletAndFaceSortState.field_a[param2] + TrackTileSprites.field_q[param2]);
+            var4 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + AppletAndRankingState.field_a[param0]);
+            var5 = SpriteBackedWidgetStyle.field_b[param2] + (AppletAndRankingState.field_a[param2] + TrackTileSprites.field_q[param2]);
             if (var4 < var5) {
               return true;
             }
@@ -112,9 +112,9 @@ final class ProgressDialog extends ResizableModalDialog {
             }
             return !(param2 <= param0);
           }
-          ProgressDialog.s(-40);
-          var4Lifetime3 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + AppletAndFaceSortState.field_a[param0]);
-          var5Lifetime3 = SpriteBackedWidgetStyle.field_b[param2] + (AppletAndFaceSortState.field_a[param2] + TrackTileSprites.field_q[param2]);
+          ProgressDialog.pollSessionMenuSelection(-40);
+          var4Lifetime3 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + AppletAndRankingState.field_a[param0]);
+          var5Lifetime3 = SpriteBackedWidgetStyle.field_b[param2] + (AppletAndRankingState.field_a[param2] + TrackTileSprites.field_q[param2]);
           if (var4Lifetime3 < var5Lifetime3) {
             return true;
           }
@@ -136,8 +136,8 @@ final class ProgressDialog extends ResizableModalDialog {
           return false;
         }
         if (param1 > 60) {
-          var4Lifetime1 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + AppletAndFaceSortState.field_a[param0]);
-          var5Lifetime1 = SpriteBackedWidgetStyle.field_b[param2] + (AppletAndFaceSortState.field_a[param2] + TrackTileSprites.field_q[param2]);
+          var4Lifetime1 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + AppletAndRankingState.field_a[param0]);
+          var5Lifetime1 = SpriteBackedWidgetStyle.field_b[param2] + (AppletAndRankingState.field_a[param2] + TrackTileSprites.field_q[param2]);
           if (var4Lifetime1 < var5Lifetime1) {
             return true;
           }
@@ -146,9 +146,9 @@ final class ProgressDialog extends ResizableModalDialog {
           }
           return !(param2 <= param0);
         }
-        ProgressDialog.s(-40);
-        var4Lifetime2 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + AppletAndFaceSortState.field_a[param0]);
-        var5Lifetime2 = SpriteBackedWidgetStyle.field_b[param2] + (AppletAndFaceSortState.field_a[param2] + TrackTileSprites.field_q[param2]);
+        ProgressDialog.pollSessionMenuSelection(-40);
+        var4Lifetime2 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + AppletAndRankingState.field_a[param0]);
+        var5Lifetime2 = SpriteBackedWidgetStyle.field_b[param2] + (AppletAndRankingState.field_a[param2] + TrackTileSprites.field_q[param2]);
         if (var4Lifetime2 < var5Lifetime2) {
           return true;
         }
@@ -199,7 +199,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static int s(int param0) {
+    final static int pollSessionMenuSelection(int param0) {
         int stackIn_27_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;

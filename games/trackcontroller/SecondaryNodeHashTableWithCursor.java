@@ -22,11 +22,11 @@ final class SecondaryNodeHashTableWithCursor {
         RuntimeException var2 = null;
         var3 = TrackController.field_F ? 1 : 0;
         try {
-          CrossMarkCheckboxRenderer.sortFaceIndicesByDepth((byte) 120, DraggableWidgetContainer.field_U, param1, GzipDecompressor.field_d, IntHashTable.field_c, true, 0);
+          CrossMarkCheckboxRenderer.sortRankingRowIndices((byte) 120, DraggableWidgetContainer.field_U, param1, GzipDecompressor.field_d, IntHashTable.field_c, true, 0);
           for (var2_int = param0; var2_int < IntHashTable.field_c; var2_int++) {
             ValidatedTextField.field_Y[param1 + var2_int] = var2_int;
           }
-          CrossMarkCheckboxRenderer.sortFaceIndicesByDepth((byte) 119, RotatedTrackSpriteFrames.field_d, param1 + param1, DiskCacheWorker.field_b, param1 + IntHashTable.field_c, false, param1);
+          CrossMarkCheckboxRenderer.sortRankingRowIndices((byte) 119, RotatedTrackSpriteFrames.field_d, param1 + param1, DiskCacheWorker.field_b, param1 + IntHashTable.field_c, false, param1);
           if (IntHashTable.field_c > param1) {
             IntHashTable.field_c = param1;
           }

@@ -37,7 +37,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         return super.advanceDialogAnimation(-56);
     }
 
-    final static void f(byte param0) {
+    final static void clearLoginNotificationFlag(byte param0) {
         TextHotspotBounds.field_o = false;
         if (param0 != -83) {
           return;
@@ -132,7 +132,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         try {
-          LoginCredentialKind.a((byte) 122);
+          LoginCredentialKind.showLoginForAccountCreation((byte) 122);
           this.closeDialog(20252);
           if (param4 != -27322) {
             this.field_ob = true;

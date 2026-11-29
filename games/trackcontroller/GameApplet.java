@@ -111,7 +111,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final static String c(int param0) {
+    final static String getAccountNameForValidation(int param0) {
         RuntimeException var1 = null;
         String stackIn_2_0 = null;
         String stackIn_8_0 = null;
@@ -124,7 +124,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             return stackIn_2_0;
           }
           if (param0 != 6) {
-            GameApplet.g(-74);
+            GameApplet.getSessionMenuWidth(-74);
           }
           if (!LabeledWidgetContainer.field_Q.hasValidationResponse((byte) 114)) {
             stackIn_8_0 = LabeledWidgetContainer.field_Q.getRequestedName((byte) 63);
@@ -377,7 +377,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         return true;
     }
 
-    final static int g(int param0) {
+    final static int getSessionMenuWidth(int param0) {
         RuntimeException var1 = null;
         int stackIn_4_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -639,7 +639,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     public final void windowIconified(java.awt.event.WindowEvent param0) {
     }
 
-    public static void b(byte param0) {
+    public static void clearGameAppletReferences(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -787,7 +787,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               DualLinkNode.field_i = 0;
               AccountCreationAndLoadingSupport.field_b = param5;
               GameScreenMenuLayout.field_g = param5;
-              AppletAndFaceSortState.field_b = CachedArchiveSource.getActiveApplet((byte) 77);
+              AppletAndRankingState.field_b = CachedArchiveSource.getActiveApplet((byte) 77);
               dupTemp$0 = new PlatformTaskDispatcher(param0, param3, param1, true);
               ClientPlatformState.field_c = dupTemp$0;
               field_f = dupTemp$0;

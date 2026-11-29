@@ -18,19 +18,19 @@ final class DelegatingCanvas extends java.awt.Canvas {
         int var1 = 70 / ((param0 - 34) / 33);
     }
 
-    final static void a(byte param0) {
+    final static void leaveGuestSessionForLogin(byte param0) {
         if (!RegistrationAgreementPane.field_D) {
           throw new IllegalStateException();
         }
         if (param0 < -22) {
           BufferedSocket.field_d = true;
-          ArchiveSourceManager.a(-100, false);
+          ArchiveSourceManager.openAccountLoginPanel(-100, false);
           LoginPanel.field_N = 0;
           return;
         }
         field_b = (FullscreenNoticeType) null;
         BufferedSocket.field_d = true;
-        ArchiveSourceManager.a(-100, false);
+        ArchiveSourceManager.openAccountLoginPanel(-100, false);
         LoginPanel.field_N = 0;
     }
 
@@ -77,9 +77,9 @@ final class DelegatingCanvas extends java.awt.Canvas {
         int var9 = 0;
         int var10 = 0;
         int var3 = TextLineMetrics.sampleFixedPointSine(param2, (byte) -47);
-        int var4 = ValidationStatusWidget.a(2048, param2);
+        int var4 = ValidationStatusWidget.sampleFixedPointCosine(2048, param2);
         int var5 = TextLineMetrics.sampleFixedPointSine(param0, (byte) -47);
-        int var6 = ValidationStatusWidget.a(2048, param0);
+        int var6 = ValidationStatusWidget.sampleFixedPointCosine(2048, param0);
         int var7 = (int)((long)var3 * (long)var5 >> 16);
         int var8 = (int)((long)var3 * (long)var6 >> 16);
         if (param1 == 0) {

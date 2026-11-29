@@ -39,7 +39,7 @@ final class SocialContactEntry extends InheritableWidgetStyle {
             return stackIn_15_0;
           }
           if (param0 != 11) {
-            SocialContactEntry.a(-101, 122, 42, (Model) null, false);
+            SocialContactEntry.bucketVisibleMeshFacesByDepth(-101, 122, 42, (Model) null, false);
           }
           if (param1.equals("Z")) {
             stackIn_22_0 = Boolean.TYPE;
@@ -73,7 +73,7 @@ final class SocialContactEntry extends InheritableWidgetStyle {
         }
     }
 
-    final static void a(int param0, int param1, int param2, Model param3, boolean param4) {
+    final static void bucketVisibleMeshFacesByDepth(int param0, int param1, int param2, Model param3, boolean param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_11_0 = false;
         int stackIn_27_0 = 0;
@@ -225,7 +225,7 @@ final class SocialContactEntry extends InheritableWidgetStyle {
         }
     }
 
-    final static void a(byte param0, byte[] param1) {
+    final static void decodeSpriteSheet(byte param0, byte[] param1) {
         byte dupTemp$0 = 0;
         byte dupTemp$1 = 0;
         int stackIn_42_0 = 0;
@@ -338,7 +338,7 @@ final class SocialContactEntry extends InheritableWidgetStyle {
             stackIn_42_1 = -28;
           }
           if (stackIn_42_0 != stackIn_42_1) {
-            SocialContactEntry.a((byte) -62, (byte[]) null);
+            SocialContactEntry.decodeSpriteSheet((byte) -62, (byte[]) null);
           }
           var2.position = 0;
           var4 = 0;

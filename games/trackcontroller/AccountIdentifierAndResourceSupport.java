@@ -133,7 +133,7 @@ final class AccountIdentifierAndResourceSupport {
           }
           var4_int = param1.getGroupIdByName(true, param0);
           var5 = param1.getFileIdByName(param2, var4_int, -1);
-          stackIn_3_0 = NameSuggestionsPanel.a(param1, var5, var4_int, 16777215);
+          stackIn_3_0 = NameSuggestionsPanel.loadIndexedSpriteFramesById(param1, var5, var4_int, 16777215);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -177,7 +177,7 @@ final class AccountIdentifierAndResourceSupport {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 2) {
-            stackIn_6_0 = (null != QuickChatPhraseDefinition.a(param1 + 47, param0));
+            stackIn_6_0 = (null != QuickChatPhraseDefinition.findPrimaryContactByName(param1 + 47, param0));
             return stackIn_6_0;
           }
           return false;
@@ -198,10 +198,10 @@ final class AccountIdentifierAndResourceSupport {
     final static void requestGuestPlay(byte param0) {
         if (param0 != 93) {
           field_a = (String) null;
-          ProxySocketConnector.b(4, (byte) -42);
+          ProxySocketConnector.setPendingAccountAction(4, (byte) -42);
           return;
         }
-        ProxySocketConnector.b(4, (byte) -42);
+        ProxySocketConnector.setPendingAccountAction(4, (byte) -42);
     }
 
     static {

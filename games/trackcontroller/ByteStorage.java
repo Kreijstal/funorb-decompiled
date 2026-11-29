@@ -84,7 +84,7 @@ abstract class ByteStorage {
         }
     }
 
-    final static boolean readLoginResponsePayload(int param0) {
+    final static boolean readIncomingPacketPayload(int param0) {
         if (param0 != 520) {
           field_e = (EmailValidationResult) null;
           if (-1 == ConfirmedEmailAvailabilityValidator.field_o) {

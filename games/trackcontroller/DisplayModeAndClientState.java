@@ -28,7 +28,7 @@ final class DisplayModeAndClientState {
         try {
           var4 = (PendingHighscoreSubmission) (ImageProducerRasterBuffer.field_e.first(param1 + 2));
           while (var4 != null) {
-            LeaderboardRequestAndAccountSupport.writeLeaderboardQueryPacket(param0, var4, (byte) -47);
+            LeaderboardRequestAndAccountSupport.writeScoreSubmissionPacket(param0, var4, (byte) -47);
             var4 = (PendingHighscoreSubmission) (ImageProducerRasterBuffer.field_e.next(10));
           }
           if (param1 != 0) {
@@ -36,7 +36,7 @@ final class DisplayModeAndClientState {
           }
           var5 = (PendingRankingTableRequest) (LevelData.field_s.first(2));
           while (var5 != null) {
-            DropTargetWidgetContainer.a(false, param0, var5);
+            DropTargetWidgetContainer.writeRankingTableQueryPacket(false, param0, var5);
             var5 = (PendingRankingTableRequest) (LevelData.field_s.next(10));
           }
           return;

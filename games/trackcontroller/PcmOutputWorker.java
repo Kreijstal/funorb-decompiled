@@ -578,7 +578,7 @@ final class PcmOutputWorker implements Runnable {
           var5.field_k = param2;
           var5.field_i = param1;
           LevelData.field_s.addLast((byte) -105, var5);
-          DropTargetWidgetContainer.a(false, param0, var5);
+          DropTargetWidgetContainer.writeRankingTableQueryPacket(false, param0, var5);
           return var5;
         }
         return (PendingRankingTableRequest) null;

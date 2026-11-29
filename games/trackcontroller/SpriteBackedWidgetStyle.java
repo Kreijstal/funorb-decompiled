@@ -131,7 +131,7 @@ final class SpriteBackedWidgetStyle {
         }
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4, int param5, int param6, Model param7) {
+    final static void drawProjectedMeshFaces(int param0, int param1, byte param2, int param3, int param4, int param5, int param6, Model param7) {
         int stackIn_15_0 = 0;
         int[] stackIn_17_0 = null;
         int stackIn_18_1 = 0;
@@ -198,7 +198,7 @@ final class SpriteBackedWidgetStyle {
             var61 = var45.field_x;
             LeaderboardAndDisplayNameSupport.groupMeshFacesByPriority(SingleChildWidgetContainer.field_F, 1240830180, 0, 0, var61);
           } else {
-            LabeledWidgetContainer.j(75);
+            LabeledWidgetContainer.compactMeshFaceDepthBuckets(75);
           }
           var55 = new int[param7.field_l];
           var50 = var55;
@@ -293,7 +293,7 @@ final class SpriteBackedWidgetStyle {
               var32 = var30 & 65280;
               var33 = var31 * var28 >>> 8 & 553582847 | (16711832 & var32 * var28) >>> 8;
               var33 = var33 + 65793 * var29;
-              NameSuggestionsPanel.a(1, var27, var22, var23, var25, (16711422 & var33) >> 1, var26, var24);
+              NameSuggestionsPanel.drawHalfBlendedFlatTriangle(1, var27, var22, var23, var25, (16711422 & var33) >> 1, var26, var24);
             } else {
               var28 = var55[var18];
               var29 = var55[var19];
@@ -378,12 +378,12 @@ final class SpriteBackedWidgetStyle {
 
     final static LoginMethod[] getKnownLoginMethods(int param0) {
         if (param0 != 19664) {
-          SpriteBackedWidgetStyle.a(-67, -64, (byte) 51, -120, 50);
+          SpriteBackedWidgetStyle.buildBorderedPanelSprites(-67, -64, (byte) 51, -120, 50);
         }
         return new LoginMethod[]{WidgetThemeAndTooltipStyle.field_o, field_f, EmailValidationResult.field_a};
     }
 
-    final static void a(String param0, int param1) {
+    final static void showLoginWithOptionalExtraText(String param0, int param1) {
         try {
           if (param1 != 0) {
             SpriteBackedWidgetStyle.persistSessionSeedBytes(-93);
@@ -526,10 +526,10 @@ final class SpriteBackedWidgetStyle {
         }
     }
 
-    final static Sprite[] a(int param0, int param1, byte param2, int param3, int param4) {
+    final static Sprite[] buildBorderedPanelSprites(int param0, int param1, byte param2, int param3, int param4) {
         if (param2 < 114) {
           Model var6 = (Model) null;
-          SpriteBackedWidgetStyle.a(-47, 76, (byte) -78, -114, -61, 88, -14, (Model) null);
+          SpriteBackedWidgetStyle.drawProjectedMeshFaces(-47, 76, (byte) -78, -114, -61, 88, -14, (Model) null);
         }
         return SpriteState.buildNineSlicePanelSprites(param4, 1, 1, param3, param1, param0, 1, 3, -119);
     }

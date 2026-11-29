@@ -340,7 +340,7 @@ abstract class WeightedObjectCacheEntry extends DualLinkNode {
 
     final static void submitLoginFields(String param0, int param1, String param2) {
         try {
-          IsaacRandom.a(false, param2, param0, (byte) -105);
+          IsaacRandom.showLoginDialogWithCredentials(false, param2, param0, (byte) -105);
           if (param1 != 224) {
             field_q = true;
           }

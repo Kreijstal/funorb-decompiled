@@ -112,7 +112,7 @@ final class MouseXAndInputSupport {
 
     final static void showProgressDialogAndSetAction(int param0) {
         CanvasInputAndProgressSupport.showProgressNotice(-635);
-        ProxySocketConnector.b(param0, (byte) -42);
+        ProxySocketConnector.setPendingAccountAction(param0, (byte) -42);
     }
 
     final static void configureClientKeyCodeTable(boolean param0) {

@@ -644,7 +644,7 @@ class PacketBuffer extends IntrusiveNode {
           var6Lifetime1 = StartupProgressPainter.field_a << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = TextLineMetrics.sampleFixedPointSine(var6Lifetime1, (byte) -47) >> 8;
-          var9Lifetime1 = ValidationStatusWidget.a(2048, var6Lifetime1) >> 8;
+          var9Lifetime1 = ValidationStatusWidget.sampleFixedPointCosine(2048, var6Lifetime1) >> 8;
           if (MouseXAndInputSupport.mouseX != -1 &&
             -1 != MouseYAndWeekdayNames.mouseY) {
             var9Lifetime1 = -128;
@@ -679,7 +679,7 @@ class PacketBuffer extends IntrusiveNode {
               GameServiceMode.field_a[var18] = GameServiceMode.field_a[var18] + AchievementResponsesAndAudioSettings.field_c[var15][var18];
             }
             FullscreenAndProjectionSupport.projectMeshAndQueueFaces(9, true, false, var17, GameServiceMode.field_a, ByteArrayPoolSupport.field_a, false);
-            SpriteBackedWidgetStyle.a(var13Lifetime1, var7Lifetime1, (byte) 3, var9Lifetime1, var14, var8Lifetime1, var12Lifetime1, var17);
+            SpriteBackedWidgetStyle.drawProjectedMeshFaces(var13Lifetime1, var7Lifetime1, (byte) 3, var9Lifetime1, var14, var8Lifetime1, var12Lifetime1, var17);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

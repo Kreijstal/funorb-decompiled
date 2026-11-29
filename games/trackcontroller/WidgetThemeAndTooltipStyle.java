@@ -156,7 +156,7 @@ final class WidgetThemeAndTooltipStyle {
         }
         GameStringTable var1 = (GameStringTable) (LevelData.field_t.first(2));
         if (var1 == null) {
-          GameKeyHandler.a((byte) 114);
+          GameKeyHandler.closeGameSocket((byte) 114);
           return;
         }
         BitPacketBuffer var2 = HyperlinkRenderer.field_a;
@@ -343,7 +343,7 @@ final class WidgetThemeAndTooltipStyle {
           }
           var5[4] = (Sprite) ((Object) var18);
           var4.createStateStyle((byte) 118, 4).setFlushBeforeApply(true, 19749).setFrameSprites(param0 ^ 13421758, var5);
-          var4.createStateStyle((byte) 118, 5).setFrameSprites(113, SpriteBackedWidgetStyle.a(65793, 0, (byte) 116, 0, 0)).setFlushBeforeApply(true, 19749).setTextColor(-1, false);
+          var4.createStateStyle((byte) 118, 5).setFrameSprites(113, SpriteBackedWidgetStyle.buildBorderedPanelSprites(65793, 0, (byte) 116, 0, 0)).setFlushBeforeApply(true, 19749).setTextColor(-1, false);
           this.field_h = (WidgetRenderer) ((Object) var4);
           var6 = new StatefulWidgetTheme(var4, true);
           var6.field_f = 0;

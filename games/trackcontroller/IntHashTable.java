@@ -16,7 +16,7 @@ final class IntHashTable {
         field_d = null;
     }
 
-    final static String a(CharSequence param0, byte param1, boolean param2) {
+    final static String getAccountNameValidationError(CharSequence param0, byte param1, boolean param2) {
         int var4 = 0;
         String var3 = null;
         int var5 = 0;
@@ -32,7 +32,7 @@ final class IntHashTable {
         try {
           if (param1 != -70) {
             var6 = (CharSequence) null;
-            IntHashTable.a((CharSequence) null, (byte) 1, false);
+            IntHashTable.getAccountNameValidationError((CharSequence) null, (byte) 1, false);
           }
           var3 = EditableTextField.getDisplayNameFormatError(param0, param2, 1236);
           if (var3 != null) {
@@ -102,7 +102,7 @@ final class IntHashTable {
         }
     }
 
-    final static void a(boolean param0, Archive param1, Archive param2, Archive param3, int param4) {
+    final static void initializeAccountInterface(boolean param0, Archive param1, Archive param2, Archive param3, int param4) {
         try {
           LabeledWidgetContainer.field_Q = AccountNameValidationFactory.createAccountNameValidationResult("", param4 + 59176);
           LabeledWidgetContainer.field_Q.setValidationResponse(false, true);
@@ -111,7 +111,7 @@ final class IntHashTable {
           IndexedSpriteState.field_h = DiskArchiveStore.field_f;
           if (param4 != -28484) {
             CharSequence var6 = (CharSequence) null;
-            IntHashTable.a((CharSequence) null, (byte) 110, true);
+            IntHashTable.getAccountNameValidationError((CharSequence) null, (byte) 110, true);
           }
           ProgressDialog.field_X = DiskArchiveStore.field_f;
         } catch (RuntimeException runtimeException) {

@@ -11,7 +11,7 @@ final class PendingBytePairRequest extends IntrusiveNode {
     final static void resetAccountLoginState(int param0) {
         RotarySelectorRenderer.field_k = false;
         SavedRasterState.field_o = false;
-        ProxySocketConnector.b(-1, (byte) -42);
+        ProxySocketConnector.setPendingAccountAction(-1, (byte) -42);
         if (param0 != 640) {
           return;
         }

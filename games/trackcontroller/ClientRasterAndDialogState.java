@@ -38,7 +38,7 @@ final class ClientRasterAndDialogState {
           }
           if (LevelView.field_v != -1) {
             var1_int = LevelView.field_v;
-            ProxySocketConnector.b(-1, (byte) -42);
+            ProxySocketConnector.setPendingAccountAction(-1, (byte) -42);
             stackIn_9_0 = var1_int;
             return stackIn_9_0;
           }

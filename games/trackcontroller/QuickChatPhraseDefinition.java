@@ -193,7 +193,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         }
     }
 
-    final static SocialContactEntry a(int param0, String param1) {
+    final static SocialContactEntry findPrimaryContactByName(int param0, String param1) {
         int var2_int = 0;
         String var3 = null;
         SocialContactEntry var4 = null;

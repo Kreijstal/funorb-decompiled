@@ -128,7 +128,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         field_c = null;
     }
 
-    final static void a(IntrusiveNode param0, IntrusiveNode param1, int param2) {
+    final static void insertNodeBefore(IntrusiveNode param0, IntrusiveNode param1, int param2) {
         try {
           if (null != param1.previous) {
             param1.unlink(-91);
@@ -148,7 +148,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static void a(byte param0) {
+    final static void closeGameSocket(byte param0) {
         if (param0 >= 111) {
           if (CanvasInputAndProgressSupport.field_i != null) {
             CanvasInputAndProgressSupport.field_i.close(16777215);

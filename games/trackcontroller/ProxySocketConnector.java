@@ -113,7 +113,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void updateHoverTooltipTarget(int param0, byte param1) {
         int var2;
         int var3;
         int stackIn_9_0 = 0;
@@ -295,7 +295,7 @@ final class ProxySocketConnector extends SocketConnector {
         return UiWidget.field_i[var4];
     }
 
-    final static void b(int param0, byte param1) {
+    final static void setPendingAccountAction(int param0, byte param1) {
         if (param1 != -42) {
           field_f = (String) null;
         }

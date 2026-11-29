@@ -105,7 +105,7 @@ final class RankingResponseHandler {
             field_c = (BitmapFont) null;
           }
           if (var3 == null) {
-            GameKeyHandler.a((byte) 116);
+            GameKeyHandler.closeGameSocket((byte) 116);
             return;
           }
           var4 = var15.readUnsignedByte(16383);
@@ -115,7 +115,7 @@ final class RankingResponseHandler {
             for (var6_int = 1; var6_int < var4; var6_int++) {
               Model.field_C[var6_int] = var13.readString(0);
             }
-            AsyncRequest.a(var4, -14032, var5);
+            AsyncRequest.prepareRankingWorkspace(var4, -14032, var5);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               GameScreenMenuLayout.readPackedScoreRow(14, var15);
               if (var6_intLifetime1 == 0) {
@@ -135,10 +135,10 @@ final class RankingResponseHandler {
               var6[0][var10] = Model.field_C[var11];
               var19[0][var10 * 4] = SpriteState.field_u[var11];
               var19[0][1 + 4 * var10] = TrackTileSprites.field_q[var11];
-              var19[0][4 * var10 + 2] = AppletAndFaceSortState.field_a[var11];
+              var19[0][4 * var10 + 2] = AppletAndRankingState.field_a[var11];
               var19[0][3 + var10 * 4] = SpriteBackedWidgetStyle.field_b[var11];
               if (TextLayout.matchesLocalDisplayName(false, Model.field_C[var11]) &&
-                AppletAndFaceSortState.field_a[var11] + TrackTileSprites.field_q[var11] + SpriteBackedWidgetStyle.field_b[var11] == 0) {
+                AppletAndRankingState.field_a[var11] + TrackTileSprites.field_q[var11] + SpriteBackedWidgetStyle.field_b[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -153,10 +153,10 @@ final class RankingResponseHandler {
               var6[1][var14] = Model.field_C[var11Lifetime1];
               var19[1][4 * var14] = SpriteState.field_u[var11Lifetime1];
               var19[1][var14 * 4 + 1] = TrackTileSprites.field_q[var11Lifetime1];
-              var19[1][2 + var14 * 4] = AppletAndFaceSortState.field_a[var11Lifetime1];
+              var19[1][2 + var14 * 4] = AppletAndRankingState.field_a[var11Lifetime1];
               var19[1][var14 * 4 + 3] = SpriteBackedWidgetStyle.field_b[var11Lifetime1];
               if (TextLayout.matchesLocalDisplayName(false, Model.field_C[var11Lifetime1]) &&
-                AppletAndFaceSortState.field_a[var11Lifetime1] + TrackTileSprites.field_q[var11Lifetime1] + SpriteBackedWidgetStyle.field_b[var11Lifetime1] == 0) {
+                AppletAndRankingState.field_a[var11Lifetime1] + TrackTileSprites.field_q[var11Lifetime1] + SpriteBackedWidgetStyle.field_b[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;
               }

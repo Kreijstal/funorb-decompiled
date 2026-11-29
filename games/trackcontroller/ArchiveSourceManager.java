@@ -12,7 +12,7 @@ final class ArchiveSourceManager {
     private NetworkArchiveRequest field_c;
     private java.math.BigInteger field_d;
 
-    final static void b(int param0) {
+    final static void stopMidiTrack(int param0) {
         if (param0 <= 113) {
           field_h = (String) null;
         }
@@ -49,10 +49,10 @@ final class ArchiveSourceManager {
         this(param0, param1, (java.math.BigInteger) null, (java.math.BigInteger) null);
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void openAccountLoginPanel(int param0, boolean param1) {
         PendingProgressQuery.openAccountLoginPanel(false, 40, param1);
         if (param0 >= -99) {
-          ArchiveSourceManager.a(-69, false);
+          ArchiveSourceManager.openAccountLoginPanel(-69, false);
         }
     }
 
@@ -114,9 +114,9 @@ final class ArchiveSourceManager {
         return true;
     }
 
-    public static void c(int param0) {
+    public static void clearArchiveSourceManagerReferences(int param0) {
         if (param0 != 6883) {
-          ArchiveSourceManager.b(-95);
+          ArchiveSourceManager.stopMidiTrack(-95);
         }
         field_h = null;
     }

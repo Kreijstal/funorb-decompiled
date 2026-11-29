@@ -57,7 +57,7 @@ final class GameScreenMenuLayout {
           if (0 == var2) {
             var5_ref_nk = (PendingProgressQuery) (GrowableIntArray.field_e.first(2));
             if (var5_ref_nk == null) {
-              GameKeyHandler.a((byte) 113);
+              GameKeyHandler.closeGameSocket((byte) 113);
               return;
             }
             var6_int = ConfirmedEmailAvailabilityValidator.field_o - var10.position;
@@ -76,7 +76,7 @@ final class GameScreenMenuLayout {
           }
           if (var2 != 1) {
             WeightedObjectCache.reportClientError((Throwable) null, 0, "LR1: " + SoundCache.formatInboundPacketDebug(96));
-            GameKeyHandler.a((byte) 126);
+            GameKeyHandler.closeGameSocket((byte) 126);
             return;
           }
           var5 = var10.readSignedSmart(118);
@@ -93,7 +93,7 @@ final class GameScreenMenuLayout {
             var6.unlink(-78);
             return;
           }
-          GameKeyHandler.a((byte) 112);
+          GameKeyHandler.closeGameSocket((byte) 112);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

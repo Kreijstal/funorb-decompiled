@@ -29,7 +29,7 @@ abstract class LeaderboardRequestAndAccountSupport {
         }
     }
 
-    final static void writeLeaderboardQueryPacket(int param0, PendingHighscoreSubmission param1, byte param2) {
+    final static void writeScoreSubmissionPacket(int param0, PendingHighscoreSubmission param1, byte param2) {
         BitPacketBuffer var8 = null;
         BitPacketBuffer var9 = null;
         int var4 = 0;

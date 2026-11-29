@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class AppletAndFaceSortState {
+final class AppletAndRankingState {
     static java.applet.Applet field_b;
     static int[] field_a;
     private static String field_z;

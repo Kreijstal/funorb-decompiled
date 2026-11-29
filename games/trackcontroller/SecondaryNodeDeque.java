@@ -31,7 +31,7 @@ final class SecondaryNodeDeque implements Iterable {
         return null;
     }
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void updateBrowserNavigationLinks(java.applet.Applet param0, byte param1) {
         try {
           RuntimeException stackIn_8_0 = null;
           StringBuilder stackIn_8_1 = null;
@@ -97,7 +97,7 @@ final class SecondaryNodeDeque implements Iterable {
           param0.field_j.field_k = param0;
           if (param1 != 8466) {
             java.applet.Applet var4 = (java.applet.Applet) null;
-            SecondaryNodeDeque.a((java.applet.Applet) null, (byte) -6);
+            SecondaryNodeDeque.updateBrowserNavigationLinks((java.applet.Applet) null, (byte) -6);
           }
           param0.field_k.field_j = param0;
         } catch (RuntimeException runtimeException) {
@@ -115,7 +115,7 @@ final class SecondaryNodeDeque implements Iterable {
         field_d = null;
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAsciiLetter(char param0, int param1) {
         if (param1 != 122) {
           SecondaryNodeDeque.resetStaticState((byte) -18);
           if (param0 < 65) {

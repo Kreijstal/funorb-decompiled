@@ -237,7 +237,7 @@ final class ActiveLevel extends LevelGrid {
             this.showScoreSubmissionDialog(63);
           }
           if (Math.abs(this.score) > this.field_T) {
-            AccountRegistrationPanel.b(-1, 10, 23636);
+            AccountRegistrationPanel.startIndexedSoundEffectLoop(-1, 10, 23636);
           }
           this.field_A.resetSelection(-1, this.field_A.field_a, (byte) 100);
           if (ArchiveIndex.field_i + 1 == this.level.levelIndex) {
@@ -966,7 +966,7 @@ final class ActiveLevel extends LevelGrid {
                   }
                   stackIn_191_0Lifetime2 = 0;
                   stackIn_191_1Lifetime2 = 11;
-                  AccountRegistrationPanel.b(stackIn_191_0Lifetime2, stackIn_191_1Lifetime2, 23636);
+                  AccountRegistrationPanel.startIndexedSoundEffectLoop(stackIn_191_0Lifetime2, stackIn_191_1Lifetime2, 23636);
                   break;
                 }
               }
@@ -1044,7 +1044,7 @@ final class ActiveLevel extends LevelGrid {
               this.getLayoutTrackValueAt(this.tileFlags, var7Lifetime1.column, 21278, 1 + var7Lifetime1.row) != 0 ||
               0 != this.getLayoutTrackValueAt(this.tileFlags, var7Lifetime1.column - 1, 21278, var7Lifetime1.row) ||
               this.getLayoutTrackValueAt(this.tileFlags, 1 + var7Lifetime1.column, 21278, var7Lifetime1.row) != 0)) {
-              AccountRegistrationPanel.b(0, 7, 23636);
+              AccountRegistrationPanel.startIndexedSoundEffectLoop(0, 7, 23636);
               break scanLoop1;
             }
             var7Lifetime1 = (MovingBlock) (var5.next(10));
@@ -1340,7 +1340,7 @@ final class ActiveLevel extends LevelGrid {
         String stackIn_34_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (DiskCacheWorker.a(param1, (byte) 89)) {
+          if (DiskCacheWorker.containsNonAsciiAlphanumeric(param1, (byte) 89)) {
             return false;
           }
           if (GameServiceMode.hasUniformCharacters(param1, false)) {
@@ -1358,7 +1358,7 @@ final class ActiveLevel extends LevelGrid {
           if (MouseInputHandler.excludesTextAndItsReverse(param2, param1, (byte) 96)) {
             return false;
           }
-          if (ButtonWidget.a(19438, param2, param1)) {
+          if (ButtonWidget.containsTextOrReverseAfterRemovingUnderscores(19438, param2, param1)) {
             return false;
           }
           if (!PasswordValidator.containsNameOrReverseWithoutUnderscores(param1, param2, (byte) 100)) {
@@ -1522,7 +1522,7 @@ final class ActiveLevel extends LevelGrid {
         int discarded$0 = 0;
         int var3 = TrackController.field_F ? 1 : 0;
         if (1 == this.phase) {
-          ArchiveSourceManager.b(117);
+          ArchiveSourceManager.stopMidiTrack(117);
           this.loadLevel(this.level, param0 ^ 97);
         } else {
           if (this.phase != 2) {
@@ -1703,7 +1703,7 @@ final class ActiveLevel extends LevelGrid {
           if (this.tileFlags[var4][var5] != 0 &&
             var6 == 0 &&
             !this.canMoveBlockIntoCell(param1, param2, 103, param1 + var5, param2 + var4)) {
-            AccountRegistrationPanel.b(0, 12, 23636);
+            AccountRegistrationPanel.startIndexedSoundEffectLoop(0, 12, 23636);
             return false;
           }
           return true;
@@ -1733,7 +1733,7 @@ final class ActiveLevel extends LevelGrid {
         if (!ProgressMessageDialog.isGuestSession(51) &&
           ProgressDialog.field_bb == null) {
           SpriteState.field_w = null;
-          ProgressDialog.field_bb = DiskCacheWorker.a(this.field_cb, 3, 65525, 10, true, this.field_R, this.field_bb, new int[]{this.score}, this.field_E);
+          ProgressDialog.field_bb = DiskCacheWorker.queueScoreSubmission(this.field_cb, 3, 65525, 10, true, this.field_R, this.field_bb, new int[]{this.score}, this.field_E);
           return;
         }
     }
@@ -1870,7 +1870,7 @@ final class ActiveLevel extends LevelGrid {
           TextHotspotBounds.field_i) {
           CommonInterfaceAssets.field_b = -1;
         }
-        ProxySocketConnector.a(CommonInterfaceAssets.field_b, (byte) 20);
+        ProxySocketConnector.updateHoverTooltipTarget(CommonInterfaceAssets.field_b, (byte) 20);
     }
 
     final static void finishAccountRequest(int param0) {

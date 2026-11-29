@@ -211,11 +211,11 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           return;
         }
         if (param0 < -12) {
-          SpriteBackedWidgetStyle.a(this.field_K.field_s, 0);
+          SpriteBackedWidgetStyle.showLoginWithOptionalExtraText(this.field_K.field_s, 0);
           return;
         }
         field_G = (String) null;
-        SpriteBackedWidgetStyle.a(this.field_K.field_s, 0);
+        SpriteBackedWidgetStyle.showLoginWithOptionalExtraText(this.field_K.field_s, 0);
     }
 
     private final boolean isFieldValid(FieldValidatorProvider param0, byte param1) {

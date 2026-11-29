@@ -70,7 +70,7 @@ final class AchievementResponsesAndAudioSettings {
             }
             var14 = (PendingAchievementQuery) (ByteStorage.field_b.first(2));
             if (var14 == null) {
-              GameKeyHandler.a((byte) 116);
+              GameKeyHandler.closeGameSocket((byte) 116);
               return;
             }
             var14.field_m = var16[0];
@@ -85,17 +85,17 @@ final class AchievementResponsesAndAudioSettings {
               var11.unlink(-77);
               return;
             }
-            GameKeyHandler.a((byte) 114);
+            GameKeyHandler.closeGameSocket((byte) 114);
             return;
           }
           if (var2 != 2) {
             WeightedObjectCache.reportClientError((Throwable) null, 0, "A1: " + SoundCache.formatInboundPacketDebug(96));
-            GameKeyHandler.a((byte) 120);
+            GameKeyHandler.closeGameSocket((byte) 120);
             return;
           }
           var15 = (PendingAchievementQuery) (ByteStorage.field_b.first(2));
           if (var15 == null) {
-            GameKeyHandler.a((byte) 125);
+            GameKeyHandler.closeGameSocket((byte) 125);
             return;
           }
           var15.field_k = DialogMessagePane.newAchievementValueArray(false);
@@ -146,7 +146,7 @@ final class AchievementResponsesAndAudioSettings {
               JavaScriptBridge.evaluate(param0, "document.cookie=\"" + var5Lifetime4 + "\"", -24531);
             } catch (Throwable throwable) {
             }
-            SecondaryNodeDeque.a(param0, (byte) -128);
+            SecondaryNodeDeque.updateBrowserNavigationLinks(param0, (byte) -128);
           } catch (RuntimeException runtimeException) {
             throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "kc.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }

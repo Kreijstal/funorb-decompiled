@@ -7,7 +7,7 @@ final class GameStringTable extends IntrusiveNode {
     int field_k;
     static int field_j;
 
-    final static void a(int param0, Archive param1) {
+    final static void loadLocalizedGameText(int param0, Archive param1) {
         RuntimeException stackIn_294_0 = null;
         StringBuilder stackIn_294_1 = null;
         String stackIn_295_2 = null;
@@ -448,7 +448,7 @@ final class GameStringTable extends IntrusiveNode {
         }
     }
 
-    final static String b(boolean param0) {
+    final static String getPendingAccountPagePath(boolean param0) {
         RuntimeException var1 = null;
         String stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;
@@ -477,7 +477,7 @@ final class GameStringTable extends IntrusiveNode {
         }
     }
 
-    public static void d(int param0) {
+    public static void clearGameStringTableReferences(int param0) {
         if (param0 != 2) {
           return;
         }

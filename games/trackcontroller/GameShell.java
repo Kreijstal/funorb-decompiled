@@ -64,15 +64,15 @@ abstract class GameShell extends GameApplet {
                                 return;
                               }
                               if (var2 == 18) {
-                                AccountCreationResultPanel.f((byte) -83);
+                                AccountCreationResultPanel.clearLoginNotificationFlag((byte) -83);
                                 return;
                               }
                               WeightedObjectCache.reportClientError((Throwable) null, 0, "MGS1: " + SoundCache.formatInboundPacketDebug(100));
-                              GameKeyHandler.a((byte) 119);
+                              GameKeyHandler.closeGameSocket((byte) 119);
                               return;
                             }
                             stackIn_29_0 = (var2 == 12);
-                            var4 = StandardContentDialog.a(stackIn_29_0, 21552);
+                            var4 = StandardContentDialog.readChatMessagePacket(stackIn_29_0, 21552);
                             ChatHistoryUpdates.appendUniqueChatMessage(var4, true);
                           }
                         } else {
@@ -92,7 +92,7 @@ abstract class GameShell extends GameApplet {
           return;
         }
         WeightedObjectCache.reportClientError((Throwable) null, 0, "MGS2: " + SoundCache.formatInboundPacketDebug(90));
-        GameKeyHandler.a((byte) 123);
+        GameKeyHandler.closeGameSocket((byte) 123);
     }
 
     private final void enableValueAcknowledgements(int param0) {
@@ -376,7 +376,7 @@ abstract class GameShell extends GameApplet {
             stackIn_16_0 = this.field_B;
             stackIn_16_1 = GuestPlayConfirmationForm.getPendingRegistrationOptIn(-4409);
             stackIn_17_2 = (param0) ? false : true;
-            var5_intLifetime1 = GameServiceMode.pollAccountCreation(stackIn_16_0, stackIn_16_1, SliderWidget.getLoginPasswordText(stackIn_17_2), GameApplet.c(6), EmailFormatValidator.getLoginIdentifierText(0), LevelCatalog.getPendingRegistrationAge((byte) -119), 0);
+            var5_intLifetime1 = GameServiceMode.pollAccountCreation(stackIn_16_0, stackIn_16_1, SliderWidget.getLoginPasswordText(stackIn_17_2), GameApplet.getAccountNameForValidation(6), EmailFormatValidator.getLoginIdentifierText(0), LevelCatalog.getPendingRegistrationAge((byte) -119), 0);
             if (var5_intLifetime1 != -1) {
               AlphaWidgetContainer.handleAccountCreationResponse(TextHotspotBounds.field_t, AccountValidationAndDecoderState.field_a, var5_intLifetime1, (byte) 113);
               TextHotspotBounds.field_t = null;
@@ -437,7 +437,7 @@ abstract class GameShell extends GameApplet {
             ChatMessageRecord.reloadAppletPage(CachedArchiveSource.getActiveApplet((byte) 77), -1);
           }
           if (var4 == 12) {
-            RankingResponseHandler.openAppletRelativePage(GameStringTable.b(true), CachedArchiveSource.getActiveApplet((byte) 77), -104);
+            RankingResponseHandler.openAppletRelativePage(GameStringTable.getPendingAccountPagePath(true), CachedArchiveSource.getActiveApplet((byte) 77), -104);
           }
           if (13 == var4) {
             try {
@@ -562,7 +562,7 @@ abstract class GameShell extends GameApplet {
         AlternateBase37LoginCredentials.publishInputState((byte) 66);
         if (!IterableNodeHashTable.shouldContinueClientStartup(-107) &&
           LoginPanel.field_N != 11) {
-          AccountRegistrationPanel.k(123);
+          AccountRegistrationPanel.pollGameModalInput(123);
         }
         if (null != WidgetThemeAndTooltipStyle.field_l) {
           NodeHashTableIterator.field_c = WidgetThemeAndTooltipStyle.field_l.pollRotation(86);
@@ -573,7 +573,7 @@ abstract class GameShell extends GameApplet {
             !(GameScreen.getDialogBottom((byte) -29) <= var4) &&
             !(InboundPacketAndTextSupport.getPendingRequestTickCount(0) <= var4)) {
             this.field_s = false;
-            GameKeyHandler.a((byte) 112);
+            GameKeyHandler.closeGameSocket((byte) 112);
             SecondaryNodeDequeIterator.beginReconnectFlow(-28717);
             AccountNameAvailabilityValidator.handleGameLoginResult(-93, 2, PackedTrackCellDirection.field_k);
             QuickChatParameterLookup.checkQuickChatInitializationGuard(9888);
@@ -585,7 +585,7 @@ abstract class GameShell extends GameApplet {
           0 == LevelCatalog.field_c) {
           stackIn_24_0 = (-1 != LevelCatalog.field_c) ? 0 : 1;
           var4Lifetime1 = stackIn_24_0;
-          LevelCatalog.field_c = ClientException.b((byte) 104);
+          LevelCatalog.field_c = ClientException.pollArchiveConnection((byte) 104);
           if (var4Lifetime1 != 0 &&
             LevelCatalog.field_c == 0 &&
             LoginPanel.field_N == 11 &&
@@ -695,7 +695,7 @@ abstract class GameShell extends GameApplet {
           LevelGrid.checkResetGuard((byte) -51);
           SpriteBackedWidgetStyle.field_k = LevelCatalog.field_a;
           BufferedSocket.field_d = false;
-          IntHashTable.a(PackedTrackCellDirection.field_i, PendingByteArrayWrite.field_i, MidiVoice.field_x, SingleChildWidgetContainer.field_G, -28484);
+          IntHashTable.initializeAccountInterface(PackedTrackCellDirection.field_i, PendingByteArrayWrite.field_i, MidiVoice.field_x, SingleChildWidgetContainer.field_G, -28484);
           if (StripedProgressWidget.field_B ||
             null != ArchiveLoadingProgress.field_h) {
             stackIn_100_0 = ArchiveLoadingProgress.field_h;
@@ -707,14 +707,14 @@ abstract class GameShell extends GameApplet {
             MouseXAndInputSupport.showProgressDialogAndSetAction(4);
           }
           if (null == MatchingFieldValidator.field_n) {
-            MatchingFieldValidator.field_n = ResizableModalDialog.q(11782);
+            MatchingFieldValidator.field_n = ResizableModalDialog.getSoundEffectsMixer(11782);
             MidiInstrumentEnvelope.field_e = CanvasInputAndProgressSupport.getAudioBufferDurationMillis(-12364);
           }
-          SingleChildWidgetContainer.a(MatchingFieldValidator.field_n, MidiInstrumentEnvelope.field_e, (byte) 52, SingleChildWidgetContainer.field_G);
+          SingleChildWidgetContainer.initializeStartupLogoAnimation(MatchingFieldValidator.field_n, MidiInstrumentEnvelope.field_e, (byte) 52, SingleChildWidgetContainer.field_G);
           SingleChildWidgetContainer.field_G = null;
           MidiVoice.field_x = null;
           PendingByteArrayWrite.field_i = null;
-          ButtonWidget.a((java.applet.Applet) (this), (byte) 33);
+          ButtonWidget.checkAppletUsernameParameter((java.applet.Applet) (this), (byte) 33);
           SpriteBackedWidgetStyle.resetFrameTimingHistory(-80);
           AlphaWidgetContainer.field_I = 10;
         }
@@ -728,7 +728,7 @@ abstract class GameShell extends GameApplet {
         if (AlphaWidgetContainer.field_I == 11) {
           if (null != CheckboxButton.field_I && (!CheckboxButton.field_I.ensureIndexLoaded(-47) ||
             !CheckboxButton.field_I.tryLoadAllGroups((byte) 48))) {
-            OverlayAndLoadingStatus.setLoadingStatus(128, 0.0f, InheritableWidgetStyle.a(ArchiveIndex.field_t, CheckboxButton.field_I, 2147483647, ClientAudioAndAccountSetup.field_c));
+            OverlayAndLoadingStatus.setLoadingStatus(128, 0.0f, InheritableWidgetStyle.formatArchiveLoadingProgress(ArchiveIndex.field_t, CheckboxButton.field_I, 2147483647, ClientAudioAndAccountSetup.field_c));
             decompiledFrameRemainder0 = false;
           }
           else {

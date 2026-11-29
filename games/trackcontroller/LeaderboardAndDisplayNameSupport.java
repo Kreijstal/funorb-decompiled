@@ -115,7 +115,7 @@ final class LeaderboardAndDisplayNameSupport {
               break;
             }
             if (var4 == null) {
-              GameKeyHandler.a((byte) 115);
+              GameKeyHandler.closeGameSocket((byte) 115);
               return;
             }
             var5 = var27.readUnsignedByte(16383);
@@ -212,14 +212,14 @@ final class LeaderboardAndDisplayNameSupport {
               break;
             }
             if (var6_ref_aj == null) {
-              GameKeyHandler.a((byte) 114);
+              GameKeyHandler.closeGameSocket((byte) 114);
               return;
             }
             var6_ref_aj.field_j = var4_long;
             var6_ref_aj.unlink(-62);
           } else {
             WeightedObjectCache.reportClientError((Throwable) null, param0 + 3570, "HS1: " + SoundCache.formatInboundPacketDebug(116));
-            GameKeyHandler.a((byte) 118);
+            GameKeyHandler.closeGameSocket((byte) 118);
           }
           if (param0 != -3570) {
             field_a = (int[]) null;

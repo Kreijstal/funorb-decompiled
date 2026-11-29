@@ -151,7 +151,7 @@ final class IsaacRandom {
         field_g = null;
     }
 
-    final static void a(boolean param0, String param1, String param2, byte param3) {
+    final static void showLoginDialogWithCredentials(boolean param0, String param1, String param2, byte param3) {
         try {
           ChatHistoryUpdates.field_c = param2;
           ValidatedTextField.field_T = param1;

@@ -15,7 +15,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     private boolean field_I;
     private ButtonWidget field_J;
 
-    final static LoginCredentials a(int param0, boolean param1, String param2, String param3) {
+    final static LoginCredentials createLoginCredentialsFromText(int param0, boolean param1, String param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
@@ -362,7 +362,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                     ModalDialog.showGuestPlayConfirmation(param4 ^ 1217388583);
                   }
                 } else {
-                  PendingRankingTableRequest.a((byte) -58);
+                  PendingRankingTableRequest.requestAppletQuit((byte) -58);
                 }
               }
             } else {

@@ -61,7 +61,7 @@ final class PendingRankingTableRequest extends IntrusiveNode {
           }
           var4_int = param1.getGroupIdByName(true, param2);
           var5 = param1.getFileIdByName(param0, var4_int, -1);
-          stackIn_4_0 = StandardContentDialog.a(param1, var5, -127, var4_int);
+          stackIn_4_0 = StandardContentDialog.loadFirstIndexedSpriteById(param1, var5, -127, var4_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -89,14 +89,14 @@ final class PendingRankingTableRequest extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0) {
+    final static void requestAppletQuit(byte param0) {
         if (param0 == -58) {
-          ProxySocketConnector.b(17, (byte) -42);
+          ProxySocketConnector.setPendingAccountAction(17, (byte) -42);
           return;
         }
         String var2 = (String) null;
         PendingRankingTableRequest.loadNamedIndexedSprite((String) null, (Archive) null, (String) null, -73);
-        ProxySocketConnector.b(17, (byte) -42);
+        ProxySocketConnector.setPendingAccountAction(17, (byte) -42);
     }
 
     PendingRankingTableRequest() {

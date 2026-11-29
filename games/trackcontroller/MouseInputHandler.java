@@ -309,7 +309,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (var3 == 0) {
             var9 = (CanvasInputAndProgressSupport) (HyperlinkRenderer.field_b.first(2));
             if (var9 == null) {
-              GameKeyHandler.a((byte) 113);
+              GameKeyHandler.closeGameSocket((byte) 113);
               return;
             }
             var5 = var10.readUnsignedByte(16383);
@@ -321,7 +321,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             }
             var10.position = var10.position + 4;
             if (!var10.checkCrcTrailer(false)) {
-              GameKeyHandler.a((byte) 118);
+              GameKeyHandler.closeGameSocket((byte) 118);
               return;
             }
             var9.unlink(-110);
@@ -340,11 +340,11 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 var5_ref_ei.unlink(-119);
                 return;
               }
-              GameKeyHandler.a((byte) 121);
+              GameKeyHandler.closeGameSocket((byte) 121);
               return;
             }
             WeightedObjectCache.reportClientError((Throwable) null, 0, "A1: " + SoundCache.formatInboundPacketDebug(84));
-            GameKeyHandler.a((byte) 123);
+            GameKeyHandler.closeGameSocket((byte) 123);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

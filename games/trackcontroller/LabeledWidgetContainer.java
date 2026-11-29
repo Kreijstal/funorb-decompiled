@@ -36,7 +36,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         return var3;
     }
 
-    final static void j(int param0) {
+    final static void compactMeshFaceDepthBuckets(int param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = 0;

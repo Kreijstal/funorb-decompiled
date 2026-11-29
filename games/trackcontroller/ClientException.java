@@ -17,7 +17,7 @@ final class ClientException extends RuntimeException {
         field_c = null;
     }
 
-    final static void a(int param0) {
+    final static void drawSessionMenu(int param0) {
         int stackIn_19_0 = 0;
         int stackIn_22_0 = 0;
         String stackIn_27_0 = null;
@@ -133,13 +133,13 @@ final class ClientException extends RuntimeException {
         }
     }
 
-    final static int b(byte param0) {
+    final static int pollArchiveConnection(byte param0) {
         CrossMarkCheckboxRenderer.field_d.pollArchiveSources((byte) 95);
         if (!SecondaryNodeDeque.field_d.pollNetwork(29166)) {
           return LoginMethod.pollArchiveSocketConnection((byte) -124);
         }
         if (param0 <= 71) {
-          ClientException.a(20);
+          ClientException.drawSessionMenu(20);
         }
         return 0;
     }
@@ -149,7 +149,7 @@ final class ClientException extends RuntimeException {
         this.field_d = param0;
     }
 
-    final static TrackAnimationParticle a(int param0, boolean param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static TrackAnimationParticle drawTrackAnimationSprite(int param0, boolean param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int stackIn_20_0 = 0;
         int stackIn_27_0 = 0;
         int stackIn_31_0 = 0;

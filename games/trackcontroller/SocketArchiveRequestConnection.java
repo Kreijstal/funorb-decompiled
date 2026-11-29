@@ -92,7 +92,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
                 var10 = (String) null;
                 AccountNameAvailabilityValidator.field_o = AccountIdentifierAndResourceSupport.createLoginCredentials(ClientException.field_e, param3, false, (String) null, (byte) -119);
               } else {
-                AccountNameAvailabilityValidator.field_o = LoginPanel.a(20, false, param3, param2);
+                AccountNameAvailabilityValidator.field_o = LoginPanel.createLoginCredentialsFromText(20, false, param3, param2);
               }
               LevelView.field_C.position = 0;
               LevelView.field_C.writeByte(14, (byte) -72);
@@ -134,7 +134,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  GameKeyHandler.a((byte) 124);
+                  GameKeyHandler.closeGameSocket((byte) 124);
                   GameKeyboardAndMusicState.field_f = false;
                   stackIn_35_0 = var6_intLifetime1;
                   return stackIn_35_0;
@@ -146,7 +146,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               }
             }
             if (SoundCache.field_a == CrossfadingMidiPcmStream.field_C &&
-              ByteStorage.readLoginResponsePayload(520)) {
+              ByteStorage.readIncomingPacketPayload(520)) {
               ClientException.field_e = HyperlinkRenderer.field_a.readLong((byte) 28);
               LevelGrid.field_j = HyperlinkRenderer.field_a.readUnsignedByte(16383);
               HyperlinkRenderer.field_a.readUnsignedByte(16383);
@@ -218,8 +218,8 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               return stackIn_79_0;
             }
             if (SoundCache.field_a == CrossMarkCheckboxRenderer.field_j &&
-              ByteStorage.readLoginResponsePayload(520)) {
-              GameKeyHandler.a((byte) 124);
+              ByteStorage.readIncomingPacketPayload(520)) {
+              GameKeyHandler.closeGameSocket((byte) 124);
               if (InboundPacketAndTextSupport.field_c == 7 &&
                 !GameKeyboardAndMusicState.field_f) {
                 GameKeyboardAndMusicState.field_f = true;

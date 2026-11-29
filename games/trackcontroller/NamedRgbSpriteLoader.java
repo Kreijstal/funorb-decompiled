@@ -61,10 +61,10 @@ final class NamedRgbSpriteLoader {
 
     final static LoginIdentifier buildAccountNameLookupIdentifier(boolean param0) {
         if (!param0) {
-          return new LoginIdentifier(GameApplet.c(6), CanvasInputAndProgressSupport.shouldIncludeLoginIdentifier(true));
+          return new LoginIdentifier(GameApplet.getAccountNameForValidation(6), CanvasInputAndProgressSupport.shouldIncludeLoginIdentifier(true));
         }
         field_a = 107;
-        return new LoginIdentifier(GameApplet.c(6), CanvasInputAndProgressSupport.shouldIncludeLoginIdentifier(!param0 ? true : false));
+        return new LoginIdentifier(GameApplet.getAccountNameForValidation(6), CanvasInputAndProgressSupport.shouldIncludeLoginIdentifier(!param0 ? true : false));
     }
 
     static {

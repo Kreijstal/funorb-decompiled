@@ -56,7 +56,7 @@ final class MovingBlock extends IntrusiveNode {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                GameKeyHandler.a((byte) 118);
+                GameKeyHandler.closeGameSocket((byte) 118);
               }
               LevelView.field_C.position = 0;
             }
@@ -226,13 +226,13 @@ final class MovingBlock extends IntrusiveNode {
               if (var9Lifetime1 == 248) {
                 QuickChatPhraseDefinition.setAppletStartupMarker(209, CachedArchiveSource.getActiveApplet((byte) 77));
                 TextHotspotBounds.field_t = RotarySelectorRenderer.field_c;
-                GameKeyHandler.a((byte) 125);
+                GameKeyHandler.closeGameSocket((byte) 125);
                 GameKeyboardAndMusicState.field_f = false;
                 stackIn_33_0 = var9Lifetime1;
                 return stackIn_33_0;
               }
               if (var9Lifetime1 == 99) {
-                DiskArchiveStore.readPendingGameSocketBytes(TextLineMetrics.a(93), false);
+                DiskArchiveStore.readPendingGameSocketBytes(TextLineMetrics.getAccountReplyHeaderLength(93), false);
                 SpriteBackedWidgetStyle.field_c = new Boolean(AppletSettingsAndProjectionState.readBooleanByte(HyperlinkRenderer.field_a, -2));
                 HyperlinkRenderer.field_a.position = 0;
               } else {
@@ -252,7 +252,7 @@ final class MovingBlock extends IntrusiveNode {
                 for (var12 = 0; var11 > var12; var12++) {
                   AccountValidationAndDecoderState.field_a[var12] = HyperlinkRenderer.field_a.readPrefixedString(-1);
                 }
-                GameKeyHandler.a((byte) 121);
+                GameKeyHandler.closeGameSocket((byte) 121);
                 GameKeyboardAndMusicState.field_f = false;
                 stackIn_45_0 = var11 + 100;
                 return stackIn_45_0;
@@ -261,7 +261,7 @@ final class MovingBlock extends IntrusiveNode {
           }
           var9Lifetime3 = 77 / ((param5 - 31) / 47);
           if (SoundCache.field_a == GuestPlayConfirmationForm.field_D &&
-            ByteStorage.readLoginResponsePayload(520)) {
+            ByteStorage.readIncomingPacketPayload(520)) {
             if (255 == InboundPacketAndTextSupport.field_c) {
               var10_ref_String = HyperlinkRenderer.field_a.readOptionalString(19016);
               if (var10_ref_String != null) {
@@ -270,7 +270,7 @@ final class MovingBlock extends IntrusiveNode {
             } else {
               TextHotspotBounds.field_t = HyperlinkRenderer.field_a.readString(0);
             }
-            GameKeyHandler.a((byte) 115);
+            GameKeyHandler.closeGameSocket((byte) 115);
             GameKeyboardAndMusicState.field_f = false;
             stackIn_55_0 = InboundPacketAndTextSupport.field_c;
             return stackIn_55_0;

@@ -26,7 +26,7 @@ final class LevelView extends LevelGrid {
         int var3 = TrackController.field_F ? 1 : 0;
         CachedArchiveSource.field_x = param0 ? true : false;
         super.drawGrid(false, 1000, param0);
-        this.field_p = ClientException.a(this.field_s, this.field_E, -257, this.field_a + 26 * this.field_D, this.field_G, this.field_F, this.field_u * 26 + this.field_f, this.tileFlags[this.field_u][this.field_D]);
+        this.field_p = ClientException.drawTrackAnimationSprite(this.field_s, this.field_E, -257, this.field_a + 26 * this.field_D, this.field_G, this.field_F, this.field_u * 26 + this.field_f, this.tileFlags[this.field_u][this.field_D]);
         if (this.tickCount >= this.field_A) {
           if (this.field_p != null) {
             this.field_x.addFirst(this.field_p, (byte) -78);

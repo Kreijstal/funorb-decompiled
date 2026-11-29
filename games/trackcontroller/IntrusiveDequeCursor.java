@@ -350,7 +350,7 @@ final class IntrusiveDequeCursor {
         if (param2 != 91) {
           IntrusiveDequeCursor.isAllowedAccountNameCharacter(-77, '\037');
         }
-        ClientException.a(TrackConnectionMasks.resolveTrackConnectionMask(param1, -1932340400, var4), true, -257, param0, 0, var4, param3, param1);
+        ClientException.drawTrackAnimationSprite(TrackConnectionMasks.resolveTrackConnectionMask(param1, -1932340400, var4), true, -257, param0, 0, var4, param3, param1);
     }
 
     final static String decodeBase37DisplayName(long param0, byte param1) {
@@ -435,7 +435,7 @@ final class IntrusiveDequeCursor {
     final static void openAccountInformationPage(String param0, boolean param1) {
         try {
           NamedRgbSpriteLoader.field_b = param0;
-          ProxySocketConnector.b(12, (byte) -42);
+          ProxySocketConnector.setPendingAccountAction(12, (byte) -42);
           if (param1) {
             IntrusiveDequeCursor.decodeBase37DisplayName(-17L, (byte) 10);
           }

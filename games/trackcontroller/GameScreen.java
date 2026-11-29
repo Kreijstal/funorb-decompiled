@@ -127,7 +127,7 @@ final class GameScreen {
         if (var5Lifetime1 != -1) {
           var4Lifetime1 = this.resolveMenuAction(79, var5Lifetime1);
         }
-        ProxySocketConnector.a(var4Lifetime1, (byte) 20);
+        ProxySocketConnector.updateHoverTooltipTarget(var4Lifetime1, (byte) 20);
     }
 
     private final int getLevelListTargetScroll(byte param0) {
@@ -1526,7 +1526,7 @@ final class GameScreen {
                                                                   }
                                                                 }
                                                                 if (this.field_e.isRightKeyPressed(0)) {
-                                                                  MusicPatchPcmStream.e(256);
+                                                                  MusicPatchPcmStream.raiseSoundEffectsVolume(256);
                                                                 }
                                                                 if (!(!this.field_e.isLeftKeyPressed((byte) 11))) {
                                                                   SpriteState.lowerSoundEffectsVolume(-96);

@@ -42,7 +42,7 @@ final class GrowableIntArray {
         this.removeAt(-123, 110);
     }
 
-    final static BinaryBitmapFont a(Archive param0, int param1, Archive param2, int param3, int param4) {
+    final static BinaryBitmapFont loadCoverageBitmapFontById(Archive param0, int param1, Archive param2, int param3, int param4) {
         RuntimeException var5 = null;
         Archive var6 = null;
         Object stackIn_4_0 = null;
@@ -56,7 +56,7 @@ final class GrowableIntArray {
         try {
           if (param4 != -11948) {
             var6 = (Archive) null;
-            GrowableIntArray.a((Archive) null, -65, (Archive) null, -113, 27);
+            GrowableIntArray.loadCoverageBitmapFontById((Archive) null, -65, (Archive) null, -113, 27);
           }
           if (ArchiveLoadingProgress.decodeArchivedSpriteSheet(param3, param2, param4 + 11949, param1)) {
             stackIn_6_0 = LevelView.createBitmapFontFromDecodedGlyphs(param4 + 11446, param0.getFile(param1, param3, (byte) -67));

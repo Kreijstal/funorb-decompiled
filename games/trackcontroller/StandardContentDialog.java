@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class StandardContentDialog extends ContentTransitionDialog {
-    final static ChatMessageRecord a(boolean param0, int param1) {
+    final static ChatMessageRecord readChatMessagePacket(boolean param0, int param1) {
         boolean stackIn_5_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_24_0 = null;
@@ -104,7 +104,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    final static IndexedSprite a(Archive param0, int param1, int param2, int param3) {
+    final static IndexedSprite loadFirstIndexedSpriteById(Archive param0, int param1, int param2, int param3) {
         RuntimeException var4 = null;
         IndexedSprite stackIn_5_0 = null;
         IndexedSprite stackIn_7_0 = null;

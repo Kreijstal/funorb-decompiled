@@ -194,7 +194,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
             }
-            SecondaryNodeDeque.a(param2, (byte) -99);
+            SecondaryNodeDeque.updateBrowserNavigationLinks(param2, (byte) -99);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

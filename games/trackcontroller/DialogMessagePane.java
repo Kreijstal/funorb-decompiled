@@ -56,7 +56,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements ButtonList
             }
             var7 = this.field_C[var6_int];
             if (-1 != var7) {
-              ProxySocketConnector.b(this.field_C[var6_int], (byte) -42);
+              ProxySocketConnector.setPendingAccountAction(this.field_C[var6_int], (byte) -42);
             } else {
               this.field_D.closeDialog(20252);
             }

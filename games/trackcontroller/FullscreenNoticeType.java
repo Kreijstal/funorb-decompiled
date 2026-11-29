@@ -6,7 +6,7 @@ final class FullscreenNoticeType {
     static NineSliceFrame field_a;
     static boolean field_c;
 
-    final static String a(int param0, Archive param1, String param2, String param3, byte param4) {
+    final static String formatArchiveGroupLoadingStatus(int param0, Archive param1, String param2, String param3, byte param4) {
         RuntimeException var5 = null;
         String var6 = null;
         String stackIn_2_0 = null;
@@ -26,7 +26,7 @@ final class FullscreenNoticeType {
           }
           if (param4 <= 107) {
             var6 = (String) null;
-            FullscreenNoticeType.a(-118, (Archive) null, (String) null, (String) null, (byte) 60);
+            FullscreenNoticeType.formatArchiveGroupLoadingStatus(-118, (Archive) null, (String) null, (String) null, (byte) 60);
           }
           stackIn_6_0 = param2 + " - " + param1.getGroupLoadPercent(param0, -24214) + "%";
           return stackIn_6_0;

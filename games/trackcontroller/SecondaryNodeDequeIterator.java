@@ -118,7 +118,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
             }
             if (var2 != 4) {
               WeightedObjectCache.reportClientError((Throwable) null, 0, "F1: " + SoundCache.formatInboundPacketDebug(77));
-              GameKeyHandler.a((byte) 118);
+              GameKeyHandler.closeGameSocket((byte) 118);
               return;
             }
             ChatMessageRecord.field_a = 1;
@@ -138,9 +138,9 @@ final class SecondaryNodeDequeIterator implements Iterator {
           }
           var4_ref_StringLifetime1 = var1.readString(0);
           var5 = var1.readString(0);
-          var6 = QuickChatPhraseDefinition.a(param0 - 218, var4_ref_StringLifetime1);
+          var6 = QuickChatPhraseDefinition.findPrimaryContactByName(param0 - 218, var4_ref_StringLifetime1);
           if (var6 == null) {
-            var6 = QuickChatPhraseDefinition.a(param0 - 78, var5);
+            var6 = QuickChatPhraseDefinition.findPrimaryContactByName(param0 - 78, var5);
             if (var6 != null) {
               LeaderboardPlayerName.field_d.put(var6, (long)CanvasInputAndProgressSupport.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), param0 - 189);
             }
@@ -175,7 +175,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
               return;
             }
           }
-          GameKeyHandler.a(var7, var6, -126);
+          GameKeyHandler.insertNodeBefore(var7, var6, -126);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

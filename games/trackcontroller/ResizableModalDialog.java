@@ -102,7 +102,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         this.field_N = param1;
     }
 
-    final static PcmStreamMixer q(int param0) {
+    final static PcmStreamMixer getSoundEffectsMixer(int param0) {
         if (param0 != 11782) {
           field_O = (String[]) null;
         }

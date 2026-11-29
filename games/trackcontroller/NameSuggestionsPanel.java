@@ -60,7 +60,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
 
     final void drawWidget(int param0, int param1, int param2, int param3) {
         if (param3 != 29221) {
-          NameSuggestionsPanel.b(false);
+          NameSuggestionsPanel.clearNameSuggestionsPanelReferences(false);
         }
         super.drawWidget(param0, param1, param2, param3 ^ 0);
         if (param0 != 0) {
@@ -72,7 +72,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
         }
     }
 
-    final static IndexedSprite[] a(Archive param0, int param1, int param2, int param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(Archive param0, int param1, int param2, int param3) {
         RuntimeException var4 = null;
         PacketBuffer var5 = null;
         Object stackIn_4_0 = null;
@@ -106,7 +106,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawHalfBlendedFlatTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9;
         var9 = TrackController.field_F ? 1 : 0;
         if (param4 <= param3) {
@@ -316,7 +316,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
         }
     }
 
-    public static void b(boolean param0) {
+    public static void clearNameSuggestionsPanelReferences(boolean param0) {
         field_M = null;
         field_H = null;
         field_G = null;
@@ -325,7 +325,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
         field_F = null;
         if (param0) {
           Archive var2 = (Archive) null;
-          NameSuggestionsPanel.a((Archive) null, 7, 76, -121);
+          NameSuggestionsPanel.loadIndexedSpriteFramesById((Archive) null, 7, 76, -121);
         }
     }
 

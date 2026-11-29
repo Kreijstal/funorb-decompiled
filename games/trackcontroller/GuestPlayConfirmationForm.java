@@ -38,32 +38,32 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
           var4 = ValidatedTextField.readBooleanBit((byte) -68, param0) ? 1 : 0;
           var5 = new Model();
           var5.field_q = (short)param0.readBits(0, 16);
-          var5.field_y = DebouncedFieldValidator.a(16, var5.field_y, param0, 115);
-          var5.field_o = DebouncedFieldValidator.a(16, var5.field_o, param0, 39);
-          var5.field_S = DebouncedFieldValidator.a(16, var5.field_S, param0, 97);
+          var5.field_y = DebouncedFieldValidator.readPackedShortArray(16, var5.field_y, param0, 115);
+          var5.field_o = DebouncedFieldValidator.readPackedShortArray(16, var5.field_o, param0, 39);
+          var5.field_S = DebouncedFieldValidator.readPackedShortArray(16, var5.field_S, param0, 97);
           var5.field_E = (short)param0.readBits(0, 16);
-          var5.field_O = DebouncedFieldValidator.a(16, var5.field_O, param0, 114);
-          var5.field_g = DebouncedFieldValidator.a(16, var5.field_g, param0, 99);
-          var5.field_d = DebouncedFieldValidator.a(16, var5.field_d, param0, 95);
+          var5.field_O = DebouncedFieldValidator.readPackedShortArray(16, var5.field_O, param0, 114);
+          var5.field_g = DebouncedFieldValidator.readPackedShortArray(16, var5.field_g, param0, 99);
+          var5.field_d = DebouncedFieldValidator.readPackedShortArray(16, var5.field_d, param0, 95);
           if (var3 != 0) {
             var5.field_l = (short)param0.readBits(0, 16);
-            var5.field_j = DebouncedFieldValidator.a(16, var5.field_j, param0, 30);
-            var5.field_R = DebouncedFieldValidator.a(16, var5.field_R, param0, 117);
-            var5.field_b = DebouncedFieldValidator.a(16, var5.field_b, param0, 126);
-            var5.field_G = DebouncedFieldValidator.a(16, var5.field_G, param0, 64);
-            var5.field_r = DebouncedFieldValidator.a(16, var5.field_r, param0, 67);
-            var5.field_J = DebouncedFieldValidator.a(16, var5.field_J, param0, 88);
+            var5.field_j = DebouncedFieldValidator.readPackedShortArray(16, var5.field_j, param0, 30);
+            var5.field_R = DebouncedFieldValidator.readPackedShortArray(16, var5.field_R, param0, 117);
+            var5.field_b = DebouncedFieldValidator.readPackedShortArray(16, var5.field_b, param0, 126);
+            var5.field_G = DebouncedFieldValidator.readPackedShortArray(16, var5.field_G, param0, 64);
+            var5.field_r = DebouncedFieldValidator.readPackedShortArray(16, var5.field_r, param0, 67);
+            var5.field_J = DebouncedFieldValidator.readPackedShortArray(16, var5.field_J, param0, 88);
           }
           if (var4 != 0) {
             param0.readBits(0, 16);
-            var5.field_m = DebouncedFieldValidator.a(16, var5.field_m, param0, 55);
-            var5.field_H = DebouncedFieldValidator.a(16, var5.field_H, param0, 51);
-            var5.field_Q = DebouncedFieldValidator.a(16, var5.field_Q, param0, 68);
-            var5.field_I = DebouncedFieldValidator.a(16, var5.field_I, param0, 103);
-            var5.field_A = DebouncedFieldValidator.a(16, var5.field_A, param0, 102);
+            var5.field_m = DebouncedFieldValidator.readPackedShortArray(16, var5.field_m, param0, 55);
+            var5.field_H = DebouncedFieldValidator.readPackedShortArray(16, var5.field_H, param0, 51);
+            var5.field_Q = DebouncedFieldValidator.readPackedShortArray(16, var5.field_Q, param0, 68);
+            var5.field_I = DebouncedFieldValidator.readPackedShortArray(16, var5.field_I, param0, 103);
+            var5.field_A = DebouncedFieldValidator.readPackedShortArray(16, var5.field_A, param0, 102);
           }
           if (ValidatedTextField.readBooleanBit((byte) -68, param0)) {
-            var5.field_e = DebouncedFieldValidator.a(16, var5.field_e, param0, 78);
+            var5.field_e = DebouncedFieldValidator.readPackedShortArray(16, var5.field_e, param0, 78);
           }
           if (ValidatedTextField.readBooleanBit((byte) -68, param0)) {
             var5.field_x = NineSliceFrame.readPackedByteArray(-26947, param0, var5.field_x, 16);

@@ -111,11 +111,11 @@ final class DiskArchiveStore {
               30000L >= SecondaryNodeHashTableWithCursor.getGameSocketIdleMillis(-21676)) {
               return false;
             }
-            GameKeyHandler.a((byte) 113);
+            GameKeyHandler.closeGameSocket((byte) 113);
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = (IOException) (Object) decompiledCaughtException;
-            GameKeyHandler.a((byte) 117);
+            GameKeyHandler.closeGameSocket((byte) 117);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {

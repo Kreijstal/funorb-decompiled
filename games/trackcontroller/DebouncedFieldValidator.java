@@ -10,13 +10,13 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     static int[] field_g;
     static String field_c;
 
-    final static void e(int param0) {
+    final static void leaveGuestSessionForRegistration(int param0) {
         if (!RegistrationAgreementPane.field_D) {
           throw new IllegalStateException();
         }
         BufferedSocket.field_d = true;
         if (param0 == 6) {
-          ArchiveSourceManager.a(param0 - 107, true);
+          ArchiveSourceManager.openAccountLoginPanel(param0 - 107, true);
           LoginPanel.field_N = 0;
           return;
         }
@@ -48,7 +48,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         try {
           if (param1 != -31) {
             var12 = (BitPacketBuffer) null;
-            DebouncedFieldValidator.a(-84, (short[]) null, (BitPacketBuffer) null, 49);
+            DebouncedFieldValidator.readPackedShortArray(-84, (short[]) null, (BitPacketBuffer) null, 49);
           }
           var4_int = param3.length();
           var5 = param2.length();
@@ -141,7 +141,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     abstract String evaluateValidationMessage(byte param0);
 
-    final static short[] a(int param0, short[] param1, BitPacketBuffer param2, int param3) {
+    final static short[] readPackedShortArray(int param0, short[] param1, BitPacketBuffer param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;

@@ -252,7 +252,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_8_0 = ClientException.field_c;
             return stackIn_8_0;
           }
-          if (DiskCacheWorker.a(var5, (byte) 115)) {
+          if (DiskCacheWorker.containsNonAsciiAlphanumeric(var5, (byte) 115)) {
             stackIn_11_0 = LoginIdentifier.field_a;
             return stackIn_11_0;
           }
@@ -272,7 +272,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_21_0 = CanvasAndMusicOutput.field_c;
             return stackIn_21_0;
           }
-          if (ButtonWidget.a(param1 ^ 19012, var6, var5)) {
+          if (ButtonWidget.containsTextOrReverseAfterRemovingUnderscores(param1 ^ 19012, var6, var5)) {
             stackIn_25_0 = RotarySelectionButton.field_J;
             return stackIn_25_0;
           }

@@ -95,7 +95,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements ButtonLis
           if (!this.field_jb) {
             RankingResponseHandler.openAppletRelativePage("tochangedisplayname.ws", CachedArchiveSource.getActiveApplet((byte) 77), -110);
           } else {
-            ProxySocketConnector.b(3, (byte) -42);
+            ProxySocketConnector.setPendingAccountAction(3, (byte) -42);
             this.closeDialog(20252);
           }
           if (param4 == -27322) {

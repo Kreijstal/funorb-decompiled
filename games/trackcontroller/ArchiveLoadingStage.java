@@ -74,7 +74,7 @@ final class ArchiveLoadingStage {
           RotatedTrackSpriteFrames.field_d = param4;
         }
         TrackTileSprites.field_q[IntHashTable.field_c] = param0;
-        AppletAndFaceSortState.field_a[IntHashTable.field_c] = param2;
+        AppletAndRankingState.field_a[IntHashTable.field_c] = param2;
         SpriteBackedWidgetStyle.field_b[IntHashTable.field_c] = param3;
         int var6 = param3 + (param2 + param0);
         int var7 = var6 == 0 ? 0 : param0 * 1000 / var6;

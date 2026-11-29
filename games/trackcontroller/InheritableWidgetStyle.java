@@ -54,7 +54,7 @@ class InheritableWidgetStyle extends TrackTileSprites {
         }
     }
 
-    final static String a(String param0, Archive param1, int param2, String param3) {
+    final static String formatArchiveLoadingProgress(String param0, Archive param1, int param2, String param3) {
         RuntimeException var4 = null;
         java.awt.Component var5 = null;
         String stackIn_5_0 = null;
@@ -104,12 +104,12 @@ class InheritableWidgetStyle extends TrackTileSprites {
         }
     }
 
-    public static void g(int param0) {
+    public static void clearWidgetStyleReferences(int param0) {
         field_t = null;
         field_cb = null;
         if (param0 > -84) {
           String var2 = (String) null;
-          InheritableWidgetStyle.a((String) null, (Archive) null, -13, (String) null);
+          InheritableWidgetStyle.formatArchiveLoadingProgress((String) null, (Archive) null, -13, (String) null);
         }
     }
 
@@ -238,7 +238,7 @@ class InheritableWidgetStyle extends TrackTileSprites {
             }
           }
           if (param1 != 256) {
-            InheritableWidgetStyle.g(103);
+            InheritableWidgetStyle.clearWidgetStyleReferences(103);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

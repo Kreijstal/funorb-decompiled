@@ -115,7 +115,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.setBounds(var6 + (var3 + 55), -3050, 0, 496, 0);
     }
 
-    final static void b(int param0, int param1, int param2) {
+    final static void startIndexedSoundEffectLoop(int param0, int param1, int param2) {
         if (MidiInstrumentEnvelope.field_b[param1] == null) {
           MidiInstrumentEnvelope.field_b[param1] = PcmSampleStream.createForPlaybackRate(TextLineMetrics.field_d[param1], 100, NameSuggestionsPanel.field_G[param1]);
         }
@@ -125,7 +125,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           QuickChatMenuResources.registerSoundEffectStream(-31085, MidiInstrumentEnvelope.field_b[param1]);
         }
         if (param2 != 23636) {
-          AccountRegistrationPanel.b(-95, 71, -86);
+          AccountRegistrationPanel.startIndexedSoundEffectLoop(-95, 71, -86);
         }
     }
 
@@ -289,7 +289,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         field_G = null;
     }
 
-    final static void k(int param0) {
+    final static void pollGameModalInput(int param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -504,7 +504,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static void a(PacketBuffer param0, byte param1) {
+    final static void writeClientRandomSeed(PacketBuffer param0, byte param1) {
         try {
           int var4 = 0;
           RuntimeException runtimeException = null;

@@ -143,7 +143,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         RuntimeException var6 = null;
         try {
           if (param0 == this.field_E) {
-            LoginCredentialKind.a((byte) -97);
+            LoginCredentialKind.showLoginForAccountCreation((byte) -97);
             this.field_C.closeDialog(20252);
           }
           if (param4 != -27322) {
@@ -212,7 +212,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               HyperlinkRenderer.field_a.position = 0;
               ConfirmedEmailAvailabilityValidator.field_o = param0[AccountRegistrationPanel.field_K];
             }
-            if (!ByteStorage.readLoginResponsePayload(520)) {
+            if (!ByteStorage.readIncomingPacketPayload(520)) {
               return false;
             }
             if (FullscreenSubscriptionMessage.field_b == 0) {
