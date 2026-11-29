@@ -90,7 +90,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_26_0 = MineFluidGrid.field_f;
             return stackIn_26_0;
           }
-          if (!DisplayNameSelectionPanel.a(var7, var5, 14965)) {
+          if (!DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores(var7, var5, 14965)) {
             return MineGridAndClientState.field_a;
           }
           stackIn_30_0 = MineEditorShortcut.field_r;

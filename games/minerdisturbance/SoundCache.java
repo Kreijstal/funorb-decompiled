@@ -251,7 +251,7 @@ final class SoundCache {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void handleSessionFlagResetPacket(boolean param0) {
         try {
           AccountRequestState.field_b = false;
           IncomingGamePacketState.field_a.readUnsignedByte((byte) -54);

@@ -36,7 +36,7 @@ final class ClientStartupSupport {
           InteractiveLoginLauncher.launchInteractiveLogin((byte) 117);
           ClientStartupState.field_b = 11;
         } else {
-          if (!ClearFluidEditorTool.b(false)) {
+          if (!ClearFluidEditorTool.isStartupReadinessCheckEnabled(false)) {
             InteractiveLoginLauncher.launchInteractiveLogin((byte) 117);
             ClientStartupState.field_b = 11;
           }

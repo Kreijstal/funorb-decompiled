@@ -11,7 +11,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     static String field_L;
     static String field_I;
 
-    final static boolean a(String param0, String param1, int param2) {
+    final static boolean containsNameOrReverseWithoutUnderscores(String param0, String param1, int param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -67,7 +67,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         ((AccountNameAvailabilityValidator) (this.field_N.getFieldValidator(35))).invalidateCheckedName((byte) -82);
         if (param0 != 47) {
           String var3 = (String) null;
-          DisplayNameSelectionPanel.a((String) null, (String) null, -67);
+          DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores((String) null, (String) null, -67);
         }
     }
 
@@ -403,7 +403,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void updateMineHotspotTooltip(int param0, int param1) {
         int stackIn_110_0 = 0;
         int var2;
         int var3;

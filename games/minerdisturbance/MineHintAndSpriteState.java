@@ -38,7 +38,7 @@ final class MineHintAndSpriteState {
           ValidatedTextField.field_X[param1] = true;
           if (!MineIntroAndHintSupport.field_a[param1]) {
             if (DebouncedFieldValidator.field_b.isEmpty((byte) 119) &&
-              CacheValueEntry.g(0) &&
+              CacheValueEntry.hasSolidTileContact(0) &&
               MineHintTimingNode.field_u > 150) {
               DebouncedFieldValidator.field_b.addLast((byte) -93, new MineHintPopup(param1, param3, param2, false));
               AccountNameRules.suppressRelatedMineHints(param1, (byte) -59);

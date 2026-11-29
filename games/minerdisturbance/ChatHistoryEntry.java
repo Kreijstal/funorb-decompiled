@@ -57,7 +57,7 @@ final class ChatHistoryEntry {
         }
     }
 
-    final int a(int param0) {
+    final int getChatRetentionCategory(int param0) {
         if (this.field_j) {
           return 2;
         }

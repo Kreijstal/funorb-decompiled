@@ -137,7 +137,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           param3.setChannelGain(param0, true, -1);
           if (param2 != -117) {
             var6 = (RankingQuery) null;
-            CrossfadingMidiPcmStream.a(36, 70, (RankingQuery) null);
+            CrossfadingMidiPcmStream.writeRankingQueryPacket(36, 70, (RankingQuery) null);
             param3.setMidiTimeScale(param1, -102);
           } else {
             param3.setMidiTimeScale(param1, -102);
@@ -464,7 +464,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         }
     }
 
-    final static void a(int param0, int param1, RankingQuery param2) {
+    final static void writeRankingQueryPacket(int param0, int param1, RankingQuery param2) {
         CipherPacketBuffer var3 = null;
         try {
           var3 = OutgoingGamePacketState.field_c;

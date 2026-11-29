@@ -302,7 +302,7 @@ final class DelimitedTextRecord extends IntrusiveNode {
         var3Lifetime1[var4Lifetime2 >> 5] = SpriteState.bitwiseOr(var7[var4Lifetime2 >> 5], 1 << MineResultsProcessor.bitwiseAnd(var4Lifetime2, 31));
         MineAchievementMenu.field_a.addLast((byte) 40, new AchievementPopupEntry(param0));
         if (!IncomingGamePacketState.isGuestSession(false) &&
-          ResizableModalDialog.q(89)) {
+          ResizableModalDialog.isMineScoreConsistent(89)) {
           ClientPlatformState.submitMineAchievement(PlaceIceEditorTool.field_b, PlaceBouldersEditorTool.field_b, param0, ContactListEntry.field_sb, (byte) 56, 4, param1, GrowableIntArray.field_b);
           FullscreenNoticeType.field_d = GradientBorderTextRenderer.requestAchievementFlags(4, 1);
           return;

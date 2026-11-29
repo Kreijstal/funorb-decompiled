@@ -177,7 +177,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
     }
 
-    final static boolean q(int param0) {
+    final static boolean isMineScoreConsistent(int param0) {
         if (param0 < 2) {
           return true;
         }
@@ -223,7 +223,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         field_N = null;
         field_Q = (String[][]) null;
         if (param0 != 87) {
-          ResizableModalDialog.q(-90);
+          ResizableModalDialog.isMineScoreConsistent(-90);
         }
         field_U = null;
     }

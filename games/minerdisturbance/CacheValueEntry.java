@@ -67,7 +67,7 @@ abstract class CacheValueEntry extends DualLinkNode {
 
     abstract Object getCachedValue(int param0);
 
-    final static boolean g(int param0) {
+    final static boolean hasSolidTileContact(int param0) {
         if (IsaacRandom.field_i < param0) {
           if (AccountRequestState.field_k < 0) {
             return false;

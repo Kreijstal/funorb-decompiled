@@ -222,17 +222,17 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < PacketBuffer.field_p; var2_intLifetime1++) {
             if (param0.field_g == GamePacketInput.field_a[var2_intLifetime1].field_g) {
-              dupTemp$3 = GamePacketInput.field_a[var2_intLifetime1].a(126);
+              dupTemp$3 = GamePacketInput.field_a[var2_intLifetime1].getChatRetentionCategory(126);
               MineResultsProcessor.field_c[dupTemp$3] = MineResultsProcessor.field_c[dupTemp$3] + 1;
             }
           }
-          dupTemp$0 = param0.a(119);
+          dupTemp$0 = param0.getChatRetentionCategory(119);
           MineResultsProcessor.field_c[dupTemp$0] = MineResultsProcessor.field_c[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; PacketBuffer.field_p > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_g == GamePacketInput.field_a[var3].field_g) {
-              var4 = GamePacketInput.field_a[var3].a(60);
+              var4 = GamePacketInput.field_a[var3].getChatRetentionCategory(60);
               if (FinishEditingAction.field_c < MineResultsProcessor.field_c[var4]) {
                 MineResultsProcessor.field_c[var4] = MineResultsProcessor.field_c[var4] - 1;
                 decompiledFrameRemainder0 = false;

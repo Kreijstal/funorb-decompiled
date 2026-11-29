@@ -61,7 +61,7 @@ final class SoftwareMesh {
         StrongCacheValueEntry.field_F = true;
     }
 
-    final static int b(boolean param0) {
+    final static int getVisibleMineHotspotTooltipIndex(boolean param0) {
         if (!ClientStartupState.field_d &&
           CipherPacketBuffer.field_w <= WeightedLruCache.field_e &&
           ValidationStatusIcon.field_K + CipherPacketBuffer.field_w > WeightedLruCache.field_e) {

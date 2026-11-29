@@ -149,7 +149,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             ClientConnectionSupport.closeGameConnection(-75);
             ClientStartupSupport.enterInteractiveLoginStage((byte) -96);
             IntHashTable.showLoginResult(true, ClearRockEditorTool.field_a, 2);
-            AlphaWidgetContainer.c((byte) -62);
+            AlphaWidgetContainer.checkIdleLogoutDialogGuard((byte) -62);
             HighscoreAndContactSupport.field_e = true;
             PcmOutputWorker.field_f = 15000L + MonotonicClientClock.correctedCurrentTimeMillis((byte) -58);
           }
@@ -750,7 +750,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                                 return;
                               }
                               if (18 == var2) {
-                                SoundCache.a(true);
+                                SoundCache.handleSessionFlagResetPacket(true);
                                 return;
                               }
                               MidiPcmStream.reportClientError((Throwable) null, 1, "MGS1: " + ArchiveLoadRequirement.formatInboundPacketDebug((byte) 86));

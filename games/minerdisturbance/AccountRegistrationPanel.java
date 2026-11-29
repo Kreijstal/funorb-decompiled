@@ -134,7 +134,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             field_N = (String[]) null;
           }
           if (this.field_R == param2) {
-            WeightedLruCache.c(-118);
+            WeightedLruCache.showGuestPlayConfirmation(-118);
           } else {
             if (this.field_K == param2) {
               discarded$1 = this.submitRegistration(-1);

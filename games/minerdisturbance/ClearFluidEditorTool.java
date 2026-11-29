@@ -128,12 +128,12 @@ final class ClearFluidEditorTool implements MineEditorAction {
         field_d = null;
         field_c = (Sprite[][]) null;
         if (param0 != 0) {
-          ClearFluidEditorTool.b(false);
+          ClearFluidEditorTool.isStartupReadinessCheckEnabled(false);
         }
         field_a = null;
     }
 
-    final static boolean b(boolean param0) {
+    final static boolean isStartupReadinessCheckEnabled(boolean param0) {
         if (param0) {
           return false;
         }

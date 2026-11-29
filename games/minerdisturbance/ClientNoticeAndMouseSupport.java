@@ -151,14 +151,14 @@ final class ClientNoticeAndMouseSupport {
             PlaceIceEditorTool.field_a.field_e >= 0) {
             var3 = ResizableModalDialog.field_P[PlaceIceEditorTool.field_a.field_e];
             if (var3 == 2) {
-              SecondaryNodeHashTable.a(-22126);
+              SecondaryNodeHashTable.clearNoticeDialogState(-22126);
             } else if (var3 == 5) {
-              SecondaryNodeHashTable.a(-22126);
+              SecondaryNodeHashTable.clearNoticeDialogState(-22126);
             }
           } else {
             if (var2 != 0 &&
               2 != CheckboxWidget.field_M) {
-              SecondaryNodeHashTable.a(-22126);
+              SecondaryNodeHashTable.clearNoticeDialogState(-22126);
             }
           }
           if (var3 == 0 &&

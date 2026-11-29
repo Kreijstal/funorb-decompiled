@@ -101,7 +101,7 @@ final class ArchiveIndex {
           }
           var4 = (RankingQuery) (PendingRankingQueries.field_a.beginForward(75));
           while (var4 != null) {
-            CrossfadingMidiPcmStream.a(param1, -3450, var4);
+            CrossfadingMidiPcmStream.writeRankingQueryPacket(param1, -3450, var4);
             var4 = (RankingQuery) (PendingRankingQueries.field_a.nextForward((byte) 56));
           }
           return;

@@ -32,7 +32,7 @@ final class SecondaryNodeHashTable {
         }
     }
 
-    final static void a(int param0) {
+    final static void clearNoticeDialogState(int param0) {
         AccountRegistrationPanel.field_N = null;
         MusicPatchNode.field_C = false;
         MineAchievementMenu.field_c = null;

@@ -6,7 +6,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     static int field_j;
     private String checkedName;
 
-    final static boolean f(int param0) {
+    final static boolean isWaitingForSavedProgress(int param0) {
         if (param0 != -9202) {
           String var2 = (String) null;
           AccountNameAvailabilityValidator.beginAccountCreation((String) null, -46, (AccountRegistrationPanel) null, true, -5, (String) null, (String) null);

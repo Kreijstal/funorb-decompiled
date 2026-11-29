@@ -12,7 +12,7 @@ final class DiskCacheWorker implements Runnable {
     static int field_e;
     private boolean field_i;
 
-    final static void a(int param0) {
+    final static void postContinueAsGuestAction(int param0) {
         if (param0 == -6145) {
           AlphaWidgetContainer.setAccountDialogAction(4, param0 ^ -6148);
           return;
@@ -190,7 +190,7 @@ final class DiskCacheWorker implements Runnable {
         field_f = null;
         field_c = null;
         if (param0) {
-          DiskCacheWorker.a(80);
+          DiskCacheWorker.postContinueAsGuestAction(80);
         }
     }
 

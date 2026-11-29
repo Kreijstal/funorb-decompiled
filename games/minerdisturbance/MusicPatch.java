@@ -15,7 +15,7 @@ final class MusicPatch extends IntrusiveNode {
     short[] field_t;
     static Sprite[] field_o;
 
-    final static boolean a(boolean param0) {
+    final static boolean canLeaveCurrentMineMenuPage(boolean param0) {
         boolean stackIn_7_0 = false;
         if (!param0) {
           return true;

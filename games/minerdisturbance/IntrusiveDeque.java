@@ -200,10 +200,10 @@ final class IntrusiveDeque {
         return var2;
     }
 
-    final static void f(byte param0) {
+    final static void postQuitToWebsiteAction(byte param0) {
         AlphaWidgetContainer.setAccountDialogAction(17, 3);
         if (param0 != 67) {
-          IntrusiveDeque.f((byte) 88);
+          IntrusiveDeque.postQuitToWebsiteAction((byte) 88);
         }
     }
 

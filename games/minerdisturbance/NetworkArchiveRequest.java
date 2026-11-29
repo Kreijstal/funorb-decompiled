@@ -54,7 +54,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     }
 
     final static void drawClientNotice(int param0) {
-        int var1 = DraggableWidgetContainer.o(-14933);
+        int var1 = DraggableWidgetContainer.getAccountDialogContentWidth(-14933);
         int var2 = NameSuggestionsPanel.getTicksSinceKeyboardInput(param0 ^ param0);
         MineFluidGrid.field_e.drawFrame(var2 + (LoginAndMineState.field_b << 1), DelimitedTextField.field_p - LoginAndMineState.field_b, var1 + (ProxyAuthenticationRequiredException.field_c << 1), 26202, MusicPatchNode.field_o - ProxyAuthenticationRequiredException.field_c);
         AccountRegistrationPanel.drawClientNoticeContents(-107);

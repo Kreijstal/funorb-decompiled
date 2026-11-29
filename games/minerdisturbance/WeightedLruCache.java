@@ -186,7 +186,7 @@ final class WeightedLruCache {
         this.evictCacheEntry(param0 + 4846, var5Lifetime1);
     }
 
-    final static void c(int param0) {
+    final static void showGuestPlayConfirmation(int param0) {
         if (param0 <= -94) {
           ActiveDialogState.field_a.replaceContent((byte) -116, (UiWidget) (new GuestPlayConfirmationForm()));
           return;

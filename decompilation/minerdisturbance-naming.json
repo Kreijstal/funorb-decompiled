@@ -4828,6 +4828,14 @@
       "renamedSymbol": "M:CacheValueEntry.getCachedValue(I)Ljava/lang/Object;"
     },
     {
+      "symbol": "M:bl.g(I)Z",
+      "originalName": "g",
+      "to": "hasSolidTileContact",
+      "evidence": "Source-purpose review: Checks for solid tiles beneath the miner and for a side-wall contact when the relevant equipment and movement permit it.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CacheValueEntry.hasSolidTileContact(I)Z"
+    },
+    {
       "symbol": "M:bl.h(I)Z",
       "originalName": "h",
       "to": "isWeaklyRetained",
@@ -9404,6 +9412,14 @@
       "renamedSymbol": "M:WeightedLruCache.createAchievementBitTable(I)[I"
     },
     {
+      "symbol": "M:hk.c(I)V",
+      "originalName": "c",
+      "to": "showGuestPlayConfirmation",
+      "evidence": "Source-purpose review: Replaces the current account dialog content with the guest-play confirmation form.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:WeightedLruCache.showGuestPlayConfirmation(I)V"
+    },
+    {
       "symbol": "M:hk.d(I)V",
       "originalName": "d",
       "to": "clearStaticReferences",
@@ -9722,6 +9738,14 @@
       "evidence": "Source-purpose review: Creates the platform socket connector for the supplied host and port.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ChatHistoryEntry.createProxySocketConnector(BLjava/lang/String;I)LSocketConnector;"
+    },
+    {
+      "symbol": "M:id.a(I)I",
+      "originalName": "a",
+      "to": "getChatRetentionCategory",
+      "evidence": "Source-purpose review: Groups chat entries by priority and contact status when trimming the bounded chat history.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ChatHistoryEntry.getChatRetentionCategory(I)I"
     },
     {
       "symbol": "M:id.b(I)V",
@@ -10514,6 +10538,14 @@
       "evidence": "Source-purpose review: Checks for burning oil around the miner’s sub-tile position.",
       "confidence": "reviewed",
       "renamedSymbol": "M:MineTile.hasBurningOilNearMiner()Z"
+    },
+    {
+      "symbol": "M:je.a(I)V",
+      "originalName": "a",
+      "to": "spawnTileEffectInMineSection",
+      "evidence": "Source-purpose review: Chooses a random tile in the new section, clears its rock flags and places the stationary tile effect.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MineTile.spawnTileEffectInMineSection(I)V"
     },
     {
       "symbol": "M:je.a(II)V",
@@ -12356,6 +12388,14 @@
       "renamedSymbol": "M:DisplayNameSelectionPanel.onWidgetActivated(IBLInteractiveWidget;II)V"
     },
     {
+      "symbol": "M:lm.a(II)V",
+      "originalName": "a",
+      "to": "updateMineHotspotTooltip",
+      "evidence": "Source-purpose review: Tracks the hovered tool or status hotspot, its display timing and the pointer position used to anchor its tooltip.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DisplayNameSelectionPanel.updateMineHotspotTooltip(II)V"
+    },
+    {
       "symbol": "M:lm.a(IIBLfe;)V",
       "originalName": "a",
       "to": "updatePointer",
@@ -12386,6 +12426,14 @@
       "evidence": "Source-purpose review: Accepts the selected suggestion and uses it to populate the form’s editable name field.",
       "confidence": "reviewed",
       "renamedSymbol": "M:DisplayNameSelectionPanel.onNameSuggestionSelected(Ljava/lang/String;I)V"
+    },
+    {
+      "symbol": "M:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z",
+      "originalName": "a",
+      "to": "containsNameOrReverseWithoutUnderscores",
+      "evidence": "Source-purpose review: Checks the supplied text for the account name or its reversal after removing underscores.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores(Ljava/lang/String;Ljava/lang/String;I)Z"
     },
     {
       "symbol": "M:lm.a(Lsb;B)[Ljava/lang/String;",
@@ -12674,6 +12722,14 @@
       "evidence": "Source-purpose review: Clears 1 owned static reference fields by null assignment. Full source-bound restricted-effect parse permits only these null stores, primitive guard/local expressions, conditional returns, and direct self calls (0 sites). No external calls or foreign field/array effects. Preserve modifiers,full primitive domains,casts,sentinel control flow,self recursion/overflow,division exceptions and original write/evaluation order. Effect parser passed7positive/14hostile fixtures;representative bodies/callers separately reviewed;all original caller bindings retained. Cleanup synonym selected to avoid inherited or same-signature name collisions;all unselected meaningful names preserved.",
       "confidence": "reviewed",
       "renamedSymbol": "M:DraggableWidgetContainer.clearDeclaredStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:ma.o(I)I",
+      "originalName": "o",
+      "to": "getAccountDialogContentWidth",
+      "evidence": "Source-purpose review: Returns the current dialog content width from its horizontal bounds.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DraggableWidgetContainer.getAccountDialogContentWidth(I)I"
     },
     {
       "symbol": "M:mb.a(B)V",
@@ -13964,6 +14020,14 @@
       "renamedSymbol": "M:DiskCacheWorker.readNow(BILSectorCacheStore;)LDiskArchiveRequest;"
     },
     {
+      "symbol": "M:nm.a(I)V",
+      "originalName": "a",
+      "to": "postContinueAsGuestAction",
+      "evidence": "Source-purpose review: Queues action 4, which continues into guest play or ends the current browser session as appropriate.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DiskCacheWorker.postContinueAsGuestAction(I)V"
+    },
+    {
       "symbol": "M:nm.a(IB)I",
       "originalName": "a",
       "to": "sampleFixedPointSine",
@@ -14876,6 +14940,14 @@
       "renamedSymbol": "M:AlphaWidgetContainer.insertAdjacentNode(LIntrusiveNode;LIntrusiveNode;B)V"
     },
     {
+      "symbol": "M:oj.c(B)V",
+      "originalName": "c",
+      "to": "checkIdleLogoutDialogGuard",
+      "evidence": "Source-purpose review: Checks the guard used by the idle logout path and sends the fallback dialog action on mismatch.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:AlphaWidgetContainer.checkIdleLogoutDialogGuard(B)V"
+    },
+    {
       "symbol": "M:oj.n(I)V",
       "originalName": "n",
       "to": "clearContainerSharedText",
@@ -14986,6 +15058,14 @@
       "evidence": "Source-purpose review: Draws the first popup in each hint queue when present.",
       "confidence": "reviewed",
       "renamedSymbol": "M:SecondaryNodeHashTable.drawActiveMineHints(B)V"
+    },
+    {
+      "symbol": "M:om.a(I)V",
+      "originalName": "a",
+      "to": "clearNoticeDialogState",
+      "evidence": "Source-purpose review: Clears notice content, cached references and the dialog state flag as the notice closes.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:SecondaryNodeHashTable.clearNoticeDialogState(I)V"
     },
     {
       "symbol": "M:om.a(IJ)Lal;",
@@ -15202,6 +15282,14 @@
       "evidence": "Source-purpose review: Clears the cached mesh bounds flag after a vertex transformation.",
       "confidence": "reviewed",
       "renamedSymbol": "M:SoftwareMesh.invalidateBounds(I)V"
+    },
+    {
+      "symbol": "M:pb.b(Z)I",
+      "originalName": "b",
+      "to": "getVisibleMineHotspotTooltipIndex",
+      "evidence": "Source-purpose review: Returns the hovered hotspot only during the tooltip display window.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:SoftwareMesh.getVisibleMineHotspotTooltipIndex(Z)I"
     },
     {
       "symbol": "M:pb.c(I)V",
@@ -15986,6 +16074,14 @@
       "evidence": "Source-purpose review: Clears the cached checked name so the validator rechecks the current input even when its text has stayed the same.",
       "confidence": "reviewed",
       "renamedSymbol": "M:AccountNameAvailabilityValidator.invalidateCheckedName(B)V"
+    },
+    {
+      "symbol": "M:qi.f(I)Z",
+      "originalName": "f",
+      "to": "isWaitingForSavedProgress",
+      "evidence": "Source-purpose review: Checks whether a non-guest session is still waiting for saved progress to finish loading.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:AccountNameAvailabilityValidator.isWaitingForSavedProgress(I)Z"
     },
     {
       "symbol": "M:qk.a(I)V",
@@ -17076,6 +17172,14 @@
       "renamedSymbol": "M:SoundCache.loadMusicSampleById(I[II)LPcmSample;"
     },
     {
+      "symbol": "M:ri.a(Z)V",
+      "originalName": "a",
+      "to": "handleSessionFlagResetPacket",
+      "evidence": "Source-purpose review: Clears the stored session flag and consumes the following byte in the current packet.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:SoundCache.handleSessionFlagResetPacket(Z)V"
+    },
+    {
       "symbol": "M:ri.a(ZIILpb;I)V",
       "originalName": "a",
       "to": "bucketVisibleMeshFacesByDepth",
@@ -17956,6 +18060,14 @@
       "renamedSymbol": "M:IntrusiveDeque.removeFirst(I)LIntrusiveNode;"
     },
     {
+      "symbol": "M:ta.f(B)V",
+      "originalName": "f",
+      "to": "postQuitToWebsiteAction",
+      "evidence": "Source-purpose review: Queues the quit-to-website result from the login dialog.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:IntrusiveDeque.postQuitToWebsiteAction(B)V"
+    },
+    {
       "symbol": "M:tb.a(B)Ljava/lang/String;",
       "originalName": "a",
       "to": "getEditorActionLabel",
@@ -18636,6 +18748,14 @@
       "renamedSymbol": "M:MeshMaterial.clearStaticReferences(I)V"
     },
     {
+      "symbol": "M:ud.a(Lac;III)V",
+      "originalName": "a",
+      "to": "configureAccountDialogFrame",
+      "evidence": "Source-purpose review: Stores the account dialog frame renderer and its horizontal and vertical padding.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MeshMaterial.configureAccountDialogFrame(LNineSliceFrame;III)V"
+    },
+    {
       "symbol": "M:ue.a(ILjava/awt/Component;Z)V",
       "originalName": "a",
       "to": "setCursorVisible",
@@ -19228,6 +19348,14 @@
       "renamedSymbol": "M:MusicPatch.prepareSamples(LSoundCache;B[B[I)Z"
     },
     {
+      "symbol": "M:vc.a(Z)Z",
+      "originalName": "a",
+      "to": "canLeaveCurrentMineMenuPage",
+      "evidence": "Source-purpose review: Checks whether the current page has finished its transition or there is no active page.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MusicPatch.canLeaveCurrentMineMenuPage(Z)Z"
+    },
+    {
       "symbol": "M:vc.e(I)V",
       "originalName": "e",
       "to": "clearDeclaredStaticReferences",
@@ -19266,6 +19394,14 @@
       "evidence": "Source-purpose review: Applies the track’s gain and timing settings to the selected MIDI synthesizer.",
       "confidence": "reviewed",
       "renamedSymbol": "M:CrossfadingMidiPcmStream.configureSynthesizer(IIBLMidiPcmStream;)V"
+    },
+    {
+      "symbol": "M:vd.a(IILmj;)V",
+      "originalName": "a",
+      "to": "writeRankingQueryPacket",
+      "evidence": "Source-purpose review: Writes the pending ranking query opcode and its two selectors.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CrossfadingMidiPcmStream.writeRankingQueryPacket(IILRankingQuery;)V"
     },
     {
       "symbol": "M:vd.a(ZLwh;ZIII)V",
@@ -19924,6 +20060,14 @@
       "renamedSymbol": "M:ClearFluidEditorTool.clearMineBackgroundAssets(I)V"
     },
     {
+      "symbol": "M:wc.b(Z)Z",
+      "originalName": "b",
+      "to": "isStartupReadinessCheckEnabled",
+      "evidence": "Source-purpose review: Provides the readiness-check gate used during startup and account dialog setup.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ClearFluidEditorTool.isStartupReadinessCheckEnabled(Z)Z"
+    },
+    {
       "symbol": "M:wc.c(B)V",
       "originalName": "c",
       "to": "compactFaceDepthBuckets",
@@ -20194,6 +20338,14 @@
       "evidence": "Source-purpose review: Resets the frame timer and clears the frame timing samples.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ResizableModalDialog.resetFrameTimingHistory(I)V"
+    },
+    {
+      "symbol": "M:wf.q(I)Z",
+      "originalName": "q",
+      "to": "isMineScoreConsistent",
+      "evidence": "Source-purpose review: Checks that the run score agrees with the accumulated scoring state before publishing run results.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ResizableModalDialog.isMineScoreConsistent(I)Z"
     },
     {
       "symbol": "M:wg.a(Lui;I)V",
@@ -110598,7 +110750,7 @@
     },
     {
       "symbol": "L:je.a(I)V#0",
-      "renamedSymbol": "L:MineTile.a(I)V#0",
+      "renamedSymbol": "L:MineTile.spawnTileEffectInMineSection(I)V#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -110609,7 +110761,7 @@
     },
     {
       "symbol": "L:je.a(I)V#1",
-      "renamedSymbol": "L:MineTile.a(I)V#1",
+      "renamedSymbol": "L:MineTile.spawnTileEffectInMineSection(I)V#1",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -125250,7 +125402,7 @@
     },
     {
       "symbol": "L:lm.a(II)V#0",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(II)V#0",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.updateMineHotspotTooltip(II)V#0",
       "originalName": "stackIn_110_0",
       "renamedName": "stackIn_110_0",
       "declaration": {
@@ -125261,7 +125413,7 @@
     },
     {
       "symbol": "L:lm.a(II)V#1",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(II)V#1",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.updateMineHotspotTooltip(II)V#1",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -125272,7 +125424,7 @@
     },
     {
       "symbol": "L:lm.a(II)V#2",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(II)V#2",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.updateMineHotspotTooltip(II)V#2",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -125283,7 +125435,7 @@
     },
     {
       "symbol": "L:lm.a(II)V#3",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(II)V#3",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.updateMineHotspotTooltip(II)V#3",
       "originalName": "var2Lifetime1",
       "renamedName": "var2Lifetime1",
       "declaration": {
@@ -125294,7 +125446,7 @@
     },
     {
       "symbol": "L:lm.a(II)V#4",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(II)V#4",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.updateMineHotspotTooltip(II)V#4",
       "originalName": "var2Lifetime2",
       "renamedName": "var2Lifetime2",
       "declaration": {
@@ -125602,7 +125754,7 @@
     },
     {
       "symbol": "L:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z#0",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(Ljava/lang/String;Ljava/lang/String;I)Z#0",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores(Ljava/lang/String;Ljava/lang/String;I)Z#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -125613,7 +125765,7 @@
     },
     {
       "symbol": "L:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z#1",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(Ljava/lang/String;Ljava/lang/String;I)Z#1",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores(Ljava/lang/String;Ljava/lang/String;I)Z#1",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -125624,7 +125776,7 @@
     },
     {
       "symbol": "L:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z#2",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(Ljava/lang/String;Ljava/lang/String;I)Z#2",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores(Ljava/lang/String;Ljava/lang/String;I)Z#2",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -125635,7 +125787,7 @@
     },
     {
       "symbol": "L:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z#3",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(Ljava/lang/String;Ljava/lang/String;I)Z#3",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores(Ljava/lang/String;Ljava/lang/String;I)Z#3",
       "originalName": "stackIn_10_1",
       "renamedName": "stackIn_10_1",
       "declaration": {
@@ -125646,7 +125798,7 @@
     },
     {
       "symbol": "L:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z#4",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(Ljava/lang/String;Ljava/lang/String;I)Z#4",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores(Ljava/lang/String;Ljava/lang/String;I)Z#4",
       "originalName": "stackIn_11_2",
       "renamedName": "stackIn_11_2",
       "declaration": {
@@ -125657,7 +125809,7 @@
     },
     {
       "symbol": "L:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z#5",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(Ljava/lang/String;Ljava/lang/String;I)Z#5",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores(Ljava/lang/String;Ljava/lang/String;I)Z#5",
       "originalName": "stackIn_13_1",
       "renamedName": "stackIn_13_1",
       "declaration": {
@@ -125668,7 +125820,7 @@
     },
     {
       "symbol": "L:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z#6",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(Ljava/lang/String;Ljava/lang/String;I)Z#6",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores(Ljava/lang/String;Ljava/lang/String;I)Z#6",
       "originalName": "stackIn_14_2",
       "renamedName": "stackIn_14_2",
       "declaration": {
@@ -125679,7 +125831,7 @@
     },
     {
       "symbol": "L:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z#7",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(Ljava/lang/String;Ljava/lang/String;I)Z#7",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores(Ljava/lang/String;Ljava/lang/String;I)Z#7",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -125690,7 +125842,7 @@
     },
     {
       "symbol": "L:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z#8",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(Ljava/lang/String;Ljava/lang/String;I)Z#8",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores(Ljava/lang/String;Ljava/lang/String;I)Z#8",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -125701,7 +125853,7 @@
     },
     {
       "symbol": "L:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z#9",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(Ljava/lang/String;Ljava/lang/String;I)Z#9",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores(Ljava/lang/String;Ljava/lang/String;I)Z#9",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -139242,7 +139394,7 @@
     },
     {
       "symbol": "L:nm.a(I)V#0",
-      "renamedSymbol": "L:DiskCacheWorker.a(I)V#0",
+      "renamedSymbol": "L:DiskCacheWorker.postContinueAsGuestAction(I)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -156446,7 +156598,7 @@
     },
     {
       "symbol": "L:qi.f(I)Z#0",
-      "renamedSymbol": "L:AccountNameAvailabilityValidator.f(I)Z#0",
+      "renamedSymbol": "L:AccountNameAvailabilityValidator.isWaitingForSavedProgress(I)Z#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -165235,7 +165387,7 @@
     },
     {
       "symbol": "L:ri.a(Z)V#0",
-      "renamedSymbol": "L:SoundCache.a(Z)V#0",
+      "renamedSymbol": "L:SoundCache.handleSessionFlagResetPacket(Z)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -175542,7 +175694,7 @@
     },
     {
       "symbol": "L:ud.a(Lac;III)V#0",
-      "renamedSymbol": "L:MeshMaterial.a(LNineSliceFrame;III)V#0",
+      "renamedSymbol": "L:MeshMaterial.configureAccountDialogFrame(LNineSliceFrame;III)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -181240,7 +181392,7 @@
     },
     {
       "symbol": "L:vc.a(Z)Z#0",
-      "renamedSymbol": "L:MusicPatch.a(Z)Z#0",
+      "renamedSymbol": "L:MusicPatch.canLeaveCurrentMineMenuPage(Z)Z#0",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -181361,7 +181513,7 @@
     },
     {
       "symbol": "L:vd.a(IILmj;)V#0",
-      "renamedSymbol": "L:CrossfadingMidiPcmStream.a(IILRankingQuery;)V#0",
+      "renamedSymbol": "L:CrossfadingMidiPcmStream.writeRankingQueryPacket(IILRankingQuery;)V#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -181372,7 +181524,7 @@
     },
     {
       "symbol": "L:vd.a(IILmj;)V#1",
-      "renamedSymbol": "L:CrossfadingMidiPcmStream.a(IILRankingQuery;)V#1",
+      "renamedSymbol": "L:CrossfadingMidiPcmStream.writeRankingQueryPacket(IILRankingQuery;)V#1",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -193571,9 +193723,9 @@
     },
     {
       "symbol": "M:bl.g(I)Z",
-      "renamedSymbol": "M:CacheValueEntry.g(I)Z",
+      "renamedSymbol": "M:CacheValueEntry.hasSolidTileContact(I)Z",
       "originalName": "g",
-      "renamedName": "g",
+      "renamedName": "hasSolidTileContact",
       "declaration": {
         "file": "bl.java",
         "start": 2399,
@@ -200732,9 +200884,9 @@
     },
     {
       "symbol": "M:hk.c(I)V",
-      "renamedSymbol": "M:WeightedLruCache.c(I)V",
+      "renamedSymbol": "M:WeightedLruCache.showGuestPlayConfirmation(I)V",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "showGuestPlayConfirmation",
       "declaration": {
         "file": "hk.java",
         "start": 5465,
@@ -201227,9 +201379,9 @@
     },
     {
       "symbol": "M:id.a(I)I",
-      "renamedSymbol": "M:ChatHistoryEntry.a(I)I",
+      "renamedSymbol": "M:ChatHistoryEntry.getChatRetentionCategory(I)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "getChatRetentionCategory",
       "declaration": {
         "file": "id.java",
         "start": 1857,
@@ -202459,9 +202611,9 @@
     },
     {
       "symbol": "M:je.a(I)V",
-      "renamedSymbol": "M:MineTile.a(I)V",
+      "renamedSymbol": "M:MineTile.spawnTileEffectInMineSection(I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "spawnTileEffectInMineSection",
       "declaration": {
         "file": "je.java",
         "start": 11875,
@@ -205528,9 +205680,9 @@
     },
     {
       "symbol": "M:lm.a(II)V",
-      "renamedSymbol": "M:DisplayNameSelectionPanel.a(II)V",
+      "renamedSymbol": "M:DisplayNameSelectionPanel.updateMineHotspotTooltip(II)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "updateMineHotspotTooltip",
       "declaration": {
         "file": "lm.java",
         "start": 15585,
@@ -205583,9 +205735,9 @@
     },
     {
       "symbol": "M:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z",
-      "renamedSymbol": "M:DisplayNameSelectionPanel.a(Ljava/lang/String;Ljava/lang/String;I)Z",
+      "renamedSymbol": "M:DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores(Ljava/lang/String;Ljava/lang/String;I)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "containsNameOrReverseWithoutUnderscores",
       "declaration": {
         "file": "lm.java",
         "start": 297,
@@ -206265,9 +206417,9 @@
     },
     {
       "symbol": "M:ma.o(I)I",
-      "renamedSymbol": "M:DraggableWidgetContainer.o(I)I",
+      "renamedSymbol": "M:DraggableWidgetContainer.getAccountDialogContentWidth(I)I",
       "originalName": "o",
-      "renamedName": "o",
+      "renamedName": "getAccountDialogContentWidth",
       "declaration": {
         "file": "ma.java",
         "start": 4263,
@@ -208267,9 +208419,9 @@
     },
     {
       "symbol": "M:nm.a(I)V",
-      "renamedSymbol": "M:DiskCacheWorker.a(I)V",
+      "renamedSymbol": "M:DiskCacheWorker.postContinueAsGuestAction(I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "postContinueAsGuestAction",
       "declaration": {
         "file": "nm.java",
         "start": 335,
@@ -209664,9 +209816,9 @@
     },
     {
       "symbol": "M:oj.c(B)V",
-      "renamedSymbol": "M:AlphaWidgetContainer.c(B)V",
+      "renamedSymbol": "M:AlphaWidgetContainer.checkIdleLogoutDialogGuard(B)V",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "checkIdleLogoutDialogGuard",
       "declaration": {
         "file": "oj.java",
         "start": 4810,
@@ -209840,9 +209992,9 @@
     },
     {
       "symbol": "M:om.a(I)V",
-      "renamedSymbol": "M:SecondaryNodeHashTable.a(I)V",
+      "renamedSymbol": "M:SecondaryNodeHashTable.clearNoticeDialogState(I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "clearNoticeDialogState",
       "declaration": {
         "file": "om.java",
         "start": 1064,
@@ -210192,9 +210344,9 @@
     },
     {
       "symbol": "M:pb.b(Z)I",
-      "renamedSymbol": "M:SoftwareMesh.b(Z)I",
+      "renamedSymbol": "M:SoftwareMesh.getVisibleMineHotspotTooltipIndex(Z)I",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "getVisibleMineHotspotTooltipIndex",
       "declaration": {
         "file": "pb.java",
         "start": 1319,
@@ -211446,9 +211598,9 @@
     },
     {
       "symbol": "M:qi.f(I)Z",
-      "renamedSymbol": "M:AccountNameAvailabilityValidator.f(I)Z",
+      "renamedSymbol": "M:AccountNameAvailabilityValidator.isWaitingForSavedProgress(I)Z",
       "originalName": "f",
-      "renamedName": "f",
+      "renamedName": "isWaitingForSavedProgress",
       "declaration": {
         "file": "qi.java",
         "start": 173,
@@ -213074,9 +213226,9 @@
     },
     {
       "symbol": "M:ri.a(Z)V",
-      "renamedSymbol": "M:SoundCache.a(Z)V",
+      "renamedSymbol": "M:SoundCache.handleSessionFlagResetPacket(Z)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "handleSessionFlagResetPacket",
       "declaration": {
         "file": "ri.java",
         "start": 9494,
@@ -214460,9 +214612,9 @@
     },
     {
       "symbol": "M:ta.f(B)V",
-      "renamedSymbol": "M:IntrusiveDeque.f(B)V",
+      "renamedSymbol": "M:IntrusiveDeque.postQuitToWebsiteAction(B)V",
       "originalName": "f",
-      "renamedName": "f",
+      "renamedName": "postQuitToWebsiteAction",
       "declaration": {
         "file": "ta.java",
         "start": 5639,
@@ -215527,9 +215679,9 @@
     },
     {
       "symbol": "M:ud.a(Lac;III)V",
-      "renamedSymbol": "M:MeshMaterial.a(LNineSliceFrame;III)V",
+      "renamedSymbol": "M:MeshMaterial.configureAccountDialogFrame(LNineSliceFrame;III)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "configureAccountDialogFrame",
       "declaration": {
         "file": "ud.java",
         "start": 362,
@@ -216462,9 +216614,9 @@
     },
     {
       "symbol": "M:vc.a(Z)Z",
-      "renamedSymbol": "M:MusicPatch.a(Z)Z",
+      "renamedSymbol": "M:MusicPatch.canLeaveCurrentMineMenuPage(Z)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "canLeaveCurrentMineMenuPage",
       "declaration": {
         "file": "vc.java",
         "start": 357,
@@ -216539,9 +216691,9 @@
     },
     {
       "symbol": "M:vd.a(IILmj;)V",
-      "renamedSymbol": "M:CrossfadingMidiPcmStream.a(IILRankingQuery;)V",
+      "renamedSymbol": "M:CrossfadingMidiPcmStream.writeRankingQueryPacket(IILRankingQuery;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "writeRankingQueryPacket",
       "declaration": {
         "file": "vd.java",
         "start": 15762,
@@ -217639,9 +217791,9 @@
     },
     {
       "symbol": "M:wc.b(Z)Z",
-      "renamedSymbol": "M:ClearFluidEditorTool.b(Z)Z",
+      "renamedSymbol": "M:ClearFluidEditorTool.isStartupReadinessCheckEnabled(Z)Z",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "isStartupReadinessCheckEnabled",
       "declaration": {
         "file": "wc.java",
         "start": 4314,
@@ -218046,9 +218198,9 @@
     },
     {
       "symbol": "M:wf.q(I)Z",
-      "renamedSymbol": "M:ResizableModalDialog.q(I)Z",
+      "renamedSymbol": "M:ResizableModalDialog.isMineScoreConsistent(I)Z",
       "originalName": "q",
-      "renamedName": "q",
+      "renamedName": "isMineScoreConsistent",
       "declaration": {
         "file": "wf.java",
         "start": 5867,
@@ -222512,7 +222664,7 @@
     },
     {
       "symbol": "P:bl.g(I)Z#0",
-      "renamedSymbol": "P:CacheValueEntry.g(I)Z#0",
+      "renamedSymbol": "P:CacheValueEntry.hasSolidTileContact(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -239870,7 +240022,7 @@
     },
     {
       "symbol": "P:hk.c(I)V#0",
-      "renamedSymbol": "P:WeightedLruCache.c(I)V#0",
+      "renamedSymbol": "P:WeightedLruCache.showGuestPlayConfirmation(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -240574,7 +240726,7 @@
     },
     {
       "symbol": "P:id.a(I)I#0",
-      "renamedSymbol": "P:ChatHistoryEntry.a(I)I#0",
+      "renamedSymbol": "P:ChatHistoryEntry.getChatRetentionCategory(I)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -243720,7 +243872,7 @@
     },
     {
       "symbol": "P:je.a(I)V#0",
-      "renamedSymbol": "P:MineTile.a(I)V#0",
+      "renamedSymbol": "P:MineTile.spawnTileEffectInMineSection(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -249638,7 +249790,7 @@
     },
     {
       "symbol": "P:lm.a(II)V#0",
-      "renamedSymbol": "P:DisplayNameSelectionPanel.a(II)V#0",
+      "renamedSymbol": "P:DisplayNameSelectionPanel.updateMineHotspotTooltip(II)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -249649,7 +249801,7 @@
     },
     {
       "symbol": "P:lm.a(II)V#1",
-      "renamedSymbol": "P:DisplayNameSelectionPanel.a(II)V#1",
+      "renamedSymbol": "P:DisplayNameSelectionPanel.updateMineHotspotTooltip(II)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -249825,7 +249977,7 @@
     },
     {
       "symbol": "P:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z#0",
-      "renamedSymbol": "P:DisplayNameSelectionPanel.a(Ljava/lang/String;Ljava/lang/String;I)Z#0",
+      "renamedSymbol": "P:DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores(Ljava/lang/String;Ljava/lang/String;I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -249836,7 +249988,7 @@
     },
     {
       "symbol": "P:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z#1",
-      "renamedSymbol": "P:DisplayNameSelectionPanel.a(Ljava/lang/String;Ljava/lang/String;I)Z#1",
+      "renamedSymbol": "P:DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores(Ljava/lang/String;Ljava/lang/String;I)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -249847,7 +249999,7 @@
     },
     {
       "symbol": "P:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z#2",
-      "renamedSymbol": "P:DisplayNameSelectionPanel.a(Ljava/lang/String;Ljava/lang/String;I)Z#2",
+      "renamedSymbol": "P:DisplayNameSelectionPanel.containsNameOrReverseWithoutUnderscores(Ljava/lang/String;Ljava/lang/String;I)Z#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -251431,7 +251583,7 @@
     },
     {
       "symbol": "P:ma.o(I)I#0",
-      "renamedSymbol": "P:DraggableWidgetContainer.o(I)I#0",
+      "renamedSymbol": "P:DraggableWidgetContainer.getAccountDialogContentWidth(I)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -255677,7 +255829,7 @@
     },
     {
       "symbol": "P:nm.a(I)V#0",
-      "renamedSymbol": "P:DiskCacheWorker.a(I)V#0",
+      "renamedSymbol": "P:DiskCacheWorker.postContinueAsGuestAction(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259901,7 +260053,7 @@
     },
     {
       "symbol": "P:oj.c(B)V#0",
-      "renamedSymbol": "P:AlphaWidgetContainer.c(B)V#0",
+      "renamedSymbol": "P:AlphaWidgetContainer.checkIdleLogoutDialogGuard(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -260132,7 +260284,7 @@
     },
     {
       "symbol": "P:om.a(I)V#0",
-      "renamedSymbol": "P:SecondaryNodeHashTable.a(I)V#0",
+      "renamedSymbol": "P:SecondaryNodeHashTable.clearNoticeDialogState(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -261199,7 +261351,7 @@
     },
     {
       "symbol": "P:pb.b(Z)I#0",
-      "renamedSymbol": "P:SoftwareMesh.b(Z)I#0",
+      "renamedSymbol": "P:SoftwareMesh.getVisibleMineHotspotTooltipIndex(Z)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -264323,7 +264475,7 @@
     },
     {
       "symbol": "P:qi.f(I)Z#0",
-      "renamedSymbol": "P:AccountNameAvailabilityValidator.f(I)Z#0",
+      "renamedSymbol": "P:AccountNameAvailabilityValidator.isWaitingForSavedProgress(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -269955,7 +270107,7 @@
     },
     {
       "symbol": "P:ri.a(Z)V#0",
-      "renamedSymbol": "P:SoundCache.a(Z)V#0",
+      "renamedSymbol": "P:SoundCache.handleSessionFlagResetPacket(Z)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -272463,7 +272615,7 @@
     },
     {
       "symbol": "P:ta.f(B)V#0",
-      "renamedSymbol": "P:IntrusiveDeque.f(B)V#0",
+      "renamedSymbol": "P:IntrusiveDeque.postQuitToWebsiteAction(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -274619,7 +274771,7 @@
     },
     {
       "symbol": "P:ud.a(Lac;III)V#0",
-      "renamedSymbol": "P:MeshMaterial.a(LNineSliceFrame;III)V#0",
+      "renamedSymbol": "P:MeshMaterial.configureAccountDialogFrame(LNineSliceFrame;III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -274630,7 +274782,7 @@
     },
     {
       "symbol": "P:ud.a(Lac;III)V#1",
-      "renamedSymbol": "P:MeshMaterial.a(LNineSliceFrame;III)V#1",
+      "renamedSymbol": "P:MeshMaterial.configureAccountDialogFrame(LNineSliceFrame;III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -274641,7 +274793,7 @@
     },
     {
       "symbol": "P:ud.a(Lac;III)V#2",
-      "renamedSymbol": "P:MeshMaterial.a(LNineSliceFrame;III)V#2",
+      "renamedSymbol": "P:MeshMaterial.configureAccountDialogFrame(LNineSliceFrame;III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -274652,7 +274804,7 @@
     },
     {
       "symbol": "P:ud.a(Lac;III)V#3",
-      "renamedSymbol": "P:MeshMaterial.a(LNineSliceFrame;III)V#3",
+      "renamedSymbol": "P:MeshMaterial.configureAccountDialogFrame(LNineSliceFrame;III)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -276346,7 +276498,7 @@
     },
     {
       "symbol": "P:vc.a(Z)Z#0",
-      "renamedSymbol": "P:MusicPatch.a(Z)Z#0",
+      "renamedSymbol": "P:MusicPatch.canLeaveCurrentMineMenuPage(Z)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -276467,7 +276619,7 @@
     },
     {
       "symbol": "P:vd.a(IILmj;)V#0",
-      "renamedSymbol": "P:CrossfadingMidiPcmStream.a(IILRankingQuery;)V#0",
+      "renamedSymbol": "P:CrossfadingMidiPcmStream.writeRankingQueryPacket(IILRankingQuery;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -276478,7 +276630,7 @@
     },
     {
       "symbol": "P:vd.a(IILmj;)V#1",
-      "renamedSymbol": "P:CrossfadingMidiPcmStream.a(IILRankingQuery;)V#1",
+      "renamedSymbol": "P:CrossfadingMidiPcmStream.writeRankingQueryPacket(IILRankingQuery;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -276489,7 +276641,7 @@
     },
     {
       "symbol": "P:vd.a(IILmj;)V#2",
-      "renamedSymbol": "P:CrossfadingMidiPcmStream.a(IILRankingQuery;)V#2",
+      "renamedSymbol": "P:CrossfadingMidiPcmStream.writeRankingQueryPacket(IILRankingQuery;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -279206,7 +279358,7 @@
     },
     {
       "symbol": "P:wc.b(Z)Z#0",
-      "renamedSymbol": "P:ClearFluidEditorTool.b(Z)Z#0",
+      "renamedSymbol": "P:ClearFluidEditorTool.isStartupReadinessCheckEnabled(Z)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -280482,7 +280634,7 @@
     },
     {
       "symbol": "P:wf.q(I)Z#0",
-      "renamedSymbol": "P:ResizableModalDialog.q(I)Z#0",
+      "renamedSymbol": "P:ResizableModalDialog.isMineScoreConsistent(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -280904,7 +281056,7 @@
       "original": "MinerDisturbance.java",
       "renamed": "MinerDisturbance.java",
       "inputSha256": "4658ac9113fe2f4fb9901c9545f1c453e90e3e918a8266a9803dfa7b5853d04f",
-      "outputSha256": "ee9f27f2af1f9964eadedce85bc883312b921d54e6232bcdc3c80507de24c5a4",
+      "outputSha256": "fcead92815d8d721764b54c85ee2d629622815cee618b1e146d33b65aafba746",
       "edits": [
         {
           "start": 82,
@@ -281290,6 +281442,13 @@
           "symbol": "C:qi",
           "original": "qi",
           "renamed": "AccountNameAvailabilityValidator"
+        },
+        {
+          "start": 7304,
+          "end": 7305,
+          "symbol": "M:qi.f(I)Z",
+          "original": "f",
+          "renamed": "isWaitingForSavedProgress"
         },
         {
           "start": 7332,
@@ -287037,6 +287196,13 @@
           "renamed": "CacheValueEntry"
         },
         {
+          "start": 49143,
+          "end": 49144,
+          "symbol": "M:bl.g(I)Z",
+          "original": "g",
+          "renamed": "hasSolidTileContact"
+        },
+        {
           "start": 49186,
           "end": 49188,
           "symbol": "C:il",
@@ -288027,6 +288193,13 @@
           "symbol": "C:wf",
           "original": "wf",
           "renamed": "ResizableModalDialog"
+        },
+        {
+          "start": 54543,
+          "end": 54544,
+          "symbol": "M:wf.q(I)Z",
+          "original": "q",
+          "renamed": "isMineScoreConsistent"
         },
         {
           "start": 54566,
@@ -313753,6 +313926,13 @@
           "renamed": "CacheValueEntry"
         },
         {
+          "start": 192004,
+          "end": 192005,
+          "symbol": "M:bl.g(I)Z",
+          "original": "g",
+          "renamed": "hasSolidTileContact"
+        },
+        {
           "start": 192075,
           "end": 192077,
           "symbol": "C:qe",
@@ -320628,6 +320808,13 @@
           "renamed": "MeshMaterial"
         },
         {
+          "start": 244793,
+          "end": 244794,
+          "symbol": "M:ud.a(Lac;III)V",
+          "original": "a",
+          "renamed": "configureAccountDialogFrame"
+        },
+        {
           "start": 244799,
           "end": 244801,
           "symbol": "C:ac",
@@ -322294,6 +322481,13 @@
           "renamed": "AccountNameAvailabilityValidator"
         },
         {
+          "start": 252845,
+          "end": 252846,
+          "symbol": "M:qi.f(I)Z",
+          "original": "f",
+          "renamed": "isWaitingForSavedProgress"
+        },
+        {
           "start": 252878,
           "end": 252879,
           "symbol": "C:u",
@@ -322334,6 +322528,13 @@
           "symbol": "C:vc",
           "original": "vc",
           "renamed": "MusicPatch"
+        },
+        {
+          "start": 253041,
+          "end": 253042,
+          "symbol": "M:vc.a(Z)Z",
+          "original": "a",
+          "renamed": "canLeaveCurrentMineMenuPage"
         },
         {
           "start": 253076,
@@ -323265,6 +323466,13 @@
           "symbol": "C:lm",
           "original": "lm",
           "renamed": "DisplayNameSelectionPanel"
+        },
+        {
+          "start": 261773,
+          "end": 261774,
+          "symbol": "M:lm.a(II)V",
+          "original": "a",
+          "renamed": "updateMineHotspotTooltip"
         },
         {
           "start": 261800,
@@ -326931,6 +327139,13 @@
           "renamed": "SoftwareMesh"
         },
         {
+          "start": 284804,
+          "end": 284805,
+          "symbol": "M:pb.b(Z)I",
+          "original": "b",
+          "renamed": "getVisibleMineHotspotTooltipIndex"
+        },
+        {
           "start": 284862,
           "end": 284864,
           "symbol": "C:bb",
@@ -329303,7 +329518,7 @@
       "original": "ag.java",
       "renamed": "MineHintAndSpriteState.java",
       "inputSha256": "7bbce2944eb11fabefd12f19d63c4be30853f16c0016891fc9a7f697a563022e",
-      "outputSha256": "377628862c0513ab22fc1f885df08456bff7a1e3066b04c58f9b151c37f8affc",
+      "outputSha256": "8af7e538dfea1b2d11946317388122654365d88cd7e4498f3c30ea44d72690fd",
       "edits": [
         {
           "start": 50,
@@ -329465,6 +329680,13 @@
           "symbol": "C:bl",
           "original": "bl",
           "renamed": "CacheValueEntry"
+        },
+        {
+          "start": 1205,
+          "end": 1206,
+          "symbol": "M:bl.g(I)Z",
+          "original": "g",
+          "renamed": "hasSolidTileContact"
         },
         {
           "start": 1227,
@@ -340301,7 +340523,7 @@
       "original": "bl.java",
       "renamed": "CacheValueEntry.java",
       "inputSha256": "a2e5d320f462a4fdd8e0501bdc1390a4380ae8c70b00c57d8747c34773012377",
-      "outputSha256": "4eb4eed41444b4a11844726bebf149e388d0f1442a7c3401ceff5b63f381ac43",
+      "outputSha256": "2e3518c7107c81cd3033ae66eab662af0e0d8ee800b2ebf16d490e5f4e1ea0cd",
       "edits": [
         {
           "start": 72,
@@ -340484,6 +340706,13 @@
           "symbol": "M:bl.f(I)Ljava/lang/Object;",
           "original": "f",
           "renamed": "getCachedValue"
+        },
+        {
+          "start": 2399,
+          "end": 2400,
+          "symbol": "M:bl.g(I)Z",
+          "original": "g",
+          "renamed": "hasSolidTileContact"
         },
         {
           "start": 2427,
@@ -347690,7 +347919,7 @@
       "original": "cl.java",
       "renamed": "LoginPanel.java",
       "inputSha256": "84bd6bbe1f934499bdcce3ef31ad94bfa3c478887b5bcc2926faf88aa554ab3b",
-      "outputSha256": "b4a7ee4cb1c26eace6014b1c6f5171ea24811ad2a14887f561a8a633e26e54b3",
+      "outputSha256": "0d3fb783c5dee60901de6d8944d0fdaa98ee0668df3f040afe7bc19d2eb28fb1",
       "edits": [
         {
           "start": 50,
@@ -348827,6 +349056,13 @@
           "renamed": "IntrusiveDeque"
         },
         {
+          "start": 15281,
+          "end": 15282,
+          "symbol": "M:ta.f(B)V",
+          "original": "f",
+          "renamed": "postQuitToWebsiteAction"
+        },
+        {
           "start": 15379,
           "end": 15381,
           "symbol": "C:nm",
@@ -348834,11 +349070,25 @@
           "renamed": "DiskCacheWorker"
         },
         {
+          "start": 15382,
+          "end": 15383,
+          "symbol": "M:nm.a(I)V",
+          "original": "a",
+          "renamed": "postContinueAsGuestAction"
+        },
+        {
           "start": 15439,
           "end": 15441,
           "symbol": "C:hk",
           "original": "hk",
           "renamed": "WeightedLruCache"
+        },
+        {
+          "start": 15442,
+          "end": 15443,
+          "symbol": "M:hk.c(I)V",
+          "original": "c",
+          "renamed": "showGuestPlayConfirmation"
         },
         {
           "start": 15555,
@@ -354397,7 +354647,7 @@
       "original": "dl.java",
       "renamed": "ClientNoticeAndMouseSupport.java",
       "inputSha256": "79d4129dd0225fa222fa02cfcdc5fb8b7d7f74c019ad0ba9c172e4f2f3d5fa14",
-      "outputSha256": "976c318356d37ef2264871dc44351ed783698bb4711c8b77e9462a35176a228c",
+      "outputSha256": "fcdcc6e3d4d2c8b5f4eef62c31522ea75b0a11b327947b72d473dd00bfe1cbff",
       "edits": [
         {
           "start": 50,
@@ -354911,11 +355161,25 @@
           "renamed": "SecondaryNodeHashTable"
         },
         {
+          "start": 5659,
+          "end": 5660,
+          "symbol": "M:om.a(I)V",
+          "original": "a",
+          "renamed": "clearNoticeDialogState"
+        },
+        {
           "start": 5720,
           "end": 5722,
           "symbol": "C:om",
           "original": "om",
           "renamed": "SecondaryNodeHashTable"
+        },
+        {
+          "start": 5723,
+          "end": 5724,
+          "symbol": "M:om.a(I)V",
+          "original": "a",
+          "renamed": "clearNoticeDialogState"
         },
         {
           "start": 5815,
@@ -354930,6 +355194,13 @@
           "symbol": "C:om",
           "original": "om",
           "renamed": "SecondaryNodeHashTable"
+        },
+        {
+          "start": 5846,
+          "end": 5847,
+          "symbol": "M:om.a(I)V",
+          "original": "a",
+          "renamed": "clearNoticeDialogState"
         },
         {
           "start": 5922,
@@ -355730,7 +356001,7 @@
       "original": "e.java",
       "renamed": "PasswordValidator.java",
       "inputSha256": "4d1289cea1e1d3248f5df827d90b0f40f572aa4124b825442b2502afd2533aa4",
-      "outputSha256": "428eb3304efd3a711a9484d9ed67cab9d16a0765fb1377d634391d89e2cd005f",
+      "outputSha256": "613e088d71217664e2ff7b0aef24e41ac6e3d65d963443a69262f9f1ea0b902f",
       "edits": [
         {
           "start": 71,
@@ -355934,6 +356205,13 @@
           "symbol": "C:lm",
           "original": "lm",
           "renamed": "DisplayNameSelectionPanel"
+        },
+        {
+          "start": 3093,
+          "end": 3094,
+          "symbol": "M:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z",
+          "original": "a",
+          "renamed": "containsNameOrReverseWithoutUnderscores"
         },
         {
           "start": 3136,
@@ -359051,7 +359329,7 @@
       "original": "eb.java",
       "renamed": "ClientStartupSupport.java",
       "inputSha256": "86123bc7ef8924e71466fe8a4bb0de5898f6134c19e09691f3ec3bbee0e53c9b",
-      "outputSha256": "c0562d2c8428c2fae4350dbeffde30c0592f88097a85ca84958e126c95c4d3a0",
+      "outputSha256": "49240be43ba8e5f73cd6e2249d77a7d7e570ee7d4ea1c46dd3677fa3c44caf09",
       "edits": [
         {
           "start": 50,
@@ -359171,6 +359449,13 @@
           "symbol": "C:wc",
           "original": "wc",
           "renamed": "ClearFluidEditorTool"
+        },
+        {
+          "start": 973,
+          "end": 974,
+          "symbol": "M:wc.b(Z)Z",
+          "original": "b",
+          "renamed": "isStartupReadinessCheckEnabled"
         },
         {
           "start": 997,
@@ -360097,7 +360382,7 @@
       "original": "ee.java",
       "renamed": "NetworkArchiveRequest.java",
       "inputSha256": "74ce0d180bcac21689a002b69394951a2a7e78e5a190928862ecbf79d3e502c5",
-      "outputSha256": "c9a26d84f59c92045e6789543270d01c54b368b711a9cbf433d1afa3530df32b",
+      "outputSha256": "8730775ff9d714a0279a4fd65c870cc8e1e52da114f92c099fe7d4b5c04995d9",
       "edits": [
         {
           "start": 50,
@@ -360224,6 +360509,13 @@
           "symbol": "C:ma",
           "original": "ma",
           "renamed": "DraggableWidgetContainer"
+        },
+        {
+          "start": 1497,
+          "end": 1498,
+          "symbol": "M:ma.o(I)I",
+          "original": "o",
+          "renamed": "getAccountDialogContentWidth"
         },
         {
           "start": 1527,
@@ -370856,7 +371148,7 @@
       "original": "fn.java",
       "renamed": "DelimitedTextRecord.java",
       "inputSha256": "ed1774dffc290700e6d66b61a8d8f1421895d0e13da8bac19213730fcc1f2675",
-      "outputSha256": "ae82b05535a7c280ba992bd156a7f5ff1fade5f7bb35381388aa3148927b4d6e",
+      "outputSha256": "1e3d8b6d248f8001705e455d8fb793172b8313fff98be0d1f07c0a9747e734a1",
       "edits": [
         {
           "start": 69,
@@ -372049,6 +372341,13 @@
           "renamed": "ResizableModalDialog"
         },
         {
+          "start": 10471,
+          "end": 10472,
+          "symbol": "M:wf.q(I)Z",
+          "original": "q",
+          "renamed": "isMineScoreConsistent"
+        },
+        {
           "start": 10490,
           "end": 10492,
           "symbol": "C:qa",
@@ -372523,7 +372822,7 @@
       "original": "g.java",
       "renamed": "ArchiveIndex.java",
       "inputSha256": "e6db1ca78d87be66e0452e2b4cbe0985ee9be41c1de87905c89774045ac7d035",
-      "outputSha256": "4a3dfebf470925fb8fcb10a9ea04e3352b00e4a7003e9819808690faea01fac3",
+      "outputSha256": "f3eab74f02136a183ccb5cd31c401711e553a971bd81448fd20268c6edd8116e",
       "edits": [
         {
           "start": 50,
@@ -372762,6 +373061,13 @@
           "symbol": "C:vd",
           "original": "vd",
           "renamed": "CrossfadingMidiPcmStream"
+        },
+        {
+          "start": 3403,
+          "end": 3404,
+          "symbol": "M:vd.a(IILmj;)V",
+          "original": "a",
+          "renamed": "writeRankingQueryPacket"
         },
         {
           "start": 3447,
@@ -386006,7 +386312,7 @@
       "original": "hk.java",
       "renamed": "WeightedLruCache.java",
       "inputSha256": "fe1d9eaec0934eaffde3043100efd6e47992733879efe3027837705d959d1705",
-      "outputSha256": "ffeb7471c501af220b48cec80b03003538adf188d78d195ae0ce6ba059cbd7bb",
+      "outputSha256": "02c8c7c2f675e50991cc1c76c1782f8399a7628ca4484a572a9adf3c53bd6b05",
       "edits": [
         {
           "start": 50,
@@ -386856,6 +387162,13 @@
           "renamed": "evictCacheEntry"
         },
         {
+          "start": 5465,
+          "end": 5466,
+          "symbol": "M:hk.c(I)V",
+          "original": "c",
+          "renamed": "showGuestPlayConfirmation"
+        },
+        {
           "start": 5520,
           "end": 5522,
           "symbol": "C:de",
@@ -386959,7 +387272,7 @@
       "original": "hl.java",
       "renamed": "PlaceBouldersEditorTool.java",
       "inputSha256": "9c25897cdce101bf465067ff67699e14e6fca5b6a858a8ae11353983d73d4e4f",
-      "outputSha256": "a75c88ae3276385d9011fb3ef0f3619d04da54cafa37b846bb6efd4137d70820",
+      "outputSha256": "011b91c09700fcfa715b098b11b1e9ce867b49c7a8f42b9b1799c3b0ec75c28d",
       "edits": [
         {
           "start": 50,
@@ -387128,6 +387441,13 @@
           "symbol": "C:wc",
           "original": "wc",
           "renamed": "ClearFluidEditorTool"
+        },
+        {
+          "start": 1914,
+          "end": 1915,
+          "symbol": "M:wc.b(Z)Z",
+          "original": "b",
+          "renamed": "isStartupReadinessCheckEnabled"
         },
         {
           "start": 2012,
@@ -389038,7 +389358,7 @@
       "original": "id.java",
       "renamed": "ChatHistoryEntry.java",
       "inputSha256": "b2260a57aef4f9d8404d439363d34401d4eebf5023f732d6e58342a0c019c9a5",
-      "outputSha256": "dbb4bb77890a61872e9f2b394f5b98e56569c9a04f223d424b7619096446cf31",
+      "outputSha256": "7450f0d643631bd50d7b6b48f4662a0e8d3ad04688956ed72d83078afdfeb514",
       "edits": [
         {
           "start": 50,
@@ -389130,6 +389450,13 @@
           "symbol": "M:lj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldb;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 1857,
+          "end": 1858,
+          "symbol": "M:id.a(I)I",
+          "original": "a",
+          "renamed": "getChatRetentionCategory"
         },
         {
           "start": 2110,
@@ -391991,7 +392318,7 @@
       "original": "ik.java",
       "renamed": "AccountRegistrationPanel.java",
       "inputSha256": "0c59cc677e7fc0143dea16458492f7808f3196c3ad54757ded3db61ac2566a6b",
-      "outputSha256": "ec81c6996694f711b27daa3f9fa99a1f9ec0186e7fed33f5ee9f167a7b98259e",
+      "outputSha256": "84b93b5973dd34684e611dfb4b42a16c0d1821e65d59c82dd50f4f894f5066ec",
       "edits": [
         {
           "start": 50,
@@ -392349,6 +392676,13 @@
           "symbol": "C:hk",
           "original": "hk",
           "renamed": "WeightedLruCache"
+        },
+        {
+          "start": 4829,
+          "end": 4830,
+          "symbol": "M:hk.c(I)V",
+          "original": "c",
+          "renamed": "showGuestPlayConfirmation"
         },
         {
           "start": 4932,
@@ -400918,7 +401252,7 @@
       "original": "je.java",
       "renamed": "MineTile.java",
       "inputSha256": "73d917dbe9fdea92ae8c931dc0b37e87022e39e09b411b24c550d804a06fb6cb",
-      "outputSha256": "c1b1a10f45cfd1ef97fdeaacbc138db34a3cd0bc3c1d101f6a2291e180eae2cd",
+      "outputSha256": "b6f50e3bf0bdbc40b1036d6c139b9ce3925d579bb67bb6680d119c3b0bb49d86",
       "edits": [
         {
           "start": 50,
@@ -401339,6 +401673,13 @@
           "symbol": "C:je",
           "original": "je",
           "renamed": "MineTile"
+        },
+        {
+          "start": 11875,
+          "end": 11876,
+          "symbol": "M:je.a(I)V",
+          "original": "a",
+          "renamed": "spawnTileEffectInMineSection"
         },
         {
           "start": 12102,
@@ -405653,11 +405994,25 @@
           "renamed": "MineTile"
         },
         {
+          "start": 78182,
+          "end": 78183,
+          "symbol": "M:je.a(I)V",
+          "original": "a",
+          "renamed": "spawnTileEffectInMineSection"
+        },
+        {
           "start": 78245,
           "end": 78247,
           "symbol": "C:je",
           "original": "je",
           "renamed": "MineTile"
+        },
+        {
+          "start": 78248,
+          "end": 78249,
+          "symbol": "M:je.a(I)V",
+          "original": "a",
+          "renamed": "spawnTileEffectInMineSection"
         },
         {
           "start": 78321,
@@ -414460,7 +414815,7 @@
       "original": "kh.java",
       "renamed": "MouseInputHandler.java",
       "inputSha256": "5947ed9495854681f07926cb513466ecd742a28612378d0e3c6679658bb97b0a",
-      "outputSha256": "e71cccdba13566dc5d43ad72a6291be3b061bceafcafdbd41871077490bacefd",
+      "outputSha256": "4cff6ac37ddfa714666475b346fc273cda119b74fa3ec27aec4456eae3409aa1",
       "edits": [
         {
           "start": 50,
@@ -414939,6 +415294,13 @@
           "renamed": "GamePacketInput"
         },
         {
+          "start": 8206,
+          "end": 8207,
+          "symbol": "M:id.a(I)I",
+          "original": "a",
+          "renamed": "getChatRetentionCategory"
+        },
+        {
           "start": 8228,
           "end": 8229,
           "symbol": "C:c",
@@ -414951,6 +415313,13 @@
           "symbol": "C:c",
           "original": "c",
           "renamed": "MineResultsProcessor"
+        },
+        {
+          "start": 8332,
+          "end": 8333,
+          "symbol": "M:id.a(I)I",
+          "original": "a",
+          "renamed": "getChatRetentionCategory"
         },
         {
           "start": 8350,
@@ -414986,6 +415355,13 @@
           "symbol": "C:im",
           "original": "im",
           "renamed": "GamePacketInput"
+        },
+        {
+          "start": 8640,
+          "end": 8641,
+          "symbol": "M:id.a(I)I",
+          "original": "a",
+          "renamed": "getChatRetentionCategory"
         },
         {
           "start": 8665,
@@ -462297,7 +462673,7 @@
       "original": "lm.java",
       "renamed": "DisplayNameSelectionPanel.java",
       "inputSha256": "4c35110f5f65f05a933b433fdf9e8359884e45a13146f21a2d982eb8cdf526d7",
-      "outputSha256": "48ebbdee73aebc565e2166c8f79fd79521a52c6fc549173b4fb6c26cb7e58f8c",
+      "outputSha256": "d249208b60152c273c821c0087c87f24dd3e3f4781a0cf127c8f8e549dc21991",
       "edits": [
         {
           "start": 50,
@@ -462368,6 +462744,13 @@
           "symbol": "C:gh",
           "original": "gh",
           "renamed": "DialogTransitionStage"
+        },
+        {
+          "start": 297,
+          "end": 298,
+          "symbol": "M:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z",
+          "original": "a",
+          "renamed": "containsNameOrReverseWithoutUnderscores"
         },
         {
           "start": 828,
@@ -462536,6 +462919,13 @@
           "symbol": "C:lm",
           "original": "lm",
           "renamed": "DisplayNameSelectionPanel"
+        },
+        {
+          "start": 2392,
+          "end": 2393,
+          "symbol": "M:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z",
+          "original": "a",
+          "renamed": "containsNameOrReverseWithoutUnderscores"
         },
         {
           "start": 2469,
@@ -463509,6 +463899,13 @@
           "symbol": "M:lj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldb;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 15585,
+          "end": 15586,
+          "symbol": "M:lm.a(II)V",
+          "original": "a",
+          "renamed": "updateMineHotspotTooltip"
         },
         {
           "start": 15840,
@@ -466969,7 +467366,7 @@
       "original": "ma.java",
       "renamed": "DraggableWidgetContainer.java",
       "inputSha256": "9b4b8f7ef7599ce2e370e2ce9125ac72d6062fdfde6e44a651ee12c09c2a175a",
-      "outputSha256": "8f30aee747d15afbdc9a3af0b0311a72bb08e1e66055bce8c9cea0d46422f521",
+      "outputSha256": "1591da508777f86a74390630e0dc6459462bf81cf89b36d34a65c17cd050d7a9",
       "edits": [
         {
           "start": 71,
@@ -467257,6 +467654,13 @@
           "symbol": "M:lj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldb;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 4263,
+          "end": 4264,
+          "symbol": "M:ma.o(I)I",
+          "original": "o",
+          "renamed": "getAccountDialogContentWidth"
         },
         {
           "start": 4358,
@@ -482962,7 +483366,7 @@
       "original": "nm.java",
       "renamed": "DiskCacheWorker.java",
       "inputSha256": "93b3fd273f1750b6145c0794cc03eecc74d1a8f42461e28041faafb106447f11",
-      "outputSha256": "b022e829134de9e41a4c34fa74bc0440321c4207e04394a82654c53b17132683",
+      "outputSha256": "f1f68a13232b89ebc60b26169b63fb570ffd929f1c2d86c9178467ca49f8fa14",
       "edits": [
         {
           "start": 50,
@@ -482977,6 +483381,13 @@
           "symbol": "C:wa",
           "original": "wa",
           "renamed": "SecondaryNodeQueue"
+        },
+        {
+          "start": 335,
+          "end": 336,
+          "symbol": "M:nm.a(I)V",
+          "original": "a",
+          "renamed": "postContinueAsGuestAction"
         },
         {
           "start": 392,
@@ -483215,6 +483626,13 @@
           "symbol": "C:nm",
           "original": "nm",
           "renamed": "DiskCacheWorker"
+        },
+        {
+          "start": 6997,
+          "end": 6998,
+          "symbol": "M:nm.a(I)V",
+          "original": "a",
+          "renamed": "postContinueAsGuestAction"
         },
         {
           "start": 7031,
@@ -484387,7 +484805,7 @@
       "original": "ob.java",
       "renamed": "NetworkGameClient.java",
       "inputSha256": "566b695c9f332eb03ffc659f0633ac9fea2452115d0d70359625c0bf23f04015",
-      "outputSha256": "319d03f9dde060dbd4b6170c894894f22ffccccf9adb9f59e5b2e1282b568646",
+      "outputSha256": "a23fc47529822ea024410897833fa8236187df058f62b47bd232e8095c1fc8ea",
       "edits": [
         {
           "start": 53,
@@ -485074,6 +485492,13 @@
           "symbol": "C:oj",
           "original": "oj",
           "renamed": "AlphaWidgetContainer"
+        },
+        {
+          "start": 3852,
+          "end": 3853,
+          "symbol": "M:oj.c(B)V",
+          "original": "c",
+          "renamed": "checkIdleLogoutDialogGuard"
         },
         {
           "start": 3879,
@@ -488420,6 +488845,13 @@
           "symbol": "C:ri",
           "original": "ri",
           "renamed": "SoundCache"
+        },
+        {
+          "start": 23674,
+          "end": 23675,
+          "symbol": "M:ri.a(Z)V",
+          "original": "a",
+          "renamed": "handleSessionFlagResetPacket"
         },
         {
           "start": 23785,
@@ -493972,7 +494404,7 @@
       "original": "oj.java",
       "renamed": "AlphaWidgetContainer.java",
       "inputSha256": "ed53b2704ae1b2ece22150a87cf0a588863907e417dbb8c65789c8ec713fe0de",
-      "outputSha256": "bd1452154fe8fb07a409bf615647edab4caae1adf285d88da35ac56d3641e5a7",
+      "outputSha256": "79ab44369082a6a1bc959409bd2cd3c136adeb1fbf46d8e211559d6789b3d678",
       "edits": [
         {
           "start": 50,
@@ -494330,6 +494762,13 @@
           "symbol": "M:lj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldb;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 4810,
+          "end": 4811,
+          "symbol": "M:oj.c(B)V",
+          "original": "c",
+          "renamed": "checkIdleLogoutDialogGuard"
         },
         {
           "start": 4866,
@@ -495081,7 +495520,7 @@
       "original": "om.java",
       "renamed": "SecondaryNodeHashTable.java",
       "inputSha256": "8381588118d12018785c1aa615eefaa479f85b4cf6526f51c6b7e6956c5c80e7",
-      "outputSha256": "a29ebacb8e36a870e566e53b1bfdbde4674b4cc17b66e4e2addabe148aaa6ca0",
+      "outputSha256": "33ccf3db420d395fe8e8b7cfb5d9c28e87658866664cd85787c9f0140610dfa1",
       "edits": [
         {
           "start": 50,
@@ -495180,6 +495619,13 @@
           "symbol": "M:lj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldb;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 1064,
+          "end": 1065,
+          "symbol": "M:om.a(I)V",
+          "original": "a",
+          "renamed": "clearNoticeDialogState"
         },
         {
           "start": 1088,
@@ -496702,7 +497148,7 @@
       "original": "pb.java",
       "renamed": "SoftwareMesh.java",
       "inputSha256": "a6f33323955f1342395f957e4db5666d5caa94871f0e1e70d6af36d05fea8779",
-      "outputSha256": "d7063c96bc7063ebd96859026831b2d3e318cbd5ff9c4c5922b895ab226bcd35",
+      "outputSha256": "4ebf72f25352ff45f634815df526979da88d7da190386a101f4d46a7beaf2d18",
       "edits": [
         {
           "start": 50,
@@ -496773,6 +497219,13 @@
           "symbol": "C:oh",
           "original": "oh",
           "renamed": "StrongCacheValueEntry"
+        },
+        {
+          "start": 1319,
+          "end": 1320,
+          "symbol": "M:pb.b(Z)I",
+          "original": "b",
+          "renamed": "getVisibleMineHotspotTooltipIndex"
         },
         {
           "start": 1352,
@@ -507938,7 +508391,7 @@
       "original": "qi.java",
       "renamed": "AccountNameAvailabilityValidator.java",
       "inputSha256": "71aeb6c3ac27e6b922a3cb3bf0597ccd1eeacad6dd67535a426a06dd6144c05a",
-      "outputSha256": "7417c18b96efa0aa6a2b4235055e5de2219904f497c88de3438041afec132981",
+      "outputSha256": "7fb72ed1d81ffc325c814e909e4c5df026b56592bd96ba3449d6c648cad193ff",
       "edits": [
         {
           "start": 50,
@@ -507967,6 +508420,13 @@
           "symbol": "F:qi.field_i:Ljava/lang/String;",
           "original": "field_i",
           "renamed": "checkedName"
+        },
+        {
+          "start": 173,
+          "end": 174,
+          "symbol": "M:qi.f(I)Z",
+          "original": "f",
+          "renamed": "isWaitingForSavedProgress"
         },
         {
           "start": 269,
@@ -517004,7 +517464,7 @@
       "original": "ri.java",
       "renamed": "SoundCache.java",
       "inputSha256": "02dae7bd5903cf7d9785704d7e3c8118432e2d45cfb6ffaad93706da8b288d37",
-      "outputSha256": "094eff4cfec7195744be80daf9a9a343b3cc530c16f42acf4e6c7abe133144bf",
+      "outputSha256": "4b80253cae39ff6ffd9dfe3b5d9341aecae0259768da4e3ae94380206582d5e1",
       "edits": [
         {
           "start": 50,
@@ -517411,6 +517871,13 @@
           "symbol": "M:lj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldb;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 9494,
+          "end": 9495,
+          "symbol": "M:ri.a(Z)V",
+          "original": "a",
+          "renamed": "handleSessionFlagResetPacket"
         },
         {
           "start": 9538,
@@ -524838,7 +525305,7 @@
       "original": "ta.java",
       "renamed": "IntrusiveDeque.java",
       "inputSha256": "29c592f70b7a7e398c2bc55fb67b7341fd3ca38eb8cb9d2fdedfc91447f40da0",
-      "outputSha256": "905500a44b75fb76180bb87b177e26757b09e18f2668445d91fa041b2d2f3d3c",
+      "outputSha256": "3b0e4040fd118e4e9299783e5d5390144e010f858a02384ff103eedc4f07ca05",
       "edits": [
         {
           "start": 69,
@@ -525695,6 +526162,13 @@
           "renamed": "unlink"
         },
         {
+          "start": 5639,
+          "end": 5640,
+          "symbol": "M:ta.f(B)V",
+          "original": "f",
+          "renamed": "postQuitToWebsiteAction"
+        },
+        {
           "start": 5664,
           "end": 5666,
           "symbol": "C:oj",
@@ -525714,6 +526188,13 @@
           "symbol": "C:ta",
           "original": "ta",
           "renamed": "IntrusiveDeque"
+        },
+        {
+          "start": 5718,
+          "end": 5719,
+          "symbol": "M:ta.f(B)V",
+          "original": "f",
+          "renamed": "postQuitToWebsiteAction"
         },
         {
           "start": 5767,
@@ -526591,7 +527072,7 @@
       "original": "td.java",
       "renamed": "NamedRgbSpriteLoader.java",
       "inputSha256": "7daa740ada68a4aa668447ae05efc2d0fa3bcb1a602ff27c85211fe5a59cab7a",
-      "outputSha256": "7856a8b5a0276ad91750b962be38e3a3afdbcd9a719cb8aaab71e67dd7dc444e",
+      "outputSha256": "0a6456fe67037be08f454ddf39fb10ccada0854915740f8e81eb0cf46ec7198f",
       "edits": [
         {
           "start": 50,
@@ -526683,6 +527164,13 @@
           "symbol": "C:lm",
           "original": "lm",
           "renamed": "DisplayNameSelectionPanel"
+        },
+        {
+          "start": 953,
+          "end": 954,
+          "symbol": "M:lm.a(Ljava/lang/String;Ljava/lang/String;I)Z",
+          "original": "a",
+          "renamed": "containsNameOrReverseWithoutUnderscores"
         },
         {
           "start": 1797,
@@ -532748,7 +533236,7 @@
       "original": "ud.java",
       "renamed": "MeshMaterial.java",
       "inputSha256": "40b245b424d67597153d9a5887f55e58ce410adc28bd458eb746cebef456545e",
-      "outputSha256": "ce69aa67a7a9742381dce4512c913569697a652ae9250920593795e0a409ea53",
+      "outputSha256": "1e402ae7f92bd063e77a984aa665040a3cab113db72ad09791c4ecb8b9247c57",
       "edits": [
         {
           "start": 50,
@@ -532763,6 +533251,13 @@
           "symbol": "M:ud.a(I)V",
           "original": "a",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 362,
+          "end": 363,
+          "symbol": "M:ud.a(Lac;III)V",
+          "original": "a",
+          "renamed": "configureAccountDialogFrame"
         },
         {
           "start": 364,
@@ -537843,7 +538338,7 @@
       "original": "vc.java",
       "renamed": "MusicPatch.java",
       "inputSha256": "97ec715ae9054e2c5f0760b6f49e1798cce71edbf03689ffb12521ba3db3e8a1",
-      "outputSha256": "74188b71aa408f6e144bb814d8bbd11916ab5ac5456d4033e81eec70b58137b1",
+      "outputSha256": "0a051f0ed220c8ff7b4490e0ad269dd11d3f688d1e3967fabb5ba3e9e4788474",
       "edits": [
         {
           "start": 50,
@@ -537886,6 +538381,13 @@
           "symbol": "C:ea",
           "original": "ea",
           "renamed": "Sprite"
+        },
+        {
+          "start": 357,
+          "end": 358,
+          "symbol": "M:vc.a(Z)Z",
+          "original": "a",
+          "renamed": "canLeaveCurrentMineMenuPage"
         },
         {
           "start": 493,
@@ -538656,7 +539158,7 @@
       "original": "vd.java",
       "renamed": "CrossfadingMidiPcmStream.java",
       "inputSha256": "afe935a841209c9484a615d76f367b1b5cfa63f74026eceddfece96165780da4",
-      "outputSha256": "d6e2593a3b11b635db38ef1d23d6dd619e3589dfe807b879d565720c896768cb",
+      "outputSha256": "85aa605bc4501eb6b12e55f73770c18c381407d685f4a1b4facce2cccfa2b0d1",
       "edits": [
         {
           "start": 50,
@@ -538909,6 +539411,13 @@
           "symbol": "C:vd",
           "original": "vd",
           "renamed": "CrossfadingMidiPcmStream"
+        },
+        {
+          "start": 4892,
+          "end": 4893,
+          "symbol": "M:vd.a(IILmj;)V",
+          "original": "a",
+          "renamed": "writeRankingQueryPacket"
         },
         {
           "start": 4903,
@@ -539308,6 +539817,13 @@
           "symbol": "M:lj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldb;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 15762,
+          "end": 15763,
+          "symbol": "M:vd.a(IILmj;)V",
+          "original": "a",
+          "renamed": "writeRankingQueryPacket"
         },
         {
           "start": 15788,
@@ -546308,7 +546824,7 @@
       "original": "wc.java",
       "renamed": "ClearFluidEditorTool.java",
       "inputSha256": "ec41ff62e196812252b8f7f8618c4b8ae0fc0cfaa334bacd1d92edfdb56ab938",
-      "outputSha256": "3318aee0527e7d74369d7301ef21c79d38d17190dfce12928e1378f4b14a9e61",
+      "outputSha256": "f65dc0a39409d66ce336a2345996d57b79f89bd7508301a672e978d49b4bf8ae",
       "edits": [
         {
           "start": 50,
@@ -546820,6 +547336,20 @@
           "symbol": "C:wc",
           "original": "wc",
           "renamed": "ClearFluidEditorTool"
+        },
+        {
+          "start": 4238,
+          "end": 4239,
+          "symbol": "M:wc.b(Z)Z",
+          "original": "b",
+          "renamed": "isStartupReadinessCheckEnabled"
+        },
+        {
+          "start": 4314,
+          "end": 4315,
+          "symbol": "M:wc.b(Z)Z",
+          "original": "b",
+          "renamed": "isStartupReadinessCheckEnabled"
         },
         {
           "start": 4486,
@@ -547606,7 +548136,7 @@
       "original": "wf.java",
       "renamed": "ResizableModalDialog.java",
       "inputSha256": "0da9701370d6f81239faa589481c6c17f3c4e18deec03f0895c7d63c9efe4b3b",
-      "outputSha256": "b155e5e93e3dc3b27e1086a4fa5bca04bf7ea9b0337b2fd25029170bfbece796",
+      "outputSha256": "c59d5b4d43801c2cc882664171ce62d7a8c788bfd6a798fae281aca2b5f9954a",
       "edits": [
         {
           "start": 53,
@@ -547910,6 +548440,13 @@
           "renamed": "resizeDialog"
         },
         {
+          "start": 5867,
+          "end": 5868,
+          "symbol": "M:wf.q(I)Z",
+          "original": "q",
+          "renamed": "isMineScoreConsistent"
+        },
+        {
           "start": 5958,
           "end": 5960,
           "symbol": "C:vh",
@@ -548034,6 +548571,13 @@
           "symbol": "C:wf",
           "original": "wf",
           "renamed": "ResizableModalDialog"
+        },
+        {
+          "start": 7018,
+          "end": 7019,
+          "symbol": "M:wf.q(I)Z",
+          "original": "q",
+          "renamed": "isMineScoreConsistent"
         },
         {
           "start": 7079,
@@ -550118,10 +550662,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/minerdisturbance"
     },
-    "rulesSha256": "2b245bdbdee07bab88f6f6fb7ed7d25deb6420dc528f6061915aed7cb6df52c1",
+    "rulesSha256": "45c57680c934663e1c32ca1332e5089ecbbd885f825a1139ca58c4fce7cda77f",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "ff6d9362791f2ad19a9e37d017e10388ebbd0b667d416d672c04c59a0a462cbf",
-    "outputTreeSha256": "52e92539c1f3051fd8a8b8d8c1e15b9d7234410f1a9d74da2b9dcd32f6da6315",
+    "outputTreeSha256": "82fa5aa01853e47121c46ef324fa75497c5559c9d2a75b1cd64f64f42b124585",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

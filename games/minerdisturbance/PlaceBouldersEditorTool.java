@@ -60,7 +60,7 @@ final class PlaceBouldersEditorTool implements MineEditorAction {
         if (MineScoreAndPlayerAssets.field_d <= 0) {
           return false;
         }
-        if (!ClearFluidEditorTool.b(false)) {
+        if (!ClearFluidEditorTool.isStartupReadinessCheckEnabled(false)) {
           return true;
         }
         return false;

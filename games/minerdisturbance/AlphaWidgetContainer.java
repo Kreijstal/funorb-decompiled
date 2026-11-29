@@ -118,7 +118,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void c(byte param0) {
+    final static void checkIdleLogoutDialogGuard(byte param0) {
         if (param0 != -62) {
           AlphaWidgetContainer.setAccountDialogAction(-128, 66);
         }

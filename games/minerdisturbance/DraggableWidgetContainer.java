@@ -110,7 +110,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static int o(int param0) {
+    final static int getAccountDialogContentWidth(int param0) {
         if (param0 != -14933) {
           return 50;
         }

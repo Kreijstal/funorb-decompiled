@@ -374,7 +374,7 @@ final class MineTile {
         }
     }
 
-    private final static void a(int param0) {
+    private final static void spawnTileEffectInMineSection(int param0) {
         int var1 = (int)(Math.random() * 27.0) + 2;
         int var2 = (int)(Math.random() * 19.0) + param0 + 2;
         field_I[var1][var2].field_a = false;
@@ -2081,10 +2081,10 @@ final class MineTile {
           ValidatedTextField.field_V) {
           if (field_u > 1) {
             MineTile.spawnCreaturesForDepthBand(var1);
-            MineTile.a(var1);
+            MineTile.spawnTileEffectInMineSection(var1);
           }
           if (field_u > 10) {
-            MineTile.a(var1);
+            MineTile.spawnTileEffectInMineSection(var1);
           }
         }
         if (var0 != 0) {

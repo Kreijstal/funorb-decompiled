@@ -425,12 +425,12 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               if (param2 == this.field_Q) {
                 if (this.field_N) {
-                  IntrusiveDeque.f((byte) 67);
+                  IntrusiveDeque.postQuitToWebsiteAction((byte) 67);
                 } else {
                   if (!this.field_O) {
-                    DiskCacheWorker.a(-6145);
+                    DiskCacheWorker.postContinueAsGuestAction(-6145);
                   } else {
-                    WeightedLruCache.c(-121);
+                    WeightedLruCache.showGuestPlayConfirmation(-121);
                   }
                 }
               }
