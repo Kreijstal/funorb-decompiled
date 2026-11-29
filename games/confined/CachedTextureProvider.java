@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hl implements TextureProvider {
+final class CachedTextureProvider implements TextureProvider {
     static String[] field_h;
     static String field_b;
     private Texture[] field_e;
@@ -56,7 +56,7 @@ final class hl implements TextureProvider {
         var2.readInt((byte) 80);
         var1.unlink(true);
         if (param0 != -251) {
-          hl.clearStaticReferences(-118);
+          CachedTextureProvider.clearStaticReferences(-118);
           return;
         }
     }
@@ -69,12 +69,12 @@ final class hl implements TextureProvider {
         return true;
     }
 
-    final static void b(byte param0) {
+    final static void clearSharedMouseHandler(byte param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
         if (param0 != -58) {
-          hl.a((byte) -7);
+          CachedTextureProvider.a((byte) -7);
         }
         if (null == tf.field_p) {
           return;
@@ -136,7 +136,7 @@ final class hl implements TextureProvider {
         field_b = null;
     }
 
-    hl(ResourceArchive param0, ResourceArchive param1, int param2, int param3) {
+    CachedTextureProvider(ResourceArchive param0, ResourceArchive param1, int param2, int param3) {
         int var7 = 0;
         int[] var5 = null;
         int var6 = 0;

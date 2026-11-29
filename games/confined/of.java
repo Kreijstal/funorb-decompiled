@@ -124,16 +124,16 @@ final class of {
             var17 = var4_ref_rm;
             var17Lifetime2 = var4_ref_rm;
             var4_ref_rm.b(27915);
-            jk.a(var3, 91);
+            jk.updateStartupLogoMeshRotation(var3, 91);
             var5 = var4_ref_rm.field_I + var4_ref_rm.field_O >> 1;
             var6 = var4_ref_rm.field_L + var4_ref_rm.field_e >> 1;
             var7 = var4_ref_rm.field_t + var4_ref_rm.field_s >> 1;
             var8 = qj.field_c[9] >> 2;
             var9 = qj.field_c[10] >> 2;
             var10_int = qj.field_c[11] >> 2;
-            var11 = var9 * gd.field_m[4] + (gd.field_m[3] * var8 + gd.field_m[5] * var10_int) >> 14;
-            var12 = gd.field_m[8] * var10_int + (gd.field_m[6] * var8 + gd.field_m[7] * var9) >> 14;
-            var13 = var10_int * gd.field_m[11] + (gd.field_m[9] * var8 + var9 * gd.field_m[10]) >> 14;
+            var11 = var9 * ProgressMarkerRequest.field_m[4] + (ProgressMarkerRequest.field_m[3] * var8 + ProgressMarkerRequest.field_m[5] * var10_int) >> 14;
+            var12 = ProgressMarkerRequest.field_m[8] * var10_int + (ProgressMarkerRequest.field_m[6] * var8 + ProgressMarkerRequest.field_m[7] * var9) >> 14;
+            var13 = var10_int * ProgressMarkerRequest.field_m[11] + (ProgressMarkerRequest.field_m[9] * var8 + var9 * ProgressMarkerRequest.field_m[10]) >> 14;
             var2[var3] = var7 * var13 + var11 * var5 + var6 * var12 >> 16;
           }
           if (param0) {
@@ -172,11 +172,11 @@ final class of {
             }
             var21[var16] = -2147483648;
             var17Lifetime1 = Confined.field_K[var16];
-            jk.a(var16, -128);
+            jk.updateStartupLogoMeshRotation(var16, -128);
             for (var18 = 0; 3 > var18; var18++) {
-              gd.field_m[var18] = gd.field_m[var18] + AccountServiceResult.field_b[var15][var18];
+              ProgressMarkerRequest.field_m[var18] = ProgressMarkerRequest.field_m[var18] + AccountServiceResult.field_b[var15][var18];
             }
-            MouseWheelInput.a(qj.field_c, 109, false, gd.field_m, false, true, var17Lifetime1);
+            MouseWheelInput.a(qj.field_c, 109, false, ProgressMarkerRequest.field_m, false, true, var17Lifetime1);
             GrowableIntArray.a(var8Lifetime1, 126, var14, var12Lifetime1, var9Lifetime1, var17Lifetime1, var7Lifetime1, var13Lifetime1);
           }
           return;

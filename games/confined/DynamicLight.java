@@ -90,7 +90,7 @@ final class DynamicLight extends IntrusiveNode {
             if (lk.field_d == ValidationStatusWidget.field_ab &&
               ProgressDialog.a(1, (byte) 8)) {
               var6_intLifetime1 = e.field_c.readUnsignedByte(32);
-              ag.field_e = null;
+              WeightedObjectCache.field_e = null;
               e.field_c.position = 0;
               Confined.field_F = var6_intLifetime1;
               if (var6_intLifetime1 != 0 &&
@@ -176,11 +176,11 @@ final class DynamicLight extends IntrusiveNode {
               if (sg.field_x > 0) {
                 d.field_d = true;
               }
-              CursorNodeHashTable.field_a.setCipherSeed(ha.field_c, -55);
+              CursorNodeHashTable.field_a.setCipherSeed(HighscoreGroup.field_c, -55);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
-                ha.field_c[var8Lifetime1] = ha.field_c[var8Lifetime1] + 50;
+                HighscoreGroup.field_c[var8Lifetime1] = HighscoreGroup.field_c[var8Lifetime1] + 50;
               }
-              e.field_c.setCipherSeed(ha.field_c, -121);
+              e.field_c.setCipherSeed(HighscoreGroup.field_c, -121);
               stackIn_76_0 = Confined.field_F;
               return stackIn_76_0;
             }

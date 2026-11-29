@@ -28,7 +28,7 @@ final class ac {
         ValidationStatusWidget.field_X = 0;
     }
 
-    final static void a(java.awt.Canvas param0, byte param1) {
+    final static void attachCanvasInputListeners(java.awt.Canvas param0, byte param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;

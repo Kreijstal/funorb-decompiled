@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gd extends IntrusiveNode {
+final class ProgressMarkerRequest extends IntrusiveNode {
     static int[] field_m;
     int field_s;
     static BufferedRandomAccessFile field_q;
@@ -25,7 +25,7 @@ final class gd extends IntrusiveNode {
           var3.message = param1;
           var3.statusCode = param2;
           if (param0 != 4) {
-            gd.a((byte) 14);
+            ProgressMarkerRequest.a((byte) 14);
           }
           stackIn_3_0 = var3;
           return stackIn_3_0;
@@ -52,7 +52,7 @@ final class gd extends IntrusiveNode {
           return;
         }
         TunnelEntity var2 = (TunnelEntity) null;
-        gd.a(21, 49, (PcmSample) null, (TunnelEntity) null);
+        ProgressMarkerRequest.a(21, 49, (PcmSample) null, (TunnelEntity) null);
         field_r = null;
         field_q = null;
         field_m = null;
@@ -68,7 +68,7 @@ final class gd extends IntrusiveNode {
         }
     }
 
-    gd() {
+    ProgressMarkerRequest() {
         this.field_o = false;
     }
 

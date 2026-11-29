@@ -406,7 +406,7 @@ class EditableTextField extends InteractiveWidget {
         }
         if (null != IntrusiveNodeHashTableIterator.field_f) {
           if (!IntrusiveNodeHashTableIterator.field_f.ensureIndexLoaded(0)) {
-            return hc.field_s;
+            return DelayedServerPacket.field_s;
           }
           return b.field_k;
         }

@@ -24,7 +24,7 @@ final class FullscreenNoticeType {
           if (param3) {
             field_b = (kc) null;
           }
-          stackIn_6_0 = jk.b(255);
+          stackIn_6_0 = jk.buildFirstDecodedRgbSprite(255);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

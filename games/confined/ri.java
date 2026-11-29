@@ -47,7 +47,7 @@ final class ri {
         if (fb.field_b != null) {
           fa.a(fb.field_b, -122);
         }
-        hl.b((byte) -58);
+        CachedTextureProvider.clearSharedMouseHandler((byte) -58);
         BufferedSocket.b((byte) 18);
         vm.h((byte) 37);
         if (param0 <= 101) {

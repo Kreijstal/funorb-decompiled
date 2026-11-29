@@ -76,11 +76,11 @@ final class ij extends IntrusiveNode {
         }
     }
 
-    final static gd a(int param0, int param1) {
+    final static ProgressMarkerRequest a(int param0, int param1) {
         if (param0 >= -34) {
-          return (gd) null;
+          return (ProgressMarkerRequest) null;
         }
-        gd var2 = new gd();
+        ProgressMarkerRequest var2 = new ProgressMarkerRequest();
         DebouncedFieldValidator.field_d.addLast((IntrusiveNode) (var2), (byte) 109);
         BoundedRandomAccessFile.a(115, param1);
         return var2;

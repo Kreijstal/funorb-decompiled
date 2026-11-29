@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class an extends IntrusiveNode {
+final class AchievementUnlockEvent extends IntrusiveNode {
     static String field_m;
     static String field_o;
     static int[] field_n;
@@ -10,7 +10,7 @@ final class an extends IntrusiveNode {
     static int[] field_p;
     static PcmSample field_q;
 
-    final static int a(int param0, int param1) {
+    final static int highestOneBit(int param0, int param1) {
         int var2 = param1 >>> 1;
         var2 = var2 | var2 >>> 1;
         var2 = var2 | var2 >>> 2;
@@ -20,7 +20,7 @@ final class an extends IntrusiveNode {
           var2 = var2 | var2 >>> 16;
           return param1 & ~var2;
         }
-        an.clearStaticReferences(91);
+        AchievementUnlockEvent.clearStaticReferences(91);
         var2 = var2 | var2 >>> 4;
         var2 = var2 | var2 >>> 8;
         var2 = var2 | var2 >>> 16;
@@ -39,7 +39,7 @@ final class an extends IntrusiveNode {
         field_r = null;
     }
 
-    an(int param0) {
+    AchievementUnlockEvent(int param0) {
         this.field_s = param0;
     }
 

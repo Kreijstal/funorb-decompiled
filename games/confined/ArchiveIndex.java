@@ -47,11 +47,11 @@ final class ArchiveIndex {
             var6 = null;
             var7 = null;
             if (ek.field_p.field_t != null) {
-              gd.field_q = new BufferedRandomAccessFile(ek.field_p.field_t, 5200, 0);
+              ProgressMarkerRequest.field_q = new BufferedRandomAccessFile(ek.field_p.field_t, 5200, 0);
               ek.field_p.field_t = null;
-              var6 = new SectorCacheStore(255, gd.field_q, new BufferedRandomAccessFile(ek.field_p.field_v, 12000, 0), 2097152);
+              var6 = new SectorCacheStore(255, ProgressMarkerRequest.field_q, new BufferedRandomAccessFile(ek.field_p.field_v, 12000, 0), 2097152);
             }
-            if (null != gd.field_q) {
+            if (null != ProgressMarkerRequest.field_q) {
               if (CursorNodeHashTable.field_e == null) {
                 CursorNodeHashTable.field_e = new BufferedRandomAccessFile[ek.field_p.field_d.length];
               }
@@ -59,7 +59,7 @@ final class ArchiveIndex {
                 CursorNodeHashTable.field_e[param0] = new BufferedRandomAccessFile(ek.field_p.field_d[param0], 12000, 0);
                 ek.field_p.field_d[param0] = null;
               }
-              var7 = new SectorCacheStore(param0, gd.field_q, CursorNodeHashTable.field_e[param0], 2097152);
+              var7 = new SectorCacheStore(param0, ProgressMarkerRequest.field_q, CursorNodeHashTable.field_e[param0], 2097152);
             }
             var8 = ProgressMessageDialog.field_vb.getOrCreateArchiveSource((SectorCacheStore) (var6), (byte) -60, param1, param0, (SectorCacheStore) (var7));
             if (param5) {

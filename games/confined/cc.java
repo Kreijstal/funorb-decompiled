@@ -62,7 +62,7 @@ final class cc extends IntrusiveNode {
                 PowerUpPickup.a(eh.field_R, AccountNameAvailabilityValidator.field_h, var6_intLifetime1, PlayerShip.field_gb, (byte) 74, ll.field_d);
               }
             }
-            wa.a(var5, (byte) 117);
+            ArchiveLoadStep.a(var5, (byte) 117);
             var6 = new String[2][var5];
             var19 = new int[2][4 * var5];
             var8 = mc.field_c;
@@ -71,7 +71,7 @@ final class cc extends IntrusiveNode {
             while (var9 < var8) {
               var11 = ContentTransitionDialog.field_rb[var9];
               var6[0][var10] = em.field_f[var11];
-              var19[0][4 * var10] = an.field_n[var11];
+              var19[0][4 * var10] = AchievementUnlockEvent.field_n[var11];
               var19[0][4 * var10 + 1] = SingleChildWidgetContainer.field_I[var11];
               var19[0][4 * var10 + 2] = em.field_b[var11];
               var19[0][4 * var10 + 3] = oc.field_m[var11];
@@ -89,7 +89,7 @@ final class cc extends IntrusiveNode {
             while (var9Lifetime1 < var8) {
               var11Lifetime1 = ContentTransitionDialog.field_rb[var5 + var9Lifetime1];
               var6[1][var14] = em.field_f[var11Lifetime1];
-              var19[1][4 * var14] = an.field_n[var11Lifetime1];
+              var19[1][4 * var14] = AchievementUnlockEvent.field_n[var11Lifetime1];
               var19[1][var14 * 4 + 1] = SingleChildWidgetContainer.field_I[var11Lifetime1];
               var19[1][2 + 4 * var14] = em.field_b[var11Lifetime1];
               var19[1][4 * var14 + 3] = oc.field_m[var11Lifetime1];
@@ -113,7 +113,7 @@ final class cc extends IntrusiveNode {
         }
     }
 
-    final static ResourceArchive a(int param0, int param1) {
+    final static ResourceArchive openCachedArchiveById(int param0, int param1) {
         if (param1 != -14245) {
           field_p = (String) null;
         }
@@ -136,12 +136,12 @@ final class cc extends IntrusiveNode {
 
     public static void b(boolean param0) {
         if (!param0) {
-          cc.a(-115, 67);
+          cc.openCachedArchiveById(-115, 67);
         }
         field_p = null;
     }
 
-    final static int a(boolean param0, CharSequence param1) {
+    final static int parseDecimalInt(boolean param0, CharSequence param1) {
         RuntimeException var2 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;

@@ -80,9 +80,9 @@ final class vm extends HomingProjectile {
             if (null != oc.field_l) {
               oc.field_l.shutdown((byte) -104);
             }
-            if (null != gd.field_q) {
+            if (null != ProgressMarkerRequest.field_q) {
               try {
-                gd.field_q.close(-102);
+                ProgressMarkerRequest.field_q.close(-102);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
@@ -210,11 +210,11 @@ final class vm extends HomingProjectile {
         AccountRequestState.field_h = var8.readUnsignedByte(32);
         ArchiveRequest.field_x = var8.readLong((byte) -68);
         if (cc.field_m == 2) {
-          ha.field_e = var8.readUnsignedShort((byte) 25);
+          HighscoreGroup.field_e = var8.readUnsignedShort((byte) 25);
           qd.field_d = var8.readUnsignedMedium(-112);
         } else {
           qd.field_d = 0;
-          ha.field_e = 0;
+          HighscoreGroup.field_e = 0;
         }
         stackIn_9_0 = (param0 != var8.readUnsignedByte(32)) ? 0 : 1;
         var4 = stackIn_9_0;

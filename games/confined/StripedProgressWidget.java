@@ -49,7 +49,7 @@ final class StripedProgressWidget extends UiWidget {
         if (ArchiveIndex.field_c < 2) {
           return 0;
         }
-        if (hc.field_m == 0) {
+        if (DelayedServerPacket.field_m == 0) {
           if (!wc.field_Wb.ensureIndexLoaded(0)) {
             return 20;
           }

@@ -3,7 +3,7 @@
  */
 final class jk {
     static MeshData[] field_c;
-    private ag field_d;
+    private WeightedObjectCache field_d;
     private ResourceArchive field_a;
     private ResourceArchive field_b;
 
@@ -24,7 +24,7 @@ final class jk {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void updateStartupLogoMeshRotation(int param0, int param1) {
         int var2;
         int var3;
         int var4;
@@ -92,7 +92,7 @@ final class jk {
             var5 = 1;
             var6 = 1;
           }
-          gd.field_m = UiWidget.a(var3 * var5, (byte) 122, var3 * var6);
+          ProgressMarkerRequest.field_m = UiWidget.a(var3 * var5, (byte) 122, var3 * var6);
           return;
         }
         if (var4 < 105) {
@@ -145,7 +145,7 @@ final class jk {
             var5Lifetime1 = 1;
             var6Lifetime1 = 1;
           }
-          gd.field_m = UiWidget.a(var3 * var5Lifetime1, (byte) 122, var3 * var6Lifetime1);
+          ProgressMarkerRequest.field_m = UiWidget.a(var3 * var5Lifetime1, (byte) 122, var3 * var6Lifetime1);
           return;
         }
         if (var4 >= 120) {
@@ -197,7 +197,7 @@ final class jk {
             var5Lifetime2 = 1;
             var6Lifetime2 = 1;
           }
-          gd.field_m = UiWidget.a(var3 * var5Lifetime2, (byte) 122, var3 * var6Lifetime2);
+          ProgressMarkerRequest.field_m = UiWidget.a(var3 * var5Lifetime2, (byte) 122, var3 * var6Lifetime2);
           return;
         }
         var4 = -var4 + 120;
@@ -250,13 +250,13 @@ final class jk {
           var5Lifetime3 = 1;
           var6Lifetime3 = 1;
         }
-        gd.field_m = UiWidget.a(var3Lifetime1 * var5Lifetime3, (byte) 122, var3Lifetime1 * var6Lifetime3);
+        ProgressMarkerRequest.field_m = UiWidget.a(var3Lifetime1 * var5Lifetime3, (byte) 122, var3Lifetime1 * var6Lifetime3);
         return;
     }
 
     final lb b(int param0, int param1) {
         byte[] var4 = null;
-        lb var3 = (lb) (this.field_d.a(param0 ^ param0, (long)param1));
+        lb var3 = (lb) (this.field_d.get(param0 ^ param0, (long)param1));
         if (var3 != null) {
           return var3;
         }
@@ -272,7 +272,7 @@ final class jk {
         if (param1 >= 32768) {
           var3.f(0);
         }
-        this.field_d.a((byte) -2, (long)param1, var3);
+        this.field_d.put((byte) -2, (long)param1, var3);
         return var3;
     }
 
@@ -287,7 +287,7 @@ final class jk {
         GrowableIntArray.a(-106, true, true);
     }
 
-    final static int a(byte param0, int param1) {
+    final static int alignLengthToEightBytes(byte param0, int param1) {
         int var2 = 0;
         int var4 = -29 / ((param0 - 87) / 36);
         if ((param1 & 7) != 0) {
@@ -297,7 +297,7 @@ final class jk {
         return var3;
     }
 
-    final static RgbSprite b(int param0) {
+    final static RgbSprite buildFirstDecodedRgbSprite(int param0) {
         int var4_int = 0;
         RgbSprite var4 = null;
         int var5 = Confined.field_J ? 1 : 0;
@@ -305,7 +305,7 @@ final class jk {
         byte[] var2 = rj.field_f[0];
         int[] var3 = new int[var1];
         for (var4_int = 0; var1 > var4_int; var4_int++) {
-          var3[var4_int] = an.field_p[EmailValidationError.bitwiseAnd(255, (int) var2[var4_int])];
+          var3[var4_int] = AchievementUnlockEvent.field_p[EmailValidationError.bitwiseAnd(255, (int) var2[var4_int])];
         }
         if (param0 == 255) {
           var4 = new RgbSprite(kb.field_a, em.field_e, DualLinkNode.field_p[0], ij.field_r[0], InteractiveWidget.field_I[0], TextLineMetrics.field_f[0], var3);

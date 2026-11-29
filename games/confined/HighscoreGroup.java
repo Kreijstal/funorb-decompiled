@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ha {
+final class HighscoreGroup {
     String field_g;
     String field_b;
     static int field_e;
@@ -20,13 +20,13 @@ final class ha {
           return;
         }
         String var2 = (String) null;
-        ha.a((String) null, (byte) -33);
+        HighscoreGroup.readLocalizedMenuTextBytes((String) null, (byte) -33);
         field_d = null;
         field_c = null;
         field_f = null;
     }
 
-    final static byte[] a(String param0, byte param1) {
+    final static byte[] readLocalizedMenuTextBytes(String param0, byte param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

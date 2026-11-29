@@ -120,7 +120,7 @@ final class MenuSelectionInput {
           }
           if (Confined.field_I != 0) {
             if (this.field_g <= 0) {
-              this.field_g = gd.field_u;
+              this.field_g = ProgressMarkerRequest.field_u;
               this.field_c = this.field_a;
             }
             this.field_g = this.field_g - 1;
@@ -217,7 +217,7 @@ final class MenuSelectionInput {
             return;
           }
           if (this.field_g <= 0) {
-            this.field_g = gd.field_u;
+            this.field_g = ProgressMarkerRequest.field_u;
             this.field_c = this.field_a;
           }
           this.field_g = this.field_g - 1;

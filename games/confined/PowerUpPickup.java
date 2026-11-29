@@ -9,7 +9,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
     static rf field_S;
     private boolean field_U;
     private int field_R;
-    static hl field_W;
+    static CachedTextureProvider field_W;
     private boolean field_Q;
 
     PowerUpPickup(GameSession param0, rd param1) {
@@ -101,7 +101,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
             if (2 == ArchiveIndex.field_k) {
               gk.field_u = new BufferedSocket((java.net.Socket) (ol.field_a.result), ek.field_p);
               var2 = new PacketBuffer(13);
-              StageDirector.writeConnectionHandshakeHeader(AgeValidator.field_k, var2, hc.field_n, (byte) 40, ViewportSizingController.field_c);
+              StageDirector.writeConnectionHandshakeHeader(AgeValidator.field_k, var2, DelayedServerPacket.field_n, (byte) 40, ViewportSizingController.field_c);
               var2.writeByte(93, 15);
               var2.writeInt(-103, RegistrationAgreementPane.field_L);
               gk.field_u.queueWrite(13, false, var2.payload, 0);
@@ -226,14 +226,14 @@ final class PowerUpPickup extends MovingTunnelEntity {
         field_S = null;
         field_W = null;
         if (param0) {
-          field_W = (hl) null;
+          field_W = (CachedTextureProvider) null;
         }
     }
 
     final static void a(int param0, int param1, int param2, int param3, byte param4, int param5) {
         FullscreenNoticeType.field_a[mc.field_c] = param2;
         ContentTransitionDialog.field_rb[mc.field_c] = mc.field_c;
-        an.field_n[mc.field_c] = param3;
+        AchievementUnlockEvent.field_n[mc.field_c] = param3;
         if (cg.field_f > param3) {
           ResourceArchive.field_f = param3;
         }
@@ -498,7 +498,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                             this.field_A.field_J.field_e = 3 + this.field_A.field_J.field_o;
                                             this.field_A.field_J.field_m = this.field_A.field_J.field_o + 3;
                                             if (this.field_A.field_J.field_m <= 24) {
-                                              hc.field_u = b.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_A.field_J.field_m)}, ModalDialog.field_X, 1177);
+                                              DelayedServerPacket.field_u = b.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_A.field_J.field_m)}, ModalDialog.field_X, 1177);
                                               KeyboardInput.field_f = 0;
                                             }
                                           } else {
@@ -597,7 +597,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
             }
           }
           if (this.field_z) {
-            gd.a(48, 70, GameCanvas.field_d, (TunnelEntity) (this));
+            ProgressMarkerRequest.a(48, 70, GameCanvas.field_d, (TunnelEntity) (this));
             if (!this.field_U) {
               this.field_A.addScore((byte) 50, 200);
             }

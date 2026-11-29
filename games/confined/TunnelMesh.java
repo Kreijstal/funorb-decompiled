@@ -160,7 +160,7 @@ final class TunnelMesh {
           for (var2_int = 0; param1.length() > var2_int; var2_int++) {
             var3 = param1.charAt(var2_int);
             if (!ih.a(param0, (char) var3) &&
-              !hc.isAsciiDigit((char) var3, -58)) {
+              !DelayedServerPacket.isAsciiDigit((char) var3, -58)) {
               return true;
             }
           }
@@ -245,11 +245,11 @@ final class TunnelMesh {
             TextLineMetrics.field_f[var4Lifetime3] = var17.readUnsignedShort((byte) 25);
           }
           var17.position = 3 - (3 * var3 - (-(8 * wc.field_hc) + param1.length) + 7);
-          an.field_p = new int[var3];
+          AchievementUnlockEvent.field_p = new int[var3];
           for (var4Lifetime4 = 1; var3 > var4Lifetime4; var4Lifetime4++) {
-            an.field_p[var4Lifetime4] = var17.readUnsignedMedium(-48);
-            if (an.field_p[var4Lifetime4] == 0) {
-              an.field_p[var4Lifetime4] = 1;
+            AchievementUnlockEvent.field_p[var4Lifetime4] = var17.readUnsignedMedium(-48);
+            if (AchievementUnlockEvent.field_p[var4Lifetime4] == 0) {
+              AchievementUnlockEvent.field_p[var4Lifetime4] = 1;
             }
           }
           var17.position = 0;
@@ -732,7 +732,7 @@ final class TunnelMesh {
         try {
           var3_int = param1.field_o;
           int var4 = 105 / ((-46 - param0) / 53);
-          this.setTunnelTransitionShape(DequeCursor.field_a[var3_int], 2, WingPod.field_V[var3_int], ag.field_g[var3_int], ej.field_a[var3_int]);
+          this.setTunnelTransitionShape(DequeCursor.field_a[var3_int], 2, WingPod.field_V[var3_int], WeightedObjectCache.field_g[var3_int], ej.field_a[var3_int]);
           var5 = this.field_h;
           var7 = this.field_w[2] * Math.sin(this.field_d[2]);
           var9 = this.field_w[3] * Math.sin(this.field_d[3]);
@@ -743,8 +743,8 @@ final class TunnelMesh {
           this.field_c = this.field_c + (var7 * var13 + var15 * var9);
           this.field_h = this.field_h + var11;
           for (var17 = 0; var17 < 5; var17++) {
-            this.field_w[var17] = ag.field_a[10 * var3_int + 2 * var17];
-            this.field_F[var17] = ag.field_a[1 + (2 * var17 + 10 * var3_int)];
+            this.field_w[var17] = WeightedObjectCache.field_a[10 * var3_int + 2 * var17];
+            this.field_F[var17] = WeightedObjectCache.field_a[1 + (2 * var17 + 10 * var3_int)];
           }
           var7Lifetime1 = this.field_w[2] * Math.sin(this.field_d[2]);
           var9Lifetime1 = this.field_w[3] * Math.sin(this.field_d[3]);
@@ -910,8 +910,8 @@ final class TunnelMesh {
         this.field_q = param0;
         this.field_D = 0;
         for (var10 = 0; var10 < 5; var10++) {
-          this.field_w[var10] = ag.field_a[2 * var10];
-          this.field_F[var10] = ag.field_a[var10 * 2 + 1];
+          this.field_w[var10] = WeightedObjectCache.field_a[2 * var10];
+          this.field_F[var10] = WeightedObjectCache.field_a[var10 * 2 + 1];
         }
         for (var10Lifetime1 = 0; param2 > var10Lifetime1; var10Lifetime1++) {
           this.generateTunnelSection((byte) -99, (double)var10Lifetime1 * param3, var10Lifetime1);

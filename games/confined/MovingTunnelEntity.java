@@ -597,13 +597,13 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           if (param1 != 70) {
             MovingTunnelEntity.clearStaticReferences(-74);
           }
-          ad.field_b = new RgbSprite(var3, var4 * 3 / 4);
-          ad.field_b.bindAsRenderTarget();
+          ArchiveLoadingProgress.field_b = new RgbSprite(var3, var4 * 3 / 4);
+          ArchiveLoadingProgress.field_b.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          ic.field_a = new RgbSprite(var3, var4 - ad.field_b.field_w);
+          ic.field_a = new RgbSprite(var3, var4 - ArchiveLoadingProgress.field_b.field_w);
           ic.field_a.bindAsRenderTarget();
-          var2.drawOpaque(0, -ad.field_b.field_w);
-          ic.field_a.field_v = ad.field_b.field_w;
+          var2.drawOpaque(0, -ArchiveLoadingProgress.field_b.field_w);
+          ic.field_a.field_v = ArchiveLoadingProgress.field_b.field_w;
           StripedProgressWidget.b(false);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.W(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

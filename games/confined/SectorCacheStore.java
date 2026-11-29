@@ -385,7 +385,7 @@ final class SectorCacheStore {
             String var3 = (String) null;
             SectorCacheStore.a((String) null, -38);
           }
-          ag.field_e = param0;
+          WeightedObjectCache.field_e = param0;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ae.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

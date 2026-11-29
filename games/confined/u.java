@@ -92,9 +92,9 @@ final class u extends MovingTunnelEntity {
           }
           this.field_S = this.field_S + var4 * (double)var6;
           if (this.field_V == 0) {
-            var7 = ha.field_f[1] + 4 * ha.field_f[2];
+            var7 = HighscoreGroup.field_f[1] + 4 * HighscoreGroup.field_f[2];
           } else {
-            var7 = ha.field_f[2];
+            var7 = HighscoreGroup.field_f[2];
           }
           this.field_A.addScore((byte) 50, var7 * var6);
           for (var8 = 0; -var6 + 4 > var8; var8++) {
@@ -120,7 +120,7 @@ final class u extends MovingTunnelEntity {
         if (param0 != 26402) {
           this.a(84, -0.09469503278387087);
         }
-        this.field_A.addScore((byte) 50, ha.field_f[this.field_V]);
+        this.field_A.addScore((byte) 50, HighscoreGroup.field_f[this.field_V]);
     }
 
     private u(GameSession param0, double param1, double param2, double param3, double param4, double param5, int param6) {

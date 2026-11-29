@@ -27,8 +27,8 @@ final class fg extends eh {
           !(FullscreenNoticeType.field_a.length >= param1)) {
           FullscreenNoticeType.field_a = new int[param1 * 2];
         }
-        if (null == an.field_n) {
-          an.field_n = new int[2 * param1];
+        if (null == AchievementUnlockEvent.field_n) {
+          AchievementUnlockEvent.field_n = new int[2 * param1];
           if (SingleChildWidgetContainer.field_I == null ||
             !(SingleChildWidgetContainer.field_I.length >= param1)) {
             SingleChildWidgetContainer.field_I = new int[param1 * 2];
@@ -55,8 +55,8 @@ final class fg extends eh {
             ua.field_a = new boolean[2 * param1];
           }
         } else {
-          if (param1 > an.field_n.length) {
-            an.field_n = new int[2 * param1];
+          if (param1 > AchievementUnlockEvent.field_n.length) {
+            AchievementUnlockEvent.field_n = new int[2 * param1];
             if (SingleChildWidgetContainer.field_I == null ||
               !(SingleChildWidgetContainer.field_I.length >= param1)) {
               SingleChildWidgetContainer.field_I = new int[param1 * 2];

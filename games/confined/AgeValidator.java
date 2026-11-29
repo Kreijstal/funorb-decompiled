@@ -68,7 +68,7 @@ final class AgeValidator extends TextFieldValidator {
             field_h = (Random) null;
           }
           var5 = (CharSequence) ((Object) param1);
-          var3_int = cc.a(true, var5);
+          var3_int = cc.parseDecimalInt(true, var5);
           if (var3_int > 0 &&
             var3_int <= 130) {
             return TextHotspotBounds.field_q;

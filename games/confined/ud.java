@@ -23,7 +23,7 @@ final class ud extends IntrusiveNode {
         RuntimeException var2 = null;
         int var3 = 0;
         om var4 = null;
-        ca var5 = null;
+        IntArrayReadRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = Confined.field_J ? 1 : 0;
         try {
@@ -32,10 +32,10 @@ final class ud extends IntrusiveNode {
             TunnelCamera.writeQueuedRecordRequest(7932, param0, var4);
             var4 = (om) (jd.field_f.nextForward(param1 + 2005));
           }
-          var5 = (ca) (ByteArrayPoolSupport.field_b.beginForward(param1 ^ 96));
+          var5 = (IntArrayReadRequest) (ByteArrayPoolSupport.field_b.beginForward(param1 ^ 96));
           while (var5 != null) {
             SocketArchiveNetworkClient.a((byte) -115, param0, var5);
-            var5 = (ca) (ByteArrayPoolSupport.field_b.nextForward(2123));
+            var5 = (IntArrayReadRequest) (ByteArrayPoolSupport.field_b.nextForward(2123));
           }
           if (param1 == 118) {
             return;
@@ -68,11 +68,11 @@ final class ud extends IntrusiveNode {
           }
           if (param1 != 255) {
             if (param1 < 100) {
-              ji.field_d = gd.createAccountErrorResult(4, param2, param1);
+              ji.field_d = ProgressMarkerRequest.createAccountErrorResult(4, param2, param1);
               return;
             }
             if (param1 > 105) {
-              ji.field_d = gd.createAccountErrorResult(4, param2, param1);
+              ji.field_d = ProgressMarkerRequest.createAccountErrorResult(4, param2, param1);
               return;
             }
             ji.field_d = p.createAccountSuggestionsResult(26663, param3);

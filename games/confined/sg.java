@@ -7,7 +7,7 @@ final class sg extends DualLinkNode {
     static String field_s;
     static String field_u;
     static int field_x;
-    cm[] field_t;
+    SkeletalAnimationFrame[] field_t;
     private byte[][] field_v;
 
     public static void resetStaticState(byte param0) {
@@ -69,7 +69,7 @@ final class sg extends DualLinkNode {
         }
         var3 = new PrimaryNodeDeque();
         var4Lifetime1 = rn.field_f.getFileCapacity(this.field_w, (byte) -121);
-        this.field_t = new cm[var4Lifetime1];
+        this.field_t = new SkeletalAnimationFrame[var4Lifetime1];
         var28 = rn.field_f.getFileIds((byte) -115, this.field_w);
         for (var6 = 0; var6 < var28.length; var6++) {
           var29 = this.field_v[var6];
@@ -90,7 +90,7 @@ final class sg extends DualLinkNode {
             var10 = new ij(var9, un.field_a.getFlatFile(var9, (byte) 125));
             var3.addLast((IntrusiveNode) (var10), (byte) -112);
           }
-          this.field_t[var28[var6]] = new cm(var29, (ij) (var10));
+          this.field_t[var28[var6]] = new SkeletalAnimationFrame(var29, (ij) (var10));
         }
         this.field_v = (byte[][]) null;
         return true;
@@ -175,7 +175,7 @@ final class sg extends DualLinkNode {
     }
 
     final void a(int param0, int param1, int param2, int param3) {
-        this.field_t[param2].a(param3, param0);
+        this.field_t[param2].scaleTranslationTracks(param3, param0);
         if (param1 != 61) {
           this.a(-114, 7, -56, 63);
         }

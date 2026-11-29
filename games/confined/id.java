@@ -141,7 +141,7 @@ abstract class id extends MovingTunnelEntity {
         int var9Lifetime1;
         var10 = Confined.field_J ? 1 : 0;
         try {
-          var7_int = jk.a((byte) 125, param6);
+          var7_int = jk.alignLengthToEightBytes((byte) 125, param6);
           if (on.field_d == null) {
             on.field_d = new java.security.SecureRandom();
           }
@@ -402,7 +402,7 @@ abstract class id extends MovingTunnelEntity {
     }
 
     final void l(int param0) {
-        this.field_mb = new LightningArc((TunnelEntity) (this), ca.field_r);
+        this.field_mb = new LightningArc((TunnelEntity) (this), IntArrayReadRequest.field_r);
         this.field_pb = new gk((TunnelEntity) (this), nm.field_F);
         if (param0 != 22475) {
           this.field_vb = true;

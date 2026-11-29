@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hc extends IntrusiveNode {
+final class DelayedServerPacket extends IntrusiveNode {
     static String field_u;
     byte[] field_q;
     static PcmSample field_p;
@@ -9,7 +9,7 @@ final class hc extends IntrusiveNode {
     static int field_n;
     int field_o;
     static int field_m;
-    static fh field_t;
+    static HuffmanDecoder field_t;
     long field_r;
 
     public static void clearStaticReferences(boolean param0) {
@@ -71,7 +71,7 @@ final class hc extends IntrusiveNode {
         }
     }
 
-    hc(long param0, int param1, byte[] param2) {
+    DelayedServerPacket(long param0, int param1, byte[] param2) {
         try {
           this.field_q = param2;
           this.field_r = param0;

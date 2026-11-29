@@ -108,7 +108,7 @@ final class qh extends DefaultTextWidgetRenderer {
         var10.field_k = 500;
         int var3 = 20 + var10.field_c + var10.field_b;
         if (!CachedArchiveSource.a(true)) {
-          var10.addOption((byte) -83, new GameMenuOption(18, ca.field_s, pn.field_a));
+          var10.addOption((byte) -83, new GameMenuOption(18, IntArrayReadRequest.field_s, pn.field_a));
           var10.addOption((byte) -84, new GameMenuOption(18, ProxyAuthenticationRequiredException.field_a, pn.field_a));
           var8.addOption((byte) -103, new GameMenuOption(19, dn.field_e[0], pn.field_a));
           var8.addOption((byte) -90, new GameMenuOption(19, dn.field_e[1], pn.field_a));

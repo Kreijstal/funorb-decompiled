@@ -13,7 +13,7 @@ final class md {
         }
         StandardContentDialog.field_tb = 0;
         rm.field_f = new eg(0);
-        hc.field_u = PrimaryNodeDeque.field_c;
+        DelayedServerPacket.field_u = PrimaryNodeDeque.field_c;
         KeyboardInput.field_f = -1;
     }
 
@@ -220,10 +220,10 @@ final class md {
           Object var10 = null;
           ObjectInputStream var11 = null;
           int var12 = 0;
-          dg var13 = null;
+          ReflectionCheckRequest var13 = null;
           Object var16 = null;
           java.lang.reflect.Field var16_ref = null;
-          dg var17 = null;
+          ReflectionCheckRequest var17 = null;
           Object var18 = null;
           Object var19 = null;
           java.lang.reflect.Field var20 = null;
@@ -242,7 +242,7 @@ final class md {
           var23 = null;
           var12 = Confined.field_J ? 1 : 0;
           try {
-            var13 = (dg) (af.field_cb.beginForward(26));
+            var13 = (ReflectionCheckRequest) (af.field_cb.beginForward(26));
             var17 = var13;
             if (var17 == null) {
               return;
@@ -432,10 +432,10 @@ final class md {
         int[] var11 = null;
         sf var12 = null;
         CipherPacketBuffer var13 = null;
-        gd var14 = null;
+        ProgressMarkerRequest var14 = null;
         int[] var15 = null;
         Object var16 = null;
-        gd var16_ref = null;
+        ProgressMarkerRequest var16_ref = null;
         int[] var17 = null;
         var16 = null;
         var8 = Confined.field_J ? 1 : 0;
@@ -457,7 +457,7 @@ final class md {
             for (var7 = 0; var6 > var7; var7++) {
               var10[var7] = ((PacketBuffer) ((Object) var5)).readInt((byte) 61);
             }
-            var16_ref = (gd) (DebouncedFieldValidator.field_d.beginForward(-120));
+            var16_ref = (ProgressMarkerRequest) (DebouncedFieldValidator.field_d.beginForward(-120));
             if (var16_ref == null) {
               dc.d(105);
               return;
@@ -480,7 +480,7 @@ final class md {
               ShockwaveBlast.a("A1: " + ui.a(10), true, (Throwable) null);
               dc.d(122);
             } else {
-              var14 = (gd) (DebouncedFieldValidator.field_d.beginForward(121));
+              var14 = (ProgressMarkerRequest) (DebouncedFieldValidator.field_d.beginForward(121));
               if (var14 == null) {
                 dc.d(126);
                 return;

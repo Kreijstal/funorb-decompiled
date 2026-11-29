@@ -521,7 +521,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (dn.field_d == null) {
             var2 = 3;
           } else {
-            ac.a(dn.field_d, (byte) -79);
+            ac.attachCanvasInputListeners(dn.field_d, (byte) -79);
             var2 = 2;
           }
         }

@@ -11,28 +11,28 @@ final class aa {
           UiWidget.field_u = null;
           SingleChildWidgetContainer.g(-4258);
         }
-        ka.field_N = cc.a(1, -14245);
-        GameCanvas.field_a = cc.a(2, -14245);
-        NetworkGameClient.field_u = cc.a(3, -14245);
-        PasswordValidator.field_j = cc.a(4, -14245);
-        ih.field_d = cc.a(5, -14245);
-        EditableTextField.field_U = cc.a(12, -14245);
-        oj.field_C = cc.a(6, -14245);
-        jd.field_b = cc.a(7, -14245);
-        AccountCreationResultPanel.field_Bb = cc.a(8, -14245);
-        PrimaryNodeDeque.field_b = cc.a(9, -14245);
-        dg.field_n = new ad(50);
-        dg.field_n.a(param0, fi.field_b, ByteArrayPoolSupport.field_a, pb.field_e, "basic");
-        dg.field_n.a((byte) -6, ka.field_N, un.field_b, NameSuggestionsPanel.field_P);
-        dg.field_n.a((byte) -6, GameCanvas.field_a, d.field_f, DualLinkNode.field_n);
-        dg.field_n.a((byte) -6, NetworkGameClient.field_u, d.field_f, DualLinkNode.field_n);
-        dg.field_n.a((byte) -6, PasswordValidator.field_j, d.field_f, DualLinkNode.field_n);
-        dg.field_n.a((byte) -6, ih.field_d, fi.field_b, ByteArrayPoolSupport.field_a);
-        dg.field_n.a((byte) -6, EditableTextField.field_U, pb.field_a, ByteStorage.field_d);
-        dg.field_n.a((byte) -6, oj.field_C, PrimaryNodeDeque.field_g, vk.field_x);
-        dg.field_n.a((byte) -6, jd.field_b, TextLineMetrics.field_g, af.field_U);
-        dg.field_n.a((byte) -6, AccountCreationResultPanel.field_Bb, TextLineMetrics.field_g, af.field_U);
-        dg.field_n.a((byte) -6, PrimaryNodeDeque.field_b, uc.field_cb, ResizableModalDialog.field_bb);
+        ka.field_N = cc.openCachedArchiveById(1, -14245);
+        GameCanvas.field_a = cc.openCachedArchiveById(2, -14245);
+        NetworkGameClient.field_u = cc.openCachedArchiveById(3, -14245);
+        PasswordValidator.field_j = cc.openCachedArchiveById(4, -14245);
+        ih.field_d = cc.openCachedArchiveById(5, -14245);
+        EditableTextField.field_U = cc.openCachedArchiveById(12, -14245);
+        oj.field_C = cc.openCachedArchiveById(6, -14245);
+        jd.field_b = cc.openCachedArchiveById(7, -14245);
+        AccountCreationResultPanel.field_Bb = cc.openCachedArchiveById(8, -14245);
+        PrimaryNodeDeque.field_b = cc.openCachedArchiveById(9, -14245);
+        ReflectionCheckRequest.field_n = new ArchiveLoadingProgress(50);
+        ReflectionCheckRequest.field_n.addNamedArchiveGroup(param0, fi.field_b, ByteArrayPoolSupport.field_a, pb.field_e, "basic");
+        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, ka.field_N, un.field_b, NameSuggestionsPanel.field_P);
+        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, GameCanvas.field_a, d.field_f, DualLinkNode.field_n);
+        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, NetworkGameClient.field_u, d.field_f, DualLinkNode.field_n);
+        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, PasswordValidator.field_j, d.field_f, DualLinkNode.field_n);
+        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, ih.field_d, fi.field_b, ByteArrayPoolSupport.field_a);
+        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, EditableTextField.field_U, pb.field_a, ByteStorage.field_d);
+        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, oj.field_C, PrimaryNodeDeque.field_g, vk.field_x);
+        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, jd.field_b, TextLineMetrics.field_g, af.field_U);
+        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, AccountCreationResultPanel.field_Bb, TextLineMetrics.field_g, af.field_U);
+        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, PrimaryNodeDeque.field_b, uc.field_cb, ResizableModalDialog.field_bb);
     }
 
     final static bn a(byte param0) {

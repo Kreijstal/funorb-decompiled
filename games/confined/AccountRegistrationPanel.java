@@ -273,7 +273,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(CipherPacketBuffer.field_t, ProgressDialog.field_hb, 150, 170, var3, this.field_X));
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(rc.field_a, EmailValidationError.field_d, 150, 170, var3, this.field_R));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(170, var3, MenuSelectionInput.field_j, (byte) 59, this.field_V);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_F, 25, this.field_bb, true, -120 + this.field_F, 5, fa.field_Q, 11579568, ag.field_j);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_F, 25, this.field_bb, true, -120 + this.field_F, 5, fa.field_Q, 11579568, WeightedObjectCache.field_j);
         this.addChild(var4, 10);
         var3 = var3 + var4.field_z;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(gm.field_cb, 0, 0, 0, 0, 16777215, -1, 0, 0, gm.field_cb.field_C, -1, 2147483647, true);

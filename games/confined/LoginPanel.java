@@ -47,7 +47,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                     AccountRegistrationPanel.g((byte) -120);
                   }
                 } else {
-                  wa.a(-20683);
+                  ArchiveLoadStep.a(-20683);
                 }
               }
             } else {

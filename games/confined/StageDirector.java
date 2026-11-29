@@ -63,7 +63,7 @@ final class StageDirector {
         rj.field_f = (byte[][]) null;
         DualLinkNode.field_p = null;
         ij.field_r = null;
-        an.field_p = null;
+        AchievementUnlockEvent.field_p = null;
         InteractiveWidget.field_I = null;
     }
 

@@ -24,7 +24,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         try {
           this.field_Fb = true;
           if (param2.success) {
-            var4 = gd.field_r;
+            var4 = ProgressMarkerRequest.field_r;
           } else {
             if (null == param2.suggestions) {
               var4 = param2.message;
@@ -36,7 +36,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 this.field_Gb = true;
               }
             } else {
-              var4 = fh.field_c;
+              var4 = HuffmanDecoder.field_c;
               if (this.field_Hb != null) {
                 this.field_Hb.onNameSuggestionsRefreshRequested((byte) -120);
               }
@@ -139,7 +139,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     final void showAccountCreationConnectionFailure(int param0) {
-        this.showAccountCreationResult((byte) -96, true, gd.createAccountErrorResult(4, ClientException.field_a, 248));
+        this.showAccountCreationResult((byte) -96, true, ProgressMarkerRequest.createAccountErrorResult(4, ClientException.field_a, 248));
         if (param0 < 107) {
           AccountCreationResultPanel.clearStaticReferences((byte) -117);
         }

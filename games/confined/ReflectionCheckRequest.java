@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dg extends IntrusiveNode {
+final class ReflectionCheckRequest extends IntrusiveNode {
     int field_t;
     PlatformTask[] field_q;
     int[] field_u;
@@ -11,7 +11,7 @@ final class dg extends IntrusiveNode {
     PlatformTask[] field_m;
     int[] field_o;
     int[] field_v;
-    static ad field_n;
+    static ArchiveLoadingProgress field_n;
 
     final static char decodeCp1252Byte(boolean param0, byte param1) {
         int var3 = 0;
@@ -40,11 +40,11 @@ final class dg extends IntrusiveNode {
         field_n = null;
         field_p = null;
         if (param0) {
-          dg.clearStaticReferences(false);
+          ReflectionCheckRequest.clearStaticReferences(false);
         }
     }
 
-    dg() {
+    ReflectionCheckRequest() {
     }
 
     final static int integerPower(int param0, int param1, int param2) {

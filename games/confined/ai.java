@@ -87,7 +87,7 @@ class ai extends em {
           }
           if (lk.field_d == si.field_g) {
             CursorNodeHashTable.field_a.position = 0;
-            ca.field_o = null;
+            IntArrayReadRequest.field_o = null;
             if (param1 == null) {
               ByteStorage.field_c.position = 0;
               ByteStorage.field_c.writeInt(-106, AgeValidator.field_h.nextInt());
@@ -109,7 +109,7 @@ class ai extends em {
               CursorNodeHashTable.field_a.writeByte(110, 16);
               CursorNodeHashTable.field_a.position = CursorNodeHashTable.field_a.position + 1;
               var9 = CursorNodeHashTable.field_a.position;
-              ArchiveNetworkClient.a(ByteStorage.field_c, hk.field_a, CursorNodeHashTable.field_a, 0, an.field_r);
+              ArchiveNetworkClient.a(ByteStorage.field_c, hk.field_a, CursorNodeHashTable.field_a, 0, AchievementUnlockEvent.field_r);
               CursorNodeHashTable.field_a.backpatchByteLength(25859, CursorNodeHashTable.field_a.position - var9);
             } else {
               var9 = 0;
@@ -134,13 +134,13 @@ class ai extends em {
                 var11_ref_StringLifetime4 = "";
               }
               CursorNodeHashTable.field_a.writeString(var11_ref_StringLifetime4, 123);
-              ArchiveNetworkClient.a(ByteStorage.field_c, hk.field_a, CursorNodeHashTable.field_a, 0, an.field_r);
+              ArchiveNetworkClient.a(ByteStorage.field_c, hk.field_a, CursorNodeHashTable.field_a, 0, AchievementUnlockEvent.field_r);
               CursorNodeHashTable.field_a.backpatchShortLength(-var10 + CursorNodeHashTable.field_a.position, -109);
             }
             tb.a(-1, 123);
-            lk.field_d = dg.field_p;
+            lk.field_d = ReflectionCheckRequest.field_p;
           }
-          if (dg.field_p == lk.field_d &&
+          if (ReflectionCheckRequest.field_p == lk.field_d &&
             ProgressDialog.a(1, (byte) -119)) {
             var9Lifetime1 = e.field_c.readUnsignedByte(32);
             e.field_c.position = 0;
@@ -159,7 +159,7 @@ class ai extends em {
               }
               if (99 == var9Lifetime1) {
                 ProgressDialog.a(lb.c(-30316), (byte) 16);
-                ca.field_o = new Boolean(DraggableWidgetContainer.a((byte) -73, e.field_c));
+                IntArrayReadRequest.field_o = new Boolean(DraggableWidgetContainer.a((byte) -73, e.field_c));
                 e.field_c.position = 0;
               } else {
                 Confined.field_F = var9Lifetime1;

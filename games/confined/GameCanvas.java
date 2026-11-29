@@ -77,10 +77,10 @@ final class GameCanvas extends java.awt.Canvas implements java.awt.event.FocusLi
             IsaacRandom.a(-7212, (String[]) null);
           } else {
             if (param3 < 100) {
-              IntrusiveDeque.field_e = gd.createAccountErrorResult(4, param0, param3);
+              IntrusiveDeque.field_e = ProgressMarkerRequest.createAccountErrorResult(4, param0, param3);
             } else {
               if (105 < param3) {
-                IntrusiveDeque.field_e = gd.createAccountErrorResult(4, param0, param3);
+                IntrusiveDeque.field_e = ProgressMarkerRequest.createAccountErrorResult(4, param0, param3);
               } else {
                 var8 = param2;
                 IsaacRandom.a(-7212, var8);

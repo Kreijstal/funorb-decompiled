@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cm {
+final class SkeletalAnimationFrame {
     short[] field_c;
     private static short[] field_m;
     short[] field_a;
@@ -26,7 +26,7 @@ final class cm {
         field_h = null;
     }
 
-    final void a(int param0, int param1) {
+    final void scaleTranslationTracks(int param0, int param1) {
         int var3 = 0;
         int var4;
         for (var3 = 0; var3 < this.field_k; var3++) {
@@ -40,7 +40,7 @@ final class cm {
         }
     }
 
-    cm(byte[] param0, ij param1) {
+    SkeletalAnimationFrame(byte[] param0, ij param1) {
         Throwable decompiledCaughtException = null;
         Exception var3 = null;
         PacketBuffer var4 = null;

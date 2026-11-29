@@ -84,7 +84,7 @@ final class wm extends HomingProjectile {
             }
             this.field_W = param1.a(this.field_K / var7_double, this.field_G / var7_double, this.field_L / var7_double, false);
           }
-          gd.a((int)(param3 * 96.0), -125, vm.field_cb, param1);
+          ProgressMarkerRequest.a((int)(param3 * 96.0), -125, vm.field_cb, param1);
           new gk((TunnelEntity) (this), pn.field_k).field_w = 8.0 * param3;
           this.field_ib = param3 * 32.0;
         } catch (RuntimeException runtimeException) {

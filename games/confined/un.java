@@ -90,7 +90,7 @@ final class un {
           rm.field_f = new eg(100);
           KeyboardInput.field_f = 0;
           DelegatingCanvas.field_a = true;
-          hc.field_u = AccountRequestState.field_e;
+          DelayedServerPacket.field_u = AccountRequestState.field_e;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "un.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }

@@ -229,8 +229,8 @@ final class PlayerShip extends MovingTunnelEntity {
         Boolean stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var1 = ca.field_o;
-          ca.field_o = null;
+          var1 = IntArrayReadRequest.field_o;
+          IntArrayReadRequest.field_o = null;
           if (param0 >= 106) {
             stackIn_4_0 = var1;
             return stackIn_4_0;
@@ -1662,7 +1662,7 @@ final class PlayerShip extends MovingTunnelEntity {
               return;
             }
           }
-          hc.field_u = null;
+          DelayedServerPacket.field_u = null;
           ArchiveIndex.field_a = 0;
           of.field_a = true;
           sg.f((byte) 99);

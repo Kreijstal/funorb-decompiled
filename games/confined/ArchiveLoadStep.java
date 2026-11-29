@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wa {
+final class ArchiveLoadStep {
     ResourceArchive field_e;
     String field_b;
     String field_a;
@@ -12,7 +12,7 @@ final class wa {
     public static void a(byte param0) {
         field_d = null;
         if (param0 >= -59) {
-          wa.a(38, (byte) 118);
+          ArchiveLoadStep.a(38, (byte) 118);
         }
     }
 
@@ -25,7 +25,7 @@ final class wa {
         try {
           PcmOutputWorker.a(0, cg.field_f, AgeValidator.field_j, mc.field_c, (byte) 92, param0, true);
           if (param1 != 117) {
-            wa.a(-119);
+            ArchiveLoadStep.a(-119);
           }
           for (var2_int = 0; mc.field_c > var2_int; var2_int++) {
             ContentTransitionDialog.field_rb[param0 + var2_int] = var2_int;

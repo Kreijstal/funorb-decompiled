@@ -200,7 +200,7 @@ final class b implements WidgetRenderer {
             if (var6_int >= 0) {
               stackIn_8_0 = var6_int + 2;
               for (var5 = stackIn_8_0; var5 < var3_int; var5++) {
-                if (hc.isAsciiDigit(param1.charAt(var5), -58)) {
+                if (DelayedServerPacket.isAsciiDigit(param1.charAt(var5), -58)) {
                   continue;
                 }
                 break;
@@ -216,7 +216,7 @@ final class b implements WidgetRenderer {
                 continue;
               }
               var5++;
-              var8 = cc.a(true, (CharSequence) ((Object) var7_ref_String));
+              var8 = cc.parseDecimalInt(true, (CharSequence) ((Object) var7_ref_String));
               var4 = var4 + (args[var8].length() - (-var6_int + var5));
               continue;
             }
@@ -233,7 +233,7 @@ final class b implements WidgetRenderer {
               return stackIn_29_0;
             }
             for (var5Lifetime1 = var8Lifetime1 + 2; var3_int > var5Lifetime1; var5Lifetime1++) {
-              if (hc.isAsciiDigit(param1.charAt(var5Lifetime1), -58)) {
+              if (DelayedServerPacket.isAsciiDigit(param1.charAt(var5Lifetime1), -58)) {
                 continue;
               }
               break;
@@ -249,7 +249,7 @@ final class b implements WidgetRenderer {
               continue;
             }
             var5Lifetime1++;
-            var10 = cc.a(true, (CharSequence) ((Object) var9));
+            var10 = cc.parseDecimalInt(true, (CharSequence) ((Object) var9));
             discarded$0 = var6.append(param1.substring(var7, var8Lifetime1));
             discarded$1 = var6.append(args[var10]);
             var7 = var5Lifetime1;
@@ -302,7 +302,7 @@ final class b implements WidgetRenderer {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          dg var18 = null;
+          ReflectionCheckRequest var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           String var21 = null;
@@ -313,7 +313,7 @@ final class b implements WidgetRenderer {
             if (param1 >= -9) {
               return;
             }
-            var18 = new dg();
+            var18 = new ReflectionCheckRequest();
             var18.field_r = param2.readUnsignedByte(32);
             var18.field_t = param2.readInt((byte) 67);
             var18.field_q = new PlatformTask[var18.field_r];

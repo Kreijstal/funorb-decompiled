@@ -297,7 +297,7 @@ final class GameSession {
           }
         }
         if (this.field_G > 0) {
-          var10Lifetime1 = ((an) (this.field_u.beginForward(-126))).field_s;
+          var10Lifetime1 = ((AchievementUnlockEvent) (this.field_u.beginForward(-126))).field_s;
           var11 = this.field_G;
           var12 = 0;
           if (var11 <= 40) {
@@ -1517,7 +1517,7 @@ final class GameSession {
         this.field_J = new StageDirector(this);
         this.field_k = new wd();
         this.field_O = new wd();
-        this.field_x = new TunnelMesh(WingPod.field_V[0], ag.field_g[0], 17, 4.0, DequeCursor.field_a[0], 0.0);
+        this.field_x = new TunnelMesh(WingPod.field_V[0], WeightedObjectCache.field_g[0], 17, 4.0, DequeCursor.field_a[0], 0.0);
         this.field_B = new PlayerShip(this);
         this.field_g.addLast((IntrusiveNode) (this.field_B), (byte) -113);
         this.field_m = new TunnelCamera(this, 0.0, 0.0, 0.0);

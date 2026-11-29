@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ag {
+final class WeightedObjectCache {
     private int field_c;
     static String[] field_d;
     static String field_e;
@@ -15,7 +15,7 @@ final class ag {
     private IntrusiveDeque field_b;
     static boolean field_h;
 
-    private final void a(int param0, nd param1) {
+    private final void removeEntry(int param0, nd param1) {
         try {
           if (param1 != null) {
             param1.unlink(true);
@@ -106,7 +106,7 @@ final class ag {
         StringWriter var15 = new StringWriter();
         PrintWriter var4 = new PrintWriter((Writer) ((Object) var15));
         if (param0 != -19080) {
-          ag.clearStaticReferences(36);
+          WeightedObjectCache.clearStaticReferences(36);
         } else {
           param1.printStackTrace(var4);
           var4.close();
@@ -226,25 +226,25 @@ final class ag {
         return var2Lifetime5;
     }
 
-    private final void b(int param0, long param1) {
+    private final void removeByKey(int param0, long param1) {
         nd var5 = null;
         Object var4 = null;
         nd var5Lifetime1;
         if (param0 < -76) {
           var5 = (nd) (this.field_f.get(1, param1));
-          this.a(83, var5);
+          this.removeEntry(83, var5);
           return;
         }
-        this.b(64, 29L);
+        this.removeByKey(64, 29L);
         var5Lifetime1 = (nd) (this.field_f.get(1, param1));
-        this.a(83, var5Lifetime1);
+        this.removeEntry(83, var5Lifetime1);
     }
 
-    private ag() throws Throwable {
+    private WeightedObjectCache() throws Throwable {
         throw new Error();
     }
 
-    private final void a(int param0, long param1, Object param2, int param3) {
+    private final void putWeighted(int param0, long param1, Object param2, int param3) {
         nd var6 = null;
         oj var6_ref = null;
         int var7 = Confined.field_J ? 1 : 0;
@@ -252,11 +252,11 @@ final class ag {
           if (this.field_c < param0) {
             throw new IllegalStateException();
           }
-          this.b(-110, param1);
+          this.removeByKey(-110, param1);
           this.field_i = this.field_i - param0;
           while (this.field_i < 0) {
             var6 = (nd) (this.field_b.removeFirst(-29870));
-            this.a(param3 ^ -96, var6);
+            this.removeEntry(param3 ^ -96, var6);
           }
           var6_ref = new oj(param2, param0);
           this.field_f.put(var6_ref, param1, ~param3);
@@ -267,7 +267,7 @@ final class ag {
         }
     }
 
-    final Object a(int param0, long param1) {
+    final Object get(int param0, long param1) {
         nd var7 = (nd) (this.field_f.get(1, param1));
         if (param0 != 0) {
           return (Object) null;
@@ -296,12 +296,12 @@ final class ag {
         return var5;
     }
 
-    final void a(byte param0, long param1, Object param2) {
+    final void put(byte param0, long param1, Object param2) {
         try {
           if (param0 != -2) {
             this.field_i = -88;
           }
-          this.a(1, param1, param2, param0 + 2);
+          this.putWeighted(1, param1, param2, param0 + 2);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ag.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

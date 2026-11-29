@@ -53,7 +53,7 @@ final class LightningArc extends dc {
         int var12Lifetime1;
         int var12Lifetime2;
         this.field_ub = Math.sqrt(var2 * var2 + var4 * var4 + var6 * var6);
-        int var8 = an.a(-484803804, (int)(this.field_ub * 10.0));
+        int var8 = AchievementUnlockEvent.highestOneBit(-484803804, (int)(this.field_ub * 10.0));
         if (1 > var8) {
           var8 = 1;
         }

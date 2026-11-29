@@ -716,7 +716,7 @@ final class eg {
                     !this.field_c)) {
                     this.field_c = true;
                     KeyboardInput.field_f = 0;
-                    hc.field_u = BufferedSocket.field_l;
+                    DelayedServerPacket.field_u = BufferedSocket.field_l;
                   }
                 }
               } else {
@@ -725,7 +725,7 @@ final class eg {
                   !this.field_c) {
                   this.field_c = true;
                   KeyboardInput.field_f = 0;
-                  hc.field_u = BufferedSocket.field_l;
+                  DelayedServerPacket.field_u = BufferedSocket.field_l;
                 }
               }
             }

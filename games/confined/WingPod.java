@@ -104,7 +104,7 @@ final class WingPod extends MovingTunnelEntity {
           WingPod.clearDeclaredStaticReferences(95);
         }
         oj.field_B = 0;
-        hc.field_u = hk.field_f;
+        DelayedServerPacket.field_u = hk.field_f;
         KeyboardInput.field_f = 0;
         StandardContentDialog.field_tb = 3001;
         HighscoresRequest.field_v.field_J.field_o = 1;
@@ -180,7 +180,7 @@ final class WingPod extends MovingTunnelEntity {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }
-          var2 = new CoverageBitmapFont(param1, DualLinkNode.field_p, ij.field_r, InteractiveWidget.field_I, TextLineMetrics.field_f, an.field_p, rj.field_f);
+          var2 = new CoverageBitmapFont(param1, DualLinkNode.field_p, ij.field_r, InteractiveWidget.field_I, TextLineMetrics.field_f, AchievementUnlockEvent.field_p, rj.field_f);
           StageDirector.clearIndexedSpriteDecodeBuffers(param0);
           if (param0) {
             var3 = (byte[]) null;

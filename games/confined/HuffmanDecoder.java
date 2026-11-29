@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fh {
+final class HuffmanDecoder {
     static byte[][][] field_a;
     private int[] field_d;
     static String field_e;
@@ -23,11 +23,11 @@ final class fh {
         field_a = (byte[][][]) null;
     }
 
-    private fh() throws Throwable {
+    private HuffmanDecoder() throws Throwable {
         throw new Error();
     }
 
-    final int a(int param0, byte[] param1, int param2, byte[] param3, int param4, boolean param5) {
+    final int decodeHuffmanBytes(int param0, byte[] param1, int param2, byte[] param3, int param4, boolean param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;
@@ -74,7 +74,7 @@ final class fh {
           }
           if (param5) {
             var12 = (byte[]) null;
-            this.a(-19, (byte[]) null, 112, (byte[]) null, -9, true);
+            this.decodeHuffmanBytes(-19, (byte[]) null, 112, (byte[]) null, -9, true);
           }
           var7_int = 0;
           param4 = param4 + param2;
@@ -235,7 +235,7 @@ final class fh {
         }
     }
 
-    final static void a(int param0, byte param1, String param2) {
+    final static void handleGameLoginResult(int param0, byte param1, String param2) {
         int var3_int = 0;
         DropTargetWidgetContainer.field_K = false;
         if (param1 != -1) {

@@ -12,7 +12,7 @@ final class ng {
           Bzip2State.field_n = param7;
           DisplayMode.field_f = param3;
           fa.field_P = param0;
-          hc.field_n = param8;
+          DelayedServerPacket.field_n = param8;
           RegistrationAgreementPane.field_L = param5;
           if (param2 != 24774) {
             ResourceArchive var10 = (ResourceArchive) null;

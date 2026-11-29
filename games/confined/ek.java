@@ -104,14 +104,14 @@ final class ek {
           var4.field_M[var5] = var6 * var16;
         }
         if (param1 == -39) {
-          var20 = new gk(var4, this.field_f ? TextHotspotBounds.field_o : an.field_q, 0);
+          var20 = new gk(var4, this.field_f ? TextHotspotBounds.field_o : AchievementUnlockEvent.field_q, 0);
           var20.field_w = 2.0 * this.field_n.field_C;
           var4.field_J = var20;
           ri.a(this.field_n, param1 ^ -39, var4);
           return;
         }
         this.a(false, (byte) 87);
-        gk var19 = new gk(var4, this.field_f ? TextHotspotBounds.field_o : an.field_q, 0);
+        gk var19 = new gk(var4, this.field_f ? TextHotspotBounds.field_o : AchievementUnlockEvent.field_q, 0);
         var19.field_w = 2.0 * this.field_n.field_C;
         var4.field_J = var19;
         ri.a(this.field_n, param1 ^ -39, var4);
@@ -415,10 +415,10 @@ final class ek {
           if (ik.field_cb[param3] > ik.field_cb[param1]) {
             return false;
           }
-          if (an.field_n[param3] < an.field_n[param1]) {
+          if (AchievementUnlockEvent.field_n[param3] < AchievementUnlockEvent.field_n[param1]) {
             return true;
           }
-          if (an.field_n[param3] > an.field_n[param1]) {
+          if (AchievementUnlockEvent.field_n[param3] > AchievementUnlockEvent.field_n[param1]) {
             return false;
           }
           if (param0 >= -77) {
@@ -434,10 +434,10 @@ final class ek {
           }
           return !(param3 >= param1);
         }
-        if (an.field_n[param3] < an.field_n[param1]) {
+        if (AchievementUnlockEvent.field_n[param3] < AchievementUnlockEvent.field_n[param1]) {
           return true;
         }
-        if (an.field_n[param1] < an.field_n[param3]) {
+        if (AchievementUnlockEvent.field_n[param1] < AchievementUnlockEvent.field_n[param3]) {
           return false;
         }
         if (ik.field_cb[param3] < ik.field_cb[param1]) {
@@ -767,10 +767,10 @@ final class ek {
           this.field_h = param2 ? true : false;
           this.field_b = param3;
           this.field_j = new DynamicLight(param0);
-          this.field_i = new gk(param0, !param1 ? fh.field_b : DisplayMode.field_b);
+          this.field_i = new gk(param0, !param1 ? HuffmanDecoder.field_b : DisplayMode.field_b);
           this.field_i.field_w = param0.field_C;
           this.field_i.field_m = 0;
-          this.field_g = new gk(param0, hc.field_p);
+          this.field_g = new gk(param0, DelayedServerPacket.field_p);
           this.field_g.field_w = param0.field_C;
           this.field_g.field_m = 0;
         } catch (RuntimeException runtimeException) {

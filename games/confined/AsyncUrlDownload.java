@@ -274,7 +274,7 @@ final class AsyncUrlDownload implements Runnable {
         }
         try {
           if (!DelegatingCanvas.field_a) {
-            hc.field_u = param1;
+            DelayedServerPacket.field_u = param1;
             KeyboardInput.field_f = 0;
           }
         } catch (RuntimeException runtimeException) {

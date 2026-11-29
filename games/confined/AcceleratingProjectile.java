@@ -222,7 +222,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           var4_int = -1;
           var5 = -74 % ((param3 + 54) / 57);
           for (var6 = param1; var6 < param2; var6++) {
-            var4_int = ca.field_n[(param0[var6] ^ var4_int) & 255] ^ var4_int >>> 8;
+            var4_int = IntArrayReadRequest.field_n[(param0[var6] ^ var4_int) & 255] ^ var4_int >>> 8;
           }
           var4_int = ~var4_int;
           stackIn_5_0 = var4_int;
@@ -317,7 +317,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
         if (param0) {
           var4++;
         }
-        return ag.field_d[var4];
+        return WeightedObjectCache.field_d[var4];
     }
 
     final void onPowerUpContact(PowerUpPickup param0, byte param1) {

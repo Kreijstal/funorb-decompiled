@@ -83,7 +83,7 @@ final class PcmOutputWorker implements Runnable {
               if (!param6) {
                 stackIn_23_0 = ik.field_cb[var12];
               } else {
-                stackIn_23_0 = an.field_n[var12];
+                stackIn_23_0 = AchievementUnlockEvent.field_n[var12];
               }
               var13 = stackIn_23_0;
               if (var7_int < var13) {

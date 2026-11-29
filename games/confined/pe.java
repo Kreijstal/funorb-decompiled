@@ -150,9 +150,9 @@ final class pe extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        hc var4_ref_hc = null;
+        DelayedServerPacket var4_ref_hc = null;
         int var4 = 0;
-        hc var5 = null;
+        DelayedServerPacket var5 = null;
         int var7 = 0;
         var7 = Confined.field_J ? 1 : 0;
         try {
@@ -165,7 +165,7 @@ final class pe extends IntrusiveNode {
           var2_long = ri.correctedCurrentTimeMillis(-3);
           if (ArchiveProvider.field_b != 0 &&
             GuestPlayConfirmationForm.field_S < 0) {
-            var4_ref_hc = (hc) (qh.field_w.beginForward(-121));
+            var4_ref_hc = (DelayedServerPacket) (qh.field_w.beginForward(-121));
             if (var4_ref_hc != null &&
               var4_ref_hc.field_r < var2_long) {
               var4_ref_hc.unlink(true);
@@ -223,7 +223,7 @@ final class pe extends IntrusiveNode {
                 var4 = 0;
               }
             }
-            var5 = new hc((long)var4 + var2_long, GuestPlayConfirmationForm.field_S, new byte[ai.field_i]);
+            var5 = new DelayedServerPacket((long)var4 + var2_long, GuestPlayConfirmationForm.field_S, new byte[ai.field_i]);
             for (var6 = 0; var6 < ai.field_i; var6++) {
               var5.field_q[var6] = e.field_c.payload[var6];
             }

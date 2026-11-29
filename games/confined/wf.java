@@ -23,7 +23,7 @@ final class wf {
             TunnelCamera.drawLoadingProgressBar(EditableTextField.k(0), var4 != 0, StripedProgressWidget.a((byte) 109), SoundCache.field_k, false);
             return;
           }
-          if (!hl.a((byte) 27)) {
+          if (!CachedTextureProvider.a((byte) 27)) {
             SoftwareRasterizer.clearRaster();
             ArchiveNetworkClient.a(256, 320, 240);
             ll.drawRasterToCanvas(0, 0, param1, -96);

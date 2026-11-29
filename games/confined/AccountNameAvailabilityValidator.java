@@ -21,7 +21,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param0);
-          var3 = hc.a(-24682, var5);
+          var3 = DelayedServerPacket.a(-24682, var5);
           if (var3 != null) {
             stackIn_2_0 = var3;
             return stackIn_2_0;
@@ -38,7 +38,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.nameAvailable = var4.success;
           }
           if (!this.nameAvailable) {
-            stackIn_14_0 = fh.field_c;
+            stackIn_14_0 = HuffmanDecoder.field_c;
             return stackIn_14_0;
           }
           if (!param1) {

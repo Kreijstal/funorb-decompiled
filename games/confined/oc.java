@@ -67,7 +67,7 @@ final class oc {
           TunnelCamera.field_Z.processPointerInput(true, true, ih.field_b, ArchiveNetworkClient.field_k);
           TunnelCamera.field_Z.advanceDialogs((byte) 70);
           while (nm.e((byte) -96)) {
-            TunnelCamera.field_Z.processKeyInput((byte) 101, ad.field_h, gk.field_r);
+            TunnelCamera.field_Z.processKeyInput((byte) 101, ArchiveLoadingProgress.field_h, gk.field_r);
           }
           if (HighscoresRequest.field_n != -1) {
             var1_int = HighscoresRequest.field_n;
@@ -156,7 +156,7 @@ final class oc {
         this.field_g = im.field_c;
         this.field_c = NanoFrameTimer.field_j;
         this.field_a = cc.field_m;
-        this.field_d = ha.field_e;
+        this.field_d = HighscoreGroup.field_e;
         this.field_k = AccountRequestState.field_h;
     }
 

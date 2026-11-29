@@ -29,7 +29,7 @@ final class ji {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        ca var4_ref_ca = null;
+        IntArrayReadRequest var4_ref_ca = null;
         int var4 = 0;
         int var5 = 0;
         om var5_ref_om = null;
@@ -46,7 +46,7 @@ final class ji {
           var2 = var10.readUnsignedByte(32);
           var3 = var10.readUnsignedByte(32);
           if (var2 == 0) {
-            var4_ref_ca = (ca) (ByteArrayPoolSupport.field_b.beginForward(-117));
+            var4_ref_ca = (IntArrayReadRequest) (ByteArrayPoolSupport.field_b.beginForward(-117));
             if (var4_ref_ca == null) {
               dc.d(107);
               return;

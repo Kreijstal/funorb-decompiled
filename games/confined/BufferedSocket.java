@@ -212,7 +212,7 @@ final class BufferedSocket implements Runnable {
             var1 = di.a(true);
           }
           if (var1.length() == 0) {
-            var1 = an.field_o;
+            var1 = AchievementUnlockEvent.field_o;
           }
           return var1;
         }
@@ -221,7 +221,7 @@ final class BufferedSocket implements Runnable {
           var1 = di.a(true);
         }
         if (var1.length() == 0) {
-          var1 = an.field_o;
+          var1 = AchievementUnlockEvent.field_o;
         }
         return var1;
     }

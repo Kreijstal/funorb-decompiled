@@ -873,7 +873,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime62 = wm.a("confined", (byte) 83);
           if (var2Lifetime62 != null) {
-            ca.field_q = EmailValidationError.a(0, var2Lifetime62);
+            IntArrayReadRequest.field_q = EmailValidationError.a(0, var2Lifetime62);
           }
           var2Lifetime63 = wm.a("level", (byte) 120);
           if (var2Lifetime63 != null) {
@@ -997,7 +997,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime93 = wm.a("startingControls", (byte) 119);
           if (null != var2Lifetime93) {
-            fh.field_e = EmailValidationError.a(0, var2Lifetime93);
+            HuffmanDecoder.field_e = EmailValidationError.a(0, var2Lifetime93);
           }
           var2Lifetime94 = wm.a("upgradeControls", (byte) 43);
           if (null != var2Lifetime94) {
@@ -1189,7 +1189,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime141 = wm.a("thisPageWillBeUnlockedOnAchievement", (byte) 82);
           if (null != var2Lifetime141) {
-            hl.field_b = EmailValidationError.a(0, var2Lifetime141);
+            CachedTextureProvider.field_b = EmailValidationError.a(0, var2Lifetime141);
           }
           var2Lifetime142 = wm.a("difficultyNormal", (byte) 56);
           if (var2Lifetime142 != null) {
@@ -1229,7 +1229,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime151 = wm.a("normalDifficulty", (byte) 113);
           if (null != var2Lifetime151) {
-            ca.field_s = EmailValidationError.a(0, var2Lifetime151);
+            IntArrayReadRequest.field_s = EmailValidationError.a(0, var2Lifetime151);
           }
           var2Lifetime152 = wm.a("hardDifficulty", (byte) 124);
           if (var2Lifetime152 != null) {

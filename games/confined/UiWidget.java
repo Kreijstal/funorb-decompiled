@@ -165,9 +165,9 @@ class UiWidget extends IntrusiveNode {
             ta.a(114, 202, ui.field_a, 148, AwtRasterBuffer.field_g);
             ta.a(115, 400, DraggableWidgetContainer.field_J, 172, si.field_a);
             MatchingFieldValidator.field_j.draw(448, 148);
-            var2_int = pn.field_a.stringWidth(fh.field_e);
+            var2_int = pn.field_a.stringWidth(HuffmanDecoder.field_e);
             var3 = (-var2_int + 578) / 2;
-            pn.field_a.drawString(fh.field_e, var3, 76, 16777215, -1);
+            pn.field_a.drawString(HuffmanDecoder.field_e, var3, 76, 16777215, -1);
             CachedArchiveSource.a(2652240, 70, (byte) 58, 94, -8 + var3, 70);
             CachedArchiveSource.a(2652240, 70, (byte) 126, 94, 94, 166);
             CachedArchiveSource.a(2652240, 70, (byte) 23, 484, var3 - (-var2_int - 8), 70);

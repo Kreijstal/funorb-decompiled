@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ca extends IntrusiveNode {
+final class IntArrayReadRequest extends IntrusiveNode {
     static PcmSample field_r;
     int[] field_p;
     int field_m;
@@ -21,11 +21,11 @@ final class ca extends IntrusiveNode {
         field_n = null;
     }
 
-    private ca() throws Throwable {
+    private IntArrayReadRequest() throws Throwable {
         throw new Error();
     }
 
-    final static void c(int param0) {
+    final static void buildNextPaletteChunk(int param0) {
         if (da.field_h > 0) {
           TriangleRasterizer.buildColorPaletteRange(nl.field_c, nl.field_c + 64);
           nl.field_c = 64 + nl.field_c & 511;
@@ -39,7 +39,7 @@ final class ca extends IntrusiveNode {
     final static void a(int param0, int param1) {
         oc.b(1);
         if (param1 != -1856653215) {
-          ca.a(19, -59);
+          IntArrayReadRequest.a(19, -59);
         }
     }
 

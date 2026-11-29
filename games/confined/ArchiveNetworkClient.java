@@ -166,7 +166,7 @@ abstract class ArchiveNetworkClient {
           if (GuestPlayConfirmationForm.field_H < 150) {
             ResourceArchive.field_a.drawHalfSize(var3, var4);
           } else {
-            ad.field_b.drawWithOpacity(var3 + 15, var4 + 10, var5);
+            ArchiveLoadingProgress.field_b.drawWithOpacity(var3 + 15, var4 + 10, var5);
           }
           var6 = GuestPlayConfirmationForm.field_H - 125;
           if (var6 <= 0) {
@@ -275,7 +275,7 @@ abstract class ArchiveNetworkClient {
           }
           return;
         }
-        ad.field_b.drawWithOpacity(var3 + 15, var4 + 10, var5);
+        ArchiveLoadingProgress.field_b.drawWithOpacity(var3 + 15, var4 + 10, var5);
         var6Lifetime2 = GuestPlayConfirmationForm.field_H - 125;
         if (var6Lifetime2 <= 0) {
           var6Lifetime2 = GuestPlayConfirmationForm.field_H - 140;

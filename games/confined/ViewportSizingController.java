@@ -127,14 +127,14 @@ final class ViewportSizingController {
 
     final static boolean hasReadyReflectionCheck(boolean param0) {
         int var2 = 0;
-        dg var1 = null;
+        ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
-        dg var4 = null;
+        ReflectionCheckRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = Confined.field_J ? 1 : 0;
         try {
-          var4 = (dg) (af.field_cb.beginForward(-115));
+          var4 = (ReflectionCheckRequest) (af.field_cb.beginForward(-115));
           var1 = var4;
           if (var1 == null) {
             return false;

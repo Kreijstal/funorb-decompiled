@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AccountServiceResult {
-    static ha[] field_e;
+    static HighscoreGroup[] field_e;
     static boolean field_h;
     int statusCode;
     boolean success;
@@ -104,10 +104,10 @@ final class AccountServiceResult {
 
     static {
         int var0 = 0;
-        field_e = new ha[255];
+        field_e = new HighscoreGroup[255];
         field_h = false;
         for (var0 = 0; var0 < field_e.length; var0++) {
-          field_e[var0] = new ha();
+          field_e[var0] = new HighscoreGroup();
         }
         field_d = "Accept";
     }

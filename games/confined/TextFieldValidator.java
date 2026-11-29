@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class TextFieldValidator extends DebouncedFieldValidator implements TextFieldListener {
-    static gd field_f;
+    static ProgressMarkerRequest field_f;
     static int[] field_g;
     private EditableTextField field_e;
 
@@ -11,7 +11,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     public final void onTextSubmitted(EditableTextField param0, byte param1) {
         try {
           if (param1 != 83) {
-            field_f = (gd) null;
+            field_f = (ProgressMarkerRequest) null;
           }
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "mf.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
