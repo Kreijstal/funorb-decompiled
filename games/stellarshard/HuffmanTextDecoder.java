@@ -85,10 +85,10 @@ final class HuffmanTextDecoder {
           if (param1 < 108) {
             HuffmanTextDecoder.clearHuffmanSupportReferences(-57);
           }
-          if (!ProxyAuthenticationRequiredException.a(param2, (byte) -5, param0, param4)) {
+          if (!ProxyAuthenticationRequiredException.decodeArchivedSpriteSheet(param2, (byte) -5, param0, param4)) {
             return null;
           }
-          stackIn_6_0 = DirectByteStorage.a(2376, param3.getFile(param4, 16, param0));
+          stackIn_6_0 = DirectByteStorage.createBitmapFontFromDecodedGlyphs(2376, param3.getFile(param4, 16, param0));
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -33,7 +33,7 @@ class EditableTextField extends InteractiveWidget {
           }
           var5_int = param2.getGroupIdByName(param0, (byte) -118);
           var6 = param2.getFileIdByName(var5_int, param1, (byte) -11);
-          stackIn_3_0 = BufferedRandomAccessFile.a(var5_int, param4, param2, (byte) -39, var6);
+          stackIn_3_0 = BufferedRandomAccessFile.loadCoverageBitmapFontById(var5_int, param4, param2, (byte) -39, var6);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -318,7 +318,7 @@ class EditableTextField extends InteractiveWidget {
           var10 = var8;
           var3 = var10.readUnsignedByte(4);
           var10.beginBitAccess(8);
-          TooltipState.field_d = IntrusiveNodeHashTable.a(var10, -1);
+          TooltipState.field_d = IntrusiveNodeHashTable.readStartupMeshMaterials(var10, -1);
           RegistrationAgreementPane.field_B = new StartupLogoMesh[var3];
           ClientRecordNode.field_s = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {

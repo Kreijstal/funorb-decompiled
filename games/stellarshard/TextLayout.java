@@ -7,7 +7,7 @@ abstract class TextLayout {
     static OverlayUiTheme field_d;
     static String field_c;
 
-    final static void a(int param0, int param1, int param2, int param3, int[] param4, byte param5, int param6, int param7, int param8, int param9) {
+    final static void drawHalfBlendedRgbGradientSpan(int param0, int param1, int param2, int param3, int[] param4, byte param5, int param6, int param7, int param8, int param9) {
         int[] var10 = null;
         int var11 = 0;
         int var12 = 0;
@@ -213,7 +213,7 @@ abstract class TextLayout {
         var7 = stellarshard.field_B;
         if (param0) {
           var8 = (int[]) null;
-          TextLayout.a(67, 4, 37, 82, (int[]) null, (byte) 83, 103, -77, 12, -12);
+          TextLayout.drawHalfBlendedRgbGradientSpan(67, 4, 37, 82, (int[]) null, (byte) 83, 103, -77, 12, -12);
         }
         var2 = -1;
         if (null != this.field_a) {
@@ -231,12 +231,12 @@ abstract class TextLayout {
         return var2;
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void setPendingAccountNameValidationResponse(byte param0, boolean param1) {
         SecondaryNodeQueue.field_f.setValidationResponse(param1, true);
         int var2 = 101 % ((param0 + 86) / 33);
     }
 
-    final static void a(byte param0, int param1) {
+    final static void resendHighscoreSubmissionsAndRankingQueries(byte param0, int param1) {
         int var3 = 0;
         PendingHighscoreSubmission var4 = null;
         PendingRankingTableRequest var5 = null;
@@ -250,11 +250,11 @@ abstract class TextLayout {
             var4 = (PendingHighscoreSubmission) (AccountValidationStatus.field_f.nextForward((byte) 120));
           }
           if (param0 >= -104) {
-            TextLayout.a((byte) -101, false);
+            TextLayout.setPendingAccountNameValidationResponse((byte) -101, false);
           }
           var5 = (PendingRankingTableRequest) (DefaultTextWidgetRenderer.field_g.beginForward(-91));
           while (var5 != null) {
-            RichTextLayout.a(param1, var5, 77);
+            RichTextLayout.writeRankingTableRequestPacket(param1, var5, 77);
             var5 = (PendingRankingTableRequest) (DefaultTextWidgetRenderer.field_g.nextForward((byte) -121));
           }
           return;

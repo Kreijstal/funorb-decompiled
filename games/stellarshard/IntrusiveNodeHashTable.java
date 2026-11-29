@@ -8,11 +8,11 @@ final class IntrusiveNodeHashTable {
     private int field_e;
     private IntrusiveNode[] field_b;
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void setSessionMenuTextColors(int param0, int param1, int param2, int param3) {
         AccountTextCharacterCheck.field_b = param3;
         if (param0 != 11130) {
           PrimaryContactEntry var5 = (PrimaryContactEntry) null;
-          IntrusiveNodeHashTable.a((PrimaryContactEntry) null, -29, (PrimaryContactEntry) null);
+          IntrusiveNodeHashTable.sortsAfterContact((PrimaryContactEntry) null, -29, (PrimaryContactEntry) null);
         }
         NameSuggestionsPanel.field_G = param1;
         PendingProgressSubmission.field_k = param2;
@@ -36,7 +36,7 @@ final class IntrusiveNodeHashTable {
         return null;
     }
 
-    final static boolean a(PrimaryContactEntry param0, int param1, PrimaryContactEntry param2) {
+    final static boolean sortsAfterContact(PrimaryContactEntry param0, int param1, PrimaryContactEntry param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -59,7 +59,7 @@ final class IntrusiveNodeHashTable {
           }
           if (param1 != 200) {
             var5 = (PrimaryContactEntry) null;
-            IntrusiveNodeHashTable.a((PrimaryContactEntry) null, 15, (PrimaryContactEntry) null);
+            IntrusiveNodeHashTable.sortsAfterContact((PrimaryContactEntry) null, 15, (PrimaryContactEntry) null);
           }
           if (HighscorePlayerInfo.field_f != param0.field_pb) {
             if (param0.field_pb == null) {
@@ -116,7 +116,7 @@ final class IntrusiveNodeHashTable {
         return var2;
     }
 
-    final static MeshFaceMaterial[] a(CipheredBitPacketBuffer param0, int param1) {
+    final static MeshFaceMaterial[] readStartupMeshMaterials(CipheredBitPacketBuffer param0, int param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

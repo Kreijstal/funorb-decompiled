@@ -473,14 +473,14 @@ final class StartupLogoMesh {
             }
             if (var2 != 4) {
               GameEntity.reportClientError(106, "F1: " + LoginMethodPreference.formatInboundPacketDebug((byte) -108), (Throwable) null);
-              IntrusiveDeque.c(-2290);
+              IntrusiveDeque.closeGameSocket(-2290);
               return;
             }
             ClientRecordNode.field_r = 1;
             var3 = var1.readString((byte) 117);
             HighscorePlayerInfo.field_f = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(4);
-            ValidatedTextField.b((byte) 105, var4);
+            ValidatedTextField.applyPackedSocialSettings((byte) 105, var4);
             return;
           }
           if (GameApplet.field_k == null) {
@@ -518,7 +518,7 @@ final class StartupLogoMesh {
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var7 != null) {
-              stackOut_53_0 = IntrusiveNodeHashTable.a(var7, 200, var6);
+              stackOut_53_0 = IntrusiveNodeHashTable.sortsAfterContact(var7, 200, var6);
               stackIn_61_0 = stackOut_53_0 ? 1 : 0;
               stackIn_54_0 = stackOut_53_0;
               decompiledFrameRemainder0 = (var8 == 0);
@@ -603,7 +603,7 @@ final class StartupLogoMesh {
             var1.indexOf('@') >= 0) {
             var1 = "";
           }
-          stackIn_9_0 = new LoginIdentifier(StatefulSpriteWidgetRenderer.getAccountLoginIdentifier(-5), DirectByteStorage.a((byte) 105));
+          stackIn_9_0 = new LoginIdentifier(StatefulSpriteWidgetRenderer.getAccountLoginIdentifier(-5), DirectByteStorage.isAccountNameCheckRequested((byte) 105));
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

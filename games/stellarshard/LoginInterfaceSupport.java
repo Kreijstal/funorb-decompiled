@@ -15,7 +15,7 @@ final class LoginInterfaceSupport {
     final static void handleRankingAcknowledgement(int param0) {
         PendingRankingRequest var1 = (PendingRankingRequest) (ByteStorage.field_c.beginForward(-103));
         if (var1 == null) {
-          IntrusiveDeque.c(-2290);
+          IntrusiveDeque.closeGameSocket(-2290);
           return;
         }
         CipheredBitPacketBuffer var2 = EditableTextField.field_N;

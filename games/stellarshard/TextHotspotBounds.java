@@ -262,7 +262,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             for (var18 = 0; var18 < 3; var18++) {
               RichTextLayout.field_u[var18] = RichTextLayout.field_u[var18] + ClientRecordNode.field_s[var15][var18];
             }
-            RasterBuffer.a(var17, (byte) -116, RichTextLayout.field_u, true, false, GzipDecompressor.field_a, false);
+            RasterBuffer.projectMeshAndBucketFaces(var17, (byte) -116, RichTextLayout.field_u, true, false, GzipDecompressor.field_a, false);
             IconCheckboxRenderer.drawLitStartupMeshFaces(-62, var8Lifetime1, var13Lifetime1, var7Lifetime1, var12Lifetime1, var14, var17, var9Lifetime1);
           }
           return;

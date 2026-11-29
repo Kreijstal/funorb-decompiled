@@ -41,7 +41,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void a(int param0) {
+    final static void requestGuestPlay(int param0) {
         if (param0 != 3) {
           field_f = 37;
           MeshDepthBuckets.setPendingAccountDialogAction(4, (byte) -72);

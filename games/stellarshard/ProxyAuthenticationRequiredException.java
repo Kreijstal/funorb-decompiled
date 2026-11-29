@@ -13,7 +13,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         super(param0);
     }
 
-    final static boolean a(ResourceArchive param0, byte param1, int param2, int param3) {
+    final static boolean decodeArchivedSpriteSheet(ResourceArchive param0, byte param1, int param2, int param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         byte[] var5 = null;

@@ -19,10 +19,10 @@ class UiWidget extends IntrusiveNode {
     static Sprite field_s;
     int field_w;
 
-    public static void b(boolean param0) {
+    public static void clearWidgetSpriteReference(boolean param0) {
         field_s = null;
         if (!param0) {
-          UiWidget.c((byte) -1);
+          UiWidget.initializeStandaloneLoginFlow((byte) -1);
         }
     }
 
@@ -572,12 +572,12 @@ class UiWidget extends IntrusiveNode {
         return false;
     }
 
-    final static void c(byte param0) {
+    final static void initializeStandaloneLoginFlow(byte param0) {
         if (param0 != -94) {
           field_s = (Sprite) null;
           if (OverlayUiTheme.field_a) {
             PcmResampler.field_d = true;
-            FullscreenFocusCanvas.a(true, -844);
+            FullscreenFocusCanvas.showLoginPanelWithDefaults(true, -844);
             RankingRequestState.field_d = 0;
             return;
           }
@@ -585,7 +585,7 @@ class UiWidget extends IntrusiveNode {
         }
         if (OverlayUiTheme.field_a) {
           PcmResampler.field_d = true;
-          FullscreenFocusCanvas.a(true, -844);
+          FullscreenFocusCanvas.showLoginPanelWithDefaults(true, -844);
           RankingRequestState.field_d = 0;
           return;
         }
@@ -733,7 +733,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1) {
-            UiWidget.b(false);
+            UiWidget.clearWidgetSpriteReference(false);
           }
           if (this.beginDebugTreeEntry((byte) 55, param3, param2, param0)) {
             this.appendDebugProperties((byte) 126, param0, param2, param3);
@@ -897,7 +897,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0, int param1, int param2) {
+    final static void ensureRankingWorkspaceCapacity(byte param0, int param1, int param2) {
         if (AccountNameAvailabilityValidator.field_n != null &&
           AccountNameAvailabilityValidator.field_n.length >= param1) {
           if (null == GuestPlayConfirmationForm.field_B) {

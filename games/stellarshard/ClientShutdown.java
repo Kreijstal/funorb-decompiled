@@ -18,20 +18,20 @@ final class ClientShutdown {
         MouseHandlerCleanup.releaseMouseHandler(126);
         if (!param0) {
           DefaultTextWidgetRenderer.closeArchiveAndCacheServices(true);
-          if (EmailFormatValidator.e((byte) 58)) {
+          if (EmailFormatValidator.hasGameSocketAtOrPastLoginReply((byte) 58)) {
             StandardContentDialog.field_fb.writeCipheredByte(1, 950);
             GamePacketState.flushGamePackets((byte) -96, 0);
           }
-          IntrusiveDeque.c(-2290);
+          IntrusiveDeque.closeGameSocket(-2290);
           return;
         }
         field_d = -85L;
         DefaultTextWidgetRenderer.closeArchiveAndCacheServices(!param0 ? true : false);
-        if (EmailFormatValidator.e((byte) 58)) {
+        if (EmailFormatValidator.hasGameSocketAtOrPastLoginReply((byte) 58)) {
           StandardContentDialog.field_fb.writeCipheredByte(1, 950);
           GamePacketState.flushGamePackets((byte) -96, 0);
         }
-        IntrusiveDeque.c(-2290);
+        IntrusiveDeque.closeGameSocket(-2290);
     }
 
     public static void resetStaticState(int param0) {

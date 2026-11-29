@@ -96,7 +96,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
     }
 
     final static void refreshLoginAndProgressDialogs(byte param0) {
-        RasterBuffer.a(true);
+        RasterBuffer.settleDialogsAndResetTooltip(true);
         if (param0 != 109) {
           String var2 = (String) null;
           DelegatingCanvas.getOrRefreshAccountNameValidation((String) null, false);

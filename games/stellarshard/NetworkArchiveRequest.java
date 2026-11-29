@@ -20,7 +20,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         return 100 * this.field_G.position / (-this.field_F + this.field_G.payload.length);
     }
 
-    final static void a(int param0, NineSliceFrame param1, int param2, int param3, int param4, NineSliceFrame param5) {
+    final static void configureSessionOptionFrames(int param0, NineSliceFrame param1, int param2, int param3, int param4, NineSliceFrame param5) {
         PendingByteArrayRequest.field_k = param3;
         Base37LoginCredentials.field_h = param2;
         if (param0 != 14835) {

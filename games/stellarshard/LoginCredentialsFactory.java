@@ -49,7 +49,7 @@ final class LoginCredentialsFactory {
                 break;
               }
               var7_ref_String = param0.substring(2 + var6_int, var5);
-              if (!RichTextWidget.a((byte) 19, (CharSequence) ((Object) var7_ref_String))) {
+              if (!RichTextWidget.canParseDecimalInt((byte) 19, (CharSequence) ((Object) var7_ref_String))) {
                 continue;
               }
               if (var5 >= var3_int) {
@@ -82,7 +82,7 @@ final class LoginCredentialsFactory {
               break;
             }
             var9 = param0.substring(2 + var8Lifetime1, var5Lifetime1);
-            if (!RichTextWidget.a((byte) 19, (CharSequence) ((Object) var9))) {
+            if (!RichTextWidget.canParseDecimalInt((byte) 19, (CharSequence) ((Object) var9))) {
               continue;
             }
             if (var5Lifetime1 >= var3_int) {
@@ -176,7 +176,7 @@ final class LoginCredentialsFactory {
             var8 = (CharSequence) ((Object) param3);
             var4_long = CheckboxWidget.encodeBase37AccountName(var8, (byte) -35);
           }
-          stackIn_6_0 = ArchiveProvider.a(var4_long, (String) (var6), -79, param0, param2);
+          stackIn_6_0 = ArchiveProvider.createLoginCredentials(var4_long, (String) (var6), -79, param0, param2);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

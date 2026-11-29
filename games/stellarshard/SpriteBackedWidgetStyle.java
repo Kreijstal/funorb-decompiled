@@ -163,7 +163,7 @@ final class SpriteBackedWidgetStyle {
             ValidationStatusIcon.field_F = ModalDialogHost.joinCharSequences(new CharSequence[]{(CharSequence) ((Object) ValidationStatusIcon.field_F), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) SocketConnector.field_a)}, (byte) 127);
           }
           ModalDialogHost.field_G.closeDialog(3);
-          PcmResampler.b(-21923);
+          PcmResampler.showProgressNotice(-21923);
         }
     }
 

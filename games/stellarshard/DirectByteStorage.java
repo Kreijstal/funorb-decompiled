@@ -16,18 +16,18 @@ final class DirectByteStorage extends ByteStorage {
         return var4;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isAccountNameCheckRequested(byte param0) {
         if (param0 >= 72) {
           return DiskArchiveRequest.field_E == AccountUiStep.field_a ? true : false;
         }
         byte[] var2 = (byte[]) null;
-        DirectByteStorage.a(53, (byte[]) null);
+        DirectByteStorage.createBitmapFontFromDecodedGlyphs(53, (byte[]) null);
         return DiskArchiveRequest.field_E == AccountUiStep.field_a ? true : false;
     }
 
-    public static void c(int param0) {
+    public static void clearBottomFrameSprites(int param0) {
         if (param0 != -17002) {
-          DirectByteStorage.a((byte) -29);
+          DirectByteStorage.isAccountNameCheckRequested((byte) -29);
           field_g = null;
           return;
         }
@@ -45,7 +45,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static CoverageBitmapFont a(int param0, byte[] param1) {
+    final static CoverageBitmapFont createBitmapFontFromDecodedGlyphs(int param0, byte[] param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;
@@ -63,7 +63,7 @@ final class DirectByteStorage extends ByteStorage {
           if (param0 != 2376) {
             field_g = (Sprite[]) null;
           }
-          ResizableModalDialog.f((byte) -62);
+          ResizableModalDialog.clearSpriteDecoderScratch((byte) -62);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

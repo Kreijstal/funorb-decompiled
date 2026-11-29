@@ -42,12 +42,12 @@ final class ChatHistory {
             var3 = SessionInputState.field_j[LoginCredentialKind.field_i.field_f];
             if (var3 == 2 ||
               var3 == 5) {
-              ContentTransitionDialog.l(-12128);
+              ContentTransitionDialog.clearSessionMenuResources(-12128);
             }
           } else {
             if (var2 != 0 &&
               2 != NetworkGameClient.field_s) {
-              ContentTransitionDialog.l(-12128);
+              ContentTransitionDialog.clearSessionMenuResources(-12128);
             }
           }
           if (var3 == 0 &&

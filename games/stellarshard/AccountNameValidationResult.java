@@ -18,7 +18,7 @@ final class AccountNameValidationResult {
         try {
           FullscreenFocusCanvas.field_a = param3;
           AccountValidationStatus.field_c = param1;
-          WhirlpoolHasher.a(param2, 12757, NameSuggestionsPanel.field_H);
+          WhirlpoolHasher.showLoginProgressDialog(param2, 12757, NameSuggestionsPanel.field_H);
           if (param0 != 12) {
             String var5 = (String) null;
             AccountNameValidationResult.showLoginDialogWithCredentials(20, (String) null, true, (String) null);
@@ -75,7 +75,7 @@ final class AccountNameValidationResult {
           var5.field_q = param1;
           var5.field_t = param4;
           DefaultTextWidgetRenderer.field_g.addLast(param3 ^ -69, var5);
-          RichTextLayout.a(param0, var5, 31);
+          RichTextLayout.writeRankingTableRequestPacket(param0, var5, 31);
           return var5;
         }
         return (PendingRankingTableRequest) null;

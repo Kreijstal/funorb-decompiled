@@ -58,9 +58,9 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         super(param0, param1, param2);
     }
 
-    final static void b(byte param0, int param1) {
+    final static void applyPackedSocialSettings(byte param0, int param1) {
         if (param0 != 105) {
-          ValidatedTextField.e((byte) -67);
+          ValidatedTextField.findFreeGameEntitySlot((byte) -67);
         }
         TextFieldValidator.field_h = (param1 & 54) >> 4;
         if (!(TextFieldValidator.field_h <= 2)) {
@@ -98,7 +98,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static int e(byte param0) {
+    final static int findFreeGameEntitySlot(byte param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;

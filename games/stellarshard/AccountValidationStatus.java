@@ -26,7 +26,7 @@ final class AccountValidationStatus {
             stackIn_2_0 = (Sprite[]) null;
             return stackIn_2_0;
           }
-          if (ProxyAuthenticationRequiredException.a(param2, (byte) -5, param1, param0)) {
+          if (ProxyAuthenticationRequiredException.decodeArchivedSpriteSheet(param2, (byte) -5, param1, param0)) {
             stackIn_7_0 = SavedRasterState.buildDecodedRgbSpriteFrames(false);
             return stackIn_7_0;
           }

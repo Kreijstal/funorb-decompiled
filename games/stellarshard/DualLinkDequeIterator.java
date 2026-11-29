@@ -18,7 +18,7 @@ final class DualLinkDequeIterator implements Iterator {
         return this.field_h != this.field_a.field_b;
     }
 
-    final static String a(CharSequence param0, boolean param1, byte param2) {
+    final static String getDisplayNameFormatError(CharSequence param0, boolean param1, byte param2) {
         int var6 = 0;
         String stackIn_4_0 = null;
         String stackIn_11_0 = null;
@@ -44,7 +44,7 @@ final class DualLinkDequeIterator implements Iterator {
           }
           var3_int = param0.length();
           if (param2 != 3) {
-            DualLinkDequeIterator.a(true);
+            DualLinkDequeIterator.clearNameAndMenuSupportReferences(true);
           }
           if (1 <= var3_int &&
             var3_int <= 12) {
@@ -95,7 +95,7 @@ final class DualLinkDequeIterator implements Iterator {
         }
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAllowedNameCharacter(int param0, char param1) {
         char[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -170,9 +170,9 @@ final class DualLinkDequeIterator implements Iterator {
         return var1;
     }
 
-    public static void a(boolean param0) {
+    public static void clearNameAndMenuSupportReferences(boolean param0) {
         if (param0) {
-          DualLinkDequeIterator.a(54, 'v');
+          DualLinkDequeIterator.isAllowedNameCharacter(54, 'v');
         }
         field_e = null;
         field_g = null;

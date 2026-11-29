@@ -316,7 +316,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static void a(int param0, PendingRankingTableRequest param1, int param2) {
+    final static void writeRankingTableRequestPacket(int param0, PendingRankingTableRequest param1, int param2) {
         CipheredBitPacketBuffer var3 = null;
         try {
           var3 = StandardContentDialog.field_fb;

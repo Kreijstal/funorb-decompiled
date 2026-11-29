@@ -433,7 +433,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (RichTextWidget.a((byte) 19, (CharSequence) ((Object) var4)) &&
+                      if (RichTextWidget.canParseDecimalInt((byte) 19, (CharSequence) ((Object) var4)) &&
                         !(10 <= ResourceArchive.parseDecimalInt((CharSequence) ((Object) var4), (byte) 125))) {
                         this.showErrorPage(1, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -494,7 +494,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 this.recreateGameCanvas(31178);
                 RichTextLayout.field_h = OverlayUiTheme.createComponentRasterBuffer((java.awt.Component) ((Object) MenuSelectionState.field_j), false, TextFieldValidator.field_j, AccountDialogInput.field_d);
                 this.initializeClient(true);
-                NetworkGameClient.field_u = EmailFormatValidator.f(-17887);
+                NetworkGameClient.field_u = EmailFormatValidator.createGameFrameTimer(-17887);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (SoundCache.field_h != 0L) {

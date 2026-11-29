@@ -120,7 +120,7 @@ final class HighscoreResponseHandler {
               break;
             }
             if (var4 == null) {
-              IntrusiveDeque.c(-2290);
+              IntrusiveDeque.closeGameSocket(-2290);
               return;
             }
             var5 = var28.readUnsignedByte(4);
@@ -219,7 +219,7 @@ final class HighscoreResponseHandler {
               break;
             }
             if (var6_ref_nf == null) {
-              IntrusiveDeque.c(-2290);
+              IntrusiveDeque.closeGameSocket(-2290);
               return;
             }
             var6_ref_nf.field_k = var4_long;
@@ -227,7 +227,7 @@ final class HighscoreResponseHandler {
             return;
           }
           GameEntity.reportClientError(-121, "HS1: " + LoginMethodPreference.formatInboundPacketDebug((byte) -106), (Throwable) null);
-          IntrusiveDeque.c(param0 ^ 2289);
+          IntrusiveDeque.closeGameSocket(param0 ^ 2289);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

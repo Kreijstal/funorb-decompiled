@@ -34,7 +34,7 @@ final class SavedRasterState extends IntrusiveNode {
           }
           var1[var2] = new Sprite(StripedProgressWidget.field_G, AccountCreationActions.field_b, ArchiveGroupLoadingStatus.field_c[var2], RasterBuffer.field_c[var2], ArchiveLoadStep.field_b[var2], ClientClock.field_d[var2], var5);
         }
-        ResizableModalDialog.f((byte) -45);
+        ResizableModalDialog.clearSpriteDecoderScratch((byte) -45);
         return var1;
     }
 

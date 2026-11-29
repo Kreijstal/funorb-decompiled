@@ -19,7 +19,7 @@ final class IntrusiveDeque {
         return var2;
     }
 
-    final static void c(int param0) {
+    final static void closeGameSocket(int param0) {
         if (param0 != -2290) {
           IntrusiveDeque.clearStaticReferences(false);
         }
@@ -59,7 +59,7 @@ final class IntrusiveDeque {
         return this.sentinel == this.sentinel.next ? true : false;
     }
 
-    final static void a(Sprite param0, int param1, int param2, int param3, int param4, int param5, int param6, boolean param7) {
+    final static void expandSpriteOutline(Sprite param0, int param1, int param2, int param3, int param4, int param5, int param6, boolean param7) {
         int var16 = 0;
         int var17 = 0;
         RuntimeException stackIn_43_0 = null;

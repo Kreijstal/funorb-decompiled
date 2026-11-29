@@ -10,7 +10,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     private FieldValidator field_R;
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, DialogMessagePane.a(0));
+        super(param1, DialogMessagePane.getDefaultTextWidgetRenderer(0));
         try {
           this.field_R = param0;
           this.field_Q = param1;

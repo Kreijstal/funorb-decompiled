@@ -149,7 +149,7 @@ final class SoundCache {
               if (var9Lifetime1 == 248) {
                 AppletStartupMarker.setAppletStartupMarker(EmailLoginCredentials.getActiveApplet((byte) -64), false);
                 NodeHashTableIterator.field_a = StandardContentDialog.field_eb;
-                IntrusiveDeque.c(-2290);
+                IntrusiveDeque.closeGameSocket(-2290);
                 PendingRankingListRequest.field_u = false;
                 stackIn_33_0 = var9Lifetime1;
                 return stackIn_33_0;
@@ -175,7 +175,7 @@ final class SoundCache {
                 for (var12 = 0; var12 < var11; var12++) {
                   IndexedSpriteLoader.field_b[var12] = EditableTextField.field_N.readPrefixedString((byte) 94);
                 }
-                IntrusiveDeque.c(-2290);
+                IntrusiveDeque.closeGameSocket(-2290);
                 PendingRankingListRequest.field_u = false;
                 stackIn_45_0 = var11 + 100;
                 return stackIn_45_0;
@@ -192,7 +192,7 @@ final class SoundCache {
             } else {
               NodeHashTableIterator.field_a = EditableTextField.field_N.readString((byte) 96);
             }
-            IntrusiveDeque.c(-2290);
+            IntrusiveDeque.closeGameSocket(-2290);
             PendingRankingListRequest.field_u = false;
             stackIn_55_0 = TextHotspotBounds.field_t;
             return stackIn_55_0;

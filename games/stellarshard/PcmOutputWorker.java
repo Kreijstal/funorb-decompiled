@@ -12,7 +12,7 @@ final class PcmOutputWorker implements Runnable {
     static byte[][][] field_i;
     static String field_f;
 
-    final static void a(byte param0) {
+    final static void queueStoredAchievementUnlocksAndProgressQuery(byte param0) {
         AchievementUnlockRequest var3 = null;
         int var2 = stellarshard.field_B;
         try {
@@ -22,7 +22,7 @@ final class PcmOutputWorker implements Runnable {
             var3 = (AchievementUnlockRequest) (ResourceDataSupport.field_a.nextForward((byte) 109));
           }
           if (param0 != -125) {
-            PcmOutputWorker.a((byte) 102);
+            PcmOutputWorker.queueStoredAchievementUnlocksAndProgressQuery((byte) 102);
           }
           IntrusiveNode.field_f = ByteArrayPoolSupport.queueProgressQuery(5, 0, (byte) -124, 1);
         } catch (RuntimeException runtimeException) {

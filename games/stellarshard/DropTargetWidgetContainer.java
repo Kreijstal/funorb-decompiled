@@ -55,7 +55,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         var3 = stellarshard.field_B;
         if (param0 >= -109) {
           var4 = (CharSequence) null;
-          DropTargetWidgetContainer.a((CharSequence) null, (byte) -65);
+          DropTargetWidgetContainer.getAccountNameValidationError((CharSequence) null, (byte) -65);
         }
         var2 = param1;
         if (var2 == 32) {
@@ -232,7 +232,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static String i(int param0) {
+    final static String getCurrentDisplayNameOrEmpty(int param0) {
         if (param0 != 195) {
           return (String) null;
         }
@@ -294,7 +294,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static String a(CharSequence param0, byte param1) {
+    final static String getAccountNameValidationError(CharSequence param0, byte param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

@@ -29,7 +29,7 @@ final class GzipDecompressor {
         field_e = null;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void resendRankingListRequests(int param0, byte param1) {
         PendingRankingListRequest var5 = null;
         int var4 = stellarshard.field_B;
         try {
@@ -69,7 +69,7 @@ final class GzipDecompressor {
           var3 = var10.readUnsignedByte(4);
           if (param0 >= -57) {
             var9 = (String[]) null;
-            GzipDecompressor.a((String) null, 44, (byte) -44, (String[]) null);
+            GzipDecompressor.completeAccountNameCheck((String) null, 44, (byte) -44, (String[]) null);
           }
           var4 = var10.readInt(false);
           if (var4 >= 0 && (0 == DropTargetWidgetContainer.field_B ||
@@ -116,7 +116,7 @@ final class GzipDecompressor {
         }
     }
 
-    final static void a(String param0, int param1, byte param2, String[] param3) {
+    final static void completeAccountNameCheck(String param0, int param1, byte param2, String[] param3) {
         String[] var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;
@@ -230,7 +230,7 @@ final class GzipDecompressor {
         }
     }
 
-    final static void a(byte param0) {
+    final static void handleAccountFlagClearPacket(byte param0) {
         AccountCreationActions.field_c = false;
         if (param0 != 51) {
           field_b = -49;

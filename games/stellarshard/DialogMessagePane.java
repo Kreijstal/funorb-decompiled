@@ -34,7 +34,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         this.field_J = var3;
     }
 
-    final static Sprite[] a(ResourceArchive param0, byte param1, int param2, int param3) {
+    final static Sprite[] loadRgbOrArgbSpriteFramesById(ResourceArchive param0, byte param1, int param2, int param3) {
         RuntimeException var4 = null;
         Sprite[] stackIn_2_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -46,7 +46,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
             stackIn_2_0 = (Sprite[]) null;
             return stackIn_2_0;
           }
-          if (ProxyAuthenticationRequiredException.a(param0, (byte) -5, param3, param2)) {
+          if (ProxyAuthenticationRequiredException.decodeArchivedSpriteSheet(param0, (byte) -5, param3, param2)) {
             return DraggableWidgetContainer.buildDecodedRgbOrArgbSprites((byte) 116);
           }
           return null;
@@ -69,7 +69,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         this.field_G.drawParagraph(this.field_C, 14 + (param3 + this.field_w), 10 + param2 + this.field_k, this.field_p - 28, this.field_t, 16777215, -1, 0, 0, this.field_G.field_N);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, Sprite[] param4, int param5, BitmapFont param6, int param7, Sprite[] param8, int param9, int param10, int param11, int param12, boolean param13, int param14, BitmapFont param15) {
+    final static void configureSessionMenuThemeFromSprites(int param0, int param1, int param2, int param3, Sprite[] param4, int param5, BitmapFont param6, int param7, Sprite[] param8, int param9, int param10, int param11, int param12, boolean param13, int param14, BitmapFont param15) {
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -225,7 +225,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         }
     }
 
-    final static DefaultTextWidgetRenderer a(int param0) {
+    final static DefaultTextWidgetRenderer getDefaultTextWidgetRenderer(int param0) {
         if (param0 != 0) {
           DialogMessagePane.clearStaticReferences(true);
         }

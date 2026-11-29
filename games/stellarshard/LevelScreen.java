@@ -1289,7 +1289,7 @@ final class LevelScreen extends MenuRowController {
           }
           boolean decompiledFrameRemainder3 = true;
           if (ProxyAuthenticationRequiredException.field_c == 6) {
-            UiWidget.c((byte) -94);
+            UiWidget.initializeStandaloneLoginFlow((byte) -94);
             ProxyAuthenticationRequiredException.field_c = 7;
             decompiledFrameRemainder3 = (var14 != 0);
           }
@@ -1304,7 +1304,7 @@ final class LevelScreen extends MenuRowController {
               MouseHandler.field_g = StartupAndAchievementQueries.queueAchievementQuery(-5094, 4);
               ProxyAuthenticationRequiredException.field_c = MatchingFieldValidator.field_p;
               if (ProxyAuthenticationRequiredException.field_c == 4) {
-                PcmOutputWorker.a((byte) -125);
+                PcmOutputWorker.queueStoredAchievementUnlocksAndProgressQuery((byte) -125);
                 MeshFaceMaterial.queueSingleValueProgressQuery(-94);
                 ArchiveLoadStep.field_h.requestScoreSubmission(param0 + 42, MembershipOfferArtwork.field_c);
                 ReflectionCheckQueue.field_d = false;

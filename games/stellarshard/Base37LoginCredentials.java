@@ -139,7 +139,7 @@ class Base37LoginCredentials extends LoginCredentials {
           var5 = new StringBuilder(var4);
           for (var6 = var2_int; var3 > var6; var6++) {
             var7 = param0.charAt(var6);
-            if (DualLinkDequeIterator.a(45, (char) var7)) {
+            if (DualLinkDequeIterator.isAllowedNameCharacter(45, (char) var7)) {
               var8 = DropTargetWidgetContainer.normalizeAccountNameCharacter(-119, (char) var7);
               if (var8 != 0) {
                 discarded$0 = var5.append((char) var8);

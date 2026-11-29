@@ -30,7 +30,7 @@ class RichTextWidget extends InteractiveWidget {
         this.setBounds(param0, param2, param3, ((TextWidgetRenderer) ((Object) this.field_u)).getPreferredHeight((UiWidget) (this), 28361), 23987);
         if (param1 != -11) {
           CharSequence var6 = (CharSequence) null;
-          RichTextWidget.a((byte) -126, (CharSequence) null);
+          RichTextWidget.canParseDecimalInt((byte) -126, (CharSequence) null);
         }
     }
 
@@ -70,7 +70,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static boolean a(byte param0, CharSequence param1) {
+    final static boolean canParseDecimalInt(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -97,7 +97,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static void g(int param0) {
+    final static void resetFrameTimingHistory(int param0) {
         int var1_int = 0;
         int var2 = stellarshard.field_B;
         int var1_intLifetime1;

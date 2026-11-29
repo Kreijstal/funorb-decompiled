@@ -75,7 +75,7 @@ final class ArchiveSourceManager {
               }
               if (!param0) {
                 var8 = (CipheredBitPacketBuffer) null;
-                ArchiveSourceManager.a((byte) 94, (short[]) null, -37, (CipheredBitPacketBuffer) null);
+                ArchiveSourceManager.readPackedShortArray((byte) 94, (short[]) null, -37, (CipheredBitPacketBuffer) null);
               }
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -157,7 +157,7 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static short[] a(byte param0, short[] param1, int param2, CipheredBitPacketBuffer param3) {
+    final static short[] readPackedShortArray(byte param0, short[] param1, int param2, CipheredBitPacketBuffer param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;

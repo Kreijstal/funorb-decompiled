@@ -155,7 +155,7 @@ final class SliderRenderer implements WidgetRenderer {
             break;
           }
           if (var3 == null) {
-            IntrusiveDeque.c(-2290);
+            IntrusiveDeque.closeGameSocket(-2290);
             return;
           }
           var4 = var16.readUnsignedByte(4);
@@ -165,7 +165,7 @@ final class SliderRenderer implements WidgetRenderer {
             for (var6_int = 1; var4 > var6_int; var6_int++) {
               SocketArchiveNetworkClient.field_t[var6_int] = var14.readString((byte) 93);
             }
-            UiWidget.a((byte) -26, var4, var5);
+            UiWidget.ensureRankingWorkspaceCapacity((byte) -26, var4, var5);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               MouseWheelInput.readPackedScoreRow(var16, 12726);
               if (var6_intLifetime1 != 0) {

@@ -281,7 +281,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
           PendingProgressSubmission.getAccountIdentifierWithFallback((byte) 55);
         }
         if (var1.length() == 0) {
-          var1 = DropTargetWidgetContainer.i(195);
+          var1 = DropTargetWidgetContainer.getCurrentDisplayNameOrEmpty(195);
         }
         if (var1.length() == 0) {
           var1 = Bzip2State.field_k;

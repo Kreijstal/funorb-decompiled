@@ -43,7 +43,7 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
           if (0 == var2) {
             var3_ref_mk = (PendingClientRecord) (IntrusiveNode.field_b.beginForward(-96));
             if (var3_ref_mk == null) {
-              IntrusiveDeque.c(-2290);
+              IntrusiveDeque.closeGameSocket(-2290);
               return;
             }
             var4_int = var9.readUnsignedByte(4);
@@ -58,12 +58,12 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
               var3_ref_mk.unlink(20);
               return;
             }
-            IntrusiveDeque.c(-2290);
+            IntrusiveDeque.closeGameSocket(-2290);
             return;
           }
           if (var2 != 1) {
             GameEntity.reportClientError(-111, "A1: " + LoginMethodPreference.formatInboundPacketDebug((byte) -127), (Throwable) null);
-            IntrusiveDeque.c(-2290);
+            IntrusiveDeque.closeGameSocket(-2290);
             return;
           }
           var3 = var9.readInt(false);
@@ -79,7 +79,7 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
             var4.unlink(20);
             return;
           }
-          IntrusiveDeque.c(-2290);
+          IntrusiveDeque.closeGameSocket(-2290);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

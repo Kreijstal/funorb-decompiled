@@ -43,7 +43,7 @@ final class AchievementNotification extends IntrusiveNode {
             }
             var13 = (PendingProgressReply) (ValidatedTextField.field_W.beginForward(-78));
             if (var13 == null) {
-              IntrusiveDeque.c(-2290);
+              IntrusiveDeque.closeGameSocket(-2290);
               return;
             }
             var13.field_m = var3;
@@ -54,11 +54,11 @@ final class AchievementNotification extends IntrusiveNode {
           if (var2 != 1) {
             if (var2 != 2) {
               GameEntity.reportClientError(115, "A1: " + LoginMethodPreference.formatInboundPacketDebug((byte) -121), (Throwable) null);
-              IntrusiveDeque.c(-2290);
+              IntrusiveDeque.closeGameSocket(-2290);
             } else {
               var15 = (PendingProgressReply) (ValidatedTextField.field_W.beginForward(-98));
               if (var15 == null) {
-                IntrusiveDeque.c(-2290);
+                IntrusiveDeque.closeGameSocket(-2290);
                 return;
               }
               var15.field_m = GameApplet.newProgressReplyValues((byte) 126);
@@ -68,7 +68,7 @@ final class AchievementNotification extends IntrusiveNode {
           } else {
             var12 = (PendingProgressSubmission) (SocketConnector.field_e.beginForward(-97));
             if (var12 == null) {
-              IntrusiveDeque.c(-2290);
+              IntrusiveDeque.closeGameSocket(-2290);
               return;
             }
             var12.unlink(20);

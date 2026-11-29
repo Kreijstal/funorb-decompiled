@@ -268,7 +268,7 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static BinaryBitmapFont a(int param0, ResourceArchive param1, ResourceArchive param2, byte param3, int param4) {
+    final static BinaryBitmapFont loadCoverageBitmapFontById(int param0, ResourceArchive param1, ResourceArchive param2, byte param3, int param4) {
         RuntimeException var5 = null;
         BinaryBitmapFont stackIn_2_0 = null;
         Object stackIn_5_0 = null;
@@ -284,8 +284,8 @@ final class BufferedRandomAccessFile {
             stackIn_2_0 = (BinaryBitmapFont) null;
             return stackIn_2_0;
           }
-          if (ProxyAuthenticationRequiredException.a(param2, (byte) -5, param0, param4)) {
-            stackIn_7_0 = WhirlpoolHasher.a(param1.getFile(param4, 16, param0), 1);
+          if (ProxyAuthenticationRequiredException.decodeArchivedSpriteSheet(param2, (byte) -5, param0, param4)) {
+            stackIn_7_0 = WhirlpoolHasher.createCoverageFontFromDecodedGlyphs(param1.getFile(param4, 16, param0), 1);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;

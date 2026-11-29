@@ -16,7 +16,7 @@ class IntrusiveNode {
     final static void setLoginTextAndRequestAction(String param0, int param1) {
         try {
           SliderRenderer.setOptionalLoginText(param1 ^ -11, param0);
-          WhirlpoolHasher.a(false, param1 + 12660, NameSuggestionsPanel.field_H);
+          WhirlpoolHasher.showLoginProgressDialog(false, param1 + 12660, NameSuggestionsPanel.field_H);
           if (param1 != 97) {
             IntrusiveNode.resetStaticState((byte) -95);
           }

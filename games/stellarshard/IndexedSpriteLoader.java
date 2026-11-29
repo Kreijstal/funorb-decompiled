@@ -17,7 +17,7 @@ final class IndexedSpriteLoader {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!ProxyAuthenticationRequiredException.a(param1, (byte) -5, param0, param2)) {
+          if (!ProxyAuthenticationRequiredException.decodeArchivedSpriteSheet(param1, (byte) -5, param0, param2)) {
             stackIn_2_0 = null;
             return (IndexedSprite) (stackIn_2_0);
           }

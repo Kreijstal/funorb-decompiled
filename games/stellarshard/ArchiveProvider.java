@@ -8,7 +8,7 @@ abstract class ArchiveProvider {
     static String field_b;
     static char[] field_a;
 
-    final static LoginCredentials a(long param0, String param1, int param2, String param3, boolean param4) {
+    final static LoginCredentials createLoginCredentials(long param0, String param1, int param2, String param3, boolean param4) {
         RuntimeException var6 = null;
         LoginCredentials stackIn_2_0 = null;
         EmailLoginCredentials stackIn_6_0 = null;

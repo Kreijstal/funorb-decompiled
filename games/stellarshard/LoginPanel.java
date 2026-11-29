@@ -362,7 +362,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
               if (param2 == this.field_J) {
                 if (!this.field_P) {
                   if (!this.field_N) {
-                    DiskCacheWorker.a(3);
+                    DiskCacheWorker.requestGuestPlay(3);
                   } else {
                     OverlayUiTheme.showAccountOptions((byte) 57);
                   }

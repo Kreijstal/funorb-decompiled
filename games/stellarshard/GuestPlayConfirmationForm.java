@@ -10,7 +10,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
     private InteractiveWidget field_F;
     static int field_H;
 
-    final static String a(int param0, byte[] param1) {
+    final static String decodeCp1252Bytes(int param0, byte[] param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -74,7 +74,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         field_B = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingProgressRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         PendingProgressSubmission var4 = null;
@@ -126,7 +126,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           if (this.field_I != param2) {
             return;
           }
-          PcmResampler.a(!param3);
+          PcmResampler.showProgressAndOptionallyRequestGuestPlay(!param3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -66,7 +66,7 @@ final class ResourceArchive {
           var5 = -50 / ((19 - param1) / 61);
           var4_int = param3.getGroupIdByName(param0, (byte) -118);
           var6 = param3.getFileIdByName(var4_int, param2, (byte) -11);
-          stackIn_1_0 = DialogMessagePane.a(param3, (byte) -78, var6, var4_int);
+          stackIn_1_0 = DialogMessagePane.loadRgbOrArgbSpriteFramesById(param3, (byte) -78, var6, var4_int);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -252,32 +252,32 @@ final class ResourceArchive {
           var4 = ImageProducerRasterBuffer.readBooleanBit(param1, (byte) -44) ? 1 : 0;
           var5 = new StartupLogoMesh();
           var5.field_n = (short)param1.readBits(16, 8);
-          var5.field_f = ArchiveSourceManager.a((byte) 87, var5.field_f, param0, param1);
-          var5.field_b = ArchiveSourceManager.a((byte) 120, var5.field_b, 16, param1);
-          var5.field_a = ArchiveSourceManager.a((byte) 91, var5.field_a, 16, param1);
+          var5.field_f = ArchiveSourceManager.readPackedShortArray((byte) 87, var5.field_f, param0, param1);
+          var5.field_b = ArchiveSourceManager.readPackedShortArray((byte) 120, var5.field_b, 16, param1);
+          var5.field_a = ArchiveSourceManager.readPackedShortArray((byte) 91, var5.field_a, 16, param1);
           var5.field_C = (short)param1.readBits(16, 8);
-          var5.field_l = ArchiveSourceManager.a((byte) 99, var5.field_l, 16, param1);
-          var5.field_z = ArchiveSourceManager.a((byte) 96, var5.field_z, 16, param1);
-          var5.field_m = ArchiveSourceManager.a((byte) 82, var5.field_m, 16, param1);
+          var5.field_l = ArchiveSourceManager.readPackedShortArray((byte) 99, var5.field_l, 16, param1);
+          var5.field_z = ArchiveSourceManager.readPackedShortArray((byte) 96, var5.field_z, 16, param1);
+          var5.field_m = ArchiveSourceManager.readPackedShortArray((byte) 82, var5.field_m, 16, param1);
           if (var3 != 0) {
             var5.field_D = (short)param1.readBits(16, 8);
-            var5.field_r = ArchiveSourceManager.a((byte) 106, var5.field_r, 16, param1);
-            var5.field_e = ArchiveSourceManager.a((byte) 54, var5.field_e, 16, param1);
-            var5.field_K = ArchiveSourceManager.a((byte) 34, var5.field_K, 16, param1);
-            var5.field_M = ArchiveSourceManager.a((byte) 110, var5.field_M, 16, param1);
-            var5.field_h = ArchiveSourceManager.a((byte) 84, var5.field_h, 16, param1);
-            var5.field_v = ArchiveSourceManager.a((byte) 65, var5.field_v, 16, param1);
+            var5.field_r = ArchiveSourceManager.readPackedShortArray((byte) 106, var5.field_r, 16, param1);
+            var5.field_e = ArchiveSourceManager.readPackedShortArray((byte) 54, var5.field_e, 16, param1);
+            var5.field_K = ArchiveSourceManager.readPackedShortArray((byte) 34, var5.field_K, 16, param1);
+            var5.field_M = ArchiveSourceManager.readPackedShortArray((byte) 110, var5.field_M, 16, param1);
+            var5.field_h = ArchiveSourceManager.readPackedShortArray((byte) 84, var5.field_h, 16, param1);
+            var5.field_v = ArchiveSourceManager.readPackedShortArray((byte) 65, var5.field_v, 16, param1);
           }
           if (var4 != 0) {
             param1.readBits(16, 8);
-            var5.field_H = ArchiveSourceManager.a((byte) 23, var5.field_H, 16, param1);
-            var5.field_E = ArchiveSourceManager.a((byte) 88, var5.field_E, 16, param1);
-            var5.field_P = ArchiveSourceManager.a((byte) 48, var5.field_P, 16, param1);
-            var5.field_s = ArchiveSourceManager.a((byte) 84, var5.field_s, 16, param1);
-            var5.field_I = ArchiveSourceManager.a((byte) 116, var5.field_I, 16, param1);
+            var5.field_H = ArchiveSourceManager.readPackedShortArray((byte) 23, var5.field_H, 16, param1);
+            var5.field_E = ArchiveSourceManager.readPackedShortArray((byte) 88, var5.field_E, 16, param1);
+            var5.field_P = ArchiveSourceManager.readPackedShortArray((byte) 48, var5.field_P, 16, param1);
+            var5.field_s = ArchiveSourceManager.readPackedShortArray((byte) 84, var5.field_s, 16, param1);
+            var5.field_I = ArchiveSourceManager.readPackedShortArray((byte) 116, var5.field_I, 16, param1);
           }
           if (ImageProducerRasterBuffer.readBooleanBit(param1, (byte) -79)) {
-            var5.field_c = ArchiveSourceManager.a((byte) 22, var5.field_c, 16, param1);
+            var5.field_c = ArchiveSourceManager.readPackedShortArray((byte) 22, var5.field_c, 16, param1);
           }
           if (ImageProducerRasterBuffer.readBooleanBit(param1, (byte) -126)) {
             var5.field_g = MeshFaceMaterial.readPackedByteArray(16, param1, var5.field_g, (byte) 50);

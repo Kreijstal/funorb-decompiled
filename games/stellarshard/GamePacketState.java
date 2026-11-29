@@ -55,7 +55,7 @@ final class GamePacketState {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                IntrusiveDeque.c(-2290);
+                IntrusiveDeque.closeGameSocket(-2290);
               }
               StandardContentDialog.field_fb.position = 0;
             }

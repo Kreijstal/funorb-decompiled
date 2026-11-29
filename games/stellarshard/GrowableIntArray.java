@@ -142,7 +142,7 @@ final class GrowableIntArray {
         throw new ArrayIndexOutOfBoundsException(param1);
     }
 
-    final static void b(int param0) {
+    final static void releaseStartupProgressDrawingResources(int param0) {
         RegistrationAgreementPane.field_F = null;
         if (param0 > -12) {
           return;

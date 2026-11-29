@@ -623,7 +623,7 @@ final class NineSliceFrame {
                     if (var38 == 0) {
                       if (var37 >= 0 &&
                         var37 < TriangleRasterizer.field_m) {
-                        TextLayout.a(var25, 0, var29, 0, param2, (byte) 96, var36Lifetime2 + var37, var21, var38, 0);
+                        TextLayout.drawHalfBlendedRgbGradientSpan(var25, 0, var29, 0, param2, (byte) 96, var36Lifetime2 + var37, var21, var38, 0);
                       }
                     } else {
                       var39 = (-var21 + var22) / var38;
@@ -633,9 +633,9 @@ final class NineSliceFrame {
                         var38 = -1 - var37 + TriangleRasterizer.field_m;
                       }
                       if (var37 >= 0) {
-                        TextLayout.a(var25, var41, var29, var40, param2, (byte) 71, var36Lifetime2 + var37, var21, var38, var39);
+                        TextLayout.drawHalfBlendedRgbGradientSpan(var25, var41, var29, var40, param2, (byte) 71, var36Lifetime2 + var37, var21, var38, var39);
                       } else {
-                        TextLayout.a(-(var37 * var40) + var25, var41, var29 - var41 * var37, var40, param2, (byte) 63, var36Lifetime2, var21 - var37 * var39, var37 + var38, var39);
+                        TextLayout.drawHalfBlendedRgbGradientSpan(-(var37 * var40) + var25, var41, var29 - var41 * var37, var40, param2, (byte) 63, var36Lifetime2, var21 - var37 * var39, var37 + var38, var39);
                       }
                     }
                   }
@@ -784,14 +784,14 @@ final class NineSliceFrame {
                     var37Lifetime1 = -var36Lifetime1 + (TriangleRasterizer.field_m - 1);
                   }
                   if (var36Lifetime1 < 0) {
-                    TextLayout.a(var25 - var39Lifetime1 * var36Lifetime1, var40Lifetime1, -(var40Lifetime1 * var36Lifetime1) + var29, var39Lifetime1, param2, (byte) 92, var35Lifetime1, -(var38Lifetime1 * var36Lifetime1) + var21, var37Lifetime1 + var36Lifetime1, var38Lifetime1);
+                    TextLayout.drawHalfBlendedRgbGradientSpan(var25 - var39Lifetime1 * var36Lifetime1, var40Lifetime1, -(var40Lifetime1 * var36Lifetime1) + var29, var39Lifetime1, param2, (byte) 92, var35Lifetime1, -(var38Lifetime1 * var36Lifetime1) + var21, var37Lifetime1 + var36Lifetime1, var38Lifetime1);
                   } else {
-                    TextLayout.a(var25, var40Lifetime1, var29, var39Lifetime1, param2, (byte) 77, var35Lifetime1 + var36Lifetime1, var21, var37Lifetime1, var38Lifetime1);
+                    TextLayout.drawHalfBlendedRgbGradientSpan(var25, var40Lifetime1, var29, var39Lifetime1, param2, (byte) 77, var35Lifetime1 + var36Lifetime1, var21, var37Lifetime1, var38Lifetime1);
                   }
                 } else {
                   if (var36Lifetime1 >= 0 &&
                     TriangleRasterizer.field_m > var36Lifetime1) {
-                    TextLayout.a(var25, 0, var29, 0, param2, (byte) 94, var36Lifetime1 + var35Lifetime1, var21, var37Lifetime1, 0);
+                    TextLayout.drawHalfBlendedRgbGradientSpan(var25, 0, var29, 0, param2, (byte) 94, var36Lifetime1 + var35Lifetime1, var21, var37Lifetime1, 0);
                   }
                 }
               }

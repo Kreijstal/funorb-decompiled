@@ -22,8 +22,8 @@ final class PcmResampler {
         return param0;
     }
 
-    final static void a(boolean param0) {
-        PcmResampler.b(-21923);
+    final static void showProgressAndOptionallyRequestGuestPlay(boolean param0) {
+        PcmResampler.showProgressNotice(-21923);
         if (!param0) {
           return;
         }
@@ -149,7 +149,7 @@ final class PcmResampler {
         field_a = null;
     }
 
-    final static void b(int param0) {
+    final static void showProgressNotice(int param0) {
         IsaacRandom.field_d.closeAllDialogs((byte) 109);
         if (param0 != -21923) {
           return;
@@ -160,7 +160,7 @@ final class PcmResampler {
         IsaacRandom.field_d.showDialog((byte) 72, (UiWidget) (PcmOutputWorker.field_d));
     }
 
-    final static void a(int param0, CipheredBitPacketBuffer param1) {
+    final static void writeReflectionCheckReply(int param0, CipheredBitPacketBuffer param1) {
         try {
           int var5 = 0;
           int var10_int = 0;
@@ -216,7 +216,7 @@ final class PcmResampler {
             }
             var3 = 0;
             if (param0 < 84) {
-              PcmResampler.a(false);
+              PcmResampler.showProgressAndOptionallyRequestGuestPlay(false);
             }
             for (var4 = 0; var17.field_s > var4; var4++) {
               if (null != var13.field_r[var4]) {

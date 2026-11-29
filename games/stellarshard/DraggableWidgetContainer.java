@@ -88,7 +88,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         if (param0 <= 85) {
           DraggableWidgetContainer.clearDeclaredStaticReferences(-97);
         }
-        ResizableModalDialog.f((byte) -66);
+        ResizableModalDialog.clearSpriteDecoderScratch((byte) -66);
         return var1;
     }
 

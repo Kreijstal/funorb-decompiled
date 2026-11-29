@@ -39,9 +39,9 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         field_b = null;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void showLoginPanelWithDefaults(boolean param0, int param1) {
         if (param1 != -844) {
-          FullscreenFocusCanvas.a(false, 19);
+          FullscreenFocusCanvas.showLoginPanelWithDefaults(false, 19);
           LoginHandshakeStage.showLoginPanel(param0, false, 4);
           return;
         }

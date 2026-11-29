@@ -35,7 +35,7 @@ final class ArchiveLoadStep {
           if (param3 != -2) {
             field_a = 32L;
           }
-          if (ProxyAuthenticationRequiredException.a(param0, (byte) -5, param2, param1)) {
+          if (ProxyAuthenticationRequiredException.decodeArchivedSpriteSheet(param0, (byte) -5, param2, param1)) {
             return TextFieldRenderer.buildFirstDecodedRgbSprite((byte) -118);
           }
           return null;

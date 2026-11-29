@@ -94,7 +94,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           var8++;
         }
         if (param0 != 1) {
-          ResizableModalDialog.g((byte) 122);
+          ResizableModalDialog.createPendingLoginIdentifier((byte) 122);
         }
         var4Lifetime1 = 22;
         var6Lifetime1 = 169;
@@ -134,7 +134,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
     }
 
-    final static void f(byte param0) {
+    final static void clearSpriteDecoderScratch(byte param0) {
         ClientClock.field_b = (byte[][]) null;
         ArchiveGroupLoadingStatus.field_c = null;
         if (param0 <= -33) {
@@ -227,7 +227,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         this.resizeCompleted(-21);
     }
 
-    final static LoginIdentifier g(byte param0) {
+    final static LoginIdentifier createPendingLoginIdentifier(byte param0) {
         if (param0 == 118) {
           return new LoginIdentifier(NetworkGameClient.getPendingAccountIdentifier(5), IntHashTable.shouldIncludeLoginIdentifier(18596));
         }

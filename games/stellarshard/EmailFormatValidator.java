@@ -9,7 +9,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final static FrameTimer f(int param0) {
+    final static FrameTimer createGameFrameTimer(int param0) {
         if (param0 != -17887) {
           field_l = (String) null;
           return (FrameTimer) ((Object) new NanoFrameTimer());
@@ -86,16 +86,16 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    public static void g(int param0) {
+    public static void clearRetryLabelReference(int param0) {
         field_l = null;
         if (param0 != 21403) {
-          EmailFormatValidator.e((byte) -110);
+          EmailFormatValidator.hasGameSocketAtOrPastLoginReply((byte) -110);
         }
     }
 
-    final static boolean e(byte param0) {
+    final static boolean hasGameSocketAtOrPastLoginReply(byte param0) {
         if (param0 != 58) {
-          EmailFormatValidator.f(-36);
+          EmailFormatValidator.createGameFrameTimer(-36);
           if (null == GameSocketState.field_b) {
             return false;
           }

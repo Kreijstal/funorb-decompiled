@@ -10,7 +10,7 @@ abstract class RasterBuffer {
     int field_f;
     static int field_a;
 
-    final static void a(StartupLogoMesh param0, byte param1, int[] param2, boolean param3, boolean param4, int[] param5, boolean param6) {
+    final static void projectMeshAndBucketFaces(StartupLogoMesh param0, byte param1, int[] param2, boolean param3, boolean param4, int[] param5, boolean param6) {
         int stackIn_60_0 = 0;
         int stackIn_60_1 = 0;
         int stackIn_69_0 = 0;
@@ -259,7 +259,7 @@ abstract class RasterBuffer {
 
     abstract void drawImage(int param0, java.awt.Graphics param1, int param2, int param3);
 
-    final static void a(boolean param0) {
+    final static void settleDialogsAndResetTooltip(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -281,11 +281,11 @@ abstract class RasterBuffer {
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearRasterBufferSupportReference(byte param0) {
         try {
           field_c = null;
           if (param0 <= 79) {
-            RasterBuffer.a(true);
+            RasterBuffer.settleDialogsAndResetTooltip(true);
           }
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "vi.B(" + param0 + ')');

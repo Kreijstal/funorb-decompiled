@@ -393,7 +393,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   if (QuickChatPhraseLoader.checkGameReconnectWindow(113)) {
                     stackIn_81_1 = 0;
                     stackIn_82_2 = (null != DualLinkDequeIterator.field_e);
-                    var2_int = AlphaWidgetContainer.a((NetworkGameClient) (this), stackIn_81_1, stackIn_82_2);
+                    var2_int = AlphaWidgetContainer.pollAccountMenuActions((NetworkGameClient) (this), stackIn_81_1, stackIn_82_2);
                     switch (var2_int) {
                       case 1:
                         if (null == DualLinkDequeIterator.field_e) {
@@ -683,7 +683,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          DisplayMode.entities[ValidatedTextField.e((byte) 63)] = new GameEntity(-1);
+          DisplayMode.entities[ValidatedTextField.findFreeGameEntitySlot((byte) 63)] = new GameEntity(-1);
           GamePacketState.field_a = 0;
           ClientRecordNode.field_u = null;
           TooltipUpdater.field_a = TooltipUpdater.field_a + MembershipOfferArtwork.field_c;
@@ -2874,7 +2874,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           KeyboardMappingSupport.clearKeyboardMappingReferences(false);
           AccountDialogState.clearStaticReferences(false);
           FrameTimer.clearStaticReferences(-1);
-          RasterBuffer.b((byte) 82);
+          RasterBuffer.clearRasterBufferSupportReference((byte) 82);
           ArchiveLoadingProgress.clearStaticReferences((byte) 59);
           FullscreenFocusCanvas.clearStaticReferences((byte) 88);
           ViewportSizingController.clearStaticReferences(0);
@@ -2982,7 +2982,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           DialRenderer.clearStaticReferences(25434);
           SliderRenderer.clearStaticReferences(11324);
           TextLayout.clearDeclaredStaticReferences((byte) 112);
-          UiWidget.b(true);
+          UiWidget.clearWidgetSpriteReference(true);
           InteractiveWidget.clearDeclaredStaticReferences(-8278);
           SingleChildWidgetContainer.clearStaticReferences(32);
           ModalDialog.clearStaticReferences((byte) -29);
@@ -3022,7 +3022,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           SoundFilter.clearStaticReferences();
           GameConnectionSetup.clearStaticReferences(-29297);
           RichTextLayout.clearStaticReferences((byte) 117);
-          DirectByteStorage.c(-17002);
+          DirectByteStorage.clearBottomFrameSprites(-17002);
           GrowableIntArray.resetStaticState(true);
           DraggableWidgetContainer.clearDeclaredStaticReferences(80);
           DropTargetWidgetContainer.clearStaticReferences((byte) -120);
@@ -3034,7 +3034,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           ProxySocketConnector.clearDeclaredStaticReferences((byte) 55);
           AccountDialogInput.clearStaticReferences((byte) -17);
           NodeHashTableIterator.clearStaticReferences((byte) 3);
-          DualLinkDequeIterator.a(false);
+          DualLinkDequeIterator.clearNameAndMenuSupportReferences(false);
           PendingRankingRequest.clearStaticReferences(540);
           SpriteButtonRenderer.resetStaticState(true);
           TextLinkRenderer.clearLinkRendererSupportReferences(512);
@@ -3067,7 +3067,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           TextLineMetrics.clearStaticReferences(0);
           AccountNameAvailabilityValidator.clearStaticReferences(false);
           PasswordValidator.clearDeclaredStaticReferences(3988);
-          EmailFormatValidator.g(21403);
+          EmailFormatValidator.clearRetryLabelReference(21403);
           ConfirmedEmailAvailabilityValidator.clearStaticReferences(false);
           AgeValidator.clearStaticReferences((byte) -61);
           MatchingFieldValidator.clearHighscoreSupportReferences((byte) 117);
@@ -3239,7 +3239,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                             FullscreenFrameFactory.field_a = LevelScreen.loadTrackerModuleByName(576, var4_ref2, "music/Stellar_Shard_ingame", PacketBuffer.field_n, "");
                           }
                           PacketBuffer.field_n = null;
-                          RichTextWidget.g(-33);
+                          RichTextWidget.resetFrameTimingHistory(-33);
                           return;
                         }
                         AccountPasswordRules.setStartupProgress((byte) -115, 60.0f, ArchiveGroupLoadingStatus.formatArchiveGroupLoadingProgress("", PendingProgressReply.field_o, AchievementNotification.field_m, (byte) 51, DisplayNameSelectionPanel.field_B));
@@ -3289,7 +3289,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               MeshFaceMaterial.queueSingleValueProgressQuery(-124);
             }
             EmailLoginCredentials.field_f = true;
-            RichTextWidget.g(-33);
+            RichTextWidget.resetFrameTimingHistory(-33);
             return;
           }
           if (null == FlightControlTextAndShipSprites.field_d[0]) {
@@ -3326,7 +3326,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             }
             RichTextLayout.field_h.setAsRasterTarget((byte) -107);
             OverlayUiTheme.field_c = 0;
-            RichTextWidget.g(-33);
+            RichTextWidget.resetFrameTimingHistory(-33);
             return;
           }
           if (OverlayUiTheme.field_c < 16) {
@@ -3476,7 +3476,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               AchievementNotification.field_m = null;
             }
             OverlayUiTheme.field_c = OverlayUiTheme.field_c + 1;
-            RichTextWidget.g(-33);
+            RichTextWidget.resetFrameTimingHistory(-33);
             return;
           }
           if (null == FaceNormal.field_f) {
@@ -3578,7 +3578,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             var4_array[6] = DiskArchiveRequest.loadNamedIndexedSprite("keyboard_down", LoginMethodPreference.field_a, (byte) 126, "");
             GameFontResources.field_a.setInlineSprites(var4_array, var5_ref_int__);
             FaceNormal.field_f = EditableTextField.loadNamedCoverageBitmapFont("", "b122", LoginMethodPreference.field_a, -117, MouseHandler.field_d);
-            RichTextWidget.g(-33);
+            RichTextWidget.resetFrameTimingHistory(-33);
             return;
           }
           AccountPasswordRules.setStartupProgress((byte) -65, 99.0f, LoginCredentialKind.field_g);
@@ -3674,7 +3674,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               LoginMethodPreference.field_a = null;
               stackIn_275_0 = -33;
             }
-            RichTextWidget.g(stackIn_275_0);
+            RichTextWidget.resetFrameTimingHistory(stackIn_275_0);
             return;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -3901,7 +3901,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             }
             var4 = 0;
             while (var4 < var2[var3]) {
-              DisplayMode.entities[ValidatedTextField.e((byte) 63)] = new GameEntity(var3);
+              DisplayMode.entities[ValidatedTextField.findFreeGameEntitySlot((byte) 63)] = new GameEntity(var3);
               var4++;
             }
             var3++;
@@ -3948,7 +3948,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               }
             }
           }
-          DialogMessagePane.a(stackIn_24_0, stackIn_24_1, stackIn_24_2, stackIn_25_3, (Sprite[]) null, 320, GameFontResources.field_a, 8, (Sprite[]) null, 8, 8 + GameFontResources.field_a.field_N, FaceNormal.field_f.field_N, 260, true, 240, FaceNormal.field_f);
+          DialogMessagePane.configureSessionMenuThemeFromSprites(stackIn_24_0, stackIn_24_1, stackIn_24_2, stackIn_25_3, (Sprite[]) null, 320, GameFontResources.field_a, 8, (Sprite[]) null, 8, 8 + GameFontResources.field_a.field_N, FaceNormal.field_f.field_N, 260, true, 240, FaceNormal.field_f);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -4820,15 +4820,15 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           if (null != StrongObjectCacheEntry.field_G) {
             PendingByteArrayRequest.loadLocalizedGameText(StrongObjectCacheEntry.field_G, 26949);
             StrongObjectCacheEntry.field_G = null;
-            RichTextWidget.g(-33);
+            RichTextWidget.resetFrameTimingHistory(-33);
           }
-          LoginMethodPreference.field_a = ContentTransitionDialog.a(1, 1);
-          QuickChatPhraseLoader.field_a = ContentTransitionDialog.a(1, 2);
+          LoginMethodPreference.field_a = ContentTransitionDialog.openStartupArchive(1, 1);
+          QuickChatPhraseLoader.field_a = ContentTransitionDialog.openStartupArchive(1, 2);
           var2_int = 122 / ((-3 - param0) / 34);
-          StarfieldTiles.field_b = ContentTransitionDialog.a(1, 3);
-          PacketBuffer.field_n = ContentTransitionDialog.a(1, 4);
-          MouseHandler.field_d = ContentTransitionDialog.a(1, 5);
-          AchievementNotification.field_m = ContentTransitionDialog.a(1, 7);
+          StarfieldTiles.field_b = ContentTransitionDialog.openStartupArchive(1, 3);
+          PacketBuffer.field_n = ContentTransitionDialog.openStartupArchive(1, 4);
+          MouseHandler.field_d = ContentTransitionDialog.openStartupArchive(1, 5);
+          AchievementNotification.field_m = ContentTransitionDialog.openStartupArchive(1, 7);
           AccountCreationResultPanel.setMembershipResourceArchives(SpriteState.field_u, IndexedSpriteLoader.field_a, (byte) 118);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

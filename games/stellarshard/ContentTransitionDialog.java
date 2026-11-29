@@ -62,7 +62,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         super.finishResize(param0);
     }
 
-    final static void l(int param0) {
+    final static void clearSessionMenuResources(int param0) {
         IndexedSpriteState.field_g = null;
         RichTextLayout.field_g = null;
         PcmResampler.field_g = false;
@@ -90,14 +90,14 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
     }
 
-    final static void a(int param0, int param1, String param2) {
+    final static void showLoginResult(int param0, int param1, String param2) {
         int var3_int = 0;
         try {
           SpriteState.field_r = false;
           ProgressMessageDialog.field_db = false;
           if (param1 != -8440) {
             String var4 = (String) null;
-            ContentTransitionDialog.a(-111, -58, (String) null);
+            ContentTransitionDialog.showLoginResult(-111, -58, (String) null);
           }
           if (ModalDialogHost.field_G != null &&
             ModalDialogHost.field_G.field_G) {
@@ -290,7 +290,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
     }
 
-    final static ResourceArchive a(int param0, int param1) {
+    final static ResourceArchive openStartupArchive(int param0, int param1) {
         if (param0 != 1) {
           return (ResourceArchive) null;
         }

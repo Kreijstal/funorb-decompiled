@@ -14,7 +14,7 @@ final class WhirlpoolHasher {
     private long[] field_i;
     private long[] field_j;
 
-    final static void a(byte param0) {
+    final static void resetReflectionCheckQueue(byte param0) {
         if (param0 != 15) {
           field_a = -116L;
         }
@@ -183,7 +183,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void a(boolean param0, int param1, String param2) {
+    final static void showLoginProgressDialog(boolean param0, int param1, String param2) {
         try {
           ProgressMessageDialog.field_db = true;
           ArchiveGroupLoadingStatus.field_a = param0 ? true : false;
@@ -280,7 +280,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static BinaryBitmapFont a(byte[] param0, int param1) {
+    final static BinaryBitmapFont createCoverageFontFromDecodedGlyphs(byte[] param0, int param1) {
         BinaryBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;
@@ -295,9 +295,9 @@ final class WhirlpoolHasher {
             return (BinaryBitmapFont) (stackIn_2_0);
           }
           var2 = new BinaryBitmapFont(param0, ArchiveGroupLoadingStatus.field_c, RasterBuffer.field_c, ArchiveLoadStep.field_b, ClientClock.field_d, ClientClock.field_b);
-          ResizableModalDialog.f((byte) -128);
+          ResizableModalDialog.clearSpriteDecoderScratch((byte) -128);
           if (param1 != 1) {
-            WhirlpoolHasher.a((byte) 22);
+            WhirlpoolHasher.resetReflectionCheckQueue((byte) 22);
           }
           stackIn_6_0 = var2;
           return stackIn_6_0;

@@ -1993,7 +1993,7 @@ final class GameEntity {
                       var10.field_c = 16;
                       var10.y = this.y;
                       var10.x = this.x;
-                      DisplayMode.entities[ValidatedTextField.e((byte) 63)] = var10;
+                      DisplayMode.entities[ValidatedTextField.findFreeGameEntitySlot((byte) 63)] = var10;
                     }
                   } else {
                     MembershipPreviewState.field_a = MembershipPreviewState.field_a + 1;
@@ -2002,7 +2002,7 @@ final class GameEntity {
                     var10.field_c = 16;
                     var10.y = this.y;
                     var10.x = this.x;
-                    DisplayMode.entities[ValidatedTextField.e((byte) 63)] = var10;
+                    DisplayMode.entities[ValidatedTextField.findFreeGameEntitySlot((byte) 63)] = var10;
                   }
                 }
               }
@@ -2016,7 +2016,7 @@ final class GameEntity {
               SpriteButtonRenderer.recordCollectedComponent(var8_ref_qe.field_c, 6);
               var8_ref_qe.field_c = 8;
             }
-            DisplayMode.entities[ValidatedTextField.e((byte) 63)] = var8_ref_qe;
+            DisplayMode.entities[ValidatedTextField.findFreeGameEntitySlot((byte) 63)] = var8_ref_qe;
           }
         }
         if (var3 > 0) {
@@ -2036,7 +2036,7 @@ final class GameEntity {
             }
             var12.velocityX = var12.velocityX + (double)this.mass * this.velocityX / (double)(var3 * var12.mass);
             var12.velocityY = var12.velocityY + this.velocityY * (double)this.mass / (double)(var3 * var12.mass);
-            DisplayMode.entities[ValidatedTextField.e((byte) 63)] = var12;
+            DisplayMode.entities[ValidatedTextField.findFreeGameEntitySlot((byte) 63)] = var12;
           }
         }
     }
@@ -2169,11 +2169,11 @@ final class GameEntity {
               MembershipOfferUi.getLoginElapsedMillis(param0 + 61) <= 30000L) {
               return false;
             }
-            IntrusiveDeque.c(-2290);
+            IntrusiveDeque.closeGameSocket(-2290);
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = (IOException) (Object) decompiledCaughtException;
-            IntrusiveDeque.c(-2290);
+            IntrusiveDeque.closeGameSocket(-2290);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {

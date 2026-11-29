@@ -45,7 +45,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static int a(NetworkGameClient param0, int param1, boolean param2) {
+    final static int pollAccountMenuActions(NetworkGameClient param0, int param1, boolean param2) {
         RuntimeException var3 = null;
         NetworkGameClient var4 = null;
         int stackIn_3_0 = 0;
@@ -56,7 +56,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         try {
           if (param1 != 0) {
             var4 = (NetworkGameClient) null;
-            AlphaWidgetContainer.a((NetworkGameClient) null, 119, true);
+            AlphaWidgetContainer.pollAccountMenuActions((NetworkGameClient) null, 119, true);
           }
           stackIn_3_0 = param0.pollAccountUiActions(param1 - 25186, param2);
           return stackIn_3_0;

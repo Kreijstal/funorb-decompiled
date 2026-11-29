@@ -86,9 +86,9 @@ final class AsyncUrlDownload implements Runnable {
         }
     }
 
-    final static java.awt.Container a(boolean param0) {
+    final static java.awt.Container getWindowedGameContainer(boolean param0) {
         if (!param0) {
-          AsyncUrlDownload.a(true);
+          AsyncUrlDownload.getWindowedGameContainer(true);
         }
         if (DualLinkNode.field_q != null) {
           return (java.awt.Container) ((Object) DualLinkNode.field_q);
@@ -170,14 +170,14 @@ final class AsyncUrlDownload implements Runnable {
         return false;
     }
 
-    final PacketBuffer b(int param0) {
+    final PacketBuffer getResponseBuffer(int param0) {
         if (~this.field_c == param0) {
           return this.field_h;
         }
         return null;
     }
 
-    final static void a(byte param0) {
+    final static void handleAchievementAndProgressReply(byte param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -201,7 +201,7 @@ final class AsyncUrlDownload implements Runnable {
           if (var2 == 0) {
             var4 = (PendingProgressQuery) (ResourceArchive.field_b.beginForward(-79));
             if (var4 == null) {
-              IntrusiveDeque.c(-2290);
+              IntrusiveDeque.closeGameSocket(-2290);
               return;
             }
             var5 = -var10.position + GamePacketState.field_b;
@@ -229,7 +229,7 @@ final class AsyncUrlDownload implements Runnable {
                 break;
               }
               if (var5_ref_fk == null) {
-                IntrusiveDeque.c(-2290);
+                IntrusiveDeque.closeGameSocket(-2290);
                 return;
               }
               var5_ref_fk.unlink(20);
@@ -237,11 +237,11 @@ final class AsyncUrlDownload implements Runnable {
             }
             else {
               GameEntity.reportClientError(-115, "LR1: " + LoginMethodPreference.formatInboundPacketDebug((byte) -96), (Throwable) null);
-              IntrusiveDeque.c(-2290);
+              IntrusiveDeque.closeGameSocket(-2290);
             }
           }
           if (param0 >= -41) {
-            AsyncUrlDownload.a((byte) -96);
+            AsyncUrlDownload.handleAchievementAndProgressReply((byte) -96);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

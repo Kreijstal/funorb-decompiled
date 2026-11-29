@@ -14,7 +14,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         IndexedSprite var1 = null;
         if (param0 >= 88) {
           var1 = new IndexedSprite(StripedProgressWidget.field_G, AccountCreationActions.field_b, ArchiveGroupLoadingStatus.field_c[0], RasterBuffer.field_c[0], ArchiveLoadStep.field_b[0], ClientClock.field_d[0], ClientClock.field_b[0], ObjectCacheEntry.field_w);
-          ResizableModalDialog.f((byte) -113);
+          ResizableModalDialog.clearSpriteDecoderScratch((byte) -113);
           return var1;
         }
         return (IndexedSprite) null;
