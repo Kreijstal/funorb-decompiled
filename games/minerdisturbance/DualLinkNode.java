@@ -40,7 +40,7 @@ class DualLinkNode extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -10218) {
-            DualLinkNode.e(-101);
+            DualLinkNode.suspendTrackedMineSounds(-101);
           }
           stackIn_3_0 = new EmailAvailabilityQuery(param1);
           return stackIn_3_0;
@@ -69,7 +69,7 @@ class DualLinkNode extends IntrusiveNode {
         field_o = null;
     }
 
-    final static void e(int param0) {
+    final static void suspendTrackedMineSounds(int param0) {
         int var1_int = 0;
         int var2 = 0;
         String var3 = null;
@@ -86,14 +86,14 @@ class DualLinkNode extends IntrusiveNode {
               if (MineDebrisParticle.field_t[var1_int].isSamplePositionOutOfRange()) {
                 MineDebrisParticle.field_t[var1_int] = null;
               } else {
-                kf.a(MineDebrisParticle.field_t[var1_int], (byte) -113);
+                kf.removeSoundEffectFromMixer(MineDebrisParticle.field_t[var1_int], (byte) -113);
               }
             }
             if (gl.field_u[var1_int] != null) {
               if (gl.field_u[var1_int].isSamplePositionOutOfRange()) {
                 gl.field_u[var1_int] = null;
               } else {
-                kf.a(gl.field_u[var1_int], (byte) -54);
+                kf.removeSoundEffectFromMixer(gl.field_u[var1_int], (byte) -54);
               }
             }
           }

@@ -23,7 +23,7 @@ final class MineEditorShortcut extends IntrusiveNode {
 
     final static void a(int param0) {
         fa.field_c = null;
-        pe.field_pb = 0;
+        ContactListEntry.field_pb = 0;
         MusicPatchEnvelope.field_l = -1;
         if (param0 == 9358) {
           il.field_n = false;

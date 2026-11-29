@@ -199,7 +199,7 @@ final class fn extends IntrusiveNode {
                     var12++;
                   }
                   if (var21 != null &&
-                    AwtRasterBuffer.a(-27933, var21)) {
+                    AwtRasterBuffer.matchesLocalDisplayName(-27933, var21)) {
                     var8[1][var13] = ti.field_J;
                     var9[1][var13] = null;
                     var31[1][var13] = var22;
@@ -285,11 +285,11 @@ final class fn extends IntrusiveNode {
         if (param2 != 3) {
           field_q = (String) null;
         }
-        stackIn_12_0 = (0 == ((1633100126 ^ pe.field_sb) & 1 << var3_int % 32)) ? 0 : 1;
+        stackIn_12_0 = (0 == ((1633100126 ^ ContactListEntry.field_sb) & 1 << var3_int % 32)) ? 0 : 1;
         var4 = stackIn_12_0;
         if (var4 == 0) {
-          var5 = pe.field_sb ^ 1633100126;
-          pe.field_sb = (var5 | 1 << var3_int) ^ 1633100126;
+          var5 = ContactListEntry.field_sb ^ 1633100126;
+          ContactListEntry.field_sb = (var5 | 1 << var3_int) ^ 1633100126;
           PlaceIceEditorTool.field_b = PlaceIceEditorTool.field_b - (1 << var3_int);
         }
         var6 = sj.field_d;
@@ -303,11 +303,11 @@ final class fn extends IntrusiveNode {
         MineAchievementMenu.field_a.addLast((byte) 40, new AchievementPopupEntry(param0));
         if (!kj.a(false) &&
           ResizableModalDialog.q(89)) {
-          qa.submitMineAchievement(PlaceIceEditorTool.field_b, PlaceBouldersEditorTool.field_b, param0, pe.field_sb, (byte) 56, 4, param1, GrowableIntArray.field_b);
+          qa.submitMineAchievement(PlaceIceEditorTool.field_b, PlaceBouldersEditorTool.field_b, param0, ContactListEntry.field_sb, (byte) 56, 4, param1, GrowableIntArray.field_b);
           FullscreenNoticeType.field_d = gk.requestAchievementFlags(4, 1);
           return;
         }
-        ArchiveProvider.field_c.addLast((byte) -116, new AchievementSubmission(param0, param1, pe.field_sb, PlaceIceEditorTool.field_b, GrowableIntArray.field_b, PlaceBouldersEditorTool.field_b));
+        ArchiveProvider.field_c.addLast((byte) -116, new AchievementSubmission(param0, param1, ContactListEntry.field_sb, PlaceIceEditorTool.field_b, GrowableIntArray.field_b, PlaceBouldersEditorTool.field_b));
         return;
     }
 

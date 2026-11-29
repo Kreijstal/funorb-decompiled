@@ -19,7 +19,7 @@ final class QuickChatPhrase extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        bg var7 = null;
+        QuickChatParameterType var7 = null;
         int var9 = 0;
         var9 = MinerDisturbance.field_ab;
         try {
@@ -37,7 +37,7 @@ final class QuickChatPhrase extends DualLinkNode {
                 this.field_v = new int[var4_int][];
                 for (var5 = 0; var5 < var4_int; var5++) {
                   var6 = param2.readUnsignedShort(-103);
-                  var7 = in.a(var6, (byte) 77);
+                  var7 = in.findQuickChatParameterTypeById(var6, (byte) 77);
                   if (var7 != null) {
                     this.field_x[var5] = var6;
                     array$0 = new int[var7.field_a];
@@ -73,7 +73,7 @@ final class QuickChatPhrase extends DualLinkNode {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void decreaseSoundEffectVolumeStep(boolean param0) {
         int var1 = 0;
         if (param0) {
           QuickChatPhrase.b((byte) -36);
@@ -83,9 +83,9 @@ final class QuickChatPhrase extends DualLinkNode {
           if (0 == var1) {
             var1 = 32;
           }
-          DraggableWidgetContainer.a(-96, EmailLoginCredentials.field_f - var1);
+          DraggableWidgetContainer.setSoundEffectVolume(-96, EmailLoginCredentials.field_f - var1);
         } else {
-          DraggableWidgetContainer.a(-102, 0);
+          DraggableWidgetContainer.setSoundEffectVolume(-102, 0);
         }
     }
 

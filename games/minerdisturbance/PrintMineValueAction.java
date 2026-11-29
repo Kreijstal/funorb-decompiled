@@ -20,7 +20,7 @@ final class PrintMineValueAction implements MineEditorAction {
             return false;
           }
           lj.field_t = ContentTransitionDialog.field_ib[MineDebrisParticle.field_w];
-          ud.field_c = ArchiveLoadRequirement.field_n[MineDebrisParticle.field_w];
+          MeshMaterial.field_c = ArchiveLoadRequirement.field_n[MineDebrisParticle.field_w];
           MineDebrisParticle.field_w = 127 & 1 + MineDebrisParticle.field_w;
           stackIn_7_0 = true;
         }
@@ -60,7 +60,7 @@ final class PrintMineValueAction implements MineEditorAction {
             }
             de.field_b = param1;
             if (null != de.field_b) {
-              km.field_a.a(de.field_b, param4, param0, param5, param2, -22604);
+              km.field_a.scheduleMidiTrackSwitch(de.field_b, param4, param0, param5, param2, -22604);
             }
           }
           return;

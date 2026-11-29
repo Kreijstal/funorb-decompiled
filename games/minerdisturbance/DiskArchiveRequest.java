@@ -19,10 +19,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
         return this.field_F;
     }
 
-    final static boolean a(pe param0, pe param1, int param2) {
+    final static boolean a(ContactListEntry param0, ContactListEntry param1, int param2) {
         int var3_int = 0;
         int var4 = 0;
-        pe var5 = null;
+        ContactListEntry var5 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -34,8 +34,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
         try {
           var3_int = param0.field_tb - param1.field_tb;
           if (param2 > -66) {
-            var5 = (pe) null;
-            DiskArchiveRequest.a((pe) null, (pe) null, 95);
+            var5 = (ContactListEntry) null;
+            DiskArchiveRequest.a((ContactListEntry) null, (ContactListEntry) null, 95);
           }
           if (param0.field_nb == AccountRequestState.field_j) {
             var3_int -= 200;

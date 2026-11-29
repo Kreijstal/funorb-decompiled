@@ -193,7 +193,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               MarkerSlider.field_K[var5] = WidgetStyleProperties.field_J[var5];
             }
             MarkerSlider.field_K[-3 + var4] = "";
-            MarkerSlider.field_K[var4 - 2] = ud.field_b;
+            MarkerSlider.field_K[var4 - 2] = MeshMaterial.field_b;
             IsaacRandom.field_m[-2 + var4] = 0;
             ResizableModalDialog.field_P[0] = 4;
             MarkerSlider.field_K[-1 + var4] = AccountServiceResult.field_f;
@@ -522,7 +522,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         PasswordValidator.field_i[0] = RasterTargetSnapshot.field_v;
         PasswordValidator.field_i[14] = LoginCredentialKind.field_g;
         PasswordValidator.field_i[15] = dh.field_b;
-        PasswordValidator.field_i[28] = pf.field_g;
+        PasswordValidator.field_i[28] = AccountTextInput.field_g;
         PasswordValidator.field_i[27] = ResizableModalDialog.field_Y;
         PasswordValidator.field_i[23] = nd.field_c;
         PasswordValidator.field_i[6] = MembershipExpansionPanel.field_b;
@@ -534,7 +534,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         PasswordValidator.field_i[20] = SocketConnector.field_c;
         PasswordValidator.field_i[25] = EncodedNameLoginCredentials.field_e;
         PasswordValidator.field_i[29] = DebouncedFieldValidator.field_d;
-        PasswordValidator.field_i[4] = pf.field_d;
+        PasswordValidator.field_i[4] = AccountTextInput.field_d;
         PasswordValidator.field_i[2] = TintedButtonRenderer.field_u;
         PasswordValidator.field_i[8] = DequeWidgetContainer.field_D;
         PasswordValidator.field_i[17] = AlternateEncodedNameLoginCredentials.field_n;
@@ -548,7 +548,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         PasswordValidator.field_i[26] = SocketConnector.field_d;
         PasswordValidator.field_i[24] = RankingResponseHandler.field_t;
         PasswordValidator.field_i[34] = nj.field_b;
-        PasswordValidator.field_i[28] = pf.field_g;
+        PasswordValidator.field_i[28] = AccountTextInput.field_g;
         PasswordValidator.field_i[33] = PlaceDiamondOreEditorTool.field_b;
         PasswordValidator.field_i[32] = NetworkGameClient.field_n;
         PasswordValidator.field_i[30] = FillOilEditorTool.field_b;

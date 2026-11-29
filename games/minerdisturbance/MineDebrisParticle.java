@@ -135,7 +135,7 @@ final class MineDebrisParticle extends IntrusiveNode {
           DefaultTextWidgetRenderer.field_b.bindAsRenderTarget();
           var2.drawOpaque(0, -CacheValueEntry.field_x.field_C);
           DefaultTextWidgetRenderer.field_b.field_u = CacheValueEntry.field_x.field_C;
-          PlaceEffluviumOreEditorTool.b(true);
+          PlaceEffluviumOreEditorTool.popRasterTarget(true);
           if (param1 == 29) {
             return;
           }
@@ -163,9 +163,9 @@ final class MineDebrisParticle extends IntrusiveNode {
     }
 
     final static int a(String param0, boolean param1, int param2, String param3, String param4, int param5, int param6) {
-        pf var7 = null;
+        AccountTextInput var7 = null;
         RuntimeException var7_ref = null;
-        pf var8 = null;
+        AccountTextInput var8 = null;
         String var9 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -181,8 +181,8 @@ final class MineDebrisParticle extends IntrusiveNode {
             var9 = (String) null;
             MineDebrisParticle.a((String) null, true, -124, (String) null, (String) null, -122, 43);
           }
-          var7 = new pf(param3);
-          var8 = new pf(param0);
+          var7 = new AccountTextInput(param3);
+          var8 = new AccountTextInput(param0);
           stackIn_3_0 = PcmOutputWorker.a(param2, param6 ^ 14565, param1, param5, var8, param4, var7);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -103,8 +103,8 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         SecondaryNodeHashTable stackIn_47_0 = null;
         long stackIn_47_1 = 0L;
         boolean stackIn_48_2 = false;
-        pe stackIn_63_0 = null;
-        pe stackIn_63_1 = null;
+        ContactListEntry stackIn_63_0 = null;
+        ContactListEntry stackIn_63_1 = null;
         int stackIn_63_2 = 0;
         RuntimeException decompiledCaughtException = null;
         CipherPacketBuffer var1 = null;
@@ -115,10 +115,10 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         int var4 = 0;
         String var4_ref_String = null;
         String var5 = null;
-        pe var5_ref = null;
-        pe var6 = null;
+        ContactListEntry var5_ref = null;
+        ContactListEntry var6 = null;
         String var6_ref = null;
-        pe var7 = null;
+        ContactListEntry var7 = null;
         String var7_ref = null;
         int var8 = 0;
         Object var3Lifetime1;
@@ -138,20 +138,20 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             if (var3_int != 0) {
               var1.readString(false);
             }
-            var5_ref = BoundedRandomAccessFile.a((byte) -97, var4_ref_String);
+            var5_ref = BoundedRandomAccessFile.findPrimaryContactByName((byte) -97, var4_ref_String);
             var6_ref = var1.readString(false);
             var7_ref = LoginPanel.a(-95, (CharSequence) ((Object) var4_ref_String));
             if (null == var7_ref) {
               var7_ref = var4_ref_String;
             }
             if (var5_ref == null) {
-              var5_ref = BoundedRandomAccessFile.a((byte) 126, var6_ref);
+              var5_ref = BoundedRandomAccessFile.findPrimaryContactByName((byte) 126, var6_ref);
               if (null != var5_ref) {
                 MineEditorShortcut.field_o.put((long)var7_ref.hashCode(), true, var5_ref);
               }
             }
             if (null == var5_ref) {
-              var5_ref = new pe();
+              var5_ref = new ContactListEntry();
               MineEditorShortcut.field_o.put((long)var7_ref.hashCode(), true, var5_ref);
               fieldTemp$1 = wd.field_c;
               wd.field_c = wd.field_c + 1;
@@ -199,15 +199,15 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           }
           var4_ref_StringLifetime1 = var1.readString(false);
           var5 = var1.readString(false);
-          var6 = nd.a(1, var4_ref_StringLifetime1);
+          var6 = nd.findSecondaryContactByName(1, var4_ref_StringLifetime1);
           if (var6 == null) {
-            var6 = nd.a(1, var5);
+            var6 = nd.findSecondaryContactByName(1, var5);
             if (null != var6) {
               ae.field_a.put((long)LoginPanel.a(-95, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), true, var6);
             }
           }
           if (var6 == null) {
-            var6 = new pe();
+            var6 = new ContactListEntry();
             stackIn_47_0 = ae.field_a;
             stackIn_47_1 = (long)LoginPanel.a(-95, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode();
             stackIn_48_2 = !(param0);
@@ -215,7 +215,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             fieldTemp$0 = FullscreenNoticeType.field_c;
             FullscreenNoticeType.field_c = FullscreenNoticeType.field_c + 1;
             var6.field_tb = fieldTemp$0;
-            pe.field_qb.addLast((byte) 122, var6);
+            ContactListEntry.field_qb.addLast((byte) 122, var6);
           }
           if (var3Lifetime1 != null) {
             var3Lifetime1 = ((String) (var3Lifetime1)).intern();
@@ -223,7 +223,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           var6.field_ob = var4_ref_StringLifetime1;
           var6.field_nb = (String) (var3Lifetime1);
           var6.unlink(34);
-          var7 = (pe) (pe.field_qb.beginForward(82));
+          var7 = (ContactListEntry) (ContactListEntry.field_qb.beginForward(82));
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var7 != null) {
@@ -233,7 +233,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
               decompiledFrameRemainder0 = (var8 == 0);
               if ((decompiledFrameRemainder0) &&
                 (DiskArchiveRequest.a(stackIn_63_0, stackIn_63_1, stackIn_63_2))) {
-                var7 = (pe) (pe.field_qb.nextForward((byte) 56));
+                var7 = (ContactListEntry) (ContactListEntry.field_qb.nextForward((byte) 56));
                 continue;
               }
             }
@@ -251,7 +251,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             }
             break;
           }
-          pe.field_qb.addLast((byte) 114, var6);
+          ContactListEntry.field_qb.addLast((byte) 114, var6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

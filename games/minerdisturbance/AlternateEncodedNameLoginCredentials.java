@@ -4,7 +4,7 @@
 final class AlternateEncodedNameLoginCredentials extends EncodedNameLoginCredentials {
     static int field_q;
     static String[][] field_n;
-    static bg field_l;
+    static QuickChatParameterType field_l;
     static String field_p;
     static long field_o;
     static int field_m;
@@ -107,6 +107,6 @@ final class AlternateEncodedNameLoginCredentials extends EncodedNameLoginCredent
         field_q = 0;
         field_n = new String[][]{new String[]{"You can jump out of the water by getting a good kick off the bottom. Press and hold the <img=16> arrow until standing on the bottom of a pool. Then, press and hold the <img=17> arrow until you jump out of the water."}};
         field_p = "Fullscreen";
-        field_l = new bg(6, 0, 4, 2);
+        field_l = new QuickChatParameterType(6, 0, 4, 2);
     }
 }

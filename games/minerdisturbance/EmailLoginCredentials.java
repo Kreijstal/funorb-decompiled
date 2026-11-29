@@ -6,7 +6,7 @@ final class EmailLoginCredentials extends LoginCredentials {
     private String field_g;
     static int[] field_e;
     static int field_f;
-    static bg field_i;
+    static QuickChatParameterType field_i;
     static String field_h;
     static int[] field_l;
     static String field_j;
@@ -57,7 +57,7 @@ final class EmailLoginCredentials extends LoginCredentials {
                   PlaceGoldOreEditorTool.field_e = true;
                   if (null != GzipDecompressor.field_b) {
                     GzipDecompressor.field_b.field_K = false;
-                    MouseInputHandler.a((byte) 92);
+                    MouseInputHandler.resumeTrackedMineSounds((byte) 92);
                   }
                   return;
                 }
@@ -306,7 +306,7 @@ final class EmailLoginCredentials extends LoginCredentials {
 
     static {
         field_f = 256;
-        field_i = new bg(9, 0, 4, 1);
+        field_i = new QuickChatParameterType(9, 0, 4, 1);
         field_l = new int[8192];
         field_h = "Scannox: Detects movement through rock.";
         field_j = "Age:";

@@ -37,7 +37,7 @@ final class GzipDecompressor {
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_g, SoftwareRasterizer.field_c, 0, 256 - var5);
         }
-        PlaceEffluviumOreEditorTool.b(true);
+        PlaceEffluviumOreEditorTool.popRasterTarget(true);
         if (mn.field_x >= 150) {
           CacheValueEntry.field_x.drawWithOpacity(15 + var3, 10 + var4, var5);
         } else {

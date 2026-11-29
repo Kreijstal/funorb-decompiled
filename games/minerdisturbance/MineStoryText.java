@@ -7,7 +7,7 @@ final class MineStoryText {
     static Sprite field_c;
     static String field_d;
 
-    final static void a(byte param0) {
+    final static void increaseMusicVolumeStep(byte param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (param0 == -94) {
@@ -75,7 +75,7 @@ final class MineStoryText {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int getSignedBitLength(int param0, int param1) {
         int var2;
         int var2Lifetime1;
         if (0 == param0) {

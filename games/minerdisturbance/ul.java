@@ -7,7 +7,7 @@ final class ul {
     static String field_d;
     private int[] field_c;
 
-    final static void a(int param0) {
+    final static void initializeLogoShadingTable(int param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;

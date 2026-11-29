@@ -16,13 +16,13 @@ final class fi {
     final static void a(byte param0, ResourceArchive param1, PcmStreamMixer param2, int param3) {
         try {
           kc.field_d = param3 * ViewportSizingController.getTickRate((byte) -116) / 1000;
-          gn.a(param1, (byte) -101);
+          StartupMediaSupport.loadLogoJingle(param1, (byte) -101);
           ArchiveLoadRequirement.a(param1, 347664612);
           if (param0 <= 94) {
             field_a = (boolean[]) null;
           }
           MineDebrisParticle.loadFinalFrameArtwork(param1, (byte) 29);
-          ul.a(8);
+          ul.initializeLogoShadingTable(8);
           ii.a(140);
           mn.field_x = 0 - kc.field_d;
         } catch (RuntimeException runtimeException) {

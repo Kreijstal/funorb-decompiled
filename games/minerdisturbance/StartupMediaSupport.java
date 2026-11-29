@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gn {
+final class StartupMediaSupport {
     static String field_b;
     static String field_c;
     static String field_a;
@@ -15,7 +15,7 @@ final class gn {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param2) {
-            gn.a(4);
+            StartupMediaSupport.a(4);
           }
           stackIn_3_0 = ValidationStatusIcon.computeCrc32(-1648911295, 0, param0, param1);
           return stackIn_3_0;
@@ -36,7 +36,7 @@ final class gn {
     final static Sprite[] createSinglePixelBorderNineSlice(int param0, int param1, int param2, boolean param3) {
         if (param3) {
           byte[] var5 = (byte[]) null;
-          gn.computeCrc32Prefix(-10, (byte[]) null, false);
+          StartupMediaSupport.computeCrc32Prefix(-10, (byte[]) null, false);
         }
         return HighscoreRequest.createSolidColorNineSlice(param2, 1, param1, param0, (byte) 127);
     }
@@ -109,11 +109,11 @@ final class gn {
         field_a = null;
         if (param0 != 28808) {
           ResourceArchive var2 = (ResourceArchive) null;
-          gn.a((ResourceArchive) null, (byte) 33);
+          StartupMediaSupport.loadLogoJingle((ResourceArchive) null, (byte) 33);
         }
     }
 
-    final static void a(ResourceArchive param0, byte param1) {
+    final static void loadLogoJingle(ResourceArchive param0, byte param1) {
         VorbisSample var3 = null;
         try {
           int var2_int = 86 % ((param1 + 42) / 57);

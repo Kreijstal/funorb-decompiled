@@ -16,7 +16,7 @@ final class LoginCredentialKind {
 
     final static void clearSpriteDecodeBuffers(byte param0) {
         MusicPatchEnvelope.field_e = null;
-        bg.field_d = null;
+        QuickChatParameterType.field_d = null;
         int var1 = 25 % ((-35 - param0) / 32);
         EmailLoginCredentials.field_e = null;
         SavedDataReadRequest.field_p = null;

@@ -299,7 +299,7 @@ final class ResourceArchive {
             stackIn_37_0 = var11_ref_RuntimeException;
             stackIn_37_1 = new StringBuilder();
             stackIn_38_2 = (param3 != null);
-            throw lj.wrapClientException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(" ").append(param0).append(" ").append(var9.length).append(" ").append(gn.computeCrc32Prefix(var9.length, var9, true)).append(" ").append(gn.computeCrc32Prefix(var9.length - 2, var9, true)).append(" ").append(this.field_f.field_h[param0]).append(" ").append(this.field_f.field_b).toString());
+            throw lj.wrapClientException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(" ").append(param0).append(" ").append(var9.length).append(" ").append(StartupMediaSupport.computeCrc32Prefix(var9.length, var9, true)).append(" ").append(StartupMediaSupport.computeCrc32Prefix(var9.length - 2, var9, true)).append(" ").append(this.field_f.field_h[param0]).append(" ").append(this.field_f.field_b).toString());
           }
           if (this.field_d) {
             this.field_i[param0] = null;
@@ -837,7 +837,7 @@ final class ResourceArchive {
 
     final static void playMusicTrack(int param0, MusicTrack param1) {
         try {
-          mk.a(true, param1, 0);
+          mk.playMusicAtFullVolume(true, param1, 0);
           if (param0 != -6358) {
             field_c = (String) null;
           }

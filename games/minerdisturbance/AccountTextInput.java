@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pf {
+final class AccountTextInput {
     static String[][] field_d;
     static String[] field_f;
     static String[][] field_g;
@@ -23,23 +23,23 @@ final class pf {
         field_a = null;
     }
 
-    final boolean b(byte param0) {
+    final boolean shouldSubmitText(byte param0) {
         if (param0 <= 26) {
           return true;
         }
         return this.field_h;
     }
 
-    final String a(byte param0) {
+    final String getText(byte param0) {
         int var2 = 16 / ((-65 - param0) / 32);
         return this.field_b;
     }
 
-    pf(String param0) {
+    AccountTextInput(String param0) {
         this(param0, false);
     }
 
-    final static void a(BitmapFont param0, String param1, int param2, int param3, TextLineMetrics param4) {
+    final static void computeJustifiedCaretPositions(BitmapFont param0, String param1, int param2, int param3, TextLineMetrics param4) {
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -111,7 +111,7 @@ final class pf {
         mb.field_b.drawAllLayers(0, param0, -114);
     }
 
-    pf(String param0, boolean param1) {
+    AccountTextInput(String param0, boolean param1) {
         RuntimeException runtimeException = null;
         boolean stackIn_4_1 = false;
         RuntimeException stackIn_11_0 = null;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class id {
+final class ChatHistoryEntry {
     int field_g;
     int field_d;
     static ResourceArchive field_c;
@@ -94,20 +94,20 @@ final class id {
         return 0;
     }
 
-    id(boolean param0) {
+    ChatHistoryEntry(boolean param0) {
         this.field_h = mk.field_a;
         this.field_m = CrossfadingMidiPcmStream.field_x;
         this.field_e = MineEditorTools.field_c;
         this.field_k = il.field_v;
         this.field_d = ig.field_e;
-        this.field_g = pf.field_i;
+        this.field_g = AccountTextInput.field_i;
         if (param0) {
           this.field_a = IntrusiveNode.field_l;
         } else {
           this.field_a = null;
         }
         this.field_f = ViewportSizingController.field_c;
-        this.field_j = sa.field_u;
+        this.field_j = SoundEffectPlayback.field_u;
     }
 
     static {

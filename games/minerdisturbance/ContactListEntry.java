@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pe extends WidgetStyleProperties {
+final class ContactListEntry extends WidgetStyleProperties {
     String field_nb;
     static int field_pb;
     static int field_sb;
@@ -79,7 +79,7 @@ final class pe extends WidgetStyleProperties {
         }
     }
 
-    pe() {
+    ContactListEntry() {
         super(0L, (WidgetStyleProperties) null);
     }
 

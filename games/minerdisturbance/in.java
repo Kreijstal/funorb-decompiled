@@ -73,14 +73,14 @@ final class in {
         }
     }
 
-    final static bg a(int param0, byte param1) {
-        bg[] var2;
+    final static QuickChatParameterType findQuickChatParameterTypeById(int param0, byte param1) {
+        QuickChatParameterType[] var2;
         int var3;
         int var4;
-        bg[] var5;
+        QuickChatParameterType[] var5;
         int var3Lifetime1;
         var4 = MinerDisturbance.field_ab;
-        var5 = ProxyAuthenticationRequiredException.b(-5596);
+        var5 = ProxyAuthenticationRequiredException.getQuickChatParameterTypes(-5596);
         var2 = var5;
         if (param1 == 77) {
           for (var3 = 0; var5.length > var3; var3++) {

@@ -111,7 +111,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           var6 = this;
           synchronized (var6) {
-            rd.field_f = pe.field_rb;
+            rd.field_f = ContactListEntry.field_rb;
           }
           if (param0 != 0) {
             this.field_i = true;
@@ -474,7 +474,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          pe.field_rb = false;
+          ContactListEntry.field_rb = false;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -668,7 +668,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ef.field_c.addFocusListener((java.awt.event.FocusListener) (this));
           ef.field_c.requestFocus();
           rd.field_f = true;
-          pe.field_rb = true;
+          ContactListEntry.field_rb = true;
           FullscreenStatusDialog.field_cb = true;
           fa.field_a = false;
           DisplaySupport.field_e = sf.correctedCurrentTimeMillis((byte) 113);
@@ -740,7 +740,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          pe.field_rb = true;
+          ContactListEntry.field_rb = true;
           FullscreenStatusDialog.field_cb = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

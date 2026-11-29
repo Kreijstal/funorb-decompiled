@@ -318,7 +318,7 @@ class PacketBuffer extends IntrusiveNode {
 
     final int readUnsignedByte(byte param0) {
         if (param0 != -54) {
-          PacketBuffer.a(-98);
+          PacketBuffer.pollSavedMineHintHistory(-98);
         }
         int fieldTemp$0 = this.position;
         this.position = this.position + 1;
@@ -396,7 +396,7 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void pollSavedMineHintHistory(int param0) {
         if (!kj.a(false) &&
           null == ArchiveLoadProgress.field_f) {
           ArchiveLoadProgress.field_f = fn.requestSavedData(0, 6);

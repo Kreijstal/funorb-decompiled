@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ud {
+final class MeshMaterial {
     static int field_a;
     static int field_e;
     static String field_b;

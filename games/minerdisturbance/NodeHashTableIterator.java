@@ -36,33 +36,33 @@ final class NodeHashTableIterator implements Iterator {
         return true;
     }
 
-    final static void b(int param0) {
-        sa var1 = null;
+    final static void serviceAudioOutputs(int param0) {
+        SoundEffectPlayback var1 = null;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1_ref = null;
-        sa var1Lifetime1;
+        SoundEffectPlayback var1Lifetime1;
         var2 = MinerDisturbance.field_ab;
         try {
           mj.field_o.serviceOutput();
           im.field_b.serviceOutput();
-          sa.field_s = sa.field_s - 1;
-          if (sa.field_s == 0) {
-            sa.field_s = 200;
-            var1 = (sa) (ArchiveLoadRequirement.field_b.beginForward(114));
+          SoundEffectPlayback.field_s = SoundEffectPlayback.field_s - 1;
+          if (SoundEffectPlayback.field_s == 0) {
+            SoundEffectPlayback.field_s = 200;
+            var1 = (SoundEffectPlayback) (ArchiveLoadRequirement.field_b.beginForward(114));
             while (var1 != null) {
               if (!var1.field_p.isLinked(121)) {
                 var1.unlink(param0 + 6163);
               }
-              var1 = (sa) (ArchiveLoadRequirement.field_b.nextForward((byte) 56));
+              var1 = (SoundEffectPlayback) (ArchiveLoadRequirement.field_b.nextForward((byte) 56));
             }
             if (null != GameAppletShell.field_c) {
-              var1Lifetime1 = (sa) (GameAppletShell.field_c.beginForward(114));
+              var1Lifetime1 = (SoundEffectPlayback) (GameAppletShell.field_c.beginForward(114));
               while (var1Lifetime1 != null) {
                 if (!var1Lifetime1.field_p.isLinked(122)) {
                   var1Lifetime1.unlink(34);
                 }
-                var1Lifetime1 = (sa) (GameAppletShell.field_c.nextForward((byte) 56));
+                var1Lifetime1 = (SoundEffectPlayback) (GameAppletShell.field_c.nextForward((byte) 56));
               }
             }
           }
@@ -88,7 +88,7 @@ final class NodeHashTableIterator implements Iterator {
         if (param0 <= -77) {
           return;
         }
-        NodeHashTableIterator.b(92);
+        NodeHashTableIterator.serviceAudioOutputs(92);
     }
 
     public final Object next() {

@@ -88,7 +88,7 @@ final class MembershipExpansionPanel {
           var3 = 10068666;
           var15 = DisplayMode.a(var3, var2, (byte) 105);
           this.drawVerticalGradientText(622, this.field_h, DualLinkNode.field_r, (byte) 120, var15, 0, 47, 0);
-          PlaceEffluviumOreEditorTool.b(true);
+          PlaceEffluviumOreEditorTool.popRasterTarget(true);
           this.field_a = new Sprite(475, 24);
           this.drawScaledGradientText((byte) 99, 0.75f, this.field_a, var15, DualLinkNode.field_r, -4, 475, StatefulWidgetRenderer.field_z, 24, 0);
           var13 = DisplayMode.a(526344, 526344, (byte) 105);
@@ -103,11 +103,11 @@ final class MembershipExpansionPanel {
           this.drawScaledGradientText((byte) 116, 0.5f, var5, var13, DualLinkNode.field_r, -16, var5.field_y, var6, var5.field_C, 0);
           this.drawScaledGradientText((byte) 113, 0.5f, var5, var13, DualLinkNode.field_r, 20, var5.field_y, var7, var5.field_C, 0);
           this.drawScaledGradientText((byte) 100, 0.699999988079071f, var5, var9, DualLinkNode.field_r, 12 + (-DualLinkNode.field_r.field_I + var5.field_C / 2), var5.field_y, ShowMinerAndLightAction.field_a[this.field_m], var5.field_C / 3, 0);
-          PlaceEffluviumOreEditorTool.b(true);
+          PlaceEffluviumOreEditorTool.popRasterTarget(true);
           this.field_g = new Sprite(121, 122);
           ArchiveProvider.a(this.field_g, 127);
           var5.drawRotated(this.field_g.field_y / 2, this.field_g.field_C / 2, -2048, 4096);
-          PlaceEffluviumOreEditorTool.b(true);
+          PlaceEffluviumOreEditorTool.popRasterTarget(true);
           return;
         }
     }
@@ -385,7 +385,7 @@ final class MembershipExpansionPanel {
             var11 = param4[-1 + param4.length - var10];
             param2.drawParagraph(param1, param7, param5, param0, param6, var11, -1, 1, 1, 0);
           }
-          PlaceEffluviumOreEditorTool.b(true);
+          PlaceEffluviumOreEditorTool.popRasterTarget(true);
           if (param3 <= 113) {
             var13 = (java.awt.Component) null;
             MembershipExpansionPanel.attachKeyboardListeners((java.awt.Component) null, true);
@@ -448,10 +448,10 @@ final class MembershipExpansionPanel {
           ArchiveProvider.a(var13, 126);
           param2.drawScaled((int)((float)(-param9) / param1), (int)((float)(-param5) / param1), (int)((float)param2.field_y / param1), (int)((float)param2.field_C / param1));
           this.drawVerticalGradientText(var11_int, param7, param4, (byte) 116, param3, 0, var12, 0);
-          PlaceEffluviumOreEditorTool.b(true);
+          PlaceEffluviumOreEditorTool.popRasterTarget(true);
           ArchiveProvider.a(param2, 127);
           var13.drawScaledAveraged(param9, param5, param6, param8);
-          PlaceEffluviumOreEditorTool.b(true);
+          PlaceEffluviumOreEditorTool.popRasterTarget(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

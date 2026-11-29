@@ -43,7 +43,7 @@ final class nc implements WidgetRenderer {
               JavaScriptBridge.evaluate(param0, "document.cookie=\"" + var5Lifetime6 + "\"", (byte) -106);
             } catch (Throwable throwable) {
             }
-            MineDebrisParticles.a(param0, true);
+            MineDebrisParticles.updateBrowserNavigationLinks(param0, true);
           } catch (RuntimeException runtimeException) {
             throw lj.wrapClientException((Throwable) ((Object) runtimeException), "nc.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
           }

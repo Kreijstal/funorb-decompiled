@@ -12,7 +12,7 @@ final class PcmOutputWorker implements Runnable {
     static DraggableWidgetContainer field_d;
     volatile boolean field_i;
 
-    final static int a(int param0, int param1, boolean param2, int param3, pf param4, String param5, pf param6) {
+    final static int a(int param0, int param1, boolean param2, int param3, AccountTextInput param4, String param5, AccountTextInput param6) {
         int var12 = 0;
         int stackIn_6_0 = 0;
         PacketBuffer stackIn_12_0 = null;
@@ -50,11 +50,11 @@ final class PcmOutputWorker implements Runnable {
         int var9Lifetime3;
         var13 = MinerDisturbance.field_ab;
         try {
-          var14 = param6.a((byte) 69);
+          var14 = param6.getText((byte) 69);
           if (param1 > -34) {
             field_e = (String) null;
           }
-          var8 = param4.a((byte) 80);
+          var8 = param4.getText((byte) 80);
           if (null == AwtRasterBuffer.field_i &&
             !AccountServiceResult.a(false, (byte) 38)) {
             stackIn_6_0 = -1;
@@ -94,7 +94,7 @@ final class PcmOutputWorker implements Runnable {
               rf.field_c.writeInt((byte) 127, dk.field_a.nextInt());
               stackIn_12_0 = rf.field_c;
               stackIn_12_1 = 8;
-              if (!param6.b((byte) 112)) {
+              if (!param6.shouldSubmitText((byte) 112)) {
                 stackIn_13_2 = "";
               } else {
                 stackIn_13_2 = var14;
@@ -102,7 +102,7 @@ final class PcmOutputWorker implements Runnable {
               ((PacketBuffer) (Object) stackIn_12_0).writePrefixedString(stackIn_12_1, stackIn_13_2);
               stackIn_15_0 = rf.field_c;
               stackIn_15_1 = 8;
-              if (param4.b((byte) 88)) {
+              if (param4.shouldSubmitText((byte) 88)) {
                 stackIn_16_2 = var8;
               } else {
                 stackIn_16_2 = "";

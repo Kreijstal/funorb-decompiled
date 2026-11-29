@@ -1256,7 +1256,7 @@ final class MineEntity {
                 var5Lifetime1 = stackIn_246_0;
                 if (this.field_l > 32) {
                   if (var5Lifetime1 != 0) {
-                    MarkerSlider.playMineSound(BufferedSocket.a((byte) -73, 4) + 37, -96);
+                    MarkerSlider.playMineSound(BufferedSocket.nextGameRandomInt((byte) -73, 4) + 37, -96);
                   }
                   this.field_l = -10;
                 }
@@ -1363,7 +1363,7 @@ final class MineEntity {
                         MidiPcmStream.field_X = MidiPcmStream.field_X + var15;
                       }
                     }
-                    MarkerSlider.playMineSound(BufferedSocket.a((byte) -73, 4) + 37, 122);
+                    MarkerSlider.playMineSound(BufferedSocket.nextGameRandomInt((byte) -73, 4) + 37, 122);
                     stackIn_320_0 = null;
                     return (MineEntity) (stackIn_320_0);
                   }

@@ -37,10 +37,10 @@ final class c {
           if (param0 > -94) {
             field_c = (int[]) null;
             if (null != MineAchievementMenu.field_a.beginForward(108)) {
-              fieldTemp$13 = tf.field_a + 1;
-              tf.field_a = tf.field_a + 1;
+              fieldTemp$13 = FullscreenFrameDisposer.field_a + 1;
+              FullscreenFrameDisposer.field_a = FullscreenFrameDisposer.field_a + 1;
               if (fieldTemp$13 == 370) {
-                tf.field_a = 0;
+                FullscreenFrameDisposer.field_a = 0;
                 MineAchievementMenu.field_a.removeFirst(63854);
               }
             }
@@ -66,10 +66,10 @@ final class c {
             return;
           }
           if (null != MineAchievementMenu.field_a.beginForward(108)) {
-            fieldTemp$10 = tf.field_a + 1;
-            tf.field_a = tf.field_a + 1;
+            fieldTemp$10 = FullscreenFrameDisposer.field_a + 1;
+            FullscreenFrameDisposer.field_a = FullscreenFrameDisposer.field_a + 1;
             if (fieldTemp$10 == 370) {
-              tf.field_a = 0;
+              FullscreenFrameDisposer.field_a = 0;
               MineAchievementMenu.field_a.removeFirst(63854);
               fieldTemp$11 = ph.field_c;
               ph.field_c = ph.field_c + 1;
@@ -136,10 +136,10 @@ final class c {
           if (param0 > -94) {
             field_c = (int[]) null;
             if (null != MineAchievementMenu.field_a.beginForward(108)) {
-              fieldTemp$8 = tf.field_a + 1;
-              tf.field_a = tf.field_a + 1;
+              fieldTemp$8 = FullscreenFrameDisposer.field_a + 1;
+              FullscreenFrameDisposer.field_a = FullscreenFrameDisposer.field_a + 1;
               if (fieldTemp$8 == 370) {
-                tf.field_a = 0;
+                FullscreenFrameDisposer.field_a = 0;
                 MineAchievementMenu.field_a.removeFirst(63854);
               }
             }
@@ -165,10 +165,10 @@ final class c {
             return;
           }
           if (null != MineAchievementMenu.field_a.beginForward(108)) {
-            fieldTemp$5 = tf.field_a + 1;
-            tf.field_a = tf.field_a + 1;
+            fieldTemp$5 = FullscreenFrameDisposer.field_a + 1;
+            FullscreenFrameDisposer.field_a = FullscreenFrameDisposer.field_a + 1;
             if (fieldTemp$5 == 370) {
-              tf.field_a = 0;
+              FullscreenFrameDisposer.field_a = 0;
               MineAchievementMenu.field_a.removeFirst(63854);
               fieldTemp$6 = ph.field_c;
               ph.field_c = ph.field_c + 1;
@@ -242,10 +242,10 @@ final class c {
         if (param0 > -94) {
           field_c = (int[]) null;
           if (null != MineAchievementMenu.field_a.beginForward(108)) {
-            fieldTemp$3 = tf.field_a + 1;
-            tf.field_a = tf.field_a + 1;
+            fieldTemp$3 = FullscreenFrameDisposer.field_a + 1;
+            FullscreenFrameDisposer.field_a = FullscreenFrameDisposer.field_a + 1;
             if (fieldTemp$3 == 370) {
-              tf.field_a = 0;
+              FullscreenFrameDisposer.field_a = 0;
               MineAchievementMenu.field_a.removeFirst(63854);
             }
           }
@@ -271,10 +271,10 @@ final class c {
           return;
         }
         if (null != MineAchievementMenu.field_a.beginForward(108)) {
-          fieldTemp$0 = tf.field_a + 1;
-          tf.field_a = tf.field_a + 1;
+          fieldTemp$0 = FullscreenFrameDisposer.field_a + 1;
+          FullscreenFrameDisposer.field_a = FullscreenFrameDisposer.field_a + 1;
           if (fieldTemp$0 == 370) {
-            tf.field_a = 0;
+            FullscreenFrameDisposer.field_a = 0;
             MineAchievementMenu.field_a.removeFirst(63854);
             fieldTemp$1 = ph.field_c;
             ph.field_c = ph.field_c + 1;

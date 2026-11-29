@@ -193,7 +193,7 @@ final class MineMenuPage {
                                             LoginPanel.p(param0 - 403);
                                           }
                                           if (this.field_o.isRightPressed((byte) 126)) {
-                                            MineStoryText.a((byte) -94);
+                                            MineStoryText.increaseMusicVolumeStep((byte) -94);
                                           }
                                         } else {
                                           if (22 == var5) {
@@ -227,10 +227,10 @@ final class MineMenuPage {
                                                       } else {
                                                         if ((var5 == 5)) {
                                                           if (this.field_o.isHomePressed(-94)) {
-                                                            DraggableWidgetContainer.a(-124, 0);
+                                                            DraggableWidgetContainer.setSoundEffectVolume(-124, 0);
                                                           }
                                                           if (this.field_o.isEndPressed(-64)) {
-                                                            DraggableWidgetContainer.a(-107, 256);
+                                                            DraggableWidgetContainer.setSoundEffectVolume(-107, 256);
                                                           }
                                                           if (this.field_o.isPointerHeld((byte) 77)) {
                                                             var5 = 8;
@@ -249,7 +249,7 @@ final class MineMenuPage {
                                                             }
                                                           }
                                                           if (this.field_o.isLeftPressed(112)) {
-                                                            QuickChatPhrase.a(false);
+                                                            QuickChatPhrase.decreaseSoundEffectVolumeStep(false);
                                                           }
                                                           if (!(!this.field_o.isRightPressed((byte) 127))) {
                                                             PlaceIceEditorTool.b(60);
@@ -953,7 +953,7 @@ final class MineMenuPage {
         }
         regionExit1: {
           var11Lifetime1 = 130;
-          PrintMineValueAction.field_a.drawString(pf.field_f[param0], var6, var11Lifetime1, 1, -1);
+          PrintMineValueAction.field_a.drawString(AccountTextInput.field_f[param0], var6, var11Lifetime1, 1, -1);
           var11Lifetime1 = var11Lifetime1 + var9;
           if (param0 == 1) {
             for (var12 = 0; var19.length > var12; var12++) {
@@ -1380,7 +1380,7 @@ final class MineMenuPage {
           if (kf.field_d == null) {
             stackIn_20_1 = MineDebrisParticles.field_a;
           } else {
-            stackIn_20_1 = gm.field_b;
+            stackIn_20_1 = MineSplashSound.field_b;
           }
           var9Lifetime2 = ((StringBuilder) (Object) stackIn_19_0).append(stackIn_20_1).toString();
         }
@@ -1389,7 +1389,7 @@ final class MineMenuPage {
           if (!BeveledFrameFactory.field_b) {
             stackIn_25_1 = MineDebrisParticles.field_a;
           } else {
-            stackIn_25_1 = gm.field_b;
+            stackIn_25_1 = MineSplashSound.field_b;
           }
           var9Lifetime2 = ((StringBuilder) (Object) stackIn_24_0).append(stackIn_25_1).toString();
         }
@@ -1823,7 +1823,7 @@ final class MineMenuPage {
         if (0 != var5) {
           stackIn_46_0 = PlaceRockEditorTool.field_a;
         } else {
-          stackIn_46_0 = gn.field_a;
+          stackIn_46_0 = StartupMediaSupport.field_a;
         }
         AccountRequestState.a(stackIn_46_0, var9 + var8 / 2, param3 - 121, 109);
         this.drawHighscoreRows(param3 ^ 110, var5, var8, sn.field_b[var5], var9, param2);
@@ -1881,7 +1881,7 @@ final class MineMenuPage {
                       var13 == 0 &&
                       ha.field_b >= 0 &&
                       var15 == Math.abs(ha.field_b) &&
-                      AwtRasterBuffer.a(-27933, var8_ref_String__[var14_int])) {
+                      AwtRasterBuffer.matchesLocalDisplayName(-27933, var8_ref_String__[var14_int])) {
                       var13 = 1;
                       var9.drawRightAligned(1 + var14_int + ". ", param4 + 45, var12, 16610816, -1);
                       var9.drawString(var16, 45 + param4, var12, 16610816, -1);

@@ -63,7 +63,7 @@ final class EmailAvailabilityQuery {
         Sprite var12 = new Sprite(-(var9Lifetime1 * 2) + var17.field_y, var9Lifetime1);
         var12.bindAsRenderTarget();
         var17.drawOpaque(-var9Lifetime1, 0);
-        PlaceEffluviumOreEditorTool.b(true);
+        PlaceEffluviumOreEditorTool.popRasterTarget(true);
         if (param2 != 18) {
           return;
         }

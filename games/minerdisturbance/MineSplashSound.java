@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gm {
+final class MineSplashSound {
     static boolean field_a;
     static String field_b;
     static String field_c;
@@ -12,7 +12,7 @@ final class gm {
         int var1 = 77 % ((58 - param0) / 41);
     }
 
-    final static void b(int param0) {
+    final static void playRandomMineSplash(int param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -20,7 +20,7 @@ final class gm {
         var2 = MinerDisturbance.field_ab;
         try {
           if (param0 != 100) {
-            gm.b(26);
+            MineSplashSound.playRandomMineSplash(26);
           }
           var1_int = 0;
           while (true) {
@@ -34,7 +34,7 @@ final class gm {
             }
             break;
           }
-          LoadingStatusDisplay.field_a[var1_int] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[BufferedSocket.a((byte) -73, 5) + 25], 100, EmailLoginCredentials.field_f);
+          LoadingStatusDisplay.field_a[var1_int] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[BufferedSocket.nextGameRandomInt((byte) -73, 5) + 25], 100, EmailLoginCredentials.field_f);
           TextLineMetrics.registerSoundEffectStream(1963987425, LoadingStatusDisplay.field_a[var1_int]);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

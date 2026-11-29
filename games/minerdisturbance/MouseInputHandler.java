@@ -63,8 +63,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public static void a(boolean param0) {
         if (!param0) {
-          id var2 = (id) null;
-          MouseInputHandler.a((id) null, -124);
+          ChatHistoryEntry var2 = (ChatHistoryEntry) null;
+          MouseInputHandler.appendBoundedChatHistory((ChatHistoryEntry) null, -124);
         }
         field_a = null;
     }
@@ -78,7 +78,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (TextHotspotBounds.field_y != null) {
             DirectByteStorage.field_c = 0;
-            sa.field_o = param0.getX();
+            SoundEffectPlayback.field_o = param0.getX();
             DiskCacheWorker.field_a = param0.getY();
             DecodedSpriteFrames.field_d = true;
           }
@@ -104,7 +104,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (TextHotspotBounds.field_y != null) {
             DirectByteStorage.field_c = 0;
-            sa.field_o = -1;
+            SoundEffectPlayback.field_o = -1;
             DiskCacheWorker.field_a = -1;
             DecodedSpriteFrames.field_d = true;
           }
@@ -179,7 +179,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (TextHotspotBounds.field_y != null) {
             DirectByteStorage.field_c = 0;
-            sa.field_o = param0.getX();
+            SoundEffectPlayback.field_o = param0.getX();
             DiskCacheWorker.field_a = param0.getY();
             DecodedSpriteFrames.field_d = true;
           }
@@ -198,7 +198,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static void a(id param0, int param1) {
+    final static void appendBoundedChatHistory(ChatHistoryEntry param0, int param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -309,7 +309,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (null != TextHotspotBounds.field_y) {
             DirectByteStorage.field_c = 0;
-            sa.field_o = param0.getX();
+            SoundEffectPlayback.field_o = param0.getX();
             DiskCacheWorker.field_a = param0.getY();
             DecodedSpriteFrames.field_d = true;
           }
@@ -328,7 +328,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static void a(byte param0) {
+    final static void resumeTrackedMineSounds(byte param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;

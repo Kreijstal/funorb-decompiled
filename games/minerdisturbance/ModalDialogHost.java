@@ -21,7 +21,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             BufferedSocket.field_a.processPointerInput(true, MineDepthProfile.field_c, LoginPanel.field_T, 0);
             BufferedSocket.field_a.advanceDialogs(-256);
             while (PrintMineValueAction.b((byte) 118)) {
-              BufferedSocket.field_a.processKeyInput((byte) -65, lj.field_t, ud.field_c);
+              BufferedSocket.field_a.processKeyInput((byte) -65, lj.field_t, MeshMaterial.field_c);
             }
             return;
           }
@@ -268,7 +268,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             return stackIn_4_0;
           }
           var3 = 121 % ((-63 - param0) / 48);
-          var4 = im.b(111);
+          var4 = im.getLoginMethodPreferences(111);
           var5 = 0;
           while (true) {
             if (var5 >= var4.length) {
@@ -276,7 +276,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
               return stackIn_12_0;
             }
             var6 = var4[var5];
-            if (!var6.a(2, var2)) {
+            if (!var6.matchesLoginMethodToken(2, var2)) {
               var5++;
               continue;
             }

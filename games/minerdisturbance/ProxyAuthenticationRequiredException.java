@@ -15,12 +15,12 @@ final class ProxyAuthenticationRequiredException extends IOException {
         field_d = null;
     }
 
-    final static bg[] b(int param0) {
+    final static QuickChatParameterType[] getQuickChatParameterTypes(int param0) {
         if (param0 == -5596) {
-          return new bg[]{gk.field_s, kb.field_e, MineMenuRenderSupport.field_a, CanvasSupport.field_b, AlternateEncodedNameLoginCredentials.field_l, ContentTransitionDialog.field_jb, SecondaryNodeDeque.field_a, EmailLoginCredentials.field_i, sj.field_a, WhirlpoolHasher.field_h, dl.field_e, IndexedSpriteState.field_i, dg.field_a, MatchingFieldValidator.field_l};
+          return new QuickChatParameterType[]{gk.field_s, kb.field_e, MineMenuRenderSupport.field_a, CanvasSupport.field_b, AlternateEncodedNameLoginCredentials.field_l, ContentTransitionDialog.field_jb, SecondaryNodeDeque.field_a, EmailLoginCredentials.field_i, sj.field_a, WhirlpoolHasher.field_h, dl.field_e, IndexedSpriteState.field_i, dg.field_a, MatchingFieldValidator.field_l};
         }
         field_c = -6;
-        return new bg[]{gk.field_s, kb.field_e, MineMenuRenderSupport.field_a, CanvasSupport.field_b, AlternateEncodedNameLoginCredentials.field_l, ContentTransitionDialog.field_jb, SecondaryNodeDeque.field_a, EmailLoginCredentials.field_i, sj.field_a, WhirlpoolHasher.field_h, dl.field_e, IndexedSpriteState.field_i, dg.field_a, MatchingFieldValidator.field_l};
+        return new QuickChatParameterType[]{gk.field_s, kb.field_e, MineMenuRenderSupport.field_a, CanvasSupport.field_b, AlternateEncodedNameLoginCredentials.field_l, ContentTransitionDialog.field_jb, SecondaryNodeDeque.field_a, EmailLoginCredentials.field_i, sj.field_a, WhirlpoolHasher.field_h, dl.field_e, IndexedSpriteState.field_i, dg.field_a, MatchingFieldValidator.field_l};
     }
 
     ProxyAuthenticationRequiredException(String param0) {

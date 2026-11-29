@@ -220,7 +220,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var21.drawRotatedAbout(112, 144, var21.field_x << 4, var21.field_A << 4, -this.field_O << 10, 4096);
-          PlaceEffluviumOreEditorTool.b(true);
+          PlaceEffluviumOreEditorTool.popRasterTarget(true);
           this.field_Q.drawAdditive(var9 - (var21.field_x >> 1), var10 - var21.field_A, 256);
           return;
         }
@@ -270,7 +270,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var26.drawRotatedAbout(112, 144, var26.field_x << 4, var26.field_A << 4, -this.field_O << 10, 4096);
-          PlaceEffluviumOreEditorTool.b(true);
+          PlaceEffluviumOreEditorTool.popRasterTarget(true);
           this.field_Q.drawAdditive(var9Lifetime1 - (var26.field_x >> 1), var10Lifetime1 - var26.field_A, 256);
           return;
         }
@@ -320,7 +320,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var31.drawRotatedAbout(112, 144, var31.field_x << 4, var31.field_A << 4, -this.field_O << 10, 4096);
-          PlaceEffluviumOreEditorTool.b(true);
+          PlaceEffluviumOreEditorTool.popRasterTarget(true);
           this.field_Q.drawAdditive(var9Lifetime2 - (var31.field_x >> 1), var10Lifetime2 - var31.field_A, 256);
           return;
         }
@@ -370,7 +370,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
         }
         var36.drawRotatedAbout(112, 144, var36.field_x << 4, var36.field_A << 4, -this.field_O << 10, 4096);
-        PlaceEffluviumOreEditorTool.b(true);
+        PlaceEffluviumOreEditorTool.popRasterTarget(true);
         this.field_Q.drawAdditive(var9Lifetime3 - (var36.field_x >> 1), var10Lifetime3 - var36.field_A, 256);
     }
 

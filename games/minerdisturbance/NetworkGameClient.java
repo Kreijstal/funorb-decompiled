@@ -54,7 +54,7 @@ abstract class NetworkGameClient extends GameAppletShell {
 
     final int reconnectAndResendRequests(byte param0) {
         int var2;
-        pf var3;
+        AccountTextInput var3;
         var2 = this.attemptReconnect((byte) 86);
         if (var2 == 0 ||
           var2 == 1) {
@@ -81,8 +81,8 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (param0 > -103) {
-          var3 = (pf) null;
-          NetworkGameClient.a((byte) -21, (pf) null, (pf) null);
+          var3 = (AccountTextInput) null;
+          NetworkGameClient.a((byte) -21, (AccountTextInput) null, (AccountTextInput) null);
         }
         return var2;
     }
@@ -137,8 +137,8 @@ abstract class NetworkGameClient extends GameAppletShell {
           fh.field_b != 11) {
           ModalDialogHost.d((byte) 22);
         }
-        if (null != pf.field_e) {
-          AchievementQuery.field_n = pf.field_e.pollRotation((byte) -124);
+        if (null != AccountTextInput.field_e) {
+          AchievementQuery.field_n = AccountTextInput.field_e.pollRotation((byte) -124);
         }
         if (MusicPatchPcmStream.b((byte) -110)) {
           var3 = ViewportSizingController.getTickRate((byte) -116) * 1200;
@@ -165,7 +165,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var3Lifetime1 != 0 &&
             0 == PlaceGoldOreEditorTool.field_f &&
             fh.field_b == 11 &&
-            !AwtRasterBuffer.a(82)) {
+            !AwtRasterBuffer.canAttemptAutomaticReconnect(82)) {
             MinerMarket.showMenuAfterConnectionChange(-78);
           }
           if (PlaceGoldOreEditorTool.field_f != -1 &&
@@ -219,7 +219,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if ((-1 != PlaceGoldOreEditorTool.field_f &&
           PlaceGoldOreEditorTool.field_f != 0 ||
-          AwtRasterBuffer.a(106)) &&
+          AwtRasterBuffer.canAttemptAutomaticReconnect(106)) &&
           sf.correctedCurrentTimeMillis((byte) -15) >= PcmOutputWorker.field_f) {
           nd.field_e = false;
           if (PlaceGoldOreEditorTool.field_f != -1 &&
@@ -229,7 +229,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (PlaceGoldOreEditorTool.field_f == 0 &&
-          !AwtRasterBuffer.a(param1 - 18752)) {
+          !AwtRasterBuffer.canAttemptAutomaticReconnect(param1 - 18752)) {
           ul.field_a = false;
         }
         if (SavedDataReadRequest.field_u == 0 &&
@@ -305,7 +305,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (SavedDataReadRequest.field_u == 11) {
           if (fh.field_c != null && (!fh.field_c.ensureIndexLoaded((byte) 84) ||
             !fh.field_c.tryLoadAllGroups(-1))) {
-            LoadingStatusDisplay.setStartupProgress(true, ValidationStatusIcon.a(ge.field_d, ProxySocketConnector.field_g, false, fh.field_c), 0.0f);
+            LoadingStatusDisplay.setStartupProgress(true, ValidationStatusIcon.formatArchiveLoadingProgress(ge.field_d, ProxySocketConnector.field_g, false, fh.field_c), 0.0f);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -354,7 +354,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (this.field_i) {
           return -1;
         }
-        if (!AwtRasterBuffer.a(101)) {
+        if (!AwtRasterBuffer.canAttemptAutomaticReconnect(101)) {
           return -1;
         }
         if (nd.field_e) {
@@ -548,7 +548,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         qg.a(qa.field_a, this.field_t, this.field_B, param1, this.field_y, this.field_u, this.field_o, this.field_s, this.field_x, 5000, true, param0, 5000, kb.field_c);
         MineGridAndClientState.initializeAppletClientComponents(this.field_t, qa.field_a, kb.field_c, this.field_s, this.field_o, param1, 20, this.field_B, this.field_y);
         km.initializePunctuationKeyMappings((byte) 109);
-        pf.field_e = StrongCacheValueEntry.createMouseWheelInput((byte) 119);
+        AccountTextInput.field_e = StrongCacheValueEntry.createMouseWheelInput((byte) 119);
         CanvasSupport.attachCanvasInputListeners((byte) -13, ef.field_c);
         DropTargetWidgetContainer.field_N = param5;
         IntHashTable.field_c = param7;
@@ -708,7 +708,7 @@ abstract class NetworkGameClient extends GameAppletShell {
     final void dispatchCommonPacket(int param0) {
         boolean stackIn_32_0 = false;
         int var2;
-        id var3;
+        ChatHistoryEntry var3;
         int var4;
         var4 = MinerDisturbance.field_ab;
         var2 = AlphaWidgetContainer.field_K;
@@ -783,7 +783,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         si.a(-74);
     }
 
-    private final static int a(byte param0, pf param1, pf param2) {
+    private final static int a(byte param0, AccountTextInput param1, AccountTextInput param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;

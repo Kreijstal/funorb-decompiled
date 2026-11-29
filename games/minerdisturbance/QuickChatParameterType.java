@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bg {
+final class QuickChatParameterType {
     static int[] field_d;
     static String field_b;
     int field_a;
@@ -15,7 +15,7 @@ final class bg {
         field_d = null;
     }
 
-    bg(int param0, int param1, int param2, int param3) {
+    QuickChatParameterType(int param0, int param1, int param2, int param3) {
         this.field_a = param3;
         this.field_c = param0;
     }

@@ -4,7 +4,7 @@
 final class MatchingFieldValidator extends TextFieldValidator {
     static String field_k;
     static String field_j;
-    static bg field_l;
+    static QuickChatParameterType field_l;
     private EditableTextField field_i;
 
     final MineHintAndSpriteState getValidationStatus(String param0, int param1) {
@@ -141,6 +141,6 @@ final class MatchingFieldValidator extends TextFieldValidator {
     static {
         field_k = "Drowned By Greed";
         field_j = "Please try again in a few minutes.";
-        field_l = new bg(15, 0, 1, 0);
+        field_l = new QuickChatParameterType(15, 0, 1, 0);
     }
 }

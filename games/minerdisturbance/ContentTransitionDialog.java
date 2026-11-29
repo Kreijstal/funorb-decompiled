@@ -10,7 +10,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_eb;
     static int[] field_db;
     private int field_fb;
-    static bg field_jb;
+    static QuickChatParameterType field_jb;
     static String field_lb;
     private int field_mb;
     private int field_Z;
@@ -349,6 +349,6 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         field_lb = "Loading Super Volcano...";
         field_ib = new int[128];
         field_ab = 0;
-        field_jb = new bg(7, 0, 1, 1);
+        field_jb = new QuickChatParameterType(7, 0, 1, 1);
     }
 }

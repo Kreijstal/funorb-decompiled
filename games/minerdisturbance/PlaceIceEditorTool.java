@@ -261,14 +261,14 @@ final class PlaceIceEditorTool implements MineEditorAction {
         int var1 = 0;
         if (EmailLoginCredentials.field_f < 224) {
           var1 = EmailLoginCredentials.field_f % 32;
-          DraggableWidgetContainer.a(param0 - 181, 32 + EmailLoginCredentials.field_f - var1);
+          DraggableWidgetContainer.setSoundEffectVolume(param0 - 181, 32 + EmailLoginCredentials.field_f - var1);
           if (param0 != 60) {
             PlaceIceEditorTool.a(-31, -49, 109);
             return;
           }
           return;
         }
-        DraggableWidgetContainer.a(-121, 256);
+        DraggableWidgetContainer.setSoundEffectVolume(-121, 256);
         if (param0 != 60) {
           PlaceIceEditorTool.a(-31, -49, 109);
           return;

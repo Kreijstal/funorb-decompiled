@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tf {
+final class FullscreenFrameDisposer {
     static int field_b;
     static int field_a;
     static Sprite[] field_c;

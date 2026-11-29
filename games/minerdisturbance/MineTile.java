@@ -862,8 +862,8 @@ final class MineTile {
                   var34Lifetime1 = var34Lifetime1 * 8;
                   SoftwareRasterizer.setClip(var8Lifetime1 + param0, var9Lifetime1 + param1 + 32 - var34Lifetime1, var8Lifetime1 + param0 + 32, var9Lifetime1 + param1 + 32);
                   for (var35Lifetime1Lifetime1 = 0; var35Lifetime1Lifetime1 < 3; var35Lifetime1Lifetime1++) {
-                    var36Lifetime1 = var8Lifetime1 + param0 + 1 + BufferedSocket.a((byte) -73, 30);
-                    var37Lifetime1 = var9Lifetime1 + param1 + 1 + BufferedSocket.a((byte) -73, 30);
+                    var36Lifetime1 = var8Lifetime1 + param0 + 1 + BufferedSocket.nextGameRandomInt((byte) -73, 30);
+                    var37Lifetime1 = var9Lifetime1 + param1 + 1 + BufferedSocket.nextGameRandomInt((byte) -73, 30);
                     if (var35Lifetime1Lifetime1 == 0) {
                       SoftwareRasterizer.drawHorizontalLine(var36Lifetime1 - 1, var37Lifetime1, 3, 16777215);
                       SoftwareRasterizer.drawVerticalLine(var36Lifetime1, var37Lifetime1 - 1, 3, 16777215);
@@ -1209,7 +1209,7 @@ final class MineTile {
                 }
               } else {
                 if (ArchiveNetworkClient.field_h == 5) {
-                  tf.field_c[PlaceGoldOreEditorTool.field_c].drawHorizontalFlip(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
+                  FullscreenFrameDisposer.field_c[PlaceGoldOreEditorTool.field_c].drawHorizontalFlip(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
                 } else {
                   rd.field_b[PlaceGoldOreEditorTool.field_c].drawHorizontalFlip(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
                 }
@@ -1238,7 +1238,7 @@ final class MineTile {
                 }
               } else {
                 if (ArchiveNetworkClient.field_h == 5) {
-                  tf.field_c[PlaceGoldOreEditorTool.field_c].draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
+                  FullscreenFrameDisposer.field_c[PlaceGoldOreEditorTool.field_c].draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
                 } else {
                   rd.field_b[PlaceGoldOreEditorTool.field_c].draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
                 }
@@ -1248,15 +1248,15 @@ final class MineTile {
           if (MineEditorShortcut.field_s > 0 &&
             (field_m & 127) < 30) {
             var11 = (field_m & 127) / 5 % 6;
-            pf.field_a[var11].draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
+            AccountTextInput.field_a[var11].draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
           }
           if (var5 == 0 &&
             var10 != 0) {
-            SoftwareRasterizer.fillCircleAlpha(var3 + BufferedSocket.a((byte) -73, 32), var4 + BufferedSocket.a((byte) -73, 32) - BufferedSocket.a((byte) -73, 4), 8, 16711680, 110);
-            SoftwareRasterizer.addRadialGlow(var3 + BufferedSocket.a((byte) -73, 32) << 4, var4 + BufferedSocket.a((byte) -73, 32) - BufferedSocket.a((byte) -73, 4) << 4, 64, 6, PlaceIronOreEditorTool.field_c);
-            SoftwareRasterizer.addRadialGlow(var3 + BufferedSocket.a((byte) -73, 32) << 4, var4 + BufferedSocket.a((byte) -73, 32) - BufferedSocket.a((byte) -73, 4) << 4, 64, 6, PlaceIronOreEditorTool.field_c);
-            SoftwareRasterizer.addRadialGlow(var3 + BufferedSocket.a((byte) -73, 32) << 4, var4 + BufferedSocket.a((byte) -73, 32) - BufferedSocket.a((byte) -73, 4) << 4, 80, 4, PlaceIronOreEditorTool.field_c);
-            SoftwareRasterizer.addRadialGlow(var3 + BufferedSocket.a((byte) -73, 32) << 4, var4 + BufferedSocket.a((byte) -73, 32) - BufferedSocket.a((byte) -73, 4) << 4, 80, 4, PlaceIronOreEditorTool.field_c);
+            SoftwareRasterizer.fillCircleAlpha(var3 + BufferedSocket.nextGameRandomInt((byte) -73, 32), var4 + BufferedSocket.nextGameRandomInt((byte) -73, 32) - BufferedSocket.nextGameRandomInt((byte) -73, 4), 8, 16711680, 110);
+            SoftwareRasterizer.addRadialGlow(var3 + BufferedSocket.nextGameRandomInt((byte) -73, 32) << 4, var4 + BufferedSocket.nextGameRandomInt((byte) -73, 32) - BufferedSocket.nextGameRandomInt((byte) -73, 4) << 4, 64, 6, PlaceIronOreEditorTool.field_c);
+            SoftwareRasterizer.addRadialGlow(var3 + BufferedSocket.nextGameRandomInt((byte) -73, 32) << 4, var4 + BufferedSocket.nextGameRandomInt((byte) -73, 32) - BufferedSocket.nextGameRandomInt((byte) -73, 4) << 4, 64, 6, PlaceIronOreEditorTool.field_c);
+            SoftwareRasterizer.addRadialGlow(var3 + BufferedSocket.nextGameRandomInt((byte) -73, 32) << 4, var4 + BufferedSocket.nextGameRandomInt((byte) -73, 32) - BufferedSocket.nextGameRandomInt((byte) -73, 4) << 4, 80, 4, PlaceIronOreEditorTool.field_c);
+            SoftwareRasterizer.addRadialGlow(var3 + BufferedSocket.nextGameRandomInt((byte) -73, 32) << 4, var4 + BufferedSocket.nextGameRandomInt((byte) -73, 32) - BufferedSocket.nextGameRandomInt((byte) -73, 4) << 4, 80, 4, PlaceIronOreEditorTool.field_c);
           }
         }
         return (Sprite) (var7);
@@ -2046,9 +2046,9 @@ final class MineTile {
               if (AchievementPopupEntry.field_o == 1 &&
                 field_T < 0 &&
                 field_u >= field_N[AchievementPopupEntry.field_o] - 3) {
-                field_T = BufferedSocket.a((byte) -73, 5);
-                field_o = 16 - (BufferedSocket.a((byte) -73, 16) - 8);
-                field_f = field_t + BufferedSocket.a((byte) -73, 24);
+                field_T = BufferedSocket.nextGameRandomInt((byte) -73, 5);
+                field_o = 16 - (BufferedSocket.nextGameRandomInt((byte) -73, 16) - 8);
+                field_f = field_t + BufferedSocket.nextGameRandomInt((byte) -73, 24);
                 var0 = 1;
               }
             } else {
@@ -2631,7 +2631,7 @@ final class MineTile {
                 if (field_I[var6][var8].field_U >= 0 &&
                   field_I[var6][var8].field_U < 3 &&
                   Math.random() < 0.4) {
-                  var9 = BufferedSocket.a((byte) -73, 7) + 5;
+                  var9 = BufferedSocket.nextGameRandomInt((byte) -73, 7) + 5;
                   var10 = 0;
                   do {
                     incrementValue$0 = var9;
@@ -2639,7 +2639,7 @@ final class MineTile {
                     if (incrementValue$0 < 0) {
                       break scanLoop3;
                     }
-                    var11 = BufferedSocket.a((byte) -73, 3) - 1;
+                    var11 = BufferedSocket.nextGameRandomInt((byte) -73, 3) - 1;
                     if (var10 != 0 &&
                       var11 == 0) {
                       if (var6 > 1 &&

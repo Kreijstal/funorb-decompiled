@@ -59,15 +59,15 @@ final class BoundedRandomAccessFile {
         int var2 = 31 % ((param0 - 76) / 38);
     }
 
-    final static pe a(byte param0, String param1) {
+    final static ContactListEntry findPrimaryContactByName(byte param0, String param1) {
         int var2_int = 0;
         String var3 = null;
-        pe var4 = null;
+        ContactListEntry var4 = null;
         String var5 = null;
         int var6 = 0;
         CharSequence var7 = null;
         CharSequence var8 = null;
-        pe stackIn_15_0 = null;
+        ContactListEntry stackIn_15_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -84,7 +84,7 @@ final class BoundedRandomAccessFile {
           if (var3 == null) {
             var3 = param1;
           }
-          var4 = (pe) (MineEditorShortcut.field_o.findFirstByKey(-7895, (long)var3.hashCode()));
+          var4 = (ContactListEntry) (MineEditorShortcut.field_o.findFirstByKey(-7895, (long)var3.hashCode()));
           while (var4 != null) {
             var8 = (CharSequence) ((Object) var4.field_ob);
             var5 = LoginPanel.a(-95, var8);
@@ -95,7 +95,7 @@ final class BoundedRandomAccessFile {
               stackIn_15_0 = var4;
               return stackIn_15_0;
             }
-            var4 = (pe) (MineEditorShortcut.field_o.findNextByKey(1));
+            var4 = (ContactListEntry) (MineEditorShortcut.field_o.findNextByKey(1));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -204,7 +204,7 @@ final class BoundedRandomAccessFile {
           return;
         }
         String var3 = (String) null;
-        BoundedRandomAccessFile.a((byte) 1, (String) null);
+        BoundedRandomAccessFile.findPrimaryContactByName((byte) 1, (String) null);
     }
 
     static {

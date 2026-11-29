@@ -4,7 +4,7 @@
 final class sj {
     private String field_b;
     static int[] field_d;
-    static bg field_a;
+    static QuickChatParameterType field_a;
     static String field_e;
     static IntrusiveDeque field_g;
     static ProgressMessageDialog field_h;
@@ -26,7 +26,7 @@ final class sj {
         throw new IllegalStateException();
     }
 
-    final boolean a(int param0, String param1) {
+    final boolean matchesLoginMethodToken(int param0, String param1) {
         RuntimeException var3 = null;
         String var4 = null;
         boolean stackIn_3_0 = false;
@@ -129,7 +129,7 @@ final class sj {
     }
 
     static {
-        field_a = new bg(10, 2, 2, 0);
+        field_a = new QuickChatParameterType(10, 2, 2, 0);
         field_e = "This password contains your email address, and would be easy to guess";
         field_g = new IntrusiveDeque();
         field_f = 0;

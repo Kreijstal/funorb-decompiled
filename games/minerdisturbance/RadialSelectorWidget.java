@@ -36,7 +36,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           mb.field_b.processPointerInput(true, IntHashTable.field_d, TextLineMetrics.field_a, 0);
           mb.field_b.advanceDialogs(param0 + 27655);
           while (PrintMineValueAction.b((byte) 76)) {
-            mb.field_b.processKeyInput((byte) -65, lj.field_t, ud.field_c);
+            mb.field_b.processKeyInput((byte) -65, lj.field_t, MeshMaterial.field_c);
           }
           if (ArchiveLoadProgress.field_j != -1) {
             var1_int = ArchiveLoadProgress.field_j;

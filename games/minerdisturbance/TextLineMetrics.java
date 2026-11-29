@@ -12,16 +12,16 @@ final class TextLineMetrics {
     static int field_f;
     static int field_a;
 
-    final static sa registerSoundEffectStream(int param0, RawPcmStream param1) {
-        sa var2 = null;
+    final static SoundEffectPlayback registerSoundEffectStream(int param0, RawPcmStream param1) {
+        SoundEffectPlayback var2 = null;
         RuntimeException var2_ref = null;
-        sa stackIn_3_0 = null;
+        SoundEffectPlayback stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = new sa(param1, param1);
+          var2 = new SoundEffectPlayback(param1, param1);
           ArchiveLoadRequirement.field_b.addLast((byte) -107, var2);
           ArchiveLoadRequirement.field_f.addChildStream(param1);
           if (param0 != 1963987425) {

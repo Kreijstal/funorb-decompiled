@@ -11,7 +11,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
     static String field_b;
     static String field_c;
 
-    final static void b(boolean param0) {
+    final static void popRasterTarget(boolean param0) {
         RasterTargetSnapshot var1 = (RasterTargetSnapshot) (eb.field_f.removeLast(51510));
         if (var1 == null) {
           throw new IllegalStateException();
@@ -52,7 +52,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
               JavaScriptBridge.evaluate(param1, "document.cookie=\"" + var6Lifetime4 + "\"", (byte) -106);
             } catch (Throwable throwable) {
             }
-            MineDebrisParticles.a(param1, true);
+            MineDebrisParticles.updateBrowserNavigationLinks(param1, true);
           } catch (RuntimeException runtimeException) {
             throw lj.wrapClientException((Throwable) ((Object) runtimeException), "tk.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
           }
@@ -70,7 +70,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
           var3.writeCipheredByte((byte) -82, param1);
           var3.writeByte(param0.field_o, 25564);
           if (param2 != -102) {
-            PlaceEffluviumOreEditorTool.b(true);
+            PlaceEffluviumOreEditorTool.popRasterTarget(true);
           }
           var3.writeShort((byte) 124, param0.field_n);
         } catch (RuntimeException runtimeException) {
@@ -164,8 +164,8 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
         MusicPatchPcmStream.field_x = 3;
     }
 
-    final static ud[] a(int param0, CipherPacketBuffer param1) {
-        ud[] stackIn_11_0 = null;
+    final static MeshMaterial[] decodePackedMeshMaterials(int param0, CipherPacketBuffer param1) {
+        MeshMaterial[] stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -173,10 +173,10 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        ud[] var4 = null;
+        MeshMaterial[] var4 = null;
         int var5 = 0;
         int var6 = 0;
-        ud var7 = null;
+        MeshMaterial var7 = null;
         int var7_int = 0;
         int var8 = 0;
         var8 = MinerDisturbance.field_ab;
@@ -186,12 +186,12 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
             return null;
           }
           var3 = param1.readBits((byte) -122, 12);
-          var4 = new ud[var3];
+          var4 = new MeshMaterial[var3];
           var5 = 0;
           var6 = -77 % ((param0 - 67) / 45);
           while (var5 < var3) {
             if (MineDepthProfile.readBooleanBit(param1, (byte) 100)) {
-              var7 = new ud();
+              var7 = new MeshMaterial();
               param1.readBits((byte) -95, 24);
               param1.readBits((byte) -81, 24);
               var7.field_d = param1.readBits((byte) -99, 24);
@@ -201,7 +201,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
               param1.readBits((byte) -126, 12);
               var4[var5] = var7;
             } else {
-              var7_int = param1.readBits((byte) -110, MineStoryText.a(var5 - 1, 8));
+              var7_int = param1.readBits((byte) -110, MineStoryText.getSignedBitLength(var5 - 1, 8));
               var4[var5] = var4[var7_int];
             }
             var5++;

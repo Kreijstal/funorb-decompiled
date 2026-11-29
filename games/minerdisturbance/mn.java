@@ -55,7 +55,7 @@ final class mn extends gk {
           }
           AccountRequestState.field_e.setProgress(param0 ^ 68, param3, param1, param2);
           SoftwareRasterizer.clearRaster();
-          pf.a(0, true);
+          AccountTextInput.a(0, true);
           if (param0 == -63) {
             return;
           }

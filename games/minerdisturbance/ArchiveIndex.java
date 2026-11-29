@@ -24,9 +24,9 @@ final class ArchiveIndex {
     static Sprite[] field_j;
 
     final static void a(int param0, int param1) {
-        ud.field_e = param0 >> 4 & 3;
-        if (!(2 >= ud.field_e)) {
-          ud.field_e = 2;
+        MeshMaterial.field_e = param0 >> 4 & 3;
+        if (!(2 >= MeshMaterial.field_e)) {
+          MeshMaterial.field_e = 2;
         }
         ra.field_b = (param0 & 13) >> 2;
         if (ra.field_b > param1) {
@@ -45,7 +45,7 @@ final class ArchiveIndex {
         } else {
           SoftwareRasterizer.clearRaster();
         }
-        pf.a(0, param0);
+        AccountTextInput.a(0, param0);
     }
 
     final static void openSubscriptionPage(java.applet.Applet param0, int param1) {
@@ -553,7 +553,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_b = gn.computeCrc32Prefix(param0.length, param0, true);
+          this.field_b = StartupMediaSupport.computeCrc32Prefix(param0.length, param0, true);
           if (param1 != this.field_b) {
             throw new RuntimeException();
           }

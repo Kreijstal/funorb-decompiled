@@ -135,7 +135,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_42_2 = 0;
               }
-              pf.a(stackIn_41_0, stackIn_41_1, stackIn_42_2, -19453, var14);
+              AccountTextInput.computeJustifiedCaretPositions(stackIn_41_0, stackIn_41_1, stackIn_42_2, -19453, var14);
             }
             var11 = var11 + param6;
             this.field_f[var12Lifetime1] = var14;
@@ -223,7 +223,7 @@ final class RichTextLayout extends TextLayout {
           var9 = var8;
           var9.field_d[0] = param1 - param3.stringWidth(param2);
           var9.field_d[param2.length()] = param1;
-          pf.a(param3, param2, param0, -19453, var9);
+          AccountTextInput.computeJustifiedCaretPositions(param3, param2, param0, -19453, var9);
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "bm.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
@@ -262,7 +262,7 @@ final class RichTextLayout extends TextLayout {
           }
           var7.field_d[0] = param0;
           var8.field_d[param2.length()] = param1.stringWidth(param2) + param0;
-          pf.a(param1, param2, 0, -19453, var8);
+          AccountTextInput.computeJustifiedCaretPositions(param1, param2, 0, -19453, var8);
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "bm.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
@@ -296,7 +296,7 @@ final class RichTextLayout extends TextLayout {
             this.field_l = 113;
           }
           var8.field_d[param0.length()] = param4 + (var7 >> 1);
-          pf.a(param3, param0, 0, -19453, var8);
+          AccountTextInput.computeJustifiedCaretPositions(param3, param0, 0, -19453, var8);
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "bm.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }

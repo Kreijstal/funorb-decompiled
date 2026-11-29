@@ -56,7 +56,7 @@ final class IntrusiveNodeHashTable {
           if (param0 > -89) {
             field_d = -5;
           }
-          pe.field_pb = pe.field_pb + 1;
+          ContactListEntry.field_pb = ContactListEntry.field_pb + 1;
           if (h.field_b == -1 &&
             CrossfadingMidiPcmStream.field_y == -1) {
             h.field_b = RasterTargetSnapshot.field_w;
@@ -70,8 +70,8 @@ final class IntrusiveNodeHashTable {
           }
           if (decompiledFrameRemainder0) {
             if (!il.field_n) {
-              if (pe.field_pb >= ArchiveNetworkClient.field_f) {
-                stackIn_20_0 = (ConfirmedEmailAvailabilityValidator.field_o + ArchiveNetworkClient.field_f > pe.field_pb) ? 1 : 0;
+              if (ContactListEntry.field_pb >= ArchiveNetworkClient.field_f) {
+                stackIn_20_0 = (ConfirmedEmailAvailabilityValidator.field_o + ArchiveNetworkClient.field_f > ContactListEntry.field_pb) ? 1 : 0;
               } else {
                 stackIn_20_0 = 0;
               }
@@ -80,15 +80,15 @@ final class IntrusiveNodeHashTable {
             }
             var2_int = stackIn_20_0;
             if (param1 == null) {
-              pe.field_pb = 0;
+              ContactListEntry.field_pb = 0;
             } else {
               if (il.field_n) {
-                pe.field_pb = ArchiveNetworkClient.field_f;
+                ContactListEntry.field_pb = ArchiveNetworkClient.field_f;
               } else {
                 if (var2_int == 0) {
-                  pe.field_pb = 0;
+                  ContactListEntry.field_pb = 0;
                 } else {
-                  pe.field_pb = ArchiveNetworkClient.field_f;
+                  ContactListEntry.field_pb = ArchiveNetworkClient.field_f;
                 }
               }
             }
@@ -103,21 +103,21 @@ final class IntrusiveNodeHashTable {
             }
           }
           if (!il.field_n &&
-            ArchiveNetworkClient.field_f > pe.field_pb &&
+            ArchiveNetworkClient.field_f > ContactListEntry.field_pb &&
             EmailFormatValidator.field_i) {
             lj.field_q = CrossfadingMidiPcmStream.field_y;
-            pe.field_pb = 0;
+            ContactListEntry.field_pb = 0;
             MusicPatchEnvelope.field_l = h.field_b;
           }
           fa.field_c = param1;
           CrossfadingMidiPcmStream.field_y = -1;
           h.field_b = -1;
           if (il.field_n) {
-            if (StrongCacheValueEntry.field_E != pe.field_pb) {
+            if (StrongCacheValueEntry.field_E != ContactListEntry.field_pb) {
               return;
             }
             il.field_n = false;
-            pe.field_pb = 0;
+            ContactListEntry.field_pb = 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

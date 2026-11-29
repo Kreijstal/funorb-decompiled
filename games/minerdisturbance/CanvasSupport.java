@@ -3,7 +3,7 @@
  */
 final class CanvasSupport {
     static String field_c;
-    static bg field_b;
+    static QuickChatParameterType field_b;
     static String field_a;
 
     final static void a(int param0, int param1, wb param2) {
@@ -115,7 +115,7 @@ final class CanvasSupport {
           var1 = var5;
           var2 = 0;
           if (param0 != -20707) {
-            field_b = (bg) null;
+            field_b = (QuickChatParameterType) null;
           }
           var3 = var5.length;
           while (var2 < var3) {
@@ -200,8 +200,8 @@ final class CanvasSupport {
             return;
           }
           dl.attachMouseListeners((java.awt.Component) ((Object) param1), (byte) 73);
-          if (null != pf.field_e) {
-            pf.field_e.attach((java.awt.Component) ((Object) param1), 0);
+          if (null != AccountTextInput.field_e) {
+            AccountTextInput.field_e.attach((java.awt.Component) ((Object) param1), 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -242,7 +242,7 @@ final class CanvasSupport {
 
     static {
         field_c = null;
-        field_b = new bg(4, 1, 1, 1);
+        field_b = new QuickChatParameterType(4, 1, 1, 1);
         field_a = "to keep fullscreen or";
     }
 }

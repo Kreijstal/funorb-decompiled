@@ -94,7 +94,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             ValidatedTextField.resetStaticState(-5);
           }
           if (nj.field_e != null) {
-            dl.a(param1, param0, -32532, 1048576, param2);
+            dl.switchSecondaryMidiTrack(param1, param0, -32532, 1048576, param2);
           }
           if (km.field_a == null) {
             return;

@@ -188,7 +188,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         Sprite var6 = new Sprite(this.field_I.field_v, this.field_I.field_q);
         ArchiveProvider.a(var6, 125);
         this.field_I.drawWidget(param0, 0, 0, param3);
-        PlaceEffluviumOreEditorTool.b(true);
+        PlaceEffluviumOreEditorTool.popRasterTarget(true);
         var6.drawWithOpacity(param1 + this.field_u, param2 + this.field_t, this.field_L);
     }
 

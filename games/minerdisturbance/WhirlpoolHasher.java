@@ -15,7 +15,7 @@ final class WhirlpoolHasher {
     static int field_a;
     private int field_o;
     static String[][] field_g;
-    static bg field_h;
+    static QuickChatParameterType field_h;
     static String field_n;
 
     final static void a(int param0, int param1, int param2, boolean param3, int param4, int param5) {
@@ -316,6 +316,6 @@ final class WhirlpoolHasher {
         field_a = 66;
         field_g = new String[][]{new String[]{"You've got a nice haul there, miner! You might want to start thinking about heading for the exit. Braver folk stay in the mines longer, but they don't often make it out.", "", "To get out, you need to reach the rope at the top of the volcano, where you started. To get up there, you'll need to be good at jumping, causing cave-ins to create platforms, and have a little bit of luck!"}};
         field_n = "Ranking: Magma Miner";
-        field_h = new bg(11, 0, 1, 2);
+        field_h = new QuickChatParameterType(11, 0, 1, 2);
     }
 }

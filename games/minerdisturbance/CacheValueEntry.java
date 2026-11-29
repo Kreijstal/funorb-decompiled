@@ -9,7 +9,7 @@ abstract class CacheValueEntry extends DualLinkNode {
     static Sprite field_x;
     static Sprite field_w;
     static int[] field_z;
-    static ud[] field_v;
+    static MeshMaterial[] field_v;
 
     final static void a(boolean param0) {
         try {

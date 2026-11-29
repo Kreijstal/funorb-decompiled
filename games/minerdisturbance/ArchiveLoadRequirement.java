@@ -28,7 +28,7 @@ final class ArchiveLoadRequirement {
         String var7;
         String var8;
         var5 = MinerDisturbance.field_ab;
-        var6 = "(" + HighscoreRequest.field_s + " " + rd.field_a + " " + ud.field_a + ") " + AlphaWidgetContainer.field_K;
+        var6 = "(" + HighscoreRequest.field_s + " " + rd.field_a + " " + MeshMaterial.field_a + ") " + AlphaWidgetContainer.field_K;
         var1 = var6;
         if (PlaceRockEditorTool.field_d > 0) {
           var1 = var6 + ":";
@@ -82,7 +82,7 @@ final class ArchiveLoadRequirement {
           var10 = var8;
           var3 = var10.readUnsignedByte((byte) -54);
           var10.beginBitAccess((byte) 16);
-          CacheValueEntry.field_v = PlaceEffluviumOreEditorTool.a(-123, var10);
+          CacheValueEntry.field_v = PlaceEffluviumOreEditorTool.decodePackedMeshMaterials(-123, var10);
           CenterCameraOnMinerAction.field_b = new SoftwareMesh[var3];
           LoadingStatusDisplay.field_b = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {

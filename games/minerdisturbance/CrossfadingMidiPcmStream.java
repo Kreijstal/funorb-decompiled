@@ -138,9 +138,9 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           if (param2 != -117) {
             var6 = (mj) null;
             CrossfadingMidiPcmStream.a(36, 70, (mj) null);
-            param3.c(param1, -102);
+            param3.setMidiTimeScale(param1, -102);
           } else {
-            param3.c(param1, -102);
+            param3.setMidiTimeScale(param1, -102);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

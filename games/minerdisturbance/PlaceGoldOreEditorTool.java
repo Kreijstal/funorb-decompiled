@@ -22,7 +22,7 @@ final class PlaceGoldOreEditorTool implements MineEditorAction {
         field_a = 1;
     }
 
-    final static id a(boolean param0, int param1) {
+    final static ChatHistoryEntry a(boolean param0, int param1) {
         boolean stackIn_3_0 = false;
         int stackIn_9_0 = 0;
         int[] stackIn_22_0 = null;
@@ -37,12 +37,12 @@ final class PlaceGoldOreEditorTool implements MineEditorAction {
         var7 = MinerDisturbance.field_ab;
         var8 = kj.field_a;
         var3 = var8.readUnsignedByte((byte) -54);
-        pf.field_i = var3 & 127;
+        AccountTextInput.field_i = var3 & 127;
         stackIn_3_0 = ((128 & var3) != 0);
-        sa.field_u = stackIn_3_0;
+        SoundEffectPlayback.field_u = stackIn_3_0;
         mk.field_a = var8.readUnsignedByte((byte) -54);
         il.field_v = var8.readLong(param1 + 120);
-        if (pf.field_i == 2) {
+        if (AccountTextInput.field_i == 2) {
           ViewportSizingController.field_c = var8.readUnsignedShort(param1 ^ 32);
           ig.field_e = var8.readUnsignedMedium(3);
         } else {
@@ -57,11 +57,11 @@ final class PlaceGoldOreEditorTool implements MineEditorAction {
         } else {
           CrossfadingMidiPcmStream.field_x = var8.readString(false);
         }
-        if (~pf.field_i == param1) {
+        if (~AccountTextInput.field_i == param1) {
           var8.readUnsignedShort(-76);
           var8.readString(false);
         } else {
-          if (pf.field_i == 4) {
+          if (AccountTextInput.field_i == 4) {
             var8.readUnsignedShort(-76);
             var8.readString(false);
           }
@@ -69,7 +69,7 @@ final class PlaceGoldOreEditorTool implements MineEditorAction {
         if (!param0) {
           MineEditorTools.field_c = dl.readHuffmanCompressedText(var8, 80, -27898);
           IntrusiveNode.field_l = null;
-          return new id(param0);
+          return new ChatHistoryEntry(param0);
         }
         var5 = var8.readUnsignedShort(param1 ^ 50);
         try {
@@ -87,9 +87,9 @@ final class PlaceGoldOreEditorTool implements MineEditorAction {
           MidiPcmStream.a((Throwable) ((Object) var6), 1, "CC1");
           MineEditorTools.field_c = null;
           IntrusiveNode.field_l = null;
-          return new id(param0);
+          return new ChatHistoryEntry(param0);
         }
-        return new id(param0);
+        return new ChatHistoryEntry(param0);
     }
 
     public static void clearStaticReferences(int param0) {

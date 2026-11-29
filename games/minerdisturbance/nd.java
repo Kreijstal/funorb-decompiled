@@ -28,15 +28,15 @@ final class nd {
         return false;
     }
 
-    final static pe a(int param0, String param1) {
+    final static ContactListEntry findSecondaryContactByName(int param0, String param1) {
         String var2 = null;
-        pe var3 = null;
+        ContactListEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_7_0 = null;
-        pe stackIn_19_0 = null;
+        ContactListEntry stackIn_19_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -52,7 +52,7 @@ final class nd {
           }
           if (param1.length() == 0) {
             stackIn_7_0 = null;
-            return (pe) (stackIn_7_0);
+            return (ContactListEntry) (stackIn_7_0);
           }
           var6 = (CharSequence) ((Object) param1);
           var2 = LoginPanel.a(-95, var6);
@@ -62,7 +62,7 @@ final class nd {
           if (param0 != 1) {
             field_a = (String) null;
           }
-          var3 = (pe) (ae.field_a.findFirstByKey(-7895, (long)var2.hashCode()));
+          var3 = (ContactListEntry) (ae.field_a.findFirstByKey(-7895, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_ob);
             var4 = LoginPanel.a(-95, var7);
@@ -70,7 +70,7 @@ final class nd {
               stackIn_19_0 = var3;
               return stackIn_19_0;
             }
-            var3 = (pe) (ae.field_a.findNextByKey(1));
+            var3 = (ContactListEntry) (ae.field_a.findNextByKey(1));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

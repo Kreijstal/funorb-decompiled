@@ -4,7 +4,7 @@
 final class im {
     static AudioOutput field_b;
     static int field_c;
-    static id[] field_a;
+    static ChatHistoryEntry[] field_a;
 
     final static void setExpansionPanelArchives(ResourceArchive param0, byte param1, ResourceArchive param2) {
         try {
@@ -57,8 +57,8 @@ final class im {
                 kj.field_a.payload[var5_int] = var4_ref_jn.field_s[var5_int];
               }
               HighscoreRequest.field_s = rd.field_a;
-              rd.field_a = ud.field_a;
-              ud.field_a = AlphaWidgetContainer.field_K;
+              rd.field_a = MeshMaterial.field_a;
+              MeshMaterial.field_a = AlphaWidgetContainer.field_K;
               AlphaWidgetContainer.field_K = var4_ref_jn.field_q;
               return true;
             }
@@ -78,8 +78,8 @@ final class im {
             }
             if (0 == SecondaryNodeDeque.field_f) {
               HighscoreRequest.field_s = rd.field_a;
-              rd.field_a = ud.field_a;
-              ud.field_a = AlphaWidgetContainer.field_K;
+              rd.field_a = MeshMaterial.field_a;
+              MeshMaterial.field_a = AlphaWidgetContainer.field_K;
               AlphaWidgetContainer.field_K = qh.field_a;
               qh.field_a = -1;
               return true;
@@ -159,7 +159,7 @@ final class im {
         }
     }
 
-    final static sj[] b(int param0) {
+    final static sj[] getLoginMethodPreferences(int param0) {
         if (param0 <= 103) {
           return (sj[]) null;
         }
@@ -211,22 +211,22 @@ final class im {
           ClientException.field_b = new byte[BeveledFrameFactory.field_d][];
           ContentTransitionDialog.field_gb = new boolean[BeveledFrameFactory.field_d];
           EmailLoginCredentials.field_e = new int[BeveledFrameFactory.field_d];
-          bg.field_d = new int[BeveledFrameFactory.field_d];
+          QuickChatParameterType.field_d = new int[BeveledFrameFactory.field_d];
           MusicPatchEnvelope.field_e = new int[BeveledFrameFactory.field_d];
           qk.field_b = new int[BeveledFrameFactory.field_d];
           AwtRasterBuffer.field_a = new byte[BeveledFrameFactory.field_d][];
           var17.position = -(8 * BeveledFrameFactory.field_d) + param1.length - 7;
-          pf.field_c = var17.readUnsignedShort(-72);
+          AccountTextInput.field_c = var17.readUnsignedShort(-72);
           wd.field_a = var17.readUnsignedShort(-68);
           var3 = 1 + (var17.readUnsignedByte((byte) -54) & 255);
           for (var4 = 0; BeveledFrameFactory.field_d > var4; var4++) {
-            bg.field_d[var4] = var16.readUnsignedShort(-89);
+            QuickChatParameterType.field_d[var4] = var16.readUnsignedShort(-89);
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < BeveledFrameFactory.field_d; var4Lifetime1++) {
             EmailLoginCredentials.field_e[var4Lifetime1] = var17.readUnsignedShort(-43);
           }
           if (param0 > -4) {
-            field_a = (id[]) null;
+            field_a = (ChatHistoryEntry[]) null;
           }
           for (var4Lifetime2 = 0; var4Lifetime2 < BeveledFrameFactory.field_d; var4Lifetime2++) {
             qk.field_b[var4Lifetime2] = var17.readUnsignedShort(-120);

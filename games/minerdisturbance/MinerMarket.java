@@ -460,7 +460,7 @@ final class MinerMarket {
           if (this.field_v < -640) {
             this.field_q.field_Q = null;
             if (ValidatedTextField.field_V) {
-              el.a(ah.field_f, param1 - 5624);
+              el.playMusicForMine(ah.field_f, param1 - 5624);
               fa.b(param1 + 15262);
             } else {
               DialogMessagePane.f((byte) 81);
@@ -1004,7 +1004,7 @@ final class MinerMarket {
         if (!BeveledFrameFactory.field_b) {
           stackIn_93_4 = MineDebrisParticles.field_a;
         } else {
-          stackIn_93_4 = gm.field_b;
+          stackIn_93_4 = MineSplashSound.field_b;
         }
         this.drawMarketActionLabel(stackIn_89_1, stackIn_90_2, ((StringBuilder) (Object) stackIn_92_3).append(stackIn_93_4).toString(), 315, (byte) -66, false);
         stackIn_95_1 = 450;

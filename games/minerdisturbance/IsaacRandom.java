@@ -213,9 +213,9 @@ final class IsaacRandom {
         this.field_d = 256;
     }
 
-    final static pf a(int param0) {
+    final static AccountTextInput a(int param0) {
         int var1 = 78 / ((param0 - 80) / 44);
-        return new pf(DisplayNameSelectionPanel.n(81), ClearFluidEditorTool.isLoginCheckPending((byte) 117));
+        return new AccountTextInput(DisplayNameSelectionPanel.n(81), ClearFluidEditorTool.isLoginCheckPending((byte) 117));
     }
 
     final int nextInt(int param0) {

@@ -54,7 +54,7 @@ final class ViewportSizingController {
           this.field_q = RasterTargetSnapshot.field_x;
           this.field_l.resizeViewport(this.field_j, (byte) -53, this.field_u);
           fa.field_a = false;
-          var2 = pe.createFullscreenFocusCanvas((byte) -89, this.field_u, 0, this.field_j, 0, qa.field_a);
+          var2 = ContactListEntry.createFullscreenFocusCanvas((byte) -89, this.field_u, 0, this.field_j, 0, qa.field_a);
           if (var2 == null) {
             this.restoreWindowedSize(-123);
           }
@@ -65,7 +65,7 @@ final class ViewportSizingController {
         this.field_q = RasterTargetSnapshot.field_x;
         this.field_l.resizeViewport(this.field_j, (byte) -53, this.field_u);
         fa.field_a = false;
-        var2Lifetime1 = pe.createFullscreenFocusCanvas((byte) -89, this.field_u, 0, this.field_j, 0, qa.field_a);
+        var2Lifetime1 = ContactListEntry.createFullscreenFocusCanvas((byte) -89, this.field_u, 0, this.field_j, 0, qa.field_a);
         if (var2Lifetime1 == null) {
           this.restoreWindowedSize(-123);
         }

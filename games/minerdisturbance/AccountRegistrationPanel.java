@@ -396,7 +396,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_J.field_A = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = oa.substituteIndexedPlaceholders((byte) -120, eb.field_g, new String[]{this.getLinkOpenMarkup((byte) 88), this.getLinkCloseMarkup(4979)});
         int var3 = 20;
-        var3 = var3 + this.addLabeledField(170, var3, id.field_i, this.field_P, -2791);
+        var3 = var3 + this.addLabeledField(170, var3, ChatHistoryEntry.field_i, this.field_P, -2791);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(20, MidiPcmStream.field_cb, "", this.field_M, var3, (byte) -116, 170));
         var3 = var3 + this.addLabeledField(170, var3, PlaceEffluviumOreEditorTool.field_c, this.field_J, -2791);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, MidiPcmStream.field_E, var3, this.field_O, -100, DirectByteStorage.field_d));

@@ -3,7 +3,7 @@
  */
 final class dg {
     static boolean field_b;
-    static bg field_a;
+    static QuickChatParameterType field_a;
 
     final static void a(byte param0) {
         DiskArchiveRequest.h(-1);
@@ -41,7 +41,7 @@ final class dg {
               return stackIn_8_0;
             }
             if (param1 > -15) {
-              field_a = (bg) null;
+              field_a = (QuickChatParameterType) null;
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(1 + var2_int);
@@ -77,6 +77,6 @@ final class dg {
 
     static {
         field_b = false;
-        field_a = new bg(14, 0, 4, 1);
+        field_a = new QuickChatParameterType(14, 0, 4, 1);
     }
 }

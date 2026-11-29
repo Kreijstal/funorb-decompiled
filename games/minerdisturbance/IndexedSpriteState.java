@@ -3,7 +3,7 @@
  */
 abstract class IndexedSpriteState {
     int field_k;
-    static bg field_i;
+    static QuickChatParameterType field_i;
     int field_a;
     int field_f;
     int field_j;
@@ -42,7 +42,7 @@ abstract class IndexedSpriteState {
 
     static {
         field_l = 34;
-        field_i = new bg(13, 0, 1, 0);
+        field_i = new QuickChatParameterType(13, 0, 1, 0);
         field_c = "New ore to mine";
     }
 }

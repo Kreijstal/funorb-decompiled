@@ -82,7 +82,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 if (!param2) {
                   h.a(false);
                 }
-                var4 = gn.field_c;
+                var4 = StartupMediaSupport.field_c;
                 this.field_zb = true;
               }
             }
@@ -137,7 +137,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     final void showAccountCreationConnectionFailure(int param0) {
-        this.showAccountCreationResult(CachedArchiveSource.createAccountErrorResult(248, gn.field_c, true), 11, true);
+        this.showAccountCreationResult(CachedArchiveSource.createAccountErrorResult(248, StartupMediaSupport.field_c, true), 11, true);
         if (param0 != 23101) {
           this.field_yb = true;
         }

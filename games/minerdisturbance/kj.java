@@ -57,11 +57,11 @@ final class kj {
         PlaceMythEditorTool.field_b = param0 ^ -1422590333;
     }
 
-    final static void a(byte param0) {
+    final static void playMineDefeatMusic(byte param0) {
         if (param0 != -123) {
           return;
         }
-        mk.a(false, GrowableIntArray.field_e, 0);
+        mk.playMusicAtFullVolume(false, GrowableIntArray.field_e, 0);
     }
 
     final static boolean b(int param0) {

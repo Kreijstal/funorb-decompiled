@@ -21,32 +21,32 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(int param0, int param1) {
-        sa var2 = null;
+    final static void setSoundEffectVolume(int param0, int param1) {
+        SoundEffectPlayback var2 = null;
         int var3 = 0;
         boolean stackIn_15_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
-        sa var2Lifetime1;
+        SoundEffectPlayback var2Lifetime1;
         var3 = MinerDisturbance.field_ab;
         try {
           EmailLoginCredentials.field_f = param1;
           if (param0 > -88) {
             return;
           }
-          var2 = (sa) (ArchiveLoadRequirement.field_b.beginForward(61));
+          var2 = (SoundEffectPlayback) (ArchiveLoadRequirement.field_b.beginForward(61));
           while (var2 != null) {
             if (var2.field_p.isLinked(123)) {
               var2.field_n.setVolume(EmailLoginCredentials.field_f * var2.field_q + 128 >> 8);
             } else {
               var2.unlink(34);
             }
-            var2 = (sa) (ArchiveLoadRequirement.field_b.nextForward((byte) 56));
+            var2 = (SoundEffectPlayback) (ArchiveLoadRequirement.field_b.nextForward((byte) 56));
           }
           if (GameAppletShell.field_c == null) {
             return;
           }
-          var2Lifetime1 = (sa) (GameAppletShell.field_c.beginForward(80));
+          var2Lifetime1 = (SoundEffectPlayback) (GameAppletShell.field_c.beginForward(80));
           while (var2Lifetime1 != null) {
             stackIn_15_0 = var2Lifetime1.field_p.isLinked(118);
             if (!stackIn_15_0) {
@@ -54,7 +54,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             } else {
               var2Lifetime1.field_n.setVolume(128 + EmailLoginCredentials.field_f * var2Lifetime1.field_q >> 8);
             }
-            var2Lifetime1 = (sa) (GameAppletShell.field_c.nextForward((byte) 56));
+            var2Lifetime1 = (SoundEffectPlayback) (GameAppletShell.field_c.nextForward((byte) 56));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -55,7 +55,7 @@ final class kf {
         }
     }
 
-    final static void a(RawPcmStream param0, byte param1) {
+    final static void removeSoundEffectFromMixer(RawPcmStream param0, byte param1) {
         try {
           ArchiveLoadRequirement.field_f.removeChildStream(param0);
           if (param1 >= -36) {

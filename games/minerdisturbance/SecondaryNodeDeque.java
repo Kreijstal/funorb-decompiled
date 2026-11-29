@@ -6,7 +6,7 @@ import java.util.*;
 final class SecondaryNodeDeque implements Iterable {
     static Sprite field_d;
     static int field_f;
-    static bg field_a;
+    static QuickChatParameterType field_a;
     DualLinkNode sentinel;
     static boolean field_b;
     static int field_c;
@@ -34,7 +34,7 @@ final class SecondaryNodeDeque implements Iterable {
           for (var5_int = 0; var1 > var5_int; var5_int++) {
             var8[var5_int] = SavedDataReadRequest.field_p[c.bitwiseAnd(255, (int) var16[var5_int])];
           }
-          var3 = new Sprite(pf.field_c, wd.field_a, bg.field_d[0], EmailLoginCredentials.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], var8);
+          var3 = new Sprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[0], EmailLoginCredentials.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], var8);
         } else {
           var17 = AwtRasterBuffer.field_a[0];
           var13 = new int[var1];
@@ -43,7 +43,7 @@ final class SecondaryNodeDeque implements Iterable {
           for (var6 = 0; var6 < var1; var6++) {
             var5[var6] = SpriteState.bitwiseOr(c.bitwiseAnd(255, (int) var17[var6]) << 24, SavedDataReadRequest.field_p[c.bitwiseAnd((int) var16[var6], 255)]);
           }
-          var3 = new ArgbSprite(pf.field_c, wd.field_a, bg.field_d[0], EmailLoginCredentials.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], var13);
+          var3 = new ArgbSprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[0], EmailLoginCredentials.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], var13);
         }
         LoginCredentialKind.clearSpriteDecodeBuffers((byte) 40);
         return (Sprite) (var3);
@@ -96,7 +96,7 @@ final class SecondaryNodeDeque implements Iterable {
 
     static {
         field_f = 0;
-        field_a = new bg(8, 0, 4, 1);
+        field_a = new QuickChatParameterType(8, 0, 4, 1);
         field_b = true;
         field_c = 65;
     }

@@ -84,7 +84,7 @@ final class fa {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= 44) {
-            stackIn_6_0 = (nd.a(1, param0) != null);
+            stackIn_6_0 = (nd.findSecondaryContactByName(1, param0) != null);
             return stackIn_6_0;
           }
           return true;

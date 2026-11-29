@@ -6,9 +6,9 @@ final class ii {
     static IntrusiveDeque field_b;
     static int field_a;
 
-    final static sa a(PcmSample param0, boolean param1) {
+    final static SoundEffectPlayback a(PcmSample param0, boolean param1) {
         RuntimeException var2 = null;
-        sa stackIn_3_0 = null;
+        SoundEffectPlayback stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -69,7 +69,7 @@ final class ii {
           }
           HighscoreRequest.field_u.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          PlaceEffluviumOreEditorTool.b(true);
+          PlaceEffluviumOreEditorTool.popRasterTarget(true);
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "ii.C(" + param0 + ')');
         }

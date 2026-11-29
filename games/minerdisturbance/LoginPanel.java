@@ -206,7 +206,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               var8 = FillWaterEditorTool.field_b;
             }
           } else {
-            var8 = bg.field_b;
+            var8 = QuickChatParameterType.field_b;
           }
           dupTemp$0 = new LabeledWidgetContainer(10, this.field_t, this.field_v - 20, 25, this.field_P, false, 80, 3, var7, 16777215, var8);
           var12 = dupTemp$0;

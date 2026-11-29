@@ -68,9 +68,9 @@ final class WidgetTheme {
           this.field_l = 3;
           this.field_n = -1;
           this.field_r = 3;
-          var4.createStateAppearance((byte) -123, 0).setTextColor(101, 15658734).setFrameSprites(gn.createSinglePixelBorderNineSlice(7829367, 10066329, 8947848, false), 7392);
-          var4.createStateAppearance((byte) -98, 1).setFrameSprites(gn.createSinglePixelBorderNineSlice(13421772, 10066329, 11184810, false), 7392);
-          var4.createStateAppearance((byte) -114, 3).setFrameSprites(gn.createSinglePixelBorderNineSlice(10066329, 7829367, 8947848, false), 7392).setContentOffsetX(1, (byte) -93).setContentOffsetY(1, (byte) -58);
+          var4.createStateAppearance((byte) -123, 0).setTextColor(101, 15658734).setFrameSprites(StartupMediaSupport.createSinglePixelBorderNineSlice(7829367, 10066329, 8947848, false), 7392);
+          var4.createStateAppearance((byte) -98, 1).setFrameSprites(StartupMediaSupport.createSinglePixelBorderNineSlice(13421772, 10066329, 11184810, false), 7392);
+          var4.createStateAppearance((byte) -114, 3).setFrameSprites(StartupMediaSupport.createSinglePixelBorderNineSlice(10066329, 7829367, 8947848, false), 7392).setContentOffsetX(1, (byte) -93).setContentOffsetY(1, (byte) -58);
           var5 = new Sprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -92,7 +92,7 @@ final class WidgetTheme {
           discarded$1 = new fl(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetRenderer();
           var17.copyStyleTo(28, var8);
-          var8.createStateAppearance((byte) -120, 0).setFrameSprites(gn.createSinglePixelBorderNineSlice(10066329, 7829367, 15658734, false), 7392).setTextColor(101, 1118481).setTextShadowColor(-1, true);
+          var8.createStateAppearance((byte) -120, 0).setFrameSprites(StartupMediaSupport.createSinglePixelBorderNineSlice(10066329, 7829367, 15658734, false), 7392).setTextColor(101, 1118481).setTextShadowColor(-1, true);
           var8.createStateAppearance((byte) -112, 4).setDrawBeforeMerge(-13903, true).setFrameSprites(var5, 7392);
           this.field_a = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];

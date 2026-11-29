@@ -26,7 +26,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(21533, 0, 0);
           super.drawWidget(param0, -param1 - this.field_u, -param2 - this.field_t, param3);
-          PlaceEffluviumOreEditorTool.b(true);
+          PlaceEffluviumOreEditorTool.popRasterTarget(true);
           mn.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
           return;
         }
@@ -36,7 +36,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(21533, 0, 0);
           super.drawWidget(param0, -param1 - this.field_u, -param2 - this.field_t, param3);
-          PlaceEffluviumOreEditorTool.b(true);
+          PlaceEffluviumOreEditorTool.popRasterTarget(true);
           mn.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
           return;
         }
@@ -45,7 +45,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(21533, 0, 0);
           super.drawWidget(param0, -param1 - this.field_u, -param2 - this.field_t, param3);
-          PlaceEffluviumOreEditorTool.b(true);
+          PlaceEffluviumOreEditorTool.popRasterTarget(true);
           mn.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
           return;
         }
@@ -54,7 +54,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(21533, 0, 0);
         super.drawWidget(param0, -param1 - this.field_u, -param2 - this.field_t, param3);
-        PlaceEffluviumOreEditorTool.b(true);
+        PlaceEffluviumOreEditorTool.popRasterTarget(true);
         mn.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
     }
 
@@ -106,7 +106,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         int var4Lifetime1;
         int var4Lifetime2;
         if (var1 != null) {
-          var3 = tf.field_a;
+          var3 = FullscreenFrameDisposer.field_a;
           if (var3 < 100) {
             var2 = 480 + (32 + (-var3 / 2 - 38));
             var4 = MineAchievementMenu.field_d.maxLineWidth(CipherPacketBuffer.field_A[var6.field_s], 640);

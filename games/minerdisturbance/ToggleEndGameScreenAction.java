@@ -110,7 +110,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(82, "create_ineligible");
                 if (var2 != null) {
-                  gn.field_c = FullscreenStatusDialog.a(var2, 19);
+                  StartupMediaSupport.field_c = FullscreenStatusDialog.a(var2, 19);
                 }
                 var2 = PasswordValidator.a(param0 ^ -9307, "usernameprompt");
                 if (var2 != null) {
@@ -1440,7 +1440,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(param0 ^ 9239, "create_email");
                 if (var2 != null) {
-                  id.field_i = FullscreenStatusDialog.a(var2, param0 ^ 9331);
+                  ChatHistoryEntry.field_i = FullscreenStatusDialog.a(var2, param0 ^ 9331);
                 }
                 var2 = PasswordValidator.a(86, "create_email_confirm");
                 if (var2 != null) {
@@ -1508,7 +1508,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-127, "login_email");
                 if (var2 != null) {
-                  bg.field_b = FullscreenStatusDialog.a(var2, 81);
+                  QuickChatParameterType.field_b = FullscreenStatusDialog.a(var2, 81);
                 }
                 var2 = PasswordValidator.a(-116, "login_username_tooltip");
                 if (var2 != null) {
@@ -1847,11 +1847,11 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(18, "loading_soundeffects");
                 if (null != var2) {
-                  ud.field_f = FullscreenStatusDialog.a(var2, -119);
+                  MeshMaterial.field_f = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = PasswordValidator.a(80, "loading_music");
                 if (null != var2) {
-                  gm.field_c = FullscreenStatusDialog.a(var2, 51);
+                  MineSplashSound.field_c = FullscreenStatusDialog.a(var2, 51);
                 }
                 var2 = PasswordValidator.a(param0 - 9372, "loading_instruments");
                 if (var2 != null) {
@@ -2059,7 +2059,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(89, "on");
                 if (var2 != null) {
-                  gm.field_b = FullscreenStatusDialog.a(var2, -126);
+                  MineSplashSound.field_b = FullscreenStatusDialog.a(var2, -126);
                 }
             }
             void loadMatchDisplayAndMembershipText() throws java.lang.RuntimeException {
@@ -2505,27 +2505,27 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-116, "quickchat_shortcut_help,0");
                 if (null != var2) {
-                  id.field_l[0] = FullscreenStatusDialog.a(var2, -3);
+                  ChatHistoryEntry.field_l[0] = FullscreenStatusDialog.a(var2, -3);
                 }
                 var2 = PasswordValidator.a(param0 ^ 9332, "quickchat_shortcut_help,1");
                 if (var2 != null) {
-                  id.field_l[1] = FullscreenStatusDialog.a(var2, 10);
+                  ChatHistoryEntry.field_l[1] = FullscreenStatusDialog.a(var2, 10);
                 }
                 var2 = PasswordValidator.a(110, "quickchat_shortcut_help,2");
                 if (null != var2) {
-                  id.field_l[2] = FullscreenStatusDialog.a(var2, 68);
+                  ChatHistoryEntry.field_l[2] = FullscreenStatusDialog.a(var2, 68);
                 }
                 var2 = PasswordValidator.a(117, "quickchat_shortcut_help,3");
                 if (var2 != null) {
-                  id.field_l[3] = FullscreenStatusDialog.a(var2, 50);
+                  ChatHistoryEntry.field_l[3] = FullscreenStatusDialog.a(var2, 50);
                 }
                 var2 = PasswordValidator.a(61, "quickchat_shortcut_help,4");
                 if (var2 != null) {
-                  id.field_l[4] = FullscreenStatusDialog.a(var2, -128);
+                  ChatHistoryEntry.field_l[4] = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = PasswordValidator.a(111, "quickchat_shortcut_help,5");
                 if (null != var2) {
-                  id.field_l[5] = FullscreenStatusDialog.a(var2, 110);
+                  ChatHistoryEntry.field_l[5] = FullscreenStatusDialog.a(var2, 110);
                 }
                 var2 = PasswordValidator.a(-110, "quickchat_shortcut_keys,0");
                 if (null != var2) {
@@ -2713,7 +2713,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(38, "fs_button_members");
                 if (var2 != null) {
-                  ud.field_b = FullscreenStatusDialog.a(var2, -128);
+                  MeshMaterial.field_b = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = PasswordValidator.a(54, "fs_unavailable");
                 if (null != var2) {

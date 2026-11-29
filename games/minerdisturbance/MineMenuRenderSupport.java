@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MineMenuRenderSupport {
-    static bg field_a;
+    static QuickChatParameterType field_a;
     static Sprite[] field_c;
     static Sprite field_f;
     static int field_b;
@@ -211,7 +211,7 @@ final class MineMenuRenderSupport {
     }
 
     static {
-        field_a = new bg(2, 4, 4, 0);
+        field_a = new QuickChatParameterType(2, 4, 4, 0);
         field_e = "If you do nothing the game will revert to normal view in <%0> seconds.";
         field_b = 0;
         field_d = "Service unavailable";

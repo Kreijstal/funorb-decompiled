@@ -25,7 +25,7 @@ final class mk implements WidgetRenderer {
     final static IndexedSprite buildFirstDecodedIndexedSprite(int param0) {
         IndexedSprite var1 = null;
         if (param0 > 76) {
-          var1 = new IndexedSprite(pf.field_c, wd.field_a, bg.field_d[0], EmailLoginCredentials.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], ClientException.field_b[0], SavedDataReadRequest.field_p);
+          var1 = new IndexedSprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[0], EmailLoginCredentials.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], ClientException.field_b[0], SavedDataReadRequest.field_p);
           LoginCredentialKind.clearSpriteDecodeBuffers((byte) 24);
           return var1;
         }
@@ -96,7 +96,7 @@ final class mk implements WidgetRenderer {
         return QuickChatPhraseRepository.field_b;
     }
 
-    final static void a(boolean param0, MusicTrack param1, int param2) {
+    final static void playMusicAtFullVolume(boolean param0, MusicTrack param1, int param2) {
         try {
           ValidatedTextField.a(param1, param0, 256, false);
           if (param2 != 0) {

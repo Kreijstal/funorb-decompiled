@@ -23,8 +23,8 @@ abstract class AwtRasterBuffer {
         try {
           EmailValidationError.detachKeyboardListeners(param1 ^ 2670, (java.awt.Component) ((Object) param0));
           CrossfadingMidiPcmStream.detachMouseListeners((byte) -106, (java.awt.Component) ((Object) param0));
-          if (null != pf.field_e) {
-            pf.field_e.detach(1000, (java.awt.Component) ((Object) param0));
+          if (null != AccountTextInput.field_e) {
+            AccountTextInput.field_e.detach(1000, (java.awt.Component) ((Object) param0));
           }
           if (param1 == 0) {
             return;
@@ -45,7 +45,7 @@ abstract class AwtRasterBuffer {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean canAttemptAutomaticReconnect(int param0) {
         if (param0 <= 36) {
           field_i = (BufferedSocket) null;
           if (fh.field_b < 10) {
@@ -134,7 +134,7 @@ abstract class AwtRasterBuffer {
         }
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean matchesLocalDisplayName(int param0, String param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         boolean stackIn_4_0 = false;

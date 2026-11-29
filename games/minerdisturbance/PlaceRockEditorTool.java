@@ -45,7 +45,7 @@ final class PlaceRockEditorTool implements MineEditorAction {
           return;
         }
         if (!ValidatedTextField.field_V) {
-          gm.field_a = true;
+          MineSplashSound.field_a = true;
           return;
         }
         ViewportSizingController.field_h = param1;

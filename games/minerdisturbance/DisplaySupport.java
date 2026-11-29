@@ -137,7 +137,7 @@ final class DisplaySupport {
             return null;
           }
           if (param1 == 0) {
-            var10 = gn.enumerateDisplayModes(-591, param4);
+            var10 = StartupMediaSupport.enumerateDisplayModes(-591, param4);
             var6 = var10;
             if (var6 == null) {
               return null;
@@ -167,7 +167,7 @@ final class DisplaySupport {
             return null;
           }
           if (var11.status == 2) {
-            tf.exitFullscreenAndDisposeFrame((byte) 108, param4, var7);
+            FullscreenFrameDisposer.exitFullscreenAndDisposeFrame((byte) 108, param4, var7);
             stackIn_34_0 = null;
             return (java.awt.Frame) (stackIn_34_0);
           }

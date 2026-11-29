@@ -2,14 +2,14 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class dl {
-    static bg field_e;
+    static QuickChatParameterType field_e;
     static String field_b;
     static int field_c;
     static Sprite[] field_d;
     static String field_f;
     static String field_a;
 
-    final static void a(boolean param0, MusicTrack param1, int param2, int param3, int param4) {
+    final static void switchSecondaryMidiTrack(boolean param0, MusicTrack param1, int param2, int param3, int param4) {
         if (param2 != -32532) {
           return;
         }
@@ -128,7 +128,7 @@ final class dl {
         try {
           if (param0 > -69) {
             var8 = (MusicTrack) null;
-            dl.a(false, (MusicTrack) null, -17, -116, -117);
+            dl.switchSecondaryMidiTrack(false, (MusicTrack) null, -17, -116, -117);
           }
           var1_int = 0;
           var2 = 0;
@@ -212,7 +212,7 @@ final class dl {
     }
 
     static {
-        field_e = new bg(12, 0, 1, 0);
+        field_e = new QuickChatParameterType(12, 0, 1, 0);
         field_b = "Ranking: Macho Miner";
         field_d = new Sprite[2];
         field_f = "Achieved";

@@ -7,11 +7,11 @@ final class el {
     static String field_b;
     static char field_d;
 
-    final static void a(int param0, int param1) {
+    final static void playMusicForMine(int param0, int param1) {
         if (DualLinkNode.field_s != de.field_b &&
           GrowableIntArray.field_e != de.field_b) {
           if (param1 != -5629) {
-            el.a(53, -55);
+            el.playMusicForMine(53, -55);
           }
           if (param0 == 0) {
             PrintMineValueAction.a(false, h.field_d, 2, param1 + 5630, true, 2);
@@ -33,7 +33,7 @@ final class el {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 != 2) {
-            el.a(115, 46);
+            el.playMusicForMine(115, 46);
           }
           if (Bzip2State.decodeSpriteSheetFromArchive(param0, param3 + 256, param1, param2)) {
             stackIn_6_0 = ti.buildFirstDecodedRgbSprite(0);

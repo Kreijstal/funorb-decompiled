@@ -184,7 +184,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
             }
           }
           this.field_y.drawWidgetAppearance(param1, param2, this, param3, 100);
-          PlaceEffluviumOreEditorTool.b(true);
+          PlaceEffluviumOreEditorTool.popRasterTarget(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

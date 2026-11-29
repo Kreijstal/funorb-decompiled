@@ -46,7 +46,7 @@ final class MidiPcmStream extends PcmStream {
     private boolean field_A;
     private int field_M;
 
-    private final void b(boolean param0, int param1) {
+    private final void resetMidiPlaybackState(boolean param0, int param1) {
         int var3 = 0;
         int var4 = MinerDisturbance.field_ab;
         int var3Lifetime1;
@@ -234,7 +234,7 @@ final class MidiPcmStream extends PcmStream {
         if (!param1) {
           return;
         }
-        this.b(param0, -21400);
+        this.resetMidiPlaybackState(param0, -21400);
     }
 
     final boolean updateVoice(int param0, MusicPatchNode param1, int param2, int[] param3, int param4) {
@@ -481,7 +481,7 @@ final class MidiPcmStream extends PcmStream {
                 0 != var3) {
                 this.field_eb.reset(var4);
               } else {
-                this.b(true, -21400);
+                this.resetMidiPlaybackState(true, -21400);
                 this.field_eb.release();
                 return;
               }
@@ -703,7 +703,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final synchronized void a(MusicTrack param0, boolean param1, boolean param2, int param3, int param4, int param5) {
+    final synchronized void scheduleMidiTrackSwitch(MusicTrack param0, boolean param1, boolean param2, int param3, int param4, int param5) {
         int var7_int = 0;
         int var8 = 0;
         if (!this.field_eb.hasMidiData()) {
@@ -1044,7 +1044,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final synchronized void c(int param0, int param1) {
+    final synchronized void setMidiTimeScale(int param0, int param1) {
         this.field_r = param0;
         if (param1 != -102) {
           this.getSchedulingCost();
@@ -1065,7 +1065,7 @@ final class MidiPcmStream extends PcmStream {
         }
         if (param1 != 20257) {
           MusicTrack var5 = (MusicTrack) null;
-          this.a((MusicTrack) null, true, true, -97, -93, -5);
+          this.scheduleMidiTrackSwitch((MusicTrack) null, true, true, -97, -93, -5);
         }
     }
 
@@ -1169,7 +1169,7 @@ final class MidiPcmStream extends PcmStream {
                   if (var3 != 255) {
                     var4Lifetime1 = -43 % ((-22 - param1) / 34);
                   } else {
-                    this.b(true, -21400);
+                    this.resetMidiPlaybackState(true, -21400);
                   }
                 }
               }
@@ -1458,7 +1458,7 @@ final class MidiPcmStream extends PcmStream {
         this.field_z = new MusicPatchPcmStream(this);
         this.field_F = new IntrusiveNodeHashTable(128);
         this.setChannelGain(256, true, -1);
-        this.b(true, -21400);
+        this.resetMidiPlaybackState(true, -21400);
     }
 
     static {

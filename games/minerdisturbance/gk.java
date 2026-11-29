@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class gk extends DefaultTextWidgetRenderer {
-    static bg field_s;
+    static QuickChatParameterType field_s;
 
     public final void paintWidget(int param0, int param1, UiWidget param2, int param3, boolean param4) {
         try {
@@ -33,7 +33,7 @@ class gk extends DefaultTextWidgetRenderer {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 > -49) {
-          field_s = (bg) null;
+          field_s = (QuickChatParameterType) null;
           field_s = null;
           return;
         }
@@ -72,6 +72,6 @@ class gk extends DefaultTextWidgetRenderer {
     }
 
     static {
-        field_s = new bg(0, 2, 2, 1);
+        field_s = new QuickChatParameterType(0, 2, 2, 1);
     }
 }

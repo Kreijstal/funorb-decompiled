@@ -5,13 +5,13 @@ final class NineSliceFrame {
     static int field_b;
     private Sprite[] field_a;
 
-    final static void a(byte param0) {
+    final static void playMineVictoryMusic(byte param0) {
         if (param0 != -116) {
-          NineSliceFrame.a((byte) 39);
-          mk.a(false, DualLinkNode.field_s, 0);
+          NineSliceFrame.playMineVictoryMusic((byte) 39);
+          mk.playMusicAtFullVolume(false, DualLinkNode.field_s, 0);
           return;
         }
-        mk.a(false, DualLinkNode.field_s, 0);
+        mk.playMusicAtFullVolume(false, DualLinkNode.field_s, 0);
     }
 
     final void drawFrame(int param0, int param1, int param2, int param3, int param4) {

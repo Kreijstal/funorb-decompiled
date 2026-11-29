@@ -58,7 +58,7 @@ final class FillOilEditorTool implements MineEditorAction {
 
     final static void createMembershipExpansionPanel(int param0, IndexedSprite[] param1) {
         try {
-          wk.field_a = new MembershipExpansionPanel(GzipDecompressor.field_b, HighscoreRequest.field_o, param1, new String[]{tj.field_b, fb.field_d, IndexedSpriteState.field_c, DefaultTextWidgetRenderer.field_g, sa.field_r, MusicPatch.field_u, wd.field_b});
+          wk.field_a = new MembershipExpansionPanel(GzipDecompressor.field_b, HighscoreRequest.field_o, param1, new String[]{tj.field_b, fb.field_d, IndexedSpriteState.field_c, DefaultTextWidgetRenderer.field_g, SoundEffectPlayback.field_r, MusicPatch.field_u, wd.field_b});
           if (param0 != 3) {
             field_i = (String[]) null;
           }

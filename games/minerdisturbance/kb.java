@@ -4,7 +4,7 @@
 final class kb {
     static AccountRegistrationPanel field_b;
     static int field_c;
-    static bg field_e;
+    static QuickChatParameterType field_e;
     static String field_d;
     static int field_a;
 
@@ -31,7 +31,7 @@ final class kb {
     }
 
     static {
-        field_e = new bg(1, 2, 2, 0);
+        field_e = new QuickChatParameterType(1, 2, 2, 0);
         field_d = "Click here to collapse or expand the map.";
     }
 }

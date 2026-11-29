@@ -9,7 +9,7 @@ final class MineDebrisParticles {
     private Random field_d;
     private int field_b;
 
-    final static void a(java.applet.Applet param0, boolean param1) {
+    final static void updateBrowserNavigationLinks(java.applet.Applet param0, boolean param1) {
         try {
           RuntimeException stackIn_8_0 = null;
           StringBuilder stackIn_8_1 = null;

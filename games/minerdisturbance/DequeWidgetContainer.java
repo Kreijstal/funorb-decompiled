@@ -331,9 +331,9 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void a(id param0, byte param1) {
+    final static void a(ChatHistoryEntry param0, byte param1) {
         int var2_int = 0;
-        id var3 = null;
+        ChatHistoryEntry var3 = null;
         int var4 = 0;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
@@ -359,7 +359,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           }
           if (null != param0.field_a) {
           }
-          MouseInputHandler.a(param0, 14288);
+          MouseInputHandler.appendBoundedChatHistory(param0, 14288);
           var2_intLifetime1 = 69 % ((param1 - 11) / 53);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

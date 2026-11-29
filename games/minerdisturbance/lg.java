@@ -60,7 +60,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "caption5");
                 if (var2 != null) {
-                  sa.field_r = FullscreenStatusDialog.a(var2, -5);
+                  SoundEffectPlayback.field_r = FullscreenStatusDialog.a(var2, -5);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "caption6");
                 if (var2 != null) {
@@ -579,31 +579,31 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION_TITLES,0");
                 if (var2 != null) {
-                  pf.field_f[0] = FullscreenStatusDialog.a(var2, -125);
+                  AccountTextInput.field_f[0] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION_TITLES,1");
                 if (var2 != null) {
-                  pf.field_f[1] = FullscreenStatusDialog.a(var2, 98);
+                  AccountTextInput.field_f[1] = FullscreenStatusDialog.a(var2, 98);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION_TITLES,2");
                 if (null != var2) {
-                  pf.field_f[2] = FullscreenStatusDialog.a(var2, 78);
+                  AccountTextInput.field_f[2] = FullscreenStatusDialog.a(var2, 78);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION_TITLES,3");
                 if (var2 != null) {
-                  pf.field_f[3] = FullscreenStatusDialog.a(var2, 58);
+                  AccountTextInput.field_f[3] = FullscreenStatusDialog.a(var2, 58);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION_TITLES,4");
                 if (null != var2) {
-                  pf.field_f[4] = FullscreenStatusDialog.a(var2, -125);
+                  AccountTextInput.field_f[4] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION_TITLES,5");
                 if (null != var2) {
-                  pf.field_f[5] = FullscreenStatusDialog.a(var2, -118);
+                  AccountTextInput.field_f[5] = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION_TITLES,6");
                 if (null != var2) {
-                  pf.field_f[6] = FullscreenStatusDialog.a(var2, 83);
+                  AccountTextInput.field_f[6] = FullscreenStatusDialog.a(var2, 83);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "notLoggedIn");
                 if (var2 != null) {
@@ -695,7 +695,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingWorm");
                 if (null != var2) {
-                  gn.field_b = FullscreenStatusDialog.a(var2, 71);
+                  StartupMediaSupport.field_b = FullscreenStatusDialog.a(var2, 71);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingMiner");
                 if (null != var2) {
@@ -1441,7 +1441,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialCavein,0,0");
                 if (null != var2) {
-                  pf.field_d[0][0] = FullscreenStatusDialog.a(var2, -121);
+                  AccountTextInput.field_d[0][0] = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOreInBoulder,0,0");
                 if (var2 != null) {
@@ -1577,7 +1577,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialIceCrack,1,0");
                 if (null != var2) {
-                  pf.field_g[1][0] = FullscreenStatusDialog.a(var2, 11);
+                  AccountTextInput.field_g[1][0] = FullscreenStatusDialog.a(var2, 11);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialFreezing,1,0");
                 if (var2 != null) {
@@ -1881,7 +1881,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "highscoreVolcano");
                 if (var2 != null) {
-                  gn.field_a = FullscreenStatusDialog.a(var2, 33);
+                  StartupMediaSupport.field_a = FullscreenStatusDialog.a(var2, 33);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "highscoreSuperVolcano");
                 if (var2 != null) {
@@ -1991,7 +1991,7 @@ final class lg {
             stackIn_5_0 = null;
             return (PalettedBitmapFont) (stackIn_5_0);
           }
-          var2 = new PalettedBitmapFont(param0, bg.field_d, EmailLoginCredentials.field_e, qk.field_b, MusicPatchEnvelope.field_e, SavedDataReadRequest.field_p, ClientException.field_b);
+          var2 = new PalettedBitmapFont(param0, QuickChatParameterType.field_d, EmailLoginCredentials.field_e, qk.field_b, MusicPatchEnvelope.field_e, SavedDataReadRequest.field_p, ClientException.field_b);
           LoginCredentialKind.clearSpriteDecodeBuffers((byte) 70);
           stackIn_7_0 = var2;
           return stackIn_7_0;

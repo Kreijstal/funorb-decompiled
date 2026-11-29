@@ -47,7 +47,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         synchronized (var1_ref) {
           CipherPacketBuffer.field_B = GuestPlayConfirmationForm.field_J;
           DirectByteStorage.field_c = DirectByteStorage.field_c + 1;
-          RasterTargetSnapshot.field_w = sa.field_o;
+          RasterTargetSnapshot.field_w = SoundEffectPlayback.field_o;
           NodeHashTableIterator.field_e = DiskCacheWorker.field_a;
           field_i = DecodedSpriteFrames.field_d;
           DecodedSpriteFrames.field_d = false;

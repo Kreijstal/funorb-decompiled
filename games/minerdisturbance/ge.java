@@ -27,7 +27,7 @@ final class ge {
             for (var3_int = 0; var3_int < 25; var3_int++) {
               if (MineFluidGrid.field_l[var3_int] == param0 &&
                 null != MineDebrisParticle.field_t[var3_int]) {
-                kf.a(MineDebrisParticle.field_t[var3_int], (byte) -114);
+                kf.removeSoundEffectFromMixer(MineDebrisParticle.field_t[var3_int], (byte) -114);
                 MineDebrisParticle.field_t[var3_int] = null;
                 return;
               }
@@ -39,7 +39,7 @@ final class ge {
           while (var5 < 25) {
             if (IterableNodeHashTable.field_c[var5] == param0 &&
               null != gl.field_u[var5]) {
-              kf.a(gl.field_u[var5], (byte) -111);
+              kf.removeSoundEffectFromMixer(gl.field_u[var5], (byte) -111);
               gl.field_u[var5] = null;
               return;
             }
@@ -80,7 +80,7 @@ final class ge {
           if (param1 != -569) {
             field_d = (String) null;
           }
-          var2 = new CoverageBitmapFont(param0, bg.field_d, EmailLoginCredentials.field_e, qk.field_b, MusicPatchEnvelope.field_e, SavedDataReadRequest.field_p, ClientException.field_b);
+          var2 = new CoverageBitmapFont(param0, QuickChatParameterType.field_d, EmailLoginCredentials.field_e, qk.field_b, MusicPatchEnvelope.field_e, SavedDataReadRequest.field_p, ClientException.field_b);
           LoginCredentialKind.clearSpriteDecodeBuffers((byte) -111);
           stackIn_6_0 = var2;
           return stackIn_6_0;
