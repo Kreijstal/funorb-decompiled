@@ -116,7 +116,7 @@ final class aa {
 
     final static void a(java.applet.Applet param0, int param1) {
         try {
-          qj.writeAppletSessionCookie("", param0, (byte) 51);
+          EntityMovementAndScoreRequests.writeAppletSessionCookie("", param0, (byte) 51);
           if (param1 != 2429) {
             field_e = (java.lang.reflect.Method) null;
           }

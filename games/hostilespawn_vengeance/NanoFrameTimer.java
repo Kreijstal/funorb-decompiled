@@ -36,7 +36,7 @@ final class NanoFrameTimer extends FrameTimer {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void drawSceneryLayer(int param0, int param1, int param2, int param3) {
         RgbSprite stackIn_17_0 = null;
         RgbSprite stackIn_26_0 = null;
         RgbSprite stackIn_95_0 = null;
@@ -58,7 +58,7 @@ final class NanoFrameTimer extends FrameTimer {
           for (var4_int = param1; var4_int < DualLinkNode.field_o; var4_int++) {
             var13 = InvasionMissionScript.field_w[var4_int];
             if (var13 != null &&
-              var13.c(0) == param2) {
+              var13.getSceneryRenderLayer(0) == param2) {
               try {
                 var6 = (int)(((double)var13.field_j.field_g + 0.5 + var13.field_l.field_a) * 24.0) - param0;
                 var5 = (int)(24.0 * (-0.5 + (double)var13.field_j.field_e + var13.field_l.field_f)) - param3;
@@ -273,7 +273,7 @@ final class NanoFrameTimer extends FrameTimer {
         int var5;
         var5 = HostileSpawn.field_I ? 1 : 0;
         if (param0 > -122) {
-          NanoFrameTimer.a(-6, 9, -15, -117);
+          NanoFrameTimer.drawSceneryLayer(-6, 9, -15, -117);
         }
         if (this.field_q > this.field_j) {
           this.field_i = this.field_i + (-this.field_j + this.field_q);
@@ -295,7 +295,7 @@ final class NanoFrameTimer extends FrameTimer {
 
     final void resetTiming(boolean param0) {
         if (param0) {
-          NanoFrameTimer.a(-37, 17, 11, -80);
+          NanoFrameTimer.drawSceneryLayer(-37, 17, 11, -80);
         }
         this.field_i = 0L;
         if (this.field_j < this.field_q) {

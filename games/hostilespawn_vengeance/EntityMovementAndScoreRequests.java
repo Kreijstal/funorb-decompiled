@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qj extends IntrusiveNode {
+final class EntityMovementAndScoreRequests extends IntrusiveNode {
     int field_j;
     int field_i;
     static byte[] field_h;
@@ -129,7 +129,7 @@ final class qj extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void resendPendingHighscoreRequests(byte param0, int param1) {
         int var3 = 0;
         PendingScoreSubmission var4 = null;
         PendingHighscoreLookup var5 = null;
@@ -158,7 +158,7 @@ final class qj extends IntrusiveNode {
         }
     }
 
-    final static BinaryBitmapFont a(ResourceArchive param0, ResourceArchive param1, int param2, int param3, int param4) {
+    final static BinaryBitmapFont loadBinaryBitmapFont(ResourceArchive param0, ResourceArchive param1, int param2, int param3, int param4) {
         RuntimeException var5 = null;
         java.applet.Applet var6 = null;
         Object stackIn_4_0 = null;
@@ -172,7 +172,7 @@ final class qj extends IntrusiveNode {
         try {
           if (param2 != -1) {
             var6 = (java.applet.Applet) null;
-            qj.readRememberedLoginMethod((java.applet.Applet) null, (byte) 22);
+            EntityMovementAndScoreRequests.readRememberedLoginMethod((java.applet.Applet) null, (byte) 22);
           }
           if (rl.a(2884, param1, param4, param3)) {
             stackIn_6_0 = th.a(-5427, param0.getFile(false, param3, param4));
@@ -200,7 +200,7 @@ final class qj extends IntrusiveNode {
         }
     }
 
-    final static void a(PacketBuffer param0, byte param1) {
+    final static void readPackedPlayerStatistics(PacketBuffer param0, byte param1) {
         int var2_int = 0;
         int var2_intLifetime1;
         int var2_intLifetime2;
@@ -216,7 +216,7 @@ final class qj extends IntrusiveNode {
           AlphaWidgetContainer.field_J = AlphaWidgetContainer.field_J + (param0.readUnsignedByte(32270) << 7);
           if (param1 != -12) {
             PacketBuffer var3 = (PacketBuffer) null;
-            qj.a((PacketBuffer) null, (byte) -75);
+            EntityMovementAndScoreRequests.readPackedPlayerStatistics((PacketBuffer) null, (byte) -75);
           }
           var2_intLifetime2 = param0.readUnsignedByte(32270);
           AlphaWidgetContainer.field_J = AlphaWidgetContainer.field_J + (var2_intLifetime2 >> 1);
@@ -238,7 +238,7 @@ final class qj extends IntrusiveNode {
         field_m = null;
     }
 
-    final static void a(int param0, int param1, GridPoint param2, GridPoint param3) {
+    final static void updateMissionEntityMovement(int param0, int param1, GridPoint param2, GridPoint param3) {
         int stackIn_5_0 = 0;
         int stackIn_11_0 = 0;
         RuntimeException stackIn_36_0 = null;
@@ -340,7 +340,7 @@ final class qj extends IntrusiveNode {
         }
     }
 
-    final static SocketFactory a(int param0, String param1, int param2) {
+    final static SocketFactory createProxySocketFactory(int param0, String param1, int param2) {
         ProxySocketFactory var3 = null;
         RuntimeException var3_ref = null;
         ProxySocketFactory stackIn_3_0 = null;
@@ -371,7 +371,7 @@ final class qj extends IntrusiveNode {
         }
     }
 
-    private qj() throws Throwable {
+    private EntityMovementAndScoreRequests() throws Throwable {
         throw new Error();
     }
 

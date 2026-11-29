@@ -194,7 +194,7 @@ final class MembershipExpansionPanel {
             var11 = param1[-1 + (param1.length - var10)];
             param6.drawParagraph(param3, param0, param2, param7, param5, var11, -1, 1, 1, 0);
           }
-          eh.popRasterState(false);
+          RasterAndMixerState.popRasterState(false);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "e.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ')');
         }
@@ -332,10 +332,10 @@ final class MembershipExpansionPanel {
           sb.a(var13, param4 - 120);
           param8.drawScaled((int)((float)(-param7) / param6), (int)((float)(-param0) / param6), (int)((float)param8.field_z / param6), (int)((float)param8.field_A / param6));
           this.drawVerticalGradientText(param4, param2, 0, param5, 1, var12, param3, var11_int);
-          eh.popRasterState(false);
+          RasterAndMixerState.popRasterState(false);
           sb.a(param8, -128);
           var13.drawDownscaledAreaAveraged(param7, param0, param9, param1);
-          eh.popRasterState(false);
+          RasterAndMixerState.popRasterState(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -479,7 +479,7 @@ final class MembershipExpansionPanel {
           var10 = var11;
           var9 = var10;
           this.drawVerticalGradientText(0, var11, 0, this.field_n, 1, 47, ra.field_e, 622);
-          eh.popRasterState(false);
+          RasterAndMixerState.popRasterState(false);
           this.field_e = new RgbSprite(475, 24);
           this.drawScaledGradientText(-4, 24, var9, ra.field_e, 0, eb.field_f, 0.75f, 0, this.field_e, 475);
           var8 = AccountCreationResultPanel.a(true, 526344, 526344);
@@ -492,11 +492,11 @@ final class MembershipExpansionPanel {
           this.drawScaledGradientText(-16, var5.field_A, var8, ra.field_e, 0, var6, 0.5f, param0, var5, var5.field_z);
           this.drawScaledGradientText(20, var5.field_A, var8, ra.field_e, param0 + 0, var7, 0.5f, 0, var5, var5.field_z);
           this.drawScaledGradientText(var5.field_A / 2 - ra.field_e.field_y + 12, var5.field_A / 3, var8, ra.field_e, 0, LoginPanel.field_E[this.field_t], 0.699999988079071f, 0, var5, var5.field_z);
-          eh.popRasterState(false);
+          RasterAndMixerState.popRasterState(false);
           this.field_h = new RgbSprite(121, 122);
           sb.a(this.field_h, -126);
           var5.drawRotated(this.field_h.field_z / 2, this.field_h.field_A / 2, -2048, 4096);
-          eh.popRasterState(false);
+          RasterAndMixerState.popRasterState(false);
           return;
         }
     }

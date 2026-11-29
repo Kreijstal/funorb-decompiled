@@ -35,7 +35,7 @@ final class RasterProjectionViewport {
         field_f = param3 - param1;
         RasterProjectionViewport.centerProjection();
         if (field_e.length < field_f) {
-          field_e = new int[qa.roundUpPowerOfTwo(field_f, -1)];
+          field_e = new int[TileLightingAndSpriteDecoding.roundUpPowerOfTwo(field_f, -1)];
         }
         int var4 = param1 * SoftwareRasterizer.field_e + param0;
         for (var5 = 0; var5 < field_f; var5++) {

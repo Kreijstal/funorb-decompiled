@@ -263,7 +263,7 @@ class WorldObject {
         return 6 == this.field_i ? true : false;
     }
 
-    final int c(int param0) {
+    final int getSceneryRenderLayer(int param0) {
         if (this.field_i == 36) {
           return 0;
         }

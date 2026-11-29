@@ -359,7 +359,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (null != this.field_R) {
             this.field_R.field_h = (WidgetRenderer) ((Object) var6);
           }
-          this.field_O.field_i = qj.field_n;
+          this.field_O.field_i = EntityMovementAndScoreRequests.field_n;
           if (null != this.field_P) {
             this.field_P.field_h = (WidgetRenderer) ((Object) var6);
           }
@@ -382,7 +382,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_m = this.field_m + (var7.textHeight(this.field_I, -40 + this.field_s, var7.field_y) + 5);
           }
           var8 = KeyboardInput.field_b;
-          var9 = qj.readRememberedLoginMethod(BufferedRandomAccessFile.c(-1), (byte) -116);
+          var9 = EntityMovementAndScoreRequests.readRememberedLoginMethod(BufferedRandomAccessFile.c(-1), (byte) -116);
           if (AccountConnectionPhase.field_b != var9) {
             if (var9 == wh.field_c) {
               var8 = ProgressMessageDialog.field_nb;

@@ -43,7 +43,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (hn.correctedCurrentTimeMillis((byte) 80) >= (350L + this.field_c)) {
           return this.evaluateValidationStatus(11269);
         }
-        return wl.field_c;
+        return MissionStatisticsAndMenuDefaults.field_c;
     }
 
     public final String getValidationMessage(int param0) {

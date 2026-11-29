@@ -16,7 +16,7 @@ final class TextIdentifierCredentials extends LoginCredentials {
           if (param2 < 41) {
             field_h = (RgbSprite) null;
           }
-          eh.field_e = false;
+          RasterAndMixerState.field_e = false;
           if (null != AccountServiceResult.field_d) {
             if (!AccountServiceResult.field_d.field_F) {
               return;

@@ -259,7 +259,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
                 if (34 != param0.field_i) {
                   param0.field_i = 11;
                 }
-                if (var5.a(11, -121)) {
+                if (var5.canTakeDamageFrom(11, -121)) {
                   var5.field_I = var5.field_I - 6;
                 }
                 if (0 > var5.field_I) {

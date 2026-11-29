@@ -222,7 +222,7 @@ final class CursorNodeHashTable {
               var47 = (WorldEntity) null;
               LabeledWidgetContainer.a((WorldEntity) null, -29966);
             } else {
-              if (((WorldEntity) (var15)).a(param3.field_i, -93) &&
+              if (((WorldEntity) (var15)).canTakeDamageFrom(param3.field_i, -93) &&
                 ((WorldEntity) (var15)).field_i != 5 &&
                 22 != ((WorldEntity) (var15)).field_i) {
                 ((WorldEntity) (var15)).field_I = ((WorldEntity) (var15)).field_I - 1;
@@ -248,7 +248,7 @@ final class CursorNodeHashTable {
                 ((WorldEntity) (var15)).b(6) ||
                 ((WorldEntity) (var15)).field_i == 22) &&
                 1 == uj.field_l) {
-                eh.field_c.playSample(NetworkArchiveRequest.field_A[11], 100, EncodedNameCredentials.field_i);
+                RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[11], 100, EncodedNameCredentials.field_i);
               }
             }
           }

@@ -108,7 +108,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               DebouncedFieldValidator.field_f = stackIn_11_0;
               ArchiveRequest.field_u = stackIn_11_0;
               ne.field_o = stackIn_11_0;
-              rc.field_a = sa.field_c;
+              rc.field_a = TileLightingAndMenuResources.field_c;
               var2.field_i = 0;
               hm.a(SubtilePosition.field_c, rl.field_b, s.field_b, ea.field_c, 4122);
               RichTextLayout.d(-1, -22370);

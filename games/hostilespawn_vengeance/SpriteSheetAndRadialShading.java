@@ -44,7 +44,7 @@ final class SpriteSheetAndRadialShading {
             var7 = 0;
             var8 = var8 + var6;
           }
-          eh.popRasterState(false);
+          RasterAndMixerState.popRasterState(false);
         }
         return var3;
     }

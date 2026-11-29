@@ -25,14 +25,14 @@ final class BoundedRandomAccessFile {
         field_d = null;
     }
 
-    final static int a(int param0, int param1, boolean param2) {
+    final static int sampleAdjacentTileLight(int param0, int param1, boolean param2) {
         if (param2) {
           return 95;
         }
         if (AccountSessionSnapshot.field_a.field_o[param1] >= 0) {
-          return sa.getTileLightLevel((byte) -118, param1) >> 1;
+          return TileLightingAndMenuResources.getTileLightLevel((byte) -118, param1) >> 1;
         }
-        return sa.getTileLightLevel((byte) -115, param1);
+        return TileLightingAndMenuResources.getTileLightLevel((byte) -115, param1);
     }
 
     final void close(int param0) throws IOException {
@@ -151,7 +151,7 @@ final class BoundedRandomAccessFile {
               var10 = (String) null;
               BoundedRandomAccessFile.a(true, 46, false, -119, (String) null, (String) null);
             }
-            if (rc.field_a == sa.field_c) {
+            if (rc.field_a == TileLightingAndMenuResources.field_c) {
               if (!param0) {
                 AchievementNotification.field_i = AccountRegistrationPanel.a(false, param5, 113, param4);
               } else {
@@ -233,9 +233,9 @@ final class BoundedRandomAccessFile {
                 AsyncUrlDownload.field_g.readUnsignedByte(32270);
                 AsyncUrlDownload.field_g.readInt(8195);
                 l.field_a = AsyncUrlDownload.field_g.readUnsignedShort(8);
-                qj.field_h = new byte[l.field_a];
+                EntityMovementAndScoreRequests.field_h = new byte[l.field_a];
                 for (var8 = 0; l.field_a > var8; var8++) {
-                  qj.field_h[var8] = AsyncUrlDownload.field_g.readSignedByte(0);
+                  EntityMovementAndScoreRequests.field_h[var8] = AsyncUrlDownload.field_g.readSignedByte(0);
                 }
               }
               PositionalAmbientSoundLoop.field_r = AsyncUrlDownload.field_g.readString(32);

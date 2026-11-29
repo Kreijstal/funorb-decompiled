@@ -130,7 +130,7 @@ final class vh {
           if (0 >= param2.field_I &&
             param2.field_w != 5) {
             param2.field_w = 5;
-            param2.e((byte) -49);
+            param2.onEntityDestroyed((byte) -49);
             param2.field_p = 0;
             param2.field_z = 0;
           }

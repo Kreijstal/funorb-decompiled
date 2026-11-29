@@ -50,10 +50,10 @@ final class bl {
         int var5Lifetime1;
         ne var6Lifetime1;
         if (param1) {
-          if (qa.field_d[param0] < qa.field_d[param3]) {
+          if (TileLightingAndSpriteDecoding.field_d[param0] < TileLightingAndSpriteDecoding.field_d[param3]) {
             return true;
           }
-          if (qa.field_d[param3] < qa.field_d[param0]) {
+          if (TileLightingAndSpriteDecoding.field_d[param3] < TileLightingAndSpriteDecoding.field_d[param0]) {
             return false;
           }
           if (TextFieldValidator.field_n[param3] > TextFieldValidator.field_n[param0]) {
@@ -82,10 +82,10 @@ final class bl {
         if (TextFieldValidator.field_n[param0] > TextFieldValidator.field_n[param3]) {
           return false;
         }
-        if (qa.field_d[param3] > qa.field_d[param0]) {
+        if (TileLightingAndSpriteDecoding.field_d[param3] > TileLightingAndSpriteDecoding.field_d[param0]) {
           return true;
         }
-        if (qa.field_d[param3] < qa.field_d[param0]) {
+        if (TileLightingAndSpriteDecoding.field_d[param3] < TileLightingAndSpriteDecoding.field_d[param0]) {
           return false;
         }
         var4Lifetime1 = PasswordValidator.field_t[param0] + SubtilePosition.field_b[param0] + StandardContentDialog.field_mb[param0];

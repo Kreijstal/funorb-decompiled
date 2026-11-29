@@ -42,7 +42,7 @@ final class ia {
         InvasionMissionScript.field_s = 0;
         MedicalMissionScript.field_h = this.field_f;
         AccountNameAvailabilityValidator.field_s = 0;
-        eh.field_g = StripedProgressWidget.a((byte) 113);
+        RasterAndMixerState.field_g = StripedProgressWidget.a((byte) 113);
         MidiPcmStream.field_r = 0;
     }
 
@@ -160,7 +160,7 @@ final class ia {
             var10 = stackIn_30_0;
             var11 = var9.field_I;
             if (var9.field_i == 0) {
-              var11 = eh.field_g;
+              var11 = RasterAndMixerState.field_g;
             }
             var12 = var9.field_j.field_e - var6Lifetime1;
             var13 = var9.field_j.field_g - var7Lifetime1;
@@ -187,14 +187,14 @@ final class ia {
               }
             }
             if (var9.field_i != 0) {
-              if (var9.a(31, -108)) {
+              if (var9.canTakeDamageFrom(31, -108)) {
                 var9.field_I = var11;
               }
             } else {
               if (param0.field_i != 35 &&
                 param0.field_e < 40 &&
-                var11 < eh.field_g) {
-                MouseInput.a(-var11 + eh.field_g, 125);
+                var11 < RasterAndMixerState.field_g) {
+                MouseInput.a(-var11 + RasterAndMixerState.field_g, 125);
               }
             }
           }

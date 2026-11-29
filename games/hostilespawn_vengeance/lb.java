@@ -143,7 +143,7 @@ final class lb {
             stackIn_9_0 = -1;
             return stackIn_9_0;
           }
-          if (sa.field_c == rc.field_a) {
+          if (TileLightingAndMenuResources.field_c == rc.field_a) {
             ii.field_h = null;
             s.field_b.field_i = 0;
             if (param5 != null) {

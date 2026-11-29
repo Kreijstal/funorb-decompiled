@@ -27,7 +27,7 @@ final class ne extends IntrusiveNode {
             return null;
           }
           if (param0 == 44) {
-            stackIn_7_0 = qa.a(param0 ^ 26671);
+            stackIn_7_0 = TileLightingAndSpriteDecoding.buildDecodedColorSprites(param0 ^ 26671);
             return stackIn_7_0;
           }
           stackIn_5_0 = (RgbSprite[]) null;

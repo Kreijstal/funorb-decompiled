@@ -7,7 +7,7 @@ final class MidiNoteMask extends IntrusiveNode {
     static String field_k;
     static double field_i;
 
-    final static boolean d(int param0) {
+    final static boolean isStartupPastInitialLoading(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 >= -44) {
           field_k = (String) null;
@@ -16,15 +16,15 @@ final class MidiNoteMask extends IntrusiveNode {
         return stackIn_6_0;
     }
 
-    public static void a(byte param0) {
+    public static void clearSharedMissionReferences(byte param0) {
         field_j = null;
         field_k = null;
         if (param0 != -52) {
-          MidiNoteMask.c(79);
+          MidiNoteMask.initializeMissionPrompts(79);
         }
     }
 
-    final static void a(WorldEntity param0, int param1, int param2, int param3, byte param4, int param5, int param6, boolean[] param7, double param8, double param9, int[] param10, int param11) {
+    final static void updateWorldAndCamera(WorldEntity param0, int param1, int param2, int param3, byte param4, int param5, int param6, boolean[] param7, double param8, double param9, int[] param10, int param11) {
         int var21 = 0;
         int var22 = 0;
         RuntimeException stackIn_50_0 = null;
@@ -71,10 +71,10 @@ final class MidiNoteMask extends IntrusiveNode {
               rc.field_e = rc.field_e + 1;
             }
           }
-          pc.a(2);
+          RoutefindingAndMeshBuckets.updateMissionRoutefinding(2);
           var14_intLifetime1 = (int)(((double)param3 + param9) * 24.0 - 320.0);
           if (param4 != 15) {
-            MidiNoteMask.a((byte) 30);
+            MidiNoteMask.clearSharedMissionReferences((byte) 30);
           }
           var14_intLifetime1 = var14_intLifetime1 + (int)((double)(-320 + j.field_c) * 0.5);
           var15 = (int)(((double)param6 + param8) * 24.0 - 240.0);
@@ -121,7 +121,7 @@ final class MidiNoteMask extends IntrusiveNode {
             }
           }
           ArchiveSourceManager.a(true);
-          ac.a(param3, param8, param6, param4 - 5176, param9, param5);
+          QuickChatPhraseArchive.collectNearbyPickups(param3, param8, param6, param4 - 5176, param9, param5);
           ConfirmedEmailAvailabilityValidator.a((byte) 61, ii.field_d);
           ConfirmedEmailAvailabilityValidator.a(param3, param6, param0, param5, 0);
           if (null != q.field_g) {
@@ -154,7 +154,7 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static void c(int param0) {
+    final static void initializeMissionPrompts(int param0) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -243,7 +243,7 @@ final class MidiNoteMask extends IntrusiveNode {
         }
         if (param0 >= -77) {
           var3 = (int[]) null;
-          MidiNoteMask.a((WorldEntity) null, -120, 114, -115, (byte) -25, 124, -115, (boolean[]) null, 0.10071681121268564, -0.6069070466002616, (int[]) null, 49);
+          MidiNoteMask.updateWorldAndCamera((WorldEntity) null, -120, 114, -115, (byte) -25, 124, -115, (boolean[]) null, 0.10071681121268564, -0.6069070466002616, (int[]) null, 49);
         }
     }
 

@@ -128,7 +128,7 @@ class cf extends DualLinkNode {
             if (var6.field_I <= 0) {
               var6.field_z = 0;
               var6.field_w = 5;
-              var6.e((byte) -49);
+              var6.onEntityDestroyed((byte) -49);
             } else {
               var6.field_p = var6.field_p + 2;
               if (var6.field_p >= var6.field_C) {

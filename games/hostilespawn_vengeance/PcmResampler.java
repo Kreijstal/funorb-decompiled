@@ -162,7 +162,7 @@ final class PcmResampler {
                 if (SectorCacheStore.field_e > 0) {
                   SoftwareRasterizer.addRadialGlow(var10 << 4, var11 << 4, Math.abs(-SectorCacheStore.field_e + 50) + 24 << 4, SectorCacheStore.field_e, VolumeRampingMidiPcmStream.field_bb);
                 }
-                if (0 < eh.field_g) {
+                if (0 < RasterAndMixerState.field_g) {
                   var12_ref_bd__ = ng.field_p[LabeledWidgetContainer.field_H];
                   if (var12_ref_bd__ != null) {
                     if (cg.field_b >= var12_ref_bd__.length) {
@@ -265,7 +265,7 @@ final class PcmResampler {
                                             var11Lifetime1 == 231) {
                                             if (var7 == 0) {
                                               var7 = 1;
-                                              for (var11Lifetime1 = pc.field_c; var11Lifetime1 >= 1; var11Lifetime1--) {
+                                              for (var11Lifetime1 = RoutefindingAndMeshBuckets.field_c; var11Lifetime1 >= 1; var11Lifetime1--) {
                                                 var12Lifetime1 = (int)(24.0 * ((double)PacketBuffer.field_p[var11Lifetime1].field_j.field_e + PacketBuffer.field_p[var11Lifetime1].field_l.field_f)) - var5;
                                                 var13Lifetime1 = -var6 + (int)(24.0 * (PacketBuffer.field_p[var11Lifetime1].field_l.field_a + (double)PacketBuffer.field_p[var11Lifetime1].field_j.field_g));
                                                 PositionalAmbientSoundLoop.field_q.a(true, 128, (int)(64.0 + PacketBuffer.field_p[var11Lifetime1].field_c), 24 + var12Lifetime1 - 12, 24 + var13Lifetime1 - 12);
@@ -373,7 +373,7 @@ final class PcmResampler {
           return;
         }
         try {
-          StartupAudioAndSamplePlayback.field_d = param0 * eh.getConfiguredTickRate((byte) -126) / 1000;
+          StartupAudioAndSamplePlayback.field_d = param0 * RasterAndMixerState.getConfiguredTickRate((byte) -126) / 1000;
           StartupAudioAndSamplePlayback.preloadStartupLogoAudio(true, param1);
           ConfirmedEmailAvailabilityValidator.a(param1, false);
           ResourceArchive.loadFinalFrameSprites(param1, -11310);

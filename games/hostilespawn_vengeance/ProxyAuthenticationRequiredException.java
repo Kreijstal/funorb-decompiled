@@ -442,7 +442,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           var12 = new RgbSprite(var17.field_z - var9Lifetime1 * 2, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, param0);
-          eh.popRasterState(false);
+          RasterAndMixerState.popRasterState(false);
           km.field_y = new RgbSprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ab.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');

@@ -144,7 +144,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             FullscreenStatusDialog.a(-126, (ResourceArchive) null);
           }
           LabeledWidgetContainer.field_O = new int[AsyncUrlDownload.field_c];
-          qj.field_k = new boolean[AsyncUrlDownload.field_c];
+          EntityMovementAndScoreRequests.field_k = new boolean[AsyncUrlDownload.field_c];
           var18.field_i = -(AsyncUrlDownload.field_c * 8) + (-7 + param1.length);
           ra.field_a = var18.readUnsignedShort(param0 + 26877);
           GameCanvas.field_e = var18.readUnsignedShort(8);
@@ -225,7 +225,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 }
               }
             }
-            qj.field_k[var4Lifetime5] = var10 != 0;
+            EntityMovementAndScoreRequests.field_k[var4Lifetime5] = var10 != 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -268,7 +268,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               param2 < 9) {
               param0 = param0 * 2;
             }
-            eh.field_c.playSample(param3[param2], 100, param0);
+            RasterAndMixerState.field_c.playSample(param3[param2], 100, param0);
           }
           if (param1 <= 28) {
             field_ab = 106;

@@ -74,7 +74,7 @@ final class CheckboxWidgetRenderer implements WidgetRenderer {
           PacketBuffer var2 = (PacketBuffer) null;
           CheckboxWidgetRenderer.writeClientRandomSeed(74, (PacketBuffer) null);
         }
-        eh.field_c.removeChildStream(rc.field_c);
+        RasterAndMixerState.field_c.removeChildStream(rc.field_c);
         rc.field_c = null;
         return true;
     }

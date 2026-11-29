@@ -236,7 +236,7 @@ abstract class FrameTimer {
         var12 = HostileSpawn.field_I ? 1 : 0;
         try {
           var4 = new String[8];
-          var4[0] = pc.field_b;
+          var4[0] = RoutefindingAndMeshBuckets.field_b;
           var4[1] = Integer.toString(VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[1]]);
           var4[2] = Integer.toString((9 + VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[2]]) / 10);
           var4[3] = Integer.toString((VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[3]] + 49) / 50);
@@ -247,7 +247,7 @@ abstract class FrameTimer {
           for (var1_int = 0; var1_int < 2; var1_int++) {
             var2 = 8;
             if (1 == var1_int) {
-              var2 = 632 - qa.field_g[0].field_u;
+              var2 = 632 - TileLightingAndSpriteDecoding.field_g[0].field_u;
             }
             var3 = 8;
             var5 = VolumeRampingMidiPcmStream.field_U[var1_int];
@@ -274,7 +274,7 @@ abstract class FrameTimer {
               }
               if (var7 != -1) {
                 if (var1_int == 0) {
-                  var2 = var2 + (8 + qa.field_g[0].field_u);
+                  var2 = var2 + (8 + TileLightingAndSpriteDecoding.field_g[0].field_u);
                   hh.field_a[var7].draw(46, 5 + var3);
                 } else {
                   if (var1_int == 1) {

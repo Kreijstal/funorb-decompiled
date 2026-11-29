@@ -88,7 +88,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           field_h.requestFocus();
           PcmResampler.field_a = true;
           i.field_i = true;
-          pc.field_a = true;
+          RoutefindingAndMeshBuckets.field_a = true;
           SocketArchiveNetworkClient.field_s = false;
           uc.field_c = hn.correctedCurrentTimeMillis((byte) 80);
           if (param0 >= -35) {
@@ -113,7 +113,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         try {
           i.field_i = true;
-          pc.field_a = true;
+          RoutefindingAndMeshBuckets.field_a = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -173,7 +173,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           AudioPresetFader.field_e = AudioPresetFader.field_e + 1;
           if (fieldTemp$1 > 50) {
             AudioPresetFader.field_e = AudioPresetFader.field_e - 50;
-            pc.field_a = true;
+            RoutefindingAndMeshBuckets.field_a = true;
             field_h.setSize(ByteArrayPoolSupport.field_h, SpriteGeometry.field_s);
             field_h.setVisible(true);
             boolean decompiledSharedTail0 = (DirectByteStorage.field_n != null &&
@@ -782,7 +782,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.b(-54);
                 TormentMissionScript.field_n = rf.a(ByteArrayPoolSupport.field_h, (java.awt.Component) ((Object) field_h), SpriteGeometry.field_s, false);
                 this.initializeGame(-4323);
-                InvasionMissionScript.field_v = BridgeMissionScript.c(false);
+                InvasionMissionScript.field_v = BridgeMissionScript.createNanoFrameTimer(false);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (MusicPatch.field_n != 0L) {
@@ -920,7 +920,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (RegistrationAgreementPane.field_E == this &&
             !SecondaryNodeDequeIterator.field_c) {
-            pc.field_a = true;
+            RoutefindingAndMeshBuckets.field_a = true;
             if (DelayedPacket.field_i &&
               hn.correctedCurrentTimeMillis((byte) 80) - uc.field_c > 1000L) {
               var2 = param0.getClipBounds();

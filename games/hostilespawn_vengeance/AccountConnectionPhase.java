@@ -10,13 +10,13 @@ final class AccountConnectionPhase {
         EmailFormatValidator.field_q = param3;
         if (param4 == -127) {
           sd.field_s = param2;
-          eh.field_d = param1;
+          RasterAndMixerState.field_d = param1;
           MouseWheelInput.field_d = param0;
           return;
         }
         field_a = (int[][]) null;
         sd.field_s = param2;
-        eh.field_d = param1;
+        RasterAndMixerState.field_d = param1;
         MouseWheelInput.field_d = param0;
     }
 

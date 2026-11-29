@@ -71,7 +71,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         try {
           int var2_int = 40 / ((-19 - param0) / 41);
           hj.a(param1, 91);
-          qa.a(false, (byte) -62, AccountServiceResult.field_i);
+          TileLightingAndSpriteDecoding.showLoginDialog(false, (byte) -62, AccountServiceResult.field_i);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ha.W(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -387,7 +387,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
             var10 = (RgbSprite[]) null;
             this.setFrameSpritesForState(-65, (RgbSprite[]) null, (byte) -86);
           }
-          eh.popRasterState(false);
+          RasterAndMixerState.popRasterState(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

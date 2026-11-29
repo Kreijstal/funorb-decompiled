@@ -185,7 +185,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (var4 == bi.field_d) {
             return false;
           }
-          if (var4 == wl.field_c) {
+          if (var4 == MissionStatisticsAndMenuDefaults.field_c) {
             return false;
           }
           if (var4 != bm.field_g) {
@@ -291,7 +291,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_P.field_i = u.field_g;
         this.field_M.field_i = ModalDialog.field_M;
         this.field_N.field_i = PasswordValidator.field_u;
-        this.field_E.field_i = qj.field_m;
+        this.field_E.field_i = EntityMovementAndScoreRequests.field_m;
         this.field_U.field_i = ke.field_x;
         this.field_F.field_i = s.field_h;
         this.field_G.field_i = MissionScript.field_b;

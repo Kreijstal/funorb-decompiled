@@ -9,11 +9,11 @@ abstract class MouseWheelInput {
 
     final static void a(int param0, int param1, int param2, vh param3) {
         try {
-          ac.field_a = param2;
+          QuickChatPhraseArchive.field_a = param2;
           if (param1 <= 123) {
             field_b = (String) null;
           }
-          ac.field_g = param0;
+          QuickChatPhraseArchive.field_g = param0;
           ne.field_j = param3;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "kb.E(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

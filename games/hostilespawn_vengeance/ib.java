@@ -846,7 +846,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("pistol_ammo_symbol", (byte) -121);
                 if (var2 != null) {
-                  pc.field_b = PcmResampler.a(124, var2);
+                  RoutefindingAndMeshBuckets.field_b = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("tut6", (byte) -123);
                 if (var2 != null) {
@@ -1156,7 +1156,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("oV2_reachconsoles", (byte) -121);
                 if (var2 != null) {
-                  ac.field_f = PcmResampler.a(124, var2);
+                  QuickChatPhraseArchive.field_f = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("oV2_reachlift", (byte) -127);
                 if (null != var2) {
@@ -1228,11 +1228,11 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("V6_launcher", (byte) -121);
                 if (null != var2) {
-                  sa.field_e = PcmResampler.a(124, var2);
+                  TileLightingAndMenuResources.field_e = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("V6_eggs", (byte) -123);
                 if (var2 != null) {
-                  sa.field_b = PcmResampler.a(123, var2);
+                  TileLightingAndMenuResources.field_b = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.b("V6_progress", (byte) -121);
                 if (null != var2) {
@@ -1252,7 +1252,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("V6_morecrates", (byte) -124);
                 if (null != var2) {
-                  qa.field_a = PcmResampler.a(122, var2);
+                  TileLightingAndSpriteDecoding.field_a = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("V6_rockets_good", (byte) -128);
                 if (null != var2) {
@@ -1412,7 +1412,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("armourequalsawesome", (byte) -124);
                 if (null != var2) {
-                  eh.field_h = PcmResampler.a(126, var2);
+                  RasterAndMixerState.field_h = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("bigdoorisbad", (byte) -123);
                 if (var2 != null) {
@@ -1452,7 +1452,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("selectprimary", (byte) -128);
                 if (null != var2) {
-                  wl.field_a = PcmResampler.a(127, var2);
+                  MissionStatisticsAndMenuDefaults.field_a = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("selectsecondary", (byte) -119);
                 if (null != var2) {

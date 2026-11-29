@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ac {
+final class QuickChatPhraseArchive {
     private ResourceArchive field_h;
     private WeightedObjectCache field_d;
     private ResourceArchive field_b;
@@ -13,7 +13,7 @@ final class ac {
     static int field_g;
     static String field_e;
 
-    final hj a(int param0, int param1) {
+    final hj getPhrase(int param0, int param1) {
         byte[] var4 = null;
         hj var3 = (hj) (this.field_d.get(0, (long)param0));
         if (var3 != null) {
@@ -38,7 +38,7 @@ final class ac {
         return var3;
     }
 
-    final static RgbSprite a(int param0, int param1, byte param2, ResourceArchive param3) {
+    final static RgbSprite loadFirstColorSprite(int param0, int param1, byte param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         RgbSprite stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -68,7 +68,7 @@ final class ac {
         }
     }
 
-    final static void a(int param0, double param1, int param2, int param3, double param4, int param5) {
+    final static void collectNearbyPickups(int param0, double param1, int param2, int param3, double param4, int param5) {
         int stackIn_64_0 = 0;
         int stackIn_68_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -121,14 +121,14 @@ final class ac {
                   if (uj.field_l == 1 &&
                     var12 == 0 &&
                     TextInputField.field_V[var13 + 15] != null) {
-                    eh.field_c.playSample(TextInputField.field_V[15 + var13], 100, EncodedNameCredentials.field_i);
+                    RasterAndMixerState.field_c.playSample(TextInputField.field_V[15 + var13], 100, EncodedNameCredentials.field_i);
                   }
                 } else {
                   if (var17.field_i == 1) {
                     var17.field_i = -1;
                     VolumeRampingMidiPcmStream.field_ib[var15.field_h] = VolumeRampingMidiPcmStream.field_ib[var15.field_h] + RegistrationAgreementPane.field_F[var15.field_h];
                     if (uj.field_l == 1) {
-                      eh.field_c.playSample(TextInputField.field_V[40], 100, EncodedNameCredentials.field_i);
+                      RasterAndMixerState.field_c.playSample(TextInputField.field_V[40], 100, EncodedNameCredentials.field_i);
                     }
                   } else {
                     if (var17.field_i == 2) {
@@ -156,12 +156,12 @@ final class ac {
                                       if (var12 != 9) {
                                         if (var12 != 10) {
                                           if (var12 == 3) {
-                                            eh.field_c.playSample(fg.field_b[23], 100, EncodedNameCredentials.field_i);
+                                            RasterAndMixerState.field_c.playSample(fg.field_b[23], 100, EncodedNameCredentials.field_i);
                                             q.field_g.onMissionPickupCollected(127, var17);
                                           } else {
                                             if (var12 == 11) {
                                               MedicalMissionScript.field_h = true;
-                                              eh.field_c.playSample(fg.field_b[21], 100, EncodedNameCredentials.field_i);
+                                              RasterAndMixerState.field_c.playSample(fg.field_b[21], 100, EncodedNameCredentials.field_i);
                                               q.field_g.onMissionPickupCollected(112, var17);
                                               var17.field_i = -1;
                                             }
@@ -187,15 +187,15 @@ final class ac {
                             MusicPatchEnvelope.field_l = true;
                           }
                         } else {
-                          eh.field_g = StripedProgressWidget.a((byte) 114);
-                          eh.field_c.playSample(fg.field_b[20], 100, EncodedNameCredentials.field_i);
+                          RasterAndMixerState.field_g = StripedProgressWidget.a((byte) 114);
+                          RasterAndMixerState.field_c.playSample(fg.field_b[20], 100, EncodedNameCredentials.field_i);
                         }
                       } else {
-                        eh.field_g = eh.field_g + StripedProgressWidget.a((byte) 109) / 4;
-                        if (eh.field_g > StripedProgressWidget.a((byte) 108)) {
-                          eh.field_g = StripedProgressWidget.a((byte) 100);
+                        RasterAndMixerState.field_g = RasterAndMixerState.field_g + StripedProgressWidget.a((byte) 109) / 4;
+                        if (RasterAndMixerState.field_g > StripedProgressWidget.a((byte) 108)) {
+                          RasterAndMixerState.field_g = StripedProgressWidget.a((byte) 100);
                         }
-                        eh.field_c.playSample(fg.field_b[19], 100, EncodedNameCredentials.field_i);
+                        RasterAndMixerState.field_c.playSample(fg.field_b[19], 100, EncodedNameCredentials.field_i);
                       }
                       var17.field_i = -1;
                     }
@@ -237,7 +237,7 @@ final class ac {
         }
     }
 
-    final static void a(boolean param0, boolean param1, int param2, String param3) {
+    final static void openAccountLoginPanel(boolean param0, boolean param1, int param2, String param3) {
         if (param2 != -1) {
           return;
         }
@@ -252,7 +252,7 @@ final class ac {
         }
     }
 
-    private ac() throws Throwable {
+    private QuickChatPhraseArchive() throws Throwable {
         throw new Error();
     }
 

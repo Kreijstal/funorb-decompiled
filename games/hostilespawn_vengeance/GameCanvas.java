@@ -103,7 +103,7 @@ final class GameCanvas extends java.awt.Canvas {
                       var7Lifetime1 < var14 &&
                       var8.field_I > 0 && (var9 < 12 ||
                       var9 >= 18)) {
-                      var15 = var8.a(param3.field_i, param1 ^ 11019) ? 1 : 0;
+                      var15 = var8.canTakeDamageFrom(param3.field_i, param1 ^ 11019) ? 1 : 0;
                       param3.field_e = 5;
                       var8.field_F = 255;
                       if (var15 != 0) {
@@ -180,7 +180,7 @@ final class GameCanvas extends java.awt.Canvas {
           if (param3.field_e > 4) {
             if (uj.field_l == 1 &&
               ArchiveNetworkClient.d((byte) 81)) {
-              eh.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 50, EncodedNameCredentials.field_i);
+              RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 50, EncodedNameCredentials.field_i);
             }
             if (26 == param3.field_i) {
               u.a(-1, param3.field_j, true, 16, param3.field_l, 28);

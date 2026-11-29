@@ -163,7 +163,7 @@ final class HostileRevenantMissionScript extends MissionScript {
         if (StatefulWidgetRenderer.field_t == 16 &&
           null == this.field_o &&
           0 > this.field_g) {
-          var4Lifetime2 = SocketArchiveNetworkClient.a(var3, (byte) -90, this.field_p);
+          var4Lifetime2 = SocketArchiveNetworkClient.manhattanDistance(var3, (byte) -90, this.field_p);
           if (4 > var4Lifetime2) {
             LoginCredentials.a((double)(this.field_p.field_e + 1), 0, (double)(this.field_p.field_g + 3), true, 0);
             this.field_o = new SceneryObject(AccountSessionSnapshot.field_a, var3, 230, rl.field_c, 0, false);
@@ -196,7 +196,7 @@ final class HostileRevenantMissionScript extends MissionScript {
             AccountSessionSnapshot.field_a.field_c[-AccountSessionSnapshot.field_a.field_d + var4Lifetime3 + 1] = 0;
             if (uj.field_l == 1 &&
               ArchiveNetworkClient.d((byte) 86)) {
-              eh.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i);
+              RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i);
             }
             for (var5Lifetime2 = 1; var5Lifetime2 < 5; var5Lifetime2++) {
               for (var6Lifetime1 = 0; 256 >= var6Lifetime1; var6Lifetime1 += 16) {
@@ -282,7 +282,7 @@ final class HostileRevenantMissionScript extends MissionScript {
               uj.field_p.field_e = var4Lifetime5;
             }
           }
-          var4Lifetime5Lifetime1 = SocketArchiveNetworkClient.a(this.field_q, (byte) -127, var3);
+          var4Lifetime5Lifetime1 = SocketArchiveNetworkClient.manhattanDistance(this.field_q, (byte) -127, var3);
           if (var4Lifetime5Lifetime1 < 3) {
             ng.field_k = true;
             mf.a(false, 3);

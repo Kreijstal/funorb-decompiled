@@ -597,7 +597,7 @@ class PacketBuffer extends IntrusiveNode {
                     }
                   }
                   if (var21 != null &&
-                    pc.a(14088, var21)) {
+                    RoutefindingAndMeshBuckets.matchesLocalDisplayName(14088, var21)) {
                     var8[1][var13] = PositionalAmbientSoundLoop.field_r;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;

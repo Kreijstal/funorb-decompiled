@@ -870,7 +870,7 @@ class MidiPcmStream extends PcmStream {
     }
 
     final static void b(boolean param0, int param1) {
-        pc.a(param0, false, false);
+        RoutefindingAndMeshBuckets.openAccountLoginForm(param0, false, false);
         if (param1 != -23960) {
           field_r = -96;
         }

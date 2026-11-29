@@ -152,7 +152,7 @@ final class InvasionMissionScript extends MissionScript {
         return NameSuggestionsPanel.field_L;
     }
 
-    final static byte[] a(String param0, int param1) {
+    final static byte[] loadNamedMessageData(String param0, int param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -327,7 +327,7 @@ final class InvasionMissionScript extends MissionScript {
           var5_intLifetime1 = var8;
           while (this.field_k.length > var8) {
             if (!this.field_t[var8]) {
-              var4 = SocketArchiveNetworkClient.a(var3, (byte) -102, this.field_k[var8]);
+              var4 = SocketArchiveNetworkClient.manhattanDistance(var3, (byte) -102, this.field_k[var8]);
               if (var4 < 2) {
                 var6_int = (int)ProxySocketFactory.a((double)var3.field_e, (double)this.field_k[var8].field_e, param0 + 17, (double)var3.field_g, (double)this.field_k[var8].field_g);
                 this.field_n = var8;

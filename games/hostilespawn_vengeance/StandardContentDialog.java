@@ -357,7 +357,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               q.field_g = (MissionScript) ((Object) new MedicalMissionScript());
             }
           }
-          MidiNoteMask.c(-102);
+          MidiNoteMask.initializeMissionPrompts(-102);
           if (q.field_g != null) {
             q.field_g.initializeMission(0);
           }

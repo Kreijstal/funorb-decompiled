@@ -97,10 +97,10 @@ final class ni {
         if (param0 < 71) {
           ni.getDefaultTextWidgetRenderer(123);
         }
-        if (null == sa.field_a) {
-          sa.field_a = new DefaultTextWidgetRenderer(AlphaWidgetContainer.field_G, 20, 0, 0, 0, 11579568, -1, 0, 0, AlphaWidgetContainer.field_G.field_y, -1, 2147483647, true);
+        if (null == TileLightingAndMenuResources.field_a) {
+          TileLightingAndMenuResources.field_a = new DefaultTextWidgetRenderer(AlphaWidgetContainer.field_G, 20, 0, 0, 0, 11579568, -1, 0, 0, AlphaWidgetContainer.field_G.field_y, -1, 2147483647, true);
         }
-        return sa.field_a;
+        return TileLightingAndMenuResources.field_a;
     }
 
     static {

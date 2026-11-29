@@ -163,7 +163,7 @@ final class pf {
           return;
         }
         im.field_e.closeAllDialogs((byte) 32);
-        qa.a(false, (byte) -37, uj.field_h);
+        TileLightingAndSpriteDecoding.showLoginDialog(false, (byte) -37, uj.field_h);
     }
 
     public static void clearStaticReferences(boolean param0) {

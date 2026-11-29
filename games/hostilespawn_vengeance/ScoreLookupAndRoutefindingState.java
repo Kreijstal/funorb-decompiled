@@ -25,7 +25,7 @@ final class ScoreLookupAndRoutefindingState {
         }
         boolean decompiledFrameRemainder0 = true;
         if (pb.field_Kb >= 20 &&
-          MidiNoteMask.d(-74) && (!(LoginCredentials.field_a > 0) ||
+          MidiNoteMask.isStartupPastInitialLoading(-74) && (!(LoginCredentials.field_a > 0) ||
           ImageProducerRasterBuffer.b(0))) {
           stackIn_9_0 = false;
           decompiledFrameRemainder0 = false;
@@ -78,7 +78,7 @@ final class ScoreLookupAndRoutefindingState {
             if (var3 != null &&
               var3.field_i >= 145 &&
               var3.field_i <= 150 &&
-              SocketArchiveNetworkClient.a(var3.field_j, (byte) -103, param0) < 3) {
+              SocketArchiveNetworkClient.manhattanDistance(var3.field_j, (byte) -103, param0) < 3) {
               InvasionMissionScript.field_w[var2_int] = null;
               return;
             }

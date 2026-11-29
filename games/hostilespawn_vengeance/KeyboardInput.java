@@ -186,7 +186,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             return stackIn_6_0;
           }
           var1_intLifetime1 = -20 / ((param0 + 42) / 36);
-          if (eh.field_e) {
+          if (RasterAndMixerState.field_e) {
             stackIn_9_0 = 3;
             return stackIn_9_0;
           }

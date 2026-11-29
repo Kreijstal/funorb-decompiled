@@ -101,7 +101,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != -1431) {
           field_y = 69L;
         }
-        qj.writeAppletSessionCookie(var2, BufferedRandomAccessFile.c(-1), (byte) 85);
+        EntityMovementAndScoreRequests.writeAppletSessionCookie(var2, BufferedRandomAccessFile.c(-1), (byte) 85);
     }
 
     final int attemptReconnect(byte param0) {
@@ -407,13 +407,13 @@ abstract class NetworkGameClient extends GameAppletShell {
         int discarded$1 = 0;
         int discarded$2 = 0;
         int var3 = HostileSpawn.field_I ? 1 : 0;
-        if (MidiNoteMask.d(-95)) {
+        if (MidiNoteMask.isStartupPastInitialLoading(-95)) {
           discarded$1 = this.processAccountUiActions(false, param0 ^ 12751, ImageProducerRasterBuffer.field_q != null ? true : false);
         } else {
           if (pb.field_Kb < 10) {
           } else {
             if (!ArchiveProvider.a(27301)) {
-              qa.a(true);
+              TileLightingAndSpriteDecoding.advanceStartupLogoTimer(true);
             } else {
               if (0 != fa.field_c) {
                 ml.a((byte) 112, AccountValidationError.field_c);
@@ -556,7 +556,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           AccountValidationError.field_c = h.field_b.pollRotation((byte) 60);
         }
         if (ConnectionAndRoutefindingState.isGameConnectionEstablished(50)) {
-          var3 = 1200 * eh.getConfiguredTickRate((byte) -63);
+          var3 = 1200 * RasterAndMixerState.getConfiguredTickRate((byte) -63);
           if (this.field_w ||
             !(ProxySocketFactory.c(9) <= var3) &&
             !(mf.a(36) <= var3)) {
@@ -691,7 +691,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             ti.field_d != null) {
             stackIn_102_0 = !(SoundCache.field_d);
             stackIn_105_1 = !(SoundCache.field_d);
-            ac.a(stackIn_102_0, stackIn_105_1, -1, ti.field_d);
+            QuickChatPhraseArchive.openAccountLoginPanel(stackIn_102_0, stackIn_105_1, -1, ti.field_d);
           }
           if (SecondaryNodeDequeIterator.field_b) {
             MouseInput.a(-1);

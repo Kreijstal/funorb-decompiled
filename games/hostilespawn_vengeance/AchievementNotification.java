@@ -20,7 +20,7 @@ final class AchievementNotification extends IntrusiveNode {
         }
         if (VolumeRampingMidiPcmStream.field_U[param1] == 3 &&
           CheckboxWidgetRenderer.queuePendingSoundSample((byte) 119)) {
-          eh.field_c.playSample(TextInputField.field_V[36], 100, EncodedNameCredentials.field_i);
+          RasterAndMixerState.field_c.playSample(TextInputField.field_V[36], 100, EncodedNameCredentials.field_i);
         }
         if (NetworkGameClient.field_u > 0) {
           MouseInput.field_a[param1] = th.field_Fb[param2];
@@ -34,7 +34,7 @@ final class AchievementNotification extends IntrusiveNode {
         VolumeRampingMidiPcmStream.field_U[param1] = param2;
         if (uj.field_l == 1 &&
           null != TextInputField.field_V[15 + param2]) {
-          eh.field_c.playSample(TextInputField.field_V[param2 + 15], 100, EncodedNameCredentials.field_i);
+          RasterAndMixerState.field_c.playSample(TextInputField.field_V[param2 + 15], 100, EncodedNameCredentials.field_i);
         }
         return true;
     }
@@ -74,7 +74,7 @@ final class AchievementNotification extends IntrusiveNode {
         int var18 = 0;
         var18 = HostileSpawn.field_I ? 1 : 0;
         try {
-          pc.field_c = -1 + PacketBuffer.field_p.length;
+          RoutefindingAndMeshBuckets.field_c = -1 + PacketBuffer.field_p.length;
           var1_double = (double)PacketBuffer.field_p[0].field_j.field_e + PacketBuffer.field_p[0].field_l.field_f - 1.0;
           var3 = -1.0 + (PacketBuffer.field_p[0].field_l.field_a + (double)PacketBuffer.field_p[0].field_j.field_g);
           if (param0 != -19706) {
@@ -98,12 +98,12 @@ final class AchievementNotification extends IntrusiveNode {
               var3 = var8;
               continue;
             }
-            pc.field_c = var5 - 1;
+            RoutefindingAndMeshBuckets.field_c = var5 - 1;
             break;
           }
           if (null != PacketBuffer.field_p[0] &&
             PacketBuffer.field_p[0].field_w != 5) {
-            PacketBuffer.field_p[0].field_o = (PacketBuffer.field_p.length - pc.field_c) / 4 + 1;
+            PacketBuffer.field_p[0].field_o = (PacketBuffer.field_p.length - RoutefindingAndMeshBuckets.field_c) / 4 + 1;
             stackIn_16_0 = PacketBuffer.field_p[0];
             stackIn_16_0.field_C = 16 / PacketBuffer.field_p[0].field_o;
           }

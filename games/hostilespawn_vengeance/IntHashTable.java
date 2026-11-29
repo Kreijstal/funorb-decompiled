@@ -41,7 +41,7 @@ final class IntHashTable {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        qj var3 = null;
+        EntityMovementAndScoreRequests var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -65,10 +65,10 @@ final class IntHashTable {
           }
           var14 = AsyncUrlDownload.field_g;
           var2 = var14.readUnsignedByte(32270);
-          var3 = (qj) (DraggableWidgetContainer.field_G.beginForward(-83));
+          var3 = (EntityMovementAndScoreRequests) (DraggableWidgetContainer.field_G.beginForward(-83));
           while (var3 != null) {
             if (var3.field_i != var2) {
-              var3 = (qj) (DraggableWidgetContainer.field_G.nextForward(param0 + 12683));
+              var3 = (EntityMovementAndScoreRequests) (DraggableWidgetContainer.field_G.nextForward(param0 + 12683));
               continue;
             }
             break;
@@ -86,7 +86,7 @@ final class IntHashTable {
             }
             qh.a(var4, var5, param0 + 95);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
-              qj.a(var14, (byte) -12);
+              EntityMovementAndScoreRequests.readPackedPlayerStatistics(var14, (byte) -12);
               if (var6_intLifetime1 != 0) {
                 TextLineMetrics.a(var6_intLifetime1, s.field_e, 75, AwtRasterBuffer.field_g, AlphaWidgetContainer.field_J, ByteArrayPoolSupport.field_a);
               } else {
@@ -102,11 +102,11 @@ final class IntHashTable {
             while (var9 < var8) {
               var11 = PasswordValidator.field_s[var9];
               var6[0][var10] = ValidationStatusWidget.field_M[var11];
-              var18[0][4 * var10] = qa.field_d[var11];
+              var18[0][4 * var10] = TileLightingAndSpriteDecoding.field_d[var11];
               var18[0][4 * var10 + 1] = StandardContentDialog.field_mb[var11];
               var18[0][4 * var10 + 2] = SubtilePosition.field_b[var11];
               var18[0][3 + 4 * var10] = PasswordValidator.field_t[var11];
-              if (pc.a(14088, ValidationStatusWidget.field_M[var11]) &&
+              if (RoutefindingAndMeshBuckets.matchesLocalDisplayName(14088, ValidationStatusWidget.field_M[var11]) &&
                 0 == PasswordValidator.field_t[var11] + (SubtilePosition.field_b[var11] + StandardContentDialog.field_mb[var11])) {
                 var6[0][var10] = null;
                 var10--;
@@ -120,11 +120,11 @@ final class IntHashTable {
             while (var9Lifetime1 < var8) {
               var11Lifetime1 = PasswordValidator.field_s[var5 + var9Lifetime1];
               var6[1][var13] = ValidationStatusWidget.field_M[var11Lifetime1];
-              var18[1][var13 * 4] = qa.field_d[var11Lifetime1];
+              var18[1][var13 * 4] = TileLightingAndSpriteDecoding.field_d[var11Lifetime1];
               var18[1][var13 * 4 + 1] = StandardContentDialog.field_mb[var11Lifetime1];
               var18[1][2 + var13 * 4] = SubtilePosition.field_b[var11Lifetime1];
               var18[1][var13 * 4 + 3] = PasswordValidator.field_t[var11Lifetime1];
-              if (pc.a(14088, ValidationStatusWidget.field_M[var11Lifetime1]) &&
+              if (RoutefindingAndMeshBuckets.matchesLocalDisplayName(14088, ValidationStatusWidget.field_M[var11Lifetime1]) &&
                 StandardContentDialog.field_mb[var11Lifetime1] + SubtilePosition.field_b[var11Lifetime1] + PasswordValidator.field_t[var11Lifetime1] == 0) {
                 var6[1][var13] = null;
                 var13--;

@@ -19,7 +19,7 @@ final class LockdownMissionScript extends MissionScript {
           this.isDoorLocked((WorldEntity) null, (byte) 32);
         }
         if (StatefulWidgetRenderer.field_t == 10) {
-          return ac.field_f;
+          return QuickChatPhraseArchive.field_f;
         }
         return aa.field_c;
     }
@@ -222,7 +222,7 @@ final class LockdownMissionScript extends MissionScript {
               }
               stackIn_81_0 = (((WorldEntity) (var20)).field_I <= 0) ? 0 : 1;
               var35Lifetime1 = stackIn_81_0;
-              if (((WorldEntity) (var20)).a(var6, -125)) {
+              if (((WorldEntity) (var20)).canTakeDamageFrom(var6, -125)) {
                 if (((WorldEntity) (var20)).field_i != 5 &&
                   ((WorldEntity) (var20)).field_i != 22) {
                   var36_int = var6;
@@ -312,7 +312,7 @@ final class LockdownMissionScript extends MissionScript {
               if (uj.field_l != 1) {
                 break;
               }
-              eh.field_c.playSample(NetworkArchiveRequest.field_A[11], 100, EncodedNameCredentials.field_i);
+              RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[11], 100, EncodedNameCredentials.field_i);
               break;
             }
           }
@@ -530,7 +530,7 @@ final class LockdownMissionScript extends MissionScript {
               stackIn_10_0 = 0;
               stackIn_10_1 = SocketArchiveNetworkClient.field_y[var7_int].field_e;
               if (stackIn_10_0 <= stackIn_10_1) {
-                var4 = SocketArchiveNetworkClient.a(var3, (byte) -110, SocketArchiveNetworkClient.field_y[var7_int]);
+                var4 = SocketArchiveNetworkClient.manhattanDistance(var3, (byte) -110, SocketArchiveNetworkClient.field_y[var7_int]);
                 if (var4 >= 2) {
                   var5 = 1;
                 } else {
@@ -563,7 +563,7 @@ final class LockdownMissionScript extends MissionScript {
                   if (0 >= var7.field_I) {
                     var7.field_N = false;
                   } else {
-                    var4Lifetime1 = SocketArchiveNetworkClient.a(var3, (byte) -115, var7.field_j);
+                    var4Lifetime1 = SocketArchiveNetworkClient.manhattanDistance(var3, (byte) -115, var7.field_j);
                     if (var4Lifetime1 < 4) {
                       if (DiskArchiveRequest.a(var7.field_i, true)) {
                         if (var7.field_j.field_e < var3.field_e) {

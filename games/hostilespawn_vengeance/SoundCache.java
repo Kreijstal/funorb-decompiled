@@ -216,7 +216,7 @@ final class SoundCache {
         field_g = null;
     }
 
-    final static void a(boolean param0) {
+    final static void drawGameplayFrame(boolean param0) {
         int var20 = 0;
         int stackIn_11_0 = 0;
         int stackIn_12_1 = 0;
@@ -301,17 +301,17 @@ final class SoundCache {
           } else {
             MedicalMissionScript.field_i[4].drawOpaque(-24 + -var3 / 16, -var4 / 16 - 24);
           }
-          stackIn_11_0 = qa.field_b;
-          if (80 > qa.field_b) {
+          stackIn_11_0 = TileLightingAndSpriteDecoding.field_b;
+          if (80 > TileLightingAndSpriteDecoding.field_b) {
             stackIn_12_1 = 0;
           } else {
-            stackIn_12_1 = -80 + qa.field_b;
+            stackIn_12_1 = -80 + TileLightingAndSpriteDecoding.field_b;
           }
-          stackIn_14_2 = 640 - qa.field_b;
-          if (qa.field_b < 80) {
+          stackIn_14_2 = 640 - TileLightingAndSpriteDecoding.field_b;
+          if (TileLightingAndSpriteDecoding.field_b < 80) {
             stackIn_15_3 = 480;
           } else {
-            stackIn_15_3 = 80 + (-qa.field_b + 480);
+            stackIn_15_3 = 80 + (-TileLightingAndSpriteDecoding.field_b + 480);
           }
           boolean decompiledFrameRemainder1 = true;
           boolean decompiledFrameRemainder0 = true;
@@ -382,9 +382,9 @@ final class SoundCache {
                   CrossfadingMidiPcmStream.a(6, 1);
                 }
               }
-              if (eh.field_g <= 0) {
+              if (RasterAndMixerState.field_g <= 0) {
                 if (4 > NameSuggestionsPanel.field_I) {
-                  eh.field_c.playSample(fg.field_b[17], 100, 2 * EncodedNameCredentials.field_i);
+                  RasterAndMixerState.field_c.playSample(fg.field_b[17], 100, 2 * EncodedNameCredentials.field_i);
                 }
                 mf.a(false, 4);
               }
@@ -448,7 +448,7 @@ final class SoundCache {
               }
               var6_ref_oc.field_g = var6_ref_oc.field_g + 1;
             }
-            NanoFrameTimer.a(var4, 0, 0, var3);
+            NanoFrameTimer.drawSceneryLayer(var4, 0, 0, var3);
             bi.a(var4, -457, var41, var3);
             ViewportSizingController.drawHighlightedMapMarkers(var4, var8Lifetime1, var3, 101, var9Lifetime1, var42, var34);
             if (14 == ModalDialog.field_L ||
@@ -500,17 +500,17 @@ final class SoundCache {
               AmbientSoundLoop.a((byte) -122);
             }
             vf.a(var1_int, var2, var11Lifetime1, 28, var12Lifetime1, var14Lifetime1, var13Lifetime1);
-            NanoFrameTimer.a(var4, 0, 1, var3);
-            SocketArchiveNetworkClient.a(-15587, var1_int);
+            NanoFrameTimer.drawSceneryLayer(var4, 0, 1, var3);
+            SocketArchiveNetworkClient.drawAnimatedScenery(-15587, var1_int);
             ByteStorage.a(11178);
             PcmResampler.a(var1_int, 3);
             TextFieldValidator.b(false);
-            qa.a(var11Lifetime1, 18, var12Lifetime1, var13Lifetime1, var14Lifetime1, var1_int, var2);
+            TileLightingAndSpriteDecoding.drawTerrainLighting(var11Lifetime1, 18, var12Lifetime1, var13Lifetime1, var14Lifetime1, var1_int, var2);
             DelayedPacket.d(-114);
             if (null != pf.field_I) {
               MissionMap.field_A.drawCentred(pf.field_I, lh.field_a, -8 + SpriteBase.field_d, 16772608, 0);
             }
-            BridgeMissionScript.g(-125);
+            BridgeMissionScript.drawContextualGameplayPrompts(-125);
             decompiledFrameRemainder0 = (null == q.field_g ||
               q.field_g.drawMarkersAndAllowDefaultOverlay(96));
             if (decompiledFrameRemainder0) {
@@ -600,7 +600,7 @@ final class SoundCache {
     final static void storeClientRandomSeed(int param0) {
         try {
           if (param0 != -6) {
-            SoundCache.a(false);
+            SoundCache.drawGameplayFrame(false);
           }
           if (null != q.field_b) {
             try {

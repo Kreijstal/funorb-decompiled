@@ -107,7 +107,7 @@ final class DualLinkDeque implements Iterable {
                     }
                     stackIn_49_0 = (0 >= var19.field_I) ? 0 : 1;
                     var26Lifetime1 = stackIn_49_0;
-                    if (var19.a(11, -96)) {
+                    if (var19.canTakeDamageFrom(11, -96)) {
                       if (var10 == 0) {
                         var19.field_I = var19.field_I - 2;
                       } else {
@@ -150,7 +150,7 @@ final class DualLinkDeque implements Iterable {
                         var27 = 128;
                       }
                       if (var27 > 0) {
-                        eh.field_c.playSample(TextInputField.field_V[38], 100, EncodedNameCredentials.field_i * var27 >> 9);
+                        RasterAndMixerState.field_c.playSample(TextInputField.field_V[38], 100, EncodedNameCredentials.field_i * var27 >> 9);
                       }
                     }
                   }
@@ -176,7 +176,7 @@ final class DualLinkDeque implements Iterable {
               if (var17Lifetime1 <= 0) {
                 return;
               }
-              eh.field_c.playSample(TextInputField.field_V[38], 100, EncodedNameCredentials.field_i * var17Lifetime1 >> 8);
+              RasterAndMixerState.field_c.playSample(TextInputField.field_V[38], 100, EncodedNameCredentials.field_i * var17Lifetime1 >> 8);
               return;
             }
             break;

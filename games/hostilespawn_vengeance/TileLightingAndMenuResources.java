@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sa {
+final class TileLightingAndMenuResources {
     static AccountConnectionPhase field_c;
     static String field_b;
     static String field_d;

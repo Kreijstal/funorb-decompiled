@@ -22,7 +22,7 @@ class RichTextWidget extends InteractiveWidget {
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
           var4 = -1L;
-          pc.a(var3, var2, true, var4, param0);
+          RoutefindingAndMeshBuckets.setBrowserCookie(var3, var2, true, var4, param0);
           if (param1 != 0) {
             RichTextWidget.a(20, false);
           }

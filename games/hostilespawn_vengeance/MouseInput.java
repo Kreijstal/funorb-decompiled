@@ -273,10 +273,10 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         if (param1 < 39) {
           return;
         }
-        eh.field_g = eh.field_g - param0;
+        RasterAndMixerState.field_g = RasterAndMixerState.field_g - param0;
         if (!(MenuWidget.field_gb > 0)) {
           var2 = (int)(15.0 * Math.random());
-          eh.field_c.playSample(fg.field_b[1 + var2], (int)(30.0 * Math.random()) + 85, 2 * EncodedNameCredentials.field_i);
+          RasterAndMixerState.field_c.playSample(fg.field_b[1 + var2], (int)(30.0 * Math.random()) + 85, 2 * EncodedNameCredentials.field_i);
           MenuWidget.field_gb = 50 + (int)(50.0 * Math.random());
         }
         if (NanoFrameTimer.field_f < 25) {

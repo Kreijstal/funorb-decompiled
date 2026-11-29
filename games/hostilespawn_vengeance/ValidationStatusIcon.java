@@ -54,7 +54,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
         var6 = (this.field_x >> 1) + (this.field_m + param0);
         var8 = this.field_I.getValidationStatus(-95);
-        if (var8 != wl.field_c &&
+        if (var8 != MissionStatisticsAndMenuDefaults.field_c &&
           m.field_n != var8) {
           if (var8 == bi.field_d) {
             var12 = cf.field_u[2];
@@ -81,7 +81,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           sb.a(ng.field_s, -121);
         }
         var14.drawRotatedAboutBilinear(112, 144, var14.field_u << 4, var14.field_r << 4, -this.field_M << 10, 4096);
-        eh.popRasterState(false);
+        RasterAndMixerState.popRasterState(false);
         ng.field_s.drawAdditive(-var14.field_u + var5, var6 - var14.field_r, 256);
         return;
     }
@@ -403,7 +403,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (0 == FullscreenNoticeType.field_c &&
             hg.field_e != 0) {
             if (FullscreenNoticeType.field_d < 50) {
-              pc.a(2);
+              RoutefindingAndMeshBuckets.updateMissionRoutefinding(2);
               var13_intLifetime1 = -25 + var8;
               var14 = var8 + 25;
               var15_int = -30 + var7;
@@ -472,7 +472,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 if (var19Lifetime1 != 0 &&
                   uj.field_l == 1) {
-                  stackIn_133_0 = eh.field_c;
+                  stackIn_133_0 = RasterAndMixerState.field_c;
                   stackIn_133_1 = NetworkArchiveRequest.field_A;
                   if (var18Lifetime1 != 0) {
                     stackIn_134_2 = 21;
@@ -515,7 +515,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 if (uj.field_l == 1 &&
                   ArchiveNetworkClient.d((byte) 116)) {
-                  eh.field_c.playSample(TickCounterAndSoundEffects.field_a[var14Lifetime1Lifetime1], 100, EncodedNameCredentials.field_i * (128 - MenuWidget.field_D / 4) / 128);
+                  RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[var14Lifetime1Lifetime1], 100, EncodedNameCredentials.field_i * (128 - MenuWidget.field_D / 4) / 128);
                 }
               }
               for (var13_intLifetime1Lifetime1 = 0; var13_intLifetime1Lifetime1 < 5; var13_intLifetime1Lifetime1++) {
@@ -539,7 +539,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (stackIn_162_0Lifetime1 == -2) {
               if (uj.field_l == 1 &&
                 ArchiveNetworkClient.d((byte) 57)) {
-                eh.field_c.playSample(NetworkArchiveRequest.field_A[8], 100, EncodedNameCredentials.field_i);
+                RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[8], 100, EncodedNameCredentials.field_i);
               }
               mf.a(false, 5);
             }
@@ -547,7 +547,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (MenuWidget.field_D == 1 &&
             1 == uj.field_l &&
             ArchiveNetworkClient.d((byte) 102)) {
-            eh.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 100, EncodedNameCredentials.field_i * 3 / 2);
+            RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 100, EncodedNameCredentials.field_i * 3 / 2);
           }
           var13 = var10.field_f;
           var15 = var10.field_a;
@@ -607,7 +607,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               if ((j.field_c != -1 ||
                 CachedArchiveSource.field_m != -1 ||
                 rc.field_e == 0) && var17Lifetime2 == 0) {
-                MidiNoteMask.a(var5, var2, var4, var7, (byte) 15, var9, var8, var24, var15, var13, var23, var3);
+                MidiNoteMask.updateWorldAndCamera(var5, var2, var4, var7, (byte) 15, var9, var8, var24, var15, var13, var23, var3);
               }
             } else {
               if (0 == hg.field_e) {

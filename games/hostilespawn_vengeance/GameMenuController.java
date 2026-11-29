@@ -248,7 +248,7 @@ final class GameMenuController {
             wh.field_d.drawString(il.field_b[var4Lifetime1].toUpperCase(), 260, 121, 16776960, -1);
             if (var5 == 0) {
               if (var3 == 0 &&
-                !qa.a(MembershipExpansionPanel.field_w, var4Lifetime1, param1)) {
+                !TileLightingAndSpriteDecoding.isPackedBitClear(MembershipExpansionPanel.field_w, var4Lifetime1, param1)) {
                 PendingScoreLookup.field_i.draw(74, 108);
                 if (var9 != 0) {
                   SpriteGeometry.field_v.drawOpaque(74, 108);
@@ -680,7 +680,7 @@ final class GameMenuController {
         SoftwareRasterizer.saveClip(var5);
         var4.bindAsRenderTarget();
         if (param1 >= 0) {
-          qa.field_g[param1].draw(16, 0);
+          TileLightingAndSpriteDecoding.field_g[param1].draw(16, 0);
         }
         if (var3 >= 0) {
           hh.field_a[var3].draw(32, 48);
@@ -1049,7 +1049,7 @@ final class GameMenuController {
           var18Lifetime2 = 0;
           while (var18Lifetime2 < var48.length) {
             var19 = var48[var18Lifetime2];
-            stackOut_16_0 = qa.a(NameSuggestionsPanel.field_E, var19, true);
+            stackOut_16_0 = TileLightingAndSpriteDecoding.isPackedBitClear(NameSuggestionsPanel.field_E, var19, true);
             stackIn_23_0 = stackOut_16_0 ? 1 : 0;
             stackIn_17_0 = stackOut_16_0;
             if (var30 != 0) {
@@ -1095,7 +1095,7 @@ final class GameMenuController {
               var25 = 0;
               var26 = 0;
               while (var44.length > var26) {
-                stackOut_32_0 = qa.a(NameSuggestionsPanel.field_E, var44[var26], true);
+                stackOut_32_0 = TileLightingAndSpriteDecoding.isPackedBitClear(NameSuggestionsPanel.field_E, var44[var26], true);
                 stackIn_37_0 = stackOut_32_0 ? 1 : 0;
                 stackIn_33_0 = stackOut_32_0;
                 if (stackIn_33_0) {
@@ -1862,7 +1862,7 @@ final class GameMenuController {
                   (decompiledFrameRemainder17)) {
                   AudioChannelLevels.initializeStandaloneLoginFlow((byte) 67);
                   this.field_F = null;
-                  wl.field_b = true;
+                  MissionStatisticsAndMenuDefaults.field_b = true;
                   if (var7 == 0) {
                     break regionExit1;
                   }
@@ -2081,7 +2081,7 @@ final class GameMenuController {
                 VolumeRampingMidiPcmStream.field_ib[2] = 0;
                 VolumeRampingMidiPcmStream.field_ib[0] = 600;
                 VolumeRampingMidiPcmStream.field_ib[3] = 0;
-                eh.field_g = 64;
+                RasterAndMixerState.field_g = 64;
                 VolumeRampingMidiPcmStream.field_ib[1] = 0;
                 VolumeRampingMidiPcmStream.field_U[0] = 1;
                 VolumeRampingMidiPcmStream.field_U[1] = 0;
@@ -2345,7 +2345,7 @@ final class GameMenuController {
               }
               if (stackIn_25_0 >= stackIn_25_1 &&
                 var3 != MatchingFieldValidator.field_s) {
-                eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
+                RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
               }
               if (var9 == 0) {
                 decompiledFrameCompleted0 = false;
@@ -2421,7 +2421,7 @@ final class GameMenuController {
               if (((stackIn_64_0 != stackIn_64_1 ||
                 bm.field_c != var4Lifetime1)) && (!(rl.field_c < 0))) {
                 this.buildMissionBriefingPane(104);
-                eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
+                RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
               }
               break;
             }
@@ -2548,7 +2548,7 @@ final class GameMenuController {
                 }
                 ValidationStatusWidget.field_Z.drawCentred(Integer.toString(var10), var6 + 16, var7 + 38, 16776960, -1);
               } else {
-                ClientLookupTables.field_e.drawCharacter(pc.field_b.charAt(0), var6 + 10, var7 + 27, 16776960);
+                ClientLookupTables.field_e.drawCharacter(RoutefindingAndMeshBuckets.field_b.charAt(0), var6 + 10, var7 + 27, 16776960);
               }
               if (EmailFormatValidator.a(var7, 0, 40, 40, var6)) {
                 if (0 == var9) {
@@ -2670,7 +2670,7 @@ final class GameMenuController {
         u.field_f[26] = FullscreenNoticeType.field_e;
         AccountRegistrationPanel.field_L.drawCentred(tc.field_d, 320, 95, 16777215, -1);
         var3 = 0;
-        var4 = wl.b(25685);
+        var4 = MissionStatisticsAndMenuDefaults.getTotalAlienKills(25685);
         var11 = vg.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, 88, bi.field_f);
         var12 = var11;
         var5 = var12;
@@ -2978,7 +2978,7 @@ final class GameMenuController {
         } else {
           var3 = this.drawInstructionRow(il.field_c[0], GrowableIntArray.field_b, var3, GrowableIntArray.field_e, (byte) 80, il.field_c[1]);
         }
-        var3 = this.drawInstructionRow(MusicPatchEnvelope.field_f, wl.field_a, var3, rl.field_a, (byte) 80, DialogMessagePane.field_H);
+        var3 = this.drawInstructionRow(MusicPatchEnvelope.field_f, MissionStatisticsAndMenuDefaults.field_a, var3, rl.field_a, (byte) 80, DialogMessagePane.field_H);
         if (param0 != 82) {
           this.field_o = 34;
         }
@@ -2988,7 +2988,7 @@ final class GameMenuController {
         var3 = this.drawInstructionRow((RgbSprite) null, ValidationStatusWidget.field_S, var3, (String) null, (byte) 80, il.field_c[7]);
         var3 = this.drawInstructionRow(il.field_c[10], RadialSelectorWidget.field_K, var3, AccountSessionSnapshot.field_p, (byte) 80, il.field_c[8]);
         var3 = this.drawInstructionRow((RgbSprite) null, MouseWheelInput.field_a, var3, (String) null, (byte) 80, il.field_c[9]);
-        var3 = this.drawInstructionRow((RgbSprite) null, eh.field_h, var3, (String) null, (byte) 80, km.field_A[0]);
+        var3 = this.drawInstructionRow((RgbSprite) null, RasterAndMixerState.field_h, var3, (String) null, (byte) 80, km.field_A[0]);
         var3 = this.drawInstructionRow((RgbSprite) null, PackedByteArrayReader.field_c, var3, (String) null, (byte) 80, HighscoreRequestAndHudAssets.field_b);
         var3 = this.drawInstructionSectionHeading(RichTextLayout.field_k, param0 ^ 58, var3);
         var3 = this.drawInstructionRow((RgbSprite) null, MidiPcmStream.field_A, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 0));
@@ -3594,7 +3594,7 @@ final class GameMenuController {
         }
         if (stackIn_310_0 != stackIn_310_1 &&
           0 <= this.field_t) {
-          eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
+          RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
         }
         var8 = 35 % ((param2 - 3) / 48);
         SoftwareRasterizer.resetClip();
@@ -3605,7 +3605,7 @@ final class GameMenuController {
         int var2;
         if (3 == this.field_d) {
         }
-        if (wl.field_b) {
+        if (MissionStatisticsAndMenuDefaults.field_b) {
           this.refreshCampaignMenuAndScores(-112);
         }
         this.refreshAchievementPanel(param0 - 33);
@@ -3664,7 +3664,7 @@ final class GameMenuController {
         String var5Lifetime2;
         u.field_f[26] = FullscreenStatusDialog.field_bb;
         AccountRegistrationPanel.field_L.drawCentred(i.field_e.toUpperCase(), 320, 95, 16724736, -1);
-        var4 = wl.b(25685);
+        var4 = MissionStatisticsAndMenuDefaults.getTotalAlienKills(25685);
         var12 = vg.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, 74, bi.field_f);
         var5 = var12;
         var5Lifetime1 = var12;
@@ -4101,7 +4101,7 @@ final class GameMenuController {
           var10 += 38;
           var12 = wh.field_d;
           var13 = 16776960;
-          var17 = vg.substituteIndexedPlaceholders(new String[]{Integer.toString(wl.b(25685))}, 30, bi.field_f).toUpperCase();
+          var17 = vg.substituteIndexedPlaceholders(new String[]{Integer.toString(MissionStatisticsAndMenuDefaults.getTotalAlienKills(25685))}, 30, bi.field_f).toUpperCase();
           ((BitmapFont) ((Object) var12)).drawCentred(var17, var9, var10, var13, -1);
           var18 = vg.substituteIndexedPlaceholders(new String[]{Integer.toString(10 - hh.field_d)}, 28, GameCanvas.field_f).toUpperCase();
           var10 += 26;
@@ -4224,7 +4224,7 @@ final class GameMenuController {
         if (stackIn_24_0 == pf.field_o) {
           if (this.field_x >= 0 ||
             0 <= this.field_J) {
-            eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
+            RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
           }
           if (~this.field_J != ~this.field_x) {
             this.field_x = this.field_J;
@@ -4237,7 +4237,7 @@ final class GameMenuController {
         }
         if (((decompiledFrameRemainder1) && (decompiledFrameRemainder0) && (this.field_J >= 0)) &&
           (decompiledFrameRemainder1 = (var3 != this.field_J))) {
-          eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
+          RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
         }
 
     }
@@ -4265,7 +4265,7 @@ final class GameMenuController {
         var5 = this.field_t;
         if (this.field_t != var5 &&
           this.field_t >= 0) {
-          eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
+          RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
         }
         if (this.field_d == param0) {
           boolean decompiledFrameRemainder10 = true;
@@ -4584,15 +4584,15 @@ final class GameMenuController {
           }
           CheckboxWidgetRenderer.queuePendingSoundSample((byte) 119);
           if (null != ec.field_b) {
-            eh.field_c.removeChildStream(ec.field_b);
+            RasterAndMixerState.field_c.removeChildStream(ec.field_b);
             ec.field_b = null;
           }
           if (null != q.field_i) {
-            eh.field_c.removeChildStream(q.field_i);
+            RasterAndMixerState.field_c.removeChildStream(q.field_i);
             q.field_i = null;
           }
           if (null != MembershipExpansionPanel.field_l) {
-            eh.field_c.removeChildStream(MembershipExpansionPanel.field_l);
+            RasterAndMixerState.field_c.removeChildStream(MembershipExpansionPanel.field_l);
             MembershipExpansionPanel.field_l = null;
           }
         }
@@ -4635,7 +4635,7 @@ final class GameMenuController {
           Math.random() < 0.005) {
           AudioPresetFader.field_q = 0;
         }
-        if (wl.field_b) {
+        if (MissionStatisticsAndMenuDefaults.field_b) {
           this.refreshCampaignMenuAndScores(param3 ^ 31);
         }
         this.refreshAchievementPanel(-7);
@@ -4761,7 +4761,7 @@ final class GameMenuController {
           this.field_f > -1 &&
           this.field_u) {
           if (uj.field_l == 1) {
-            eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
+            RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
           }
           this.applyMenuAction((byte) 111, true);
           if (var9 == 0) {
@@ -4920,8 +4920,8 @@ final class GameMenuController {
             stackIn_15_2 = r.field_d;
           }
           stackIn_14_0[stackIn_14_1] = stackIn_15_2;
-          BridgeMissionScript.field_o[0] = wl.field_d;
-          BridgeMissionScript.field_o[5] = eh.field_f;
+          BridgeMissionScript.field_o[0] = MissionStatisticsAndMenuDefaults.field_d;
+          BridgeMissionScript.field_o[5] = RasterAndMixerState.field_f;
           if (HostileSpawn.field_I) {
             stackIn_18_0 = BridgeMissionScript.field_o;
             stackIn_18_1 = 2;
@@ -4950,7 +4950,7 @@ final class GameMenuController {
         this.field_C.field_b = BridgeMissionScript.field_o[this.field_d].length;
         ArchiveSourceManager.field_j = wk.a(4, -2178);
         vf.k(-8255);
-        sa.requestInitialMissionScores(5);
+        TileLightingAndMenuResources.requestInitialMissionScores(5);
         if (9 == this.field_d) {
           if (IntHashTable.a((byte) -95)) {
           }
@@ -4968,7 +4968,7 @@ final class GameMenuController {
         if (param0 >= -100) {
           return;
         }
-        wl.field_b = false;
+        MissionStatisticsAndMenuDefaults.field_b = false;
     }
 
     final void activateMenuSelection(byte param0) {
@@ -5010,7 +5010,7 @@ final class GameMenuController {
         }
         this.drawShadedMenuPanel(200, (byte) -55, 140, 280, 300);
         if (this.field_d != 17) {
-          this.drawAnimatedMenuHeading((byte) -126, sa.field_d.toUpperCase());
+          this.drawAnimatedMenuHeading((byte) -126, TileLightingAndMenuResources.field_d.toUpperCase());
           if (HostileSpawn.field_I) {
             this.drawAnimatedMenuHeading((byte) 112, AccountSessionSnapshot.field_h.toUpperCase());
           }

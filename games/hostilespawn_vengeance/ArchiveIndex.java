@@ -326,7 +326,7 @@ final class ArchiveIndex {
           }
           var5_int = param3.getGroupIdByName((byte) -2, param0);
           var6 = param3.getFileIdByName(var5_int, param4, -1);
-          stackIn_3_0 = qj.a(param1, param3, -1, var6, var5_int);
+          stackIn_3_0 = EntityMovementAndScoreRequests.loadBinaryBitmapFont(param1, param3, -1, var6, var5_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

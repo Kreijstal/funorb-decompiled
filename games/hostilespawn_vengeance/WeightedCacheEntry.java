@@ -174,7 +174,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
               var43Lifetime1 = var27;
               var28 = var27.field_I;
               if (var27.field_i == 0) {
-                var28 = eh.field_g;
+                var28 = RasterAndMixerState.field_g;
               }
               if (var28 > 0 &&
                 20 != var27.field_i &&
@@ -233,7 +233,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                   }
                   if (var26 > 0 &&
                     8 != var43Lifetime2.field_i &&
-                    var43Lifetime2.a(19, -100)) {
+                    var43Lifetime2.canTakeDamageFrom(19, -100)) {
                     if (var43Lifetime2.field_i == 0) {
                       MouseInput.a(15, 102);
                     } else {

@@ -383,9 +383,9 @@ final class qh {
           IntHashTable.field_d = new int[2 * param0];
         }
         var3 = -43 % ((54 - param2) / 39);
-        if (qa.field_d == null ||
-          !(qa.field_d.length >= param0)) {
-          qa.field_d = new int[param0 * 2];
+        if (TileLightingAndSpriteDecoding.field_d == null ||
+          !(TileLightingAndSpriteDecoding.field_d.length >= param0)) {
+          TileLightingAndSpriteDecoding.field_d = new int[param0 * 2];
         }
         if (null == StandardContentDialog.field_mb ||
           !(StandardContentDialog.field_mb.length >= param0)) {

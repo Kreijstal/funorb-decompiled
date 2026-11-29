@@ -11,7 +11,7 @@ class MenuWidget extends cf {
     private int field_M;
     int field_sb;
     static RgbSprite field_xb;
-    static ac field_ub;
+    static QuickChatPhraseArchive field_ub;
     static int field_gb;
     private int field_O;
     int field_N;
@@ -76,7 +76,7 @@ class MenuWidget extends cf {
           UiWidget.field_t = null;
         }
         if (param0 < 38) {
-          field_ub = (ac) null;
+          field_ub = (QuickChatPhraseArchive) null;
         }
     }
 

@@ -96,7 +96,7 @@ class WorldEntity extends WorldObject {
         return (int)(((double)this.field_j.field_g + this.field_l.field_a) * 24.0 - (double)uj.field_p.field_g);
     }
 
-    final boolean d(byte param0) {
+    final boolean canTriggerProximityDoor(byte param0) {
         boolean stackIn_13_0 = false;
         if (param0 < 66) {
           this.field_A = 32;
@@ -1072,7 +1072,7 @@ class WorldEntity extends WorldObject {
                   this.field_u = r.field_c;
                 } else {
                   if (this.field_i == 132) {
-                    this.field_u = qa.field_c;
+                    this.field_u = TileLightingAndSpriteDecoding.field_c;
                     this.field_H = th.field_Hb;
                   } else {
                     if (133 != this.field_i) {
@@ -1261,7 +1261,7 @@ class WorldEntity extends WorldObject {
         }
     }
 
-    final boolean a(int param0, int param1) {
+    final boolean canTakeDamageFrom(int param0, int param1) {
         boolean stackIn_9_0 = false;
         boolean stackIn_16_0 = false;
         boolean stackIn_23_0 = false;
@@ -1275,12 +1275,12 @@ class WorldEntity extends WorldObject {
           return stackIn_9_0;
         }
         if (this.field_i == 231) {
-          stackIn_16_0 = (!q.field_g.suppressSpecialEntityUpdates((byte) 119)) && (PacketBuffer.field_p != null) && (this == PacketBuffer.field_p[pc.field_c]);
+          stackIn_16_0 = (!q.field_g.suppressSpecialEntityUpdates((byte) 119)) && (PacketBuffer.field_p != null) && (this == PacketBuffer.field_p[RoutefindingAndMeshBuckets.field_c]);
           return stackIn_16_0;
         }
         if (this.field_i == 8 &&
           PacketBuffer.field_p != null) {
-          stackIn_23_0 = (!q.field_g.suppressSpecialEntityUpdates((byte) -117)) && (0 >= pc.field_c);
+          stackIn_23_0 = (!q.field_g.suppressSpecialEntityUpdates((byte) -117)) && (0 >= RoutefindingAndMeshBuckets.field_c);
           return stackIn_23_0;
         }
         if (this.field_i >= 128 &&
@@ -1293,7 +1293,7 @@ class WorldEntity extends WorldObject {
           return stackIn_50_0;
         }
         if (param1 >= -92) {
-          WorldEntity.a((WorldEntity) null, (GridPoint) null, -63, -0.6163141320328959, 93, -0.6993828263849149, false);
+          WorldEntity.updateSpawnCluster((WorldEntity) null, (GridPoint) null, -63, -0.6163141320328959, 93, -0.6993828263849149, false);
         }
         boolean decompiledFrameRemainder0 = true;
         if (13 != this.field_i &&
@@ -1361,7 +1361,7 @@ class WorldEntity extends WorldObject {
         return ArchiveIndex.field_f;
     }
 
-    final void e(byte param0) {
+    final void onEntityDestroyed(byte param0) {
         if (nl.field_d < 100 && (this.field_i == 24 ||
           this.field_i == 4 ||
           this.field_i == 25)) {
@@ -1369,14 +1369,14 @@ class WorldEntity extends WorldObject {
           nl.field_d = 100;
         }
         if (param0 != -49) {
-          this.a(-93, -36);
+          this.canTakeDamageFrom(-93, -36);
         }
         if (this.field_i == 27) {
           ti.a(1337, (byte) -120, 32);
         }
     }
 
-    final static void a(WorldEntity param0, GridPoint param1, int param2, double param3, int param4, double param5, boolean param6) {
+    final static void updateSpawnCluster(WorldEntity param0, GridPoint param1, int param2, double param3, int param4, double param5, boolean param6) {
         int var9_int = 0;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
@@ -1396,7 +1396,7 @@ class WorldEntity extends WorldObject {
             param0.field_G = 0;
           }
           if (param0.field_I <= 0) {
-            param0.e((byte) -49);
+            param0.onEntityDestroyed((byte) -49);
             param0.switchToDeathSprite((byte) -94);
             if (160 > ValidationStatusWidget.field_Q) {
               ValidationStatusWidget.field_Q = ValidationStatusWidget.field_Q + 50;

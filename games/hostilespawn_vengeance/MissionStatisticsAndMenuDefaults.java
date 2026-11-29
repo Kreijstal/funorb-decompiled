@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wl {
+final class MissionStatisticsAndMenuDefaults {
     static int[] field_d;
     static bm field_c;
     static String field_a;
@@ -12,11 +12,11 @@ final class wl {
         field_d = null;
         field_a = null;
         if (param0 < 109) {
-          wl.clearStaticReferences(58);
+          MissionStatisticsAndMenuDefaults.clearStaticReferences(58);
         }
     }
 
-    final static int b(int param0) {
+    final static int getTotalAlienKills(int param0) {
         int var2 = 0;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -30,7 +30,7 @@ final class wl {
             var1_int = var1_int + ValidationStatusWidget.field_U[var2];
           }
           if (param0 != 25685) {
-            wl.getDefaultWidgetTheme(-10);
+            MissionStatisticsAndMenuDefaults.getDefaultWidgetTheme(-10);
           }
           stackIn_7_0 = var1_int;
           return stackIn_7_0;

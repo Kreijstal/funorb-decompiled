@@ -79,7 +79,7 @@ abstract class LoginCredentials {
           ClientLookupTables.field_d = WeightedObjectCache.field_i;
           PacketBuffer.field_h = param0;
           DialogMessagePane.field_N = param4;
-          eh.field_c.playSample(NetworkArchiveRequest.field_A[23], 100, ValidationStatusIcon.field_O);
+          RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[23], 100, ValidationStatusIcon.field_O);
           HostileSpawn.field_F = 1 == param1 ? true : false;
           return;
         }
@@ -89,7 +89,7 @@ abstract class LoginCredentials {
         ClientLookupTables.field_d = WeightedObjectCache.field_i;
         PacketBuffer.field_h = param0;
         DialogMessagePane.field_N = param4;
-        eh.field_c.playSample(NetworkArchiveRequest.field_A[23], 100, ValidationStatusIcon.field_O);
+        RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[23], 100, ValidationStatusIcon.field_O);
         HostileSpawn.field_F = 1 == param1 ? true : false;
     }
 

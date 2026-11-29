@@ -37,7 +37,7 @@ final class u {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!q.field_g.suppressSpecialEntityUpdates((byte) -117)) {
-            qj.a(-114, param2, param0, param1);
+            EntityMovementAndScoreRequests.updateMissionEntityMovement(-114, param2, param0, param1);
             AchievementNotification.c(param3 - 19706);
             if (null != PacketBuffer.field_p[0] &&
               8 == PacketBuffer.field_p[0].field_i &&

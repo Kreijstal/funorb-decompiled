@@ -11,7 +11,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(int param0, int param1, int param2, InteractiveWidget param3, byte param4) {
         if (this.field_wb) {
-          pc.a(false, true, false);
+          RoutefindingAndMeshBuckets.openAccountLoginForm(false, true, false);
           return;
         }
         try {

@@ -19,7 +19,7 @@ final class PendingIntegerArrayRequest extends IntrusiveNode {
         }
         try {
           rf.field_e = param3;
-          qa.a(param1, (byte) -24, AccountServiceResult.field_i);
+          TileLightingAndSpriteDecoding.showLoginDialog(param1, (byte) -24, AccountServiceResult.field_i);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ri.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

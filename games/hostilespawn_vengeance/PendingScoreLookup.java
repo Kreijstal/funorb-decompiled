@@ -12,7 +12,7 @@ final class PendingScoreLookup extends IntrusiveNode {
     int field_l;
 
     final static void resetAccountFlowState(int param0) {
-        eh.field_e = false;
+        RasterAndMixerState.field_e = false;
         MatchingFieldValidator.field_o = false;
         RadialSelectorWidget.a((byte) 104, param0);
         DropTargetWidgetContainer.field_I = MembershipExpansionPanel.field_q;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eh {
+final class RasterAndMixerState {
     static String field_h;
     static RgbSprite field_a;
     static int field_g;
@@ -81,7 +81,7 @@ final class eh {
 
     final static void popRasterState(boolean param0) {
         if (param0) {
-          eh.clearStaticReferences(false);
+          RasterAndMixerState.clearStaticReferences(false);
         }
         SavedRasterState var1 = (SavedRasterState) (DisplayMode.field_i.removeLast(-27493));
         if (var1 == null) {

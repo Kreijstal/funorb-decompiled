@@ -264,7 +264,7 @@ final class hh {
               }
             }
           }
-          pc.field_d = -(var3_intLifetime1 >> 1) + (wk.field_c + var3_intLifetime1);
+          RoutefindingAndMeshBuckets.field_d = -(var3_intLifetime1 >> 1) + (wk.field_c + var3_intLifetime1);
           hg.field_f = -(var3_intLifetime1 >> 1) + wk.field_c;
           ArchiveIndex.field_m = (ProxyAuthenticationRequiredException.field_b + cl.field_l << 1) * NameSuggestionsPanel.field_F.field_b;
           for (var4Lifetime2 = 0; var4Lifetime2 < ByteArrayPoolSupport.field_d.length; var4Lifetime2++) {
@@ -272,7 +272,7 @@ final class hh {
             if (FullscreenNoticeType.field_b[var4Lifetime2] < 0) {
               stackIn_113_1 = MouseWheelInput.field_d;
             } else {
-              stackIn_113_1 = eh.field_d;
+              stackIn_113_1 = RasterAndMixerState.field_d;
             }
             ArchiveIndex.field_m = stackIn_112_0 + stackIn_113_1;
           }
@@ -295,8 +295,8 @@ final class hh {
               q.field_e[var4Lifetime3][0] = -PendingScoreSubmission.field_l + var8Lifetime1;
               q.field_e[var4Lifetime3][1] = var5Lifetime3;
               q.field_e[var4Lifetime3][2] = (PendingScoreSubmission.field_l << 1) + var7Lifetime2;
-              var5Lifetime3 = var5Lifetime3 + (eh.field_d + (cl.field_l + (ProxyAuthenticationRequiredException.field_b << 1)));
-              q.field_e[var4Lifetime3][3] = (ProxyAuthenticationRequiredException.field_b << 1) + eh.field_d;
+              var5Lifetime3 = var5Lifetime3 + (RasterAndMixerState.field_d + (cl.field_l + (ProxyAuthenticationRequiredException.field_b << 1)));
+              q.field_e[var4Lifetime3][3] = (ProxyAuthenticationRequiredException.field_b << 1) + RasterAndMixerState.field_d;
             }
             var4Lifetime3++;
           }
@@ -534,7 +534,7 @@ final class hh {
               if (!ArchiveNetworkClient.d((byte) 116)) {
                 return;
               }
-              eh.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 50, EncodedNameCredentials.field_i);
+              RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 50, EncodedNameCredentials.field_i);
             }
           }
           return;

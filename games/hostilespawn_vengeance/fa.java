@@ -138,7 +138,7 @@ final class fa {
           if (param0 > -94) {
             field_e = (RgbSprite) null;
           }
-          pc.a(this.field_b, "jagex-last-login-method", true, 31536000L, param1);
+          RoutefindingAndMeshBuckets.setBrowserCookie(this.field_b, "jagex-last-login-method", true, 31536000L, param1);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "fa.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

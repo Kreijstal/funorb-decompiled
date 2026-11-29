@@ -236,7 +236,7 @@ final class DelayedPacket extends IntrusiveNode {
                             if (param9.field_i != 27) {
                               regionExit1: {
                                 if ((3 & param9.field_e) == 0 &&
-                                  eh.field_g > 0 &&
+                                  RasterAndMixerState.field_g > 0 &&
                                   Math.abs(param11) <= 48 &&
                                   Math.abs(param15) <= 48) {
                                   MouseInput.a(1, 45);
@@ -283,7 +283,7 @@ final class DelayedPacket extends IntrusiveNode {
                               var22 = param9.field_z % LockdownMissionScript.field_i[4].length;
                               if (var22 >= 14 &&
                                 17 >= var22 &&
-                                eh.field_g > 0 &&
+                                RasterAndMixerState.field_g > 0 &&
                                 Math.abs(param11) <= 48 &&
                                 48 >= Math.abs(param15)) {
                                 MouseInput.a(3, 126);
@@ -800,7 +800,7 @@ final class DelayedPacket extends IntrusiveNode {
               param9.field_w != 5) {
               param9.field_z = 0;
               param9.field_w = 5;
-              param9.e((byte) -49);
+              param9.onEntityDestroyed((byte) -49);
               if (8 == param9.field_i) {
                 param9.field_C = 16;
               }

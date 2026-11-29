@@ -36,7 +36,7 @@ final class cg {
               if (13 == InfestStationMissionScript.field_e &&
                 0 == ClientLookupTables.field_h.field_p) {
                 if (1 == uj.field_l) {
-                  eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
+                  RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
                 }
                 ClientLookupTables.field_h.activateDefaultActionForScreen((byte) -100);
                 continue;
@@ -45,13 +45,13 @@ final class cg {
                 7 != ClientLookupTables.field_h.field_d) {
                 if (InfestStationMissionScript.field_e == 98) {
                   if (uj.field_l == 1) {
-                    eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
+                    RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
                   }
                   ClientLookupTables.field_h.handleUpNavigation((byte) -104);
                 }
                 if (InfestStationMissionScript.field_e == 99) {
                   if (1 == uj.field_l) {
-                    eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
+                    RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
                   }
                   ClientLookupTables.field_h.handleDownNavigation((byte) 124);
                 }
@@ -67,7 +67,7 @@ final class cg {
                       var1_int = 0;
                     }
                     if (var1_int != 0) {
-                      eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
+                      RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
                     }
                   }
                   ClientLookupTables.field_h.handleLeftNavigation(-109);
@@ -91,7 +91,7 @@ final class cg {
                       var1_intLifetime3 = 0;
                     }
                     if (var1_intLifetime3 != 0) {
-                      eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
+                      RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
                     }
                   }
                   ClientLookupTables.field_h.handleRightNavigation(param0 ^ 27640);
@@ -118,7 +118,7 @@ final class cg {
                     var1_intLifetime1 = 0;
                   }
                   if (var1_intLifetime1 != 0) {
-                    eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
+                    RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
                   }
                 }
                 ClientLookupTables.field_h.handleLeftNavigation(param0 ^ 27620);
@@ -135,7 +135,7 @@ final class cg {
                     var1_intLifetime2 = 0;
                   }
                   if (var1_intLifetime2 != 0) {
-                    eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
+                    RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
                   }
                 }
                 ClientLookupTables.field_h.handleRightNavigation(param0 ^ 27552);
@@ -145,7 +145,7 @@ final class cg {
                 continue;
               }
               if (uj.field_l == 1) {
-                eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
+                RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
               }
               ClientLookupTables.field_h.activateMenuSelection((byte) 90);
             }

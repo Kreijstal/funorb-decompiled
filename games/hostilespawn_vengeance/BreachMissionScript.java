@@ -102,7 +102,7 @@ final class BreachMissionScript extends MissionScript {
           for (var3Lifetime1 = 0; 2 > var3Lifetime1; var3Lifetime1++) {
             stackIn_19_0 = this.field_e[var3Lifetime1].field_e;
             if (stackIn_19_0 >= 0) {
-              var4Lifetime1 = SocketArchiveNetworkClient.a(var12.field_j, (byte) -78, this.field_e[var3Lifetime1]);
+              var4Lifetime1 = SocketArchiveNetworkClient.manhattanDistance(var12.field_j, (byte) -78, this.field_e[var3Lifetime1]);
               if (var4Lifetime1 < 2) {
                 stackIn_28_0 = (this.field_e[1 - var3Lifetime1].field_e >= 0) ? 0 : 1;
                 var5 = stackIn_28_0;

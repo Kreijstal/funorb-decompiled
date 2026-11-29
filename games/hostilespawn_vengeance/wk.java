@@ -35,17 +35,17 @@ final class wk {
           return (AccountSessionSnapshot) null;
         }
         if (lb.field_b != 2) {
-          qa.field_e = 0;
+          TileLightingAndSpriteDecoding.field_e = 0;
           KeyboardInput.field_c = 0;
         } else {
           KeyboardInput.field_c = var8.readUnsignedShort(8);
-          qa.field_e = var8.readUnsignedMedium(64);
+          TileLightingAndSpriteDecoding.field_e = var8.readUnsignedMedium(64);
         }
         stackIn_11_0 = (var8.readUnsignedByte(32270) != 1) ? 0 : 1;
         var4 = stackIn_11_0;
-        qa.field_f = var8.readString(32);
+        TileLightingAndSpriteDecoding.field_f = var8.readString(32);
         if (var4 == 0) {
-          PositionalAmbientSoundLoop.field_o = qa.field_f;
+          PositionalAmbientSoundLoop.field_o = TileLightingAndSpriteDecoding.field_f;
         } else {
           PositionalAmbientSoundLoop.field_o = var8.readString(32);
         }
@@ -65,7 +65,7 @@ final class wk {
         }
         var5 = var8.readUnsignedShort(8);
         try {
-          var9 = MenuWidget.field_ub.a(var5, 1);
+          var9 = MenuWidget.field_ub.getPhrase(var5, 1);
           DirectByteStorage.field_f = var9.d((byte) -53);
           if (!PositionalAmbientSoundLoop.field_o.equals(PositionalAmbientSoundLoop.field_r)) {
             stackIn_24_0 = var9.field_w;

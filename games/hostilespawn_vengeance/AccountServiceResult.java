@@ -90,7 +90,7 @@ final class AccountServiceResult {
         try {
           if (uj.field_l == 1 &&
             ArchiveNetworkClient.d((byte) 90)) {
-            eh.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i / 2);
+            RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i / 2);
           }
           AlphaWidgetContainer.field_F[ib.field_c].field_c = (double)(int)(Math.random() * 256.0);
           AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1.field_j);

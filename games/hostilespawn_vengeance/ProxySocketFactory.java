@@ -315,7 +315,7 @@ final class ProxySocketFactory extends SocketFactory {
                   var24Lifetime1 = param4.field_v[var23Lifetime2];
                   var25Lifetime1 = param4.field_p[var23Lifetime2];
                   var26Lifetime1 = param4.field_e[var23Lifetime2];
-                  ac.field_j[var23Lifetime2] = var9 + (var25Lifetime1 * var15 + (var24Lifetime1 * var12 + var18 * var26Lifetime1) >> 16);
+                  QuickChatPhraseArchive.field_j[var23Lifetime2] = var9 + (var25Lifetime1 * var15 + (var24Lifetime1 * var12 + var18 * var26Lifetime1) >> 16);
                   ke.field_v[var23Lifetime2] = (var16 * var25Lifetime1 + var24Lifetime1 * var13 + var26Lifetime1 * var19 >> 16) + var10;
                   PacketBuffer.field_m[var23Lifetime2] = var11 + (var26Lifetime1 * var20 + var25Lifetime1 * var17 + var14 * var24Lifetime1 >> 16);
                   var24Lifetime1 = param4.field_Q[var23Lifetime2];
@@ -370,7 +370,7 @@ final class ProxySocketFactory extends SocketFactory {
             }
             break;
           }
-          pc.a(stackIn_69_0, stackIn_69_1, param6, param4, (byte) 106);
+          RoutefindingAndMeshBuckets.bucketProjectedMeshFaces(stackIn_69_0, stackIn_69_1, param6, param4, (byte) 106);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

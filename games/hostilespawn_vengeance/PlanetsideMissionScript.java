@@ -71,14 +71,14 @@ final class PlanetsideMissionScript extends MissionScript {
         GridPoint var2 = TextHotspotBounds.field_m[0].field_j;
         if (param0 == -1) {
           TextLineMetrics.field_d = (AccountSessionSnapshot.field_a.field_d - var2.field_e) * 26 / AccountSessionSnapshot.field_a.field_d;
-          if (!(SocketArchiveNetworkClient.a(var2, (byte) -109, LabeledWidgetContainer.field_E) >= 2)) {
+          if (!(SocketArchiveNetworkClient.manhattanDistance(var2, (byte) -109, LabeledWidgetContainer.field_E) >= 2)) {
             mf.a(false, 2);
           }
           return;
         }
         field_i = (int[]) null;
         TextLineMetrics.field_d = (AccountSessionSnapshot.field_a.field_d - var2.field_e) * 26 / AccountSessionSnapshot.field_a.field_d;
-        if (!(SocketArchiveNetworkClient.a(var2, (byte) -109, LabeledWidgetContainer.field_E) >= 2)) {
+        if (!(SocketArchiveNetworkClient.manhattanDistance(var2, (byte) -109, LabeledWidgetContainer.field_E) >= 2)) {
           mf.a(false, 2);
         }
     }

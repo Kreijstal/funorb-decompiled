@@ -40,18 +40,18 @@ class AmbientSoundLoop {
                 var3 >= -96 &&
                 var2 <= 736 &&
                 576 >= var3) {
-                ArrayBlockSupport.clearInts(eh.field_a.field_D, 0, eh.field_a.field_D.length);
-                eh.field_a.bindAsRenderTarget();
+                ArrayBlockSupport.clearInts(RasterAndMixerState.field_a.field_D, 0, RasterAndMixerState.field_a.field_D.length);
+                RasterAndMixerState.field_a.bindAsRenderTarget();
                 var9.a(true, 128, (int)var6.field_c, 48, 48);
-                for (var7 = 0; eh.field_a.field_D.length > var7; var7++) {
-                  if (eh.field_a.field_D[var7] != 0) {
-                    eh.field_a.field_D[var7] = 1;
+                for (var7 = 0; RasterAndMixerState.field_a.field_D.length > var7; var7++) {
+                  if (RasterAndMixerState.field_a.field_D[var7] != 0) {
+                    RasterAndMixerState.field_a.field_D[var7] = 1;
                   }
                 }
-                eh.field_a.addOutline(1);
-                SoftwareRasterizer.blurRectangle(32, 32, 0, 0, eh.field_a.field_u, eh.field_a.field_r);
+                RasterAndMixerState.field_a.addOutline(1);
+                SoftwareRasterizer.blurRectangle(32, 32, 0, 0, RasterAndMixerState.field_a.field_u, RasterAndMixerState.field_a.field_r);
                 TormentMissionScript.field_n.setAsRasterTarget((byte) -98);
-                eh.field_a.drawWithOpacity(var2 - 12 - 48, -48 + (-12 + var3), 92);
+                RasterAndMixerState.field_a.drawWithOpacity(var2 - 12 - 48, -48 + (-12 + var3), 92);
               }
             }
           }
@@ -103,7 +103,7 @@ class AmbientSoundLoop {
 
     final void stopLoop(int param0) {
         if (null != this.field_e) {
-          eh.field_c.removeChildStream(this.field_e);
+          RasterAndMixerState.field_c.removeChildStream(this.field_e);
           this.field_e = null;
         }
         if (param0 != 18421) {
@@ -134,11 +134,11 @@ class AmbientSoundLoop {
             null != PcmOutputWorker.field_c[-1 + this.field_c]) {
             this.field_e = RawPcmStream.createForPlaybackRate(PcmOutputWorker.field_c[-1 + this.field_c], 100, this.field_d);
             this.field_e.setLoopCount(-1);
-            eh.field_c.addChildStream(this.field_e);
+            RasterAndMixerState.field_c.addChildStream(this.field_e);
           }
         } else {
           if (this.field_e != null) {
-            eh.field_c.removeChildStream(this.field_e);
+            RasterAndMixerState.field_c.removeChildStream(this.field_e);
             this.field_e = null;
           }
         }

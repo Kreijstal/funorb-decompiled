@@ -487,7 +487,7 @@ final class tg {
               }
             }
           }
-          pc.a(2);
+          RoutefindingAndMeshBuckets.updateMissionRoutefinding(2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

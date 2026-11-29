@@ -46,7 +46,7 @@ final class fg {
             for (var6 = 0; var5 > var6; var6++) {
               boolean decompiledFrameCompleted0 = true;
               if (~param3.field_k == ~param0.field_i[param1][var6] &&
-                pc.a(14088, param0.field_p[param1][var6])) {
+                RoutefindingAndMeshBuckets.matchesLocalDisplayName(14088, param0.field_p[param1][var6])) {
                 for (var7 = 0; var7 < var4_int; var7++) {
                   if (param3.field_w[var7] != param0.field_l[param1][var6 * var4_int + var7]) {
                     decompiledFrameCompleted0 = false;
@@ -119,7 +119,7 @@ final class fg {
             return stackIn_2_0;
           }
           var5 = param2.getFileIdByName(var4_int, param1, -1);
-          stackIn_4_0 = ac.a(var4_int, var5, (byte) -118, param2);
+          stackIn_4_0 = QuickChatPhraseArchive.loadFirstColorSprite(var4_int, var5, (byte) -118, param2);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

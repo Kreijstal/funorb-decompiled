@@ -246,7 +246,7 @@ final class ng extends IntrusiveNode {
               param1.field_i = 4;
               stackIn_63_0 = (0 >= ((WorldEntity) (var17)).field_I) ? 0 : 1;
               var33 = stackIn_63_0;
-              if (((WorldEntity) (var17)).a(4, -122)) {
+              if (((WorldEntity) (var17)).canTakeDamageFrom(4, -122)) {
                 if (((WorldEntity) (var17)).field_i == 8) {
                   param1.field_i = -1;
                   ((WorldEntity) (var17)).field_I = ((WorldEntity) (var17)).field_I - var32Lifetime1 * 12;

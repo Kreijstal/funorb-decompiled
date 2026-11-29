@@ -136,7 +136,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
                 return;
               }
               CrossfadingMidiPcmStream.a(0, param1 ^ 0);
-              eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, ValidationStatusIcon.field_O);
+              RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, ValidationStatusIcon.field_O);
               return;
             }
             if (var6 == 3) {
@@ -154,7 +154,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
                 return;
               }
               CrossfadingMidiPcmStream.a(0, param1 ^ 0);
-              eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, ValidationStatusIcon.field_O);
+              RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, ValidationStatusIcon.field_O);
               r.field_a = 0;
               return;
             }
@@ -226,7 +226,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               return;
             }
             CrossfadingMidiPcmStream.a(0, 1);
-            eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, ValidationStatusIcon.field_O);
+            RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, ValidationStatusIcon.field_O);
             return;
           }
           var5.field_e = 0;

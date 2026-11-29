@@ -147,7 +147,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
               }
               var10 = stackIn_43_0;
               if (var10 != null) {
-                var10.a((PendingScoreSubmission.field_l << 1) + var8Lifetime1, var1_int, eh.field_d + (ProxyAuthenticationRequiredException.field_b << 1), -PendingScoreSubmission.field_l + var9Lifetime1, 5);
+                var10.a((PendingScoreSubmission.field_l << 1) + var8Lifetime1, var1_int, RasterAndMixerState.field_d + (ProxyAuthenticationRequiredException.field_b << 1), -PendingScoreSubmission.field_l + var9Lifetime1, 5);
               }
               var1_int = var1_int + ProxyAuthenticationRequiredException.field_b;
             }
@@ -156,7 +156,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
               var1_int = var1_int + MouseWheelInput.field_d;
             } else {
               WidgetTheme.field_c.drawString(var7, var9Lifetime1, sd.field_s + var1_int, var6, -1);
-              var1_int = var1_int + (eh.field_d + ProxyAuthenticationRequiredException.field_b + cl.field_l);
+              var1_int = var1_int + (RasterAndMixerState.field_d + ProxyAuthenticationRequiredException.field_b + cl.field_l);
             }
           }
           return;

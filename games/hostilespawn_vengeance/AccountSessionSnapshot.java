@@ -354,7 +354,7 @@ final class AccountSessionSnapshot {
         this.field_k = ja.field_c;
         this.field_i = KeyboardInput.field_c;
         this.field_d = TextLineMetrics.field_c;
-        this.field_e = qa.field_e;
+        this.field_e = TileLightingAndSpriteDecoding.field_e;
         this.field_n = PlanetsideMissionScript.field_k;
     }
 

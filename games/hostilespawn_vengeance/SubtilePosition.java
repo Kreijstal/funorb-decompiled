@@ -17,7 +17,7 @@ final class SubtilePosition {
           return;
         }
         GridPoint var6 = (GridPoint) null;
-        SubtilePosition.a((byte) 120, (GridPoint) null);
+        SubtilePosition.initializeLinkedEntityGroup((byte) 120, (GridPoint) null);
         this.field_f = this.field_f + (double)(-param0) * Math.sin(param2) / 20.0;
         this.field_a = this.field_a + Math.cos(param2) * (double)(-param0) / 20.0;
     }
@@ -180,7 +180,7 @@ final class SubtilePosition {
         this.field_f = param1;
     }
 
-    final static void a(byte param0, GridPoint param1) {
+    final static void initializeLinkedEntityGroup(byte param0, GridPoint param1) {
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;

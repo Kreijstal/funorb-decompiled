@@ -297,7 +297,7 @@ final class AsyncUrlDownload implements Runnable {
                 AlphaWidgetContainer.field_F[ib.field_c - 1].field_i = 1;
                 stackIn_28_0 = (var9.field_I <= 0) ? 0 : 1;
                 var12 = stackIn_28_0;
-                if (var9.a(param1.field_i, -101)) {
+                if (var9.canTakeDamageFrom(param1.field_i, -101)) {
                   if (param1.field_i != 5) {
                     var9.field_I = var9.field_I - 16;
                   } else {
@@ -321,7 +321,7 @@ final class AsyncUrlDownload implements Runnable {
                   var10 == 20 ||
                   22 == var10 ||
                   var9.a((byte) 54)) &&
-                  var9.a(param1.field_i, -119)) {
+                  var9.canTakeDamageFrom(param1.field_i, -119)) {
                   if (param1.field_i != 5) {
                     var9.field_I = var9.field_I - 192;
                   } else {

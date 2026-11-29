@@ -148,7 +148,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                     if (1 != uj.field_l) {
                       break regionExit1;
                     }
-                    eh.field_c.playSample(TickCounterAndSoundEffects.field_a[22], (int)(20.0 * Math.random() - 10.0) + 100, EncodedNameCredentials.field_i);
+                    RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[22], (int)(20.0 * Math.random() - 10.0) + 100, EncodedNameCredentials.field_i);
                     break regionExit1;
                   case 21:
                   default:
@@ -161,12 +161,12 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                         if (((21 == var2_int)) &&
                           ((uj.field_l == 1)) &&
                           (!(!ArchiveNetworkClient.d((byte) 107)))) {
-                          eh.field_c.playSample(NetworkArchiveRequest.field_A[14], 100, EncodedNameCredentials.field_i / 3);
+                          RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[14], 100, EncodedNameCredentials.field_i / 3);
                         }
                       } else {
                         if (((uj.field_l == 1)) &&
                           (!(!ArchiveNetworkClient.d((byte) 102)))) {
-                          eh.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i);
+                          RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i);
                         }
                       }
                       break regionExit1;
@@ -177,7 +177,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                     if (!ArchiveNetworkClient.d((byte) 61)) {
                       break regionExit1;
                     }
-                    eh.field_c.playSample(NetworkArchiveRequest.field_A[17], 100 + (int)(20.0 * Math.random() - 10.0), EncodedNameCredentials.field_i / 3);
+                    RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[17], 100 + (int)(20.0 * Math.random() - 10.0), EncodedNameCredentials.field_i / 3);
                     break regionExit1;
                 }
               }

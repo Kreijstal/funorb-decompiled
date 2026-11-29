@@ -236,9 +236,9 @@ final class ViewportSizingController {
               var12 = var10.field_i;
               if (var12 == 0) {
                 pf.a(var14.field_D, false);
-                qa.field_g[var10.field_h + 1].a(true, 128, (int)var10.field_c, param1, param4);
+                TileLightingAndSpriteDecoding.field_g[var10.field_h + 1].a(true, 128, (int)var10.field_c, param1, param4);
                 var14.bindAsRenderTarget();
-                qa.field_g[1 + var10.field_h].a(true, 128, (int)var10.field_c, 32, 32);
+                TileLightingAndSpriteDecoding.field_g[1 + var10.field_h].a(true, 128, (int)var10.field_c, 32, 32);
                 TormentMissionScript.field_n.setAsRasterTarget((byte) 117);
                 for (var12 = 0; var14.field_D.length > var12; var12++) {
                   if (var14.field_D[var12] != 0) {

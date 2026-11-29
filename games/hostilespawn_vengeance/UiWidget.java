@@ -47,7 +47,7 @@ class UiWidget extends IntrusiveNode {
         if (param0 >= 36) {
           regionExit1: {
             var17 = ja.field_e[0];
-            if (qj.field_k[0]) {
+            if (EntityMovementAndScoreRequests.field_k[0]) {
               var16 = vh.field_a[0];
               var5_ref_int__ = new int[var1];
               var6 = 0;
@@ -80,7 +80,7 @@ class UiWidget extends IntrusiveNode {
           regionExit2: {
             field_k = 78;
             var15 = ja.field_e[0];
-            if (qj.field_k[0]) {
+            if (EntityMovementAndScoreRequests.field_k[0]) {
               var14 = vh.field_a[0];
               var5_ref_int__ = new int[var1];
               var6 = 0;

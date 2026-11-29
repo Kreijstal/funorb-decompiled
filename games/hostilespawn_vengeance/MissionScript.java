@@ -197,7 +197,7 @@ class MissionScript {
               for (var11 = 0; var11 < ProxySocketFactory.field_j; var11++) {
                 boolean decompiledFrameRemainder0 = true;
                 var12_ref_oj = TextHotspotBounds.field_m[var11];
-                if (var12_ref_oj.d((byte) 81)) {
+                if (var12_ref_oj.canTriggerProximityDoor((byte) 81)) {
                   var13 = -var8 + var12_ref_oj.field_j.field_e;
                   var14_int = -var9 + var12_ref_oj.field_j.field_g;
                   if (var13 <= 0) {
@@ -256,7 +256,7 @@ class MissionScript {
               var13Lifetime1 <= 1) {
               if ((param3.field_C == 0)) {
                 param3.field_C = 1;
-                eh.field_c.playSample(fg.field_b[24], 100, EncodedNameCredentials.field_i);
+                RasterAndMixerState.field_c.playSample(fg.field_b[24], 100, EncodedNameCredentials.field_i);
               }
               decompiledFrameRemainder1 = false;
             }
@@ -295,7 +295,7 @@ class MissionScript {
               }
               var14 = stackIn_78_0;
               if (var13Lifetime2 > 0) {
-                eh.field_c.playSample(var14, 100, EncodedNameCredentials.field_i * var13Lifetime2 / 128);
+                RasterAndMixerState.field_c.playSample(var14, 100, EncodedNameCredentials.field_i * var13Lifetime2 / 128);
               }
             }
           }

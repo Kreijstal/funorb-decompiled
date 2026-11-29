@@ -129,7 +129,7 @@ final class GrowableIntArray {
             24 > var13) {
             param7.field_z = 4;
             if (!MusicPatchEnvelope.field_l) {
-              if (eh.field_g > 0) {
+              if (RasterAndMixerState.field_g > 0) {
                 MouseInput.a(1, 46);
                 if (1 != uj.field_l) {
                 }

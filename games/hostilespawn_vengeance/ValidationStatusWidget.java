@@ -167,7 +167,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var46 = null;
         var13 = HostileSpawn.field_I ? 1 : 0;
         var6 = this.field_Y.getValidationStatus(-110);
-        if (wl.field_c == var6) {
+        if (MissionStatisticsAndMenuDefaults.field_c == var6) {
           var17 = mg.field_d;
           if (!var17.equals(this.field_n)) {
             this.field_n = var17;
@@ -180,7 +180,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var50 = (TextWidgetRenderer) ((Object) this.field_h);
             var9 = this.field_v + param1;
             var10 = var50.getTextOriginY(-1, (UiWidget) (this), param0) + (var50.getTextLayout((UiWidget) (this), 1).getLayoutHeight(true) >> 1);
-            if (var6 != wl.field_c &&
+            if (var6 != MissionStatisticsAndMenuDefaults.field_c &&
               m.field_n != var6) {
               if (bi.field_d == var6) {
                 var20 = cf.field_u[2];
@@ -207,14 +207,14 @@ final class ValidationStatusWidget extends RichTextWidget {
               sb.a(this.field_P, -120);
             }
             var21.drawRotatedAboutBilinear(112, 144, var21.field_u << 4, var21.field_r << 4, -this.field_V << 10, 4096);
-            eh.popRasterState(false);
+            RasterAndMixerState.popRasterState(false);
             this.field_P.drawAdditive(-(var21.field_u >> 1) + var9, var10 - var21.field_r, 256);
             return;
           }
           var51 = (TextWidgetRenderer) ((Object) this.field_h);
           var9Lifetime5 = this.field_v + param1;
           var10Lifetime5 = var51.getTextOriginY(-1, (UiWidget) (this), param0) + (var51.getTextLayout((UiWidget) (this), 1).getLayoutHeight(true) >> 1);
-          if (var6 != wl.field_c &&
+          if (var6 != MissionStatisticsAndMenuDefaults.field_c &&
             m.field_n != var6) {
             if (bi.field_d == var6) {
               var24 = cf.field_u[2];
@@ -249,7 +249,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var25.drawRotatedAboutBilinear(112, 144, var25.field_u << 4, var25.field_r << 4, -this.field_V << 10, 4096);
-          eh.popRasterState(false);
+          RasterAndMixerState.popRasterState(false);
           this.field_P.drawAdditive(-(var25.field_u >> 1) + var9Lifetime5, var10Lifetime5 - var25.field_r, 256);
           return;
         }
@@ -266,7 +266,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var52 = (TextWidgetRenderer) ((Object) this.field_h);
             var9Lifetime1 = this.field_v + param1;
             var10Lifetime1 = var52.getTextOriginY(-1, (UiWidget) (this), param0) + (var52.getTextLayout((UiWidget) (this), 1).getLayoutHeight(true) >> 1);
-            if (var6 != wl.field_c &&
+            if (var6 != MissionStatisticsAndMenuDefaults.field_c &&
               m.field_n != var6) {
               if (bi.field_d == var6) {
                 var29 = cf.field_u[2];
@@ -293,14 +293,14 @@ final class ValidationStatusWidget extends RichTextWidget {
               sb.a(this.field_P, -120);
             }
             var30.drawRotatedAboutBilinear(112, 144, var30.field_u << 4, var30.field_r << 4, -this.field_V << 10, 4096);
-            eh.popRasterState(false);
+            RasterAndMixerState.popRasterState(false);
             this.field_P.drawAdditive(-(var30.field_u >> 1) + var9Lifetime1, var10Lifetime1 - var30.field_r, 256);
             return;
           }
           var53 = (TextWidgetRenderer) ((Object) this.field_h);
           var9Lifetime1Lifetime1 = this.field_v + param1;
           var10Lifetime1Lifetime1 = var53.getTextOriginY(-1, (UiWidget) (this), param0) + (var53.getTextLayout((UiWidget) (this), 1).getLayoutHeight(true) >> 1);
-          if (var6 != wl.field_c &&
+          if (var6 != MissionStatisticsAndMenuDefaults.field_c &&
             m.field_n != var6) {
             if (bi.field_d == var6) {
               var33 = cf.field_u[2];
@@ -335,7 +335,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var34.drawRotatedAboutBilinear(112, 144, var34.field_u << 4, var34.field_r << 4, -this.field_V << 10, 4096);
-          eh.popRasterState(false);
+          RasterAndMixerState.popRasterState(false);
           this.field_P.drawAdditive(-(var34.field_u >> 1) + var9Lifetime1Lifetime1, var10Lifetime1Lifetime1 - var34.field_r, 256);
           return;
         }
@@ -355,7 +355,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var54 = (TextWidgetRenderer) ((Object) this.field_h);
           var9Lifetime2 = this.field_v + param1;
           var10Lifetime2 = var54.getTextOriginY(-1, (UiWidget) (this), param0) + (var54.getTextLayout((UiWidget) (this), 1).getLayoutHeight(true) >> 1);
-          if (var6Lifetime1 != wl.field_c &&
+          if (var6Lifetime1 != MissionStatisticsAndMenuDefaults.field_c &&
             m.field_n != var6Lifetime1) {
             if (bi.field_d == var6Lifetime1) {
               var38 = cf.field_u[2];
@@ -391,7 +391,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var39.drawRotatedAboutBilinear(112, 144, var39.field_u << 4, var39.field_r << 4, -this.field_V << 10, 4096);
-          eh.popRasterState(false);
+          RasterAndMixerState.popRasterState(false);
           this.field_P.drawAdditive(-(var39.field_u >> 1) + var9Lifetime2, var10Lifetime2 - var39.field_r, 256);
           return;
         }
@@ -405,7 +405,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var56 = (TextWidgetRenderer) ((Object) this.field_h);
           var9Lifetime3 = this.field_v + param1;
           var10Lifetime3 = var56.getTextOriginY(-1, (UiWidget) (this), param0) + (var56.getTextLayout((UiWidget) (this), 1).getLayoutHeight(true) >> 1);
-          if (var6Lifetime2 != wl.field_c &&
+          if (var6Lifetime2 != MissionStatisticsAndMenuDefaults.field_c &&
             m.field_n != var6Lifetime2) {
             if (bi.field_d == var6Lifetime2) {
               var48 = cf.field_u[2];
@@ -432,7 +432,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             sb.a(this.field_P, -120);
           }
           var49.drawRotatedAboutBilinear(112, 144, var49.field_u << 4, var49.field_r << 4, -this.field_V << 10, 4096);
-          eh.popRasterState(false);
+          RasterAndMixerState.popRasterState(false);
           this.field_P.drawAdditive(-(var49.field_u >> 1) + var9Lifetime3, var10Lifetime3 - var49.field_r, 256);
           return;
         }
@@ -440,7 +440,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var55 = (TextWidgetRenderer) ((Object) this.field_h);
         var9Lifetime4 = this.field_v + param1;
         var10Lifetime4 = var55.getTextOriginY(-1, (UiWidget) (this), param0) + (var55.getTextLayout((UiWidget) (this), 1).getLayoutHeight(true) >> 1);
-        if (var6Lifetime2 != wl.field_c &&
+        if (var6Lifetime2 != MissionStatisticsAndMenuDefaults.field_c &&
           m.field_n != var6Lifetime2) {
           if (bi.field_d == var6Lifetime2) {
             var44 = cf.field_u[2];
@@ -467,7 +467,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           sb.a(this.field_P, -120);
         }
         var45.drawRotatedAboutBilinear(112, 144, var45.field_u << 4, var45.field_r << 4, -this.field_V << 10, 4096);
-        eh.popRasterState(false);
+        RasterAndMixerState.popRasterState(false);
         this.field_P.drawAdditive(-(var45.field_u >> 1) + var9Lifetime4, var10Lifetime4 - var45.field_r, 256);
         return;
     }

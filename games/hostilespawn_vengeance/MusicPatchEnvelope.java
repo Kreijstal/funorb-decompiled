@@ -55,7 +55,7 @@ final class MusicPatchEnvelope {
           }
           ti.field_c.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          eh.popRasterState(false);
+          RasterAndMixerState.popRasterState(false);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "pl.C(" + param0 + ')');
         }
@@ -101,7 +101,7 @@ final class MusicPatchEnvelope {
             }
             param1.field_z = 0;
             param1.field_w = 5;
-            param1.e((byte) -49);
+            param1.onEntityDestroyed((byte) -49);
             if ((AccountSessionSnapshot.field_a.field_c[param2] == 4)) {
               AccountSessionSnapshot.field_a.field_c[param2] = 0;
             }

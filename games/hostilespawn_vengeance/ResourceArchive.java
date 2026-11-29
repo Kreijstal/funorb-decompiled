@@ -185,7 +185,7 @@ final class ResourceArchive {
           ki.field_e.bindAsRenderTarget();
           var2.drawOpaque(0, -NightmareMissionScript.field_C.field_A);
           ki.field_e.field_y = NightmareMissionScript.field_C.field_A;
-          eh.popRasterState(false);
+          RasterAndMixerState.popRasterState(false);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "gb.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -308,9 +308,9 @@ final class ResourceArchive {
         try {
           if (pb.field_Kb < 10) {
             var3_int = 0;
-            if (pc.field_a) {
+            if (RoutefindingAndMeshBuckets.field_a) {
               var3_int = 1;
-              pc.field_a = false;
+              RoutefindingAndMeshBuckets.field_a = false;
             }
             ki.drawStartupProgressBar(var3_int != 0, GuestPlayConfirmationForm.j(96), StartupStatusAndCursorSupport.getStartupStatusMessage(74), GameMenuController.field_A, (byte) 44);
           } else {

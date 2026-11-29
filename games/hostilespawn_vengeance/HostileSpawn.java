@@ -219,7 +219,7 @@ public final class HostileSpawn extends NetworkGameClient {
               AccountCreationResultPanel.field_zb = fg.a("", "hatching", DequeWidgetContainer.field_C, false);
               gj.a(param0 + 133, EditableTextField.field_H, 91.0f);
               this.renderFrame((byte) -51);
-              qa.field_g = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 101, "", "guns");
+              TileLightingAndSpriteDecoding.field_g = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 101, "", "guns");
               di.field_b = PendingScoreSubmission.a((byte) 33, "", DequeWidgetContainer.field_C, "gun_silhouettes");
               AccountServiceResult.field_j = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 125, "", "bullet_acid");
               sj.field_e = fg.a("", "bullet_plasma", DequeWidgetContainer.field_C, false);
@@ -362,7 +362,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[197] = var2;
           ia.field_l[103] = vg.field_d;
           ia.field_l[198] = var2;
-          ia.field_l[51] = eh.field_b;
+          ia.field_l[51] = RasterAndMixerState.field_b;
           ia.field_l[121] = fa.field_e;
           ia.field_l[206] = TypeZeroEncodedNameCredentials.field_p;
           ia.field_l[44] = NodeHashTableIterator.field_g;
@@ -411,7 +411,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[59] = PacketBuffer.field_j;
           ia.field_l[169] = AgeValidator.field_o;
           ia.field_l[117] = Bzip2State.field_C;
-          ia.field_l[80] = qa.field_g[7];
+          ia.field_l[80] = TileLightingAndSpriteDecoding.field_g[7];
           ia.field_l[85] = bl.field_c;
           ia.field_l[90] = NodeHashTableIterator.field_d;
           ia.field_l[194] = uj.field_r;
@@ -465,7 +465,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[151] = wh.field_e;
           ia.field_l[179] = DualLinkNode.field_n;
           ia.field_l[43] = r.field_b;
-          ia.field_l[49] = qj.field_l;
+          ia.field_l[49] = EntityMovementAndScoreRequests.field_l;
           ia.field_l[126] = AccountSessionSnapshot.field_c;
           ia.field_l[57] = IsaacGenerator.field_f;
           ia.field_l[181] = ni.field_d;
@@ -776,7 +776,7 @@ public final class HostileSpawn extends NetworkGameClient {
         RuntimeException decompiledCaughtException = null;
         var4 = field_I ? 1 : 0;
         try {
-          gj.a(20, ac.field_e, 56.0f);
+          gj.a(20, QuickChatPhraseArchive.field_e, 56.0f);
           this.renderFrame((byte) -80);
           nd.field_e = new SoundCache(ModalDialog.field_P, InteractiveWidget.field_F);
           var2 = new PcmResampler(22050, AudioOutput.field_g);
@@ -905,7 +905,7 @@ public final class HostileSpawn extends NetworkGameClient {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
         try {
-          gj.a(20, ac.field_e, 63.0f);
+          gj.a(20, QuickChatPhraseArchive.field_e, 63.0f);
           this.renderFrame((byte) -43);
           TickCounterAndSoundEffects.field_a[0] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bang1").decodeAllToPcm().resample(param1);
           TickCounterAndSoundEffects.field_a[1] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bang4").decodeAllToPcm().resample(param1);
@@ -1093,7 +1093,7 @@ public final class HostileSpawn extends NetworkGameClient {
           VolumeRampingMidiPcmStream.clearDeclaredStaticReferences((byte) -34);
           ki.clearStaticReferences(true);
           om.clearStaticReferences((byte) 122);
-          eh.clearStaticReferences(true);
+          RasterAndMixerState.clearStaticReferences(true);
           ib.a(121);
           tg.clearStaticReferences(param0 ^ 111);
           NetworkGameClient.clearStaticReferences((byte) -106);
@@ -1158,7 +1158,7 @@ public final class HostileSpawn extends NetworkGameClient {
           MusicPatchPcmStream.d(-1);
           AudioOutput.clearStaticReferences();
           AudioPresetFader.clearStaticReferences(false);
-          sa.clearStaticReferences((byte) -121);
+          TileLightingAndMenuResources.clearStaticReferences((byte) -121);
           PcmOutputWorker.clearStaticReferences((byte) 60);
           l.clearStaticReferences((byte) -7);
           i.clearStaticReferences(true);
@@ -1175,7 +1175,7 @@ public final class HostileSpawn extends NetworkGameClient {
           fm.a((byte) -102);
           BitmapFont.clearStaticReferences();
           MenuSelectionInput.clearStaticReferences(param0 ^ 28);
-          pc.b(1);
+          RoutefindingAndMeshBuckets.clearSharedAccountText(1);
           bb.clearStaticReferences((byte) -85);
           ModalDialogHost.clearStaticReferences(false);
           AccountCreationResultPanel.resetStaticState(true);
@@ -1206,7 +1206,7 @@ public final class HostileSpawn extends NetworkGameClient {
           VorbisFloor.clearStaticReferences();
           SynthesizerVoice.clearStaticReferences();
           aa.clearStaticReferences((byte) -104);
-          wl.clearStaticReferences(110);
+          MissionStatisticsAndMenuDefaults.clearStaticReferences(110);
           eb.b(param0 + 32);
           lc.a(param0 ^ 63);
           PositionalAmbientSoundLoop.clearStaticReferences(true);
@@ -1224,7 +1224,7 @@ public final class HostileSpawn extends NetworkGameClient {
           LockdownMissionScript.g(param0 ^ 107);
           BreachMissionScript.resetDeclaredStaticState(2);
           InfestStationMissionScript.c((byte) 98);
-          BridgeMissionScript.b(true);
+          BridgeMissionScript.clearSharedMenuResources(true);
           NightmareMissionScript.clearStaticReferences((byte) -127);
           InvasionMissionScript.clearStaticReferences(param0 + 112);
           TormentMissionScript.clearStaticReferences(43);
@@ -1238,7 +1238,7 @@ public final class HostileSpawn extends NetworkGameClient {
           pf.clearStaticReferences(true);
           wd.clearStaticReferences((byte) 69);
           StartupCanvasAndEntityShadows.clearStaticReferences(-24221);
-          qa.clearStaticReferences(true);
+          TileLightingAndSpriteDecoding.clearStaticReferences(true);
           StartupAudioAndSamplePlayback.clearStaticReferences(117);
           lb.clearStaticReferences(-16182);
           DualLinkNodeHashTable.clearStaticReferences((byte) -122);
@@ -1267,7 +1267,7 @@ public final class HostileSpawn extends NetworkGameClient {
           hh.clearStaticReferences(-1);
           hj.clearStaticReferences(-97);
           ik.clearStaticReferences((byte) -63);
-          ac.resetStaticState((byte) 44);
+          QuickChatPhraseArchive.resetStaticState((byte) 44);
           WeightedObjectCache.clearStaticReferences((byte) 16);
           AccountCreationProgress.clearStaticReferences((byte) -120);
           rc.clearStaticReferences(param0 + 8253);
@@ -1281,7 +1281,7 @@ public final class HostileSpawn extends NetworkGameClient {
           DisplayMode.clearStaticReferences(param0 - 15701);
           ea.clearStaticReferences(0);
           WhirlpoolHasher.clearStaticReferences(2107940192);
-          MidiNoteMask.a((byte) -52);
+          MidiNoteMask.clearSharedMissionReferences((byte) -52);
           MusicPatch.c(118);
           MusicPatchEnvelope.clearStaticReferences(true);
           j.clearStaticReferences((byte) -120);
@@ -1328,7 +1328,7 @@ public final class HostileSpawn extends NetworkGameClient {
           PendingScoreSubmission.resetStaticState(0);
           HighscorePlayerNameEntry.clearStaticReferences(24074);
           vb.clearStaticReferences(17469);
-          qj.clearStaticReferences(-13206);
+          EntityMovementAndScoreRequests.clearStaticReferences(-13206);
           gj.clearStaticReferences((byte) -104);
           PendingIntegerArrayRequest.clearStaticReferences(-1);
           hm.clearStaticReferences(5);
@@ -1679,7 +1679,7 @@ public final class HostileSpawn extends NetworkGameClient {
             if (var2_intLifetime1 == 0 ||
               var2_intLifetime1 == 1) {
               FullscreenStatusDialog.b(2, -107);
-              qj.a((byte) -21, 3);
+              EntityMovementAndScoreRequests.resendPendingHighscoreRequests((byte) -21, 3);
               vh.a((byte) 113, 4);
               SubtilePosition.resendAchievementAndScoreQueries(-22248, 5);
               PendingScoreSubmission.resendQueuedServerRequests(6, 65535);
@@ -1982,7 +1982,7 @@ public final class HostileSpawn extends NetworkGameClient {
           if (param0 >= -113) {
             discarded$1 = this.loadBaseSoundEffects(-36);
           }
-          var2 = (AchievementNotification) (ac.field_i.beginForward(-54));
+          var2 = (AchievementNotification) (QuickChatPhraseArchive.field_i.beginForward(-54));
           if (null != var2) {
             var4 = this.field_D;
             if (80 <= var4) {
@@ -2073,7 +2073,7 @@ public final class HostileSpawn extends NetworkGameClient {
                   }
                 }
                 ContentTransitionDialog.b(105, var3);
-                SoundCache.a(false);
+                SoundCache.drawGameplayFrame(false);
               }
             }
           }
@@ -2244,12 +2244,12 @@ public final class HostileSpawn extends NetworkGameClient {
           if (param0 != 76) {
             field_K = (int[]) null;
           }
-          if (null != ac.field_i.beginForward(-103)) {
+          if (null != QuickChatPhraseArchive.field_i.beginForward(-103)) {
             fieldTemp$0 = this.field_D + 1;
             this.field_D = this.field_D + 1;
             if (fieldTemp$0 == 335) {
               this.field_D = 0;
-              ac.field_i.removeFirst(18120);
+              QuickChatPhraseArchive.field_i.removeFirst(18120);
             }
           }
           LoginCredentials.field_c = LoginCredentials.field_c + 10;
@@ -2295,7 +2295,7 @@ public final class HostileSpawn extends NetworkGameClient {
         RuntimeException decompiledCaughtException = null;
         try {
           this.initializeFramework(9, false, 11, 23, 0, false, 13, 10);
-          eh.field_c = new PcmStreamMixer();
+          RasterAndMixerState.field_c = new PcmStreamMixer();
           var2 = new MidiPcmStream();
           var2.setChannelProgram(param0 + 4325, 128, 9);
           var3 = new VolumeRampingMidiPcmStream();
@@ -2307,7 +2307,7 @@ public final class HostileSpawn extends NetworkGameClient {
           if (param0 != -4323) {
             this.configureInterfaceThemeAndCursor(-15);
           }
-          CrossfadingMidiPcmStream.field_v = new ReverbPcmStream(eh.field_c);
+          CrossfadingMidiPcmStream.field_v = new ReverbPcmStream(RasterAndMixerState.field_c);
           CrossfadingMidiPcmStream.field_v.setInputGain(0.5f);
           CrossfadingMidiPcmStream.field_v.setFeedbackGain(0.699999988079071f);
           CrossfadingMidiPcmStream.field_v.setDampingTimeMicros(30.0f);
@@ -2424,9 +2424,9 @@ public final class HostileSpawn extends NetworkGameClient {
           ng.field_v = fg.a("", "Scenery_15", DequeWidgetContainer.field_C, false);
           GameMenuController.field_q = fg.a("", "Scenery_16", DequeWidgetContainer.field_C, false);
           ByteArrayPoolSupport.field_b = fg.a("", "Scenery_17", DequeWidgetContainer.field_C, false);
-          qj.field_l = fg.a("", "Scenery_18", DequeWidgetContainer.field_C, false);
+          EntityMovementAndScoreRequests.field_l = fg.a("", "Scenery_18", DequeWidgetContainer.field_C, false);
           DebouncedFieldValidator.field_j = fg.a("", "Scenery_19", DequeWidgetContainer.field_C, false);
-          eh.field_b = fg.a("", "Scenery_20", DequeWidgetContainer.field_C, false);
+          RasterAndMixerState.field_b = fg.a("", "Scenery_20", DequeWidgetContainer.field_C, false);
           lc.field_a = fg.a("", "computer_console1_e_tga", DequeWidgetContainer.field_C, false);
           bi.field_b = fg.a("", "computer_console1_n_tga", DequeWidgetContainer.field_C, false);
           cl.field_j = fg.a("", "computer_console1_s_tga", DequeWidgetContainer.field_C, false);
@@ -2525,7 +2525,7 @@ public final class HostileSpawn extends NetworkGameClient {
           TextLayout.field_a = MouseInput.a("", 118, "door_twiddles_planet_h", DequeWidgetContainer.field_C);
           r.field_c = MouseInput.a("", 125, "door_twiddles_planet_v", DequeWidgetContainer.field_C);
           th.field_Hb = PendingScoreSubmission.a((byte) 33, "", DequeWidgetContainer.field_C, "doors_station");
-          qa.field_c = MouseInput.a("", param0 - 13003, "door_twiddles_station_h", DequeWidgetContainer.field_C);
+          TileLightingAndSpriteDecoding.field_c = MouseInput.a("", param0 - 13003, "door_twiddles_station_h", DequeWidgetContainer.field_C);
           IsaacGenerator.field_d = MouseInput.a("", -86, "door_twiddles_station_v", DequeWidgetContainer.field_C);
           PendingIntegerArrayRequest.field_k = fg.a("", "Scenery_82", DequeWidgetContainer.field_C, false);
           MouseInput.field_g = fg.a("", "Scenery_83", DequeWidgetContainer.field_C, false);

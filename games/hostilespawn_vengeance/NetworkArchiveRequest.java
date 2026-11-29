@@ -85,7 +85,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           String var2 = (String) null;
           NetworkArchiveRequest.openHttpUrlOnWindows(-49, (String) null);
         }
-        return -hg.field_f + pc.field_d;
+        return -hg.field_f + RoutefindingAndMeshBuckets.field_d;
     }
 
     final int getProgressPercent(int param0) {

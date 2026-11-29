@@ -383,7 +383,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void drawAnimatedScenery(int param0, int param1) {
         int var2_int = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -514,7 +514,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     public SocketArchiveNetworkClient() {
     }
 
-    final static int a(GridPoint param0, byte param1, GridPoint param2) {
+    final static int manhattanDistance(GridPoint param0, byte param1, GridPoint param2) {
         RuntimeException var3 = null;
         int stackIn_5_0 = 0;
         int stackIn_8_1 = 0;
@@ -527,7 +527,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= -69) {
-            SocketArchiveNetworkClient.a(-70, -116);
+            SocketArchiveNetworkClient.drawAnimatedScenery(-70, -116);
           }
           if (param0.field_g >= param2.field_g) {
             stackIn_5_0 = param0.field_g - param2.field_g;

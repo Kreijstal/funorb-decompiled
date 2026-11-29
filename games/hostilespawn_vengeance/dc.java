@@ -61,7 +61,7 @@ final class dc {
         SoftwareRasterizer.clearRaster();
         uc.b(-45);
         if (var5 >= 256) {
-          eh.popRasterState(false);
+          RasterAndMixerState.popRasterState(false);
           if (150 > StartupAudioAndSamplePlayback.field_e) {
             il.field_f.drawHalfSize(var3, var4);
           } else {
@@ -96,7 +96,7 @@ final class dc {
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_e, SoftwareRasterizer.field_k, 0, -var5 + 256);
-        eh.popRasterState(false);
+        RasterAndMixerState.popRasterState(false);
         if (150 <= StartupAudioAndSamplePlayback.field_e) {
           NightmareMissionScript.field_C.drawWithOpacity(var3 + 15, 10 + var4, var5);
           var6Lifetime1 = StartupAudioAndSamplePlayback.field_e - 125;
