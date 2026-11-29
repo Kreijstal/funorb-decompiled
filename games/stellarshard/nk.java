@@ -12,20 +12,20 @@ final class nk {
     int field_f;
 
     final static WidgetThemeAndTooltipStyle a(int param0) {
-        if (ue.field_e == null) {
-          ue.field_e = new WidgetThemeAndTooltipStyle();
-          ue.field_e.initializeDefaultWidgetTheme(1, WidgetStyleProperties.field_V);
-          ue.field_e.field_c = 0;
-          ue.field_e.field_p = 2763306;
-          ue.field_e.field_i = 7697781;
-          ue.field_e.field_o = 5;
-          ue.field_e.field_e = 4;
-          ue.field_e.field_q = 14;
-          ue.field_e.field_l = 6;
-          ue.field_e.field_g = RankingRowSorter.field_c;
+        if (GamePacketState.field_e == null) {
+          GamePacketState.field_e = new WidgetThemeAndTooltipStyle();
+          GamePacketState.field_e.initializeDefaultWidgetTheme(1, WidgetStyleProperties.field_V);
+          GamePacketState.field_e.field_c = 0;
+          GamePacketState.field_e.field_p = 2763306;
+          GamePacketState.field_e.field_i = 7697781;
+          GamePacketState.field_e.field_o = 5;
+          GamePacketState.field_e.field_e = 4;
+          GamePacketState.field_e.field_q = 14;
+          GamePacketState.field_e.field_l = 6;
+          GamePacketState.field_e.field_g = RankingRowSorter.field_c;
         }
         int var1 = -61 % ((param0 - 39) / 41);
-        return ue.field_e;
+        return GamePacketState.field_e;
     }
 
     public static void clearStaticReferences(byte param0) {

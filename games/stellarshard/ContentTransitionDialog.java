@@ -52,7 +52,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
 
     final void finishResize(int param0) {
         if (this.field_X != null) {
-          if (this.field_X != cj.field_b) {
+          if (this.field_X != Base37DisplayNameDecoder.field_b) {
             this.setCenteredSize(12 + this.field_Y.field_p, (byte) -68, 12 + (this.field_Z + this.field_Y.field_t));
             this.installContent(9, this.field_Y);
           }
@@ -81,7 +81,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return;
         }
         this.field_U = 0;
-        this.field_X = cj.field_b;
+        this.field_X = Base37DisplayNameDecoder.field_b;
         if (param0 == -21) {
           this.installContent(-94, this.field_Y);
           this.field_Q.field_A = 0;
@@ -114,7 +114,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             }
             if (param0 == 10) {
               var3_int = 0;
-              Quaternion.a(false);
+              Quaternion.showDisplayNameSelection(false);
             }
             if (var3_int != 0) {
               if (SpriteState.field_r) {
@@ -148,7 +148,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             return super.advanceDialogAnimation(true);
           }
           if (AchievementRecorder.field_d != this.field_X) {
-            if (cj.field_b != this.field_X) {
+            if (Base37DisplayNameDecoder.field_b != this.field_X) {
               return super.advanceDialogAnimation(true);
             }
             fieldTemp$0 = this.field_U + 1;
@@ -178,7 +178,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return super.advanceDialogAnimation(true);
         }
         if (AchievementRecorder.field_d != this.field_X) {
-          if (cj.field_b != this.field_X) {
+          if (Base37DisplayNameDecoder.field_b != this.field_X) {
             return super.advanceDialogAnimation(true);
           }
           fieldTemp$2 = this.field_U + 1;

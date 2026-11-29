@@ -39,7 +39,7 @@ final class QuickChatPhrase extends DualLinkNode {
         }
         int var8 = ArchiveLoadingProgress.field_k.get(12);
         int var9 = ArchiveLoadingProgress.field_k.get(13);
-        return rl.field_c[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + ng.field_a[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
+        return ClientProtocolSupport.field_c[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + ng.field_a[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
     final static boolean isAsciiLetterOrDigit(char param0, boolean param1) {

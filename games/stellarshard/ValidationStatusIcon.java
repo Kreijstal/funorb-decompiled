@@ -136,7 +136,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         Object var1 = null;
         Throwable decompiledCaughtException = null;
         Object var1_ref = null;
-        var1_ref = sf.field_c;
+        var1_ref = AccountDialogState.field_c;
         synchronized (var1_ref) {
           ArchiveNetworkClient.field_n = MenuRowController.field_g;
           if (param0 != 256) {
@@ -147,7 +147,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           KeyHandler.field_a = ArchiveGroupLoadingStatus.field_e;
           NineSliceFrame.field_a = DelegatingCanvas.field_a;
           DelegatingCanvas.field_a = false;
-          gh.field_c = tg.field_b;
+          ClientInputTiming.field_c = tg.field_b;
           FullscreenNoticeType.field_b = oc.field_b;
           oc.field_e = ContentTransitionDialog.field_R;
           tg.field_b = 0;

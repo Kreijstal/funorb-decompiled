@@ -30,7 +30,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           if (var5 == null) {
             return false;
           }
-          mb.a(0, var5);
+          IndexedSpriteSheetDecoder.decodeIndexedSpriteSheet(0, var5);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

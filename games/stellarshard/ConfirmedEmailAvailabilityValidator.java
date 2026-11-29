@@ -76,9 +76,9 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final static void a(int param0, byte param1) {
-        cj.field_a = 400 * param0 / 150;
-        cj.field_c = 100 * param0 / 150;
-        cj.field_d = (param0 << 16) / 150;
+        Base37DisplayNameDecoder.field_a = 400 * param0 / 150;
+        Base37DisplayNameDecoder.field_c = 100 * param0 / 150;
+        Base37DisplayNameDecoder.field_d = (param0 << 16) / 150;
         if (param1 != 63) {
           field_n = (li) null;
         }

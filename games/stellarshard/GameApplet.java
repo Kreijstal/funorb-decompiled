@@ -420,7 +420,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var3 < var2.length()) {
-                      stackIn_64_0 = bh.isAsciiDigit(-1, var2.charAt(var3));
+                      stackIn_64_0 = LoginMethodPreference.isAsciiDigit(-1, var2.charAt(var3));
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -490,7 +490,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                k.recordMaximumHeapMegabytes(3);
+                StartupFrameResources.recordMaximumHeapMegabytes(3);
                 this.recreateGameCanvas(31178);
                 RichTextLayout.field_h = OverlayUiTheme.createComponentRasterBuffer((java.awt.Component) ((Object) MenuSelectionState.field_j), false, TextFieldValidator.field_j, AccountDialogInput.field_d);
                 this.initializeClient(true);

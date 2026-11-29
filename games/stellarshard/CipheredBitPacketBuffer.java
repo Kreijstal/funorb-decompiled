@@ -87,7 +87,7 @@ final class CipheredBitPacketBuffer extends PacketBuffer {
           if (param3 >= -94) {
             CipheredBitPacketBuffer.findFreeScorePopupSlot(109);
           }
-          rl.writeHybridEncryptedPayload(-13791, param1, param0, param4, param2.payload, param2.position, 0);
+          ClientProtocolSupport.writeHybridEncryptedPayload(-13791, param1, param0, param4, param2.payload, param2.position, 0);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ha.J(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

@@ -33,14 +33,14 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         try {
           if (0 != param0) {
             if (param0 == 1) {
-              sf.a("privacy.ws", param1 + 14);
+              AccountDialogState.queueAccountPageAction("privacy.ws", param1 + 14);
             } else {
               if (param0 == 2) {
-                sf.a("conduct.ws", 12);
+                AccountDialogState.queueAccountPageAction("conduct.ws", 12);
               }
             }
           } else {
-            sf.a("terms.ws", param1 ^ -14);
+            AccountDialogState.queueAccountPageAction("terms.ws", param1 ^ -14);
           }
           if (param1 == -2) {
             return;

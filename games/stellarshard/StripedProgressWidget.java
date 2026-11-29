@@ -70,7 +70,7 @@ final class StripedProgressWidget extends UiWidget {
         int var6 = param2 + this.field_k;
         this.drawStripeTexture(var5, (byte) 46, var6, this.field_C[0]);
         if (this.field_K < 65536) {
-          IntrusiveNode.a(20, this.field_p + var5, var6, var6 + this.field_t, (this.field_K * this.field_p >> 16) + var5);
+          IntrusiveNode.pushIntersectedRasterClip(20, this.field_p + var5, var6, var6 + this.field_t, (this.field_K * this.field_p >> 16) + var5);
           this.drawStripeTexture(var5, (byte) 46, var6, this.field_C[1]);
           DefaultTextWidgetRenderer.b((byte) -58);
         }
@@ -192,7 +192,7 @@ final class StripedProgressWidget extends UiWidget {
             this.field_C = (Sprite[]) null;
           }
           var5_int = param0 + this.field_p;
-          IntrusiveNode.a(42, var5_int - this.field_P.field_v, param2, this.field_t + param2, this.field_P.field_v + param0);
+          IntrusiveNode.pushIntersectedRasterClip(42, var5_int - this.field_P.field_v, param2, this.field_t + param2, this.field_P.field_v + param0);
           for (var6 = -this.field_z + param0; var6 < var5_int; var6 = var6 + param3.field_v) {
             param3.draw(var6, param2);
           }

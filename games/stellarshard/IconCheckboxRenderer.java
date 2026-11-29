@@ -141,7 +141,7 @@ final class IconCheckboxRenderer implements WidgetRenderer {
           if (var45.field_g != null &&
             var45.field_N > 1) {
             var61 = var45.field_g;
-            k.a(var61, 0, tg.field_a, false, 0);
+            StartupFrameResources.groupBucketedFacesByPriority(var61, 0, tg.field_a, false, 0);
           } else {
             IntHashTable.compactFaceDepthBuckets((byte) 124);
           }
@@ -151,7 +151,7 @@ final class IconCheckboxRenderer implements WidgetRenderer {
           var8 = var41;
           var65 = new int[param6.field_D];
           var64 = WidgetThemeAndTooltipStyle.field_f;
-          var63 = le.field_m;
+          var63 = PendingByteArrayRequest.field_m;
           var62 = fl.field_d;
           for (var13 = 0; param6.field_D > var13; var13++) {
             var14 = param7 * var62[var13] + (var63[var13] * param1 + var64[var13] * param3) >> 8;

@@ -20,18 +20,18 @@ final class ClientClock {
         long var1Lifetime1;
         if (param0 == -98) {
           var1 = System.currentTimeMillis();
-          if (!(bh.field_c <= var1)) {
-            IntrusiveNode.field_a = IntrusiveNode.field_a + (bh.field_c - var1);
+          if (!(LoginMethodPreference.field_c <= var1)) {
+            IntrusiveNode.field_a = IntrusiveNode.field_a + (LoginMethodPreference.field_c - var1);
           }
-          bh.field_c = var1;
+          LoginMethodPreference.field_c = var1;
           return IntrusiveNode.field_a + var1;
         }
         ClientClock.clearStaticReferences(-100);
         var1Lifetime1 = System.currentTimeMillis();
-        if (!(bh.field_c <= var1Lifetime1)) {
-          IntrusiveNode.field_a = IntrusiveNode.field_a + (bh.field_c - var1Lifetime1);
+        if (!(LoginMethodPreference.field_c <= var1Lifetime1)) {
+          IntrusiveNode.field_a = IntrusiveNode.field_a + (LoginMethodPreference.field_c - var1Lifetime1);
         }
-        bh.field_c = var1Lifetime1;
+        LoginMethodPreference.field_c = var1Lifetime1;
         return IntrusiveNode.field_a + var1Lifetime1;
     }
 

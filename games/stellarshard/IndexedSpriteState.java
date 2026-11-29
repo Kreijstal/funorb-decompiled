@@ -19,7 +19,7 @@ abstract class IndexedSpriteState {
 
     abstract void drawAlpha(int param0, int param1, int param2);
 
-    final static void b(int param0) {
+    final static void sendReadyReflectionCheckReplies(int param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         CipheredBitPacketBuffer var1 = null;
@@ -48,16 +48,16 @@ abstract class IndexedSpriteState {
         }
     }
 
-    final static ResourceArchive a(int param0, int param1, int param2, boolean param3, boolean param4) {
+    final static ResourceArchive createStartupResourceArchive(int param0, int param1, int param2, boolean param3, boolean param4) {
         if (param1 != 2) {
           field_c = (String) null;
         }
         return IsaacRandom.a(param0, 255, param2, param3, false, param4);
     }
 
-    public static void a(int param0) {
+    public static void clearEntityAndLoginReferences(int param0) {
         if (param0 != 1) {
-          IndexedSpriteState.a(-28, -120, 48, false, false);
+          IndexedSpriteState.createStartupResourceArchive(-28, -120, 48, false, false);
         }
         field_l = null;
         field_g = null;
@@ -178,7 +178,7 @@ abstract class IndexedSpriteState {
 
     abstract void draw(int param0, int param1);
 
-    final static void a(GameEntity param0, boolean param1) {
+    final static void collectPowerup(GameEntity param0, boolean param1) {
         int var4 = 0;
         RuntimeException stackIn_64_0 = null;
         StringBuilder stackIn_64_1 = null;
@@ -209,11 +209,11 @@ abstract class IndexedSpriteState {
           }
           if (param0.field_c == 8) {
             PendingHighscoreSubmission.field_r = false;
-            if (gh.field_b >= 5 &&
+            if (ClientInputTiming.field_b >= 5 &&
               StripedProgressWidget.field_H != 3) {
-              gh.field_b = gh.field_b + 1;
+              ClientInputTiming.field_b = ClientInputTiming.field_b + 1;
             } else {
-              gh.field_b = 5;
+              ClientInputTiming.field_b = 5;
             }
             StripedProgressWidget.field_H = 1;
             stellarshard.field_U[10] = stellarshard.field_U[10] + 1;
@@ -247,7 +247,7 @@ abstract class IndexedSpriteState {
             return;
           }
           if (param0.field_c == 10) {
-            gh.field_b = 500;
+            ClientInputTiming.field_b = 500;
             PendingHighscoreSubmission.field_r = false;
             StripedProgressWidget.field_H = 2;
             stellarshard.field_U[11] = stellarshard.field_U[11] + 1;
@@ -257,14 +257,14 @@ abstract class IndexedSpriteState {
           }
           if (11 == param0.field_c) {
             PendingHighscoreSubmission.field_r = false;
-            gh.field_b = 1500;
+            ClientInputTiming.field_b = 1500;
             StripedProgressWidget.field_H = 3;
             if (MouseWheelInput.field_e) {
               TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[29], 100, 2 * SessionInputState.field_h);
             }
           }
           if (12 == param0.field_c) {
-            gh.field_b = 500;
+            ClientInputTiming.field_b = 500;
             PendingHighscoreSubmission.field_r = false;
             StripedProgressWidget.field_H = 4;
             stellarshard.field_U[13] = stellarshard.field_U[13] + 1;
@@ -285,7 +285,7 @@ abstract class IndexedSpriteState {
           if (param0.field_c == 16) {
             EmailDomainLabelValidator.field_a = 0;
             AccountServiceResult.field_h = AccountServiceResult.field_h + 1;
-            gf.field_c = 0;
+            AppletPageLauncher.field_c = 0;
             if (AccountServiceResult.field_h == 20 &&
               SessionInputState.isSessionFlagSet(-12663, 0)) {
               AchievementRecorder.recordAchievementEarned(242, 13, 1);

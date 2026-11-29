@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gh {
+final class ClientInputTiming {
     static int field_b;
     static String field_a;
     static PendingRankingTableRequest field_d;
     static int field_c;
 
-    final static int a(boolean param0) {
+    final static int getTicksSincePointerInput(boolean param0) {
         if (!param0) {
           return 109;
         }
         return GameApplet.field_e;
     }
 
-    final static boolean b(byte param0) {
+    final static boolean hasStartupLogoFinished(byte param0) {
         if (param0 < 31) {
           return true;
         }
@@ -25,7 +25,7 @@ final class gh {
         field_d = null;
         field_a = null;
         if (param0 < 87) {
-          gh.clearStaticReferences((byte) 2);
+          ClientInputTiming.clearStaticReferences((byte) 2);
         }
     }
 

@@ -41,7 +41,7 @@ final class BufferedSocket implements Runnable {
         DualLinkDequeIterator.field_c = (BitmapFont) ((Object) HighscoreResponseHandler.loadBitmapFontByName("arezzo14bold", "commonui", param1, param2, (byte) 63));
         Sprite var17 = new Sprite(param0.getFileByName("button.gif", "", (byte) -12), (java.awt.Component) ((Object) MenuSelectionState.field_j));
         DiskArchiveRequest.a("dropdown", param2, (byte) -89, "commonui");
-        IndexedSprite[] var5 = bf.a("screen_options", (byte) 37, "commonui", param2);
+        IndexedSprite[] var5 = IndexedSpriteSheetLoader.loadNamedIndexedSpriteFrames("screen_options", (byte) 37, "commonui", param2);
         StripedProgressWidget.field_F = new IndexedSprite[4];
         LoginCredentialKind.field_c = new IndexedSprite[4];
         DualLinkHashTable.field_c = new IndexedSprite[4];
@@ -61,7 +61,7 @@ final class BufferedSocket implements Runnable {
           var14 = var6[var9];
           IndexedSprite[] var10 = var14;
           for (var11_int = 0; var14.length > var11_int; var11_int++) {
-            var14[var11_int] = gf.a((byte) 125, var5[var9], var19[var11_int]);
+            var14[var11_int] = AppletPageLauncher.copyIndexedSpriteWithPalette((byte) 125, var5[var9], var19[var11_int]);
           }
         }
         if (param3 >= -103) {
@@ -289,9 +289,9 @@ final class BufferedSocket implements Runnable {
             if (var4_ref_fa != null &&
               var2_long > var4_ref_fa.field_m) {
               var4_ref_fa.unlink(20);
-              ue.field_b = var4_ref_fa.field_l.length;
+              GamePacketState.field_b = var4_ref_fa.field_l.length;
               EditableTextField.field_N.position = 0;
-              for (var5_int = 0; ue.field_b > var5_int; var5_int++) {
+              for (var5_int = 0; GamePacketState.field_b > var5_int; var5_int++) {
                 EditableTextField.field_N.payload[var5_int] = var4_ref_fa.field_l[var5_int];
               }
               StrongObjectCacheEntry.field_E = t.field_e;
@@ -312,7 +312,7 @@ final class BufferedSocket implements Runnable {
               }
               PendingRankingTableRequest.field_k = EditableTextField.field_N.readCipheredByte((byte) -9);
               EditableTextField.field_N.position = 0;
-              ue.field_b = param1[PendingRankingTableRequest.field_k];
+              GamePacketState.field_b = param1[PendingRankingTableRequest.field_k];
             }
             if (!ValidationStatusWidget.e((byte) 118)) {
               return false;
@@ -332,8 +332,8 @@ final class BufferedSocket implements Runnable {
                 var4 = 0;
               }
             }
-            var5 = new DelayedInboundPacket(var2_long + (long)var4, PendingRankingTableRequest.field_k, new byte[ue.field_b]);
-            for (var6 = 0; ue.field_b > var6; var6++) {
+            var5 = new DelayedInboundPacket(var2_long + (long)var4, PendingRankingTableRequest.field_k, new byte[GamePacketState.field_b]);
+            for (var6 = 0; GamePacketState.field_b > var6; var6++) {
               var5.field_l[var6] = EditableTextField.field_N.payload[var6];
             }
             TextLineMetrics.field_e.addLast(-41, var5);

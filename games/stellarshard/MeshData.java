@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MeshData extends tf {
+final class MeshData extends ResourceDataSupport {
     short[] field_k;
     byte[] field_q;
     nk[] field_s;

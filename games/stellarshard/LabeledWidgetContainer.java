@@ -15,7 +15,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     final static void d(boolean param0) {
         SavedRasterState var1 = null;
         if (!param0) {
-          var1 = (SavedRasterState) (mb.field_b.removeLast((byte) -111));
+          var1 = (SavedRasterState) (IndexedSpriteSheetDecoder.field_b.removeLast((byte) -111));
           if (var1 == null) {
             var1 = new SavedRasterState();
           }

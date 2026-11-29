@@ -58,7 +58,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           }
           var10 = var18.getLineIndexForTextOffset(111, var8);
           var11 = var18.getLineIndexForTextOffset(62, var9);
-          IntrusiveNode.a(23, param4 + (param0.field_w + param0.field_p), param2 + param0.field_k, param0.field_t + param0.field_k + param2, param0.field_w + param4);
+          IntrusiveNode.pushIntersectedRasterClip(23, param4 + (param0.field_w + param0.field_p), param2 + param0.field_k, param0.field_t + param0.field_k + param2, param0.field_w + param4);
           for (var12 = var10; var11 >= var12; var12++) {
             var13 = var17.field_a[var12];
             if (var10 != var12) {
@@ -131,7 +131,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               stackIn_5_3 = var13.field_a[1 + var7].field_b;
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
-            IntrusiveNode.a(61, param4 - (-param3.field_w - param3.field_p), param3.field_k + param2, param2 - (-param3.field_k - param3.field_t), param3.field_w + param4);
+            IntrusiveNode.pushIntersectedRasterClip(61, param4 - (-param3.field_w - param3.field_p), param3.field_k + param2, param2 - (-param3.field_k - param3.field_t), param3.field_w + param4);
             StartupLogoMesh.field_i.drawWidgetLine(this.field_n, var11, 10066329, var10, var10, var12);
             DefaultTextWidgetRenderer.b((byte) -58);
           }
@@ -316,7 +316,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         var13 = stellarshard.field_B;
         try {
           boolean decompiledFrameRemainder0 = true;
-          IntrusiveNode.a(83, param3 + (param6.field_w + param6.field_p), param2 + param6.field_k, param6.field_k + param2 + param6.field_t, param6.field_w + param3);
+          IntrusiveNode.pushIntersectedRasterClip(83, param3 + (param6.field_w + param6.field_p), param2 + param6.field_k, param6.field_k + param2 + param6.field_t, param6.field_w + param3);
           var9_int = this.getTextAreaWidth(param0 - 27246, param6);
           var10 = this.getTextAreaHeight((byte) -89, param6);
           if (!this.field_b) {
@@ -730,7 +730,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           SoftwareRasterizer.setRasterBuffer(var1_ref.field_p, var1_ref.field_q, var1_ref.field_r);
           SoftwareRasterizer.setClip(var1_ref.field_t, var1_ref.field_u, var1_ref.field_n, var1_ref.field_l);
           var1_ref.field_p = null;
-          mb.field_b.addLast(param0 - 61, var1_ref);
+          IndexedSpriteSheetDecoder.field_b.addLast(param0 - 61, var1_ref);
           return;
         }
         var1_refLifetime1 = (SavedRasterState) (HuffmanTextDecoder.field_g.removeLast((byte) -111));
@@ -740,7 +740,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         SoftwareRasterizer.setRasterBuffer(var1_refLifetime1.field_p, var1_refLifetime1.field_q, var1_refLifetime1.field_r);
         SoftwareRasterizer.setClip(var1_refLifetime1.field_t, var1_refLifetime1.field_u, var1_refLifetime1.field_n, var1_refLifetime1.field_l);
         var1_refLifetime1.field_p = null;
-        mb.field_b.addLast(param0 - 61, var1_refLifetime1);
+        IndexedSpriteSheetDecoder.field_b.addLast(param0 - 61, var1_refLifetime1);
     }
 
     private final void drawTextWithDefaultStyle(UiWidget param0, int param1, int param2, int param3) {

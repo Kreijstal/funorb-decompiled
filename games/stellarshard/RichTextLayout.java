@@ -393,7 +393,7 @@ final class RichTextLayout extends TextLayout {
         var0 = var15;
         while (var15 <= 10) {
             var1 = 8 * (-1 + var15);
-            field_j[var15] = ue.bitwiseXor(ue.bitwiseXor(ue.bitwiseXor(ue.bitwiseXor(ue.bitwiseXor(ue.bitwiseXor(stellarshard.bitwiseAnd(field_l[2][var1 + 2], 280375465082880L), ue.bitwiseXor(stellarshard.bitwiseAnd(-72057594037927936L, field_l[0][var1]), stellarshard.bitwiseAnd(71776119061217280L, field_l[1][1 + var1]))), stellarshard.bitwiseAnd(field_l[3][var1 + 3], 1095216660480L)), stellarshard.bitwiseAnd(4278190080L, field_l[4][var1 + 4])), stellarshard.bitwiseAnd(16711680L, field_l[5][5 + var1])), stellarshard.bitwiseAnd(field_l[6][6 + var1], 65280L)), stellarshard.bitwiseAnd(field_l[7][7 + var1], 255L));
+            field_j[var15] = GamePacketState.bitwiseXor(GamePacketState.bitwiseXor(GamePacketState.bitwiseXor(GamePacketState.bitwiseXor(GamePacketState.bitwiseXor(GamePacketState.bitwiseXor(stellarshard.bitwiseAnd(field_l[2][var1 + 2], 280375465082880L), GamePacketState.bitwiseXor(stellarshard.bitwiseAnd(-72057594037927936L, field_l[0][var1]), stellarshard.bitwiseAnd(71776119061217280L, field_l[1][1 + var1]))), stellarshard.bitwiseAnd(field_l[3][var1 + 3], 1095216660480L)), stellarshard.bitwiseAnd(4278190080L, field_l[4][var1 + 4])), stellarshard.bitwiseAnd(16711680L, field_l[5][5 + var1])), stellarshard.bitwiseAnd(field_l[6][6 + var1], 65280L)), stellarshard.bitwiseAnd(field_l[7][7 + var1], 255L));
             var15++;
         }
         field_p = "No highscores";

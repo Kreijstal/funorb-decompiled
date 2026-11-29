@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wd {
+final class AccountCreationActions {
     static int field_a;
     static int[] field_e;
     static boolean field_c;
     static int field_b;
     static int field_d;
 
-    final static boolean a(int param0, boolean param1, int param2, String param3, String param4, String param5, AccountRegistrationPanel param6) {
+    final static boolean beginAccountCreation(int param0, boolean param1, int param2, String param3, String param4, String param5, AccountRegistrationPanel param6) {
         RuntimeException var7 = null;
         AccountCreationResultPanel var8 = null;
         RuntimeException stackIn_15_0 = null;
@@ -74,13 +74,13 @@ final class wd {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearAccountCreationSupportReferences(byte param0) {
         if (param0 > 75) {
           field_e = null;
           return;
         }
         AccountRegistrationPanel var2 = (AccountRegistrationPanel) null;
-        wd.a(70, true, -68, (String) null, (String) null, (String) null, (AccountRegistrationPanel) null);
+        AccountCreationActions.beginAccountCreation(70, true, -68, (String) null, (String) null, (String) null, (AccountRegistrationPanel) null);
         field_e = null;
     }
 

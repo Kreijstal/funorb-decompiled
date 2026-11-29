@@ -99,7 +99,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         this.field_E = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(RankingRowSorter.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, WidgetStyleProperties.field_V.field_N, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(l.field_d, var1, (WidgetEventListener) null);
-        this.field_H = new InteractiveWidget(sf.field_e, (WidgetEventListener) null);
+        this.field_H = new InteractiveWidget(AccountDialogState.field_e, (WidgetEventListener) null);
         this.field_G = new InteractiveWidget(CheckboxRenderer.field_l, (WidgetEventListener) null);
         this.field_E.field_x = IndexedSpriteLoader.field_d;
         this.field_E.setFieldValidator((byte) -2, new AccountNameAvailabilityValidator(this.field_E));
@@ -284,7 +284,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         if (!this.canSubmitDisplayName((byte) 34)) {
           return;
         }
-        IntrusiveNode.a(this.field_E.field_m, 97);
+        IntrusiveNode.setLoginTextAndRequestAction(this.field_E.field_m, 97);
         int var2 = 72 / ((59 - param0) / 49);
     }
 

@@ -17,17 +17,17 @@ final class PendingRankingListRequest extends IntrusiveNode {
     final static void showAccountCreationForm(byte param0) {
         if (param0 == 91) {
           LoginPanel.field_B = new AccountRegistrationPanel();
-          sf.field_f.replaceContent(LoginPanel.field_B, 23143);
+          AccountDialogState.field_f.replaceContent(LoginPanel.field_B, 23143);
           return;
         }
         PendingRankingListRequest.resetGameTabSelection(true, -47);
         LoginPanel.field_B = new AccountRegistrationPanel();
-        sf.field_f.replaceContent(LoginPanel.field_B, 23143);
+        AccountDialogState.field_f.replaceContent(LoginPanel.field_B, 23143);
     }
 
     final static void resetGameTabSelection(boolean param0, int param1) {
         GzipDecompressor.field_b = 0;
-        CipheredBitPacketBuffer.field_w = cj.field_c;
+        CipheredBitPacketBuffer.field_w = Base37DisplayNameDecoder.field_c;
         ObjectCacheEntry.field_v = 0;
         nk.field_c = 0;
         ValidationStatusWidget.field_L = new MenuSelectionState(2);

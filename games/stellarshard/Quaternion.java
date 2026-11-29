@@ -7,19 +7,19 @@ final class Quaternion {
     double y;
     double w;
 
-    final static void a(boolean param0) {
+    final static void showDisplayNameSelection(boolean param0) {
         if (ModalDialogHost.field_G != null) {
           ModalDialogHost.field_G.closeDialog(3);
           RichTextLayout.field_e = new DisplayNameSelectionPanel();
           if (!param0) {
-            sf.field_f.replaceContent(RichTextLayout.field_e, 23143);
+            AccountDialogState.field_f.replaceContent(RichTextLayout.field_e, 23143);
             return;
           }
           return;
         }
         RichTextLayout.field_e = new DisplayNameSelectionPanel();
         if (!param0) {
-          sf.field_f.replaceContent(RichTextLayout.field_e, 23143);
+          AccountDialogState.field_f.replaceContent(RichTextLayout.field_e, 23143);
           return;
         }
     }
@@ -87,7 +87,7 @@ final class Quaternion {
         this.x = param0 * var10Lifetime1;
     }
 
-    final void a(Quaternion param0, int param1) {
+    final void multiplyBy(Quaternion param0, int param1) {
         double var3_double = 0.0;
         double var5 = 0.0;
         double var7 = 0.0;
@@ -100,13 +100,13 @@ final class Quaternion {
           this.x = var5;
           this.z = var7;
           int var9 = 23 % ((-63 - param1) / 61);
-          this.a((byte) -75);
+          this.normalize((byte) -75);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "pi.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    private final void a(byte param0) {
+    private final void normalize(byte param0) {
         double var2 = 0.0;
         double var2Lifetime1;
         if (param0 >= -10) {
@@ -153,7 +153,7 @@ final class Quaternion {
         this.w = 1.0;
     }
 
-    final static String a(String param0, ResourceArchive param1, String param2, int param3) {
+    final static String formatArchiveLoadingStatus(String param0, ResourceArchive param1, String param2, int param3) {
         RuntimeException var4 = null;
         String var5 = null;
         String stackIn_2_0 = null;
@@ -173,7 +173,7 @@ final class Quaternion {
           }
           if (param3 != 1) {
             var5 = (String) null;
-            Quaternion.a((String) null, (ResourceArchive) null, (String) null, 1);
+            Quaternion.formatArchiveLoadingStatus((String) null, (ResourceArchive) null, (String) null, 1);
           }
           stackIn_6_0 = param0 + " - " + param1.getArchiveLoadPercent((byte) 1) + "%";
           return stackIn_6_0;

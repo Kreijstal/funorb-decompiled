@@ -44,7 +44,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
               var6 = GameEntity.measureSelectedFontTextWidthWithIntGuard(-103, stellarshard.field_L[var3_int], true);
               var4 = var4 + Base37LoginCredentials.field_f;
               var7 = DualLinkDequeIterator.field_b - (var6 >> 1);
-              if (SavedRasterState.containsPointInRectangle(param0, var7 - le.field_k, var4, (byte) -86, IsaacRandom.field_a + (Base37LoginCredentials.field_h << 1), param1, var6 + (le.field_k << 1))) {
+              if (SavedRasterState.containsPointInRectangle(param0, var7 - PendingByteArrayRequest.field_k, var4, (byte) -86, IsaacRandom.field_a + (Base37LoginCredentials.field_h << 1), param1, var6 + (PendingByteArrayRequest.field_k << 1))) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
@@ -72,7 +72,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
               WeightedObjectCache.isSupportedCp1252KeyCharacter((char) var2_int, (byte) -79)) {
               var3 = 127 & 1 + l.field_h;
               if (var3 != FullscreenNoticeType.field_a) {
-                sf.field_d[l.field_h] = -1;
+                AccountDialogState.field_d[l.field_h] = -1;
                 GameApplet.field_i[l.field_h] = (char)var2_int;
                 l.field_h = var3;
               }
@@ -110,14 +110,14 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
               var2_int >= 0) {
               ob.field_c[GuestPlayConfirmationForm.field_H] = var2_int;
               GuestPlayConfirmationForm.field_H = GuestPlayConfirmationForm.field_H + 1 & 127;
-              if (GuestPlayConfirmationForm.field_H == vd.field_e) {
+              if (GuestPlayConfirmationForm.field_H == ChatHistory.field_e) {
                 GuestPlayConfirmationForm.field_H = -1;
               }
             }
             if (var2_int >= 0) {
               var3 = 1 + l.field_h & 127;
               if (var3 != FullscreenNoticeType.field_a) {
-                sf.field_d[l.field_h] = var2_int;
+                AccountDialogState.field_d[l.field_h] = var2_int;
                 GameApplet.field_i[l.field_h] = (char)0;
                 l.field_h = var3;
               }
@@ -166,7 +166,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
               var2_int >= 0) {
               ob.field_c[GuestPlayConfirmationForm.field_H] = ~var2_int;
               GuestPlayConfirmationForm.field_H = GuestPlayConfirmationForm.field_H + 1 & 127;
-              if (vd.field_e == GuestPlayConfirmationForm.field_H) {
+              if (ChatHistory.field_e == GuestPlayConfirmationForm.field_H) {
                 GuestPlayConfirmationForm.field_H = -1;
               }
             }

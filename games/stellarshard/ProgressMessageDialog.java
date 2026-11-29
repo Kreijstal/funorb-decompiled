@@ -75,7 +75,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return;
           }
           if (param1 == 3) {
-            var6.addActionButton(-31805, 7, gh.field_a);
+            var6.addActionButton(-31805, 7, ClientInputTiming.field_a);
           } else {
             if (param1 == 4) {
               var6.addActionButton(param2 ^ -31858, 8, ra.field_a);
@@ -193,7 +193,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             this.field_eb = true;
           }
           if (!this.field_fb) {
-            gf.a(EmailLoginCredentials.getActiveApplet((byte) -6), "tochangedisplayname.ws", 16729);
+            AppletPageLauncher.openAppletRelativePage(EmailLoginCredentials.getActiveApplet((byte) -6), "tochangedisplayname.ws", 16729);
             return;
           }
           MeshDepthBuckets.setPendingAccountDialogAction(3, (byte) -72);

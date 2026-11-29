@@ -84,7 +84,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
             }
           } else {
-            var4 = mb.field_a;
+            var4 = IndexedSpriteSheetDecoder.field_a;
           }
           var5 = new DialogMessagePane((ProgressMessageDialog) (this), DualLinkDequeIterator.field_c, var4);
           if (!param0.success) {
@@ -99,7 +99,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var5.addListenerButton((WidgetEventListener) (this), StatefulSpriteWidgetRenderer.field_q, (byte) 118);
             }
             if (param0.statusCode == 3) {
-              var5.addActionButton(-31805, 7, gh.field_a);
+              var5.addActionButton(-31805, 7, ClientInputTiming.field_a);
             } else {
               if (6 == param0.statusCode) {
                 var5.addActionButton(-31805, 9, DisplayMode.field_d);

@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ue {
+final class GamePacketState {
     static int field_a;
     static IntrusiveDeque field_c;
     static int field_b;
@@ -22,7 +22,7 @@ final class ue {
         return param0 ^ param1;
     }
 
-    final static void a(byte param0) {
+    final static void handleDisplayNameUpdate(byte param0) {
         CharSequence var3 = null;
         if (param0 <= -119) {
           ArchiveProvider.field_b = EditableTextField.field_N.readString((byte) 95);
@@ -36,7 +36,7 @@ final class ue {
         wb.field_b = Base37LoginCredentials.normalizeAccountName(var2, false);
     }
 
-    final static void a(byte param0, int param1) {
+    final static void flushGamePackets(byte param0, int param1) {
         try {
           IOException iOException = null;
           int var2 = 0;

@@ -204,7 +204,7 @@ final class AsyncUrlDownload implements Runnable {
               IntrusiveDeque.c(-2290);
               return;
             }
-            var5 = -var10.position + ue.field_b;
+            var5 = -var10.position + GamePacketState.field_b;
             var12 = var4.field_s;
             var11 = var12;
             var6 = var11;
@@ -236,7 +236,7 @@ final class AsyncUrlDownload implements Runnable {
               decompiledFrameRemainder0 = false;
             }
             else {
-              GameEntity.reportClientError(-115, "LR1: " + bh.b((byte) -96), (Throwable) null);
+              GameEntity.reportClientError(-115, "LR1: " + LoginMethodPreference.formatInboundPacketDebug((byte) -96), (Throwable) null);
               IntrusiveDeque.c(-2290);
             }
           }

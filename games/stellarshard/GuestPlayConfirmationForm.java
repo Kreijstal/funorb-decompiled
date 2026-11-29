@@ -92,7 +92,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           }
           var2 = ValidatedTextField.field_W.beginForward(-79);
           while (var2 != null) {
-            bf.a(param0, (byte) -106);
+            IndexedSpriteSheetLoader.writeAchievementProgressQuery(param0, (byte) -106);
             var2 = ValidatedTextField.field_W.nextForward((byte) -124);
           }
           return;

@@ -43,7 +43,7 @@ final class LoginCredentialsFactory {
             if (var6_int >= 0) {
               stackIn_6_0 = var6_int + 2;
               for (var5 = stackIn_6_0; var3_int > var5; var5++) {
-                if (bh.isAsciiDigit(param1 - 1, param0.charAt(var5))) {
+                if (LoginMethodPreference.isAsciiDigit(param1 - 1, param0.charAt(var5))) {
                   continue;
                 }
                 break;
@@ -76,7 +76,7 @@ final class LoginCredentialsFactory {
               return stackIn_27_0;
             }
             for (var5Lifetime1 = 2 + var8Lifetime1; var5Lifetime1 < var3_int; var5Lifetime1++) {
-              if (bh.isAsciiDigit(-1, param0.charAt(var5Lifetime1))) {
+              if (LoginMethodPreference.isAsciiDigit(-1, param0.charAt(var5Lifetime1))) {
                 continue;
               }
               break;
@@ -209,15 +209,15 @@ final class LoginCredentialsFactory {
         IntrusiveNode var2 = null;
         int var3 = 0;
         String var4 = null;
-        le var5 = null;
+        PendingByteArrayRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = stellarshard.field_B;
         try {
-          var5 = (le) (RadialSelectorWidget.field_G.beginForward(-126));
+          var5 = (PendingByteArrayRequest) (RadialSelectorWidget.field_G.beginForward(-126));
           while (var5 != null) {
             Base37LoginCredentials.writeByteArrayRequestPacket(var5, (byte) -30, param1);
-            var5 = (le) (RadialSelectorWidget.field_G.nextForward((byte) -32));
+            var5 = (PendingByteArrayRequest) (RadialSelectorWidget.field_G.nextForward((byte) -32));
           }
           var2 = IntrusiveNode.field_b.beginForward(-109);
           while (var2 != null) {

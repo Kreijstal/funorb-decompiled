@@ -44,7 +44,7 @@ final class PcmResampler {
           if (FullscreenNoticeType.field_a == MembershipPreviewState.field_c) {
             return false;
           }
-          SectorCacheStore.field_f = sf.field_d[FullscreenNoticeType.field_a];
+          SectorCacheStore.field_f = AccountDialogState.field_d[FullscreenNoticeType.field_a];
           AccountRequestState.field_b = GameApplet.field_i[FullscreenNoticeType.field_a];
           FullscreenNoticeType.field_a = 127 & FullscreenNoticeType.field_a + 1;
           stackIn_7_0 = true;

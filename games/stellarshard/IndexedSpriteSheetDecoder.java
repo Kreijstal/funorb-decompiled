@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mb {
+final class IndexedSpriteSheetDecoder {
     static String field_c;
     static IntrusiveDeque field_b;
     static String field_a;
 
-    final static void a(int param0, byte[] param1) {
+    final static void decodeIndexedSpriteSheet(int param0, byte[] param1) {
         byte dupTemp$0 = 0;
         byte dupTemp$1 = 0;
         int stackIn_22_0 = 0;
@@ -59,7 +59,7 @@ final class mb {
           RasterBuffer.field_c = new int[DualLinkHashTable.field_b];
           var17.position = param1.length + (-7 - DualLinkHashTable.field_b * 8);
           StripedProgressWidget.field_G = var17.readUnsignedShort((byte) 86);
-          wd.field_b = var17.readUnsignedShort((byte) 39);
+          AccountCreationActions.field_b = var17.readUnsignedShort((byte) 39);
           var3 = 1 + (var17.readUnsignedByte(4) & 255);
           for (var4 = 0; DualLinkHashTable.field_b > var4; var4++) {
             ArchiveGroupLoadingStatus.field_c[var4] = var16.readUnsignedShort((byte) 30);
@@ -165,7 +165,7 @@ final class mb {
         }
     }
 
-    final static boolean a(String param0, byte param1, String param2) {
+    final static boolean containsNameOrReverseWithoutUnderscores(String param0, byte param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;

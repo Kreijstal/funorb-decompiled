@@ -9,10 +9,10 @@ final class ra {
         Object var1_ref = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
-        if (null != sf.field_c) {
-          var1_ref = sf.field_c;
+        if (null != AccountDialogState.field_c) {
+          var1_ref = AccountDialogState.field_c;
           synchronized (var1_ref) {
-            sf.field_c = null;
+            AccountDialogState.field_c = null;
           }
         }
         var1 = 36 / ((68 - param0) / 48);

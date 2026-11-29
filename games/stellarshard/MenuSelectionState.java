@@ -22,12 +22,12 @@ final class MenuSelectionState {
         }
         this.field_b = 0;
         this.field_c = 0;
-        if (0 != gh.field_c) {
+        if (0 != ClientInputTiming.field_c) {
           this.field_g = true;
-          this.field_d = gh.field_c;
+          this.field_d = ClientInputTiming.field_c;
           this.field_f = param1;
-          this.field_a = bf.field_b;
-          this.field_c = gh.field_c;
+          this.field_a = IndexedSpriteSheetLoader.field_b;
+          this.field_c = ClientInputTiming.field_c;
         }
         if (this.field_d != 0 &&
           ArchiveNetworkClient.field_n != 0) {
@@ -36,7 +36,7 @@ final class MenuSelectionState {
           }
           this.field_a = this.field_a - 1;
         }
-        if (0 == gh.field_c &&
+        if (0 == ClientInputTiming.field_c &&
           ArchiveNetworkClient.field_n == 0) {
           this.field_d = 0;
         }

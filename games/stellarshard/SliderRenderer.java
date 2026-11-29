@@ -174,7 +174,7 @@ final class SliderRenderer implements WidgetRenderer {
                 DualLinkDeque.appendRankingWorkspaceRow((byte) 78, NetworkGameClient.field_w, SpriteButtonRenderer.field_t, NanoFrameTimer.field_h, FrameTimer.field_b, var6_intLifetime1);
               }
             }
-            BoundedRandomAccessFile.a(var5, (byte) 47);
+            BoundedRandomAccessFile.sortAndLimitRankingRows(var5, (byte) 47);
             var6 = new String[2][var5];
             var20 = new int[2][4 * var5];
             var8 = BufferedSocket.field_b;

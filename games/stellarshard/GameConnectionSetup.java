@@ -88,11 +88,11 @@ final class GameConnectionSetup {
           try {
             EditableTextField.field_N = new CipheredBitPacketBuffer(param9);
             StandardContentDialog.field_fb = new CipheredBitPacketBuffer(param0);
-            il.field_v = param4;
+            PasswordFieldRenderer.field_v = param4;
             ProxyAuthenticationRequiredException.field_b = param7;
             t.field_f = param12;
             TextLineMetrics.field_f = param13;
-            ue.field_d = param10;
+            GamePacketState.field_d = param10;
             LoginCredentialsFactory.field_d = param3;
             SliderRenderer.field_j = param2;
             QuickChatPhrase.field_z = param8;
@@ -101,12 +101,12 @@ final class GameConnectionSetup {
             if (param6 <= 72) {
               GameConnectionSetup.isAccountCreationActive((byte) 88);
             }
-            wd.field_a = param1;
-            if (il.field_v.field_e == null) {
+            AccountCreationActions.field_a = param1;
+            if (PasswordFieldRenderer.field_v.field_e == null) {
               return;
             }
             try {
-              TooltipState.field_a = new BufferedRandomAccessFile(il.field_v.field_e, 64, 0);
+              TooltipState.field_a = new BufferedRandomAccessFile(PasswordFieldRenderer.field_v.field_e, 64, 0);
               return;
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

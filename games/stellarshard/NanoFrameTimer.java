@@ -38,13 +38,13 @@ final class NanoFrameTimer extends FrameTimer {
         return var6 / (long)this.field_i;
     }
 
-    public static void d(int param0) {
+    public static void clearFrameTimerSupportReferences(int param0) {
         field_k = null;
         field_f = null;
         field_e = null;
         if (param0 != 23805) {
           CharSequence var2 = (CharSequence) null;
-          NanoFrameTimer.a(true, 103, (CharSequence) null);
+          NanoFrameTimer.validateAccountName(true, 103, (CharSequence) null);
         }
     }
 
@@ -73,13 +73,13 @@ final class NanoFrameTimer extends FrameTimer {
         return var4;
     }
 
-    final static int a(byte param0, int param1) {
+    final static int packSpriteBlueGreenNibbles(byte param0, int param1) {
         if (param1 == 16711935) {
           return 0;
         }
         if (param0 != -61) {
           String var3 = (String) null;
-          NanoFrameTimer.a((String) null, (String) null, false);
+          NanoFrameTimer.showLoginWithEnteredCredentials((String) null, (String) null, false);
         }
         return (15 & param1 >> 4) + ((param1 & 61440) >> 8);
     }
@@ -88,7 +88,7 @@ final class NanoFrameTimer extends FrameTimer {
         this.field_n = this.field_n + this.sampleElapsedNanos((byte) 51);
         if (param0 != 30393) {
           String var3 = (String) null;
-          NanoFrameTimer.a((String) null, (String) null, true);
+          NanoFrameTimer.showLoginWithEnteredCredentials((String) null, (String) null, true);
         }
         if (this.field_g > this.field_n) {
           return (-this.field_n + this.field_g) / 1000000L;
@@ -104,7 +104,7 @@ final class NanoFrameTimer extends FrameTimer {
         int var2 = -109 / ((-36 - param0) / 63);
     }
 
-    final static String a(boolean param0, int param1, CharSequence param2) {
+    final static String validateAccountName(boolean param0, int param1, CharSequence param2) {
         int var4 = 0;
         String var3 = null;
         int var5 = 0;
@@ -148,7 +148,7 @@ final class NanoFrameTimer extends FrameTimer {
         }
     }
 
-    final static void a(String param0, String param1, boolean param2) {
+    final static void showLoginWithEnteredCredentials(String param0, String param1, boolean param2) {
         try {
           AccountNameValidationResult.showLoginDialogWithCredentials(12, param0, false, param1);
           if (!param2) {

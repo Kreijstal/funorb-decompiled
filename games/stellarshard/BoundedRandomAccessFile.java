@@ -19,7 +19,7 @@ final class BoundedRandomAccessFile {
         this.field_a = param0;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void sortAndLimitRankingRows(int param0, byte param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -59,7 +59,7 @@ final class BoundedRandomAccessFile {
             this.field_a = this.field_a + (long)var5_int;
           }
           if (param3 != 1) {
-            BoundedRandomAccessFile.a(-29, -80);
+            BoundedRandomAccessFile.setStartupMeshInstanceOffset(-29, -80);
           }
           stackIn_5_0 = var5_int;
           return stackIn_5_0;
@@ -101,7 +101,7 @@ final class BoundedRandomAccessFile {
           }
           this.field_d.write(param0, param2, param3);
           if (param1) {
-            BoundedRandomAccessFile.b((byte) -71);
+            BoundedRandomAccessFile.getSessionMenuHeight((byte) -71);
           }
           this.field_a = this.field_a + (long)param3;
         } catch (RuntimeException runtimeException) {
@@ -109,21 +109,21 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static int b(byte param0) {
+    final static int getSessionMenuHeight(byte param0) {
         int var1 = -119 % ((11 - param0) / 34);
         return fl.field_a;
     }
 
-    public static void a(byte param0) {
+    public static void clearRankingAndRenderReferences(byte param0) {
         field_c = null;
         field_e = null;
         field_f = null;
         if (param0 != 37) {
-          BoundedRandomAccessFile.a(-99, 9);
+          BoundedRandomAccessFile.setStartupMeshInstanceOffset(-99, 9);
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setStartupMeshInstanceOffset(int param0, int param1) {
         int var2;
         int var3;
         int var4;
@@ -195,7 +195,7 @@ final class BoundedRandomAccessFile {
 
     final long length(int param0) throws IOException {
         if (param0 != -106) {
-          BoundedRandomAccessFile.a(50, 0);
+          BoundedRandomAccessFile.setStartupMeshInstanceOffset(50, 0);
         }
         return this.field_d.length();
     }

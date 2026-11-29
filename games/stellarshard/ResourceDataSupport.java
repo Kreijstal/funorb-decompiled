@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class tf {
+abstract class ResourceDataSupport {
     static String field_c;
     static IntrusiveDeque field_a;
     static li field_b;
 
-    final static void a(int param0) {
+    final static void drawSessionMenuFrameAndOptions(int param0) {
         int var1 = AccountFlowDefaults.getSessionMenuWidth((byte) 125);
-        int var2 = BoundedRandomAccessFile.b((byte) 98);
+        int var2 = BoundedRandomAccessFile.getSessionMenuHeight((byte) 98);
         if (param0 == 0) {
           HighscoreResponseHandler.field_a.drawFrame(true, var1 + (PacketBuffer.field_q << 1), var2 + (DirectByteStorage.field_h << 1), RichTextWidget.field_F - DirectByteStorage.field_h, -PacketBuffer.field_q + QuickChatPhrase.field_r);
           PendingProgressSubmission.drawSessionMenuOptions(true);
           return;
         }
-        tf.clearStaticReferences(-92);
+        ResourceDataSupport.clearStaticReferences(-92);
         HighscoreResponseHandler.field_a.drawFrame(true, var1 + (PacketBuffer.field_q << 1), var2 + (DirectByteStorage.field_h << 1), RichTextWidget.field_F - DirectByteStorage.field_h, -PacketBuffer.field_q + QuickChatPhrase.field_r);
         PendingProgressSubmission.drawSessionMenuOptions(true);
     }
@@ -42,7 +42,7 @@ abstract class tf {
             return null;
           }
           if (param0 != 2) {
-            tf.clearStaticReferences(-31);
+            ResourceDataSupport.clearStaticReferences(-31);
           }
           if (!(param2 instanceof byte[])) {
             if (!(param2 instanceof ByteStorage)) {
@@ -73,7 +73,7 @@ abstract class tf {
         }
     }
 
-    final static void a(int param0, int param1, Sprite[] param2, int param3, int param4) {
+    final static void drawHorizontalSpriteStrip(int param0, int param1, Sprite[] param2, int param3, int param4) {
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;

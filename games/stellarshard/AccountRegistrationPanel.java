@@ -117,7 +117,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           if (param2 <= 30) {
             AccountRegistrationPanel.l(116);
           }
-          sf.field_f.replaceContent(PendingProgressQuery.field_r, 23143);
+          AccountDialogState.field_f.replaceContent(PendingProgressQuery.field_r, 23143);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "mj.RA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -245,17 +245,17 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
             AccountRegistrationPanel.l(-50);
           }
           if (param0 == 0) {
-            sf.a("terms.ws", 12);
+            AccountDialogState.queueAccountPageAction("terms.ws", 12);
             return;
           }
           if (param0 == 1) {
-            sf.a("privacy.ws", param1 + 14);
+            AccountDialogState.queueAccountPageAction("privacy.ws", param1 + 14);
             return;
           }
           if (param0 != 2) {
             return;
           }
-          sf.a("conduct.ws", 12);
+          AccountDialogState.queueAccountPageAction("conduct.ws", 12);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -428,7 +428,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_H.field_u = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_C.field_u = (WidgetRenderer) ((Object) new vg(10000536));
         this.field_D.field_u = (WidgetRenderer) ((Object) new IconCheckboxRenderer());
-        il dupTemp$1 = new il(10000536);
+        PasswordFieldRenderer dupTemp$1 = new PasswordFieldRenderer(10000536);
         this.field_B.field_u = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_G.field_u = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = LoginCredentialsFactory.substituteIndexedPlaceholders(PendingRankingTableRequest.field_v, 0, new String[]{this.getLinkOpenMarkup(120), this.getLinkCloseMarkup((byte) 100)});
@@ -438,7 +438,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         var3 = var3 + this.addLabeledField(-31909, LoginHandshakeStage.field_b, this.field_G, var3, 170);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, this.field_B, var3, (byte) -113, PendingRankingRequest.field_l, PendingRankingListRequest.field_l) + 5);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, this.field_N, var3, (byte) -113, nk.field_h, WidgetStyleProperties.field_I));
-        var3 = var3 + this.addLabeledFieldWithValidationIcon(-17073, var3, this.field_C, vd.field_c, 170);
+        var3 = var3 + this.addLabeledFieldWithValidationIcon(-17073, var3, this.field_C, ChatHistory.field_c, 170);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_p - 90, 25, this.field_D, true, this.field_p - 120, 5, RankingRowSorter.field_c, 11579568, PendingHighscoreSubmission.field_o);
         this.addChild(4, var4);
         var3 = var3 + var4.field_t;
@@ -525,11 +525,11 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         } catch (NumberFormatException numberFormatException) {
         }
         if (param0 == 5255) {
-          return wd.a(var2, this.field_D.field_z, 5, this.field_H.field_m, this.field_G.field_m, this.field_N.field_m, this);
+          return AccountCreationActions.beginAccountCreation(var2, this.field_D.field_z, 5, this.field_H.field_m, this.field_G.field_m, this.field_N.field_m, this);
         }
         UiWidget var4 = (UiWidget) null;
         this.updatePointer(-3, false, -41, (UiWidget) null);
-        return wd.a(var2, this.field_D.field_z, 5, this.field_H.field_m, this.field_G.field_m, this.field_N.field_m, this);
+        return AccountCreationActions.beginAccountCreation(var2, this.field_D.field_z, 5, this.field_H.field_m, this.field_G.field_m, this.field_N.field_m, this);
     }
 
     private final boolean isFieldReadyForRegistration(int param0, FieldValidatorProvider param1) {
@@ -555,7 +555,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           if (var4 == HighscoreResponseHandler.field_c) {
             return false;
           }
-          if (var4 != sf.field_a) {
+          if (var4 != AccountDialogState.field_a) {
             return true;
           }
           return false;

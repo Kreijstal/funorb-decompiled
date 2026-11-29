@@ -144,11 +144,11 @@ final class MusicTrackDefinition {
         }
     }
 
-    final static bh[] getLoginMethodPreferences(int param0) {
+    final static LoginMethodPreference[] getLoginMethodPreferences(int param0) {
         if (param0 != -1) {
-          return (bh[]) null;
+          return (LoginMethodPreference[]) null;
         }
-        return new bh[]{AgeValidator.field_k, ArchiveGroupLoadingStatus.field_d, SavedRasterState.field_m};
+        return new LoginMethodPreference[]{AgeValidator.field_k, ArchiveGroupLoadingStatus.field_d, SavedRasterState.field_m};
     }
 
     MusicTrackDefinition(PacketBuffer param0, SoundCache param1) {

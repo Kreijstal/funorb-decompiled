@@ -37,7 +37,7 @@ class vg extends DefaultTextWidgetRenderer {
           for (var4_int = 0; var1 > var4_int; var4_int++) {
             var3[var4_int] = ObjectCacheEntry.field_w[DirectByteStorage.bitwiseAnd(255, (int) var2[var4_int])];
           }
-          var4 = new Sprite(StripedProgressWidget.field_G, wd.field_b, ArchiveGroupLoadingStatus.field_c[0], RasterBuffer.field_c[0], ArchiveLoadStep.field_b[0], ClientClock.field_d[0], var3);
+          var4 = new Sprite(StripedProgressWidget.field_G, AccountCreationActions.field_b, ArchiveGroupLoadingStatus.field_c[0], RasterBuffer.field_c[0], ArchiveLoadStep.field_b[0], ClientClock.field_d[0], var3);
           ResizableModalDialog.f((byte) -73);
           return var4;
         }

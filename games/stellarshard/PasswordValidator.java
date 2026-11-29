@@ -142,7 +142,7 @@ final class PasswordValidator extends TextFieldValidator {
 
     final static li[] e(byte param0) {
         if (param0 == 33) {
-          return new li[]{LoginCredentialKind.field_a, RankingRowSorter.field_d, il.field_u, WidgetContainer.field_z, WidgetContainer.field_A, AccountFlowDefaults.field_c, CheckboxRenderer.field_m, FullscreenFocusCanvas.field_b, IconCheckboxRenderer.field_a, ConfirmedEmailAvailabilityValidator.field_n, ModalDialog.field_C, DualLinkDequeIterator.field_f, MouseHandler.field_c, tf.field_b};
+          return new li[]{LoginCredentialKind.field_a, RankingRowSorter.field_d, PasswordFieldRenderer.field_u, WidgetContainer.field_z, WidgetContainer.field_A, AccountFlowDefaults.field_c, CheckboxRenderer.field_m, FullscreenFocusCanvas.field_b, IconCheckboxRenderer.field_a, ConfirmedEmailAvailabilityValidator.field_n, ModalDialog.field_C, DualLinkDequeIterator.field_f, MouseHandler.field_c, ResourceDataSupport.field_b};
         }
         return (li[]) null;
     }
@@ -231,7 +231,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_17_0;
           }
           if (0 >= var4.length()) {
-            stackIn_20_0 = k.field_e;
+            stackIn_20_0 = StartupFrameResources.field_e;
             return stackIn_20_0;
           }
           if (NetworkGameClient.containsTextOrReverse(var6, -85, var4)) {
@@ -242,7 +242,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_27_0 = AccountNameAvailabilityValidator.field_l;
             return stackIn_27_0;
           }
-          if (!mb.a(var6, (byte) 118, var4)) {
+          if (!IndexedSpriteSheetDecoder.containsNameOrReverseWithoutUnderscores(var6, (byte) 118, var4)) {
             stackIn_32_0 = wi.field_b;
             return stackIn_32_0;
           }

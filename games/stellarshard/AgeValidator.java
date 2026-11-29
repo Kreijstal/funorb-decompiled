@@ -3,7 +3,7 @@
  */
 final class AgeValidator extends TextFieldValidator {
     static String field_n;
-    static bh field_k;
+    static LoginMethodPreference field_k;
     static int field_o;
     static String field_l;
     static volatile long field_m;
@@ -95,7 +95,7 @@ final class AgeValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (param0 <= 10) {
-            field_k = (bh) null;
+            field_k = (LoginMethodPreference) null;
           }
           var5 = (CharSequence) ((Object) param1);
           var3_int = ResourceArchive.parseDecimalInt(var5, (byte) 125);
@@ -190,7 +190,7 @@ final class AgeValidator extends TextFieldValidator {
 
     static {
         field_n = "End Game";
-        field_k = new bh("email");
+        field_k = new LoginMethodPreference("email");
         field_m = 0L;
         field_l = "Members";
     }

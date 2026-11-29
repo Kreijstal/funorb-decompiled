@@ -118,7 +118,7 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
           field_q = (String) null;
         }
         MembershipScreenshotPreview.field_b = 0;
-        k.field_b = null;
+        StartupFrameResources.field_b = null;
         DraggableWidgetContainer.field_A = null;
         var2 = TextLinkRenderer.field_b;
         TextLinkRenderer.field_b = l.field_b;
@@ -234,7 +234,7 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
           if (param4 != 4549) {
             StatefulSpriteWidgetRenderer.getAccountLoginIdentifier(22);
           }
-          IntrusiveNode.a(126, param3.field_p + (param1 + param3.field_w), param3.field_k + param2, param2 + param3.field_k + param3.field_t, param1 + param3.field_w);
+          IntrusiveNode.pushIntersectedRasterClip(126, param3.field_p + (param1 + param3.field_w), param3.field_k + param2, param2 + param3.field_k + param3.field_t, param1 + param3.field_w);
           if (var10 != null) {
             param0 = param0 & var10.field_E;
           }

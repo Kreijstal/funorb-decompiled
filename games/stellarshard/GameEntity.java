@@ -675,10 +675,10 @@ final class GameEntity {
               var3 = var3 + param1;
             }
             ResourceArchive.printDecodedError(17651, var3);
-            var3 = IntrusiveNode.a(var3, "%3a", ":", 85);
-            var3 = IntrusiveNode.a(var3, "%40", "@", 85);
-            var3 = IntrusiveNode.a(var3, "%26", "&", 71);
-            var8 = IntrusiveNode.a(var3, "%23", "#", 63);
+            var3 = IntrusiveNode.replaceLiteralText(var3, "%3a", ":", 85);
+            var3 = IntrusiveNode.replaceLiteralText(var3, "%40", "@", 85);
+            var3 = IntrusiveNode.replaceLiteralText(var3, "%26", "&", 71);
+            var8 = IntrusiveNode.replaceLiteralText(var3, "%23", "#", 63);
             if (StatefulSpriteWidgetRenderer.field_u == null) {
               return;
             }
@@ -1306,19 +1306,19 @@ final class GameEntity {
           } else {
             if (StripedProgressWidget.field_H == 1) {
               var10 = 16777215;
-              if (5 < gh.field_b) {
-                gh.field_b = 5;
+              if (5 < ClientInputTiming.field_b) {
+                ClientInputTiming.field_b = 5;
               }
-              if (gh.field_b == 4) {
+              if (ClientInputTiming.field_b == 4) {
                 var10 = 8454143;
               }
-              if (gh.field_b == 3) {
+              if (ClientInputTiming.field_b == 3) {
                 var10 = 8421631;
               }
-              if (gh.field_b == 2) {
+              if (ClientInputTiming.field_b == 2) {
                 var10 = 16744703;
               }
-              if (gh.field_b == 1) {
+              if (ClientInputTiming.field_b == 1) {
                 var10 = 16744576;
               }
               CheckboxWidget.drawRadialColorGlow(128, var3 + 48, var10, 48 + var2, (byte) -54, 32);
@@ -1330,17 +1330,17 @@ final class GameEntity {
               }
             } else {
               if (StripedProgressWidget.field_H == 2) {
-                if (gh.field_b <= 50 &&
-                  gh.field_b % 10 >= 5) {
+                if (ClientInputTiming.field_b <= 50 &&
+                  ClientInputTiming.field_b % 10 >= 5) {
                   this.currentSprite(640).draw(var2, var3);
                 } else {
                   var35 = this.currentSprite(640);
                   var35.bindAsRenderTarget();
-                  for (var11 = -(3 & gh.field_b); var11 < var35.field_x; var11 += 3) {
+                  for (var11 = -(3 & ClientInputTiming.field_b); var11 < var35.field_x; var11 += 3) {
                     SoftwareRasterizer.drawHorizontalLine(0, var11, var35.field_w, 0);
                   }
                   RichTextLayout.field_h.setAsRasterTarget((byte) -107);
-                  if ((gh.field_b & 48) <= 0) {
+                  if ((ClientInputTiming.field_b & 48) <= 0) {
                     var35.draw(var2, var3);
                   } else {
                     var35.drawScaled(-(int)(Math.random() * 5.0) + var2, -(int)(5.0 * Math.random()) + var3, var35.field_w + (int)(Math.random() * 10.0), var35.field_x + (int)(10.0 * Math.random()));
@@ -1351,8 +1351,8 @@ final class GameEntity {
           }
           if (StripedProgressWidget.field_H == 3) {
             CheckboxWidget.drawRadialColorGlow(128, var3 + 48, 16777215, 48 + var2, (byte) -79, 32);
-            if (!(gh.field_b <= 50) ||
-              !(5 <= gh.field_b % 10)) {
+            if (!(ClientInputTiming.field_b <= 50) ||
+              !(5 <= ClientInputTiming.field_b % 10)) {
               var34 = this.currentSprite(640);
               var36 = var34;
               var11 = var2;
@@ -1596,12 +1596,12 @@ final class GameEntity {
                   if (11 == this.kind &&
                     -1 == var3.kind &&
                     var3.field_g >= 0) {
-                    IndexedSpriteState.a(this, false);
+                    IndexedSpriteState.collectPowerup(this, false);
                   }
                   if (-1 == this.kind &&
                     var3.kind == 11 &&
                     0 <= this.field_g) {
-                    IndexedSpriteState.a(var3, false);
+                    IndexedSpriteState.collectPowerup(var3, false);
                   }
                   if (!this.isSpecialPickup((byte) -85) &&
                     !DisplayMode.entities[var2].isSpecialPickup((byte) -105)) {

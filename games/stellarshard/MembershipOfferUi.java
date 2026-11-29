@@ -14,9 +14,9 @@ final class MembershipOfferUi {
           }
           var1 = PendingProgressSubmission.getAccountIdentifierWithFallback((byte) 124);
           PendingProgressQuery.field_r = new LoginPanel(var1, (String) null, true, false, false);
-          IsaacRandom.field_d.showDialog((byte) 107, (UiWidget) (sf.field_f));
-          sf.field_f.replaceContent(PendingProgressQuery.field_r, 23143);
-          sf.field_f.finishResize(3642);
+          IsaacRandom.field_d.showDialog((byte) 107, (UiWidget) (AccountDialogState.field_f));
+          AccountDialogState.field_f.replaceContent(PendingProgressQuery.field_r, 23143);
+          AccountDialogState.field_f.finishResize(3642);
           int var2 = -85 / ((61 - param0) / 57);
           return;
         }
@@ -43,7 +43,7 @@ final class MembershipOfferUi {
             var4 = -40 + ModalDialog.field_F.field_v;
           }
         }
-        te.a(30, param2, param1, var4, 80, 0, ModalDialog.field_F, 0, (byte) -102);
+        MembershipOfferArtwork.drawClippedSpriteHighlight(30, param2, param1, var4, 80, 0, ModalDialog.field_F, 0, (byte) -102);
     }
 
     final static long getLoginElapsedMillis(int param0) {

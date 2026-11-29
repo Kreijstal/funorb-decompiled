@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sf {
+final class AccountDialogState {
     static OverlayUiTheme field_a;
     static int field_b;
     static int[] field_d;
@@ -26,7 +26,7 @@ final class sf {
         field_a = null;
     }
 
-    final static void a(String param0, int param1) {
+    final static void queueAccountPageAction(String param0, int param1) {
         try {
           PendingProgressSubmission.field_o = param0;
           MeshDepthBuckets.setPendingAccountDialogAction(param1, (byte) -72);
@@ -35,7 +35,7 @@ final class sf {
         }
     }
 
-    final static boolean b(boolean param0) {
+    final static boolean hasOpenDialog(boolean param0) {
         if (param0) {
           return true;
         }

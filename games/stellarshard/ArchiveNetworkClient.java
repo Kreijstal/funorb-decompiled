@@ -63,13 +63,13 @@ abstract class ArchiveNetworkClient {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearMembershipAndRequestSupportReferences(int param0) {
         field_d = null;
         field_e = null;
         field_h = null;
         if (param0 != -2918) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          ArchiveNetworkClient.a(47, (String[]) null, 113, (java.applet.Applet) null, 32, -16);
+          ArchiveNetworkClient.configureMembershipOffers(47, (String[]) null, 113, (java.applet.Applet) null, 32, -16);
         }
     }
 
@@ -80,7 +80,7 @@ abstract class ArchiveNetworkClient {
         return this.field_j.size((byte) -7) + this.field_k.size((byte) -7);
     }
 
-    final static void a(int param0, byte param1, PendingRankingListRequest param2) {
+    final static void writeRankingListRequestPacket(int param0, byte param1, PendingRankingListRequest param2) {
         CipheredBitPacketBuffer var3 = StandardContentDialog.field_fb;
         var3.writeCipheredByte(param0, 950);
         var3.writeByte(false, param2.field_o);
@@ -133,7 +133,7 @@ abstract class ArchiveNetworkClient {
         return this.getPrefetchRequestCount(0) >= 20 ? true : false;
     }
 
-    final static void a(PacketBuffer param0, int param1, PlatformTaskDispatcher param2, int param3) {
+    final static void decodeAndQueueReflectionCheck(PacketBuffer param0, int param1, PlatformTaskDispatcher param2, int param3) {
         try {
           int var5 = 0;
           int var11_int = 0;
@@ -280,7 +280,7 @@ abstract class ArchiveNetworkClient {
         }
     }
 
-    final static void a(int param0, String[] param1, int param2, java.applet.Applet param3, int param4, int param5) {
+    final static void configureMembershipOffers(int param0, String[] param1, int param2, java.applet.Applet param3, int param4, int param5) {
         int var7 = 0;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
@@ -294,9 +294,9 @@ abstract class ArchiveNetworkClient {
         PlatformTaskDispatcher var9 = null;
         var8 = stellarshard.field_B;
         try {
-          vd.field_d = param3.getParameter("overxgames");
-          if (vd.field_d == null) {
-            vd.field_d = "0";
+          ChatHistory.field_d = param3.getParameter("overxgames");
+          if (ChatHistory.field_d == null) {
+            ChatHistory.field_d = "0";
           }
           vg.field_r = param3.getParameter("overxachievements");
           if (null == vg.field_r) {
@@ -321,7 +321,7 @@ abstract class ArchiveNetworkClient {
           }
           if (param4 != -1) {
             var9 = (PlatformTaskDispatcher) null;
-            ArchiveNetworkClient.a((PacketBuffer) null, 60, (PlatformTaskDispatcher) null, 71);
+            ArchiveNetworkClient.decodeAndQueueReflectionCheck((PacketBuffer) null, 60, (PlatformTaskDispatcher) null, 71);
           }
           SessionInputState.field_d = param1;
           return;

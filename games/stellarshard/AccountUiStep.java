@@ -89,7 +89,7 @@ final class AccountUiStep {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
             }
-            rl.updateBrowserNavigationLinks(param1, (byte) 15);
+            ClientProtocolSupport.updateBrowserNavigationLinks(param1, (byte) 15);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

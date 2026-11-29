@@ -94,7 +94,7 @@ final class SoundCache {
               AccountRequestState.field_c.writePrefixedString(-104, var14);
               AccountRequestState.field_c.writePrefixedString(-106, var8);
               var15 = (CharSequence) ((Object) param3);
-              AccountRequestState.field_c.writePrefixedString(-117, IntrusiveNode.a(var15, param6));
+              AccountRequestState.field_c.writePrefixedString(-117, IntrusiveNode.normalizeLegacyAccountIdentifier(var15, param6));
               AccountRequestState.field_c.writeShort(param0, -127);
               AccountRequestState.field_c.writeByte(false, param4);
               AccountRequestState.field_c.writeByte(false, var9);
@@ -134,7 +134,7 @@ final class SoundCache {
               CipheredBitPacketBuffer.writeEncryptedLoginPayload(ArchiveLoadingProgress.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -121, PendingRankingRequest.field_o);
               StandardContentDialog.field_fb.backpatchByteLength(StandardContentDialog.field_fb.position - var9, (byte) -94);
             }
-            ue.a((byte) -108, -1);
+            GamePacketState.flushGamePackets((byte) -108, -1);
             GzipDecompressor.field_d = ByteStorage.field_d;
           }
           if (GzipDecompressor.field_d == ByteStorage.field_d &&
@@ -161,7 +161,7 @@ final class SoundCache {
               } else {
                 GzipDecompressor.field_d = DualLinkDeque.field_c;
                 TextHotspotBounds.field_t = var9Lifetime1;
-                ue.field_b = -1;
+                GamePacketState.field_b = -1;
               }
             }
           }
@@ -208,10 +208,10 @@ final class SoundCache {
               stackIn_63_0 = 249;
               return stackIn_63_0;
             }
-            var9Lifetime3 = ue.field_d;
-            ue.field_d = wd.field_a;
+            var9Lifetime3 = GamePacketState.field_d;
+            GamePacketState.field_d = AccountCreationActions.field_a;
             PendingRankingListRequest.field_u = true;
-            wd.field_a = var9Lifetime3;
+            AccountCreationActions.field_a = var9Lifetime3;
           }
           stackIn_66_0 = -1;
           return stackIn_66_0;

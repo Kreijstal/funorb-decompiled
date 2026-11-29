@@ -35,7 +35,7 @@ final class GzipDecompressor {
         try {
           var5 = (PendingRankingListRequest) (RankingRequestState.field_b.beginForward(-86));
           while (var5 != null) {
-            ArchiveNetworkClient.a(param0, (byte) -118, var5);
+            ArchiveNetworkClient.writeRankingListRequestPacket(param0, (byte) -118, var5);
             var5 = (PendingRankingListRequest) (RankingRequestState.field_b.nextForward((byte) 55));
           }
           int var3 = -66 % ((param1 - 25) / 54);
@@ -231,7 +231,7 @@ final class GzipDecompressor {
     }
 
     final static void a(byte param0) {
-        wd.field_c = false;
+        AccountCreationActions.field_c = false;
         if (param0 != 51) {
           field_b = -49;
           EditableTextField.field_N.readUnsignedByte(4);
@@ -242,9 +242,9 @@ final class GzipDecompressor {
 
     final static void detachMouseInput(java.awt.Component param0, byte param1) {
         try {
-          param0.removeMouseListener(sf.field_c);
-          param0.removeMouseMotionListener(sf.field_c);
-          param0.removeFocusListener(sf.field_c);
+          param0.removeMouseListener(AccountDialogState.field_c);
+          param0.removeMouseMotionListener(AccountDialogState.field_c);
+          param0.removeFocusListener(AccountDialogState.field_c);
           MenuRowController.field_g = 0;
           if (param1 < 89) {
             field_c = true;

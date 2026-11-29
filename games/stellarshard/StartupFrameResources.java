@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class k {
+final class StartupFrameResources {
     static String field_e;
     static String field_c;
     static String field_a;
@@ -33,7 +33,7 @@ final class k {
             }
             if (param0 != 3) {
               var5 = (int[]) null;
-              k.a((byte[]) null, 110, (int[]) null, false, 122);
+              StartupFrameResources.groupBucketedFacesByPriority((byte[]) null, 110, (int[]) null, false, 122);
               return;
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
@@ -47,7 +47,7 @@ final class k {
         }
     }
 
-    final static void a(byte[] param0, int param1, int[] param2, boolean param3, int param4) {
+    final static void groupBucketedFacesByPriority(byte[] param0, int param1, int[] param2, boolean param3, int param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -118,7 +118,7 @@ final class k {
         field_c = null;
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void loadStartupFinalFrameSlices(ResourceArchive param0, int param1) {
         Sprite var2 = null;
         int var3 = 0;
         int var4 = 0;

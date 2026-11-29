@@ -13,7 +13,7 @@ class IntrusiveNode {
     IntrusiveNode next;
     static int[] field_h;
 
-    final static void a(String param0, int param1) {
+    final static void setLoginTextAndRequestAction(String param0, int param1) {
         try {
           SliderRenderer.setOptionalLoginText(param1 ^ -11, param0);
           WhirlpoolHasher.a(false, param1 + 12660, NameSuggestionsPanel.field_H);
@@ -25,14 +25,14 @@ class IntrusiveNode {
         }
     }
 
-    final static String a(String param0, String param1, String param2, int param3) {
+    final static String replaceLiteralText(String param0, String param1, String param2, int param3) {
         int var4 = 0;
         int var5 = 0;
         String stackIn_6_0 = null;
         var5 = stellarshard.field_B;
         var4 = param0.indexOf(param2);
         if (param3 <= 35) {
-          IntrusiveNode.a(-103, -1, -45, -55, 12);
+          IntrusiveNode.pushIntersectedRasterClip(-103, -1, -45, -55, 12);
         }
         while (true) {
           if (var4 == -1) {
@@ -85,13 +85,13 @@ class IntrusiveNode {
         this.previous = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void pushIntersectedRasterClip(int param0, int param1, int param2, int param3, int param4) {
         int var5 = -112 / ((param0 + 39) / 56);
         LabeledWidgetContainer.d(false);
         SoftwareRasterizer.intersectClip(param4, param2, param1, param3);
     }
 
-    final static String a(CharSequence param0, boolean param1) {
+    final static String normalizeLegacyAccountIdentifier(CharSequence param0, boolean param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         char[] var3 = null;
@@ -115,7 +115,7 @@ class IntrusiveNode {
           var7 = var8;
           var3 = var7;
           if (param1) {
-            IntrusiveNode.a(-62, 112, -30, 61, -127);
+            IntrusiveNode.pushIntersectedRasterClip(-62, 112, -30, 61, -127);
           }
           var4 = 0;
           while (var2_int > var4) {

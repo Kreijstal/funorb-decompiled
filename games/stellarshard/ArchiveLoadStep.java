@@ -110,19 +110,19 @@ final class ArchiveLoadStep {
               }
             }
             if (MembershipScreenshotPreview.field_b == 2) {
-              k.field_b = new BufferedSocket((java.net.Socket) (DraggableWidgetContainer.field_A.result), DelayedInboundPacket.field_p);
+              StartupFrameResources.field_b = new BufferedSocket((java.net.Socket) (DraggableWidgetContainer.field_A.result), DelayedInboundPacket.field_p);
               var3 = new PacketBuffer(13);
               AccountNameValidationResult.writeUpdateServerHandshake(PrimaryContactEntry.field_nb, false, LoginCredentials.field_b, var3, StrongObjectCacheEntry.field_C);
               var3.writeByte(false, 15);
               var3.writeInt(0, StartupLogoMesh.field_d);
-              k.field_b.enqueueWrite(var3.payload, 0, 120, 13);
+              StartupFrameResources.field_b.enqueueWrite(var3.payload, 0, 120, 13);
               MembershipScreenshotPreview.field_b = MembershipScreenshotPreview.field_b + 1;
               ArchiveLoadingProgress.field_j = ClientClock.correctedCurrentTimeMillis((byte) -98) + 30000L;
             }
             var1_int = 23 / ((param0 + 55) / 60);
             if (MembershipScreenshotPreview.field_b == 3) {
-              if (k.field_b.availableBytes(-95) > 0) {
-                var2 = k.field_b.readByteOrEof(0);
+              if (StartupFrameResources.field_b.availableBytes(-95) > 0) {
+                var2 = StartupFrameResources.field_b.readByteOrEof(0);
                 if (var2 != 0) {
                   stackIn_28_0 = StatefulSpriteWidgetRenderer.recordArchiveConnectionFailure(var2, (byte) 125);
                   return stackIn_28_0;
@@ -139,9 +139,9 @@ final class ArchiveLoadStep {
               stackIn_34_0 = -1;
               return stackIn_34_0;
             }
-            QuickChatPhrase.field_v.attachSocket(ScorePopup.field_i, k.field_b, 70);
+            QuickChatPhrase.field_v.attachSocket(ScorePopup.field_i, StartupFrameResources.field_b, 70);
             DraggableWidgetContainer.field_A = null;
-            k.field_b = null;
+            StartupFrameResources.field_b = null;
             MembershipScreenshotPreview.field_b = 0;
             stackIn_32_0 = 0;
             return stackIn_32_0;

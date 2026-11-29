@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rl {
+final class ClientProtocolSupport {
     static int field_a;
     static String[] field_c;
     static int field_b;
@@ -116,7 +116,7 @@ final class rl {
             }
             NetworkArchiveRequest.drawStartupProgressBar(ValidationStatusWidget.h(-1064120735), 2, PcmOutputWorker.field_a, FullscreenStatusDialog.l(50), var3_int != 0);
           } else {
-            if (gh.b((byte) 105)) {
+            if (ClientInputTiming.hasStartupLogoFinished((byte) 105)) {
               if (RankingRequestState.field_d == 0) {
                 ArchiveLoadStep.drawDialogBackdropAndLayers((byte) -121, param2, false);
                 RichTextLayout.drawRasterToCanvas(param0, 0, 0, (byte) -24);
@@ -219,7 +219,7 @@ final class rl {
             return stackIn_3_0;
           }
           for (var4 = 0; var4 < var2_int; var4++) {
-            var3 = (var3 << 5) - var3 + bf.encodeCp1252Character(-8250, param0.charAt(var4));
+            var3 = (var3 << 5) - var3 + IndexedSpriteSheetLoader.encodeCp1252Character(-8250, param0.charAt(var4));
           }
           stackIn_8_0 = var3;
           return stackIn_8_0;

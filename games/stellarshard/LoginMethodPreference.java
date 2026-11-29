@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bh {
+final class LoginMethodPreference {
     static long field_c;
     private String field_b;
     static ResourceArchive field_a;
@@ -9,13 +9,13 @@ final class bh {
     final static boolean isAsciiDigit(int param0, char param1) {
         boolean stackIn_6_0 = false;
         if (param0 != -1) {
-          bh.isAsciiDigit(98, '<');
+          LoginMethodPreference.isAsciiDigit(98, '<');
         }
         stackIn_6_0 = (param1 >= 48) && (param1 <= 57);
         return stackIn_6_0;
     }
 
-    final static String b(byte param0) {
+    final static String formatInboundPacketDebug(byte param0) {
         int var2 = 0;
         String var1;
         int var3;
@@ -28,11 +28,11 @@ final class bh {
         var6 = "(" + StrongObjectCacheEntry.field_E + " " + t.field_e + " " + InteractiveWidget.field_y + ") " + TextHotspotBounds.field_t;
         var1 = var6;
         if (param0 >= -94) {
-          bh.isAsciiDigit(68, '￑');
+          LoginMethodPreference.isAsciiDigit(68, '￑');
         }
-        if (ue.field_b > 0) {
+        if (GamePacketState.field_b > 0) {
           var1 = var6 + ":";
-          for (var2 = 0; var2 < ue.field_b; var2++) {
+          for (var2 = 0; var2 < GamePacketState.field_b; var2++) {
             var7 = var1 + ' ';
             var3 = EditableTextField.field_N.payload[var2] & 255;
             var4 = var3 >> 4;
@@ -58,7 +58,7 @@ final class bh {
         throw new IllegalStateException();
     }
 
-    final boolean a(int param0, String param1) {
+    final boolean matchesLoginMethod(int param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         boolean stackIn_1_0 = false;
@@ -100,7 +100,7 @@ final class bh {
         }
     }
 
-    bh(String param0) {
+    LoginMethodPreference(String param0) {
         try {
           this.field_b = param0;
         } catch (RuntimeException runtimeException) {

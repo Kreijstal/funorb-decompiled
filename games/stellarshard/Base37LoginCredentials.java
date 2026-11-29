@@ -15,7 +15,7 @@ class Base37LoginCredentials extends LoginCredentials {
     final static boolean pollGameConnectionRequest(int param0, boolean param1) {
         long dupTemp$2 = 0L;
         if (null == LoginIdentifier.field_c) {
-          LoginIdentifier.field_c = il.field_v.requestDirectSocket(SliderRenderer.field_j, (byte) 34, ue.field_d);
+          LoginIdentifier.field_c = PasswordFieldRenderer.field_v.requestDirectSocket(SliderRenderer.field_j, (byte) 34, GamePacketState.field_d);
         }
         if (param0 == ~LoginIdentifier.field_c.status) {
           return false;
@@ -58,7 +58,7 @@ class Base37LoginCredentials extends LoginCredentials {
         }
     }
 
-    final static void writeByteArrayRequestPacket(le param0, byte param1, int param2) {
+    final static void writeByteArrayRequestPacket(PendingByteArrayRequest param0, byte param1, int param2) {
         int var4 = 0;
         CipheredBitPacketBuffer var5 = StandardContentDialog.field_fb;
         var5.writeCipheredByte(param2, 950);

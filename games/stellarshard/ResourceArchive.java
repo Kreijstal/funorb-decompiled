@@ -136,12 +136,12 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param0);
-          var4_int = this.field_h.field_q.findIndex(rl.hashCp1252Text(var6, (byte) 58), param2 + 85);
+          var4_int = this.field_h.field_q.findIndex(ClientProtocolSupport.hashCp1252Text(var6, (byte) 58), param2 + 85);
           if (!this.validateGroupId(var4_int, param2 ^ -7256)) {
             return false;
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_h.field_c[var4_int].findIndex(rl.hashCp1252Text(var7, (byte) 115), 65);
+          var5 = this.field_h.field_c[var4_int].findIndex(ClientProtocolSupport.hashCp1252Text(var7, (byte) 115), 65);
           stackIn_10_0 = this.tryLoadFile(0, var4_int, var5);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -193,7 +193,7 @@ final class ResourceArchive {
             throw new RuntimeException("");
           }
           if (null != this.field_d[param1][param0]) {
-            var7 = tf.extractBytes(2, false, this.field_d[param1][param0]);
+            var7 = ResourceDataSupport.extractBytes(2, false, this.field_d[param1][param0]);
             var5 = var7;
             if (var7 == null) {
               throw new RuntimeException("");
@@ -326,7 +326,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_h.field_q.findIndex(rl.hashCp1252Text(var4, (byte) 80), 111);
+          var3_int = this.field_h.field_q.findIndex(ClientProtocolSupport.hashCp1252Text(var4, (byte) 80), 111);
           if (param0 != 0) {
             ((byte[]) (this.field_f[3]))[0] = (byte) 66;
           }
@@ -427,7 +427,7 @@ final class ResourceArchive {
             this.loadPackedGroup((byte) -32, -9);
           }
           var5 = (CharSequence) ((Object) param1);
-          var4_int = this.field_h.field_c[param0].findIndex(rl.hashCp1252Text(var5, (byte) 88), param2 ^ 117);
+          var4_int = this.field_h.field_c[param0].findIndex(ClientProtocolSupport.hashCp1252Text(var5, (byte) 88), param2 ^ 117);
           if (this.validateFileId(param0, var4_int, param2 ^ 21286)) {
             stackIn_9_0 = var4_int;
             return stackIn_9_0;
@@ -477,7 +477,7 @@ final class ResourceArchive {
     }
 
     final static void printDecodedError(int param0, String param1) {
-        System.out.println("Error: " + IntrusiveNode.a(param1, "\n", "%0a", 97));
+        System.out.println("Error: " + IntrusiveNode.replaceLiteralText(param1, "\n", "%0a", 97));
         if (param0 != 17651) {
           ResourceArchive.releaseStaticDeque(20);
         }
@@ -505,7 +505,7 @@ final class ResourceArchive {
           param0 = param0.toLowerCase();
           param1 = param1.toLowerCase();
           var7 = (CharSequence) ((Object) param0);
-          var4_int = this.field_h.field_q.findIndex(rl.hashCp1252Text(var7, (byte) 72), 0);
+          var4_int = this.field_h.field_q.findIndex(ClientProtocolSupport.hashCp1252Text(var7, (byte) 72), 0);
           if (param2 != -12) {
             var6 = (String) null;
             this.tryLoadFileByName((String) null, (String) null, (byte) 114);
@@ -515,7 +515,7 @@ final class ResourceArchive {
             return (byte[]) (stackIn_7_0);
           }
           var8 = (CharSequence) ((Object) param1);
-          var5 = this.field_h.field_c[var4_int].findIndex(rl.hashCp1252Text(var8, (byte) 97), -125);
+          var5 = this.field_h.field_c[var4_int].findIndex(ClientProtocolSupport.hashCp1252Text(var8, (byte) 97), -125);
           stackIn_9_0 = this.getFile(var5, 16, var4_int);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -607,7 +607,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_h.field_q.findIndex(rl.hashCp1252Text(var4, (byte) 95), 122);
+          var3_int = this.field_h.field_q.findIndex(ClientProtocolSupport.hashCp1252Text(var4, (byte) 95), 122);
           if (0 > var3_int) {
             return false;
           }
@@ -645,7 +645,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_h.field_q.findIndex(rl.hashCp1252Text(var4, (byte) 124), param1 - 17);
+          var3_int = this.field_h.field_q.findIndex(ClientProtocolSupport.hashCp1252Text(var4, (byte) 124), param1 - 17);
           if (param1 != -109) {
             this.field_h = (ArchiveIndex) null;
           }
@@ -768,7 +768,7 @@ final class ResourceArchive {
             param3[1] != 0 ||
             param3[2] != 0 ||
             0 != param3[3])) {
-            var35 = tf.extractBytes(2, true, this.field_f[param1]);
+            var35 = ResourceDataSupport.extractBytes(2, true, this.field_f[param1]);
             var25 = var35;
             var9 = var25;
             var26 = new PacketBuffer(var35);
@@ -776,7 +776,7 @@ final class ResourceArchive {
             decompiledFrameRemainder0 = false;
           }
           else {
-            var9 = tf.extractBytes(2, false, this.field_f[param1]);
+            var9 = ResourceDataSupport.extractBytes(2, false, this.field_f[param1]);
           }
           try {
             var36 = GzipDecompressor.decompressArchiveContainer((byte) -76, var9);
@@ -942,7 +942,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var5 = (CharSequence) ((Object) param0);
-          var3_int = this.field_h.field_q.findIndex(rl.hashCp1252Text(var5, (byte) 79), -128);
+          var3_int = this.field_h.field_q.findIndex(ClientProtocolSupport.hashCp1252Text(var5, (byte) 79), -128);
           if (this.validateGroupId(var3_int, -7294)) {
             stackIn_9_0 = var3_int;
             return stackIn_9_0;

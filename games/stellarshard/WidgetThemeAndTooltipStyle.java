@@ -249,9 +249,9 @@ final class WidgetThemeAndTooltipStyle {
           this.field_q = -1;
           var4.field_n = 15658734;
           this.field_e = 3;
-          var4.createStateStyle((byte) 119, 0).setTextColor(param0 ^ -2, 15658734).setFrameSprites((byte) 102, cj.a(7829367, 10066329, 8947848, -17768));
-          var4.createStateStyle((byte) 10, 1).setFrameSprites((byte) 104, cj.a(13421772, 10066329, 11184810, -17768));
-          var4.createStateStyle((byte) 115, 3).setFrameSprites((byte) 100, cj.a(10066329, 7829367, 8947848, -17768)).setContentHorizontalOffset(1, false).setContentVerticalOffset(-2147483648, 1);
+          var4.createStateStyle((byte) 119, 0).setTextColor(param0 ^ -2, 15658734).setFrameSprites((byte) 102, Base37DisplayNameDecoder.createWidgetBevelSprites(7829367, 10066329, 8947848, -17768));
+          var4.createStateStyle((byte) 10, 1).setFrameSprites((byte) 104, Base37DisplayNameDecoder.createWidgetBevelSprites(13421772, 10066329, 11184810, -17768));
+          var4.createStateStyle((byte) 115, 3).setFrameSprites((byte) 100, Base37DisplayNameDecoder.createWidgetBevelSprites(10066329, 7829367, 8947848, -17768)).setContentHorizontalOffset(1, false).setContentVerticalOffset(-2147483648, 1);
           var5 = new Sprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -273,7 +273,7 @@ final class WidgetThemeAndTooltipStyle {
           discarded$1 = new SliderRenderer(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulSpriteWidgetRenderer();
           var17.copyStyleTo(var8, (byte) -34);
-          var8.createStateStyle((byte) -104, 0).setFrameSprites((byte) 108, cj.a(10066329, 7829367, 15658734, -17768)).setTextColor(-1, 1118481).setTextShadow(false, -1);
+          var8.createStateStyle((byte) -104, 0).setFrameSprites((byte) 108, Base37DisplayNameDecoder.createWidgetBevelSprites(10066329, 7829367, 15658734, -17768)).setTextColor(-1, 1118481).setTextShadow(false, -1);
           var8.createStateStyle((byte) 115, 4).setReplaceUnderlyingStyle((byte) 124, true).setFrameSprites((byte) 110, var5);
           this.field_d = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];

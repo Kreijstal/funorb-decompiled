@@ -115,8 +115,8 @@ final class IterableNodeHashTable implements Iterable {
           AchievementNotification.resetAccountFlowState(param1 ^ 0);
           IsaacRandom.field_d.closeAllDialogs((byte) 16);
           PendingProgressQuery.field_r = new LoginPanel(FullscreenFocusCanvas.field_a, (String) null, SoundCache.field_a, param3, param0);
-          sf.field_f = new StandardContentDialog(IsaacRandom.field_d, PendingProgressQuery.field_r);
-          IsaacRandom.field_d.showDialog((byte) -128, (UiWidget) (sf.field_f));
+          AccountDialogState.field_f = new StandardContentDialog(IsaacRandom.field_d, PendingProgressQuery.field_r);
+          IsaacRandom.field_d.showDialog((byte) -128, (UiWidget) (AccountDialogState.field_f));
           if (param1 != -1) {
             IterableNodeHashTable.resetStaticState(100);
           }

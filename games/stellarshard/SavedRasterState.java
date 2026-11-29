@@ -5,7 +5,7 @@ final class SavedRasterState extends IntrusiveNode {
     static String field_o;
     int[] field_p;
     int field_u;
-    static bh field_m;
+    static LoginMethodPreference field_m;
     int field_q;
     int field_l;
     static BufferedRandomAccessFile field_s;
@@ -32,7 +32,7 @@ final class SavedRasterState extends IntrusiveNode {
           for (var6 = 0; var6 < var3; var6++) {
             var5[var6] = ObjectCacheEntry.field_w[DirectByteStorage.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new Sprite(StripedProgressWidget.field_G, wd.field_b, ArchiveGroupLoadingStatus.field_c[var2], RasterBuffer.field_c[var2], ArchiveLoadStep.field_b[var2], ClientClock.field_d[var2], var5);
+          var1[var2] = new Sprite(StripedProgressWidget.field_G, AccountCreationActions.field_b, ArchiveGroupLoadingStatus.field_c[var2], RasterBuffer.field_c[var2], ArchiveLoadStep.field_b[var2], ClientClock.field_d[var2], var5);
         }
         ResizableModalDialog.f((byte) -45);
         return var1;
@@ -135,6 +135,6 @@ final class SavedRasterState extends IntrusiveNode {
     static {
         field_k = new int[8192];
         field_o = "Waiting for sound effects";
-        field_m = new bh("");
+        field_m = new LoginMethodPreference("");
     }
 }

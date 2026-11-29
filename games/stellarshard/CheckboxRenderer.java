@@ -107,7 +107,7 @@ final class CheckboxRenderer implements WidgetRenderer {
             stackIn_2_0 = (PendingHighscoreSubmission) null;
             return stackIn_2_0;
           }
-          MatchingFieldValidator.a(param4, var9, (byte) 80);
+          MatchingFieldValidator.writeHighscoreSubmissionPacket(param4, var9, (byte) 80);
           stackIn_4_0 = var9;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -9,7 +9,7 @@ final class StartupAndAchievementQueries {
         if (param0 == -5094) {
           var2 = new PendingProgressReply();
           ValidatedTextField.field_W.addLast(-112, var2);
-          bf.a(param1, (byte) -59);
+          IndexedSpriteSheetLoader.writeAchievementProgressQuery(param1, (byte) -59);
           return var2;
         }
         return (PendingProgressReply) null;
@@ -17,10 +17,10 @@ final class StartupAndAchievementQueries {
 
     final static void initializeStartupLogoAnimation(ResourceArchive param0, boolean param1, int param2, PcmStreamMixer param3) {
         try {
-          StatefulSpriteWidgetRenderer.field_p = param2 * MatchingFieldValidator.f((byte) -106) / 1000;
+          StatefulSpriteWidgetRenderer.field_p = param2 * MatchingFieldValidator.getClientTickRate((byte) -106) / 1000;
           AchievementRecorder.decodeStartupLogoSound(param0, 23987);
           EditableTextField.a(36, param0);
-          k.a(param0, 3);
+          StartupFrameResources.loadStartupFinalFrameSlices(param0, 3);
           if (!param1) {
             field_a = 106;
           }

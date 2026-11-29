@@ -226,7 +226,7 @@ final class HighscoreResponseHandler {
             var6_ref_nf.unlink(20);
             return;
           }
-          GameEntity.reportClientError(-121, "HS1: " + bh.b((byte) -106), (Throwable) null);
+          GameEntity.reportClientError(-121, "HS1: " + LoginMethodPreference.formatInboundPacketDebug((byte) -106), (Throwable) null);
           IntrusiveDeque.c(param0 ^ 2289);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

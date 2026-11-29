@@ -1,24 +1,24 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class il extends vg {
+final class PasswordFieldRenderer extends vg {
     static li field_u;
     static PlatformTaskDispatcher field_v;
     static int field_w;
     static String field_x;
 
-    final static void a(int param0, String param1) {
+    final static void discardCountryListResponse(int param0, String param1) {
         try {
           if (param0 != 7110) {
             String var3 = (String) null;
-            il.a(-21, (String) null);
+            PasswordFieldRenderer.discardCountryListResponse(-21, (String) null);
           }
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "il.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    il(int param0) {
+    PasswordFieldRenderer(int param0) {
         this(WidgetStyleProperties.field_V, param0);
     }
 
@@ -51,11 +51,11 @@ final class il extends vg {
         }
     }
 
-    private il(BitmapFont param0, int param1) {
+    private PasswordFieldRenderer(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 
-    final static boolean e(int param0) {
+    final static boolean canAttemptLogin(int param0) {
         if (param0 != 32525) {
           field_x = (String) null;
           if (RankingRequestState.field_d < 10) {

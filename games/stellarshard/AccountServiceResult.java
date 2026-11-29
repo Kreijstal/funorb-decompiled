@@ -11,16 +11,16 @@ final class AccountServiceResult {
     int statusCode;
     static int field_b;
 
-    final static bh readRememberedLoginMethod(java.applet.Applet param0, byte param1) {
+    final static LoginMethodPreference readRememberedLoginMethod(java.applet.Applet param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
-        bh[] var3 = null;
+        LoginMethodPreference[] var3 = null;
         int var4 = 0;
-        bh var5 = null;
+        LoginMethodPreference var5 = null;
         int var6 = 0;
-        bh stackIn_4_0 = null;
-        bh stackIn_9_0 = null;
-        bh stackIn_14_0 = null;
+        LoginMethodPreference stackIn_4_0 = null;
+        LoginMethodPreference stackIn_9_0 = null;
+        LoginMethodPreference stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -43,7 +43,7 @@ final class AccountServiceResult {
               return stackIn_14_0;
             }
             var5 = var3[var4];
-            if (!var5.a(-114, var2)) {
+            if (!var5.matchesLoginMethod(-114, var2)) {
               var4++;
               continue;
             }

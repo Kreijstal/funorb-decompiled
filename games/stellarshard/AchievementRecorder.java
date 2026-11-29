@@ -73,7 +73,7 @@ final class AchievementRecorder {
           return;
         }
         if (DualLinkNode.a(-1)) {
-          ue.field_c.addLast(-47, new PendingProgressSubmission(param1, param0, PendingRankingTableRequest.field_p, lg.field_f, ArchiveIndex.field_d, NineSliceRenderer.field_b));
+          GamePacketState.field_c.addLast(-47, new PendingProgressSubmission(param1, param0, PendingRankingTableRequest.field_p, lg.field_f, ArchiveIndex.field_d, NineSliceRenderer.field_b));
           return;
         }
         IntHashTable.queueProgressSubmission(ArchiveIndex.field_d, NineSliceRenderer.field_b, (byte) 15, PendingRankingTableRequest.field_p, lg.field_f, param1, param0, 4);

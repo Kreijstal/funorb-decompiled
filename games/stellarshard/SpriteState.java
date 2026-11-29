@@ -22,7 +22,7 @@ abstract class SpriteState extends DualLinkNode {
         RuntimeException var1 = null;
         var2 = stellarshard.field_B;
         try {
-          if (!sf.b(false)) {
+          if (!AccountDialogState.hasOpenDialog(false)) {
             if (RichTextLayout.field_f != null &&
               RichTextLayout.field_f.focusLost) {
               ClientClock.exitFullscreenAndRestoreCanvas((byte) -25);

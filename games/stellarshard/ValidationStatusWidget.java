@@ -21,34 +21,34 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     final static boolean e(byte param0) {
-        if (ue.field_b == -1) {
+        if (GamePacketState.field_b == -1) {
           if (!GameEntity.readPendingGameSocketBytes(64, 1)) {
             return false;
           }
-          ue.field_b = EditableTextField.field_N.readUnsignedByte(4);
+          GamePacketState.field_b = EditableTextField.field_N.readUnsignedByte(4);
           EditableTextField.field_N.position = 0;
         }
         if (param0 <= 111) {
           ValidationStatusWidget.e((byte) -125);
-          if (ue.field_b != -2) {
-            return GameEntity.readPendingGameSocketBytes(64, ue.field_b);
+          if (GamePacketState.field_b != -2) {
+            return GameEntity.readPendingGameSocketBytes(64, GamePacketState.field_b);
           }
           if (!GameEntity.readPendingGameSocketBytes(64, 2)) {
             return false;
           }
-          ue.field_b = EditableTextField.field_N.readUnsignedShort((byte) 37);
+          GamePacketState.field_b = EditableTextField.field_N.readUnsignedShort((byte) 37);
           EditableTextField.field_N.position = 0;
-          return GameEntity.readPendingGameSocketBytes(64, ue.field_b);
+          return GameEntity.readPendingGameSocketBytes(64, GamePacketState.field_b);
         }
-        if (ue.field_b != -2) {
-          return GameEntity.readPendingGameSocketBytes(64, ue.field_b);
+        if (GamePacketState.field_b != -2) {
+          return GameEntity.readPendingGameSocketBytes(64, GamePacketState.field_b);
         }
         if (!GameEntity.readPendingGameSocketBytes(64, 2)) {
           return false;
         }
-        ue.field_b = EditableTextField.field_N.readUnsignedShort((byte) 37);
+        GamePacketState.field_b = EditableTextField.field_N.readUnsignedShort((byte) 37);
         EditableTextField.field_N.position = 0;
-        return GameEntity.readPendingGameSocketBytes(64, ue.field_b);
+        return GameEntity.readPendingGameSocketBytes(64, GamePacketState.field_b);
     }
 
     final void updatePointer(int param0, boolean param1, int param2, UiWidget param3) {
@@ -132,7 +132,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
           CipheredBitPacketBuffer.writeEncryptedLoginPayload(ArchiveLoadingProgress.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -104, PendingRankingRequest.field_o);
           StandardContentDialog.field_fb.backpatchShortLength(-1, StandardContentDialog.field_fb.position - var6);
-          ue.a((byte) -88, -1);
+          GamePacketState.flushGamePackets((byte) -88, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -494,13 +494,13 @@ final class ValidationStatusWidget extends RichTextWidget {
           return LoginIdentifier.field_e + " - " + TextFieldValidator.field_i.getGroupLoadPercentByName(0, "commonui") + "%";
         }
         if (!ArchiveProvider.field_e.ensureIndexLoaded((byte) -36)) {
-          return mb.field_c;
+          return IndexedSpriteSheetDecoder.field_c;
         }
         if (param0 != -1064120735) {
           field_L = (MenuSelectionState) null;
         }
         if (!ArchiveProvider.field_e.tryLoadGroupByName("commonui", (byte) -109)) {
-          return le.field_l + " - " + ArchiveProvider.field_e.getGroupLoadPercentByName(0, "commonui") + "%";
+          return PendingByteArrayRequest.field_l + " - " + ArchiveProvider.field_e.getGroupLoadPercentByName(0, "commonui") + "%";
         }
         if (!LoginIdentifier.field_g.ensureIndexLoaded((byte) -36)) {
           return ve.field_b;

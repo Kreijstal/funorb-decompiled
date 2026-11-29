@@ -95,7 +95,7 @@ final class AccountPasswordRules {
           if (ji.a(param1, 95, param2)) {
             return false;
           }
-          if (!mb.a(param1, (byte) 122, param2)) {
+          if (!IndexedSpriteSheetDecoder.containsNameOrReverseWithoutUnderscores(param1, (byte) 122, param2)) {
             return true;
           }
           return false;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bf {
+final class IndexedSpriteSheetLoader {
     static byte[] field_a;
     static int field_b;
     static int field_c;
@@ -597,7 +597,7 @@ final class bf {
         field_a = null;
     }
 
-    final static IndexedSprite[] a(String param0, byte param1, String param2, ResourceArchive param3) {
+    final static IndexedSprite[] loadNamedIndexedSpriteFrames(String param0, byte param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -615,7 +615,7 @@ final class bf {
           var4_int = param3.getGroupIdByName(param2, (byte) -118);
           if (param1 != 37) {
             var6 = (ResourceArchive) null;
-            bf.a((String) null, (byte) -24, (String) null, (ResourceArchive) null);
+            IndexedSpriteSheetLoader.loadNamedIndexedSpriteFrames((String) null, (byte) -24, (String) null, (ResourceArchive) null);
           }
           var5 = param3.getFileIdByName(var4_int, param0, (byte) -11);
           stackIn_3_0 = SpriteButtonRenderer.loadIndexedSpriteFramesById(-127, var5, var4_int, param3);
@@ -646,7 +646,7 @@ final class bf {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void writeAchievementProgressQuery(int param0, byte param1) {
         CipheredBitPacketBuffer var2 = StandardContentDialog.field_fb;
         if (param1 < -32) {
           var2.writeCipheredByte(param0, 950);

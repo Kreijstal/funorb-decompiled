@@ -10,7 +10,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
     static String field_k;
     static String field_n;
 
-    final static void a(int param0, PendingHighscoreSubmission param1, byte param2) {
+    final static void writeHighscoreSubmissionPacket(int param0, PendingHighscoreSubmission param1, byte param2) {
         CipheredBitPacketBuffer var7 = null;
         CipheredBitPacketBuffer var8 = null;
         int var4 = 0;
@@ -35,7 +35,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             var7.writeInt(0, param1.field_m[var5]);
           }
           if (param2 != 80) {
-            MatchingFieldValidator.e((byte) 58);
+            MatchingFieldValidator.clearCurrentGameState((byte) 58);
           }
           var8.appendCrc32(var4, (byte) -3);
           var8.backpatchByteLength(-var4 + var8.position, (byte) -124);
@@ -44,7 +44,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static int f(byte param0) {
+    final static int getClientTickRate(byte param0) {
         int var1 = -76 % ((param0 - 48) / 43);
         return (int)(1000000000L / NetworkArchiveRequest.field_B);
     }
@@ -93,27 +93,27 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    public static void g(byte param0) {
+    public static void clearHighscoreSupportReferences(byte param0) {
         field_n = null;
         field_o = null;
         field_m = null;
         field_k = null;
         if (param0 != 117) {
-          MatchingFieldValidator.f((byte) 34);
+          MatchingFieldValidator.getClientTickRate((byte) 34);
         }
         field_l = null;
     }
 
-    final static void e(byte param0) {
+    final static void clearCurrentGameState(byte param0) {
         int var1_int = 0;
         int var2 = stellarshard.field_B;
         int var1_intLifetime1;
         int var1_intLifetime2;
         try {
-          EmailFormatValidator.field_k = EmailFormatValidator.field_k - te.field_c;
-          te.field_c = 0;
+          EmailFormatValidator.field_k = EmailFormatValidator.field_k - MembershipOfferArtwork.field_c;
+          MembershipOfferArtwork.field_c = 0;
           if (param0 < 79) {
-            MatchingFieldValidator.g((byte) 66);
+            MatchingFieldValidator.clearHighscoreSupportReferences((byte) 66);
           }
           for (var1_int = 0; 1000 > var1_int; var1_int++) {
             DisplayMode.entities[var1_int] = null;
@@ -124,7 +124,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           for (var1_intLifetime2 = 0; var1_intLifetime2 < 1000; var1_intLifetime2++) {
             EmailLoginCredentials.field_e[var1_intLifetime2] = null;
           }
-          gh.field_b = 0;
+          ClientInputTiming.field_b = 0;
           TooltipState.field_e = -1;
           StripedProgressWidget.field_H = 0;
           DualLinkDequeIterator.field_i = false;
@@ -152,7 +152,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             }
           }
           if (param0 < 10) {
-            MatchingFieldValidator.g((byte) 85);
+            MatchingFieldValidator.clearHighscoreSupportReferences((byte) 85);
           }
           if (param1.equals(this.field_q.field_m)) {
             stackIn_11_0 = lg.field_c;

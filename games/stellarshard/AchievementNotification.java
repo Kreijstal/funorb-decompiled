@@ -53,7 +53,7 @@ final class AchievementNotification extends IntrusiveNode {
           }
           if (var2 != 1) {
             if (var2 != 2) {
-              GameEntity.reportClientError(115, "A1: " + bh.b((byte) -121), (Throwable) null);
+              GameEntity.reportClientError(115, "A1: " + LoginMethodPreference.formatInboundPacketDebug((byte) -121), (Throwable) null);
               IntrusiveDeque.c(-2290);
             } else {
               var15 = (PendingProgressReply) (ValidatedTextField.field_W.beginForward(-98));
@@ -111,7 +111,7 @@ final class AchievementNotification extends IntrusiveNode {
           if (!param1) {
             AchievementNotification.clearAchievementSupportReferences(-95);
           }
-          var2 = cj.decodeBase37DisplayName(CheckboxWidget.encodeBase37AccountName(param0, (byte) -35), (byte) -112);
+          var2 = Base37DisplayNameDecoder.decodeBase37DisplayName(CheckboxWidget.encodeBase37AccountName(param0, (byte) -35), (byte) -112);
           if (var2 == null) {
             var2 = "";
           }

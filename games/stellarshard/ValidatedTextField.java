@@ -67,12 +67,12 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           TextFieldValidator.field_h = 2;
         }
         PacketBuffer.field_p = (12 & param1) >> 2;
-        rl.field_a = 3 & param1;
+        ClientProtocolSupport.field_a = 3 & param1;
         if (2 < PacketBuffer.field_p) {
           PacketBuffer.field_p = 2;
         }
-        if (2 < rl.field_a) {
-          rl.field_a = 2;
+        if (2 < ClientProtocolSupport.field_a) {
+          ClientProtocolSupport.field_a = 2;
         }
     }
 

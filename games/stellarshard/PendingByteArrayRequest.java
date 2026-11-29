@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class le extends IntrusiveNode {
+final class PendingByteArrayRequest extends IntrusiveNode {
     static String field_l;
     static int field_k;
     static String field_q;
@@ -10,12 +10,12 @@ final class le extends IntrusiveNode {
     byte[] field_p;
     static int[] field_m;
 
-    public static void a(int param0) {
+    public static void clearByteArrayRequestSupportReferences(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
           if (param0 > -31) {
-            le.a(43);
+            PendingByteArrayRequest.clearByteArrayRequestSupportReferences(43);
           }
           field_l = null;
           field_n = null;
@@ -29,7 +29,7 @@ final class le extends IntrusiveNode {
         }
     }
 
-    private le() throws Throwable {
+    private PendingByteArrayRequest() throws Throwable {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -41,7 +41,7 @@ final class le extends IntrusiveNode {
         }
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void loadLocalizedGameText(ResourceArchive param0, int param1) {
         RuntimeException stackIn_309_0 = null;
         StringBuilder stackIn_309_1 = null;
         String stackIn_310_2 = null;
@@ -303,7 +303,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime41 = ImageProducerRasterBuffer.a(false, "fsoff");
           if (null != var2Lifetime41) {
-            gf.field_b = GuestPlayConfirmationForm.a(0, var2Lifetime41);
+            AppletPageLauncher.field_b = GuestPlayConfirmationForm.a(0, var2Lifetime41);
           }
           var2Lifetime42 = ImageProducerRasterBuffer.a(false, "achievecaps");
           if (var2Lifetime42 != null) {
@@ -359,7 +359,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime55 = ImageProducerRasterBuffer.a(false, "nuke");
           if (null != var2Lifetime55) {
-            te.field_b = GuestPlayConfirmationForm.a(0, var2Lifetime55);
+            MembershipOfferArtwork.field_b = GuestPlayConfirmationForm.a(0, var2Lifetime55);
           }
           var2Lifetime56 = ImageProducerRasterBuffer.a(false, "shipshield");
           if (null != var2Lifetime56) {
@@ -391,7 +391,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime63 = ImageProducerRasterBuffer.a(false, "iongun");
           if (var2Lifetime63 != null) {
-            gf.field_a = GuestPlayConfirmationForm.a(0, var2Lifetime63);
+            AppletPageLauncher.field_a = GuestPlayConfirmationForm.a(0, var2Lifetime63);
           }
           var2Lifetime64 = ImageProducerRasterBuffer.a(false, "trigun");
           if (null != var2Lifetime64) {
@@ -455,7 +455,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime79 = ImageProducerRasterBuffer.a(false, "achievcaps");
           if (var2Lifetime79 != null) {
-            te.field_a = GuestPlayConfirmationForm.a(0, var2Lifetime79);
+            MembershipOfferArtwork.field_a = GuestPlayConfirmationForm.a(0, var2Lifetime79);
           }
           var2Lifetime80 = ImageProducerRasterBuffer.a(false, "scancaps");
           if (var2Lifetime80 != null) {

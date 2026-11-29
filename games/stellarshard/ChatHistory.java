@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vd {
+final class ChatHistory {
     static String field_a;
     static String field_c;
     static int field_e;
     static String field_d;
     static int field_b;
 
-    final static int a(byte param0) {
+    final static int pollSessionMenuSelection(byte param0) {
         int stackIn_29_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -74,7 +74,7 @@ final class vd {
     final static char decodeCp1252Byte(int param0, byte param1) {
         int var3 = 0;
         if (param0 != -128) {
-          vd.a((byte) 99);
+          ChatHistory.pollSessionMenuSelection((byte) 99);
         }
         int var2 = param1 & 255;
         if (var2 == 0) {
@@ -91,7 +91,7 @@ final class vd {
         return (char)var2;
     }
 
-    final static void a(ChatMessage param0, int param1) {
+    final static void appendBoundedChatHistory(ChatMessage param0, int param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;

@@ -29,11 +29,11 @@ abstract class MenuRowController {
           } else {
             this.handleSecondaryMenuAction(param3, -1);
           }
-          rl.field_b = IntrusiveDeque.field_b;
+          ClientProtocolSupport.field_b = IntrusiveDeque.field_b;
           return;
         }
-        rl.field_b = rl.field_b - 1;
-        if (0 < rl.field_b) {
+        ClientProtocolSupport.field_b = ClientProtocolSupport.field_b - 1;
+        if (0 < ClientProtocolSupport.field_b) {
           return;
         }
         if (param0 != 1) {
@@ -41,7 +41,7 @@ abstract class MenuRowController {
         } else {
           this.activateMenuRow(424, param3);
         }
-        rl.field_b = LoginCredentialsFactory.field_b;
+        ClientProtocolSupport.field_b = LoginCredentialsFactory.field_b;
     }
 
     void drawMenu(byte param0) {
@@ -106,14 +106,14 @@ abstract class MenuRowController {
         int var2;
         int var3;
         var3 = stellarshard.field_B;
-        if (gh.field_c != 0) {
+        if (ClientInputTiming.field_c != 0) {
           var2 = this.findMenuRowAt((byte) 59, oc.field_e, FullscreenNoticeType.field_b);
           this.field_l = var2;
           if (var2 == -1) {
             this.field_f = false;
           } else {
             this.field_f = true;
-            this.handleMenuPointerAction(gh.field_c, FullscreenNoticeType.field_b, (byte) 8, var2, oc.field_e - this.field_b - var2 * this.field_a, false);
+            this.handleMenuPointerAction(ClientInputTiming.field_c, FullscreenNoticeType.field_b, (byte) 8, var2, oc.field_e - this.field_b - var2 * this.field_a, false);
           }
         } else {
           if (0 == ArchiveNetworkClient.field_n) {

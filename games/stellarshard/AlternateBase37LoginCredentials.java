@@ -43,13 +43,13 @@ final class AlternateBase37LoginCredentials extends Base37LoginCredentials {
         stackIn_3_0 = ((var3 & 128) != 0);
         HighscoreResponseHandler.field_d = stackIn_3_0;
         CipheredBitPacketBuffer.field_t = var9.readUnsignedByte(4);
-        k.field_d = var9.readLong(0);
+        StartupFrameResources.field_d = var9.readLong(0);
         if (ValidationStatusIcon.field_J != 2) {
-          il.field_w = 0;
+          PasswordFieldRenderer.field_w = 0;
           Bzip2State.field_y = 0;
         } else {
           Bzip2State.field_y = var9.readUnsignedShort((byte) 79);
-          il.field_w = var9.readUnsignedMedium(true);
+          PasswordFieldRenderer.field_w = var9.readUnsignedMedium(true);
         }
         stackIn_9_0 = (var9.readUnsignedByte(4) != 1) ? 0 : 1;
         var4 = stackIn_9_0;

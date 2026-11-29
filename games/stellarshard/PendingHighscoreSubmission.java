@@ -27,7 +27,7 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
         mk var3_ref_mk = null;
         int var3 = 0;
         int var4_int = 0;
-        le var4 = null;
+        PendingByteArrayRequest var4 = null;
         Object var5 = null;
         int var6 = 0;
         CipheredBitPacketBuffer var9 = null;
@@ -62,15 +62,15 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
             return;
           }
           if (var2 != 1) {
-            GameEntity.reportClientError(-111, "A1: " + bh.b((byte) -127), (Throwable) null);
+            GameEntity.reportClientError(-111, "A1: " + LoginMethodPreference.formatInboundPacketDebug((byte) -127), (Throwable) null);
             IntrusiveDeque.c(-2290);
             return;
           }
           var3 = var9.readInt(false);
-          var4 = (le) (RadialSelectorWidget.field_G.beginForward(-90));
+          var4 = (PendingByteArrayRequest) (RadialSelectorWidget.field_G.beginForward(-90));
           while (var4 != null) {
             if (var4.field_o != var3) {
-              var4 = (le) (RadialSelectorWidget.field_G.nextForward((byte) 81));
+              var4 = (PendingByteArrayRequest) (RadialSelectorWidget.field_G.nextForward((byte) 81));
               continue;
             }
             break;

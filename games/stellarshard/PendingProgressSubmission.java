@@ -120,7 +120,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
               var9 = stackIn_46_0;
               var1_int = var1_int + Base37LoginCredentials.field_f;
               if (var9 != null) {
-                var9.drawFrame(true, var7Lifetime1 + (le.field_k << 1), IsaacRandom.field_a + (Base37LoginCredentials.field_h << 1), var1_int, var8Lifetime1 - le.field_k);
+                var9.drawFrame(true, var7Lifetime1 + (PendingByteArrayRequest.field_k << 1), IsaacRandom.field_a + (Base37LoginCredentials.field_h << 1), var1_int, var8Lifetime1 - PendingByteArrayRequest.field_k);
               }
               var1_int = var1_int + Base37LoginCredentials.field_h;
             }

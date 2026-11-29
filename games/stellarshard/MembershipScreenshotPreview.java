@@ -51,10 +51,10 @@ final class MembershipScreenshotPreview {
           if (param0 < 18) {
             return;
           }
-          if (cj.field_c > CipheredBitPacketBuffer.field_w) {
+          if (Base37DisplayNameDecoder.field_c > CipheredBitPacketBuffer.field_w) {
             var7Lifetime2 = NineSliceRenderer.field_a[StatefulSpriteWidgetRenderer.field_w];
             if (var7Lifetime2 != null) {
-              var2_int = (var7Lifetime2.field_w + 60) * CipheredBitPacketBuffer.field_w / cj.field_c;
+              var2_int = (var7Lifetime2.field_w + 60) * CipheredBitPacketBuffer.field_w / Base37DisplayNameDecoder.field_c;
               var3 = -30 + var2_int;
               if (!ChatMessage.field_g) {
                 LoginCredentialKind.drawSpriteWithHorizontalOpacityGradient((-var3 + var7Lifetime2.field_w) * 256 / 30, -256 * var3 / 30, var7Lifetime2, 0, 245, 199);

@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gf {
+final class AppletPageLauncher {
     static String field_a;
     static String field_b;
     static int field_c;
 
-    final static IndexedSprite a(byte param0, IndexedSprite param1, int[] param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(byte param0, IndexedSprite param1, int[] param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         IndexedSprite stackIn_3_0 = null;
@@ -51,7 +51,7 @@ final class gf {
         }
     }
 
-    final static void a(java.applet.Applet param0, String param1, int param2) {
+    final static void openAppletRelativePage(java.applet.Applet param0, String param1, int param2) {
         try {
           java.net.URL var3 = null;
           Exception var3_ref = null;

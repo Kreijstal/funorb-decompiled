@@ -9,7 +9,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     public final OverlayUiTheme getValidationStatus(int param0) {
         if (this.hasMissingInput((byte) 28)) {
-          return sf.field_a;
+          return AccountDialogState.field_a;
         }
         if (param0 != -28036) {
           return (OverlayUiTheme) null;
@@ -47,7 +47,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         String var8 = null;
         int var9 = stellarshard.field_B;
         param6 += 24;
-        int var7_int = 48 + l.field_f.stringWidth(gf.field_b) + ChatMessage.field_f[param1];
+        int var7_int = 48 + l.field_f.stringWidth(AppletPageLauncher.field_b) + ChatMessage.field_f[param1];
         if (!(l.field_f.stringWidth(param0) <= -ChatMessage.field_f[param1] + (var7_int - 48))) {
           var7_int = 48 + (l.field_f.stringWidth(param0) + ChatMessage.field_f[param1]);
         }

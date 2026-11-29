@@ -38,7 +38,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        bh var9 = null;
+        LoginMethodPreference var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {
@@ -78,7 +78,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_Q.field_E = false;
           }
           this.field_Q.field_u = (WidgetRenderer) ((Object) new vg(10000536));
-          this.field_K.field_u = (WidgetRenderer) ((Object) new il(10000536));
+          this.field_K.field_u = (WidgetRenderer) ((Object) new PasswordFieldRenderer(10000536));
           var6 = new SpriteButtonRenderer();
           this.field_D.field_u = (WidgetRenderer) ((Object) var6);
           if (this.field_J != null) {
@@ -87,7 +87,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           if (null != this.field_E) {
             this.field_E.field_u = (WidgetRenderer) ((Object) var6);
           }
-          this.field_Q.field_x = k.field_a;
+          this.field_Q.field_x = StartupFrameResources.field_a;
           if (this.field_E != null) {
             this.field_E.field_x = DelegatingCanvas.field_c;
           }
@@ -106,7 +106,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           if (null != this.field_G) {
             this.field_k = this.field_k + (5 + var7.textHeight(this.field_G, -40 + this.field_p, var7.field_N));
           }
-          var8 = k.field_c;
+          var8 = StartupFrameResources.field_c;
           var9 = AccountServiceResult.readRememberedLoginMethod(EmailLoginCredentials.getActiveApplet((byte) -15), (byte) -122);
           if (AgeValidator.field_k == var9) {
             var8 = HuffmanTextDecoder.field_h;
@@ -396,7 +396,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         if (GameConnectionSetup.isAccountCreationActive((byte) 102) ||
           !(this.field_Q.field_m.length() <= 0) &&
           !(this.field_K.field_m.length() <= 0)) {
-          NanoFrameTimer.a(this.field_K.field_m, this.field_Q.field_m, true);
+          NanoFrameTimer.showLoginWithEnteredCredentials(this.field_K.field_m, this.field_Q.field_m, true);
         }
     }
 

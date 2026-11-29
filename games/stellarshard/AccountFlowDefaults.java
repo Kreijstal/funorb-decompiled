@@ -35,7 +35,7 @@ final class AccountFlowDefaults {
           }
           if (param1.field_k != null) {
           }
-          vd.a(param1, -128);
+          ChatHistory.appendBoundedChatHistory(param1, -128);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -32,7 +32,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
 
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
-          if (sf.field_c != null) {
+          if (AccountDialogState.field_c != null) {
             GameApplet.field_e = 0;
             StandardContentDialog.field_gb = -1;
             ArchiveGroupLoadingStatus.field_e = -1;
@@ -51,7 +51,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != sf.field_c) {
+          if (null != AccountDialogState.field_c) {
             GameApplet.field_e = 0;
             oc.field_b = param0.getX();
             ContentTransitionDialog.field_R = param0.getY();
@@ -96,7 +96,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
 
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
-          if (null != sf.field_c) {
+          if (null != AccountDialogState.field_c) {
             GameApplet.field_e = 0;
             StandardContentDialog.field_gb = param0.getX();
             ArchiveGroupLoadingStatus.field_e = param0.getY();
@@ -115,7 +115,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != sf.field_c) {
+          if (null != AccountDialogState.field_c) {
             GameApplet.field_e = 0;
             MenuRowController.field_g = 0;
             DelegatingCanvas.field_a = true;
@@ -148,7 +148,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
 
     public final synchronized void mouseMoved(java.awt.event.MouseEvent param0) {
         try {
-          if (null != sf.field_c) {
+          if (null != AccountDialogState.field_c) {
             GameApplet.field_e = 0;
             StandardContentDialog.field_gb = param0.getX();
             ArchiveGroupLoadingStatus.field_e = param0.getY();
@@ -166,7 +166,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null == sf.field_c) {
+          if (null == AccountDialogState.field_c) {
             return;
           }
           MenuRowController.field_g = 0;
@@ -220,7 +220,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
             if (param2 < 109) {
               field_b = (int[]) null;
             }
-            rl.updateBrowserNavigationLinks(param0, (byte) 15);
+            ClientProtocolSupport.updateBrowserNavigationLinks(param0, (byte) 15);
           } catch (RuntimeException runtimeException) {
             throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "be.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
           }
@@ -233,7 +233,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
 
     public final synchronized void mouseDragged(java.awt.event.MouseEvent param0) {
         try {
-          if (sf.field_c != null) {
+          if (AccountDialogState.field_c != null) {
             GameApplet.field_e = 0;
             StandardContentDialog.field_gb = param0.getX();
             ArchiveGroupLoadingStatus.field_e = param0.getY();

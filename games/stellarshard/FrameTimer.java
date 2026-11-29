@@ -133,11 +133,11 @@ abstract class FrameTimer {
               for (var2 = 0; var2 < 112; var2++) {
                 WidgetStyleProperties.field_jb[var2] = false;
               }
-              GuestPlayConfirmationForm.field_H = vd.field_e;
+              GuestPlayConfirmationForm.field_H = ChatHistory.field_e;
             } else {
-              while (GuestPlayConfirmationForm.field_H != vd.field_e) {
-                var2 = ob.field_c[vd.field_e];
-                vd.field_e = 1 + vd.field_e & 127;
+              while (GuestPlayConfirmationForm.field_H != ChatHistory.field_e) {
+                var2 = ob.field_c[ChatHistory.field_e];
+                ChatHistory.field_e = 1 + ChatHistory.field_e & 127;
                 if (var2 < 0) {
                   WidgetStyleProperties.field_jb[~var2] = false;
                   continue;

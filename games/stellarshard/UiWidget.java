@@ -211,8 +211,8 @@ class UiWidget extends IntrusiveNode {
               if (SessionDisplaySettings.field_b != 0 &&
                 var5 != 0) {
                 this.handleWheel(param2, KeyHandler.field_a, this, ni.field_e, 63, SessionDisplaySettings.field_b, param3);
-                if (gh.field_c != 0) {
-                  if (this.pointerPressed(this, FullscreenNoticeType.field_b, gh.field_c, oc.field_e, param3, (byte) 88, param2)) {
+                if (ClientInputTiming.field_c != 0) {
+                  if (this.pointerPressed(this, FullscreenNoticeType.field_b, ClientInputTiming.field_c, oc.field_e, param3, (byte) 88, param2)) {
                     param0 = false;
                   } else {
                     this.blur(true);
@@ -238,7 +238,7 @@ class UiWidget extends IntrusiveNode {
                         TextFieldValidator.field_e = null;
                       }
                       if (var5 != 0 &&
-                        gh.field_c != 0) {
+                        ClientInputTiming.field_c != 0) {
                         this.blur(true);
                       }
                       SliderWidget.field_H = ArchiveNetworkClient.field_n;
@@ -276,7 +276,7 @@ class UiWidget extends IntrusiveNode {
                   TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                   return param0;
                 }
-                if (gh.field_c == 0) {
+                if (ClientInputTiming.field_c == 0) {
                   SliderWidget.field_H = ArchiveNetworkClient.field_n;
                   TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                   return param0;
@@ -286,8 +286,8 @@ class UiWidget extends IntrusiveNode {
                 TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                 return param0;
               }
-              if (gh.field_c != 0) {
-                if (this.pointerPressed(this, FullscreenNoticeType.field_b, gh.field_c, oc.field_e, param3, (byte) 88, param2)) {
+              if (ClientInputTiming.field_c != 0) {
+                if (this.pointerPressed(this, FullscreenNoticeType.field_b, ClientInputTiming.field_c, oc.field_e, param3, (byte) 88, param2)) {
                   param0 = false;
                 } else {
                   if (var5 != 0) {
@@ -310,7 +310,7 @@ class UiWidget extends IntrusiveNode {
                           TextFieldValidator.field_e = null;
                         }
                         if (var5 != 0 &&
-                          gh.field_c != 0) {
+                          ClientInputTiming.field_c != 0) {
                           this.blur(true);
                           SliderWidget.field_H = ArchiveNetworkClient.field_n;
                           TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
@@ -345,7 +345,7 @@ class UiWidget extends IntrusiveNode {
               }
             }
             if (var5 != 0 &&
-              gh.field_c != 0) {
+              ClientInputTiming.field_c != 0) {
               this.blur(true);
               SliderWidget.field_H = ArchiveNetworkClient.field_n;
               TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
@@ -358,8 +358,8 @@ class UiWidget extends IntrusiveNode {
           var5 = this.isFocused(0) ? 1 : 0;
           if (param0) {
             if (SessionDisplaySettings.field_b == 0) {
-              if (gh.field_c != 0) {
-                if (!this.pointerPressed(this, FullscreenNoticeType.field_b, gh.field_c, oc.field_e, param3, (byte) 88, param2)) {
+              if (ClientInputTiming.field_c != 0) {
+                if (!this.pointerPressed(this, FullscreenNoticeType.field_b, ClientInputTiming.field_c, oc.field_e, param3, (byte) 88, param2)) {
                   if (var5 != 0) {
                     this.blur(true);
                     if (var7 != 0) {
@@ -391,7 +391,7 @@ class UiWidget extends IntrusiveNode {
               }
               if (var7 != 0 &&
                 var5 != 0 &&
-                gh.field_c != 0) {
+                ClientInputTiming.field_c != 0) {
                 this.blur(true);
               }
               SliderWidget.field_H = ArchiveNetworkClient.field_n;
@@ -399,8 +399,8 @@ class UiWidget extends IntrusiveNode {
               return param0;
             }
             if (var5 == 0) {
-              if (gh.field_c != 0 &&
-                this.pointerPressed(this, FullscreenNoticeType.field_b, gh.field_c, oc.field_e, param3, (byte) 88, param2)) {
+              if (ClientInputTiming.field_c != 0 &&
+                this.pointerPressed(this, FullscreenNoticeType.field_b, ClientInputTiming.field_c, oc.field_e, param3, (byte) 88, param2)) {
                 param0 = false;
               }
               if (0 != ArchiveNetworkClient.field_n) {
@@ -424,7 +424,7 @@ class UiWidget extends IntrusiveNode {
               }
               if (var7 != 0 &&
                 var5 != 0 &&
-                gh.field_c != 0) {
+                ClientInputTiming.field_c != 0) {
                 this.blur(true);
               }
               SliderWidget.field_H = ArchiveNetworkClient.field_n;
@@ -432,8 +432,8 @@ class UiWidget extends IntrusiveNode {
               return param0;
             }
             this.handleWheel(param2, KeyHandler.field_a, this, ni.field_e, 63, SessionDisplaySettings.field_b, param3);
-            if (gh.field_c != 0) {
-              if (this.pointerPressed(this, FullscreenNoticeType.field_b, gh.field_c, oc.field_e, param3, (byte) 88, param2)) {
+            if (ClientInputTiming.field_c != 0) {
+              if (this.pointerPressed(this, FullscreenNoticeType.field_b, ClientInputTiming.field_c, oc.field_e, param3, (byte) 88, param2)) {
                 param0 = false;
               } else {
                 this.blur(true);
@@ -459,7 +459,7 @@ class UiWidget extends IntrusiveNode {
                     TextFieldValidator.field_e = null;
                   }
                   if (var5 != 0 &&
-                    gh.field_c != 0) {
+                    ClientInputTiming.field_c != 0) {
                     this.blur(true);
                   }
                   SliderWidget.field_H = ArchiveNetworkClient.field_n;
@@ -494,7 +494,7 @@ class UiWidget extends IntrusiveNode {
             }
           }
           if (var5 != 0 &&
-            gh.field_c != 0) {
+            ClientInputTiming.field_c != 0) {
             this.blur(true);
           }
         }

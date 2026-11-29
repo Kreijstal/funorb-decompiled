@@ -14,13 +14,13 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     }
 
     final static void attachMouseListeners(java.awt.Component param0, byte param1) {
-        param0.addMouseListener(sf.field_c);
+        param0.addMouseListener(AccountDialogState.field_c);
         if (param1 > -16) {
           return;
         }
         try {
-          param0.addMouseMotionListener(sf.field_c);
-          param0.addFocusListener(sf.field_c);
+          param0.addMouseMotionListener(AccountDialogState.field_c);
+          param0.addFocusListener(AccountDialogState.field_c);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ge.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

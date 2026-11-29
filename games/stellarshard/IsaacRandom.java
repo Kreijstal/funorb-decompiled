@@ -23,7 +23,7 @@ final class IsaacRandom {
             IsaacRandom.a(67, 84, 117, false, true, true);
           }
           PacketBuffer.field_q = param0;
-          tf.a(0);
+          ResourceDataSupport.drawSessionMenuFrameAndOptions(0);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "na.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

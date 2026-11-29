@@ -24,9 +24,9 @@ final class NineSliceFrame {
         var5 = stellarshard.field_B;
         try {
           GzipDecompressor.field_b = GzipDecompressor.field_b + 65536;
-          while (65536 <= wi.a(GzipDecompressor.field_b, (byte) 98, cj.field_d)) {
+          while (65536 <= wi.a(GzipDecompressor.field_b, (byte) 98, Base37DisplayNameDecoder.field_d)) {
             ObjectCacheEntry.field_v = ObjectCacheEntry.field_v + 1;
-            GzipDecompressor.field_b = GzipDecompressor.field_b - cj.field_d;
+            GzipDecompressor.field_b = GzipDecompressor.field_b - Base37DisplayNameDecoder.field_d;
           }
           if (param0 > -110) {
             stackIn_6_0 = -72;
@@ -42,21 +42,21 @@ final class NineSliceFrame {
           }
           if (var2_int != -1) {
             boolean decompiledFrameRemainder0 = true;
-            if (CipheredBitPacketBuffer.field_w < cj.field_a) {
+            if (CipheredBitPacketBuffer.field_w < Base37DisplayNameDecoder.field_a) {
               CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w + 1;
-              if (cj.field_c < CipheredBitPacketBuffer.field_w && (NineSliceRenderer.field_a == null ||
+              if (Base37DisplayNameDecoder.field_c < CipheredBitPacketBuffer.field_w && (NineSliceRenderer.field_a == null ||
                 null == NineSliceRenderer.field_a[nk.field_c])) {
                 CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (CipheredBitPacketBuffer.field_w >= cj.field_a &&
+                if (CipheredBitPacketBuffer.field_w >= Base37DisplayNameDecoder.field_a &&
                   NineSliceRenderer.field_a[(1 + nk.field_c) % var2_int] == null) {
                   CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w - 1;
                 }
               }
             }
-            if (cj.field_a <= CipheredBitPacketBuffer.field_w) {
+            if (Base37DisplayNameDecoder.field_a <= CipheredBitPacketBuffer.field_w) {
               StatefulSpriteWidgetRenderer.field_w = nk.field_c;
               if (ChatMessage.field_g) {
                 nk.field_c = nk.field_c + 1;
@@ -69,42 +69,42 @@ final class NineSliceFrame {
                   nk.field_c = nk.field_c + var2_int;
                 }
               }
-              CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w - cj.field_a;
+              CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w - Base37DisplayNameDecoder.field_a;
             }
-            if (CipheredBitPacketBuffer.field_w > cj.field_c) {
+            if (CipheredBitPacketBuffer.field_w > Base37DisplayNameDecoder.field_c) {
               ChatMessage.field_g = true;
             }
           }
           if (MatchingFieldValidator.field_l != null) {
             var3 = -(MatchingFieldValidator.field_l.field_x / 2) + 357;
             var4 = 0;
-            if (0 != gh.field_c &&
+            if (0 != ClientInputTiming.field_c &&
               var3 < oc.field_e &&
               oc.field_e < MatchingFieldValidator.field_l.field_y + var3) {
               if (-MatchingFieldValidator.field_l.field_v + 269 < FullscreenNoticeType.field_b &&
                 269 > FullscreenNoticeType.field_b) {
                 ChatMessage.field_g = false;
                 var4 = 1;
-                CipheredBitPacketBuffer.field_w = cj.field_a;
+                CipheredBitPacketBuffer.field_w = Base37DisplayNameDecoder.field_a;
               }
               if (FullscreenNoticeType.field_b > 586 &&
                 FullscreenNoticeType.field_b < MatchingFieldValidator.field_l.field_v + 586) {
                 var4 = 1;
-                CipheredBitPacketBuffer.field_w = cj.field_a;
+                CipheredBitPacketBuffer.field_w = Base37DisplayNameDecoder.field_a;
                 ChatMessage.field_g = true;
               }
             }
             if (var4 == 0 &&
-              CipheredBitPacketBuffer.field_w > cj.field_c &&
+              CipheredBitPacketBuffer.field_w > Base37DisplayNameDecoder.field_c &&
               KeyHandler.field_a > var3 &&
               MatchingFieldValidator.field_l.field_y + var3 > KeyHandler.field_a) {
               if (ni.field_e > 269 - MatchingFieldValidator.field_l.field_v &&
                 ni.field_e < 269) {
-                CipheredBitPacketBuffer.field_w = cj.field_c;
+                CipheredBitPacketBuffer.field_w = Base37DisplayNameDecoder.field_c;
               }
               if (ni.field_e > 586 &&
                 586 + MatchingFieldValidator.field_l.field_v > ni.field_e) {
-                CipheredBitPacketBuffer.field_w = cj.field_c;
+                CipheredBitPacketBuffer.field_w = Base37DisplayNameDecoder.field_c;
               }
             }
           }
@@ -297,7 +297,7 @@ final class NineSliceFrame {
               SessionInputState.field_j[1] = 5;
             }
           } else {
-            var3_int = ChatMessage.wrapBalancedText(IntrusiveNode.field_d, LoginInterfaceSupport.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, LoginCredentialsFactory.substituteIndexedPlaceholders(le.field_q, 0, new String[]{"<br><%0><br>"}));
+            var3_int = ChatMessage.wrapBalancedText(IntrusiveNode.field_d, LoginInterfaceSupport.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, LoginCredentialsFactory.substituteIndexedPlaceholders(PendingByteArrayRequest.field_q, 0, new String[]{"<br><%0><br>"}));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(WidgetThemeAndTooltipStyle.field_m[var5])) {
@@ -435,9 +435,9 @@ final class NineSliceFrame {
               var5Lifetime3 = var5Lifetime3 + Base37LoginCredentials.field_f;
               var8Lifetime1 = DualLinkDequeIterator.field_b - (var7Lifetime2 >> 1);
               ProjectileAndImpactEffect.field_o[var4Lifetime3] = new int[4];
-              ProjectileAndImpactEffect.field_o[var4Lifetime3][0] = var8Lifetime1 - le.field_k;
+              ProjectileAndImpactEffect.field_o[var4Lifetime3][0] = var8Lifetime1 - PendingByteArrayRequest.field_k;
               ProjectileAndImpactEffect.field_o[var4Lifetime3][1] = var5Lifetime3;
-              ProjectileAndImpactEffect.field_o[var4Lifetime3][2] = var7Lifetime2 + (le.field_k << 1);
+              ProjectileAndImpactEffect.field_o[var4Lifetime3][2] = var7Lifetime2 + (PendingByteArrayRequest.field_k << 1);
               ProjectileAndImpactEffect.field_o[var4Lifetime3][3] = IsaacRandom.field_a + (Base37LoginCredentials.field_h << 1);
               var5Lifetime3 = var5Lifetime3 + (Base37LoginCredentials.field_f + ((Base37LoginCredentials.field_h << 1) + IsaacRandom.field_a));
             } else {

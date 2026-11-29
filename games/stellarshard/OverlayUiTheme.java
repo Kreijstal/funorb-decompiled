@@ -9,12 +9,12 @@ final class OverlayUiTheme {
 
     final static void showAccountOptions(byte param0) {
         if (param0 >= 54) {
-          sf.field_f.replaceContent(new GuestPlayConfirmationForm(), 23143);
+          AccountDialogState.field_f.replaceContent(new GuestPlayConfirmationForm(), 23143);
           return;
         }
         BitmapFont var2 = (BitmapFont) null;
         OverlayUiTheme.configureOverlayTheme(-26, (NineSliceFrame) null, -94, -80, -18, 102, -121, (NineSliceFrame) null, (BitmapFont) null, (byte) 5, 41, -60, 79, (NineSliceFrame) null, -121, 122, 103, 36, 121, (BitmapFont) null, 37);
-        sf.field_f.replaceContent(new GuestPlayConfirmationForm(), 23143);
+        AccountDialogState.field_f.replaceContent(new GuestPlayConfirmationForm(), 23143);
     }
 
     public final String toString() {

@@ -16,10 +16,10 @@ final class PcmOutputWorker implements Runnable {
         AchievementUnlockRequest var3 = null;
         int var2 = stellarshard.field_B;
         try {
-          var3 = (AchievementUnlockRequest) (tf.field_a.beginForward(-92));
+          var3 = (AchievementUnlockRequest) (ResourceDataSupport.field_a.beginForward(-92));
           while (var3 != null) {
             EmailLoginCredentials.queueAchievementUnlock(var3, 58, 5);
-            var3 = (AchievementUnlockRequest) (tf.field_a.nextForward((byte) 109));
+            var3 = (AchievementUnlockRequest) (ResourceDataSupport.field_a.nextForward((byte) 109));
           }
           if (param0 != -125) {
             PcmOutputWorker.a((byte) 102);

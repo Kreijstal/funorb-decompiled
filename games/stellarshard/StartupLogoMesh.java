@@ -275,7 +275,7 @@ final class StartupLogoMesh {
         var20 = stellarshard.field_B;
         try {
           param0.normalizeCanvas();
-          var3_int = NanoFrameTimer.a((byte) -61, param0.field_z[0]);
+          var3_int = NanoFrameTimer.packSpriteBlueGreenNibbles((byte) -61, param0.field_z[0]);
           var4 = var3_int >> 2 & 63;
           if (var4 > 0) {
             throw new IllegalArgumentException();
@@ -293,7 +293,7 @@ final class StartupLogoMesh {
           while (!(decompiledNaturalLoopExit0 = (var8_int > var5))) {
             incrementValue$0 = var6;
             var6++;
-            var7 = var7 + var9 * NanoFrameTimer.a((byte) -61, param0.field_z[incrementValue$0]);
+            var7 = var7 + var9 * NanoFrameTimer.packSpriteBlueGreenNibbles((byte) -61, param0.field_z[incrementValue$0]);
             stackIn_12_0 = var9 * 255;
             if (var20 == 0) {
               var9 = stackIn_12_0;
@@ -319,7 +319,7 @@ final class StartupLogoMesh {
               while (var11 < 4) {
                 incrementValue$1 = var6;
                 var6++;
-                var10 = var10 + NanoFrameTimer.a((byte) -61, param0.field_z[incrementValue$1]) * var12;
+                var10 = var10 + NanoFrameTimer.packSpriteBlueGreenNibbles((byte) -61, param0.field_z[incrementValue$1]) * var12;
                 var12 = var12 * 255;
                 var11++;
               }
@@ -331,20 +331,20 @@ final class StartupLogoMesh {
               var9Lifetime1++;
               continue scanLoop1;
             }
-            var9Lifetime1 = 255 * NanoFrameTimer.a((byte) -61, param0.field_z[var6]) + NanoFrameTimer.a((byte) -61, param0.field_z[var6 + 1]);
+            var9Lifetime1 = 255 * NanoFrameTimer.packSpriteBlueGreenNibbles((byte) -61, param0.field_z[var6]) + NanoFrameTimer.packSpriteBlueGreenNibbles((byte) -61, param0.field_z[var6 + 1]);
             var6 += 2;
-            var10 = 255 * NanoFrameTimer.a((byte) -61, param0.field_z[var6]) + NanoFrameTimer.a((byte) -61, param0.field_z[var6 + 1]);
+            var10 = 255 * NanoFrameTimer.packSpriteBlueGreenNibbles((byte) -61, param0.field_z[var6]) + NanoFrameTimer.packSpriteBlueGreenNibbles((byte) -61, param0.field_z[var6 + 1]);
             var6 += 2;
-            var11 = 255 * NanoFrameTimer.a((byte) -61, param0.field_z[var6]) + NanoFrameTimer.a((byte) -61, param0.field_z[1 + var6]);
+            var11 = 255 * NanoFrameTimer.packSpriteBlueGreenNibbles((byte) -61, param0.field_z[var6]) + NanoFrameTimer.packSpriteBlueGreenNibbles((byte) -61, param0.field_z[1 + var6]);
             var6 += 2;
-            stackIn_29_0 = NanoFrameTimer.a((byte) -61, param0.field_z[var6]) * 255 + NanoFrameTimer.a((byte) -61, param0.field_z[1 + var6]);
+            stackIn_29_0 = NanoFrameTimer.packSpriteBlueGreenNibbles((byte) -61, param0.field_z[var6]) * 255 + NanoFrameTimer.packSpriteBlueGreenNibbles((byte) -61, param0.field_z[1 + var6]);
             break;
           }
           var12Lifetime1 = stackIn_29_0;
           var6 += 2;
-          var13 = NanoFrameTimer.a((byte) -61, param0.field_z[var6]) * 255 + NanoFrameTimer.a((byte) -61, param0.field_z[1 + var6]);
+          var13 = NanoFrameTimer.packSpriteBlueGreenNibbles((byte) -61, param0.field_z[var6]) * 255 + NanoFrameTimer.packSpriteBlueGreenNibbles((byte) -61, param0.field_z[1 + var6]);
           var6 += 2;
-          var14 = NanoFrameTimer.a((byte) -61, param0.field_z[var6]) * 255 + NanoFrameTimer.a((byte) -61, param0.field_z[var6 + 1]);
+          var14 = NanoFrameTimer.packSpriteBlueGreenNibbles((byte) -61, param0.field_z[var6]) * 255 + NanoFrameTimer.packSpriteBlueGreenNibbles((byte) -61, param0.field_z[var6 + 1]);
           var6 += 2;
           var15 = new Sprite(var13, var14);
           var15.field_t = var9Lifetime1;
@@ -360,7 +360,7 @@ final class StartupLogoMesh {
               if (var5 >= var18) {
                 incrementValue$2 = var6;
                 var6++;
-                var17 = var17 + var19 * NanoFrameTimer.a((byte) -61, param0.field_z[incrementValue$2]);
+                var17 = var17 + var19 * NanoFrameTimer.packSpriteBlueGreenNibbles((byte) -61, param0.field_z[incrementValue$2]);
                 var19 = var19 * 255;
                 var18++;
                 if (var20 == 0) {
@@ -472,7 +472,7 @@ final class StartupLogoMesh {
               return;
             }
             if (var2 != 4) {
-              GameEntity.reportClientError(106, "F1: " + bh.b((byte) -108), (Throwable) null);
+              GameEntity.reportClientError(106, "F1: " + LoginMethodPreference.formatInboundPacketDebug((byte) -108), (Throwable) null);
               IntrusiveDeque.c(-2290);
               return;
             }

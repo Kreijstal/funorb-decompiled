@@ -207,7 +207,7 @@ abstract class RasterBuffer {
                   var21 = param0.field_e[var19];
                   var22Lifetime2 = param0.field_K[var19];
                   WidgetThemeAndTooltipStyle.field_f[var19] = var13 * var21 + var20 * var10 + var16 * var22Lifetime2 >> 16;
-                  le.field_m[var19] = var17 * var22Lifetime2 + (var14 * var21 + var20 * var11) >> 16;
+                  PendingByteArrayRequest.field_m[var19] = var17 * var22Lifetime2 + (var14 * var21 + var20 * var11) >> 16;
                   fl.field_d[var19] = var20 * var12 - (-(var15 * var21) - var18 * var22Lifetime2) >> 16;
                   var19++;
                 }

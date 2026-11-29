@@ -61,7 +61,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     public SocketArchiveNetworkClient() {
     }
 
-    final static int a(String param0, int param1, boolean param2, String param3, byte param4, boolean param5) {
+    final static int pollGameLogin(String param0, int param1, boolean param2, String param3, byte param4, boolean param5) {
         try {
           int stackIn_5_0 = 0;
           int stackIn_29_0 = 0;
@@ -100,15 +100,15 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             }
             if (GzipDecompressor.field_d == AlphaWidgetContainer.field_C) {
               if (!param5) {
-                le.field_n = LoginCredentialsFactory.createLoginCredentialsFromText(param0, (byte) -117, false, param3);
+                PendingByteArrayRequest.field_n = LoginCredentialsFactory.createLoginCredentialsFromText(param0, (byte) -117, false, param3);
               } else {
                 var11 = (String) null;
-                le.field_n = ArchiveProvider.a(WhirlpoolHasher.field_a, (String) null, -124, param0, false);
+                PendingByteArrayRequest.field_n = ArchiveProvider.a(WhirlpoolHasher.field_a, (String) null, -124, param0, false);
               }
               StandardContentDialog.field_fb.position = 0;
               StandardContentDialog.field_fb.writeByte(false, 14);
-              StandardContentDialog.field_fb.writeByte(false, le.field_n.getCredentialKind(160).field_h);
-              ue.a((byte) 114, -1);
+              StandardContentDialog.field_fb.writeByte(false, PendingByteArrayRequest.field_n.getCredentialKind(160).field_h);
+              GamePacketState.flushGamePackets((byte) 114, -1);
               GzipDecompressor.field_d = RankingRowSorter.field_a;
             }
             var6_int = 119 / ((param4 + 28) / 43);
@@ -120,7 +120,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 GzipDecompressor.field_d = vg.field_p;
               } else {
                 GzipDecompressor.field_d = ClientClock.field_a;
-                ue.field_b = -1;
+                GamePacketState.field_b = -1;
                 TextHotspotBounds.field_t = var7;
               }
             }
@@ -128,7 +128,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               GameEntity.readPendingGameSocketBytes(64, 8)) {
               ob.field_a = EditableTextField.field_N.readLong(0);
               EditableTextField.field_N.position = 0;
-              ValidationStatusWidget.a(54, param2, le.field_n, param1, param5);
+              ValidationStatusWidget.a(54, param2, PendingByteArrayRequest.field_n, param1, param5);
               GzipDecompressor.field_d = lb.field_o;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -142,7 +142,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 var7Lifetime1 != 1) {
                 if (8 != var7Lifetime1) {
                   GzipDecompressor.field_d = ClientClock.field_a;
-                  ue.field_b = -1;
+                  GamePacketState.field_b = -1;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -153,7 +153,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 }
               }
               if (decompiledFrameRemainder0) {
-                ue.field_b = -1;
+                GamePacketState.field_b = -1;
                 GzipDecompressor.field_d = AccountNameAvailabilityValidator.field_m;
               }
             }
@@ -170,10 +170,10 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
               if (!param5) {
                 stackIn_42_0 = ((8 & var8) != 0);
-                wd.field_c = stackIn_42_0;
+                AccountCreationActions.field_c = stackIn_42_0;
                 stackIn_45_0 = ((var8 & 4) != 0);
                 PendingRankingListRequest.field_n = stackIn_45_0;
-                if (wd.field_c) {
+                if (AccountCreationActions.field_c) {
                 }
               }
               if (ProxyAuthenticationRequiredException.field_b) {
@@ -181,9 +181,9 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 EditableTextField.field_N.readUnsignedByte(4);
                 EditableTextField.field_N.readInt(false);
                 ClientFrameRateSupport.field_a = EditableTextField.field_N.readUnsignedShort((byte) 107);
-                bf.field_a = new byte[ClientFrameRateSupport.field_a];
+                IndexedSpriteSheetLoader.field_a = new byte[ClientFrameRateSupport.field_a];
                 for (var9 = 0; ClientFrameRateSupport.field_a > var9; var9++) {
-                  bf.field_a[var9] = EditableTextField.field_N.readByte(102);
+                  IndexedSpriteSheetLoader.field_a[var9] = EditableTextField.field_N.readByte(102);
                 }
               }
               ArchiveProvider.field_b = EditableTextField.field_N.readString((byte) 97);
@@ -191,8 +191,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               wb.field_b = Base37LoginCredentials.normalizeAccountName(var12, false);
               EmailDomainLabelValidator.field_c = EditableTextField.field_N.readUnsignedByte(4);
               GzipDecompressor.field_d = LoginPanel.field_O;
-              if (le.field_n.getCredentialKind(160) != WidgetThemeAndTooltipStyle.field_s) {
-                if (le.field_n.getCredentialKind(160) == MatchingFieldValidator.field_o) {
+              if (PendingByteArrayRequest.field_n.getCredentialKind(160) != WidgetThemeAndTooltipStyle.field_s) {
+                if (PendingByteArrayRequest.field_n.getCredentialKind(160) == MatchingFieldValidator.field_o) {
                   ArchiveGroupLoadingStatus.field_d.rememberLoginMethod(EmailLoginCredentials.getActiveApplet((byte) -34), (byte) 73);
                 }
               } else {
@@ -212,7 +212,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(new Object[]{cj.decodeBase37DisplayName(WhirlpoolHasher.field_a, (byte) -66)}, false, "zap", EmailLoginCredentials.getActiveApplet((byte) -62));
+                  JavaScriptBridge.callWithArguments(new Object[]{Base37DisplayNameDecoder.decodeBase37DisplayName(WhirlpoolHasher.field_a, (byte) -66)}, false, "zap", EmailLoginCredentials.getActiveApplet((byte) -62));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var9_ref_Throwable = decompiledCaughtException;
@@ -257,9 +257,9 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 stackIn_92_0 = 3;
                 return stackIn_92_0;
               }
-              var7Lifetime2 = ue.field_d;
-              ue.field_d = wd.field_a;
-              wd.field_a = var7Lifetime2;
+              var7Lifetime2 = GamePacketState.field_d;
+              GamePacketState.field_d = AccountCreationActions.field_a;
+              AccountCreationActions.field_a = var7Lifetime2;
               PendingRankingListRequest.field_u = true;
             }
             stackIn_94_0 = -1;
@@ -545,9 +545,9 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static void h(int param0) {
+    final static void initializeStandaloneSession(int param0) {
         if (param0 > -124) {
-          SocketArchiveNetworkClient.g(-16);
+          SocketArchiveNetworkClient.takeNameValidationResponse(-16);
         }
         if (!OverlayUiTheme.field_a) {
           throw new IllegalStateException();
@@ -661,7 +661,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         this.field_p = (byte)(int)(1.0 + Math.random() * 255.0);
     }
 
-    final static void c(byte param0) {
+    final static void drawMembershipBenefitsScreen(byte param0) {
         int var1_int = 0;
         int var2 = 0;
         Sprite var2_ref_pb = null;
@@ -739,9 +739,9 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             var12 = new Sprite(195, 221);
             var6 = var12.field_v / 2;
             var12.bindAsRenderTarget();
-            IndexedSpriteState.field_h.drawCentred(LoginCredentialsFactory.substituteIndexedPlaceholders(NetworkArchiveRequest.field_E, 0, new String[]{vd.field_d}), var6, 40, 16777215, -1);
-            ArchiveLoadingProgress.field_f.drawCentred(LoginCredentialsFactory.substituteIndexedPlaceholders(MenuAndResultText.field_c, 0, new String[]{vd.field_d}), var6, 60, 16777215, -1);
-            IndexedSpriteState.field_h.drawCentred(LoginCredentialsFactory.substituteIndexedPlaceholders(vd.field_a, 0, new String[]{vg.field_r}), var6, 110, 16777215, -1);
+            IndexedSpriteState.field_h.drawCentred(LoginCredentialsFactory.substituteIndexedPlaceholders(NetworkArchiveRequest.field_E, 0, new String[]{ChatHistory.field_d}), var6, 40, 16777215, -1);
+            ArchiveLoadingProgress.field_f.drawCentred(LoginCredentialsFactory.substituteIndexedPlaceholders(MenuAndResultText.field_c, 0, new String[]{ChatHistory.field_d}), var6, 60, 16777215, -1);
+            IndexedSpriteState.field_h.drawCentred(LoginCredentialsFactory.substituteIndexedPlaceholders(ChatHistory.field_a, 0, new String[]{vg.field_r}), var6, 110, 16777215, -1);
             ArchiveLoadingProgress.field_f.drawCentred(LoginCredentialsFactory.substituteIndexedPlaceholders(NetworkGameClient.field_t, 0, new String[]{vg.field_r}), var6, 130, 16777215, -1);
             IndexedSpriteState.field_h.drawCentred(FlightControlTextAndShipSprites.field_b, var6, 180, 16777215, -1);
             ArchiveLoadingProgress.field_f.drawCentred(SocketConnector.field_d, var6, 200, 16777215, -1);
@@ -963,11 +963,11 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static Boolean g(int param0) {
+    final static Boolean takeNameValidationResponse(int param0) {
         Boolean var1 = SliderWidget.field_M;
         SliderWidget.field_M = null;
         if (param0 >= -111) {
-          SocketArchiveNetworkClient.g(115);
+          SocketArchiveNetworkClient.takeNameValidationResponse(115);
         }
         return var1;
     }

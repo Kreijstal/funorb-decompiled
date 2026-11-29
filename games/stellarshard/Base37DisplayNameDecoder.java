@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cj {
+final class Base37DisplayNameDecoder {
     static int field_c;
     static int field_d;
     static int field_a;
     static AccountPasswordRules field_b;
 
-    final static void b(int param0) {
+    final static void checkReservedMenuActionGuard(int param0) {
         if (param0 > -1) {
-          cj.a(-25, -30, -99, -115);
+          Base37DisplayNameDecoder.createWidgetBevelSprites(-25, -30, -99, -115);
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3) {
+    final static Sprite[] createWidgetBevelSprites(int param0, int param1, int param2, int param3) {
         if (param3 == -17768) {
           return DisplayMode.a(param1, param0, 1, -128, param2);
         }

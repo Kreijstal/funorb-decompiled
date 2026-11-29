@@ -4,7 +4,7 @@
 final class ArchiveGroupLoadingStatus {
     static boolean field_a;
     static volatile int field_e;
-    static bh field_d;
+    static LoginMethodPreference field_d;
     static int[] field_c;
     static String field_b;
 
@@ -78,7 +78,7 @@ final class ArchiveGroupLoadingStatus {
     static {
         field_e = -1;
         field_a = false;
-        field_d = new bh("usename");
+        field_d = new LoginMethodPreference("usename");
         field_b = "Connection lost - attempting to reconnect";
     }
 }

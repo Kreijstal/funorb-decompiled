@@ -105,7 +105,7 @@ final class ScorePopup {
         if (this.x < -384.0) {
           if (this.value > 0) {
             TooltipUpdater.field_a = TooltipUpdater.field_a - this.value;
-            te.field_c = te.field_c + this.value;
+            MembershipOfferArtwork.field_c = MembershipOfferArtwork.field_c + this.value;
           }
           return null;
         }
@@ -114,12 +114,12 @@ final class ScorePopup {
             return null;
           }
           EmailFormatValidator.field_k = EmailFormatValidator.field_k + this.value;
-          te.field_c = te.field_c + this.value;
+          MembershipOfferArtwork.field_c = MembershipOfferArtwork.field_c + this.value;
           return null;
         }
         if (this.y < -304.0) {
           if (this.value > 0) {
-            te.field_c = te.field_c + this.value;
+            MembershipOfferArtwork.field_c = MembershipOfferArtwork.field_c + this.value;
             TooltipUpdater.field_a = TooltipUpdater.field_a - this.value;
           }
           return null;
@@ -130,7 +130,7 @@ final class ScorePopup {
         if (this.value <= 0) {
           return null;
         }
-        te.field_c = te.field_c + this.value;
+        MembershipOfferArtwork.field_c = MembershipOfferArtwork.field_c + this.value;
         EmailFormatValidator.field_k = EmailFormatValidator.field_k + this.value;
         return null;
     }
@@ -144,7 +144,7 @@ final class ScorePopup {
         if (this.value <= 0) {
           var4 = ModalDialogHost.field_A;
           if (this.value == -1) {
-            var4 = gf.field_a;
+            var4 = AppletPageLauncher.field_a;
           }
           if (-2 == this.value) {
             var4 = PacketBuffer.field_l;
@@ -168,7 +168,7 @@ final class ScorePopup {
             var4 = LoginInterfaceSupport.field_a;
           }
           if (this.value == -9) {
-            var4 = te.field_b;
+            var4 = MembershipOfferArtwork.field_b;
           }
           if (this.value == -10) {
             var4 = CipheredBitPacketBuffer.field_x;

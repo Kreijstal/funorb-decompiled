@@ -160,9 +160,9 @@ final class ChatMessage {
         } else {
           this.field_k = null;
         }
-        this.field_r = k.field_d;
+        this.field_r = StartupFrameResources.field_d;
         this.field_m = IntrusiveDequeCursor.field_b;
-        this.field_i = il.field_w;
+        this.field_i = PasswordFieldRenderer.field_w;
         this.field_p = ValidationStatusIcon.field_J;
         this.field_d = HighscoreResponseHandler.field_d;
         this.field_n = oe.field_d;
