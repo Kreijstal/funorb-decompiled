@@ -40,7 +40,7 @@ final class dn extends IntrusiveNode {
           if (this.field_v <= 0) {
             return false;
           }
-          if (!je.field_I[(this.field_p >> 4) / 32][(this.field_o >> 4) / 32].field_a) {
+          if (!MineTile.field_I[(this.field_p >> 4) / 32][(this.field_o >> 4) / 32].field_a) {
             return false;
           }
           return true;
@@ -63,7 +63,7 @@ final class dn extends IntrusiveNode {
         if (this.field_v <= 0) {
           return false;
         }
-        if (!je.field_I[(this.field_p >> 4) / 32][(this.field_o >> 4) / 32].field_a) {
+        if (!MineTile.field_I[(this.field_p >> 4) / 32][(this.field_o >> 4) / 32].field_a) {
           return false;
         }
         return true;
@@ -159,7 +159,7 @@ final class dn extends IntrusiveNode {
         int var2 = -li.field_c + (this.field_p >> 4);
         int var3 = 56 % ((param0 - 21) / 42);
         int var4 = -ClientException.field_d + (this.field_o >> 4);
-        je.field_B[this.field_q % je.field_B.length].b(-120, var2, 2048, 65535 & this.field_u, var4);
+        MineTile.field_B[this.field_q % MineTile.field_B.length].b(-120, var2, 2048, 65535 & this.field_u, var4);
     }
 
     final static int a(String param0, boolean param1, int param2, String param3, String param4, int param5, int param6) {

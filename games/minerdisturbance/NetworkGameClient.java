@@ -546,7 +546,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         kb.field_c = this.field_r;
         ConfirmedEmailAvailabilityValidator.a(122, kb.field_c);
         qg.a(qa.field_a, this.field_t, this.field_B, param1, this.field_y, this.field_u, this.field_o, this.field_s, this.field_x, 5000, true, param0, 5000, kb.field_c);
-        q.a(this.field_t, qa.field_a, kb.field_c, this.field_s, this.field_o, param1, 20, this.field_B, this.field_y);
+        MineGridAndClientState.initializeAppletClientComponents(this.field_t, qa.field_a, kb.field_c, this.field_s, this.field_o, param1, 20, this.field_B, this.field_y);
         km.initializePunctuationKeyMappings((byte) 109);
         pf.field_e = oh.createMouseWheelInput((byte) 119);
         ab.a((byte) -13, ef.field_c);

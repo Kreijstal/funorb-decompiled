@@ -62,7 +62,7 @@ final class PasswordValidator extends TextFieldValidator {
           }
           var5 = var4;
           if (FrameTimer.a(-78, var5)) {
-            stackIn_6_0 = q.field_a;
+            stackIn_6_0 = MineGridAndClientState.field_a;
             return stackIn_6_0;
           }
           if (bi.a(0, var5)) {
@@ -91,7 +91,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_26_0;
           }
           if (!DisplayNameSelectionPanel.a(var7, var5, 14965)) {
-            return q.field_a;
+            return MineGridAndClientState.field_a;
           }
           stackIn_30_0 = tc.field_r;
           return stackIn_30_0;

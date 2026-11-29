@@ -3,7 +3,7 @@
  */
 final class ug implements uj {
     static String field_b;
-    static bf field_a;
+    static MineEditorTools field_a;
 
     public static void clearStaticReferences(byte param0) {
         if (param0 <= 41) {

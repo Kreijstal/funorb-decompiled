@@ -177,7 +177,7 @@ class AudioOutput {
           if (var1 != 0) {
             field_b.field_b = true;
             while (field_b.field_i) {
-              gf.sleepMillis(50L, -10309);
+              MineEntity.sleepMillis(50L, -10309);
             }
             field_b = null;
           }

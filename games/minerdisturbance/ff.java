@@ -20,13 +20,13 @@ final class ff {
             nj.a(!param0);
           } else {
             if (GzipDecompressor.field_b.field_K &&
-              q.field_c <= 11) {
+              MineGridAndClientState.field_c <= 11) {
               nj.a(true);
             }
           }
         } else {
           if (GzipDecompressor.field_b.field_K &&
-            q.field_c <= 11) {
+            MineGridAndClientState.field_c <= 11) {
             nj.a(true);
           }
         }

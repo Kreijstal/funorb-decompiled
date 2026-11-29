@@ -171,7 +171,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           }
           for (var3_int = 0; var3_int < 50; var3_int++) {
             if (null != param1.field_p.peekEvent()) {
-              gf.sleepMillis(1L, -10309);
+              MineEntity.sleepMillis(1L, -10309);
               continue;
             }
             break;

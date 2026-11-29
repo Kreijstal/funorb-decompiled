@@ -11,12 +11,12 @@ final class df {
         nb.field_i[param0].b((byte) -81);
         mc.field_w = param2;
         if (param1 == 5494) {
-          q.field_c = param0;
+          MineGridAndClientState.field_c = param0;
           AlphaWidgetContainer.field_J = param0;
           return;
         }
         df.clearStaticReferences((byte) -76);
-        q.field_c = param0;
+        MineGridAndClientState.field_c = param0;
         AlphaWidgetContainer.field_J = param0;
     }
 

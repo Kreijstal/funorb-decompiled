@@ -611,7 +611,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "loseProgress");
                 if (var2 != null) {
-                  bf.field_a = FullscreenStatusDialog.a(var2, 6);
+                  MineEditorTools.field_a = FullscreenStatusDialog.a(var2, 6);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingsStrings,0,0");
                 if (null != var2) {

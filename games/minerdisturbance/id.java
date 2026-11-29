@@ -97,7 +97,7 @@ final class id {
     id(boolean param0) {
         this.field_h = mk.field_a;
         this.field_m = CrossfadingMidiPcmStream.field_x;
-        this.field_e = bf.field_c;
+        this.field_e = MineEditorTools.field_c;
         this.field_k = il.field_v;
         this.field_d = ig.field_e;
         this.field_g = pf.field_i;

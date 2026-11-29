@@ -243,7 +243,7 @@ final class PcmOutputWorker implements Runnable {
                 var2.serviceOutput();
               }
             }
-            gf.sleepMillis(10L, -10309);
+            MineEntity.sleepMillis(10L, -10309);
             Object var5 = (Object) null;
             ContentTransitionDialog.postAwtWakeupEvent(-23765, this.field_c, (Object) null);
           }

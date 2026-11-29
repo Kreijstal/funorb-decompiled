@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bf {
+final class MineEditorTools {
     static int field_d;
     static String field_c;
     private uj[] field_b;
     static String field_a;
 
-    final uj[] e(int param0) {
+    final uj[] getEditorInputTools(int param0) {
         if (param0 != -27555) {
           return (uj[]) null;
         }
@@ -20,7 +20,7 @@ final class bf {
 
     public static void a(int param0) {
         if (param0 != 48) {
-          bf.c(-40);
+          MineEditorTools.c(-40);
           field_c = null;
           field_a = null;
           return;
@@ -29,7 +29,7 @@ final class bf {
         field_a = null;
     }
 
-    final void b(int param0) {
+    final void drawEditorTileCursor(int param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -69,7 +69,7 @@ final class bf {
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
         if (param0 < 91) {
-          bf.a(-21);
+          MineEditorTools.a(-21);
         }
         if (null == MidiPcmStream.field_O) {
           return;
@@ -80,7 +80,7 @@ final class bf {
         }
     }
 
-    final void d(int param0) {
+    final void applyEditorToolToTile(int param0) {
         int var2;
         int var3;
         int var4;
@@ -144,13 +144,13 @@ final class bf {
               mh.field_e[var4][var5].field_v = false;
               mh.field_e[var4][var5].field_b = false;
               if (ha.field_e == 0) {
-                je.field_O.g(var5, var4, 4);
+                MineTile.field_O.g(var5, var4, 4);
               } else {
                 if (ha.field_e == 1) {
-                  je.field_O.c(var5, var4, (byte) -48);
+                  MineTile.field_O.c(var5, var4, (byte) -48);
                 } else {
                   if (ha.field_e == 2) {
-                    je.field_O.h(var4, 4, var5);
+                    MineTile.field_O.h(var4, 4, var5);
                   } else {
                     if (ha.field_e != 3) {
                       if (tb.field_a != 4) {
@@ -160,10 +160,10 @@ final class bf {
                       mh.field_e[var4][var5].field_E = false;
                       mh.field_e[var4][var5].field_v = false;
                       mh.field_e[var4][var5].field_b = false;
-                      SocketArchiveNetworkClient.field_p[jf.b((byte) 100)] = new gf(var4, var5, om.field_g);
+                      SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 100)] = new MineEntity(var4, var5, om.field_g);
                       return;
                     }
-                    je.field_O.d(var5, var4, -5);
+                    MineTile.field_O.d(var5, var4, -5);
                   }
                 }
               }
@@ -173,13 +173,13 @@ final class bf {
               mh.field_e[var4][var5].field_E = false;
               mh.field_e[var4][var5].field_v = false;
               mh.field_e[var4][var5].field_b = false;
-              SocketArchiveNetworkClient.field_p[jf.b((byte) 100)] = new gf(var4, var5, om.field_g);
+              SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 100)] = new MineEntity(var4, var5, om.field_g);
             }
             return;
           }
           return;
         }
-        this.b(94);
+        this.drawEditorTileCursor(94);
         if (tb.field_a == 0) {
           return;
         }
@@ -236,13 +236,13 @@ final class bf {
           mh.field_e[var4Lifetime1][var5Lifetime1].field_v = false;
           mh.field_e[var4Lifetime1][var5Lifetime1].field_b = false;
           if (ha.field_e == 0) {
-            je.field_O.g(var5Lifetime1, var4Lifetime1, 4);
+            MineTile.field_O.g(var5Lifetime1, var4Lifetime1, 4);
           } else {
             if (ha.field_e == 1) {
-              je.field_O.c(var5Lifetime1, var4Lifetime1, (byte) -48);
+              MineTile.field_O.c(var5Lifetime1, var4Lifetime1, (byte) -48);
             } else {
               if (ha.field_e == 2) {
-                je.field_O.h(var4Lifetime1, 4, var5Lifetime1);
+                MineTile.field_O.h(var4Lifetime1, 4, var5Lifetime1);
               } else {
                 if (ha.field_e != 3) {
                   if (tb.field_a != 4) {
@@ -252,10 +252,10 @@ final class bf {
                   mh.field_e[var4Lifetime1][var5Lifetime1].field_E = false;
                   mh.field_e[var4Lifetime1][var5Lifetime1].field_v = false;
                   mh.field_e[var4Lifetime1][var5Lifetime1].field_b = false;
-                  SocketArchiveNetworkClient.field_p[jf.b((byte) 100)] = new gf(var4Lifetime1, var5Lifetime1, om.field_g);
+                  SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 100)] = new MineEntity(var4Lifetime1, var5Lifetime1, om.field_g);
                   return;
                 }
-                je.field_O.d(var5Lifetime1, var4Lifetime1, -5);
+                MineTile.field_O.d(var5Lifetime1, var4Lifetime1, -5);
               }
             }
           }
@@ -265,11 +265,11 @@ final class bf {
           mh.field_e[var4Lifetime1][var5Lifetime1].field_E = false;
           mh.field_e[var4Lifetime1][var5Lifetime1].field_v = false;
           mh.field_e[var4Lifetime1][var5Lifetime1].field_b = false;
-          SocketArchiveNetworkClient.field_p[jf.b((byte) 100)] = new gf(var4Lifetime1, var5Lifetime1, om.field_g);
+          SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 100)] = new MineEntity(var4Lifetime1, var5Lifetime1, om.field_g);
         }
     }
 
-    bf() {
+    MineEditorTools() {
         this.field_b = new uj[23];
         this.field_b[0] = (uj) ((Object) new v());
         this.field_b[1] = (uj) ((Object) new pj());

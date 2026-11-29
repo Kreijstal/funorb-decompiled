@@ -41,7 +41,7 @@ final class oc extends hn {
           if (tk.field_a) {
             if (-1 == AlphaWidgetContainer.field_J ||
               nb.field_i[AlphaWidgetContainer.field_J].c(-41)) {
-              stackIn_13_0 = (11 >= q.field_c) ? 0 : 1;
+              stackIn_13_0 = (11 >= MineGridAndClientState.field_c) ? 0 : 1;
               var1_int = stackIn_13_0;
               if (var1_int == 0) {
                 EditableTextField.field_L = EditableTextField.field_L - 32;
@@ -61,14 +61,14 @@ final class oc extends hn {
                   }
                   return;
                 }
-                if (q.field_c != AlphaWidgetContainer.field_J) {
+                if (MineGridAndClientState.field_c != AlphaWidgetContainer.field_J) {
                   ah.field_e = -1;
                   if (AlphaWidgetContainer.field_J == 2) {
                     sn.field_b[0] = null;
                     sn.field_b[1] = null;
                   }
                   mc.field_w = AlphaWidgetContainer.field_J;
-                  AlphaWidgetContainer.field_J = q.field_c;
+                  AlphaWidgetContainer.field_J = MineGridAndClientState.field_c;
                   if (AlphaWidgetContainer.field_J == 5 ||
                     AlphaWidgetContainer.field_J == 2) {
                     mc.field_w = 4;
@@ -154,7 +154,7 @@ final class oc extends hn {
           }
           if (var1_intLifetime1 > -2 &&
             AlphaWidgetContainer.field_J != var1_intLifetime1) {
-            q.field_c = var1_intLifetime1;
+            MineGridAndClientState.field_c = var1_intLifetime1;
             tk.field_a = true;
           }
           boolean decompiledFrameRemainder0 = true;

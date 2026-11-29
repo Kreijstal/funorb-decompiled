@@ -103,7 +103,7 @@ final class jf {
         this.field_a = param1 ? true : false;
     }
 
-    final static int b(byte param0) {
+    final static int findFreeMineEntitySlot(byte param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;

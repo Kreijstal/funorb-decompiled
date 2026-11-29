@@ -1,22 +1,22 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class q {
-    static je[][] field_b;
+final class MineGridAndClientState {
+    static MineTile[][] field_b;
     static int field_c;
     static int field_d;
     static String field_a;
 
-    public static void a(int param0) {
+    public static void clearMineGridReferences(int param0) {
         field_a = null;
-        field_b = (je[][]) null;
+        field_b = (MineTile[][]) null;
         if (param0 != 20) {
           String var2 = (String) null;
-          q.a(-111, (PlatformTaskDispatcher) null, -33, (String) null, 102, -126, -9, 121, -74);
+          MineGridAndClientState.initializeAppletClientComponents(-111, (PlatformTaskDispatcher) null, -33, (String) null, 102, -126, -9, 121, -74);
         }
     }
 
-    final static void a(int param0, PlatformTaskDispatcher param1, int param2, String param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void initializeAppletClientComponents(int param0, PlatformTaskDispatcher param1, int param2, String param3, int param4, int param5, int param6, int param7, int param8) {
         try {
           MusicPatchPcmStream.field_y = param7;
           ProgressDialog.field_fb = param1;

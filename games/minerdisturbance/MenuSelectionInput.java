@@ -391,7 +391,7 @@ final class MenuSelectionInput {
         this.field_g = 0;
         this.field_o = 0;
         if (0 != ContentTransitionDialog.field_ab) {
-          this.field_b = q.field_d;
+          this.field_b = MineGridAndClientState.field_d;
           this.field_d = true;
           this.field_j = ContentTransitionDialog.field_ab;
           this.field_o = ContentTransitionDialog.field_ab;

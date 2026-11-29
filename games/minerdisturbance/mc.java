@@ -52,7 +52,7 @@ final class mc {
         var10 = MinerDisturbance.field_ab;
         var4 = 0;
         if (param2 == -3) {
-          this.field_q.a(3, 0);
+          this.field_q.submitMineHighscore(3, 0);
           this.field_o = true;
           SingleChildWidgetContainer.a((0 != param0), param1 - 140, 4);
           return;
@@ -65,7 +65,7 @@ final class mc {
             }
             this.field_o = true;
             ValidatedTextField.field_V = true;
-            this.field_q.h((byte) 78);
+            this.field_q.resetMineRun((byte) 78);
             PcmResampler.a(false);
             return;
           }

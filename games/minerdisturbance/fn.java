@@ -316,7 +316,7 @@ final class fn extends IntrusiveNode {
           byte[] var2 = (byte[]) null;
           fn.a((byte[]) null, false);
         }
-        return je.field_O.f(hf.field_t, 2, NanoFrameTimer.field_k);
+        return MineTile.field_O.f(hf.field_t, 2, NanoFrameTimer.field_k);
     }
 
     final static void b(int param0, int param1) {

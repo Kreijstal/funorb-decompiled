@@ -88,13 +88,13 @@ final class rb {
         return false;
     }
 
-    final void a(boolean param0, je[][] param1) {
+    final void a(boolean param0, MineTile[][] param1) {
         int var15 = 0;
         int var18 = 0;
-        je dupTemp$0 = null;
-        je dupTemp$1 = null;
-        je dupTemp$2 = null;
-        je dupTemp$3 = null;
+        MineTile dupTemp$0 = null;
+        MineTile dupTemp$1 = null;
+        MineTile dupTemp$2 = null;
+        MineTile dupTemp$3 = null;
         int stackIn_7_0 = 0;
         int stackIn_45_0 = 0;
         int stackIn_114_0 = 0;
@@ -141,8 +141,8 @@ final class rb {
         int var12Lifetime3;
         var19 = MinerDisturbance.field_ab;
         try {
-          if (je.field_H < 2) {
-            je.field_H = 2;
+          if (MineTile.field_H < 2) {
+            MineTile.field_H = 2;
           }
           var20 = new int[]{2147483647, 2147483647, 2147483647};
           var21 = var20;
@@ -150,9 +150,9 @@ final class rb {
           var23 = new int[var20.length];
           var22 = var23;
           var4 = var22;
-          stackIn_7_0 = (je.field_u < je.field_N[cm.field_o]) ? 0 : 1;
+          stackIn_7_0 = (MineTile.field_u < MineTile.field_N[cm.field_o]) ? 0 : 1;
           var5 = stackIn_7_0;
-          for (var6 = -2 + je.field_t * 4; var6 >= -4 + je.field_H * 4; var6--) {
+          for (var6 = -2 + MineTile.field_t * 4; var6 >= -4 + MineTile.field_H * 4; var6--) {
             var7 = var6 >> 2;
             for (var8 = 3; var8 <= 124; var8++) {
               boolean decompiledFrameRemainder0 = true;
@@ -161,8 +161,8 @@ final class rb {
                 if (var5 != 0 &&
                   4 * hf.field_t + 128 < var6) {
                   this.field_c[var9] = 10;
-                  if (32 + je.field_H < je.field_t) {
-                    je.field_t = je.field_t - 1;
+                  if (32 + MineTile.field_H < MineTile.field_t) {
+                    MineTile.field_t = MineTile.field_t - 1;
                   }
                 }
               } else {
@@ -202,7 +202,7 @@ final class rb {
                 if (var11Lifetime2 > 15) {
                   this.field_h[var9] = 0;
                   if (var10 > 1 &&
-                    !je.i(var8, var6 - 1)) {
+                    !MineTile.i(var8, var6 - 1)) {
                     var12Lifetime2 = this.field_c[var9];
                     if (var12Lifetime2 < 10) {
                       this.field_c[-this.field_k + var9] = 1 + var12Lifetime2;
@@ -216,7 +216,7 @@ final class rb {
                   }
                   if (var10 > 1 &&
                     this.field_c[var9 + this.field_k] <= 0 &&
-                    !je.i(var8, 1 + var6)) {
+                    !MineTile.i(var8, 1 + var6)) {
                     this.field_c[var9] = 0;
                     this.field_c[var9 + this.field_k] = var10;
                     var10 = 0;
@@ -226,20 +226,20 @@ final class rb {
                       var12Lifetime2 = stackIn_45_0;
                       if (var12Lifetime2 != 0 &&
                         this.field_c[var9 + 1] < var10 &&
-                        !je.i(1 + var8, var6)) {
+                        !MineTile.i(1 + var8, var6)) {
                         var10--;
                         this.field_c[var9] = var10;
                         this.field_c[1 + var9] = this.field_c[1 + var9] + 1;
                       }
                       if (var10 > this.field_c[-1 + var9] &&
-                        !je.i(-1 + var8, var6)) {
+                        !MineTile.i(-1 + var8, var6)) {
                         var10--;
                         this.field_c[var9] = var10;
                         this.field_c[var9 - 1] = this.field_c[var9 - 1] + 1;
                       }
                       if (var12Lifetime2 == 0 &&
                         var10 > this.field_c[var9 + 1] &&
-                        !je.i(1 + var8, var6)) {
+                        !MineTile.i(1 + var8, var6)) {
                         var10--;
                         this.field_c[var9] = var10;
                         this.field_c[var9 + 1] = this.field_c[var9 + 1] + 1;
@@ -270,8 +270,8 @@ final class rb {
                         lj.field_r = lj.field_r + 25;
                         if ((var8 & 3) == 1 &&
                           (3 & var6) == 1) {
-                          var17 = jf.b((byte) 100);
-                          SocketArchiveNetworkClient.field_p[var17] = new gf(var14Lifetime1 / 4, var15 / 4, 16);
+                          var17 = jf.findFreeMineEntitySlot((byte) 100);
+                          SocketArchiveNetworkClient.field_p[var17] = new MineEntity(var14Lifetime1 / 4, var15 / 4, 16);
                           SocketArchiveNetworkClient.field_p[var17].field_g = 0;
                           SocketArchiveNetworkClient.field_p[var17].field_b = 250;
                         }
@@ -283,7 +283,7 @@ final class rb {
                             if (var18 > 0 &&
                               var17Lifetime1 > 0 &&
                               31 > var17Lifetime1 &&
-                              je.field_t - 1 > var18 &&
+                              MineTile.field_t - 1 > var18 &&
                               param1[var17Lifetime1][var18].field_a) {
                               param1[var17Lifetime1][var18].field_S = true;
                               param1[var17Lifetime1][var18].field_r = 900;
@@ -792,9 +792,9 @@ final class rb {
         return false;
     }
 
-    final void a(int param0, int param1, int param2, je[][] param3) {
-        je dupTemp$0 = null;
-        je dupTemp$1 = null;
+    final void a(int param0, int param1, int param2, MineTile[][] param3) {
+        MineTile dupTemp$0 = null;
+        MineTile dupTemp$1 = null;
         boolean stackIn_7_1 = false;
         int stackIn_65_0 = 0;
         int stackIn_66_1 = 0;
@@ -832,26 +832,26 @@ final class rb {
               for (var8 = 0; 124 >= var8; var8++) {
                 var9 = var8 + this.field_k * var7;
                 if (this.field_b[var9]) {
-                  if (je.i(var8, var7)) {
+                  if (MineTile.i(var8, var7)) {
                     if (!this.field_b[var9 - this.field_k]) {
                       this.field_b[var9 - this.field_k] = true;
                       this.field_b[var9] = false;
                     }
                   } else {
                     if (!this.field_b[var9 + this.field_k] &&
-                      !je.i(var8, var7 + 1)) {
+                      !MineTile.i(var8, var7 + 1)) {
                       this.field_b[var9] = false;
                       this.field_b[this.field_k + var9] = true;
                     } else {
                       var10 = this.field_b[var5_int + var9] ? 1 : 0;
                       var11 = this.field_b[var9 - var5_int] ? 1 : 0;
                       if (var10 == 0 &&
-                        !je.i(var5_int + var8, var7)) {
+                        !MineTile.i(var5_int + var8, var7)) {
                         this.field_b[var9] = false;
                         this.field_b[var9 + var5_int] = true;
                       } else {
                         if (var11 == 0 &&
-                          !je.i(var8 - var5_int, var7)) {
+                          !MineTile.i(var8 - var5_int, var7)) {
                           this.field_b[var9] = false;
                           this.field_b[var9 - var5_int] = true;
                         }
@@ -874,19 +874,19 @@ final class rb {
                     this.field_p[var9] = 64;
                     if (!this.field_m[-this.field_k + var9] &&
                       !this.field_b[-this.field_k + var9] &&
-                      !je.i(var8, var7 - 1)) {
+                      !MineTile.i(var8, var7 - 1)) {
                       this.field_m[var9] = false;
                       this.field_m[var9 - this.field_k] = true;
                     } else {
                       if (!this.field_m[var9 + var5_int] &&
                         !this.field_b[var9 + var5_int] &&
-                        !je.i(var5_int + var8, var7)) {
+                        !MineTile.i(var5_int + var8, var7)) {
                         this.field_m[var9] = false;
                         this.field_m[var9 + var5_int] = true;
                       } else {
                         if (!this.field_m[var9 - var5_int] &&
                           !this.field_b[var9 - var5_int] &&
-                          !je.i(-var5_int + var8, var7)) {
+                          !MineTile.i(-var5_int + var8, var7)) {
                           this.field_m[var9] = false;
                           this.field_m[-var5_int + var9] = true;
                         }
@@ -927,17 +927,17 @@ final class rb {
                   }
                   if (this.field_b[var10Lifetime1]) {
                     if (!this.field_b[var10Lifetime1 + this.field_k] &&
-                      !je.i(var9Lifetime1, var8Lifetime1 + 1)) {
+                      !MineTile.i(var9Lifetime1, var8Lifetime1 + 1)) {
                       this.field_b[var10Lifetime1] = false;
                       this.field_b[this.field_k + var10Lifetime1] = true;
                     } else {
                       if (!this.field_b[var10Lifetime1 + var5_int] &&
-                        !je.i(var9Lifetime1 + var5_int, var8Lifetime1)) {
+                        !MineTile.i(var9Lifetime1 + var5_int, var8Lifetime1)) {
                         this.field_b[var10Lifetime1] = false;
                         this.field_b[var5_int + var10Lifetime1] = true;
                       } else {
                         if (!this.field_b[var10Lifetime1 - var5_int] &&
-                          !je.i(var9Lifetime1 - var5_int, var8Lifetime1)) {
+                          !MineTile.i(var9Lifetime1 - var5_int, var8Lifetime1)) {
                           this.field_b[var10Lifetime1] = false;
                           this.field_b[var10Lifetime1 - var5_int] = true;
                         }
@@ -948,18 +948,18 @@ final class rb {
                 if (this.field_m[var10Lifetime1]) {
                   this.field_p[var10Lifetime1] = 64;
                   if (!this.field_m[-this.field_k + var10Lifetime1] &&
-                    !je.i(var9Lifetime1, var8Lifetime1 - 1) &&
+                    !MineTile.i(var9Lifetime1, var8Lifetime1 - 1) &&
                     !MouseWheelInput.field_b) {
                     this.field_m[var10Lifetime1] = false;
                     this.field_m[var10Lifetime1 - this.field_k] = true;
                   } else {
                     if (!this.field_m[var10Lifetime1 + var5_int] &&
-                      !je.i(var9Lifetime1 + var5_int, var8Lifetime1)) {
+                      !MineTile.i(var9Lifetime1 + var5_int, var8Lifetime1)) {
                       this.field_m[var10Lifetime1] = false;
                       this.field_m[var10Lifetime1 + var5_int] = true;
                     } else {
                       if (!this.i(123, var9Lifetime1 - var5_int, var8Lifetime1) &&
-                        !je.i(-var5_int + var9Lifetime1, var8Lifetime1)) {
+                        !MineTile.i(-var5_int + var9Lifetime1, var8Lifetime1)) {
                         this.field_m[var10Lifetime1] = false;
                         this.field_m[-var5_int + var10Lifetime1] = true;
                       }
@@ -1091,7 +1091,7 @@ final class rb {
         this.field_g[var5] = param3;
     }
 
-    final void a(int param0, boolean param1, je[][] param2, int param3) {
+    final void a(int param0, boolean param1, MineTile[][] param2, int param3) {
         int fieldTemp$0 = 0;
         int var7_int = 0;
         int stackIn_14_0 = 0;
@@ -1165,7 +1165,7 @@ final class rb {
                     this.field_m[var11] = false;
                   }
                   if (!this.field_g[-this.field_k + var11] &&
-                    je.e(var10, 1 + var7_int)) {
+                    MineTile.e(var10, 1 + var7_int)) {
                     this.field_g[var11] = false;
                     this.field_g[var11 - this.field_k] = true;
                   } else {
@@ -1176,20 +1176,20 @@ final class rb {
                     } else {
                       if (!this.field_g[this.field_k + var11] &&
                         !this.field_b[this.field_k + var11] &&
-                        !je.e(var10, var7_int + 1)) {
+                        !MineTile.e(var10, var7_int + 1)) {
                         this.field_g[var11] = false;
                         this.field_g[var11 + this.field_k] = true;
                       } else {
                         if (this.field_g[this.field_k + var11] ||
                           this.field_g[-this.field_k + var11] ||
-                          je.e(var10, var7_int + 1)) {
+                          MineTile.e(var10, var7_int + 1)) {
                           if (!this.field_g[var5_int + var11] &&
-                            !je.e(var5_int + var10, var7_int)) {
+                            !MineTile.e(var5_int + var10, var7_int)) {
                             this.field_g[var11] = false;
                             this.field_g[var11 + var5_int] = true;
                           } else {
                             if (!this.field_g[var11 - var5_int] &&
-                              !je.e(var10 - var5_int, var7_int)) {
+                              !MineTile.e(var10 - var5_int, var7_int)) {
                               this.field_g[var11] = false;
                               this.field_g[-var5_int + var11] = true;
                             }
@@ -1221,14 +1221,14 @@ final class rb {
                 } else {
                   if (this.field_g[var13 + this.field_k] ||
                     this.field_g[-this.field_k + var13] ||
-                    je.e(var12, var9Lifetime1 + 1)) {
+                    MineTile.e(var12, var9Lifetime1 + 1)) {
                     if (!this.field_g[var13 + var5_int] &&
-                      !je.e(var5_int + var12, var9Lifetime1)) {
+                      !MineTile.e(var5_int + var12, var9Lifetime1)) {
                       this.field_g[var13] = false;
                       this.field_g[var13 + var5_int] = true;
                     } else {
                       if (!this.field_g[var13 - var5_int] &&
-                        !je.e(-var5_int + var12, var9Lifetime1)) {
+                        !MineTile.e(-var5_int + var12, var9Lifetime1)) {
                         this.field_g[var13] = false;
                         this.field_g[var13 - var5_int] = true;
                       }
@@ -1254,7 +1254,7 @@ final class rb {
                       if (!MouseWheelInput.field_b &&
                         this.field_m[var13]) {
                         this.a(var12 >> 2, -4, var9Lifetime1 >> 2);
-                        SocketArchiveNetworkClient.field_p[jf.b((byte) 56)] = new gf(var12 >> 2, var9Lifetime1 >> 2, 16);
+                        SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 56)] = new MineEntity(var12 >> 2, var9Lifetime1 >> 2, 16);
                       }
                       stackIn_88_0 = ((15 & (this.field_n >> 2) + var13) != 0) ? 0 : 1;
                       var17Lifetime1 = stackIn_88_0;
@@ -1387,7 +1387,7 @@ final class rb {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, je[][] param5) {
+    final void a(int param0, int param1, int param2, int param3, int param4, MineTile[][] param5) {
         RuntimeException stackIn_127_0 = null;
         StringBuilder stackIn_127_1 = null;
         String stackIn_128_2 = null;

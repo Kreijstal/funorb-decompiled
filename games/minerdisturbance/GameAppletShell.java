@@ -75,7 +75,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (PcmOutputWorker.field_h == this &&
             !RichTextWidget.field_J) {
             IsaacRandom.field_k = sf.correctedCurrentTimeMillis((byte) 124);
-            gf.sleepMillis(5000L, -10309);
+            MineEntity.sleepMillis(5000L, -10309);
             IndexedSpriteState.field_g = null;
             this.shutdownApplet(true, false);
             return;
@@ -833,7 +833,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               var8 = qa.field_a.requestThreadStart((Runnable) (this), (byte) 52, 1);
               while (true) {
                 if (0 == var8.status) {
-                  gf.sleepMillis(10L, -10309);
+                  MineEntity.sleepMillis(10L, -10309);
                   if (var9 == 0) {
                     continue;
                   }

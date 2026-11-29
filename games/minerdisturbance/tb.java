@@ -67,14 +67,14 @@ final class tb implements uj {
           }
         }
         if (!param0) {
-          bf.field_c = dl.readHuffmanCompressedText(var8, 80, -27898);
+          MineEditorTools.field_c = dl.readHuffmanCompressedText(var8, 80, -27898);
           IntrusiveNode.field_l = null;
           return new id(param0);
         }
         var5 = var8.readUnsignedShort(param1 ^ 50);
         try {
           var9 = AsyncUrlDownload.field_b.a(param1 ^ -25461, var5);
-          bf.field_c = var9.f(1);
+          MineEditorTools.field_c = var9.f(1);
           if (CrossfadingMidiPcmStream.field_x.equals(ti.field_J)) {
             stackIn_22_0 = null;
           } else {
@@ -85,7 +85,7 @@ final class tb implements uj {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
           MidiPcmStream.a((Throwable) ((Object) var6), 1, "CC1");
-          bf.field_c = null;
+          MineEditorTools.field_c = null;
           IntrusiveNode.field_l = null;
           return new id(param0);
         }

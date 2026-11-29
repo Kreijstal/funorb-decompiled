@@ -379,7 +379,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         field_f[0] = 0L;
         for (var0 = 1; var0 <= 10; var0++) {
           var1 = -8 + 8 * var0;
-          field_f[var0] = te.bitwiseXor(te.bitwiseXor(bf.bitwiseAnd(field_h[6][6 + var1], 65280L), te.bitwiseXor(te.bitwiseXor(bf.bitwiseAnd(field_h[4][4 + var1], 4278190080L), te.bitwiseXor(te.bitwiseXor(te.bitwiseXor(bf.bitwiseAnd(-72057594037927936L, field_h[0][var1]), bf.bitwiseAnd(field_h[1][var1 + 1], 71776119061217280L)), bf.bitwiseAnd(field_h[2][2 + var1], 280375465082880L)), bf.bitwiseAnd(field_h[3][var1 + 3], 1095216660480L))), bf.bitwiseAnd(16711680L, field_h[5][5 + var1]))), bf.bitwiseAnd(255L, field_h[7][7 + var1]));
+          field_f[var0] = te.bitwiseXor(te.bitwiseXor(MineEditorTools.bitwiseAnd(field_h[6][6 + var1], 65280L), te.bitwiseXor(te.bitwiseXor(MineEditorTools.bitwiseAnd(field_h[4][4 + var1], 4278190080L), te.bitwiseXor(te.bitwiseXor(te.bitwiseXor(MineEditorTools.bitwiseAnd(-72057594037927936L, field_h[0][var1]), MineEditorTools.bitwiseAnd(field_h[1][var1 + 1], 71776119061217280L)), MineEditorTools.bitwiseAnd(field_h[2][2 + var1], 280375465082880L)), MineEditorTools.bitwiseAnd(field_h[3][var1 + 3], 1095216660480L))), MineEditorTools.bitwiseAnd(16711680L, field_h[5][5 + var1]))), MineEditorTools.bitwiseAnd(255L, field_h[7][7 + var1]));
         }
     }
 }

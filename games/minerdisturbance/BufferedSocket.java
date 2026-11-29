@@ -102,7 +102,7 @@ final class BufferedSocket implements Runnable {
           }
           if (this.field_b != null) {
             while (this.field_b.status == 0) {
-              gf.sleepMillis(1L, -10309);
+              MineEntity.sleepMillis(1L, -10309);
             }
             if (this.field_b.status == 1) {
               try {

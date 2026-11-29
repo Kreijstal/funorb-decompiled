@@ -498,7 +498,7 @@ final class ml {
         int var23Lifetime1;
         var25 = MinerDisturbance.field_ab;
         try {
-          array$0 = new ql[je.field_N[0]];
+          array$0 = new ql[MineTile.field_N[0]];
           DequeWidgetContainer.field_H[0] = array$0;
           var29 = array$0;
           var3 = var29;
@@ -588,7 +588,7 @@ final class ml {
             var18_ref_ql.field_n = Boolean.valueOf(var4[1 + var26][var16]).booleanValue();
             var26++;
           }
-          array$1 = new ql[je.field_N[1]];
+          array$1 = new ql[MineTile.field_N[1]];
           DequeWidgetContainer.field_H[1] = array$1;
           var17 = array$1;
           var8Lifetime1 = -1;
@@ -960,9 +960,9 @@ final class ml {
               if (var12 != 0) {
                 if (var12 != 1) {
                   if (var12 != 2) {
-                    var13 = ce.field_d.wrapText(var19[var12], ti.field_N, gf.field_a);
+                    var13 = ce.field_d.wrapText(var19[var12], ti.field_N, MineEntity.field_a);
                     for (var14 = 0; var14 < var13; var14++) {
-                      ce.field_d.drawString(gf.field_a[var14], var6 - (-var7Lifetime1 + ti.field_N[var14]), var11Lifetime1, 1, -1);
+                      ce.field_d.drawString(MineEntity.field_a[var14], var6 - (-var7Lifetime1 + ti.field_N[var14]), var11Lifetime1, 1, -1);
                       var11Lifetime1 = var11Lifetime1 + var8;
                     }
                   } else {
@@ -2080,7 +2080,7 @@ final class ml {
         var4 = var4 + var7;
         ce.field_d.drawParagraph(AwtRasterBuffer.field_j, var3 + 10, var4, -20 + var5, 300, 0, -1, 1, 0, 14);
         ArchiveIndex.a(285, 90, var3 - 20, var5 + 40, (byte) 47, IndexedSpriteState.field_d);
-        ce.field_d.drawParagraph(bf.field_a, var3 + 10, 310, var5 - 20, 300, 0, -1, 1, 0, 14);
+        ce.field_d.drawParagraph(MineEditorTools.field_a, var3 + 10, 310, var5 - 20, 300, 0, -1, 1, 0, 14);
     }
 
     private final void a(int param0, int param1) {

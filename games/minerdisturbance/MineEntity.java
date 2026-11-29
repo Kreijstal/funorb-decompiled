@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gf {
+final class MineEntity {
     private int field_d;
     private int field_k;
     static String[] field_a;
@@ -19,7 +19,7 @@ final class gf {
     private int field_l;
     int field_n;
 
-    final void b(boolean param0) {
+    final void drawEntityGlow(boolean param0) {
         int var8 = 0;
         int var2_int = 0;
         int var3 = 0;
@@ -37,7 +37,7 @@ final class gf {
           }
           var2_int = 16 + (this.field_k / 10 + this.field_n * 32) - li.field_c;
           var3 = 16 + (this.field_f / 10 + this.field_p * 32) - ClientException.field_d;
-          var4 = q.field_b[this.field_n][this.field_p].field_i;
+          var4 = MineGridAndClientState.field_b[this.field_n][this.field_p].field_i;
           if (var4 < 1) {
             var4 = 1;
           }
@@ -66,7 +66,7 @@ final class gf {
         }
     }
 
-    final void c(int param0) {
+    final void drawEntityThroughVisibleSubtiles(int param0) {
         int var12 = 0;
         int var14 = 0;
         int stackIn_18_0 = 0;
@@ -97,9 +97,9 @@ final class gf {
             this.field_h != 9) {
             return;
           }
-          if (q.field_b[this.field_n][this.field_p].field_V) {
-            if (!je.field_O.f(this.field_p, 2, this.field_n) &&
-              !q.field_b[this.field_n][this.field_p].field_A) {
+          if (MineGridAndClientState.field_b[this.field_n][this.field_p].field_V) {
+            if (!MineTile.field_O.f(this.field_p, 2, this.field_n) &&
+              !MineGridAndClientState.field_b[this.field_n][this.field_p].field_A) {
               return;
             }
             if (this.field_d > 0) {
@@ -112,7 +112,7 @@ final class gf {
             }
             var2_intLifetime1 = -li.field_c + 32 * this.field_n + this.field_k / 10;
             var3Lifetime1 = -ClientException.field_d + (this.field_p * 32 + this.field_f / 10);
-            stackIn_18_0 = (!je.c(this.field_n, this.field_p, 1, 1)) ? 0 : 1;
+            stackIn_18_0 = (!MineTile.c(this.field_n, this.field_p, 1, 1)) ? 0 : 1;
             var4Lifetime1 = stackIn_18_0;
             var5 = (this.field_c & 63) / 16;
             if (this.field_i == 0) {
@@ -140,7 +140,7 @@ final class gf {
               var6 = var16;
               var3Lifetime1 = var3Lifetime1 + (-var16.field_A + 32);
             }
-            if (q.field_b[this.field_n][this.field_p].field_A) {
+            if (MineGridAndClientState.field_b[this.field_n][this.field_p].field_A) {
               var3Lifetime1 += 8;
               if (this.field_i < 0) {
                 var6.copyMirroredHorizontally().drawGrayModulated(var2_intLifetime1, 32 + var3Lifetime1 - var6.field_A, 9348351);
@@ -158,7 +158,7 @@ final class gf {
               var10Lifetime1 = -ClientException.field_d + 8 * var8;
               var13 = var8;
               for (var14 = 0; var14 <= 5; var14++) {
-                if (je.field_O.a(var7Lifetime1, var13, (byte) 61)) {
+                if (MineTile.field_O.a(var7Lifetime1, var13, (byte) 61)) {
                   SoftwareRasterizer.setClip(var9, var10Lifetime1, var9 + 8, var10Lifetime1 + 8);
                   if (this.field_i >= 0) {
                     var6.draw(var2_intLifetime1, var3Lifetime1);
@@ -183,7 +183,7 @@ final class gf {
         }
     }
 
-    final void b(int param0) {
+    final void drawEntitySprite(int param0) {
         int stackIn_51_0 = 0;
         Sprite stackIn_55_0 = null;
         int stackIn_81_0 = 0;
@@ -204,11 +204,11 @@ final class gf {
         try {
           var2_int = this.field_k / 10 + (this.field_n * 32 - li.field_c);
           var3 = -ClientException.field_d + (32 * this.field_p + this.field_f / 10);
-          if (this.a((byte) 103)) {
+          if (this.isGemstone((byte) 103)) {
             mb.field_d[this.field_h].draw(var2_int, var3);
           }
           if (param0 != -12) {
-            this.b(false);
+            this.drawEntityGlow(false);
           }
           if (17 == this.field_h) {
             te.field_d[0].drawTransparentWithIntensity(-16 + var2_int, var3, 128);
@@ -255,7 +255,7 @@ final class gf {
                     return;
                   }
                   if (21 == this.field_h) {
-                    stackIn_51_0 = (!je.c(this.field_n, this.field_p, 1, 1)) ? 0 : 1;
+                    stackIn_51_0 = (!MineTile.c(this.field_n, this.field_p, 1, 1)) ? 0 : 1;
                     var4Lifetime1 = stackIn_51_0;
                     if (var4Lifetime1 == 0) {
                       stackIn_55_0 = fi.field_b[0];
@@ -271,7 +271,7 @@ final class gf {
                     return;
                   }
                   if (this.field_h == 19) {
-                    stackIn_81_0 = (!je.c(this.field_n, this.field_p, 1, 1)) ? 0 : 1;
+                    stackIn_81_0 = (!MineTile.c(this.field_n, this.field_p, 1, 1)) ? 0 : 1;
                     var4Lifetime2 = stackIn_81_0;
                     var5 = (this.field_c & 63) / 16;
                     if (this.field_i == 0) {
@@ -293,7 +293,7 @@ final class gf {
                   if (10 != this.field_h) {
                     if (12 <= this.field_h &&
                       this.field_h < 16) {
-                      var4Lifetime3 = q.field_b[this.field_n][this.field_p].field_i;
+                      var4Lifetime3 = MineGridAndClientState.field_b[this.field_n][this.field_p].field_i;
                       if (0 > var4Lifetime3) {
                         var4Lifetime3 = 0;
                       }
@@ -304,12 +304,12 @@ final class gf {
                       return;
                     }
                   } else {
-                    if (q.field_b[this.field_n][this.field_p].field_i == 0) {
+                    if (MineGridAndClientState.field_b[this.field_n][this.field_p].field_i == 0) {
                       if (this.field_g != 1 &&
                         this.field_b / 25 % 2 != 0) {
                         return;
                       }
-                      if (!q.field_b[this.field_n][this.field_p].field_V) {
+                      if (!MineGridAndClientState.field_b[this.field_n][this.field_p].field_V) {
                         a.field_a[62].draw(var2_int, var3);
                         return;
                       }
@@ -331,7 +331,7 @@ final class gf {
               if (this.field_g != 0) {
                 te.field_d[4 + this.field_g].draw(-16 + var2_int, var3);
               } else {
-                if (!je.c(this.field_n, this.field_p, 3, 3)) {
+                if (!MineTile.c(this.field_n, this.field_p, 3, 3)) {
                   if (this.field_b >= 240) {
                     te.field_d[1].draw(-16 + var2_int, var3);
                   } else {
@@ -352,7 +352,7 @@ final class gf {
         }
     }
 
-    final boolean a(boolean param0) {
+    final boolean usesGlowRenderPass(boolean param0) {
         boolean stackIn_10_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -369,7 +369,7 @@ final class gf {
         }
     }
 
-    private final boolean a(byte param0) {
+    private final boolean isGemstone(byte param0) {
         boolean stackIn_6_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -405,37 +405,37 @@ final class gf {
           if (this.field_j > 100) {
             this.field_j = this.field_j - 100;
           }
-          if (je.c(this.field_n, this.field_p, 1, 1)) {
-            if (q.field_b[this.field_n][this.field_p + 1].g()) {
+          if (MineTile.c(this.field_n, this.field_p, 1, 1)) {
+            if (MineGridAndClientState.field_b[this.field_n][this.field_p + 1].isSolidTile()) {
               this.field_m = this.field_m - 40;
             } else {
               this.field_m = this.field_m - 20;
             }
           }
-          if (q.field_b[1 + this.field_n][this.field_p].field_a) {
+          if (MineGridAndClientState.field_b[1 + this.field_n][this.field_p].field_a) {
             this.field_b = this.field_b + 1;
             if (this.field_b > 250) {
               if (100.0 * Math.random() < 50.0) {
                 stackIn_14_0 = 1;
-                if (q.field_b[1 + this.field_n][1 + this.field_p].field_b) {
+                if (MineGridAndClientState.field_b[1 + this.field_n][1 + this.field_p].field_b) {
                   stackIn_15_1 = 0;
                 } else {
                   stackIn_15_1 = 1;
                 }
                 if (stackIn_14_0 == stackIn_15_1) {
-                  q.field_b[this.field_n + 1][1 + this.field_p].field_a = false;
-                  SocketArchiveNetworkClient.field_p[jf.b((byte) 97)] = new gf(this.field_n + 1, this.field_p + 1, 8);
+                  MineGridAndClientState.field_b[this.field_n + 1][1 + this.field_p].field_a = false;
+                  SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 97)] = new MineEntity(this.field_n + 1, this.field_p + 1, 8);
                 }
               }
               if (100.0 * Math.random() < 50.0 &&
-                !q.field_b[1 + this.field_n][this.field_p - 1].field_b) {
-                q.field_b[1 + this.field_n][-1 + this.field_p].field_a = false;
-                SocketArchiveNetworkClient.field_p[jf.b((byte) 59)] = new gf(this.field_n + 1, this.field_p - 1, 8);
+                !MineGridAndClientState.field_b[1 + this.field_n][this.field_p - 1].field_b) {
+                MineGridAndClientState.field_b[1 + this.field_n][-1 + this.field_p].field_a = false;
+                SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 59)] = new MineEntity(this.field_n + 1, this.field_p - 1, 8);
               }
               if (100.0 * Math.random() < 50.0 &&
                 this.field_n < 30) {
                 stackIn_29_0 = 0;
-                if (q.field_b[this.field_n + 1][this.field_p].field_b) {
+                if (MineGridAndClientState.field_b[this.field_n + 1][this.field_p].field_b) {
                   stackIn_30_1 = 0;
                 } else {
                   stackIn_30_1 = 1;
@@ -443,38 +443,38 @@ final class gf {
                 if (stackIn_29_0 == stackIn_30_1) {
                   this.field_m = -40;
                 } else {
-                  q.field_b[1 + this.field_n][this.field_p].field_a = false;
-                  SocketArchiveNetworkClient.field_p[jf.b((byte) 95)] = new gf(this.field_n + 1, this.field_p, 8);
+                  MineGridAndClientState.field_b[1 + this.field_n][this.field_p].field_a = false;
+                  SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 95)] = new MineEntity(this.field_n + 1, this.field_p, 8);
                 }
               }
             }
           }
-          if (q.field_b[this.field_n - 1][this.field_p].field_a) {
+          if (MineGridAndClientState.field_b[this.field_n - 1][this.field_p].field_a) {
             this.field_b = this.field_b + 1;
             if (this.field_b > 250) {
               if (50.0 > 100.0 * Math.random() &&
-                !q.field_b[-1 + this.field_n][this.field_p + 1].field_b) {
-                q.field_b[this.field_n - 1][1 + this.field_p].field_a = false;
-                SocketArchiveNetworkClient.field_p[jf.b((byte) 114)] = new gf(this.field_n + 1, this.field_p + 1, 8);
+                !MineGridAndClientState.field_b[-1 + this.field_n][this.field_p + 1].field_b) {
+                MineGridAndClientState.field_b[this.field_n - 1][1 + this.field_p].field_a = false;
+                SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 114)] = new MineEntity(this.field_n + 1, this.field_p + 1, 8);
               }
               if (50.0 > Math.random() * 100.0 &&
-                !q.field_b[this.field_n - 1][this.field_p - 1].field_b) {
-                q.field_b[this.field_n - 1][this.field_p - 1].field_a = false;
-                SocketArchiveNetworkClient.field_p[jf.b((byte) 76)] = new gf(1 + this.field_n, this.field_p - 1, 8);
+                !MineGridAndClientState.field_b[this.field_n - 1][this.field_p - 1].field_b) {
+                MineGridAndClientState.field_b[this.field_n - 1][this.field_p - 1].field_a = false;
+                SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 76)] = new MineEntity(1 + this.field_n, this.field_p - 1, 8);
               }
               if (50.0 > 100.0 * Math.random() &&
                 this.field_n > 1) {
-                if (q.field_b[this.field_n - 1][this.field_p].field_b) {
+                if (MineGridAndClientState.field_b[this.field_n - 1][this.field_p].field_b) {
                   this.field_m = -40;
                 } else {
-                  q.field_b[-1 + this.field_n][this.field_p].field_a = false;
-                  SocketArchiveNetworkClient.field_p[jf.b((byte) 64)] = new gf(this.field_n - 1, this.field_p, 8);
+                  MineGridAndClientState.field_b[-1 + this.field_n][this.field_p].field_a = false;
+                  SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 64)] = new MineEntity(this.field_n - 1, this.field_p, 8);
                 }
               }
             }
           }
           if (this.field_b > 250) {
-            if (!q.field_b[this.field_n][this.field_p + 1].field_a) {
+            if (!MineGridAndClientState.field_b[this.field_n][this.field_p + 1].field_a) {
               if (this.field_k > 20) {
                 this.field_k = this.field_k - 10;
               } else {
@@ -488,7 +488,7 @@ final class gf {
           fieldTemp$0 = this.field_o;
           this.field_o = this.field_o + 1;
           if (600 < fieldTemp$0 &&
-            q.field_b[this.field_n][this.field_p].field_i < 120) {
+            MineGridAndClientState.field_b[this.field_n][this.field_p].field_i < 120) {
             var3_int = 0;
             var4 = 0;
             scanLoop1: while (true) {
@@ -510,11 +510,11 @@ final class gf {
               break;
             }
             if (var3_int == 0) {
-              SocketArchiveNetworkClient.field_p[jf.b((byte) 117)] = new gf(this.field_n, this.field_p, 10);
+              SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 117)] = new MineEntity(this.field_n, this.field_p, 10);
             }
             this.field_o = 0;
           }
-          if (q.field_b[this.field_n][this.field_p].field_i > 120) {
+          if (MineGridAndClientState.field_b[this.field_n][this.field_p].field_i > 120) {
             if (NanoFrameTimer.field_k > this.field_n &&
               this.field_i < 40) {
               this.field_i = this.field_i + 2;
@@ -528,7 +528,7 @@ final class gf {
               this.field_i = this.field_i - 2;
             }
             if (sc.field_b &&
-              q.field_b[this.field_n][this.field_p].field_V) {
+              MineGridAndClientState.field_b[this.field_n][this.field_p].field_V) {
               ag.a(true, 1, 32 * this.field_p, 32 * this.field_n);
             }
             if (NanoFrameTimer.field_k == this.field_n &&
@@ -541,14 +541,14 @@ final class gf {
               if (-10 < this.field_i) {
                 this.field_i = this.field_i - 2;
               }
-              if (q.field_b[-1 + this.field_n][this.field_p].field_a) {
+              if (MineGridAndClientState.field_b[-1 + this.field_n][this.field_p].field_a) {
                 this.field_g = 0;
               }
             } else {
               if (10 > this.field_i) {
                 this.field_i = this.field_i + 2;
               }
-              if (q.field_b[1 + this.field_n][this.field_p].field_a) {
+              if (MineGridAndClientState.field_b[1 + this.field_n][this.field_p].field_a) {
                 this.field_g = 1;
               }
             }
@@ -556,9 +556,9 @@ final class gf {
           if (param0 != 21161) {
             return;
           }
-          if (!q.field_b[this.field_n][this.field_p].field_a &&
-            !je.field_O.b(this.field_n, this.field_p, (byte) 50)) {
-            if (!(je.e(this.field_n, this.field_p, 1, 1) <= 0)) {
+          if (!MineGridAndClientState.field_b[this.field_n][this.field_p].field_a &&
+            !MineTile.field_O.b(this.field_n, this.field_p, (byte) 50)) {
+            if (!(MineTile.e(this.field_n, this.field_p, 1, 1) <= 0)) {
               this.field_b = 0;
               this.field_h = 8;
               this.field_g = 0;
@@ -612,10 +612,10 @@ final class gf {
         try {
           this.field_c = this.field_c + 1;
           if (sc.field_b &&
-            q.field_b[this.field_n][this.field_p].field_V) {
+            MineGridAndClientState.field_b[this.field_n][this.field_p].field_V) {
             ag.a(true, 32, this.field_p * 32, 32 * this.field_n);
           }
-          stackIn_10_0 = (120 >= q.field_b[this.field_n][this.field_p].field_i) ? 0 : 1;
+          stackIn_10_0 = (120 >= MineGridAndClientState.field_b[this.field_n][this.field_p].field_i) ? 0 : 1;
           var2_int = stackIn_10_0;
           if (this.field_l > 32) {
             if (var2_int != 0 &&
@@ -637,59 +637,59 @@ final class gf {
             stackIn_29_0 = 0;
           }
           var3 = stackIn_29_0;
-          if (q.field_b[this.field_n + 1][this.field_p].field_a) {
+          if (MineGridAndClientState.field_b[this.field_n + 1][this.field_p].field_a) {
             this.field_b = this.field_b + 1;
             if (this.field_b > 150 &&
               50.0 > Math.random() * 100.0 &&
               this.field_n < 30 &&
-              !q.field_b[1 + this.field_n][this.field_p].field_b) {
-              q.field_b[1 + this.field_n][this.field_p].field_a = false;
-              SocketArchiveNetworkClient.field_p[jf.b((byte) 71)] = new gf(this.field_n + 1, this.field_p, 8);
+              !MineGridAndClientState.field_b[1 + this.field_n][this.field_p].field_b) {
+              MineGridAndClientState.field_b[1 + this.field_n][this.field_p].field_a = false;
+              SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 71)] = new MineEntity(this.field_n + 1, this.field_p, 8);
             }
           } else {
             if (var3 != 0 &&
-              q.field_b[this.field_n + 1][1 + this.field_p].field_a) {
+              MineGridAndClientState.field_b[this.field_n + 1][1 + this.field_p].field_a) {
               this.field_b = this.field_b + 1;
               if (150 < this.field_b &&
                 50.0 > Math.random() * 100.0 &&
                 this.field_n < 30) {
                 stackIn_40_0 = 1;
-                if (q.field_b[this.field_n + 1][1 + this.field_p].field_b) {
+                if (MineGridAndClientState.field_b[this.field_n + 1][1 + this.field_p].field_b) {
                   stackIn_41_1 = 0;
                 } else {
                   stackIn_41_1 = 1;
                 }
                 if (stackIn_40_0 == stackIn_41_1) {
-                  q.field_b[1 + this.field_n][this.field_p + 1].field_a = false;
-                  SocketArchiveNetworkClient.field_p[jf.b((byte) 95)] = new gf(this.field_n + 1, this.field_p + 1, 8);
+                  MineGridAndClientState.field_b[1 + this.field_n][this.field_p + 1].field_a = false;
+                  SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 95)] = new MineEntity(this.field_n + 1, this.field_p + 1, 8);
                 }
               }
             }
           }
-          if (q.field_b[-1 + this.field_n][this.field_p].field_a) {
+          if (MineGridAndClientState.field_b[-1 + this.field_n][this.field_p].field_a) {
             this.field_b = this.field_b + 1;
             if (this.field_b > 150 &&
               50.0 > Math.random() * 100.0 &&
               this.field_n > 1 &&
-              !q.field_b[-1 + this.field_n][this.field_p].field_b) {
-              q.field_b[-1 + this.field_n][this.field_p].field_a = false;
-              SocketArchiveNetworkClient.field_p[jf.b((byte) 63)] = new gf(this.field_n - 1, this.field_p, 8);
+              !MineGridAndClientState.field_b[-1 + this.field_n][this.field_p].field_b) {
+              MineGridAndClientState.field_b[-1 + this.field_n][this.field_p].field_a = false;
+              SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 63)] = new MineEntity(this.field_n - 1, this.field_p, 8);
             }
           } else {
             if (var3 != 0 &&
-              q.field_b[this.field_n - 1][this.field_p + 1].field_a) {
+              MineGridAndClientState.field_b[this.field_n - 1][this.field_p + 1].field_a) {
               this.field_b = this.field_b + 1;
               if (150 < this.field_b &&
                 50.0 > Math.random() * 100.0 &&
                 this.field_n < 30 &&
-                !q.field_b[this.field_n - 1][1 + this.field_p].field_b) {
-                q.field_b[this.field_n - 1][1 + this.field_p].field_a = false;
-                SocketArchiveNetworkClient.field_p[jf.b((byte) 111)] = new gf(-1 + this.field_n, 1 + this.field_p, 8);
+                !MineGridAndClientState.field_b[this.field_n - 1][1 + this.field_p].field_b) {
+                MineGridAndClientState.field_b[this.field_n - 1][1 + this.field_p].field_a = false;
+                SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 111)] = new MineEntity(-1 + this.field_n, 1 + this.field_p, 8);
               }
             }
           }
           if (this.field_b > 150) {
-            if (!q.field_b[this.field_n][this.field_p + 1].field_a) {
+            if (!MineGridAndClientState.field_b[this.field_n][this.field_p + 1].field_a) {
               if (this.field_k > 20) {
                 this.field_k = this.field_k - 10;
               } else {
@@ -703,7 +703,7 @@ final class gf {
           fieldTemp$0 = this.field_o;
           this.field_o = this.field_o + 1;
           if (fieldTemp$0 > 600 &&
-            q.field_b[this.field_n][this.field_p].field_i < 120) {
+            MineGridAndClientState.field_b[this.field_n][this.field_p].field_i < 120) {
             var4 = 0;
             var5 = 0;
             scanLoop1: while (true) {
@@ -725,18 +725,18 @@ final class gf {
               break;
             }
             if (var4 == 0) {
-              SocketArchiveNetworkClient.field_p[jf.b((byte) 93)] = new gf(this.field_n, this.field_p, 10);
+              SocketArchiveNetworkClient.field_p[jf.findFreeMineEntitySlot((byte) 93)] = new MineEntity(this.field_n, this.field_p, 10);
             }
             this.field_o = 0;
           }
           var4Lifetime1 = 40;
           var5Lifetime1 = 2;
-          stackIn_106_0 = (!je.c(this.field_n, this.field_p, 1, 2)) ? 0 : 1;
+          stackIn_106_0 = (!MineTile.c(this.field_n, this.field_p, 1, 2)) ? 0 : 1;
           var6Lifetime1 = stackIn_106_0;
           if (var6Lifetime1 == 0) {
             var4Lifetime1 = 6;
           }
-          stackIn_113_0 = (!je.c(this.field_n, this.field_p - 1, 1, 1)) ? 0 : 1;
+          stackIn_113_0 = (!MineTile.c(this.field_n, this.field_p - 1, 1, 1)) ? 0 : 1;
           var7Lifetime1 = stackIn_113_0;
           if (!param0) {
             return;
@@ -746,16 +746,16 @@ final class gf {
               if (this.field_i < 10) {
                 this.field_i = this.field_i + var5Lifetime1;
               }
-              if (q.field_b[this.field_n + 1][this.field_p].field_a ||
-                q.field_b[1 + this.field_n][this.field_p].field_b) {
+              if (MineGridAndClientState.field_b[this.field_n + 1][this.field_p].field_a ||
+                MineGridAndClientState.field_b[1 + this.field_n][this.field_p].field_b) {
                 this.field_g = 1;
               }
             } else {
               if (-10 < this.field_i) {
                 this.field_i = this.field_i - var5Lifetime1;
               }
-              if (q.field_b[-1 + this.field_n][this.field_p].field_a ||
-                q.field_b[this.field_n - 1][this.field_p].field_b) {
+              if (MineGridAndClientState.field_b[-1 + this.field_n][this.field_p].field_a ||
+                MineGridAndClientState.field_b[this.field_n - 1][this.field_p].field_b) {
                 this.field_g = 0;
               }
             }
@@ -857,7 +857,7 @@ final class gf {
               this.field_m = this.field_m + 1;
             }
             if (sc.field_b &&
-              q.field_b[this.field_n][this.field_p].field_V) {
+              MineGridAndClientState.field_b[this.field_n][this.field_p].field_V) {
               ag.a(true, 32, this.field_p * 32, 32 * this.field_n);
             }
             if (this.field_n == NanoFrameTimer.field_k &&
@@ -866,8 +866,8 @@ final class gf {
               rj.a((byte) -38, 10);
             }
           }
-          if (!q.field_b[this.field_n][this.field_p].field_a &&
-            !je.field_O.b(this.field_n, this.field_p, (byte) 120)) {
+          if (!MineGridAndClientState.field_b[this.field_n][this.field_p].field_a &&
+            !MineTile.field_O.b(this.field_n, this.field_p, (byte) 120)) {
             return;
           }
           hn.field_c = true;
@@ -893,9 +893,9 @@ final class gf {
         }
     }
 
-    final gf d(boolean param0) {
+    final MineEntity tickMineEntity(boolean param0) {
         boolean discarded$0 = false;
-        gf stackIn_42_0 = null;
+        MineEntity stackIn_42_0 = null;
         boolean stackIn_43_1 = false;
         int stackIn_196_0 = 0;
         Object stackIn_220_0 = null;
@@ -909,11 +909,11 @@ final class gf {
         Object stackIn_320_0 = null;
         Object stackIn_354_0 = null;
         Object stackIn_377_0 = null;
-        je stackIn_513_0 = null;
+        MineTile stackIn_513_0 = null;
         boolean stackIn_514_1 = false;
         Object stackIn_620_0 = null;
         Object stackIn_650_0 = null;
-        gf stackIn_675_0 = null;
+        MineEntity stackIn_675_0 = null;
         boolean stackIn_676_1 = false;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
@@ -924,13 +924,13 @@ final class gf {
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;
-        gf var8_ref_gf = null;
+        MineEntity var8_ref_gf = null;
         int var9 = 0;
-        je var9_ref_je = null;
+        MineTile var9_ref_je = null;
         int var10 = 0;
         double var11_double = 0.0;
         int var11_int = 0;
-        je var11 = null;
+        MineTile var11 = null;
         int var12 = 0;
         int var13 = 0;
         int var14 = 0;
@@ -994,7 +994,7 @@ final class gf {
           if (this.field_p < 1) {
             return null;
           }
-          if (je.field_t - 1 <= this.field_p) {
+          if (MineTile.field_t - 1 <= this.field_p) {
             return null;
           }
           this.field_l = this.field_l + 1;
@@ -1021,7 +1021,7 @@ final class gf {
                   this.field_n >= 31) {
                   var3 = 1;
                 }
-                if (je.field_I[this.field_n][this.field_p].field_a) {
+                if (MineTile.field_I[this.field_n][this.field_p].field_a) {
                   var3 = 1;
                 }
                 if (this.field_b > 6) {
@@ -1034,7 +1034,7 @@ final class gf {
                   if (null != SocketArchiveNetworkClient.field_p[var4]) {
                     stackIn_42_0 = SocketArchiveNetworkClient.field_p[var4];
                     stackIn_43_1 = !(param0);
-                    if (((gf) (Object) stackIn_42_0).a(stackIn_43_1) &&
+                    if (((MineEntity) (Object) stackIn_42_0).usesGlowRenderPass(stackIn_43_1) &&
                       SocketArchiveNetworkClient.field_p[var4].field_n >= this.field_n - 1 &&
                       this.field_p - 1 <= SocketArchiveNetworkClient.field_p[var4].field_p &&
                       SocketArchiveNetworkClient.field_p[var4].field_n <= 1 + this.field_n &&
@@ -1063,20 +1063,20 @@ final class gf {
           }
           if (this.field_f >= 0 &&
             this.field_m >= 0) {
-            if (q.field_b[this.field_n][this.field_p + 1].g()) {
+            if (MineGridAndClientState.field_b[this.field_n][this.field_p + 1].isSolidTile()) {
               var2_int = 1;
             }
             if (-80 > this.field_k &&
-              q.field_b[-1 + this.field_n][this.field_p + 1].g()) {
+              MineGridAndClientState.field_b[-1 + this.field_n][this.field_p + 1].isSolidTile()) {
               var2_int = 1;
             }
             if (this.field_k > 80 &&
-              q.field_b[this.field_n + 1][this.field_p + 1].g()) {
+              MineGridAndClientState.field_b[this.field_n + 1][this.field_p + 1].isSolidTile()) {
               var2_int = 1;
             }
           }
           var3Lifetime1 = ne.a(false);
-          if ((this.a((byte) 122) ||
+          if ((this.isGemstone((byte) 122) ||
             this.field_h >= 12) && this.field_h < 15) {
             if (12 <= this.field_h &&
               15 != this.field_h &&
@@ -1090,7 +1090,7 @@ final class gf {
             if (this.field_n == NanoFrameTimer.field_k &&
               hf.field_t == this.field_p) {
               LoginPanel.field_I = 0;
-              if (!this.a((byte) 125)) {
+              if (!this.isGemstone((byte) 125)) {
                 MidiNoteMask.field_p = MidiNoteMask.field_p + 1;
                 if (ValidatedTextField.field_V &&
                   MidiNoteMask.field_p == 5) {
@@ -1110,11 +1110,11 @@ final class gf {
                     !qe.field_b[19]) && (!qe.field_b[var5Lifetime8] &&
                     100.0 * Math.random() < 25.0)) {
                     qe.field_b[var5Lifetime8] = true;
-                    bf.field_d = 0;
+                    MineEditorTools.field_d = 0;
                     ArchiveNetworkClient.field_h = -var5Lifetime8 * 3 - 3;
                     pa.field_c = var5Lifetime8;
                     stackIn_220_0 = null;
-                    return (gf) (stackIn_220_0);
+                    return (MineEntity) (stackIn_220_0);
                   }
                 }
                 return this;
@@ -1187,7 +1187,7 @@ final class gf {
                 if (ValidatedTextField.field_V) {
                   DiskCacheWorker.field_g[this.field_h] = DiskCacheWorker.field_g[this.field_h] + 1;
                 }
-                if (je.c(this.field_n, this.field_p, 1, 1)) {
+                if (MineTile.c(this.field_n, this.field_p, 1, 1)) {
                   vi.field_q = vi.field_q + 1;
                   if (vi.field_q == 25 &&
                     ValidatedTextField.field_V) {
@@ -1226,11 +1226,11 @@ final class gf {
                 }
               }
               stackIn_225_0 = null;
-              return (gf) (stackIn_225_0);
+              return (MineEntity) (stackIn_225_0);
             }
           }
           if (!param0) {
-            discarded$0 = this.a((byte) -116);
+            discarded$0 = this.isGemstone((byte) -116);
           }
           if (var2_int != 0) {
             if (this.field_i > 0) {
@@ -1248,7 +1248,7 @@ final class gf {
             } else {
               if (this.field_h == 21) {
                 var4Lifetime2 = (hf.field_t - this.field_p) * (hf.field_t - this.field_p) + (-this.field_n + NanoFrameTimer.field_k) * (NanoFrameTimer.field_k - this.field_n);
-                if (120 < q.field_b[this.field_n][this.field_p].field_i) {
+                if (120 < MineGridAndClientState.field_b[this.field_n][this.field_p].field_i) {
                   stackIn_246_0 = (25 > var4Lifetime2) ? 1 : 0;
                 } else {
                   stackIn_246_0 = 0;
@@ -1264,9 +1264,9 @@ final class gf {
                 this.field_e = stackIn_257_1;
                 var6Lifetime1 = 40;
                 var7Lifetime1 = 4;
-                stackIn_260_0 = (!je.c(this.field_n, this.field_p, 1, 2)) ? 0 : 1;
+                stackIn_260_0 = (!MineTile.c(this.field_n, this.field_p, 1, 2)) ? 0 : 1;
                 var8 = stackIn_260_0;
-                stackIn_263_0 = (!je.c(this.field_n, this.field_p - 1, 1, 1)) ? 0 : 1;
+                stackIn_263_0 = (!MineTile.c(this.field_n, this.field_p - 1, 1, 1)) ? 0 : 1;
                 var9 = stackIn_263_0;
                 if (var8 == 0) {
                   var6Lifetime1 = 6;
@@ -1274,7 +1274,7 @@ final class gf {
                 if (var5Lifetime1 == 0) {
                   var10 = 4 * (this.field_k + 160) / 320 + (this.field_n << 2);
                   if (this.field_g != 0) {
-                    if (!je.i(var10, this.field_p << 2)) {
+                    if (!MineTile.i(var10, this.field_p << 2)) {
                       if (-10 < this.field_i) {
                         this.field_i = this.field_i - var7Lifetime1;
                       }
@@ -1282,7 +1282,7 @@ final class gf {
                       this.field_g = 0;
                     }
                   } else {
-                    if (je.i(var10, this.field_p << 2)) {
+                    if (MineTile.i(var10, this.field_p << 2)) {
                       this.field_g = 1;
                     } else {
                       if (this.field_i < 10) {
@@ -1365,15 +1365,15 @@ final class gf {
                     }
                     ne.a(BufferedSocket.a((byte) -73, 4) + 37, 122);
                     stackIn_320_0 = null;
-                    return (gf) (stackIn_320_0);
+                    return (MineEntity) (stackIn_320_0);
                   }
                 }
-                if (q.field_b[this.field_n][this.field_p].field_a) {
+                if (MineGridAndClientState.field_b[this.field_n][this.field_p].field_a) {
                   return null;
                 }
-                if (je.field_O.b(this.field_n, this.field_p, (byte) 15)) {
+                if (MineTile.field_O.b(this.field_n, this.field_p, (byte) 15)) {
                   stackIn_354_0 = null;
-                  return (gf) (stackIn_354_0);
+                  return (MineEntity) (stackIn_354_0);
                 }
               }
             }
@@ -1395,7 +1395,7 @@ final class gf {
               this.field_b = 0;
               if (this.field_g > 5) {
                 stackIn_377_0 = null;
-                return (gf) (stackIn_377_0);
+                return (MineEntity) (stackIn_377_0);
               }
             }
           }
@@ -1403,7 +1403,7 @@ final class gf {
             7 == this.field_h ||
             this.field_h == 16) {
             this.field_b = this.field_b + 1;
-            if (je.c(this.field_n, this.field_p, 1, 3) && (this.field_h == 6 ||
+            if (MineTile.c(this.field_n, this.field_p, 1, 3) && (this.field_h == 6 ||
               this.field_h == 17) && 250 < this.field_b) {
               this.field_g = 0;
               this.field_h = 8;
@@ -1412,7 +1412,7 @@ final class gf {
             }
             if (this.field_g == 0 &&
               this.field_h == 6 &&
-              je.c(this.field_n, this.field_p, 3, 3) &&
+              MineTile.c(this.field_n, this.field_p, 3, 3) &&
               this.field_b < 250) {
               this.field_h = 17;
               for (var4Lifetime3 = 0; var4Lifetime3 < 1000; var4Lifetime3++) {
@@ -1424,7 +1424,7 @@ final class gf {
               }
             }
             if (this.field_b < 250 &&
-              je.field_O.b(this.field_n, this.field_p, (byte) 80)) {
+              MineTile.field_O.b(this.field_n, this.field_p, (byte) 80)) {
               this.field_b = 251;
             }
             if (0 == this.field_g &&
@@ -1440,7 +1440,7 @@ final class gf {
               ProgressMessageDialog.field_sb = ProgressMessageDialog.field_sb - 40;
               for (var4Lifetime3Lifetime1 = 0; var4Lifetime3Lifetime1 < 1000; var4Lifetime3Lifetime1++) {
                 if (null != SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1]) {
-                  if (SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].a(false)) {
+                  if (SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].usesGlowRenderPass(false)) {
                     if (-1 + this.field_n <= SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].field_n &&
                       this.field_p - 1 <= SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].field_p &&
                       SocketArchiveNetworkClient.field_p[var4Lifetime3Lifetime1].field_n <= this.field_n + 1 &&
@@ -1506,40 +1506,40 @@ final class gf {
                   if (var6Lifetime2 > 0 &&
                     0 < var5Lifetime2 &&
                     var5Lifetime2 < 31 &&
-                    -1 + je.field_t > var6Lifetime2 &&
+                    -1 + MineTile.field_t > var6Lifetime2 &&
                     var6Lifetime2 > var7Lifetime2 / 2) {
-                    if (q.field_b[var5Lifetime2][var6Lifetime2].field_a) {
+                    if (MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_a) {
                       var8Lifetime1 = 1;
-                      if (!q.field_b[var5Lifetime2][var6Lifetime2].field_b) {
-                        if (q.field_b[var5Lifetime2][var6Lifetime2].field_S) {
-                          q.field_b[var5Lifetime2][var6Lifetime2].field_a = false;
+                      if (!MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_b) {
+                        if (MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_S) {
+                          MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_a = false;
                         }
                       } else {
                         var8Lifetime1 = 0;
-                        q.field_b[var5Lifetime2][var6Lifetime2].field_b = false;
-                        if (q.field_b[var5Lifetime2][var6Lifetime2].field_U != -1) {
+                        MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_b = false;
+                        if (MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_U != -1) {
                           SingleChildWidgetContainer.field_H = SingleChildWidgetContainer.field_H + 1;
                         }
                       }
-                      if (!q.field_b[var5Lifetime2][var6Lifetime2].field_E &&
-                        !q.field_b[var5Lifetime2][var6Lifetime2].field_v) {
-                        stackIn_513_0 = q.field_b[var5Lifetime2][var6Lifetime2];
+                      if (!MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_E &&
+                        !MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_v) {
+                        stackIn_513_0 = MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2];
                         stackIn_514_1 = (var8Lifetime1 != 0);
                         stackIn_513_0.field_S = stackIn_514_1;
-                        q.field_b[var5Lifetime2][var6Lifetime2].field_r = 1000;
+                        MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_r = 1000;
                       } else {
-                        q.field_b[var5Lifetime2][var6Lifetime2].field_a = false;
-                        q.field_b[var5Lifetime2][var6Lifetime2].field_E = false;
-                        q.field_b[var5Lifetime2][var6Lifetime2].field_v = false;
-                        je.field_O.h(var5Lifetime2, 4, var6Lifetime2);
+                        MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_a = false;
+                        MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_E = false;
+                        MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_v = false;
+                        MineTile.field_O.h(var5Lifetime2, 4, var6Lifetime2);
                         if (sc.field_b) {
                           ag.a(param0, 25, 32 * var6Lifetime2, var5Lifetime2 * 32);
                         }
                       }
                     } else {
-                      if (q.field_b[var5Lifetime2][var6Lifetime2].field_b) {
-                        q.field_b[var5Lifetime2][var6Lifetime2].field_b = false;
-                        if (q.field_b[var5Lifetime2][var6Lifetime2].field_U != -1) {
+                      if (MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_b) {
+                        MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_b = false;
+                        if (MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_U != -1) {
                           SingleChildWidgetContainer.field_H = SingleChildWidgetContainer.field_H + 1;
                         }
                       }
@@ -1560,35 +1560,35 @@ final class gf {
               if (var7Lifetime2Lifetime1 < 0) {
                 var7Lifetime2Lifetime1 = 0;
               }
-              if (4 * je.field_t - 4 < var8Lifetime1Lifetime1) {
-                var8Lifetime1Lifetime1 = 4 * (je.field_t - 1);
+              if (4 * MineTile.field_t - 4 < var8Lifetime1Lifetime1) {
+                var8Lifetime1Lifetime1 = 4 * (MineTile.field_t - 1);
               }
               for (var9Lifetime1 = var5Lifetime2Lifetime1; var6Lifetime2Lifetime1 > var9Lifetime1; var9Lifetime1++) {
                 for (var10Lifetime1 = var7Lifetime2Lifetime1; var10Lifetime1 < var8Lifetime1Lifetime1; var10Lifetime1++) {
-                  if (je.field_O.i(-120, var9Lifetime1, var10Lifetime1) &&
-                    !je.field_O.e(var9Lifetime1, var10Lifetime1, 2)) {
+                  if (MineTile.field_O.i(-120, var9Lifetime1, var10Lifetime1) &&
+                    !MineTile.field_O.e(var9Lifetime1, var10Lifetime1, 2)) {
                     lj.field_r = lj.field_r + 25;
                     if ((3 & var9Lifetime1) == 1 &&
                       1 == (3 & var10Lifetime1)) {
                       ProgressMessageDialog.field_sb = ProgressMessageDialog.field_sb - 15;
-                      var11_intLifetime1 = jf.b((byte) 114);
-                      SocketArchiveNetworkClient.field_p[var11_intLifetime1] = new gf(var9Lifetime1 / 4, var10Lifetime1 / 4, 16);
+                      var11_intLifetime1 = jf.findFreeMineEntitySlot((byte) 114);
+                      SocketArchiveNetworkClient.field_p[var11_intLifetime1] = new MineEntity(var9Lifetime1 / 4, var10Lifetime1 / 4, 16);
                       SocketArchiveNetworkClient.field_p[var11_intLifetime1].field_g = 0;
                       SocketArchiveNetworkClient.field_p[var11_intLifetime1].field_b = 244;
                     }
-                    je.field_O.b(117, false, var9Lifetime1, var10Lifetime1);
-                    je.field_O.a(-122, var10Lifetime1, 0, var9Lifetime1);
+                    MineTile.field_O.b(117, false, var9Lifetime1, var10Lifetime1);
+                    MineTile.field_O.a(-122, var10Lifetime1, 0, var9Lifetime1);
                   }
                 }
               }
               if (1 == cm.field_o) {
                 for (var9Lifetime1Lifetime1 = var5Lifetime2Lifetime1; var6Lifetime2Lifetime1 > var9Lifetime1Lifetime1; var9Lifetime1Lifetime1++) {
                   for (var10Lifetime1Lifetime1 = var7Lifetime2Lifetime1; var10Lifetime1Lifetime1 < var8Lifetime1Lifetime1; var10Lifetime1Lifetime1++) {
-                    if (!je.field_O.a(var9Lifetime1Lifetime1, var10Lifetime1Lifetime1, (byte) 61)) {
+                    if (!MineTile.field_O.a(var9Lifetime1Lifetime1, var10Lifetime1Lifetime1, (byte) 61)) {
                       continue;
                     }
                     lj.field_r = lj.field_r + 10;
-                    je.field_O.a(false, (byte) 63, var9Lifetime1Lifetime1 >> 2, var10Lifetime1Lifetime1 >> 2);
+                    MineTile.field_O.a(false, (byte) 63, var9Lifetime1Lifetime1 >> 2, var10Lifetime1Lifetime1 >> 2);
                     break;
                   }
                 }
@@ -1620,12 +1620,12 @@ final class gf {
                   if (var6Lifetime3 > 0 &&
                     var5Lifetime3 > 0 &&
                     31 > var5Lifetime3 &&
-                    var6Lifetime3 < je.field_t - 1 &&
+                    var6Lifetime3 < MineTile.field_t - 1 &&
                     var6Lifetime3 > var7Lifetime3 / 2) {
-                    je.field_O.h(var5Lifetime3, 4, var6Lifetime3);
+                    MineTile.field_O.h(var5Lifetime3, 4, var6Lifetime3);
                   }
-                  q.field_b[var5Lifetime3][var6Lifetime3].field_b = false;
-                  q.field_b[var5Lifetime3][var6Lifetime3].field_a = false;
+                  MineGridAndClientState.field_b[var5Lifetime3][var6Lifetime3].field_b = false;
+                  MineGridAndClientState.field_b[var5Lifetime3][var6Lifetime3].field_a = false;
                 }
               }
             }
@@ -1655,12 +1655,12 @@ final class gf {
                   if (0 < var6Lifetime4 &&
                     var5Lifetime4 > 0 &&
                     var5Lifetime4 < 31 &&
-                    var6Lifetime4 < -1 + je.field_t &&
+                    var6Lifetime4 < -1 + MineTile.field_t &&
                     var7Lifetime4 / 2 < var6Lifetime4) {
-                    je.field_O.c(var6Lifetime4, var5Lifetime4, (byte) -48);
+                    MineTile.field_O.c(var6Lifetime4, var5Lifetime4, (byte) -48);
                   }
-                  q.field_b[var5Lifetime4][var6Lifetime4].field_b = false;
-                  q.field_b[var5Lifetime4][var6Lifetime4].field_a = false;
+                  MineGridAndClientState.field_b[var5Lifetime4][var6Lifetime4].field_b = false;
+                  MineGridAndClientState.field_b[var5Lifetime4][var6Lifetime4].field_a = false;
                 }
               }
             }
@@ -1670,7 +1670,7 @@ final class gf {
               this.field_b = 0;
               if (this.field_g > 5) {
                 stackIn_620_0 = null;
-                return (gf) (stackIn_620_0);
+                return (MineEntity) (stackIn_620_0);
               }
             }
           }
@@ -1691,12 +1691,12 @@ final class gf {
                   if (var6Lifetime5 > 0 &&
                     0 < var5Lifetime5 &&
                     31 > var5Lifetime5 &&
-                    je.field_t - 1 > var6Lifetime5 &&
+                    MineTile.field_t - 1 > var6Lifetime5 &&
                     var7Lifetime5 / 2 < var6Lifetime5) {
-                    je.field_O.d(var6Lifetime5, var5Lifetime5, -5);
+                    MineTile.field_O.d(var6Lifetime5, var5Lifetime5, -5);
                   }
-                  q.field_b[var5Lifetime5][var6Lifetime5].field_b = false;
-                  q.field_b[var5Lifetime5][var6Lifetime5].field_a = false;
+                  MineGridAndClientState.field_b[var5Lifetime5][var6Lifetime5].field_b = false;
+                  MineGridAndClientState.field_b[var5Lifetime5][var6Lifetime5].field_a = false;
                 }
               }
             }
@@ -1706,13 +1706,13 @@ final class gf {
               this.field_b = 0;
               if (this.field_g > 5) {
                 stackIn_650_0 = null;
-                return (gf) (stackIn_650_0);
+                return (MineEntity) (stackIn_650_0);
               }
             }
           }
           if (this.field_h == 20) {
             if (sc.field_b &&
-              q.field_b[this.field_n][this.field_p].field_V) {
+              MineGridAndClientState.field_b[this.field_n][this.field_p].field_V) {
               ag.a(param0, 26, 32 * this.field_p, this.field_n * 32);
             }
             this.field_b = this.field_b + 1;
@@ -1727,9 +1727,9 @@ final class gf {
                 1 >= var5Lifetime6 * var5Lifetime6 &&
                 !il.e(-31391)) {
                 rj.a((byte) -38, 9);
-                q.field_b[NanoFrameTimer.field_k][hf.field_t].field_a = true;
-                q.field_b[NanoFrameTimer.field_k][hf.field_t].field_E = true;
-                q.field_b[NanoFrameTimer.field_k][hf.field_t].field_q = -400;
+                MineGridAndClientState.field_b[NanoFrameTimer.field_k][hf.field_t].field_a = true;
+                MineGridAndClientState.field_b[NanoFrameTimer.field_k][hf.field_t].field_E = true;
+                MineGridAndClientState.field_b[NanoFrameTimer.field_k][hf.field_t].field_q = -400;
               }
               var6Lifetime6 = 0;
               for (var7Lifetime6 = 0; var7Lifetime6 < 1000; var7Lifetime6++) {
@@ -1737,7 +1737,7 @@ final class gf {
                 if (null != var8_ref_gf) {
                   stackIn_675_0 = var8_ref_gf;
                   stackIn_676_1 = !(param0);
-                  if (((gf) (Object) stackIn_675_0).a(stackIn_676_1)) {
+                  if (((MineEntity) (Object) stackIn_675_0).usesGlowRenderPass(stackIn_676_1)) {
                     var4Lifetime7Lifetime1 = var8_ref_gf.field_n - this.field_n;
                     if (var4Lifetime7Lifetime1 * var4Lifetime7Lifetime1 <= 1) {
                       var5Lifetime6Lifetime1 = var8_ref_gf.field_p - this.field_p;
@@ -1768,19 +1768,19 @@ final class gf {
                   if (0 < var8Lifetime2 &&
                     0 < var7Lifetime6Lifetime1 &&
                     31 > var7Lifetime6Lifetime1 &&
-                    var8Lifetime2 < je.field_t - 1 &&
+                    var8Lifetime2 < MineTile.field_t - 1 &&
                     var8Lifetime2 > var9Lifetime2 / 2) {
                     var10Lifetime2 = 0;
-                    if (q.field_b[var7Lifetime6Lifetime1][var8Lifetime2].field_a) {
-                      if (!q.field_b[var7Lifetime6Lifetime1][var8Lifetime2].field_E) {
+                    if (MineGridAndClientState.field_b[var7Lifetime6Lifetime1][var8Lifetime2].field_a) {
+                      if (!MineGridAndClientState.field_b[var7Lifetime6Lifetime1][var8Lifetime2].field_E) {
                         re.field_d = re.field_d + 1;
                       }
-                      q.field_b[var7Lifetime6Lifetime1][var8Lifetime2].field_E = true;
-                      q.field_b[var7Lifetime6Lifetime1][var8Lifetime2].field_v = false;
-                      q.field_b[var7Lifetime6Lifetime1][var8Lifetime2].field_q = -400;
+                      MineGridAndClientState.field_b[var7Lifetime6Lifetime1][var8Lifetime2].field_E = true;
+                      MineGridAndClientState.field_b[var7Lifetime6Lifetime1][var8Lifetime2].field_v = false;
+                      MineGridAndClientState.field_b[var7Lifetime6Lifetime1][var8Lifetime2].field_q = -400;
                     } else {
-                      if (je.field_O.a(var7Lifetime6Lifetime1, (byte) -87, var8Lifetime2)) {
-                        je.field_O.b(122, var7Lifetime6Lifetime1, var8Lifetime2);
+                      if (MineTile.field_O.a(var7Lifetime6Lifetime1, (byte) -87, var8Lifetime2)) {
+                        MineTile.field_O.b(122, var7Lifetime6Lifetime1, var8Lifetime2);
                         var10Lifetime2 = 1;
                       }
                       if (var10Lifetime2 != 0) {
@@ -1817,7 +1817,7 @@ final class gf {
               this.field_g = 0;
             }
             if (sc.field_b &&
-              q.field_b[this.field_n][this.field_p].field_i == 0) {
+              MineGridAndClientState.field_b[this.field_n][this.field_p].field_i == 0) {
               var4Lifetime8 = NanoFrameTimer.field_k - this.field_n;
               var5Lifetime7 = -this.field_p + hf.field_t;
               if (64 > var4Lifetime8 * var4Lifetime8 + var5Lifetime7 * var5Lifetime7) {
@@ -1829,7 +1829,7 @@ final class gf {
             this.field_h != 10 &&
             19 != this.field_h &&
             21 != this.field_h) {
-            if (!je.c(this.field_n, this.field_p, 1, 1)) {
+            if (!MineTile.c(this.field_n, this.field_p, 1, 1)) {
               if (this.field_m < 40) {
                 this.field_m = this.field_m + 1;
               }
@@ -1848,22 +1848,22 @@ final class gf {
               }
             }
           } else if ((this.field_h == 19 ||
-            this.field_h == 21) && (!je.c(this.field_n, this.field_p, 1, 1) &&
+            this.field_h == 21) && (!MineTile.c(this.field_n, this.field_p, 1, 1) &&
             this.field_m < 40)) {
             this.field_m = this.field_m + 1;
           }
           if (16 != this.field_h) {
             this.field_k = this.field_k + this.field_i;
             this.field_f = this.field_f + this.field_m;
-            if (!(this.field_p <= -1 + je.field_t) ||
+            if (!(this.field_p <= -1 + MineTile.field_t) ||
               0 < this.field_f &&
-              q.field_b[this.field_n][1 + this.field_p].g()) {
+              MineGridAndClientState.field_b[this.field_n][1 + this.field_p].isSolidTile()) {
               this.field_m = 0;
               this.field_f = 0;
             }
             if (this.field_f < 0 &&
               this.field_m < 0 &&
-              q.field_b[this.field_n][-1 + this.field_p].g()) {
+              MineGridAndClientState.field_b[this.field_n][-1 + this.field_p].isSolidTile()) {
               this.field_m = 0;
               this.field_f = 0;
             }
@@ -1871,28 +1871,28 @@ final class gf {
               if (this.field_k > 80 &&
                 this.field_f < 0 &&
                 this.field_m <= 0 &&
-                q.field_b[this.field_n + 1][-1 + this.field_p].g()) {
+                MineGridAndClientState.field_b[this.field_n + 1][-1 + this.field_p].isSolidTile()) {
                 this.field_m = 0;
                 this.field_f = 0;
               }
               if (this.field_k < -80 &&
                 this.field_f < 0 &&
                 this.field_m <= 0 &&
-                q.field_b[-1 + this.field_n][-1 + this.field_p].g()) {
+                MineGridAndClientState.field_b[-1 + this.field_n][-1 + this.field_p].isSolidTile()) {
                 this.field_f = 0;
                 this.field_m = 0;
               }
               if (this.field_k > 80 &&
                 this.field_f > 0 &&
                 this.field_m >= 0 &&
-                q.field_b[this.field_n + 1][this.field_p + 1].g()) {
+                MineGridAndClientState.field_b[this.field_n + 1][this.field_p + 1].isSolidTile()) {
                 this.field_m = 0;
                 this.field_f = 0;
               }
               if (-80 > this.field_k &&
                 0 < this.field_f &&
                 this.field_m >= 0 &&
-                q.field_b[-1 + this.field_n][this.field_p + 1].g()) {
+                MineGridAndClientState.field_b[-1 + this.field_n][this.field_p + 1].isSolidTile()) {
                 this.field_f = 0;
                 this.field_m = 0;
               }
@@ -1900,38 +1900,38 @@ final class gf {
               if (80 < this.field_k &&
                 this.field_f < 0 &&
                 0 <= this.field_i &&
-                q.field_b[1 + this.field_n][-1 + this.field_p].g()) {
+                MineGridAndClientState.field_b[1 + this.field_n][-1 + this.field_p].isSolidTile()) {
                 this.field_k = 80;
                 this.field_i = -this.field_i;
               }
               if (this.field_k < -80 &&
                 this.field_f < 0 &&
                 this.field_i <= 0 &&
-                q.field_b[this.field_n - 1][-1 + this.field_p].g()) {
+                MineGridAndClientState.field_b[this.field_n - 1][-1 + this.field_p].isSolidTile()) {
                 this.field_i = -this.field_i;
                 this.field_k = -80;
               }
               if (80 < this.field_k &&
                 this.field_f > 0 &&
                 this.field_i >= 0 &&
-                q.field_b[1 + this.field_n][1 + this.field_p].g()) {
+                MineGridAndClientState.field_b[1 + this.field_n][1 + this.field_p].isSolidTile()) {
                 this.field_k = 80;
                 this.field_i = -this.field_i;
               }
               if (this.field_k < -80 &&
                 this.field_f > 0 &&
                 this.field_i <= 0 &&
-                q.field_b[this.field_n - 1][1 + this.field_p].g()) {
+                MineGridAndClientState.field_b[this.field_n - 1][1 + this.field_p].isSolidTile()) {
                 this.field_i = -this.field_i;
                 this.field_k = -80;
               }
             }
             if (this.field_k > 40 &&
-              q.field_b[this.field_n + 1][this.field_p].g()) {
+              MineGridAndClientState.field_b[this.field_n + 1][this.field_p].isSolidTile()) {
               this.field_k = 40;
             }
             if (this.field_k < -40 &&
-              q.field_b[-1 + this.field_n][this.field_p].g()) {
+              MineGridAndClientState.field_b[-1 + this.field_n][this.field_p].isSolidTile()) {
               this.field_k = -40;
             }
             if (this.field_k > 160) {
@@ -1983,7 +1983,7 @@ final class gf {
         }
     }
 
-    gf(int param0, int param1, int param2) {
+    MineEntity(int param0, int param1, int param2) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         this.field_d = 0;
@@ -2002,9 +2002,9 @@ final class gf {
             this.field_i = (int)(Math.random() * 40.0 - 20.0);
             this.field_m = (int)(-25.0 + 20.0 * -Math.random());
           }
-          if (this.a(false)) {
+          if (this.usesGlowRenderPass(false)) {
             this.field_i = 1;
-            q.field_b[this.field_n][this.field_p].field_a = false;
+            MineGridAndClientState.field_b[this.field_n][this.field_p].field_a = false;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

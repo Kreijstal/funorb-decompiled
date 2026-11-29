@@ -8,7 +8,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     static String[] field_w;
     static DiskCacheWorker field_r;
     static String field_t;
-    static gf[] field_p;
+    static MineEntity[] field_p;
     static String field_v;
     private BufferedSocket field_s;
     static String field_u;
@@ -489,7 +489,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         field_w = new String[]{"Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"};
         field_t = "Type your age in years";
         field_q = new char[]{(char)13, (char)10};
-        field_p = new gf[1000];
+        field_p = new MineEntity[1000];
         field_v = "Press <img=18> to continue.";
         field_u = "The micro drill! Its ultra lightweight frame allows you to mine in mid-air or while swimming. If you're a miner on the move, make this a priority purchase.";
     }

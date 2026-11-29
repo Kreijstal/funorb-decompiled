@@ -153,7 +153,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_e[var2] = te.bitwiseXor(te.bitwiseXor(bf.bitwiseAnd((long)this.field_k[6 + var3] << 8, 65280L), te.bitwiseXor(te.bitwiseXor(te.bitwiseXor(bf.bitwiseAnd((long)this.field_k[3 + var3], 255L) << 32, te.bitwiseXor(te.bitwiseXor(bf.bitwiseAnd((long)this.field_k[1 + var3], 255L) << 48, (long)this.field_k[var3] << 56), bf.bitwiseAnd((long)this.field_k[2 + var3], 255L) << 40)), bf.bitwiseAnd(255L, (long)this.field_k[4 + var3]) << 24), bf.bitwiseAnd(16711680L, (long)this.field_k[var3 + 5] << 16))), bf.bitwiseAnd(255L, (long)this.field_k[var3 + 7]));
+          this.field_e[var2] = te.bitwiseXor(te.bitwiseXor(MineEditorTools.bitwiseAnd((long)this.field_k[6 + var3] << 8, 65280L), te.bitwiseXor(te.bitwiseXor(te.bitwiseXor(MineEditorTools.bitwiseAnd((long)this.field_k[3 + var3], 255L) << 32, te.bitwiseXor(te.bitwiseXor(MineEditorTools.bitwiseAnd((long)this.field_k[1 + var3], 255L) << 48, (long)this.field_k[var3] << 56), MineEditorTools.bitwiseAnd((long)this.field_k[2 + var3], 255L) << 40)), MineEditorTools.bitwiseAnd(255L, (long)this.field_k[4 + var3]) << 24), MineEditorTools.bitwiseAnd(16711680L, (long)this.field_k[var3 + 5] << 16))), MineEditorTools.bitwiseAnd(255L, (long)this.field_k[var3 + 7]));
           var2++;
           var3 += 8;
         }

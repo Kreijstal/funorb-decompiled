@@ -7,7 +7,7 @@ final class mh implements uj {
     static boolean field_f;
     static Sprite field_d;
     static int field_c;
-    static je[][] field_e;
+    static MineTile[][] field_e;
 
     final static boolean a(int[] param0, int param1) {
         int var2_int = 0;
@@ -105,7 +105,7 @@ final class mh implements uj {
 
     public static void clearStaticReferences(int param0) {
         field_b = null;
-        field_e = (je[][]) null;
+        field_e = (MineTile[][]) null;
         field_d = null;
         int var1 = 103 % ((5 - param0) / 39);
     }

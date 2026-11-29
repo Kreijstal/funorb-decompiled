@@ -275,7 +275,7 @@ class RichTextWidget extends InteractiveWidget {
         if (ef.field_c != null) {
           AwtRasterBuffer.a(ef.field_c, 0);
         }
-        bf.c(109);
+        MineEditorTools.c(109);
         BufferedSocket.a(-118);
         bl.a(true);
         if (NetworkGameClient.l(-1)) {

@@ -1640,7 +1640,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(-116, "create_alert_passlength");
                 if (var2 != null) {
-                  q.field_a = FullscreenStatusDialog.a(var2, -123);
+                  MineGridAndClientState.field_a = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = PasswordValidator.a(-117, "create_alert_passcontainsname");
                 if (null != var2) {

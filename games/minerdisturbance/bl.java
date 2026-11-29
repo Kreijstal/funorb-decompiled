@@ -82,14 +82,14 @@ abstract class bl extends DualLinkNode {
             return false;
           }
           if (sk.field_d < -30 &&
-            mh.field_e[NanoFrameTimer.field_k - 1][hf.field_t].g()) {
+            mh.field_e[NanoFrameTimer.field_k - 1][hf.field_t].isSolidTile()) {
             if (MidiPcmStream.field_K == -1) {
               return true;
             }
             if (sk.field_d <= 30) {
               return false;
             }
-            if (!mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].g()) {
+            if (!mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile()) {
               return false;
             }
             if (MidiPcmStream.field_K == 1) {
@@ -100,7 +100,7 @@ abstract class bl extends DualLinkNode {
           if (sk.field_d <= 30) {
             return false;
           }
-          if (!mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].g()) {
+          if (!mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile()) {
             return false;
           }
           if (MidiPcmStream.field_K != 1) {
@@ -109,15 +109,15 @@ abstract class bl extends DualLinkNode {
           return true;
         }
         if (AccountRequestState.field_k >= 0) {
-          if (mh.field_e[NanoFrameTimer.field_k][hf.field_t + 1].g()) {
+          if (mh.field_e[NanoFrameTimer.field_k][hf.field_t + 1].isSolidTile()) {
             return true;
           }
           if (-80 > sk.field_d &&
-            mh.field_e[NanoFrameTimer.field_k - 1][hf.field_t + 1].g()) {
+            mh.field_e[NanoFrameTimer.field_k - 1][hf.field_t + 1].isSolidTile()) {
             return true;
           }
           if (sk.field_d > 80 &&
-            mh.field_e[1 + NanoFrameTimer.field_k][1 + hf.field_t].g()) {
+            mh.field_e[1 + NanoFrameTimer.field_k][1 + hf.field_t].isSolidTile()) {
             return true;
           }
           if (AccountRequestState.field_k >= 0 &&
@@ -125,19 +125,19 @@ abstract class bl extends DualLinkNode {
             2 != rj.field_f &&
             qe.field_b[4]) {
             if (sk.field_d < -30 &&
-              mh.field_e[NanoFrameTimer.field_k - 1][hf.field_t].g()) {
+              mh.field_e[NanoFrameTimer.field_k - 1][hf.field_t].isSolidTile()) {
               if (MidiPcmStream.field_K == -1) {
                 return true;
               }
               if (sk.field_d > 30 &&
-                mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].g() &&
+                mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile() &&
                 MidiPcmStream.field_K == 1) {
                 return true;
               }
               return false;
             }
             if (sk.field_d > 30 &&
-              mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].g() &&
+              mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile() &&
               MidiPcmStream.field_K == 1) {
               return true;
             }
@@ -160,7 +160,7 @@ abstract class bl extends DualLinkNode {
           if (sk.field_d <= 30) {
             return false;
           }
-          if (!mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].g()) {
+          if (!mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile()) {
             return false;
           }
           if (MidiPcmStream.field_K != 1) {
@@ -168,11 +168,11 @@ abstract class bl extends DualLinkNode {
           }
           return true;
         }
-        if (!mh.field_e[NanoFrameTimer.field_k - 1][hf.field_t].g()) {
+        if (!mh.field_e[NanoFrameTimer.field_k - 1][hf.field_t].isSolidTile()) {
           if (sk.field_d <= 30) {
             return false;
           }
-          if (!mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].g()) {
+          if (!mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile()) {
             return false;
           }
           if (MidiPcmStream.field_K != 1) {
@@ -186,7 +186,7 @@ abstract class bl extends DualLinkNode {
         if (sk.field_d <= 30) {
           return false;
         }
-        if (!mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].g()) {
+        if (!mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile()) {
           return false;
         }
         if (MidiPcmStream.field_K == 1) {

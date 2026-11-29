@@ -36,7 +36,7 @@ final class mm implements uj {
     }
 
     public final void a(boolean param0) {
-        je.l();
+        MineTile.l();
         if (param0) {
           field_a = (BinaryBitmapFont) null;
         }

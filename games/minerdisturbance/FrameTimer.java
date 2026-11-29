@@ -19,7 +19,7 @@ abstract class FrameTimer {
         if (param1 <= -57) {
           var4 = this.getDelayMillis(0);
           if (0L < var4) {
-            gf.sleepMillis(var4, -10309);
+            MineEntity.sleepMillis(var4, -10309);
           }
           return this.advanceTicks(-1374, param0);
         }
