@@ -35,7 +35,7 @@ final class ki {
         if (!vc.a(0)) {
           return;
         }
-        WidgetStyleLayer.a(-1, 4, false);
+        WidgetStyleLayer.openGameOverlayMenu(-1, 4, false);
         if (param0 != 116) {
           ki.clearStaticReferences(76);
         }

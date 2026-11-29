@@ -16,13 +16,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param0 != -37) {
           field_L = (int[]) null;
         }
-        nj var2 = new nj(this.field_G);
-        ModalDialog var3 = (ModalDialog) (var2.c(0));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_G);
+        ModalDialog var3 = (ModalDialog) (var2.beginForward(0));
         while (var3 != null) {
           if (var3.snapDialogAnimation(124)) {
             var3.unlink(true);
           }
-          var3 = (ModalDialog) (var2.a(false));
+          var3 = (ModalDialog) (var2.nextForward(false));
         }
     }
 
@@ -157,14 +157,14 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (null != this.field_q) {
           this.field_q.paintWidget((UiComponent) (this), param0, param1, (byte) 97, true);
         }
-        nj var5 = new nj(this.field_G);
-        UiComponent var6 = (UiComponent) (var5.a(-107));
+        IntrusiveDequeCursor var5 = new IntrusiveDequeCursor(this.field_G);
+        UiComponent var6 = (UiComponent) (var5.beginBackward(-107));
         if (param2) {
           return;
         }
         while (var6 != null) {
           var6.drawWidget(this.field_i + param0, this.field_m + param1, false, param3);
-          var6 = (UiComponent) (var5.c((byte) -13));
+          var6 = (UiComponent) (var5.nextBackward((byte) -13));
         }
     }
 
@@ -230,20 +230,20 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     final UiComponent getFocusedChild(byte param0) {
-        nj var2;
+        IntrusiveDequeCursor var2;
         ModalDialog var3;
         int var4;
         var4 = TorChallenge.field_F ? 1 : 0;
-        var2 = new nj(this.field_G);
+        var2 = new IntrusiveDequeCursor(this.field_G);
         if (param0 > -24) {
           field_L = (int[]) null;
         }
-        var3 = (ModalDialog) (var2.c(0));
+        var3 = (ModalDialog) (var2.beginForward(0));
         while (var3 != null) {
           if (var3.field_K) {
             return var3.getFocusedChild((byte) 107);
           }
-          var3 = (ModalDialog) (var2.a(false));
+          var3 = (ModalDialog) (var2.nextForward(false));
         }
         return null;
     }
@@ -273,7 +273,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
               if (var6_int > 0) {
                 SoftwareRasterizer.intersectClip(0, 0, var6_int, var7);
                 var8 = param1[var10][param2];
-                od.a(nj.field_e[var9][var6_int - 1], var8);
+                od.a(IntrusiveDequeCursor.field_e[var9][var6_int - 1], var8);
                 SoftwareRasterizer.restoreClip(ae.field_y);
                 SectorCacheStore.field_f.bindAsTarget(-38);
               }
@@ -306,13 +306,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void advanceDialogs(int param0) {
         int var4 = TorChallenge.field_F ? 1 : 0;
-        nj var2 = new nj(this.field_G);
-        ModalDialog var3 = (ModalDialog) (var2.c(0));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_G);
+        ModalDialog var3 = (ModalDialog) (var2.beginForward(0));
         while (var3 != null) {
           if (var3.advanceDialogAnimation(1)) {
             var3.unlink(true);
           }
-          var3 = (ModalDialog) (var2.a(false));
+          var3 = (ModalDialog) (var2.nextForward(false));
         }
         if (param0 > -38) {
           this.field_G = (IntrusiveDeque) null;
@@ -321,22 +321,22 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     final ModalDialog getTopOpenDialog(byte param0) {
-        nj var2;
+        IntrusiveDequeCursor var2;
         ModalDialog var3;
         int var4;
         UiComponent var5;
         var4 = TorChallenge.field_F ? 1 : 0;
-        var2 = new nj(this.field_G);
+        var2 = new IntrusiveDequeCursor(this.field_G);
         if (param0 != 123) {
           var5 = (UiComponent) null;
           this.showDialog((byte) -70, (UiComponent) null);
         }
-        var3 = (ModalDialog) (var2.c(0));
+        var3 = (ModalDialog) (var2.beginForward(0));
         while (var3 != null) {
           if (var3.field_K) {
             return var3;
           }
-          var3 = (ModalDialog) (var2.a(false));
+          var3 = (ModalDialog) (var2.nextForward(false));
         }
         return null;
     }
@@ -370,11 +370,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void closeAllDialogs(int param0) {
         int var4 = TorChallenge.field_F ? 1 : 0;
-        nj var2 = new nj(this.field_G);
-        ModalDialog var3 = (ModalDialog) (var2.c(0));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_G);
+        ModalDialog var3 = (ModalDialog) (var2.beginForward(0));
         while (var3 != null) {
           var3.field_K = false;
-          var3 = (ModalDialog) (var2.a(false));
+          var3 = (ModalDialog) (var2.nextForward(false));
         }
         this.field_A = null;
         if (param0 != 8389905) {

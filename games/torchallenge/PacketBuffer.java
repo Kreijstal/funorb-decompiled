@@ -208,14 +208,14 @@ class PacketBuffer extends IntrusiveNode {
             }
             if (InteractiveWidget.field_A == aj.field_c) {
               if (!param1) {
-                TextLineMetrics.field_c = nj.a(param3, true, param4, false);
+                TextLineMetrics.field_c = IntrusiveDequeCursor.createLoginCredentialsFromText(param3, true, param4, false);
               } else {
                 var10 = (String) null;
                 TextLineMetrics.field_c = ac.a(IsaacRandom.field_j, (String) null, 122, param3, false);
               }
               dk.field_s.position = 0;
               dk.field_s.writeByte(14, (byte) 122);
-              dk.field_s.writeByte(TextLineMetrics.field_c.a(true).field_a, (byte) 122);
+              dk.field_s.writeByte(TextLineMetrics.field_c.getCredentialKind(true).field_a, (byte) 122);
               nb.a(-1, -1);
               aj.field_c = TextLineMetrics.field_a;
             }
@@ -281,10 +281,10 @@ class PacketBuffer extends IntrusiveNode {
               }
               if (!param1) {
                 stackIn_49_0 = ((var7 & 8) != 0);
-                na.field_e = stackIn_49_0;
+                NumericLoginCredentials.field_e = stackIn_49_0;
                 stackIn_52_0 = ((4 & var7) != 0);
                 me.field_b = stackIn_52_0;
-                if (!na.field_e) {
+                if (!NumericLoginCredentials.field_e) {
                 }
               }
               if (IsaacRandom.field_e) {
@@ -302,10 +302,10 @@ class PacketBuffer extends IntrusiveNode {
               WhirlpoolHasher.field_i = EmailFormatValidator.a(var12, (byte) 21);
               DraggableWidgetContainer.field_H = id.field_b.readUnsignedByte(-89);
               aj.field_c = qc.field_d;
-              if (TextLineMetrics.field_c.a(true) == AccountCreationResultPanel.field_Db) {
+              if (TextLineMetrics.field_c.getCredentialKind(true) == AccountCreationResultPanel.field_Db) {
                 sd.field_e.rememberLoginMethod(gi.b(12476), param5);
               } else {
-                if (TextLineMetrics.field_c.a(true) == DisplayMode.field_g) {
+                if (TextLineMetrics.field_c.getCredentialKind(true) == DisplayMode.field_g) {
                   UiComponent.field_x.rememberLoginMethod(gi.b(12476), false);
                 }
               }

@@ -252,7 +252,7 @@ final class ul extends IntrusiveNode {
 
     final static void c(int param0) {
         ArchiveProvider.field_e = ByteStorage.b(param0 ^ 1259);
-        t.field_b = new ModalDialogHost();
+        LoginCredentials.field_b = new ModalDialogHost();
         if (param0 != -1247) {
           return;
         }

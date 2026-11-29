@@ -119,10 +119,10 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         try {
           AudioOutput.configureAudio(param1, param7, 10);
           PasswordValidator.field_o = AudioOutput.createOutput(param5, param4, 0, param3);
-          re.field_B = AudioOutput.createOutput(param5, param4, 1, param2);
+          StrongCacheEntry.field_B = AudioOutput.createOutput(param5, param4, 1, param2);
           GameKeyHandler.field_a = new PcmStreamMixer();
           ea.field_f = param2 * 1000 / param1;
-          re.field_B.setRootStream(GameKeyHandler.field_a);
+          StrongCacheEntry.field_B.setRootStream(GameKeyHandler.field_a);
           SectorCacheStore.field_a = param0;
           SectorCacheStore.field_a.setMasterVolume(nk.field_h, false);
           int var8_int = -123 % ((param6 - 59) / 51);

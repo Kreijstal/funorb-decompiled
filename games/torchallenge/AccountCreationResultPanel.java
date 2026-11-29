@@ -34,7 +34,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 < -42) {
-            stackIn_6_0 = (null != ri.a(0, param1));
+            stackIn_6_0 = (null != AlternateNumericLoginCredentials.a(0, param1));
             return stackIn_6_0;
           }
           return true;

@@ -242,7 +242,7 @@ abstract class GameClientBase extends GameApplet {
         }
         if (NameSuggestionsPanel.field_K == 10) {
           if (kf.field_b != 0) {
-            ClientException.field_e = ProgressDialog.b(kk.field_j, -1);
+            ClientException.field_e = ProgressDialog.b(EmailLoginCredentials.field_j, -1);
           }
           NameSuggestionsPanel.field_K = 11;
         }
@@ -421,10 +421,10 @@ abstract class GameClientBase extends GameApplet {
         rd.a(kf.field_b, (byte) 121);
         rj.a(this.field_u, 5000, this.field_B, this.field_C, param4, 5000, this.field_D, this.field_x, this.field_w, kf.field_b, this.field_q, param0, param7, ArchiveRequest.field_u);
         GzipDecoder.a(7, this.field_w, this.field_D, this.field_u, this.field_C, kf.field_b, this.field_x, param7, ArchiveRequest.field_u);
-        kk.initializePunctuationKeyMappings(-79);
+        EmailLoginCredentials.initializePunctuationKeyMappings(-79);
         AccountServiceResult.field_l = EditableTextField.createMouseWheelInput((byte) 96);
         SpriteLoader.a(LabeledWidgetContainer.field_P, param0);
-        kk.field_j = param3;
+        EmailLoginCredentials.field_j = param3;
         gh.field_w = param1;
         rj.field_c = param5;
         a.field_a = param6;
@@ -488,7 +488,7 @@ abstract class GameClientBase extends GameApplet {
         int var4 = -1 + PcmOutputWorker.field_i;
         byte[] var5 = new byte[var4];
         id.field_b.a(-25038, var4, 0, var5);
-        SoundCache.openExternalUrl(gi.b(12476), var3 != 0, -127, re.a(18990, var5));
+        SoundCache.openExternalUrl(gi.b(12476), var3 != 0, -127, StrongCacheEntry.a(18990, var5));
     }
 
     private final int processAccountUiActions(boolean param0, byte param1, boolean param2) {
@@ -542,7 +542,7 @@ abstract class GameClientBase extends GameApplet {
                   te.a(-1, var5_intLifetime2, SecondaryNodeDequeIterator.field_c);
                   SecondaryNodeDequeIterator.field_c = null;
                 } else {
-                  je.field_a = IsaacRandom.field_j;
+                  WeightedLruCache.field_a = IsaacRandom.field_j;
                   mc.a(111);
                   WidgetStyleLayer.field_c = 10;
                   ResourceArchive.field_q = false;
@@ -586,7 +586,7 @@ abstract class GameClientBase extends GameApplet {
             StripedProgressWidget.reloadAppletPage((byte) 56, gi.b(12476));
           }
           if (var4 == 12) {
-            ob.a(t.d(84), gi.b(12476), (byte) 43);
+            ob.a(LoginCredentials.getQueuedAccountPagePath(84), gi.b(12476), (byte) 43);
           }
           if (var4 == 13) {
             try {
@@ -728,7 +728,7 @@ abstract class GameClientBase extends GameApplet {
         } else {
           if (NameSuggestionsPanel.field_K >= 10) {
             if (!eh.a(50)) {
-              t.c(3870);
+              LoginCredentials.c(3870);
             } else {
               if (0 == WidgetStyleLayer.field_c) {
                 discarded$2 = this.processAccountUiActions(false, (byte) -42, false);

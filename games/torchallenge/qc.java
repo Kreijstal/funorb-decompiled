@@ -19,7 +19,7 @@ final class qc {
         if (param0 >= -21) {
           return;
         }
-        re.field_A = param4;
+        StrongCacheEntry.field_A = param4;
         ok.field_e = param1;
     }
 

@@ -34,7 +34,7 @@ final class MenuSelectionInput {
           if (!SpriteLoader.a(param3 ^ 177, param2, param1, param0)) {
             return null;
           }
-          stackIn_6_0 = lb.f(param3 ^ 221);
+          stackIn_6_0 = WeightedCacheEntry.buildDecodedRgbSpriteFrames(param3 ^ 221);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

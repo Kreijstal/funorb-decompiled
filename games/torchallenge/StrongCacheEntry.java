@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class re extends lb {
+final class StrongCacheEntry extends WeightedCacheEntry {
     private Object field_y;
     static String field_z;
     static Sprite[][] field_v;
@@ -12,7 +12,7 @@ final class re extends lb {
 
     public static void e(byte param0) {
         if (param0 > -77) {
-          re.a(86, -45, 70, -5);
+          StrongCacheEntry.a(86, -45, 70, -5);
         }
         field_B = null;
         field_v = (Sprite[][]) null;
@@ -120,7 +120,7 @@ final class re extends lb {
           var3Lifetime1 = 0;
           if (param1 != 104) {
             var7 = (String) null;
-            re.a((String) null, (byte) -97);
+            StrongCacheEntry.a((String) null, (byte) -97);
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < var2_int; var4Lifetime1++) {
             boolean decompiledFrameRemainder0 = true;
@@ -160,7 +160,7 @@ final class re extends lb {
         }
     }
 
-    final Object c(byte param0) {
+    final Object getCachedValue(byte param0) {
         if (param0 != 70) {
           field_z = (String) null;
         }
@@ -208,7 +208,7 @@ final class re extends lb {
         }
     }
 
-    re(Object param0, int param1) {
+    StrongCacheEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_y = param0;
@@ -217,10 +217,10 @@ final class re extends lb {
         }
     }
 
-    final boolean e(int param0) {
+    final boolean usesSoftReference(int param0) {
         if (param0 != 1024) {
           String var3 = (String) null;
-          re.a((String) null, (byte) -106);
+          StrongCacheEntry.a((String) null, (byte) -106);
           return false;
         }
         return false;
@@ -235,7 +235,7 @@ final class re extends lb {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 18990) {
-            re.a(-67, -69, 50, -31);
+            StrongCacheEntry.a(-67, -69, 50, -31);
           }
           stackIn_3_0 = r.decodeCp1252String(param1.length, 0, param1, (byte) 8);
           return stackIn_3_0;

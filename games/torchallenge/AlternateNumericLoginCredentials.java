@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ri extends na {
+final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
     static int field_i;
     static Sprite field_j;
     static String field_k;
@@ -77,9 +77,9 @@ final class ri extends na {
         }
     }
 
-    final am a(boolean param0) {
+    final am getCredentialKind(boolean param0) {
         if (!param0) {
-          ri.clearStaticReferences(-27);
+          AlternateNumericLoginCredentials.clearStaticReferences(-27);
           return ValidationStatusWidget.field_V;
         }
         return ValidationStatusWidget.field_V;
@@ -89,7 +89,7 @@ final class ri extends na {
         int var2 = 0;
         int var2Lifetime1;
         if (MusicPatchPcmStream.field_p != null) {
-          je.a((byte) 15, MusicPatchPcmStream.field_p);
+          WeightedLruCache.removeChildAudioStream((byte) 15, MusicPatchPcmStream.field_p);
         }
         MusicPatchPcmStream.field_p = null;
         ok.field_a = null;
@@ -104,7 +104,7 @@ final class ri extends na {
         ol.a(-118, var1, var2Lifetime1);
     }
 
-    final static void a(String param0, byte param1) {
+    final static void queueAccountPageAction(String param0, byte param1) {
         try {
           kg.field_P = param0;
           fk.a(true, 12);
@@ -114,7 +114,7 @@ final class ri extends na {
         }
     }
 
-    ri(long param0, String param1) {
+    AlternateNumericLoginCredentials(long param0, String param1) {
         super(param0, param1);
     }
 

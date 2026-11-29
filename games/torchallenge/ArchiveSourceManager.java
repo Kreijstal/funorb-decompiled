@@ -141,7 +141,7 @@ final class ArchiveSourceManager {
           }
         }
         if (!param0) {
-          WhirlpoolHasher.field_q = kk.readHuffmanCompressedText(var9, -77, 80);
+          WhirlpoolHasher.field_q = EmailLoginCredentials.readHuffmanCompressedText(var9, -77, 80);
           eb.field_k = null;
           return new bf(param0);
         }

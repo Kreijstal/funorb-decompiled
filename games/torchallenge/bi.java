@@ -33,10 +33,10 @@ final class bi {
     final static void a(int param0) {
         if (param0 <= 123) {
           bi.clearStaticReferences(99);
-          nj.b(-124);
+          IntrusiveDequeCursor.b(-124);
           return;
         }
-        nj.b(-124);
+        IntrusiveDequeCursor.b(-124);
     }
 
     static {

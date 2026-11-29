@@ -84,11 +84,11 @@ final class GameScreen {
         int var13 = 0;
         var13 = TorChallenge.field_F ? 1 : 0;
         try {
-          var7 = param6.a((byte) 97);
+          var7 = param6.getText((byte) 97);
           if (param5 != -1) {
             GameScreen.pollAccountCreationRequest((AccountInputValue) null, -61, (String) null, false, -53, 47, (AccountInputValue) null);
           }
-          var8 = param0.a((byte) 46);
+          var8 = param0.getText((byte) 46);
           if (null == qf.field_a) {
             var9 = MidiNoteMask.a(false, false) ? 1 : 0;
             if (var9 == 0) {
@@ -132,7 +132,7 @@ final class GameScreen {
               DelegatingCanvas.field_e.writeInt(id.field_a.nextInt(), false);
               stackIn_26_0 = DelegatingCanvas.field_e;
               stackIn_26_1 = 105;
-              if (param6.b((byte) -29)) {
+              if (param6.shouldSubmitValue((byte) -29)) {
                 stackIn_27_2 = var7;
               } else {
                 stackIn_27_2 = "";
@@ -140,7 +140,7 @@ final class GameScreen {
               ((PacketBuffer) (Object) stackIn_26_0).writePrefixedString((byte) stackIn_26_1, stackIn_27_2);
               stackIn_30_0 = DelegatingCanvas.field_e;
               stackIn_30_1 = 26;
-              if (!param0.b((byte) -29)) {
+              if (!param0.shouldSubmitValue((byte) -29)) {
                 stackIn_31_2 = "";
               } else {
                 stackIn_31_2 = var8;
@@ -406,7 +406,7 @@ final class GameScreen {
               if (null != gi.field_d) {
                 ij.c((byte) -126);
               }
-              re.openSubscriptionPage(gi.b(12476), param0 - 2320);
+              StrongCacheEntry.openSubscriptionPage(gi.b(12476), param0 - 2320);
             }
             if (var2_int == 1) {
               be.a(0, (byte) -102, false);
@@ -442,7 +442,7 @@ final class GameScreen {
               stackIn_89_0 = (stackIn_167_0 > stackIn_167_1) ? 0 : 1;
               var2_intLifetime1 = stackIn_89_0;
               if (var2_intLifetime1 != 0 &&
-                nj.field_c[1]) {
+                IntrusiveDequeCursor.field_c[1]) {
                 PasswordValidator.field_p = true;
                 ac.field_d = ac.field_d + 128;
                 if (aj.field_h) {
@@ -717,7 +717,7 @@ final class GameScreen {
           GzipDecoder.drawNineSlice(var22, var22[0].fullHeight + var21, var20 + 3, (byte) -74, var23 + (-var22[0].fullHeight + var19), var18);
           SoftwareRasterizer.restoreClip(pf.field_g);
           if (!vc.field_e) {
-            ba.a(this.screenId, kk.field_d, param1, -128, cj.field_g);
+            ba.a(this.screenId, EmailLoginCredentials.field_d, param1, -128, cj.field_g);
           }
           SoftwareRasterizer.saveClip(pf.field_g);
           SoftwareRasterizer.intersectClip(0, var19, 640, 480);
@@ -743,7 +743,7 @@ final class GameScreen {
                 DisplayNameSelectionPanel.field_M[2].drawTransparent(var5_int, var23 + var6);
                 ArchiveIndex.field_x.drawCentred(Integer.toString(1 + var27), var5_int + (DisplayNameSelectionPanel.field_M[2].fullWidth >> 1), var23 - 2 + (9 + (DisplayNameSelectionPanel.field_M[2].fullHeight >> 1)) + var6, var17, -1);
               } else {
-                je.field_b.drawQuarterSize(-1 + (var5_int + var15), var23 + (var6 + var16));
+                WeightedLruCache.field_b.drawQuarterSize(-1 + (var5_int + var15), var23 + (var6 + var16));
               }
               var26 = 0;
               var28_int = 0;
@@ -1871,9 +1871,9 @@ final class GameScreen {
                   (decompiledFrameRemainder0 = (!(nb.a(var20, (byte) 119)) ||
                   var3_int != 0))) {
                   if (ResizableModalDialog.a(var20, 5)) {
-                    je.field_b.drawQuarterSize(var15, var16);
+                    WeightedLruCache.field_b.drawQuarterSize(var15, var16);
                   } else if (0 < UiComponent.field_o) {
-                    je.field_b.drawQuarterSize(var15, var16);
+                    WeightedLruCache.field_b.drawQuarterSize(var15, var16);
                   } else {
                     hb.field_c.drawQuarterSize(var15, var16);
                   }
@@ -1942,7 +1942,7 @@ final class GameScreen {
             var19 = this.field_b;
           }
           if (var19 == -1) {
-            ArchiveIndex.field_x.drawCentred(kk.field_c, 320, -var7 + (var14Lifetime1 / 2 + var21 - (var20 - 18)), 0, -1);
+            ArchiveIndex.field_x.drawCentred(EmailLoginCredentials.field_c, 320, -var7 + (var14Lifetime1 / 2 + var21 - (var20 - 18)), 0, -1);
             if (!GameClientBase.p(-99)) {
               return;
             }
@@ -1974,21 +1974,21 @@ final class GameScreen {
           if (var23 == 0) {
             if (!ResizableModalDialog.a(var19, 5)) {
               if (UiComponent.field_o > 0) {
-                je.field_b.drawTransparent(var15, var16);
+                WeightedLruCache.field_b.drawTransparent(var15, var16);
                 if (var28 != 0) {
                   hb.field_c.drawTransparent(var15, var16);
-                  je.field_b.drawTransparent(var15, var16);
+                  WeightedLruCache.field_b.drawTransparent(var15, var16);
                   ArchiveIndex.field_j[var19].drawTransparent(var15, var16);
                 }
               } else {
                 hb.field_c.drawTransparent(var15, var16);
                 if (var28 != 0) {
-                  je.field_b.drawTransparent(var15, var16);
+                  WeightedLruCache.field_b.drawTransparent(var15, var16);
                   ArchiveIndex.field_j[var19].drawTransparent(var15, var16);
                 }
               }
             } else {
-              je.field_b.drawTransparent(var15, var16);
+              WeightedLruCache.field_b.drawTransparent(var15, var16);
               if (var28 != 0) {
                 ArchiveIndex.field_j[var19].drawTransparent(var15, var16);
               }
@@ -2021,7 +2021,7 @@ final class GameScreen {
           do {
             if (var26 <= var27) {
               var21 = var21 + (var20 >> 1);
-              SecondaryNodeDequeIterator.field_e.drawString(vj.field_a + 100 * re.field_w[var19], var15, var21, 0, -1);
+              SecondaryNodeDequeIterator.field_e.drawString(vj.field_a + 100 * StrongCacheEntry.field_w[var19], var15, var21, 0, -1);
               var21 = var21 + (var20 + (var20 >> 1));
               SecondaryNodeDequeIterator.field_e.drawString(ca.field_c, var15, var21, 0, -1);
               var15 = var15 + SecondaryNodeDequeIterator.field_e.stringWidth(ca.field_c);
@@ -2033,7 +2033,7 @@ final class GameScreen {
           } while (var28 == 0);
           var27 = 0;
           while (true) {
-            if (var27 >= re.field_w[var19]) {
+            if (var27 >= StrongCacheEntry.field_w[var19]) {
               return;
             }
             hh.field_b.drawTransparent(var15, var16);
@@ -2060,9 +2060,9 @@ final class GameScreen {
         try {
           boolean decompiledFrameCompleted0 = true;
           var2_int = vj.field_c;
-          if (!na.field_f) {
+          if (!NumericLoginCredentials.field_f) {
             ResourceArchive.field_n = new LevelEntity[3];
-            na.field_f = true;
+            NumericLoginCredentials.field_f = true;
             jj.field_a = new Sprite[3];
             var3 = 0;
             while (var3 < 3) {
@@ -2550,7 +2550,7 @@ final class GameScreen {
                 var12Lifetime3 = mg.field_a;
                 var25 = 0;
                 var17 = oj.field_a;
-                var3Lifetime3 = lb.field_t;
+                var3Lifetime3 = WeightedCacheEntry.field_t;
                 var13 = ii.field_j[ok.field_b];
                 var7 = 450;
                 var20 = 425;
@@ -2602,7 +2602,7 @@ final class GameScreen {
           var8Lifetime1 = 50;
           var9Lifetime1 = 50;
           var11Lifetime1 = RandomAccessCacheFile.field_e;
-          var13Lifetime1 = je.field_h[ok.field_b];
+          var13Lifetime1 = WeightedLruCache.field_h[ok.field_b];
           var17Lifetime1 = SoundCache.field_c;
           var12Lifetime1 = ArchiveRequest.field_q;
           var10Lifetime1 = 100;
@@ -2696,7 +2696,7 @@ final class GameScreen {
           if (this.screenId != 10 ||
             this.screenId == 10 &&
             vc.field_e) {
-            ba.a(this.screenId, kk.field_d, fh.field_b, -111, cj.field_g);
+            ba.a(this.screenId, EmailLoginCredentials.field_d, fh.field_b, -111, cj.field_g);
           }
           boolean decompiledFrameRemainder1 = true;
           if (!vc.field_e) {
@@ -5229,10 +5229,10 @@ final class GameScreen {
             ub.field_i = false;
           }
           if (param1) {
-            kd.field_m.a(false, 18, false, param5, 3, var7_intLifetime1, var8Lifetime1, var9, var10);
+            kd.field_m.drawTowerScene(false, 18, false, param5, 3, var7_intLifetime1, var8Lifetime1, var9, var10);
           }
           if (param4) {
-            kd.field_m.a(false, 18, false, param5, 6, var7_intLifetime1, var8Lifetime1, var9, var10);
+            kd.field_m.drawTowerScene(false, 18, false, param5, 6, var7_intLifetime1, var8Lifetime1, var9, var10);
           }
           if (var14 >= 0 &&
             var14 < 256) {
@@ -5881,7 +5881,7 @@ final class GameScreen {
             stackIn_169_0 = 588 - DebouncedFieldValidator.field_i[0].fullWidth;
           }
           var2_intLifetime2 = stackIn_169_0;
-          SecondaryNodeDequeIterator.field_e.drawRightAligned(WidgetStyleLayer.a(param0, (byte) -123, 1 + TextFieldValidator.field_j), var2_intLifetime2, var3, 0, -1);
+          SecondaryNodeDequeIterator.field_e.drawRightAligned(WidgetStyleLayer.formatPageCounter(param0, (byte) -123, 1 + TextFieldValidator.field_j), var2_intLifetime2, var3, 0, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

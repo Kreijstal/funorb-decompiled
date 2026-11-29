@@ -87,7 +87,7 @@ final class g implements WidgetRenderer {
           return true;
         }
         if (-1 != param1) {
-          return 0 != (1 << param1 & lb.field_s) ? true : false;
+          return 0 != (1 << param1 & WeightedCacheEntry.field_s) ? true : false;
         }
         return true;
     }

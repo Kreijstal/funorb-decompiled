@@ -38,17 +38,17 @@ final class wl {
             if (gh.field_x) {
               var2 = (var2 - 6) * 2 + 1;
             }
-            ba.field_i.b((byte) 119);
-            ba.field_i.a(param0 - 46, var2);
+            ba.field_i.rebuildTowerColumnProjection((byte) 119);
+            ba.field_i.buildCroppedTowerSpriteCache(param0 - 46, var2);
             be.field_b = true;
           }
           if (ub.field_i) {
             SoftwareRasterizer.saveClip(ArchiveRequest.field_w);
           }
-          ba.field_i.a(true, 18, true, (Sprite) null, 3, RichTextWidget.field_R, aa.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+          ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 3, RichTextWidget.field_R, aa.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
           NodeHashTableIterator.field_j = null;
-          ba.field_i.a(true, 18, true, (Sprite) null, 6, RichTextWidget.field_R, aa.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
-          ba.field_i.a(true, 18, true, (Sprite) null, 2, RichTextWidget.field_R, aa.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+          ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 6, RichTextWidget.field_R, aa.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+          ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 2, RichTextWidget.field_R, aa.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
           if (ub.field_i) {
             SoftwareRasterizer.restoreClip(ArchiveRequest.field_w);
           }
@@ -58,7 +58,7 @@ final class wl {
           if (!ol.field_a) {
             BufferedSocket.field_p.a(this.field_e, RichTextWidget.field_R, BufferedSocket.field_p.field_B, BufferedSocket.field_p.y, BufferedSocket.field_p.x, 0, 2657, BufferedSocket.field_p.field_u);
             BufferedSocket.field_p.a((byte) -126, RichTextWidget.field_R, this.field_e);
-            lb.a(RichTextWidget.field_R, this.field_e, param0 ^ 119);
+            WeightedCacheEntry.a(RichTextWidget.field_R, this.field_e, param0 ^ 119);
             if (RichTextWidget.field_O) {
               RegistrationAgreementPane.a(GameApplet.field_o, true);
               RichTextWidget.field_O = false;
@@ -241,7 +241,7 @@ final class wl {
           ae.field_z = ae.field_z ^ 1 << ArchiveIndex.field_o;
           DiskArchiveRequest.field_z = DiskArchiveRequest.field_z - 1;
           if (this.field_f &&
-            nj.field_c[82] &&
+            IntrusiveDequeCursor.field_c[82] &&
             ModalDialog.field_J == 11) {
             SocketConnector.field_k = 3;
             ol.field_a = true;
@@ -282,14 +282,14 @@ final class wl {
           }
           GameScreen.field_c = GameScreen.field_c - 32;
           pi.field_f = pi.field_f + 64;
-          if (!nj.field_a) {
-            nj.field_a = true;
+          if (!IntrusiveDequeCursor.field_a) {
+            IntrusiveDequeCursor.field_a = true;
           }
           PasswordValidator.field_p = true;
           rc.field_u = false;
         }
         if (this.field_f &&
-          nj.field_c[19] &&
+          IntrusiveDequeCursor.field_c[19] &&
           BufferedSocket.field_p != null) {
           pi.field_a = pi.field_a - 32;
           if (DualLinkNode.field_o) {
@@ -300,14 +300,14 @@ final class wl {
           PasswordValidator.field_p = true;
         }
         if (this.field_f &&
-          nj.field_c[20]) {
+          IntrusiveDequeCursor.field_c[20]) {
           PasswordValidator.field_p = true;
           DualLinkNode.field_o = true;
           pi.field_f = pi.field_f - 128;
           ae.field_z = ae.field_z + 256;
         }
         if (this.field_f &&
-          nj.field_c[21] &&
+          IntrusiveDequeCursor.field_c[21] &&
           null != BufferedSocket.field_p) {
           PasswordValidator.field_p = true;
           DiskArchiveRequest.field_z = DiskArchiveRequest.field_z - 256;
@@ -317,39 +317,39 @@ final class wl {
           }
           GameScreen.field_c = GameScreen.field_c + 128;
         }
-        if (nj.field_c[96] &&
+        if (IntrusiveDequeCursor.field_c[96] &&
           null != BufferedSocket.field_p) {
           BufferedSocket.field_p.field_c = true;
         }
         if (this.field_f &&
-          nj.field_c[22]) {
+          IntrusiveDequeCursor.field_c[22]) {
           MusicPatchPcmStream.field_s = true;
           GameScreen.field_c = GameScreen.field_c + 512;
           pi.field_f = pi.field_f - 32;
           PasswordValidator.field_p = true;
         }
-        if (!nj.field_c[97] &&
-          !nj.field_c[96] &&
+        if (!IntrusiveDequeCursor.field_c[97] &&
+          !IntrusiveDequeCursor.field_c[96] &&
           null != BufferedSocket.field_p) {
           BufferedSocket.field_p.field_j = true;
         }
-        if (nj.field_c[97] &&
+        if (IntrusiveDequeCursor.field_c[97] &&
           null != BufferedSocket.field_p) {
           BufferedSocket.field_p.field_N = true;
         }
-        if (nj.field_c[83] ||
-          nj.field_c[98] ||
-          nj.field_c[FullscreenNoticeType.field_a] &&
+        if (IntrusiveDequeCursor.field_c[83] ||
+          IntrusiveDequeCursor.field_c[98] ||
+          IntrusiveDequeCursor.field_c[FullscreenNoticeType.field_a] &&
           BufferedSocket.field_p != null) {
           BufferedSocket.field_p.field_ab = true;
-          if (nj.field_c[98]) {
+          if (IntrusiveDequeCursor.field_c[98]) {
             BufferedSocket.field_p.field_s = true;
           }
         }
         if (this.field_f &&
           rc.field_u &&
-          nj.field_a) {
-          nj.field_a = false;
+          IntrusiveDequeCursor.field_a) {
+          IntrusiveDequeCursor.field_a = false;
           DiskArchiveRequest.field_z = DiskArchiveRequest.field_z - 256;
           ac.field_d = ac.field_d + 128;
           hk.field_b = true;
@@ -357,15 +357,15 @@ final class wl {
           eb.field_n = true;
           rc.field_u = false;
         }
-        if (nj.field_c[99]) {
+        if (IntrusiveDequeCursor.field_c[99]) {
           BufferedSocket.field_p.field_n = true;
         }
-        if (nj.field_c[82] ||
-          nj.field_c[ByteStorage.field_d]) {
+        if (IntrusiveDequeCursor.field_c[82] ||
+          IntrusiveDequeCursor.field_c[ByteStorage.field_d]) {
           BufferedSocket.field_p.field_ib = true;
         }
         if (this.field_f &&
-          nj.field_c[48]) {
+          IntrusiveDequeCursor.field_c[48]) {
           pi.field_a = pi.field_a + 1024;
           PasswordValidator.field_p = true;
           GameScreen.field_c = GameScreen.field_c - 128;
@@ -567,11 +567,11 @@ final class wl {
           fh.field_b = 1;
         }
         ViewportSizingController.field_b = ViewportSizingController.field_b + 1;
-        kk.field_d = ViewportSizingController.field_b;
+        EmailLoginCredentials.field_d = ViewportSizingController.field_b;
         if (!(ViewportSizingController.field_b <= aa.field_f >> 1)) {
           PcmOutputWorker.activeScreenId = 10;
           DefaultTextWidgetRenderer.field_o = 10;
-          kk.field_d = kk.field_d - (aa.field_f >> 1);
+          EmailLoginCredentials.field_d = EmailLoginCredentials.field_d - (aa.field_f >> 1);
           fh.field_b = -1;
         }
         if (param0 != 335) {
@@ -580,7 +580,7 @@ final class wl {
         if (!(ViewportSizingController.field_b <= aa.field_f)) {
           ViewportSizingController.field_b = 0;
           cj.field_g = 0;
-          kk.field_d = 0;
+          EmailLoginCredentials.field_d = 0;
           vc.field_e = false;
           aa.field_f = 0;
           fh.field_b = 0;
@@ -646,7 +646,7 @@ final class wl {
         }
         ba.field_i = new TowerSceneRenderer(var6Lifetime1, var5Lifetime1);
         if (IntHashTable.field_a == null) {
-          lb.d((byte) -79);
+          WeightedCacheEntry.initializeAbsoluteSineTable((byte) -79);
         }
         if (null == CrossfadingMidiPcmStream.field_m) {
           PacketBuffer.c(-7668);
@@ -660,9 +660,9 @@ final class wl {
         ve.field_a = this;
         vk.field_i = null;
         ol.field_g = ba.field_i;
-        if (je.field_c[ea.field_e] != null &&
+        if (WeightedLruCache.field_c[ea.field_e] != null &&
           !ol.field_a) {
-          LevelDecoder.a(false, je.field_c[ea.field_e], 24233, true);
+          LevelDecoder.a(false, WeightedLruCache.field_c[ea.field_e], 24233, true);
         }
         if (BufferedSocket.field_p != null) {
           aa.field_g = -32 + 64 * BufferedSocket.field_p.y + BufferedSocket.field_p.field_u * 64 / 256 - 240;

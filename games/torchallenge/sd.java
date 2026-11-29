@@ -31,32 +31,32 @@ final class sd {
           java.awt.Component var2 = (java.awt.Component) null;
           sd.detachKeyboardListeners((byte) -66, (java.awt.Component) null);
           if (null != ki.field_d) {
-            je.a((byte) 15, ki.field_d);
+            WeightedLruCache.removeChildAudioStream((byte) 15, ki.field_d);
             ub.field_n = -1;
             ki.field_d = null;
-            nj.field_g = -1;
+            IntrusiveDequeCursor.field_g = -1;
             return;
           }
           ub.field_n = -1;
           ki.field_d = null;
-          nj.field_g = -1;
+          IntrusiveDequeCursor.field_g = -1;
           return;
         }
         if (null == ki.field_d) {
           ub.field_n = -1;
           ki.field_d = null;
-          nj.field_g = -1;
+          IntrusiveDequeCursor.field_g = -1;
           return;
         }
-        je.a((byte) 15, ki.field_d);
+        WeightedLruCache.removeChildAudioStream((byte) 15, ki.field_d);
         ub.field_n = -1;
         ki.field_d = null;
-        nj.field_g = -1;
+        IntrusiveDequeCursor.field_g = -1;
     }
 
     final static void b(int param0) {
         if (null != MusicPatchPcmStream.field_p) {
-          je.a((byte) 15, MusicPatchPcmStream.field_p);
+          WeightedLruCache.removeChildAudioStream((byte) 15, MusicPatchPcmStream.field_p);
         }
         int var1 = 50 % ((param0 - 45) / 48);
         MusicPatchPcmStream.field_p = null;

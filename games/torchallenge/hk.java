@@ -32,7 +32,7 @@ final class hk {
             if (0 >= fh.field_h[var5]) {
               if (SpriteState.field_r[var5] != null &&
                 wh.field_d[var5]) {
-                je.a((byte) 15, SpriteState.field_r[var5]);
+                WeightedLruCache.removeChildAudioStream((byte) 15, SpriteState.field_r[var5]);
               }
               wh.field_d[var5] = false;
             } else {

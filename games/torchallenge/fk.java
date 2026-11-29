@@ -38,7 +38,7 @@ class fk extends DefaultTextWidgetRenderer {
     }
 
     final static void a(boolean param0, int param1) {
-        ri.field_i = param1;
+        AlternateNumericLoginCredentials.field_i = param1;
         if (!param0) {
           field_v = (int[]) null;
         }

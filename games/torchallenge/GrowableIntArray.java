@@ -137,7 +137,7 @@ final class GrowableIntArray {
               if (var4 != DebouncedFieldValidator.field_c.field_j) {
                 stackIn_44_0 = ArchiveIndex.field_f;
               } else {
-                stackIn_44_0 = kk.field_e;
+                stackIn_44_0 = EmailLoginCredentials.field_e;
               }
               var9 = stackIn_44_0;
               if (var9 != null) {
@@ -146,7 +146,7 @@ final class GrowableIntArray {
               var1_int = var1_int + ai.field_a;
             }
             if (var4 >= 0) {
-              ec.field_c.drawString(var6, var8Lifetime1, re.field_A + var1_int, var5, -1);
+              ec.field_c.drawString(var6, var8Lifetime1, StrongCacheEntry.field_A + var1_int, var5, -1);
               var1_int = var1_int + (IntrusiveDeque.field_f + (ai.field_a + RadialSelectorWidget.field_Y));
             } else {
               pf.field_c.drawString(var6, var8Lifetime1, var1_int + hb.field_d, var5, -1);

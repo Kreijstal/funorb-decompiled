@@ -75,7 +75,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           LabeledWidgetContainer.field_P.requestFocus();
           c.field_a = true;
           GrowableIntArray.field_d = true;
-          je.field_f = true;
+          WeightedLruCache.field_f = true;
           sa.field_c = false;
           hc.field_R = ol.correctedCurrentTimeMillis(256);
           return;
@@ -286,7 +286,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           fieldTemp$0 = TextLayout.field_c;
           TextLayout.field_c = TextLayout.field_c + 1;
           if (fieldTemp$0 > 50) {
-            je.field_f = true;
+            WeightedLruCache.field_f = true;
             TextLayout.field_c = TextLayout.field_c - 50;
             LabeledWidgetContainer.field_P.setSize(sd.field_c, SocketArchiveNetworkClient.field_v);
             LabeledWidgetContainer.field_P.setVisible(true);
@@ -320,7 +320,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (this == GameKeyHandler.field_c &&
             !StandardContentDialog.field_rb) {
-            je.field_f = true;
+            WeightedLruCache.field_f = true;
             if (ah.field_h &&
               -hc.field_R + ol.correctedCurrentTimeMillis(256) > 1000L) {
               var2 = param0.getClipBounds();
@@ -902,7 +902,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException decompiledCaughtException = null;
         try {
           c.field_a = true;
-          je.field_f = true;
+          WeightedLruCache.field_f = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

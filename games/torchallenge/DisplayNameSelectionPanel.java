@@ -29,22 +29,22 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             if (!eh.a(param1 ^ 43)) {
               SoftwareRasterizer.clearRaster();
               ResizableModalDialog.e(240, 320, 101);
-              nj.drawRasterToCanvas(0, 0, param0, 0);
+              IntrusiveDequeCursor.drawRasterToCanvas(0, 0, param0, 0);
             } else {
               if (WidgetStyleLayer.field_c != 0) {
                 EmailFormatValidator.a(-20895, param0);
               } else {
                 FullscreenNoticeType.a(0, false, param2);
-                nj.drawRasterToCanvas(0, 0, param0, 0);
+                IntrusiveDequeCursor.drawRasterToCanvas(0, 0, param0, 0);
               }
             }
           } else {
             var3_int = 0;
-            if (je.field_f) {
-              je.field_f = false;
+            if (WeightedLruCache.field_f) {
+              WeightedLruCache.field_f = false;
               var3_int = 1;
             }
-            o.drawStartupProgressBar(TowerSceneRenderer.a(param1 ^ 24), param1 + 278, var3_int != 0, MusicPatchNode.field_l, sa.a(true));
+            o.drawStartupProgressBar(TowerSceneRenderer.getStartupGraphicsPercent(param1 ^ 24), param1 + 278, var3_int != 0, MusicPatchNode.field_l, sa.a(true));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -497,7 +497,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static void a(int param0, boolean param1, boolean param2, t param3, boolean param4) {
+    final static void a(int param0, boolean param1, boolean param2, LoginCredentials param3, boolean param4) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -518,7 +518,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           DelegatingCanvas.field_e.writeInt(ProgressMessageDialog.field_rb[3], param1);
           hc.a(DelegatingCanvas.field_e, (byte) -13);
           DelegatingCanvas.field_e.writeShort(param0, (byte) 106);
-          param3.a(DelegatingCanvas.field_e, -76);
+          param3.writeCredentials(DelegatingCanvas.field_e, -76);
           dk.field_s.position = 0;
           if (param2) {
             dk.field_s.writeByte(18, (byte) 122);
@@ -527,7 +527,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           }
           dk.field_s.position = dk.field_s.position + 2;
           var5_int = dk.field_s.position;
-          dk.field_s.writeInt(na.field_c, false);
+          dk.field_s.writeInt(NumericLoginCredentials.field_c, false);
           dk.field_s.writeLong(true, wh.field_c);
           var6 = 0;
           if (LoginPanel.field_S) {

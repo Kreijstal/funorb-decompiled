@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kk extends t {
+final class EmailLoginCredentials extends LoginCredentials {
     private String field_g;
     static int field_d;
     static int field_i;
@@ -11,7 +11,7 @@ final class kk extends t {
     private String field_f;
     static h field_e;
 
-    final am a(boolean param0) {
+    final am getCredentialKind(boolean param0) {
         if (!param0) {
           return (am) null;
         }
@@ -34,7 +34,7 @@ final class kk extends t {
           ArchiveIndex.field_l[44] = 71;
           return;
         }
-        kk.initializePunctuationKeyMappings(16);
+        EmailLoginCredentials.initializePunctuationKeyMappings(16);
         ArchiveIndex.field_l[222] = 58;
         ArchiveIndex.field_l[192] = 28;
         ArchiveIndex.field_l[520] = 59;
@@ -58,7 +58,7 @@ final class kk extends t {
         }
     }
 
-    final static DefaultTextWidgetRenderer c(boolean param0) {
+    final static DefaultTextWidgetRenderer getDefaultTextRenderer(boolean param0) {
         if (ni.field_d == null) {
           ni.field_d = new DefaultTextWidgetRenderer(GameApplet.field_f, 20, 0, 0, 0, 11579568, -1, 0, 0, GameApplet.field_f.field_x, -1, 2147483647, true);
         }
@@ -79,12 +79,12 @@ final class kk extends t {
         field_j = 43;
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void writeCredentials(PacketBuffer param0, int param1) {
         try {
           param0.writePrefixedString((byte) 28, this.field_f);
           param0.writeBase38String(this.field_g, (byte) -110);
           if (param1 >= -29) {
-            kk.c(true);
+            EmailLoginCredentials.getDefaultTextRenderer(true);
           }
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "kk.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -156,7 +156,7 @@ final class kk extends t {
         }
     }
 
-    kk(String param0, String param1) {
+    EmailLoginCredentials(String param0, String param1) {
         try {
           this.field_g = param1;
           this.field_f = param0;
@@ -169,11 +169,11 @@ final class kk extends t {
         eb var2 = new eb();
         StatefulWidgetStyle.field_w.addLast(var2, param1 ^ 6153);
         if (param1 == -6262) {
-          kk.a(param0, -122);
+          EmailLoginCredentials.a(param0, -122);
           return var2;
         }
-        kk.clearStaticReferences(83);
-        kk.a(param0, -122);
+        EmailLoginCredentials.clearStaticReferences(83);
+        EmailLoginCredentials.a(param0, -122);
         return var2;
     }
 

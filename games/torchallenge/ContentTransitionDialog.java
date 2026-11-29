@@ -27,7 +27,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (IntrusiveNode.field_c == null) {
           var1 = GameScreen.getLoginAccountPrefill((byte) 48);
           MidiPcmStream.field_O = new LoginPanel(var1, (String) null, true, false, false);
-          t.field_b.showDialog((byte) 69, (UiComponent) (LabeledWidgetContainer.field_K));
+          LoginCredentials.field_b.showDialog((byte) 69, (UiComponent) (LabeledWidgetContainer.field_K));
           LabeledWidgetContainer.field_K.replaceContent(0, MidiPcmStream.field_O);
           LabeledWidgetContainer.field_K.finishResize(true);
           var2 = 9 / ((param0 + 2) / 62);
@@ -36,7 +36,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         IntrusiveNode.field_c.closeDialog(77);
         var1Lifetime1 = GameScreen.getLoginAccountPrefill((byte) 48);
         MidiPcmStream.field_O = new LoginPanel(var1Lifetime1, (String) null, true, false, false);
-        t.field_b.showDialog((byte) 69, (UiComponent) (LabeledWidgetContainer.field_K));
+        LoginCredentials.field_b.showDialog((byte) 69, (UiComponent) (LabeledWidgetContainer.field_K));
         LabeledWidgetContainer.field_K.replaceContent(0, MidiPcmStream.field_O);
         LabeledWidgetContainer.field_K.finishResize(true);
         var2Lifetime1 = 9 / ((param0 + 2) / 62);

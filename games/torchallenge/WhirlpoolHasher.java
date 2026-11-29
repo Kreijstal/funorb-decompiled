@@ -338,7 +338,7 @@ final class WhirlpoolHasher {
             if (ch.field_d == null) {
               stackIn_17_1 = null;
               stackIn_17_2 = null;
-              stackIn_17_5 = "" + je.field_a;
+              stackIn_17_5 = "" + WeightedLruCache.field_a;
             } else {
               stackIn_17_1 = null;
               stackIn_17_2 = null;

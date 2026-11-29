@@ -24,7 +24,7 @@ final class ah {
         kd.field_m = new TowerSceneRenderer(var2, param0);
         ba.field_i = kd.field_m;
         if (IntHashTable.field_a == null) {
-          lb.d((byte) -81);
+          WeightedCacheEntry.initializeAbsoluteSineTable((byte) -81);
         }
         if (CrossfadingMidiPcmStream.field_m == null) {
           PacketBuffer.c(-7668);
@@ -35,12 +35,12 @@ final class ah {
         if (null == ResourceArchive.field_j) {
           hl.a((byte) 50);
         }
-        if (null != je.field_c[param0] &&
+        if (null != WeightedLruCache.field_c[param0] &&
           !ol.field_a) {
-          LevelDecoder.a(false, je.field_c[param0], param1 ^ -2282, false);
+          LevelDecoder.a(false, WeightedLruCache.field_c[param0], param1 ^ -2282, false);
         }
-        kd.field_m.b((byte) 63);
-        kd.field_m.a(param1 + 22083, param0);
+        kd.field_m.rebuildTowerColumnProjection((byte) 63);
+        kd.field_m.buildCroppedTowerSpriteCache(param1 + 22083, param0);
     }
 
     final static boolean a(byte param0) {
@@ -128,13 +128,13 @@ final class ah {
         RuntimeException var2 = null;
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
-          var5 = (bk) (na.field_d.first((byte) 118));
+          var5 = (bk) (NumericLoginCredentials.field_d.first((byte) 118));
           if (param0 != -86) {
             field_i = true;
           }
           while (var5 != null) {
             ae.a(param1, var5, -15024);
-            var5 = (bk) (na.field_d.next(-270));
+            var5 = (bk) (NumericLoginCredentials.field_d.next(-270));
           }
           var4 = (tc) (MatchingFieldValidator.field_q.first((byte) -18));
           while (var4 != null) {

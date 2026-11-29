@@ -194,7 +194,7 @@ class EditableTextField extends InteractiveWidget {
           this.field_ab = true;
         }
         this.field_R = param0;
-        if (!nj.field_c[81]) {
+        if (!IntrusiveDequeCursor.field_c[81]) {
           this.field_U = this.field_R;
         }
     }
@@ -381,24 +381,24 @@ class EditableTextField extends InteractiveWidget {
                     this.submitText((byte) -108);
                     return true;
                   }
-                  if (nj.field_c[82] &&
+                  if (IntrusiveDequeCursor.field_c[82] &&
                     65 == param0) {
                     this.cutSelection((byte) 79);
                     return true;
                   }
-                  if (nj.field_c[82] &&
+                  if (IntrusiveDequeCursor.field_c[82] &&
                     param0 == 66) {
                     this.copySelection(0);
                     return true;
                   }
-                  if (nj.field_c[82] &&
+                  if (IntrusiveDequeCursor.field_c[82] &&
                     param0 == 67) {
                     this.pasteClipboardText((byte) 65);
                     return true;
                   }
                 } else {
                   if (this.field_R < this.field_v.length()) {
-                    if (nj.field_c[82]) {
+                    if (IntrusiveDequeCursor.field_c[82]) {
                       stackIn_52_1 = this.findNextWordBoundary(true);
                     } else {
                       stackIn_52_1 = 1 + this.field_R;
@@ -409,7 +409,7 @@ class EditableTextField extends InteractiveWidget {
                 }
               } else {
                 if (this.field_R > 0) {
-                  if (nj.field_c[82]) {
+                  if (IntrusiveDequeCursor.field_c[82]) {
                     stackIn_45_1 = this.findPreviousWordBoundary(121);
                   } else {
                     stackIn_45_1 = this.field_R - 1;

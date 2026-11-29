@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class lb extends DualLinkNode {
+abstract class WeightedCacheEntry extends DualLinkNode {
     static int field_s;
     static boolean[] field_q;
     static String[] field_u;
@@ -9,7 +9,7 @@ abstract class lb extends DualLinkNode {
     int field_r;
     static int[] field_p;
 
-    final static Sprite[] f(int param0) {
+    final static Sprite[] buildDecodedRgbSpriteFrames(int param0) {
         int var2 = 0;
         int var3 = 0;
         byte[] var10 = null;
@@ -37,15 +37,15 @@ abstract class lb extends DualLinkNode {
         return var1;
     }
 
-    abstract Object c(byte param0);
+    abstract Object getCachedValue(byte param0);
 
-    public static void d(int param0) {
+    public static void clearCacheEntryStatics(int param0) {
         field_q = null;
         field_p = null;
         field_t = null;
         field_u = null;
         if (param0 != 18972) {
-          lb.d((byte) -89);
+          WeightedCacheEntry.initializeAbsoluteSineTable((byte) -89);
         }
     }
 
@@ -100,7 +100,7 @@ abstract class lb extends DualLinkNode {
             }
           }
           if (param2 <= 35) {
-            lb.f(-115);
+            WeightedCacheEntry.buildDecodedRgbSpriteFrames(-115);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -110,9 +110,9 @@ abstract class lb extends DualLinkNode {
         }
     }
 
-    abstract boolean e(int param0);
+    abstract boolean usesSoftReference(int param0);
 
-    final static void d(byte param0) {
+    final static void initializeAbsoluteSineTable(byte param0) {
         int var9 = 0;
         double var1_double = 0.0;
         double var3 = 0.0;
@@ -126,7 +126,7 @@ abstract class lb extends DualLinkNode {
           IntHashTable.field_a = new int[2048];
           var7 = 1024.0;
           if (param0 > 0) {
-            lb.d(-1);
+            WeightedCacheEntry.clearCacheEntryStatics(-1);
           }
           for (var9 = 0; var9 < 2048; var9++) {
             var3 = (double)(var9 + 0);
@@ -146,7 +146,7 @@ abstract class lb extends DualLinkNode {
         }
     }
 
-    lb(int param0) {
+    WeightedCacheEntry(int param0) {
         this.field_r = param0;
     }
 

@@ -14,7 +14,7 @@ final class WidgetStyleLayer {
     private boolean field_d;
     private int field_i;
 
-    final WidgetStyleLayer a(byte param0, Sprite[] param1) {
+    final WidgetStyleLayer setFrameSprites(byte param0, Sprite[] param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -40,7 +40,7 @@ final class WidgetStyleLayer {
         }
     }
 
-    final WidgetStyleLayer a(boolean param0, int param1) {
+    final WidgetStyleLayer setPaintBeforeApplying(boolean param0, int param1) {
         if (param1 != -1) {
           return (WidgetStyleLayer) null;
         }
@@ -48,7 +48,7 @@ final class WidgetStyleLayer {
         return this;
     }
 
-    final WidgetStyleLayer a(int param0, byte param1) {
+    final WidgetStyleLayer setHorizontalContentOffset(int param0, byte param1) {
         this.field_f = param0;
         if (param1 != 118) {
           return (WidgetStyleLayer) null;
@@ -64,7 +64,7 @@ final class WidgetStyleLayer {
         field_b = null;
     }
 
-    final WidgetStyleLayer b(int param0, int param1) {
+    final WidgetStyleLayer setTextColor(int param0, int param1) {
         if (param0 != -764) {
           return (WidgetStyleLayer) null;
         }
@@ -72,7 +72,7 @@ final class WidgetStyleLayer {
         return this;
     }
 
-    final void a(WidgetStyleLayer param0, byte param1) {
+    final void copyAppearanceTo(WidgetStyleLayer param0, byte param1) {
         param0.field_e = this.field_e;
         if (param1 != 73) {
           return;
@@ -90,7 +90,7 @@ final class WidgetStyleLayer {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2) {
+    final static void openGameOverlayMenu(int param0, int param1, boolean param2) {
         int stackIn_29_0 = 0;
         int stackIn_32_0 = 0;
         String[] stackIn_39_0 = null;
@@ -139,7 +139,7 @@ final class WidgetStyleLayer {
           gi.field_c = true;
           RandomAccessCacheFile.field_c = param1;
           if (param0 == ~RandomAccessCacheFile.field_c) {
-            var3_int = StatefulWidgetStyle.a(0, pf.field_c, wf.field_e, aj.field_b, FullscreenNoticeType.field_c);
+            var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, aj.field_b, FullscreenNoticeType.field_c);
             var4 = 3 + var3_int;
             MusicPatchNode.field_s = new int[var4];
             MatchingFieldValidator.field_s = new String[var4];
@@ -158,7 +158,7 @@ final class WidgetStyleLayer {
             MusicPatchNode.field_s[-1 + var4] = 1;
             ProgressDialog.field_db[1] = 5;
           } else if (RandomAccessCacheFile.field_c == 1) {
-            var3_int = StatefulWidgetStyle.a(0, pf.field_c, wf.field_e, aj.field_b, FullscreenNoticeType.field_c);
+            var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, aj.field_b, FullscreenNoticeType.field_c);
             var4 = 2 + var3_int;
             MatchingFieldValidator.field_s = new String[var4];
             MusicPatchNode.field_s = new int[var4];
@@ -176,9 +176,9 @@ final class WidgetStyleLayer {
           } else if (RandomAccessCacheFile.field_c != 2) {
             if (3 == RandomAccessCacheFile.field_c) {
               if (!ArchiveRequest.field_u.privilegedTasksEnabled) {
-                var3_int = StatefulWidgetStyle.a(0, pf.field_c, wf.field_e, aj.field_b, GameClientBase.field_z);
+                var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, aj.field_b, GameClientBase.field_z);
               } else {
-                var3_int = StatefulWidgetStyle.a(0, pf.field_c, wf.field_e, aj.field_b, cj.field_a);
+                var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, aj.field_b, cj.field_a);
               }
               var4 = var3_int + 2;
               MatchingFieldValidator.field_s = new String[var4];
@@ -195,7 +195,7 @@ final class WidgetStyleLayer {
               MusicPatchNode.field_s[-1 + var4] = 0;
               ProgressDialog.field_db[0] = 5;
             } else if (RandomAccessCacheFile.field_c == 4) {
-              var3_int = StatefulWidgetStyle.a(~param0, pf.field_c, wf.field_e, aj.field_b, RadialSelectorWidget.field_T);
+              var3_int = StatefulWidgetStyle.wrapBalancedText(~param0, pf.field_c, wf.field_e, aj.field_b, RadialSelectorWidget.field_T);
               var4 = 2 + var3_int;
               MatchingFieldValidator.field_s = new String[var4];
               MusicPatchNode.field_s = new int[var4];
@@ -214,7 +214,7 @@ final class WidgetStyleLayer {
               if (RandomAccessCacheFile.field_c != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = StatefulWidgetStyle.a(0, pf.field_c, wf.field_e, aj.field_b, ClientException.field_d);
+              var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, aj.field_b, ClientException.field_d);
               var4 = 3 + var3_int;
               MatchingFieldValidator.field_s = new String[var4];
               MusicPatchNode.field_s = new int[var4];
@@ -234,7 +234,7 @@ final class WidgetStyleLayer {
               ProgressDialog.field_db[1] = 5;
             }
           } else {
-            var3_int = StatefulWidgetStyle.a(0, pf.field_c, wf.field_e, aj.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, qf.field_b));
+            var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, aj.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, qf.field_b));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(wf.field_e[var5])) {
@@ -250,7 +250,7 @@ final class WidgetStyleLayer {
             ArrayBlockSupport.copyObjectRange(wf.field_e, 0, ji.field_n, 0, var4);
             FrameTimer.field_c = new String[-1 + (var3_int - var4)];
             ArrayBlockSupport.copyObjectRange(wf.field_e, var4 + 1, FrameTimer.field_c, 0, -var4 + var3_int - 1);
-            var3_int = StatefulWidgetStyle.a(~param0, pf.field_c, wf.field_e, aj.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, BufferedSocket.field_q));
+            var3_int = StatefulWidgetStyle.wrapBalancedText(~param0, pf.field_c, wf.field_e, aj.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, BufferedSocket.field_q));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(wf.field_e[var5])) {
@@ -396,7 +396,7 @@ final class WidgetStyleLayer {
         }
     }
 
-    final void a(int param0, UiComponent param1, int param2, StatefulWidgetStyle param3, byte param4) {
+    final void drawWidgetAppearance(int param0, UiComponent param1, int param2, StatefulWidgetStyle param3, byte param4) {
         BitmapFont stackIn_20_0 = null;
         String stackIn_20_1 = null;
         int stackIn_21_2 = 0;
@@ -439,7 +439,7 @@ final class WidgetStyleLayer {
           }
           var6 = param3.resolveDisplayText(param1, -6782);
           if (param4 != 44) {
-            this.b(-104, 43);
+            this.setTextColor(-104, 43);
           }
           if (var6 != null &&
             param3.field_g != null &&
@@ -490,20 +490,20 @@ final class WidgetStyleLayer {
         }
     }
 
-    final static String a(int param0, byte param1, int param2) {
+    final static String formatPageCounter(int param0, byte param1, int param2) {
         if (param1 != -123) {
           field_c = 114;
         }
         return param2 + "/" + param0;
     }
 
-    final WidgetStyleLayer b(int param0, byte param1) {
+    final WidgetStyleLayer setTextShadowColor(int param0, byte param1) {
         this.field_g = param0;
         int var3 = 89 % ((param1 - 48) / 54);
         return this;
     }
 
-    final void a(int param0, WidgetStyleLayer param1, StatefulWidgetStyle param2, int param3, int param4, UiComponent param5) {
+    final void applyAppearanceOverrides(int param0, WidgetStyleLayer param1, StatefulWidgetStyle param2, int param3, int param4, UiComponent param5) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -515,8 +515,8 @@ final class WidgetStyleLayer {
         RuntimeException var7 = null;
         try {
           if (this.field_d) {
-            param1.a(param4, param5, param0, param2, (byte) 44);
-            param1.b(param3 ^ -15012);
+            param1.drawWidgetAppearance(param4, param5, param0, param2, (byte) 44);
+            param1.resetAppearance(param3 ^ -15012);
           }
           if (this.field_f != -2147483648) {
             param1.field_f = this.field_f;
@@ -566,7 +566,7 @@ final class WidgetStyleLayer {
         }
     }
 
-    final WidgetStyleLayer a(int param0, int param1) {
+    final WidgetStyleLayer setVerticalContentOffset(int param0, int param1) {
         if (param1 != 0) {
           return (WidgetStyleLayer) null;
         }
@@ -574,7 +574,7 @@ final class WidgetStyleLayer {
         return this;
     }
 
-    final void b(int param0) {
+    final void resetAppearance(int param0) {
         this.field_i = 0;
         this.field_e = null;
         this.field_g = -1;

@@ -14,7 +14,7 @@ final class AccountInputValue {
     static int field_f;
     static ql field_g;
 
-    final static IndexedSprite a(int[] param0, int param1, IndexedSprite param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(int[] param0, int param1, IndexedSprite param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         LevelEntity var4 = null;
@@ -61,7 +61,7 @@ final class AccountInputValue {
         }
     }
 
-    final static String a(int param0, CharSequence[] param1) {
+    final static String joinAllText(int param0, CharSequence[] param1) {
         RuntimeException var2 = null;
         MusicTrack var3 = null;
         String stackIn_3_0 = null;
@@ -95,7 +95,7 @@ final class AccountInputValue {
           TextLayout.a(true, (byte) -79, param1);
           if (param0 <= 44) {
             CharSequence[] var3 = (CharSequence[]) null;
-            AccountInputValue.a(-28, (CharSequence[]) null);
+            AccountInputValue.joinAllText(-28, (CharSequence[]) null);
           }
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "qa.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -206,7 +206,7 @@ final class AccountInputValue {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearAccountInputStatics(int param0) {
         field_g = null;
         if (param0 != -1) {
           LevelEntity var2 = (LevelEntity) null;
@@ -218,7 +218,7 @@ final class AccountInputValue {
         field_c = null;
     }
 
-    final boolean b(byte param0) {
+    final boolean shouldSubmitValue(byte param0) {
         if (param0 != -29) {
           field_a = -55;
         }
@@ -257,7 +257,7 @@ final class AccountInputValue {
         }
     }
 
-    final String a(byte param0) {
+    final String getText(byte param0) {
         if (param0 <= 37) {
           field_c = (String) null;
         }

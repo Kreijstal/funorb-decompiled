@@ -12,7 +12,7 @@ final class tc extends IntrusiveNode {
 
     final static void a(h param0, h param1, byte param2, int param3, int param4, int param5) {
         try {
-          kk.field_e = param1;
+          EmailLoginCredentials.field_e = param1;
           if (param2 != 27) {
             tc.c(-10);
           }

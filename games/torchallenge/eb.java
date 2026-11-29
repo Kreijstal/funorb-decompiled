@@ -37,9 +37,9 @@ final class eb extends IntrusiveNode {
             var8 = (String) null;
             eb.a((String) null, false, (String) null, -40, (AccountRegistrationPanel) null, -123, (String) null);
           }
-          var9 = new AccountCreationResultPanel(t.field_b, param4);
+          var9 = new AccountCreationResultPanel(LoginCredentials.field_b, param4);
           var7 = var9;
-          t.field_b.showDialog((byte) 125, (UiComponent) (var9));
+          LoginCredentials.field_b.showDialog((byte) 125, (UiComponent) (var9));
           if (IntHashTable.a(0)) {
             var9.showAccountCreationConnectionFailure((byte) 21);
             return true;

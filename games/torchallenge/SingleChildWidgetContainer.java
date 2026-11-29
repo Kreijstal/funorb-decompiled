@@ -381,7 +381,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
             }
             return true;
           }
-          if (nj.field_c[81]) {
+          if (IntrusiveDequeCursor.field_c[81]) {
             stackIn_10_0 = this.focusPreviousChild(0, param3);
           } else {
             stackIn_10_0 = this.focusNextChild(param3, -54);

@@ -223,7 +223,7 @@ final class c {
     }
 
     final static void a(boolean param0, boolean param1) {
-        t.field_b.drawAllLayers(0, 0, 0);
+        LoginCredentials.field_b.drawAllLayers(0, 0, 0);
         if (param1) {
           field_b = (Sprite) null;
         }
@@ -232,8 +232,8 @@ final class c {
     final static void a(String param0, int param1, boolean param2, float param3) {
         try {
           if (null == ArchiveSourceManager.field_k) {
-            ArchiveSourceManager.field_k = new ProgressDialog(t.field_b, jh.field_a);
-            t.field_b.showDialog((byte) 86, (UiComponent) (ArchiveSourceManager.field_k));
+            ArchiveSourceManager.field_k = new ProgressDialog(LoginCredentials.field_b, jh.field_a);
+            LoginCredentials.field_b.showDialog((byte) 86, (UiComponent) (ArchiveSourceManager.field_k));
           }
           ArchiveSourceManager.field_k.setProgress(param2, param0, param3, false);
           SoftwareRasterizer.clearRaster();

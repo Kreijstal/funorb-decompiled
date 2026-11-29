@@ -24,7 +24,7 @@ final class TowerSceneRenderer {
     static int[][] field_p;
     private int[][] field_n;
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    private final void drawTowerSurfaceBands(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var11 = 0;
         int var9;
         int var10;
@@ -66,7 +66,7 @@ final class TowerSceneRenderer {
         return;
     }
 
-    final static int a(int param0) {
+    final static int getStartupGraphicsPercent(int param0) {
         if (NameSuggestionsPanel.field_K < 2) {
           return 0;
         }
@@ -126,7 +126,7 @@ final class TowerSceneRenderer {
         return 100;
     }
 
-    final boolean a(int param0, int param1, int param2, int param3, int param4) {
+    final boolean intersectsSolidTowerSurface(int param0, int param1, int param2, int param3, int param4) {
         int var11 = 0;
         int var12 = 0;
         int var6;
@@ -181,7 +181,7 @@ final class TowerSceneRenderer {
         return false;
     }
 
-    final void a(boolean param0, int param1, boolean param2, Sprite param3, int param4, int param5, int param6, int param7, int param8) {
+    final void drawTowerScene(boolean param0, int param1, boolean param2, Sprite param3, int param4, int param5, int param6, int param7, int param8) {
         int stackIn_25_0;
         int stackIn_25_1;
         int stackIn_25_2;
@@ -235,7 +235,7 @@ final class TowerSceneRenderer {
           var13 = param5 % 32;
           var16 = null;
           var17 = null;
-          je.field_i = false;
+          WeightedLruCache.field_i = false;
           SoftwareRasterizer.saveClip(vd.field_e);
           if (var10_int < 0) {
             var11 = var11 - var10_int;
@@ -386,7 +386,7 @@ final class TowerSceneRenderer {
                           0 == (16 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[var19][var21]][var20])) {
                           SoftwareRasterizer.saveClip(ae.field_y);
                           var22 = this.field_r[ArchiveNetworkClient.field_a[var19][var21]][var20];
-                          this.a(var19, var12Lifetime1, var21, var18, var12Lifetime1 + 64, var20, var22, -10440);
+                          this.drawTowerSurfaceBands(var19, var12Lifetime1, var21, var18, var12Lifetime1 + 64, var20, var22, -10440);
                           SoftwareRasterizer.restoreClip(ae.field_y);
                         }
                         if (param4 == 2 &&
@@ -491,7 +491,7 @@ final class TowerSceneRenderer {
                           0 == (16 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[var19][var21]][var20])) {
                           SoftwareRasterizer.saveClip(ae.field_y);
                           var22Lifetime2 = this.field_r[ArchiveNetworkClient.field_a[var19][var21]][var20];
-                          this.a(var19, var12Lifetime1, var21, var18, var12Lifetime1 + 64, var20, var22Lifetime2, -10440);
+                          this.drawTowerSurfaceBands(var19, var12Lifetime1, var21, var18, var12Lifetime1 + 64, var20, var22Lifetime2, -10440);
                           SoftwareRasterizer.restoreClip(ae.field_y);
                         }
                         if (param4 == 2 &&
@@ -582,7 +582,7 @@ final class TowerSceneRenderer {
                       0 == (16 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[var19][var21]][var20])) {
                       SoftwareRasterizer.saveClip(ae.field_y);
                       var22Lifetime2 = this.field_r[ArchiveNetworkClient.field_a[var19][var21]][var20];
-                      this.a(var19, var12Lifetime1, var21, var18, var12Lifetime1 + 64, var20, var22Lifetime2, -10440);
+                      this.drawTowerSurfaceBands(var19, var12Lifetime1, var21, var18, var12Lifetime1 + 64, var20, var22Lifetime2, -10440);
                       SoftwareRasterizer.restoreClip(ae.field_y);
                     }
                     if (param4 == 2 &&
@@ -699,7 +699,7 @@ final class TowerSceneRenderer {
                         0 == (16 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[var19][var21Lifetime1]][var20Lifetime2])) {
                         SoftwareRasterizer.saveClip(ae.field_y);
                         var22Lifetime1Lifetime1 = this.field_r[ArchiveNetworkClient.field_a[var19][var21Lifetime1]][var20Lifetime2];
-                        this.a(var19, var12Lifetime1, var21Lifetime1, var18, var12Lifetime1 + 64, var20Lifetime2, var22Lifetime1Lifetime1, -10440);
+                        this.drawTowerSurfaceBands(var19, var12Lifetime1, var21Lifetime1, var18, var12Lifetime1 + 64, var20Lifetime2, var22Lifetime1Lifetime1, -10440);
                         SoftwareRasterizer.restoreClip(ae.field_y);
                       }
                       if (param4 == 2 &&
@@ -743,7 +743,7 @@ final class TowerSceneRenderer {
           }
           if (param1 != 18) {
             var26 = (Sprite) null;
-            this.a(false, 6, false, (Sprite) null, 26, -8, -26, -57, 72);
+            this.drawTowerScene(false, 6, false, (Sprite) null, 26, -8, -26, -57, 72);
           }
           if (param4 == 3) {
             nb.a((byte) 42, this.field_n);
@@ -797,7 +797,7 @@ final class TowerSceneRenderer {
         int var1 = 48 % ((param0 - 91) / 34);
     }
 
-    final void b(byte param0) {
+    final void rebuildTowerColumnProjection(byte param0) {
         int stackIn_8_0 = 0;
         int stackIn_13_0 = 0;
         int stackIn_16_0 = 0;
@@ -924,7 +924,7 @@ final class TowerSceneRenderer {
         }
     }
 
-    final void a(int param0, int param1) {
+    final void buildCroppedTowerSpriteCache(int param0, int param1) {
         int var5 = 0;
         int var3;
         int var4;
@@ -961,8 +961,8 @@ final class TowerSceneRenderer {
         }
         for (var3Lifetime2 = 0; var3Lifetime2 < 2; var3Lifetime2++) {
           for (var4Lifetime2 = 0; 64 > var4Lifetime2; var4Lifetime2++) {
-            nj.field_e[var3Lifetime2][var4Lifetime2] = new Sprite(var4Lifetime2 + 1, AccountServiceResult.field_a[var3Lifetime2].fullHeight);
-            nj.field_e[var3Lifetime2][var4Lifetime2].bindAsRenderTarget();
+            IntrusiveDequeCursor.field_e[var3Lifetime2][var4Lifetime2] = new Sprite(var4Lifetime2 + 1, AccountServiceResult.field_a[var3Lifetime2].fullHeight);
+            IntrusiveDequeCursor.field_e[var3Lifetime2][var4Lifetime2].bindAsRenderTarget();
             od.c(AccountServiceResult.field_a[var3Lifetime2], 0, 0, 1 + var4Lifetime2, 0);
           }
         }

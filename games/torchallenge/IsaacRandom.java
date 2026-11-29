@@ -193,7 +193,7 @@ final class IsaacRandom {
           }
           if (o.field_l == 0 &&
             ok.field_a != null) {
-            ri.f(127);
+            AlternateNumericLoginCredentials.f(127);
           }
           if (hb.field_f > 0) {
             hb.field_f = hb.field_f - 1;
@@ -233,7 +233,7 @@ final class IsaacRandom {
             ub.field_n = ub.field_n - 1;
             cb.a(25, BufferedSocket.field_p.y, (byte) 93, BufferedSocket.field_p.x);
           }
-          t.b(true);
+          LoginCredentials.tickTransientEffectTimers(true);
           hk.a(126);
           if (AsyncUrlDownload.field_f > 0) {
             AsyncUrlDownload.field_f = AsyncUrlDownload.field_f - 1;

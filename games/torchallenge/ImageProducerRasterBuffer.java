@@ -289,7 +289,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
               ba.field_i = new TowerSceneRenderer(var5, var4);
             }
             if (IntHashTable.field_a == null) {
-              lb.d((byte) -77);
+              WeightedCacheEntry.initializeAbsoluteSineTable((byte) -77);
             }
             if (null == CrossfadingMidiPcmStream.field_m) {
               PacketBuffer.c(-7668);
@@ -300,8 +300,8 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
             if (ResourceArchive.field_j == null) {
               hl.a((byte) 50);
             }
-            var2 = je.field_c[ea.field_e];
-            if (null == je.field_c[ea.field_e]) {
+            var2 = WeightedLruCache.field_c[ea.field_e];
+            if (null == WeightedLruCache.field_c[ea.field_e]) {
               try {
                 var4 = var2.length;
                 AccountNameAvailabilityValidator.a(var2, (byte) 108, var4, new File(cg.levelNames[ea.field_e]));
@@ -310,10 +310,10 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
                 var4_ref_Exception = (Exception) (Object) decompiledCaughtException;
                 System.out.println(var4_ref_Exception);
               }
-              je.field_c[ea.field_e] = var2;
+              WeightedLruCache.field_c[ea.field_e] = var2;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (null != je.field_c[ea.field_e]) {
+            if (null != WeightedLruCache.field_c[ea.field_e]) {
               if (gh.field_x) {
                 LevelDecoder.a(true, var2, 24233, true);
                 decompiledFrameRemainder0 = (var6 != 0);
@@ -339,7 +339,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
                 ba.field_i = new TowerSceneRenderer(var5Lifetime1, var4);
               }
               if (null == IntHashTable.field_a) {
-                lb.d((byte) -112);
+                WeightedCacheEntry.initializeAbsoluteSineTable((byte) -112);
               }
               if (null == CrossfadingMidiPcmStream.field_m) {
                 PacketBuffer.c(-7668);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nj {
+final class IntrusiveDequeCursor {
     static boolean[] field_c;
     static Sprite[][] field_e;
     private IntrusiveDeque field_d;
@@ -11,7 +11,7 @@ final class nj {
     static int[][] field_b;
     static boolean field_a;
 
-    final static void a(Sprite param0, int param1) {
+    final static void setMembershipLogoSprite(Sprite param0, int param1) {
         try {
           if (param1 != 2) {
             field_e = (Sprite[][]) null;
@@ -22,11 +22,11 @@ final class nj {
         }
     }
 
-    final IntrusiveNode a(int param0) {
+    final IntrusiveNode beginBackward(int param0) {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 > -31) {
-          this.a(-93);
+          this.beginBackward(-93);
           var2 = this.field_d.sentinel.previous;
           if (this.field_d.sentinel == var2) {
             this.field_f = null;
@@ -46,8 +46,8 @@ final class nj {
 
     final static void b(int param0) {
         int var1 = -127 % ((42 - param0) / 60);
-        if (null != t.field_b) {
-          t.field_b.snapAndPruneDialogs((byte) -37);
+        if (null != LoginCredentials.field_b) {
+          LoginCredentials.field_b.snapAndPruneDialogs((byte) -37);
         }
         if (ArchiveSourceManager.field_k == null) {
           ValidatedTextField.n(19630);
@@ -57,7 +57,7 @@ final class nj {
         ValidatedTextField.n(19630);
     }
 
-    final IntrusiveNode a(IntrusiveNode param0, int param1) {
+    final IntrusiveNode beginBackwardAt(IntrusiveNode param0, int param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -96,7 +96,7 @@ final class nj {
         }
     }
 
-    final IntrusiveNode b(IntrusiveNode param0, int param1) {
+    final IntrusiveNode beginForwardAt(IntrusiveNode param0, int param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -135,7 +135,7 @@ final class nj {
         }
     }
 
-    final IntrusiveNode a(boolean param0) {
+    final IntrusiveNode nextForward(boolean param0) {
         if (param0) {
           return (IntrusiveNode) null;
         }
@@ -148,7 +148,7 @@ final class nj {
         return var2;
     }
 
-    public static void b(byte param0) {
+    public static void clearDequeCursorStatics(byte param0) {
         field_e = (Sprite[][]) null;
         field_b = (int[][]) null;
         field_h = null;
@@ -157,11 +157,11 @@ final class nj {
           return;
         }
         Sprite var2 = (Sprite) null;
-        nj.a((Sprite) null, 74);
+        IntrusiveDequeCursor.setMembershipLogoSprite((Sprite) null, 74);
         field_c = null;
     }
 
-    final IntrusiveNode c(byte param0) {
+    final IntrusiveNode nextBackward(byte param0) {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 != -13) {
@@ -187,11 +187,11 @@ final class nj {
         if (param0 >= 86) {
           return new k[]{ij.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, lh.field_w, oh.field_d, hc.field_P, StripedProgressWidget.field_C, bf.field_g, le.field_f, SpriteLoader.field_d, SpriteLoader.field_a, kf.field_e, CachedArchiveSource.field_F, field_h};
         }
-        nj.a((byte) 105);
+        IntrusiveDequeCursor.a((byte) 105);
         return new k[]{ij.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, lh.field_w, oh.field_d, hc.field_P, StripedProgressWidget.field_C, bf.field_g, le.field_f, SpriteLoader.field_d, SpriteLoader.field_a, kf.field_e, CachedArchiveSource.field_F, field_h};
     }
 
-    nj(IntrusiveDeque param0) {
+    IntrusiveDequeCursor(IntrusiveDeque param0) {
         try {
           this.field_d = param0;
         } catch (RuntimeException runtimeException) {
@@ -211,7 +211,7 @@ final class nj {
         try {
           if (param3 != 0) {
             var5 = (Sprite) null;
-            nj.a((Sprite) null, 63);
+            IntrusiveDequeCursor.setMembershipLogoSprite((Sprite) null, 63);
           }
           try {
             var4 = param2.getGraphics();
@@ -238,12 +238,12 @@ final class nj {
         }
     }
 
-    final IntrusiveNode c(int param0) {
+    final IntrusiveNode beginForward(int param0) {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 != 0) {
           IntrusiveNode var3 = (IntrusiveNode) null;
-          this.a((IntrusiveNode) null, 103);
+          this.beginBackwardAt((IntrusiveNode) null, 103);
           var2 = this.field_d.sentinel.next;
           if (this.field_d.sentinel == var2) {
             this.field_f = null;
@@ -261,13 +261,13 @@ final class nj {
         return var2Lifetime1;
     }
 
-    final static t a(String param0, boolean param1, String param2, boolean param3) {
+    final static LoginCredentials createLoginCredentialsFromText(String param0, boolean param1, String param2, boolean param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         CharSequence var7 = null;
-        t stackIn_2_0 = null;
-        t stackIn_7_0 = null;
+        LoginCredentials stackIn_2_0 = null;
+        LoginCredentials stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -276,7 +276,7 @@ final class nj {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param1) {
-            stackIn_2_0 = (t) null;
+            stackIn_2_0 = (LoginCredentials) null;
             return stackIn_2_0;
           }
           var4_long = 0L;

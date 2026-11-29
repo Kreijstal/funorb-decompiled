@@ -70,11 +70,11 @@ final class wj {
             return;
           }
           var4 = var10.readSignedSmart((byte) -92);
-          var5 = (bk) (na.field_d.first((byte) -68));
+          var5 = (bk) (NumericLoginCredentials.field_d.first((byte) -68));
           while (var5 != null) {
             if (~var3 != ~var5.field_v ||
               var4 != var5.field_o) {
-              var5 = (bk) (na.field_d.next(-270));
+              var5 = (bk) (NumericLoginCredentials.field_d.next(-270));
               continue;
             }
             break;

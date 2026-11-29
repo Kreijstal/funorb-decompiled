@@ -67,7 +67,7 @@ final class vj {
             var14 = var6[var9];
             IndexedSprite[] var10 = var14;
             for (var11_int = 0; var11_int < var14.length; var11_int++) {
-              var14[var11_int] = AccountInputValue.a(var19[var11_int], TorChallenge.bitwiseXor(param2, -23082), var5[var9]);
+              var14[var11_int] = AccountInputValue.copyIndexedSpriteWithPalette(var19[var11_int], TorChallenge.bitwiseXor(param2, -23082), var5[var9]);
             }
           }
           var9Lifetime1 = var17.storedHeight;

@@ -42,7 +42,7 @@ final class mc implements WidgetRenderer {
             } else {
               jh.field_a = ni.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, 0, gh.field_r);
             }
-            jh.field_a = AccountInputValue.a(119, new CharSequence[]{(CharSequence) ((Object) jh.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) NanoFrameTimer.field_j)});
+            jh.field_a = AccountInputValue.joinAllText(119, new CharSequence[]{(CharSequence) ((Object) jh.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) NanoFrameTimer.field_j)});
           }
           IntrusiveNode.field_c.closeDialog(77);
           ba.c((byte) 15);

@@ -60,25 +60,25 @@ final class ae extends IntrusiveNode {
           ae.a((byte) 91, (String[]) null);
           if (PasswordValidator.field_o != null) {
             PasswordValidator.field_o.dispose();
-            if (null != re.field_B) {
-              re.field_B.dispose();
+            if (null != StrongCacheEntry.field_B) {
+              StrongCacheEntry.field_B.dispose();
             }
             return;
           }
-          if (null != re.field_B) {
-            re.field_B.dispose();
+          if (null != StrongCacheEntry.field_B) {
+            StrongCacheEntry.field_B.dispose();
           }
           return;
         }
         if (PasswordValidator.field_o == null) {
-          if (null != re.field_B) {
-            re.field_B.dispose();
+          if (null != StrongCacheEntry.field_B) {
+            StrongCacheEntry.field_B.dispose();
           }
           return;
         }
         PasswordValidator.field_o.dispose();
-        if (null != re.field_B) {
-          re.field_B.dispose();
+        if (null != StrongCacheEntry.field_B) {
+          StrongCacheEntry.field_B.dispose();
         }
     }
 

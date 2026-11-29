@@ -22,7 +22,7 @@ final class ik {
               return;
             }
             if (lc.field_j) {
-              WidgetStyleLayer.a(param1 ^ 27054, var2, param0);
+              WidgetStyleLayer.openGameOverlayMenu(param1 ^ 27054, var2, param0);
             }
             return;
           }
@@ -48,7 +48,7 @@ final class ik {
           return;
         }
         if (lc.field_j) {
-          WidgetStyleLayer.a(param1 ^ 27054, var2, param0);
+          WidgetStyleLayer.openGameOverlayMenu(param1 ^ 27054, var2, param0);
         }
     }
 
@@ -77,13 +77,13 @@ final class ik {
         int var5 = 0;
         var5 = TorChallenge.field_F ? 1 : 0;
         try {
-          kk.field_i = kk.field_i + 65536;
+          EmailLoginCredentials.field_i = EmailLoginCredentials.field_i + 65536;
           if (param0 != 76) {
             field_b = 6L;
           }
-          while (65536 <= CrossfadingMidiPcmStream.a(1870096848, kk.field_i, eh.field_o)) {
+          while (65536 <= CrossfadingMidiPcmStream.a(1870096848, EmailLoginCredentials.field_i, eh.field_o)) {
             ub.field_h = ub.field_h + 1;
-            kk.field_i = kk.field_i - eh.field_o;
+            EmailLoginCredentials.field_i = EmailLoginCredentials.field_i - eh.field_o;
           }
           var2_int = -1;
           if (gi.field_f == null) {
@@ -224,13 +224,13 @@ final class ik {
         int var5 = 0;
         var5 = TorChallenge.field_F ? 1 : 0;
         try {
-          kk.field_i = kk.field_i + 65536;
+          EmailLoginCredentials.field_i = EmailLoginCredentials.field_i + 65536;
           if (param0 != 76) {
             field_b = 6L;
           }
-          while (65536 <= CrossfadingMidiPcmStream.a(1870096848, kk.field_i, eh.field_o)) {
+          while (65536 <= CrossfadingMidiPcmStream.a(1870096848, EmailLoginCredentials.field_i, eh.field_o)) {
             ub.field_h = ub.field_h + 1;
-            kk.field_i = kk.field_i - eh.field_o;
+            EmailLoginCredentials.field_i = EmailLoginCredentials.field_i - eh.field_o;
           }
           var2_int = -1;
           if (gi.field_f == null) {

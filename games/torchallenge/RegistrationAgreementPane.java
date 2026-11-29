@@ -139,14 +139,14 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             this.onWidgetActivated((InteractiveWidget) null, -60, 57, -19, true);
           }
           if (0 == param1) {
-            ri.a("terms.ws", (byte) -90);
+            AlternateNumericLoginCredentials.queueAccountPageAction("terms.ws", (byte) -90);
           } else {
             if (param1 != 1) {
               if (param1 == 2) {
-                ri.a("conduct.ws", (byte) -100);
+                AlternateNumericLoginCredentials.queueAccountPageAction("conduct.ws", (byte) -100);
               }
             } else {
-              ri.a("privacy.ws", (byte) -79);
+              AlternateNumericLoginCredentials.queueAccountPageAction("privacy.ws", (byte) -79);
             }
           }
           return;
@@ -180,7 +180,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             if (SpriteState.field_r != null &&
               var1_int < SpriteState.field_r.length &&
               SpriteState.field_r[var1_int] != null) {
-              je.a((byte) 15, SpriteState.field_r[var1_int]);
+              WeightedLruCache.removeChildAudioStream((byte) 15, SpriteState.field_r[var1_int]);
             }
             if (SpriteState.field_r != null &&
               SpriteState.field_r.length > var1_int) {

@@ -47,12 +47,12 @@ class UiComponent extends IntrusiveNode {
               if (ArchiveNetworkClient.field_n == 0) {
                 if (0 != wh.field_e) {
                   ok.field_f = wh.field_e;
-                  je.a((byte) -109, this.getTooltipText(param1));
+                  WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                   return param3;
                 }
                 if (ok.field_f == 0) {
                   ok.field_f = wh.field_e;
-                  je.a((byte) -109, this.getTooltipText(param1));
+                  WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                   return param3;
                 }
                 this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
@@ -69,7 +69,7 @@ class UiComponent extends IntrusiveNode {
                   this.blur(6064);
                 }
                 ok.field_f = wh.field_e;
-                je.a((byte) -109, this.getTooltipText(param1));
+                WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                 return param3;
               }
               if (this.pointerPressed(AgeValidator.field_m, ik.field_a, -81, param2, param0, ArchiveNetworkClient.field_n, this)) {
@@ -77,12 +77,12 @@ class UiComponent extends IntrusiveNode {
                 if (var7 == 0) {
                   if (0 != wh.field_e) {
                     ok.field_f = wh.field_e;
-                    je.a((byte) -109, this.getTooltipText(param1));
+                    WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                     return param3;
                   }
                   if (ok.field_f == 0) {
                     ok.field_f = wh.field_e;
-                    je.a((byte) -109, this.getTooltipText(param1));
+                    WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                     return param3;
                   }
                   this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
@@ -99,18 +99,18 @@ class UiComponent extends IntrusiveNode {
                     this.blur(6064);
                   }
                   ok.field_f = wh.field_e;
-                  je.a((byte) -109, this.getTooltipText(param1));
+                  WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                   return param3;
                 }
               }
               if (0 != wh.field_e) {
                 ok.field_f = wh.field_e;
-                je.a((byte) -109, this.getTooltipText(param1));
+                WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                 return param3;
               }
               if (ok.field_f == 0) {
                 ok.field_f = wh.field_e;
-                je.a((byte) -109, this.getTooltipText(param1));
+                WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                 return param3;
               }
               this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
@@ -127,7 +127,7 @@ class UiComponent extends IntrusiveNode {
                 this.blur(6064);
               }
               ok.field_f = wh.field_e;
-              je.a((byte) -109, this.getTooltipText(param1));
+              WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
             this.handleWheel(0, bl.field_X, param0, ConfirmedEmailAvailabilityValidator.field_u, this, ph.field_d, param2);
@@ -135,12 +135,12 @@ class UiComponent extends IntrusiveNode {
           if (ArchiveNetworkClient.field_n == 0) {
             if (0 != wh.field_e) {
               ok.field_f = wh.field_e;
-              je.a((byte) -109, this.getTooltipText(param1));
+              WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
             if (ok.field_f == 0) {
               ok.field_f = wh.field_e;
-              je.a((byte) -109, this.getTooltipText(param1));
+              WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
             this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
@@ -157,7 +157,7 @@ class UiComponent extends IntrusiveNode {
               this.blur(6064);
             }
             ok.field_f = wh.field_e;
-            je.a((byte) -109, this.getTooltipText(param1));
+            WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
             return param3;
           }
           if (this.pointerPressed(AgeValidator.field_m, ik.field_a, -81, param2, param0, ArchiveNetworkClient.field_n, this)) {
@@ -165,12 +165,12 @@ class UiComponent extends IntrusiveNode {
             if (var7 == 0) {
               if (0 != wh.field_e) {
                 ok.field_f = wh.field_e;
-                je.a((byte) -109, this.getTooltipText(param1));
+                WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                 return param3;
               }
               if (ok.field_f == 0) {
                 ok.field_f = wh.field_e;
-                je.a((byte) -109, this.getTooltipText(param1));
+                WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                 return param3;
               }
               this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
@@ -187,7 +187,7 @@ class UiComponent extends IntrusiveNode {
                 this.blur(6064);
               }
               ok.field_f = wh.field_e;
-              je.a((byte) -109, this.getTooltipText(param1));
+              WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
           }
@@ -195,12 +195,12 @@ class UiComponent extends IntrusiveNode {
             this.blur(6064);
             if (0 != wh.field_e) {
               ok.field_f = wh.field_e;
-              je.a((byte) -109, this.getTooltipText(param1));
+              WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
             if (ok.field_f == 0) {
               ok.field_f = wh.field_e;
-              je.a((byte) -109, this.getTooltipText(param1));
+              WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
             this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
@@ -216,7 +216,7 @@ class UiComponent extends IntrusiveNode {
               this.blur(6064);
             }
             ok.field_f = wh.field_e;
-            je.a((byte) -109, this.getTooltipText(param1));
+            WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
             return param3;
           }
           if (0 == wh.field_e &&
@@ -234,7 +234,7 @@ class UiComponent extends IntrusiveNode {
                 this.blur(6064);
               }
               ok.field_f = wh.field_e;
-              je.a((byte) -109, this.getTooltipText(param1));
+              WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
             if (var7 != 0 &&
@@ -242,13 +242,13 @@ class UiComponent extends IntrusiveNode {
               ArchiveNetworkClient.field_n != 0) {
               this.blur(6064);
               ok.field_f = wh.field_e;
-              je.a((byte) -109, this.getTooltipText(param1));
+              WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
           }
         }
         ok.field_f = wh.field_e;
-        je.a((byte) -109, this.getTooltipText(param1));
+        WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
         return param3;
     }
 
@@ -560,7 +560,7 @@ class UiComponent extends IntrusiveNode {
 
     final static void a(bk param0, int param1, byte param2) {
         try {
-          na.field_d.addLast(param0, -104);
+          NumericLoginCredentials.field_d.addLast(param0, -104);
           if (param2 != -43) {
             field_n = (int[]) null;
           }

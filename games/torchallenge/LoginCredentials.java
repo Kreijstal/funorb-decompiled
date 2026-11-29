@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class t {
+abstract class LoginCredentials {
     static ModalDialogHost field_b;
     static String[] field_a;
 
-    final static boolean a(int param0, int param1, int param2) {
+    final static boolean isBitSet(int param0, int param1, int param2) {
         if (param2 <= 112) {
           field_a = (String[]) null;
         }
@@ -15,9 +15,9 @@ abstract class t {
         return false;
     }
 
-    abstract void a(PacketBuffer param0, int param1);
+    abstract void writeCredentials(PacketBuffer param0, int param1);
 
-    final static void b(boolean param0) {
+    final static void tickTransientEffectTimers(boolean param0) {
         int var1_int = 0;
         int var2 = 0;
         int[] dupTemp$1 = null;
@@ -82,9 +82,9 @@ abstract class t {
         int var1 = -33 % ((-11 - param0) / 32);
     }
 
-    abstract am a(boolean param0);
+    abstract am getCredentialKind(boolean param0);
 
-    final static String d(int param0) {
+    final static String getQueuedAccountPagePath(int param0) {
         int var1 = -94 / ((46 - param0) / 33);
         return kg.field_P;
     }

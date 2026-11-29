@@ -85,12 +85,12 @@ final class ac {
         field_a = null;
     }
 
-    final static t a(long param0, String param1, int param2, String param3, boolean param4) {
+    final static LoginCredentials a(long param0, String param1, int param2, String param3, boolean param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
-        ri stackIn_6_0 = null;
-        kk stackIn_8_0 = null;
-        na stackIn_10_0 = null;
+        AlternateNumericLoginCredentials stackIn_6_0 = null;
+        EmailLoginCredentials stackIn_8_0 = null;
+        NumericLoginCredentials stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -100,16 +100,16 @@ final class ac {
         try {
           if (param0 == 0L &&
             param1 != null) {
-            stackIn_8_0 = new kk(param1, param3);
-            return (t) ((Object) stackIn_8_0);
+            stackIn_8_0 = new EmailLoginCredentials(param1, param3);
+            return (LoginCredentials) ((Object) stackIn_8_0);
           }
           if (param4) {
-            stackIn_6_0 = new ri(param0, param3);
-            return (t) ((Object) stackIn_6_0);
+            stackIn_6_0 = new AlternateNumericLoginCredentials(param0, param3);
+            return (LoginCredentials) ((Object) stackIn_6_0);
           }
           var6_int = 63 / ((84 - param2) / 37);
-          stackIn_10_0 = new na(param0, param3);
-          return (t) ((Object) stackIn_10_0);
+          stackIn_10_0 = new NumericLoginCredentials(param0, param3);
+          return (LoginCredentials) ((Object) stackIn_10_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;

@@ -52,7 +52,7 @@ final class ch {
             }
             am.field_b = (int[][][]) null;
           }
-          na.field_f = false;
+          NumericLoginCredentials.field_f = false;
           ResourceArchive.field_n = null;
           kd.field_m = null;
           stackIn_29_0 = param0;

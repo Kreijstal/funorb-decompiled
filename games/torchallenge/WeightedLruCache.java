@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class je {
+final class WeightedLruCache {
     static byte[][] field_c;
     private IterableNodeHashTable field_d;
     static boolean field_i;
@@ -28,30 +28,30 @@ final class je {
         field_c = (byte[][]) null;
     }
 
-    private final void a(int param0, Object param1, int param2, long param3) {
-        lb var6 = null;
-        re var6_ref = null;
+    private final void putWeightedValue(int param0, Object param1, int param2, long param3) {
+        WeightedCacheEntry var6 = null;
+        StrongCacheEntry var6_ref = null;
         int var7 = TorChallenge.field_F ? 1 : 0;
         try {
           if (this.field_e < param2) {
             throw new IllegalStateException();
           }
-          this.a(50, param3);
+          this.removeValueByKey(50, param3);
           this.field_j = this.field_j - param2;
           while (this.field_j < 0) {
-            var6 = (lb) (this.field_k.removeFirst(0));
-            this.a(var6, -27615);
+            var6 = (WeightedCacheEntry) (this.field_k.removeFirst(0));
+            this.unlinkCacheEntryAndRestoreCapacity(var6, -27615);
           }
-          var6_ref = new re(param1, param2);
+          var6_ref = new StrongCacheEntry(param1, param2);
           this.field_d.put((byte) 31, var6_ref, param3);
           this.field_k.addLast(var6_ref, 2);
-          ((lb) ((Object) var6_ref)).field_l = (long)param0;
+          ((WeightedCacheEntry) ((Object) var6_ref)).field_l = (long)param0;
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "je.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
-    final static String a(String param0, int param1) {
+    final static String reverseString(String param0, int param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -85,20 +85,20 @@ final class je {
         }
     }
 
-    private final void a(int param0, long param1) {
-        lb var4 = null;
-        lb var4Lifetime1;
+    private final void removeValueByKey(int param0, long param1) {
+        WeightedCacheEntry var4 = null;
+        WeightedCacheEntry var4Lifetime1;
         if (param0 == 50) {
-          var4 = (lb) (this.field_d.get(104, param1));
-          this.a(var4, -27615);
+          var4 = (WeightedCacheEntry) (this.field_d.get(104, param1));
+          this.unlinkCacheEntryAndRestoreCapacity(var4, -27615);
           return;
         }
-        this.a((Object) null, (byte) -11, -42L);
-        var4Lifetime1 = (lb) (this.field_d.get(104, param1));
-        this.a(var4Lifetime1, -27615);
+        this.putValue((Object) null, (byte) -11, -42L);
+        var4Lifetime1 = (WeightedCacheEntry) (this.field_d.get(104, param1));
+        this.unlinkCacheEntryAndRestoreCapacity(var4Lifetime1, -27615);
     }
 
-    final static void a(byte param0, RawPcmStream param1) {
+    final static void removeChildAudioStream(byte param0, RawPcmStream param1) {
         try {
           GameKeyHandler.field_a.removeChildStream(param1);
           if (param0 != 15) {
@@ -189,11 +189,11 @@ final class je {
         return 1;
     }
 
-    private je() throws Throwable {
+    private WeightedLruCache() throws Throwable {
         throw new Error();
     }
 
-    final static void a(byte param0, String param1) {
+    final static void updateTooltipState(byte param0, String param1) {
         int stackIn_19_0 = 0;
         RuntimeException stackIn_44_0 = null;
         StringBuilder stackIn_44_1 = null;
@@ -285,7 +285,7 @@ final class je {
         }
     }
 
-    private final void a(lb param0, int param1) {
+    private final void unlinkCacheEntryAndRestoreCapacity(WeightedCacheEntry param0, int param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -316,35 +316,35 @@ final class je {
         }
     }
 
-    final void a(Object param0, byte param1, long param2) {
+    final void putValue(Object param0, byte param1, long param2) {
         try {
           int var5_int = -44 % ((param1 - 24) / 43);
-          this.a(0, param0, 1, param2);
+          this.putWeightedValue(0, param0, 1, param2);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "je.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    final Object a(long param0, int param1) {
+    final Object getValueAndRefreshRecency(long param0, int param1) {
         Object var8 = null;
-        re var6 = null;
-        lb var7 = (lb) (this.field_d.get(103, param0));
-        re var6Lifetime1;
+        StrongCacheEntry var6 = null;
+        WeightedCacheEntry var7 = (WeightedCacheEntry) (this.field_d.get(103, param0));
+        StrongCacheEntry var6Lifetime1;
         if (var7 == null) {
           return null;
         }
         if (param1 != 0) {
-          this.a(28, -88L);
-          var8 = var7.c((byte) 70);
+          this.removeValueByKey(28, -88L);
+          var8 = var7.getCachedValue((byte) 70);
           if (var8 != null) {
-            if (!var7.e(1024)) {
+            if (!var7.usesSoftReference(1024)) {
               this.field_k.addLast(var7, 2);
               var7.field_l = 0L;
             } else {
-              var6 = new re(var8, var7.field_r);
+              var6 = new StrongCacheEntry(var8, var7.field_r);
               this.field_d.put((byte) 112, var6, var7.key);
               this.field_k.addLast(var6, 2);
-              ((lb) ((Object) var6)).field_l = 0L;
+              ((WeightedCacheEntry) ((Object) var6)).field_l = 0L;
               var7.unlink(true);
               var7.unlinkSecondary(12695);
             }
@@ -355,16 +355,16 @@ final class je {
           this.field_j = this.field_j + var7.field_r;
           return null;
         }
-        Object var9 = var7.c((byte) 70);
+        Object var9 = var7.getCachedValue((byte) 70);
         if (var9 != null) {
-          if (!var7.e(1024)) {
+          if (!var7.usesSoftReference(1024)) {
             this.field_k.addLast(var7, 2);
             var7.field_l = 0L;
           } else {
-            var6Lifetime1 = new re(var9, var7.field_r);
+            var6Lifetime1 = new StrongCacheEntry(var9, var7.field_r);
             this.field_d.put((byte) 112, var6Lifetime1, var7.key);
             this.field_k.addLast(var6Lifetime1, 2);
-            ((lb) ((Object) var6Lifetime1)).field_l = 0L;
+            ((WeightedCacheEntry) ((Object) var6Lifetime1)).field_l = 0L;
             var7.unlink(true);
             var7.unlinkSecondary(12695);
           }

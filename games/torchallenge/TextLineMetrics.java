@@ -9,7 +9,7 @@ final class TextLineMetrics {
     int field_e;
     static int[] field_h;
     static int[][] field_f;
-    static t field_c;
+    static LoginCredentials field_c;
 
     final int findNearestCharacterIndex(int param0, int param1) {
         int var3 = 0;

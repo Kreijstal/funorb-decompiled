@@ -46,7 +46,7 @@ final class DisplayMode {
         RuntimeException var3_ref = null;
         try {
           param2 = RichTextWidget.replaceCharacter(param2, '_', "", (byte) 126);
-          var3 = je.a(param2, 0);
+          var3 = WeightedLruCache.reverseString(param2, 0);
           if (param1 <= 74) {
             DisplayMode.a((byte) -72, 59);
           }
@@ -74,7 +74,7 @@ final class DisplayMode {
 
     final static void a(byte param0) {
         int var1 = 18 % ((param0 - 73) / 49);
-        lb.field_s = 0;
+        WeightedCacheEntry.field_s = 0;
     }
 
     static {

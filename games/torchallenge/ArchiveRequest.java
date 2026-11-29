@@ -15,7 +15,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         int var2 = 82 % ((param0 - 9) / 57);
         ub.field_h = 0;
         DirectByteStorage.field_j = 0;
-        kk.field_i = 0;
+        EmailLoginCredentials.field_i = 0;
         FullscreenNoticeType.field_d = eh.field_k;
         ByteStorage.field_c = new MenuSelectionInput(2);
         ByteStorage.field_c.initializeSelection((byte) -123, param1, -1, pf.a(ph.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u));
@@ -57,7 +57,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           var12 = 0;
           var10Lifetime1 = var12;
           while (var12 <= 1) {
-            re.field_v[var12][param3].bindAsRenderTarget();
+            StrongCacheEntry.field_v[var12][param3].bindAsRenderTarget();
             SoftwareRasterizer.saveClip(ae.field_y);
             if (var12 == 0 &&
               param0 == 0) {

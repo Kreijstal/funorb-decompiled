@@ -10,7 +10,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
     static int[][][] field_x;
     static int[][] field_s;
 
-    final void a(Sprite[] param0, int param1, int param2) {
+    final void setFrameSpritesForState(Sprite[] param0, int param1, int param2) {
         int var4_int = 0;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -41,7 +41,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         }
     }
 
-    private final void a(StatefulWidgetStyle param0, boolean param1, int param2) {
+    private final void copyStatefulStyleTo(StatefulWidgetStyle param0, boolean param1, int param2) {
         int var5 = 0;
         WidgetStyleLayer dupTemp$0 = null;
         WidgetStyleLayer stackIn_8_0 = null;
@@ -76,7 +76,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
                   param0.field_v[var5] = dupTemp$0;
                   stackIn_9_1 = dupTemp$0;
                 }
-                ((WidgetStyleLayer) (Object) stackIn_8_0).a(stackIn_9_1, (byte) 73);
+                ((WidgetStyleLayer) (Object) stackIn_8_0).copyAppearanceTo(stackIn_9_1, (byte) 73);
               } else {
                 param0.field_v[var5] = null;
               }
@@ -117,7 +117,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         try {
           if (param3 != 97) {
             var10 = (StatefulWidgetStyle) null;
-            this.a((StatefulWidgetStyle) null, true, 35);
+            this.copyStatefulStyleTo((StatefulWidgetStyle) null, true, 35);
           }
           if (param0 instanceof InteractiveWidget) {
             stackIn_5_0 = (UiComponent) (param0);
@@ -130,24 +130,24 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
             param4 = param4 & var11.field_F;
           }
           var7 = this.field_v[0];
-          this.field_t.b(param3 + 14914);
-          var7.a(param2, this.field_t, this, -1, param1, param0);
+          this.field_t.resetAppearance(param3 + 14914);
+          var7.applyAppearanceOverrides(param2, this.field_t, this, -1, param1, param0);
           if (var11 != null) {
             if (var11.field_D) {
               var12 = this.field_v[1];
               if (var12 != null) {
-                var12.a(param2, this.field_t, this, -1, param1, param0);
+                var12.applyAppearanceOverrides(param2, this.field_t, this, -1, param1, param0);
               }
             }
             if (var11.field_w) {
               var13 = this.field_v[3];
               if (var11.field_z != 0 &&
                 var13 != null) {
-                var13.a(param2, this.field_t, this, param3 ^ -98, param1, param0);
+                var13.applyAppearanceOverrides(param2, this.field_t, this, param3 ^ -98, param1, param0);
               } else {
                 var9 = this.field_v[2];
                 if (var9 != null) {
-                  var9.a(param2, this.field_t, this, param3 ^ -98, param1, param0);
+                  var9.applyAppearanceOverrides(param2, this.field_t, this, param3 ^ -98, param1, param0);
                 }
               }
             }
@@ -155,16 +155,16 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
           if (param0.isFocused(118)) {
             var14 = this.field_v[5];
             if (var14 != null) {
-              var14.a(param2, this.field_t, this, -1, param1, param0);
+              var14.applyAppearanceOverrides(param2, this.field_t, this, -1, param1, param0);
             }
           }
           if (!param4) {
             var15 = this.field_v[4];
             if (var15 != null) {
-              var15.a(param2, this.field_t, this, param3 - 98, param1, param0);
+              var15.applyAppearanceOverrides(param2, this.field_t, this, param3 - 98, param1, param0);
             }
           }
-          this.field_t.a(param1, param0, param2, this, (byte) 44);
+          this.field_t.drawWidgetAppearance(param1, param0, param2, this, (byte) 44);
           ie.b((byte) -9);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -181,7 +181,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(byte param0, Sprite param1) {
+    final void setBackgroundSpriteForAllStates(byte param0, Sprite param1) {
         WidgetStyleLayer[] var7 = null;
         int var4 = 0;
         WidgetStyleLayer var5_ref_gj = null;
@@ -201,7 +201,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static int a(int param0, BitmapFont param1, String[] param2, int param3, String param4) {
+    final static int wrapBalancedText(int param0, BitmapFont param1, String[] param2, int param3, String param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -300,19 +300,19 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         WidgetStyleLayer dupTemp$0 = new WidgetStyleLayer();
         this.field_v[0] = dupTemp$0;
         WidgetStyleLayer var1 = dupTemp$0;
-        var1.b(15011);
+        var1.resetAppearance(15011);
     }
 
     StatefulWidgetStyle(StatefulWidgetStyle param0, boolean param1) {
         this();
         try {
-          param0.a(this, param1, 31);
+          param0.copyStatefulStyleTo(this, param1, 31);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "ga.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final void a(byte param0, Sprite[] param1) {
+    final void setFrameSpritesForAllStates(byte param0, Sprite[] param1) {
         int var4 = 0;
         WidgetStyleLayer[] var3 = null;
         WidgetStyleLayer var5 = null;
@@ -368,7 +368,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         return oc.field_g[param1 & 2047];
     }
 
-    final WidgetStyleLayer a(int param0, int param1) {
+    final WidgetStyleLayer createAppearanceForState(int param0, int param1) {
         if (param1 != -27140) {
           this.field_v = (WidgetStyleLayer[]) null;
         }

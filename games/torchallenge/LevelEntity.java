@@ -304,7 +304,7 @@ final class LevelEntity {
           if (0 < hb.field_f) {
             hb.field_f = hb.field_f - 1;
           }
-          stackIn_25_0 = (ol.field_g.a(2, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_w, BufferedSocket.field_p.field_I, 1 - BufferedSocket.field_p.field_w + BufferedSocket.field_p.field_z)) ? 0 : 1;
+          stackIn_25_0 = (ol.field_g.intersectsSolidTowerSurface(2, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_w, BufferedSocket.field_p.field_I, 1 - BufferedSocket.field_p.field_w + BufferedSocket.field_p.field_z)) ? 0 : 1;
           var2_int = stackIn_25_0;
           var3 = -1;
           var4 = -1;
@@ -314,7 +314,7 @@ final class LevelEntity {
           if (var3 >= 0) {
             var4 = ub.a(var3, 48, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
           }
-          stackIn_35_0 = (ol.field_g.a(2, this.field_e, this.field_w, this.field_I, 1 - this.field_w + this.field_z)) ? 0 : 1;
+          stackIn_35_0 = (ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, 1 - this.field_w + this.field_z)) ? 0 : 1;
           var5 = stackIn_35_0;
           var6 = -1;
           if (var5 == 0) {
@@ -387,7 +387,7 @@ final class LevelEntity {
               if (!this.f(8) &&
                 this.field_ib) {
                 this.a(false, this.field_C, true, true, true);
-                stackIn_113_0 = (ol.field_g.a(2, this.field_e, this.field_w, this.field_I, this.field_z - this.field_w + 1)) ? 0 : 1;
+                stackIn_113_0 = (ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, this.field_z - this.field_w + 1)) ? 0 : 1;
                 var5 = stackIn_113_0;
                 if (var5 != 0) {
                   this.field_ib = false;
@@ -1317,7 +1317,7 @@ final class LevelEntity {
             this.a((byte) 54);
           }
           var3_int = this.field_h;
-          while (ol.field_g.a(2, 32 * this.x + this.field_B * 32 / 256, this.field_w, this.field_I, -this.field_w + (this.field_u * 64 / 256 + 64 * this.y))) {
+          while (ol.field_g.intersectsSolidTowerSurface(2, 32 * this.x + this.field_B * 32 / 256, this.field_w, this.field_I, -this.field_w + (this.field_u * 64 / 256 + 64 * this.y))) {
             if (var4 != 0) {
               return;
             }
@@ -1960,7 +1960,7 @@ final class LevelEntity {
             }
             var8 = var5;
             while (var6 > var8) {
-              stackOut_58_0 = ol.field_g.a(2, var7, this.field_w, this.field_I, var8 - this.field_w);
+              stackOut_58_0 = ol.field_g.intersectsSolidTowerSurface(2, var7, this.field_w, this.field_I, var8 - this.field_w);
               stackIn_80_0 = stackOut_58_0 ? 1 : 0;
               stackIn_59_0 = stackOut_58_0;
               if (var9 != 0) {
@@ -2111,7 +2111,7 @@ final class LevelEntity {
             if (var4 == 0 &&
               var5 == 0) {
               if (this.field_fb &&
-                !ol.field_g.a(2, this.field_e, this.field_w, this.field_I, -this.field_w + this.field_z + 1) &&
+                !ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, -this.field_w + this.field_z + 1) &&
                 22 != this.type) {
                 this.field_L = 2;
                 if (!(!vg.a(this.type, param0 ^ -30))) {
@@ -2198,7 +2198,7 @@ final class LevelEntity {
                   } else {
                     if (this.field_ab &&
                       this.field_L != 2 &&
-                      !ol.field_g.a(param0 - 27, this.field_e, this.field_w, this.field_I, -16 + (this.field_z - this.field_w))) {
+                      !ol.field_g.intersectsSolidTowerSurface(param0 - 27, this.field_e, this.field_w, this.field_I, -16 + (this.field_z - this.field_w))) {
                       this.field_h = -this.field_M;
                       this.field_L = 1;
                       if (this.type != 0) {
@@ -2285,7 +2285,7 @@ final class LevelEntity {
                   this.type == 0 &&
                   ch.field_a[vj.field_c][pl.field_e[10]] &&
                   this.field_h > 0 &&
-                  !ol.field_g.a(param0 ^ 31, this.field_e, (-this.field_w + 160) / 2, this.field_I, this.field_z)) {
+                  !ol.field_g.intersectsSolidTowerSurface(param0 ^ 31, this.field_e, (-this.field_w + 160) / 2, this.field_I, this.field_z)) {
                   this.field_kb = 0;
                   this.field_L = 10;
                   ti.field_d = 10;
@@ -2422,10 +2422,10 @@ final class LevelEntity {
               }
               if ((decompiledFrameRemainder10) &&
                 (decompiledFrameRemainder10 = (this.type == 0)) &&
-                (decompiledFrameRemainder10 = !(!ol.field_g.a(2, this.field_e, this.field_w, this.field_I, 1 + (-this.field_w + this.field_z))))) {
+                (decompiledFrameRemainder10 = !(!ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, 1 + (-this.field_w + this.field_z))))) {
                 if ((!this.field_ib) &&
                   (decompiledFrameRemainder10 = (this.field_ab))) {
-                  decompiledFrameRemainder10 = !(ol.field_g.a(2, this.field_e, this.field_w, this.field_I, -this.field_w + (this.field_z - 16)));
+                  decompiledFrameRemainder10 = !(ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, -this.field_w + (this.field_z - 16)));
                 }
                 if (decompiledFrameRemainder10) {
                   this.field_L = 0;
@@ -2548,7 +2548,7 @@ final class LevelEntity {
           if (kf.field_d == 0) {
             var5 = this.b((byte) 109, false);
             var6 = this.c((byte) -74);
-            var7 = re.a(-1, var6, var5, -1) ? 1 : 0;
+            var7 = StrongCacheEntry.a(-1, var6, var5, -1) ? 1 : 0;
             if (var3 == 0 &&
               var7 == 0) {
               return;
@@ -2922,7 +2922,7 @@ final class LevelEntity {
           stackIn_29_0 = (this.field_a <= 0) ? 0 : 1;
           var7 = stackIn_29_0;
           var8 = this.c((byte) -74);
-          var4Lifetime1 = re.a(-1, var8, var7, var6) ? 1 : 0;
+          var4Lifetime1 = StrongCacheEntry.a(-1, var8, var7, var6) ? 1 : 0;
           if (var4Lifetime1 != 0) {
             this.d((byte) 120, var6);
           }
@@ -5364,7 +5364,7 @@ final class LevelEntity {
         try {
           var2_int = 102 / ((-38 - param0) / 36);
           if (this.field_fb &&
-            !ol.field_g.a(2, this.field_e, this.field_w, this.field_I, 1 + this.field_z - this.field_w)) {
+            !ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, 1 + this.field_z - this.field_w)) {
             return true;
           }
           return false;
@@ -5608,7 +5608,7 @@ final class LevelEntity {
             this.field_B = 89;
           }
           var3_int = AccountRegistrationPanel.field_T[param1];
-          this.field_fb = lb.field_q[var3_int];
+          this.field_fb = WeightedCacheEntry.field_q[var3_int];
           this.field_mb = DisplayMode.field_j[var3_int][this.variant];
           this.field_gb = be.field_c[var3_int];
           this.field_jb = MusicPatchNode.field_r[var3_int][this.variant];
@@ -6274,7 +6274,7 @@ final class LevelEntity {
                     if (0 != this.field_L ||
                       4 != this.field_g &&
                       this.field_g != 5 ||
-                      !(kk.field_h[6][fh.field_e] > 0)) {
+                      !(EmailLoginCredentials.field_h[6][fh.field_e] > 0)) {
                       if (this.field_L != 9 && (this.field_L != 0 ||
                         !bk.field_w)) {
                         if (this.field_L != 0 ||
@@ -6394,13 +6394,13 @@ final class LevelEntity {
               }
               if (decompiledFrameRemainder0) {
                 ArchiveSourceManager.field_g = (AccountServiceResult.field_k - this.field_p) / TextLineMetrics.field_f[AsyncUrlDownload.field_j][fh.field_e];
-                if ((-1 + kk.field_h[AsyncUrlDownload.field_j][fh.field_e]) <= ArchiveSourceManager.field_g &&
+                if ((-1 + EmailLoginCredentials.field_h[AsyncUrlDownload.field_j][fh.field_e]) <= ArchiveSourceManager.field_g &&
                   !jh.field_b[AsyncUrlDownload.field_j][fh.field_e]) {
-                  ArchiveSourceManager.field_g = kk.field_h[AsyncUrlDownload.field_j][fh.field_e] - 1;
+                  ArchiveSourceManager.field_g = EmailLoginCredentials.field_h[AsyncUrlDownload.field_j][fh.field_e] - 1;
                   decompiledFrameRemainder0 = (var4 != 0);
                 }
                 if (decompiledFrameRemainder0) {
-                  ArchiveSourceManager.field_g = ArchiveSourceManager.field_g % kk.field_h[AsyncUrlDownload.field_j][fh.field_e];
+                  ArchiveSourceManager.field_g = ArchiveSourceManager.field_g % EmailLoginCredentials.field_h[AsyncUrlDownload.field_j][fh.field_e];
                   decompiledFrameRemainder0 = (var4 != 0);
                 }
               }
@@ -7445,7 +7445,7 @@ final class LevelEntity {
           var4Lifetime1 = hk.field_a[fh.field_e][var3_int][this.field_kb][1];
           if (this.field_L != 10 ||
             0 > this.field_h ||
-            !ol.field_g.a(2, this.field_e, this.field_w, this.field_I, -this.field_w + this.field_z)) {
+            !ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, -this.field_w + this.field_z)) {
             if (!this.field_ib ||
               var9 == 0 ||
               var10 == 0 ||
@@ -7462,7 +7462,7 @@ final class LevelEntity {
                     }
                     this.field_L = 0;
                     sf.field_c = sf.field_c + 1;
-                    if (lb.field_p[fh.field_e] <= sf.field_c) {
+                    if (WeightedCacheEntry.field_p[fh.field_e] <= sf.field_c) {
                       sf.field_c = 0;
                     }
                     lc.field_r = false;
@@ -8345,9 +8345,9 @@ final class LevelEntity {
           boolean decompiledFrameRemainder0 = true;
           this.normalizeWrappedHorizontalTilePosition(-126);
           if (param2 &&
-            ol.field_g.a(2, this.x * 32 + 32 * this.field_B / 256, this.field_w, this.field_I, -this.field_w + this.y * 64 + this.field_u * 64 / 256) &&
+            ol.field_g.intersectsSolidTowerSurface(2, this.x * 32 + 32 * this.field_B / 256, this.field_w, this.field_I, -this.field_w + this.y * 64 + this.field_u * 64 / 256) &&
             ~var4_int != ~this.field_B &&
-            !ol.field_g.a(2, 32 * this.x + this.field_B * 32 / 256, this.field_w, this.field_I, 64 * this.field_u / 256 + 64 * this.y - this.field_w - 16)) {
+            !ol.field_g.intersectsSolidTowerSurface(2, 32 * this.x + this.field_B * 32 / 256, this.field_w, this.field_I, 64 * this.field_u / 256 + 64 * this.y - this.field_w - 16)) {
             this.field_u = this.field_u - 64;
             decompiledFrameRemainder0 = !(this.field_u >= 0);
             if (decompiledFrameRemainder0) {
@@ -8361,10 +8361,10 @@ final class LevelEntity {
             }
           }
           if ((decompiledFrameRemainder0) && (param2 &&
-            ol.field_g.a(2, this.x * 32 + 32 * (-(var5 * 256) + this.field_B) / 256, this.field_w, this.field_I, 16 + this.field_u * 64 / 256 + (this.y * 64 - this.field_w)) &&
-            !ol.field_g.a(2, this.field_B * 32 / 256 + this.x * 32, this.field_w, this.field_I, 16 + (this.y * 64 + (this.field_u * 64 / 256 - this.field_w))) &&
+            ol.field_g.intersectsSolidTowerSurface(2, this.x * 32 + 32 * (-(var5 * 256) + this.field_B) / 256, this.field_w, this.field_I, 16 + this.field_u * 64 / 256 + (this.y * 64 - this.field_w)) &&
+            !ol.field_g.intersectsSolidTowerSurface(2, this.field_B * 32 / 256 + this.x * 32, this.field_w, this.field_I, 16 + (this.y * 64 + (this.field_u * 64 / 256 - this.field_w))) &&
             ~this.field_B != ~var4_int &&
-            ol.field_g.a(param1 + 129, this.field_B * 32 / 256 + 32 * this.x, this.field_w, this.field_I, 32 + 64 * this.field_u / 256 + this.y * 64 - this.field_w))) {
+            ol.field_g.intersectsSolidTowerSurface(param1 + 129, this.field_B * 32 / 256 + 32 * this.x, this.field_w, this.field_I, 32 + 64 * this.field_u / 256 + this.y * 64 - this.field_w))) {
             this.field_u = this.field_u + 64;
             if (this.field_u >= 256) {
               this.y = this.y + 1;
@@ -8376,7 +8376,7 @@ final class LevelEntity {
           }
           var6 = 0;
           scanLoop1: while (true) {
-            if (ol.field_g.a(2, 32 * this.field_B / 256 + 32 * this.x, this.field_w, this.field_I, 64 * this.field_u / 256 + (this.y * 64 - this.field_w))) {
+            if (ol.field_g.intersectsSolidTowerSurface(2, 32 * this.field_B / 256 + 32 * this.x, this.field_w, this.field_I, 64 * this.field_u / 256 + (this.y * 64 - this.field_w))) {
               stackIn_65_0 = ~var4_int;
               if (var7 != 0) {
                 break scanLoop1;
@@ -8411,7 +8411,7 @@ final class LevelEntity {
             } else {
               stackIn_76_3 = 8;
             }
-            if (!((TowerSceneRenderer) (Object) stackIn_71_0).a(stackIn_71_1, stackIn_75_2, stackIn_76_3 + this.field_w, this.field_I, -this.field_w + (64 * this.field_u / 256 + this.y * 64))) {
+            if (!((TowerSceneRenderer) (Object) stackIn_71_0).intersectsSolidTowerSurface(stackIn_71_1, stackIn_75_2, stackIn_76_3 + this.field_w, this.field_I, -this.field_w + (64 * this.field_u / 256 + this.y * 64))) {
               var6 = 1;
             }
           }
@@ -8474,11 +8474,11 @@ final class LevelEntity {
                 var7Lifetime1 += 64;
               }
               boolean decompiledFrameRemainder0 = true;
-              if (!ol.field_g.a(param0 + 27, var5Lifetime1, this.field_w, this.field_I, var6) ||
-                ol.field_g.a(2, var5Lifetime1, this.field_w, this.field_I, -16 + var6)) {
-                if (!ol.field_g.a(2, var5Lifetime1, this.field_w, this.field_I, var6) &&
-                  !ol.field_g.a(2, var5Lifetime1, this.field_w, this.field_I, 16 + var6) &&
-                  ol.field_g.a(2, var5Lifetime1, this.field_w, this.field_I, 32 + var6)) {
+              if (!ol.field_g.intersectsSolidTowerSurface(param0 + 27, var5Lifetime1, this.field_w, this.field_I, var6) ||
+                ol.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, -16 + var6)) {
+                if (!ol.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, var6) &&
+                  !ol.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, 16 + var6) &&
+                  ol.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, 32 + var6)) {
                   var6 += 16;
                   var10 += 64;
                   if (!(var10 <= 256)) {
@@ -8487,14 +8487,14 @@ final class LevelEntity {
                   }
                   decompiledFrameRemainder0 = false;
                 } else {
-                  if (ol.field_g.a(2, var5Lifetime1, this.field_w, this.field_I, var6) &&
-                    ol.field_g.a(param0 + 27, var5Lifetime1, this.field_w, this.field_I, var6 - 16)) {
+                  if (ol.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, var6) &&
+                    ol.field_g.intersectsSolidTowerSurface(param0 + 27, var5Lifetime1, this.field_w, this.field_I, var6 - 16)) {
                     return false;
                   }
-                  decompiledFrameRemainder0 = !(ol.field_g.a(2, var5Lifetime1, this.field_w, this.field_I, var6));
+                  decompiledFrameRemainder0 = !(ol.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, var6));
                   if ((decompiledFrameRemainder0) &&
-                    (decompiledFrameRemainder0 = !(ol.field_g.a(2, var5Lifetime1, this.field_w, this.field_I, 16 + var6))) &&
-                    (decompiledFrameRemainder0 = !(ol.field_g.a(2, var5Lifetime1, this.field_w, this.field_I, var6 + 32)))) {
+                    (decompiledFrameRemainder0 = !(ol.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, 16 + var6))) &&
+                    (decompiledFrameRemainder0 = !(ol.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, var6 + 32)))) {
                     return false;
                   }
                 }
@@ -9270,8 +9270,8 @@ final class LevelEntity {
           boolean decompiledFrameRemainder1 = true;
           if (this.field_L != 10 &&
             this.field_ib &&
-            !ol.field_g.a(param0 + 0, this.field_e, this.field_w, this.field_I, this.field_z) &&
-            !ol.field_g.a(2, this.field_e, (160 - this.field_w) / 2, this.field_I, this.field_z)) {
+            !ol.field_g.intersectsSolidTowerSurface(param0 + 0, this.field_e, this.field_w, this.field_I, this.field_z) &&
+            !ol.field_g.intersectsSolidTowerSurface(2, this.field_e, (160 - this.field_w) / 2, this.field_I, this.field_z)) {
             this.field_kb = 0;
             this.field_L = 10;
             this.H(9);
@@ -9279,7 +9279,7 @@ final class LevelEntity {
           }
           if (decompiledFrameRemainder1) {
             if (this.field_L != 10 &&
-              !ol.field_g.a(2, this.field_e, this.field_w, this.field_I, this.field_z)) {
+              !ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, this.field_z)) {
               this.field_L = 2;
               this.field_kb = 0;
               this.H(9);
@@ -9288,7 +9288,7 @@ final class LevelEntity {
             if (decompiledFrameRemainder1) {
               if (this.field_L == 10 &&
                 this.field_h >= 0 &&
-                ol.field_g.a(param0 ^ 0, this.field_e, (160 - this.field_w) / 2, this.field_I, this.field_z)) {
+                ol.field_g.intersectsSolidTowerSurface(param0 ^ 0, this.field_e, (160 - this.field_w) / 2, this.field_I, this.field_z)) {
                 this.field_L = 2;
                 this.H(param0 ^ 11);
                 decompiledFrameRemainder1 = (var15 != 0);
@@ -9728,7 +9728,7 @@ final class LevelEntity {
             param0.field_Y = true;
           }
           if (param0.field_db <= 0) {
-            kk.a(param0, 0);
+            EmailLoginCredentials.a(param0, 0);
             if (4 > dk.field_a) {
               ResourceArchive.field_b = ResourceArchive.field_b + 25;
               dk.field_a = dk.field_a + 1;

@@ -37,7 +37,7 @@ final class cl extends DefaultTextWidgetRenderer {
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
           PasswordValidator.field_o.serviceOutput();
-          re.field_B.serviceOutput();
+          StrongCacheEntry.field_B.serviceOutput();
           qb.field_b = qb.field_b - 1;
           var1_int = 120 % ((param0 + 61) / 54);
           if (qb.field_b == 0) {

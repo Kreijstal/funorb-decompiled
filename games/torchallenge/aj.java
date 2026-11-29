@@ -88,7 +88,7 @@ final class aj {
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(var2_int + 1);
-            var5 = re.a(var3, (byte) 104);
+            var5 = StrongCacheEntry.a(var3, (byte) 104);
             if (var5 == null) {
               stackIn_15_0 = pl.a(var4, 96);
               return stackIn_15_0;

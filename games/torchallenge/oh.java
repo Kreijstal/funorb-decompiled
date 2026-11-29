@@ -96,7 +96,7 @@ final class oh {
         String var5;
         k[] var6;
         var4 = TorChallenge.field_F ? 1 : 0;
-        var6 = nj.a((byte) 104);
+        var6 = IntrusiveDequeCursor.a((byte) 104);
         var2 = var6;
         if (param0 < 122) {
           var5 = (String) null;

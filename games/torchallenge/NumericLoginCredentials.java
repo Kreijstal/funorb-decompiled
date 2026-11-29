@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class na extends t {
+class NumericLoginCredentials extends LoginCredentials {
     private long field_h;
     static IntrusiveDeque field_d;
     static int field_c;
@@ -11,7 +11,7 @@ class na extends t {
 
     public static void releaseDeclaredStaticReferences(int param0) {
         if (param0 != -7345) {
-          na.releaseDeclaredStaticReferences(3);
+          NumericLoginCredentials.releaseDeclaredStaticReferences(3);
           field_d = null;
           return;
         }
@@ -37,7 +37,7 @@ class na extends t {
           if (param0 == 52) {
             return;
           }
-          na.releaseDeclaredStaticReferences(18);
+          NumericLoginCredentials.releaseDeclaredStaticReferences(18);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -59,7 +59,7 @@ class na extends t {
         }
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void writeCredentials(PacketBuffer param0, int param1) {
         try {
           param0.writeLong(true, this.field_h);
           param0.writeBase38String(this.field_g, (byte) -73);
@@ -71,14 +71,14 @@ class na extends t {
         }
     }
 
-    am a(boolean param0) {
+    am getCredentialKind(boolean param0) {
         if (!param0) {
           return (am) null;
         }
         return DisplayMode.field_g;
     }
 
-    na(long param0, String param1) {
+    NumericLoginCredentials(long param0, String param1) {
         try {
           this.field_h = param0;
           this.field_g = param1;
@@ -113,7 +113,7 @@ class na extends t {
           if (param0 == 52) {
             return;
           }
-          na.releaseDeclaredStaticReferences(18);
+          NumericLoginCredentials.releaseDeclaredStaticReferences(18);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

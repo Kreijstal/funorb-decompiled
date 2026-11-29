@@ -30,13 +30,13 @@ final class lh extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         var2 = TorChallenge.field_F ? 1 : 0;
         try {
-          t.field_b.processPointerInput(SpriteLoader.field_g, false, RandomAccessCacheFile.field_g, true);
-          t.field_b.advanceDialogs(-91);
+          LoginCredentials.field_b.processPointerInput(SpriteLoader.field_g, false, RandomAccessCacheFile.field_g, true);
+          LoginCredentials.field_b.advanceDialogs(-91);
           while (DequeWidgetContainer.e((byte) -39)) {
-            t.field_b.processKeyInput(CachedArchiveSource.field_m, ModalDialog.field_J, 104);
+            LoginCredentials.field_b.processKeyInput(CachedArchiveSource.field_m, ModalDialog.field_J, 104);
           }
-          if (-1 != ri.field_i) {
-            var1_int = ri.field_i;
+          if (-1 != AlternateNumericLoginCredentials.field_i) {
+            var1_int = AlternateNumericLoginCredentials.field_i;
             fk.a(true, -1);
             stackIn_7_0 = var1_int;
             return stackIn_7_0;

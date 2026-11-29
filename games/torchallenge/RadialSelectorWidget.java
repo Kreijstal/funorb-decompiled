@@ -199,7 +199,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           ki.field_d.setLoopCount(-1);
           ki.field_d.setLoopBounds(0, var12.field_k.length);
           AsyncUrlDownload.a(ki.field_d, 6222);
-          nj.field_g = var10;
+          IntrusiveDequeCursor.field_g = var10;
           lh.field_s = param0;
           ub.field_n = param9;
         }

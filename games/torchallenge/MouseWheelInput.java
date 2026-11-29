@@ -52,7 +52,7 @@ abstract class MouseWheelInput {
             var4 = -IterableNodeHashTable.field_e + ol.correctedCurrentTimeMillis(256);
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (var6 <= 0) {
-              WidgetStyleLayer.a(-1, 5, true);
+              WidgetStyleLayer.openGameOverlayMenu(-1, 5, true);
               var3 = 2;
             }
           }

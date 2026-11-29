@@ -46,7 +46,7 @@ final class StripedProgressWidget extends UiComponent {
           }
           var2 = StatefulWidgetStyle.field_w.first((byte) 111);
           while (var2 != null) {
-            kk.a(param1, -117);
+            EmailLoginCredentials.a(param1, -117);
             var2 = StatefulWidgetStyle.field_w.next(-270);
           }
           return;

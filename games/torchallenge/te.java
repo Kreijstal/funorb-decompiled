@@ -56,7 +56,7 @@ final class te {
                 param2 = ni.substituteIndexedPlaceholders(new String[]{param2}, 0, GameApplet.field_a);
               }
               if (ae.field_C) {
-                param2 = re.field_z;
+                param2 = StrongCacheEntry.field_z;
               }
               IntrusiveNode.field_c.showResult(true, param2, param1);
             }
@@ -99,7 +99,7 @@ final class te {
             MouseInputHandler.field_a = MouseInputHandler.field_a + 1;
             if (RichTextWidget.field_Q < 0) {
               for (var2 = 0; var2 < 112; var2++) {
-                nj.field_c[var2] = false;
+                IntrusiveDequeCursor.field_c[var2] = false;
               }
               RichTextWidget.field_Q = AccountInputValue.field_a;
             } else {
@@ -107,10 +107,10 @@ final class te {
                 var2 = PcmOutputWorker.field_g[AccountInputValue.field_a];
                 AccountInputValue.field_a = AccountInputValue.field_a + 1 & 127;
                 if (0 <= var2) {
-                  nj.field_c[var2] = true;
+                  IntrusiveDequeCursor.field_c[var2] = true;
                   continue;
                 }
-                nj.field_c[~var2] = false;
+                IntrusiveDequeCursor.field_c[~var2] = false;
               }
             }
             ConfirmedEmailAvailabilityValidator.field_n = ModalDialog.field_M;

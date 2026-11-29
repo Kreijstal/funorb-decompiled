@@ -233,14 +233,14 @@ abstract class ResizableModalDialog extends ModalDialog {
 
     final static void showLoginDialog(boolean param0, byte param1, boolean param2, String param3) {
         LoginPanel.i(126);
-        t.field_b.closeAllDialogs(param1 + 8389929);
+        LoginCredentials.field_b.closeAllDialogs(param1 + 8389929);
         if (param1 != -24) {
           return;
         }
         try {
           MidiPcmStream.field_O = new LoginPanel(TextLayout.field_b, (String) null, eb.field_m, param2, param0);
-          LabeledWidgetContainer.field_K = new StandardContentDialog(t.field_b, MidiPcmStream.field_O);
-          t.field_b.showDialog((byte) 88, (UiComponent) (LabeledWidgetContainer.field_K));
+          LabeledWidgetContainer.field_K = new StandardContentDialog(LoginCredentials.field_b, MidiPcmStream.field_O);
+          LoginCredentials.field_b.showDialog((byte) 88, (UiComponent) (LabeledWidgetContainer.field_K));
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "v.QA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
@@ -542,14 +542,14 @@ abstract class ResizableModalDialog extends ModalDialog {
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void showLoginDialogWithIntGuard(boolean param0, int param1, boolean param2, String param3) {
         LoginPanel.i(126);
-        t.field_b.closeAllDialogs(param1 + 8389929);
+        LoginCredentials.field_b.closeAllDialogs(param1 + 8389929);
         if (param1 != -24) {
           return;
         }
         try {
           MidiPcmStream.field_O = new LoginPanel(TextLayout.field_b, (String) null, eb.field_m, param2, param0);
-          LabeledWidgetContainer.field_K = new StandardContentDialog(t.field_b, MidiPcmStream.field_O);
-          t.field_b.showDialog((byte) 88, (UiComponent) (LabeledWidgetContainer.field_K));
+          LabeledWidgetContainer.field_K = new StandardContentDialog(LoginCredentials.field_b, MidiPcmStream.field_O);
+          LoginCredentials.field_b.showDialog((byte) 88, (UiComponent) (LabeledWidgetContainer.field_K));
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "v.QA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

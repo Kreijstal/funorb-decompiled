@@ -80,11 +80,11 @@ final class p {
           param4 > 64) &&
           (param4 > 0 ||
           param4 < -64)) {
-          nj.field_b[ArchiveNetworkClient.field_a[param3][param2]][0] = 360 + (CrossfadingMidiPcmStream.a(1870096848, CrossfadingMidiPcmStream.field_m[16 + var8], 23592960) >> 16);
-          nj.field_b[ArchiveNetworkClient.field_a[param3][param2]][1] = 296 + (CrossfadingMidiPcmStream.a(1870096848, CrossfadingMidiPcmStream.field_m[var8 + 16], 19398656) >> 16);
+          IntrusiveDequeCursor.field_b[ArchiveNetworkClient.field_a[param3][param2]][0] = 360 + (CrossfadingMidiPcmStream.a(1870096848, CrossfadingMidiPcmStream.field_m[16 + var8], 23592960) >> 16);
+          IntrusiveDequeCursor.field_b[ArchiveNetworkClient.field_a[param3][param2]][1] = 296 + (CrossfadingMidiPcmStream.a(1870096848, CrossfadingMidiPcmStream.field_m[var8 + 16], 19398656) >> 16);
         } else {
-          nj.field_b[ArchiveNetworkClient.field_a[param3][param2]][0] = -(CrossfadingMidiPcmStream.a(1870096848, CrossfadingMidiPcmStream.field_m[16 + var8], 23592960) >> 16) + 360;
-          nj.field_b[ArchiveNetworkClient.field_a[param3][param2]][1] = -(CrossfadingMidiPcmStream.a(1870096848, CrossfadingMidiPcmStream.field_m[var8 + 16], 19398656) >> 16) + 296;
+          IntrusiveDequeCursor.field_b[ArchiveNetworkClient.field_a[param3][param2]][0] = -(CrossfadingMidiPcmStream.a(1870096848, CrossfadingMidiPcmStream.field_m[16 + var8], 23592960) >> 16) + 360;
+          IntrusiveDequeCursor.field_b[ArchiveNetworkClient.field_a[param3][param2]][1] = -(CrossfadingMidiPcmStream.a(1870096848, CrossfadingMidiPcmStream.field_m[var8 + 16], 19398656) >> 16) + 296;
         }
     }
 

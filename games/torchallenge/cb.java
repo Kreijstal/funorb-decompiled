@@ -114,7 +114,7 @@ final class cb {
           if (var4 != null &&
             ((LevelEntity) (var4)).type == 4) {
             AccountRegistrationPanel.a(((LevelEntity) (var4)).x, AccountRegistrationPanel.field_T[((LevelEntity) (var4)).type], ((LevelEntity) (var4)).variant, 1, param0, ((LevelEntity) (var4)).field_y, ((LevelEntity) (var4)).y, param1, (byte) -72, param3);
-            if (nj.field_g == 0) {
+            if (IntrusiveDequeCursor.field_g == 0) {
               sd.a(121);
             }
             return;

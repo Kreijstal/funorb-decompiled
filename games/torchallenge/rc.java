@@ -289,9 +289,9 @@ class rc extends DualLinkNode {
           }
           var4_ref_StringLifetime1 = var1.readString(false);
           var5 = var1.readString(false);
-          var6 = ri.a(0, var4_ref_StringLifetime1);
+          var6 = AlternateNumericLoginCredentials.a(0, var4_ref_StringLifetime1);
           if (null == var6) {
-            var6 = ri.a(0, var5);
+            var6 = AlternateNumericLoginCredentials.a(0, var5);
             if (var6 != null) {
               SocketConnector.field_e.a((long)EmailFormatValidator.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) 21).hashCode(), var6, -47);
             }
@@ -330,7 +330,7 @@ class rc extends DualLinkNode {
               }
               stackIn_65_0 = 52;
             }
-            na.insertAdjacentNodeWithIntGuard(stackIn_65_0, var7, var6);
+            NumericLoginCredentials.insertAdjacentNodeWithIntGuard(stackIn_65_0, var7, var6);
             if (var8 == 0) {
               return;
             }
@@ -388,29 +388,29 @@ class rc extends DualLinkNode {
           }
           ae.field_z = ae.field_z ^ 32;
           ac.field_d = ac.field_d ^ 32;
-          if (!t.a(0, var4, 121) &&
+          if (!LoginCredentials.isBitSet(0, var4, 121) &&
             0 < LoginPanel.field_N &&
             0 < ByteStorage.field_f &&
             !gh.field_x &&
             qk.field_lb >= ByteStorage.field_f + LoginPanel.field_N) {
             hf.a(255, param0 + 110, 0);
           }
-          if (!t.a(1, var4, 117) &&
+          if (!LoginCredentials.isBitSet(1, var4, 117) &&
             ByteStorage.field_f > 0 &&
             !gh.field_x &&
             wj.field_a >= ByteStorage.field_f &&
             ea.field_e > 0) {
             hf.a(254, 89, 1);
           }
-          if (!t.a(2, var4, 126) &&
+          if (!LoginCredentials.isBitSet(2, var4, 126) &&
             0 < MatchingFieldValidator.a(GzipDecoder.field_c[vj.field_c], (byte) 78)) {
             hf.a(253, 13, 2);
           }
-          if (!t.a(3, var4, 121) &&
+          if (!LoginCredentials.isBitSet(3, var4, 121) &&
             MatchingFieldValidator.a(GzipDecoder.field_c[vj.field_c], (byte) 78) >= 3) {
             hf.a(252, param0 ^ -62, 3);
           }
-          if (!t.a(4, var4, 117)) {
+          if (!LoginCredentials.isBitSet(4, var4, 117)) {
             var5 = 0;
             while (true) {
               if (3 > var5) {
@@ -434,20 +434,20 @@ class rc extends DualLinkNode {
               break;
             }
           }
-          if (!t.a(5, var4, 123) &&
+          if (!LoginCredentials.isBitSet(5, var4, 123) &&
             2 <= MusicPatchEnvelope.field_d) {
             hf.a(250, 98, 5);
           }
-          if (!t.a(6, var4, 126) &&
+          if (!LoginCredentials.isBitSet(6, var4, 126) &&
             MusicPatchEnvelope.field_d >= 4) {
             hf.a(249, 55, 6);
           }
-          if (!t.a(7, var4, 113) &&
+          if (!LoginCredentials.isBitSet(7, var4, 113) &&
             6 <= MusicPatchEnvelope.field_d) {
             hf.a(248, 125, 7);
           }
           boolean decompiledFrameCompleted0 = true;
-          if (!t.a(8, var4, 116)) {
+          if (!LoginCredentials.isBitSet(8, var4, 116)) {
             var5Lifetime1 = 0;
             while (3 > var5Lifetime1) {
               stackIn_96_0 = ~(1 << var5Lifetime1 & hk.field_c[vj.field_c]);
@@ -472,7 +472,7 @@ class rc extends DualLinkNode {
             stackIn_96_0 = 9;
             stackIn_96_1 = var4;
           }
-          if (!t.a(stackIn_96_0, stackIn_96_1, param0 + 196)) {
+          if (!LoginCredentials.isBitSet(stackIn_96_0, stackIn_96_1, param0 + 196)) {
             var5Lifetime2 = 0;
             while (true) {
               if (var5Lifetime2 < 3) {
@@ -496,7 +496,7 @@ class rc extends DualLinkNode {
             }
             var2 = 0;
           }
-          if (!t.a(10, var4, param0 ^ -45)) {
+          if (!LoginCredentials.isBitSet(10, var4, param0 ^ -45)) {
             var5Lifetime3 = 0;
             while (true) {
               if (var5Lifetime3 < 3) {
@@ -523,7 +523,7 @@ class rc extends DualLinkNode {
           if (param0 != -82) {
             return;
           }
-          if (!t.a(11, var4, 127)) {
+          if (!LoginCredentials.isBitSet(11, var4, 127)) {
             var5Lifetime4 = 0;
             while (true) {
               stackIn_133_0 = 3;
@@ -553,15 +553,15 @@ class rc extends DualLinkNode {
               break;
             }
           }
-          if (!t.a(12, var4, 117) &&
+          if (!LoginCredentials.isBitSet(12, var4, 117) &&
             BufferedCacheFile.a((byte) -119, pi.field_d[vj.field_c]) >= 20) {
             hf.a(243, param0 + 172, 12);
           }
-          if (!t.a(13, var4, 113) &&
+          if (!LoginCredentials.isBitSet(13, var4, 113) &&
             30 <= BufferedCacheFile.a((byte) 118, pi.field_d[vj.field_c])) {
             hf.a(242, 101, 13);
           }
-          if (!t.a(14, var4, 121)) {
+          if (!LoginCredentials.isBitSet(14, var4, 121)) {
             var5Lifetime5 = 0;
             while (true) {
               if (var5Lifetime5 < 3) {
@@ -579,12 +579,12 @@ class rc extends DualLinkNode {
               break;
             }
           }
-          if (!t.a(15, var4, param0 + 196) &&
+          if (!LoginCredentials.isBitSet(15, var4, param0 + 196) &&
             gh.field_m &&
             ea.field_e > 0) {
             hf.a(240, 100, 15);
           }
-          if (!t.a(16, var4, 116) &&
+          if (!LoginCredentials.isBitSet(16, var4, 116) &&
             g.a(125, 0) &&
             RegistrationAgreementPane.field_J >= 150) {
             var5Lifetime6 = 16;

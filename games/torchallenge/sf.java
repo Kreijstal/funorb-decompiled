@@ -3,7 +3,7 @@
  */
 final class sf {
     private ResourceArchive field_g;
-    private je field_e;
+    private WeightedLruCache field_e;
     static int[] field_b;
     private ResourceArchive field_f;
     static int field_c;
@@ -20,7 +20,7 @@ final class sf {
         RuntimeException var3_ref = null;
         lh var3Lifetime1;
         try {
-          var3 = (lh) (this.field_e.a((long)param0, 0));
+          var3 = (lh) (this.field_e.getValueAndRefreshRecency((long)param0, 0));
           if (var3 != null) {
             stackIn_2_0 = var3;
             return stackIn_2_0;
@@ -41,7 +41,7 @@ final class sf {
             stackIn_14_0 = (lh) null;
             return stackIn_14_0;
           }
-          this.field_e.a(var3Lifetime1, (byte) 96, (long)param0);
+          this.field_e.putValue(var3Lifetime1, (byte) 96, (long)param0);
           stackIn_16_0 = var3Lifetime1;
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

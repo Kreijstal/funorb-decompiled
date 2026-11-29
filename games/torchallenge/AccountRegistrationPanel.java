@@ -42,14 +42,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           if (param1 != 0) {
             if (param1 == 1) {
-              ri.a("privacy.ws", (byte) -89);
+              AlternateNumericLoginCredentials.queueAccountPageAction("privacy.ws", (byte) -89);
             } else {
               if (param1 == 2) {
-                ri.a("conduct.ws", (byte) -63);
+                AlternateNumericLoginCredentials.queueAccountPageAction("conduct.ws", (byte) -63);
               }
             }
           } else {
-            ri.a("terms.ws", (byte) -124);
+            AlternateNumericLoginCredentials.queueAccountPageAction("terms.ws", (byte) -124);
           }
           if (!param3) {
             discarded$1 = this.getLinkOpenMarkup(-16);
@@ -150,7 +150,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var11 = 128;
         }
         ki.field_d.rampScaledVolumeAndPan(param4, var10, var11);
-        nj.field_g = var10;
+        IntrusiveDequeCursor.field_g = var10;
         lh.field_s = param5;
     }
 
@@ -500,7 +500,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + this.addLabeledField((byte) -110, var3, SocketConnector.field_j, 170, this.field_cb);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(20, 60, "", var3, this.field_P, 170, FullscreenFocusCanvas.field_f));
         var3 = var3 + this.addLabeledField((byte) 127, var3, NanoFrameTimer.field_n, 170, this.field_X);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(false, this.field_K, var3, ri.field_k, 170, ua.field_b));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(false, this.field_K, var3, AlternateNumericLoginCredentials.field_k, 170, ua.field_b));
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(false, this.field_Q, var3, pa.field_t, 170, te.field_a) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, this.field_S, MusicPatchEnvelope.field_m, 170, 124);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_p - 90, 25, this.field_W, true, this.field_p - 120, 5, GameApplet.field_f, 11579568, ti.field_a);

@@ -243,7 +243,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             field_l = (boolean[]) null;
           }
           param2 = RichTextWidget.replaceCharacter(param2, '_', "", (byte) 125);
-          var3 = je.a(param1, 0);
+          var3 = WeightedLruCache.reverseString(param1, 0);
           stackIn_7_0 = (param2.indexOf(param1) != -1) || (-1 != param2.indexOf(var3));
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
