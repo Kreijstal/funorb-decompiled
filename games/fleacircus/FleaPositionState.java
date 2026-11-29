@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qg {
+final class FleaPositionState {
     static int[] field_a;
     static int field_c;
     static NineSliceFrame field_b;
@@ -34,7 +34,7 @@ final class qg {
           java.net.URL var3 = null;
           if (param2 != 0) {
             BitPacketBuffer var4 = (BitPacketBuffer) null;
-            qg.readPackedShortArray((byte) 102, (short[]) null, -60, (BitPacketBuffer) null);
+            FleaPositionState.readPackedShortArray((byte) 102, (short[]) null, -60, (BitPacketBuffer) null);
           }
           try {
             var3 = new java.net.URL(param1.getCodeBase(), param0);

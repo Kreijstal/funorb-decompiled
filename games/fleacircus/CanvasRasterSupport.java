@@ -20,7 +20,7 @@ final class CanvasRasterSupport {
           if (param2 != -1) {
             CanvasRasterSupport.clearStaticReferences(true);
           }
-          stackIn_6_0 = pg.buildDecodedIndexedSpriteFrames(0);
+          stackIn_6_0 = Cp1252BufferSupport.buildDecodedIndexedSpriteFrames(0);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

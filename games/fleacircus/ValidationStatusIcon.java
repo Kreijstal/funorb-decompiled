@@ -9,7 +9,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
     static RgbSprite[] field_O;
     static int[] field_N;
 
-    public static void i(int param0) {
+    public static void clearGameResourceReferences(int param0) {
         if (param0 < 77) {
           return;
         }
@@ -1045,7 +1045,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("cancel", 0);
                 if (null != var2) {
-                  gd.field_d = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
+                  MouseXState.field_d = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("pleaselogintoplay", 0);
                 if (null != var2) {
@@ -1177,7 +1177,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("quittowebsite", 0);
                 if (var2 != null) {
-                  vk.field_K = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
+                  CheckboxWidget.field_K = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("connectionrestored", 0);
                 if (null != var2) {
@@ -1447,7 +1447,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("create_password_confirm", 0);
                 if (null != var2) {
-                  gd.field_c = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
+                  MouseXState.field_c = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("create_email", 0);
                 if (var2 != null) {
@@ -1487,11 +1487,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("create_suggestions", 0);
                 if (var2 != null) {
-                  lc.field_s = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
+                  ArchiveConnectionState.field_s = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("create_more_suggestions", 0);
                 if (var2 != null) {
-                  ue.field_b = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
+                  GouraudSpanRenderer.field_b = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("create_select_alternative", 0);
                 if (var2 != null) {
@@ -1575,7 +1575,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("create_password_confirm_tooltip", 0);
                 if (null != var2) {
-                  a.field_h = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
+                  LevelSelectionArtwork.field_h = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("create_email_tooltip", 0);
                 if (var2 != null) {
@@ -1703,7 +1703,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("create_account_success", 0);
                 if (var2 != null) {
-                  lc.field_q = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
+                  ArchiveConnectionState.field_q = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("invalid_name", 0);
                 if (var2 != null) {
@@ -1815,7 +1815,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("waitingfor_music", 0);
                 if (var2 != null) {
-                  tj.field_b = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
+                  CurrentLevelState.field_b = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("waitingfor_instruments", 0);
                 if (var2 != null) {
@@ -1867,7 +1867,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("loading_levels", 0);
                 if (var2 != null) {
-                  sc.field_c = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
+                  KeyboardSnapshotSupport.field_c = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("loading_extradata", 0);
                 if (null != var2) {
@@ -2055,7 +2055,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("endgame", 0);
                 if (var2 != null) {
-                  a.field_c = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
+                  LevelSelectionArtwork.field_c = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("endtutorial", 0);
                 if (null != var2) {
@@ -2243,7 +2243,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("memberslevel_name", 0);
                 if (var2 != null) {
-                  nb.field_e = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
+                  AccountDialogState.field_e = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("memberslevel_cannotplayreason", 0);
                 if (var2 != null) {
@@ -2305,7 +2305,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("achieved", 0);
                 if (null != var2) {
-                  vk.field_M = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
+                  CheckboxWidget.field_M = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("orbpoints", 0);
                 if (null != var2) {
@@ -2741,7 +2741,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("fs_timeout", 0);
                 if (var2 != null) {
-                  tg.field_a = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
+                  TrigonometricLookupTables.field_a = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("fs_button_tryagain", 0);
                 if (var2 != null) {
@@ -2773,7 +2773,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("mb_achievement_count_2", 0);
                 if (null != var2) {
-                  lj.field_i = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
+                  CorrectedClock.field_i = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("mb_exclusive_1", 0);
                 if (null != var2) {
@@ -2781,7 +2781,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("mb_exclusive_2", 0);
                 if (var2 != null) {
-                  pg.field_b = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
+                  Cp1252BufferSupport.field_b = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("me_extra_benefits", 0);
                 if (var2 != null) {
@@ -2866,7 +2866,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 var3 = -82 / ((54 - param1) / 58);
                 var2 = LoginHandshakeValue.readNamedTextResource("createtouse", 0);
                 if (var2 != null) {
-                  sc.field_b = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
+                  KeyboardSnapshotSupport.field_b = Cp1252TextDecoder.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("achievementsoffline", 0);
                 if (null != var2) {
@@ -3139,7 +3139,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var5_int = (this.field_u >> 1) + (param1 + this.field_y);
           var6 = param0 + (this.field_z + (this.field_j >> 1));
           var8 = this.field_K.getValidationStatus(false);
-          if (ea.field_b == var8 ||
+          if (AppletSettingsSupport.field_b == var8 ||
             var8 == ArchiveNetworkClient.field_e) {
             var7 = GameMenuController.field_h[0];
             var9 = var7.field_x << 1;

@@ -448,7 +448,7 @@ class UiComponent extends IntrusiveNode {
         var3 = new int[var1];
         var4_int = 0;
         while (var1 > var4_int) {
-          var3[var4_int] = MouseInputHandler.field_d[sc.bitwiseAnd((int) var2[var4_int], 255)];
+          var3[var4_int] = MouseInputHandler.field_d[KeyboardSnapshotSupport.bitwiseAnd((int) var2[var4_int], 255)];
           var4_int++;
           if (var5 == 0) {
             continue;
@@ -607,7 +607,7 @@ class UiComponent extends IntrusiveNode {
           }
           break;
         }
-        var5 = oe.getActiveTooltipText(param0 ^ 19007);
+        var5 = LevelPreviewSupport.getActiveTooltipText(param0 ^ 19007);
         if (var5 != null) {
           DisplayNameSelectionPanel.field_M.drawTooltip(param0 + 13421772, OutlinedTextPainter.field_t, var5, DebouncedFieldValidator.field_f);
         }

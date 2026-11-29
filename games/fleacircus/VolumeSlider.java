@@ -127,7 +127,7 @@ final class VolumeSlider extends MenuControl {
           this.field_v.draw(var2, this.field_a);
           var2 = var2 + this.field_v.field_c;
         }
-        this.field_z.a(var2, this.field_a, -var3 + this.field_n, this.field_z.field_d);
+        this.field_z.drawScaled(var2, this.field_a, -var3 + this.field_n, this.field_z.field_d);
         var2 = var2 + (-var3 + this.field_n);
         if (null == this.field_u) {
           var4 = (-this.field_q + this.field_A) * this.field_n / (this.field_t - this.field_q);

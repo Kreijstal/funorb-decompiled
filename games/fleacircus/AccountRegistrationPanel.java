@@ -13,7 +13,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     static int field_Q;
     private ValidatedTextField field_S;
     static int[] field_G;
-    private vk field_T;
+    private CheckboxWidget field_T;
     private RichTextWidget field_J;
     private ValidatedTextField field_H;
     private ValidatedTextField field_U;
@@ -96,7 +96,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    public static void j(int param0) {
+    public static void clearAccountFormReferences(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -135,7 +135,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (LabeledWidgetContainer.field_K == var4) {
             return false;
           }
-          if (var4 == ea.field_b) {
+          if (var4 == AppletSettingsSupport.field_b) {
             return false;
           }
           if (var4 != uk.field_b) {
@@ -405,7 +405,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           param0.removeKeyListener(ResourceArchive.field_f);
           if (param1 != 83) {
-            AccountRegistrationPanel.j(-73);
+            AccountRegistrationPanel.clearAccountFormReferences(-73);
           }
           param0.removeFocusListener(ResourceArchive.field_f);
           ProxyAuthenticationRequiredException.field_f = -1;
@@ -573,7 +573,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         super(0, 0, 496, 0, (ComponentLayout) null);
         int var1_int = 0;
         OutlinedTextPainter dupTemp$0 = null;
-        mh dupTemp$1 = null;
+        PasswordTextPainter dupTemp$1 = null;
         String var2 = null;
         int var3 = 0;
         LabeledWidgetContainer var4 = null;
@@ -588,14 +588,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           this.field_M = new ValidatedTextField("", (WidgetEventListener) null, 20);
           this.field_S = new ValidatedTextField("", (WidgetEventListener) null, 3);
           var1_int = 1;
-          this.field_T = new vk("", (WidgetEventListener) null, var1_int != 0);
+          this.field_T = new CheckboxWidget("", (WidgetEventListener) null, var1_int != 0);
           this.field_I = new InteractiveWidget(MusicPatchNode.field_y, (WidgetEventListener) null);
           this.field_R = new InteractiveWidget(DropTargetWidgetContainer.field_J, (WidgetEventListener) null);
           this.field_K.field_m = TooltipState.field_c;
           this.field_U.field_m = ImageProducerRasterBuffer.field_i;
           this.field_H.field_m = CachedArchiveSource.field_v;
           this.field_F.field_m = nc.field_c;
-          this.field_M.field_m = a.field_h;
+          this.field_M.field_m = LevelSelectionArtwork.field_h;
           this.field_S.field_m = ViewportSizingController.field_k;
           this.field_T.field_m = ByteArrayPoolSupport.field_f;
           this.field_K.setFieldValidator(true, new AccountNameAvailabilityValidator(this.field_K));
@@ -613,7 +613,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           this.field_U.field_p = (ComponentLayout) ((Object) dupTemp$0);
           this.field_S.field_p = (ComponentLayout) ((Object) new OutlinedTextPainter(10000536));
           this.field_T.field_p = (ComponentLayout) ((Object) new FramedCheckboxPainter());
-          dupTemp$1 = new mh(10000536);
+          dupTemp$1 = new PasswordTextPainter(10000536);
           this.field_M.field_p = (ComponentLayout) ((Object) dupTemp$1);
           this.field_F.field_p = (ComponentLayout) ((Object) dupTemp$1);
           var2 = ModalDialog.substituteIndexedPlaceholders(MidiPcmStream.field_v, new String[]{this.getLinkOpenMarkup(11579568), this.getLinkCloseMarkup((byte) 49)}, true);
@@ -621,10 +621,10 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var3 = var3 + this.addLabeledField(-61, 170, ff.field_a, var3, this.field_U);
           var3 = var3 + (this.addLabeledFieldWithValidationMessage(this.field_H, 20, var3, b.field_c, "", (byte) -86, 170) + 5);
           var3 = var3 + this.addLabeledField(-93, 170, LoginCredentials.field_g, var3, this.field_F);
-          var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(gd.field_c, ByteStorage.field_f, 170, var3, -19983, this.field_M) + 5);
+          var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(MouseXState.field_c, ByteStorage.field_f, 170, var3, -19983, this.field_M) + 5);
           var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(LinkTextPainter.field_a, InteractiveWidget.field_J, 170, var3, -19983, this.field_K));
           var3 = var3 + this.addLabeledFieldWithValidationIcon(-15, this.field_S, LinkTextPainter.field_f, 170, var3);
-          var4 = new LabeledWidgetContainer(46, var3, this.field_u - 90, 25, this.field_T, true, -120 + this.field_u, 5, nb.field_c, 11579568, NoticeFrameSetup.field_a);
+          var4 = new LabeledWidgetContainer(46, var3, this.field_u - 90, 25, this.field_T, true, -120 + this.field_u, 5, AccountDialogState.field_c, 11579568, NoticeFrameSetup.field_a);
           this.addChild((UiComponent) (var4), (byte) -101);
           var3 = var3 + var4.field_j;
           var5 = new DefaultTextWidgetRenderer(ug.field_e, 0, 0, 0, 0, 16777215, -1, 0, 0, ug.field_e.field_H, -1, 2147483647, true);

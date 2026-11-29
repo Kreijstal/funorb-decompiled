@@ -36,7 +36,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         try {
           AwtRasterBuffer.field_c = DraggableWidgetContainer.a((byte) 68, "");
           AwtRasterBuffer.field_c.complete(false, 10518);
-          RichTextLayout.a(param4, param1, param3 ^ 31756, param0);
+          RichTextLayout.loadCommonInterfaceAssets(param4, param1, param3 ^ 31756, param0);
           if (param3 != 28) {
             ContentTransitionDialog.createSolidSquareSprite(2, -119, 119);
           }

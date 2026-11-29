@@ -176,18 +176,18 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
               LinkTextPainter.field_i[var1_int] = 1;
             }
             var5 = var3 * 16;
-            while (qg.allowsFanAirflow(IntHashTable.field_c[var2][var4], -48)) {
+            while (FleaPositionState.allowsFanAirflow(IntHashTable.field_c[var2][var4], -48)) {
               var5 -= 16;
               var2--;
             }
             var2Lifetime1 = var3 + 1;
-            while (qg.allowsFanAirflow(IntHashTable.field_c[var2Lifetime1][var4], -117)) {
+            while (FleaPositionState.allowsFanAirflow(IntHashTable.field_c[var2Lifetime1][var4], -117)) {
               var2Lifetime1++;
               var7 += 16;
             }
             PendingBinarySubmission.field_m[var1_int] = var5;
             RasterStateSnapshot.field_n[var1_int] = var6;
-            lc.field_v[var1_int] = var7;
+            ArchiveConnectionState.field_v[var1_int] = var7;
             AccountRegistrationPanel.field_G[var1_int] = var8;
           }
           return;

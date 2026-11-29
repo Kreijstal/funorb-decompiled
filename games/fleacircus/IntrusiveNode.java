@@ -113,7 +113,7 @@ class IntrusiveNode {
         String stackIn_31_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (fm.containsNonAsciiAlphanumeric(true, param0)) {
+          if (AsciiTextSupport.containsNonAsciiAlphanumeric(true, param0)) {
             return false;
           }
           if (RankingRequest.hasUniformCharactersFromOffset(param0, 1)) {
@@ -125,13 +125,13 @@ class IntrusiveNode {
           if (~param1.length() == param2) {
             return true;
           }
-          if (hj.excludesTextAndItsReverse(param0, param1, 0)) {
+          if (LevelUnlockState.excludesTextAndItsReverse(param0, param1, 0)) {
             return false;
           }
-          if (DisplayMode.a((byte) 98, param0, param1)) {
+          if (DisplayMode.containsTextOrReverseInNameWithoutUnderscores((byte) 98, param0, param1)) {
             return false;
           }
-          if (!MusicPatchPcmStream.a(param1, -1, param0)) {
+          if (!MusicPatchPcmStream.containsNameOrReverseWithoutUnderscores(param1, -1, param0)) {
             return true;
           }
           return false;

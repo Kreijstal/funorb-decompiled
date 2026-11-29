@@ -30,7 +30,7 @@ final class FullscreenNoticeType {
             var9 = new int[var3];
             var21 = var9;
             for (var6_int = 0; var6_int < var3; var6_int++) {
-              var9[var6_int] = MouseInputHandler.field_d[sc.bitwiseAnd((int) var20[var6_int], 255)];
+              var9[var6_int] = MouseInputHandler.field_d[KeyboardSnapshotSupport.bitwiseAnd((int) var20[var6_int], 255)];
             }
             var1[var2] = new RgbSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[var2], b.field_b[var2], NameSuggestionsPanel.field_H[var2], ob.field_a[var2], var21);
           } else {
@@ -39,7 +39,7 @@ final class FullscreenNoticeType {
             var13 = var16;
             var6 = var13;
             for (var7 = 0; var3 > var7; var7++) {
-              var6[var7] = TextLayout.bitwiseOr(MouseInputHandler.field_d[sc.bitwiseAnd(255, (int) var20[var7])], sc.bitwiseAnd((int) var22[var7], 255) << 24);
+              var6[var7] = TextLayout.bitwiseOr(MouseInputHandler.field_d[KeyboardSnapshotSupport.bitwiseAnd(255, (int) var20[var7])], KeyboardSnapshotSupport.bitwiseAnd((int) var22[var7], 255) << 24);
             }
             var1[var2] = (RgbSprite) ((Object) new ArgbSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[var2], b.field_b[var2], NameSuggestionsPanel.field_H[var2], ob.field_a[var2], var16));
           }
@@ -51,7 +51,7 @@ final class FullscreenNoticeType {
         return var1;
     }
 
-    public static void a(int param0) {
+    public static void clearPlatformTaskReferences(int param0) {
         field_d = null;
         field_c = null;
         field_a = null;
@@ -180,8 +180,8 @@ final class FullscreenNoticeType {
         int var9Lifetime2Lifetime1;
         var27 = fleas.field_A ? 1 : 0;
         try {
-          var1_int = tj.field_a;
-          if (LevelBackgroundSprites.field_c[fleas.field_E].length <= tj.field_a) {
+          var1_int = CurrentLevelState.field_a;
+          if (LevelBackgroundSprites.field_c[fleas.field_E].length <= CurrentLevelState.field_a) {
             var1_int = LevelBackgroundSprites.field_c[fleas.field_E].length - 1;
           }
           var2 = var1_int * TerrainBackdropSprites.field_a.length / AwardListRequest.field_m[fleas.field_E].length;
@@ -204,20 +204,20 @@ final class FullscreenNoticeType {
               }
             }
           }
-          for (var9 = 0; nb.field_b > var9; var9++) {
+          for (var9 = 0; AccountDialogState.field_b > var9; var9++) {
             if (1 != WidgetTheme.field_o[var9] &&
               cl.field_d[var9] == 0) {
               if (ModalDialog.field_H == 0) {
-                VolumeSlider.field_s[ViewportSizingController.field_t[var9]].draw(-2 + qg.field_a[var9], -2 + ReconnectOverlaySupport.field_b[var9]);
+                VolumeSlider.field_s[ViewportSizingController.field_t[var9]].draw(-2 + FleaPositionState.field_a[var9], -2 + ReconnectOverlaySupport.field_b[var9]);
               } else {
-                VolumeSlider.field_s[ViewportSizingController.field_t[var9]].drawFlippedVertical(qg.field_a[var9] - 2, ReconnectOverlaySupport.field_b[var9] - 2);
+                VolumeSlider.field_s[ViewportSizingController.field_t[var9]].drawFlippedVertical(FleaPositionState.field_a[var9] - 2, ReconnectOverlaySupport.field_b[var9] - 2);
               }
             }
           }
           for (var9Lifetime1 = 0; MenuSelectionInput.field_g > var9Lifetime1; var9Lifetime1++) {
             var5 = ModalDialogHost.field_F[var9Lifetime1];
-            var6 = ek.field_b[var9Lifetime1];
-            QuickChatPhraseDefinition.field_t[15].draw(16 * var5 - 4, -4 + (-2 + var6) * 16 + hl.field_C[var9Lifetime1]);
+            var6 = ReconnectDialogSupport.field_b[var9Lifetime1];
+            QuickChatPhraseDefinition.field_t[15].draw(16 * var5 - 4, -4 + (-2 + var6) * 16 + WidgetStyleProperties.field_C[var9Lifetime1]);
           }
           for (var3Lifetime1 = 39; 0 <= var3Lifetime1; var3Lifetime1--) {
             for (var4Lifetime1 = 20; 0 <= var4Lifetime1; var4Lifetime1--) {
@@ -250,10 +250,10 @@ final class FullscreenNoticeType {
               }
             }
           }
-          for (var9Lifetime3 = 0; var9Lifetime3 < nb.field_b; var9Lifetime3++) {
+          for (var9Lifetime3 = 0; var9Lifetime3 < AccountDialogState.field_b; var9Lifetime3++) {
             if (1 == WidgetTheme.field_o[var9Lifetime3]) {
-              QuickChatPhraseDefinition.field_t[5].draw(qg.field_a[var9Lifetime3] - 10, ReconnectOverlaySupport.field_b[var9Lifetime3] - 18);
-              VolumeSlider.field_s[ViewportSizingController.field_t[var9Lifetime3]].draw(qg.field_a[var9Lifetime3] - 2, ReconnectOverlaySupport.field_b[var9Lifetime3] - 2);
+              QuickChatPhraseDefinition.field_t[5].draw(FleaPositionState.field_a[var9Lifetime3] - 10, ReconnectOverlaySupport.field_b[var9Lifetime3] - 18);
+              VolumeSlider.field_s[ViewportSizingController.field_t[var9Lifetime3]].draw(FleaPositionState.field_a[var9Lifetime3] - 2, ReconnectOverlaySupport.field_b[var9Lifetime3] - 2);
             }
           }
           if (Cp1252TextDecoder.field_b == -1) {
@@ -266,7 +266,7 @@ final class FullscreenNoticeType {
               IntHashTable.field_c[var9Lifetime4][var10_int] == 0) {
               var11 = var9Lifetime4 * 16 - 4;
               var12_int = var10_int * 16 - 4;
-              var13_int = mh.field_u + 1;
+              var13_int = PasswordTextPainter.field_u + 1;
               QuickChatPhraseDefinition.field_t[var13_int].drawAdditive(var11, var12_int, 64);
               if (var13_int == 2) {
                 SoftwareRasterizer.saveClip(TriangleMesh.field_R);
@@ -281,9 +281,9 @@ final class FullscreenNoticeType {
             if (0 <= var10_intLifetime1 &&
               var10_intLifetime1 <= 255) {
               var11Lifetime1 = 10 + (PacketBuffer.field_j - nc.field_a[var9Lifetime5]) * 2;
-              var12_intLifetime1 = lj.field_c[var9Lifetime5] * 16;
+              var12_intLifetime1 = CorrectedClock.field_c[var9Lifetime5] * 16;
               var12_intLifetime1 = var12_intLifetime1 - var11Lifetime1 / 2;
-              var13_intLifetime1 = 16 * fb.field_e[var9Lifetime5];
+              var13_intLifetime1 = 16 * ClientNoticeContent.field_e[var9Lifetime5];
               var13_intLifetime1 = var13_intLifetime1 - var11Lifetime1 / 2;
               AccountRegistrationPanel.field_P.drawScaledAlpha(var12_intLifetime1, var13_intLifetime1, var11Lifetime1, var11Lifetime1, var10_intLifetime1);
             }
@@ -292,10 +292,10 @@ final class FullscreenNoticeType {
           nc.field_d.drawOpaque(0, 0);
           nc.field_d.drawFlippedHorizontal(320, 0);
           stackIn_85_0 = SingleChildWidgetContainer.field_C.field_a;
-          if (mh.field_u == 1) {
+          if (PasswordTextPainter.field_u == 1) {
             stackIn_86_1 = DequeWidgetContainer.field_E;
           } else {
-            stackIn_86_1 = a.field_b;
+            stackIn_86_1 = LevelSelectionArtwork.field_b;
           }
           RegistrationAgreementPane.drawNineSliceFrame(stackIn_85_0, stackIn_86_1, 93, SingleChildWidgetContainer.field_C.field_l, SingleChildWidgetContainer.field_C.field_d, SingleChildWidgetContainer.field_C.field_n);
           QuickChatPhraseDefinition.field_t[2].draw(132, 367);
@@ -313,8 +313,8 @@ final class FullscreenNoticeType {
           }
           ((BitmapFont) (Object) stackIn_88_0).drawString(stackIn_88_1, stackIn_88_2, stackIn_88_3, stackIn_92_4, -1);
           stackIn_94_0 = LoginPacketSupport.field_a.field_a;
-          if (mh.field_u != 2) {
-            stackIn_95_1 = a.field_b;
+          if (PasswordTextPainter.field_u != 2) {
+            stackIn_95_1 = LevelSelectionArtwork.field_b;
           } else {
             stackIn_95_1 = DequeWidgetContainer.field_E;
           }
@@ -333,10 +333,10 @@ final class FullscreenNoticeType {
           }
           ((BitmapFont) (Object) stackIn_97_0).drawString(stackIn_97_1, stackIn_97_2, stackIn_97_3, stackIn_101_4, -1);
           stackIn_103_0 = MusicPatchEnvelope.field_b.field_a;
-          if (mh.field_u == 3) {
+          if (PasswordTextPainter.field_u == 3) {
             stackIn_104_1 = DequeWidgetContainer.field_E;
           } else {
-            stackIn_104_1 = a.field_b;
+            stackIn_104_1 = LevelSelectionArtwork.field_b;
           }
           RegistrationAgreementPane.drawNineSliceFrame(stackIn_103_0, stackIn_104_1, 86, MusicPatchEnvelope.field_b.field_l, MusicPatchEnvelope.field_b.field_d, MusicPatchEnvelope.field_b.field_n);
           QuickChatPhraseDefinition.field_t[4].draw(582, 367);
@@ -354,7 +354,7 @@ final class FullscreenNoticeType {
           ((BitmapFont) (Object) stackIn_106_0).drawString(stackIn_106_1, stackIn_106_2, stackIn_106_3, stackIn_110_4, -1);
           var11Lifetime2 = 100 % ((param0 - 66) / 60);
           var10 = ModalDialog.substituteIndexedPlaceholders(DraggableWidgetContainer.field_G, new String[]{FrameTimer.field_c[fleas.field_E][var1_int]}, true);
-          var12 = ModalDialog.substituteIndexedPlaceholders(fb.field_f, new String[]{Integer.toString(DiskArchiveRequest.field_z), Integer.toString((int) AwardListRequest.field_m[fleas.field_E][var1_int].field_f)}, true);
+          var12 = ModalDialog.substituteIndexedPlaceholders(ClientNoticeContent.field_f, new String[]{Integer.toString(DiskArchiveRequest.field_z), Integer.toString((int) AwardListRequest.field_m[fleas.field_E][var1_int].field_f)}, true);
           var13 = ModalDialog.substituteIndexedPlaceholders(ViewportSizingController.field_s, new String[]{Integer.toString(MenuSelectionInput.field_f), Integer.toString((int) AwardListRequest.field_m[fleas.field_E][var1_int].field_e)}, true);
           var14 = ModalDialog.substituteIndexedPlaceholders(SocketConnector.field_h, new String[]{Integer.toString(MenuControl.field_b)}, true);
           var15 = ModalDialog.substituteIndexedPlaceholders(SoundEffectPlayback.field_i, new String[]{Integer.toString(RichTextLayout.field_f ^ MenuControl.field_p.field_b)}, true);
@@ -383,7 +383,7 @@ final class FullscreenNoticeType {
             var22 = stackIn_117_0 & stackIn_118_1 ? 1 : 0;
             stackIn_120_0 = StripedProgressWidget.field_D.field_a - 3;
             if (var22 == 0) {
-              stackIn_121_1 = a.field_b;
+              stackIn_121_1 = LevelSelectionArtwork.field_b;
             } else {
               stackIn_121_1 = DequeWidgetContainer.field_E;
             }
@@ -399,12 +399,12 @@ final class FullscreenNoticeType {
             stackIn_123_0.field_F = stackIn_127_1;
             StripedProgressWidget.field_D.drawBeveledButton(-1);
             var23 = (int)(LocalPlayerNameState.lookupSineRadians((double)PacketBuffer.field_j / 25.0, 116) * 64.0 + 64.0);
-            var24_int = (int)(64.0 + nb.lookupCosineRadians((double)PacketBuffer.field_j / 25.0, -128) * 64.0);
+            var24_int = (int)(64.0 + AccountDialogState.lookupCosineRadians((double)PacketBuffer.field_j / 25.0, -128) * 64.0);
             SoftwareRasterizer.addRectangleVerticalGradient(4 + StripedProgressWidget.field_D.field_l, StripedProgressWidget.field_D.field_a + 1, StripedProgressWidget.field_D.field_n - 7, StripedProgressWidget.field_D.field_d - 2, 65793 * var23, var24_int * 65793);
             if (DiskArchiveRequest.field_z == 0) {
               SoftwareRasterizer.saveClip(TriangleMesh.field_R);
               SoftwareRasterizer.setClip(0, 0, 640, 336);
-              var25 = pg.field_f;
+              var25 = Cp1252BufferSupport.field_f;
               if (var25 > 120) {
                 var26 = var25 - 120;
                 var25 = var25 - 2 * var26;
@@ -425,7 +425,7 @@ final class FullscreenNoticeType {
             if (var22Lifetime1 != 0) {
               stackIn_144_1 = DequeWidgetContainer.field_E;
             } else {
-              stackIn_144_1 = a.field_b;
+              stackIn_144_1 = LevelSelectionArtwork.field_b;
             }
             RegistrationAgreementPane.drawNineSliceFrame(stackIn_143_0, stackIn_144_1, -45, TriangleMesh.field_y.field_l, TriangleMesh.field_y.field_d + 6, TriangleMesh.field_y.field_n + 1);
             stackIn_146_0 = TriangleMesh.field_y;
@@ -440,7 +440,7 @@ final class FullscreenNoticeType {
             TriangleMesh.field_y.drawBeveledButton(-1);
             if (0 < GzipDecompressor.field_d) {
               var23Lifetime1 = (int)(64.0 + LocalPlayerNameState.lookupSineRadians((double)PacketBuffer.field_j / 25.0, 123) * 64.0);
-              var24_intLifetime1 = (int)(64.0 + 64.0 * nb.lookupCosineRadians((double)PacketBuffer.field_j / 25.0, -122));
+              var24_intLifetime1 = (int)(64.0 + 64.0 * AccountDialogState.lookupCosineRadians((double)PacketBuffer.field_j / 25.0, -122));
               SoftwareRasterizer.addRectangleVerticalGradient(4 + TriangleMesh.field_y.field_l, 1 + TriangleMesh.field_y.field_a, TriangleMesh.field_y.field_n - 7, TriangleMesh.field_y.field_d - 2, 65793 * var23Lifetime1, var24_intLifetime1 * 65793);
             }
           }
@@ -471,10 +471,10 @@ final class FullscreenNoticeType {
             }
             ((BitmapFont) (Object) stackIn_165_0).drawParagraphAlpha(stackIn_165_1, stackIn_165_2, stackIn_165_3 + stackIn_166_4, 200, 150, 0, -1, var22Lifetime3, 1, 1, MatchingFieldValidator.field_p.field_H);
           }
-          if (qg.field_c > 0 &&
-            0 == nb.field_b) {
-            var22Lifetime4 = qg.field_c / 50;
-            var23Lifetime2 = qg.field_c % 50;
+          if (FleaPositionState.field_c > 0 &&
+            0 == AccountDialogState.field_b) {
+            var22Lifetime4 = FleaPositionState.field_c / 50;
+            var23Lifetime2 = FleaPositionState.field_c % 50;
             var24 = FireworkParticle.field_f[var22Lifetime4];
             var6Lifetime1 = 240;
             var5Lifetime1 = 320;
@@ -497,7 +497,7 @@ final class FullscreenNoticeType {
         throw new IllegalStateException();
     }
 
-    final static RgbSprite[] a(ResourceArchive param0, String param1, String param2, byte param3) {
+    final static RgbSprite[] loadTrimmedNineSliceFramesByName(ResourceArchive param0, String param1, String param2, byte param3) {
         RgbSprite[] var4 = null;
         RuntimeException var4_ref = null;
         RgbSprite[] var5 = null;

@@ -54,17 +54,17 @@ abstract class MenuControl {
     final static DefaultTextWidgetRenderer getDefaultTextStyle(int param0) {
         if (param0 != 17641) {
           MenuControl.clearStaticReferences(false);
-          if (tg.field_e == null) {
-            tg.field_e = new DefaultTextWidgetRenderer(nb.field_c, 20, 0, 0, 0, 11579568, -1, 0, 0, nb.field_c.field_H, -1, 2147483647, true);
-            return tg.field_e;
+          if (TrigonometricLookupTables.field_e == null) {
+            TrigonometricLookupTables.field_e = new DefaultTextWidgetRenderer(AccountDialogState.field_c, 20, 0, 0, 0, 11579568, -1, 0, 0, AccountDialogState.field_c.field_H, -1, 2147483647, true);
+            return TrigonometricLookupTables.field_e;
           }
-          return tg.field_e;
+          return TrigonometricLookupTables.field_e;
         }
-        if (tg.field_e != null) {
-          return tg.field_e;
+        if (TrigonometricLookupTables.field_e != null) {
+          return TrigonometricLookupTables.field_e;
         }
-        tg.field_e = new DefaultTextWidgetRenderer(nb.field_c, 20, 0, 0, 0, 11579568, -1, 0, 0, nb.field_c.field_H, -1, 2147483647, true);
-        return tg.field_e;
+        TrigonometricLookupTables.field_e = new DefaultTextWidgetRenderer(AccountDialogState.field_c, 20, 0, 0, 0, 11579568, -1, 0, 0, AccountDialogState.field_c.field_H, -1, 2147483647, true);
+        return TrigonometricLookupTables.field_e;
     }
 
     public static void clearStaticReferences(boolean param0) {

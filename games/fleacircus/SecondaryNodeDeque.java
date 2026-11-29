@@ -10,9 +10,9 @@ final class SecondaryNodeDeque implements Iterable {
     static String field_d;
     static ResourceArchive field_b;
 
-    final static FrameTimer c(int param0) {
+    final static FrameTimer createFrameClock(int param0) {
         if (param0 != 0) {
-          SecondaryNodeDeque.c(120);
+          SecondaryNodeDeque.createFrameClock(120);
           return (FrameTimer) ((Object) new NanoFrameTimer());
         }
         return (FrameTimer) ((Object) new NanoFrameTimer());
@@ -33,7 +33,7 @@ final class SecondaryNodeDeque implements Iterable {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean pollKeyboardEvent(int param0) {
         Object var1 = null;
         Throwable var2 = null;
         boolean stackIn_8_0 = false;
@@ -46,7 +46,7 @@ final class SecondaryNodeDeque implements Iterable {
           if (MatchingFieldValidator.field_o == ArchiveLoadStep.field_h) {
             return false;
           }
-          FireworkParticle.field_a = hj.field_b[MatchingFieldValidator.field_o];
+          FireworkParticle.field_a = LevelUnlockState.field_b[MatchingFieldValidator.field_o];
           GrowableIntArray.field_b = GameAppletSupport.field_d[MatchingFieldValidator.field_o];
           MatchingFieldValidator.field_o = 1 + MatchingFieldValidator.field_o & 127;
           stackIn_8_0 = true;
@@ -114,8 +114,8 @@ final class SecondaryNodeDeque implements Iterable {
         try {
           SectorCacheStore.field_c = true;
           OutgoingPacketState.field_c = param2 ? true : false;
-          FadingTooltip.field_x = new ProgressMessageDialog(nb.field_a, AlternateUsernameLoginCredentials.field_o, param0, MouseWheelInput.field_d, OutgoingPacketState.field_c);
-          nb.field_a.showDialog(FadingTooltip.field_x, (byte) -35);
+          FadingTooltip.field_x = new ProgressMessageDialog(AccountDialogState.field_a, AlternateUsernameLoginCredentials.field_o, param0, MouseWheelInput.field_d, OutgoingPacketState.field_c);
+          AccountDialogState.field_a.showDialog(FadingTooltip.field_x, (byte) -35);
           if (param1) {
             field_e = (String) null;
           }

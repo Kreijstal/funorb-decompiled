@@ -17,11 +17,11 @@ final class TextHotspotBounds extends IntrusiveNode {
         IntrusiveDequeCursor.saveCurrentRasterState(param0 - 7);
         SoftwareRasterizer.intersectClip(param2, param4, param1, param3);
         if (param0 != -52) {
-          TextHotspotBounds.a((byte) -106);
+          TextHotspotBounds.clearRasterSupportReferences((byte) -106);
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearRasterSupportReferences(byte param0) {
         field_p = null;
         field_o = null;
         field_k = null;
@@ -45,7 +45,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         if (null == HighscoreTableRequest.field_n) {
           HighscoreTableRequest.field_n = new WidgetTheme();
           HighscoreTableRequest.field_n.initializeWidgetStyles(ug.field_e, true);
-          HighscoreTableRequest.field_n.field_a = nb.field_c;
+          HighscoreTableRequest.field_n.field_a = AccountDialogState.field_c;
           HighscoreTableRequest.field_n.field_b = 7697781;
           HighscoreTableRequest.field_n.field_k = 14;
           HighscoreTableRequest.field_n.field_e = 0;

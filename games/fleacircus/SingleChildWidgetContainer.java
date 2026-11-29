@@ -90,12 +90,12 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
             if (0 <= param1) {
               decompiledFrameRemainder0 = (ResourceArchive.field_k == QuickChatParameterType.field_b);
               if ((decompiledFrameRemainder0) && (OutgoingPacketState.field_b.position == 0 &&
-                lj.correctedCurrentTimeMillis((byte) -116) > WidgetTheme.field_n + 10000L)) {
+                CorrectedClock.correctedCurrentTimeMillis((byte) -116) > WidgetTheme.field_n + 10000L)) {
                 OutgoingPacketState.field_b.writeCipheredByte(8, param1);
               }
             } else {
               if (OutgoingPacketState.field_b.position == 0 &&
-                lj.correctedCurrentTimeMillis((byte) -116) > WidgetTheme.field_n + 10000L) {
+                CorrectedClock.correctedCurrentTimeMillis((byte) -116) > WidgetTheme.field_n + 10000L) {
                 OutgoingPacketState.field_b.writeCipheredByte(8, param1);
               }
             }
@@ -103,7 +103,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
               if (OutgoingPacketState.field_b.position > 0) {
                 try {
                   ChatMessage.field_h.enqueueWrite((byte) -97, OutgoingPacketState.field_b.position, 0, OutgoingPacketState.field_b.payload);
-                  WidgetTheme.field_n = lj.correctedCurrentTimeMillis((byte) -82);
+                  WidgetTheme.field_n = CorrectedClock.correctedCurrentTimeMillis((byte) -82);
                 } catch (java.io.IOException decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var2 = (IOException) (Object) decompiledCaughtException;

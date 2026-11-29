@@ -132,7 +132,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
                   var25Lifetime1 = param1.field_G[var23Lifetime2];
                   var26Lifetime1 = param1.field_O[var23Lifetime2];
                   MouseWheelInput.field_b[var23Lifetime2] = var9 + (var15 * var25Lifetime1 + var24Lifetime1 * var12 + var18 * var26Lifetime1 >> 16);
-                  lj.field_d[var23Lifetime2] = (var26Lifetime1 * var19 + var16 * var25Lifetime1 + var13 * var24Lifetime1 >> 16) + var10;
+                  CorrectedClock.field_d[var23Lifetime2] = (var26Lifetime1 * var19 + var16 * var25Lifetime1 + var13 * var24Lifetime1 >> 16) + var10;
                   AppletCanvasState.field_c[var23Lifetime2] = var11 + (var20 * var26Lifetime1 + var24Lifetime1 * var14 + var17 * var25Lifetime1 >> 16);
                   var24Lifetime1 = param1.field_c[var23Lifetime2];
                   var25Lifetime1 = param1.field_I[var23Lifetime2];
@@ -176,8 +176,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
                   var20 = param1.field_K[var18];
                   var21Lifetime2 = param1.field_x[var18];
                   ArchiveLoadStep.field_b[var18] = var15 * var21Lifetime2 + var9 * var19 + var12 * var20 >> 16;
-                  lj.field_j[var18] = var20 * var13 + var10 * var19 + var16 * var21Lifetime2 >> 16;
-                  nb.field_d[var18] = var21Lifetime2 * var17 + var20 * var14 + var11 * var19 >> 16;
+                  CorrectedClock.field_j[var18] = var20 * var13 + var10 * var19 + var16 * var21Lifetime2 >> 16;
+                  AccountDialogState.field_d[var18] = var21Lifetime2 * var17 + var20 * var14 + var11 * var19 >> 16;
                   var18++;
                 }
               }
@@ -278,7 +278,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               AppletCanvasState.isSupportedCp1252KeyCharacter((char) var2_int, -103)) {
               var3 = 127 & 1 + AccountCreationStage.field_e;
               if (~var3 != ~MatchingFieldValidator.field_o) {
-                hj.field_b[AccountCreationStage.field_e] = -1;
+                LevelUnlockState.field_b[AccountCreationStage.field_e] = -1;
                 GameAppletSupport.field_d[AccountCreationStage.field_e] = (char) var2_int;
                 AccountCreationStage.field_e = var3;
               }
@@ -482,7 +482,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             if (var2_int >= 0) {
               var3 = 1 + AccountCreationStage.field_e & 127;
               if (~var3 != ~MatchingFieldValidator.field_o) {
-                hj.field_b[AccountCreationStage.field_e] = var2_int;
+                LevelUnlockState.field_b[AccountCreationStage.field_e] = var2_int;
                 GameAppletSupport.field_d[AccountCreationStage.field_e] = '\0';
                 AccountCreationStage.field_e = var3;
               }

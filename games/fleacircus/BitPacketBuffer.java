@@ -67,14 +67,14 @@ final class BitPacketBuffer extends PacketBuffer {
           while (var4 < param0) {
             incrementValue$0 = var3;
             var3++;
-            var5 = var5 + ((ek.field_d[var4] & this.payload[incrementValue$0]) << param0 - var4);
+            var5 = var5 + ((ReconnectDialogSupport.field_d[var4] & this.payload[incrementValue$0]) << param0 - var4);
             param0 = param0 - var4;
             var4 = 8;
           }
           if (var4 != param0) {
-            var5 = var5 + (this.payload[var3] >> var4 - param0 & ek.field_d[param0]);
+            var5 = var5 + (this.payload[var3] >> var4 - param0 & ReconnectDialogSupport.field_d[param0]);
           } else {
-            var5 = var5 + (ek.field_d[var4] & this.payload[var3]);
+            var5 = var5 + (ReconnectDialogSupport.field_d[var4] & this.payload[var3]);
           }
           return var5;
         }
@@ -84,14 +84,14 @@ final class BitPacketBuffer extends PacketBuffer {
         while (var4Lifetime1 < param0) {
           incrementValue$1 = var3;
           var3++;
-          var5Lifetime1 = var5Lifetime1 + ((ek.field_d[var4Lifetime1] & this.payload[incrementValue$1]) << param0 - var4Lifetime1);
+          var5Lifetime1 = var5Lifetime1 + ((ReconnectDialogSupport.field_d[var4Lifetime1] & this.payload[incrementValue$1]) << param0 - var4Lifetime1);
           param0 = param0 - var4Lifetime1;
           var4Lifetime1 = 8;
         }
         if (var4Lifetime1 != param0) {
-          var5Lifetime1 = var5Lifetime1 + (this.payload[var3] >> var4Lifetime1 - param0 & ek.field_d[param0]);
+          var5Lifetime1 = var5Lifetime1 + (this.payload[var3] >> var4Lifetime1 - param0 & ReconnectDialogSupport.field_d[param0]);
         } else {
-          var5Lifetime1 = var5Lifetime1 + (ek.field_d[var4Lifetime1] & this.payload[var3]);
+          var5Lifetime1 = var5Lifetime1 + (ReconnectDialogSupport.field_d[var4Lifetime1] & this.payload[var3]);
         }
         return var5Lifetime1;
     }

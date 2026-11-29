@@ -43,9 +43,9 @@ final class ReflectionCheckRequest extends IntrusiveNode {
           RadialSelectorWidget.field_L = 1;
           MenuSelectionInput.field_g = 0;
           ModalDialog.field_H = 0;
-          ue.field_d = 4;
+          GouraudSpanRenderer.field_d = 4;
           IntrusiveDequeCursor.field_c = 0;
-          oe.field_a = 0;
+          LevelPreviewSupport.field_a = 0;
           for (var2 = 0; var2 < 40; var2++) {
             for (var3 = 0; var3 < 21; var3++) {
               var4 = IntHashTable.field_c[var2][var3];
@@ -58,7 +58,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
               }
               if (8 == var4) {
                 Bzip2State.registerAnimatedLevelTile(var3, 125, 9, var2, 8);
-                FadingTooltip.field_s[-1 + oe.field_a] = 1;
+                FadingTooltip.field_s[-1 + LevelPreviewSupport.field_a] = 1;
               }
               if (13 == var4 ||
                 var4 == 27) {
@@ -80,7 +80,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
                 var4 == 29) {
                 if (FramedCheckboxPainter.field_f != 0) {
                   DisplayMode.field_b = var3;
-                  tg.field_d = var2;
+                  TrigonometricLookupTables.field_d = var2;
                   FramedCheckboxPainter.field_f = 2;
                 } else {
                   FramedCheckboxPainter.field_f = 1;

@@ -107,7 +107,7 @@ final class SectorCacheStore {
                 DisplayNameSelectionPanel.field_G[4] = (byte)(var7_int >> 8);
                 this.field_e.seek(param0 ^ -81, (long)(6 * param3));
                 if (param0 != 37) {
-                  SectorCacheStore.a(103);
+                  SectorCacheStore.processFullscreenDialogInput(103);
                 }
                 this.field_e.write(0, DisplayNameSelectionPanel.field_G, 6, (byte) 114);
                 var8 = 0;
@@ -244,10 +244,10 @@ final class SectorCacheStore {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearKeyMapReferences(boolean param0) {
         field_g = null;
         if (!param0) {
-          SectorCacheStore.a(18);
+          SectorCacheStore.processFullscreenDialogInput(18);
         }
         field_a = null;
     }
@@ -383,7 +383,7 @@ final class SectorCacheStore {
         }
     }
 
-    final static void a(int param0) {
+    final static void processFullscreenDialogInput(int param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -395,7 +395,7 @@ final class SectorCacheStore {
           if (AccountNameAvailabilityValidator.c((byte) -5)) {
             GzipDecompressor.field_a.processPointerInput(SocketConnector.field_d, param0 + 41, true, TutorialAndNoticeDrawing.field_b);
             GzipDecompressor.field_a.advanceDialogs(true);
-            while (SecondaryNodeDeque.b(-113)) {
+            while (SecondaryNodeDeque.pollKeyboardEvent(-113)) {
               GzipDecompressor.field_a.processKeyInput(GrowableIntArray.field_b, (byte) -105, FireworkParticle.field_a);
             }
             return;
@@ -403,7 +403,7 @@ final class SectorCacheStore {
           if (null != ResourceArchive.field_p &&
             ResourceArchive.field_p.focusLost) {
             IntrusiveNode.exitFullscreenMode(false);
-            GzipDecompressor.field_a.showDialog(new FullscreenStatusDialog(GzipDecompressor.field_a, fb.field_g), (byte) -35);
+            GzipDecompressor.field_a.showDialog(new FullscreenStatusDialog(GzipDecompressor.field_a, ClientNoticeContent.field_g), (byte) -35);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

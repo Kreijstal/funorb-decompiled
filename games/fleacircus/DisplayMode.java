@@ -24,7 +24,7 @@ final class DisplayMode {
         field_h = null;
     }
 
-    final static boolean a(byte param0, String param1, String param2) {
+    final static boolean containsTextOrReverseInNameWithoutUnderscores(byte param0, String param1, String param2) {
         String var3 = null;
         int var4 = 0;
         boolean stackIn_5_0 = false;
@@ -75,7 +75,7 @@ final class DisplayMode {
             try {
               if (param1 >= -5) {
                 var3 = (String) null;
-                DisplayMode.a((byte) 119, (String) null, (String) null);
+                DisplayMode.containsTextOrReverseInNameWithoutUnderscores((byte) 119, (String) null, (String) null);
               }
               var2 = new java.net.URL(param0.getCodeBase(), "quit.ws");
               param0.getAppletContext().showDocument(MarkerSliderPainter.applySessionOverridesToUrl(param0, var2, -5441), "_top");

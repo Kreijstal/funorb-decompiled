@@ -25,7 +25,7 @@ final class LoginPacketSupport {
           }
           var4 = (AchievementUnlockRequest) (SecondaryNodeQueue.field_e.beginForward((byte) 47));
           while (var4 != null) {
-            sc.writeAchievementUnlockRequest(param1, var4, param0 + 29251);
+            KeyboardSnapshotSupport.writeAchievementUnlockRequest(param1, var4, param0 + 29251);
             var4 = (AchievementUnlockRequest) (SecondaryNodeQueue.field_e.nextForward((byte) -105));
           }
           var2 = EmailLoginCredentials.field_i.beginForward((byte) 47);
@@ -52,17 +52,17 @@ final class LoginPacketSupport {
         int var7 = 0;
         String var8 = null;
         try {
-          ue.field_a[0] = ResizableModalDialog.field_R.nextInt();
-          ue.field_a[1] = ResizableModalDialog.field_R.nextInt();
-          ue.field_a[2] = (int)(ug.field_a >> 32);
+          GouraudSpanRenderer.field_a[0] = ResizableModalDialog.field_R.nextInt();
+          GouraudSpanRenderer.field_a[1] = ResizableModalDialog.field_R.nextInt();
+          GouraudSpanRenderer.field_a[2] = (int)(ug.field_a >> 32);
           LoginBufferState.field_i.position = 0;
-          ue.field_a[3] = (int)ug.field_a;
-          LoginBufferState.field_i.writeInt(ue.field_a[0], (byte) -23);
-          LoginBufferState.field_i.writeInt(ue.field_a[1], (byte) -100);
-          LoginBufferState.field_i.writeInt(ue.field_a[2], (byte) -96);
+          GouraudSpanRenderer.field_a[3] = (int)ug.field_a;
+          LoginBufferState.field_i.writeInt(GouraudSpanRenderer.field_a[0], (byte) -23);
+          LoginBufferState.field_i.writeInt(GouraudSpanRenderer.field_a[1], (byte) -100);
+          LoginBufferState.field_i.writeInt(GouraudSpanRenderer.field_a[2], (byte) -96);
           var5_int = 27 % ((-65 - param1) / 51);
-          LoginBufferState.field_i.writeInt(ue.field_a[3], (byte) -104);
-          lc.writeClientRandomSeed(LoginBufferState.field_i, (byte) -113);
+          LoginBufferState.field_i.writeInt(GouraudSpanRenderer.field_a[3], (byte) -104);
+          ArchiveConnectionState.writeClientRandomSeed(LoginBufferState.field_i, (byte) -113);
           LoginBufferState.field_i.writeShort((byte) 99, param3);
           param2.writeCredentialPayload(LoginBufferState.field_i, (byte) -100);
           OutgoingPacketState.field_b.position = 0;

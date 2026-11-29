@@ -25,7 +25,7 @@ final class TerrainBackdropSprites {
             stackIn_6_0 = pb.field_e.stringWidth(param1);
             return stackIn_6_0;
           }
-          stackIn_4_0 = lj.field_a.stringWidth(param1);
+          stackIn_4_0 = CorrectedClock.field_a.stringWidth(param1);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -47,8 +47,8 @@ final class TerrainBackdropSprites {
         }
         try {
           if (ProxyAuthenticationRequiredException.field_g == null) {
-            ProxyAuthenticationRequiredException.field_g = new ProgressDialog(nb.field_a, ResourceArchive.field_e);
-            nb.field_a.showDialog(ProxyAuthenticationRequiredException.field_g, (byte) -35);
+            ProxyAuthenticationRequiredException.field_g = new ProgressDialog(AccountDialogState.field_a, ResourceArchive.field_e);
+            AccountDialogState.field_a.showDialog(ProxyAuthenticationRequiredException.field_g, (byte) -35);
           }
           ProxyAuthenticationRequiredException.field_g.setProgress(param0, param3, param2, -122);
           SoftwareRasterizer.clearRaster();
@@ -95,7 +95,7 @@ final class TerrainBackdropSprites {
               var5_int = var12.length << 2;
             }
             for (var7 = 0; var7 < var5_int; var7++) {
-              var6[var7 >> 2] = var6[var7 >> 2] + (var10.readUnsignedByte(false) << sc.bitwiseAnd(768, var7 << 8));
+              var6[var7 >> 2] = var6[var7 >> 2] + (var10.readUnsignedByte(false) << KeyboardSnapshotSupport.bitwiseAnd(768, var7 << 8));
             }
             var4_ref_fi.field_p = true;
             var4_ref_fi.unlink(-1);

@@ -181,7 +181,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               b.field_e = AccountRequestState.field_a.readString(0);
               var12 = (CharSequence) ((Object) b.field_e);
               LocalPlayerNameState.field_a = uk.normalizeAccountName(92, var12);
-              nb.field_h = AccountRequestState.field_a.readUnsignedByte(false);
+              AccountDialogState.field_h = AccountRequestState.field_a.readUnsignedByte(false);
               ResourceArchive.field_k = QuickChatParameterType.field_b;
               if (GameLoginRequestState.field_c.getCredentialType(true) == WhirlpoolHasher.field_g) {
                 LabeledWidgetContainer.field_F.rememberLoginMethod(true, BoundedRandomAccessFile.getApplet((byte) -111));
@@ -192,7 +192,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               }
               OutlinedTextPainter.field_q = false;
               if (var11 != null) {
-                ea.writeAppletSettingsCookie(376, BoundedRandomAccessFile.getApplet((byte) -120), var11);
+                AppletSettingsSupport.writeAppletSettingsCookie(376, BoundedRandomAccessFile.getApplet((byte) -120), var11);
               }
               if (0 >= MusicPatch.field_q &&
                 !LoginProtocolState.field_a) {
@@ -213,11 +213,11 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               if (0 < MusicPatch.field_q) {
                 ViewportSizingController.field_m = true;
               }
-              OutgoingPacketState.field_b.initializeIsaacCipher(ue.field_a, (byte) 12);
+              OutgoingPacketState.field_b.initializeIsaacCipher(GouraudSpanRenderer.field_a, (byte) 12);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
-                ue.field_a[var8Lifetime1] = ue.field_a[var8Lifetime1] + 50;
+                GouraudSpanRenderer.field_a[var8Lifetime1] = GouraudSpanRenderer.field_a[var8Lifetime1] + 50;
               }
-              AccountRequestState.field_a.initializeIsaacCipher(ue.field_a, (byte) 12);
+              AccountRequestState.field_a.initializeIsaacCipher(GouraudSpanRenderer.field_a, (byte) 12);
               stackIn_75_0 = CanvasRasterSupport.field_a;
               return stackIn_75_0;
             }

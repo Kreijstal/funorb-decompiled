@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ContactEntry extends hl {
+final class ContactEntry extends WidgetStyleProperties {
     int field_mb;
     static int[][] field_kb;
     String field_jb;
@@ -10,7 +10,7 @@ final class ContactEntry extends hl {
     static int field_ob;
     static int field_nb;
 
-    final static void e(byte param0) {
+    final static void detachSharedMouseHandler(byte param0) {
         int var1 = 0;
         Object var2 = null;
         Throwable var3 = null;
@@ -34,7 +34,7 @@ final class ContactEntry extends hl {
     }
 
     ContactEntry() {
-        super(0L, (hl) null);
+        super(0L, (WidgetStyleProperties) null);
     }
 
     static {

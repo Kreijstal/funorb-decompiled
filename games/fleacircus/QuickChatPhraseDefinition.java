@@ -60,7 +60,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               }
             }
           } else {
-            this.field_y = m.a('<', 123, param0.readString(0));
+            this.field_y = NoticeActionState.splitOnCharacter('<', 123, param0.readString(0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -82,7 +82,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           return;
         }
         try {
-          ea.attachKeyboardListeners(120, (java.awt.Component) ((Object) param1));
+          AppletSettingsSupport.attachKeyboardListeners(120, (java.awt.Component) ((Object) param1));
           HighscorePlayerEntry.attachMouseListeners(false, (java.awt.Component) ((Object) param1));
           if (null != StandardContentDialog.field_pb) {
             StandardContentDialog.field_pb.attach(0, (java.awt.Component) ((Object) param1));
@@ -175,15 +175,15 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         var1 = ChatMessage.field_i;
         synchronized (var1) {
           LoginCredentials.field_f = StripedProgressWidget.field_J;
-          m.field_a = m.field_a + 1;
-          WeightedLruCache.field_f = gd.field_a;
+          NoticeActionState.field_a = NoticeActionState.field_a + 1;
+          WeightedLruCache.field_f = MouseXState.field_a;
           LoginCredentials.field_b = AccountNameAvailabilityValidator.field_p;
           MenuSelectionInput.field_c = WeightedLruCache.field_a;
           WeightedLruCache.field_a = false;
-          ProxySocketConnector.field_r = vk.field_O;
-          pb.field_d = fb.field_b;
+          ProxySocketConnector.field_r = CheckboxWidget.field_O;
+          pb.field_d = ClientNoticeContent.field_b;
           ob.field_e = CrossfadingMidiPcmStream.field_s;
-          vk.field_O = 0;
+          CheckboxWidget.field_O = 0;
         }
         if (param0 != 28003) {
           field_x = (String) null;

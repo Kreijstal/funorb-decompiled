@@ -50,17 +50,17 @@ class DualLinkNode extends IntrusiveNode {
             }
             var3 = 1;
             var4 = (int)(32.0 * LocalPlayerNameState.lookupSineRadians((double)PacketBuffer.field_j / 50.0, 73));
-            if (tj.field_a == 0) {
+            if (CurrentLevelState.field_a == 0) {
               QuickChatPhraseRepository.field_a[0].field_l = 380;
               QuickChatPhraseRepository.field_a[0].field_a = 30;
               QuickChatPhraseRepository.field_a[0].drawTooltip(103);
             }
-            if (tj.field_a == 1) {
+            if (CurrentLevelState.field_a == 1) {
               QuickChatPhraseRepository.field_a[1].field_l = 70;
               QuickChatPhraseRepository.field_a[1].field_a = 140;
               QuickChatPhraseRepository.field_a[1].drawTooltip(51);
             }
-            if (tj.field_a == 2) {
+            if (CurrentLevelState.field_a == 2) {
               QuickChatPhraseRepository.field_a[2].field_l = 380;
               QuickChatPhraseRepository.field_a[2].field_a = 30;
               QuickChatPhraseRepository.field_a[2].drawTooltip(95);
@@ -68,21 +68,21 @@ class DualLinkNode extends IntrusiveNode {
               var1_int = 4;
               if (IntHashTable.field_c[var2][var1_int] != 0) {
                 var3Lifetime1 = 3;
-                ea.drawOffsetTileHighlight(var4, (byte) -101, var1_int, var3Lifetime1, var3Lifetime1, var2);
+                AppletSettingsSupport.drawOffsetTileHighlight(var4, (byte) -101, var1_int, var3Lifetime1, var3Lifetime1, var2);
               }
             }
-            if (tj.field_a == 3) {
+            if (CurrentLevelState.field_a == 3) {
               QuickChatPhraseRepository.field_a[3].field_a = 27;
               QuickChatPhraseRepository.field_a[3].field_l = 133;
               QuickChatPhraseRepository.field_a[3].drawTooltip(-93);
             }
-            if (tj.field_a == 4) {
+            if (CurrentLevelState.field_a == 4) {
               QuickChatPhraseRepository.field_a[4].field_a = 150;
               QuickChatPhraseRepository.field_a[4].field_l = 30;
               var2Lifetime1 = 18;
               var1_intLifetime1 = 13;
               QuickChatPhraseRepository.field_a[4].drawTooltip(75);
-              ea.drawOffsetTileHighlight(var4, (byte) 77, var1_intLifetime1, 1, 1, var2Lifetime1);
+              AppletSettingsSupport.drawOffsetTileHighlight(var4, (byte) 77, var1_intLifetime1, 1, 1, var2Lifetime1);
               for (var2Lifetime1Lifetime1 = 19; var2Lifetime1Lifetime1 < 33; var2Lifetime1Lifetime1++) {
                 MenuSelectionInput.drawAnimatedTileMarker(var1_intLifetime1, -67, var2Lifetime1Lifetime1);
               }
@@ -91,36 +91,36 @@ class DualLinkNode extends IntrusiveNode {
               }
               var1_intLifetime1Lifetime1 = 4;
               var2Lifetime1Lifetime3 = 19;
-              ea.drawOffsetTileHighlight(var4, (byte) -91, var1_intLifetime1Lifetime1, 1, 1, var2Lifetime1Lifetime3);
+              AppletSettingsSupport.drawOffsetTileHighlight(var4, (byte) -91, var1_intLifetime1Lifetime1, 1, 1, var2Lifetime1Lifetime3);
               for (var2Lifetime1Lifetime4 = 20; 39 > var2Lifetime1Lifetime4; var2Lifetime1Lifetime4++) {
                 MenuSelectionInput.drawAnimatedTileMarker(var1_intLifetime1Lifetime1, -67, var2Lifetime1Lifetime4);
               }
             }
-            if (tj.field_a == 5) {
+            if (CurrentLevelState.field_a == 5) {
               QuickChatPhraseRepository.field_a[5].field_a = 210;
               QuickChatPhraseRepository.field_a[5].field_l = 210;
               var2Lifetime2 = 12;
               var1_intLifetime2 = 19;
               QuickChatPhraseRepository.field_a[5].drawTooltip(118);
-              ea.drawOffsetTileHighlight(var4, (byte) -124, var1_intLifetime2, 1, 1, var2Lifetime2);
+              AppletSettingsSupport.drawOffsetTileHighlight(var4, (byte) -124, var1_intLifetime2, 1, 1, var2Lifetime2);
             }
-            if (6 == tj.field_a) {
+            if (6 == CurrentLevelState.field_a) {
               QuickChatPhraseRepository.field_a[6].field_a = 150;
               QuickChatPhraseRepository.field_a[6].field_l = 200;
               QuickChatPhraseRepository.field_a[6].drawTooltip(-101);
               var1_intLifetime3 = 13;
               var2Lifetime3 = 11;
-              ea.drawOffsetTileHighlight(var4, (byte) 112, var1_intLifetime3, 3, 1, var2Lifetime3);
+              AppletSettingsSupport.drawOffsetTileHighlight(var4, (byte) 112, var1_intLifetime3, 3, 1, var2Lifetime3);
             }
-            if (7 == tj.field_a) {
+            if (7 == CurrentLevelState.field_a) {
               QuickChatPhraseRepository.field_a[7].field_a = 150;
               QuickChatPhraseRepository.field_a[7].field_l = 280;
               var1_intLifetime4 = 2;
               var2Lifetime4 = 7;
               QuickChatPhraseRepository.field_a[7].drawTooltip(-97);
-              ea.drawOffsetTileHighlight(var4, (byte) 92, var1_intLifetime4, 18, 1, var2Lifetime4);
+              AppletSettingsSupport.drawOffsetTileHighlight(var4, (byte) 92, var1_intLifetime4, 18, 1, var2Lifetime4);
             }
-            if (tj.field_a != 9) {
+            if (CurrentLevelState.field_a != 9) {
               return;
             }
             QuickChatPhraseRepository.field_a[9].field_a = 120;
@@ -128,13 +128,13 @@ class DualLinkNode extends IntrusiveNode {
             var1_intLifetime5 = 4;
             var2Lifetime5 = 17;
             QuickChatPhraseRepository.field_a[9].drawTooltip(94);
-            ea.drawOffsetTileHighlight(var4, (byte) -90, var1_intLifetime5, 2, 1, var2Lifetime5);
+            AppletSettingsSupport.drawOffsetTileHighlight(var4, (byte) -90, var1_intLifetime5, 2, 1, var2Lifetime5);
             var2Lifetime6 = 24;
             var1_intLifetime6 = 4;
-            ea.drawOffsetTileHighlight(var4, (byte) 24, var1_intLifetime6, 2, 1, var2Lifetime6);
+            AppletSettingsSupport.drawOffsetTileHighlight(var4, (byte) 24, var1_intLifetime6, 2, 1, var2Lifetime6);
             var2Lifetime7 = 30;
             var1_intLifetime7 = 9;
-            ea.drawOffsetTileHighlight(var4, (byte) 41, var1_intLifetime7, 2, 1, var2Lifetime7);
+            AppletSettingsSupport.drawOffsetTileHighlight(var4, (byte) 41, var1_intLifetime7, 2, 1, var2Lifetime7);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -288,14 +288,14 @@ class DualLinkNode extends IntrusiveNode {
                         var38 = -var37 + MeshRasterViewport.field_f - 1;
                       }
                       if (var37 >= 0) {
-                        ue.a(var37 + var36Lifetime2, var41, var21, var29, var38, (byte) -117, var25, var40, var39, param11);
+                        GouraudSpanRenderer.blendHalfRgbGradientSpan(var37 + var36Lifetime2, var41, var21, var29, var38, (byte) -117, var25, var40, var39, param11);
                       } else {
-                        ue.a(var36Lifetime2, var41, -(var37 * var39) + var21, -(var37 * var41) + var29, var37 + var38, (byte) -117, -(var40 * var37) + var25, var40, var39, param11);
+                        GouraudSpanRenderer.blendHalfRgbGradientSpan(var36Lifetime2, var41, -(var37 * var39) + var21, -(var37 * var41) + var29, var37 + var38, (byte) -117, -(var40 * var37) + var25, var40, var39, param11);
                       }
                     } else {
                       if (var37 >= 0 &&
                         MeshRasterViewport.field_f > var37) {
-                        ue.a(var36Lifetime2 + var37, 0, var21, var29, var38, (byte) -117, var25, 0, 0, param11);
+                        GouraudSpanRenderer.blendHalfRgbGradientSpan(var36Lifetime2 + var37, 0, var21, var29, var38, (byte) -117, var25, 0, 0, param11);
                       }
                     }
                   }
@@ -439,7 +439,7 @@ class DualLinkNode extends IntrusiveNode {
                 if (var37Lifetime1 == 0) {
                   if (0 <= var36Lifetime1 &&
                     var36Lifetime1 < MeshRasterViewport.field_f) {
-                    ue.a(var36Lifetime1 + var35Lifetime1, 0, var21, var29, var37Lifetime1, (byte) -117, var25, 0, 0, param11);
+                    GouraudSpanRenderer.blendHalfRgbGradientSpan(var36Lifetime1 + var35Lifetime1, 0, var21, var29, var37Lifetime1, (byte) -117, var25, 0, 0, param11);
                   }
                 } else {
                   var38Lifetime1 = (-var21 + var22) / var37Lifetime1;
@@ -449,9 +449,9 @@ class DualLinkNode extends IntrusiveNode {
                     var37Lifetime1 = MeshRasterViewport.field_f - var36Lifetime1 - 1;
                   }
                   if (var36Lifetime1 < 0) {
-                    ue.a(var35Lifetime1, var40Lifetime1, -(var36Lifetime1 * var38Lifetime1) + var21, -(var40Lifetime1 * var36Lifetime1) + var29, var36Lifetime1 + var37Lifetime1, (byte) -117, var25 - var36Lifetime1 * var39Lifetime1, var39Lifetime1, var38Lifetime1, param11);
+                    GouraudSpanRenderer.blendHalfRgbGradientSpan(var35Lifetime1, var40Lifetime1, -(var36Lifetime1 * var38Lifetime1) + var21, -(var40Lifetime1 * var36Lifetime1) + var29, var36Lifetime1 + var37Lifetime1, (byte) -117, var25 - var36Lifetime1 * var39Lifetime1, var39Lifetime1, var38Lifetime1, param11);
                   } else {
-                    ue.a(var35Lifetime1 + var36Lifetime1, var40Lifetime1, var21, var29, var37Lifetime1, (byte) -117, var25, var39Lifetime1, var38Lifetime1, param11);
+                    GouraudSpanRenderer.blendHalfRgbGradientSpan(var35Lifetime1 + var36Lifetime1, var40Lifetime1, var21, var29, var37Lifetime1, (byte) -117, var25, var39Lifetime1, var38Lifetime1, param11);
                   }
                 }
               }

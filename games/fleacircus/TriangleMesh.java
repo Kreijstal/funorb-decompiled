@@ -162,7 +162,7 @@ final class TriangleMesh {
         var5 = fleas.field_A ? 1 : 0;
         try {
           MarkerSliderPainter.field_g = MarkerSliderPainter.field_g + 65536;
-          while (a.multiplyFixedPoint16(ByteStorage.field_b, MarkerSliderPainter.field_g, (byte) -17) >= 65536) {
+          while (LevelSelectionArtwork.multiplyFixedPoint16(ByteStorage.field_b, MarkerSliderPainter.field_g, (byte) -17) >= 65536) {
             MarkerSliderPainter.field_g = MarkerSliderPainter.field_g - ByteStorage.field_b;
             SecondaryNodeQueue.field_b = SecondaryNodeQueue.field_b + 1;
           }
@@ -259,7 +259,7 @@ final class TriangleMesh {
               }
             }
             stackIn_70_0 = -97;
-            while (SecondaryNodeDeque.b(stackIn_70_0)) {
+            while (SecondaryNodeDeque.pollKeyboardEvent(stackIn_70_0)) {
               LoginPanel.field_G.handleArrowNavigation(0, true);
               if (LoginPanel.field_G.isActivationRequested(107)) {
                 if (LoginPanel.field_G.field_k == 0) {

@@ -30,12 +30,12 @@ final class ClientMusicAndChatSupport {
           ClientMusicAndChatSupport.appendRankingRow(80, -23, -25, 98, -100, -103);
         }
         BoundedRandomAccessFile.field_e[DiskArchiveRequest.field_D] = param1;
-        mh.field_y[DiskArchiveRequest.field_D] = DiskArchiveRequest.field_D;
+        PasswordTextPainter.field_y[DiskArchiveRequest.field_D] = DiskArchiveRequest.field_D;
         jl.field_b[DiskArchiveRequest.field_D] = param2;
-        if (ea.field_a > param2) {
+        if (AppletSettingsSupport.field_a > param2) {
           AccountCreationStage.field_f = param2;
         }
-        if (!(lc.field_u >= param2)) {
+        if (!(ArchiveConnectionState.field_u >= param2)) {
           FadingTooltip.field_L = param2;
         }
         kk.field_b[DiskArchiveRequest.field_D] = param0;

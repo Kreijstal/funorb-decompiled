@@ -33,7 +33,7 @@ final class HighscoreTableRequest extends IntrusiveNode {
         if (null == IntHashTable.field_b) {
           IntHashTable.field_b = new RgbSprite(640, 336);
           IntHashTable.field_b.bindAsRenderTarget();
-          oe.drawLevelPreviewBoard((byte) -118, ResourceArchive.field_c.field_x, fleas.field_E);
+          LevelPreviewSupport.drawLevelPreviewBoard((byte) -118, ResourceArchive.field_c.field_x, fleas.field_E);
           ArchiveProvider.field_b.setAsRasterTarget((byte) 71);
           if (param0 != 336) {
             HighscoreTableRequest.resetStaticState(-25);
@@ -42,7 +42,7 @@ final class HighscoreTableRequest extends IntrusiveNode {
           return;
         }
         IntHashTable.field_b.bindAsRenderTarget();
-        oe.drawLevelPreviewBoard((byte) -118, ResourceArchive.field_c.field_x, fleas.field_E);
+        LevelPreviewSupport.drawLevelPreviewBoard((byte) -118, ResourceArchive.field_c.field_x, fleas.field_E);
         ArchiveProvider.field_b.setAsRasterTarget((byte) 71);
         if (param0 == 336) {
           return;

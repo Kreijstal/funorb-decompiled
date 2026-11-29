@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tj {
+final class CurrentLevelState {
     static int field_c;
     static boolean field_d;
     static int field_a;

@@ -76,7 +76,7 @@ final class DiskCacheWorker implements Runnable {
               var3_int = 1;
               RichTextLayout.field_e = false;
             }
-            TerrainBackdropSprites.drawStartupProgressBar(hl.d((byte) -85), AgeValidator.field_p, Bzip2State.a(-1917), var3_int != 0, (byte) -81);
+            TerrainBackdropSprites.drawStartupProgressBar(WidgetStyleProperties.getStartupLoadingPercent((byte) -85), AgeValidator.field_p, Bzip2State.getStartupLoadingMessage(-1917), var3_int != 0, (byte) -81);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

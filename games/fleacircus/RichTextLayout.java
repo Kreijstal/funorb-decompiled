@@ -17,13 +17,13 @@ final class RichTextLayout extends TextLayout {
     static int field_f;
     private int field_q;
 
-    public static void a(int param0) {
+    public static void clearRichTextSupportReferences(int param0) {
         field_l = null;
         field_o = null;
         field_h = null;
         if (param0 >= -89) {
           ResourceArchive var2 = (ResourceArchive) null;
-          RichTextLayout.a((ResourceArchive) null, (ResourceArchive) null, -107, (ResourceArchive) null);
+          RichTextLayout.loadCommonInterfaceAssets((ResourceArchive) null, (ResourceArchive) null, -107, (ResourceArchive) null);
         }
     }
 
@@ -96,13 +96,13 @@ final class RichTextLayout extends TextLayout {
           var8 = var7;
           var8.field_d[param2] = param0 - param4.stringWidth(param3);
           var7.field_d[param3.length()] = param0;
-          GameAppletShell.a(param3, param4, var8, param2 + 30988, 0);
+          GameAppletShell.computeRichTextCharacterPositions(param3, param4, var8, param2 + 30988, 0);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "j.G(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, int param2, ResourceArchive param3) {
+    final static void loadCommonInterfaceAssets(ResourceArchive param0, ResourceArchive param1, int param2, ResourceArchive param3) {
         RgbSprite var17 = null;
         IndexedSprite[] var5 = null;
         IndexedSprite[][] var6 = null;
@@ -129,12 +129,12 @@ final class RichTextLayout extends TextLayout {
           DelayedInboundPacket.field_i = TutorialHintText.loadFirstBitmapSpriteByName(252, param0, "commonui", "jagex_logo_grey");
           SoundCache.field_h = ArchiveLoadProgress.loadBitmapSpriteFramesByName("button", "commonui", param0, 61);
           GameMenuController.field_h = AccountDialogSupport.loadNamedBitmapSpriteFrames("validation", param0, (byte) 7, "commonui");
-          nb.field_c = (BitmapFont) ((Object) LevelProgressRequest.loadAlphaBitmapFontByName(param0, param1, "commonui", "arezzo12", (byte) 82));
+          AccountDialogState.field_c = (BitmapFont) ((Object) LevelProgressRequest.loadAlphaBitmapFontByName(param0, param1, "commonui", "arezzo12", (byte) 82));
           ug.field_e = (BitmapFont) ((Object) LevelProgressRequest.loadAlphaBitmapFontByName(param0, param1, "commonui", "arezzo14", (byte) 82));
           AlternateUsernameLoginCredentials.field_o = (BitmapFont) ((Object) LevelProgressRequest.loadAlphaBitmapFontByName(param0, param1, "commonui", "arezzo14bold", (byte) 82));
           var17 = new RgbSprite(param3.getFileByName(0, "", "button.gif"), (java.awt.Component) ((Object) AppletCanvasState.field_e));
           SocketConnector.loadFirstIndexedSpriteByName("dropdown", param0, (byte) -42, "commonui");
-          var5 = fb.loadIndexedSpriteFramesByName(param0, (byte) 45, "commonui", "screen_options");
+          var5 = ClientNoticeContent.loadIndexedSpriteFramesByName(param0, (byte) 45, "commonui", "screen_options");
           BufferedRandomAccessFile.field_c = new IndexedSprite[4];
           ClientMusicAndChatSupport.field_c = new IndexedSprite[4];
           ClientShutdownSupport.field_a = new IndexedSprite[4];
@@ -207,7 +207,7 @@ final class RichTextLayout extends TextLayout {
           var7 = param0.stringWidth(param2);
           var8.field_d[0] = param3 - (var7 >> 1);
           var8.field_d[param2.length()] = param3 + (var7 >> 1);
-          GameAppletShell.a(param2, param0, var8, 30988, 0);
+          GameAppletShell.computeRichTextCharacterPositions(param2, param0, var8, 30988, 0);
           if (param1 <= 45) {
             this.field_r = 7;
           }
@@ -247,7 +247,7 @@ final class RichTextLayout extends TextLayout {
         try {
           if (param1 != -74) {
             var6 = (ResourceArchive) null;
-            RichTextLayout.a((ResourceArchive) null, (ResourceArchive) null, -66, (ResourceArchive) null);
+            RichTextLayout.loadCommonInterfaceAssets((ResourceArchive) null, (ResourceArchive) null, -66, (ResourceArchive) null);
           }
           var7 = new TextLineMetrics(param2 - param3.field_H, param3.field_K + param2, param0.length());
           var5 = var7;
@@ -388,7 +388,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_44_4 = this.computeJustificationStep(param3.stringWidth(var13), var13, 0, param5);
               }
-              GameAppletShell.a(stackIn_43_0, stackIn_43_1, stackIn_43_2, stackIn_43_3, stackIn_44_4);
+              GameAppletShell.computeRichTextCharacterPositions(stackIn_43_0, stackIn_43_1, stackIn_43_2, stackIn_43_3, stackIn_44_4);
             }
             var11 = var11 + param1;
             this.field_c[var12Lifetime1] = var14;
@@ -437,7 +437,7 @@ final class RichTextLayout extends TextLayout {
           var8 = var7;
           var7.field_d[0] = param1;
           var8.field_d[param0.length()] = param2.stringWidth(param0) + param1;
-          GameAppletShell.a(param0, param2, var8, 30988, 0);
+          GameAppletShell.computeRichTextCharacterPositions(param0, param2, var8, 30988, 0);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "j.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }

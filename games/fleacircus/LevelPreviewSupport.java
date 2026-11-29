@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oe {
+final class LevelPreviewSupport {
     static String field_b;
     static int field_a;
     static String[] field_c;
@@ -97,14 +97,14 @@ final class oe {
     final static String getActiveTooltipText(int param0) {
         if (FadingTooltip.field_w) {
           if (param0 != 19007) {
-            oe.getActiveTooltipText(-82);
+            LevelPreviewSupport.getActiveTooltipText(-82);
             return null;
           }
           return null;
         }
         if (ContentTransitionDialog.field_db > EditableTextField.field_S) {
           if (param0 != 19007) {
-            oe.getActiveTooltipText(-82);
+            LevelPreviewSupport.getActiveTooltipText(-82);
             return null;
           }
           return null;
@@ -113,7 +113,7 @@ final class oe {
           return ByteArrayPoolSupport.field_b;
         }
         if (param0 != 19007) {
-          oe.getActiveTooltipText(-82);
+          LevelPreviewSupport.getActiveTooltipText(-82);
           return null;
         }
         return null;

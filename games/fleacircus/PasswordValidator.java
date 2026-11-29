@@ -26,8 +26,8 @@ final class PasswordValidator extends TextFieldValidator {
           if (LevelProgressUpdate.field_l != WeightedCacheEntry.field_v) {
             return false;
           }
-          var8 = new AccountCreationResultPanel(nb.field_a, param4);
-          nb.field_a.showDialog(var8, (byte) -35);
+          var8 = new AccountCreationResultPanel(AccountDialogState.field_a, param4);
+          AccountDialogState.field_a.showDialog(var8, (byte) -35);
           if (RetainedLoginText.isAppletStartupMarked(10618)) {
             var8.showAccountCreationConnectionFailure((byte) -114);
             return true;
@@ -103,7 +103,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_6_0 = PendingControlRequest.field_k;
             return stackIn_6_0;
           }
-          if (fm.containsNonAsciiAlphanumeric(true, var6)) {
+          if (AsciiTextSupport.containsNonAsciiAlphanumeric(true, var6)) {
             stackIn_10_0 = UiComponent.field_t;
             return stackIn_10_0;
           }
@@ -119,15 +119,15 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_32_0 = UsernameLoginCredentials.field_m;
             return stackIn_32_0;
           }
-          if (hj.excludesTextAndItsReverse(var6, var7, 0)) {
+          if (LevelUnlockState.excludesTextAndItsReverse(var6, var7, 0)) {
             stackIn_21_0 = WidgetStyleLayer.field_i;
             return stackIn_21_0;
           }
-          if (DisplayMode.a((byte) -67, var6, var7)) {
+          if (DisplayMode.containsTextOrReverseInNameWithoutUnderscores((byte) -67, var6, var7)) {
             stackIn_25_0 = VolumeSlider.field_B;
             return stackIn_25_0;
           }
-          if (!MusicPatchPcmStream.a(var7, -1, var6)) {
+          if (!MusicPatchPcmStream.containsNameOrReverseWithoutUnderscores(var7, -1, var6)) {
             stackIn_30_0 = PendingControlRequest.field_k;
             return stackIn_30_0;
           }
@@ -157,7 +157,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static void e(int param0) {
+    final static void drawClientNoticeRows(int param0) {
         int var4 = 0;
         int stackIn_18_0 = 0;
         int stackIn_21_0 = 0;
@@ -188,24 +188,24 @@ final class PasswordValidator extends TextFieldValidator {
           var2 = 0;
           var3 = -21 / ((param0 - 22) / 57);
           if (2 == IntrusiveDeque.field_a) {
-            var4_long = lj.correctedCurrentTimeMillis((byte) -48) - LoginBufferState.field_h;
+            var4_long = CorrectedClock.correctedCurrentTimeMillis((byte) -48) - LoginBufferState.field_h;
             var2 = (int)((10999L - var4_long) / 1000L);
             if (var2 < 0) {
               var2 = 0;
             }
           }
-          for (var4 = 0; fb.field_d.length > var4; var4++) {
-            var5 = m.field_c[var4];
+          for (var4 = 0; ClientNoticeContent.field_d.length > var4; var4++) {
+            var5 = NoticeActionState.field_c[var4];
             if (0 > var5) {
               var6 = IndexedSpriteState.field_j;
             } else {
               if (var5 != TutorialAndNoticeDrawing.field_a.field_k) {
-                var6 = fb.field_c;
+                var6 = ClientNoticeContent.field_c;
               } else {
                 var6 = AlternateUsernameLoginCredentials.field_n;
               }
             }
-            var7 = fb.field_d[var4];
+            var7 = ClientNoticeContent.field_d[var4];
             if (IntrusiveDeque.field_a == 2 &&
               var2 == 1) {
               if (RichTextLayout.field_o.length < uk.field_a.length) {
@@ -214,10 +214,10 @@ final class PasswordValidator extends TextFieldValidator {
                 stackIn_18_0 = RichTextLayout.field_o.length;
               }
               var8 = stackIn_18_0;
-              if (oe.field_c.length < SecondaryNodeDequeIterator.field_g.length) {
+              if (LevelPreviewSupport.field_c.length < SecondaryNodeDequeIterator.field_g.length) {
                 stackIn_21_0 = SecondaryNodeDequeIterator.field_g.length;
               } else {
-                stackIn_21_0 = oe.field_c.length;
+                stackIn_21_0 = LevelPreviewSupport.field_c.length;
               }
               var9 = stackIn_21_0;
               if (var4 >= 6 &&
@@ -231,10 +231,10 @@ final class PasswordValidator extends TextFieldValidator {
               }
               if (var4 >= 7 + var8 &&
                 var4 < var8 + (7 + var9)) {
-                if (oe.field_c.length <= -var8 + var4 - 7) {
+                if (LevelPreviewSupport.field_c.length <= -var8 + var4 - 7) {
                   stackIn_34_0 = "";
                 } else {
-                  stackIn_34_0 = oe.field_c[-var8 - 7 + var4];
+                  stackIn_34_0 = LevelPreviewSupport.field_c[-var8 - 7 + var4];
                 }
                 var7 = stackIn_34_0;
               }
@@ -252,7 +252,7 @@ final class PasswordValidator extends TextFieldValidator {
               if (TutorialAndNoticeDrawing.field_a.field_k == var5) {
                 stackIn_44_0 = ub.field_a;
               } else {
-                stackIn_44_0 = qg.field_b;
+                stackIn_44_0 = FleaPositionState.field_b;
               }
               var10 = stackIn_44_0;
               if (var10 != null) {
@@ -261,7 +261,7 @@ final class PasswordValidator extends TextFieldValidator {
               var1_int = var1_int + ge.field_h;
             }
             if (var5 >= 0) {
-              lj.field_a.drawString(var7, var9Lifetime1, SpriteGeometry.field_y + var1_int, var6, -1);
+              CorrectedClock.field_a.drawString(var7, var9Lifetime1, SpriteGeometry.field_y + var1_int, var6, -1);
               var1_int = var1_int + (ge.field_h + GrowableIntArray.field_c + StatefulWidgetPainter.field_t);
             } else {
               pb.field_e.drawString(var7, var9Lifetime1, var1_int + LevelDefinition.field_g, var6, -1);

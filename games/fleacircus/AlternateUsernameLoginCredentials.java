@@ -88,15 +88,15 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
             field_n = 55;
           }
           for (var1_int = 0; var1_int < 40; var1_int++) {
-            qg.field_a[var1_int] = SpriteToggleButton.field_s;
+            FleaPositionState.field_a[var1_int] = SpriteToggleButton.field_s;
             ReconnectOverlaySupport.field_b[var1_int] = ConfirmedEmailAvailabilityValidator.field_o;
             ge.field_a[var1_int] = -4;
             cl.field_d[var1_int] = 0;
             WidgetTheme.field_o[var1_int] = 0;
-            nb.field_b = 0;
-            qg.field_c = 149;
+            AccountDialogState.field_b = 0;
+            FleaPositionState.field_c = 149;
             ViewportSizingController.field_t[var1_int] = 0;
-            IntrusiveNode.field_e[qg.field_a[var1_int] / 4][ReconnectOverlaySupport.field_b[var1_int] / 4] = 1;
+            IntrusiveNode.field_e[FleaPositionState.field_a[var1_int] / 4][ReconnectOverlaySupport.field_b[var1_int] / 4] = 1;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

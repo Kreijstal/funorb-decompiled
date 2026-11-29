@@ -47,8 +47,8 @@ final class GameMenuController {
         int var4 = 0;
         MatchingFieldValidator.field_p.drawCentred(LevelProgressRequest.field_l, 320, var2, var3, var4);
         var2 += 40;
-        int var5 = tj.field_a;
-        if (!(tj.field_a < LevelBackgroundSprites.field_c[fleas.field_E].length)) {
+        int var5 = CurrentLevelState.field_a;
+        if (!(CurrentLevelState.field_a < LevelBackgroundSprites.field_c[fleas.field_E].length)) {
           var5 = -1 + LevelBackgroundSprites.field_c[fleas.field_E].length;
         }
         MatchingFieldValidator.field_p.drawParagraph(ModalDialog.substituteIndexedPlaceholders(DraggableWidgetContainer.field_G, new String[]{FrameTimer.field_c[fleas.field_E][var5]}, true), 170, var2 - 27, 300, 320, var3, var4, 1, 0, MatchingFieldValidator.field_p.field_H);
@@ -106,20 +106,20 @@ final class GameMenuController {
         regionExit1: {
           var14 = fleas.field_A ? 1 : 0;
           var3 = StripedProgressWidget.field_Q;
-          this.drawMenuPreviewSprite(2, nb.field_g);
+          this.drawMenuPreviewSprite(2, AccountDialogState.field_g);
           if (!DiskArchiveRequest.isOfflineMode((byte) 122)) {
-            if (m.field_b == null) {
-              m.field_b = DialogMessagePane.getOrRequestHighscoreTable(false, 3, 1, 10, 40);
+            if (NoticeActionState.field_b == null) {
+              NoticeActionState.field_b = DialogMessagePane.getOrRequestHighscoreTable(false, 3, 1, 10, 40);
             }
-            var4_ref_ll = m.field_b;
+            var4_ref_ll = NoticeActionState.field_b;
             if (!var4_ref_ll.field_l) {
               var2 = RichTextWidget.field_L;
             } else {
               if (null != var4_ref_ll.field_i) {
                 var2 = HighscoreSubmission.field_n;
-                var5 = var4_ref_ll.field_i[nb.field_g];
-                var18 = var4_ref_ll.field_p[nb.field_g];
-                var7 = GameAppletShell.findSubmittedScoreRow(var4_ref_ll, IndexedSpriteState.field_b, 0, nb.field_g);
+                var5 = var4_ref_ll.field_i[AccountDialogState.field_g];
+                var18 = var4_ref_ll.field_p[AccountDialogState.field_g];
+                var7 = GameAppletShell.findSubmittedScoreRow(var4_ref_ll, IndexedSpriteState.field_b, 0, AccountDialogState.field_g);
                 var8 = 115 + var3.field_H;
                 for (var9 = 0; var9 < 10; var9++) {
                   if (var5[var9] != null) {
@@ -160,7 +160,7 @@ final class GameMenuController {
         if (!DiskArchiveRequest.isOfflineMode((byte) 32)) {
           AccountNameCheck.field_d.drawParagraph(qi.field_a, 195, -31 + AwardListRequest.field_j[2], 250, 100, 0, -1, 1, 0, AccountNameCheck.field_d.field_N);
         } else {
-          var3.drawParagraph(sc.field_b, 190, AwardListRequest.field_j[2] - 120, 260, 100, 0, -1, 1, 0, var3.field_N);
+          var3.drawParagraph(KeyboardSnapshotSupport.field_b, 190, AwardListRequest.field_j[2] - 120, 260, 100, 0, -1, 1, 0, var3.field_N);
         }
     }
 
@@ -230,13 +230,13 @@ final class GameMenuController {
         ResizableModalDialog.field_P.draw((640 - ResizableModalDialog.field_P.field_w) / 2, var2 + MatchingFieldValidator.field_p.field_N * 4);
         MatchingFieldValidator.field_p.drawCentred(SocketConnector.field_h + MenuControl.field_b, 320, 200 + var2, 0, -1);
         AccountRegistrationPanel.field_L.updateFireworkBursts(50, 100, 0, -4575, 380);
-        fb.field_a.updateFireworkBursts(50, 100, 0, -4575, 380);
+        ClientNoticeContent.field_a.updateFireworkBursts(50, 100, 0, -4575, 380);
         GzipDecompressor.field_b.updateFireworkBursts(50, 100, 0, -4575, 380);
         IndexedSpriteState.field_i.updateFireworkBursts(50, 100, 540, -4575, 380);
         CrossfadingMidiPcmStream.field_z.updateFireworkBursts(50, 100, 540, -4575, 380);
         FireworkEmitter.field_e.updateFireworkBursts(50, 100, 540, -4575, 380);
         AccountRegistrationPanel.field_L.drawFireworkBursts(1);
-        fb.field_a.drawFireworkBursts(1);
+        ClientNoticeContent.field_a.drawFireworkBursts(1);
         GzipDecompressor.field_b.drawFireworkBursts(1);
         IndexedSpriteState.field_i.drawFireworkBursts(1);
         CrossfadingMidiPcmStream.field_z.drawFireworkBursts(1);
@@ -269,8 +269,8 @@ final class GameMenuController {
           var5 = stackIn_7_0;
           stackIn_10_0 = (MenuControl.field_b == 0) ? 0 : 1;
           var6 = stackIn_10_0;
-          if (hj.field_a[1] == 0) {
-            stackIn_16_0 = (hj.field_a[0] != 0) ? 1 : 0;
+          if (LevelUnlockState.field_a[1] == 0) {
+            stackIn_16_0 = (LevelUnlockState.field_a[0] != 0) ? 1 : 0;
           } else {
             stackIn_16_0 = 1;
           }
@@ -286,13 +286,13 @@ final class GameMenuController {
         } else {
           var10.drawCentred(nc.field_b, 320, 240, 0, -1);
           AccountRegistrationPanel.field_L.updateFireworkBursts(50, 100, 0, param0 - 7333, 380);
-          fb.field_a.updateFireworkBursts(50, 100, 0, param0 ^ -6937, 380);
+          ClientNoticeContent.field_a.updateFireworkBursts(50, 100, 0, param0 ^ -6937, 380);
           GzipDecompressor.field_b.updateFireworkBursts(50, 100, 0, -4575, 380);
           IndexedSpriteState.field_i.updateFireworkBursts(50, 100, 540, param0 - 7333, 380);
           CrossfadingMidiPcmStream.field_z.updateFireworkBursts(50, 100, 540, -4575, 380);
           FireworkEmitter.field_e.updateFireworkBursts(50, 100, 540, -4575, 380);
           AccountRegistrationPanel.field_L.drawFireworkBursts(1);
-          fb.field_a.drawFireworkBursts(1);
+          ClientNoticeContent.field_a.drawFireworkBursts(1);
           GzipDecompressor.field_b.drawFireworkBursts(1);
           IndexedSpriteState.field_i.drawFireworkBursts(1);
           CrossfadingMidiPcmStream.field_z.drawFireworkBursts(1);
@@ -405,7 +405,7 @@ final class GameMenuController {
           var10 = stackIn_54_0;
           stackIn_56_0 = StripedProgressWidget.field_Q;
           if (var10 != 0) {
-            stackIn_57_1 = vk.field_M;
+            stackIn_57_1 = CheckboxWidget.field_M;
           } else {
             stackIn_57_1 = ProxySocketConnector.field_i;
           }
@@ -445,7 +445,7 @@ final class GameMenuController {
         } else {
           var15.drawParagraph(al.field_d, 165, 200, 310, 100, 0, -1, 1, 0, var15.field_N);
           if (DiskArchiveRequest.isOfflineMode((byte) 90)) {
-            var15.drawParagraph(sc.field_b, 165, 280, 310, 100, 0, -1, 1, 0, var15.field_N);
+            var15.drawParagraph(KeyboardSnapshotSupport.field_b, 165, 280, 310, 100, 0, -1, 1, 0, var15.field_N);
           }
         }
     }
@@ -481,10 +481,10 @@ final class GameMenuController {
           -2 != var4 &&
           1 != var4) {
           if (var4 == 10) {
-            if (MenuSelectionInput.field_l[fleas.field_E] / 3 > tj.field_a) {
+            if (MenuSelectionInput.field_l[fleas.field_E] / 3 > CurrentLevelState.field_a) {
               var3 = ModalDialogHost.field_E;
             } else {
-              if (tj.field_a < MenuSelectionInput.field_l[fleas.field_E] * 2 / 3) {
+              if (CurrentLevelState.field_a < MenuSelectionInput.field_l[fleas.field_E] * 2 / 3) {
                 var3 = LinkTextPainter.field_g;
               } else {
                 var3 = MusicPatchNode.field_s;
@@ -492,10 +492,10 @@ final class GameMenuController {
             }
             var2Lifetime1 = ModalDialog.field_I;
           } else if (8 == var4) {
-            var2Lifetime1 = a.field_f;
+            var2Lifetime1 = LevelSelectionArtwork.field_f;
           } else if (var4 == 3) {
             var2Lifetime1 = QuickChatPhraseDefinition.field_v;
-            var3 = ek.field_c;
+            var3 = ReconnectDialogSupport.field_c;
           } else if (2 == var4) {
             var2Lifetime1 = ViewportSizingController.field_g;
             var3 = RasterStateSnapshot.field_k;
@@ -508,12 +508,12 @@ final class GameMenuController {
               var3 = null;
               var2Lifetime1 = null;
             } else {
-              var2Lifetime1 = lc.field_t;
+              var2Lifetime1 = ArchiveConnectionState.field_t;
               var3 = RasterStateSnapshot.field_k;
             }
           } else {
             var2Lifetime1 = ReflectionCheckRequest.field_j;
-            var3 = ek.field_c;
+            var3 = ReconnectDialogSupport.field_c;
           }
         } else {
           var2Lifetime1 = MusicPatchEnvelope.field_a;
@@ -624,7 +624,7 @@ final class GameMenuController {
         if (ResourceArchive.field_c.field_i) {
           SoftwareRasterizer.drawRectangleOutlineAlpha(ResourceArchive.field_c.field_l, ResourceArchive.field_c.field_D.field_N + ResourceArchive.field_c.field_a, ResourceArchive.field_c.field_n + 1, ResourceArchive.field_c.field_d - ResourceArchive.field_c.field_D.field_N + 1, 32928, 256);
         }
-        stackIn_6_0 = (ResourceArchive.field_c.field_x > hj.field_a[fleas.field_E]) ? 0 : 1;
+        stackIn_6_0 = (ResourceArchive.field_c.field_x > LevelUnlockState.field_a[fleas.field_E]) ? 0 : 1;
         var2 = stackIn_6_0;
         var3 = 0;
         if (fleas.field_E == 0 &&
@@ -701,7 +701,7 @@ final class GameMenuController {
             AccountCreationResultPanel.field_tb[1] != ValidationStatusIcon.field_O[var2]) {
             return var2;
           }
-          var2 = ModalDialog.a((byte) -115, fleas.field_F, ValidationStatusIcon.field_O.length);
+          var2 = ModalDialog.nextBoundedRandomInt((byte) -115, fleas.field_F, ValidationStatusIcon.field_O.length);
         }
     }
 
@@ -735,11 +735,11 @@ final class GameMenuController {
         var10 = this.getMenuOptionHeight(param1, 1205) + 2;
         var11 = SpriteGeometry.field_z;
         if (param2) {
-          var11 = a.field_b;
+          var11 = LevelSelectionArtwork.field_b;
         }
         if (8 <= var7 &&
           var7 <= 10 &&
-          param1 == nb.field_g) {
+          param1 == AccountDialogState.field_g) {
           var11 = DequeWidgetContainer.field_E;
         }
         if (6 == this.field_i) {
@@ -830,19 +830,19 @@ final class GameMenuController {
                 if (16 == var6) {
                   if (!(!this.field_b.isActivationRequested(-38))) {
                     PendingBinarySubmission.switchMenuScreen(7, param0, 69);
-                    var11 = hj.field_a;
-                    hj.field_a[1] = 0;
+                    var11 = LevelUnlockState.field_a;
+                    LevelUnlockState.field_a[1] = 0;
                     fleas.field_L = 0;
                     LevelDefinition.field_b = 0;
                     var11[0] = 0;
-                    a.field_e.clear(1);
+                    LevelSelectionArtwork.field_e.clear(1);
                   }
                 } else {
                   if (var6 == 14) {
                     if (!(!this.field_b.isActivationRequested(109))) {
                       PendingBinarySubmission.switchMenuScreen(4, param0, 99);
                       ImageProducerRasterBuffer.field_m = this.field_i;
-                      AccountRequestState.field_e = ModalDialog.a((byte) -115, fleas.field_F, ValidationStatusIcon.field_O.length);
+                      AccountRequestState.field_e = ModalDialog.nextBoundedRandomInt((byte) -115, fleas.field_F, ValidationStatusIcon.field_O.length);
                     }
                   } else {
                     if (var6 == 3) {
@@ -903,7 +903,7 @@ final class GameMenuController {
                                   IntrusiveNode.exitFullscreenMode(false);
                                 } else {
                                   var6 = param0 ? 1 : 0;
-                                  EditableTextField.a(320, (byte) 78, MatchingFieldValidator.field_p.field_K + MatchingFieldValidator.field_p.field_y, a.field_b, 8, 2, MatchingFieldValidator.field_p, SpriteGeometry.field_z, 240, MatchingFieldValidator.field_p.field_y, var6 != 0, 8);
+                                  EditableTextField.configureNoticeThemeAndDisplay(320, (byte) 78, MatchingFieldValidator.field_p.field_K + MatchingFieldValidator.field_p.field_y, LevelSelectionArtwork.field_b, 8, 2, MatchingFieldValidator.field_p, SpriteGeometry.field_z, 240, MatchingFieldValidator.field_p.field_y, var6 != 0, 8);
                                 }
                                 break regionExit1;
                               }
@@ -911,7 +911,7 @@ final class GameMenuController {
                               switch (var6) {
                                 case 9:
                                   if (this.field_b.isActivationRequested(-28)) {
-                                    nb.field_g = 1;
+                                    AccountDialogState.field_g = 1;
                                     break regionExit1;
                                   }
                                   break;
@@ -964,20 +964,20 @@ final class GameMenuController {
                                     break regionExit1;
                                   }
                                   IndexedSpriteState.field_b = null;
-                                  m.field_b = null;
+                                  NoticeActionState.field_b = null;
                                   MenuControl.field_p = new GameScoreTracker();
-                                  tj.field_a = ResourceArchive.field_c.field_x;
-                                  if (ResourceArchive.field_c.field_x <= hj.field_a[fleas.field_E] &&
+                                  CurrentLevelState.field_a = ResourceArchive.field_c.field_x;
+                                  if (ResourceArchive.field_c.field_x <= LevelUnlockState.field_a[fleas.field_E] &&
                                     ResourceArchive.field_c.isLevelEnabled(ResourceArchive.field_c.field_x, 110)) {
                                     QuickChatPhraseRepository.startSelectedLevel((byte) -39);
-                                    stackIn_187_0 = (tj.field_a == 0);
-                                    tg.field_g = stackIn_187_0;
+                                    stackIn_187_0 = (CurrentLevelState.field_a == 0);
+                                    TrigonometricLookupTables.field_g = stackIn_187_0;
                                     PendingBinarySubmission.switchMenuScreen(-1, param0, 45);
                                     stackIn_190_0 = (MusicPatch.field_q > 0) ? 0 : 7;
                                     ImageProducerRasterBuffer.field_m = stackIn_190_0;
                                     break regionExit1;
                                   }
-                                  if (nb.field_e != ResourceArchive.field_c.field_z[ResourceArchive.field_c.field_x]) {
+                                  if (AccountDialogState.field_e != ResourceArchive.field_c.field_z[ResourceArchive.field_c.field_x]) {
                                     break regionExit1;
                                   }
                                   ImageProducerRasterBuffer.field_m = this.field_i;
@@ -989,16 +989,16 @@ final class GameMenuController {
                                   if (this.field_b.isActivationRequested(-76)) {
                                     if (this.field_i != 9 &&
                                       6 != this.field_i) {
-                                      if (tj.field_a + 1 < AwardListRequest.field_m[fleas.field_E].length && (fleas.field_E != 0 ||
+                                      if (CurrentLevelState.field_a + 1 < AwardListRequest.field_m[fleas.field_E].length && (fleas.field_E != 0 ||
                                         !(MusicPatch.field_q <= 0) ||
-                                        !(tj.field_a + 1 >= 15))) {
+                                        !(CurrentLevelState.field_a + 1 >= 15))) {
                                         PendingBinarySubmission.switchMenuScreen(-1, param0, 101);
                                         break regionExit1;
                                       }
                                       if (!DiskArchiveRequest.isOfflineMode((byte) 109)) {
                                         MenuControl.field_p.queueHighscoreSubmission(-1);
                                       }
-                                      m.field_b = null;
+                                      NoticeActionState.field_b = null;
                                       PendingBinarySubmission.switchMenuScreen(9, param0, -93);
                                     } else {
                                       if (DiskArchiveRequest.isOfflineMode((byte) 64)) {
@@ -1032,13 +1032,13 @@ final class GameMenuController {
                                   break;
                                 case 10:
                                   if (this.field_b.isActivationRequested(107)) {
-                                    nb.field_g = 2;
+                                    AccountDialogState.field_g = 2;
                                     break regionExit1;
                                   }
                                   break;
                                 case 8:
                                   if (this.field_b.isActivationRequested(116)) {
-                                    nb.field_g = 0;
+                                    AccountDialogState.field_g = 0;
                                     break regionExit1;
                                   }
                                   break;
@@ -1055,7 +1055,7 @@ final class GameMenuController {
                                       PendingBinarySubmission.switchMenuScreen(stackIn_124_0, param0, -84);
                                     } else {
                                       MenuControl.field_p.queueHighscoreSubmission(-1);
-                                      m.field_b = null;
+                                      NoticeActionState.field_b = null;
                                       if (fleas.field_L == 0) {
                                         PendingBinarySubmission.switchMenuScreen(2, param0, -70);
                                       } else {
@@ -1206,7 +1206,7 @@ final class GameMenuController {
           MenuControl.field_p.bankLevelScore(false);
           DiskArchiveRequest.field_y = DiskArchiveRequest.field_y + 1;
         }
-        while (SecondaryNodeDeque.b(-97)) {
+        while (SecondaryNodeDeque.pollKeyboardEvent(-97)) {
           if (FireworkParticle.field_a != 13) {
             this.handleMenuKeyEvent((byte) 72);
             if (-1 == this.field_b.field_k) {
@@ -1281,14 +1281,14 @@ final class GameMenuController {
               2 >= this.field_b.field_k) {
               this.field_b.selectOption(3, (byte) -97);
             } else {
-              this.field_b.selectOption(nb.field_g, (byte) -117);
+              this.field_b.selectOption(AccountDialogState.field_g, (byte) -117);
             }
           }
           if (FireworkParticle.field_a == 98) {
             if (this.field_b.field_k != 3) {
               this.field_b.selectOption(3, (byte) -106);
             } else {
-              this.field_b.selectOption(nb.field_g, (byte) -79);
+              this.field_b.selectOption(AccountDialogState.field_g, (byte) -79);
             }
           }
           this.field_b.captureCurrentKey(-13093);
@@ -1364,7 +1364,7 @@ final class GameMenuController {
         var9 = AccountNameCheck.field_d;
         var10 = var9;
         this.drawMenuPreviewSprite(2, SocketArchiveNetworkClient.field_s);
-        var10.drawRightAligned(NanoFrameTimer.a((byte) 85, 1 + SocketArchiveNetworkClient.field_s, RecentAwardUnlock.field_k.length), 530, 110, 1, 16777215);
+        var10.drawRightAligned(NanoFrameTimer.formatPageCount((byte) 85, 1 + SocketArchiveNetworkClient.field_s, RecentAwardUnlock.field_k.length), 530, 110, 1, 16777215);
         AgeValidator.field_s[6][3] = 310;
         MatchingFieldValidator.field_p.drawString(ValidationStatusWidget.field_R[SocketArchiveNetworkClient.field_s], 95, 145, 0, -1);
         for (var3 = 0; var3 < RecentAwardUnlock.field_k[SocketArchiveNetworkClient.field_s].length; var3++) {

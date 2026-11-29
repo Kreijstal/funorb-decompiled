@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fb {
+final class ClientNoticeContent {
     static String[] field_d;
     static FireworkEmitter field_a;
     static int[] field_e;
@@ -23,10 +23,10 @@ final class fb {
         int var1_intLifetime1;
         var2 = fleas.field_A ? 1 : 0;
         try {
-          nb.field_a.processPointerInput(PasswordValidator.field_p, 91, true, AccountServiceResult.field_h);
-          nb.field_a.advanceDialogs(true);
-          while (SecondaryNodeDeque.b(-111)) {
-            nb.field_a.processKeyInput(GrowableIntArray.field_b, (byte) -37, FireworkParticle.field_a);
+          AccountDialogState.field_a.processPointerInput(PasswordValidator.field_p, 91, true, AccountServiceResult.field_h);
+          AccountDialogState.field_a.advanceDialogs(true);
+          while (SecondaryNodeDeque.pollKeyboardEvent(-111)) {
+            AccountDialogState.field_a.processKeyInput(GrowableIntArray.field_b, (byte) -37, FireworkParticle.field_a);
           }
           if (-1 != cl.field_b) {
             var1_int = cl.field_b;

@@ -260,7 +260,7 @@ final class WidgetStyleLayer {
     }
 
     final static void pollAccountInterface(int param0, int param1) {
-        fb.pollAccountInterfaceInput(param0 ^ -92);
+        ClientNoticeContent.pollAccountInterfaceInput(param0 ^ -92);
         if (param0 != 0) {
           field_i = (String) null;
         }

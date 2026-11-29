@@ -53,7 +53,7 @@ final class RankingRequest extends IntrusiveNode {
     final static void updateScoreVerificationCounters(int param0) {
         int fieldTemp$0 = 0;
         PendingControlRequest.field_o = PendingControlRequest.field_o ^ PacketBuffer.field_j;
-        pg.field_d = pg.field_d ^ PacketBuffer.field_j;
+        Cp1252BufferSupport.field_d = Cp1252BufferSupport.field_d ^ PacketBuffer.field_j;
         if (null != pb.field_f.beginForward((byte) 47)) {
           fieldTemp$0 = AchievementUnlockRequest.field_q + 1;
           AchievementUnlockRequest.field_q = AchievementUnlockRequest.field_q + 1;
@@ -93,7 +93,7 @@ final class RankingRequest extends IntrusiveNode {
         fleas.field_L = fleas.field_L | var4;
         LevelDefinition.field_b = LevelDefinition.field_b | var4;
         pb.field_f.addLast(false, new RecentAwardUnlock(param1));
-        a.field_e.addLast(false, new AchievementUnlockRequest(param1, param2, lj.field_h, TerrainBackdropSprites.field_b, ReconnectOverlaySupport.field_d, DefaultTextWidgetRenderer.field_b));
+        LevelSelectionArtwork.field_e.addLast(false, new AchievementUnlockRequest(param1, param2, CorrectedClock.field_h, TerrainBackdropSprites.field_b, ReconnectOverlaySupport.field_d, DefaultTextWidgetRenderer.field_b));
     }
 
     final static void setTextLayoutMetrics(int param0, int param1, int param2, int param3, int param4) {

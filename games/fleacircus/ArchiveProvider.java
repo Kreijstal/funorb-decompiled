@@ -44,7 +44,7 @@ abstract class ArchiveProvider {
               var2_int = param0 - AccountRequestState.field_a.position;
             }
             ChatMessage.field_h.readFully(var2_int, AccountRequestState.field_a.payload, AccountRequestState.field_a.position, false);
-            ug.field_d = lj.correctedCurrentTimeMillis((byte) -128);
+            ug.field_d = CorrectedClock.correctedCurrentTimeMillis((byte) -128);
             AccountRequestState.field_a.position = AccountRequestState.field_a.position + var2_int;
             if (AccountRequestState.field_a.position < param0) {
               return false;
@@ -104,7 +104,7 @@ abstract class ArchiveProvider {
             var9 = param4;
             var10 = param6;
             for (var11 = param1; param2 > var11; var11++) {
-              var12 = mh.field_y[var11];
+              var12 = PasswordTextPainter.field_y[var11];
               if (!param0) {
                 stackIn_24_0 = LoginCredentialType.field_a[var12];
               } else {
@@ -116,10 +116,10 @@ abstract class ArchiveProvider {
                   var10 = var13;
                 }
               } else {
-                mh.field_y[var11] = mh.field_y[var8];
+                PasswordTextPainter.field_y[var11] = PasswordTextPainter.field_y[var8];
                 incrementValue$0 = var8;
                 var8++;
-                mh.field_y[incrementValue$0] = var12;
+                PasswordTextPainter.field_y[incrementValue$0] = var12;
                 if (var9 > var13) {
                   var9 = var13;
                 }
@@ -131,11 +131,11 @@ abstract class ArchiveProvider {
           }
           for (var7_intLifetime1 = param2 - 1; param1 < var7_intLifetime1; var7_intLifetime1--) {
             for (var8Lifetime1 = param1; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
-              var9Lifetime1 = mh.field_y[var8Lifetime1];
-              var10Lifetime1 = mh.field_y[1 + var8Lifetime1];
+              var9Lifetime1 = PasswordTextPainter.field_y[var8Lifetime1];
+              var10Lifetime1 = PasswordTextPainter.field_y[1 + var8Lifetime1];
               if (ob.a(param0, var9Lifetime1, true, var10Lifetime1)) {
-                mh.field_y[var8Lifetime1] = var10Lifetime1;
-                mh.field_y[1 + var8Lifetime1] = var9Lifetime1;
+                PasswordTextPainter.field_y[var8Lifetime1] = var10Lifetime1;
+                PasswordTextPainter.field_y[1 + var8Lifetime1] = var9Lifetime1;
               }
             }
           }

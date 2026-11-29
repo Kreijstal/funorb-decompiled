@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fm {
+final class AsciiTextSupport {
     final static void clearInputHandlerReference(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
@@ -12,7 +12,7 @@ final class fm {
           }
         }
         if (param0 != 0) {
-          fm.clearInputHandlerReference(14);
+          AsciiTextSupport.clearInputHandlerReference(14);
         }
     }
 

@@ -28,8 +28,8 @@ final class ClientShutdownSupport {
         }
         if (param0 != 1) {
           field_c = (Calendar) null;
-          fm.clearInputHandlerReference(0);
-          ContactEntry.e((byte) -82);
+          AsciiTextSupport.clearInputHandlerReference(0);
+          ContactEntry.detachSharedMouseHandler((byte) -82);
           StrongCacheEntry.closeArchiveAndCacheServices((byte) 60);
           if (VolumeSlider.isGameSocketLoggedIn((byte) 127)) {
             OutgoingPacketState.field_b.writeCipheredByte(8, 1);
@@ -40,8 +40,8 @@ final class ClientShutdownSupport {
           BufferedRandomAccessFile.closeGameSocket(-28354);
           return;
         }
-        fm.clearInputHandlerReference(0);
-        ContactEntry.e((byte) -82);
+        AsciiTextSupport.clearInputHandlerReference(0);
+        ContactEntry.detachSharedMouseHandler((byte) -82);
         StrongCacheEntry.closeArchiveAndCacheServices((byte) 60);
         if (!VolumeSlider.isGameSocketLoggedIn((byte) 127)) {
           BufferedRandomAccessFile.closeGameSocket(-28354);

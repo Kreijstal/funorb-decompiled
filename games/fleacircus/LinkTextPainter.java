@@ -61,7 +61,7 @@ final class LinkTextPainter implements ComponentLayout {
               var10 = var10 + (param3.field_j - var8 >> 1);
             }
           }
-          ek.drawClippedDottedRectangle(var8, var9 - 2, 2 + var10, 1, var7 + 4);
+          ReconnectDialogSupport.drawClippedDottedRectangle(var8, var9 - 2, 2 + var10, 1, var7 + 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -143,7 +143,7 @@ final class LinkTextPainter implements ComponentLayout {
           var5 = ArchiveLoadProgress.field_d[var3];
           var6 = new int[var4];
           for (var7 = 0; var4 > var7; var7++) {
-            var6[var7] = MouseInputHandler.field_d[sc.bitwiseAnd((int) var5[var7], 255)];
+            var6[var7] = MouseInputHandler.field_d[KeyboardSnapshotSupport.bitwiseAnd((int) var5[var7], 255)];
           }
           var2[var3] = new RgbSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[var3], b.field_b[var3], NameSuggestionsPanel.field_H[var3], ob.field_a[var3], var6);
         }
@@ -154,7 +154,7 @@ final class LinkTextPainter implements ComponentLayout {
     final static void startMenuTransition(int param0, int param1, boolean param2) {
         ArchiveNetworkClient.field_l = param0;
         FireworkEmitter.field_c = param1;
-        vk.field_L = 1;
+        CheckboxWidget.field_L = 1;
         if (param2) {
           field_g = (RgbSprite) null;
         }

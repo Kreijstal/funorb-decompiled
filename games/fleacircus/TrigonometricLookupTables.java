@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tg {
+final class TrigonometricLookupTables {
     static FullscreenNoticeType field_h;
     static double[] field_b;
     static boolean field_g;
@@ -62,7 +62,7 @@ final class tg {
         field_b = null;
         field_i = null;
         if (!param0) {
-          tg.clearStaticReferences(true);
+          TrigonometricLookupTables.clearStaticReferences(true);
         }
     }
 

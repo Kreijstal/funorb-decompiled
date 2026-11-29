@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pg {
+final class Cp1252BufferSupport {
     static int field_f;
     static int field_e;
     static int field_c;
@@ -18,7 +18,7 @@ final class pg {
         var3 = fleas.field_A ? 1 : 0;
         try {
           if (param0 > -64) {
-            pg.resendPendingBinarySubmissions(-11, 18);
+            Cp1252BufferSupport.resendPendingBinarySubmissions(-11, 18);
           }
           var4 = (PendingBinarySubmission) (GameLoginRequestState.field_d.beginForward((byte) 47));
           while (var4 != null) {

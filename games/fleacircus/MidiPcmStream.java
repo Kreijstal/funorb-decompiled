@@ -309,46 +309,46 @@ final class MidiPcmStream extends PcmStream {
           var5Lifetime1 = (32617 & param1) >> 8;
           var6Lifetime1 = 127 & param1 >> 16;
           if (var5Lifetime1 == 0) {
-            this.field_L[var4Lifetime1] = (var6Lifetime1 << 14) + sc.bitwiseAnd(-2080769, this.field_L[var4Lifetime1]);
+            this.field_L[var4Lifetime1] = (var6Lifetime1 << 14) + KeyboardSnapshotSupport.bitwiseAnd(-2080769, this.field_L[var4Lifetime1]);
           }
           if (var5Lifetime1 == 32) {
-            this.field_L[var4Lifetime1] = sc.bitwiseAnd(-16257, this.field_L[var4Lifetime1]) + (var6Lifetime1 << 7);
+            this.field_L[var4Lifetime1] = KeyboardSnapshotSupport.bitwiseAnd(-16257, this.field_L[var4Lifetime1]) + (var6Lifetime1 << 7);
           }
           if (var5Lifetime1 == 1) {
-            this.field_x[var4Lifetime1] = (var6Lifetime1 << 7) + sc.bitwiseAnd(-16257, this.field_x[var4Lifetime1]);
+            this.field_x[var4Lifetime1] = (var6Lifetime1 << 7) + KeyboardSnapshotSupport.bitwiseAnd(-16257, this.field_x[var4Lifetime1]);
           }
           if (33 == var5Lifetime1) {
-            this.field_x[var4Lifetime1] = sc.bitwiseAnd(-128, this.field_x[var4Lifetime1]) + var6Lifetime1;
+            this.field_x[var4Lifetime1] = KeyboardSnapshotSupport.bitwiseAnd(-128, this.field_x[var4Lifetime1]) + var6Lifetime1;
           }
           if (var5Lifetime1 == 5) {
-            this.field_z[var4Lifetime1] = (var6Lifetime1 << 7) + sc.bitwiseAnd(this.field_z[var4Lifetime1], -16257);
+            this.field_z[var4Lifetime1] = (var6Lifetime1 << 7) + KeyboardSnapshotSupport.bitwiseAnd(this.field_z[var4Lifetime1], -16257);
           }
           if (var5Lifetime1 == 37) {
-            this.field_z[var4Lifetime1] = var6Lifetime1 + sc.bitwiseAnd(-128, this.field_z[var4Lifetime1]);
+            this.field_z[var4Lifetime1] = var6Lifetime1 + KeyboardSnapshotSupport.bitwiseAnd(-128, this.field_z[var4Lifetime1]);
           }
           if (var5Lifetime1 == 7) {
-            this.field_o[var4Lifetime1] = sc.bitwiseAnd(-16257, this.field_o[var4Lifetime1]) + (var6Lifetime1 << 7);
+            this.field_o[var4Lifetime1] = KeyboardSnapshotSupport.bitwiseAnd(-16257, this.field_o[var4Lifetime1]) + (var6Lifetime1 << 7);
           }
           if (39 == var5Lifetime1) {
-            this.field_o[var4Lifetime1] = sc.bitwiseAnd(this.field_o[var4Lifetime1], -128) + var6Lifetime1;
+            this.field_o[var4Lifetime1] = KeyboardSnapshotSupport.bitwiseAnd(this.field_o[var4Lifetime1], -128) + var6Lifetime1;
           }
           if (10 == var5Lifetime1) {
-            this.field_t[var4Lifetime1] = (var6Lifetime1 << 7) + sc.bitwiseAnd(-16257, this.field_t[var4Lifetime1]);
+            this.field_t[var4Lifetime1] = (var6Lifetime1 << 7) + KeyboardSnapshotSupport.bitwiseAnd(-16257, this.field_t[var4Lifetime1]);
           }
           if (42 == var5Lifetime1) {
-            this.field_t[var4Lifetime1] = sc.bitwiseAnd(this.field_t[var4Lifetime1], -128) + var6Lifetime1;
+            this.field_t[var4Lifetime1] = KeyboardSnapshotSupport.bitwiseAnd(this.field_t[var4Lifetime1], -128) + var6Lifetime1;
           }
           if (var5Lifetime1 == 11) {
-            this.field_J[var4Lifetime1] = sc.bitwiseAnd(-16257, this.field_J[var4Lifetime1]) + (var6Lifetime1 << 7);
+            this.field_J[var4Lifetime1] = KeyboardSnapshotSupport.bitwiseAnd(-16257, this.field_J[var4Lifetime1]) + (var6Lifetime1 << 7);
           }
           if (var5Lifetime1 == 43) {
-            this.field_J[var4Lifetime1] = var6Lifetime1 + sc.bitwiseAnd(this.field_J[var4Lifetime1], -128);
+            this.field_J[var4Lifetime1] = var6Lifetime1 + KeyboardSnapshotSupport.bitwiseAnd(this.field_J[var4Lifetime1], -128);
           }
           if (var5Lifetime1 == 64) {
             if (var6Lifetime1 >= 64) {
               this.field_q[var4Lifetime1] = TextLayout.bitwiseOr(this.field_q[var4Lifetime1], 1);
             } else {
-              this.field_q[var4Lifetime1] = sc.bitwiseAnd(this.field_q[var4Lifetime1], -2);
+              this.field_q[var4Lifetime1] = KeyboardSnapshotSupport.bitwiseAnd(this.field_q[var4Lifetime1], -2);
             }
           }
           if (var5Lifetime1 == 65) {
@@ -356,20 +356,20 @@ final class MidiPcmStream extends PcmStream {
               this.field_q[var4Lifetime1] = TextLayout.bitwiseOr(this.field_q[var4Lifetime1], 2);
             } else {
               this.releaseUnmappedVoices(var4Lifetime1, param0 ^ -31961);
-              this.field_q[var4Lifetime1] = sc.bitwiseAnd(this.field_q[var4Lifetime1], -3);
+              this.field_q[var4Lifetime1] = KeyboardSnapshotSupport.bitwiseAnd(this.field_q[var4Lifetime1], -3);
             }
           }
           if (var5Lifetime1 == 99) {
-            this.field_K[var4Lifetime1] = sc.bitwiseAnd(this.field_K[var4Lifetime1], 127) + (var6Lifetime1 << 7);
+            this.field_K[var4Lifetime1] = KeyboardSnapshotSupport.bitwiseAnd(this.field_K[var4Lifetime1], 127) + (var6Lifetime1 << 7);
           }
           if (var5Lifetime1 == 98) {
-            this.field_K[var4Lifetime1] = var6Lifetime1 + sc.bitwiseAnd(16256, this.field_K[var4Lifetime1]);
+            this.field_K[var4Lifetime1] = var6Lifetime1 + KeyboardSnapshotSupport.bitwiseAnd(16256, this.field_K[var4Lifetime1]);
           }
           if (var5Lifetime1 == 101) {
-            this.field_K[var4Lifetime1] = (var6Lifetime1 << 7) + sc.bitwiseAnd(127, this.field_K[var4Lifetime1]) + 16384;
+            this.field_K[var4Lifetime1] = (var6Lifetime1 << 7) + KeyboardSnapshotSupport.bitwiseAnd(127, this.field_K[var4Lifetime1]) + 16384;
           }
           if (var5Lifetime1 == 100) {
-            this.field_K[var4Lifetime1] = sc.bitwiseAnd(this.field_K[var4Lifetime1], 16256) + (16384 + var6Lifetime1);
+            this.field_K[var4Lifetime1] = KeyboardSnapshotSupport.bitwiseAnd(this.field_K[var4Lifetime1], 16256) + (16384 + var6Lifetime1);
           }
           if (var5Lifetime1 == 120) {
             this.removeChannelVoices(var4Lifetime1, (byte) -52);
@@ -383,25 +383,25 @@ final class MidiPcmStream extends PcmStream {
           if (var5Lifetime1 == 6) {
             var7 = this.field_K[var4Lifetime1];
             if (16384 == var7) {
-              this.field_R[var4Lifetime1] = sc.bitwiseAnd(this.field_R[var4Lifetime1], -16257) + (var6Lifetime1 << 7);
+              this.field_R[var4Lifetime1] = KeyboardSnapshotSupport.bitwiseAnd(this.field_R[var4Lifetime1], -16257) + (var6Lifetime1 << 7);
             }
           }
           if (var5Lifetime1 == 38) {
             var7Lifetime1 = this.field_K[var4Lifetime1];
             if (var7Lifetime1 == 16384) {
-              this.field_R[var4Lifetime1] = var6Lifetime1 + sc.bitwiseAnd(this.field_R[var4Lifetime1], -128);
+              this.field_R[var4Lifetime1] = var6Lifetime1 + KeyboardSnapshotSupport.bitwiseAnd(this.field_R[var4Lifetime1], -128);
             }
           }
           if (var5Lifetime1 == 16) {
-            this.field_n[var4Lifetime1] = sc.bitwiseAnd(-16257, this.field_n[var4Lifetime1]) + (var6Lifetime1 << 7);
+            this.field_n[var4Lifetime1] = KeyboardSnapshotSupport.bitwiseAnd(-16257, this.field_n[var4Lifetime1]) + (var6Lifetime1 << 7);
           }
           if (var5Lifetime1 == 48) {
-            this.field_n[var4Lifetime1] = var6Lifetime1 + sc.bitwiseAnd(this.field_n[var4Lifetime1], -128);
+            this.field_n[var4Lifetime1] = var6Lifetime1 + KeyboardSnapshotSupport.bitwiseAnd(this.field_n[var4Lifetime1], -128);
           }
           if (var5Lifetime1 == 81) {
             if (var6Lifetime1 < 64) {
               this.resetChannelVoicePhases(var4Lifetime1, -20403);
-              this.field_q[var4Lifetime1] = sc.bitwiseAnd(this.field_q[var4Lifetime1], -5);
+              this.field_q[var4Lifetime1] = KeyboardSnapshotSupport.bitwiseAnd(this.field_q[var4Lifetime1], -5);
             } else {
               this.field_q[var4Lifetime1] = TextLayout.bitwiseOr(this.field_q[var4Lifetime1], 4);
             }
@@ -417,8 +417,8 @@ final class MidiPcmStream extends PcmStream {
     }
 
     final static void initializeGameTutorialText(boolean param0) {
-        ValidationStatusWidget.field_R = new String[]{LoginRsaModulus.field_a, pb.field_h, IncomingPacketSupport.field_b, mh.field_v, NodeHashTableIterator.field_b, PcmOutputWorker.field_d, GameScoreTracker.field_a};
-        RecentAwardUnlock.field_k = new String[][]{new String[]{ProxyAuthenticationRequiredException.field_a, DisplayMode.field_f, MidiNoteMask.field_j}, new String[]{IntrusiveNodeHashTable.field_f, ModalDialog.substituteIndexedPlaceholders(TriangleMesh.field_o, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(AwardListRequest.field_o, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), BeveledMenuButton.field_v, UiComponent.field_q, ea.field_c, cl.field_c, WhirlpoolHasher.field_d}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(IntHashTable.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(HuffmanDecoder.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(DiskCacheWorker.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ArchiveRequest.field_u, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(TutorialHintText.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(ArchiveNetworkClient.field_i, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(IntrusiveNodeHashTable.field_c, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(MenuSelectionInput.field_i, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(oe.field_b, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ProxyAuthenticationRequiredException.field_h, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(MeshMaterial.field_b, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(PendingGameDataQuery.field_j, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ClientMusicAndChatSupport.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(MouseWheelInput.field_c, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(SocketConnector.field_f, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(StandardContentDialog.field_lb, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ContactEntry.field_ib, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(RichTextLayout.field_l, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(cj.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{ResizableModalDialog.field_V, SocketArchiveNetworkClient.field_t, DropTargetWidgetContainer.field_E}, new String[]{AgeValidator.field_q, RecentAwardUnlock.field_n, IntrusiveDeque.field_g, EmailFormatValidator.field_o}};
+        ValidationStatusWidget.field_R = new String[]{LoginRsaModulus.field_a, pb.field_h, IncomingPacketSupport.field_b, PasswordTextPainter.field_v, NodeHashTableIterator.field_b, PcmOutputWorker.field_d, GameScoreTracker.field_a};
+        RecentAwardUnlock.field_k = new String[][]{new String[]{ProxyAuthenticationRequiredException.field_a, DisplayMode.field_f, MidiNoteMask.field_j}, new String[]{IntrusiveNodeHashTable.field_f, ModalDialog.substituteIndexedPlaceholders(TriangleMesh.field_o, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(AwardListRequest.field_o, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), BeveledMenuButton.field_v, UiComponent.field_q, AppletSettingsSupport.field_c, cl.field_c, WhirlpoolHasher.field_d}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(IntHashTable.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(HuffmanDecoder.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(DiskCacheWorker.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ArchiveRequest.field_u, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(TutorialHintText.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(ArchiveNetworkClient.field_i, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(IntrusiveNodeHashTable.field_c, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(MenuSelectionInput.field_i, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(LevelPreviewSupport.field_b, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ProxyAuthenticationRequiredException.field_h, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(MeshMaterial.field_b, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(PendingGameDataQuery.field_j, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ClientMusicAndChatSupport.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(MouseWheelInput.field_c, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(SocketConnector.field_f, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(StandardContentDialog.field_lb, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ContactEntry.field_ib, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(RichTextLayout.field_l, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(cj.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{ResizableModalDialog.field_V, SocketArchiveNetworkClient.field_t, DropTargetWidgetContainer.field_E}, new String[]{AgeValidator.field_q, RecentAwardUnlock.field_n, IntrusiveDeque.field_g, EmailFormatValidator.field_o}};
         String var21 = ModalDialog.substituteIndexedPlaceholders(ProxySocketConnector.field_o, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true);
         String var1 = var21;
         String var2 = ModalDialog.substituteIndexedPlaceholders(AccountCreationStage.field_g, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true);
@@ -441,7 +441,7 @@ final class MidiPcmStream extends PcmStream {
         String var19 = ModalDialog.substituteIndexedPlaceholders(DelegatingCanvas.field_b, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true);
         String var20 = ModalDialog.substituteIndexedPlaceholders(TriangleMesh.field_H, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true);
         DualLinkNode.field_i = new String[23];
-        qg.field_d = new String[]{"", var21, var2, var3, var3, var4, var20, var2, var5, var5, var10, var4, var6, var6, var7, var8, var9, var11, var12, var13, var14, var15, var16, var17, var18, var19, var16, var6, var7, var9, var8, var11, var6, var20};
+        FleaPositionState.field_d = new String[]{"", var21, var2, var3, var3, var4, var20, var2, var5, var5, var10, var4, var6, var6, var7, var8, var9, var11, var12, var13, var14, var15, var16, var17, var18, var19, var16, var6, var7, var9, var8, var11, var6, var20};
         DualLinkNode.field_i[21] = MarkerSliderPainter.field_e;
         DualLinkNode.field_i[6] = RankingRequest.field_l;
         DualLinkNode.field_i[5] = RankingRequest.field_l;
@@ -456,7 +456,7 @@ final class MidiPcmStream extends PcmStream {
         DualLinkNode.field_i[0] = PcmOutputWorker.field_a;
         DualLinkNode.field_i[14] = IsaacRandom.field_d;
         DualLinkNode.field_i[4] = AccountServiceResult.field_c;
-        DualLinkNode.field_i[7] = a.field_c;
+        DualLinkNode.field_i[7] = LevelSelectionArtwork.field_c;
         DualLinkNode.field_i[20] = RankingRequest.field_o;
         DualLinkNode.field_i[17] = ResourceArchive.field_b;
         DualLinkNode.field_i[18] = InteractiveWidget.field_I;
@@ -945,7 +945,7 @@ final class MidiPcmStream extends PcmStream {
         int var5 = 0;
         var3Lifetime1 = var5;
         while (var5 < 16) {
-          this.field_L[var5] = sc.bitwiseAnd(this.field_I[var5], -128);
+          this.field_L[var5] = KeyboardSnapshotSupport.bitwiseAnd(this.field_I[var5], -128);
           var5++;
         }
     }
@@ -1246,7 +1246,7 @@ final class MidiPcmStream extends PcmStream {
 
     private final void setDefaultProgram(int param0, byte param1, int param2) {
         this.field_I[param0] = param2;
-        this.field_L[param0] = sc.bitwiseAnd(-128, param2);
+        this.field_L[param0] = KeyboardSnapshotSupport.bitwiseAnd(-128, param2);
         this.setProgram(-38, param2, param0);
         if (param1 >= -110) {
           field_v = (String) null;

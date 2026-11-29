@@ -26,7 +26,7 @@ final class BeveledMenuButton extends MenuControl {
         if (param0 >= -120) {
           BeveledMenuButton.initializePunctuationKeyMappings((byte) -29);
         }
-        return m.field_a;
+        return NoticeActionState.field_a;
     }
 
     private final boolean isEnabledPointerPress(int param0) {

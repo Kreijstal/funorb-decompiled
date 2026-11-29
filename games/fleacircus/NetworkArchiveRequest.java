@@ -33,7 +33,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             stackIn_12_0 = !(ug.field_c >= 13);
             LevelDefinition.field_a = DelegatingCanvas.createAccountSuccessResult(stackIn_12_0, (byte) 42);
             var6 = (String[]) null;
-            m.a(-44, (String[]) null);
+            NoticeActionState.a(-44, (String[]) null);
             return;
           }
           if (param1 < 100) {
@@ -45,7 +45,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return;
           }
           var4 = param3;
-          m.a(-100, var4);
+          NoticeActionState.a(-100, var4);
           LevelDefinition.field_a = DelayedInboundPacket.createAccountSuggestionsResult(param3, -21916);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

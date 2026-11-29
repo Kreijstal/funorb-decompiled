@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lj {
+final class CorrectedClock {
     static int field_b;
     static int[] field_j;
     static String field_g;
@@ -17,23 +17,23 @@ final class lj {
         long var1 = 0L;
         long var1Lifetime1;
         if (param0 >= -17) {
-          lj.correctedCurrentTimeMillis((byte) 69);
+          CorrectedClock.correctedCurrentTimeMillis((byte) 69);
           var1 = System.currentTimeMillis();
-          if (var1 < tg.field_k) {
-            LabeledWidgetContainer.field_P = LabeledWidgetContainer.field_P + (tg.field_k - var1);
-            tg.field_k = var1;
+          if (var1 < TrigonometricLookupTables.field_k) {
+            LabeledWidgetContainer.field_P = LabeledWidgetContainer.field_P + (TrigonometricLookupTables.field_k - var1);
+            TrigonometricLookupTables.field_k = var1;
             return var1 + LabeledWidgetContainer.field_P;
           }
-          tg.field_k = var1;
+          TrigonometricLookupTables.field_k = var1;
           return var1 + LabeledWidgetContainer.field_P;
         }
         var1Lifetime1 = System.currentTimeMillis();
-        if (var1Lifetime1 >= tg.field_k) {
-          tg.field_k = var1Lifetime1;
+        if (var1Lifetime1 >= TrigonometricLookupTables.field_k) {
+          TrigonometricLookupTables.field_k = var1Lifetime1;
           return var1Lifetime1 + LabeledWidgetContainer.field_P;
         }
-        LabeledWidgetContainer.field_P = LabeledWidgetContainer.field_P + (tg.field_k - var1Lifetime1);
-        tg.field_k = var1Lifetime1;
+        LabeledWidgetContainer.field_P = LabeledWidgetContainer.field_P + (TrigonometricLookupTables.field_k - var1Lifetime1);
+        TrigonometricLookupTables.field_k = var1Lifetime1;
         return var1Lifetime1 + LabeledWidgetContainer.field_P;
     }
 

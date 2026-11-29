@@ -122,7 +122,7 @@ final class MusicPatch extends IntrusiveNode {
             RichTextLayout.field_g = param1;
             TutorialAndNoticeDrawing.field_e = param3;
             DiskCacheWorker.field_f = param4;
-            a.field_d = param6;
+            LevelSelectionArtwork.field_d = param6;
             ViewportSizingController.field_m = param7;
             InteractiveWidget.field_E = param2;
             Cp1252TextDecoder.field_d = param5;
@@ -422,7 +422,7 @@ final class MusicPatch extends IntrusiveNode {
               }
               var22 = var38.readVarInt(true);
             }
-            this.field_l[var23] = (short)(this.field_l[var23] + sc.bitwiseAnd(32768, -1 + var22 << 14));
+            this.field_l[var23] = (short)(this.field_l[var23] + KeyboardSnapshotSupport.bitwiseAnd(32768, -1 + var22 << 14));
             this.field_i[var23] = var22;
             var20Lifetime2--;
           }
@@ -675,7 +675,7 @@ final class MusicPatch extends IntrusiveNode {
         if (param0 > -6) {
           field_p = (String) null;
         }
-        return qg.field_f;
+        return FleaPositionState.field_f;
     }
 
     static {

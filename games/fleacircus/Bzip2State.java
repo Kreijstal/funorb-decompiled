@@ -38,7 +38,7 @@ final class Bzip2State {
     int field_l;
     int[] field_i;
 
-    public static void a(boolean param0) {
+    public static void clearBzip2StateReferences(boolean param0) {
         field_G = null;
         field_e = null;
         if (!param0) {
@@ -59,18 +59,18 @@ final class Bzip2State {
     }
 
     final static void registerAnimatedLevelTile(int param0, int param1, int param2, int param3, int param4) {
-        GrowableIntArray.field_h[oe.field_a] = param3;
-        ArchiveSourceManager.field_e[oe.field_a] = param0;
-        PcmResampler.field_c[oe.field_a] = param4;
-        ReflectionCheckRequest.field_u[oe.field_a] = param2;
-        FadingTooltip.field_s[oe.field_a] = 0;
-        oe.field_a = oe.field_a + 1;
+        GrowableIntArray.field_h[LevelPreviewSupport.field_a] = param3;
+        ArchiveSourceManager.field_e[LevelPreviewSupport.field_a] = param0;
+        PcmResampler.field_c[LevelPreviewSupport.field_a] = param4;
+        ReflectionCheckRequest.field_u[LevelPreviewSupport.field_a] = param2;
+        FadingTooltip.field_s[LevelPreviewSupport.field_a] = 0;
+        LevelPreviewSupport.field_a = LevelPreviewSupport.field_a + 1;
         if (param1 <= 122) {
           field_G = (String) null;
         }
     }
 
-    final static String a(int param0) {
+    final static String getStartupLoadingMessage(int param0) {
         if (MarkerSliderPainter.field_k < 2) {
           return cl.field_a;
         }

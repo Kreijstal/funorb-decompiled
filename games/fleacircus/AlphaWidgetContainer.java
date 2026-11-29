@@ -42,8 +42,8 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
               var3_int = param2;
             }
             var4 = new byte[var3_int];
-            param0.position = param0.position + qg.field_e.decodeHuffmanBytes(param0.payload, param0.position, 0, var3_int, var4, param1 - 1);
-            var5 = pg.decodeCp1252String(var3_int, 0, var4, param1);
+            param0.position = param0.position + FleaPositionState.field_e.decodeHuffmanBytes(param0.payload, param0.position, 0, var3_int, var4, param1 - 1);
+            var5 = Cp1252BufferSupport.decodeCp1252String(var3_int, 0, var4, param1);
             stackIn_3_0 = var5;
             return stackIn_3_0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -126,25 +126,25 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     }
 
     final static void resetProgressDialogAndOverlay(boolean param0) {
-        if (nb.field_a != null) {
-          nb.field_a.snapAndPruneDialogs(-110);
+        if (AccountDialogState.field_a != null) {
+          AccountDialogState.field_a.snapAndPruneDialogs(-110);
         }
         if (ProxyAuthenticationRequiredException.field_g != null) {
           ProxyAuthenticationRequiredException.field_g.freezeNormalProgressAnimation(100);
           if (!param0) {
             field_H = (ob) null;
-            ValidatedTextField.s(-33);
+            ValidatedTextField.resetTooltipTracking(-33);
             return;
           }
-          ValidatedTextField.s(-33);
+          ValidatedTextField.resetTooltipTracking(-33);
           return;
         }
         if (param0) {
-          ValidatedTextField.s(-33);
+          ValidatedTextField.resetTooltipTracking(-33);
           return;
         }
         field_H = (ob) null;
-        ValidatedTextField.s(-33);
+        ValidatedTextField.resetTooltipTracking(-33);
     }
 
     final static int integerPower(int param0, int param1, int param2) {

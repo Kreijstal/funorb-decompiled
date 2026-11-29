@@ -34,7 +34,7 @@ final class PendingBinarySubmission extends IntrusiveNode {
         if (ValidatedTextField.field_V == param0) {
           return;
         }
-        pg.field_f = -60;
+        Cp1252BufferSupport.field_f = -60;
         ValidatedTextField.field_V = param0;
         DiskCacheWorker.field_g = 0;
         if (ValidatedTextField.field_V == 0) {

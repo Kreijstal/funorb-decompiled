@@ -48,23 +48,23 @@ final class BufferedSocket implements Runnable {
         LevelProgressUpdate var3;
         boolean decompiledFrameRemainder0 = true;
         var2 = fleas.field_A ? 1 : 0;
-        tj.field_a = tj.field_a + 1;
+        CurrentLevelState.field_a = CurrentLevelState.field_a + 1;
         if ((!(MusicPatch.field_q > 0) ||
           DiskArchiveRequest.isOfflineMode((byte) 68)) && (fleas.field_E == 0 &&
-          tj.field_a >= 15)) {
+          CurrentLevelState.field_a >= 15)) {
           PendingBinarySubmission.switchMenuScreen(9, true, 15);
           decompiledFrameRemainder0 = false;
         }
         else {
-          if (AwardListRequest.field_m[fleas.field_E].length <= tj.field_a) {
-            if (hj.field_a[1] == -1 + MenuSelectionInput.field_l[1] &&
-              hj.field_a[0] == -1 + MenuSelectionInput.field_l[0]) {
-              RankingRequest.unlockAward(-25389, 3, 252, tj.field_a);
+          if (AwardListRequest.field_m[fleas.field_E].length <= CurrentLevelState.field_a) {
+            if (LevelUnlockState.field_a[1] == -1 + MenuSelectionInput.field_l[1] &&
+              LevelUnlockState.field_a[0] == -1 + MenuSelectionInput.field_l[0]) {
+              RankingRequest.unlockAward(-25389, 3, 252, CurrentLevelState.field_a);
             }
-            if ((MenuSelectionInput.field_l[1] - 1 == hj.field_a[1] ||
-              hj.field_a[0] == -1 + MenuSelectionInput.field_l[0]) &&
-              tg.field_g) {
-              RankingRequest.unlockAward(-25389, 15, 240, tj.field_a);
+            if ((MenuSelectionInput.field_l[1] - 1 == LevelUnlockState.field_a[1] ||
+              LevelUnlockState.field_a[0] == -1 + MenuSelectionInput.field_l[0]) &&
+              TrigonometricLookupTables.field_g) {
+              RankingRequest.unlockAward(-25389, 15, 240, CurrentLevelState.field_a);
             }
             PendingBinarySubmission.switchMenuScreen(9, true, 37);
           } else {
@@ -74,16 +74,16 @@ final class BufferedSocket implements Runnable {
               MenuControl.field_p.bankLevelScore(false);
               ProxyAuthenticationRequiredException.field_b = 0;
             }
-            if (tj.field_a == 12 &&
+            if (CurrentLevelState.field_a == 12 &&
               fleas.field_E == 0 &&
               !EditableTextField.field_U) {
-              RankingRequest.unlockAward(-25389, 10, 245, tj.field_a);
+              RankingRequest.unlockAward(-25389, 10, 245, CurrentLevelState.field_a);
             }
-            if (tj.field_a >= AwardListRequest.field_m[fleas.field_E].length) {
+            if (CurrentLevelState.field_a >= AwardListRequest.field_m[fleas.field_E].length) {
               PendingBinarySubmission.switchMenuScreen(9, true, 41);
             } else {
-              hj.field_a[fleas.field_E] = Math.max(tj.field_a, hj.field_a[fleas.field_E]);
-              var3 = new LevelProgressUpdate(fleas.field_E, -1 + hj.field_a[fleas.field_E], 0, 0, 0, 0);
+              LevelUnlockState.field_a[fleas.field_E] = Math.max(CurrentLevelState.field_a, LevelUnlockState.field_a[fleas.field_E]);
+              var3 = new LevelProgressUpdate(fleas.field_E, -1 + LevelUnlockState.field_a[fleas.field_E], 0, 0, 0, 0);
               if (!DiskArchiveRequest.isOfflineMode((byte) 38)) {
                 MouseInputHandler.queueLevelProgressUpdate(var3, 79, 5);
                 QuickChatPhraseRepository.startSelectedLevel((byte) -39);

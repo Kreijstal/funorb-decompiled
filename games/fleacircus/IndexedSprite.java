@@ -221,7 +221,7 @@ final class IndexedSprite extends IndexedSpriteState {
         IndexedSprite.blitIndexedAlpha(SoftwareRasterizer.field_a, this.field_k, this.field_l, var5, var4, var7, var6, var8, var9, param2);
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void drawScaled(int param0, int param1, int param2, int param3) {
         int var13 = 0;
         int var15 = 0;
         int var5 = this.field_c;

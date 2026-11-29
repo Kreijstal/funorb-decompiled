@@ -36,7 +36,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             return;
           }
           if (param1.success) {
-            var4 = lc.field_q;
+            var4 = ArchiveConnectionState.field_q;
           } else {
             if (param1.suggestions == null) {
               var4 = param1.message;
@@ -64,7 +64,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(TextHotspotBounds.field_k, param0 - 23551, -1);
               } else {
                 var5.addActionButton(DelegatingCanvas.field_c, -23493, 11);
-                var5.addActionButton(vk.field_K, -23493, 17);
+                var5.addActionButton(CheckboxWidget.field_K, -23493, 17);
               }
             } else {
               var5.addListenerButton((WidgetEventListener) (this), true, DialControlPainter.field_k);

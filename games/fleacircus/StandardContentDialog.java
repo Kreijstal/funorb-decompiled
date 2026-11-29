@@ -9,7 +9,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
     static MouseWheelInput field_pb;
     static LoginCredentialType field_nb;
 
-    public static void e(boolean param0) {
+    public static void clearDialogAndMouseReferences(boolean param0) {
         field_lb = null;
         field_ob = null;
         field_mb = null;

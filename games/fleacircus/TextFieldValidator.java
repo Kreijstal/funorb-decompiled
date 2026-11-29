@@ -29,7 +29,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    public static void d(int param0) {
+    public static void clearDisplayModeReferences(int param0) {
         field_k = null;
         field_j = null;
         if (param0 != 0) {

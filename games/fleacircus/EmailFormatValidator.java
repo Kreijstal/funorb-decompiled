@@ -52,7 +52,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         field_o = null;
     }
 
-    final static void a(int param0, int param1, NineSliceFrame param2, boolean param3) {
+    final static void configureNoticeFrameStyle(int param0, int param1, NineSliceFrame param2, boolean param3) {
         try {
           AccountServiceResult.field_d = param2;
           InteractiveWidget.field_C = param0;
@@ -100,7 +100,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static void e(int param0) {
+    final static void serviceAudioAndPruneEffects(int param0) {
         SoundEffectPlayback var1 = null;
         int var2 = 0;
         boolean stackIn_21_0 = false;
@@ -110,7 +110,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         var2 = fleas.field_A ? 1 : 0;
         try {
           ModalDialog.field_J.serviceOutput();
-          tg.field_i.serviceOutput();
+          TrigonometricLookupTables.field_i.serviceOutput();
           DebouncedFieldValidator.field_g = DebouncedFieldValidator.field_g - 1;
           if (param0 != -20846) {
             EmailFormatValidator.clearStaticReferences((byte) -57);

@@ -66,7 +66,7 @@ class EditableTextField extends InteractiveWidget {
             if (this.field_M != this.field_K) {
               var8.paintSelection((UiComponent) (this), this.field_M, param0, this.field_K, -30298, param1);
             }
-            var6 = lj.correctedCurrentTimeMillis((byte) -27);
+            var6 = CorrectedClock.correctedCurrentTimeMillis((byte) -27);
             if ((var6 - this.field_Q) % 1000L < 500L) {
               var8.paintCaret(param0, 0, (UiComponent) (this), this.field_M, param1);
             }
@@ -142,7 +142,7 @@ class EditableTextField extends InteractiveWidget {
               stackIn_5_1 = var8_int;
             }
             this.moveCaret(stackIn_5_1, -57);
-            var8_long = lj.correctedCurrentTimeMillis((byte) -93);
+            var8_long = CorrectedClock.correctedCurrentTimeMillis((byte) -93);
             stackIn_8_1 = !(var8_long - this.field_L >= 250L);
             this.field_R = stackIn_8_1;
             if (this.field_R) {
@@ -205,7 +205,7 @@ class EditableTextField extends InteractiveWidget {
           this.field_O = param2;
           this.setText(true, (byte) -78, param0);
           this.field_T = true;
-          this.field_Q = lj.correctedCurrentTimeMillis((byte) -19);
+          this.field_Q = CorrectedClock.correctedCurrentTimeMillis((byte) -19);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "c.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -370,9 +370,9 @@ class EditableTextField extends InteractiveWidget {
         return this.field_i.substring(var2, var3);
     }
 
-    final static void a(int param0, byte param1, int param2, RgbSprite[] param3, int param4, int param5, BitmapFont param6, RgbSprite[] param7, int param8, int param9, boolean param10, int param11) {
+    final static void configureNoticeThemeAndDisplay(int param0, byte param1, int param2, RgbSprite[] param3, int param4, int param5, BitmapFont param6, RgbSprite[] param7, int param8, int param9, boolean param10, int param11) {
         try {
-          MarkerSliderPainter.a(param0, param9, param6, param3, param7, param2, 0, param8, param4, param2, param9, param5, param11, param10, param6);
+          MarkerSliderPainter.applyNoticeThemeAndEnterFullscreen(param0, param9, param6, param3, param7, param2, 0, param8, param4, param2, param9, param5, param11, param10, param6);
           if (param1 <= 66) {
             field_P = 53L;
           }
@@ -408,7 +408,7 @@ class EditableTextField extends InteractiveWidget {
                 this.field_M = var6;
               }
             }
-            this.field_Q = lj.correctedCurrentTimeMillis((byte) -81);
+            this.field_Q = CorrectedClock.correctedCurrentTimeMillis((byte) -81);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -435,7 +435,7 @@ class EditableTextField extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          this.field_Q = lj.correctedCurrentTimeMillis((byte) -37);
+          this.field_Q = CorrectedClock.correctedCurrentTimeMillis((byte) -37);
           if (param0 != -2) {
             return true;
           }

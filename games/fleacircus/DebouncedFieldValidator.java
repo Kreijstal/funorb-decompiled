@@ -18,16 +18,16 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (this.hasMissingInput(true)) {
             return uk.field_b;
           }
-          if (!((350L + this.field_c) <= lj.correctedCurrentTimeMillis((byte) -31))) {
-            return ea.field_b;
+          if (!((350L + this.field_c) <= CorrectedClock.correctedCurrentTimeMillis((byte) -31))) {
+            return AppletSettingsSupport.field_b;
           }
           return this.evaluateValidationStatus((byte) -8);
         }
         if (this.hasMissingInput(true)) {
           return uk.field_b;
         }
-        if (!((350L + this.field_c) <= lj.correctedCurrentTimeMillis((byte) -31))) {
-          return ea.field_b;
+        if (!((350L + this.field_c) <= CorrectedClock.correctedCurrentTimeMillis((byte) -31))) {
+          return AppletSettingsSupport.field_b;
         }
         return this.evaluateValidationStatus((byte) -8);
     }
@@ -51,14 +51,14 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           return null;
         }
         int var2 = 93 % ((param0 - 54) / 33);
-        if (this.field_c + 350L <= lj.correctedCurrentTimeMillis((byte) -23)) {
+        if (this.field_c + 350L <= CorrectedClock.correctedCurrentTimeMillis((byte) -23)) {
           return this.evaluateValidationMessage((byte) 95);
         }
         return null;
     }
 
     public final void recordInputChange(int param0) {
-        this.field_c = lj.correctedCurrentTimeMillis((byte) -116);
+        this.field_c = CorrectedClock.correctedCurrentTimeMillis((byte) -116);
         if (param0 != -1283) {
           field_f = 78;
         }

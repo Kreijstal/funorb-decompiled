@@ -251,7 +251,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
         }
         if (this.field_k &&
-          this.field_w <= lj.correctedCurrentTimeMillis((byte) -56)) {
+          this.field_w <= CorrectedClock.correctedCurrentTimeMillis((byte) -56)) {
           var2 = (ArchiveRequest) (this.field_n.first(true));
           while (var2 != null) {
             if (!var2.field_q) {
@@ -266,7 +266,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
             var2 = (ArchiveRequest) (this.field_n.next((byte) 97));
           }
-          this.field_w = 1000L + lj.correctedCurrentTimeMillis((byte) -28);
+          this.field_w = 1000L + CorrectedClock.correctedCurrentTimeMillis((byte) -28);
         }
     }
 

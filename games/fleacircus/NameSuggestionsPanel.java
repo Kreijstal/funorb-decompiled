@@ -81,32 +81,32 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             return 1;
           }
           try {
-            if (lc.field_r == 0) {
-              FireworkBurst.field_a = mh.field_x.requestDirectSocket(HighscorePlayerEntry.field_g, (byte) 32, QuickChatParameterType.field_g);
-              lc.field_r = lc.field_r + 1;
+            if (ArchiveConnectionState.field_r == 0) {
+              FireworkBurst.field_a = PasswordTextPainter.field_x.requestDirectSocket(HighscorePlayerEntry.field_g, (byte) 32, QuickChatParameterType.field_g);
+              ArchiveConnectionState.field_r = ArchiveConnectionState.field_r + 1;
             }
-            if (lc.field_r == 1) {
+            if (ArchiveConnectionState.field_r == 1) {
               if (2 == FireworkBurst.field_a.status) {
                 stackIn_14_0 = NetworkGameClient.recordArchiveConnectionFailure(-1, 5);
                 return stackIn_14_0;
               }
               if (FireworkBurst.field_a.status == 1) {
-                lc.field_r = lc.field_r + 1;
+                ArchiveConnectionState.field_r = ArchiveConnectionState.field_r + 1;
               }
             }
-            if (lc.field_r == 2) {
-              ResizableModalDialog.field_M = new BufferedSocket((java.net.Socket) (FireworkBurst.field_a.result), mh.field_x);
+            if (ArchiveConnectionState.field_r == 2) {
+              ResizableModalDialog.field_M = new BufferedSocket((java.net.Socket) (FireworkBurst.field_a.result), PasswordTextPainter.field_x);
               var2 = new PacketBuffer(13);
               ob.a(FrameTimer.field_d, ArchiveLoadProgress.field_b, (byte) -19, b.field_a, var2);
               var2.writeByte(-11, 15);
-              var2.writeInt(tj.field_c, (byte) -28);
+              var2.writeInt(CurrentLevelState.field_c, (byte) -28);
               ResizableModalDialog.field_M.enqueueWrite((byte) -92, 13, 0, var2.payload);
-              lc.field_r = lc.field_r + 1;
-              AccountServiceResult.field_e = 30000L + lj.correctedCurrentTimeMillis((byte) -80);
+              ArchiveConnectionState.field_r = ArchiveConnectionState.field_r + 1;
+              AccountServiceResult.field_e = 30000L + CorrectedClock.correctedCurrentTimeMillis((byte) -80);
             }
-            if (3 == lc.field_r) {
+            if (3 == ArchiveConnectionState.field_r) {
               if (0 >= ResizableModalDialog.field_M.availableBytes(-110)) {
-                if (lj.correctedCurrentTimeMillis((byte) -25) > AccountServiceResult.field_e) {
+                if (CorrectedClock.correctedCurrentTimeMillis((byte) -25) > AccountServiceResult.field_e) {
                   stackIn_29_0 = NetworkGameClient.recordArchiveConnectionFailure(-2, 5);
                   return stackIn_29_0;
                 }
@@ -116,18 +116,18 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                   stackIn_24_0 = NetworkGameClient.recordArchiveConnectionFailure(var1_int, 5);
                   return stackIn_24_0;
                 }
-                lc.field_r = lc.field_r + 1;
+                ArchiveConnectionState.field_r = ArchiveConnectionState.field_r + 1;
               }
             }
             if (param0 <= 94) {
               stackIn_32_0 = -52;
               return stackIn_32_0;
             }
-            if (lc.field_r != 4) {
+            if (ArchiveConnectionState.field_r != 4) {
               return -1;
             }
             BufferedSocket.field_k.attachSocket(ResizableModalDialog.field_M, RadialSelectorWidget.field_S, (byte) 105);
-            lc.field_r = 0;
+            ArchiveConnectionState.field_r = 0;
             ResizableModalDialog.field_M = null;
             FireworkBurst.field_a = null;
             stackIn_36_0 = 0;
@@ -211,7 +211,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
         BitmapFont var5 = ug.field_e;
         if (this.field_K != null) {
-          var5.drawParagraph(lc.field_s, param1 + this.field_y, this.field_z + param0, this.field_u, 20, 16777215, -1, 0, 0, var5.field_H + var5.field_K);
+          var5.drawParagraph(ArchiveConnectionState.field_s, param1 + this.field_y, this.field_z + param0, this.field_u, 20, 16777215, -1, 0, 0, var5.field_H + var5.field_K);
         }
     }
 
@@ -246,7 +246,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               this.field_M[var5].setBounds(0, 80, 20 + var5 * 16, 15, 80);
               this.addChild((UiComponent) (this.field_M[var5]), (byte) -89);
             }
-            this.field_M[var3_int] = new InteractiveWidget(ue.field_b, (WidgetEventListener) (this));
+            this.field_M[var3_int] = new InteractiveWidget(GouraudSpanRenderer.field_b, (WidgetEventListener) (this));
             var5Lifetime1 = -104 / ((param1 - 15) / 54);
             this.field_M[var3_int].field_p = (ComponentLayout) ((Object) var4);
             this.field_M[var3_int].setBounds(0, 100, (var3_int + 1) * 16 + 20, 15, 80);

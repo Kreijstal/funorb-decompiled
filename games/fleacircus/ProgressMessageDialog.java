@@ -20,7 +20,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_G = false;
         if (this.field_pb) {
-          ek.showReconnectLoginDialog((byte) -6);
+          ReconnectDialogSupport.showReconnectLoginDialog((byte) -6);
         } else {
           if (this.field_mb) {
             cj.a(param0 + 22645);
@@ -64,7 +64,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             }
           } else {
             var7.addActionButton(DelegatingCanvas.field_c, -23493, 11);
-            var7.addActionButton(vk.field_K, -23493, 17);
+            var7.addActionButton(CheckboxWidget.field_K, -23493, 17);
           }
           if (param1 != 3) {
             if (4 == param1) {
@@ -314,7 +314,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException var6 = null;
         try {
           if (!this.field_nb) {
-            qg.openAppletRelativeUrl("tochangedisplayname.ws", BoundedRandomAccessFile.getApplet((byte) -72), 0);
+            FleaPositionState.openAppletRelativeUrl("tochangedisplayname.ws", BoundedRandomAccessFile.getApplet((byte) -72), 0);
           } else {
             CachedArchiveSource.a((byte) -105, 3);
             this.closeDialog(-22645);

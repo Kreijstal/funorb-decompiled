@@ -19,7 +19,7 @@ class DefaultTextWidgetRenderer implements ComponentLayout, TextWidgetRenderer {
     static int field_b;
     static int field_e;
 
-    final static String a(CharSequence param0, boolean param1, int param2) {
+    final static String getDisplayNameValidationError(CharSequence param0, boolean param1, int param2) {
         int var4 = 0;
         String var3 = null;
         int var5 = 0;

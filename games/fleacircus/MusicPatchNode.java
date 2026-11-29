@@ -44,7 +44,7 @@ final class MusicPatchNode extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6) {
+    final static void defineMenuPageLayout(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6) {
         try {
           AwardListRequest.field_p[param5] = param2;
           AwardListRequest.field_t[param5] = param1;

@@ -174,16 +174,16 @@ final class AwardListRequest extends IntrusiveNode {
         field_r = new int[11];
         field_q = new int[4];
         field_p = new int[11][];
-        MusicPatchNode.a(34, 155, new int[]{0, 21, 3, 12, 13, 4, 2, 14, 11}, 485, -124, 0, 135);
-        MusicPatchNode.a(34, 155, new int[]{1, 19, 12, 13, 3, 7}, 485, -121, 1, 135);
-        MusicPatchNode.a(34, 140, new int[]{15, 5}, 500, -123, 2, 383);
-        MusicPatchNode.a(34, 85, new int[]{17, 6, 18}, 600, -128, 3, 415);
-        MusicPatchNode.a(34, 140, new int[]{15, 5}, 500, -119, 4, 383);
-        MusicPatchNode.a(34, 165, new int[]{2, 5}, 475, -118, 5, 383);
-        MusicPatchNode.a(70, 165, new int[]{15, 16}, 475, -118, 6, 295);
-        MusicPatchNode.a(32, 50, new int[]{}, 288, -119, 7, 400);
-        MusicPatchNode.a(34, 140, new int[]{20, 15, 5}, 500, -117, 8, 376);
-        MusicPatchNode.a(34, 165, new int[]{22}, 475, -118, 9, 400);
-        MusicPatchNode.a(34, 190, new int[]{22}, 450, -126, 10, 400);
+        MusicPatchNode.defineMenuPageLayout(34, 155, new int[]{0, 21, 3, 12, 13, 4, 2, 14, 11}, 485, -124, 0, 135);
+        MusicPatchNode.defineMenuPageLayout(34, 155, new int[]{1, 19, 12, 13, 3, 7}, 485, -121, 1, 135);
+        MusicPatchNode.defineMenuPageLayout(34, 140, new int[]{15, 5}, 500, -123, 2, 383);
+        MusicPatchNode.defineMenuPageLayout(34, 85, new int[]{17, 6, 18}, 600, -128, 3, 415);
+        MusicPatchNode.defineMenuPageLayout(34, 140, new int[]{15, 5}, 500, -119, 4, 383);
+        MusicPatchNode.defineMenuPageLayout(34, 165, new int[]{2, 5}, 475, -118, 5, 383);
+        MusicPatchNode.defineMenuPageLayout(70, 165, new int[]{15, 16}, 475, -118, 6, 295);
+        MusicPatchNode.defineMenuPageLayout(32, 50, new int[]{}, 288, -119, 7, 400);
+        MusicPatchNode.defineMenuPageLayout(34, 140, new int[]{20, 15, 5}, 500, -117, 8, 376);
+        MusicPatchNode.defineMenuPageLayout(34, 165, new int[]{22}, 475, -118, 9, 400);
+        MusicPatchNode.defineMenuPageLayout(34, 190, new int[]{22}, 450, -126, 10, 400);
     }
 }

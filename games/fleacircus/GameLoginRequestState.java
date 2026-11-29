@@ -22,7 +22,7 @@ final class GameLoginRequestState {
 
     final static void resumeLevelAfterPrompt(int param0) {
         QuickChatPhraseRepository.startSelectedLevel((byte) -39);
-        tg.field_g = false;
+        TrigonometricLookupTables.field_g = false;
         if (param0 != -25319) {
           GameLoginRequestState.resumeLevelAfterPrompt(-108);
         }

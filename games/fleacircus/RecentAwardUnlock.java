@@ -107,7 +107,7 @@ final class RecentAwardUnlock extends IntrusiveNode {
     }
 
     final static void drawDialogLayers(int param0, boolean param1) {
-        nb.field_a.drawAllLayers(param0 ^ 0, param0, 0);
+        AccountDialogState.field_a.drawAllLayers(param0 ^ 0, param0, 0);
     }
 
     final static AwtRasterBuffer createComponentRasterBuffer(java.awt.Component param0, int param1, int param2, int param3) {

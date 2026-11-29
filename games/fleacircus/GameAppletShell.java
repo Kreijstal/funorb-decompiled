@@ -221,7 +221,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     public final void windowOpened(java.awt.event.WindowEvent param0) {
     }
 
-    public static void c(boolean param0) {
+    public static void clearAppletLoadingReferences(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -299,7 +299,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           LoginBufferState.field_g = true;
           RichTextLayout.field_e = true;
           ContextualRuntimeException.field_h = false;
-          CachedArchiveSource.field_z = lj.correctedCurrentTimeMillis((byte) -127);
+          CachedArchiveSource.field_z = CorrectedClock.correctedCurrentTimeMillis((byte) -127);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -416,7 +416,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           RecentAwardUnlock.field_r = param2;
           ArchiveIndex.field_a = param1;
           if (param0 != -25343) {
-            GameAppletShell.c(true);
+            GameAppletShell.clearAppletLoadingReferences(true);
           }
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "cd.CA(" + param0 + ',' + param1 + ',' + param2 + ')');
@@ -487,7 +487,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (param0 != -11) {
             field_g = (String) null;
           }
-          var2_long = lj.correctedCurrentTimeMillis((byte) -113);
+          var2_long = CorrectedClock.correctedCurrentTimeMillis((byte) -113);
           var4 = HighscoreSubmission.field_q[DropTargetWidgetContainer.field_K];
           HighscoreSubmission.field_q[DropTargetWidgetContainer.field_K] = var2_long;
           if (0L != var4 &&
@@ -657,7 +657,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   if (stackIn_80_0 < stackIn_80_1) {
                     break;
                   }
-                  tj.field_d = true;
+                  CurrentLevelState.field_d = true;
                   break;
                 }
               }
@@ -675,15 +675,15 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                ea.recordMaximumHeapMegabytes(8216);
+                AppletSettingsSupport.recordMaximumHeapMegabytes(8216);
                 this.recreateGameCanvas(116);
                 ArchiveProvider.field_b = RecentAwardUnlock.createComponentRasterBuffer((java.awt.Component) ((Object) AppletCanvasState.field_e), ki.field_a, ContactEntry.field_nb, 1024);
                 this.initializeClient((byte) -14);
-                SpriteSheetDecoder.field_b = SecondaryNodeDeque.c(0);
+                SpriteSheetDecoder.field_b = SecondaryNodeDeque.createFrameClock(0);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != ReconnectOverlaySupport.field_a) {
-                    stackIn_101_0 = compareLongs(ReconnectOverlaySupport.field_a, lj.correctedCurrentTimeMillis((byte) -93));
+                    stackIn_101_0 = compareLongs(ReconnectOverlaySupport.field_a, CorrectedClock.correctedCurrentTimeMillis((byte) -93));
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_101_0 <= 0)) {
@@ -820,8 +820,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (GameAppletSupport.field_c == this &&
             !NanoFrameTimer.field_l) {
             RichTextLayout.field_e = true;
-            if (tj.field_d &&
-              1000L < lj.correctedCurrentTimeMillis((byte) -109) - CachedArchiveSource.field_z) {
+            if (CurrentLevelState.field_d &&
+              1000L < CorrectedClock.correctedCurrentTimeMillis((byte) -109) - CachedArchiveSource.field_z) {
               var2 = param0.getClipBounds();
               if (null != var2) {
                 if (NanoFrameTimer.field_m > var2.width) {
@@ -863,7 +863,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         Throwable decompiledCaughtException = null;
         Object var6 = null;
         try {
-          var2_long = lj.correctedCurrentTimeMillis((byte) -88);
+          var2_long = CorrectedClock.correctedCurrentTimeMillis((byte) -88);
           if (param0) {
             this.windowActivated((java.awt.event.WindowEvent) null);
           }
@@ -892,7 +892,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (GameAppletSupport.field_c == this &&
             !NanoFrameTimer.field_l) {
-            ReconnectOverlaySupport.field_a = lj.correctedCurrentTimeMillis((byte) -20);
+            ReconnectOverlaySupport.field_a = CorrectedClock.correctedCurrentTimeMillis((byte) -20);
             PendingControlRequest.sleepMillis(5000L, -112);
             ReflectionCheckRequest.field_i = null;
             this.shutdownApplet(false, (byte) 122);
@@ -960,7 +960,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         this.field_i = false;
     }
 
-    final static void a(String param0, BitmapFont param1, TextLineMetrics param2, int param3, int param4) {
+    final static void computeRichTextCharacterPositions(String param0, BitmapFont param1, TextLineMetrics param2, int param3, int param4) {
         int stackIn_24_0 = 0;
         int stackIn_24_1 = 0;
         RuntimeException stackIn_31_0 = null;
@@ -1047,7 +1047,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           return;
         }
         try {
-          ReconnectOverlaySupport.field_a = lj.correctedCurrentTimeMillis((byte) -35) + 4000L;
+          ReconnectOverlaySupport.field_a = CorrectedClock.correctedCurrentTimeMillis((byte) -35) + 4000L;
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "cd.stop()");
         }

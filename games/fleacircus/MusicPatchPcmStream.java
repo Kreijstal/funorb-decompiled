@@ -53,10 +53,10 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearDeclaredStaticReferences(byte param0) {
         if (param0 != 112) {
           String var2 = (String) null;
-          MusicPatchPcmStream.a((String) null, -95, (String) null);
+          MusicPatchPcmStream.containsNameOrReverseWithoutUnderscores((String) null, -95, (String) null);
           field_m = null;
           return;
         }
@@ -245,7 +245,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean containsNameOrReverseWithoutUnderscores(String param0, int param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -258,7 +258,7 @@ final class MusicPatchPcmStream extends PcmStream {
         try {
           param0 = LoginCredentialType.replaceCharacter('_', param0, param1 + 2, "");
           if (param1 != -1) {
-            MusicPatchPcmStream.a((byte) -13);
+            MusicPatchPcmStream.clearDeclaredStaticReferences((byte) -13);
           }
           var3 = SpriteToggleButton.reverseString(param0, 5);
           stackIn_7_0 = (param2.indexOf(param0) != -1) || (param2.indexOf(var3) != -1);

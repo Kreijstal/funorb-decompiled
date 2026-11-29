@@ -129,7 +129,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           try {
             try {
               var3 = (String) (JavaScriptBridge.callWithoutArguments("getcookies", param2, -250));
-              var4 = m.a(';', 121, var3);
+              var4 = NoticeActionState.splitOnCharacter(';', 121, var3);
               if (param0 != -5174) {
                 ConfirmedEmailAvailabilityValidator.clearStaticReferences((byte) 90);
               }

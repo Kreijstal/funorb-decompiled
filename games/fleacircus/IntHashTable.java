@@ -15,10 +15,10 @@ final class IntHashTable {
           return;
         }
         try {
-          nb.field_a.closeAllDialogs(param3 ^ 22250);
+          AccountDialogState.field_a.closeAllDialogs(param3 ^ 22250);
           ClientMusicAndChatSupport.field_b = new LoginPanel(OutlinedTextPainter.field_s, (String) null, MouseWheelInput.field_d, param1, param0);
-          AccountCreationStage.field_a = new StandardContentDialog(nb.field_a, ClientMusicAndChatSupport.field_b);
-          nb.field_a.showDialog(AccountCreationStage.field_a, (byte) -35);
+          AccountCreationStage.field_a = new StandardContentDialog(AccountDialogState.field_a, ClientMusicAndChatSupport.field_b);
+          AccountDialogState.field_a.showDialog(AccountCreationStage.field_a, (byte) -35);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "fl.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

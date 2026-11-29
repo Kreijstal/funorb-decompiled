@@ -217,7 +217,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         return (UiComponent) (this);
     }
 
-    final static int a(byte param0, Random param1, int param2) {
+    final static int nextBoundedRandomInt(byte param0, Random param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

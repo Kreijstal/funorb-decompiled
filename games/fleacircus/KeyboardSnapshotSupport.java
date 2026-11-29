@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sc {
+final class KeyboardSnapshotSupport {
     static boolean field_a;
     static String field_c;
     static String field_b;

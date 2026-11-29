@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ek {
+final class ReconnectDialogSupport {
     static QuickChatParameterType field_a;
     static RgbSprite field_c;
     static int[] field_d;
@@ -145,9 +145,9 @@ final class ek {
           FadingTooltip.field_x.closeDialog(param0 ^ 22641);
           var1 = PacketBuffer.getBestAvailableLoginIdentifier(true);
           ClientMusicAndChatSupport.field_b = new LoginPanel(var1, (String) null, true, false, false);
-          nb.field_a.showDialog(AccountCreationStage.field_a, (byte) -35);
+          AccountDialogState.field_a.showDialog(AccountCreationStage.field_a, (byte) -35);
           if (param0 != -6) {
-            ek.showReconnectLoginDialog((byte) 6);
+            ReconnectDialogSupport.showReconnectLoginDialog((byte) 6);
             AccountCreationStage.field_a.replaceContent(ClientMusicAndChatSupport.field_b, 26034);
             AccountCreationStage.field_a.finishResize(param0 ^ 5);
             return;
@@ -158,13 +158,13 @@ final class ek {
         }
         var1Lifetime1 = PacketBuffer.getBestAvailableLoginIdentifier(true);
         ClientMusicAndChatSupport.field_b = new LoginPanel(var1Lifetime1, (String) null, true, false, false);
-        nb.field_a.showDialog(AccountCreationStage.field_a, (byte) -35);
+        AccountDialogState.field_a.showDialog(AccountCreationStage.field_a, (byte) -35);
         if (param0 == -6) {
           AccountCreationStage.field_a.replaceContent(ClientMusicAndChatSupport.field_b, 26034);
           AccountCreationStage.field_a.finishResize(param0 ^ 5);
           return;
         }
-        ek.showReconnectLoginDialog((byte) 6);
+        ReconnectDialogSupport.showReconnectLoginDialog((byte) 6);
         AccountCreationStage.field_a.replaceContent(ClientMusicAndChatSupport.field_b, 26034);
         AccountCreationStage.field_a.finishResize(param0 ^ 5);
     }

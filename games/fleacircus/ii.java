@@ -174,14 +174,14 @@ final class ii {
         ResourceArchive.field_e = null;
         SectorCacheStore.field_c = false;
         if (!MouseWheelInput.field_d) {
-          var1 = nb.field_h;
+          var1 = AccountDialogState.field_h;
           if (var1 > 0) {
             if (var1 == 1) {
               ResourceArchive.field_e = TintedButtonPainter.field_q;
             } else {
               ResourceArchive.field_e = ModalDialog.substituteIndexedPlaceholders(AlternateUsernameLoginCredentials.field_r, new String[]{Integer.toString(var1)}, true);
             }
-            ResourceArchive.field_e = DequeWidgetContainer.a(0, new CharSequence[]{(CharSequence) ((Object) ResourceArchive.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ProxySocketConnector.field_p)});
+            ResourceArchive.field_e = DequeWidgetContainer.joinCharSequences(0, new CharSequence[]{(CharSequence) ((Object) ResourceArchive.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ProxySocketConnector.field_p)});
             FadingTooltip.field_x.closeDialog(-22645);
             FullscreenStatusDialog.showLoadingProgressDialog(-128);
             if (param0 == -88) {

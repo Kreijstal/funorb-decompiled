@@ -73,7 +73,7 @@ final class MarkerSliderPainter implements ComponentLayout {
         }
     }
 
-    final static void a(int param0, int param1, BitmapFont param2, RgbSprite[] param3, RgbSprite[] param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, boolean param13, BitmapFont param14) {
+    final static void applyNoticeThemeAndEnterFullscreen(int param0, int param1, BitmapFont param2, RgbSprite[] param3, RgbSprite[] param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, boolean param13, BitmapFont param14) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -86,7 +86,7 @@ final class MarkerSliderPainter implements ComponentLayout {
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          TintedButtonPainter.configureNoticeThemeFromSprites(param3, param12, param14, param8, param6, true, param7, param5, param2, param0, param10, AlternateUsernameLoginCredentials.field_n, fb.field_c, 0, param9, 480, (RgbSprite[]) null, param4, param11, param1, IndexedSpriteState.field_j);
+          TintedButtonPainter.configureNoticeThemeFromSprites(param3, param12, param14, param8, param6, true, param7, param5, param2, param0, param10, AlternateUsernameLoginCredentials.field_n, ClientNoticeContent.field_c, 0, param9, 480, (RgbSprite[]) null, param4, param11, param1, IndexedSpriteState.field_j);
           IterableNodeHashTable.enterFullscreenMode(param13, (byte) -74);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -185,14 +185,14 @@ final class MarkerSliderPainter implements ComponentLayout {
           }
           if (var2 != 1) {
             if (var2 == 2) {
-              if (nb.field_i == 1) {
-                nb.field_i = 2;
+              if (AccountDialogState.field_i == 1) {
+                AccountDialogState.field_i = 2;
               }
               return;
             }
             if (var2 == 3) {
-              if (nb.field_i == 2) {
-                nb.field_i = 1;
+              if (AccountDialogState.field_i == 2) {
+                AccountDialogState.field_i = 1;
               }
               return;
             }
@@ -204,7 +204,7 @@ final class MarkerSliderPainter implements ComponentLayout {
               BufferedRandomAccessFile.closeGameSocket(-28354);
               return;
             }
-            nb.field_i = 1;
+            AccountDialogState.field_i = 1;
             var3 = var1.readString(0);
             LoginPanel.field_F = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(false);
@@ -245,7 +245,7 @@ final class MarkerSliderPainter implements ComponentLayout {
           var7 = (ContactEntry) (AlphaWidgetContainer.field_E.beginForward((byte) 47));
           scanLoop1: while (true) {
             if (var7 != null) {
-              stackOut_45_0 = SocketConnector.a(var7, var6, true);
+              stackOut_45_0 = SocketConnector.sortsAfterContact(var7, var6, true);
               stackIn_56_0 = stackOut_45_0 ? 1 : 0;
               stackIn_46_0 = stackOut_45_0;
               if (var8 != 0) {
@@ -290,9 +290,9 @@ final class MarkerSliderPainter implements ComponentLayout {
             MarkerSliderPainter.applySessionOverridesToUrl((java.applet.Applet) null, (java.net.URL) null, -68);
           }
           var4 = null;
-          if (null != lj.field_g &&
-            !lj.field_g.equals(param0.getParameter("settings"))) {
-            var3 = lj.field_g;
+          if (null != CorrectedClock.field_g &&
+            !CorrectedClock.field_g.equals(param0.getParameter("settings"))) {
+            var3 = CorrectedClock.field_g;
           }
           if (null != LinkTextPainter.field_b &&
             !LinkTextPainter.field_b.equals(param0.getParameter("session"))) {

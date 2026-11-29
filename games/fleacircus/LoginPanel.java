@@ -286,7 +286,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           this.field_J = (EditableTextField) ((Object) new ValidatedTextField("", (WidgetEventListener) (this), 20));
           if (this.field_P) {
             this.field_I = new InteractiveWidget(RasterStateSnapshot.field_o, (WidgetEventListener) null);
-            this.field_L = new InteractiveWidget(vk.field_K, (WidgetEventListener) null);
+            this.field_L = new InteractiveWidget(CheckboxWidget.field_K, (WidgetEventListener) null);
             this.field_H.field_D = false;
           } else {
             this.field_I = new InteractiveWidget(MenuControl.field_h, (WidgetEventListener) null);
@@ -307,7 +307,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           }
           this.field_H.field_p = (ComponentLayout) ((Object) new OutlinedTextPainter(10000536));
-          this.field_J.field_p = (ComponentLayout) ((Object) new mh(10000536));
+          this.field_J.field_p = (ComponentLayout) ((Object) new PasswordTextPainter(10000536));
           var6 = new TintedButtonPainter();
           this.field_I.field_p = (ComponentLayout) ((Object) var6);
           if (this.field_L != null) {

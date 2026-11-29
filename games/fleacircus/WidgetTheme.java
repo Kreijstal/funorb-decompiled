@@ -252,7 +252,7 @@ final class WidgetTheme {
           }
           var5[4] = (RgbSprite) ((Object) var18);
           var4.createStateStyle(4, -17562).setDrawPreviousLayer(true, (byte) -121).setFrameSprites(true, var5);
-          var4.createStateStyle(5, -17562).setFrameSprites(true, SpriteGeometry.a(0, 65793, -2843, 0, 0)).setDrawPreviousLayer(true, (byte) -107).setTextColor(-1, (byte) -75);
+          var4.createStateStyle(5, -17562).setFrameSprites(true, SpriteGeometry.buildStandardBeveledFrame(0, 65793, -2843, 0, 0)).setDrawPreviousLayer(true, (byte) -107).setTextColor(-1, (byte) -75);
           this.field_p = (ComponentLayout) ((Object) var4);
           var6 = new StatefulWidgetPainter(var4, true);
           var6.field_i = 0;

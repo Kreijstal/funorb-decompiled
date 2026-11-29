@@ -347,7 +347,7 @@ final class ResourceArchive {
             var5 = var9;
             var6 = param2;
             var7 = param0;
-            var9[var6] = (sc.bitwiseAnd(16711422, var9[var6]) >> 1) + var7;
+            var9[var6] = (KeyboardSnapshotSupport.bitwiseAnd(16711422, var9[var6]) >> 1) + var7;
             param2++;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -704,13 +704,13 @@ final class ResourceArchive {
           FrameTimer.field_d = param1;
           HighscorePlayerEntry.field_g = param4;
           ArchiveLoadProgress.field_b = param3;
-          pg.field_c = param6;
+          Cp1252BufferSupport.field_c = param6;
           if (param2 != 8737) {
             field_p = (FullscreenFocusCanvas) null;
           }
           b.field_a = param0;
-          mh.field_x = param8;
-          tj.field_c = param7;
+          PasswordTextPainter.field_x = param8;
+          CurrentLevelState.field_c = param7;
           BufferedSocket.field_k = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           BeveledMenuButton.field_r = new DiskCacheWorker(param8);
           ByteArrayPoolSupport.field_e = new ArchiveSourceManager(BufferedSocket.field_k, BeveledMenuButton.field_r);

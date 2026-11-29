@@ -155,105 +155,105 @@ final class GameAppletSupport {
           IntrusiveDeque.field_a = param0;
           MarkerSlider.field_L = true;
           if (IntrusiveDeque.field_a == 0) {
-            var3_int = nb.wrapTextToWidth(ResourceArchive.field_o, PendingControlRequest.field_l, pb.field_e, sc.field_d, 1);
+            var3_int = AccountDialogState.wrapTextToWidth(ResourceArchive.field_o, PendingControlRequest.field_l, pb.field_e, KeyboardSnapshotSupport.field_d, 1);
             var4 = var3_int + 3;
-            m.field_c = new int[var4];
-            fb.field_d = new String[var4];
+            NoticeActionState.field_c = new int[var4];
+            ClientNoticeContent.field_d = new String[var4];
             for (var5 = 0; var5 < var4; var5++) {
-              m.field_c[var5] = -1;
+              NoticeActionState.field_c[var5] = -1;
             }
             ProxyAuthenticationRequiredException.field_e = new int[2];
             for (var5 = 0; var3_int > var5; var5++) {
-              fb.field_d[var5] = sc.field_d[var5];
+              ClientNoticeContent.field_d[var5] = KeyboardSnapshotSupport.field_d[var5];
             }
-            fb.field_d[var4 - 3] = "";
-            fb.field_d[-2 + var4] = RadialSelectorWidget.field_M;
-            m.field_c[var4 - 2] = 0;
+            ClientNoticeContent.field_d[var4 - 3] = "";
+            ClientNoticeContent.field_d[-2 + var4] = RadialSelectorWidget.field_M;
+            NoticeActionState.field_c[var4 - 2] = 0;
             ProxyAuthenticationRequiredException.field_e[0] = 4;
-            fb.field_d[-1 + var4] = RichTextWidget.field_O;
-            m.field_c[-1 + var4] = 1;
+            ClientNoticeContent.field_d[-1 + var4] = RichTextWidget.field_O;
+            NoticeActionState.field_c[-1 + var4] = 1;
             ProxyAuthenticationRequiredException.field_e[1] = 5;
           } else if (IntrusiveDeque.field_a == 1) {
-            var3_int = nb.wrapTextToWidth(ResourceArchive.field_o, PendingControlRequest.field_l, pb.field_e, sc.field_d, 1);
+            var3_int = AccountDialogState.wrapTextToWidth(ResourceArchive.field_o, PendingControlRequest.field_l, pb.field_e, KeyboardSnapshotSupport.field_d, 1);
             var4 = 2 + var3_int;
-            fb.field_d = new String[var4];
-            m.field_c = new int[var4];
+            ClientNoticeContent.field_d = new String[var4];
+            NoticeActionState.field_c = new int[var4];
             for (var5 = 0; var5 < var4; var5++) {
-              m.field_c[var5] = -1;
+              NoticeActionState.field_c[var5] = -1;
             }
             ProxyAuthenticationRequiredException.field_e = new int[1];
             for (var5 = 0; var3_int > var5; var5++) {
-              fb.field_d[var5] = sc.field_d[var5];
+              ClientNoticeContent.field_d[var5] = KeyboardSnapshotSupport.field_d[var5];
             }
-            fb.field_d[-2 + var4] = "";
-            fb.field_d[-1 + var4] = RichTextWidget.field_O;
-            m.field_c[var4 - 1] = 0;
+            ClientNoticeContent.field_d[-2 + var4] = "";
+            ClientNoticeContent.field_d[-1 + var4] = RichTextWidget.field_O;
+            NoticeActionState.field_c[var4 - 1] = 0;
             ProxyAuthenticationRequiredException.field_e[0] = 5;
           } else if (IntrusiveDeque.field_a != 2) {
             if (IntrusiveDeque.field_a == 3) {
               if (!ReflectionCheckRequest.field_q.privilegedTasksEnabled) {
-                var3_int = nb.wrapTextToWidth(LoadingMessageSupport.field_b, PendingControlRequest.field_l, pb.field_e, sc.field_d, 1);
+                var3_int = AccountDialogState.wrapTextToWidth(LoadingMessageSupport.field_b, PendingControlRequest.field_l, pb.field_e, KeyboardSnapshotSupport.field_d, 1);
               } else {
-                var3_int = nb.wrapTextToWidth(QuickChatPhraseDefinition.field_x, PendingControlRequest.field_l, pb.field_e, sc.field_d, 1);
+                var3_int = AccountDialogState.wrapTextToWidth(QuickChatPhraseDefinition.field_x, PendingControlRequest.field_l, pb.field_e, KeyboardSnapshotSupport.field_d, 1);
               }
               var4 = 2 + var3_int;
-              m.field_c = new int[var4];
-              fb.field_d = new String[var4];
+              NoticeActionState.field_c = new int[var4];
+              ClientNoticeContent.field_d = new String[var4];
               for (var5 = 0; var4 > var5; var5++) {
-                m.field_c[var5] = -1;
+                NoticeActionState.field_c[var5] = -1;
               }
               ProxyAuthenticationRequiredException.field_e = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
-                fb.field_d[var5] = sc.field_d[var5];
+                ClientNoticeContent.field_d[var5] = KeyboardSnapshotSupport.field_d[var5];
               }
-              fb.field_d[-2 + var4] = "";
-              fb.field_d[var4 - 1] = RichTextWidget.field_O;
-              m.field_c[-1 + var4] = 0;
+              ClientNoticeContent.field_d[-2 + var4] = "";
+              ClientNoticeContent.field_d[var4 - 1] = RichTextWidget.field_O;
+              NoticeActionState.field_c[-1 + var4] = 0;
               ProxyAuthenticationRequiredException.field_e[0] = 5;
             } else if (IntrusiveDeque.field_a == 4) {
-              var3_int = nb.wrapTextToWidth(HuffmanDecoder.field_c, PendingControlRequest.field_l, pb.field_e, sc.field_d, 1);
+              var3_int = AccountDialogState.wrapTextToWidth(HuffmanDecoder.field_c, PendingControlRequest.field_l, pb.field_e, KeyboardSnapshotSupport.field_d, 1);
               var4 = var3_int + 2;
-              fb.field_d = new String[var4];
-              m.field_c = new int[var4];
+              ClientNoticeContent.field_d = new String[var4];
+              NoticeActionState.field_c = new int[var4];
               for (var5 = 0; var5 < var4; var5++) {
-                m.field_c[var5] = -1;
+                NoticeActionState.field_c[var5] = -1;
               }
               ProxyAuthenticationRequiredException.field_e = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
-                fb.field_d[var5] = sc.field_d[var5];
+                ClientNoticeContent.field_d[var5] = KeyboardSnapshotSupport.field_d[var5];
               }
-              fb.field_d[-2 + var4] = "";
-              fb.field_d[-1 + var4] = RichTextWidget.field_O;
-              m.field_c[-1 + var4] = 0;
+              ClientNoticeContent.field_d[-2 + var4] = "";
+              ClientNoticeContent.field_d[-1 + var4] = RichTextWidget.field_O;
+              NoticeActionState.field_c[-1 + var4] = 0;
               ProxyAuthenticationRequiredException.field_e[0] = 5;
             } else {
               if (IntrusiveDeque.field_a != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = nb.wrapTextToWidth(tg.field_a, PendingControlRequest.field_l, pb.field_e, sc.field_d, 1);
+              var3_int = AccountDialogState.wrapTextToWidth(TrigonometricLookupTables.field_a, PendingControlRequest.field_l, pb.field_e, KeyboardSnapshotSupport.field_d, 1);
               var4 = var3_int + 3;
-              m.field_c = new int[var4];
-              fb.field_d = new String[var4];
+              NoticeActionState.field_c = new int[var4];
+              ClientNoticeContent.field_d = new String[var4];
               for (var5 = 0; var4 > var5; var5++) {
-                m.field_c[var5] = -1;
+                NoticeActionState.field_c[var5] = -1;
               }
               ProxyAuthenticationRequiredException.field_e = new int[2];
               for (var5 = 0; var3_int > var5; var5++) {
-                fb.field_d[var5] = sc.field_d[var5];
+                ClientNoticeContent.field_d[var5] = KeyboardSnapshotSupport.field_d[var5];
               }
-              fb.field_d[var4 - 3] = "";
-              fb.field_d[var4 - 2] = GameSubmissionPackets.field_a;
-              m.field_c[var4 - 2] = 0;
+              ClientNoticeContent.field_d[var4 - 3] = "";
+              ClientNoticeContent.field_d[var4 - 2] = GameSubmissionPackets.field_a;
+              NoticeActionState.field_c[var4 - 2] = 0;
               ProxyAuthenticationRequiredException.field_e[0] = 3;
-              fb.field_d[-1 + var4] = RichTextWidget.field_O;
-              m.field_c[-1 + var4] = 1;
+              ClientNoticeContent.field_d[-1 + var4] = RichTextWidget.field_O;
+              NoticeActionState.field_c[-1 + var4] = 1;
               ProxyAuthenticationRequiredException.field_e[1] = 5;
             }
           } else {
-            var3_int = nb.wrapTextToWidth(ModalDialog.substituteIndexedPlaceholders(WhirlpoolHasher.field_q, new String[]{"<br><%0><br>"}, true), PendingControlRequest.field_l, pb.field_e, sc.field_d, 1);
+            var3_int = AccountDialogState.wrapTextToWidth(ModalDialog.substituteIndexedPlaceholders(WhirlpoolHasher.field_q, new String[]{"<br><%0><br>"}, true), PendingControlRequest.field_l, pb.field_e, KeyboardSnapshotSupport.field_d, 1);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
-              if (!"<%0>".equals(sc.field_d[var5])) {
+              if (!"<%0>".equals(KeyboardSnapshotSupport.field_d[var5])) {
                 continue;
               }
               var4 = var5;
@@ -263,13 +263,13 @@ final class GameAppletSupport {
               throw new IllegalStateException();
             }
             RichTextLayout.field_o = new String[var4];
-            ArrayBlockSupport.copyObjectRange(sc.field_d, 0, RichTextLayout.field_o, 0, var4);
-            oe.field_c = new String[var3_int - (var4 + 1)];
-            ArrayBlockSupport.copyObjectRange(sc.field_d, var4 + 1, oe.field_c, 0, -var4 + (var3_int - 1));
+            ArrayBlockSupport.copyObjectRange(KeyboardSnapshotSupport.field_d, 0, RichTextLayout.field_o, 0, var4);
+            LevelPreviewSupport.field_c = new String[var3_int - (var4 + 1)];
+            ArrayBlockSupport.copyObjectRange(KeyboardSnapshotSupport.field_d, var4 + 1, LevelPreviewSupport.field_c, 0, -var4 + (var3_int - 1));
             var4 = -1;
-            var3_int = nb.wrapTextToWidth(ModalDialog.substituteIndexedPlaceholders(GameAppletShell.field_g, new String[]{"<br><%0><br>"}, true), PendingControlRequest.field_l, pb.field_e, sc.field_d, 1);
+            var3_int = AccountDialogState.wrapTextToWidth(ModalDialog.substituteIndexedPlaceholders(GameAppletShell.field_g, new String[]{"<br><%0><br>"}, true), PendingControlRequest.field_l, pb.field_e, KeyboardSnapshotSupport.field_d, 1);
             for (var5 = 0; var5 < var3_int; var5++) {
-              if (!"<%0>".equals(sc.field_d[var5])) {
+              if (!"<%0>".equals(KeyboardSnapshotSupport.field_d[var5])) {
                 continue;
               }
               var4 = var5;
@@ -279,40 +279,40 @@ final class GameAppletSupport {
               throw new IllegalStateException();
             }
             uk.field_a = new String[var4];
-            ArrayBlockSupport.copyObjectRange(sc.field_d, 0, uk.field_a, 0, var4);
+            ArrayBlockSupport.copyObjectRange(KeyboardSnapshotSupport.field_d, 0, uk.field_a, 0, var4);
             SecondaryNodeDequeIterator.field_g = new String[-1 - var4 + var3_int];
-            ArrayBlockSupport.copyObjectRange(sc.field_d, 1 + var4, SecondaryNodeDequeIterator.field_g, 0, -1 - var4 + var3_int);
+            ArrayBlockSupport.copyObjectRange(KeyboardSnapshotSupport.field_d, 1 + var4, SecondaryNodeDequeIterator.field_g, 0, -1 - var4 + var3_int);
             if (RichTextLayout.field_o.length >= uk.field_a.length) {
               stackIn_29_0 = RichTextLayout.field_o.length;
             } else {
               stackIn_29_0 = uk.field_a.length;
             }
             var5 = stackIn_29_0;
-            if (SecondaryNodeDequeIterator.field_g.length <= oe.field_c.length) {
-              stackIn_32_0 = oe.field_c.length;
+            if (SecondaryNodeDequeIterator.field_g.length <= LevelPreviewSupport.field_c.length) {
+              stackIn_32_0 = LevelPreviewSupport.field_c.length;
             } else {
               stackIn_32_0 = SecondaryNodeDequeIterator.field_g.length;
             }
             var6 = stackIn_32_0;
             var7 = 7 + var5 + var6;
-            fb.field_d = new String[var7];
-            m.field_c = new int[var7];
+            ClientNoticeContent.field_d = new String[var7];
+            NoticeActionState.field_c = new int[var7];
             for (var8 = 0; var7 > var8; var8++) {
-              m.field_c[var8] = -1;
+              NoticeActionState.field_c[var8] = -1;
             }
             ProxyAuthenticationRequiredException.field_e = new int[2];
-            m.field_c[1] = 0;
-            fb.field_d[1] = ConfirmedEmailAvailabilityValidator.field_p;
-            fb.field_d[0] = ki.field_e;
-            fb.field_d[5] = "";
-            m.field_c[3] = 1;
-            fb.field_d[2] = GameLoginRequestState.field_a;
-            fb.field_d[3] = SecondaryNodeDequeIterator.field_h;
+            NoticeActionState.field_c[1] = 0;
+            ClientNoticeContent.field_d[1] = ConfirmedEmailAvailabilityValidator.field_p;
+            ClientNoticeContent.field_d[0] = ki.field_e;
+            ClientNoticeContent.field_d[5] = "";
+            NoticeActionState.field_c[3] = 1;
+            ClientNoticeContent.field_d[2] = GameLoginRequestState.field_a;
+            ClientNoticeContent.field_d[3] = SecondaryNodeDequeIterator.field_h;
             ProxyAuthenticationRequiredException.field_e[0] = 5;
             ProxyAuthenticationRequiredException.field_e[1] = 2;
-            fb.field_d[4] = MarkerSliderPainter.field_d;
+            ClientNoticeContent.field_d[4] = MarkerSliderPainter.field_d;
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
-              stackIn_39_0 = fb.field_d;
+              stackIn_39_0 = ClientNoticeContent.field_d;
               stackIn_39_1 = var8Lifetime2 + 6;
               if (-var5 + (uk.field_a.length + var8Lifetime2) < 0) {
                 stackIn_40_2 = "";
@@ -321,10 +321,10 @@ final class GameAppletSupport {
               }
               stackIn_39_0[stackIn_39_1] = stackIn_40_2;
             }
-            fb.field_d[6 + var5] = null;
-            m.field_c[var5 + 6] = -2;
+            ClientNoticeContent.field_d[6 + var5] = null;
+            NoticeActionState.field_c[var5 + 6] = -2;
             for (var8Lifetime3 = 0; var6 > var8Lifetime3; var8Lifetime3++) {
-              stackIn_44_0 = fb.field_d;
+              stackIn_44_0 = ClientNoticeContent.field_d;
               stackIn_44_1 = var5 + (7 + var8Lifetime3);
               stackIn_44_2 = ~var8Lifetime3;
               stackIn_44_3 = ~SecondaryNodeDequeIterator.field_g.length;
@@ -335,17 +335,17 @@ final class GameAppletSupport {
               }
               stackIn_44_0[stackIn_44_1] = stackIn_47_2;
             }
-            LoginBufferState.field_h = lj.correctedCurrentTimeMillis((byte) -52);
+            LoginBufferState.field_h = CorrectedClock.correctedCurrentTimeMillis((byte) -52);
           }
           if (param1 != 1) {
             field_a = (RgbSprite) null;
           }
           TutorialAndNoticeDrawing.field_a.field_m = ProxyAuthenticationRequiredException.field_e.length;
           var3_intLifetime1 = 0;
-          for (var4Lifetime1 = 0; var4Lifetime1 < fb.field_d.length; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; var4Lifetime1 < ClientNoticeContent.field_d.length; var4Lifetime1++) {
             stackIn_90_0 = 3;
-            stackIn_90_1 = fb.field_d[var4Lifetime1];
-            stackIn_91_2 = !(m.field_c[var4Lifetime1] < 0);
+            stackIn_90_1 = ClientNoticeContent.field_d[var4Lifetime1];
+            stackIn_91_2 = !(NoticeActionState.field_c[var4Lifetime1] < 0);
             var5Lifetime1 = TerrainBackdropSprites.measureMenuTextWidth(stackIn_90_0, stackIn_90_1, stackIn_91_2);
             if (var5Lifetime1 > var3_intLifetime1) {
               var3_intLifetime1 = var5Lifetime1;
@@ -361,7 +361,7 @@ final class GameAppletSupport {
                 var3_intLifetime1 = var7Lifetime1;
               }
             }
-            var4_ref_String__Lifetime1 = oe.field_c;
+            var4_ref_String__Lifetime1 = LevelPreviewSupport.field_c;
             for (var5Lifetime2Lifetime1 = 0; var4_ref_String__Lifetime1.length > var5Lifetime2Lifetime1; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
               var7Lifetime1Lifetime1 = TerrainBackdropSprites.measureMenuTextWidth(param1 ^ 2, var12, false);
@@ -373,9 +373,9 @@ final class GameAppletSupport {
           ProxyAuthenticationRequiredException.field_d = TutorialAndNoticeDrawing.field_a.field_m * (GrowableIntArray.field_c + ge.field_h << 1);
           DialogMessagePane.field_K = DiskCacheWorker.field_b + (var3_intLifetime1 - (var3_intLifetime1 >> 1));
           MidiPcmStream.field_M = -(var3_intLifetime1 >> 1) + DiskCacheWorker.field_b;
-          for (var4Lifetime2 = 0; var4Lifetime2 < fb.field_d.length; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; var4Lifetime2 < ClientNoticeContent.field_d.length; var4Lifetime2++) {
             stackIn_115_0 = ProxyAuthenticationRequiredException.field_d;
-            if (0 > m.field_c[var4Lifetime2]) {
+            if (0 > NoticeActionState.field_c[var4Lifetime2]) {
               stackIn_116_1 = IndexedSpriteState.field_f;
             } else {
               stackIn_116_1 = StatefulWidgetPainter.field_t;
@@ -383,13 +383,13 @@ final class GameAppletSupport {
             ProxyAuthenticationRequiredException.field_d = stackIn_115_0 + stackIn_116_1;
           }
           GuestPlayConfirmationForm.field_H = IntrusiveDeque.field_f - (ProxyAuthenticationRequiredException.field_d >> 1);
-          PendingControlRequest.field_j = new int[fb.field_d.length][];
+          PendingControlRequest.field_j = new int[ClientNoticeContent.field_d.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = GuestPlayConfirmationForm.field_H;
-          while (fb.field_d.length > var4Lifetime3) {
-            var6Lifetime1 = m.field_c[var4Lifetime3];
+          while (ClientNoticeContent.field_d.length > var4Lifetime3) {
+            var6Lifetime1 = NoticeActionState.field_c[var4Lifetime3];
             if (var6Lifetime1 >= 0) {
-              var7Lifetime2 = TerrainBackdropSprites.measureMenuTextWidth(3, fb.field_d[var4Lifetime3], true);
+              var7Lifetime2 = TerrainBackdropSprites.measureMenuTextWidth(3, ClientNoticeContent.field_d[var4Lifetime3], true);
               var5Lifetime3 = var5Lifetime3 + GrowableIntArray.field_c;
               var8Lifetime1 = DiskCacheWorker.field_b - (var7Lifetime2 >> 1);
               PendingControlRequest.field_j[var4Lifetime3] = new int[4];

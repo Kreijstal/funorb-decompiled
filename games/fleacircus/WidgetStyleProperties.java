@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class hl extends lc {
+class WidgetStyleProperties extends ArchiveConnectionState {
     private int field_eb;
     private int field_Z;
     private int field_Q;
@@ -41,23 +41,23 @@ class hl extends lc {
     private int field_N;
     private int field_Y;
 
-    hl(long param0, hl param1) {
+    WidgetStyleProperties(long param0, WidgetStyleProperties param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    final static void g(int param0) {
+    final static void disposeAudioOutputs(int param0) {
         if (param0 != 0) {
           return;
         }
         if (ModalDialog.field_J != null) {
           ModalDialog.field_J.dispose();
         }
-        if (null != tg.field_i) {
-          tg.field_i.dispose();
+        if (null != TrigonometricLookupTables.field_i) {
+          TrigonometricLookupTables.field_i.dispose();
         }
     }
 
-    final static int d(byte param0) {
+    final static int getStartupLoadingPercent(byte param0) {
         if (MarkerSliderPainter.field_k < 2) {
           return 0;
         }
@@ -124,13 +124,13 @@ class hl extends lc {
         field_C = null;
     }
 
-    private final void a(hl param0, boolean param1) {
+    private final void inheritDefinedStyleProperties(WidgetStyleProperties param0, boolean param1) {
         RuntimeException stackIn_104_0 = null;
         StringBuilder stackIn_104_1 = null;
         String stackIn_105_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
-        hl var4 = null;
+        WidgetStyleProperties var4 = null;
         try {
           if (param0 != null) {
             if (param0.field_hb >= 0) {
@@ -246,8 +246,8 @@ class hl extends lc {
             }
           }
           if (!param1) {
-            var4 = (hl) null;
-            this.a((hl) null, false);
+            var4 = (WidgetStyleProperties) null;
+            this.inheritDefinedStyleProperties((WidgetStyleProperties) null, false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -264,7 +264,7 @@ class hl extends lc {
         }
     }
 
-    private hl(long param0, hl param1, int param2, int param3, int param4, int param5, String param6) {
+    private WidgetStyleProperties(long param0, WidgetStyleProperties param1, int param2, int param3, int param4, int param5, String param6) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -287,7 +287,7 @@ class hl extends lc {
         this.field_S = -1;
         try {
           this.field_c = param0;
-          this.a(param1, true);
+          this.inheritDefinedStyleProperties(param1, true);
           if (param6 != null) {
             this.field_G = param6;
           }

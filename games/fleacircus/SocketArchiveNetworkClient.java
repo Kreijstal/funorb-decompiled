@@ -89,7 +89,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
             }
             this.field_k = 0;
-            this.field_m = lj.correctedCurrentTimeMillis((byte) -67);
+            this.field_m = CorrectedClock.correctedCurrentTimeMillis((byte) -67);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter3) {
             decompiledCaughtException = decompiledCaughtParameter3;
@@ -177,7 +177,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static int[] a(byte param0, int param1, int param2) {
+    final static int[] createPitchYawTransform(byte param0, int param1, int param2) {
         int var3 = FramedCheckboxPainter.sampleFixedPointSine(param2, 116);
         int var4 = IntrusiveDequeCursor.lookupFixedPointCosine8192((byte) 75, param2);
         int var5 = FramedCheckboxPainter.sampleFixedPointSine(param1, 117);
@@ -255,7 +255,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           NetworkArchiveRequest var2Lifetime1;
           var16 = fleas.field_A ? 1 : 0;
           if (null != this.field_v) {
-            var2_long = lj.correctedCurrentTimeMillis((byte) -24);
+            var2_long = CorrectedClock.correctedCurrentTimeMillis((byte) -24);
             var4 = (int)(-this.field_m + var2_long);
             if (var4 > 200) {
               var4 = 200;

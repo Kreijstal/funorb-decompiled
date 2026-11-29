@@ -111,8 +111,8 @@ final class TutorialAndNoticeDrawing {
           IntHashTable.field_f) {
           var1 = (int)(LocalPlayerNameState.lookupSineRadians((double)PacketBuffer.field_j / 50.0, param0 + 58) * 32.0);
           var2 = 1;
-          if (tj.field_a != 0) {
-            if (tj.field_a == 2) {
+          if (CurrentLevelState.field_a != 0) {
+            if (CurrentLevelState.field_a == 2) {
               var4 = 20;
               var3 = 4;
               if (0 != IntHashTable.field_c[var4][var3]) {
@@ -120,13 +120,13 @@ final class TutorialAndNoticeDrawing {
                 QuickChatPhraseRepository.drawHighlightedTileArea(var2, var3, var1, (byte) -54, var4, var2);
               }
             }
-            if (3 == tj.field_a) {
+            if (3 == CurrentLevelState.field_a) {
               var4Lifetime14 = 18;
               var3Lifetime14 = 4;
               QuickChatPhraseRepository.drawHighlightedTileArea(18, var3Lifetime14, var1, (byte) 102, var4Lifetime14, 1);
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime14, var1, (byte) 65, var4Lifetime14, 10);
             }
-            if (tj.field_a == 4) {
+            if (CurrentLevelState.field_a == 4) {
               var4Lifetime15 = 18;
               var3Lifetime15 = 13;
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime15, var1, (byte) -48, var4Lifetime15, 1);
@@ -134,23 +134,23 @@ final class TutorialAndNoticeDrawing {
               var4Lifetime15Lifetime1 = 19;
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime15Lifetime1, var1, (byte) -30, var4Lifetime15Lifetime1, 1);
             }
-            if (5 == tj.field_a) {
+            if (5 == CurrentLevelState.field_a) {
               var3Lifetime16 = 19;
               var4Lifetime16 = 12;
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime16, var1, (byte) 58, var4Lifetime16, 1);
             }
-            if (tj.field_a == 6) {
+            if (CurrentLevelState.field_a == 6) {
               var4Lifetime17 = 11;
               var3Lifetime17 = 13;
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime17, var1, (byte) 67, var4Lifetime17, 3);
             }
-            if (tj.field_a == 7) {
+            if (CurrentLevelState.field_a == 7) {
               var3Lifetime18 = 2;
               var4Lifetime18 = 7;
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime18, var1, (byte) 91, var4Lifetime18, 18);
             }
-            if (tj.field_a != 8) {
-              if (tj.field_a == 9) {
+            if (CurrentLevelState.field_a != 8) {
+              if (CurrentLevelState.field_a == 9) {
                 var3Lifetime19 = 4;
                 var4Lifetime19 = 17;
                 QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime19, var1, (byte) -71, var4Lifetime19, 2);
@@ -170,7 +170,7 @@ final class TutorialAndNoticeDrawing {
             QuickChatPhraseRepository.field_a[8].field_a = 115;
             QuickChatPhraseRepository.field_a[8].field_l = 250;
             QuickChatPhraseRepository.field_a[8].drawTooltip(18);
-            if (tj.field_a == 9) {
+            if (CurrentLevelState.field_a == 9) {
               var3Lifetime20 = 4;
               var4Lifetime20 = 17;
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime20, var1, (byte) -71, var4Lifetime20, 2);
@@ -200,7 +200,7 @@ final class TutorialAndNoticeDrawing {
           var4Lifetime3 = 26;
           if (IntHashTable.field_c[var4Lifetime3][var3Lifetime3] == 0) {
             QuickChatPhraseRepository.drawHighlightedTileArea(var2, var3Lifetime3, var1, (byte) 58, var4Lifetime3, var2);
-            if (tj.field_a == 2) {
+            if (CurrentLevelState.field_a == 2) {
               var4Lifetime3 = 20;
               var3Lifetime3 = 4;
               if (0 != IntHashTable.field_c[var4Lifetime3][var3Lifetime3]) {
@@ -208,13 +208,13 @@ final class TutorialAndNoticeDrawing {
                 QuickChatPhraseRepository.drawHighlightedTileArea(var2, var3Lifetime3, var1, (byte) -54, var4Lifetime3, var2);
               }
             }
-            if (3 == tj.field_a) {
+            if (3 == CurrentLevelState.field_a) {
               var4Lifetime3 = 18;
               var3Lifetime3 = 4;
               QuickChatPhraseRepository.drawHighlightedTileArea(18, var3Lifetime3, var1, (byte) 102, var4Lifetime3, 1);
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) 65, var4Lifetime3, 10);
             }
-            if (tj.field_a == 4) {
+            if (CurrentLevelState.field_a == 4) {
               var4Lifetime3 = 18;
               var3Lifetime3 = 13;
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) -48, var4Lifetime3, 1);
@@ -222,23 +222,23 @@ final class TutorialAndNoticeDrawing {
               var4Lifetime3 = 19;
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) -30, var4Lifetime3, 1);
             }
-            if (5 == tj.field_a) {
+            if (5 == CurrentLevelState.field_a) {
               var3Lifetime3 = 19;
               var4Lifetime3 = 12;
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) 58, var4Lifetime3, 1);
             }
-            if (tj.field_a == 6) {
+            if (CurrentLevelState.field_a == 6) {
               var4Lifetime3 = 11;
               var3Lifetime3 = 13;
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) 67, var4Lifetime3, 3);
             }
-            if (tj.field_a == 7) {
+            if (CurrentLevelState.field_a == 7) {
               var3Lifetime3 = 2;
               var4Lifetime3 = 7;
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) 91, var4Lifetime3, 18);
             }
-            if (tj.field_a != 8) {
-              if (tj.field_a == 9) {
+            if (CurrentLevelState.field_a != 8) {
+              if (CurrentLevelState.field_a == 9) {
                 var3Lifetime3 = 4;
                 var4Lifetime3 = 17;
                 QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) -71, var4Lifetime3, 2);
@@ -258,7 +258,7 @@ final class TutorialAndNoticeDrawing {
             QuickChatPhraseRepository.field_a[8].field_a = 115;
             QuickChatPhraseRepository.field_a[8].field_l = 250;
             QuickChatPhraseRepository.field_a[8].drawTooltip(18);
-            if (tj.field_a == 9) {
+            if (CurrentLevelState.field_a == 9) {
               var3Lifetime3 = 4;
               var4Lifetime3 = 17;
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) -71, var4Lifetime3, 2);
@@ -274,7 +274,7 @@ final class TutorialAndNoticeDrawing {
             }
             return;
           }
-          if (tj.field_a == 2) {
+          if (CurrentLevelState.field_a == 2) {
             var4Lifetime4 = 20;
             var3Lifetime4 = 4;
             if (0 != IntHashTable.field_c[var4Lifetime4][var3Lifetime4]) {
@@ -282,13 +282,13 @@ final class TutorialAndNoticeDrawing {
               QuickChatPhraseRepository.drawHighlightedTileArea(var2Lifetime1, var3Lifetime4, var1, (byte) -54, var4Lifetime4, var2Lifetime1);
             }
           }
-          if (3 == tj.field_a) {
+          if (3 == CurrentLevelState.field_a) {
             var4Lifetime5 = 18;
             var3Lifetime5 = 4;
             QuickChatPhraseRepository.drawHighlightedTileArea(18, var3Lifetime5, var1, (byte) 102, var4Lifetime5, 1);
             QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime5, var1, (byte) 65, var4Lifetime5, 10);
           }
-          if (tj.field_a == 4) {
+          if (CurrentLevelState.field_a == 4) {
             var4Lifetime6 = 18;
             var3Lifetime6 = 13;
             QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime6, var1, (byte) -48, var4Lifetime6, 1);
@@ -296,26 +296,26 @@ final class TutorialAndNoticeDrawing {
             var4Lifetime6Lifetime1 = 19;
             QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime6Lifetime1, var1, (byte) -30, var4Lifetime6Lifetime1, 1);
           }
-          if (5 == tj.field_a) {
+          if (5 == CurrentLevelState.field_a) {
             var3Lifetime7 = 19;
             var4Lifetime7 = 12;
             QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime7, var1, (byte) 58, var4Lifetime7, 1);
           }
-          if (tj.field_a == 6) {
+          if (CurrentLevelState.field_a == 6) {
             var4Lifetime8 = 11;
             var3Lifetime8 = 13;
             QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime8, var1, (byte) 67, var4Lifetime8, 3);
           }
-          if (tj.field_a == 7) {
+          if (CurrentLevelState.field_a == 7) {
             var3Lifetime9 = 2;
             var4Lifetime9 = 7;
             QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime9, var1, (byte) 91, var4Lifetime9, 18);
           }
-          if (tj.field_a == 8) {
+          if (CurrentLevelState.field_a == 8) {
             QuickChatPhraseRepository.field_a[8].field_a = 115;
             QuickChatPhraseRepository.field_a[8].field_l = 250;
             QuickChatPhraseRepository.field_a[8].drawTooltip(18);
-            if (tj.field_a == 9) {
+            if (CurrentLevelState.field_a == 9) {
               var3Lifetime10 = 4;
               var4Lifetime10 = 17;
               QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime10, var1, (byte) -71, var4Lifetime10, 2);
@@ -332,7 +332,7 @@ final class TutorialAndNoticeDrawing {
             TutorialAndNoticeDrawing.drawTutorialGuidance(-74);
             return;
           }
-          if (tj.field_a != 9) {
+          if (CurrentLevelState.field_a != 9) {
             if (param0 == 7) {
               return;
             }
@@ -361,7 +361,7 @@ final class TutorialAndNoticeDrawing {
           if (param0 != -5237) {
             field_b = -126;
           }
-          lj.field_a = param2;
+          CorrectedClock.field_a = param2;
           PendingControlRequest.field_l = param1;
           GuestPlayConfirmationForm.setNoticeCenter(SoftwareRasterizer.field_d / 2, SoftwareRasterizer.field_k / 2, (byte) 70);
           RankingRequest.setTextLayoutMetrics(0, param2.field_K + param2.field_y, param2.field_y, param3.field_y + param3.field_K, param3.field_y);

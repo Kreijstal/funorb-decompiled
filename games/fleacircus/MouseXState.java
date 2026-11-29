@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gd {
+final class MouseXState {
     static volatile int field_a;
     static LoginProtocolState field_b;
     static String field_c;
@@ -18,7 +18,7 @@ final class gd {
 
     final static boolean loadArchiveMasterIndex(byte param0) {
         if (param0 != 70) {
-          gd.loadArchiveMasterIndex((byte) 83);
+          MouseXState.loadArchiveMasterIndex((byte) 83);
           return ByteArrayPoolSupport.field_e.loadMasterIndex((byte) -128);
         }
         return ByteArrayPoolSupport.field_e.loadMasterIndex((byte) -128);

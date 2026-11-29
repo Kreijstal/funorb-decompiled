@@ -35,7 +35,7 @@ final class StartupScreenState {
         if (!LevelBackgroundSprites.a(99)) {
           return true;
         }
-        if (0 >= nb.field_h) {
+        if (0 >= AccountDialogState.field_h) {
           return false;
         }
         if (!StripedProgressWidget.a(95)) {

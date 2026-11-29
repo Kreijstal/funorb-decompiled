@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-class lc extends DualLinkNode {
+class ArchiveConnectionState extends DualLinkNode {
     static int field_r;
     static String field_s;
     static String field_q;
@@ -59,7 +59,7 @@ class lc extends DualLinkNode {
             }
             param0.writeBytes(var10, 24, 0, 0);
             if (param1 != -113) {
-              lc.clearStaticReferences((byte) -96);
+              ArchiveConnectionState.clearStaticReferences((byte) -96);
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -81,7 +81,7 @@ class lc extends DualLinkNode {
         }
     }
 
-    lc() {
+    ArchiveConnectionState() {
     }
 
     final static String getLoginPasswordText(int param0) {
@@ -121,7 +121,7 @@ class lc extends DualLinkNode {
           var2 = new BinaryBitmapFont(param0, BeveledMenuButton.field_I, b.field_b, NameSuggestionsPanel.field_H, ob.field_a, ArchiveLoadProgress.field_d);
           EditableTextField.clearDecodedSpriteSheetBuffers(-28210);
           if (param1) {
-            lc.getLoginPasswordText(105);
+            ArchiveConnectionState.getLoginPasswordText(105);
           }
           stackIn_6_0 = var2;
           return stackIn_6_0;

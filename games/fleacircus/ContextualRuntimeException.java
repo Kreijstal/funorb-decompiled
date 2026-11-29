@@ -14,9 +14,9 @@ final class ContextualRuntimeException extends RuntimeException {
     final static long b(int param0) {
         if (param0 <= 86) {
           field_a = (String) null;
-          return lj.correctedCurrentTimeMillis((byte) -35) - ug.field_d;
+          return CorrectedClock.correctedCurrentTimeMillis((byte) -35) - ug.field_d;
         }
-        return lj.correctedCurrentTimeMillis((byte) -35) - ug.field_d;
+        return CorrectedClock.correctedCurrentTimeMillis((byte) -35) - ug.field_d;
     }
 
     public static void clearStaticReferences(int param0) {

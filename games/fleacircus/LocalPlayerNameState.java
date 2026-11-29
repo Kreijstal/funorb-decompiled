@@ -35,7 +35,7 @@ final class LocalPlayerNameState {
             try {
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments("getcookies", param1, -250));
-              var4 = m.a(';', 119, var3);
+              var4 = NoticeActionState.splitOnCharacter(';', 119, var3);
               for (var5 = 0; var5 < var4.length; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&
@@ -73,7 +73,7 @@ final class LocalPlayerNameState {
         if (param1 <= 54) {
           LocalPlayerNameState.lookupSineRadians(-0.36173003999453074, 40);
         }
-        return tg.field_b[65535 & (int)(param0 * 32768.0 / 3.141592653589793)];
+        return TrigonometricLookupTables.field_b[65535 & (int)(param0 * 32768.0 / 3.141592653589793)];
     }
 
     static {

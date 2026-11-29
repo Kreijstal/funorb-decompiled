@@ -93,9 +93,9 @@ final class LoginProtocolState {
             LevelProgressUpdate.field_k.drawCentred(ModalDialog.substituteIndexedPlaceholders(IterableNodeHashTable.field_b, new String[]{TextLineMetrics.field_e}, true), var6, 40, 16777215, -1);
             DropTargetWidgetContainer.field_H.drawCentred(ModalDialog.substituteIndexedPlaceholders(ResizableModalDialog.field_Y, new String[]{TextLineMetrics.field_e}, true), var6, 60, 16777215, -1);
             LevelProgressUpdate.field_k.drawCentred(ModalDialog.substituteIndexedPlaceholders(NetworkGameClient.field_w, new String[]{GrowableIntArray.field_i}, true), var6, 110, 16777215, -1);
-            DropTargetWidgetContainer.field_H.drawCentred(ModalDialog.substituteIndexedPlaceholders(lj.field_i, new String[]{GrowableIntArray.field_i}, true), var6, 130, 16777215, -1);
+            DropTargetWidgetContainer.field_H.drawCentred(ModalDialog.substituteIndexedPlaceholders(CorrectedClock.field_i, new String[]{GrowableIntArray.field_i}, true), var6, 130, 16777215, -1);
             LevelProgressUpdate.field_k.drawCentred(MidiPcmStream.field_N, var6, 180, 16777215, -1);
-            DropTargetWidgetContainer.field_H.drawCentred(pg.field_b, var6, 200, 16777215, -1);
+            DropTargetWidgetContainer.field_H.drawCentred(Cp1252BufferSupport.field_b, var6, 200, 16777215, -1);
             AlternateUsernameLoginCredentials.expandSpriteOutline(0, var12, var12.field_w, var12.field_t, 1, -68, 3, 0);
             LoginMethodCookie.field_b.bindAsRenderTarget();
             var12.draw(-LoginMethodCookie.field_b.field_q + 18, 241 - LoginMethodCookie.field_b.field_v);
@@ -112,7 +112,7 @@ final class LoginProtocolState {
             SoftwareRasterizer.restoreClip(Cp1252TextDecoder.field_c);
             ub.field_b = null;
             GzipDecompressor.field_e = (GameScoreTracker.field_c.field_t - TooltipState.field_b.field_t) / 2 + 390;
-            mh.field_w = (GameScoreTracker.field_c.field_w - TooltipState.field_b.field_w) / 2 + 434;
+            PasswordTextPainter.field_w = (GameScoreTracker.field_c.field_w - TooltipState.field_b.field_w) / 2 + 434;
             DelayedInboundPacket.field_l = (-TooltipState.field_b.field_w + GameScoreTracker.field_c.field_w) / 2 + 231;
             EmailLoginCredentials.field_o = 390 + (GameScoreTracker.field_c.field_t - TooltipState.field_b.field_t) / 2;
           }
@@ -277,7 +277,7 @@ final class LoginProtocolState {
             }
             stackIn_61_0 = -40;
             stackIn_61_1 = EmailLoginCredentials.field_o;
-            stackIn_61_2 = mh.field_w;
+            stackIn_61_2 = PasswordTextPainter.field_w;
             stackIn_62_3 = (LoginPanel.field_G.field_k == 1);
             BufferedRandomAccessFile.drawMembershipButton(stackIn_61_0, stackIn_61_1, stackIn_61_2, stackIn_62_3);
           }

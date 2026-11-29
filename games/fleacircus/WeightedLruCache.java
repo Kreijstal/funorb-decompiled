@@ -69,18 +69,18 @@ final class WeightedLruCache {
           try {
             var6 = null;
             var7 = null;
-            if (null != mh.field_x.field_q) {
-              MouseInputHandler.field_c = new BufferedRandomAccessFile(mh.field_x.field_q, 5200, 0);
-              mh.field_x.field_q = null;
-              var6 = new SectorCacheStore(255, MouseInputHandler.field_c, new BufferedRandomAccessFile(mh.field_x.field_t, 12000, 0), 2097152);
+            if (null != PasswordTextPainter.field_x.field_q) {
+              MouseInputHandler.field_c = new BufferedRandomAccessFile(PasswordTextPainter.field_x.field_q, 5200, 0);
+              PasswordTextPainter.field_x.field_q = null;
+              var6 = new SectorCacheStore(255, MouseInputHandler.field_c, new BufferedRandomAccessFile(PasswordTextPainter.field_x.field_t, 12000, 0), 2097152);
             }
             if (MouseInputHandler.field_c != null) {
               if (StartupScreenState.field_c == null) {
-                StartupScreenState.field_c = new BufferedRandomAccessFile[mh.field_x.field_l.length];
+                StartupScreenState.field_c = new BufferedRandomAccessFile[PasswordTextPainter.field_x.field_l.length];
               }
               if (StartupScreenState.field_c[param1] == null) {
-                StartupScreenState.field_c[param1] = new BufferedRandomAccessFile(mh.field_x.field_l[param1], 12000, 0);
-                mh.field_x.field_l[param1] = null;
+                StartupScreenState.field_c[param1] = new BufferedRandomAccessFile(PasswordTextPainter.field_x.field_l[param1], 12000, 0);
+                PasswordTextPainter.field_x.field_l[param1] = null;
               }
               var7 = new SectorCacheStore(param1, MouseInputHandler.field_c, StartupScreenState.field_c[param1], 2097152);
             }

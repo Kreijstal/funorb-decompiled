@@ -1,31 +1,31 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mh extends OutlinedTextPainter {
+final class PasswordTextPainter extends OutlinedTextPainter {
     static PlatformTaskDispatcher field_x;
     static int field_w;
     static int field_u;
     static String field_v;
     static int[] field_y;
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void setNoticePaletteColors(int param0, int param1, int param2, int param3) {
         if (param1 == 1) {
-          fb.field_c = param0;
+          ClientNoticeContent.field_c = param0;
           IndexedSpriteState.field_j = param3;
           AlternateUsernameLoginCredentials.field_n = param2;
           return;
         }
-        mh.resetStaticState(124);
-        fb.field_c = param0;
+        PasswordTextPainter.resetStaticState(124);
+        ClientNoticeContent.field_c = param0;
         IndexedSpriteState.field_j = param3;
         AlternateUsernameLoginCredentials.field_n = param2;
     }
 
-    mh(int param0) {
+    PasswordTextPainter(int param0) {
         this(ug.field_e, param0);
     }
 
-    private mh(BitmapFont param0, int param1) {
+    private PasswordTextPainter(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 

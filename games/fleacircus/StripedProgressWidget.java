@@ -179,7 +179,7 @@ final class StripedProgressWidget extends UiComponent {
         try {
           var1_int = 0;
           var2 = 0;
-          while (SecondaryNodeDeque.b(-113)) {
+          while (SecondaryNodeDeque.pollKeyboardEvent(-113)) {
             TutorialAndNoticeDrawing.field_a.handleVerticalNavigation(0);
             if (TutorialAndNoticeDrawing.field_a.isActivationRequested(-66)) {
               var1_int = 1;
@@ -213,7 +213,7 @@ final class StripedProgressWidget extends UiComponent {
           }
           if (var3 == 0 &&
             2 == IntrusiveDeque.field_a) {
-            var4 = -LoginBufferState.field_h + lj.correctedCurrentTimeMillis((byte) -38);
+            var4 = -LoginBufferState.field_h + CorrectedClock.correctedCurrentTimeMillis((byte) -38);
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (var6 <= 0) {
               GameAppletSupport.showClientNotice(5, 1, true);

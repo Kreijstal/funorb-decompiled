@@ -11,9 +11,9 @@ abstract class MouseWheelInput {
 
     abstract int pollRotation(int param0);
 
-    final static int c(int param0) {
+    final static int getNoticeContentHeight(int param0) {
         if (param0 != 24178) {
-          MouseWheelInput.c(61);
+          MouseWheelInput.getNoticeContentHeight(61);
           return ProxyAuthenticationRequiredException.field_d;
         }
         return ProxyAuthenticationRequiredException.field_d;

@@ -73,7 +73,7 @@ final class AsyncUrlDownload implements Runnable {
               var3 = var4.getOutputStream();
               var3.write(17);
               var5 = (CharSequence) ((Object) ("JAGGRAB " + this.field_c.getFile() + "\n\n"));
-              var3.write(ea.encodeCp1252Bytes(-18428, var5));
+              var3.write(AppletSettingsSupport.encodeCp1252Bytes(-18428, var5));
               this.field_b = new DataInputStream(var4.getInputStream());
             }
             this.field_d.position = 0;
@@ -117,7 +117,7 @@ final class AsyncUrlDownload implements Runnable {
         if (param0 != 0) {
           return;
         }
-        System.out.println("Error: " + tj.replaceAllOccurrences("%0a", param1, "\n", (byte) -66));
+        System.out.println("Error: " + CurrentLevelState.replaceAllOccurrences("%0a", param1, "\n", (byte) -66));
     }
 
     final static void clearMeshDepthBucketCounts(byte param0) {
@@ -229,7 +229,7 @@ final class AsyncUrlDownload implements Runnable {
         try {
           AccountRequestState.field_c = param2;
           ge.field_h = param0;
-          qg.field_b = param1;
+          FleaPositionState.field_b = param1;
           ub.field_a = param4;
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "sk.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');

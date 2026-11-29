@@ -120,10 +120,10 @@ final class OutgoingPacketState {
               var3 = var3 + param0;
             }
             AsyncUrlDownload.printClientError(param2 ^ param2, var3);
-            var7 = tj.replaceAllOccurrences(":", var3, "%3a", (byte) -66);
-            var8 = tj.replaceAllOccurrences("@", var7, "%40", (byte) -66);
-            var9 = tj.replaceAllOccurrences("&", var8, "%26", (byte) -66);
-            var10 = tj.replaceAllOccurrences("#", var9, "%23", (byte) -66);
+            var7 = CurrentLevelState.replaceAllOccurrences(":", var3, "%3a", (byte) -66);
+            var8 = CurrentLevelState.replaceAllOccurrences("@", var7, "%40", (byte) -66);
+            var9 = CurrentLevelState.replaceAllOccurrences("&", var8, "%26", (byte) -66);
+            var10 = CurrentLevelState.replaceAllOccurrences("#", var9, "%23", (byte) -66);
             if (IncomingPacketSupport.field_d == null) {
               return;
             }
@@ -212,11 +212,11 @@ final class OutgoingPacketState {
           var3 = -15 % ((-48 - param0) / 60);
           var4 = 0;
           while (var4 < ContextualRuntimeException.field_g.length) {
-            ContextualRuntimeException.field_g[var4] = ValidationStatusIcon.field_O[ModalDialog.a((byte) -115, new Random(), ValidationStatusIcon.field_O.length)];
+            ContextualRuntimeException.field_g[var4] = ValidationStatusIcon.field_O[ModalDialog.nextBoundedRandomInt((byte) -115, new Random(), ValidationStatusIcon.field_O.length)];
             {
               while ((null == AccountCreationResultPanel.field_tb[var4] ||
                 AccountCreationResultPanel.field_tb[var4] == ContextualRuntimeException.field_g[var4])) {
-                AccountCreationResultPanel.field_tb[var4] = ValidationStatusIcon.field_O[ModalDialog.a((byte) -115, new Random(), ValidationStatusIcon.field_O.length)];
+                AccountCreationResultPanel.field_tb[var4] = ValidationStatusIcon.field_O[ModalDialog.nextBoundedRandomInt((byte) -115, new Random(), ValidationStatusIcon.field_O.length)];
               }
               {
                 var4++;
@@ -229,14 +229,14 @@ final class OutgoingPacketState {
           DequeWidgetContainer.field_A.field_z = -1;
           AccountRegistrationPanel.field_L = new FireworkEmitter(3, 1560);
           GzipDecompressor.field_b = new FireworkEmitter(6, 165);
-          fb.field_a = new FireworkEmitter(3, 4715);
+          ClientNoticeContent.field_a = new FireworkEmitter(3, 4715);
           IndexedSpriteState.field_i = new FireworkEmitter(3, 1560);
           FireworkEmitter.field_e = new FireworkEmitter(6, 165);
           CrossfadingMidiPcmStream.field_z = new FireworkEmitter(3, 4715);
           for (var3Lifetime1 = 0; AccountRegistrationPanel.field_L.field_d.length > var3Lifetime1; var3Lifetime1++) {
             AccountRegistrationPanel.field_L.field_d[var3Lifetime1] = var3Lifetime1 * 65536;
             IndexedSpriteState.field_i.field_d[var3Lifetime1] = var3Lifetime1 * 65536;
-            fb.field_a.field_d[var3Lifetime1] = 65792 * var3Lifetime1;
+            ClientNoticeContent.field_a.field_d[var3Lifetime1] = 65792 * var3Lifetime1;
             CrossfadingMidiPcmStream.field_z.field_d[var3Lifetime1] = 65792 * var3Lifetime1;
           }
           return;

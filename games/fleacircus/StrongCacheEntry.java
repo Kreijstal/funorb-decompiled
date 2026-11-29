@@ -81,7 +81,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             var9 = 0;
             var10 = 0;
             while (var8 > var9) {
-              var11 = mh.field_y[var9];
+              var11 = PasswordTextPainter.field_y[var9];
               var6[0][var10] = SocketConnector.field_c[var11];
               var19[0][var10 * 4] = jl.field_b[var11];
               var19[0][1 + var10 * 4] = kk.field_b[var11];
@@ -99,7 +99,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             var14 = 0;
             var10Lifetime1 = var14;
             while (var9Lifetime1 < var8) {
-              var11Lifetime1 = mh.field_y[var5 + var9Lifetime1];
+              var11Lifetime1 = PasswordTextPainter.field_y[var5 + var9Lifetime1];
               var6[1][var14] = SocketConnector.field_c[var11Lifetime1];
               var19[1][var14 * 4] = jl.field_b[var11Lifetime1];
               var19[1][var14 * 4 + 1] = kk.field_b[var11Lifetime1];

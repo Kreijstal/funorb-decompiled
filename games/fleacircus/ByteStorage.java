@@ -189,10 +189,10 @@ abstract class ByteStorage {
           return;
         }
         try {
-          tg.field_i = AudioOutput.createOutput(param5, param6, 1, param0);
-          qg.field_f = new PcmStreamMixer();
+          TrigonometricLookupTables.field_i = AudioOutput.createOutput(param5, param6, 1, param0);
+          FleaPositionState.field_f = new PcmStreamMixer();
           SoundCache.field_c = param0 * 1000 / param4;
-          tg.field_i.setRootStream(qg.field_f);
+          TrigonometricLookupTables.field_i.setRootStream(FleaPositionState.field_f);
           DebouncedFieldValidator.field_h = param1;
           DebouncedFieldValidator.field_h.setMusicMasterVolume(17, CrossfadingMidiPcmStream.field_D);
           ModalDialog.field_J.setRootStream(DebouncedFieldValidator.field_h);

@@ -28,7 +28,7 @@ final class IncomingPacketSupport {
           if (ResourceArchive.field_k != QuickChatParameterType.field_b) {
             return false;
           }
-          var2_long = lj.correctedCurrentTimeMillis((byte) -83);
+          var2_long = CorrectedClock.correctedCurrentTimeMillis((byte) -83);
           if (RichTextWidget.field_P != 0 &&
             0 > HighscorePlayerEntry.field_h) {
             var4_ref_ha = (DelayedInboundPacket) (ImageProducerRasterBuffer.field_n.beginForward((byte) 47));

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nb {
+final class AccountDialogState {
     static ModalDialogHost field_a;
     static BitmapFont field_c;
     static PcmSample field_f;
@@ -21,7 +21,7 @@ final class nb {
         var3 = fleas.field_A ? 1 : 0;
         try {
           if (param0) {
-            nb.clearStaticReferences((byte) -101);
+            AccountDialogState.clearStaticReferences((byte) -101);
           }
           if (!DiskArchiveRequest.isOfflineMode((byte) 65)) {
             if (!IntrusiveDeque.field_b) {
@@ -43,8 +43,8 @@ final class nb {
                 }
                 if (FireworkEmitter.field_a[var2] != null &&
                   FireworkEmitter.field_a[var2].field_p) {
-                  if (FireworkEmitter.field_a[var2].field_m[0] > hj.field_a[var2]) {
-                    hj.field_a[var2] = FireworkEmitter.field_a[var2].field_m[0];
+                  if (FireworkEmitter.field_a[var2].field_m[0] > LevelUnlockState.field_a[var2]) {
+                    LevelUnlockState.field_a[var2] = FireworkEmitter.field_a[var2].field_m[0];
                   }
                   var1_int++;
                 }
@@ -77,7 +77,7 @@ final class nb {
 
     final static double lookupCosineRadians(double param0, int param1) {
         int var3 = 70 / ((-56 - param1) / 63);
-        return tg.field_c[65535 & (int)(32768.0 * param0 / 3.141592653589793)];
+        return TrigonometricLookupTables.field_c[65535 & (int)(32768.0 * param0 / 3.141592653589793)];
     }
 
     final static int wrapTextToWidth(String param0, int param1, BitmapFont param2, String[] param3, int param4) {

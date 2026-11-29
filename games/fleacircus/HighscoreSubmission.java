@@ -132,8 +132,8 @@ final class HighscoreSubmission extends IntrusiveNode {
         try {
           this.field_j = param2;
           this.field_i = param1;
-          fieldTemp$0 = pg.field_e;
-          pg.field_e = pg.field_e + 1;
+          fieldTemp$0 = Cp1252BufferSupport.field_e;
+          Cp1252BufferSupport.field_e = Cp1252BufferSupport.field_e + 1;
           this.field_s = 65535 & fieldTemp$0;
           this.field_v = param4;
           this.field_m = param5;

@@ -189,8 +189,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           var8Lifetime1++;
         }
         DelayedInboundPacket.field_i.draw(param1 + this.field_u - 90, param0 + 10);
-        ValidatedTextField.a(RasterStateSnapshot.field_m, param0 + 35, param1 + 5, (byte) 126, this.field_u - 10);
-        ValidatedTextField.a(ki.field_c, -22 + (param0 + this.field_j), param1, (byte) -126, this.field_u);
+        ValidatedTextField.drawHorizontalThreeSlice(RasterStateSnapshot.field_m, param0 + 35, param1 + 5, (byte) 126, this.field_u - 10);
+        ValidatedTextField.drawHorizontalThreeSlice(ki.field_c, -22 + (param0 + this.field_j), param1, (byte) -126, this.field_u);
         var6Lifetime2 = 127;
         var4Lifetime2 = this.field_j - 79;
         var5Lifetime2 = 169;

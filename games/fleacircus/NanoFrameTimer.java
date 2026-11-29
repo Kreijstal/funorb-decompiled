@@ -23,7 +23,7 @@ final class NanoFrameTimer extends FrameTimer {
         return 0L;
     }
 
-    final static String a(byte param0, int param1, int param2) {
+    final static String formatPageCount(byte param0, int param1, int param2) {
         if (param0 != 85) {
           NanoFrameTimer.c((byte) -64);
         }

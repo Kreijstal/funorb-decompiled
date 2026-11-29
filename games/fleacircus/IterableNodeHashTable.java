@@ -71,7 +71,7 @@ final class IterableNodeHashTable implements Iterable {
           if (null != OutlinedTextPainter.field_r) {
             return;
           }
-          if (sc.field_a) {
+          if (KeyboardSnapshotSupport.field_a) {
             GameAppletSupport.showClientNotice(var2, 1, param0);
           }
           return;
@@ -84,7 +84,7 @@ final class IterableNodeHashTable implements Iterable {
           if (null != OutlinedTextPainter.field_r) {
             return;
           }
-          if (!sc.field_a) {
+          if (!KeyboardSnapshotSupport.field_a) {
             return;
           }
           GameAppletSupport.showClientNotice(var2Lifetime1, 1, param0);
@@ -97,7 +97,7 @@ final class IterableNodeHashTable implements Iterable {
         if (null != OutlinedTextPainter.field_r) {
           return;
         }
-        if (!sc.field_a) {
+        if (!KeyboardSnapshotSupport.field_a) {
           return;
         }
         GameAppletSupport.showClientNotice(var2Lifetime2, 1, param0);

@@ -12,7 +12,7 @@ final class MeshMaterial {
         }
         MouseWheelInput.field_d = true;
         NetworkArchiveRequest.field_D = true;
-        nb.field_a.closeAllDialogs(-106);
+        AccountDialogState.field_a.closeAllDialogs(-106);
         SecondaryNodeDeque.a(ReconnectOverlaySupport.field_c, false, false);
     }
 

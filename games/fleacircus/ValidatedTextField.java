@@ -30,7 +30,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static void s(int param0) {
+    final static void resetTooltipTracking(int param0) {
         FadingTooltip.field_w = false;
         EditableTextField.field_S = 0;
         ByteArrayPoolSupport.field_b = null;
@@ -49,7 +49,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         return this.field_W;
     }
 
-    final static void a(RgbSprite[] param0, int param1, int param2, byte param3, int param4) {
+    final static void drawHorizontalThreeSlice(RgbSprite[] param0, int param1, int param2, byte param3, int param4) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -114,7 +114,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static void a(ResourceArchive param0, int param1, ResourceArchive param2) {
+    final static void setMembershipBenefitsArchives(ResourceArchive param0, int param1, ResourceArchive param2) {
         try {
           if (param1 != 1) {
             field_Y = 0.266666013076163;

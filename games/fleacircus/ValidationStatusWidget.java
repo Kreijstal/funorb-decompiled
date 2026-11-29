@@ -93,7 +93,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var36 = null;
         var13 = fleas.field_A ? 1 : 0;
         var6 = this.field_S.getValidationStatus(false);
-        if (ea.field_b == var6) {
+        if (AppletSettingsSupport.field_b == var6) {
           var17 = AccountDialogSupport.field_b;
           if (!var17.equals(this.field_i)) {
             this.field_i = var17;
@@ -103,7 +103,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var40 = (TextWidgetRenderer) ((Object) this.field_p);
             var9 = param1 + this.field_y;
             var10 = var40.getTextOriginY(param0, (UiComponent) (this), (byte) -59) + (var40.getTextLayout((UiComponent) (this), (byte) -35).getLayoutHeight(param2) >> 1);
-            if (ea.field_b != var6 &&
+            if (AppletSettingsSupport.field_b != var6 &&
               var6 != ArchiveNetworkClient.field_e) {
               if (var6 == LabeledWidgetContainer.field_K) {
                 var19 = GameMenuController.field_h[2];
@@ -139,7 +139,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var41 = (TextWidgetRenderer) ((Object) this.field_p);
           var9Lifetime3 = param1 + this.field_y;
           var10Lifetime3 = var41.getTextOriginY(param0, (UiComponent) (this), (byte) -59) + (var41.getTextLayout((UiComponent) (this), (byte) -35).getLayoutHeight(param2) >> 1);
-          if (ea.field_b != var6 &&
+          if (AppletSettingsSupport.field_b != var6 &&
             var6 != ArchiveNetworkClient.field_e) {
             if (var6 == LabeledWidgetContainer.field_K) {
               var23 = GameMenuController.field_h[2];
@@ -192,7 +192,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var43 = (TextWidgetRenderer) ((Object) this.field_p);
           var9Lifetime1 = param1 + this.field_y;
           var10Lifetime1 = var43.getTextOriginY(param0, (UiComponent) (this), (byte) -59) + (var43.getTextLayout((UiComponent) (this), (byte) -35).getLayoutHeight(param2) >> 1);
-          if (ea.field_b != var6Lifetime1 &&
+          if (AppletSettingsSupport.field_b != var6Lifetime1 &&
             var6Lifetime1 != ArchiveNetworkClient.field_e) {
             if (var6Lifetime1 == LabeledWidgetContainer.field_K) {
               var37 = GameMenuController.field_h[2];
@@ -238,7 +238,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var42 = (TextWidgetRenderer) ((Object) this.field_p);
         var9Lifetime2 = param1 + this.field_y;
         var10Lifetime2 = var42.getTextOriginY(param0, (UiComponent) (this), (byte) -59) + (var42.getTextLayout((UiComponent) (this), (byte) -35).getLayoutHeight(param2) >> 1);
-        if (ea.field_b == var6Lifetime2) {
+        if (AppletSettingsSupport.field_b == var6Lifetime2) {
           var27 = GameMenuController.field_h[0];
           var11Lifetime2 = var27.field_x << 1;
           var12Lifetime2 = var27.field_r << 1;

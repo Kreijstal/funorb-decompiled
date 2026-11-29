@@ -61,14 +61,14 @@ final class QuickChatPhraseRepository {
         try {
           RichTextLayout.field_f = MenuControl.field_p.field_b;
           if (fleas.field_E == 0 &&
-            tj.field_a >= 15 && (DiskArchiveRequest.isOfflineMode((byte) 55) ||
+            CurrentLevelState.field_a >= 15 && (DiskArchiveRequest.isOfflineMode((byte) 55) ||
             !(MusicPatch.field_q > 0))) {
             ImageProducerRasterBuffer.field_m = ValidatedTextField.field_V;
             PendingBinarySubmission.switchMenuScreen(7, false, -72);
             return;
           }
-          var1_int = tj.field_a;
-          if (tj.field_a >= LevelBackgroundSprites.field_c[fleas.field_E].length) {
+          var1_int = CurrentLevelState.field_a;
+          if (CurrentLevelState.field_a >= LevelBackgroundSprites.field_c[fleas.field_E].length) {
             var1_int = -1 + LevelBackgroundSprites.field_c[fleas.field_E].length;
           }
           var2 = DisplayMode.field_e.length * var1_int / AwardListRequest.field_m[fleas.field_E].length;
@@ -82,16 +82,16 @@ final class QuickChatPhraseRepository {
           AwtRasterBuffer.loadCurrentLevelBoard((byte) 84);
           AlternateUsernameLoginCredentials.resetFleaSpawnState(4);
           ProxyAuthenticationRequiredException.field_b = 6000;
-          fb.field_e = new int[100];
+          ClientNoticeContent.field_e = new int[100];
           PendingBinarySubmission.field_n = true;
-          pg.field_f = -60;
+          Cp1252BufferSupport.field_f = -60;
           DiskArchiveRequest.field_y = -250;
           ProxySocketConnector.field_l = 0;
-          lj.field_c = new int[100];
+          CorrectedClock.field_c = new int[100];
           GzipDecompressor.field_d = -1;
           nc.field_a = new int[100];
           ArchiveSourceManager.field_h = 0;
-          mh.field_u = 1;
+          PasswordTextPainter.field_u = 1;
           for (var3 = 0; 100 > var3; var3++) {
             nc.field_a[var3] = -1000;
           }

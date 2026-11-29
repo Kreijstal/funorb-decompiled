@@ -153,8 +153,8 @@ final class ArchiveLoadStep {
             field_b = (int[]) null;
           }
           var62 = field_b;
-          var63 = lj.field_j;
-          var61 = nb.field_d;
+          var63 = CorrectedClock.field_j;
+          var61 = AccountDialogState.field_d;
           for (var13 = 0; var13 < param7.field_p; var13++) {
             var14 = param1 * var61[var13] + param6 * var62[var13] + var63[var13] * param5 >> 8;
             if (0 > var14) {

@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class m {
+final class NoticeActionState {
     static volatile int field_a;
     static HighscoreTableRequest field_b;
     static int[] field_c;
 
-    final static String[] a(char param0, int param1, String param2) {
+    final static String[] splitOnCharacter(char param0, int param1, String param2) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;

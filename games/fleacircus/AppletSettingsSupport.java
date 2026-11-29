@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ea {
+final class AppletSettingsSupport {
     static String field_c;
     static int field_a;
     static LoginPacketSupport field_b;
@@ -19,7 +19,7 @@ final class ea {
           String var5Lifetime5;
           String var5Lifetime6;
           try {
-            lj.field_g = param2;
+            CorrectedClock.field_g = param2;
             try {
               if (param0 != 376) {
                 field_b = (LoginPacketSupport) null;
@@ -36,7 +36,7 @@ final class ea {
               if (0 == param2.length()) {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               } else {
-                var5Lifetime6 = var7 + "; Expires=" + LoginPacketSupport.formatCookieExpiryDate((byte) -116, lj.correctedCurrentTimeMillis((byte) -75) + 94608000000L) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var7 + "; Expires=" + LoginPacketSupport.formatCookieExpiryDate((byte) -116, CorrectedClock.correctedCurrentTimeMillis((byte) -75) + 94608000000L) + "; Max-Age=" + 94608000L;
               }
               JavaScriptBridge.evaluate("document.cookie=\"" + var5Lifetime6 + "\"", -28924, param1);
             } catch (Throwable throwable) {
@@ -93,7 +93,7 @@ final class ea {
           Object[] var5 = null;
           if (param0 != 8216) {
             var4 = (String) null;
-            ea.writeAppletSettingsCookie(50, (java.applet.Applet) null, (String) null);
+            AppletSettingsSupport.writeAppletSettingsCookie(50, (java.applet.Applet) null, (String) null);
           }
           try {
             var1 = Runtime.class.getMethod("maxMemory", new Class[]{});
@@ -135,7 +135,7 @@ final class ea {
         try {
           var2_int = param1.length();
           if (param0 != -18428) {
-            ea.drawOffsetTileHighlight(107, (byte) 40, -41, 107, -6, 86);
+            AppletSettingsSupport.drawOffsetTileHighlight(107, (byte) 40, -41, 107, -6, 86);
           }
           var3 = new byte[var2_int];
           for (var4 = 0; var4 < var2_int; var4++) {

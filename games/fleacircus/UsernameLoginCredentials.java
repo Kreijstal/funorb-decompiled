@@ -32,7 +32,7 @@ class UsernameLoginCredentials extends LoginCredentials {
         field_h = null;
     }
 
-    final static int a(byte param0) {
+    final static int getNoticeContentWidth(byte param0) {
         int var1 = -20 / ((-69 - param0) / 49);
         return DialogMessagePane.field_K - MidiPcmStream.field_M;
     }

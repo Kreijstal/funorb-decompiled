@@ -32,8 +32,8 @@ final class qi {
         var10 = fleas.field_A ? 1 : 0;
         try {
           var7_int = GameAppletSupport.alignLengthToEightBytes(param6 ^ 104, param1);
-          if (null == vk.field_N) {
-            vk.field_N = new java.security.SecureRandom();
+          if (null == CheckboxWidget.field_N) {
+            CheckboxWidget.field_N = new java.security.SecureRandom();
           }
           var13 = new int[4];
           var12 = var13;
@@ -42,7 +42,7 @@ final class qi {
             return;
           }
           for (var9 = 0; var9 < 4; var9++) {
-            var8[var9] = vk.field_N.nextInt();
+            var8[var9] = CheckboxWidget.field_N.nextInt();
           }
           if (null == TintedButtonPainter.field_x ||
             !(var7_int <= TintedButtonPainter.field_x.payload.length)) {
@@ -140,8 +140,8 @@ final class qi {
           var10 = new PacketBuffer(param0);
           var3 = var10.readUnsignedByte(false);
           var4 = var10.readInt((byte) 123);
-          if (0 <= var4 && (0 == lj.field_b ||
-            !(var4 > lj.field_b))) {
+          if (0 <= var4 && (0 == CorrectedClock.field_b ||
+            !(var4 > CorrectedClock.field_b))) {
             if (var3 == 0) {
               var14 = new byte[var4];
               var12 = var14;
@@ -151,8 +151,8 @@ final class qi {
               return stackIn_23_0;
             }
             var5_int = var10.readInt((byte) 126);
-            if (0 <= var5_int && (lj.field_b == 0 ||
-              !(lj.field_b < var5_int))) {
+            if (0 <= var5_int && (CorrectedClock.field_b == 0 ||
+              !(CorrectedClock.field_b < var5_int))) {
               var13 = new byte[var5_int];
               var11 = var13;
               var6 = var11;

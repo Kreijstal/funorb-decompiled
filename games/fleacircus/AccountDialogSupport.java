@@ -25,12 +25,12 @@ final class AccountDialogSupport {
           }
           var3_int = 0;
           var4 = GuestPlayConfirmationForm.field_H;
-          while (var3_int < fb.field_d.length) {
-            var5 = m.field_c[var3_int];
+          while (var3_int < ClientNoticeContent.field_d.length) {
+            var5 = NoticeActionState.field_c[var3_int];
             if (0 > var5) {
               var4 = var4 + IndexedSpriteState.field_f;
             } else {
-              var6 = TerrainBackdropSprites.measureMenuTextWidth(3, fb.field_d[var3_int], true);
+              var6 = TerrainBackdropSprites.measureMenuTextWidth(3, ClientNoticeContent.field_d[var3_int], true);
               var7 = DiskCacheWorker.field_b - (var6 >> 1);
               var4 = var4 + GrowableIntArray.field_c;
               if (IntrusiveNode.containsPointInRectangle(var4, StatefulWidgetPainter.field_t + (ge.field_h << 1), var6 + (AccountRequestState.field_c << 1), true, var7 - AccountRequestState.field_c, param0, param1)) {
@@ -111,7 +111,7 @@ final class AccountDialogSupport {
           }
           var4_int = param1.getGroupIdByName(param3, (byte) -100);
           var5 = param1.getFileIdByName(param0, (byte) -15, var4_int);
-          stackIn_4_0 = ArchiveNetworkClient.a(-37, var5, var4_int, param1);
+          stackIn_4_0 = ArchiveNetworkClient.loadRgbSpriteFramesById(-37, var5, var4_int, param1);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -161,7 +161,7 @@ final class AccountDialogSupport {
           return;
         }
         try {
-          sc.writeAchievementUnlockRequest(param1, param0, 1);
+          KeyboardSnapshotSupport.writeAchievementUnlockRequest(param1, param0, 1);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "bg.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

@@ -52,7 +52,7 @@ final class FramedCheckboxPainter implements ComponentLayout {
             var8.drawAdditive(var6_int + (1 + (param3.field_u - var8.field_x >> 1)), (-var8.field_r + param3.field_j >> 1) + (var7 + 1), 256);
           }
           if (param3.isFocused(1)) {
-            ek.drawClippedDottedRectangle(param3.field_j - 4, 2 + var6_int, 2 + var7, 1, -4 + param3.field_u);
+            ReconnectDialogSupport.drawClippedDottedRectangle(param3.field_j - 4, 2 + var6_int, 2 + var7, 1, -4 + param3.field_u);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

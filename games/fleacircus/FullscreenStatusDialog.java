@@ -67,13 +67,13 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         if (param0 >= -118) {
           return;
         }
-        nb.field_a.closeAllDialogs(-72);
+        AccountDialogState.field_a.closeAllDialogs(-72);
         if (ProxyAuthenticationRequiredException.field_g != null) {
-          nb.field_a.showDialog(ProxyAuthenticationRequiredException.field_g, (byte) -35);
+          AccountDialogState.field_a.showDialog(ProxyAuthenticationRequiredException.field_g, (byte) -35);
           return;
         }
-        ProxyAuthenticationRequiredException.field_g = new ProgressDialog(nb.field_a, ResourceArchive.field_e);
-        nb.field_a.showDialog(ProxyAuthenticationRequiredException.field_g, (byte) -35);
+        ProxyAuthenticationRequiredException.field_g = new ProgressDialog(AccountDialogState.field_a, ResourceArchive.field_e);
+        AccountDialogState.field_a.showDialog(ProxyAuthenticationRequiredException.field_g, (byte) -35);
     }
 
     public final void onWidgetActivated(int param0, int param1, int param2, int param3, InteractiveWidget param4) {
@@ -117,18 +117,18 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var3 = null;
-          if (param1 != tg.field_h) {
-            if (param1 == fb.field_g) {
+          if (param1 != TrigonometricLookupTables.field_h) {
+            if (param1 == ClientNoticeContent.field_g) {
               this.field_j = this.field_j + 10;
               var3 = HuffmanDecoder.field_c;
-              if (al.a(-83)) {
+              if (al.canUseAdaptiveSize(-83)) {
                 this.field_j = this.field_j + 20;
                 var3 = PcmOutputWorker.field_e;
               }
             } else {
               if (param1 == ge.field_c) {
                 this.field_j = this.field_j + 30;
-                var3 = tg.field_a;
+                var3 = TrigonometricLookupTables.field_a;
               }
             }
           } else {
@@ -139,7 +139,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.field_j = 80;
           var4.field_z = 50;
           var4.field_y = 0;
-          var4.field_p = (ComponentLayout) ((Object) new DefaultTextWidgetRenderer(nb.field_c, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
+          var4.field_p = (ComponentLayout) ((Object) new DefaultTextWidgetRenderer(AccountDialogState.field_c, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(var4, (byte) -102);
           this.field_cb = this.createCloseButton(-28732, RichTextWidget.field_O, (WidgetEventListener) (this));
           return;

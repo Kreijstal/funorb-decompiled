@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ue {
+final class GouraudSpanRenderer {
     static String field_b;
     static LoginProtocolState field_c;
     static int[] field_a;
     static int field_d;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int param7, int param8, int[] param9) {
+    final static void blendHalfRgbGradientSpan(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int param7, int param8, int[] param9) {
         int[] var10 = null;
         RuntimeException var10_ref = null;
         int var11 = 0;
@@ -31,7 +31,7 @@ final class ue {
                 return;
               }
               var17 = (RgbSprite[]) null;
-              ue.a((byte) 49, (RgbSprite[]) null);
+              GouraudSpanRenderer.setMembershipSlideshowSprites((byte) 49, (RgbSprite[]) null);
               return;
             }
             var18 = param9;
@@ -41,7 +41,7 @@ final class ue {
             var13 = param6;
             var14 = param3;
             var15 = var18[var11] >> 1 & 8355711;
-            var10[var11] = (sc.bitwiseAnd(33423528, var14) >> 17) + (sc.bitwiseAnd(65280, var13 >> 9) + (sc.bitwiseAnd(var12, 33423360) >> 1)) + var15;
+            var10[var11] = (KeyboardSnapshotSupport.bitwiseAnd(33423528, var14) >> 17) + (KeyboardSnapshotSupport.bitwiseAnd(65280, var13 >> 9) + (KeyboardSnapshotSupport.bitwiseAnd(var12, 33423360) >> 1)) + var15;
             param2 = param2 + param8;
             param0++;
             param6 = param6 + param7;
@@ -61,7 +61,7 @@ final class ue {
         }
     }
 
-    final static void a(byte param0, RgbSprite[] param1) {
+    final static void setMembershipSlideshowSprites(byte param0, RgbSprite[] param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         RuntimeException stackIn_7_0 = null;

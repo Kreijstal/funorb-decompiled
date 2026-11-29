@@ -17,14 +17,14 @@ final class GzipDecompressor {
     final static int a(boolean param0, int param1, int param2, int param3) {
         if (param2 != 10) {
           GzipDecompressor.a(109);
-          return fb.pollAccountInterfaceInput(-122);
+          return ClientNoticeContent.pollAccountInterfaceInput(-122);
         }
-        return fb.pollAccountInterfaceInput(-122);
+        return ClientNoticeContent.pollAccountInterfaceInput(-122);
     }
 
     final static void a(int param0) {
         DisplayNameSelectionPanel.field_M = TextHotspotBounds.getDefaultWidgetTheme((byte) 105);
-        nb.field_a = new ModalDialogHost();
+        AccountDialogState.field_a = new ModalDialogHost();
         WhirlpoolHasher.openLoginForm(true, true, 30);
         if (param0 >= -53) {
           GzipDecompressor.a(true, 123, -100, 21);

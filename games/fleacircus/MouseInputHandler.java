@@ -67,15 +67,15 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         try {
           if (ChatMessage.field_i != null) {
-            m.field_a = 0;
-            fb.field_b = param0.getX();
+            NoticeActionState.field_a = 0;
+            ClientNoticeContent.field_b = param0.getX();
             CrossfadingMidiPcmStream.field_s = param0.getY();
-            lj.correctedCurrentTimeMillis((byte) -88);
+            CorrectedClock.correctedCurrentTimeMillis((byte) -88);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
-              vk.field_O = 1;
+              CheckboxWidget.field_O = 1;
               StripedProgressWidget.field_J = 1;
             } else {
-              vk.field_O = 2;
+              CheckboxWidget.field_O = 2;
               StripedProgressWidget.field_J = 2;
             }
             var2_int = param0.getModifiers();
@@ -109,8 +109,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
           if (ChatMessage.field_i != null) {
-            m.field_a = 0;
-            gd.field_a = param0.getX();
+            NoticeActionState.field_a = 0;
+            MouseXState.field_a = param0.getX();
             AccountNameAvailabilityValidator.field_p = param0.getY();
             WeightedLruCache.field_a = true;
           }
@@ -155,8 +155,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (ChatMessage.field_i == null) {
             return;
           }
-          m.field_a = 0;
-          gd.field_a = param0.getX();
+          NoticeActionState.field_a = 0;
+          MouseXState.field_a = param0.getX();
           AccountNameAvailabilityValidator.field_p = param0.getY();
           WeightedLruCache.field_a = true;
           return;
@@ -184,8 +184,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (ChatMessage.field_i == null) {
             return;
           }
-          m.field_a = 0;
-          gd.field_a = -1;
+          NoticeActionState.field_a = 0;
+          MouseXState.field_a = -1;
           AccountNameAvailabilityValidator.field_p = -1;
           WeightedLruCache.field_a = true;
           return;
@@ -206,8 +206,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseDragged(java.awt.event.MouseEvent param0) {
         try {
           if (null != ChatMessage.field_i) {
-            m.field_a = 0;
-            gd.field_a = param0.getX();
+            NoticeActionState.field_a = 0;
+            MouseXState.field_a = param0.getX();
             AccountNameAvailabilityValidator.field_p = param0.getY();
             WeightedLruCache.field_a = true;
           }
@@ -225,7 +225,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         try {
           if (ChatMessage.field_i != null) {
-            m.field_a = 0;
+            NoticeActionState.field_a = 0;
             StripedProgressWidget.field_J = 0;
             WeightedLruCache.field_a = true;
             var2_int = param0.getModifiers();

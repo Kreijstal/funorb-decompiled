@@ -196,9 +196,9 @@ final class AccountCreationStage {
               OutgoingPacketState.field_b.backpatchShortLength((byte) 121, -var10 + OutgoingPacketState.field_b.position);
             }
             SingleChildWidgetContainer.b((byte) 41, -1);
-            ResourceArchive.field_k = ue.field_c;
+            ResourceArchive.field_k = GouraudSpanRenderer.field_c;
           }
-          if (ResourceArchive.field_k == ue.field_c &&
+          if (ResourceArchive.field_k == GouraudSpanRenderer.field_c &&
             ArchiveProvider.ensureIncomingBytes(1, true)) {
             var9Lifetime1 = AccountRequestState.field_a.readUnsignedByte(false);
             AccountRequestState.field_a.position = 0;
@@ -216,7 +216,7 @@ final class AccountCreationStage {
                 return stackIn_35_0;
               }
               if (var9Lifetime1 != 99) {
-                ResourceArchive.field_k = gd.field_b;
+                ResourceArchive.field_k = MouseXState.field_b;
                 SoundEffectPlayback.field_l = -1;
                 CanvasRasterSupport.field_a = var9Lifetime1;
               } else {
@@ -243,14 +243,14 @@ final class AccountCreationStage {
               }
             }
           }
-          if (ResourceArchive.field_k == gd.field_b &&
+          if (ResourceArchive.field_k == MouseXState.field_b &&
             ByteArrayPoolSupport.hasCompleteIncomingPacket(param1 - 14911)) {
             if (CanvasRasterSupport.field_a != 255) {
               QuickChatParameterType.field_a = AccountRequestState.field_a.readString(param1 - 15021);
             } else {
               var9_ref_String = AccountRequestState.field_a.readNullableString((byte) -115);
               if (var9_ref_String != null) {
-                ea.writeAppletSettingsCookie(376, BoundedRandomAccessFile.getApplet((byte) -93), var9_ref_String);
+                AppletSettingsSupport.writeAppletSettingsCookie(376, BoundedRandomAccessFile.getApplet((byte) -93), var9_ref_String);
               }
             }
             BufferedRandomAccessFile.closeGameSocket(param1 ^ -21613);

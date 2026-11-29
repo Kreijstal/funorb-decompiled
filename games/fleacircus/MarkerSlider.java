@@ -95,7 +95,7 @@ final class MarkerSlider extends InteractiveWidget {
                     } else {
                       var18 = SoftwareRasterizer.field_a[var8];
                       var19 = (16711935 & var17) * var15 + (var18 & 16711935) * var16 >> 8 & 16711935;
-                      SoftwareRasterizer.field_a[var8] = (sc.bitwiseAnd(16711908, sc.bitwiseAnd(var17, 65280) * var15 + sc.bitwiseAnd(65280, var18) * var16) >> 8) + var19;
+                      SoftwareRasterizer.field_a[var8] = (KeyboardSnapshotSupport.bitwiseAnd(16711908, KeyboardSnapshotSupport.bitwiseAnd(var17, 65280) * var15 + KeyboardSnapshotSupport.bitwiseAnd(65280, var18) * var16) >> 8) + var19;
                     }
                   }
                   var8++;
@@ -145,38 +145,38 @@ final class MarkerSlider extends InteractiveWidget {
           if (var2_int > 0) {
             throw new IllegalStateException("" + var2_int);
           }
-          var3 = fb.readBitFlag((byte) 98, param1) ? 1 : 0;
-          var4 = fb.readBitFlag((byte) 98, param1) ? 1 : 0;
+          var3 = ClientNoticeContent.readBitFlag((byte) 98, param1) ? 1 : 0;
+          var4 = ClientNoticeContent.readBitFlag((byte) 98, param1) ? 1 : 0;
           var5 = new TriangleMesh();
           var5.field_w = (short)param1.readBits(16, (byte) -87);
-          var5.field_n = qg.readPackedShortArray((byte) 125, var5.field_n, 16, param1);
-          var5.field_f = qg.readPackedShortArray((byte) 125, var5.field_f, 16, param1);
-          var5.field_P = qg.readPackedShortArray((byte) 125, var5.field_P, 16, param1);
+          var5.field_n = FleaPositionState.readPackedShortArray((byte) 125, var5.field_n, 16, param1);
+          var5.field_f = FleaPositionState.readPackedShortArray((byte) 125, var5.field_f, 16, param1);
+          var5.field_P = FleaPositionState.readPackedShortArray((byte) 125, var5.field_P, 16, param1);
           var5.field_j = (short)param1.readBits(16, (byte) -87);
-          var5.field_Q = qg.readPackedShortArray((byte) 125, var5.field_Q, 16, param1);
-          var5.field_M = qg.readPackedShortArray((byte) 125, var5.field_M, 16, param1);
-          var5.field_N = qg.readPackedShortArray((byte) 125, var5.field_N, 16, param1);
+          var5.field_Q = FleaPositionState.readPackedShortArray((byte) 125, var5.field_Q, 16, param1);
+          var5.field_M = FleaPositionState.readPackedShortArray((byte) 125, var5.field_M, 16, param1);
+          var5.field_N = FleaPositionState.readPackedShortArray((byte) 125, var5.field_N, 16, param1);
           if (var3 != 0) {
             var5.field_p = (short)param1.readBits(16, (byte) -87);
-            var5.field_r = qg.readPackedShortArray((byte) 125, var5.field_r, 16, param1);
-            var5.field_K = qg.readPackedShortArray((byte) 125, var5.field_K, 16, param1);
-            var5.field_x = qg.readPackedShortArray((byte) 125, var5.field_x, 16, param1);
-            var5.field_D = qg.readPackedShortArray((byte) 125, var5.field_D, 16, param1);
-            var5.field_F = qg.readPackedShortArray((byte) 125, var5.field_F, 16, param1);
-            var5.field_u = qg.readPackedShortArray((byte) 125, var5.field_u, 16, param1);
+            var5.field_r = FleaPositionState.readPackedShortArray((byte) 125, var5.field_r, 16, param1);
+            var5.field_K = FleaPositionState.readPackedShortArray((byte) 125, var5.field_K, 16, param1);
+            var5.field_x = FleaPositionState.readPackedShortArray((byte) 125, var5.field_x, 16, param1);
+            var5.field_D = FleaPositionState.readPackedShortArray((byte) 125, var5.field_D, 16, param1);
+            var5.field_F = FleaPositionState.readPackedShortArray((byte) 125, var5.field_F, 16, param1);
+            var5.field_u = FleaPositionState.readPackedShortArray((byte) 125, var5.field_u, 16, param1);
           }
           if (var4 != 0) {
             param1.readBits(16, (byte) -87);
-            var5.field_E = qg.readPackedShortArray((byte) 125, var5.field_E, 16, param1);
-            var5.field_i = qg.readPackedShortArray((byte) 125, var5.field_i, 16, param1);
-            var5.field_t = qg.readPackedShortArray((byte) 125, var5.field_t, 16, param1);
-            var5.field_q = qg.readPackedShortArray((byte) 125, var5.field_q, 16, param1);
-            var5.field_l = qg.readPackedShortArray((byte) 125, var5.field_l, 16, param1);
+            var5.field_E = FleaPositionState.readPackedShortArray((byte) 125, var5.field_E, 16, param1);
+            var5.field_i = FleaPositionState.readPackedShortArray((byte) 125, var5.field_i, 16, param1);
+            var5.field_t = FleaPositionState.readPackedShortArray((byte) 125, var5.field_t, 16, param1);
+            var5.field_q = FleaPositionState.readPackedShortArray((byte) 125, var5.field_q, 16, param1);
+            var5.field_l = FleaPositionState.readPackedShortArray((byte) 125, var5.field_l, 16, param1);
           }
-          if (fb.readBitFlag((byte) 98, param1)) {
-            var5.field_s = qg.readPackedShortArray((byte) 125, var5.field_s, 16, param1);
+          if (ClientNoticeContent.readBitFlag((byte) 98, param1)) {
+            var5.field_s = FleaPositionState.readPackedShortArray((byte) 125, var5.field_s, 16, param1);
           }
-          if (fb.readBitFlag((byte) 98, param1)) {
+          if (ClientNoticeContent.readBitFlag((byte) 98, param1)) {
             var5.field_J = SecondaryNodeQueue.readPackedByteArray(param1, 8, var5.field_J, 16);
             var6 = 0;
             for (var7 = 0; var5.field_J.length > var7; var7++) {
@@ -317,8 +317,8 @@ final class MarkerSlider extends InteractiveWidget {
           if (param20 != 255) {
             field_Q = false;
           }
-          EmailFormatValidator.a(param10, param1, param9, false);
-          mh.a(param12, 1, param18, param13);
+          EmailFormatValidator.configureNoticeFrameStyle(param10, param1, param9, false);
+          PasswordTextPainter.setNoticePaletteColors(param12, 1, param18, param13);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

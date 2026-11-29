@@ -104,7 +104,7 @@ final class WhirlpoolHasher {
                 this.field_a = 0;
                 this.field_o = 0;
               }
-              this.field_c[this.field_a] = (byte)sc.bitwiseAnd(var8 << -var7 + 8, 255);
+              this.field_c[this.field_a] = (byte)KeyboardSnapshotSupport.bitwiseAnd(var8 << -var7 + 8, 255);
               param1 = param1 - 8L;
               this.field_o = this.field_o + var7;
               var5_int++;
@@ -129,7 +129,7 @@ final class WhirlpoolHasher {
               this.field_a = 0;
               this.field_o = 0;
             }
-            this.field_c[this.field_a] = (byte)sc.bitwiseAnd(var8Lifetime1 << -var7 + 8, 255);
+            this.field_c[this.field_a] = (byte)KeyboardSnapshotSupport.bitwiseAnd(var8Lifetime1 << -var7 + 8, 255);
             this.field_o = this.field_o + (int)param1;
           }
           return;
@@ -173,7 +173,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = fleas.field_A ? 1 : 0;
         try {
-          this.field_c[this.field_a] = (byte)TextLayout.bitwiseOr((int) this.field_c[this.field_a], 128 >>> sc.bitwiseAnd(7, this.field_o));
+          this.field_c[this.field_a] = (byte)TextLayout.bitwiseOr((int) this.field_c[this.field_a], 128 >>> KeyboardSnapshotSupport.bitwiseAnd(7, this.field_o));
           this.field_a = this.field_a + 1;
           if (this.field_a > 32) {
             while (this.field_a < 64) {
@@ -268,7 +268,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_e[var3Lifetime1] = LevelSelectionList.bitwiseXor(this.field_e[var3Lifetime1], BufferedSocket.field_f[var4][sc.bitwiseAnd(255, (int)(this.field_b[sc.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5))]);
+              this.field_e[var3Lifetime1] = LevelSelectionList.bitwiseXor(this.field_e[var3Lifetime1], BufferedSocket.field_f[var4][KeyboardSnapshotSupport.bitwiseAnd(255, (int)(this.field_b[KeyboardSnapshotSupport.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5))]);
               var4++;
               var5 -= 8;
             }
@@ -283,7 +283,7 @@ final class WhirlpoolHasher {
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (var7 < 8) {
-              this.field_e[var3Lifetime1Lifetime2] = LevelSelectionList.bitwiseXor(this.field_e[var3Lifetime1Lifetime2], BufferedSocket.field_f[var7][sc.bitwiseAnd((int)(this.field_h[sc.bitwiseAnd(var3Lifetime1Lifetime2 - var7, 7)] >>> var5Lifetime1), 255)]);
+              this.field_e[var3Lifetime1Lifetime2] = LevelSelectionList.bitwiseXor(this.field_e[var3Lifetime1Lifetime2], BufferedSocket.field_f[var7][KeyboardSnapshotSupport.bitwiseAnd((int)(this.field_h[KeyboardSnapshotSupport.bitwiseAnd(var3Lifetime1Lifetime2 - var7, 7)] >>> var5Lifetime1), 255)]);
               var5Lifetime1 -= 8;
               var7++;
             }

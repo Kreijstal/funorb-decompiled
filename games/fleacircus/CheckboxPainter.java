@@ -33,7 +33,7 @@ final class CheckboxPainter implements ComponentLayout {
             return (BinaryBitmapFont) (stackIn_2_0);
           }
           if (param1 == 5592405) {
-            stackIn_7_0 = lc.buildDecodedBinaryBitmapFont(param4.getFile(param2, (byte) 122, param3), false);
+            stackIn_7_0 = ArchiveConnectionState.buildDecodedBinaryBitmapFont(param4.getFile(param2, (byte) 122, param3), false);
             return stackIn_7_0;
           }
           stackIn_5_0 = (BinaryBitmapFont) null;
@@ -70,14 +70,14 @@ final class CheckboxPainter implements ComponentLayout {
         int var9 = 0;
         int var10 = 0;
         UiComponent var11 = null;
-        vk var12 = null;
+        CheckboxWidget var12 = null;
         try {
-          if (!(param3 instanceof vk)) {
+          if (!(param3 instanceof CheckboxWidget)) {
             stackIn_3_0 = null;
           } else {
             stackIn_3_0 = (UiComponent) (param3);
           }
-          var12 = (vk) (stackIn_3_0);
+          var12 = (CheckboxWidget) (stackIn_3_0);
           if (var12 != null) {
             param2 = param2 & var12.field_D;
           }

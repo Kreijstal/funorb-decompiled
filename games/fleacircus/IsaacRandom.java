@@ -54,10 +54,10 @@ final class IsaacRandom {
             }
           }
           this.field_g = this.field_g + this.field_l[255 & var2 + 128];
-          dupTemp$1 = this.field_k + (this.field_l[sc.bitwiseAnd(var3 >> 2, 255)] + this.field_g);
+          dupTemp$1 = this.field_k + (this.field_l[KeyboardSnapshotSupport.bitwiseAnd(var3 >> 2, 255)] + this.field_g);
           var4 = dupTemp$1;
           this.field_l[var2] = dupTemp$1;
-          dupTemp$2 = this.field_l[sc.bitwiseAnd(var4 >> 8 >> 2, 255)] + var3;
+          dupTemp$2 = this.field_l[KeyboardSnapshotSupport.bitwiseAnd(var4 >> 8 >> 2, 255)] + var3;
           this.field_k = dupTemp$2;
           this.field_e[var2] = dupTemp$2;
         }
@@ -200,7 +200,7 @@ final class IsaacRandom {
           var2 = (String) null;
           IsaacRandom.a(false, (String) null, (String) null);
         }
-        stackIn_9_0 = (MenuControl.field_b != 0) || (fleas.field_L != 0) || (hj.field_a[1] != 0) || (hj.field_a[0] != 0);
+        stackIn_9_0 = (MenuControl.field_b != 0) || (fleas.field_L != 0) || (LevelUnlockState.field_a[1] != 0) || (LevelUnlockState.field_a[0] != 0);
         return stackIn_9_0;
     }
 

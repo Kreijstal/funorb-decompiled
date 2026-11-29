@@ -69,7 +69,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         MarkerSlider.field_L = false;
         int var1 = 28 / ((79 - param0) / 39);
         uk.field_a = null;
-        oe.field_c = null;
+        LevelPreviewSupport.field_c = null;
         SecondaryNodeDequeIterator.field_g = null;
     }
 

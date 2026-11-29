@@ -52,7 +52,7 @@ abstract class ArchiveNetworkClient {
 
     abstract void attachSocket(Object param0, boolean param1, byte param2);
 
-    final static RgbSprite[] a(int param0, int param1, int param2, ResourceArchive param3) {
+    final static RgbSprite[] loadRgbSpriteFramesById(int param0, int param1, int param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
@@ -149,7 +149,7 @@ abstract class ArchiveNetworkClient {
               var9 = param1.getParameter("cookieprefix");
               var3 = var9 + "settings";
               var4 = (String) (JavaScriptBridge.callWithoutArguments("getcookies", param1, param0 - 250));
-              var5 = m.a(';', 122, var4);
+              var5 = NoticeActionState.splitOnCharacter(';', 122, var4);
               for (var6 = param0; var5.length > var6; var6++) {
                 var7 = var5[var6].indexOf('=');
                 if (var7 >= 0 &&
@@ -162,11 +162,11 @@ abstract class ArchiveNetworkClient {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = decompiledCaughtException;
             }
-            if (lj.field_g == null) {
+            if (CorrectedClock.field_g == null) {
               stackIn_14_0 = param1.getParameter("settings");
               return stackIn_14_0;
             }
-            stackIn_12_0 = lj.field_g;
+            stackIn_12_0 = CorrectedClock.field_g;
             return stackIn_12_0;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

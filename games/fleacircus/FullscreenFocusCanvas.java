@@ -91,7 +91,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    public static void a(int param0) {
+    public static void clearSpriteLoaderReference(int param0) {
         field_a = null;
         if (param0 != -29039) {
           ResourceArchive var2 = (ResourceArchive) null;

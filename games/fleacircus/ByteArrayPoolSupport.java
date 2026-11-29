@@ -35,16 +35,16 @@ final class ByteArrayPoolSupport {
         if (100 != param1) {
           if (param1 != 5000) {
             if (param1 == 30000 &&
-              pg.field_a > 0) {
-              fieldTemp$2 = pg.field_a - 1;
-              pg.field_a = pg.field_a - 1;
+              Cp1252BufferSupport.field_a > 0) {
+              fieldTemp$2 = Cp1252BufferSupport.field_a - 1;
+              Cp1252BufferSupport.field_a = Cp1252BufferSupport.field_a - 1;
               var2_ref_byte__ = ProxySocketConnector.field_n[fieldTemp$2];
-              ProxySocketConnector.field_n[pg.field_a] = null;
+              ProxySocketConnector.field_n[Cp1252BufferSupport.field_a] = null;
               return var2_ref_byte__;
             }
             if (null != IsaacRandom.field_h) {
-              for (var2 = 0; a.field_g.length > var2; var2++) {
-                if (param1 == a.field_g[var2] &&
+              for (var2 = 0; LevelSelectionArtwork.field_g.length > var2; var2++) {
+                if (param1 == LevelSelectionArtwork.field_g[var2] &&
                   StrongCacheEntry.field_x[var2] > 0) {
                   dupTemp$3 = StrongCacheEntry.field_x[var2] - 1;
                   arrayValue$4 = IsaacRandom.field_h[var2];
@@ -64,16 +64,16 @@ final class ByteArrayPoolSupport {
               return var2_ref_byte__;
             }
             if (param1 == 30000 &&
-              pg.field_a > 0) {
-              fieldTemp$6 = pg.field_a - 1;
-              pg.field_a = pg.field_a - 1;
+              Cp1252BufferSupport.field_a > 0) {
+              fieldTemp$6 = Cp1252BufferSupport.field_a - 1;
+              Cp1252BufferSupport.field_a = Cp1252BufferSupport.field_a - 1;
               var2_ref_byte__ = ProxySocketConnector.field_n[fieldTemp$6];
-              ProxySocketConnector.field_n[pg.field_a] = null;
+              ProxySocketConnector.field_n[Cp1252BufferSupport.field_a] = null;
               return var2_ref_byte__;
             }
             if (null != IsaacRandom.field_h) {
-              for (var2 = 0; a.field_g.length > var2; var2++) {
-                if (param1 == a.field_g[var2] &&
+              for (var2 = 0; LevelSelectionArtwork.field_g.length > var2; var2++) {
+                if (param1 == LevelSelectionArtwork.field_g[var2] &&
                   StrongCacheEntry.field_x[var2] > 0) {
                   dupTemp$7 = StrongCacheEntry.field_x[var2] - 1;
                   arrayValue$8 = IsaacRandom.field_h[var2];
@@ -95,16 +95,16 @@ final class ByteArrayPoolSupport {
           }
           if (param1 != 5000) {
             if (param1 == 30000 &&
-              pg.field_a > 0) {
-              fieldTemp$15 = pg.field_a - 1;
-              pg.field_a = pg.field_a - 1;
+              Cp1252BufferSupport.field_a > 0) {
+              fieldTemp$15 = Cp1252BufferSupport.field_a - 1;
+              Cp1252BufferSupport.field_a = Cp1252BufferSupport.field_a - 1;
               var2_ref_byte__ = ProxySocketConnector.field_n[fieldTemp$15];
-              ProxySocketConnector.field_n[pg.field_a] = null;
+              ProxySocketConnector.field_n[Cp1252BufferSupport.field_a] = null;
               return var2_ref_byte__;
             }
             if (null != IsaacRandom.field_h) {
-              for (var2 = 0; a.field_g.length > var2; var2++) {
-                if (param1 == a.field_g[var2] &&
+              for (var2 = 0; LevelSelectionArtwork.field_g.length > var2; var2++) {
+                if (param1 == LevelSelectionArtwork.field_g[var2] &&
                   StrongCacheEntry.field_x[var2] > 0) {
                   dupTemp$16 = StrongCacheEntry.field_x[var2] - 1;
                   arrayValue$17 = IsaacRandom.field_h[var2];
@@ -125,8 +125,8 @@ final class ByteArrayPoolSupport {
             }
             if (param1 != 30000) {
               if (null != IsaacRandom.field_h) {
-                for (var2 = 0; a.field_g.length > var2; var2++) {
-                  if (param1 == a.field_g[var2] &&
+                for (var2 = 0; LevelSelectionArtwork.field_g.length > var2; var2++) {
+                  if (param1 == LevelSelectionArtwork.field_g[var2] &&
                     StrongCacheEntry.field_x[var2] > 0) {
                     dupTemp$13 = StrongCacheEntry.field_x[var2] - 1;
                     arrayValue$14 = IsaacRandom.field_h[var2];
@@ -138,16 +138,16 @@ final class ByteArrayPoolSupport {
                 }
               }
             } else {
-              if (pg.field_a > 0) {
-                fieldTemp$12 = pg.field_a - 1;
-                pg.field_a = pg.field_a - 1;
+              if (Cp1252BufferSupport.field_a > 0) {
+                fieldTemp$12 = Cp1252BufferSupport.field_a - 1;
+                Cp1252BufferSupport.field_a = Cp1252BufferSupport.field_a - 1;
                 var2_ref_byte__ = ProxySocketConnector.field_n[fieldTemp$12];
-                ProxySocketConnector.field_n[pg.field_a] = null;
+                ProxySocketConnector.field_n[Cp1252BufferSupport.field_a] = null;
                 return var2_ref_byte__;
               }
               if (null != IsaacRandom.field_h) {
-                for (var2 = 0; a.field_g.length > var2; var2++) {
-                  if (param1 == a.field_g[var2] &&
+                for (var2 = 0; LevelSelectionArtwork.field_g.length > var2; var2++) {
+                  if (param1 == LevelSelectionArtwork.field_g[var2] &&
                     StrongCacheEntry.field_x[var2] > 0) {
                     dupTemp$10 = StrongCacheEntry.field_x[var2] - 1;
                     arrayValue$11 = IsaacRandom.field_h[var2];

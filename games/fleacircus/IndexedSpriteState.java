@@ -13,7 +13,7 @@ abstract class IndexedSpriteState {
     static int field_f;
     int field_c;
 
-    final static void a(byte param0) {
+    final static void showNoticeIfGameOverlayOpen(byte param0) {
         if (!AchievementUnlockRequest.isGameOverlayOpen((byte) -72)) {
           return;
         }
@@ -21,7 +21,7 @@ abstract class IndexedSpriteState {
           GameAppletSupport.showClientNotice(4, 1, false);
           return;
         }
-        IndexedSpriteState.a((byte) 87);
+        IndexedSpriteState.showNoticeIfGameOverlayOpen((byte) 87);
         GameAppletSupport.showClientNotice(4, 1, false);
     }
 
@@ -52,9 +52,9 @@ abstract class IndexedSpriteState {
         int var2_intLifetime1;
         var3 = fleas.field_A ? 1 : 0;
         try {
-          ArchiveProvider.sortRankingRowRange(true, 0, DiskArchiveRequest.field_D, -3300, lc.field_u, param0, ea.field_a);
+          ArchiveProvider.sortRankingRowRange(true, 0, DiskArchiveRequest.field_D, -3300, ArchiveConnectionState.field_u, param0, AppletSettingsSupport.field_a);
           for (var2_int = 0; DiskArchiveRequest.field_D > var2_int; var2_int++) {
-            mh.field_y[param0 + var2_int] = var2_int;
+            PasswordTextPainter.field_y[param0 + var2_int] = var2_int;
           }
           var2_intLifetime1 = -9 % ((79 - param1) / 38);
           ArchiveProvider.sortRankingRowRange(false, param0, DiskArchiveRequest.field_D + param0, -3300, FadingTooltip.field_L, param0 + param0, AccountCreationStage.field_f);

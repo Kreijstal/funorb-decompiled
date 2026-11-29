@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class a {
+final class LevelSelectionArtwork {
     static IntrusiveDeque field_e;
     static RgbSprite field_f;
     static ResourceArchive field_a;
@@ -32,7 +32,7 @@ final class a {
           field_g = null;
           return;
         }
-        a.multiplyFixedPoint16(1, -121, (byte) -67);
+        LevelSelectionArtwork.multiplyFixedPoint16(1, -121, (byte) -67);
         field_d = null;
         field_e = null;
         field_b = null;

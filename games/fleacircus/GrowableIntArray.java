@@ -27,12 +27,12 @@ final class GrowableIntArray {
             return false;
           }
           if (DebouncedFieldValidator.field_e == null) {
-            DebouncedFieldValidator.field_e = DiskCacheWorker.field_f.requestDirectSocket(CanvasRasterSupport.field_b, (byte) 32, a.field_d);
+            DebouncedFieldValidator.field_e = DiskCacheWorker.field_f.requestDirectSocket(CanvasRasterSupport.field_b, (byte) 32, LevelSelectionArtwork.field_d);
           }
           if (0 == DebouncedFieldValidator.field_e.status) {
             return false;
           }
-          dupTemp$1 = lj.correctedCurrentTimeMillis((byte) -47);
+          dupTemp$1 = CorrectedClock.correctedCurrentTimeMillis((byte) -47);
           WidgetTheme.field_n = dupTemp$1;
           ug.field_d = dupTemp$1;
           if (1 != DebouncedFieldValidator.field_e.status) {
@@ -219,7 +219,7 @@ final class GrowableIntArray {
             stackIn_10_0 = RankingRequest.field_i;
             return stackIn_10_0;
           }
-          var3 = m.a('.', 114, param0);
+          var3 = NoticeActionState.splitOnCharacter('.', 114, param0);
           if (var3.length < 2) {
             stackIn_14_0 = AlphaWidgetContainer.field_H;
             return stackIn_14_0;

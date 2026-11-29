@@ -193,7 +193,7 @@ final class BufferedRandomAccessFile {
               var4 = -40 + TooltipState.field_b.field_w;
             }
           }
-          DirectByteStorage.a(0, 30, TooltipState.field_b, 0, var4, param1, 80, 5120, param2);
+          DirectByteStorage.drawClippedSpriteGlow(0, 30, TooltipState.field_b, 0, var4, param1, 80, 5120, param2);
         }
     }
 

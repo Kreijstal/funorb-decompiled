@@ -930,7 +930,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           }
           var2Lifetime154 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "INSTRUCTIONS_TITLES_4");
           if (var2Lifetime154 != null) {
-            mh.field_v = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime154);
+            PasswordTextPainter.field_v = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime154);
           }
           var2Lifetime155 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "INSTRUCTIONS_TITLES_5");
           if (var2Lifetime155 != null) {
@@ -978,7 +978,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           }
           var2Lifetime166 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "INSTRUCTIONS_BODIES_2_6");
           if (null != var2Lifetime166) {
-            ea.field_c = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime166);
+            AppletSettingsSupport.field_c = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime166);
           }
           var2Lifetime167 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "INSTRUCTIONS_BODIES_2_7");
           if (var2Lifetime167 != null) {
@@ -1022,7 +1022,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           }
           var2Lifetime177 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "INSTRUCTIONS_BODIES_4_3");
           if (var2Lifetime177 != null) {
-            oe.field_b = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime177);
+            LevelPreviewSupport.field_b = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime177);
           }
           var2Lifetime178 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "INSTRUCTIONS_BODIES_4_4");
           if (null != var2Lifetime178) {
@@ -1131,7 +1131,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           var2Lifetime204 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "LABEL_FLEAINFO");
           var3 = -26 / ((-20 - param0) / 37);
           if (var2Lifetime204 != null) {
-            fb.field_f = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime204);
+            ClientNoticeContent.field_f = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime204);
           }
           var2Lifetime205 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "LABEL_FLEAINFO_LEVELSELECT");
           if (var2Lifetime205 != null) {

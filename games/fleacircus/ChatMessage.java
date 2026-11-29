@@ -32,7 +32,7 @@ final class ChatMessage {
           }
           var2 = new SoundEffectPlayback(param1, param1);
           TutorialAndNoticeDrawing.field_d.addLast(false, var2);
-          qg.field_f.addChildStream(param1);
+          FleaPositionState.field_f.addChildStream(param1);
           stackIn_4_0 = var2;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -175,7 +175,7 @@ final class ChatMessage {
           if (FramedCheckboxPainter.field_b == this.field_g) {
             return 1;
           }
-          if (nb.field_i == 2 &&
+          if (AccountDialogState.field_i == 2 &&
             UsernameLoginCredentials.hasFriendWithName((byte) 119, this.field_m)) {
             return 1;
           }
