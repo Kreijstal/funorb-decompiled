@@ -67,7 +67,7 @@ final class NetworkSupport009 {
               return;
             }
             if (byteArgument8 >= -32) {
-              NetworkSupport009.computeRenderingSupport0071183(false, 33);
+              NetworkSupport009.createMultiplayerRankingsMenu(false, 33);
             }
             integerLocal18 = integerArgument15 - integerArgument12;
             if (integerArgument12 == integerArgument4) {
@@ -432,7 +432,7 @@ final class NetworkSupport009 {
         }
     }
 
-    final static GameMenuPanel computeRenderingSupport0071183(boolean booleanArgument1, int integerArgument2) {
+    final static GameMenuPanel createMultiplayerRankingsMenu(boolean booleanArgument1, int integerArgument2) {
         GameMenuOption gameDomainSupport002Local1 = null;
         GameMenuOption gameDomainSupport002Local2 = null;
         GameMenuOption gameDomainSupport002Local3 = null;
@@ -464,7 +464,7 @@ final class NetworkSupport009 {
         renderingSupport007Local5.integerState0368 = 500;
         renderingSupport007Local5.integerState0375 = 76;
         renderingSupport007Local5.integerState0372 = 272;
-        renderingSupport007Local5.performAction0851(MixedSupport019.integerState0114, booleanArgument1, -129);
+        renderingSupport007Local5.initializeMenuSelection(MixedSupport019.integerState0114, booleanArgument1, -129);
         return renderingSupport007Local5;
     }
 

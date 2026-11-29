@@ -590,7 +590,7 @@ abstract class FunOrbClient extends GameApplet {
                   }
                 }
               } else {
-                GameMenuPanel.performAction0871((byte) 48);
+                GameMenuPanel.readHighscoreResponse((byte) 48);
               }
             } else {
               StrongObjectCacheEntry.performAction1625((byte) -21);

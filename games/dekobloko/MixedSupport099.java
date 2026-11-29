@@ -288,7 +288,7 @@ final class MixedSupport099 {
           return true;
         }
         if (14 == integerArgument1) {
-          GameMenuPanel.performAction0889(0);
+          GameMenuPanel.requestGameExitMode(0);
           return true;
         }
         if (integerArgument1 == 20) {

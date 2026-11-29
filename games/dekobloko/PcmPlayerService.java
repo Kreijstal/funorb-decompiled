@@ -143,7 +143,7 @@ final class PcmPlayerService implements Runnable {
         renderingSupport007Local9.gameDomainSupport002ArrayState0001[0].integerState0178 = 150;
         renderingSupport007Local9.gameDomainSupport002ArrayState0001[1].integerState0178 = 250;
         renderingSupport007Local9.gameDomainSupport002ArrayState0001[1].integerState0174 = 320 - renderingSupport007Local9.gameDomainSupport002ArrayState0001[1].integerState0176 / 2;
-        renderingSupport007Local10.performAction0851(-1, booleanArgument5, -129);
+        renderingSupport007Local10.initializeMenuSelection(-1, booleanArgument5, -129);
         integerLocal7 = renderingSupport007Local9.gameDomainSupport002ArrayState0001[0].integerState0176;
         integerLocal8 = renderingSupport007Local9.gameDomainSupport002ArrayState0001[1].integerState0176;
         if (integerLocal7 < integerLocal8) {

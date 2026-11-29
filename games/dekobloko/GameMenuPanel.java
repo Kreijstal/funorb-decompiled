@@ -29,7 +29,7 @@ final class GameMenuPanel {
     int integerState0374;
     int integerState0375;
 
-    final static void performAction0871(byte byteArgument1) {
+    final static void readHighscoreResponse(byte byteArgument1) {
         int integerLocal1 = 0;
         String[][] cachedStringArrayArrayLocal2 = null;
         long[][] cachedLongArrayArrayLocal3 = null;
@@ -207,7 +207,7 @@ final class GameMenuPanel {
         }
     }
 
-    final void performAction0876(int integerArgument1) {
+    final void updateInstructionsMenu(int integerArgument1) {
         int integerLocal1;
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (20 == this.integerState0363) {
@@ -219,35 +219,35 @@ final class GameMenuPanel {
           if (MixedSupport146.integerState0931 == 13) {
             SceneWidgetPart008.performAction1129(115);
             SecondaryNodeHashTable.booleanState0121 = false;
-            ComponentContainer.renderingSupport007State0006.performAction0865(integerArgument1 - 2825, false);
+            ComponentContainer.renderingSupport007State0006.resetMenuPointerSelection(integerArgument1 - 2825, false);
             return;
           }
           if ((96 == MixedSupport146.integerState0931 ||
             MixedSupport146.integerState0931 == 98) &&
             0 < this.integerState0367) {
-            this.performAction0887(integerArgument1 ^ -8255);
+            this.showPreviousInstructionPage(integerArgument1 ^ -8255);
             this.mixedSupport116State0002.selectOption(1, (byte) -90);
             this.mixedSupport116State0002.booleanState0177 = false;
           }
           if ((MixedSupport146.integerState0931 == 97 ||
             MixedSupport146.integerState0931 == 99) &&
             3 > this.integerState0367) {
-            this.performAction0888(87);
+            this.showNextInstructionPage(87);
             this.mixedSupport116State0002.selectOption(1, (byte) -66);
             this.mixedSupport116State0002.booleanState0177 = false;
           }
-          if (this.computeBoolean0855(false, (byte) -33)) {
+          if (this.handleInstructionsMenuAction(false, (byte) -33)) {
             return;
           }
         }
-        this.mixedSupport116State0002.updatePointerSelection(this.computeInteger0847(integerArgument1 ^ 2712, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
+        this.mixedSupport116State0002.updatePointerSelection(this.findMenuOptionAt(integerArgument1 ^ 2712, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.findMenuOptionAt(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
         if (integerArgument1 != 2824) {
           this.integerState0371 = 44;
         }
-        boolean discarded$0 = this.computeBoolean0855(true, (byte) -33);
+        boolean discarded$0 = this.handleInstructionsMenuAction(true, (byte) -33);
     }
 
-    final void performAction0873(byte byteArgument1) {
+    final void updateChallengeHighscoresMenu(byte byteArgument1) {
         boolean discarded$0 = false;
         int integerLocal2;
         int integerLocal3;
@@ -256,8 +256,8 @@ final class GameMenuPanel {
         integerLocal2 = 74 / ((71 - byteArgument1) / 39);
         do {
           if (!DualNodeDeque.computeBoolean0027(-119)) {
-            this.mixedSupport116State0002.updatePointerSelection(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
-            discarded$0 = this.computeBoolean0862(true, 1);
+            this.mixedSupport116State0002.updatePointerSelection(this.findMenuOptionAt(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.findMenuOptionAt(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
+            discarded$0 = this.handleChallengeHighscoresAction(true, 1);
             return;
           }
           if (MixedSupport146.integerState0931 == 13) {
@@ -298,11 +298,11 @@ final class GameMenuPanel {
               }
             }
           }
-        } while (!this.computeBoolean0862(false, 1));
+        } while (!this.handleChallengeHighscoresAction(false, 1));
         return;
     }
 
-    private final int computeInteger0847(int integerArgument1, int integerArgument2, int integerArgument3) {
+    private final int findMenuOptionAt(int integerArgument1, int integerArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         int integerLocal2;
         GameMenuOption gameDomainSupport002Local3;
@@ -322,7 +322,7 @@ final class GameMenuPanel {
         return -1;
     }
 
-    private final int computeInteger0861(boolean booleanArgument1, byte byteArgument2) {
+    private final int drawOrSelectAchievementIcon(boolean booleanArgument1, byte byteArgument2) {
         int integerLocal1 = 0;
         int integerLocal2;
         int integerLocal3;
@@ -414,7 +414,7 @@ final class GameMenuPanel {
         return integerLocal3;
     }
 
-    final void performAction0881(byte byteArgument1) {
+    final void calculateMenuBounds(byte byteArgument1) {
         int integerLocal1 = 0;
         int integerLocal2;
         int integerLocal3;
@@ -448,19 +448,19 @@ final class GameMenuPanel {
         this.integerState0372 = integerLocal5 - (-20 + this.integerState0375);
     }
 
-    final void performAction0864(int integerArgument1) {
-        this.performAction0872(16687906);
-        this.performAction0858(58);
+    final void drawInstructionsMenu(int integerArgument1) {
+        this.drawInstructionPageOptions(16687906);
+        this.drawInstructionPage(58);
         if (integerArgument1 != 2) {
-          this.performAction0884(-125);
+          this.updateMainMenu(-125);
         }
     }
 
-    private final boolean computeBoolean0855(boolean booleanArgument1, byte byteArgument2) {
+    private final boolean handleInstructionsMenuAction(boolean booleanArgument1, byte byteArgument2) {
         if (byteArgument2 != -33) {
           this.integerState0363 = -121;
         }
-        this.performAction0878(byteArgument2 + 132);
+        this.playMenuSelectionSound(byteArgument2 + 132);
         int integerLocal1 = -1;
         if (0 <= this.mixedSupport116State0002.integerState0754) {
           integerLocal1 = this.gameDomainSupport002ArrayState0001[this.mixedSupport116State0002.integerState0754].integerState0179;
@@ -476,24 +476,24 @@ final class GameMenuPanel {
         if ((integerLocal1 == 13 || !booleanArgument1) &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SecondaryNodeHashTable.booleanState0121 = false;
-          ComponentContainer.renderingSupport007State0006.performAction0865(-1, booleanArgument1);
+          ComponentContainer.renderingSupport007State0006.resetMenuPointerSelection(-1, booleanArgument1);
           SceneWidgetPart008.performAction1129(123);
           return true;
         }
         if (25 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          this.performAction0887(-11063);
+          this.showPreviousInstructionPage(-11063);
         }
         if (integerLocal1 == 26) {
           if (!this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
             return false;
           }
-          this.performAction0888(-77);
+          this.showNextInstructionPage(-77);
         }
         return false;
     }
 
-    final static void performAction0889(int integerArgument1) {
+    final static void requestGameExitMode(int integerArgument1) {
         TextHotspotBounds.integerState0585 = integerArgument1;
         LoginCredentials.booleanState0085 = true;
     }
@@ -502,7 +502,7 @@ final class GameMenuPanel {
         int integerLocal1 = 0;
         try {
           if (integerArgument2 <= 98) {
-            this.performAction0858(98);
+            this.drawInstructionPage(98);
           }
           integerLocal1 = this.mixedSupport116State0002.integerState0756;
           this.mixedSupport116State0002.integerState0756 = this.mixedSupport116State0002.integerState0756 + 1;
@@ -512,7 +512,7 @@ final class GameMenuPanel {
         }
     }
 
-    final static void performAction0848(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, byte byteArgument5) {
+    final static void drawGradientFieldBorder(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, byte byteArgument5) {
         int integerLocal1 = 0;
         RuntimeException caughtExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -550,7 +550,7 @@ final class GameMenuPanel {
         }
     }
 
-    final void performAction0859(int integerArgument1, int integerArgument2) {
+    final void updateMenuHoverAtVerticalOffset(int integerArgument1, int integerArgument2) {
         GameMenuOption cachedGameDomainSupport002Local1 = null;
         GameMenuOption cachedGameDomainSupport002Local2 = null;
         int integerLocal3 = 0;
@@ -560,7 +560,7 @@ final class GameMenuPanel {
           cachedGameDomainSupport002Local1 = this.gameDomainSupport002ArrayState0001[integerLocal3];
           cachedGameDomainSupport002Local1.integerState0178 = cachedGameDomainSupport002Local1.integerState0178 + integerArgument1;
         }
-        this.mixedSupport116State0002.updatePointerSelection(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
+        this.mixedSupport116State0002.updatePointerSelection(this.findMenuOptionAt(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.findMenuOptionAt(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
         int integerLocal6 = 0;
         integerLocal5 = integerLocal6;
         while (this.mixedSupport116State0002.integerState0756 > integerLocal6) {
@@ -571,10 +571,10 @@ final class GameMenuPanel {
         if (integerArgument2 <= 120) {
           this.integerState0366 = 13;
         }
-        boolean discarded$2 = this.computeBoolean0890(-1);
+        boolean discarded$2 = this.handleInGameMenuAction(-1);
     }
 
-    private final void performAction0858(int integerArgument1) {
+    private final void drawInstructionPage(int integerArgument1) {
         int integerLocal1 = -(this.integerState0369 >> 2) + (640 - 640 * (this.integerState0363 * this.integerState0363) / 400);
         if (integerArgument1 < 49) {
           this.booleanState0095 = false;
@@ -587,7 +587,7 @@ final class GameMenuPanel {
         UsernameLoginCredentials.performAction1823(72, this.integerState0367, integerLocal1);
     }
 
-    final void performAction0877(byte byteArgument1) {
+    final void drawAchievementsMenu(byte byteArgument1) {
         int integerLocal1 = 0;
         boolean stackBooleanLocal2 = false;
         int stackIntegerLocal3 = 0;
@@ -605,14 +605,14 @@ final class GameMenuPanel {
         int integerLocal15;
         integerLocal15 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         stackBooleanLocal2 = !(this.mixedSupport116State0002.integerState0756 < 3);
-        this.performAction0856(stackBooleanLocal2, 15764);
+        this.drawFramedMenuOptions(stackBooleanLocal2, 15764);
         integerLocal8 = 640 + (-(640 * (this.integerState0363 * this.integerState0363) / 400) - (this.integerState0369 >> 2));
         rgbSpriteLocal9 = DekoBlokoClient.rgbSpriteArrayState0007[this.integerState0366];
         if (byteArgument1 < 23) {
           this.integerState0375 = -77;
         }
         rgbSpriteLocal9.draw(-(rgbSpriteLocal9.integerState0254 / 2) + 320, -(rgbSpriteLocal9.integerState0260 / 2) + 40 - (integerLocal8 >> 2));
-        integerLocal10 = this.computeInteger0861(false, (byte) -51);
+        integerLocal10 = this.drawOrSelectAchievementIcon(false, (byte) -51);
         if (integerLocal10 < 0) {
           MixedSupport029.performAction0407(16777215, integerLocal8 + 320, MixedSupport134.stringState0579, 200, (byte) 75, SceneWidget.renderingSupport009State0007);
         } else {
@@ -665,11 +665,11 @@ final class GameMenuPanel {
         }
     }
 
-    private final boolean computeBoolean0850(int integerArgument1, boolean booleanArgument2) {
+    private final boolean handleMultiplayerRankingsAction(int integerArgument1, boolean booleanArgument2) {
         boolean discarded$0 = false;
-        this.performAction0878(118);
+        this.playMenuSelectionSound(118);
         if (integerArgument1 != -14845) {
-          discarded$0 = this.computeBoolean0862(true, 36);
+          discarded$0 = this.handleChallengeHighscoresAction(true, 36);
         }
         int integerLocal2 = -1;
         if (!(this.mixedSupport116State0002.integerState0754 < 0)) {
@@ -699,7 +699,7 @@ final class GameMenuPanel {
         return false;
     }
 
-    final void performAction0857(byte byteArgument1) {
+    final void drawChallengeHighscoresMenu(byte byteArgument1) {
         int integerLocal1 = 0;
         int integerLocal2;
         RgbSprite rgbSpriteLocal3;
@@ -720,14 +720,14 @@ final class GameMenuPanel {
         int integerLocal18;
         integerLocal15 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         integerLocal2 = -(this.integerState0369 >> 2) + (-(640 * this.integerState0363 * this.integerState0363 / 400) + 640);
-        this.performAction0856(false, 15764);
+        this.drawFramedMenuOptions(false, 15764);
         rgbSpriteLocal3 = MixedSupport061.rgbSpriteState0021;
         rgbSpriteLocal3.draw(320 - rgbSpriteLocal3.integerState0254 / 2, 45 - rgbSpriteLocal3.integerState0260 / 2 - (integerLocal2 >> 2));
         if (null == this.mixedSupport068State0001 &&
           !StandardContentDialog.computeBoolean1242(-30146)) {
           this.mixedSupport068State0001 = MixedSupport007.computeMixedSupport0680070(3, false, 1, 0, 10);
         }
-        integerLocal4 = DelayedInboundPacket.computeInteger0135((byte) 107, LoginCredentialKind.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
+        integerLocal4 = DelayedInboundPacket.findSubmittedHighscoreRow((byte) 107, LoginCredentialKind.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
         MixedSupport042.performAction0537(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, integerLocal2 + 125, SceneWidget.renderingSupport009State0007);
         MixedSupport042.performAction0537(105, 256, 16777215, DefaultTextWidgetRenderer.stringState0002, 333 + integerLocal2, SceneWidget.renderingSupport009State0007);
         MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, MixedSupport117.stringState0516, 16777215, 545 + integerLocal2);
@@ -793,8 +793,8 @@ final class GameMenuPanel {
         return;
     }
 
-    final void performAction0874(int integerArgument1) {
-        this.performAction0856(true, integerArgument1 ^ -23361);
+    final void drawOptionsMenu(int integerArgument1) {
+        this.drawFramedMenuOptions(true, integerArgument1 ^ -23361);
         int integerLocal1 = -(this.integerState0369 >> 2) + 640 - 640 * this.integerState0363 * this.integerState0363 / 400;
         RgbSprite rgbSpriteLocal2 = MixedSupport073.rgbSpriteState0029;
         rgbSpriteLocal2.draw(320 - rgbSpriteLocal2.integerState0254 / 2, -(integerLocal1 >> 2) + (this.integerState0375 / 2 - (-2 + rgbSpriteLocal2.integerState0260 / 2)));
@@ -808,7 +808,7 @@ final class GameMenuPanel {
         TextLineMetrics.performAction1104(this.integerState0370, integerLocal1 + 333, (byte) 74, this.integerState0372 + this.integerState0375, this.integerState0371);
     }
 
-    final void performAction0884(int integerArgument1) {
+    final void updateMainMenu(int integerArgument1) {
         boolean discarded$1 = false;
         int integerLocal2;
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
@@ -821,8 +821,8 @@ final class GameMenuPanel {
         }
         do {
           if (!DualNodeDeque.computeBoolean0027(26)) {
-            this.mixedSupport116State0002.updatePointerSelection(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(integerArgument1 + 272, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
-            discarded$1 = this.computeBoolean0870(-108, true);
+            this.mixedSupport116State0002.updatePointerSelection(this.findMenuOptionAt(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.findMenuOptionAt(integerArgument1 + 272, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
+            discarded$1 = this.handleMainMenuAction(-108, true);
             return;
           }
           if (13 == MixedSupport146.integerState0931 &&
@@ -832,11 +832,11 @@ final class GameMenuPanel {
             return;
           }
           this.mixedSupport116State0002.handleVerticalNavigation(-127);
-        } while (!this.computeBoolean0870(-109, false));
+        } while (!this.handleMainMenuAction(-109, false));
         return;
     }
 
-    final void performAction0868(byte byteArgument1) {
+    final void drawMultiplayerRankingsMenu(byte byteArgument1) {
         int integerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         int stackIntegerLocal3 = 0;
@@ -859,7 +859,7 @@ final class GameMenuPanel {
         int integerLocal20;
         integerLocal19 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         integerLocal6 = -(this.integerState0369 >> 2) + (-(this.integerState0363 * (this.integerState0363 * 640) / 400) + 640);
-        this.performAction0856(false, 15764);
+        this.drawFramedMenuOptions(false, 15764);
         rgbSpriteLocal7 = ArchiveIndex.rgbSpriteState0004;
         rgbSpriteLocal7.draw(-(rgbSpriteLocal7.integerState0254 / 2) + 320, -(rgbSpriteLocal7.integerState0260 / 2) + (45 - (integerLocal6 >> 2)));
         if (this.mixedSupport020State0001 == null &&
@@ -899,12 +899,12 @@ final class GameMenuPanel {
                     integerLocal12 = integerLocal17;
                     integerLocal18 = 16777215;
                   }
-                  this.performAction0853(DraggableWidgetContainer.renderingSupport009State0005, integerLocal18, integerArrayLocal15[4 * integerLocal17 + 2], integerArrayLocal15[4 * integerLocal17 + 3], byteArgument1 - 5373, 130 + 20 * integerLocal17, integerArrayLocal15[1 + 4 * integerLocal17], stringArrayLocal14[integerLocal17], integerArrayLocal15[4 * integerLocal17], integerLocal6);
+                  this.drawMultiplayerRankingRow(DraggableWidgetContainer.renderingSupport009State0005, integerLocal18, integerArrayLocal15[4 * integerLocal17 + 2], integerArrayLocal15[4 * integerLocal17 + 3], byteArgument1 - 5373, 130 + 20 * integerLocal17, integerArrayLocal15[1 + 4 * integerLocal17], stringArrayLocal14[integerLocal17], integerArrayLocal15[4 * integerLocal17], integerLocal6);
                 }
               }
               if (!(integerLocal12 >= 0)) {
                 integerLocal20 = 16777215;
-                this.performAction0853(DraggableWidgetContainer.renderingSupport009State0005, integerLocal20, this.mixedSupport020State0001.integerState0118, this.mixedSupport020State0001.integerState0119, -5328, 330, this.mixedSupport020State0001.integerState0120, MixedSupport089.stringState0372, this.mixedSupport020State0001.integerState0117, integerLocal6);
+                this.drawMultiplayerRankingRow(DraggableWidgetContainer.renderingSupport009State0005, integerLocal20, this.mixedSupport020State0001.integerState0118, this.mixedSupport020State0001.integerState0119, -5328, 330, this.mixedSupport020State0001.integerState0120, MixedSupport089.stringState0372, this.mixedSupport020State0001.integerState0117, integerLocal6);
               }
               frameRemainderLocal21 = false;
             }
@@ -927,9 +927,9 @@ final class GameMenuPanel {
         }
     }
 
-    private final void performAction0887(int integerArgument1) {
+    private final void showPreviousInstructionPage(int integerArgument1) {
         if (integerArgument1 != -11063) {
-          this.performAction0856(false, 73);
+          this.drawFramedMenuOptions(false, 73);
         }
         if (0 < this.integerState0367) {
           this.integerState0367 = this.integerState0367 - 1;
@@ -938,8 +938,8 @@ final class GameMenuPanel {
         }
     }
 
-    private final boolean computeBoolean0860(int integerArgument1, boolean booleanArgument2) {
-        this.performAction0878(94);
+    private final boolean handleSaveResultsMenuAction(int integerArgument1, boolean booleanArgument2) {
+        this.playMenuSelectionSound(94);
         int integerLocal1 = integerArgument1;
         if (!(this.mixedSupport116State0002.integerState0754 < 0)) {
           integerLocal1 = this.gameDomainSupport002ArrayState0001[this.mixedSupport116State0002.integerState0754].integerState0179;
@@ -961,16 +961,16 @@ final class GameMenuPanel {
         return false;
     }
 
-    final void performAction0854(boolean booleanArgument1) {
+    final void drawTitleMenu(boolean booleanArgument1) {
         if (booleanArgument1) {
-          GameMenuPanel.performAction0871((byte) -98);
+          GameMenuPanel.readHighscoreResponse((byte) -98);
         }
-        this.performAction0856(true, 15764);
+        this.drawFramedMenuOptions(true, 15764);
         int integerLocal1 = -(this.integerState0363 * this.integerState0363 * 640 / 400) + (640 - (this.integerState0369 >> 2));
         UsernameLoginCredentials.rgbSpriteState0075.draw(320 - UsernameLoginCredentials.rgbSpriteState0075.integerState0258 / 2, -(integerLocal1 >> 2) + 20);
     }
 
-    final void performAction0849(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4, int integerArgument5) {
+    final void layoutCenteredMenuRows(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4, int integerArgument5) {
         int integerLocal1;
         int integerLocal2;
         int integerLocal3;
@@ -1008,16 +1008,16 @@ final class GameMenuPanel {
         }
     }
 
-    final void performAction0883(byte byteArgument1) {
+    final void advanceMenuTransitionSpring(byte byteArgument1) {
         this.integerState0369 = this.integerState0369 + this.integerState0365 / 2;
         this.integerState0365 = 7 * this.integerState0365 / 8;
         this.integerState0365 = this.integerState0365 - this.integerState0369;
         if (byteArgument1 <= 107) {
-          GameMenuPanel.performAction0848(103, -21, -87, 6, (byte) -30);
+          GameMenuPanel.drawGradientFieldBorder(103, -21, -87, 6, (byte) -30);
         }
     }
 
-    final void performAction0869(int integerArgument1) {
+    final void updateMultiplayerRankingsMenu(int integerArgument1) {
         int integerLocal1;
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         MixedSupport051.performAction0606(this, (byte) 95);
@@ -1060,18 +1060,18 @@ final class GameMenuPanel {
               }
             }
           }
-          if (this.computeBoolean0850(-14845, false)) {
+          if (this.handleMultiplayerRankingsAction(-14845, false)) {
             return;
           }
         }
         if (integerArgument1 != -8622) {
           this.integerState0374 = 87;
         }
-        this.mixedSupport116State0002.updatePointerSelection(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
-        boolean discarded$0 = this.computeBoolean0850(-14845, true);
+        this.mixedSupport116State0002.updatePointerSelection(this.findMenuOptionAt(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.findMenuOptionAt(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
+        boolean discarded$0 = this.handleMultiplayerRankingsAction(-14845, true);
     }
 
-    private final void performAction0872(int integerArgument1) {
+    private final void drawInstructionPageOptions(int integerArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         GameMenuOption gameDomainSupport002Local3 = null;
@@ -1095,9 +1095,9 @@ final class GameMenuPanel {
         }
     }
 
-    private final boolean computeBoolean0867(boolean booleanArgument1, int integerArgument2) {
+    private final boolean handleAchievementsMenuAction(boolean booleanArgument1, int integerArgument2) {
         int integerLocal1;
-        this.performAction0878(118);
+        this.playMenuSelectionSound(118);
         integerLocal1 = -1;
         if (this.mixedSupport116State0002.integerState0754 >= 0) {
           integerLocal1 = this.gameDomainSupport002ArrayState0001[this.mixedSupport116State0002.integerState0754].integerState0179;
@@ -1128,12 +1128,12 @@ final class GameMenuPanel {
           return true;
         }
         if (integerArgument2 < 119) {
-          this.performAction0857((byte) -109);
+          this.drawChallengeHighscoresMenu((byte) -109);
         }
         return false;
     }
 
-    final static void performAction0843(byte byteArgument1) {
+    final static void readLobbyRosterUpdate(byte byteArgument1) {
         SceneWidgetPart012 stackSceneWidgetPart012Local1 = null;
         boolean stackBooleanLocal2 = false;
         int stackIntegerLocal3 = 0;
@@ -1505,18 +1505,18 @@ final class GameMenuPanel {
         }
     }
 
-    final static int computeInteger0846(int integerArgument1, int integerArgument2) {
+    final static int lookupFixedPointSine(int integerArgument1, int integerArgument2) {
         if (integerArgument1 != 2047) {
           integerArrayState0122 = (int[]) null;
         }
         return RasterViewport.integerArrayState0196[integerArgument2 & 2047];
     }
 
-    final void performAction0863(byte byteArgument1) {
+    final void drawSaveResultsMenu(byte byteArgument1) {
         if (byteArgument1 != -75) {
           this.booleanState0095 = true;
         }
-        this.performAction0856(false, 15764);
+        this.drawFramedMenuOptions(false, 15764);
         int integerLocal1 = 640 + (-(this.integerState0363 * this.integerState0363 * 640 / 400) - (this.integerState0369 >> 2));
         MixedSupport029.performAction0407(16777215, integerLocal1 + 320, NodeHashTable.stringState0509, 120, (byte) 75, SceneWidget.renderingSupport009State0007);
         MixedSupport029.performAction0407(16777215, integerLocal1 + 320, MixedSupport047.computeString0577(-125, this.booleanState0096, this.booleanState0092, this.booleanState0095), 140, (byte) 75, SceneWidget.renderingSupport009State0007);
@@ -1524,7 +1524,7 @@ final class GameMenuPanel {
         MixedSupport029.performAction0407(16777215, integerLocal1 + 320, MixedSupport070.computeString0913(this.booleanState0092, this.booleanState0096, this.booleanState0095, true), 300, (byte) 75, SceneWidget.renderingSupport009State0007);
     }
 
-    final void performAction0880(int integerArgument1) {
+    final void drawStaminaHighscoresMenu(int integerArgument1) {
         int integerLocal1 = 0;
         int integerLocal2;
         RgbSprite rgbSpriteLocal3;
@@ -1546,7 +1546,7 @@ final class GameMenuPanel {
         int integerLocal19;
         integerLocal16 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         integerLocal2 = -(this.integerState0369 >> 2) + (-(640 * this.integerState0363 * this.integerState0363 / 400) + 640);
-        this.performAction0856(false, 15764);
+        this.drawFramedMenuOptions(false, 15764);
         rgbSpriteLocal3 = MixedSupport146.rgbSpriteState0074;
         rgbSpriteLocal3.draw(-(rgbSpriteLocal3.integerState0254 / 2) + 320, 45 + (-(rgbSpriteLocal3.integerState0260 / 2) - (integerLocal2 >> 2)));
         if (null == this.mixedSupport068State0001 &&
@@ -1554,7 +1554,7 @@ final class GameMenuPanel {
           this.mixedSupport068State0001 = MixedSupport007.computeMixedSupport0680070(3, false, 1, 1, 10);
         }
         integerLocal4 = -44 / ((63 - integerArgument1) / 44);
-        integerLocal5 = DelayedInboundPacket.computeInteger0135((byte) 107, LoginCredentialKind.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
+        integerLocal5 = DelayedInboundPacket.findSubmittedHighscoreRow((byte) 107, LoginCredentialKind.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
         MixedSupport042.performAction0537(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, 125 + integerLocal2, SceneWidget.renderingSupport009State0007);
         MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, IntrusiveNodeHashTable.stringState0362, 16777215, integerLocal2 + 400);
         MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, MixedSupport117.stringState0516, 16777215, 545 + integerLocal2);
@@ -1614,15 +1614,15 @@ final class GameMenuPanel {
         }
     }
 
-    final void performAction0879(byte byteArgument1) {
+    final void updateInGameMenuActions(byte byteArgument1) {
         if (byteArgument1 != 39) {
           return;
         }
         this.mixedSupport116State0002.handleVerticalNavigation(-115);
-        boolean discarded$0 = this.computeBoolean0890(-1);
+        boolean discarded$0 = this.handleInGameMenuAction(-1);
     }
 
-    private final void performAction0856(boolean booleanArgument1, int integerArgument2) {
+    private final void drawFramedMenuOptions(boolean booleanArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         GameSession stackGameSessionLocal2 = null;
         int stackIntegerLocal3 = 0;
@@ -1771,14 +1771,14 @@ final class GameMenuPanel {
         SoftwareRaster.resetClip();
     }
 
-    final void performAction0865(int integerArgument1, boolean booleanArgument2) {
-        this.mixedSupport116State0002.resetPointerSelection(booleanArgument2, 117, this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590));
+    final void resetMenuPointerSelection(int integerArgument1, boolean booleanArgument2) {
+        this.mixedSupport116State0002.resetPointerSelection(booleanArgument2, 117, this.findMenuOptionAt(400, HashNode.integerState0069, MixedSupport101.integerState0590));
         if (integerArgument1 != -1) {
           this.integerState0375 = -92;
         }
     }
 
-    final void performAction0885(byte byteArgument1) {
+    final void updateStaminaHighscoresMenu(byte byteArgument1) {
         boolean discarded$0 = false;
         int integerLocal2;
         int integerLocal3;
@@ -1787,8 +1787,8 @@ final class GameMenuPanel {
         MixedSupport051.performAction0606(this, (byte) 95);
         do {
           if (!DualNodeDeque.computeBoolean0027(-124)) {
-            this.mixedSupport116State0002.updatePointerSelection(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
-            discarded$0 = this.computeBoolean0866(true, (byte) -76);
+            this.mixedSupport116State0002.updatePointerSelection(this.findMenuOptionAt(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.findMenuOptionAt(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
+            discarded$0 = this.handleStaminaHighscoresAction(true, (byte) -76);
             return;
           }
           if (MixedSupport146.integerState0931 == 13) {
@@ -1840,11 +1840,11 @@ final class GameMenuPanel {
               }
             }
           }
-        } while (!this.computeBoolean0866(false, (byte) -96));
+        } while (!this.handleStaminaHighscoresAction(false, (byte) -96));
         return;
     }
 
-    final void performAction0845(int integerArgument1, byte byteArgument2) {
+    final void drawMenuAtVerticalOffset(int integerArgument1, byte byteArgument2) {
         GameMenuOption cachedGameDomainSupport002Local1 = null;
         GameMenuOption cachedGameDomainSupport002Local2 = null;
         int integerLocal3 = 0;
@@ -1854,7 +1854,7 @@ final class GameMenuPanel {
           cachedGameDomainSupport002Local1 = this.gameDomainSupport002ArrayState0001[integerLocal3];
           cachedGameDomainSupport002Local1.integerState0178 = cachedGameDomainSupport002Local1.integerState0178 + integerArgument1;
         }
-        this.performAction0856(false, 15764);
+        this.drawFramedMenuOptions(false, 15764);
         int integerLocal6 = 0;
         integerLocal5 = integerLocal6;
         if (byteArgument2 != -54) {
@@ -1867,8 +1867,8 @@ final class GameMenuPanel {
         }
     }
 
-    private final boolean computeBoolean0866(boolean booleanArgument1, byte byteArgument2) {
-        this.performAction0878(123);
+    private final boolean handleStaminaHighscoresAction(boolean booleanArgument1, byte byteArgument2) {
+        this.playMenuSelectionSound(123);
         int integerLocal1 = -1;
         if (!(this.mixedSupport116State0002.integerState0754 < 0)) {
           integerLocal1 = this.gameDomainSupport002ArrayState0001[this.mixedSupport116State0002.integerState0754].integerState0179;
@@ -1904,7 +1904,7 @@ final class GameMenuPanel {
         return false;
     }
 
-    private final void performAction0853(BinaryBitmapFont renderingSupport009Argument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, String stringArgument8, int integerArgument9, int integerArgument10) {
+    private final void drawMultiplayerRankingRow(BinaryBitmapFont renderingSupport009Argument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, String stringArgument8, int integerArgument9, int integerArgument10) {
         int stackIntegerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         int stackIntegerLocal3 = 0;
@@ -1966,7 +1966,7 @@ final class GameMenuPanel {
         }
     }
 
-    private final void performAction0888(int integerArgument1) {
+    private final void showNextInstructionPage(int integerArgument1) {
         if (this.integerState0367 < 3) {
           this.integerState0367 = this.integerState0367 + 1;
           SceneWidgetPart008.performAction1129(120);
@@ -1975,8 +1975,8 @@ final class GameMenuPanel {
         int integerLocal1 = 116 % ((integerArgument1 - 18) / 61);
     }
 
-    private final boolean computeBoolean0890(int integerArgument1) {
-        this.performAction0878(115);
+    private final boolean handleInGameMenuAction(int integerArgument1) {
+        this.playMenuSelectionSound(115);
         int integerLocal1 = integerArgument1;
         if (!(0 > this.mixedSupport116State0002.integerState0754)) {
           integerLocal1 = this.gameDomainSupport002ArrayState0001[this.mixedSupport116State0002.integerState0754].integerState0179;
@@ -2001,7 +2001,7 @@ final class GameMenuPanel {
         return false;
     }
 
-    final void performAction0882(int integerArgument1) {
+    final void updateAchievementsMenu(int integerArgument1) {
         int discarded$0 = 0;
         int integerLocal2;
         int integerLocal3;
@@ -2015,38 +2015,38 @@ final class GameMenuPanel {
             return;
           }
           this.mixedSupport116State0002.handleVerticalNavigation(-36);
-          if (this.computeBoolean0867(false, 121)) {
+          if (this.handleAchievementsMenuAction(false, 121)) {
             return;
           }
         }
-        this.mixedSupport116State0002.updatePointerSelection(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
-        integerLocal3 = this.computeBoolean0867(true, 126) ? 1 : 0;
+        this.mixedSupport116State0002.updatePointerSelection(this.findMenuOptionAt(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.findMenuOptionAt(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
+        integerLocal3 = this.handleAchievementsMenuAction(true, 126) ? 1 : 0;
         if (integerArgument1 >= -78) {
-          this.performAction0881((byte) -93);
+          this.calculateMenuBounds((byte) -93);
         }
         if (integerLocal3 != 0) {
           return;
         }
         if (SceneWidgetPart005.integerState0328 != 0) {
-          discarded$0 = this.computeInteger0861(true, (byte) -51);
+          discarded$0 = this.drawOrSelectAchievementIcon(true, (byte) -51);
         }
     }
 
-    final void performAction0875(byte byteArgument1) {
+    final void updateSaveResultsMenu(byte byteArgument1) {
         int integerLocal1;
         int integerLocal2;
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         MixedSupport051.performAction0606(this, (byte) 95);
         while (DualNodeDeque.computeBoolean0027(-126)) {
           this.mixedSupport116State0002.handleVerticalNavigation(-118);
-          integerLocal1 = this.computeBoolean0860(-1, false) ? 1 : 0;
+          integerLocal1 = this.handleSaveResultsMenuAction(-1, false) ? 1 : 0;
           if (integerLocal1 == 0) {
             continue;
           }
           return;
         }
-        this.mixedSupport116State0002.updatePointerSelection(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), byteArgument1 - 20467, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
-        if (this.computeBoolean0860(-1, true)) {
+        this.mixedSupport116State0002.updatePointerSelection(this.findMenuOptionAt(400, HashNode.integerState0069, MixedSupport101.integerState0590), byteArgument1 - 20467, this.findMenuOptionAt(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
+        if (this.handleSaveResultsMenuAction(-1, true)) {
           return;
         }
         if (byteArgument1 != -96) {
@@ -2055,7 +2055,7 @@ final class GameMenuPanel {
         return;
     }
 
-    private final boolean computeBoolean0870(int integerArgument1, boolean booleanArgument2) {
+    private final boolean handleMainMenuAction(int integerArgument1, boolean booleanArgument2) {
         int integerLocal1;
         int integerLocal2;
         int integerLocal3;
@@ -2070,7 +2070,7 @@ final class GameMenuPanel {
         int integerLocal12;
         int integerLocal13;
         integerLocal8 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        this.performAction0878(111);
+        this.playMenuSelectionSound(111);
         integerLocal1 = -1;
         if (this.mixedSupport116State0002.integerState0754 >= 0) {
           integerLocal1 = this.gameDomainSupport002ArrayState0001[this.mixedSupport116State0002.integerState0754].integerState0179;
@@ -2096,7 +2096,7 @@ final class GameMenuPanel {
         if (integerLocal1 == 4 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SecondaryNodeHashTable.booleanState0121 = true;
-          MixedSupport033.renderingSupport007State0004 = InteractiveComponent.computeRenderingSupport0070464(booleanArgument2, this.booleanState0093, 640);
+          MixedSupport033.renderingSupport007State0004 = InteractiveComponent.createInstructionsMenu(booleanArgument2, this.booleanState0093, 640);
           SceneWidgetPart008.performAction1129(7);
           return true;
         }
@@ -2225,28 +2225,28 @@ final class GameMenuPanel {
         if (integerLocal1 == 9 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           LobbyRoomRow.booleanState0203 = true;
-          ContentTransitionDialog.renderingSupport007State0002 = NetworkSupport009.computeRenderingSupport0071183(booleanArgument2, 415);
+          ContentTransitionDialog.renderingSupport007State0002 = NetworkSupport009.createMultiplayerRankingsMenu(booleanArgument2, 415);
           SceneWidgetPart008.performAction1129(-105);
           return true;
         }
         if (integerLocal1 == 10 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SceneWidgetPart007.booleanState0114 = true;
-          MixedSupport020.renderingSupport007State0003 = MixedSupport105.computeRenderingSupport0071369(-108, booleanArgument2);
+          MixedSupport020.renderingSupport007State0003 = MixedSupport105.createChallengeHighscoresMenu(-108, booleanArgument2);
           SceneWidgetPart008.performAction1129(127);
           return true;
         }
         if (19 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           LoginCredentialPayload.booleanState0048 = true;
-          MixedSupport007.renderingSupport007State0001 = FullscreenStatusDialog.computeRenderingSupport0070696((byte) -80, booleanArgument2);
+          MixedSupport007.renderingSupport007State0001 = FullscreenStatusDialog.createStaminaHighscoresMenu((byte) -80, booleanArgument2);
           SceneWidgetPart008.performAction1129(-14);
           return true;
         }
         if (11 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           BucketBoard.booleanState0109 = true;
-          MixedSupport051.renderingSupport007State0005 = IterableNodeCollection.computeRenderingSupport0071657(MixedSupport088.integerArrayState0172, booleanArgument2, 0, -128);
+          MixedSupport051.renderingSupport007State0005 = IterableNodeCollection.createAchievementsMenu(MixedSupport088.integerArrayState0172, booleanArgument2, 0, -128);
           SceneWidgetPart008.performAction1129(114);
           return true;
         }
@@ -2308,17 +2308,17 @@ final class GameMenuPanel {
         return false;
     }
 
-    private final void performAction0878(int integerArgument1) {
+    private final void playMenuSelectionSound(int integerArgument1) {
         boolean discarded$0 = false;
         if (integerArgument1 < 93) {
-          discarded$0 = this.computeBoolean0860(68, true);
+          discarded$0 = this.handleSaveResultsMenuAction(68, true);
         }
         if (this.mixedSupport116State0002.booleanState0177) {
           MixedSupport040.performAction0530(32, (byte) -89, MixedSupport100.rawSoundState0016);
         }
     }
 
-    final int computeInteger0844(int integerArgument1) {
+    final int getMenuTransitionOffsetX(int integerArgument1) {
         if (integerArgument1 != -1) {
           this.integerState0372 = -13;
         }
@@ -2326,23 +2326,23 @@ final class GameMenuPanel {
         return integerLocal1;
     }
 
-    public static void performAction0886(int integerArgument1) {
+    public static void clearGameMenuPanelStatics(int integerArgument1) {
         stringState0306 = null;
         integerArrayState0122 = null;
         if (integerArgument1 < 106) {
-          GameMenuPanel.performAction0871((byte) 27);
+          GameMenuPanel.readHighscoreResponse((byte) 27);
         }
     }
 
-    final void performAction0851(int integerArgument1, boolean booleanArgument2, int integerArgument3) {
-        this.mixedSupport116State0002.initializeSelection(integerArgument1, 0, this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), booleanArgument2);
+    final void initializeMenuSelection(int integerArgument1, boolean booleanArgument2, int integerArgument3) {
+        this.mixedSupport116State0002.initializeSelection(integerArgument1, 0, this.findMenuOptionAt(400, HashNode.integerState0069, MixedSupport101.integerState0590), booleanArgument2);
         if (integerArgument3 != -129) {
-          this.performAction0888(53);
+          this.showNextInstructionPage(53);
         }
     }
 
-    private final boolean computeBoolean0862(boolean booleanArgument1, int integerArgument2) {
-        this.performAction0878(95);
+    private final boolean handleChallengeHighscoresAction(boolean booleanArgument1, int integerArgument2) {
+        this.playMenuSelectionSound(95);
         int integerLocal1 = -1;
         if (this.mixedSupport116State0002.integerState0754 >= 0) {
           integerLocal1 = this.gameDomainSupport002ArrayState0001[this.mixedSupport116State0002.integerState0754].integerState0179;

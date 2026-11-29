@@ -105,7 +105,7 @@ final class DelayedInboundPacket extends HashNode {
         }
     }
 
-    final static int computeInteger0135(byte byteArgument1, MixedSupport072 mixedSupport072Argument2, int integerArgument3, MixedSupport068 mixedSupport068Argument4) {
+    final static int findSubmittedHighscoreRow(byte byteArgument1, MixedSupport072 mixedSupport072Argument2, int integerArgument3, MixedSupport068 mixedSupport068Argument4) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int stackIntegerLocal3 = 0;

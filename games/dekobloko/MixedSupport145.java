@@ -16,7 +16,7 @@ final class MixedSupport145 {
           stringState0609 = null;
           return;
         }
-        MixedSupport145.computeRenderingSupport0071790(-30, false, false);
+        MixedSupport145.createInGameMenu(-30, false, false);
         stringState0608 = null;
         stringState0610 = null;
         stringState0609 = null;
@@ -86,7 +86,7 @@ final class MixedSupport145 {
         }
     }
 
-    final static GameMenuPanel computeRenderingSupport0071790(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3) {
+    final static GameMenuPanel createInGameMenu(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         GameMenuPanel renderingSupport007Local3 = new GameMenuPanel(2);
@@ -131,8 +131,8 @@ final class MixedSupport145 {
           renderingSupport007Local4.gameDomainSupport002ArrayState0001[-1 + renderingSupport007Local3.mixedSupport116State0002.integerState0756].integerState0176 = 46 + integerLocal1;
         }
         renderingSupport007Local4.addMenuOption(new GameMenuOption(18, MixedSupport093.stringState0389, DefaultTextWidgetRenderer.renderingSupport009State0001), 104);
-        renderingSupport007Local4.performAction0851(-1, booleanArgument2, -129);
-        renderingSupport007Local4.performAction0849(integerArgument1, 320, false, -117, 28);
+        renderingSupport007Local4.initializeMenuSelection(-1, booleanArgument2, -129);
+        renderingSupport007Local4.layoutCenteredMenuRows(integerArgument1, 320, false, -117, 28);
         return renderingSupport007Local4;
     }
 

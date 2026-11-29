@@ -296,7 +296,7 @@ class InteractiveComponent extends UiComponent {
         }
     }
 
-    final static GameMenuPanel computeRenderingSupport0070464(boolean booleanArgument1, boolean booleanArgument2, int integerArgument3) {
+    final static GameMenuPanel createInstructionsMenu(boolean booleanArgument1, boolean booleanArgument2, int integerArgument3) {
         GameMenuPanel renderingSupport007Local1 = new GameMenuPanel(3);
         GameMenuPanel renderingSupport007Local2 = renderingSupport007Local1;
         renderingSupport007Local2.addMenuOption(new GameMenuOption(25, ContextualClientException.stringState0271, DefaultTextWidgetRenderer.renderingSupport009State0001), 110);
@@ -318,7 +318,7 @@ class InteractiveComponent extends UiComponent {
         renderingSupport007Local2.integerState0372 = 284;
         gameDomainSupport002Local4.integerState0178 = 400;
         renderingSupport007Local2.integerState0375 = 96;
-        renderingSupport007Local2.performAction0851(1, booleanArgument1, integerArgument3 ^ -513);
+        renderingSupport007Local2.initializeMenuSelection(1, booleanArgument1, integerArgument3 ^ -513);
         MixedSupport003.performAction0042((byte) -119);
         return renderingSupport007Local2;
     }

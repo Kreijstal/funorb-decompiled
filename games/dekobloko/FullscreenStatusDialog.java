@@ -287,7 +287,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         this.booleanState0011 = false;
     }
 
-    final static GameMenuPanel computeRenderingSupport0070696(byte byteArgument1, boolean booleanArgument2) {
+    final static GameMenuPanel createStaminaHighscoresMenu(byte byteArgument1, boolean booleanArgument2) {
         GameMenuOption gameDomainSupport002Local1 = null;
         GameMenuOption gameDomainSupport002Local2 = null;
         GameMenuOption cachedGameDomainSupport002Local3 = null;
@@ -340,7 +340,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         renderingSupport007Local8.integerState0368 = 500;
         renderingSupport007Local8.integerState0374 = 70;
         renderingSupport007Local8.integerState0375 = 76;
-        renderingSupport007Local8.performAction0851(MixedSupport036.integerState0222, booleanArgument2, -129);
+        renderingSupport007Local8.initializeMenuSelection(MixedSupport036.integerState0222, booleanArgument2, -129);
         int integerLocal12 = -87 % ((19 - byteArgument1) / 60);
         return renderingSupport007Local8;
     }

@@ -38,7 +38,7 @@ final class MixedSupport105 implements WidgetRenderer {
         }
     }
 
-    final static GameMenuPanel computeRenderingSupport0071369(int integerArgument1, boolean booleanArgument2) {
+    final static GameMenuPanel createChallengeHighscoresMenu(int integerArgument1, boolean booleanArgument2) {
         GameMenuOption gameDomainSupport002Local1 = null;
         GameMenuOption gameDomainSupport002Local2 = null;
         GameMenuOption gameDomainSupport002Local3 = null;
@@ -78,7 +78,7 @@ final class MixedSupport105 implements WidgetRenderer {
         renderingSupport007Local7.integerState0368 = 500;
         renderingSupport007Local7.integerState0374 = 70;
         renderingSupport007Local7.integerState0375 = 76;
-        renderingSupport007Local7.performAction0851(MixedSupport036.integerState0222, booleanArgument2, -129);
+        renderingSupport007Local7.initializeMenuSelection(MixedSupport036.integerState0222, booleanArgument2, -129);
         if (integerArgument1 <= -3) {
           return renderingSupport007Local7;
         }

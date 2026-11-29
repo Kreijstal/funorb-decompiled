@@ -186,30 +186,30 @@ final class MixedSupport051 {
             MixedSupport033.renderingSupport007State0004 = null;
           }
           if (null != ComponentContainer.renderingSupport007State0006) {
-            ComponentContainer.renderingSupport007State0006.performAction0883((byte) 111);
+            ComponentContainer.renderingSupport007State0006.advanceMenuTransitionSpring((byte) 111);
           }
           if (MixedSupport097.renderingSupport007State0007 != null) {
-            MixedSupport097.renderingSupport007State0007.performAction0883((byte) 118);
+            MixedSupport097.renderingSupport007State0007.advanceMenuTransitionSpring((byte) 118);
           }
           if (byteArgument2 != 95) {
             return;
           }
           if (null != renderingSupport007State0005) {
-            renderingSupport007State0005.performAction0883((byte) 122);
+            renderingSupport007State0005.advanceMenuTransitionSpring((byte) 122);
           }
           if (MixedSupport020.renderingSupport007State0003 != null) {
-            MixedSupport020.renderingSupport007State0003.performAction0883((byte) 127);
+            MixedSupport020.renderingSupport007State0003.advanceMenuTransitionSpring((byte) 127);
           }
           if (null != MixedSupport007.renderingSupport007State0001) {
-            MixedSupport007.renderingSupport007State0001.performAction0883((byte) 122);
+            MixedSupport007.renderingSupport007State0001.advanceMenuTransitionSpring((byte) 122);
           }
           if (null != ContentTransitionDialog.renderingSupport007State0002) {
-            ContentTransitionDialog.renderingSupport007State0002.performAction0883((byte) 108);
+            ContentTransitionDialog.renderingSupport007State0002.advanceMenuTransitionSpring((byte) 108);
           }
           if (MixedSupport033.renderingSupport007State0004 == null) {
             return;
           }
-          MixedSupport033.renderingSupport007State0004.performAction0883((byte) 122);
+          MixedSupport033.renderingSupport007State0004.advanceMenuTransitionSpring((byte) 122);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
           caughtExceptionLocal4 = caughtParameterLocal6;

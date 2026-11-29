@@ -9,7 +9,7 @@ final class IterableNodeCollection implements Iterable {
     static boolean booleanState0193;
     static int integerState0802;
 
-    final static GameMenuPanel computeRenderingSupport0071657(int[] integerArrayArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4) {
+    final static GameMenuPanel createAchievementsMenu(int[] integerArrayArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4) {
         GameMenuPanel stackRenderingSupport007Local1 = null;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -58,13 +58,13 @@ final class IterableNodeCollection implements Iterable {
           gameDomainSupport002Local12.integerState0178 = 415;
           renderingSupport007Local8.addMenuOption(gameDomainSupport002Local12, 106);
           if (renderingSupport007Local8.mixedSupport116State0002.integerState0756 >= 3) {
-            renderingSupport007Local8.performAction0849(387, 320, true, -118, 24);
+            renderingSupport007Local8.layoutCenteredMenuRows(387, 320, true, -118, 24);
           }
           renderingSupport007Local8.integerState0368 = 520;
           renderingSupport007Local8.integerState0372 = 215;
           renderingSupport007Local8.integerState0375 = 166;
           renderingSupport007Local8.integerState0374 = 62;
-          renderingSupport007Local8.performAction0851(0, booleanArgument2, -129);
+          renderingSupport007Local8.initializeMenuSelection(0, booleanArgument2, -129);
           stackRenderingSupport007Local1 = renderingSupport007Local8;
           return stackRenderingSupport007Local1;
         } catch (java.lang.RuntimeException caughtParameterLocal13) {
@@ -89,7 +89,7 @@ final class IterableNodeCollection implements Iterable {
         dualNodeLocal1.unlinkSecondary((byte) 97);
         if (byteArgument1 < 51) {
           int[] integerArrayLocal2 = (int[]) null;
-          IterableNodeCollection.computeRenderingSupport0071657((int[]) null, true, 58, 67);
+          IterableNodeCollection.createAchievementsMenu((int[]) null, true, 58, 67);
         }
         return dualNodeLocal1;
     }

@@ -376,7 +376,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                   }
                   if (HashNode.integerState0070 == 10 &&
                     IterableNodeCollection.booleanState0193) {
-                    GameMenuPanel.performAction0843((byte) 113);
+                    GameMenuPanel.readLobbyRosterUpdate((byte) 113);
                     continue scanLoop2;
                   }
                   if (HashNode.integerState0070 == 75) {
@@ -990,7 +990,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                     if (frameRemainderLocal21) {
                       if (MixedSupport037.integerState0224 != 5) {
                         if (MixedSupport037.integerState0224 == 6) {
-                          MixedSupport020.renderingSupport007State0003 = MixedSupport105.computeRenderingSupport0071369(-44, false);
+                          MixedSupport020.renderingSupport007State0003 = MixedSupport105.createChallengeHighscoresMenu(-44, false);
                           frameRemainderLocal21 = (integerLocal17 != 0);
                         }
                         if (frameRemainderLocal21) {
@@ -998,17 +998,17 @@ public final class DekoBlokoClient extends FunOrbClient {
                             if (7 != MixedSupport037.integerState0224) {
                               throw new IllegalStateException(Integer.toString(MixedSupport037.integerState0224));
                             }
-                            ContentTransitionDialog.renderingSupport007State0002 = NetworkSupport009.computeRenderingSupport0071183(false, 415);
+                            ContentTransitionDialog.renderingSupport007State0002 = NetworkSupport009.createMultiplayerRankingsMenu(false, 415);
                             frameRemainderLocal21 = (integerLocal17 != 0);
                           }
                           if (frameRemainderLocal21) {
-                            MixedSupport007.renderingSupport007State0001 = FullscreenStatusDialog.computeRenderingSupport0070696((byte) 82, false);
+                            MixedSupport007.renderingSupport007State0001 = FullscreenStatusDialog.createStaminaHighscoresMenu((byte) 82, false);
                             frameRemainderLocal21 = (integerLocal17 != 0);
                           }
                         }
                       }
                       if (frameRemainderLocal21) {
-                        MixedSupport051.renderingSupport007State0005 = IterableNodeCollection.computeRenderingSupport0071657(MixedSupport088.integerArrayState0172, false, 0, -111);
+                        MixedSupport051.renderingSupport007State0005 = IterableNodeCollection.createAchievementsMenu(MixedSupport088.integerArrayState0172, false, 0, -111);
                         if (integerLocal17 != 0) {
                           HuffmanCodec.performAction0823(2, true);
                           PlayerNameAvailabilityValidator.performAction0825(0, true);
@@ -1045,7 +1045,7 @@ public final class DekoBlokoClient extends FunOrbClient {
           if (!booleanArgument2) {
             if (null != ComponentContainer.renderingSupport007State0006) {
               if (DebouncedFieldValidator.booleanState0006) {
-                MixedSupport097.renderingSupport007State0007.performAction0875((byte) -96);
+                MixedSupport097.renderingSupport007State0007.updateSaveResultsMenu((byte) -96);
                 frameRemainderLocal23 = (integerLocal17 != 0);
               }
               if (frameRemainderLocal23) {
@@ -1054,12 +1054,12 @@ public final class DekoBlokoClient extends FunOrbClient {
                     if (!LoginCredentialPayload.booleanState0048) {
                       if (!LobbyRoomRow.booleanState0203) {
                         if (SecondaryNodeHashTable.booleanState0121) {
-                          MixedSupport033.renderingSupport007State0004.performAction0876(2824);
+                          MixedSupport033.renderingSupport007State0004.updateInstructionsMenu(2824);
                           frameRemainderLocal23 = (integerLocal17 != 0);
                         }
                         if (frameRemainderLocal23) {
                           if (!MixedSupport049.booleanState0058) {
-                            ComponentContainer.renderingSupport007State0006.performAction0884(128);
+                            ComponentContainer.renderingSupport007State0006.updateMainMenu(128);
                             frameRemainderLocal23 = (integerLocal17 != 0);
                           }
                           if (frameRemainderLocal23) {
@@ -1072,7 +1072,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                               stackRenderingSupport007Local1 = ComponentContainer.renderingSupport007State0006;
                               stackIntegerLocal2 = integerArgument1 ^ -30662;
                               stackBooleanLocal3 = (integerLocal13 == 2);
-                              ((GameMenuPanel) (Object) stackRenderingSupport007Local1).performAction0865(stackIntegerLocal2, stackBooleanLocal3);
+                              ((GameMenuPanel) (Object) stackRenderingSupport007Local1).resetMenuPointerSelection(stackIntegerLocal2, stackBooleanLocal3);
                             }
                             if (3 == integerLocal13) {
                               NetworkSupport012.openSubscriptionPage((byte) -65, DraggableWidgetContainer.computeApplet1485(25144));
@@ -1082,22 +1082,22 @@ public final class DekoBlokoClient extends FunOrbClient {
                         }
                       }
                       if (frameRemainderLocal23) {
-                        ContentTransitionDialog.renderingSupport007State0002.performAction0869(-8622);
+                        ContentTransitionDialog.renderingSupport007State0002.updateMultiplayerRankingsMenu(-8622);
                         frameRemainderLocal23 = (integerLocal17 != 0);
                       }
                     }
                     if (frameRemainderLocal23) {
-                      MixedSupport007.renderingSupport007State0001.performAction0885((byte) 101);
+                      MixedSupport007.renderingSupport007State0001.updateStaminaHighscoresMenu((byte) 101);
                       frameRemainderLocal23 = (integerLocal17 != 0);
                     }
                   }
                   if (frameRemainderLocal23) {
-                    MixedSupport020.renderingSupport007State0003.performAction0873((byte) -63);
+                    MixedSupport020.renderingSupport007State0003.updateChallengeHighscoresMenu((byte) -63);
                     frameRemainderLocal23 = (integerLocal17 != 0);
                   }
                 }
                 if (frameRemainderLocal23) {
-                  MixedSupport051.renderingSupport007State0005.performAction0882(-114);
+                  MixedSupport051.renderingSupport007State0005.updateAchievementsMenu(-114);
                   frameRemainderLocal23 = (integerLocal17 != 0);
                 }
               }
@@ -1338,7 +1338,7 @@ public final class DekoBlokoClient extends FunOrbClient {
         PcmPlayer.clearStaticReferences();
         MusicTrack.clearStaticReferences(31158);
         MidiSynthesizer.clearStaticReferences();
-        GameMenuPanel.performAction0886(126);
+        GameMenuPanel.clearGameMenuPanelStatics(126);
         GameSession.resetStaticState(false);
         MixedSupport005.clearStaticReferences(8);
         NetworkSupport004.clearStaticReferences(0);
@@ -1688,30 +1688,30 @@ public final class DekoBlokoClient extends FunOrbClient {
           }
           if (!MixedSupport007.booleanState0005 &&
             !IterableNodeCollection.booleanState0193) {
-            ComponentContainer.renderingSupport007State0006.performAction0854(false);
+            ComponentContainer.renderingSupport007State0006.drawTitleMenu(false);
             integerLocal12 = 0;
             if (null != MixedSupport097.renderingSupport007State0007) {
               integerLocal12 = 1;
-              MixedSupport097.renderingSupport007State0007.performAction0863((byte) -75);
+              MixedSupport097.renderingSupport007State0007.drawSaveResultsMenu((byte) -75);
             }
             if (MixedSupport051.renderingSupport007State0005 != null) {
               integerLocal12 = 1;
-              MixedSupport051.renderingSupport007State0005.performAction0877((byte) 99);
+              MixedSupport051.renderingSupport007State0005.drawAchievementsMenu((byte) 99);
             }
             if (null != MixedSupport020.renderingSupport007State0003) {
-              MixedSupport020.renderingSupport007State0003.performAction0857((byte) -48);
+              MixedSupport020.renderingSupport007State0003.drawChallengeHighscoresMenu((byte) -48);
               integerLocal12 = 1;
             }
             if (null != MixedSupport007.renderingSupport007State0001) {
-              MixedSupport007.renderingSupport007State0001.performAction0880(123);
+              MixedSupport007.renderingSupport007State0001.drawStaminaHighscoresMenu(123);
               integerLocal12 = 1;
             }
             if (null != ContentTransitionDialog.renderingSupport007State0002) {
-              ContentTransitionDialog.renderingSupport007State0002.performAction0868((byte) 45);
+              ContentTransitionDialog.renderingSupport007State0002.drawMultiplayerRankingsMenu((byte) 45);
               integerLocal12 = 1;
             }
             if (MixedSupport033.renderingSupport007State0004 != null) {
-              MixedSupport033.renderingSupport007State0004.performAction0864(2);
+              MixedSupport033.renderingSupport007State0004.drawInstructionsMenu(2);
               integerLocal12 = 1;
             }
             if (MixedSupport049.booleanState0058 &&
@@ -1740,9 +1740,9 @@ public final class DekoBlokoClient extends FunOrbClient {
             IterableNodeCollection.booleanState0193) &&
             ComponentContainer.renderingSupport007State0006 != null) {
             SoftwareRaster.darkenRectangleHalf(0, 0, 640, 480);
-            ComponentContainer.renderingSupport007State0006.performAction0874(-26325);
+            ComponentContainer.renderingSupport007State0006.drawOptionsMenu(-26325);
             if (MixedSupport033.renderingSupport007State0004 != null) {
-              MixedSupport033.renderingSupport007State0004.performAction0864(2);
+              MixedSupport033.renderingSupport007State0004.drawInstructionsMenu(2);
             }
           }
           if (DisplayNameSelectionPanel.computeBoolean0321((byte) 99)) {

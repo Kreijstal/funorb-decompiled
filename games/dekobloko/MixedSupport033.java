@@ -192,11 +192,11 @@ final class MixedSupport033 extends HashNode {
           renderingSupport007Local19.addMenuOption(new GameMenuOption(11, BirthDateChatEnableForm.stringState0350, DefaultTextWidgetRenderer.renderingSupport009State0001), 108);
           renderingSupport007Local19.addMenuOption(new GameMenuOption(12, TextLayout.stringState0084, DefaultTextWidgetRenderer.renderingSupport009State0001), 112);
         }
-        renderingSupport007Local19.performAction0849(integerLocal13, 320, true, 53, 24);
+        renderingSupport007Local19.layoutCenteredMenuRows(integerLocal13, 320, true, 53, 24);
         stackRenderingSupport007Local8 = renderingSupport007Local19;
         stackIntegerLocal9 = (!booleanArgument5) ? 0 : 1;
-        ((GameMenuPanel) (Object) stackRenderingSupport007Local8).performAction0851(stackIntegerLocal9, false, -129);
-        renderingSupport007Local19.performAction0881((byte) -7);
+        ((GameMenuPanel) (Object) stackRenderingSupport007Local8).initializeMenuSelection(stackIntegerLocal9, false, -129);
+        renderingSupport007Local19.calculateMenuBounds((byte) -7);
         return renderingSupport007Local19;
     }
 

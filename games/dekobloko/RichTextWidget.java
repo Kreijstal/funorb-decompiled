@@ -36,15 +36,15 @@ class RichTextWidget extends InteractiveComponent {
 
     final static void performAction1363(boolean booleanArgument1, byte byteArgument2) {
         if (BucketBoard.booleanState0109) {
-          MixedSupport051.renderingSupport007State0005 = IterableNodeCollection.computeRenderingSupport0071657(MixedSupport063.integerArrayState0111, booleanArgument1, !ProgressMessageDialog.booleanState0059 ? 1 : 2, -104);
+          MixedSupport051.renderingSupport007State0005 = IterableNodeCollection.createAchievementsMenu(MixedSupport063.integerArrayState0111, booleanArgument1, !ProgressMessageDialog.booleanState0059 ? 1 : 2, -104);
           return;
         }
         if (SceneWidgetPart007.booleanState0114) {
-          MixedSupport020.renderingSupport007State0003 = MixedSupport105.computeRenderingSupport0071369(-21, booleanArgument1);
+          MixedSupport020.renderingSupport007State0003 = MixedSupport105.createChallengeHighscoresMenu(-21, booleanArgument1);
           return;
         }
         if (LoginCredentialPayload.booleanState0048) {
-          MixedSupport007.renderingSupport007State0001 = FullscreenStatusDialog.computeRenderingSupport0070696((byte) -108, booleanArgument1);
+          MixedSupport007.renderingSupport007State0001 = FullscreenStatusDialog.createStaminaHighscoresMenu((byte) -108, booleanArgument1);
           return;
         }
         if (LoginPanel.booleanState0066) {
@@ -58,7 +58,7 @@ class RichTextWidget extends InteractiveComponent {
           EmailLoginCredentials.booleanState0124 = false;
           return;
         }
-        ComponentContainer.renderingSupport007State0006.performAction0865(-1, booleanArgument1);
+        ComponentContainer.renderingSupport007State0006.resetMenuPointerSelection(-1, booleanArgument1);
         if (byteArgument2 >= -99) {
           RichTextWidget.performAction1367(-32);
         }

@@ -1087,7 +1087,7 @@ final class GameSession {
                     stackObjectLocal19 = this;
                     stackBooleanLocal20 = true;
                   }
-                  this.renderingSupport007State0008 = MixedSupport145.computeRenderingSupport0071790(stackIntegerLocal17, stackBooleanLocal18, stackBooleanLocal20);
+                  this.renderingSupport007State0008 = MixedSupport145.createInGameMenu(stackIntegerLocal17, stackBooleanLocal18, stackBooleanLocal20);
                 }
                 if (this.integerState0630 >= 40) {
                   this.renderingSupport007State0008.integerState0365 = this.renderingSupport007State0008.integerState0365 + 16;
@@ -1107,9 +1107,9 @@ final class GameSession {
         }
         if (null != this.renderingSupport007State0008) {
           if (booleanArgument2) {
-            this.renderingSupport007State0008.performAction0859(RichTextLayout.sceneWidgetState0021.integerState0903 / 2, 122);
+            this.renderingSupport007State0008.updateMenuHoverAtVerticalOffset(RichTextLayout.sceneWidgetState0021.integerState0903 / 2, 122);
           }
-          this.renderingSupport007State0008.performAction0883((byte) 114);
+          this.renderingSupport007State0008.advanceMenuTransitionSpring((byte) 114);
         }
         if (this.booleanState0145 &&
           50 > this.integerState0644) {
@@ -2526,7 +2526,7 @@ final class GameSession {
           return true;
         }
         if (this.renderingSupport007State0008 != null) {
-          this.renderingSupport007State0008.performAction0879((byte) 39);
+          this.renderingSupport007State0008.updateInGameMenuActions((byte) 39);
         }
         if ((83 == MixedSupport146.integerState0931 ||
           84 == MixedSupport146.integerState0931) &&
@@ -3816,7 +3816,7 @@ final class GameSession {
             }
             if (this.booleanState0140 &&
               this.integerState0630 > 0) {
-              this.performAction1330(this.integerState0630, 104, this.renderingSupport007State0008.computeInteger0844(-1));
+              this.performAction1330(this.integerState0630, 104, this.renderingSupport007State0008.getMenuTransitionOffsetX(-1));
             } else {
               if (this.computeBoolean1332(-20459)) {
                 this.performAction1330(0, 105, 0);
@@ -3892,7 +3892,7 @@ final class GameSession {
               }
             }
             if (this.renderingSupport007State0008 != null) {
-              this.renderingSupport007State0008.performAction0845(RichTextLayout.sceneWidgetState0021.integerState0903 / 2, (byte) -54);
+              this.renderingSupport007State0008.drawMenuAtVerticalOffset(RichTextLayout.sceneWidgetState0021.integerState0903 / 2, (byte) -54);
             }
             if (this.integerState0604 > 0) {
               this.performAction1296(640 - this.integerState0604 * this.integerState0604 * 640 / 100, (byte) 83);
