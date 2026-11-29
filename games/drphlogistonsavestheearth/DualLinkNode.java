@@ -22,12 +22,12 @@ class DualLinkNode extends IntrusiveNode {
         }
         RgbSprite[] var3 = new RgbSprite[9];
         RgbSprite[] var2 = var3;
-        var3[4] = TextLineMetrics.a(64, (byte) -93, param1);
+        var3[4] = TextLineMetrics.createSolidSquareSprite(64, (byte) -93, param1);
         return var2;
     }
 
     final static IndexedSprite e(int param0) {
-        IndexedSprite var1 = new IndexedSprite(oe.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[0], vi.field_b[0], LevelProjectile.field_o[0], RichTextWidget.field_J[0], AccountCredentialValue.field_e[0], MouseInput.field_a);
+        IndexedSprite var1 = new IndexedSprite(oe.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[0], EmailValidationError.field_b[0], LevelProjectile.field_o[0], RichTextWidget.field_J[0], AccountCredentialValue.field_e[0], MouseInput.field_a);
         Bzip2State.a((byte) -21);
         if (param0 != 7786) {
           return (IndexedSprite) null;

@@ -6,7 +6,7 @@ final class ea {
     static String field_b;
     static IndexedSprite field_c;
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadStartupFinalFrameSlices(int param0, ResourceArchive param1) {
         RgbSprite var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -37,7 +37,7 @@ final class ea {
         }
     }
 
-    final static RgbSprite[] a(String param0, String param1, int param2, ResourceArchive param3) {
+    final static RgbSprite[] loadRgbSpriteFramesByName(String param0, String param1, int param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -84,7 +84,7 @@ final class ea {
         }
     }
 
-    final static boolean a(PlatformTaskDispatcher param0, int param1) {
+    final static boolean isFullscreenAvailable(PlatformTaskDispatcher param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;

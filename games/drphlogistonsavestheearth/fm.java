@@ -117,9 +117,9 @@ final class fm implements WidgetRenderer {
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               ValidatedTextField.readPackedRankingRow(var14, (byte) 104);
               if (var6_intLifetime1 != 0) {
-                QuickChatPhrase.appendRankingSample(DisplayNameSelectionPanel.field_K, (byte) -62, LevelSession.field_e, var6_intLifetime1, d.field_b, oh.field_d);
+                QuickChatPhrase.appendRankingSample(DisplayNameSelectionPanel.field_K, (byte) -62, LevelSession.field_e, var6_intLifetime1, d.field_b, GuestSessionSupport.field_d);
               } else {
-                QuickChatPhrase.appendRankingSample(DisplayNameSelectionPanel.field_K, (byte) -128, LevelSession.field_e, var6_intLifetime1, d.field_b, oh.field_d);
+                QuickChatPhrase.appendRankingSample(DisplayNameSelectionPanel.field_K, (byte) -128, LevelSession.field_e, var6_intLifetime1, d.field_b, GuestSessionSupport.field_d);
               }
             }
             mk.a(-91, var5);

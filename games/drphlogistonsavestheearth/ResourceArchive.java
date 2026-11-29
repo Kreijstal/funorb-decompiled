@@ -699,7 +699,7 @@ final class ResourceArchive {
           return;
         }
         int var1 = 91 % ((param0 + 32) / 61);
-        DropTargetWidgetContainer.a((byte) 49, false, 4);
+        DropTargetWidgetContainer.showClientPopupMenu((byte) 49, false, 4);
     }
 
     final synchronized byte[] getFlatFile(int param0, int param1) {

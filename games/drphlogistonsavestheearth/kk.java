@@ -91,7 +91,7 @@ final class kk {
           kc.field_i = SocketArchiveNetworkClient.a("commonui", param1, -115, "frame_bottom");
           ParticleTrail.field_l = ProxyAuthenticationRequiredException.a("commonui", param1, "jagex_logo_grey", true);
           rk.field_d = SocketArchiveNetworkClient.a("commonui", param1, -120, "button");
-          MutableModelMesh.field_n = ea.a("validation", "commonui", 0, param1);
+          MutableModelMesh.field_n = ea.loadRgbSpriteFramesByName("validation", "commonui", 0, param1);
           LoginCredentials.field_d = (BitmapFont) ((Object) ValidatedTextField.loadNamedBitmapFont(param2, "arezzo12", "commonui", param1, 126));
           DualLinkNode.field_i = (BitmapFont) ((Object) ValidatedTextField.loadNamedBitmapFont(param2, "arezzo14", "commonui", param1, -100));
           AccountAndArchiveServices.field_e = (BitmapFont) ((Object) ValidatedTextField.loadNamedBitmapFont(param2, "arezzo14bold", "commonui", param1, 106));

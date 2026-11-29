@@ -91,7 +91,7 @@ final class SectorCacheStore {
           var5 = (250 - vb.field_n << 8) / 50;
         }
         MouseInput.pushSpriteRasterTarget(bb.field_f, (byte) 91);
-        uc.b();
+        RasterProjectionViewport.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
         DisplayNameSelectionPanel.drawStartupLogoMeshes((byte) -104);
         if (256 > var5) {
@@ -464,7 +464,7 @@ final class SectorCacheStore {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 <= -106) {
-            stackIn_6_0 = (null != pa.a(param0, (byte) 67));
+            stackIn_6_0 = (null != pa.findFriendByName(param0, (byte) 67));
             return stackIn_6_0;
           }
           return false;

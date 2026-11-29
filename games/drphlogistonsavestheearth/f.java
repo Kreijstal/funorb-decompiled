@@ -59,18 +59,18 @@ final class f extends IntrusiveNode {
             if (hh.field_b == MarkerSliderWidget.field_O) {
               if (param2) {
                 var11 = (String) null;
-                AlphaWidgetContainer.field_H = IterableNodeHashTable.a(GameMenuPage.field_b, param3, (String) null, 0, false);
+                AlphaWidgetContainer.field_H = IterableNodeHashTable.createLoginCredentials(GameMenuPage.field_b, param3, (String) null, 0, false);
               } else {
                 AlphaWidgetContainer.field_H = AccountAndArchiveServices.createLoginCredentialsFromText(param4, 7957, false, param3);
               }
               WhirlpoolHasher.field_p.position = 0;
               WhirlpoolHasher.field_p.writeByte(14, (byte) -107);
               WhirlpoolHasher.field_p.writeByte(AlphaWidgetContainer.field_H.getLoginMethod((byte) -98).field_c, (byte) -115);
-              qj.a(-1, 14656);
+              qj.flushOutgoingClientPackets(-1, 14656);
               MarkerSliderWidget.field_O = i.field_b;
             }
             if (i.field_b == MarkerSliderWidget.field_O &&
-              NameSuggestionsPanel.a(1, 5929)) {
+              NameSuggestionsPanel.pollIncomingBytes(1, 5929)) {
               var7 = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               if (var7 == 0) {
                 MarkerSliderWidget.field_O = ModalDialog.field_T;
@@ -82,7 +82,7 @@ final class f extends IntrusiveNode {
               LabeledWidgetContainer.field_N.position = 0;
             }
             if (MarkerSliderWidget.field_O == ModalDialog.field_T &&
-              NameSuggestionsPanel.a(8, 5929)) {
+              NameSuggestionsPanel.pollIncomingBytes(8, 5929)) {
               StartupPresentation.field_c = LabeledWidgetContainer.field_N.readLong((byte) -53);
               LabeledWidgetContainer.field_N.position = 0;
               le.a(AlphaWidgetContainer.field_H, param5, param0, param2, 16);
@@ -90,7 +90,7 @@ final class f extends IntrusiveNode {
             }
             boolean decompiledFrameRemainder0 = true;
             if (MarkerSliderWidget.field_O == uf.field_c &&
-              NameSuggestionsPanel.a(1, 5929)) {
+              NameSuggestionsPanel.pollIncomingBytes(1, 5929)) {
               var7Lifetime1 = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               LabeledWidgetContainer.field_N.position = 0;
               cj.field_i = null;

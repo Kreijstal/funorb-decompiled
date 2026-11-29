@@ -102,7 +102,7 @@ abstract class SpriteGeometry extends DualLinkNode {
               }
               ByteArrayPoolSupport.a(param0 + 8371, true, le.field_e);
               if (sd.field_a.levelNumber >= 3) {
-                if (oh.a(param0 ^ -8372)) {
+                if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
                   sd.field_a.returnToMenuWithRunResults((byte) 69);
                 } else {
                   if (0 >= hb.field_g) {
@@ -138,7 +138,7 @@ abstract class SpriteGeometry extends DualLinkNode {
           }
           boolean decompiledFrameRemainder0 = true;
           if (sd.field_a.levelNumber >= 3) {
-            if (oh.a(param0 ^ -8372)) {
+            if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
               sd.field_a.returnToMenuWithRunResults((byte) 69);
               if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
                 PowerUpPickup.field_t = 0;
@@ -218,7 +218,7 @@ abstract class SpriteGeometry extends DualLinkNode {
             case 3:
               ByteArrayPoolSupport.a(-1, true, ActorParticleTrail.field_l);
               if (sd.field_a.levelNumber >= 3) {
-                if (oh.a(param0 ^ -8372)) {
+                if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
                   sd.field_a.returnToMenuWithRunResults((byte) 69);
                   if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
                     PowerUpPickup.field_t = 0;
@@ -287,7 +287,7 @@ abstract class SpriteGeometry extends DualLinkNode {
               }
               ByteArrayPoolSupport.a(param0 + 8371, true, le.field_e);
               if (sd.field_a.levelNumber >= 3) {
-                if (oh.a(param0 ^ -8372)) {
+                if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
                   sd.field_a.returnToMenuWithRunResults((byte) 69);
                 } else {
                   if (0 >= hb.field_g) {
@@ -322,7 +322,7 @@ abstract class SpriteGeometry extends DualLinkNode {
               break;
           }
           if (sd.field_a.levelNumber >= 3) {
-            if (oh.a(param0 ^ -8372)) {
+            if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
               sd.field_a.returnToMenuWithRunResults((byte) 69);
             } else {
               if (0 >= hb.field_g) {

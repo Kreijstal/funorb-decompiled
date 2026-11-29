@@ -75,17 +75,17 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         if (param0 != 300) {
           StrongCacheEntry.clearRasterAndCacheEntryStatics(37);
           if (SecondaryNodeDeque.field_e <= 10) {
-            lc.a(0, (byte) 24);
+            lc.setSoundEffectsVolume(0, (byte) 24);
             return;
           }
-          lc.a(SecondaryNodeDeque.field_e - 10, (byte) 24);
+          lc.setSoundEffectsVolume(SecondaryNodeDeque.field_e - 10, (byte) 24);
           return;
         }
         if (SecondaryNodeDeque.field_e <= 10) {
-          lc.a(0, (byte) 24);
+          lc.setSoundEffectsVolume(0, (byte) 24);
           return;
         }
-        lc.a(SecondaryNodeDeque.field_e - 10, (byte) 24);
+        lc.setSoundEffectsVolume(SecondaryNodeDeque.field_e - 10, (byte) 24);
     }
 
     StrongCacheEntry(Object param0, int param1) {

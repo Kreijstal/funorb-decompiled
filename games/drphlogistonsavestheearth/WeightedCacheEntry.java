@@ -48,7 +48,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                 var2 != 0) {
                 SpriteGeometry.field_u = sj.field_b;
               }
-              SpriteGeometry.field_u = dm.a(0, new CharSequence[]{(CharSequence) ((Object) SpriteGeometry.field_u), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) fm.field_b)});
+              SpriteGeometry.field_u = dm.joinText(0, new CharSequence[]{(CharSequence) ((Object) SpriteGeometry.field_u), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) fm.field_b)});
             }
             WeightedReferenceCache.field_a.closeDialog(true);
             sd.a((byte) -124);
@@ -304,7 +304,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           PowerUpPickup.field_f = MidiPcmStream.createEmailAvailabilityQuery("", param0 ^ param0);
           PowerUpPickup.field_f.completeAvailabilityCheck(false, -87);
           kk.a(param0 + 168, param3, param1, param2);
-          lc.c((byte) 109);
+          lc.initializeLoginInterface((byte) 109);
           lc.field_h = DequeWidgetContainer.field_D;
           TextHotspotBounds.field_q = DequeWidgetContainer.field_D;
           return;

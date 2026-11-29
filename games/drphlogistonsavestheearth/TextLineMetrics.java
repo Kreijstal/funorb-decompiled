@@ -8,7 +8,7 @@ final class TextLineMetrics {
     int field_b;
     static BufferedRandomAccessFile field_f;
     static String field_d;
-    static fg[] field_c;
+    static ChatMessage[] field_c;
     static int[] field_g;
     int field_e;
     static IndexedSprite[] field_i;
@@ -41,7 +41,7 @@ final class TextLineMetrics {
         return -1 + this.field_a.length;
     }
 
-    final static RgbSprite a(int param0, byte param1, int param2) {
+    final static RgbSprite createSolidSquareSprite(int param0, byte param1, int param2) {
         RgbSprite var6 = null;
         RgbSprite var3 = null;
         int var4 = 0;

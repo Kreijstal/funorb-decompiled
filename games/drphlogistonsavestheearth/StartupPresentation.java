@@ -36,7 +36,7 @@ final class StartupPresentation {
         try {
           var1 = new RgbSprite(540, 140);
           MouseInput.pushSpriteRasterTarget(var1, (byte) 127);
-          uc.b();
+          RasterProjectionViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
           vb.field_n = 0;
           DisplayNameSelectionPanel.drawStartupLogoMeshes((byte) -119);
@@ -82,7 +82,7 @@ final class StartupPresentation {
             if (decompiledFrameRemainder0) {
               var2_int = 3;
               if (var3 != 0) {
-                if (oh.a(0)) {
+                if (GuestSessionSupport.isGuestSession(0)) {
                   var2_int = 0;
                   var2_int = 1;
                 } else {
@@ -91,7 +91,7 @@ final class StartupPresentation {
               }
             }
           } else {
-            if (oh.a(0)) {
+            if (GuestSessionSupport.isGuestSession(0)) {
               var2_int = 0;
               if (var3 != 0) {
                 var2_int = 1;
@@ -197,8 +197,8 @@ final class StartupPresentation {
           var9 = var23Lifetime1 * param3[5] + (param3[3] * var21Lifetime1 + var22Lifetime1 * param3[4]) >> 16 - b.field_m;
           var11 = var23Lifetime1 * param3[11] + param3[10] * var22Lifetime1 + param3[9] * var21Lifetime1 >> 16;
           var10 = param3[8] * var23Lifetime1 + param3[6] * var21Lifetime1 + param3[7] * var22Lifetime1 >> 16 - b.field_m;
-          var21Lifetime2 = uc.field_i;
-          var22Lifetime2 = uc.field_c;
+          var21Lifetime2 = RasterProjectionViewport.field_i;
+          var22Lifetime2 = RasterProjectionViewport.field_c;
           var23Lifetime2 = 0;
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
@@ -372,7 +372,7 @@ final class StartupPresentation {
         hg.field_ob[1] = DrPhlogistonSavesTheEarth.field_L;
         hg.field_ob[16] = LoginPacketMethod.field_g;
         hg.field_ob[11] = SocketConnector.field_a;
-        hg.field_ob[18] = vi.field_d;
+        hg.field_ob[18] = EmailValidationError.field_d;
         hg.field_ob[6] = rk.field_c;
         hg.field_ob[17] = DualLinkNode.field_q;
         hg.field_ob[3] = FullscreenFocusCanvas.field_d;

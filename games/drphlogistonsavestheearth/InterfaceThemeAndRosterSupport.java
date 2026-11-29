@@ -117,7 +117,7 @@ final class InterfaceThemeAndRosterSupport {
         RuntimeException var16 = null;
         try {
           SecondaryNodeHashTable.configureInterfaceTheme(param3, param10, cb.field_a, AccountCredentialValue.field_i, param11, param14, DequeWidgetContainer.field_E, 480, param5, new NineSliceFrame(param9), di.field_d, new NineSliceFrame(param7), param0, ArchiveSourceManager.field_h, false, param15, param12, param13, param6, b.field_h, param1);
-          DropTargetWidgetContainer.a((byte) 49, param2, param8);
+          DropTargetWidgetContainer.showClientPopupMenu((byte) 49, param2, param8);
           if (param4 >= -36) {
             InterfaceThemeAndRosterSupport.handleContactRosterPacket(-76);
           }
@@ -208,7 +208,7 @@ final class InterfaceThemeAndRosterSupport {
           if (var2 == 0) {
             if (UiWidget.field_j == null) {
               UiWidget.field_j = new SecondaryNodeHashTable(128);
-              fg.field_j = 0;
+              ChatMessage.field_j = 0;
             }
             stackIn_12_0 = (var1.readUnsignedByte(31760) != 1) ? 0 : 1;
             var3_int = stackIn_12_0;
@@ -231,8 +231,8 @@ final class InterfaceThemeAndRosterSupport {
             if (var5 == null) {
               var5 = new hg();
               UiWidget.field_j.put((long)var7.hashCode(), -25, var5);
-              fieldTemp$0 = fg.field_j;
-              fg.field_j = fg.field_j + 1;
+              fieldTemp$0 = ChatMessage.field_j;
+              ChatMessage.field_j = ChatMessage.field_j + 1;
               var5.field_tb = fieldTemp$0;
               PcmOutputWorker.field_g.addLast(var5, 255);
             }
@@ -274,9 +274,9 @@ final class InterfaceThemeAndRosterSupport {
           }
           var4_ref_StringLifetime1 = var1.readString((byte) -29);
           var5_ref = var1.readString((byte) -118);
-          var6_ref = pa.a(var4_ref_StringLifetime1, (byte) 67);
+          var6_ref = pa.findFriendByName(var4_ref_StringLifetime1, (byte) 67);
           if (var6_ref == null) {
-            var6_ref = pa.a(var5_ref, (byte) 67);
+            var6_ref = pa.findFriendByName(var5_ref, (byte) 67);
             if (var6_ref != null) {
               LevelProjectile.field_r.put((long)DequeCursor.normalizeDisplayName(param0 + 116, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 126, var6_ref);
             }

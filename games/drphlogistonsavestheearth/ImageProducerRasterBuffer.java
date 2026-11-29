@@ -169,7 +169,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4, int param5, int param6, int param7, int[] param8) {
+    final static void rasterizeHalfBlendTriangle(int param0, byte param1, int param2, int param3, int param4, int param5, int param6, int param7, int[] param8) {
         RuntimeException stackIn_77_0 = null;
         StringBuilder stackIn_77_1 = null;
         String stackIn_78_2 = null;
@@ -195,15 +195,15 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         var19 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           if (param3 >= 0 &&
-            param0 < uc.field_h) {
+            param0 < RasterProjectionViewport.field_h) {
             if (param6 < 0 &&
               param2 < 0 &&
               param7 < 0) {
               return;
             }
-            if (param6 >= uc.field_f &&
-              uc.field_f <= param2 &&
-              param7 >= uc.field_f) {
+            if (param6 >= RasterProjectionViewport.field_f &&
+              RasterProjectionViewport.field_f <= param2 &&
+              param7 >= RasterProjectionViewport.field_f) {
               return;
             }
             var14 = -param0 + param3;
@@ -238,19 +238,19 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
                 }
               }
               if (decompiledFrameRemainder0) {
-                var16Lifetime2 = uc.field_g[param0];
+                var16Lifetime2 = RasterProjectionViewport.field_g[param0];
                 while (param0 < param5) {
                   var17 = var9_int >> 16;
-                  if (uc.field_f > var17) {
+                  if (RasterProjectionViewport.field_f > var17) {
                     var18 = -(var9_int >> 16) + (var10 >> 16);
                     if (0 == var18) {
                       if (0 <= var17 &&
-                        uc.field_f > var17) {
+                        RasterProjectionViewport.field_f > var17) {
                         RichTextWidget.a(var17 + var16Lifetime2, param8, param4, var18, -2141888031);
                       }
                     } else {
-                      if (var18 + var17 >= uc.field_f) {
-                        var18 = -1 + (-var17 + uc.field_f);
+                      if (var18 + var17 >= RasterProjectionViewport.field_f) {
+                        var18 = -1 + (-var17 + RasterProjectionViewport.field_f);
                       }
                       if (var17 < 0) {
                         RichTextWidget.a(var16Lifetime2, param8, param4, var17 + var18, param1 ^ 2141888101);
@@ -260,7 +260,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
                     }
                   }
                   param0++;
-                  if (param0 >= uc.field_h) {
+                  if (param0 >= RasterProjectionViewport.field_h) {
                     return;
                   }
                   var16Lifetime2 = var16Lifetime2 + SoftwareRasterizer.field_k;
@@ -319,19 +319,19 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             if (param1 != -124) {
               field_k = (IndexedSprite[]) null;
             }
-            var15Lifetime1 = uc.field_g[param0];
+            var15Lifetime1 = RasterProjectionViewport.field_g[param0];
             while (param3 > param0) {
               var16Lifetime1 = var9_int >> 16;
-              if (var16Lifetime1 < uc.field_f) {
+              if (var16Lifetime1 < RasterProjectionViewport.field_f) {
                 var17Lifetime1 = (var10 >> 16) - (var9_int >> 16);
                 if (var17Lifetime1 == 0) {
                   if (var16Lifetime1 >= 0 &&
-                    uc.field_f > var16Lifetime1) {
+                    RasterProjectionViewport.field_f > var16Lifetime1) {
                     RichTextWidget.a(var15Lifetime1 + var16Lifetime1, param8, param4, var17Lifetime1, -2141888031);
                   }
                 } else {
-                  if (uc.field_f <= var17Lifetime1 + var16Lifetime1) {
-                    var17Lifetime1 = -1 - var16Lifetime1 + uc.field_f;
+                  if (RasterProjectionViewport.field_f <= var17Lifetime1 + var16Lifetime1) {
+                    var17Lifetime1 = -1 - var16Lifetime1 + RasterProjectionViewport.field_f;
                   }
                   if (var16Lifetime1 < 0) {
                     RichTextWidget.a(var15Lifetime1, param8, param4, var16Lifetime1 + var17Lifetime1, param1 ^ 2141888101);
@@ -341,7 +341,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
                 }
               }
               param0++;
-              if (param0 >= uc.field_h) {
+              if (param0 >= RasterProjectionViewport.field_h) {
                 return;
               }
               var15Lifetime1 = var15Lifetime1 + SoftwareRasterizer.field_k;

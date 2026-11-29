@@ -12,7 +12,7 @@ final class hg extends hc {
     static String[] field_ob;
     static int field_rb;
 
-    final static boolean a(String param0, boolean param1, int param2, byte param3, String param4, String param5, AccountRegistrationPanel param6) {
+    final static boolean beginAccountCreation(String param0, boolean param1, int param2, byte param3, String param4, String param5, AccountRegistrationPanel param6) {
         AccountCreationResultPanel var7 = null;
         RuntimeException var7_ref = null;
         AccountCreationResultPanel var8 = null;
@@ -87,17 +87,17 @@ final class hg extends hc {
         field_ub = null;
     }
 
-    final static AccountCredentialValue d(byte param0) {
-        String var1 = IntrusiveDeque.f(-120);
+    final static AccountCredentialValue getAccountNameCredential(byte param0) {
+        String var1 = IntrusiveDeque.getCurrentLoginIdentifier(-120);
         if (var1 != null &&
           var1.indexOf('@') >= 0) {
           var1 = "";
         }
         if (param0 <= -11) {
-          return new AccountCredentialValue(IntrusiveDeque.f(-52), ByteStorage.b((byte) -94));
+          return new AccountCredentialValue(IntrusiveDeque.getCurrentLoginIdentifier(-52), ByteStorage.b((byte) -94));
         }
         hg.reverseLowBits(-53, 13, (byte) 24);
-        return new AccountCredentialValue(IntrusiveDeque.f(-52), ByteStorage.b((byte) -94));
+        return new AccountCredentialValue(IntrusiveDeque.getCurrentLoginIdentifier(-52), ByteStorage.b((byte) -94));
     }
 
     static long bitwiseAnd(long param0, long param1) {
@@ -121,7 +121,7 @@ final class hg extends hc {
               JavaScriptBridge.evaluate(true, "document.cookie=\"" + var5 + "\"", param0);
             } catch (Throwable throwable) {
             }
-            ti.a((byte) -101, param0);
+            ti.updateBrowserNavigationLinks((byte) -101, param0);
           } catch (RuntimeException runtimeException) {
             throw ie.wrapClientException((Throwable) ((Object) runtimeException), "hg.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
@@ -136,7 +136,7 @@ final class hg extends hc {
         super(0L, (hc) null);
     }
 
-    final static void e(byte param0) {
+    final static void resetLoginPanelWithAccountName(byte param0) {
         cd.replaceLoginPanel(HighscoreSubmissionRequest.field_q, param0 - 170, (String) null);
         if (param0 != 47) {
           hg.releaseDeclaredStaticReferences(105);

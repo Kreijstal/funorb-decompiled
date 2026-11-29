@@ -133,7 +133,7 @@ class UiWidget extends IntrusiveNode {
         if (var5 == null) {
           return;
         }
-        MutableModelMesh.field_Q.drawTooltip(DraggableWidgetContainer.field_Q, var5, -126, oh.field_e);
+        MutableModelMesh.field_Q.drawTooltip(DraggableWidgetContainer.field_Q, var5, -126, GuestSessionSupport.field_e);
     }
 
     void setBounds(int param0, int param1, int param2, int param3, int param4) {
@@ -212,14 +212,14 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static vi a(byte param0, String param1) {
+    final static EmailValidationError rejectNumericDomainSuffix(byte param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
         Object stackIn_9_0 = null;
-        vi stackIn_12_0 = null;
+        EmailValidationError stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -238,7 +238,7 @@ class UiWidget extends IntrusiveNode {
             }
             if (var4 > 57) {
               stackIn_9_0 = null;
-              return (vi) (stackIn_9_0);
+              return (EmailValidationError) (stackIn_9_0);
             }
             var3++;
             if (var5 == 0) {
@@ -294,12 +294,12 @@ class UiWidget extends IntrusiveNode {
             if (LoginPacketMethod.field_a == 0 &&
               i.field_a != 0) {
               this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
-              var8 = oh.field_b;
+              var8 = GuestSessionSupport.field_b;
               if (var8 != null) {
                 if (var8.field_u instanceof WidgetDropListener) {
                   ((WidgetDropListener) (var8.field_u)).widgetDropped((byte) 70, var8, (DropTargetWidgetContainer) null);
                 }
-                oh.field_b = null;
+                GuestSessionSupport.field_b = null;
               }
               if (var7 != 0 &&
                 var5 != 0 &&
@@ -323,12 +323,12 @@ class UiWidget extends IntrusiveNode {
               if (LoginPacketMethod.field_a == 0 &&
                 i.field_a != 0) {
                 this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
-                var9 = oh.field_b;
+                var9 = GuestSessionSupport.field_b;
                 if (var9 != null) {
                   if (var9.field_u instanceof WidgetDropListener) {
                     ((WidgetDropListener) (var9.field_u)).widgetDropped((byte) 70, var9, (DropTargetWidgetContainer) null);
                   }
-                  oh.field_b = null;
+                  GuestSessionSupport.field_b = null;
                 }
                 if (var7 != 0 &&
                   mh.field_f != 0) {
@@ -351,12 +351,12 @@ class UiWidget extends IntrusiveNode {
             return param2;
           }
           this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
-          var10 = oh.field_b;
+          var10 = GuestSessionSupport.field_b;
           if (var10 != null) {
             if (var10.field_u instanceof WidgetDropListener) {
               ((WidgetDropListener) (var10.field_u)).widgetDropped((byte) 70, var10, (DropTargetWidgetContainer) null);
             }
-            oh.field_b = null;
+            GuestSessionSupport.field_b = null;
           }
           if (var7 != 0 &&
             var5 != 0 &&
@@ -373,13 +373,13 @@ class UiWidget extends IntrusiveNode {
             if (LoginPacketMethod.field_a == 0 &&
               i.field_a != 0) {
               this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
-              var15 = oh.field_b;
+              var15 = GuestSessionSupport.field_b;
               var6 = var15;
               if (var15 != null) {
                 if (var15.field_u instanceof WidgetDropListener) {
                   ((WidgetDropListener) (var15.field_u)).widgetDropped((byte) 70, var15, (DropTargetWidgetContainer) null);
                 }
-                oh.field_b = null;
+                GuestSessionSupport.field_b = null;
               }
               if (var7 != 0 &&
                 mh.field_f != 0) {
@@ -401,13 +401,13 @@ class UiWidget extends IntrusiveNode {
             if (LoginPacketMethod.field_a == 0 &&
               i.field_a != 0) {
               this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
-              var16 = oh.field_b;
+              var16 = GuestSessionSupport.field_b;
               var6Lifetime1 = var16;
               if (var16 != null) {
                 if (var16.field_u instanceof WidgetDropListener) {
                   ((WidgetDropListener) (var16.field_u)).widgetDropped((byte) 70, var16, (DropTargetWidgetContainer) null);
                 }
-                oh.field_b = null;
+                GuestSessionSupport.field_b = null;
               }
               if (var7 != 0 &&
                 mh.field_f != 0) {
@@ -429,13 +429,13 @@ class UiWidget extends IntrusiveNode {
             return param2;
           }
           this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
-          var17 = oh.field_b;
+          var17 = GuestSessionSupport.field_b;
           var6Lifetime2 = var17;
           if (var17 != null) {
             if (var17.field_u instanceof WidgetDropListener) {
               ((WidgetDropListener) (var17.field_u)).widgetDropped((byte) 70, var17, (DropTargetWidgetContainer) null);
             }
-            oh.field_b = null;
+            GuestSessionSupport.field_b = null;
           }
           if (var7 != 0 &&
             mh.field_f != 0) {
@@ -449,12 +449,12 @@ class UiWidget extends IntrusiveNode {
           if (LoginPacketMethod.field_a == 0 &&
             i.field_a != 0) {
             this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
-            var11 = oh.field_b;
+            var11 = GuestSessionSupport.field_b;
             if (var11 != null) {
               if (var11.field_u instanceof WidgetDropListener) {
                 ((WidgetDropListener) (var11.field_u)).widgetDropped((byte) 70, var11, (DropTargetWidgetContainer) null);
               }
-              oh.field_b = null;
+              GuestSessionSupport.field_b = null;
             }
             if (var7 != 0 &&
               var5 != 0 &&
@@ -480,12 +480,12 @@ class UiWidget extends IntrusiveNode {
               return param2;
             }
             this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
-            var14 = oh.field_b;
+            var14 = GuestSessionSupport.field_b;
             if (var14 != null) {
               if (var14.field_u instanceof WidgetDropListener) {
                 ((WidgetDropListener) (var14.field_u)).widgetDropped((byte) 70, var14, (DropTargetWidgetContainer) null);
               }
-              oh.field_b = null;
+              GuestSessionSupport.field_b = null;
             }
             if (var7 != 0 &&
               var5 != 0 &&
@@ -508,12 +508,12 @@ class UiWidget extends IntrusiveNode {
           return param2;
         }
         this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
-        var12 = oh.field_b;
+        var12 = GuestSessionSupport.field_b;
         if (var12 != null) {
           if (var12.field_u instanceof WidgetDropListener) {
             ((WidgetDropListener) (var12.field_u)).widgetDropped((byte) 70, var12, (DropTargetWidgetContainer) null);
           }
-          oh.field_b = null;
+          GuestSessionSupport.field_b = null;
         }
         if (var7 != 0 &&
           var5 != 0 &&
@@ -613,7 +613,7 @@ class UiWidget extends IntrusiveNode {
           }
           var9 = new HighscoreSubmissionRequest(param8, param5, param2, param6, param1, param4, param7);
           LevelProjectile.field_h.addLast(var9, 255);
-          DirectByteStorage.a(param3, var9, -121);
+          DirectByteStorage.writeHighscoreSubmissionPacket(param3, var9, -121);
           stackIn_3_0 = var9;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -860,7 +860,7 @@ class UiWidget extends IntrusiveNode {
           var5_int = this.containsPointer(param2, param1, false, ParticleTrail.field_c, ob.field_g) ? 1 : 0;
           if (param3 > -127) {
             var6 = (String) null;
-            UiWidget.a((byte) -123, (String) null);
+            UiWidget.rejectNumericDomainSuffix((byte) -123, (String) null);
           }
           stackIn_5_0 = (this.field_n) ? 0 : 1;
           if (var5_int != 0) {

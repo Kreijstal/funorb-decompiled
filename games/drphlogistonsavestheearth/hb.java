@@ -109,14 +109,14 @@ final class hb implements WidgetRenderer {
         var10 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           var7_int = eg.alignLengthToEightBytes(-17077, param4);
-          if (null == wb.field_c) {
-            wb.field_c = new java.security.SecureRandom();
+          if (null == MembershipOfferSupport.field_c) {
+            MembershipOfferSupport.field_c = new java.security.SecureRandom();
           }
           var14 = new int[4];
           var13 = var14;
           var8 = var13;
           for (var9 = 0; 4 > var9; var9++) {
-            var8[var9] = wb.field_c.nextInt();
+            var8[var9] = MembershipOfferSupport.field_c.nextInt();
           }
           if (null == GameAppletShell.field_h ||
             !(var7_int <= GameAppletShell.field_h.payload.length)) {

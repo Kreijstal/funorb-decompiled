@@ -98,7 +98,7 @@ final class le {
           if (param4 != 16) {
             return;
           }
-          qj.a(-1, 14656);
+          qj.flushOutgoingClientPackets(-1, 14656);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

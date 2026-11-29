@@ -59,14 +59,14 @@ final class ViewportSizingController {
           this.field_q = false;
         }
         if (!this.field_q) {
-          if (fg.field_h < this.field_i) {
-            IntrusiveNodeHashTable.field_b = (-fg.field_h + this.field_i) / 2;
+          if (ChatMessage.field_h < this.field_i) {
+            IntrusiveNodeHashTable.field_b = (-ChatMessage.field_h + this.field_i) / 2;
           } else {
             if (0 < this.field_i) {
               IntrusiveNodeHashTable.field_b = 0;
             }
           }
-          if (this.field_p == fg.field_h &&
+          if (this.field_p == ChatMessage.field_h &&
             ByteStorage.field_a == this.field_t) {
             return;
           }
@@ -201,7 +201,7 @@ final class ViewportSizingController {
               }
             }
           }
-          if (fg.field_h != var2) {
+          if (ChatMessage.field_h != var2) {
             this.field_b.resizeViewport(var3, var2, -64);
           } else {
             if (var3 != ByteStorage.field_a) {
@@ -209,7 +209,7 @@ final class ViewportSizingController {
             }
           }
           if (0 < this.field_i) {
-            IntrusiveNodeHashTable.field_b = (this.field_i - fg.field_h) / 2;
+            IntrusiveNodeHashTable.field_b = (this.field_i - ChatMessage.field_h) / 2;
           }
           return;
         }
@@ -293,7 +293,7 @@ final class ViewportSizingController {
             }
           }
         }
-        if (fg.field_h != var2Lifetime1) {
+        if (ChatMessage.field_h != var2Lifetime1) {
           this.field_b.resizeViewport(var3Lifetime1, var2Lifetime1, -64);
         } else {
           if (var3Lifetime1 != ByteStorage.field_a) {
@@ -301,7 +301,7 @@ final class ViewportSizingController {
           }
         }
         if (0 < this.field_i) {
-          IntrusiveNodeHashTable.field_b = (this.field_i - fg.field_h) / 2;
+          IntrusiveNodeHashTable.field_b = (this.field_i - ChatMessage.field_h) / 2;
         }
         return;
     }

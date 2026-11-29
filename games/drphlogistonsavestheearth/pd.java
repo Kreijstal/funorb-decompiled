@@ -19,20 +19,20 @@ final class pd {
         field_d = null;
     }
 
-    final static vi a(String param0, int param1) {
+    final static EmailValidationError validateEmailDomain(String param0, int param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         String var6 = null;
-        vi var7 = null;
+        EmailValidationError var7 = null;
         int var8 = 0;
-        vi stackIn_4_0 = null;
-        vi stackIn_7_0 = null;
-        vi stackIn_10_0 = null;
-        vi stackIn_16_0 = null;
-        vi stackIn_19_0 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_10_0 = null;
+        EmailValidationError stackIn_16_0 = null;
+        EmailValidationError stackIn_19_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -56,13 +56,13 @@ final class pd {
           var4 = var3;
           for (var5 = 0; var4.length > var5; var5++) {
             var6 = var4[var5];
-            var7 = nc.a(var6, (byte) -33);
+            var7 = nc.validateEmailDomainLabel(var6, (byte) -33);
             if (var7 != null) {
               stackIn_16_0 = var7;
               return stackIn_16_0;
             }
           }
-          stackIn_19_0 = UiWidget.a((byte) -126, var3[var3.length - 1]);
+          stackIn_19_0 = UiWidget.rejectNumericDomainSuffix((byte) -126, var3[var3.length - 1]);
           return stackIn_19_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

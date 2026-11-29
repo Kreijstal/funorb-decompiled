@@ -266,14 +266,14 @@ final class lc extends IntrusiveNode {
         field_q = null;
     }
 
-    final static void c(byte param0) {
-        MutableModelMesh.field_Q = fg.a(1);
+    final static void initializeLoginInterface(byte param0) {
+        MutableModelMesh.field_Q = ChatMessage.getAccountWidgetTheme(1);
         PcmResampler.field_c = new ModalDialogHost();
         int var1 = -73 % ((param0 - 47) / 52);
-        FullscreenFocusCanvas.a((byte) -29, true, true);
+        FullscreenFocusCanvas.showLoginDialog((byte) -29, true, true);
     }
 
-    final static void a(int param0, byte param1) {
+    final static void setSoundEffectsVolume(int param0, byte param1) {
         ml var2 = null;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;

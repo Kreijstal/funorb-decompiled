@@ -94,7 +94,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         return this.field_L.field_p;
     }
 
-    final static void a(String param0, boolean param1, java.applet.Applet param2, byte param3) {
+    final static void openExternalUrl(String param0, boolean param1, java.applet.Applet param2, byte param3) {
         try {
           RuntimeException stackIn_12_0 = null;
           StringBuilder stackIn_12_1 = null;
@@ -378,7 +378,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   if (this.field_U) {
                     LevelProjectile.showAlternateAccountPanel((byte) 89);
                   } else {
-                    oh.a((byte) 75);
+                    GuestSessionSupport.requestGuestLogin((byte) 75);
                   }
                 }
               }
@@ -388,7 +388,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           if (!param2) {
             var8 = (java.applet.Applet) null;
-            LoginPanel.a((String) null, true, (java.applet.Applet) null, (byte) -7);
+            LoginPanel.openExternalUrl((String) null, true, (java.applet.Applet) null, (byte) -7);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -521,7 +521,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 return stackIn_65_0;
               }
             }
-            while (th.a(83)) {
+            while (th.pollKeyboardEvent(83)) {
               ArchiveRequest.field_w.handleArrowNavigation(0, (byte) 123);
               if (ArchiveRequest.field_w.isClickOrConfirmRequested((byte) -82)) {
                 if (ArchiveRequest.field_w.field_f == 0) {
@@ -680,7 +680,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 return stackIn_65_0;
               }
             }
-            while (th.a(83)) {
+            while (th.pollKeyboardEvent(83)) {
               ArchiveRequest.field_w.handleArrowNavigation(0, (byte) 123);
               if (ArchiveRequest.field_w.isClickOrConfirmRequested((byte) -82)) {
                 if (ArchiveRequest.field_w.field_f == 0) {

@@ -266,7 +266,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var2 = Integer.parseInt(this.field_Q.field_p);
         } catch (NumberFormatException numberFormatException) {
         }
-        return hg.a(this.field_S.field_p, this.field_T.field_A, var2, (byte) -38, this.field_P.field_p, this.field_K.field_p, this);
+        return hg.beginAccountCreation(this.field_S.field_p, this.field_T.field_A, var2, (byte) -38, this.field_P.field_p, this.field_K.field_p, this);
     }
 
     private final boolean canSubmitRegistration(byte param0) {

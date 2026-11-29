@@ -7,7 +7,7 @@ final class oe {
     static Boolean field_a;
     static int field_b;
 
-    final static void b(int param0) {
+    final static void clearSharedKeyboardHandler(int param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;

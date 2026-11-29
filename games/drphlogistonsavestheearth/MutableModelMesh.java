@@ -58,7 +58,7 @@ final class MutableModelMesh {
         this.invalidateMeshBounds(param2 ^ 17503);
     }
 
-    final static void appendBoundedChatHistory(fg param0, byte param1) {
+    final static void appendBoundedChatHistory(ChatMessage param0, byte param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var4 = 0;
@@ -137,8 +137,8 @@ final class MutableModelMesh {
         int var3 = SecondaryNodeDeque.sampleFixedPointSine(-20870, param0);
         int var4 = LoginCredentials.sampleFixedPointSine(param0, (byte) 74);
         if (param2 != 32767) {
-          fg var11 = (fg) null;
-          MutableModelMesh.appendBoundedChatHistory((fg) null, (byte) -56);
+          ChatMessage var11 = (ChatMessage) null;
+          MutableModelMesh.appendBoundedChatHistory((ChatMessage) null, (byte) -56);
         }
         int var5 = SecondaryNodeDeque.sampleFixedPointSine(-20870, param1);
         int var6 = LoginCredentials.sampleFixedPointSine(param1, (byte) 74);

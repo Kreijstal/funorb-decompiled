@@ -100,7 +100,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         try {
           if (param0 != -2) {
             var5 = (java.applet.Applet) null;
-            GuestPlayConfirmationForm.a(-48, (String) null, (java.applet.Applet) null);
+            GuestPlayConfirmationForm.openAppletRelativePage(-48, (String) null, (java.applet.Applet) null);
           }
           var6 = DualLinkNode.field_h;
           var1 = var6;
@@ -175,7 +175,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           return;
         }
         java.applet.Applet var2 = (java.applet.Applet) null;
-        GuestPlayConfirmationForm.a(121, (String) null, (java.applet.Applet) null);
+        GuestPlayConfirmationForm.openAppletRelativePage(121, (String) null, (java.applet.Applet) null);
         field_O = null;
         field_R = null;
         field_K = null;
@@ -184,7 +184,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         field_P = null;
     }
 
-    final static void a(int param0, String param1, java.applet.Applet param2) {
+    final static void openAppletRelativePage(int param0, String param1, java.applet.Applet param2) {
         try {
           java.net.URL var3 = null;
           Exception var3_ref = null;
@@ -200,7 +200,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             try {
               var3 = new java.net.URL(param2.getCodeBase(), param1);
               var3 = kk.a(var3, param2, 4767999);
-              LoginPanel.a(var3.toString(), true, param2, (byte) 9);
+              LoginPanel.openExternalUrl(var3.toString(), true, param2, (byte) 9);
               var4 = 4 % ((param0 - 33) / 48);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {

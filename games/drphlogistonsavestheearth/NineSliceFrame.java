@@ -9,17 +9,17 @@ final class NineSliceFrame {
     public static void clearFrameSharedReferences(boolean param0) {
         field_a = null;
         if (param0) {
-          fg var2 = (fg) null;
-          NineSliceFrame.appendUniqueChatMessage((fg) null, 112);
+          ChatMessage var2 = (ChatMessage) null;
+          NineSliceFrame.appendUniqueChatMessage((ChatMessage) null, 112);
           field_b = null;
           return;
         }
         field_b = null;
     }
 
-    final static void appendUniqueChatMessage(fg param0, int param1) {
+    final static void appendUniqueChatMessage(ChatMessage param0, int param1) {
         int var2_int = 0;
-        fg var3 = null;
+        ChatMessage var3 = null;
         int var4 = 0;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
@@ -114,8 +114,8 @@ final class NineSliceFrame {
           MusicPatchPcmStream.drawNineSliceFrame(param3, param0, param2, this.field_c, 14673, param1);
           return;
         }
-        fg var7 = (fg) null;
-        NineSliceFrame.appendUniqueChatMessage((fg) null, -125);
+        ChatMessage var7 = (ChatMessage) null;
+        NineSliceFrame.appendUniqueChatMessage((ChatMessage) null, -125);
         MusicPatchPcmStream.drawNineSliceFrame(param3, param0, param2, this.field_c, 14673, param1);
     }
 

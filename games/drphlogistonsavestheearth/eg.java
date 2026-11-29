@@ -25,7 +25,7 @@ final class eg {
         return var3;
     }
 
-    final static sd[] b(byte param0) {
+    final static sd[] getSupportedLoginMethods(byte param0) {
         if (param0 < -103) {
           return new sd[]{p.field_d, ProxySocketConnector.field_q, SpriteGeometry.field_A};
         }
@@ -81,7 +81,7 @@ final class eg {
           uj.field_j = null;
         }
         if (param0 != 126) {
-          eg.b((byte) 72);
+          eg.getSupportedLoginMethods((byte) 72);
           return;
         }
     }
@@ -90,7 +90,7 @@ final class eg {
         if (param0 >= 66) {
           return af.buildSolidNineSliceFrame(param1, 1, param2, (byte) 32, param3);
         }
-        eg.b((byte) 0);
+        eg.getSupportedLoginMethods((byte) 0);
         return af.buildSolidNineSliceFrame(param1, 1, param2, (byte) 32, param3);
     }
 

@@ -9,7 +9,7 @@ final class pa {
     static int field_b;
     static int field_c;
 
-    final static hg a(String param0, byte param1) {
+    final static hg findFriendByName(String param0, byte param1) {
         String var2 = null;
         hg var3 = null;
         String var4 = null;
@@ -79,7 +79,7 @@ final class pa {
         field_e = null;
     }
 
-    final static boolean a(byte param0, ResourceArchive param1) {
+    final static boolean tryLoadAllArchiveGroups(byte param0, ResourceArchive param1) {
         RuntimeException var2 = null;
         ResourceArchive var3 = null;
         boolean stackIn_3_0 = false;
@@ -90,7 +90,7 @@ final class pa {
         try {
           if (param0 != 64) {
             var3 = (ResourceArchive) null;
-            pa.a((byte) -21, (ResourceArchive) null);
+            pa.tryLoadAllArchiveGroups((byte) -21, (ResourceArchive) null);
           }
           stackIn_3_0 = param1.tryLoadAllGroups((byte) 18);
           return stackIn_3_0;
@@ -108,7 +108,7 @@ final class pa {
         }
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isAllowedDisplayNameCharacter(byte param0, char param1) {
         ResourceArchive var3;
         if (param0 > 35) {
           if (Character.isISOControl(param1)) {
@@ -126,7 +126,7 @@ final class pa {
           return true;
         }
         var3 = (ResourceArchive) null;
-        pa.a((byte) -44, (ResourceArchive) null);
+        pa.tryLoadAllArchiveGroups((byte) -44, (ResourceArchive) null);
         if (Character.isISOControl(param1)) {
           return false;
         }
@@ -146,7 +146,7 @@ final class pa {
         return true;
     }
 
-    final static boolean a(CharSequence param0, boolean param1, int param2) {
+    final static boolean hasValidDisplayNameCharacters(CharSequence param0, boolean param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -160,7 +160,7 @@ final class pa {
             return false;
           }
           for (var3_int = param2; param0.length() > var3_int; var3_int++) {
-            if (!pa.a((byte) 83, param0.charAt(var3_int))) {
+            if (!pa.isAllowedDisplayNameCharacter((byte) 83, param0.charAt(var3_int))) {
               return false;
             }
           }

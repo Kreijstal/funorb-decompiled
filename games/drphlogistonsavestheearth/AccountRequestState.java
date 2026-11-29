@@ -9,7 +9,7 @@ final class AccountRequestState {
     static IndexedSprite field_d;
 
     final static void a(int param0, boolean param1) {
-        FullscreenFocusCanvas.a((byte) -50, param1, false);
+        FullscreenFocusCanvas.showLoginDialog((byte) -50, param1, false);
         int var2 = -4 / ((-61 - param0) / 60);
     }
 

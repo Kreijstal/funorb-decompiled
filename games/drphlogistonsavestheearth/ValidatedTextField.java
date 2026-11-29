@@ -49,7 +49,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         try {
           var1_int = 0;
           var2 = 0;
-          while (th.a(46)) {
+          while (th.pollKeyboardEvent(46)) {
             ViewportSizingController.field_k.handleVerticalNavigation(param0 - 5);
             if (ViewportSizingController.field_k.isClickOrConfirmRequested((byte) -82)) {
               var1_int = 1;
@@ -86,7 +86,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (0 >= var6) {
               var3 = 2;
-              DropTargetWidgetContainer.a((byte) 49, true, 5);
+              DropTargetWidgetContainer.showClientPopupMenu((byte) 49, true, 5);
             }
           }
           stackIn_28_0 = var3;
@@ -160,7 +160,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             ResourceArchive var5 = (ResourceArchive) null;
             ValidatedTextField.formatArchiveGroupLoadingProgress((String) null, (String) null, 112, (String) null, (ResourceArchive) null);
           }
-          nc.a(LevelSession.field_Y, param0, (byte) 77);
+          nc.showAccountDialog(LevelSession.field_Y, param0, (byte) 77);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "qg.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -234,11 +234,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           d.field_b = (7 & var2_int) << 18;
           d.field_b = d.field_b + (param0.readUnsignedShort(-788751192) << 2);
           var2_intLifetime1 = param0.readUnsignedByte(31760);
-          oh.field_d = (63 & var2_intLifetime1) << 15;
+          GuestSessionSupport.field_d = (63 & var2_intLifetime1) << 15;
           d.field_b = d.field_b + (var2_intLifetime1 >> 6);
-          oh.field_d = oh.field_d + (param0.readUnsignedByte(31760) << 7);
+          GuestSessionSupport.field_d = GuestSessionSupport.field_d + (param0.readUnsignedByte(31760) << 7);
           var2_intLifetime2 = param0.readUnsignedByte(31760);
-          oh.field_d = oh.field_d + (var2_intLifetime2 >> 1);
+          GuestSessionSupport.field_d = GuestSessionSupport.field_d + (var2_intLifetime2 >> 1);
           if (param1 <= 51) {
             field_W = (IndexedSprite[]) null;
           }
@@ -320,14 +320,14 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static vi validateEmailLocalPart(byte param0, String param1) {
-        vi stackIn_6_0 = null;
-        vi stackIn_10_0 = null;
-        vi stackIn_16_0 = null;
+    final static EmailValidationError validateEmailLocalPart(byte param0, String param1) {
+        EmailValidationError stackIn_6_0 = null;
+        EmailValidationError stackIn_10_0 = null;
+        EmailValidationError stackIn_16_0 = null;
         int stackIn_24_0 = 0;
-        vi stackIn_29_0 = null;
-        vi stackIn_42_0 = null;
-        vi stackIn_47_0 = null;
+        EmailValidationError stackIn_29_0 = null;
+        EmailValidationError stackIn_42_0 = null;
+        EmailValidationError stackIn_47_0 = null;
         RuntimeException stackIn_53_0 = null;
         StringBuilder stackIn_53_1 = null;
         String stackIn_54_2 = null;
@@ -438,7 +438,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (this.field_v == null) {
           return null;
         }
-        oh.a(26500, ob.field_g, this.field_w - this.field_I + ParticleTrail.field_c);
+        GuestSessionSupport.setTooltipAnchor(26500, ob.field_g, this.field_w - this.field_I + ParticleTrail.field_c);
         if (param0 >= -39) {
           String var3 = (String) null;
           ValidatedTextField.a(false, (String) null, (String) null, (byte) 23);

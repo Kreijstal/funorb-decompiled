@@ -117,7 +117,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             if (param1 <= 6) {
               MouseInput.pushRasterState(true);
             }
-            ti.a((byte) -101, param0);
+            ti.updateBrowserNavigationLinks((byte) -101, param0);
           } catch (RuntimeException runtimeException) {
             throw ie.wrapClientException((Throwable) ((Object) runtimeException), "aj.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }

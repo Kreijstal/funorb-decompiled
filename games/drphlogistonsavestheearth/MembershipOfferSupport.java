@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wb {
+final class MembershipOfferSupport {
     static IndexedSprite[] field_a;
     static IndexedSprite[] field_b;
     static java.security.SecureRandom field_c;
 
-    final static void a(java.applet.Applet param0, int param1, int param2, int param3, String[] param4, int param5) {
+    final static void configureMembershipOffers(java.applet.Applet param0, int param1, int param2, int param3, String[] param4, int param5) {
         int var7 = 0;
         String var6 = null;
         int var8 = 0;
@@ -20,7 +20,7 @@ final class wb {
         var8 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           if (param1 != 2) {
-            wb.a(123);
+            MembershipOfferSupport.a(123);
           }
           DebouncedFieldValidator.field_f = param0.getParameter("overxgames");
           if (null == DebouncedFieldValidator.field_f) {
@@ -79,11 +79,11 @@ final class wb {
         field_c = null;
         field_b = null;
         if (param0 != 34) {
-          wb.a(84);
+          MembershipOfferSupport.a(84);
         }
     }
 
-    final static void a(boolean param0, int param1, je param2) {
+    final static void queueAndSendAchievementSubmission(boolean param0, int param1, je param2) {
         aa.field_e.addLast(param2, 255);
         if (!param0) {
           return;

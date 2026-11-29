@@ -102,7 +102,7 @@ final class IsaacRandom {
         for (var4_int = 0; var1 > var4_int; var4_int++) {
           var3[var4_int] = MouseInput.field_a[rk.bitwiseAnd((int) var2[var4_int], 255)];
         }
-        RgbSprite var4 = new RgbSprite(oe.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[0], vi.field_b[0], LevelProjectile.field_o[0], RichTextWidget.field_J[0], var3);
+        RgbSprite var4 = new RgbSprite(oe.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[0], EmailValidationError.field_b[0], LevelProjectile.field_o[0], RichTextWidget.field_J[0], var3);
         Bzip2State.a((byte) -21);
         return var4;
     }

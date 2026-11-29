@@ -16,7 +16,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(LoginCredentials.field_d, 0, 0, 0, 0, 16777215, -1, 3, 0, DualLinkNode.field_i.field_x, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(ue.field_c, var1, (WidgetEventListener) null);
         this.field_P = new InteractiveWidget(DebouncedFieldValidator.field_b, (WidgetEventListener) null);
-        this.field_N = new InteractiveWidget(vi.field_f, (WidgetEventListener) null);
+        this.field_N = new InteractiveWidget(EmailValidationError.field_f, (WidgetEventListener) null);
         this.field_M.field_v = ProgressPacketAndFixedPointSupport.field_c;
         this.field_M.setFieldValidator(new AccountNameAvailabilityValidator(this.field_M), (byte) -57);
         this.field_P.field_E = false;

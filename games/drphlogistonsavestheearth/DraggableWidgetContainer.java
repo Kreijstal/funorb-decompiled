@@ -113,7 +113,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if (1 == param2) {
             this.field_L = -param5 + (-this.field_o + param4);
             this.field_U = -this.field_m + (param0 - param6);
-            oh.field_b = this;
+            GuestSessionSupport.field_b = this;
           }
           this.field_y = param2;
           return true;

@@ -9,7 +9,7 @@ final class GrowableIntArray {
     private int field_f;
     private int[] field_d;
 
-    final static boolean a(String param0, String param1, int param2) {
+    final static boolean excludesTextAndItsReverse(String param0, String param1, int param2) {
         String var3 = null;
         boolean stackIn_12_0 = false;
         RuntimeException stackIn_15_0 = null;
@@ -75,7 +75,7 @@ final class GrowableIntArray {
         throw new ArrayIndexOutOfBoundsException(param1);
     }
 
-    final static void a(int param0, String[] param1, String param2, int param3) {
+    final static void handleAccountValidationReply(int param0, String[] param1, String param2, int param3) {
         String[] var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;
@@ -140,7 +140,7 @@ final class GrowableIntArray {
         if (param0 != -102) {
           return;
         }
-        oh.field_e = -1;
+        GuestSessionSupport.field_e = -1;
     }
 
     final void append(int param0, int param1) {
@@ -222,7 +222,7 @@ final class GrowableIntArray {
           this.field_d[param1] = param2;
           if (param0 != 21125) {
             var5 = (String) null;
-            GrowableIntArray.a((String) null, (String) null, -54);
+            GrowableIntArray.excludesTextAndItsReverse((String) null, (String) null, -54);
             return;
           }
           return;
@@ -235,7 +235,7 @@ final class GrowableIntArray {
           return;
         }
         var5Lifetime1 = (String) null;
-        GrowableIntArray.a((String) null, (String) null, -54);
+        GrowableIntArray.excludesTextAndItsReverse((String) null, (String) null, -54);
     }
 
     static {

@@ -152,7 +152,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(int param0, int param1, boolean param2, InteractiveWidget param3, int param4) {
         if (this.field_Hb) {
-          FullscreenFocusCanvas.a((byte) -115, false, true);
+          FullscreenFocusCanvas.showLoginDialog((byte) -115, false, true);
           return;
         }
         try {

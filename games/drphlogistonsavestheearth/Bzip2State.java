@@ -41,7 +41,7 @@ final class Bzip2State {
         RichTextWidget.field_J = null;
         ArchiveIndex.field_i = null;
         LevelProjectile.field_o = null;
-        vi.field_b = null;
+        EmailValidationError.field_b = null;
         MouseInput.field_a = null;
         if (param0 == -21) {
           AccountCredentialValue.field_e = (byte[][]) null;

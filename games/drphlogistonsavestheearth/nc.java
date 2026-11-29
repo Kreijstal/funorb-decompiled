@@ -253,15 +253,15 @@ final class nc extends InteractiveWidget {
         }
     }
 
-    final static vi a(String param0, byte param1) {
+    final static EmailValidationError validateEmailDomainLabel(String param0, byte param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        vi stackIn_5_0 = null;
-        vi stackIn_8_0 = null;
-        vi stackIn_18_0 = null;
-        vi stackIn_22_0 = null;
+        EmailValidationError stackIn_5_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_18_0 = null;
+        EmailValidationError stackIn_22_0 = null;
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
         String stackIn_28_2 = null;
@@ -311,7 +311,7 @@ final class nc extends InteractiveWidget {
         }
     }
 
-    final static void a(String param0, boolean param1, byte param2) {
+    final static void showAccountDialog(String param0, boolean param1, byte param2) {
         MouseWheelInput.field_c = true;
         if (param2 <= 71) {
           return;

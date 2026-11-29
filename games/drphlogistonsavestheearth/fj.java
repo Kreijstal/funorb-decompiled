@@ -23,7 +23,7 @@ final class fj extends IntrusiveNode {
         this.field_h = param0;
     }
 
-    final static void a(int param0, BitmapFont param1, byte param2, BitmapFont param3) {
+    final static void configureOverlayFontsAndLayout(int param0, BitmapFont param1, byte param2, BitmapFont param3) {
         try {
           WeightedReferenceCache.field_h = param0;
           uj.field_i = param3;
@@ -121,12 +121,12 @@ final class fj extends IntrusiveNode {
         }
     }
 
-    final static AccountCredentialValue f(int param0) {
+    final static AccountCredentialValue getEmailCredential(int param0) {
         if (param0 == 36) {
-          return new AccountCredentialValue(MatchingFieldValidator.e((byte) 127), mj.b((byte) 114));
+          return new AccountCredentialValue(MatchingFieldValidator.e((byte) 127), mj.isEmailValidationPending((byte) 114));
         }
         field_i = (String[]) null;
-        return new AccountCredentialValue(MatchingFieldValidator.e((byte) 127), mj.b((byte) 114));
+        return new AccountCredentialValue(MatchingFieldValidator.e((byte) 127), mj.isEmailValidationPending((byte) 114));
     }
 
     static {

@@ -73,7 +73,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
               var5.position = 0;
               MarkerSliderWidget.field_O = hh.field_b;
               FullscreenFocusCanvas.a(ValidationStatusWidget.field_W, ArchiveRequest.field_v, 26800, DebouncedFieldValidator.field_e, WhirlpoolHasher.field_p);
-              qj.a(-1, 14656);
+              qj.flushOutgoingClientPackets(-1, 14656);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;

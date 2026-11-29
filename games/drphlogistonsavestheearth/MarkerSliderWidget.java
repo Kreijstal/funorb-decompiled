@@ -134,8 +134,8 @@ final class MarkerSliderWidget extends InteractiveWidget {
           if (var2_int > 0) {
             throw new IllegalStateException("" + var2_int);
           }
-          var3 = ti.a(param0, false) ? 1 : 0;
-          var4 = ti.a(param0, false) ? 1 : 0;
+          var3 = ti.readBooleanBit(param0, false) ? 1 : 0;
+          var4 = ti.readBooleanBit(param0, false) ? 1 : 0;
           var5 = new MutableModelMesh();
           var5.field_q = (short)param0.readBits(16, (byte) -99);
           var5.field_J = uj.a(param0, (byte) 45, 16, var5.field_J);
@@ -165,10 +165,10 @@ final class MarkerSliderWidget extends InteractiveWidget {
             var5.field_D = uj.a(param0, (byte) -113, 16, var5.field_D);
             var5.field_L = uj.a(param0, (byte) 60, 16, var5.field_L);
           }
-          if (ti.a(param0, false)) {
+          if (ti.readBooleanBit(param0, false)) {
             var5.field_M = uj.a(param0, (byte) 13, 16, var5.field_M);
           }
-          if (ti.a(param0, false)) {
+          if (ti.readBooleanBit(param0, false)) {
             var5.field_O = nl.a((byte) 65, 16, param0, var5.field_O);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_O.length; var7++) {

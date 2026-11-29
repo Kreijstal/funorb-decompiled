@@ -100,7 +100,7 @@ final class AgeValidator extends TextFieldValidator {
             if (decompiledFrameRemainder1) {
               EmailLoginCredentials.field_l = 0;
             }
-            oh.field_e = ClientException.field_c;
+            GuestSessionSupport.field_e = ClientException.field_c;
             DraggableWidgetContainer.field_Q = Bzip2State.field_B;
             if (param0 != null) {
               TextLayout.field_c = false;
@@ -117,7 +117,7 @@ final class AgeValidator extends TextFieldValidator {
           if (!TextLayout.field_c &&
             EmailLoginCredentials.field_l < BufferedSocket.field_c &&
             ArchiveSourceManager.field_o) {
-            oh.field_e = ClientException.field_c;
+            GuestSessionSupport.field_e = ClientException.field_c;
             DraggableWidgetContainer.field_Q = Bzip2State.field_B;
             EmailLoginCredentials.field_l = 0;
           }

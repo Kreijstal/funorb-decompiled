@@ -8,7 +8,7 @@ final class DirectByteStorage extends ByteStorage {
     static int[] field_h;
     static int field_i;
 
-    final static EmailAvailabilityQuery a(byte param0, String param1) {
+    final static EmailAvailabilityQuery getOrStartEmailValidation(byte param0, String param1) {
         RuntimeException var2 = null;
         EmailAvailabilityQuery stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
@@ -39,7 +39,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void checkAppletUsernameParameter(int param0, java.applet.Applet param1) {
         RuntimeException runtimeException = null;
         String var2 = null;
         int var3 = 0;
@@ -78,7 +78,7 @@ final class DirectByteStorage extends ByteStorage {
           this.buffer.position(0);
           if (param1 >= -124) {
             String var4 = (String) null;
-            DirectByteStorage.a((byte) -95, (String) null);
+            DirectByteStorage.getOrStartEmailValidation((byte) -95, (String) null);
           }
           this.buffer.put(param0);
         } catch (RuntimeException runtimeException) {
@@ -97,7 +97,7 @@ final class DirectByteStorage extends ByteStorage {
         return var3;
     }
 
-    final static void a(int param0, HighscoreSubmissionRequest param1, int param2) {
+    final static void writeHighscoreSubmissionPacket(int param0, HighscoreSubmissionRequest param1, int param2) {
         BitPacketBuffer var7 = null;
         BitPacketBuffer var8 = null;
         int var4 = 0;

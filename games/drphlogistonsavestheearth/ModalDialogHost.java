@@ -23,7 +23,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param0 != 0) {
           return 45;
         }
-        return uc.field_b[param1 & 2047];
+        return RasterProjectionViewport.field_b[param1 & 2047];
     }
 
     final static void setTargetFrameRate(int param0, int param1) {

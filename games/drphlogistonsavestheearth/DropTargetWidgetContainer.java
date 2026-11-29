@@ -17,19 +17,19 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         RuntimeException var7_ref = null;
         try {
           super.pointerReleased(param0, param1, param2, param3, param4, param5);
-          var7 = oh.field_b;
+          var7 = GuestSessionSupport.field_b;
           if (var7 != null &&
             this.containsPointer(param1, param0, false, param4, param2)) {
             if (this.field_u instanceof WidgetDropListener) {
               ((WidgetDropListener) (this.field_u)).widgetDropped((byte) 70, var7, this);
-              oh.field_b = null;
+              GuestSessionSupport.field_b = null;
               return;
             }
             if (!(var7.field_u instanceof WidgetDropListener)) {
               return;
             }
             ((WidgetDropListener) (var7.field_u)).widgetDropped((byte) 70, var7, this);
-            oh.field_b = null;
+            GuestSessionSupport.field_b = null;
             return;
           }
           return;
@@ -105,7 +105,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     final static void a(int param0, String param1) {
         try {
           DropTargetWidgetContainer.b((byte) 71, param1);
-          nc.a(LevelSession.field_Y, false, (byte) 92);
+          nc.showAccountDialog(LevelSession.field_Y, false, (byte) 92);
           if (param0 != 1) {
             DropTargetWidgetContainer.clearDeclaredStaticReferences(-66);
           }
@@ -123,7 +123,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(byte param0, boolean param1, int param2) {
+    final static void showClientPopupMenu(byte param0, boolean param1, int param2) {
         int stackIn_58_0 = 0;
         int stackIn_61_0 = 0;
         String[] stackIn_68_0 = null;
@@ -385,17 +385,17 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           }
           GameAppletShell.field_k = -(var3_intLifetime1 >> 1) + var3_intLifetime1 + ji.field_f;
           SingleChildWidgetContainer.field_B = ji.field_f - (var3_intLifetime1 >> 1);
-          vi.field_e = ViewportSizingController.field_k.field_e * (MusicPatch.field_h + LoginPanel.field_N << 1);
+          EmailValidationError.field_e = ViewportSizingController.field_k.field_e * (MusicPatch.field_h + LoginPanel.field_N << 1);
           for (var4Lifetime2 = 0; var4Lifetime2 < sg.field_f.length; var4Lifetime2++) {
-            stackIn_113_0 = vi.field_e;
+            stackIn_113_0 = EmailValidationError.field_e;
             if (0 > lg.field_a[var4Lifetime2]) {
               stackIn_114_1 = StartupPresentation.field_g;
             } else {
               stackIn_114_1 = EmailFormatValidator.field_p;
             }
-            vi.field_e = stackIn_113_0 + stackIn_114_1;
+            EmailValidationError.field_e = stackIn_113_0 + stackIn_114_1;
           }
-          NameSuggestionsPanel.field_N = sa.field_f - (vi.field_e >> 1);
+          NameSuggestionsPanel.field_N = sa.field_f - (EmailValidationError.field_e >> 1);
           if (param0 != 49) {
             return;
           }
@@ -432,7 +432,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(int param0, String param1, long param2, java.applet.Applet param3, String param4) {
+    final static void writeBrowserCookie(int param0, String param1, long param2, java.applet.Applet param3, String param4) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;

@@ -7,7 +7,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     private boolean field_P;
     private int field_O;
     private int field_K;
-    static vi field_H;
+    static EmailValidationError field_H;
     static IndexedSprite[] field_S;
     static String field_J;
     private String field_L;
@@ -232,7 +232,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     }
 
     static {
-        field_H = new vi();
+        field_H = new EmailValidationError();
         field_R = new IndexedSprite[4];
     }
 

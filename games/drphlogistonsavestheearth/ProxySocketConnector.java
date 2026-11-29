@@ -253,7 +253,7 @@ final class ProxySocketConnector extends SocketConnector {
         try {
           var4 = (HighscoreSubmissionRequest) (LevelProjectile.field_h.beginForward(-11151));
           while (var4 != null) {
-            DirectByteStorage.a(param0, var4, -125);
+            DirectByteStorage.writeHighscoreSubmissionPacket(param0, var4, -125);
             var4 = (HighscoreSubmissionRequest) (LevelProjectile.field_h.nextForward(0));
           }
           if (param1 >= -23) {

@@ -4,7 +4,7 @@
 final class ti {
     static int field_a;
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void updateBrowserNavigationLinks(byte param0, java.applet.Applet param1) {
         try {
           RuntimeException stackIn_8_0 = null;
           StringBuilder stackIn_8_1 = null;
@@ -18,7 +18,7 @@ final class ti {
           try {
             if (param0 != -101) {
               var4 = (BitPacketBuffer) null;
-              ti.a((BitPacketBuffer) null, false);
+              ti.readBooleanBit((BitPacketBuffer) null, false);
             }
             try {
               var5 = param1.getCodeBase();
@@ -63,7 +63,7 @@ final class ti {
         ArchiveRequest.field_w.initializeSelection(-1, DelegatingCanvas.a(ob.field_g, -13412, ParticleTrail.field_c), param0, -76);
     }
 
-    final static boolean a(BitPacketBuffer param0, boolean param1) {
+    final static boolean readBooleanBit(BitPacketBuffer param0, boolean param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;

@@ -5,7 +5,7 @@ final class dm extends mj {
     static IndexedSprite[] field_z;
     static MusicTrack field_x;
     static ej[] field_B;
-    static vi field_A;
+    static EmailValidationError field_A;
     static IndexedSprite[] field_y;
 
     final String resolveDisplayText(int param0, UiWidget param1) {
@@ -19,7 +19,7 @@ final class dm extends mj {
           if (param0 > -101) {
             dm.clearStaticReferences((byte) 96);
           }
-          stackIn_3_0 = qj.a(param1.field_p.length(), '*', -77);
+          stackIn_3_0 = qj.repeatCharacter(param1.field_p.length(), '*', -77);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -35,7 +35,7 @@ final class dm extends mj {
         }
     }
 
-    final static String a(int param0, CharSequence[] param1) {
+    final static String joinText(int param0, CharSequence[] param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -90,7 +90,7 @@ final class dm extends mj {
         super(param0, param1);
     }
 
-    final static int d(int param0) {
+    final static int pollArchiveConnection(int param0) {
         DisplayMode.field_a.pollArchiveSources(64);
         if (param0 >= -18) {
           return -62;
@@ -106,6 +106,6 @@ final class dm extends mj {
     }
 
     static {
-        field_A = new vi();
+        field_A = new EmailValidationError();
     }
 }

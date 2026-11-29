@@ -200,7 +200,7 @@ class hc extends of {
 
     final static void b(byte param0) {
         int var1 = 0;
-        if (!oh.a(param0 ^ -51)) {
+        if (!GuestSessionSupport.isGuestSession(param0 ^ -51)) {
           if (!MouseInput.field_e) {
             if (MusicPatchEnvelope.field_f == null) {
               MusicPatchEnvelope.field_f = BufferedRandomAccessFile.a(4, (byte) -109);
@@ -212,20 +212,20 @@ class hc extends of {
               MouseInput.field_e = true;
             }
           }
-          if (null != vi.field_c) {
-            if (vi.field_c == null) {
-              vi.field_c = ParticleTrail.queueProgressLoadRequest(0, 5, 1, true);
+          if (null != EmailValidationError.field_c) {
+            if (EmailValidationError.field_c == null) {
+              EmailValidationError.field_c = ParticleTrail.queueProgressLoadRequest(0, 5, 1, true);
             }
             var1 = 0;
-            if (null != vi.field_c &&
-              vi.field_c.field_i) {
+            if (null != EmailValidationError.field_c &&
+              EmailValidationError.field_c.field_i) {
               var1++;
-              if (vi.field_c.field_j[0] > LevelProjectile.field_D) {
-                LevelProjectile.field_D = vi.field_c.field_j[0];
+              if (EmailValidationError.field_c.field_j[0] > LevelProjectile.field_D) {
+                LevelProjectile.field_D = EmailValidationError.field_c.field_j[0];
               }
             }
             if (var1 == 1) {
-              vi.field_c = null;
+              EmailValidationError.field_c = null;
             }
           }
         }

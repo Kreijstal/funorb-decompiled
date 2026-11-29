@@ -1,31 +1,31 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oh {
+final class GuestSessionSupport {
     static int field_e;
     static sa field_c;
     static DraggableWidgetContainer field_b;
     static boolean field_a;
     static int field_d;
 
-    final static void a(byte param0) {
+    final static void requestGuestLogin(byte param0) {
         TooltipAndWidgetTheme.setPendingDialogAction(4, 11649);
         if (param0 != 75) {
           field_c = (sa) null;
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isGuestSession(int param0) {
         if (param0 != 0) {
           Object var2 = (Object) null;
-          oh.postAwtWakeupEvent((PlatformTaskDispatcher) null, -112, (Object) null);
+          GuestSessionSupport.postAwtWakeupEvent((PlatformTaskDispatcher) null, -112, (Object) null);
         }
         return LevelProjectile.field_G;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setTooltipAnchor(int param0, int param1, int param2) {
         if (param0 != 26500) {
-          oh.clearStaticReferences(true);
+          GuestSessionSupport.clearStaticReferences(true);
         }
         ClientException.field_c = param2;
         Bzip2State.field_B = param1;

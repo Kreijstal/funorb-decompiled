@@ -83,7 +83,7 @@ final class NodeHashTableIterator implements Iterator {
         sg.field_a = param0 ? true : false;
         DequeWidgetContainer.field_F = true;
         PcmResampler.field_c.closeAllDialogs(300);
-        nc.a(field_c, false, (byte) 79);
+        nc.showAccountDialog(field_c, false, (byte) 79);
     }
 
     public final void remove() {

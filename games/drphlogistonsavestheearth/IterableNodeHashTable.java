@@ -66,7 +66,7 @@ final class IterableNodeHashTable implements Iterable {
         }
     }
 
-    final static LoginCredentials a(long param0, String param1, String param2, int param3, boolean param4) {
+    final static LoginCredentials createLoginCredentials(long param0, String param1, String param2, int param3, boolean param4) {
         RuntimeException var6 = null;
         AlternateUsernameLoginCredentials stackIn_5_0 = null;
         EmailLoginCredentials stackIn_7_0 = null;
@@ -109,7 +109,7 @@ final class IterableNodeHashTable implements Iterable {
         }
     }
 
-    final static void a(byte param0) {
+    final static void resetFrameTimingAndInputHistory(byte param0) {
         int var1_int = 0;
         int var2 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         int var1_intLifetime1;

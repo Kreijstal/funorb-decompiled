@@ -26,7 +26,7 @@ final class AccountAndArchiveServices {
         try {
           PcmResampler.field_c.processPointerInput(nl.field_m, MusicPatchEnvelope.field_d, true, 0);
           PcmResampler.field_c.advanceDialogs(false);
-          while (th.a(param0 - 94)) {
+          while (th.pollKeyboardEvent(param0 - 94)) {
             PcmResampler.field_c.processKeyInput(di.field_c, sj.field_g, 127);
           }
           if (param0 != IndexedSpriteState.field_b) {
@@ -84,7 +84,7 @@ final class AccountAndArchiveServices {
           } else {
             var6 = param0;
           }
-          stackIn_6_0 = IterableNodeHashTable.a(var4_long, param3, (String) (var6), 0, param2);
+          stackIn_6_0 = IterableNodeHashTable.createLoginCredentials(var4_long, param3, (String) (var6), 0, param2);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

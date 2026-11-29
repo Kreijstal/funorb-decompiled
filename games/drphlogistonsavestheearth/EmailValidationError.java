@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vi {
+final class EmailValidationError {
     static ProgressLoadRequest field_c;
     static ParticleTrail[][] field_h;
     static String field_f;
@@ -22,7 +22,7 @@ final class vi {
           field_g = null;
           return;
         }
-        vi.clearStaticReferences(-117);
+        EmailValidationError.clearStaticReferences(-117);
         field_c = null;
         field_a = null;
         field_g = null;

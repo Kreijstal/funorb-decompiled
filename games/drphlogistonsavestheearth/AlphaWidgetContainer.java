@@ -76,7 +76,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static fg readIncomingChatRecord(boolean param0, int param1) {
+    final static ChatMessage readIncomingChatRecord(boolean param0, int param1) {
         boolean stackIn_3_0 = false;
         int stackIn_9_0 = 0;
         int[] stackIn_22_0 = null;
@@ -127,7 +127,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         if (!param0) {
           MusicPatchPcmStream.field_m = ValidationStatusIcon.readHuffmanCompressedText((byte) -96, var9, 80);
           SpriteGeometry.field_x = null;
-          return new fg(param0);
+          return new ChatMessage(param0);
         }
         var6 = var9.readUnsignedShort(-788751192);
         try {
@@ -145,9 +145,9 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           ArchiveNetworkClient.a((Throwable) ((Object) var7), "CC1", 10);
           SpriteGeometry.field_x = null;
           MusicPatchPcmStream.field_m = null;
-          return new fg(param0);
+          return new ChatMessage(param0);
         }
-        return new fg(param0);
+        return new ChatMessage(param0);
     }
 
     public AlphaWidgetContainer() {

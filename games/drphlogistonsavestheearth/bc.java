@@ -25,17 +25,17 @@ final class bc {
         field_a = null;
     }
 
-    final static vi a(String param0, int param1) {
+    final static EmailValidationError a(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        vi var5 = null;
-        vi stackIn_4_0 = null;
-        vi stackIn_7_0 = null;
-        vi stackIn_10_0 = null;
-        vi stackIn_13_0 = null;
-        vi stackIn_15_0 = null;
+        EmailValidationError var5 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_10_0 = null;
+        EmailValidationError stackIn_13_0 = null;
+        EmailValidationError stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -45,7 +45,7 @@ final class bc {
             0 != param0.length()) {
             var2_int = param0.indexOf('@');
             if (param1 != -3303) {
-              stackIn_7_0 = (vi) null;
+              stackIn_7_0 = (EmailValidationError) null;
               return stackIn_7_0;
             }
             if (var2_int == -1) {
@@ -56,7 +56,7 @@ final class bc {
             var4 = param0.substring(var2_int + 1);
             var5 = ValidatedTextField.validateEmailLocalPart((byte) 71, var3);
             if (var5 == null) {
-              stackIn_15_0 = pd.a(var4, param1 ^ 3302);
+              stackIn_15_0 = pd.validateEmailDomain(var4, param1 ^ 3302);
               return stackIn_15_0;
             }
             stackIn_13_0 = var5;

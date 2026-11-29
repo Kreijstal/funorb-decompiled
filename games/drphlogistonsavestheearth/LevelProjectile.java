@@ -280,7 +280,7 @@ final class LevelProjectile {
         ul.field_i[10] = ul.field_b[10] + cb.field_b.stringWidth(hg.field_ob[10]);
         th.field_a[10] = new GameMenuPage(10);
         if (0 < hb.field_g &&
-          ea.a(ResourceLoadingProgress.field_d, 0)) {
+          ea.isFullscreenAvailable(ResourceLoadingProgress.field_d, 0)) {
           AlphaWidgetContainer.defineMenuPageLayout(new int[]{1, 3, 10, 11, 4, 19, 7}, 200, 200, 1, 540, 30, (byte) 122);
           th.field_a[1] = new GameMenuPage(1);
         }

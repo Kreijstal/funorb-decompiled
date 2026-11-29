@@ -210,8 +210,8 @@ final class AccountCredentialValue {
           field_f = (String) null;
         }
         stackIn_9_0 = ((MouseInput.field_e &&
-          vi.field_c == null) ||
-          oh.a(param0 + 27365));
+          EmailValidationError.field_c == null) ||
+          GuestSessionSupport.isGuestSession(param0 + 27365));
         return stackIn_9_0;
     }
 

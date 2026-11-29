@@ -188,7 +188,7 @@ final class th {
         }
     }
 
-    final static boolean a(boolean param0, int[] param1) {
+    final static boolean pollIncomingGamePacket(boolean param0, int[] param1) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException stackIn_41_0 = null;
@@ -228,7 +228,7 @@ final class th {
           while (true) {
             if (DialogMessagePane.field_N < 0) {
               LabeledWidgetContainer.field_N.position = 0;
-              if (!NameSuggestionsPanel.a(1, 5929)) {
+              if (!NameSuggestionsPanel.pollIncomingBytes(1, 5929)) {
                 return false;
               }
               DialogMessagePane.field_N = LabeledWidgetContainer.field_N.readCipheredByte((byte) 121);
@@ -274,7 +274,7 @@ final class th {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean pollKeyboardEvent(int param0) {
         Object var1 = null;
         Object var1_ref = null;
         int var2 = 0;

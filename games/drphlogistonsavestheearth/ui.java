@@ -8,7 +8,7 @@ final class ui {
         AccountAndArchiveServices.pollAccountDialogAction(-1);
         if (param1 != 1) {
           ResourceArchive var3 = (ResourceArchive) null;
-          ui.a((PcmStreamMixer) null, (byte) 78, 8, (ResourceArchive) null);
+          ui.initializeStartupLogoAnimation((PcmStreamMixer) null, (byte) 78, 8, (ResourceArchive) null);
         }
     }
 
@@ -19,7 +19,7 @@ final class ui {
         field_a = null;
     }
 
-    final static String a(boolean param0, CharSequence param1, int param2) {
+    final static String getDisplayNameFormatError(boolean param0, CharSequence param1, int param2) {
         int var6 = 0;
         String stackIn_3_0 = null;
         String stackIn_10_0 = null;
@@ -96,13 +96,13 @@ final class ui {
         }
     }
 
-    final static void a(PcmStreamMixer param0, byte param1, int param2, ResourceArchive param3) {
+    final static void initializeStartupLogoAnimation(PcmStreamMixer param0, byte param1, int param2, ResourceArchive param3) {
         try {
           wk.field_i = AccountNameAvailabilityValidator.d((byte) 9) * param2 / 1000;
           c.a(false, param3);
           int var4_int = 17 / ((28 - param1) / 32);
           UiWidget.loadStartupLogoMeshes(param3, false);
-          ea.a(0, param3);
+          ea.loadStartupFinalFrameSlices(0, param3);
           SoundCache.a(false);
           StartupPresentation.b((byte) 104);
           vb.field_n = -wk.field_i + 0;

@@ -119,32 +119,32 @@ final class ResourceLoadingProgress {
         af.exitFullscreen(6);
         if (DiskCacheWorker.field_g != null) {
           hb.a(param0 ^ -72, DiskCacheWorker.field_g);
-          oe.b(-19495);
+          oe.clearSharedKeyboardHandler(-19495);
           CachedArchiveSource.e(-86);
           MouseWheelInput.b((byte) -120);
           if (param0 != 67) {
             field_d = (PlatformTaskDispatcher) null;
             if (DrPhlogistonSavesTheEarth.canUseAdaptiveCanvasResize(18137)) {
               WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
-              qj.a(0, param0 + 14589);
+              qj.flushOutgoingClientPackets(0, param0 + 14589);
             }
             eg.closeClientSocket((byte) 126);
             return;
           }
           if (DrPhlogistonSavesTheEarth.canUseAdaptiveCanvasResize(18137)) {
             WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
-            qj.a(0, param0 + 14589);
+            qj.flushOutgoingClientPackets(0, param0 + 14589);
           }
           eg.closeClientSocket((byte) 126);
           return;
         }
-        oe.b(-19495);
+        oe.clearSharedKeyboardHandler(-19495);
         CachedArchiveSource.e(-86);
         MouseWheelInput.b((byte) -120);
         if (param0 == 67) {
           if (DrPhlogistonSavesTheEarth.canUseAdaptiveCanvasResize(18137)) {
             WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
-            qj.a(0, param0 + 14589);
+            qj.flushOutgoingClientPackets(0, param0 + 14589);
           }
           eg.closeClientSocket((byte) 126);
           return;
@@ -152,7 +152,7 @@ final class ResourceLoadingProgress {
         field_d = (PlatformTaskDispatcher) null;
         if (DrPhlogistonSavesTheEarth.canUseAdaptiveCanvasResize(18137)) {
           WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
-          qj.a(0, param0 + 14589);
+          qj.flushOutgoingClientPackets(0, param0 + 14589);
         }
         eg.closeClientSocket((byte) 126);
     }

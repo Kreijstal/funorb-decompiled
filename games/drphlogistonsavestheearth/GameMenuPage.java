@@ -179,7 +179,7 @@ final class GameMenuPage {
         }
         var3 = ul.field_j[this.field_c][param0];
         if (this.field_c == 2 &&
-          !oh.a(0)) {
+          !GuestSessionSupport.isGuestSession(0)) {
           if (param0 >= 3) {
             return 320 - cb.field_b.stringWidth(hg.field_ob[var3]) / 2;
           }
@@ -452,7 +452,7 @@ final class GameMenuPage {
             DequeCursor.field_b.draw(0, 0);
             var2 = 241;
             ph.field_h.draw(0, 0);
-            if (oh.a(param0 + 8448) ||
+            if (GuestSessionSupport.isGuestSession(param0 + 8448) ||
               !(hb.field_g > 0)) {
               var2 -= 30;
             }
@@ -536,7 +536,7 @@ final class GameMenuPage {
         int var6;
         var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (this.field_c == 2 &&
-          !oh.a(0)) {
+          !GuestSessionSupport.isGuestSession(0)) {
           if (param1 < 3) {
             return ul.field_e[this.field_c];
           }
@@ -583,7 +583,7 @@ final class GameMenuPage {
         var2 = sd.field_a.levelNumber;
         if (var2 != 0) {
           if (var2 == 1) {
-            this.drawSingleActIntroSlide(false, wb.field_a);
+            this.drawSingleActIntroSlide(false, MembershipOfferSupport.field_a);
           } else {
             if (2 == var2) {
               this.drawSingleActIntroSlide(false, ClientException.field_b);
@@ -635,7 +635,7 @@ final class GameMenuPage {
         int var6;
         var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (2 == this.field_c &&
-          !oh.a(param0 ^ -97)) {
+          !GuestSessionSupport.isGuestSession(param0 ^ -97)) {
           if (di.field_c == 96) {
             if (this.field_e.field_f > 0) {
               if (3 != this.field_e.field_f) {
@@ -686,9 +686,9 @@ final class GameMenuPage {
                 this.field_e.field_f = ul.field_j[this.field_c].length;
               }
               var2 = ul.field_j[this.field_c][this.field_e.field_f];
-              stackIn_43_0 = (oh.a(0)) ? 13 : 5;
+              stackIn_43_0 = (GuestSessionSupport.isGuestSession(0)) ? 13 : 5;
               var3 = stackIn_43_0;
-              stackIn_46_0 = (!oh.a(0)) ? 1 : 0;
+              stackIn_46_0 = (!GuestSessionSupport.isGuestSession(0)) ? 1 : 0;
               regionExit1: {
                 var4 = stackIn_46_0;
                 var5 = var2;
@@ -1264,7 +1264,7 @@ final class GameMenuPage {
         } else {
           this.advanceActIntroSequence(110);
         }
-        while (th.a(24)) {
+        while (th.pollKeyboardEvent(24)) {
           if (di.field_c != 13) {
             this.handleMenuNavigationKeys(-97);
             if (this.field_e.field_f == -1) {
@@ -1489,22 +1489,22 @@ final class GameMenuPage {
                                                       if (var7 == 10) {
                                                         var6 = 0;
                                                         if (this.field_e.isHomePressed(false)) {
-                                                          lc.a(0, (byte) 24);
+                                                          lc.setSoundEffectsVolume(0, (byte) 24);
                                                           var6 = 1;
                                                         }
                                                         if (this.field_e.isEndPressed(-113)) {
-                                                          lc.a(80, (byte) 24);
+                                                          lc.setSoundEffectsVolume(80, (byte) 24);
                                                           var6 = 1;
                                                         }
                                                         if (this.field_e.isPointerHeld(-14164)) {
                                                           var7 = ParticleTrail.field_c - 284;
                                                           if (var7 <= 0) {
-                                                            lc.a(0, (byte) 24);
+                                                            lc.setSoundEffectsVolume(0, (byte) 24);
                                                           } else {
                                                             if (var7 < 80) {
-                                                              lc.a(var7, (byte) 24);
+                                                              lc.setSoundEffectsVolume(var7, (byte) 24);
                                                             } else {
-                                                              lc.a(80, (byte) 24);
+                                                              lc.setSoundEffectsVolume(80, (byte) 24);
                                                             }
                                                           }
                                                           var6 = 1;
@@ -1691,7 +1691,7 @@ final class GameMenuPage {
                                       }
                                     } else {
                                       if (this.field_e.isActivationRequested(-748) &&
-                                        oh.a(0)) {
+                                        GuestSessionSupport.isGuestSession(0)) {
                                         if (this.field_c != 4 &&
                                           this.field_c != 2 &&
                                           10 != this.field_c) {
@@ -1872,7 +1872,7 @@ final class GameMenuPage {
         AccountRegistrationPanel.field_O.drawOpaque(0, var4 / 2 + 200);
         this.drawMenuBackgroundGlows(200 + var4 / 2, 62);
         MouseWheelInput.field_f.drawWithIndexedSkipRuns(0, var4 / 2 + 200);
-        stackIn_5_0 = (!oh.a(0)) ? 0 : 20;
+        stackIn_5_0 = (!GuestSessionSupport.isGuestSession(0)) ? 0 : 20;
         var5 = stackIn_5_0;
         var6 = var5 + 220;
         if (!param0) {
@@ -1955,7 +1955,7 @@ final class GameMenuPage {
         }
         var14Lifetime1 = stackIn_51_0;
         if (var14Lifetime1 != -1) {
-          if (oh.a(0)) {
+          if (GuestSessionSupport.isGuestSession(0)) {
             EmailFormatValidator.field_q.drawCentred(ClientException.field_f, 320, 116 + (var4 + var6), 1, -1);
           }
           SoftwareRasterizer.drawRectangleOutline(166, 163 + (var25.field_E + var4), 128, 128, 0);
@@ -1993,7 +1993,7 @@ final class GameMenuPage {
           var25.drawParagraph(DropTargetWidgetContainer.field_K[var14Lifetime1], var20, var21, var22, var23, 0, -1, 0, 1, var19Lifetime1);
         } else {
           var25.drawParagraph(NodeHashTableIterator.field_j, 166, -var25.field_x + var4 + 150, 500, 200, 0, -1, 0, 0, var25.field_x);
-          if (oh.a(0)) {
+          if (GuestSessionSupport.isGuestSession(0)) {
             EmailFormatValidator.field_q.drawParagraph(ClientException.field_f, 213, 116 + (var4 + var6 / 2), 300, 200, 1, -1, 1, 0, EmailFormatValidator.field_q.field_x);
           }
         }
@@ -2068,7 +2068,7 @@ final class GameMenuPage {
         var9.drawOpaque(115, var5 + (140 + var10));
         SoftwareRasterizer.drawRectangleOutline(115, 140 + var5 + var10, 160, 120, 0);
         SoftwareRasterizer.drawRectangleOutline(85, var10 + 140 - var5, 465, 14 * var5, 0);
-        if (!oh.a(0)) {
+        if (!GuestSessionSupport.isGuestSession(0)) {
           if (ob.field_b == null) {
             ob.field_b = HighscoreSubmissionRequest.requestHighscoreTable(10, 21, 3, (byte) -105, 1);
           }
@@ -2123,7 +2123,7 @@ final class GameMenuPage {
         }
         var11 = var4.field_x + var10 + (140 + var5 * 9 / 2);
         EmailFormatValidator.field_q.drawCentred(var3, 430, var11, 4210752, -1);
-        if (!oh.a(0)) {
+        if (!GuestSessionSupport.isGuestSession(0)) {
           stackIn_38_0 = TextLineMetrics.field_h;
         } else {
           stackIn_38_0 = ClientException.field_f;

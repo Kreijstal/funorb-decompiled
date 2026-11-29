@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ne {
-    final static boolean a(IndexedSprite param0, int param1, int param2, IndexedSprite param3, int param4, int param5) {
+final class SpritePixelCollision {
+    final static boolean overlapsOpaquePixels(IndexedSprite param0, int param1, int param2, IndexedSprite param3, int param4, int param5) {
         int var22 = 0;
         int var23 = 0;
         int stackIn_9_0 = 0;
@@ -78,7 +78,7 @@ final class ne {
         return false;
     }
 
-    final static boolean a(RgbSprite param0, int param1, int param2, IndexedSprite param3, int param4, int param5) {
+    final static boolean overlapsOpaquePixels(RgbSprite param0, int param1, int param2, IndexedSprite param3, int param4, int param5) {
         int var22 = 0;
         int var23 = 0;
         int stackIn_9_0 = 0;

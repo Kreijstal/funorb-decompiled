@@ -48,7 +48,7 @@ abstract class LoginCredentials {
           if (param2.length() == 0) {
             return true;
           }
-          if (GrowableIntArray.a(param2, param0, -1)) {
+          if (GrowableIntArray.excludesTextAndItsReverse(param2, param0, -1)) {
             return false;
           }
           if (NineSliceFrame.containsTextOrReverseIgnoringUnderscores(-1, param2, param0)) {

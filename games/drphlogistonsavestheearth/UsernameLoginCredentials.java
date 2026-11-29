@@ -96,7 +96,7 @@ class UsernameLoginCredentials extends LoginCredentials {
           var17 = var16;
           var17.position = -2 + param0.length;
           ModalDialog.field_M = var17.readUnsignedShort(-788751192);
-          vi.field_b = new int[ModalDialog.field_M];
+          EmailValidationError.field_b = new int[ModalDialog.field_M];
           AccountCredentialValue.field_e = new byte[ModalDialog.field_M][];
           ModalDialog.field_O = new boolean[ModalDialog.field_M];
           AlternateUsernameLoginCredentials.field_o = new byte[ModalDialog.field_M][];
@@ -111,7 +111,7 @@ class UsernameLoginCredentials extends LoginCredentials {
             ArchiveIndex.field_i[var4] = var16.readUnsignedShort(-788751192);
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < ModalDialog.field_M; var4Lifetime1++) {
-            vi.field_b[var4Lifetime1] = var17.readUnsignedShort(-788751192);
+            EmailValidationError.field_b[var4Lifetime1] = var17.readUnsignedShort(-788751192);
           }
           var5 = 35 % ((param1 + 12) / 63);
           for (var4Lifetime2 = 0; ModalDialog.field_M > var4Lifetime2; var4Lifetime2++) {

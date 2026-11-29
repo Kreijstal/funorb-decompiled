@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fg {
+final class ChatMessage {
     int[] field_e;
     int field_g;
     private int field_k;
@@ -71,7 +71,7 @@ final class fg {
         }
     }
 
-    final static TooltipAndWidgetTheme a(int param0) {
+    final static TooltipAndWidgetTheme getAccountWidgetTheme(int param0) {
         if (param0 == 1) {
           if (null == th.field_c) {
             th.field_c = new TooltipAndWidgetTheme();
@@ -88,7 +88,7 @@ final class fg {
           return th.field_c;
         }
         CharSequence var2 = (CharSequence) null;
-        fg.a((CharSequence) null, 84);
+        ChatMessage.a((CharSequence) null, 84);
         if (null == th.field_c) {
           th.field_c = new TooltipAndWidgetTheme();
           th.field_c.initializeWidgetTheme(42, DualLinkNode.field_i);
@@ -104,7 +104,7 @@ final class fg {
         return th.field_c;
     }
 
-    fg(boolean param0) {
+    ChatMessage(boolean param0) {
         this.field_k = PowerUpPickup.field_o;
         this.field_i = MusicPatchPcmStream.field_m;
         this.field_f = LevelImpactEffect.field_f;

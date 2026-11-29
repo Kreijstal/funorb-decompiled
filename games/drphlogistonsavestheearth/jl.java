@@ -25,7 +25,7 @@ final class jl extends IntrusiveNode {
         return kk.field_d[var4];
     }
 
-    final static int a(int param0, int param1) {
+    final static int measureIntegerBitLength(int param0, int param1) {
         int var2;
         int var2Lifetime1;
         if (param1 == 0) {

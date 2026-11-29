@@ -14,54 +14,54 @@ final class kc extends IntrusiveNode {
     int field_h;
     static RgbSprite[] field_i;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void fillTriangleHalfBlend(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param7 == 28183) {
           if (param5 < param3) {
             if (param4 > param3) {
-              ImageProducerRasterBuffer.a(param5, (byte) -124, param2, param4, param0, param3, param1, param6, SoftwareRasterizer.field_l);
+              ImageProducerRasterBuffer.rasterizeHalfBlendTriangle(param5, (byte) -124, param2, param4, param0, param3, param1, param6, SoftwareRasterizer.field_l);
               return;
             }
             if (param4 <= param5) {
-              ImageProducerRasterBuffer.a(param4, (byte) -124, param1, param3, param0, param5, param6, param2, SoftwareRasterizer.field_l);
+              ImageProducerRasterBuffer.rasterizeHalfBlendTriangle(param4, (byte) -124, param1, param3, param0, param5, param6, param2, SoftwareRasterizer.field_l);
               return;
             }
-            ImageProducerRasterBuffer.a(param5, (byte) -124, param6, param3, param0, param4, param1, param2, SoftwareRasterizer.field_l);
+            ImageProducerRasterBuffer.rasterizeHalfBlendTriangle(param5, (byte) -124, param6, param3, param0, param4, param1, param2, SoftwareRasterizer.field_l);
             return;
           }
           if (param5 < param4) {
-            ImageProducerRasterBuffer.a(param3, (byte) -124, param1, param4, param0, param5, param2, param6, SoftwareRasterizer.field_l);
+            ImageProducerRasterBuffer.rasterizeHalfBlendTriangle(param3, (byte) -124, param1, param4, param0, param5, param2, param6, SoftwareRasterizer.field_l);
             return;
           }
           if (param4 > param3) {
-            ImageProducerRasterBuffer.a(param3, (byte) -124, param6, param5, param0, param4, param2, param1, SoftwareRasterizer.field_l);
+            ImageProducerRasterBuffer.rasterizeHalfBlendTriangle(param3, (byte) -124, param6, param5, param0, param4, param2, param1, SoftwareRasterizer.field_l);
             return;
           }
-          ImageProducerRasterBuffer.a(param4, (byte) -124, param2, param5, param0, param3, param6, param1, SoftwareRasterizer.field_l);
+          ImageProducerRasterBuffer.rasterizeHalfBlendTriangle(param4, (byte) -124, param2, param5, param0, param3, param6, param1, SoftwareRasterizer.field_l);
           return;
         }
         field_l = (IndexedSprite[]) null;
         if (param5 < param3) {
           if (param4 > param3) {
-            ImageProducerRasterBuffer.a(param5, (byte) -124, param2, param4, param0, param3, param1, param6, SoftwareRasterizer.field_l);
+            ImageProducerRasterBuffer.rasterizeHalfBlendTriangle(param5, (byte) -124, param2, param4, param0, param3, param1, param6, SoftwareRasterizer.field_l);
             return;
           }
           if (param4 <= param5) {
-            ImageProducerRasterBuffer.a(param4, (byte) -124, param1, param3, param0, param5, param6, param2, SoftwareRasterizer.field_l);
+            ImageProducerRasterBuffer.rasterizeHalfBlendTriangle(param4, (byte) -124, param1, param3, param0, param5, param6, param2, SoftwareRasterizer.field_l);
             return;
           }
-          ImageProducerRasterBuffer.a(param5, (byte) -124, param6, param3, param0, param4, param1, param2, SoftwareRasterizer.field_l);
+          ImageProducerRasterBuffer.rasterizeHalfBlendTriangle(param5, (byte) -124, param6, param3, param0, param4, param1, param2, SoftwareRasterizer.field_l);
           return;
         }
         if (param5 < param4) {
-          ImageProducerRasterBuffer.a(param3, (byte) -124, param1, param4, param0, param5, param2, param6, SoftwareRasterizer.field_l);
+          ImageProducerRasterBuffer.rasterizeHalfBlendTriangle(param3, (byte) -124, param1, param4, param0, param5, param2, param6, SoftwareRasterizer.field_l);
           return;
         }
         if (param4 > param3) {
-          ImageProducerRasterBuffer.a(param3, (byte) -124, param6, param5, param0, param4, param2, param1, SoftwareRasterizer.field_l);
+          ImageProducerRasterBuffer.rasterizeHalfBlendTriangle(param3, (byte) -124, param6, param5, param0, param4, param2, param1, SoftwareRasterizer.field_l);
           return;
         }
-        ImageProducerRasterBuffer.a(param4, (byte) -124, param2, param5, param0, param3, param6, param1, SoftwareRasterizer.field_l);
+        ImageProducerRasterBuffer.rasterizeHalfBlendTriangle(param4, (byte) -124, param2, param5, param0, param3, param6, param1, SoftwareRasterizer.field_l);
     }
 
     public static void a(byte param0) {
@@ -75,7 +75,7 @@ final class kc extends IntrusiveNode {
           field_p = null;
           return;
         }
-        kc.a(100, 93, 101, 72, -52, -125, 28, -79);
+        kc.fillTriangleHalfBlend(100, 93, 101, 72, -52, -125, 28, -79);
         field_p = null;
     }
 

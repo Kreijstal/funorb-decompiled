@@ -40,7 +40,7 @@ final class lg implements WidgetRenderer {
           }
           hg.field_S.processPointerInput(NameSuggestionsPanel.field_P, DisplayMode.field_f, true, 0);
           hg.field_S.advanceDialogs(false);
-          while (th.a(-109)) {
+          while (th.pollKeyboardEvent(-109)) {
             hg.field_S.processKeyInput(di.field_c, sj.field_g, 121);
           }
           if (param0 == 2) {

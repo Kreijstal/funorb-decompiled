@@ -54,7 +54,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
           var4 = -1L;
-          DropTargetWidgetContainer.a(0, var3, var4, param1, var2);
+          DropTargetWidgetContainer.writeBrowserCookie(0, var3, var4, param1, var2);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "dd.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -228,7 +228,7 @@ final class EmailLoginCredentials extends LoginCredentials {
               var32 = 65280 & var30;
               var33 = -620822273 & var28 * var31 >>> 8 | var28 * var32 >>> 8 & -486473984;
               var33 = var33 + var29 * 65793;
-              kc.a(var33 >> 1 & 8355711, var22, var24, var25, var27, var23, var26, 28183);
+              kc.fillTriangleHalfBlend(var33 >> 1 & 8355711, var22, var24, var25, var27, var23, var26, 28183);
             } else {
               var28 = var54[var18];
               var29 = var54[var19];

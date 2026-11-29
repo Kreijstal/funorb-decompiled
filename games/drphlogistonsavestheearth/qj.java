@@ -5,7 +5,7 @@ import java.io.*;
 
 final class qj {
     static IndexedSprite[] field_a;
-    static vi field_e;
+    static EmailValidationError field_e;
     static sa field_b;
     static int[] field_d;
     static int field_c;
@@ -52,11 +52,11 @@ final class qj {
           ee.a(80, 0, param1, param2, -99, 0, 30, var4, DualLinkNode.field_r);
         }
         if (!param3) {
-          qj.a(-67, -81);
+          qj.flushOutgoingClientPackets(-67, -81);
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void flushOutgoingClientPackets(int param0, int param1) {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
@@ -99,7 +99,7 @@ final class qj {
         int var1 = 105 % ((param0 + 20) / 48);
     }
 
-    final static String a(int param0, char param1, int param2) {
+    final static String repeatCharacter(int param0, char param1, int param2) {
         int var4 = 0;
         int var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         char[] var6 = new char[param0];
@@ -114,7 +114,7 @@ final class qj {
     }
 
     static {
-        field_e = new vi();
+        field_e = new EmailValidationError();
         field_b = new sa(7, 0, 1, 1);
         field_c = 0;
     }

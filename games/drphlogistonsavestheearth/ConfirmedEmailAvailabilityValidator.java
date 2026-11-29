@@ -81,7 +81,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (!param1.equals(this.field_p)) {
-            var3 = DirectByteStorage.a((byte) 45, param1);
+            var3 = DirectByteStorage.getOrStartEmailValidation((byte) 45, param1);
             if (!var3.isAvailabilityCheckComplete(false)) {
               stackIn_8_0 = RadialSelectorWidget.field_P;
               return stackIn_8_0;

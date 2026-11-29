@@ -67,7 +67,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (fieldTemp$1 > 50) {
             eh.field_a = true;
             qh.field_b = qh.field_b - 50;
-            DiskCacheWorker.field_g.setSize(fg.field_h, ByteStorage.field_a);
+            DiskCacheWorker.field_g.setSize(ChatMessage.field_h, ByteStorage.field_a);
             DiskCacheWorker.field_g.setVisible(true);
             if (bb.field_a != null &&
               null == AccountCreationResultPanel.field_Gb) {
@@ -206,7 +206,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 b.recordMaximumHeapMegabytes(-117);
                 this.rebuildGameCanvas(118);
-                ArchiveRequest.field_C = ClientResourceFactories.createComponentRasterBuffer((byte) -73, fg.field_h, (java.awt.Component) ((Object) DiskCacheWorker.field_g), ByteStorage.field_a);
+                ArchiveRequest.field_C = ClientResourceFactories.createComponentRasterBuffer((byte) -73, ChatMessage.field_h, (java.awt.Component) ((Object) DiskCacheWorker.field_g), ByteStorage.field_a);
                 this.initializeClient(32);
                 BufferedSocket.field_e = ProxyAuthenticationRequiredException.a(65280);
                 do {
@@ -227,7 +227,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(var3 < jj.field_b)) {
                       this.renderAppletFrame(31180);
-                      oh.postAwtWakeupEvent(ResourceLoadingProgress.field_d, 1, DiskCacheWorker.field_g);
+                      GuestSessionSupport.postAwtWakeupEvent(ResourceLoadingProgress.field_d, 1, DiskCacheWorker.field_g);
                       break;
                     }
                     this.processClientTick((byte) -17);
@@ -347,14 +347,14 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         try {
           if (LevelProjectile.field_C == -1) {
-            if (!NameSuggestionsPanel.a(1, param0 + 35356)) {
+            if (!NameSuggestionsPanel.pollIncomingBytes(1, param0 + 35356)) {
               return false;
             }
             LevelProjectile.field_C = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
             LabeledWidgetContainer.field_N.position = 0;
           }
           if (-2 == LevelProjectile.field_C) {
-            if (!NameSuggestionsPanel.a(2, 5929)) {
+            if (!NameSuggestionsPanel.pollIncomingBytes(2, 5929)) {
               return false;
             }
             LevelProjectile.field_C = LabeledWidgetContainer.field_N.readUnsignedShort(-788751192);
@@ -363,7 +363,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (param0 != -29427) {
             field_h = (PacketBuffer) null;
           }
-          stackIn_18_0 = NameSuggestionsPanel.a(LevelProjectile.field_C, 5929);
+          stackIn_18_0 = NameSuggestionsPanel.pollIncomingBytes(LevelProjectile.field_C, 5929);
           return stackIn_18_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -697,7 +697,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           DiskCacheWorker.field_g = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) DiskCacheWorker.field_g));
-          DiskCacheWorker.field_g.setSize(fg.field_h, ByteStorage.field_a);
+          DiskCacheWorker.field_g.setSize(ChatMessage.field_h, ByteStorage.field_a);
           DiskCacheWorker.field_g.setVisible(true);
           boolean decompiledSharedTail0 = (bb.field_a == var2);
           if (!decompiledSharedTail0) {
@@ -907,7 +907,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               if (param0 != -4) {
                 field_i = (RgbSprite) null;
               }
-              fg.field_h = param6;
+              ChatMessage.field_h = param6;
               WidgetStyleLayer.field_a = param6;
               LevelSession.field_K = nb.a(-84);
               dupTemp$0 = new PlatformTaskDispatcher(param3, param5, param1, true);

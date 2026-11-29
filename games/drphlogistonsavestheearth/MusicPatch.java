@@ -109,7 +109,7 @@ final class MusicPatch extends IntrusiveNode {
         if (param0 <= 77) {
           return -29;
         }
-        return vi.field_e;
+        return EmailValidationError.field_e;
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

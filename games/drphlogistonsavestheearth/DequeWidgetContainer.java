@@ -320,7 +320,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               MusicPatchPcmStream.field_n.writePrefixedString(-23805, var14);
               MusicPatchPcmStream.field_n.writePrefixedString(param4 ^ -23805, var8);
               var15 = (CharSequence) ((Object) param0);
-              MusicPatchPcmStream.field_n.writePrefixedString(param4 ^ -23805, fg.a(var15, 90));
+              MusicPatchPcmStream.field_n.writePrefixedString(param4 ^ -23805, ChatMessage.a(var15, 90));
               MusicPatchPcmStream.field_n.writeShort(param5, param4 - 17402);
               MusicPatchPcmStream.field_n.writeByte(param1, (byte) -88);
               MusicPatchPcmStream.field_n.writeByte(var9, (byte) -98);
@@ -360,11 +360,11 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               i.a(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, AccountCredentialValue.field_b, d.field_a, 0);
               WhirlpoolHasher.field_p.backpatchByteLength(WhirlpoolHasher.field_p.position - var9, (byte) 87);
             }
-            qj.a(-1, param4 + 14656);
+            qj.flushOutgoingClientPackets(-1, param4 + 14656);
             MarkerSliderWidget.field_O = eg.field_h;
           }
           if (MarkerSliderWidget.field_O == eg.field_h &&
-            NameSuggestionsPanel.a(1, param4 ^ 5929)) {
+            NameSuggestionsPanel.pollIncomingBytes(1, param4 ^ 5929)) {
             var9Lifetime1 = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
             LabeledWidgetContainer.field_N.position = 0;
             if (100 <= var9Lifetime1 &&
@@ -381,7 +381,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
                 return stackIn_31_0;
               }
               if (var9Lifetime1 == 99) {
-                NameSuggestionsPanel.a(ab.a(39), 5929);
+                NameSuggestionsPanel.pollIncomingBytes(ab.a(39), 5929);
                 oe.field_a = new Boolean(eb.readBooleanByte(LabeledWidgetContainer.field_N, param4 + 126));
                 LabeledWidgetContainer.field_N.position = 0;
               } else {
@@ -393,10 +393,10 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           }
           if (MarkerSliderWidget.field_O == kc.field_n) {
             var9Lifetime2 = 2;
-            if (NameSuggestionsPanel.a(var9Lifetime2, 5929)) {
+            if (NameSuggestionsPanel.pollIncomingBytes(var9Lifetime2, 5929)) {
               var10Lifetime1 = LabeledWidgetContainer.field_N.readUnsignedShort(-788751192);
               LabeledWidgetContainer.field_N.position = 0;
-              if (NameSuggestionsPanel.a(var10Lifetime1, 5929)) {
+              if (NameSuggestionsPanel.pollIncomingBytes(var10Lifetime1, 5929)) {
                 var11 = LevelImpactEffect.field_m.length;
                 for (var12 = 0; var11 > var12; var12++) {
                   LevelImpactEffect.field_m[var12] = LabeledWidgetContainer.field_N.readPrefixedString(-75);

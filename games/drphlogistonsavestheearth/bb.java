@@ -35,7 +35,7 @@ final class bb {
     }
 
     final static boolean a(byte param0) {
-        oh.field_a = true;
+        GuestSessionSupport.field_a = true;
         ab.field_a = 15000L + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
         if (param0 == -103) {
           return af.field_b == 11 ? true : false;

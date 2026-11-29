@@ -12,14 +12,14 @@ final class SecondaryNodeDeque implements Iterable {
 
     final static void a(byte param0) {
         if (70 > field_e) {
-          lc.a(field_e + 10, (byte) 24);
+          lc.setSoundEffectsVolume(field_e + 10, (byte) 24);
           if (param0 != 34) {
             field_a = (String) null;
             return;
           }
           return;
         }
-        lc.a(80, (byte) 24);
+        lc.setSoundEffectsVolume(80, (byte) 24);
         if (param0 != 34) {
           field_a = (String) null;
           return;
@@ -113,7 +113,7 @@ final class SecondaryNodeDeque implements Iterable {
             stackIn_6_0 = SpriteGeometry.field_A;
             return stackIn_6_0;
           }
-          var3 = eg.b((byte) -128);
+          var3 = eg.getSupportedLoginMethods((byte) -128);
           for (var4 = 0; var3.length > var4; var4++) {
             var5 = var3[var4];
             if (var5.a(var2, 125)) {

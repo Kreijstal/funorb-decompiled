@@ -11,7 +11,7 @@ final class sd {
 
     final void rememberLoginMethod(java.applet.Applet param0, byte param1) {
         try {
-          DropTargetWidgetContainer.a(0, this.field_f, 31536000L, param0, "jagex-last-login-method");
+          DropTargetWidgetContainer.writeBrowserCookie(0, this.field_f, 31536000L, param0, "jagex-last-login-method");
           if (param1 != -50) {
             sd.resetStaticState(88);
           }

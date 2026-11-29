@@ -28,7 +28,7 @@ final class PcmOutputWorker implements Runnable {
             }
             kk.sleepMillis(10L, true);
             Object var5 = (Object) null;
-            oh.postAwtWakeupEvent(this.field_d, 1, (Object) null);
+            GuestSessionSupport.postAwtWakeupEvent(this.field_d, 1, (Object) null);
           }
         } catch (Exception exception) {
           String var6 = (String) null;

@@ -97,7 +97,7 @@ final class SoundCache {
           if (param0) {
             field_g = (IndexedSprite[]) null;
           }
-          uc.b();
+          RasterProjectionViewport.syncViewportToRasterClip();
           b.field_m = 11;
           fc.field_b = new int[260];
           for (var1_int = 0; 256 > var1_int; var1_int++) {

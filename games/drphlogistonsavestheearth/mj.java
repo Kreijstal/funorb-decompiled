@@ -11,7 +11,7 @@ class mj extends DefaultTextWidgetRenderer {
         this(DualLinkNode.field_i, param0);
     }
 
-    final static String a(byte param0, byte[] param1) {
+    final static String decodeCp1252Bytes(byte param0, byte[] param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String stackIn_1_0 = null;
@@ -47,7 +47,7 @@ class mj extends DefaultTextWidgetRenderer {
         field_w = null;
         if (param0 != 2147483647) {
           byte[] var2 = (byte[]) null;
-          mj.a((byte) 69, (byte[]) null);
+          mj.decodeCp1252Bytes((byte) 69, (byte[]) null);
         }
     }
 
@@ -81,7 +81,7 @@ class mj extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static boolean b(byte param0) {
+    final static boolean isEmailValidationPending(byte param0) {
         if (param0 != 114) {
           return true;
         }

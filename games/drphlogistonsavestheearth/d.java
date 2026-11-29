@@ -29,7 +29,7 @@ final class d {
             var3 = (CharSequence) null;
             d.a(23, (CharSequence) null);
           }
-          stackIn_3_0 = pa.a(param1, false, 0);
+          stackIn_3_0 = pa.hasValidDisplayNameCharacters(param1, false, 0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

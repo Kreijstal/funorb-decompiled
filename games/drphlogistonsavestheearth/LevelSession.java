@@ -200,8 +200,8 @@ final class LevelSession {
             if ((decompiledFrameRemainder4) &&
               (decompiledFrameRemainder3)) {
               SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 430, 7091712, 131328);
-              var3 = vi.field_g.field_d;
-              vi.field_g.drawAlpha((int)((double)(-var9 * (var3 - 640)) / var7), 0, 128);
+              var3 = EmailValidationError.field_g.field_d;
+              EmailValidationError.field_g.drawAlpha((int)((double)(-var9 * (var3 - 640)) / var7), 0, 128);
               var3 = MusicPatchNode.field_w.field_d * 2;
               MusicPatchNode.field_w.drawWithIndexedSkipRuns((int)((double)((-640 + var3) * -var9) / var7), 0);
               MusicPatchNode.field_w.drawWithIndexedSkipRuns((int)(-((double)((-640 + var3) * var9) / var7) + (double)(var3 / 2)), 0);
@@ -376,7 +376,7 @@ final class LevelSession {
         if (this.requiresLoginForRunResults(31578)) {
           r.field_d = 5;
         }
-        if (!oh.a(0)) {
+        if (!GuestSessionSupport.isGuestSession(0)) {
           LevelActor.field_h = this.buildRunScoreSubmission((byte) -68);
         }
         var2 = 0;
@@ -1084,7 +1084,7 @@ final class LevelSession {
               break;
             }
             if (var3 != null &&
-              ne.a(le.field_c, (int)this.field_N, (int)this.field_D, var3.field_n, (int)var3.field_d, (int)var3.field_k)) {
+              SpritePixelCollision.overlapsOpaquePixels(le.field_c, (int)this.field_N, (int)this.field_D, var3.field_n, (int)var3.field_d, (int)var3.field_k)) {
               boolean decompiledFrameRemainder2 = true;
               boolean decompiledFrameRemainder1 = true;
               boolean decompiledFrameRemainder4 = true;
@@ -1183,7 +1183,7 @@ final class LevelSession {
           }
         }
         while (true) {
-          if (th.a(-114)) {
+          if (th.pollKeyboardEvent(-114)) {
             stackIn_66_0 = 150;
             stackIn_66_1 = ValidationStatusIcon.field_J;
             if (var4 == 0) {
@@ -1349,9 +1349,9 @@ final class LevelSession {
             return;
           }
           if (var3 != null &&
-            var3.canBeHitByProjectileRay(-117) && (ne.a(le.field_c, (int)this.field_N, (int)this.field_D, var3.getCurrentActorSprite((byte) 55), (int)var3.field_o, (int)var3.field_N) ||
+            var3.canBeHitByProjectileRay(-117) && (SpritePixelCollision.overlapsOpaquePixels(le.field_c, (int)this.field_N, (int)this.field_D, var3.getCurrentActorSprite((byte) 55), (int)var3.field_o, (int)var3.field_N) ||
             var3.field_D != null &&
-            ne.a(le.field_c, (int)this.field_N, (int)this.field_D, var3.field_D, var3.field_d, var3.field_p))) {
+            SpritePixelCollision.overlapsOpaquePixels(le.field_c, (int)this.field_N, (int)this.field_D, var3.field_D, var3.field_d, var3.field_p))) {
             if (var3.field_s) {
               stackIn_12_0 = 0;
             } else {
@@ -2525,7 +2525,7 @@ final class LevelSession {
               StartupPresentation.field_e = true;
               EmailFormatValidator.field_w = true;
               nb.field_d = true;
-              wb.a(34);
+              MembershipOfferSupport.a(34);
             }
             break;
           }
@@ -2535,7 +2535,7 @@ final class LevelSession {
           if (ValidationStatusIcon.field_J == 0) {
             LevelProjectile.field_D = Math.max(1 + sd.field_a.levelNumber, LevelProjectile.field_D);
             var4 = new nl(0, -1 + LevelProjectile.field_D, 0, 0, 0, 0);
-            if (oh.a(param0 - 1)) {
+            if (GuestSessionSupport.isGuestSession(param0 - 1)) {
               AlphaWidgetContainer.field_M.addLast(var4, param0 + 254);
               if (var3 != 0) {
                 rc.a(5, var4, -11659);
@@ -2803,7 +2803,7 @@ final class LevelSession {
                   if (var10Lifetime1 != null &&
                     cj.field_c[var10Lifetime1.field_Q] &&
                     !var10Lifetime1.field_s &&
-                    ne.a(var10Lifetime1.getCurrentActorSprite((byte) 55), (int)var10Lifetime1.field_o, (int)var10Lifetime1.field_N, var7.field_n, (int)var7.field_d, (int)var7.field_k)) {
+                    SpritePixelCollision.overlapsOpaquePixels(var10Lifetime1.getCurrentActorSprite((byte) 55), (int)var10Lifetime1.field_o, (int)var10Lifetime1.field_N, var7.field_n, (int)var7.field_d, (int)var7.field_k)) {
                     var11 = 0.0;
                     var11Lifetime1 = -var7.field_b - 1.0 + -1.0;
                     var13 = 0.0;
@@ -3339,7 +3339,7 @@ final class LevelSession {
           if (var4 == 0) {
             var3_int = stackIn_24_0;
             while (var3_int < 20) {
-              vi.field_h[var2][var3_int].advanceAndEmitTrailParticle((int)ResourceArchive.field_f[var2], 3, BitPacketBuffer.field_n[var2], -21, 1, (int)IterableNodeHashTable.field_f[var2]);
+              EmailValidationError.field_h[var2][var3_int].advanceAndEmitTrailParticle((int)ResourceArchive.field_f[var2], 3, BitPacketBuffer.field_n[var2], -21, 1, (int)IterableNodeHashTable.field_f[var2]);
               IterableNodeHashTable.field_f[var2] = IterableNodeHashTable.field_f[var2] + 0.3;
               ResourceArchive.field_f[var2] = ResourceArchive.field_f[var2] + 0.6;
               stackIn_8_0 = compareDoublesNaNResultNegative(ResourceArchive.field_f[var2], 305.0);
@@ -3611,9 +3611,9 @@ final class LevelSession {
                   var6 = var4;
                   var6 = var4;
                   if (var4 != null &&
-                    !var4.field_s && (ne.a(var12.field_g, (int)var12.field_i, (int)var12.field_m, var4.getCurrentActorSprite((byte) 55), (int)var4.field_o, (int)var4.field_N) ||
+                    !var4.field_s && (SpritePixelCollision.overlapsOpaquePixels(var12.field_g, (int)var12.field_i, (int)var12.field_m, var4.getCurrentActorSprite((byte) 55), (int)var4.field_o, (int)var4.field_N) ||
                     var4.field_D != null &&
-                    ne.a(var12.field_g, (int)var12.field_i, (int)var12.field_m, var4.field_D, var4.field_d, var4.field_p))) {
+                    SpritePixelCollision.overlapsOpaquePixels(var12.field_g, (int)var12.field_i, (int)var12.field_m, var4.field_D, var4.field_d, var4.field_p))) {
                     if (23 == var12.field_I) {
                       var6_int = 50;
                       if (!(var6_int <= var12.field_t)) {
@@ -3687,7 +3687,7 @@ final class LevelSession {
                 break scanLoop1;
               }
               if (stackIn_124_0 != null &&
-                ne.a(var13.field_g, (int)var13.field_i, (int)var13.field_m, le.field_c, (int)this.field_N, (int)this.field_D)) {
+                SpritePixelCollision.overlapsOpaquePixels(var13.field_g, (int)var13.field_i, (int)var13.field_m, le.field_c, (int)this.field_N, (int)this.field_D)) {
                 this.setPlayerShieldStrength(this.field_gb - var13.field_t, 0);
                 this.queueImpactEffect(GameMenuPage.field_h[var11.field_I], (int)var13.field_m, LevelProjectile.field_k[var11.field_I], (int)var13.field_i, 27396);
                 if (!uf.field_f[var11.field_I]) {
@@ -3719,7 +3719,7 @@ final class LevelSession {
                   if (!WeightedCacheEntry.field_v[var6Lifetime2.field_Q]) {
                     if ((!(!var6Lifetime2.a(false))) &&
                       (!(var6Lifetime2.field_s)) &&
-                      (!(!ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime2.getCurrentActorSprite((byte) 55), (int)var6Lifetime2.field_o, (int)var6Lifetime2.field_N)))) {
+                      (!(!SpritePixelCollision.overlapsOpaquePixels(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime2.getCurrentActorSprite((byte) 55), (int)var6Lifetime2.field_o, (int)var6Lifetime2.field_N)))) {
                       this.queueImpactEffect(GameMenuPage.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
                       if (var6Lifetime2.applyDamageAndCheckDestruction(var3.field_t, 10)) {
                         this.spawnActorDestructionEffects(120, var3, var6Lifetime2);
@@ -3735,7 +3735,7 @@ final class LevelSession {
                     decompiledFrameRemainder1 = false;
                   }
                   else {
-                    if (ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime2.getCurrentActorSprite((byte) 55), (int)var6Lifetime2.field_o, (int)var6Lifetime2.field_N)) {
+                    if (SpritePixelCollision.overlapsOpaquePixels(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime2.getCurrentActorSprite((byte) 55), (int)var6Lifetime2.field_o, (int)var6Lifetime2.field_N)) {
                       this.queueImpactEffect(GameMenuPage.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
                       this.field_v[var2] = null;
                     }
@@ -3763,7 +3763,7 @@ final class LevelSession {
                 if (!WeightedCacheEntry.field_v[var6Lifetime1.field_Q]) {
                   if ((!(!var6Lifetime1.a(false))) &&
                     (!(var6Lifetime1.field_s)) &&
-                    (!(!ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime1.getCurrentActorSprite((byte) 55), (int)var6Lifetime1.field_o, (int)var6Lifetime1.field_N)))) {
+                    (!(!SpritePixelCollision.overlapsOpaquePixels(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime1.getCurrentActorSprite((byte) 55), (int)var6Lifetime1.field_o, (int)var6Lifetime1.field_N)))) {
                     this.queueImpactEffect(GameMenuPage.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
                     if (var6Lifetime1.applyDamageAndCheckDestruction(var3.field_t, 10)) {
                       this.spawnActorDestructionEffects(120, var3, var6Lifetime1);
@@ -3779,7 +3779,7 @@ final class LevelSession {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  if (ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime1.getCurrentActorSprite((byte) 55), (int)var6Lifetime1.field_o, (int)var6Lifetime1.field_N)) {
+                  if (SpritePixelCollision.overlapsOpaquePixels(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime1.getCurrentActorSprite((byte) 55), (int)var6Lifetime1.field_o, (int)var6Lifetime1.field_N)) {
                     this.queueImpactEffect(GameMenuPage.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
                     this.field_v[var2] = null;
                   }
@@ -4087,7 +4087,7 @@ final class LevelSession {
           this.drawCloudSilhouetteAndLightning((byte) 45, -85);
         }
         boolean decompiledFrameRemainder0 = true;
-        if (oh.a(param0 ^ 31578) && (0 != ej.field_h ||
+        if (GuestSessionSupport.isGuestSession(param0 ^ 31578) && (0 != ej.field_h ||
           sd.field_a.field_H != 0 ||
           sd.field_a.levelNumber != 0)) {
           stackIn_9_0 = true;
@@ -4171,7 +4171,7 @@ final class LevelSession {
             }
             var3 = stackIn_12_0;
             while (var3 < 20) {
-              vi.field_h[var2][var3].drawParticleTrail(-1);
+              EmailValidationError.field_h[var2][var3].drawParticleTrail(-1);
               var3++;
             }
             var2++;
@@ -4269,7 +4269,7 @@ final class LevelSession {
             var3 = stackIn_16_0;
             while (true) {
               if (20 > var3) {
-                vi.field_h[var2][var3] = new ParticleTrail();
+                EmailValidationError.field_h[var2][var3] = new ParticleTrail();
                 var3++;
                 continue;
               }
