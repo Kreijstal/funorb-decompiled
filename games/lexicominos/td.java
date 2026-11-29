@@ -186,11 +186,11 @@ final class td {
               }
               incrementValue$1 = var6;
               var6++;
-              param4 = bf.field_a[incrementValue$1];
+              param4 = WeightedLruCache.field_a[incrementValue$1];
               dupTemp$2 = param3[param4];
               dupTemp$3 = param1[dupTemp$2];
               param1[dupTemp$2] = dupTemp$3 + 1;
-              bf.field_a[dupTemp$3] = param4;
+              WeightedLruCache.field_a[dupTemp$3] = param4;
             }
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

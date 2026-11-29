@@ -629,7 +629,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             stackIn_69_0 = var8;
             break;
           }
-          he.a(stackIn_69_0, param5, 109, var7_int, param4);
+          DualLinkHashTable.bucketVisibleMeshFacesByDepth(stackIn_69_0, param5, 109, var7_int, param4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

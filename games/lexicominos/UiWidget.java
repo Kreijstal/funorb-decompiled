@@ -436,7 +436,7 @@ class UiWidget extends IntrusiveNode {
         }
         var5 = PackedWordDictionary.getVisibleTooltip((byte) 123);
         if (var5 != null) {
-          DequeWidgetContainer.field_z.a(7829367, vf.field_r, var5, bf.field_g);
+          DequeWidgetContainer.field_z.drawTooltip(7829367, vf.field_r, var5, WeightedLruCache.field_g);
         }
     }
 

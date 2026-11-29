@@ -96,7 +96,7 @@ final class GzipDecompressor {
     final static void a(int param0) {
         SingleChildWidgetContainer.field_x = null;
         rg.field_c = null;
-        ci.field_b = null;
+        DualLinkDeque.field_b = null;
         BufferedRandomAccessFile.field_f = (byte[][]) null;
         bd.field_m = null;
         if (param0 == 12428) {

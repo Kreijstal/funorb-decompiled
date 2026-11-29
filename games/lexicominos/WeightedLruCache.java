@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bf {
+final class WeightedLruCache {
     private int field_d;
     private int field_e;
     static int[] field_a;
@@ -10,7 +10,7 @@ final class bf {
     private SecondaryNodeDeque field_c;
     static String field_f;
 
-    final static void b(byte param0) {
+    final static void snapshotPointerInput(byte param0) {
         int var2 = 0;
         Throwable decompiledCaughtException = null;
         Object var1 = null;
@@ -30,9 +30,9 @@ final class bf {
         }
     }
 
-    final void a(Object param0, int param1, long param2) {
+    final void putWithUnitWeight(Object param0, int param1, long param2) {
         try {
-          this.a(param2, (byte) 62, 1, param0);
+          this.putWeighted(param2, (byte) 62, 1, param0);
           if (param1 != -25253) {
             field_g = -94;
           }
@@ -41,7 +41,7 @@ final class bf {
         }
     }
 
-    final static IndexedSprite a(int[] param0, IndexedSprite param1, int param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(int[] param0, IndexedSprite param1, int param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         IndexedSprite stackIn_1_0 = null;
@@ -83,14 +83,14 @@ final class bf {
         }
     }
 
-    final Object a(long param0, int param1) {
+    final Object get(long param0, int param1) {
         rh var9 = null;
         Object var10 = null;
         gj var6 = null;
         gj var6Lifetime1;
         if (param1 != 0) {
           rh var7 = (rh) null;
-          this.a((rh) null, (byte) 68);
+          this.unlinkCacheEntryAndRestoreWeight((rh) null, (byte) 68);
           var9 = (rh) (this.field_b.get((byte) 42, param0));
           if (var9 == null) {
             return null;
@@ -140,7 +140,7 @@ final class bf {
         return null;
     }
 
-    private final void a(long param0, byte param1, int param2, Object param3) {
+    private final void putWeighted(long param0, byte param1, int param2, Object param3) {
         rh var6 = null;
         gj var6_ref = null;
         int var7 = Lexicominos.field_L ? 1 : 0;
@@ -148,17 +148,17 @@ final class bf {
           if (this.field_e < param2) {
             throw new IllegalStateException();
           }
-          this.b(param0, 111);
+          this.removeByKey(param0, 111);
           this.field_d = this.field_d - param2;
           while (this.field_d < 0) {
             var6 = (rh) (this.field_c.removeFirst((byte) 112));
-            this.a(var6, (byte) 9);
+            this.unlinkCacheEntryAndRestoreWeight(var6, (byte) 9);
           }
           var6_ref = new gj(param3, param2);
           this.field_b.put(var6_ref, 1, param0);
           this.field_c.addLast(var6_ref, (byte) 25);
           if (param1 != 62) {
-            bf.a((byte) 17);
+            WeightedLruCache.clearCacheSupportReferences((byte) 17);
           }
           ((rh) ((Object) var6_ref)).field_j = 0L;
         } catch (RuntimeException runtimeException) {
@@ -166,28 +166,28 @@ final class bf {
         }
     }
 
-    private final void b(long param0, int param1) {
+    private final void removeByKey(long param0, int param1) {
         rh var4 = (rh) (this.field_b.get((byte) 42, param0));
         if (param1 <= 46) {
           return;
         }
-        this.a(var4, (byte) 9);
+        this.unlinkCacheEntryAndRestoreWeight(var4, (byte) 9);
     }
 
-    private bf() throws Throwable {
+    private WeightedLruCache() throws Throwable {
         throw new Error();
     }
 
-    public static void a(byte param0) {
+    public static void clearCacheSupportReferences(byte param0) {
         field_a = null;
         field_f = null;
         if (param0 > -51) {
           IndexedSprite var2 = (IndexedSprite) null;
-          bf.a((int[]) null, (IndexedSprite) null, 69);
+          WeightedLruCache.copyIndexedSpriteWithPalette((int[]) null, (IndexedSprite) null, 69);
         }
     }
 
-    private final void a(rh param0, byte param1) {
+    private final void unlinkCacheEntryAndRestoreWeight(rh param0, byte param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;

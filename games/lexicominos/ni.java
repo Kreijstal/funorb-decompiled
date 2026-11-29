@@ -73,7 +73,7 @@ final class ni {
         RuntimeException var3_ref = null;
         try {
           param2 = ne.replaceCharacter('_', "", param2, (byte) -127);
-          var3 = ci.a(param2, (byte) -79);
+          var3 = DualLinkDeque.reverseString(param2, (byte) -79);
           if (param0 != 120) {
             var4 = (byte[]) null;
             ni.a((byte) -19, (byte[]) null);

@@ -3,13 +3,13 @@
  */
 abstract class ArchiveNetworkClient {
     static String field_c;
-    ci field_l;
+    DualLinkDeque field_l;
     static int field_i;
     static java.math.BigInteger field_m;
     static java.awt.Image field_g;
-    ci field_k;
-    ci field_d;
-    ci field_f;
+    DualLinkDeque field_k;
+    DualLinkDeque field_d;
+    DualLinkDeque field_f;
     PacketBuffer field_b;
     int field_e;
     long field_n;
@@ -21,10 +21,10 @@ abstract class ArchiveNetworkClient {
 
     final int getPriorityRequestCount(byte param0) {
         if (param0 == 67) {
-          return this.field_l.b(97) + this.field_k.b(109);
+          return this.field_l.size(97) + this.field_k.size(109);
         }
         this.field_p = -101;
-        return this.field_l.b(97) + this.field_k.b(109);
+        return this.field_l.size(97) + this.field_k.size(109);
     }
 
     abstract boolean pollNetwork(byte param0);
@@ -95,10 +95,10 @@ abstract class ArchiveNetworkClient {
 
     final int getPrefetchRequestCount(boolean param0) {
         if (param0) {
-          return this.field_d.b(97) + this.field_f.b(111);
+          return this.field_d.size(97) + this.field_f.size(111);
         }
         this.enqueueRequest(-12, 71, 119, (byte) 102, true);
-        return this.field_d.b(97) + this.field_f.b(111);
+        return this.field_d.size(97) + this.field_f.size(111);
     }
 
     final boolean isPriorityQueueFull(int param0) {
@@ -122,12 +122,12 @@ abstract class ArchiveNetworkClient {
           if (!(this.getPrefetchRequestCount(true) < 20)) {
             throw new RuntimeException();
           }
-          this.field_d.a(83, var8);
+          this.field_d.addLast(83, var8);
         } else {
           if (!(this.getPriorityRequestCount((byte) 67) < 20)) {
             throw new RuntimeException();
           }
-          this.field_l.a(param0 - 74, var8);
+          this.field_l.addLast(param0 - 74, var8);
         }
         return var8;
     }
@@ -142,10 +142,10 @@ abstract class ArchiveNetworkClient {
     }
 
     ArchiveNetworkClient() {
-        this.field_l = new ci();
-        this.field_k = new ci();
-        this.field_d = new ci();
-        this.field_f = new ci();
+        this.field_l = new DualLinkDeque();
+        this.field_k = new DualLinkDeque();
+        this.field_d = new DualLinkDeque();
+        this.field_f = new DualLinkDeque();
         this.field_b = new PacketBuffer(6);
         this.field_p = 0;
         this.field_a = (byte) 0;

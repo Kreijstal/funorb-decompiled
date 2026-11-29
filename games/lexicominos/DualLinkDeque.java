@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ci {
+final class DualLinkDeque {
     private DualLinkNode field_d;
     private DualLinkNode field_c;
     static IntrusiveDeque field_f;
@@ -15,11 +15,11 @@ final class ci {
         field_b = null;
         field_f = null;
         if (param0 != -127) {
-          ci.clearStaticReferences((byte) -96);
+          DualLinkDeque.clearStaticReferences((byte) -96);
         }
     }
 
-    final static String a(String param0, byte param1) {
+    final static String reverseString(String param0, byte param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -56,7 +56,7 @@ final class ci {
         }
     }
 
-    final DualLinkNode a(byte param0) {
+    final DualLinkNode removeFirst(byte param0) {
         DualLinkNode var2 = this.field_d.secondaryNext;
         if (this.field_d == var2) {
           return null;
@@ -68,7 +68,7 @@ final class ci {
         return (DualLinkNode) null;
     }
 
-    final void a(int param0, DualLinkNode param1) {
+    final void addLast(int param0, DualLinkNode param1) {
         try {
           int var3_int = 110 / ((0 - param0) / 61);
           if (param1.secondaryPrevious != null) {
@@ -83,7 +83,7 @@ final class ci {
         }
     }
 
-    final DualLinkNode a(boolean param0) {
+    final DualLinkNode beginForward(boolean param0) {
         if (!param0) {
           return (DualLinkNode) null;
         }
@@ -96,7 +96,7 @@ final class ci {
         return null;
     }
 
-    final int b(int param0) {
+    final int size(int param0) {
         int var4 = Lexicominos.field_L ? 1 : 0;
         int var2 = 0;
         DualLinkNode var3 = this.field_d.secondaryNext;
@@ -179,13 +179,13 @@ final class ci {
         return true;
     }
 
-    public ci() {
+    public DualLinkDeque() {
         this.field_d = new DualLinkNode();
         this.field_d.secondaryPrevious = this.field_d;
         this.field_d.secondaryNext = this.field_d;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode nextForward(int param0) {
         DualLinkNode var2 = null;
         DualLinkNode var2Lifetime1;
         if (param0 != -256) {

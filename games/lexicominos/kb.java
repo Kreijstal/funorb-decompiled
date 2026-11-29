@@ -92,7 +92,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "create_ineligible");
                 if (var2 != null) {
-                  he.field_b = ni.a((byte) -55, var2);
+                  DualLinkHashTable.field_b = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "usernameprompt");
                 if (null != var2) {
@@ -1017,7 +1017,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "cancel");
                 if (null != var2) {
-                  he.field_a = ni.a((byte) -55, var2);
+                  DualLinkHashTable.field_a = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "pleaselogintoplay");
                 if (var2 != null) {
@@ -1539,7 +1539,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "create_password_tooltip");
                 if (null != var2) {
-                  bf.field_f = ni.a((byte) -55, var2);
+                  WeightedLruCache.field_f = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_password_hint");
                 if (var2 != null) {
@@ -2105,7 +2105,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "cont");
                 if (null != var2) {
-                  n.field_h = ni.a((byte) -55, var2);
+                  WidgetStateStyle.field_h = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "continue_spectating");
                 if (null != var2) {
@@ -2285,7 +2285,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "orbcoins");
                 if (null != var2) {
-                  he.field_i = ni.a((byte) -55, var2);
+                  DualLinkHashTable.field_i = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "orbpoints_colon");
                 if (var2 != null) {
@@ -2657,7 +2657,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "fs_accept_beforeaccept");
                 if (null != var2) {
-                  n.field_c = ni.a((byte) -55, var2);
+                  WidgetStateStyle.field_c = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "fs_button_accept");
                 if (var2 != null) {
@@ -2781,11 +2781,11 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "rating_mode_name,0");
                 if (null != var2) {
-                  he.field_f[0] = ni.a((byte) -55, var2);
+                  DualLinkHashTable.field_f[0] = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "rating_mode_name,1");
                 if (var2 != null) {
-                  he.field_f[1] = ni.a((byte) -55, var2);
+                  DualLinkHashTable.field_f[1] = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "rating_mode_long_name,0");
                 if (null != var2) {
@@ -2829,7 +2829,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "pleasewait_dotdotdot");
                 if (null != var2) {
-                  ta.field_b = ni.a((byte) -55, var2);
+                  IntrusiveDequeCursor.field_b = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "serviceunavailable");
                 if (var2 != null) {

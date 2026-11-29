@@ -96,9 +96,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (10 > PacketBuffer.field_i) {
           } else {
             if (!og.a(23440)) {
-              ta.d(-108);
+              IntrusiveDequeCursor.advanceStartupLogoTick(-108);
             } else {
-              if (ta.field_g == 0) {
+              if (IntrusiveDequeCursor.field_g == 0) {
                 discarded$3 = this.processAccountUiActions(false, 0, false);
               } else {
                 hb.a(gd.field_l, true);
@@ -152,9 +152,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           MouseInputHandler.field_a.updateViewport(-1);
         }
         AccountCreationResultPanel.j(param1 ^ 6);
-        bf.b((byte) -21);
+        WeightedLruCache.snapshotPointerInput((byte) -21);
         if (!StatefulSpriteWidgetStyle.shouldContinueClientStartup(param1 ^ 24920) &&
-          ta.field_g != 11) {
+          IntrusiveDequeCursor.field_g != 11) {
           MusicPatchPcmStream.a((byte) 22);
         }
         if (null != NanoFrameTimer.field_c) {
@@ -181,7 +181,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           nc.field_r = BoundedRandomAccessFile.a((byte) 105);
           if (var3Lifetime1 != 0 &&
             0 == nc.field_r &&
-            ta.field_g == 11 &&
+            IntrusiveDequeCursor.field_g == 11 &&
             !d.a((byte) 117)) {
             ArchiveNetworkClient.b((byte) 50);
           }
@@ -211,7 +211,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               }
             }
           } else {
-            if (ta.field_g >= 10) {
+            if (IntrusiveDequeCursor.field_g >= 10) {
               AlphaWidgetContainer.a((byte) 103);
               if (nc.field_r == 3) {
                 sc.a(256, (byte) -98, GuestPlayConfirmationForm.field_H);
@@ -247,7 +247,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (nc.field_r == 0 &&
           !d.a((byte) 112)) {
-          fh.field_i = false;
+          WidgetThemeAndTooltipStyle.field_i = false;
         }
         if (~PacketBuffer.field_i == param1 &&
           gd.d((byte) -53)) {
@@ -379,7 +379,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             bd.a(6, -4584);
           }
           if (ij.field_o[6]) {
-            n.b(7, param0 - 7);
+            WidgetStateStyle.resendQueuedLookupRequests(7, param0 - 7);
           }
           if (ij.field_o[8]) {
             ArchiveSourceManager.a((byte) 92);
@@ -486,7 +486,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           mc.field_i = rf.correctedCurrentTimeMillis(0) + 15000L;
           return var2;
         }
-        if (ta.field_g != 11) {
+        if (IntrusiveDequeCursor.field_g != 11) {
           return var2;
         }
         if (nc.field_r != 0) {
@@ -578,7 +578,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 } else {
                   d.field_a = MusicPatchEnvelope.field_f;
                   ArchiveNetworkClient.b((byte) 50);
-                  ta.field_g = 10;
+                  IntrusiveDequeCursor.field_g = 10;
                   qg.field_d = false;
                 }
               }
@@ -590,7 +590,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (MidiPcmStream.field_F) {
               lj.a(RichTextLayout.c(-14047), (byte) 125);
             } else {
-              ta.field_g = 10;
+              IntrusiveDequeCursor.field_g = 10;
               qg.field_d = true;
             }
           }
@@ -599,7 +599,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (var4 == 6 &&
             AccountCreationResultPanel.field_tb) {
-            ta.field_g = 10;
+            IntrusiveDequeCursor.field_g = 10;
           }
           if (7 == var4) {
             sk.openServerListPage(RichTextLayout.c(-14047), 12);
@@ -645,7 +645,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (15 == var4) {
-            ta.field_g = 10;
+            IntrusiveDequeCursor.field_g = 10;
           }
           if (var4 == 16) {
             return 1;

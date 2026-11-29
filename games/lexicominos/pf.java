@@ -6,7 +6,7 @@ final class pf extends fk {
     static String field_l;
     static boolean field_m;
     static int field_o;
-    static he field_n;
+    static DualLinkHashTable field_n;
 
     public static void clearDeclaredStaticReferences(boolean param0) {
         if (param0) {

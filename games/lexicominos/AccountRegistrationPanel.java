@@ -99,7 +99,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_E.field_q = ValidatedTextField.field_Q;
         this.field_G.field_q = field_L;
         this.field_K.field_q = mk.field_l;
-        this.field_O.field_q = bf.field_f;
+        this.field_O.field_q = WeightedLruCache.field_f;
         this.field_D.field_q = DisplayNameSelectionPanel.field_C;
         this.field_M.field_q = ProxyAuthenticationRequiredException.field_b;
         this.field_J.field_q = ArchiveNetworkClient.field_c;

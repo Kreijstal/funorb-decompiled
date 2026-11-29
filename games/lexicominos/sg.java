@@ -296,12 +296,12 @@ final class sg {
           }
           KeyboardInputHandler.field_a.drawCentred(UiWidget.field_s + var10Lifetime1, 169, var8, 0, -1);
           var8 = var8 + var7;
-          var11 = KeyboardInputHandler.field_a.stringWidth(he.field_i);
+          var11 = KeyboardInputHandler.field_a.stringWidth(DualLinkHashTable.field_i);
           if (var6 == 0) {
             var12 = hi.field_c[this.field_e];
             var13 = (var12 - 1) * 10 + (var11 + (ob.field_e.field_p >> 2));
             var14 = -var13 + 338 >> 1;
-            KeyboardInputHandler.field_a.drawString(he.field_i, var14, var8, 0, -1);
+            KeyboardInputHandler.field_a.drawString(DualLinkHashTable.field_i, var14, var8, 0, -1);
             var14 = var14 + var11;
             while (0 < var12) {
               ob.field_e.drawQuarterSizeAveraged(var14, -KeyboardInputHandler.field_a.field_E + var8);
@@ -311,7 +311,7 @@ final class sg {
           } else {
             var12 = var11 - (-(ob.field_e.field_p >> 2) - KeyboardInputHandler.field_a.stringWidth(id.field_t));
             var13 = 338 - var12 >> 1;
-            KeyboardInputHandler.field_a.drawString(he.field_i, var13, var8, 0, -1);
+            KeyboardInputHandler.field_a.drawString(DualLinkHashTable.field_i, var13, var8, 0, -1);
             var13 = var13 + var11;
             ob.field_e.drawQuarterSizeAveraged(var13, var8 - KeyboardInputHandler.field_a.field_E);
             KeyboardInputHandler.field_a.drawString(id.field_t, var13 + (ob.field_e.field_p >> 2), var8, 0, -1);
@@ -998,7 +998,7 @@ final class sg {
             stackIn_14_0 = null;
             return (hc) (stackIn_14_0);
           }
-          var3 = (hc) (pf.field_n.a((long)var2.hashCode(), true));
+          var3 = (hc) (pf.field_n.get((long)var2.hashCode(), true));
           while (true) {
             if (var3 == null) {
               return null;
@@ -1006,7 +1006,7 @@ final class sg {
             var7 = (CharSequence) ((Object) var3.field_R);
             var4 = ProxyAuthenticationRequiredException.a(var7, (byte) -48);
             if (!var4.equals(var2)) {
-              var3 = (hc) (pf.field_n.b(-109));
+              var3 = (hc) (pf.field_n.nextMatchingKey(-109));
               continue;
             }
             break;
@@ -1454,7 +1454,7 @@ final class sg {
                   var2 = EmailFormatValidator.field_l;
                 }
               } else {
-                var2 = ta.field_b;
+                var2 = IntrusiveDequeCursor.field_b;
               }
             } else {
               var2 = PcmOutputWorker.field_a;

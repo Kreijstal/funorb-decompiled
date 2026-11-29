@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DiskCacheWorker implements Runnable {
-    private ci field_a;
+    private DualLinkDeque field_a;
     private boolean field_d;
     int field_c;
     private Thread field_b;
@@ -30,7 +30,7 @@ final class DiskCacheWorker implements Runnable {
 
     private final void enqueue(int param0, DiskArchiveRequest param1) {
         synchronized (this.field_a) {
-          this.field_a.a(91, param1);
+          this.field_a.addLast(91, param1);
           this.field_c = this.field_c + 1;
           if (param0 <= 58) {
             SectorCacheStore var5 = (SectorCacheStore) null;
@@ -86,7 +86,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_d) {
             var2 = this.field_a;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_a.a((byte) 100));
+              var7 = (DiskArchiveRequest) (this.field_a.removeFirst((byte) 100));
               if (var7 != null) {
                 this.field_c = this.field_c - 1;
                 decompiledRegionSelector0 = 1;
@@ -208,7 +208,7 @@ final class DiskCacheWorker implements Runnable {
               var9 = (SectorCacheStore) null;
               this.requestRead(30, (SectorCacheStore) null, 85);
             }
-            var6 = (DiskArchiveRequest) (this.field_a.a(true));
+            var6 = (DiskArchiveRequest) (this.field_a.beginForward(true));
             while (var6 != null) {
               if (~(long)param2 == ~var6.field_j &&
                 var6.field_z == param0 &&
@@ -218,7 +218,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_10_0 = var4;
                 return stackIn_10_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_a.a(-256));
+              var6 = (DiskArchiveRequest) (this.field_a.nextForward(-256));
             }
           }
           var4.field_w = param0.read(param2, -65536);
@@ -251,7 +251,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_a = new ci();
+        this.field_a = new DualLinkDeque();
         this.field_d = false;
         this.field_c = 0;
         try {

@@ -58,22 +58,22 @@ final class AccountServiceResult {
           MouseWheelInput.field_c = c.field_o;
           if (param1 == 255) {
             stackIn_7_0 = !(cg.field_l >= 13);
-            n.field_k = mc.createAccountSuccessResult(stackIn_7_0, 102);
+            WidgetStateStyle.field_k = mc.createAccountSuccessResult(stackIn_7_0, 102);
             var7 = (String[]) null;
             BitPacketBuffer.updateOptionLists((byte) 83, (String[]) null);
             return;
           }
           if (100 > param1) {
-            n.field_k = wi.createAccountErrorResult(param1, (byte) -108, param2);
+            WidgetStateStyle.field_k = wi.createAccountErrorResult(param1, (byte) -108, param2);
             return;
           }
           if (param1 > 105) {
-            n.field_k = wi.createAccountErrorResult(param1, (byte) -108, param2);
+            WidgetStateStyle.field_k = wi.createAccountErrorResult(param1, (byte) -108, param2);
             return;
           }
           var8 = param3;
           BitPacketBuffer.updateOptionLists((byte) 85, var8);
-          n.field_k = oe.createAccountSuggestionsResult(-118, param3);
+          WidgetStateStyle.field_k = oe.createAccountSuggestionsResult(-118, param3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -107,7 +107,7 @@ final class AccountServiceResult {
           var1_int = qg.field_b[param0];
           for (var2 = 1; qg.field_b.length > var2; var2++) {
             var3 = qg.field_b[var2];
-            ArrayBlockSupport.copyIntRange(bf.field_a, var2 << 4, bf.field_a, var1_int, var3);
+            ArrayBlockSupport.copyIntRange(WeightedLruCache.field_a, var2 << 4, WeightedLruCache.field_a, var1_int, var3);
             var1_int = var1_int + var3;
           }
           return;

@@ -50,7 +50,7 @@ final class ga {
         try {
           if (PacketBuffer.field_i >= 10) {
             if (og.a(23440)) {
-              if (ta.field_g != 0) {
+              if (IntrusiveDequeCursor.field_g != 0) {
                 uj.a(param0 - 126, param2);
               } else {
                 tg.a(param1, false, param0 + 49);
@@ -122,7 +122,7 @@ final class ga {
         try {
           if (PacketBuffer.field_i >= 10) {
             if (og.a(23440)) {
-              if (ta.field_g != 0) {
+              if (IntrusiveDequeCursor.field_g != 0) {
                 uj.a(param0 - 126, param2);
               } else {
                 tg.a(param1, false, param0 + 49);

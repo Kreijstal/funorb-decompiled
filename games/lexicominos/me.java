@@ -114,7 +114,7 @@ final class me extends DualLinkNode {
             for (var7 = 0; var7 < var6; var7++) {
               var10[var7] = ((PacketBuffer) ((Object) var5)).readInt((byte) 19);
             }
-            var15 = (vi) (ci.field_f.beginForward(true));
+            var15 = (vi) (DualLinkDeque.field_f.beginForward(true));
             if (var15 == null) {
               ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-49);
               return;
@@ -126,7 +126,7 @@ final class me extends DualLinkNode {
           } else {
             if (var2 != 1) {
               if (var2 == 2) {
-                var13 = (vi) (ci.field_f.beginForward(true));
+                var13 = (vi) (DualLinkDeque.field_f.beginForward(true));
                 if (var13 == null) {
                   ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-68);
                   return;

@@ -48,7 +48,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         int var6 = 0;
         try {
           this.field_F = param0;
-          this.field_E = new InteractiveWidget(n.field_h, (WidgetEventListener) null);
+          this.field_E = new InteractiveWidget(WidgetStateStyle.field_h, (WidgetEventListener) null);
           this.field_E.field_i = (WidgetRenderer) ((Object) new v());
           var7 = MouseInputHandler.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(true), this.getAgreementLinkClosingTag(-6724)}, AccountNameAvailabilityValidator.field_p, false);
           var3 = 20;

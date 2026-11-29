@@ -22,7 +22,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (qg.field_a == param1) {
               this.field_v = this.field_v + 10;
               var3 = AccountRegistrationPanel.field_B;
-              if (n.c(-2147483648)) {
+              if (WidgetStateStyle.isAdaptiveCanvasResizeAvailable(-2147483648)) {
                 var3 = BufferedSocket.field_e;
                 this.field_v = this.field_v + 20;
               }

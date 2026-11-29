@@ -241,10 +241,10 @@ final class rf {
           rf.correctedCurrentTimeMillis(3);
         }
         long var1 = System.currentTimeMillis();
-        if (!(var1 >= fh.field_g)) {
-          BitPacketBuffer.field_k = BitPacketBuffer.field_k + (fh.field_g - var1);
+        if (!(var1 >= WidgetThemeAndTooltipStyle.field_g)) {
+          BitPacketBuffer.field_k = BitPacketBuffer.field_k + (WidgetThemeAndTooltipStyle.field_g - var1);
         }
-        fh.field_g = var1;
+        WidgetThemeAndTooltipStyle.field_g = var1;
         return BitPacketBuffer.field_k + var1;
     }
 

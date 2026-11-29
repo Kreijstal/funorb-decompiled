@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fh {
+final class WidgetThemeAndTooltipStyle {
     static boolean field_i;
     BitmapFont field_p;
     static long field_g;
@@ -20,7 +20,7 @@ final class fh {
     int field_k;
     WidgetRenderer field_m;
 
-    final void a(BitmapFont param0, int param1) {
+    final void initializeDefaultWidgetTheme(BitmapFont param0, int param1) {
         DefaultTextWidgetRenderer var18 = null;
         StatefulSpriteWidgetStyle var4 = null;
         RgbSprite[] var5 = null;
@@ -60,9 +60,9 @@ final class fh {
           this.field_d = 3;
           this.field_e = 3;
           this.field_k = 3;
-          var4.createStateStyle(false, 0).a(15658734, (byte) -81).a((byte) -114, gj.a(10066329, 8947848, false, 7829367));
-          var4.createStateStyle(false, 1).a((byte) -123, gj.a(10066329, 11184810, false, 13421772));
-          var4.createStateStyle(false, 3).a((byte) -126, gj.a(7829367, 8947848, false, 10066329)).a(1, -94).b((byte) 68, 1);
+          var4.createStateStyle(false, 0).setTextColor(15658734, (byte) -81).setFrameSprites((byte) -114, gj.a(10066329, 8947848, false, 7829367));
+          var4.createStateStyle(false, 1).setFrameSprites((byte) -123, gj.a(10066329, 11184810, false, 13421772));
+          var4.createStateStyle(false, 3).setFrameSprites((byte) -126, gj.a(7829367, 8947848, false, 10066329)).setHorizontalContentOffset(1, -94).setVerticalContentOffset((byte) 68, 1);
           var5 = new RgbSprite[9];
           var17 = new ArgbSprite(32, 32);
           var19 = var17;
@@ -70,22 +70,22 @@ final class fh {
             var17.field_y[var7_int] = 1077952576;
           }
           var5[4] = (RgbSprite) ((Object) var19);
-          var4.createStateStyle(false, 4).a(true, 124).a((byte) -105, var5);
-          var4.createStateStyle(false, 5).a((byte) -105, c.a(0, 65793, 0, 0, 84)).a(true, 116).a(-1, (byte) -116);
+          var4.createStateStyle(false, 4).setFlushPreviousLayer(true, 124).setFrameSprites((byte) -105, var5);
+          var4.createStateStyle(false, 5).setFrameSprites((byte) -105, c.a(0, 65793, 0, 0, 84)).setFlushPreviousLayer(true, 116).setTextColor(-1, (byte) -116);
           this.field_f = (WidgetRenderer) ((Object) var4);
           var6 = new StatefulSpriteWidgetStyle(var4, true);
           var6.field_p = 0;
           var7 = new StatefulSpriteWidgetStyle(var4, true);
           var7.field_p = 0;
           var7.setFrameSpritesForAllStates(ConfirmedEmailAvailabilityValidator.a(8947848, 4), (byte) -112);
-          var7.createStateStyle(false, 1).a((byte) -119, ConfirmedEmailAvailabilityValidator.a(11184810, 4)).a(2236962, (byte) -86);
+          var7.createStateStyle(false, 1).setFrameSprites((byte) -119, ConfirmedEmailAvailabilityValidator.a(11184810, 4)).setTextColor(2236962, (byte) -86);
           this.field_b = (WidgetRenderer) ((Object) new fb(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new ib(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new og(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulSpriteWidgetStyle();
           var18.copyStyleTo(var8, false);
-          var8.createStateStyle(false, 0).a((byte) -114, gj.a(7829367, 15658734, false, 10066329)).a(1118481, (byte) -127).a((byte) 101, -1);
-          var8.createStateStyle(false, 4).a(true, 115).a((byte) -115, var5);
+          var8.createStateStyle(false, 0).setFrameSprites((byte) -114, gj.a(7829367, 15658734, false, 10066329)).setTextColor(1118481, (byte) -127).setTextShadowColor((byte) 101, -1);
+          var8.createStateStyle(false, 4).setFlushPreviousLayer(true, 115).setFrameSprites((byte) -115, var5);
           this.field_a = (WidgetRenderer) ((Object) var8);
           int var11 = 103 % ((param1 - 10) / 32);
           var9 = new RgbSprite[9];
@@ -117,14 +117,14 @@ final class fh {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void drawTranslucentWidgetRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         SoftwareRasterizer.fillRectangleAlpha(param4, param2, param1, param3, param6, param0);
         if (param5 != 5092) {
-          this.a(73, -8, 37, -27, 112, 75, -68);
+          this.drawTranslucentWidgetRectangle(73, -8, 37, -27, 112, 75, -68);
         }
     }
 
-    private final void a(byte param0, int param1, int param2, String param3) {
+    private final void drawWrappedTooltip(byte param0, int param1, int param2, String param3) {
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
@@ -206,15 +206,15 @@ final class fh {
         }
     }
 
-    final void a(byte param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawWidgetLine(byte param0, int param1, int param2, int param3, int param4, int param5) {
         if (param0 != 10) {
           String var8 = (String) null;
-          this.a(-18, 5, -60, (String) null);
+          this.drawSingleLineTooltip(-18, 5, -60, (String) null);
         }
         SoftwareRasterizer.drawLine(param4, param5, param3, param1, param2);
     }
 
-    private final void a(int param0, int param1, int param2, String param3) {
+    private final void drawSingleLineTooltip(int param0, int param1, int param2, String param3) {
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;
@@ -241,7 +241,7 @@ final class fh {
           this.field_p.drawString(param3, var7 + 3, this.field_p.field_t + var8 + 3, this.field_o, -1);
           if (param0 > -8) {
             var9 = (String) null;
-            this.a((byte) -8, 96, -90, (String) null);
+            this.drawWrappedTooltip((byte) -8, 96, -90, (String) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -258,7 +258,7 @@ final class fh {
         }
     }
 
-    final void a(int param0, int param1, String param2, int param3) {
+    final void drawTooltip(int param0, int param1, String param2, int param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -269,9 +269,9 @@ final class fh {
             this.field_b = (WidgetRenderer) null;
           }
           if (this.field_q) {
-            this.a((byte) -37, param3, param1, param2);
+            this.drawWrappedTooltip((byte) -37, param3, param1, param2);
           } else {
-            this.a(-41, param1, param3, param2);
+            this.drawSingleLineTooltip(-41, param1, param3, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -288,7 +288,7 @@ final class fh {
         }
     }
 
-    public fh() {
+    public WidgetThemeAndTooltipStyle() {
         this.field_q = true;
     }
 

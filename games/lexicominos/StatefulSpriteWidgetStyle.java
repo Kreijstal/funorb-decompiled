@@ -2,10 +2,10 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class StatefulSpriteWidgetStyle extends DefaultTextWidgetRenderer {
-    private n[] field_v;
+    private WidgetStateStyle[] field_v;
     static int field_u;
     static boolean field_w;
-    private n field_t;
+    private WidgetStateStyle field_t;
 
     public final void paintWidget(int param0, int param1, boolean param2, UiWidget param3, int param4) {
         UiWidget stackIn_3_0 = null;
@@ -14,13 +14,13 @@ final class StatefulSpriteWidgetStyle extends DefaultTextWidgetRenderer {
         String stackIn_34_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
-        n var7 = null;
-        n var9 = null;
+        WidgetStateStyle var7 = null;
+        WidgetStateStyle var9 = null;
         InteractiveWidget var10 = null;
-        n var11 = null;
-        n var12 = null;
-        n var13 = null;
-        n var14 = null;
+        WidgetStateStyle var11 = null;
+        WidgetStateStyle var12 = null;
+        WidgetStateStyle var13 = null;
+        WidgetStateStyle var14 = null;
         try {
           if (!(param3 instanceof InteractiveWidget)) {
             stackIn_3_0 = null;
@@ -33,24 +33,24 @@ final class StatefulSpriteWidgetStyle extends DefaultTextWidgetRenderer {
             param2 = param2 & var10.field_D;
           }
           var7 = this.field_v[0];
-          this.field_t.a(param4 + 3389);
-          var7.a(param1, this.field_t, (byte) 76, param0, this, param3);
+          this.field_t.resetStyle(param4 + 3389);
+          var7.applyWidgetStyleLayer(param1, this.field_t, (byte) 76, param0, this, param3);
           if (var10 != null) {
             if (var10.field_C) {
               var11 = this.field_v[1];
               if (var11 != null) {
-                var11.a(param1, this.field_t, (byte) 76, param0, this, param3);
+                var11.applyWidgetStyleLayer(param1, this.field_t, (byte) 76, param0, this, param3);
               }
             }
             if (var10.field_m) {
               var12 = this.field_v[3];
               if (0 != var10.field_h &&
                 var12 != null) {
-                var12.a(param1, this.field_t, (byte) 76, param0, this, param3);
+                var12.applyWidgetStyleLayer(param1, this.field_t, (byte) 76, param0, this, param3);
               } else {
                 var9 = this.field_v[2];
                 if (var9 != null) {
-                  var9.a(param1, this.field_t, (byte) 76, param0, this, param3);
+                  var9.applyWidgetStyleLayer(param1, this.field_t, (byte) 76, param0, this, param3);
                 }
               }
             }
@@ -58,19 +58,19 @@ final class StatefulSpriteWidgetStyle extends DefaultTextWidgetRenderer {
           if (param3.isFocused(18337)) {
             var13 = this.field_v[5];
             if (var13 != null) {
-              var13.a(param1, this.field_t, (byte) 76, param0, this, param3);
+              var13.applyWidgetStyleLayer(param1, this.field_t, (byte) 76, param0, this, param3);
             }
           }
           if (!param2) {
             var14 = this.field_v[4];
             if (var14 != null) {
-              var14.a(param1, this.field_t, (byte) 76, param0, this, param3);
+              var14.applyWidgetStyleLayer(param1, this.field_t, (byte) 76, param0, this, param3);
             }
           }
           if (param4 != -3284) {
-            this.field_v = (n[]) null;
+            this.field_v = (WidgetStateStyle[]) null;
           }
-          this.field_t.a(this, param3, param1, param4 ^ 3254, param0);
+          this.field_t.drawWidgetStyleLayer(this, param3, param1, param4 ^ 3254, param0);
           pd.a(param4 - 19665);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -88,26 +88,26 @@ final class StatefulSpriteWidgetStyle extends DefaultTextWidgetRenderer {
     }
 
     public StatefulSpriteWidgetStyle() {
-        this.field_v = new n[6];
-        this.field_t = new n();
-        n dupTemp$0 = new n();
+        this.field_v = new WidgetStateStyle[6];
+        this.field_t = new WidgetStateStyle();
+        WidgetStateStyle dupTemp$0 = new WidgetStateStyle();
         this.field_v[0] = dupTemp$0;
-        n var1 = dupTemp$0;
-        var1.a(109);
+        WidgetStateStyle var1 = dupTemp$0;
+        var1.resetStyle(109);
     }
 
     private final void copyStateStylesTo(boolean param0, StatefulSpriteWidgetStyle param1, int param2) {
         int var4_int = 0;
-        n dupTemp$0 = null;
-        n stackIn_8_0 = null;
-        n stackIn_9_1 = null;
+        WidgetStateStyle dupTemp$0 = null;
+        WidgetStateStyle stackIn_8_0 = null;
+        WidgetStateStyle stackIn_9_1 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
-        n var5 = null;
-        n var6 = null;
+        WidgetStateStyle var5 = null;
+        WidgetStateStyle var6 = null;
         int var7 = 0;
         var7 = Lexicominos.field_L ? 1 : 0;
         try {
@@ -121,11 +121,11 @@ final class StatefulSpriteWidgetStyle extends DefaultTextWidgetRenderer {
                 if (var6 != null) {
                   stackIn_9_1 = var6;
                 } else {
-                  dupTemp$0 = new n();
+                  dupTemp$0 = new WidgetStateStyle();
                   param1.field_v[var4_int] = dupTemp$0;
                   stackIn_9_1 = dupTemp$0;
                 }
-                ((n) (Object) stackIn_8_0).a(stackIn_9_1, param2 ^ -25688);
+                ((WidgetStateStyle) (Object) stackIn_8_0).copyStyleTo(stackIn_9_1, param2 ^ -25688);
               } else {
                 param1.field_v[var4_int] = null;
               }
@@ -153,10 +153,10 @@ final class StatefulSpriteWidgetStyle extends DefaultTextWidgetRenderer {
 
     final void setFrameSpritesForAllStates(RgbSprite[] param0, byte param1) {
         int var4 = 0;
-        n[] var3 = null;
-        n var5 = null;
+        WidgetStateStyle[] var3 = null;
+        WidgetStateStyle var5 = null;
         int var6 = 0;
-        n[] var7 = null;
+        WidgetStateStyle[] var7 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -218,13 +218,13 @@ final class StatefulSpriteWidgetStyle extends DefaultTextWidgetRenderer {
     }
 
     final void setBackgroundSpriteForAllStates(int param0, RgbSprite param1) {
-        n[] var7 = null;
+        WidgetStateStyle[] var7 = null;
         int var4 = 0;
-        n var5 = null;
+        WidgetStateStyle var5 = null;
         int var6 = Lexicominos.field_L ? 1 : 0;
         try {
           var7 = this.field_v;
-          n[] var3 = var7;
+          WidgetStateStyle[] var3 = var7;
           for (var4 = 0; var4 < var7.length; var4++) {
             var5 = var7[var4];
             if (var5 != null) {
@@ -237,11 +237,11 @@ final class StatefulSpriteWidgetStyle extends DefaultTextWidgetRenderer {
         }
     }
 
-    final n createStateStyle(boolean param0, int param1) {
+    final WidgetStateStyle createStateStyle(boolean param0, int param1) {
         if (param0) {
-          return (n) null;
+          return (WidgetStateStyle) null;
         }
-        n dupTemp$0 = new n();
+        WidgetStateStyle dupTemp$0 = new WidgetStateStyle();
         this.field_v[param1] = dupTemp$0;
         return dupTemp$0;
     }
@@ -251,10 +251,10 @@ final class StatefulSpriteWidgetStyle extends DefaultTextWidgetRenderer {
         try {
           var4_int = param2;
           if (this.field_v[var4_int] == null) {
-            this.field_v[var4_int] = new n();
+            this.field_v[var4_int] = new WidgetStateStyle();
           }
           if (param1) {
-            this.field_v = (n[]) null;
+            this.field_v = (WidgetStateStyle[]) null;
           }
           this.field_v[param2].field_f = param0;
         } catch (RuntimeException runtimeException) {

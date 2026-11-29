@@ -25,7 +25,7 @@ final class pl {
         AccountCreationResultPanel.field_tb = true;
         if (param0 <= -73) {
           IndexedSpriteState.a((byte) 110, false);
-          ta.field_g = 0;
+          IntrusiveDequeCursor.field_g = 0;
           return;
         }
     }

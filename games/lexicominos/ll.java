@@ -3,7 +3,7 @@
  */
 final class ll {
     private ResourceArchive field_d;
-    private bf field_g;
+    private WeightedLruCache field_g;
     static tf field_a;
     static int field_f;
     private ResourceArchive field_b;
@@ -14,7 +14,7 @@ final class ll {
         me var3;
         byte[] var4;
         me var5;
-        var3 = (me) (this.field_g.a((long)param1, 0));
+        var3 = (me) (this.field_g.get((long)param1, 0));
         if (var3 != null) {
           return var3;
         }
@@ -33,7 +33,7 @@ final class ll {
         if (param1 >= 32768) {
           var5.d((byte) -80);
         }
-        this.field_g.a(var5, -25253, (long)param1);
+        this.field_g.putWithUnitWeight(var5, -25253, (long)param1);
         return var5;
     }
 

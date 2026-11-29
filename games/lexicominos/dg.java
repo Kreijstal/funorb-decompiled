@@ -41,7 +41,7 @@ final class dg {
         }
         dupTemp$2 = rf.correctedCurrentTimeMillis(0);
         p.field_c = dupTemp$2;
-        ta.field_e = dupTemp$2;
+        IntrusiveDequeCursor.field_e = dupTemp$2;
         if (ModalDialog.field_H.status != 1) {
         }
         AgeValidator.field_m = rh.field_r;
@@ -80,7 +80,7 @@ final class dg {
         if (param0 != -2) {
           return false;
         }
-        stackIn_8_0 = (he.field_h == this) || (this == CachedArchiveSource.field_q) || (gg.field_b == this);
+        stackIn_8_0 = (DualLinkHashTable.field_h == this) || (this == CachedArchiveSource.field_q) || (gg.field_b == this);
         return stackIn_8_0;
     }
 

@@ -31,7 +31,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (!param1.equals(this.checkedName)) {
-            var3 = ta.pollAccountNameCheck(250, param1);
+            var3 = IntrusiveDequeCursor.pollAccountNameCheck(250, param1);
             if (var3 != null &&
               null == var3.message) {
               this.checkedName = param1;
@@ -86,7 +86,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (!param1.equals(this.checkedName)) {
-            var4 = ta.pollAccountNameCheck(250, param1);
+            var4 = IntrusiveDequeCursor.pollAccountNameCheck(250, param1);
             if (var4 == null) {
               return null;
             }

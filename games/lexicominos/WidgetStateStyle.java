@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class n {
+final class WidgetStateStyle {
     RgbSprite field_j;
     private boolean field_e;
     private int field_d;
@@ -15,7 +15,7 @@ final class n {
     static String field_h;
     RgbSprite[] field_f;
 
-    final void a(n param0, int param1) {
+    final void copyStyleTo(WidgetStateStyle param0, int param1) {
         param0.field_f = this.field_f;
         param0.field_j = this.field_j;
         if (param1 != -25682) {
@@ -33,10 +33,10 @@ final class n {
         }
     }
 
-    final n a(byte param0, int param1) {
+    final WidgetStateStyle setTextShadowColor(byte param0, int param1) {
         this.field_b = param1;
         if (param0 != 101) {
-          return (n) null;
+          return (WidgetStateStyle) null;
         }
         return this;
     }
@@ -51,13 +51,13 @@ final class n {
         field_l = null;
     }
 
-    final n b(byte param0, int param1) {
+    final WidgetStateStyle setVerticalContentOffset(byte param0, int param1) {
         int var3 = -27 / ((param0 + 70) / 50);
         this.field_g = param1;
         return this;
     }
 
-    final n a(boolean param0, int param1) {
+    final WidgetStateStyle setFlushPreviousLayer(boolean param0, int param1) {
         this.field_e = param0 ? true : false;
         if (param1 <= 101) {
           field_h = (String) null;
@@ -66,7 +66,7 @@ final class n {
         return this;
     }
 
-    final void a(int param0) {
+    final void resetStyle(int param0) {
         this.field_d = 0;
         this.field_g = 0;
         this.field_b = -1;
@@ -79,13 +79,13 @@ final class n {
         }
     }
 
-    final n a(int param0, int param1) {
+    final WidgetStateStyle setHorizontalContentOffset(int param0, int param1) {
         this.field_i = param0;
         int var3 = 72 / ((param1 - 9) / 52);
         return this;
     }
 
-    final void a(StatefulSpriteWidgetStyle param0, UiWidget param1, int param2, int param3, int param4) {
+    final void drawWidgetStyleLayer(StatefulSpriteWidgetStyle param0, UiWidget param1, int param2, int param3, int param4) {
         BitmapFont stackIn_20_0 = null;
         String stackIn_20_1 = null;
         int stackIn_21_2 = 0;
@@ -187,7 +187,7 @@ final class n {
         }
     }
 
-    final n a(int param0, byte param1) {
+    final WidgetStateStyle setTextColor(int param0, byte param1) {
         this.field_d = param0;
         if (param1 > -72) {
           field_k = (AccountServiceResult) null;
@@ -196,16 +196,16 @@ final class n {
         return this;
     }
 
-    final n a(byte param0, RgbSprite[] param1) {
+    final WidgetStateStyle setFrameSprites(byte param0, RgbSprite[] param1) {
         RuntimeException var3 = null;
-        n stackIn_2_0 = null;
+        WidgetStateStyle stackIn_2_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 > -101) {
-            stackIn_2_0 = (n) null;
+            stackIn_2_0 = (WidgetStateStyle) null;
             return stackIn_2_0;
           }
           this.field_f = param1;
@@ -224,9 +224,9 @@ final class n {
         }
     }
 
-    final static boolean c(int param0) {
+    final static boolean isAdaptiveCanvasResizeAvailable(int param0) {
         if (param0 != -2147483648) {
-          n.clearStaticReferences(29);
+          WidgetStateStyle.clearStaticReferences(29);
           if (null == MouseInputHandler.field_a) {
             return false;
           }
@@ -244,7 +244,7 @@ final class n {
         return false;
     }
 
-    final static void b(int param0, int param1) {
+    final static void resendQueuedLookupRequests(int param0, int param1) {
         int var3 = 0;
         f var4 = null;
         RuntimeException decompiledCaughtException = null;
@@ -267,7 +267,7 @@ final class n {
         }
     }
 
-    final void a(int param0, n param1, byte param2, int param3, StatefulSpriteWidgetStyle param4, UiWidget param5) {
+    final void applyWidgetStyleLayer(int param0, WidgetStateStyle param1, byte param2, int param3, StatefulSpriteWidgetStyle param4, UiWidget param5) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -279,8 +279,8 @@ final class n {
         RuntimeException var7 = null;
         try {
           if (this.field_e) {
-            param1.a(param4, param5, param0, param2 - 191, param3);
-            param1.a(101);
+            param1.drawWidgetStyleLayer(param4, param5, param0, param2 - 191, param3);
+            param1.resetStyle(101);
           }
           if (-1 <= this.field_d) {
             param1.field_d = this.field_d;
@@ -334,7 +334,7 @@ final class n {
         }
     }
 
-    n() {
+    WidgetStateStyle() {
         this.field_j = null;
         this.field_g = -2147483648;
         this.field_e = false;

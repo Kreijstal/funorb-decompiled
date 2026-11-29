@@ -194,24 +194,24 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           }
           try {
             this.field_r.checkWriteError(0);
-            var2 = (NetworkArchiveRequest) (this.field_l.a(true));
+            var2 = (NetworkArchiveRequest) (this.field_l.beginForward(true));
             while (var2 != null) {
               this.field_b.position = 0;
               this.field_b.writeByte(1, -1);
               this.field_b.writeLong40(var2.field_j, 687419600);
               this.field_r.queueWrite(this.field_b.payload, this.field_b.payload.length, 58, 0);
-              this.field_k.a(85, var2);
-              var2 = (NetworkArchiveRequest) (this.field_l.a(-256));
+              this.field_k.addLast(85, var2);
+              var2 = (NetworkArchiveRequest) (this.field_l.nextForward(-256));
             }
-            var2Lifetime1 = (NetworkArchiveRequest) (this.field_d.a(true));
+            var2Lifetime1 = (NetworkArchiveRequest) (this.field_d.beginForward(true));
             var3_int = 98 % ((-74 - param0) / 48);
             while (var2Lifetime1 != null) {
               this.field_b.position = 0;
               this.field_b.writeByte(0, -1);
               this.field_b.writeLong40(var2Lifetime1.field_j, 687419600);
               this.field_r.queueWrite(this.field_b.payload, this.field_b.payload.length, -124, 0);
-              this.field_f.a(82, var2Lifetime1);
-              var2Lifetime1 = (NetworkArchiveRequest) (this.field_d.a(-256));
+              this.field_f.addLast(82, var2Lifetime1);
+              var2Lifetime1 = (NetworkArchiveRequest) (this.field_d.nextForward(-256));
             }
             for (var2_int = 0; var2_int < 100; var2_int++) {
               var3_intLifetime1 = this.field_r.availableBytes(-6448);
@@ -265,24 +265,24 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                       var12 = ((long)var6 << 32) + (long)var7;
                       var14 = null;
                       if (var11 == 0) {
-                        var14_ref = (NetworkArchiveRequest) (this.field_k.a(true));
+                        var14_ref = (NetworkArchiveRequest) (this.field_k.beginForward(true));
                         while (var14_ref != null) {
                           if (~var12 == ~var14_ref.field_j) {
                             decompiledFrameCompleted0 = false;
                             break;
                           }
-                          var14_ref = (NetworkArchiveRequest) (this.field_k.a(-256));
+                          var14_ref = (NetworkArchiveRequest) (this.field_k.nextForward(-256));
                         }
                         decompiledFrameRemainder0 = !(decompiledFrameCompleted0);
                       }
                       if ((decompiledFrameRemainder0) &&
                         (decompiledFrameCompleted0)) {
-                        var14_ref = (NetworkArchiveRequest) (this.field_f.a(true));
+                        var14_ref = (NetworkArchiveRequest) (this.field_f.beginForward(true));
                         while (var14_ref != null) {
                           if (var14_ref.field_j == var12) {
                             break;
                           }
-                          var14_ref = (NetworkArchiveRequest) (this.field_f.a(-256));
+                          var14_ref = (NetworkArchiveRequest) (this.field_f.nextForward(-256));
                         }
                       }
                       if (var14_ref == null) {
@@ -483,17 +483,17 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             this.field_o = null;
             this.field_h.position = 0;
             while (true) {
-              var4_ref = (NetworkArchiveRequest) (this.field_k.a((byte) 100));
+              var4_ref = (NetworkArchiveRequest) (this.field_k.removeFirst((byte) 100));
               if (var4_ref != null) {
-                this.field_l.a(-72, var4_ref);
+                this.field_l.addLast(-72, var4_ref);
                 continue;
               }
               break;
             }
             while (true) {
-              var4_refLifetime1 = (NetworkArchiveRequest) (this.field_f.a((byte) 100));
+              var4_refLifetime1 = (NetworkArchiveRequest) (this.field_f.removeFirst((byte) 100));
               if (var4_refLifetime1 != null) {
-                this.field_d.a(-74, var4_refLifetime1);
+                this.field_d.addLast(-74, var4_refLifetime1);
                 continue;
               }
               break;

@@ -104,7 +104,7 @@ final class vb extends IntrusiveNode {
               return true;
             }
           }
-          var2Lifetime1 = n.field_l;
+          var2Lifetime1 = WidgetStateStyle.field_l;
           var3Lifetime1 = 0;
           while (true) {
             if (var3Lifetime1 >= var2Lifetime1.length) {

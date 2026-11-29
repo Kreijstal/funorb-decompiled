@@ -80,7 +80,7 @@ final class MusicPatchNode extends IntrusiveNode {
         if (param0 != -52) {
           field_n = (RgbSprite) null;
         }
-        bf.field_g = -1;
+        WeightedLruCache.field_g = -1;
     }
 
     final static boolean a(byte param0, boolean param1, int param2, int param3) {

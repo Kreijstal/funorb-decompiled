@@ -28,10 +28,10 @@ final class uj implements WidgetRenderer {
     final static void a(int param0, java.awt.Canvas param1) {
         try {
           int var2_int = 25 % ((param0 - 3) / 42);
-          if (11 == ta.field_g) {
+          if (11 == IntrusiveDequeCursor.field_g) {
             MouseWheelInput.b(95);
           }
-          de.a(fh.field_i, tl.field_g, pb.field_j, true);
+          de.a(WidgetThemeAndTooltipStyle.field_i, tl.field_g, pb.field_j, true);
           lj.drawRasterToCanvas(0, param1, 0, (byte) -128);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "uj.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

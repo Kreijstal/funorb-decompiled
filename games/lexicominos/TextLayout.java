@@ -139,10 +139,10 @@ abstract class TextLayout {
               LoginPanel.field_M = ig.field_a.readLong((byte) 49);
               ig.field_a.position = 0;
               DebouncedFieldValidator.a(param2, param3, fa.field_b, (byte) -82, param5);
-              AgeValidator.field_m = he.field_h;
+              AgeValidator.field_m = DualLinkHashTable.field_h;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (AgeValidator.field_m == he.field_h &&
+            if (AgeValidator.field_m == DualLinkHashTable.field_h &&
               a.b(1, 10343)) {
               var6_intLifetime1 = ig.field_a.readUnsignedByte(true);
               ig.field_a.position = 0;

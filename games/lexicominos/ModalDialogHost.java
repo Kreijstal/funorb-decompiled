@@ -9,14 +9,14 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void closeAllDialogs(int param0) {
         int var4 = Lexicominos.field_L ? 1 : 0;
-        ta var2 = new ta(this.field_D);
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_D);
         if (param0 != 0) {
           return;
         }
-        ModalDialog var3 = (ModalDialog) (var2.a(param0 ^ 250));
+        ModalDialog var3 = (ModalDialog) (var2.beginForward(param0 ^ 250));
         while (var3 != null) {
           var3.field_D = false;
-          var3 = (ModalDialog) (var2.c(param0 - 73));
+          var3 = (ModalDialog) (var2.nextForward(param0 - 73));
         }
         this.field_A = null;
     }
@@ -26,21 +26,21 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (!param0) {
           this.getFocusedChild(127);
         }
-        ta var2 = new ta(this.field_D);
-        ModalDialog var3 = (ModalDialog) (var2.a(250));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_D);
+        ModalDialog var3 = (ModalDialog) (var2.beginForward(250));
         while (var3 != null) {
           if (var3.advanceDialogAnimation((byte) -77)) {
             var3.unlink((byte) -121);
           }
-          var3 = (ModalDialog) (var2.c(-124));
+          var3 = (ModalDialog) (var2.nextForward(-124));
         }
         this.field_A = (UiWidget) ((Object) this.getTopOpenDialog(false));
     }
 
     final void snapAndPruneDialogs(boolean param0) {
         int var4 = Lexicominos.field_L ? 1 : 0;
-        ta var2 = new ta(this.field_D);
-        ModalDialog var3 = (ModalDialog) (var2.a(250));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_D);
+        ModalDialog var3 = (ModalDialog) (var2.beginForward(250));
         if (param0) {
           ModalDialogHost.clearStaticReferences(-88);
         }
@@ -48,7 +48,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (var3.snapDialogAnimation((byte) 26)) {
             var3.unlink((byte) -122);
           }
-          var3 = (ModalDialog) (var2.c(-69));
+          var3 = (ModalDialog) (var2.nextForward(-69));
         }
     }
 
@@ -62,20 +62,20 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     final ModalDialog getTopOpenDialog(boolean param0) {
-        ta var2;
+        IntrusiveDequeCursor var2;
         ModalDialog var3;
         int var4;
         var4 = Lexicominos.field_L ? 1 : 0;
         if (param0) {
           return (ModalDialog) null;
         }
-        var2 = new ta(this.field_D);
-        var3 = (ModalDialog) (var2.a(250));
+        var2 = new IntrusiveDequeCursor(this.field_D);
+        var3 = (ModalDialog) (var2.beginForward(250));
         while (var3 != null) {
           if (var3.field_D) {
             return var3;
           }
-          var3 = (ModalDialog) (var2.c(-53));
+          var3 = (ModalDialog) (var2.nextForward(-53));
         }
         return null;
     }
@@ -88,11 +88,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param0 != -115) {
           return;
         }
-        ta var5 = new ta(this.field_D);
-        UiWidget var6 = (UiWidget) (var5.b(0));
+        IntrusiveDequeCursor var5 = new IntrusiveDequeCursor(this.field_D);
+        UiWidget var6 = (UiWidget) (var5.beginBackward(0));
         while (var6 != null) {
           var6.drawWidget((byte) -115, this.field_o + param1, param2 + this.field_t, param3);
-          var6 = (UiWidget) (var5.e(31842));
+          var6 = (UiWidget) (var5.nextBackward(31842));
         }
     }
 
@@ -103,13 +103,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final UiWidget getFocusedChild(int param0) {
         int var4 = Lexicominos.field_L ? 1 : 0;
-        ta var2 = new ta(this.field_D);
-        ModalDialog var3 = (ModalDialog) (var2.a(250));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_D);
+        ModalDialog var3 = (ModalDialog) (var2.beginForward(250));
         while (var3 != null) {
           if (var3.field_D) {
             return var3.getFocusedChild(-21374);
           }
-          var3 = (ModalDialog) (var2.c(-87));
+          var3 = (ModalDialog) (var2.nextForward(-87));
         }
         if (param0 == 0) {
           return null;

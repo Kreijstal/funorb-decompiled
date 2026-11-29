@@ -220,7 +220,7 @@ class id extends DefaultTextWidgetRenderer {
               ni.field_a[var8] = -1;
             }
             MouseWheelInput.field_g[1] = pf.field_l;
-            MouseWheelInput.field_g[0] = n.field_c;
+            MouseWheelInput.field_g[0] = WidgetStateStyle.field_c;
             DefaultTextWidgetRenderer.field_g = new int[2];
             ni.field_a[1] = 0;
             DefaultTextWidgetRenderer.field_g[1] = 2;

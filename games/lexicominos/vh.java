@@ -25,10 +25,10 @@ final class vh {
           if (param0) {
             return;
           }
-          var2 = ci.field_f.beginForward(true);
+          var2 = DualLinkDeque.field_f.beginForward(true);
           while (var2 != null) {
             ProxyAuthenticationRequiredException.a(param1, 2);
-            var2 = ci.field_f.nextForward(2);
+            var2 = DualLinkDeque.field_f.nextForward(2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

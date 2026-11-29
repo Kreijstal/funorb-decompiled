@@ -7,7 +7,7 @@ final class SecondaryNodeDeque implements Iterable {
     static IntrusiveDeque field_c;
     static AccountRegistrationPanel field_b;
     static int[][] field_f;
-    static fh field_d;
+    static WidgetThemeAndTooltipStyle field_d;
     static FrameTimer field_a;
     DualLinkNode sentinel;
 
@@ -45,7 +45,7 @@ final class SecondaryNodeDeque implements Iterable {
           if (param1 == 25) {
             return;
           }
-          field_d = (fh) null;
+          field_d = (WidgetThemeAndTooltipStyle) null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

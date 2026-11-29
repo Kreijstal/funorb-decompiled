@@ -435,11 +435,11 @@ final class ViewportSizingController {
             bd.field_m[var4Lifetime3] = var17.readUnsignedShort(-1698573656);
           }
           var17.position = -(BitPacketBuffer.field_t * 8) - 7 + (param1.length - 3 * (var3 - 1));
-          ci.field_b = new int[var3];
+          DualLinkDeque.field_b = new int[var3];
           for (var4Lifetime4 = 1; var4Lifetime4 < var3; var4Lifetime4++) {
-            ci.field_b[var4Lifetime4] = var17.readUnsignedMedium(84);
-            if (ci.field_b[var4Lifetime4] == 0) {
-              ci.field_b[var4Lifetime4] = 1;
+            DualLinkDeque.field_b[var4Lifetime4] = var17.readUnsignedMedium(84);
+            if (DualLinkDeque.field_b[var4Lifetime4] == 0) {
+              DualLinkDeque.field_b[var4Lifetime4] = 1;
             }
           }
           var17.position = 0;
@@ -566,9 +566,9 @@ final class ViewportSizingController {
             var4Lifetime2 = var3;
           }
           var4Lifetime1 = null;
-          if (null != ta.field_d &&
-            !ta.field_d.equals(param2.getParameter("session"))) {
-            var4Lifetime1 = ta.field_d;
+          if (null != IntrusiveDequeCursor.field_d &&
+            !IntrusiveDequeCursor.field_d.equals(param2.getParameter("session"))) {
+            var4Lifetime1 = IntrusiveDequeCursor.field_d;
           }
           stackIn_9_0 = rf.rewriteAppletUrlContext(-1, param1, (String) (var4Lifetime1), 0, (String) (var3));
           return stackIn_9_0;

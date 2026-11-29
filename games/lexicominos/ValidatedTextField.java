@@ -8,7 +8,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     static int[] field_U;
     static RgbSprite field_S;
     private FieldValidator field_V;
-    static he field_P;
+    static DualLinkHashTable field_P;
 
     ValidatedTextField(String param0, WidgetEventListener param1, int param2) {
         super(param0, param1, param2);
@@ -173,7 +173,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (this.field_q == null) {
           return null;
         }
-        ta.a(ResourceArchive.field_e, 112, bk.field_b + this.field_j - this.field_R);
+        IntrusiveDequeCursor.setTooltipAnchor(ResourceArchive.field_e, 112, bk.field_b + this.field_j - this.field_R);
         return this.field_q;
     }
 

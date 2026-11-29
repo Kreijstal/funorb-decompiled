@@ -9,16 +9,16 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     int field_E;
 
     final static void a(byte param0) {
-        if (ta.field_g == 10) {
+        if (IntrusiveDequeCursor.field_g == 10) {
           sb.a(-128);
-          ta.field_g = 11;
+          IntrusiveDequeCursor.field_g = 11;
         } else {
           if (!DualLinkNode.d(true)) {
             sb.a(-128);
-            ta.field_g = 11;
+            IntrusiveDequeCursor.field_g = 11;
           }
         }
-        fh.field_i = true;
+        WidgetThemeAndTooltipStyle.field_i = true;
         if (param0 > 33) {
           return;
         }

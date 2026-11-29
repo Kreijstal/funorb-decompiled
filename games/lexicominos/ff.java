@@ -123,7 +123,7 @@ final class ff {
           var44 = 0;
           var13Lifetime1 = var44;
           while (ArchiveNetworkClient.field_i > var44) {
-            var14Lifetime1 = bf.field_a[var44];
+            var14Lifetime1 = WeightedLruCache.field_a[var44];
             var15Lifetime1 = param7.field_a[var14Lifetime1];
             var16 = param7.field_k[var14Lifetime1];
             var17 = param7.field_B[var14Lifetime1];

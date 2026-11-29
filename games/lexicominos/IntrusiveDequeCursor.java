@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ta {
+final class IntrusiveDequeCursor {
     private IntrusiveDeque field_a;
     static String field_b;
     static int field_g;
@@ -10,7 +10,7 @@ final class ta {
     static long field_f;
     static long field_e;
 
-    final IntrusiveNode b(int param0) {
+    final IntrusiveNode beginBackward(int param0) {
         IntrusiveNode var2 = this.field_a.sentinel.previous;
         if (this.field_a.sentinel == var2) {
           this.field_c = null;
@@ -20,12 +20,12 @@ final class ta {
           this.field_c = var2.previous;
           return var2;
         }
-        this.b(91);
+        this.beginBackward(91);
         this.field_c = var2.previous;
         return var2;
     }
 
-    final IntrusiveNode a(IntrusiveNode param0, byte param1) {
+    final IntrusiveNode beginForwardAt(IntrusiveNode param0, byte param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_6_0 = null;
@@ -46,7 +46,7 @@ final class ta {
             return (IntrusiveNode) (stackIn_6_0);
           }
           if (param1 > -126) {
-            this.e(-9);
+            this.nextBackward(-9);
           }
           this.field_c = var3.next;
           stackIn_10_0 = var3;
@@ -65,7 +65,7 @@ final class ta {
         }
     }
 
-    final IntrusiveNode e(int param0) {
+    final IntrusiveNode nextBackward(int param0) {
         IntrusiveNode var2 = this.field_c;
         if (param0 != 31842) {
           return (IntrusiveNode) null;
@@ -78,7 +78,7 @@ final class ta {
         return null;
     }
 
-    final IntrusiveNode c(int param0) {
+    final IntrusiveNode nextForward(int param0) {
         IntrusiveNode var2 = this.field_c;
         if (param0 >= -49) {
           return (IntrusiveNode) null;
@@ -102,7 +102,7 @@ final class ta {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 250) {
-            ta.f(34);
+            IntrusiveDequeCursor.clearDequeCursorSupportReferences(34);
           }
           if (DualLinkNode.field_i == MouseWheelInput.field_c) {
             stackIn_4_0 = null;
@@ -111,11 +111,11 @@ final class ta {
           if (c.field_o == MouseWheelInput.field_c &&
             param1.equals(ef.field_b)) {
             MouseWheelInput.field_c = c.field_m;
-            stackIn_8_0 = n.field_k;
+            stackIn_8_0 = WidgetStateStyle.field_k;
             return stackIn_8_0;
           }
           ef.field_b = param1;
-          n.field_k = null;
+          WidgetStateStyle.field_k = null;
           MouseWheelInput.field_c = DualLinkNode.field_i;
           stackIn_10_0 = null;
           return (AccountServiceResult) (stackIn_10_0);
@@ -133,7 +133,7 @@ final class ta {
         }
     }
 
-    final IntrusiveNode a(int param0) {
+    final IntrusiveNode beginForward(int param0) {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 != 250) {
@@ -155,7 +155,7 @@ final class ta {
         return null;
     }
 
-    final static void d(int param0) {
+    final static void advanceStartupLogoTick(int param0) {
         if (mc.field_k == -tf.field_c + 0) {
           mc.field_k = mc.field_k + 1;
           if (param0 < -30) {
@@ -179,13 +179,13 @@ final class ta {
         field_e = 88L;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setTooltipAnchor(int param0, int param1, int param2) {
         fk.field_e = param0;
         int var3 = 21 % ((param1 - 14) / 53);
         ProxySocketConnector.field_e = param2;
     }
 
-    ta(IntrusiveDeque param0) {
+    IntrusiveDequeCursor(IntrusiveDeque param0) {
         try {
           this.field_a = param0;
         } catch (RuntimeException runtimeException) {
@@ -193,9 +193,9 @@ final class ta {
         }
     }
 
-    public static void f(int param0) {
+    public static void clearDequeCursorSupportReferences(int param0) {
         if (param0 != 0) {
-          ta.a(123, 24, 83);
+          IntrusiveDequeCursor.setTooltipAnchor(123, 24, 83);
           field_b = null;
           field_d = null;
           return;
@@ -204,7 +204,7 @@ final class ta {
         field_d = null;
     }
 
-    final IntrusiveNode a(IntrusiveNode param0, int param1) {
+    final IntrusiveNode beginBackwardAt(IntrusiveNode param0, int param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_5_0 = null;

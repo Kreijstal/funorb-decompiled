@@ -480,7 +480,7 @@ final class ul extends IntrusiveNode {
             var15 = var6[var9];
             IndexedSprite[] var10 = var15;
             for (var11_int = 0; var11_int < var15.length; var11_int++) {
-              var15[var11_int] = bf.a(var20[var11_int], var5[var9], 0);
+              var15[var11_int] = WeightedLruCache.copyIndexedSpriteWithPalette(var20[var11_int], var5[var9], 0);
             }
           }
           var9Lifetime1 = var18.field_u;

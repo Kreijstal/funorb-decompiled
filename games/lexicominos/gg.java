@@ -40,7 +40,7 @@ final class gg {
           String var5Lifetime3;
           String var5Lifetime4;
           try {
-            ta.field_d = param2;
+            IntrusiveDequeCursor.field_d = param2;
             try {
               var3 = param1.getParameter("cookieprefix");
               var5 = var3;

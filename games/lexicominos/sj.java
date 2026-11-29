@@ -66,14 +66,14 @@ final class sj extends IntrusiveNode {
             } else {
               af.field_b = false;
             }
-            bf.field_g = ProxySocketConnector.field_e;
+            WeightedLruCache.field_g = ProxySocketConnector.field_e;
           }
           if (!af.field_b &&
             dj.field_b > CachedArchiveSource.field_m &&
             ob.field_c) {
             CachedArchiveSource.field_m = 0;
             vf.field_r = fk.field_e;
-            bf.field_g = ProxySocketConnector.field_e;
+            WeightedLruCache.field_g = ProxySocketConnector.field_e;
           }
           nc.field_p = param1;
           fk.field_e = -1;

@@ -55,7 +55,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         if (!ej.field_d.tryLoadAllGroups((byte) -114)) {
           return ProxyAuthenticationRequiredException.field_c + " - " + ej.field_d.getArchiveLoadPercent(false) + "%";
         }
-        return ta.field_b;
+        return IntrusiveDequeCursor.field_b;
     }
 
     public final int getTextOriginY(UiWidget param0, int param1, int param2) {
@@ -142,7 +142,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                 }
               }
               var15 = stackIn_19_0;
-              DequeWidgetContainer.field_z.a(this.field_l >>> 24, -var14 + var15, var13.field_d + (param2.field_l + param0) + param2.field_o + this.field_d, var13.field_c, this.getUnalignedTextOriginX(40, param2, param1, var14), 5092, this.field_l);
+              DequeWidgetContainer.field_z.drawTranslucentWidgetRectangle(this.field_l >>> 24, -var14 + var15, var13.field_d + (param2.field_l + param0) + param2.field_o + this.field_d, var13.field_c, this.getUnalignedTextOriginX(40, param2, param1, var14), 5092, this.field_l);
             }
             pd.a(param3 ^ -22972);
           }
@@ -265,7 +265,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           }
           var12 = stackIn_6_0 + Math.min(stackIn_6_1, Math.min(stackIn_6_2, stackIn_7_3));
           DualLinkNode.a(param1 + param3.field_t + param3.field_j, param2 + param3.field_o, param3.field_t + param1, param2 - (-param3.field_o - param3.field_v), false);
-          DequeWidgetContainer.field_z.a((byte) 10, var12, this.field_c, var10, var10, var11);
+          DequeWidgetContainer.field_z.drawWidgetLine((byte) 10, var12, this.field_c, var10, var10, var11);
           pd.a(-22949);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

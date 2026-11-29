@@ -199,11 +199,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               if (param2.statusCode == 248) {
                 if (param0) {
                   this.field_qb = true;
-                  var4 = he.field_b;
+                  var4 = DualLinkHashTable.field_b;
                 } else {
                   me.c((byte) -58);
                   this.field_qb = true;
-                  var4 = he.field_b;
+                  var4 = DualLinkHashTable.field_b;
                 }
               }
             } else {
@@ -220,10 +220,10 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent(127, new RegistrationAgreementPane(this));
               return;
             }
-            var5.addListenerButton(-1, n.field_h, (WidgetEventListener) (this));
+            var5.addListenerButton(-1, WidgetStateStyle.field_h, (WidgetEventListener) (this));
           } else {
             if (this.field_qb) {
-              var5.addListenerButton(-1, n.field_h, (WidgetEventListener) (this));
+              var5.addListenerButton(-1, WidgetStateStyle.field_h, (WidgetEventListener) (this));
             } else {
               if (param2.statusCode == 5) {
                 var5.addActionButton(StripedProgressWidget.field_B, 11, 120);
@@ -344,7 +344,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     final void showAccountCreationConnectionFailure(byte param0) {
         int var2 = 88 % ((param0 + 27) / 57);
-        this.showAccountCreationResult(true, (byte) -120, wi.createAccountErrorResult(248, (byte) -113, he.field_b));
+        this.showAccountCreationResult(true, (byte) -120, wi.createAccountErrorResult(248, (byte) -113, DualLinkHashTable.field_b));
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {

@@ -77,7 +77,7 @@ final class pd extends IntrusiveNode {
         RuntimeException var3_ref = null;
         try {
           param0 = ne.replaceCharacter((char)param2, "", param0, (byte) -126);
-          var3 = ci.a(param1, (byte) -79);
+          var3 = DualLinkDeque.reverseString(param1, (byte) -79);
           stackIn_5_0 = (param0.indexOf(param1) != -1) || (-1 != param0.indexOf(var3));
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

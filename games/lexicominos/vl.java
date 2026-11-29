@@ -16,7 +16,7 @@ final class vl {
         if (param0 >= -86) {
           vl.b(84);
         }
-        return rf.correctedCurrentTimeMillis(0) - ta.field_e;
+        return rf.correctedCurrentTimeMillis(0) - IntrusiveDequeCursor.field_e;
     }
 
     final static String joinTextRange(int param0, CharSequence[] param1, int param2, int param3) {

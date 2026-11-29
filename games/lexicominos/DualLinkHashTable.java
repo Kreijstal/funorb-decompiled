@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class he {
+final class DualLinkHashTable {
     private DualLinkNode[] field_e;
     private int field_d;
     static String field_i;
@@ -13,7 +13,7 @@ final class he {
     static dg field_h;
     static String field_a;
 
-    final void a(DualLinkNode param0, long param1, byte param2) {
+    final void put(DualLinkNode param0, long param1, byte param2) {
         DualLinkNode var5 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -30,7 +30,7 @@ final class he {
           param0.secondaryPrevious.secondaryNext = param0;
           param0.secondaryNext.secondaryPrevious = param0;
           if (param2 != 64) {
-            he.a(-19);
+            DualLinkHashTable.clearHashTableSupportReferences(-19);
           }
           param0.field_j = param1;
           return;
@@ -48,7 +48,7 @@ final class he {
         }
     }
 
-    final static void a(int param0, TriangleMesh param1, int param2, int param3, boolean param4) {
+    final static void bucketVisibleMeshFacesByDepth(int param0, TriangleMesh param1, int param2, int param3, boolean param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_12_0 = false;
         int stackIn_29_0 = 0;
@@ -146,7 +146,7 @@ final class he {
                         stackIn_40_0Lifetime1 = var16 << 4;
                         stackIn_40_1Lifetime1 = -var17;
                         var18 = stackIn_40_0Lifetime1 - stackIn_40_1Lifetime1;
-                        bf.field_a[var18] = var8;
+                        WeightedLruCache.field_a[var18] = var8;
                         qg.field_b[var16] = var17 + 1;
                         if (param1.field_N > 0 &&
                           param1.field_J != null) {
@@ -197,7 +197,7 @@ final class he {
         }
     }
 
-    final DualLinkNode b(int param0) {
+    final DualLinkNode nextMatchingKey(int param0) {
         DualLinkNode var2 = null;
         RuntimeException var2_ref = null;
         DualLinkNode var3 = null;
@@ -241,12 +241,12 @@ final class he {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearHashTableSupportReferences(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
           if (param0 != -1) {
-            he.a(52, (TriangleMesh) null, -70, 88, false);
+            DualLinkHashTable.bucketVisibleMeshFacesByDepth(52, (TriangleMesh) null, -70, 88, false);
           }
           field_i = null;
           field_c = null;
@@ -262,7 +262,7 @@ final class he {
         }
     }
 
-    he(int param0) {
+    DualLinkHashTable(int param0) {
         DualLinkNode dupTemp$0 = null;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
@@ -293,7 +293,7 @@ final class he {
         }
     }
 
-    final DualLinkNode a(long param0, boolean param1) {
+    final DualLinkNode get(long param0, boolean param1) {
         DualLinkNode var4 = null;
         RuntimeException var4_ref = null;
         DualLinkNode var5 = null;
@@ -305,7 +305,7 @@ final class he {
         try {
           this.field_j = param0;
           if (!param1) {
-            he.a(-81);
+            DualLinkHashTable.clearHashTableSupportReferences(-81);
           }
           var4 = this.field_e[(int)((long)(-1 + this.field_d) & param0)];
           this.field_g = var4.secondaryNext;

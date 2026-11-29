@@ -20,7 +20,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             var4 = (java.awt.Component) null;
             KeyboardInputHandler.attachMouseListeners((byte) -69, (java.awt.Component) null);
           }
-          var3 = ci.a(param1, (byte) -79);
+          var3 = DualLinkDeque.reverseString(param1, (byte) -79);
           if (-1 != param2.indexOf(param1)) {
             return true;
           }

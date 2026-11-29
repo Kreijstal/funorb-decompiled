@@ -64,7 +64,7 @@ final class pa {
           var2 = var1.readUnsignedByte(true);
           if (var2 == 0) {
             if (null == ValidatedTextField.field_P) {
-              ValidatedTextField.field_P = new he(128);
+              ValidatedTextField.field_P = new DualLinkHashTable(128);
               sc.field_b = 0;
             }
             stackIn_11_0 = (var1.readUnsignedByte(true) != 1) ? 0 : 1;
@@ -82,12 +82,12 @@ final class pa {
             if (var5_ref == null) {
               var5_ref = MidiNoteMask.a((byte) -109, var6_ref);
               if (var5_ref != null) {
-                ValidatedTextField.field_P.a(var5_ref, (long)var7_ref.hashCode(), (byte) 64);
+                ValidatedTextField.field_P.put(var5_ref, (long)var7_ref.hashCode(), (byte) 64);
               }
             }
             if (null == var5_ref) {
               var5_ref = new hc();
-              ValidatedTextField.field_P.a(var5_ref, (long)var7_ref.hashCode(), (byte) 64);
+              ValidatedTextField.field_P.put(var5_ref, (long)var7_ref.hashCode(), (byte) 64);
               fieldTemp$1 = sc.field_b;
               sc.field_b = sc.field_b + 1;
               var5_ref.field_hb = fieldTemp$1;
@@ -125,7 +125,7 @@ final class pa {
             return;
           }
           if (null == pf.field_n) {
-            pf.field_n = new he(128);
+            pf.field_n = new DualLinkHashTable(128);
             ad.field_c = 0;
           }
           var3Lifetime1 = var1.readString(false);
@@ -138,12 +138,12 @@ final class pa {
           if (null == var6) {
             var6 = sg.a((byte) 126, var5);
             if (var6 != null) {
-              pf.field_n.a(var6, (long)ProxyAuthenticationRequiredException.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) -48).hashCode(), (byte) 64);
+              pf.field_n.put(var6, (long)ProxyAuthenticationRequiredException.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) -48).hashCode(), (byte) 64);
             }
           }
           if (var6 == null) {
             var6 = new hc();
-            pf.field_n.a(var6, (long)ProxyAuthenticationRequiredException.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) -48).hashCode(), (byte) 64);
+            pf.field_n.put(var6, (long)ProxyAuthenticationRequiredException.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) -48).hashCode(), (byte) 64);
             fieldTemp$0 = ad.field_c;
             ad.field_c = ad.field_c + 1;
             var6.field_hb = fieldTemp$0;
