@@ -30,7 +30,7 @@ final class SectorCacheStore {
           if (param2 > -28) {
             SectorCacheStore.resetStaticState(-62);
           }
-          stackIn_6_0 = vi.a(param3.getFile(param0, -27493, param4), (byte) 107);
+          stackIn_6_0 = vi.buildDecodedBinaryBitmapFont(param3.getFile(param0, -27493, param4), (byte) 107);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

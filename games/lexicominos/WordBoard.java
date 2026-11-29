@@ -436,7 +436,7 @@ final class WordBoard {
               var5_ref_boolean__ = wa.field_j;
               var6_ref_boolean__ = wa.field_j;
               var7_ref_boolean__ = wa.field_j;
-              var8 = sa.field_c;
+              var8 = ArchiveLoadStep.field_c;
               var9 = wa.field_j;
               var10_ref_boolean__ = wa.field_j;
               var11_int = GzipDecompressor.field_e;
@@ -770,7 +770,7 @@ final class WordBoard {
             this.field_v = wa.field_j[96];
             stackIn_61_1 = (wa.field_j[99]) || (wa.field_j[83]);
             this.field_E = stackIn_61_1;
-            stackIn_66_1 = (wa.field_j[sa.field_c]) || (wa.field_j[98]);
+            stackIn_66_1 = (wa.field_j[ArchiveLoadStep.field_c]) || (wa.field_j[98]);
             this.field_A = stackIn_66_1;
             this.field_x = wa.field_j[GzipDecompressor.field_e];
           } else {
@@ -976,12 +976,12 @@ final class WordBoard {
           var3++;
           if (var18[2] <= 1) {
             var11Lifetime1 += 12;
-            var12 = var12 + mk.field_h.field_E / 2;
+            var12 = var12 + TileFallConstraint.field_h.field_E / 2;
           } else {
             var12 += 12;
-            var11Lifetime1 = var11Lifetime1 + mk.field_h.charWidth('1');
+            var11Lifetime1 = var11Lifetime1 + TileFallConstraint.field_h.charWidth('1');
           }
-          this.field_j.addFirst(-111, new gd(ib.field_g[var10] * this.field_l, var11Lifetime1, var12));
+          this.field_j.addFirst(-111, new FloatingScoreLabel(ib.field_g[var10] * this.field_l, var11Lifetime1, var12));
           var4 = (bd) (this.field_y.nextForward(param0 - 19074));
         }
         stackIn_20_0Lifetime1 = param0;
@@ -1027,7 +1027,7 @@ final class WordBoard {
         int var9;
         WordTileAnimation var10;
         bd var11;
-        gd var12;
+        FloatingScoreLabel var12;
         String var13;
         RgbSprite var14;
         String var15;
@@ -1158,10 +1158,10 @@ final class WordBoard {
         if (param0 < 46) {
           return;
         }
-        var12 = (gd) (this.field_j.beginForward(true));
+        var12 = (FloatingScoreLabel) (this.field_j.beginForward(true));
         while (var12 != null) {
-          var12.a((byte) -34);
-          var12 = (gd) (this.field_j.nextForward(2));
+          var12.drawScoreLabel((byte) -34);
+          var12 = (FloatingScoreLabel) (this.field_j.nextForward(2));
         }
         SoftwareRasterizer.resetClip();
         if (this.field_D) {
@@ -1174,12 +1174,12 @@ final class WordBoard {
     final void advanceScoreDisplayAndBoardEffects(int param0) {
         int var2 = 0;
         int var3 = Lexicominos.field_L ? 1 : 0;
-        gd var2_ref_gd = (gd) (this.field_j.beginForward(true));
+        FloatingScoreLabel var2_ref_gd = (FloatingScoreLabel) (this.field_j.beginForward(true));
         while (var2_ref_gd != null) {
-          var2_ref_gd.c((byte) -55);
+          var2_ref_gd.raiseAndExpireScoreLabel((byte) -55);
           this.field_i = this.field_i ^ var2_ref_gd.field_n;
           this.field_f = this.field_f ^ var2_ref_gd.field_n;
-          var2_ref_gd = (gd) (this.field_j.nextForward(2));
+          var2_ref_gd = (FloatingScoreLabel) (this.field_j.nextForward(2));
         }
         if (this.field_r < this.field_J) {
           var2 = (this.field_J - this.field_r) / 30;

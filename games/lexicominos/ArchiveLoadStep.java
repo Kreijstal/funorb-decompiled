@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sa {
+final class ArchiveLoadStep {
     static String field_a;
     static PlatformTaskDispatcher field_g;
     int field_i;
@@ -12,7 +12,7 @@ final class sa {
     static String field_h;
     static int field_c;
 
-    final static TileDropComponent[] a(int param0, IntrusiveDeque param1) {
+    final static TileDropComponent[] initializeTileDropHeap(int param0, IntrusiveDeque param1) {
         int incrementValue$0 = 0;
         TileDropComponent[] stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
@@ -23,7 +23,7 @@ final class sa {
         RuntimeException var2_ref = null;
         int var3 = 0;
         TileDropComponent var4 = null;
-        mk var5 = null;
+        TileFallConstraint var5 = null;
         int var6 = 0;
         var6 = Lexicominos.field_L ? 1 : 0;
         try {
@@ -35,7 +35,7 @@ final class sa {
             incrementValue$0 = var3;
             var3++;
             var2[incrementValue$0] = var4;
-            var5 = (mk) (var4.field_k.beginForward(true));
+            var5 = (TileFallConstraint) (var4.field_k.beginForward(true));
             while (var5 != null) {
               while (null != var5.field_k.field_m) {
                 var5.field_k = var5.field_k.field_m;
@@ -55,7 +55,7 @@ final class sa {
                   }
                 }
               }
-              var5 = (mk) (var4.field_k.nextForward(param0 ^ 2));
+              var5 = (TileFallConstraint) (var4.field_k.nextForward(param0 ^ 2));
             }
             var4 = (TileDropComponent) (param1.nextForward(2));
           }
@@ -75,12 +75,12 @@ final class sa {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_h = null;
         field_g = null;
         if (param0 != 0) {
           String var2 = (String) null;
-          sa.a((byte) 48, (String) null);
+          ArchiveLoadStep.setLoginIdentifier((byte) 48, (String) null);
           field_a = null;
           return;
         }
@@ -102,15 +102,15 @@ final class sa {
         }
     }
 
-    private sa() throws Throwable {
+    private ArchiveLoadStep() throws Throwable {
         throw new Error();
     }
 
-    final static void a(byte param0, String param1) {
+    final static void setLoginIdentifier(byte param0, String param1) {
         try {
           if (param0 != 68) {
             java.applet.Applet var3 = (java.applet.Applet) null;
-            sa.setAppletStartupMarker((byte) 6, (java.applet.Applet) null);
+            ArchiveLoadStep.setAppletStartupMarker((byte) 6, (java.applet.Applet) null);
           }
           og.field_b = param1;
         } catch (RuntimeException runtimeException) {

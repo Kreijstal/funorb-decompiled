@@ -8,15 +8,15 @@ final class vi extends IntrusiveNode {
     boolean field_h;
     int[] field_k;
 
-    final static void a(byte param0) {
+    final static void setAccountDialogDismissedStatus(byte param0) {
         ni.a(75, 17);
         if (param0 < 62) {
           vb var2 = (vb) null;
-          vi.a(-73, (vb) null, 90);
+          vi.writeRequestPacketWithChecksum(-73, (vb) null, 90);
         }
     }
 
-    final static RgbSprite[] b(int param0) {
+    final static RgbSprite[] buildDecodedRgbSpriteFrames(int param0) {
         int var2 = 0;
         int var3 = 0;
         byte[] var4 = null;
@@ -40,7 +40,7 @@ final class vi extends IntrusiveNode {
         return var1;
     }
 
-    final static void a(int param0, vb param1, int param2) {
+    final static void writeRequestPacketWithChecksum(int param0, vb param1, int param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
@@ -67,7 +67,7 @@ final class vi extends IntrusiveNode {
         field_l = null;
     }
 
-    final static BinaryBitmapFont a(byte[] param0, byte param1) {
+    final static BinaryBitmapFont buildDecodedBinaryBitmapFont(byte[] param0, byte param1) {
         BinaryBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;

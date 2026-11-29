@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gd extends IntrusiveNode {
-    static td field_i;
+final class FloatingScoreLabel extends IntrusiveNode {
+    static ArchiveLoadingProgress field_i;
     static int field_o;
     static String field_j;
     static int field_l;
@@ -11,10 +11,10 @@ final class gd extends IntrusiveNode {
     private int field_h;
     int field_n;
 
-    final void c(byte param0) {
+    final void raiseAndExpireScoreLabel(byte param0) {
         int fieldTemp$0 = 0;
         if (param0 > -17) {
-          field_i = (td) null;
+          field_i = (ArchiveLoadingProgress) null;
           fieldTemp$0 = this.field_h - 1;
           this.field_h = this.field_h - 1;
           if (FrameTimer.field_a.field_E > fieldTemp$0) {
@@ -31,16 +31,16 @@ final class gd extends IntrusiveNode {
         this.unlink((byte) -123);
     }
 
-    final void a(byte param0) {
+    final void drawScoreLabel(byte param0) {
         FrameTimer.field_a.drawCentred(this.field_k, this.field_n, this.field_h, 0, -1);
         if (param0 != -34) {
-          this.c((byte) -119);
+          this.raiseAndExpireScoreLabel((byte) -119);
         }
     }
 
-    final static boolean d(byte param0) {
+    final static boolean pollMasterArchiveIndex(byte param0) {
         if (param0 != -53) {
-          gd.d((byte) 85);
+          FloatingScoreLabel.pollMasterArchiveIndex((byte) 85);
           return nh.field_a.loadMasterIndex(-79);
         }
         return nh.field_a.loadMasterIndex(-79);
@@ -59,7 +59,7 @@ final class gd extends IntrusiveNode {
         field_i = null;
     }
 
-    gd(int param0, int param1, int param2) {
+    FloatingScoreLabel(int param0, int param1, int param2) {
         this.field_k = Integer.toString(param0);
         this.field_h = param2;
         this.field_n = param1;

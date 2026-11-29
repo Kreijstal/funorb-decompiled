@@ -113,10 +113,10 @@ final class hd {
               var9.setColor(java.awt.Color.white);
               var9.drawString(param2, (-(param2.length() * 6) + 304) / 2 + var7, 22 + var8);
             }
-            if (null != of.field_c) {
+            if (null != TileDropGraphBuilder.field_c) {
               var9.setFont(af.field_a);
               var9.setColor(java.awt.Color.white);
-              var9.drawString(of.field_c, AccountCreationResultPanel.field_sb / 2 - 6 * of.field_c.length() / 2, bk.field_d / 2 - 26);
+              var9.drawString(TileDropGraphBuilder.field_c, AccountCreationResultPanel.field_sb / 2 - 6 * TileDropGraphBuilder.field_c.length() / 2, bk.field_d / 2 - 26);
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

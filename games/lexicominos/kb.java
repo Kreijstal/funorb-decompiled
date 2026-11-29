@@ -56,7 +56,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "loginm2");
                 if (var2 != null) {
-                  sa.field_h = ni.a((byte) -55, var2);
+                  ArchiveLoadStep.field_h = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "loginm1");
                 if (null != var2) {
@@ -1423,7 +1423,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "create_email");
                 if (var2 != null) {
-                  sa.field_a = ni.a((byte) -55, var2);
+                  ArchiveLoadStep.field_a = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_email_confirm");
                 if (null != var2) {
@@ -1555,7 +1555,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "create_email_confirm_tooltip");
                 if (var2 != null) {
-                  mk.field_l = ni.a((byte) -55, var2);
+                  TileFallConstraint.field_l = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_age_tooltip");
                 if (null != var2) {
@@ -1619,7 +1619,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "create_alert_passrepeated");
                 if (null != var2) {
-                  td.field_b = ni.a((byte) -55, var2);
+                  ArchiveLoadingProgress.field_b = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_alert_passlength");
                 if (null != var2) {
@@ -1643,7 +1643,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "create_alert_invalidemail");
                 if (null != var2) {
-                  gd.field_j = ni.a((byte) -55, var2);
+                  FloatingScoreLabel.field_j = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_alert_email_unavailable");
                 if (var2 != null) {
@@ -2301,7 +2301,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "secretachievement");
                 if (null != var2) {
-                  of.field_b = ni.a((byte) -55, var2);
+                  TileDropGraphBuilder.field_b = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "no_highscores");
                 if (null != var2) {

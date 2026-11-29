@@ -19,7 +19,7 @@ final class vh {
           stackIn_4_1 = !(param0);
           var4 = (vb) (((IntrusiveDeque) (Object) stackIn_3_0).beginForward(stackIn_4_1));
           while (var4 != null) {
-            vi.a(param1, var4, 1);
+            vi.writeRequestPacketWithChecksum(param1, var4, 1);
             var4 = (vb) (jl.field_a.nextForward(2));
           }
           if (param0) {

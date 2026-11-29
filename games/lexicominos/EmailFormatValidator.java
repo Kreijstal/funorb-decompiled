@@ -85,7 +85,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_7_0 = DiskArchiveRequest.field_x;
             return stackIn_7_0;
           }
-          stackIn_5_0 = gd.field_j;
+          stackIn_5_0 = FloatingScoreLabel.field_j;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -123,7 +123,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           }
           try {
             if (gj.field_t == param0) {
-              lj.field_b = sa.field_g.requestDirectSocket(MusicPatchEnvelope.field_i, (byte) 121, fl.field_d);
+              lj.field_b = ArchiveLoadStep.field_g.requestDirectSocket(MusicPatchEnvelope.field_i, (byte) 121, fl.field_d);
               gj.field_t = gj.field_t + 1;
             }
             if (gj.field_t == 1) {
@@ -136,7 +136,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               }
             }
             if (gj.field_t == 2) {
-              ContentTransitionDialog.field_X = new BufferedSocket((java.net.Socket) (lj.field_b.result), sa.field_g);
+              ContentTransitionDialog.field_X = new BufferedSocket((java.net.Socket) (lj.field_b.result), ArchiveLoadStep.field_g);
               var2 = new PacketBuffer(13);
               la.a((byte) -48, ni.field_e, var2, WordBoard.field_q, qd.field_b);
               var2.writeByte(15, ~param0);

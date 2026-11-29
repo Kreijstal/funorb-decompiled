@@ -12,7 +12,7 @@ final class TileDropComponent extends IntrusiveNode {
     static int field_j;
     int field_q;
     static volatile int field_h;
-    mk field_t;
+    TileFallConstraint field_t;
     TileDropComponent field_m;
     TileDropComponent field_r;
 
@@ -239,7 +239,7 @@ final class TileDropComponent extends IntrusiveNode {
           if (param0 == this) {
             return;
           }
-          param0.field_k.addLast(param2 ^ -1009899913, new mk(param4, this));
+          param0.field_k.addLast(param2 ^ -1009899913, new TileFallConstraint(param4, this));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -268,7 +268,7 @@ final class TileDropComponent extends IntrusiveNode {
             return null;
           }
           var4_int = 19 / ((-51 - param1) / 53);
-          stackIn_4_0 = vi.b(23793);
+          stackIn_4_0 = vi.buildDecodedRgbSpriteFrames(23793);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

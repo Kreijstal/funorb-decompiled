@@ -182,8 +182,8 @@ abstract class TextLayout {
                 stackIn_43_0 = ((var7 & 4) != 0);
                 jl.field_c = stackIn_43_0;
                 stackIn_46_0 = ((8 & var7) != 0);
-                ul.field_k = stackIn_46_0;
-                if (ul.field_k) {
+                RasterState.field_k = stackIn_46_0;
+                if (RasterState.field_k) {
                 }
               }
               if (GameAppletShell.field_c) {
@@ -259,7 +259,7 @@ abstract class TextLayout {
             if (DelegatingCanvas.field_b == null) {
               if (fb.field_p) {
                 if (vl.b(-92) <= 30000L) {
-                  MusicPatch.field_p = sa.field_h;
+                  MusicPatch.field_p = ArchiveLoadStep.field_h;
                 } else {
                   MusicPatch.field_p = NetworkGameClient.field_t;
                 }

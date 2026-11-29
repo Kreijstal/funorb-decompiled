@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ul extends IntrusiveNode {
+final class RasterState extends IntrusiveNode {
     int field_i;
     int field_l;
     static boolean field_k;
@@ -12,7 +12,7 @@ final class ul extends IntrusiveNode {
     int field_m;
     int field_j;
 
-    final static void a(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
+    final static void rasterizeHalfBlendedRgbTriangle(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -346,7 +346,7 @@ final class ul extends IntrusiveNode {
         }
     }
 
-    final static int a(nc param0, sj param1, int param2, int param3) {
+    final static int findSubmittedScoreRow(nc param0, sj param1, int param2, int param3) {
         int var6 = 0;
         int var7 = 0;
         int stackIn_7_0 = 0;
@@ -371,7 +371,7 @@ final class ul extends IntrusiveNode {
             var4_int = param0.field_m.length;
             var5 = param1.field_n[param3].length / var4_int;
             if (param2 < 44) {
-              ul.a(-76, -113, 52, -107, (int[]) null, 3, 112, 69, -116, -97, 14, -59, 65, 10, -40, 3, 50);
+              RasterState.rasterizeHalfBlendedRgbTriangle(-76, -113, 52, -107, (int[]) null, 3, 112, 69, -116, -97, 14, -59, 65, 10, -40, 3, 50);
             }
             for (var6 = 0; var5 > var6; var6++) {
               boolean decompiledFrameCompleted0 = true;
@@ -414,7 +414,7 @@ final class ul extends IntrusiveNode {
         }
     }
 
-    final void a(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final void captureRasterState(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         this.field_n = param3;
         if (param2 != 0) {
           return;
@@ -431,7 +431,7 @@ final class ul extends IntrusiveNode {
         }
     }
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, byte param3) {
+    final static void loadCommonInterfaceAssets(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, byte param3) {
         RgbSprite var18 = null;
         IndexedSprite[] var5 = null;
         IndexedSprite[][] var6 = null;
@@ -450,10 +450,10 @@ final class ul extends IntrusiveNode {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          LoginPanel.field_I = td.a("commonui", "frame_top", param0, 22306);
-          DisplayMode.field_i = td.a("commonui", "frame_bottom", param0, 22306);
+          LoginPanel.field_I = ArchiveLoadingProgress.loadRgbSpriteFramesByName("commonui", "frame_top", param0, 22306);
+          DisplayMode.field_i = ArchiveLoadingProgress.loadRgbSpriteFramesByName("commonui", "frame_bottom", param0, 22306);
           Lexicominos.field_I = df.a("commonui", "jagex_logo_grey", param0, (byte) -123);
-          ProgressMessageDialog.field_hb = td.a("commonui", "button", param0, 22306);
+          ProgressMessageDialog.field_hb = ArchiveLoadingProgress.loadRgbSpriteFramesByName("commonui", "button", param0, 22306);
           BufferedRandomAccessFile.field_b = ProgressDialog.a("validation", "commonui", -909811167, param0);
           ValidatedTextField.field_T = (BitmapFont) ((Object) MouseWheelInput.a("commonui", "arezzo12", false, param1, param0));
           ResizableModalDialog.field_Q = (BitmapFont) ((Object) MouseWheelInput.a("commonui", "arezzo14", false, param1, param0));
@@ -555,7 +555,7 @@ final class ul extends IntrusiveNode {
         }
     }
 
-    ul() {
+    RasterState() {
     }
 
     static {

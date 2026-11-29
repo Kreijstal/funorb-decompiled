@@ -25,11 +25,11 @@ final class qd {
         vb var8 = new vb(param5, param4, param7, param3, param2, param0);
         jl.field_a.addLast(param1 - 11680, var8);
         if (param1 == 11803) {
-          vi.a(param6, var8, 1);
+          vi.writeRequestPacketWithChecksum(param6, var8, 1);
           return var8;
         }
         qd.a(false);
-        vi.a(param6, var8, 1);
+        vi.writeRequestPacketWithChecksum(param6, var8, 1);
         return var8;
     }
 

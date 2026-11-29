@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hb {
+final class NamedFontLoader {
     static char[] field_a;
 
     public static void clearStaticReferences(byte param0) {
@@ -11,7 +11,7 @@ final class hb {
         field_a = null;
     }
 
-    final static BinaryBitmapFont a(ResourceArchive param0, int param1, String param2, String param3, ResourceArchive param4) {
+    final static BinaryBitmapFont loadBinaryBitmapFontByName(ResourceArchive param0, int param1, String param2, String param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -68,7 +68,7 @@ final class hb {
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void processAccountDialogInput(int param0, boolean param1) {
         if (!param1) {
           field_a = (char[]) null;
           ka.a(2);
@@ -77,7 +77,7 @@ final class hb {
         ka.a(2);
     }
 
-    final static PalettedBitmapFont a(ResourceArchive param0, String param1, String param2, ResourceArchive param3, int param4) {
+    final static PalettedBitmapFont loadCoverageBitmapFontByName(ResourceArchive param0, String param1, String param2, ResourceArchive param3, int param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;

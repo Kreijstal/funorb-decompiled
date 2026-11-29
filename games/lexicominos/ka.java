@@ -42,7 +42,7 @@ final class ka {
         RuntimeException decompiledCaughtException = null;
         var2 = Lexicominos.field_L ? 1 : 0;
         try {
-          CachedArchiveSource.field_A.processPointerInput(NanoFrameTimer.field_g, true, mk.field_m, (byte) 124);
+          CachedArchiveSource.field_A.processPointerInput(NanoFrameTimer.field_g, true, TileFallConstraint.field_m, (byte) 124);
           CachedArchiveSource.field_A.advanceDialogs(true);
           while (IterableNodeHashTable.a((byte) -72)) {
             CachedArchiveSource.field_A.processKeyInput((byte) 86, IsaacRandom.field_b, MouseInputHandler.field_b);

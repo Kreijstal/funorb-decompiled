@@ -190,7 +190,7 @@ final class MenuSelectionInput {
           this.field_e = NetworkGameClient.field_z;
         }
         if (this.field_f != 0 &&
-          ul.field_o != 0) {
+          RasterState.field_o != 0) {
           if (0 >= this.field_c) {
             this.field_c = sf.field_a;
             this.field_g = this.field_f;
@@ -198,7 +198,7 @@ final class MenuSelectionInput {
           this.field_c = this.field_c - 1;
         }
         if (NetworkGameClient.field_z == 0 &&
-          ul.field_o == 0) {
+          RasterState.field_o == 0) {
           this.field_f = 0;
         }
         if (this.field_f == 0 && (this.field_i ||

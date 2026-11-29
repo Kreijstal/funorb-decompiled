@@ -497,26 +497,26 @@ class UiWidget extends IntrusiveNode {
         var5 = this.isFocused(18337) ? 1 : 0;
         if (!param1) {
           if (var5 == 0) {
-            ArchiveSourceManager.field_f = ul.field_o;
+            ArchiveSourceManager.field_f = RasterState.field_o;
             sj.a(0, this.getTooltipText(param3 - 2));
             return param1;
           }
           if (NetworkGameClient.field_z == 0) {
-            ArchiveSourceManager.field_f = ul.field_o;
+            ArchiveSourceManager.field_f = RasterState.field_o;
             sj.a(0, this.getTooltipText(param3 - 2));
             return param1;
           }
           this.blur((byte) -122);
           if (var7 == 0) {
-            ArchiveSourceManager.field_f = ul.field_o;
+            ArchiveSourceManager.field_f = RasterState.field_o;
             sj.a(0, this.getTooltipText(param3 - 2));
             return param1;
           }
         }
-        if (0 != gd.field_l) {
+        if (0 != FloatingScoreLabel.field_l) {
           if (var5 == 0) {
             if (0 == NetworkGameClient.field_z) {
-              if (0 == ul.field_o &&
+              if (0 == RasterState.field_o &&
                 0 != ArchiveSourceManager.field_f) {
                 this.pointerReleased(this, bk.field_b, param2, 0, param0, ResourceArchive.field_e);
                 var8 = ArchiveRequest.field_t;
@@ -528,7 +528,7 @@ class UiWidget extends IntrusiveNode {
                   ArchiveRequest.field_t = null;
                 }
               }
-              ArchiveSourceManager.field_f = ul.field_o;
+              ArchiveSourceManager.field_f = RasterState.field_o;
               sj.a(0, this.getTooltipText(param3 - 2));
               return param1;
             }
@@ -536,13 +536,13 @@ class UiWidget extends IntrusiveNode {
               param1 = false;
             } else {
             }
-            if (0 != ul.field_o) {
-              ArchiveSourceManager.field_f = ul.field_o;
+            if (0 != RasterState.field_o) {
+              ArchiveSourceManager.field_f = RasterState.field_o;
               sj.a(0, this.getTooltipText(param3 - 2));
               return param1;
             }
             if (0 == ArchiveSourceManager.field_f) {
-              ArchiveSourceManager.field_f = ul.field_o;
+              ArchiveSourceManager.field_f = RasterState.field_o;
               sj.a(0, this.getTooltipText(param3 - 2));
               return param1;
             }
@@ -555,20 +555,20 @@ class UiWidget extends IntrusiveNode {
               }
               ArchiveRequest.field_t = null;
             }
-            ArchiveSourceManager.field_f = ul.field_o;
+            ArchiveSourceManager.field_f = RasterState.field_o;
             sj.a(0, this.getTooltipText(param3 - 2));
             return param1;
           }
-          this.handleWheel(bk.field_b, param0, ResourceArchive.field_e, param2, this, -29771, gd.field_l);
+          this.handleWheel(bk.field_b, param0, ResourceArchive.field_e, param2, this, -29771, FloatingScoreLabel.field_l);
         }
         if (0 == NetworkGameClient.field_z) {
-          if (0 != ul.field_o) {
-            ArchiveSourceManager.field_f = ul.field_o;
+          if (0 != RasterState.field_o) {
+            ArchiveSourceManager.field_f = RasterState.field_o;
             sj.a(0, this.getTooltipText(param3 - 2));
             return param1;
           }
           if (0 == ArchiveSourceManager.field_f) {
-            ArchiveSourceManager.field_f = ul.field_o;
+            ArchiveSourceManager.field_f = RasterState.field_o;
             sj.a(0, this.getTooltipText(param3 - 2));
             return param1;
           }
@@ -581,7 +581,7 @@ class UiWidget extends IntrusiveNode {
             }
             ArchiveRequest.field_t = null;
           }
-          ArchiveSourceManager.field_f = ul.field_o;
+          ArchiveSourceManager.field_f = RasterState.field_o;
           sj.a(0, this.getTooltipText(param3 - 2));
           return param1;
         }
@@ -592,13 +592,13 @@ class UiWidget extends IntrusiveNode {
             this.blur((byte) -88);
             if (var7 != 0) {
               param1 = false;
-              if (0 != ul.field_o) {
-                ArchiveSourceManager.field_f = ul.field_o;
+              if (0 != RasterState.field_o) {
+                ArchiveSourceManager.field_f = RasterState.field_o;
                 sj.a(0, this.getTooltipText(param3 - 2));
                 return param1;
               }
               if (0 == ArchiveSourceManager.field_f) {
-                ArchiveSourceManager.field_f = ul.field_o;
+                ArchiveSourceManager.field_f = RasterState.field_o;
                 sj.a(0, this.getTooltipText(param3 - 2));
                 return param1;
               }
@@ -610,19 +610,19 @@ class UiWidget extends IntrusiveNode {
                 }
                 ArchiveRequest.field_t = null;
               }
-              ArchiveSourceManager.field_f = ul.field_o;
+              ArchiveSourceManager.field_f = RasterState.field_o;
               sj.a(0, this.getTooltipText(param3 - 2));
               return param1;
             }
           }
         }
-        if (0 != ul.field_o) {
-          ArchiveSourceManager.field_f = ul.field_o;
+        if (0 != RasterState.field_o) {
+          ArchiveSourceManager.field_f = RasterState.field_o;
           sj.a(0, this.getTooltipText(param3 - 2));
           return param1;
         }
         if (0 == ArchiveSourceManager.field_f) {
-          ArchiveSourceManager.field_f = ul.field_o;
+          ArchiveSourceManager.field_f = RasterState.field_o;
           sj.a(0, this.getTooltipText(param3 - 2));
           return param1;
         }
@@ -634,7 +634,7 @@ class UiWidget extends IntrusiveNode {
           }
           ArchiveRequest.field_t = null;
         }
-        ArchiveSourceManager.field_f = ul.field_o;
+        ArchiveSourceManager.field_f = RasterState.field_o;
         sj.a(0, this.getTooltipText(param3 - 2));
         return param1;
     }

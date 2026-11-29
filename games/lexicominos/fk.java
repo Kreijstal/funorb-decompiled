@@ -45,7 +45,7 @@ class fk extends kb {
         try {
           qa.field_c = AccountServiceResult.a((byte) -63, "");
           qa.field_c.a((byte) 121, false);
-          ul.a(param1, param4, param3, (byte) 109);
+          RasterState.loadCommonInterfaceAssets(param1, param4, param3, (byte) 109);
           if (param2 != 40) {
             fk.clearStaticReferences(false);
           }

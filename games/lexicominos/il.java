@@ -65,18 +65,18 @@ final class il {
           try {
             var6 = null;
             var7 = null;
-            if (sa.field_g.field_t != null) {
-              MusicPatch.field_s = new BufferedRandomAccessFile(sa.field_g.field_t, 5200, 0);
-              sa.field_g.field_t = null;
-              var6 = new SectorCacheStore(255, MusicPatch.field_s, new BufferedRandomAccessFile(sa.field_g.field_o, 12000, 0), 2097152);
+            if (ArchiveLoadStep.field_g.field_t != null) {
+              MusicPatch.field_s = new BufferedRandomAccessFile(ArchiveLoadStep.field_g.field_t, 5200, 0);
+              ArchiveLoadStep.field_g.field_t = null;
+              var6 = new SectorCacheStore(255, MusicPatch.field_s, new BufferedRandomAccessFile(ArchiveLoadStep.field_g.field_o, 12000, 0), 2097152);
             }
             if (null != MusicPatch.field_s) {
               if (bd.field_i == null) {
-                bd.field_i = new BufferedRandomAccessFile[sa.field_g.field_c.length];
+                bd.field_i = new BufferedRandomAccessFile[ArchiveLoadStep.field_g.field_c.length];
               }
               if (null == bd.field_i[param3]) {
-                bd.field_i[param3] = new BufferedRandomAccessFile(sa.field_g.field_c[param3], 12000, 0);
-                sa.field_g.field_c[param3] = null;
+                bd.field_i[param3] = new BufferedRandomAccessFile(ArchiveLoadStep.field_g.field_c[param3], 12000, 0);
+                ArchiveLoadStep.field_g.field_c[param3] = null;
               }
               var7 = new SectorCacheStore(param3, MusicPatch.field_s, bd.field_i[param3], 2097152);
             }

@@ -95,7 +95,7 @@ final class vb extends IntrusiveNode {
           if (jd.isAsciiLetterOrDigit((byte) -16, param1)) {
             return true;
           }
-          var7 = hb.field_a;
+          var7 = NamedFontLoader.field_a;
           var2 = var7;
           var3 = 97 % ((28 - param0) / 61);
           for (var4 = 0; var4 < var7.length; var4++) {

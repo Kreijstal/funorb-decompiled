@@ -101,7 +101,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               if (IntrusiveDequeCursor.field_g == 0) {
                 discarded$3 = this.processAccountUiActions(false, 0, false);
               } else {
-                hb.a(gd.field_l, true);
+                NamedFontLoader.processAccountDialogInput(FloatingScoreLabel.field_l, true);
               }
             }
           }
@@ -158,7 +158,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           MusicPatchPcmStream.a((byte) 22);
         }
         if (null != NanoFrameTimer.field_c) {
-          gd.field_l = NanoFrameTimer.field_c.pollRotation(82);
+          FloatingScoreLabel.field_l = NanoFrameTimer.field_c.pollRotation(82);
         }
         if (bd.c(false)) {
           var3 = ValidatedTextField.p(param1 - 127) * 1200;
@@ -250,7 +250,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           WidgetThemeAndTooltipStyle.field_i = false;
         }
         if (~PacketBuffer.field_i == param1 &&
-          gd.d((byte) -53)) {
+          FloatingScoreLabel.pollMasterArchiveIndex((byte) -53)) {
           PacketBuffer.field_i = 1;
         }
         if (1 == PacketBuffer.field_i) {
@@ -303,7 +303,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             de.field_b = fb.b(12898);
             jh.field_c = InteractiveWidget.g(0);
           }
-          NodeHashTableIterator.a(ej.field_d, param1 ^ 0, de.field_b, jh.field_c);
+          NodeHashTableIterator.prepareStartupLogoAnimation(ej.field_d, param1 ^ 0, de.field_b, jh.field_c);
           GzipDecompressor.field_a = null;
           DisplayMode.field_h = null;
           ej.field_d = null;
@@ -335,10 +335,10 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (PacketBuffer.field_i == 13) {
           var3Lifetime2 = 1;
-          if (gd.field_i != null) {
-            stackIn_138_0 = (!gd.field_i.a(-71)) ? 0 : 1;
+          if (FloatingScoreLabel.field_i != null) {
+            stackIn_138_0 = (!FloatingScoreLabel.field_i.pollArchiveLoadSteps(-71)) ? 0 : 1;
             var3Lifetime2 = stackIn_138_0;
-            ModalDialog.a(param1 + 17, gd.field_i.field_f, gd.field_i.field_c);
+            ModalDialog.a(param1 + 17, FloatingScoreLabel.field_i.field_f, FloatingScoreLabel.field_i.field_c);
           }
           if (var3Lifetime2 != 0) {
             PacketBuffer.field_i = 20;
@@ -539,7 +539,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           int var5_intLifetime1;
           int var5_intLifetime2;
           var8 = Lexicominos.field_L ? 1 : 0;
-          var4 = qk.a(DebouncedFieldValidator.field_e, param2, param1 + param1, gd.field_l);
+          var4 = qk.a(DebouncedFieldValidator.field_e, param2, param1 + param1, FloatingScoreLabel.field_l);
           if (var4 == 0) {
             throw new IllegalStateException();
           }
@@ -717,7 +717,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                                 return;
                               }
                               if (var2 == 18) {
-                                NodeHashTableIterator.a((byte) -117);
+                                NodeHashTableIterator.handleLoginCapabilityReset((byte) -117);
                                 return;
                               }
                               uj.a("MGS1: " + StandardContentDialog.h(param0 ^ 6689), (Throwable) null, 1);

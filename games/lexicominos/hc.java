@@ -62,19 +62,19 @@ final class hc extends ui {
             wh.field_d = null;
             if (param5 != null) {
               var9 = 0;
-              of.field_a.position = 0;
+              TileDropGraphBuilder.field_a.position = 0;
               if (param6) {
                 var9 = var9 | 1;
               }
-              of.field_a.writeInt(IndexedSpriteState.field_a.nextInt(), -32287);
-              of.field_a.writeInt(IndexedSpriteState.field_a.nextInt(), -32287);
-              of.field_a.writePrefixedString((byte) -38, var14);
-              of.field_a.writePrefixedString((byte) -38, var8);
+              TileDropGraphBuilder.field_a.writeInt(IndexedSpriteState.field_a.nextInt(), -32287);
+              TileDropGraphBuilder.field_a.writeInt(IndexedSpriteState.field_a.nextInt(), -32287);
+              TileDropGraphBuilder.field_a.writePrefixedString((byte) -38, var14);
+              TileDropGraphBuilder.field_a.writePrefixedString((byte) -38, var8);
               var15 = (CharSequence) ((Object) param5);
-              of.field_a.writePrefixedString((byte) -38, ImageProducerRasterBuffer.a(var15, param3 + 30742));
-              of.field_a.writeShort(param3 + 30884, param1);
-              of.field_a.writeByte(param0, -1);
-              of.field_a.writeByte(var9, param3 + 30761);
+              TileDropGraphBuilder.field_a.writePrefixedString((byte) -38, ImageProducerRasterBuffer.a(var15, param3 + 30742));
+              TileDropGraphBuilder.field_a.writeShort(param3 + 30884, param1);
+              TileDropGraphBuilder.field_a.writeByte(param0, -1);
+              TileDropGraphBuilder.field_a.writeByte(var9, param3 + 30761);
               SpriteGeometry.field_q.writeByte(18, -1);
               SpriteGeometry.field_q.position = SpriteGeometry.field_q.position + 2;
               var10 = SpriteGeometry.field_q.position;
@@ -83,13 +83,13 @@ final class hc extends ui {
                 var11_ref_String = "";
               }
               SpriteGeometry.field_q.writeTerminatedString(var11_ref_String, (byte) 0);
-              wc.a(ArchiveNetworkClient.field_m, SpriteGeometry.field_q, ContentTransitionDialog.field_T, (byte) 111, of.field_a);
+              wc.a(ArchiveNetworkClient.field_m, SpriteGeometry.field_q, ContentTransitionDialog.field_T, (byte) 111, TileDropGraphBuilder.field_a);
               SpriteGeometry.field_q.backpatchShortLength(SpriteGeometry.field_q.position - var10, (byte) 26);
             } else {
-              of.field_a.position = 0;
-              of.field_a.writeInt(IndexedSpriteState.field_a.nextInt(), param3 ^ 1591);
-              of.field_a.writeInt(IndexedSpriteState.field_a.nextInt(), -32287);
-              stackIn_11_0 = of.field_a;
+              TileDropGraphBuilder.field_a.position = 0;
+              TileDropGraphBuilder.field_a.writeInt(IndexedSpriteState.field_a.nextInt(), param3 ^ 1591);
+              TileDropGraphBuilder.field_a.writeInt(IndexedSpriteState.field_a.nextInt(), -32287);
+              stackIn_11_0 = TileDropGraphBuilder.field_a;
               stackIn_11_1 = -38;
               if (!param4.a(15738)) {
                 stackIn_12_2 = "";
@@ -97,7 +97,7 @@ final class hc extends ui {
                 stackIn_12_2 = var14;
               }
               ((PacketBuffer) (Object) stackIn_11_0).writePrefixedString((byte) stackIn_11_1, stackIn_12_2);
-              stackIn_14_0 = of.field_a;
+              stackIn_14_0 = TileDropGraphBuilder.field_a;
               stackIn_14_1 = -38;
               if (param2.a(15738)) {
                 stackIn_15_2 = var8;
@@ -108,7 +108,7 @@ final class hc extends ui {
               SpriteGeometry.field_q.writeByte(16, -1);
               SpriteGeometry.field_q.position = SpriteGeometry.field_q.position + 1;
               var9 = SpriteGeometry.field_q.position;
-              wc.a(ArchiveNetworkClient.field_m, SpriteGeometry.field_q, ContentTransitionDialog.field_T, (byte) 111, of.field_a);
+              wc.a(ArchiveNetworkClient.field_m, SpriteGeometry.field_q, ContentTransitionDialog.field_T, (byte) 111, TileDropGraphBuilder.field_a);
               SpriteGeometry.field_q.backpatchByteLength(SpriteGeometry.field_q.position - var9, (byte) -128);
             }
             WhirlpoolHasher.a(-1, param3 ^ 30761);
@@ -127,7 +127,7 @@ final class hc extends ui {
               AgeValidator.field_m = GameMenuController.field_l;
             } else {
               if (var9Lifetime1 == 248) {
-                sa.setAppletStartupMarker((byte) 108, RichTextLayout.c(-14047));
+                ArchiveLoadStep.setAppletStartupMarker((byte) 108, RichTextLayout.c(-14047));
                 MusicPatch.field_p = IntHashTable.field_d;
                 ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-88);
                 fb.field_p = false;
@@ -180,7 +180,7 @@ final class hc extends ui {
           if (null == DelegatingCanvas.field_b) {
             if (fb.field_p) {
               if (vl.b(-116) <= 30000L) {
-                MusicPatch.field_p = sa.field_h;
+                MusicPatch.field_p = ArchiveLoadStep.field_h;
               } else {
                 MusicPatch.field_p = NetworkGameClient.field_t;
               }
@@ -265,7 +265,7 @@ final class hc extends ui {
         if (param0 != -1980) {
           field_eb = (ResourceArchive) null;
         }
-        return gd.field_o - me.field_v;
+        return FloatingScoreLabel.field_o - me.field_v;
     }
 
     public static void releaseDeclaredStaticReferences(int param0) {

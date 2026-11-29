@@ -98,7 +98,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_P = new InteractiveWidget(ProxySocketConnector.field_g, (WidgetEventListener) null);
         this.field_E.field_q = ValidatedTextField.field_Q;
         this.field_G.field_q = field_L;
-        this.field_K.field_q = mk.field_l;
+        this.field_K.field_q = TileFallConstraint.field_l;
         this.field_O.field_q = WeightedLruCache.field_f;
         this.field_D.field_q = DisplayNameSelectionPanel.field_C;
         this.field_M.field_q = ProxyAuthenticationRequiredException.field_b;
@@ -123,7 +123,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_O.field_i = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = MouseInputHandler.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup((byte) 38), this.getLinkCloseMarkup(14359)}, di.field_y, false);
         int var3 = 20;
-        var3 = var3 + this.addLabeledField(170, 170, sa.field_a, this.field_G, var3);
+        var3 = var3 + this.addLabeledField(170, 170, ArchiveLoadStep.field_a, this.field_G, var3);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(20, "", true, 170, var3, LoginPanel.field_C, this.field_K) + 5);
         var3 = var3 + this.addLabeledField(170, 170, p.field_b, this.field_O, var3);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, sc.field_a, ProgressMessageDialog.field_nb, var3, this.field_D, 10000536) + 5);

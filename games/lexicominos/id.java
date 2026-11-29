@@ -285,7 +285,7 @@ class id extends DefaultTextWidgetRenderer {
             }
           }
           me.field_v = -(var3_intLifetime1 >> 1) + CrossfadingMidiPcmStream.field_D;
-          gd.field_o = -(var3_intLifetime1 >> 1) + CrossfadingMidiPcmStream.field_D + var3_intLifetime1;
+          FloatingScoreLabel.field_o = -(var3_intLifetime1 >> 1) + CrossfadingMidiPcmStream.field_D + var3_intLifetime1;
           ByteArrayPoolSupport.field_b = (oh.field_b + DisplayMode.field_l << 1) * RichTextWidget.field_H.field_h;
           for (var5Lifetime2 = 0; var5Lifetime2 < MouseWheelInput.field_g.length; var5Lifetime2++) {
             stackIn_112_0 = ByteArrayPoolSupport.field_b;

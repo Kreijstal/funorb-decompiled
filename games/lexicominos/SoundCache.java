@@ -69,11 +69,11 @@ final class SoundCache {
     }
 
     final static void pushRasterState(byte param0) {
-        ul var1 = (ul) (pb.field_k.removeLast(31334));
+        RasterState var1 = (RasterState) (pb.field_k.removeLast(31334));
         if (var1 == null) {
-          var1 = new ul();
+          var1 = new RasterState();
         }
-        var1.a(SoftwareRasterizer.field_b, SoftwareRasterizer.field_e, 0, SoftwareRasterizer.field_a, SoftwareRasterizer.field_c, SoftwareRasterizer.field_f, SoftwareRasterizer.field_h, SoftwareRasterizer.field_g);
+        var1.captureRasterState(SoftwareRasterizer.field_b, SoftwareRasterizer.field_e, 0, SoftwareRasterizer.field_a, SoftwareRasterizer.field_c, SoftwareRasterizer.field_f, SoftwareRasterizer.field_h, SoftwareRasterizer.field_g);
         if (param0 < -110) {
           vb.field_m.addLast(103, var1);
           return;

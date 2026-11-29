@@ -10,7 +10,7 @@ final class rb {
 
     final static void a(byte param0, String param1) {
         try {
-          sa.a((byte) 68, param1);
+          ArchiveLoadStep.setLoginIdentifier((byte) 68, param1);
           int var2_int = -34 / ((-25 - param0) / 58);
           m.a(DualLinkNode.field_o, -127, false);
         } catch (RuntimeException runtimeException) {

@@ -109,15 +109,15 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           DropTargetWidgetContainer.field_F[0] = IndexedSpriteState.field_a.nextInt();
           DropTargetWidgetContainer.field_F[1] = IndexedSpriteState.field_a.nextInt();
           DropTargetWidgetContainer.field_F[2] = (int)(LoginPanel.field_M >> 32);
-          of.field_a.position = 0;
+          TileDropGraphBuilder.field_a.position = 0;
           DropTargetWidgetContainer.field_F[3] = (int)LoginPanel.field_M;
-          of.field_a.writeInt(DropTargetWidgetContainer.field_F[0], param3 ^ 32335);
-          of.field_a.writeInt(DropTargetWidgetContainer.field_F[1], -32287);
-          of.field_a.writeInt(DropTargetWidgetContainer.field_F[2], -32287);
-          of.field_a.writeInt(DropTargetWidgetContainer.field_F[3], -32287);
-          SpriteGeometry.a(93, of.field_a);
-          of.field_a.writeShort(89, param4);
-          param2.a(of.field_a, 7895);
+          TileDropGraphBuilder.field_a.writeInt(DropTargetWidgetContainer.field_F[0], param3 ^ 32335);
+          TileDropGraphBuilder.field_a.writeInt(DropTargetWidgetContainer.field_F[1], -32287);
+          TileDropGraphBuilder.field_a.writeInt(DropTargetWidgetContainer.field_F[2], -32287);
+          TileDropGraphBuilder.field_a.writeInt(DropTargetWidgetContainer.field_F[3], -32287);
+          SpriteGeometry.a(93, TileDropGraphBuilder.field_a);
+          TileDropGraphBuilder.field_a.writeShort(89, param4);
+          param2.a(TileDropGraphBuilder.field_a, 7895);
           SpriteGeometry.field_q.position = 0;
           if (param1) {
             SpriteGeometry.field_q.writeByte(18, -1);
@@ -150,7 +150,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (null != og.field_b) {
             SpriteGeometry.field_q.writePrefixedString((byte) -38, og.field_b);
           }
-          wc.a(ArchiveNetworkClient.field_m, SpriteGeometry.field_q, ContentTransitionDialog.field_T, (byte) 111, of.field_a);
+          wc.a(ArchiveNetworkClient.field_m, SpriteGeometry.field_q, ContentTransitionDialog.field_T, (byte) 111, TileDropGraphBuilder.field_a);
           SpriteGeometry.field_q.backpatchShortLength(-var5_int + SpriteGeometry.field_q.position, (byte) 26);
           if (param3 != -82) {
             field_f = (String) null;

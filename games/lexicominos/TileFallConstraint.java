@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mk extends IntrusiveNode {
+final class TileFallConstraint extends IntrusiveNode {
     int field_i;
     static String field_l;
     static volatile long field_j;
@@ -9,7 +9,7 @@ final class mk extends IntrusiveNode {
     TileDropComponent field_k;
     static BinaryBitmapFont field_h;
 
-    final static void a(int param0) {
+    final static void finishOfflineStartup(int param0) {
         if (!qg.field_d) {
           throw new IllegalStateException();
         }
@@ -27,7 +27,7 @@ final class mk extends IntrusiveNode {
         field_h = null;
     }
 
-    mk(int param0, TileDropComponent param1) {
+    TileFallConstraint(int param0, TileDropComponent param1) {
         try {
           this.field_i = param0;
           this.field_k = param1;

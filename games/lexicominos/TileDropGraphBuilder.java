@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class of {
+final class TileDropGraphBuilder {
     static PacketBuffer field_a;
     static String field_b;
     static String field_c;
@@ -15,7 +15,7 @@ final class of {
         }
     }
 
-    final static IntrusiveDeque a(char[][] param0, int param1, TileDropComponent param2) {
+    final static IntrusiveDeque buildTileFallConstraintGraph(char[][] param0, int param1, TileDropComponent param2) {
         int var7 = 0;
         int var10 = 0;
         TileDropComponent stackIn_12_0 = null;

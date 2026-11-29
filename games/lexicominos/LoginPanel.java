@@ -227,7 +227,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                     ValidationStatusIcon.i(param2 ^ -215531225);
                   }
                 } else {
-                  vi.a((byte) 115);
+                  vi.setAccountDialogDismissedStatus((byte) 115);
                 }
               }
             }

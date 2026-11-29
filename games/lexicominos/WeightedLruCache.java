@@ -16,7 +16,7 @@ final class WeightedLruCache {
         Object var1 = null;
         var1 = DraggableWidgetContainer.field_M;
         synchronized (var1) {
-          ul.field_o = NameSuggestionsPanel.field_I;
+          RasterState.field_o = NameSuggestionsPanel.field_I;
           ProgressMessageDialog.field_eb = ProgressMessageDialog.field_eb + 1;
           bk.field_b = MidiNoteMask.field_i;
           ResourceArchive.field_e = TileDropComponent.field_h;

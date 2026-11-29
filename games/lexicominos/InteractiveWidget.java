@@ -109,9 +109,9 @@ class InteractiveWidget extends UiWidget {
         try {
           super.updatePointer(param0, param1, param2, param3);
           if (this.field_h != 0 &&
-            this.field_h != ul.field_o) {
+            this.field_h != RasterState.field_o) {
             if (this.containsPointer(ResourceArchive.field_e, bk.field_b, param3, param2, (byte) -115) &&
-              ul.field_o == 0) {
+              RasterState.field_o == 0) {
               this.activateFromInput(-23287, -param2 + ResourceArchive.field_e, this.field_h, bk.field_b - param3);
             }
             this.pointerReleased(param1, bk.field_b, param2, 0, param3, ResourceArchive.field_e);

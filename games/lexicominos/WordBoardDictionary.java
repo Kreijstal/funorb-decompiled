@@ -295,7 +295,7 @@ final class WordBoardDictionary {
           if (var6 == null) {
             stackIn_21_1 = KeyboardInputHandler.field_a;
           } else {
-            stackIn_21_1 = hb.a(param1, 246, "", ef.a((CharSequence) (var6), (byte) -82), param0);
+            stackIn_21_1 = NamedFontLoader.loadBinaryBitmapFontByName(param1, 246, "", ef.a((CharSequence) (var6), (byte) -82), param0);
           }
           this.field_f = stackIn_21_1;
           var8 = -1;

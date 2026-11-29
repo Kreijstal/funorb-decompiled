@@ -399,7 +399,7 @@ final class ce {
           stackIn_258_1 = !(param0);
           var2Lifetime55 = ArchiveIndex.a(stackIn_257_0, stackIn_258_1);
           if (null != var2Lifetime55) {
-            td.field_g = ni.a((byte) -55, var2Lifetime55);
+            ArchiveLoadingProgress.field_g = ni.a((byte) -55, var2Lifetime55);
           }
           var2Lifetime56 = ArchiveIndex.a("xquest", true);
           if (null != var2Lifetime56) {
@@ -431,7 +431,7 @@ final class ce {
           stackIn_291_1 = !(param0);
           var2Lifetime62 = ArchiveIndex.a(stackIn_290_0, stackIn_291_1);
           if (var2Lifetime62 != null) {
-            sa.field_c = var2Lifetime62[0] & 255;
+            ArchiveLoadStep.field_c = var2Lifetime62[0] & 255;
           }
           var2Lifetime63 = ArchiveIndex.a("keycode_antirotate_1", true);
           if (null != var2Lifetime63) {

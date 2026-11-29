@@ -284,7 +284,7 @@ final class GameMenuController {
           var8 = var8 + (128 + KeyboardInputHandler.field_a.field_E);
           var9 = hc.field_ib[this.field_e];
           if (var6 != 0) {
-            var9 = of.field_b;
+            var9 = TileDropGraphBuilder.field_b;
             var10 = var9;
             var10Lifetime2 = var9;
           }
@@ -1424,7 +1424,7 @@ final class GameMenuController {
                   var2 = PcmOutputWorker.field_a;
                   var14 = DraggableWidgetContainer.field_N.field_j[LabeledWidgetContainer.field_I];
                   var19 = DraggableWidgetContainer.field_N.field_n[LabeledWidgetContainer.field_I];
-                  var6 = ul.a(AccountRequestState.field_d, DraggableWidgetContainer.field_N, param0 ^ 52, LabeledWidgetContainer.field_I);
+                  var6 = RasterState.findSubmittedScoreRow(AccountRequestState.field_d, DraggableWidgetContainer.field_N, param0 ^ 52, LabeledWidgetContainer.field_I);
                   var7 = 38;
                   for (var8_int = 0; 10 > var8_int; var8_int++) {
                     if (var14[var8_int] != null) {
@@ -1559,25 +1559,25 @@ final class GameMenuController {
                         var2_intLifetime1 = pa.field_d + (pa.field_d >> 1);
                         var3 = 40;
                         jh.field_d.drawParagraph(RichTextLayout.field_n, 40, -jh.field_d.field_E + var3, 254, 1000, 0, -1, 0, 0, var2_intLifetime1);
-                        mk.field_h.drawRightAligned(MusicPatchNode.field_D, 294, SoftwareRasterizer.field_a - 10, 0, -1);
+                        TileFallConstraint.field_h.drawRightAligned(MusicPatchNode.field_D, 294, SoftwareRasterizer.field_a - 10, 0, -1);
                       } else {
                         if (this.field_d == 9) {
                           var2_intLifetime1 = (pa.field_d >> 1) + pa.field_d;
                           var3 = 40;
                           jh.field_d.drawParagraph(TriangleMesh.field_D, 40, -jh.field_d.field_E + var3, 254, 1000, 0, -1, 0, 0, var2_intLifetime1);
-                          mk.field_h.drawRightAligned(NanoFrameTimer.field_k, 294, -10 + SoftwareRasterizer.field_a, 0, -1);
+                          TileFallConstraint.field_h.drawRightAligned(NanoFrameTimer.field_k, 294, -10 + SoftwareRasterizer.field_a, 0, -1);
                         } else {
                           if (this.field_d == 10) {
                             var2_intLifetime1 = pa.field_d + (pa.field_d >> 1);
                             var3 = 40;
                             jh.field_d.drawParagraph(tf.field_b, 40, var3 - jh.field_d.field_E, 254, 1000, 0, -1, 0, 0, var2_intLifetime1);
-                            mk.field_h.drawRightAligned(bl.field_a, 294, SoftwareRasterizer.field_a - 10, 0, -1);
+                            TileFallConstraint.field_h.drawRightAligned(bl.field_a, 294, SoftwareRasterizer.field_a - 10, 0, -1);
                           } else {
                             if ((this.field_d == 11)) {
                               var2_intLifetime1 = (pa.field_d >> 1) + pa.field_d;
                               var3 = 40;
                               jh.field_d.drawParagraph(RichTextLayout.field_q, 40, -jh.field_d.field_E + var3, 254, 1000, 0, -1, 0, 0, var2_intLifetime1);
-                              mk.field_h.drawRightAligned(ModalDialogHost.field_E, 294, -10 + SoftwareRasterizer.field_a, 0, -1);
+                              TileFallConstraint.field_h.drawRightAligned(ModalDialogHost.field_E, 294, -10 + SoftwareRasterizer.field_a, 0, -1);
                             }
                           }
                         }
@@ -1591,12 +1591,12 @@ final class GameMenuController {
                         var3 = var3 + var2_intLifetime1 * jh.field_d.drawParagraph(var6_ref_String, 40, var3 - jh.field_d.field_E, 254, 1000, 0, -1, 0, 0, var2_intLifetime1);
                         var3 = var3 + var2_intLifetime1;
                       }
-                      mk.field_h.drawRightAligned(ModalDialogHost.field_E, 294, SoftwareRasterizer.field_a - 10, 0, -1);
+                      TileFallConstraint.field_h.drawRightAligned(ModalDialogHost.field_E, 294, SoftwareRasterizer.field_a - 10, 0, -1);
                     }
                     decompiledFrameRemainder1 = false;
                   }
                   else {
-                    mk.field_h.drawRightAligned(NanoFrameTimer.field_k, 294, -10 + SoftwareRasterizer.field_a, 0, -1);
+                    TileFallConstraint.field_h.drawRightAligned(NanoFrameTimer.field_k, 294, -10 + SoftwareRasterizer.field_a, 0, -1);
                   }
                 }
               } else {
@@ -1657,7 +1657,7 @@ final class GameMenuController {
         String[] var8 = null;
         String[] var9 = null;
         int var10 = 0;
-        gd var11 = null;
+        FloatingScoreLabel var11 = null;
         String var12 = null;
         int var2_intLifetime1;
         int var3Lifetime1;
@@ -1694,7 +1694,7 @@ final class GameMenuController {
                     var3 = var3 + var2_int * jh.field_d.drawParagraph(var12, 12, var3 - jh.field_d.field_E, 278, 1000, 0, -1, 0, 0, var2_int);
                     var3 = var3 + var2_int;
                   }
-                  mk.field_h.drawString(bl.field_a, 12, -10 + SoftwareRasterizer.field_a, 0, -1);
+                  TileFallConstraint.field_h.drawString(bl.field_a, 12, -10 + SoftwareRasterizer.field_a, 0, -1);
                 }
               } else {
                 var2_intLifetime2 = 18;
@@ -1708,7 +1708,7 @@ final class GameMenuController {
                   var3Lifetime1 = var3Lifetime1 + var2_intLifetime2;
                   var10++;
                 }
-                mk.field_h.drawString(MusicPatchNode.field_D, 12, SoftwareRasterizer.field_a - 10, 0, -1);
+                TileFallConstraint.field_h.drawString(MusicPatchNode.field_D, 12, SoftwareRasterizer.field_a - 10, 0, -1);
               }
               decompiledFrameRemainder0 = false;
             }
@@ -1726,11 +1726,11 @@ final class GameMenuController {
               }
               eh.a(0, SocketConnector.field_c, 10 + 24 * ((12 - sj.field_l.length()) / 2), 0, sj.field_l, var2_intLifetime1);
               eh.a(0, SocketConnector.field_c, 10 + (-PackedWordDictionary.field_a.length() + 12) / 2 * 24, 0, PackedWordDictionary.field_a, 24 + var2_intLifetime1);
-              eh.a(0, SocketConnector.field_c, 10 + 24 * ((-td.field_g.length() + 12) / 2), param0 - 48, td.field_g, 48 + var2_intLifetime1);
-              var11 = (gd) (this.field_m.field_j.beginForward(true));
+              eh.a(0, SocketConnector.field_c, 10 + 24 * ((-ArchiveLoadingProgress.field_g.length() + 12) / 2), param0 - 48, ArchiveLoadingProgress.field_g, 48 + var2_intLifetime1);
+              var11 = (FloatingScoreLabel) (this.field_m.field_j.beginForward(true));
               while (var11 != null) {
-                var11.a((byte) -34);
-                var11 = (gd) (this.field_m.field_j.nextForward(2));
+                var11.drawScoreLabel((byte) -34);
+                var11 = (FloatingScoreLabel) (this.field_m.field_j.nextForward(2));
               }
               SoftwareRasterizer.resetClip();
             }

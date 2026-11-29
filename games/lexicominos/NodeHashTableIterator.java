@@ -15,35 +15,35 @@ final class NodeHashTableIterator implements Iterator {
         this.nextBucketIndex = 1;
         this.nextNode = this.table.buckets[0].next;
         if (param0 < 61) {
-          NodeHashTableIterator.a((char[][]) null, -45, (int[][]) null);
+          NodeHashTableIterator.calculateAndApplyTileDropOffsets((char[][]) null, -45, (int[][]) null);
         }
     }
 
-    final static void a(char[][] param0, int param1, int[][] param2) {
+    final static void calculateAndApplyTileDropOffsets(char[][] param0, int param1, int[][] param2) {
         TileDropComponent var11 = null;
         IntrusiveDeque var4 = null;
         TileDropComponent[] var5 = null;
         int var6 = 0;
         TileDropComponent var7 = null;
         IntrusiveDeque var8 = null;
-        mk var9 = null;
+        TileFallConstraint var9 = null;
         int var10 = Lexicominos.field_L ? 1 : 0;
         try {
           var11 = new TileDropComponent();
-          var4 = of.a(param0, 0, var11);
-          var5 = sa.a(param1, var4);
+          var4 = TileDropGraphBuilder.buildTileFallConstraintGraph(param0, 0, var11);
+          var5 = ArchiveLoadStep.initializeTileDropHeap(param1, var4);
           var11.field_q = 0;
           for (var6 = var5.length; var6 > 0; var6--) {
             var7 = var5[0];
             var7.removeFromPriorityHeap(param1 ^ -3, var5);
             var8 = var7.field_k;
-            var9 = (mk) (var8.beginForward(true));
+            var9 = (TileFallConstraint) (var8.beginForward(true));
             while (var9 != null) {
               if (!(var9.field_k.field_q <= var7.field_q + var9.field_i)) {
                 var9.field_k.field_q = var9.field_i + var7.field_q;
                 var9.field_k.siftUpByFallDistance(120, var5);
               }
-              var9 = (mk) (var8.nextForward(param1 + 2));
+              var9 = (TileFallConstraint) (var8.nextForward(param1 + 2));
             }
           }
           WordBoard.applyTileDropOffsets(var4, param0, param2, 11882);
@@ -81,7 +81,7 @@ final class NodeHashTableIterator implements Iterator {
         return true;
     }
 
-    final static void a(ResourceArchive param0, int param1, PcmStreamMixer param2, int param3) {
+    final static void prepareStartupLogoAnimation(ResourceArchive param0, int param1, PcmStreamMixer param2, int param3) {
         try {
           tf.field_c = ValidatedTextField.p(-124) * param3 / 1000;
           SpriteGeometry.a(param1 ^ param1, param0);
@@ -176,8 +176,8 @@ final class NodeHashTableIterator implements Iterator {
         }
     }
 
-    final static void a(byte param0) {
-        ul.field_k = false;
+    final static void handleLoginCapabilityReset(byte param0) {
+        RasterState.field_k = false;
         ig.field_a.readUnsignedByte(true);
         int var1 = -124 % ((param0 - 77) / 38);
     }
@@ -200,10 +200,10 @@ final class NodeHashTableIterator implements Iterator {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearIteratorSupportString(int param0) {
         field_d = null;
         if (param0 != -30230) {
-          NodeHashTableIterator.a((byte) -80);
+          NodeHashTableIterator.handleLoginCapabilityReset((byte) -80);
         }
     }
 

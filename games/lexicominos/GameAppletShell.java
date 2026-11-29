@@ -311,7 +311,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             !MouseWheelInput.field_d) {
             SectorCacheStore.field_b = true;
             if (eh.field_a &&
-              -mk.field_j + rf.correctedCurrentTimeMillis(0) > 1000L) {
+              -TileFallConstraint.field_j + rf.correctedCurrentTimeMillis(0) > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
                 if (MenuSelectionInput.field_j > var2.width) {
@@ -430,7 +430,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           vi.field_j = true;
           SectorCacheStore.field_b = true;
           EditableTextField.field_O = false;
-          mk.field_j = rf.correctedCurrentTimeMillis(0);
+          TileFallConstraint.field_j = rf.correctedCurrentTimeMillis(0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -89,7 +89,7 @@ final class m {
           Throwable decompiledCaughtException = null;
           try {
             if (PlatformTaskDispatcher.field_b.startsWith("win") &&
-              ul.openHttpUrlOnWindows(param2, 14080)) {
+              RasterState.openHttpUrlOnWindows(param2, 14080)) {
               return;
             }
             if (!param1) {

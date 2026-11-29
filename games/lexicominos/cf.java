@@ -36,7 +36,7 @@ class cf extends DualLinkNode {
 
     final static void a(WordBoard param0, byte param1) {
         try {
-          NodeHashTableIterator.a(param0.field_w, 0, param0.field_F);
+          NodeHashTableIterator.calculateAndApplyTileDropOffsets(param0.field_w, 0, param0.field_F);
           if (param1 != 50) {
             WordBoard var3 = (WordBoard) null;
             cf.a((WordBoard) null, (byte) -22);

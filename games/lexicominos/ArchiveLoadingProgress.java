@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class td {
+final class ArchiveLoadingProgress {
     static String field_g;
     static String field_b;
     private int field_h;
     String field_f;
     private int field_d;
-    private sa[] field_a;
+    private ArchiveLoadStep[] field_a;
     private int field_e;
     float field_c;
 
-    final static RgbSprite[] a(String param0, String param1, ResourceArchive param2, int param3) {
+    final static RgbSprite[] loadRgbSpriteFramesByName(String param0, String param1, ResourceArchive param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -28,7 +28,7 @@ final class td {
         try {
           if (param3 != 22306) {
             var6 = (int[]) null;
-            td.a((int[]) null, false);
+            ArchiveLoadingProgress.pollIncomingGamePacket((int[]) null, false);
           }
           var4_int = param2.getGroupIdByName(param0, (byte) -89);
           var5 = param2.getFileIdByName(param1, -27964, var4_int);
@@ -60,7 +60,7 @@ final class td {
         }
     }
 
-    final static boolean a(int[] param0, boolean param1) {
+    final static boolean pollIncomingGamePacket(int[] param0, boolean param1) {
         int var5_int = 0;
         int var6 = 0;
         IntrusiveDeque stackIn_12_0 = null;
@@ -153,7 +153,7 @@ final class td {
         }
     }
 
-    final static void a(int param0, int[] param1, int param2, byte[] param3, int param4) {
+    final static void groupBucketedFacesByPriority(int param0, int[] param1, int param2, byte[] param3, int param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -213,7 +213,7 @@ final class td {
         }
     }
 
-    private final void a(byte param0, sa param1, int param2) {
+    private final void updateDisplayedLoadProgress(byte param0, ArchiveLoadStep param1, int param2) {
         float var4_float = 0.0f;
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
@@ -246,10 +246,10 @@ final class td {
         }
     }
 
-    final boolean a(int param0) {
-        sa var2;
+    final boolean pollArchiveLoadSteps(int param0) {
+        ArchiveLoadStep var2;
         int var3;
-        sa var4;
+        ArchiveLoadStep var4;
         var3 = Lexicominos.field_L ? 1 : 0;
         if (param0 > -38) {
           this.field_e = -36;
@@ -258,24 +258,24 @@ final class td {
           var4 = this.field_a[this.field_h];
           var2 = var4;
           if (!var4.field_d.ensureIndexLoaded(88)) {
-            this.a((byte) 37, var4, 0);
+            this.updateDisplayedLoadProgress((byte) 37, var4, 0);
             return false;
           }
           if (var4.field_i >= 0 &&
             !var4.field_d.tryLoadGroup(5, var4.field_i)) {
-            this.a((byte) 37, var2, var4.field_d.getGroupLoadPercent((byte) -91, var4.field_i));
+            this.updateDisplayedLoadProgress((byte) 37, var2, var4.field_d.getGroupLoadPercent((byte) -91, var4.field_i));
             return false;
           }
           if (var4.field_f != null &&
             !var4.field_d.tryLoadGroupByName(var4.field_f, 10762)) {
-            this.a((byte) 37, var2, var4.field_d.getGroupLoadPercentByName(var4.field_f, (byte) 121));
+            this.updateDisplayedLoadProgress((byte) 37, var2, var4.field_d.getGroupLoadPercentByName(var4.field_f, (byte) 121));
             return false;
           }
           if (var4.field_i < 0 &&
             var4.field_f == null &&
             var4.field_e != null &&
             !var4.field_d.tryLoadAllGroups((byte) -126)) {
-            this.a((byte) 37, var2, var4.field_d.getArchiveLoadPercent(false));
+            this.updateDisplayedLoadProgress((byte) 37, var2, var4.field_d.getArchiveLoadPercent(false));
             return false;
           }
           this.field_h = this.field_h + 1;
@@ -283,7 +283,7 @@ final class td {
         return true;
     }
 
-    private td() throws Throwable {
+    private ArchiveLoadingProgress() throws Throwable {
         throw new Error();
     }
 
