@@ -12,10 +12,10 @@ abstract class SpriteState extends DualLinkNode {
     int field_A;
     static String field_w;
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
-        this.b(-76, param3, param0 << 5, param1 << 8, param2);
+    final void drawScaledRotatedSprite(int param0, int param1, int param2, int param3, int param4) {
+        this.drawTransformedSpriteAt(-76, param3, param0 << 5, param1 << 8, param2);
         if (param4 != -1271909436) {
-          this.a(-8, 64, 41, -87, -94);
+          this.drawScaledRotatedSprite(-8, 64, 41, -87, -94);
         }
     }
 
@@ -26,7 +26,7 @@ abstract class SpriteState extends DualLinkNode {
         field_w = null;
     }
 
-    final void b(int param0, int param1, int param2, int param3, int param4) {
+    final void drawTransformedSpriteAt(int param0, int param1, int param2, int param3, int param4) {
         int var6 = this.field_x << 3;
         int var7 = this.field_A << 3;
         param1 = (15 & var6) + (param1 << 4);

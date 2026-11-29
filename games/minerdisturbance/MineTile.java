@@ -1141,7 +1141,7 @@ final class MineTile {
         Sprite var13;
         var3 = NanoFrameTimer.field_k * 32 - ToggleEndGameScreenAction.field_c + PlaceSnowEditorTool.field_d / 10;
         var4 = SavedDataWriteRequest.field_t * 32 - ClientException.field_d + IsaacRandom.field_i / 10;
-        var5 = NanoFrameTimer.c(-2302) ? 1 : 0;
+        var5 = NanoFrameTimer.isMinerInJetpackState(-2302) ? 1 : 0;
         if (var5 == 0) {
           stackIn_6_0 = (PlaceGoldOreEditorTool.field_c >= 0) ? 1 : 0;
         } else {
@@ -1189,7 +1189,7 @@ final class MineTile {
           if (MidiPcmStream.field_K != 1) {
             if (var5 != 0 &&
               var10 != 0) {
-              ((Sprite) (var7)).b(-113, var3 + param0 / 2 - 4 + 20, 4096, 7281, var4 + param1 / 2 - 4 + 20);
+              ((Sprite) (var7)).drawTransformedSpriteAt(-113, var3 + param0 / 2 - 4 + 20, 4096, 7281, var4 + param1 / 2 - 4 + 20);
             } else {
               ((Sprite) (var7)).drawHorizontalFlip(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
             }
@@ -1218,7 +1218,7 @@ final class MineTile {
           } else {
             if (var5 != 0 &&
               var10 != 0) {
-              ((Sprite) (var7)).b(-127, var3 + param0 / 2 - 4 + 20, 4096, 23665, var4 + param1 / 2 - 4 + 20);
+              ((Sprite) (var7)).drawTransformedSpriteAt(-127, var3 + param0 / 2 - 4 + 20, 4096, 23665, var4 + param1 / 2 - 4 + 20);
             } else {
               ((Sprite) (var7)).draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
             }
@@ -1693,7 +1693,7 @@ final class MineTile {
         int var11Lifetime3;
         stackIn_3_0 = (ProgressRecordSubmission.isOutsideMineRun(-31391)) ? 0 : 1;
         var3 = stackIn_3_0;
-        var4 = NanoFrameTimer.c(-2302) ? 1 : 0;
+        var4 = NanoFrameTimer.isMinerInJetpackState(-2302) ? 1 : 0;
         if (var4 == 0) {
           stackIn_9_0 = (PlaceGoldOreEditorTool.field_c >= 0) ? 1 : 0;
         } else {
@@ -2061,7 +2061,7 @@ final class MineTile {
         }
         field_H = field_H + 24;
         if (field_u == field_N[AchievementPopupEntry.field_o]) {
-          BufferedRandomAccessFile.a(AchievementPopupEntry.field_o, false);
+          BufferedRandomAccessFile.playSecondaryMineMusic(AchievementPopupEntry.field_o, false);
         }
         if (ProgressMessageDialog.field_sb > 0 &&
           field_u == field_N[AchievementPopupEntry.field_o] &&
@@ -2787,7 +2787,7 @@ final class MineTile {
         int var5Lifetime2Lifetime1;
         field_m = field_m + 1;
         field_l = field_l + 0.1;
-        if (EmailValidationError.a(18740, 0) &&
+        if (EmailValidationError.isSessionFlagEnabled(18740, 0) &&
           AchievementPopupEntry.field_o == 0 &&
           MineScoreAndPlayerAssets.field_c >= (field_F ^ 238298623) &&
           !field_J &&
@@ -2796,7 +2796,7 @@ final class MineTile {
           field_u < 20) {
           field_D = (SavedDataWriteRequest.field_t + 24) * 32;
           field_J = true;
-          BufferedRandomAccessFile.a(AchievementPopupEntry.field_o, false);
+          BufferedRandomAccessFile.playSecondaryMineMusic(AchievementPopupEntry.field_o, false);
         }
         if (field_J &&
           (field_m & 1) == 0) {
@@ -2806,7 +2806,7 @@ final class MineTile {
             field_D = field_D - 1;
           }
           if (SavedDataWriteRequest.field_t > var0) {
-            PlaceRockEditorTool.a((byte) -38, 14);
+            PlaceRockEditorTool.setMineRunEndState((byte) -38, 14);
           }
           var1 = 0;
           for (var2 = 1; var2 <= 30; var2++) {

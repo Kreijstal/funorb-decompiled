@@ -40,7 +40,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           }
           if (ArchiveLoadProgress.field_j != -1) {
             var1_int = ArchiveLoadProgress.field_j;
-            AlphaWidgetContainer.a(-1, 3);
+            AlphaWidgetContainer.setAccountDialogAction(-1, 3);
             stackIn_10_0 = var1_int;
             return stackIn_10_0;
           }

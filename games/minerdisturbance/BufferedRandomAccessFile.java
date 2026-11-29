@@ -117,7 +117,7 @@ final class BufferedRandomAccessFile {
             if (param1 <= this.field_a.length) {
               if (0 >= param1) {
                 if (!param3) {
-                  BufferedRandomAccessFile.a(108, true);
+                  BufferedRandomAccessFile.playSecondaryMineMusic(108, true);
                 }
                 return;
               }
@@ -202,7 +202,7 @@ final class BufferedRandomAccessFile {
         try {
           this.readFully(param0, 0, param0.length, -1);
           if (param1 <= 111) {
-            BufferedRandomAccessFile.a(-92, true);
+            BufferedRandomAccessFile.playSecondaryMineMusic(-92, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -451,11 +451,11 @@ final class BufferedRandomAccessFile {
         this.flush(param0 ^ -7618);
         this.field_f.close(-110);
         if (param0 != -30821) {
-          BufferedRandomAccessFile.a(-62, false);
+          BufferedRandomAccessFile.playSecondaryMineMusic(-62, false);
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void playSecondaryMineMusic(int param0, boolean param1) {
         if (param0 == 0) {
           PrintMineValueAction.switchMidiTrack(false, MineMenuPageSwitch.field_b, 2, 1, true, 2);
         }
@@ -463,7 +463,7 @@ final class BufferedRandomAccessFile {
           PrintMineValueAction.switchMidiTrack(false, PlaceBouldersEditorTool.field_a, 2, 1, true, 2);
         }
         if (param1) {
-          BufferedRandomAccessFile.a(7, false);
+          BufferedRandomAccessFile.playSecondaryMineMusic(7, false);
         }
     }
 

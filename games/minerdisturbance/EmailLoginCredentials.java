@@ -172,7 +172,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           }
           SessionTransitionSupport.field_e = false;
           if (AlphaWidgetContainer.field_J == 4 &&
-            DefaultTextWidgetRenderer.b(42)) {
+            DefaultTextWidgetRenderer.isGuestOrAccountValueMissing(42)) {
             if (0 < GuestPlayConfirmationForm.field_R) {
               GuestPlayConfirmationForm.field_R = GuestPlayConfirmationForm.field_R - 1;
             }

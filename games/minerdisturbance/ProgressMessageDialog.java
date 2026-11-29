@@ -109,7 +109,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException var6 = null;
         try {
           if (this.field_qb) {
-            AlphaWidgetContainer.a(3, 3);
+            AlphaWidgetContainer.setAccountDialogAction(3, 3);
             this.closeDialog(2121792);
           } else {
             ContentTransitionDialog.openAppletRelativePage(RichTextLayout.getActiveApplet(-121), 78, "tochangedisplayname.ws");
@@ -250,10 +250,10 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_K = false;
         if (this.field_nb) {
-          WidgetStyleProperties.a(true);
+          WidgetStyleProperties.returnFromAccountCreationToLogin(true);
         } else {
           if (this.field_rb) {
-            FullscreenNoticeType.a((byte) -127);
+            FullscreenNoticeType.reopenLoginWithRetainedIdentifier((byte) -127);
           }
         }
     }

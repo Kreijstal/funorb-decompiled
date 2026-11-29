@@ -13,7 +13,7 @@ final class NanoFrameTimer extends FrameTimer {
     private long field_h;
     private long field_e;
 
-    final static void a(int param0, int param1) {
+    final static void writeSavedDataQueryPacket(int param0, int param1) {
         CipherPacketBuffer var2 = OutgoingGamePacketState.field_c;
         var2.writeCipheredByte((byte) -112, param0);
         var2.writeByte(param1, 25564);
@@ -34,7 +34,7 @@ final class NanoFrameTimer extends FrameTimer {
     public static void clearFrameTimerSharedReferences(int param0) {
         field_j = null;
         if (param0 != 10) {
-          NanoFrameTimer.b((byte) 102);
+          NanoFrameTimer.readIncomingPacketString((byte) 102);
         }
         field_f = null;
     }
@@ -73,12 +73,12 @@ final class NanoFrameTimer extends FrameTimer {
         return var6 / (long)this.field_m;
     }
 
-    final static String b(byte param0) {
+    final static String readIncomingPacketString(byte param0) {
         int var1 = -47 % ((-77 - param0) / 39);
         return IncomingGamePacketState.field_a.readString(false);
     }
 
-    final static boolean c(int param0) {
+    final static boolean isMinerInJetpackState(int param0) {
         boolean stackIn_7_0 = false;
         if (param0 != -2302) {
           field_g = 123;

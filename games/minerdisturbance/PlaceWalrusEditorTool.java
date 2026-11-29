@@ -36,7 +36,7 @@ final class PlaceWalrusEditorTool implements MineEditorAction {
         return param0 ^ param1;
     }
 
-    final static int a(int param0) {
+    final static int getClientLoadingPercent(int param0) {
         int var1;
         if (2 > SavedDataReadRequest.field_u) {
           return 0;

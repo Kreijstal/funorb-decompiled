@@ -159,10 +159,10 @@ final class MineDebrisParticle extends IntrusiveNode {
         int var2 = -ToggleEndGameScreenAction.field_c + (this.field_p >> 4);
         int var3 = 56 % ((param0 - 21) / 42);
         int var4 = -ClientException.field_d + (this.field_o >> 4);
-        MineTile.field_B[this.field_q % MineTile.field_B.length].b(-120, var2, 2048, 65535 & this.field_u, var4);
+        MineTile.field_B[this.field_q % MineTile.field_B.length].drawTransformedSpriteAt(-120, var2, 2048, 65535 & this.field_u, var4);
     }
 
-    final static int a(String param0, boolean param1, int param2, String param3, String param4, int param5, int param6) {
+    final static int pollAccountCreation(String param0, boolean param1, int param2, String param3, String param4, int param5, int param6) {
         AccountTextInput var7 = null;
         RuntimeException var7_ref = null;
         AccountTextInput var8 = null;
@@ -179,7 +179,7 @@ final class MineDebrisParticle extends IntrusiveNode {
         try {
           if (param6 != -14543) {
             var9 = (String) null;
-            MineDebrisParticle.a((String) null, true, -124, (String) null, (String) null, -122, 43);
+            MineDebrisParticle.pollAccountCreation((String) null, true, -124, (String) null, (String) null, -122, 43);
           }
           var7 = new AccountTextInput(param3);
           var8 = new AccountTextInput(param0);

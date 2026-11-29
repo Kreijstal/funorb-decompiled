@@ -57,7 +57,7 @@ final class MineMenuBackdrop {
         }
     }
 
-    final static void a(byte param0) {
+    final static void persistClientRandomSeed(byte param0) {
         try {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;
@@ -262,7 +262,7 @@ final class MineMenuBackdrop {
         var4 = MinerDisturbance.field_ab;
         try {
           if (param1 < 104) {
-            MineMenuBackdrop.a((byte) -21);
+            MineMenuBackdrop.persistClientRandomSeed((byte) -21);
           }
           var2_int = param0.charAt(0);
           for (var3 = 1; param0.length() > var3; var3++) {

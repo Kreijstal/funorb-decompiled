@@ -10,13 +10,13 @@ class EncodedNameLoginCredentials extends LoginCredentials {
     static int field_k;
     private String field_h;
 
-    public static void d(int param0) {
+    public static void clearMineSpriteAndTextReferences(int param0) {
         field_f = null;
         field_g = null;
         field_i = null;
         field_e = (String[][]) null;
         if (param0 != 12) {
-          EncodedNameLoginCredentials.b(false, (byte) 60);
+          EncodedNameLoginCredentials.drawLoadingDialogBackdrop(false, (byte) 60);
         }
     }
 
@@ -28,10 +28,10 @@ class EncodedNameLoginCredentials extends LoginCredentials {
         return EncodedNameLoginSupport.field_a;
     }
 
-    final static void b(boolean param0, byte param1) {
+    final static void drawLoadingDialogBackdrop(boolean param0, byte param1) {
         ArchiveIndex.drawDialogBackdrop(true, 98, param0);
         if (param1 <= 102) {
-          EncodedNameLoginCredentials.b(true, (byte) 28);
+          EncodedNameLoginCredentials.drawLoadingDialogBackdrop(true, (byte) 28);
         }
     }
 

@@ -175,7 +175,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             stackIn_5_0 = MineMenuInitialization.field_d;
           }
           var2 = stackIn_5_0;
-          if (PlaceBouldersEditorTool.b((byte) -125)) {
+          if (PlaceBouldersEditorTool.shouldDrawStartupFrame((byte) -125)) {
             stackIn_11_0 = 240;
             stackIn_11_1 = var2;
             if (MineMenuInitialization.field_d == null) {
@@ -187,7 +187,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             return;
           }
           if (!MenuSelectionInput.field_n) {
-            IsaacRandom.a(-752960408, (java.awt.Canvas) (var2));
+            IsaacRandom.drawLoadingOverlayToCanvas(-752960408, (java.awt.Canvas) (var2));
             return;
           }
           if (!ConfirmedEmailAvailabilityValidator.shouldShowAccountDialog(param0) &&
@@ -235,7 +235,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               } else {
                 stackIn_83_0 = AppletStartupSupport.field_f;
               }
-              EncodedNameLoginCredentials.b(stackIn_83_0, (byte) 120);
+              EncodedNameLoginCredentials.drawLoadingDialogBackdrop(stackIn_83_0, (byte) 120);
             }
             if (this.field_V) {
               var3 = 60;
@@ -280,7 +280,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             return;
           }
           LoadingStatusDisplay.setStartupProgress(true, LoginCredentialKind.field_f, 100.0f);
-          IsaacRandom.a(-752960408, (java.awt.Canvas) (var2));
+          IsaacRandom.drawLoadingOverlayToCanvas(-752960408, (java.awt.Canvas) (var2));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1021,25 +1021,25 @@ public final class MinerDisturbance extends NetworkGameClient {
             ViewportSizingController.field_h == 14) {
             if (AchievementPopupEntry.field_r < 50) {
               var6 = 102;
-              MineScoreAndPlayerAssets.field_a[var6].a(128 + AchievementPopupEntry.field_r * 8, 0, -(AchievementPopupEntry.field_r * 4) + 16 + var5, var4Lifetime2 + 16, -1271909436);
+              MineScoreAndPlayerAssets.field_a[var6].drawScaledRotatedSprite(128 + AchievementPopupEntry.field_r * 8, 0, -(AchievementPopupEntry.field_r * 4) + 16 + var5, var4Lifetime2 + 16, -1271909436);
               if (var8 != 0) {
                 AchievementPopupEntry.field_r = AchievementPopupEntry.field_r + 1;
                 if (AchievementPopupEntry.field_r <= 60) {
-                  AgeValidator.field_l.a(260, 0, 16 + (var5 - 196), 16 + var4Lifetime2, -1271909436);
-                  AgeValidator.field_l.a(264, 0, var5 - 180 + AchievementPopupEntry.field_r - 60, var4Lifetime2 + 16, -1271909436);
+                  AgeValidator.field_l.drawScaledRotatedSprite(260, 0, 16 + (var5 - 196), 16 + var4Lifetime2, -1271909436);
+                  AgeValidator.field_l.drawScaledRotatedSprite(264, 0, var5 - 180 + AchievementPopupEntry.field_r - 60, var4Lifetime2 + 16, -1271909436);
                 } else {
-                  AgeValidator.field_l.a(264, 0, var5 - 180 + AchievementPopupEntry.field_r - 60, var4Lifetime2 + 16, -1271909436);
+                  AgeValidator.field_l.drawScaledRotatedSprite(264, 0, var5 - 180 + AchievementPopupEntry.field_r - 60, var4Lifetime2 + 16, -1271909436);
                 }
               }
             } else {
               AchievementPopupEntry.field_r = AchievementPopupEntry.field_r + 1;
               if (AchievementPopupEntry.field_r <= 60) {
-                AgeValidator.field_l.a(260, 0, 16 + (var5 - 196), 16 + var4Lifetime2, -1271909436);
+                AgeValidator.field_l.drawScaledRotatedSprite(260, 0, 16 + (var5 - 196), 16 + var4Lifetime2, -1271909436);
                 if (var8 != 0) {
-                  AgeValidator.field_l.a(264, 0, var5 - 180 + AchievementPopupEntry.field_r - 60, var4Lifetime2 + 16, -1271909436);
+                  AgeValidator.field_l.drawScaledRotatedSprite(264, 0, var5 - 180 + AchievementPopupEntry.field_r - 60, var4Lifetime2 + 16, -1271909436);
                 }
               } else {
-                AgeValidator.field_l.a(264, 0, var5 - 180 + AchievementPopupEntry.field_r - 60, var4Lifetime2 + 16, -1271909436);
+                AgeValidator.field_l.drawScaledRotatedSprite(264, 0, var5 - 180 + AchievementPopupEntry.field_r - 60, var4Lifetime2 + 16, -1271909436);
               }
             }
           }
@@ -1476,7 +1476,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               DelimitedTextRecord.unlockMineAchievement(33, 222, 3);
             }
             if (MineTile.field_J &&
-              EmailValidationError.a(18740, 0)) {
+              EmailValidationError.isSessionFlagEnabled(18740, 0)) {
               DelimitedTextRecord.unlockMineAchievement(32, 223, 3);
             }
             MidiPcmStream.field_Z = 0;
@@ -1565,7 +1565,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           }
           if ((!GuestPlayConfirmationForm.field_O[98] ||
             !GuestPlayConfirmationForm.field_O[86]) &&
-            (!NanoFrameTimer.c(-2302) &&
+            (!NanoFrameTimer.isMinerInJetpackState(-2302) &&
             (ClientNoticeAndMouseSupport.field_c & 7) == 0 &&
             100 > GuestPlayConfirmationForm.field_K)) {
             GuestPlayConfirmationForm.field_K = GuestPlayConfirmationForm.field_K + 1;
@@ -3478,13 +3478,13 @@ public final class MinerDisturbance extends NetworkGameClient {
                 if (!MineTile.hasWaterAtTileOffset(NanoFrameTimer.field_k, SavedDataWriteRequest.field_t, 1, 1)) {
                   if ((!MineTile.hasOilAtTileOffset(NanoFrameTimer.field_k, SavedDataWriteRequest.field_t, 1, 1)) &&
                     (decompiledFrameRemainder1 = !(!MineTile.hasGasAtTileOffset(NanoFrameTimer.field_k, SavedDataWriteRequest.field_t, 1, 1)))) {
-                    PlaceRockEditorTool.a((byte) -38, 2);
+                    PlaceRockEditorTool.setMineRunEndState((byte) -38, 2);
                     decompiledFrameRemainder1 = (var21 != 0);
                   }
                   if (decompiledFrameRemainder1) {
-                    PlaceRockEditorTool.a((byte) -38, 11);
+                    PlaceRockEditorTool.setMineRunEndState((byte) -38, 11);
                     if (var21 != 0) {
-                      PlaceRockEditorTool.a((byte) -38, 1);
+                      PlaceRockEditorTool.setMineRunEndState((byte) -38, 1);
                       DequeWidgetContainer.field_E = 500;
                       if (MineEquipmentState.field_b[2]) {
                         DequeWidgetContainer.field_E = 1000;
@@ -3495,7 +3495,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                     }
                   }
                 } else {
-                  PlaceRockEditorTool.a((byte) -38, 1);
+                  PlaceRockEditorTool.setMineRunEndState((byte) -38, 1);
                   if (var21 != 0) {
                     DequeWidgetContainer.field_E = 500;
                     if (MineEquipmentState.field_b[2]) {
@@ -3540,7 +3540,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                     if (ValidatedTextField.field_V) {
                       Bzip2State.field_C = -300;
                     }
-                    PlaceRockEditorTool.a((byte) -38, 8);
+                    PlaceRockEditorTool.setMineRunEndState((byte) -38, 8);
                   }
                 }
               }
@@ -3560,12 +3560,12 @@ public final class MinerDisturbance extends NetworkGameClient {
               if (ValidatedTextField.field_V) {
                 Bzip2State.field_C = -300;
               }
-              PlaceRockEditorTool.a((byte) -38, 8);
+              PlaceRockEditorTool.setMineRunEndState((byte) -38, 8);
             }
           }
           if (!(MineTile.getLavaLevelAtTileOffset(NanoFrameTimer.field_k, SavedDataWriteRequest.field_t, 1, 1) <= 0) ||
             !(MineTile.getLavaLevelAtTileOffset(NanoFrameTimer.field_k, SavedDataWriteRequest.field_t, 2, 2) <= 0)) {
-            PlaceRockEditorTool.a((byte) -38, 3);
+            PlaceRockEditorTool.setMineRunEndState((byte) -38, 3);
           }
           var6Lifetime5 = MineTile.hasBurningOilNearMiner() ? 1 : 0;
           if (ViewportSizingController.field_h == 15 &&
@@ -3587,13 +3587,13 @@ public final class MinerDisturbance extends NetworkGameClient {
             fieldTemp$4 = HuffmanDecoder.field_b - 1;
             HuffmanDecoder.field_b = HuffmanDecoder.field_b - 1;
             if (fieldTemp$4 == 0) {
-              PlaceRockEditorTool.a((byte) -38, 12);
+              PlaceRockEditorTool.setMineRunEndState((byte) -38, 12);
             }
           }
           if (PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k][SavedDataWriteRequest.field_t].field_a &&
             !PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k][SavedDataWriteRequest.field_t].field_v &&
             !MineEquipmentState.field_b[7]) {
-            PlaceRockEditorTool.a((byte) -38, 4);
+            PlaceRockEditorTool.setMineRunEndState((byte) -38, 4);
           }
           if (ArchiveNetworkClient.field_h != -1) {
             PlaceGoldOreEditorTool.field_c = ArchiveNetworkClient.field_h;
@@ -4057,7 +4057,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                 } else {
                   GameCanvasState.field_b[var8_int] = new Sprite(32, 32);
                   GameCanvasState.field_b[var8_int].bindAsRenderTarget();
-                  GameCanvasState.field_b[3].b(-106, 16, 4096, (int)(0.5 + 65535.0 * var4 / var2_double), 16);
+                  GameCanvasState.field_b[3].drawTransformedSpriteAt(-106, 16, 4096, (int)(0.5 + 65535.0 * var4 / var2_double), 16);
                   GameCanvasState.field_b[var8_int].addOutline(1);
                   var4 = var4 - var6;
                 }
@@ -4294,7 +4294,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             MineMenuInitialization.field_d = null;
           }
           AlternateEncodedNameLoginCredentials.disposeGameAudioOutputs((byte) 101);
-          RichTextWidget.c((byte) -44);
+          RichTextWidget.shutdownClientConnectionsAndInput((byte) -44);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -4450,19 +4450,19 @@ public final class MinerDisturbance extends NetworkGameClient {
                                 if (var10_double < 6.28) {
                                   var7 = (int)((double)(160 + var6) + 128.0 * Math.sin((double)LoadingStatusDisplay.field_d * 0.05 + var10_double));
                                   var8 = (int)(240.0 + 128.0 * Math.cos(var10_double + (double)LoadingStatusDisplay.field_d * 0.05));
-                                  var9[4].a(128, 0, var8, var7, -1271909436);
+                                  var9[4].drawScaledRotatedSprite(128, 0, var8, var7, -1271909436);
                                   var7Lifetime2 = (int)((double)(var6 + 160) + 144.0 * Math.sin(var10_double - (double)LoadingStatusDisplay.field_d * 0.04));
                                   var8Lifetime2 = (int)(144.0 * Math.cos(-((double)LoadingStatusDisplay.field_d * 0.04) + var10_double) + 240.0);
-                                  var9[3].a(128, 0, var8Lifetime2, var7Lifetime2, -1271909436);
+                                  var9[3].drawScaledRotatedSprite(128, 0, var8Lifetime2, var7Lifetime2, -1271909436);
                                   var7Lifetime3 = (int)((double)(160 + var6) + 160.0 * Math.sin((double)LoadingStatusDisplay.field_d * 0.03 + var10_double));
                                   var8Lifetime3 = (int)(Math.cos(var10_double + 0.03 * (double)LoadingStatusDisplay.field_d) * 160.0 + 240.0);
-                                  var9[2].a(128, 0, var8Lifetime3, var7Lifetime3, -1271909436);
+                                  var9[2].drawScaledRotatedSprite(128, 0, var8Lifetime3, var7Lifetime3, -1271909436);
                                   var7Lifetime4 = (int)(Math.sin(-(0.02 * (double)LoadingStatusDisplay.field_d) + var10_double) * 176.0 + (double)(160 + var6));
                                   var8Lifetime4 = (int)(240.0 + 176.0 * Math.cos(var10_double - 0.02 * (double)LoadingStatusDisplay.field_d));
-                                  var9[1].a(128, 0, var8Lifetime4, var7Lifetime4, -1271909436);
+                                  var9[1].drawScaledRotatedSprite(128, 0, var8Lifetime4, var7Lifetime4, -1271909436);
                                   var7Lifetime5 = (int)((double)(160 + var6) + 192.0 * Math.sin(0.01 * (double)LoadingStatusDisplay.field_d + var10_double));
                                   var8Lifetime5 = (int)(192.0 * Math.cos(0.01 * (double)LoadingStatusDisplay.field_d + var10_double) + 240.0);
-                                  var9[0].a(128, 0, var8Lifetime5, var7Lifetime5, -1271909436);
+                                  var9[0].drawScaledRotatedSprite(128, 0, var8Lifetime5, var7Lifetime5, -1271909436);
                                   var10_double = var10_double + 0.314;
                                   if (var12 == 0) {
                                     continue;
@@ -4587,19 +4587,19 @@ public final class MinerDisturbance extends NetworkGameClient {
                       if (6.28 > var10_doubleLifetime1) {
                         var7Lifetime1 = (int)((double)(160 + var6Lifetime1) + Math.sin(var10_doubleLifetime1 + 0.05 * (double)LoadingStatusDisplay.field_d) * 128.0);
                         var8Lifetime1 = (int)(240.0 + Math.cos(var10_doubleLifetime1 + 0.05 * (double)LoadingStatusDisplay.field_d) * 128.0);
-                        var9Lifetime1[4].a(128, 0, var8Lifetime1, var7Lifetime1, -1271909436);
+                        var9Lifetime1[4].drawScaledRotatedSprite(128, 0, var8Lifetime1, var7Lifetime1, -1271909436);
                         var7Lifetime1Lifetime1 = (int)(Math.sin(-((double)LoadingStatusDisplay.field_d * 0.04) + var10_doubleLifetime1) * 144.0 + (double)(160 + var6Lifetime1));
                         var8Lifetime1Lifetime1 = (int)(240.0 + Math.cos(var10_doubleLifetime1 - 0.04 * (double)LoadingStatusDisplay.field_d) * 144.0);
-                        var9Lifetime1[3].a(128, 0, var8Lifetime1Lifetime1, var7Lifetime1Lifetime1, -1271909436);
+                        var9Lifetime1[3].drawScaledRotatedSprite(128, 0, var8Lifetime1Lifetime1, var7Lifetime1Lifetime1, -1271909436);
                         var7Lifetime1Lifetime2 = (int)((double)(var6Lifetime1 + 160) + 160.0 * Math.sin(var10_doubleLifetime1 + (double)LoadingStatusDisplay.field_d * 0.03));
                         var8Lifetime1Lifetime2 = (int)(160.0 * Math.cos(0.03 * (double)LoadingStatusDisplay.field_d + var10_doubleLifetime1) + 240.0);
-                        var9Lifetime1[2].a(128, 0, var8Lifetime1Lifetime2, var7Lifetime1Lifetime2, -1271909436);
+                        var9Lifetime1[2].drawScaledRotatedSprite(128, 0, var8Lifetime1Lifetime2, var7Lifetime1Lifetime2, -1271909436);
                         var7Lifetime1Lifetime3 = (int)(176.0 * Math.sin(-((double)LoadingStatusDisplay.field_d * 0.02) + var10_doubleLifetime1) + (double)(var6Lifetime1 + 160));
                         var8Lifetime1Lifetime3 = (int)(Math.cos(var10_doubleLifetime1 - (double)LoadingStatusDisplay.field_d * 0.02) * 176.0 + 240.0);
-                        var9Lifetime1[1].a(128, 0, var8Lifetime1Lifetime3, var7Lifetime1Lifetime3, -1271909436);
+                        var9Lifetime1[1].drawScaledRotatedSprite(128, 0, var8Lifetime1Lifetime3, var7Lifetime1Lifetime3, -1271909436);
                         var7Lifetime1Lifetime4 = (int)(Math.sin(var10_doubleLifetime1 + (double)LoadingStatusDisplay.field_d * 0.01) * 192.0 + (double)(var6Lifetime1 + 160));
                         var8Lifetime1Lifetime4 = (int)(192.0 * Math.cos(var10_doubleLifetime1 + (double)LoadingStatusDisplay.field_d * 0.01) + 240.0);
-                        var9Lifetime1[0].a(128, 0, var8Lifetime1Lifetime4, var7Lifetime1Lifetime4, -1271909436);
+                        var9Lifetime1[0].drawScaledRotatedSprite(128, 0, var8Lifetime1Lifetime4, var7Lifetime1Lifetime4, -1271909436);
                         var10_doubleLifetime1 = var10_doubleLifetime1 + 0.314;
                         if (var12 == 0) {
                           continue;
@@ -4701,7 +4701,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           DecodedSpriteFrames.clearDecodedSpriteSharedReferences((byte) 75);
           ResourceArchive.clearStaticReferences((byte) -125);
           BitmapFont.clearStaticReferences();
-          MidiPcmStream.a((byte) 98);
+          MidiPcmStream.clearSharedAudioAndAccountReferences((byte) 98);
           ClientStartupSupport.clearStaticReferences((byte) 127);
           CanvasSupport.clearStaticReferences(-14839);
           ClientSoundAndShortcutSupport.clearStaticReferences((byte) 105);
@@ -4765,7 +4765,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           BufferedSocket.clearMouseAndDialogReferences((byte) -121);
           AccountTextSupport.clearAccountTextReferences((byte) 28);
           HintAndKeyboardSupport.clearHintAndKeyboardReferences((byte) 109);
-          ClientTextAndRasterSupport.b(true);
+          ClientTextAndRasterSupport.clearMusicAndTextReferences(true);
           MenuSelectionInput.clearStaticReferences(true);
           MineProgressSupport.clearProgressSupportReferences(119);
           ModalDialogHost.clearStaticReferences((byte) 112);
@@ -4784,7 +4784,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           ArchiveProvider.clearStaticReferences(-7672);
           EncodedNameLoginSupport.clearEncodedNameCredentialKind(true);
           ClientSocketRequestState.clearStaticReferences(param0 + 96);
-          BeveledFrameFactory.a(5565);
+          BeveledFrameFactory.clearSharedByteStorage(5565);
           LoginCredentialKind.clearStaticReferences(-65);
           LoginCredentials.resetStaticState(param0 - 1);
           CipherPacketBuffer.clearStaticReferences(false);
@@ -4806,7 +4806,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           SocketArchiveNetworkClient.clearStaticReferences(param0 ^ 201);
           SecondaryNodeQueue.clearStaticReferences(112);
           NetworkArchiveRequest.releaseDeclaredStaticReferences(256);
-          SectorCacheStore.a((byte) -116);
+          SectorCacheStore.clearPlatformUrlReferences((byte) -116);
           DiskArchiveRequest.releaseDeclaredStaticReferences(param0 + 125);
           CachedArchiveSource.clearStaticReferences(true);
           BoundedRandomAccessFile.clearStaticReferences(param0);
@@ -4831,7 +4831,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           DialWidgetRenderer.clearStaticReferences(0);
           MarkerSliderRenderer.resetStaticState(-1);
           IntrusiveDequeCursor.clearStaticReferences(-125);
-          UiWidget.l(-95);
+          UiWidget.clearWidgetStaticReferences(-95);
           SingleChildWidgetContainer.resetStaticState(0);
           ModalDialog.clearDeclaredStaticReferences((byte) 15);
           TextLayout.clearStaticReferences(false);
@@ -4842,7 +4842,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           ContentTransitionDialog.releaseDeclaredStaticReferences((byte) -36);
           ResizableModalDialog.clearDialogSharedResources((byte) 87);
           StripedProgressWidget.clearStaticReferences((byte) 91);
-          NameSuggestionsPanel.o(-2638);
+          NameSuggestionsPanel.clearDeclaredStaticReferences(-2638);
           RichTextWidget.resetStaticState(param0 - 3);
           ValidationStatusIcon.clearStaticReferences((byte) 84);
           ValidationStatusWidget.clearDeclaredStaticReferences(256);
@@ -4878,7 +4878,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           SocketConnector.clearStaticReferences((byte) 39);
           ProxyAuthenticationRequiredException.clearStaticReferences(92);
           NanoFrameTimer.clearFrameTimerSharedReferences(param0 ^ 11);
-          ImageProducerRasterBuffer.d(16711680);
+          ImageProducerRasterBuffer.clearDisplayNamePromptText(16711680);
           DialogResizeStage.clearStaticReferences(param0 - 23642);
           DisplayMode.clearStaticReferences(119);
           MineHintPopup.clearStaticReferences((byte) -107);
@@ -4900,8 +4900,8 @@ public final class MinerDisturbance extends NetworkGameClient {
           SecondaryNodeDeque.clearStaticReferences(2207);
           CacheValueEntry.clearStaticReferences((byte) 79);
           StrongCacheValueEntry.releaseDeclaredStaticReferences(-116);
-          ProxySocketConnector.b(29);
-          NodeHashTableIterator.a(-102);
+          ProxySocketConnector.clearAccountSetupReferences(29);
+          NodeHashTableIterator.clearMinePhysicsText(-102);
           SecondaryNodeDequeIterator.clearStaticReferences(35);
           AchievementSubmission.clearDeclaredStaticReferences(param0 ^ -3036);
           EmailAvailabilityQuery.clearStaticReferences((byte) -63);
@@ -4923,7 +4923,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           PlaceDiamondOreEditorTool.clearStaticReferences((byte) -57);
           ClearRockEditorTool.clearSharedTileTextAndArtwork(-9392);
           PlaceRockEditorTool.resetStaticState(3);
-          PlaceIceEditorTool.a(param0 ^ 16777214);
+          PlaceIceEditorTool.clearRankingAndMenuReferences(param0 ^ 16777214);
           PlaceSnowEditorTool.clearStaticReferences(true);
           PlaceBouldersEditorTool.clearStaticReferences(false);
           ClearFluidEditorTool.clearMineBackgroundAssets(0);
@@ -4933,11 +4933,11 @@ public final class MinerDisturbance extends NetworkGameClient {
           PlaceMythEditorTool.clearStaticReferences(param0 ^ 3);
           PlaceWalrusEditorTool.clearStaticReferences(31960);
           PlaceBonesEditorTool.clearStaticReferences((byte) -44);
-          FinishEditingAction.a(160);
+          FinishEditingAction.clearEditorDisplayReferences(160);
           PrintMineValueAction.clearStaticReferences(param0 ^ 0);
           CenterCameraOnMinerAction.clearStaticReferences(param0 + 113);
           ShowMinerAndLightAction.clearStaticReferences(76);
-          ToggleEndGameScreenAction.b((byte) -90);
+          ToggleEndGameScreenAction.clearLocalizationSupportReferences((byte) -90);
           TintedButtonRenderer.clearStaticReferences((byte) -9);
           UnderlinedLinkRenderer.clearStaticReferences(param0 - 117);
           GradientBorderTextRenderer.clearStaticReferences((byte) -61);
@@ -4951,7 +4951,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           RasterTargetSnapshot.resetStaticState(0);
           DialogMessagePane.clearDeclaredStaticReferences((byte) -123);
           LoginMethodPreference.resetStaticState((byte) 22);
-          EncodedNameLoginCredentials.d(12);
+          EncodedNameLoginCredentials.clearMineSpriteAndTextReferences(12);
           AlternateEncodedNameLoginCredentials.clearStaticReferences((byte) -121);
           EmailLoginCredentials.clearEmailCredentialSharedReferences(-640);
           DelimitedTextRecord.clearStaticReferences((byte) -96);
@@ -6162,7 +6162,7 @@ public final class MinerDisturbance extends NetworkGameClient {
         var5 = field_ab;
         try {
           if (param0) {
-            ProgressRecordSubmission.a(AchievementQuery.field_n, (byte) -109);
+            ProgressRecordSubmission.processAccountDialogInput(AchievementQuery.field_n, (byte) -109);
           }
           if (NameSuggestionsPanel.field_Q.ensureIndexLoaded((byte) 127) &&
             NameSuggestionsPanel.field_Q.tryLoadAllGroups(-1)) {
@@ -6191,7 +6191,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                             if (!param0) {
                               return;
                             }
-                            FillOilEditorTool.a(-128);
+                            FillOilEditorTool.prepareGameDialogsForSessionTransition(-128);
                             this.renderClientFrame(false);
                             LabeledWidgetContainer.loadMineSoundEffects(NameSuggestionsPanel.field_Q, 27);
                             ResizableModalDialog.resetFrameTimingHistory(4462);
@@ -6222,7 +6222,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                             ResourceArchive.playMusicTrack(-6358, TitleMusicAndTextSupport.field_a);
                             StripedProgressWidget.configureNoticeFontsAndCenter(PrintMineValueAction.field_a, MineAchievementMenu.field_d, 97, 300);
                             MeshMaterial.a(new NineSliceFrame(IndexedSpriteState.field_d), 30, 30, 88);
-                            ProxySocketConnector.a(113, 4473924, 15885602, 16502531);
+                            ProxySocketConnector.setDialogThemeColors(113, 4473924, 15885602, 16502531);
                             GrowableIntArray.configureNoticeFrameStyle(6, new NineSliceFrame(MusicPatch.field_p), -1, 6, new NineSliceFrame(MusicPatch.field_p), 6);
                             ResourceArchive.field_e.setAsRasterTarget((byte) -45);
                             GuestPlayConfirmationForm.initializeLocalizedMenuTextAndHintTables(21);
@@ -6440,7 +6440,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             MusicPatchEnvelope.leaveFullscreenAndRestoreCanvasFocus((byte) -122);
             ClientTextAndRasterSupport.showNoticeIfVisible(4);
           }
-          if (!PlaceBouldersEditorTool.b((byte) -61)) {
+          if (!PlaceBouldersEditorTool.shouldDrawStartupFrame((byte) -61)) {
             boolean decompiledFrameRemainder1 = true;
             if (!MenuSelectionInput.field_n) {
               this.finishLoadingMineGame(true, (byte) -120);
@@ -6515,7 +6515,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                             break;
                         }
                         if (!EmailLoginCredentials.isClientNoticeVisible(83)) {
-                          WeightedLruCache.a((byte) -124);
+                          WeightedLruCache.initializeCurrentMenuSelection((byte) -124);
                         }
                         decompiledFrameRemainder0 = (var4 != 0);
                       }
@@ -6531,7 +6531,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                           }
                         } else {
                           if (IncomingGamePacketState.isGuestSession(false)) {
-                            SingleChildWidgetContainer.a(false, -105, EmailAvailabilityQuery.field_b);
+                            SingleChildWidgetContainer.switchFromCurrentMineMenuPage(false, -105, EmailAvailabilityQuery.field_b);
                             if (var4 == 0) {
                               break scanLoop1;
                             }
@@ -6542,13 +6542,13 @@ public final class MinerDisturbance extends NetworkGameClient {
                         }
                         if (MineHintPopup.field_v == 5 &&
                           MineProgressSupport.hasNewAchievementFlags(-20144)) {
-                          SingleChildWidgetContainer.a(false, -121, 2);
+                          SingleChildWidgetContainer.switchFromCurrentMineMenuPage(false, -121, 2);
                           MembershipExpansionPanel.initializeExpansionMenuSelection(AchievementPopupEntry.field_o, (byte) -111);
                           if (var4 != 0) {
-                            SingleChildWidgetContainer.a(false, -116, MineHintPopup.field_v);
+                            SingleChildWidgetContainer.switchFromCurrentMineMenuPage(false, -116, MineHintPopup.field_v);
                           }
                         } else {
-                          SingleChildWidgetContainer.a(false, -116, MineHintPopup.field_v);
+                          SingleChildWidgetContainer.switchFromCurrentMineMenuPage(false, -116, MineHintPopup.field_v);
                         }
                         if (MineScoreAndPlayerAssets.field_c > 0) {
                           this.submitMineHighscore(3, MineScoreAndPlayerAssets.field_c);
@@ -6609,7 +6609,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             }
           }
           this.updateLoginFlow(10);
-          if (ClientMetricsRequest.a(-11) &&
+          if (ClientMetricsRequest.isMainUiReady(-11) &&
             !MenuSelectionInput.field_n) {
             this.finishLoadingMineGame(false, (byte) -101);
           }
@@ -6742,29 +6742,29 @@ public final class MinerDisturbance extends NetworkGameClient {
               DialogMessagePane.returnToMineMenu((byte) 81);
               if (!IncomingGamePacketState.isGuestSession(false)) {
                 if (MineProgressSupport.hasNewAchievementFlags(-20144)) {
-                  SingleChildWidgetContainer.a(true, -126, 5);
+                  SingleChildWidgetContainer.switchFromCurrentMineMenuPage(true, -126, 5);
                   decompiledFrameRemainder0 = (var10 != 0);
                 }
                 if (decompiledFrameRemainder0) {
-                  SingleChildWidgetContainer.a(true, -121, 2);
+                  SingleChildWidgetContainer.switchFromCurrentMineMenuPage(true, -121, 2);
                   MembershipExpansionPanel.initializeExpansionMenuSelection(AchievementPopupEntry.field_o, (byte) -104);
                   if (var10 != 0) {
                     if (AccountTextSupport.field_b <= 0) {
-                      SingleChildWidgetContainer.a(true, -116, 4);
-                      SingleChildWidgetContainer.a(true, -105, 6);
+                      SingleChildWidgetContainer.switchFromCurrentMineMenuPage(true, -116, 4);
+                      SingleChildWidgetContainer.switchFromCurrentMineMenuPage(true, -105, 6);
                     } else {
-                      SingleChildWidgetContainer.a(true, -105, 6);
+                      SingleChildWidgetContainer.switchFromCurrentMineMenuPage(true, -105, 6);
                     }
                   }
                 }
               } else {
                 if (AccountTextSupport.field_b <= 0) {
-                  SingleChildWidgetContainer.a(true, -116, 4);
+                  SingleChildWidgetContainer.switchFromCurrentMineMenuPage(true, -116, 4);
                   if (var10 != 0) {
-                    SingleChildWidgetContainer.a(true, -105, 6);
+                    SingleChildWidgetContainer.switchFromCurrentMineMenuPage(true, -105, 6);
                   }
                 } else {
-                  SingleChildWidgetContainer.a(true, -105, 6);
+                  SingleChildWidgetContainer.switchFromCurrentMineMenuPage(true, -105, 6);
                 }
               }
             }
@@ -6939,15 +6939,15 @@ public final class MinerDisturbance extends NetworkGameClient {
                 ResourceArchive.playMusicTrack(-6358, TitleMusicAndTextSupport.field_a);
                 DialogMessagePane.returnToMineMenu((byte) 81);
                 if (!IncomingGamePacketState.isGuestSession(false)) {
-                  SingleChildWidgetContainer.a(false, -107, 2);
+                  SingleChildWidgetContainer.switchFromCurrentMineMenuPage(false, -107, 2);
                   MembershipExpansionPanel.initializeExpansionMenuSelection(AchievementPopupEntry.field_o, (byte) -106);
                   if (!(!MineProgressSupport.hasNewAchievementFlags(-20144))) {
-                    SingleChildWidgetContainer.a(false, -114, 5);
+                    SingleChildWidgetContainer.switchFromCurrentMineMenuPage(false, -114, 5);
                   }
                   decompiledFrameRemainder2 = false;
                 }
                 else {
-                  SingleChildWidgetContainer.a(false, -120, 6);
+                  SingleChildWidgetContainer.switchFromCurrentMineMenuPage(false, -120, 6);
                 }
               }
             }
@@ -7066,12 +7066,12 @@ public final class MinerDisturbance extends NetworkGameClient {
                 ResourceArchive.playMusicTrack(-6358, TitleMusicAndTextSupport.field_a);
                 DialogMessagePane.returnToMineMenu((byte) 81);
                 if (IncomingGamePacketState.isGuestSession(false)) {
-                  SingleChildWidgetContainer.a(false, -125, 6);
+                  SingleChildWidgetContainer.switchFromCurrentMineMenuPage(false, -125, 6);
                 } else {
-                  SingleChildWidgetContainer.a(false, -107, 2);
+                  SingleChildWidgetContainer.switchFromCurrentMineMenuPage(false, -107, 2);
                   MembershipExpansionPanel.initializeExpansionMenuSelection(AchievementPopupEntry.field_o, (byte) -124);
                   if (MineProgressSupport.hasNewAchievementFlags(-20144)) {
-                    SingleChildWidgetContainer.a(false, -123, 5);
+                    SingleChildWidgetContainer.switchFromCurrentMineMenuPage(false, -123, 5);
                   }
                 }
               }

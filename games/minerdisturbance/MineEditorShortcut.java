@@ -21,7 +21,7 @@ final class MineEditorShortcut extends IntrusiveNode {
         int var1 = -5 / ((-34 - param0) / 50);
     }
 
-    final static void a(int param0) {
+    final static void resetTooltipTracking(int param0) {
         SessionTransitionSupport.field_c = null;
         ContactListEntry.field_pb = 0;
         MusicPatchEnvelope.field_l = -1;
@@ -35,7 +35,7 @@ final class MineEditorShortcut extends IntrusiveNode {
         DelimitedTextField.field_q = -1;
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeSavedDataAvailabilityQuery(int param0, int param1) {
         CipherPacketBuffer var2 = OutgoingGamePacketState.field_c;
         var2.writeCipheredByte((byte) -87, param1);
         var2.writeByte(param0, 25564);

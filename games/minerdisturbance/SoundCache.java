@@ -27,7 +27,7 @@ final class SoundCache {
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
           var4 = -1L;
-          DefaultTextWidgetRenderer.a(var2, 87, var3, var4, param1);
+          DefaultTextWidgetRenderer.writeBrowserCookie(var2, 87, var3, var4, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

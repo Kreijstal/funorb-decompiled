@@ -80,7 +80,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param0.message;
               if (param0.statusCode == 248) {
                 if (!param2) {
-                  ClientTextAndRasterSupport.a(false);
+                  ClientTextAndRasterSupport.setActiveAppletStartupMarker(false);
                 }
                 var4 = StartupMediaSupport.field_c;
                 this.field_zb = true;

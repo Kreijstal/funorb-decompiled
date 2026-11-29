@@ -61,7 +61,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static String g(int param0) {
+    final static String getLoadingStatusMessage(int param0) {
         if (SavedDataReadRequest.field_u < 2) {
           return GrowableIntArray.field_f;
         }
@@ -92,7 +92,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         if (param0 == -22962) {
           return MineMenuBackdrop.field_d;
         }
-        EmailFormatValidator.g(-76);
+        EmailFormatValidator.getLoadingStatusMessage(-76);
         return MineMenuBackdrop.field_d;
     }
 

@@ -14,7 +14,7 @@ abstract class LoginCredentials {
         }
         if (param0 > 74) {
           if (var1.length() == 0) {
-            var1 = TextFieldValidator.a((byte) -98);
+            var1 = TextFieldValidator.getCachedAccountIdentifier((byte) -98);
           }
           if (var1.length() == 0) {
             var1 = RichTextLayout.field_r;
@@ -23,7 +23,7 @@ abstract class LoginCredentials {
         }
         LoginCredentials.createAccountSuccessResult(true, (byte) 38);
         if (var1.length() == 0) {
-          var1 = TextFieldValidator.a((byte) -98);
+          var1 = TextFieldValidator.getCachedAccountIdentifier((byte) -98);
         }
         if (var1.length() == 0) {
           var1 = RichTextLayout.field_r;

@@ -25,7 +25,7 @@ final class ShowMinerAndLightAction implements MineEditorAction {
         WidgetTheme.field_h = true;
     }
 
-    final static boolean a(int param0) {
+    final static boolean isPendingReflectionCheckReady(int param0) {
         int var2 = 0;
         ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;

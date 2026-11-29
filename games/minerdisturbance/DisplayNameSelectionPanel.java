@@ -49,7 +49,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static String n(int param0) {
+    final static String getCurrentLoginIdentifier(int param0) {
         if (ProxySocketConnector.field_l == AwtRasterBuffer.field_e) {
           return MineMusicAndScoreState.field_b;
         }
@@ -245,7 +245,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private final void submitDisplayName(byte param0) {
         if (this.canSubmitDisplayName((byte) -68)) {
           int var2 = 51 / ((-18 - param0) / 62);
-          NodeHashTableIterator.a(-126, this.field_N.field_s);
+          NodeHashTableIterator.beginLoginWithRetainedText(-126, this.field_N.field_s);
           return;
         }
     }

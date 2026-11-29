@@ -134,7 +134,7 @@ final class IntrusiveNodeHashTable {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int recordArchiveSocketFailureAndRotatePort(int param0, int param1) {
         int var2;
         int var3;
         int var2Lifetime1;
@@ -378,6 +378,6 @@ final class IntrusiveNodeHashTable {
 
     static {
         field_f = 0;
-        SecondaryNodeDequeIterator.a(50, -20451);
+        SecondaryNodeDequeIterator.configureAnimationTimingScale(50, -20451);
     }
 }

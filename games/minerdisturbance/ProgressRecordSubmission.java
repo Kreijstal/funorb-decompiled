@@ -27,7 +27,7 @@ final class ProgressRecordSubmission extends IntrusiveNode {
         int var1 = 47 / ((63 - param0) / 55);
     }
 
-    final static void a(int param0, byte param1) {
+    final static void processAccountDialogInput(int param0, byte param1) {
         RadialSelectorWidget.pollAccountDialogInputResult(-27911);
         if (param1 != -109) {
           field_t = (String[][]) null;

@@ -63,7 +63,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static String a(int param0) {
+    final static String getPendingAccountPagePath(int param0) {
         if (param0 != 0) {
           field_F = (IndexedSprite[]) null;
         }

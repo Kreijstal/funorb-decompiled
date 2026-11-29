@@ -86,12 +86,12 @@ final class MembershipExpansionPanel {
           }
           var2 = 16448250;
           var3 = 10068666;
-          var15 = DisplayMode.a(var3, var2, (byte) 105);
+          var15 = DisplayMode.buildRgbGradientPalette(var3, var2, (byte) 105);
           this.drawVerticalGradientText(622, this.field_h, DualLinkNode.field_r, (byte) 120, var15, 0, 47, 0);
           PlaceEffluviumOreEditorTool.popRasterTarget(true);
           this.field_a = new Sprite(475, 24);
           this.drawScaledGradientText((byte) 99, 0.75f, this.field_a, var15, DualLinkNode.field_r, -4, 475, StatefulWidgetRenderer.field_z, 24, 0);
-          var13 = DisplayMode.a(526344, 526344, (byte) 105);
+          var13 = DisplayMode.buildRgbGradientPalette(526344, 526344, (byte) 105);
           var11 = var13;
           var9 = var11;
           var5 = new Sprite(121, 122);

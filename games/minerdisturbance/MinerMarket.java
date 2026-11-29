@@ -54,7 +54,7 @@ final class MinerMarket {
         if (param2 == -3) {
           this.field_q.submitMineHighscore(3, 0);
           this.field_o = true;
-          SingleChildWidgetContainer.a((0 != param0), param1 - 140, 4);
+          SingleChildWidgetContainer.switchFromCurrentMineMenuPage((0 != param0), param1 - 140, 4);
           return;
         }
         if (param2 == -5) {

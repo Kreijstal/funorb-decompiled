@@ -269,7 +269,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static void c(byte param0) {
+    final static void shutdownClientConnectionsAndInput(byte param0) {
         int var1 = -9 / ((param0 - 56) / 37);
         MusicPatchEnvelope.leaveFullscreenAndRestoreCanvasFocus((byte) -99);
         if (GameCanvasState.field_c != null) {

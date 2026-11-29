@@ -40,7 +40,7 @@ final class DelimitedTextRecord extends IntrusiveNode {
             }
             if (1 == AlternateEncodedNameLoginCredentials.field_m) {
               if (ArchiveRequest.field_B.status == 2) {
-                stackIn_15_0 = IntrusiveNodeHashTable.a(-1, -106);
+                stackIn_15_0 = IntrusiveNodeHashTable.recordArchiveSocketFailureAndRotatePort(-1, -106);
                 return stackIn_15_0;
               }
               if (ArchiveRequest.field_B.status == 1) {
@@ -61,13 +61,13 @@ final class DelimitedTextRecord extends IntrusiveNode {
               if (AccountDialogHostState.field_c.availableBytes(0) > 0) {
                 var1_int = AccountDialogHostState.field_c.readSingleByte(false);
                 if (var1_int != 0) {
-                  stackIn_29_0 = IntrusiveNodeHashTable.a(var1_int, -118);
+                  stackIn_29_0 = IntrusiveNodeHashTable.recordArchiveSocketFailureAndRotatePort(var1_int, -118);
                   return stackIn_29_0;
                 }
                 AlternateEncodedNameLoginCredentials.field_m = AlternateEncodedNameLoginCredentials.field_m + 1;
               } else {
                 if (MonotonicClientClock.correctedCurrentTimeMillis((byte) -5) > PlaceSnowEditorTool.field_a) {
-                  stackIn_26_0 = IntrusiveNodeHashTable.a(-2, -115);
+                  stackIn_26_0 = IntrusiveNodeHashTable.recordArchiveSocketFailureAndRotatePort(-2, -115);
                   return stackIn_26_0;
                 }
               }
@@ -85,7 +85,7 @@ final class DelimitedTextRecord extends IntrusiveNode {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return IntrusiveNodeHashTable.a(-3, -74);
+            return IntrusiveNodeHashTable.recordArchiveSocketFailureAndRotatePort(-3, -74);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -361,7 +361,7 @@ final class DelimitedTextRecord extends IntrusiveNode {
         if (param0 != 0) {
           return (SavedDataReadRequest) null;
         }
-        NanoFrameTimer.a(param1, 1);
+        NanoFrameTimer.writeSavedDataQueryPacket(param1, 1);
         return var2;
     }
 

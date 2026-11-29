@@ -534,7 +534,7 @@ final class MineEntity {
             if (NanoFrameTimer.field_k == this.field_n &&
               this.field_p == SavedDataWriteRequest.field_t &&
               !ProgressRecordSubmission.isOutsideMineRun(param0 ^ -10296)) {
-              PlaceRockEditorTool.a((byte) -38, 7);
+              PlaceRockEditorTool.setMineRunEndState((byte) -38, 7);
             }
           } else {
             if (this.field_g != 0) {
@@ -863,7 +863,7 @@ final class MineEntity {
             if (this.field_n == NanoFrameTimer.field_k &&
               SavedDataWriteRequest.field_t == this.field_p &&
               !ProgressRecordSubmission.isOutsideMineRun(-31391)) {
-              PlaceRockEditorTool.a((byte) -38, 10);
+              PlaceRockEditorTool.setMineRunEndState((byte) -38, 10);
             }
           }
           if (!MineGridAndClientState.field_b[this.field_n][this.field_p].field_a &&
@@ -1493,10 +1493,10 @@ final class MineEntity {
                     SavedDataWriteRequest.field_t == var6Lifetime2 &&
                     !ProgressRecordSubmission.isOutsideMineRun(-31391)) {
                     if (LoginAndMineState.shouldUseBurningJetpackSprites(13) &&
-                      NanoFrameTimer.c(-2302)) {
-                      PlaceRockEditorTool.a((byte) -38, 13);
+                      NanoFrameTimer.isMinerInJetpackState(-2302)) {
+                      PlaceRockEditorTool.setMineRunEndState((byte) -38, 13);
                     } else {
-                      PlaceRockEditorTool.a((byte) -38, 5);
+                      PlaceRockEditorTool.setMineRunEndState((byte) -38, 5);
                     }
                   }
                   var7Lifetime2 = -16 + var5Lifetime2;
@@ -1726,7 +1726,7 @@ final class MineEntity {
               if (var4Lifetime7 * var4Lifetime7 <= 1 &&
                 1 >= var5Lifetime6 * var5Lifetime6 &&
                 !ProgressRecordSubmission.isOutsideMineRun(-31391)) {
-                PlaceRockEditorTool.a((byte) -38, 9);
+                PlaceRockEditorTool.setMineRunEndState((byte) -38, 9);
                 MineGridAndClientState.field_b[NanoFrameTimer.field_k][SavedDataWriteRequest.field_t].field_a = true;
                 MineGridAndClientState.field_b[NanoFrameTimer.field_k][SavedDataWriteRequest.field_t].field_E = true;
                 MineGridAndClientState.field_b[NanoFrameTimer.field_k][SavedDataWriteRequest.field_t].field_q = -400;

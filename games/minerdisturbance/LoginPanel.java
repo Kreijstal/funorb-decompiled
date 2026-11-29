@@ -78,7 +78,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (ClientNoticeAndMouseSupport.isInteractiveLoginEnabled(55) ||
           !(this.field_P.field_s.length() <= 0) &&
           !(0 >= this.field_L.field_s.length())) {
-          LoginMethodPreference.a(this.field_L.field_s, 19260, this.field_P.field_s);
+          LoginMethodPreference.submitLoginFields(this.field_L.field_s, 19260, this.field_P.field_s);
         }
         var2 = 33 % ((param0 - 78) / 45);
     }

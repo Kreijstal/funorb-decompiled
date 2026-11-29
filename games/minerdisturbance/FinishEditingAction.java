@@ -19,7 +19,7 @@ final class FinishEditingAction implements MineEditorAction {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearEditorDisplayReferences(int param0) {
         field_d = null;
         field_b = null;
         field_a = null;

@@ -133,7 +133,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static void h(byte param0) {
+    final static void clearStartupLoadingBarResources(byte param0) {
         int var1 = 120 % ((param0 + 7) / 60);
         MouseInputHandler.field_a = null;
         DisplaySupport.field_a = null;
@@ -253,7 +253,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             } else {
               var3 = SoundCache.field_f;
               this.field_q = this.field_q + 10;
-              if (BoundedRandomAccessFile.c(0)) {
+              if (BoundedRandomAccessFile.isAdaptiveCanvasResizeAllowed(0)) {
                 this.field_q = this.field_q + 20;
                 var3 = StatefulWidgetRenderer.field_s;
               }

@@ -12,11 +12,11 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
     static String field_K;
     static Sprite field_M;
 
-    public static void o(int param0) {
+    public static void clearDeclaredStaticReferences(int param0) {
         field_J = null;
         field_K = null;
         if (param0 != -2638) {
-          NameSuggestionsPanel.n(115);
+          NameSuggestionsPanel.getTicksSinceKeyboardInput(115);
         }
         field_M = null;
         field_P = null;
@@ -77,9 +77,9 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static int n(int param0) {
+    final static int getTicksSinceKeyboardInput(int param0) {
         if (param0 != 0) {
-          NameSuggestionsPanel.o(116);
+          NameSuggestionsPanel.clearDeclaredStaticReferences(116);
         }
         return LoginCredentials.field_b;
     }

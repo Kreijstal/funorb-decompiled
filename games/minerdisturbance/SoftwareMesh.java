@@ -56,7 +56,7 @@ final class SoftwareMesh {
     }
 
     final static void startLoginWithRegistrationCredentials(int param0) {
-        MatchingFieldValidator.a(MidiNoteMask.field_r, MineMusicAndScoreState.field_b, -115, true);
+        MatchingFieldValidator.stageCredentialsAndShowLoginProgress(MidiNoteMask.field_r, MineMusicAndScoreState.field_b, -115, true);
         int var1 = 108 / ((param0 + 30) / 55);
         StrongCacheValueEntry.field_F = true;
     }

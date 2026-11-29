@@ -65,7 +65,7 @@ final class WeightedLruCache {
             var2 != 0) {
             var5.captureCameraOffsets(false);
           }
-          if (!DialogMessagePane.a((byte) 95)) {
+          if (!DialogMessagePane.haveAllMineHintsBeenSeen((byte) 95)) {
             return RequiredMineHintGate.hasPendingRequiredMineHint(-92);
           }
           DelimitedTextRecord.unlockMineAchievement(27, 228, 3);
@@ -84,14 +84,14 @@ final class WeightedLruCache {
           var2 != 0) {
           ((MineHintPopup) (var1)).captureCameraOffsets(false);
         }
-        if (!DialogMessagePane.a((byte) 95)) {
+        if (!DialogMessagePane.haveAllMineHintsBeenSeen((byte) 95)) {
           return RequiredMineHintGate.hasPendingRequiredMineHint(-92);
         }
         DelimitedTextRecord.unlockMineAchievement(27, 228, 3);
         return RequiredMineHintGate.hasPendingRequiredMineHint(-92);
     }
 
-    final static void a(byte param0) {
+    final static void initializeCurrentMenuSelection(byte param0) {
         WidgetAppearance.field_i[AlphaWidgetContainer.field_J].initializeMenuSelection(-1, MinerMarket.field_w);
         if (param0 >= -117) {
           field_e = 125;

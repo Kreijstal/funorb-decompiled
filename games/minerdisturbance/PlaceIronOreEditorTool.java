@@ -176,7 +176,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
               IntrusiveDeque.readIncomingBytes(0, 8)) {
               MusicPatchPcmStream.field_s = IncomingGamePacketState.field_a.readLong(81);
               IncomingGamePacketState.field_a.position = 0;
-              AchievementPopupEntry.a((byte) 6, param4, param0, PlaceGoldOreEditorTool.field_d, param2);
+              AchievementPopupEntry.writeLoginHandshakePacket((byte) 6, param4, param0, PlaceGoldOreEditorTool.field_d, param2);
               GuestPlayConfirmationForm.field_Q = MenuSelectionInput.field_m;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -214,7 +214,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
               var11 = IncomingGamePacketState.field_a.readNullableString(103);
               var7 = IncomingGamePacketState.field_a.readUnsignedByte((byte) -54);
               if ((1 & var7) != 0) {
-                MineMenuBackdrop.a((byte) 89);
+                MineMenuBackdrop.persistClientRandomSeed((byte) 89);
               }
               if (!param4) {
                 stackIn_42_0 = ((8 & var7) != 0);

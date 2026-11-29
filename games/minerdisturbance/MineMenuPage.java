@@ -422,7 +422,7 @@ final class MineMenuPage {
             }
           } else {
             if (this.field_o.isActivationRequested((byte) -3)) {
-              PlaceRockEditorTool.a((byte) -38, 6);
+              PlaceRockEditorTool.setMineRunEndState((byte) -38, 6);
               GzipDecompressor.field_b.captureReplayPromptPointer(param0 ^ 428);
               var4 = -1;
               MineMusicSelection.field_c = true;
@@ -833,7 +833,7 @@ final class MineMenuPage {
                         }
                       } else {
                         GameAppletShell.field_m.draw(param2, 0);
-                        if (!DefaultTextWidgetRenderer.b(112)) {
+                        if (!DefaultTextWidgetRenderer.isGuestOrAccountValueMissing(112)) {
                           FullscreenFocusCanvas.field_c.draw(640 - (FullscreenFocusCanvas.field_c.field_x + param2), -FullscreenFocusCanvas.field_c.field_A + 480);
                         } else {
                           if (!SessionTransitionSupport.field_e) {
@@ -1825,7 +1825,7 @@ final class MineMenuPage {
         } else {
           stackIn_46_0 = StartupMediaSupport.field_a;
         }
-        AccountRequestState.a(stackIn_46_0, var9 + var8 / 2, param3 - 121, 109);
+        AccountRequestState.drawCenteredGradientText(stackIn_46_0, var9 + var8 / 2, param3 - 121, 109);
         this.drawHighscoreRows(param3 ^ 110, var5, var8, OutgoingGamePacketState.field_b[var5], var9, param2);
         MineAchievementMenu.field_d.drawParagraph(LabeledWidgetContainer.field_N, 0 - param0 + 130 + var6Lifetime1, 310, 380, 30, 1, -1, 1, 1, 0);
         return;
@@ -1885,11 +1885,11 @@ final class MineMenuPage {
                       var13 = 1;
                       var9.drawRightAligned(1 + var14_int + ". ", param4 + 45, var12, 16610816, -1);
                       var9.drawString(var16, 45 + param4, var12, 16610816, -1);
-                      var9.drawRightAligned(CanvasSupport.a(0, AccountFormState.field_c, true, (long)var15, true), param2 + (param4 - 35), var12, 16610816, -1);
+                      var9.drawRightAligned(CanvasSupport.formatLocalizedFixedPointNumber(0, AccountFormState.field_c, true, (long)var15, true), param2 + (param4 - 35), var12, 16610816, -1);
                     } else {
                       var9.drawRightAligned(var14_int + 1 + ". ", 45 + param4, var12, 1, -1);
                       var9.drawString(var16, 45 + param4, var12, 1, -1);
-                      var9.drawRightAligned(CanvasSupport.a(0, AccountFormState.field_c, true, (long)var15, true), param2 + (param4 - 35), var12, 1, -1);
+                      var9.drawRightAligned(CanvasSupport.formatLocalizedFixedPointNumber(0, AccountFormState.field_c, true, (long)var15, true), param2 + (param4 - 35), var12, 1, -1);
                     }
                   }
                   var12 += 17;
@@ -1899,7 +1899,7 @@ final class MineMenuPage {
                   var10_int != 0) {
                   var14 = CheckboxWidget.field_J + " " + this.getScoreRankTitle(256, AccountTextSupport.field_b, param1);
                   var9.drawString(var14, param4 + 45, var12, 16724225, -1);
-                  var9.drawRightAligned(CanvasSupport.a(0, AccountFormState.field_c, true, (long)Math.abs(AccountTextSupport.field_b), true), param2 + (param4 - 35), var12, 16724225, -1);
+                  var9.drawRightAligned(CanvasSupport.formatLocalizedFixedPointNumber(0, AccountFormState.field_c, true, (long)Math.abs(AccountTextSupport.field_b), true), param2 + (param4 - 35), var12, 16724225, -1);
                 }
               }
               if (var7_int == 0) {

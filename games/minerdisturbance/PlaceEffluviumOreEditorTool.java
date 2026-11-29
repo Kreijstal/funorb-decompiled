@@ -98,7 +98,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
         field_f = null;
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String normalizeRegistrationPassword(int param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;

@@ -37,10 +37,10 @@ final class MineMusicAndScoreState {
         SoftwareMesh.showProgressDialog(69);
         if (param0 > -44) {
           field_b = (String) null;
-          AlphaWidgetContainer.a(4, 3);
+          AlphaWidgetContainer.setAccountDialogAction(4, 3);
           return;
         }
-        AlphaWidgetContainer.a(4, 3);
+        AlphaWidgetContainer.setAccountDialogAction(4, 3);
     }
 
     static {

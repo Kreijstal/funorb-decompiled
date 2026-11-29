@@ -34,7 +34,7 @@ final class PlaceRockEditorTool implements MineEditorAction {
         return "Make Rock Rock";
     }
 
-    final static void a(byte param0, int param1) {
+    final static void setMineRunEndState(byte param0, int param1) {
         int var2;
         int var3;
         var3 = MinerDisturbance.field_ab;

@@ -188,14 +188,14 @@ final class IntegerArrayQuery extends IntrusiveNode {
                   var15 == 1 ||
                   var15 == 0 ||
                   var15 == 2)) {
-                  var25_ref = DefaultTextStyle.substituteIndexedPlaceholders((byte) -118, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.a(0, AccountFormState.field_c, true, (long)MineScoreAndPlayerAssets.field_c, true)});
+                  var25_ref = DefaultTextStyle.substituteIndexedPlaceholders((byte) -118, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.formatLocalizedFixedPointNumber(0, AccountFormState.field_c, true, (long)MineScoreAndPlayerAssets.field_c, true)});
                 }
                 if (var16 != 0 && (var15 == 14 ||
                   var15 == 15 ||
                   16 == var15 ||
                   var15 == 17 ||
                   25 == var15)) {
-                  var25_ref = DefaultTextStyle.substituteIndexedPlaceholders((byte) -119, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.a(0, AccountFormState.field_c, true, (long)MineScoreAndPlayerAssets.field_c, true)});
+                  var25_ref = DefaultTextStyle.substituteIndexedPlaceholders((byte) -119, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.formatLocalizedFixedPointNumber(0, AccountFormState.field_c, true, (long)MineScoreAndPlayerAssets.field_c, true)});
                 }
                 if (var15 == 4) {
                   var25_ref = DefaultTextStyle.substituteIndexedPlaceholders((byte) -73, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[0]});
@@ -475,14 +475,14 @@ final class IntegerArrayQuery extends IntrusiveNode {
                   var15 == 1 ||
                   var15 == 0 ||
                   var15 == 2)) {
-                  var25_ref = DefaultTextStyle.substituteIndexedPlaceholders((byte) -118, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.a(0, AccountFormState.field_c, true, (long)MineScoreAndPlayerAssets.field_c, true)});
+                  var25_ref = DefaultTextStyle.substituteIndexedPlaceholders((byte) -118, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.formatLocalizedFixedPointNumber(0, AccountFormState.field_c, true, (long)MineScoreAndPlayerAssets.field_c, true)});
                 }
                 if (var16 != 0 && (var15 == 14 ||
                   var15 == 15 ||
                   16 == var15 ||
                   var15 == 17 ||
                   25 == var15)) {
-                  var25_ref = DefaultTextStyle.substituteIndexedPlaceholders((byte) -119, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.a(0, AccountFormState.field_c, true, (long)MineScoreAndPlayerAssets.field_c, true)});
+                  var25_ref = DefaultTextStyle.substituteIndexedPlaceholders((byte) -119, AccountNameSuggestionSupport.field_a[var15], new String[]{CanvasSupport.formatLocalizedFixedPointNumber(0, AccountFormState.field_c, true, (long)MineScoreAndPlayerAssets.field_c, true)});
                 }
                 if (var15 == 4) {
                   var25_ref = DefaultTextStyle.substituteIndexedPlaceholders((byte) -73, AccountNameSuggestionSupport.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[0]});

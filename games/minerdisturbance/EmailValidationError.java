@@ -7,7 +7,7 @@ final class EmailValidationError {
     static String[] field_d;
     static String field_b;
 
-    final static boolean a(int param0, int param1) {
+    final static boolean isSessionFlagEnabled(int param0, int param1) {
         if (param1 == -1) {
           return true;
         }
@@ -23,7 +23,7 @@ final class EmailValidationError {
           param1.removeFocusListener(MidiPcmStream.field_O);
           MusicPatchNode.field_H = -1;
           if (param0 != 2670) {
-            EmailValidationError.a(83, 12);
+            EmailValidationError.isSessionFlagEnabled(83, 12);
           }
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "gj.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

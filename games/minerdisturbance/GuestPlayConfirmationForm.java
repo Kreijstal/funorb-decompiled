@@ -90,7 +90,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (param0 != 5) {
             field_J = -98;
           }
-          AlphaWidgetContainer.a(12, 3);
+          AlphaWidgetContainer.setAccountDialogAction(12, 3);
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "qd.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -469,7 +469,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           }
           var2 = StatefulWidgetRenderer.field_v.beginForward(99);
           while (var2 != null) {
-            MineEditorShortcut.a(1, param0);
+            MineEditorShortcut.writeSavedDataAvailabilityQuery(1, param0);
             var2 = StatefulWidgetRenderer.field_v.nextForward((byte) 56);
           }
           return;

@@ -7,7 +7,7 @@ final class BeveledFrameFactory {
     static int field_d;
     static boolean field_b;
 
-    public static void a(int param0) {
+    public static void clearSharedByteStorage(int param0) {
         if (param0 != 5565) {
           Object var2 = (Object) null;
           BeveledFrameFactory.extractBytes(true, true, (Object) null);

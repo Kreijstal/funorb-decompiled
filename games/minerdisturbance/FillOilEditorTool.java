@@ -36,9 +36,9 @@ final class FillOilEditorTool implements MineEditorAction {
         field_h = null;
     }
 
-    final static void a(int param0) {
+    final static void prepareGameDialogsForSessionTransition(int param0) {
         if (param0 > -113) {
-          FillOilEditorTool.a(-8);
+          FillOilEditorTool.prepareGameDialogsForSessionTransition(-8);
           SessionTransitionSupport.prepareDialogsForSessionTransition(-9);
           return;
         }

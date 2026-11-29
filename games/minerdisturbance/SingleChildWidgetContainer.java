@@ -11,7 +11,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
     static int field_H;
     static String field_D;
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void switchFromCurrentMineMenuPage(boolean param0, int param1, int param2) {
         MineMenuPageSwitch.switchMineMenuPage(param2, 5494, AlphaWidgetContainer.field_J);
         if (param1 >= -104) {
           field_F = (int[]) null;
@@ -596,7 +596,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             this.field_I.pointerReleased(param0 + this.field_u, param1, param2, this.field_t + param3, param4, 0);
           }
           if (param5 != 0) {
-            SingleChildWidgetContainer.a(false, 113, 39);
+            SingleChildWidgetContainer.switchFromCurrentMineMenuPage(false, 113, 39);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

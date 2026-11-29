@@ -203,7 +203,7 @@ final class ByteArrayPoolSupport {
         try {
           if (param0 != -1) {
             var3 = (String) null;
-            ByteArrayPoolSupport.a(94, (String) null);
+            ByteArrayPoolSupport.setOptionalLoginText(94, (String) null);
           }
           stackIn_3_0 = SessionTransitionSupport.field_d.getFileByName(param1, ~param0, "");
           return stackIn_3_0;
@@ -221,7 +221,7 @@ final class ByteArrayPoolSupport {
         }
     }
 
-    final static void a(int param0, String param1) {
+    final static void setOptionalLoginText(int param0, String param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;

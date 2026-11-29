@@ -14,7 +14,7 @@ final class SessionTransitionSupport {
           if (null != AccountRequestState.field_e) {
             AccountRequestState.field_e.freezeNormalProgressAnimation(4595);
           }
-          MineEditorShortcut.a(param0 ^ -9351);
+          MineEditorShortcut.resetTooltipTracking(param0 ^ -9351);
           if (param0 == -9) {
             return;
           }
@@ -24,14 +24,14 @@ final class SessionTransitionSupport {
         if (null != AccountRequestState.field_e) {
           AccountRequestState.field_e.freezeNormalProgressAnimation(4595);
         }
-        MineEditorShortcut.a(param0 ^ -9351);
+        MineEditorShortcut.resetTooltipTracking(param0 ^ -9351);
         if (param0 != -9) {
           field_c = (String) null;
           return;
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean getAccountCreationOptIn(boolean param0) {
         if (!param0) {
           field_c = (String) null;
           return ArchiveIndex.field_o;

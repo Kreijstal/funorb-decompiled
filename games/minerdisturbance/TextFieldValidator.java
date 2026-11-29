@@ -96,7 +96,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final static void c(boolean param0) {
+    final static void handleContactRosterPacket(boolean param0) {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int stackIn_12_0 = 0;
@@ -178,7 +178,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
               MidiPcmStream.reportClientError((Throwable) null, 1, "F1: " + ArchiveLoadRequirement.formatInboundPacketDebug((byte) 104));
               ClientConnectionSupport.closeGameConnection(-26);
               if (param0) {
-                TextFieldValidator.a((byte) 60);
+                TextFieldValidator.getCachedAccountIdentifier((byte) 60);
               }
               return;
             }
@@ -186,7 +186,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             var3 = var1.readString(false);
             AccountRequestState.field_j = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte((byte) -54);
-            ArchiveIndex.a(var4, 2);
+            ArchiveIndex.decodePackedContactPreferences(var4, 2);
             return;
           }
           if (ClientConnectionState.field_a == null) {
@@ -312,7 +312,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final static String a(byte param0) {
+    final static String getCachedAccountIdentifier(byte param0) {
         RuntimeException var1 = null;
         String stackIn_5_0 = null;
         String stackIn_7_0 = null;

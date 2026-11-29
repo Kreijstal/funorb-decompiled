@@ -207,16 +207,16 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void setDialogThemeColors(int param0, int param1, int param2, int param3) {
         if (param0 <= 5) {
-          ProxySocketConnector.b(-73);
+          ProxySocketConnector.clearAccountSetupReferences(-73);
         }
         SoftwareMesh.field_K = param1;
         CsvAndClientPacketSupport.field_b = param2;
         LabeledWidgetContainer.field_J = param3;
     }
 
-    public static void b(int param0) {
+    public static void clearAccountSetupReferences(int param0) {
         field_j = null;
         if (param0 < 13) {
           CharSequence var2 = (CharSequence) null;

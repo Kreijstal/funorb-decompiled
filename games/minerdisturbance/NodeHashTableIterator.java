@@ -83,7 +83,7 @@ final class NodeHashTableIterator implements Iterator {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearMinePhysicsText(int param0) {
         field_a = null;
         if (param0 <= -77) {
           return;
@@ -129,8 +129,8 @@ final class NodeHashTableIterator implements Iterator {
         this.nextBucketIndex = 1;
     }
 
-    final static void a(int param0, String param1) {
-        ByteArrayPoolSupport.a(-18473, param1);
+    final static void beginLoginWithRetainedText(int param0, String param1) {
+        ByteArrayPoolSupport.setOptionalLoginText(-18473, param1);
         if (param0 > -110) {
           return;
         }

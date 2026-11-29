@@ -16,7 +16,7 @@ final class LoginMethodPreference {
           if (param1 != 447616545) {
             this.toString();
           }
-          DefaultTextWidgetRenderer.a("jagex-last-login-method", param1 - 447616669, this.field_b, 31536000L, param0);
+          DefaultTextWidgetRenderer.writeBrowserCookie("jagex-last-login-method", param1 - 447616669, this.field_b, 31536000L, param0);
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "sj.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -37,7 +37,7 @@ final class LoginMethodPreference {
         try {
           if (param0 != 2) {
             var4 = (String) null;
-            LoginMethodPreference.a((String) null, 17, (String) null);
+            LoginMethodPreference.submitLoginFields((String) null, 17, (String) null);
           }
           stackIn_3_0 = this.field_b.equals(param1);
           return stackIn_3_0;
@@ -117,12 +117,12 @@ final class LoginMethodPreference {
         }
     }
 
-    final static void a(String param0, int param1, String param2) {
+    final static void submitLoginFields(String param0, int param1, String param2) {
         try {
           if (param1 != 19260) {
             field_g = (IntrusiveDeque) null;
           }
-          MatchingFieldValidator.a(param0, param2, param1 - 19380, false);
+          MatchingFieldValidator.stageCredentialsAndShowLoginProgress(param0, param2, param1 - 19380, false);
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "sj.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

@@ -47,7 +47,7 @@ final class MineMenuRenderSupport {
         }
     }
 
-    final static void a(PlatformTaskDispatcher param0, PacketBuffer param1, int param2, boolean param3) {
+    final static void readReflectionCheckRequest(PlatformTaskDispatcher param0, PacketBuffer param1, int param2, boolean param3) {
         try {
           int var5 = 0;
           int var11_int = 0;

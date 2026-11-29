@@ -12,7 +12,7 @@ abstract class MouseWheelInput {
 
     abstract void attach(java.awt.Component param0, int param1);
 
-    final static void a(boolean param0) {
+    final static void clearSessionFeatureFlags(boolean param0) {
         GameCanvasState.field_a = 0;
         if (!param0) {
           field_b = true;

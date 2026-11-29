@@ -7,7 +7,7 @@ final class IntHashTable {
     static int field_d;
     private int[] field_b;
 
-    final static java.awt.Container b(int param0) {
+    final static java.awt.Container getAppletContainer(int param0) {
         if (param0 != 24255) {
           field_c = -116;
         }
@@ -17,14 +17,14 @@ final class IntHashTable {
         return (java.awt.Container) ((Object) RichTextLayout.getActiveApplet(-74));
     }
 
-    final static PcmStreamMixer a(int param0) {
+    final static PcmStreamMixer getStartupAudioController(int param0) {
         if (param0 != 858) {
           field_d = -63;
         }
         return ArchiveLoadRequirement.field_f;
     }
 
-    final static void a(boolean param0, String param1, int param2) {
+    final static void showLoginResult(boolean param0, String param1, int param2) {
         int var3_int = 0;
         String var4 = null;
         RuntimeException stackIn_28_0 = null;
@@ -68,7 +68,7 @@ final class IntHashTable {
           }
           if (!param0) {
             var4 = (String) null;
-            IntHashTable.a(false, (String) null, 106);
+            IntHashTable.showLoginResult(false, (String) null, 106);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

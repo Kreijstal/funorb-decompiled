@@ -37,7 +37,7 @@ final class CanvasSupport {
         }
     }
 
-    final static String a(int param0, int param1, boolean param2, long param3, boolean param4) {
+    final static String formatLocalizedFixedPointNumber(int param0, int param1, boolean param2, long param3, boolean param4) {
         StringBuilder discarded$1 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$2 = null;

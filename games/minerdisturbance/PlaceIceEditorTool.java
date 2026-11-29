@@ -340,7 +340,7 @@ final class PlaceIceEditorTool implements MineEditorAction {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearRankingAndMenuReferences(int param0) {
         field_d = null;
         field_c = null;
         field_a = null;

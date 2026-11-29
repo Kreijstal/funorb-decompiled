@@ -58,19 +58,19 @@ final class ClientTextAndRasterSupport {
         }
     }
 
-    public static void b(boolean param0) {
+    public static void clearMusicAndTextReferences(boolean param0) {
         if (!param0) {
-          ClientTextAndRasterSupport.a(true);
+          ClientTextAndRasterSupport.setActiveAppletStartupMarker(true);
         }
         field_a = null;
         field_c = null;
         field_d = null;
     }
 
-    final static void a(boolean param0) {
+    final static void setActiveAppletStartupMarker(boolean param0) {
         SoundCache.setAppletStartupMarker((byte) -112, RichTextLayout.getActiveApplet(-125));
         if (param0) {
-          ClientTextAndRasterSupport.b(true);
+          ClientTextAndRasterSupport.clearMusicAndTextReferences(true);
         }
     }
 

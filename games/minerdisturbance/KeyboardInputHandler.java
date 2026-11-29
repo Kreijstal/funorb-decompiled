@@ -66,7 +66,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           }
           var2 = MineHintAndSpriteState.field_b.beginForward(param0 - 8);
           while (var2 != null) {
-            NanoFrameTimer.a(param1, 1);
+            NanoFrameTimer.writeSavedDataQueryPacket(param1, 1);
             var2 = MineHintAndSpriteState.field_b.nextForward((byte) 56);
           }
           return;

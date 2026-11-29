@@ -19,7 +19,7 @@ final class PlaceMythEditorTool implements MineEditorAction {
         field_d = null;
     }
 
-    final static void a(byte param0, CipherPacketBuffer param1) {
+    final static void writeReflectionCheckResults(byte param0, CipherPacketBuffer param1) {
         try {
           int var5 = 0;
           int var10_int = 0;

@@ -21,13 +21,13 @@ class GradientBorderTextRenderer extends DefaultTextWidgetRenderer {
         if (param1 == 1) {
           var2 = new AchievementQuery();
           StatefulWidgetRenderer.field_v.addLast((byte) 103, var2);
-          MineEditorShortcut.a(param1 + 0, param0);
+          MineEditorShortcut.writeSavedDataAvailabilityQuery(param1 + 0, param0);
           return var2;
         }
         GradientBorderTextRenderer.requestAchievementFlags(-117, -125);
         var2Lifetime1 = new AchievementQuery();
         StatefulWidgetRenderer.field_v.addLast((byte) 103, var2Lifetime1);
-        MineEditorShortcut.a(param1 + 0, param0);
+        MineEditorShortcut.writeSavedDataAvailabilityQuery(param1 + 0, param0);
         return var2Lifetime1;
     }
 

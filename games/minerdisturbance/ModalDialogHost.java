@@ -103,7 +103,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
     }
 
-    final static int f(byte param0) {
+    final static int getStartupAudioFrameDuration(byte param0) {
         if (param0 != -67) {
           field_N = (String) null;
         }

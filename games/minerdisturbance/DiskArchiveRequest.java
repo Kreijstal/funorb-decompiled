@@ -75,12 +75,12 @@ final class DiskArchiveRequest extends ArchiveRequest {
     final static void resetAccountFlowState(int param0) {
         MusicPatchPcmStream.field_B = false;
         ClearFluidEditorTool.field_b = false;
-        AlphaWidgetContainer.a(param0, 3);
+        AlphaWidgetContainer.setAccountDialogAction(param0, 3);
         ProxySocketConnector.field_l = MinerMarket.field_t;
         AccountRequestState.field_h = MinerMarket.field_t;
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3, int param4) {
+    final static void setMenuTextOffsets(int param0, int param1, boolean param2, int param3, int param4) {
         if (param2) {
           return;
         }

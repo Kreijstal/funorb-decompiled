@@ -1835,7 +1835,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                   ShowMinerAndLightAction.field_c = FullscreenStatusDialog.decodeCp1252Bytes(var2, 110);
                 }
                 if (param0 != 9259) {
-                  ToggleEndGameScreenAction.b((byte) -25);
+                  ToggleEndGameScreenAction.clearLocalizationSupportReferences((byte) -25);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(param0 - 9233, "loading_models");
                 if (null != var2) {
@@ -3088,7 +3088,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
         decompiledBody.run();
     }
 
-    public static void b(byte param0) {
+    public static void clearLocalizationSupportReferences(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {

@@ -120,7 +120,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
 
     final static void c(byte param0) {
         if (param0 != -62) {
-          AlphaWidgetContainer.a(-128, 66);
+          AlphaWidgetContainer.setAccountDialogAction(-128, 66);
         }
     }
 
@@ -152,7 +152,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setAccountDialogAction(int param0, int param1) {
         ArchiveLoadProgress.field_j = param0;
         if (param1 != 3) {
           field_K = 80;
@@ -167,7 +167,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     public static void clearContainerSharedText(int param0) {
         field_M = (String[][]) null;
         if (param0 != 65536) {
-          AlphaWidgetContainer.a(-64, -101);
+          AlphaWidgetContainer.setAccountDialogAction(-64, -101);
         }
     }
 

@@ -19,7 +19,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         this.lastReturned = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void configureAnimationTimingScale(int param0, int param1) {
         IntrusiveNodeHashTable.field_i = param0 * 400 / 150;
         if (param1 == -20451) {
           IntrusiveNodeHashTable.field_g = 100 * param0 / 150;

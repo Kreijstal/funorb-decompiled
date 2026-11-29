@@ -126,7 +126,7 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static boolean c(int param0) {
+    final static boolean isAdaptiveCanvasResizeAllowed(int param0) {
         if (param0 != 0) {
           field_f = -6;
           if (CachedArchiveSource.field_o == null) {

@@ -57,7 +57,7 @@ final class ClearFluidEditorTool implements MineEditorAction {
           if (SavedDataReadRequest.field_u >= 10) {
             if (UiWidget.hasStartupIntroFinished(-63)) {
               if (ClientStartupState.field_b != 0) {
-                IsaacRandom.a(-752960408, param1);
+                IsaacRandom.drawLoadingOverlayToCanvas(-752960408, param1);
               } else {
                 ArchiveIndex.drawDialogBackdrop(false, -47, param2);
                 LoginPanel.drawRasterToCanvas(param1, 0, 0, 310);
@@ -73,7 +73,7 @@ final class ClearFluidEditorTool implements MineEditorAction {
               FullscreenStatusDialog.field_cb = false;
               var3_int = 1;
             }
-            MinerDisturbance.drawStartupProgressBar(WhirlpoolHasher.field_j, (byte) 36, EmailFormatValidator.g(-22962), var3_int != 0, PlaceWalrusEditorTool.a(-105));
+            MinerDisturbance.drawStartupProgressBar(WhirlpoolHasher.field_j, (byte) 36, EmailFormatValidator.getLoadingStatusMessage(-22962), var3_int != 0, PlaceWalrusEditorTool.getClientLoadingPercent(-105));
           }
           if (param0 != 240) {
             field_d = (String) null;

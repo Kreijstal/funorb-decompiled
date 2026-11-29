@@ -287,7 +287,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static void a(boolean param0, PacketBuffer param1) {
+    final static void writeClientRandomSeed(boolean param0, PacketBuffer param1) {
         try {
           int var4 = 0;
           byte[] var2 = null;

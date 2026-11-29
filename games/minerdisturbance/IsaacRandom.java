@@ -29,7 +29,7 @@ final class IsaacRandom {
         field_c = null;
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void drawLoadingOverlayToCanvas(int param0, java.awt.Canvas param1) {
         if (param0 != -752960408) {
           return;
         }
@@ -213,9 +213,9 @@ final class IsaacRandom {
         this.field_d = 256;
     }
 
-    final static AccountTextInput a(int param0) {
+    final static AccountTextInput getLoginIdentifierPrefill(int param0) {
         int var1 = 78 / ((param0 - 80) / 44);
-        return new AccountTextInput(DisplayNameSelectionPanel.n(81), ClearFluidEditorTool.isLoginCheckPending((byte) 117));
+        return new AccountTextInput(DisplayNameSelectionPanel.getCurrentLoginIdentifier(81), ClearFluidEditorTool.isLoginCheckPending((byte) 117));
     }
 
     final int nextInt(int param0) {

@@ -74,7 +74,7 @@ final class PcmOutputWorker implements Runnable {
               LoginAndMineState.field_c.writePrefixedString(8, var14);
               LoginAndMineState.field_c.writePrefixedString(8, var8);
               var15 = (CharSequence) ((Object) param5);
-              LoginAndMineState.field_c.writePrefixedString(8, PlaceEffluviumOreEditorTool.a(732, var15));
+              LoginAndMineState.field_c.writePrefixedString(8, PlaceEffluviumOreEditorTool.normalizeRegistrationPassword(732, var15));
               LoginAndMineState.field_c.writeShort((byte) 123, param3);
               LoginAndMineState.field_c.writeByte(param0, 25564);
               LoginAndMineState.field_c.writeByte(var9, 25564);
@@ -86,7 +86,7 @@ final class PcmOutputWorker implements Runnable {
                 var11_ref_String = "";
               }
               OutgoingGamePacketState.field_c.writeString(23446, var11_ref_String);
-              MatchingFieldValidator.a(AccountConnectionResources.field_b, -121, LoginAndMineState.field_c, TitleMusicAndTextSupport.field_g, OutgoingGamePacketState.field_c);
+              MatchingFieldValidator.writeEncryptedCredentialPayload(AccountConnectionResources.field_b, -121, LoginAndMineState.field_c, TitleMusicAndTextSupport.field_g, OutgoingGamePacketState.field_c);
               OutgoingGamePacketState.field_c.backpatchShortLength(-var10 + OutgoingGamePacketState.field_c.position, -506270856);
             } else {
               LoginAndMineState.field_c.position = 0;
@@ -111,7 +111,7 @@ final class PcmOutputWorker implements Runnable {
               OutgoingGamePacketState.field_c.writeByte(16, 25564);
               OutgoingGamePacketState.field_c.position = OutgoingGamePacketState.field_c.position + 1;
               var9 = OutgoingGamePacketState.field_c.position;
-              MatchingFieldValidator.a(AccountConnectionResources.field_b, -127, LoginAndMineState.field_c, TitleMusicAndTextSupport.field_g, OutgoingGamePacketState.field_c);
+              MatchingFieldValidator.writeEncryptedCredentialPayload(AccountConnectionResources.field_b, -127, LoginAndMineState.field_c, TitleMusicAndTextSupport.field_g, OutgoingGamePacketState.field_c);
               OutgoingGamePacketState.field_c.backpatchByteLength(-1, OutgoingGamePacketState.field_c.position - var9);
             }
             ArchiveSourceManager.flushOutgoingPackets((byte) -114, -1);
@@ -139,7 +139,7 @@ final class PcmOutputWorker implements Runnable {
                 AlphaWidgetContainer.field_K = var9Lifetime1;
                 GuestPlayConfirmationForm.field_Q = GrowableIntArray.field_l;
               } else {
-                IntrusiveDeque.readIncomingBytes(0, PlaceBouldersEditorTool.a(-92));
+                IntrusiveDeque.readIncomingBytes(0, PlaceBouldersEditorTool.getRegistrationStatusByteCount(-92));
                 IsaacRandom.field_a = new Boolean(FullscreenStatusDialog.readBooleanByte(IncomingGamePacketState.field_a, -29320));
                 IncomingGamePacketState.field_a.position = 0;
               }
@@ -264,7 +264,7 @@ final class PcmOutputWorker implements Runnable {
         return param0 >= 6144 ? IntrusiveDeque.field_g[param0 - 6144] : -IntrusiveDeque.field_g[6144 - param0];
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isDisplayNameLookupPending(byte param0) {
         if (param0 != -110) {
           field_a = (String) null;
         }

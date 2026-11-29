@@ -184,7 +184,7 @@ class WidgetStyleProperties extends MineHintTimingNode {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void returnFromAccountCreationToLogin(boolean param0) {
         String var1 = null;
         if (MusicPatchPcmStream.field_B) {
           if (LoginMethodPreference.field_h != null) {

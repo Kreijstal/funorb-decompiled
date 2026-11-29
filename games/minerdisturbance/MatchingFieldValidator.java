@@ -28,7 +28,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           if (param1 != 5) {
             var4 = (PacketBuffer) null;
-            MatchingFieldValidator.a((java.math.BigInteger) null, 33, (PacketBuffer) null, (java.math.BigInteger) null, (PacketBuffer) null);
+            MatchingFieldValidator.writeEncryptedCredentialPayload((java.math.BigInteger) null, 33, (PacketBuffer) null, (java.math.BigInteger) null, (PacketBuffer) null);
           }
           if (!param0.equals(this.field_i.field_s)) {
             stackIn_10_0 = CsvAndClientPacketSupport.field_d;
@@ -68,7 +68,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         field_k = null;
     }
 
-    final static void a(String param0, String param1, int param2, boolean param3) {
+    final static void stageCredentialsAndShowLoginProgress(String param0, String param1, int param2, boolean param3) {
         try {
           ViewportSizingController.field_a = param1;
           ArchiveNetworkClient.field_g = param0;
@@ -127,9 +127,9 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(java.math.BigInteger param0, int param1, PacketBuffer param2, java.math.BigInteger param3, PacketBuffer param4) {
+    final static void writeEncryptedCredentialPayload(java.math.BigInteger param0, int param1, PacketBuffer param2, java.math.BigInteger param3, PacketBuffer param4) {
         try {
-          DefaultTextWidgetRenderer.a(0, (byte) 90, param2.payload, param2.position, param3, param4, param0);
+          DefaultTextWidgetRenderer.writeHybridEncryptedPayload(0, (byte) 90, param2.payload, param2.position, param3, param4, param0);
           if (param1 >= -94) {
             MatchingFieldValidator.clearStaticReferences((byte) -48);
           }

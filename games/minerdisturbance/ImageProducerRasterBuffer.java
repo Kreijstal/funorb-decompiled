@@ -41,7 +41,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static void a(int param0, String param1, int param2, String[] param3) {
+    final static void completeAccountNameCheck(int param0, String param1, int param2, String[] param3) {
         RuntimeException var4 = null;
         int var5 = 0;
         String[] var6 = null;
@@ -57,7 +57,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         try {
           AccountRequestState.field_h = MembershipExpansionPanel.field_p;
           if (param0 != -21614) {
-            ImageProducerRasterBuffer.d(-99);
+            ImageProducerRasterBuffer.clearDisplayNamePromptText(-99);
           }
           if (param2 == 255) {
             stackIn_7_0 = !(BufferedRandomAccessFile.field_j >= 13);
@@ -147,7 +147,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    public static void d(int param0) {
+    public static void clearDisplayNamePromptText(int param0) {
         field_l = null;
         if (param0 != 16711680) {
           ImageProducerRasterBuffer.positiveModulo((byte) 62, -63, 61);
@@ -208,7 +208,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         this.field_m.imageComplete(2);
     }
 
-    final static void a(String param0, int param1) {
+    final static void printClientError(String param0, int param1) {
         if (param1 == 1) {
           System.out.println("Error: " + CipherPacketBuffer.replaceAllLiteral("\n", param1 ^ -2, param0, "%0a"));
           return;

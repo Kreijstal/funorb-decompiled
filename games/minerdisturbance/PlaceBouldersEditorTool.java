@@ -27,7 +27,7 @@ final class PlaceBouldersEditorTool implements MineEditorAction {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 != -15388) {
-            PlaceBouldersEditorTool.b((byte) 12);
+            PlaceBouldersEditorTool.shouldDrawStartupFrame((byte) 12);
           }
           if (param1) {
             stackIn_6_0 = IntrusiveDeque.field_b.stringWidth(param0);
@@ -49,12 +49,12 @@ final class PlaceBouldersEditorTool implements MineEditorAction {
         }
     }
 
-    final static boolean b(byte param0) {
+    final static boolean shouldDrawStartupFrame(byte param0) {
         int var1 = -4 / ((58 - param0) / 61);
         if (20 > SavedDataReadRequest.field_u) {
           return true;
         }
-        if (!ClientMetricsRequest.a(-11)) {
+        if (!ClientMetricsRequest.isMainUiReady(-11)) {
           return true;
         }
         if (MineScoreAndPlayerAssets.field_d <= 0) {
@@ -82,7 +82,7 @@ final class PlaceBouldersEditorTool implements MineEditorAction {
         field_c = null;
     }
 
-    final static int a(int param0) {
+    final static int getRegistrationStatusByteCount(int param0) {
         if (param0 >= -63) {
           return -104;
         }

@@ -1001,7 +1001,7 @@ final class MidiPcmStream extends PcmStream {
               }
               var3 = var3 + param2;
             }
-            ImageProducerRasterBuffer.a(var3, param1);
+            ImageProducerRasterBuffer.printClientError(var3, param1);
             var3 = CipherPacketBuffer.replaceAllLiteral("%3a", -1, var3, ":");
             var3 = CipherPacketBuffer.replaceAllLiteral("%40", -1, var3, "@");
             var3 = CipherPacketBuffer.replaceAllLiteral("%26", -1, var3, "&");
@@ -1299,7 +1299,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearSharedAudioAndAccountReferences(byte param0) {
         field_D = null;
         field_x = null;
         if (param0 <= 92) {

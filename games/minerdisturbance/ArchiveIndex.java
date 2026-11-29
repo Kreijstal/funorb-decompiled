@@ -23,7 +23,7 @@ final class ArchiveIndex {
     private int[][] field_i;
     static Sprite[] field_j;
 
-    final static void a(int param0, int param1) {
+    final static void decodePackedContactPreferences(int param0, int param1) {
         MeshMaterial.field_e = param0 >> 4 & 3;
         if (!(2 >= MeshMaterial.field_e)) {
           MeshMaterial.field_e = 2;

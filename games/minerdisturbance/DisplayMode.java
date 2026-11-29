@@ -11,7 +11,7 @@ final class DisplayMode {
     int field_h;
     int field_f;
 
-    final static void a(boolean param0, java.applet.Applet param1) {
+    final static void checkAppletUsernameParameter(boolean param0, java.applet.Applet param1) {
         RuntimeException runtimeException = null;
         String var2 = null;
         CharSequence var3 = null;
@@ -45,7 +45,7 @@ final class DisplayMode {
         }
     }
 
-    final static int[] a(int param0, int param1, byte param2) {
+    final static int[] buildRgbGradientPalette(int param0, int param1, byte param2) {
         int var10 = 0;
         int var11 = 0;
         int var12 = MinerDisturbance.field_ab;

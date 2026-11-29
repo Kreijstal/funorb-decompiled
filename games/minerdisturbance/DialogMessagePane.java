@@ -26,7 +26,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
                 this.field_J.closeDialog(2121792);
                 break;
               }
-              AlphaWidgetContainer.a(this.field_P[var6_int], 3);
+              AlphaWidgetContainer.setAccountDialogAction(this.field_P[var6_int], 3);
               break;
             }
           }
@@ -81,7 +81,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean haveAllMineHintsBeenSeen(byte param0) {
         int var1 = 99 / ((-61 - param0) / 56);
         return LabeledWidgetContainer.countSeenMineHints((byte) 111) == 35 ? true : false;
     }
@@ -127,7 +127,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         field_O = null;
     }
 
-    final static void a(String param0, boolean param1) {
+    final static void handleCountryListResponse(String param0, boolean param1) {
         try {
           if (param1) {
             DialogMessagePane.clearDeclaredStaticReferences((byte) -36);

@@ -29,7 +29,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         field_y = null;
     }
 
-    final static void g(int param0) {
+    final static void guardProgressReplyDispatch(int param0) {
         if (param0 != -1719110238) {
           ArchiveRequest.handleProgressRecordReply((byte) -113);
         }

@@ -110,7 +110,7 @@ final class SectorCacheStore {
                 this.field_d.write(SoundCache.field_c, 6, 0, true);
                 var8 = 0;
                 if (param3 >= -35) {
-                  SectorCacheStore.a((byte) -43);
+                  SectorCacheStore.clearPlatformUrlReferences((byte) -43);
                 }
                 var9 = 0;
                 scanLoop1: while (true) {
@@ -395,7 +395,7 @@ final class SectorCacheStore {
             }
             Runtime.getRuntime().exec("cmd /c start \"j\" \"" + param1 + "\"");
             if (param0 <= 7) {
-              SectorCacheStore.a((byte) -75);
+              SectorCacheStore.clearPlatformUrlReferences((byte) -75);
             }
             return true;
           } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -417,7 +417,7 @@ final class SectorCacheStore {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearPlatformUrlReferences(byte param0) {
         field_f = null;
         field_c = null;
         if (param0 >= -103) {

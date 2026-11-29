@@ -22,7 +22,7 @@ final class PlaceGoldOreEditorTool implements MineEditorAction {
         field_a = 1;
     }
 
-    final static ChatHistoryEntry a(boolean param0, int param1) {
+    final static ChatHistoryEntry readIncomingChatRecord(boolean param0, int param1) {
         boolean stackIn_3_0 = false;
         int stackIn_9_0 = 0;
         int[] stackIn_22_0 = null;

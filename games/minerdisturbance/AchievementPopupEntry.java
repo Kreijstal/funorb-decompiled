@@ -9,7 +9,7 @@ final class AchievementPopupEntry extends IntrusiveNode {
     static int field_q;
     static int field_n;
 
-    final static void a(byte param0, boolean param1, int param2, LoginCredentials param3, boolean param4) {
+    final static void writeLoginHandshakePacket(byte param0, boolean param1, int param2, LoginCredentials param3, boolean param4) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -28,7 +28,7 @@ final class AchievementPopupEntry extends IntrusiveNode {
           LoginAndMineState.field_c.writeInt((byte) 125, PlaceBonesEditorTool.field_b[1]);
           LoginAndMineState.field_c.writeInt((byte) 119, PlaceBonesEditorTool.field_b[2]);
           LoginAndMineState.field_c.writeInt((byte) 114, PlaceBonesEditorTool.field_b[3]);
-          CachedArchiveSource.a(true, LoginAndMineState.field_c);
+          CachedArchiveSource.writeClientRandomSeed(true, LoginAndMineState.field_c);
           LoginAndMineState.field_c.writeShort((byte) 125, param2);
           param3.writeCredentials(LoginAndMineState.field_c, (byte) -87);
           OutgoingGamePacketState.field_c.position = 0;
@@ -66,7 +66,7 @@ final class AchievementPopupEntry extends IntrusiveNode {
           if (null != MineHintAndSpriteState.field_d) {
             OutgoingGamePacketState.field_c.writePrefixedString(8, MineHintAndSpriteState.field_d);
           }
-          MatchingFieldValidator.a(AccountConnectionResources.field_b, param0 - 108, LoginAndMineState.field_c, TitleMusicAndTextSupport.field_g, OutgoingGamePacketState.field_c);
+          MatchingFieldValidator.writeEncryptedCredentialPayload(AccountConnectionResources.field_b, param0 - 108, LoginAndMineState.field_c, TitleMusicAndTextSupport.field_g, OutgoingGamePacketState.field_c);
           OutgoingGamePacketState.field_c.backpatchShortLength(OutgoingGamePacketState.field_c.position - var5_int, param0 - 506270862);
           ArchiveSourceManager.flushOutgoingPackets((byte) -64, -1);
           return;
@@ -96,7 +96,7 @@ final class AchievementPopupEntry extends IntrusiveNode {
         this.field_s = param0;
     }
 
-    final static void e(int param0) {
+    final static void queueReflectionCheckReplies(int param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         CipherPacketBuffer var1 = null;
@@ -109,12 +109,12 @@ final class AchievementPopupEntry extends IntrusiveNode {
             return;
           }
           var1 = OutgoingGamePacketState.field_c;
-          while (ShowMinerAndLightAction.a(14921)) {
+          while (ShowMinerAndLightAction.isPendingReflectionCheckReady(14921)) {
             var1.writeCipheredByte((byte) -51, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            PlaceMythEditorTool.a((byte) 119, var1);
+            PlaceMythEditorTool.writeReflectionCheckResults((byte) 119, var1);
             OutgoingGamePacketState.field_c.backpatchByteLength(-1, var1.position - var2);
           }
           return;

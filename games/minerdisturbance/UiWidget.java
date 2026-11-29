@@ -171,7 +171,7 @@ class UiWidget extends IntrusiveNode {
             var1.indexOf('@') >= 0) {
             var1 = "";
           }
-          return new AccountTextInput(QuickChatPhrase.getAccountNameForCurrentFlow((byte) 126), PcmOutputWorker.a((byte) -110));
+          return new AccountTextInput(QuickChatPhrase.getAccountNameForCurrentFlow((byte) 126), PcmOutputWorker.isDisplayNameLookupPending((byte) -110));
         }
         return (AccountTextInput) null;
     }
@@ -203,7 +203,7 @@ class UiWidget extends IntrusiveNode {
             }
             return this.takeFocus(this, 125);
           }
-          UiWidget.l(-56);
+          UiWidget.clearWidgetStaticReferences(-56);
           var4Lifetime3 = param1;
           if (var4Lifetime3 != 80) {
             return false;
@@ -211,7 +211,7 @@ class UiWidget extends IntrusiveNode {
           return this.takeFocus(this, 125);
         }
         if (param0 != -65) {
-          UiWidget.l(-56);
+          UiWidget.clearWidgetStaticReferences(-56);
           var4Lifetime1 = param1;
           if (var4Lifetime1 != 80) {
             return false;
@@ -282,7 +282,7 @@ class UiWidget extends IntrusiveNode {
         return false;
     }
 
-    public static void l(int param0) {
+    public static void clearWidgetStaticReferences(int param0) {
         field_C = null;
         field_z = null;
         field_r = null;

@@ -348,10 +348,10 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean isGuestOrAccountValueMissing(int param0) {
         boolean stackIn_7_0 = false;
         if (param0 <= 19) {
-          DefaultTextWidgetRenderer.b(122);
+          DefaultTextWidgetRenderer.isGuestOrAccountValueMissing(122);
         }
         stackIn_7_0 = (IncomingGamePacketState.isGuestSession(false)) || !(PlaceMythEditorTool.field_a > 0);
         return stackIn_7_0;
@@ -638,7 +638,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           }
           if (param0 < 41) {
             var8 = (java.math.BigInteger) null;
-            DefaultTextWidgetRenderer.a(93, (byte) 88, (byte[]) null, -74, (java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null);
+            DefaultTextWidgetRenderer.writeHybridEncryptedPayload(93, (byte) 88, (byte[]) null, -74, (java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -655,7 +655,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static void a(String param0, int param1, String param2, long param3, java.applet.Applet param4) {
+    final static void writeBrowserCookie(String param0, int param1, String param2, long param3, java.applet.Applet param4) {
         try {
           RuntimeException stackIn_9_0 = null;
           StringBuilder stackIn_9_1 = null;
@@ -859,7 +859,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     protected DefaultTextWidgetRenderer() {
     }
 
-    final static void a(int param0, byte param1, byte[] param2, int param3, java.math.BigInteger param4, PacketBuffer param5, java.math.BigInteger param6) {
+    final static void writeHybridEncryptedPayload(int param0, byte param1, byte[] param2, int param3, java.math.BigInteger param4, PacketBuffer param5, java.math.BigInteger param6) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;

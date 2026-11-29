@@ -76,7 +76,7 @@ final class ClientMetricsRequest extends IntrusiveNode {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isMainUiReady(int param0) {
         CharSequence var2;
         boolean stackIn_6_0 = false;
         if (param0 != -11) {
