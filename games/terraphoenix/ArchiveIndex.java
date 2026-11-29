@@ -255,7 +255,7 @@ final class ArchiveIndex {
           } else {
             stackIn_100_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_99_0), ((StringBuilder) (Object) stackIn_99_1).append(stackIn_100_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_99_0), ((StringBuilder) (Object) stackIn_99_1).append(stackIn_100_2).append(')').toString());
         }
     }
 
@@ -279,7 +279,7 @@ final class ArchiveIndex {
           }
           this.decode(94, param0);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "km.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "km.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

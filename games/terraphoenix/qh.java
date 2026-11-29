@@ -90,12 +90,12 @@ final class qh implements WidgetActionListener {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
     public qh() {
-        this.field_e = qk.field_e;
+        this.field_e = WeightedObjectCache.field_e;
         this.field_a = 1;
         this.field_f = 1;
     }
@@ -114,7 +114,7 @@ final class qh implements WidgetActionListener {
           this.field_f = param2;
           this.field_e = param0;
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "qh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "qh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

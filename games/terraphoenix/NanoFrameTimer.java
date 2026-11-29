@@ -18,7 +18,7 @@ final class NanoFrameTimer extends FrameTimer {
           sj.field_f = param1;
           dm.field_d = param2;
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "jd.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "jd.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -99,7 +99,7 @@ final class NanoFrameTimer extends FrameTimer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2_ref), "jd.D(" + param0 + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2_ref), "jd.D(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -324,7 +324,7 @@ final class NanoFrameTimer extends FrameTimer {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -9,14 +9,14 @@ final class ta {
         try {
           DefaultTextWidgetRenderer.field_k = true;
           ok.field_h = param1 ? true : false;
-          nb.field_b = new ProgressMessageDialog(AlphaWidgetContainer.field_I, be.field_x, param0, ArchiveSourceManager.field_b, ok.field_h);
+          nb.field_b = new ProgressMessageDialog(AlphaWidgetContainer.field_I, StrongCacheEntry.field_x, param0, ArchiveSourceManager.field_b, ok.field_h);
           if (param2 != 10) {
             CharSequence var4 = (CharSequence) null;
             ta.a((CharSequence) null, 126);
           }
           AlphaWidgetContainer.field_I.showDialog((UiWidget) (nb.field_b), (byte) -1);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "ta.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ta.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -66,7 +66,7 @@ final class ta {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -92,7 +92,7 @@ final class ta {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(')').toString());
         }
     }
 

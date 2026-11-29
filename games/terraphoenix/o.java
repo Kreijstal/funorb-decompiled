@@ -13,7 +13,7 @@ final class o {
             field_b = -25;
           }
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "o.B(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "o.B(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -42,7 +42,7 @@ final class o {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "o.A(" + param0 + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "o.A(" + param0 + ',' + param1 + ')');
         }
     }
 

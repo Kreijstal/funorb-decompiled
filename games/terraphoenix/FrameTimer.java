@@ -115,7 +115,7 @@ abstract class FrameTimer {
           var1.drawHalfSize(0, 0);
           MessageKeys.a(!param0 ? true : false);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "vc.M(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "vc.M(" + param0 + ')');
         }
     }
 

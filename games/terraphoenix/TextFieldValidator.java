@@ -53,7 +53,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -101,7 +101,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         try {
           this.field_j = param0;
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "di.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "di.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -126,7 +126,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             field_h = (String[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "di.T(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "di.T(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

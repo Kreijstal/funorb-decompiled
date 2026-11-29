@@ -40,7 +40,7 @@ abstract class GameShell extends GameApplet {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
         }
     }
 
@@ -162,7 +162,7 @@ abstract class GameShell extends GameApplet {
         NameSuggestionsPanel.a((byte) 29, DisplayNameSelectionPanel.field_G);
         f.field_g = param7;
         fg.field_b = param4;
-        wc.field_s = param2;
+        WeightedCacheEntry.field_s = param2;
         TextLayout.field_d = param3;
         ik.field_b = param0;
         this.initializePacketLengths((byte) -95);
@@ -202,7 +202,7 @@ abstract class GameShell extends GameApplet {
             }
           }
           if (var4 == 2) {
-            var5Lifetime1 = BattleProjectile.a(this.field_o, AgeValidator.a(false), cm.a(-125), 3, ab.b(-27737), vl.b(3), pb.a((byte) -47));
+            var5Lifetime1 = BattleProjectile.a(this.field_o, AgeValidator.a(false), cm.a(-125), 3, ab.b(-27737), SquadEquipmentScreen.b(3), pb.a((byte) -47));
             if (var5Lifetime1 != -1) {
               bi.a(var5Lifetime1, AsyncUrlDownload.field_d, RasterBuffer.field_a, -14);
               RasterBuffer.field_a = null;
@@ -249,7 +249,7 @@ abstract class GameShell extends GameApplet {
             q.field_Jb = 10;
           }
           if (7 == var4) {
-            be.openServerListPage(dg.a(false), -65);
+            StrongCacheEntry.openServerListPage(dg.a(false), -65);
           }
           if (8 == var4) {
             SquadInventory.a(dg.a(false), true);
@@ -357,7 +357,7 @@ abstract class GameShell extends GameApplet {
           IntrusiveDeque.field_f == 0) {
           stackIn_23_0 = (IntrusiveDeque.field_f != -1) ? 0 : 1;
           var3Lifetime1 = stackIn_23_0;
-          IntrusiveDeque.field_f = wc.c(0);
+          IntrusiveDeque.field_f = WeightedCacheEntry.c(0);
           if (var3Lifetime1 != 0 &&
             IntrusiveDeque.field_f == 0 &&
             q.field_Jb == 11 &&
@@ -434,7 +434,7 @@ abstract class GameShell extends GameApplet {
         }
         if (LoginPanel.field_H == 1) {
           if (0 != PasswordValidator.field_o) {
-            bl.field_a = va.a(wc.field_s, -120);
+            bl.field_a = va.a(WeightedCacheEntry.field_s, -120);
           }
           bi.field_d = RichTextWidget.a(false, true, TextLayout.field_d, (byte) 62, 1);
           PasswordValidator.field_q = RichTextWidget.a(false, true, ik.field_b, (byte) 62, 1);
@@ -525,7 +525,7 @@ abstract class GameShell extends GameApplet {
         }
         if (!param1 &&
           ai.field_h) {
-          MissionResult.a(DisplayNameSelectionPanel.field_G, (byte) 112);
+          MissionResult.detachCanvasInputListeners(DisplayNameSelectionPanel.field_G, (byte) 112);
           this.d(0);
           NameSuggestionsPanel.a((byte) -128, DisplayNameSelectionPanel.field_G);
         }
@@ -575,7 +575,7 @@ abstract class GameShell extends GameApplet {
         dc var4;
         int var5;
         var5 = Terraphoenix.field_V;
-        var2 = qk.field_b;
+        var2 = WeightedObjectCache.field_b;
         var3 = -35 / ((param0 + 34) / 35);
         if (var2 < 64 &&
           WhirlpoolHasher.field_c[var2]) {
@@ -723,7 +723,7 @@ abstract class GameShell extends GameApplet {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param4).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -734,7 +734,7 @@ abstract class GameShell extends GameApplet {
             this.field_w = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "gf.WC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "gf.WC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

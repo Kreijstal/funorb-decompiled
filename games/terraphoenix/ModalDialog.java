@@ -16,13 +16,13 @@ abstract class ModalDialog extends WidgetContainer {
     abstract void drawDialogBackground(int param0, int param1, byte param2);
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(-param1 + vk.field_c >> 1, -param2 + be.field_v >> 1, param1, param2, (WidgetActionListener) null);
+        super(-param1 + vk.field_c >> 1, -param2 + StrongCacheEntry.field_v >> 1, param1, param2, (WidgetActionListener) null);
         try {
           this.field_J = false;
           this.field_G = 0;
           this.field_N = param0;
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "kh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "kh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -435,7 +435,7 @@ abstract class ModalDialog extends WidgetContainer {
     }
 
     final void setCenteredSize(int param0, int param1, int param2) {
-        this.setBounds(be.field_v - param1 >> 1, (byte) 80, param2, vk.field_c - param2 >> 1, param1);
+        this.setBounds(StrongCacheEntry.field_v - param1 >> 1, (byte) 80, param2, vk.field_c - param2 >> 1, param1);
         if (param0 != 98) {
           this.drawDialogBackground(-2, -19, (byte) -5);
         }

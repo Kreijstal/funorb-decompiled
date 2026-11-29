@@ -131,7 +131,7 @@ final class BitPacketBuffer extends PacketBuffer {
           AccountRequestState.field_e = param1;
           int var2_int = 111 / ((49 - param0) / 53);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "uc.TA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "uc.TA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -162,7 +162,7 @@ final class BitPacketBuffer extends PacketBuffer {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -173,7 +173,7 @@ final class BitPacketBuffer extends PacketBuffer {
         try {
           this.field_m = new IsaacCipher(param0);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "uc.WA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "uc.WA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

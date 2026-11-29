@@ -80,7 +80,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     public ModalDialogHost() {
-        super(0, 0, vk.field_c, be.field_v, (WidgetActionListener) null, (WidgetEventListener) null);
+        super(0, 0, vk.field_c, StrongCacheEntry.field_v, (WidgetActionListener) null, (WidgetEventListener) null);
         this.field_A = new IntrusiveDeque();
     }
 
@@ -140,7 +140,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var3.field_J = true;
           var3.takeFocus((byte) 14, (UiWidget) (this));
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "d.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "d.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

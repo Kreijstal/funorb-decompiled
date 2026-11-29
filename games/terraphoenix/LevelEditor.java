@@ -392,7 +392,7 @@ final class LevelEditor {
           AccountRequestState.field_f.drawRightAligned(param1, param4, param2 + 1, 0, -1);
           AccountRequestState.field_f.drawRightAligned(param1, param4, param2, param3, -1);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "mk.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "mk.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -425,7 +425,7 @@ final class LevelEditor {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -446,7 +446,7 @@ final class LevelEditor {
             var5 = null;
             var6 = PasswordValidator.field_n[this.field_c] + ".lev";
             try {
-              var5_array = vl.a(75, new File(var6));
+              var5_array = SquadEquipmentScreen.readEntireFile(75, new File(var6));
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               exception = (Exception) (Object) decompiledCaughtException;

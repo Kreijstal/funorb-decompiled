@@ -102,7 +102,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_41_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -133,7 +133,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1_ref), "jl.H(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1_ref), "jl.H(" + param0 + ')');
         }
     }
 
@@ -297,7 +297,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_75_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_74_0), ((StringBuilder) (Object) stackIn_74_1).append(stackIn_75_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_74_0), ((StringBuilder) (Object) stackIn_74_1).append(stackIn_75_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -308,7 +308,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           this.field_F = param0;
           this.field_J = 256;
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "jl.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "jl.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

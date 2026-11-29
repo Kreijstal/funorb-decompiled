@@ -15,7 +15,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         }
         int var5 = param0 + this.x;
         int var6 = this.y + param3;
-        qk.field_e.drawParagraph(WidgetContainer.field_A, 20 + var5, 20 + var6, -40 + this.width, this.height - 50, 16777215, -1, 1, 0, qk.field_e.field_s);
+        WeightedObjectCache.field_e.drawParagraph(WidgetContainer.field_A, 20 + var5, 20 + var6, -40 + this.width, this.height - 50, 16777215, -1, 1, 0, WeightedObjectCache.field_e.field_s);
         super.drawWidget(param0, -125, param2, param3);
     }
 
@@ -49,7 +49,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1), "cg.D(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1), "cg.D(" + param0 + ')');
         }
     }
 
@@ -95,7 +95,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -130,7 +130,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

@@ -101,7 +101,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             } else {
               stackIn_19_2 = "{...}";
             }
-            throw qk.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+            throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -231,7 +231,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (var9Lifetime1 != 99) {
                 mh.field_a = BufferedSocket.field_d;
                 qh.field_d = -1;
-                qk.field_b = var9Lifetime1;
+                WeightedObjectCache.field_b = var9Lifetime1;
               } else {
                 FrameTimer.a(-111, dc.b((byte) 30));
                 ge.field_d = new Boolean(DraggableWidgetContainer.a(LevelEditor.field_j, 102));
@@ -258,7 +258,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
           if (BufferedSocket.field_d == mh.field_a &&
             cm.b((byte) -98)) {
-            if (qk.field_b != 255) {
+            if (WeightedObjectCache.field_b != 255) {
               AsyncUrlDownload.field_d = LevelEditor.field_j.readString(-1);
             } else {
               var9_ref_String = LevelEditor.field_j.readNullableString(-1915115064);
@@ -268,13 +268,13 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
             WidgetContainer.g(param5 ^ -17496);
             RichTextWidget.field_Q = false;
-            stackIn_60_0 = qk.field_b;
+            stackIn_60_0 = WeightedObjectCache.field_b;
             return stackIn_60_0;
           }
           if (ig.field_e == null) {
             if (RichTextWidget.field_Q) {
               if (30000L < IterableNodeHashTable.b(1)) {
-                AsyncUrlDownload.field_d = qk.field_f;
+                AsyncUrlDownload.field_d = WeightedObjectCache.field_f;
               } else {
                 AsyncUrlDownload.field_d = RegistrationAgreementPane.field_I;
               }
@@ -311,7 +311,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_80_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_73_0), ((StringBuilder) (Object) stackIn_79_1).append(stackIn_80_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_73_0), ((StringBuilder) (Object) stackIn_79_1).append(stackIn_80_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -853,7 +853,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 

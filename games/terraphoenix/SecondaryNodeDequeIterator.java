@@ -46,7 +46,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           this.field_c = null;
           this.field_a = this.field_d.sentinel.secondaryNext;
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "ne.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ne.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

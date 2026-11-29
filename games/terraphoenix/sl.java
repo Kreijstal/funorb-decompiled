@@ -35,7 +35,7 @@ final class sl {
               if (q.field_Jb != 0) {
                 EditableTextField.a(-12966, param0);
               } else {
-                TutorialController.a(param1, 0, false);
+                TutorialController.drawIntroOverlay(param1, 0, false);
                 AccountNameAvailabilityValidator.drawRasterToCanvas(0, param0, 0, (byte) 126);
               }
             }
@@ -55,7 +55,7 @@ final class sl {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 

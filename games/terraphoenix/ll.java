@@ -32,7 +32,7 @@ final class ll {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -86,7 +86,7 @@ final class ll {
               var8Lifetime2 = var10;
               var8Lifetime3 = var10;
               if (param1 >= 0L) {
-                var8Lifetime4 = var10 + "; Expires=" + wc.formatCookieExpiryDate(1000L * param1 + ll.correctedCurrentTimeMillis(1000), -1) + "; Max-Age=" + param1;
+                var8Lifetime4 = var10 + "; Expires=" + WeightedCacheEntry.formatCookieExpiryDate(1000L * param1 + ll.correctedCurrentTimeMillis(1000), -1) + "; Max-Age=" + param1;
               } else {
                 var8Lifetime4 = var10 + "; Discard;";
               }
@@ -119,7 +119,7 @@ final class ll {
             } else {
               stackIn_16_2 = "{...}";
             }
-            throw qk.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+            throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

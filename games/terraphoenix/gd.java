@@ -66,7 +66,7 @@ final class gd {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -94,14 +94,14 @@ final class gd {
             var7 = param1[1].field_q;
             param1[0].draw(param2, param0);
             param1[2].draw(param2 + param4 - var6, param0);
-            SoftwareRasterizer.saveClip(vl.field_e);
+            SoftwareRasterizer.saveClip(SquadEquipmentScreen.field_e);
             SoftwareRasterizer.intersectClip(param2 + var5_int, param0, param2 - (-param4 + var6), param0 + param1[1].field_u);
             var8 = param2 + var5_int;
             var9 = -var6 + (param2 + param4);
             for (param2 = var8; var9 > param2; param2 = param2 + var7) {
               param1[1].draw(param2, param0);
             }
-            SoftwareRasterizer.restoreClip(vl.field_e);
+            SoftwareRasterizer.restoreClip(SquadEquipmentScreen.field_e);
             return;
           }
           return;
@@ -115,7 +115,7 @@ final class gd {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

@@ -18,11 +18,11 @@ final class wi extends InteractiveWidget {
         try {
           int var4_int = 26 % ((param0 + 37) / 38);
           if (param1 != null) {
-            param1.a(0, param2 - 32, (byte) 127, 1, param3 - 64, SocketArchiveNetworkClient.field_r[45]);
+            param1.writeSceneryDepthMask(0, param2 - 32, (byte) 127, 1, param3 - 64, SocketArchiveNetworkClient.field_r[45]);
           }
           SocketArchiveNetworkClient.field_r[76].drawTransparentWithIntensity(-32 + param2, -64 + param3, 128);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "wi.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "wi.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -99,7 +99,7 @@ final class wi extends InteractiveWidget {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param6).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -117,7 +117,7 @@ final class wi extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1), "wi.D(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1), "wi.D(" + param0 + ')');
         }
     }
 

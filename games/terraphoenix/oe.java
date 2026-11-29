@@ -8,11 +8,11 @@ final class oe {
     static rh field_d;
     static String[] field_b;
     private Archive field_g;
-    private qk field_f;
+    private WeightedObjectCache field_f;
 
     final mb a(boolean param0, int param1) {
         byte[] var4 = null;
-        mb var3 = (mb) (this.field_f.a((long)param1, -24469));
+        mb var3 = (mb) (this.field_f.getCachedValue((long)param1, -24469));
         if (var3 != null) {
           return var3;
         }
@@ -29,18 +29,18 @@ final class oe {
           field_a = (String) null;
           if (32768 <= param1) {
             var5.c(-12);
-            this.field_f.a((byte) -3, var5, (long)param1);
+            this.field_f.putUnitWeightValue((byte) -3, var5, (long)param1);
             return var5;
           }
-          this.field_f.a((byte) -3, var5, (long)param1);
+          this.field_f.putUnitWeightValue((byte) -3, var5, (long)param1);
           return var5;
         }
         if (32768 > param1) {
-          this.field_f.a((byte) -3, var5, (long)param1);
+          this.field_f.putUnitWeightValue((byte) -3, var5, (long)param1);
           return var5;
         }
         var5.c(-12);
-        this.field_f.a((byte) -3, var5, (long)param1);
+        this.field_f.putUnitWeightValue((byte) -3, var5, (long)param1);
         return var5;
     }
 

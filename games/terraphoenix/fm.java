@@ -36,7 +36,7 @@ final class fm {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -60,7 +60,7 @@ final class fm {
         if (param0 != -32218) {
           return (gd) null;
         }
-        return new gd(vl.b(3), kf.a(false));
+        return new gd(SquadEquipmentScreen.b(3), kf.a(false));
     }
 
     static {

@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class vl {
+final class SquadEquipmentScreen {
     int field_f;
     private int field_d;
     boolean field_b;
@@ -14,21 +14,21 @@ final class vl {
     static int[] field_e;
     static Sprite field_c;
 
-    final vl a(Terraphoenix param0, int param1) {
+    final SquadEquipmentScreen advanceEquipmentScreenTransition(Terraphoenix param0, int param1) {
         RuntimeException var3 = null;
-        vl stackIn_2_0 = null;
-        vl stackIn_6_0 = null;
+        SquadEquipmentScreen stackIn_2_0 = null;
+        SquadEquipmentScreen stackIn_6_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 11803) {
-            stackIn_2_0 = (vl) null;
+            stackIn_2_0 = (SquadEquipmentScreen) null;
             return stackIn_2_0;
           }
           if (this.field_b) {
-            stackIn_6_0 = this.a((byte) -19);
+            stackIn_6_0 = this.advanceEquipmentScreenExit((byte) -19);
             return stackIn_6_0;
           }
           if (this.field_f >= 0) {
@@ -52,7 +52,7 @@ final class vl {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -66,7 +66,7 @@ final class vl {
         field_e = null;
     }
 
-    final static byte[] a(int param0, File param1) {
+    final static byte[] readEntireFile(int param0, File param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -75,7 +75,7 @@ final class vl {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 < 21) {
-            vl.b(48);
+            SquadEquipmentScreen.b(48);
           }
           stackIn_3_0 = AccountRequestState.a(19758, param1, (int)param1.length());
           return stackIn_3_0;
@@ -89,7 +89,7 @@ final class vl {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -109,7 +109,7 @@ final class vl {
         return ol.field_Hb;
     }
 
-    private final vl a(byte param0) {
+    private final SquadEquipmentScreen advanceEquipmentScreenExit(byte param0) {
         this.field_f = this.field_f - 8;
         if (this.field_f <= -356) {
           return null;
@@ -118,7 +118,7 @@ final class vl {
         return this;
     }
 
-    final void a(int param0, Terraphoenix param1) {
+    final void drawSquadEquipmentScreen(int param0, Terraphoenix param1) {
         RuntimeException stackIn_403_0 = null;
         StringBuilder stackIn_403_1 = null;
         String stackIn_404_2 = null;
@@ -817,11 +817,11 @@ final class vl {
           } else {
             stackIn_404_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_403_0), ((StringBuilder) (Object) stackIn_403_1).append(stackIn_404_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_403_0), ((StringBuilder) (Object) stackIn_403_1).append(stackIn_404_2).append(')').toString());
         }
     }
 
-    vl() {
+    SquadEquipmentScreen() {
         this.field_d = -1;
         this.field_g = -1;
         MusicPatch.playIndexedSoundEffectWithIntGuard(94, 26);

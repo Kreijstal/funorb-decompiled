@@ -95,23 +95,23 @@ final class BufferedRandomAccessFile {
         }
         if (param14 > param4) {
           if (param8 > param14) {
-            MapTile.a(true, param1, param0, SoftwareRasterizer.field_i, param14, param6, param9, param12, param3, param11, param8, param13, param4, param10, param15, param2, param7);
+            MapTile.rasterizeHalfBlendedGradientTriangle(true, param1, param0, SoftwareRasterizer.field_i, param14, param6, param9, param12, param3, param11, param8, param13, param4, param10, param15, param2, param7);
           } else {
             if (param4 < param8) {
-              MapTile.a(true, param11, param10, SoftwareRasterizer.field_i, param8, param12, param9, param6, param13, param1, param14, param3, param4, param0, param15, param2, param7);
+              MapTile.rasterizeHalfBlendedGradientTriangle(true, param11, param10, SoftwareRasterizer.field_i, param8, param12, param9, param6, param13, param1, param14, param3, param4, param0, param15, param2, param7);
             } else {
-              MapTile.a(true, param11, param10, SoftwareRasterizer.field_i, param4, param7, param0, param6, param13, param15, param14, param2, param8, param9, param1, param3, param12);
+              MapTile.rasterizeHalfBlendedGradientTriangle(true, param11, param10, SoftwareRasterizer.field_i, param4, param7, param0, param6, param13, param15, param14, param2, param8, param9, param1, param3, param12);
             }
           }
         } else {
           if (param4 >= param8) {
             if (param14 < param8) {
-              MapTile.a(true, param15, param9, SoftwareRasterizer.field_i, param8, param12, param10, param7, param2, param1, param4, param3, param14, param0, param11, param13, param6);
+              MapTile.rasterizeHalfBlendedGradientTriangle(true, param15, param9, SoftwareRasterizer.field_i, param8, param12, param10, param7, param2, param1, param4, param3, param14, param0, param11, param13, param6);
             } else {
-              MapTile.a(true, param15, param9, SoftwareRasterizer.field_i, param14, param6, param0, param7, param2, param11, param4, param13, param8, param10, param1, param3, param12);
+              MapTile.rasterizeHalfBlendedGradientTriangle(true, param15, param9, SoftwareRasterizer.field_i, param14, param6, param0, param7, param2, param11, param4, param13, param8, param10, param1, param3, param12);
             }
           } else {
-            MapTile.a(true, param1, param0, SoftwareRasterizer.field_i, param4, param7, param10, param12, param3, param15, param8, param2, param14, param9, param11, param13, param6);
+            MapTile.rasterizeHalfBlendedGradientTriangle(true, param1, param0, SoftwareRasterizer.field_i, param4, param7, param10, param12, param3, param15, param8, param2, param14, param9, param11, param13, param6);
           }
         }
     }
@@ -309,7 +309,7 @@ final class BufferedRandomAccessFile {
           } else {
             stackIn_57_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_56_0), ((StringBuilder) (Object) stackIn_56_1).append(stackIn_57_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_56_0), ((StringBuilder) (Object) stackIn_56_1).append(stackIn_57_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -350,7 +350,7 @@ final class BufferedRandomAccessFile {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -361,7 +361,7 @@ final class BufferedRandomAccessFile {
           }
           this.readFully(param0, (byte) -125, 0, param0.length);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "ak.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ak.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -463,7 +463,7 @@ final class BufferedRandomAccessFile {
           } else {
             stackIn_53_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(',').append(param3).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -481,7 +481,7 @@ final class BufferedRandomAccessFile {
           this.field_k = new byte[param2];
           this.field_p = 0L;
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "ak.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ak.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

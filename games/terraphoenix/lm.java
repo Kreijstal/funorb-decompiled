@@ -85,7 +85,7 @@ final class lm {
           if (var45.field_f != null &&
             var45.field_I > 1) {
             var61 = var45.field_f;
-            MissionResult.a(0, -57, var61, 0, LevelMap.field_c);
+            MissionResult.groupMeshFacesByPriority(0, -57, var61, 0, LevelMap.field_c);
           } else {
             BattleMessage.a(true);
           }
@@ -149,12 +149,12 @@ final class lm {
               stackIn_31_0 = param0.field_g[var14Lifetime1];
             }
             var20 = stackIn_31_0;
-            if (qk.field_l != null &&
+            if (WeightedObjectCache.field_l != null &&
               param0.field_x != null &&
               param0.field_x.length > var14Lifetime1 &&
               param0.field_x[var14Lifetime1] != -1 &&
-              param0.field_x[var14Lifetime1] < qk.field_l.length) {
-              stackIn_38_0 = qk.field_l[param0.field_x[var14Lifetime1]];
+              param0.field_x[var14Lifetime1] < WeightedObjectCache.field_l.length) {
+              stackIn_38_0 = WeightedObjectCache.field_l[param0.field_x[var14Lifetime1]];
             } else {
               stackIn_38_0 = null;
             }
@@ -216,7 +216,7 @@ final class lm {
           } else {
             stackIn_54_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -247,7 +247,7 @@ final class lm {
           param2.drawAdditive(1 + param0, param5 + 1, param8);
           SoftwareRasterizer.restoreClip(rb.field_a);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "lm.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "lm.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 

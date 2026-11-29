@@ -90,7 +90,7 @@ final class QuickChatMenu {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -139,7 +139,7 @@ final class QuickChatMenu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1_ref), "sd.E(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1_ref), "sd.E(" + param0 + ')');
         }
     }
 
@@ -304,7 +304,7 @@ final class QuickChatMenu {
             } else {
               stackIn_39_2 = "{...}";
             }
-            throw qk.wrapException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param3).append(')').toString());
+            throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

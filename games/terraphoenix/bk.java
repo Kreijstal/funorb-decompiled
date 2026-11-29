@@ -25,14 +25,14 @@ final class bk {
             var8 = param4[1].field_q;
             param4[0].drawTintedGray(param2, param0, param1);
             param4[2].drawTintedGray(-var7 + param2 + param3, param0, param1);
-            SoftwareRasterizer.saveClip(vl.field_e);
+            SoftwareRasterizer.saveClip(SquadEquipmentScreen.field_e);
             SoftwareRasterizer.intersectClip(param2 + var6_int, param0, param3 + (param2 - var7), param0 + param4[1].field_u);
             var9 = var6_int + param2;
             var10 = param3 + (param2 - var7);
             for (param2 = var9; param2 < var10; param2 = param2 + var8) {
               param4[1].drawTintedGray(param2, param0, param1);
             }
-            SoftwareRasterizer.restoreClip(vl.field_e);
+            SoftwareRasterizer.restoreClip(SquadEquipmentScreen.field_e);
             return;
           }
           return;
@@ -46,7 +46,7 @@ final class bk {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param5).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -78,7 +78,7 @@ final class bk {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1), "bk.G(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1), "bk.G(" + param0 + ')');
         }
     }
 
@@ -174,7 +174,7 @@ final class bk {
           } else {
             stackIn_42_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(')').toString());
         }
     }
 

@@ -184,7 +184,7 @@ final class AccountServiceResult {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1), "pd.C(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1), "pd.C(" + param0 + ')');
         }
     }
 
@@ -202,7 +202,7 @@ final class AccountServiceResult {
           param1.removeFocusListener(a.mouseHandler);
           wa.field_p = 0;
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "pd.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "pd.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

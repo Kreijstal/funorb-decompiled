@@ -21,7 +21,7 @@ class ng extends DefaultTextWidgetRenderer {
           }
           super.paintWidget(param0, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "ng.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ng.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -34,7 +34,7 @@ class ng extends DefaultTextWidgetRenderer {
     }
 
     ng(int param0) {
-        this(qk.field_e, param0);
+        this(WeightedObjectCache.field_e, param0);
     }
 
     static {

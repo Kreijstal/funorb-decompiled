@@ -13,7 +13,7 @@ final class kk {
         if (IntrusiveNode.field_f == null) {
           return -1;
         }
-        if (param1 < qk.field_i) {
+        if (param1 < WeightedObjectCache.field_i) {
           if (param1 < DirectByteStorage.field_j) {
             return -1;
           }
@@ -28,7 +28,7 @@ final class kk {
           }
           return -1;
         }
-        if (qk.field_i + IntrusiveNode.field_f.field_r <= param1) {
+        if (WeightedObjectCache.field_i + IntrusiveNode.field_f.field_r <= param1) {
           if (param1 < DirectByteStorage.field_j) {
             return -1;
           }

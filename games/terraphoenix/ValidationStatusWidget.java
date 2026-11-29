@@ -120,7 +120,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             sj.field_f = null;
             GameShell.field_C = (-IntrusiveNode.field_f.field_t + lm.field_e.field_t) / 2 + 390;
             DirectByteStorage.field_j = (lm.field_e.field_r - IntrusiveNode.field_f.field_r) / 2 + 434;
-            qk.field_i = 231 + (-IntrusiveNode.field_f.field_r + lm.field_e.field_r) / 2;
+            WeightedObjectCache.field_i = 231 + (-IntrusiveNode.field_f.field_r + lm.field_e.field_r) / 2;
           }
           if (Archive.field_d == null) {
             return;
@@ -270,7 +270,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             stackIn_56_0 = sl.field_d;
             stackIn_56_1 = -106;
             stackIn_57_2 = (ProgressMessageDialog.field_ob.field_h == 0);
-            NanoFrameTimer.drawBenefitsButtonFrameWithIntGuard(stackIn_56_0, stackIn_56_1, stackIn_57_2, qk.field_i);
+            NanoFrameTimer.drawBenefitsButtonFrameWithIntGuard(stackIn_56_0, stackIn_56_1, stackIn_57_2, WeightedObjectCache.field_i);
           }
           if (null != lm.field_e &&
             null != IntrusiveNode.field_f) {
@@ -320,7 +320,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1_ref), "ki.A(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1_ref), "ki.A(" + param0 + ')');
         }
     }
 
@@ -331,7 +331,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_V = param1;
           this.setBounds(param3, (byte) 64, param4, param2, param5);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "ki.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ki.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -357,7 +357,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -377,7 +377,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             field_Y = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "ki.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ki.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 

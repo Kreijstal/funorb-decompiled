@@ -80,7 +80,7 @@ final class ViewportSizingController {
           this.applyAdaptiveSize((byte) -11);
         }
         if (var2 != ja.field_j ||
-          var3 != wc.field_p) {
+          var3 != WeightedCacheEntry.field_p) {
           this.field_j.resizeViewport(9887, var3, var2);
         }
         if (this.field_w > 0) {
@@ -141,7 +141,7 @@ final class ViewportSizingController {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
@@ -157,7 +157,7 @@ final class ViewportSizingController {
 
     final FullscreenFocusCanvas enterFullscreen(int param0) {
         this.field_m = ja.field_j;
-        this.field_e = wc.field_p;
+        this.field_e = WeightedCacheEntry.field_p;
         this.field_j.resizeViewport(9887, this.field_p, this.field_u);
         ai.field_h = false;
         FullscreenFocusCanvas var2 = MouseWheelInput.a(this.field_p, this.field_u, param0, 0, (byte) 109, DirectByteStorage.field_l);
@@ -200,7 +200,7 @@ final class ViewportSizingController {
           }
         }
         if (ja.field_j != this.field_g ||
-          this.field_d != wc.field_p) {
+          this.field_d != WeightedCacheEntry.field_p) {
           this.field_j.resizeViewport(param0 + 9795, this.field_d, this.field_g);
         }
     }

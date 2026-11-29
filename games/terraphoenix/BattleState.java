@@ -98,11 +98,11 @@ final class BattleState {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
         }
     }
 
-    final void a(int param0, int param1, byte param2, int param3, int param4, Sprite param5) {
+    final void writeSceneryDepthMask(int param0, int param1, byte param2, int param3, int param4, Sprite param5) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -305,7 +305,7 @@ final class BattleState {
           } else {
             stackIn_72_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_71_0), ((StringBuilder) (Object) stackIn_71_1).append(stackIn_72_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_71_0), ((StringBuilder) (Object) stackIn_71_1).append(stackIn_72_2).append(')').toString());
         }
     }
 
@@ -317,7 +317,7 @@ final class BattleState {
           int var1_int = -25 / ((param0 - 65) / 50);
           ja.a(-110, false, 4);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "e.L(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "e.L(" + param0 + ')');
         }
     }
 
@@ -362,7 +362,7 @@ final class BattleState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "e.C(" + param0 + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "e.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -462,7 +462,7 @@ final class BattleState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "e.I(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "e.I(" + param0 + ')');
         }
     }
 
@@ -501,7 +501,7 @@ final class BattleState {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -1465,7 +1465,7 @@ final class BattleState {
           } else {
             stackIn_1004_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) (stackIn_1003_0), ((StringBuilder) (Object) stackIn_1003_1).append(stackIn_1004_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) (stackIn_1003_0), ((StringBuilder) (Object) stackIn_1003_1).append(stackIn_1004_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -1781,7 +1781,7 @@ final class BattleState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var3), "e.H(" + param0 + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var3), "e.H(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1801,7 +1801,7 @@ final class BattleState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1), "e.Q(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1), "e.Q(" + param0 + ')');
         }
     }
 
@@ -2503,7 +2503,7 @@ final class BattleState {
           } else {
             stackIn_650_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) (stackIn_649_0), ((StringBuilder) (Object) stackIn_649_1).append(stackIn_650_2).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) (stackIn_649_0), ((StringBuilder) (Object) stackIn_649_1).append(stackIn_650_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -2542,7 +2542,7 @@ final class BattleState {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -2576,11 +2576,11 @@ final class BattleState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "e.B(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "e.B(" + param0 + ')');
         }
     }
 
-    final void a(int param0, int param1, int param2, Sprite param3, boolean param4, int param5) {
+    final void writeTileSpriteDepthMask(int param0, int param1, int param2, Sprite param3, boolean param4, int param5) {
         int incrementValue$0 = 0;
         int incrementValue$3 = 0;
         int incrementValue$4 = 0;
@@ -3088,7 +3088,7 @@ final class BattleState {
           } else {
             stackIn_222_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_221_0), ((StringBuilder) (Object) stackIn_221_1).append(stackIn_222_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_221_0), ((StringBuilder) (Object) stackIn_221_1).append(stackIn_222_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -3795,7 +3795,7 @@ final class BattleState {
           } else {
             stackIn_600_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_599_0), ((StringBuilder) (Object) stackIn_599_1).append(stackIn_600_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_599_0), ((StringBuilder) (Object) stackIn_599_1).append(stackIn_600_2).append(')').toString());
         }
     }
 
@@ -4139,7 +4139,7 @@ final class BattleState {
             var7Lifetime1Lifetime1 = 448;
             if (this.field_J) {
               var7Lifetime1Lifetime1 = 320;
-              wc.a(this, var7Lifetime1Lifetime1, var6Lifetime1Lifetime1, -11669);
+              WeightedCacheEntry.a(this, var7Lifetime1Lifetime1, var6Lifetime1Lifetime1, -11669);
             }
             if (this.field_J) {
               var8 = 385;
@@ -4551,15 +4551,15 @@ final class BattleState {
                       AccountRequestState.field_f.drawString(this.units[var11_intLifetime1Lifetime1].field_Z.formatRecruitNameToWidth(-1426, -12 + var14Lifetime1 - 8), var4Lifetime1Lifetime1, var8 - 5, 52224, -1);
                       AccountRequestState.field_f.drawRightAligned(Integer.toString(var15Lifetime1), -5 + (var14Lifetime1 + var4Lifetime1Lifetime1), -5 + var8, var16, -1);
                     } else {
-                      vl.field_c.draw(var14Lifetime1 + var4Lifetime1Lifetime1 - vl.field_c.field_r, 365);
+                      SquadEquipmentScreen.field_c.draw(var14Lifetime1 + var4Lifetime1Lifetime1 - SquadEquipmentScreen.field_c.field_r, 365);
                       AccountRequestState.field_f.drawString(this.units[var11_intLifetime1Lifetime1].field_Z.formatRecruitNameToWidth(-1426, -20 + var14Lifetime1), var4Lifetime1Lifetime1, var8 - 5, 65280, -1);
                       AccountRequestState.field_f.drawRightAligned(Integer.toString(var15Lifetime1), -5 + (var4Lifetime1Lifetime1 + var14Lifetime1), -5 + var8, var17Lifetime1, -1);
                     }
                     if (this.units[var11_intLifetime1Lifetime1].field_ob) {
-                      SoftwareRasterizer.fillCircle(89 - vl.field_c.field_r + var4Lifetime1Lifetime1 - (-var14Lifetime1 + 1), 383, 4, 16777215);
-                      SoftwareRasterizer.fillCircle(89 + (-vl.field_c.field_r + (var4Lifetime1Lifetime1 + var14Lifetime1)) + 1, 383, 4, 16777215);
-                      SoftwareRasterizer.fillCircle(-vl.field_c.field_r + var4Lifetime1Lifetime1 + (var14Lifetime1 + 89), 383, 3, 16711680);
-                      SoftwareRasterizer.fillCircle(var4Lifetime1Lifetime1 + (-vl.field_c.field_r + var14Lifetime1) + 89, 383, 2, 0);
+                      SoftwareRasterizer.fillCircle(89 - SquadEquipmentScreen.field_c.field_r + var4Lifetime1Lifetime1 - (-var14Lifetime1 + 1), 383, 4, 16777215);
+                      SoftwareRasterizer.fillCircle(89 + (-SquadEquipmentScreen.field_c.field_r + (var4Lifetime1Lifetime1 + var14Lifetime1)) + 1, 383, 4, 16777215);
+                      SoftwareRasterizer.fillCircle(-SquadEquipmentScreen.field_c.field_r + var4Lifetime1Lifetime1 + (var14Lifetime1 + 89), 383, 3, 16711680);
+                      SoftwareRasterizer.fillCircle(var4Lifetime1Lifetime1 + (-SquadEquipmentScreen.field_c.field_r + var14Lifetime1) + 89, 383, 2, 0);
                     }
                     if (this.units[var11_intLifetime1Lifetime1].field_v == this.units[var11_intLifetime1Lifetime1].field_jb &&
                       1 == this.units[var11_intLifetime1Lifetime1].field_B) {
@@ -4952,7 +4952,7 @@ final class BattleState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var3), "e.U(" + param0 + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var3), "e.U(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -4966,11 +4966,11 @@ final class BattleState {
             this.field_d = 61;
           }
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "e.G(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "e.G(" + param0 + ')');
         }
     }
 
-    final void a(byte param0, int param1, int param2, Sprite param3) {
+    final void writeTallSceneryDepthMask(byte param0, int param1, int param2, Sprite param3) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -5177,7 +5177,7 @@ final class BattleState {
           } else {
             stackIn_84_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_83_0), ((StringBuilder) (Object) stackIn_83_1).append(stackIn_84_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_83_0), ((StringBuilder) (Object) stackIn_83_1).append(stackIn_84_2).append(')').toString());
         }
     }
 
@@ -5232,7 +5232,7 @@ final class BattleState {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -5261,7 +5261,7 @@ final class BattleState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "e.E(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "e.E(" + param0 + ')');
         }
     }
 
@@ -5416,13 +5416,13 @@ final class BattleState {
                       this.map.tiles[var5][var6].field_g % 4 == 3) {
                       dupTemp$0 = this.map.tiles[var5][var6];
                       dupTemp$0.field_g = dupTemp$0.field_g - 3;
-                      this.map.tiles[var5][var6].a(1, true, 114);
+                      this.map.tiles[var5][var6].toggleSharedTileEdgeFlag(1, true, 114);
                     }
                     if (0 < (2 & this.map.tiles[var5][var6].field_i) &&
                       this.map.tiles[var5][var6].field_k % 4 == 3) {
                       dupTemp$1 = this.map.tiles[var5][var6];
                       dupTemp$1.field_k = dupTemp$1.field_k - 3;
-                      this.map.tiles[var5][var6].a(2, true, 87);
+                      this.map.tiles[var5][var6].toggleSharedTileEdgeFlag(2, true, 87);
                     }
                   }
                   var6++;
@@ -5559,7 +5559,7 @@ final class BattleState {
           } else {
             stackIn_219_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_218_0), ((StringBuilder) (Object) stackIn_218_1).append(stackIn_219_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_218_0), ((StringBuilder) (Object) stackIn_218_1).append(stackIn_219_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -10333,7 +10333,7 @@ final class BattleState {
                                             {
                                                 dupTemp$4 = this.units[var5].tile;
                                                 dupTemp$4.field_g = dupTemp$4.field_g + 3;
-                                                this.units[var5].tile.a(1, true, -114);
+                                                this.units[var5].tile.toggleSharedTileEdgeFlag(1, true, -114);
                                                 if (24 <= this.units[var5].tile.field_g) {
                                                     statePc = 699;
                                                 } else {
@@ -10428,7 +10428,7 @@ final class BattleState {
                                         {
                                             dupTemp$5 = this.units[var5].tile;
                                             dupTemp$5.field_k = dupTemp$5.field_k + 3;
-                                            this.units[var5].tile.a(2, true, 81);
+                                            this.units[var5].tile.toggleSharedTileEdgeFlag(2, true, 81);
                                             if (this.units[var5].tile.field_k >= 24) {
                                                 statePc = 711;
                                             } else {
@@ -10503,7 +10503,7 @@ final class BattleState {
                                     {
                                         dupTemp$6 = this.map.getTileAtLayer(param0 ^ -112, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F + 1);
                                         dupTemp$6.field_g = dupTemp$6.field_g + 3;
-                                        this.map.getTileAtLayer(98, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F + 1).a(1, true, -111);
+                                        this.map.getTileAtLayer(98, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F + 1).toggleSharedTileEdgeFlag(1, true, -111);
                                         if (this.map.getTileAtLayer(-64, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F + 1).field_g < 24) {
                                             statePc = 723;
                                         } else {
@@ -10583,7 +10583,7 @@ final class BattleState {
                                     {
                                         dupTemp$7 = this.map.getTileAtLayer(91, this.units[var5].field_H + 1, this.units[var5].field_E, this.units[var5].field_F);
                                         dupTemp$7.field_k = dupTemp$7.field_k + 3;
-                                        this.map.getTileAtLayer(86, 1 + this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).a(2, true, -113);
+                                        this.map.getTileAtLayer(86, 1 + this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).toggleSharedTileEdgeFlag(2, true, -113);
                                         if (this.map.getTileAtLayer(param0 - 78, this.units[var5].field_H + 1, this.units[var5].field_E, this.units[var5].field_F).field_k >= 24) {
                                             statePc = 735;
                                         } else {
@@ -12001,7 +12001,7 @@ final class BattleState {
                     continue scanLoop1;
                 }
                 case 930: {
-                    throw qk.wrapException((Throwable) ((Object) stackIn_930_0), ((StringBuilder) (Object) stackIn_930_1).append(stackIn_930_2).append(')').toString());
+                    throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_930_0), ((StringBuilder) (Object) stackIn_930_1).append(stackIn_930_2).append(')').toString());
                 }
                 case 931: {
                     return;
@@ -13174,7 +13174,7 @@ final class BattleState {
           } else {
             stackIn_773_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_772_0), ((StringBuilder) (Object) stackIn_772_1).append(stackIn_773_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_772_0), ((StringBuilder) (Object) stackIn_772_1).append(stackIn_773_2).append(')').toString());
         }
     }
 

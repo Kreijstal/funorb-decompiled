@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class be extends wc {
+final class StrongCacheEntry extends WeightedCacheEntry {
     static String field_y;
     static int field_v;
     static Sprite field_u;
@@ -32,18 +32,18 @@ final class be extends wc {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final boolean d(int param0) {
+    final boolean isSoftReference(int param0) {
         if (param0 < 12) {
           return false;
         }
         return false;
     }
 
-    final Object d(byte param0) {
+    final Object getCachedValue(byte param0) {
         if (param0 >= -118) {
           field_v = 77;
           return this.field_t;
@@ -74,7 +74,7 @@ final class be extends wc {
               return;
             }
             var3 = (java.applet.Applet) null;
-            be.openServerListPage((java.applet.Applet) null, 36);
+            StrongCacheEntry.openServerListPage((java.applet.Applet) null, 36);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -86,7 +86,7 @@ final class be extends wc {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw qk.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+            throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -111,7 +111,7 @@ final class be extends wc {
         if (param2 != 0) {
           var6[4] = nb.a(64, param2, 118);
           if (param0 < 61) {
-            be.a(-105, 79, -25, -58, -88);
+            StrongCacheEntry.a(-105, 79, -25, -58, -88);
             return var5;
           }
           return var5;
@@ -119,7 +119,7 @@ final class be extends wc {
         if (param0 >= 61) {
           return var5;
         }
-        be.a(-105, 79, -25, -58, -88);
+        StrongCacheEntry.a(-105, 79, -25, -58, -88);
         return var5;
     }
 
@@ -131,12 +131,12 @@ final class be extends wc {
         field_y = null;
     }
 
-    be(Object param0, int param1) {
+    StrongCacheEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_t = param0;
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "be.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "be.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

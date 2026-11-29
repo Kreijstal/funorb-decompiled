@@ -49,7 +49,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -60,7 +60,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
             DisplayNameSelectionPanel.clearStaticReferences(-17);
           }
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "ae.S(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ae.S(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -72,7 +72,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           super.updatePointer(param0, param1, param2, 123);
           this.field_K.field_A = this.canSubmitDisplayName((byte) 19);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "ae.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ae.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -125,7 +125,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param5).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -158,14 +158,14 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetActionListener) null);
         this.field_J = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(ra.field_l, 0, 0, 0, 0, 16777215, -1, 3, 0, qk.field_e.field_s, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(ra.field_l, 0, 0, 0, 0, 16777215, -1, 3, 0, WeightedObjectCache.field_e.field_s, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(wj.field_f, var1, (WidgetEventListener) null);
         this.field_K = new InteractiveWidget(BattleUnit.field_lb, (WidgetEventListener) null);
         this.field_O = new InteractiveWidget(lf.field_d, (WidgetEventListener) null);
@@ -213,7 +213,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
             stackIn_2_0 = 17;
             return stackIn_2_0;
           }
-          var10 = new LabeledWidgetContainer(20, param2, param0 + 120, 25, param6, false, 120, 3, qk.field_e, 16777215, param3);
+          var10 = new LabeledWidgetContainer(20, param2, param0 + 120, 25, param6, false, 120, 3, WeightedObjectCache.field_e, 16777215, param3);
           this.addChild((byte) 95, var10);
           var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param6)).getFieldValidator(29730), param5, 126, var10.height + param2, param0 + 25, param4);
           var9.field_r = (WidgetEventListener) (this);
@@ -242,7 +242,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -265,7 +265,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           int var5 = 127 % ((2 - param1) / 51);
           ((EditableTextField) ((Object) var3)).setText(false, (byte) -120, var4);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "ae.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ae.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -303,7 +303,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

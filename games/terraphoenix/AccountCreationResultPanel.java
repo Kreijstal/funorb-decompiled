@@ -39,16 +39,16 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, be.field_x, mm.field_d, false, false);
+        super(param0, StrongCacheEntry.field_x, mm.field_d, false, false);
         try {
           this.field_tb = param1;
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "tj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "tj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -104,7 +104,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
             }
           }
-          var5 = new DialogMessagePane((ProgressMessageDialog) (this), be.field_x, var4);
+          var5 = new DialogMessagePane((ProgressMessageDialog) (this), StrongCacheEntry.field_x, var4);
           if (param1 != -110) {
             this.showAccountCreationConnectionFailure(102);
           }
@@ -145,7 +145,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -159,7 +159,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           this.closeDialog((byte) -126);
           int var6_int = 75 / ((-5 - param4) / 57);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "tj.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "tj.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 

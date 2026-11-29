@@ -33,7 +33,7 @@ abstract class ByteStorage {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1), "ke.E(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1), "ke.E(" + param0 + ')');
         }
     }
 
@@ -53,7 +53,7 @@ abstract class ByteStorage {
           ll.a(var3, var4, (byte) 116, param0, var2);
           int var6 = -64 / ((param1 + 40) / 38);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "ke.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ke.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

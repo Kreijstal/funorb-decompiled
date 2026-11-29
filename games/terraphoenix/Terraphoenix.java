@@ -35,7 +35,7 @@ public final class Terraphoenix extends GameShell {
     int field_eb;
     private LevelEditor field_Cb;
     private int field_mb;
-    private vl field_N;
+    private SquadEquipmentScreen field_N;
     SquadInventory field_I;
     TutorialController field_wb;
     private Sprite field_Q;
@@ -65,7 +65,7 @@ public final class Terraphoenix extends GameShell {
           SoftwareRasterizer.drawRectangleOutline(-1 + param1, -1 + param3, 2 + param4, param2 + 2, 6645093);
           SoftwareRasterizer.fillRectangle(param1, param3, param4, param2, 0);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "Terraphoenix.PA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "Terraphoenix.PA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -261,7 +261,7 @@ public final class Terraphoenix extends GameShell {
             this.field_wb.field_z = DiskArchiveRequest.field_I;
           }
           if (this.field_N != null) {
-            this.field_N = this.field_N.a(this, 11803);
+            this.field_N = this.field_N.advanceEquipmentScreenTransition(this, 11803);
             if (null != this.field_N &&
               !this.field_N.field_b &&
               this.field_N.field_f < 0) {
@@ -801,7 +801,7 @@ public final class Terraphoenix extends GameShell {
           if ((decompiledFrameRemainder12) &&
             (decompiledFrameRemainder11)) {
             this.field_xb = -1;
-            this.r((byte) 126);
+            this.updateActiveBattleAndCamera((byte) 126);
             if (var8 == 0) {
               return;
             }
@@ -1140,7 +1140,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.GC(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.GC(" + param0 + ')');
         }
     }
 
@@ -1167,7 +1167,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -1197,7 +1197,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.W(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.W(" + param0 + ')');
         }
     }
 
@@ -1224,7 +1224,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.LA(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.LA(" + param0 + ')');
         }
     }
 
@@ -1256,7 +1256,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "Terraphoenix.U(" + param0 + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "Terraphoenix.U(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1477,7 +1477,7 @@ public final class Terraphoenix extends GameShell {
           var5++;
           if (~var5 == ~var2_int &&
             0 == var3) {
-            this.r(109);
+            this.toggleFullscreen(109);
           }
           var5++;
           if (~var2_int == ~var5 &&
@@ -1523,7 +1523,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.QB(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.QB(" + param0 + ')');
         }
     }
 
@@ -1549,7 +1549,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -1598,7 +1598,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2_ref), "Terraphoenix.LB(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2_ref), "Terraphoenix.LB(" + param0 + ')');
         }
     }
 
@@ -1635,7 +1635,7 @@ public final class Terraphoenix extends GameShell {
                           ByteStorage.field_d.tryLoadGroupByName(-3, "basic")) {
                           if (me.field_o <= 0 && (!ByteStorage.field_d.ensureIndexLoaded(param1 + 107) ||
                             !ByteStorage.field_d.tryLoadGroupByName(-3, "benefits"))) {
-                            DualLinkNode.a(vf.a("benefits", bl.field_d, ByteStorage.field_d, be.field_w, 4650), (byte) 88, 40.0f);
+                            DualLinkNode.a(vf.a("benefits", bl.field_d, ByteStorage.field_d, StrongCacheEntry.field_w, 4650), (byte) 88, 40.0f);
                             return;
                           }
                           if (aj.field_b.ensureIndexLoaded(param1 + 107) &&
@@ -1653,13 +1653,13 @@ public final class Terraphoenix extends GameShell {
                           DualLinkNode.a(vf.a("", ValidationStatusWidget.field_S, aj.field_b, vb.field_a, param1 + 4757), (byte) -84, 45.0f);
                           return;
                         }
-                        DualLinkNode.a(vf.a("basic", bl.field_d, ByteStorage.field_d, be.field_w, 4650), (byte) -88, 35.0f);
+                        DualLinkNode.a(vf.a("basic", bl.field_d, ByteStorage.field_d, StrongCacheEntry.field_w, 4650), (byte) -88, 35.0f);
                         return;
                       }
                       DualLinkNode.a(vf.a("", TutorialText.field_b, GrowableIntArray.field_a, EditableTextField.field_R, 4650), (byte) -124, 30.0f);
                       return;
                     }
-                    DualLinkNode.a(vf.a("", q.field_Nb, ab.field_a, be.field_w, 4650), (byte) 110, 25.0f);
+                    DualLinkNode.a(vf.a("", q.field_Nb, ab.field_a, StrongCacheEntry.field_w, 4650), (byte) 110, 25.0f);
                     return;
                   }
                   DualLinkNode.a("", (byte) -82, 20.0f);
@@ -1712,8 +1712,8 @@ public final class Terraphoenix extends GameShell {
           if (null == IntrusiveDeque.field_c) {
             DualLinkNode.a(AccountNameAvailabilityValidator.field_q, (byte) -88, 90.0f);
             this.renderClientFrame((byte) -89);
-            be.field_u = new Sprite(64, 32);
-            be.field_u.bindAsRenderTarget();
+            StrongCacheEntry.field_u = new Sprite(64, 32);
+            StrongCacheEntry.field_u.bindAsRenderTarget();
             var3_int = 0;
             do {
               if (32 <= var3_int) {
@@ -1788,7 +1788,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3_ref2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var3_ref2), "Terraphoenix.FC(" + param0 + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var3_ref2), "Terraphoenix.FC(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -2103,7 +2103,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_188_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_187_0), ((StringBuilder) (Object) stackIn_187_1).append(stackIn_188_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_187_0), ((StringBuilder) (Object) stackIn_187_1).append(stackIn_188_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -2129,7 +2129,7 @@ public final class Terraphoenix extends GameShell {
           ByteStorage.b(false);
           wi.h(-4168);
           var2_int = 49 % ((-60 - param0) / 46);
-          vl.field_a = new int[256];
+          SquadEquipmentScreen.field_a = new int[256];
           bj.field_d = new int[256];
           hf.field_B = new int[256];
           var3 = 0;
@@ -2137,7 +2137,7 @@ public final class Terraphoenix extends GameShell {
             if (var4 != 0) {
               return;
             }
-            stackIn_9_0 = vl.field_a;
+            stackIn_9_0 = SquadEquipmentScreen.field_a;
             stackIn_9_1 = var3;
             if (var3 >= 128) {
               stackIn_10_2 = -32896 + 257 * var3;
@@ -2175,7 +2175,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.I(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.I(" + param0 + ')');
         }
     }
 
@@ -2535,7 +2535,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.GB(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.GB(" + param0 + ')');
         }
     }
 
@@ -2690,7 +2690,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.CB(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.CB(" + param0 + ')');
         }
     }
 
@@ -2743,7 +2743,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -2764,7 +2764,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.C(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.C(" + param0 + ')');
         }
     }
 
@@ -2816,7 +2816,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var4), "Terraphoenix.CA(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var4), "Terraphoenix.CA(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -2843,7 +2843,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -2890,7 +2890,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.AC(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.AC(" + param0 + ')');
         }
     }
 
@@ -2916,7 +2916,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -2933,7 +2933,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.VB(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.VB(" + param0 + ')');
         }
     }
 
@@ -2959,7 +2959,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -3125,7 +3125,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var3), "Terraphoenix.FB(" + param0 + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var3), "Terraphoenix.FB(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -3680,7 +3680,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.NA(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.NA(" + param0 + ')');
         }
     }
 
@@ -3709,7 +3709,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -3921,7 +3921,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.JB(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.JB(" + param0 + ')');
         }
     }
 
@@ -3966,7 +3966,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
         }
     }
 
@@ -3993,7 +3993,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -4010,7 +4010,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1), "Terraphoenix.MA(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1), "Terraphoenix.MA(" + param0 + ')');
         }
     }
 
@@ -4242,7 +4242,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.EC(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.EC(" + param0 + ')');
         }
     }
 
@@ -4300,7 +4300,7 @@ public final class Terraphoenix extends GameShell {
           ViewportSizingController.clearStaticReferences(126);
           wj.clearStaticReferences((byte) 24);
           nc.clearStaticReferences(1);
-          vl.clearStaticReferences(-1);
+          SquadEquipmentScreen.clearStaticReferences(-1);
           ResearchScreen.b(6195);
           SquadMemberProfile.clearStaticReferences(false);
           SquadInventory.clearStaticReferences(0);
@@ -4317,7 +4317,7 @@ public final class Terraphoenix extends GameShell {
           ArmorSelection.clearStaticReferences(12653);
           BattleUnit.clearStaticReferences(1);
           se.clearStaticReferences(-1);
-          MapTile.b(-32);
+          MapTile.clearTileStaticReferences(-32);
           rl.clearStaticReferences(-19959);
           PcmPlayerPump.clearStaticReferences((byte) -120);
           IntrusiveNodeHashTable.clearStaticReferences((byte) 113);
@@ -4358,7 +4358,7 @@ public final class Terraphoenix extends GameShell {
           ug.clearStaticReferences(-11978);
           IndexedSpriteState.clearStaticReferences(-21697);
           AdminCheatOverlay.clearStaticReferences((byte) -121);
-          MissionResult.a(true);
+          MissionResult.clearMissionResultStaticReferences(true);
           ab.clearStaticReferences(0);
           wa.releaseDeclaredStaticReferences(21834);
           bm.a((byte) 73);
@@ -4421,7 +4421,7 @@ public final class Terraphoenix extends GameShell {
           mb.clearStaticReferences(true);
           vf.a(29227);
           oe.clearStaticReferences(-82);
-          qk.clearStaticReferences(1);
+          WeightedObjectCache.clearStaticReferences(1);
           lf.b(true);
           sa.clearStaticReferences(false);
           ge.resetStaticState(-114);
@@ -4455,7 +4455,7 @@ public final class Terraphoenix extends GameShell {
           rh.clearStaticReferences(33);
           IterableNodeHashTable.a(-1);
           SecondaryNodeDeque.clearStaticReferences(-112);
-          be.clearStaticReferences((byte) 100);
+          StrongCacheEntry.clearStaticReferences((byte) 100);
           bl.a(false);
           NodeHashTableIterator.a(1);
           SecondaryNodeDequeIterator.clearStaticReferences(55);
@@ -4525,7 +4525,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.A(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.A(" + param0 + ')');
         }
     }
 
@@ -4862,7 +4862,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.CC(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.CC(" + param0 + ')');
         }
     }
 
@@ -4889,7 +4889,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -4915,7 +4915,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -5060,7 +5060,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.SA(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.SA(" + param0 + ')');
         }
     }
 
@@ -5087,7 +5087,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -5192,7 +5192,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.SB(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.SB(" + param0 + ')');
         }
     }
 
@@ -5235,7 +5235,7 @@ public final class Terraphoenix extends GameShell {
             this.field_Eb[0] = LabeledWidgetContainer.field_I;
             if (1 == DiskArchiveRequest.field_I) {
               this.field_hb = 0;
-              this.field_N = new vl();
+              this.field_N = new SquadEquipmentScreen();
             }
           }
           var2_intLifetime2 = 429;
@@ -5277,7 +5277,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.BA(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.BA(" + param0 + ')');
         }
     }
 
@@ -5520,7 +5520,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.T(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.T(" + param0 + ')');
         }
     }
 
@@ -5725,11 +5725,11 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.UA(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.UA(" + param0 + ')');
         }
     }
 
-    private final void r(byte param0) {
+    private final void updateActiveBattleAndCamera(byte param0) {
         boolean stackIn_22_0 = false;
         BattleState stackIn_141_0 = null;
         boolean stackIn_142_1 = false;
@@ -5969,7 +5969,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.RA(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.RA(" + param0 + ')');
         }
     }
 
@@ -5997,7 +5997,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var3), "Terraphoenix.HA(" + param0 + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var3), "Terraphoenix.HA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -6035,7 +6035,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -6061,7 +6061,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -6094,7 +6094,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var3), "Terraphoenix.HB(" + param0 + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var3), "Terraphoenix.HB(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -6117,7 +6117,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -6774,7 +6774,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.R(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.R(" + param0 + ')');
         }
     }
 
@@ -6828,7 +6828,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -6857,11 +6857,11 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    private final void r(int param0) {
+    private final void toggleFullscreen(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
@@ -6880,7 +6880,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.MB(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.MB(" + param0 + ')');
         }
     }
 
@@ -6888,7 +6888,7 @@ public final class Terraphoenix extends GameShell {
         try {
           this.startWithDefaultSize(-68, "terraphoenix", 32);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "Terraphoenix.init()");
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "Terraphoenix.init()");
         }
     }
 
@@ -6914,7 +6914,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -6940,7 +6940,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -6949,7 +6949,7 @@ public final class Terraphoenix extends GameShell {
           int var2_int = 18 % ((-17 - param0) / 47);
           this.field_Fb = this.field_Fb + this.field_M;
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "Terraphoenix.OB(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "Terraphoenix.OB(" + param0 + ')');
         }
     }
 
@@ -6959,7 +6959,7 @@ public final class Terraphoenix extends GameShell {
           SoftwareRasterizer.fillRectangleAlpha(-(SquadInventory.field_c >> 1) + 320, 77, SquadInventory.field_c, 362, param0, 192);
           ValidationStatusWidget.field_T.drawOpaque(320 + (SquadInventory.field_c >> 1), 77);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "Terraphoenix.BB(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "Terraphoenix.BB(" + param0 + ')');
         }
     }
 
@@ -7020,7 +7020,7 @@ public final class Terraphoenix extends GameShell {
               var9 -= 11;
             }
             if (this.field_X == null) {
-              this.g(true);
+              this.drawBriefingImageScan(true);
               return;
             }
             regionExit1: {
@@ -7444,7 +7444,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.WB(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.WB(" + param0 + ')');
         }
     }
 
@@ -7482,7 +7482,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -7661,7 +7661,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2_ref), "Terraphoenix.AB(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2_ref), "Terraphoenix.AB(" + param0 + ')');
         }
     }
 
@@ -7796,7 +7796,7 @@ public final class Terraphoenix extends GameShell {
           var5++;
           if (me.field_o > 0) {
             if (var2_int == var5) {
-              this.r(115);
+              this.toggleFullscreen(115);
             }
             var5++;
           }
@@ -7871,7 +7871,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.RB(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.RB(" + param0 + ')');
         }
     }
 
@@ -8445,7 +8445,7 @@ public final class Terraphoenix extends GameShell {
           }
           if (this.field_N != null &&
             12 != ja.field_i) {
-            this.field_N.a(-101, this);
+            this.field_N.drawSquadEquipmentScreen(-101, this);
           }
           if (null != this.field_zb &&
             ja.field_i != 12) {
@@ -8573,7 +8573,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2_ref), "Terraphoenix.B(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2_ref), "Terraphoenix.B(" + param0 + ')');
         }
     }
 
@@ -8600,7 +8600,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -8642,7 +8642,7 @@ public final class Terraphoenix extends GameShell {
           if (me.field_o <= 0) {
             NanoFrameTimer.a(112, ByteStorage.field_d, TextFieldValidator.field_i);
             wa.a(IntrusiveNodeHashTable.a("mbfg", "member_benefits", ab.field_a, -1), (byte) 27, RandomAccessCacheFile.field_c);
-            ArmorSelection.a(TutorialText.field_e, 40);
+            ArmorSelection.setMembershipLogoSprite(TutorialText.field_e, 40);
             va.a(0, 0, 16777215, IntrusiveNodeHashTable.a("mbpb", "member_benefits", ab.field_a, -1), FrameTimer.field_f, 135, 0, 0, false, 135, 1500);
             QuickChatMenu.a(true, var2);
             li.a(22957, dc.field_e, 0, -1, 16777215, (java.applet.Applet) (this));
@@ -8790,7 +8790,7 @@ public final class Terraphoenix extends GameShell {
           BattleProjectile.field_j = lf.a(true, "", "explosion", ab.field_a);
           BattleUnit.field_M = lf.a(true, "", "alienaimdir", ab.field_a);
           BattleMessage.field_i = IntrusiveNodeHashTable.a("darktab", "", ab.field_a, -1);
-          vl.field_c = IntrusiveNodeHashTable.a("lighttab", "", ab.field_a, -1);
+          SquadEquipmentScreen.field_c = IntrusiveNodeHashTable.a("lighttab", "", ab.field_a, -1);
           cc.field_i = ig.a(ab.field_a, 0, "weapons", "");
           Bzip2State.field_a = ig.a(ab.field_a, param0 ^ -2020, "armour", "");
           TextLineMetrics.field_c = IntrusiveNodeHashTable.a("researchscreen", "menu_graphics", ab.field_a, param0 ^ 2019);
@@ -8818,7 +8818,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "Terraphoenix.OA(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "Terraphoenix.OA(" + param0 + ')');
         }
     }
 
@@ -9009,7 +9009,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;
           var2_ref = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2_ref), "Terraphoenix.F(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2_ref), "Terraphoenix.F(" + param0 + ')');
         }
     }
 
@@ -9449,7 +9449,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.DC(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.DC(" + param0 + ')');
         }
     }
 
@@ -9587,11 +9587,11 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.NB(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.NB(" + param0 + ')');
         }
     }
 
-    private final void g(boolean param0) {
+    private final void drawBriefingImageScan(boolean param0) {
         RuntimeException runtimeException = null;
         int var2_int = 0;
         int var3 = 0;
@@ -9624,7 +9624,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "Terraphoenix.KB(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "Terraphoenix.KB(" + param0 + ')');
         }
     }
 
@@ -9672,7 +9672,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.PB(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.PB(" + param0 + ')');
         }
     }
 
@@ -9698,7 +9698,7 @@ public final class Terraphoenix extends GameShell {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "Terraphoenix.TA(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "Terraphoenix.TA(" + param0 + ')');
         }
     }
 
@@ -9721,7 +9721,7 @@ public final class Terraphoenix extends GameShell {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param2).append(')').toString());
         }
     }
 

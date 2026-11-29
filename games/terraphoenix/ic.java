@@ -74,7 +74,7 @@ final class ic extends DefaultTextWidgetRenderer {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -92,7 +92,7 @@ final class ic extends DefaultTextWidgetRenderer {
         this.field_w = param1;
         this.field_u = param2;
         this.field_v = param0;
-        this.field_j = be.field_x;
+        this.field_j = StrongCacheEntry.field_x;
     }
 
     static {

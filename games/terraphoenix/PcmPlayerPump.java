@@ -69,10 +69,10 @@ final class PcmPlayerPump implements Runnable {
     final static void a(boolean param0, int param1) {
         if (param1 != -1260) {
           PcmPlayerPump.a(true, 64);
-          TutorialController.a(param0, 0, true);
+          TutorialController.drawIntroOverlay(param0, 0, true);
           return;
         }
-        TutorialController.a(param0, 0, true);
+        TutorialController.drawIntroOverlay(param0, 0, true);
     }
 
     PcmPlayerPump() {

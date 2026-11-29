@@ -3,13 +3,13 @@
  */
 import java.util.*;
 
-abstract class wc extends DualLinkNode {
+abstract class WeightedCacheEntry extends DualLinkNode {
     static int field_r;
     int field_q;
     static int field_s;
     static int field_p;
 
-    abstract boolean d(int param0);
+    abstract boolean isSoftReference(int param0);
 
     final static void a(BattleState param0, int param1, int param2, int param3) {
         se dupTemp$0 = null;
@@ -362,7 +362,7 @@ abstract class wc extends DualLinkNode {
           } else {
             stackIn_196_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_195_0), ((StringBuilder) (Object) stackIn_195_1).append(stackIn_196_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_195_0), ((StringBuilder) (Object) stackIn_195_1).append(stackIn_196_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -381,7 +381,7 @@ abstract class wc extends DualLinkNode {
         return RichTextWidget.field_O[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + uk.field_a[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
-    wc(int param0) {
+    WeightedCacheEntry(int param0) {
         this.field_q = param0;
     }
 
@@ -393,7 +393,7 @@ abstract class wc extends DualLinkNode {
         return 0;
     }
 
-    abstract Object d(byte param0);
+    abstract Object getCachedValue(byte param0);
 
     static {
         field_r = -1;

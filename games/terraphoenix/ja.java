@@ -58,7 +58,7 @@ final class ja extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "ja.A(" + param0 + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "ja.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -69,7 +69,7 @@ final class ja extends IntrusiveNode {
           var1 = new aa();
         }
         var1.a(SoftwareRasterizer.field_b, SoftwareRasterizer.field_i, SoftwareRasterizer.field_f, SoftwareRasterizer.field_k, SoftwareRasterizer.field_d, SoftwareRasterizer.field_c, 83, SoftwareRasterizer.field_j);
-        vl.field_i.addFirst(var1, -16611);
+        SquadEquipmentScreen.field_i.addFirst(var1, -16611);
     }
 
     final static void a(int param0, boolean param1, int param2) {
@@ -376,7 +376,7 @@ final class ja extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var3), "ja.E(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var3), "ja.E(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 

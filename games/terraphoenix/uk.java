@@ -82,7 +82,7 @@ final class uk {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1), "uk.A(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1), "uk.A(" + param0 + ')');
         }
     }
 

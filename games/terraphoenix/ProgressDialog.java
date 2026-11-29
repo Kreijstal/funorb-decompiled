@@ -19,7 +19,7 @@ final class ProgressDialog extends ResizableModalDialog {
           int var4_int = -26 / ((32 - param2) / 55);
           ta.a(fh.field_x, param0, 10);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "na.N(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "na.N(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -70,16 +70,16 @@ final class ProgressDialog extends ResizableModalDialog {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
         }
     }
 
     final void drawDialogBackground(int param0, int param1, byte param2) {
         super.drawDialogBackground(param0, param1, param2);
-        be.field_x.drawCentred(this.field_eb, param0 + (this.width >> 1), param1 + 103, 16777215, -1);
+        StrongCacheEntry.field_x.drawCentred(this.field_eb, param0 + (this.width >> 1), param1 + 103, 16777215, -1);
         if (null != this.field_bb) {
           SoftwareRasterizer.drawHorizontalLine(20 + param0, -7 + (120 + param1), 260, 8421504);
-          be.field_x.drawParagraph(this.field_bb, 20 + param0, param1 + 128, 260, 100, 16777215, -1, 1, 0, be.field_x.field_s);
+          StrongCacheEntry.field_x.drawParagraph(this.field_bb, 20 + param0, param1 + 128, 260, 100, 16777215, -1, 1, 0, StrongCacheEntry.field_x.field_s);
         }
     }
 
@@ -100,7 +100,7 @@ final class ProgressDialog extends ResizableModalDialog {
         try {
           this.field_bb = param1;
           if (this.field_bb != null) {
-            var3_int = be.field_x.textHeight(this.field_bb, 260, be.field_x.field_s);
+            var3_int = StrongCacheEntry.field_x.textHeight(this.field_bb, 260, StrongCacheEntry.field_x.field_s);
             this.setCenteredSize(98, 150 + var3_int, 300);
           }
           this.field_cb = new StripedProgressWidget(13, 50, 274, 30, 15, 2113632, 4210752);
@@ -109,7 +109,7 @@ final class ProgressDialog extends ResizableModalDialog {
           this.field_cb.field_P = true;
           this.addChild((byte) 95, this.field_cb);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "na.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "na.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -44,7 +44,7 @@ final class sa {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -68,7 +68,7 @@ final class sa {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "sa.E(" + param0 + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "sa.E(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -276,7 +276,7 @@ final class sa {
           } else {
             stackIn_72_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_68_0), ((StringBuilder) (Object) stackIn_71_1).append(stackIn_72_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_68_0), ((StringBuilder) (Object) stackIn_71_1).append(stackIn_72_2).append(')').toString());
         }
     }
 
@@ -306,7 +306,7 @@ final class sa {
             }
             if (param4) {
               var9.setColor(java.awt.Color.black);
-              var9.fillRect(0, 0, ja.field_j, wc.field_p);
+              var9.fillRect(0, 0, ja.field_j, WeightedCacheEntry.field_p);
             }
             if (param3 == null) {
               param3 = new java.awt.Color(140, 17, 17);
@@ -328,12 +328,12 @@ final class sa {
               }
               var10.setColor(java.awt.Color.white);
               var10.drawString(param1, (304 - param1.length() * 6) / 2, 22);
-              var9.drawImage(ag.field_a, -152 + ja.field_j / 2, -18 + wc.field_p / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(ag.field_a, -152 + ja.field_j / 2, -18 + WeightedCacheEntry.field_p / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
               var7 = -152 + ja.field_j / 2;
-              var8 = wc.field_p / 2 - 18;
+              var8 = WeightedCacheEntry.field_p / 2 - 18;
               var9.setColor(param3);
               var9.drawRect(var7, var8, 303, 33);
               var9.fillRect(var7 + 2, var8 + 2, 3 * param2, 30);
@@ -349,7 +349,7 @@ final class sa {
             }
             var9.setFont(GzipDecompressor.field_e);
             var9.setColor(java.awt.Color.white);
-            var9.drawString(BattleState.field_o, ja.field_j / 2 - 6 * BattleState.field_o.length() / 2, -26 + wc.field_p / 2);
+            var9.drawString(BattleState.field_o, ja.field_j / 2 - 6 * BattleState.field_o.length() / 2, -26 + WeightedCacheEntry.field_p / 2);
             return;
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -373,7 +373,7 @@ final class sa {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param4).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param4).append(')').toString());
         }
     }
 

@@ -592,7 +592,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 119, "aimtq");
                 if (var2 != null) {
-                  qk.field_k = ll.a(0, var2);
+                  WeightedObjectCache.field_k = ll.a(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 90, "aimaccur");
                 if (null != var2) {
@@ -1518,7 +1518,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 116, "Turret");
                 if (var2 != null) {
-                  qk.field_g = ll.a(0, var2);
+                  WeightedObjectCache.field_g = ll.a(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 90, "Zombie");
                 if (null != var2) {
@@ -2903,7 +2903,7 @@ final class bl {
                   } else {
                     stackIn_2492_2 = "{...}";
                   }
-                  throw qk.wrapException((Throwable) ((Object) stackIn_2491_0), ((StringBuilder) (Object) stackIn_2491_1).append(stackIn_2492_2).append(')').toString());
+                  throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_2491_0), ((StringBuilder) (Object) stackIn_2491_1).append(stackIn_2492_2).append(')').toString());
                 }
                 if (var3 != 0) {
                   stackIn_2500_0 = (!GameApplet.field_j);
@@ -2926,7 +2926,7 @@ final class bl {
             field_a = (Archive) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "bl.B(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "bl.B(" + param0 + ')');
         }
     }
 

@@ -54,7 +54,7 @@ class IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2_ref), "uf.JB(" + param0 + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2_ref), "uf.JB(" + param0 + ',' + param1 + ')');
         }
     }
 

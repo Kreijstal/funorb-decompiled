@@ -204,7 +204,7 @@ final class BattleProjectile {
         }
     }
 
-    private final BattleProjectile a(int param0, int param1, int param2, byte param3) {
+    private final BattleProjectile damageSceneryAndFloorTile(int param0, int param1, int param2, byte param3) {
         int var5;
         MapTile var6;
         int var7;
@@ -269,7 +269,7 @@ final class BattleProjectile {
         return this;
     }
 
-    private final void a(byte param0, boolean param1) {
+    private final void resolveProjectileImpact(byte param0, boolean param1) {
         int var7 = 0;
         BattleProjectile discarded$1 = null;
         BattleProjectile discarded$2 = null;
@@ -352,12 +352,12 @@ final class BattleProjectile {
                   }
                   stackIn_45_0.field_p = stackIn_46_1;
                 }
-                discarded$1 = this.a(var11, false, -29593);
-                discarded$2 = this.a(this.field_u.getTileAtLayer(param0 + 126, var7, this.field_x, var6Lifetime1 + 1), false, -29593);
-                discarded$3 = this.a((byte) 94, false, this.field_u.getTileAtLayer(param0 + 89, var7, this.field_x, var6Lifetime1));
-                discarded$4 = this.a((byte) 94, false, this.field_u.getTileAtLayer(126, 1 + var7, this.field_x, var6Lifetime1));
-                discarded$5 = this.a(var7, var6Lifetime1, this.field_x, (byte) -20);
-                discarded$6 = this.a(var7, var6Lifetime1, 1 + this.field_x, (byte) -124);
+                discarded$1 = this.damageXEdgeScenery(var11, false, -29593);
+                discarded$2 = this.damageXEdgeScenery(this.field_u.getTileAtLayer(param0 + 126, var7, this.field_x, var6Lifetime1 + 1), false, -29593);
+                discarded$3 = this.damageYEdgeScenery((byte) 94, false, this.field_u.getTileAtLayer(param0 + 89, var7, this.field_x, var6Lifetime1));
+                discarded$4 = this.damageYEdgeScenery((byte) 94, false, this.field_u.getTileAtLayer(126, 1 + var7, this.field_x, var6Lifetime1));
+                discarded$5 = this.damageSceneryAndFloorTile(var7, var6Lifetime1, this.field_x, (byte) -20);
+                discarded$6 = this.damageSceneryAndFloorTile(var7, var6Lifetime1, 1 + this.field_x, (byte) -124);
                 if (var11 != null &&
                   var11.unit != null &&
                   0 < var11.unit.field_P) {
@@ -390,7 +390,7 @@ final class BattleProjectile {
         }
         if (param0 != -6) {
           var13 = (MapTile) null;
-          discarded$0 = this.a((MapTile) null, false, 122);
+          discarded$0 = this.damageXEdgeScenery((MapTile) null, false, 122);
         }
     }
 
@@ -473,7 +473,7 @@ final class BattleProjectile {
             if (this.field_a < 0 &&
               var9 != null &&
               var9.field_v != -1) {
-              this.a(param0 ^ -120);
+              this.resolveDirectProjectileImpact(param0 ^ -120);
               return null;
             }
           }
@@ -501,8 +501,8 @@ final class BattleProjectile {
             if (var4.field_v != -1 &&
               var4.field_b != -1) {
               if (var3 == 0) {
-                this.a(37);
-                return this.a(this.field_m, this.field_c, this.field_x, (byte) -122);
+                this.resolveDirectProjectileImpact(37);
+                return this.damageSceneryAndFloorTile(this.field_m, this.field_c, this.field_x, (byte) -122);
               }
               this.field_k = -this.field_k / 2.0;
               this.field_t = (double)(-(var4.field_r * 100) + var4.field_l);
@@ -518,8 +518,8 @@ final class BattleProjectile {
               if (var4.field_C.field_v != -1 &&
                 -1 != var4.field_C.field_b) {
                 if (var3 == 0) {
-                  this.a(param0 + 9);
-                  return this.a(this.field_m, this.field_c, this.field_x + 1, (byte) -125);
+                  this.resolveDirectProjectileImpact(param0 + 9);
+                  return this.damageSceneryAndFloorTile(this.field_m, this.field_c, this.field_x + 1, (byte) -125);
                 }
                 this.field_t = 100.0;
                 this.field_k = -this.field_k / 2.0;
@@ -536,21 +536,21 @@ final class BattleProjectile {
           }
           if (var4.field_v == 1 &&
             (double)(var4.field_l + 50) > this.field_t) {
-            var5 = this.a(this.field_m, 3394, this.field_c, this.field_x);
+            var5 = this.resolveSceneryCollision(this.field_m, 3394, this.field_c, this.field_x);
             if (var5 == null) {
               return null;
             }
           }
           if (var4.field_v == 2 &&
             (double)(var4.field_l + 50) > this.field_t) {
-            var5Lifetime1 = this.a(this.field_m, 3394, this.field_c, this.field_x);
+            var5Lifetime1 = this.resolveSceneryCollision(this.field_m, 3394, this.field_c, this.field_x);
             if (var5Lifetime1 == null) {
               return null;
             }
           }
           if (var4.field_v == 3 &&
             this.field_t <= (double)(100 + var4.field_l)) {
-            var5Lifetime2 = this.a(this.field_m, 3394, this.field_c, this.field_x);
+            var5Lifetime2 = this.resolveSceneryCollision(this.field_m, 3394, this.field_c, this.field_x);
             if (var5Lifetime2 == null) {
               return null;
             }
@@ -559,12 +559,12 @@ final class BattleProjectile {
           if (-50.0 > this.field_y) {
             if ((1 & var4.field_e) == 1) {
               this.field_y = -50.0;
-              return this.a(var4, true, -29593);
+              return this.damageXEdgeScenery(var4, true, -29593);
             }
             if ((16 & var4.field_e) == 16 &&
               50.0 > this.field_t) {
               this.field_y = -50.0;
-              return this.a(var4, true, -29593);
+              return this.damageXEdgeScenery(var4, true, -29593);
             }
             this.field_c = this.field_c - 1;
             this.field_y = this.field_y + 100.0;
@@ -572,12 +572,12 @@ final class BattleProjectile {
           if (50.0 < this.field_y) {
             if ((4 & var4.field_e) == 4) {
               this.field_y = 50.0;
-              return this.a(this.field_u.getTileAtLayer(-61, this.field_m, this.field_x, 1 + this.field_c), true, -29593);
+              return this.damageXEdgeScenery(this.field_u.getTileAtLayer(-61, this.field_m, this.field_x, 1 + this.field_c), true, -29593);
             }
             if (64 == (64 & var4.field_e) &&
               50.0 > this.field_t) {
               this.field_y = 50.0;
-              return this.a(this.field_u.getTileAtLayer(-62, this.field_m, this.field_x, 1 + this.field_c), true, -29593);
+              return this.damageXEdgeScenery(this.field_u.getTileAtLayer(-62, this.field_m, this.field_x, 1 + this.field_c), true, -29593);
             }
             this.field_y = this.field_y - 100.0;
             this.field_c = this.field_c + 1;
@@ -608,12 +608,12 @@ final class BattleProjectile {
             if (this.field_t <= 100.0) {
               if ((8 & var4.field_e) == 8) {
                 this.field_p = 50.0;
-                return this.a((byte) 94, true, this.field_u.getTileAtLayer(param0 ^ -70, 1 + this.field_m, this.field_x, this.field_c));
+                return this.damageYEdgeScenery((byte) 94, true, this.field_u.getTileAtLayer(param0 ^ -70, 1 + this.field_m, this.field_x, this.field_c));
               }
               if ((128 & var4.field_e) == 128 &&
                 this.field_t < 50.0) {
                 this.field_p = 50.0;
-                return this.a((byte) 94, true, this.field_u.getTileAtLayer(-26, this.field_m + 1, this.field_x, this.field_c));
+                return this.damageYEdgeScenery((byte) 94, true, this.field_u.getTileAtLayer(-26, this.field_m + 1, this.field_x, this.field_c));
               }
             }
             this.field_m = this.field_m + 1;
@@ -623,12 +623,12 @@ final class BattleProjectile {
             if (100.0 >= this.field_t) {
               if ((2 & var4.field_e) == 2) {
                 this.field_p = -50.0;
-                return this.a((byte) 94, true, var4);
+                return this.damageYEdgeScenery((byte) 94, true, var4);
               }
               if (32 == (32 & var4.field_e) &&
                 this.field_t < 50.0) {
                 this.field_p = -50.0;
-                return this.a((byte) 94, true, var4);
+                return this.damageYEdgeScenery((byte) 94, true, var4);
               }
             }
             this.field_p = this.field_p + 100.0;
@@ -684,7 +684,7 @@ final class BattleProjectile {
           break;
         }
         if (var4.unit.field_P <= 0) {
-          this.a((byte) -6, false);
+          this.resolveProjectileImpact((byte) -6, false);
           return this;
         }
         if (null != this.field_e) {
@@ -722,7 +722,7 @@ final class BattleProjectile {
             mh.a((byte) 126, 3, 252);
           }
         }
-        this.a((byte) -6, false);
+        this.resolveProjectileImpact((byte) -6, false);
         return this;
     }
 
@@ -769,7 +769,7 @@ final class BattleProjectile {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -788,7 +788,7 @@ final class BattleProjectile {
         }
     }
 
-    private final BattleProjectile a(int param0, int param1, int param2, int param3) {
+    private final BattleProjectile resolveSceneryCollision(int param0, int param1, int param2, int param3) {
         int var6;
         MapTile var7;
         MapTile var8;
@@ -806,7 +806,7 @@ final class BattleProjectile {
         if ((3 != var8.field_v ||
           var8.field_j == 1) &&
           this.field_s == 6) {
-          this.a(param1 ^ -3416);
+          this.resolveDirectProjectileImpact(param1 ^ -3416);
           return this;
         }
         if (var8.field_j == -1) {
@@ -836,7 +836,7 @@ final class BattleProjectile {
             }
           }
         }
-        this.a(-127);
+        this.resolveDirectProjectileImpact(-127);
         return this;
     }
 
@@ -1019,11 +1019,11 @@ final class BattleProjectile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1), "gi.I(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1), "gi.I(" + param0 + ')');
         }
     }
 
-    private final BattleProjectile a(MapTile param0, boolean param1, int param2) {
+    private final BattleProjectile damageXEdgeScenery(MapTile param0, boolean param1, int param2) {
         BattleProjectile stackIn_2_0 = null;
         RuntimeException stackIn_43_0 = null;
         StringBuilder stackIn_43_1 = null;
@@ -1050,26 +1050,26 @@ final class BattleProjectile {
             if ((decompiledFrameRemainder0) && ((28 != param0.field_g ||
               13 != param0.map.state.client.field_Bb) && 0 <= param0.field_g)) {
               if (NetworkArchiveRequest.field_E[param0.field_g] == 1) {
-                param0.a(1, true, 111);
+                param0.toggleSharedTileEdgeFlag(1, true, 111);
               }
               if (NetworkArchiveRequest.field_E[param0.field_g] == 2) {
-                param0.a(1, false, param2 ^ -29687);
+                param0.toggleSharedTileEdgeFlag(1, false, param2 ^ -29687);
               }
               if (3 == NetworkArchiveRequest.field_E[param0.field_g]) {
-                param0.a(1, true, 96);
+                param0.toggleSharedTileEdgeFlag(1, true, 96);
                 param0.field_i = 0;
                 this.field_u.getTileAtLayer(122, param0.field_n, param0.field_r, -1 + param0.field_A).field_i = 0;
               }
               param0.field_g = AgeValidator.field_s[param0.field_g];
               if (param0.field_g >= 0) {
                 if (1 == NetworkArchiveRequest.field_E[param0.field_g]) {
-                  param0.a(1, true, -82);
+                  param0.toggleSharedTileEdgeFlag(1, true, -82);
                 }
                 if (2 == NetworkArchiveRequest.field_E[param0.field_g]) {
-                  param0.a(1, false, param2 + 29671);
+                  param0.toggleSharedTileEdgeFlag(1, false, param2 + 29671);
                 }
                 if (NetworkArchiveRequest.field_E[param0.field_g] == 3) {
-                  param0.a(1, true, param2 + 29485);
+                  param0.toggleSharedTileEdgeFlag(1, true, param2 + 29485);
                   param0.field_i = 1;
                   this.field_u.getTileAtLayer(-88, param0.field_n, param0.field_r, -1 + param0.field_A).field_i = 1;
                 }
@@ -1077,7 +1077,7 @@ final class BattleProjectile {
             }
           }
           if (param1) {
-            this.a(110);
+            this.resolveDirectProjectileImpact(110);
           }
           return this;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1090,11 +1090,11 @@ final class BattleProjectile {
           } else {
             stackIn_44_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
-    private final BattleProjectile a(byte param0, boolean param1, MapTile param2) {
+    private final BattleProjectile damageYEdgeScenery(byte param0, boolean param1, MapTile param2) {
         RuntimeException stackIn_43_0 = null;
         StringBuilder stackIn_43_1 = null;
         String stackIn_44_2 = null;
@@ -1119,26 +1119,26 @@ final class BattleProjectile {
             if ((decompiledFrameRemainder0) && ((28 != param2.field_k ||
               param2.map.state.client.field_Bb != 13) && param2.field_k >= 0)) {
               if (1 == NetworkArchiveRequest.field_E[param2.field_k]) {
-                param2.a(2, true, -95);
+                param2.toggleSharedTileEdgeFlag(2, true, -95);
               }
               if (NetworkArchiveRequest.field_E[param2.field_k] == 2) {
-                param2.a(2, false, 87);
+                param2.toggleSharedTileEdgeFlag(2, false, 87);
               }
               if (3 == NetworkArchiveRequest.field_E[param2.field_k]) {
-                param2.a(2, true, -75);
+                param2.toggleSharedTileEdgeFlag(2, true, -75);
                 param2.field_i = 0;
                 this.field_u.getTileAtLayer(82, -1 + param2.field_n, param2.field_r, param2.field_A).field_i = 0;
               }
               param2.field_k = AgeValidator.field_s[param2.field_k];
               if (param2.field_k >= 0) {
                 if (1 == NetworkArchiveRequest.field_E[param2.field_k]) {
-                  param2.a(2, true, param0 ^ 54);
+                  param2.toggleSharedTileEdgeFlag(2, true, param0 ^ 54);
                 }
                 if (2 == NetworkArchiveRequest.field_E[param2.field_k]) {
-                  param2.a(2, false, 93);
+                  param2.toggleSharedTileEdgeFlag(2, false, 93);
                 }
                 if (NetworkArchiveRequest.field_E[param2.field_k] == 3) {
-                  param2.a(2, true, -108);
+                  param2.toggleSharedTileEdgeFlag(2, true, -108);
                   param2.field_i = 1;
                   this.field_u.getTileAtLayer(-91, param2.field_n - 1, param2.field_r, param2.field_A).field_i = 1;
                 }
@@ -1146,7 +1146,7 @@ final class BattleProjectile {
             }
           }
           if (param1) {
-            this.a(-122);
+            this.resolveDirectProjectileImpact(-122);
           }
           return this;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1159,16 +1159,16 @@ final class BattleProjectile {
           } else {
             stackIn_44_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(')').toString());
         }
     }
 
-    private final void a(int param0) {
+    private final void resolveDirectProjectileImpact(int param0) {
         int var2 = -112 % ((param0 + 82) / 40);
-        this.a((byte) -6, true);
+        this.resolveProjectileImpact((byte) -6, true);
     }
 
-    final static void a(Archive param0, Archive param1, Archive param2, int param3) {
+    final static void loadCommonInterfaceAssets(Archive param0, Archive param1, Archive param2, int param3) {
         Sprite var18 = null;
         IndexedSprite[] var5 = null;
         IndexedSprite[][] var6 = null;
@@ -1193,8 +1193,8 @@ final class BattleProjectile {
           i.field_c = ig.a(param0, 0, "button", "commonui");
           AccountRequestState.field_c = IterableNodeHashTable.a("validation", (byte) -90, "commonui", param0);
           ra.field_l = (BitmapFont) ((Object) ec.a("commonui", 8192, param1, param0, "arezzo12"));
-          qk.field_e = (BitmapFont) ((Object) ec.a("commonui", 8192, param1, param0, "arezzo14"));
-          be.field_x = (BitmapFont) ((Object) ec.a("commonui", param3 + 10232, param1, param0, "arezzo14bold"));
+          WeightedObjectCache.field_e = (BitmapFont) ((Object) ec.a("commonui", 8192, param1, param0, "arezzo14"));
+          StrongCacheEntry.field_x = (BitmapFont) ((Object) ec.a("commonui", param3 + 10232, param1, param0, "arezzo14bold"));
           var18 = new Sprite(param2.getFileByName("button.gif", "", -21653), (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_G));
           qb.a("dropdown", (byte) -36, "commonui", param0);
           var5 = lf.a(true, "commonui", "screen_options", param0);
@@ -1241,7 +1241,7 @@ final class BattleProjectile {
           MessageKeys.a(false);
           i.field_c = new Sprite[]{var16, var12, var11};
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "gi.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "gi.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -1254,7 +1254,7 @@ final class BattleProjectile {
           this.field_u = this.field_g.map;
           this.field_d = 0;
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "gi.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "gi.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

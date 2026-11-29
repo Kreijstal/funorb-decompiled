@@ -181,7 +181,7 @@ final class SquadMemberProfile {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -234,7 +234,7 @@ final class SquadMemberProfile {
         if (param0 < 19) {
           return;
         }
-        MissionResult.a(a.field_b, (byte) -91);
+        MissionResult.detachCanvasInputListeners(a.field_b, (byte) -91);
         a.field_b.a(DirectByteStorage.field_l, 4);
         a.field_b = null;
         if (ab.field_b != null) {
@@ -333,7 +333,7 @@ final class SquadMemberProfile {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param3).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -345,7 +345,7 @@ final class SquadMemberProfile {
           }
           AccountNameAvailabilityValidator.a(param1, param2, -74);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "ga.H(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ga.H(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

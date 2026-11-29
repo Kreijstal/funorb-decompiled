@@ -23,7 +23,7 @@ final class MessageKeys {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "ij.E(" + param0 + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "ij.E(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -174,7 +174,7 @@ final class MessageKeys {
           } else {
             stackIn_70_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_65_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_65_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(')').toString());
         }
     }
 
@@ -205,7 +205,7 @@ final class MessageKeys {
                 fh.field_d = param1;
                 var2 = IntHashTable.a("loginm3", false);
                 if (var2 != null) {
-                  qk.field_f = ll.a(0, var2);
+                  WeightedObjectCache.field_f = ll.a(0, var2);
                 }
                 var2 = IntHashTable.a("loginm2", false);
                 if (var2 != null) {
@@ -1702,7 +1702,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("create_password_confirm_tooltip", false);
                 if (null != var2) {
-                  be.field_y = ll.a(0, var2);
+                  StrongCacheEntry.field_y = ll.a(0, var2);
                 }
                 var2 = IntHashTable.a("create_email_tooltip", false);
                 if (null != var2) {
@@ -1926,7 +1926,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("waitingfor_graphics", false);
                 if (var2 != null) {
-                  be.field_w = ll.a(0, var2);
+                  StrongCacheEntry.field_w = ll.a(0, var2);
                 }
                 var2 = IntHashTable.a("waitingfor_models", false);
                 if (null != var2) {
@@ -3207,7 +3207,7 @@ final class MessageKeys {
                   } else {
                     stackIn_2605_2 = "{...}";
                   }
-                  throw qk.wrapException((Throwable) ((Object) stackIn_2604_0), ((StringBuilder) (Object) stackIn_2604_1).append(stackIn_2605_2).append(')').toString());
+                  throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_2604_0), ((StringBuilder) (Object) stackIn_2604_1).append(stackIn_2605_2).append(')').toString());
                 }
                 if (GameApplet.field_j) {
                   var3++;
@@ -3243,7 +3243,7 @@ final class MessageKeys {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var4), "ij.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var4), "ij.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -3252,7 +3252,7 @@ final class MessageKeys {
         aa var1 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var1 = (aa) (vl.field_i.removeFirst((byte) -79));
+          var1 = (aa) (SquadEquipmentScreen.field_i.removeFirst((byte) -79));
           if (var1 == null) {
             throw new IllegalStateException();
           }
@@ -3267,7 +3267,7 @@ final class MessageKeys {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "ij.F(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ij.F(" + param0 + ')');
         }
     }
 
@@ -3286,7 +3286,7 @@ final class MessageKeys {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1), "ij.B(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1), "ij.B(" + param0 + ')');
         }
     }
 

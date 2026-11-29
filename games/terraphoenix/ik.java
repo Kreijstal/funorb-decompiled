@@ -33,7 +33,7 @@ final class ik {
           ValidatedTextField.field_Y.field_v = AchievementNotification.field_l.field_t;
           MessageKeys.a(false);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "ik.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ik.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

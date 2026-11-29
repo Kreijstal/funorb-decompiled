@@ -26,7 +26,7 @@ final class bb {
             return stackIn_2_0;
           }
           if (param1) {
-            stackIn_7_0 = qk.field_a.stringWidth(param2);
+            stackIn_7_0 = WeightedObjectCache.field_a.stringWidth(param2);
             return stackIn_7_0;
           }
           stackIn_5_0 = SoundCache.field_h.stringWidth(param2);
@@ -41,7 +41,7 @@ final class bb {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -84,7 +84,7 @@ final class bb {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var3), "bb.E(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var3), "bb.E(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -109,7 +109,7 @@ final class bb {
           FrameTimer.a(true);
           kf.field_f = 0 - IntrusiveNode.field_e;
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "bb.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "bb.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -166,7 +166,7 @@ final class bb {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) (stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) (stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -195,7 +195,7 @@ final class bb {
             return stackIn_2_0;
           }
           if (param1) {
-            stackIn_7_0 = qk.field_a.stringWidth(param2);
+            stackIn_7_0 = WeightedObjectCache.field_a.stringWidth(param2);
             return stackIn_7_0;
           }
           stackIn_5_0 = SoundCache.field_h.stringWidth(param2);
@@ -210,7 +210,7 @@ final class bb {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 }

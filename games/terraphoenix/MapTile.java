@@ -61,7 +61,7 @@ final class MapTile {
         int var10;
         var10 = Terraphoenix.field_V;
         if (param1 != -14) {
-          this.a(56, true, -97);
+          this.toggleSharedTileEdgeFlag(56, true, -97);
         }
         if (this.field_v == -1) {
           return 10000;
@@ -290,7 +290,7 @@ final class MapTile {
         return var7;
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void toggleSharedTileEdgeFlag(int param0, boolean param1, int param2) {
         Object var4;
         int var5;
         int var6;
@@ -365,7 +365,7 @@ final class MapTile {
           String var4Lifetime1;
           String var4Lifetime2;
           if (param1 != -6242) {
-            MapTile.b(-103);
+            MapTile.clearTileStaticReferences(-103);
           }
           try {
             var2 = param0.getDocumentBase().getFile();
@@ -410,7 +410,7 @@ final class MapTile {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearTileStaticReferences(int param0) {
         if (param0 != -32) {
           java.applet.Applet var2 = (java.applet.Applet) null;
           MapTile.reloadAppletPage((java.applet.Applet) null, -53);
@@ -509,7 +509,7 @@ final class MapTile {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -542,7 +542,7 @@ final class MapTile {
         return 1000;
     }
 
-    final int a(int param0, int param1, BattleProjectile[] param2, int param3, byte param4, boolean param5) {
+    final int drawIsometricTileStack(int param0, int param1, BattleProjectile[] param2, int param3, byte param4, boolean param5) {
         int stackIn_3_0 = 0;
         int stackIn_44_0 = 0;
         int stackIn_51_0 = 0;
@@ -665,7 +665,7 @@ final class MapTile {
             var8 = -(this.field_l * 48 / 100) + param3;
             if (WhirlpoolHasher.field_l < this.field_r) {
               if (null != this.field_C) {
-                param1 = this.field_C.a(param0, param1, param2, param3, (byte) 125, param5);
+                param1 = this.field_C.drawIsometricTileStack(param0, param1, param2, param3, (byte) 125, param5);
                 param5 = false;
               }
               stackIn_44_0 = param1;
@@ -674,7 +674,7 @@ final class MapTile {
             if (!PacketBuffer.field_j &&
               WhirlpoolHasher.field_l != this.field_r) {
               if (this.field_C != null) {
-                param1 = this.field_C.a(param0, param1, param2, param3, (byte) 125, param5);
+                param1 = this.field_C.drawIsometricTileStack(param0, param1, param2, param3, (byte) 125, param5);
                 param5 = false;
               }
               stackIn_51_0 = param1;
@@ -733,7 +733,7 @@ final class MapTile {
                   }
                   if (this.map.state != null &&
                     this.field_b >= 0) {
-                    this.map.state.a(param0 - 32, -16 + var8, this.field_r, aj.field_a[this.field_b], false, param4 + 28019);
+                    this.map.state.writeTileSpriteDepthMask(param0 - 32, -16 + var8, this.field_r, aj.field_a[this.field_b], false, param4 + 28019);
                   }
                 }
                 if (null != this.map.getTileAtLayer(115, this.field_n, this.field_r, -1 + this.field_A) &&
@@ -796,7 +796,7 @@ final class MapTile {
                   }
                   if (this.map.state != null &&
                     0 <= this.field_b) {
-                    this.map.state.a(-32 + param0, -16 + var8, this.field_r, aj.field_a[this.field_b], false, param4 + 28019);
+                    this.map.state.writeTileSpriteDepthMask(-32 + param0, -16 + var8, this.field_r, aj.field_a[this.field_b], false, param4 + 28019);
                   }
                 } else {
                   if (var9 != null) {
@@ -824,11 +824,11 @@ final class MapTile {
                         var12Lifetime2 = 0;
                         this.field_g = this.field_g + 3;
                         if ((this.field_e & 16) == 16) {
-                          this.a(1, false, 86);
+                          this.toggleSharedTileEdgeFlag(1, false, 86);
                         }
                         if ((1 & this.field_e) == 1) {
-                          this.a(1, true, 107);
-                          this.a(1, false, -92);
+                          this.toggleSharedTileEdgeFlag(1, true, 107);
+                          this.toggleSharedTileEdgeFlag(1, false, -92);
                         }
                       }
                       dm.field_a[var12Lifetime2 + this.field_g].drawWithOpacity(param0 - 32, var8 - 64, 128);
@@ -851,11 +851,11 @@ final class MapTile {
                         var12Lifetime2Lifetime1 = 0;
                         this.field_k = this.field_k + 3;
                         if ((32 & this.field_e) == 32) {
-                          this.a(2, false, -63);
+                          this.toggleSharedTileEdgeFlag(2, false, -63);
                         }
                         if (2 == (2 & this.field_e)) {
-                          this.a(2, true, 112);
-                          this.a(2, false, 90);
+                          this.toggleSharedTileEdgeFlag(2, true, 112);
+                          this.toggleSharedTileEdgeFlag(2, false, 90);
                         }
                       }
                       bk.field_a[this.field_k + var12Lifetime2Lifetime1].drawWithOpacity(param0 - 32, var8 - 64, 128);
@@ -883,7 +883,7 @@ final class MapTile {
               }
             }
             if (null != this.field_C) {
-              this.field_C.a(param0, param1, param2, param3, (byte) 125, param5);
+              this.field_C.drawIsometricTileStack(param0, param1, param2, param3, (byte) 125, param5);
             }
             if (var9 != null) {
               u.field_a.bindAsRenderTarget();
@@ -924,7 +924,7 @@ final class MapTile {
             if (this.unit != null) {
             }
             if (this.field_C != null) {
-              param1 = this.field_C.a(param0, param1, param2, param3, (byte) 125, param5);
+              param1 = this.field_C.drawIsometricTileStack(param0, param1, param2, param3, (byte) 125, param5);
             }
             stackIn_215_0 = param1;
             return stackIn_215_0;
@@ -934,7 +934,7 @@ final class MapTile {
             if (null == this.unit) {
             }
             if (null != this.field_C) {
-              param1 = this.field_C.a(param0, param1, param2, param3, (byte) 125, param5);
+              param1 = this.field_C.drawIsometricTileStack(param0, param1, param2, param3, (byte) 125, param5);
             }
             stackIn_223_0 = param1;
             return stackIn_223_0;
@@ -978,7 +978,7 @@ final class MapTile {
                       k.field_f.setAsRasterTarget(0);
                     }
                     if (this.map.state != null) {
-                      this.map.state.a(-32 + param0, var8Lifetime1 - 16, this.field_r, aj.field_a[this.field_b], false, param4 + 28019);
+                      this.map.state.writeTileSpriteDepthMask(-32 + param0, var8Lifetime1 - 16, this.field_r, aj.field_a[this.field_b], false, param4 + 28019);
                     }
                   }
                   if (this.field_g >= 0) {
@@ -996,11 +996,11 @@ final class MapTile {
                         var11_intLifetime1 = 0;
                         this.field_g = this.field_g + 3;
                         if ((this.field_e & 16) == 16) {
-                          this.a(1, false, param4 - 45);
+                          this.toggleSharedTileEdgeFlag(1, false, param4 - 45);
                         }
                         if ((1 & this.field_e) == 1) {
-                          this.a(1, true, 92);
-                          this.a(1, false, param4 ^ -22);
+                          this.toggleSharedTileEdgeFlag(1, true, 92);
+                          this.toggleSharedTileEdgeFlag(1, false, param4 ^ -22);
                         }
                       }
                       if (var9Lifetime1 == null) {
@@ -1011,7 +1011,7 @@ final class MapTile {
                         k.field_f.setAsRasterTarget(0);
                       }
                       if (this.map.state != null) {
-                        this.map.state.a(param0 - 32, var8Lifetime1 - 64, this.field_r, dm.field_a[var11_intLifetime1 + this.field_g], true, 28144);
+                        this.map.state.writeTileSpriteDepthMask(param0 - 32, var8Lifetime1 - 64, this.field_r, dm.field_a[var11_intLifetime1 + this.field_g], true, 28144);
                       }
                     } else {
                       if (var9Lifetime1 != null) {
@@ -1022,7 +1022,7 @@ final class MapTile {
                         this.drawBrightnessLimitedSprite(param0 - 32, -64 + var8Lifetime1, dm.field_a[this.field_g], param4 ^ 17354, 64);
                       }
                       if (this.map.state != null) {
-                        this.map.state.a(-32 + param0, -64 + var8Lifetime1, this.field_r, dm.field_a[this.field_g], true, 28144);
+                        this.map.state.writeTileSpriteDepthMask(-32 + param0, -64 + var8Lifetime1, this.field_r, dm.field_a[this.field_g], true, 28144);
                       }
                     }
                   }
@@ -1036,7 +1036,7 @@ final class MapTile {
                         bk.field_a[this.field_k].drawTransparentWithIntensity(-32 + param0, -64 + var8Lifetime1, 128);
                       }
                       if (this.map.state != null) {
-                        this.map.state.a(-32 + param0, var8Lifetime1 - 64, this.field_r, bk.field_a[this.field_k], true, 28144);
+                        this.map.state.writeTileSpriteDepthMask(-32 + param0, var8Lifetime1 - 64, this.field_r, bk.field_a[this.field_k], true, 28144);
                       }
                     } else {
                       var11_intLifetime1 = 0;
@@ -1052,11 +1052,11 @@ final class MapTile {
                         var11_intLifetime1 = 0;
                         this.field_k = this.field_k + 3;
                         if ((32 & this.field_e) == 32) {
-                          this.a(2, false, -94);
+                          this.toggleSharedTileEdgeFlag(2, false, -94);
                         }
                         if ((2 & this.field_e) == 2) {
-                          this.a(2, true, 83);
-                          this.a(2, false, 96);
+                          this.toggleSharedTileEdgeFlag(2, true, 83);
+                          this.toggleSharedTileEdgeFlag(2, false, 96);
                         }
                       }
                       if (var9Lifetime1 == null) {
@@ -1067,7 +1067,7 @@ final class MapTile {
                         k.field_f.setAsRasterTarget(0);
                       }
                       if (this.map.state != null) {
-                        this.map.state.a(param0 - 32, var8Lifetime1 - 64, this.field_r, bk.field_a[var11_intLifetime1 + this.field_k], true, 28144);
+                        this.map.state.writeTileSpriteDepthMask(param0 - 32, var8Lifetime1 - 64, this.field_r, bk.field_a[var11_intLifetime1 + this.field_k], true, 28144);
                       }
                     }
                   }
@@ -1075,7 +1075,7 @@ final class MapTile {
                   if (0 <= this.field_b) {
                     this.drawBrightnessLimitedSprite(param0 - 32, -16 + var8Lifetime1, aj.field_a[this.field_b], 17335, 0);
                     if (null != this.map.state) {
-                      this.map.state.a(param0 - 32, var8Lifetime1 - 16, this.field_r, aj.field_a[this.field_b], false, param4 + 28019);
+                      this.map.state.writeTileSpriteDepthMask(param0 - 32, var8Lifetime1 - 16, this.field_r, aj.field_a[this.field_b], false, param4 + 28019);
                     }
                   }
                   if ((this.field_i & 1) > 0 &&
@@ -1088,7 +1088,7 @@ final class MapTile {
                   if (this.field_g >= 0) {
                     this.drawBrightnessLimitedSprite(param0 - 32, -64 + var8Lifetime1, dm.field_a[this.field_g], 17335, var11_intLifetime1);
                     if (this.map.state != null) {
-                      this.map.state.a(-32 + param0, -64 + var8Lifetime1, this.field_r, dm.field_a[this.field_g], true, param4 + 28019);
+                      this.map.state.writeTileSpriteDepthMask(-32 + param0, -64 + var8Lifetime1, this.field_r, dm.field_a[this.field_g], true, param4 + 28019);
                     }
                   }
                   if ((2 & this.field_i) > 0 &&
@@ -1101,7 +1101,7 @@ final class MapTile {
                   if (0 <= this.field_k) {
                     this.drawBrightnessLimitedSprite(param0 - 32, -64 + var8Lifetime1, bk.field_a[this.field_k], 17335, var11_intLifetime1);
                     if (this.map.state != null) {
-                      this.map.state.a(-32 + param0, -64 + var8Lifetime1, this.field_r, bk.field_a[this.field_k], true, 28144);
+                      this.map.state.writeTileSpriteDepthMask(-32 + param0, -64 + var8Lifetime1, this.field_r, bk.field_a[this.field_k], true, 28144);
                     }
                   }
                 }
@@ -1146,7 +1146,7 @@ final class MapTile {
                   }
                 }
                 if (null != this.map.state) {
-                  this.map.state.a(param0 - 32, var8Lifetime1 - 16, this.field_r, aj.field_a[this.field_b], false, param4 + 28019);
+                  this.map.state.writeTileSpriteDepthMask(param0 - 32, var8Lifetime1 - 16, this.field_r, aj.field_a[this.field_b], false, param4 + 28019);
                 }
               }
               if (IntrusiveNode.field_c == this.field_A &&
@@ -1172,7 +1172,7 @@ final class MapTile {
                       k.field_f.setAsRasterTarget(0);
                     }
                     if (this.map.state != null) {
-                      this.map.state.a(-32 + param0, var8Lifetime1 - 64, this.field_r, dm.field_a[this.field_g], true, 28144);
+                      this.map.state.writeTileSpriteDepthMask(-32 + param0, var8Lifetime1 - 64, this.field_r, dm.field_a[this.field_g], true, 28144);
                     }
                   } else {
                     var11_intLifetime1Lifetime3 = 0;
@@ -1188,11 +1188,11 @@ final class MapTile {
                       var11_intLifetime1Lifetime3 = 0;
                       this.field_g = this.field_g + 3;
                       if ((this.field_e & 16) == 16) {
-                        this.a(1, false, -93);
+                        this.toggleSharedTileEdgeFlag(1, false, -93);
                       }
                       if ((1 & this.field_e) == 1) {
-                        this.a(1, true, param4 ^ 18);
-                        this.a(1, false, param4 - 225);
+                        this.toggleSharedTileEdgeFlag(1, true, param4 ^ 18);
+                        this.toggleSharedTileEdgeFlag(1, false, param4 - 225);
                       }
                     }
                     if (var9Lifetime1 == null) {
@@ -1203,7 +1203,7 @@ final class MapTile {
                       k.field_f.setAsRasterTarget(0);
                     }
                     if (this.map.state != null) {
-                      this.map.state.a(-32 + param0, -64 + var8Lifetime1, this.field_r, dm.field_a[var11_intLifetime1Lifetime3 + this.field_g], true, 28144);
+                      this.map.state.writeTileSpriteDepthMask(-32 + param0, -64 + var8Lifetime1, this.field_r, dm.field_a[var11_intLifetime1Lifetime3 + this.field_g], true, 28144);
                     }
                   }
                 }
@@ -1217,7 +1217,7 @@ final class MapTile {
                       bk.field_a[this.field_k].drawTransparentWithIntensity(param0 - 32, -64 + var8Lifetime1, 256);
                     }
                     if (this.map.state != null) {
-                      this.map.state.a(-32 + param0, var8Lifetime1 - 64, this.field_r, bk.field_a[this.field_k], true, 28144);
+                      this.map.state.writeTileSpriteDepthMask(-32 + param0, var8Lifetime1 - 64, this.field_r, bk.field_a[this.field_k], true, 28144);
                     }
                   } else {
                     var11_intLifetime1Lifetime3 = 0;
@@ -1233,11 +1233,11 @@ final class MapTile {
                       var11_intLifetime1Lifetime3 = 0;
                       this.field_k = this.field_k + 3;
                       if ((this.field_e & 32) == 32) {
-                        this.a(2, false, 101);
+                        this.toggleSharedTileEdgeFlag(2, false, 101);
                       }
                       if ((this.field_e & 2) == 2) {
-                        this.a(2, true, 121);
-                        this.a(2, false, -96);
+                        this.toggleSharedTileEdgeFlag(2, true, 121);
+                        this.toggleSharedTileEdgeFlag(2, false, -96);
                       }
                     }
                     if (var9Lifetime1 != null) {
@@ -1248,7 +1248,7 @@ final class MapTile {
                       bk.field_a[this.field_k + var11_intLifetime1Lifetime3].drawTransparentWithIntensity(param0 - 32, var8Lifetime1 - 64, 256);
                     }
                     if (null != this.map.state) {
-                      this.map.state.a(param0 - 32, var8Lifetime1 - 64, this.field_r, bk.field_a[var11_intLifetime1Lifetime3 + this.field_k], true, param4 ^ 28045);
+                      this.map.state.writeTileSpriteDepthMask(param0 - 32, var8Lifetime1 - 64, this.field_r, bk.field_a[var11_intLifetime1Lifetime3 + this.field_k], true, param4 ^ 28045);
                     }
                   }
                 }
@@ -1385,9 +1385,9 @@ final class MapTile {
                 var11_intLifetime2 = 3;
               }
               if (7 == this.field_j) {
-                this.map.state.a((byte) -101, var8Lifetime1 - 112, param0 - 32, se.field_c[(this.field_n * 3 + this.field_A) % se.field_c.length]);
+                this.map.state.writeTallSceneryDepthMask((byte) -101, var8Lifetime1 - 112, param0 - 32, se.field_c[(this.field_n * 3 + this.field_A) % se.field_c.length]);
               } else {
-                this.map.state.a(this.field_r, -32 + param0, (byte) -118, var11_intLifetime2, -64 + var8Lifetime1, SocketArchiveNetworkClient.field_r[this.field_j]);
+                this.map.state.writeSceneryDepthMask(this.field_r, -32 + param0, (byte) -118, var11_intLifetime2, -64 + var8Lifetime1, SocketArchiveNetworkClient.field_r[this.field_j]);
               }
             }
           }
@@ -1453,7 +1453,7 @@ final class MapTile {
             }
           }
           if (null != this.field_C) {
-            this.field_C.a(param0, param1, param2, param3, (byte) 125, param5);
+            this.field_C.drawIsometricTileStack(param0, param1, param2, param3, (byte) 125, param5);
           }
           if (var9Lifetime1 != null) {
             u.field_a.bindAsRenderTarget();
@@ -1490,11 +1490,11 @@ final class MapTile {
           } else {
             stackIn_525_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_524_0), ((StringBuilder) (Object) stackIn_524_1).append(stackIn_525_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_524_0), ((StringBuilder) (Object) stackIn_524_1).append(stackIn_525_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
-    final static void a(boolean param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
+    final static void rasterizeHalfBlendedGradientTriangle(boolean param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -1824,7 +1824,7 @@ final class MapTile {
           } else {
             stackIn_79_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_78_0), ((StringBuilder) (Object) stackIn_78_1).append(stackIn_79_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_78_0), ((StringBuilder) (Object) stackIn_78_1).append(stackIn_79_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(')').toString());
         }
     }
 
@@ -1838,13 +1838,13 @@ final class MapTile {
         this.field_e = 0;
         if (0 <= this.field_g) {
           if (1 == NetworkArchiveRequest.field_E[this.field_g]) {
-            this.a(1, true, param0 ^ 106);
+            this.toggleSharedTileEdgeFlag(1, true, param0 ^ 106);
           }
           if (NetworkArchiveRequest.field_E[this.field_g] == 2) {
-            this.a(1, false, -68);
+            this.toggleSharedTileEdgeFlag(1, false, -68);
           }
           if (3 == NetworkArchiveRequest.field_E[this.field_g]) {
-            this.a(1, true, 110);
+            this.toggleSharedTileEdgeFlag(1, true, 110);
             this.field_i = this.field_i | 1;
             dupTemp$0 = this.map.getTileAtLayer(92, this.field_n, this.field_r, -1 + this.field_A);
             dupTemp$0.field_i = dupTemp$0.field_i | 4;
@@ -1852,13 +1852,13 @@ final class MapTile {
         }
         if (0 <= this.field_k) {
           if (NetworkArchiveRequest.field_E[this.field_k] == 1) {
-            this.a(2, true, -71);
+            this.toggleSharedTileEdgeFlag(2, true, -71);
           }
           if (NetworkArchiveRequest.field_E[this.field_k] == 2) {
-            this.a(2, false, param0 ^ 89);
+            this.toggleSharedTileEdgeFlag(2, false, param0 ^ 89);
           }
           if (NetworkArchiveRequest.field_E[this.field_k] == 3) {
-            this.a(2, true, 92);
+            this.toggleSharedTileEdgeFlag(2, true, 92);
             this.field_i = this.field_i | 2;
             dupTemp$1 = this.map.getTileAtLayer(111, this.field_n - 1, this.field_r, this.field_A);
             dupTemp$1.field_i = dupTemp$1.field_i | 8;
@@ -2076,7 +2076,7 @@ final class MapTile {
             this.field_v = 0;
           }
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "dl.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "dl.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

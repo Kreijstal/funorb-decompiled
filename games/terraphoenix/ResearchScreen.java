@@ -126,7 +126,7 @@ final class ResearchScreen {
           } else {
             stackIn_70_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -191,7 +191,7 @@ final class ResearchScreen {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param4).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -704,9 +704,9 @@ final class ResearchScreen {
                     if (od.field_c[var6_int].field_b[2] > 0) {
                       if (var6_int != 8 &&
                         var6_int != 9) {
-                        AccountRequestState.field_f.drawString(qk.field_k + od.field_c[var6_int].field_b[1] + "%", -this.field_i + 512, 347, 0, -1);
+                        AccountRequestState.field_f.drawString(WeightedObjectCache.field_k + od.field_c[var6_int].field_b[1] + "%", -this.field_i + 512, 347, 0, -1);
                       } else {
-                        AccountRequestState.field_f.drawString(qk.field_k + od.field_c[var6_int].field_b[1] * 2 + "%", -this.field_i + 512, 347, 0, -1);
+                        AccountRequestState.field_f.drawString(WeightedObjectCache.field_k + od.field_c[var6_int].field_b[1] * 2 + "%", -this.field_i + 512, 347, 0, -1);
                       }
                     }
                     if (od.field_c[var6_int].field_b[2] <= 0) {
@@ -787,7 +787,7 @@ final class ResearchScreen {
           } else {
             stackIn_351_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_350_0), ((StringBuilder) (Object) stackIn_350_1).append(stackIn_351_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_350_0), ((StringBuilder) (Object) stackIn_350_1).append(stackIn_351_2).append(')').toString());
         }
     }
 
@@ -903,7 +903,7 @@ final class ResearchScreen {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
@@ -945,7 +945,7 @@ final class ResearchScreen {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param5).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param5).append(')').toString());
         }
     }
 

@@ -75,7 +75,7 @@ final class je {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -116,7 +116,7 @@ final class je {
     final static fh a(int param0) {
         if (df.field_K == null) {
           df.field_K = new fh();
-          df.field_K.a(qk.field_e, (byte) -106);
+          df.field_K.a(WeightedObjectCache.field_e, (byte) -106);
           df.field_K.field_b = ra.field_l;
           df.field_K.field_u = 2763306;
           df.field_K.field_k = 4;

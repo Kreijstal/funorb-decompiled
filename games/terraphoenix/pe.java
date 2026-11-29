@@ -26,7 +26,7 @@ final class pe {
           GzipDecompressor.field_c = new DiskCacheWorker(param7);
           i.field_a = new ArchiveSourceManager(StandardContentDialog.field_kb, GzipDecompressor.field_c);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "pe.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "pe.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ')');
         }
     }
 
@@ -47,12 +47,12 @@ final class pe {
         }
         try {
           SoundCache.field_h = param1;
-          qk.field_a = param3;
+          WeightedObjectCache.field_a = param3;
           ResearchScreen.field_c = param0;
           CachedArchiveSource.a(SoftwareRasterizer.field_k / 2, 21361, SoftwareRasterizer.field_j / 2);
           aj.a(param3.field_p + param3.field_u, param2 - 19653, param1.field_p + param1.field_u, param3.field_u, param1.field_u);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "pe.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "pe.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

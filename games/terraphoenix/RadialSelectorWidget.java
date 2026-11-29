@@ -56,7 +56,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param6).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -93,7 +93,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1), "gh.V(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1), "gh.V(" + param0 + ')');
         }
     }
 

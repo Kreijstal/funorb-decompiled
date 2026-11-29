@@ -40,7 +40,7 @@ final class mh {
           var8.appendCrc32(var4, 8600);
           var8.backpatchByteLength(-var4 + var8.position, -119);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "mh.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "mh.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -133,7 +133,7 @@ final class mh {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1), "mh.C(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1), "mh.C(" + param0 + ')');
         }
     }
 

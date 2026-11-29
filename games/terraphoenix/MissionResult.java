@@ -16,7 +16,7 @@ final class MissionResult {
     int field_g;
     int field_h;
 
-    public static void a(boolean param0) {
+    public static void clearMissionResultStaticReferences(boolean param0) {
         field_d = null;
         if (param0) {
           field_c = null;
@@ -24,12 +24,12 @@ final class MissionResult {
           return;
         }
         java.awt.Canvas var2 = (java.awt.Canvas) null;
-        MissionResult.a((java.awt.Canvas) null, (byte) 22);
+        MissionResult.detachCanvasInputListeners((java.awt.Canvas) null, (byte) 22);
         field_c = null;
         field_a = null;
     }
 
-    final static void a(int param0, int param1, byte[] param2, int param3, int[] param4) {
+    final static void groupMeshFacesByPriority(int param0, int param1, byte[] param2, int param3, int[] param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -67,7 +67,7 @@ final class MissionResult {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
         stackIn_5_0 = GrowableIntArray.field_e;
         try {
@@ -110,7 +110,7 @@ final class MissionResult {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -121,7 +121,7 @@ final class MissionResult {
           param0.addKeyListener(BattleMessage.field_g);
           param0.addFocusListener(BattleMessage.field_g);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "hk.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "hk.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -163,7 +163,7 @@ final class MissionResult {
               var5Lifetime4 = var8;
               var5Lifetime5 = var8;
               if (param0.length() != 0) {
-                var5Lifetime6 = var8 + "; Expires=" + wc.formatCookieExpiryDate(94608000000L + ll.correctedCurrentTimeMillis(1000), -1) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var8 + "; Expires=" + WeightedCacheEntry.formatCookieExpiryDate(94608000000L + ll.correctedCurrentTimeMillis(1000), -1) + "; Max-Age=" + 94608000L;
               } else {
                 var5Lifetime6 = var8 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }
@@ -190,7 +190,7 @@ final class MissionResult {
             } else {
               stackIn_16_2 = "{...}";
             }
-            throw qk.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+            throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -199,7 +199,7 @@ final class MissionResult {
         }
     }
 
-    final static void a(java.awt.Canvas param0, byte param1) {
+    final static void detachCanvasInputListeners(java.awt.Canvas param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         RuntimeException stackIn_6_0 = null;
@@ -225,7 +225,7 @@ final class MissionResult {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 

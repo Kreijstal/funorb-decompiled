@@ -45,7 +45,7 @@ final class GzipDecompressor {
             }
             this.field_d.reset();
           } catch (RuntimeException runtimeException) {
-            throw qk.wrapException((Throwable) ((Object) runtimeException), "t.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+            throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "t.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

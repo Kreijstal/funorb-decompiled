@@ -44,7 +44,7 @@ final class MusicPatch extends IntrusiveNode {
           var5.appendCrc32(var4, 8600);
           var5.backpatchByteLength(var5.position - var4, -119);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "qd.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "qd.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -135,7 +135,7 @@ final class MusicPatch extends IntrusiveNode {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
         }
     }
 
@@ -197,7 +197,7 @@ final class MusicPatch extends IntrusiveNode {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
         }
     }
 
@@ -603,7 +603,7 @@ final class MusicPatch extends IntrusiveNode {
               var31 = var15[var29Lifetime3Lifetime1 + 1];
               var32 = var28_int * (-var27Lifetime6Lifetime1 + var30) + (-var27Lifetime6Lifetime1 + var30) / 2;
               for (var33 = var27Lifetime6Lifetime1; var30 > var33; var33++) {
-                var34 = ArmorSelection.a(-64, -var27Lifetime6Lifetime1 + var30, var32);
+                var34 = ArmorSelection.floorDivide(-64, -var27Lifetime6Lifetime1 + var30, var32);
                 var32 = var32 + (-var28_int + var31);
                 this.field_s[var33] = (byte)(32 + var34 * this.field_s[var33] >> 6);
               }
@@ -643,7 +643,7 @@ final class MusicPatch extends IntrusiveNode {
               var37 = var27Lifetime7Lifetime1;
               var33Lifetime1 = var37;
               while (var30Lifetime1Lifetime1 > var37) {
-                var34Lifetime1 = ArmorSelection.a(-92, var30Lifetime1Lifetime1 - var27Lifetime7Lifetime1, var32Lifetime1);
+                var34Lifetime1 = ArmorSelection.floorDivide(-92, var30Lifetime1Lifetime1 - var27Lifetime7Lifetime1, var32Lifetime1);
                 var35 = (255 & this.field_r[var37]) + var34Lifetime1;
                 if (0 > var35) {
                   var35 = 0;
@@ -713,7 +713,7 @@ final class MusicPatch extends IntrusiveNode {
           } else {
             stackIn_207_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_206_0), ((StringBuilder) (Object) stackIn_206_1).append(stackIn_207_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_206_0), ((StringBuilder) (Object) stackIn_206_1).append(stackIn_207_2).append(')').toString());
         }
     }
 

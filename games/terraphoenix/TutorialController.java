@@ -389,7 +389,7 @@ final class TutorialController {
               this.field_l = this.field_B;
               this.field_w = -255;
               if (this.field_d > this.field_l) {
-                this.a(87);
+                this.activateTutorialStep(87);
               } else {
                 if (this.field_d < this.field_l) {
                   this.field_d = this.field_l;
@@ -478,7 +478,7 @@ final class TutorialController {
         field_x = null;
     }
 
-    final static void a(boolean param0, int param1, boolean param2) {
+    final static void drawIntroOverlay(boolean param0, int param1, boolean param2) {
         if (param2) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_k, SoftwareRasterizer.field_j, 0, 192);
         } else {
@@ -486,7 +486,7 @@ final class TutorialController {
         }
         DialogMessagePane.a(-22417, param2);
         if (param1 != 0) {
-          TutorialController.a(30, -91);
+          TutorialController.updateIntroMeshTransform(30, -91);
         }
     }
 
@@ -626,7 +626,7 @@ final class TutorialController {
         return;
     }
 
-    final static void a(int param0, int param1) {
+    final static void updateIntroMeshTransform(int param0, int param1) {
         int var2;
         int var3;
         int var4;
@@ -835,11 +835,11 @@ final class TutorialController {
           }
         }
         if (param0 < 28) {
-          TutorialController.a(false, 108, true);
+          TutorialController.drawIntroOverlay(false, 108, true);
         }
     }
 
-    private final void a(int param0) {
+    private final void activateTutorialStep(int param0) {
         this.configureTutorialStep(true, 17097);
         int var2 = 19 % ((param0 + 8) / 48);
         this.field_a = true;
@@ -1509,7 +1509,7 @@ final class TutorialController {
           }
         }
         if (param1 != 17097) {
-          this.a(124);
+          this.activateTutorialStep(124);
         }
         if (param0) {
           this.field_v = -1;

@@ -78,7 +78,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             StandardContentDialog.a(46, 78, false, false, -28, false);
           }
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "jg.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "jg.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

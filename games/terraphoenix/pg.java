@@ -23,7 +23,7 @@ final class pg {
         try {
           DialogMessagePane.a(-22417, true);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "pg.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "pg.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -174,7 +174,7 @@ final class pg {
             return;
           }
           if (var2 == 8) {
-            this.field_d = qk.field_g;
+            this.field_d = WeightedObjectCache.field_g;
             this.field_c[0] = 120;
             this.field_g[0] = 100;
             this.field_c[1] = 110;

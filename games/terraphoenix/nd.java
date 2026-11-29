@@ -23,7 +23,7 @@ final class nd extends IntrusiveNode {
             field_r = 88;
           }
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "nd.B(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "nd.B(" + param0 + ')');
         }
     }
 
@@ -262,7 +262,7 @@ final class nd extends IntrusiveNode {
           } else {
             stackIn_85_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_76_0), ((StringBuilder) (Object) stackIn_84_1).append(stackIn_85_2).append(',').append(param6).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_76_0), ((StringBuilder) (Object) stackIn_84_1).append(stackIn_85_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -275,7 +275,7 @@ final class nd extends IntrusiveNode {
         try {
           qc.a(true, true, 106);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "nd.E(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "nd.E(" + param0 + ')');
         }
     }
 
@@ -295,7 +295,7 @@ final class nd extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var2), "nd.A(" + param0 + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var2), "nd.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -321,7 +321,7 @@ final class nd extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1_ref), "nd.D(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1_ref), "nd.D(" + param0 + ')');
         }
     }
 

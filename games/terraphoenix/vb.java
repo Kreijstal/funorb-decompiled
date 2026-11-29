@@ -62,7 +62,7 @@ final class vb {
           return qb.field_e;
         }
         if (!bi.field_d.ensureIndexLoaded(0)) {
-          return be.field_w;
+          return StrongCacheEntry.field_w;
         }
         if (!bi.field_d.tryLoadGroupByName(-3, "commonui")) {
           return bl.field_d + " - " + bi.field_d.getGroupLoadPercentByName(-120, "commonui") + "%";
@@ -143,7 +143,7 @@ final class vb {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
         }
     }
 

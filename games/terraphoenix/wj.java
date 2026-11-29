@@ -106,7 +106,7 @@ final class wj {
               var6_int = LevelEditor.field_j.readUnsignedByte(-16384);
               LevelEditor.field_j.position = 0;
               if (0 != var6_int) {
-                qk.field_b = var6_int;
+                WeightedObjectCache.field_b = var6_int;
                 mh.field_a = vf.field_c;
                 qh.field_d = -1;
               } else {
@@ -125,7 +125,7 @@ final class wj {
               FrameTimer.a(-115, 1)) {
               var6_intLifetime1 = LevelEditor.field_j.readUnsignedByte(param1 - 45782);
               AccountRequestState.field_e = null;
-              qk.field_b = var6_intLifetime1;
+              WeightedObjectCache.field_b = var6_intLifetime1;
               LevelEditor.field_j.position = 0;
               if (var6_intLifetime1 != 0 &&
                 1 != var6_intLifetime1) {
@@ -215,24 +215,24 @@ final class wj {
                 ab.field_g[var8Lifetime1] = ab.field_g[var8Lifetime1] + 50;
               }
               LevelEditor.field_j.setCipherSeed(ab.field_g, 16888);
-              stackIn_76_0 = qk.field_b;
+              stackIn_76_0 = WeightedObjectCache.field_b;
               return stackIn_76_0;
             }
             if (vf.field_c == mh.field_a &&
               cm.b((byte) -39)) {
               WidgetContainer.g(-17464);
-              if (qk.field_b == 7 &&
+              if (WeightedObjectCache.field_b == 7 &&
                 !RichTextWidget.field_Q) {
                 RichTextWidget.field_Q = true;
                 stackIn_87_0 = -1;
                 return stackIn_87_0;
               }
-              if (7 == qk.field_b) {
-                qk.field_b = 3;
+              if (7 == WeightedObjectCache.field_b) {
+                WeightedObjectCache.field_b = 3;
               }
               AsyncUrlDownload.field_d = LevelEditor.field_j.readString(-1);
               RichTextWidget.field_Q = false;
-              stackIn_85_0 = qk.field_b;
+              stackIn_85_0 = WeightedObjectCache.field_b;
               return stackIn_85_0;
             }
             if (null == ig.field_e) {
@@ -240,7 +240,7 @@ final class wj {
                 if (30000L >= IterableNodeHashTable.b(1)) {
                   AsyncUrlDownload.field_d = RegistrationAgreementPane.field_I;
                 } else {
-                  AsyncUrlDownload.field_d = qk.field_f;
+                  AsyncUrlDownload.field_d = WeightedObjectCache.field_f;
                 }
                 RichTextWidget.field_Q = false;
                 stackIn_95_0 = 3;
@@ -269,7 +269,7 @@ final class wj {
             } else {
               stackIn_104_2 = "{...}";
             }
-            throw qk.wrapException((Throwable) ((Object) stackIn_100_0), ((StringBuilder) (Object) stackIn_103_1).append(stackIn_104_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+            throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_100_0), ((StringBuilder) (Object) stackIn_103_1).append(stackIn_104_2).append(',').append(param4).append(',').append(param5).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

@@ -2151,7 +2151,7 @@ final class BattleUnit {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param4).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -3064,7 +3064,7 @@ final class BattleUnit {
           BattleUnit.clearStaticReferences(-82);
         }
         boolean decompiledFrameCompleted0 = true;
-        var6 = "(" + wc.field_r + " " + wf.field_n + " " + BitPacketBuffer.field_r + ") " + qk.field_b;
+        var6 = "(" + WeightedCacheEntry.field_r + " " + wf.field_n + " " + BitPacketBuffer.field_r + ") " + WeightedObjectCache.field_b;
         var1 = var6;
         if (qh.field_d > 0) {
           var1 = var6 + ":";
@@ -4222,7 +4222,7 @@ final class BattleUnit {
           } else {
             stackIn_41_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(')').toString());
         }
     }
 

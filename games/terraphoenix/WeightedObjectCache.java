@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qk {
+final class WeightedObjectCache {
     static BitmapFont field_e;
     static BitmapFont field_a;
     static int field_b;
@@ -25,20 +25,20 @@ final class qk {
           field_f = null;
           return;
         }
-        qk.clearStaticReferences(60);
+        WeightedObjectCache.clearStaticReferences(60);
         field_g = null;
         field_a = null;
         field_f = null;
     }
 
-    final Object a(long param0, int param1) {
-        be var6 = null;
-        wc var7 = (wc) (this.field_c.get(param0, (byte) -21));
-        be var6Lifetime1;
+    final Object getCachedValue(long param0, int param1) {
+        StrongCacheEntry var6 = null;
+        WeightedCacheEntry var7 = (WeightedCacheEntry) (this.field_c.get(param0, (byte) -21));
+        StrongCacheEntry var6Lifetime1;
         if (var7 == null) {
           return null;
         }
-        Object var5 = var7.d((byte) -125);
+        Object var5 = var7.getCachedValue((byte) -125);
         if (var5 == null) {
           var7.unlink((byte) 12);
           var7.unlinkSecondary((byte) 13);
@@ -46,55 +46,55 @@ final class qk {
           return null;
         }
         if (param1 == -24469) {
-          if (!var7.d(123)) {
+          if (!var7.isSoftReference(123)) {
             this.field_d.addLast(var7, (byte) -3);
             var7.secondaryKey = 0L;
           } else {
-            var6 = new be(var5, var7.field_q);
+            var6 = new StrongCacheEntry(var5, var7.field_q);
             this.field_c.put(var6, (byte) -118, var7.key);
             this.field_d.addLast(var6, (byte) 17);
-            ((wc) ((Object) var6)).secondaryKey = 0L;
+            ((WeightedCacheEntry) ((Object) var6)).secondaryKey = 0L;
             var7.unlink((byte) 12);
             var7.unlinkSecondary((byte) 13);
           }
           return var5;
         }
         this.field_h = -10;
-        if (!var7.d(123)) {
+        if (!var7.isSoftReference(123)) {
           this.field_d.addLast(var7, (byte) -3);
           var7.secondaryKey = 0L;
         } else {
-          var6Lifetime1 = new be(var5, var7.field_q);
+          var6Lifetime1 = new StrongCacheEntry(var5, var7.field_q);
           this.field_c.put(var6Lifetime1, (byte) -118, var7.key);
           this.field_d.addLast(var6Lifetime1, (byte) 17);
-          ((wc) ((Object) var6Lifetime1)).secondaryKey = 0L;
+          ((WeightedCacheEntry) ((Object) var6Lifetime1)).secondaryKey = 0L;
           var7.unlink((byte) 12);
           var7.unlinkSecondary((byte) 13);
         }
         return var5;
     }
 
-    final void a(byte param0, Object param1, long param2) {
+    final void putUnitWeightValue(byte param0, Object param1, long param2) {
         try {
-          this.a(param1, param2, 1, (byte) -107);
+          this.putWeightedValue(param1, param2, 1, (byte) -107);
           if (param0 != -3) {
-            this.a(19L, 96);
+            this.getCachedValue(19L, 96);
           }
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "qk.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "qk.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
-    private final void a(byte param0, long param1) {
-        wc var4 = (wc) (this.field_c.get(param1, (byte) -21));
-        this.a(var4, 1);
+    private final void removeCacheKey(byte param0, long param1) {
+        WeightedCacheEntry var4 = (WeightedCacheEntry) (this.field_c.get(param1, (byte) -21));
+        this.unlinkCacheEntryAndRestoreWeight(var4, 1);
         if (param0 >= -54) {
-          qk.clearStaticReferences(-85);
+          WeightedObjectCache.clearStaticReferences(-85);
           return;
         }
     }
 
-    private final void a(wc param0, int param1) {
+    private final void unlinkCacheEntryAndRestoreWeight(WeightedCacheEntry param0, int param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -121,7 +121,7 @@ final class qk {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -136,9 +136,9 @@ final class qk {
         return var2;
     }
 
-    private final void a(Object param0, long param1, int param2, byte param3) {
-        wc var6 = null;
-        be var6_ref = null;
+    private final void putWeightedValue(Object param0, long param1, int param2, byte param3) {
+        WeightedCacheEntry var6 = null;
+        StrongCacheEntry var6_ref = null;
         int var7 = Terraphoenix.field_V;
         try {
           if (param3 >= -97) {
@@ -147,22 +147,22 @@ final class qk {
           if (this.field_j < param2) {
             throw new IllegalStateException();
           }
-          this.a((byte) -102, param1);
+          this.removeCacheKey((byte) -102, param1);
           this.field_h = this.field_h - param2;
           while (this.field_h < 0) {
-            var6 = (wc) (this.field_d.removeFirst(0));
-            this.a(var6, 1);
+            var6 = (WeightedCacheEntry) (this.field_d.removeFirst(0));
+            this.unlinkCacheEntryAndRestoreWeight(var6, 1);
           }
-          var6_ref = new be(param0, param2);
+          var6_ref = new StrongCacheEntry(param0, param2);
           this.field_c.put(var6_ref, (byte) -50, param1);
           this.field_d.addLast(var6_ref, (byte) 78);
-          ((wc) ((Object) var6_ref)).secondaryKey = 0L;
+          ((WeightedCacheEntry) ((Object) var6_ref)).secondaryKey = 0L;
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "qk.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "qk.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
-    private qk() throws Throwable {
+    private WeightedObjectCache() throws Throwable {
         throw new Error();
     }
 

@@ -56,10 +56,10 @@ final class rj {
               for (var5_int = 0; var5_int < qh.field_d; var5_int++) {
                 LevelEditor.field_j.payload[var5_int] = var4_ref_ra.field_k[var5_int];
               }
-              wc.field_r = wf.field_n;
+              WeightedCacheEntry.field_r = wf.field_n;
               wf.field_n = BitPacketBuffer.field_r;
-              BitPacketBuffer.field_r = qk.field_b;
-              qk.field_b = var4_ref_ra.field_n;
+              BitPacketBuffer.field_r = WeightedObjectCache.field_b;
+              WeightedObjectCache.field_b = var4_ref_ra.field_n;
               return true;
             }
           }
@@ -80,10 +80,10 @@ final class rj {
               return false;
             }
             if (GameApplet.field_d == 0) {
-              wc.field_r = wf.field_n;
+              WeightedCacheEntry.field_r = wf.field_n;
               wf.field_n = BitPacketBuffer.field_r;
-              BitPacketBuffer.field_r = qk.field_b;
-              qk.field_b = fg.field_d;
+              BitPacketBuffer.field_r = WeightedObjectCache.field_b;
+              WeightedObjectCache.field_b = fg.field_d;
               fg.field_d = -1;
               return true;
             }
@@ -111,7 +111,7 @@ final class rj {
           } else {
             stackIn_41_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(')').toString());
         }
     }
 
@@ -183,7 +183,7 @@ final class rj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1), "rj.A(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1), "rj.A(" + param0 + ')');
         }
     }
 
@@ -199,7 +199,7 @@ final class rj {
           }
           var3.writeByte(param2.field_j, 12);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "rj.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "rj.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

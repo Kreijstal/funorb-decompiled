@@ -11,7 +11,7 @@ final class ArmorSelection {
     int field_f;
     static IndexedSprite[] field_c;
 
-    final static int a(int param0, int param1, int param2) {
+    final static int floorDivide(int param0, int param1, int param2) {
         if (param0 > -10) {
           return 69;
         }
@@ -19,14 +19,14 @@ final class ArmorSelection {
         return -var3 + (var3 + param2) / param1;
     }
 
-    final static void a(Sprite param0, int param1) {
+    final static void setMembershipLogoSprite(Sprite param0, int param1) {
         try {
           vi.field_h = param0;
           if (param1 != 40) {
             field_c = (IndexedSprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "pc.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "pc.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -95,7 +95,7 @@ final class ArmorSelection {
         var11Lifetime2 = var5;
         BufferedReader var6 = new BufferedReader((Reader) ((Object) new StringReader(var5)));
         if (param1 != 0) {
-          ArmorSelection.a(51, -88, -81);
+          ArmorSelection.floorDivide(51, -88, -81);
         } else {
           var25 = var6.readLine();
           var11Lifetime3 = var25;

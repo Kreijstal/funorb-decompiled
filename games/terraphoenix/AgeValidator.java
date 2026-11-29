@@ -58,7 +58,7 @@ final class AgeValidator extends TextFieldValidator {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -286,7 +286,7 @@ final class AgeValidator extends TextFieldValidator {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -295,7 +295,7 @@ final class AgeValidator extends TextFieldValidator {
           AgeValidator.a(-62, 72, true);
           SquadMemberProfile.exitFullscreen((byte) 111);
           if (null != DisplayNameSelectionPanel.field_G) {
-            MissionResult.a(DisplayNameSelectionPanel.field_G, (byte) 6);
+            MissionResult.detachCanvasInputListeners(DisplayNameSelectionPanel.field_G, (byte) 6);
           }
           ab.a((byte) -128);
           ArchiveRequest.d((byte) 93);
@@ -311,7 +311,7 @@ final class AgeValidator extends TextFieldValidator {
         }
         SquadMemberProfile.exitFullscreen((byte) 111);
         if (null != DisplayNameSelectionPanel.field_G) {
-          MissionResult.a(DisplayNameSelectionPanel.field_G, (byte) 6);
+          MissionResult.detachCanvasInputListeners(DisplayNameSelectionPanel.field_G, (byte) 6);
         }
         ab.a((byte) -128);
         ArchiveRequest.d((byte) 93);
@@ -355,7 +355,7 @@ final class AgeValidator extends TextFieldValidator {
               var5 = var4;
               mh.field_a = va.field_e;
               stackIn_12_0 = (!param0) ? -1 : -2;
-              wc.field_r = stackIn_12_0;
+              WeightedCacheEntry.field_r = stackIn_12_0;
               wf.field_n = stackIn_12_0;
               BitPacketBuffer.field_r = stackIn_12_0;
               var5.position = 0;

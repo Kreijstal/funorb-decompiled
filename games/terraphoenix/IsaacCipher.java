@@ -230,7 +230,7 @@ final class IsaacCipher {
           var10 = var8;
           var3 = var10.readUnsignedByte(-16384);
           var10.beginBitAccess(-1694261224);
-          qk.field_l = ig.a(-25831, var10);
+          WeightedObjectCache.field_l = ig.a(-25831, var10);
           cm.field_b = new ee[var3];
           DualLinkNode.field_j = new int[var3][];
           if (param0 != -28664) {
@@ -262,7 +262,7 @@ final class IsaacCipher {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -276,7 +276,7 @@ final class IsaacCipher {
           }
           this.initializeState(-1);
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "qe.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "qe.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

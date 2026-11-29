@@ -57,11 +57,11 @@ final class SecondaryNodeDeque implements Iterable {
               for (var2 = 0; var2 < 112; var2++) {
                 AsyncUrlDownload.field_e[var2] = false;
               }
-              dj.field_e = vl.field_h;
+              dj.field_e = SquadEquipmentScreen.field_h;
             } else {
-              while (vl.field_h != dj.field_e) {
-                var2 = sj.field_g[vl.field_h];
-                vl.field_h = vl.field_h + 1 & 127;
+              while (SquadEquipmentScreen.field_h != dj.field_e) {
+                var2 = sj.field_g[SquadEquipmentScreen.field_h];
+                SquadEquipmentScreen.field_h = SquadEquipmentScreen.field_h + 1 & 127;
                 if (var2 >= 0) {
                   AsyncUrlDownload.field_e[var2] = true;
                   continue;
@@ -78,7 +78,7 @@ final class SecondaryNodeDeque implements Iterable {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = (RuntimeException) (Object) decompiledCaughtException;
-          throw qk.wrapException((Throwable) ((Object) var1_ref), "tc.B(" + param0 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) var1_ref), "tc.B(" + param0 + ')');
         }
     }
 
@@ -93,7 +93,7 @@ final class SecondaryNodeDeque implements Iterable {
           int var3_int = -73 / ((param1 + 57) / 49);
           param0.secondaryNext.secondaryPrevious = param0;
         } catch (RuntimeException runtimeException) {
-          throw qk.wrapException((Throwable) ((Object) runtimeException), "tc.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "tc.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -152,7 +152,7 @@ final class SecondaryNodeDeque implements Iterable {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw qk.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw WeightedObjectCache.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
