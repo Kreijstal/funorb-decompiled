@@ -58,7 +58,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         var2 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         cj.field_e = null;
         ValidationStatusIcon.field_J = 0;
-        ul.field_d = 0;
+        GameMenuLayout.field_d = 0;
         ParticleTrail.field_j = new LevelImpactEffect[3];
         if (param0 == -8372) {
           pa.field_c = -100;
@@ -68,7 +68,7 @@ abstract class SpriteGeometry extends DualLinkNode {
           LoginMethod.field_a.levelNumber = LoginMethod.field_a.levelNumber + 1;
           LoginMethod.field_a.field_j = 0.0;
           LoginMethod.field_a.field_c = 0.0;
-          if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
+          if (!CheckboxWidget.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
             PowerUpPickup.field_t = 0;
           }
           LoginMethod.field_a.field_T = 0;
@@ -105,12 +105,12 @@ abstract class SpriteGeometry extends DualLinkNode {
                 if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
                   LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
                 } else {
-                  if (0 >= hb.field_g) {
+                  if (0 >= CheckboxPainter.field_g) {
                     LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
                   }
                 }
               }
-              if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
+              if (!CheckboxWidget.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
                 PowerUpPickup.field_t = 0;
               }
               if (DiskArchiveRequest.field_K.length <= LoginMethod.field_a.levelNumber) {
@@ -140,7 +140,7 @@ abstract class SpriteGeometry extends DualLinkNode {
           if (LoginMethod.field_a.levelNumber >= 3) {
             if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
               LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
-              if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
+              if (!CheckboxWidget.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
                 PowerUpPickup.field_t = 0;
               }
               if (DiskArchiveRequest.field_K.length <= LoginMethod.field_a.levelNumber) {
@@ -152,9 +152,9 @@ abstract class SpriteGeometry extends DualLinkNode {
               decompiledFrameRemainder0 = false;
             }
             else {
-              if (0 >= hb.field_g) {
+              if (0 >= CheckboxPainter.field_g) {
                 LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
-                if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
+                if (!CheckboxWidget.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
                   PowerUpPickup.field_t = 0;
                 }
                 if (DiskArchiveRequest.field_K.length <= LoginMethod.field_a.levelNumber) {
@@ -168,7 +168,7 @@ abstract class SpriteGeometry extends DualLinkNode {
             }
           }
           if (decompiledFrameRemainder0) {
-            if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
+            if (!CheckboxWidget.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
               PowerUpPickup.field_t = 0;
               if (DiskArchiveRequest.field_K.length <= LoginMethod.field_a.levelNumber) {
                 ByteArrayPoolSupport.switchMusicTrack(param0 ^ 8371, false, TrackedSoundEffect.field_l);
@@ -194,7 +194,7 @@ abstract class SpriteGeometry extends DualLinkNode {
           LoginMethod.field_a.levelNumber = LoginMethod.field_a.levelNumber + 1;
           LoginMethod.field_a.field_j = 0.0;
           LoginMethod.field_a.field_c = 0.0;
-          if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
+          if (!CheckboxWidget.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
             PowerUpPickup.field_t = 0;
           }
           LoginMethod.field_a.field_T = 0;
@@ -220,7 +220,7 @@ abstract class SpriteGeometry extends DualLinkNode {
               if (LoginMethod.field_a.levelNumber >= 3) {
                 if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
                   LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
-                  if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
+                  if (!CheckboxWidget.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
                     PowerUpPickup.field_t = 0;
                   }
                   if (DiskArchiveRequest.field_K.length <= LoginMethod.field_a.levelNumber) {
@@ -234,9 +234,9 @@ abstract class SpriteGeometry extends DualLinkNode {
                   LoginMethod.field_a.resetLevelSession(86);
                   return;
                 }
-                if (0 >= hb.field_g) {
+                if (0 >= CheckboxPainter.field_g) {
                   LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
-                  if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
+                  if (!CheckboxWidget.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
                     PowerUpPickup.field_t = 0;
                   }
                   if (DiskArchiveRequest.field_K.length <= LoginMethod.field_a.levelNumber) {
@@ -251,7 +251,7 @@ abstract class SpriteGeometry extends DualLinkNode {
                   return;
                 }
               }
-              if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
+              if (!CheckboxWidget.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
                 PowerUpPickup.field_t = 0;
                 if (DiskArchiveRequest.field_K.length <= LoginMethod.field_a.levelNumber) {
                   ByteArrayPoolSupport.switchMusicTrack(param0 ^ 8371, false, TrackedSoundEffect.field_l);
@@ -290,12 +290,12 @@ abstract class SpriteGeometry extends DualLinkNode {
                 if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
                   LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
                 } else {
-                  if (0 >= hb.field_g) {
+                  if (0 >= CheckboxPainter.field_g) {
                     LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
                   }
                 }
               }
-              if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
+              if (!CheckboxWidget.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
                 PowerUpPickup.field_t = 0;
               }
               if (DiskArchiveRequest.field_K.length <= LoginMethod.field_a.levelNumber) {
@@ -325,12 +325,12 @@ abstract class SpriteGeometry extends DualLinkNode {
             if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
               LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
             } else {
-              if (0 >= hb.field_g) {
+              if (0 >= CheckboxPainter.field_g) {
                 LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
               }
             }
           }
-          if (!nc.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
+          if (!CheckboxWidget.field_J[LoginMethod.field_a.levelNumber][PowerUpPickup.field_t]) {
             PowerUpPickup.field_t = 0;
           }
           if (DiskArchiveRequest.field_K.length > LoginMethod.field_a.levelNumber) {

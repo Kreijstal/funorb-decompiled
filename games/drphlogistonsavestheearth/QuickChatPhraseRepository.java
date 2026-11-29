@@ -7,7 +7,7 @@ final class QuickChatPhraseRepository {
     static int[] field_f;
     static java.awt.Image field_h;
     static PcmStreamMixer field_b;
-    static sj[] field_d;
+    static HighscoreDisplayName[] field_d;
     static IndexedSprite[] field_g;
     static int[] field_j;
     private ResourceArchive field_c;
@@ -87,9 +87,9 @@ final class QuickChatPhraseRepository {
         int var0 = 0;
         field_f = new int[128];
         field_j = new int[]{-1, -1, -1, -1, -1, 21, -1, 29, -1, -1, -1, 33, -1, -1, -1, 47, 51, 55, 61, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1};
-        field_d = new sj[255];
+        field_d = new HighscoreDisplayName[255];
         for (var0 = 0; field_d.length > var0; var0++) {
-          field_d[var0] = new sj();
+          field_d[var0] = new HighscoreDisplayName();
         }
     }
 }

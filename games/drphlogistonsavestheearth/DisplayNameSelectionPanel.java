@@ -14,22 +14,22 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_M = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(LoginCredentials.field_d, 0, 0, 0, 0, 16777215, -1, 3, 0, DualLinkNode.field_i.field_x, -1, 2147483647, true);
-        UiWidget var2 = new UiWidget(ue.field_c, var1, (WidgetEventListener) null);
+        UiWidget var2 = new UiWidget(ValidationIndicatorPainter.field_c, var1, (WidgetEventListener) null);
         this.field_P = new InteractiveWidget(DebouncedFieldValidator.field_b, (WidgetEventListener) null);
         this.field_N = new InteractiveWidget(EmailValidationError.field_f, (WidgetEventListener) null);
         this.field_M.field_v = ProgressPacketAndFixedPointSupport.field_c;
         this.field_M.setFieldValidator(new AccountNameAvailabilityValidator(this.field_M), (byte) -57);
         this.field_P.field_E = false;
-        this.field_P.field_l = (WidgetRenderer) ((Object) new ie());
-        this.field_N.field_l = (WidgetRenderer) ((Object) new uk());
-        this.field_M.field_l = (WidgetRenderer) ((Object) new mj(10000536));
+        this.field_P.field_l = (WidgetRenderer) ((Object) new TextButtonPainter());
+        this.field_N.field_l = (WidgetRenderer) ((Object) new HyperlinkPainter());
+        this.field_M.field_l = (WidgetRenderer) ((Object) new BeveledTextFieldPainter(10000536));
         int var3 = 20;
         int var4 = 4;
         var2.setBounds(var3, 50, 20, 16535, 270);
         int var5 = 200;
         var3 += 50;
         this.addChild(var2, (byte) 119);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(737797090, var3, SocketConnector.field_h, 170, this.field_M, vh.field_b) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(737797090, var3, SocketConnector.field_h, 170, this.field_M, TextValidationStatus.field_b) + 5);
         this.field_P.setBounds(var3, 40, 496 - var5 >> 1, 16535, var5);
         this.field_N.setBounds(15 + var3, 40, var4 + 3, 16535, 60);
         this.field_N.field_u = (WidgetEventListener) (this);
@@ -60,7 +60,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           }
           this.field_P.field_E = this.canSubmitDisplayName(737797090);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ah.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ah.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -113,22 +113,22 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           for (var3 = 0; var1_int > var3; var3++) {
             var4_ref_ja = r.field_c[var3];
             var4_ref_ja.computeMeshBoundsIfNeeded(32767);
-            ue.updateStartupLogoRotation(var3, (byte) 65);
+            ValidationIndicatorPainter.updateStartupLogoRotation(var3, (byte) 65);
             var5 = var4_ref_ja.field_s + var4_ref_ja.field_I >> 1;
             var6 = var4_ref_ja.field_d + var4_ref_ja.field_N >> 1;
             var7 = var4_ref_ja.field_j + var4_ref_ja.field_C >> 1;
             var8 = ArchiveProvider.field_e[9] >> 2;
             var9 = ArchiveProvider.field_e[10] >> 2;
             var10_int = ArchiveProvider.field_e[11] >> 2;
-            var11 = lc.field_u[3] * var8 - (-(var9 * lc.field_u[4]) - lc.field_u[5] * var10_int) >> 14;
-            var12 = lc.field_u[7] * var9 + (var8 * lc.field_u[6] + lc.field_u[8] * var10_int) >> 14;
-            var13 = lc.field_u[11] * var10_int + var9 * lc.field_u[10] + lc.field_u[9] * var8 >> 14;
+            var11 = PendingReflectionCheck.field_u[3] * var8 - (-(var9 * PendingReflectionCheck.field_u[4]) - PendingReflectionCheck.field_u[5] * var10_int) >> 14;
+            var12 = PendingReflectionCheck.field_u[7] * var9 + (var8 * PendingReflectionCheck.field_u[6] + PendingReflectionCheck.field_u[8] * var10_int) >> 14;
+            var13 = PendingReflectionCheck.field_u[11] * var10_int + var9 * PendingReflectionCheck.field_u[10] + PendingReflectionCheck.field_u[9] * var8 >> 14;
             var2[var3] = var13 * var7 + (var6 * var12 + var5 * var11) >> 16;
           }
           var3Lifetime1 = ArchiveProvider.field_e[9] >> 8;
           var4 = ArchiveProvider.field_e[10] >> 8;
           var5Lifetime1 = ArchiveProvider.field_e[11] >> 8;
-          var6Lifetime1 = vb.field_n << 4;
+          var6Lifetime1 = HighscoreTableRequest.field_n << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = SecondaryNodeDeque.sampleFixedPointSine(-20870, var6Lifetime1) >> 8;
           var9Lifetime1 = LoginCredentials.sampleFixedPointSine(var6Lifetime1, (byte) 74) >> 8;
@@ -158,18 +158,18 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             }
             var2[var16] = -2147483648;
             var17 = r.field_c[var16];
-            ue.updateStartupLogoRotation(var16, (byte) 93);
+            ValidationIndicatorPainter.updateStartupLogoRotation(var16, (byte) 93);
             for (var18 = 0; var18 < 3; var18++) {
-              lc.field_u[var18] = lc.field_u[var18] + FullscreenFocusCanvas.field_b[var15][var18];
+              PendingReflectionCheck.field_u[var18] = PendingReflectionCheck.field_u[var18] + FullscreenFocusCanvas.field_b[var15][var18];
             }
-            StartupPresentation.projectMeshAndBucketFaces(true, lc.field_u, false, ArchiveProvider.field_e, false, var17, -45);
+            StartupPresentation.projectMeshAndBucketFaces(true, PendingReflectionCheck.field_u, false, ArchiveProvider.field_e, false, var17, -45);
             EmailLoginCredentials.a(var8Lifetime1, var13Lifetime1, var14, var7Lifetime1, var9Lifetime1, var12Lifetime1, (byte) -81, var17);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "ah.F(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "ah.F(" + param0 + ')');
         }
     }
 
@@ -207,7 +207,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -240,14 +240,14 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
         }
     }
 
     private final boolean isFieldValid(FieldValidatorProvider param0, int param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        vh var4 = null;
+        TextValidationStatus var4 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
@@ -274,7 +274,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -326,7 +326,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -347,7 +347,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             field_L = (IndexedSprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ah.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ah.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -381,7 +381,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -431,7 +431,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 

@@ -23,8 +23,8 @@ class InteractiveWidget extends UiWidget {
           if (EmailLoginCredentials.field_l < BufferedSocket.field_c) {
             return null;
           }
-          if (!(EmailLoginCredentials.field_l >= je.field_j + BufferedSocket.field_c)) {
-            return ie.field_C;
+          if (!(EmailLoginCredentials.field_l >= AchievementSubmission.field_j + BufferedSocket.field_c)) {
+            return TextButtonPainter.field_C;
           }
           return null;
         }
@@ -34,8 +34,8 @@ class InteractiveWidget extends UiWidget {
         if (EmailLoginCredentials.field_l < BufferedSocket.field_c) {
           return null;
         }
-        if (!(EmailLoginCredentials.field_l >= je.field_j + BufferedSocket.field_c)) {
-          return ie.field_C;
+        if (!(EmailLoginCredentials.field_l >= AchievementSubmission.field_j + BufferedSocket.field_c)) {
+          return TextButtonPainter.field_C;
         }
         return null;
     }
@@ -102,7 +102,7 @@ class InteractiveWidget extends UiWidget {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -124,7 +124,7 @@ class InteractiveWidget extends UiWidget {
           }
           this.field_y = 0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "hf.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "hf.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -161,7 +161,7 @@ class InteractiveWidget extends UiWidget {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -221,7 +221,7 @@ class InteractiveWidget extends UiWidget {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -258,7 +258,7 @@ class InteractiveWidget extends UiWidget {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -313,7 +313,7 @@ class InteractiveWidget extends UiWidget {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
         }
     }
 

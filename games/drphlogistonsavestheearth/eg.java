@@ -43,7 +43,7 @@ final class eg {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= 69) {
-            stackIn_4_0 = fj.parseIntInRadix(param0, param2, 84, true);
+            stackIn_4_0 = AchievementNotification.parseIntInRadix(param0, param2, 84, true);
             return stackIn_4_0;
           }
           stackIn_2_0 = 87;
@@ -58,7 +58,7 @@ final class eg {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 

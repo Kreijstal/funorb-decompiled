@@ -61,7 +61,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -122,7 +122,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -131,7 +131,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         this.field_I = new IntrusiveDeque();
     }
 
-    final static double sampleSine(double param0, int param1) {
+    final static double sampleCosine(double param0, int param1) {
         if (param1 != 32768) {
           return 0.02654725030847743;
         }
@@ -211,7 +211,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -252,7 +252,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -297,7 +297,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         try {
           var14 = param3.getCredentialText(-97);
           if (param4 != 0) {
-            DequeWidgetContainer.sampleSine(-0.7811526601818387, -66);
+            DequeWidgetContainer.sampleCosine(-0.7811526601818387, -66);
           }
           var8 = param2.getCredentialText(120);
           var11_ref_String = var8;
@@ -370,7 +370,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             if (100 <= var9Lifetime1 &&
               var9Lifetime1 <= 105) {
               LevelImpactEffect.field_m = new String[-100 + var9Lifetime1];
-              MarkerSliderWidget.field_O = kc.field_n;
+              MarkerSliderWidget.field_O = ProgressQuery.field_n;
             } else {
               if (248 == var9Lifetime1) {
                 EmailLoginCredentials.setAppletStartupMarker((byte) 64, nb.getActiveApplet(param4 - 77));
@@ -391,7 +391,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               }
             }
           }
-          if (MarkerSliderWidget.field_O == kc.field_n) {
+          if (MarkerSliderWidget.field_O == ProgressQuery.field_n) {
             var9Lifetime2 = 2;
             if (NameSuggestionsPanel.pollIncomingBytes(var9Lifetime2, 5929)) {
               var10Lifetime1 = LabeledWidgetContainer.field_N.readUnsignedShort(-788751192);
@@ -463,7 +463,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_74_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_67_0), ((StringBuilder) (Object) stackIn_73_1).append(stackIn_74_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_67_0), ((StringBuilder) (Object) stackIn_73_1).append(stackIn_74_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -505,7 +505,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -535,7 +535,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             field_E = -118;
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "pj.SA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "pj.SA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -588,7 +588,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -652,7 +652,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -700,7 +700,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -763,7 +763,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -813,7 +813,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
         }
     }
 

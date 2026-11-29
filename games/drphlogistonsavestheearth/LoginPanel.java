@@ -43,7 +43,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -80,7 +80,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             field_O = (IndexedSprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "wa.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "wa.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -136,7 +136,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               stackIn_16_2 = "{...}";
             }
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -173,7 +173,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        ie var6 = null;
+        TextButtonPainter var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -216,9 +216,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_P = new InteractiveWidget(ProxyAuthenticationRequiredException.field_d, (WidgetEventListener) null);
             this.field_L.field_E = false;
           }
-          this.field_L.field_l = (WidgetRenderer) ((Object) new mj(10000536));
-          this.field_M.field_l = (WidgetRenderer) ((Object) new dm(10000536));
-          var6 = new ie();
+          this.field_L.field_l = (WidgetRenderer) ((Object) new BeveledTextFieldPainter(10000536));
+          this.field_M.field_l = (WidgetRenderer) ((Object) new MaskedTextFieldPainter(10000536));
+          var6 = new TextButtonPainter();
           this.field_S.field_l = (WidgetRenderer) ((Object) var6);
           if (null != this.field_P) {
             this.field_P.field_l = (WidgetRenderer) ((Object) var6);
@@ -232,10 +232,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           if (!this.field_T) {
             if (!this.field_U) {
-              this.field_P.field_l = (WidgetRenderer) ((Object) new uk());
+              this.field_P.field_l = (WidgetRenderer) ((Object) new HyperlinkPainter());
             } else {
               this.field_P.field_v = AccountRegistrationPanel.field_X;
-              this.field_P.field_l = (WidgetRenderer) ((Object) new uk());
+              this.field_P.field_l = (WidgetRenderer) ((Object) new HyperlinkPainter());
             }
           } else {
             this.field_P.field_v = ProxySocketConnector.field_l;
@@ -315,7 +315,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           } else {
             stackIn_63_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_59_0), ((StringBuilder) (Object) stackIn_62_1).append(stackIn_63_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_59_0), ((StringBuilder) (Object) stackIn_62_1).append(stackIn_63_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -353,7 +353,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -401,7 +401,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -459,7 +459,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
             if (StrongCacheEntry.field_D <= InterfaceThemeAndRosterSupport.field_b) {
               ModalDialog.field_L = MusicPatch.field_k;
-              if (!ie.field_B) {
+              if (!TextButtonPainter.field_B) {
                 MusicPatch.field_k = MusicPatch.field_k - 1;
                 if (MusicPatch.field_k < 0) {
                   MusicPatch.field_k = MusicPatch.field_k + var2_int;
@@ -473,7 +473,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b - StrongCacheEntry.field_D;
             }
             if (InterfaceThemeAndRosterSupport.field_b > StrongCacheEntry.field_F) {
-              ie.field_B = true;
+              TextButtonPainter.field_B = true;
             }
           }
           if (ByteArrayPoolSupport.field_c != null) {
@@ -484,7 +484,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               RegistrationAgreementPane.field_R < var4 + ByteArrayPoolSupport.field_c.field_w) {
               if (FullscreenStatusDialog.field_gb > -ByteArrayPoolSupport.field_c.field_y + 269 &&
                 FullscreenStatusDialog.field_gb < 269) {
-                ie.field_B = false;
+                TextButtonPainter.field_B = false;
                 var5 = 1;
                 InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_D;
               }
@@ -492,7 +492,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 FullscreenStatusDialog.field_gb < ByteArrayPoolSupport.field_c.field_y + 586) {
                 var5 = 1;
                 InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_D;
-                ie.field_B = true;
+                TextButtonPainter.field_B = true;
               }
             }
             if (var5 == 0 &&
@@ -510,7 +510,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           }
           if (param1) {
-            ArchiveRequest.field_w.updatePointerSelection(0, DelegatingCanvas.a(ob.field_g, -13412, ParticleTrail.field_c), DelegatingCanvas.a(RegistrationAgreementPane.field_R, -13412, FullscreenStatusDialog.field_gb));
+            ArchiveRequest.field_w.updatePointerSelection(0, DelegatingCanvas.findMembershipButtonAtPoint(ob.field_g, -13412, ParticleTrail.field_c), DelegatingCanvas.findMembershipButtonAtPoint(RegistrationAgreementPane.field_R, -13412, FullscreenStatusDialog.field_gb));
             if (ArchiveRequest.field_w.isClickOrConfirmRequested((byte) -82)) {
               if (ArchiveRequest.field_w.field_f == 0) {
                 stackIn_62_0 = 3;
@@ -545,7 +545,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "wa.E(" + param0 + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "wa.E(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -561,7 +561,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var3.setText(false, var4, -19116);
           this.field_M.clearText((byte) 88);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "wa.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "wa.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -618,7 +618,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
             if (StrongCacheEntry.field_D <= InterfaceThemeAndRosterSupport.field_b) {
               ModalDialog.field_L = MusicPatch.field_k;
-              if (!ie.field_B) {
+              if (!TextButtonPainter.field_B) {
                 MusicPatch.field_k = MusicPatch.field_k - 1;
                 if (MusicPatch.field_k < 0) {
                   MusicPatch.field_k = MusicPatch.field_k + var2_int;
@@ -632,7 +632,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               InterfaceThemeAndRosterSupport.field_b = InterfaceThemeAndRosterSupport.field_b - StrongCacheEntry.field_D;
             }
             if (InterfaceThemeAndRosterSupport.field_b > StrongCacheEntry.field_F) {
-              ie.field_B = true;
+              TextButtonPainter.field_B = true;
             }
           }
           if (ByteArrayPoolSupport.field_c != null) {
@@ -643,7 +643,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               RegistrationAgreementPane.field_R < var4 + ByteArrayPoolSupport.field_c.field_w) {
               if (FullscreenStatusDialog.field_gb > -ByteArrayPoolSupport.field_c.field_y + 269 &&
                 FullscreenStatusDialog.field_gb < 269) {
-                ie.field_B = false;
+                TextButtonPainter.field_B = false;
                 var5 = 1;
                 InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_D;
               }
@@ -651,7 +651,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 FullscreenStatusDialog.field_gb < ByteArrayPoolSupport.field_c.field_y + 586) {
                 var5 = 1;
                 InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_D;
-                ie.field_B = true;
+                TextButtonPainter.field_B = true;
               }
             }
             if (var5 == 0 &&
@@ -669,7 +669,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           }
           if (param1) {
-            ArchiveRequest.field_w.updatePointerSelection(0, DelegatingCanvas.a(ob.field_g, -13412, ParticleTrail.field_c), DelegatingCanvas.a(RegistrationAgreementPane.field_R, -13412, FullscreenStatusDialog.field_gb));
+            ArchiveRequest.field_w.updatePointerSelection(0, DelegatingCanvas.findMembershipButtonAtPoint(ob.field_g, -13412, ParticleTrail.field_c), DelegatingCanvas.findMembershipButtonAtPoint(RegistrationAgreementPane.field_R, -13412, FullscreenStatusDialog.field_gb));
             if (ArchiveRequest.field_w.isClickOrConfirmRequested((byte) -82)) {
               if (ArchiveRequest.field_w.field_f == 0) {
                 stackIn_62_0 = 3;
@@ -704,7 +704,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "wa.E(" + param0 + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "wa.E(" + param0 + ',' + param1 + ')');
         }
     }
 }

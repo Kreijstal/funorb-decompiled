@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ArchiveProvider {
-    static sa field_d;
+    static QuickChatParameterType field_d;
     static int[] field_e;
     static int[] field_b;
     static NineSliceFrame field_c;
@@ -67,7 +67,7 @@ abstract class ArchiveProvider {
             if (var7 != null) {
               var2_int = InterfaceThemeAndRosterSupport.field_b * (60 + var7.field_z) / StrongCacheEntry.field_F;
               var3 = var2_int - 30;
-              if (!ie.field_B) {
+              if (!TextButtonPainter.field_B) {
                 DirectByteStorage.drawSpriteWithHorizontalOpacityGradient(var7, 256 * (-var3 + var7.field_z) / 30, var3 * -256 / 30, (byte) 110, 199, 245);
               } else {
                 DirectByteStorage.drawSpriteWithHorizontalOpacityGradient(var7, -256 * var3 / 30, (-var3 + var7.field_z) * 256 / 30, (byte) 77, 199, 245);
@@ -100,12 +100,12 @@ abstract class ArchiveProvider {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1_ref), "wd.L(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1_ref), "wd.L(" + param0 + ')');
         }
     }
 
     static {
-        field_d = new sa(10, 2, 2, 0);
+        field_d = new QuickChatParameterType(10, 2, 2, 0);
         field_b = new int[8192];
         field_e = new int[12];
     }

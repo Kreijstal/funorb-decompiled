@@ -40,13 +40,13 @@ final class CursorBackedSecondaryDeque {
         int var10 = 0;
         var10 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var1_int = uk.field_e - hg.field_rb;
-          hg.field_rb = ProgressMessageDialog.field_wb - (var1_int >> 1);
+          var1_int = HyperlinkPainter.field_e - SocialContact.field_rb;
+          SocialContact.field_rb = ProgressMessageDialog.field_wb - (var1_int >> 1);
           DirectByteStorage.field_i = -(ActorParticleTrail.field_a >> 1) + StrongCacheEntry.field_B;
-          uk.field_e = var1_int + hg.field_rb;
+          HyperlinkPainter.field_e = var1_int + SocialContact.field_rb;
           var2 = DirectByteStorage.field_i;
           for (var3 = param0; var3 < EmailAddressValidator.field_e.length; var3++) {
-            var4 = vh.field_c[var3];
+            var4 = TextValidationStatus.field_c[var3];
             if (0 > var4) {
               var5 = HighscoreSubmissionRequest.field_r;
             } else {
@@ -59,7 +59,7 @@ final class CursorBackedSecondaryDeque {
             var6 = EmailAddressValidator.field_e[var3];
             stackIn_10_0 = 12286;
             stackIn_11_1 = !(var4 < 0);
-            var7 = SocketConnector.a(stackIn_10_0, stackIn_11_1, var6);
+            var7 = SocketConnector.measureMenuTextWidth(stackIn_10_0, stackIn_11_1, var6);
             var8 = -(var7 >> 1) + ProgressMessageDialog.field_wb;
             if (var4 >= 0) {
               if (var4 == ProgressMessageDialog.field_tb.field_f) {
@@ -78,7 +78,7 @@ final class CursorBackedSecondaryDeque {
               GameClientShell.field_o.drawString(var6, var8, FullscreenStatusDialog.field_kb + var2, var5, -1);
               var2 = var2 + (pa.field_a + (SpriteGeometry.field_F + pd.field_b));
             } else {
-              ModalDialogHost.field_H.drawString(var6, var8, var2 + cd.field_b, var5, -1);
+              ModalDialogHost.field_H.drawString(var6, var8, var2 + DialogTransitionPhase.field_b, var5, -1);
               var2 = var2 + LoginPanel.field_R;
             }
           }
@@ -86,11 +86,11 @@ final class CursorBackedSecondaryDeque {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "hl.A(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "hl.A(" + param0 + ')');
         }
     }
 
-    final static void writeScoreSubmissionPacket(je param0, int param1, int param2) {
+    final static void writeScoreSubmissionPacket(AchievementSubmission param0, int param1, int param2) {
         BitPacketBuffer var6 = null;
         int var4 = 0;
         try {
@@ -109,7 +109,7 @@ final class CursorBackedSecondaryDeque {
           var6.appendCrc32(var4, (byte) 48);
           var6.backpatchByteLength(var6.position - var4, (byte) 87);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "hl.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "hl.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -166,7 +166,7 @@ final class CursorBackedSecondaryDeque {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 

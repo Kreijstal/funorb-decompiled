@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class EmailFormatValidator extends TextFieldValidator {
-    static cd field_s;
+    static DialogTransitionPhase field_s;
     static int field_x;
     static String field_u;
     static String[] field_r;
@@ -44,7 +44,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -57,18 +57,18 @@ final class EmailFormatValidator extends TextFieldValidator {
         field_v = null;
     }
 
-    final vh getValidationStatus(int param0, String param1) {
+    final TextValidationStatus getValidationStatus(int param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_5_0 = 0;
-        vh stackIn_8_0 = null;
+        TextValidationStatus stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 8192) {
-            field_s = (cd) null;
+            field_s = (DialogTransitionPhase) null;
           }
           stackIn_5_0 = (EmailAddressValidator.validateEmailAddress(param1, -3303) != null) ? 0 : 1;
           var3_int = stackIn_5_0;
@@ -87,14 +87,14 @@ final class EmailFormatValidator extends TextFieldValidator {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
     static {
         field_u = "We closed the connection because the game was left unattended for 20 minutes. Please feel free to reconnect immediately if you are there.";
         field_x = 0;
-        field_s = new cd();
+        field_s = new DialogTransitionPhase();
         field_r = new String[]{"All scores", "My scores", "Best each"};
         field_t = 5;
         field_w = false;

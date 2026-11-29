@@ -131,14 +131,14 @@ final class StripedProgressWidget extends UiWidget {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          lc var18 = null;
+          PendingReflectionCheck var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           byte[][] var21 = null;
           int var13Lifetime1;
           var14 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
           try {
-            var18 = new lc();
+            var18 = new PendingReflectionCheck();
             var18.field_r = param1.readUnsignedByte(31760);
             var18.field_l = param1.readInt(-108);
             if (param0 <= 95) {
@@ -240,7 +240,7 @@ final class StripedProgressWidget extends UiWidget {
             } else {
               stackIn_42_2 = "{...}";
             }
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(',').append(param3).append(')').toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -277,7 +277,7 @@ final class StripedProgressWidget extends UiWidget {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -309,7 +309,7 @@ final class StripedProgressWidget extends UiWidget {
         return var3;
     }
 
-    final static RgbSprite[] c(boolean param0) {
+    final static RgbSprite[] buildDecodedRgbSpriteFrames(boolean param0) {
         int var2 = 0;
         int var3 = 0;
         byte[] var4 = null;
@@ -394,7 +394,7 @@ final class StripedProgressWidget extends UiWidget {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
         }
     }
 

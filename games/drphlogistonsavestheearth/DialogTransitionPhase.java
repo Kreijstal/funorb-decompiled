@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cd {
+final class DialogTransitionPhase {
     static int field_b;
-    static sa field_c;
+    static QuickChatParameterType field_c;
     static String field_a;
     static int field_d;
 
@@ -11,7 +11,7 @@ final class cd {
         field_c = null;
         field_a = null;
         if (param0 != -47) {
-          cd.storeLoginRandomSeed(115);
+          DialogTransitionPhase.storeLoginRandomSeed(115);
         }
     }
 
@@ -32,7 +32,7 @@ final class cd {
           if (param1 <= -2) {
             return;
           }
-          cd.clearStaticReferences((byte) 3);
+          DialogTransitionPhase.clearStaticReferences((byte) 3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -50,16 +50,16 @@ final class cd {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
     final static double getDifficultyScale(byte param0) {
         if (param0 > 70) {
-          return Math.pow(3.0, (double)(-1 + hc.field_G));
+          return Math.pow(3.0, (double)(-1 + WidgetStyle.field_G));
         }
-        field_c = (sa) null;
-        return Math.pow(3.0, (double)(-1 + hc.field_G));
+        field_c = (QuickChatParameterType) null;
+        return Math.pow(3.0, (double)(-1 + WidgetStyle.field_G));
     }
 
     public final String toString() {
@@ -81,13 +81,13 @@ final class cd {
               if (param0 == 4) {
                 return;
               }
-              cd.storeLoginRandomSeed(4);
+              DialogTransitionPhase.storeLoginRandomSeed(4);
               return;
             }
           }
           LabeledWidgetContainer.field_N.position = LabeledWidgetContainer.field_N.position + 24;
           if (param0 != 4) {
-            cd.storeLoginRandomSeed(4);
+            DialogTransitionPhase.storeLoginRandomSeed(4);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -98,7 +98,7 @@ final class cd {
 
     static {
         field_a = "Continue";
-        field_c = new sa(2, 4, 4, 0);
+        field_c = new QuickChatParameterType(2, 4, 4, 0);
         field_d = 10;
     }
 }

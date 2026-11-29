@@ -8,7 +8,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
     private java.awt.Component delegateComponent;
     static RgbSprite field_c;
 
-    final static int a(int param0, int param1, int param2) {
+    final static int findMembershipButtonAtPoint(int param0, int param1, int param2) {
         if (DualLinkNode.field_r == null) {
           return -1;
         }
@@ -34,7 +34,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         try {
           this.delegateComponent.paint(param0);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ua.paint(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ua.paint(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -52,7 +52,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         try {
           this.delegateComponent = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ua.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ua.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -60,7 +60,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         try {
           this.delegateComponent.update(param0);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ua.update(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ua.update(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -117,7 +117,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             } else {
               stackIn_18_2 = "{...}";
             }
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(')').toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

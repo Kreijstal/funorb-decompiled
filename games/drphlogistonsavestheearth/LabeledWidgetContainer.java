@@ -77,7 +77,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -104,7 +104,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         int var8 = 0;
         int[] var9 = null;
         int[] var10 = null;
-        je var11 = null;
+        AchievementSubmission var11 = null;
         BitPacketBuffer var12 = null;
         GameProgressQuery var13 = null;
         int[] var14 = null;
@@ -141,7 +141,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             return;
           }
           if (1 == var2) {
-            var11 = (je) (aa.field_e.beginForward(-11151));
+            var11 = (AchievementSubmission) (aa.field_e.beginForward(-11151));
             if (var11 == null) {
               eg.closeClientSocket((byte) 126);
               return;
@@ -167,7 +167,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "dh.E(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "dh.E(" + param0 + ')');
         }
     }
 
@@ -227,7 +227,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           ValidationStatusIcon.drawLoadingProgressDialog((byte) 32, oe.field_d, DequeCursor.field_d, EditableTextField.field_S);
           DrPhlogistonSavesTheEarth.drawRasterToCanvas(0, -118, param1, 0);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "dh.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "dh.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

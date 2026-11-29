@@ -17,7 +17,7 @@ final class ee {
         field_c = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, RgbSprite param8) {
+    final static void drawAdditiveSpriteHighlightBand(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, RgbSprite param8) {
         int var9_int = 0;
         int var10 = 0;
         int var11 = 0;
@@ -47,7 +47,7 @@ final class ee {
           param8.drawAdditive(param3 + 1, 1 + param2, param0);
           SoftwareRasterizer.restoreClip(ha.field_d);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ee.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ee.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
         }
     }
 

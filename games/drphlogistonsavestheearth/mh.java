@@ -10,7 +10,7 @@ final class mh {
     static int field_d;
     static RgbSprite field_c;
 
-    final static void a(int param0, byte param1, vb param2) {
+    final static void a(int param0, byte param1, HighscoreTableRequest param2) {
         BitPacketBuffer var3 = null;
         try {
           int var4 = -117 % ((-28 - param1) / 32);
@@ -22,7 +22,7 @@ final class mh {
           var3.writeByte(param2.field_h, (byte) -127);
           var3.writeByte(param2.field_m, (byte) -99);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "mh.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "mh.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

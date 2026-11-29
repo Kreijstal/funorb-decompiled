@@ -78,24 +78,24 @@ final class MutableModelMesh {
         var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           for (var2_int = 0; var2_int < 3; var2_int++) {
-            fm.field_e[var2_int] = 0;
+            TickMarkSliderPainter.field_e[var2_int] = 0;
           }
           var2_intLifetime1 = 96 / ((80 - param1) / 36);
           for (var3 = 0; var3 < TooltipAndWidgetTheme.field_e; var3++) {
             if (param0.field_a == TextLineMetrics.field_c[var3].field_a) {
               dupTemp$3 = TextLineMetrics.field_c[var3].getChatMessagePriority((byte) -93);
-              fm.field_e[dupTemp$3] = fm.field_e[dupTemp$3] + 1;
+              TickMarkSliderPainter.field_e[dupTemp$3] = TickMarkSliderPainter.field_e[dupTemp$3] + 1;
             }
           }
           dupTemp$0 = param0.getChatMessagePriority((byte) -99);
-          fm.field_e[dupTemp$0] = fm.field_e[dupTemp$0] + 1;
+          TickMarkSliderPainter.field_e[dupTemp$0] = TickMarkSliderPainter.field_e[dupTemp$0] + 1;
           var3Lifetime1 = 0;
           for (var4 = 0; var4 < TooltipAndWidgetTheme.field_e; var4++) {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_a == TextLineMetrics.field_c[var4].field_a) {
               var5 = TextLineMetrics.field_c[var4].getChatMessagePriority((byte) -79);
-              if (fm.field_e[var5] > ee.field_a) {
-                fm.field_e[var5] = fm.field_e[var5] - 1;
+              if (TickMarkSliderPainter.field_e[var5] > ee.field_a) {
+                TickMarkSliderPainter.field_e[var5] = TickMarkSliderPainter.field_e[var5] - 1;
                 decompiledFrameRemainder0 = false;
               }
             }
@@ -120,7 +120,7 @@ final class MutableModelMesh {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -13,7 +13,7 @@ final class DisplayMode {
     int field_h;
 
     final static String getLoginPasswordText(boolean param0) {
-        if (TextHotspotBounds.field_q == hg.field_ub) {
+        if (TextHotspotBounds.field_q == SocialContact.field_ub) {
           return WeightedReferenceCache.field_j;
         }
         if (param0) {
@@ -38,9 +38,9 @@ final class DisplayMode {
     final static boolean b(int param0) {
         if (param0 < 6) {
           field_a = (ArchiveSourceManager) null;
-          return kc.field_k;
+          return ProgressQuery.field_k;
         }
-        return kc.field_k;
+        return ProgressQuery.field_k;
     }
 
     final static boolean decodeSpriteSheetFromArchive(int param0, ResourceArchive param1, int param2, byte param3) {
@@ -72,7 +72,7 @@ final class DisplayMode {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

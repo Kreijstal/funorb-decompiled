@@ -7,7 +7,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private ValidatedTextField field_K;
     private ValidatedTextField field_ab;
     private InteractiveWidget field_L;
-    private nc field_T;
+    private CheckboxWidget field_T;
     private RichTextWidget field_Z;
     static String field_U;
     NameSuggestionsPanel field_V;
@@ -66,7 +66,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param6).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -81,7 +81,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var4 = param0;
           ((EditableTextField) ((Object) var3)).setText(false, var4, param1 ^ -19116);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "v.Q(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "v.Q(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -116,7 +116,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -150,7 +150,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -162,7 +162,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           }
           this.field_R.field_E = this.canSubmitRegistration((byte) 72);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "v.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "v.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -181,7 +181,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String discarded$1 = null;
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        vh var4 = null;
+        TextValidationStatus var4 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -215,7 +215,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -253,7 +253,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -266,7 +266,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var2 = Integer.parseInt(this.field_Q.field_p);
         } catch (NumberFormatException numberFormatException) {
         }
-        return hg.beginAccountCreation(this.field_S.field_p, this.field_T.field_A, var2, (byte) -38, this.field_P.field_p, this.field_K.field_p, this);
+        return SocialContact.beginAccountCreation(this.field_S.field_p, this.field_T.field_A, var2, (byte) -38, this.field_P.field_p, this.field_K.field_p, this);
     }
 
     private final boolean canSubmitRegistration(byte param0) {
@@ -333,7 +333,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -381,7 +381,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -433,7 +433,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -454,11 +454,11 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_ab = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_Q = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_T = new nc("", (WidgetEventListener) null, var1 != 0);
+        this.field_T = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_R = new InteractiveWidget(IntrusiveDeque.field_d, (WidgetEventListener) null);
         this.field_L = new InteractiveWidget(ej.field_c, (WidgetEventListener) null);
         this.field_K.field_v = ProgressPacketAndFixedPointSupport.field_c;
-        this.field_P.field_v = fm.field_i;
+        this.field_P.field_v = TickMarkSliderPainter.field_i;
         this.field_J.field_v = PasswordValidator.field_r;
         this.field_S.field_v = md.field_b;
         this.field_ab.field_v = StatefulWidgetStyle.field_u;
@@ -471,15 +471,15 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_ab.setFieldValidator(new MatchingFieldValidator(this.field_ab, this.field_S), (byte) -57);
         this.field_Q.setFieldValidator(new AgeValidator(this.field_Q), (byte) -57);
         this.field_R.field_E = false;
-        this.field_R.field_l = (WidgetRenderer) ((Object) new ie());
-        this.field_L.field_l = (WidgetRenderer) ((Object) new uk());
-        this.field_K.field_l = (WidgetRenderer) ((Object) new mj(10000536));
-        mj dupTemp$0 = new mj(10000536);
+        this.field_R.field_l = (WidgetRenderer) ((Object) new TextButtonPainter());
+        this.field_L.field_l = (WidgetRenderer) ((Object) new HyperlinkPainter());
+        this.field_K.field_l = (WidgetRenderer) ((Object) new BeveledTextFieldPainter(10000536));
+        BeveledTextFieldPainter dupTemp$0 = new BeveledTextFieldPainter(10000536);
         this.field_J.field_l = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_P.field_l = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_Q.field_l = (WidgetRenderer) ((Object) new mj(10000536));
-        this.field_T.field_l = (WidgetRenderer) ((Object) new ue());
-        dm dupTemp$1 = new dm(10000536);
+        this.field_Q.field_l = (WidgetRenderer) ((Object) new BeveledTextFieldPainter(10000536));
+        this.field_T.field_l = (WidgetRenderer) ((Object) new ValidationIndicatorPainter());
+        MaskedTextFieldPainter dupTemp$1 = new MaskedTextFieldPainter(10000536);
         this.field_ab.field_l = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_S.field_l = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = AccountCredentialValue.substituteIndexedPlaceholders(5044, TextHotspotBounds.field_p, new String[]{this.getLinkOpenMarkup(15), this.getLinkCloseMarkup(-87)});
@@ -488,7 +488,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(IsaacRandom.field_a, 170, this.field_J, (byte) -103, var3, "", 20) + 5);
         var3 = var3 + this.addLabeledField(170, this.field_S, IntHashTable.field_a, 16777215, var3);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, this.field_ab, SoundCache.field_a, 170, (byte) -105, ob.field_d) + 5);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, this.field_K, SocketConnector.field_h, 170, (byte) -83, vh.field_b) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, this.field_K, SocketConnector.field_h, 170, (byte) -83, TextValidationStatus.field_b) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(this.field_Q, var3, (byte) -77, 170, MusicPatchEnvelope.field_c);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_w, 25, this.field_T, true, -120 + this.field_w, 5, LoginCredentials.field_d, 11579568, GameAppletShell.field_d);
         this.addChild(var4, (byte) 105);

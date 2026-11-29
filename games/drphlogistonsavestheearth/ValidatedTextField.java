@@ -31,7 +31,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         try {
           this.field_X = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "qg.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "qg.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -94,7 +94,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "qg.B(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "qg.B(" + param0 + ')');
         }
     }
 
@@ -148,7 +148,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -160,9 +160,9 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             ResourceArchive var5 = (ResourceArchive) null;
             ValidatedTextField.formatArchiveGroupLoadingProgress((String) null, (String) null, 112, (String) null, (ResourceArchive) null);
           }
-          nc.showAccountDialog(LevelSession.field_Y, param0, (byte) 77);
+          CheckboxWidget.showAccountDialog(LevelSession.field_Y, param0, (byte) 77);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "qg.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "qg.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -182,7 +182,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           var3_int = 0;
           var4 = NameSuggestionsPanel.field_N;
           while (var3_int < AppletSessionSupport.field_f.length) {
-            var5 = lg.field_a[var3_int];
+            var5 = DialPainter.field_a[var3_int];
             if (0 > var5) {
               var4 = var4 + StartupPresentation.field_g;
             } else {
@@ -205,7 +205,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var3), "qg.F(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var3), "qg.F(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -245,7 +245,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           LevelSession.field_e = var2_intLifetime2 << 16 & 65536;
           LevelSession.field_e = LevelSession.field_e + param0.readUnsignedShort(-788751192);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "qg.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "qg.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -258,7 +258,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             this.setFieldValidator((FieldValidator) null, (byte) -8);
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "qg.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "qg.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -316,7 +316,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -412,7 +412,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           } else {
             stackIn_54_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(')').toString());
         }
     }
 

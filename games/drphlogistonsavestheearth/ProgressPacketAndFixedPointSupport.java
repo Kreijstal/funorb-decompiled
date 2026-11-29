@@ -68,7 +68,7 @@ final class ProgressPacketAndFixedPointSupport {
           var3.writeByte(0, (byte) -128);
           var3.writeByte(param2.field_h, (byte) -127);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "bj.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "bj.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

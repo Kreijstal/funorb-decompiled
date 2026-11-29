@@ -62,7 +62,7 @@ final class MembershipOfferSupport {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param5).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -74,7 +74,7 @@ final class MembershipOfferSupport {
         r.field_d = 8;
     }
 
-    public static void b(int param0) {
+    public static void clearMembershipOfferReferences(int param0) {
         field_a = null;
         field_c = null;
         field_b = null;
@@ -83,7 +83,7 @@ final class MembershipOfferSupport {
         }
     }
 
-    final static void queueAndSendAchievementSubmission(boolean param0, int param1, je param2) {
+    final static void queueAndSendAchievementSubmission(boolean param0, int param1, AchievementSubmission param2) {
         aa.field_e.addLast(param2, 255);
         if (!param0) {
           return;
@@ -91,7 +91,7 @@ final class MembershipOfferSupport {
         try {
           CursorBackedSecondaryDeque.writeScoreSubmissionPacket(param2, 126, param1);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "wb.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "wb.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

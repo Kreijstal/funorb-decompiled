@@ -24,7 +24,7 @@ final class IntrusiveDeque {
           param1.previous.next = param1;
           param1.next.previous = param1;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "vd.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "vd.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -49,10 +49,10 @@ final class IntrusiveDeque {
 
     final static String getCurrentLoginIdentifier(int param0) {
         int var1 = 35 % ((param0 - 40) / 41);
-        if (TextHotspotBounds.field_q == hg.field_ub) {
-          return ue.field_d;
+        if (TextHotspotBounds.field_q == SocialContact.field_ub) {
+          return ValidationIndicatorPainter.field_d;
         }
-        if (lc.field_h == hg.field_ub) {
+        if (PendingReflectionCheck.field_h == SocialContact.field_ub) {
           return NetworkArchiveRequest.field_I;
         }
         if (!PowerUpPickup.field_f.isAvailabilityCheckComplete(false)) {
@@ -127,7 +127,7 @@ final class IntrusiveDeque {
         if (param2) {
           field_a = (String) null;
         }
-        b.field_h = param0;
+        RankingQuery.field_h = param0;
         AccountCredentialValue.field_i = param3;
     }
 
@@ -144,7 +144,7 @@ final class IntrusiveDeque {
           param0.previous.next = param0;
           param0.next.previous = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "vd.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "vd.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -267,7 +267,7 @@ final class IntrusiveDeque {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

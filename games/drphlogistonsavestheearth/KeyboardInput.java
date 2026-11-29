@@ -11,7 +11,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             ValidationStatusIcon.field_O = -1;
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "fe.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "fe.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -34,7 +34,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
           }
           param0.consume();
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "fe.keyTyped(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "fe.keyTyped(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -75,7 +75,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             var2_int >= 0) {
             ProxyAuthenticationRequiredException.field_f[ValidationStatusIcon.field_O] = var2_int;
             ValidationStatusIcon.field_O = 127 & ValidationStatusIcon.field_O + 1;
-            if (b.field_l == ValidationStatusIcon.field_O) {
+            if (RankingQuery.field_l == ValidationStatusIcon.field_O) {
               ValidationStatusIcon.field_O = -1;
             }
           }
@@ -111,7 +111,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
         }
     }
 
@@ -139,7 +139,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
               var2_int >= 0) {
               ProxyAuthenticationRequiredException.field_f[ValidationStatusIcon.field_O] = ~var2_int;
               ValidationStatusIcon.field_O = ValidationStatusIcon.field_O + 1 & 127;
-              if (b.field_l == ValidationStatusIcon.field_O) {
+              if (RankingQuery.field_l == ValidationStatusIcon.field_O) {
                 ValidationStatusIcon.field_O = -1;
               }
             }
@@ -156,7 +156,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 

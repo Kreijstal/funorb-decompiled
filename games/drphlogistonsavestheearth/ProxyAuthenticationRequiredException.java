@@ -63,7 +63,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -71,7 +71,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         if (!param0) {
           field_a = (String) null;
           if (null != ArchiveSourceManager.field_l) {
-            hb.detachCanvasInputListeners(-5, ArchiveSourceManager.field_l);
+            CheckboxPainter.detachCanvasInputListeners(-5, ArchiveSourceManager.field_l);
             ArchiveSourceManager.field_l.exitFullscreen(ResourceLoadingProgress.field_d, true);
             ArchiveSourceManager.field_l = null;
             DiskCacheWorker.field_g.requestFocus();
@@ -82,7 +82,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         if (null == ArchiveSourceManager.field_l) {
           return;
         }
-        hb.detachCanvasInputListeners(-5, ArchiveSourceManager.field_l);
+        CheckboxPainter.detachCanvasInputListeners(-5, ArchiveSourceManager.field_l);
         ArchiveSourceManager.field_l.exitFullscreen(ResourceLoadingProgress.field_d, true);
         ArchiveSourceManager.field_l = null;
         DiskCacheWorker.field_g.requestFocus();

@@ -60,7 +60,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -203,7 +203,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_52_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_48_0), ((StringBuilder) (Object) stackIn_51_1).append(stackIn_52_2).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_48_0), ((StringBuilder) (Object) stackIn_51_1).append(stackIn_52_2).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -232,7 +232,7 @@ final class RichTextLayout extends TextLayout {
           var8.field_a[param1.length()] = param0.stringWidth(param1) + param2;
           DebouncedFieldValidator.computeJustifiedCaretPositions(false, 0, param1, param0, var8);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "o.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "o.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -260,7 +260,7 @@ final class RichTextLayout extends TextLayout {
           var8.field_a[param3.length()] = (var7 >> 1) + param1;
           DebouncedFieldValidator.computeJustifiedCaretPositions(param4, 0, param3, param0, var8);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "o.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "o.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
@@ -289,7 +289,7 @@ final class RichTextLayout extends TextLayout {
           var9.field_a[param4.length()] = param1;
           DebouncedFieldValidator.computeJustifiedCaretPositions(param2, 0, param4, param0, var9);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "o.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "o.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -331,7 +331,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 

@@ -38,7 +38,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           }
           param0.writeBase38String(1, this.field_i);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "dd.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "dd.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -56,7 +56,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           var4 = -1L;
           DropTargetWidgetContainer.writeBrowserCookie(0, var3, var4, param1, var2);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "dd.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "dd.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -65,7 +65,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           this.field_i = param1;
           this.field_m = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "dd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "dd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -198,12 +198,12 @@ final class EmailLoginCredentials extends LoginCredentials {
               stackIn_32_0 = -1;
             }
             var20 = stackIn_32_0;
-            if (dm.field_B != null &&
+            if (MaskedTextFieldPainter.field_B != null &&
               param7.field_M != null &&
               var14Lifetime1 < param7.field_M.length &&
               param7.field_M[var14Lifetime1] != -1 &&
-              param7.field_M[var14Lifetime1] < dm.field_B.length) {
-              stackIn_39_0 = dm.field_B[param7.field_M[var14Lifetime1]];
+              param7.field_M[var14Lifetime1] < MaskedTextFieldPainter.field_B.length) {
+              stackIn_39_0 = MaskedTextFieldPainter.field_B[param7.field_M[var14Lifetime1]];
             } else {
               stackIn_39_0 = null;
             }
@@ -228,7 +228,7 @@ final class EmailLoginCredentials extends LoginCredentials {
               var32 = 65280 & var30;
               var33 = -620822273 & var28 * var31 >>> 8 | var28 * var32 >>> 8 & -486473984;
               var33 = var33 + var29 * 65793;
-              kc.fillTriangleHalfBlend(var33 >> 1 & 8355711, var22, var24, var25, var27, var23, var26, 28183);
+              ProgressQuery.fillTriangleHalfBlend(var33 >> 1 & 8355711, var22, var24, var25, var27, var23, var26, 28183);
             } else {
               var28 = var54[var18];
               var29 = var54[var19];
@@ -250,7 +250,7 @@ final class EmailLoginCredentials extends LoginCredentials {
               var37 = var37 + var31 * 65793;
               var38 = var38 + var32 * 65793;
               var39 = var39 + var33 * 65793;
-              ie.fillGouraudTriangleHalfBlend(var24, var23, (var39 & 65516) >> 8, var22, (byte) -38, var37 >> 8 & 255, var38 >> 16, var37 & 255, var37 >> 16, var39 >> 16, 255 & var39, (var38 & 65513) >> 8, 255 & var38, var25, var27, var26);
+              TextButtonPainter.fillGouraudTriangleHalfBlend(var24, var23, (var39 & 65516) >> 8, var22, (byte) -38, var37 >> 8 & 255, var38 >> 16, var37 & 255, var37 >> 16, var39 >> 16, 255 & var39, (var38 & 65513) >> 8, 255 & var38, var25, var27, var26);
             }
           }
           return;
@@ -264,7 +264,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           } else {
             stackIn_54_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(')').toString());
         }
     }
 

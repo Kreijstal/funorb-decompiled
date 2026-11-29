@@ -23,7 +23,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
         if (param0 > -40) {
           return;
         }
-        ue.field_b = 0;
+        ValidationIndicatorPainter.field_b = 0;
         r.field_d = param2;
         if (r.field_d >= 0) {
           th.field_a[r.field_d].initializeMenuPageSelection(param1, (byte) 89);
@@ -110,7 +110,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
             RasterStateSnapshot.switchGameMenuPage(41, false, 105);
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ek.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ek.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 

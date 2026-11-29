@@ -32,7 +32,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_Y = param1;
           this.setBounds(param3, param5, param2, 16535, param4);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ci.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ci.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -44,12 +44,12 @@ final class ValidationStatusWidget extends RichTextWidget {
         try {
           super.updatePointer(param0, param1, param2, (byte) -128);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ci.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ci.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
     final void drawWidget(int param0, int param1, byte param2, int param3) {
-        vh var6;
+        TextValidationStatus var6;
         int var9;
         int var10;
         int var11;
@@ -92,8 +92,8 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var12Lifetime1;
         int var12Lifetime2;
         int var12Lifetime3;
-        vh var6Lifetime1;
-        vh var6Lifetime2;
+        TextValidationStatus var6Lifetime1;
+        TextValidationStatus var6Lifetime2;
         var18 = null;
         var23 = null;
         var28 = null;
@@ -317,7 +317,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 

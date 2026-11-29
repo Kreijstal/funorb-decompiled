@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ii {
+final class PlayerSpawnAnimationAssets {
     static int[] field_a;
     static IndexedSprite[] field_b;
     private static String field_z;
@@ -10,7 +10,7 @@ final class ii {
         field_a = null;
         field_b = null;
         if (param0 < 76) {
-          ii.clearStaticReferences(-86);
+          PlayerSpawnAnimationAssets.clearStaticReferences(-86);
         }
     }
 

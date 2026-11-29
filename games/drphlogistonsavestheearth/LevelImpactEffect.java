@@ -46,7 +46,7 @@ final class LevelImpactEffect {
           }
         } else {
           if (this.field_n != 0) {
-            var2 = 255 * (InteractiveWidget.field_H[this.field_n] - vh.field_e[this.field_n] * this.field_k / 2) / InteractiveWidget.field_H[this.field_n];
+            var2 = 255 * (InteractiveWidget.field_H[this.field_n] - TextValidationStatus.field_e[this.field_n] * this.field_k / 2) / InteractiveWidget.field_H[this.field_n];
             if (255 < var2) {
               var2 = 255;
             } else {
@@ -56,7 +56,7 @@ final class LevelImpactEffect {
             }
             stackIn_14_1 = (var2 == 0);
             this.field_i = stackIn_14_1;
-            var3 = this.field_k * vh.field_e[this.field_n];
+            var3 = this.field_k * TextValidationStatus.field_e[this.field_n];
             SoftwareRasterizer.fillCircleAlpha(this.field_l, this.field_a, var3, 16777215, var2);
             var4 = 250 - var2;
             if (1 > var4) {

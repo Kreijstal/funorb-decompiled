@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fj extends IntrusiveNode {
+final class AchievementNotification extends IntrusiveNode {
     int field_h;
     static volatile int field_j;
     static String[] field_i;
@@ -19,7 +19,7 @@ final class fj extends IntrusiveNode {
         }
     }
 
-    fj(int param0) {
+    AchievementNotification(int param0) {
         this.field_h = param0;
     }
 
@@ -34,7 +34,7 @@ final class fj extends IntrusiveNode {
           AccountCredentialValue.setInterfaceCenter(SoftwareRasterizer.field_c / 2, SoftwareRasterizer.field_k / 2, (byte) 101);
           ImageProducerRasterBuffer.setOverlayFontMetrics(false, param3.field_L + param3.field_S, param1.field_L, param1.field_S + param1.field_L, param3.field_L);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "fj.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "fj.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -117,16 +117,16 @@ final class fj extends IntrusiveNode {
           } else {
             stackIn_45_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
     final static AccountCredentialValue getEmailCredential(int param0) {
         if (param0 == 36) {
-          return new AccountCredentialValue(MatchingFieldValidator.getCurrentEmailIdentifier((byte) 127), mj.isEmailValidationPending((byte) 114));
+          return new AccountCredentialValue(MatchingFieldValidator.getCurrentEmailIdentifier((byte) 127), BeveledTextFieldPainter.isEmailValidationPending((byte) 114));
         }
         field_i = (String[]) null;
-        return new AccountCredentialValue(MatchingFieldValidator.getCurrentEmailIdentifier((byte) 127), mj.isEmailValidationPending((byte) 114));
+        return new AccountCredentialValue(MatchingFieldValidator.getCurrentEmailIdentifier((byte) 127), BeveledTextFieldPainter.isEmailValidationPending((byte) 114));
     }
 
     static {

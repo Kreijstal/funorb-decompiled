@@ -72,7 +72,7 @@ final class uj extends IntrusiveNode {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 
@@ -80,7 +80,7 @@ final class uj extends IntrusiveNode {
         int var2;
         int var3;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
-        ea.field_a = null;
+        GameplayHudResources.field_a = null;
         InteractiveWidget.field_C = 0;
         IterableNodeHashTable.field_e = null;
         var2 = LevelSession.field_ib;

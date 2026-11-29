@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 interface FieldValidator {
-    public abstract vh getValidationStatus(int param0);
+    public abstract TextValidationStatus getValidationStatus(int param0);
 
     public abstract String getValidationMessage(int param0);
 

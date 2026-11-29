@@ -83,7 +83,7 @@ final class NodeHashTableIterator implements Iterator {
         AppletSessionSupport.field_a = param0 ? true : false;
         DequeWidgetContainer.field_F = true;
         PcmResampler.field_c.closeAllDialogs(300);
-        nc.showAccountDialog(field_c, false, (byte) 79);
+        CheckboxWidget.showAccountDialog(field_c, false, (byte) 79);
     }
 
     public final void remove() {
@@ -117,7 +117,7 @@ final class NodeHashTableIterator implements Iterator {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -127,7 +127,7 @@ final class NodeHashTableIterator implements Iterator {
           this.table = param0;
           this.reset(-116);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "re.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "re.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -35,14 +35,14 @@ final class ParticleTrail {
 
     final static boolean hasReadyReflectionCheck(int param0) {
         int var2 = 0;
-        lc var1 = null;
+        PendingReflectionCheck var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
-        lc var4 = null;
+        PendingReflectionCheck var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var4 = (lc) (AgeValidator.field_t.beginForward(-11151));
+          var4 = (PendingReflectionCheck) (AgeValidator.field_t.beginForward(-11151));
           var1 = var4;
           if (var1 == null) {
             return false;
@@ -64,7 +64,7 @@ final class ParticleTrail {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1_ref), "ck.D(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1_ref), "ck.D(" + param0 + ')');
         }
     }
 

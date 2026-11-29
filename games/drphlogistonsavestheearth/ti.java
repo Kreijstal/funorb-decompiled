@@ -45,7 +45,7 @@ final class ti {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -54,13 +54,13 @@ final class ti {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void initializeMembershipOfferSelection(boolean param0, int param1) {
         MatchingFieldValidator.field_w = 0;
         MusicPatch.field_k = param1;
         InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_F;
         ModalDialogHost.field_L = 0;
         ArchiveRequest.field_w = new MenuSelectionInput(2);
-        ArchiveRequest.field_w.initializeSelection(-1, DelegatingCanvas.a(ob.field_g, -13412, ParticleTrail.field_c), param0, -76);
+        ArchiveRequest.field_w.initializeSelection(-1, DelegatingCanvas.findMembershipButtonAtPoint(ob.field_g, -13412, ParticleTrail.field_c), param0, -76);
     }
 
     final static boolean readBooleanBit(BitPacketBuffer param0, boolean param1) {
@@ -86,7 +86,7 @@ final class ti {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 

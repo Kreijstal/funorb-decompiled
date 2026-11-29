@@ -18,7 +18,7 @@ final class th {
         try {
           PacketBuffer.a(-1630758008, PcmSampleStream.createForPlaybackRateWithScaledVolumeAndPan(param3, 100, param1, param2));
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "th.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "th.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -150,7 +150,7 @@ final class th {
             } else {
               stackIn_53_2 = "{...}";
             }
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_46_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(')').toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_46_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -184,7 +184,7 @@ final class th {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -197,9 +197,9 @@ final class th {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        wk var4_ref_wk = null;
+        DeferredGamePacket var4_ref_wk = null;
         int var4 = 0;
-        wk var5 = null;
+        DeferredGamePacket var5 = null;
         int var7 = 0;
         var7 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
@@ -207,9 +207,9 @@ final class th {
             return false;
           }
           var2_long = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(param0);
-          if (lc.field_v != 0 &&
+          if (PendingReflectionCheck.field_v != 0 &&
             DialogMessagePane.field_N < 0) {
-            var4_ref_wk = (wk) (AccountServiceResult.field_f.beginForward(-11151));
+            var4_ref_wk = (DeferredGamePacket) (AccountServiceResult.field_f.beginForward(-11151));
             if (var4_ref_wk != null &&
               var4_ref_wk.field_k < var2_long) {
               var4_ref_wk.unlink(-16175);
@@ -238,7 +238,7 @@ final class th {
             if (!GameAppletShell.pollLengthPrefixedAccountPacket(-29427)) {
               return false;
             }
-            if (lc.field_v == 0) {
+            if (PendingReflectionCheck.field_v == 0) {
               DefaultTextWidgetRenderer.field_q = BranchingArcEffect.field_l;
               BranchingArcEffect.field_l = RasterStateSnapshot.field_h;
               RasterStateSnapshot.field_h = t.field_b;
@@ -246,14 +246,14 @@ final class th {
               DialogMessagePane.field_N = -1;
               return true;
             }
-            var4 = lc.field_v;
+            var4 = PendingReflectionCheck.field_v;
             if (0.0 != NetworkArchiveRequest.field_G) {
               var4 = (int)((double)var4 + NetworkArchiveRequest.field_M.nextGaussian() * NetworkArchiveRequest.field_G);
               if (var4 < 0) {
                 var4 = 0;
               }
             }
-            var5 = new wk((long)var4 + var2_long, DialogMessagePane.field_N, new byte[LevelProjectile.field_C]);
+            var5 = new DeferredGamePacket((long)var4 + var2_long, DialogMessagePane.field_N, new byte[LevelProjectile.field_C]);
             for (var6 = 0; var6 < LevelProjectile.field_C; var6++) {
               var5.field_j[var6] = LabeledWidgetContainer.field_N.payload[var6];
             }
@@ -270,7 +270,7 @@ final class th {
           } else {
             stackIn_42_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(')').toString());
         }
     }
 
@@ -283,12 +283,12 @@ final class th {
         Throwable decompiledCaughtException = null;
         var1_ref = ji.field_c;
         synchronized (var1_ref) {
-          if (vb.field_l == rc.field_g) {
+          if (HighscoreTableRequest.field_l == rc.field_g) {
             return false;
           }
           var2 = 96 / ((param0 + 57) / 37);
           di.field_c = QuickChatPhraseRepository.field_f[rc.field_g];
-          sj.field_g = AwtRasterBuffer.field_a[rc.field_g];
+          HighscoreDisplayName.field_g = AwtRasterBuffer.field_a[rc.field_g];
           rc.field_g = rc.field_g + 1 & 127;
           stackIn_5_0 = true;
         }

@@ -10,7 +10,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     PacketBuffer field_K;
     static RgbSprite[] field_R;
     static IndexedSprite[] field_Q;
-    static sa field_P;
+    static QuickChatParameterType field_P;
     static String field_I;
     static IndexedSprite[] field_L;
     static volatile boolean field_J;
@@ -73,7 +73,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
 
     static {
         field_M = new Random();
-        field_P = new sa(12, 0, 1, 0);
+        field_P = new QuickChatParameterType(12, 0, 1, 0);
         field_J = true;
         field_S = new char[]{(char)91, (char)93, (char)35};
         field_G = 0.0;

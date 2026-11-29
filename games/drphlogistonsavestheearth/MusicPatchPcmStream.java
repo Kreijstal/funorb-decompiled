@@ -202,7 +202,7 @@ final class MusicPatchPcmStream extends PcmStream {
           } else {
             stackIn_78_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_77_0), ((StringBuilder) (Object) stackIn_77_1).append(stackIn_78_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_77_0), ((StringBuilder) (Object) stackIn_77_1).append(stackIn_78_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -305,7 +305,7 @@ final class MusicPatchPcmStream extends PcmStream {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param5).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -357,7 +357,7 @@ final class MusicPatchPcmStream extends PcmStream {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -403,7 +403,7 @@ final class MusicPatchPcmStream extends PcmStream {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -451,7 +451,7 @@ final class MusicPatchPcmStream extends PcmStream {
           MusicPatchPcmStream.readCurrentDisplayName(115);
         }
         if (ClientDisplaySupport.field_b == 10 ||
-          !hc.a(true)) {
+          !WidgetStyle.a(true)) {
           NodeHashTableIterator.openFreshAccountDialog(true);
           ClientDisplaySupport.field_b = 11;
         }
@@ -464,7 +464,7 @@ final class MusicPatchPcmStream extends PcmStream {
         try {
           this.field_s = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "am.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "am.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

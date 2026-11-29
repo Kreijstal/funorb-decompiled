@@ -49,7 +49,7 @@ final class AccountRequestState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "qb.B(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "qb.B(" + param0 + ')');
         }
     }
 
@@ -102,7 +102,7 @@ final class AccountRequestState {
         field_e[0] = 0L;
         for (var0 = 1; var0 <= 10; var0++) {
             var1 = (var0 - 1) * 8;
-            field_e[var0] = GuestPlayConfirmationForm.bitwiseXor(GuestPlayConfirmationForm.bitwiseXor(GuestPlayConfirmationForm.bitwiseXor(GuestPlayConfirmationForm.bitwiseXor(hg.bitwiseAnd(4278190080L, field_c[4][4 + var1]), GuestPlayConfirmationForm.bitwiseXor(hg.bitwiseAnd(1095216660480L, field_c[3][var1 + 3]), GuestPlayConfirmationForm.bitwiseXor(GuestPlayConfirmationForm.bitwiseXor(hg.bitwiseAnd(71776119061217280L, field_c[1][1 + var1]), hg.bitwiseAnd(field_c[0][var1], -72057594037927936L)), hg.bitwiseAnd(280375465082880L, field_c[2][2 + var1])))), hg.bitwiseAnd(field_c[5][5 + var1], 16711680L)), hg.bitwiseAnd(65280L, field_c[6][6 + var1])), hg.bitwiseAnd(field_c[7][var1 + 7], 255L));
+            field_e[var0] = GuestPlayConfirmationForm.bitwiseXor(GuestPlayConfirmationForm.bitwiseXor(GuestPlayConfirmationForm.bitwiseXor(GuestPlayConfirmationForm.bitwiseXor(SocialContact.bitwiseAnd(4278190080L, field_c[4][4 + var1]), GuestPlayConfirmationForm.bitwiseXor(SocialContact.bitwiseAnd(1095216660480L, field_c[3][var1 + 3]), GuestPlayConfirmationForm.bitwiseXor(GuestPlayConfirmationForm.bitwiseXor(SocialContact.bitwiseAnd(71776119061217280L, field_c[1][1 + var1]), SocialContact.bitwiseAnd(field_c[0][var1], -72057594037927936L)), SocialContact.bitwiseAnd(280375465082880L, field_c[2][2 + var1])))), SocialContact.bitwiseAnd(field_c[5][5 + var1], 16711680L)), SocialContact.bitwiseAnd(65280L, field_c[6][6 + var1])), SocialContact.bitwiseAnd(field_c[7][var1 + 7], 255L));
         }
     }
 }

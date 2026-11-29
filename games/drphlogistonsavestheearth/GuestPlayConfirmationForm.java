@@ -17,7 +17,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_L = new InteractiveWidget(QuickChatPhrase.field_v, (WidgetEventListener) null);
         this.field_M = new InteractiveWidget(ej.field_c, (WidgetEventListener) null);
         this.field_J = new InteractiveWidget(TrackedSoundEffect.field_m, (WidgetEventListener) null);
-        ie var1 = new ie();
+        TextButtonPainter var1 = new TextButtonPainter();
         this.field_L.field_l = (WidgetRenderer) ((Object) var1);
         this.field_M.field_l = (WidgetRenderer) ((Object) var1);
         this.field_J.field_l = (WidgetRenderer) ((Object) var1);
@@ -83,7 +83,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -120,7 +120,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1_ref), "ff.B(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1_ref), "ff.B(" + param0 + ')');
         }
     }
 
@@ -160,7 +160,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -225,7 +225,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             } else {
               stackIn_10_2 = "{...}";
             }
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

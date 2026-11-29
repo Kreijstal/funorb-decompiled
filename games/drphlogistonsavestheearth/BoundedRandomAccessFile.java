@@ -34,7 +34,7 @@ final class BoundedRandomAccessFile {
         this.field_d = param1;
     }
 
-    final static boolean a(int param0, boolean param1, CharSequence param2) {
+    final static boolean isValidDisplayNameStructure(int param0, boolean param1, CharSequence param2) {
         int var6 = 0;
         RuntimeException stackIn_38_0 = null;
         StringBuilder stackIn_38_1 = null;
@@ -64,12 +64,12 @@ final class BoundedRandomAccessFile {
           var4 = DequeCursor.normalizeDisplayName(-72, param2);
           if (var4 != null &&
             1 <= var4.length()) {
-            if (!je.isAccountNameSeparator(var4.charAt(0), 89) &&
-              !je.isAccountNameSeparator(var4.charAt(var4.length() - 1), 117)) {
+            if (!AchievementSubmission.isAccountNameSeparator(var4.charAt(0), 89) &&
+              !AchievementSubmission.isAccountNameSeparator(var4.charAt(var4.length() - 1), 117)) {
               var5 = 0;
               for (var6 = 0; var6 < param2.length(); var6++) {
                 var7 = param2.charAt(var6);
-                if (je.isAccountNameSeparator((char) var7, 107)) {
+                if (AchievementSubmission.isAccountNameSeparator((char) var7, 107)) {
                   var5++;
                 } else {
                   var5 = 0;
@@ -97,7 +97,7 @@ final class BoundedRandomAccessFile {
           } else {
             stackIn_39_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(')').toString());
         }
     }
 
@@ -126,7 +126,7 @@ final class BoundedRandomAccessFile {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -150,7 +150,7 @@ final class BoundedRandomAccessFile {
           this.field_e.write(param3, param2, param1);
           this.field_d = this.field_d + (long)param1;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "pf.C(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "pf.C(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -174,7 +174,7 @@ final class BoundedRandomAccessFile {
           }
           this.field_e.seek(0L);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "pf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "pf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

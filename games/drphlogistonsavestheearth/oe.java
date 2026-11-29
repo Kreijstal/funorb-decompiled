@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class oe {
-    static cd field_c;
+    static DialogTransitionPhase field_c;
     static float field_d;
     static Boolean field_a;
     static int field_b;
@@ -30,6 +30,6 @@ final class oe {
     }
 
     static {
-        field_c = new cd();
+        field_c = new DialogTransitionPhase();
     }
 }

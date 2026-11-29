@@ -9,16 +9,16 @@ final class pa {
     static int field_b;
     static int field_c;
 
-    final static hg findFriendByName(String param0, byte param1) {
+    final static SocialContact findFriendByName(String param0, byte param1) {
         String var2 = null;
-        hg var3 = null;
+        SocialContact var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_7_0 = null;
-        hg stackIn_10_0 = null;
-        hg stackIn_20_0 = null;
+        SocialContact stackIn_10_0 = null;
+        SocialContact stackIn_20_0 = null;
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -34,10 +34,10 @@ final class pa {
           }
           if (param0.length() == 0) {
             stackIn_7_0 = null;
-            return (hg) (stackIn_7_0);
+            return (SocialContact) (stackIn_7_0);
           }
           if (param1 != 67) {
-            stackIn_10_0 = (hg) null;
+            stackIn_10_0 = (SocialContact) null;
             return stackIn_10_0;
           }
           var6 = (CharSequence) ((Object) param0);
@@ -45,7 +45,7 @@ final class pa {
           if (var2 == null) {
             return null;
           }
-          var3 = (hg) (LevelProjectile.field_r.get((long)var2.hashCode(), param1 ^ 24));
+          var3 = (SocialContact) (LevelProjectile.field_r.get((long)var2.hashCode(), param1 ^ 24));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_V);
             var4 = DequeCursor.normalizeDisplayName(6, var7);
@@ -53,7 +53,7 @@ final class pa {
               stackIn_20_0 = var3;
               return stackIn_20_0;
             }
-            var3 = (hg) (LevelProjectile.field_r.findNextByKey(-1));
+            var3 = (SocialContact) (LevelProjectile.field_r.findNextByKey(-1));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -66,7 +66,7 @@ final class pa {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -104,7 +104,7 @@ final class pa {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -156,7 +156,7 @@ final class pa {
         RuntimeException decompiledCaughtException = null;
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          if (!BoundedRandomAccessFile.a(1, param1, param0)) {
+          if (!BoundedRandomAccessFile.isValidDisplayNameStructure(1, param1, param0)) {
             return false;
           }
           for (var3_int = param2; param0.length() > var3_int; var3_int++) {
@@ -175,7 +175,7 @@ final class pa {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 

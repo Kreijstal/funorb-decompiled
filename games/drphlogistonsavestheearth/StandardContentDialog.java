@@ -15,7 +15,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           super.replaceContent(param0 ^ 0, param1);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "el.Q(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "el.Q(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -25,24 +25,24 @@ final class StandardContentDialog extends ContentTransitionDialog {
 
     final static void resendPendingProgressQueries(boolean param0, int param1) {
         int var3 = 0;
-        kc var4 = null;
+        ProgressQuery var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var4 = (kc) (StrongCacheEntry.field_C.beginForward(-11151));
+          var4 = (ProgressQuery) (StrongCacheEntry.field_C.beginForward(-11151));
           if (param0) {
             return;
           }
           while (var4 != null) {
             DequeCursor.writeProgressQueryPacket(125, var4, param1);
-            var4 = (kc) (StrongCacheEntry.field_C.nextForward(0));
+            var4 = (ProgressQuery) (StrongCacheEntry.field_C.nextForward(0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "el.R(" + param0 + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "el.R(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -73,7 +73,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 

@@ -56,7 +56,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -75,17 +75,17 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         if (param0 != 300) {
           StrongCacheEntry.clearRasterAndCacheEntryStatics(37);
           if (SecondaryNodeDeque.field_e <= 10) {
-            lc.setSoundEffectsVolume(0, (byte) 24);
+            PendingReflectionCheck.setSoundEffectsVolume(0, (byte) 24);
             return;
           }
-          lc.setSoundEffectsVolume(SecondaryNodeDeque.field_e - 10, (byte) 24);
+          PendingReflectionCheck.setSoundEffectsVolume(SecondaryNodeDeque.field_e - 10, (byte) 24);
           return;
         }
         if (SecondaryNodeDeque.field_e <= 10) {
-          lc.setSoundEffectsVolume(0, (byte) 24);
+          PendingReflectionCheck.setSoundEffectsVolume(0, (byte) 24);
           return;
         }
-        lc.setSoundEffectsVolume(SecondaryNodeDeque.field_e - 10, (byte) 24);
+        PendingReflectionCheck.setSoundEffectsVolume(SecondaryNodeDeque.field_e - 10, (byte) 24);
     }
 
     StrongCacheEntry(Object param0, int param1) {
@@ -93,7 +93,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         try {
           this.field_I = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "rd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "rd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

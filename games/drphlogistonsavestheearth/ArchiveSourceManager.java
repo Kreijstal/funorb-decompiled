@@ -102,7 +102,7 @@ final class ArchiveSourceManager {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -163,7 +163,7 @@ final class ArchiveSourceManager {
         if (65 != var5.length) {
           throw new RuntimeException();
         }
-        var15 = b.whirlpoolDigest(5, 51, var10.payload, -5 + var10.position - var13.length);
+        var15 = RankingQuery.whirlpoolDigest(5, 51, var10.payload, -5 + var10.position - var13.length);
         for (var7 = 0; var7 < 64; var7++) {
           if (var15[var7] != var5[1 + var7]) {
             throw new RuntimeException();
@@ -194,7 +194,7 @@ final class ArchiveSourceManager {
             this.field_i = this.field_j.enqueueRequest(255, 11259, (byte) 0, 255, true);
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "df.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "df.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -56,7 +56,7 @@ final class pd {
           var4 = var3;
           for (var5 = 0; var4.length > var5; var5++) {
             var6 = var4[var5];
-            var7 = nc.validateEmailDomainLabel(var6, (byte) -33);
+            var7 = CheckboxWidget.validateEmailDomainLabel(var6, (byte) -33);
             if (var7 != null) {
               stackIn_16_0 = var7;
               return stackIn_16_0;
@@ -74,7 +74,7 @@ final class pd {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
         }
     }
 

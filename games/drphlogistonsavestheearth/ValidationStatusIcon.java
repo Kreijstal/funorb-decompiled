@@ -20,7 +20,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             ValidationStatusIcon.releaseDeclaredStaticReferences(-80);
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "gm.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "gm.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -37,7 +37,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           SoftwareRasterizer.clearRaster();
           AccountCredentialValue.drawDialogLayers((byte) -121, true);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "gm.H(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "gm.H(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -65,7 +65,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -110,7 +110,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -127,7 +127,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
     final void drawWidget(int param0, int param1, byte param2, int param3) {
         int var5;
         int var6;
-        vh var8;
+        TextValidationStatus var8;
         int var9;
         int var10;
         int var11;
@@ -155,18 +155,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var12 = MutableModelMesh.field_n[0];
           var9 = var12.field_z << 1;
           var10 = var12.field_C << 1;
-          if (null != mj.field_v &&
-            var9 <= mj.field_v.field_y &&
-            mj.field_v.field_w >= var10) {
-            MouseInput.pushSpriteRasterTarget(mj.field_v, (byte) 91);
+          if (null != BeveledTextFieldPainter.field_v &&
+            var9 <= BeveledTextFieldPainter.field_v.field_y &&
+            BeveledTextFieldPainter.field_v.field_w >= var10) {
+            MouseInput.pushSpriteRasterTarget(BeveledTextFieldPainter.field_v, (byte) 91);
             SoftwareRasterizer.clearRaster();
           } else {
-            mj.field_v = new RgbSprite(var9, var10);
-            MouseInput.pushSpriteRasterTarget(mj.field_v, (byte) 125);
+            BeveledTextFieldPainter.field_v = new RgbSprite(var9, var10);
+            MouseInput.pushSpriteRasterTarget(BeveledTextFieldPainter.field_v, (byte) 125);
           }
           var12.drawRotatedAboutBilinear(112, 144, var12.field_z << 4, var12.field_C << 4, -this.field_N << 10, 4096);
           SocketArchiveNetworkClient.d((byte) -80);
-          mj.field_v.drawAdditive(var5 - var12.field_z, -var12.field_C + var6, 256);
+          BeveledTextFieldPainter.field_v.drawAdditive(var5 - var12.field_z, -var12.field_C + var6, 256);
         }
     }
 
@@ -174,7 +174,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         try {
           this.field_I = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "gm.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "gm.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -299,7 +299,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 

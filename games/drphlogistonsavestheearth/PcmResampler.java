@@ -86,7 +86,7 @@ final class PcmResampler {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -111,7 +111,7 @@ final class PcmResampler {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (hg.field_ub == lc.field_h) {
+          if (SocialContact.field_ub == PendingReflectionCheck.field_h) {
             stackIn_2_0 = null;
             return (AccountServiceResult) (stackIn_2_0);
           }
@@ -119,15 +119,15 @@ final class PcmResampler {
             stackIn_5_0 = (AccountServiceResult) null;
             return stackIn_5_0;
           }
-          if (ViewportSizingController.field_u == lc.field_h &&
+          if (ViewportSizingController.field_u == PendingReflectionCheck.field_h &&
             param0.equals(NetworkArchiveRequest.field_I)) {
-            lc.field_h = DequeWidgetContainer.field_D;
+            PendingReflectionCheck.field_h = DequeWidgetContainer.field_D;
             stackIn_9_0 = kf.field_a;
             return stackIn_9_0;
           }
           kf.field_a = null;
           NetworkArchiveRequest.field_I = param0;
-          lc.field_h = hg.field_ub;
+          PendingReflectionCheck.field_h = SocialContact.field_ub;
           stackIn_11_0 = null;
           return (AccountServiceResult) (stackIn_11_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -140,7 +140,7 @@ final class PcmResampler {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 

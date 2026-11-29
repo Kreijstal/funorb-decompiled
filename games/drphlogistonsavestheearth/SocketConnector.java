@@ -31,7 +31,7 @@ abstract class SocketConnector {
 
     abstract java.net.Socket openSocket(boolean param0) throws IOException;
 
-    final static int a(int param0, boolean param1, String param2) {
+    final static int measureMenuTextWidth(int param0, boolean param1, String param2) {
         RuntimeException var3 = null;
         int stackIn_4_0 = 0;
         int stackIn_6_0 = 0;
@@ -59,11 +59,11 @@ abstract class SocketConnector {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
-    final static String a(String param0, ResourceArchive param1, String param2, int param3, int param4) {
+    final static String formatArchiveGroupProgressById(String param0, ResourceArchive param1, String param2, int param3, int param4) {
         RuntimeException var5 = null;
         String stackIn_5_0 = null;
         String stackIn_7_0 = null;
@@ -107,7 +107,7 @@ abstract class SocketConnector {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

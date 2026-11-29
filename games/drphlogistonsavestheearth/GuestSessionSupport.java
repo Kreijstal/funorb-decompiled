@@ -3,7 +3,7 @@
  */
 final class GuestSessionSupport {
     static int field_e;
-    static sa field_c;
+    static QuickChatParameterType field_c;
     static DraggableWidgetContainer field_b;
     static boolean field_a;
     static int field_d;
@@ -11,7 +11,7 @@ final class GuestSessionSupport {
     final static void requestGuestLogin(byte param0) {
         TooltipAndWidgetTheme.setPendingDialogAction(4, 11649);
         if (param0 != 75) {
-          field_c = (sa) null;
+          field_c = (QuickChatParameterType) null;
         }
     }
 
@@ -82,7 +82,7 @@ final class GuestSessionSupport {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -96,6 +96,6 @@ final class GuestSessionSupport {
 
     static {
         field_e = -1;
-        field_c = new sa(0, 2, 2, 1);
+        field_c = new QuickChatParameterType(0, 2, 2, 1);
     }
 }

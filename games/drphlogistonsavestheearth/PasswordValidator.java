@@ -62,7 +62,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
         }
     }
 
@@ -72,7 +72,7 @@ final class PasswordValidator extends TextFieldValidator {
           this.field_u = param1;
           this.field_w = param2;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ad.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ad.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -148,20 +148,20 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_37_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_36_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_36_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(')').toString());
         }
     }
 
-    final static hg findIgnoredContactByName(String param0, int param1) {
+    final static SocialContact findIgnoredContactByName(String param0, int param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
-        hg var3 = null;
+        SocialContact var3 = null;
         String var4_ref_String = null;
         int var4 = 0;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
-        hg stackIn_12_0 = null;
+        SocialContact stackIn_12_0 = null;
         Object stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
@@ -177,12 +177,12 @@ final class PasswordValidator extends TextFieldValidator {
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (hg) (UiWidget.field_j.get((long)var2.hashCode(), -122));
+          var3 = (SocialContact) (UiWidget.field_j.get((long)var2.hashCode(), -122));
           while (true) {
             if (var3 == null) {
               var4 = -26 / ((25 - param1) / 55);
               stackIn_15_0 = null;
-              return (hg) (stackIn_15_0);
+              return (SocialContact) (stackIn_15_0);
             }
             var7 = (CharSequence) ((Object) var3.field_V);
             var4_ref_String = DequeCursor.normalizeDisplayName(125, var7);
@@ -190,7 +190,7 @@ final class PasswordValidator extends TextFieldValidator {
               var4_ref_String = var3.field_V;
             }
             if (!var4_ref_String.equals(var2)) {
-              var3 = (hg) (UiWidget.field_j.findNextByKey(-1));
+              var3 = (SocialContact) (UiWidget.field_j.findNextByKey(-1));
               continue;
             }
             break;
@@ -207,18 +207,18 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final vh getValidationStatus(int param0, String param1) {
+    final TextValidationStatus getValidationStatus(int param0, String param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
         ResourceArchive var5 = null;
-        vh stackIn_4_0 = null;
-        vh stackIn_7_0 = null;
-        vh stackIn_11_0 = null;
+        TextValidationStatus stackIn_4_0 = null;
+        TextValidationStatus stackIn_7_0 = null;
+        TextValidationStatus stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -253,7 +253,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -300,7 +300,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 

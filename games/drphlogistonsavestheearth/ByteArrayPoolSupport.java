@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ByteArrayPoolSupport {
-    static sa field_d;
+    static QuickChatParameterType field_d;
     static BitmapFont field_f;
     static String[] field_b;
     static MouseWheelInput field_e;
@@ -65,11 +65,11 @@ final class ByteArrayPoolSupport {
         byte[] var3Lifetime1Lifetime1;
         byte[] var3Lifetime2Lifetime1;
         if (100 == param1) {
-          if (0 < uf.field_k) {
-            fieldTemp$28 = uf.field_k - 1;
-            uf.field_k = uf.field_k - 1;
+          if (0 < ResourceLoadingStep.field_k) {
+            fieldTemp$28 = ResourceLoadingStep.field_k - 1;
+            ResourceLoadingStep.field_k = ResourceLoadingStep.field_k - 1;
             var2_ref_byte__ = EmailAvailabilityQuery.field_f[fieldTemp$28];
-            EmailAvailabilityQuery.field_f[uf.field_k] = null;
+            EmailAvailabilityQuery.field_f[ResourceLoadingStep.field_k] = null;
             return var2_ref_byte__;
           }
           if (param1 != 5000) {
@@ -77,8 +77,8 @@ final class ByteArrayPoolSupport {
               DualLinkNode.field_m > 0) {
               fieldTemp$25 = DualLinkNode.field_m - 1;
               DualLinkNode.field_m = DualLinkNode.field_m - 1;
-              var2_ref_byte__Lifetime4 = sj.field_c[fieldTemp$25];
-              sj.field_c[DualLinkNode.field_m] = null;
+              var2_ref_byte__Lifetime4 = HighscoreDisplayName.field_c[fieldTemp$25];
+              HighscoreDisplayName.field_c[DualLinkNode.field_m] = null;
               return var2_ref_byte__Lifetime4;
             }
             if (param0 != -16705) {
@@ -130,8 +130,8 @@ final class ByteArrayPoolSupport {
           if (DualLinkNode.field_m > 0) {
             fieldTemp$22 = DualLinkNode.field_m - 1;
             DualLinkNode.field_m = DualLinkNode.field_m - 1;
-            var2_ref_byte__Lifetime6 = sj.field_c[fieldTemp$22];
-            sj.field_c[DualLinkNode.field_m] = null;
+            var2_ref_byte__Lifetime6 = HighscoreDisplayName.field_c[fieldTemp$22];
+            HighscoreDisplayName.field_c[DualLinkNode.field_m] = null;
             return var2_ref_byte__Lifetime6;
           }
           if (param0 == -16705) {
@@ -173,8 +173,8 @@ final class ByteArrayPoolSupport {
             DualLinkNode.field_m > 0) {
             fieldTemp$2 = DualLinkNode.field_m - 1;
             DualLinkNode.field_m = DualLinkNode.field_m - 1;
-            var2_ref_byte__Lifetime1 = sj.field_c[fieldTemp$2];
-            sj.field_c[DualLinkNode.field_m] = null;
+            var2_ref_byte__Lifetime1 = HighscoreDisplayName.field_c[fieldTemp$2];
+            HighscoreDisplayName.field_c[DualLinkNode.field_m] = null;
             return var2_ref_byte__Lifetime1;
           }
           if (param0 == -16705) {
@@ -252,8 +252,8 @@ final class ByteArrayPoolSupport {
         if (DualLinkNode.field_m > 0) {
           fieldTemp$8 = DualLinkNode.field_m - 1;
           DualLinkNode.field_m = DualLinkNode.field_m - 1;
-          var2_ref_byte__Lifetime3 = sj.field_c[fieldTemp$8];
-          sj.field_c[DualLinkNode.field_m] = null;
+          var2_ref_byte__Lifetime3 = HighscoreDisplayName.field_c[fieldTemp$8];
+          HighscoreDisplayName.field_c[DualLinkNode.field_m] = null;
           return var2_ref_byte__Lifetime3;
         }
         if (param0 == -16705) {
@@ -320,12 +320,12 @@ final class ByteArrayPoolSupport {
             ByteArrayPoolSupport.acquireByteArray(-73, -118);
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "sc.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "sc.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
     static {
-        field_d = new sa(11, 0, 1, 2);
+        field_d = new QuickChatParameterType(11, 0, 1, 2);
         field_b = new String[]{"Victorus Morti", "Victorus Legioni", "Victorus Goliath", "Victorus Campus", "Pacifist Award", "Untouchable Award", "Safety Award", "Collector Award", "Anti-collector Award", "Total Destruction Award", "Earth Defender Award", "Star Defender Award", "Ultimate Defender Award", "Friend of Earth", "Victorus Ultima"};
     }
 }

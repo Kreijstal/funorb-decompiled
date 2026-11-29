@@ -60,7 +60,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -73,9 +73,9 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         int var6 = 0;
         try {
           this.field_M = param0;
-          this.field_L = new InteractiveWidget(cd.field_a, (WidgetEventListener) null);
-          this.field_L.field_l = (WidgetRenderer) ((Object) new ie());
-          var7 = AccountCredentialValue.substituteIndexedPlaceholders(5044, wk.field_l, new String[]{this.getAgreementLinkOpeningTag(88), this.getAgreementLinkClosingTag(-84)});
+          this.field_L = new InteractiveWidget(DialogTransitionPhase.field_a, (WidgetEventListener) null);
+          this.field_L.field_l = (WidgetRenderer) ((Object) new TextButtonPainter());
+          var7 = AccountCredentialValue.substituteIndexedPlaceholders(5044, DeferredGamePacket.field_l, new String[]{this.getAgreementLinkOpeningTag(88), this.getAgreementLinkClosingTag(-84)});
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(DualLinkNode.field_i, 0, 0, 0, 0, 16777215, -1, 3, 0, DualLinkNode.field_i.field_x, -1, 2147483647, true);
           this.field_Q = new RichTextWidget(var7, var4);
@@ -94,7 +94,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.addChild(this.field_L, (byte) 125);
           this.setBounds(0, 55 + (var3 + var5), 0, 16535, 300);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ih.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ih.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -123,7 +123,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -171,7 +171,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
         }
     }
 

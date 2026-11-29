@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dm extends mj {
+final class MaskedTextFieldPainter extends BeveledTextFieldPainter {
     static IndexedSprite[] field_z;
     static MusicTrack field_x;
     static ej[] field_B;
@@ -17,7 +17,7 @@ final class dm extends mj {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 > -101) {
-            dm.clearStaticReferences((byte) 96);
+            MaskedTextFieldPainter.clearStaticReferences((byte) 96);
           }
           stackIn_3_0 = qj.repeatCharacter(param1.field_p.length(), '*', -77);
           return stackIn_3_0;
@@ -31,7 +31,7 @@ final class dm extends mj {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -44,7 +44,7 @@ final class dm extends mj {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 0) {
-            dm.releaseStartupRasterResources((byte) 87);
+            MaskedTextFieldPainter.releaseStartupRasterResources((byte) 87);
           }
           stackIn_3_0 = AsyncUrlDownload.joinTextRange(param1.length, (byte) -33, 0, param1);
           return stackIn_3_0;
@@ -58,7 +58,7 @@ final class dm extends mj {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -79,14 +79,14 @@ final class dm extends mj {
           field_B = null;
           return;
         }
-        dm.clearStaticReferences((byte) 37);
+        MaskedTextFieldPainter.clearStaticReferences((byte) 37);
         field_z = null;
         field_y = null;
         field_x = null;
         field_B = null;
     }
 
-    private dm(BitmapFont param0, int param1) {
+    private MaskedTextFieldPainter(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 
@@ -101,7 +101,7 @@ final class dm extends mj {
         return 0;
     }
 
-    dm(int param0) {
+    MaskedTextFieldPainter(int param0) {
         this(DualLinkNode.field_i, param0);
     }
 

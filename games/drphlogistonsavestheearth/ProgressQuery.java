@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kc extends IntrusiveNode {
+final class ProgressQuery extends IntrusiveNode {
     static RgbSprite field_q;
     static boolean field_k;
     static ClientConnectionPhase field_n;
@@ -64,7 +64,7 @@ final class kc extends IntrusiveNode {
         ImageProducerRasterBuffer.rasterizeHalfBlendTriangle(param4, (byte) -124, param2, param5, param0, param3, param6, param1, SoftwareRasterizer.field_l);
     }
 
-    public static void a(byte param0) {
+    public static void clearProgressQuerySupportReferences(byte param0) {
         field_q = null;
         field_j = null;
         field_o = (int[][]) null;
@@ -75,7 +75,7 @@ final class kc extends IntrusiveNode {
           field_p = null;
           return;
         }
-        kc.fillTriangleHalfBlend(100, 93, 101, 72, -52, -125, 28, -79);
+        ProgressQuery.fillTriangleHalfBlend(100, 93, 101, 72, -52, -125, 28, -79);
         field_p = null;
     }
 
@@ -129,11 +129,11 @@ final class kc extends IntrusiveNode {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
-    private kc() throws Throwable {
+    private ProgressQuery() throws Throwable {
         throw new Error();
     }
 

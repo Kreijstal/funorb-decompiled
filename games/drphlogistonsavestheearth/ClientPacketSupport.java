@@ -17,27 +17,27 @@ final class ClientPacketSupport {
 
     final static void writeEncryptedPayload(PacketBuffer param0, PacketBuffer param1, java.math.BigInteger param2, java.math.BigInteger param3, int param4) {
         try {
-          hb.writeHybridEncryptedPayload(param1.payload, param3, param2, (byte) -41, param1.position, param4, param0);
+          CheckboxPainter.writeHybridEncryptedPayload(param1.payload, param3, param2, (byte) -41, param1.position, param4, param0);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "i.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "i.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
     final static void resendPendingGameProgressRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        je var4 = null;
+        AchievementSubmission var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var4 = (je) (aa.field_e.beginForward(-11151));
+          var4 = (AchievementSubmission) (aa.field_e.beginForward(-11151));
           if (param1 != 0) {
             field_c = (int[]) null;
           }
           while (var4 != null) {
             CursorBackedSecondaryDeque.writeScoreSubmissionPacket(var4, 122, param0);
-            var4 = (je) (aa.field_e.nextForward(param1 ^ 0));
+            var4 = (AchievementSubmission) (aa.field_e.nextForward(param1 ^ 0));
           }
           var2 = MenuSelectionInput.field_i.beginForward(-11151);
           while (var2 != null) {
@@ -48,7 +48,7 @@ final class ClientPacketSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2_ref), "i.D(" + param0 + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2_ref), "i.D(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -117,7 +117,7 @@ final class ClientPacketSupport {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
         }
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class hc extends of {
+class WidgetStyle extends of {
     private String field_z;
     private boolean field_ab;
     private int field_L;
@@ -43,7 +43,7 @@ class hc extends of {
     private RgbSprite[] field_ib;
     private int field_P;
 
-    private final void inheritDefinedStyleProperties(hc param0, int param1) {
+    private final void inheritDefinedStyleProperties(WidgetStyle param0, int param1) {
         RuntimeException stackIn_98_0 = null;
         StringBuilder stackIn_98_1 = null;
         String stackIn_99_2 = null;
@@ -178,7 +178,7 @@ class hc extends of {
           } else {
             stackIn_99_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_98_0), ((StringBuilder) (Object) stackIn_98_1).append(stackIn_99_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_98_0), ((StringBuilder) (Object) stackIn_98_1).append(stackIn_99_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -234,11 +234,11 @@ class hc extends of {
         }
     }
 
-    hc(long param0, hc param1) {
+    WidgetStyle(long param0, WidgetStyle param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    private hc(long param0, hc param1, int param2, int param3, int param4, int param5, String param6) {
+    private WidgetStyle(long param0, WidgetStyle param1, int param2, int param3, int param4, int param5, String param6) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -282,7 +282,7 @@ class hc extends of {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 

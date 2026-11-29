@@ -344,7 +344,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (this.field_g.field_q != null &&
                 null != this.field_g.field_q[param1]) {
                 var29 = this.field_g.field_q[param1];
-                var30 = b.whirlpoolDigest(0, 90, var5, -2 + var18.length);
+                var30 = RankingQuery.whirlpoolDigest(0, 90, var5, -2 + var18.length);
                 var11 = 0;
                 var9 = var11;
                 while (var11 < 64) {
@@ -397,7 +397,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             if (null != this.field_g.field_q &&
               this.field_g.field_q[param1] != null) {
               var27 = this.field_g.field_q[param1];
-              var28 = b.whirlpoolDigest(0, param0 - 9, var5, var18.length - 2);
+              var28 = RankingQuery.whirlpoolDigest(0, param0 - 9, var5, var18.length - 2);
               for (var9 = 0; 64 > var9; var9++) {
                 if (var27[var9] != var28[var9]) {
                   throw new RuntimeException();
@@ -602,7 +602,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 

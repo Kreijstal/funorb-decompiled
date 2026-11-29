@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hg extends hc {
+final class SocialContact extends WidgetStyle {
     String field_V;
     static int field_sb;
     String field_qb;
@@ -44,7 +44,7 @@ final class hg extends hc {
           jj.field_d = null;
           HighscoreSubmissionRequest.field_q = param4;
           DequeCursor.field_i = param1;
-          ue.field_d = param5;
+          ValidationIndicatorPainter.field_d = param5;
           StrongCacheEntry.field_z = param2;
           TextHotspotBounds.field_q = field_ub;
           return true;
@@ -76,7 +76,7 @@ final class hg extends hc {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 
@@ -96,7 +96,7 @@ final class hg extends hc {
         if (param0 <= -11) {
           return new AccountCredentialValue(IntrusiveDeque.getCurrentLoginIdentifier(-52), ByteStorage.b((byte) -94));
         }
-        hg.reverseLowBits(-53, 13, (byte) 24);
+        SocialContact.reverseLowBits(-53, 13, (byte) 24);
         return new AccountCredentialValue(IntrusiveDeque.getCurrentLoginIdentifier(-52), ByteStorage.b((byte) -94));
     }
 
@@ -123,7 +123,7 @@ final class hg extends hc {
             }
             ti.updateBrowserNavigationLinks((byte) -101, param0);
           } catch (RuntimeException runtimeException) {
-            throw ie.wrapClientException((Throwable) ((Object) runtimeException), "hg.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "hg.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -132,14 +132,14 @@ final class hg extends hc {
         }
     }
 
-    hg() {
-        super(0L, (hc) null);
+    SocialContact() {
+        super(0L, (WidgetStyle) null);
     }
 
     final static void resetLoginPanelWithAccountName(byte param0) {
-        cd.replaceLoginPanel(HighscoreSubmissionRequest.field_q, param0 - 170, (String) null);
+        DialogTransitionPhase.replaceLoginPanel(HighscoreSubmissionRequest.field_q, param0 - 170, (String) null);
         if (param0 != 47) {
-          hg.releaseDeclaredStaticReferences(105);
+          SocialContact.releaseDeclaredStaticReferences(105);
         }
     }
 
@@ -165,7 +165,7 @@ final class hg extends hc {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var3), "hg.M(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var3), "hg.M(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 

@@ -43,11 +43,11 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawBeveledWidgetBorder(int param0, int param1, int param2, int param3, int param4) {
         int var7 = 0;
         int var5_int = 0;
         int var6 = 0;
@@ -81,7 +81,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var5), "aj.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var5), "aj.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -119,7 +119,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             }
             ti.updateBrowserNavigationLinks((byte) -101, param0);
           } catch (RuntimeException runtimeException) {
-            throw ie.wrapClientException((Throwable) ((Object) runtimeException), "aj.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "aj.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -138,7 +138,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (null != DequeWidgetContainer.field_G) {
             th.field_e = 0;
             ConfirmedEmailAvailabilityValidator.field_q = param0.getX();
-            mj.field_u = param0.getY();
+            BeveledTextFieldPainter.field_u = param0.getY();
             UsernameLoginCredentials.field_j = true;
           }
           return;
@@ -152,7 +152,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -166,7 +166,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (DequeWidgetContainer.field_G != null) {
             th.field_e = 0;
             ConfirmedEmailAvailabilityValidator.field_q = param0.getX();
-            mj.field_u = param0.getY();
+            BeveledTextFieldPainter.field_u = param0.getY();
             UsernameLoginCredentials.field_j = true;
           }
           return;
@@ -180,7 +180,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -189,11 +189,11 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (DequeWidgetContainer.field_G != null) {
             th.field_e = 0;
             ConfirmedEmailAvailabilityValidator.field_q = param0.getX();
-            mj.field_u = param0.getY();
+            BeveledTextFieldPainter.field_u = param0.getY();
             UsernameLoginCredentials.field_j = true;
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "aj.mouseEntered(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "aj.mouseEntered(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -238,7 +238,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -248,7 +248,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             param0.consume();
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "aj.mouseClicked(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "aj.mouseClicked(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -257,11 +257,11 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (null != DequeWidgetContainer.field_G) {
             th.field_e = 0;
             ConfirmedEmailAvailabilityValidator.field_q = -1;
-            mj.field_u = -1;
+            BeveledTextFieldPainter.field_u = -1;
             UsernameLoginCredentials.field_j = true;
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "aj.mouseExited(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "aj.mouseExited(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -279,7 +279,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (null != DequeWidgetContainer.field_G) {
             th.field_e = 0;
             ee.field_d = param0.getX();
-            fj.field_j = param0.getY();
+            AchievementNotification.field_j = param0.getY();
             InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
             if (javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               GameProgressQuery.field_h = 2;
@@ -311,7 +311,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -323,7 +323,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             field_d = -91;
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "aj.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "aj.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

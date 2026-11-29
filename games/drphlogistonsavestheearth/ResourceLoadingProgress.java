@@ -4,7 +4,7 @@
 final class ResourceLoadingProgress {
     private int field_f;
     private int field_b;
-    private uf[] field_j;
+    private ResourceLoadingStep[] field_j;
     static PlatformTaskDispatcher field_d;
     static ResourceArchive field_g;
     float field_a;
@@ -27,9 +27,9 @@ final class ResourceLoadingProgress {
     }
 
     final boolean pollResourceLoading(int param0) {
-        uf var2;
+        ResourceLoadingStep var2;
         int var3;
-        uf var4;
+        ResourceLoadingStep var4;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param0 != -11255) {
           return true;
@@ -63,7 +63,7 @@ final class ResourceLoadingProgress {
         return true;
     }
 
-    private final void updateDisplayedLoadProgress(uf param0, int param1, byte param2) {
+    private final void updateDisplayedLoadProgress(ResourceLoadingStep param0, int param1, byte param2) {
         float var4_float = 0.0f;
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
@@ -93,7 +93,7 @@ final class ResourceLoadingProgress {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -118,7 +118,7 @@ final class ResourceLoadingProgress {
     final static void shutDownDisplayAndSession(byte param0) {
         ClientDisplaySupport.exitFullscreen(6);
         if (DiskCacheWorker.field_g != null) {
-          hb.detachCanvasInputListeners(param0 ^ -72, DiskCacheWorker.field_g);
+          CheckboxPainter.detachCanvasInputListeners(param0 ^ -72, DiskCacheWorker.field_g);
           oe.clearSharedKeyboardHandler(-19495);
           CachedArchiveSource.clearMouseInputHandler(-86);
           MouseWheelInput.closeArchiveAndCacheServices((byte) -120);

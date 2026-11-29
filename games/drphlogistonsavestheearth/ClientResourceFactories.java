@@ -57,7 +57,7 @@ final class ClientResourceFactories {
             } else {
               stackIn_7_2 = "{...}";
             }
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param3).append(')').toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -80,7 +80,7 @@ final class ClientResourceFactories {
 
     final static void refreshStoryMenuOptions(byte param0) {
         int var1 = 2 != LevelProjectile.field_b ? 24 : 23;
-        ul.field_j[3] = new int[]{6, var1};
+        GameMenuLayout.field_j[3] = new int[]{6, var1};
         int var2 = th.field_a[3].field_e.field_f;
         th.field_a[3] = new GameMenuPage(3);
         if (param0 >= -24) {
@@ -160,7 +160,7 @@ final class ClientResourceFactories {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

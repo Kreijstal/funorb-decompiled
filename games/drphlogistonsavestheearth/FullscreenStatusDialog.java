@@ -25,7 +25,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           var3 = null;
           if (rk.field_b != param1) {
-            if (param1 == uf.field_a) {
+            if (param1 == ResourceLoadingStep.field_a) {
               var3 = RichTextLayout.field_f;
               this.field_k = this.field_k + 10;
               if (DefaultTextWidgetRenderer.b(-1)) {
@@ -66,11 +66,11 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
-    public static void n(int param0) {
+    public static void clearGameArtworkReferences(int param0) {
         field_lb = null;
         field_ib = null;
         if (param0 != 1) {
@@ -107,7 +107,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -182,7 +182,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var7), "ae.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var7), "ae.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -200,7 +200,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param1, param0);
-          var4.field_l = (WidgetRenderer) ((Object) new ie());
+          var4.field_l = (WidgetRenderer) ((Object) new TextButtonPainter());
           var5 = this.field_k - 6;
           this.field_k = this.field_k + 38;
           var4.setBounds(var5, 30, 15, 16535, -14 + this.field_w - 16);
@@ -228,7 +228,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(')').toString());
         }
     }
 

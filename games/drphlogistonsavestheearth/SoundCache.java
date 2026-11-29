@@ -15,7 +15,7 @@ final class SoundCache {
         AppletSessionSupport.field_a = false;
         MouseWheelInput.field_c = false;
         TooltipAndWidgetTheme.setPendingDialogAction(-1, 11649);
-        lc.field_h = DequeWidgetContainer.field_D;
+        PendingReflectionCheck.field_h = DequeWidgetContainer.field_D;
         TextHotspotBounds.field_q = DequeWidgetContainer.field_D;
         if (param0 == -107) {
           return;
@@ -80,11 +80,11 @@ final class SoundCache {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param3).append(')').toString());
         }
     }
 
-    final static void a(boolean param0) {
+    final static void initializeLogoRasterization(boolean param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;
@@ -98,7 +98,7 @@ final class SoundCache {
             field_g = (IndexedSprite[]) null;
           }
           RasterProjectionViewport.syncViewportToRasterClip();
-          b.field_m = 11;
+          RankingQuery.field_m = 11;
           fc.field_b = new int[260];
           for (var1_int = 0; 256 > var1_int; var1_int++) {
             var2 = 15.0;
@@ -114,7 +114,7 @@ final class SoundCache {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "cf.E(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "cf.E(" + param0 + ')');
         }
     }
 
@@ -175,7 +175,7 @@ final class SoundCache {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -224,7 +224,7 @@ final class SoundCache {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -235,7 +235,7 @@ final class SoundCache {
           this.field_h = param1;
           this.field_d = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "cf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "cf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -267,7 +267,7 @@ final class SoundCache {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 

@@ -207,8 +207,8 @@ final class LevelProjectile {
                 } else {
                   var14 = var14 - 0.05;
                 }
-                this.field_c = var6 * ji.sampleCosine(65535, var14);
-                this.field_z = DequeWidgetContainer.sampleSine(var14, 32768) * var6;
+                this.field_c = var6 * ji.sampleSine(65535, var14);
+                this.field_z = DequeWidgetContainer.sampleCosine(var14, 32768) * var6;
                 this.field_j[0].advanceAndEmitTrailParticle((int)this.field_m + this.field_u, 7, 6291456, 120, 1, (int)this.field_i + this.field_q);
                 this.field_j[1].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m + 2, 7, 48, -120, 1, (int)this.field_i + this.field_q);
                 this.field_j[2].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m, 7, 6291456, param0 - 16395, 1, this.field_q + ((int)this.field_i + 2));
@@ -269,18 +269,18 @@ final class LevelProjectile {
         RegistrationAgreementPane.field_O[10] = 56;
         AlphaWidgetContainer.defineMenuPageLayout(new int[]{5}, 390, 275, 4, 455, 30, (byte) 123);
         th.field_a[4] = new GameMenuPage(4);
-        ul.field_j[9] = new int[]{2, 5};
+        GameMenuLayout.field_j[9] = new int[]{2, 5};
         th.field_a[9] = new GameMenuPage(9);
         AlphaWidgetContainer.defineMenuPageLayout(new int[]{35, 36, 37, 6}, 385, 200, 2, 540, 30, (byte) 124);
         th.field_a[2] = new GameMenuPage(2);
         AlphaWidgetContainer.defineMenuPageLayout(new int[]{5}, 390, 200, 12, 455, 30, (byte) 119);
         th.field_a[12] = new GameMenuPage(12);
-        ul.field_b[10] = ul.field_b[4];
-        ul.field_j[10] = new int[]{5, 26, 27, 28, 29, 30, 31, 32, 33, 34};
-        ul.field_i[10] = ul.field_b[10] + cb.field_b.stringWidth(hg.field_ob[10]);
+        GameMenuLayout.field_b[10] = GameMenuLayout.field_b[4];
+        GameMenuLayout.field_j[10] = new int[]{5, 26, 27, 28, 29, 30, 31, 32, 33, 34};
+        GameMenuLayout.field_i[10] = GameMenuLayout.field_b[10] + cb.field_b.stringWidth(SocialContact.field_ob[10]);
         th.field_a[10] = new GameMenuPage(10);
-        if (0 < hb.field_g &&
-          ea.isFullscreenAvailable(ResourceLoadingProgress.field_d, 0)) {
+        if (0 < CheckboxPainter.field_g &&
+          GameplayHudResources.isFullscreenAvailable(ResourceLoadingProgress.field_d, 0)) {
           AlphaWidgetContainer.defineMenuPageLayout(new int[]{1, 3, 10, 11, 4, 19, 7}, 200, 200, 1, 540, 30, (byte) 122);
           th.field_a[1] = new GameMenuPage(1);
         }

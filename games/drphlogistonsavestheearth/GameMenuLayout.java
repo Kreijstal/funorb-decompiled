@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ul {
+final class GameMenuLayout {
     static int field_d;
     static String field_g;
     static int[] field_e;
@@ -26,7 +26,7 @@ final class ul {
           field_b = null;
           return;
         }
-        ul.clearStaticReferences((byte) -79);
+        GameMenuLayout.clearStaticReferences((byte) -79);
         field_f = null;
         field_e = null;
         field_g = null;

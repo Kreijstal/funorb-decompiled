@@ -40,7 +40,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           param3.prepareImage(this.field_h, (java.awt.image.ImageObserver) (this));
           this.setAsRasterTarget(119);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "fa.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "fa.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -49,7 +49,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         if (param0 != 0) {
           field_k = (IndexedSprite[]) null;
         }
-        stackIn_6_0 = (null != hg.field_S) && (hg.field_S.getTopOpenDialog(param0 + 110) != null);
+        stackIn_6_0 = (null != SocialContact.field_S) && (SocialContact.field_S.getTopOpenDialog(param0 + 110) != null);
         return stackIn_6_0;
     }
 
@@ -74,7 +74,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -82,7 +82,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         try {
           this.addConsumer(param0);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "fa.startProduction(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "fa.startProduction(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -117,7 +117,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           param0.setColorModel(this.field_i);
           param0.setHints(14);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "fa.addConsumer(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "fa.addConsumer(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -139,7 +139,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -165,7 +165,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             this.isConsumer((java.awt.image.ImageConsumer) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "fa.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "fa.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -361,7 +361,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           } else {
             stackIn_78_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_77_0), ((StringBuilder) (Object) stackIn_77_1).append(stackIn_78_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_77_0), ((StringBuilder) (Object) stackIn_77_1).append(stackIn_78_2).append(')').toString());
         }
     }
 

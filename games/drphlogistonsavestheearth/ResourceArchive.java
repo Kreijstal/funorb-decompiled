@@ -10,7 +10,7 @@ final class ResourceArchive {
     private Object[] field_h;
     private ArchiveIndex field_b;
     private Object[][] field_a;
-    static sa field_d;
+    static QuickChatParameterType field_d;
     static double[] field_f;
     static IndexedSprite[][] field_g;
 
@@ -220,7 +220,7 @@ final class ResourceArchive {
             stackIn_35_0 = var11_ref_RuntimeException;
             stackIn_35_1 = new StringBuilder();
             stackIn_36_2 = (param3 != null);
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(th.computeCrc32Prefix(var9, (byte) 127, var9.length)).append(" ").append(th.computeCrc32Prefix(var9, (byte) 125, -2 + var9.length)).append(" ").append(this.field_b.field_j[param2]).append(" ").append(this.field_b.field_p).toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(th.computeCrc32Prefix(var9, (byte) 127, var9.length)).append(" ").append(th.computeCrc32Prefix(var9, (byte) 125, -2 + var9.length)).append(" ").append(this.field_b.field_j[param2]).append(" ").append(this.field_b.field_p).toString());
           }
           if (this.field_c) {
             this.field_h[param2] = null;
@@ -346,7 +346,7 @@ final class ResourceArchive {
           } else {
             stackIn_106_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_105_0), ((StringBuilder) (Object) stackIn_105_1).append(stackIn_106_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_105_0), ((StringBuilder) (Object) stackIn_105_1).append(stackIn_106_2).append(')').toString());
         }
     }
 
@@ -381,7 +381,7 @@ final class ResourceArchive {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -444,7 +444,7 @@ final class ResourceArchive {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) (stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) (stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -480,7 +480,7 @@ final class ResourceArchive {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -563,7 +563,7 @@ final class ResourceArchive {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -690,7 +690,7 @@ final class ResourceArchive {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -718,8 +718,8 @@ final class ResourceArchive {
         throw new RuntimeException();
     }
 
-    final static mk createTerrainProfileBuffer(byte param0) {
-        mk var1 = new mk();
+    final static LevelDefinition createTerrainProfileBuffer(byte param0) {
+        LevelDefinition var1 = new LevelDefinition();
         int var2 = -124 % ((param0 + 13) / 44);
         var1.field_h = new int[1440000];
         return var1;
@@ -765,7 +765,7 @@ final class ResourceArchive {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -802,7 +802,7 @@ final class ResourceArchive {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -839,7 +839,7 @@ final class ResourceArchive {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -868,7 +868,7 @@ final class ResourceArchive {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -926,7 +926,7 @@ final class ResourceArchive {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -965,18 +965,18 @@ final class ResourceArchive {
               }
             }
             if (InteractiveWidget.field_C == 2) {
-              ea.field_a = new BufferedSocket((java.net.Socket) (IterableNodeHashTable.field_e.result), MouseWheelInput.field_e);
+              GameplayHudResources.field_a = new BufferedSocket((java.net.Socket) (IterableNodeHashTable.field_e.result), MouseWheelInput.field_e);
               var3 = new PacketBuffer(13);
               FullscreenFocusCanvas.writeClientVersionHeader(tb.field_a, IntrusiveNode.field_c, 26800, AccountNameAvailabilityValidator.field_q, var3);
               var3.writeByte(15, (byte) -92);
               var3.writeInt(TextLineMetrics.field_j, (byte) 107);
-              ea.field_a.queueWrite(13, -30537, var3.payload, 0);
+              GameplayHudResources.field_a.queueWrite(13, -30537, var3.payload, 0);
               InteractiveWidget.field_C = InteractiveWidget.field_C + 1;
               BoundedRandomAccessFile.field_a = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) + 30000L;
             }
             if (3 == InteractiveWidget.field_C) {
-              if (0 < ea.field_a.availableBytes((byte) 41)) {
-                var1_int = ea.field_a.readSingleByte(-125);
+              if (0 < GameplayHudResources.field_a.availableBytes((byte) 41)) {
+                var1_int = GameplayHudResources.field_a.readSingleByte(-125);
                 if (var1_int != 0) {
                   stackIn_27_0 = uj.a((byte) 85, var1_int);
                   return stackIn_27_0;
@@ -996,8 +996,8 @@ final class ResourceArchive {
             if (InteractiveWidget.field_C != 4) {
               return -1;
             }
-            p.field_a.attachSocket(ea.field_a, uf.field_i, (byte) -102);
-            ea.field_a = null;
+            p.field_a.attachSocket(GameplayHudResources.field_a, ResourceLoadingStep.field_i, (byte) -102);
+            GameplayHudResources.field_a = null;
             InteractiveWidget.field_C = 0;
             IterableNodeHashTable.field_e = null;
             stackIn_34_0 = 0;
@@ -1025,12 +1025,12 @@ final class ResourceArchive {
           this.field_c = param1 ? true : false;
           this.field_i = param2;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "vj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "vj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
     static {
-        field_d = new sa(15, 0, 1, 0);
+        field_d = new QuickChatParameterType(15, 0, 1, 0);
         field_f = new double[2];
         field_g = new IndexedSprite[77][];
     }

@@ -38,7 +38,7 @@ final class ClientDisplaySupport {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -48,7 +48,7 @@ final class ClientDisplaySupport {
           if (null == ArchiveSourceManager.field_l) {
             return;
           }
-          hb.detachCanvasInputListeners(-5, ArchiveSourceManager.field_l);
+          CheckboxPainter.detachCanvasInputListeners(-5, ArchiveSourceManager.field_l);
           ArchiveSourceManager.field_l.exitFullscreen(ResourceLoadingProgress.field_d, true);
           ArchiveSourceManager.field_l = null;
           if (null != DraggableWidgetContainer.field_V) {
@@ -60,7 +60,7 @@ final class ClientDisplaySupport {
         if (null == ArchiveSourceManager.field_l) {
           return;
         }
-        hb.detachCanvasInputListeners(-5, ArchiveSourceManager.field_l);
+        CheckboxPainter.detachCanvasInputListeners(-5, ArchiveSourceManager.field_l);
         ArchiveSourceManager.field_l.exitFullscreen(ResourceLoadingProgress.field_d, true);
         ArchiveSourceManager.field_l = null;
         if (null != DraggableWidgetContainer.field_V) {
@@ -85,7 +85,7 @@ final class ClientDisplaySupport {
     }
 
     final static void a(byte param0) {
-        kc var1 = (kc) (StrongCacheEntry.field_C.beginForward(-11151));
+        ProgressQuery var1 = (ProgressQuery) (StrongCacheEntry.field_C.beginForward(-11151));
         if (var1 == null) {
           eg.closeClientSocket((byte) 126);
           return;

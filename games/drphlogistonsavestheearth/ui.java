@@ -52,12 +52,12 @@ final class ui {
             var4 = DequeCursor.normalizeDisplayName(param2 - 111, param1);
             if (var4 != null &&
               1 <= var4.length()) {
-              if (!je.isAccountNameSeparator(var4.charAt(0), param2 + 116) &&
-                !je.isAccountNameSeparator(var4.charAt(-1 + var4.length()), param2 + 103)) {
+              if (!AchievementSubmission.isAccountNameSeparator(var4.charAt(0), param2 + 116) &&
+                !AchievementSubmission.isAccountNameSeparator(var4.charAt(-1 + var4.length()), param2 + 103)) {
                 var5 = 0;
                 for (var6 = 0; param1.length() > var6; var6++) {
                   var7 = param1.charAt(var6);
-                  if (!je.isAccountNameSeparator((char) var7, param2 ^ -126)) {
+                  if (!AchievementSubmission.isAccountNameSeparator((char) var7, param2 ^ -126)) {
                     var5 = 0;
                   } else {
                     var5++;
@@ -92,22 +92,22 @@ final class ui {
           } else {
             stackIn_39_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param2).append(')').toString());
         }
     }
 
     final static void initializeStartupLogoAnimation(PcmStreamMixer param0, byte param1, int param2, ResourceArchive param3) {
         try {
-          wk.field_i = AccountNameAvailabilityValidator.d((byte) 9) * param2 / 1000;
-          c.loadStartupLogoAudio(false, param3);
+          DeferredGamePacket.field_i = AccountNameAvailabilityValidator.d((byte) 9) * param2 / 1000;
+          MultiplierPickupSprites.loadStartupLogoAudio(false, param3);
           int var4_int = 17 / ((28 - param1) / 32);
           UiWidget.loadStartupLogoMeshes(param3, false);
-          ea.loadStartupFinalFrameSlices(0, param3);
-          SoundCache.a(false);
+          GameplayHudResources.loadStartupFinalFrameSlices(0, param3);
+          SoundCache.initializeLogoRasterization(false);
           StartupPresentation.b((byte) 104);
-          vb.field_n = -wk.field_i + 0;
+          HighscoreTableRequest.field_n = -DeferredGamePacket.field_i + 0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ui.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ui.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

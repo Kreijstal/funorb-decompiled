@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class nc extends InteractiveWidget {
+final class CheckboxWidget extends InteractiveWidget {
     static RgbSprite field_M;
     static boolean[][] field_J;
     static QuickChatPhraseRepository field_O;
@@ -12,12 +12,12 @@ final class nc extends InteractiveWidget {
     static IndexedSprite[] field_I;
     static RgbSprite field_K;
 
-    private nc(String param0, WidgetRenderer param1, WidgetEventListener param2) {
+    private CheckboxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
           this.field_l = MutableModelMesh.field_Q.field_h;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "nc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "nc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -26,21 +26,21 @@ final class nc extends InteractiveWidget {
         super.activateFromInput(param0, param1, param2, param3);
     }
 
-    private nc(String param0, WidgetEventListener param1) {
+    private CheckboxWidget(String param0, WidgetEventListener param1) {
         this(param0, MutableModelMesh.field_Q.field_b, param1);
         try {
           this.field_l = MutableModelMesh.field_Q.field_h;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "nc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "nc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    nc(String param0, WidgetEventListener param1, boolean param2) {
+    CheckboxWidget(String param0, WidgetEventListener param1, boolean param2) {
         this(param0, param1);
         try {
           this.field_A = param2 ? true : false;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "nc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "nc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -74,12 +74,12 @@ final class nc extends InteractiveWidget {
           Object var11 = null;
           ObjectInputStream var12 = null;
           int var13 = 0;
-          lc var14 = null;
+          PendingReflectionCheck var14 = null;
           Object var16 = null;
           Object var17 = null;
           Object var18 = null;
           java.lang.reflect.Field var18_ref = null;
-          lc var19 = null;
+          PendingReflectionCheck var19 = null;
           java.lang.reflect.Field var20 = null;
           Object var22 = null;
           Object var23 = null;
@@ -96,7 +96,7 @@ final class nc extends InteractiveWidget {
           var23 = null;
           var13 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
           try {
-            var14 = (lc) (AgeValidator.field_t.beginForward(-11151));
+            var14 = (PendingReflectionCheck) (AgeValidator.field_t.beginForward(-11151));
             var19 = var14;
             if (var19 == null) {
               return;
@@ -244,7 +244,7 @@ final class nc extends InteractiveWidget {
             } else {
               stackIn_67_2 = "{...}";
             }
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_66_0), ((StringBuilder) (Object) stackIn_66_1).append(stackIn_67_2).append(')').toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_66_0), ((StringBuilder) (Object) stackIn_66_1).append(stackIn_67_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -307,7 +307,7 @@ final class nc extends InteractiveWidget {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -321,7 +321,7 @@ final class nc extends InteractiveWidget {
           WeightedReferenceCache.field_a = new ProgressMessageDialog(PcmResampler.field_c, AccountAndArchiveServices.field_e, param0, AppletSessionSupport.field_a, CursorBackedSecondaryDeque.field_b);
           PcmResampler.field_c.showDialog((byte) -110, (UiWidget) (WeightedReferenceCache.field_a));
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "nc.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "nc.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

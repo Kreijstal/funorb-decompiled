@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wk extends IntrusiveNode {
+final class DeferredGamePacket extends IntrusiveNode {
     static int field_i;
     static String field_h;
     static IndexedSprite[] field_m;
@@ -28,13 +28,13 @@ final class wk extends IntrusiveNode {
         field_l = null;
     }
 
-    wk(long param0, int param1, byte[] param2) {
+    DeferredGamePacket(long param0, int param1, byte[] param2) {
         try {
           this.field_k = param0;
           this.field_j = param2;
           this.field_n = param1;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "wk.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "wk.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

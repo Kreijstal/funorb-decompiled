@@ -13,7 +13,7 @@ final class tb {
           param1.removeFocusListener(ji.field_c);
           ValidationStatusIcon.field_O = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "tb.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "tb.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -31,7 +31,7 @@ final class tb {
           return LevelImpactEffect.field_o;
         }
         if (!AccountCreationResultPanel.field_Jb.tryLoadGroupByName(255, "commonui")) {
-          return sa.field_b + " - " + AccountCreationResultPanel.field_Jb.getGroupLoadPercentByName(10461, "commonui") + "%";
+          return QuickChatParameterType.field_b + " - " + AccountCreationResultPanel.field_Jb.getGroupLoadPercentByName(10461, "commonui") + "%";
         }
         if (!ResourceLoadingProgress.field_i.ensureIndexLoaded(0)) {
           return ByteStorage.field_d;

@@ -29,7 +29,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           this.field_R = param0;
           this.field_J = 0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "bd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "bd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -74,42 +74,42 @@ abstract class ModalDialog extends DequeWidgetContainer {
           }
           return;
         }
-        if (uk.field_f == null) {
-          uk.field_f = new RgbSprite(this.field_w, this.field_k);
-          MouseInput.pushSpriteRasterTarget(uk.field_f, (byte) 79);
+        if (HyperlinkPainter.field_f == null) {
+          HyperlinkPainter.field_f = new RgbSprite(this.field_w, this.field_k);
+          MouseInput.pushSpriteRasterTarget(HyperlinkPainter.field_f, (byte) 79);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, param2 ^ -68, 0);
           super.drawWidget(-param0 - this.field_o, param1, param2, -this.field_m - param3);
           SocketArchiveNetworkClient.d((byte) -106);
-          uk.field_f.drawWithOpacity(param0 + this.field_o, param3 + this.field_m, this.field_J);
+          HyperlinkPainter.field_f.drawWithOpacity(param0 + this.field_o, param3 + this.field_m, this.field_J);
           return;
         }
-        if (this.field_w > uk.field_f.field_y) {
-          uk.field_f = new RgbSprite(this.field_w, this.field_k);
-          MouseInput.pushSpriteRasterTarget(uk.field_f, (byte) 79);
+        if (this.field_w > HyperlinkPainter.field_f.field_y) {
+          HyperlinkPainter.field_f = new RgbSprite(this.field_w, this.field_k);
+          MouseInput.pushSpriteRasterTarget(HyperlinkPainter.field_f, (byte) 79);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, param2 ^ -68, 0);
           super.drawWidget(-param0 - this.field_o, param1, param2, -this.field_m - param3);
           SocketArchiveNetworkClient.d((byte) -106);
-          uk.field_f.drawWithOpacity(param0 + this.field_o, param3 + this.field_m, this.field_J);
+          HyperlinkPainter.field_f.drawWithOpacity(param0 + this.field_o, param3 + this.field_m, this.field_J);
           return;
         }
-        if (uk.field_f.field_w < this.field_k) {
-          uk.field_f = new RgbSprite(this.field_w, this.field_k);
-          MouseInput.pushSpriteRasterTarget(uk.field_f, (byte) 79);
+        if (HyperlinkPainter.field_f.field_w < this.field_k) {
+          HyperlinkPainter.field_f = new RgbSprite(this.field_w, this.field_k);
+          MouseInput.pushSpriteRasterTarget(HyperlinkPainter.field_f, (byte) 79);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, param2 ^ -68, 0);
           super.drawWidget(-param0 - this.field_o, param1, param2, -this.field_m - param3);
           SocketArchiveNetworkClient.d((byte) -106);
-          uk.field_f.drawWithOpacity(param0 + this.field_o, param3 + this.field_m, this.field_J);
+          HyperlinkPainter.field_f.drawWithOpacity(param0 + this.field_o, param3 + this.field_m, this.field_J);
           return;
         }
-        MouseInput.pushSpriteRasterTarget(uk.field_f, (byte) 79);
+        MouseInput.pushSpriteRasterTarget(HyperlinkPainter.field_f, (byte) 79);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, param2 ^ -68, 0);
         super.drawWidget(-param0 - this.field_o, param1, param2, -this.field_m - param3);
         SocketArchiveNetworkClient.d((byte) -106);
-        uk.field_f.drawWithOpacity(param0 + this.field_o, param3 + this.field_m, this.field_J);
+        HyperlinkPainter.field_f.drawWithOpacity(param0 + this.field_o, param3 + this.field_m, this.field_J);
     }
 
     public static void releaseDeclaredStaticReferences(byte param0) {

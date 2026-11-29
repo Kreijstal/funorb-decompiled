@@ -21,7 +21,7 @@ abstract class AwtRasterBuffer {
         return AppletSessionSupport.field_a;
     }
 
-    final static boolean shouldAdvancePastRosterEntry(hg param0, byte param1, hg param2) {
+    final static boolean shouldAdvancePastRosterEntry(SocialContact param0, byte param1, SocialContact param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_18_0 = null;
@@ -68,7 +68,7 @@ abstract class AwtRasterBuffer {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 
@@ -128,8 +128,8 @@ abstract class AwtRasterBuffer {
           field_d = null;
           return;
         }
-        hg var2 = (hg) null;
-        AwtRasterBuffer.shouldAdvancePastRosterEntryWithIntGuard((hg) null, -50, (hg) null);
+        SocialContact var2 = (SocialContact) null;
+        AwtRasterBuffer.shouldAdvancePastRosterEntryWithIntGuard((SocialContact) null, -50, (SocialContact) null);
         field_b = null;
         field_c = null;
         field_a = null;
@@ -154,7 +154,7 @@ abstract class AwtRasterBuffer {
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */
-    final static boolean shouldAdvancePastRosterEntryWithIntGuard(hg param0, int param1, hg param2) {
+    final static boolean shouldAdvancePastRosterEntryWithIntGuard(SocialContact param0, int param1, SocialContact param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_18_0 = null;
@@ -201,7 +201,7 @@ abstract class AwtRasterBuffer {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 }

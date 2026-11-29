@@ -22,8 +22,8 @@ final class DequeCursor {
           return null;
         }
         if (param0 >= -66) {
-          kc var3 = (kc) null;
-          DequeCursor.writeProgressQueryPacket(58, (kc) null, -74);
+          ProgressQuery var3 = (ProgressQuery) null;
+          DequeCursor.writeProgressQueryPacket(58, (ProgressQuery) null, -74);
         }
         this.field_g = var2.next;
         return var2;
@@ -65,11 +65,11 @@ final class DequeCursor {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static void writeProgressQueryPacket(int param0, kc param1, int param2) {
+    final static void writeProgressQueryPacket(int param0, ProgressQuery param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = WhirlpoolHasher.field_p;
@@ -80,7 +80,7 @@ final class DequeCursor {
           }
           var3.writeShort(param1.field_h, -17402);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "rh.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "rh.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -122,7 +122,7 @@ final class DequeCursor {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -155,7 +155,7 @@ final class DequeCursor {
           var2_int = 0;
           var3 = param1.length();
           while (var3 > var2_int) {
-            if (je.isAccountNameSeparator(param1.charAt(var2_int), 90)) {
+            if (AchievementSubmission.isAccountNameSeparator(param1.charAt(var2_int), 90)) {
               var2_int++;
               continue;
             }
@@ -163,7 +163,7 @@ final class DequeCursor {
           }
           var4 = 113 / ((60 - param0) / 54);
           while (var3 > var2_int) {
-            if (je.isAccountNameSeparator(param1.charAt(var3 - 1), 89)) {
+            if (AchievementSubmission.isAccountNameSeparator(param1.charAt(var3 - 1), 89)) {
               var3--;
               continue;
             }
@@ -180,8 +180,8 @@ final class DequeCursor {
           var6 = new StringBuilder(var5);
           for (var7 = var2_int; var7 < var3; var7++) {
             var8 = param1.charAt(var7);
-            if (ue.a((char) var8, (byte) 78)) {
-              var9 = lc.normalizeAccountNameCharacter(249, (char) var8);
+            if (ValidationIndicatorPainter.isAllowedDisplayNameCharacter((char) var8, (byte) 78)) {
+              var9 = PendingReflectionCheck.normalizeAccountNameCharacter(249, (char) var8);
               if (var9 != 0) {
                 discarded$0 = var6.append((char) var9);
               }
@@ -203,7 +203,7 @@ final class DequeCursor {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
         }
     }
 
@@ -224,7 +224,7 @@ final class DequeCursor {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "rh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "rh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

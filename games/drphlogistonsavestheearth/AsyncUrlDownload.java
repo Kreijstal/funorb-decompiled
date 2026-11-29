@@ -87,7 +87,7 @@ final class AsyncUrlDownload implements Runnable {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
         }
     }
 
@@ -197,7 +197,7 @@ final class AsyncUrlDownload implements Runnable {
               var3 = var4.getOutputStream();
               var3.write(17);
               var5 = (CharSequence) ((Object) ("JAGGRAB " + this.field_d.getFile() + "\n\n"));
-              var3.write(b.encodeCp1252Bytes((byte) -120, var5));
+              var3.write(RankingQuery.encodeCp1252Bytes((byte) -120, var5));
               this.field_a = new DataInputStream(var4.getInputStream());
             }
             this.field_j.position = 0;
@@ -257,7 +257,7 @@ final class AsyncUrlDownload implements Runnable {
           this.field_d = param1;
           this.field_j = new PacketBuffer(param2);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "fi.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "fi.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

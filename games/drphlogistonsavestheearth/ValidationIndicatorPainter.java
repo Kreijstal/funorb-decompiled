@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ue implements WidgetRenderer {
+final class ValidationIndicatorPainter implements WidgetRenderer {
     static String field_d;
     static int field_b;
     static NineSliceFrame field_a;
     static String field_c;
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAllowedDisplayNameCharacter(char param0, byte param1) {
         char[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -62,13 +62,13 @@ final class ue implements WidgetRenderer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2_ref), "ue.D(" + param0 + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2_ref), "ue.D(" + param0 + ',' + param1 + ')');
         }
     }
 
-    final static void a(boolean param0) {
+    final static void releaseValidationPainterResources(boolean param0) {
         if (param0) {
-          ue.clearStaticReferences(19);
+          ValidationIndicatorPainter.clearStaticReferences(19);
         }
     }
 
@@ -96,7 +96,7 @@ final class ue implements WidgetRenderer {
           }
           var6_int = param2.field_o + param4;
           var7 = param2.field_m + param3;
-          MouseInput.a(param2.field_w, var6_int, var7, param2.field_k, 106);
+          MouseInput.drawBeveledWidgetBorder(param2.field_w, var6_int, var7, param2.field_k, 106);
           var8 = MutableModelMesh.field_n[1];
           if (param2 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param2)).field_A) {
@@ -116,7 +116,7 @@ final class ue implements WidgetRenderer {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -128,7 +128,7 @@ final class ue implements WidgetRenderer {
         int var6;
         var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         var2 = 0;
-        var3 = vb.field_n;
+        var3 = HighscoreTableRequest.field_n;
         if (var3 >= 5) {
           if (105 > var3) {
             var2 = (var3 * 16384 - 40960) / 220;
@@ -143,7 +143,7 @@ final class ue implements WidgetRenderer {
         }
         var4 = 1;
         if (param1 < 56) {
-          ue.updateStartupLogoRotation(-50, (byte) 118);
+          ValidationIndicatorPainter.updateStartupLogoRotation(-50, (byte) 118);
         }
         var5 = 0;
         if (param0 == 3) {
@@ -188,7 +188,7 @@ final class ue implements WidgetRenderer {
           var4 = 1;
           var5 = 1;
         }
-        lc.field_u = MutableModelMesh.buildFixedPointRotationBasis(var4 * var2, var5 * var2, 32767);
+        PendingReflectionCheck.field_u = MutableModelMesh.buildFixedPointRotationBasis(var4 * var2, var5 * var2, 32767);
     }
 
     static {

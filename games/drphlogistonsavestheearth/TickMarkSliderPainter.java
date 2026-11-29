@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fm implements WidgetRenderer {
+final class TickMarkSliderPainter implements WidgetRenderer {
     private int field_g;
     private int field_m;
     private int field_f;
@@ -64,7 +64,7 @@ final class fm implements WidgetRenderer {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -72,7 +72,7 @@ final class fm implements WidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        b var3 = null;
+        RankingQuery var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -94,10 +94,10 @@ final class fm implements WidgetRenderer {
         try {
           var14 = LabeledWidgetContainer.field_N;
           var2 = var14.readUnsignedByte(31760);
-          var3 = (b) (LoginCredentials.field_f.beginForward(-11151));
+          var3 = (RankingQuery) (LoginCredentials.field_f.beginForward(-11151));
           while (var3 != null) {
             if (var2 != var3.field_j) {
-              var3 = (b) (LoginCredentials.field_f.nextForward(0));
+              var3 = (RankingQuery) (LoginCredentials.field_f.nextForward(0));
               continue;
             }
             break;
@@ -122,7 +122,7 @@ final class fm implements WidgetRenderer {
                 QuickChatPhrase.appendRankingSample(DisplayNameSelectionPanel.field_K, (byte) -128, LevelSession.field_e, var6_intLifetime1, d.field_b, GuestSessionSupport.field_d);
               }
             }
-            mk.a(-91, var5);
+            LevelDefinition.prepareSortedRankingRows(-91, var5);
             var6 = new String[2][var5];
             var18 = new int[2][4 * var5];
             var8 = BranchingArcEffect.field_b;
@@ -168,7 +168,7 @@ final class fm implements WidgetRenderer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "fm.A(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "fm.A(" + param0 + ')');
         }
     }
 
@@ -180,7 +180,7 @@ final class fm implements WidgetRenderer {
         field_b = null;
     }
 
-    fm(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    TickMarkSliderPainter(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_k = param0;
           this.field_m = param4;
@@ -190,7 +190,7 @@ final class fm implements WidgetRenderer {
           this.field_h = param5;
           this.field_g = param2;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "fm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "fm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 

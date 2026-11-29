@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lg implements WidgetRenderer {
+final class DialPainter implements WidgetRenderer {
     private BitmapFont field_d;
     static int field_i;
     private int field_c;
@@ -34,14 +34,14 @@ final class lg implements WidgetRenderer {
             if (null != ArchiveSourceManager.field_l &&
               ArchiveSourceManager.field_l.focusLost) {
               ClientDisplaySupport.exitFullscreen(6);
-              hg.field_S.showDialog((byte) -115, (UiWidget) (new FullscreenStatusDialog(hg.field_S, uf.field_a)));
+              SocialContact.field_S.showDialog((byte) -115, (UiWidget) (new FullscreenStatusDialog(SocialContact.field_S, ResourceLoadingStep.field_a)));
             }
             return;
           }
-          hg.field_S.processPointerInput(NameSuggestionsPanel.field_P, DisplayMode.field_f, true, 0);
-          hg.field_S.advanceDialogs(false);
+          SocialContact.field_S.processPointerInput(NameSuggestionsPanel.field_P, DisplayMode.field_f, true, 0);
+          SocialContact.field_S.advanceDialogs(false);
           while (th.pollKeyboardEvent(-109)) {
-            hg.field_S.processKeyInput(di.field_c, sj.field_g, 121);
+            SocialContact.field_S.processKeyInput(di.field_c, HighscoreDisplayName.field_g, 121);
           }
           if (param0 == 2) {
             return;
@@ -51,7 +51,7 @@ final class lg implements WidgetRenderer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "lg.B(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "lg.B(" + param0 + ')');
         }
     }
 
@@ -128,11 +128,11 @@ final class lg implements WidgetRenderer {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
-    lg(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    DialPainter(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_e = param7;
           this.field_h = param4;
@@ -143,7 +143,7 @@ final class lg implements WidgetRenderer {
           this.field_c = param6;
           this.field_d = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "lg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "lg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 

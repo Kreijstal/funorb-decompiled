@@ -4,7 +4,7 @@
 import java.util.*;
 
 final class DraggableWidgetContainer extends SingleChildWidgetContainer {
-    static vh field_P;
+    static TextValidationStatus field_P;
     private int field_K;
     private boolean field_H;
     private int field_L;
@@ -13,7 +13,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     private int field_M;
     static String field_W;
     static String field_J;
-    static sa field_N;
+    static QuickChatParameterType field_N;
     static PlatformTaskDispatcher field_I;
     static ViewportSizingController field_V;
     static int field_Q;
@@ -49,7 +49,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -62,7 +62,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           this.field_z = param6;
           this.field_H = param8 ? true : false;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "pi.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "pi.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }
     }
 
@@ -83,7 +83,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           param0.removeFocusListener(DequeWidgetContainer.field_G);
           ProgressDialog.field_mb = 0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "pi.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "pi.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -127,18 +127,18 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
     final static void a(RgbSprite param0, int param1) {
         try {
-          sa.field_e = param0;
+          QuickChatParameterType.field_e = param0;
           if (param1 != 21914) {
             field_S = (IndexedSprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "pi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "pi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -184,7 +184,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -265,7 +265,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if (param3 < -127) {
             return;
           }
-          field_N = (sa) null;
+          field_N = (QuickChatParameterType) null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -277,7 +277,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -286,17 +286,17 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           super.pointerReleased(param0, param1, param2, param3, param4, param5);
           this.field_y = 0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "pi.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "pi.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ')');
         }
     }
 
     static {
-        field_P = new vh();
+        field_P = new TextValidationStatus();
         field_W = "Achievements";
         field_J = null;
         field_V = null;
         field_Q = -1;
-        field_N = new sa(4, 1, 1, 1);
+        field_N = new QuickChatParameterType(4, 1, 1, 1);
         field_R = "Names cannot contain consecutive spaces";
     }
 }

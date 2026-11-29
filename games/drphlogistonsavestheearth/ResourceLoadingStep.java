@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uf {
+final class ResourceLoadingStep {
     static boolean[] field_f;
     static String field_d;
     static int field_k;
@@ -28,7 +28,7 @@ final class uf {
         field_a = null;
     }
 
-    private uf() throws Throwable {
+    private ResourceLoadingStep() throws Throwable {
         throw new Error();
     }
 

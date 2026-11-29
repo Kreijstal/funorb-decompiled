@@ -15,19 +15,19 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     final static void e(int param0) {
         int var1 = -27 / ((param0 + 25) / 53);
         if (SecondaryNodeDequeIterator.field_b >= 70) {
-          wk.setMusicVolume(80, 80);
+          DeferredGamePacket.setMusicVolume(80, 80);
           return;
         }
-        wk.setMusicVolume(80, 10 + SecondaryNodeDequeIterator.field_b);
+        DeferredGamePacket.setMusicVolume(80, 10 + SecondaryNodeDequeIterator.field_b);
     }
 
-    final vh getValidationStatus(int param0, String param1) {
+    final TextValidationStatus getValidationStatus(int param0, String param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         CharSequence var4 = null;
-        vh stackIn_2_0 = null;
-        vh stackIn_11_0 = null;
-        vh stackIn_16_0 = null;
+        TextValidationStatus stackIn_2_0 = null;
+        TextValidationStatus stackIn_11_0 = null;
+        TextValidationStatus stackIn_16_0 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -68,7 +68,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -128,7 +128,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 

@@ -53,7 +53,7 @@ final class CommonInterfaceResources {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) (stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) (stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -88,10 +88,10 @@ final class CommonInterfaceResources {
         int var11Lifetime1;
         try {
           ob.field_f = SocketArchiveNetworkClient.a("commonui", param1, -125, "frame_top");
-          kc.field_i = SocketArchiveNetworkClient.a("commonui", param1, -115, "frame_bottom");
+          ProgressQuery.field_i = SocketArchiveNetworkClient.a("commonui", param1, -115, "frame_bottom");
           ParticleTrail.field_l = ProxyAuthenticationRequiredException.loadRgbSpriteByName("commonui", param1, "jagex_logo_grey", true);
           rk.field_d = SocketArchiveNetworkClient.a("commonui", param1, -120, "button");
-          MutableModelMesh.field_n = ea.loadRgbSpriteFramesByName("validation", "commonui", 0, param1);
+          MutableModelMesh.field_n = GameplayHudResources.loadRgbSpriteFramesByName("validation", "commonui", 0, param1);
           LoginCredentials.field_d = (BitmapFont) ((Object) ValidatedTextField.loadNamedBitmapFont(param2, "arezzo12", "commonui", param1, 126));
           DualLinkNode.field_i = (BitmapFont) ((Object) ValidatedTextField.loadNamedBitmapFont(param2, "arezzo14", "commonui", param1, -100));
           AccountAndArchiveServices.field_e = (BitmapFont) ((Object) ValidatedTextField.loadNamedBitmapFont(param2, "arezzo14bold", "commonui", param1, 106));
@@ -138,7 +138,7 @@ final class CommonInterfaceResources {
           SocketArchiveNetworkClient.d((byte) -73);
           rk.field_d = new RgbSprite[]{var16, var13, var12};
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "kk.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "kk.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

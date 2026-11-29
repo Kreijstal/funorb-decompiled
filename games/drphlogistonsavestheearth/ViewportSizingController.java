@@ -55,7 +55,7 @@ final class ViewportSizingController {
         if (ArchiveSourceManager.field_l != null) {
           return;
         }
-        if (0 >= hb.field_g) {
+        if (0 >= CheckboxPainter.field_g) {
           this.field_q = false;
         }
         if (!this.field_q) {
@@ -103,7 +103,7 @@ final class ViewportSizingController {
           if (IndexedSpriteState.field_g < this.field_v) {
             return false;
           }
-          if (hb.field_g > 0) {
+          if (CheckboxPainter.field_g > 0) {
             return true;
           }
           return false;
@@ -111,7 +111,7 @@ final class ViewportSizingController {
         if (IndexedSpriteState.field_g < this.field_v) {
           return false;
         }
-        if (hb.field_g > 0) {
+        if (CheckboxPainter.field_g > 0) {
           return true;
         }
         return false;
@@ -140,7 +140,7 @@ final class ViewportSizingController {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 

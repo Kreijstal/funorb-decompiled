@@ -14,7 +14,7 @@ final class ClientConnectionPhase {
     final boolean isAuthenticatedOrAwaitingLoginDetails(boolean param0) {
         if (param0) {
           ClientConnectionPhase.isLoginScreenActive((byte) 20);
-          if (this == uf.field_c) {
+          if (this == ResourceLoadingStep.field_c) {
             return true;
           }
           if (this != AppletSessionSupport.field_d) {
@@ -22,7 +22,7 @@ final class ClientConnectionPhase {
           }
           return true;
         }
-        if (this == uf.field_c) {
+        if (this == ResourceLoadingStep.field_c) {
           return true;
         }
         if (this == AppletSessionSupport.field_d) {

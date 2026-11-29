@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lc extends IntrusiveNode {
+final class PendingReflectionCheck extends IntrusiveNode {
     PlatformTask[] field_o;
     static IndexedSprite field_s;
     PlatformTask[] field_n;
@@ -297,7 +297,7 @@ final class lc extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2_ref), "lc.A(" + param0 + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2_ref), "lc.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -307,7 +307,7 @@ final class lc extends IntrusiveNode {
         LabeledWidgetContainer.field_N.readUnsignedByte(31760);
     }
 
-    lc() {
+    PendingReflectionCheck() {
     }
 
     static {

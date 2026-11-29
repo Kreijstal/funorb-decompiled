@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ie extends DefaultTextWidgetRenderer {
+final class TextButtonPainter extends DefaultTextWidgetRenderer {
     static int field_y;
     private int field_z;
     static PcmStreamMixer field_v;
@@ -100,23 +100,23 @@ final class ie extends DefaultTextWidgetRenderer {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
-    public ie() {
+    public TextButtonPainter() {
         this(2188450, 2591221, 9543);
     }
 
-    final static int a(boolean param0) {
+    final static int getAccountDialogInnerHeight(boolean param0) {
         if (!param0) {
           return -SingleChildWidgetContainer.field_B + GameAppletShell.field_k;
         }
-        ie.fillGouraudTriangleHalfBlend(9, -41, 98, 108, (byte) 5, 25, 90, -7, -48, -35, 72, 76, -77, -54, -7, 93);
+        TextButtonPainter.fillGouraudTriangleHalfBlend(9, -41, 98, 108, (byte) 5, 25, 90, -7, -48, -35, 72, 76, -77, -54, -7, 93);
         return -SingleChildWidgetContainer.field_B + GameAppletShell.field_k;
     }
 
-    public static void c(int param0) {
+    public static void clearButtonPainterSharedReferences(int param0) {
         if (param0 > 39) {
           field_C = null;
           field_v = null;
@@ -124,7 +124,7 @@ final class ie extends DefaultTextWidgetRenderer {
           field_u = null;
           return;
         }
-        ie.fillGouraudTriangleHalfBlend(18, 72, 51, -18, (byte) -114, 114, -2, 103, 120, 120, -108, -121, 76, 24, 2, -16);
+        TextButtonPainter.fillGouraudTriangleHalfBlend(18, 72, 51, -18, (byte) -114, 114, -2, 103, 120, 120, -108, -121, 76, 24, 2, -16);
         field_C = null;
         field_v = null;
         field_x = null;
@@ -142,7 +142,7 @@ final class ie extends DefaultTextWidgetRenderer {
         return var2;
     }
 
-    private ie(int param0, int param1, int param2) {
+    private TextButtonPainter(int param0, int param1, int param2) {
         this.field_w = param2;
         this.field_g = AccountAndArchiveServices.field_e;
         this.field_z = param1;

@@ -89,7 +89,7 @@ final class MusicPatch extends IntrusiveNode {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
         }
     }
 
@@ -534,7 +534,7 @@ final class MusicPatch extends IntrusiveNode {
               var31 = var15[var29Lifetime3 + 1];
               var32 = var28 * (-var27Lifetime6 + var30) + (var30 - var27Lifetime6) / 2;
               for (var33 = var27Lifetime6; var33 < var30; var33++) {
-                var34 = sj.a(-64, var30 - var27Lifetime6, var32);
+                var34 = HighscoreDisplayName.floorDivide(-64, var30 - var27Lifetime6, var32);
                 this.field_m[var33] = (byte)(var34 * this.field_m[var33] + 32 >> 6);
                 var32 = var32 + (var31 - var28);
               }
@@ -577,7 +577,7 @@ final class MusicPatch extends IntrusiveNode {
               var37 = var27Lifetime6Lifetime1;
               var33Lifetime1 = var37;
               while (var30Lifetime2 > var37) {
-                var34Lifetime1 = sj.a(-79, -var27Lifetime6Lifetime1 + var30Lifetime2, var32Lifetime1);
+                var34Lifetime1 = HighscoreDisplayName.floorDivide(-79, -var27Lifetime6Lifetime1 + var30Lifetime2, var32Lifetime1);
                 var35 = var34Lifetime1 + (this.field_s[var37] & 255);
                 if (0 > var35) {
                   var35 = 0;
@@ -646,7 +646,7 @@ final class MusicPatch extends IntrusiveNode {
           } else {
             stackIn_208_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_207_0), ((StringBuilder) (Object) stackIn_207_1).append(stackIn_208_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_207_0), ((StringBuilder) (Object) stackIn_207_1).append(stackIn_208_2).append(')').toString());
         }
     }
 

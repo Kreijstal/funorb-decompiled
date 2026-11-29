@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sj {
+final class HighscoreDisplayName {
     String field_e;
     boolean field_d;
     static IndexedSprite[] field_f;
@@ -17,12 +17,12 @@ final class sj {
           field_b = null;
           return;
         }
-        sj.a(-79, -85, 54);
+        HighscoreDisplayName.floorDivide(-79, -85, 54);
         field_f = null;
         field_b = null;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int floorDivide(int param0, int param1, int param2) {
         int var3 = param2 >>> 31;
         if (param0 < -57) {
           return -var3 + (var3 + param2) / param1;

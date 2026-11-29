@@ -7,7 +7,7 @@ final class ce {
     static String field_c;
     static ResourceArchive field_a;
     static long field_f;
-    static vh field_e;
+    static TextValidationStatus field_e;
 
     final static void exitFullscreenFrame(PlatformTaskDispatcher param0, java.awt.Frame param1, byte param2) {
         PlatformTask var3 = null;
@@ -53,7 +53,7 @@ final class ce {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -166,7 +166,7 @@ final class ce {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var5), "ce.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var5), "ce.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -253,13 +253,13 @@ final class ce {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
         }
     }
 
     static {
         field_c = "Email address is unavailable";
         field_d = "Data server full or too many connections from your address. Please try again in a few minutes.";
-        field_e = new vh();
+        field_e = new TextValidationStatus();
     }
 }

@@ -3,7 +3,7 @@
  */
 final class nb {
     static boolean field_d;
-    static mk field_a;
+    static LevelDefinition field_a;
     static String field_c;
     static RgbSprite field_b;
 

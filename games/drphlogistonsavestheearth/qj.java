@@ -6,7 +6,7 @@ import java.io.*;
 final class qj {
     static IndexedSprite[] field_a;
     static EmailValidationError field_e;
-    static sa field_b;
+    static QuickChatParameterType field_b;
     static int[] field_d;
     static int field_c;
     static IndexedSprite field_f;
@@ -20,7 +20,7 @@ final class qj {
             field_f = (IndexedSprite) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "qj.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "qj.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -33,7 +33,7 @@ final class qj {
         return var1;
     }
 
-    final static void a(boolean param0, int param1, int param2, boolean param3) {
+    final static void drawMembershipButtonHighlight(boolean param0, int param1, int param2, boolean param3) {
         int var4 = 0;
         DualLinkNode.field_r.draw(param2, param1);
         if (!param0) {
@@ -49,7 +49,7 @@ final class qj {
               var4 = DualLinkNode.field_r.field_y - 40;
             }
           }
-          ee.a(80, 0, param1, param2, -99, 0, 30, var4, DualLinkNode.field_r);
+          ee.drawAdditiveSpriteHighlightBand(80, 0, param1, param2, -99, 0, 30, var4, DualLinkNode.field_r);
         }
         if (!param3) {
           qj.flushOutgoingClientPackets(-67, -81);
@@ -63,7 +63,7 @@ final class qj {
           if (null != uj.field_j && (param0 < 0 ||
             MarkerSliderWidget.field_O == SectorCacheStore.field_d)) {
             if (param1 != 14656) {
-              field_b = (sa) null;
+              field_b = (QuickChatParameterType) null;
             }
             if (WhirlpoolHasher.field_p.position == 0 &&
               InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) > 10000L + ParticleTrail.field_e) {
@@ -115,7 +115,7 @@ final class qj {
 
     static {
         field_e = new EmailValidationError();
-        field_b = new sa(7, 0, 1, 1);
+        field_b = new QuickChatParameterType(7, 0, 1, 1);
         field_c = 0;
     }
 }

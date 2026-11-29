@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uk implements WidgetRenderer {
+final class HyperlinkPainter implements WidgetRenderer {
     static int field_g;
     static RgbSprite field_f;
     static IndexedSprite[] field_b;
@@ -81,7 +81,7 @@ final class uk implements WidgetRenderer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "uk.B(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "uk.B(" + param0 + ')');
         }
     }
 
@@ -89,7 +89,7 @@ final class uk implements WidgetRenderer {
         field_f = null;
         field_h = null;
         if (param0) {
-          uk.clearStaticReferences(true);
+          HyperlinkPainter.clearStaticReferences(true);
         }
         field_b = null;
     }
@@ -152,23 +152,23 @@ final class uk implements WidgetRenderer {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
-    public uk() {
+    public HyperlinkPainter() {
         this.field_d = 1;
         this.field_a = 1;
         this.field_c = DualLinkNode.field_i;
     }
 
-    uk(BitmapFont param0, int param1, int param2) {
+    HyperlinkPainter(BitmapFont param0, int param1, int param2) {
         try {
           this.field_a = param2;
           this.field_d = param1;
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "uk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "uk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

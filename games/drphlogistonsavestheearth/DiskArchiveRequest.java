@@ -7,7 +7,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     int field_G;
     static String field_J;
     SectorCacheStore field_H;
-    static mk[] field_K;
+    static LevelDefinition[] field_K;
 
     final byte[] getData(int param0) {
         if (param0 != 13095) {
@@ -35,7 +35,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
             DiskArchiveRequest.a((String) null, -46, (RgbSprite) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "bi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "bi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -54,6 +54,6 @@ final class DiskArchiveRequest extends ArchiveRequest {
     }
 
     static {
-        field_K = new mk[9];
+        field_K = new LevelDefinition[9];
     }
 }

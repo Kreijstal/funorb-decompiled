@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sa {
+final class QuickChatParameterType {
     int field_d;
     static RgbSprite field_e;
     static String field_g;
@@ -22,7 +22,7 @@ final class sa {
         try {
           if (param0 != 3) {
             var3 = (String[]) null;
-            sa.createAccountSuggestionsResult((byte) -13, (String[]) null);
+            QuickChatParameterType.createAccountSuggestionsResult((byte) -13, (String[]) null);
           }
           var2 = new AccountServiceResult(false);
           var2.suggestions = param1;
@@ -38,20 +38,20 @@ final class sa {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
-    final static void b(int param0) {
-        if (vb.field_n == param0 - wk.field_i) {
-          vb.field_n = vb.field_n + 1;
+    final static void advanceStartupLogoFrame(int param0) {
+        if (HighscoreTableRequest.field_n == param0 - DeferredGamePacket.field_i) {
+          HighscoreTableRequest.field_n = HighscoreTableRequest.field_n + 1;
           return;
         }
-        if (vb.field_n != -wk.field_i + 250) {
-          vb.field_n = vb.field_n + 1;
+        if (HighscoreTableRequest.field_n != -DeferredGamePacket.field_i + 250) {
+          HighscoreTableRequest.field_n = HighscoreTableRequest.field_n + 1;
           return;
         }
-        vb.field_n = vb.field_n + 1;
+        HighscoreTableRequest.field_n = HighscoreTableRequest.field_n + 1;
     }
 
     public static void clearStaticReferences(int param0) {
@@ -68,7 +68,7 @@ final class sa {
         field_g = null;
     }
 
-    sa(int param0, int param1, int param2, int param3) {
+    QuickChatParameterType(int param0, int param1, int param2, int param3) {
         this.field_d = param0;
         this.field_a = param3;
     }

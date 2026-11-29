@@ -35,7 +35,7 @@ final class RasterProjectionViewport {
         field_h = param3 - param1;
         RasterProjectionViewport.updateViewportCenter();
         if (field_g.length < field_h) {
-          field_g = new int[lg.roundUpPowerOfTwo(2, field_h)];
+          field_g = new int[DialPainter.roundUpPowerOfTwo(2, field_h)];
         }
         int var4 = param1 * SoftwareRasterizer.field_k + param0;
         for (var5 = 0; var5 < field_h; var5++) {

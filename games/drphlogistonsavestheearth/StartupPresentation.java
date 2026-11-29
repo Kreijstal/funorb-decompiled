@@ -21,7 +21,7 @@ final class StartupPresentation {
             StartupPresentation.initializeMenuOptionLabels((byte) -39);
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "s.A(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "s.A(" + param0 + ')');
         }
     }
 
@@ -38,13 +38,13 @@ final class StartupPresentation {
           MouseInput.pushSpriteRasterTarget(var1, (byte) 127);
           RasterProjectionViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
-          vb.field_n = 0;
+          HighscoreTableRequest.field_n = 0;
           DisplayNameSelectionPanel.drawStartupLogoMeshes((byte) -119);
           var2 = var1.copy();
           var3 = 0;
           do {
             if (var3 >= 15) {
-              vh.field_f.bindAsRenderTarget();
+              TextValidationStatus.field_f.bindAsRenderTarget();
               var1.drawHalfSize(0, 0);
               break;
             }
@@ -60,7 +60,7 @@ final class StartupPresentation {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "s.B(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "s.B(" + param0 + ')');
         }
     }
 
@@ -72,7 +72,7 @@ final class StartupPresentation {
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           boolean decompiledFrameRemainder0 = true;
-          if (hb.field_g > 0) {
+          if (CheckboxPainter.field_g > 0) {
             ArchiveSourceManager.field_l = DiskCacheWorker.createFullscreenCanvas(0, ResourceLoadingProgress.field_d, 640, 9764, 480, 0);
             if (ArchiveSourceManager.field_l != null) {
               var2_int = 2;
@@ -108,7 +108,7 @@ final class StartupPresentation {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "s.D(" + param0 + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "s.D(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -194,9 +194,9 @@ final class StartupPresentation {
           var21Lifetime1 = -param3[0] + param1[0];
           var22Lifetime1 = -param3[1] + param1[1];
           var23Lifetime1 = -param3[2] + param1[2];
-          var9 = var23Lifetime1 * param3[5] + (param3[3] * var21Lifetime1 + var22Lifetime1 * param3[4]) >> 16 - b.field_m;
+          var9 = var23Lifetime1 * param3[5] + (param3[3] * var21Lifetime1 + var22Lifetime1 * param3[4]) >> 16 - RankingQuery.field_m;
           var11 = var23Lifetime1 * param3[11] + param3[10] * var22Lifetime1 + param3[9] * var21Lifetime1 >> 16;
-          var10 = param3[8] * var23Lifetime1 + param3[6] * var21Lifetime1 + param3[7] * var22Lifetime1 >> 16 - b.field_m;
+          var10 = param3[8] * var23Lifetime1 + param3[6] * var21Lifetime1 + param3[7] * var22Lifetime1 >> 16 - RankingQuery.field_m;
           var21Lifetime2 = RasterProjectionViewport.field_i;
           var22Lifetime2 = RasterProjectionViewport.field_c;
           var23Lifetime2 = 0;
@@ -206,8 +206,8 @@ final class StartupPresentation {
               var24Lifetime1 = param5.field_J[var23Lifetime2];
               var25Lifetime1 = param5.field_w[var23Lifetime2];
               var26Lifetime1 = param5.field_P[var23Lifetime2];
-              var27Lifetime1 = (var26Lifetime1 * var18 + var25Lifetime1 * var15 + var24Lifetime1 * var12 >> 16 - b.field_m) + var9;
-              var28Lifetime1 = (var19 * var26Lifetime1 + (var25Lifetime1 * var16 + var24Lifetime1 * var13) >> -b.field_m + 16) + var10;
+              var27Lifetime1 = (var26Lifetime1 * var18 + var25Lifetime1 * var15 + var24Lifetime1 * var12 >> 16 - RankingQuery.field_m) + var9;
+              var28Lifetime1 = (var19 * var26Lifetime1 + (var25Lifetime1 * var16 + var24Lifetime1 * var13) >> -RankingQuery.field_m + 16) + var10;
               var29Lifetime1 = (var20 * var26Lifetime1 + var14 * var24Lifetime1 + var17 * var25Lifetime1 >> 16) + var11;
               stackIn_63_0 = var29Lifetime1;
               stackIn_63_1 = 50;
@@ -234,8 +234,8 @@ final class StartupPresentation {
                   MouseInput.field_b[var23Lifetime2] = var29Lifetime1;
                 }
                 if (param2) {
-                  DirectByteStorage.field_h[var23Lifetime2] = var27Lifetime1 >> b.field_m;
-                  ArchiveProvider.field_b[var23Lifetime2] = var28Lifetime1 >> b.field_m;
+                  DirectByteStorage.field_h[var23Lifetime2] = var27Lifetime1 >> RankingQuery.field_m;
+                  ArchiveProvider.field_b[var23Lifetime2] = var28Lifetime1 >> RankingQuery.field_m;
                   ClientException.field_g[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;
@@ -258,7 +258,7 @@ final class StartupPresentation {
                   var24Lifetime1Lifetime1 = param5.field_b[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param5.field_r[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param5.field_o[var23Lifetime2];
-                  ii.field_a[var23Lifetime2] = (var25Lifetime1Lifetime1 * var15 + (var24Lifetime1Lifetime1 * var12 + var18 * var26Lifetime1Lifetime1) >> 16) + var9;
+                  PlayerSpawnAnimationAssets.field_a[var23Lifetime2] = (var25Lifetime1Lifetime1 * var15 + (var24Lifetime1Lifetime1 * var12 + var18 * var26Lifetime1Lifetime1) >> 16) + var9;
                   ProxySocketConnector.field_m[var23Lifetime2] = (var13 * var24Lifetime1Lifetime1 + (var16 * var25Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var19) >> 16) + var10;
                   InteractiveWidget.field_G[var23Lifetime2] = var11 + (var26Lifetime1Lifetime1 * var20 + (var24Lifetime1Lifetime1 * var14 + var17 * var25Lifetime1Lifetime1) >> 16);
                   var24Lifetime1Lifetime1 = param5.field_u[var23Lifetime2];
@@ -271,7 +271,7 @@ final class StartupPresentation {
                   var25Lifetime1Lifetime1 = param5.field_c[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param5.field_i[var23Lifetime2];
                   ji.field_e[var23Lifetime2] = (var26Lifetime1Lifetime1 * var18 + var24Lifetime1Lifetime1 * var12 + var15 * var25Lifetime1Lifetime1 >> 16) + var9;
-                  je.field_k[var23Lifetime2] = (var13 * var24Lifetime1Lifetime1 + (var25Lifetime1Lifetime1 * var16 + var26Lifetime1Lifetime1 * var19) >> 16) + var10;
+                  AchievementSubmission.field_k[var23Lifetime2] = (var13 * var24Lifetime1Lifetime1 + (var25Lifetime1Lifetime1 * var16 + var26Lifetime1Lifetime1 * var19) >> 16) + var10;
                   ParticleTrail.field_b[var23Lifetime2] = (var20 * var26Lifetime1Lifetime1 + var17 * var25Lifetime1Lifetime1 + var24Lifetime1Lifetime1 * var14 >> 16) + var11;
                   var23Lifetime2++;
                   if (var31 != 0) {
@@ -346,7 +346,7 @@ final class StartupPresentation {
           } else {
             stackIn_86_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_77_0), ((StringBuilder) (Object) stackIn_85_1).append(stackIn_86_2).append(',').append(param6).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_77_0), ((StringBuilder) (Object) stackIn_85_1).append(stackIn_86_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -358,66 +358,66 @@ final class StartupPresentation {
           if (param0 != -81) {
             field_f = (String) null;
           }
-          stackIn_7_0 = !(vb.field_n <= 250);
+          stackIn_7_0 = !(HighscoreTableRequest.field_n <= 250);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "s.F(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "s.F(" + param0 + ')');
         }
     }
 
     final static void initializeMenuOptionLabels(byte param0) {
-        hg.field_ob[19] = ea.field_b;
-        hg.field_ob[1] = DrPhlogistonSavesTheEarth.field_L;
-        hg.field_ob[16] = LoginPacketMethod.field_g;
-        hg.field_ob[11] = SocketConnector.field_a;
-        hg.field_ob[18] = EmailValidationError.field_d;
-        hg.field_ob[6] = rk.field_c;
-        hg.field_ob[17] = DualLinkNode.field_q;
-        hg.field_ob[3] = FullscreenFocusCanvas.field_d;
-        hg.field_ob[10] = sh.field_d;
-        hg.field_ob[7] = StripedProgressWidget.field_L;
-        hg.field_ob[13] = AccountCreationResultPanel.field_Db;
-        hg.field_ob[2] = HighscoreSubmissionRequest.field_p;
-        hg.field_ob[0] = LevelProjectile.field_s;
-        hg.field_ob[4] = IndexedSpriteFrameLoader.field_c;
-        hg.field_ob[9] = DequeCursor.field_k;
-        hg.field_ob[14] = RegistrationAgreementPane.field_P;
-        hg.field_ob[5] = rk.field_c;
-        hg.field_ob[12] = DraggableWidgetContainer.field_W;
+        SocialContact.field_ob[19] = GameplayHudResources.field_b;
+        SocialContact.field_ob[1] = DrPhlogistonSavesTheEarth.field_L;
+        SocialContact.field_ob[16] = LoginPacketMethod.field_g;
+        SocialContact.field_ob[11] = SocketConnector.field_a;
+        SocialContact.field_ob[18] = EmailValidationError.field_d;
+        SocialContact.field_ob[6] = rk.field_c;
+        SocialContact.field_ob[17] = DualLinkNode.field_q;
+        SocialContact.field_ob[3] = FullscreenFocusCanvas.field_d;
+        SocialContact.field_ob[10] = sh.field_d;
+        SocialContact.field_ob[7] = StripedProgressWidget.field_L;
+        SocialContact.field_ob[13] = AccountCreationResultPanel.field_Db;
+        SocialContact.field_ob[2] = HighscoreSubmissionRequest.field_p;
+        SocialContact.field_ob[0] = LevelProjectile.field_s;
+        SocialContact.field_ob[4] = IndexedSpriteFrameLoader.field_c;
+        SocialContact.field_ob[9] = DequeCursor.field_k;
+        SocialContact.field_ob[14] = RegistrationAgreementPane.field_P;
+        SocialContact.field_ob[5] = rk.field_c;
+        SocialContact.field_ob[12] = DraggableWidgetContainer.field_W;
         if (param0 < 69) {
           return;
         }
         try {
-          hg.field_ob[15] = MutableModelMesh.field_f;
-          hg.field_ob[33] = rk.field_f;
-          hg.field_ob[21] = EmailFormatValidator.field_r[1];
-          hg.field_ob[22] = EmailFormatValidator.field_r[2];
-          hg.field_ob[29] = rk.field_f;
-          hg.field_ob[30] = rk.field_f;
-          hg.field_ob[37] = EmailFormatValidator.field_r[2];
-          hg.field_ob[34] = rk.field_f;
-          hg.field_ob[28] = rk.field_f;
-          hg.field_ob[20] = EmailFormatValidator.field_r[0];
-          hg.field_ob[26] = rk.field_f;
-          hg.field_ob[23] = RichTextLayout.field_n;
-          hg.field_ob[32] = rk.field_f;
-          hg.field_ob[35] = EmailFormatValidator.field_r[0];
-          hg.field_ob[31] = rk.field_f;
+          SocialContact.field_ob[15] = MutableModelMesh.field_f;
+          SocialContact.field_ob[33] = rk.field_f;
+          SocialContact.field_ob[21] = EmailFormatValidator.field_r[1];
+          SocialContact.field_ob[22] = EmailFormatValidator.field_r[2];
+          SocialContact.field_ob[29] = rk.field_f;
+          SocialContact.field_ob[30] = rk.field_f;
+          SocialContact.field_ob[37] = EmailFormatValidator.field_r[2];
+          SocialContact.field_ob[34] = rk.field_f;
+          SocialContact.field_ob[28] = rk.field_f;
+          SocialContact.field_ob[20] = EmailFormatValidator.field_r[0];
+          SocialContact.field_ob[26] = rk.field_f;
+          SocialContact.field_ob[23] = RichTextLayout.field_n;
+          SocialContact.field_ob[32] = rk.field_f;
+          SocialContact.field_ob[35] = EmailFormatValidator.field_r[0];
+          SocialContact.field_ob[31] = rk.field_f;
           CommonInterfaceResources.field_c = new String[3];
-          hg.field_ob[24] = LoginPacketMethod.field_g;
-          hg.field_ob[36] = EmailFormatValidator.field_r[1];
-          hg.field_ob[27] = rk.field_f;
+          SocialContact.field_ob[24] = LoginPacketMethod.field_g;
+          SocialContact.field_ob[36] = EmailFormatValidator.field_r[1];
+          SocialContact.field_ob[27] = rk.field_f;
           CommonInterfaceResources.field_c[1] = SectorCacheStore.field_h;
           CommonInterfaceResources.field_c[2] = AccountRegistrationPanel.field_U;
           CommonInterfaceResources.field_c[0] = we.field_h;
           field_d = new String[3];
-          field_d[0] = mj.field_t;
-          field_d[2] = hb.field_m;
+          field_d[0] = BeveledTextFieldPainter.field_t;
+          field_d[2] = CheckboxPainter.field_m;
           field_d[1] = DiskCacheWorker.field_f;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "s.E(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "s.E(" + param0 + ')');
         }
     }
 

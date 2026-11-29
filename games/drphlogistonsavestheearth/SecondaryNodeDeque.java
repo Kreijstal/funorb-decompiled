@@ -12,14 +12,14 @@ final class SecondaryNodeDeque implements Iterable {
 
     final static void increaseSoundEffectsVolume(byte param0) {
         if (70 > field_e) {
-          lc.setSoundEffectsVolume(field_e + 10, (byte) 24);
+          PendingReflectionCheck.setSoundEffectsVolume(field_e + 10, (byte) 24);
           if (param0 != 34) {
             field_a = (String) null;
             return;
           }
           return;
         }
-        lc.setSoundEffectsVolume(80, (byte) 24);
+        PendingReflectionCheck.setSoundEffectsVolume(80, (byte) 24);
         if (param0 != 34) {
           field_a = (String) null;
           return;
@@ -70,7 +70,7 @@ final class SecondaryNodeDeque implements Iterable {
             field_d = -106;
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "dg.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "dg.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -85,7 +85,7 @@ final class SecondaryNodeDeque implements Iterable {
           param0.secondaryPrevious.secondaryNext = param0;
           param0.secondaryNext.secondaryPrevious = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "dg.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "dg.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -133,7 +133,7 @@ final class SecondaryNodeDeque implements Iterable {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -27,7 +27,7 @@ final class AccountAndArchiveServices {
           PcmResampler.field_c.processPointerInput(GameProgressUpdate.field_m, MusicPatchEnvelope.field_d, true, 0);
           PcmResampler.field_c.advanceDialogs(false);
           while (th.pollKeyboardEvent(param0 - 94)) {
-            PcmResampler.field_c.processKeyInput(di.field_c, sj.field_g, 127);
+            PcmResampler.field_c.processKeyInput(di.field_c, HighscoreDisplayName.field_g, 127);
           }
           if (param0 != IndexedSpriteState.field_b) {
             var1_int = IndexedSpriteState.field_b;
@@ -39,7 +39,7 @@ final class AccountAndArchiveServices {
             stackIn_9_0 = 3;
             return stackIn_9_0;
           }
-          if (hg.field_ub == lc.field_h) {
+          if (SocialContact.field_ub == PendingReflectionCheck.field_h) {
             stackIn_12_0 = 1;
             return stackIn_12_0;
           }
@@ -47,7 +47,7 @@ final class AccountAndArchiveServices {
             stackIn_15_0 = 1;
             return stackIn_15_0;
           }
-          if (hg.field_ub != TextHotspotBounds.field_q) {
+          if (SocialContact.field_ub != TextHotspotBounds.field_q) {
             stackIn_20_0 = -1;
             return stackIn_20_0;
           }
@@ -56,7 +56,7 @@ final class AccountAndArchiveServices {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "wi.C(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "wi.C(" + param0 + ')');
         }
     }
 
@@ -102,7 +102,7 @@ final class AccountAndArchiveServices {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -119,7 +119,7 @@ final class AccountAndArchiveServices {
           var4 = var3.field_i;
           var5 = (double)param1 * 6.283185307179586 / 22050.0;
           for (var7 = -1 + param0; var7 >= 0; var7--) {
-            var4[var7] = (byte)(int)(100.0 * ji.sampleCosine(65535, var5 * (double)var7) + ji.sampleCosine(65535, 2.0 * ((double)var7 * var5)) * 27.0);
+            var4[var7] = (byte)(int)(100.0 * ji.sampleSine(65535, var5 * (double)var7) + ji.sampleSine(65535, 2.0 * ((double)var7 * var5)) * 27.0);
           }
           return var3;
         }
@@ -127,7 +127,7 @@ final class AccountAndArchiveServices {
         var4Lifetime1 = var3.field_i;
         var5Lifetime1 = (double)param1 * 6.283185307179586 / 22050.0;
         for (var7Lifetime1 = -1 + param0; var7Lifetime1 >= 0; var7Lifetime1--) {
-          var4Lifetime1[var7Lifetime1] = (byte)(int)(100.0 * ji.sampleCosine(65535, var5Lifetime1 * (double)var7Lifetime1) + ji.sampleCosine(65535, 2.0 * ((double)var7Lifetime1 * var5Lifetime1)) * 27.0);
+          var4Lifetime1[var7Lifetime1] = (byte)(int)(100.0 * ji.sampleSine(65535, var5Lifetime1 * (double)var7Lifetime1) + ji.sampleSine(65535, 2.0 * ((double)var7Lifetime1 * var5Lifetime1)) * 27.0);
         }
         return var3;
     }
@@ -165,7 +165,7 @@ final class AccountAndArchiveServices {
           pd.field_d = new DiskCacheWorker(param6);
           DisplayMode.field_a = new ArchiveSourceManager(p.field_a, pd.field_d);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "wi.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "wi.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }
     }
 
@@ -368,7 +368,7 @@ final class AccountAndArchiveServices {
           } else {
             stackIn_74_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_70_0), ((StringBuilder) (Object) stackIn_73_1).append(stackIn_74_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_70_0), ((StringBuilder) (Object) stackIn_73_1).append(stackIn_74_2).append(')').toString());
         }
     }
 

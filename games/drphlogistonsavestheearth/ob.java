@@ -6,7 +6,7 @@ final class ob {
     static String field_d;
     static int field_a;
     static RgbSprite[] field_f;
-    static vb field_b;
+    static HighscoreTableRequest field_b;
     static int field_c;
     static int field_g;
 
@@ -30,7 +30,7 @@ final class ob {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -13339) {
-            field_b = (vb) null;
+            field_b = (HighscoreTableRequest) null;
           }
           if (DisplayMode.decodeSpriteSheetFromArchive(param0, param2, param3, (byte) -98)) {
             stackIn_6_0 = IntrusiveDeque.buildDecodedRgbOrArgbSprites((byte) -22);
@@ -48,7 +48,7 @@ final class ob {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -110,7 +110,7 @@ final class ob {
             } else {
               stackIn_21_2 = "{...}";
             }
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

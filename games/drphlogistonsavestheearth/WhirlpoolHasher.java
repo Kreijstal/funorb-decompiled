@@ -104,7 +104,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -158,7 +158,7 @@ final class WhirlpoolHasher {
             } else {
               stackIn_24_2 = "{...}";
             }
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -228,7 +228,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -352,7 +352,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_43_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_42_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_42_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -379,7 +379,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_l[var2] = GuestPlayConfirmationForm.bitwiseXor(hg.bitwiseAnd(255L, (long)this.field_k[7 + var3]), GuestPlayConfirmationForm.bitwiseXor(hg.bitwiseAnd(65280L, (long)this.field_k[6 + var3] << 8), GuestPlayConfirmationForm.bitwiseXor(hg.bitwiseAnd(16711680L, (long)this.field_k[var3 + 5] << 16), GuestPlayConfirmationForm.bitwiseXor(GuestPlayConfirmationForm.bitwiseXor(GuestPlayConfirmationForm.bitwiseXor(GuestPlayConfirmationForm.bitwiseXor((long)this.field_k[var3] << 56, hg.bitwiseAnd((long)this.field_k[var3 + 1], 255L) << 48), hg.bitwiseAnd(255L, (long)this.field_k[2 + var3]) << 40), hg.bitwiseAnd((long)this.field_k[3 + var3] << 32, 1095216660480L)), hg.bitwiseAnd((long)this.field_k[var3 + 4] << 24, 4278190080L)))));
+          this.field_l[var2] = GuestPlayConfirmationForm.bitwiseXor(SocialContact.bitwiseAnd(255L, (long)this.field_k[7 + var3]), GuestPlayConfirmationForm.bitwiseXor(SocialContact.bitwiseAnd(65280L, (long)this.field_k[6 + var3] << 8), GuestPlayConfirmationForm.bitwiseXor(SocialContact.bitwiseAnd(16711680L, (long)this.field_k[var3 + 5] << 16), GuestPlayConfirmationForm.bitwiseXor(GuestPlayConfirmationForm.bitwiseXor(GuestPlayConfirmationForm.bitwiseXor(GuestPlayConfirmationForm.bitwiseXor((long)this.field_k[var3] << 56, SocialContact.bitwiseAnd((long)this.field_k[var3 + 1], 255L) << 48), SocialContact.bitwiseAnd(255L, (long)this.field_k[2 + var3]) << 40), SocialContact.bitwiseAnd((long)this.field_k[3 + var3] << 32, 1095216660480L)), SocialContact.bitwiseAnd((long)this.field_k[var3 + 4] << 24, 4278190080L)))));
           var2++;
           var3 += 8;
         }

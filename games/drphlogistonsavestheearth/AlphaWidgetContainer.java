@@ -16,7 +16,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           this.field_z = param0;
           this.field_K = 256;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "dl.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "dl.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -72,7 +72,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             }
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "dl.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "dl.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -99,7 +99,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         EditableTextField.field_J = 127 & var3;
         PowerUpPickup.field_o = var9.readUnsignedByte(31760);
         var4 = -87 % ((param1 + 47) / 45);
-        fm.field_j = var9.readLong((byte) -53);
+        TickMarkSliderPainter.field_j = var9.readLong((byte) -53);
         if (EditableTextField.field_J == 2) {
           DialogMessagePane.field_K = var9.readUnsignedShort(-788751192);
           ob.field_a = var9.readUnsignedMedium(-1);
@@ -131,7 +131,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
         var6 = var9.readUnsignedShort(-788751192);
         try {
-          var10 = nc.field_O.getQuickChatPhrase(var6, (byte) -74);
+          var10 = CheckboxWidget.field_O.getQuickChatPhrase(var6, (byte) -74);
           MusicPatchPcmStream.field_m = var10.getPhrasePreviewText(121);
           if (ProgressDialog.field_kb.equals(SecondaryNodeDequeIterator.field_d)) {
             stackIn_22_0 = null;
@@ -186,17 +186,17 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     }
 
     final static void defineMenuPageLayout(int[] param0, int param1, int param2, int param3, int param4, int param5, byte param6) {
-        ul.field_j[param3] = param0;
+        GameMenuLayout.field_j[param3] = param0;
         if (param6 <= 118) {
           return;
         }
         try {
-          ul.field_b[param3] = param2;
-          ul.field_i[param3] = param4;
-          ul.field_e[param3] = param1;
-          ul.field_f[param3] = param5;
+          GameMenuLayout.field_b[param3] = param2;
+          GameMenuLayout.field_i[param3] = param4;
+          GameMenuLayout.field_e[param3] = param1;
+          GameMenuLayout.field_f[param3] = param5;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "dl.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "dl.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 

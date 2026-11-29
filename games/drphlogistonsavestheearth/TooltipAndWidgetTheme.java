@@ -64,9 +64,9 @@ final class TooltipAndWidgetTheme {
         var7.field_p = 0;
         var7.setSharedFrameSprites(0, DualLinkNode.buildSolidCenterFillFrame((byte) 121, 8947848));
         var7.createAppearanceForState((byte) 65, 1).setFrameSprites(DualLinkNode.buildSolidCenterFillFrame((byte) 121, 11184810), -87).setTextColor(256, 2236962);
-        this.field_h = (WidgetRenderer) ((Object) new hb(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-        lg discarded$0 = new lg(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-        fm discarded$1 = new fm(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
+        this.field_h = (WidgetRenderer) ((Object) new CheckboxPainter(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+        DialPainter discarded$0 = new DialPainter(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+        TickMarkSliderPainter discarded$1 = new TickMarkSliderPainter(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
         StatefulWidgetStyle var8 = new StatefulWidgetStyle();
         var17.copyStyleTo(var8, -54);
         var8.createAppearanceForState((byte) 69, 0).setFrameSprites(eg.createDefaultNineSliceFrame((byte) 96, 7829367, 10066329, 15658734), -100).setTextColor(256, 1118481).setTextShadowColor(-1, 85);
@@ -101,7 +101,7 @@ final class TooltipAndWidgetTheme {
           var19 = new StatefulWidgetStyle(var4, true);
           var19.setSharedContentSprite(-32680, var13);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "sf.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "sf.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -145,7 +145,7 @@ final class TooltipAndWidgetTheme {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -234,7 +234,7 @@ final class TooltipAndWidgetTheme {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -252,7 +252,7 @@ final class TooltipAndWidgetTheme {
         int var2 = 0;
         int var3 = 0;
         long var4 = 0L;
-        vb var4_ref_vb = null;
+        HighscoreTableRequest var4_ref_vb = null;
         int var5 = 0;
         HighscoreSubmissionRequest var6 = null;
         int var6_int = 0;
@@ -287,10 +287,10 @@ final class TooltipAndWidgetTheme {
           var2 = var27.readUnsignedByte(param0 + 31764);
           if (0 == var2) {
             var3 = var27.readUnsignedShort(param0 - 788751188);
-            var4_ref_vb = (vb) (je.field_i.beginForward(-11151));
+            var4_ref_vb = (HighscoreTableRequest) (AchievementSubmission.field_i.beginForward(-11151));
             while (var4_ref_vb != null) {
               if (var4_ref_vb.field_i != var3) {
-                var4_ref_vb = (vb) (je.field_i.nextForward(0));
+                var4_ref_vb = (HighscoreTableRequest) (AchievementSubmission.field_i.nextForward(0));
                 continue;
               }
               break;
@@ -408,7 +408,7 @@ final class TooltipAndWidgetTheme {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "sf.A(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "sf.A(" + param0 + ')');
         }
     }
 
@@ -450,7 +450,7 @@ final class TooltipAndWidgetTheme {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 

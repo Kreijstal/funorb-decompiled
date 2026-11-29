@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vh {
+final class TextValidationStatus {
     static double[] field_a;
     static String field_d;
     static RgbSprite field_f;
@@ -18,7 +18,7 @@ final class vh {
         field_c = null;
         if (param0 <= 66) {
           ResourceArchive var2 = (ResourceArchive) null;
-          vh.a((ResourceArchive) null, -113, 38, -65);
+          TextValidationStatus.a((ResourceArchive) null, -113, 38, -65);
         }
     }
 
@@ -34,10 +34,10 @@ final class vh {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 > -15) {
-            vh.a(-113);
+            TextValidationStatus.a(-113);
           }
           if (DisplayMode.decodeSpriteSheetFromArchive(param3, param0, param1, (byte) -98)) {
-            return StripedProgressWidget.c(true);
+            return StripedProgressWidget.buildDecodedRgbSpriteFrames(true);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -50,7 +50,7 @@ final class vh {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

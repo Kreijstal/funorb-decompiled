@@ -86,10 +86,10 @@ final class GameProgressQuery extends IntrusiveNode {
               StartupPresentation.field_c = LabeledWidgetContainer.field_N.readLong((byte) -53);
               LabeledWidgetContainer.field_N.position = 0;
               le.writeGameLoginPacket(AlphaWidgetContainer.field_H, param5, param0, param2, 16);
-              MarkerSliderWidget.field_O = uf.field_c;
+              MarkerSliderWidget.field_O = ResourceLoadingStep.field_c;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (MarkerSliderWidget.field_O == uf.field_c &&
+            if (MarkerSliderWidget.field_O == ResourceLoadingStep.field_c &&
               NameSuggestionsPanel.pollIncomingBytes(1, 5929)) {
               var7Lifetime1 = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               LabeledWidgetContainer.field_N.position = 0;
@@ -119,11 +119,11 @@ final class GameProgressQuery extends IntrusiveNode {
               GameMenuPage.field_b = LabeledWidgetContainer.field_N.readLong((byte) -53);
               WhirlpoolHasher.field_j = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               LabeledWidgetContainer.field_N.readUnsignedByte(31760);
-              hb.field_g = LabeledWidgetContainer.field_N.readUnsignedShort(-788751192);
+              CheckboxPainter.field_g = LabeledWidgetContainer.field_N.readUnsignedShort(-788751192);
               var7_ref_String = LabeledWidgetContainer.field_N.readNullableString(715718304);
               var8 = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               if ((1 & var8) != 0) {
-                cd.storeLoginRandomSeed(4);
+                DialogTransitionPhase.storeLoginRandomSeed(4);
               }
               if (!param2) {
                 stackIn_43_0 = (0 != (8 & var8));
@@ -159,7 +159,7 @@ final class GameProgressQuery extends IntrusiveNode {
               if (var7_ref_String != null) {
                 MouseInput.writeAppletSettingsCookie(nb.getActiveApplet(113), 110, var7_ref_String);
               }
-              if (hb.field_g <= 0 &&
+              if (CheckboxPainter.field_g <= 0 &&
                 !ProxySocketConnector.field_r) {
                 try {
                   JavaScriptBridge.callWithoutArguments("unzap", nb.getActiveApplet(-114), true);
@@ -175,7 +175,7 @@ final class GameProgressQuery extends IntrusiveNode {
                   var9_ref_Throwable = decompiledCaughtException;
                 }
               }
-              if (0 < hb.field_g) {
+              if (0 < CheckboxPainter.field_g) {
                 ModalDialog.field_N = true;
               }
               WhirlpoolHasher.field_p.setCipherSeed((byte) -101, PcmOutputWorker.field_b);
@@ -237,7 +237,7 @@ final class GameProgressQuery extends IntrusiveNode {
             } else {
               stackIn_105_2 = "{...}";
             }
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_101_0), ((StringBuilder) (Object) stackIn_104_1).append(stackIn_105_2).append(',').append(param5).append(')').toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_101_0), ((StringBuilder) (Object) stackIn_104_1).append(stackIn_105_2).append(',').append(param5).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

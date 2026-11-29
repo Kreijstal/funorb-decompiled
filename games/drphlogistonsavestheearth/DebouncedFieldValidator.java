@@ -24,13 +24,13 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           param3.setMidiMasterVolume(SecondaryNodeDequeIterator.field_b * 128 / 80, (byte) -13);
           StandardContentDialog.field_sb.setRootStream(param3);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "dc.Q(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "dc.Q(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 
-    abstract vh evaluateValidationStatus(byte param0);
+    abstract TextValidationStatus evaluateValidationStatus(byte param0);
 
-    public final vh getValidationStatus(int param0) {
+    public final TextValidationStatus getValidationStatus(int param0) {
         if (this.hasMissingInput(false)) {
           return DraggableWidgetContainer.field_P;
         }
@@ -130,7 +130,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 

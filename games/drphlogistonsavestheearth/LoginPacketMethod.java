@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class LoginPacketMethod {
-    static sa field_d;
+    static QuickChatParameterType field_d;
     static String field_g;
     static IndexedSprite[] field_b;
     int field_c;
@@ -33,6 +33,6 @@ final class LoginPacketMethod {
         field_g = "Next";
         field_a = 0;
         field_f = "Unable to connect to the data server. Please check any firewall you are using.";
-        field_d = new sa(8, 0, 4, 1);
+        field_d = new QuickChatParameterType(8, 0, 4, 1);
     }
 }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ea {
+final class GameplayHudResources {
     static BufferedSocket field_a;
     static String field_b;
     static IndexedSprite field_c;
@@ -18,13 +18,13 @@ final class ea {
           ji.field_b = new RgbSprite(var3, 3 * var4 / 4);
           ji.field_b.bindAsRenderTarget();
           var2.drawOpaque(param0, 0);
-          vb.field_s = new RgbSprite(var3, -ji.field_b.field_w + var4);
-          vb.field_s.bindAsRenderTarget();
+          HighscoreTableRequest.field_s = new RgbSprite(var3, -ji.field_b.field_w + var4);
+          HighscoreTableRequest.field_s.bindAsRenderTarget();
           var2.drawOpaque(0, -ji.field_b.field_w);
-          vb.field_s.field_v = ji.field_b.field_w;
+          HighscoreTableRequest.field_s.field_v = ji.field_b.field_w;
           SocketArchiveNetworkClient.d((byte) -99);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ea.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ea.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -80,7 +80,7 @@ final class ea {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -107,7 +107,7 @@ final class ea {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 

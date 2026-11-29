@@ -37,7 +37,7 @@ final class AgeValidator extends TextFieldValidator {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -69,14 +69,14 @@ final class AgeValidator extends TextFieldValidator {
           boolean decompiledFrameRemainder0 = true;
           EmailLoginCredentials.field_l = EmailLoginCredentials.field_l + 1;
           if (param0 != null) {
-            decompiledFrameRemainder0 = !(param0.equals(ie.field_C));
+            decompiledFrameRemainder0 = !(param0.equals(TextButtonPainter.field_C));
           } else {
-            decompiledFrameRemainder0 = (ie.field_C == null);
+            decompiledFrameRemainder0 = (TextButtonPainter.field_C == null);
           }
           if (decompiledFrameRemainder0) {
             if (!TextLayout.field_c) {
               if (EmailLoginCredentials.field_l >= BufferedSocket.field_c) {
-                stackIn_18_0 = (je.field_j + BufferedSocket.field_c > EmailLoginCredentials.field_l) ? 1 : 0;
+                stackIn_18_0 = (AchievementSubmission.field_j + BufferedSocket.field_c > EmailLoginCredentials.field_l) ? 1 : 0;
               } else {
                 stackIn_18_0 = 0;
               }
@@ -110,7 +110,7 @@ final class AgeValidator extends TextFieldValidator {
               }
             }
           }
-          ie.field_C = param0;
+          TextButtonPainter.field_C = param0;
           if (param1 != 0) {
             return;
           }
@@ -123,7 +123,7 @@ final class AgeValidator extends TextFieldValidator {
           }
           ClientException.field_c = -1;
           if (TextLayout.field_c &&
-            EmailLoginCredentials.field_l == cd.field_d) {
+            EmailLoginCredentials.field_l == DialogTransitionPhase.field_d) {
             EmailLoginCredentials.field_l = 0;
             TextLayout.field_c = false;
           }
@@ -139,7 +139,7 @@ final class AgeValidator extends TextFieldValidator {
           } else {
             stackIn_44_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -174,17 +174,17 @@ final class AgeValidator extends TextFieldValidator {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
-    final vh getValidationStatus(int param0, String param1) {
+    final TextValidationStatus getValidationStatus(int param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         CharSequence var4 = null;
         CharSequence var5 = null;
-        vh stackIn_2_0 = null;
-        vh stackIn_9_0 = null;
+        TextValidationStatus stackIn_2_0 = null;
+        TextValidationStatus stackIn_9_0 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -216,7 +216,7 @@ final class AgeValidator extends TextFieldValidator {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 

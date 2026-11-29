@@ -8,12 +8,12 @@ abstract class LoginCredentials {
     static String field_e;
     static IndexedSprite[] field_a;
     static IndexedSprite[] field_c;
-    static vh field_b;
+    static TextValidationStatus field_b;
     static BitmapFont field_d;
 
     final static int sampleFixedPointSine(int param0, byte param1) {
         if (param1 != 74) {
-          field_b = (vh) null;
+          field_b = (TextValidationStatus) null;
         }
         param0 = param0 & 8191;
         if (param0 >= 4096) {
@@ -74,7 +74,7 @@ abstract class LoginCredentials {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
         }
     }
 
@@ -110,7 +110,7 @@ abstract class LoginCredentials {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -142,7 +142,7 @@ abstract class LoginCredentials {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -209,7 +209,7 @@ abstract class LoginCredentials {
             } else {
               stackIn_22_2 = "{...}";
             }
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -235,6 +235,6 @@ abstract class LoginCredentials {
     static {
         field_f = new IntrusiveDeque();
         field_e = "Player";
-        field_b = new vh();
+        field_b = new TextValidationStatus();
     }
 }

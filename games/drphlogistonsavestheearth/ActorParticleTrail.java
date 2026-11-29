@@ -95,7 +95,7 @@ final class ActorParticleTrail {
           if (param0 <= 0) {
             throw new IllegalArgumentException();
           }
-          if (b.hasAtMostOneBitSet(98, param0)) {
+          if (RankingQuery.hasAtMostOneBitSet(98, param0)) {
             stackIn_4_0 = (int)((4294967295L & (long)param2.nextInt()) * (long)param0 >> 32);
             return stackIn_4_0;
           }
@@ -119,7 +119,7 @@ final class ActorParticleTrail {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 

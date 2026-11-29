@@ -20,14 +20,14 @@ final class GameProgressUpdate extends IntrusiveNode {
         int var1Lifetime1;
         int var2Lifetime1;
         if (param0 == -1321745375) {
-          var1 = ie.a(false);
+          var1 = TextButtonPainter.getAccountDialogInnerHeight(false);
           var2 = MusicPatch.a((byte) 115);
           cb.field_a.drawFrame(var2 + (di.field_d << 1), -ArchiveSourceManager.field_h + SingleChildWidgetContainer.field_B, var1 + (ArchiveSourceManager.field_h << 1), NameSuggestionsPanel.field_N - di.field_d, 7453);
           ProgressDialog.n(17077);
           return;
         }
         GameProgressUpdate.resetStaticState((byte) -105);
-        var1Lifetime1 = ie.a(false);
+        var1Lifetime1 = TextButtonPainter.getAccountDialogInnerHeight(false);
         var2Lifetime1 = MusicPatch.a((byte) 115);
         cb.field_a.drawFrame(var2Lifetime1 + (di.field_d << 1), -ArchiveSourceManager.field_h + SingleChildWidgetContainer.field_B, var1Lifetime1 + (ArchiveSourceManager.field_h << 1), NameSuggestionsPanel.field_N - di.field_d, 7453);
         ProgressDialog.n(17077);
@@ -105,7 +105,7 @@ final class GameProgressUpdate extends IntrusiveNode {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 

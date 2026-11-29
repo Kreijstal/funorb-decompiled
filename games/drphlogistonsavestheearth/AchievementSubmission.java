@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class je extends IntrusiveNode {
+final class AchievementSubmission extends IntrusiveNode {
     int field_m;
     static int[] field_k;
     static IntrusiveDeque field_i;
@@ -15,7 +15,7 @@ final class je extends IntrusiveNode {
     public static void a(byte param0) {
         field_k = null;
         if (param0 <= 9) {
-          je.isAccountNameSeparator('3', 12);
+          AchievementSubmission.isAccountNameSeparator('3', 12);
           field_i = null;
           return;
         }
@@ -41,7 +41,7 @@ final class je extends IntrusiveNode {
         return true;
     }
 
-    je(int param0, int param1, int param2, int param3, int param4, int param5) {
+    AchievementSubmission(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_p = param3;
         this.field_m = param0;
         this.field_o = param2;

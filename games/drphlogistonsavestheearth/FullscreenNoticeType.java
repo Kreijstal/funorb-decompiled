@@ -12,12 +12,12 @@ final class FullscreenNoticeType {
         try {
           StandardContentDialog.field_sb.serviceOutput();
           ModalDialogHost.field_J.serviceOutput();
-          vb.field_k = vb.field_k - 1;
+          HighscoreTableRequest.field_k = HighscoreTableRequest.field_k - 1;
           if (param0 < 4) {
             field_c = -62;
           }
-          if (vb.field_k == 0) {
-            vb.field_k = 200;
+          if (HighscoreTableRequest.field_k == 0) {
+            HighscoreTableRequest.field_k = 200;
             var1 = (TrackedSoundEffect) (GuestPlayConfirmationForm.field_O.beginForward(-11151));
             while (var1 != null) {
               if (!var1.field_o.isLinked(-1387)) {
@@ -27,7 +27,7 @@ final class FullscreenNoticeType {
             }
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ia.D(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ia.D(" + param0 + ')');
         }
     }
 
@@ -52,13 +52,13 @@ final class FullscreenNoticeType {
           LoginPacketMethod.field_a = ProgressDialog.field_mb;
           th.field_e = th.field_e + 1;
           ParticleTrail.field_c = ConfirmedEmailAvailabilityValidator.field_q;
-          ob.field_g = mj.field_u;
+          ob.field_g = BeveledTextFieldPainter.field_u;
           var2 = -96 / ((27 - param0) / 56);
           ArchiveSourceManager.field_o = UsernameLoginCredentials.field_j;
           UsernameLoginCredentials.field_j = false;
           mh.field_f = GameProgressQuery.field_h;
           FullscreenStatusDialog.field_gb = ee.field_d;
-          RegistrationAgreementPane.field_R = fj.field_j;
+          RegistrationAgreementPane.field_R = AchievementNotification.field_j;
           GameProgressQuery.field_h = 0;
         }
     }
@@ -72,7 +72,7 @@ final class FullscreenNoticeType {
         try {
           di.field_d = param3;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ia.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ia.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 

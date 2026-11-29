@@ -7,7 +7,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     static GzipDecompressor field_i;
     static String field_h;
     static int field_o;
-    static sa field_n;
+    static QuickChatParameterType field_n;
     static int[] field_m;
     static String field_j;
 
@@ -17,7 +17,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             field_k = (IndexedSprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ei.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ei.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -28,11 +28,11 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         try {
           this.recordInputChange((byte) 87);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ei.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ei.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    abstract vh getValidationStatus(int param0, String param1);
+    abstract TextValidationStatus getValidationStatus(int param0, String param1);
 
     final String evaluateValidationMessage(byte param0) {
         if (param0 == -66) {
@@ -42,7 +42,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationMessage((byte) 57, this.field_l.field_p);
     }
 
-    final vh evaluateValidationStatus(byte param0) {
+    final TextValidationStatus evaluateValidationStatus(byte param0) {
         if (param0 <= -64) {
           return this.getValidationStatus(8192, this.field_l.field_p);
         }
@@ -54,7 +54,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         try {
           this.field_l = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ei.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ei.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -124,7 +124,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -138,7 +138,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     static {
         field_i = new GzipDecompressor();
         field_h = "Close";
-        field_n = new sa(1, 2, 2, 0);
+        field_n = new QuickChatParameterType(1, 2, 2, 0);
         field_j = "Unfortunately there was a focus problem while setting fullscreen mode. You could try disabling any multiple monitor drivers or window enhancements, if you have any enabled, or try a different resolution.";
         field_m = new int[8192];
     }

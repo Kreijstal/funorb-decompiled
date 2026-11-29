@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mk {
+final class LevelDefinition {
     static IndexedSprite[] field_g;
     static String field_b;
     static IndexedSprite[] field_f;
@@ -23,7 +23,7 @@ final class mk {
         field_a = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void prepareSortedRankingRows(int param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;
@@ -44,15 +44,15 @@ final class mk {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "mk.A(" + param0 + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "mk.A(" + param0 + ',' + param1 + ')');
         }
     }
 
-    mk() {
+    LevelDefinition() {
         this.field_c = new LevelActor[8000];
     }
 
-    mk(byte[] param0, int param1) {
+    LevelDefinition(byte[] param0, int param1) {
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -113,7 +113,7 @@ final class mk {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class b extends IntrusiveNode {
+final class RankingQuery extends IntrusiveNode {
     static int field_h;
     static IndexedSprite field_k;
     int field_n;
-    static sa field_i;
+    static QuickChatParameterType field_i;
     static int field_m;
     int field_j;
     static int field_l;
@@ -13,7 +13,7 @@ final class b extends IntrusiveNode {
     public static void clearSharedSpriteAndTimer(int param0) {
         field_i = null;
         if (param0 != -382) {
-          b.createAccountSuccessResult(true, 23);
+          RankingQuery.createAccountSuccessResult(true, 23);
           field_k = null;
           return;
         }
@@ -31,7 +31,7 @@ final class b extends IntrusiveNode {
           Object[] var4 = null;
           try {
             if (param0 > -115) {
-              b.hasAtMostOneBitSet(-17, 112);
+              RankingQuery.hasAtMostOneBitSet(-17, 112);
             }
             var1 = Runtime.class.getMethod("maxMemory", new Class[]{});
             if (var1 == null) {
@@ -195,7 +195,7 @@ final class b extends IntrusiveNode {
           } else {
             stackIn_74_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_73_0), ((StringBuilder) (Object) stackIn_73_1).append(stackIn_74_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_73_0), ((StringBuilder) (Object) stackIn_73_1).append(stackIn_74_2).append(')').toString());
         }
     }
 
@@ -207,13 +207,13 @@ final class b extends IntrusiveNode {
           var2.field_d = param0 ? true : false;
           return var2;
         }
-        field_i = (sa) null;
+        field_i = (QuickChatParameterType) null;
         var2Lifetime1 = new AccountServiceResult(true);
         var2Lifetime1.field_d = param0 ? true : false;
         return var2Lifetime1;
     }
 
-    private b() throws Throwable {
+    private RankingQuery() throws Throwable {
         throw new Error();
     }
 
@@ -263,13 +263,13 @@ final class b extends IntrusiveNode {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
         }
     }
 
     static {
         field_m = 9;
         field_l = 0;
-        field_i = new sa(9, 0, 4, 1);
+        field_i = new QuickChatParameterType(9, 0, 4, 1);
     }
 }

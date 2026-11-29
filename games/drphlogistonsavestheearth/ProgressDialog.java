@@ -50,7 +50,7 @@ final class ProgressDialog extends ResizableModalDialog {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -92,9 +92,9 @@ final class ProgressDialog extends ResizableModalDialog {
             field_mb = 118;
           }
           for (var3 = 0; AppletSessionSupport.field_f.length > var3; var3++) {
-            var4 = lg.field_a[var3];
+            var4 = DialPainter.field_a[var3];
             if (0 > var4) {
-              var5 = b.field_h;
+              var5 = RankingQuery.field_h;
             } else {
               if (ViewportSizingController.field_k.field_f == var4) {
                 var5 = AccountCredentialValue.field_i;
@@ -147,7 +147,7 @@ final class ProgressDialog extends ResizableModalDialog {
               if (ViewportSizingController.field_k.field_f != var4) {
                 stackIn_47_0 = ArchiveProvider.field_c;
               } else {
-                stackIn_47_0 = ue.field_a;
+                stackIn_47_0 = ValidationIndicatorPainter.field_a;
               }
               var9 = stackIn_47_0;
               var1_int = var1_int + MusicPatch.field_h;
@@ -168,7 +168,7 @@ final class ProgressDialog extends ResizableModalDialog {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "tf.C(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "tf.C(" + param0 + ')');
         }
     }
 
@@ -187,7 +187,7 @@ final class ProgressDialog extends ResizableModalDialog {
           this.field_fb.field_E = true;
           this.addChild(this.field_fb, (byte) 61);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "tf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "tf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -215,7 +215,7 @@ final class ProgressDialog extends ResizableModalDialog {
           param0.previous.next = param0;
           param0.next.previous = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "tf.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "tf.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -271,7 +271,7 @@ final class ProgressDialog extends ResizableModalDialog {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

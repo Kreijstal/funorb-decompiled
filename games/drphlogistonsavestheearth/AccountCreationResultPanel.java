@@ -23,11 +23,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, AccountAndArchiveServices.field_e, mk.field_d, false, false);
+        super(param0, AccountAndArchiveServices.field_e, LevelDefinition.field_d, false, false);
         try {
           this.field_Ib = param1;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "qd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "qd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -61,7 +61,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -109,7 +109,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           var5 = new DialogMessagePane((ProgressMessageDialog) (this), AccountAndArchiveServices.field_e, var4);
           if (!param1.success) {
             if (this.field_Hb) {
-              var5.addListenerButton(cd.field_a, false, (WidgetEventListener) (this));
+              var5.addListenerButton(DialogTransitionPhase.field_a, false, (WidgetEventListener) (this));
             } else {
               if (5 == param1.statusCode) {
                 var5.addActionButton(false, ContentTransitionDialog.field_fb, 11);
@@ -132,7 +132,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent(33, new RegistrationAgreementPane(this));
               return;
             }
-            var5.addListenerButton(cd.field_a, false, (WidgetEventListener) (this));
+            var5.addListenerButton(DialogTransitionPhase.field_a, false, (WidgetEventListener) (this));
           }
           this.replaceContent(33, var5);
           return;
@@ -146,7 +146,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -159,7 +159,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           UsernameLoginCredentials.restartLoginWithSavedCredentials(1);
           this.closeDialog(param2);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "qd.G(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "qd.G(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 

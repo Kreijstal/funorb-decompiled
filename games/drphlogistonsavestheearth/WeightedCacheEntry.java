@@ -20,7 +20,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "wh.I(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "wh.I(" + param0 + ')');
         }
     }
 
@@ -46,9 +46,9 @@ abstract class WeightedCacheEntry extends DualLinkNode {
               }
               if (var1_int == 1 ||
                 var2 != 0) {
-                SpriteGeometry.field_u = sj.field_b;
+                SpriteGeometry.field_u = HighscoreDisplayName.field_b;
               }
-              SpriteGeometry.field_u = dm.joinText(0, new CharSequence[]{(CharSequence) ((Object) SpriteGeometry.field_u), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) fm.field_b)});
+              SpriteGeometry.field_u = MaskedTextFieldPainter.joinText(0, new CharSequence[]{(CharSequence) ((Object) SpriteGeometry.field_u), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) TickMarkSliderPainter.field_b)});
             }
             WeightedReferenceCache.field_a.closeDialog(true);
             LoginMethod.a((byte) -124);
@@ -60,7 +60,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "wh.H(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "wh.H(" + param0 + ')');
         }
     }
 
@@ -209,7 +209,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           } else {
             stackIn_71_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_70_0), ((StringBuilder) (Object) stackIn_70_1).append(stackIn_71_2).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_70_0), ((StringBuilder) (Object) stackIn_70_1).append(stackIn_71_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -232,7 +232,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           if (255 != param0) {
             if (param0 >= 100 &&
               param0 <= 105) {
-              jj.field_d = sa.createAccountSuggestionsResult((byte) 3, param3);
+              jj.field_d = QuickChatParameterType.createAccountSuggestionsResult((byte) 3, param3);
               if (var5 == 0) {
                 return;
               }
@@ -243,7 +243,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
             }
           }
           stackIn_23_0 = !(13 <= StrongCacheEntry.field_z);
-          jj.field_d = b.createAccountSuccessResult(stackIn_23_0, 77);
+          jj.field_d = RankingQuery.createAccountSuccessResult(stackIn_23_0, 77);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -261,7 +261,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
         }
     }
 
@@ -276,7 +276,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
             field_x = (int[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "wh.G(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "wh.G(" + param0 + ')');
         }
     }
 
@@ -286,7 +286,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         try {
           this.field_w = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "wh.<init>(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "wh.<init>(" + param0 + ')');
         }
     }
 
@@ -304,8 +304,8 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           PowerUpPickup.field_f = MidiPcmStream.createEmailAvailabilityQuery("", param0 ^ param0);
           PowerUpPickup.field_f.completeAvailabilityCheck(false, -87);
           CommonInterfaceResources.loadCommonInterfaceAssets(param0 + 168, param3, param1, param2);
-          lc.initializeLoginInterface((byte) 109);
-          lc.field_h = DequeWidgetContainer.field_D;
+          PendingReflectionCheck.initializeLoginInterface((byte) 109);
+          PendingReflectionCheck.field_h = DequeWidgetContainer.field_D;
           TextHotspotBounds.field_q = DequeWidgetContainer.field_D;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -330,7 +330,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param4).append(')').toString());
         }
     }
 

@@ -28,9 +28,9 @@ final class jj {
     final static int c(int param0) {
         if (param0 != 32059) {
           field_b = -26;
-          return uk.field_e - hg.field_rb;
+          return HyperlinkPainter.field_e - SocialContact.field_rb;
         }
-        return uk.field_e - hg.field_rb;
+        return HyperlinkPainter.field_e - SocialContact.field_rb;
     }
 
     static {

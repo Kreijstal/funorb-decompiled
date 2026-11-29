@@ -70,12 +70,12 @@ final class ub {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 
-    final static void a(int param0) {
-        FullscreenStatusDialog.field_hb = new RgbSprite[]{hb.field_a, PasswordValidator.field_t, MouseWheelInput.field_d, SocketArchiveNetworkClient.field_p, GameAppletShell.field_i, ClientResourceFactories.field_b, kc.field_p, rk.field_e, SocketConnector.field_e, SocketArchiveNetworkClient.field_s, kc.field_q, RichTextWidget.field_M, RadialSelectorWidget.field_L, sa.field_c, mh.field_c, DrPhlogistonSavesTheEarth.field_J, jj.field_c, MusicPatchPcmStream.field_o, SectorCacheStore.field_b, ModalDialog.field_P, nc.field_K, null, BitPacketBuffer.field_p, GameProgressQuery.field_i[param0], le.field_d, IntHashTable.field_b, cj.field_d, kc.field_p, LoginPacketMethod.field_e, BitPacketBuffer.field_p};
+    final static void initializeMenuSpriteTable(int param0) {
+        FullscreenStatusDialog.field_hb = new RgbSprite[]{CheckboxPainter.field_a, PasswordValidator.field_t, MouseWheelInput.field_d, SocketArchiveNetworkClient.field_p, GameAppletShell.field_i, ClientResourceFactories.field_b, ProgressQuery.field_p, rk.field_e, SocketConnector.field_e, SocketArchiveNetworkClient.field_s, ProgressQuery.field_q, RichTextWidget.field_M, RadialSelectorWidget.field_L, QuickChatParameterType.field_c, mh.field_c, DrPhlogistonSavesTheEarth.field_J, jj.field_c, MusicPatchPcmStream.field_o, SectorCacheStore.field_b, ModalDialog.field_P, CheckboxWidget.field_K, null, BitPacketBuffer.field_p, GameProgressQuery.field_i[param0], le.field_d, IntHashTable.field_b, cj.field_d, ProgressQuery.field_p, LoginPacketMethod.field_e, BitPacketBuffer.field_p};
     }
 
     static {

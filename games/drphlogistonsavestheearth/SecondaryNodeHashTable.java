@@ -50,7 +50,7 @@ final class SecondaryNodeHashTable {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          fj.configureOverlayFontsAndLayout(param7, param12, (byte) 114, param5);
+          AchievementNotification.configureOverlayFontsAndLayout(param7, param12, (byte) 114, param5);
           ImageProducerRasterBuffer.setOverlayFontMetrics(param14, param1, param15, param20, param8);
           AccountCredentialValue.setInterfaceCenter(param0, param4, (byte) 103);
           InterfaceThemeAndRosterSupport.configureOverlayLayout(param16, 2, param9, param17, param11, param18);
@@ -91,7 +91,7 @@ final class SecondaryNodeHashTable {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(',').append(param17).append(',').append(param18).append(',').append(param19).append(',').append(param20).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(',').append(param17).append(',').append(param18).append(',').append(param19).append(',').append(param20).append(')').toString());
         }
     }
 
@@ -124,7 +124,7 @@ final class SecondaryNodeHashTable {
           param2.secondaryNext.secondaryPrevious = param2;
           param2.secondaryKey = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "hm.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "hm.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

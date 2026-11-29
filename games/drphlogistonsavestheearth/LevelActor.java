@@ -199,7 +199,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.F(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.F(" + param0 + ')');
         }
     }
 
@@ -218,7 +218,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "bf.G(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "bf.G(" + param0 + ')');
         }
     }
 
@@ -354,7 +354,7 @@ final class LevelActor {
             this.field_N = this.field_N + this.field_j;
             this.field_o = this.field_o + this.field_l;
           }
-          if (2 == hc.field_G && (5 == this.field_Q ||
+          if (2 == WidgetStyle.field_G && (5 == this.field_Q ||
             this.field_Q == 11 ||
             this.field_Q == 17 ||
             18 == this.field_Q)) {
@@ -387,7 +387,7 @@ final class LevelActor {
             UiWidget.field_r[this.field_Q] != -1) {
             var3 = 0;
             while (this.field_i.length > var3) {
-              this.field_i[var3].advanceTrailAndAddParticle(ArchiveRequest.field_B[this.field_Q], 30, (double)UiWidget.field_r[this.field_Q], (double)(int)((double)EmailLoginCredentials.field_h[this.field_Q] + this.field_N), 0, -1.0, 1.0, (double)(int)((double)nc.field_L[this.field_Q] + this.field_o), 64);
+              this.field_i[var3].advanceTrailAndAddParticle(ArchiveRequest.field_B[this.field_Q], 30, (double)UiWidget.field_r[this.field_Q], (double)(int)((double)EmailLoginCredentials.field_h[this.field_Q] + this.field_N), 0, -1.0, 1.0, (double)(int)((double)CheckboxWidget.field_L[this.field_Q] + this.field_o), 64);
               var3++;
               if (var6 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -402,7 +402,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2_ref), "bf.Q(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2_ref), "bf.Q(" + param0 + ')');
         }
     }
 
@@ -463,7 +463,7 @@ final class LevelActor {
           } else {
             stackIn_44_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(')').toString());
         }
     }
 
@@ -485,7 +485,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.W(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.W(" + param0 + ')');
         }
     }
 
@@ -505,7 +505,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.C(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.C(" + param0 + ')');
         }
     }
 
@@ -525,7 +525,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.H(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.H(" + param0 + ')');
         }
     }
 
@@ -556,7 +556,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.B(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.B(" + param0 + ')');
         }
     }
 
@@ -574,7 +574,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.A(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.A(" + param0 + ')');
         }
     }
 
@@ -598,7 +598,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.D(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.D(" + param0 + ')');
         }
     }
 
@@ -614,7 +614,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.L(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.L(" + param0 + ')');
         }
     }
 
@@ -757,7 +757,7 @@ final class LevelActor {
             decompiledFrameRemainder15 = (this.field_Q == 47);
             if (decompiledFrameRemainder15) {
               this.field_l = this.field_l * -1.0;
-              this.field_j = this.field_j - vh.field_a[this.field_Q] * ji.sampleCosine(65535, (double)this.field_e / 50.0);
+              this.field_j = this.field_j - TextValidationStatus.field_a[this.field_Q] * ji.sampleSine(65535, (double)this.field_e / 50.0);
               decompiledFrameRemainder15 = (var5 != 0);
             }
           }
@@ -934,7 +934,7 @@ final class LevelActor {
             (decompiledFrameRemainder13) &&
             (decompiledFrameRemainder12) &&
             (decompiledFrameRemainder11) &&
-            ((double)(this.field_V % this.getDifficultyScaledAttackInterval((byte) -118, this.field_Q)) <= 10.0 * cd.getDifficultyScale((byte) 106))) {
+            ((double)(this.field_V % this.getDifficultyScaledAttackInterval((byte) -118, this.field_Q)) <= 10.0 * DialogTransitionPhase.getDifficultyScale((byte) 106))) {
             this.fireActorProjectile(63);
           }
           if ((decompiledFrameRemainder15) &&
@@ -989,7 +989,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.J(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.J(" + param0 + ')');
         }
     }
 
@@ -1079,7 +1079,7 @@ final class LevelActor {
               }
               var11 = (12 + var11) % 32;
               if (this.field_Q == 62) {
-                stackIn_52_1 = lc.field_i[var11];
+                stackIn_52_1 = PendingReflectionCheck.field_i[var11];
               } else {
                 stackIn_52_1 = DropTargetWidgetContainer.field_I[var11];
               }
@@ -1222,7 +1222,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2_ref), "bf.V(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2_ref), "bf.V(" + param0 + ')');
         }
     }
 
@@ -1241,7 +1241,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.O(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.O(" + param0 + ')');
         }
     }
 
@@ -1283,7 +1283,7 @@ final class LevelActor {
             } else {
               stackIn_12_2 = "{...}";
             }
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -1364,7 +1364,7 @@ final class LevelActor {
             (decompiledFrameRemainder2) &&
             (decompiledFrameRemainder1) &&
             (decompiledFrameRemainder0)) {
-            var2_int = (int)(250.0 / cd.getDifficultyScale((byte) 103));
+            var2_int = (int)(250.0 / DialogTransitionPhase.getDifficultyScale((byte) 103));
             if (var2_int <= this.field_V) {
               this.field_g = (int)LoginMethod.field_a.field_N;
               this.field_M = (int)LoginMethod.field_a.field_D;
@@ -1438,7 +1438,7 @@ final class LevelActor {
             (decompiledFrameRemainder4)) {
             this.field_g = 0;
             this.field_M = ActorParticleTrail.nextBoundedRandomInt(430 - this.field_O, 4, this.field_T);
-            if (hc.field_G != 2) {
+            if (WidgetStyle.field_G != 2) {
               return;
             }
             this.field_M = (int)LoginMethod.field_a.field_D;
@@ -1449,7 +1449,7 @@ final class LevelActor {
           if ((decompiledFrameRemainder7) &&
             (decompiledFrameRemainder6) &&
             (decompiledFrameRemainder5)) {
-            if (hc.field_G > ActorParticleTrail.nextBoundedRandomInt(3, 4, this.field_T)) {
+            if (WidgetStyle.field_G > ActorParticleTrail.nextBoundedRandomInt(3, 4, this.field_T)) {
               this.field_M = (int)LoginMethod.field_a.field_D + MusicPatchEnvelope.field_q;
               if (var4 == 0) {
                 return;
@@ -1481,7 +1481,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.AA(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.AA(" + param0 + ')');
         }
     }
 
@@ -1531,10 +1531,10 @@ final class LevelActor {
               var12 = var10 + 3.141592653589793;
               var10 = var10 + (double)ActorParticleTrail.nextBoundedRandomInt(10, 4, this.field_T) / 30.0;
               var12 = var12 + (double)ActorParticleTrail.nextBoundedRandomInt(10, param0 ^ 4, this.field_T) / 30.0;
-              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, -60.0 + var2_double, var4, ji.sampleCosine(param0 ^ 65535, var10) * var14, var14 * DequeWidgetContainer.sampleSine(var10, 32768), -10.0, this.field_N));
-              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, var14 * ji.sampleCosine(65535, var12), var14 * DequeWidgetContainer.sampleSine(var12, param0 ^ 32768), -10.0, this.field_N));
-              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double - 60.0, var4, ji.sampleCosine(65535, var10) * -var14, DequeWidgetContainer.sampleSine(var10, 32768) * var14, -10.0, this.field_N));
-              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.sampleCosine(65535, var12) * -var14, DequeWidgetContainer.sampleSine(var12, 32768) * var14, -10.0, this.field_N));
+              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, -60.0 + var2_double, var4, ji.sampleSine(param0 ^ 65535, var10) * var14, var14 * DequeWidgetContainer.sampleCosine(var10, 32768), -10.0, this.field_N));
+              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, var14 * ji.sampleSine(65535, var12), var14 * DequeWidgetContainer.sampleCosine(var12, param0 ^ 32768), -10.0, this.field_N));
+              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double - 60.0, var4, ji.sampleSine(65535, var10) * -var14, DequeWidgetContainer.sampleCosine(var10, 32768) * var14, -10.0, this.field_N));
+              LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.sampleSine(65535, var12) * -var14, DequeWidgetContainer.sampleCosine(var12, 32768) * var14, -10.0, this.field_N));
               return;
             }
             if ((var23 == 18)) {
@@ -1579,8 +1579,8 @@ final class LevelActor {
             var10Lifetime1 = (double)this.field_V / 10.0;
             var16 = 18;
             var10Lifetime1 = var10Lifetime1 + 1.5707963267948966;
-            LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double - 60.0, var4, var14 * ji.sampleCosine(65535, var10Lifetime1), DequeWidgetContainer.sampleSine(var10Lifetime1, 32768) * var14, -10.0, this.field_N));
-            LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.sampleCosine(65535, -var10Lifetime1) * var14, DequeWidgetContainer.sampleSine(-var10Lifetime1, 32768) * var14, -10.0, this.field_N));
+            LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double - 60.0, var4, var14 * ji.sampleSine(65535, var10Lifetime1), DequeWidgetContainer.sampleCosine(var10Lifetime1, 32768) * var14, -10.0, this.field_N));
+            LoginMethod.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.sampleSine(65535, -var10Lifetime1) * var14, DequeWidgetContainer.sampleCosine(-var10Lifetime1, 32768) * var14, -10.0, this.field_N));
             return;
           }
           if (var16 != -1) {
@@ -1590,7 +1590,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.R(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.R(" + param0 + ')');
         }
     }
 
@@ -1601,7 +1601,7 @@ final class LevelActor {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 79) {
-            stackIn_4_0 = (int)(100.0 / cd.getDifficultyScale((byte) 72));
+            stackIn_4_0 = (int)(100.0 / DialogTransitionPhase.getDifficultyScale((byte) 72));
             return stackIn_4_0;
           }
           stackIn_2_0 = -10;
@@ -1609,7 +1609,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var3), "bf.BA(" + param0 + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var3), "bf.BA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1700,8 +1700,8 @@ final class LevelActor {
                         var10 = LoginMethod.field_a.field_D - this.field_N;
                         var21 = Math.atan2(var8, var10);
                         var21 = var21 + (Math.random() - 0.5) / 32.0;
-                        var8 = ji.sampleCosine(65535, var21) * 15.0;
-                        var10 = DequeWidgetContainer.sampleSine(var21, param0 ^ 32831) * 15.0;
+                        var8 = ji.sampleSine(65535, var21) * 15.0;
+                        var10 = DequeWidgetContainer.sampleCosine(var21, param0 ^ 32831) * 15.0;
                         if (var24 == 0) {
                           break regionExit1;
                         }
@@ -1872,7 +1872,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.M(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.M(" + param0 + ')');
         }
     }
 
@@ -1925,8 +1925,8 @@ final class LevelActor {
                 var4 = LoginMethod.field_a.spawnLevelActor((int)(this.field_N + (double)(this.field_t / 2)), true, 8, (int)(this.field_o + (double)(this.field_I / 2)), 0, true);
                 var5 = (1.0 + Math.random()) / 2.0;
                 var7 = Math.random() * 6.283185307179586;
-                var4.field_l = this.field_l + var5 * ji.sampleCosine(65535, var7);
-                var4.field_j = this.field_j + var5 * DequeWidgetContainer.sampleSine(var7, 32768);
+                var4.field_l = this.field_l + var5 * ji.sampleSine(65535, var7);
+                var4.field_j = this.field_j + var5 * DequeWidgetContainer.sampleCosine(var7, 32768);
                 var3_intLifetime1++;
                 if (var9 != 0) {
                   decompiledFrameCompleted1 = false;
@@ -1945,8 +1945,8 @@ final class LevelActor {
                 var4Lifetime1 = LoginMethod.field_a.spawnLevelActor((int)(this.field_N + (double)(this.field_t / 2)), true, 9, (int)(this.field_o + (double)(this.field_I / 2)), 0, true);
                 var5Lifetime1 = (1.0 + Math.random()) / 2.0;
                 var7Lifetime1 = Math.random() * 6.283185307179586;
-                var4Lifetime1.field_l = this.field_l + var5Lifetime1 * ji.sampleCosine(param1 + 65525, var7Lifetime1);
-                var4Lifetime1.field_j = this.field_j + DequeWidgetContainer.sampleSine(var7Lifetime1, 32768) * var5Lifetime1;
+                var4Lifetime1.field_l = this.field_l + var5Lifetime1 * ji.sampleSine(param1 + 65525, var7Lifetime1);
+                var4Lifetime1.field_j = this.field_j + DequeWidgetContainer.sampleCosine(var7Lifetime1, 32768) * var5Lifetime1;
                 var3_intLifetime1Lifetime1++;
                 if (var9 != 0) {
                   decompiledFrameCompleted0 = false;
@@ -1967,7 +1967,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var3), "bf.N(" + param0 + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var3), "bf.N(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1999,7 +1999,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var3), "bf.U(" + param0 + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var3), "bf.U(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -2061,7 +2061,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.S(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.S(" + param0 + ')');
         }
     }
 
@@ -2072,7 +2072,7 @@ final class LevelActor {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= -117) {
-            stackIn_4_0 = (int)((double)ModalDialogHost.field_M[param1] / cd.getDifficultyScale((byte) 116));
+            stackIn_4_0 = (int)((double)ModalDialogHost.field_M[param1] / DialogTransitionPhase.getDifficultyScale((byte) 116));
             return stackIn_4_0;
           }
           stackIn_2_0 = -23;
@@ -2080,7 +2080,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var3), "bf.I(" + param0 + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var3), "bf.I(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -2101,7 +2101,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.DA(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.DA(" + param0 + ')');
         }
     }
 
@@ -2111,7 +2111,7 @@ final class LevelActor {
             field_h = (HighscoreSubmissionRequest) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "bf.E(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "bf.E(" + param0 + ')');
         }
     }
 
@@ -2158,7 +2158,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.T(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.T(" + param0 + ')');
         }
     }
 
@@ -2179,27 +2179,27 @@ final class LevelActor {
           if (!decompiledSharedTail0) {
             var7 = 4.0 * MouseWheelInput.field_b[this.field_Q];
             var5 = 4.0 * GuestPlayConfirmationForm.field_N[this.field_Q];
-            var3 = 3.0 * vh.field_a[this.field_Q];
+            var3 = 3.0 * TextValidationStatus.field_a[this.field_Q];
             decompiledSharedTail0 = (var12 != 0);
           }
           if (decompiledSharedTail0) {
             var7 = MouseWheelInput.field_b[this.field_Q];
             var5 = GuestPlayConfirmationForm.field_N[this.field_Q];
-            var3 = vh.field_a[this.field_Q];
+            var3 = TextValidationStatus.field_a[this.field_Q];
           }
           var11 = this.field_Q;
           if (var11 == 1) {
             this.field_l = 0.0;
             this.field_j = 0.0;
             this.field_o = -(0.5 * (double)this.field_e * MouseWheelInput.field_b[this.field_Q]) + (double)(640 + this.field_m);
-            this.field_N = 100.0 + 75.0 * ji.sampleCosine(65535, (double)this.field_e / 18.0);
+            this.field_N = 100.0 + 75.0 * ji.sampleSine(65535, (double)this.field_e / 18.0);
             return;
           }
           if (var11 == 38) {
             this.field_j = 0.0;
             this.field_l = 0.0;
-            this.field_o = (double)(-(this.field_e / 2) + this.field_m + 640 + 160) - 150.0 * ji.sampleCosine(65535, (double)this.field_e / 60.0);
-            this.field_N = 100.0 + ji.sampleCosine(65535, (double)this.field_e / 18.0) * 75.0;
+            this.field_o = (double)(-(this.field_e / 2) + this.field_m + 640 + 160) - 150.0 * ji.sampleSine(65535, (double)this.field_e / 60.0);
+            this.field_N = 100.0 + ji.sampleSine(65535, (double)this.field_e / 18.0) * 75.0;
             return;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -2239,7 +2239,7 @@ final class LevelActor {
             this.field_j = 0.0;
             this.field_o = -(var7 * (double)this.field_e) + (double)(this.field_m + 640);
             this.field_l = 0.0;
-            this.field_N = ji.sampleCosine(65535, (double)this.field_e / 24.0) * 75.0 + 100.0;
+            this.field_N = ji.sampleSine(65535, (double)this.field_e / 24.0) * 75.0 + 100.0;
             return;
           }
           this.field_l = this.field_l - this.field_l / 10.0;
@@ -2309,7 +2309,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "bf.P(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "bf.P(" + param0 + ')');
         }
     }
 
@@ -2412,7 +2412,7 @@ final class LevelActor {
             decompiledSharedTail0 = (var11 != 0);
           }
           if (decompiledSharedTail0) {
-            this.field_P = (int)((double)field_S[this.field_Q] / cd.getDifficultyScale((byte) 121));
+            this.field_P = (int)((double)field_S[this.field_Q] / DialogTransitionPhase.getDifficultyScale((byte) 121));
           }
           if (cj.field_c[this.field_Q]) {
             this.field_l = -MouseWheelInput.field_b[this.field_Q];
@@ -2522,7 +2522,7 @@ final class LevelActor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7_ref = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var7_ref), "bf.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var7_ref), "bf.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 

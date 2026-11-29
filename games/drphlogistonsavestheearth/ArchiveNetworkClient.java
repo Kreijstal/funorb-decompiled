@@ -132,7 +132,7 @@ abstract class ArchiveNetworkClient {
             stackIn_13_2 = null;
             stackIn_13_3 = null;
             stackIn_13_4 = LevelSession.field_K.getCodeBase();
-            stackIn_13_5 = new StringBuilder().append("clienterror.ws?c=").append(vb.field_o).append("&u=");
+            stackIn_13_5 = new StringBuilder().append("clienterror.ws?c=").append(HighscoreTableRequest.field_o).append("&u=");
             if (null == DiskArchiveRequest.field_J) {
               stackIn_14_2 = null;
               stackIn_14_3 = null;

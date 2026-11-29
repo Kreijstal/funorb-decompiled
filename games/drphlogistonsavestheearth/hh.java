@@ -32,7 +32,7 @@ final class hh {
           if (param0 != 10) {
             field_c = (IndexedSprite[]) null;
           }
-          stackIn_3_0 = fj.parseIntInRadix(10, param1, 124, true);
+          stackIn_3_0 = AchievementNotification.parseIntInRadix(10, param1, 124, true);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -44,7 +44,7 @@ final class hh {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

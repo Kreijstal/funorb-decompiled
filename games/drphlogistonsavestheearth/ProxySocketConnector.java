@@ -200,7 +200,7 @@ final class ProxySocketConnector extends SocketConnector {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 
@@ -239,14 +239,14 @@ final class ProxySocketConnector extends SocketConnector {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2_ref), "ka.G(" + param0 + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2_ref), "ka.G(" + param0 + ',' + param1 + ')');
         }
     }
 
     final static void resendQueuedHighscoreRequests(int param0, byte param1) {
         int var3 = 0;
         HighscoreSubmissionRequest var4 = null;
-        vb var5 = null;
+        HighscoreTableRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
@@ -259,16 +259,16 @@ final class ProxySocketConnector extends SocketConnector {
           if (param1 >= -23) {
             field_m = (int[]) null;
           }
-          var5 = (vb) (je.field_i.beginForward(-11151));
+          var5 = (HighscoreTableRequest) (AchievementSubmission.field_i.beginForward(-11151));
           while (var5 != null) {
             mh.a(param0, (byte) 52, var5);
-            var5 = (vb) (je.field_i.nextForward(0));
+            var5 = (HighscoreTableRequest) (AchievementSubmission.field_i.nextForward(0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var2), "ka.H(" + param0 + ',' + param1 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var2), "ka.H(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -375,7 +375,7 @@ final class ProxySocketConnector extends SocketConnector {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
         }
     }
 

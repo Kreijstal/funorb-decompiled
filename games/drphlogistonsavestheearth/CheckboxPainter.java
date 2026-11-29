@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hb implements WidgetRenderer {
+final class CheckboxPainter implements WidgetRenderer {
     private int field_h;
     private int field_e;
     private int field_l;
@@ -31,14 +31,14 @@ final class hb implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        nc var11 = null;
+        CheckboxWidget var11 = null;
         try {
-          if (param2 instanceof nc) {
+          if (param2 instanceof CheckboxWidget) {
             stackIn_3_0 = (UiWidget) (param2);
           } else {
             stackIn_3_0 = null;
           }
-          var11 = (nc) (stackIn_3_0);
+          var11 = (CheckboxWidget) (stackIn_3_0);
           if (var11 != null) {
             param0 = param0 & var11.field_E;
           }
@@ -74,7 +74,7 @@ final class hb implements WidgetRenderer {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -127,7 +127,7 @@ final class hb implements WidgetRenderer {
           GameAppletShell.field_h.padZerosTo((byte) -39, var7_int);
           if (param3 > -25) {
             var11 = (java.awt.Canvas) null;
-            hb.detachCanvasInputListeners(120, (java.awt.Canvas) null);
+            CheckboxPainter.detachCanvasInputListeners(120, (java.awt.Canvas) null);
           }
           GameAppletShell.field_h.encryptXtea(var14, 7221);
           if (null == SecondaryNodeHashTable.field_e ||
@@ -175,7 +175,7 @@ final class hb implements WidgetRenderer {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
         }
     }
 
@@ -190,7 +190,7 @@ final class hb implements WidgetRenderer {
             ByteArrayPoolSupport.field_e.detach((java.awt.Component) ((Object) param1), (byte) 12);
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "hb.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "hb.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -236,11 +236,11 @@ final class hb implements WidgetRenderer {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param6).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param6).append(')').toString());
         }
     }
 
-    hb(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    CheckboxPainter(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_d = 1;
         this.field_j = 1;
         try {
@@ -255,7 +255,7 @@ final class hb implements WidgetRenderer {
           this.field_k = param7;
           this.field_p = param9;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "hb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "hb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ')');
         }
     }
 

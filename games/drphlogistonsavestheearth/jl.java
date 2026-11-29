@@ -82,7 +82,7 @@ final class jl extends IntrusiveNode {
         return var2Lifetime1;
     }
 
-    public static void d(int param0) {
+    public static void clearProgressAndPromptReferences(int param0) {
         if (param0 == 65535) {
           field_k = null;
           field_i = null;

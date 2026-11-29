@@ -67,7 +67,7 @@ final class ChatMessage {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -110,7 +110,7 @@ final class ChatMessage {
         this.field_f = LevelImpactEffect.field_f;
         this.field_a = EditableTextField.field_J;
         this.field_b = ProgressDialog.field_kb;
-        this.field_c = fm.field_j;
+        this.field_c = TickMarkSliderPainter.field_j;
         this.field_g = DialogMessagePane.field_K;
         if (param0) {
           this.field_e = SpriteGeometry.field_x;

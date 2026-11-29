@@ -12,12 +12,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
     static IndexedSprite field_v;
     static int field_t;
 
-    final vh getValidationStatus(int param0, String param1) {
+    final TextValidationStatus getValidationStatus(int param0, String param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        vh stackIn_4_0 = null;
-        vh stackIn_7_0 = null;
-        vh stackIn_11_0 = null;
+        TextValidationStatus stackIn_4_0 = null;
+        TextValidationStatus stackIn_7_0 = null;
+        TextValidationStatus stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -32,7 +32,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             }
           }
           if (param0 != 8192) {
-            stackIn_7_0 = (vh) null;
+            stackIn_7_0 = (TextValidationStatus) null;
             return stackIn_7_0;
           }
           if (!param1.equals(this.field_r.field_p)) {
@@ -51,7 +51,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -60,11 +60,11 @@ final class MatchingFieldValidator extends TextFieldValidator {
         try {
           this.field_r = param1;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "nf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "nf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static int c(boolean param0) {
+    final static int getKeyboardIdleTicks(boolean param0) {
         if (param0) {
           field_x = (IntrusiveDeque) null;
           return dk.field_c;
@@ -73,13 +73,13 @@ final class MatchingFieldValidator extends TextFieldValidator {
     }
 
     final static String getCurrentEmailIdentifier(byte param0) {
-        if (hg.field_ub == TextHotspotBounds.field_q) {
+        if (SocialContact.field_ub == TextHotspotBounds.field_q) {
           return HighscoreSubmissionRequest.field_q;
         }
         if (!PowerUpPickup.field_f.isAvailabilityCheckComplete(false)) {
           return PowerUpPickup.field_f.getEmailAddress((byte) -58);
         }
-        if (hg.field_ub == lc.field_h) {
+        if (SocialContact.field_ub == PendingReflectionCheck.field_h) {
           return PowerUpPickup.field_f.getEmailAddress((byte) -58);
         }
         if (param0 >= 125) {
@@ -133,7 +133,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 

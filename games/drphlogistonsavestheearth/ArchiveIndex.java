@@ -22,7 +22,7 @@ final class ArchiveIndex {
     int[] field_j;
     int field_p;
     int[][] field_f;
-    static cd field_h;
+    static DialogTransitionPhase field_h;
 
     private final void decode(boolean param0, byte[] param1) {
         int dupTemp$0 = 0;
@@ -246,7 +246,7 @@ final class ArchiveIndex {
           } else {
             stackIn_103_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_102_0), ((StringBuilder) (Object) stackIn_102_1).append(stackIn_103_2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_102_0), ((StringBuilder) (Object) stackIn_102_1).append(stackIn_103_2).append(')').toString());
         }
     }
 
@@ -262,7 +262,7 @@ final class ArchiveIndex {
           ProgressPacketAndFixedPointSupport.isClientAndArchiveStartupReady(13)) {
           if (DequeCursor.field_a > 0) {
             stackIn_8_0 = !param0;
-            decompiledFrameRemainder0 = !(!hc.a(stackIn_8_0));
+            decompiledFrameRemainder0 = !(!WidgetStyle.a(stackIn_8_0));
           }
           if (decompiledFrameRemainder0) {
             stackIn_11_0 = false;
@@ -296,7 +296,7 @@ final class ArchiveIndex {
             if (64 != param2.length) {
               throw new RuntimeException();
             }
-            this.field_g = b.whirlpoolDigest(0, 44, param0, param0.length);
+            this.field_g = RankingQuery.whirlpoolDigest(0, 44, param0, param0.length);
             for (var4_int = 0; var4_int < 64; var4_int++) {
               if (param2[var4_int] != this.field_g[var4_int]) {
                 throw new RuntimeException();
@@ -305,13 +305,13 @@ final class ArchiveIndex {
           }
           this.decode(true, param0);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "kh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "kh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
     static {
         field_c = 1;
         field_o = "Building survival bonus (";
-        field_h = new cd();
+        field_h = new DialogTransitionPhase();
     }
 }

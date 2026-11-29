@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vb extends IntrusiveNode {
+final class HighscoreTableRequest extends IntrusiveNode {
     long[][] field_j;
-    static sa field_q;
+    static QuickChatParameterType field_q;
     static int field_k;
     int field_m;
     String[][] field_p;
@@ -52,11 +52,11 @@ final class vb extends IntrusiveNode {
         }
     }
 
-    vb() {
+    HighscoreTableRequest() {
     }
 
     static {
-        field_q = new sa(6, 0, 4, 2);
+        field_q = new QuickChatParameterType(6, 0, 4, 2);
         field_l = 0;
         field_k = 200;
     }

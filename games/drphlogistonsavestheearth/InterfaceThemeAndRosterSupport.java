@@ -50,7 +50,7 @@ final class InterfaceThemeAndRosterSupport {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -61,7 +61,7 @@ final class InterfaceThemeAndRosterSupport {
             InterfaceThemeAndRosterSupport.configureMenuThemeFromSprites((BitmapFont) null, -9, true, -84, (byte) -88, -64, -25, (RgbSprite[]) null, 62, (RgbSprite[]) null, -111, 124, -88, -112, (BitmapFont) null, -41);
           }
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "la.A(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "la.A(" + param0 + ')');
         }
     }
 
@@ -79,7 +79,7 @@ final class InterfaceThemeAndRosterSupport {
             field_a = (IndexedSprite) null;
           }
           SecondaryNodeDeque.field_d = param5;
-          ue.field_a = param2;
+          ValidationIndicatorPainter.field_a = param2;
           ArchiveProvider.field_c = param4;
           LoginPanel.field_N = param3;
           return;
@@ -99,7 +99,7 @@ final class InterfaceThemeAndRosterSupport {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param5).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -116,7 +116,7 @@ final class InterfaceThemeAndRosterSupport {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var16 = null;
         try {
-          SecondaryNodeHashTable.configureInterfaceTheme(param3, param10, cb.field_a, AccountCredentialValue.field_i, param11, param14, DequeWidgetContainer.field_E, 480, param5, new NineSliceFrame(param9), di.field_d, new NineSliceFrame(param7), param0, ArchiveSourceManager.field_h, false, param15, param12, param13, param6, b.field_h, param1);
+          SecondaryNodeHashTable.configureInterfaceTheme(param3, param10, cb.field_a, AccountCredentialValue.field_i, param11, param14, DequeWidgetContainer.field_E, 480, param5, new NineSliceFrame(param9), di.field_d, new NineSliceFrame(param7), param0, ArchiveSourceManager.field_h, false, param15, param12, param13, param6, RankingQuery.field_h, param1);
           DropTargetWidgetContainer.showClientPopupMenu((byte) 49, param2, param8);
           if (param4 >= -36) {
             InterfaceThemeAndRosterSupport.handleContactRosterPacket(-76);
@@ -150,7 +150,7 @@ final class InterfaceThemeAndRosterSupport {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param15).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param15).append(')').toString());
         }
     }
 
@@ -173,7 +173,7 @@ final class InterfaceThemeAndRosterSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1), "la.C(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1), "la.C(" + param0 + ')');
         }
     }
 
@@ -181,9 +181,9 @@ final class InterfaceThemeAndRosterSupport {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_12_0 = 0;
-        hg stackIn_58_0 = null;
+        SocialContact stackIn_58_0 = null;
         int stackIn_58_1 = 0;
-        hg stackIn_58_2 = null;
+        SocialContact stackIn_58_2 = null;
         RuntimeException decompiledCaughtException = null;
         BitPacketBuffer var1 = null;
         RuntimeException var1_ref = null;
@@ -192,12 +192,12 @@ final class InterfaceThemeAndRosterSupport {
         Object var3 = null;
         String var4_ref_String = null;
         int var4 = 0;
-        hg var5 = null;
+        SocialContact var5 = null;
         String var5_ref = null;
         String var6 = null;
-        hg var6_ref = null;
+        SocialContact var6_ref = null;
         String var7 = null;
-        hg var7_ref = null;
+        SocialContact var7_ref = null;
         int var8 = 0;
         Object var3Lifetime1;
         String var4_ref_StringLifetime1;
@@ -229,7 +229,7 @@ final class InterfaceThemeAndRosterSupport {
               }
             }
             if (var5 == null) {
-              var5 = new hg();
+              var5 = new SocialContact();
               UiWidget.field_j.put((long)var7.hashCode(), -25, var5);
               fieldTemp$0 = ChatMessage.field_j;
               ChatMessage.field_j = ChatMessage.field_j + 1;
@@ -282,7 +282,7 @@ final class InterfaceThemeAndRosterSupport {
             }
           }
           if (null == var6_ref) {
-            var6_ref = new hg();
+            var6_ref = new SocialContact();
             LevelProjectile.field_r.put((long)DequeCursor.normalizeDisplayName(-30, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 124, var6_ref);
             fieldTemp$1 = ClientResourceFactories.field_f;
             ClientResourceFactories.field_f = ClientResourceFactories.field_f + 1;
@@ -295,7 +295,7 @@ final class InterfaceThemeAndRosterSupport {
           var6_ref.field_V = var4_ref_StringLifetime1;
           var6_ref.field_qb = (String) (var3Lifetime1);
           var6_ref.unlink(param0 - 16176);
-          var7_ref = (hg) (sh.field_a.beginForward(param0 ^ -11152));
+          var7_ref = (SocialContact) (sh.field_a.beginForward(param0 ^ -11152));
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var7_ref != null) {
@@ -305,7 +305,7 @@ final class InterfaceThemeAndRosterSupport {
               decompiledFrameRemainder0 = (var8 == 0);
               if ((decompiledFrameRemainder0) &&
                 (AwtRasterBuffer.shouldAdvancePastRosterEntryWithIntGuard(stackIn_58_0, stackIn_58_1, stackIn_58_2))) {
-                var7_ref = (hg) (sh.field_a.nextForward(0));
+                var7_ref = (SocialContact) (sh.field_a.nextForward(0));
                 continue;
               }
             }
@@ -328,7 +328,7 @@ final class InterfaceThemeAndRosterSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw ie.wrapClientException((Throwable) ((Object) var1_ref), "la.E(" + param0 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) var1_ref), "la.E(" + param0 + ')');
         }
     }
 

@@ -43,7 +43,7 @@ final class GrowableIntArray {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -92,10 +92,10 @@ final class GrowableIntArray {
           if (param3 != 105) {
             field_e = (int[]) null;
           }
-          lc.field_h = ViewportSizingController.field_u;
+          PendingReflectionCheck.field_h = ViewportSizingController.field_u;
           if (param0 == 255) {
             stackIn_7_0 = !(13 <= StrongCacheEntry.field_z);
-            kf.field_a = b.createAccountSuccessResult(stackIn_7_0, 93);
+            kf.field_a = RankingQuery.createAccountSuccessResult(stackIn_7_0, 93);
             var6 = (String[]) null;
             DraggableWidgetContainer.a(true, (String[]) null);
             return;
@@ -110,7 +110,7 @@ final class GrowableIntArray {
           }
           var4 = param1;
           DraggableWidgetContainer.a(true, var4);
-          kf.field_a = sa.createAccountSuggestionsResult((byte) 3, param1);
+          kf.field_a = QuickChatParameterType.createAccountSuggestionsResult((byte) 3, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -128,7 +128,7 @@ final class GrowableIntArray {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -136,7 +136,7 @@ final class GrowableIntArray {
         DraggableWidgetContainer.field_Q = -1;
         TextLayout.field_c = false;
         EmailLoginCredentials.field_l = 0;
-        ie.field_C = null;
+        TextButtonPainter.field_C = null;
         if (param0 != -102) {
           return;
         }

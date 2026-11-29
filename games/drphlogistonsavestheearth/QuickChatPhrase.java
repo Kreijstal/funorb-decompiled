@@ -6,7 +6,7 @@ final class QuickChatPhrase extends DualLinkNode {
     int[] field_D;
     private int[] field_E;
     private int[][] field_u;
-    static vh field_A;
+    static TextValidationStatus field_A;
     private String[] field_z;
     static IndexedSprite[] field_y;
     static String field_w;
@@ -73,7 +73,7 @@ final class QuickChatPhrase extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        sa var7 = null;
+        QuickChatParameterType var7 = null;
         int var9 = 0;
         PacketBuffer var10 = null;
         var9 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
@@ -92,7 +92,7 @@ final class QuickChatPhrase extends DualLinkNode {
                 this.field_E = new int[var4_int];
                 for (var5 = 0; var4_int > var5; var5++) {
                   var6 = param0.readUnsignedShort(-788751192);
-                  var7 = FrameTimer.a(var6, (byte) 46);
+                  var7 = FrameTimer.findQuickChatParameterType(var6, (byte) 46);
                   if (var7 != null) {
                     this.field_E[var5] = var6;
                     array$0 = new int[var7.field_a];
@@ -125,7 +125,7 @@ final class QuickChatPhrase extends DualLinkNode {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -133,7 +133,7 @@ final class QuickChatPhrase extends DualLinkNode {
         if (param0 != -29132) {
           QuickChatPhrase.getSharedAudioMixer(-85);
         }
-        return ie.field_v;
+        return TextButtonPainter.field_v;
     }
 
     final void markResponseIdsAsGlobal(byte param0) {
@@ -193,14 +193,14 @@ final class QuickChatPhrase extends DualLinkNode {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
     static {
         field_v = "Create a free Account";
         field_w = "Create your own free Jagex account";
-        field_A = new vh();
+        field_A = new TextValidationStatus();
         field_x = "Unpacking music";
         field_B = false;
     }

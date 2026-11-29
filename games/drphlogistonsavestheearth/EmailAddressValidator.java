@@ -6,7 +6,7 @@ final class EmailAddressValidator {
     static String[] field_e;
     static NineSliceFrame field_c;
     static String field_g;
-    static sa field_a;
+    static QuickChatParameterType field_a;
     static int field_f;
     static String[] field_b;
 
@@ -62,7 +62,7 @@ final class EmailAddressValidator {
             stackIn_13_0 = var5;
             return stackIn_13_0;
           }
-          stackIn_4_0 = dm.field_A;
+          stackIn_4_0 = MaskedTextFieldPainter.field_A;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -74,12 +74,12 @@ final class EmailAddressValidator {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
         }
     }
 
     static {
         field_g = "No highscores";
-        field_a = new sa(14, 0, 4, 1);
+        field_a = new QuickChatParameterType(14, 0, 4, 1);
     }
 }

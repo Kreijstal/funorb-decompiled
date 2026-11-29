@@ -41,10 +41,10 @@ abstract class ByteStorage {
 
     final static boolean b(byte param0) {
         if (param0 < -92) {
-          return hg.field_ub == lc.field_h ? true : false;
+          return SocialContact.field_ub == PendingReflectionCheck.field_h ? true : false;
         }
         field_d = (String) null;
-        return hg.field_ub == lc.field_h ? true : false;
+        return SocialContact.field_ub == PendingReflectionCheck.field_h ? true : false;
     }
 
     static {

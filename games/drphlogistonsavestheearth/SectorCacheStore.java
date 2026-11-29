@@ -61,7 +61,7 @@ final class SectorCacheStore {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -78,17 +78,17 @@ final class SectorCacheStore {
         if (param0 != 11755) {
           field_d = (ClientConnectionPhase) null;
         }
-        if (0 > vb.field_n) {
+        if (0 > HighscoreTableRequest.field_n) {
           return;
         }
         var3 = param1 - 135;
         var4 = -35 + param2;
         var5 = 256;
-        if (vb.field_n < 75) {
-          var5 = (vb.field_n << 8) / 75;
+        if (HighscoreTableRequest.field_n < 75) {
+          var5 = (HighscoreTableRequest.field_n << 8) / 75;
         }
-        if (200 < vb.field_n) {
-          var5 = (250 - vb.field_n << 8) / 50;
+        if (200 < HighscoreTableRequest.field_n) {
+          var5 = (250 - HighscoreTableRequest.field_n << 8) / 50;
         }
         MouseInput.pushSpriteRasterTarget(ClientConnectionPhase.field_f, (byte) 91);
         RasterProjectionViewport.syncViewportToRasterClip();
@@ -98,33 +98,33 @@ final class SectorCacheStore {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_k, SoftwareRasterizer.field_c, 0, -var5 + 256);
         }
         SocketArchiveNetworkClient.d((byte) -106);
-        if (150 <= vb.field_n) {
+        if (150 <= HighscoreTableRequest.field_n) {
           ji.field_b.drawWithOpacity(var3 + 15, var4 + 10, var5);
         } else {
           ClientConnectionPhase.field_f.drawHalfSize(var3, var4);
         }
-        var6 = -125 + vb.field_n;
+        var6 = -125 + HighscoreTableRequest.field_n;
         if (var6 > 0 &&
           var6 < 50) {
           if (var6 < 20) {
             var7 = var6 * 256 / 20;
-            vh.field_f.drawAdditive(var3, var4, var7);
+            TextValidationStatus.field_f.drawAdditive(var3, var4, var7);
           } else {
             if (30 > var6) {
-              vh.field_f.drawAdditive(var3, var4, 256);
+              TextValidationStatus.field_f.drawAdditive(var3, var4, 256);
             } else {
               var7 = (-(256 * var6) + 12800) / 20;
-              vh.field_f.drawAdditive(var3, var4, var7);
+              TextValidationStatus.field_f.drawAdditive(var3, var4, var7);
             }
           }
         }
-        var6Lifetime1 = vb.field_n - 140;
+        var6Lifetime1 = HighscoreTableRequest.field_n - 140;
         if (0 < var6Lifetime1) {
           var7Lifetime1 = 256;
           if (var6Lifetime1 < 20) {
             var7Lifetime1 = 256 * var6Lifetime1 / 20;
           }
-          vb.field_s.drawWithOpacity(15 + var3, 10 + var4, var5 * var7Lifetime1 >> 8);
+          HighscoreTableRequest.field_s.drawWithOpacity(15 + var3, 10 + var4, var5 * var7Lifetime1 >> 8);
         }
         return;
     }
@@ -432,7 +432,7 @@ final class SectorCacheStore {
             } else {
               stackIn_77_2 = "{...}";
             }
-            throw ie.wrapClientException((Throwable) ((Object) stackIn_76_0), ((StringBuilder) (Object) stackIn_76_1).append(stackIn_77_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_76_0), ((StringBuilder) (Object) stackIn_76_1).append(stackIn_77_2).append(',').append(param3).append(',').append(param4).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -451,7 +451,7 @@ final class SectorCacheStore {
           this.field_g = param2;
           this.field_a = param0;
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ik.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ik.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -478,7 +478,7 @@ final class SectorCacheStore {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 

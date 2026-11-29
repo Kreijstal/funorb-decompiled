@@ -13,7 +13,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
     static boolean field_Q;
     static int field_M;
     int field_T;
-    static vh field_P;
+    static TextValidationStatus field_P;
 
     public static void resetStaticState(boolean param0) {
         field_L = null;
@@ -78,7 +78,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw ie.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -91,7 +91,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           }
           TooltipAndWidgetTheme.setPendingDialogAction(12, 11649);
         } catch (RuntimeException runtimeException) {
-          throw ie.wrapClientException((Throwable) ((Object) runtimeException), "nd.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "nd.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -102,6 +102,6 @@ final class RadialSelectorWidget extends InteractiveWidget {
     static {
         field_R = new int[]{0, 0, 0, 0, 100, 1000, 5000, 0};
         field_M = 128;
-        field_P = new vh();
+        field_P = new TextValidationStatus();
     }
 }
