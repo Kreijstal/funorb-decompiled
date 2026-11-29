@@ -332,7 +332,7 @@ final class rd extends id {
 
     private rd(GameSession param0, double param1, double param2, double param3, double param4, double param5, int param6, int param7, boolean param8, int param9, boolean param10, double param11, int param12, boolean param13, double param14, boolean param15, boolean param16, int param17, boolean param18, rd param19, int param20, u param21, boolean param22, boolean[] param23) {
         super(param0, param1, param2, param3, Math.random() * 0.4 - 0.2, -0.2 + Math.random() * 0.4, -0.2 + 0.4 * Math.random(), param4, param5, false, param9, param11, 0.005);
-        gk discarded$0 = null;
+        SpatialSoundSource discarded$0 = null;
         boolean stackIn_4_1 = false;
         boolean stackIn_9_1 = false;
         boolean stackIn_12_1 = false;
@@ -415,7 +415,7 @@ final class rd extends id {
           this.field_Kb = param23;
           stackIn_32_1 = (param22);
           this.field_Rb = stackIn_32_1;
-          discarded$0 = new gk((TunnelEntity) (this), ArchiveProvider.field_c[param7]);
+          discarded$0 = new SpatialSoundSource((TunnelEntity) (this), ArchiveProvider.field_c[param7]);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -714,7 +714,7 @@ final class rd extends id {
             var28 = (DynamicLight) null;
             this.drawInTunnel((PrimaryNodeDeque) null, 0.8438752622488864, -63, (TunnelCamera) null, (DynamicLight) null);
           }
-          this.field_fb.a(param3, param1, (byte) 125);
+          this.field_fb.drawProjectedShieldEffects(param3, param1, (byte) 125);
           if (this.field_V >= 10) {
             var7_double = this.field_E - this.field_A.field_B.field_E;
             var9 = -this.field_A.field_B.field_t + this.field_t;

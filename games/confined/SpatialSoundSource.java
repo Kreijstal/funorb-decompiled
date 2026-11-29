@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class gk extends IntrusiveNode {
+class SpatialSoundSource extends IntrusiveNode {
     static PcmSample field_q;
     PcmSample field_s;
     int field_m;
@@ -16,7 +16,7 @@ class gk extends IntrusiveNode {
     RawPcmStream field_n;
     static int field_r;
 
-    final void d(int param0) {
+    final void queueSpatialSound(int param0) {
         if (!this.field_x) {
           cb.field_a.addChildStream(this.field_n);
         }
@@ -27,7 +27,7 @@ class gk extends IntrusiveNode {
         this.field_x = false;
     }
 
-    void e(int param0) {
+    void updateSpatialAudio(int param0) {
         int stackIn_3_0 = 0;
         double stackIn_10_0 = 0.0;
         double stackIn_11_1 = 0.0;
@@ -92,7 +92,7 @@ class gk extends IntrusiveNode {
         if (param0 != 6466) {
           return;
         }
-        this.field_n.setScaledVolumeAndPan(eg.field_i * (fa.field_S * var13) + 16384 >> 15, var21);
+        this.field_n.setScaledVolumeAndPan(AnimatedStoryPanel.field_i * (fa.field_S * var13) + 16384 >> 15, var21);
         if (var9 >= 0.01) {
           var9 = 1.0 / Math.sqrt(var9);
           var5 = var5 * var9;
@@ -137,7 +137,7 @@ class gk extends IntrusiveNode {
         return;
     }
 
-    gk(TunnelEntity param0, PcmSample param1) {
+    SpatialSoundSource(TunnelEntity param0, PcmSample param1) {
         this(param0, param1, -1, false);
     }
 
@@ -149,12 +149,12 @@ class gk extends IntrusiveNode {
           field_y = null;
           return;
         }
-        gk.clearStaticReferences(118);
+        SpatialSoundSource.clearStaticReferences(118);
         field_v = null;
         field_y = null;
     }
 
-    final void f(int param0) {
+    final void removeSpatialSound(int param0) {
         if (param0 != 128) {
           return;
         }
@@ -166,7 +166,7 @@ class gk extends IntrusiveNode {
         this.unlink(true);
     }
 
-    final void g(int param0) {
+    final void updateTunnelAmbientAudio(int param0) {
         PlayerShip var3 = null;
         double var4 = 0.0;
         double var6 = 0.0;
@@ -210,7 +210,7 @@ class gk extends IntrusiveNode {
         stackIn_8_0 = (var16 * var4 + var6 * var18 + var8 * var20) * 128.0;
         stackIn_9_1 = (!(var12 >= var10)) ? var10 : var12;
         var22 = (int)(-(stackIn_8_0 / stackIn_9_1) + 128.5);
-        this.field_n.setScaledVolumeAndPan(16384 + fa.field_S * (var14 * eg.field_i) >> 15, var22);
+        this.field_n.setScaledVolumeAndPan(16384 + fa.field_S * (var14 * AnimatedStoryPanel.field_i) >> 15, var22);
         if (var10 >= 0.1) {
           var10 = 1.0 / var10;
           var8 = var8 * var10;
@@ -234,7 +234,7 @@ class gk extends IntrusiveNode {
     }
 
     final static void showLoginDialog(boolean param0, String param1, byte param2, boolean param3) {
-        im.a((byte) -110);
+        AccountAndLogoSupport.resetAccountDialogState((byte) -110);
         TunnelCamera.field_Z.closeAllDialogs((byte) 105);
         om.field_p = new LoginPanel(kj.field_c, (String) null, IntrusiveNode.field_f, param0, param3);
         dn.field_b = new StandardContentDialog(TunnelCamera.field_Z, om.field_p);
@@ -248,7 +248,7 @@ class gk extends IntrusiveNode {
         }
     }
 
-    void b(int param0) {
+    void tickSpatialSound(int param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int fieldTemp$3 = 0;
@@ -259,14 +259,14 @@ class gk extends IntrusiveNode {
               return;
             }
             if (!this.field_t.field_z) {
-              this.e(param0 ^ -30893);
+              this.updateSpatialAudio(param0 ^ -30893);
               return;
             }
             if (this.field_t.field_s != 0) {
               fieldTemp$0 = this.field_m - this.field_t.field_s;
               this.field_m = this.field_m - this.field_t.field_s;
               if (0 < fieldTemp$0) {
-                this.e(param0 ^ -30893);
+                this.updateSpatialAudio(param0 ^ -30893);
                 return;
               }
             }
@@ -276,14 +276,14 @@ class gk extends IntrusiveNode {
               return;
             }
             if (!this.field_t.field_z) {
-              this.e(param0 ^ -30893);
+              this.updateSpatialAudio(param0 ^ -30893);
               return;
             }
             if (this.field_t.field_s != 0) {
               fieldTemp$1 = this.field_m - this.field_t.field_s;
               this.field_m = this.field_m - this.field_t.field_s;
               if (0 < fieldTemp$1) {
-                this.e(param0 ^ -30893);
+                this.updateSpatialAudio(param0 ^ -30893);
                 return;
               }
             }
@@ -298,14 +298,14 @@ class gk extends IntrusiveNode {
               return;
             }
             if (!this.field_t.field_z) {
-              this.e(param0 ^ -30893);
+              this.updateSpatialAudio(param0 ^ -30893);
               return;
             }
             if (this.field_t.field_s != 0) {
               fieldTemp$3 = this.field_m - this.field_t.field_s;
               this.field_m = this.field_m - this.field_t.field_s;
               if (0 < fieldTemp$3) {
-                this.e(param0 ^ -30893);
+                this.updateSpatialAudio(param0 ^ -30893);
                 return;
               }
             }
@@ -315,31 +315,31 @@ class gk extends IntrusiveNode {
               return;
             }
             if (!this.field_t.field_z) {
-              this.e(param0 ^ -30893);
+              this.updateSpatialAudio(param0 ^ -30893);
               return;
             }
             if (this.field_t.field_s != 0) {
               fieldTemp$2 = this.field_m - this.field_t.field_s;
               this.field_m = this.field_m - this.field_t.field_s;
               if (0 < fieldTemp$2) {
-                this.e(param0 ^ -30893);
+                this.updateSpatialAudio(param0 ^ -30893);
                 return;
               }
             }
           }
         }
-        this.f(128);
+        this.removeSpatialSound(128);
     }
 
-    gk(TunnelEntity param0, PcmSample param1, int param2, boolean param3) {
+    SpatialSoundSource(TunnelEntity param0, PcmSample param1, int param2, boolean param3) {
         this(param0.field_A, param0, param1, param2, param3);
     }
 
-    gk(TunnelEntity param0, PcmSample param1, int param2) {
+    SpatialSoundSource(TunnelEntity param0, PcmSample param1, int param2) {
         this(param0, param1, param2, false);
     }
 
-    final void a(byte param0) {
+    final void muteSpatialSound(byte param0) {
         int var2_int = 0;
         Object var2 = null;
         Throwable var3 = null;
@@ -357,7 +357,7 @@ class gk extends IntrusiveNode {
         var2_int = -9 % ((-15 - param0) / 48);
     }
 
-    gk(GameSession param0, TunnelEntity param1, PcmSample param2, int param3, boolean param4) {
+    SpatialSoundSource(GameSession param0, TunnelEntity param1, PcmSample param2, int param3, boolean param4) {
         this.field_m = 96;
         this.field_w = 1.0;
         this.field_x = true;
@@ -379,7 +379,7 @@ class gk extends IntrusiveNode {
 
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void showLoginDialogWithIntGuard(boolean param0, String param1, int param2, boolean param3) {
-        im.a((byte) -110);
+        AccountAndLogoSupport.resetAccountDialogState((byte) -110);
         TunnelCamera.field_Z.closeAllDialogs((byte) 105);
         om.field_p = new LoginPanel(kj.field_c, (String) null, IntrusiveNode.field_f, param0, param3);
         dn.field_b = new StandardContentDialog(TunnelCamera.field_Z, om.field_p);

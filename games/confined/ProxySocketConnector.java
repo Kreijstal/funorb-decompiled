@@ -436,7 +436,7 @@ final class ProxySocketConnector extends SocketConnector {
             var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, pn.field_a));
           }
         } else {
-          var12.addOption((byte) -63, new GameMenuOption(1, qj.field_d, pn.field_a));
+          var12.addOption((byte) -63, new GameMenuOption(1, AccountNameAndFrameSupport.field_d, pn.field_a));
           if (!param0) {
             var12.addOption((byte) -116, new GameMenuOption(2, AlternateNameLoginCredentials.field_k, pn.field_a));
             var12.addOption((byte) -53, new GameMenuOption(3, ea.field_e, pn.field_a));
@@ -667,7 +667,7 @@ final class ProxySocketConnector extends SocketConnector {
           MouseWheelInput.a(26613, param1);
           MovingTunnelEntity.a(param1, (byte) 70);
           pb.b(126);
-          im.b((byte) -85);
+          AccountAndLogoSupport.buildStartupLogoGlowSprite((byte) -85);
           GuestPlayConfirmationForm.field_H = 0 - mg.field_g;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "og.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');

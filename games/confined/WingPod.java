@@ -5,7 +5,7 @@ final class WingPod extends MovingTunnelEntity {
     static dd field_R;
     static int[] field_V;
     tf field_Z;
-    ek field_ab;
+    EntityShieldEffects field_ab;
     static int field_W;
     private int field_bb;
     static MeshData field_Y;
@@ -50,7 +50,7 @@ final class WingPod extends MovingTunnelEntity {
           return;
         }
         try {
-          this.field_ab.a(param3, param1, (byte) 125);
+          this.field_ab.drawProjectedShieldEffects(param3, param1, (byte) 125);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "h.QA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -66,7 +66,7 @@ final class WingPod extends MovingTunnelEntity {
     final void collectEntityLights(PrimaryNodeDeque param0, byte param1) {
         try {
           int var3_int = 61 / ((-2 - param1) / 62);
-          this.field_ab.a(-117, param0);
+          this.field_ab.addShieldLight(-117, param0);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "h.OA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -151,7 +151,7 @@ final class WingPod extends MovingTunnelEntity {
           this.field_bb = param2;
           this.field_K = param1.field_K;
           this.field_Z.b(118);
-          this.field_ab = new ek((MovingTunnelEntity) (this), true, false, param1.field_Bb.field_b - 4);
+          this.field_ab = new EntityShieldEffects((MovingTunnelEntity) (this), true, false, param1.field_Bb.field_b - 4);
           if (param1.field_Bb.field_b <= 8) {
             this.field_ab.field_d = 0;
           }
@@ -159,7 +159,7 @@ final class WingPod extends MovingTunnelEntity {
           if (param1.field_Gb > 0) {
             this.field_U = 256;
           }
-          new gk((TunnelEntity) (this), d.field_b).field_w = this.field_C * 2.0;
+          new SpatialSoundSource((TunnelEntity) (this), d.field_b).field_w = this.field_C * 2.0;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "h.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -206,7 +206,7 @@ final class WingPod extends MovingTunnelEntity {
         if (param0 != 14170) {
           return -0.6423134079966774;
         }
-        return this.field_ab.a(param0 ^ 14170, false, param1, param2);
+        return this.field_ab.applyDamageThroughShield(param0 ^ 14170, false, param1, param2);
     }
 
     final static void m(int param0) {
@@ -389,7 +389,7 @@ final class WingPod extends MovingTunnelEntity {
         }
         super.updateForTunnelSegment(param0, param1);
         this.field_Z.c(16777215);
-        this.field_ab.a(this.field_Z, 3);
+        this.field_ab.tickShieldEffects(this.field_Z, 3);
         if (this.field_A.field_B.field_Gb <= 0) {
           if (this.field_U > 0) {
             this.field_U = this.field_U - 16;

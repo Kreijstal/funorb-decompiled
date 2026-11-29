@@ -40,7 +40,7 @@ final class MenuSelectionInput {
         this.field_f = 0;
         this.field_l = 0;
         if (this.field_a == 0 &&
-          98 == gk.field_r) {
+          98 == SpatialSoundSource.field_r) {
           if (this.field_i <= 0) {
             this.field_i = this.field_k;
           }
@@ -49,12 +49,12 @@ final class MenuSelectionInput {
           this.field_b = true;
         }
         if (this.field_a == 0) {
-          this.field_l = gk.field_r;
+          this.field_l = SpatialSoundSource.field_r;
         }
         if (param0 != ~this.field_a) {
           return;
         }
-        if (gk.field_r != 99) {
+        if (SpatialSoundSource.field_r != 99) {
           return;
         }
         this.field_i = this.field_i + 1;
@@ -266,7 +266,7 @@ final class MenuSelectionInput {
           this.field_l = 0;
           this.field_c = 0;
           if (this.field_a == 0) {
-            this.field_l = gk.field_r;
+            this.field_l = SpatialSoundSource.field_r;
             return;
           }
           return;
@@ -278,7 +278,7 @@ final class MenuSelectionInput {
         if (this.field_a != 0) {
           return;
         }
-        this.field_l = gk.field_r;
+        this.field_l = SpatialSoundSource.field_r;
     }
 
     final boolean isHomePressed(int param0) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sf extends IntrusiveNode {
+final class ProgressSubmissionRequest extends IntrusiveNode {
     int field_q;
     int field_v;
     static double field_t;
@@ -19,7 +19,7 @@ final class sf extends IntrusiveNode {
           e.field_c.readUnsignedByte(32);
           return;
         }
-        sf.a(94, (byte) -124);
+        ProgressSubmissionRequest.a(94, (byte) -124);
         e.field_c.readUnsignedByte(32);
     }
 
@@ -80,7 +80,7 @@ final class sf extends IntrusiveNode {
         field_p = null;
         field_o = null;
         if (param0 <= 83) {
-          sf.clearStaticReferences(-104);
+          ProgressSubmissionRequest.clearStaticReferences(-104);
           field_s = null;
           return;
         }
@@ -93,7 +93,7 @@ final class sf extends IntrusiveNode {
         int var2Lifetime1;
         if (param1 > -58) {
           field_p = (PcmSample) null;
-          gk.field_u = null;
+          SpatialSoundSource.field_u = null;
           ArchiveIndex.field_k = 0;
           ol.field_a = null;
           var2 = fa.field_P;
@@ -180,7 +180,7 @@ final class sf extends IntrusiveNode {
           }
           return 2;
         }
-        gk.field_u = null;
+        SpatialSoundSource.field_u = null;
         ArchiveIndex.field_k = 0;
         ol.field_a = null;
         var2Lifetime1 = fa.field_P;
@@ -236,7 +236,7 @@ final class sf extends IntrusiveNode {
         return -1;
     }
 
-    sf(int param0, int param1, int param2, int param3, int param4, int param5) {
+    ProgressSubmissionRequest(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_q = param5;
         this.field_n = param2;
         this.field_u = param1;

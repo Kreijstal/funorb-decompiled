@@ -20,7 +20,7 @@ final class ByteArrayPoolSupport {
         field_d = null;
     }
 
-    final static void a(boolean param0, boolean param1, boolean param2) {
+    final static void drawAccountDialogBackdrop(boolean param0, boolean param1, boolean param2) {
         java.awt.Component var4 = null;
         java.awt.Component var4Lifetime1;
         if (!param2) {

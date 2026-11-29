@@ -8,7 +8,7 @@ final class ShockwaveBlast extends ka {
     static String field_H;
     private double field_Q;
 
-    final static boolean a(boolean param0, byte param1) {
+    final static boolean pollAccountConnection(boolean param0, byte param1) {
         try {
           CipherPacketBuffer var4 = null;
           CipherPacketBuffer var5 = null;
@@ -52,7 +52,7 @@ final class ShockwaveBlast extends ka {
         }
     }
 
-    final static void a(String param0, boolean param1, Throwable param2) {
+    final static void reportClientError(String param0, boolean param1, Throwable param2) {
         try {
           PlatformTaskDispatcher stackIn_14_0;
           int stackIn_14_1;
@@ -115,7 +115,7 @@ final class ShockwaveBlast extends ka {
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_14_0).requestUrlStream(stackIn_14_1, new java.net.URL(stackIn_14_4, ((StringBuilder) (Object) stackIn_14_5).append(stackIn_15_6).append("&v1=").append(PlatformTaskDispatcher.field_b).append("&v2=").append(PlatformTaskDispatcher.field_s).append("&e=").append(var11).toString()));
             while (var4.status == 0) {
-              jd.sleepMillis(1, 1L);
+              GameEffectAndFrameSupport.sleepMillis(1, 1L);
             }
             if (var4.status == 1) {
               var5 = (DataInputStream) (var4.result);
@@ -181,7 +181,7 @@ final class ShockwaveBlast extends ka {
           }
           for (var3_int = 0; var3_int < 50; var3_int++) {
             if (null != param2.field_k.peekEvent()) {
-              jd.sleepMillis(1, 1L);
+              GameEffectAndFrameSupport.sleepMillis(1, 1L);
               continue;
             }
             break;
@@ -292,7 +292,7 @@ final class ShockwaveBlast extends ka {
         field_H = null;
         if (param0 != 1072) {
           Throwable var2 = (Throwable) null;
-          ShockwaveBlast.a((String) null, true, (Throwable) null);
+          ShockwaveBlast.reportClientError((String) null, true, (Throwable) null);
         }
     }
 

@@ -80,7 +80,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             return;
           }
           if (1 != var2) {
-            ShockwaveBlast.a("A1: " + ui.a(10), true, (Throwable) null);
+            ShockwaveBlast.reportClientError("A1: " + ui.a(10), true, (Throwable) null);
             ProjectedBeam.closeAccountConnection(116);
             return;
           }

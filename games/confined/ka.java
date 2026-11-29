@@ -11,7 +11,7 @@ class ka extends TunnelEntity {
     double field_K;
     static byte[] field_F;
     static String field_G;
-    gk field_M;
+    SpatialSoundSource field_M;
 
     void onMovingEntityContact(boolean param0, MovingTunnelEntity param1) {
         try {
@@ -370,7 +370,7 @@ class ka extends TunnelEntity {
           if (param5 == null) {
             return;
           }
-          this.field_M = new gk((TunnelEntity) (this), param5, 0);
+          this.field_M = new SpatialSoundSource((TunnelEntity) (this), param5, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

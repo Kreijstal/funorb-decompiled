@@ -280,11 +280,11 @@ final class QuickChatPhraseArchive {
         KeyboardInput.field_d = DisplayMode.a(4314);
         TunnelCamera.field_Z = new ModalDialogHost();
         if (param0 <= -29) {
-          GrowableIntArray.a(-106, true, true);
+          GrowableIntArray.showLoginDialog(-106, true, true);
           return;
         }
         QuickChatPhraseArchive.clearStaticReferences(54);
-        GrowableIntArray.a(-106, true, true);
+        GrowableIntArray.showLoginDialog(-106, true, true);
     }
 
     final static int alignLengthToEightBytes(byte param0, int param1) {

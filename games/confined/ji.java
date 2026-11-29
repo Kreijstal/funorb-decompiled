@@ -65,11 +65,11 @@ final class ji {
           } else {
             if (var2 == 1) {
               var4 = var10.readSignedSmart(1647);
-              var5_ref_om = (om) (jd.field_f.beginForward(-116));
+              var5_ref_om = (om) (GameEffectAndFrameSupport.field_f.beginForward(-116));
               while (var5_ref_om != null) {
                 if (~var3 != ~var5_ref_om.field_n ||
                   var4 != var5_ref_om.field_v) {
-                  var5_ref_om = (om) (jd.field_f.nextForward(2123));
+                  var5_ref_om = (om) (GameEffectAndFrameSupport.field_f.nextForward(2123));
                   continue;
                 }
                 break;
@@ -84,7 +84,7 @@ final class ji {
               }
             }
             if (decompiledFrameRemainder0) {
-              ShockwaveBlast.a("LR1: " + ui.a(10), true, (Throwable) null);
+              ShockwaveBlast.reportClientError("LR1: " + ui.a(10), true, (Throwable) null);
               ProjectedBeam.closeAccountConnection(121);
             }
           }

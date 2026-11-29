@@ -159,7 +159,7 @@ class UiWidget extends IntrusiveNode {
             ta.a(120, 142, ui.field_a, 124, DropTargetWidgetContainer.field_L);
             ta.a(108, 166, ui.field_a, 124, HighscoresRequest.field_x);
             ta.a(96, 190, ui.field_a, 124, PlayerEnergyBolt.field_db);
-            ta.a(99, 130, ui.field_a, 148, ek.field_k);
+            ta.a(99, 130, ui.field_a, 148, EntityShieldEffects.field_k);
             ta.a(100, 154, ui.field_a, 148, kc.field_r);
             ta.a(116, 178, ui.field_a, 148, r.field_b);
             ta.a(114, 202, ui.field_a, 148, AwtRasterBuffer.field_g);
@@ -205,7 +205,7 @@ class UiWidget extends IntrusiveNode {
             ta.a(120, 270, ui.field_a, 174, DropTargetWidgetContainer.field_L);
             ta.a(120, 294, ui.field_a, 174, HighscoresRequest.field_x);
             ta.a(102, 318, ui.field_a, 174, PlayerEnergyBolt.field_db);
-            ta.a(106, 258, ui.field_a, 198, ek.field_k);
+            ta.a(106, 258, ui.field_a, 198, EntityShieldEffects.field_k);
             ta.a(98, 282, ui.field_a, 198, kc.field_r);
             ta.a(117, 306, ui.field_a, 198, r.field_b);
             ta.a(100, 330, ui.field_a, 198, AwtRasterBuffer.field_g);
@@ -215,11 +215,11 @@ class UiWidget extends IntrusiveNode {
             pn.field_a.drawString(ol.field_b, 316, 160, 9805732, -1);
             pn.field_a.drawString(FullscreenNoticeType.field_d, 348, 192, 9805732, -1);
             pn.field_a.drawString(MatchingFieldValidator.field_h, 360, 216, 9805732, -1);
-            pn.field_a.drawParagraph(eg.field_m, 92, 60, 472, 100, 4243584, -1, 0, 0, 20);
+            pn.field_a.drawParagraph(AnimatedStoryPanel.field_m, 92, 60, 472, 100, 4243584, -1, 0, 0, 20);
             CachedArchiveSource.a(2652240, 70, (byte) 34, 76, 84, 70);
             CachedArchiveSource.a(2652240, 70, (byte) 81, 76, 76, 234);
             CachedArchiveSource.a(2652240, 234, (byte) 31, 84, 76, 234);
-            pn.field_a.drawString(qj.field_a, 121, 126, 4243584, -1);
+            pn.field_a.drawString(AccountNameAndFrameSupport.field_a, 121, 126, 4243584, -1);
             CachedArchiveSource.a(2652240, 120, (byte) 31, 105, 113, 120);
             CachedArchiveSource.a(2652240, 120, (byte) 97, 105, 105, 158);
             CachedArchiveSource.a(2652240, 144, (byte) 99, 170, 105, 144);
@@ -298,7 +298,7 @@ class UiWidget extends IntrusiveNode {
             kc.a(false, 129, 11, 76);
             kc.a(false, 194, 6, 96);
             kc.a(false, 259, 13, 76);
-            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{ek.field_k}, rf.field_b, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{EntityShieldEffects.field_k}, rf.field_b, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{DropTargetWidgetContainer.field_L}, MovingTunnelEntity.field_J, 1177), 132, 123, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(WeightedCacheEntry.field_u, 152, 188, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{PlayerEnergyBolt.field_db}, kn.field_a, 1177), 132, 253, 412, 60, 4243584, -1, 3, 1, 20);
@@ -403,9 +403,9 @@ class UiWidget extends IntrusiveNode {
           }
           break;
         }
-        var5 = al.a((byte) -99);
+        var5 = RememberedLoginMethod.getVisibleTooltipText((byte) -99);
         if (var5 != null) {
-          KeyboardInput.field_d.a(var5, (byte) 50, nm.field_I, he.field_f);
+          KeyboardInput.field_d.a(var5, (byte) 50, BeamSoundSource.field_I, he.field_f);
         }
         if (param0 != -47) {
           this.field_F = -77;

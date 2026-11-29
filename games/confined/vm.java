@@ -183,7 +183,7 @@ final class vm extends HomingProjectile {
           this.field_L = var24 + var18 / var37;
           this.field_K = var14 / var37 + var20;
           kj.a(ih.field_e, 96, param1);
-          new gk((TunnelEntity) (this), ProjectileRay.field_fb).field_w = 0.1;
+          new SpatialSoundSource((TunnelEntity) (this), ProjectileRay.field_fb).field_w = 0.1;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "vm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
@@ -205,7 +205,7 @@ final class vm extends HomingProjectile {
         var8 = e.field_c;
         var3 = var8.readUnsignedByte(32);
         stackIn_3_0 = ((128 & var3) != 0);
-        im.field_c = stackIn_3_0;
+        AccountAndLogoSupport.field_c = stackIn_3_0;
         MatchStatisticsRequest.field_m = var3 & 127;
         AccountRequestState.field_h = var8.readUnsignedByte(32);
         ArchiveRequest.field_x = var8.readLong((byte) -68);
@@ -243,7 +243,7 @@ final class vm extends HomingProjectile {
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6 = (Exception) (Object) decompiledCaughtException;
-            ShockwaveBlast.a("CC1", true, (Throwable) ((Object) var6));
+            ShockwaveBlast.reportClientError("CC1", true, (Throwable) ((Object) var6));
             NanoFrameTimer.field_j = null;
             lk.field_b = null;
           }

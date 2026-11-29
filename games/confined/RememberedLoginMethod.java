@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class al {
+final class RememberedLoginMethod {
     static java.util.zip.CRC32 field_e;
     private String field_f;
     static String field_a;
@@ -22,7 +22,7 @@ final class al {
         }
     }
 
-    final boolean a(String param0, int param1) {
+    final boolean matchesLoginMethodToken(String param0, int param1) {
         RuntimeException var3 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -53,7 +53,7 @@ final class al {
         throw new IllegalStateException();
     }
 
-    final static String a(byte param0) {
+    final static String getVisibleTooltipText(byte param0) {
         int var1 = -81 % ((21 - param0) / 63);
         if (DampedProjectile.field_R) {
           return null;
@@ -67,7 +67,7 @@ final class al {
         return null;
     }
 
-    al(String param0) {
+    RememberedLoginMethod(String param0) {
         try {
           this.field_f = param0;
         } catch (RuntimeException runtimeException) {

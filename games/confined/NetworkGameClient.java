@@ -47,7 +47,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (!rj.b(28404)) {
           return -1;
         }
-        if (eg.field_l) {
+        if (AnimatedStoryPanel.field_l) {
           return -1;
         }
         if (param0 != -215) {
@@ -64,7 +64,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           CursorNodeHashTable.b(-4749);
           HuffmanDecoder.handleGameLoginResult(var2, (byte) -1, PasswordValidator.field_k);
-          eg.field_l = true;
+          AnimatedStoryPanel.field_l = true;
           ClientException.field_e = ri.correctedCurrentTimeMillis(-3) + 15000L;
           return var2;
         }
@@ -156,7 +156,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             CursorNodeHashTable.b(-4749);
             HuffmanDecoder.handleGameLoginResult(2, (byte) -1, EmailLoginCredentials.field_g);
             TextLineMetrics.clearStaticReferences((byte) -4);
-            eg.field_l = true;
+            AnimatedStoryPanel.field_l = true;
             ClientException.field_e = ri.correctedCurrentTimeMillis(-3) + 15000L;
           }
         }
@@ -216,7 +216,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   }
                 }
               }
-              eg.field_l = true;
+              AnimatedStoryPanel.field_l = true;
             }
           }
         }
@@ -224,7 +224,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           0 != ch.field_c ||
           rj.b(28404)) &&
           ClientException.field_e <= ri.correctedCurrentTimeMillis(param0 - 113)) {
-          eg.field_l = false;
+          AnimatedStoryPanel.field_l = false;
           if (ch.field_c != -1 &&
             0 != ch.field_c) {
             ch.field_c = -1;
@@ -273,14 +273,14 @@ abstract class NetworkGameClient extends GameAppletShell {
           QuickChatPhraseDefinition.clearStaticReferences(param0 - 228);
           ByteStorage.field_g = false;
           ui.field_b = ClientException.field_d;
-          fi.a(tf.field_k, 0, d.field_d, wc.field_Wb, field_r);
+          fi.initializeAccountInterface(tf.field_k, 0, d.field_d, wc.field_Wb, field_r);
           if (ArchiveLoadingProgress.field_d ||
             null != je.field_v) {
             stackIn_100_0 = !(ArchiveLoadingProgress.field_d);
             stackIn_102_1 = je.field_v;
             stackIn_102_2 = -120;
             stackIn_103_3 = !(ArchiveLoadingProgress.field_d);
-            gk.showLoginDialogWithIntGuard(stackIn_100_0, stackIn_102_1, stackIn_102_2, stackIn_103_3);
+            SpatialSoundSource.showLoginDialogWithIntGuard(stackIn_100_0, stackIn_102_1, stackIn_102_2, stackIn_103_3);
           }
           if (AccountRequestState.field_g) {
             GameMenuOption.continueAsGuest(param0 ^ 1849965388);
@@ -393,10 +393,10 @@ abstract class NetworkGameClient extends GameAppletShell {
                       this.handleOpenBrowserPagePacket(false);
                       break regionExit1;
                     case 18:
-                      sf.c(-52);
+                      ProgressSubmissionRequest.c(-52);
                       break regionExit1;
                     default:
-                      ShockwaveBlast.a("MGS1: " + ui.a(10), true, (Throwable) null);
+                      ShockwaveBlast.reportClientError("MGS1: " + ui.a(10), true, (Throwable) null);
                       ProjectedBeam.closeAccountConnection(124);
                       break regionExit1;
                   }
@@ -422,7 +422,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           return;
         }
-        ShockwaveBlast.a("MGS2: " + ui.a(10), true, (Throwable) null);
+        ShockwaveBlast.reportClientError("MGS2: " + ui.a(10), true, (Throwable) null);
         ProjectedBeam.closeAccountConnection(118);
     }
 
@@ -500,7 +500,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6_ref = (Exception) (Object) decompiledCaughtException;
             var10 = (String) null;
-            ShockwaveBlast.a((String) null, true, (Throwable) ((Object) var6_ref));
+            ShockwaveBlast.reportClientError((String) null, true, (Throwable) ((Object) var6_ref));
             this.showErrorPage("crash", false);
           }
           return;
@@ -759,11 +759,11 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
             var11 = PlayerShip.consumeLoginResponseFlag((byte) 118);
             if (var11 != null) {
-              qj.a(-72, var11.booleanValue());
+              AccountNameAndFrameSupport.a(-72, var11.booleanValue());
             }
           }
           if (2 == var4) {
-            var5_intLifetime1 = rd.a(mc.a(16), this.field_t, 28406, qj.a(1), EmailValidationError.b(8), ViewportSizingController.getActiveLoginName(22), hk.a(-1));
+            var5_intLifetime1 = rd.a(mc.a(16), this.field_t, 28406, AccountNameAndFrameSupport.getAccountNameText(1), EmailValidationError.b(8), ViewportSizingController.getActiveLoginName(22), hk.a(-1));
             if (var5_intLifetime1 != -1) {
               ud.a(false, var5_intLifetime1, PasswordValidator.field_k, TextLayout.field_g);
               PasswordValidator.field_k = null;
@@ -790,7 +790,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 }
               }
             } else {
-              eg.field_l = false;
+              AnimatedStoryPanel.field_l = false;
             }
           }
           if (var4 == 4) {
@@ -848,7 +848,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var5 = (Exception) (Object) decompiledCaughtException;
-              ShockwaveBlast.a("S1", true, (Throwable) ((Object) var5));
+              ShockwaveBlast.reportClientError("S1", true, (Throwable) ((Object) var5));
               var10 = (String) null;
               ArchiveProvider.a(13, (String) null);
               cg.field_e = null;

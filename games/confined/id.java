@@ -5,7 +5,7 @@ abstract class id extends MovingTunnelEntity {
     static int field_rb;
     da field_Eb;
     da field_tb;
-    ek field_fb;
+    EntityShieldEffects field_fb;
     tf field_nb;
     DynamicLight field_ib;
     double field_qb;
@@ -33,7 +33,7 @@ abstract class id extends MovingTunnelEntity {
     boolean field_yb;
     double field_xb;
     double field_R;
-    private gk field_pb;
+    private SpatialSoundSource field_pb;
     int field_zb;
     boolean field_gb;
     int field_sb;
@@ -264,7 +264,7 @@ abstract class id extends MovingTunnelEntity {
 
     void collectEntityLights(PrimaryNodeDeque param0, byte param1) {
         try {
-          this.field_fb.a(-104, param0);
+          this.field_fb.addShieldLight(-104, param0);
           int var3_int = 70 / ((-2 - param1) / 62);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "id.OA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -385,7 +385,7 @@ abstract class id extends MovingTunnelEntity {
     }
 
     final void c(byte param0, int param1) {
-        this.field_fb.a(this.field_nb, 3);
+        this.field_fb.tickShieldEffects(this.field_nb, 3);
         this.field_Eb.a(-51, this.field_tb);
         this.field_K = this.field_K * 0.998;
         this.field_L = this.field_L * 0.998;
@@ -403,7 +403,7 @@ abstract class id extends MovingTunnelEntity {
 
     final void l(int param0) {
         this.field_mb = new LightningArc((TunnelEntity) (this), IntArrayReadRequest.field_r);
-        this.field_pb = new gk((TunnelEntity) (this), nm.field_F);
+        this.field_pb = new SpatialSoundSource((TunnelEntity) (this), BeamSoundSource.field_F);
         if (param0 != 22475) {
           this.field_vb = true;
         }
@@ -501,7 +501,7 @@ abstract class id extends MovingTunnelEntity {
           this.field_G = param5;
           this.field_L = param6;
           this.field_nb.b(118);
-          this.field_fb = new ek((MovingTunnelEntity) (this), false, param9, param10);
+          this.field_fb = new EntityShieldEffects((MovingTunnelEntity) (this), false, param9, param10);
           this.field_xb = param11;
           this.field_T = param12;
         } catch (RuntimeException runtimeException) {
@@ -513,7 +513,7 @@ abstract class id extends MovingTunnelEntity {
         if (param0 != 14170) {
           this.field_Q = 0.0065937605579924185;
         }
-        return this.field_fb.a(0, false, param1, param2);
+        return this.field_fb.applyDamageThroughShield(0, false, param1, param2);
     }
 
     id(GameSession param0, double param1, double param2, double param3, int param4, double param5, double param6) {
@@ -567,7 +567,7 @@ abstract class id extends MovingTunnelEntity {
           null != this.field_A.field_K) {
           this.d(10797);
         }
-        this.field_fb.a(this.field_nb, param0 - 11875);
+        this.field_fb.tickShieldEffects(this.field_nb, param0 - 11875);
         if (this.field_yb) {
           var3 = -this.field_E + this.field_A.field_B.field_Lb.field_i;
           var5 = this.field_A.field_B.field_Lb.field_f - this.field_t;

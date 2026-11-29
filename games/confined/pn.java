@@ -336,9 +336,9 @@ final class pn {
             var4 = var3;
             var4 = var3;
           }
-          if (gk.field_v != null &&
-            !gk.field_v.equals(param2.getParameter("session"))) {
-            var4 = gk.field_v;
+          if (SpatialSoundSource.field_v != null &&
+            !SpatialSoundSource.field_v.equals(param2.getParameter("session"))) {
+            var4 = SpatialSoundSource.field_v;
           }
           if (param1 == -33) {
             stackIn_11_0 = ClientException.rewriteAppletUrlContext(-1, (String) (var4), param0, (String) (var3), -1);

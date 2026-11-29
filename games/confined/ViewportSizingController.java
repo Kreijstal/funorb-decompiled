@@ -43,7 +43,7 @@ final class ViewportSizingController {
     final static void resendPendingServiceRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        sf var4 = null;
+        ProgressSubmissionRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = Confined.field_J ? 1 : 0;
@@ -51,10 +51,10 @@ final class ViewportSizingController {
           if (param1 >= -39) {
             ViewportSizingController.resendPendingServiceRequests(41, 111);
           }
-          var4 = (sf) (DiskArchiveRequest.field_y.beginForward(-128));
+          var4 = (ProgressSubmissionRequest) (DiskArchiveRequest.field_y.beginForward(-128));
           while (var4 != null) {
             nh.a(var4, 0, param0);
-            var4 = (sf) (DiskArchiveRequest.field_y.nextForward(2123));
+            var4 = (ProgressSubmissionRequest) (DiskArchiveRequest.field_y.nextForward(2123));
           }
           var2 = DebouncedFieldValidator.field_d.beginForward(107);
           while (var2 != null) {
@@ -110,7 +110,7 @@ final class ViewportSizingController {
           FullscreenStatusDialog.field_kb = (-ChargeCannonProjectile.field_ab + this.field_h) / 2;
         }
         if (ChargeCannonProjectile.field_ab == this.field_t &&
-          im.field_b == this.field_r) {
+          AccountAndLogoSupport.field_b == this.field_r) {
           return;
         }
         this.field_e.resizeViewport(this.field_t, this.field_r, 1099);
@@ -162,7 +162,7 @@ final class ViewportSizingController {
 
     final GameCanvas enterFullscreen(int param0) {
         this.field_o = ChargeCannonProjectile.field_ab;
-        this.field_p = im.field_b;
+        this.field_p = AccountAndLogoSupport.field_b;
         this.field_e.resizeViewport(this.field_a, this.field_k, param0 ^ 21837);
         OverlayStateSupport.field_a = false;
         if (param0 != 20742) {
@@ -223,7 +223,7 @@ final class ViewportSizingController {
           if (var2 != ChargeCannonProjectile.field_ab) {
             this.field_e.resizeViewport(var2, var3, 1099);
           } else {
-            if (im.field_b != var3) {
+            if (AccountAndLogoSupport.field_b != var3) {
               this.field_e.resizeViewport(var2, var3, 1099);
             }
           }

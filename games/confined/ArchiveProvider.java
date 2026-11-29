@@ -3,7 +3,7 @@
  */
 abstract class ArchiveProvider {
     static int field_b;
-    static al field_f;
+    static RememberedLoginMethod field_f;
     static PcmSample[] field_c;
     static String[] field_e;
     static MeshData field_a;
@@ -27,7 +27,7 @@ abstract class ArchiveProvider {
     abstract byte[] takeGroupData(int param0, int param1);
 
     final static void a(byte param0, boolean param1) {
-        ByteArrayPoolSupport.a(param1, true, true);
+        ByteArrayPoolSupport.drawAccountDialogBackdrop(param1, true, true);
         if (param0 >= -89) {
           field_e = (String[]) null;
         }
@@ -46,7 +46,7 @@ abstract class ArchiveProvider {
 
     static {
         field_b = 0;
-        field_f = new al("");
+        field_f = new RememberedLoginMethod("");
         field_c = new PcmSample[13];
         field_d = "Level";
         field_g = 0;

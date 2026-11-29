@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qj {
+final class AccountNameAndFrameSupport {
     static PcmSample field_b;
     static int[] field_c;
     static String field_d;
@@ -20,13 +20,13 @@ final class qj {
           field_b = null;
           return;
         }
-        qj.a(106, false);
+        AccountNameAndFrameSupport.a(106, false);
         field_d = null;
         field_a = null;
         field_b = null;
     }
 
-    final static void a(RgbSprite[] param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void drawTintedHorizontalThreeSlice(RgbSprite[] param0, int param1, int param2, int param3, int param4, int param5) {
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -51,7 +51,7 @@ final class qj {
             SoftwareRasterizer.saveClip(AgeValidator.field_l);
             if (param3 <= 43) {
               var12 = (RgbSprite[]) null;
-              qj.a((RgbSprite[]) null, 54, 102, 49, -15, -58);
+              AccountNameAndFrameSupport.drawTintedHorizontalThreeSlice((RgbSprite[]) null, 54, 102, 49, -15, -58);
             }
             SoftwareRasterizer.intersectClip(param4 + var6_int, param1, -var7 + param2 + param4, param1 + param0[1].field_x);
             var9 = var6_int + param4;
@@ -77,7 +77,7 @@ final class qj {
         }
     }
 
-    final static String a(int param0) {
+    final static String getAccountNameText(int param0) {
         if (ModalDialog.field_Q == ValidatedTextField.field_fb) {
           return rd.field_Jb;
         }
@@ -85,7 +85,7 @@ final class qj {
           return fb.field_a.a(108);
         }
         if (param0 != 1) {
-          qj.b(-6);
+          AccountNameAndFrameSupport.b(-6);
           if (RichTextWidget.field_S == ValidatedTextField.field_fb) {
             return fb.field_a.a(81);
           }

@@ -12,7 +12,7 @@ final class md {
           field_a = 92;
         }
         StandardContentDialog.field_tb = 0;
-        rm.field_f = new eg(0);
+        rm.field_f = new AnimatedStoryPanel(0);
         DelayedServerPacket.field_u = PrimaryNodeDeque.field_c;
         KeyboardInput.field_f = -1;
     }
@@ -129,7 +129,7 @@ final class md {
                     var12++;
                   }
                   if (var21 != null &&
-                    im.a(var21, 61)) {
+                    AccountAndLogoSupport.matchesLocalDisplayName(var21, 61)) {
                     var8[1][var13] = ConfirmedEmailAvailabilityValidator.field_m;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
@@ -181,7 +181,7 @@ final class md {
             var6_ref_bj.unlink(true);
             return;
           }
-          ShockwaveBlast.a("HS1: " + ui.a(param0 ^ -10970), true, (Throwable) null);
+          ShockwaveBlast.reportClientError("HS1: " + ui.a(param0 ^ -10970), true, (Throwable) null);
           ProjectedBeam.closeAccountConnection(102);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -430,7 +430,7 @@ final class md {
         int var8 = 0;
         int[] var10 = null;
         int[] var11 = null;
-        sf var12 = null;
+        ProgressSubmissionRequest var12 = null;
         CipherPacketBuffer var13 = null;
         ProgressMarkerRequest var14 = null;
         int[] var15 = null;
@@ -446,7 +446,7 @@ final class md {
           var13 = e.field_c;
           var2 = var13.readUnsignedByte(32);
           if (var2 == 0) {
-            var11 = ek.c(16317);
+            var11 = EntityShieldEffects.newEmptyProgressValues(16317);
             var17 = var11;
             var15 = var17;
             var3 = var15;
@@ -469,7 +469,7 @@ final class md {
             return;
           }
           if (1 == var2) {
-            var12 = (sf) (DiskArchiveRequest.field_y.beginForward(-125));
+            var12 = (ProgressSubmissionRequest) (DiskArchiveRequest.field_y.beginForward(-125));
             if (var12 == null) {
               ProjectedBeam.closeAccountConnection(118);
               return;
@@ -477,7 +477,7 @@ final class md {
             var12.unlink(true);
           } else {
             if (var2 != 2) {
-              ShockwaveBlast.a("A1: " + ui.a(10), true, (Throwable) null);
+              ShockwaveBlast.reportClientError("A1: " + ui.a(10), true, (Throwable) null);
               ProjectedBeam.closeAccountConnection(122);
             } else {
               var14 = (ProgressMarkerRequest) (DebouncedFieldValidator.field_d.beginForward(121));
@@ -485,7 +485,7 @@ final class md {
                 ProjectedBeam.closeAccountConnection(126);
                 return;
               }
-              var14.field_p = ek.c(16317);
+              var14.field_p = EntityShieldEffects.newEmptyProgressValues(16317);
               var14.field_o = true;
               var14.field_s = var14.field_p[0];
               var14.unlink(true);

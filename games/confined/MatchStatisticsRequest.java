@@ -75,7 +75,7 @@ final class MatchStatisticsRequest extends IntrusiveNode {
               var19[0][4 * var10 + 1] = SingleChildWidgetContainer.field_I[var11];
               var19[0][4 * var10 + 2] = LoginCredentials.field_b[var11];
               var19[0][4 * var10 + 3] = oc.field_m[var11];
-              if (im.a(LoginCredentials.field_f[var11], -110) &&
+              if (AccountAndLogoSupport.matchesLocalDisplayName(LoginCredentials.field_f[var11], -110) &&
                 LoginCredentials.field_b[var11] + SingleChildWidgetContainer.field_I[var11] + oc.field_m[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -93,7 +93,7 @@ final class MatchStatisticsRequest extends IntrusiveNode {
               var19[1][var14 * 4 + 1] = SingleChildWidgetContainer.field_I[var11Lifetime1];
               var19[1][2 + 4 * var14] = LoginCredentials.field_b[var11Lifetime1];
               var19[1][4 * var14 + 3] = oc.field_m[var11Lifetime1];
-              if (im.a(LoginCredentials.field_f[var11Lifetime1], param0 ^ 44) &&
+              if (AccountAndLogoSupport.matchesLocalDisplayName(LoginCredentials.field_f[var11Lifetime1], param0 ^ 44) &&
                 LoginCredentials.field_b[var11Lifetime1] + SingleChildWidgetContainer.field_I[var11Lifetime1] + oc.field_m[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;

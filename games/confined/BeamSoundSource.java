@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nm extends gk {
+final class BeamSoundSource extends SpatialSoundSource {
     private double field_J;
     static int field_z;
     static int[] field_C;
@@ -13,7 +13,7 @@ final class nm extends gk {
     static int field_I;
     private boolean field_B;
 
-    final static RgbSprite[] a(ResourceArchive param0, String param1, int param2, String param3) {
+    final static RgbSprite[] loadNamedRgbSpriteFrames(ResourceArchive param0, String param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -60,7 +60,7 @@ final class nm extends gk {
         }
     }
 
-    nm(TunnelEntity param0, PcmSample param1, ProjectedBeam param2, int param3) {
+    BeamSoundSource(TunnelEntity param0, PcmSample param1, ProjectedBeam param2, int param3) {
         super(param0, param1);
         try {
           this.field_n.setSamplePosition(param1.field_o.length * param3 >> 8);
@@ -71,7 +71,7 @@ final class nm extends gk {
         }
     }
 
-    final static boolean e(byte param0) {
+    final static boolean pollKeyboardEvent(byte param0) {
         Object var1 = null;
         Object var1_ref = null;
         Throwable var2 = null;
@@ -82,7 +82,7 @@ final class nm extends gk {
           if (ic.field_b == lh.field_b) {
             return false;
           }
-          gk.field_r = AccountRegistrationPanel.field_P[ic.field_b];
+          SpatialSoundSource.field_r = AccountRegistrationPanel.field_P[ic.field_b];
           if (param0 != -96) {
             field_z = -30;
           }
@@ -96,32 +96,32 @@ final class nm extends gk {
     public static void h(int param0) {
         if (param0 != 3981) {
           String var2 = (String) null;
-          nm.a((ResourceArchive) null, (String) null, -1, (String) null);
+          BeamSoundSource.loadNamedRgbSpriteFrames((ResourceArchive) null, (String) null, -1, (String) null);
         }
         field_D = null;
         field_F = null;
         field_C = null;
     }
 
-    final void b(int param0) {
+    final void tickSpatialSound(int param0) {
         if (!this.field_t.field_z) {
-          this.e(param0 + 31537);
+          this.updateSpatialAudio(param0 + 31537);
           if (param0 != -25071) {
-            nm.e((byte) -32);
+            BeamSoundSource.pollKeyboardEvent((byte) -32);
           }
           return;
         }
         if (!this.field_H.isLinked((byte) 105)) {
-          this.f(128);
+          this.removeSpatialSound(128);
           return;
         }
-        this.e(param0 + 31537);
+        this.updateSpatialAudio(param0 + 31537);
         if (param0 != -25071) {
-          nm.e((byte) -32);
+          BeamSoundSource.pollKeyboardEvent((byte) -32);
         }
     }
 
-    final void e(int param0) {
+    final void updateSpatialAudio(int param0) {
         double stackIn_8_0 = 0.0;
         int stackIn_12_0 = 0;
         double stackIn_19_0 = 0.0;
@@ -209,7 +209,7 @@ final class nm extends gk {
           stackIn_20_2 = Math.sqrt(var17Lifetime1);
         }
         var29 = (int)(stackIn_19_0 - stackIn_19_1 / stackIn_20_2);
-        this.field_n.setScaledVolumeAndPan(16384 + eg.field_i * var21 * fa.field_S >> 15, var29);
+        this.field_n.setScaledVolumeAndPan(16384 + AnimatedStoryPanel.field_i * var21 * fa.field_S >> 15, var29);
         var11Lifetime1 = -(var9 * this.field_H.field_x) + var3;
         var15Lifetime1 = -(this.field_H.field_K * var9) + var7;
         var13Lifetime1 = -(var9 * this.field_H.field_P) + var5;
@@ -258,7 +258,7 @@ final class nm extends gk {
         return;
     }
 
-    final static boolean a(String param0, byte param1, String param2) {
+    final static boolean containsTextOrReverse(String param0, byte param1, String param2) {
         int var3_int = 0;
         String var4 = null;
         boolean stackIn_12_0 = false;

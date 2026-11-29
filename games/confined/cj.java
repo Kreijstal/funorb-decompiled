@@ -18,7 +18,7 @@ final class cj implements WidgetRenderer {
 
     final static void a(int param0, int param1, int param2, RawPcmStream param3, int param4) {
         synchronized (param3) {
-          param3.setScaledVolumeAndPan(eg.field_i * param0 * fa.field_S >> 11, param4);
+          param3.setScaledVolumeAndPan(AnimatedStoryPanel.field_i * param0 * fa.field_S >> 11, param4);
           param3.rampScaledVolumeAndPan(param2 * AudioOutput.field_k / param1, 0, 128);
         }
     }

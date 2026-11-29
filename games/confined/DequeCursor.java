@@ -173,7 +173,7 @@ final class DequeCursor {
           if (IndexedSpriteState.isAsciiLetterOrDigit((byte) -21, param1)) {
             return true;
           }
-          var6 = gk.field_y;
+          var6 = SpatialSoundSource.field_y;
           var2 = var6;
           for (var3 = 0; var3 < var6.length; var3++) {
             var4 = var6[var3];

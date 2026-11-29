@@ -46,18 +46,18 @@ final class ArchiveIndex {
             }
             var6 = null;
             var7 = null;
-            if (ek.field_p.field_t != null) {
-              ProgressMarkerRequest.field_q = new BufferedRandomAccessFile(ek.field_p.field_t, 5200, 0);
-              ek.field_p.field_t = null;
-              var6 = new SectorCacheStore(255, ProgressMarkerRequest.field_q, new BufferedRandomAccessFile(ek.field_p.field_v, 12000, 0), 2097152);
+            if (EntityShieldEffects.field_p.field_t != null) {
+              ProgressMarkerRequest.field_q = new BufferedRandomAccessFile(EntityShieldEffects.field_p.field_t, 5200, 0);
+              EntityShieldEffects.field_p.field_t = null;
+              var6 = new SectorCacheStore(255, ProgressMarkerRequest.field_q, new BufferedRandomAccessFile(EntityShieldEffects.field_p.field_v, 12000, 0), 2097152);
             }
             if (null != ProgressMarkerRequest.field_q) {
               if (CursorNodeHashTable.field_e == null) {
-                CursorNodeHashTable.field_e = new BufferedRandomAccessFile[ek.field_p.field_d.length];
+                CursorNodeHashTable.field_e = new BufferedRandomAccessFile[EntityShieldEffects.field_p.field_d.length];
               }
               if (CursorNodeHashTable.field_e[param0] == null) {
-                CursorNodeHashTable.field_e[param0] = new BufferedRandomAccessFile(ek.field_p.field_d[param0], 12000, 0);
-                ek.field_p.field_d[param0] = null;
+                CursorNodeHashTable.field_e[param0] = new BufferedRandomAccessFile(EntityShieldEffects.field_p.field_d[param0], 12000, 0);
+                EntityShieldEffects.field_p.field_d[param0] = null;
               }
               var7 = new SectorCacheStore(param0, ProgressMarkerRequest.field_q, CursorNodeHashTable.field_e[param0], 2097152);
             }

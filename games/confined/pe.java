@@ -198,7 +198,7 @@ final class pe extends IntrusiveNode {
           while (true) {
             if (stackIn_18_0 < 0) {
               e.field_c.position = 0;
-              if (!ProgressDialog.a(1, (byte) -113)) {
+              if (!ProgressDialog.pollIncomingBytes(1, (byte) -113)) {
                 return false;
               }
               GuestPlayConfirmationForm.field_S = e.field_c.readCipheredByte(-1);

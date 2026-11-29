@@ -86,12 +86,12 @@ final class PowerUpPickup extends MovingTunnelEntity {
           }
           try {
             if (0 == ArchiveIndex.field_k) {
-              ol.field_a = ek.field_p.requestDirectSocket(fa.field_P, -96, Bzip2State.field_n);
+              ol.field_a = EntityShieldEffects.field_p.requestDirectSocket(fa.field_P, -96, Bzip2State.field_n);
               ArchiveIndex.field_k = ArchiveIndex.field_k + 1;
             }
             if (ArchiveIndex.field_k == 1) {
               if (ol.field_a.status == 2) {
-                stackIn_17_0 = sf.a(-1, (byte) -121);
+                stackIn_17_0 = ProgressSubmissionRequest.a(-1, (byte) -121);
                 return stackIn_17_0;
               }
               if (ol.field_a.status == 1) {
@@ -99,25 +99,25 @@ final class PowerUpPickup extends MovingTunnelEntity {
               }
             }
             if (2 == ArchiveIndex.field_k) {
-              gk.field_u = new BufferedSocket((java.net.Socket) (ol.field_a.result), ek.field_p);
+              SpatialSoundSource.field_u = new BufferedSocket((java.net.Socket) (ol.field_a.result), EntityShieldEffects.field_p);
               var2 = new PacketBuffer(13);
               StageDirector.writeConnectionHandshakeHeader(AgeValidator.field_k, var2, DelayedServerPacket.field_n, (byte) 40, ViewportSizingController.field_c);
               var2.writeByte(93, 15);
               var2.writeInt(-103, RegistrationAgreementPane.field_L);
-              gk.field_u.queueWrite(13, false, var2.payload, 0);
+              SpatialSoundSource.field_u.queueWrite(13, false, var2.payload, 0);
               ArchiveIndex.field_k = ArchiveIndex.field_k + 1;
               fl.field_a = ri.correctedCurrentTimeMillis(-3) + 30000L;
             }
             if (ArchiveIndex.field_k == 3) {
-              if (gk.field_u.availableBytes((byte) -109) <= 0) {
+              if (SpatialSoundSource.field_u.availableBytes((byte) -109) <= 0) {
                 if (fl.field_a < ri.correctedCurrentTimeMillis(-3)) {
-                  stackIn_31_0 = sf.a(-2, (byte) -80);
+                  stackIn_31_0 = ProgressSubmissionRequest.a(-2, (byte) -80);
                   return stackIn_31_0;
                 }
               } else {
-                var1_int = gk.field_u.readSingleByte((byte) -5);
+                var1_int = SpatialSoundSource.field_u.readSingleByte((byte) -5);
                 if (0 != var1_int) {
-                  stackIn_27_0 = sf.a(var1_int, (byte) -67);
+                  stackIn_27_0 = ProgressSubmissionRequest.a(var1_int, (byte) -67);
                   return stackIn_27_0;
                 }
                 ArchiveIndex.field_k = ArchiveIndex.field_k + 1;
@@ -126,8 +126,8 @@ final class PowerUpPickup extends MovingTunnelEntity {
             if (ArchiveIndex.field_k != 4) {
               return -1;
             }
-            om.field_s.attachSocket(Confined.field_L, gk.field_u, (byte) -65);
-            gk.field_u = null;
+            om.field_s.attachSocket(Confined.field_L, SpatialSoundSource.field_u, (byte) -65);
+            SpatialSoundSource.field_u = null;
             ol.field_a = null;
             ArchiveIndex.field_k = 0;
             stackIn_35_0 = 0;
@@ -135,7 +135,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return sf.a(-3, (byte) -123);
+            return ProgressSubmissionRequest.a(-3, (byte) -123);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -352,7 +352,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                     param1.field_cb = true;
                     kc.a(AcceleratingProjectile.field_Z, (TunnelEntity) (this), 119, param1.field_nb);
                     if (param1.field_nb) {
-                      AsyncUrlDownload.a((byte) 105, b.substituteIndexedPlaceholders(new String[]{ek.field_k}, MouseWheelInput.field_b, 1177));
+                      AsyncUrlDownload.a((byte) 105, b.substituteIndexedPlaceholders(new String[]{EntityShieldEffects.field_k}, MouseWheelInput.field_b, 1177));
                       param1.field_nb = false;
                       this.d(10797);
                     } else {
@@ -400,7 +400,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                   if (1 != var4) {
                                     stackIn_76_0 = b.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, AcceleratingProjectile.field_R, 1177);
                                   } else {
-                                    stackIn_76_0 = ek.field_e;
+                                    stackIn_76_0 = EntityShieldEffects.field_e;
                                   }
                                   kc.a(stackIn_76_0, (TunnelEntity) (this), 126, false);
                                 } else {

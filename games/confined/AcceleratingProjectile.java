@@ -21,7 +21,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
         try {
           this.field_Y = param4;
           this.field_X = param3;
-          new gk((TunnelEntity) (this), param5).field_w = 2.0;
+          new SpatialSoundSource((TunnelEntity) (this), param5).field_w = 2.0;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
@@ -106,7 +106,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           var31 = Math.random() * 6.283185307179586;
           hd.field_e.a(var31, var29Lifetime1, var23Lifetime1, var25Lifetime1, 7);
           this.field_ab.a(-57, hd.field_e);
-          new gk((TunnelEntity) (this), param9).field_w = 2.0;
+          new SpatialSoundSource((TunnelEntity) (this), param9).field_w = 2.0;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ')');
         }
@@ -263,7 +263,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           this.field_E = this.field_E + var13[9] * param1.field_C;
           this.field_t = this.field_t + param1.field_C * var13[10];
           this.field_D = this.field_D + var13[11] * param1.field_C;
-          new gk((TunnelEntity) (this), param5).field_w = 2.0;
+          new SpatialSoundSource((TunnelEntity) (this), param5).field_w = 2.0;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }

@@ -8,7 +8,7 @@ final class ng {
         try {
           AgeValidator.field_k = param1;
           ViewportSizingController.field_c = param4;
-          ek.field_p = param6;
+          EntityShieldEffects.field_p = param6;
           Bzip2State.field_n = param7;
           DisplayMode.field_f = param3;
           fa.field_P = param0;

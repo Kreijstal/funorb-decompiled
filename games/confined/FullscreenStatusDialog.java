@@ -49,8 +49,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           }
           DelegatingCanvas.field_b.processPointerInput(true, true, pe.field_m, DraggableWidgetContainer.field_Q);
           DelegatingCanvas.field_b.advanceDialogs((byte) 52);
-          while (nm.e((byte) -96)) {
-            DelegatingCanvas.field_b.processKeyInput((byte) 101, ArchiveLoadingProgress.field_h, gk.field_r);
+          while (BeamSoundSource.pollKeyboardEvent((byte) -96)) {
+            DelegatingCanvas.field_b.processKeyInput((byte) 101, ArchiveLoadingProgress.field_h, SpatialSoundSource.field_r);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -68,7 +68,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           return;
         }
         LightningArc.field_qb = 0;
-        nm.field_I = -1;
+        BeamSoundSource.field_I = -1;
     }
 
     private FullscreenStatusDialog(ModalDialogHost param0, FullscreenNoticeType param1) {
@@ -85,7 +85,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var3 = null;
           if (SocketArchiveNetworkClient.field_t != param1) {
             if (GrowableIntArray.field_f == param1) {
-              var3 = sf.field_s;
+              var3 = ProgressSubmissionRequest.field_s;
               this.field_z = this.field_z + 10;
               if (kj.a((byte) -14)) {
                 var3 = AccountCreationResultPanel.field_Cb;

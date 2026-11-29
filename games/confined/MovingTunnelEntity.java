@@ -83,7 +83,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         var16 = null;
         var11 = Confined.field_J ? 1 : 0;
         PasswordValidator.field_m = param1;
-        sf.field_t = 1.7976931348623157e+308;
+        ProgressSubmissionRequest.field_t = 1.7976931348623157e+308;
         ll.field_b = param2;
         ExpandingPulseProjectile.field_gb = null;
         var12 = this.field_A.field_N;
@@ -98,11 +98,11 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         var13 = (TunnelEntity) (var12.previousNode(73));
         var10 = var13;
         if (var13 != null &&
-          (var13.field_D - this.field_D) * (var13.field_D - this.field_D) > sf.field_t) {
+          (var13.field_D - this.field_D) * (var13.field_D - this.field_D) > ProgressSubmissionRequest.field_t) {
           var10 = null;
         }
         if (var14 != null &&
-          sf.field_t < (this.field_D - var14.field_D) * (-var14.field_D + this.field_D)) {
+          ProgressSubmissionRequest.field_t < (this.field_D - var14.field_D) * (-var14.field_D + this.field_D)) {
           var9 = null;
         }
         while (true) {
@@ -118,7 +118,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
             if (var16_ref == null) {
               continue;
             }
-            if (!((-var16_ref.field_D + this.field_D) * (this.field_D - var16_ref.field_D) > sf.field_t)) {
+            if (!((-var16_ref.field_D + this.field_D) * (this.field_D - var16_ref.field_D) > ProgressSubmissionRequest.field_t)) {
               continue;
             }
             var9 = null;
@@ -130,7 +130,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           if (var15 == null) {
             continue;
           }
-          if (!(sf.field_t < (-this.field_D + var15.field_D) * (-this.field_D + var15.field_D))) {
+          if (!(ProgressSubmissionRequest.field_t < (-this.field_D + var15.field_D) * (-this.field_D + var15.field_D))) {
             continue;
           }
           var10 = null;
@@ -172,14 +172,14 @@ abstract class MovingTunnelEntity extends TunnelEntity {
             var5 = param0.field_t - this.field_t;
             var7 = -this.field_D + param0.field_D;
             var9 = var7 * var7 + (var3_double * var3_double + var5 * var5) + param0.j(-7672);
-            if (!(var9 < sf.field_t)) {
+            if (!(var9 < ProgressSubmissionRequest.field_t)) {
               return;
             }
             var11 = var5 * PasswordValidator.field_m + om.field_q * var3_double + var7 * ll.field_b;
             if (var11 >= 0.0 &&
               var9 * 0.9698463103929542 <= var11 * var11) {
               ExpandingPulseProjectile.field_gb = param0;
-              sf.field_t = var9;
+              ProgressSubmissionRequest.field_t = var9;
               return;
             }
           }

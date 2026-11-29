@@ -157,7 +157,7 @@ class PacketBuffer extends IntrusiveNode {
               SecondaryNodeDequeIterator.a(-127, var4);
               return;
             }
-            ShockwaveBlast.a("F1: " + ui.a(10), true, (Throwable) null);
+            ShockwaveBlast.reportClientError("F1: " + ui.a(10), true, (Throwable) null);
             if (param0 != -52) {
               return;
             }

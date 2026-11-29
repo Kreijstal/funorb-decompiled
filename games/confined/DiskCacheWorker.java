@@ -61,7 +61,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              ShockwaveBlast.a((String) null, true, (Throwable) ((Object) var2_ref));
+              ShockwaveBlast.reportClientError((String) null, true, (Throwable) ((Object) var2_ref));
               var7.field_v = false;
             }
           }
@@ -310,7 +310,7 @@ final class DiskCacheWorker implements Runnable {
             for (var6 = 0; var6 < var5; var6++) {
               boolean decompiledFrameCompleted0 = true;
               if (~param3.field_v == ~param1.field_p[param0][var6] &&
-                im.a(param1.field_u[param0][var6], 113)) {
+                AccountAndLogoSupport.matchesLocalDisplayName(param1.field_u[param0][var6], 113)) {
                 for (var7 = 0; var7 < var4_int; var7++) {
                   if (param1.field_q[param0][var4_int * var6 + var7] != param3.field_s[var7]) {
                     decompiledFrameCompleted0 = false;
@@ -424,7 +424,7 @@ final class DiskCacheWorker implements Runnable {
         try {
           var2 = param0.requestThreadStart((byte) 66, (Runnable) (this), 5);
           while (var2.status == 0) {
-            jd.sleepMillis(1, 10L);
+            GameEffectAndFrameSupport.sleepMillis(1, 10L);
           }
           if (var2.status == 2) {
             throw new RuntimeException();

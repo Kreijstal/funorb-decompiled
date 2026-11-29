@@ -175,7 +175,7 @@ final class wd {
           if (param1.length() == param0) {
             return true;
           }
-          if (nm.a(param1, (byte) -89, param2)) {
+          if (BeamSoundSource.containsTextOrReverse(param1, (byte) -89, param2)) {
             return false;
           }
           if (qd.a(param1, param2, false)) {

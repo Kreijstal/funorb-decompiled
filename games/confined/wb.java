@@ -430,7 +430,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("yes", (byte) 84);
                 if (null != var2) {
-                  al.field_a = EmailValidationError.a(0, var2);
+                  RememberedLoginMethod.field_a = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("no", (byte) 87);
                 if (null != var2) {
@@ -1248,7 +1248,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("quittowebsite", (byte) 113);
                 if (null != var2) {
-                  al.field_c = EmailValidationError.a(0, var2);
+                  RememberedLoginMethod.field_c = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("connectionrestored", (byte) 78);
                 if (null != var2) {
@@ -1584,7 +1584,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("login_username", (byte) 24);
                 if (null != var2) {
-                  nm.field_D = EmailValidationError.a(0, var2);
+                  BeamSoundSource.field_D = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("login_email", (byte) 21);
                 if (null != var2) {
@@ -2090,7 +2090,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("startgame", (byte) 26);
                 if (var2 != null) {
-                  qj.field_d = EmailValidationError.a(0, var2);
+                  AccountNameAndFrameSupport.field_d = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("newgame", (byte) 113);
                 if (null != var2) {
@@ -2805,7 +2805,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("fs_focus", (byte) 27);
                 if (var2 != null) {
-                  sf.field_s = EmailValidationError.a(0, var2);
+                  ProgressSubmissionRequest.field_s = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("fs_focus_or_resolution", (byte) 126);
                 if (null != var2) {

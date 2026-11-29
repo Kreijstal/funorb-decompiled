@@ -88,7 +88,7 @@ final class tf {
             return;
           }
           pn.field_a.drawString(Integer.toString(PcmOutputWorker.field_b[param1]), 500, param2 + 103, 16777215, -1);
-          for (var6 = 0; eg.field_j[param1] > var6; var6++) {
+          for (var6 = 0; AnimatedStoryPanel.field_j[param1] > var6; var6++) {
             PcmOutputWorker.field_h.draw(var6 * 5 + 500, param2 + 108);
           }
           return;

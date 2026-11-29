@@ -181,7 +181,7 @@ final class NanoFrameTimer extends FrameTimer {
               LabeledWidgetContainer.field_T[var4 - 1] = 0;
               uc.field_ab[0] = 5;
             } else if (ea.field_a == 4) {
-              var3_int = ri.a(PlayerEnergyBolt.field_cb, 118, sf.field_s, rn.field_e, CanvasHostSupport.field_a);
+              var3_int = ri.a(PlayerEnergyBolt.field_cb, 118, ProgressSubmissionRequest.field_s, rn.field_e, CanvasHostSupport.field_a);
               var4 = 2 + var3_int;
               LabeledWidgetContainer.field_T = new int[var4];
               ByteArrayPoolSupport.field_c = new String[var4];
@@ -363,9 +363,9 @@ final class NanoFrameTimer extends FrameTimer {
               var5Lifetime3 = var5Lifetime3 + kb.field_b;
               var8Lifetime1 = StandardContentDialog.field_vb - (var7Lifetime2 >> 1);
               CachedArchiveSource.field_l[var4Lifetime3] = new int[4];
-              CachedArchiveSource.field_l[var4Lifetime3][0] = var8Lifetime1 - jd.field_g;
+              CachedArchiveSource.field_l[var4Lifetime3][0] = var8Lifetime1 - GameEffectAndFrameSupport.field_g;
               CachedArchiveSource.field_l[var4Lifetime3][1] = var5Lifetime3;
-              CachedArchiveSource.field_l[var4Lifetime3][2] = (jd.field_g << 1) + var7Lifetime2;
+              CachedArchiveSource.field_l[var4Lifetime3][2] = (GameEffectAndFrameSupport.field_g << 1) + var7Lifetime2;
               var5Lifetime3 = var5Lifetime3 + (af.field_Z + kb.field_b + (SocketConnector.field_d << 1));
               CachedArchiveSource.field_l[var4Lifetime3][3] = (SocketConnector.field_d << 1) + af.field_Z;
             }

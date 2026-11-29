@@ -15,7 +15,7 @@ final class rm {
     short field_g;
     short[] field_a;
     int field_t;
-    static eg field_f;
+    static AnimatedStoryPanel field_f;
     int[] field_q;
     static String field_D;
     short[] field_v;
@@ -119,7 +119,7 @@ final class rm {
         try {
           bj.a(false, param2, 14451, param0);
           if (param1 != 38) {
-            field_f = (eg) null;
+            field_f = (AnimatedStoryPanel) null;
           }
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "rm.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');

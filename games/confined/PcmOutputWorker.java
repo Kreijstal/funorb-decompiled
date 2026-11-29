@@ -36,18 +36,18 @@ final class PcmOutputWorker implements Runnable {
                 var2.serviceOutput();
               }
             }
-            jd.sleepMillis(1, 10L);
+            GameEffectAndFrameSupport.sleepMillis(1, 10L);
             ShockwaveBlast.postAwtWakeupEvent((Object) null, 1001, this.field_c);
           }
         } catch (Exception exception) {
           String var5 = (String) null;
-          ShockwaveBlast.a((String) null, true, (Throwable) ((Object) exception));
+          ShockwaveBlast.reportClientError((String) null, true, (Throwable) ((Object) exception));
         } finally {
           this.field_j = false;
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4, int param5, boolean param6) {
+    final static void sortRankingRowRange(int param0, int param1, int param2, int param3, byte param4, int param5, boolean param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_23_0 = 0;
@@ -100,15 +100,15 @@ final class PcmOutputWorker implements Runnable {
                 }
               }
             }
-            PcmOutputWorker.a(param0, var9, param2, var8, param4, param5, param6);
-            PcmOutputWorker.a(var8, param1, var10, param3, (byte) 92, param5, param6);
+            PcmOutputWorker.sortRankingRowRange(param0, var9, param2, var8, param4, param5, param6);
+            PcmOutputWorker.sortRankingRowRange(var8, param1, var10, param3, (byte) 92, param5, param6);
             return;
           }
           for (var7_intLifetime1 = param3 - 1; param0 < var7_intLifetime1; var7_intLifetime1--) {
             for (var8Lifetime1 = param0; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
               var9Lifetime1 = ContentTransitionDialog.field_rb[var8Lifetime1];
               var10Lifetime1 = ContentTransitionDialog.field_rb[var8Lifetime1 + 1];
-              if (ek.a(-124, var10Lifetime1, param6, var9Lifetime1)) {
+              if (EntityShieldEffects.rankingRowPrecedes(-124, var10Lifetime1, param6, var9Lifetime1)) {
                 ContentTransitionDialog.field_rb[var8Lifetime1] = var10Lifetime1;
                 ContentTransitionDialog.field_rb[1 + var8Lifetime1] = var9Lifetime1;
               }

@@ -82,7 +82,7 @@ final class pb {
           db.field_v = param0;
           nj.field_T = param2;
           kb.field_b = param5;
-          jd.field_g = param4;
+          GameEffectAndFrameSupport.field_g = param4;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pb.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }

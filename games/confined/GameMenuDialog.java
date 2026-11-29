@@ -45,8 +45,8 @@ final class GameMenuDialog {
         int var3;
         var3 = Confined.field_J ? 1 : 0;
         ClientException.a(this, 0);
-        while (nm.e((byte) -96)) {
-          if (13 == gk.field_r) {
+        while (BeamSoundSource.pollKeyboardEvent((byte) -96)) {
+          if (13 == SpatialSoundSource.field_r) {
             this.playActivationSound((byte) -126);
             kc.field_o = false;
             FullscreenStatusDialog.a(param0 - 238, false);
@@ -98,7 +98,7 @@ final class GameMenuDialog {
         int var3;
         var3 = Confined.field_J ? 1 : 0;
         ClientException.a(this, param0 ^ 68);
-        while (nm.e((byte) -96)) {
+        while (BeamSoundSource.pollKeyboardEvent((byte) -96)) {
           this.field_p.handleVerticalNavigation(-1);
           var2 = this.handleLoginRequiredDialogInput(-98, false) ? 1 : 0;
           if (var2 != 0) {
@@ -266,7 +266,7 @@ final class GameMenuDialog {
         if (this.field_e != 14) {
           return;
         }
-        if (al.field_d != 1) {
+        if (RememberedLoginMethod.field_d != 1) {
           if (null == this.field_f &&
             !CachedArchiveSource.a(true)) {
             this.field_f = om.getOrRequestHighscores(0, 1, 3, 10, (byte) -30);
@@ -362,7 +362,7 @@ final class GameMenuDialog {
         var3 = Confined.field_J ? 1 : 0;
         ClientException.a(this, param0 + 1);
         do {
-          if (!nm.e((byte) -96)) {
+          if (!BeamSoundSource.pollKeyboardEvent((byte) -96)) {
             if (param0 != -1) {
               discarded$2 = this.drawOrSelectAchievementIcons(true, (byte) -54);
             }
@@ -370,7 +370,7 @@ final class GameMenuDialog {
             discarded$3 = this.handleMainMenuInput(0, true);
             return;
           }
-          if (gk.field_r == 13 &&
+          if (SpatialSoundSource.field_r == 13 &&
             this.field_a) {
             this.playActivationSound((byte) -128);
             OverlayStateSupport.resetOverlayState(false);
@@ -408,12 +408,12 @@ final class GameMenuDialog {
         }
         ClientException.a(this, 0);
         do {
-          if (!nm.e((byte) -96)) {
+          if (!BeamSoundSource.pollKeyboardEvent((byte) -96)) {
             this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, ChargeCannonProjectile.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
             discarded$0 = this.handleHighscoresMenuInput(param0 - 3795, true);
             return;
           }
-          if (gk.field_r == 13) {
+          if (SpatialSoundSource.field_r == 13) {
             this.playActivationSound((byte) -126);
             bj.field_m = false;
             FullscreenStatusDialog.a(param0 ^ -3649, false);
@@ -424,29 +424,29 @@ final class GameMenuDialog {
             this.field_p.captureCurrentKey((byte) -128);
             if (this.field_p.field_i != 0 &&
               1 != this.field_p.field_i) {
-              if (96 == gk.field_r) {
+              if (96 == SpatialSoundSource.field_r) {
                 WingPod.field_W = (3 + (WingPod.field_W - 1)) % 3;
                 this.field_p.selectOption(WingPod.field_W + 2, -1);
                 this.playActivationSound((byte) -123);
                 this.field_p.field_b = false;
               }
-              if (gk.field_r == 97) {
+              if (SpatialSoundSource.field_r == 97) {
                 WingPod.field_W = (1 + WingPod.field_W) % 3;
                 this.field_p.selectOption(2 + WingPod.field_W, param0 - 3679);
                 this.playActivationSound((byte) -125);
                 this.field_p.field_b = false;
               }
-            } else if (96 == gk.field_r ||
-              gk.field_r == 97) {
-              al.field_d = al.field_d ^ 1;
-              this.field_p.selectOption(al.field_d, param0 - 3679);
+            } else if (96 == SpatialSoundSource.field_r ||
+              SpatialSoundSource.field_r == 97) {
+              RememberedLoginMethod.field_d = RememberedLoginMethod.field_d ^ 1;
+              this.field_p.selectOption(RememberedLoginMethod.field_d, param0 - 3679);
               this.playActivationSound((byte) -128);
               this.field_p.field_b = false;
             }
-            if (gk.field_r == 98) {
+            if (SpatialSoundSource.field_r == 98) {
               if (2 <= this.field_p.field_i) {
                 if (this.field_p.field_i < 5) {
-                  this.field_p.selectOption(al.field_d, -1);
+                  this.field_p.selectOption(RememberedLoginMethod.field_d, -1);
                 } else {
                   if (this.field_p.field_i == 5) {
                     this.field_p.selectOption(WingPod.field_W + 2, -1);
@@ -458,7 +458,7 @@ final class GameMenuDialog {
                 this.field_p.selectOption(this.field_p.field_k - 1, param0 - 3679);
               }
             }
-            if (gk.field_r == 99) {
+            if (SpatialSoundSource.field_r == 99) {
               if (this.field_p.field_i >= 0 &&
                 this.field_p.field_k - 1 != this.field_p.field_i) {
                 if (this.field_p.field_i < 2) {
@@ -473,7 +473,7 @@ final class GameMenuDialog {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                this.field_p.selectOption(al.field_d, param0 - 3679);
+                this.field_p.selectOption(RememberedLoginMethod.field_d, param0 - 3679);
               }
             }
           } else {
@@ -588,8 +588,8 @@ final class GameMenuDialog {
             return true;
           }
           if (decompiledFrameRemainder0) {
-            al.field_d = this.field_p.field_i;
-            this.field_p.selectOption(al.field_d, -1);
+            RememberedLoginMethod.field_d = this.field_p.field_i;
+            this.field_p.selectOption(RememberedLoginMethod.field_d, -1);
             this.playActivationSound((byte) -127);
             return true;
           }
@@ -668,7 +668,7 @@ final class GameMenuDialog {
             if (var10Lifetime1 > var9Lifetime1) {
               var9Lifetime1 = var10Lifetime1;
             }
-            var10Lifetime1Lifetime1 = pn.field_a.stringWidth(al.field_a.toUpperCase());
+            var10Lifetime1Lifetime1 = pn.field_a.stringWidth(RememberedLoginMethod.field_a.toUpperCase());
             if (var9Lifetime1 < var10Lifetime1Lifetime1) {
               var9Lifetime1 = var10Lifetime1Lifetime1;
             }
@@ -880,7 +880,7 @@ final class GameMenuDialog {
               var3.field_d != 5 &&
               var3.field_d != 6) {
               if (var3.field_d == 18 &&
-                var2 == al.field_d) {
+                var2 == RememberedLoginMethod.field_d) {
                 var7 = 16777215;
               }
               if (var3.field_d == 19 &&
@@ -907,7 +907,7 @@ final class GameMenuDialog {
                 if (var9 < var10) {
                   var9 = var10;
                 }
-                var10 = pn.field_a.stringWidth(al.field_a.toUpperCase());
+                var10 = pn.field_a.stringWidth(RememberedLoginMethod.field_a.toUpperCase());
                 if (var10 > var9) {
                   var9 = var10;
                 }
@@ -931,7 +931,7 @@ final class GameMenuDialog {
                     throw new IllegalStateException();
                   }
                   if (AlternateNameLoginCredentials.field_l) {
-                    stackIn_43_0 = al.field_a;
+                    stackIn_43_0 = RememberedLoginMethod.field_a;
                   } else {
                     stackIn_43_0 = di.field_c;
                   }
@@ -1028,27 +1028,27 @@ final class GameMenuDialog {
         var3 = Confined.field_J ? 1 : 0;
         ClientException.a(this, param0);
         do {
-          if (!nm.e((byte) -96)) {
+          if (!BeamSoundSource.pollKeyboardEvent((byte) -96)) {
             this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, ChargeCannonProjectile.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
             discarded$1 = this.handleHelpMenuInput(true, 34);
             return;
           }
           this.field_p.captureCurrentKey((byte) -128);
-          if (gk.field_r == 13) {
+          if (SpatialSoundSource.field_r == 13) {
             this.playActivationSound((byte) -125);
             IntrusiveNodeHashTable.field_k = false;
             da.field_e.resetPointerSelection(false, (byte) -126);
             return;
           }
-          if ((gk.field_r == 96 ||
-            gk.field_r == 98) &&
+          if ((SpatialSoundSource.field_r == 96 ||
+            SpatialSoundSource.field_r == 98) &&
             this.field_q > 0) {
             this.previousHelpPage(320);
             this.field_p.selectOption(1, -1);
             this.field_p.field_b = false;
           }
-          if ((gk.field_r == 97 ||
-            99 == gk.field_r) &&
+          if ((SpatialSoundSource.field_r == 97 ||
+            99 == SpatialSoundSource.field_r) &&
             this.field_q < 8) {
             this.advanceHelpPage(8);
             this.field_p.selectOption(1, -1);
@@ -1366,7 +1366,7 @@ final class GameMenuDialog {
           if (null != dn.field_d) {
             qh.c(param0 + 4);
           } else {
-            CachedArchiveSource.a(param1, 480);
+            CachedArchiveSource.switchToFullscreenOrPopup(param1, 480);
           }
           this.playActivationSound((byte) -128);
           return true;

@@ -14,11 +14,11 @@ final class TextHotspotBounds extends IntrusiveNode {
     static PcmSample field_o;
     static String[] field_p;
 
-    final static al[] b(int param0) {
+    final static RememberedLoginMethod[] b(int param0) {
         if (param0 >= 46) {
-          return new al[]{RegistrationAgreementPane.field_T, CachedArchiveSource.field_n, ArchiveProvider.field_f};
+          return new RememberedLoginMethod[]{RegistrationAgreementPane.field_T, CachedArchiveSource.field_n, ArchiveProvider.field_f};
         }
-        return (al[]) null;
+        return (RememberedLoginMethod[]) null;
     }
 
     public static void clearStaticReferences(int param0) {

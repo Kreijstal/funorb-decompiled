@@ -17,7 +17,7 @@ final class kl extends TunnelEntity {
     double[] field_M;
     private int[] field_F;
     double[] field_O;
-    gk field_J;
+    SpatialSoundSource field_J;
 
     final void onHomingProjectileContact(int param0, HomingProjectile param1) {
         try {

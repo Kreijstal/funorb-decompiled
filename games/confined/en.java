@@ -9,7 +9,7 @@ final class en {
         if (!param0) {
           return (RgbSprite[]) null;
         }
-        return jd.a(param2, param1, param3, 1, true);
+        return GameEffectAndFrameSupport.createSolidNineSliceFrame(param2, param1, param3, 1, true);
     }
 
     static {

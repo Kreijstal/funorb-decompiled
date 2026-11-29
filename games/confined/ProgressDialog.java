@@ -100,7 +100,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static boolean a(int param0, byte param1) {
+    final static boolean pollIncomingBytes(int param0, byte param1) {
         try {
           int var2 = 0;
           int var3_int = 0;

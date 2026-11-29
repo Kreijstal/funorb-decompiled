@@ -23,7 +23,7 @@ abstract class ProjectedBeam extends DualLinkNode {
     double field_P;
     double field_eb;
     double field_D;
-    nm field_Q;
+    BeamSoundSource field_Q;
     double field_A;
     double field_B;
     double field_bb;
@@ -1093,7 +1093,7 @@ abstract class ProjectedBeam extends DualLinkNode {
         try {
           this.field_T = param0;
           if (param1 != null) {
-            this.field_Q = new nm(param0, param1, this, param2);
+            this.field_Q = new BeamSoundSource(param0, param1, this, param2);
           }
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "dc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');

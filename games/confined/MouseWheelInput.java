@@ -166,7 +166,7 @@ abstract class MouseWheelInput {
                 if (param2) {
                   GuestPlayConfirmationForm.field_T[var23Lifetime2] = var27Lifetime1 >> DiskCacheWorker.field_h;
                   GrowableIntArray.field_d[var23Lifetime2] = var28Lifetime1 >> DiskCacheWorker.field_h;
-                  nm.field_C[var23Lifetime2] = var29Lifetime1;
+                  BeamSoundSource.field_C[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;
                 continue;
@@ -188,7 +188,7 @@ abstract class MouseWheelInput {
                   var24Lifetime1Lifetime1 = param6.field_d[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param6.field_M[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param6.field_i[var23Lifetime2];
-                  jd.field_e[var23Lifetime2] = (var18 * var26Lifetime1Lifetime1 + (var25Lifetime1Lifetime1 * var15 + var12 * var24Lifetime1Lifetime1) >> 16) + var9;
+                  GameEffectAndFrameSupport.field_e[var23Lifetime2] = (var18 * var26Lifetime1Lifetime1 + (var25Lifetime1Lifetime1 * var15 + var12 * var24Lifetime1Lifetime1) >> 16) + var9;
                   gm.field_bb[var23Lifetime2] = (var25Lifetime1Lifetime1 * var16 + (var13 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var19) >> 16) + var10;
                   ResourceArchive.field_c[var23Lifetime2] = (var26Lifetime1Lifetime1 * var20 + var17 * var25Lifetime1Lifetime1 + var14 * var24Lifetime1Lifetime1 >> 16) + var11;
                   var24Lifetime1Lifetime1 = param6.field_H[var23Lifetime2];
@@ -419,7 +419,7 @@ abstract class MouseWheelInput {
           var2 = new CipherPacketBuffer(param1.getFileByName(param0 ^ -26592, "logo.fo3d", ""));
           var3 = var2.readUnsignedByte(param0 ^ 26581);
           var2.beginBitAccess(8);
-          im.field_a = EditableTextField.a(var2, 31662);
+          AccountAndLogoSupport.field_a = EditableTextField.a(var2, 31662);
           Confined.field_K = new rm[var3];
           AccountServiceResult.field_b = new int[var3][];
           var4 = 0;

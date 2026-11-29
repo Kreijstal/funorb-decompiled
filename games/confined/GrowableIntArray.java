@@ -143,12 +143,12 @@ final class GrowableIntArray {
               stackIn_32_0 = -1;
             }
             var20 = stackIn_32_0;
-            if (im.field_a != null &&
+            if (AccountAndLogoSupport.field_a != null &&
               param5.field_a != null &&
               param5.field_a.length > var14Lifetime1 &&
               -1 != param5.field_a[var14Lifetime1] &&
-              im.field_a.length > param5.field_a[var14Lifetime1]) {
-              stackIn_40_0 = im.field_a[param5.field_a[var14Lifetime1]];
+              AccountAndLogoSupport.field_a.length > param5.field_a[var14Lifetime1]) {
+              stackIn_40_0 = AccountAndLogoSupport.field_a[param5.field_a[var14Lifetime1]];
             } else {
               stackIn_40_0 = null;
             }
@@ -290,9 +290,9 @@ final class GrowableIntArray {
         return this.field_e[param0];
     }
 
-    final static void a(int param0, boolean param1, boolean param2) {
+    final static void showLoginDialog(int param0, boolean param1, boolean param2) {
         String var4 = (String) null;
-        gk.showLoginDialogWithIntGuard(param1, (String) null, -116, param2);
+        SpatialSoundSource.showLoginDialogWithIntGuard(param1, (String) null, -116, param2);
         if (param0 > -14) {
           field_f = (FullscreenNoticeType) null;
         }

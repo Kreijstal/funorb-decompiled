@@ -242,7 +242,7 @@ final class HuffmanDecoder {
           return;
         }
         try {
-          jd.field_c = false;
+          GameEffectAndFrameSupport.field_c = false;
           if (ki.field_c != null &&
             ki.field_c.field_H) {
             var3_int = 1;
@@ -261,7 +261,7 @@ final class HuffmanDecoder {
               var3_int = 0;
             }
             if (var3_int != 0) {
-              if (jd.field_c) {
+              if (GameEffectAndFrameSupport.field_c) {
                 param2 = b.substituteIndexedPlaceholders(new String[]{param2}, cg.field_c, param1 + 1178);
               }
               if (DiskCacheWorker.field_f) {

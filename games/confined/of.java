@@ -28,12 +28,12 @@ final class of {
         try {
           var1_int = 0;
           var2 = 0;
-          while (nm.e((byte) -96)) {
+          while (BeamSoundSource.pollKeyboardEvent((byte) -96)) {
             ij.field_q.handleVerticalNavigation(-1);
             if (ij.field_q.isActivationRequested((byte) 55)) {
               var1_int = 1;
             }
-            if (13 != gk.field_r) {
+            if (13 != SpatialSoundSource.field_r) {
               continue;
             }
             var2 = 1;
@@ -114,7 +114,7 @@ final class of {
         int var13Lifetime1;
         var19 = Confined.field_J ? 1 : 0;
         try {
-          qj.field_c = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
+          AccountNameAndFrameSupport.field_c = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
           var1_int = Confined.field_K.length;
           var21 = new int[var1_int];
           var20 = var21;
@@ -128,9 +128,9 @@ final class of {
             var5 = var4_ref_rm.field_I + var4_ref_rm.field_O >> 1;
             var6 = var4_ref_rm.field_L + var4_ref_rm.field_e >> 1;
             var7 = var4_ref_rm.field_t + var4_ref_rm.field_s >> 1;
-            var8 = qj.field_c[9] >> 2;
-            var9 = qj.field_c[10] >> 2;
-            var10_int = qj.field_c[11] >> 2;
+            var8 = AccountNameAndFrameSupport.field_c[9] >> 2;
+            var9 = AccountNameAndFrameSupport.field_c[10] >> 2;
+            var10_int = AccountNameAndFrameSupport.field_c[11] >> 2;
             var11 = var9 * ProgressMarkerRequest.field_m[4] + (ProgressMarkerRequest.field_m[3] * var8 + ProgressMarkerRequest.field_m[5] * var10_int) >> 14;
             var12 = ProgressMarkerRequest.field_m[8] * var10_int + (ProgressMarkerRequest.field_m[6] * var8 + ProgressMarkerRequest.field_m[7] * var9) >> 14;
             var13 = var10_int * ProgressMarkerRequest.field_m[11] + (ProgressMarkerRequest.field_m[9] * var8 + var9 * ProgressMarkerRequest.field_m[10]) >> 14;
@@ -139,9 +139,9 @@ final class of {
           if (param0) {
             field_c = (long[]) null;
           }
-          var3Lifetime1 = qj.field_c[9] >> 8;
-          var4 = qj.field_c[10] >> 8;
-          var5Lifetime1 = qj.field_c[11] >> 8;
+          var3Lifetime1 = AccountNameAndFrameSupport.field_c[9] >> 8;
+          var4 = AccountNameAndFrameSupport.field_c[10] >> 8;
+          var5Lifetime1 = AccountNameAndFrameSupport.field_c[11] >> 8;
           var6Lifetime1 = GuestPlayConfirmationForm.field_H << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = CursorNodeHashTable.sampleFixedPointSine(21872, var6Lifetime1) >> 8;
@@ -176,7 +176,7 @@ final class of {
             for (var18 = 0; 3 > var18; var18++) {
               ProgressMarkerRequest.field_m[var18] = ProgressMarkerRequest.field_m[var18] + AccountServiceResult.field_b[var15][var18];
             }
-            MouseWheelInput.a(qj.field_c, 109, false, ProgressMarkerRequest.field_m, false, true, var17Lifetime1);
+            MouseWheelInput.a(AccountNameAndFrameSupport.field_c, 109, false, ProgressMarkerRequest.field_m, false, true, var17Lifetime1);
             GrowableIntArray.a(var8Lifetime1, 126, var14, var12Lifetime1, var9Lifetime1, var17Lifetime1, var7Lifetime1, var13Lifetime1);
           }
           return;

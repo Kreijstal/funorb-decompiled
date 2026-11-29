@@ -167,7 +167,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_20_0 = si.field_f;
             return stackIn_20_0;
           }
-          if (nm.a(var6, (byte) 96, var5)) {
+          if (BeamSoundSource.containsTextOrReverse(var6, (byte) 96, var5)) {
             stackIn_24_0 = fg.field_pb;
             return stackIn_24_0;
           }

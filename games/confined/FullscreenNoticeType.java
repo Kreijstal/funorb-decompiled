@@ -90,7 +90,7 @@ final class FullscreenNoticeType {
           String var7 = null;
           String var5 = null;
           try {
-            gk.field_v = param1;
+            SpatialSoundSource.field_v = param1;
             try {
               var6 = param0.getParameter("cookieprefix");
               var4 = param0.getParameter("cookiehost");

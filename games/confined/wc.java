@@ -4,7 +4,7 @@
 final class wc extends id {
     private int field_Lb;
     private int field_ec;
-    private gk field_Fb;
+    private SpatialSoundSource field_Fb;
     private int field_Sb;
     static QuickChatPhraseArchive field_Ub;
     private boolean field_Rb;
@@ -17,10 +17,10 @@ final class wc extends id {
     static int field_hc;
     private int field_mc;
     private int field_Mb;
-    private gk field_cc;
+    private SpatialSoundSource field_cc;
     private int field_Ib;
     private int field_Vb;
-    private gk field_Kb;
+    private SpatialSoundSource field_Kb;
     private int field_fc;
     private int field_Zb;
     private int field_Xb;
@@ -32,7 +32,7 @@ final class wc extends id {
     private int field_gc;
     private int field_Pb;
     private int field_Yb;
-    private gk field_Gb;
+    private SpatialSoundSource field_Gb;
     private int field_Qb;
     private double[] field_bc;
     private boolean field_dc;
@@ -57,7 +57,7 @@ final class wc extends id {
         boolean stackIn_19_1 = false;
         boolean stackIn_22_1 = false;
         boolean stackIn_25_1 = false;
-        ek stackIn_27_0 = null;
+        EntityShieldEffects stackIn_27_0 = null;
         boolean stackIn_28_1 = false;
         int stackIn_31_1 = 0;
         this.field_Nb = param1;
@@ -150,7 +150,7 @@ final class wc extends id {
             return;
           }
           this.a(this.field_ob, var10, 27902, this.field_Eb, 128, param4, param1, param3, param0);
-          this.field_fb.a(param3, param1, (byte) 125);
+          this.field_fb.drawProjectedShieldEffects(param3, param1, (byte) 125);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -301,12 +301,12 @@ final class wc extends id {
           if (WingPod.field_R != null) {
             WingPod.field_R.b(MatchingFieldValidator.field_m[param3], 32);
           }
-          this.field_cc = new gk((TunnelEntity) (this), ResourceArchive.field_b[param3]);
+          this.field_cc = new SpatialSoundSource((TunnelEntity) (this), ResourceArchive.field_b[param3]);
           this.field_cc.field_w = this.field_C;
           this.field_cc.field_m = 192;
           var8 = TextLayout.field_h[param3];
           if (var8 != null) {
-            this.field_Fb = new gk((TunnelEntity) (this), var8);
+            this.field_Fb = new SpatialSoundSource((TunnelEntity) (this), var8);
             this.field_Fb.field_w = this.field_C;
             this.field_Fb.field_m = 0;
           }
@@ -478,7 +478,7 @@ final class wc extends id {
                 var17 = EmailFormatValidator.field_j[this.field_Zb];
                 var3_ref_bi = var17;
                 if (var3_ref_bi != null) {
-                  new gk((TunnelEntity) (this), var17, 0).field_w = 4.0 * this.field_C;
+                  new SpatialSoundSource((TunnelEntity) (this), var17, 0).field_w = 4.0 * this.field_C;
                 }
               }
               this.e(114, 1 + this.field_Xb);
@@ -597,12 +597,12 @@ final class wc extends id {
         if (0 == this.field_fc &&
           !of.field_a) {
           this.field_fc = 200;
-          this.field_cc.f(128);
+          this.field_cc.removeSpatialSound(128);
           this.field_cc = null;
-          this.field_Gb = new gk((TunnelEntity) (this), ne.field_b, 0);
+          this.field_Gb = new SpatialSoundSource((TunnelEntity) (this), ne.field_b, 0);
           this.field_Gb.field_m = 192;
           this.field_Gb.field_w = this.field_C * 2.0;
-          this.field_Kb = new gk((TunnelEntity) (this), ArchiveSourceManager.field_b[this.field_Zb], 0);
+          this.field_Kb = new SpatialSoundSource((TunnelEntity) (this), ArchiveSourceManager.field_b[this.field_Zb], 0);
           this.field_Kb.field_w = 2.0 * this.field_C;
           this.field_Kb.field_m = 192;
           if (null != WingPod.field_R) {
@@ -640,10 +640,10 @@ final class wc extends id {
         this.field_Mb = -1 + MovingTunnelEntity.field_O[this.field_Zb][param1];
         if (this.field_Zb == 2) {
           if (1 == this.field_Qb) {
-            new gk((TunnelEntity) (this), ol.field_c, 0).field_w = 4.0 * this.field_C;
+            new SpatialSoundSource((TunnelEntity) (this), ol.field_c, 0).field_w = 4.0 * this.field_C;
           }
           if (1 == this.field_Qb) {
-            new gk((TunnelEntity) (this), gk.field_q, 0).field_w = this.field_C * 4.0;
+            new SpatialSoundSource((TunnelEntity) (this), SpatialSoundSource.field_q, 0).field_w = this.field_C * 4.0;
           }
         }
     }

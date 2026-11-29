@@ -280,12 +280,12 @@ final class da {
     }
 
     final static void a(int param0, int param1, PcmSample param2, boolean param3, TunnelEntity param4) {
-        gk var5 = null;
+        SpatialSoundSource var5 = null;
         try {
-          var5 = new gk(param4, param2, param1);
+          var5 = new SpatialSoundSource(param4, param2, param1);
           var5.field_m = param0;
           var5.field_o = param3 ? true : false;
-          var5.e(6466);
+          var5.updateSpatialAudio(6466);
           var5.field_t = null;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "da.G(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');

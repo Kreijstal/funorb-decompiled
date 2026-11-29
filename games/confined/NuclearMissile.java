@@ -194,8 +194,8 @@ final class NuclearMissile extends AcceleratingProjectile {
 
     final void handleDestruction(int param0) {
         int var3;
-        gk var5;
-        gk var6;
+        SpatialSoundSource var5;
+        SpatialSoundSource var6;
         int var3Lifetime1;
         this.field_A.field_P = false;
         this.field_z = true;
@@ -206,7 +206,7 @@ final class NuclearMissile extends AcceleratingProjectile {
           this.field_A.field_H = 0.6;
           this.field_A.field_E = this.field_D;
           this.field_A.field_A = 0.5;
-          var6 = new gk(this.field_A, (TunnelEntity) null, DefaultTextWidgetRenderer.field_n, 0, false);
+          var6 = new SpatialSoundSource(this.field_A, (TunnelEntity) null, DefaultTextWidgetRenderer.field_n, 0, false);
           var6.field_w = 4.0;
           var6.field_m = 255;
           this.field_A.field_n = var6;
@@ -248,7 +248,7 @@ final class NuclearMissile extends AcceleratingProjectile {
         this.field_A.field_H = 0.6;
         this.field_A.field_E = this.field_D;
         this.field_A.field_A = 0.5;
-        var5 = new gk(this.field_A, (TunnelEntity) null, DefaultTextWidgetRenderer.field_n, 0, false);
+        var5 = new SpatialSoundSource(this.field_A, (TunnelEntity) null, DefaultTextWidgetRenderer.field_n, 0, false);
         var5.field_w = 4.0;
         var5.field_m = 255;
         this.field_A.field_n = var5;

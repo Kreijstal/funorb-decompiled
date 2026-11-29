@@ -136,7 +136,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             var1_ref = (Exception) (Object) decompiledCaughtException;
             var7 = (String) null;
-            ShockwaveBlast.a((String) null, true, (Throwable) ((Object) var1_ref));
+            ShockwaveBlast.reportClientError((String) null, true, (Throwable) ((Object) var1_ref));
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -243,7 +243,7 @@ final class BufferedSocket implements Runnable {
           }
           if (this.field_h != null) {
             while (this.field_h.status == 0) {
-              jd.sleepMillis(1, 1L);
+              GameEffectAndFrameSupport.sleepMillis(1, 1L);
             }
             if (this.field_h.status == 1) {
               try {

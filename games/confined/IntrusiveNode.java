@@ -49,10 +49,10 @@ class IntrusiveNode {
         int var9Lifetime1;
         int var10Lifetime1;
         try {
-          wc.field_nc = nm.a(param3, "frame_top", 1, "commonui");
-          fi.field_d = nm.a(param3, "frame_bottom", 1, "commonui");
+          wc.field_nc = BeamSoundSource.loadNamedRgbSpriteFrames(param3, "frame_top", 1, "commonui");
+          fi.field_d = BeamSoundSource.loadNamedRgbSpriteFrames(param3, "frame_bottom", 1, "commonui");
           ValidationStatusWidget.field_Z = ProgressMessageDialog.a(false, "jagex_logo_grey", "commonui", param3);
-          LoginCredentials.field_d = nm.a(param3, "button", 1, "commonui");
+          LoginCredentials.field_d = BeamSoundSource.loadNamedRgbSpriteFrames(param3, "button", 1, "commonui");
           gg.field_q = ua.a("commonui", -563, param3, "validation");
           fa.field_Q = (BitmapFont) ((Object) ej.a("arezzo12", param3, param2, "commonui", 0));
           gm.field_cb = (BitmapFont) ((Object) ej.a("arezzo14", param3, param2, "commonui", 0));

@@ -27,10 +27,10 @@ final class ud extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         var3 = Confined.field_J ? 1 : 0;
         try {
-          var4 = (om) (jd.field_f.beginForward(88));
+          var4 = (om) (GameEffectAndFrameSupport.field_f.beginForward(88));
           while (var4 != null) {
             TunnelCamera.writeQueuedRecordRequest(7932, param0, var4);
-            var4 = (om) (jd.field_f.nextForward(param1 + 2005));
+            var4 = (om) (GameEffectAndFrameSupport.field_f.nextForward(param1 + 2005));
           }
           var5 = (IntArrayReadRequest) (ByteArrayPoolSupport.field_b.beginForward(param1 ^ 96));
           while (var5 != null) {

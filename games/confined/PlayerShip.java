@@ -8,7 +8,7 @@ final class PlayerShip extends MovingTunnelEntity {
     da field_jb;
     private da field_Jb;
     int field_yb;
-    ek field_Bb;
+    EntityShieldEffects field_Bb;
     tf field_Lb;
     int field_R;
     int field_Hb;
@@ -30,13 +30,13 @@ final class PlayerShip extends MovingTunnelEntity {
     boolean field_T;
     private int field_kb;
     private int field_Kb;
-    private gk field_wb;
-    private gk field_Y;
+    private SpatialSoundSource field_wb;
+    private SpatialSoundSource field_Y;
     boolean field_Ob;
     int field_ab;
     private int field_Z;
     boolean field_rb;
-    private gk field_Cb;
+    private SpatialSoundSource field_Cb;
     int field_zb;
     private boolean field_Mb;
     boolean field_nb;
@@ -45,10 +45,10 @@ final class PlayerShip extends MovingTunnelEntity {
     boolean field_X;
     int field_Gb;
     double field_Db;
-    private gk field_V;
+    private SpatialSoundSource field_V;
     private int field_Q;
     private LightningArc field_S;
-    private gk field_db;
+    private SpatialSoundSource field_db;
     private int field_fb;
     private int field_lb;
     private DynamicLight field_qb;
@@ -141,7 +141,7 @@ final class PlayerShip extends MovingTunnelEntity {
         this.field_jb = new da();
         this.field_Jb = new da();
         this.field_yb = 2;
-        this.field_Bb = new ek((MovingTunnelEntity) (this), true, false, 8);
+        this.field_Bb = new EntityShieldEffects((MovingTunnelEntity) (this), true, false, 8);
         this.field_Lb = new tf((MovingTunnelEntity) (this));
         this.field_Hb = 65536;
         this.field_Rb = true;
@@ -186,11 +186,11 @@ final class PlayerShip extends MovingTunnelEntity {
         this.field_vb = false;
         this.field_Fb = false;
         try {
-          this.field_db = new gk((TunnelEntity) (this), se.field_a);
+          this.field_db = new SpatialSoundSource((TunnelEntity) (this), se.field_a);
           this.field_db.field_m = 0;
-          this.field_V = new gk((TunnelEntity) (this), nm.field_F);
+          this.field_V = new SpatialSoundSource((TunnelEntity) (this), BeamSoundSource.field_F);
           this.field_V.field_m = 0;
-          this.field_Cb = new gk((TunnelEntity) (this), di.field_a);
+          this.field_Cb = new SpatialSoundSource((TunnelEntity) (this), di.field_a);
           this.field_Cb.field_m = 12;
           this.field_Bb.field_d = 0;
           this.field_L = 0.0;
@@ -443,7 +443,7 @@ final class PlayerShip extends MovingTunnelEntity {
           if (this.field_Qb > 0) {
             this.field_Qb = this.field_Qb - 1;
           }
-          this.field_Bb.a(this.field_Lb, 3);
+          this.field_Bb.tickShieldEffects(this.field_Lb, 3);
           this.field_Hb = this.field_Hb + 1024;
           if (this.field_Hb > 65536) {
             this.field_Hb = 65536;
@@ -864,7 +864,7 @@ final class PlayerShip extends MovingTunnelEntity {
                 if (this.field_U <= 0) {
                   stackIn_206_2 = d.field_g;
                 } else {
-                  stackIn_206_2 = qj.field_b;
+                  stackIn_206_2 = AccountNameAndFrameSupport.field_b;
                 }
                 da.a(stackIn_205_0, stackIn_205_1, stackIn_206_2, true, (TunnelEntity) (this));
                 if (var32 != 0) {
@@ -934,7 +934,7 @@ final class PlayerShip extends MovingTunnelEntity {
                   this.field_fb = this.field_fb + 1;
                   this.field_Hb = this.field_Hb - 2048;
                   if (null == this.field_wb) {
-                    this.field_wb = new gk((TunnelEntity) (this), sf.field_p, 1, true);
+                    this.field_wb = new SpatialSoundSource((TunnelEntity) (this), ProgressSubmissionRequest.field_p, 1, true);
                   }
                 }
               }
@@ -942,7 +942,7 @@ final class PlayerShip extends MovingTunnelEntity {
               this.field_fb = this.field_fb + 1;
               this.field_Hb = this.field_Hb - 2048;
               if (null == this.field_wb) {
-                this.field_wb = new gk((TunnelEntity) (this), sf.field_p, 1, true);
+                this.field_wb = new SpatialSoundSource((TunnelEntity) (this), ProgressSubmissionRequest.field_p, 1, true);
               }
             }
             if (this.field_eb &&
@@ -962,7 +962,7 @@ final class PlayerShip extends MovingTunnelEntity {
                 if (null != this.field_Y) {
                   break regionExit2;
                 }
-                this.field_Y = new gk((TunnelEntity) (this), th.field_bb, 1, true);
+                this.field_Y = new SpatialSoundSource((TunnelEntity) (this), th.field_bb, 1, true);
                 if (var32 == 0) {
                   break regionExit2;
                 }
@@ -1442,7 +1442,7 @@ final class PlayerShip extends MovingTunnelEntity {
             this.field_jb.a((byte) 34, var3Lifetime1);
             rf.a(param0, 0.015625 * (double)this.field_lb, this.field_pb, this, var3Lifetime1, false);
           }
-          this.field_Bb.a(-96, param0);
+          this.field_Bb.addShieldLight(-96, param0);
           var3_int = 81 % ((param1 + 2) / 62);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1499,7 +1499,7 @@ final class PlayerShip extends MovingTunnelEntity {
           if (!this.field_A.field_y &&
             !this.field_A.field_i &&
             this.field_Qb == 0) {
-            stackIn_13_0 = this.field_Bb.a(0, true, param1, param2);
+            stackIn_13_0 = this.field_Bb.applyDamageThroughShield(0, true, param1, param2);
             return stackIn_13_0;
           }
           stackIn_15_0 = 0.0;
@@ -1571,21 +1571,21 @@ final class PlayerShip extends MovingTunnelEntity {
             this.field_K = 0.0;
             this.field_L = 0.0;
             this.field_z = false;
-            this.field_Bb.field_i.d(209);
-            this.field_Bb.field_g.d(209);
+            this.field_Bb.field_i.queueSpatialSound(209);
+            this.field_Bb.field_g.queueSpatialSound(209);
             var2_intLifetime1 = 0;
             while (true) {
               if (4 > var2_intLifetime1) {
-                this.field_Ab[var2_intLifetime1].field_Q.d(209);
+                this.field_Ab[var2_intLifetime1].field_Q.queueSpatialSound(209);
                 var2_intLifetime1++;
                 if (var9 == 0) {
                   continue;
                 }
               } else {
-                this.field_S.field_Q.d(209);
-                this.field_V.d(209);
-                this.field_db.d(209);
-                this.field_Cb.d(209);
+                this.field_S.field_Q.queueSpatialSound(209);
+                this.field_V.queueSpatialSound(209);
+                this.field_db.queueSpatialSound(209);
+                this.field_Cb.queueSpatialSound(209);
                 this.field_yb = this.field_yb - 1;
                 rc.field_i = rc.field_i + 1;
                 this.field_Qb = 400;
@@ -1702,7 +1702,7 @@ final class PlayerShip extends MovingTunnelEntity {
     }
 
     private final void resetShipWeaponState(byte param0) {
-        this.field_Bb.b(-790952351);
+        this.field_Bb.resetShieldFlare(-790952351);
         this.field_Z = 0;
         this.field_lb = 0;
         this.field_fb = 0;
@@ -2142,7 +2142,7 @@ final class PlayerShip extends MovingTunnelEntity {
             return;
           }
           if (var7_int != 0) {
-            this.field_Bb.a(-96);
+            this.field_Bb.drawShieldOverlay(-96);
           }
           if (null != this.field_A.field_a &&
             var7_int != 0) {
@@ -2163,7 +2163,7 @@ final class PlayerShip extends MovingTunnelEntity {
             this.a(512, true, param1, (byte) 44, IsaacRandom.field_d, this.field_jb, param3, param4, param0, this.field_Kb);
           }
           if (var7_int == 0) {
-            this.field_Bb.a(param3, param1, (byte) 125);
+            this.field_Bb.drawProjectedShieldEffects(param3, param1, (byte) 125);
           }
           if (param2 >= -5) {
             this.collectEntityLights((PrimaryNodeDeque) null, (byte) -40);

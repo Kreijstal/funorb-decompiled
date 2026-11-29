@@ -16,13 +16,13 @@ final class ri {
     final synchronized static long correctedCurrentTimeMillis(int param0) {
         long var1 = System.currentTimeMillis();
         if (var1 < FullscreenNoticeType.field_c) {
-          im.field_d = im.field_d + (FullscreenNoticeType.field_c - var1);
+          AccountAndLogoSupport.field_d = AccountAndLogoSupport.field_d + (FullscreenNoticeType.field_c - var1);
         }
         FullscreenNoticeType.field_c = var1;
         if (param0 != -3) {
           field_a = (String[]) null;
         }
-        return im.field_d + var1;
+        return AccountAndLogoSupport.field_d + var1;
     }
 
     final static void a(IntrusiveNode param0, int param1, IntrusiveNode param2) {

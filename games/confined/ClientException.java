@@ -138,9 +138,9 @@ final class ClientException extends RuntimeException {
     }
 
     final static void a(byte param0) {
-        im.a((byte) -77);
+        AccountAndLogoSupport.resetAccountDialogState((byte) -77);
         if (param0 == 126) {
-          jd.field_c = true;
+          GameEffectAndFrameSupport.field_c = true;
           IntrusiveNode.field_f = true;
           TunnelCamera.field_Z.closeAllDialogs((byte) 109);
           r.a((byte) 97, false, wc.field_jc);
@@ -148,7 +148,7 @@ final class ClientException extends RuntimeException {
         }
         String var2 = (String) null;
         ClientException.rewriteAppletUrlContext(19, (String) null, (java.net.URL) null, (String) null, -53);
-        jd.field_c = true;
+        GameEffectAndFrameSupport.field_c = true;
         IntrusiveNode.field_f = true;
         TunnelCamera.field_Z.closeAllDialogs((byte) 109);
         r.a((byte) 97, false, wc.field_jc);

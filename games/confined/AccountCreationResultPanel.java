@@ -49,7 +49,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(0, GameAppletShell.field_i, -1);
               } else {
                 var5.addActionButton(0, FullscreenStatusDialog.field_nb, 11);
-                var5.addActionButton(param0 + 96, al.field_c, 17);
+                var5.addActionButton(param0 + 96, RememberedLoginMethod.field_c, 17);
               }
             } else {
               var5.addListenerButton(NuclearMissile.field_fb, (WidgetEventListener) (this), false);
@@ -94,7 +94,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           this.field_Fb = false;
         }
         if (this.field_Gb) {
-          GrowableIntArray.a(-66, false, true);
+          GrowableIntArray.showLoginDialog(-66, false, true);
           return;
         }
         try {

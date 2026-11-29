@@ -6,7 +6,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     static String field_E;
     private int field_u;
     private byte[] field_B;
-    static al field_n;
+    static RememberedLoginMethod field_n;
     private byte[] field_p;
     private ArchiveRequest field_y;
     private CursorNodeHashTable field_i;
@@ -132,9 +132,9 @@ final class CachedArchiveSource extends ArchiveProvider {
           try {
             if (var5 != null &&
               var18.length > 2) {
-              al.field_e.reset();
-              al.field_e.update(var5, 0, -2 + var18.length);
-              var6_int = (int)al.field_e.getValue();
+              RememberedLoginMethod.field_e.reset();
+              RememberedLoginMethod.field_e.update(var5, 0, -2 + var18.length);
+              var6_int = (int)RememberedLoginMethod.field_e.getValue();
               if (var6_int != this.field_h.field_l[param2]) {
                 throw new RuntimeException();
               }
@@ -185,9 +185,9 @@ final class CachedArchiveSource extends ArchiveProvider {
         try {
           if (var5 != null &&
             var18.length > 2) {
-            al.field_e.reset();
-            al.field_e.update(var5, 0, var18.length - 2);
-            var6_int = (int)al.field_e.getValue();
+            RememberedLoginMethod.field_e.reset();
+            RememberedLoginMethod.field_e.update(var5, 0, var18.length - 2);
+            var6_int = (int)RememberedLoginMethod.field_e.getValue();
             if (var6_int != this.field_h.field_l[param2]) {
               throw new RuntimeException();
             }
@@ -502,7 +502,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void switchToFullscreenOrPopup(boolean param0, int param1) {
         int var2;
         int var3;
         var3 = Confined.field_J ? 1 : 0;
@@ -760,7 +760,7 @@ final class CachedArchiveSource extends ArchiveProvider {
 
     static {
         field_E = "If you get it right, the bolt of#energy it delivers is devastating.#Do not fly through the explosion!";
-        field_n = new al("usename");
+        field_n = new RememberedLoginMethod("usename");
         field_F = "Extra lives";
         field_A = new int[]{0, 0, 0, 65536, 0, 0, 0, 65536, 0, 0, 0, 65536};
         field_z = new int[]{-1, -1, -1, -1, -1, -1, -1, -1, 85, 80, 84, -1, 91, -1, -1, -1, 81, 82, 86, -1, -1, -1, -1, -1, -1, -1, -1, 13, -1, -1, -1, -1, 83, 104, 105, 103, 102, 96, 98, 97, 99, -1, -1, -1, -1, -1, -1, -1, 25, 16, 17, 18, 19, 20, 21, 22, 23, 24, -1, -1, -1, -1, -1, -1, -1, 48, 68, 66, 50, 34, 51, 52, 53, 39, 54, 55, 56, 70, 69, 40, 41, 32, 35, 49, 36, 38, 67, 33, 65, 37, 64, -1, -1, -1, -1, -1, 228, 231, 227, 233, 224, 219, 225, 230, 226, 232, 89, 87, -1, 88, 229, 90, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, -1, -1, -1, 101, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 100, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1};

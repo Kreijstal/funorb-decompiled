@@ -99,7 +99,7 @@ final class qh extends DefaultTextWidgetRenderer {
         GameMenuOption dupTemp$2 = null;
         GameMenuOption var11 = null;
         int var7 = Confined.field_J ? 1 : 0;
-        al.field_d = pa.field_c ? 1 : 0;
+        RememberedLoginMethod.field_d = pa.field_c ? 1 : 0;
         GameMenuDialog var8 = new GameMenuDialog(7);
         GameMenuDialog var10 = var8;
         var10.field_b = 277;

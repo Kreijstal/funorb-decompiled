@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class im {
+final class AccountAndLogoSupport {
     static boolean field_c;
     static int field_b;
     static long field_d;
@@ -14,7 +14,7 @@ final class im {
         field_a = null;
     }
 
-    final static void a(byte param0) {
+    final static void resetAccountDialogState(byte param0) {
         DropTargetWidgetContainer.field_K = false;
         IntrusiveNode.field_f = false;
         if (param0 >= -58) {
@@ -25,7 +25,7 @@ final class im {
         ModalDialog.field_Q = ml.field_a;
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean matchesLocalDisplayName(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         CharSequence var3 = null;
@@ -53,7 +53,7 @@ final class im {
         }
     }
 
-    final static void b(byte param0) {
+    final static void buildStartupLogoGlowSprite(byte param0) {
         RgbSprite var1 = null;
         RgbSprite var3 = null;
         int var4 = 0;

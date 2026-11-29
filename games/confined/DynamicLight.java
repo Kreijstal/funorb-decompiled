@@ -50,7 +50,7 @@ final class DynamicLight extends IntrusiveNode {
               field_s = (String[]) null;
             }
             if (null == kl.field_G &&
-              !ShockwaveBlast.a(param0, (byte) 17)) {
+              !ShockwaveBlast.pollAccountConnection(param0, (byte) 17)) {
               stackIn_6_0 = -1;
               return stackIn_6_0;
             }
@@ -68,7 +68,7 @@ final class DynamicLight extends IntrusiveNode {
               lk.field_d = ModalDialog.field_U;
             }
             if (lk.field_d == ModalDialog.field_U &&
-              ProgressDialog.a(1, (byte) 118)) {
+              ProgressDialog.pollIncomingBytes(1, (byte) 118)) {
               var6_int = e.field_c.readUnsignedByte(32);
               if (var6_int == 0) {
                 lk.field_d = tb.field_a;
@@ -80,7 +80,7 @@ final class DynamicLight extends IntrusiveNode {
               e.field_c.position = 0;
             }
             if (lk.field_d == tb.field_a &&
-              ProgressDialog.a(8, (byte) -120)) {
+              ProgressDialog.pollIncomingBytes(8, (byte) -120)) {
               uh.field_b = e.field_c.readLong((byte) -68);
               e.field_c.position = 0;
               wb.writeLoginPacket(param3, PacketBuffer.field_o, param0, 25444, param1);
@@ -88,7 +88,7 @@ final class DynamicLight extends IntrusiveNode {
             }
             boolean decompiledFrameRemainder0 = true;
             if (lk.field_d == ValidationStatusWidget.field_ab &&
-              ProgressDialog.a(1, (byte) 8)) {
+              ProgressDialog.pollIncomingBytes(1, (byte) 8)) {
               var6_intLifetime1 = e.field_c.readUnsignedByte(32);
               WeightedObjectCache.field_e = null;
               e.field_c.position = 0;

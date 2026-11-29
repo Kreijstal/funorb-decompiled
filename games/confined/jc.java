@@ -14,7 +14,7 @@ final class jc {
         int var1 = 0;
         int var1Lifetime1;
         if (EncodedNameLoginCredentials.field_i == -1) {
-          if (!ProgressDialog.a(1, (byte) -78)) {
+          if (!ProgressDialog.pollIncomingBytes(1, (byte) -78)) {
             return false;
           }
           EncodedNameLoginCredentials.field_i = e.field_c.readUnsignedByte(32);
@@ -22,13 +22,13 @@ final class jc {
         }
         if (EncodedNameLoginCredentials.field_i != -2) {
           var1 = -122 / ((param0 + 9) / 57);
-          return ProgressDialog.a(EncodedNameLoginCredentials.field_i, (byte) 43);
+          return ProgressDialog.pollIncomingBytes(EncodedNameLoginCredentials.field_i, (byte) 43);
         }
-        if (ProgressDialog.a(2, (byte) -111)) {
+        if (ProgressDialog.pollIncomingBytes(2, (byte) -111)) {
           EncodedNameLoginCredentials.field_i = e.field_c.readUnsignedShort((byte) 25);
           e.field_c.position = 0;
           var1Lifetime1 = -122 / ((param0 + 9) / 57);
-          return ProgressDialog.a(EncodedNameLoginCredentials.field_i, (byte) 43);
+          return ProgressDialog.pollIncomingBytes(EncodedNameLoginCredentials.field_i, (byte) 43);
         }
         return false;
     }

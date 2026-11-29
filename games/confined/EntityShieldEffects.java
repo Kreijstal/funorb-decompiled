@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ek {
+final class EntityShieldEffects {
     boolean field_l;
-    gk field_i;
+    SpatialSoundSource field_i;
     private int field_a;
     static String field_e;
-    gk field_g;
+    SpatialSoundSource field_g;
     static String field_k;
     private boolean field_f;
     private MovingTunnelEntity field_n;
@@ -19,7 +19,7 @@ final class ek {
     int field_b;
     private DynamicLight field_j;
 
-    final void a(tf param0, int param1) {
+    final void tickShieldEffects(tf param0, int param1) {
         int stackIn_6_0 = 0;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
@@ -77,7 +77,7 @@ final class ek {
         }
     }
 
-    private final void a(boolean param0, byte param1) {
+    private final void spawnShieldParticles(boolean param0, byte param1) {
         int var5 = 0;
         double var6 = 0.0;
         double var8 = 0.0;
@@ -85,7 +85,7 @@ final class ek {
         double var12 = 0.0;
         double var14 = 0.0;
         double var16 = 0.0;
-        gk var20 = null;
+        SpatialSoundSource var20 = null;
         int var18 = Confined.field_J ? 1 : 0;
         int var3 = (int)(1024.0 * this.field_n.field_C * this.field_n.field_C);
         kl var4 = new kl(this.field_n.field_A, this.field_n.field_E, this.field_n.field_t, this.field_n.field_D, 1.0, var3, this.field_f ? mm.field_gb : mm.field_cb, param0);
@@ -104,20 +104,20 @@ final class ek {
           var4.field_M[var5] = var6 * var16;
         }
         if (param1 == -39) {
-          var20 = new gk(var4, this.field_f ? TextHotspotBounds.field_o : AchievementUnlockEvent.field_q, 0);
+          var20 = new SpatialSoundSource(var4, this.field_f ? TextHotspotBounds.field_o : AchievementUnlockEvent.field_q, 0);
           var20.field_w = 2.0 * this.field_n.field_C;
           var4.field_J = var20;
           ri.a(this.field_n, param1 ^ -39, var4);
           return;
         }
-        this.a(false, (byte) 87);
-        gk var19 = new gk(var4, this.field_f ? TextHotspotBounds.field_o : AchievementUnlockEvent.field_q, 0);
+        this.spawnShieldParticles(false, (byte) 87);
+        SpatialSoundSource var19 = new SpatialSoundSource(var4, this.field_f ? TextHotspotBounds.field_o : AchievementUnlockEvent.field_q, 0);
         var19.field_w = 2.0 * this.field_n.field_C;
         var4.field_J = var19;
         ri.a(this.field_n, param1 ^ -39, var4);
     }
 
-    final void a(int param0) {
+    final void drawShieldOverlay(int param0) {
         RgbSprite stackIn_7_0;
         int stackIn_7_1;
         int stackIn_7_2;
@@ -391,9 +391,9 @@ final class ek {
         return;
     }
 
-    final double a(int param0, boolean param1, boolean param2, double param3) {
+    final double applyDamageThroughShield(int param0, boolean param1, boolean param2, double param3) {
         if (this.field_d > 0) {
-          return this.a(param0 + 1600765283, param1, param3, (int)(param3 * 4096.0), param2);
+          return this.absorbDamageWithShield(param0 + 1600765283, param1, param3, (int)(param3 * 4096.0), param2);
         }
         if (param0 == this.field_c) {
           this.field_n.d(param0 ^ 10797);
@@ -401,7 +401,7 @@ final class ek {
         return param3;
     }
 
-    final static boolean a(int param0, int param1, boolean param2, int param3) {
+    final static boolean rankingRowPrecedes(int param0, int param1, boolean param2, int param3) {
         int var4;
         int var5;
         int var4Lifetime1;
@@ -422,7 +422,7 @@ final class ek {
             return false;
           }
           if (param0 >= -77) {
-            ek.c(-125);
+            EntityShieldEffects.newEmptyProgressValues(-125);
           }
           var4 = oc.field_m[param3] + SingleChildWidgetContainer.field_I[param3] + LoginCredentials.field_b[param3];
           var5 = LoginCredentials.field_b[param1] + (SingleChildWidgetContainer.field_I[param1] + oc.field_m[param1]);
@@ -457,7 +457,7 @@ final class ek {
           }
           return !(param3 >= param1);
         }
-        ek.c(-125);
+        EntityShieldEffects.newEmptyProgressValues(-125);
         var4Lifetime2 = oc.field_m[param3] + SingleChildWidgetContainer.field_I[param3] + LoginCredentials.field_b[param3];
         var5Lifetime2 = LoginCredentials.field_b[param1] + (SingleChildWidgetContainer.field_I[param1] + oc.field_m[param1]);
         if (var4Lifetime2 < var5Lifetime2) {
@@ -482,7 +482,7 @@ final class ek {
         field_k = null;
     }
 
-    final void a(TunnelCamera param0, double param1, byte param2) {
+    final void drawProjectedShieldEffects(TunnelCamera param0, double param1, byte param2) {
         int stackIn_10_0 = 0;
         RgbSprite[] stackIn_19_0 = null;
         RgbSprite stackIn_21_0;
@@ -525,7 +525,7 @@ final class ek {
           var7 = (int)((double)this.field_o * var5_double / 16.0);
           var8 = (int)((double)this.field_a * var5_double / 16.0);
           if (param2 != 125) {
-            ek.clearStaticReferences((byte) -7);
+            EntityShieldEffects.clearStaticReferences((byte) -7);
           }
           if (this.field_l &&
             this.field_f) {
@@ -606,7 +606,7 @@ final class ek {
         }
     }
 
-    final void a(int param0, PrimaryNodeDeque param1) {
+    final void addShieldLight(int param0, PrimaryNodeDeque param1) {
         int var3_int = 0;
         int stackIn_8_0 = 0;
         DynamicLight stackIn_13_0 = null;
@@ -619,7 +619,7 @@ final class ek {
         RuntimeException var3 = null;
         try {
           if (param0 > -83) {
-            ek.c(-81);
+            EntityShieldEffects.newEmptyProgressValues(-81);
           }
           if (this.field_l) {
             stackIn_8_0 = (this.field_f) ? 1 : 0;
@@ -658,7 +658,7 @@ final class ek {
         }
     }
 
-    final void b(int param0) {
+    final void resetShieldFlare(int param0) {
         this.field_m = 0;
         this.field_a = 0;
         this.field_o = 0;
@@ -667,7 +667,7 @@ final class ek {
         }
     }
 
-    final static int[] c(int param0) {
+    final static int[] newEmptyProgressValues(int param0) {
         if (param0 != 16317) {
           field_e = (String) null;
           return new int[8];
@@ -675,7 +675,7 @@ final class ek {
         return new int[8];
     }
 
-    private final double a(int param0, boolean param1, double param2, int param3, boolean param4) {
+    private final double absorbDamageWithShield(int param0, boolean param1, double param2, int param3, boolean param4) {
         int stackIn_4_1 = 0;
         int stackIn_5_2 = 0;
         int stackIn_12_1 = 0;
@@ -715,7 +715,7 @@ final class ek {
           }
           param2 = param2 * ((double)(-this.field_d) / (double)var7);
           this.field_d = 0;
-          this.a(param1, (byte) -39);
+          this.spawnShieldParticles(param1, (byte) -39);
           this.field_o = this.field_o + 4096;
           if (!param4) {
             stackIn_29_1 = 4;
@@ -726,7 +726,7 @@ final class ek {
           return param2;
         }
         var8 = (tf) null;
-        this.a((tf) null, -72);
+        this.tickShieldEffects((tf) null, -72);
         var7Lifetime1 = (int)(0.5 + Math.pow(0.5, (double)this.field_b / 4.0) * (double)param3);
         if (0 >= this.field_d) {
           return 0.0;
@@ -744,7 +744,7 @@ final class ek {
         }
         param2 = param2 * ((double)(-this.field_d) / (double)var7Lifetime1);
         this.field_d = 0;
-        this.a(param1, (byte) -39);
+        this.spawnShieldParticles(param1, (byte) -39);
         this.field_o = this.field_o + 4096;
         if (!param4) {
           stackIn_17_1 = 4;
@@ -755,7 +755,7 @@ final class ek {
         return param2;
     }
 
-    ek(MovingTunnelEntity param0, boolean param1, boolean param2, int param3) {
+    EntityShieldEffects(MovingTunnelEntity param0, boolean param1, boolean param2, int param3) {
         this.field_l = false;
         this.field_d = 65536;
         this.field_o = 0;
@@ -767,10 +767,10 @@ final class ek {
           this.field_h = param2 ? true : false;
           this.field_b = param3;
           this.field_j = new DynamicLight(param0);
-          this.field_i = new gk(param0, !param1 ? HuffmanDecoder.field_b : DisplayMode.field_b);
+          this.field_i = new SpatialSoundSource(param0, !param1 ? HuffmanDecoder.field_b : DisplayMode.field_b);
           this.field_i.field_w = param0.field_C;
           this.field_i.field_m = 0;
-          this.field_g = new gk(param0, DelayedServerPacket.field_p);
+          this.field_g = new SpatialSoundSource(param0, DelayedServerPacket.field_p);
           this.field_g.field_w = param0.field_C;
           this.field_g.field_m = 0;
         } catch (RuntimeException runtimeException) {

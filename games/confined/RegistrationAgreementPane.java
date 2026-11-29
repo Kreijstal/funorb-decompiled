@@ -5,7 +5,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
     private InteractiveWidget field_Q;
     private RichTextWidget field_R;
     private AccountCreationResultPanel field_O;
-    static al field_T;
+    static RememberedLoginMethod field_T;
     static int field_H;
     static int[] field_U;
     static String field_P;
@@ -102,7 +102,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
 
     private final String getAgreementLinkOpeningTag(int param0) {
         if (param0 != -99) {
-          field_T = (al) null;
+          field_T = (RememberedLoginMethod) null;
           return "<u=2164A2><col=2164A2>";
         }
         return "<u=2164A2><col=2164A2>";
@@ -304,7 +304,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
     }
 
     static {
-        field_T = new al("email");
+        field_T = new RememberedLoginMethod("email");
         field_U = new int[]{4, 11, 6, 8};
         field_P = "Shield restored";
         field_H = 64;

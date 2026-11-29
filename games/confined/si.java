@@ -104,10 +104,10 @@ final class si {
           while (true) {
             var3 = param1.requestFullscreenExit(param0, -89);
             while (0 == var3.status) {
-              jd.sleepMillis(1, 10L);
+              GameEffectAndFrameSupport.sleepMillis(1, 10L);
             }
             if (var3.status != 1) {
-              jd.sleepMillis(1, 100L);
+              GameEffectAndFrameSupport.sleepMillis(1, 100L);
               continue;
             }
             break;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jd {
+final class GameEffectAndFrameSupport {
     static int[] field_d;
     static ResourceArchive field_b;
     static int[] field_h;
@@ -23,7 +23,7 @@ final class jd {
         field_h = null;
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, boolean param4) {
+    final static RgbSprite[] createSolidNineSliceFrame(int param0, int param1, int param2, int param3, boolean param4) {
         RgbSprite[] var6 = new RgbSprite[9];
         RgbSprite[] var5 = var6;
         RgbSprite dupTemp$0 = ChargeCannonProjectile.createSolidSquareSprite(param3, true, param2);

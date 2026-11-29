@@ -85,7 +85,7 @@ final class ChargeCannonProjectile extends HomingProjectile {
             this.field_W = param1.a(this.field_K / var7_double, this.field_G / var7_double, this.field_L / var7_double, false);
           }
           ProgressMarkerRequest.a((int)(param3 * 96.0), -125, vm.field_cb, param1);
-          new gk((TunnelEntity) (this), pn.field_k).field_w = 8.0 * param3;
+          new SpatialSoundSource((TunnelEntity) (this), pn.field_k).field_w = 8.0 * param3;
           this.field_ib = param3 * 32.0;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "wm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
@@ -167,7 +167,7 @@ final class ChargeCannonProjectile extends HomingProjectile {
     }
 
     final void handleDestruction(int param0) {
-        ShockwaveBlast var2 = new ShockwaveBlast((TunnelEntity) (this), 6.0, 0.3, 0.0003, jd.field_a);
+        ShockwaveBlast var2 = new ShockwaveBlast((TunnelEntity) (this), 6.0, 0.3, 0.0003, GameEffectAndFrameSupport.field_a);
         var2.field_M.field_w = this.field_C / 0.4 * 4.0;
         ri.a((IntrusiveNode) (this), 0, var2);
         if (param0 != 26402) {
@@ -212,7 +212,7 @@ final class ChargeCannonProjectile extends HomingProjectile {
         }
     }
 
-    final static byte[] a(String param0, byte param1) {
+    final static byte[] readLocalizedGameTextBytes(String param0, byte param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

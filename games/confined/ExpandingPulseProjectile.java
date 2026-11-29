@@ -6,7 +6,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
     private DynamicLight field_ab;
     static String[] field_db;
     static TunnelEntity field_gb;
-    private gk field_eb;
+    private SpatialSoundSource field_eb;
     static PrimaryNodeDeque field_fb;
     static int field_cb;
 
@@ -72,7 +72,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
           if (var16 < param5) {
             var19 = (var18 << 4) - param12;
             var20 = (var16 << param4) / param6;
-            var21 = jd.field_d[var20] * param10 >> 15;
+            var21 = GameEffectAndFrameSupport.field_d[var20] * param10 >> 15;
             var22 = var18 + (var19 * var21 + 131072 >> 18);
             if (var22 > 639) {
               var22 = 639;
@@ -82,7 +82,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
               var23 = 0;
             }
             var24 = SoftwareRasterizer.field_h[var23 * 640 + var22];
-            var25 = 64 + (jd.field_h[var20] * param10 >> 17);
+            var25 = 64 + (GameEffectAndFrameSupport.field_h[var20] * param10 >> 17);
             if (var25 < 0) {
               var25 = -var25;
             }
@@ -109,7 +109,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
           if (var16Lifetime1 < param5) {
             var19Lifetime1 = (var18Lifetime1 << 4) - param12;
             var20Lifetime1 = (var16Lifetime1 << param4) / param6;
-            var21Lifetime1 = jd.field_d[var20Lifetime1] * param10 >> 15;
+            var21Lifetime1 = GameEffectAndFrameSupport.field_d[var20Lifetime1] * param10 >> 15;
             var22Lifetime1 = var18Lifetime1 + (var19Lifetime1 * var21Lifetime1 + 131072 >> 18);
             if (var22Lifetime1 < 0) {
               var22Lifetime1 = 0;
@@ -119,7 +119,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
               var23Lifetime1 = 0;
             }
             var24Lifetime1 = SoftwareRasterizer.field_h[var23Lifetime1 * 640 + var22Lifetime1];
-            var25Lifetime1 = 64 + (jd.field_h[var20Lifetime1] * param10 >> 17);
+            var25Lifetime1 = 64 + (GameEffectAndFrameSupport.field_h[var20Lifetime1] * param10 >> 17);
             if (var25Lifetime1 < 0) {
               var25Lifetime1 = -var25Lifetime1;
             }
@@ -426,7 +426,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
           if (var16 < param5) {
             var19 = (var18 << 4) - param12;
             var20 = (var16 << param4) / param6;
-            var21 = jd.field_d[var20] * param10 >> 15;
+            var21 = GameEffectAndFrameSupport.field_d[var20] * param10 >> 15;
             var22 = var18 + (var19 * var21 + 131072 >> 18);
             if (var22 > 639) {
               var22 = 639;
@@ -436,7 +436,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
               var23 = 375;
             }
             var24 = SoftwareRasterizer.field_h[var23 * 640 + var22];
-            var25 = 64 + (jd.field_h[var20] * param10 >> 17);
+            var25 = 64 + (GameEffectAndFrameSupport.field_h[var20] * param10 >> 17);
             if (var25 < 0) {
               throw new Error();
             }
@@ -463,7 +463,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
           if (var16Lifetime1 < param5) {
             var19Lifetime1 = (var18Lifetime1 << 4) - param12;
             var20Lifetime1 = (var16Lifetime1 << param4) / param6;
-            var21Lifetime1 = jd.field_d[var20Lifetime1] * param10 >> 15;
+            var21Lifetime1 = GameEffectAndFrameSupport.field_d[var20Lifetime1] * param10 >> 15;
             var22Lifetime1 = var18Lifetime1 + (var19Lifetime1 * var21Lifetime1 + 131072 >> 18);
             if (var22Lifetime1 < 0) {
               var22Lifetime1 = 0;
@@ -473,7 +473,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
               var23Lifetime1 = 375;
             }
             var24Lifetime1 = SoftwareRasterizer.field_h[var23Lifetime1 * 640 + var22Lifetime1];
-            var25Lifetime1 = 64 + (jd.field_h[var20Lifetime1] * param10 >> 17);
+            var25Lifetime1 = 64 + (GameEffectAndFrameSupport.field_h[var20Lifetime1] * param10 >> 17);
             if (var25Lifetime1 < 0) {
               var25Lifetime1 = -var25Lifetime1;
             }
@@ -548,7 +548,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
           }
           this.field_bb = 1.0 * param3;
           ProgressMarkerRequest.a((int)(param3 * 96.0), 109, fg.field_mb, param1);
-          this.field_eb = new gk((TunnelEntity) (this), LightningArc.field_pb);
+          this.field_eb = new SpatialSoundSource((TunnelEntity) (this), LightningArc.field_pb);
           this.field_eb.field_w = 8.0 * this.field_bb;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "il.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');

@@ -124,7 +124,7 @@ final class CipherPacketBuffer extends PacketBuffer {
                 DampedProjectile.field_R = true;
               }
             }
-            nm.field_I = RichTextLayout.field_t;
+            BeamSoundSource.field_I = RichTextLayout.field_t;
             he.field_f = AcceleratingProjectile.field_Q;
           }
           DefaultTextWidgetRenderer.field_o = param1;
@@ -133,7 +133,7 @@ final class CipherPacketBuffer extends PacketBuffer {
             GameSession.field_D) {
             LightningArc.field_qb = 0;
             he.field_f = AcceleratingProjectile.field_Q;
-            nm.field_I = RichTextLayout.field_t;
+            BeamSoundSource.field_I = RichTextLayout.field_t;
           }
           if (DampedProjectile.field_R &&
             LightningArc.field_qb == qa.field_f) {

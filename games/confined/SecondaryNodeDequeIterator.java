@@ -91,16 +91,16 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return var1;
     }
 
-    final static al readRememberedLoginMethod(java.applet.Applet param0, int param1) {
+    final static RememberedLoginMethod readRememberedLoginMethod(java.applet.Applet param0, int param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
-        al[] var3 = null;
+        RememberedLoginMethod[] var3 = null;
         int var4 = 0;
-        al var5 = null;
+        RememberedLoginMethod var5 = null;
         int var6 = 0;
-        al stackIn_3_0 = null;
-        al stackIn_9_0 = null;
-        al stackIn_12_0 = null;
+        RememberedLoginMethod stackIn_3_0 = null;
+        RememberedLoginMethod stackIn_9_0 = null;
+        RememberedLoginMethod stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -123,7 +123,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
               return stackIn_12_0;
             }
             var5 = var3[var4];
-            if (!var5.a(var2, -5851)) {
+            if (!var5.matchesLoginMethodToken(var2, -5851)) {
               var4++;
               continue;
             }

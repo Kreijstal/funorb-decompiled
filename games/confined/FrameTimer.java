@@ -145,7 +145,7 @@ abstract class FrameTimer {
         }
         long var4 = this.getDelayMillis(10);
         if (var4 > 0L) {
-          jd.sleepMillis(1, var4);
+          GameEffectAndFrameSupport.sleepMillis(1, var4);
         }
         return this.advanceTicks(-25, param1);
     }

@@ -81,7 +81,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
           if (null == kl.field_G &&
-            !ShockwaveBlast.a(false, (byte) 17)) {
+            !ShockwaveBlast.pollAccountConnection(false, (byte) 17)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;
           }
@@ -141,7 +141,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
             lk.field_d = ReflectionCheckRequest.field_p;
           }
           if (ReflectionCheckRequest.field_p == lk.field_d &&
-            ProgressDialog.a(1, (byte) -119)) {
+            ProgressDialog.pollIncomingBytes(1, (byte) -119)) {
             var9Lifetime1 = e.field_c.readUnsignedByte(32);
             e.field_c.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -158,7 +158,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
                 return stackIn_29_0;
               }
               if (99 == var9Lifetime1) {
-                ProgressDialog.a(QuickChatPhraseDefinition.c(-30316), (byte) 16);
+                ProgressDialog.pollIncomingBytes(QuickChatPhraseDefinition.c(-30316), (byte) 16);
                 IntArrayReadRequest.field_o = new Boolean(DraggableWidgetContainer.a((byte) -73, e.field_c));
                 e.field_c.position = 0;
               } else {
@@ -170,10 +170,10 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           }
           if (lk.field_d == LabeledWidgetContainer.field_M) {
             var9Lifetime2 = 2;
-            if (ProgressDialog.a(var9Lifetime2, (byte) -126)) {
+            if (ProgressDialog.pollIncomingBytes(var9Lifetime2, (byte) -126)) {
               var10Lifetime1 = e.field_c.readUnsignedShort((byte) 25);
               e.field_c.position = 0;
-              if (ProgressDialog.a(var10Lifetime1, (byte) 49)) {
+              if (ProgressDialog.pollIncomingBytes(var10Lifetime1, (byte) 49)) {
                 var11 = TextLayout.field_g.length;
                 for (var12 = 0; var11 > var12; var12++) {
                   TextLayout.field_g[var12] = e.field_c.readPrefixedString((byte) 31);

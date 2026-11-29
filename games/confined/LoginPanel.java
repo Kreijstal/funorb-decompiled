@@ -228,7 +228,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        al var9 = null;
+        RememberedLoginMethod var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {
@@ -264,7 +264,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           } else {
             this.field_V = new InteractiveWidget(aa.field_a, (WidgetEventListener) null);
-            this.field_U = new InteractiveWidget(al.field_c, (WidgetEventListener) null);
+            this.field_U = new InteractiveWidget(RememberedLoginMethod.field_c, (WidgetEventListener) null);
             this.field_T.field_L = false;
           }
           this.field_T.field_n = (WidgetRenderer) ((Object) new db(10000536));
@@ -302,7 +302,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             var8 = GameSession.field_p;
           } else {
             if (CachedArchiveSource.field_n == var9) {
-              var8 = nm.field_D;
+              var8 = BeamSoundSource.field_D;
             }
           }
           dupTemp$0 = new LabeledWidgetContainer(10, this.field_m, this.field_F - 20, 25, this.field_T, false, 80, 3, var7, 16777215, var8);

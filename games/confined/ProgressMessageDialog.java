@@ -173,7 +173,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             }
           } else {
             var6.addActionButton(0, FullscreenStatusDialog.field_nb, 11);
-            var6.addActionButton(0, al.field_c, 17);
+            var6.addActionButton(0, RememberedLoginMethod.field_c, 17);
           }
           if (3 == param1) {
             var6.addActionButton(0, ui.field_d, 7);

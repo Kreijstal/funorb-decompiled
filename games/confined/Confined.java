@@ -57,7 +57,7 @@ public final class Confined extends NetworkGameClient {
           dd.clearStaticReferences();
           GameSession.clearGameSessionGlobals(0);
           PrimaryNodeDeque.clearStaticReferences(103);
-          eg.clearStaticReferences((byte) 80);
+          AnimatedStoryPanel.clearStaticReferences((byte) 80);
           sg.resetStaticState((byte) 109);
           TunnelEntity.clearDeclaredStaticReferences((byte) 45);
           rd.clearDeclaredStaticReferences(-122);
@@ -81,9 +81,9 @@ public final class Confined extends NetworkGameClient {
           mm.clearDeclaredStaticReferences(-27552);
           PlayerShip.clearPlayerShipGlobals(-1);
           WingPod.clearDeclaredStaticReferences(0);
-          ek.clearStaticReferences((byte) -93);
+          EntityShieldEffects.clearStaticReferences((byte) -93);
           tf.clearStaticReferences(58);
-          gk.clearStaticReferences(14714);
+          SpatialSoundSource.clearStaticReferences(14714);
           u.clearStaticReferences((byte) -118);
           SpriteGeometry.clearStaticReferences(-1444);
           TriangleRasterizer.clearStaticReferences();
@@ -142,7 +142,7 @@ public final class Confined extends NetworkGameClient {
           ue.clearDeclaredStaticReferences(param0 - 152);
           GameMenuOption.clearStaticReferences(true);
           MenuSelectionInput.clearStaticReferences((byte) 46);
-          qj.b(0);
+          AccountNameAndFrameSupport.b(0);
           SynthesizerVoice.clearStaticReferences();
           VorbisSample.clearStaticReferences();
           VorbisFloor.clearStaticReferences();
@@ -170,14 +170,14 @@ public final class Confined extends NetworkGameClient {
           DiskArchiveRequest.clearStaticReferences((byte) 81);
           CachedArchiveSource.clearDeclaredStaticReferences(-125);
           BoundedRandomAccessFile.clearStaticReferences(param0 - 191);
-          im.clearStaticReferences(false);
+          AccountAndLogoSupport.clearStaticReferences(false);
           ArchiveRequest.clearStaticReferences(-114);
           IsaacRandom.resetStaticState(-1);
           IntHashTable.clearStaticReferences(false);
           ByteStorage.clearStaticReferences(param0 ^ param0);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences(79);
-          jd.clearStaticReferences((byte) -38);
+          GameEffectAndFrameSupport.clearStaticReferences((byte) -38);
           FullscreenStatusDialog.clearStaticReferences((byte) 122);
           ml.clearStaticReferences(param0 ^ -193);
           DefaultTextWidgetRenderer.b(param0 - 193);
@@ -224,7 +224,7 @@ public final class Confined extends NetworkGameClient {
           vl.clearStaticReferences(-14578);
           DisplayMode.clearStaticReferences((byte) 123);
           ProjectedBeam.clearStaticReferences(12259);
-          nm.h(3981);
+          BeamSoundSource.h(3981);
           r.clearStaticReferences(107);
           lk.clearStaticReferences(false);
           WhirlpoolHasher.clearStaticReferences((byte) -122);
@@ -272,14 +272,14 @@ public final class Confined extends NetworkGameClient {
           MatchStatisticsRequest.clearMatchStatisticsStatics(true);
           ArchiveLoadStep.clearLoadStepStatisticsScratch((byte) -114);
           ProgressMarkerRequest.a((byte) -3);
-          sf.clearStaticReferences(92);
+          ProgressSubmissionRequest.clearStaticReferences(92);
           AccountRequestState.releaseStatics(-340);
           AccountServiceResult.clearStaticReferences(-116);
           vj.clearStaticReferences((byte) 125);
           ej.a(true);
           DelayedServerPacket.clearStaticReferences(true);
           DialogMessagePane.releaseDeclaredStaticReferences(97);
-          al.clearStaticReferences((byte) 73);
+          RememberedLoginMethod.clearStaticReferences((byte) 73);
           EncodedNameLoginCredentials.clearEncodedNameLoginStatics(-12875);
           AlternateNameLoginCredentials.resetStaticState(89);
           EmailLoginCredentials.clearEmailLoginStatics(false);
@@ -343,7 +343,7 @@ public final class Confined extends NetworkGameClient {
         int stackIn_11_1 = 0;
         boolean stackIn_12_2 = false;
         RuntimeException decompiledCaughtException = null;
-        sf var2 = null;
+        ProgressSubmissionRequest var2 = null;
         int var2_int = 0;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -384,7 +384,7 @@ public final class Confined extends NetworkGameClient {
             }
             if (!CachedArchiveSource.a(true)) {
               do {
-                var2 = (sf) (DebouncedFieldValidator.field_c.removeFirst(param0 ^ -2));
+                var2 = (ProgressSubmissionRequest) (DebouncedFieldValidator.field_c.removeFirst(param0 ^ -2));
                 if (var2 == null) {
                   if (var3 == 0) {
                     break;
@@ -651,7 +651,7 @@ public final class Confined extends NetworkGameClient {
           SoftwareRasterizer.field_l = 480;
           SoftwareRasterizer.resetClip();
           if (rm.field_f != null) {
-            rm.field_f.a((byte) 121);
+            rm.field_f.drawStoryPanel((byte) 121);
             decompiledFrameRemainder1 = (var23 != 0);
           }
           if (decompiledFrameRemainder1) {
@@ -669,7 +669,7 @@ public final class Confined extends NetworkGameClient {
               PrimaryNodeDeque.a(PlayerEnergyBolt.field_db, 128, (byte) -30, 384, 17, HighscoresRequest.field_v.field_B.field_ab);
             }
             if (HighscoresRequest.field_v.field_B.field_cb) {
-              EditableTextField.a(8, ek.field_k, 10, param0 ^ -55445, 432);
+              EditableTextField.a(8, EntityShieldEffects.field_k, 10, param0 ^ -55445, 432);
             }
             if (HighscoresRequest.field_v.field_B.field_eb) {
               EditableTextField.a(48, kc.field_r, 11, -4245, 432);
@@ -775,7 +775,7 @@ public final class Confined extends NetworkGameClient {
             }
           }
           if (vl.field_b) {
-            SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 256 - eg.field_i);
+            SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 256 - AnimatedStoryPanel.field_i);
           }
           boolean decompiledSharedTail0 = !(ka.k(-58));
           if (!decompiledSharedTail0) {
@@ -1014,7 +1014,7 @@ public final class Confined extends NetworkGameClient {
           if (pn.field_a == null) {
             jc.a(GrowableIntArray.field_a, 10265, 60.0f);
             this.renderClientFrame(51200);
-            db.field_w = nm.a(ih.field_d, "achievements", param0 + 96, "");
+            db.field_w = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "achievements", param0 + 96, "");
             kn.field_g = ProgressMessageDialog.a(false, "unachieved", "basic", pb.field_e);
             var2_ref = ProgressMessageDialog.a(false, "orbcoin", "basic", pb.field_e);
             PcmOutputWorker.field_h = new RgbSprite(20, 20);
@@ -1024,43 +1024,43 @@ public final class Confined extends NetworkGameClient {
             var2_ref2 = null;
             pn.field_a = bj.a("", ih.field_d, EditableTextField.field_U, "fonts_bottomheavy16", (byte) 38);
             TunnelCamera.field_I = bj.a("", ih.field_d, EditableTextField.field_U, "fonts_bottomheavy32", (byte) 38);
-            FullscreenStatusDialog.field_mb = nm.a(ih.field_d, "shields_friend_small", param0 + 96, "");
+            FullscreenStatusDialog.field_mb = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "shields_friend_small", param0 + 96, "");
             IntrusiveNodeHashTable.field_h = f.a(8364, FullscreenStatusDialog.field_mb, 96);
-            uc.field_U = nm.a(ih.field_d, "shields_enemy_small", 1, "");
-            DiskCacheWorker.field_e = nm.a(ih.field_d, "shields_enemy_large", param0 + 96, "");
+            uc.field_U = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "shields_enemy_small", 1, "");
+            DiskCacheWorker.field_e = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "shields_enemy_large", param0 + 96, "");
             jc.a(GrowableIntArray.field_a, 10265, 63.0f);
             this.renderClientFrame(51200);
-            pn.field_l = nm.a(ih.field_d, "shields_invincible_state", 1, "");
+            pn.field_l = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "shields_invincible_state", 1, "");
             ByteArrayPoolSupport.field_d = f.a(8364, pn.field_l, 96);
             jc.a(GrowableIntArray.field_a, 10265, 66.0f);
             this.renderClientFrame(51200);
-            DropTargetWidgetContainer.field_M = nm.a(ih.field_d, "shields_invincible_flash_small", 1, "");
+            DropTargetWidgetContainer.field_M = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "shields_invincible_flash_small", 1, "");
             ue.field_u = f.a(8364, DropTargetWidgetContainer.field_M, 96);
-            qd.field_c = nm.a(ih.field_d, "shields_invincible_flash_large", 1, "");
+            qd.field_c = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "shields_invincible_flash_large", 1, "");
             jc.a(GrowableIntArray.field_a, 10265, 70.0f);
             this.renderClientFrame(51200);
-            TunnelEntity.field_w = nm.a(ih.field_d, "powerup_sphere", 1, "");
-            SoundCache.field_i = nm.a(ih.field_d, "powerup_icons", 1, "");
+            TunnelEntity.field_w = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "powerup_sphere", 1, "");
+            SoundCache.field_i = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "powerup_icons", 1, "");
             jc.a(GrowableIntArray.field_a, 10265, 73.0f);
             this.renderClientFrame(51200);
             uc.field_db = new RgbSprite[14];
             var3 = 0;
             do {
               if (14 <= var3) {
-                aa.field_b = nm.a(ih.field_d, "player_shot", 1, "");
+                aa.field_b = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "player_shot", 1, "");
                 rm.field_K = ProgressMessageDialog.a(false, "power_shot", "", ih.field_d);
-                DraggableWidgetContainer.field_O = nm.a(ih.field_d, "enemy_shot", 1, "");
+                DraggableWidgetContainer.field_O = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "enemy_shot", 1, "");
                 jc.a(GrowableIntArray.field_a, 10265, 76.0f);
                 this.renderClientFrame(51200);
-                ImageProducerRasterBuffer.field_o = nm.a(ih.field_d, "charge_cannon_blast", 1, "");
+                ImageProducerRasterBuffer.field_o = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "charge_cannon_blast", 1, "");
                 wb.field_a = ProgressMessageDialog.a(false, "missile_flame", "", ih.field_d);
                 IntrusiveDeque.field_c = ProgressMessageDialog.a(false, "interface", "", ih.field_d);
-                TextHotspotBounds.field_t = nm.a(ih.field_d, "interface_icons", param0 + 96, "");
-                dn.field_c = nm.a(ih.field_d, "interface_bars", 1, "");
-                ProgressMarkerRequest.field_t = nm.a(ih.field_d, "interface_confined_decoration", 1, "");
-                cj.field_a = EmailValidationError.a(126, nm.a(ih.field_d, "menu_frame", 1, ""));
-                AcceleratingProjectile.field_T = EmailValidationError.a(123, nm.a(ih.field_d, "menu_button_frame", 1, ""));
-                lh.field_c = EmailValidationError.a(param0 ^ -44, nm.a(ih.field_d, "menu_button_frame_raised", 1, ""));
+                TextHotspotBounds.field_t = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "interface_icons", param0 + 96, "");
+                dn.field_c = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "interface_bars", 1, "");
+                ProgressMarkerRequest.field_t = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "interface_confined_decoration", 1, "");
+                cj.field_a = EmailValidationError.a(126, BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "menu_frame", 1, ""));
+                AcceleratingProjectile.field_T = EmailValidationError.a(123, BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "menu_button_frame", 1, ""));
+                lh.field_c = EmailValidationError.a(param0 ^ -44, BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "menu_button_frame_raised", 1, ""));
                 ui.field_a = ProgressMessageDialog.a(false, "normal_key", "", ih.field_d);
                 DraggableWidgetContainer.field_J = ProgressMessageDialog.a(false, "wide_key", "", ih.field_d);
                 MatchingFieldValidator.field_j = ProgressMessageDialog.a(false, "arrow_keys", "", ih.field_d);
@@ -1091,124 +1091,124 @@ public final class Confined extends NetworkGameClient {
           if (di.field_a == null) {
             jc.a(GameMenuDialog.field_r, param0 + 10360, 83.0f);
             this.renderClientFrame(param0 ^ -51295);
-            ArchiveProvider.field_c[0] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-ambient").toPcmSample();
-            ArchiveProvider.field_c[1] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-ambient-2").toPcmSample();
-            ArchiveProvider.field_c[2] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-ambient-3").toPcmSample();
-            ArchiveProvider.field_c[3] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-ambient-4").toPcmSample();
-            ArchiveProvider.field_c[4] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-armed-ambient").toPcmSample();
-            ArchiveProvider.field_c[5] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-armed-ambient-2").toPcmSample();
-            ArchiveProvider.field_c[6] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-armed-ambient-3").toPcmSample();
-            ArchiveProvider.field_c[7] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-armed-ambient-4").toPcmSample();
-            ArchiveProvider.field_c[8] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "electrocuter-ambient").toPcmSample();
-            ArchiveProvider.field_c[9] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "swarmer-ambient").toPcmSample();
-            ArchiveProvider.field_c[10] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "swarmer-ambient-2").toPcmSample();
-            ArchiveProvider.field_c[11] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "swarmer-ambient-3").toPcmSample();
-            ArchiveProvider.field_c[12] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "swarmer-ambient-4").toPcmSample();
-            ic.field_c[0] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-explode").toPcmSample();
-            ic.field_c[1] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-explode-2").toPcmSample();
-            ic.field_c[2] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-explode-3").toPcmSample();
-            ic.field_c[3] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-explode-4").toPcmSample();
-            ic.field_c[4] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-armed-explode").toPcmSample();
-            ic.field_c[5] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-armed-explode-2").toPcmSample();
-            ic.field_c[6] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-armed-explode-3").toPcmSample();
-            ic.field_c[7] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-armed-explode-4").toPcmSample();
-            ic.field_c[8] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "electrocuter-explode").toPcmSample();
-            ic.field_c[9] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "swarmer-explode").toPcmSample();
-            ic.field_c[10] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "swarmer-explode-2").toPcmSample();
-            ic.field_c[11] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "swarmer-explode-3").toPcmSample();
-            ic.field_c[12] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "swarmer-explode-4").toPcmSample();
-            di.field_a = SynthesizedSoundEffect.loadByName(jd.field_b, "", "player-ambient").toPcmSample();
-            d.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "wing-pod-ambient").toPcmSample();
-            ri.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "player-explode").toPcmSample();
-            MouseWheelInput.field_a = SynthesizedSoundEffect.loadByName(jd.field_b, "", "wing-pod-explode").toPcmSample();
-            ne.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-on-fire").toPcmSample();
-            GameCanvas.field_d = SynthesizedSoundEffect.loadByName(jd.field_b, "", "power-up-collected").toPcmSample();
-            DisplayMode.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "friend-shield-fizzle").toPcmSample();
-            HuffmanDecoder.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "enemy-shield-fizzle").toPcmSample();
-            DelayedServerPacket.field_p = SynthesizedSoundEffect.loadByName(jd.field_b, "", "invincibility-fizzle").toPcmSample();
-            TextHotspotBounds.field_o = SynthesizedSoundEffect.loadByName(jd.field_b, "", "friend-shield-lost").toPcmSample();
-            AchievementUnlockEvent.field_q = SynthesizedSoundEffect.loadByName(jd.field_b, "", "enemy-shield-lost").toPcmSample();
-            ih.field_e = SynthesizedSoundEffect.loadByName(jd.field_b, "", "enemy-shot-fire").toPcmSample();
-            ProjectileRay.field_fb = SynthesizedSoundEffect.loadByName(jd.field_b, "", "enemy-shot-ambient").toPcmSample();
-            FrameTimer.field_e = SynthesizedSoundEffect.loadByName(jd.field_b, "", "enemy-shot-hit").toPcmSample();
-            ArchiveIndex.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "enemy-laser-ambient").toPcmSample();
+            ArchiveProvider.field_c[0] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "saucer-ambient").toPcmSample();
+            ArchiveProvider.field_c[1] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "saucer-ambient-2").toPcmSample();
+            ArchiveProvider.field_c[2] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "saucer-ambient-3").toPcmSample();
+            ArchiveProvider.field_c[3] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "saucer-ambient-4").toPcmSample();
+            ArchiveProvider.field_c[4] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "saucer-armed-ambient").toPcmSample();
+            ArchiveProvider.field_c[5] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "saucer-armed-ambient-2").toPcmSample();
+            ArchiveProvider.field_c[6] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "saucer-armed-ambient-3").toPcmSample();
+            ArchiveProvider.field_c[7] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "saucer-armed-ambient-4").toPcmSample();
+            ArchiveProvider.field_c[8] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "electrocuter-ambient").toPcmSample();
+            ArchiveProvider.field_c[9] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "swarmer-ambient").toPcmSample();
+            ArchiveProvider.field_c[10] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "swarmer-ambient-2").toPcmSample();
+            ArchiveProvider.field_c[11] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "swarmer-ambient-3").toPcmSample();
+            ArchiveProvider.field_c[12] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "swarmer-ambient-4").toPcmSample();
+            ic.field_c[0] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "saucer-explode").toPcmSample();
+            ic.field_c[1] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "saucer-explode-2").toPcmSample();
+            ic.field_c[2] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "saucer-explode-3").toPcmSample();
+            ic.field_c[3] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "saucer-explode-4").toPcmSample();
+            ic.field_c[4] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "saucer-armed-explode").toPcmSample();
+            ic.field_c[5] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "saucer-armed-explode-2").toPcmSample();
+            ic.field_c[6] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "saucer-armed-explode-3").toPcmSample();
+            ic.field_c[7] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "saucer-armed-explode-4").toPcmSample();
+            ic.field_c[8] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "electrocuter-explode").toPcmSample();
+            ic.field_c[9] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "swarmer-explode").toPcmSample();
+            ic.field_c[10] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "swarmer-explode-2").toPcmSample();
+            ic.field_c[11] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "swarmer-explode-3").toPcmSample();
+            ic.field_c[12] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "swarmer-explode-4").toPcmSample();
+            di.field_a = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "player-ambient").toPcmSample();
+            d.field_b = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "wing-pod-ambient").toPcmSample();
+            ri.field_b = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "player-explode").toPcmSample();
+            MouseWheelInput.field_a = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "wing-pod-explode").toPcmSample();
+            ne.field_b = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "boss-on-fire").toPcmSample();
+            GameCanvas.field_d = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "power-up-collected").toPcmSample();
+            DisplayMode.field_b = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "friend-shield-fizzle").toPcmSample();
+            HuffmanDecoder.field_b = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "enemy-shield-fizzle").toPcmSample();
+            DelayedServerPacket.field_p = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "invincibility-fizzle").toPcmSample();
+            TextHotspotBounds.field_o = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "friend-shield-lost").toPcmSample();
+            AchievementUnlockEvent.field_q = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "enemy-shield-lost").toPcmSample();
+            ih.field_e = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "enemy-shot-fire").toPcmSample();
+            ProjectileRay.field_fb = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "enemy-shot-ambient").toPcmSample();
+            FrameTimer.field_e = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "enemy-shot-hit").toPcmSample();
+            ArchiveIndex.field_b = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "enemy-laser-ambient").toPcmSample();
             SingleChildWidgetContainer.g(-4258);
             return;
           }
           if (null == rd.field_Hb) {
             jc.a(GameMenuDialog.field_r, 10265, 86.0f);
             this.renderClientFrame(51200);
-            rd.field_Hb = SynthesizedSoundEffect.loadByName(jd.field_b, "", "normal-mine-dropped").toPcmSample();
-            NuclearMissile.field_eb = SynthesizedSoundEffect.loadByName(jd.field_b, "", "cluster-mine-dropped").toPcmSample();
-            da.field_g = SynthesizedSoundEffect.loadByName(jd.field_b, "", "normal-mine-explode").toPcmSample();
-            ji.field_a = SynthesizedSoundEffect.loadByName(jd.field_b, "", "cluster-mine-explode").toPcmSample();
-            d.field_g = SynthesizedSoundEffect.loadByName(jd.field_b, "", "friend-shot-fire").toPcmSample();
-            ProxySocketConnector.field_f = SynthesizedSoundEffect.loadByName(jd.field_b, "", "friend-shot-hit").toPcmSample();
-            qj.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "friend-power-shot-fire").toPcmSample();
-            DequeCursor.field_f = SynthesizedSoundEffect.loadByName(jd.field_b, "", "friend-power-shot-hit").toPcmSample();
-            HomingProjectile.field_T = SynthesizedSoundEffect.loadByName(jd.field_b, "", "friend-laser-ambient").toPcmSample();
-            ki.field_a = SynthesizedSoundEffect.loadByName(jd.field_b, "", "friend-electrocute-ambient").toPcmSample();
-            IntArrayReadRequest.field_r = SynthesizedSoundEffect.loadByName(jd.field_b, "", "enemy-electrocute-ambient").toPcmSample();
-            se.field_a = SynthesizedSoundEffect.loadByName(jd.field_b, "", "friend-electrocute-trying").toPcmSample();
-            nm.field_F = SynthesizedSoundEffect.loadByName(jd.field_b, "", "electrocute-thunder").toPcmSample();
-            sf.field_p = SynthesizedSoundEffect.loadByName(jd.field_b, "", "charge-cannon-charge").toPcmSample();
-            vm.field_cb = SynthesizedSoundEffect.loadByName(jd.field_b, "", "charge-cannon-fire").toPcmSample();
-            pn.field_k = SynthesizedSoundEffect.loadByName(jd.field_b, "", "charge-cannon-ambient").toPcmSample();
-            jd.field_a = SynthesizedSoundEffect.loadByName(jd.field_b, "", "charge-cannon-hit").toPcmSample();
-            th.field_bb = SynthesizedSoundEffect.loadByName(jd.field_b, "", "disruption-charge").toPcmSample();
-            fg.field_mb = SynthesizedSoundEffect.loadByName(jd.field_b, "", "disruption-fire").toPcmSample();
-            LightningArc.field_pb = SynthesizedSoundEffect.loadByName(jd.field_b, "", "disruption-ambient").toPcmSample();
-            SocketConnector.field_a = SynthesizedSoundEffect.loadByName(jd.field_b, "", "concussion-missile-fire").toPcmSample();
-            EditableTextField.field_P = SynthesizedSoundEffect.loadByName(jd.field_b, "", "homing-missile-fire").toPcmSample();
-            pe.field_o = SynthesizedSoundEffect.loadByName(jd.field_b, "", "cluster-missile-fire").toPcmSample();
-            MatchingFieldValidator.field_i = SynthesizedSoundEffect.loadByName(jd.field_b, "", "nuclear-missile-fire").toPcmSample();
-            AccountRegistrationPanel.field_cb = SynthesizedSoundEffect.loadByName(jd.field_b, "", "concussion-missile-ambient").toPcmSample();
-            UiWidget.field_G = SynthesizedSoundEffect.loadByName(jd.field_b, "", "homing-missile-ambient").toPcmSample();
-            un.field_h = SynthesizedSoundEffect.loadByName(jd.field_b, "", "cluster-missile-ambient").toPcmSample();
-            TunnelEntity.field_x = SynthesizedSoundEffect.loadByName(jd.field_b, "", "nuclear-missile-ambient").toPcmSample();
-            SpriteGeometry.field_y = SynthesizedSoundEffect.loadByName(jd.field_b, "", "cluster-shell-ambient").toPcmSample();
-            AccountTextValue.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "concussion-homing-missile-explode").toPcmSample();
-            StripedProgressWidget.field_J = SynthesizedSoundEffect.loadByName(jd.field_b, "", "cluster-missile-explode").toPcmSample();
-            kj.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "cluster-shell-explode").toPcmSample();
-            DefaultTextWidgetRenderer.field_n = SynthesizedSoundEffect.loadByName(jd.field_b, "", "nuclear-missile-explode").toPcmSample();
-            DialogMessagePane.field_U = SynthesizedSoundEffect.loadByName(jd.field_b, "", "rock-explode").toPcmSample();
-            aj.field_a = SynthesizedSoundEffect.loadByName(jd.field_b, "", "shield-lost-siren").toPcmSample();
-            rj.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "interface-ambient").toPcmSample();
+            rd.field_Hb = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "normal-mine-dropped").toPcmSample();
+            NuclearMissile.field_eb = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "cluster-mine-dropped").toPcmSample();
+            da.field_g = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "normal-mine-explode").toPcmSample();
+            ji.field_a = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "cluster-mine-explode").toPcmSample();
+            d.field_g = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "friend-shot-fire").toPcmSample();
+            ProxySocketConnector.field_f = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "friend-shot-hit").toPcmSample();
+            AccountNameAndFrameSupport.field_b = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "friend-power-shot-fire").toPcmSample();
+            DequeCursor.field_f = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "friend-power-shot-hit").toPcmSample();
+            HomingProjectile.field_T = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "friend-laser-ambient").toPcmSample();
+            ki.field_a = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "friend-electrocute-ambient").toPcmSample();
+            IntArrayReadRequest.field_r = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "enemy-electrocute-ambient").toPcmSample();
+            se.field_a = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "friend-electrocute-trying").toPcmSample();
+            BeamSoundSource.field_F = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "electrocute-thunder").toPcmSample();
+            ProgressSubmissionRequest.field_p = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "charge-cannon-charge").toPcmSample();
+            vm.field_cb = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "charge-cannon-fire").toPcmSample();
+            pn.field_k = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "charge-cannon-ambient").toPcmSample();
+            GameEffectAndFrameSupport.field_a = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "charge-cannon-hit").toPcmSample();
+            th.field_bb = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "disruption-charge").toPcmSample();
+            fg.field_mb = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "disruption-fire").toPcmSample();
+            LightningArc.field_pb = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "disruption-ambient").toPcmSample();
+            SocketConnector.field_a = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "concussion-missile-fire").toPcmSample();
+            EditableTextField.field_P = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "homing-missile-fire").toPcmSample();
+            pe.field_o = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "cluster-missile-fire").toPcmSample();
+            MatchingFieldValidator.field_i = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "nuclear-missile-fire").toPcmSample();
+            AccountRegistrationPanel.field_cb = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "concussion-missile-ambient").toPcmSample();
+            UiWidget.field_G = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "homing-missile-ambient").toPcmSample();
+            un.field_h = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "cluster-missile-ambient").toPcmSample();
+            TunnelEntity.field_x = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "nuclear-missile-ambient").toPcmSample();
+            SpriteGeometry.field_y = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "cluster-shell-ambient").toPcmSample();
+            AccountTextValue.field_b = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "concussion-homing-missile-explode").toPcmSample();
+            StripedProgressWidget.field_J = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "cluster-missile-explode").toPcmSample();
+            kj.field_b = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "cluster-shell-explode").toPcmSample();
+            DefaultTextWidgetRenderer.field_n = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "nuclear-missile-explode").toPcmSample();
+            DialogMessagePane.field_U = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "rock-explode").toPcmSample();
+            aj.field_a = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "shield-lost-siren").toPcmSample();
+            rj.field_b = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "interface-ambient").toPcmSample();
             SingleChildWidgetContainer.g(-4258);
             return;
           }
           if (ol.field_c == null) {
             jc.a(GameMenuDialog.field_r, 10265, 90.0f);
             this.renderClientFrame(51200);
-            ResourceArchive.field_b[0] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-sphere-ambient").toPcmSample();
+            ResourceArchive.field_b[0] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "boss-sphere-ambient").toPcmSample();
             ResourceArchive.field_b[1] = VorbisSample.loadByName(AccountCreationResultPanel.field_Bb, "", "boss-cube-ambient").decodeAllToPcm();
-            ResourceArchive.field_b[2] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-bird-ambient").toPcmSample();
-            ResourceArchive.field_b[3] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-humanoid-ambient").toPcmSample();
+            ResourceArchive.field_b[2] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "boss-bird-ambient").toPcmSample();
+            ResourceArchive.field_b[3] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "boss-humanoid-ambient").toPcmSample();
             ArchiveSourceManager.field_b[0] = VorbisSample.loadByName(AccountCreationResultPanel.field_Bb, "", "boss-sphere-breakdown").decodeAllToPcm();
             ArchiveSourceManager.field_b[1] = VorbisSample.loadByName(AccountCreationResultPanel.field_Bb, "", "boss-cube-breakdown").decodeAllToPcm();
-            ArchiveSourceManager.field_b[2] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-bird-breakdown").toPcmSample();
-            ArchiveSourceManager.field_b[3] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-humanoid-breakdown").toPcmSample();
-            lk.field_e[0] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-sphere-explode").toPcmSample();
+            ArchiveSourceManager.field_b[2] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "boss-bird-breakdown").toPcmSample();
+            ArchiveSourceManager.field_b[3] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "boss-humanoid-breakdown").toPcmSample();
+            lk.field_e[0] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "boss-sphere-explode").toPcmSample();
             lk.field_e[1] = VorbisSample.loadByName(AccountCreationResultPanel.field_Bb, "", "boss-cube-explode").decodeAllToPcm();
-            lk.field_e[2] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-bird-explode").toPcmSample();
-            lk.field_e[3] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-humanoid-explode").toPcmSample();
+            lk.field_e[2] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "boss-bird-explode").toPcmSample();
+            lk.field_e[3] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "boss-humanoid-explode").toPcmSample();
             jc.a(GameMenuDialog.field_r, 10265, 93.0f);
             this.renderClientFrame(51200);
-            EmailFormatValidator.field_j[1] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-cube-arm").toPcmSample();
-            EmailFormatValidator.field_j[2] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-bird-arm").toPcmSample();
-            EmailFormatValidator.field_j[3] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-humanoid-arm").toPcmSample();
+            EmailFormatValidator.field_j[1] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "boss-cube-arm").toPcmSample();
+            EmailFormatValidator.field_j[2] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "boss-bird-arm").toPcmSample();
+            EmailFormatValidator.field_j[3] = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "boss-humanoid-arm").toPcmSample();
             TextLayout.field_h[0] = VorbisSample.loadByName(AccountCreationResultPanel.field_Bb, "", "boss-sphere-armed-ambient").decodeAllToPcm();
-            ol.field_c = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-bird-flap").toPcmSample();
-            gk.field_q = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-bird-antiflap").toPcmSample();
+            ol.field_c = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "boss-bird-flap").toPcmSample();
+            SpatialSoundSource.field_q = SynthesizedSoundEffect.loadByName(GameEffectAndFrameSupport.field_b, "", "boss-bird-antiflap").toPcmSample();
             SingleChildWidgetContainer.g(param0 - 4163);
             return;
           }
           if (GameAppletShell.field_c == null) {
             jc.a(qh.field_u, 10265, 96.0f);
             this.renderClientFrame(51200);
-            var2 = new SoundCache(jd.field_b, AccountCreationResultPanel.field_Bb);
+            var2 = new SoundCache(GameEffectAndFrameSupport.field_b, AccountCreationResultPanel.field_Bb);
             AccountCreationResultPanel.field_Bb = null;
-            jd.field_b = null;
+            GameEffectAndFrameSupport.field_b = null;
             GameAppletShell.field_c = NuclearMissile.loadMusicTrackByName(var2, (byte) -65, PrimaryNodeDeque.field_b, "music/music", "");
             PrimaryNodeDeque.field_b = null;
             WingPod.field_R = new dd(GameAppletShell.field_c);
@@ -1388,7 +1388,7 @@ public final class Confined extends NetworkGameClient {
               r.a(TunnelMesh.field_J, -1, 3);
             }
             if (fi.field_a == 1) {
-              CachedArchiveSource.a(true, 480);
+              CachedArchiveSource.switchToFullscreenOrPopup(true, 480);
               decompiledFrameRemainder2 = (var3 != 0);
             }
             if (decompiledFrameRemainder2) {
@@ -1414,7 +1414,7 @@ public final class Confined extends NetworkGameClient {
                 }
               }
               if (decompiledFrameRemainder2) {
-                sf.a(false, -73);
+                ProgressSubmissionRequest.a(false, -73);
               }
             }
           }
@@ -1427,7 +1427,7 @@ public final class Confined extends NetworkGameClient {
               qh.c(4);
             }
             if (3 == var2_int) {
-              CachedArchiveSource.a(true, 480);
+              CachedArchiveSource.switchToFullscreenOrPopup(true, 480);
             }
             if (var2_int == 4) {
               ol.a(1, (byte) 115, true);
@@ -1447,9 +1447,9 @@ public final class Confined extends NetworkGameClient {
             return;
           }
           if (vl.field_b) {
-            eg.field_i = eg.field_i - 1;
-            WingPod.field_R.b(eg.field_i * hd.field_f >> 9);
-            if (0 == eg.field_i) {
+            AnimatedStoryPanel.field_i = AnimatedStoryPanel.field_i - 1;
+            WingPod.field_R.b(AnimatedStoryPanel.field_i * hd.field_f >> 9);
+            if (0 == AnimatedStoryPanel.field_i) {
               he.field_d.removeOwnedListener(WingPod.field_R);
               sg.f((byte) 105);
               md.d(-102);
@@ -1457,7 +1457,7 @@ public final class Confined extends NetworkGameClient {
               WingPod.field_R.b(hd.field_f * 64 >> 7);
               WingPod.field_R.b(DirectByteStorage.field_j[0], 32);
               da.field_e = ProxySocketConnector.a(false, (byte) 55);
-              sf.a(false, 36);
+              ProgressSubmissionRequest.a(false, 36);
               HighscoresRequest.field_v.stopSceneSoundSources(-87);
               HighscoresRequest.field_v = new GameSession();
               id.field_rb = -1;
@@ -1472,7 +1472,7 @@ public final class Confined extends NetworkGameClient {
                   return;
                 }
               }
-              eg.field_i = 256;
+              AnimatedStoryPanel.field_i = 256;
               vl.field_b = false;
               return;
             }
@@ -1500,10 +1500,10 @@ public final class Confined extends NetworkGameClient {
                     if (StandardContentDialog.field_tb >= 0 &&
                       StandardContentDialog.field_tb < 3000) {
                       ClientException.a((GameMenuDialog) null, 0);
-                      while (nm.e((byte) -96)) {
-                        if (83 != gk.field_r &&
-                          gk.field_r != 84 &&
-                          13 != gk.field_r) {
+                      while (BeamSoundSource.pollKeyboardEvent((byte) -96)) {
+                        if (83 != SpatialSoundSource.field_r &&
+                          SpatialSoundSource.field_r != 84 &&
+                          13 != SpatialSoundSource.field_r) {
                           continue;
                         }
                         StandardContentDialog.field_tb = 3000;
@@ -1548,7 +1548,7 @@ public final class Confined extends NetworkGameClient {
           }
           if ((decompiledFrameRemainder1) &&
             (decompiledFrameCompleted1)) {
-            while (nm.e((byte) -96)) {
+            while (BeamSoundSource.pollKeyboardEvent((byte) -96)) {
               if (vl.field_b) {
                 continue;
               }
@@ -1562,15 +1562,15 @@ public final class Confined extends NetworkGameClient {
               }
               if (HighscoresRequest.field_v.field_K != null ||
                 of.field_a) {
-                if (gk.field_r != 83 &&
-                  84 != gk.field_r &&
-                  13 != gk.field_r) {
+                if (SpatialSoundSource.field_r != 83 &&
+                  84 != SpatialSoundSource.field_r &&
+                  13 != SpatialSoundSource.field_r) {
                   continue;
                 }
                 da.field_e = ProxySocketConnector.a(true, (byte) 55);
                 continue;
               }
-              if (gk.field_r != 13) {
+              if (SpatialSoundSource.field_r != 13) {
                 continue;
               }
               da.field_e = ProxySocketConnector.a(true, (byte) 55);
@@ -1621,7 +1621,7 @@ public final class Confined extends NetworkGameClient {
             (decompiledFrameRemainder0 = !(HighscoresRequest.field_v.field_B.field_Bb.field_b <= 8)) &&
             (decompiledFrameRemainder0 = (HighscoresRequest.field_v.field_B.field_Bb.field_d == 0))) {
             pa.field_b = 0;
-            cb.field_a.playSample(aj.field_a, 100, eg.field_i * (fa.field_S * 6) >> 11);
+            cb.field_a.playSample(aj.field_a, 100, AnimatedStoryPanel.field_i * (fa.field_S * 6) >> 11);
             id.field_rb = -1;
             var2_intLifetime3 = HighscoresRequest.field_v.field_J.field_o;
             if (HighscoresRequest.field_v.field_x.field_t > 0 &&
@@ -1650,7 +1650,7 @@ public final class Confined extends NetworkGameClient {
             if (decompiledSharedTail0) {
               pa.field_b = 63 & 1 + pa.field_b;
               if (pa.field_b == 0) {
-                cb.field_a.playSample(aj.field_a, 100, eg.field_i * fa.field_S * 6 >> 11);
+                cb.field_a.playSample(aj.field_a, 100, AnimatedStoryPanel.field_i * fa.field_S * 6 >> 11);
               }
               id.field_rb = -1;
             }
@@ -1661,7 +1661,7 @@ public final class Confined extends NetworkGameClient {
           }
           if (ej.field_b &&
             null != rm.field_f) {
-            rm.field_f.b(-1671);
+            rm.field_f.tickStoryPanel(-1671);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

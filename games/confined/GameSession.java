@@ -27,7 +27,7 @@ final class GameSession {
     double field_l;
     boolean field_d;
     boolean field_v;
-    gk field_n;
+    SpatialSoundSource field_n;
     double field_A;
     int field_j;
     double field_r;
@@ -1020,10 +1020,10 @@ final class GameSession {
 
     final void stopSceneSoundSources(int param0) {
         int var3 = Confined.field_J ? 1 : 0;
-        gk var4 = (gk) (this.field_z.beginForward(100));
+        SpatialSoundSource var4 = (SpatialSoundSource) (this.field_z.beginForward(100));
         while (var4 != null) {
-          var4.f(128);
-          var4 = (gk) (this.field_z.nextForward(2123));
+          var4.removeSpatialSound(128);
+          var4 = (SpatialSoundSource) (this.field_z.nextForward(2123));
         }
         if (param0 >= -84) {
           this.resolveBackwardProjectileCollisions(-17);
@@ -1159,7 +1159,7 @@ final class GameSession {
         TunnelEntity var30;
         ProjectileRay var31;
         LightningArc var32;
-        gk var33;
+        SpatialSoundSource var33;
         double var2Lifetime1;
         double var2Lifetime2;
         var4_ref = null;
@@ -1348,16 +1348,16 @@ final class GameSession {
         if (null != this.field_K) {
           this.field_K.a(46);
         }
-        var33 = (gk) (this.field_z.beginForward(41));
+        var33 = (SpatialSoundSource) (this.field_z.beginForward(41));
         while (var33 != null) {
-          var33.b(-25071);
-          var33 = (gk) (this.field_z.nextForward(2123));
+          var33.tickSpatialSound(-25071);
+          var33 = (SpatialSoundSource) (this.field_z.nextForward(2123));
         }
         if (this.field_n != null) {
           if (!this.field_n.isLinked((byte) 115)) {
             this.field_n = null;
           } else {
-            this.field_n.g(256);
+            this.field_n.updateTunnelAmbientAudio(256);
           }
         }
         if (this.field_J.field_o >= 2 &&
@@ -1408,15 +1408,15 @@ final class GameSession {
     final void refreshSceneSoundState(int param0) {
         int var4 = Confined.field_J ? 1 : 0;
         int var3 = 14 % ((38 - param0) / 63);
-        gk var2 = (gk) (this.field_z.beginForward(11));
+        SpatialSoundSource var2 = (SpatialSoundSource) (this.field_z.beginForward(11));
         while (var2 != null) {
           if (var2.field_t != null) {
-            var2.a((byte) -77);
+            var2.muteSpatialSound((byte) -77);
           }
-          var2 = (gk) (this.field_z.nextForward(2123));
+          var2 = (SpatialSoundSource) (this.field_z.nextForward(2123));
         }
         if (null != this.field_n) {
-          this.field_n.a((byte) -124);
+          this.field_n.muteSpatialSound((byte) -124);
         }
     }
 

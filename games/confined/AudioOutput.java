@@ -56,7 +56,7 @@ class AudioOutput {
           if (var1 != 0) {
             field_f.field_d = true;
             while (field_f.field_j) {
-              jd.sleepMillis(1, 50L);
+              GameEffectAndFrameSupport.sleepMillis(1, 50L);
             }
             field_f = null;
           }

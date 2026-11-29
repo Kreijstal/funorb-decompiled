@@ -24,10 +24,10 @@ final class nh {
         }
     }
 
-    final static void a(sf param0, int param1, int param2) {
+    final static void a(ProgressSubmissionRequest param0, int param1, int param2) {
         RuntimeException var3 = null;
         int var4 = 0;
-        sf var5 = null;
+        ProgressSubmissionRequest var5 = null;
         CipherPacketBuffer var6 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -50,8 +50,8 @@ final class nh {
           if (param1 == 0) {
             return;
           }
-          var5 = (sf) null;
-          nh.a((sf) null, 93, 84);
+          var5 = (ProgressSubmissionRequest) null;
+          nh.a((ProgressSubmissionRequest) null, 93, 84);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
