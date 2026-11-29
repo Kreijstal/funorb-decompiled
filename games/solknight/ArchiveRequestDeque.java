@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class PacketBitMaskTable {
+final class ArchiveRequestDeque {
     static int[] field_a;
     private DualLinkNode field_b;
     private DualLinkNode field_c;
@@ -78,7 +78,7 @@ final class PacketBitMaskTable {
 
     public static void clearPacketBitMasks(byte param0) {
         if (param0 != -113) {
-          PacketBitMaskTable.openLoginDialogWithFlags(true, -54, false);
+          ArchiveRequestDeque.openLoginDialogWithFlags(true, -54, false);
           field_a = null;
           return;
         }
@@ -162,7 +162,7 @@ final class PacketBitMaskTable {
         return null;
     }
 
-    public PacketBitMaskTable() {
+    public ArchiveRequestDeque() {
         this.field_b = new DualLinkNode();
         this.field_b.secondaryNext = this.field_b;
         this.field_b.secondaryPrevious = this.field_b;

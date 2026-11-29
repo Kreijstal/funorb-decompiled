@@ -80,10 +80,10 @@ final class ThreePieceFrameSprites {
               var3 = var3 + param1;
             }
             AccountMenuPainter.printClientError(var3, param2 ^ -2);
-            var7 = PacketBitMaskTable.replaceAllTextOccurrences(var3, "%3a", ":", true);
-            var8 = PacketBitMaskTable.replaceAllTextOccurrences(var7, "%40", "@", true);
-            var9 = PacketBitMaskTable.replaceAllTextOccurrences(var8, "%26", "&", true);
-            var10 = PacketBitMaskTable.replaceAllTextOccurrences(var9, "%23", "#", true);
+            var7 = ArchiveRequestDeque.replaceAllTextOccurrences(var3, "%3a", ":", true);
+            var8 = ArchiveRequestDeque.replaceAllTextOccurrences(var7, "%40", "@", true);
+            var9 = ArchiveRequestDeque.replaceAllTextOccurrences(var8, "%26", "&", true);
+            var10 = ArchiveRequestDeque.replaceAllTextOccurrences(var9, "%23", "#", true);
             if (SecondaryNodeDeque.field_c == null) {
               return;
             }

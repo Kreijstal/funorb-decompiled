@@ -3,7 +3,7 @@
  */
 final class DelegatingCanvas extends java.awt.Canvas {
     static String field_a;
-    static StarSpritesAndAccountText[] field_d;
+    static MeshVertexData[] field_d;
     private java.awt.Component field_f;
     static String field_g;
     static int field_e;

@@ -247,7 +247,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           if (this.field_K != null) {
             this.field_j = this.field_j + (var7.textHeight(this.field_K, -40 + this.field_t, var7.field_F) + 5);
           }
-          var8 = AccountLinkButton.field_J;
+          var8 = SliderWidgetState.field_J;
           var9 = MouseWheelInput.readRememberedLoginMethod((byte) 120, ContactListEntry.getActiveApplet(116));
           if (ArchiveRequest.field_p == var9) {
             var8 = UiWidget.field_y;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DialogPhaseAndAppletAudioState {
-    static FullscreenAndScoreMenuState field_a;
+    static QuickChatParameterType field_a;
     static PlatformTaskDispatcher field_c;
     static boolean field_b;
 
@@ -20,7 +20,7 @@ final class DialogPhaseAndAppletAudioState {
             return false;
           }
           if (param2 > -30) {
-            field_a = (FullscreenAndScoreMenuState) null;
+            field_a = (QuickChatParameterType) null;
           }
           for (var3_int = 0; param1.length() > var3_int; var3_int++) {
             if (!AccountServiceResult.isAccountNameCharacter(param1.charAt(var3_int), (byte) -128)) {
@@ -57,6 +57,6 @@ final class DialogPhaseAndAppletAudioState {
     }
 
     static {
-        field_a = new FullscreenAndScoreMenuState(12, 0, 1, 0);
+        field_a = new QuickChatParameterType(12, 0, 1, 0);
     }
 }

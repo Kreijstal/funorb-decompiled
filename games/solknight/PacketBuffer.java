@@ -51,12 +51,12 @@ class PacketBuffer extends IntrusiveNode {
             return (AccountServiceResult) (stackIn_4_0);
           }
           if (field_i == Archive.field_d &&
-            param0.equals(StarSpritesAndAccountText.field_r)) {
+            param0.equals(MeshVertexData.field_r)) {
             field_i = MatchingFieldValidator.field_p;
             stackIn_11_0 = TextFieldValidator.field_h;
             return stackIn_11_0;
           }
-          StarSpritesAndAccountText.field_r = param0;
+          MeshVertexData.field_r = param0;
           TextFieldValidator.field_h = null;
           field_i = ContentTransitionDialog.field_Z;
           stackIn_9_0 = null;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class LoginIdentifier {
-    static FullscreenAndScoreMenuState field_b;
+    static QuickChatParameterType field_b;
     private String field_c;
     private boolean field_a;
 
@@ -41,7 +41,7 @@ final class LoginIdentifier {
             stackIn_12_1 = 105;
           }
           if (stackIn_12_0 <= stackIn_12_1) {
-            field_b = (FullscreenAndScoreMenuState) null;
+            field_b = (QuickChatParameterType) null;
           }
           IsaacRandom.field_b.addFirst(var5, -7044);
           WhirlpoolHasher.writeHighscoreTableRequest(var5, param4, -24045);
@@ -58,14 +58,14 @@ final class LoginIdentifier {
         try {
           SocketConnector.playSoundEffectAtDefaultSettings((byte) -76, SpriteBackedWidgetStyle.field_b[param1], PendingScoreSubmission.field_l[param1] * param2 >> 9);
           if (!param0) {
-            field_b = (FullscreenAndScoreMenuState) null;
+            field_b = (QuickChatParameterType) null;
           }
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "mb.F(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    final static void projectMeshAndBucketFaces(StarSpritesAndAccountText param0, boolean param1, int[] param2, int[] param3, boolean param4, boolean param5, int param6) {
+    final static void projectMeshAndBucketFaces(MeshVertexData param0, boolean param1, int[] param2, int[] param3, boolean param4, boolean param5, int param6) {
         int stackIn_56_0 = 0;
         int stackIn_56_1 = 0;
         int stackIn_65_0 = 0;
@@ -177,12 +177,12 @@ final class LoginIdentifier {
                   if (var8 < var29Lifetime1) {
                     var8 = var29Lifetime1;
                   }
-                  PacketBitMaskTable.field_a[var23Lifetime2] = var29Lifetime1;
+                  ArchiveRequestDeque.field_a[var23Lifetime2] = var29Lifetime1;
                   if (var7_int > var29Lifetime1) {
                     var7_int = var29Lifetime1;
                   }
                 } else {
-                  PacketBitMaskTable.field_a[var23Lifetime2] = -2147483648;
+                  ArchiveRequestDeque.field_a[var23Lifetime2] = -2147483648;
                 }
                 if (param1) {
                   GuestPlayConfirmationForm.field_D[var23Lifetime2] = var27Lifetime1 >> InteractiveWidget.field_H;
@@ -341,7 +341,7 @@ final class LoginIdentifier {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= 34) {
-            LoginIdentifier.projectMeshAndBucketFaces((StarSpritesAndAccountText) null, false, (int[]) null, (int[]) null, false, false, -8);
+            LoginIdentifier.projectMeshAndBucketFaces((MeshVertexData) null, false, (int[]) null, (int[]) null, false, false, -8);
           }
           stackIn_4_0 = this.field_c;
           return stackIn_4_0;
@@ -398,6 +398,6 @@ final class LoginIdentifier {
     }
 
     static {
-        field_b = new FullscreenAndScoreMenuState(11, 0, 1, 2);
+        field_b = new QuickChatParameterType(11, 0, 1, 2);
     }
 }

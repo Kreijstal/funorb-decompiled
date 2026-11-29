@@ -145,7 +145,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           FullscreenAndAccountMenuResources.field_b = param1;
           AlphaWidgetContainer.field_K = param3;
           AlternateUsernameLoginCredentials.field_j = null;
-          StarSpritesAndAccountText.field_d = param0;
+          MeshVertexData.field_d = param0;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

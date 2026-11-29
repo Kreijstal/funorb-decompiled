@@ -174,7 +174,7 @@ final class MidiNoteMask extends IntrusiveNode {
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        StarSpritesAndAccountText var4_ref_uh = null;
+        MeshVertexData var4_ref_uh = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -188,14 +188,14 @@ final class MidiNoteMask extends IntrusiveNode {
         int var13 = 0;
         int var14 = 0;
         int var16 = 0;
-        StarSpritesAndAccountText var17 = null;
+        MeshVertexData var17 = null;
         int var19 = 0;
         int[] var20 = null;
         int[] var21 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
-        StarSpritesAndAccountText var17Lifetime1;
-        StarSpritesAndAccountText var17Lifetime2;
+        MeshVertexData var17Lifetime1;
+        MeshVertexData var17Lifetime2;
         int var3Lifetime1;
         int var5Lifetime1;
         int var6Lifetime1;

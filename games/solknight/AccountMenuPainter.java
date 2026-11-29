@@ -234,8 +234,8 @@ final class AccountMenuPainter implements WidgetRenderer {
             var12.bindAsRenderTarget();
             GzipDecompressor.field_a.drawCentred(LoginPanel.substituteIndexedPlaceholders(FullscreenAndAccountMenuResources.field_e, new String[]{NodeHashTableIterator.field_c}, -63), var6, 40, 16777215, -1);
             ArchiveRequest.field_n.drawCentred(LoginPanel.substituteIndexedPlaceholders(LoginOptionsAndTextSupport.field_a, new String[]{NodeHashTableIterator.field_c}, -63), var6, 60, 16777215, -1);
-            GzipDecompressor.field_a.drawCentred(LoginPanel.substituteIndexedPlaceholders(SoundLoadingAndRankingState.field_d, new String[]{AccountServiceAndBytePoolSupport.field_b}, -63), var6, 110, 16777215, -1);
-            ArchiveRequest.field_n.drawCentred(LoginPanel.substituteIndexedPlaceholders(BufferedCacheFile.field_l, new String[]{AccountServiceAndBytePoolSupport.field_b}, -63), var6, 130, 16777215, -1);
+            GzipDecompressor.field_a.drawCentred(LoginPanel.substituteIndexedPlaceholders(SoundLoadingAndRankingState.field_d, new String[]{MenuSelectionState.field_b}, -63), var6, 110, 16777215, -1);
+            ArchiveRequest.field_n.drawCentred(LoginPanel.substituteIndexedPlaceholders(BufferedCacheFile.field_l, new String[]{MenuSelectionState.field_b}, -63), var6, 130, 16777215, -1);
             GzipDecompressor.field_a.drawCentred(TextLineMetrics.field_b, var6, 180, 16777215, -1);
             ArchiveRequest.field_n.drawCentred(WidgetContainer.field_A, var6, 200, 16777215, -1);
             UiWidget.outlineSpriteRegion(var12.field_p, 0, var12.field_t, 3, var12, 0, 1, (byte) 21);
@@ -503,7 +503,7 @@ final class AccountMenuPainter implements WidgetRenderer {
         if (param1 != -1) {
           AccountMenuPainter.clearMeshPriorityCounts(-78);
         }
-        System.out.println("Error: " + PacketBitMaskTable.replaceAllTextOccurrences(param0, "\n", "%0a", true));
+        System.out.println("Error: " + ArchiveRequestDeque.replaceAllTextOccurrences(param0, "\n", "%0a", true));
     }
 
     public final void paintWidget(byte param0, int param1, boolean param2, int param3, UiWidget param4) {

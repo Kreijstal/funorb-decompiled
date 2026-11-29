@@ -30,7 +30,7 @@ final class IntrusiveDequeIterator {
           if (null != MusicPatch.field_l) {
             return;
           }
-          if (AccountServiceAndBytePoolSupport.field_j) {
+          if (MenuSelectionState.field_j) {
             MenuAndCacheResources.showGameOverlay(param0, true, var2);
           }
           return;
@@ -40,7 +40,7 @@ final class IntrusiveDequeIterator {
           if (null != MusicPatch.field_l) {
             return;
           }
-          if (!AccountServiceAndBytePoolSupport.field_j) {
+          if (!MenuSelectionState.field_j) {
             return;
           }
           MenuAndCacheResources.showGameOverlay(param0, true, var2Lifetime1);
@@ -50,7 +50,7 @@ final class IntrusiveDequeIterator {
         if (null != MusicPatch.field_l) {
           return;
         }
-        if (!AccountServiceAndBytePoolSupport.field_j) {
+        if (!MenuSelectionState.field_j) {
           return;
         }
         MenuAndCacheResources.showGameOverlay(param0, true, var2Lifetime2);

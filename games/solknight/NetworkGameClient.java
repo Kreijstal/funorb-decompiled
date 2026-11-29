@@ -201,7 +201,7 @@ abstract class NetworkGameClient extends GameApplet {
             SpriteState.resendQueuedListRequests(36951, 7);
           }
           if (AccountRequestState.field_c[8]) {
-            FullscreenAndScoreMenuState.resetReflectionCheckQueue((byte) -89);
+            QuickChatParameterType.resetReflectionCheckQueue((byte) -89);
           }
         }
         return var2;
@@ -368,7 +368,7 @@ abstract class NetworkGameClient extends GameApplet {
               LabeledWidgetContainer.field_O = null;
               DiskArchiveRequest.field_v = null;
             }
-            var11 = AccountServiceAndBytePoolSupport.takePendingAccountValidationResult(-123);
+            var11 = MenuSelectionState.takePendingAccountValidationResult(-123);
             if (var11 != null) {
               PendingScoreSubmission.recordAccountValidationReply(var11.booleanValue(), -128);
             }
@@ -376,7 +376,7 @@ abstract class NetworkGameClient extends GameApplet {
           if (2 == var4) {
             var5_intLifetime1 = ViewportSizingController.pollAccountCreation(WhirlpoolHasher.getActiveLoginPassword((byte) 84), 140, NameValidationAndGameOverResources.getCurrentAccountOrSessionValue(0), KeyQueueAndTickInterval.getAccountRequestAge((byte) -23), this.field_r, RandomAccessCacheFile.getLoginIdentifierForCurrentFlow(-1), ClientRequestAndFrameState.isLegacyMenuOpen(false));
             if (-1 != var5_intLifetime1) {
-              FullscreenAndScoreMenuState.handleAccountLookupResponse(var5_intLifetime1, -114, LabeledWidgetContainer.field_O, DiskArchiveRequest.field_v);
+              QuickChatParameterType.handleAccountLookupResponse(var5_intLifetime1, -114, LabeledWidgetContainer.field_O, DiskArchiveRequest.field_v);
               LabeledWidgetContainer.field_O = null;
               DiskArchiveRequest.field_v = null;
             }
@@ -499,7 +499,7 @@ abstract class NetworkGameClient extends GameApplet {
         this.setBackground(java.awt.Color.black);
         MenuScreensAndTextLoading.field_b = this.field_v;
         LoginCredentials.selectLocalizedLoadingMessages((byte) 30, MenuScreensAndTextLoading.field_b);
-        FullscreenAndScoreMenuState.initializeGameConnectionState(this.field_z, DialogPhaseAndAppletAudioState.field_c, param1, (byte) 110, this.field_C, this.field_m, this.field_y, 5000, this.field_x, this.field_n, param5, 5000, MenuScreensAndTextLoading.field_b, this.field_w);
+        QuickChatParameterType.initializeGameConnectionState(this.field_z, DialogPhaseAndAppletAudioState.field_c, param1, (byte) 110, this.field_C, this.field_m, this.field_y, 5000, this.field_x, this.field_n, param5, 5000, MenuScreensAndTextLoading.field_b, this.field_w);
         ArchiveRequest.initializeArchiveServices(-11400, this.field_C, this.field_y, DialogPhaseAndAppletAudioState.field_c, this.field_m, this.field_z, param5, MenuScreensAndTextLoading.field_b, this.field_x);
         Archive.initializePunctuationKeyMappings(0);
         AccountAndGameInputState.field_d = ResizableModalDialog.createMouseWheelInput(0);
@@ -647,7 +647,7 @@ abstract class NetworkGameClient extends GameApplet {
             !(FullscreenAndAppletSupport.getMouseIdleTicks(-122) <= var3)) {
             this.field_B = false;
             ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
-            AccountServiceAndBytePoolSupport.enterReconnectProgressState(false);
+            MenuSelectionState.enterReconnectProgressState(false);
             DialogNoticeAndContinueResources.showLoginOutcome((byte) 27, MatchingFieldValidator.field_k, 2);
             ValidationStatusWidget.maybeMarkAppletStartup(true);
             MidiNoteMask.field_i = true;
@@ -692,7 +692,7 @@ abstract class NetworkGameClient extends GameApplet {
             }
           } else {
             if (10 <= LevelIntroAndArchiveRecord.field_i) {
-              AccountServiceAndBytePoolSupport.enterReconnectProgressState(false);
+              MenuSelectionState.enterReconnectProgressState(false);
               if (SpriteBackedWidgetStyle.field_e != 3) {
                 if (SpriteBackedWidgetStyle.field_e != 4) {
                   if (SpriteBackedWidgetStyle.field_e != 2) {
@@ -838,10 +838,10 @@ abstract class NetworkGameClient extends GameApplet {
         }
     }
 
-    final static StarSpritesAndAccountText decodePackedMesh(BitPacketBuffer param0, int param1) {
+    final static MeshVertexData decodePackedMesh(BitPacketBuffer param0, int param1) {
         int var7 = 0;
-        StarSpritesAndAccountText stackIn_5_0 = null;
-        StarSpritesAndAccountText stackIn_25_0 = null;
+        MeshVertexData stackIn_5_0 = null;
+        MeshVertexData stackIn_25_0 = null;
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
@@ -850,7 +850,7 @@ abstract class NetworkGameClient extends GameApplet {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        StarSpritesAndAccountText var5 = null;
+        MeshVertexData var5 = null;
         int var6 = 0;
         int var8 = 0;
         var8 = SolKnight.field_L ? 1 : 0;
@@ -860,12 +860,12 @@ abstract class NetworkGameClient extends GameApplet {
             throw new IllegalStateException("" + var2_int);
           }
           if (param1 != -14945) {
-            stackIn_5_0 = (StarSpritesAndAccountText) null;
+            stackIn_5_0 = (MeshVertexData) null;
             return stackIn_5_0;
           }
           var3 = AppletFocusAndLocalizedStatus.readBooleanBit(param0, (byte) -119) ? 1 : 0;
           var4 = AppletFocusAndLocalizedStatus.readBooleanBit(param0, (byte) -114) ? 1 : 0;
-          var5 = new StarSpritesAndAccountText();
+          var5 = new MeshVertexData();
           var5.field_y = (short)param0.readBits((byte) 48, 16);
           var5.field_n = InteractiveWidget.readPackedShortArray(param1 ^ 14944, param0, 16, var5.field_n);
           var5.field_q = InteractiveWidget.readPackedShortArray(-1, param0, 16, var5.field_q);
@@ -944,7 +944,7 @@ abstract class NetworkGameClient extends GameApplet {
           if (!MouseAndDialogRasterState.field_f) {
             this.showErrorPage("reconnect", -1);
           }
-          AccountServiceAndBytePoolSupport.enterReconnectProgressState(false);
+          MenuSelectionState.enterReconnectProgressState(false);
           DialogNoticeAndContinueResources.showLoginOutcome((byte) 8, DiskArchiveRequest.field_v, var2);
           MidiNoteMask.field_i = true;
           RichTextWidget.field_I = ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(param0 ^ -2) + 15000L;

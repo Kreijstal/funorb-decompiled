@@ -86,7 +86,7 @@ final class ClientProtocolPhaseAndLevelState {
         AlphaWidgetContainer.field_I[11] = FullscreenTimeoutAndFrameRate.field_a;
         AlphaWidgetContainer.field_I[13] = WeaponAndMusicMenuLabels.field_a;
         AlphaWidgetContainer.field_I[7] = RegistrationAgreementPane.field_F;
-        AlphaWidgetContainer.field_I[16] = FullscreenAndScoreMenuState.field_b;
+        AlphaWidgetContainer.field_I[16] = QuickChatParameterType.field_b;
         AlphaWidgetContainer.field_I[6] = PlayfieldAndMenuResources.field_f;
         AlphaWidgetContainer.field_I[12] = AlternateUsernameLoginCredentials.field_f;
         AlphaWidgetContainer.field_I[14] = RegistrationAndAchievementState.field_a;

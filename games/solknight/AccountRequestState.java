@@ -3,7 +3,7 @@
  */
 final class AccountRequestState {
     static byte[][] field_d;
-    static FullscreenAndScoreMenuState field_a;
+    static QuickChatParameterType field_a;
     static int field_g;
     static ClientProtocolPhaseAndLevelState field_e;
     static int[] field_b;
@@ -159,7 +159,7 @@ final class AccountRequestState {
 
     static {
         field_d = new byte[50][];
-        field_a = new FullscreenAndScoreMenuState(14, 0, 4, 1);
+        field_a = new QuickChatParameterType(14, 0, 4, 1);
         field_b = new int[256];
         field_c = new boolean[64];
         field_f = "If you do nothing the game will revert to normal view in <%0> second.";

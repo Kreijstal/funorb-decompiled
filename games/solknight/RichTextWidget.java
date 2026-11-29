@@ -5,7 +5,7 @@ import java.io.*;
 
 class RichTextWidget extends InteractiveWidget {
     static PcmPlayerService field_P;
-    static FullscreenAndScoreMenuState field_J;
+    static QuickChatParameterType field_J;
     static long field_I;
     private IntrusiveDeque field_L;
     private TextHotspotBounds field_Q;
@@ -473,6 +473,6 @@ class RichTextWidget extends InteractiveWidget {
     static {
         field_K = "Enter a password for this account. Try to pick a strong password that can't easily be guessed.";
         field_N = "Unpacking graphics";
-        field_J = new FullscreenAndScoreMenuState(10, 2, 2, 0);
+        field_J = new QuickChatParameterType(10, 2, 2, 0);
     }
 }

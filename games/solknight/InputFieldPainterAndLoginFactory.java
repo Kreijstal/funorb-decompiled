@@ -10,7 +10,7 @@ final class InputFieldPainterAndLoginFactory implements WidgetRenderer {
         int var3 = 0;
         int var4 = 0;
         int var5_int = 0;
-        StarSpritesAndAccountText var5 = null;
+        MeshVertexData var5 = null;
         int[] var6 = null;
         int var7 = 0;
         BitPacketBuffer var8 = null;
@@ -29,7 +29,7 @@ final class InputFieldPainterAndLoginFactory implements WidgetRenderer {
           var3 = var10.readUnsignedByte(255);
           var10.beginBitAccess((byte) -83);
           MenuTextAndArchiveResponseState.field_f = SimpleModeAndTextSupport.decodePackedMeshMaterials(22795, var10);
-          DelegatingCanvas.field_d = new StarSpritesAndAccountText[var3];
+          DelegatingCanvas.field_d = new MeshVertexData[var3];
           LoginFieldRenderer.field_v = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
             DelegatingCanvas.field_d[var4] = NetworkGameClient.decodePackedMesh(var8, -14945);

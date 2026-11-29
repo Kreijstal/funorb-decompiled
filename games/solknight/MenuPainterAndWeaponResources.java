@@ -71,9 +71,9 @@ final class MenuPainterAndWeaponResources implements WidgetRenderer {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               ScoreRowAndAchievementSprites.readPackedScoreRow((byte) 68, var16);
               if (var6_intLifetime1 != 0) {
-                AccountServiceAndBytePoolSupport.appendRankingRowForSorting(GameAssetsAndFrameTimerState.field_a, false, var6_intLifetime1, EditableTextField.field_P, FullscreenStatusDialog.field_S, NanoFrameTimer.field_i);
+                MenuSelectionState.appendRankingRowForSorting(GameAssetsAndFrameTimerState.field_a, false, var6_intLifetime1, EditableTextField.field_P, FullscreenStatusDialog.field_S, NanoFrameTimer.field_i);
               } else {
-                AccountServiceAndBytePoolSupport.appendRankingRowForSorting(GameAssetsAndFrameTimerState.field_a, false, var6_intLifetime1, EditableTextField.field_P, FullscreenStatusDialog.field_S, NanoFrameTimer.field_i);
+                MenuSelectionState.appendRankingRowForSorting(GameAssetsAndFrameTimerState.field_a, false, var6_intLifetime1, EditableTextField.field_P, FullscreenStatusDialog.field_S, NanoFrameTimer.field_i);
               }
             }
             KeyQueueAndTickInterval.sortAndLimitRankingRows((byte) 105, var5);

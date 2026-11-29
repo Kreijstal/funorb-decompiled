@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AccountControlsAndOrbCoinResources {
-    static FullscreenAndScoreMenuState field_a;
+    static QuickChatParameterType field_a;
     static Sprite field_c;
     static ModalDialogHost field_b;
     static volatile int field_d;
@@ -28,7 +28,7 @@ final class AccountControlsAndOrbCoinResources {
 
     static {
         field_d = 0;
-        field_a = new FullscreenAndScoreMenuState(0, 2, 2, 1);
+        field_a = new QuickChatParameterType(0, 2, 2, 1);
         field_e = "Back";
     }
 }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class AccountLinkButton extends InteractiveWidget {
+final class SliderWidgetState extends InteractiveWidget {
     int field_I;
     static char[] field_N;
     private int field_K;
@@ -158,7 +158,7 @@ final class AccountLinkButton extends InteractiveWidget {
               var9 = param1.getParameter("cookieprefix");
               var3 = var9 + "settings";
               if (param0) {
-                AccountLinkButton.clearStaticReferences((byte) -44);
+                SliderWidgetState.clearStaticReferences((byte) -44);
               }
               var4 = (String) (JavaScriptBridge.callWithoutArguments(param1, "getcookies", (byte) 116));
               stackIn_5_0 = var4;
@@ -202,7 +202,7 @@ final class AccountLinkButton extends InteractiveWidget {
         }
     }
 
-    private AccountLinkButton() throws Throwable {
+    private SliderWidgetState() throws Throwable {
         throw new Error();
     }
 

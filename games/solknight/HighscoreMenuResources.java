@@ -6,7 +6,7 @@ final class HighscoreMenuResources {
     static String field_a;
     static IntrusiveDeque field_b;
     static String field_d;
-    static FullscreenAndScoreMenuState field_c;
+    static QuickChatParameterType field_c;
     static String[] field_g;
     static PcmStreamMixer field_f;
 
@@ -157,7 +157,7 @@ final class HighscoreMenuResources {
         field_a = "CONGRATULATIONS!";
         field_d = "Highscores";
         field_b = new IntrusiveDeque();
-        field_c = new FullscreenAndScoreMenuState(4, 1, 1, 1);
+        field_c = new QuickChatParameterType(4, 1, 1, 1);
         field_g = new String[]{"By rating", "By win percentage"};
     }
 }

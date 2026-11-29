@@ -5,7 +5,7 @@ import java.util.*;
 
 final class MenuScreen {
     static long[] field_g;
-    private AccountServiceAndBytePoolSupport field_f;
+    private MenuSelectionState field_f;
     private int field_e;
     static long[][] field_c;
     private int field_b;
@@ -1193,7 +1193,7 @@ final class MenuScreen {
             var10 = var10 + var9;
           }
           var10 += 5;
-          BufferedSocket.field_b.drawString(FullscreenAndScoreMenuState.field_d + 100 * MusicPatch.field_n[var7], 190, var10, 16777215, -1);
+          BufferedSocket.field_b.drawString(QuickChatParameterType.field_d + 100 * MusicPatch.field_n[var7], 190, var10, 16777215, -1);
           var10 = var10 + var9;
           var3Lifetime1 = 190;
           BufferedSocket.field_b.drawString(BitCountAndViewportState.field_b, var3Lifetime1, var10, 16777215, -1);
@@ -1216,7 +1216,7 @@ final class MenuScreen {
         this.field_e = -1;
         this.field_a = -1;
         this.field_d = param0;
-        this.field_f = new AccountServiceAndBytePoolSupport(NetworkGameClient.field_s[param0].length);
+        this.field_f = new MenuSelectionState(NetworkGameClient.field_s[param0].length);
     }
 
     final static void showLoginForStoredIdentifier(int param0) {

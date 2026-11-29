@@ -148,16 +148,16 @@ final class ByteArrayPoolSupport {
           ByteArrayPoolSupport.drawSpriteWithHorizontalAlphaGradient(40, -45, 42, 86, 61, (Sprite) null);
         }
         if (30000 == param0 &&
-          AccountServiceAndBytePoolSupport.field_c > 0) {
-          fieldTemp$2 = AccountServiceAndBytePoolSupport.field_c - 1;
-          AccountServiceAndBytePoolSupport.field_c = AccountServiceAndBytePoolSupport.field_c - 1;
+          MenuSelectionState.field_c > 0) {
+          fieldTemp$2 = MenuSelectionState.field_c - 1;
+          MenuSelectionState.field_c = MenuSelectionState.field_c - 1;
           var2_ref_byte__Lifetime2 = AccountRequestState.field_d[fieldTemp$2];
-          AccountRequestState.field_d[AccountServiceAndBytePoolSupport.field_c] = null;
+          AccountRequestState.field_d[MenuSelectionState.field_c] = null;
           return var2_ref_byte__Lifetime2;
         }
         if (NameValidationAndGameOverResources.field_d != null) {
-          for (var2 = 0; var2 < AccountServiceAndBytePoolSupport.field_i.length; var2++) {
-            if (AccountServiceAndBytePoolSupport.field_i[var2] == param0 &&
+          for (var2 = 0; var2 < MenuSelectionState.field_i.length; var2++) {
+            if (MenuSelectionState.field_i[var2] == param0 &&
               AgeValidator.field_l[var2] > 0) {
               dupTemp$3 = AgeValidator.field_l[var2] - 1;
               arrayValue$4 = NameValidationAndGameOverResources.field_d[var2];

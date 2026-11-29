@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class SoundCache {
-    static FullscreenAndScoreMenuState field_f;
+    static QuickChatParameterType field_f;
     private IntrusiveNodeHashTable field_j;
     private Archive field_a;
     private Archive field_c;
@@ -243,6 +243,6 @@ final class SoundCache {
     }
 
     static {
-        field_f = new FullscreenAndScoreMenuState(9, 0, 4, 1);
+        field_f = new QuickChatParameterType(9, 0, 4, 1);
     }
 }

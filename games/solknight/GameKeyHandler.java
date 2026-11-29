@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event.FocusListener {
-    static AccountServiceAndBytePoolSupport field_b;
+    static MenuSelectionState field_b;
     static int field_c;
     static String field_d;
     static String field_e;
@@ -34,12 +34,12 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static FullscreenAndScoreMenuState[] getClientModeValues(int param0) {
+    final static QuickChatParameterType[] getQuickChatParameterTypes(int param0) {
         if (param0 <= -63) {
-          return new FullscreenAndScoreMenuState[]{AccountControlsAndOrbCoinResources.field_a, ArchiveSourceManager.field_f, FullscreenNoticeType.field_f, HighscoreMenuResources.field_c, Archive.field_i, AccountResponseAndMenuMessages.field_i, NameValidationAndGameOverResources.field_b, SoundCache.field_f, RichTextWidget.field_J, LoginIdentifier.field_b, DialogPhaseAndAppletAudioState.field_a, GzipDecompressor.field_f, AccountRequestState.field_a, PendingAchievementNotice.field_l};
+          return new QuickChatParameterType[]{AccountControlsAndOrbCoinResources.field_a, ArchiveSourceManager.field_f, FullscreenNoticeType.field_f, HighscoreMenuResources.field_c, Archive.field_i, AccountResponseAndMenuMessages.field_i, NameValidationAndGameOverResources.field_b, SoundCache.field_f, RichTextWidget.field_J, LoginIdentifier.field_b, DialogPhaseAndAppletAudioState.field_a, GzipDecompressor.field_f, AccountRequestState.field_a, PendingAchievementNotice.field_l};
         }
-        field_b = (AccountServiceAndBytePoolSupport) null;
-        return new FullscreenAndScoreMenuState[]{AccountControlsAndOrbCoinResources.field_a, ArchiveSourceManager.field_f, FullscreenNoticeType.field_f, HighscoreMenuResources.field_c, Archive.field_i, AccountResponseAndMenuMessages.field_i, NameValidationAndGameOverResources.field_b, SoundCache.field_f, RichTextWidget.field_J, LoginIdentifier.field_b, DialogPhaseAndAppletAudioState.field_a, GzipDecompressor.field_f, AccountRequestState.field_a, PendingAchievementNotice.field_l};
+        field_b = (MenuSelectionState) null;
+        return new QuickChatParameterType[]{AccountControlsAndOrbCoinResources.field_a, ArchiveSourceManager.field_f, FullscreenNoticeType.field_f, HighscoreMenuResources.field_c, Archive.field_i, AccountResponseAndMenuMessages.field_i, NameValidationAndGameOverResources.field_b, SoundCache.field_f, RichTextWidget.field_J, LoginIdentifier.field_b, DialogPhaseAndAppletAudioState.field_a, GzipDecompressor.field_f, AccountRequestState.field_a, PendingAchievementNotice.field_l};
     }
 
     public final synchronized void keyReleased(java.awt.event.KeyEvent param0) {
@@ -226,7 +226,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           field_d = null;
           return;
         }
-        GameKeyHandler.getClientModeValues(-19);
+        GameKeyHandler.getQuickChatParameterTypes(-19);
         field_b = null;
         field_a = null;
         field_d = null;

@@ -10,7 +10,7 @@ final class KeyQueueAndTickInterval {
 
     final static int getAccountRequestAge(byte param0) {
         int var1 = 124 / ((43 - param0) / 37);
-        return StarSpritesAndAccountText.field_d;
+        return MeshVertexData.field_d;
     }
 
     final static void pumpAccountDialogInput(byte param0, int param1) {

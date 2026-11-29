@@ -7,7 +7,7 @@ final class PendingAchievementNotice extends IntrusiveNode {
     static IntrusiveDeque field_j;
     static boolean field_n;
     int field_h;
-    static FullscreenAndScoreMenuState field_l;
+    static QuickChatParameterType field_l;
     static int field_k;
 
     final static String joinTextRange(int param0, int param1, int param2, CharSequence[] param3) {
@@ -355,6 +355,6 @@ final class PendingAchievementNotice extends IntrusiveNode {
         field_j = null;
         field_m = "This password contains your Player Name, and would be easy to guess";
         field_k = 256;
-        field_l = new FullscreenAndScoreMenuState(15, 0, 1, 0);
+        field_l = new QuickChatParameterType(15, 0, 1, 0);
     }
 }

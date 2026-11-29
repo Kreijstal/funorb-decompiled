@@ -5,7 +5,7 @@ final class NameValidationAndGameOverResources {
     static boolean[] field_e;
     static AccountFeedbackAndFrameHistory field_f;
     static byte[][][] field_d;
-    static FullscreenAndScoreMenuState field_b;
+    static QuickChatParameterType field_b;
     static int field_c;
     static String field_a;
 
@@ -135,17 +135,17 @@ final class NameValidationAndGameOverResources {
           return AlphaWidgetContainer.field_K;
         }
         if (PacketBuffer.field_i == ContentTransitionDialog.field_Z) {
-          return StarSpritesAndAccountText.field_r;
+          return MeshVertexData.field_r;
         }
         if (!MenuPainterAndWeaponResources.field_h.hasValidationResponse(false)) {
-          return StarSpritesAndAccountText.field_r;
+          return MeshVertexData.field_r;
         }
         return SoundCache.field_h;
     }
 
     static {
         field_f = new AccountFeedbackAndFrameHistory();
-        field_b = new FullscreenAndScoreMenuState(8, 0, 4, 1);
+        field_b = new QuickChatParameterType(8, 0, 4, 1);
         field_a = "Game over";
     }
 }

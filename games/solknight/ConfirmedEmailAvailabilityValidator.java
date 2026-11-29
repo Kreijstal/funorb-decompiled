@@ -15,10 +15,10 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     final static void showLoginDialogWithMode(boolean param0, int param1) {
         if (param1 > -88) {
           ConfirmedEmailAvailabilityValidator.showLoginDialogWithMode(true, -68);
-          PacketBitMaskTable.openLoginDialogWithFlags(false, 24574, param0);
+          ArchiveRequestDeque.openLoginDialogWithFlags(false, 24574, param0);
           return;
         }
-        PacketBitMaskTable.openLoginDialogWithFlags(false, 24574, param0);
+        ArchiveRequestDeque.openLoginDialogWithFlags(false, 24574, param0);
     }
 
     ConfirmedEmailAvailabilityValidator(EditableTextField param0, EditableTextField param1) {

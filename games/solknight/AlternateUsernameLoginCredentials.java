@@ -88,7 +88,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
               OutgoingPacketAndAccountPromptState.field_c.writeByte(-112, 18);
               OutgoingPacketAndAccountPromptState.field_c.position = OutgoingPacketAndAccountPromptState.field_c.position + 2;
               var10 = OutgoingPacketAndAccountPromptState.field_c.position;
-              var11_ref_StringLifetime2 = AccountLinkButton.readSavedAppletSettings(false, ContactListEntry.getActiveApplet(-79));
+              var11_ref_StringLifetime2 = SliderWidgetState.readSavedAppletSettings(false, ContactListEntry.getActiveApplet(-79));
               if (var11_ref_StringLifetime2 == null) {
                 var11_ref_StringLifetime2 = "";
               }

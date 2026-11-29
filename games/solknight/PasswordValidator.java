@@ -46,7 +46,7 @@ final class PasswordValidator extends TextFieldValidator {
             this.getValidationMessage((String) null, false);
           }
           if (MusicPatchPcmStream.hasUniformCharacters(var5, (byte) -112)) {
-            stackIn_15_0 = StarSpritesAndAccountText.field_P;
+            stackIn_15_0 = MeshVertexData.field_P;
             return stackIn_15_0;
           }
           if (this.containsEmailComponent((byte) 85, param0)) {

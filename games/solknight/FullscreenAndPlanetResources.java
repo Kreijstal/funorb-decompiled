@@ -25,9 +25,9 @@ final class FullscreenAndPlanetResources {
           if (NodeHashTableIterator.field_c == null) {
             NodeHashTableIterator.field_c = "0";
           }
-          AccountServiceAndBytePoolSupport.field_b = param5.getParameter("overxachievements");
-          if (AccountServiceAndBytePoolSupport.field_b == null) {
-            AccountServiceAndBytePoolSupport.field_b = "0";
+          MenuSelectionState.field_b = param5.getParameter("overxachievements");
+          if (MenuSelectionState.field_b == null) {
+            MenuSelectionState.field_b = "0";
           }
           var6 = param5.getParameter("currency");
           if (var6 == null) {

@@ -76,7 +76,7 @@ final class ActionLinkButton extends InteractiveWidget {
         try {
           if (MenuPainterAndWeaponResources.field_h.hasValidationResponse(false) &&
             !param0.equals(MenuPainterAndWeaponResources.field_h.getRequestedName(28903))) {
-            MenuPainterAndWeaponResources.field_h = AccountLinkButton.createAccountValidationResult(param0, false);
+            MenuPainterAndWeaponResources.field_h = SliderWidgetState.createAccountValidationResult(param0, false);
           }
           var2_int = -48 / ((44 - param1) / 48);
           stackIn_4_0 = MenuPainterAndWeaponResources.field_h;

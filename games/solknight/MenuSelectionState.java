@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class AccountServiceAndBytePoolSupport {
+final class MenuSelectionState {
     static int field_c;
     private int field_e;
     private int field_a;
@@ -137,7 +137,7 @@ final class AccountServiceAndBytePoolSupport {
 
     final void updatePointerSelection(int param0, int param1, int param2) {
         if (param0 > -114) {
-          AccountServiceAndBytePoolSupport.createFirstDecodedRgbSprite(54);
+          MenuSelectionState.createFirstDecodedRgbSprite(54);
         }
         if (param1 >= this.field_g) {
           throw new IllegalArgumentException();
@@ -242,7 +242,7 @@ final class AccountServiceAndBytePoolSupport {
     final static void appendRankingRowForSorting(int param0, boolean param1, int param2, int param3, int param4, int param5) {
         EditableTextField.field_I[GzipDecompressor.field_c] = param2;
         if (param1) {
-          AccountServiceAndBytePoolSupport.createFirstDecodedRgbSprite(32);
+          MenuSelectionState.createFirstDecodedRgbSprite(32);
         }
         RasterBuffer.field_e[GzipDecompressor.field_c] = GzipDecompressor.field_c;
         IntHashTable.field_c[GzipDecompressor.field_c] = param0;
@@ -281,7 +281,7 @@ final class AccountServiceAndBytePoolSupport {
         return 102 == this.field_a ? true : false;
     }
 
-    AccountServiceAndBytePoolSupport(int param0) {
+    MenuSelectionState(int param0) {
         this.field_k = false;
         this.field_f = 0;
         this.field_g = param0;

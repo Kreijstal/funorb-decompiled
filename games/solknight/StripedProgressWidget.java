@@ -228,7 +228,7 @@ final class StripedProgressWidget extends UiWidget {
           if (PacketBuffer.isAsciiLetterOrDigit(param1, 126)) {
             return true;
           }
-          var6 = AccountLinkButton.field_N;
+          var6 = SliderWidgetState.field_N;
           var2 = var6;
           for (var3 = param0; var6.length > var3; var3++) {
             var4 = var6[var3];

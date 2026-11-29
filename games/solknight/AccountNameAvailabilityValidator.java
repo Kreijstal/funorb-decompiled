@@ -10,7 +10,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         NameSuggestionsPanel.field_L = 0;
         ArchiveSource.field_a = 0;
         HighscoreMenuResources.field_e = RegistrationTextAndFrameState.field_e;
-        GameKeyHandler.field_b = new AccountServiceAndBytePoolSupport(2);
+        GameKeyHandler.field_b = new MenuSelectionState(2);
         GameKeyHandler.field_b.resetSelectionMode(param1, -1, BufferedSocket.hitTestAccountChoices(BufferedSocket.field_m, PacketBuffer.field_j, param0), param0 + 121);
     }
 

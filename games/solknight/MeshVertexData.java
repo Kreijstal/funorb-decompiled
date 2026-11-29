@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class StarSpritesAndAccountText {
+final class MeshVertexData {
     static Sprite[] field_l;
     int field_E;
     short field_F;
@@ -142,7 +142,7 @@ final class StarSpritesAndAccountText {
         this.setMeshBoundsValid(false);
     }
 
-    StarSpritesAndAccountText() {
+    MeshVertexData() {
         this.field_f = false;
         this.field_j = (byte) 0;
     }

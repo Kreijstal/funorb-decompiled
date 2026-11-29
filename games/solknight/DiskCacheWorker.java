@@ -3,7 +3,7 @@
  */
 final class DiskCacheWorker implements Runnable {
     static java.awt.Color field_e;
-    private PacketBitMaskTable field_d;
+    private ArchiveRequestDeque field_d;
     private Thread field_c;
     int field_a;
     private boolean field_b;
@@ -280,7 +280,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_d = new PacketBitMaskTable();
+        this.field_d = new ArchiveRequestDeque();
         this.field_b = false;
         this.field_a = 0;
         try {

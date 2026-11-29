@@ -40,7 +40,7 @@ final class MenuAndAccountFlowState {
             return;
           }
           stackIn_12_0 = false;
-          stackIn_13_1 = !(13 <= StarSpritesAndAccountText.field_d);
+          stackIn_13_1 = !(13 <= MeshVertexData.field_d);
           TextFieldValidator.field_h = AccountResponseAndMenuMessages.createAccountSuccessResult(stackIn_12_0, stackIn_13_1);
           var6 = (String[]) null;
           ModalDialog.publishAccountNameSuggestions(1, (String[]) null);

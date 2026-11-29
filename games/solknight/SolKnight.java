@@ -246,7 +246,7 @@ public final class SolKnight extends NetworkGameClient {
           MidiFileReader.clearStaticReferences();
           MusicPatchPcmStream.clearDeclaredStaticReferences(-94);
           RegistrationAndSoundStatusText.clearDeclaredStaticReferences(127);
-          AccountServiceAndBytePoolSupport.clearStaticReferences((byte) 123);
+          MenuSelectionState.clearStaticReferences((byte) 123);
           ComboAndScoreRowState.clearStaticReferences(true);
           AchievementQueueAndMenuFrameResources.clearStaticReferences((byte) 53);
           PlayfieldHudAndArchiveSupport.clearPlayfieldSupportReferences(-121);
@@ -290,7 +290,7 @@ public final class SolKnight extends NetworkGameClient {
           HighscoreMenuResources.clearStaticReferences(103);
           PcmOutputWorker.clearStaticReferences((byte) -90);
           SocketArchiveNetworkClient.clearArchiveAndMenuResources(false);
-          PacketBitMaskTable.clearPacketBitMasks((byte) -113);
+          ArchiveRequestDeque.clearPacketBitMasks((byte) -113);
           NetworkArchiveRequest.resetStaticState(-74);
           SectorCacheStore.resetStaticState((byte) 102);
           DiskArchiveRequest.releaseDeclaredStaticReferences(80);
@@ -304,7 +304,7 @@ public final class SolKnight extends NetworkGameClient {
           RasterProjectionTables.clearStaticReferences();
           SaveResultsPromptAndUiResources.clearStaticReferences(-78);
           BitCountAndViewportState.resetStaticState((byte) -87);
-          StarSpritesAndAccountText.resetStaticState(-18662);
+          MeshVertexData.resetStaticState(-18662);
           FullscreenTimeoutAndFrameRate.clearFullscreenAndQuitText(false);
           ScoreRowAndAchievementSprites.clearStaticReferences((byte) 58);
           SharedWidgetThemeAndValidationText.clearWidgetValidationResources((byte) -102);
@@ -365,7 +365,7 @@ public final class SolKnight extends NetworkGameClient {
           NameSuggestionAndLockedAchievementResources.clearStaticReferences(19161);
           RegistrationAgreementPane.clearAgreementPaneStaticReferences(-28528);
           RadialSelectorWidget.clearRadialSelectorReference(-3);
-          AccountLinkButton.clearStaticReferences((byte) 54);
+          SliderWidgetState.clearStaticReferences((byte) 54);
           SoundFilter.clearStaticReferences();
           MenuAndAccountFlowState.clearAccountFlowResources(true);
           RichTextLayout.resetStaticState(-14275);
@@ -373,7 +373,7 @@ public final class SolKnight extends NetworkGameClient {
           GrowableIntArray.resetStaticState(1);
           DraggableWidgetContainer.clearStaticReferences(false);
           DropTargetWidgetContainer.clearDeclaredStaticReferences(114);
-          FullscreenAndScoreMenuState.clearStaticReferences(255);
+          QuickChatParameterType.clearStaticReferences(255);
           IterableNodeHashTable.clearStaticReferences(7903);
           SecondaryNodeDeque.clearStaticReferences((byte) -61);
           WeightedCacheEntry.clearDeclaredStaticReferences(99);
@@ -637,7 +637,7 @@ public final class SolKnight extends NetworkGameClient {
           SocketConnector.field_g = ClientRequestAndFrameState.loadBitmapFontByName(GameAssetsAndFrameTimerState.field_c, 1, "b12", "", field_I);
           MenuPainterAndWeaponResources.field_e = SecondaryNodeDeque.loadSpriteStripByName(GameAssetsAndFrameTimerState.field_c, -18362, "guns", "");
           GrowableIntArray.field_d = Asteroid.loadRgbSpriteByName("husk", "", GameAssetsAndFrameTimerState.field_c, (byte) -125);
-          StarSpritesAndAccountText.field_l = SecondaryNodeDeque.loadSpriteStripByName(GameAssetsAndFrameTimerState.field_c, -18362, "stars", "");
+          MeshVertexData.field_l = SecondaryNodeDeque.loadSpriteStripByName(GameAssetsAndFrameTimerState.field_c, -18362, "stars", "");
           AsteroidSpritesAndRegistrationHints.field_i = SecondaryNodeDeque.loadSpriteStripByName(GameAssetsAndFrameTimerState.field_c, param0 - 18362, "asteroids", "");
           AccountReplyAndRasterState.field_c = SecondaryNodeDeque.loadSpriteStripByName(GameAssetsAndFrameTimerState.field_c, -18362, "ammo", "");
           Bzip2State.field_n = Asteroid.loadRgbSpriteByName("sword", "", GameAssetsAndFrameTimerState.field_c, (byte) -124);
@@ -958,7 +958,7 @@ public final class SolKnight extends NetworkGameClient {
             if (var7 > 255) {
               var7 = 255;
             }
-            StarSpritesAndAccountText.field_l[var3].drawAdditive(var5, var6, var7);
+            MeshVertexData.field_l[var3].drawAdditive(var5, var6, var7);
             var4_int += 2;
           }
           if (MenuSelectionAndLevelParameters.currentScreenIndex == MenuPainterAndFontLoadingState.field_f) {

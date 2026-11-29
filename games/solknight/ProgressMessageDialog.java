@@ -564,7 +564,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             field_sb = 30;
           }
           OutgoingPacketAndAccountPromptState.field_c.writeByte(-110, var6);
-          var7 = AccountLinkButton.readSavedAppletSettings(false, ContactListEntry.getActiveApplet(param0 ^ 25799));
+          var7 = SliderWidgetState.readSavedAppletSettings(false, ContactListEntry.getActiveApplet(param0 ^ 25799));
           if (var7 == null) {
             var7 = "";
           }

@@ -25,7 +25,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(int param0, int param1, int param2, InteractiveWidget param3, boolean param4) {
         if (this.field_wb) {
-          PacketBitMaskTable.openLoginDialogWithFlags(true, 24574, false);
+          ArchiveRequestDeque.openLoginDialogWithFlags(true, 24574, false);
           return;
         }
         try {

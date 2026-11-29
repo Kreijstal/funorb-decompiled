@@ -142,14 +142,14 @@ final class PlayfieldHudAndArchiveSupport {
     }
 
     final static void initializeAccountUi(Archive param0, boolean param1, byte param2, Archive param3, Archive param4) {
-        MenuPainterAndWeaponResources.field_h = AccountLinkButton.createAccountValidationResult("", false);
+        MenuPainterAndWeaponResources.field_h = SliderWidgetState.createAccountValidationResult("", false);
         MenuPainterAndWeaponResources.field_h.recordValidationResponse(false, (byte) -75);
         ProgressMessageDialog.loadSharedDialogArtwork(param0, false, param3, param4);
         if (param2 != -110) {
           return;
         }
         try {
-          FullscreenAndScoreMenuState.initializeAccountDialogManager(-13408);
+          QuickChatParameterType.initializeAccountDialogManager(-13408);
           ComboAndScoreRowState.field_o = MatchingFieldValidator.field_p;
           PacketBuffer.field_i = MatchingFieldValidator.field_p;
         } catch (RuntimeException runtimeException) {

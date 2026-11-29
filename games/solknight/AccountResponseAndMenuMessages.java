@@ -12,7 +12,7 @@ final class AccountResponseAndMenuMessages extends IntrusiveNode {
     int[] field_m;
     byte[][][] field_q;
     PlatformTask[] field_s;
-    static FullscreenAndScoreMenuState field_i;
+    static QuickChatParameterType field_i;
     private static long[] field_n;
 
     final static AccountServiceResult createAccountSuccessResult(boolean param0, boolean param1) {
@@ -30,7 +30,7 @@ final class AccountResponseAndMenuMessages extends IntrusiveNode {
         field_l = null;
         field_n = null;
         if (param0 != 7) {
-          field_i = (FullscreenAndScoreMenuState) null;
+          field_i = (QuickChatParameterType) null;
         }
         field_j = null;
     }
@@ -95,7 +95,7 @@ final class AccountResponseAndMenuMessages extends IntrusiveNode {
         long var0;
         field_j = new String[]{"Connecting to update server", "Verbinde mit Aktualisierungsserver", "Connexion au serveur de mise à jour", "Conectando ao servidor de atualização", "Met updateserver verbinden", "Connecting to update server (untranslated)"};
         field_l = new ClientProtocolPhaseAndLevelState();
-        field_i = new FullscreenAndScoreMenuState(7, 0, 1, 1);
+        field_i = new QuickChatParameterType(7, 0, 1, 1);
         field_n = new long[256];
         for (var2 = 0; var2 < 256; var2++) {
           var0 = (long)var2;

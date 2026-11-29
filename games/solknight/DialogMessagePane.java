@@ -1604,7 +1604,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
                 }
                 var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("login_username_email", 4);
                 if (null != var2) {
-                  AccountLinkButton.field_J = Archive.decodeCp1252(true, var2);
+                  SliderWidgetState.field_J = Archive.decodeCp1252(true, var2);
                 }
                 var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("login_username", 4);
                 if (null != var2) {
@@ -1740,7 +1740,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
                 }
                 var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_passrepeated", 4);
                 if (var2 != null) {
-                  StarSpritesAndAccountText.field_P = Archive.decodeCp1252(true, var2);
+                  MeshVertexData.field_P = Archive.decodeCp1252(true, var2);
                 }
                 var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_passlength", 4);
                 if (var2 != null) {
@@ -2402,7 +2402,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
                 }
                 var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("orbpoints", 4);
                 if (var2 != null) {
-                  FullscreenAndScoreMenuState.field_d = Archive.decodeCp1252(true, var2);
+                  QuickChatParameterType.field_d = Archive.decodeCp1252(true, var2);
                 }
                 var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("orbcoins", 4);
                 if (null != var2) {
@@ -2802,11 +2802,11 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
                 }
                 var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_accept_countdown_pl", 4);
                 if (var2 != null) {
-                  FullscreenAndScoreMenuState.field_f = Archive.decodeCp1252(true, var2);
+                  QuickChatParameterType.field_f = Archive.decodeCp1252(true, var2);
                 }
                 var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_nonmember", 4);
                 if (var2 != null) {
-                  FullscreenAndScoreMenuState.field_e = Archive.decodeCp1252(true, var2);
+                  QuickChatParameterType.field_e = Archive.decodeCp1252(true, var2);
                 }
                 var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_button_close", 4);
                 if (null != var2) {
@@ -3034,7 +3034,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
                 }
                 var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("discard", 4);
                 if (null != var2) {
-                  FullscreenAndScoreMenuState.field_b = Archive.decodeCp1252(true, var2);
+                  QuickChatParameterType.field_b = Archive.decodeCp1252(true, var2);
                 }
                 var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin4,1", 4);
                 if (var2 != null) {

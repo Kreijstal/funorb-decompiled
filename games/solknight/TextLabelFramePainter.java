@@ -23,15 +23,15 @@ final class TextLabelFramePainter implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var11 = 0;
-        AccountLinkButton var12 = null;
+        SliderWidgetState var12 = null;
         var11 = SolKnight.field_L ? 1 : 0;
         try {
-          if (param4 instanceof AccountLinkButton) {
+          if (param4 instanceof SliderWidgetState) {
             stackIn_4_0 = (UiWidget) (param4);
           } else {
             stackIn_4_0 = null;
           }
-          var12 = (AccountLinkButton) (stackIn_4_0);
+          var12 = (SliderWidgetState) (stackIn_4_0);
           if (var12 == null) {
           }
           SoftwareRasterizer.fillRectangle(param3 + param4.field_m, param4.field_j + param1, param4.field_t, param4.field_x, this.field_c);

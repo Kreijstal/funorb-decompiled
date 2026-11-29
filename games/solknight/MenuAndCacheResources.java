@@ -81,7 +81,7 @@ final class MenuAndCacheResources {
           AlphaWidgetContainer.field_M = param2;
           FullscreenFocusCanvas.field_d = true;
           if (AlphaWidgetContainer.field_M == 0) {
-            var3_int = DialogTextMetricsAndLoginReply.wrapBalancedText((byte) 3, FullscreenAndScoreMenuState.field_e, LabeledWidgetContainer.field_H, SingleChildWidgetContainer.field_A, AchievementQueueAndMenuFrameResources.field_c);
+            var3_int = DialogTextMetricsAndLoginReply.wrapBalancedText((byte) 3, QuickChatParameterType.field_e, LabeledWidgetContainer.field_H, SingleChildWidgetContainer.field_A, AchievementQueueAndMenuFrameResources.field_c);
             var4 = var3_int + 3;
             ImageProducerRasterBuffer.field_l = new int[var4];
             MenuTextAndArchiveResponseState.field_d = new String[var4];
@@ -100,7 +100,7 @@ final class MenuAndCacheResources {
             ImageProducerRasterBuffer.field_l[-1 + var4] = 1;
             ByteArrayPoolSupport.field_b[1] = 5;
           } else if (AlphaWidgetContainer.field_M == 1) {
-            var3_int = DialogTextMetricsAndLoginReply.wrapBalancedText((byte) 3, FullscreenAndScoreMenuState.field_e, LabeledWidgetContainer.field_H, SingleChildWidgetContainer.field_A, AchievementQueueAndMenuFrameResources.field_c);
+            var3_int = DialogTextMetricsAndLoginReply.wrapBalancedText((byte) 3, QuickChatParameterType.field_e, LabeledWidgetContainer.field_H, SingleChildWidgetContainer.field_A, AchievementQueueAndMenuFrameResources.field_c);
             var4 = 2 + var3_int;
             ImageProducerRasterBuffer.field_l = new int[var4];
             MenuTextAndArchiveResponseState.field_d = new String[var4];
@@ -192,7 +192,7 @@ final class MenuAndCacheResources {
             ArrayBlockSupport.copyObjectRange(AchievementQueueAndMenuFrameResources.field_c, 0, FullscreenAndPlanetResources.field_b, 0, var4);
             PendingScoreSubmission.field_h = new String[-1 + (var3_int - var4)];
             ArrayBlockSupport.copyObjectRange(AchievementQueueAndMenuFrameResources.field_c, var4 + 1, PendingScoreSubmission.field_h, 0, -var4 + (var3_int - 1));
-            var3_int = DialogTextMetricsAndLoginReply.wrapBalancedText((byte) 3, LoginPanel.substituteIndexedPlaceholders(FullscreenAndScoreMenuState.field_f, new String[]{"<br><%0><br>"}, -63), LabeledWidgetContainer.field_H, SingleChildWidgetContainer.field_A, AchievementQueueAndMenuFrameResources.field_c);
+            var3_int = DialogTextMetricsAndLoginReply.wrapBalancedText((byte) 3, LoginPanel.substituteIndexedPlaceholders(QuickChatParameterType.field_f, new String[]{"<br><%0><br>"}, -63), LabeledWidgetContainer.field_H, SingleChildWidgetContainer.field_A, AchievementQueueAndMenuFrameResources.field_c);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(AchievementQueueAndMenuFrameResources.field_c[var5])) {

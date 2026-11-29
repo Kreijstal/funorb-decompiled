@@ -79,7 +79,7 @@ final class AccountErrorAndProjectionResources {
             field_a = (int[]) null;
           }
           if (SoundLoadingAndRankingState.decodeSpriteSheetFromArchive(108, param3, param2, param1)) {
-            stackIn_6_0 = AccountServiceAndBytePoolSupport.createFirstDecodedRgbSprite(0);
+            stackIn_6_0 = MenuSelectionState.createFirstDecodedRgbSprite(0);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;

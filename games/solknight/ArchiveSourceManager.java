@@ -3,7 +3,7 @@
  */
 final class ArchiveSourceManager {
     static int field_j;
-    static FullscreenAndScoreMenuState field_f;
+    static QuickChatParameterType field_f;
     private ArchiveNetworkClient field_h;
     private DiskCacheWorker field_l;
     private java.math.BigInteger field_e;
@@ -295,7 +295,7 @@ final class ArchiveSourceManager {
     static {
         field_j = 0;
         field_d = false;
-        field_f = new FullscreenAndScoreMenuState(1, 2, 2, 0);
+        field_f = new QuickChatParameterType(1, 2, 2, 0);
         field_a = "Destroyed";
         field_i = new FullscreenNoticeType();
     }

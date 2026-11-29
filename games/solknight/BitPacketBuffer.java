@@ -28,7 +28,7 @@ final class BitPacketBuffer extends PacketBuffer {
         }
     }
 
-    final static void bucketModelFacesByDepth(int param0, boolean param1, boolean param2, StarSpritesAndAccountText param3, int param4) {
+    final static void bucketModelFacesByDepth(int param0, boolean param1, boolean param2, MeshVertexData param3, int param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_10_0 = false;
         int stackIn_24_0 = 0;
@@ -95,11 +95,11 @@ final class BitPacketBuffer extends PacketBuffer {
               }
               if (!stackIn_10_0 ||
                 -(var15 * var16) + var17 * var14 < 0) {
-                var12Lifetime1 = PacketBitMaskTable.field_a[var9];
+                var12Lifetime1 = ArchiveRequestDeque.field_a[var9];
                 if (var12Lifetime1 != -2147483648) {
-                  var13Lifetime1 = PacketBitMaskTable.field_a[var10];
+                  var13Lifetime1 = ArchiveRequestDeque.field_a[var10];
                   if (-2147483648 != var13Lifetime1) {
-                    var14 = PacketBitMaskTable.field_a[var11];
+                    var14 = ArchiveRequestDeque.field_a[var11];
                     if (var14 != -2147483648) {
                       var15 = -var6 + (var13Lifetime1 + var12Lifetime1) + var14;
                       stackIn_24_0 = MenuAndAccountFlowState.field_b.length - 1;

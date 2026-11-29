@@ -4,10 +4,10 @@
 abstract class ArchiveNetworkClient {
     static IntrusiveDeque field_f;
     static Sprite field_g;
-    PacketBitMaskTable field_m;
-    PacketBitMaskTable field_i;
-    PacketBitMaskTable field_d;
-    PacketBitMaskTable field_k;
+    ArchiveRequestDeque field_m;
+    ArchiveRequestDeque field_i;
+    ArchiveRequestDeque field_d;
+    ArchiveRequestDeque field_k;
     long field_b;
     int field_j;
     PacketBuffer field_e;
@@ -106,7 +106,7 @@ abstract class ArchiveNetworkClient {
         if (param0 == -21) {
           return 20 <= this.getPriorityRequestCount(false) ? true : false;
         }
-        this.field_m = (PacketBitMaskTable) null;
+        this.field_m = (ArchiveRequestDeque) null;
         return 20 <= this.getPriorityRequestCount(false) ? true : false;
     }
 
@@ -119,10 +119,10 @@ abstract class ArchiveNetworkClient {
     }
 
     ArchiveNetworkClient() {
-        this.field_m = new PacketBitMaskTable();
-        this.field_i = new PacketBitMaskTable();
-        this.field_d = new PacketBitMaskTable();
-        this.field_k = new PacketBitMaskTable();
+        this.field_m = new ArchiveRequestDeque();
+        this.field_i = new ArchiveRequestDeque();
+        this.field_d = new ArchiveRequestDeque();
+        this.field_k = new ArchiveRequestDeque();
         this.field_e = new PacketBuffer(6);
         this.field_n = (byte) 0;
         this.field_l = 0;

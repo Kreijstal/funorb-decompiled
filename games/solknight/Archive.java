@@ -5,7 +5,7 @@ final class Archive {
     private int field_e;
     private ArchiveIndex field_g;
     private Object[] field_c;
-    static FullscreenAndScoreMenuState field_i;
+    static QuickChatParameterType field_i;
     private boolean field_h;
     static AccountRequestState field_d;
     static int field_f;
@@ -967,7 +967,7 @@ final class Archive {
 
     static {
         int var0 = 0;
-        field_i = new FullscreenAndScoreMenuState(6, 0, 4, 2);
+        field_i = new QuickChatParameterType(6, 0, 4, 2);
         field_d = new AccountRequestState();
         field_a = new LogoSpriteAndProjectionState[255];
         for (var0 = 0; field_a.length > var0; var0++) {
