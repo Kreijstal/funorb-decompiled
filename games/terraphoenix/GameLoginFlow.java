@@ -28,7 +28,7 @@ final class GameLoginFlow {
           var2 = (bk.isOfflineInterfaceActive(-25704)) ? 0 : 1;
         } else {
           if (null == ab.field_b) {
-            ClientSharedState.field_b = MouseWheelInput.a(480, 640, 0, 0, (byte) 112, DirectByteStorage.field_l);
+            ClientSharedState.field_b = MouseWheelInput.createFullscreenCanvas(480, 640, 0, 0, (byte) 112, DirectByteStorage.field_l);
           } else {
             ClientSharedState.field_b = ab.field_b.enterFullscreen(0);
             AccountConnectionState.notifyBrowserOfWindowResize(2, 12);
@@ -95,7 +95,7 @@ final class GameLoginFlow {
               TextFieldValidator.field_l.position = 0;
               TextFieldValidator.field_l.writeByte(14, 28);
               TextFieldValidator.field_l.writeByte(NameSuggestionsPanel.field_K.getLoginMethod(0).field_c, -115);
-              IntHashTable.a(-1, 0);
+              IntHashTable.flushGameConnectionOutput(-1, 0);
               mh.field_a = s.field_c;
             }
             if (param1 != 29398) {
@@ -108,7 +108,7 @@ final class GameLoginFlow {
               if (0 != var6_int) {
                 WeightedObjectCache.field_b = var6_int;
                 mh.field_a = vf.field_c;
-                qh.field_d = -1;
+                IncomingPacketState.field_d = -1;
               } else {
                 mh.field_a = DraggableWidgetContainer.field_J;
               }
@@ -117,7 +117,7 @@ final class GameLoginFlow {
               FrameTimer.a(-110, 8)) {
               kd.field_c = LevelEditor.field_j.readLong((byte) 78);
               LevelEditor.field_j.position = 0;
-              gj.a(param0, param4, 1, NameSuggestionsPanel.field_K, param5);
+              gj.writeGameLoginPacket(param0, param4, 1, NameSuggestionsPanel.field_K, param5);
               mh.field_a = DebouncedFieldValidator.field_b;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -131,7 +131,7 @@ final class GameLoginFlow {
                 1 != var6_intLifetime1) {
                 if (var6_intLifetime1 != 8) {
                   mh.field_a = vf.field_c;
-                  qh.field_d = -1;
+                  IncomingPacketState.field_d = -1;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -143,7 +143,7 @@ final class GameLoginFlow {
               }
               if (decompiledFrameRemainder0) {
                 mh.field_a = WidgetContainer.field_B;
-                qh.field_d = -1;
+                IncomingPacketState.field_d = -1;
               }
             }
             if (WidgetContainer.field_B == mh.field_a &&

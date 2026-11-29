@@ -271,7 +271,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static BinaryBitmapFont a(Archive param0, int param1, Archive param2, int param3, int param4) {
+    final static BinaryBitmapFont loadGameBitmapFontById(Archive param0, int param1, Archive param2, int param3, int param4) {
         RuntimeException var5 = null;
         String var6 = null;
         BinaryBitmapFont stackIn_6_0 = null;
@@ -286,7 +286,7 @@ final class MidiPcmStream extends PcmStream {
             var6 = (String) null;
             MidiPcmStream.rewriteAppletUrlContext((java.net.URL) null, (String) null, (String) null, true, -103);
           }
-          if (!DualLinkNode.a(param1, param3, param2, true)) {
+          if (!DualLinkNode.decodeArchivedSpriteSheet(param1, param3, param2, true)) {
             return null;
           }
           stackIn_6_0 = fm.createBitmapFontFromDecodedGlyphs(param0.getFile(param1, 127, param3), 38);

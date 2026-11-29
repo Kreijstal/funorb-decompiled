@@ -40,7 +40,7 @@ final class gj {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2, LoginCredentials param3, boolean param4) {
+    final static void writeGameLoginPacket(boolean param0, int param1, int param2, LoginCredentials param3, boolean param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -96,7 +96,7 @@ final class gj {
           }
           ea.writeEncryptedCredentialPayload(SquadMemberProfile.field_o, nc.field_c, 0, MeshMaterial.field_c, TextFieldValidator.field_l);
           TextFieldValidator.field_l.backpatchShortLength(-var5_int + TextFieldValidator.field_l.position, -20125);
-          IntHashTable.a(-1, param2 - 1);
+          IntHashTable.flushGameConnectionOutput(-1, param2 - 1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -112,7 +112,7 @@ final class gj {
         }
     }
 
-    final static boolean a(BattleState param0, int param1, byte param2, int param3) {
+    final static boolean handleBattleIndicatorClick(BattleState param0, int param1, byte param2, int param3) {
         int var4_int = 0;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
@@ -160,7 +160,7 @@ final class gj {
         }
     }
 
-    final static void a(NineSliceFrame param0, NineSliceFrame param1, int param2, int param3, BitmapFont param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, NineSliceFrame param14, int param15, int param16, BitmapFont param17, int param18, int param19, int param20) {
+    final static void configureClientNoticeTheme(NineSliceFrame param0, NineSliceFrame param1, int param2, int param3, BitmapFont param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, NineSliceFrame param14, int param15, int param16, BitmapFont param17, int param18, int param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

@@ -42,10 +42,10 @@ final class aj {
         DelegatingCanvas.field_b = param2;
         if (param1 != -19605) {
           field_a = (Sprite[]) null;
-          lm.field_d = param0;
+          StartupMeshRenderer.field_d = param0;
           return;
         }
-        lm.field_d = param0;
+        StartupMeshRenderer.field_d = param0;
     }
 
     public static void clearStaticReferences(boolean param0) {

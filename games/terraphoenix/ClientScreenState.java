@@ -342,7 +342,7 @@ final class ClientScreenState extends IntrusiveNode {
             if (0 > f.field_a[var5Lifetime2]) {
               stackIn_113_1 = DelegatingCanvas.field_b;
             } else {
-              stackIn_113_1 = lm.field_d;
+              stackIn_113_1 = StartupMeshRenderer.field_d;
             }
             BufferedRandomAccessFile.field_e = stackIn_112_0 + stackIn_113_1;
           }
@@ -360,8 +360,8 @@ final class ClientScreenState extends IntrusiveNode {
               BrowserCookieSupport.field_d[var5Lifetime3][0] = -BattleIndicator.field_j + var9Lifetime1;
               BrowserCookieSupport.field_d[var5Lifetime3][1] = var6Lifetime3;
               BrowserCookieSupport.field_d[var5Lifetime3][2] = var8Lifetime2 + (BattleIndicator.field_j << 1);
-              var6Lifetime3 = var6Lifetime3 + (lm.field_d + ((ChatMessage.field_b << 1) + FullscreenStatusDialog.field_ab));
-              BrowserCookieSupport.field_d[var5Lifetime3][3] = (ChatMessage.field_b << 1) + lm.field_d;
+              var6Lifetime3 = var6Lifetime3 + (StartupMeshRenderer.field_d + ((ChatMessage.field_b << 1) + FullscreenStatusDialog.field_ab));
+              BrowserCookieSupport.field_d[var5Lifetime3][3] = (ChatMessage.field_b << 1) + StartupMeshRenderer.field_d;
             } else {
               var6Lifetime3 = var6Lifetime3 + DelegatingCanvas.field_b;
             }

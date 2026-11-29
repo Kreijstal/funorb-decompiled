@@ -890,17 +890,17 @@ final class MapTile {
               ((Sprite) (var9)).drawOpaque(0, 0);
               if (this.map.state != null &&
                 this.map.state.field_L > 0) {
-                NodeHashTableIterator.a((byte) -86, u.field_a, 16777215);
-                NodeHashTableIterator.a((byte) -86, u.field_a, 16744576);
-                NodeHashTableIterator.a((byte) -86, u.field_a, 16728128);
-                NodeHashTableIterator.a((byte) -86, u.field_a, 8388608);
-                NodeHashTableIterator.a((byte) -86, u.field_a, 4194304);
+                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16777215);
+                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16744576);
+                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16728128);
+                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 8388608);
+                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 4194304);
               } else {
-                NodeHashTableIterator.a((byte) -86, u.field_a, 16777215);
-                NodeHashTableIterator.a((byte) -86, u.field_a, 8454016);
-                NodeHashTableIterator.a((byte) -86, u.field_a, 4259648);
-                NodeHashTableIterator.a((byte) -86, u.field_a, 32768);
-                NodeHashTableIterator.a((byte) -86, u.field_a, 16384);
+                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16777215);
+                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 8454016);
+                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 4259648);
+                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 32768);
+                NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16384);
               }
               ((Sprite) (var9)).drawSilhouette(0, 0, 0);
               DequeCursor.field_f.setAsRasterTarget(0);
@@ -1460,17 +1460,17 @@ final class MapTile {
             ((Sprite) (var9Lifetime1)).drawOpaque(0, 0);
             if (null != this.map.state &&
               this.map.state.field_L > 0) {
-              NodeHashTableIterator.a((byte) -86, u.field_a, 16777215);
-              NodeHashTableIterator.a((byte) -86, u.field_a, 16744576);
-              NodeHashTableIterator.a((byte) -86, u.field_a, 16728128);
-              NodeHashTableIterator.a((byte) -86, u.field_a, 8388608);
-              NodeHashTableIterator.a((byte) -86, u.field_a, 4194304);
+              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16777215);
+              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16744576);
+              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16728128);
+              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 8388608);
+              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 4194304);
             } else {
-              NodeHashTableIterator.a((byte) -86, u.field_a, 16777215);
-              NodeHashTableIterator.a((byte) -86, u.field_a, 8454016);
-              NodeHashTableIterator.a((byte) -86, u.field_a, 4259648);
-              NodeHashTableIterator.a((byte) -86, u.field_a, 32768);
-              NodeHashTableIterator.a((byte) -86, u.field_a, 16384);
+              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16777215);
+              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 8454016);
+              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 4259648);
+              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 32768);
+              NodeHashTableIterator.outlineSpriteMask((byte) -86, u.field_a, 16384);
             }
             ((Sprite) (var9Lifetime1)).drawSilhouette(0, 0, 0);
             DequeCursor.field_f.setAsRasterTarget(param4 ^ 125);

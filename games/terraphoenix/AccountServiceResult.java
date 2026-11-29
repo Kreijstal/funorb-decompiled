@@ -124,7 +124,7 @@ final class AccountServiceResult {
         try {
           var1_int = param0 ? 1 : 0;
           var2 = 0;
-          while (DefaultTextWidgetRenderer.d(1)) {
+          while (DefaultTextWidgetRenderer.pollKeyboardEvent(1)) {
             ai.field_i.handleVerticalSelectionKey((byte) -87);
             if (ai.field_i.isClickOrConfirmRequested((byte) -127)) {
               var1_int = 1;
@@ -134,7 +134,7 @@ final class AccountServiceResult {
             }
             var2 = 1;
           }
-          ai.field_i.updatePointerSelection(ArchiveLoadRequirement.findNoticeMenuItemAt(-88, MouseWheelInput.field_b, DisplayMode.field_j), 127, ArchiveLoadRequirement.findNoticeMenuItemAt(-110, lm.field_c, mm.field_c));
+          ai.field_i.updatePointerSelection(ArchiveLoadRequirement.findNoticeMenuItemAt(-88, MouseWheelInput.field_b, DisplayMode.field_j), 127, ArchiveLoadRequirement.findNoticeMenuItemAt(-110, StartupMeshRenderer.field_c, mm.field_c));
           if (ai.field_i.isClickOrConfirmRequested((byte) -118)) {
             var1_int = 1;
           }

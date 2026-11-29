@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qh implements WidgetActionListener {
+final class IncomingPacketState implements WidgetActionListener {
     static Sprite field_b;
     static int[] field_c;
     private int field_f;
@@ -12,7 +12,7 @@ final class qh implements WidgetActionListener {
     final static AccountIdentifier createActiveAccountIdentifier(boolean param0) {
         String var1 = pb.getActiveAccountName((byte) -47);
         if (!param0) {
-          qh.createActiveAccountIdentifier(false);
+          IncomingPacketState.createActiveAccountIdentifier(false);
           if (var1 != null) {
             if (!(var1.indexOf('@') < 0)) {
               var1 = "";
@@ -94,7 +94,7 @@ final class qh implements WidgetActionListener {
         }
     }
 
-    public qh() {
+    public IncomingPacketState() {
         this.field_e = WeightedObjectCache.field_e;
         this.field_a = 1;
         this.field_f = 1;
@@ -104,11 +104,11 @@ final class qh implements WidgetActionListener {
         field_b = null;
         field_c = null;
         if (param0 != -25) {
-          qh.createActiveAccountIdentifier(true);
+          IncomingPacketState.createActiveAccountIdentifier(true);
         }
     }
 
-    qh(BitmapFont param0, int param1, int param2) {
+    IncomingPacketState(BitmapFont param0, int param1, int param2) {
         try {
           this.field_a = param1;
           this.field_f = param2;

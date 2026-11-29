@@ -10,7 +10,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
     static Sprite field_hb;
     static int field_gb;
 
-    final static Archive a(int param0, int param1, boolean param2, boolean param3, int param4, boolean param5) {
+    final static Archive createCachedResourceArchive(int param0, int param1, boolean param2, boolean param3, int param4, boolean param5) {
         try {
           Object var6 = null;
           Object var7 = null;
@@ -75,7 +75,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         try {
           super.replaceContent(param0, -31);
           if (param1 > -21) {
-            StandardContentDialog.a(46, 78, false, false, -28, false);
+            StandardContentDialog.createCachedResourceArchive(46, 78, false, false, -28, false);
           }
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "jg.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

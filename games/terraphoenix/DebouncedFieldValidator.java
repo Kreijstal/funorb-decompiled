@@ -106,7 +106,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
               TextLayout.field_a[var18] = TextLayout.field_a[var18] + DualLinkNode.field_j[var15][var18];
             }
             HighscoreQuery.projectMeshAndBucketFaces(var17, true, ik.field_c, 37, false, TextLayout.field_a, false);
-            lm.a(var17, var13Lifetime1, var7Lifetime1, var12Lifetime1, var9Lifetime1, 0, var8Lifetime1, var14);
+            StartupMeshRenderer.drawLitStartupMeshFaces(var17, var13Lifetime1, var7Lifetime1, var12Lifetime1, var9Lifetime1, 0, var8Lifetime1, var14);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

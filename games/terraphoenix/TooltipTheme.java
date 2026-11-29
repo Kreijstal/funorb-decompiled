@@ -194,7 +194,7 @@ final class TooltipTheme {
         try {
           var5[4] = (Sprite) ((Object) var18);
           var4.createStateStyleLayer(4, 3).setPaintPreviousLayer(-47, true).setFrameSprites(var5, (byte) 45);
-          var4.createStateStyleLayer(5, 3).setFrameSprites(ContentTransitionDialog.a(0, 0, 0, 65793, (byte) -123), (byte) 45).setPaintPreviousLayer(-82, true).setTextColor(-1, true);
+          var4.createStateStyleLayer(5, 3).setFrameSprites(ContentTransitionDialog.createCompactNineSliceFrame(0, 0, 0, 65793, (byte) -123), (byte) 45).setPaintPreviousLayer(-82, true).setTextColor(-1, true);
           this.field_n = (WidgetActionListener) ((Object) var4);
           var6 = new StatefulWidgetStyle(var4, true);
           var6.field_h = 0;

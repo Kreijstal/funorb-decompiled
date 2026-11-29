@@ -39,14 +39,14 @@ final class ResearchScreen {
           SoftwareRasterizer.intersectClip(57 + (this.field_i + 2), param5 + 2, 321 + this.field_i, 66 + param5);
           if (param0 != 5 &&
             param0 != 11) {
-            CampaignSaveRequest.field_i[param0].a(192, 128, this.field_i + 164, 2 + param5 + 50, (byte) 21);
+            CampaignSaveRequest.field_i[param0].drawRotatedAndScaledSprite(192, 128, this.field_i + 164, 2 + param5 + 50, (byte) 21);
           } else {
             var7_int = 0;
             var8 = 4;
             if (param0 == 5) {
               var7_int -= 10;
             }
-            CampaignSaveRequest.field_i[param0].a(192, 128, 164 + this.field_i + (-64 + var7_int), var8 + (2 + param5 + 50), (byte) 21);
+            CampaignSaveRequest.field_i[param0].drawRotatedAndScaledSprite(192, 128, 164 + this.field_i + (-64 + var7_int), var8 + (2 + param5 + 50), (byte) 21);
           }
           SoftwareRasterizer.setClip(this.field_i + 57, 62, 323 + this.field_i, 415);
           AccountRequestState.field_f.drawString(EquipmentCatalog.field_c[param0].field_j, 65 + this.field_i, 82 + param5, param1, -1);
@@ -73,7 +73,7 @@ final class ResearchScreen {
                 AccountRequestState.field_f.drawRightAligned(ab.field_e + EquipmentCatalog.field_c[param0].field_l + im.field_a, 319 + this.field_i, 16 + param5, param1, -1);
               }
               if (EquipmentCatalog.field_c[param0].field_o > 1) {
-                AccountRequestState.field_f.drawRightAligned(lm.field_f + EquipmentCatalog.field_c[param0].field_o, 319 + this.field_i, 16 + (param5 + 14), param1, -1);
+                AccountRequestState.field_f.drawRightAligned(StartupMeshRenderer.field_f + EquipmentCatalog.field_c[param0].field_o, 319 + this.field_i, 16 + (param5 + 14), param1, -1);
               }
               if (param0 != 5 &&
                 param0 != 11) {
@@ -230,19 +230,19 @@ final class ResearchScreen {
           SoftwareRasterizer.setClip(0, -this.field_i + 422, 640, 480);
           TextLineMetrics.field_c.drawOpaque(0, -this.field_i + 0);
           SoftwareRasterizer.resetClip();
-          qh.field_b.draw(-qh.field_b.field_r + 624, -qh.field_b.field_t + (464 - this.field_i));
+          IncomingPacketState.field_b.draw(-IncomingPacketState.field_b.field_r + 624, -IncomingPacketState.field_b.field_t + (464 - this.field_i));
           if (param1.field_jb > 0) {
-            SoftwareRasterizer.fillRectangleAlpha(624 - qh.field_b.field_r, -qh.field_b.field_t + (464 - this.field_i), qh.field_b.field_r, qh.field_b.field_t, 16777215, 0);
+            SoftwareRasterizer.fillRectangleAlpha(624 - IncomingPacketState.field_b.field_r, -IncomingPacketState.field_b.field_t + (464 - this.field_i), IncomingPacketState.field_b.field_r, IncomingPacketState.field_b.field_t, 16777215, 0);
           }
-          if (DisplayMode.field_j >= -qh.field_b.field_r + 624 &&
+          if (DisplayMode.field_j >= -IncomingPacketState.field_b.field_r + 624 &&
             DisplayMode.field_j <= 624 &&
-            -qh.field_b.field_t + (464 - this.field_i) <= MouseWheelInput.field_b &&
+            -IncomingPacketState.field_b.field_t + (464 - this.field_i) <= MouseWheelInput.field_b &&
             MouseWheelInput.field_b <= -this.field_i + 464 &&
             0 >= param1.field_jb) {
-            SoftwareRasterizer.fillRectangleAlpha(624 - qh.field_b.field_r, -qh.field_b.field_t + (464 - this.field_i), qh.field_b.field_r, qh.field_b.field_t, 16777215, 128);
+            SoftwareRasterizer.fillRectangleAlpha(624 - IncomingPacketState.field_b.field_r, -IncomingPacketState.field_b.field_t + (464 - this.field_i), IncomingPacketState.field_b.field_r, IncomingPacketState.field_b.field_t, 16777215, 128);
           }
           if (0 < param1.field_jb) {
-            SoftwareRasterizer.fillRectangleAlpha(-qh.field_b.field_r + 624, -this.field_i + 464 - qh.field_b.field_t, qh.field_b.field_r, qh.field_b.field_t, 0, 128);
+            SoftwareRasterizer.fillRectangleAlpha(-IncomingPacketState.field_b.field_r + 624, -this.field_i + 464 - IncomingPacketState.field_b.field_t, IncomingPacketState.field_b.field_r, IncomingPacketState.field_b.field_t, 0, 128);
           }
           param1.field_gb = 0;
           var3_int = 58;
@@ -632,7 +632,7 @@ final class ResearchScreen {
               var6_int = -1 + param1.field_D;
               if (!EquipmentCatalog.field_c[var6_int].field_t) {
                 if (param1.field_jb > 0) {
-                  bl.field_b[0].draw(-this.field_i + 357, 386);
+                  GameTextArchiveLoader.field_b[0].draw(-this.field_i + 357, 386);
                   if (DisplayMode.field_j >= -this.field_i + 357 &&
                     DisplayMode.field_j <= -this.field_i + 631 &&
                     MouseWheelInput.field_b >= 386 &&
@@ -649,7 +649,7 @@ final class ResearchScreen {
                 SoftwareRasterizer.drawHorizontalLineAlpha(360 - this.field_i, 318, 268, 16777215, 192);
                 ServiceLookupRequest.drawWrappedGameText(362 - this.field_i, 14, 16777215, 397 - (var7 * 14 + 60), EquipmentCatalog.field_c[var6_int].field_i, (byte) 89, -this.field_i + 625);
               } else {
-                bl.field_b[1].draw(357 - this.field_i, 386);
+                GameTextArchiveLoader.field_b[1].draw(357 - this.field_i, 386);
                 if (var6_int != 5 &&
                   var6_int != 11) {
                   CampaignSaveRequest.field_i[var6_int].draw(362 + (-CampaignSaveRequest.field_i[var6_int].field_p - this.field_i), 100 - CampaignSaveRequest.field_i[var6_int].field_v);
@@ -686,7 +686,7 @@ final class ResearchScreen {
                       }
                     }
                     if (EquipmentCatalog.field_c[var6_int].field_o > 0) {
-                      AccountRequestState.field_f.drawString(lm.field_f + EquipmentCatalog.field_c[var6_int].field_o, -this.field_i + 512, 377, 0, -1);
+                      AccountRequestState.field_f.drawString(StartupMeshRenderer.field_f + EquipmentCatalog.field_c[var6_int].field_o, -this.field_i + 512, 377, 0, -1);
                     }
                     var8 = EquipmentCatalog.field_c[var6_int].field_g[0];
                     if (var6_int == 8 ||
@@ -744,7 +744,7 @@ final class ResearchScreen {
             } else {
               var6_int = -1 - param1.field_D;
               if (sj.field_a[var6_int].field_l) {
-                bl.field_b[1].draw(357 - this.field_i, 386);
+                GameTextArchiveLoader.field_b[1].draw(357 - this.field_i, 386);
                 Bzip2State.field_a[var6_int].draw(-Bzip2State.field_a[var6_int].field_p + 362 - this.field_i, 100 - Bzip2State.field_a[var6_int].field_v);
                 param1.drawCenteredTextWithOutline(FrameTimer.field_f, 124, 0, 16777215, -this.field_i + 493, -31335, sj.field_a[var6_int].field_m);
                 param1.drawCenteredTextWithOutline(FrameTimer.field_f, 154, 0, 16777215, 493 - (this.field_i - 64), -31335, sj.field_a[var6_int].field_i);
@@ -757,7 +757,7 @@ final class ResearchScreen {
                 ServiceLookupRequest.drawWrappedGameText(362 - this.field_i, 14, 16777215, -60 - var7 * 14 + 397, sj.field_a[var6_int].field_k, (byte) 103, -this.field_i + 625);
               } else {
                 if (0 < param1.field_jb) {
-                  bl.field_b[0].draw(-this.field_i + 357, 386);
+                  GameTextArchiveLoader.field_b[0].draw(-this.field_i + 357, 386);
                   if (-this.field_i + 357 <= DisplayMode.field_j &&
                     -this.field_i + 357 + 274 >= DisplayMode.field_j &&
                     386 <= MouseWheelInput.field_b &&
@@ -927,7 +927,7 @@ final class ResearchScreen {
             SoftwareRasterizer.drawRectangleOutline(this.field_i + 57, param3, 266, 92, 16777215);
           }
           SoftwareRasterizer.intersectClip(59 + this.field_i, param3 + 2, this.field_i + 321, 66 + param3);
-          Bzip2State.field_a[param2].a(0, 128, 190 + this.field_i, param3 + 2 + 32, (byte) 21);
+          Bzip2State.field_a[param2].drawRotatedAndScaledSprite(0, 128, 190 + this.field_i, param3 + 2 + 32, (byte) 21);
           SoftwareRasterizer.setClip(this.field_i + 57, 62, this.field_i + 323, 415);
           AccountRequestState.field_f.drawString(sj.field_a[param2].field_m, 65 + this.field_i, 82 + param3, 0, -1);
           if (param0) {

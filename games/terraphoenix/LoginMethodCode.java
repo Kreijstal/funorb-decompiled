@@ -35,22 +35,22 @@ final class LoginMethodCode {
         if (param0 >= -8) {
           LoginMethodCode.clearStaticReferences((byte) 60);
         }
-        if (qh.field_d == -1) {
+        if (IncomingPacketState.field_d == -1) {
           if (!FrameTimer.a(-127, 1)) {
             return false;
           }
-          qh.field_d = LevelEditor.field_j.readUnsignedByte(-16384);
+          IncomingPacketState.field_d = LevelEditor.field_j.readUnsignedByte(-16384);
           LevelEditor.field_j.position = 0;
         }
-        if (qh.field_d != -2) {
-          return FrameTimer.a(-122, qh.field_d);
+        if (IncomingPacketState.field_d != -2) {
+          return FrameTimer.a(-122, IncomingPacketState.field_d);
         }
         if (!FrameTimer.a(-104, 2)) {
           return false;
         }
-        qh.field_d = LevelEditor.field_j.readUnsignedShort(-25578);
+        IncomingPacketState.field_d = LevelEditor.field_j.readUnsignedShort(-25578);
         LevelEditor.field_j.position = 0;
-        return FrameTimer.a(-122, qh.field_d);
+        return FrameTimer.a(-122, IncomingPacketState.field_d);
     }
 
     LoginMethodCode(int param0) {

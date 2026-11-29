@@ -30,7 +30,7 @@ final class IntrusiveDeque {
         return null;
     }
 
-    final static void e(int param0) {
+    final static void releaseStartupImageReferences(int param0) {
         ag.field_a = null;
         if (param0 >= -94) {
           field_e = (String) null;
@@ -82,7 +82,7 @@ final class IntrusiveDeque {
         this.cursor = null;
     }
 
-    final static IndexedSprite a(Archive param0, int param1, byte param2, int param3) {
+    final static IndexedSprite loadFirstIndexedSpriteById(Archive param0, int param1, byte param2, int param3) {
         RuntimeException var4 = null;
         IndexedSprite stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -93,10 +93,10 @@ final class IntrusiveDeque {
           if (param2 != 18) {
             field_d = (String) null;
           }
-          if (!DualLinkNode.a(param3, param1, param0, true)) {
+          if (!DualLinkNode.decodeArchivedSpriteSheet(param3, param1, param0, true)) {
             return null;
           }
-          stackIn_6_0 = ArchiveIndex.a(param2 + 97);
+          stackIn_6_0 = ArchiveIndex.buildFirstDecodedIndexedSprite(param2 + 97);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -145,7 +145,7 @@ final class IntrusiveDeque {
           return var2;
         }
         Archive var3 = (Archive) null;
-        IntrusiveDeque.a((Archive) null, 85, (byte) 51, 81);
+        IntrusiveDeque.loadFirstIndexedSpriteById((Archive) null, 85, (byte) 51, 81);
         return var2;
     }
 

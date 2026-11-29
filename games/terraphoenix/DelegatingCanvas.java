@@ -50,7 +50,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static void a(File param0, int param1, int param2, byte[] param3) throws IOException {
+    final static void readFileIntoBuffer(File param0, int param1, int param2, byte[] param3) throws IOException {
         DataInputStream var4 = null;
         try {
           var4 = new DataInputStream((InputStream) ((Object) new BufferedInputStream((InputStream) ((Object) new FileInputStream(param0)))));

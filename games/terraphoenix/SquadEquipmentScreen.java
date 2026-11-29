@@ -77,7 +77,7 @@ final class SquadEquipmentScreen {
           if (param0 < 21) {
             SquadEquipmentScreen.getAccountFormName(48);
           }
-          stackIn_3_0 = AccountRequestState.a(19758, param1, (int)param1.length());
+          stackIn_3_0 = AccountRequestState.readFileBytes(19758, param1, (int)param1.length());
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -158,16 +158,16 @@ final class SquadEquipmentScreen {
           SoftwareRasterizer.setClip(0, -this.field_f + 369, 640, 480);
           vk.field_d.drawOpaque(0, -this.field_f + 0);
           SoftwareRasterizer.resetClip();
-          qh.field_b.draw(624 - qh.field_b.field_r, -qh.field_b.field_t + 464 - this.field_f);
+          IncomingPacketState.field_b.draw(624 - IncomingPacketState.field_b.field_r, -IncomingPacketState.field_b.field_t + 464 - this.field_f);
           if (param1.field_wb == null) {
-            if (DisplayMode.field_j >= 624 - qh.field_b.field_r &&
+            if (DisplayMode.field_j >= 624 - IncomingPacketState.field_b.field_r &&
               DisplayMode.field_j <= 624 &&
-              -this.field_f + (464 - qh.field_b.field_t) <= MouseWheelInput.field_b &&
+              -this.field_f + (464 - IncomingPacketState.field_b.field_t) <= MouseWheelInput.field_b &&
               464 - this.field_f >= MouseWheelInput.field_b) {
-              SoftwareRasterizer.fillRectangleAlpha(624 - qh.field_b.field_r, 464 - this.field_f - qh.field_b.field_t, qh.field_b.field_r, qh.field_b.field_t, 16777215, 128);
+              SoftwareRasterizer.fillRectangleAlpha(624 - IncomingPacketState.field_b.field_r, 464 - this.field_f - IncomingPacketState.field_b.field_t, IncomingPacketState.field_b.field_r, IncomingPacketState.field_b.field_t, 16777215, 128);
             }
           } else {
-            SoftwareRasterizer.fillRectangleAlpha(-qh.field_b.field_r + 624, -this.field_f + 464 - qh.field_b.field_t, qh.field_b.field_r, qh.field_b.field_t, 0, 192);
+            SoftwareRasterizer.fillRectangleAlpha(-IncomingPacketState.field_b.field_r + 624, -this.field_f + 464 - IncomingPacketState.field_b.field_t, IncomingPacketState.field_b.field_r, IncomingPacketState.field_b.field_t, 0, 192);
           }
           param1.field_I.field_a[0] = 100;
           var3_int = param1.field_Bb;
@@ -349,14 +349,14 @@ final class SquadEquipmentScreen {
                 SoftwareRasterizer.intersectClip(59 + this.field_f, 2 + var4, this.field_f + 321, var4 + 66);
                 if (var6 != 5 &&
                   11 != var6) {
-                  CampaignSaveRequest.field_i[var6].a(192, 128, 164 + this.field_f, 50 + (var4 + 2), (byte) 21);
+                  CampaignSaveRequest.field_i[var6].drawRotatedAndScaledSprite(192, 128, 164 + this.field_f, 50 + (var4 + 2), (byte) 21);
                 } else {
                   var7 = 0;
                   if (var6 == 5) {
                     var7 -= 10;
                   }
                   var8 = 4;
-                  CampaignSaveRequest.field_i[var6].a(192, 128, var7 + (this.field_f + 164) - 64, 50 + (var4 + 2 + var8), (byte) 21);
+                  CampaignSaveRequest.field_i[var6].drawRotatedAndScaledSprite(192, 128, var7 + (this.field_f + 164) - 64, 50 + (var4 + 2 + var8), (byte) 21);
                 }
                 SoftwareRasterizer.setClip(this.field_f + 57, 84, this.field_f + 323, 364);
                 if (param1.field_I.field_a[var6] > 50) {
@@ -458,7 +458,7 @@ final class SquadEquipmentScreen {
                     AccountRequestState.field_f.drawRightAligned(ab.field_e + EquipmentCatalog.field_c[var6].field_l + im.field_a, 319 + this.field_f, 16 + var4, var7, -1);
                   }
                   if (EquipmentCatalog.field_c[var6].field_o > 1) {
-                    AccountRequestState.field_f.drawRightAligned(lm.field_f + EquipmentCatalog.field_c[var6].field_o, 319 + this.field_f, 30 + var4, var7, -1);
+                    AccountRequestState.field_f.drawRightAligned(StartupMeshRenderer.field_f + EquipmentCatalog.field_c[var6].field_o, 319 + this.field_f, 30 + var4, var7, -1);
                   }
                   if (var6 != 5 &&
                     11 != var6) {
@@ -527,7 +527,7 @@ final class SquadEquipmentScreen {
                 BattleState.field_g.drawTransparentWithIntensity(57 + this.field_f, var4, 128);
               }
               SoftwareRasterizer.intersectClip(this.field_f + 59, 2 + var4, this.field_f + 321, var4 + 66);
-              Bzip2State.field_a[var6].a(0, 128, this.field_f + 190, 32 + (var4 + 2), (byte) 21);
+              Bzip2State.field_a[var6].drawRotatedAndScaledSprite(0, 128, this.field_f + 190, 32 + (var4 + 2), (byte) 21);
               SoftwareRasterizer.setClip(this.field_f + 57, 84, 323 + this.field_f, 364);
               if (param1.field_I.field_d[var6] > 50) {
                 param1.field_I.field_d[var6] = 55;

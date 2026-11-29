@@ -43,7 +43,7 @@ final class BrowserCookieSupport {
         ArchiveProvider.field_d = 0;
         ProgressMessageDialog.field_ob = new QuickChatMenu(2);
         if (param0 == 49) {
-          ProgressMessageDialog.field_ob.initializeMenuSelection(-1, param1, kk.findMembershipButtonAt(param0 + 10423, DisplayMode.field_j, MouseWheelInput.field_b), param0 - 134);
+          ProgressMessageDialog.field_ob.initializeMenuSelection(-1, param1, MembershipMenuHelpers.findMembershipButtonAt(param0 + 10423, DisplayMode.field_j, MouseWheelInput.field_b), param0 - 134);
           return;
         }
     }

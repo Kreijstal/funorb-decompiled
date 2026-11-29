@@ -11,7 +11,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     static BitPacketBuffer field_l;
     static IndexedSprite[] field_f;
 
-    final static PcmStreamMixer f(int param0) {
+    final static PcmStreamMixer getSharedPcmMixer(int param0) {
         if (param0 != -25177) {
           return (PcmStreamMixer) null;
         }
@@ -37,7 +37,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         RuntimeException var3 = null;
         try {
           if (param1 != 83) {
-            TextFieldValidator.f(-63);
+            TextFieldValidator.getSharedPcmMixer(-63);
             this.recordInputChange((byte) 106);
           } else {
             this.recordInputChange((byte) 106);
@@ -76,7 +76,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     abstract im getValidationStatus(String param0, int param1);
 
-    final static QuickChatParameterType a(byte param0, int param1) {
+    final static QuickChatParameterType findQuickChatParameterType(byte param0, int param1) {
         QuickChatParameterType[] var2;
         int var3;
         int var4;
@@ -112,7 +112,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationMessage(this.field_j.text, -81);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void pushIntersectedRasterClip(int param0, int param1, int param2, int param3, int param4) {
         ClientScreenState.pushRasterState((byte) -120);
         if (param2 != 16105) {
           field_k = (Sprite) null;

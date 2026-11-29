@@ -113,8 +113,8 @@ abstract class ResizableModalDialog extends ModalDialog {
             var3 = 357 - AccountConnectionState.field_a.field_u / 2;
             var4 = 0;
             if (DiskArchiveRequest.field_I != 0 &&
-              lm.field_c > var3 &&
-              lm.field_c < var3 + AccountConnectionState.field_a.field_t) {
+              StartupMeshRenderer.field_c > var3 &&
+              StartupMeshRenderer.field_c < var3 + AccountConnectionState.field_a.field_t) {
               if (-AccountConnectionState.field_a.field_r + 269 < mm.field_c &&
                 mm.field_c < 269) {
                 var4 = 1;
@@ -145,7 +145,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (!param1) {
             return 0;
           }
-          ProgressMessageDialog.field_ob.updatePointerSelection(kk.findMembershipButtonAt(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, kk.findMembershipButtonAt(10472, mm.field_c, lm.field_c));
+          ProgressMessageDialog.field_ob.updatePointerSelection(MembershipMenuHelpers.findMembershipButtonAt(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, MembershipMenuHelpers.findMembershipButtonAt(10472, mm.field_c, StartupMeshRenderer.field_c));
           if (ProgressMessageDialog.field_ob.isClickOrConfirmRequested((byte) -121)) {
             if (0 == ProgressMessageDialog.field_ob.field_h) {
               stackIn_61_0 = 3;
@@ -158,7 +158,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           }
           stackIn_68_0 = 1;
           while (true) {
-            if (!DefaultTextWidgetRenderer.d(stackIn_68_0)) {
+            if (!DefaultTextWidgetRenderer.pollKeyboardEvent(stackIn_68_0)) {
               stackIn_81_0 = 0;
               return stackIn_81_0;
             }
@@ -551,8 +551,8 @@ abstract class ResizableModalDialog extends ModalDialog {
             var3 = 357 - AccountConnectionState.field_a.field_u / 2;
             var4 = 0;
             if (DiskArchiveRequest.field_I != 0 &&
-              lm.field_c > var3 &&
-              lm.field_c < var3 + AccountConnectionState.field_a.field_t) {
+              StartupMeshRenderer.field_c > var3 &&
+              StartupMeshRenderer.field_c < var3 + AccountConnectionState.field_a.field_t) {
               if (-AccountConnectionState.field_a.field_r + 269 < mm.field_c &&
                 mm.field_c < 269) {
                 var4 = 1;
@@ -583,7 +583,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (!param1) {
             return 0;
           }
-          ProgressMessageDialog.field_ob.updatePointerSelection(kk.findMembershipButtonAt(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, kk.findMembershipButtonAt(10472, mm.field_c, lm.field_c));
+          ProgressMessageDialog.field_ob.updatePointerSelection(MembershipMenuHelpers.findMembershipButtonAt(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, MembershipMenuHelpers.findMembershipButtonAt(10472, mm.field_c, StartupMeshRenderer.field_c));
           if (ProgressMessageDialog.field_ob.isClickOrConfirmRequested((byte) -121)) {
             if (0 == ProgressMessageDialog.field_ob.field_h) {
               stackIn_61_0 = 3;
@@ -596,7 +596,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           }
           stackIn_68_0 = 1;
           while (true) {
-            if (!DefaultTextWidgetRenderer.d(stackIn_68_0)) {
+            if (!DefaultTextWidgetRenderer.pollKeyboardEvent(stackIn_68_0)) {
               stackIn_81_0 = 0;
               return stackIn_81_0;
             }

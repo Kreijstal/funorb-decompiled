@@ -11,7 +11,7 @@ class DualLinkNode extends IntrusiveNode {
     DualLinkNode secondaryNext;
     static String field_h;
 
-    final static boolean a(int param0, int param1, Archive param2, boolean param3) {
+    final static boolean decodeArchivedSpriteSheet(int param0, int param1, Archive param2, boolean param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         byte[] var5 = null;
@@ -44,7 +44,7 @@ class DualLinkNode extends IntrusiveNode {
         }
     }
 
-    final static void a(String param0, byte param1, float param2) {
+    final static void setLoadingProgress(String param0, byte param1, float param2) {
         try {
           TutorialController.field_e = param0;
           int var3_int = -44 % ((-15 - param1) / 53);

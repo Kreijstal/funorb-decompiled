@@ -12,7 +12,7 @@ abstract class MouseWheelInput {
 
     abstract void unregister(java.awt.Component component, byte obfuscationGuard);
 
-    final static int[] a(int param0, int param1, int param2) {
+    final static int[] buildFixedPointRotationMatrix(int param0, int param1, int param2) {
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
@@ -36,7 +36,7 @@ abstract class MouseWheelInput {
         return new int[]{0, 0, 0, var6, 0, var5, var7, var4, -var8, -var9, var3, var10};
     }
 
-    final static FullscreenFocusCanvas a(int param0, int param1, int param2, int param3, byte param4, PlatformTaskDispatcher param5) {
+    final static FullscreenFocusCanvas createFullscreenCanvas(int param0, int param1, int param2, int param3, byte param4, PlatformTaskDispatcher param5) {
         java.awt.Frame var6 = null;
         RuntimeException var6_ref = null;
         FullscreenFocusCanvas var7 = null;

@@ -29,7 +29,7 @@ final class ProxySocketConnector extends SocketConnector {
           RuntimeException var2_ref2 = null;
           var7 = Terraphoenix.field_V;
           try {
-            if (bl.field_e) {
+            if (GameTextArchiveLoader.field_e) {
               return true;
             }
             try {

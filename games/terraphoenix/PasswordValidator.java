@@ -398,7 +398,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_31_0 = LoginCredentials.field_a;
             return stackIn_31_0;
           }
-          if (BufferedRandomAccessFile.a(var5, var7, false)) {
+          if (BufferedRandomAccessFile.excludesTextAndItsReverse(var5, var7, false)) {
             stackIn_21_0 = NanoFrameTimer.field_i;
             return stackIn_21_0;
           }

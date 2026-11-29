@@ -100,9 +100,9 @@ final class mh {
               var2_int = vi.field_p * (60 + var7.field_q) / ByteStorage.field_c;
               var3 = var2_int - 30;
               if (!ve.field_c) {
-                RegistrationAgreementPane.a(var3 * -256 / 30, 245, (byte) -51, var7, 199, (var7.field_q - var3) * 256 / 30);
+                RegistrationAgreementPane.drawSpriteWithHorizontalOpacityGradient(var3 * -256 / 30, 245, (byte) -51, var7, 199, (var7.field_q - var3) * 256 / 30);
               } else {
-                RegistrationAgreementPane.a(256 * (-var3 + var7.field_q) / 30, 245, (byte) 99, var7, 199, var3 * -256 / 30);
+                RegistrationAgreementPane.drawSpriteWithHorizontalOpacityGradient(256 * (-var3 + var7.field_q) / 30, 245, (byte) 99, var7, 199, var3 * -256 / 30);
               }
             }
           }

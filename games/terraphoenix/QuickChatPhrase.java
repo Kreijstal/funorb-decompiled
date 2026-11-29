@@ -62,7 +62,7 @@ final class QuickChatPhrase extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          gj.a(new NineSliceFrame(param4), new NineSliceFrame(param13), 0, param3, param1, param11, param17, param12, param8, param20, param19, param9, param10, param5, new NineSliceFrame(param6), param18, param0, param16, param14, param2, param15);
+          gj.configureClientNoticeTheme(new NineSliceFrame(param4), new NineSliceFrame(param13), 0, param3, param1, param11, param17, param12, param8, param20, param19, param9, param10, param5, new NineSliceFrame(param6), param18, param0, param16, param14, param2, param15);
           if (param7 != 77) {
             QuickChatPhrase.getActiveGameCanvas(-5);
           }
@@ -191,7 +191,7 @@ final class QuickChatPhrase extends DualLinkNode {
                 this.field_v = new int[var4_int];
                 for (var5 = 0; var4_int > var5; var5++) {
                   var6 = param0.readUnsignedShort(-25578);
-                  var7 = TextFieldValidator.a((byte) 33, var6);
+                  var7 = TextFieldValidator.findQuickChatParameterType((byte) 33, var6);
                   if (var7 != null) {
                     this.field_v[var5] = var6;
                     array$0 = new int[var7.field_a];

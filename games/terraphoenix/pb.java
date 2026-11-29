@@ -14,7 +14,7 @@ final class pb {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!DualLinkNode.a(param0, param2, param3, true)) {
+          if (!DualLinkNode.decodeArchivedSpriteSheet(param0, param2, param3, true)) {
             return null;
           }
           if (param1) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lm {
+final class StartupMeshRenderer {
     static String field_f;
     static int field_d;
     static IndexedSprite field_g;
@@ -20,7 +20,7 @@ final class lm {
         field_e = null;
     }
 
-    final static void a(StartupMesh param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawLitStartupMeshFaces(StartupMesh param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int stackIn_16_0 = 0;
         int[] stackIn_18_0 = null;
         int stackIn_19_1 = 0;
@@ -87,7 +87,7 @@ final class lm {
             var61 = var45.field_f;
             MissionResult.groupMeshFacesByPriority(0, -57, var61, 0, LevelMap.field_c);
           } else {
-            BattleMessage.a(true);
+            BattleMessage.compactFaceDepthBuckets(true);
           }
           var55 = new int[param0.field_o];
           var50 = var55;
@@ -127,7 +127,7 @@ final class lm {
           var44 = param5;
           var13Lifetime1 = var44;
           while (DisplayNameSelectionPanel.field_I > var44) {
-            var14Lifetime1 = qh.field_c[var44];
+            var14Lifetime1 = IncomingPacketState.field_c[var44];
             var15Lifetime1 = param0.field_E[var14Lifetime1];
             var16 = param0.field_n[var14Lifetime1];
             var17 = param0.field_p[var14Lifetime1];
@@ -201,7 +201,7 @@ final class lm {
               var39 = (var35 * var30 & -16711875) >>> 8 | 100728576 & var36 * var30 >>> 8;
               var37 = var37 + 65793 * var31;
               var39 = var39 + var33 * 65793;
-              BufferedRandomAccessFile.a(255 & var39, var39 >> 16, (var37 & 65286) >> 8, (var39 & 65475) >> 8, var23, (byte) 116, var24, var22, var27, 255 & var37, var38 & 255, var38 >> 16, var26, 255 & var38 >> 8, var25, var37 >> 16);
+              BufferedRandomAccessFile.drawHalfBlendedGouraudTriangle(255 & var39, var39 >> 16, (var37 & 65286) >> 8, (var39 & 65475) >> 8, var23, (byte) 116, var24, var22, var27, 255 & var37, var38 & 255, var38 >> 16, var26, 255 & var38 >> 8, var25, var37 >> 16);
             }
             var44++;
           }

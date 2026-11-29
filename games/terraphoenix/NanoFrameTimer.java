@@ -10,10 +10,10 @@ final class NanoFrameTimer extends FrameTimer {
     private long field_n;
     private long field_h;
 
-    final static void a(int param0, Archive param1, Archive param2) {
+    final static void setMembershipInterfaceArchives(int param0, Archive param1, Archive param2) {
         try {
           if (param0 < 106) {
-            NanoFrameTimer.a(-74, (Archive) null, (Archive) null);
+            NanoFrameTimer.setMembershipInterfaceArchives(-74, (Archive) null, (Archive) null);
           }
           sj.field_f = param1;
           dm.field_d = param2;
@@ -68,7 +68,7 @@ final class NanoFrameTimer extends FrameTimer {
         return var4;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void resendPendingCampaignDataRequests(boolean param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         CampaignSaveRequest var4 = null;
@@ -122,7 +122,7 @@ final class NanoFrameTimer extends FrameTimer {
             while (true) {
               if (this.field_m < var8) {
                 if (param0 >= -29) {
-                  NanoFrameTimer.a(69, (Archive) null, (Archive) null);
+                  NanoFrameTimer.setMembershipInterfaceArchives(69, (Archive) null, (Archive) null);
                 }
                 return var6 / (long)this.field_m;
               }
@@ -151,7 +151,7 @@ final class NanoFrameTimer extends FrameTimer {
             break;
           }
           if (param0 >= -29) {
-            NanoFrameTimer.a(69, (Archive) null, (Archive) null);
+            NanoFrameTimer.setMembershipInterfaceArchives(69, (Archive) null, (Archive) null);
             return var6Lifetime1 / (long)this.field_m;
           }
           break;
@@ -182,10 +182,10 @@ final class NanoFrameTimer extends FrameTimer {
               var4 = -40 + IntrusiveNode.field_f.field_r;
             }
           }
-          lm.a(param3, 30, IntrusiveNode.field_f, 0, (byte) 126, param0, var4, 0, 80);
+          StartupMeshRenderer.a(param3, 30, IntrusiveNode.field_f, 0, (byte) 126, param0, var4, 0, 80);
           return;
         }
-        NanoFrameTimer.a(false, -74);
+        NanoFrameTimer.resendPendingCampaignDataRequests(false, -74);
         IntrusiveNode.field_f.draw(param3, param0);
         if (!param2) {
           return;
@@ -205,7 +205,7 @@ final class NanoFrameTimer extends FrameTimer {
             var4Lifetime1 = -40 + IntrusiveNode.field_f.field_r;
           }
         }
-        lm.a(param3, 30, IntrusiveNode.field_f, 0, (byte) 126, param0, var4Lifetime1, 0, 80);
+        StartupMeshRenderer.a(param3, 30, IntrusiveNode.field_f, 0, (byte) 126, param0, var4Lifetime1, 0, 80);
     }
 
     final void resetTiming(int param0) {
@@ -291,7 +291,7 @@ final class NanoFrameTimer extends FrameTimer {
               boolean decompiledFrameRemainder0 = true;
               if (stackIn_27_0 == ~DelayedGamePacket.field_i[var3].field_l) {
                 var4 = DelayedGamePacket.field_i[var3].a(2);
-                if (bl.field_f < je.field_a[var4]) {
+                if (GameTextArchiveLoader.field_f < je.field_a[var4]) {
                   je.field_a[var4] = je.field_a[var4] - 1;
                   decompiledFrameRemainder0 = false;
                 }
@@ -367,10 +367,10 @@ final class NanoFrameTimer extends FrameTimer {
               var4 = -40 + IntrusiveNode.field_f.field_r;
             }
           }
-          lm.a(param3, 30, IntrusiveNode.field_f, 0, (byte) 126, param0, var4, 0, 80);
+          StartupMeshRenderer.a(param3, 30, IntrusiveNode.field_f, 0, (byte) 126, param0, var4, 0, 80);
           return;
         }
-        NanoFrameTimer.a(false, -74);
+        NanoFrameTimer.resendPendingCampaignDataRequests(false, -74);
         IntrusiveNode.field_f.draw(param3, param0);
         if (!param2) {
           return;
@@ -390,7 +390,7 @@ final class NanoFrameTimer extends FrameTimer {
             var4Lifetime1 = -40 + IntrusiveNode.field_f.field_r;
           }
         }
-        lm.a(param3, 30, IntrusiveNode.field_f, 0, (byte) 126, param0, var4Lifetime1, 0, 80);
+        StartupMeshRenderer.a(param3, 30, IntrusiveNode.field_f, 0, (byte) 126, param0, var4Lifetime1, 0, 80);
     }
 
     private static int compareLongs(long left, long right) {

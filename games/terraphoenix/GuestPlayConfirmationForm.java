@@ -19,7 +19,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         super.drawWidget(param0, -125, param2, param3);
     }
 
-    final static void f(byte param0) {
+    final static void initializeLogoLightingTable(byte param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;

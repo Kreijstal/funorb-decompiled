@@ -101,7 +101,7 @@ final class SecondaryNodeQueue {
         RuntimeException decompiledCaughtException = null;
         try {
           var4_int = -49 % ((param2 - 44) / 37);
-          if (DualLinkNode.a(param3, param1, param0, true)) {
+          if (DualLinkNode.decodeArchivedSpriteSheet(param3, param1, param0, true)) {
             return mc.buildFirstDecodedRgbSprite((byte) 113);
           }
           return null;

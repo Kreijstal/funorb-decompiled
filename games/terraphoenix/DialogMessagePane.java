@@ -147,7 +147,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawClientDialogLayers(int param0, boolean param1) {
         if (param0 != -22417) {
           DialogMessagePane.clearStaticReferences((byte) 108);
           AlphaWidgetContainer.field_I.drawAllLayers((byte) -43, 0, 0);

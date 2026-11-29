@@ -12,7 +12,7 @@ final class BattleMessage {
     int field_d;
     static Sprite field_i;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void appendRankingRow(int param0, int param1, int param2, int param3, int param4, int param5) {
         lk.field_a[pb.field_b] = param0;
         pf.field_b[pb.field_b] = pb.field_b;
         ClientSharedState.field_c[pb.field_b] = param4;
@@ -44,7 +44,7 @@ final class BattleMessage {
         ClientException.field_d = var7;
     }
 
-    final static void a(boolean param0) {
+    final static void compactFaceDepthBuckets(boolean param0) {
         int var2 = 0;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -56,13 +56,13 @@ final class BattleMessage {
           var1_int = GrowableIntArray.field_e[0];
           for (var2 = 1; GrowableIntArray.field_e.length > var2; var2++) {
             var3 = GrowableIntArray.field_e[var2];
-            ArrayBlockSupport.copyIntRange(qh.field_c, var2 << 4, qh.field_c, var1_int, var3);
+            ArrayBlockSupport.copyIntRange(IncomingPacketState.field_c, var2 << 4, IncomingPacketState.field_c, var1_int, var3);
             var1_int = var1_int + var3;
           }
           if (param0) {
             return;
           }
-          BattleMessage.a(-28, 48, 126, -100, 80, 111);
+          BattleMessage.appendRankingRow(-28, 48, 126, -100, 80, 111);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

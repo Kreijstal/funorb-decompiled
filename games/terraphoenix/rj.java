@@ -51,9 +51,9 @@ final class rj {
             if (var4_ref_ra != null &&
               var4_ref_ra.field_o < var2_long) {
               var4_ref_ra.unlink((byte) 12);
-              qh.field_d = var4_ref_ra.field_k.length;
+              IncomingPacketState.field_d = var4_ref_ra.field_k.length;
               LevelEditor.field_j.position = 0;
-              for (var5_int = 0; var5_int < qh.field_d; var5_int++) {
+              for (var5_int = 0; var5_int < IncomingPacketState.field_d; var5_int++) {
                 LevelEditor.field_j.payload[var5_int] = var4_ref_ra.field_k[var5_int];
               }
               WeightedCacheEntry.field_r = ReflectionCheckRequest.field_n;
@@ -74,7 +74,7 @@ final class rj {
               }
               fg.field_d = LevelEditor.field_j.readCipheredByte(false);
               LevelEditor.field_j.position = 0;
-              qh.field_d = param1[fg.field_d];
+              IncomingPacketState.field_d = param1[fg.field_d];
             }
             if (!LoginMethodCode.pollLengthPrefixedGamePacket((byte) -43)) {
               return false;
@@ -94,8 +94,8 @@ final class rj {
                 var4 = 0;
               }
             }
-            var5 = new DelayedGamePacket(var2_long + (long)var4, fg.field_d, new byte[qh.field_d]);
-            for (var6 = 0; qh.field_d > var6; var6++) {
+            var5 = new DelayedGamePacket(var2_long + (long)var4, fg.field_d, new byte[IncomingPacketState.field_d]);
+            for (var6 = 0; IncomingPacketState.field_d > var6; var6++) {
               var5.field_k[var6] = LevelEditor.field_j.payload[var6];
             }
             NameSuggestionsPanel.field_F.addFirst(var5, param0 ^ 1491066943);
@@ -146,7 +146,7 @@ final class rj {
               WidgetContainer.closeAccountConnection(-17464);
               return;
             }
-            var5 = qh.field_d - var10.position;
+            var5 = IncomingPacketState.field_d - var10.position;
             var12 = var4.field_i;
             var11 = var12;
             var6 = var11;

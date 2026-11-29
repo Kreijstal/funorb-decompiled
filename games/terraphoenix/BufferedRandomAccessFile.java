@@ -30,7 +30,7 @@ final class BufferedRandomAccessFile {
         this.field_d.close(118);
     }
 
-    final static void b(int param0) {
+    final static void resetReflectionCheckQueue(int param0) {
         int var1 = -86 / ((4 - param0) / 52);
         RichTextLayout.field_k = new IntrusiveDeque();
     }
@@ -87,7 +87,7 @@ final class BufferedRandomAccessFile {
         this.field_p = param1;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
+    final static void drawHalfBlendedGouraudTriangle(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
         int var17;
         var17 = Terraphoenix.field_V;
         if (param5 != 116) {
@@ -313,7 +313,7 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static boolean a(String param0, String param1, boolean param2) {
+    final static boolean excludesTextAndItsReverse(String param0, String param1, boolean param2) {
         String var3 = null;
         boolean stackIn_15_0 = false;
         RuntimeException stackIn_18_0 = null;

@@ -22,14 +22,14 @@ class IntrusiveNode {
         if (obfuscationGuard <= -21) {
           return null != this.next ? true : false;
         }
-        IntrusiveNode.a(55, -98);
+        IntrusiveNode.resendPendingAchievementRequests(55, -98);
         if (null == this.next) {
           return false;
         }
         return true;
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingAchievementRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         AchievementUpdateRequest var4 = null;

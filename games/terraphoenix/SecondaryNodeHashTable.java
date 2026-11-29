@@ -55,8 +55,8 @@ final class SecondaryNodeHashTable {
         if (param0 != -27) {
           SecondaryNodeHashTable.pollMasterArchiveIndex(-69);
         }
-        if (bl.field_a != null) {
-          if (!bl.field_a.ensureIndexLoaded(0)) {
+        if (GameTextArchiveLoader.field_a != null) {
+          if (!GameTextArchiveLoader.field_a.ensureIndexLoaded(0)) {
             return ProgressMessageDialog.field_hb;
           }
           return CampaignSaveQueue.field_e;
@@ -65,7 +65,7 @@ final class SecondaryNodeHashTable {
           return StrongCacheEntry.field_w;
         }
         if (!bi.field_d.tryLoadGroupByName(-3, "commonui")) {
-          return bl.field_d + " - " + bi.field_d.getGroupLoadPercentByName(-120, "commonui") + "%";
+          return GameTextArchiveLoader.field_d + " - " + bi.field_d.getGroupLoadPercentByName(-120, "commonui") + "%";
         }
         if (!PasswordValidator.field_q.ensureIndexLoaded(0)) {
           return field_a;

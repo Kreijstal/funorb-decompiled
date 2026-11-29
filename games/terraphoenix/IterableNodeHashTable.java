@@ -35,7 +35,7 @@ final class IterableNodeHashTable implements Iterable {
           }
           var4_int = param3.getGroupIdByName(-1, param2);
           var5 = param3.getFileIdByName(-103, var4_int, param0);
-          stackIn_3_0 = SocketConnector.a(param3, var4_int, var5, true);
+          stackIn_3_0 = SocketConnector.loadSpriteFramesFromArchive(param3, var4_int, var5, true);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

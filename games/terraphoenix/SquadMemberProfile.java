@@ -316,7 +316,7 @@ final class SquadMemberProfile {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!DualLinkNode.a(param3, param1, param2, true)) {
+          if (!DualLinkNode.decodeArchivedSpriteSheet(param3, param1, param2, true)) {
             stackIn_2_0 = null;
             return (IndexedSprite[]) (stackIn_2_0);
           }

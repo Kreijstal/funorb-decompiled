@@ -30,7 +30,7 @@ final class PcmResampler {
             stackIn_3_0 = -58;
             return stackIn_3_0;
           }
-          while (DefaultTextWidgetRenderer.d(1)) {
+          while (DefaultTextWidgetRenderer.pollKeyboardEvent(1)) {
             AlphaWidgetContainer.field_I.processKeyInput(KeyboardState.field_c, SectorCacheStore.field_g, (byte) -121);
           }
           if (SquadMemberProfile.field_c != -1) {

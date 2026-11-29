@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kk {
+final class MembershipMenuHelpers {
     static String field_c;
     static String field_a;
     static String[] field_b;
@@ -71,7 +71,7 @@ final class kk {
     public static void a(byte param0) {
         field_a = null;
         if (param0 < 67) {
-          kk.configureMenuAnimationProgress(-26, -65);
+          MembershipMenuHelpers.configureMenuAnimationProgress(-26, -65);
           field_b = null;
           field_c = null;
           return;

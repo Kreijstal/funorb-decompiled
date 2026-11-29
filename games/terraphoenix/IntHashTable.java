@@ -17,20 +17,20 @@ final class IntHashTable {
         field_c = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void flushGameConnectionOutput(int param0, int param1) {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
           if (null != AccountConnectionState.field_e && (param0 < 0 ||
             EquipmentCatalog.field_g == mh.field_a)) {
             if (TextFieldValidator.field_l.position == 0 &&
-              BrowserCookieSupport.correctedCurrentTimeMillis(1000) > (10000L + bl.field_h)) {
+              BrowserCookieSupport.correctedCurrentTimeMillis(1000) > (10000L + GameTextArchiveLoader.field_h)) {
               TextFieldValidator.field_l.writeCipheredByte(-17410, param0);
             }
             if (TextFieldValidator.field_l.position > 0) {
               try {
                 AccountConnectionState.field_e.enqueueWrite(TextFieldValidator.field_l.position, 0, (byte) -97, TextFieldValidator.field_l.payload);
-                bl.field_h = BrowserCookieSupport.correctedCurrentTimeMillis(param1 ^ 1000);
+                GameTextArchiveLoader.field_h = BrowserCookieSupport.correctedCurrentTimeMillis(param1 ^ 1000);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
@@ -52,7 +52,7 @@ final class IntHashTable {
         }
     }
 
-    final static byte[] a(String param0, boolean param1) {
+    final static byte[] readLocalizedGameTextBytes(String param0, boolean param1) {
         RuntimeException var2 = null;
         byte[] stackIn_2_0 = null;
         byte[] stackIn_4_0 = null;

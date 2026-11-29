@@ -639,7 +639,7 @@ final class BattleState {
               this.field_m = false;
             }
             if (1 == this.field_N &&
-              gj.a(this, this.field_y, (byte) 114, this.field_j)) {
+              gj.handleBattleIndicatorClick(this, this.field_y, (byte) 114, this.field_j)) {
               return;
             }
             if (this.field_j < 365 &&
@@ -3783,7 +3783,7 @@ final class BattleState {
               mh.recordAchievementUnlock((byte) 113, 8, 247);
             }
           }
-          DraggableWidgetContainer.a(false, this.field_i);
+          DraggableWidgetContainer.selectMissionMusicTrack(false, this.field_i);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -4187,12 +4187,12 @@ final class BattleState {
                             if (this.field_q.field_Z.field_b.field_g != 17) {
                               break regionExit4;
                             }
-                            CampaignSaveRequest.field_i[17].a(192, 93, 367, 10 + (var8 + 36), (byte) 21);
+                            CampaignSaveRequest.field_i[17].drawRotatedAndScaledSprite(192, 93, 367, 10 + (var8 + 36), (byte) 21);
                             if (var19 == 0) {
                               break regionExit4;
                             }
                           }
-                          CampaignSaveRequest.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].a(192, 93, 383, var8 + 46, (byte) 21);
+                          CampaignSaveRequest.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].drawRotatedAndScaledSprite(192, 93, 383, var8 + 46, (byte) 21);
                           if (this.field_q.field_nb == var9_refLifetime2) {
                             SoftwareRasterizer.drawRectangleOutline(310, var8 + 10, 148, 73, 16777215);
                             if (this.field_L == 1) {
@@ -4285,12 +4285,12 @@ final class BattleState {
                         }
                         SoftwareRasterizer.setClip(stackIn_329_0, stackIn_329_1, stackIn_329_2, stackIn_329_3 + stackIn_329_4);
                         if (((EquipmentInstance) (var9_refLifetime2)).field_g == 0) {
-                          CampaignSaveRequest.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].a(192, 93, var10_int + 81, var8 + 46, (byte) 21);
+                          CampaignSaveRequest.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].drawRotatedAndScaledSprite(192, 93, var10_int + 81, var8 + 46, (byte) 21);
                           if (var19 != 0) {
-                            CampaignSaveRequest.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].a(192, 93, var10_int + 73, 36 + var8 + 10, (byte) 21);
+                            CampaignSaveRequest.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].drawRotatedAndScaledSprite(192, 93, var10_int + 73, 36 + var8 + 10, (byte) 21);
                           }
                         } else {
-                          CampaignSaveRequest.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].a(192, 93, var10_int + 73, 36 + var8 + 10, (byte) 21);
+                          CampaignSaveRequest.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].drawRotatedAndScaledSprite(192, 93, var10_int + 73, 36 + var8 + 10, (byte) 21);
                         }
                         SoftwareRasterizer.resetClip();
                         if (var9_refLifetime2 == this.field_q.field_nb) {

@@ -13,7 +13,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     private int field_M;
     static int field_I;
 
-    final static void a(boolean param0, int param1) {
+    final static void selectMissionMusicTrack(boolean param0, int param1) {
         MidiPcmStream stackIn_3_0 = null;
         MidiPcmStream stackIn_11_0 = null;
         if (!param0) {
@@ -167,7 +167,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static boolean a(PacketBuffer param0, int param1) {
+    final static boolean readBooleanByte(PacketBuffer param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

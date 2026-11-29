@@ -24,7 +24,7 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static CoverageBitmapFont a(boolean param0, byte[] param1) {
+    final static CoverageBitmapFont buildDecodedCoverageBitmapFont(boolean param0, byte[] param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         CoverageBitmapFont stackIn_6_0 = null;
@@ -40,7 +40,7 @@ final class MidiNoteMask extends IntrusiveNode {
             return null;
           }
           var2 = new CoverageBitmapFont(param1, ConfirmedEmailAvailabilityValidator.field_s, DropTargetWidgetContainer.field_K, field_m, ArchiveRequest.field_p, ProxyAuthenticationRequiredException.field_a, qc.field_b);
-          SocketConnector.a((byte) 95);
+          SocketConnector.clearDecodedSpriteSheet((byte) 95);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

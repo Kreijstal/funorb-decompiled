@@ -21,7 +21,7 @@ class DefaultTextWidgetRenderer implements WidgetActionListener, TextWidgetRende
     private boolean field_c;
     int field_f;
 
-    final static boolean d(int param0) {
+    final static boolean pollKeyboardEvent(int param0) {
         Object var1 = null;
         Object var1_ref = null;
         Throwable var2 = null;
@@ -183,7 +183,7 @@ class DefaultTextWidgetRenderer implements WidgetActionListener, TextWidgetRende
           }
           var10 = var18.getLineIndexForTextOffset(var8, 0);
           var11 = var18.getLineIndexForTextOffset(var9, 0);
-          TextFieldValidator.a(param2 + param3.x + param3.width, param3.y + param1, 16105, param3.y + param1 + param3.height, param2 + param3.x);
+          TextFieldValidator.pushIntersectedRasterClip(param2 + param3.x + param3.width, param3.y + param1, 16105, param3.y + param1 + param3.height, param2 + param3.x);
           for (var12 = var10; var11 >= var12; var12++) {
             var13 = var17.field_f[var12];
             if (var10 != var12) {
@@ -292,7 +292,7 @@ class DefaultTextWidgetRenderer implements WidgetActionListener, TextWidgetRende
               stackIn_5_3 = var13.field_f[1 + var7].field_e;
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
-            TextFieldValidator.a(param2.x + (param3 + param2.width), param1 + param2.y, param4 ^ -17264, param2.height + (param2.y + param1), param3 + param2.x);
+            TextFieldValidator.pushIntersectedRasterClip(param2.x + (param3 + param2.width), param1 + param2.y, param4 ^ -17264, param2.height + (param2.y + param1), param3 + param2.x);
             FrameTimer.field_c.drawWidgetLine(this.field_g, var10, var10, var12, var11, true);
             MessageKeys.popRasterState(false);
           }
@@ -342,7 +342,7 @@ class DefaultTextWidgetRenderer implements WidgetActionListener, TextWidgetRende
         }
     }
 
-    final static void c(int param0) {
+    final static void showAccountPrompt(int param0) {
         bj.field_f.replaceContent(new GuestPlayConfirmationForm(), -110);
         if (param0 >= -16) {
           field_k = true;
@@ -363,7 +363,7 @@ class DefaultTextWidgetRenderer implements WidgetActionListener, TextWidgetRende
         int var12Lifetime1;
         var13 = Terraphoenix.field_V;
         try {
-          TextFieldValidator.a(param5.width + (param3 + param5.x), param4 + param5.y, param6 + 16035, param5.y + (param4 + param5.height), param5.x + param3);
+          TextFieldValidator.pushIntersectedRasterClip(param5.width + (param3 + param5.x), param4 + param5.y, param6 + 16035, param5.y + (param4 + param5.height), param5.x + param3);
           if (param6 != 70) {
             return;
           }
@@ -563,7 +563,7 @@ class DefaultTextWidgetRenderer implements WidgetActionListener, TextWidgetRende
           param0.field_b = this.field_b;
           param0.field_r = this.field_r;
           if (param1 > -27) {
-            DefaultTextWidgetRenderer.c(-31);
+            DefaultTextWidgetRenderer.showAccountPrompt(-31);
           }
           param0.field_n = this.field_n;
           param0.field_m = this.field_m;

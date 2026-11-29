@@ -302,7 +302,7 @@ final class AgeValidator extends TextFieldValidator {
           KeyboardState.closeArchiveAndCacheServices(param0);
           if (EquipmentCatalog.b(255)) {
             TextFieldValidator.field_l.writeCipheredByte(-17410, 1);
-            IntHashTable.a(0, 0);
+            IntHashTable.flushGameConnectionOutput(0, 0);
             WidgetContainer.closeAccountConnection(-17464);
             return;
           }
@@ -321,7 +321,7 @@ final class AgeValidator extends TextFieldValidator {
           return;
         }
         TextFieldValidator.field_l.writeCipheredByte(-17410, 1);
-        IntHashTable.a(0, 0);
+        IntHashTable.flushGameConnectionOutput(0, 0);
         WidgetContainer.closeAccountConnection(-17464);
     }
 
@@ -343,7 +343,7 @@ final class AgeValidator extends TextFieldValidator {
             return false;
           }
           dupTemp$1 = BrowserCookieSupport.correctedCurrentTimeMillis(1000);
-          bl.field_h = dupTemp$1;
+          GameTextArchiveLoader.field_h = dupTemp$1;
           dm.field_c = dupTemp$1;
           if (1 != WidgetStyleLayer.field_k.status) {
             mh.field_a = HighscorePlayerEntry.field_b;
@@ -360,7 +360,7 @@ final class AgeValidator extends TextFieldValidator {
               BitPacketBuffer.field_r = stackIn_12_0;
               var5.position = 0;
               EditableTextField.writeClientVersionHeader(BattleProjectile.field_v, -25563, TextFieldValidator.field_l, MessageKeys.field_d, NumericNameCredentials.field_i);
-              IntHashTable.a(-1, 0);
+              IntHashTable.flushGameConnectionOutput(-1, 0);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;

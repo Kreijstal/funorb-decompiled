@@ -33,12 +33,12 @@ final class mc {
         }
         if (param0 > 92) {
           var4 = new Sprite(PasswordFieldStyle.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[0], DropTargetWidgetContainer.field_K[0], MidiNoteMask.field_m[0], ArchiveRequest.field_p[0], var3);
-          SocketConnector.a((byte) 69);
+          SocketConnector.clearDecodedSpriteSheet((byte) 69);
           return var4;
         }
         mc.b((byte) -126);
         var4Lifetime1 = new Sprite(PasswordFieldStyle.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[0], DropTargetWidgetContainer.field_K[0], MidiNoteMask.field_m[0], ArchiveRequest.field_p[0], var3);
-        SocketConnector.a((byte) 69);
+        SocketConnector.clearDecodedSpriteSheet((byte) 69);
         return var4Lifetime1;
     }
 

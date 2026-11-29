@@ -127,7 +127,7 @@ final class ByteArrayPoolSupport {
         return new byte[param1];
     }
 
-    final static BinaryBitmapFont a(byte param0, Archive param1, String param2, Archive param3, String param4) {
+    final static BinaryBitmapFont loadGameBitmapFontByName(byte param0, Archive param1, String param2, Archive param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -148,7 +148,7 @@ final class ByteArrayPoolSupport {
             ByteArrayPoolSupport.acquireByteArray(83, -23);
           }
           var6 = param3.getFileIdByName(-128, var5_int, param4);
-          stackIn_3_0 = MidiPcmStream.a(param1, var5_int, param3, var6, -121);
+          stackIn_3_0 = MidiPcmStream.loadGameBitmapFontById(param1, var5_int, param3, var6, -121);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

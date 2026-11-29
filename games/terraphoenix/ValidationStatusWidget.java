@@ -76,13 +76,13 @@ final class ValidationStatusWidget extends RichTextWidget {
             dm.field_d.tryLoadGroupByName(param0 ^ -28417, "benefits")) {
             dg.field_a = IntrusiveNodeHashTable.loadNamedSprite("headline", "benefits", sj.field_f, -1);
             NumericNameCredentials.field_m = IntrusiveNodeHashTable.loadNamedSprite("blurbpane", "benefits", sj.field_f, -1);
-            lm.field_e = IntrusiveNodeHashTable.loadNamedSprite("button", "benefits", sj.field_f, -1);
+            StartupMeshRenderer.field_e = IntrusiveNodeHashTable.loadNamedSprite("button", "benefits", sj.field_f, -1);
             MidiNoteMask.field_p = IntrusiveNodeHashTable.loadNamedSprite("signup_text", "benefits", sj.field_f, -1);
             ArmorSelection.field_d = IntrusiveNodeHashTable.loadNamedSprite("menu_text", "benefits", sj.field_f, -1);
             IntrusiveNode.field_f = IntrusiveNodeHashTable.loadNamedSprite("button_frame", "benefits", sj.field_f, -1);
             AccountConnectionState.field_a = IntrusiveNodeHashTable.loadNamedSprite("arrow", "benefits", sj.field_f, -1);
-            Archive.field_i = (BitmapFont) ((Object) ByteArrayPoolSupport.a((byte) 94, dm.field_d, "benefits", sj.field_f, "large_font"));
-            ClientScreenState.field_m = (BitmapFont) ((Object) ByteArrayPoolSupport.a((byte) 94, dm.field_d, "benefits", sj.field_f, "small_font"));
+            Archive.field_i = (BitmapFont) ((Object) ByteArrayPoolSupport.loadGameBitmapFontByName((byte) 94, dm.field_d, "benefits", sj.field_f, "large_font"));
+            ClientScreenState.field_m = (BitmapFont) ((Object) ByteArrayPoolSupport.loadGameBitmapFontByName((byte) 94, dm.field_d, "benefits", sj.field_f, "small_font"));
             var27 = SoftwareRasterizer.field_i;
             var2 = SoftwareRasterizer.field_k;
             var3 = SoftwareRasterizer.field_j;
@@ -116,11 +116,11 @@ final class ValidationStatusWidget extends RichTextWidget {
             TextHotspotBounds.a(SoftwareRasterizer.field_k, (byte) -2, 2 * SoftwareRasterizer.field_j / 3, 0, 64, 0);
             SoftwareRasterizer.setRasterBuffer(var27, var2, var3);
             SoftwareRasterizer.restoreClip(rb.field_a);
-            sl.field_d = (-IntrusiveNode.field_f.field_t + lm.field_e.field_t) / 2 + 390;
+            sl.field_d = (-IntrusiveNode.field_f.field_t + StartupMeshRenderer.field_e.field_t) / 2 + 390;
             sj.field_f = null;
-            GameShell.field_C = (-IntrusiveNode.field_f.field_t + lm.field_e.field_t) / 2 + 390;
-            DirectByteStorage.field_j = (lm.field_e.field_r - IntrusiveNode.field_f.field_r) / 2 + 434;
-            WeightedObjectCache.field_i = 231 + (-IntrusiveNode.field_f.field_r + lm.field_e.field_r) / 2;
+            GameShell.field_C = (-IntrusiveNode.field_f.field_t + StartupMeshRenderer.field_e.field_t) / 2 + 390;
+            DirectByteStorage.field_j = (StartupMeshRenderer.field_e.field_r - IntrusiveNode.field_f.field_r) / 2 + 434;
+            WeightedObjectCache.field_i = 231 + (-IntrusiveNode.field_f.field_r + StartupMeshRenderer.field_e.field_r) / 2;
           }
           if (Archive.field_d == null) {
             return;
@@ -134,13 +134,13 @@ final class ValidationStatusWidget extends RichTextWidget {
             var14 = MessageKeys.substituteIndexedPlaceholders(new String[]{QuickChatPhraseRepository.field_b[EditableTextField.field_S]}, -1, bj.field_b);
             var5 = Archive.field_i.maxLineWidth(var14, nl.field_a);
             var6Lifetime1 = Archive.field_i.textHeight(var14, nl.field_a, Archive.field_i.field_s + Archive.field_i.field_p);
-            var7Lifetime1 = lm.field_b + (nl.field_a - var5) / 2;
+            var7Lifetime1 = StartupMeshRenderer.field_b + (nl.field_a - var5) / 2;
             var8 = (fg.field_a - var6Lifetime1) / 2 + StartupMesh.field_h;
             var7Lifetime1 -= 3;
             var5 += 6;
             if (var7Lifetime1 < 0) {
               var9_int = -var7Lifetime1;
-              lm.field_b = lm.field_b + var9_int;
+              StartupMeshRenderer.field_b = StartupMeshRenderer.field_b + var9_int;
               EmailFormatValidator.field_q = EmailFormatValidator.field_q - var9_int;
               var7Lifetime1 = var7Lifetime1 + var9_int;
               BattleIndicatorBuffer.field_e.field_p = BattleIndicatorBuffer.field_e.field_p + var9_int;
@@ -153,7 +153,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var9_intLifetime1 = var5 + var7Lifetime1 - BattleIndicatorBuffer.field_e.field_q;
               var5 = var5 + 2 * var9_intLifetime1;
               EmailFormatValidator.field_q = EmailFormatValidator.field_q - var9_intLifetime1;
-              lm.field_b = lm.field_b + var9_intLifetime1;
+              StartupMeshRenderer.field_b = StartupMeshRenderer.field_b + var9_intLifetime1;
               var7Lifetime1 = var7Lifetime1 + var9_intLifetime1;
               BattleIndicatorBuffer.field_e.field_p = BattleIndicatorBuffer.field_e.field_p + var9_intLifetime1;
               BattleIndicatorBuffer.field_e.field_q = BattleIndicatorBuffer.field_e.field_q + var9_intLifetime1 * 2;
@@ -179,7 +179,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             BattleIndicatorBuffer.field_e.normalizeCanvas();
             var9 = new Sprite(BattleIndicatorBuffer.field_e.field_q, BattleIndicatorBuffer.field_e.field_u);
             var9.bindAsRenderTarget();
-            Archive.field_i.drawParagraph(var14, lm.field_b, StartupMesh.field_h, nl.field_a, fg.field_a, 16777215, -1, 1, 1, Archive.field_i.field_p + Archive.field_i.field_s);
+            Archive.field_i.drawParagraph(var14, StartupMeshRenderer.field_b, StartupMesh.field_h, nl.field_a, fg.field_a, 16777215, -1, 1, 1, Archive.field_i.field_p + Archive.field_i.field_s);
             wa.expandSpriteOutline(var9, 0, var9.field_u, -86, 1, 0, 3, var9.field_q);
             BattleIndicatorBuffer.field_e.bindAsRenderTarget();
             var9.draw(0, 0);
@@ -240,9 +240,9 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (GameApplet.field_b != null) {
             GameApplet.field_b.draw(0, 0);
           }
-          if (null != lm.field_e &&
+          if (null != StartupMeshRenderer.field_e &&
             null != IntrusiveNode.field_f) {
-            lm.field_e.draw(231, 390);
+            StartupMeshRenderer.field_e.draw(231, 390);
             var1 = MidiNoteMask.field_p;
             if (0 == ProgressMessageDialog.field_ob.field_h) {
               var1 = Bzip2State.field_s;
@@ -258,10 +258,10 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
             var2Lifetime4 = (stackIn_51_0 * MessageKeys.a(stackIn_51_1, stackIn_51_2 << stackIn_52_3) >> 16) + 40;
             if (var2Lifetime4 > 0) {
-              lm.field_e.drawAdditive(230, 389, var2Lifetime4);
-              lm.field_e.drawAdditive(232, 389, var2Lifetime4);
-              lm.field_e.drawAdditive(232, 391, var2Lifetime4);
-              lm.field_e.drawAdditive(230, 391, var2Lifetime4);
+              StartupMeshRenderer.field_e.drawAdditive(230, 389, var2Lifetime4);
+              StartupMeshRenderer.field_e.drawAdditive(232, 389, var2Lifetime4);
+              StartupMeshRenderer.field_e.drawAdditive(232, 391, var2Lifetime4);
+              StartupMeshRenderer.field_e.drawAdditive(230, 391, var2Lifetime4);
               var1.drawAdditive(1, 1, var2Lifetime4);
               var1.drawAdditive(-1, 1, var2Lifetime4);
               var1.drawAdditive(1, -1, var2Lifetime4);
@@ -272,12 +272,12 @@ final class ValidationStatusWidget extends RichTextWidget {
             stackIn_57_2 = (ProgressMessageDialog.field_ob.field_h == 0);
             NanoFrameTimer.drawBenefitsButtonFrameWithIntGuard(stackIn_56_0, stackIn_56_1, stackIn_57_2, WeightedObjectCache.field_i);
           }
-          if (null != lm.field_e &&
+          if (null != StartupMeshRenderer.field_e &&
             null != IntrusiveNode.field_f) {
-            lm.field_e.draw(434, 390);
+            StartupMeshRenderer.field_e.draw(434, 390);
             ArmorSelection.field_d.draw(0, 0);
             if (1 == ProgressMessageDialog.field_ob.field_h) {
-              TextHotspotBounds.a(lm.field_e.field_r - 4, (byte) 123, 7 * lm.field_e.field_t / 12, 436, 64, 392);
+              TextHotspotBounds.a(StartupMeshRenderer.field_e.field_r - 4, (byte) 123, 7 * StartupMeshRenderer.field_e.field_t / 12, 436, 64, 392);
             }
             stackIn_65_0 = GameShell.field_C;
             stackIn_65_1 = -80;

@@ -52,7 +52,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         field_J = null;
         if (param0 <= 110) {
           Sprite var2 = (Sprite) null;
-          RegistrationAgreementPane.a(-65, 31, (byte) -36, (Sprite) null, -121, -18);
+          RegistrationAgreementPane.drawSpriteWithHorizontalOpacityGradient(-65, 31, (byte) -36, (Sprite) null, -121, -18);
         }
     }
 
@@ -96,7 +96,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
     final static AchievementUpdateRequest queueAndSendAchievementUpdate(int param0, int param1, int param2, int param3, int param4, int param5, int param6, byte param7) {
         if (param7 != 43) {
           Sprite var9 = (Sprite) null;
-          RegistrationAgreementPane.a(-72, 87, (byte) 30, (Sprite) null, -31, 97);
+          RegistrationAgreementPane.drawSpriteWithHorizontalOpacityGradient(-72, 87, (byte) 30, (Sprite) null, -31, 97);
         }
         AchievementUpdateRequest var8 = new AchievementUpdateRequest(param3, param6, param1, param4, param2, param5);
         ActionButtonStyle.field_s.addFirst(var8, -16611);
@@ -146,7 +146,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         }
     }
 
-    final static void a(int param0, int param1, byte param2, Sprite param3, int param4, int param5) {
+    final static void drawSpriteWithHorizontalOpacityGradient(int param0, int param1, byte param2, Sprite param3, int param4, int param5) {
         int incrementValue$0 = 0;
         RuntimeException stackIn_31_0 = null;
         StringBuilder stackIn_31_1 = null;

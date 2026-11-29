@@ -26,7 +26,7 @@ final class vk {
             vk.updateAccountDialogInput(87);
           }
           RegistrationAgreementPane.field_J.advanceDialogs((byte) 126);
-          while (DefaultTextWidgetRenderer.d(1)) {
+          while (DefaultTextWidgetRenderer.pollKeyboardEvent(1)) {
             RegistrationAgreementPane.field_J.processKeyInput(KeyboardState.field_c, SectorCacheStore.field_g, (byte) -116);
           }
           return;

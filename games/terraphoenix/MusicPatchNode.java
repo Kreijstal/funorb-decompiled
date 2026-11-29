@@ -144,7 +144,7 @@ final class MusicPatchNode extends IntrusiveNode {
               var9 = stackIn_45_0;
               var1_int = var1_int + FullscreenStatusDialog.field_ab;
               if (var9 != null) {
-                var9.drawFrame(var7Lifetime1 + (BattleIndicator.field_j << 1), var8Lifetime1 - BattleIndicator.field_j, lm.field_d + (ChatMessage.field_b << 1), 0, var1_int);
+                var9.drawFrame(var7Lifetime1 + (BattleIndicator.field_j << 1), var8Lifetime1 - BattleIndicator.field_j, StartupMeshRenderer.field_d + (ChatMessage.field_b << 1), 0, var1_int);
               }
               var1_int = var1_int + ChatMessage.field_b;
             }
@@ -153,7 +153,7 @@ final class MusicPatchNode extends IntrusiveNode {
               var1_int = var1_int + DelegatingCanvas.field_b;
             } else {
               WeightedObjectCache.field_a.drawString(var6, var8Lifetime1, var1_int + TooltipTheme.field_a, var5, -1);
-              var1_int = var1_int + (FullscreenStatusDialog.field_ab + ChatMessage.field_b + lm.field_d);
+              var1_int = var1_int + (FullscreenStatusDialog.field_ab + ChatMessage.field_b + StartupMeshRenderer.field_d);
             }
           }
           return;

@@ -36,7 +36,7 @@ final class MeshMaterial {
         if (param0 > -7) {
           field_a = 7;
         }
-        SocketConnector.a((byte) 82);
+        SocketConnector.clearDecodedSpriteSheet((byte) 82);
         return var1;
     }
 

@@ -491,7 +491,7 @@ abstract class TextLayout {
                         stackIn_35_0Lifetime1 = var17;
                         stackIn_35_1Lifetime1 = var16 << 4;
                         var18 = stackIn_35_0Lifetime1 + stackIn_35_1Lifetime1;
-                        qh.field_c[var18] = var8;
+                        IncomingPacketState.field_c[var18] = var8;
                         GrowableIntArray.field_e[var16] = 1 + var17;
                         if (param2.field_I > 0 &&
                           null != param2.field_f) {

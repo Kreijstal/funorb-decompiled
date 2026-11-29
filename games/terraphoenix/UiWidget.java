@@ -303,7 +303,7 @@ class UiWidget extends IntrusiveNode {
         if (RichTextWidget.field_P == 0) {
           regionExit1: {
             if (DiskArchiveRequest.field_I != 0) {
-              if (this.pointerPressed(false, mm.field_c, param2, param1, DiskArchiveRequest.field_I, this, lm.field_c)) {
+              if (this.pointerPressed(false, mm.field_c, param2, param1, DiskArchiveRequest.field_I, this, StartupMeshRenderer.field_c)) {
                 param0 = false;
                 if (var7 == 0) {
                   break regionExit1;
@@ -364,7 +364,7 @@ class UiWidget extends IntrusiveNode {
         if (var5 != 0) {
           this.handleWheel(this, param1, RichTextWidget.field_P, DisplayMode.field_j, param2, MouseWheelInput.field_b, (byte) 37);
           if (DiskArchiveRequest.field_I != 0) {
-            if (this.pointerPressed(false, mm.field_c, param2, param1, DiskArchiveRequest.field_I, this, lm.field_c)) {
+            if (this.pointerPressed(false, mm.field_c, param2, param1, DiskArchiveRequest.field_I, this, StartupMeshRenderer.field_c)) {
               param0 = false;
               if (var7 != 0) {
                 this.blur(-23);
@@ -400,7 +400,7 @@ class UiWidget extends IntrusiveNode {
           return param0;
         }
         if (DiskArchiveRequest.field_I != 0 &&
-          this.pointerPressed(false, mm.field_c, param2, param1, DiskArchiveRequest.field_I, this, lm.field_c)) {
+          this.pointerPressed(false, mm.field_c, param2, param1, DiskArchiveRequest.field_I, this, StartupMeshRenderer.field_c)) {
           param0 = false;
           if (var7 == 0) {
           }

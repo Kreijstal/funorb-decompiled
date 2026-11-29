@@ -118,7 +118,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_I.field_x = SquadMemberProfile.field_p;
         this.field_H.field_x = ValidationStatusWidget.field_Y;
         this.field_U.field_x = StrongCacheEntry.field_y;
-        this.field_R.field_x = bl.field_c;
+        this.field_R.field_x = GameTextArchiveLoader.field_c;
         this.field_W.field_x = AchievementNotification.field_j;
         this.field_J.setFieldValidator(new AccountNameAvailabilityValidator(this.field_J), 5859);
         this.field_S.setFieldValidator(new EmailFormatValidator(this.field_S), 5859);
@@ -128,7 +128,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_R.setFieldValidator(new AgeValidator(this.field_R), 5859);
         this.field_O.field_A = false;
         this.field_O.listener = (WidgetActionListener) ((Object) new ActionButtonStyle());
-        this.field_M.listener = (WidgetActionListener) ((Object) new qh());
+        this.field_M.listener = (WidgetActionListener) ((Object) new IncomingPacketState());
         this.field_J.listener = (WidgetActionListener) ((Object) new BeveledTextFieldStyle(10000536));
         BeveledTextFieldStyle dupTemp$0 = new BeveledTextFieldStyle(10000536);
         this.field_I.listener = (WidgetActionListener) ((Object) dupTemp$0);
@@ -176,7 +176,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         boolean discarded$0 = false;
         try {
           if (param0 == this.field_M) {
-            DefaultTextWidgetRenderer.c(-113);
+            DefaultTextWidgetRenderer.showAccountPrompt(-113);
           } else {
             if (param0 == this.field_O) {
               discarded$0 = this.submitRegistration((byte) -111);

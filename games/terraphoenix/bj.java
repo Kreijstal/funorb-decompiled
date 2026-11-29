@@ -11,7 +11,7 @@ final class bj {
     static String field_h;
     static Sprite field_e;
 
-    final static String a(CharSequence[] param0, byte param1) {
+    final static String joinCharSequences(CharSequence[] param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String stackIn_1_0 = null;
@@ -37,7 +37,7 @@ final class bj {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearDialogSharedReferences(int param0) {
         field_g = null;
         field_e = null;
         field_c = null;
@@ -50,7 +50,7 @@ final class bj {
           return;
         }
         CharSequence[] var2 = (CharSequence[]) null;
-        bj.a((CharSequence[]) null, (byte) 24);
+        bj.joinCharSequences((CharSequence[]) null, (byte) 24);
         field_a = null;
         field_d = null;
         field_b = null;

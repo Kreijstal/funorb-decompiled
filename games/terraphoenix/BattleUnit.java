@@ -493,7 +493,7 @@ final class BattleUnit {
               var9 = 2;
             }
             var11 = KeyboardState.field_e[var9].toRgbSprite();
-            this.a(var5, 13, 25317, var11, -6);
+            this.drawTintedUnitSprite(var5, 13, 25317, var11, -6);
             var6 = null;
           }
         }
@@ -527,7 +527,7 @@ final class BattleUnit {
           }
         }
         if (var6 != null) {
-          this.a(var5, 0, 25317, (Sprite) (var6), 0);
+          this.drawTintedUnitSprite(var5, 0, 25317, (Sprite) (var6), 0);
         }
         if (null != this.field_Z) {
           if (var3 == 4) {
@@ -742,26 +742,26 @@ final class BattleUnit {
           me.field_l[5 * this.field_nb.field_g + 2].copyFlippedHorizontal().draw(0, var4);
         }
         if (this == this.tile.map.state.field_q) {
-          NodeHashTableIterator.a((byte) -86, var12, 16777215);
-          NodeHashTableIterator.a((byte) -86, var12, 8421504);
-          NodeHashTableIterator.a((byte) -86, var12, 4210752);
+          NodeHashTableIterator.outlineSpriteMask((byte) -86, var12, 16777215);
+          NodeHashTableIterator.outlineSpriteMask((byte) -86, var12, 8421504);
+          NodeHashTableIterator.outlineSpriteMask((byte) -86, var12, 4210752);
         }
         if (this.field_F == IntrusiveNode.field_c &&
           this.field_H == vf.field_a &&
           LoginMethodCode.field_d == this.field_E) {
           if (this.field_Z != null) {
-            NodeHashTableIterator.a((byte) -86, var12, 255);
-            NodeHashTableIterator.a((byte) -86, var12, 128);
-            NodeHashTableIterator.a((byte) -86, var12, 64);
+            NodeHashTableIterator.outlineSpriteMask((byte) -86, var12, 255);
+            NodeHashTableIterator.outlineSpriteMask((byte) -86, var12, 128);
+            NodeHashTableIterator.outlineSpriteMask((byte) -86, var12, 64);
             if (var10 != 0) {
-              NodeHashTableIterator.a((byte) -86, var12, 65280);
-              NodeHashTableIterator.a((byte) -86, var12, 32768);
-              NodeHashTableIterator.a((byte) -86, var12, 16384);
+              NodeHashTableIterator.outlineSpriteMask((byte) -86, var12, 65280);
+              NodeHashTableIterator.outlineSpriteMask((byte) -86, var12, 32768);
+              NodeHashTableIterator.outlineSpriteMask((byte) -86, var12, 16384);
             }
           } else {
-            NodeHashTableIterator.a((byte) -86, var12, 65280);
-            NodeHashTableIterator.a((byte) -86, var12, 32768);
-            NodeHashTableIterator.a((byte) -86, var12, 16384);
+            NodeHashTableIterator.outlineSpriteMask((byte) -86, var12, 65280);
+            NodeHashTableIterator.outlineSpriteMask((byte) -86, var12, 32768);
+            NodeHashTableIterator.outlineSpriteMask((byte) -86, var12, 16384);
           }
         }
         DequeCursor.field_f.setAsRasterTarget(0);
@@ -1178,9 +1178,9 @@ final class BattleUnit {
           this.field_F == IntrusiveNode.field_c &&
           this.field_H == vf.field_a &&
           this.field_E == LoginMethodCode.field_d) {
-          NodeHashTableIterator.a((byte) -86, GameShell.field_p, 16711680);
-          NodeHashTableIterator.a((byte) -86, GameShell.field_p, 8388608);
-          NodeHashTableIterator.a((byte) -86, GameShell.field_p, 4194304);
+          NodeHashTableIterator.outlineSpriteMask((byte) -86, GameShell.field_p, 16711680);
+          NodeHashTableIterator.outlineSpriteMask((byte) -86, GameShell.field_p, 8388608);
+          NodeHashTableIterator.outlineSpriteMask((byte) -86, GameShell.field_p, 4194304);
         }
         if (this.field_U == 0) {
           GrowableIntArray.field_i[1 + 5 * this.field_nb.field_g].drawFlippedHorizontal(0, var4);
@@ -1391,11 +1391,11 @@ final class BattleUnit {
         if (IntrusiveNode.field_c == this.field_F &&
           this.field_H == vf.field_a &&
           LoginMethodCode.field_d == this.field_E) {
-          NodeHashTableIterator.a((byte) -86, GameShell.field_p, 16711680);
-          NodeHashTableIterator.a((byte) -86, GameShell.field_p, 8388608);
-          NodeHashTableIterator.a((byte) -86, GameShell.field_p, 4194304);
+          NodeHashTableIterator.outlineSpriteMask((byte) -86, GameShell.field_p, 16711680);
+          NodeHashTableIterator.outlineSpriteMask((byte) -86, GameShell.field_p, 8388608);
+          NodeHashTableIterator.outlineSpriteMask((byte) -86, GameShell.field_p, 4194304);
         }
-        this.a(var3, 0, param0 + 25285, GameShell.field_p, 0);
+        this.drawTintedUnitSprite(var3, 0, param0 + 25285, GameShell.field_p, 0);
         DequeCursor.field_f.setAsRasterTarget(0);
         return var2;
     }
@@ -1834,11 +1834,11 @@ final class BattleUnit {
         if (IntrusiveNode.field_c == this.field_F &&
           vf.field_a == this.field_H &&
           LoginMethodCode.field_d == this.field_E) {
-          NodeHashTableIterator.a((byte) -86, GameShell.field_p, 16711680);
-          NodeHashTableIterator.a((byte) -86, GameShell.field_p, 8388608);
-          NodeHashTableIterator.a((byte) -86, GameShell.field_p, 4194304);
+          NodeHashTableIterator.outlineSpriteMask((byte) -86, GameShell.field_p, 16711680);
+          NodeHashTableIterator.outlineSpriteMask((byte) -86, GameShell.field_p, 8388608);
+          NodeHashTableIterator.outlineSpriteMask((byte) -86, GameShell.field_p, 4194304);
         }
-        this.a(var5, 0, 25317, GameShell.field_p, 0);
+        this.drawTintedUnitSprite(var5, 0, 25317, GameShell.field_p, 0);
         if (0 == var6) {
           me.field_l[5 * this.field_nb.field_g + 1].copyFlippedHorizontal().draw(0, var4);
         }
@@ -2010,7 +2010,7 @@ final class BattleUnit {
             if (this.field_C == 1 &&
               this.field_k &&
               this.tile.map.state.field_L > 0) {
-              NodeHashTableIterator.a((byte) -86, (Sprite) (var6), 16711680);
+              NodeHashTableIterator.outlineSpriteMask((byte) -86, (Sprite) (var6), 16711680);
             }
             if (!this.field_k &&
               this.field_C == 1) {
@@ -2083,7 +2083,7 @@ final class BattleUnit {
         }
     }
 
-    private final void a(int param0, int param1, int param2, Sprite param3, int param4) {
+    private final void drawTintedUnitSprite(int param0, int param1, int param2, Sprite param3, int param4) {
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -3066,10 +3066,10 @@ final class BattleUnit {
         boolean decompiledFrameCompleted0 = true;
         var6 = "(" + WeightedCacheEntry.field_r + " " + ReflectionCheckRequest.field_n + " " + BitPacketBuffer.field_r + ") " + WeightedObjectCache.field_b;
         var1 = var6;
-        if (qh.field_d > 0) {
+        if (IncomingPacketState.field_d > 0) {
           var1 = var6 + ":";
           var2 = 0;
-          while (!(var2 >= qh.field_d)) {
+          while (!(var2 >= IncomingPacketState.field_d)) {
             stackIn_16_0 = var1 + ' ';
             if (var5 != 0) {
               decompiledFrameCompleted0 = false;
@@ -3331,7 +3331,7 @@ final class BattleUnit {
         this.field_w = 0;
         if (param0 != 60) {
           var3 = (Sprite) null;
-          this.a(-58, 102, -90, (Sprite) null, 103);
+          this.drawTintedUnitSprite(-58, 102, -90, (Sprite) null, 103);
         }
         if (null != this.tile &&
           this.tile.map.state.client.field_Bb == 0 &&

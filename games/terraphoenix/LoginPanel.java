@@ -157,9 +157,9 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           } else {
             if (this.field_Q) {
               this.field_G.field_x = FullscreenNoticeType.field_b;
-              this.field_G.listener = (WidgetActionListener) ((Object) new qh());
+              this.field_G.listener = (WidgetActionListener) ((Object) new IncomingPacketState());
             } else {
-              this.field_G.listener = (WidgetActionListener) ((Object) new qh());
+              this.field_G.listener = (WidgetActionListener) ((Object) new IncomingPacketState());
             }
           }
           this.y = 15;
@@ -378,7 +378,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                   ProgressMessageDialog.m(-74);
                 } else {
                   if (this.field_Q) {
-                    DefaultTextWidgetRenderer.c(-24);
+                    DefaultTextWidgetRenderer.showAccountPrompt(-24);
                   } else {
                     ie.a(4);
                   }

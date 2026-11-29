@@ -336,7 +336,7 @@ final class GrowableIntArray {
           sj.field_c = false;
           DiskArchiveRequest.field_I = MusicPatchNode.field_z;
           mm.field_c = IsaacCipher.field_l;
-          lm.field_c = MusicPatch.field_i;
+          StartupMeshRenderer.field_c = MusicPatch.field_i;
           MusicPatchNode.field_z = 0;
         }
     }
@@ -346,14 +346,14 @@ final class GrowableIntArray {
           return 0;
         }
         if (~PasswordValidator.field_o != param0) {
-          if (bl.field_a != null) {
-            if (!bl.field_a.ensureIndexLoaded(0)) {
+          if (GameTextArchiveLoader.field_a != null) {
+            if (!GameTextArchiveLoader.field_a.ensureIndexLoaded(0)) {
               return 14;
             }
-            if (!bl.field_a.hasGroupName(param0 + 0, "")) {
+            if (!GameTextArchiveLoader.field_a.hasGroupName(param0 + 0, "")) {
               return 29;
             }
-            if (!bl.field_a.tryLoadGroupByName(-3, "")) {
+            if (!GameTextArchiveLoader.field_a.tryLoadGroupByName(-3, "")) {
               return 29;
             }
           }

@@ -208,7 +208,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               ea.writeEncryptedCredentialPayload(SquadMemberProfile.field_o, nc.field_c, param5 - 96, MeshMaterial.field_c, TextFieldValidator.field_l);
               TextFieldValidator.field_l.backpatchShortLength(-var10 + TextFieldValidator.field_l.position, -20125);
             }
-            IntHashTable.a(-1, param5 - 96);
+            IntHashTable.flushGameConnectionOutput(-1, param5 - 96);
             mh.field_a = ConfirmedEmailAvailabilityValidator.field_n;
           }
           if (mh.field_a == ConfirmedEmailAvailabilityValidator.field_n &&
@@ -230,11 +230,11 @@ final class CachedArchiveSource extends ArchiveProvider {
               }
               if (var9Lifetime1 != 99) {
                 mh.field_a = BufferedSocket.field_d;
-                qh.field_d = -1;
+                IncomingPacketState.field_d = -1;
                 WeightedObjectCache.field_b = var9Lifetime1;
               } else {
                 FrameTimer.a(-111, ChatMessage.b((byte) 30));
-                ge.field_d = new Boolean(DraggableWidgetContainer.a(LevelEditor.field_j, 102));
+                ge.field_d = new Boolean(DraggableWidgetContainer.readBooleanByte(LevelEditor.field_j, 102));
                 LevelEditor.field_j.position = 0;
               }
             }

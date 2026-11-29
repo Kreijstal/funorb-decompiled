@@ -68,11 +68,11 @@ final class ArchiveLoadRequirement {
               var6 = ArchiveLoadRequirement.measureSelectedFontTextWidthWithIntGuard(87, true, rb.field_d[var3_int]);
               var7 = -(var6 >> 1) + HighscoreQuery.field_r;
               var4 = var4 + FullscreenStatusDialog.field_ab;
-              if (WidgetContainer.containsPoint(var7 - BattleIndicator.field_j, var4, param2, (byte) 76, param1, var6 + (BattleIndicator.field_j << 1), (ChatMessage.field_b << 1) + lm.field_d)) {
+              if (WidgetContainer.containsPoint(var7 - BattleIndicator.field_j, var4, param2, (byte) 76, param1, var6 + (BattleIndicator.field_j << 1), (ChatMessage.field_b << 1) + StartupMeshRenderer.field_d)) {
                 stackIn_7_0 = var5;
                 return stackIn_7_0;
               }
-              var4 = var4 + (FullscreenStatusDialog.field_ab + ((ChatMessage.field_b << 1) + lm.field_d));
+              var4 = var4 + (FullscreenStatusDialog.field_ab + ((ChatMessage.field_b << 1) + StartupMeshRenderer.field_d));
             }
             var3_int++;
           }
@@ -105,7 +105,7 @@ final class ArchiveLoadRequirement {
             ArchiveLoadRequirement.clearNoticeMenuStatics(2);
           }
           ik.loadStartupFinalFrameSlices(param0, (byte) 100);
-          GuestPlayConfirmationForm.f((byte) -75);
+          GuestPlayConfirmationForm.initializeLogoLightingTable((byte) -75);
           FrameTimer.a(true);
           LoginMethodPreference.field_f = 0 - IntrusiveNode.field_e;
         } catch (RuntimeException runtimeException) {

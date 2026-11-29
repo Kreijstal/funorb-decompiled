@@ -18,12 +18,12 @@ final class nl {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!DualLinkNode.a(param4, param3, param1, true)) {
+          if (!DualLinkNode.decodeArchivedSpriteSheet(param4, param3, param1, true)) {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }
           if (param2 > 12) {
-            stackIn_7_0 = MidiNoteMask.a(false, param0.getFile(param4, -95, param3));
+            stackIn_7_0 = MidiNoteMask.buildDecodedCoverageBitmapFont(false, param0.getFile(param4, -95, param3));
             return stackIn_7_0;
           }
           stackIn_5_0 = (CoverageBitmapFont) null;
@@ -117,7 +117,7 @@ final class nl {
                 MouseWheelInput.field_b <= 104) {
                 SoftwareRasterizer.fillRectangleAlpha(20, 76, 100, 28, 16777215, 128);
               }
-              qh.field_b.draw(520, 76);
+              IncomingPacketState.field_b.draw(520, 76);
               if (DisplayMode.field_j < 520) {
                 return;
               }
@@ -146,7 +146,7 @@ final class nl {
             MouseWheelInput.field_b >= 76 &&
             120 >= DisplayMode.field_j) {
             if (MouseWheelInput.field_b > 104) {
-              qh.field_b.draw(520, 76);
+              IncomingPacketState.field_b.draw(520, 76);
               if (DisplayMode.field_j < 520) {
                 return;
               }
@@ -167,7 +167,7 @@ final class nl {
             }
             SoftwareRasterizer.fillRectangleAlpha(20, 76, 100, 28, 16777215, 128);
           }
-          qh.field_b.draw(520, 76);
+          IncomingPacketState.field_b.draw(520, 76);
           if (DisplayMode.field_j >= 520 &&
             MouseWheelInput.field_b >= 76 &&
             DisplayMode.field_j <= 620 &&
@@ -191,7 +191,7 @@ final class nl {
               MouseWheelInput.field_b <= 104) {
               SoftwareRasterizer.fillRectangleAlpha(20, 76, 100, 28, 16777215, 128);
             }
-            qh.field_b.draw(520, 76);
+            IncomingPacketState.field_b.draw(520, 76);
             if (DisplayMode.field_j >= 520 &&
               MouseWheelInput.field_b >= 76 &&
               DisplayMode.field_j <= 620 &&
@@ -211,7 +211,7 @@ final class nl {
               MouseWheelInput.field_b <= 104) {
               SoftwareRasterizer.fillRectangleAlpha(20, 76, 100, 28, 16777215, 128);
             }
-            qh.field_b.draw(520, 76);
+            IncomingPacketState.field_b.draw(520, 76);
             if (DisplayMode.field_j >= 520 &&
               MouseWheelInput.field_b >= 76 &&
               DisplayMode.field_j <= 620 &&
@@ -232,7 +232,7 @@ final class nl {
                 MouseWheelInput.field_b <= 104) {
                 SoftwareRasterizer.fillRectangleAlpha(20, 76, 100, 28, 16777215, 128);
               }
-              qh.field_b.draw(520, 76);
+              IncomingPacketState.field_b.draw(520, 76);
               if (DisplayMode.field_j >= 520 &&
                 MouseWheelInput.field_b >= 76 &&
                 DisplayMode.field_j <= 620 &&
@@ -253,7 +253,7 @@ final class nl {
           MouseWheelInput.field_b >= 76 &&
           120 >= DisplayMode.field_j) {
           if (MouseWheelInput.field_b > 104) {
-            qh.field_b.draw(520, 76);
+            IncomingPacketState.field_b.draw(520, 76);
             if (DisplayMode.field_j >= 520 &&
               MouseWheelInput.field_b >= 76 &&
               DisplayMode.field_j <= 620 &&
@@ -265,7 +265,7 @@ final class nl {
           }
           SoftwareRasterizer.fillRectangleAlpha(20, 76, 100, 28, 16777215, 128);
         }
-        qh.field_b.draw(520, 76);
+        IncomingPacketState.field_b.draw(520, 76);
         if (DisplayMode.field_j < 520) {
           return;
         }

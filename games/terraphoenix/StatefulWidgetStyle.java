@@ -37,7 +37,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
             stackIn_5_0 = null;
           }
           var10 = (InteractiveWidget) (stackIn_5_0);
-          TextFieldValidator.a(param1.width + param1.x + param2, param0 + param1.y, 16105, param1.height + param1.y + param0, param1.x + param2);
+          TextFieldValidator.pushIntersectedRasterClip(param1.width + param1.x + param2, param0 + param1.y, 16105, param1.height + param1.y + param0, param1.x + param2);
           if (var10 != null) {
             param4 = param4 & var10.field_A;
           }

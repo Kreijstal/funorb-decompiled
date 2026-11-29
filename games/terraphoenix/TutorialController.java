@@ -345,9 +345,9 @@ final class TutorialController {
               this.field_w == 0 &&
               this.field_z == 1 &&
               this.field_g >= var2Lifetime1 &&
-              qh.field_b.field_r + var2Lifetime1 > this.field_g &&
+              IncomingPacketState.field_b.field_r + var2Lifetime1 > this.field_g &&
               this.field_c >= var4 + var5 &&
-              var5 + var4 + qh.field_b.field_t > this.field_c) {
+              var5 + var4 + IncomingPacketState.field_b.field_t > this.field_c) {
               this.field_n = true;
               return false;
             }
@@ -484,7 +484,7 @@ final class TutorialController {
         } else {
           SoftwareRasterizer.clearRaster();
         }
-        DialogMessagePane.a(-22417, param2);
+        DialogMessagePane.drawClientDialogLayers(-22417, param2);
         if (param1 != 0) {
           TutorialController.updateIntroMeshTransform(30, -91);
         }
@@ -613,12 +613,12 @@ final class TutorialController {
             }
           } else {
             if (this.field_p == 0) {
-              qh.field_b.draw(var5, var2 + var3);
+              IncomingPacketState.field_b.draw(var5, var2 + var3);
               if (var5 <= this.field_g &&
-                qh.field_b.field_r + var5 > this.field_g &&
+                IncomingPacketState.field_b.field_r + var5 > this.field_g &&
                 var3 + var2 <= this.field_c &&
-                qh.field_b.field_t + var3 + var2 > this.field_c) {
-                SoftwareRasterizer.fillRectangleAlpha(var5, var3 + var2, qh.field_b.field_r, qh.field_b.field_t, 16777215, 128);
+                IncomingPacketState.field_b.field_t + var3 + var2 > this.field_c) {
+                SoftwareRasterizer.fillRectangleAlpha(var5, var3 + var2, IncomingPacketState.field_b.field_r, IncomingPacketState.field_b.field_t, 16777215, 128);
               }
             }
           }
@@ -691,7 +691,7 @@ final class TutorialController {
           var5 = 1;
           var4 = 1;
         }
-        TextLayout.field_a = MouseWheelInput.a(var5 * var2, var2 * var4, 0);
+        TextLayout.field_a = MouseWheelInput.buildFixedPointRotationMatrix(var5 * var2, var2 * var4, 0);
     }
 
     final void advanceTutorialCamera(boolean param0) {

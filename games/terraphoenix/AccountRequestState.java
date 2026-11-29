@@ -31,7 +31,7 @@ final class AccountRequestState {
         throw new IllegalStateException();
     }
 
-    final static byte[] a(int param0, File param1, int param2) {
+    final static byte[] readFileBytes(int param0, File param1, int param2) {
         try {
           byte[] var3 = null;
           IOException var3_ref = null;
@@ -47,12 +47,12 @@ final class AccountRequestState {
           try {
             if (param0 != 19758) {
               var4 = (File) null;
-              AccountRequestState.a(82, (File) null, -63);
+              AccountRequestState.readFileBytes(82, (File) null, -63);
             }
             try {
               var5 = new byte[param2];
               var3 = var5;
-              DelegatingCanvas.a(param1, param2, 0, var5);
+              DelegatingCanvas.readFileIntoBuffer(param1, param2, 0, var5);
               stackIn_3_0 = var5;
               return stackIn_3_0;
             } catch (java.io.IOException decompiledCaughtParameter0) {

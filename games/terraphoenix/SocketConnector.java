@@ -11,14 +11,14 @@ abstract class SocketConnector {
 
     abstract java.net.Socket createSocket(boolean obfuscationGuard) throws IOException;
 
-    final static Sprite[] a(Archive param0, int param1, int param2, boolean param3) {
+    final static Sprite[] loadSpriteFramesFromArchive(Archive param0, int param1, int param2, boolean param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (DualLinkNode.a(param1, param2, param0, param3)) {
+          if (DualLinkNode.decodeArchivedSpriteSheet(param1, param2, param0, param3)) {
             return BitPacketBuffer.createSpritesFromDecodedSheet(0);
           }
           return null;
@@ -36,7 +36,7 @@ abstract class SocketConnector {
         }
     }
 
-    final static void a(byte param0) {
+    final static void clearDecodedSpriteSheet(byte param0) {
         DropTargetWidgetContainer.field_K = null;
         ProxyAuthenticationRequiredException.field_a = null;
         MidiNoteMask.field_m = null;

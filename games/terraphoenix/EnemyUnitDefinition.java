@@ -21,7 +21,7 @@ final class EnemyUnitDefinition {
           return;
         }
         try {
-          DialogMessagePane.a(-22417, true);
+          DialogMessagePane.drawClientDialogLayers(-22417, true);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "pg.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -67,7 +67,7 @@ final class EnemyUnitDefinition {
           }
           if (2 == var2) {
             this.field_c[0] = 70;
-            this.field_d = kk.field_c;
+            this.field_d = MembershipMenuHelpers.field_c;
             this.field_g[0] = 30;
             this.field_c[1] = 80;
             this.field_a[0] = 45;

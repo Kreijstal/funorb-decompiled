@@ -87,11 +87,11 @@ final class MissionResult {
               }
               incrementValue$1 = var6;
               var6++;
-              param3 = qh.field_c[incrementValue$1];
+              param3 = IncomingPacketState.field_c[incrementValue$1];
               dupTemp$2 = param2[param3];
               dupTemp$3 = param4[dupTemp$2];
               param4[dupTemp$2] = dupTemp$3 + 1;
-              qh.field_c[dupTemp$3] = param3;
+              IncomingPacketState.field_c[dupTemp$3] = param3;
             }
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

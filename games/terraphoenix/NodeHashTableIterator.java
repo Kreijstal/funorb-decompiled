@@ -14,7 +14,7 @@ final class NodeHashTableIterator implements Iterator {
     static String field_d;
     static char[] field_a;
 
-    final static void a(byte param0, Sprite param1, int param2) {
+    final static void outlineSpriteMask(byte param0, Sprite param1, int param2) {
         RuntimeException stackIn_49_0 = null;
         StringBuilder stackIn_49_1 = null;
         String stackIn_50_2 = null;
@@ -111,7 +111,7 @@ final class NodeHashTableIterator implements Iterator {
         field_a = null;
         field_i = null;
         if (param0 != 1) {
-          NodeHashTableIterator.b(125);
+          NodeHashTableIterator.isIntroOrAccountScreenActive(125);
         }
         field_d = null;
     }
@@ -227,7 +227,7 @@ final class NodeHashTableIterator implements Iterator {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean isIntroOrAccountScreenActive(int param0) {
         boolean stackIn_9_0 = false;
         if (param0 >= -60) {
           field_d = (String) null;

@@ -61,7 +61,7 @@ final class BitPacketBuffer extends PacketBuffer {
           String var4 = (String) null;
           BitPacketBuffer.setLoginRequestToken(-83, (String) null);
         }
-        SocketConnector.a((byte) 113);
+        SocketConnector.clearDecodedSpriteSheet((byte) 113);
         return var1;
     }
 
@@ -122,7 +122,7 @@ final class BitPacketBuffer extends PacketBuffer {
             var1[var2] = (Sprite) ((Object) new ArgbSprite(PasswordFieldStyle.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[var2], DropTargetWidgetContainer.field_K[var2], MidiNoteMask.field_m[var2], ArchiveRequest.field_p[var2], var17));
           }
         }
-        SocketConnector.a((byte) 95);
+        SocketConnector.clearDecodedSpriteSheet((byte) 95);
         return var1;
     }
 

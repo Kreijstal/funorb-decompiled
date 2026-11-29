@@ -13,7 +13,7 @@ abstract class SpriteState extends DualLinkNode {
     static char[] field_s;
     int field_r;
 
-    private final void a(byte param0, int param1, int param2, int param3, int param4) {
+    private final void drawRotatedSpriteAt(byte param0, int param1, int param2, int param3, int param4) {
         int var6 = this.field_q << 3;
         int var7 = this.field_u << 3;
         param4 = (var6 & 15) + (param4 << 4);
@@ -27,13 +27,13 @@ abstract class SpriteState extends DualLinkNode {
         this.rotateNearest(var6, var7, param4, param1, param2, param3);
     }
 
-    final void a(int param0, int param1, int param2, int param3, byte param4) {
+    final void drawRotatedAndScaledSprite(int param0, int param1, int param2, int param3, byte param4) {
         if (param4 == 21) {
-          this.a((byte) 88, param3, param0 << 8, param1 << 5, param2);
+          this.drawRotatedSpriteAt((byte) 88, param3, param0 << 8, param1 << 5, param2);
           return;
         }
-        this.a((byte) -117, -7, -108, 10, -112);
-        this.a((byte) 88, param3, param0 << 8, param1 << 5, param2);
+        this.drawRotatedSpriteAt((byte) -117, -7, -108, 10, -112);
+        this.drawRotatedSpriteAt((byte) 88, param3, param0 << 8, param1 << 5, param2);
     }
 
     public static void clearStaticReferences(byte param0) {

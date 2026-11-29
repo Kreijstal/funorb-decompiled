@@ -23,7 +23,7 @@ final class fm {
             fm.clearStaticReferences(-84);
           }
           var2 = new BinaryBitmapFont(param0, ConfirmedEmailAvailabilityValidator.field_s, DropTargetWidgetContainer.field_K, MidiNoteMask.field_m, ArchiveRequest.field_p, qc.field_b);
-          SocketConnector.a((byte) 101);
+          SocketConnector.clearDecodedSpriteSheet((byte) 101);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

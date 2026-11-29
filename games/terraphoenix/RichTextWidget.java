@@ -292,7 +292,7 @@ class RichTextWidget extends InteractiveWidget {
         if (param3 != 62) {
           field_L = (String) null;
         }
-        return StandardContentDialog.a(30, param4, false, param0, param2, param1);
+        return StandardContentDialog.createCachedResourceArchive(30, param4, false, param0, param2, param1);
     }
 
     final void activateFromInput(int param0, int param1, byte param2, int param3) {

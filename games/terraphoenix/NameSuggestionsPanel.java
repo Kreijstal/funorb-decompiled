@@ -151,7 +151,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        qh var4 = null;
+        IncomingPacketState var4 = null;
         int var6 = 0;
         var6 = Terraphoenix.field_V;
         try {
@@ -166,7 +166,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             if (param0 != -11678) {
               field_F = (IntrusiveDeque) null;
             }
-            var4 = new qh(WeightedObjectCache.field_e, 0, 1);
+            var4 = new IncomingPacketState(WeightedObjectCache.field_e, 0, 1);
             this.field_L = new InteractiveWidget[var3_int + 1];
             for (var5 = 0; var3_int > var5; var5++) {
               this.field_L[var5] = new InteractiveWidget(this.field_I[var5], (WidgetEventListener) (this));

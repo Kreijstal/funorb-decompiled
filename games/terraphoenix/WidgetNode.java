@@ -140,11 +140,11 @@ class WidgetNode extends wa {
           DiskArchiveRequest.field_I != 0 &&
           mm.field_c >= SoftwareRasterizer.field_b &&
           mm.field_c < SoftwareRasterizer.field_f &&
-          SoftwareRasterizer.field_d <= lm.field_c &&
-          SoftwareRasterizer.field_c > lm.field_c) {
+          SoftwareRasterizer.field_d <= StartupMeshRenderer.field_c &&
+          SoftwareRasterizer.field_c > StartupMeshRenderer.field_c) {
           this.field_pb = DiskArchiveRequest.field_I;
           var12 = 1;
-          this.field_Y = -this.field_Bb + lm.field_c;
+          this.field_Y = -this.field_Bb + StartupMeshRenderer.field_c;
           this.field_Q = -this.field_vb + mm.field_c;
           this.field_N = DiskArchiveRequest.field_I;
         } else {

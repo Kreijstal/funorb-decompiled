@@ -46,7 +46,7 @@ abstract class ByteStorage {
         String var3 = null;
         long var4 = 0L;
         try {
-          bl.field_e = true;
+          GameTextArchiveLoader.field_e = true;
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
           var4 = -1L;
@@ -72,7 +72,7 @@ abstract class ByteStorage {
     }
 
     static {
-        kk.configureMenuAnimationProgress(50, 100);
+        MembershipMenuHelpers.configureMenuAnimationProgress(50, 100);
         field_g = "Left click to select destination";
     }
 }

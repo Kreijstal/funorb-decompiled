@@ -30,7 +30,7 @@ final class CampaignSaveQueue {
           }
           var4_int = param3.getGroupIdByName(-1, param2);
           var5 = param3.getFileIdByName(param1 - 90, var4_int, param0);
-          stackIn_3_0 = IntrusiveDeque.a(param3, var5, (byte) 18, var4_int);
+          stackIn_3_0 = IntrusiveDeque.loadFirstIndexedSpriteById(param3, var5, (byte) 18, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -141,9 +141,9 @@ final class CampaignSaveQueue {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               ScoreSubmission.a(-20936, var15);
               if (0 != var6_intLifetime1) {
-                BattleMessage.a(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, ChatMessage.field_a, lb.field_d);
+                BattleMessage.appendRankingRow(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, ChatMessage.field_a, lb.field_d);
               } else {
-                BattleMessage.a(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, ChatMessage.field_a, lb.field_d);
+                BattleMessage.appendRankingRow(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, ChatMessage.field_a, lb.field_d);
               }
             }
             df.b(param0 + 0, var5);
