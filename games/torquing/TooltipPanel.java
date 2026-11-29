@@ -287,7 +287,7 @@ final class TooltipPanel {
           ih.b(true);
           return;
         }
-        IsaacPacketBuffer var2 = kj.field_d;
+        IsaacPacketBuffer var2 = ScaledVectorShape.field_d;
         if (param0 >= -104) {
           TooltipPanel.clearStaticReferences(45);
         }

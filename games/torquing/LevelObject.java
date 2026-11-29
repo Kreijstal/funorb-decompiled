@@ -15,17 +15,17 @@ final class LevelObject extends LevelEntity {
     private int field_m;
     static int field_u;
 
-    final static ak readScaledLineShape(PacketBuffer param0, byte param1) {
+    final static ScaledLine readScaledLineShape(PacketBuffer param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
-        ak stackIn_1_0 = null;
+        ScaledLine stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -118 / ((12 - param1) / 49);
-          stackIn_1_0 = new ak(param0.readShort(65536), param0.readShort(65536), param0.readShort(65536), param0.readShort(65536), param0.readUnsignedMedium((byte) 62), param0.readUnsignedByte((byte) -101));
+          stackIn_1_0 = new ScaledLine(param0.readShort(65536), param0.readShort(65536), param0.readShort(65536), param0.readShort(65536), param0.readUnsignedMedium((byte) 62), param0.readUnsignedByte((byte) -101));
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -68,7 +68,7 @@ final class LevelObject extends LevelEntity {
         field_p = null;
     }
 
-    final ShadowCasterShape createCollisionShape(byte param0) {
+    final ShadowCasterShape createShadowCasterShape(byte param0) {
         if (param0 > -24) {
           this.field_t = (LevelObject) null;
         }
@@ -449,7 +449,7 @@ final class LevelObject extends LevelEntity {
         if (null != this.field_q) {
           this.field_d = this.field_q;
         } else {
-          this.refreshCollisionShape(1);
+          this.refreshShadowCasterShape(1);
           this.field_q = this.field_d;
         }
     }

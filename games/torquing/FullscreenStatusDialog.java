@@ -32,7 +32,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           var3 = null;
           if (AgeValidator.field_l == param1) {
-            var3 = ak.field_h;
+            var3 = ScaledLine.field_h;
           } else {
             if (bl.field_b == param1) {
               this.height = this.height + 10;

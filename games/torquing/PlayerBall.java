@@ -337,7 +337,7 @@ final class PlayerBall extends LevelEntity {
             var9[var6].resetToLevelPlacement((byte) -91);
           }
           this.resetPlayerPose(param1.getStartPose(50), 18910);
-          this.refreshCollisionShape(1);
+          this.refreshShadowCasterShape(1);
           if (var5Lifetime1 != 0) {
             param1.field_k = this.field_h.copyTriangleOverrides(0);
           }
@@ -511,7 +511,7 @@ final class PlayerBall extends LevelEntity {
         }
     }
 
-    final ShadowCasterShape createCollisionShape(byte param0) {
+    final ShadowCasterShape createShadowCasterShape(byte param0) {
         if (param0 > -24) {
           PlayerBall.clearStaticReferences((byte) -59);
         }

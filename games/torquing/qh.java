@@ -25,7 +25,7 @@ final class qh {
         field_c = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    final static void drawCubicCurve(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         if (param1 == 7503) {
           if (RasterBuffer.field_e <= param2 &&
             param2 <= qg.field_z &&

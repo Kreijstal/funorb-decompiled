@@ -65,7 +65,7 @@ final class jb {
           var9[1] = 0.0;
           var10 = null;
           scanLoop1: while (null == var10) {
-            var10 = ll.solveLinearComplementarity(ByteArrayPoolSupport.field_a, vf.field_e, (byte) 123);
+            var10 = ScaledRectangle.solveLinearComplementarity(ByteArrayPoolSupport.field_a, vf.field_e, (byte) 123);
             if (null != var10) {
               var11_int = 0;
               var12_int = 0;

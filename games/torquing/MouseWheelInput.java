@@ -11,7 +11,7 @@ abstract class MouseWheelInput {
 
     final static void a(Sprite param0, boolean param1) {
         try {
-          kj.field_b = param0;
+          ScaledVectorShape.field_b = param0;
           if (param1) {
             field_a = (int[]) null;
           }

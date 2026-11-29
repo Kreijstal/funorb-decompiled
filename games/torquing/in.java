@@ -18,7 +18,7 @@ final class in {
           IOException var15 = null;
           RuntimeException var15_ref = null;
           try {
-            kj.field_d = new IsaacPacketBuffer(param5);
+            ScaledVectorShape.field_d = new IsaacPacketBuffer(param5);
             wa.field_d = new IsaacPacketBuffer(param12);
             tp.field_i = param3;
             DisplayMode.field_a = param13;

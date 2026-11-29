@@ -245,7 +245,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             field_m = (String) null;
           }
           if (this.getValidationStatus(78, param1) != so.field_u) {
-            stackIn_6_0 = cp.field_h;
+            stackIn_6_0 = ScaledCubicCurve.field_h;
             return stackIn_6_0;
           }
           stackIn_4_0 = pl.field_t;

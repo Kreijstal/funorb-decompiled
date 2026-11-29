@@ -122,7 +122,7 @@ final class hg {
           AccountServiceResult.field_i = param1;
           var2 = da.a((byte) 115, "gamename");
           if (var2 != null) {
-            cp.field_i = SecondaryNodeDeque.a(var2, false);
+            ScaledCubicCurve.field_i = SecondaryNodeDeque.a(var2, false);
           }
           var2Lifetime1 = da.a((byte) 117, "benefits_6worlds");
           if (var2Lifetime1 != null) {

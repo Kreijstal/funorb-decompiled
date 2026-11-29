@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ll extends kj {
+final class ScaledRectangle extends ScaledVectorShape {
     private int field_j;
     static String field_m;
     static int field_i;
@@ -17,7 +17,7 @@ final class ll extends kj {
         }
     }
 
-    final void a(int param0, int param1, byte param2) {
+    final void drawOutline(int param0, int param1, byte param2) {
         if (param2 != 106) {
           field_g = -31;
         }
@@ -28,7 +28,7 @@ final class ll extends kj {
         ProxyAuthenticationRequiredException.a(this.field_c, var7, this.field_e, var5, var6, -2910, var4);
     }
 
-    ll(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    ScaledRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         super(param4, param5, param6);
         this.field_h = param3;
         this.field_k = param0;
@@ -36,7 +36,7 @@ final class ll extends kj {
         this.field_l = param2;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawFillAndOutline(int param0, int param1, int param2) {
         int var4 = this.field_k * param0 >> 12;
         if (param2 > -101) {
           return;
@@ -110,7 +110,7 @@ final class ll extends kj {
           }
           if (param2 < 118) {
             var20 = (double[]) null;
-            ll.solveLinearComplementarity((double[][]) null, (double[]) null, (byte) 59);
+            ScaledRectangle.solveLinearComplementarity((double[][]) null, (double[]) null, (byte) 59);
           }
           var10 = 0;
           for (var11 = 1; var3_int > var11; var11++) {
@@ -119,7 +119,7 @@ final class ll extends kj {
             }
           }
           var11 = var10;
-          var12 = cp.pivotConstraintTableau(var7, var10, -53, var3_int * 2, var3_int, var28, var29);
+          var12 = ScaledCubicCurve.pivotConstraintTableau(var7, var10, -53, var3_int * 2, var3_int, var28, var29);
           do {
             if (var3_int <= var12) {
               stackIn_31_0 = -var3_int + var12;
@@ -152,7 +152,7 @@ final class ll extends kj {
               stackIn_51_0 = null;
               return (double[]) (stackIn_51_0);
             }
-            var12 = cp.pivotConstraintTableau(var7, var10, -127, var13, var3_int, var28, var29);
+            var12 = ScaledCubicCurve.pivotConstraintTableau(var7, var10, -127, var13, var3_int, var28, var29);
           } while (var3_int * 2 != var12 &&
             Math.abs(var28[var11][var3_int * 2 + 1]) > 1e-15);
           var21 = 0;
@@ -186,7 +186,7 @@ final class ll extends kj {
         }
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void drawFill(byte param0, int param1, int param2) {
         int var4 = param2 * this.field_k >> 12;
         int var5 = this.field_l * param2 >> 12;
         int var6 = param1 * this.field_j >> 12;

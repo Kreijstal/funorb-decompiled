@@ -34,11 +34,11 @@ abstract class LevelEntity {
         field_e = null;
     }
 
-    abstract ShadowCasterShape createCollisionShape(byte param0);
+    abstract ShadowCasterShape createShadowCasterShape(byte param0);
 
-    final void refreshCollisionShape(int param0) {
+    final void refreshShadowCasterShape(int param0) {
         ShadowCasterShape var2;
-        var2 = this.createCollisionShape((byte) -57);
+        var2 = this.createShadowCasterShape((byte) -57);
         if (this.field_d == null) {
           this.field_h.addTerrainShadowCaster(var2);
         } else {

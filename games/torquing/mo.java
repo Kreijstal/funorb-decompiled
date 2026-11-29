@@ -96,7 +96,7 @@ final class mo extends am {
             mo.a(-117, true);
           }
           long dupTemp$0 = km.correctedCurrentTimeMillis(-1);
-          ak.field_k = dupTemp$0;
+          ScaledLine.field_k = dupTemp$0;
           RichTextWidget.field_C = dupTemp$0;
           if (1 != rh.field_b.status) {
             ef.field_a = wj.field_i;
@@ -104,7 +104,7 @@ final class mo extends am {
             try {
               vk.field_E = new BufferedSocket((java.net.Socket) (rh.field_b.result), u.field_t);
               wa.field_d.position = 0;
-              var4 = kj.field_d;
+              var4 = ScaledVectorShape.field_d;
               var5 = var4;
               var5.position = 0;
               ef.field_a = TextHotspotBounds.field_o;

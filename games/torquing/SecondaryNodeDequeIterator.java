@@ -25,7 +25,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void fillEllipse(int param0, int param1, int param2, int param3, int param4, int param5) {
         if (param4 == param2) {
           qo.a(param5, param4, param3, (byte) -95, param1);
           return;

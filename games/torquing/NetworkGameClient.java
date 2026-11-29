@@ -300,7 +300,7 @@ abstract class NetworkGameClient extends GameApplet {
           Bzip2State.a(k.field_d, (byte) -118);
         }
         if (FullscreenNoticeType.field_d[8]) {
-          kj.a(8);
+          ScaledVectorShape.queueReflectionCheckReplies(8);
         }
         if (param0 != 23) {
           this.field_k = 113;
@@ -371,7 +371,7 @@ abstract class NetworkGameClient extends GameApplet {
                     if (6 != var2) {
                       if (var2 != 7) {
                         if (var2 == 8) {
-                          nh.a(ArchiveRequest.field_u, oo.field_a, kj.field_d, (byte) -126);
+                          nh.a(ArchiveRequest.field_u, oo.field_a, ScaledVectorShape.field_d, (byte) -126);
                         } else {
                           if (var2 == 16) {
                             TriangleShadowMask.readAndNormalizeAccountName(1);
@@ -474,11 +474,11 @@ abstract class NetworkGameClient extends GameApplet {
     }
 
     private final void k(int param0) {
-        int var2 = kj.field_d.readUnsignedByte((byte) -101);
+        int var2 = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
         int var3 = (param0 & var2) != 0 ? 1 : 0;
         int var4 = -1 + oo.field_a;
         byte[] var5 = new byte[var4];
-        kj.field_d.b(0, param0 + 7, var5, var4);
+        ScaledVectorShape.field_d.b(0, param0 + 7, var5, var4);
         a.a(var3 != 0, SecondaryNodeDeque.a(var5, false), ip.a(9), 3);
     }
 

@@ -15,10 +15,10 @@ final class wa extends ih {
         }
     }
 
-    final static cp a(boolean param0, PacketBuffer param1) {
+    final static ScaledCubicCurve a(boolean param0, PacketBuffer param1) {
         RuntimeException var2 = null;
         PacketBuffer var3 = null;
-        cp stackIn_3_0 = null;
+        ScaledCubicCurve stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -28,7 +28,7 @@ final class wa extends ih {
             var3 = (PacketBuffer) null;
             wa.a(true, (PacketBuffer) null);
           }
-          stackIn_3_0 = new cp(param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readUnsignedMedium((byte) 62), param1.readUnsignedByte((byte) -101));
+          stackIn_3_0 = new ScaledCubicCurve(param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readUnsignedMedium((byte) 62), param1.readUnsignedByte((byte) -101));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cp extends kj {
+final class ScaledCubicCurve extends ScaledVectorShape {
     private int field_m;
     private int field_n;
     private int field_k;
@@ -13,16 +13,16 @@ final class cp extends kj {
     static String field_h;
     private int field_g;
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_h = null;
         field_i = null;
         if (param0 != 2092666604) {
           int[] var2 = (int[]) null;
-          cp.pivotConstraintTableau(-67, 118, -41, -44, -77, (double[][]) null, (int[]) null);
+          ScaledCubicCurve.pivotConstraintTableau(-67, 118, -41, -44, -77, (double[][]) null, (int[]) null);
         }
     }
 
-    final void a(int param0, int param1, byte param2) {
+    final void drawOutline(int param0, int param1, byte param2) {
         int var4 = this.field_n * param1 >> 12;
         int var5 = param0 * this.field_g >> 12;
         int var6 = param1 * this.field_k >> 12;
@@ -34,22 +34,22 @@ final class cp extends kj {
           this.field_g = -74;
         }
         int var11 = param0 * this.field_o >> 12;
-        qh.a(var10, 7503, var4, var11, var5, var6, var7, var9, this.field_c, var8);
+        qh.drawCubicCurve(var10, 7503, var4, var11, var5, var6, var7, var9, this.field_c, var8);
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void drawFill(byte param0, int param1, int param2) {
         if (param0 <= 7) {
-          this.a(-123, 3, -45);
+          this.drawFillAndOutline(-123, 3, -45);
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawFillAndOutline(int param0, int param1, int param2) {
         if (param2 >= -101) {
-          this.a(-52, -40, -79);
+          this.drawFillAndOutline(-52, -40, -79);
         }
     }
 
-    cp(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    ScaledCubicCurve(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         super(-1, param8, param9);
         this.field_l = param4;
         this.field_g = param1;

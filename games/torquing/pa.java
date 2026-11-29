@@ -21,7 +21,7 @@ abstract class pa {
         IsaacPacketBuffer var8 = null;
         p var9 = null;
         var7 = Torquing.field_u;
-        var8 = kj.field_d;
+        var8 = ScaledVectorShape.field_d;
         var3 = var8.readUnsignedByte((byte) -101);
         stackIn_3_0 = ((var3 & 128) != 0);
         ArchiveIndex.field_a = stackIn_3_0;

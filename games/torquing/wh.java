@@ -165,7 +165,7 @@ final class wh extends am {
           if (param0 < 85) {
             wh.a(0, -125, 67, -97, -50, -52);
           }
-          var10 = kj.field_d;
+          var10 = ScaledVectorShape.field_d;
           var2 = var10.readUnsignedByte((byte) -101);
           var3 = var10.readUnsignedByte((byte) -101);
           if (var2 == 0) {

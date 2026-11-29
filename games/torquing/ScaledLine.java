@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ak extends kj {
+final class ScaledLine extends ScaledVectorShape {
     private int field_l;
     private int field_i;
     static long field_k;
@@ -9,28 +9,28 @@ final class ak extends kj {
     private int field_j;
     static String field_h;
 
-    final void a(int param0, int param1, int param2) {
+    final void drawFillAndOutline(int param0, int param1, int param2) {
         if (param2 < -101) {
           return;
         }
-        ak.a(-126, 108, 95, (byte) 69);
+        ScaledLine.createSolidNineSlice(-126, 108, 95, (byte) 69);
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, byte param3) {
+    final static Sprite[] createSolidNineSlice(int param0, int param1, int param2, byte param3) {
         if (param3 != -124) {
           return (Sprite[]) null;
         }
         return SpriteState.a(param2, param0, 1, param1, (byte) 106);
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void drawFill(byte param0, int param1, int param2) {
         if (param0 > 7) {
           return;
         }
         this.field_i = 102;
     }
 
-    ak(int param0, int param1, int param2, int param3, int param4, int param5) {
+    ScaledLine(int param0, int param1, int param2, int param3, int param4, int param5) {
         super(-1, param4, param5);
         this.field_l = param3;
         this.field_j = param2;
@@ -38,7 +38,7 @@ final class ak extends kj {
         this.field_g = param1;
     }
 
-    final static boolean c(int param0) {
+    final static boolean advancePendingKeyCursor(int param0) {
         int fieldTemp$2 = 0;
         int var2 = 0;
         boolean stackIn_22_0 = false;
@@ -87,7 +87,7 @@ final class ak extends kj {
         }
     }
 
-    final void a(int param0, int param1, byte param2) {
+    final void drawOutline(int param0, int param1, byte param2) {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -101,9 +101,9 @@ final class ak extends kj {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 != -1507) {
-          ak.a(-101, -57, 63, (byte) -67);
+          ScaledLine.createSolidNineSlice(-101, -57, 63, (byte) -67);
           field_h = null;
           return;
         }

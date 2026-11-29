@@ -126,7 +126,7 @@ final class vd {
         int[] var16 = null;
         var8 = Torquing.field_u;
         try {
-          var12 = kj.field_d;
+          var12 = ScaledVectorShape.field_d;
           if (param0 != 27912) {
             field_b = (String) null;
           }

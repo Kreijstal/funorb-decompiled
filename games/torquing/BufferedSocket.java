@@ -230,7 +230,7 @@ final class BufferedSocket implements Runnable {
         if (param0 > -68) {
           return;
         }
-        ll.field_g = 63664;
+        ScaledRectangle.field_g = 63664;
         je.field_a = ResourceArchive.field_j.field_s / 2 + ResourceArchive.field_j.field_v;
         Sprite var2 = ResourceArchive.field_j;
         ResourceArchive.field_j.field_r = 0;
@@ -246,7 +246,7 @@ final class BufferedSocket implements Runnable {
           int var2_int = 0;
           Throwable decompiledCaughtException = null;
           IOException var2 = null;
-          if (param0 <= kj.field_d.position) {
+          if (param0 <= ScaledVectorShape.field_d.position) {
             return true;
           }
           if (vk.field_E == null) {
@@ -258,16 +258,16 @@ final class BufferedSocket implements Runnable {
             }
             var2_int = vk.field_E.availableBytes(-85);
             if (var2_int > 0) {
-              if (var2_int > param0 - kj.field_d.position) {
-                var2_int = param0 - kj.field_d.position;
+              if (var2_int > param0 - ScaledVectorShape.field_d.position) {
+                var2_int = param0 - ScaledVectorShape.field_d.position;
               }
-              vk.field_E.readFully(var2_int, kj.field_d.position, kj.field_d.payload, (byte) -74);
+              vk.field_E.readFully(var2_int, ScaledVectorShape.field_d.position, ScaledVectorShape.field_d.payload, (byte) -74);
               RichTextWidget.field_C = km.correctedCurrentTimeMillis(~param1);
-              kj.field_d.position = kj.field_d.position + var2_int;
-              if (param0 > kj.field_d.position) {
+              ScaledVectorShape.field_d.position = ScaledVectorShape.field_d.position + var2_int;
+              if (param0 > ScaledVectorShape.field_d.position) {
                 return false;
               }
-              kj.field_d.position = 0;
+              ScaledVectorShape.field_d.position = 0;
               return true;
             }
             if (var2_int < 0) {

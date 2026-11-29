@@ -70,7 +70,7 @@ final class NodeHashTableIterator implements Iterator {
               }
             }
             FrameTimer.field_a = nd.field_a;
-            ll.field_i = ConfirmedEmailAvailabilityValidator.field_n;
+            ScaledRectangle.field_i = ConfirmedEmailAvailabilityValidator.field_n;
             if (param0 == null) {
               if (var2_int != 0) {
                 DropTargetWidgetContainer.field_E = true;
@@ -83,7 +83,7 @@ final class NodeHashTableIterator implements Iterator {
           if (!DropTargetWidgetContainer.field_E &&
             MatchingFieldValidator.field_l > lp.field_b &&
             LoginMethod.field_a) {
-            ll.field_i = ConfirmedEmailAvailabilityValidator.field_n;
+            ScaledRectangle.field_i = ConfirmedEmailAvailabilityValidator.field_n;
             lp.field_b = 0;
             FrameTimer.field_a = nd.field_a;
           }

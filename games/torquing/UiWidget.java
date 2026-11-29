@@ -187,7 +187,7 @@ class UiWidget extends IntrusiveNode {
           param8[11] = param4[1] / var12_double;
           param8[12] = param4[2] / var12_double;
           ee.assembleContactConstraintMatrices(param0, param1, param7, param3, param5, 93);
-          var14 = ll.solveLinearComplementarity(jl.field_O, go.field_w, (byte) 119);
+          var14 = ScaledRectangle.solveLinearComplementarity(jl.field_O, go.field_w, (byte) 119);
           if (var14 != null) {
             var15 = 0;
             while (!(var15 >= FramedPanelLayer.field_i)) {
@@ -217,7 +217,7 @@ class UiWidget extends IntrusiveNode {
               var16[4] = 0.0;
               var15_ref_double__[3] = 0.0;
               ee.assembleContactConstraintMatrices(param0, param1, param7, param3, param5, 74);
-              var14 = ll.solveLinearComplementarity(jl.field_O, go.field_w, (byte) 121);
+              var14 = ScaledRectangle.solveLinearComplementarity(jl.field_O, go.field_w, (byte) 121);
               if (var14 != null) {
                 var17_int = 0;
                 while (!(FramedPanelLayer.field_i <= var17_int)) {
@@ -334,7 +334,7 @@ class UiWidget extends IntrusiveNode {
         try {
           FrameTimer.field_a = -1;
           int var1_int = -127 % ((param0 - 73) / 47);
-          ll.field_i = -1;
+          ScaledRectangle.field_i = -1;
           lp.field_b = 0;
           wb.field_t = null;
           DropTargetWidgetContainer.field_E = false;
@@ -659,7 +659,7 @@ class UiWidget extends IntrusiveNode {
           }
           var5 = ShadowMaskContribution.getHoveredControlTooltip(0);
           if (null != var5) {
-            ah.field_c.a(FrameTimer.field_a, var5, ll.field_i, 105);
+            ah.field_c.a(FrameTimer.field_a, var5, ScaledRectangle.field_i, 105);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

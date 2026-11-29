@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class kj {
+abstract class ScaledVectorShape {
     int field_c;
     int field_a;
     int field_e;
@@ -9,7 +9,7 @@ abstract class kj {
     static Sprite field_b;
     static String field_f;
 
-    final static void a(int param0) {
+    final static void queueReflectionCheckReplies(int param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         IsaacPacketBuffer var1 = null;
@@ -38,7 +38,7 @@ abstract class kj {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
+    final static void drawHalfAlphaShadedTriangle(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -238,7 +238,7 @@ abstract class kj {
                     if (var38 == 0) {
                       if (var37 >= 0 &&
                         TriangleRasterizer.field_p > var37) {
-                        SocketJs5Transport.a(-1709787119, var21, var38, var29, var25, 0, 0, var37 + var36Lifetime2, 0, param5);
+                        SocketJs5Transport.blendHalfAlphaRgbSpan(-1709787119, var21, var38, var29, var25, 0, 0, var37 + var36Lifetime2, 0, param5);
                       }
                     } else {
                       var39 = (-var21 + var22) / var38;
@@ -248,9 +248,9 @@ abstract class kj {
                         var38 = TriangleRasterizer.field_p - var37 - 1;
                       }
                       if (var37 < 0) {
-                        SocketJs5Transport.a(-1709787119, var21 - var39 * var37, var37 + var38, -(var41 * var37) + var29, var25 - var37 * var40, var40, var41, var36Lifetime2, var39, param5);
+                        SocketJs5Transport.blendHalfAlphaRgbSpan(-1709787119, var21 - var39 * var37, var37 + var38, -(var41 * var37) + var29, var25 - var37 * var40, var40, var41, var36Lifetime2, var39, param5);
                       } else {
-                        SocketJs5Transport.a(-1709787119, var21, var38, var29, var25, var40, var41, var36Lifetime2 + var37, var39, param5);
+                        SocketJs5Transport.blendHalfAlphaRgbSpan(-1709787119, var21, var38, var29, var25, var40, var41, var36Lifetime2 + var37, var39, param5);
                       }
                     }
                   }
@@ -325,7 +325,7 @@ abstract class kj {
                 if (0 == var37Lifetime1) {
                   if (var36Lifetime1 >= 0 &&
                     TriangleRasterizer.field_p > var36Lifetime1) {
-                    SocketJs5Transport.a(param7 - 2098657503, var21, var37Lifetime1, var29, var25, 0, 0, var36Lifetime1 + var35Lifetime1, 0, param5);
+                    SocketJs5Transport.blendHalfAlphaRgbSpan(param7 - 2098657503, var21, var37Lifetime1, var29, var25, 0, 0, var36Lifetime1 + var35Lifetime1, 0, param5);
                   }
                 } else {
                   var38Lifetime1 = (-var21 + var22) / var37Lifetime1;
@@ -335,9 +335,9 @@ abstract class kj {
                     var37Lifetime1 = TriangleRasterizer.field_p - var36Lifetime1 - 1;
                   }
                   if (var36Lifetime1 < 0) {
-                    SocketJs5Transport.a(-1709787119, -(var36Lifetime1 * var38Lifetime1) + var21, var37Lifetime1 + var36Lifetime1, -(var36Lifetime1 * var40Lifetime1) + var29, -(var39Lifetime1 * var36Lifetime1) + var25, var39Lifetime1, var40Lifetime1, var35Lifetime1, var38Lifetime1, param5);
+                    SocketJs5Transport.blendHalfAlphaRgbSpan(-1709787119, -(var36Lifetime1 * var38Lifetime1) + var21, var37Lifetime1 + var36Lifetime1, -(var36Lifetime1 * var40Lifetime1) + var29, -(var39Lifetime1 * var36Lifetime1) + var25, var39Lifetime1, var40Lifetime1, var35Lifetime1, var38Lifetime1, param5);
                   } else {
-                    SocketJs5Transport.a(-1709787119, var21, var37Lifetime1, var29, var25, var39Lifetime1, var40Lifetime1, var36Lifetime1 + var35Lifetime1, var38Lifetime1, param5);
+                    SocketJs5Transport.blendHalfAlphaRgbSpan(-1709787119, var21, var37Lifetime1, var29, var25, var39Lifetime1, var40Lifetime1, var36Lifetime1 + var35Lifetime1, var38Lifetime1, param5);
                   }
                 }
               }
@@ -372,7 +372,7 @@ abstract class kj {
         }
     }
 
-    abstract void a(byte param0, int param1, int param2);
+    abstract void drawFill(byte param0, int param1, int param2);
 
     public static void clearStaticReferences(byte param0) {
         field_b = null;
@@ -381,11 +381,11 @@ abstract class kj {
         field_f = null;
     }
 
-    abstract void a(int param0, int param1, byte param2);
+    abstract void drawOutline(int param0, int param1, byte param2);
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void drawFillAndOutline(int param0, int param1, int param2);
 
-    kj(int param0, int param1, int param2) {
+    ScaledVectorShape(int param0, int param1, int param2) {
         this.field_c = param1;
         this.field_a = param0;
         this.field_e = param2;

@@ -37,9 +37,9 @@ final class MeshSlotEffect {
               var4_ref_ai.field_n < var2_long) {
               var4_ref_ai.unlink(0);
               oo.field_a = var4_ref_ai.field_k.length;
-              kj.field_d.position = 0;
+              ScaledVectorShape.field_d.position = 0;
               for (var5_int = 0; var5_int < oo.field_a; var5_int++) {
-                kj.field_d.payload[var5_int] = var4_ref_ai.field_k[var5_int];
+                ScaledVectorShape.field_d.payload[var5_int] = var4_ref_ai.field_k[var5_int];
               }
               UrlRequest.field_d = IntrusiveNodeHashTable.field_f;
               IntrusiveNodeHashTable.field_f = wk.field_h;
@@ -64,12 +64,12 @@ final class MeshSlotEffect {
         try {
           while (true) {
             if (stackIn_20_0 < 0) {
-              kj.field_d.position = 0;
+              ScaledVectorShape.field_d.position = 0;
               if (!BufferedSocket.a(1, param1 - 21)) {
                 return false;
               }
-              ResizableModalDialog.field_E = kj.field_d.a(true);
-              kj.field_d.position = 0;
+              ResizableModalDialog.field_E = ScaledVectorShape.field_d.a(true);
+              ScaledVectorShape.field_d.position = 0;
               oo.field_a = param0[ResizableModalDialog.field_E];
             }
             if (!ah.a(param1 ^ 23)) {
@@ -92,7 +92,7 @@ final class MeshSlotEffect {
             }
             var5 = new ai((long)var4 + var2_long, ResizableModalDialog.field_E, new byte[oo.field_a]);
             for (var6 = 0; oo.field_a > var6; var6++) {
-              var5.field_k[var6] = kj.field_d.payload[var6];
+              var5.field_k[var6] = ScaledVectorShape.field_d.payload[var6];
             }
             qe.field_c.addFirst((byte) 54, var5);
             ResizableModalDialog.field_E = -1;

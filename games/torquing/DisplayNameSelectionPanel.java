@@ -115,22 +115,22 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         var17 = Torquing.field_u;
         if (param7 >= param13) {
           if (param15 > param7) {
-            kj.a(param3, param2, param11, param9, param0, SoftwareRasterizer.field_e, param1, param10 + 388870409, param5, param14, param6, param7, param4, param12, param8, param13, param15);
+            ScaledVectorShape.drawHalfAlphaShadedTriangle(param3, param2, param11, param9, param0, SoftwareRasterizer.field_e, param1, param10 + 388870409, param5, param14, param6, param7, param4, param12, param8, param13, param15);
           } else {
             if (param15 > param13) {
-              kj.a(param6, param2, param11, param12, param14, SoftwareRasterizer.field_e, param5, 388870384, param1, param0, param3, param15, param4, param9, param8, param13, param7);
+              ScaledVectorShape.drawHalfAlphaShadedTriangle(param6, param2, param11, param12, param14, SoftwareRasterizer.field_e, param5, 388870384, param1, param0, param3, param15, param4, param9, param8, param13, param7);
             } else {
-              kj.a(param8, param12, param14, param2, param11, SoftwareRasterizer.field_e, param5, 388870384, param4, param0, param3, param13, param1, param9, param6, param15, param7);
+              ScaledVectorShape.drawHalfAlphaShadedTriangle(param8, param12, param14, param2, param11, SoftwareRasterizer.field_e, param5, 388870384, param4, param0, param3, param13, param1, param9, param6, param15, param7);
             }
           }
         } else {
           if (param13 < param15) {
-            kj.a(param8, param9, param0, param2, param11, SoftwareRasterizer.field_e, param1, 388870384, param4, param14, param6, param13, param5, param12, param3, param7, param15);
+            ScaledVectorShape.drawHalfAlphaShadedTriangle(param8, param9, param0, param2, param11, SoftwareRasterizer.field_e, param1, 388870384, param4, param14, param6, param13, param5, param12, param3, param7, param15);
           } else {
             if (param15 <= param7) {
-              kj.a(param3, param12, param14, param9, param0, SoftwareRasterizer.field_e, param4, param10 ^ -388870377, param5, param11, param8, param7, param1, param2, param6, param15, param13);
+              ScaledVectorShape.drawHalfAlphaShadedTriangle(param3, param12, param14, param9, param0, SoftwareRasterizer.field_e, param4, param10 ^ -388870377, param5, param11, param8, param7, param1, param2, param6, param15, param13);
             } else {
-              kj.a(param6, param9, param0, param12, param14, SoftwareRasterizer.field_e, param4, param10 ^ -388870377, param1, param11, param8, param15, param5, param2, param3, param7, param13);
+              ScaledVectorShape.drawHalfAlphaShadedTriangle(param6, param9, param0, param12, param14, SoftwareRasterizer.field_e, param4, param10 ^ -388870377, param1, param11, param8, param15, param5, param2, param3, param7, param13);
             }
           }
         }

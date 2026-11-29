@@ -140,7 +140,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_B.field_n = qg.field_v;
           } else {
             if (this.field_F) {
-              this.field_B.field_n = ll.field_m;
+              this.field_B.field_n = ScaledRectangle.field_m;
               this.field_B.renderer = (WidgetRenderer) ((Object) new je());
             } else {
               this.field_B.renderer = (WidgetRenderer) ((Object) new je());

@@ -155,7 +155,7 @@ final class wd extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int param7) {
+    final static void drawFilledEllipseWithBorder(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int param7) {
         if (!param4) {
           wd.clearStaticReferences(23);
         }

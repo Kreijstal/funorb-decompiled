@@ -198,7 +198,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         this.field_C.listener = (WidgetEventListener) (this);
         this.field_B.listener = (WidgetEventListener) (this);
         this.field_C.field_n = MatchingFieldValidator.field_q;
-        this.field_B.field_n = ll.field_m;
+        this.field_B.field_n = ScaledRectangle.field_m;
         this.addChild(this.field_D, -6938);
         this.addChild(this.field_C, -6938);
         this.addChild(this.field_B, -6938);

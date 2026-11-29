@@ -478,7 +478,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           if (jl.field_W != null) {
             try {
               jl.field_W.seek(false, 0L);
-              jl.field_W.write(-1, 24, kj.field_d.position, kj.field_d.payload);
+              jl.field_W.write(-1, 24, ScaledVectorShape.field_d.position, ScaledVectorShape.field_d.payload);
               decompiledRegionSelector0 = 0;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -486,14 +486,14 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               decompiledRegionSelector0 = 1;
             }
             if (decompiledRegionSelector0 == 0) {
-              kj.field_d.position = kj.field_d.position + 24;
+              ScaledVectorShape.field_d.position = ScaledVectorShape.field_d.position + 24;
               if (param0) {
                 field_n = (String) null;
               }
               return;
             }
           }
-          kj.field_d.position = kj.field_d.position + 24;
+          ScaledVectorShape.field_d.position = ScaledVectorShape.field_d.position + 24;
           if (!param0) {
             return;
           }

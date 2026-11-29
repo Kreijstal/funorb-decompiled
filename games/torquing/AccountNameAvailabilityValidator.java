@@ -188,7 +188,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (param0 != -30593) {
             field_l = -4;
           }
-          var27 = kj.field_d;
+          var27 = ScaledVectorShape.field_d;
           var2 = var27.readUnsignedByte((byte) -101);
           if (0 == var2) {
             var3 = var27.readUnsignedShort(7088);

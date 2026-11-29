@@ -25,7 +25,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             ConfirmedEmailAvailabilityValidator.clearStaticReferences((byte) 37);
           }
           if (this.getValidationStatus(114, param1) != so.field_u) {
-            return cp.field_h;
+            return ScaledCubicCurve.field_h;
           }
           stackIn_8_0 = MouseInputHandler.field_c;
           return stackIn_8_0;

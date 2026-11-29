@@ -101,9 +101,9 @@ final class dq {
           this.field_p = 3;
           this.field_e = 15658734;
           this.field_c = 5592405;
-          var4.a(0, 4).a((byte) 101, 15658734).a(-2, ak.a(10066329, 7829367, 8947848, (byte) -124));
-          var4.a(1, 4).a(-2, ak.a(10066329, 13421772, 11184810, (byte) -124));
-          var4.a(3, 4).a(-2, ak.a(7829367, 10066329, 8947848, (byte) -124)).a(1, (byte) -113).b((byte) 123, 1);
+          var4.a(0, 4).a((byte) 101, 15658734).a(-2, ScaledLine.createSolidNineSlice(10066329, 7829367, 8947848, (byte) -124));
+          var4.a(1, 4).a(-2, ScaledLine.createSolidNineSlice(10066329, 13421772, 11184810, (byte) -124));
+          var4.a(3, 4).a(-2, ScaledLine.createSolidNineSlice(7829367, 10066329, 8947848, (byte) -124)).a(1, (byte) -113).b((byte) 123, 1);
           var5 = new Sprite[9];
           var17 = new ArgbSprite(32, 32);
           var19 = var17;
@@ -125,7 +125,7 @@ final class dq {
           discarded$1 = new rn(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new se();
           var18.copyStyleTo(109, var8);
-          var8.a(0, 4).a(-2, ak.a(7829367, 10066329, 15658734, (byte) -124)).a((byte) 126, 1118481).a(-1, -26249);
+          var8.a(0, 4).a(-2, ScaledLine.createSolidNineSlice(7829367, 10066329, 15658734, (byte) -124)).a((byte) 126, 1118481).a(-1, -26249);
           var8.a(4, 4).a(-97, true).a(-2, var5);
           this.field_g = (WidgetRenderer) ((Object) var8);
           if (param1 > -115) {

@@ -34,8 +34,8 @@ final class n extends DualLinkNode {
         }
         if (param0 >= LabeledWidgetContainer.field_E &&
           param0 < LabeledWidgetContainer.field_E + jg.field_t.field_s &&
-          we.field_h <= param2 &&
-          jg.field_t.field_t + we.field_h > param2) {
+          ScaledEllipse.field_h <= param2 &&
+          jg.field_t.field_t + ScaledEllipse.field_h > param2) {
           return 0;
         }
         if (param0 >= MenuSelectionInput.field_j &&

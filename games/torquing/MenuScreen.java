@@ -807,7 +807,7 @@ final class MenuScreen {
         ne.field_a[10] = ne.field_a[10] << 2;
         ne.field_a[11] = ne.field_a[11] << 2;
         ne.field_a[9] = ne.field_a[9] << 2;
-        ResizableModalDialog.field_L.refreshCollisionShape(1);
+        ResizableModalDialog.field_L.refreshShadowCasterShape(1);
         SoftwareRasterizer.setClip(0, 0, 160, 120);
         var12 = wi.field_a[param1];
         if (var7.getViewPresetIndex(false) != 1 ||

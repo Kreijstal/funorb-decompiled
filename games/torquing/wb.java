@@ -202,7 +202,7 @@ final class wb extends am {
             qm.field_a = null;
             LabeledWidgetContainer.field_E = 231 + (vk.field_s.field_s - jg.field_t.field_s) / 2;
             MenuSelectionInput.field_j = (-jg.field_t.field_s + vk.field_s.field_s) / 2 + 434;
-            we.field_h = 390 + (-jg.field_t.field_t + vk.field_s.field_t) / 2;
+            ScaledEllipse.field_h = 390 + (-jg.field_t.field_t + vk.field_s.field_t) / 2;
             nc.field_a = 390 + (vk.field_s.field_t - jg.field_t.field_t) / 2;
           }
           if (param0 != -1) {
@@ -294,24 +294,24 @@ final class wb extends am {
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime2, var3Lifetime2);
             SoftwareRasterizer.restoreClip(mo.field_w);
           }
-          if (kj.field_b != null &&
+          if (ScaledVectorShape.field_b != null &&
             DelayedPcmStream.field_o != null) {
             var30 = SoftwareRasterizer.field_e;
             var2Lifetime3 = SoftwareRasterizer.field_j;
             var3Lifetime3 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(mo.field_w);
             var4 = 6 + DelayedPcmStream.field_o.maxLineWidth(LevelEntity.field_e, 640);
-            var5Lifetime1 = var4 - (-kj.field_b.field_w - 20);
+            var5Lifetime1 = var4 - (-ScaledVectorShape.field_b.field_w - 20);
             var6Lifetime2 = -(var5Lifetime1 / 2) + 427;
-            var7Lifetime2 = 20 + var6Lifetime2 + kj.field_b.field_w;
+            var7Lifetime2 = 20 + var6Lifetime2 + ScaledVectorShape.field_b.field_w;
             DropTargetWidgetContainer.field_D.bindAsRenderTarget();
             DelayedPcmStream.field_o.drawString(LevelEntity.field_e, -DropTargetWidgetContainer.field_D.field_v + var7Lifetime2, DelayedPcmStream.field_o.field_x + (155 - (DropTargetWidgetContainer.field_D.field_r - DelayedPcmStream.field_o.field_t)), 16777215, -1);
             hb.a(var7Lifetime2 + (-DropTargetWidgetContainer.field_D.field_v - 4), false, DropTargetWidgetContainer.field_D, 50, var4, 1, 155 - DropTargetWidgetContainer.field_D.field_r, 3);
-            var8Lifetime1 = -((-DelayedPcmStream.field_o.field_t + (-DelayedPcmStream.field_o.field_x + kj.field_b.field_u) - 3) / 2) + (-DropTargetWidgetContainer.field_D.field_r + 155);
-            kj.field_b.draw(var6Lifetime2 - DropTargetWidgetContainer.field_D.field_v, var8Lifetime1);
+            var8Lifetime1 = -((-DelayedPcmStream.field_o.field_t + (-DelayedPcmStream.field_o.field_x + ScaledVectorShape.field_b.field_u) - 3) / 2) + (-DropTargetWidgetContainer.field_D.field_r + 155);
+            ScaledVectorShape.field_b.draw(var6Lifetime2 - DropTargetWidgetContainer.field_D.field_v, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime3, var3Lifetime3);
             SoftwareRasterizer.restoreClip(mo.field_w);
-            kj.field_b = null;
+            ScaledVectorShape.field_b = null;
           }
           SoftwareRasterizer.saveClip(mo.field_w);
           SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ModalDialogHost.field_G, VertexMesh.field_o);
@@ -352,7 +352,7 @@ final class wb extends am {
               var1.drawAdditive(1, -1, var2Lifetime4);
               var1.drawAdditive(-1, -1, var2Lifetime4);
             }
-            stackIn_58_0 = we.field_h;
+            stackIn_58_0 = ScaledEllipse.field_h;
             stackIn_58_1 = LabeledWidgetContainer.field_E;
             stackIn_58_2 = 0;
             stackIn_59_3 = (sd.field_s.field_g == 0);

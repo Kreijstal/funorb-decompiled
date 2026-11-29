@@ -403,10 +403,10 @@ public final class Torquing extends NetworkGameClient {
           ka.clearStaticReferences(101);
           ui.a(-22677);
           n.clearStaticReferences(0);
-          kj.clearStaticReferences((byte) -22);
-          ak.b(-1507);
-          cp.b(param0 + 2092666600);
-          ll.resetStaticState((byte) 81);
+          ScaledVectorShape.clearStaticReferences((byte) -22);
+          ScaledLine.clearStaticReferences(-1507);
+          ScaledCubicCurve.clearStaticReferences(param0 + 2092666600);
+          ScaledRectangle.resetStaticState((byte) 81);
           EmailValidationError.clearStaticReferences(false);
           this.field_i = null;
           this.field_t = null;
@@ -831,7 +831,7 @@ public final class Torquing extends NetworkGameClient {
             if (0 >= wp.field_w) {
               ViewportSizingController.initializeMembershipOffer(16750848, (java.applet.Applet) (this), 0, NodeHashTableIterator.field_a, 0, 16777215);
               var33 = new Sprite(640, 480);
-              rj.a(-65, cp.field_i, var33);
+              rj.a(-65, ScaledCubicCurve.field_i, var33);
               MouseWheelInput.a(ProgressMessageDialog.a(rg.field_v, "", "mb_logo", 96), false);
               var34 = ProgressMessageDialog.a(rg.field_v, "", "mb_price_bg", 97);
               TextLineMetrics.a(var34, 10, 24, 96, 118, 37, 6, false, -2000);

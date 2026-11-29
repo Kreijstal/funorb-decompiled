@@ -185,8 +185,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           }
           if (IntrusiveNode.field_c == ef.field_a &&
             BufferedSocket.a(1, param2 + 25978)) {
-            var9Lifetime1 = kj.field_d.readUnsignedByte((byte) -101);
-            kj.field_d.position = 0;
+            var9Lifetime1 = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
+            ScaledVectorShape.field_d.position = 0;
             if (100 <= var9Lifetime1 &&
               var9Lifetime1 <= 105) {
               Model.field_n = new String[var9Lifetime1 - 100];
@@ -202,8 +202,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               }
               if (var9Lifetime1 == 99) {
                 BufferedSocket.a(ol.b(-92), param2 ^ -25978);
-                jl.field_T = new Boolean(NetworkArchiveRequest.a(kj.field_d, 28066));
-                kj.field_d.position = 0;
+                jl.field_T = new Boolean(NetworkArchiveRequest.a(ScaledVectorShape.field_d, 28066));
+                ScaledVectorShape.field_d.position = 0;
               } else {
                 fa.field_e = var9Lifetime1;
                 ef.field_a = ah.field_b;
@@ -214,12 +214,12 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           if (pl.field_s == ef.field_a) {
             var9Lifetime2 = 2;
             if (BufferedSocket.a(var9Lifetime2, 0)) {
-              var10Lifetime1 = kj.field_d.readUnsignedShort(7088);
-              kj.field_d.position = 0;
+              var10Lifetime1 = ScaledVectorShape.field_d.readUnsignedShort(7088);
+              ScaledVectorShape.field_d.position = 0;
               if (BufferedSocket.a(var10Lifetime1, 0)) {
                 var11 = Model.field_n.length;
                 for (var12 = 0; var12 < var11; var12++) {
-                  Model.field_n[var12] = kj.field_d.readPrefixedString(-7519);
+                  Model.field_n[var12] = ScaledVectorShape.field_d.readPrefixedString(-7519);
                 }
                 ih.b(true);
                 lh.field_J = false;
@@ -231,9 +231,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           if (ef.field_a == ah.field_b &&
             ah.a(param2 + 25980)) {
             if (fa.field_e != 255) {
-              pl.field_u = kj.field_d.readString((byte) 124);
+              pl.field_u = ScaledVectorShape.field_d.readString((byte) 124);
             } else {
-              var9_ref_String = kj.field_d.readNullableString(19);
+              var9_ref_String = ScaledVectorShape.field_d.readNullableString(19);
               if (var9_ref_String != null) {
                 om.writeAppletSettingsCookie((byte) 73, var9_ref_String, ip.a(9));
               }

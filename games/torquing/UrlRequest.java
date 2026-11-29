@@ -74,7 +74,7 @@ final class UrlRequest implements Runnable {
           return;
         }
         qi.field_c = false;
-        kj.field_d.readUnsignedByte((byte) -101);
+        ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
     }
 
     final synchronized boolean pollDownloadCompletion(int param0) {

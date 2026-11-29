@@ -10,7 +10,7 @@ final class SocketJs5Transport extends Js5Transport {
     private BufferedSocket field_q;
     static int field_r;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int[] param9) {
+    final static void blendHalfAlphaRgbSpan(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int[] param9) {
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -2002,7 +2002,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "login_justplay_tooltip");
                 if (null != var2) {
-                  ll.field_m = SecondaryNodeDeque.a(var2, false);
+                  ScaledRectangle.field_m = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "login_back_tooltip");
                 if (var2 != null) {
@@ -2162,7 +2162,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "create_emailvalid");
                 if (null != var2) {
-                  cp.field_h = SecondaryNodeDeque.a(var2, false);
+                  ScaledCubicCurve.field_h = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "create_account_success");
                 if (null != var2) {
@@ -3136,7 +3136,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "reconnect_quit");
                 if (var2 != null) {
-                  kj.field_f = SecondaryNodeDeque.a(var2, false);
+                  ScaledVectorShape.field_f = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "reconnect_check_fs");
                 if (var2 != null) {
@@ -3192,7 +3192,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "fs_unavailable_try_signed_applet");
                 if (var2 != null) {
-                  ak.field_h = SecondaryNodeDeque.a(var2, false);
+                  ScaledLine.field_h = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "fs_focus");
                 if (null != var2) {

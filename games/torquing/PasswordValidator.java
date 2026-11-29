@@ -203,7 +203,7 @@ final class PasswordValidator extends TextFieldValidator {
         byte[] var14 = null;
         var6 = Torquing.field_u;
         try {
-          var10 = kj.field_d;
+          var10 = ScaledVectorShape.field_d;
           var2 = var10.readUnsignedByte((byte) -101);
           if (var2 == 0) {
             var9 = (TriangleContactSupport) (qf.field_a.beginBackward(0));

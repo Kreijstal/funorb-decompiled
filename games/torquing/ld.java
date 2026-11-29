@@ -101,7 +101,7 @@ final class ld implements WidgetRenderer {
         String var4_ref_StringLifetime1;
         var8 = Torquing.field_u;
         try {
-          var1 = kj.field_d;
+          var1 = ScaledVectorShape.field_d;
           if (param0 != 123) {
             field_b = (String) null;
           }

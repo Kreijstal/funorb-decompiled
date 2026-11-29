@@ -4,7 +4,7 @@
 final class s extends am {
     static Sprite[] field_t;
     static IndexedSprite[] field_s;
-    private kj[] field_v;
+    private ScaledVectorShape[] field_v;
     static String field_u;
 
     final static void b(int param0) {
@@ -53,7 +53,7 @@ final class s extends am {
         int var5 = 0;
         int var3_int = 0;
         int var4 = 0;
-        kj var6 = null;
+        ScaledVectorShape var6 = null;
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
@@ -78,13 +78,13 @@ final class s extends am {
               var8 = var6.field_c;
               if (var7 < 0) {
                 if (var8 >= 0) {
-                  var6.a(var4, var3_int, (byte) 106);
+                  var6.drawOutline(var4, var3_int, (byte) 106);
                 }
               } else {
                 if (var8 >= 0) {
-                  var6.a(var3_int, var4, -105);
+                  var6.drawFillAndOutline(var3_int, var4, -105);
                 } else {
-                  var6.a((byte) 60, var4, var3_int);
+                  var6.drawFill((byte) 60, var4, var3_int);
                 }
               }
             }
@@ -122,23 +122,23 @@ final class s extends am {
             s.clearDeclaredStaticReferences((byte) -103);
           }
           if (param2 == 0) {
-            this.field_v = new kj[param0.readUnsignedByte((byte) -101)];
+            this.field_v = new ScaledVectorShape[param0.readUnsignedByte((byte) -101)];
             for (var4_int = 0; var4_int < this.field_v.length; var4_int++) {
               var5 = param0.readUnsignedByte((byte) -101);
               var6 = var5;
               if (0 == var6) {
-                this.field_v[var4_int] = (kj) ((Object) LevelObject.readScaledLineShape(param0, (byte) -51));
+                this.field_v[var4_int] = (ScaledVectorShape) ((Object) LevelObject.readScaledLineShape(param0, (byte) -51));
               } else {
                 if (var6 != 1) {
                   if (var6 == 2) {
-                    this.field_v[var4_int] = (kj) ((Object) c.a(FullscreenStatusDialog.bitwiseXor(param1, 40), param0));
+                    this.field_v[var4_int] = (ScaledVectorShape) ((Object) c.a(FullscreenStatusDialog.bitwiseXor(param1, 40), param0));
                   } else {
                     if (var6 == 3) {
-                      this.field_v[var4_int] = (kj) ((Object) LevelRun.readScaledShape(param0, (byte) 13));
+                      this.field_v[var4_int] = (ScaledVectorShape) ((Object) LevelRun.readScaledEllipse(param0, (byte) 13));
                     }
                   }
                 } else {
-                  this.field_v[var4_int] = (kj) ((Object) wa.a(false, param0));
+                  this.field_v[var4_int] = (ScaledVectorShape) ((Object) wa.a(false, param0));
                 }
               }
             }

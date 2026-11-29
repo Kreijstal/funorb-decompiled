@@ -598,10 +598,10 @@ final class LevelRun {
         }
     }
 
-    final static we readScaledShape(PacketBuffer param0, byte param1) {
+    final static ScaledEllipse readScaledEllipse(PacketBuffer param0, byte param1) {
         RuntimeException var2 = null;
         java.applet.Applet var3 = null;
-        we stackIn_3_0 = null;
+        ScaledEllipse stackIn_3_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -611,7 +611,7 @@ final class LevelRun {
             var3 = (java.applet.Applet) null;
             LevelRun.openSupportPage((java.applet.Applet) null, (byte) 44);
           }
-          stackIn_3_0 = new we(param0.readShort(65536), param0.readShort(65536), param0.readShort(65536), param0.readShort(65536), param0.readUnsignedMedium((byte) 62), param0.readUnsignedMedium((byte) 62), param0.readUnsignedByte((byte) -101));
+          stackIn_3_0 = new ScaledEllipse(param0.readShort(65536), param0.readShort(65536), param0.readShort(65536), param0.readShort(65536), param0.readUnsignedMedium((byte) 62), param0.readUnsignedMedium((byte) 62), param0.readUnsignedByte((byte) -101));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -959,7 +959,7 @@ final class LevelRun {
           this.field_C.lightMeshSlotIfNeeded(this.field_P.field_c, this.field_H, this.field_E, -1, -12, 12);
           if (!this.field_J &&
             this.field_c >= 0) {
-            this.field_P.refreshCollisionShape(1);
+            this.field_P.refreshShadowCasterShape(1);
           }
           var13 = this.field_m;
           var12 = var13;
@@ -968,7 +968,7 @@ final class LevelRun {
           for (var4Lifetime1 = 0; var13.length > var4Lifetime1; var4Lifetime1++) {
             var5_intLifetime1 = var13[var4Lifetime1];
             if (null != this.field_D[var5_intLifetime1]) {
-              this.field_D[var5_intLifetime1].refreshCollisionShape(1);
+              this.field_D[var5_intLifetime1].refreshShadowCasterShape(1);
               this.field_C.lightMeshSlotIfNeeded(this.field_D[var5_intLifetime1].field_c, 80, 1365, -1, -12, 12);
             }
           }
@@ -1136,7 +1136,7 @@ final class LevelRun {
           var4 = 0;
           var5 = 0;
           var6 = 0;
-          while (ak.c(-85)) {
+          while (ScaledLine.advancePendingKeyCursor(-85)) {
             var7_int = po.field_z;
             switch (var7_int) {
               case 96:

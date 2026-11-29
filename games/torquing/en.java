@@ -39,7 +39,7 @@ final class en extends d {
         var3 = null;
         var12 = Torquing.field_u;
         try {
-          var14 = kj.field_d;
+          var14 = ScaledVectorShape.field_d;
           var2 = var14.readUnsignedByte((byte) -101);
           var3_ref = (og) (bh.field_c.beginBackward(0));
           while (var3_ref != null) {

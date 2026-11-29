@@ -50,7 +50,7 @@ final class nn {
           jn.field_b = jn.field_b.toUpperCase();
           ValidatedTextField.field_P = ValidatedTextField.field_P.toUpperCase();
           al.field_c = al.field_c.toUpperCase();
-          kj.field_f = kj.field_f.toUpperCase();
+          ScaledVectorShape.field_f = ScaledVectorShape.field_f.toUpperCase();
           EmailFormatValidator.field_m = EmailFormatValidator.field_m.toUpperCase();
           DialogMessagePane.field_E = DialogMessagePane.field_E.toUpperCase();
           qd.field_i = qd.field_i.toUpperCase();
@@ -92,7 +92,7 @@ final class nn {
         jn.field_b = jn.field_b.toUpperCase();
         ValidatedTextField.field_P = ValidatedTextField.field_P.toUpperCase();
         al.field_c = al.field_c.toUpperCase();
-        kj.field_f = kj.field_f.toUpperCase();
+        ScaledVectorShape.field_f = ScaledVectorShape.field_f.toUpperCase();
         EmailFormatValidator.field_m = EmailFormatValidator.field_m.toUpperCase();
         DialogMessagePane.field_E = DialogMessagePane.field_E.toUpperCase();
         qd.field_i = qd.field_i.toUpperCase();

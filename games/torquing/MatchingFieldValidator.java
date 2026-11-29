@@ -148,7 +148,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         var7 = param4 - param2;
         if (var6 == 0) {
           if (0 != var7) {
-            we.a(param0, param4, param1, -2686, param2);
+            ScaledEllipse.drawClippedVerticalLine(param0, param4, param1, -2686, param2);
           }
           return;
         }

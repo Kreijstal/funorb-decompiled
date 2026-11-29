@@ -94,10 +94,10 @@ final class c {
         return pa.field_b;
     }
 
-    final static ll a(int param0, PacketBuffer param1) {
+    final static ScaledRectangle a(int param0, PacketBuffer param1) {
         RuntimeException var2 = null;
         ResourceArchive var3 = null;
-        ll stackIn_3_0 = null;
+        ScaledRectangle stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -107,7 +107,7 @@ final class c {
             var3 = (ResourceArchive) null;
             c.a(18, (String) null, (String) null, (String) null, (ResourceArchive) null);
           }
-          stackIn_3_0 = new ll(param1.readShort(65536), param1.readShort(65536), param1.readShort(param0 ^ 65547), param1.readShort(65536), param1.readUnsignedMedium((byte) 62), param1.readUnsignedMedium((byte) 62), param1.readUnsignedByte((byte) -101));
+          stackIn_3_0 = new ScaledRectangle(param1.readShort(65536), param1.readShort(65536), param1.readShort(param0 ^ 65547), param1.readShort(65536), param1.readUnsignedMedium((byte) 62), param1.readUnsignedMedium((byte) 62), param1.readUnsignedByte((byte) -101));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
