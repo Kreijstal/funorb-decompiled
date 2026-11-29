@@ -120,13 +120,13 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           var15 = param3.getIdentifierText((byte) -38);
           var8 = param0.getIdentifierText((byte) -107);
           if (null == CrossedWaveMaskTextureOperation.field_E &&
-            !HslAdjustTextureOperation.a(269, false)) {
+            !HslAdjustTextureOperation.pollLobbySocketConnection(269, false)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;
           }
           if (ef.field_a == TextHotspotBounds.field_o) {
             jl.field_T = null;
-            wa.field_d.position = 0;
+            OutgoingPacketState.field_d.position = 0;
             if (param1 != null) {
               var9 = 0;
               jb.field_c.position = 0;
@@ -142,16 +142,16 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               jb.field_c.writeShort(param6, 109);
               jb.field_c.writeByte(90, param4);
               jb.field_c.writeByte(90, var9);
-              wa.field_d.writeByte(90, 18);
-              wa.field_d.position = wa.field_d.position + 2;
-              var10 = wa.field_d.position;
+              OutgoingPacketState.field_d.writeByte(90, 18);
+              OutgoingPacketState.field_d.position = OutgoingPacketState.field_d.position + 2;
+              var10 = OutgoingPacketState.field_d.position;
               var11_ref_String = RichTextWidget.readSavedAppletSettings(-108, ip.getCurrentApplet(9));
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
-              wa.field_d.writeString((byte) 4, var11_ref_String);
-              ok.a(jb.field_c, ua.field_a, wa.field_d, RgbSpriteFrameLoader.field_b, -4);
-              wa.field_d.backpatchShortLength(-var10 + wa.field_d.position, param2 + 400395746);
+              OutgoingPacketState.field_d.writeString((byte) 4, var11_ref_String);
+              ok.a(jb.field_c, ua.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
+              OutgoingPacketState.field_d.backpatchShortLength(-var10 + OutgoingPacketState.field_d.position, param2 + 400395746);
             } else {
               jb.field_c.position = 0;
               jb.field_c.writeInt((byte) 60, AudioService.field_d.nextInt());
@@ -170,13 +170,13 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 stackIn_15_1 = "";
               }
               ((PacketBuffer) (Object) stackIn_14_0).writePrefixedString(stackIn_15_1, (byte) -72);
-              wa.field_d.writeByte(90, 16);
-              wa.field_d.position = wa.field_d.position + 1;
-              var9 = wa.field_d.position;
-              ok.a(jb.field_c, ua.field_a, wa.field_d, RgbSpriteFrameLoader.field_b, -4);
-              wa.field_d.backpatchByteLength((byte) 48, -var9 + wa.field_d.position);
+              OutgoingPacketState.field_d.writeByte(90, 16);
+              OutgoingPacketState.field_d.position = OutgoingPacketState.field_d.position + 1;
+              var9 = OutgoingPacketState.field_d.position;
+              ok.a(jb.field_c, ua.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
+              OutgoingPacketState.field_d.backpatchByteLength((byte) 48, -var9 + OutgoingPacketState.field_d.position);
             }
-            DropTargetWidgetContainer.a((byte) -118, -1);
+            DropTargetWidgetContainer.flushOutgoingClientPackets((byte) -118, -1);
             ef.field_a = IntrusiveNode.field_c;
           }
           if (param2 != -25978) {

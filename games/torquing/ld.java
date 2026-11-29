@@ -154,7 +154,7 @@ final class ld implements WidgetRenderer {
               return;
             }
             if (var2 != 4) {
-              nn.a("F1: " + ArchiveSource.a(-1), (Throwable) null, param0 - 10081);
+              ArchiveClientState.reportClientError("F1: " + ArchiveSource.a(-1), (Throwable) null, param0 - 10081);
               TrackerModuleArchiveAccess.closeAccountSocket(true);
               return;
             }

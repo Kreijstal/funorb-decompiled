@@ -620,7 +620,7 @@ final class RandomBlockTextureOperation extends TextureOperation {
           var8 = var41;
           var65 = new int[param2.field_C];
           var63 = ViewportSizingController.field_c;
-          var62 = pm.field_s;
+          var62 = ReflectionCheckRequest.field_s;
           var64 = GzipDecompressor.field_e;
           for (var13 = 0; param2.field_C > var13; var13++) {
             var14 = var62[var13] * param7 + (var63[var13] * param0 + param3 * var64[var13]) >> 8;

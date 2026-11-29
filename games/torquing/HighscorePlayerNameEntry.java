@@ -18,34 +18,34 @@ final class HighscorePlayerNameEntry {
         var3 = Torquing.field_u;
         IntrusiveNode.field_d = IntrusiveNode.field_d + 1;
         if (param1 != AccountNameAvailabilityValidator.field_l) {
-          if (wa.field_f) {
+          if (OutgoingPacketState.field_f) {
             var2 = 0;
             if (param1 != -1) {
-              if (wa.field_f) {
+              if (OutgoingPacketState.field_f) {
                 IntrusiveNode.field_d = TranslucentSpriteLayer.field_h;
                 RandomAccessCacheFile.field_h = k.field_e;
                 SpriteSampleTextureOperation.field_w = n.field_t;
                 if (-1 == param1) {
                   if (var2 != 0) {
-                    wa.field_f = true;
+                    OutgoingPacketState.field_f = true;
                   }
                 } else {
-                  wa.field_f = false;
+                  OutgoingPacketState.field_f = false;
                 }
                 AccountNameAvailabilityValidator.field_l = param1;
                 if (param0 != -1) {
                   return;
                 }
-                if (!wa.field_f &&
+                if (!OutgoingPacketState.field_f &&
                   IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
                   LoginMethod.field_a) {
                   SpriteSampleTextureOperation.field_w = n.field_t;
                   RandomAccessCacheFile.field_h = k.field_e;
                   IntrusiveNode.field_d = 0;
                 }
-                if (wa.field_f &&
+                if (OutgoingPacketState.field_f &&
                   IntrusiveNode.field_d == QuickChatPhrase.field_u) {
-                  wa.field_f = false;
+                  OutgoingPacketState.field_f = false;
                   IntrusiveNode.field_d = 0;
                 }
                 return;
@@ -55,24 +55,24 @@ final class HighscorePlayerNameEntry {
                 RandomAccessCacheFile.field_h = k.field_e;
                 SpriteSampleTextureOperation.field_w = n.field_t;
                 if (-1 == param1) {
-                  wa.field_f = true;
+                  OutgoingPacketState.field_f = true;
                 } else {
-                  wa.field_f = false;
+                  OutgoingPacketState.field_f = false;
                 }
                 AccountNameAvailabilityValidator.field_l = param1;
                 if (param0 != -1) {
                   return;
                 }
-                if (!wa.field_f &&
+                if (!OutgoingPacketState.field_f &&
                   IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
                   LoginMethod.field_a) {
                   SpriteSampleTextureOperation.field_w = n.field_t;
                   RandomAccessCacheFile.field_h = k.field_e;
                   IntrusiveNode.field_d = 0;
                 }
-                if (wa.field_f &&
+                if (OutgoingPacketState.field_f &&
                   IntrusiveNode.field_d == QuickChatPhrase.field_u) {
-                  wa.field_f = false;
+                  OutgoingPacketState.field_f = false;
                   IntrusiveNode.field_d = 0;
                 }
                 return;
@@ -82,21 +82,21 @@ final class HighscorePlayerNameEntry {
             RandomAccessCacheFile.field_h = k.field_e;
             SpriteSampleTextureOperation.field_w = n.field_t;
             if (-1 != param1) {
-              wa.field_f = false;
+              OutgoingPacketState.field_f = false;
               AccountNameAvailabilityValidator.field_l = param1;
               if (param0 != -1) {
                 return;
               }
-              if (!wa.field_f &&
+              if (!OutgoingPacketState.field_f &&
                 IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
                 LoginMethod.field_a) {
                 SpriteSampleTextureOperation.field_w = n.field_t;
                 RandomAccessCacheFile.field_h = k.field_e;
                 IntrusiveNode.field_d = 0;
               }
-              if (wa.field_f &&
+              if (OutgoingPacketState.field_f &&
                 IntrusiveNode.field_d == QuickChatPhrase.field_u) {
-                wa.field_f = false;
+                OutgoingPacketState.field_f = false;
                 IntrusiveNode.field_d = 0;
               }
               return;
@@ -106,76 +106,76 @@ final class HighscorePlayerNameEntry {
               if (param0 != -1) {
                 return;
               }
-              if (!wa.field_f &&
+              if (!OutgoingPacketState.field_f &&
                 IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
                 LoginMethod.field_a) {
                 SpriteSampleTextureOperation.field_w = n.field_t;
                 RandomAccessCacheFile.field_h = k.field_e;
                 IntrusiveNode.field_d = 0;
               }
-              if (wa.field_f &&
+              if (OutgoingPacketState.field_f &&
                 IntrusiveNode.field_d == QuickChatPhrase.field_u) {
-                wa.field_f = false;
+                OutgoingPacketState.field_f = false;
                 IntrusiveNode.field_d = 0;
               }
               return;
             }
-            wa.field_f = true;
+            OutgoingPacketState.field_f = true;
             AccountNameAvailabilityValidator.field_l = param1;
             if (param0 != -1) {
               return;
             }
-            if (!wa.field_f &&
+            if (!OutgoingPacketState.field_f &&
               IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
               LoginMethod.field_a) {
               SpriteSampleTextureOperation.field_w = n.field_t;
               RandomAccessCacheFile.field_h = k.field_e;
               IntrusiveNode.field_d = 0;
-              if (wa.field_f &&
+              if (OutgoingPacketState.field_f &&
                 IntrusiveNode.field_d == QuickChatPhrase.field_u) {
-                wa.field_f = false;
+                OutgoingPacketState.field_f = false;
                 IntrusiveNode.field_d = 0;
               }
               return;
             }
-            if (!wa.field_f) {
+            if (!OutgoingPacketState.field_f) {
               return;
             }
             if (IntrusiveNode.field_d != QuickChatPhrase.field_u) {
               return;
             }
-            wa.field_f = false;
+            OutgoingPacketState.field_f = false;
             IntrusiveNode.field_d = 0;
             return;
           }
           if (IntrusiveNode.field_d < TranslucentSpriteLayer.field_h) {
             var2Lifetime1 = 0;
             if (param1 != -1) {
-              if (wa.field_f) {
+              if (OutgoingPacketState.field_f) {
                 IntrusiveNode.field_d = TranslucentSpriteLayer.field_h;
                 RandomAccessCacheFile.field_h = k.field_e;
                 SpriteSampleTextureOperation.field_w = n.field_t;
                 if (-1 == param1) {
                   if (var2Lifetime1 != 0) {
-                    wa.field_f = true;
+                    OutgoingPacketState.field_f = true;
                   }
                 } else {
-                  wa.field_f = false;
+                  OutgoingPacketState.field_f = false;
                 }
                 AccountNameAvailabilityValidator.field_l = param1;
                 if (param0 != -1) {
                   return;
                 }
-                if (!wa.field_f &&
+                if (!OutgoingPacketState.field_f &&
                   IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
                   LoginMethod.field_a) {
                   SpriteSampleTextureOperation.field_w = n.field_t;
                   RandomAccessCacheFile.field_h = k.field_e;
                   IntrusiveNode.field_d = 0;
                 }
-                if (wa.field_f &&
+                if (OutgoingPacketState.field_f &&
                   IntrusiveNode.field_d == QuickChatPhrase.field_u) {
-                  wa.field_f = false;
+                  OutgoingPacketState.field_f = false;
                   IntrusiveNode.field_d = 0;
                 }
                 return;
@@ -185,24 +185,24 @@ final class HighscorePlayerNameEntry {
                 RandomAccessCacheFile.field_h = k.field_e;
                 SpriteSampleTextureOperation.field_w = n.field_t;
                 if (-1 == param1) {
-                  wa.field_f = true;
+                  OutgoingPacketState.field_f = true;
                 } else {
-                  wa.field_f = false;
+                  OutgoingPacketState.field_f = false;
                 }
                 AccountNameAvailabilityValidator.field_l = param1;
                 if (param0 != -1) {
                   return;
                 }
-                if (!wa.field_f &&
+                if (!OutgoingPacketState.field_f &&
                   IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
                   LoginMethod.field_a) {
                   SpriteSampleTextureOperation.field_w = n.field_t;
                   RandomAccessCacheFile.field_h = k.field_e;
                   IntrusiveNode.field_d = 0;
                 }
-                if (wa.field_f &&
+                if (OutgoingPacketState.field_f &&
                   IntrusiveNode.field_d == QuickChatPhrase.field_u) {
-                  wa.field_f = false;
+                  OutgoingPacketState.field_f = false;
                   IntrusiveNode.field_d = 0;
                 }
                 return;
@@ -212,21 +212,21 @@ final class HighscorePlayerNameEntry {
             RandomAccessCacheFile.field_h = k.field_e;
             SpriteSampleTextureOperation.field_w = n.field_t;
             if (-1 != param1) {
-              wa.field_f = false;
+              OutgoingPacketState.field_f = false;
               AccountNameAvailabilityValidator.field_l = param1;
               if (param0 != -1) {
                 return;
               }
-              if (!wa.field_f &&
+              if (!OutgoingPacketState.field_f &&
                 IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
                 LoginMethod.field_a) {
                 SpriteSampleTextureOperation.field_w = n.field_t;
                 RandomAccessCacheFile.field_h = k.field_e;
                 IntrusiveNode.field_d = 0;
               }
-              if (wa.field_f &&
+              if (OutgoingPacketState.field_f &&
                 IntrusiveNode.field_d == QuickChatPhrase.field_u) {
-                wa.field_f = false;
+                OutgoingPacketState.field_f = false;
                 IntrusiveNode.field_d = 0;
               }
               return;
@@ -236,41 +236,41 @@ final class HighscorePlayerNameEntry {
               if (param0 != -1) {
                 return;
               }
-              if (!wa.field_f &&
+              if (!OutgoingPacketState.field_f &&
                 IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
                 LoginMethod.field_a) {
                 SpriteSampleTextureOperation.field_w = n.field_t;
                 RandomAccessCacheFile.field_h = k.field_e;
                 IntrusiveNode.field_d = 0;
               }
-              if (wa.field_f &&
+              if (OutgoingPacketState.field_f &&
                 IntrusiveNode.field_d == QuickChatPhrase.field_u) {
-                wa.field_f = false;
+                OutgoingPacketState.field_f = false;
                 IntrusiveNode.field_d = 0;
               }
               return;
             }
-            wa.field_f = true;
+            OutgoingPacketState.field_f = true;
             AccountNameAvailabilityValidator.field_l = param1;
             if (param0 != -1) {
               return;
             }
-            if (!wa.field_f &&
+            if (!OutgoingPacketState.field_f &&
               IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
               LoginMethod.field_a) {
               SpriteSampleTextureOperation.field_w = n.field_t;
               RandomAccessCacheFile.field_h = k.field_e;
               IntrusiveNode.field_d = 0;
-              if (wa.field_f &&
+              if (OutgoingPacketState.field_f &&
                 IntrusiveNode.field_d == QuickChatPhrase.field_u) {
-                wa.field_f = false;
+                OutgoingPacketState.field_f = false;
                 IntrusiveNode.field_d = 0;
               }
               return;
             }
-            if (wa.field_f &&
+            if (OutgoingPacketState.field_f &&
               IntrusiveNode.field_d == QuickChatPhrase.field_u) {
-              wa.field_f = false;
+              OutgoingPacketState.field_f = false;
               IntrusiveNode.field_d = 0;
               return;
             }
@@ -279,31 +279,31 @@ final class HighscorePlayerNameEntry {
           stackIn_175_0 = (LruNodeCache.field_e + TranslucentSpriteLayer.field_h <= IntrusiveNode.field_d) ? 0 : 1;
           var2Lifetime2 = stackIn_175_0;
           if (param1 != -1) {
-            if (wa.field_f) {
+            if (OutgoingPacketState.field_f) {
               IntrusiveNode.field_d = TranslucentSpriteLayer.field_h;
               RandomAccessCacheFile.field_h = k.field_e;
               SpriteSampleTextureOperation.field_w = n.field_t;
               if (-1 == param1) {
                 if (var2Lifetime2 != 0) {
-                  wa.field_f = true;
+                  OutgoingPacketState.field_f = true;
                 }
               } else {
-                wa.field_f = false;
+                OutgoingPacketState.field_f = false;
               }
               AccountNameAvailabilityValidator.field_l = param1;
               if (param0 != -1) {
                 return;
               }
-              if (!wa.field_f &&
+              if (!OutgoingPacketState.field_f &&
                 IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
                 LoginMethod.field_a) {
                 SpriteSampleTextureOperation.field_w = n.field_t;
                 RandomAccessCacheFile.field_h = k.field_e;
                 IntrusiveNode.field_d = 0;
               }
-              if (wa.field_f &&
+              if (OutgoingPacketState.field_f &&
                 IntrusiveNode.field_d == QuickChatPhrase.field_u) {
-                wa.field_f = false;
+                OutgoingPacketState.field_f = false;
                 IntrusiveNode.field_d = 0;
               }
               return;
@@ -313,28 +313,28 @@ final class HighscorePlayerNameEntry {
               RandomAccessCacheFile.field_h = k.field_e;
               SpriteSampleTextureOperation.field_w = n.field_t;
               if (-1 == param1) {
-                wa.field_f = true;
+                OutgoingPacketState.field_f = true;
               } else {
-                wa.field_f = false;
+                OutgoingPacketState.field_f = false;
               }
               AccountNameAvailabilityValidator.field_l = param1;
               if (param0 != -1) {
                 return;
               }
-              if (!wa.field_f &&
+              if (!OutgoingPacketState.field_f &&
                 IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
                 LoginMethod.field_a) {
                 SpriteSampleTextureOperation.field_w = n.field_t;
                 RandomAccessCacheFile.field_h = k.field_e;
                 IntrusiveNode.field_d = 0;
               }
-              if (!wa.field_f) {
+              if (!OutgoingPacketState.field_f) {
                 return;
               }
               if (IntrusiveNode.field_d != QuickChatPhrase.field_u) {
                 return;
               }
-              wa.field_f = false;
+              OutgoingPacketState.field_f = false;
               IntrusiveNode.field_d = 0;
               return;
             }
@@ -343,27 +343,27 @@ final class HighscorePlayerNameEntry {
           RandomAccessCacheFile.field_h = k.field_e;
           SpriteSampleTextureOperation.field_w = n.field_t;
           if (-1 != param1) {
-            wa.field_f = false;
+            OutgoingPacketState.field_f = false;
             AccountNameAvailabilityValidator.field_l = param1;
             if (param0 != -1) {
               return;
             }
-            if (!wa.field_f &&
+            if (!OutgoingPacketState.field_f &&
               IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
               LoginMethod.field_a) {
               SpriteSampleTextureOperation.field_w = n.field_t;
               RandomAccessCacheFile.field_h = k.field_e;
               IntrusiveNode.field_d = 0;
-              if (wa.field_f &&
+              if (OutgoingPacketState.field_f &&
                 IntrusiveNode.field_d == QuickChatPhrase.field_u) {
-                wa.field_f = false;
+                OutgoingPacketState.field_f = false;
                 IntrusiveNode.field_d = 0;
               }
               return;
             }
-            if (wa.field_f &&
+            if (OutgoingPacketState.field_f &&
               IntrusiveNode.field_d == QuickChatPhrase.field_u) {
-              wa.field_f = false;
+              OutgoingPacketState.field_f = false;
               IntrusiveNode.field_d = 0;
               return;
             }
@@ -374,37 +374,37 @@ final class HighscorePlayerNameEntry {
             if (param0 != -1) {
               return;
             }
-            if (!wa.field_f &&
+            if (!OutgoingPacketState.field_f &&
               IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
               LoginMethod.field_a) {
               SpriteSampleTextureOperation.field_w = n.field_t;
               RandomAccessCacheFile.field_h = k.field_e;
               IntrusiveNode.field_d = 0;
             }
-            if (wa.field_f &&
+            if (OutgoingPacketState.field_f &&
               IntrusiveNode.field_d == QuickChatPhrase.field_u) {
-              wa.field_f = false;
+              OutgoingPacketState.field_f = false;
               IntrusiveNode.field_d = 0;
               return;
             }
             return;
           }
-          wa.field_f = true;
+          OutgoingPacketState.field_f = true;
         }
         AccountNameAvailabilityValidator.field_l = param1;
         if (param0 != -1) {
           return;
         }
-        if (!wa.field_f &&
+        if (!OutgoingPacketState.field_f &&
           IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
           LoginMethod.field_a) {
           SpriteSampleTextureOperation.field_w = n.field_t;
           RandomAccessCacheFile.field_h = k.field_e;
           IntrusiveNode.field_d = 0;
         }
-        if (wa.field_f &&
+        if (OutgoingPacketState.field_f &&
           IntrusiveNode.field_d == QuickChatPhrase.field_u) {
-          wa.field_f = false;
+          OutgoingPacketState.field_f = false;
           IntrusiveNode.field_d = 0;
           return;
         }

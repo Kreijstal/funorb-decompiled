@@ -9,12 +9,12 @@ final class IsaacPacketBuffer extends PacketBuffer {
     static cd field_r;
     static String field_p;
 
-    final void a(byte param0, int[] param1) {
+    final void setCipherSeed(byte param0, int[] param1) {
         try {
           this.field_t = new IsaacCipher(param1);
           if (param0 >= -110) {
             byte[] var4 = (byte[]) null;
-            this.b(42, -84, (byte[]) null, 89);
+            this.readCipheredBytes(42, -84, (byte[]) null, 89);
           }
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "df.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -30,14 +30,14 @@ final class IsaacPacketBuffer extends PacketBuffer {
         field_q = null;
     }
 
-    final void f(int param0, int param1) {
+    final void writeCipheredOpcode(int param0, int param1) {
         int fieldTemp$0 = this.position;
         this.position = this.position + 1;
         this.payload[fieldTemp$0] = (byte)(this.field_t.nextInt((byte) -103) + param1);
         int var3 = -58 / ((param0 - 23) / 48);
     }
 
-    final int a(boolean param0) {
+    final int readCipheredOpcode(boolean param0) {
         int fieldTemp$0 = 0;
         if (param0) {
           fieldTemp$0 = this.position;
@@ -61,14 +61,14 @@ final class IsaacPacketBuffer extends PacketBuffer {
         }
     }
 
-    final void j(byte param0) {
+    final void beginBitAccess(byte param0) {
         this.field_s = this.position * 8;
         if (param0 > -1) {
           field_p = (String) null;
         }
     }
 
-    final int e(int param0, int param1) {
+    final int readBits(int param0, int param1) {
         int incrementValue$0 = 0;
         int var7 = Torquing.field_u;
         int var3 = this.field_s >> 3;
@@ -95,7 +95,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
         super(param0);
     }
 
-    final static boolean a(IsaacPacketBuffer param0, int param1) {
+    final static boolean readBooleanBit(IsaacPacketBuffer param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -106,7 +106,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
           if (param1 > -23) {
             field_u = -22;
           }
-          stackIn_5_0 = (1 == param0.e(1, 99));
+          stackIn_5_0 = (1 == param0.readBits(1, 99));
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -122,7 +122,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
         }
     }
 
-    final void b(int param0, int param1, byte[] param2, int param3) {
+    final void readCipheredBytes(int param0, int param1, byte[] param2, int param3) {
         int var5_int = 0;
         int fieldTemp$0 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -234,7 +234,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
         }
     }
 
-    final void j(int param0) {
+    final void endBitAccess(int param0) {
         if (param0 <= -126) {
           this.position = (7 + this.field_s) / 8;
           return;

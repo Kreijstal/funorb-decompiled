@@ -41,7 +41,7 @@ final class AudioService implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (Exception) (Object) decompiledCaughtException;
             var6 = (String) null;
-            nn.a((String) null, (Throwable) ((Object) var1), -9958);
+            ArchiveClientState.reportClientError((String) null, (Throwable) ((Object) var1), -9958);
             decompiledRegionSelector0 = 1;
           }
           if (decompiledRegionSelector0 == 0) {

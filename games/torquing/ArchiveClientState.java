@@ -4,7 +4,7 @@
 import java.io.*;
 import java.util.*;
 
-final class nn {
+final class ArchiveClientState {
     static MenuLayer[][] field_a;
     static int field_e;
     static byte field_b;
@@ -113,7 +113,7 @@ final class nn {
         var6 = Torquing.field_u;
         try {
           if (param0 != 7655) {
-            nn.bindShapeRasterTarget((int[][]) null, (byte) 17);
+            ArchiveClientState.bindShapeRasterTarget((int[][]) null, (byte) 17);
           }
           var4_int = -1;
           for (var5 = param2; param3 > var5; var5++) {
@@ -136,7 +136,7 @@ final class nn {
         }
     }
 
-    final static void a(String param0, Throwable param1, int param2) {
+    final static void reportClientError(String param0, Throwable param1, int param2) {
         try {
           PlatformTaskDispatcher stackIn_13_0;
           int stackIn_13_1;
@@ -220,14 +220,14 @@ final class nn {
           qd.field_a = param0;
           if (param1 >= -94) {
             byte[] var3 = (byte[]) null;
-            nn.computeCrc32(-46, (byte[]) null, -63, -109);
+            ArchiveClientState.computeCrc32(-46, (byte[]) null, -63, -109);
           }
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "nn.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_c = null;
         if (param0 < -88) {
           field_d = null;
@@ -235,7 +235,7 @@ final class nn {
           return;
         }
         Throwable var2 = (Throwable) null;
-        nn.a((String) null, (Throwable) null, 60);
+        ArchiveClientState.reportClientError((String) null, (Throwable) null, 60);
         field_d = null;
         field_a = (MenuLayer[][]) null;
     }

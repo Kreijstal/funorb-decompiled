@@ -20,17 +20,17 @@ final class MenuTransitionSupport {
             if (SocketJs5Transport.field_r >= 70) {
               SingleChildWidgetContainer.field_B.drawTranslucentSprite(false, 0, 0);
               ResourceArchive.field_j.draw(UnderlinedTextRenderer.field_a - ResourceArchive.field_j.field_s / 2, -(ResourceArchive.field_j.field_t / 2) + ToneCurveTextureOperation.field_v);
-              jb.field_b.drawFramedPanel((byte) 81, 0, nn.field_e);
-              AchievementStateRequest.field_l.drawOpaque(0, nn.field_e);
+              jb.field_b.drawFramedPanel((byte) 81, 0, ArchiveClientState.field_e);
+              AchievementStateRequest.field_l.drawOpaque(0, ArchiveClientState.field_e);
               var5 = MenuScreenState.field_f[0];
               for (var2 = 0; var2 < var5.field_a.field_i; var2++) {
                 if (var5.isMenuOptionEnabled(4, var2)) {
-                  var5.drawMenuOption(false, var5.getOptionTop(23, var2) + nn.field_e, var2, 0);
+                  var5.drawMenuOption(false, var5.getOptionTop(23, var2) + ArchiveClientState.field_e, var2, 0);
                 }
               }
               AlphaWidgetContainer.field_F.drawTranslucentSprite(false, MandelbrotTextureOperation.field_s, ra.field_e);
               VertexMesh.field_l.draw(MandelbrotTextureOperation.field_s, ra.field_e);
-              SelectiveColorScaleTextureOperation.field_w.draw(0, nn.field_e);
+              SelectiveColorScaleTextureOperation.field_w.draw(0, ArchiveClientState.field_e);
             } else {
               AlphaWidgetContainer.field_F.drawTranslucentSprite(false, MandelbrotTextureOperation.field_s, ra.field_e);
               VertexMesh.field_l.draw(MandelbrotTextureOperation.field_s, ra.field_e);

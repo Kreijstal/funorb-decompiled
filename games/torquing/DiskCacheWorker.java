@@ -175,7 +175,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              nn.a((String) null, (Throwable) ((Object) var2_ref), -9958);
+              ArchiveClientState.reportClientError((String) null, (Throwable) ((Object) var2_ref), -9958);
               decompiledRegionSelector1 = 1;
             }
             if (decompiledRegionSelector1 == 0) {
@@ -247,7 +247,7 @@ final class DiskCacheWorker implements Runnable {
         if (Character.isISOControl(param1)) {
           return false;
         }
-        if (wa.isAsciiLetterOrDigit(param1, (byte) 34)) {
+        if (OutgoingPacketState.isAsciiLetterOrDigit(param1, (byte) 34)) {
           return true;
         }
         int var2 = 70 % ((param0 + 46) / 59);

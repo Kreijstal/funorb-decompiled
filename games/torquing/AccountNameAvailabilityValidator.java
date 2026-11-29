@@ -14,7 +14,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         field_p = null;
         if (param0 > -111) {
           String var2 = (String) null;
-          AccountNameAvailabilityValidator.a((String) null, (ResourceArchive) null, (String) null, (byte) 10);
+          AccountNameAvailabilityValidator.formatArchiveLoadingProgress((String) null, (ResourceArchive) null, (String) null, (byte) 10);
         }
         field_o = null;
         field_m = (int[][]) null;
@@ -85,7 +85,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         ip.field_c = Level.field_d[param1];
         if (param0 != 52) {
           String var3 = (String) null;
-          AccountNameAvailabilityValidator.a((String) null, (ResourceArchive) null, (String) null, (byte) -45);
+          AccountNameAvailabilityValidator.formatArchiveLoadingProgress((String) null, (ResourceArchive) null, (String) null, (byte) -45);
         }
         Torquing.field_w = in.field_a[param1];
         DelegatingCanvas.field_b = oc.field_a[param1];
@@ -96,7 +96,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         this.nameAvailable = false;
     }
 
-    final static String a(String param0, ResourceArchive param1, String param2, byte param3) {
+    final static String formatArchiveLoadingProgress(String param0, ResourceArchive param1, String param2, byte param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         String stackIn_3_0 = null;
@@ -207,17 +207,17 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             var5 = var27.readUnsignedByte((byte) -101);
             if (var5 != 0) {
               var6_int = var4_ref_bm.field_q;
-              cb.field_m[0].field_c = null;
-              cb.field_m[0].field_e = false;
-              cb.field_m[0].field_d = re.field_e;
+              ArchiveFileKeyRequest.field_m[0].field_c = null;
+              ArchiveFileKeyRequest.field_m[0].field_e = false;
+              ArchiveFileKeyRequest.field_m[0].field_d = re.field_e;
               var7 = var4_ref_bm.field_o;
               for (var8_int = 1; var8_int < var5; var8_int++) {
-                cb.field_m[var8_int].field_d = var27.readString((byte) 124);
-                cb.field_m[var8_int].field_e = false;
+                ArchiveFileKeyRequest.field_m[var8_int].field_d = var27.readString((byte) 124);
+                ArchiveFileKeyRequest.field_m[var8_int].field_e = false;
                 if (var27.readUnsignedByte((byte) -101) != 1) {
-                  cb.field_m[var8_int].field_c = null;
+                  ArchiveFileKeyRequest.field_m[var8_int].field_c = null;
                 } else {
-                  cb.field_m[var8_int].field_c = var27.readString((byte) 123);
+                  ArchiveFileKeyRequest.field_m[var8_int].field_c = var27.readString((byte) 123);
                 }
               }
               dupTemp$0 = new String[3][var6_int];
@@ -240,12 +240,12 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               if (var18 > 0) {
                 for (var19 = 0; var19 < var18; var19++) {
                   var20 = var27.readUnsignedByte((byte) -101);
-                  var21 = cb.field_m[var20].field_d;
+                  var21 = ArchiveFileKeyRequest.field_m[var20].field_d;
                   var22 = var27.readLong(67);
                   var24 = var27.position;
                   if (var19 < var6_int) {
                     var8[0][var12] = var21;
-                    var9[0][var12] = cb.field_m[var20].field_c;
+                    var9[0][var12] = ArchiveFileKeyRequest.field_m[var20].field_c;
                     var10[0][var12] = var22;
                     var12++;
                     for (var25 = 0; var25 < var7; var25++) {
@@ -268,10 +268,10 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
                     }
                   }
                   if (var6_int > var14 &&
-                    !cb.field_m[var20].field_e) {
-                    cb.field_m[var20].field_e = true;
+                    !ArchiveFileKeyRequest.field_m[var20].field_e) {
+                    ArchiveFileKeyRequest.field_m[var20].field_e = true;
                     var8[2][var14] = var21;
-                    var9[2][var14] = cb.field_m[var20].field_c;
+                    var9[2][var14] = ArchiveFileKeyRequest.field_m[var20].field_c;
                     var10[2][var14] = var22;
                     var14++;
                     var27.position = var24;
@@ -307,7 +307,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             var6.unlink(0);
             return;
           }
-          nn.a("HS1: " + ArchiveSource.a(-1), (Throwable) null, param0 ^ 20837);
+          ArchiveClientState.reportClientError("HS1: " + ArchiveSource.a(-1), (Throwable) null, param0 ^ 20837);
           TrackerModuleArchiveAccess.closeAccountSocket(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

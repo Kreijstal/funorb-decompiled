@@ -162,7 +162,7 @@ final class oj implements WidgetRenderer {
                     var24 = dj.a(param6, param8, var25, var30, var25, var26_int, var26_int, param5, var25, 1, var25);
                   }
                 }
-                pm.a(param9, -27226, 1);
+                ReflectionCheckRequest.a(param9, -27226, 1);
                 var25 = var30.addFace(param5, param6, param8, (byte)(param0 & 1), (byte)(var24 >> 24), param1, param7);
                 var26 = param9.field_q;
                 if (var26 != null) {

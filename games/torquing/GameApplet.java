@@ -48,7 +48,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           StringBuilder stackIn_100_1 = null;
           String stackIn_101_2 = null;
           Throwable decompiledCaughtException = null;
-          pm var2 = null;
+          ReflectionCheckRequest var2 = null;
           RuntimeException var2_ref = null;
           int var3 = 0;
           int var4 = 0;
@@ -77,7 +77,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           int var12 = 0;
           var12 = Torquing.field_u;
           try {
-            var2 = (pm) (MouseInputHandler.field_e.beginBackward(param1 ^ -2933));
+            var2 = (ReflectionCheckRequest) (MouseInputHandler.field_e.beginBackward(param1 ^ -2933));
             if (var2 == null) {
               return;
             }
@@ -669,7 +669,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              nn.a((String) null, (Throwable) (var1), -9958);
+              ArchiveClientState.reportClientError((String) null, (Throwable) (var1), -9958);
               this.showErrorPage(10, "crash");
             }
             this.shutdownApplet(true, -11);
@@ -1008,7 +1008,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8 = decompiledCaughtException;
-              nn.a((String) null, var8, -9958);
+              ArchiveClientState.reportClientError((String) null, var8, -9958);
               this.showErrorPage(10, "crash");
             }
             return;

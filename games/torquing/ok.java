@@ -118,7 +118,7 @@ final class ok extends InteractiveWidget {
           if (param4 != -4) {
             ok.clearDeclaredStaticReferences(-30);
           }
-          CachedTextureProvider.a((byte) 20, param2, param3, param1, param0.position, param0.payload, 0);
+          CachedTextureProvider.writeHybridEncryptedPayload((byte) 20, param2, param3, param1, param0.position, param0.payload, 0);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "ok.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }

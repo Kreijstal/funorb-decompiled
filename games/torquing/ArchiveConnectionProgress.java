@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pd {
+final class ArchiveConnectionProgress {
     static byte[][] field_b;
     static int field_c;
     static String field_a;
 
-    final static void a(cb param0, boolean param1, int param2) {
+    final static void sendArchiveFileKeyRequest(ArchiveFileKeyRequest param0, boolean param1, int param2) {
         IsaacPacketBuffer var3 = null;
         try {
-          var3 = wa.field_d;
-          var3.f(96, param2);
+          var3 = OutgoingPacketState.field_d;
+          var3.writeCipheredOpcode(96, param2);
           if (!param1) {
-            cb var4 = (cb) null;
-            pd.a((cb) null, false, -95);
+            ArchiveFileKeyRequest var4 = (ArchiveFileKeyRequest) null;
+            ArchiveConnectionProgress.sendArchiveFileKeyRequest((ArchiveFileKeyRequest) null, false, -95);
           }
           var3.writeByte(90, param0.field_k);
           var3.writeShort(param0.field_l, 61);
@@ -22,12 +22,12 @@ final class pd {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         field_a = null;
         field_b = (byte[][]) null;
         if (param0) {
-          cb var2 = (cb) null;
-          pd.a((cb) null, false, -84);
+          ArchiveFileKeyRequest var2 = (ArchiveFileKeyRequest) null;
+          ArchiveConnectionProgress.sendArchiveFileKeyRequest((ArchiveFileKeyRequest) null, false, -84);
         }
     }
 

@@ -165,18 +165,18 @@ final class StripedProgressWidget extends UiWidget {
         this(param0, param1, param2, param3, param4, param5, param6, 8355711 & param5 >> 1, 8355711 & param6 >> 1);
     }
 
-    final static void b(int param0, int param1) {
+    final static void resendArchiveFileKeyRequests(int param0, int param1) {
         int var3 = 0;
         String var4 = null;
-        cb var5 = null;
+        ArchiveFileKeyRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Torquing.field_u;
         try {
-          var5 = (cb) (ae.field_nb.beginBackward(0));
+          var5 = (ArchiveFileKeyRequest) (ae.field_nb.beginBackward(0));
           while (var5 != null) {
-            pd.a(var5, true, param0);
-            var5 = (cb) (ae.field_nb.nextBackward(-24059));
+            ArchiveConnectionProgress.sendArchiveFileKeyRequest(var5, true, param0);
+            var5 = (ArchiveFileKeyRequest) (ae.field_nb.nextBackward(-24059));
           }
           if (param1 != -8190) {
             var4 = (String) null;

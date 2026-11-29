@@ -5,7 +5,7 @@ final class cc {
     static String field_b;
     static k field_a;
     static int field_c;
-    static cb field_d;
+    static ArchiveFileKeyRequest field_d;
 
     public static void clearStaticReferences(byte param0) {
         field_d = null;
@@ -25,7 +25,7 @@ final class cc {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 <= 1) {
-            field_d = (cb) null;
+            field_d = (ArchiveFileKeyRequest) null;
           }
           var4 = new byte[param0];
           var3 = var4;

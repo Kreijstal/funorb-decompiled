@@ -281,8 +281,8 @@ final class TooltipPanel {
         int var3 = 65 / ((37 - param0) / 44);
     }
 
-    final static void b(int param0) {
-        cb var1 = (cb) (ae.field_nb.beginBackward(0));
+    final static void readArchiveFileKeyResponse(int param0) {
+        ArchiveFileKeyRequest var1 = (ArchiveFileKeyRequest) (ae.field_nb.beginBackward(0));
         if (var1 == null) {
           TrackerModuleArchiveAccess.closeAccountSocket(true);
           return;

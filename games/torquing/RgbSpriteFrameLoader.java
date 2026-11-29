@@ -24,14 +24,14 @@ final class RgbSpriteFrameLoader {
           bh.field_a = HighscoreRetrySupport.field_c;
           if (255 != param3) {
             if (param3 < 100) {
-              ua.field_b = pg.createAccountErrorResult(param3, param1, -1);
+              ua.field_b = ArchiveConnectionSupport.createAccountErrorResult(param3, param1, -1);
               return;
             }
             if (param3 <= 105) {
               ua.field_b = IndexedSpriteLayer.createAccountSuggestionsResult(0, param2);
               return;
             }
-            ua.field_b = pg.createAccountErrorResult(param3, param1, -1);
+            ua.field_b = ArchiveConnectionSupport.createAccountErrorResult(param3, param1, -1);
             return;
           }
           stackIn_12_0 = 90;

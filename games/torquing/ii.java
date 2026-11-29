@@ -13,8 +13,8 @@ final class ii extends IntrusiveNode {
 
     final static void sendLevelCompletionUpdate(int param0, int param1, LevelCompletionUpdate param2) {
         int var4 = 0;
-        IsaacPacketBuffer var5 = wa.field_d;
-        var5.f(95, param1);
+        IsaacPacketBuffer var5 = OutgoingPacketState.field_d;
+        var5.writeCipheredOpcode(95, param1);
         if (param0 != 32) {
           return;
         }
@@ -54,7 +54,7 @@ final class ii extends IntrusiveNode {
               var3_int = 1;
               LruNodeCache.field_c = false;
             }
-            RegistrationAgreementPane.drawStartupProgressBar(MeshSlotEffect.getStartupArchiveProgress((byte) 49), RandomLineTextureOperation.field_A, var3_int != 0, (byte) 21, SpriteSampleTextureOperation.b(-126));
+            RegistrationAgreementPane.drawStartupProgressBar(MeshSlotEffect.getStartupArchiveProgress((byte) 49), RandomLineTextureOperation.field_A, var3_int != 0, (byte) 21, SpriteSampleTextureOperation.getStartupLoadingStatus(-126));
             return;
           }
           if (!ColorToGrayscaleTextureOperation.b(-109)) {

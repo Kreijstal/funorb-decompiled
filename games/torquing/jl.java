@@ -13,8 +13,8 @@ final class jl extends MeshGeometry {
         if (param0 != 106) {
           return;
         }
-        nn.field_c.field_g = 0;
-        nn.field_c.field_k = 0;
+        ArchiveClientState.field_c.field_g = 0;
+        ArchiveClientState.field_c.field_k = 0;
     }
 
     public static void clearStaticReferences(int param0) {

@@ -149,7 +149,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             var1_ref = (Exception) (Object) decompiledCaughtException;
             var7 = (String) null;
-            nn.a((String) null, (Throwable) ((Object) var1_ref), -9958);
+            ArchiveClientState.reportClientError((String) null, (Throwable) ((Object) var1_ref), -9958);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -236,9 +236,9 @@ final class BufferedSocket implements Runnable {
         ResourceArchive.field_j.field_r = 0;
         ResourceArchive.field_j.field_w = ResourceArchive.field_j.field_s;
         ResourceArchive.field_j.field_u = ResourceArchive.field_j.field_t;
-        nn.field_e = -jb.field_b.field_c + 640;
+        ArchiveClientState.field_e = -jb.field_b.field_c + 640;
         var2.field_v = 0;
-        FullscreenFocusCanvas.field_a = nn.field_e / 30;
+        FullscreenFocusCanvas.field_a = ArchiveClientState.field_e / 30;
     }
 
     final static boolean a(int param0, int param1) {

@@ -36,7 +36,7 @@ final class ik extends IntrusiveNode {
           if (Character.isISOControl(param0)) {
             return false;
           }
-          if (wa.isAsciiLetterOrDigit(param0, (byte) 34)) {
+          if (OutgoingPacketState.isAsciiLetterOrDigit(param0, (byte) 34)) {
             return true;
           }
           var8 = ra.field_d;

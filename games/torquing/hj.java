@@ -15,8 +15,8 @@ final class hj {
     }
 
     final static void a(boolean param0, int param1) {
-        IsaacPacketBuffer var2 = wa.field_d;
-        var2.f(-40, param1);
+        IsaacPacketBuffer var2 = OutgoingPacketState.field_d;
+        var2.writeCipheredOpcode(-40, param1);
         if (param0) {
           field_c = (IndexedSprite) null;
         }

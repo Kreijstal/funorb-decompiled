@@ -160,8 +160,8 @@ final class FlipTextureOperation extends TextureOperation {
         qd.b(param0 ^ 1);
         AccountValidationSupport.closeClientCacheResources(0);
         if (PolygonShadowCaster.hasLoginOrSessionSocket((byte) -34)) {
-          wa.field_d.f(121, 1);
-          DropTargetWidgetContainer.a((byte) -81, 0);
+          OutgoingPacketState.field_d.writeCipheredOpcode(121, 1);
+          DropTargetWidgetContainer.flushOutgoingClientPackets((byte) -81, 0);
         }
         TrackerModuleArchiveAccess.closeAccountSocket(true);
     }

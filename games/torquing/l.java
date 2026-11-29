@@ -11,8 +11,8 @@ final class l {
         IsaacPacketBuffer var5 = null;
         int var4 = 0;
         try {
-          var5 = wa.field_d;
-          var5.f(param2 ^ 117, param0);
+          var5 = OutgoingPacketState.field_d;
+          var5.writeCipheredOpcode(param2 ^ 117, param0);
           var5.position = var5.position + 1;
           var4 = var5.position;
           var5.writeByte(90, param2);
@@ -122,9 +122,9 @@ final class l {
         IsaacPacketBuffer var5 = null;
         int var4 = 0;
         try {
-          var5 = wa.field_d;
+          var5 = OutgoingPacketState.field_d;
           IsaacPacketBuffer var3 = var5;
-          var5.f(127, param1);
+          var5.writeCipheredOpcode(127, param1);
           var5.position = var5.position + 1;
           var4 = var5.position;
           var5.writeByte(90, param2);

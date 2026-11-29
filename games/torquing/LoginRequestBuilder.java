@@ -28,19 +28,19 @@ final class LoginRequestBuilder {
           ClientException.a(jb.field_c, 24);
           jb.field_c.writeShort(param1, 103);
           param0.writeToLoginBuffer(jb.field_c, (byte) -71);
-          wa.field_d.position = 0;
+          OutgoingPacketState.field_d.position = 0;
           if (param2) {
-            wa.field_d.writeByte(90, 18);
+            OutgoingPacketState.field_d.writeByte(90, 18);
           } else {
-            wa.field_d.writeByte(90, 16);
+            OutgoingPacketState.field_d.writeByte(90, 16);
           }
-          wa.field_d.position = wa.field_d.position + 2;
-          var5_int = wa.field_d.position;
+          OutgoingPacketState.field_d.position = OutgoingPacketState.field_d.position + 2;
+          var5_int = OutgoingPacketState.field_d.position;
           if (param3 <= 6) {
             LoginRequestBuilder.a((byte) 2);
           }
-          wa.field_d.writeInt((byte) 60, PerlinNoiseTextureOperation.field_w);
-          wa.field_d.writeLong(78, MouseInputHandler.field_f);
+          OutgoingPacketState.field_d.writeInt((byte) 60, PerlinNoiseTextureOperation.field_w);
+          OutgoingPacketState.field_d.writeLong(78, MouseInputHandler.field_f);
           var6 = 0;
           if (SocketConnector.field_b) {
             var6 = var6 | 1;
@@ -54,18 +54,18 @@ final class LoginRequestBuilder {
           if (null != NormalMapTextureOperation.field_u) {
             var6 = var6 | 16;
           }
-          wa.field_d.writeByte(90, var6);
+          OutgoingPacketState.field_d.writeByte(90, var6);
           var7 = RichTextWidget.readSavedAppletSettings(-124, ip.getCurrentApplet(9));
           if (var7 == null) {
             var7 = "";
           }
-          wa.field_d.writeString((byte) 4, var7);
+          OutgoingPacketState.field_d.writeString((byte) 4, var7);
           if (null != NormalMapTextureOperation.field_u) {
-            wa.field_d.writePrefixedString(NormalMapTextureOperation.field_u, (byte) -72);
+            OutgoingPacketState.field_d.writePrefixedString(NormalMapTextureOperation.field_u, (byte) -72);
           }
-          ok.a(jb.field_c, ua.field_a, wa.field_d, RgbSpriteFrameLoader.field_b, -4);
-          wa.field_d.backpatchShortLength(wa.field_d.position - var5_int, 400369768);
-          DropTargetWidgetContainer.a((byte) -95, -1);
+          ok.a(jb.field_c, ua.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
+          OutgoingPacketState.field_d.backpatchShortLength(OutgoingPacketState.field_d.position - var5_int, 400369768);
+          DropTargetWidgetContainer.flushOutgoingClientPackets((byte) -95, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

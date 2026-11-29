@@ -71,8 +71,8 @@ final class AccountValidationSupport {
             if (param0 != 0) {
               field_b = (String) null;
             }
-            if (null != nn.field_c) {
-              nn.field_c.close((byte) -101);
+            if (null != ArchiveClientState.field_c) {
+              ArchiveClientState.field_c.close((byte) -101);
             }
             if (null != QuickChatPhraseCache.field_a) {
               QuickChatPhraseCache.field_a.shutdown((byte) -95);

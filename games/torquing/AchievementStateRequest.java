@@ -43,14 +43,14 @@ final class AchievementStateRequest extends IntrusiveNode {
           String var16 = null;
           String var17 = null;
           int var18 = 0;
-          pm var19 = null;
+          ReflectionCheckRequest var19 = null;
           byte[][] var20 = null;
           String var21 = null;
           byte[][] var22 = null;
           int var14Lifetime1;
           var15 = Torquing.field_u;
           try {
-            var19 = new pm();
+            var19 = new ReflectionCheckRequest();
             var19.field_l = param2.readUnsignedByte((byte) -101);
             var19.field_j = param2.readInt((byte) -121);
             var19.field_t = new int[var19.field_l];

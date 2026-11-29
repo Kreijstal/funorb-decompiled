@@ -199,8 +199,8 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
     }
 
     final static void b(int param0, int param1) {
-        IsaacPacketBuffer var2 = wa.field_d;
-        var2.f(87, param1);
+        IsaacPacketBuffer var2 = OutgoingPacketState.field_d;
+        var2.writeCipheredOpcode(87, param1);
         var2.writeByte(90, 1);
         var2.writeByte(90, param0);
     }

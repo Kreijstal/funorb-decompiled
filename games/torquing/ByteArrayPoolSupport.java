@@ -54,8 +54,8 @@ final class ByteArrayPoolSupport {
               ok.field_E > 0) {
               fieldTemp$19 = ok.field_E - 1;
               ok.field_E = ok.field_E - 1;
-              var2_ref_byte__ = pd.field_b[fieldTemp$19];
-              pd.field_b[ok.field_E] = null;
+              var2_ref_byte__ = ArchiveConnectionProgress.field_b[fieldTemp$19];
+              ArchiveConnectionProgress.field_b[ok.field_E] = null;
               return var2_ref_byte__;
             }
             if (param1 == 30000 &&
@@ -93,8 +93,8 @@ final class ByteArrayPoolSupport {
             ok.field_E > 0) {
             fieldTemp$14 = ok.field_E - 1;
             ok.field_E = ok.field_E - 1;
-            var2_ref_byte__Lifetime6 = pd.field_b[fieldTemp$14];
-            pd.field_b[ok.field_E] = null;
+            var2_ref_byte__Lifetime6 = ArchiveConnectionProgress.field_b[fieldTemp$14];
+            ArchiveConnectionProgress.field_b[ok.field_E] = null;
             return var2_ref_byte__Lifetime6;
           }
           if (param1 == 30000 &&
@@ -173,8 +173,8 @@ final class ByteArrayPoolSupport {
         if (ok.field_E > 0) {
           fieldTemp$13 = ok.field_E - 1;
           ok.field_E = ok.field_E - 1;
-          var2_ref_byte__Lifetime3 = pd.field_b[fieldTemp$13];
-          pd.field_b[ok.field_E] = null;
+          var2_ref_byte__Lifetime3 = ArchiveConnectionProgress.field_b[fieldTemp$13];
+          ArchiveConnectionProgress.field_b[ok.field_E] = null;
           return var2_ref_byte__Lifetime3;
         }
         if (param1 != 30000) {
@@ -230,9 +230,9 @@ final class ByteArrayPoolSupport {
           CrossGradientTextureOperation.field_x = param5;
           VoronoiTextureOperation.field_A = param8;
           LogoIntroResources.field_d = param6;
-          nn.field_c = (Js5Transport) ((Object) new SocketJs5Transport());
+          ArchiveClientState.field_c = (Js5Transport) ((Object) new SocketJs5Transport());
           QuickChatPhraseCache.field_a = new DiskCacheWorker(param4);
-          BufferedSocket.field_n = new ArchiveSourceManager(nn.field_c, QuickChatPhraseCache.field_a);
+          BufferedSocket.field_n = new ArchiveSourceManager(ArchiveClientState.field_c, QuickChatPhraseCache.field_a);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "mg.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }

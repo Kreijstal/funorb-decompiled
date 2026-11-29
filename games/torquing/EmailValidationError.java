@@ -20,9 +20,9 @@ final class EmailValidationError {
         int var5 = 0;
         int var6 = Torquing.field_u;
         try {
-          var7 = wa.field_d;
+          var7 = OutgoingPacketState.field_d;
           var8 = var7;
-          var8.f(91, param2);
+          var8.writeCipheredOpcode(91, param2);
           var8.position = var8.position + 1;
           var4 = var8.position;
           var8.writeByte(90, param1);

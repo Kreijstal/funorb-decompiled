@@ -46,7 +46,7 @@ final class CachedTextureProvider extends ProceduralTextureArchive implements Te
         return ((CachedProceduralTexture) (Object) stackIn_4_0).getOrRenderPixels((ProceduralTextureSource) (this), stackIn_4_2, stackIn_4_3, stackIn_6_4);
     }
 
-    final static void a(byte param0, PacketBuffer param1, java.math.BigInteger param2, java.math.BigInteger param3, int param4, byte[] param5, int param6) {
+    final static void writeHybridEncryptedPayload(byte param0, PacketBuffer param1, java.math.BigInteger param2, java.math.BigInteger param3, int param4, byte[] param5, int param6) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -173,7 +173,7 @@ final class CachedTextureProvider extends ProceduralTextureArchive implements Te
             Thread.sleep(param0);
             if (param1 < 75) {
               var4 = (byte[]) null;
-              CachedTextureProvider.a((byte) -95, (PacketBuffer) null, (java.math.BigInteger) null, (java.math.BigInteger) null, 124, (byte[]) null, -48);
+              CachedTextureProvider.writeHybridEncryptedPayload((byte) -95, (PacketBuffer) null, (java.math.BigInteger) null, (java.math.BigInteger) null, 124, (byte[]) null, -48);
               return;
             }
           } catch (java.lang.InterruptedException decompiledCaughtParameter0) {

@@ -19,8 +19,8 @@ final class TextureMetadata {
         if (param0 != 0) {
           return -2;
         }
-        if (!nn.field_c.pollNetwork(20)) {
-          return ColorGradientTextureOperation.c(3);
+        if (!ArchiveClientState.field_c.pollNetwork(20)) {
+          return ColorGradientTextureOperation.pollArchiveConnection(3);
         }
         return 0;
     }

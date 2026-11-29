@@ -277,7 +277,7 @@ final class ColorGradientTextureOperation extends TextureOperation {
         field_v = null;
     }
 
-    final static int c(int param0) {
+    final static int pollArchiveConnection(int param0) {
         try {
           int stackIn_15_0 = 0;
           int stackIn_25_0 = 0;
@@ -288,11 +288,11 @@ final class ColorGradientTextureOperation extends TextureOperation {
           int var1_int = 0;
           IOException var1 = null;
           PacketBuffer var2 = null;
-          if (nn.field_c.field_g >= 4) {
-            if (nn.field_c.field_k == -1) {
+          if (ArchiveClientState.field_c.field_g >= 4) {
+            if (ArchiveClientState.field_c.field_k == -1) {
               return 3;
             }
-            if (nn.field_c.field_k != -2) {
+            if (ArchiveClientState.field_c.field_k != -2) {
               return 1;
             }
             return 4;
@@ -301,50 +301,50 @@ final class ColorGradientTextureOperation extends TextureOperation {
             return 110;
           }
           try {
-            if (pd.field_c == 0) {
+            if (ArchiveConnectionProgress.field_c == 0) {
               RandomLineTextureOperation.field_x = GrowableIntArray.field_a.requestDirectSocket(LogoIntroResources.field_d, LevelObject.field_u, -59);
-              pd.field_c = pd.field_c + 1;
+              ArchiveConnectionProgress.field_c = ArchiveConnectionProgress.field_c + 1;
             }
-            if (pd.field_c == 1) {
+            if (ArchiveConnectionProgress.field_c == 1) {
               if (RandomLineTextureOperation.field_x.status == 2) {
-                stackIn_15_0 = pg.a(-1, (byte) -56);
+                stackIn_15_0 = ArchiveConnectionSupport.recordArchiveConnectionFailure(-1, (byte) -56);
                 return stackIn_15_0;
               }
               if (RandomLineTextureOperation.field_x.status == 1) {
-                pd.field_c = pd.field_c + 1;
+                ArchiveConnectionProgress.field_c = ArchiveConnectionProgress.field_c + 1;
               }
             }
-            if (pd.field_c == 2) {
+            if (ArchiveConnectionProgress.field_c == 2) {
               EmailAvailabilityRequest.field_a = new BufferedSocket((java.net.Socket) (RandomLineTextureOperation.field_x.result), GrowableIntArray.field_a);
               var2 = new PacketBuffer(13);
-              IntrusiveNode.a(MatchingFieldValidator.field_r, 123, VoronoiTextureOperation.field_A, var2, CrossGradientTextureOperation.field_x);
+              IntrusiveNode.writeUpdateHandshakeHeader(MatchingFieldValidator.field_r, 123, VoronoiTextureOperation.field_A, var2, CrossGradientTextureOperation.field_x);
               var2.writeByte(90, 15);
               var2.writeInt((byte) 60, TextFieldValidator.field_g);
               EmailAvailabilityRequest.field_a.enqueueWrite(0, var2.payload, (byte) 64, 13);
-              pd.field_c = pd.field_c + 1;
+              ArchiveConnectionProgress.field_c = ArchiveConnectionProgress.field_c + 1;
               SpriteSampleTextureOperation.field_v = 30000L + km.correctedCurrentTimeMillis(-1);
             }
-            if (pd.field_c == 3) {
+            if (ArchiveConnectionProgress.field_c == 3) {
               if (0 < EmailAvailabilityRequest.field_a.availableBytes(-126)) {
                 var1_int = EmailAvailabilityRequest.field_a.readByteOrEof(0);
                 if (0 != var1_int) {
-                  stackIn_29_0 = pg.a(var1_int, (byte) -56);
+                  stackIn_29_0 = ArchiveConnectionSupport.recordArchiveConnectionFailure(var1_int, (byte) -56);
                   return stackIn_29_0;
                 }
-                pd.field_c = pd.field_c + 1;
+                ArchiveConnectionProgress.field_c = ArchiveConnectionProgress.field_c + 1;
               } else {
                 if (km.correctedCurrentTimeMillis(-1) > SpriteSampleTextureOperation.field_v) {
-                  stackIn_25_0 = pg.a(-2, (byte) -64);
+                  stackIn_25_0 = ArchiveConnectionSupport.recordArchiveConnectionFailure(-2, (byte) -64);
                   return stackIn_25_0;
                 }
               }
             }
-            if (pd.field_c != 4) {
+            if (ArchiveConnectionProgress.field_c != 4) {
               stackIn_35_0 = -1;
               return stackIn_35_0;
             }
-            nn.field_c.attachSocket(EmailAvailabilityRequest.field_a, TextureOperation.field_n, (byte) 124);
-            pd.field_c = 0;
+            ArchiveClientState.field_c.attachSocket(EmailAvailabilityRequest.field_a, TextureOperation.field_n, (byte) 124);
+            ArchiveConnectionProgress.field_c = 0;
             EmailAvailabilityRequest.field_a = null;
             RandomLineTextureOperation.field_x = null;
             stackIn_33_0 = 0;
@@ -352,7 +352,7 @@ final class ColorGradientTextureOperation extends TextureOperation {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return pg.a(-3, (byte) -116);
+            return ArchiveConnectionSupport.recordArchiveConnectionFailure(-3, (byte) -116);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

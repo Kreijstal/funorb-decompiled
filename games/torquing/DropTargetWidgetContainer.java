@@ -8,33 +8,33 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     static BufferedRandomAccessFile field_F;
     static boolean field_E;
 
-    final static void a(byte param0, int param1) {
+    final static void flushOutgoingClientPackets(byte param0, int param1) {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
           if (null != CrossedWaveMaskTextureOperation.field_E && (param1 < 0 ||
             w.field_cb == ef.field_a)) {
-            if (wa.field_d.position == 0 &&
+            if (OutgoingPacketState.field_d.position == 0 &&
               km.correctedCurrentTimeMillis(-1) > 10000L + ScaledLine.field_k) {
-              wa.field_d.f(-44, param1);
+              OutgoingPacketState.field_d.writeCipheredOpcode(-44, param1);
             }
             if (param0 > -48) {
               field_D = (Sprite) null;
             }
-            if (wa.field_d.position > 0) {
+            if (OutgoingPacketState.field_d.position > 0) {
               try {
-                CrossedWaveMaskTextureOperation.field_E.enqueueWrite(0, wa.field_d.payload, (byte) 47, wa.field_d.position);
+                CrossedWaveMaskTextureOperation.field_E.enqueueWrite(0, OutgoingPacketState.field_d.payload, (byte) 47, OutgoingPacketState.field_d.position);
                 ScaledLine.field_k = km.correctedCurrentTimeMillis(-1);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
                 TrackerModuleArchiveAccess.closeAccountSocket(true);
               }
-              wa.field_d.position = 0;
+              OutgoingPacketState.field_d.position = 0;
             }
             return;
           }
-          wa.field_d.position = 0;
+          OutgoingPacketState.field_d.position = 0;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {
@@ -42,17 +42,17 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static boolean g(byte param0) {
-        pm var1 = null;
+    final static boolean isReflectionCheckReady(byte param0) {
+        ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        pm var5 = null;
+        ReflectionCheckRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         var4 = Torquing.field_u;
         try {
-          var5 = (pm) (MouseInputHandler.field_e.beginBackward(0));
+          var5 = (ReflectionCheckRequest) (MouseInputHandler.field_e.beginBackward(0));
           var1 = var5;
           if (var1 == null) {
             return false;
@@ -82,7 +82,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         if (param0 != 0) {
           return -110;
         }
-        if (wa.field_f) {
+        if (OutgoingPacketState.field_f) {
           return -1;
         }
         if (TranslucentSpriteLayer.field_h > IntrusiveNode.field_d) {
@@ -123,7 +123,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         try {
           var4 = (ChecksummedPayloadRequest) (IntHashTable.field_f.beginBackward(0));
           if (!param0) {
-            DropTargetWidgetContainer.g((byte) -33);
+            DropTargetWidgetContainer.isReflectionCheckReady((byte) -33);
           }
           while (var4 != null) {
             l.sendChecksummedPayload(var4, param1, 1);

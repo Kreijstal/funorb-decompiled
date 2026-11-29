@@ -170,7 +170,7 @@ final class hg {
           }
           var2Lifetime12 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -56, "worldcolon");
           if (var2Lifetime12 != null) {
-            wa.field_c = SecondaryNodeDeque.a(var2Lifetime12, false);
+            OutgoingPacketState.field_c = SecondaryNodeDeque.a(var2Lifetime12, false);
           }
           var2Lifetime13 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 104, "levelcolon");
           if (null != var2Lifetime13) {

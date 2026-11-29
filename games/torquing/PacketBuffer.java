@@ -116,7 +116,7 @@ class PacketBuffer extends IntrusiveNode {
 
     final boolean verifyCrc32(int param0) {
         this.position = this.position - 4;
-        int var2 = nn.computeCrc32(7655, this.payload, 0, this.position);
+        int var2 = ArchiveClientState.computeCrc32(7655, this.payload, 0, this.position);
         if (param0 != -31017) {
           return true;
         }
@@ -639,7 +639,7 @@ class PacketBuffer extends IntrusiveNode {
         if (!param1) {
           field_l = false;
         }
-        int var3 = nn.computeCrc32(7655, this.payload, param0, this.position);
+        int var3 = ArchiveClientState.computeCrc32(7655, this.payload, param0, this.position);
         this.writeInt((byte) 60, var3);
         return var3;
     }

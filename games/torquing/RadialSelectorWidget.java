@@ -47,8 +47,8 @@ final class RadialSelectorWidget extends InteractiveWidget {
     final static void a(IntArrayReadRequest param0, byte param1, int param2) {
         IsaacPacketBuffer var3 = null;
         try {
-          var3 = wa.field_d;
-          var3.f(-58, param2);
+          var3 = OutgoingPacketState.field_d;
+          var3.writeCipheredOpcode(-58, param2);
           var3.writeByte(90, 2);
           if (param1 <= 117) {
             Random var4 = (Random) null;
@@ -120,7 +120,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           var8_int = param4 - this.field_G - (param1 + this.x);
           var9 = -this.y + (-param2 - this.field_F + param3);
           if (this.field_C * this.field_C > var9 * var9 + var8_int * var8_int) {
-            var10 = Math.atan2((double)var9, (double)var8_int) - wa.field_e;
+            var10 = Math.atan2((double)var9, (double)var8_int) - OutgoingPacketState.field_e;
             if (0.0 > var10) {
               var10 = var10 - 3.141592653589793 / (double)this.field_E;
             } else {

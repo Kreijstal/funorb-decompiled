@@ -69,7 +69,7 @@ final class ShapeRasterTextureOperation extends TextureOperation {
             return;
           }
           var4 = MatchingFieldValidator.field_o;
-          nn.bindShapeRasterTarget(param0, (byte) -114);
+          ArchiveClientState.bindShapeRasterTarget(param0, (byte) -114);
           ColorRowCache.setShapeClipBounds(0, 0, SingleChildWidgetContainer.field_A, 0, NameSuggestionsPanel.field_I);
           if (null != this.field_v) {
             for (var5 = 0; var5 < this.field_v.length; var5++) {
@@ -138,7 +138,7 @@ final class ShapeRasterTextureOperation extends TextureOperation {
                     }
                   }
                 } else {
-                  this.field_v[var4_int] = (ScaledVectorShape) ((Object) wa.readScaledCubicCurve(false, param0));
+                  this.field_v[var4_int] = (ScaledVectorShape) ((Object) OutgoingPacketState.readScaledCubicCurve(false, param0));
                 }
               }
             }

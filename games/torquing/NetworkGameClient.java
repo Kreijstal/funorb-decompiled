@@ -232,7 +232,7 @@ abstract class NetworkGameClient extends GameApplet {
         }
         if (HashNoiseTextureOperation.field_x == 3 &&
           SpriteSampleTextureOperation.areStartupUiAssetsReady((byte) 54, lp.field_a, DottedFocusRenderer.field_a, CrossGradientTextureOperation.field_v) &&
-          pg.a(true, DottedFocusRenderer.field_a)) {
+          ArchiveConnectionSupport.isArchiveFullyAvailable(true, DottedFocusRenderer.field_a)) {
           TextureSampleOperation.c(-8431868);
           mk.a(true);
           ob.field_b = MenuScreenState.field_e;
@@ -270,7 +270,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (HashNoiseTextureOperation.field_x == 11) {
           if (null != RandomLineTextureOperation.field_z && (!RandomLineTextureOperation.field_z.ensureIndexLoaded(-12749) ||
             !RandomLineTextureOperation.field_z.tryLoadAllGroups(-19375))) {
-            IsaacPacketBuffer.a(0.0f, -84, AccountNameAvailabilityValidator.a(Torquing.field_w, RandomLineTextureOperation.field_z, DelegatingCanvas.field_b, (byte) 78));
+            IsaacPacketBuffer.a(0.0f, -84, AccountNameAvailabilityValidator.formatArchiveLoadingProgress(Torquing.field_w, RandomLineTextureOperation.field_z, DelegatingCanvas.field_b, (byte) 78));
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -390,7 +390,7 @@ abstract class NetworkGameClient extends GameApplet {
                                 UrlRequest.a((byte) 60);
                                 return;
                               }
-                              nn.a("MGS1: " + ArchiveSource.a(-1), (Throwable) null, -9958);
+                              ArchiveClientState.reportClientError("MGS1: " + ArchiveSource.a(-1), (Throwable) null, -9958);
                               TrackerModuleArchiveAccess.closeAccountSocket(true);
                               return;
                             }
@@ -413,11 +413,11 @@ abstract class NetworkGameClient extends GameApplet {
               }
             }
           } else {
-            TooltipPanel.b(-109);
+            TooltipPanel.readArchiveFileKeyResponse(-109);
           }
           return;
         }
-        nn.a("MGS2: " + ArchiveSource.a(-1), (Throwable) null, -9958);
+        ArchiveClientState.reportClientError("MGS2: " + ArchiveSource.a(-1), (Throwable) null, -9958);
         TrackerModuleArchiveAccess.closeAccountSocket(true);
     }
 
@@ -449,7 +449,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (0 == var3 ||
           1 == var3) {
           if (FullscreenNoticeType.field_d[1]) {
-            StripedProgressWidget.b(2, -8190);
+            StripedProgressWidget.resendArchiveFileKeyRequests(2, -8190);
           }
           if (FullscreenNoticeType.field_d[2]) {
             HighscoreRetrySupport.resendHighscoreRequests((byte) -45, 3);
@@ -478,7 +478,7 @@ abstract class NetworkGameClient extends GameApplet {
         int var3 = (param0 & var2) != 0 ? 1 : 0;
         int var4 = -1 + oo.field_a;
         byte[] var5 = new byte[var4];
-        ScaledVectorShape.field_d.b(0, param0 + 7, var5, var4);
+        ScaledVectorShape.field_d.readCipheredBytes(0, param0 + 7, var5, var4);
         a.a(var3 != 0, SecondaryNodeDeque.a(var5, false), ip.getCurrentApplet(9), 3);
     }
 
@@ -562,7 +562,7 @@ abstract class NetworkGameClient extends GameApplet {
                 discarded$5 = this.processAccountUiActions(false, false, true);
               }
             } else {
-              pg.a((byte) -3);
+              ArchiveConnectionSupport.a((byte) -3);
             }
           }
         }
@@ -638,7 +638,7 @@ abstract class NetworkGameClient extends GameApplet {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6_ref = (Exception) (Object) decompiledCaughtException;
             var10 = (String) null;
-            nn.a((String) null, (Throwable) ((Object) var6_ref), -9958);
+            ArchiveClientState.reportClientError((String) null, (Throwable) ((Object) var6_ref), -9958);
             this.showErrorPage(10, "crash");
           }
           return;
@@ -748,7 +748,7 @@ abstract class NetworkGameClient extends GameApplet {
             LevelRun.openSupportPage(ip.getCurrentApplet(9), (byte) -126);
           }
           if (var4 == 10) {
-            wa.field_d.f(120, 17);
+            OutgoingPacketState.field_d.writeCipheredOpcode(120, 17);
           }
           if (var4 == 11) {
             LoginCredentialKind.reloadAppletPage(25530, ip.getCurrentApplet(9));
@@ -775,7 +775,7 @@ abstract class NetworkGameClient extends GameApplet {
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var5 = (Exception) (Object) decompiledCaughtException;
-              nn.a("S1", (Throwable) ((Object) var5), -9958);
+              ArchiveClientState.reportClientError("S1", (Throwable) ((Object) var5), -9958);
               var10 = (String) null;
               WidgetContainer.a((String) null, (byte) -87);
               ValidationStatusIcon.field_G = null;

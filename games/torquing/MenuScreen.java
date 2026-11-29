@@ -273,7 +273,7 @@ final class MenuScreen {
           }
           var14 = stackIn_27_0;
           stackIn_29_0 = FullscreenStatusDialog.field_Q;
-          stackIn_29_1 = wa.field_c;
+          stackIn_29_1 = OutgoingPacketState.field_c;
           stackIn_29_2 = 104;
           stackIn_29_3 = 108;
           if (param0) {
@@ -605,23 +605,23 @@ final class MenuScreen {
         int var8 = 0;
         var8 = Torquing.field_u;
         try {
-          var2_int = param1.e(8, 62);
+          var2_int = param1.readBits(8, 62);
           if (var2_int > 0) {
             throw new IllegalStateException("" + var2_int);
           }
-          var3 = IsaacPacketBuffer.a(param1, -47) ? 1 : 0;
-          var4 = IsaacPacketBuffer.a(param1, -44) ? 1 : 0;
+          var3 = IsaacPacketBuffer.readBooleanBit(param1, -47) ? 1 : 0;
+          var4 = IsaacPacketBuffer.readBooleanBit(param1, -44) ? 1 : 0;
           var5 = new VertexMesh();
-          var5.vertexCount = (short)param1.e(16, param0 ^ -191);
+          var5.vertexCount = (short)param1.readBits(16, param0 ^ -191);
           var5.vertexX = SocketJs5Transport.a(param1, 0, var5.vertexX, 16);
           var5.vertexY = SocketJs5Transport.a(param1, 0, var5.vertexY, 16);
           var5.vertexZ = SocketJs5Transport.a(param1, 0, var5.vertexZ, 16);
-          var5.field_R = (short)param1.e(16, -85);
+          var5.field_R = (short)param1.readBits(16, -85);
           var5.field_G = SocketJs5Transport.a(param1, 0, var5.field_G, 16);
           var5.field_r = SocketJs5Transport.a(param1, param0 ^ param0, var5.field_r, 16);
           var5.field_I = SocketJs5Transport.a(param1, 0, var5.field_I, 16);
           if (var3 != 0) {
-            var5.field_C = (short)param1.e(16, -105);
+            var5.field_C = (short)param1.readBits(16, -105);
             var5.field_q = SocketJs5Transport.a(param1, 0, var5.field_q, 16);
             var5.field_P = SocketJs5Transport.a(param1, 0, var5.field_P, 16);
             var5.field_a = SocketJs5Transport.a(param1, param0 - 255, var5.field_a, 16);
@@ -630,17 +630,17 @@ final class MenuScreen {
             var5.field_F = SocketJs5Transport.a(param1, 0, var5.field_F, 16);
           }
           if (var4 != 0) {
-            param1.e(16, 72);
+            param1.readBits(16, 72);
             var5.field_t = SocketJs5Transport.a(param1, 0, var5.field_t, 16);
             var5.field_s = SocketJs5Transport.a(param1, 0, var5.field_s, 16);
             var5.field_z = SocketJs5Transport.a(param1, 0, var5.field_z, 16);
             var5.field_E = SocketJs5Transport.a(param1, 0, var5.field_E, 16);
             var5.field_b = SocketJs5Transport.a(param1, param0 ^ 255, var5.field_b, 16);
           }
-          if (IsaacPacketBuffer.a(param1, -76)) {
+          if (IsaacPacketBuffer.readBooleanBit(param1, -76)) {
             var5.field_c = SocketJs5Transport.a(param1, 0, var5.field_c, 16);
           }
-          if (IsaacPacketBuffer.a(param1, -95)) {
+          if (IsaacPacketBuffer.readBooleanBit(param1, -95)) {
             var5.field_i = LoginPanel.a(112, 16, var5.field_i, param1);
             var6 = 0;
             var7 = 0;
@@ -2493,7 +2493,7 @@ final class MenuScreen {
         }
         k.a(StripedProgressWidget.field_F, 1);
         nc.a(StripedProgressWidget.field_F, true);
-        var9 = nn.field_a[this.field_h];
+        var9 = ArchiveClientState.field_a[this.field_h];
         var2_ref_af__ = var9;
         var3 = 0;
         do {
@@ -2983,7 +2983,7 @@ final class MenuScreen {
           var19 = IterableNodeHashTable.field_c;
           var20 = var19;
           if (!var20.field_k) {
-            var4 = pm.field_p;
+            var4 = ReflectionCheckRequest.field_p;
             decompiledFrameRemainder0 = (var18 != 0);
           }
           if (decompiledFrameRemainder0) {

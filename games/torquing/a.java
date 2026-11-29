@@ -146,7 +146,7 @@ final class a {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              nn.a("MGR1: " + param1, (Throwable) null, param3 ^ -9959);
+              ArchiveClientState.reportClientError("MGR1: " + param1, (Throwable) null, param3 ^ -9959);
               return;
             }
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

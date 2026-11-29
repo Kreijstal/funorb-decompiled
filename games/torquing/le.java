@@ -23,14 +23,14 @@ final class le {
           var9 = new IsaacPacketBuffer(param1.getFileByName(-125, "", "logo.fo3d"));
           var11 = var9;
           var3 = var11.readUnsignedByte((byte) -101);
-          var11.j((byte) -100);
+          var11.beginBitAccess((byte) -100);
           FrameTimer.field_d = LoginPanel.a((byte) -59, var11);
           MenuSelectionInput.field_a = new VertexMesh[var3];
           eo.field_d = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {
             MenuSelectionInput.field_a[var4] = MenuScreen.decodePackedVertexMesh(255, var9);
           }
-          var11.j(-128);
+          var11.endBitAccess(-128);
           if (param0 != 6) {
             var8 = (LevelCompletionUpdate) null;
             le.queueLevelCompletionUpdate((byte) -43, -40, (LevelCompletionUpdate) null);

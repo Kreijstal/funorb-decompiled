@@ -36,7 +36,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (param0 != 11) {
           return;
         }
-        this.showAccountCreationResult(true, pg.createAccountErrorResult(248, a.field_a, -1), (byte) -117);
+        this.showAccountCreationResult(true, ArchiveConnectionSupport.createAccountErrorResult(248, a.field_a, -1), (byte) -117);
     }
 
     final boolean advanceDialogAnimation(int param0) {

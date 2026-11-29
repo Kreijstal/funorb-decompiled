@@ -57,7 +57,7 @@ final class ScaledLine extends ScaledVectorShape {
             ConstantColorTextureOperation.field_z = ConstantColorTextureOperation.field_z + 1;
             if (fieldTemp$2 < FullscreenStatusDialog.field_P.length) {
               if (!FullscreenStatusDialog.field_P[ConstantColorTextureOperation.field_z]) {
-                r.field_b[ConstantColorTextureOperation.field_z] = nn.field_b;
+                r.field_b[ConstantColorTextureOperation.field_z] = ArchiveClientState.field_b;
                 continue;
               }
               if (ConstantColorTextureOperation.field_z != 13 &&
@@ -70,7 +70,7 @@ final class ScaledLine extends ScaledVectorShape {
                 }
                 r.field_b[ConstantColorTextureOperation.field_z] = rn.field_e;
               } else {
-                if (r.field_b[ConstantColorTextureOperation.field_z] != nn.field_b) {
+                if (r.field_b[ConstantColorTextureOperation.field_z] != ArchiveClientState.field_b) {
                   continue;
                 }
                 r.field_b[ConstantColorTextureOperation.field_z] = rn.field_e;

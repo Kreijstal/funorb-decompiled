@@ -73,7 +73,7 @@ class SpriteSampleTextureOperation extends TextureOperation {
         return this.field_y;
     }
 
-    final static String b(int param0) {
+    final static String getStartupLoadingStatus(int param0) {
         if (2 > HashNoiseTextureOperation.field_x) {
           return ip.field_c;
         }
@@ -104,7 +104,7 @@ class SpriteSampleTextureOperation extends TextureOperation {
         if (!DottedFocusRenderer.field_a.tryLoadAllGroups(-19375)) {
           return ResourceArchive.field_b + " - " + DottedFocusRenderer.field_a.getArchiveLoadPercent((byte) -32) + "%";
         }
-        return pm.field_p;
+        return ReflectionCheckRequest.field_p;
     }
 
     public static void resetStaticState(byte param0) {

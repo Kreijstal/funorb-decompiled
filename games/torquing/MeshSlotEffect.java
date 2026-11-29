@@ -68,7 +68,7 @@ final class MeshSlotEffect {
               if (!BufferedSocket.a(1, param1 - 21)) {
                 return false;
               }
-              ResizableModalDialog.field_E = ScaledVectorShape.field_d.a(true);
+              ResizableModalDialog.field_E = ScaledVectorShape.field_d.readCipheredOpcode(true);
               ScaledVectorShape.field_d.position = 0;
               oo.field_a = param0[ResizableModalDialog.field_E];
             }

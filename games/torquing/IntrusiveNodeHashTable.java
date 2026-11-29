@@ -11,7 +11,7 @@ final class IntrusiveNodeHashTable {
     static int field_f;
     private IntrusiveNode[] field_b;
 
-    final static void a(int param0) {
+    final static void returnToLoginScreen(int param0) {
         if (param0 > -57) {
           return;
         }
@@ -19,7 +19,7 @@ final class IntrusiveNodeHashTable {
           throw new IllegalStateException();
         }
         r.field_c = true;
-        cb.a(true, 73);
+        ArchiveFileKeyRequest.showLoginScreen(true, 73);
         CachedTextureProvider.field_i = 0;
     }
 

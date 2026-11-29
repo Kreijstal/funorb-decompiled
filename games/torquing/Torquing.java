@@ -182,7 +182,7 @@ public final class Torquing extends NetworkGameClient {
           MenuScreenState.clearStaticReferences((byte) -125);
           LoginCredentials.clearStaticReferences((byte) -120);
           IsaacPacketBuffer.clearStaticReferences(3);
-          nn.b(-93);
+          ArchiveClientState.clearStaticReferences(-93);
           ModalDialogHost.h((byte) 111);
           ProgressDialog.clearDeclaredStaticReferences(-7361);
           StandardContentDialog.resetStaticState(1269);
@@ -225,13 +225,13 @@ public final class Torquing extends NetworkGameClient {
           DiskArchiveRequest.clearStaticReferences(0);
           CachedArchiveSource.clearStaticReferences(-96);
           RandomAccessCacheFile.clearStaticReferences(param0 - 82);
-          pd.a(false);
+          ArchiveConnectionProgress.clearStaticReferences(false);
           ArchiveRequest.releaseDeclaredStaticReferences(param0 + 252);
           ra.resetStaticState(376);
           FullscreenStatusDialog.clearDeclaredStaticReferences(50);
           ip.clearStaticReferences(108);
           DefaultTextWidgetRenderer.clearStaticReferences(4252);
-          pg.a(47);
+          ArchiveConnectionSupport.clearStaticReferences(47);
           jb.a((byte) -124);
           VertexMesh.clearStaticReferences((byte) -81);
           qh.clearStaticReferences((byte) 39);
@@ -248,7 +248,7 @@ public final class Torquing extends NetworkGameClient {
           ByteStorage.clearStaticReferences(param0 - 110);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.a((byte) 44);
-          pm.clearStaticReferences(0);
+          ReflectionCheckRequest.clearStaticReferences(0);
           DelayedPcmStream.clearStaticReferences(-125);
           ByteArrayPoolSupport.a(-62);
           oc.clearStaticReferences(false);
@@ -349,7 +349,7 @@ public final class Torquing extends NetworkGameClient {
           in.clearStaticReferences((byte) -28);
           qf.clearStaticReferences(true);
           TrackerModuleArchiveAccess.clearStaticReferences((byte) -45);
-          wa.a(-117);
+          OutgoingPacketState.clearStaticReferences(-117);
           on.a(160);
           ah.b(param0 - 3);
           NodeHashTableIterator.clearStaticReferences(true);
@@ -357,7 +357,7 @@ public final class Torquing extends NetworkGameClient {
           HighscoreTableRequest.clearStaticReferences(107);
           HighscoreSubmission.clearStaticReferences(0);
           HighscorePlayerNameEntry.clearStaticReferences(false);
-          cb.clearStaticReferences(88);
+          ArchiveFileKeyRequest.clearStaticReferences(88);
           rf.clearStaticReferences((byte) 61);
           UnderlinedTextRenderer.clearStaticReferences((byte) 86);
           ig.clearDeclaredStaticReferences(-117);
@@ -486,7 +486,7 @@ public final class Torquing extends NetworkGameClient {
           nc.a(param1, true);
           StandardContentDialog.field_cb.drawFramedPanel((byte) -51, 0, 0);
           NormalMapTextureOperation.field_t[param1].drawWithAlpha(0, 0, 76);
-          pm.field_m[param1].drawOpaque(0, 0);
+          ReflectionCheckRequest.field_m[param1].drawOpaque(0, 0);
           MenuScreen.field_d[param1].drawWithAlpha(0, 0, 76);
           GameKeyHandler.field_a[param1].drawOpaque(0, 0);
           if (null == this.field_t) {
@@ -624,7 +624,7 @@ public final class Torquing extends NetworkGameClient {
         int var9Lifetime1Lifetime2;
         var27 = field_u;
         try {
-          nn.a(-98);
+          ArchiveClientState.a(-98);
           if (rl.field_a != null) {
             if (MonochromeRowCache.field_a == null) {
               if (ArchiveLoadStage.field_d.ensureIndexLoaded(-12749) &&
@@ -659,10 +659,10 @@ public final class Torquing extends NetworkGameClient {
                                     LoginMethod.field_b.tryLoadAllGroups(-19375)) {
                                     if (StripePatternTextureOperation.field_w > 0 && (!CrossGradientTextureOperation.field_t.ensureIndexLoaded(-12749) ||
                                       !CrossGradientTextureOperation.field_t.tryLoadAllGroups(param1 - 19273))) {
-                                      IsaacPacketBuffer.a(29.0f, -63, c.a(17, pa.field_a, "", pd.field_a, CrossGradientTextureOperation.field_t));
+                                      IsaacPacketBuffer.a(29.0f, -63, c.a(17, pa.field_a, "", ArchiveConnectionProgress.field_a, CrossGradientTextureOperation.field_t));
                                       return false;
                                     }
-                                    pm.a((byte) 80);
+                                    ReflectionCheckRequest.a((byte) 80);
                                     IsaacPacketBuffer.a(30.0f, param1 + 116, jn.field_d);
                                     this.renderFrame((byte) 73);
                                     if (!param0) {
@@ -672,7 +672,7 @@ public final class Torquing extends NetworkGameClient {
                                     LruNodeCache.resetFrameTimingHistory(param1 ^ -6539);
                                     return false;
                                   }
-                                  IsaacPacketBuffer.a(28.0f, 101, c.a(17, pa.field_a, "", pd.field_a, LoginMethod.field_b));
+                                  IsaacPacketBuffer.a(28.0f, 101, c.a(17, pa.field_a, "", ArchiveConnectionProgress.field_a, LoginMethod.field_b));
                                   return false;
                                 }
                                 IsaacPacketBuffer.a(27.0f, -72, c.a(17, SpriteSheetDecoder.field_a, "", NetworkArchiveRequest.field_A, DisplayNameSelectionPanel.field_C));
@@ -684,10 +684,10 @@ public final class Torquing extends NetworkGameClient {
                             IsaacPacketBuffer.a(23.0f, param1 ^ 41, c.a(17, NineSliceSprite.field_a, "", WidgetContainer.field_A, EmailValidationError.field_c));
                             return false;
                           }
-                          IsaacPacketBuffer.a(20.0f, param1 + 110, AccountNameAvailabilityValidator.a(pg.field_a, n.field_q, mb.field_c, (byte) 33));
+                          IsaacPacketBuffer.a(20.0f, param1 + 110, AccountNameAvailabilityValidator.formatArchiveLoadingProgress(ArchiveConnectionSupport.field_a, n.field_q, mb.field_c, (byte) 33));
                           return false;
                         }
-                        IsaacPacketBuffer.a(20.0f, 5, AccountNameAvailabilityValidator.a(pg.field_a, NameSuggestionsPanel.field_D, mb.field_c, (byte) 113));
+                        IsaacPacketBuffer.a(20.0f, 5, AccountNameAvailabilityValidator.formatArchiveLoadingProgress(ArchiveConnectionSupport.field_a, NameSuggestionsPanel.field_D, mb.field_c, (byte) 113));
                         return false;
                       }
                       IsaacPacketBuffer.a(19.0f, 28, c.a(param1 + 119, ol.field_e, "", l.field_c, TooltipPanel.field_l));
@@ -897,7 +897,7 @@ public final class Torquing extends NetworkGameClient {
               }
             }
             mk.field_b.setAsRasterTarget(param1 ^ 11);
-            pm.field_m = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -114, "", "world_title");
+            ReflectionCheckRequest.field_m = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -114, "", "world_title");
             NormalMapTextureOperation.field_t = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, param1 ^ 23, "", "world_title_shadows");
             AlternateUsernameLoginCredentials.field_k = DelegatingCanvas.a("getready", 31094, RandomBlockTextureOperation.field_v, "");
             SceneMeshBatch.field_e = SectorCacheStore.a("sprite_textures", param1 ^ 101, "", RandomBlockTextureOperation.field_v);
@@ -933,26 +933,26 @@ public final class Torquing extends NetworkGameClient {
             for (var10Lifetime3 = 0; var10Lifetime3 < 8; var10Lifetime3++) {
               ModalDialogHost.a((byte) 120, var10Lifetime3 * 640 >> 3);
             }
-            nn.field_a = new MenuLayer[12][];
+            ArchiveClientState.field_a = new MenuLayer[12][];
             var10_ref = LevelRun.createIndexedSpriteLayer(var43, 81);
             var11 = new TranslucentSpriteLayer(PlayerBall.compositeIndexedSprites(new IndexedSprite[]{var42[3], var42[2], var42[4]}, 52), 0, 0, 76);
             var44 = PlayerBall.compositeIndexedSprites(new IndexedSprite[]{var7_ref_sm, var35[2], var35[4]}, 122);
             var13 = LevelRun.createIndexedSpriteLayer(var44, param1 - 7);
-            nn.field_a[0] = new MenuLayer[]{(MenuLayer) (var10_ref), (MenuLayer) ((Object) var8_ref_ia), (MenuLayer) ((Object) var11), var13, (MenuLayer) ((Object) new TranslucentSpriteLayer(var42[0], 0, 0, 76)), LevelRun.createIndexedSpriteLayer(var35[0], -115)};
+            ArchiveClientState.field_a[0] = new MenuLayer[]{(MenuLayer) (var10_ref), (MenuLayer) ((Object) var8_ref_ia), (MenuLayer) ((Object) var11), var13, (MenuLayer) ((Object) new TranslucentSpriteLayer(var42[0], 0, 0, 76)), LevelRun.createIndexedSpriteLayer(var35[0], -115)};
             var45 = DelegatingCanvas.a("pause_title", param1 ^ -30996, RandomBlockTextureOperation.field_v, "");
-            nn.field_a[1] = new MenuLayer[]{(MenuLayer) (var10_ref), (MenuLayer) ((Object) var8_ref_ia), (MenuLayer) ((Object) var11), var13, (MenuLayer) ((Object) new TranslucentSpriteLayer(var45, 5, 5, 76)), LevelRun.createIndexedSpriteLayer(var45, FullscreenStatusDialog.bitwiseXor((int) param1, 55))};
-            nn.field_a[3] = new MenuLayer[]{(MenuLayer) ((Object) new FramedPanelLayer(102, 14, 436, 452)), ByteStorage.a("continue", "", RandomBlockTextureOperation.field_v, (byte) 4)};
-            nn.field_a[4] = new MenuLayer[]{(MenuLayer) (var10_ref), ByteStorage.a("help_bg_delta", "", RandomBlockTextureOperation.field_v, (byte) 4), (MenuLayer) ((Object) new FramedPanelLayer(27, 98, 574, 365))};
+            ArchiveClientState.field_a[1] = new MenuLayer[]{(MenuLayer) (var10_ref), (MenuLayer) ((Object) var8_ref_ia), (MenuLayer) ((Object) var11), var13, (MenuLayer) ((Object) new TranslucentSpriteLayer(var45, 5, 5, 76)), LevelRun.createIndexedSpriteLayer(var45, FullscreenStatusDialog.bitwiseXor((int) param1, 55))};
+            ArchiveClientState.field_a[3] = new MenuLayer[]{(MenuLayer) ((Object) new FramedPanelLayer(102, 14, 436, 452)), ByteStorage.a("continue", "", RandomBlockTextureOperation.field_v, (byte) 4)};
+            ArchiveClientState.field_a[4] = new MenuLayer[]{(MenuLayer) (var10_ref), ByteStorage.a("help_bg_delta", "", RandomBlockTextureOperation.field_v, (byte) 4), (MenuLayer) ((Object) new FramedPanelLayer(27, 98, 574, 365))};
             var15_ref_sm = DelegatingCanvas.a("highscore_top", 31094, RandomBlockTextureOperation.field_v, "");
-            nn.field_a[2] = new MenuLayer[]{(MenuLayer) (var10_ref), (MenuLayer) ((Object) new FramedPanelLayer(102, 108, 436, 362)), ByteStorage.a("highscore_bottom", "", RandomBlockTextureOperation.field_v, (byte) 4), (MenuLayer) ((Object) new TranslucentSpriteLayer(var15_ref_sm, 4, 4, 76)), LevelRun.createIndexedSpriteLayer(var15_ref_sm, 103)};
-            nn.field_a[5] = new MenuLayer[]{(MenuLayer) ((Object) new FramedPanelLayer(72, 82, 496, 366))};
-            nn.field_a[9] = new MenuLayer[]{(MenuLayer) ((Object) new FramedPanelLayer(27, 51, 574, 430)), ByteStorage.a("levelsel", "", RandomBlockTextureOperation.field_v, (byte) 4)};
+            ArchiveClientState.field_a[2] = new MenuLayer[]{(MenuLayer) (var10_ref), (MenuLayer) ((Object) new FramedPanelLayer(102, 108, 436, 362)), ByteStorage.a("highscore_bottom", "", RandomBlockTextureOperation.field_v, (byte) 4), (MenuLayer) ((Object) new TranslucentSpriteLayer(var15_ref_sm, 4, 4, 76)), LevelRun.createIndexedSpriteLayer(var15_ref_sm, 103)};
+            ArchiveClientState.field_a[5] = new MenuLayer[]{(MenuLayer) ((Object) new FramedPanelLayer(72, 82, 496, 366))};
+            ArchiveClientState.field_a[9] = new MenuLayer[]{(MenuLayer) ((Object) new FramedPanelLayer(27, 51, 574, 430)), ByteStorage.a("levelsel", "", RandomBlockTextureOperation.field_v, (byte) 4)};
             var16_ref_ia = new FramedPanelLayer(23, 62, 593, 402);
-            nn.field_a[6] = new MenuLayer[]{(MenuLayer) ((Object) var16_ref_ia), ByteStorage.a("achievetitle", "", RandomBlockTextureOperation.field_v, (byte) 4)};
-            nn.field_a[8] = new MenuLayer[]{(MenuLayer) ((Object) var16_ref_ia), ByteStorage.a("gameachtitle", "", RandomBlockTextureOperation.field_v, (byte) 4)};
-            nn.field_a[7] = new MenuLayer[]{(MenuLayer) ((Object) new FramedPanelLayer(35, 144, 573, 223)), (MenuLayer) ((Object) new TranslucentSpriteLayer(var42[0], 0, 0, 76)), LevelRun.createIndexedSpriteLayer(var35[0], 115)};
-            nn.field_a[10] = new MenuLayer[]{(MenuLayer) ((Object) StandardContentDialog.field_cb), (MenuLayer) ((Object) new TranslucentSpriteLayer(var42[0], 0, 0, 76)), LevelRun.createIndexedSpriteLayer(var35[0], param1 + 41), (MenuLayer) ((Object) new TranslucentSpriteLayer(MenuScreen.field_d[1], 0, 0, 76)), LevelRun.createIndexedSpriteLayer(GameKeyHandler.field_a[1], 108)};
-            nn.field_a[11] = new MenuLayer[]{(MenuLayer) ((Object) new FramedPanelLayer(11, 11, 618, 122)), (MenuLayer) ((Object) new FramedPanelLayer(11, 139, 209, 330)), (MenuLayer) ((Object) new FramedPanelLayer(226, 139, 403, 242))};
+            ArchiveClientState.field_a[6] = new MenuLayer[]{(MenuLayer) ((Object) var16_ref_ia), ByteStorage.a("achievetitle", "", RandomBlockTextureOperation.field_v, (byte) 4)};
+            ArchiveClientState.field_a[8] = new MenuLayer[]{(MenuLayer) ((Object) var16_ref_ia), ByteStorage.a("gameachtitle", "", RandomBlockTextureOperation.field_v, (byte) 4)};
+            ArchiveClientState.field_a[7] = new MenuLayer[]{(MenuLayer) ((Object) new FramedPanelLayer(35, 144, 573, 223)), (MenuLayer) ((Object) new TranslucentSpriteLayer(var42[0], 0, 0, 76)), LevelRun.createIndexedSpriteLayer(var35[0], 115)};
+            ArchiveClientState.field_a[10] = new MenuLayer[]{(MenuLayer) ((Object) StandardContentDialog.field_cb), (MenuLayer) ((Object) new TranslucentSpriteLayer(var42[0], 0, 0, 76)), LevelRun.createIndexedSpriteLayer(var35[0], param1 + 41), (MenuLayer) ((Object) new TranslucentSpriteLayer(MenuScreen.field_d[1], 0, 0, 76)), LevelRun.createIndexedSpriteLayer(GameKeyHandler.field_a[1], 108)};
+            ArchiveClientState.field_a[11] = new MenuLayer[]{(MenuLayer) ((Object) new FramedPanelLayer(11, 11, 618, 122)), (MenuLayer) ((Object) new FramedPanelLayer(11, 139, 209, 330)), (MenuLayer) ((Object) new FramedPanelLayer(226, 139, 403, 242))};
             dj.field_a = SectorCacheStore.a("menu_items_recol", -1, "", RandomBlockTextureOperation.field_v);
             ValidationStatusWidget.field_L = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, param1 ^ 31, "", "death_text");
             qd.field_c = new IndexedSprite[3];
@@ -1131,7 +1131,7 @@ public final class Torquing extends NetworkGameClient {
             CrossGradientTextureOperation.field_t != null) {
             IsaacPacketBuffer.a(40.0f, 81, StripedProgressWidget.field_D + " - 0%");
             if (cc.field_d == null) {
-              cc.field_d = fa.a(2, 13, 27375, 0);
+              cc.field_d = fa.queueArchiveFileKeyRequest(2, 13, 27375, 0);
             }
             var3_array = cc.field_d.field_j;
             if (var3_array == null) {
@@ -1761,7 +1761,7 @@ public final class Torquing extends NetworkGameClient {
           nc.a(var3_int, true);
           StandardContentDialog.field_cb.drawFramedPanel((byte) 90, 0, 0);
           NormalMapTextureOperation.field_t[var3_int].drawWithAlpha(0, 0, 76);
-          pm.field_m[var3_int].drawOpaque(0, 0);
+          ReflectionCheckRequest.field_m[var3_int].drawOpaque(0, 0);
           MenuScreen.field_d[var3_int].drawWithAlpha(0, 0, 76);
           if (param1 != 22517) {
             this.loadInterfaceFonts(-66);
@@ -1897,7 +1897,7 @@ public final class Torquing extends NetworkGameClient {
                   SocketConnector.field_f = SocketConnector.field_f & ~MeshSlotEffect.field_c.field_m;
                   fa.field_b = fa.field_b | MeshSlotEffect.field_c.field_m;
                   MeshSlotEffect.field_c = null;
-                  pm.a((byte) 102);
+                  ReflectionCheckRequest.a((byte) 102);
                   if (NineSliceSprite.field_c == 8 &&
                     SocketConnector.field_f == 0) {
                     NineSliceSprite.field_c = 2;
@@ -1947,7 +1947,7 @@ public final class Torquing extends NetworkGameClient {
                   if (on.b(160)) {
                     RangeRemapTextureOperation.a(true);
                   } else {
-                    IntrusiveNodeHashTable.a(-124);
+                    IntrusiveNodeHashTable.returnToLoginScreen(-124);
                   }
                   SectorCacheStore.field_e = SectorCacheStore.field_e | 1073741824;
                 }
@@ -2000,7 +2000,7 @@ public final class Torquing extends NetworkGameClient {
           while (MeshSlotEffect.pollSimulatedPacketDelay(ArchiveRequest.field_s, (byte) 21)) {
             this.dispatchCommonPacket((byte) -117);
           }
-          DropTargetWidgetContainer.a((byte) -115, 0);
+          DropTargetWidgetContainer.flushOutgoingClientPackets((byte) -115, 0);
           if (mk.a((byte) 38)) {
             var3Lifetime2 = this.reconnectAndResendRequests(118);
             if (var3Lifetime2 == 2 && (SpriteBase.field_h != -1 ||
@@ -2026,7 +2026,7 @@ public final class Torquing extends NetworkGameClient {
           nc.a(param1, true);
           StandardContentDialog.field_cb.drawFramedPanel((byte) -40, 0, 0);
           NormalMapTextureOperation.field_t[param1].drawWithAlpha(0, 0, 76);
-          pm.field_m[param1].drawOpaque(0, 0);
+          ReflectionCheckRequest.field_m[param1].drawOpaque(0, 0);
           MenuScreen.field_d[param1].drawWithAlpha(0, 0, 76);
           GameKeyHandler.field_a[param1].drawOpaque(0, 0);
           pa.field_e[param1].drawOpaque(0, 0);

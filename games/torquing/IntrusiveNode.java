@@ -12,7 +12,7 @@ class IntrusiveNode {
     static int[] field_b;
     static cd field_a;
 
-    final static void a(int param0, int param1, int param2, PacketBuffer param3, int param4) {
+    final static void writeUpdateHandshakeHeader(int param0, int param1, int param2, PacketBuffer param3, int param4) {
         try {
           param3.writeByte(90, 12);
           param3.writeShort(17, 124);
@@ -21,7 +21,7 @@ class IntrusiveNode {
           param3.writeByte(90, param0);
           if (param1 <= 94) {
             PacketBuffer var6 = (PacketBuffer) null;
-            IntrusiveNode.a(-127, 58, -29, (PacketBuffer) null, -68);
+            IntrusiveNode.writeUpdateHandshakeHeader(-127, 58, -29, (PacketBuffer) null, -68);
           }
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "q.GB(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
@@ -63,7 +63,7 @@ class IntrusiveNode {
         field_a = null;
         if (param0 != 92) {
           PacketBuffer var2 = (PacketBuffer) null;
-          IntrusiveNode.a(81, 94, -8, (PacketBuffer) null, -107);
+          IntrusiveNode.writeUpdateHandshakeHeader(81, 94, -8, (PacketBuffer) null, -107);
         }
     }
 

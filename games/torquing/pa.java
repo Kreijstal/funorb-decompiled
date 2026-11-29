@@ -27,7 +27,7 @@ abstract class pa {
         ArchiveIndex.field_a = stackIn_3_0;
         n.field_u = var3 & 127;
         FullscreenNoticeType.field_a = var8.readUnsignedByte((byte) -101);
-        pm.field_r = var8.readLong(9);
+        ReflectionCheckRequest.field_r = var8.readLong(9);
         if (n.field_u != 2) {
           RasterState.field_n = 0;
           oh.field_b = 0;
@@ -73,7 +73,7 @@ abstract class pa {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          nn.a("CC1", (Throwable) ((Object) var6), -9958);
+          ArchiveClientState.reportClientError("CC1", (Throwable) ((Object) var6), -9958);
           NanoFrameTimer.field_m = null;
           DelegatingCanvas.field_a = null;
           return new ChatMessage(param1);

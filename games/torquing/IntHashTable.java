@@ -43,7 +43,7 @@ final class IntHashTable {
               field_b = (String) null;
             }
             if (null == CrossedWaveMaskTextureOperation.field_E) {
-              var6_int = HslAdjustTextureOperation.a(269, param3) ? 1 : 0;
+              var6_int = HslAdjustTextureOperation.pollLobbySocketConnection(269, param3) ? 1 : 0;
               if (var6_int == 0) {
                 stackIn_9_0 = -1;
                 return stackIn_9_0;
@@ -57,10 +57,10 @@ final class IntHashTable {
                 var9 != 0) {
                 LevelEntity.field_i = MonochromeRowCache.createLoginCredentials((byte) -51, false, param0, (String) null, qd.field_e);
               }
-              wa.field_d.position = 0;
-              wa.field_d.writeByte(90, 14);
-              wa.field_d.writeByte(90, LevelEntity.field_i.getCredentialKind(false).field_a);
-              DropTargetWidgetContainer.a((byte) -122, -1);
+              OutgoingPacketState.field_d.position = 0;
+              OutgoingPacketState.field_d.writeByte(90, 14);
+              OutgoingPacketState.field_d.writeByte(90, LevelEntity.field_i.getCredentialKind(false).field_a);
+              DropTargetWidgetContainer.flushOutgoingClientPackets((byte) -122, -1);
               ef.field_a = en.field_v;
             }
             if (en.field_v == ef.field_a &&
@@ -194,11 +194,11 @@ final class IntHashTable {
               if (StripePatternTextureOperation.field_w > 0) {
                 SocketConnector.field_b = true;
               }
-              wa.field_d.a((byte) -111, TextureSampleOperation.field_s);
+              OutgoingPacketState.field_d.setCipherSeed((byte) -111, TextureSampleOperation.field_s);
               var8 = 0;
               do {
                 if (var8 >= 4) {
-                  ScaledVectorShape.field_d.a((byte) -114, TextureSampleOperation.field_s);
+                  ScaledVectorShape.field_d.setCipherSeed((byte) -114, TextureSampleOperation.field_s);
                   break;
                 }
                 TextureSampleOperation.field_s[var8] = TextureSampleOperation.field_s[var8] + 50;
@@ -435,7 +435,7 @@ final class IntHashTable {
                   var20 = param0.field_P[var18];
                   var21 = param0.field_a[var18];
                   ViewportSizingController.field_c[var18] = var20 * var12 + (var9 * var19 + var15 * var21) >> 16;
-                  pm.field_s[var18] = var13 * var20 + var19 * var10 + var21 * var16 >> 16;
+                  ReflectionCheckRequest.field_s[var18] = var13 * var20 + var19 * var10 + var21 * var16 >> 16;
                   GzipDecompressor.field_e[var18] = var21 * var17 + var11 * var19 + var14 * var20 >> 16;
                   var18++;
                   break scanLoop1;
@@ -528,7 +528,7 @@ final class IntHashTable {
               var20 = param0.field_P[var18];
               var21 = param0.field_a[var18];
               ViewportSizingController.field_c[var18] = var20 * var12 + (var9 * var19 + var15 * var21) >> 16;
-              pm.field_s[var18] = var13 * var20 + var19 * var10 + var21 * var16 >> 16;
+              ReflectionCheckRequest.field_s[var18] = var13 * var20 + var19 * var10 + var21 * var16 >> 16;
               GzipDecompressor.field_e[var18] = var21 * var17 + var11 * var19 + var14 * var20 >> 16;
               var18++;
             } while (var30 == 0);

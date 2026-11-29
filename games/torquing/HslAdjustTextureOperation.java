@@ -82,7 +82,7 @@ final class HslAdjustTextureOperation extends TextureOperation {
         return var3;
     }
 
-    final static boolean a(int param0, boolean param1) {
+    final static boolean pollLobbySocketConnection(int param0, boolean param1) {
         try {
           IsaacPacketBuffer var4 = null;
           IsaacPacketBuffer var5 = null;
@@ -93,7 +93,7 @@ final class HslAdjustTextureOperation extends TextureOperation {
             return false;
           }
           if (param0 != 269) {
-            HslAdjustTextureOperation.a(-117, true);
+            HslAdjustTextureOperation.pollLobbySocketConnection(-117, true);
           }
           long dupTemp$0 = km.correctedCurrentTimeMillis(-1);
           ScaledLine.field_k = dupTemp$0;
@@ -103,7 +103,7 @@ final class HslAdjustTextureOperation extends TextureOperation {
           } else {
             try {
               CrossedWaveMaskTextureOperation.field_E = new BufferedSocket((java.net.Socket) (rh.field_b.result), ConstantMonochromeTextureOperation.field_t);
-              wa.field_d.position = 0;
+              OutgoingPacketState.field_d.position = 0;
               var4 = ScaledVectorShape.field_d;
               var5 = var4;
               var5.position = 0;
@@ -111,8 +111,8 @@ final class HslAdjustTextureOperation extends TextureOperation {
               UrlRequest.field_d = !param1 ? -1 : -2;
               IntrusiveNodeHashTable.field_f = !param1 ? -1 : -2;
               ProceduralTextureArchive.field_h = !param1 ? -1 : -2;
-              IntrusiveNode.a(PlayerBall.field_j, 107, MonochromeRowCache.field_i, wa.field_d, SocketConnector.field_d);
-              DropTargetWidgetContainer.a((byte) -95, -1);
+              IntrusiveNode.writeUpdateHandshakeHeader(PlayerBall.field_j, 107, MonochromeRowCache.field_i, OutgoingPacketState.field_d, SocketConnector.field_d);
+              DropTargetWidgetContainer.flushOutgoingClientPackets((byte) -95, -1);
             } catch (IOException iOException) {
               ef.field_a = AlternateUsernameLoginCredentials.field_i;
             }

@@ -8,20 +8,20 @@ final class fa {
     static int field_b;
     static int field_c;
 
-    final static cb a(int param0, int param1, int param2, int param3) {
-        cb var4 = new cb();
+    final static ArchiveFileKeyRequest queueArchiveFileKeyRequest(int param0, int param1, int param2, int param3) {
+        ArchiveFileKeyRequest var4 = new ArchiveFileKeyRequest();
         if (param2 == 27375) {
           var4.field_k = param1;
           var4.field_l = param3;
           ae.field_nb.addFirst((byte) 54, var4);
-          pd.a(var4, true, param0);
+          ArchiveConnectionProgress.sendArchiveFileKeyRequest(var4, true, param0);
           return var4;
         }
-        fa.a(5, -19, -58, -17);
+        fa.queueArchiveFileKeyRequest(5, -19, -58, -17);
         var4.field_k = param1;
         var4.field_l = param3;
         ae.field_nb.addFirst((byte) 54, var4);
-        pd.a(var4, true, param0);
+        ArchiveConnectionProgress.sendArchiveFileKeyRequest(var4, true, param0);
         return var4;
     }
 

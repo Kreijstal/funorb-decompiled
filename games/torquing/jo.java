@@ -19,8 +19,8 @@ final class jo {
           if (!param0) {
             field_a = (String) null;
           }
-          var3 = wa.field_d;
-          var3.f(-121, param1);
+          var3 = OutgoingPacketState.field_d;
+          var3.writeCipheredOpcode(-121, param1);
           var3.writeByte(90, param2.field_j);
           var3.writeByte(90, param2.field_l);
         } catch (RuntimeException runtimeException) {

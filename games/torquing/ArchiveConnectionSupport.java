@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pg {
+final class ArchiveConnectionSupport {
     static String field_a;
 
     final static void a(byte param0) {
@@ -205,7 +205,7 @@ final class pg {
         }
     }
 
-    final static boolean a(boolean param0, ResourceArchive param1) {
+    final static boolean isArchiveFullyAvailable(boolean param0, ResourceArchive param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -232,45 +232,45 @@ final class pg {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != 47) {
-          pg.a(-90, (byte) 40);
+          ArchiveConnectionSupport.recordArchiveConnectionFailure(-90, (byte) 40);
         }
     }
 
-    final static int a(int param0, byte param1) {
+    final static int recordArchiveConnectionFailure(int param0, byte param1) {
         int var2;
         int var3;
         var3 = Torquing.field_u;
-        pd.field_c = 0;
+        ArchiveConnectionProgress.field_c = 0;
         EmailAvailabilityRequest.field_a = null;
         RandomLineTextureOperation.field_x = null;
         var2 = LevelObject.field_u;
         LevelObject.field_u = gi.field_c;
         if (param0 == 51) {
-          nn.field_c.field_k = 2;
+          ArchiveClientState.field_c.field_k = 2;
         } else {
           if (50 != param0) {
-            nn.field_c.field_k = 1;
+            ArchiveClientState.field_c.field_k = 1;
           } else {
-            nn.field_c.field_k = 5;
+            ArchiveClientState.field_c.field_k = 5;
           }
         }
-        nn.field_c.field_g = nn.field_c.field_g + 1;
+        ArchiveClientState.field_c.field_g = ArchiveClientState.field_c.field_g + 1;
         gi.field_c = var2;
         if (param1 >= -27) {
           field_a = (String) null;
         }
-        if (2 <= nn.field_c.field_g &&
+        if (2 <= ArchiveClientState.field_c.field_g &&
           param0 == 51) {
           return 2;
         }
-        if (2 <= nn.field_c.field_g &&
+        if (2 <= ArchiveClientState.field_c.field_g &&
           param0 == 50) {
           return 5;
         }
-        if (nn.field_c.field_g >= 4) {
+        if (ArchiveClientState.field_c.field_g >= 4) {
           return 1;
         }
         return -1;

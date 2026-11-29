@@ -49,8 +49,8 @@ final class ActiveSampleStreamNode extends IntrusiveNode {
           if (param0 != 85) {
             ActiveSampleStreamNode.clearStaticReferences(95);
           }
-          var3 = wa.field_d;
-          var3.f(-71, param1);
+          var3 = OutgoingPacketState.field_d;
+          var3.writeCipheredOpcode(-71, param1);
           var3.writeByte(90, 5);
           var3.writeByte(90, 0);
           var3.writeShort(param2.field_s, 93);

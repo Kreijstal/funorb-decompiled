@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pm extends IntrusiveNode {
+final class ReflectionCheckRequest extends IntrusiveNode {
     PlatformTask[] field_u;
     int[] field_q;
     byte[][][] field_o;
@@ -124,7 +124,7 @@ final class pm extends IntrusiveNode {
         field_m = null;
     }
 
-    pm() {
+    ReflectionCheckRequest() {
     }
 
     static {

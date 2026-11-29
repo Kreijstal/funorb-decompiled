@@ -241,7 +241,7 @@ final class PasswordValidator extends TextFieldValidator {
               }
               var4_ref_ni.unlink(0);
             } else {
-              nn.a("A1: " + ArchiveSource.a(-1), (Throwable) null, -9958);
+              ArchiveClientState.reportClientError("A1: " + ArchiveSource.a(-1), (Throwable) null, -9958);
               TrackerModuleArchiveAccess.closeAccountSocket(true);
             }
           }

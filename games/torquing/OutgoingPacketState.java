@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wa extends TrackerModuleArchiveAccess {
+final class OutgoingPacketState extends TrackerModuleArchiveAccess {
     static double field_e;
     static String field_c;
     static boolean field_f;
     static IsaacPacketBuffer field_d;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_d = null;
         field_c = null;
         if (param0 > -40) {
-          wa.a((byte) 71, -60, -21, -91, 93, 31, -101, 24, -104);
+          OutgoingPacketState.a((byte) 71, -60, -21, -91, 93, 31, -101, 24, -104);
         }
     }
 
@@ -26,7 +26,7 @@ final class wa extends TrackerModuleArchiveAccess {
         try {
           if (param0) {
             var3 = (PacketBuffer) null;
-            wa.readScaledCubicCurve(true, (PacketBuffer) null);
+            OutgoingPacketState.readScaledCubicCurve(true, (PacketBuffer) null);
           }
           stackIn_3_0 = new ScaledCubicCurve(param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readUnsignedMedium((byte) 62), param1.readUnsignedByte((byte) -101));
           return stackIn_3_0;
@@ -55,7 +55,7 @@ final class wa extends TrackerModuleArchiveAccess {
         try {
           if (!param2) {
             var7 = (PacketBuffer) null;
-            wa.readScaledCubicCurve(false, (PacketBuffer) null);
+            OutgoingPacketState.readScaledCubicCurve(false, (PacketBuffer) null);
           }
           if (param3 < param4) {
             var5_int = param3;

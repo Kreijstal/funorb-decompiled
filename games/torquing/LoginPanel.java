@@ -307,7 +307,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         RuntimeException var4 = null;
         var8 = Torquing.field_u;
         try {
-          var4_int = param3.e(param1, -90);
+          var4_int = param3.readBits(param1, -90);
           if (param0 <= 74) {
             field_J = (Sprite) null;
           }
@@ -318,15 +318,15 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             param2.length != var4_int) {
             param2 = new byte[var4_int];
           }
-          var5 = param3.e(3, 78);
-          var6 = (byte)param3.e(8, -93);
+          var5 = param3.readBits(3, 78);
+          var6 = (byte)param3.readBits(8, -93);
           if (var5 <= 0) {
             for (var7 = 0; var7 < var4_int; var7++) {
               param2[var7] = (byte)var6;
             }
           } else {
             for (var7 = 0; var4_int > var7; var7++) {
-              param2[var7] = (byte)(param3.e(var5, -58) + var6);
+              param2[var7] = (byte)(param3.readBits(var5, -58) + var6);
             }
           }
           stackIn_18_0 = (byte[]) (param2);
@@ -393,27 +393,27 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         RuntimeException decompiledCaughtException = null;
         var7 = Torquing.field_u;
         try {
-          var2_int = param1.e(8, -80);
+          var2_int = param1.readBits(8, -80);
           if (var2_int > 0) {
             stackIn_3_0 = null;
             return (jb[]) (stackIn_3_0);
           }
           var4_int = -80 / ((-20 - param0) / 36);
-          var3 = param1.e(12, -73);
+          var3 = param1.readBits(12, -73);
           var4 = new jb[var3];
           for (var5 = 0; var5 < var3; var5++) {
-            if (IsaacPacketBuffer.a(param1, -103)) {
+            if (IsaacPacketBuffer.readBooleanBit(param1, -103)) {
               var6 = new jb();
-              param1.e(24, -59);
-              param1.e(24, 55);
-              var6.field_a = param1.e(24, -85);
-              param1.e(9, -113);
-              param1.e(12, -114);
-              param1.e(12, 99);
-              param1.e(12, 97);
+              param1.readBits(24, -59);
+              param1.readBits(24, 55);
+              var6.field_a = param1.readBits(24, -85);
+              param1.readBits(9, -113);
+              param1.readBits(12, -114);
+              param1.readBits(12, 99);
+              param1.readBits(12, 97);
               var4[var5] = var6;
             } else {
-              var6_int = param1.e(AccountValidationSupport.signedBitLength(-1 + var5, 2), -64);
+              var6_int = param1.readBits(AccountValidationSupport.signedBitLength(-1 + var5, 2), -64);
               var4[var5] = var4[var6_int];
             }
           }

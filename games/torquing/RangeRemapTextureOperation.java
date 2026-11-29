@@ -64,7 +64,7 @@ final class RangeRemapTextureOperation extends TextureOperation {
           throw new IllegalStateException();
         }
         r.field_c = param0;
-        cb.a(false, -27);
+        ArchiveFileKeyRequest.showLoginScreen(false, -27);
         CachedTextureProvider.field_i = 0;
     }
 

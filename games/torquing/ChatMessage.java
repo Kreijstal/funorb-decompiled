@@ -85,7 +85,7 @@ final class ChatMessage {
         } else {
           this.field_c = null;
         }
-        this.field_g = pm.field_r;
+        this.field_g = ReflectionCheckRequest.field_r;
         this.field_a = NanoFrameTimer.field_m;
     }
 

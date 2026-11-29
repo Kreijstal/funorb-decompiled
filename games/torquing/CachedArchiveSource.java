@@ -266,9 +266,9 @@ final class CachedArchiveSource extends ArchiveSource {
           try {
             if (var5 != null &&
               var18.length > 2) {
-              nn.field_d.reset();
-              nn.field_d.update(var5, 0, var18.length - 2);
-              var6_int = (int)nn.field_d.getValue();
+              ArchiveClientState.field_d.reset();
+              ArchiveClientState.field_d.update(var5, 0, var18.length - 2);
+              var6_int = (int)ArchiveClientState.field_d.getValue();
               if (this.field_v.field_p[param0] != var6_int) {
                 throw new RuntimeException();
               }
@@ -316,9 +316,9 @@ final class CachedArchiveSource extends ArchiveSource {
         try {
           if (var5 != null &&
             var18.length > 2) {
-            nn.field_d.reset();
-            nn.field_d.update(var5, 0, -2 + var18.length);
-            var6_int = (int)nn.field_d.getValue();
+            ArchiveClientState.field_d.reset();
+            ArchiveClientState.field_d.update(var5, 0, -2 + var18.length);
+            var6_int = (int)ArchiveClientState.field_d.getValue();
             if (this.field_v.field_p[param0] != var6_int) {
               throw new RuntimeException();
             }

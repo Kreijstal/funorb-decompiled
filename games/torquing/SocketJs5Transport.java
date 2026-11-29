@@ -2298,7 +2298,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_textures");
                 if (null != var2) {
-                  pg.field_a = SecondaryNodeDeque.a(var2, false);
+                  ArchiveConnectionSupport.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_animations");
                 if (null != var2) {
@@ -2330,7 +2330,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_levels");
                 if (var2 != null) {
-                  pd.field_a = SecondaryNodeDeque.a(var2, false);
+                  ArchiveConnectionProgress.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_extradata");
                 if (var2 != null) {
@@ -3320,7 +3320,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pleasewait_dotdotdot");
                 if (var2 != null) {
-                  pm.field_p = SecondaryNodeDeque.a(var2, false);
+                  ReflectionCheckRequest.field_p = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "serviceunavailable");
                 if (var2 != null) {
@@ -3713,7 +3713,7 @@ final class SocketJs5Transport extends Js5Transport {
         int var7Lifetime1;
         var8 = Torquing.field_u;
         try {
-          var4_int = param0.e(param3, 57);
+          var4_int = param0.readBits(param3, 57);
           if (var4_int == 0) {
             stackIn_5_0 = null;
             return (short[]) (stackIn_5_0);
@@ -3724,8 +3724,8 @@ final class SocketJs5Transport extends Js5Transport {
           }
           boolean decompiledFrameCompleted0 = true;
           boolean decompiledFrameCompleted1 = true;
-          var5 = param0.e(4, -62);
-          var6 = (short)param0.e(16, -74);
+          var5 = param0.readBits(4, -62);
+          var6 = (short)param0.readBits(16, -74);
           if (param1 >= var5) {
             var7 = 0;
             while (var4_int > var7) {
@@ -3747,7 +3747,7 @@ final class SocketJs5Transport extends Js5Transport {
                 decompiledFrameCompleted0 = false;
                 break;
               }
-              stackIn_26_0[var7Lifetime1] = (short)(var6 + param0.e(var5, FullscreenStatusDialog.bitwiseXor(param1, -110)));
+              stackIn_26_0[var7Lifetime1] = (short)(var6 + param0.readBits(var5, FullscreenStatusDialog.bitwiseXor(param1, -110)));
               var7Lifetime1++;
             }
           }

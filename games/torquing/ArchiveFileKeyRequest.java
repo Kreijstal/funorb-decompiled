@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cb extends IntrusiveNode {
+final class ArchiveFileKeyRequest extends IntrusiveNode {
     int field_l;
     static HighscorePlayerNameEntry[] field_m;
     int[] field_j;
     int field_k;
 
-    final static void a(boolean param0, int param1) {
+    final static void showLoginScreen(boolean param0, int param1) {
         InvertTextureOperation.a(param0, (byte) 126, false);
         int var2 = -19 / ((28 - param1) / 43);
     }
@@ -17,7 +17,7 @@ final class cb extends IntrusiveNode {
         int var1 = 7 % ((-37 - param0) / 59);
     }
 
-    cb() {
+    ArchiveFileKeyRequest() {
     }
 
     static {

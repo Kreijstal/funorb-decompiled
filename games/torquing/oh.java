@@ -49,7 +49,7 @@ final class oh {
           var7 = -param0 + param4;
           if (var7 == 0) {
             if (var6_int != 0) {
-              wa.a(param5, param0, true, param2, param1);
+              OutgoingPacketState.a(param5, param0, true, param2, param1);
             }
             return;
           }

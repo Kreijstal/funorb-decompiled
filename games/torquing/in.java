@@ -19,7 +19,7 @@ final class in {
           RuntimeException var15_ref = null;
           try {
             ScaledVectorShape.field_d = new IsaacPacketBuffer(param5);
-            wa.field_d = new IsaacPacketBuffer(param12);
+            OutgoingPacketState.field_d = new IsaacPacketBuffer(param12);
             MonochromeRowCache.field_i = param3;
             DisplayMode.field_a = param13;
             if (param10 != 0) {

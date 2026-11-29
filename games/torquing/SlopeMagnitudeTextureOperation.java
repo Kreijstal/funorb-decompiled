@@ -30,7 +30,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
               AccountValidationSupport.updateNameSuggestionPanels(123, var4);
               qi.field_d = IndexedSpriteLayer.createAccountSuggestionsResult(0, param1);
             } else {
-              qi.field_d = pg.createAccountErrorResult(param0, param3, -1);
+              qi.field_d = ArchiveConnectionSupport.createAccountErrorResult(param0, param3, -1);
             }
           } else {
             stackIn_4_0 = 74;

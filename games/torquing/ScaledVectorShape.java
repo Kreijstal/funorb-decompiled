@@ -21,14 +21,14 @@ abstract class ScaledVectorShape {
           if (param0 != 8) {
             return;
           }
-          var1 = wa.field_d;
-          while (DropTargetWidgetContainer.g((byte) -126)) {
-            var1.f(73, 8);
+          var1 = OutgoingPacketState.field_d;
+          while (DropTargetWidgetContainer.isReflectionCheckReady((byte) -126)) {
+            var1.writeCipheredOpcode(73, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
             GameApplet.a(var1, -2933);
-            wa.field_d.backpatchByteLength((byte) 48, -var2 + var1.position);
+            OutgoingPacketState.field_d.backpatchByteLength((byte) 48, -var2 + var1.position);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
