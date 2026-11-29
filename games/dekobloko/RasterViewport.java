@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport104 {
+final class RasterViewport {
     private static int[] integerArrayState0193;
     static int integerState0651;
     private static int[] integerArrayState0194;
@@ -12,7 +12,7 @@ final class MixedSupport104 {
     static int[] integerArrayState0196;
     static int[] integerArrayState0197;
 
-    private final static void performAction1358() {
+    private final static void updateViewportCenter() {
         integerState0651 = integerState0653 / 2;
         integerState0652 = integerState0654 / 2;
     }
@@ -25,15 +25,15 @@ final class MixedSupport104 {
         integerArrayState0196 = null;
     }
 
-    final static void performAction1357() {
-        MixedSupport104.performAction1356(SoftwareRaster.integerState0282, SoftwareRaster.integerState0280, SoftwareRaster.integerState0281, SoftwareRaster.integerState0283);
+    final static void syncRasterClip() {
+        RasterViewport.setViewportBounds(SoftwareRaster.integerState0282, SoftwareRaster.integerState0280, SoftwareRaster.integerState0281, SoftwareRaster.integerState0283);
     }
 
-    private final static void performAction1356(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    private final static void setViewportBounds(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         int integerLocal1 = 0;
         integerState0653 = integerArgument3 - integerArgument1;
         integerState0654 = integerArgument4 - integerArgument2;
-        MixedSupport104.performAction1358();
+        RasterViewport.updateViewportCenter();
         if (integerArrayState0197.length < integerState0654) {
           integerArrayState0197 = new int[ArrayWidgetContainer.roundUpPowerOfTwo(-10498, integerState0654)];
         }

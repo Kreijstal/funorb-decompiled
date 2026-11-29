@@ -200,7 +200,7 @@ public final class DekoBlokoClient extends FunOrbClient {
           MixedSupport101.integerState0589 = Js5ArchiveManager.computeInteger1099((byte) -40);
           if (MixedSupport112.booleanState0166 &&
             null != AccountCreationResultPanel.midiSynthesizerState0001) {
-            AccountCreationResultPanel.midiSynthesizerState0001.performAction0686(DefaultTextWidgetRenderer.integerState0011 * 50 / 128);
+            AccountCreationResultPanel.midiSynthesizerState0001.setMasterVolume(DefaultTextWidgetRenderer.integerState0011 * 50 / 128);
             MixedSupport112.booleanState0166 = false;
           }
           if (MixedSupport020.fullscreenCanvasState0001 != null &&
@@ -1446,7 +1446,7 @@ public final class DekoBlokoClient extends FunOrbClient {
         MixedSupport100.clearStaticReferences((byte) 126);
         FullscreenStatusDialog.discardDeclaredStaticReferences(-30);
         DefaultTextWidgetRenderer.clearStaticReferences(-1);
-        MixedSupport104.clearStaticReferences();
+        RasterViewport.clearStaticReferences();
         VorbisSample.clearStaticReferences();
         NetworkSupport009.clearStaticReferences(3805);
         ClientException.performAction0364((byte) -68);
@@ -2720,11 +2720,11 @@ public final class DekoBlokoClient extends FunOrbClient {
           DraggableWidgetContainer.renderingSupport009State0005 = MixedSupport016.computeRenderingSupport0090204("", GameSession.resourceArchiveState0019, MixedSupport005.resourceArchiveState0002, (byte) 108, "arial13");
           indexedSpriteArrayLocal25 = ResizableModalDialog.computeIndexedSpriteArray1554("", MixedSupport005.resourceArchiveState0002, false, "arialbold14");
           byteArrayLocal26 = GameSession.resourceArchiveState0019.getFileByName(0, "", "arialbold14");
-          SceneWidget.renderingSupport009State0007 = AbstractSprite.computeRenderingSupport0090580(indexedSpriteArrayLocal25, 55, byteArrayLocal26);
+          SceneWidget.renderingSupport009State0007 = AbstractSprite.createBitmapFontFromGlyphSprites(indexedSpriteArrayLocal25, 55, byteArrayLocal26);
           SceneWidgetNode.renderingSupport010State0002 = RenderingSupport003.computeRenderingSupport0100569((byte) -49, 16777215, 1, indexedSpriteArrayLocal25, byteArrayLocal26, 1);
           indexedSpriteArrayLocal27 = ResizableModalDialog.computeIndexedSpriteArray1554("tinybloko", EmailFormatValidator.resourceArchiveState0008, false, "");
           byteArrayLocal28 = StandardContentDialog.resourceArchiveState0015.getFileByName(integerArgument1 ^ 0, "tinybloko", "");
-          RenderingSupport006.renderingSupport009State0003 = AbstractSprite.computeRenderingSupport0090580(indexedSpriteArrayLocal27, integerArgument1 ^ 111, byteArrayLocal28);
+          RenderingSupport006.renderingSupport009State0003 = AbstractSprite.createBitmapFontFromGlyphSprites(indexedSpriteArrayLocal27, integerArgument1 ^ 111, byteArrayLocal28);
           integerLocal29 = 0;
           while (true) {
             stackIntegerLocal11 = ~indexedSpriteArrayLocal27.length;
@@ -2767,7 +2767,7 @@ public final class DekoBlokoClient extends FunOrbClient {
             integerLocal29 = stackIntegerLocal12;
             do {
               if (integerLocal29 >= byteArrayLocal28.length) {
-                DefaultTextWidgetRenderer.renderingSupport009State0001 = AbstractSprite.computeRenderingSupport0090580(indexedSpriteArrayLocal27, integerArgument1 ^ 103, byteArrayLocal28);
+                DefaultTextWidgetRenderer.renderingSupport009State0001 = AbstractSprite.createBitmapFontFromGlyphSprites(indexedSpriteArrayLocal27, integerArgument1 ^ 103, byteArrayLocal28);
                 Framebuffer.renderingSupport010State0001 = RenderingSupport003.computeRenderingSupport0100569((byte) 100, 16694016, 2, indexedSpriteArrayLocal27, byteArrayLocal28, 1);
                 Framebuffer.renderingSupport010State0001.integerArrayArrayState0018[1] = new int[]{0, 16777215, 1};
                 break;
@@ -2822,7 +2822,7 @@ public final class DekoBlokoClient extends FunOrbClient {
               integerLocal29 = stackIntegerLocal14;
               do {
                 if (byteArrayLocal28.length <= integerLocal29) {
-                  GameApplet.renderingSupport009State0002 = AbstractSprite.computeRenderingSupport0090580(indexedSpriteArrayLocal27, 121, byteArrayLocal28);
+                  GameApplet.renderingSupport009State0002 = AbstractSprite.createBitmapFontFromGlyphSprites(indexedSpriteArrayLocal27, 121, byteArrayLocal28);
                   DefaultTextWidgetRenderer.rgbSpriteArrayState0001 = ProxyAuthenticationRequiredException.computeRgbSpriteArray0334("ui_frame_vbrick", "ui_frame_hbrick", EmailFormatValidator.resourceArchiveState0008, true, "ui_frame_corner");
                   MixedSupport094.rgbSpriteArrayState0020 = InteractiveComponent.computeRgbSpriteArray0463("ui_button_up", "", integerArgument1 ^ -95, EmailFormatValidator.resourceArchiveState0008);
                   CacheWorkQueue.rgbSpriteArrayState0016 = InteractiveComponent.computeRgbSpriteArray0463("ui_button_highlight", "", -114, EmailFormatValidator.resourceArchiveState0008);

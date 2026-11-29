@@ -25,8 +25,8 @@ final class MixedSupport087 {
             }
             if (musicTrackArgument2 != null) {
               AccountCreationResultPanel.midiSynthesizerState0001 = new MidiSynthesizer(musicTrackArgument2);
-              AccountCreationResultPanel.midiSynthesizerState0001.performAction0686(DefaultTextWidgetRenderer.integerState0011 * 50 / 128);
-              AccountCreationResultPanel.midiSynthesizerState0001.performAction0692(integerArgument1);
+              AccountCreationResultPanel.midiSynthesizerState0001.setMasterVolume(DefaultTextWidgetRenderer.integerState0011 * 50 / 128);
+              AccountCreationResultPanel.midiSynthesizerState0001.setTempoScale(integerArgument1);
               GameAssets.pcmStreamMixerState0004.addListener(AccountCreationResultPanel.midiSynthesizerState0001);
             }
             SceneWidgetNode.pcmPlayerState0002.flushAndMarkDrainCheck();

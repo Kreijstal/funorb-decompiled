@@ -1231,7 +1231,7 @@ final class GameSession {
           integerLocal3 = (250 - MixedSupport046.integerState0250 << 8) / 50;
         }
         ValidationStatus.performAction1570(true, TextFieldValidator.rgbSpriteState0077);
-        MixedSupport104.performAction1357();
+        RasterViewport.syncRasterClip();
         SoftwareRaster.clearRaster();
         GameplayControls.performAction1748(0);
         if (256 > integerLocal3) {

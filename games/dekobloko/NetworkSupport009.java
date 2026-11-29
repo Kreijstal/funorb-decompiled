@@ -55,15 +55,15 @@ final class NetworkSupport009 {
         integerLocal21 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (integerArgument15 >= 0 &&
-            integerArgument12 < MixedSupport104.integerState0654) {
+            integerArgument12 < RasterViewport.integerState0654) {
             if (0 > integerArgument11 &&
               integerArgument5 < 0 &&
               integerArgument6 < 0) {
               return;
             }
-            if (MixedSupport104.integerState0653 <= integerArgument11 &&
-              MixedSupport104.integerState0653 <= integerArgument5 &&
-              MixedSupport104.integerState0653 <= integerArgument6) {
+            if (RasterViewport.integerState0653 <= integerArgument11 &&
+              RasterViewport.integerState0653 <= integerArgument5 &&
+              RasterViewport.integerState0653 <= integerArgument6) {
               return;
             }
             if (byteArgument8 >= -32) {
@@ -200,17 +200,17 @@ final class NetworkSupport009 {
                 }
               }
               if (frameRemainderLocal44) {
-                integerLocal38 = MixedSupport104.integerArrayState0197[integerArgument12];
+                integerLocal38 = RasterViewport.integerArrayState0197[integerArgument12];
                 while (integerArgument4 > integerArgument12) {
                   integerLocal27 = integerLocal1 >> 16;
-                  if (MixedSupport104.integerState0653 > integerLocal27) {
+                  if (RasterViewport.integerState0653 > integerLocal27) {
                     integerLocal28 = -(integerLocal1 >> 16) + (integerLocal2 >> 16);
                     if (integerLocal28 != 0) {
                       integerLocal29 = (integerLocal6 - integerLocal5) / integerLocal28;
                       integerLocal30 = (-integerLocal9 + integerLocal10) / integerLocal28;
                       integerLocal31 = (-integerLocal13 + integerLocal14) / integerLocal28;
-                      if (integerLocal27 + integerLocal28 >= MixedSupport104.integerState0653) {
-                        integerLocal28 = -1 + (MixedSupport104.integerState0653 - integerLocal27);
+                      if (integerLocal27 + integerLocal28 >= RasterViewport.integerState0653) {
+                        integerLocal28 = -1 + (RasterViewport.integerState0653 - integerLocal27);
                       }
                       if (integerLocal27 >= 0) {
                         LobbyRoomRow.performAction1707(integerLocal9, integerLocal27 + integerLocal38, integerLocal30, integerLocal29, integerLocal5, integerLocal28, 9, integerArrayArgument13, integerLocal13, integerLocal31);
@@ -219,13 +219,13 @@ final class NetworkSupport009 {
                       }
                     } else {
                       if (integerLocal27 >= 0 &&
-                        integerLocal27 < MixedSupport104.integerState0653) {
+                        integerLocal27 < RasterViewport.integerState0653) {
                         LobbyRoomRow.performAction1707(integerLocal9, integerLocal27 + integerLocal38, 0, 0, integerLocal5, integerLocal28, 9, integerArrayArgument13, integerLocal13, 0);
                       }
                     }
                   }
                   integerArgument12++;
-                  if (integerArgument12 >= MixedSupport104.integerState0654) {
+                  if (integerArgument12 >= RasterViewport.integerState0654) {
                     return;
                   }
                   integerLocal2 = integerLocal2 + integerLocal4;
@@ -287,22 +287,22 @@ final class NetworkSupport009 {
               integerLocal6 = integerLocal6 + integerLocal8 * integerArgument12;
               integerArgument12 = 0;
             }
-            integerLocal32 = MixedSupport104.integerArrayState0197[integerArgument12];
+            integerLocal32 = RasterViewport.integerArrayState0197[integerArgument12];
             while (integerArgument12 < integerArgument15) {
               integerLocal33 = integerLocal1 >> 16;
-              if (MixedSupport104.integerState0653 > integerLocal33) {
+              if (RasterViewport.integerState0653 > integerLocal33) {
                 integerLocal34 = (integerLocal2 >> 16) - (integerLocal1 >> 16);
                 if (integerLocal34 == 0) {
                   if (integerLocal33 >= 0 &&
-                    MixedSupport104.integerState0653 > integerLocal33) {
+                    RasterViewport.integerState0653 > integerLocal33) {
                     LobbyRoomRow.performAction1707(integerLocal9, integerLocal33 + integerLocal32, 0, 0, integerLocal5, integerLocal34, 9, integerArrayArgument13, integerLocal13, 0);
                   }
                 } else {
                   integerLocal35 = (-integerLocal5 + integerLocal6) / integerLocal34;
                   integerLocal36 = (integerLocal10 - integerLocal9) / integerLocal34;
                   integerLocal37 = (-integerLocal13 + integerLocal14) / integerLocal34;
-                  if (MixedSupport104.integerState0653 <= integerLocal34 + integerLocal33) {
-                    integerLocal34 = -integerLocal33 + MixedSupport104.integerState0653 - 1;
+                  if (RasterViewport.integerState0653 <= integerLocal34 + integerLocal33) {
+                    integerLocal34 = -integerLocal33 + RasterViewport.integerState0653 - 1;
                   }
                   if (integerLocal33 >= 0) {
                     LobbyRoomRow.performAction1707(integerLocal9, integerLocal32 + integerLocal33, integerLocal36, integerLocal35, integerLocal5, integerLocal34, 9, integerArrayArgument13, integerLocal13, integerLocal37);
@@ -312,7 +312,7 @@ final class NetworkSupport009 {
                 }
               }
               integerArgument12++;
-              if (integerArgument12 >= MixedSupport104.integerState0654) {
+              if (integerArgument12 >= RasterViewport.integerState0654) {
                 return;
               }
               integerLocal13 = integerLocal13 + integerLocal15;

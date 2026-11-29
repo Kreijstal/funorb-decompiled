@@ -17,7 +17,7 @@ final class GameDomainSupport001 {
         try {
           rgbSpriteLocal1 = new RgbSprite(540, 140);
           ValidationStatus.performAction1570(booleanArgument1, rgbSpriteLocal1);
-          MixedSupport104.performAction1357();
+          RasterViewport.syncRasterClip();
           SoftwareRaster.clearRaster();
           MixedSupport046.integerState0250 = 0;
           GameplayControls.performAction1748(0);

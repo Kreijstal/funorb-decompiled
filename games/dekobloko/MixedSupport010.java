@@ -49,7 +49,7 @@ final class MixedSupport010 {
         int integerLocal7;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          MixedSupport104.performAction1357();
+          RasterViewport.syncRasterClip();
           MixedSupport017.integerArrayState0023 = new int[260];
           if (integerArgument1 > -113) {
             MixedSupport010.performAction0141(-59);

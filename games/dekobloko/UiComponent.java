@@ -202,7 +202,7 @@ class UiComponent extends HashNode {
         if (integerArgument3 == 0) {
           if (null == this.callbackContract004State0006) {
             if (integerArgument2 > -103) {
-              UiComponent.performAction0212(-50, -124, -49, 105, 114, (String) null, (PlatformService) null, -111, -67);
+              UiComponent.initializeArchiveNetwork(-50, -124, -49, 105, 114, (String) null, (PlatformService) null, -111, -67);
               return;
             }
             return;
@@ -210,7 +210,7 @@ class UiComponent extends HashNode {
           this.callbackContract004State0006.paintWidget(true, integerArgument1, integerArgument4, (byte) -118, this);
         }
         if (integerArgument2 > -103) {
-          UiComponent.performAction0212(-50, -124, -49, 105, 114, (String) null, (PlatformService) null, -111, -67);
+          UiComponent.initializeArchiveNetwork(-50, -124, -49, 105, 114, (String) null, (PlatformService) null, -111, -67);
           return;
         }
     }
@@ -294,7 +294,7 @@ class UiComponent extends HashNode {
         }
     }
 
-    final static void performAction0212(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, String stringArgument6, PlatformService platformServiceArgument7, int integerArgument8, int integerArgument9) {
+    final static void initializeArchiveNetwork(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, String stringArgument6, PlatformService platformServiceArgument7, int integerArgument8, int integerArgument9) {
         StartupArchiveLoadQueue.integerState0099 = integerArgument5;
         MixedSupport039.integerState0233 = integerArgument3;
         ModalDialog.platformServiceState0001 = platformServiceArgument7;
@@ -682,7 +682,7 @@ class UiComponent extends HashNode {
         gameSessionState0001 = null;
         stringState0079 = null;
         if (integerArgument1 <= 52) {
-          UiComponent.performAction0212(-104, 121, -47, 103, 95, (String) null, (PlatformService) null, -67, -90);
+          UiComponent.initializeArchiveNetwork(-104, 121, -47, 103, 95, (String) null, (PlatformService) null, -67, -90);
           return;
         }
     }

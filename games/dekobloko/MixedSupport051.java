@@ -71,9 +71,9 @@ final class MixedSupport051 {
     final static int computeInteger0603(int integerArgument1, byte byteArgument2) {
         if (byteArgument2 != -122) {
           stringState0214 = (String) null;
-          return MixedSupport104.integerArrayState0195[integerArgument1 & 2047];
+          return RasterViewport.integerArrayState0195[integerArgument1 & 2047];
         }
-        return MixedSupport104.integerArrayState0195[integerArgument1 & 2047];
+        return RasterViewport.integerArrayState0195[integerArgument1 & 2047];
     }
 
     public static void clearStaticReferences(byte byteArgument1) {

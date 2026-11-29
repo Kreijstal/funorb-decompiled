@@ -7,7 +7,7 @@ final class MixedSupport122 {
 
     final static void performAction1604(MusicTrack musicTrackArgument1, int integerArgument2) {
         try {
-          AccountCreationResultPanel.midiSynthesizerState0001.performAction0689(musicTrackArgument1, integerArgument2, 0, -1);
+          AccountCreationResultPanel.midiSynthesizerState0001.scheduleModuleTransition(musicTrackArgument1, integerArgument2, 0, -1);
           PcmPlayerService.musicTrackState0005 = musicTrackArgument1;
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "th.B(" + (musicTrackArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');

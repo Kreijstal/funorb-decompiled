@@ -93,7 +93,7 @@ final class MixedSupport052 {
         stringState0219 = null;
     }
 
-    final static IndexedSprite computeIndexedSprite0620(int integerArgument1, int[] integerArrayArgument2, IndexedSprite indexedSpriteArgument3) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(int integerArgument1, int[] integerArrayArgument2, IndexedSprite indexedSpriteArgument3) {
         IndexedSprite indexedSpriteLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         IndexedSprite stackIndexedSpriteLocal3 = null;

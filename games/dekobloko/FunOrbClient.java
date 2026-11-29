@@ -737,7 +737,7 @@ abstract class FunOrbClient extends GameApplet {
           AgeValidator.integerState0360 = this.integerState0060;
           Sprite.selectLocalizedStartupMessages(AgeValidator.integerState0360, true);
           MixedSupport063.performAction0754(integerArgument3, this.integerState0055, GzipDecompressor.platformServiceState0003, 5000, 5000, this.longState0002, AgeValidator.integerState0360, booleanArgument8, this.integerState0059, this.integerState0058, this.booleanState0007, true, this.integerState0057, this.stringState0042);
-          UiComponent.performAction0212(this.integerState0058, this.integerState0055, AgeValidator.integerState0360, integerArgument3, this.integerState0057, this.stringState0042, GzipDecompressor.platformServiceState0003, 0, this.integerState0059);
+          UiComponent.initializeArchiveNetwork(this.integerState0058, this.integerState0055, AgeValidator.integerState0360, integerArgument3, this.integerState0057, this.stringState0042, GzipDecompressor.platformServiceState0003, 0, this.integerState0059);
           MixedSupport028.initializePunctuationKeyMappings(120);
           MixedSupport127.mouseWheelInputState0001 = ResizableModalDialog.computeMouseWheelInput1558(-22);
           MixedSupport056.performAction0668(GameDomainSupport004.canvasState0001, (byte) -71);

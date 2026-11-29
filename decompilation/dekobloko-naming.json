@@ -145,7 +145,7 @@
       "to": "regionExit1",
       "evidence": "Resolved lexical label target and declaration ordinal; transfer kind and target are unchanged.",
       "confidence": "structural",
-      "renamedSymbol": "B:MidiSynthesizer.computeBoolean0691()Z#0"
+      "renamedSymbol": "B:MidiSynthesizer.advancePlaybackTick()Z#0"
     },
     {
       "symbol": "B:ia.c()Z#1",
@@ -153,7 +153,7 @@
       "to": "regionExit2",
       "evidence": "Resolved lexical label target and declaration ordinal; transfer kind and target are unchanged.",
       "confidence": "structural",
-      "renamedSymbol": "B:MidiSynthesizer.computeBoolean0691()Z#1"
+      "renamedSymbol": "B:MidiSynthesizer.advancePlaybackTick()Z#1"
     },
     {
       "symbol": "B:jk.a(IBI[B[BI)I#0",
@@ -2422,10 +2422,10 @@
     {
       "symbol": "C:qg",
       "originalName": "qg",
-      "to": "MixedSupport104",
-      "evidence": "Structural category: Utility or mixed responsibility (low); numbered category label, finer purpose unresolved.",
-      "confidence": "category",
-      "renamedSymbol": "C:MixedSupport104"
+      "to": "RasterViewport",
+      "evidence": "Tracks the clipped viewport dimensions, projection center, and offset of the first pixel on each row.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:RasterViewport"
     },
     {
       "symbol": "C:qh",
@@ -20985,7 +20985,7 @@
       "to": "integerState0653",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport104.integerState0653:I"
+      "renamedSymbol": "F:RasterViewport.integerState0653:I"
     },
     {
       "symbol": "F:qg.field_b:[I",
@@ -20993,7 +20993,7 @@
       "to": "integerArrayState0196",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport104.integerArrayState0196:[I"
+      "renamedSymbol": "F:RasterViewport.integerArrayState0196:[I"
     },
     {
       "symbol": "F:qg.field_c:I",
@@ -21001,7 +21001,7 @@
       "to": "integerState0652",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport104.integerState0652:I"
+      "renamedSymbol": "F:RasterViewport.integerState0652:I"
     },
     {
       "symbol": "F:qg.field_d:[I",
@@ -21009,7 +21009,7 @@
       "to": "integerArrayState0197",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport104.integerArrayState0197:[I"
+      "renamedSymbol": "F:RasterViewport.integerArrayState0197:[I"
     },
     {
       "symbol": "F:qg.field_e:I",
@@ -21017,7 +21017,7 @@
       "to": "integerState0654",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport104.integerState0654:I"
+      "renamedSymbol": "F:RasterViewport.integerState0654:I"
     },
     {
       "symbol": "F:qg.field_f:[I",
@@ -21025,7 +21025,7 @@
       "to": "integerArrayState0195",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport104.integerArrayState0195:[I"
+      "renamedSymbol": "F:RasterViewport.integerArrayState0195:[I"
     },
     {
       "symbol": "F:qg.field_g:I",
@@ -21033,7 +21033,7 @@
       "to": "integerState0651",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport104.integerState0651:I"
+      "renamedSymbol": "F:RasterViewport.integerState0651:I"
     },
     {
       "symbol": "F:qg.field_h:[I",
@@ -21041,7 +21041,7 @@
       "to": "integerArrayState0194",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport104.integerArrayState0194:[I"
+      "renamedSymbol": "F:RasterViewport.integerArrayState0194:[I"
     },
     {
       "symbol": "F:qg.field_i:[I",
@@ -21049,7 +21049,7 @@
       "to": "integerArrayState0193",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport104.integerArrayState0193:[I"
+      "renamedSymbol": "F:RasterViewport.integerArrayState0193:[I"
     },
     {
       "symbol": "F:qi.field_K:[Ljava/lang/String;",
@@ -60553,7 +60553,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#0"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#0"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#1",
@@ -60561,7 +60561,7 @@
       "to": "stackRenderingSupport009Local2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#1"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#1"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#10",
@@ -60569,7 +60569,7 @@
       "to": "integerArrayLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#10"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#10"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#11",
@@ -60577,7 +60577,7 @@
       "to": "integerArrayLocal12",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#11"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#11"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#12",
@@ -60585,7 +60585,7 @@
       "to": "integerArrayLocal13",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#12"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#12"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#13",
@@ -60593,7 +60593,7 @@
       "to": "byteArrayArrayLocal14",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#13"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#13"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#14",
@@ -60601,7 +60601,7 @@
       "to": "integerLocal15",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#14"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#14"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#15",
@@ -60609,7 +60609,7 @@
       "to": "integerArrayLocal16",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#15"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#15"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#16",
@@ -60617,7 +60617,7 @@
       "to": "integerArrayLocal17",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#16"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#16"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#17",
@@ -60625,7 +60625,7 @@
       "to": "integerArrayLocal18",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#17"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#17"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#18",
@@ -60633,7 +60633,7 @@
       "to": "integerArrayLocal19",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#18"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#18"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#19",
@@ -60641,7 +60641,7 @@
       "to": "integerArrayLocal20",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#19"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#19"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#2",
@@ -60649,7 +60649,7 @@
       "to": "stackRuntimeExceptionLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#2"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#2"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#20",
@@ -60657,7 +60657,7 @@
       "to": "byteArrayArrayLocal21",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#20"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#20"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#21",
@@ -60665,7 +60665,7 @@
       "to": "integerArrayLocal22",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#21"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#21"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#22",
@@ -60673,7 +60673,7 @@
       "to": "integerArrayLocal23",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#22"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#22"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#23",
@@ -60681,7 +60681,7 @@
       "to": "integerArrayLocal24",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#23"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#23"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#24",
@@ -60689,7 +60689,7 @@
       "to": "integerArrayLocal25",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#24"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#24"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#25",
@@ -60697,7 +60697,7 @@
       "to": "byteArrayArrayLocal26",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#25"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#25"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#26",
@@ -60705,7 +60705,7 @@
       "to": "caughtParameterLocal27",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#26"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#26"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#3",
@@ -60713,7 +60713,7 @@
       "to": "stackStringBuilderLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#3"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#3"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#4",
@@ -60721,7 +60721,7 @@
       "to": "stackStringLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#4"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#4"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#5",
@@ -60729,7 +60729,7 @@
       "to": "stackStringBuilderLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#5"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#5"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#6",
@@ -60737,7 +60737,7 @@
       "to": "stackStringLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#6"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#6"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#7",
@@ -60745,7 +60745,7 @@
       "to": "caughtExceptionLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#7"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#7"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#8",
@@ -60753,7 +60753,7 @@
       "to": "integerArrayLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#8"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#8"
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#9",
@@ -60761,7 +60761,7 @@
       "to": "runtimeExceptionLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#9"
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#9"
     },
     {
       "symbol": "L:gi.a(I)V#0",
@@ -61905,7 +61905,7 @@
       "to": "indexedSpriteLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#0"
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#0"
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#1",
@@ -61913,7 +61913,7 @@
       "to": "runtimeExceptionLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#1"
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#1"
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#2",
@@ -61921,7 +61921,7 @@
       "to": "stackIndexedSpriteLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#2"
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#2"
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#3",
@@ -61929,7 +61929,7 @@
       "to": "stackRuntimeExceptionLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#3"
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#3"
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#4",
@@ -61937,7 +61937,7 @@
       "to": "stackStringBuilderLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#4"
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#4"
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#5",
@@ -61945,7 +61945,7 @@
       "to": "stackStringLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#5"
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#5"
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#6",
@@ -61953,7 +61953,7 @@
       "to": "stackStringBuilderLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#6"
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#6"
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#7",
@@ -61961,7 +61961,7 @@
       "to": "stackStringLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#7"
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#7"
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#8",
@@ -61969,7 +61969,7 @@
       "to": "caughtExceptionLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#8"
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#8"
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#9",
@@ -61977,7 +61977,7 @@
       "to": "caughtParameterLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#9"
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#9"
     },
     {
       "symbol": "L:hd.a(IZLve;Ljava/lang/String;)V#0",
@@ -67425,7 +67425,7 @@
       "to": "stackRawSoundLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#0"
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#0"
     },
     {
       "symbol": "L:ia.a(IIIIII)V#1",
@@ -67433,7 +67433,7 @@
       "to": "stackIntegerLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#1"
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#1"
     },
     {
       "symbol": "L:ia.a(IIIIII)V#2",
@@ -67441,7 +67441,7 @@
       "to": "stackIntegerLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#2"
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#2"
     },
     {
       "symbol": "L:ia.a(IIIIII)V#3",
@@ -67449,7 +67449,7 @@
       "to": "stackRawPcmStreamLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#3"
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#3"
     },
     {
       "symbol": "L:ia.a(IIIIII)V#4",
@@ -67457,7 +67457,7 @@
       "to": "stackIntegerLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#4"
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#4"
     },
     {
       "symbol": "L:ia.a(IIIIII)V#5",
@@ -67465,7 +67465,7 @@
       "to": "stackRawPcmStreamLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#5"
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#5"
     },
     {
       "symbol": "L:ia.a(IIIIII)V#6",
@@ -67473,7 +67473,7 @@
       "to": "stackBooleanLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#6"
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#6"
     },
     {
       "symbol": "L:ia.a(IIIIII)V#7",
@@ -67481,7 +67481,7 @@
       "to": "caughtExceptionLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#7"
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#7"
     },
     {
       "symbol": "L:ia.a(IIIIII)V#8",
@@ -67489,7 +67489,7 @@
       "to": "rawPcmStreamLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#8"
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#8"
     },
     {
       "symbol": "L:ia.a(IIIIII)V#9",
@@ -67497,7 +67497,7 @@
       "to": "objectLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#9"
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#9"
     },
     {
       "symbol": "L:ia.a(Lmi;)I#0",
@@ -67529,7 +67529,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#0"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#0"
     },
     {
       "symbol": "L:ia.c()Z#1",
@@ -67537,7 +67537,7 @@
       "to": "integerLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#1"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#1"
     },
     {
       "symbol": "L:ia.c()Z#10",
@@ -67545,7 +67545,7 @@
       "to": "integerLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#10"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#10"
     },
     {
       "symbol": "L:ia.c()Z#11",
@@ -67553,7 +67553,7 @@
       "to": "integerLocal12",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#11"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#11"
     },
     {
       "symbol": "L:ia.c()Z#12",
@@ -67561,7 +67561,7 @@
       "to": "integerLocal13",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#12"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#12"
     },
     {
       "symbol": "L:ia.c()Z#13",
@@ -67569,7 +67569,7 @@
       "to": "integerLocal14",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#13"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#13"
     },
     {
       "symbol": "L:ia.c()Z#14",
@@ -67577,7 +67577,7 @@
       "to": "integerLocal15",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#14"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#14"
     },
     {
       "symbol": "L:ia.c()Z#15",
@@ -67585,7 +67585,7 @@
       "to": "integerLocal16",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#15"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#15"
     },
     {
       "symbol": "L:ia.c()Z#16",
@@ -67593,7 +67593,7 @@
       "to": "integerLocal17",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#16"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#16"
     },
     {
       "symbol": "L:ia.c()Z#17",
@@ -67601,7 +67601,7 @@
       "to": "integerLocal18",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#17"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#17"
     },
     {
       "symbol": "L:ia.c()Z#18",
@@ -67609,7 +67609,7 @@
       "to": "integerLocal19",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#18"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#18"
     },
     {
       "symbol": "L:ia.c()Z#19",
@@ -67617,7 +67617,7 @@
       "to": "integerLocal20",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#19"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#19"
     },
     {
       "symbol": "L:ia.c()Z#2",
@@ -67625,7 +67625,7 @@
       "to": "integerLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#2"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#2"
     },
     {
       "symbol": "L:ia.c()Z#20",
@@ -67633,7 +67633,7 @@
       "to": "integerLocal21",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#20"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#20"
     },
     {
       "symbol": "L:ia.c()Z#21",
@@ -67641,7 +67641,7 @@
       "to": "integerLocal22",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#21"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#21"
     },
     {
       "symbol": "L:ia.c()Z#22",
@@ -67649,7 +67649,7 @@
       "to": "integerLocal23",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#22"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#22"
     },
     {
       "symbol": "L:ia.c()Z#23",
@@ -67657,7 +67657,7 @@
       "to": "integerLocal24",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#23"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#23"
     },
     {
       "symbol": "L:ia.c()Z#24",
@@ -67665,7 +67665,7 @@
       "to": "integerLocal25",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#24"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#24"
     },
     {
       "symbol": "L:ia.c()Z#25",
@@ -67673,7 +67673,7 @@
       "to": "integerLocal26",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#25"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#25"
     },
     {
       "symbol": "L:ia.c()Z#3",
@@ -67681,7 +67681,7 @@
       "to": "integerLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#3"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#3"
     },
     {
       "symbol": "L:ia.c()Z#4",
@@ -67689,7 +67689,7 @@
       "to": "integerLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#4"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#4"
     },
     {
       "symbol": "L:ia.c()Z#5",
@@ -67697,7 +67697,7 @@
       "to": "integerLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#5"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#5"
     },
     {
       "symbol": "L:ia.c()Z#6",
@@ -67705,7 +67705,7 @@
       "to": "integerLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#6"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#6"
     },
     {
       "symbol": "L:ia.c()Z#7",
@@ -67713,7 +67713,7 @@
       "to": "integerLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#7"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#7"
     },
     {
       "symbol": "L:ia.c()Z#8",
@@ -67721,7 +67721,7 @@
       "to": "integerLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#8"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#8"
     },
     {
       "symbol": "L:ia.c()Z#9",
@@ -67729,7 +67729,7 @@
       "to": "integerLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#9"
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#9"
     },
     {
       "symbol": "L:ia.d()V#0",
@@ -67737,7 +67737,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0693()V#0"
+      "renamedSymbol": "L:MidiSynthesizer.resetPlaybackState()V#0"
     },
     {
       "symbol": "L:ia.d()V#1",
@@ -67745,7 +67745,7 @@
       "to": "integerLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0693()V#1"
+      "renamedSymbol": "L:MidiSynthesizer.resetPlaybackState()V#1"
     },
     {
       "symbol": "L:ia.d()V#2",
@@ -67753,7 +67753,7 @@
       "to": "integerLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0693()V#2"
+      "renamedSymbol": "L:MidiSynthesizer.resetPlaybackState()V#2"
     },
     {
       "symbol": "L:ib.<init>(Lka;Lln;)V#0",
@@ -118369,7 +118369,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport104.<initializer>()V#0"
+      "renamedSymbol": "L:RasterViewport.<initializer>()V#0"
     },
     {
       "symbol": "L:qg.<initializer>()V#1",
@@ -118377,7 +118377,7 @@
       "to": "integerLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport104.<initializer>()V#1"
+      "renamedSymbol": "L:RasterViewport.<initializer>()V#1"
     },
     {
       "symbol": "L:qg.<initializer>()V#2",
@@ -118385,7 +118385,7 @@
       "to": "integerLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport104.<initializer>()V#2"
+      "renamedSymbol": "L:RasterViewport.<initializer>()V#2"
     },
     {
       "symbol": "L:qg.a(IIII)V#0",
@@ -118393,7 +118393,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport104.performAction1356(IIII)V#0"
+      "renamedSymbol": "L:RasterViewport.setViewportBounds(IIII)V#0"
     },
     {
       "symbol": "L:qg.a(IIII)V#1",
@@ -118401,7 +118401,7 @@
       "to": "integerLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport104.performAction1356(IIII)V#1"
+      "renamedSymbol": "L:RasterViewport.setViewportBounds(IIII)V#1"
     },
     {
       "symbol": "L:qi.a(FILjava/lang/String;)V#0",
@@ -149150,10 +149150,10 @@
     {
       "symbol": "M:ce.a(IIIIILjava/lang/String;Lfd;II)V",
       "originalName": "a",
-      "to": "performAction0212",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V"
+      "to": "initializeArchiveNetwork",
+      "evidence": "Source-purpose review: Stores the archive service settings and constructs its request and source managers.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V"
     },
     {
       "symbol": "M:ce.a(IIILce;II)V",
@@ -152662,10 +152662,10 @@
     {
       "symbol": "M:gg.a([Lpi;I[B)Llm;",
       "originalName": "a",
-      "to": "computeRenderingSupport0090580",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;"
+      "to": "createBitmapFontFromGlyphSprites",
+      "evidence": "Source-purpose review: Extracts glyph dimensions and coverage from the 256 indexed sprites and pairs them with the supplied metrics.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;"
     },
     {
       "symbol": "M:gg.b(II)I",
@@ -153038,10 +153038,10 @@
     {
       "symbol": "M:hc.a(I[ILpi;)Lpi;",
       "originalName": "a",
-      "to": "computeIndexedSprite0620",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;"
+      "to": "copyIndexedSpriteWithPalette",
+      "evidence": "Source-purpose review: Creates a sprite with the original dimensions and pixels and the replacement palette.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;"
     },
     {
       "symbol": "M:hd.a(I)V",
@@ -153806,26 +153806,26 @@
     {
       "symbol": "M:ia.a(I)V",
       "originalName": "a",
-      "to": "performAction0686",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0686(I)V"
+      "to": "setMasterVolume",
+      "evidence": "Source-purpose review: Stores the global multiplier used when ramping every channel’s sample gain.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MidiSynthesizer.setMasterVolume(I)V"
     },
     {
       "symbol": "M:ia.a(III)V",
       "originalName": "a",
-      "to": "performAction0687",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0687(III)V"
+      "to": "rampChannelVolumeAndPan",
+      "evidence": "Source-purpose review: Clamps channel volume and pan and ramps the active sample to those values.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MidiSynthesizer.rampChannelVolumeAndPan(III)V"
     },
     {
       "symbol": "M:ia.a(IIIIII)V",
       "originalName": "a",
-      "to": "performAction0688",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0688(IIIIII)V"
+      "to": "startChannelSample",
+      "evidence": "Source-purpose review: Retires the old stream, creates the replacement sample stream and applies its gain and pan.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MidiSynthesizer.startChannelSample(IIIIII)V"
     },
     {
       "symbol": "M:ia.a(Lmi;)I",
@@ -153838,10 +153838,10 @@
     {
       "symbol": "M:ia.a(Lui;III)V",
       "originalName": "a",
-      "to": "performAction0689",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0689(LMusicTrack;III)V"
+      "to": "scheduleModuleTransition",
+      "evidence": "Source-purpose review: Retains the requested module and the parameters for the upcoming transition.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MidiSynthesizer.scheduleModuleTransition(LMusicTrack;III)V"
     },
     {
       "symbol": "M:ia.b()V",
@@ -153854,50 +153854,50 @@
     {
       "symbol": "M:ia.b(II)V",
       "originalName": "b",
-      "to": "performAction0690",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0690(II)V"
+      "to": "setChannelPlaybackRate",
+      "evidence": "Source-purpose review: Updates the sample playback step using the current mixer sample rate.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MidiSynthesizer.setChannelPlaybackRate(II)V"
     },
     {
       "symbol": "M:ia.c()Z",
       "originalName": "c",
-      "to": "computeBoolean0691",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MidiSynthesizer.computeBoolean0691()Z"
+      "to": "advancePlaybackTick",
+      "evidence": "Source-purpose review: Advances module row and channel effects, updates the sample streams and reports the sequencer state.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MidiSynthesizer.advancePlaybackTick()Z"
     },
     {
       "symbol": "M:ia.c(I)V",
       "originalName": "c",
-      "to": "performAction0692",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0692(I)V"
+      "to": "setTempoScale",
+      "evidence": "Source-purpose review: Stores the multiplier in the denominator of the tracker tick duration calculation.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MidiSynthesizer.setTempoScale(I)V"
     },
     {
       "symbol": "M:ia.d()V",
       "originalName": "d",
-      "to": "performAction0693",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0693()V"
+      "to": "resetPlaybackState",
+      "evidence": "Source-purpose review: Restores the module’s timing defaults and resets per-channel sequencer state.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MidiSynthesizer.resetPlaybackState()V"
     },
     {
       "symbol": "M:ia.d(I)V",
       "originalName": "d",
-      "to": "performAction0694",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0694(I)V"
+      "to": "fadeOutChannel",
+      "evidence": "Source-purpose review: Starts the current sample’s fade-out and clears the channel’s active stream reference.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MidiSynthesizer.fadeOutChannel(I)V"
     },
     {
       "symbol": "M:ia.e()V",
       "originalName": "e",
-      "to": "performAction0695",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0695()V"
+      "to": "allocateChannelState",
+      "evidence": "Source-purpose review: Allocates tracker playback arrays sized by the loaded module’s channel count.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MidiSynthesizer.allocateChannelState()V"
     },
     {
       "symbol": "M:ia.f()V",
@@ -161249,31 +161249,31 @@
       "to": "clearStaticReferences",
       "evidence": "Reviewed complete statement classification and resolved field bindings: 5 null writes to 5 own static reference fields; only parameter guards, returns and braces otherwise. Preserve partial/duplicate cleanup and write order. Published pre-rename body SHA256 40a8df05ac6b0844a9c051e23f86d43db97b546faf3ccf6e6d905f1d37afca4e.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:MixedSupport104.clearStaticReferences()V"
+      "renamedSymbol": "M:RasterViewport.clearStaticReferences()V"
     },
     {
       "symbol": "M:qg.a(IIII)V",
       "originalName": "a",
-      "to": "performAction1356",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport104.performAction1356(IIII)V"
+      "to": "setViewportBounds",
+      "evidence": "Source-purpose review: Stores the clip dimensions and derives row offsets using the global raster stride.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:RasterViewport.setViewportBounds(IIII)V"
     },
     {
       "symbol": "M:qg.b()V",
       "originalName": "b",
-      "to": "performAction1357",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport104.performAction1357()V"
+      "to": "syncRasterClip",
+      "evidence": "Source-purpose review: Refreshes the projection viewport from the current software raster clip.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:RasterViewport.syncRasterClip()V"
     },
     {
       "symbol": "M:qg.c()V",
       "originalName": "c",
-      "to": "performAction1358",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport104.performAction1358()V"
+      "to": "updateViewportCenter",
+      "evidence": "Source-purpose review: Sets the horizontal and vertical projection center from the current viewport dimensions.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:RasterViewport.updateViewportCenter()V"
     },
     {
       "symbol": "M:qh.a(ILrk;)V",
@@ -171745,7 +171745,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#0"
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#0"
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#1",
@@ -171753,7 +171753,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#1"
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#1"
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#2",
@@ -171761,7 +171761,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#2"
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#2"
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#3",
@@ -171769,7 +171769,7 @@
       "to": "integerArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#3"
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#3"
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#4",
@@ -171777,7 +171777,7 @@
       "to": "integerArgument5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#4"
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#4"
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#5",
@@ -171785,7 +171785,7 @@
       "to": "stringArgument6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#5"
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#5"
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#6",
@@ -171793,7 +171793,7 @@
       "to": "platformServiceArgument7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#6"
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#6"
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#7",
@@ -171801,7 +171801,7 @@
       "to": "integerArgument8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#7"
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#7"
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#8",
@@ -171809,7 +171809,7 @@
       "to": "integerArgument9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#8"
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#8"
     },
     {
       "symbol": "P:ce.a(IIILce;II)V#0",
@@ -183329,7 +183329,7 @@
       "to": "indexedSpriteArrayArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#0"
+      "renamedSymbol": "P:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#0"
     },
     {
       "symbol": "P:gg.a([Lpi;I[B)Llm;#1",
@@ -183337,7 +183337,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#1"
+      "renamedSymbol": "P:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#1"
     },
     {
       "symbol": "P:gg.a([Lpi;I[B)Llm;#2",
@@ -183345,7 +183345,7 @@
       "to": "byteArrayArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#2"
+      "renamedSymbol": "P:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#2"
     },
     {
       "symbol": "P:gg.b(II)I#0",
@@ -184561,7 +184561,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#0"
+      "renamedSymbol": "P:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#0"
     },
     {
       "symbol": "P:hc.a(I[ILpi;)Lpi;#1",
@@ -184569,7 +184569,7 @@
       "to": "integerArrayArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#1"
+      "renamedSymbol": "P:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#1"
     },
     {
       "symbol": "P:hc.a(I[ILpi;)Lpi;#2",
@@ -184577,7 +184577,7 @@
       "to": "indexedSpriteArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#2"
+      "renamedSymbol": "P:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#2"
     },
     {
       "symbol": "P:hd.a(I)V#0",
@@ -186849,7 +186849,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0686(I)V#0"
+      "renamedSymbol": "P:MidiSynthesizer.setMasterVolume(I)V#0"
     },
     {
       "symbol": "P:ia.a(III)V#0",
@@ -186857,7 +186857,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0687(III)V#0"
+      "renamedSymbol": "P:MidiSynthesizer.rampChannelVolumeAndPan(III)V#0"
     },
     {
       "symbol": "P:ia.a(III)V#1",
@@ -186865,7 +186865,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0687(III)V#1"
+      "renamedSymbol": "P:MidiSynthesizer.rampChannelVolumeAndPan(III)V#1"
     },
     {
       "symbol": "P:ia.a(III)V#2",
@@ -186873,7 +186873,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0687(III)V#2"
+      "renamedSymbol": "P:MidiSynthesizer.rampChannelVolumeAndPan(III)V#2"
     },
     {
       "symbol": "P:ia.a(IIIIII)V#0",
@@ -186881,7 +186881,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0688(IIIIII)V#0"
+      "renamedSymbol": "P:MidiSynthesizer.startChannelSample(IIIIII)V#0"
     },
     {
       "symbol": "P:ia.a(IIIIII)V#1",
@@ -186889,7 +186889,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0688(IIIIII)V#1"
+      "renamedSymbol": "P:MidiSynthesizer.startChannelSample(IIIIII)V#1"
     },
     {
       "symbol": "P:ia.a(IIIIII)V#2",
@@ -186897,7 +186897,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0688(IIIIII)V#2"
+      "renamedSymbol": "P:MidiSynthesizer.startChannelSample(IIIIII)V#2"
     },
     {
       "symbol": "P:ia.a(IIIIII)V#3",
@@ -186905,7 +186905,7 @@
       "to": "integerArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0688(IIIIII)V#3"
+      "renamedSymbol": "P:MidiSynthesizer.startChannelSample(IIIIII)V#3"
     },
     {
       "symbol": "P:ia.a(IIIIII)V#4",
@@ -186913,7 +186913,7 @@
       "to": "integerArgument5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0688(IIIIII)V#4"
+      "renamedSymbol": "P:MidiSynthesizer.startChannelSample(IIIIII)V#4"
     },
     {
       "symbol": "P:ia.a(IIIIII)V#5",
@@ -186921,7 +186921,7 @@
       "to": "integerArgument6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0688(IIIIII)V#5"
+      "renamedSymbol": "P:MidiSynthesizer.startChannelSample(IIIIII)V#5"
     },
     {
       "symbol": "P:ia.a(Lmi;)I#0",
@@ -186937,7 +186937,7 @@
       "to": "musicTrackArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0689(LMusicTrack;III)V#0"
+      "renamedSymbol": "P:MidiSynthesizer.scheduleModuleTransition(LMusicTrack;III)V#0"
     },
     {
       "symbol": "P:ia.a(Lui;III)V#1",
@@ -186945,7 +186945,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0689(LMusicTrack;III)V#1"
+      "renamedSymbol": "P:MidiSynthesizer.scheduleModuleTransition(LMusicTrack;III)V#1"
     },
     {
       "symbol": "P:ia.a(Lui;III)V#2",
@@ -186953,7 +186953,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0689(LMusicTrack;III)V#2"
+      "renamedSymbol": "P:MidiSynthesizer.scheduleModuleTransition(LMusicTrack;III)V#2"
     },
     {
       "symbol": "P:ia.a(Lui;III)V#3",
@@ -186961,7 +186961,7 @@
       "to": "integerArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0689(LMusicTrack;III)V#3"
+      "renamedSymbol": "P:MidiSynthesizer.scheduleModuleTransition(LMusicTrack;III)V#3"
     },
     {
       "symbol": "P:ia.b(II)V#0",
@@ -186969,7 +186969,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0690(II)V#0"
+      "renamedSymbol": "P:MidiSynthesizer.setChannelPlaybackRate(II)V#0"
     },
     {
       "symbol": "P:ia.b(II)V#1",
@@ -186977,7 +186977,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0690(II)V#1"
+      "renamedSymbol": "P:MidiSynthesizer.setChannelPlaybackRate(II)V#1"
     },
     {
       "symbol": "P:ia.c(I)V#0",
@@ -186985,7 +186985,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0692(I)V#0"
+      "renamedSymbol": "P:MidiSynthesizer.setTempoScale(I)V#0"
     },
     {
       "symbol": "P:ia.d(I)V#0",
@@ -186993,7 +186993,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0694(I)V#0"
+      "renamedSymbol": "P:MidiSynthesizer.fadeOutChannel(I)V#0"
     },
     {
       "symbol": "P:ib.<init>(Lka;Lln;)V#0",
@@ -209121,7 +209121,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport104.performAction1356(IIII)V#0"
+      "renamedSymbol": "P:RasterViewport.setViewportBounds(IIII)V#0"
     },
     {
       "symbol": "P:qg.a(IIII)V#1",
@@ -209129,7 +209129,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport104.performAction1356(IIII)V#1"
+      "renamedSymbol": "P:RasterViewport.setViewportBounds(IIII)V#1"
     },
     {
       "symbol": "P:qg.a(IIII)V#2",
@@ -209137,7 +209137,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport104.performAction1356(IIII)V#2"
+      "renamedSymbol": "P:RasterViewport.setViewportBounds(IIII)V#2"
     },
     {
       "symbol": "P:qg.a(IIII)V#3",
@@ -209145,7 +209145,7 @@
       "to": "integerArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport104.performAction1356(IIII)V#3"
+      "renamedSymbol": "P:RasterViewport.setViewportBounds(IIII)V#3"
     },
     {
       "symbol": "P:qh.a(ILrk;)V#0",
@@ -222778,7 +222778,7 @@
     },
     {
       "symbol": "B:ia.c()Z#0",
-      "renamedSymbol": "B:MidiSynthesizer.computeBoolean0691()Z#0",
+      "renamedSymbol": "B:MidiSynthesizer.advancePlaybackTick()Z#0",
       "originalName": "L55",
       "renamedName": "regionExit1",
       "declaration": {
@@ -222789,7 +222789,7 @@
     },
     {
       "symbol": "B:ia.c()Z#1",
-      "renamedSymbol": "B:MidiSynthesizer.computeBoolean0691()Z#1",
+      "renamedSymbol": "B:MidiSynthesizer.advancePlaybackTick()Z#1",
       "originalName": "L98",
       "renamedName": "regionExit2",
       "declaration": {
@@ -225913,9 +225913,9 @@
     },
     {
       "symbol": "C:qg",
-      "renamedSymbol": "C:MixedSupport104",
+      "renamedSymbol": "C:RasterViewport",
       "originalName": "qg",
-      "renamedName": "MixedSupport104",
+      "renamedName": "RasterViewport",
       "declaration": {
         "file": "qg.java",
         "start": 50,
@@ -251433,7 +251433,7 @@
     },
     {
       "symbol": "F:qg.field_a:I",
-      "renamedSymbol": "F:MixedSupport104.integerState0653:I",
+      "renamedSymbol": "F:RasterViewport.integerState0653:I",
       "originalName": "field_a",
       "renamedName": "integerState0653",
       "declaration": {
@@ -251444,7 +251444,7 @@
     },
     {
       "symbol": "F:qg.field_b:[I",
-      "renamedSymbol": "F:MixedSupport104.integerArrayState0196:[I",
+      "renamedSymbol": "F:RasterViewport.integerArrayState0196:[I",
       "originalName": "field_b",
       "renamedName": "integerArrayState0196",
       "declaration": {
@@ -251455,7 +251455,7 @@
     },
     {
       "symbol": "F:qg.field_c:I",
-      "renamedSymbol": "F:MixedSupport104.integerState0652:I",
+      "renamedSymbol": "F:RasterViewport.integerState0652:I",
       "originalName": "field_c",
       "renamedName": "integerState0652",
       "declaration": {
@@ -251466,7 +251466,7 @@
     },
     {
       "symbol": "F:qg.field_d:[I",
-      "renamedSymbol": "F:MixedSupport104.integerArrayState0197:[I",
+      "renamedSymbol": "F:RasterViewport.integerArrayState0197:[I",
       "originalName": "field_d",
       "renamedName": "integerArrayState0197",
       "declaration": {
@@ -251477,7 +251477,7 @@
     },
     {
       "symbol": "F:qg.field_e:I",
-      "renamedSymbol": "F:MixedSupport104.integerState0654:I",
+      "renamedSymbol": "F:RasterViewport.integerState0654:I",
       "originalName": "field_e",
       "renamedName": "integerState0654",
       "declaration": {
@@ -251488,7 +251488,7 @@
     },
     {
       "symbol": "F:qg.field_f:[I",
-      "renamedSymbol": "F:MixedSupport104.integerArrayState0195:[I",
+      "renamedSymbol": "F:RasterViewport.integerArrayState0195:[I",
       "originalName": "field_f",
       "renamedName": "integerArrayState0195",
       "declaration": {
@@ -251499,7 +251499,7 @@
     },
     {
       "symbol": "F:qg.field_g:I",
-      "renamedSymbol": "F:MixedSupport104.integerState0651:I",
+      "renamedSymbol": "F:RasterViewport.integerState0651:I",
       "originalName": "field_g",
       "renamedName": "integerState0651",
       "declaration": {
@@ -251510,7 +251510,7 @@
     },
     {
       "symbol": "F:qg.field_h:[I",
-      "renamedSymbol": "F:MixedSupport104.integerArrayState0194:[I",
+      "renamedSymbol": "F:RasterViewport.integerArrayState0194:[I",
       "originalName": "field_h",
       "renamedName": "integerArrayState0194",
       "declaration": {
@@ -251521,7 +251521,7 @@
     },
     {
       "symbol": "F:qg.field_i:[I",
-      "renamedSymbol": "F:MixedSupport104.integerArrayState0193:[I",
+      "renamedSymbol": "F:RasterViewport.integerArrayState0193:[I",
       "originalName": "field_i",
       "renamedName": "integerArrayState0193",
       "declaration": {
@@ -278020,7 +278020,7 @@
     },
     {
       "symbol": "L:ce.a(IIIIILjava/lang/String;Lfd;II)V#0",
-      "renamedSymbol": "L:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#0",
+      "renamedSymbol": "L:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -307302,7 +307302,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#0",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#0",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#0",
       "originalName": "var8",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -307313,7 +307313,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#1",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#1",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#1",
       "originalName": "stackIn_10_0",
       "renamedName": "stackRenderingSupport009Local2",
       "declaration": {
@@ -307324,7 +307324,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#10",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#10",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#10",
       "originalName": "var4",
       "renamedName": "integerArrayLocal11",
       "declaration": {
@@ -307335,7 +307335,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#11",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#11",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#11",
       "originalName": "var5",
       "renamedName": "integerArrayLocal12",
       "declaration": {
@@ -307346,7 +307346,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#12",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#12",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#12",
       "originalName": "var6",
       "renamedName": "integerArrayLocal13",
       "declaration": {
@@ -307357,7 +307357,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#13",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#13",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#13",
       "originalName": "var7",
       "renamedName": "byteArrayArrayLocal14",
       "declaration": {
@@ -307368,7 +307368,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#14",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#14",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#14",
       "originalName": "var9",
       "renamedName": "integerLocal15",
       "declaration": {
@@ -307379,7 +307379,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#15",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#15",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#15",
       "originalName": "var10",
       "renamedName": "integerArrayLocal16",
       "declaration": {
@@ -307390,7 +307390,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#16",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#16",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#16",
       "originalName": "var11",
       "renamedName": "integerArrayLocal17",
       "declaration": {
@@ -307401,7 +307401,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#17",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#17",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#17",
       "originalName": "var12",
       "renamedName": "integerArrayLocal18",
       "declaration": {
@@ -307412,7 +307412,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#18",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#18",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#18",
       "originalName": "var13",
       "renamedName": "integerArrayLocal19",
       "declaration": {
@@ -307423,7 +307423,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#19",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#19",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#19",
       "originalName": "var14",
       "renamedName": "integerArrayLocal20",
       "declaration": {
@@ -307434,7 +307434,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#2",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#2",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#2",
       "originalName": "stackIn_13_0",
       "renamedName": "stackRuntimeExceptionLocal3",
       "declaration": {
@@ -307445,7 +307445,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#20",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#20",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#20",
       "originalName": "var15",
       "renamedName": "byteArrayArrayLocal21",
       "declaration": {
@@ -307456,7 +307456,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#21",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#21",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#21",
       "originalName": "var16",
       "renamedName": "integerArrayLocal22",
       "declaration": {
@@ -307467,7 +307467,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#22",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#22",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#22",
       "originalName": "var17",
       "renamedName": "integerArrayLocal23",
       "declaration": {
@@ -307478,7 +307478,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#23",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#23",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#23",
       "originalName": "var18",
       "renamedName": "integerArrayLocal24",
       "declaration": {
@@ -307489,7 +307489,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#24",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#24",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#24",
       "originalName": "var19",
       "renamedName": "integerArrayLocal25",
       "declaration": {
@@ -307500,7 +307500,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#25",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#25",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#25",
       "originalName": "var20",
       "renamedName": "byteArrayArrayLocal26",
       "declaration": {
@@ -307511,7 +307511,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#26",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#26",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#26",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal27",
       "declaration": {
@@ -307522,7 +307522,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#3",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#3",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#3",
       "originalName": "stackIn_13_1",
       "renamedName": "stackStringBuilderLocal4",
       "declaration": {
@@ -307533,7 +307533,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#4",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#4",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#4",
       "originalName": "stackIn_14_2",
       "renamedName": "stackStringLocal5",
       "declaration": {
@@ -307544,7 +307544,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#5",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#5",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#5",
       "originalName": "stackIn_16_1",
       "renamedName": "stackStringBuilderLocal6",
       "declaration": {
@@ -307555,7 +307555,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#6",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#6",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#6",
       "originalName": "stackIn_17_2",
       "renamedName": "stackStringLocal7",
       "declaration": {
@@ -307566,7 +307566,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#7",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#7",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#7",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal8",
       "declaration": {
@@ -307577,7 +307577,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#8",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#8",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#8",
       "originalName": "var3",
       "renamedName": "integerArrayLocal9",
       "declaration": {
@@ -307588,7 +307588,7 @@
     },
     {
       "symbol": "L:gg.a([Lpi;I[B)Llm;#9",
-      "renamedSymbol": "L:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#9",
+      "renamedSymbol": "L:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#9",
       "originalName": "var3_ref",
       "renamedName": "runtimeExceptionLocal10",
       "declaration": {
@@ -309370,7 +309370,7 @@
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#0",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#0",
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#0",
       "originalName": "var3",
       "renamedName": "indexedSpriteLocal1",
       "declaration": {
@@ -309381,7 +309381,7 @@
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#1",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#1",
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#1",
       "originalName": "var3_ref",
       "renamedName": "runtimeExceptionLocal2",
       "declaration": {
@@ -309392,7 +309392,7 @@
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#2",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#2",
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#2",
       "originalName": "stackIn_1_0",
       "renamedName": "stackIndexedSpriteLocal3",
       "declaration": {
@@ -309403,7 +309403,7 @@
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#3",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#3",
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#3",
       "originalName": "stackIn_4_0",
       "renamedName": "stackRuntimeExceptionLocal4",
       "declaration": {
@@ -309414,7 +309414,7 @@
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#4",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#4",
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#4",
       "originalName": "stackIn_4_1",
       "renamedName": "stackStringBuilderLocal5",
       "declaration": {
@@ -309425,7 +309425,7 @@
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#5",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#5",
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#5",
       "originalName": "stackIn_5_2",
       "renamedName": "stackStringLocal6",
       "declaration": {
@@ -309436,7 +309436,7 @@
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#6",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#6",
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#6",
       "originalName": "stackIn_7_1",
       "renamedName": "stackStringBuilderLocal7",
       "declaration": {
@@ -309447,7 +309447,7 @@
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#7",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#7",
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#7",
       "originalName": "stackIn_8_2",
       "renamedName": "stackStringLocal8",
       "declaration": {
@@ -309458,7 +309458,7 @@
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#8",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#8",
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#8",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal9",
       "declaration": {
@@ -309469,7 +309469,7 @@
     },
     {
       "symbol": "L:hc.a(I[ILpi;)Lpi;#9",
-      "renamedSymbol": "L:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#9",
+      "renamedSymbol": "L:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#9",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal10",
       "declaration": {
@@ -317213,7 +317213,7 @@
     },
     {
       "symbol": "L:ia.a(IIIIII)V#0",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#0",
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#0",
       "originalName": "stackIn_13_0",
       "renamedName": "stackRawSoundLocal1",
       "declaration": {
@@ -317224,7 +317224,7 @@
     },
     {
       "symbol": "L:ia.a(IIIIII)V#1",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#1",
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#1",
       "originalName": "stackIn_13_1",
       "renamedName": "stackIntegerLocal2",
       "declaration": {
@@ -317235,7 +317235,7 @@
     },
     {
       "symbol": "L:ia.a(IIIIII)V#2",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#2",
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#2",
       "originalName": "stackIn_14_2",
       "renamedName": "stackIntegerLocal3",
       "declaration": {
@@ -317246,7 +317246,7 @@
     },
     {
       "symbol": "L:ia.a(IIIIII)V#3",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#3",
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#3",
       "originalName": "stackIn_16_0",
       "renamedName": "stackRawPcmStreamLocal4",
       "declaration": {
@@ -317257,7 +317257,7 @@
     },
     {
       "symbol": "L:ia.a(IIIIII)V#4",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#4",
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#4",
       "originalName": "stackIn_17_1",
       "renamedName": "stackIntegerLocal5",
       "declaration": {
@@ -317268,7 +317268,7 @@
     },
     {
       "symbol": "L:ia.a(IIIIII)V#5",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#5",
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#5",
       "originalName": "stackIn_19_0",
       "renamedName": "stackRawPcmStreamLocal6",
       "declaration": {
@@ -317279,7 +317279,7 @@
     },
     {
       "symbol": "L:ia.a(IIIIII)V#6",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#6",
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#6",
       "originalName": "stackIn_20_1",
       "renamedName": "stackBooleanLocal7",
       "declaration": {
@@ -317290,7 +317290,7 @@
     },
     {
       "symbol": "L:ia.a(IIIIII)V#7",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#7",
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#7",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal8",
       "declaration": {
@@ -317301,7 +317301,7 @@
     },
     {
       "symbol": "L:ia.a(IIIIII)V#8",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#8",
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#8",
       "originalName": "var7",
       "renamedName": "rawPcmStreamLocal9",
       "declaration": {
@@ -317312,7 +317312,7 @@
     },
     {
       "symbol": "L:ia.a(IIIIII)V#9",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0688(IIIIII)V#9",
+      "renamedSymbol": "L:MidiSynthesizer.startChannelSample(IIIIII)V#9",
       "originalName": "var8",
       "renamedName": "objectLocal10",
       "declaration": {
@@ -317356,7 +317356,7 @@
     },
     {
       "symbol": "L:ia.c()Z#0",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#0",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#0",
       "originalName": "var10",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -317367,7 +317367,7 @@
     },
     {
       "symbol": "L:ia.c()Z#1",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#1",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#1",
       "originalName": "var1",
       "renamedName": "integerLocal2",
       "declaration": {
@@ -317378,7 +317378,7 @@
     },
     {
       "symbol": "L:ia.c()Z#10",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#10",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#10",
       "originalName": "var11",
       "renamedName": "integerLocal11",
       "declaration": {
@@ -317389,7 +317389,7 @@
     },
     {
       "symbol": "L:ia.c()Z#11",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#11",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#11",
       "originalName": "var12",
       "renamedName": "integerLocal12",
       "declaration": {
@@ -317400,7 +317400,7 @@
     },
     {
       "symbol": "L:ia.c()Z#12",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#12",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#12",
       "originalName": "var13",
       "renamedName": "integerLocal13",
       "declaration": {
@@ -317411,7 +317411,7 @@
     },
     {
       "symbol": "L:ia.c()Z#13",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#13",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#13",
       "originalName": "var14",
       "renamedName": "integerLocal14",
       "declaration": {
@@ -317422,7 +317422,7 @@
     },
     {
       "symbol": "L:ia.c()Z#14",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#14",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#14",
       "originalName": "var15",
       "renamedName": "integerLocal15",
       "declaration": {
@@ -317433,7 +317433,7 @@
     },
     {
       "symbol": "L:ia.c()Z#15",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#15",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#15",
       "originalName": "var16",
       "renamedName": "integerLocal16",
       "declaration": {
@@ -317444,7 +317444,7 @@
     },
     {
       "symbol": "L:ia.c()Z#16",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#16",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#16",
       "originalName": "var17",
       "renamedName": "integerLocal17",
       "declaration": {
@@ -317455,7 +317455,7 @@
     },
     {
       "symbol": "L:ia.c()Z#17",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#17",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#17",
       "originalName": "var18",
       "renamedName": "integerLocal18",
       "declaration": {
@@ -317466,7 +317466,7 @@
     },
     {
       "symbol": "L:ia.c()Z#18",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#18",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#18",
       "originalName": "var19",
       "renamedName": "integerLocal19",
       "declaration": {
@@ -317477,7 +317477,7 @@
     },
     {
       "symbol": "L:ia.c()Z#19",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#19",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#19",
       "originalName": "var20",
       "renamedName": "integerLocal20",
       "declaration": {
@@ -317488,7 +317488,7 @@
     },
     {
       "symbol": "L:ia.c()Z#2",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#2",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#2",
       "originalName": "var2",
       "renamedName": "integerLocal3",
       "declaration": {
@@ -317499,7 +317499,7 @@
     },
     {
       "symbol": "L:ia.c()Z#20",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#20",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#20",
       "originalName": "var21",
       "renamedName": "integerLocal21",
       "declaration": {
@@ -317510,7 +317510,7 @@
     },
     {
       "symbol": "L:ia.c()Z#21",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#21",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#21",
       "originalName": "var22",
       "renamedName": "integerLocal22",
       "declaration": {
@@ -317521,7 +317521,7 @@
     },
     {
       "symbol": "L:ia.c()Z#22",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#22",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#22",
       "originalName": "var23",
       "renamedName": "integerLocal23",
       "declaration": {
@@ -317532,7 +317532,7 @@
     },
     {
       "symbol": "L:ia.c()Z#23",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#23",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#23",
       "originalName": "var24",
       "renamedName": "integerLocal24",
       "declaration": {
@@ -317543,7 +317543,7 @@
     },
     {
       "symbol": "L:ia.c()Z#24",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#24",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#24",
       "originalName": "var25",
       "renamedName": "integerLocal25",
       "declaration": {
@@ -317554,7 +317554,7 @@
     },
     {
       "symbol": "L:ia.c()Z#25",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#25",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#25",
       "originalName": "var26",
       "renamedName": "integerLocal26",
       "declaration": {
@@ -317565,7 +317565,7 @@
     },
     {
       "symbol": "L:ia.c()Z#3",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#3",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#3",
       "originalName": "var3",
       "renamedName": "integerLocal4",
       "declaration": {
@@ -317576,7 +317576,7 @@
     },
     {
       "symbol": "L:ia.c()Z#4",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#4",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#4",
       "originalName": "var4",
       "renamedName": "integerLocal5",
       "declaration": {
@@ -317587,7 +317587,7 @@
     },
     {
       "symbol": "L:ia.c()Z#5",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#5",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#5",
       "originalName": "var5",
       "renamedName": "integerLocal6",
       "declaration": {
@@ -317598,7 +317598,7 @@
     },
     {
       "symbol": "L:ia.c()Z#6",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#6",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#6",
       "originalName": "var6",
       "renamedName": "integerLocal7",
       "declaration": {
@@ -317609,7 +317609,7 @@
     },
     {
       "symbol": "L:ia.c()Z#7",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#7",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#7",
       "originalName": "var7",
       "renamedName": "integerLocal8",
       "declaration": {
@@ -317620,7 +317620,7 @@
     },
     {
       "symbol": "L:ia.c()Z#8",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#8",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#8",
       "originalName": "var8",
       "renamedName": "integerLocal9",
       "declaration": {
@@ -317631,7 +317631,7 @@
     },
     {
       "symbol": "L:ia.c()Z#9",
-      "renamedSymbol": "L:MidiSynthesizer.computeBoolean0691()Z#9",
+      "renamedSymbol": "L:MidiSynthesizer.advancePlaybackTick()Z#9",
       "originalName": "var9",
       "renamedName": "integerLocal10",
       "declaration": {
@@ -317642,7 +317642,7 @@
     },
     {
       "symbol": "L:ia.d()V#0",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0693()V#0",
+      "renamedSymbol": "L:MidiSynthesizer.resetPlaybackState()V#0",
       "originalName": "var1",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -317653,7 +317653,7 @@
     },
     {
       "symbol": "L:ia.d()V#1",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0693()V#1",
+      "renamedSymbol": "L:MidiSynthesizer.resetPlaybackState()V#1",
       "originalName": "var1Lifetime1",
       "renamedName": "integerLocal2",
       "declaration": {
@@ -317664,7 +317664,7 @@
     },
     {
       "symbol": "L:ia.d()V#2",
-      "renamedSymbol": "L:MidiSynthesizer.performAction0693()V#2",
+      "renamedSymbol": "L:MidiSynthesizer.resetPlaybackState()V#2",
       "originalName": "var2",
       "renamedName": "integerLocal3",
       "declaration": {
@@ -389164,7 +389164,7 @@
     },
     {
       "symbol": "L:qg.<initializer>()V#0",
-      "renamedSymbol": "L:MixedSupport104.<initializer>()V#0",
+      "renamedSymbol": "L:RasterViewport.<initializer>()V#0",
       "originalName": "var0",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -389175,7 +389175,7 @@
     },
     {
       "symbol": "L:qg.<initializer>()V#1",
-      "renamedSymbol": "L:MixedSupport104.<initializer>()V#1",
+      "renamedSymbol": "L:RasterViewport.<initializer>()V#1",
       "originalName": "var0Lifetime1",
       "renamedName": "integerLocal2",
       "declaration": {
@@ -389186,7 +389186,7 @@
     },
     {
       "symbol": "L:qg.<initializer>()V#2",
-      "renamedSymbol": "L:MixedSupport104.<initializer>()V#2",
+      "renamedSymbol": "L:RasterViewport.<initializer>()V#2",
       "originalName": "var0Lifetime2",
       "renamedName": "integerLocal3",
       "declaration": {
@@ -389197,7 +389197,7 @@
     },
     {
       "symbol": "L:qg.a(IIII)V#0",
-      "renamedSymbol": "L:MixedSupport104.performAction1356(IIII)V#0",
+      "renamedSymbol": "L:RasterViewport.setViewportBounds(IIII)V#0",
       "originalName": "var5",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -389208,7 +389208,7 @@
     },
     {
       "symbol": "L:qg.a(IIII)V#1",
-      "renamedSymbol": "L:MixedSupport104.performAction1356(IIII)V#1",
+      "renamedSymbol": "L:RasterViewport.setViewportBounds(IIII)V#1",
       "originalName": "var4",
       "renamedName": "integerLocal2",
       "declaration": {
@@ -432867,9 +432867,9 @@
     },
     {
       "symbol": "M:ce.a(IIIIILjava/lang/String;Lfd;II)V",
-      "renamedSymbol": "M:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V",
+      "renamedSymbol": "M:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V",
       "originalName": "a",
-      "renamedName": "performAction0212",
+      "renamedName": "initializeArchiveNetwork",
       "declaration": {
         "file": "ce.java",
         "start": 10380,
@@ -438334,9 +438334,9 @@
     },
     {
       "symbol": "M:gg.a([Lpi;I[B)Llm;",
-      "renamedSymbol": "M:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;",
+      "renamedSymbol": "M:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;",
       "originalName": "a",
-      "renamedName": "computeRenderingSupport0090580",
+      "renamedName": "createBitmapFontFromGlyphSprites",
       "declaration": {
         "file": "gg.java",
         "start": 335,
@@ -438950,9 +438950,9 @@
     },
     {
       "symbol": "M:hc.a(I[ILpi;)Lpi;",
-      "renamedSymbol": "M:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;",
+      "renamedSymbol": "M:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;",
       "originalName": "a",
-      "renamedName": "computeIndexedSprite0620",
+      "renamedName": "copyIndexedSpriteWithPalette",
       "declaration": {
         "file": "hc.java",
         "start": 3199,
@@ -440358,9 +440358,9 @@
     },
     {
       "symbol": "M:ia.a(I)V",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0686(I)V",
+      "renamedSymbol": "M:MidiSynthesizer.setMasterVolume(I)V",
       "originalName": "a",
-      "renamedName": "performAction0686",
+      "renamedName": "setMasterVolume",
       "declaration": {
         "file": "ia.java",
         "start": 6162,
@@ -440369,9 +440369,9 @@
     },
     {
       "symbol": "M:ia.a(III)V",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0687(III)V",
+      "renamedSymbol": "M:MidiSynthesizer.rampChannelVolumeAndPan(III)V",
       "originalName": "a",
-      "renamedName": "performAction0687",
+      "renamedName": "rampChannelVolumeAndPan",
       "declaration": {
         "file": "ia.java",
         "start": 6239,
@@ -440380,9 +440380,9 @@
     },
     {
       "symbol": "M:ia.a(IIIIII)V",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0688(IIIIII)V",
+      "renamedSymbol": "M:MidiSynthesizer.startChannelSample(IIIIII)V",
       "originalName": "a",
-      "renamedName": "performAction0688",
+      "renamedName": "startChannelSample",
       "declaration": {
         "file": "ia.java",
         "start": 36776,
@@ -440402,9 +440402,9 @@
     },
     {
       "symbol": "M:ia.a(Lui;III)V",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0689(LMusicTrack;III)V",
+      "renamedSymbol": "M:MidiSynthesizer.scheduleModuleTransition(LMusicTrack;III)V",
       "originalName": "a",
-      "renamedName": "performAction0689",
+      "renamedName": "scheduleModuleTransition",
       "declaration": {
         "file": "ia.java",
         "start": 3731,
@@ -440424,9 +440424,9 @@
     },
     {
       "symbol": "M:ia.b(II)V",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0690(II)V",
+      "renamedSymbol": "M:MidiSynthesizer.setChannelPlaybackRate(II)V",
       "originalName": "b",
-      "renamedName": "performAction0690",
+      "renamedName": "setChannelPlaybackRate",
       "declaration": {
         "file": "ia.java",
         "start": 39003,
@@ -440435,9 +440435,9 @@
     },
     {
       "symbol": "M:ia.c()Z",
-      "renamedSymbol": "M:MidiSynthesizer.computeBoolean0691()Z",
+      "renamedSymbol": "M:MidiSynthesizer.advancePlaybackTick()Z",
       "originalName": "c",
-      "renamedName": "computeBoolean0691",
+      "renamedName": "advancePlaybackTick",
       "declaration": {
         "file": "ia.java",
         "start": 7096,
@@ -440446,9 +440446,9 @@
     },
     {
       "symbol": "M:ia.c(I)V",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0692(I)V",
+      "renamedSymbol": "M:MidiSynthesizer.setTempoScale(I)V",
       "originalName": "c",
-      "renamedName": "performAction0692",
+      "renamedName": "setTempoScale",
       "declaration": {
         "file": "ia.java",
         "start": 39183,
@@ -440457,9 +440457,9 @@
     },
     {
       "symbol": "M:ia.d()V",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0693()V",
+      "renamedSymbol": "M:MidiSynthesizer.resetPlaybackState()V",
       "originalName": "d",
-      "renamedName": "performAction0693",
+      "renamedName": "resetPlaybackState",
       "declaration": {
         "file": "ia.java",
         "start": 4208,
@@ -440468,9 +440468,9 @@
     },
     {
       "symbol": "M:ia.d(I)V",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0694(I)V",
+      "renamedSymbol": "M:MidiSynthesizer.fadeOutChannel(I)V",
       "originalName": "d",
-      "renamedName": "performAction0694",
+      "renamedName": "fadeOutChannel",
       "declaration": {
         "file": "ia.java",
         "start": 3533,
@@ -440479,9 +440479,9 @@
     },
     {
       "symbol": "M:ia.e()V",
-      "renamedSymbol": "M:MidiSynthesizer.performAction0695()V",
+      "renamedSymbol": "M:MidiSynthesizer.allocateChannelState()V",
       "originalName": "e",
-      "renamedName": "performAction0695",
+      "renamedName": "allocateChannelState",
       "declaration": {
         "file": "ia.java",
         "start": 1626,
@@ -451732,7 +451732,7 @@
     },
     {
       "symbol": "M:qg.a()V",
-      "renamedSymbol": "M:MixedSupport104.clearStaticReferences()V",
+      "renamedSymbol": "M:RasterViewport.clearStaticReferences()V",
       "originalName": "a",
       "renamedName": "clearStaticReferences",
       "declaration": {
@@ -451743,9 +451743,9 @@
     },
     {
       "symbol": "M:qg.a(IIII)V",
-      "renamedSymbol": "M:MixedSupport104.performAction1356(IIII)V",
+      "renamedSymbol": "M:RasterViewport.setViewportBounds(IIII)V",
       "originalName": "a",
-      "renamedName": "performAction1356",
+      "renamedName": "setViewportBounds",
       "declaration": {
         "file": "qg.java",
         "start": 686,
@@ -451754,9 +451754,9 @@
     },
     {
       "symbol": "M:qg.b()V",
-      "renamedSymbol": "M:MixedSupport104.performAction1357()V",
+      "renamedSymbol": "M:RasterViewport.syncRasterClip()V",
       "originalName": "b",
-      "renamedName": "performAction1357",
+      "renamedName": "syncRasterClip",
       "declaration": {
         "file": "qg.java",
         "start": 581,
@@ -451765,9 +451765,9 @@
     },
     {
       "symbol": "M:qg.c()V",
-      "renamedSymbol": "M:MixedSupport104.performAction1358()V",
+      "renamedSymbol": "M:RasterViewport.updateViewportCenter()V",
       "originalName": "c",
-      "renamedName": "performAction1358",
+      "renamedName": "updateViewportCenter",
       "declaration": {
         "file": "qg.java",
         "start": 328,
@@ -467253,7 +467253,7 @@
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#0",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#0",
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -467264,7 +467264,7 @@
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#1",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#1",
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -467275,7 +467275,7 @@
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#2",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#2",
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -467286,7 +467286,7 @@
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#3",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#3",
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#3",
       "originalName": "param3",
       "renamedName": "integerArgument4",
       "declaration": {
@@ -467297,7 +467297,7 @@
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#4",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#4",
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#4",
       "originalName": "param4",
       "renamedName": "integerArgument5",
       "declaration": {
@@ -467308,7 +467308,7 @@
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#5",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#5",
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#5",
       "originalName": "param5",
       "renamedName": "stringArgument6",
       "declaration": {
@@ -467319,7 +467319,7 @@
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#6",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#6",
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#6",
       "originalName": "param6",
       "renamedName": "platformServiceArgument7",
       "declaration": {
@@ -467330,7 +467330,7 @@
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#7",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#7",
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#7",
       "originalName": "param7",
       "renamedName": "integerArgument8",
       "declaration": {
@@ -467341,7 +467341,7 @@
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#8",
-      "renamedSymbol": "P:UiComponent.performAction0212(IIIIILjava/lang/String;LPlatformService;II)V#8",
+      "renamedSymbol": "P:UiComponent.initializeArchiveNetwork(IIIIILjava/lang/String;LPlatformService;II)V#8",
       "originalName": "param8",
       "renamedName": "integerArgument9",
       "declaration": {
@@ -483203,7 +483203,7 @@
     },
     {
       "symbol": "P:gg.a([Lpi;I[B)Llm;#0",
-      "renamedSymbol": "P:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#0",
+      "renamedSymbol": "P:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#0",
       "originalName": "param0",
       "renamedName": "indexedSpriteArrayArgument1",
       "declaration": {
@@ -483214,7 +483214,7 @@
     },
     {
       "symbol": "P:gg.a([Lpi;I[B)Llm;#1",
-      "renamedSymbol": "P:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#1",
+      "renamedSymbol": "P:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -483225,7 +483225,7 @@
     },
     {
       "symbol": "P:gg.a([Lpi;I[B)Llm;#2",
-      "renamedSymbol": "P:AbstractSprite.computeRenderingSupport0090580([LIndexedSprite;I[B)LBinaryBitmapFont;#2",
+      "renamedSymbol": "P:AbstractSprite.createBitmapFontFromGlyphSprites([LIndexedSprite;I[B)LBinaryBitmapFont;#2",
       "originalName": "param2",
       "renamedName": "byteArrayArgument3",
       "declaration": {
@@ -484897,7 +484897,7 @@
     },
     {
       "symbol": "P:hc.a(I[ILpi;)Lpi;#0",
-      "renamedSymbol": "P:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#0",
+      "renamedSymbol": "P:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -484908,7 +484908,7 @@
     },
     {
       "symbol": "P:hc.a(I[ILpi;)Lpi;#1",
-      "renamedSymbol": "P:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#1",
+      "renamedSymbol": "P:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#1",
       "originalName": "param1",
       "renamedName": "integerArrayArgument2",
       "declaration": {
@@ -484919,7 +484919,7 @@
     },
     {
       "symbol": "P:hc.a(I[ILpi;)Lpi;#2",
-      "renamedSymbol": "P:MixedSupport052.computeIndexedSprite0620(I[ILIndexedSprite;)LIndexedSprite;#2",
+      "renamedSymbol": "P:MixedSupport052.copyIndexedSpriteWithPalette(I[ILIndexedSprite;)LIndexedSprite;#2",
       "originalName": "param2",
       "renamedName": "indexedSpriteArgument3",
       "declaration": {
@@ -488065,7 +488065,7 @@
     },
     {
       "symbol": "P:ia.a(I)V#0",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0686(I)V#0",
+      "renamedSymbol": "P:MidiSynthesizer.setMasterVolume(I)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -488076,7 +488076,7 @@
     },
     {
       "symbol": "P:ia.a(III)V#0",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0687(III)V#0",
+      "renamedSymbol": "P:MidiSynthesizer.rampChannelVolumeAndPan(III)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -488087,7 +488087,7 @@
     },
     {
       "symbol": "P:ia.a(III)V#1",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0687(III)V#1",
+      "renamedSymbol": "P:MidiSynthesizer.rampChannelVolumeAndPan(III)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -488098,7 +488098,7 @@
     },
     {
       "symbol": "P:ia.a(III)V#2",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0687(III)V#2",
+      "renamedSymbol": "P:MidiSynthesizer.rampChannelVolumeAndPan(III)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -488109,7 +488109,7 @@
     },
     {
       "symbol": "P:ia.a(IIIIII)V#0",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0688(IIIIII)V#0",
+      "renamedSymbol": "P:MidiSynthesizer.startChannelSample(IIIIII)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -488120,7 +488120,7 @@
     },
     {
       "symbol": "P:ia.a(IIIIII)V#1",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0688(IIIIII)V#1",
+      "renamedSymbol": "P:MidiSynthesizer.startChannelSample(IIIIII)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -488131,7 +488131,7 @@
     },
     {
       "symbol": "P:ia.a(IIIIII)V#2",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0688(IIIIII)V#2",
+      "renamedSymbol": "P:MidiSynthesizer.startChannelSample(IIIIII)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -488142,7 +488142,7 @@
     },
     {
       "symbol": "P:ia.a(IIIIII)V#3",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0688(IIIIII)V#3",
+      "renamedSymbol": "P:MidiSynthesizer.startChannelSample(IIIIII)V#3",
       "originalName": "param3",
       "renamedName": "integerArgument4",
       "declaration": {
@@ -488153,7 +488153,7 @@
     },
     {
       "symbol": "P:ia.a(IIIIII)V#4",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0688(IIIIII)V#4",
+      "renamedSymbol": "P:MidiSynthesizer.startChannelSample(IIIIII)V#4",
       "originalName": "param4",
       "renamedName": "integerArgument5",
       "declaration": {
@@ -488164,7 +488164,7 @@
     },
     {
       "symbol": "P:ia.a(IIIIII)V#5",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0688(IIIIII)V#5",
+      "renamedSymbol": "P:MidiSynthesizer.startChannelSample(IIIIII)V#5",
       "originalName": "param5",
       "renamedName": "integerArgument6",
       "declaration": {
@@ -488186,7 +488186,7 @@
     },
     {
       "symbol": "P:ia.a(Lui;III)V#0",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0689(LMusicTrack;III)V#0",
+      "renamedSymbol": "P:MidiSynthesizer.scheduleModuleTransition(LMusicTrack;III)V#0",
       "originalName": "param0",
       "renamedName": "musicTrackArgument1",
       "declaration": {
@@ -488197,7 +488197,7 @@
     },
     {
       "symbol": "P:ia.a(Lui;III)V#1",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0689(LMusicTrack;III)V#1",
+      "renamedSymbol": "P:MidiSynthesizer.scheduleModuleTransition(LMusicTrack;III)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -488208,7 +488208,7 @@
     },
     {
       "symbol": "P:ia.a(Lui;III)V#2",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0689(LMusicTrack;III)V#2",
+      "renamedSymbol": "P:MidiSynthesizer.scheduleModuleTransition(LMusicTrack;III)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -488219,7 +488219,7 @@
     },
     {
       "symbol": "P:ia.a(Lui;III)V#3",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0689(LMusicTrack;III)V#3",
+      "renamedSymbol": "P:MidiSynthesizer.scheduleModuleTransition(LMusicTrack;III)V#3",
       "originalName": "param3",
       "renamedName": "integerArgument4",
       "declaration": {
@@ -488230,7 +488230,7 @@
     },
     {
       "symbol": "P:ia.b(II)V#0",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0690(II)V#0",
+      "renamedSymbol": "P:MidiSynthesizer.setChannelPlaybackRate(II)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -488241,7 +488241,7 @@
     },
     {
       "symbol": "P:ia.b(II)V#1",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0690(II)V#1",
+      "renamedSymbol": "P:MidiSynthesizer.setChannelPlaybackRate(II)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -488252,7 +488252,7 @@
     },
     {
       "symbol": "P:ia.c(I)V#0",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0692(I)V#0",
+      "renamedSymbol": "P:MidiSynthesizer.setTempoScale(I)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -488263,7 +488263,7 @@
     },
     {
       "symbol": "P:ia.d(I)V#0",
-      "renamedSymbol": "P:MidiSynthesizer.performAction0694(I)V#0",
+      "renamedSymbol": "P:MidiSynthesizer.fadeOutChannel(I)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -518733,7 +518733,7 @@
     },
     {
       "symbol": "P:qg.a(IIII)V#0",
-      "renamedSymbol": "P:MixedSupport104.performAction1356(IIII)V#0",
+      "renamedSymbol": "P:RasterViewport.setViewportBounds(IIII)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -518744,7 +518744,7 @@
     },
     {
       "symbol": "P:qg.a(IIII)V#1",
-      "renamedSymbol": "P:MixedSupport104.performAction1356(IIII)V#1",
+      "renamedSymbol": "P:RasterViewport.setViewportBounds(IIII)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -518755,7 +518755,7 @@
     },
     {
       "symbol": "P:qg.a(IIII)V#2",
-      "renamedSymbol": "P:MixedSupport104.performAction1356(IIII)V#2",
+      "renamedSymbol": "P:RasterViewport.setViewportBounds(IIII)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -518766,7 +518766,7 @@
     },
     {
       "symbol": "P:qg.a(IIII)V#3",
-      "renamedSymbol": "P:MixedSupport104.performAction1356(IIII)V#3",
+      "renamedSymbol": "P:RasterViewport.setViewportBounds(IIII)V#3",
       "originalName": "param3",
       "renamedName": "integerArgument4",
       "declaration": {
@@ -579665,7 +579665,7 @@
       "original": "bb.java",
       "renamed": "GameDomainSupport001.java",
       "inputSha256": "5c58737a183299e590931a3f1be71b783ec47465ed8957412377c4793778205d",
-      "outputSha256": "02fa95d11d55022cab3535b9640bb221d42501e3117fc86a7a3c596f4e10146f",
+      "outputSha256": "9b586bdbbe1d1b7f277f107ccff2d8cd5981ad4aaa2b4db0fbaca24e3c2ef555",
       "edits": [
         {
           "start": 50,
@@ -579854,14 +579854,14 @@
           "end": 449,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 450,
           "end": 451,
           "symbol": "M:qg.b()V",
           "original": "b",
-          "renamed": "performAction1357"
+          "renamed": "syncRasterClip"
         },
         {
           "start": 465,
@@ -592274,7 +592274,7 @@
       "original": "bd.java",
       "renamed": "FunOrbClient.java",
       "inputSha256": "358bafbd0819303ebe572e323a1f53f866e3668a85faa63c2e4a806f5f391336",
-      "outputSha256": "a8e05ea120a66e2634c9c0caf43e1ac467bd2251e1b0b7fb3d65abb3a1946cf4",
+      "outputSha256": "ad0d57876ea675a1a415066e934f1fd469782f7abbc481cbcb5432445b10c153",
       "edits": [
         {
           "start": 53,
@@ -600163,7 +600163,7 @@
           "end": 25456,
           "symbol": "M:ce.a(IIIIILjava/lang/String;Lfd;II)V",
           "original": "a",
-          "renamed": "performAction0212"
+          "renamed": "initializeArchiveNetwork"
         },
         {
           "start": 25462,
@@ -606389,7 +606389,7 @@
       "original": "bg.java",
       "renamed": "MixedSupport010.java",
       "inputSha256": "d25604af2783467957c16024d8c9dd26d72acfa9d7c7ac77ae7f2d9b7fabbc05",
-      "outputSha256": "557871edf3b436a6201d5fb463b9a0e5bb16c8a536d8483ae03bd7187818f4b0",
+      "outputSha256": "82fb7dab110c0e3dd5f9cecb6b3e8503e1fcb19222f4d7f2a3284ce88c1c2ac9",
       "edits": [
         {
           "start": 50,
@@ -606921,14 +606921,14 @@
           "end": 1361,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 1362,
           "end": 1363,
           "symbol": "M:qg.b()V",
           "original": "b",
-          "renamed": "performAction1357"
+          "renamed": "syncRasterClip"
         },
         {
           "start": 1377,
@@ -643485,7 +643485,7 @@
       "original": "ce.java",
       "renamed": "UiComponent.java",
       "inputSha256": "10669f9a7547461f4f2d6ef3afffea9698c6bc7b7c16499323f7a800db2d9744",
-      "outputSha256": "0b0133194659ffbe3bff54688621597e50a6175bdb0475d7f81306c5c2160063",
+      "outputSha256": "c19bf93b217b69c8c3e4bdfa154e7a20cc613565b6bcde560b588f0d400fc7e5",
       "edits": [
         {
           "start": 65,
@@ -645165,7 +645165,7 @@
           "end": 7214,
           "symbol": "M:ce.a(IIIIILjava/lang/String;Lfd;II)V",
           "original": "a",
-          "renamed": "performAction0212"
+          "renamed": "initializeArchiveNetwork"
         },
         {
           "start": 7257,
@@ -645221,7 +645221,7 @@
           "end": 7467,
           "symbol": "M:ce.a(IIIIILjava/lang/String;Lfd;II)V",
           "original": "a",
-          "renamed": "performAction0212"
+          "renamed": "initializeArchiveNetwork"
         },
         {
           "start": 7510,
@@ -646138,7 +646138,7 @@
           "end": 10381,
           "symbol": "M:ce.a(IIIIILjava/lang/String;Lfd;II)V",
           "original": "a",
-          "renamed": "performAction0212"
+          "renamed": "initializeArchiveNetwork"
         },
         {
           "start": 10386,
@@ -650548,7 +650548,7 @@
           "end": 23351,
           "symbol": "M:ce.a(IIIIILjava/lang/String;Lfd;II)V",
           "original": "a",
-          "renamed": "performAction0212"
+          "renamed": "initializeArchiveNetwork"
         },
         {
           "start": 23393,
@@ -708321,7 +708321,7 @@
       "original": "client.java",
       "renamed": "DekoBlokoClient.java",
       "inputSha256": "762f5e43ad92e5c59eb72fec239e808c117daf40f5ad8dc76e6e4bdc4a4cf96f",
-      "outputSha256": "984d1b05d8af37b4d28a90322d40f3a8500a2044660d4e9e61380c4601a00abc",
+      "outputSha256": "0bdb6e3ddb5ee128821c9ddce40c8aef8273bbe5967269bcce053808bac83795",
       "edits": [
         {
           "start": 57,
@@ -711268,7 +711268,7 @@
           "end": 7185,
           "symbol": "M:ia.a(I)V",
           "original": "a",
-          "renamed": "performAction0686"
+          "renamed": "setMasterVolume"
         },
         {
           "start": 7186,
@@ -727278,7 +727278,7 @@
           "end": 53563,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 53564,
@@ -749637,7 +749637,7 @@
           "end": 105411,
           "symbol": "M:gg.a([Lpi;I[B)Llm;",
           "original": "a",
-          "renamed": "computeRenderingSupport0090580"
+          "renamed": "createBitmapFontFromGlyphSprites"
         },
         {
           "start": 105412,
@@ -749791,7 +749791,7 @@
           "end": 105656,
           "symbol": "M:gg.a([Lpi;I[B)Llm;",
           "original": "a",
-          "renamed": "computeRenderingSupport0090580"
+          "renamed": "createBitmapFontFromGlyphSprites"
         },
         {
           "start": 105657,
@@ -750491,7 +750491,7 @@
           "end": 107502,
           "symbol": "M:gg.a([Lpi;I[B)Llm;",
           "original": "a",
-          "renamed": "computeRenderingSupport0090580"
+          "renamed": "createBitmapFontFromGlyphSprites"
         },
         {
           "start": 107503,
@@ -751457,7 +751457,7 @@
           "end": 110175,
           "symbol": "M:gg.a([Lpi;I[B)Llm;",
           "original": "a",
-          "renamed": "computeRenderingSupport0090580"
+          "renamed": "createBitmapFontFromGlyphSprites"
         },
         {
           "start": 110176,
@@ -875447,7 +875447,7 @@
       "original": "fn.java",
       "renamed": "DirectByteStorage.java",
       "inputSha256": "9949d6c22d0db5d9abd3976245a190405d9c0c2d435c8fc868a0e39c9021020c",
-      "outputSha256": "5399443a3de6c3f45f62331a351c27a19bdd6c9e306349138d0be84c21d46ad2",
+      "outputSha256": "95eb174601929f9ea3b24097c77a826b3dcfb99446c043fbaf0e273d8d809c27",
       "edits": [
         {
           "start": 50,
@@ -876630,7 +876630,7 @@
           "end": 2666,
           "symbol": "M:hc.a(I[ILpi;)Lpi;",
           "original": "a",
-          "renamed": "computeIndexedSprite0620"
+          "renamed": "copyIndexedSpriteWithPalette"
         },
         {
           "start": 2670,
@@ -892121,7 +892121,7 @@
       "original": "gg.java",
       "renamed": "AbstractSprite.java",
       "inputSha256": "dc461b6a1c70631dce0ce09a154d8aa1c79b5b0c1dfac415f2f8fef359d0ced2",
-      "outputSha256": "69b421ed7c7f3356f42337743790165bf24e44857661fa6fe5fdbf18a697bdcc",
+      "outputSha256": "c2d804dfe62be4d32a45b9aca0fd262417ae2ff3b2812c6789f0cb865732ff05",
       "edits": [
         {
           "start": 74,
@@ -892240,7 +892240,7 @@
           "end": 336,
           "symbol": "M:gg.a([Lpi;I[B)Llm;",
           "original": "a",
-          "renamed": "computeRenderingSupport0090580"
+          "renamed": "createBitmapFontFromGlyphSprites"
         },
         {
           "start": 337,
@@ -898506,7 +898506,7 @@
       "original": "h.java",
       "renamed": "MixedSupport051.java",
       "inputSha256": "2a71a36cd3a82158a92d4659eee6bbdfac5093cfb1e7677b85d744383d0af5f1",
-      "outputSha256": "7c97af7c009be60f53d1295c4f7d3ca5827935ff38db2316ae50e3b8e58f3496",
+      "outputSha256": "ab099deab7105ac3d4f8e52bb5ab8d92eb12d43a134ff2436a05a0fa5b1e86ae",
       "edits": [
         {
           "start": 50,
@@ -899864,7 +899864,7 @@
           "end": 2776,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 2777,
@@ -899885,7 +899885,7 @@
           "end": 2828,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 2829,
@@ -907133,7 +907133,7 @@
       "original": "hc.java",
       "renamed": "MixedSupport052.java",
       "inputSha256": "1455bdc1ce75a716131199c30c9487c3fe624a694410a429c6056404a9fc05dc",
-      "outputSha256": "7ff2d7928b0f6c9795a7bf7c50aeb99e776dce8dbda328cf223dee59fe0621d3",
+      "outputSha256": "9f04f69d38eb6c41cb0890bdddb4a4031029b4d0cece2fa9367e866ddca53717",
       "edits": [
         {
           "start": 50,
@@ -908169,7 +908169,7 @@
           "end": 3200,
           "symbol": "M:hc.a(I[ILpi;)Lpi;",
           "original": "a",
-          "renamed": "computeIndexedSprite0620"
+          "renamed": "copyIndexedSpriteWithPalette"
         },
         {
           "start": 3205,
@@ -954382,7 +954382,7 @@
       "original": "ia.java",
       "renamed": "MidiSynthesizer.java",
       "inputSha256": "4f557a41c6dec8c3de30c725fe3d626a497df925fd7badfa5cae885e51653183",
-      "outputSha256": "8778101dcfb0935d649536cee66835ffc3804c23411925dd2ecd2ff4fbff3d3b",
+      "outputSha256": "5e5358841d741ce115746aee9f15ce4111e2c5bc4bf6a337f62ae103e0f36e60",
       "edits": [
         {
           "start": 50,
@@ -954823,7 +954823,7 @@
           "end": 1627,
           "symbol": "M:ia.e()V",
           "original": "e",
-          "renamed": "performAction0695"
+          "renamed": "allocateChannelState"
         },
         {
           "start": 1645,
@@ -955551,14 +955551,14 @@
           "end": 3499,
           "symbol": "M:ia.d()V",
           "original": "d",
-          "renamed": "performAction0693"
+          "renamed": "resetPlaybackState"
         },
         {
           "start": 3533,
           "end": 3534,
           "symbol": "M:ia.d(I)V",
           "original": "d",
-          "renamed": "performAction0694"
+          "renamed": "fadeOutChannel"
         },
         {
           "start": 3539,
@@ -955635,7 +955635,7 @@
           "end": 3732,
           "symbol": "M:ia.a(Lui;III)V",
           "original": "a",
-          "renamed": "performAction0689"
+          "renamed": "scheduleModuleTransition"
         },
         {
           "start": 3733,
@@ -955831,7 +955831,7 @@
           "end": 4209,
           "symbol": "M:ia.d()V",
           "original": "d",
-          "renamed": "performAction0693"
+          "renamed": "resetPlaybackState"
         },
         {
           "start": 4226,
@@ -956552,7 +956552,7 @@
           "end": 6163,
           "symbol": "M:ia.a(I)V",
           "original": "a",
-          "renamed": "performAction0686"
+          "renamed": "setMasterVolume"
         },
         {
           "start": 6168,
@@ -956580,7 +956580,7 @@
           "end": 6240,
           "symbol": "M:ia.a(III)V",
           "original": "a",
-          "renamed": "performAction0687"
+          "renamed": "rampChannelVolumeAndPan"
         },
         {
           "start": 6245,
@@ -956853,7 +956853,7 @@
           "end": 7097,
           "symbol": "M:ia.c()Z",
           "original": "c",
-          "renamed": "computeBoolean0691"
+          "renamed": "advancePlaybackTick"
         },
         {
           "start": 7114,
@@ -957518,7 +957518,7 @@
           "end": 9426,
           "symbol": "M:ia.d(I)V",
           "original": "d",
-          "renamed": "performAction0694"
+          "renamed": "fadeOutChannel"
         },
         {
           "start": 9427,
@@ -957546,7 +957546,7 @@
           "end": 9520,
           "symbol": "M:ia.e()V",
           "original": "e",
-          "renamed": "performAction0695"
+          "renamed": "allocateChannelState"
         },
         {
           "start": 9545,
@@ -960292,7 +960292,7 @@
           "end": 19522,
           "symbol": "M:ia.a(IIIIII)V",
           "original": "a",
-          "renamed": "performAction0688"
+          "renamed": "startChannelSample"
         },
         {
           "start": 19523,
@@ -960446,7 +960446,7 @@
           "end": 20108,
           "symbol": "M:ia.d(I)V",
           "original": "d",
-          "renamed": "performAction0694"
+          "renamed": "fadeOutChannel"
         },
         {
           "start": 20109,
@@ -961029,7 +961029,7 @@
           "end": 22656,
           "symbol": "M:ia.b(II)V",
           "original": "b",
-          "renamed": "performAction0690"
+          "renamed": "setChannelPlaybackRate"
         },
         {
           "start": 22657,
@@ -961995,7 +961995,7 @@
           "end": 26666,
           "symbol": "M:ia.b(II)V",
           "original": "b",
-          "renamed": "performAction0690"
+          "renamed": "setChannelPlaybackRate"
         },
         {
           "start": 26667,
@@ -962184,7 +962184,7 @@
           "end": 27370,
           "symbol": "M:ia.b(II)V",
           "original": "b",
-          "renamed": "performAction0690"
+          "renamed": "setChannelPlaybackRate"
         },
         {
           "start": 27371,
@@ -962394,7 +962394,7 @@
           "end": 28186,
           "symbol": "M:ia.b(II)V",
           "original": "b",
-          "renamed": "performAction0690"
+          "renamed": "setChannelPlaybackRate"
         },
         {
           "start": 28187,
@@ -962597,7 +962597,7 @@
           "end": 28932,
           "symbol": "M:ia.b(II)V",
           "original": "b",
-          "renamed": "performAction0690"
+          "renamed": "setChannelPlaybackRate"
         },
         {
           "start": 28933,
@@ -963094,7 +963094,7 @@
           "end": 30678,
           "symbol": "M:ia.b(II)V",
           "original": "b",
-          "renamed": "performAction0690"
+          "renamed": "setChannelPlaybackRate"
         },
         {
           "start": 30679,
@@ -963262,7 +963262,7 @@
           "end": 31181,
           "symbol": "M:ia.b(II)V",
           "original": "b",
-          "renamed": "performAction0690"
+          "renamed": "setChannelPlaybackRate"
         },
         {
           "start": 31182,
@@ -963423,7 +963423,7 @@
           "end": 31676,
           "symbol": "M:ia.b(II)V",
           "original": "b",
-          "renamed": "performAction0690"
+          "renamed": "setChannelPlaybackRate"
         },
         {
           "start": 31677,
@@ -963794,7 +963794,7 @@
           "end": 32725,
           "symbol": "M:ia.b(II)V",
           "original": "b",
-          "renamed": "performAction0690"
+          "renamed": "setChannelPlaybackRate"
         },
         {
           "start": 32726,
@@ -965495,7 +965495,7 @@
           "end": 36551,
           "symbol": "M:ia.a(III)V",
           "original": "a",
-          "renamed": "performAction0687"
+          "renamed": "rampChannelVolumeAndPan"
         },
         {
           "start": 36552,
@@ -965565,7 +965565,7 @@
           "end": 36777,
           "symbol": "M:ia.a(IIIIII)V",
           "original": "a",
-          "renamed": "performAction0688"
+          "renamed": "startChannelSample"
         },
         {
           "start": 36782,
@@ -965712,7 +965712,7 @@
           "end": 37194,
           "symbol": "M:ia.d(I)V",
           "original": "d",
-          "renamed": "performAction0694"
+          "renamed": "fadeOutChannel"
         },
         {
           "start": 37195,
@@ -966328,7 +966328,7 @@
           "end": 38779,
           "symbol": "M:ia.c()Z",
           "original": "c",
-          "renamed": "computeBoolean0691"
+          "renamed": "advancePlaybackTick"
         },
         {
           "start": 38801,
@@ -966405,7 +966405,7 @@
           "end": 39004,
           "symbol": "M:ia.b(II)V",
           "original": "b",
-          "renamed": "performAction0690"
+          "renamed": "setChannelPlaybackRate"
         },
         {
           "start": 39009,
@@ -966482,7 +966482,7 @@
           "end": 39184,
           "symbol": "M:ia.c(I)V",
           "original": "c",
-          "renamed": "performAction0692"
+          "renamed": "setTempoScale"
         },
         {
           "start": 39189,
@@ -966636,7 +966636,7 @@
           "end": 39656,
           "symbol": "M:ia.e()V",
           "original": "e",
-          "renamed": "performAction0695"
+          "renamed": "allocateChannelState"
         },
         {
           "start": 39692,
@@ -966756,7 +966756,7 @@
       "original": "ib.java",
       "renamed": "FullscreenStatusDialog.java",
       "inputSha256": "bc34661a6ae3b2ad8c2f88a6e6c0ca003c231649df75db7a5c06694446b128e2",
-      "outputSha256": "f7bdca9ed868c3f6f047c57ac4adb772718b315f752196d6527880b2479dab5d",
+      "outputSha256": "92ab43fe1a45f4c2f9a9ce87b8618cd9c596236f6151d1fb6fabe1b5e0ffdb2c",
       "edits": [
         {
           "start": 50,
@@ -967372,7 +967372,7 @@
           "end": 2279,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 2280,
@@ -967421,7 +967421,7 @@
           "end": 2450,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 2451,
@@ -967442,7 +967442,7 @@
           "end": 2488,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 2489,
@@ -967456,7 +967456,7 @@
           "end": 2516,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 2517,
@@ -968268,7 +968268,7 @@
           "end": 4872,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 4873,
@@ -968317,7 +968317,7 @@
           "end": 4998,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 4999,
@@ -968366,7 +968366,7 @@
           "end": 5146,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 5147,
@@ -968408,7 +968408,7 @@
           "end": 5224,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 5225,
@@ -968534,7 +968534,7 @@
           "end": 5624,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 5625,
@@ -968611,7 +968611,7 @@
           "end": 5850,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 5851,
@@ -968940,7 +968940,7 @@
           "end": 6879,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 6880,
@@ -968989,7 +968989,7 @@
           "end": 7002,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 7003,
@@ -969038,7 +969038,7 @@
           "end": 7166,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 7167,
@@ -969073,7 +969073,7 @@
           "end": 7252,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 7253,
@@ -969206,7 +969206,7 @@
           "end": 7690,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 7691,
@@ -969283,7 +969283,7 @@
           "end": 7919,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 7920,
@@ -1052560,7 +1052560,7 @@
       "original": "ke.java",
       "renamed": "GameMenuPanel.java",
       "inputSha256": "dde8853d6c4caa6caff6315ff0096737e2873d4912ff8b5ec37c4b2f16944397",
-      "outputSha256": "51c590f127f7dbfbe5869c637450dc389b638753329c5c00457d7d7d618350fb",
+      "outputSha256": "d2f2ebe02c9c579b4db8db9e8612cee64d585e786e0a182fa117c9c3c099d946",
       "edits": [
         {
           "start": 50,
@@ -1073154,7 +1073154,7 @@
           "end": 52663,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 52664,
@@ -1317484,7 +1317484,7 @@
       "original": "nn.java",
       "renamed": "MixedSupport087.java",
       "inputSha256": "e4366ce1c33d3d56f3a68be4349973e7969855ca6c4097c21150c3b6fee54b0b",
-      "outputSha256": "71041c534b514bd9f232c36e2d3f9ae319a20e818756950ea1ff906e5f32aad8",
+      "outputSha256": "20864d5703f9e7b824195edf814c337c30a5657285de98d2876125bbc2a6cd42",
       "edits": [
         {
           "start": 50,
@@ -1317771,7 +1317771,7 @@
           "end": 797,
           "symbol": "M:ia.a(I)V",
           "original": "a",
-          "renamed": "performAction0686"
+          "renamed": "setMasterVolume"
         },
         {
           "start": 798,
@@ -1317806,7 +1317806,7 @@
           "end": 848,
           "symbol": "M:ia.c(I)V",
           "original": "c",
-          "renamed": "performAction0692"
+          "renamed": "setTempoScale"
         },
         {
           "start": 849,
@@ -1319748,7 +1319748,7 @@
       "original": "ob.java",
       "renamed": "EmailLoginCredentials.java",
       "inputSha256": "22d40a337ab20f486f49c2404f99fe2bccf625b0aa52028ff0d1d14acb7647ee",
-      "outputSha256": "1743ac1ffd8d8a4dccbe19af8333af77d719f18ee3c7a6bace5e9fce2172e8e3",
+      "outputSha256": "dcb8e977fe366b1adfed350717b01f33e5aedada9b020aea699f421ec2cbc983",
       "edits": [
         {
           "start": 50,
@@ -1320581,7 +1320581,7 @@
           "end": 2145,
           "symbol": "M:ia.a(Lui;III)V",
           "original": "a",
-          "renamed": "performAction0689"
+          "renamed": "scheduleModuleTransition"
         },
         {
           "start": 2146,
@@ -1320630,7 +1320630,7 @@
           "end": 2227,
           "symbol": "M:ia.c(I)V",
           "original": "c",
-          "renamed": "performAction0692"
+          "renamed": "setTempoScale"
         },
         {
           "start": 2228,
@@ -1320686,7 +1320686,7 @@
           "end": 2358,
           "symbol": "M:ia.c(I)V",
           "original": "c",
-          "renamed": "performAction0692"
+          "renamed": "setTempoScale"
         },
         {
           "start": 2359,
@@ -1340610,7 +1340610,7 @@
       "original": "oj.java",
       "renamed": "NetworkSupport009.java",
       "inputSha256": "1b0d05006b822a6d271bcad484f4fc911dea0ac22674b9d2456ebc7f6b3db3dc",
-      "outputSha256": "2b3c3ff817cea85d300c0a2d7f6ca6ff335f1e8cdd1a4182934cc2056c4cb2d8",
+      "outputSha256": "eac1acd34df328acf023d0bc06bbc6026aeeed20b09debb3ac89f6b26d526977",
       "edits": [
         {
           "start": 69,
@@ -1341107,7 +1341107,7 @@
           "end": 1673,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 1674,
@@ -1341142,7 +1341142,7 @@
           "end": 1826,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 1827,
@@ -1341163,7 +1341163,7 @@
           "end": 1865,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 1866,
@@ -1341184,7 +1341184,7 @@
           "end": 1903,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 1904,
@@ -1343564,7 +1343564,7 @@
           "end": 7702,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 7703,
@@ -1343613,7 +1343613,7 @@
           "end": 7831,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 7832,
@@ -1343760,7 +1343760,7 @@
           "end": 8165,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 8166,
@@ -1343781,7 +1343781,7 @@
           "end": 8217,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 8218,
@@ -1344033,7 +1344033,7 @@
           "end": 8736,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 8737,
@@ -1344124,7 +1344124,7 @@
           "end": 8981,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 8982,
@@ -1345076,7 +1345076,7 @@
           "end": 11491,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 11492,
@@ -1345125,7 +1345125,7 @@
           "end": 11618,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 11619,
@@ -1345181,7 +1345181,7 @@
           "end": 11825,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 11826,
@@ -1345349,7 +1345349,7 @@
           "end": 12249,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 12250,
@@ -1345391,7 +1345391,7 @@
           "end": 12353,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 12354,
@@ -1345636,7 +1345636,7 @@
           "end": 12986,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 12987,
@@ -1352598,7 +1352598,7 @@
       "original": "on.java",
       "renamed": "MixedSupport094.java",
       "inputSha256": "36edb14f08c4a0d85eb986321433cc099219eeac5e57dd00a4b907edce93a484",
-      "outputSha256": "5002693018d91303babbb89e8de988a298fa4481aeb5e498310c4f9d41f8b7a5",
+      "outputSha256": "f417c59edece4bad586a01439706ea2c8d0f40621e0b90588fd14e7948b97782",
       "edits": [
         {
           "start": 50,
@@ -1354292,7 +1354292,7 @@
           "end": 4560,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 4561,
@@ -1354313,7 +1354313,7 @@
           "end": 4590,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 4591,
@@ -1415712,7 +1415712,7 @@
       "original": "qc.java",
       "renamed": "GameSession.java",
       "inputSha256": "7a5446e9a9f769263f0e6ae2c0a4efa579defbcdd10bccd04e1a0259a23203ab",
-      "outputSha256": "0e8a393ffa560654a8828731c6a236cad3deca6c711735c234fb4c5edb124b0a",
+      "outputSha256": "99b6a892387853bddd31649f13702aa55239055c206b0eec30c1bb967c82f63f",
       "edits": [
         {
           "start": 71,
@@ -1428735,14 +1428735,14 @@
           "end": 44331,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 44332,
           "end": 44333,
           "symbol": "M:qg.b()V",
           "original": "b",
-          "renamed": "performAction1357"
+          "renamed": "syncRasterClip"
         },
         {
           "start": 44345,
@@ -1501293,16 +1501293,16 @@
     },
     {
       "original": "qg.java",
-      "renamed": "MixedSupport104.java",
+      "renamed": "RasterViewport.java",
       "inputSha256": "8c245c08b3be803f482ae51f32a2fbcd9b34adbe62bf440aa700bd0942d93d8c",
-      "outputSha256": "5ca50cd410e7e2c4f9f32381587a2898765411cc11e31aa1f643a36d222796b0",
+      "outputSha256": "9dd9be641bb2eb29c33cbe73422b3d1debca8842dbf9e0bf623bb0bd823d0eee",
       "edits": [
         {
           "start": 50,
           "end": 52,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 80,
@@ -1501372,7 +1501372,7 @@
           "end": 329,
           "symbol": "M:qg.c()V",
           "original": "c",
-          "renamed": "performAction1358"
+          "renamed": "updateViewportCenter"
         },
         {
           "start": 342,
@@ -1501449,21 +1501449,21 @@
           "end": 582,
           "symbol": "M:qg.b()V",
           "original": "b",
-          "renamed": "performAction1357"
+          "renamed": "syncRasterClip"
         },
         {
           "start": 595,
           "end": 597,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 598,
           "end": 599,
           "symbol": "M:qg.a(IIII)V",
           "original": "a",
-          "renamed": "performAction1356"
+          "renamed": "setViewportBounds"
         },
         {
           "start": 600,
@@ -1501526,7 +1501526,7 @@
           "end": 687,
           "symbol": "M:qg.a(IIII)V",
           "original": "a",
-          "renamed": "performAction1356"
+          "renamed": "setViewportBounds"
         },
         {
           "start": 692,
@@ -1501610,14 +1501610,14 @@
           "end": 840,
           "symbol": "C:qg",
           "original": "qg",
-          "renamed": "MixedSupport104"
+          "renamed": "RasterViewport"
         },
         {
           "start": 841,
           "end": 842,
           "symbol": "M:qg.c()V",
           "original": "c",
-          "renamed": "performAction1358"
+          "renamed": "updateViewportCenter"
         },
         {
           "start": 858,
@@ -1639943,7 +1639943,7 @@
       "original": "th.java",
       "renamed": "MixedSupport122.java",
       "inputSha256": "9abed24d4f1dcb5129bb42bd496abedf2c6973e3e966aaaa601896e56f113cfa",
-      "outputSha256": "7557d7182046326470c4f215e4620b466e82503624948be67ca6484bc6361a62",
+      "outputSha256": "90d29a57b06f81b4d98462d59f374bf717473f7675589806af91631774641c04",
       "edits": [
         {
           "start": 50,
@@ -1640013,7 +1640013,7 @@
           "end": 208,
           "symbol": "M:ia.a(Lui;III)V",
           "original": "a",
-          "renamed": "performAction0689"
+          "renamed": "scheduleModuleTransition"
         },
         {
           "start": 209,
@@ -1763840,10 +1763840,10 @@
       "commit": "1655ca853d0d4027018f3efcdc37be76ab7895f4",
       "subdirectory": "games/dekobloko"
     },
-    "rulesSha256": "ac732851aa37ee142e6431b1c16e8180128ce49d8d74a5e52e9b262d66cf6689",
+    "rulesSha256": "02496fccd24483ceb1336086e905e52b0126bc75831d673fe7f8094c574be4bc",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "889d4c36cb11f8cc007dc663a1f4a375f6d1a96a9677a6a24037a9c86fb474d8",
-    "outputTreeSha256": "ada648a69d6b908a3494d3c37b77516e8f1acc18578cd8a19f1bf468b008c8bb",
+    "outputTreeSha256": "19bdba835b9d8bfa1cd9a32491238bceb64a34e396aecd3411c8db43a1346336",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

@@ -63,15 +63,15 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         integerLocal16 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (integerArgument4 >= 0 &&
-            MixedSupport104.integerState0654 > integerArgument8) {
+            RasterViewport.integerState0654 > integerArgument8) {
             if (0 > integerArgument1 &&
               0 > integerArgument7 &&
               integerArgument3 < 0) {
               return;
             }
-            if (integerArgument1 >= MixedSupport104.integerState0653 &&
-              integerArgument7 >= MixedSupport104.integerState0653 &&
-              MixedSupport104.integerState0653 <= integerArgument3) {
+            if (integerArgument1 >= RasterViewport.integerState0653 &&
+              integerArgument7 >= RasterViewport.integerState0653 &&
+              RasterViewport.integerState0653 <= integerArgument3) {
               return;
             }
             if (byteArgument6 != 117) {
@@ -136,14 +136,14 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 }
               }
               if (frameRemainderLocal23) {
-                integerLocal20 = MixedSupport104.integerArrayState0197[integerArgument8];
+                integerLocal20 = RasterViewport.integerArrayState0197[integerArgument8];
                 while (integerArgument2 > integerArgument8) {
                   integerLocal14 = integerLocal5 >> 16;
-                  if (MixedSupport104.integerState0653 > integerLocal14) {
+                  if (RasterViewport.integerState0653 > integerLocal14) {
                     integerLocal15 = (integerLocal7 >> 16) - (integerLocal5 >> 16);
                     if (integerLocal15 != 0) {
-                      if (MixedSupport104.integerState0653 <= integerLocal15 + integerLocal14) {
-                        integerLocal15 = -1 + (-integerLocal14 + MixedSupport104.integerState0653);
+                      if (RasterViewport.integerState0653 <= integerLocal15 + integerLocal14) {
+                        integerLocal15 = -1 + (-integerLocal14 + RasterViewport.integerState0653);
                       }
                       if (integerLocal14 < 0) {
                         TextLayout.performAction0232(integerLocal20, (byte) 57, integerArrayArgument9, integerArgument5, integerLocal15 + integerLocal14);
@@ -152,13 +152,13 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                       }
                     } else {
                       if (0 <= integerLocal14 &&
-                        MixedSupport104.integerState0653 > integerLocal14) {
+                        RasterViewport.integerState0653 > integerLocal14) {
                         TextLayout.performAction0232(integerLocal14 + integerLocal20, (byte) 57, integerArrayArgument9, integerArgument5, integerLocal15);
                       }
                     }
                   }
                   integerArgument8++;
-                  if (MixedSupport104.integerState0654 <= integerArgument8) {
+                  if (RasterViewport.integerState0654 <= integerArgument8) {
                     return;
                   }
                   integerLocal7 = integerLocal7 + integerLocal9;
@@ -187,14 +187,14 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               integerLocal5 = integerLocal5 + integerArgument8 * integerLocal8;
               integerArgument8 = 0;
             }
-            integerLocal17 = MixedSupport104.integerArrayState0197[integerArgument8];
+            integerLocal17 = RasterViewport.integerArrayState0197[integerArgument8];
             while (integerArgument4 > integerArgument8) {
               integerLocal18 = integerLocal5 >> 16;
-              if (MixedSupport104.integerState0653 > integerLocal18) {
+              if (RasterViewport.integerState0653 > integerLocal18) {
                 integerLocal19 = -(integerLocal5 >> 16) + (integerLocal7 >> 16);
                 if (integerLocal19 != 0) {
-                  if (MixedSupport104.integerState0653 <= integerLocal19 + integerLocal18) {
-                    integerLocal19 = MixedSupport104.integerState0653 - integerLocal18 - 1;
+                  if (RasterViewport.integerState0653 <= integerLocal19 + integerLocal18) {
+                    integerLocal19 = RasterViewport.integerState0653 - integerLocal18 - 1;
                   }
                   if (integerLocal18 < 0) {
                     TextLayout.performAction0232(integerLocal17, (byte) 57, integerArrayArgument9, integerArgument5, integerLocal18 + integerLocal19);
@@ -203,13 +203,13 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                   }
                 } else {
                   if (0 <= integerLocal18 &&
-                    MixedSupport104.integerState0653 > integerLocal18) {
+                    RasterViewport.integerState0653 > integerLocal18) {
                     TextLayout.performAction0232(integerLocal18 + integerLocal17, (byte) 57, integerArrayArgument9, integerArgument5, integerLocal19);
                   }
                 }
               }
               integerArgument8++;
-              if (MixedSupport104.integerState0654 <= integerArgument8) {
+              if (RasterViewport.integerState0654 <= integerArgument8) {
                 return;
               }
               integerLocal7 = integerLocal7 + integerLocal9;

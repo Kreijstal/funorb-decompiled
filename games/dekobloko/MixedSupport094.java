@@ -117,8 +117,8 @@ final class MixedSupport094 implements WidgetRenderer {
           integerLocal14 = integerLocal26 * integerArrayArgument2[3] - (-(integerArrayArgument2[4] * integerLocal27) - integerArrayArgument2[5] * integerLocal28) >> -NetworkSupport007.integerState0503 + 16;
           integerLocal15 = integerArrayArgument2[6] * integerLocal26 + integerArrayArgument2[7] * integerLocal27 + integerLocal28 * integerArrayArgument2[8] >> 16 - NetworkSupport007.integerState0503;
           integerLocal16 = integerLocal28 * integerArrayArgument2[11] + integerArrayArgument2[10] * integerLocal27 + integerLocal26 * integerArrayArgument2[9] >> 16;
-          integerLocal26 = MixedSupport104.integerState0651;
-          integerLocal27 = MixedSupport104.integerState0652;
+          integerLocal26 = RasterViewport.integerState0651;
+          integerLocal27 = RasterViewport.integerState0652;
           integerLocal28 = 0;
           scanLoop1: while (true) {
             if (integerLocal28 < mixedSupport138Argument7.shortState0003) {

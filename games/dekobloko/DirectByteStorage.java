@@ -66,7 +66,7 @@ final class DirectByteStorage extends ByteStorage {
             indexedSpriteArrayLocal7 = indexedSpriteArrayArrayLocal3[integerLocal14];
             IndexedSprite[] indexedSpriteArrayLocal18 = indexedSpriteArrayLocal7;
             for (integerLocal8 = 0; indexedSpriteArrayLocal7.length > integerLocal8; integerLocal8++) {
-              indexedSpriteArrayLocal7[integerLocal8] = MixedSupport052.computeIndexedSprite0620(0, integerArrayArrayLocal4[integerLocal8], indexedSpriteArrayLocal2[integerLocal14]);
+              indexedSpriteArrayLocal7[integerLocal8] = MixedSupport052.copyIndexedSpriteWithPalette(0, integerArrayArrayLocal4[integerLocal8], indexedSpriteArrayLocal2[integerLocal14]);
             }
           }
           integerLocal17 = rgbSpriteLocal1.integerState0255;

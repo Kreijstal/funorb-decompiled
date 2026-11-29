@@ -1509,7 +1509,7 @@ final class GameMenuPanel {
         if (integerArgument1 != 2047) {
           integerArrayState0122 = (int[]) null;
         }
-        return MixedSupport104.integerArrayState0196[integerArgument2 & 2047];
+        return RasterViewport.integerArrayState0196[integerArgument2 & 2047];
     }
 
     final void performAction0863(byte byteArgument1) {

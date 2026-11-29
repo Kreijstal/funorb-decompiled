@@ -16,7 +16,7 @@ abstract class AbstractSprite extends DualNode {
     static String stringState0202;
     static SceneWidget sceneWidgetState0040;
 
-    final static BinaryBitmapFont computeRenderingSupport0090580(IndexedSprite[] indexedSpriteArrayArgument1, int integerArgument2, byte[] byteArrayArgument3) {
+    final static BinaryBitmapFont createBitmapFontFromGlyphSprites(IndexedSprite[] indexedSpriteArrayArgument1, int integerArgument2, byte[] byteArrayArgument3) {
         int integerLocal1 = 0;
         BinaryBitmapFont stackRenderingSupport009Local2 = null;
         RuntimeException stackRuntimeExceptionLocal3 = null;
