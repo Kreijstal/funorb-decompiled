@@ -2484,6 +2484,14 @@
       "renamedSymbol": "M:ak.paintWidget(ZLUiWidget;III)V"
     },
     {
+      "symbol": "M:al.a(CII)Ljava/lang/String;",
+      "originalName": "a",
+      "to": "buildCharacterFilledString",
+      "evidence": "Source-purpose review: Allocates a character array of the requested length and fills it with the supplied character.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:SocketConnector.buildCharacterFilledString(CII)Ljava/lang/String;"
+    },
+    {
       "symbol": "M:al.a(I)Ljava/net/Socket;",
       "originalName": "a",
       "to": "openSocket",
@@ -3834,6 +3842,14 @@
       "evidence": "Retain the guarded millisecond delay helper,including the original delay-1 then1 split for multiples of ten where specified. Preserve parameter-derived threshold/modulo behavior,inner helper arguments,all guard effects,early returns and exception wrappers. Complete original-body SHA256 9e3af4adf7cfe601bbd218ccb5cda124dc280c5a01ad7b36ea72e75cded171c9. Naming only;preserve full original JVM parameter widths/domains,all operators/constants/diagnostic strings,integer overflow,FP/cast order,shared aliases,partial writes,allocation/call/exception order,and declared modifiers. No class,field,parameter,local,native or class-name-literal changes. Existing meaningful aliases remain unchanged except the one explicitly reviewed Wizard Run correction.",
       "confidence": "reviewed",
       "renamedSymbol": "M:em.sleepMillis(JZ)V"
+    },
+    {
+      "symbol": "M:em.a(Ljava/lang/Object;BLmd;)V",
+      "originalName": "a",
+      "to": "postAwtWakeupEvent",
+      "evidence": "Source-purpose review: Polls the AWT queue briefly, then posts a dummy action event to the same queue when an event source is available.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V"
     },
     {
       "symbol": "M:em.b(IIII)V",
@@ -8610,6 +8626,14 @@
       "evidence": "Source-purpose review: Clears 4 owned static reference fields by null assignment. Full source-bound restricted-effect parse permits only these null stores, primitive guard/local expressions, conditional returns, and direct self calls (1 sites). No external calls or foreign field/array effects. Preserve modifiers,full primitive domains,casts,sentinel control flow,self recursion/overflow,division exceptions and original write/evaluation order. Effect parser passed7positive/14hostile fixtures;representative bodies/callers separately reviewed;all original caller bindings retained. Cleanup synonym selected to avoid inherited or same-signature name collisions;all unselected meaningful names preserved.",
       "confidence": "reviewed",
       "renamedSymbol": "M:re.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:re.a(IC)Z",
+      "originalName": "a",
+      "to": "isAsciiDigit",
+      "evidence": "Source-purpose review: Tests the character against the inclusive ASCII decimal digit range, 48 through 57.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:re.isAsciiDigit(IC)Z"
     },
     {
       "symbol": "M:rf.a(B)Lwd;",
@@ -49104,7 +49128,7 @@
     },
     {
       "symbol": "L:al.a(CII)Ljava/lang/String;#0",
-      "renamedSymbol": "L:SocketConnector.a(CII)Ljava/lang/String;#0",
+      "renamedSymbol": "L:SocketConnector.buildCharacterFilledString(CII)Ljava/lang/String;#0",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -49115,7 +49139,7 @@
     },
     {
       "symbol": "L:al.a(CII)Ljava/lang/String;#1",
-      "renamedSymbol": "L:SocketConnector.a(CII)Ljava/lang/String;#1",
+      "renamedSymbol": "L:SocketConnector.buildCharacterFilledString(CII)Ljava/lang/String;#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -49126,7 +49150,7 @@
     },
     {
       "symbol": "L:al.a(CII)Ljava/lang/String;#2",
-      "renamedSymbol": "L:SocketConnector.a(CII)Ljava/lang/String;#2",
+      "renamedSymbol": "L:SocketConnector.buildCharacterFilledString(CII)Ljava/lang/String;#2",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -49137,7 +49161,7 @@
     },
     {
       "symbol": "L:al.a(CII)Ljava/lang/String;#3",
-      "renamedSymbol": "L:SocketConnector.a(CII)Ljava/lang/String;#3",
+      "renamedSymbol": "L:SocketConnector.buildCharacterFilledString(CII)Ljava/lang/String;#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -66891,7 +66915,7 @@
     },
     {
       "symbol": "L:em.a(Ljava/lang/Object;BLmd;)V#0",
-      "renamedSymbol": "L:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#0",
+      "renamedSymbol": "L:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#0",
       "originalName": "var3_int",
       "renamedName": "var3_int",
       "declaration": {
@@ -66902,7 +66926,7 @@
     },
     {
       "symbol": "L:em.a(Ljava/lang/Object;BLmd;)V#1",
-      "renamedSymbol": "L:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#1",
+      "renamedSymbol": "L:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#1",
       "originalName": "stackIn_17_0",
       "renamedName": "stackIn_17_0",
       "declaration": {
@@ -66913,7 +66937,7 @@
     },
     {
       "symbol": "L:em.a(Ljava/lang/Object;BLmd;)V#10",
-      "renamedSymbol": "L:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#10",
+      "renamedSymbol": "L:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#10",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -66924,7 +66948,7 @@
     },
     {
       "symbol": "L:em.a(Ljava/lang/Object;BLmd;)V#11",
-      "renamedSymbol": "L:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#11",
+      "renamedSymbol": "L:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#11",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -66935,7 +66959,7 @@
     },
     {
       "symbol": "L:em.a(Ljava/lang/Object;BLmd;)V#12",
-      "renamedSymbol": "L:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#12",
+      "renamedSymbol": "L:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#12",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -66946,7 +66970,7 @@
     },
     {
       "symbol": "L:em.a(Ljava/lang/Object;BLmd;)V#2",
-      "renamedSymbol": "L:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#2",
+      "renamedSymbol": "L:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#2",
       "originalName": "stackIn_17_1",
       "renamedName": "stackIn_17_1",
       "declaration": {
@@ -66957,7 +66981,7 @@
     },
     {
       "symbol": "L:em.a(Ljava/lang/Object;BLmd;)V#3",
-      "renamedSymbol": "L:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#3",
+      "renamedSymbol": "L:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#3",
       "originalName": "stackIn_18_2",
       "renamedName": "stackIn_18_2",
       "declaration": {
@@ -66968,7 +66992,7 @@
     },
     {
       "symbol": "L:em.a(Ljava/lang/Object;BLmd;)V#4",
-      "renamedSymbol": "L:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#4",
+      "renamedSymbol": "L:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#4",
       "originalName": "stackIn_20_1",
       "renamedName": "stackIn_20_1",
       "declaration": {
@@ -66979,7 +67003,7 @@
     },
     {
       "symbol": "L:em.a(Ljava/lang/Object;BLmd;)V#5",
-      "renamedSymbol": "L:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#5",
+      "renamedSymbol": "L:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#5",
       "originalName": "stackIn_21_2",
       "renamedName": "stackIn_21_2",
       "declaration": {
@@ -66990,7 +67014,7 @@
     },
     {
       "symbol": "L:em.a(Ljava/lang/Object;BLmd;)V#6",
-      "renamedSymbol": "L:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#6",
+      "renamedSymbol": "L:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -67001,7 +67025,7 @@
     },
     {
       "symbol": "L:em.a(Ljava/lang/Object;BLmd;)V#7",
-      "renamedSymbol": "L:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#7",
+      "renamedSymbol": "L:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#7",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -67012,7 +67036,7 @@
     },
     {
       "symbol": "L:em.a(Ljava/lang/Object;BLmd;)V#8",
-      "renamedSymbol": "L:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#8",
+      "renamedSymbol": "L:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#8",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -67023,7 +67047,7 @@
     },
     {
       "symbol": "L:em.a(Ljava/lang/Object;BLmd;)V#9",
-      "renamedSymbol": "L:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#9",
+      "renamedSymbol": "L:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#9",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -130053,7 +130077,7 @@
     },
     {
       "symbol": "L:re.a(IC)Z#0",
-      "renamedSymbol": "L:re.a(IC)Z#0",
+      "renamedSymbol": "L:re.isAsciiDigit(IC)Z#0",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -157861,9 +157885,9 @@
     },
     {
       "symbol": "M:al.a(CII)Ljava/lang/String;",
-      "renamedSymbol": "M:SocketConnector.a(CII)Ljava/lang/String;",
+      "renamedSymbol": "M:SocketConnector.buildCharacterFilledString(CII)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "buildCharacterFilledString",
       "declaration": {
         "file": "al.java",
         "start": 2217,
@@ -161513,9 +161537,9 @@
     },
     {
       "symbol": "M:em.a(Ljava/lang/Object;BLmd;)V",
-      "renamedSymbol": "M:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V",
+      "renamedSymbol": "M:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "postAwtWakeupEvent",
       "declaration": {
         "file": "em.java",
         "start": 4354,
@@ -174042,9 +174066,9 @@
     },
     {
       "symbol": "M:re.a(IC)Z",
-      "renamedSymbol": "M:re.a(IC)Z",
+      "renamedSymbol": "M:re.isAsciiDigit(IC)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "isAsciiDigit",
       "declaration": {
         "file": "re.java",
         "start": 249,
@@ -184514,7 +184538,7 @@
     },
     {
       "symbol": "P:al.a(CII)Ljava/lang/String;#0",
-      "renamedSymbol": "P:SocketConnector.a(CII)Ljava/lang/String;#0",
+      "renamedSymbol": "P:SocketConnector.buildCharacterFilledString(CII)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -184525,7 +184549,7 @@
     },
     {
       "symbol": "P:al.a(CII)Ljava/lang/String;#1",
-      "renamedSymbol": "P:SocketConnector.a(CII)Ljava/lang/String;#1",
+      "renamedSymbol": "P:SocketConnector.buildCharacterFilledString(CII)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -184536,7 +184560,7 @@
     },
     {
       "symbol": "P:al.a(CII)Ljava/lang/String;#2",
-      "renamedSymbol": "P:SocketConnector.a(CII)Ljava/lang/String;#2",
+      "renamedSymbol": "P:SocketConnector.buildCharacterFilledString(CII)Ljava/lang/String;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -192434,7 +192458,7 @@
     },
     {
       "symbol": "P:em.a(Ljava/lang/Object;BLmd;)V#0",
-      "renamedSymbol": "P:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#0",
+      "renamedSymbol": "P:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -192445,7 +192469,7 @@
     },
     {
       "symbol": "P:em.a(Ljava/lang/Object;BLmd;)V#1",
-      "renamedSymbol": "P:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#1",
+      "renamedSymbol": "P:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -192456,7 +192480,7 @@
     },
     {
       "symbol": "P:em.a(Ljava/lang/Object;BLmd;)V#2",
-      "renamedSymbol": "P:em.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#2",
+      "renamedSymbol": "P:em.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -222497,7 +222521,7 @@
     },
     {
       "symbol": "P:re.a(IC)Z#0",
-      "renamedSymbol": "P:re.a(IC)Z#0",
+      "renamedSymbol": "P:re.isAsciiDigit(IC)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -222508,7 +222532,7 @@
     },
     {
       "symbol": "P:re.a(IC)Z#1",
-      "renamedSymbol": "P:re.a(IC)Z#1",
+      "renamedSymbol": "P:re.isAsciiDigit(IC)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -245529,7 +245553,7 @@
       "original": "al.java",
       "renamed": "SocketConnector.java",
       "inputSha256": "f959c183fe297caf010e35e83a173ee018216857c329038a4e91efca30761c70",
-      "outputSha256": "bdb7fee78c93b2bb917538774ffad94b5f1717b28983bff60f54749f2ff4f4f9",
+      "outputSha256": "7e1e8c101018326057c6daf385efe9235b4316ad71a6cca365f5a410f15ce600",
       "edits": [
         {
           "start": 72,
@@ -245658,11 +245682,25 @@
           "renamed": "resetClip"
         },
         {
+          "start": 2217,
+          "end": 2218,
+          "symbol": "M:al.a(CII)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "buildCharacterFilledString"
+        },
+        {
           "start": 2835,
           "end": 2837,
           "symbol": "C:al",
           "original": "al",
           "renamed": "SocketConnector"
+        },
+        {
+          "start": 2838,
+          "end": 2839,
+          "symbol": "M:al.a(CII)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "buildCharacterFilledString"
         },
         {
           "start": 2892,
@@ -246821,7 +246859,7 @@
       "original": "bg.java",
       "renamed": "AccountRegistrationPanel.java",
       "inputSha256": "946ac21c1695b97e6280c18aa2845f83e3e76833e07ab884f5843f886cd8b4ae",
-      "outputSha256": "70c199e785fdf0d16b73dddfb6ae6a5625206ae423e9e223c710b6685c1d6694",
+      "outputSha256": "b6e315e9274a2b25b39ff19ae6d7d4053ff3afa5990c0f419482125413d73b8e",
       "edits": [
         {
           "start": 50,
@@ -247102,6 +247140,13 @@
           "symbol": "C:ik",
           "original": "ik",
           "renamed": "SpriteState"
+        },
+        {
+          "start": 13253,
+          "end": 13254,
+          "symbol": "M:re.a(IC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 13985,
@@ -261498,7 +261543,7 @@
       "original": "em.java",
       "renamed": "em.java",
       "inputSha256": "04535b41092dff0e80284e74e021051b605757ef4aa3be2dd5821ac68da72ad0",
-      "outputSha256": "d0cf43c6dc6df75ed09593e4af701368015ba7f5a023e7537c7319caf010e389",
+      "outputSha256": "61834168711d2032648558c3a4269b44f09963c72bdce6a0bbe99f04936f63ac",
       "edits": [
         {
           "start": 80,
@@ -261758,6 +261803,13 @@
           "symbol": "C:hi",
           "original": "hi",
           "renamed": "GzipDecompressor"
+        },
+        {
+          "start": 4354,
+          "end": 4355,
+          "symbol": "M:em.a(Ljava/lang/Object;BLmd;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 4384,
@@ -262979,7 +263031,7 @@
       "original": "fc.java",
       "renamed": "GameApplet.java",
       "inputSha256": "ff7c2bd985bcfcb7fc0c41086883c3e29ac23849212378debb6461dab5dc2004",
-      "outputSha256": "a4a859a3ff64675e911367e66d7eb4e19837f0c98e6cc0e20923f36eb86d6447",
+      "outputSha256": "e0b5be6a33cbdfc4d8cf2e77f3155d3c06a843671b9b19e208bd0adcd4b6a4cc",
       "edits": [
         {
           "start": 60,
@@ -263071,6 +263123,13 @@
           "symbol": "M:fc.a(BLjava/lang/String;)V",
           "original": "a",
           "renamed": "showErrorPage"
+        },
+        {
+          "start": 7364,
+          "end": 7365,
+          "symbol": "M:re.a(IC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 7860,
@@ -263190,6 +263249,13 @@
           "symbol": "M:fc.b(I)V",
           "original": "b",
           "renamed": "renderAppletFrame"
+        },
+        {
+          "start": 11264,
+          "end": 11265,
+          "symbol": "M:em.a(Ljava/lang/Object;BLmd;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 11266,
@@ -264151,7 +264217,7 @@
       "original": "ff.java",
       "renamed": "PcmOutputWorker.java",
       "inputSha256": "66544510acf0d2300a15f14c7f43a86ade8d875cf78073bd481b67e0e0926a15",
-      "outputSha256": "f232d90c0fe234176db9dc7d799e0057e3d3ec773aa3d58164e738a562ef08c5",
+      "outputSha256": "68564fe74ae556c6b1fe1ffeefeaa4409f1aa3d4ae0e9a23f5d717b2d1913eaf",
       "edits": [
         {
           "start": 50,
@@ -264607,6 +264673,13 @@
           "symbol": "M:em.a(JZ)V",
           "original": "a",
           "renamed": "sleepMillis"
+        },
+        {
+          "start": 10716,
+          "end": 10717,
+          "symbol": "M:em.a(Ljava/lang/Object;BLmd;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 11104,
@@ -266561,7 +266634,7 @@
       "original": "gg.java",
       "renamed": "gg.java",
       "inputSha256": "8ccd0974ef38710870339c68bfa557694bc95548a93d6b1550a500b1ef6690aa",
-      "outputSha256": "edff441cf9b6d1657d3d4968552be2ffc72f029193b7c8020a305f6058a903f1",
+      "outputSha256": "6db11fd199c90ba71d3aa7c557c9312b1d1ffe91d762b50b76ff34f70e4d39e6",
       "edits": [
         {
           "start": 94,
@@ -266578,11 +266651,25 @@
           "renamed": "substituteIndexedPlaceholders"
         },
         {
+          "start": 1362,
+          "end": 1363,
+          "symbol": "M:re.a(IC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
+        },
+        {
           "start": 1567,
           "end": 1569,
           "symbol": "C:ra",
           "original": "ra",
           "renamed": "StandardContentDialog"
+        },
+        {
+          "start": 2718,
+          "end": 2719,
+          "symbol": "M:re.a(IC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 2923,
@@ -316342,8 +316429,15 @@
       "original": "re.java",
       "renamed": "re.java",
       "inputSha256": "5919ee153e06d70cfa1da5950f87c0ce3c7371b2a0deff85677b511371108bb4",
-      "outputSha256": "aafb11eedaf03ae196990e04c6808825997b322646183eb82dcc5f22e1a706ea",
+      "outputSha256": "4b82e7a0bc66f002e3d5f90b3123dfb8aa6f377cccf593a23dab479595370034",
       "edits": [
+        {
+          "start": 249,
+          "end": 250,
+          "symbol": "M:re.a(IC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
+        },
         {
           "start": 491,
           "end": 492,
@@ -333383,7 +333477,7 @@
       "original": "ve.java",
       "renamed": "ve.java",
       "inputSha256": "e4e67c844bde63dcc41da0c4cd2f3b81a94c47187d6364e58118c05bef3d0901",
-      "outputSha256": "0efd48214450567433844dc58ced4b2cf0534faa238ebc19bb81276e48285035",
+      "outputSha256": "4259bf29cd7e947e24b274e4e4064a5461b35ccb7fbd2b4d9ef7365ecd567b8b",
       "edits": [
         {
           "start": 77,
@@ -333440,6 +333534,13 @@
           "symbol": "C:al",
           "original": "al",
           "renamed": "SocketConnector"
+        },
+        {
+          "start": 970,
+          "end": 971,
+          "symbol": "M:al.a(CII)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "buildCharacterFilledString"
         },
         {
           "start": 2238,
@@ -339969,10 +340070,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/monkeypuzzle2"
     },
-    "rulesSha256": "b7eb2c49144d457cbd722d3380894c78a78cdffac3a136ba1bce990ccef83d3a",
+    "rulesSha256": "1d68ec5807df2440d5d0718fbcea2c100feb0665da6291ee2bda96a43f1920e6",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "93725a16c404bfa404f75b5318d7a2eb01b9193f74e7452660d253489b58f680",
-    "outputTreeSha256": "cc73bee9896f940f1ed6d6ecd96b8b8ae1eb6ff74e8983dc026ec8930137b9cf",
+    "outputTreeSha256": "93b10af4ae00b4ead526ae273e9e09912c82417c26a77afa114d643e6eaf356a",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

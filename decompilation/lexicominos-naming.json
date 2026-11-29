@@ -6172,6 +6172,14 @@
       "renamedSymbol": "M:AccountRequestState.releaseStatics(I)V"
     },
     {
+      "symbol": "M:ki.a(Ljava/lang/Object;Lab;I)V",
+      "originalName": "a",
+      "to": "postAwtWakeupEvent",
+      "evidence": "Source-purpose review: Polls the AWT queue briefly, then posts a dummy action event to the same queue when an event source is available.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V"
+    },
+    {
       "symbol": "M:kj.a()I",
       "originalName": "a",
       "to": "getSchedulingCost",
@@ -97384,7 +97392,7 @@
     },
     {
       "symbol": "L:ki.a(Ljava/lang/Object;Lab;I)V#0",
-      "renamedSymbol": "L:AccountRequestState.a(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#0",
+      "renamedSymbol": "L:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#0",
       "originalName": "stackIn_16_0",
       "renamedName": "stackIn_16_0",
       "declaration": {
@@ -97395,7 +97403,7 @@
     },
     {
       "symbol": "L:ki.a(Ljava/lang/Object;Lab;I)V#1",
-      "renamedSymbol": "L:AccountRequestState.a(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#1",
+      "renamedSymbol": "L:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#1",
       "originalName": "stackIn_16_1",
       "renamedName": "stackIn_16_1",
       "declaration": {
@@ -97406,7 +97414,7 @@
     },
     {
       "symbol": "L:ki.a(Ljava/lang/Object;Lab;I)V#10",
-      "renamedSymbol": "L:AccountRequestState.a(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#10",
+      "renamedSymbol": "L:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -97417,7 +97425,7 @@
     },
     {
       "symbol": "L:ki.a(Ljava/lang/Object;Lab;I)V#11",
-      "renamedSymbol": "L:AccountRequestState.a(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#11",
+      "renamedSymbol": "L:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#11",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -97428,7 +97436,7 @@
     },
     {
       "symbol": "L:ki.a(Ljava/lang/Object;Lab;I)V#2",
-      "renamedSymbol": "L:AccountRequestState.a(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#2",
+      "renamedSymbol": "L:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#2",
       "originalName": "stackIn_17_2",
       "renamedName": "stackIn_17_2",
       "declaration": {
@@ -97439,7 +97447,7 @@
     },
     {
       "symbol": "L:ki.a(Ljava/lang/Object;Lab;I)V#3",
-      "renamedSymbol": "L:AccountRequestState.a(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#3",
+      "renamedSymbol": "L:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#3",
       "originalName": "stackIn_19_1",
       "renamedName": "stackIn_19_1",
       "declaration": {
@@ -97450,7 +97458,7 @@
     },
     {
       "symbol": "L:ki.a(Ljava/lang/Object;Lab;I)V#4",
-      "renamedSymbol": "L:AccountRequestState.a(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#4",
+      "renamedSymbol": "L:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#4",
       "originalName": "stackIn_20_2",
       "renamedName": "stackIn_20_2",
       "declaration": {
@@ -97461,7 +97469,7 @@
     },
     {
       "symbol": "L:ki.a(Ljava/lang/Object;Lab;I)V#5",
-      "renamedSymbol": "L:AccountRequestState.a(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#5",
+      "renamedSymbol": "L:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -97472,7 +97480,7 @@
     },
     {
       "symbol": "L:ki.a(Ljava/lang/Object;Lab;I)V#6",
-      "renamedSymbol": "L:AccountRequestState.a(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#6",
+      "renamedSymbol": "L:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#6",
       "originalName": "var3_int",
       "renamedName": "var3_int",
       "declaration": {
@@ -97483,7 +97491,7 @@
     },
     {
       "symbol": "L:ki.a(Ljava/lang/Object;Lab;I)V#7",
-      "renamedSymbol": "L:AccountRequestState.a(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#7",
+      "renamedSymbol": "L:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#7",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -97494,7 +97502,7 @@
     },
     {
       "symbol": "L:ki.a(Ljava/lang/Object;Lab;I)V#8",
-      "renamedSymbol": "L:AccountRequestState.a(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#8",
+      "renamedSymbol": "L:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#8",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -97505,7 +97513,7 @@
     },
     {
       "symbol": "L:ki.a(Ljava/lang/Object;Lab;I)V#9",
-      "renamedSymbol": "L:AccountRequestState.a(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#9",
+      "renamedSymbol": "L:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#9",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -169797,9 +169805,9 @@
     },
     {
       "symbol": "M:ki.a(Ljava/lang/Object;Lab;I)V",
-      "renamedSymbol": "M:AccountRequestState.a(Ljava/lang/Object;LPlatformTaskDispatcher;I)V",
+      "renamedSymbol": "M:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "postAwtWakeupEvent",
       "declaration": {
         "file": "ki.java",
         "start": 1914,
@@ -208220,7 +208228,7 @@
     },
     {
       "symbol": "P:ki.a(Ljava/lang/Object;Lab;I)V#0",
-      "renamedSymbol": "P:AccountRequestState.a(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#0",
+      "renamedSymbol": "P:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -208231,7 +208239,7 @@
     },
     {
       "symbol": "P:ki.a(Ljava/lang/Object;Lab;I)V#1",
-      "renamedSymbol": "P:AccountRequestState.a(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#1",
+      "renamedSymbol": "P:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -208242,7 +208250,7 @@
     },
     {
       "symbol": "P:ki.a(Ljava/lang/Object;Lab;I)V#2",
-      "renamedSymbol": "P:AccountRequestState.a(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#2",
+      "renamedSymbol": "P:AccountRequestState.postAwtWakeupEvent(Ljava/lang/Object;LPlatformTaskDispatcher;I)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -270350,7 +270358,7 @@
       "original": "fd.java",
       "renamed": "PcmOutputWorker.java",
       "inputSha256": "c4eb4b4e83a82931a88f60de7157bd38dab7a4fd775418ea39d26254ad26e7a7",
-      "outputSha256": "4830c5dfe60faff53f79abd54ca609fca8b63b4a8e075fd8964521272cbc81af",
+      "outputSha256": "2d9dd2e1b93ff216d7acbe9635e0b2c1f4dfb4b7fd49e6982aeac060ed1e7f95",
       "edits": [
         {
           "start": 50,
@@ -270533,6 +270541,13 @@
           "symbol": "C:ki",
           "original": "ki",
           "renamed": "AccountRequestState"
+        },
+        {
+          "start": 5433,
+          "end": 5434,
+          "symbol": "M:ki.a(Ljava/lang/Object;Lab;I)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 5720,
@@ -299593,7 +299608,7 @@
       "original": "ki.java",
       "renamed": "AccountRequestState.java",
       "inputSha256": "3e22da3359f8fad6baa8c215697deb2471bd8f2d67a449546d68febad95e1920",
-      "outputSha256": "2c771234ad03288496a70c2a56eb6126bd8002e27116840947880d49f4c8b1d8",
+      "outputSha256": "02097c6a187c2e9d39084aeec83c9b80f6d79ec93216e0a37fa5bf0877b1b8f8",
       "edits": [
         {
           "start": 71,
@@ -299678,6 +299693,13 @@
           "symbol": "C:ki",
           "original": "ki",
           "renamed": "AccountRequestState"
+        },
+        {
+          "start": 1914,
+          "end": 1915,
+          "symbol": "M:ki.a(Ljava/lang/Object;Lab;I)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 1931,
@@ -321611,7 +321633,7 @@
       "original": "qb.java",
       "renamed": "GameAppletShell.java",
       "inputSha256": "ba15cff955f6034f3b6c358f6420bd9ec4b2340193104dee7c7a92178c262212",
-      "outputSha256": "9db929258084be9eb91df556cecc7ceef0302357a0c635008b88f61457240bfc",
+      "outputSha256": "0fe7ba00da380a3d4dd94b396ee1f8777592bdc493bdb23e892b3260ca5fb7fc",
       "edits": [
         {
           "start": 60,
@@ -322767,6 +322789,13 @@
           "symbol": "C:ki",
           "original": "ki",
           "renamed": "AccountRequestState"
+        },
+        {
+          "start": 27059,
+          "end": 27060,
+          "symbol": "M:ki.a(Ljava/lang/Object;Lab;I)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 27061,
@@ -356055,10 +356084,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/lexicominos"
     },
-    "rulesSha256": "272fe9dad668589deaf6c2ab2e7aa44cdfe8cc92c708c711c0288b99a71e7199",
+    "rulesSha256": "ba854e1644c429cfb38b13065968a7e0a7bb300f1d831dd0c27fa5cfedf80846",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "22949af4d35aeb01947ba88fae8abd75fe844e3600f8cbc9d8c2d882e5f86ef0",
-    "outputTreeSha256": "6c10338ea39c09c57339c801536fb7d0e1fb1628bbc0ec0807e535769df395da",
+    "outputTreeSha256": "bc82ecc6c59729277c592e68b1fa68ab9f4720b30c99cee4a7fa7da629cbb59c",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

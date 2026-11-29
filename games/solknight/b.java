@@ -61,7 +61,7 @@ final class b {
         var9 = SolKnight.field_L ? 1 : 0;
         try {
           var10 = (CharSequence) ((Object) param0);
-          var3_int = m.a(0, param1, var10);
+          var3_int = m.countCharacterOccurrences(0, param1, var10);
           var4 = new String[1 + var3_int];
           if (!param2) {
             field_a = (String) null;
@@ -117,7 +117,7 @@ final class b {
         var9 = SolKnight.field_L ? 1 : 0;
         try {
           var10 = (CharSequence) ((Object) param0);
-          var3_int = m.a(0, (char) param1, var10);
+          var3_int = m.countCharacterOccurrences(0, (char) param1, var10);
           var4 = new String[1 + var3_int];
           if (!param2) {
             field_a = (String) null;

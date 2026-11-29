@@ -280,7 +280,7 @@ final class sh extends fh {
           if (param1) {
             sh.b(-96);
           }
-          stackIn_4_0 = DualLinkNode.a(param0.field_k.length(), 0, '*');
+          stackIn_4_0 = DualLinkNode.buildCharacterFilledString(param0.field_k.length(), 0, '*');
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

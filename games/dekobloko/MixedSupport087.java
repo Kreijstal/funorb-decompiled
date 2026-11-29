@@ -67,7 +67,7 @@ final class MixedSupport087 {
         RuntimeException caughtExceptionLocal8 = null;
         RuntimeException runtimeExceptionLocal9 = null;
         try {
-          stringLocal1 = MixedSupport089.computeString1140(stringArgument2, -1);
+          stringLocal1 = MixedSupport089.reverseString(stringArgument2, -1);
           if (booleanArgument1) {
             mixedSupport132State0007 = (MixedSupport132) null;
           }

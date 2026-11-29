@@ -134,7 +134,7 @@ final class MidiPcmStream extends PcmStream {
         return this.field_G.hasMidiData();
     }
 
-    final static int a(int param0, CharSequence param1, char param2) {
+    final static int countCharacterOccurrences(int param0, CharSequence param1, char param2) {
         int var6 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;
@@ -1234,7 +1234,7 @@ final class MidiPcmStream extends PcmStream {
         int var4 = 0;
         int var5 = fleas.field_A ? 1 : 0;
         if (param0 > -4) {
-          MidiPcmStream.a(-11, (CharSequence) null, '�');
+          MidiPcmStream.countCharacterOccurrences(-11, (CharSequence) null, '�');
         }
         if (param1 != this.field_T[param2]) {
           this.field_T[param2] = param1;

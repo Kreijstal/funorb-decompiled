@@ -191,7 +191,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var3 < var2.length()) {
-                      stackIn_68_0 = re.a(-49, var2.charAt(var3));
+                      stackIn_68_0 = re.isAsciiDigit(-49, var2.charAt(var3));
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -284,7 +284,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   do {
                     if (!(var3 < AccountRegistrationPanel.field_E)) {
                       this.renderAppletFrame(57);
-                      em.a(IntHashTable.field_e, (byte) -101, rc.field_k);
+                      em.postAwtWakeupEvent(IntHashTable.field_e, (byte) -101, rc.field_k);
                       break;
                     }
                     this.processClientTick((byte) -85);

@@ -10,7 +10,7 @@ class DualLinkNode extends IntrusiveNode {
     static boolean field_o;
     DualLinkNode secondaryNext;
 
-    final static int a(int param0, CharSequence param1, char param2) {
+    final static int countCharacterOccurrences(int param0, CharSequence param1, char param2) {
         int var6 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;

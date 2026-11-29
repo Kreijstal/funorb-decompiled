@@ -36,7 +36,7 @@ final class ve extends mg {
           if (param1 != -775) {
             ve.clearStaticReferences((byte) 94);
           }
-          stackIn_3_0 = SocketConnector.a('*', param0.field_s.length(), 12663);
+          stackIn_3_0 = SocketConnector.buildCharacterFilledString('*', param0.field_s.length(), 12663);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

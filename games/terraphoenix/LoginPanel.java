@@ -311,7 +311,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -31312) {
-            LoginPanel.a(116, 56, '￾');
+            LoginPanel.buildCharacterFilledString(116, 56, '￾');
           }
           var2 = param1.getParameter("username");
           if (var2 != null) {
@@ -417,7 +417,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         }
     }
 
-    final static String a(int param0, int param1, char param2) {
+    final static String buildCharacterFilledString(int param0, int param1, char param2) {
         int var4 = 0;
         int var5 = Terraphoenix.field_V;
         char[] var6 = new char[param1];

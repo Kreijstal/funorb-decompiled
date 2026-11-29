@@ -259,7 +259,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(var3 < ProgressMessageDialog.field_Kb)) {
                       this.renderAppletFrame((byte) -68);
-                      NodeHashTableIterator.a(i.field_A, AwtRasterBuffer.field_h, (byte) -32);
+                      NodeHashTableIterator.postAwtWakeupEvent(i.field_A, AwtRasterBuffer.field_h, (byte) -32);
                       break;
                     }
                     this.processClientTick(-1);

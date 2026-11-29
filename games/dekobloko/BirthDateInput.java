@@ -252,7 +252,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
         }
     }
 
-    final static String computeString1698(char characterArgument1, int integerArgument2, int integerArgument3) {
+    final static String buildCharacterFilledString(char characterArgument1, int integerArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         char[] characterArrayLocal3 = new char[integerArgument2];

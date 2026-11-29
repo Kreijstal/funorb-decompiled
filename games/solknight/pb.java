@@ -128,7 +128,7 @@ final class pb implements WidgetRenderer {
         }
     }
 
-    final static void a(PlatformTaskDispatcher param0, Object param1, byte param2) {
+    final static void postAwtWakeupEvent(PlatformTaskDispatcher param0, Object param1, byte param2) {
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;

@@ -207,7 +207,7 @@ final class PcmOutputWorker implements Runnable {
             }
             CombatState.sleepMillis(0, 10L);
             Object var5 = (Object) null;
-            NodeHashTableIterator.a(this.field_h, (Object) null, (byte) -32);
+            NodeHashTableIterator.postAwtWakeupEvent(this.field_h, (Object) null, (byte) -32);
           }
         } catch (Exception exception) {
           String var6 = (String) null;

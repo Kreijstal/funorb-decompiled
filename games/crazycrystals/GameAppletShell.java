@@ -169,7 +169,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(var3 < hf.field_a)) {
                       this.renderAppletFrame((byte) 122);
-                      so.a(DialogMessagePane.field_D, ResultScene.field_a, true);
+                      so.postAwtWakeupEvent(DialogMessagePane.field_D, ResultScene.field_a, true);
                       break;
                     }
                     this.processClientTick(2648);

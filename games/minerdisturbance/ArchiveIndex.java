@@ -530,7 +530,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAsciiDigit(char param0, byte param1) {
         java.applet.Applet var3;
         boolean stackIn_6_0 = false;
         if (param1 != -68) {

@@ -478,7 +478,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
         RuntimeException runtimeExceptionLocal10 = null;
         try {
           stringArgument1 = PlayerNameAvailabilityValidator.replaceCharacter('_', stringArgument1, "", -1);
-          stringLocal1 = MixedSupport089.computeString1140(stringArgument1, -1);
+          stringLocal1 = MixedSupport089.reverseString(stringArgument1, -1);
           integerLocal2 = -17 % ((58 - byteArgument2) / 55);
           stackBooleanLocal3 = (stringArgument3.indexOf(stringArgument1) != -1) || (stringArgument3.indexOf(stringLocal1) != -1);
           return stackBooleanLocal3;

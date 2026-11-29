@@ -153,7 +153,7 @@ final class PcmOutputWorker implements Runnable {
               }
             }
             BufferedSocket.sleepMillis(0, 10L);
-            AccountRequestState.a((Object) null, this.field_b, 50);
+            AccountRequestState.postAwtWakeupEvent((Object) null, this.field_b, 50);
           }
         } catch (Exception exception) {
           String var5 = (String) null;

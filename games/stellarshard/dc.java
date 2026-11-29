@@ -174,7 +174,7 @@ final class dc {
         }
     }
 
-    final static int a(CharSequence param0, int param1, char param2) {
+    final static int countCharacterOccurrences(CharSequence param0, int param1, char param2) {
         int var5 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;

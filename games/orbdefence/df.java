@@ -87,7 +87,7 @@ final class df {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          var3 = qc.a(param2, 1);
+          var3 = qc.reverseString(param2, 1);
           if (param1 <= 116) {
             return true;
           }

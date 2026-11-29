@@ -4996,6 +4996,14 @@
       "renamedSymbol": "M:GuestPlayConfirmationForm.drawWidget(IBII)V"
     },
     {
+      "symbol": "M:fm.a(ICLjava/lang/CharSequence;)I",
+      "originalName": "a",
+      "to": "countCharacterOccurrences",
+      "evidence": "Source-purpose review: Counts occurrences of the supplied character in the input sequence.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:GuestPlayConfirmationForm.countCharacterOccurrences(ICLjava/lang/CharSequence;)I"
+    },
+    {
       "symbol": "M:fm.a(ILgm;CI)Z",
       "originalName": "a",
       "to": "handleKey",
@@ -9226,6 +9234,14 @@
       "evidence": "Source-purpose review: Sets the frame interval in nanoseconds from the requested frames per second.",
       "confidence": "reviewed",
       "renamedSymbol": "M:oe.setTargetFrameRate(IB)V"
+    },
+    {
+      "symbol": "M:oe.a(Lvh;ILjava/lang/Object;)V",
+      "originalName": "a",
+      "to": "postAwtWakeupEvent",
+      "evidence": "Source-purpose review: Polls the AWT queue briefly, then posts a dummy action event to the same queue when an event source is available.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V"
     },
     {
       "symbol": "M:of.a(B)V",
@@ -82747,7 +82763,7 @@
     },
     {
       "symbol": "L:fm.a(ICLjava/lang/CharSequence;)I#0",
-      "renamedSymbol": "L:GuestPlayConfirmationForm.a(ICLjava/lang/CharSequence;)I#0",
+      "renamedSymbol": "L:GuestPlayConfirmationForm.countCharacterOccurrences(ICLjava/lang/CharSequence;)I#0",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -82758,7 +82774,7 @@
     },
     {
       "symbol": "L:fm.a(ICLjava/lang/CharSequence;)I#1",
-      "renamedSymbol": "L:GuestPlayConfirmationForm.a(ICLjava/lang/CharSequence;)I#1",
+      "renamedSymbol": "L:GuestPlayConfirmationForm.countCharacterOccurrences(ICLjava/lang/CharSequence;)I#1",
       "originalName": "var3_int",
       "renamedName": "var3_int",
       "declaration": {
@@ -82769,7 +82785,7 @@
     },
     {
       "symbol": "L:fm.a(ICLjava/lang/CharSequence;)I#10",
-      "renamedSymbol": "L:GuestPlayConfirmationForm.a(ICLjava/lang/CharSequence;)I#10",
+      "renamedSymbol": "L:GuestPlayConfirmationForm.countCharacterOccurrences(ICLjava/lang/CharSequence;)I#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -82780,7 +82796,7 @@
     },
     {
       "symbol": "L:fm.a(ICLjava/lang/CharSequence;)I#2",
-      "renamedSymbol": "L:GuestPlayConfirmationForm.a(ICLjava/lang/CharSequence;)I#2",
+      "renamedSymbol": "L:GuestPlayConfirmationForm.countCharacterOccurrences(ICLjava/lang/CharSequence;)I#2",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -82791,7 +82807,7 @@
     },
     {
       "symbol": "L:fm.a(ICLjava/lang/CharSequence;)I#3",
-      "renamedSymbol": "L:GuestPlayConfirmationForm.a(ICLjava/lang/CharSequence;)I#3",
+      "renamedSymbol": "L:GuestPlayConfirmationForm.countCharacterOccurrences(ICLjava/lang/CharSequence;)I#3",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -82802,7 +82818,7 @@
     },
     {
       "symbol": "L:fm.a(ICLjava/lang/CharSequence;)I#4",
-      "renamedSymbol": "L:GuestPlayConfirmationForm.a(ICLjava/lang/CharSequence;)I#4",
+      "renamedSymbol": "L:GuestPlayConfirmationForm.countCharacterOccurrences(ICLjava/lang/CharSequence;)I#4",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -82813,7 +82829,7 @@
     },
     {
       "symbol": "L:fm.a(ICLjava/lang/CharSequence;)I#5",
-      "renamedSymbol": "L:GuestPlayConfirmationForm.a(ICLjava/lang/CharSequence;)I#5",
+      "renamedSymbol": "L:GuestPlayConfirmationForm.countCharacterOccurrences(ICLjava/lang/CharSequence;)I#5",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -82824,7 +82840,7 @@
     },
     {
       "symbol": "L:fm.a(ICLjava/lang/CharSequence;)I#6",
-      "renamedSymbol": "L:GuestPlayConfirmationForm.a(ICLjava/lang/CharSequence;)I#6",
+      "renamedSymbol": "L:GuestPlayConfirmationForm.countCharacterOccurrences(ICLjava/lang/CharSequence;)I#6",
       "originalName": "stackIn_11_0",
       "renamedName": "stackIn_11_0",
       "declaration": {
@@ -82835,7 +82851,7 @@
     },
     {
       "symbol": "L:fm.a(ICLjava/lang/CharSequence;)I#7",
-      "renamedSymbol": "L:GuestPlayConfirmationForm.a(ICLjava/lang/CharSequence;)I#7",
+      "renamedSymbol": "L:GuestPlayConfirmationForm.countCharacterOccurrences(ICLjava/lang/CharSequence;)I#7",
       "originalName": "stackIn_11_1",
       "renamedName": "stackIn_11_1",
       "declaration": {
@@ -82846,7 +82862,7 @@
     },
     {
       "symbol": "L:fm.a(ICLjava/lang/CharSequence;)I#8",
-      "renamedSymbol": "L:GuestPlayConfirmationForm.a(ICLjava/lang/CharSequence;)I#8",
+      "renamedSymbol": "L:GuestPlayConfirmationForm.countCharacterOccurrences(ICLjava/lang/CharSequence;)I#8",
       "originalName": "stackIn_12_2",
       "renamedName": "stackIn_12_2",
       "declaration": {
@@ -82857,7 +82873,7 @@
     },
     {
       "symbol": "L:fm.a(ICLjava/lang/CharSequence;)I#9",
-      "renamedSymbol": "L:GuestPlayConfirmationForm.a(ICLjava/lang/CharSequence;)I#9",
+      "renamedSymbol": "L:GuestPlayConfirmationForm.countCharacterOccurrences(ICLjava/lang/CharSequence;)I#9",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -148813,7 +148829,7 @@
     },
     {
       "symbol": "L:oe.a(Lvh;ILjava/lang/Object;)V#0",
-      "renamedSymbol": "L:oe.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#0",
+      "renamedSymbol": "L:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#0",
       "originalName": "var3_int",
       "renamedName": "var3_int",
       "declaration": {
@@ -148824,7 +148840,7 @@
     },
     {
       "symbol": "L:oe.a(Lvh;ILjava/lang/Object;)V#1",
-      "renamedSymbol": "L:oe.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#1",
+      "renamedSymbol": "L:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#1",
       "originalName": "stackIn_18_0",
       "renamedName": "stackIn_18_0",
       "declaration": {
@@ -148835,7 +148851,7 @@
     },
     {
       "symbol": "L:oe.a(Lvh;ILjava/lang/Object;)V#10",
-      "renamedSymbol": "L:oe.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#10",
+      "renamedSymbol": "L:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -148846,7 +148862,7 @@
     },
     {
       "symbol": "L:oe.a(Lvh;ILjava/lang/Object;)V#11",
-      "renamedSymbol": "L:oe.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#11",
+      "renamedSymbol": "L:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#11",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -148857,7 +148873,7 @@
     },
     {
       "symbol": "L:oe.a(Lvh;ILjava/lang/Object;)V#2",
-      "renamedSymbol": "L:oe.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#2",
+      "renamedSymbol": "L:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#2",
       "originalName": "stackIn_18_1",
       "renamedName": "stackIn_18_1",
       "declaration": {
@@ -148868,7 +148884,7 @@
     },
     {
       "symbol": "L:oe.a(Lvh;ILjava/lang/Object;)V#3",
-      "renamedSymbol": "L:oe.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#3",
+      "renamedSymbol": "L:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#3",
       "originalName": "stackIn_19_2",
       "renamedName": "stackIn_19_2",
       "declaration": {
@@ -148879,7 +148895,7 @@
     },
     {
       "symbol": "L:oe.a(Lvh;ILjava/lang/Object;)V#4",
-      "renamedSymbol": "L:oe.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#4",
+      "renamedSymbol": "L:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#4",
       "originalName": "stackIn_21_1",
       "renamedName": "stackIn_21_1",
       "declaration": {
@@ -148890,7 +148906,7 @@
     },
     {
       "symbol": "L:oe.a(Lvh;ILjava/lang/Object;)V#5",
-      "renamedSymbol": "L:oe.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#5",
+      "renamedSymbol": "L:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#5",
       "originalName": "stackIn_22_2",
       "renamedName": "stackIn_22_2",
       "declaration": {
@@ -148901,7 +148917,7 @@
     },
     {
       "symbol": "L:oe.a(Lvh;ILjava/lang/Object;)V#6",
-      "renamedSymbol": "L:oe.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#6",
+      "renamedSymbol": "L:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -148912,7 +148928,7 @@
     },
     {
       "symbol": "L:oe.a(Lvh;ILjava/lang/Object;)V#7",
-      "renamedSymbol": "L:oe.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#7",
+      "renamedSymbol": "L:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#7",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -148923,7 +148939,7 @@
     },
     {
       "symbol": "L:oe.a(Lvh;ILjava/lang/Object;)V#8",
-      "renamedSymbol": "L:oe.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#8",
+      "renamedSymbol": "L:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#8",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -148934,7 +148950,7 @@
     },
     {
       "symbol": "L:oe.a(Lvh;ILjava/lang/Object;)V#9",
-      "renamedSymbol": "L:oe.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#9",
+      "renamedSymbol": "L:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#9",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -226495,9 +226511,9 @@
     },
     {
       "symbol": "M:fm.a(ICLjava/lang/CharSequence;)I",
-      "renamedSymbol": "M:GuestPlayConfirmationForm.a(ICLjava/lang/CharSequence;)I",
+      "renamedSymbol": "M:GuestPlayConfirmationForm.countCharacterOccurrences(ICLjava/lang/CharSequence;)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "countCharacterOccurrences",
       "declaration": {
         "file": "fm.java",
         "start": 2103,
@@ -237781,9 +237797,9 @@
     },
     {
       "symbol": "M:oe.a(Lvh;ILjava/lang/Object;)V",
-      "renamedSymbol": "M:oe.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V",
+      "renamedSymbol": "M:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "postAwtWakeupEvent",
       "declaration": {
         "file": "oe.java",
         "start": 126,
@@ -266469,7 +266485,7 @@
     },
     {
       "symbol": "P:fm.a(ICLjava/lang/CharSequence;)I#0",
-      "renamedSymbol": "P:GuestPlayConfirmationForm.a(ICLjava/lang/CharSequence;)I#0",
+      "renamedSymbol": "P:GuestPlayConfirmationForm.countCharacterOccurrences(ICLjava/lang/CharSequence;)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -266480,7 +266496,7 @@
     },
     {
       "symbol": "P:fm.a(ICLjava/lang/CharSequence;)I#1",
-      "renamedSymbol": "P:GuestPlayConfirmationForm.a(ICLjava/lang/CharSequence;)I#1",
+      "renamedSymbol": "P:GuestPlayConfirmationForm.countCharacterOccurrences(ICLjava/lang/CharSequence;)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -266491,7 +266507,7 @@
     },
     {
       "symbol": "P:fm.a(ICLjava/lang/CharSequence;)I#2",
-      "renamedSymbol": "P:GuestPlayConfirmationForm.a(ICLjava/lang/CharSequence;)I#2",
+      "renamedSymbol": "P:GuestPlayConfirmationForm.countCharacterOccurrences(ICLjava/lang/CharSequence;)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -293628,7 +293644,7 @@
     },
     {
       "symbol": "P:oe.a(Lvh;ILjava/lang/Object;)V#0",
-      "renamedSymbol": "P:oe.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#0",
+      "renamedSymbol": "P:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -293639,7 +293655,7 @@
     },
     {
       "symbol": "P:oe.a(Lvh;ILjava/lang/Object;)V#1",
-      "renamedSymbol": "P:oe.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#1",
+      "renamedSymbol": "P:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -293650,7 +293666,7 @@
     },
     {
       "symbol": "P:oe.a(Lvh;ILjava/lang/Object;)V#2",
-      "renamedSymbol": "P:oe.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#2",
+      "renamedSymbol": "P:oe.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -368291,7 +368307,7 @@
       "original": "fm.java",
       "renamed": "GuestPlayConfirmationForm.java",
       "inputSha256": "c05a8ec90683ceb623e5d75505808f909c8372dac29c38c34ed6d9f148195721",
-      "outputSha256": "f39dd236b909cf401d8120fd59f000b15d8adcc9bbcb7764e885467adebd89f6",
+      "outputSha256": "c54545d5520f17b2f77ce5a5a5dfa900c89f243e8d1d32fc86b018969dc6cd81",
       "edits": [
         {
           "start": 50,
@@ -368453,6 +368469,13 @@
           "symbol": "M:hn.a(IBII)V",
           "original": "a",
           "renamed": "drawWidget"
+        },
+        {
+          "start": 2103,
+          "end": 2104,
+          "symbol": "M:fm.a(ICLjava/lang/CharSequence;)I",
+          "original": "a",
+          "renamed": "countCharacterOccurrences"
         },
         {
           "start": 3300,
@@ -378167,7 +378190,7 @@
       "original": "hk.java",
       "renamed": "GameApplet.java",
       "inputSha256": "5041d2a0919a08ae6f193c5156f17dfc1390de9f69052ecb83a1796b9d8800e2",
-      "outputSha256": "ab3e2c2f84b60339c28ce34169833b7d98c9927415f7359d0fe45895eefe5464",
+      "outputSha256": "48b266aa27193bc2222156b9b3a6f45a70a8040f67cf57ee359ad52d6dfd3171",
       "edits": [
         {
           "start": 79,
@@ -378980,6 +379003,13 @@
           "symbol": "M:hk.d(I)V",
           "original": "d",
           "renamed": "renderAppletFrame"
+        },
+        {
+          "start": 28282,
+          "end": 28283,
+          "symbol": "M:oe.a(Lvh;ILjava/lang/Object;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 28284,
@@ -393127,7 +393157,7 @@
       "original": "kc.java",
       "renamed": "kc.java",
       "inputSha256": "61a880d5c0a62be869d3c881152ba72ae73e1a5e036dc29b47e57b0b116e02df",
-      "outputSha256": "ae8a5a65bc15ee1861d05d6afaeeb94399ed5a89d94540bc7a0f4c67b0414547",
+      "outputSha256": "a65c4f42236948f3f1dd7b5b468d3b314295bea46f107ee99298e7d28a41ca86",
       "edits": [
         {
           "start": 106,
@@ -393254,6 +393284,13 @@
           "symbol": "C:fm",
           "original": "fm",
           "renamed": "GuestPlayConfirmationForm"
+        },
+        {
+          "start": 9389,
+          "end": 9390,
+          "symbol": "M:fm.a(ICLjava/lang/CharSequence;)I",
+          "original": "a",
+          "renamed": "countCharacterOccurrences"
         },
         {
           "start": 10365,
@@ -421399,8 +421436,15 @@
       "original": "oe.java",
       "renamed": "oe.java",
       "inputSha256": "3e6b9962793889e5b907894e17720570eb8174ba254d4655c47dd36582163518",
-      "outputSha256": "ff1691c8272c6d7f08173a421edbcbf9c18dfa766862b4b2a80b8f8f82da0ad4",
+      "outputSha256": "0b9c1dd71658701ec18d4a276c1a5fa7b3dc3a9856b516bec1d11598a316162a",
       "edits": [
+        {
+          "start": 126,
+          "end": 127,
+          "symbol": "M:oe.a(Lvh;ILjava/lang/Object;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
+        },
         {
           "start": 128,
           "end": 130,
@@ -442189,7 +442233,7 @@
       "original": "sa.java",
       "renamed": "AudioService.java",
       "inputSha256": "66d40cc3f60a3c756ca02cab228f3487cd78970f8cc9ec09844da0d2c344f733",
-      "outputSha256": "848491e9ac644cd41dec49ee8ecea726f2041a03213f0e84742dcf46c2de9825",
+      "outputSha256": "d6edf3fad593611c5287a7ec5436efa93fb62ff1c99391e7b0bbe559da2abe14",
       "edits": [
         {
           "start": 71,
@@ -442239,6 +442283,13 @@
           "symbol": "M:ub.a(IJ)V",
           "original": "a",
           "renamed": "sleepMillis"
+        },
+        {
+          "start": 987,
+          "end": 988,
+          "symbol": "M:oe.a(Lvh;ILjava/lang/Object;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 1745,
@@ -472365,10 +472416,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/torquing"
     },
-    "rulesSha256": "79568722f06fdcdccfaece720673da9fbc281dc14ebe2672b0bfc0df1093b152",
+    "rulesSha256": "d5f900b7b9f39ab5775850e0a2ccee2cdb384dfaf8896f7fef6bbe65554c348e",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "d5b607927334e94f96a23b7311ef60890204fe2a23d66a0571322079a17eec67",
-    "outputTreeSha256": "f4fa2a4ef53a7fe883e739e74b91fdcfe3db8a551584d180db1ac4b6b84b8b66",
+    "outputTreeSha256": "af33e48f6a3b6d491aa9d2643c4643fcb65a9fb78ef7dc9126aaa9ea2e5bb1f8",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

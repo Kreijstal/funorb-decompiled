@@ -605,7 +605,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var2.length() > var3) {
-                      stackIn_68_0 = ProxyAuthenticationRequiredException.a((byte) -99, var2.charAt(var3));
+                      stackIn_68_0 = ProxyAuthenticationRequiredException.isAsciiDigit((byte) -99, var2.charAt(var3));
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -698,7 +698,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(ArchiveNetworkClient.field_r > var3)) {
                       this.renderAppletFrame(-11);
-                      aj.a((byte) -60, ol.field_e, fg.field_q);
+                      aj.postAwtWakeupEvent((byte) -60, ol.field_e, fg.field_q);
                       break;
                     }
                     this.processClientTick(false);

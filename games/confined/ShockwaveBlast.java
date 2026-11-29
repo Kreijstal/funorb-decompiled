@@ -93,7 +93,7 @@ final class ShockwaveBlast extends ka {
             var11 = RegistrationAgreementPane.a("#", "%23", 22232, var10);
             if (!param1) {
               var7 = (PlatformTaskDispatcher) null;
-              ShockwaveBlast.a((Object) null, 13, (PlatformTaskDispatcher) null);
+              ShockwaveBlast.postAwtWakeupEvent((Object) null, 13, (PlatformTaskDispatcher) null);
             }
             if (kc.field_k == null) {
               return;
@@ -163,7 +163,7 @@ final class ShockwaveBlast extends ka {
         }
     }
 
-    final static void a(Object param0, int param1, PlatformTaskDispatcher param2) {
+    final static void postAwtWakeupEvent(Object param0, int param1, PlatformTaskDispatcher param2) {
         int var3_int = 0;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;

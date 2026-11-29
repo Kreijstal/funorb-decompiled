@@ -114,7 +114,7 @@ final class aj extends DualLinkNode {
         return var2.toString();
     }
 
-    final static void a(byte param0, Object param1, PlatformTaskDispatcher param2) {
+    final static void postAwtWakeupEvent(byte param0, Object param1, PlatformTaskDispatcher param2) {
         int var3_int = 0;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
@@ -323,7 +323,7 @@ final class aj extends DualLinkNode {
           }
           if (param1 != -1) {
             var3 = (PlatformTaskDispatcher) null;
-            aj.a((byte) -26, (Object) null, (PlatformTaskDispatcher) null);
+            aj.postAwtWakeupEvent((byte) -26, (Object) null, (PlatformTaskDispatcher) null);
           }
           stackIn_7_0 = AwtRasterBuffer.field_c;
           return stackIn_7_0;

@@ -37,7 +37,7 @@ final class PcmOutputWorker implements Runnable {
               }
             }
             jd.sleepMillis(1, 10L);
-            ShockwaveBlast.a((Object) null, 1001, this.field_c);
+            ShockwaveBlast.postAwtWakeupEvent((Object) null, 1001, this.field_c);
           }
         } catch (Exception exception) {
           String var5 = (String) null;

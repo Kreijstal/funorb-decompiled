@@ -429,7 +429,7 @@ final class MusicPatchNode extends IntrusiveNode {
             return stackIn_3_0;
           }
           var10 = (CharSequence) ((Object) param0);
-          var3_int = DualLinkNode.a(-15, var10, param1);
+          var3_int = DualLinkNode.countCharacterOccurrences(-15, var10, param1);
           var4 = new String[var3_int + 1];
           var5 = 0;
           var6 = 0;

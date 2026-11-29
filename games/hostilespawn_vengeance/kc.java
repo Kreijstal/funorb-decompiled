@@ -92,7 +92,7 @@ final class kc extends RuntimeException {
           if (!param1) {
             field_f = (String) null;
           }
-          var3 = ia.a(param2, 127);
+          var3 = ia.reverseString(param2, 127);
           if (param0.indexOf(param2) == -1 &&
             param0.indexOf(var3) == -1) {
             stackIn_14_0 = (param0.startsWith(param2)) || (param0.startsWith(var3)) || (param0.endsWith(param2)) || (param0.endsWith(var3));

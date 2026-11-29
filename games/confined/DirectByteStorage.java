@@ -98,7 +98,7 @@ final class DirectByteStorage extends ByteStorage {
             return false;
           }
           param0 = TextLayout.replaceCharacter(param0, '_', "", -78);
-          var3 = pn.a(-1, param0);
+          var3 = pn.reverseString(-1, param0);
           stackIn_8_0 = (param2.indexOf(param0) != -1) || (param2.indexOf(var3) != -1);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

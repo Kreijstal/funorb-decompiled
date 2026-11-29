@@ -24,7 +24,7 @@ final class PcmOutputWorker implements Runnable {
             }
             DisplayNameSelectionPanel.sleepMillis(false, 10L);
             Object var5 = (Object) null;
-            he.a(this.field_c, false, (Object) null);
+            he.postAwtWakeupEvent(this.field_c, false, (Object) null);
           }
         } catch (Exception exception) {
           String var6 = (String) null;

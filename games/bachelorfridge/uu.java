@@ -11,7 +11,7 @@ final class uu extends UiComponent {
     private Sprite field_Ab;
     static boolean field_yb;
 
-    final static String a(int param0, int param1, char param2) {
+    final static String buildCharacterFilledString(int param0, int param1, char param2) {
         int var4 = 0;
         int var5 = BachelorFridge.field_y;
         char[] var6 = new char[param0];
@@ -28,7 +28,7 @@ final class uu extends UiComponent {
     public static void releaseStatics(byte param0) {
         field_vb = null;
         if (param0 < 9) {
-          uu.a(127, 25, 'ﾍ');
+          uu.buildCharacterFilledString(127, 25, 'ﾍ');
         }
         field_zb = null;
     }

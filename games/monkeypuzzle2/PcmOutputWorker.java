@@ -239,7 +239,7 @@ final class PcmOutputWorker implements Runnable {
               }
             }
             em.sleepMillis(10L, false);
-            em.a((Object) null, (byte) -101, this.field_b);
+            em.postAwtWakeupEvent((Object) null, (byte) -101, this.field_b);
           }
         } catch (Exception exception) {
           String var5 = (String) null;

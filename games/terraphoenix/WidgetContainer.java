@@ -116,7 +116,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         try {
           this.field_C.addFirst(param1, -16611);
           if (param0 != 95) {
-            WidgetContainer.a((byte) -55, 'ﾬ');
+            WidgetContainer.isAsciiDigit((byte) -55, 'ﾬ');
           }
         } catch (RuntimeException runtimeException) {
           throw qk.wrapException((Throwable) ((Object) runtimeException), "gb.W(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -345,7 +345,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         return stackIn_8_0;
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isAsciiDigit(byte param0, char param1) {
         boolean stackIn_6_0 = false;
         if (param0 != 41) {
           WidgetContainer.a(92, 99, -125);
@@ -372,7 +372,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         wj.field_a = param2;
         nb.field_g = param0;
         if (param1 != -25786) {
-          WidgetContainer.a((byte) -77, 'ￎ');
+          WidgetContainer.isAsciiDigit((byte) -77, 'ￎ');
         }
     }
 
@@ -663,7 +663,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         if (param0 == -116) {
           return null;
         }
-        WidgetContainer.a((byte) -118, 'ﾻ');
+        WidgetContainer.isAsciiDigit((byte) -118, 'ﾻ');
         return null;
     }
 

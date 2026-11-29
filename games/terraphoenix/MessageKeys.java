@@ -78,7 +78,7 @@ final class MessageKeys {
                 var5 = 2 + var6_int;
               }
               while (var3_int > var5) {
-                stackOut_13_0 = WidgetContainer.a((byte) 41, param2.charAt(var5));
+                stackOut_13_0 = WidgetContainer.isAsciiDigit((byte) 41, param2.charAt(var5));
                 stackIn_6_0 = stackOut_13_0 ? 1 : 0;
                 stackIn_14_0 = stackOut_13_0;
                 if (var11 != 0) {
@@ -123,7 +123,7 @@ final class MessageKeys {
                 var5Lifetime1 = var8Lifetime1 + 2;
               }
               while (var3_int > var5Lifetime1) {
-                stackOut_41_0 = WidgetContainer.a((byte) 41, param2.charAt(var5Lifetime1));
+                stackOut_41_0 = WidgetContainer.isAsciiDigit((byte) 41, param2.charAt(var5Lifetime1));
                 stackIn_34_0 = stackOut_41_0 ? 1 : 0;
                 stackIn_42_0 = stackOut_41_0;
                 if (var11 != 0) {

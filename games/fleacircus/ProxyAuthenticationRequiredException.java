@@ -113,7 +113,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isAsciiDigit(byte param0, char param1) {
         boolean stackIn_6_0 = false;
         if (param0 > -52) {
           field_d = 68;

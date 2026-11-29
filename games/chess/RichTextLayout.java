@@ -310,7 +310,7 @@ final class RichTextLayout extends TextLayout {
           for (var2_int = 0; var2_int < param0.length(); var2_int++) {
             var3 = param0.charAt(var2_int);
             if (!b.a((char) var3, (byte) 104) &&
-              !di.a(param1 - 20, (char) var3)) {
+              !di.isAsciiDigit(param1 - 20, (char) var3)) {
               return true;
             }
           }

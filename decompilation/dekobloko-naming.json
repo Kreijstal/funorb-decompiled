@@ -50265,7 +50265,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#0"
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#0"
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#1",
@@ -50273,7 +50273,7 @@
       "to": "stackRuntimeExceptionLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#1"
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#1"
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#10",
@@ -50281,7 +50281,7 @@
       "to": "caughtParameterLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#10"
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#10"
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#11",
@@ -50289,7 +50289,7 @@
       "to": "caughtParameterLocal12",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#11"
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#11"
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#2",
@@ -50297,7 +50297,7 @@
       "to": "stackStringBuilderLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#2"
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#2"
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#3",
@@ -50305,7 +50305,7 @@
       "to": "stackStringLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#3"
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#3"
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#4",
@@ -50313,7 +50313,7 @@
       "to": "stackStringBuilderLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#4"
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#4"
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#5",
@@ -50321,7 +50321,7 @@
       "to": "stackStringLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#5"
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#5"
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#6",
@@ -50329,7 +50329,7 @@
       "to": "caughtExceptionLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#6"
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#6"
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#7",
@@ -50337,7 +50337,7 @@
       "to": "exceptionLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#7"
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#7"
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#8",
@@ -50345,7 +50345,7 @@
       "to": "runtimeExceptionLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#8"
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#8"
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#9",
@@ -50353,7 +50353,7 @@
       "to": "integerLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#9"
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#9"
     },
     {
       "symbol": "L:db.a(ILjava/lang/String;Ljava/lang/String;Z)V#0",
@@ -100345,7 +100345,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#0"
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#0"
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#1",
@@ -100353,7 +100353,7 @@
       "to": "integerLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#1"
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#1"
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#10",
@@ -100361,7 +100361,7 @@
       "to": "caughtParameterLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#10"
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#10"
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#2",
@@ -100369,7 +100369,7 @@
       "to": "runtimeExceptionLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#2"
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#2"
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#3",
@@ -100377,7 +100377,7 @@
       "to": "characterArrayLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#3"
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#3"
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#4",
@@ -100385,7 +100385,7 @@
       "to": "integerLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#4"
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#4"
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#5",
@@ -100393,7 +100393,7 @@
       "to": "stackStringLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#5"
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#5"
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#6",
@@ -100401,7 +100401,7 @@
       "to": "stackRuntimeExceptionLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#6"
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#6"
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#7",
@@ -100409,7 +100409,7 @@
       "to": "stackStringBuilderLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#7"
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#7"
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#8",
@@ -100417,7 +100417,7 @@
       "to": "stackStringLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#8"
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#8"
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#9",
@@ -100425,7 +100425,7 @@
       "to": "caughtExceptionLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#9"
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#9"
     },
     {
       "symbol": "L:ob.a(IIII)[Lck;#0",
@@ -139921,7 +139921,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:BirthDateInput.computeString1698(CII)Ljava/lang/String;#0"
+      "renamedSymbol": "L:BirthDateInput.buildCharacterFilledString(CII)Ljava/lang/String;#0"
     },
     {
       "symbol": "L:vb.a(CII)Ljava/lang/String;#1",
@@ -139929,7 +139929,7 @@
       "to": "integerLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:BirthDateInput.computeString1698(CII)Ljava/lang/String;#1"
+      "renamedSymbol": "L:BirthDateInput.buildCharacterFilledString(CII)Ljava/lang/String;#1"
     },
     {
       "symbol": "L:vb.a(CII)Ljava/lang/String;#2",
@@ -139937,7 +139937,7 @@
       "to": "characterArrayLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:BirthDateInput.computeString1698(CII)Ljava/lang/String;#2"
+      "renamedSymbol": "L:BirthDateInput.buildCharacterFilledString(CII)Ljava/lang/String;#2"
     },
     {
       "symbol": "L:vb.a(CII)Ljava/lang/String;#3",
@@ -139945,7 +139945,7 @@
       "to": "characterArrayLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:BirthDateInput.computeString1698(CII)Ljava/lang/String;#3"
+      "renamedSymbol": "L:BirthDateInput.buildCharacterFilledString(CII)Ljava/lang/String;#3"
     },
     {
       "symbol": "L:vb.a(IIZ)I#0",
@@ -150230,10 +150230,10 @@
     {
       "symbol": "M:db.a(ILjava/lang/Object;Lfd;)V",
       "originalName": "a",
-      "to": "performAction0331",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V"
+      "to": "postAwtWakeupEvent",
+      "evidence": "Source-purpose review: Polls the AWT queue briefly, then posts a dummy action event to the same queue when an event source is available.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V"
     },
     {
       "symbol": "M:db.a(ILjava/lang/String;Ljava/lang/String;Z)V",
@@ -158998,10 +158998,10 @@
     {
       "symbol": "M:oa.a(Ljava/lang/String;I)Ljava/lang/String;",
       "originalName": "a",
-      "to": "computeString1140",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;"
+      "to": "reverseString",
+      "evidence": "Source-purpose review: Copies characters into reversed positions in a new string.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;"
     },
     {
       "symbol": "M:oa.b(I)V",
@@ -164750,10 +164750,10 @@
     {
       "symbol": "M:vb.a(CII)Ljava/lang/String;",
       "originalName": "a",
-      "to": "computeString1698",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:BirthDateInput.computeString1698(CII)Ljava/lang/String;"
+      "to": "buildCharacterFilledString",
+      "evidence": "Source-purpose review: Allocates a character array of the requested length and fills it with the supplied character.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:BirthDateInput.buildCharacterFilledString(CII)Ljava/lang/String;"
     },
     {
       "symbol": "M:vb.a(I)Lnb;",
@@ -175673,7 +175673,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#0"
+      "renamedSymbol": "P:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#0"
     },
     {
       "symbol": "P:db.a(ILjava/lang/Object;Lfd;)V#1",
@@ -175681,7 +175681,7 @@
       "to": "objectArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#1"
+      "renamedSymbol": "P:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#1"
     },
     {
       "symbol": "P:db.a(ILjava/lang/Object;Lfd;)V#2",
@@ -175689,7 +175689,7 @@
       "to": "platformServiceArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#2"
+      "renamedSymbol": "P:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#2"
     },
     {
       "symbol": "P:db.a(ILjava/lang/String;Ljava/lang/String;Z)V#0",
@@ -202561,7 +202561,7 @@
       "to": "stringArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#0"
+      "renamedSymbol": "P:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#0"
     },
     {
       "symbol": "P:oa.a(Ljava/lang/String;I)Ljava/lang/String;#1",
@@ -202569,7 +202569,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#1"
+      "renamedSymbol": "P:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#1"
     },
     {
       "symbol": "P:oa.b(I)V#0",
@@ -218633,7 +218633,7 @@
       "to": "characterArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:BirthDateInput.computeString1698(CII)Ljava/lang/String;#0"
+      "renamedSymbol": "P:BirthDateInput.buildCharacterFilledString(CII)Ljava/lang/String;#0"
     },
     {
       "symbol": "P:vb.a(CII)Ljava/lang/String;#1",
@@ -218641,7 +218641,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:BirthDateInput.computeString1698(CII)Ljava/lang/String;#1"
+      "renamedSymbol": "P:BirthDateInput.buildCharacterFilledString(CII)Ljava/lang/String;#1"
     },
     {
       "symbol": "P:vb.a(CII)Ljava/lang/String;#2",
@@ -218649,7 +218649,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:BirthDateInput.computeString1698(CII)Ljava/lang/String;#2"
+      "renamedSymbol": "P:BirthDateInput.buildCharacterFilledString(CII)Ljava/lang/String;#2"
     },
     {
       "symbol": "P:vb.a(I)Lnb;#0",
@@ -292584,7 +292584,7 @@
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#0",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#0",
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#0",
       "originalName": "var3_int",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -292595,7 +292595,7 @@
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#1",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#1",
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#1",
       "originalName": "stackIn_16_0",
       "renamedName": "stackRuntimeExceptionLocal2",
       "declaration": {
@@ -292606,7 +292606,7 @@
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#10",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#10",
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal11",
       "declaration": {
@@ -292617,7 +292617,7 @@
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#11",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#11",
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#11",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "caughtParameterLocal12",
       "declaration": {
@@ -292628,7 +292628,7 @@
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#2",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#2",
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#2",
       "originalName": "stackIn_16_1",
       "renamedName": "stackStringBuilderLocal3",
       "declaration": {
@@ -292639,7 +292639,7 @@
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#3",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#3",
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#3",
       "originalName": "stackIn_17_2",
       "renamedName": "stackStringLocal4",
       "declaration": {
@@ -292650,7 +292650,7 @@
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#4",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#4",
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#4",
       "originalName": "stackIn_19_1",
       "renamedName": "stackStringBuilderLocal5",
       "declaration": {
@@ -292661,7 +292661,7 @@
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#5",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#5",
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#5",
       "originalName": "stackIn_20_2",
       "renamedName": "stackStringLocal6",
       "declaration": {
@@ -292672,7 +292672,7 @@
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#6",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#6",
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal7",
       "declaration": {
@@ -292683,7 +292683,7 @@
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#7",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#7",
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#7",
       "originalName": "var3",
       "renamedName": "exceptionLocal8",
       "declaration": {
@@ -292694,7 +292694,7 @@
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#8",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#8",
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#8",
       "originalName": "var3_ref",
       "renamedName": "runtimeExceptionLocal9",
       "declaration": {
@@ -292705,7 +292705,7 @@
     },
     {
       "symbol": "L:db.a(ILjava/lang/Object;Lfd;)V#9",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#9",
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#9",
       "originalName": "var4",
       "renamedName": "integerLocal10",
       "declaration": {
@@ -363666,7 +363666,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#0",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#0",
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#0",
       "originalName": "var4",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -363677,7 +363677,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#1",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#1",
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#1",
       "originalName": "var2_int",
       "renamedName": "integerLocal2",
       "declaration": {
@@ -363688,7 +363688,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#10",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#10",
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal11",
       "declaration": {
@@ -363699,7 +363699,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#2",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#2",
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#2",
       "originalName": "var2",
       "renamedName": "runtimeExceptionLocal3",
       "declaration": {
@@ -363710,7 +363710,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#3",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#3",
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#3",
       "originalName": "var3",
       "renamedName": "characterArrayLocal4",
       "declaration": {
@@ -363721,7 +363721,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#4",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#4",
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#4",
       "originalName": "var5",
       "renamedName": "integerLocal5",
       "declaration": {
@@ -363732,7 +363732,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#5",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#5",
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#5",
       "originalName": "stackIn_7_0",
       "renamedName": "stackStringLocal6",
       "declaration": {
@@ -363743,7 +363743,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#6",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#6",
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#6",
       "originalName": "stackIn_10_0",
       "renamedName": "stackRuntimeExceptionLocal7",
       "declaration": {
@@ -363754,7 +363754,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#7",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#7",
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#7",
       "originalName": "stackIn_10_1",
       "renamedName": "stackStringBuilderLocal8",
       "declaration": {
@@ -363765,7 +363765,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#8",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#8",
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#8",
       "originalName": "stackIn_11_2",
       "renamedName": "stackStringLocal9",
       "declaration": {
@@ -363776,7 +363776,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#9",
-      "renamedSymbol": "L:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#9",
+      "renamedSymbol": "L:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#9",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal10",
       "declaration": {
@@ -419491,7 +419491,7 @@
     },
     {
       "symbol": "L:vb.a(CII)Ljava/lang/String;#0",
-      "renamedSymbol": "L:BirthDateInput.computeString1698(CII)Ljava/lang/String;#0",
+      "renamedSymbol": "L:BirthDateInput.buildCharacterFilledString(CII)Ljava/lang/String;#0",
       "originalName": "var4",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -419502,7 +419502,7 @@
     },
     {
       "symbol": "L:vb.a(CII)Ljava/lang/String;#1",
-      "renamedSymbol": "L:BirthDateInput.computeString1698(CII)Ljava/lang/String;#1",
+      "renamedSymbol": "L:BirthDateInput.buildCharacterFilledString(CII)Ljava/lang/String;#1",
       "originalName": "var5",
       "renamedName": "integerLocal2",
       "declaration": {
@@ -419513,7 +419513,7 @@
     },
     {
       "symbol": "L:vb.a(CII)Ljava/lang/String;#2",
-      "renamedSymbol": "L:BirthDateInput.computeString1698(CII)Ljava/lang/String;#2",
+      "renamedSymbol": "L:BirthDateInput.buildCharacterFilledString(CII)Ljava/lang/String;#2",
       "originalName": "var6",
       "renamedName": "characterArrayLocal3",
       "declaration": {
@@ -419524,7 +419524,7 @@
     },
     {
       "symbol": "L:vb.a(CII)Ljava/lang/String;#3",
-      "renamedSymbol": "L:BirthDateInput.computeString1698(CII)Ljava/lang/String;#3",
+      "renamedSymbol": "L:BirthDateInput.buildCharacterFilledString(CII)Ljava/lang/String;#3",
       "originalName": "var3",
       "renamedName": "characterArrayLocal4",
       "declaration": {
@@ -434495,9 +434495,9 @@
     },
     {
       "symbol": "M:db.a(ILjava/lang/Object;Lfd;)V",
-      "renamedSymbol": "M:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V",
+      "renamedSymbol": "M:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V",
       "originalName": "a",
-      "renamedName": "performAction0331",
+      "renamedName": "postAwtWakeupEvent",
       "declaration": {
         "file": "db.java",
         "start": 3179,
@@ -448322,9 +448322,9 @@
     },
     {
       "symbol": "M:oa.a(Ljava/lang/String;I)Ljava/lang/String;",
-      "renamedSymbol": "M:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;",
+      "renamedSymbol": "M:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "computeString1140",
+      "renamedName": "reverseString",
       "declaration": {
         "file": "oa.java",
         "start": 1790,
@@ -457221,9 +457221,9 @@
     },
     {
       "symbol": "M:vb.a(CII)Ljava/lang/String;",
-      "renamedSymbol": "M:BirthDateInput.computeString1698(CII)Ljava/lang/String;",
+      "renamedSymbol": "M:BirthDateInput.buildCharacterFilledString(CII)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "computeString1698",
+      "renamedName": "buildCharacterFilledString",
       "declaration": {
         "file": "vb.java",
         "start": 9262,
@@ -472654,7 +472654,7 @@
     },
     {
       "symbol": "P:db.a(ILjava/lang/Object;Lfd;)V#0",
-      "renamedSymbol": "P:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#0",
+      "renamedSymbol": "P:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -472665,7 +472665,7 @@
     },
     {
       "symbol": "P:db.a(ILjava/lang/Object;Lfd;)V#1",
-      "renamedSymbol": "P:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#1",
+      "renamedSymbol": "P:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#1",
       "originalName": "param1",
       "renamedName": "objectArgument2",
       "declaration": {
@@ -472676,7 +472676,7 @@
     },
     {
       "symbol": "P:db.a(ILjava/lang/Object;Lfd;)V#2",
-      "renamedSymbol": "P:ProxyAuthenticationRequiredException.performAction0331(ILjava/lang/Object;LPlatformService;)V#2",
+      "renamedSymbol": "P:ProxyAuthenticationRequiredException.postAwtWakeupEvent(ILjava/lang/Object;LPlatformService;)V#2",
       "originalName": "param2",
       "renamedName": "platformServiceArgument3",
       "declaration": {
@@ -509702,7 +509702,7 @@
     },
     {
       "symbol": "P:oa.a(Ljava/lang/String;I)Ljava/lang/String;#0",
-      "renamedSymbol": "P:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#0",
+      "renamedSymbol": "P:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "stringArgument1",
       "declaration": {
@@ -509713,7 +509713,7 @@
     },
     {
       "symbol": "P:oa.a(Ljava/lang/String;I)Ljava/lang/String;#1",
-      "renamedSymbol": "P:MixedSupport089.computeString1140(Ljava/lang/String;I)Ljava/lang/String;#1",
+      "renamedSymbol": "P:MixedSupport089.reverseString(Ljava/lang/String;I)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -531834,7 +531834,7 @@
     },
     {
       "symbol": "P:vb.a(CII)Ljava/lang/String;#0",
-      "renamedSymbol": "P:BirthDateInput.computeString1698(CII)Ljava/lang/String;#0",
+      "renamedSymbol": "P:BirthDateInput.buildCharacterFilledString(CII)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "characterArgument1",
       "declaration": {
@@ -531845,7 +531845,7 @@
     },
     {
       "symbol": "P:vb.a(CII)Ljava/lang/String;#1",
-      "renamedSymbol": "P:BirthDateInput.computeString1698(CII)Ljava/lang/String;#1",
+      "renamedSymbol": "P:BirthDateInput.buildCharacterFilledString(CII)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -531856,7 +531856,7 @@
     },
     {
       "symbol": "P:vb.a(CII)Ljava/lang/String;#2",
-      "renamedSymbol": "P:BirthDateInput.computeString1698(CII)Ljava/lang/String;#2",
+      "renamedSymbol": "P:BirthDateInput.buildCharacterFilledString(CII)Ljava/lang/String;#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -773326,7 +773326,7 @@
       "original": "db.java",
       "renamed": "ProxyAuthenticationRequiredException.java",
       "inputSha256": "3bfae971fdcecef3cb12411f32a64b2b346230f13af47d3e3872429534dfdfa8",
-      "outputSha256": "7f2e38ca4f5e1613fef7f04752007f4235715b7ad3419ba03974026bae853b7a",
+      "outputSha256": "29d9aefb35634c04cb2b00dd95feb28de4a7d48c07023e09c54d24e1e7f8d205",
       "edits": [
         {
           "start": 69,
@@ -774138,7 +774138,7 @@
           "end": 3180,
           "symbol": "M:db.a(ILjava/lang/Object;Lfd;)V",
           "original": "a",
-          "renamed": "performAction0331"
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 3185,
@@ -897104,7 +897104,7 @@
       "original": "gm.java",
       "renamed": "MixedSupport050.java",
       "inputSha256": "4c5a0fb5845d51cc6f94a83ae76ecde0f08ef94bf4a2586c01af640bf878b998",
-      "outputSha256": "4b4d5fad3c7c38d89aee8bc41f6f0ef0031fe51824350b27a9e628e9be051f77",
+      "outputSha256": "7e192c54b919aaf2000a47fe785cf7b67a74d032ce7eaf1ff41d3fd05a3512f7",
       "edits": [
         {
           "start": 50,
@@ -897489,7 +897489,7 @@
           "end": 1121,
           "symbol": "M:vb.a(CII)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString1698"
+          "renamed": "buildCharacterFilledString"
         },
         {
           "start": 1127,
@@ -909865,7 +909865,7 @@
       "original": "he.java",
       "renamed": "LoginPanel.java",
       "inputSha256": "d4db721f895f25cc495b6d47532f2e75ba32e13a8ce3783d7965b9c2f83770cc",
-      "outputSha256": "56f54e01bbbf3babc1b6ba0504db484ac14f5878a6686b06678dd8d013718dac",
+      "outputSha256": "22500793bf2ee6701702926f1d951e795aa92206f49332f62893477084b69d52",
       "edits": [
         {
           "start": 50,
@@ -916235,7 +916235,7 @@
           "end": 18141,
           "symbol": "M:oa.a(Ljava/lang/String;I)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString1140"
+          "renamed": "reverseString"
         },
         {
           "start": 18142,
@@ -945189,7 +945189,7 @@
       "original": "hn.java",
       "renamed": "GameApplet.java",
       "inputSha256": "20ebb866ad508893d821a364cf5545b0c5a5699c1e100f5069ee576071d3013a",
-      "outputSha256": "0139640e9da5d8173d5c4e97c8714e2f5061425ed7beba5b040803aa9e3c176b",
+      "outputSha256": "ddb5ea84369e644dd1c622f579566d2319effa4b547b64f0ba9f54f0d0f449b8",
       "edits": [
         {
           "start": 60,
@@ -951636,7 +951636,7 @@
           "end": 27957,
           "symbol": "M:db.a(ILjava/lang/Object;Lfd;)V",
           "original": "a",
-          "renamed": "performAction0331"
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 27963,
@@ -985026,7 +985026,7 @@
       "original": "ij.java",
       "renamed": "MixedSupport061.java",
       "inputSha256": "8aae1930323b7361fa2b1bc140f058d1c9f4237d06c434bbff5b49a64f62dbf0",
-      "outputSha256": "606c8cce25eb92f970f624a190bf8406ce3b5a13a9ffe372b161dd716ad17cc8",
+      "outputSha256": "633dfc71b540378e4ad05a6ad94ca1663e81f5c8403557e01a68a514fb3cc2c3",
       "edits": [
         {
           "start": 50,
@@ -986405,7 +986405,7 @@
           "end": 5672,
           "symbol": "M:oa.a(Ljava/lang/String;I)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString1140"
+          "renamed": "reverseString"
         },
         {
           "start": 5673,
@@ -1317484,7 +1317484,7 @@
       "original": "nn.java",
       "renamed": "MixedSupport087.java",
       "inputSha256": "e4366ce1c33d3d56f3a68be4349973e7969855ca6c4097c21150c3b6fee54b0b",
-      "outputSha256": "20da18aa15c136b14d2dddee8f3e8fc2448b6ac752cb9723737f78d88affc8a9",
+      "outputSha256": "68cc5eb95eb84cc45153869782986754a24ba70a3854a4a9b6323ba4e955ecf8",
       "edits": [
         {
           "start": 50,
@@ -1318184,7 +1318184,7 @@
           "end": 2310,
           "symbol": "M:oa.a(Ljava/lang/String;I)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString1140"
+          "renamed": "reverseString"
         },
         {
           "start": 2311,
@@ -1318879,7 +1318879,7 @@
       "original": "oa.java",
       "renamed": "MixedSupport089.java",
       "inputSha256": "0c74a9de42bb377b3ea677cf6977fb4398303fa0069aee975d37e354ba8044d2",
-      "outputSha256": "ccc243b026604f8709adffa66fdcb1a2d32635c6fb18c52b24b33452cca0f496",
+      "outputSha256": "1818e5818c3d7d2790715c84ac89b4eaef260b7fb336a1a85f59e85d4173e18a",
       "edits": [
         {
           "start": 50,
@@ -1319313,7 +1319313,7 @@
           "end": 1791,
           "symbol": "M:oa.a(Ljava/lang/String;I)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString1140"
+          "renamed": "reverseString"
         },
         {
           "start": 1799,
@@ -1527887,7 +1527887,7 @@
       "original": "rc.java",
       "renamed": "PcmPlayerService.java",
       "inputSha256": "552827f938125064fa1845c44a39333704a01d3de521a20830284309a41967bc",
-      "outputSha256": "a5d76c6d93406b4bb806ac2b6a9c51300405d1fd9901c9ec29a3b6c271266c9c",
+      "outputSha256": "d56e321dcfa1adc063db9caf909f51cb69e1de7494a5d23b74a3727474868a4b",
       "edits": [
         {
           "start": 50,
@@ -1528685,7 +1528685,7 @@
           "end": 2884,
           "symbol": "M:db.a(ILjava/lang/Object;Lfd;)V",
           "original": "a",
-          "renamed": "performAction0331"
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 2910,
@@ -1692758,7 +1692758,7 @@
       "original": "vb.java",
       "renamed": "BirthDateInput.java",
       "inputSha256": "3f309a51b78a50f861f39ab0d2cc0c1cffe8edce7bfeb1400911b4858213c92a",
-      "outputSha256": "2bed67aaaf7bf0657ab5ac37c433a528adbee81b05aabaf991ee9ae26a913cd6",
+      "outputSha256": "ca679354c851d381d5f61c51333d0a69087cdd872dcf03edab3079eda6ef68a6",
       "edits": [
         {
           "start": 53,
@@ -1696594,7 +1696594,7 @@
           "end": 9263,
           "symbol": "M:vb.a(CII)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString1698"
+          "renamed": "buildCharacterFilledString"
         },
         {
           "start": 9269,
@@ -1763840,10 +1763840,10 @@
       "commit": "1655ca853d0d4027018f3efcdc37be76ab7895f4",
       "subdirectory": "games/dekobloko"
     },
-    "rulesSha256": "ac58e9e7261d3775b5b345f0054d67ee079eb6cf0e27921f4f0eda2977d9f1be",
+    "rulesSha256": "657c26f7bcd7f797ec3f0f3f39ec6341da7c8a7ad6629f6419634e5d57898128",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "889d4c36cb11f8cc007dc663a1f4a375f6d1a96a9677a6a24037a9c86fb474d8",
-    "outputTreeSha256": "5858266b18aff7ea04f77a3b5507ab2187c06e9bed7574c533ab39e0b8f3783d",
+    "outputTreeSha256": "e93e8826ad86f9fac226a2b8821114e46d1ae01fe3b8187c1bdb89c8c2fa4220",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

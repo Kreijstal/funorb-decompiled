@@ -122,7 +122,7 @@ final class em extends ButtonWidget {
         }
     }
 
-    final static void a(Object param0, byte param1, PlatformTaskDispatcher param2) {
+    final static void postAwtWakeupEvent(Object param0, byte param1, PlatformTaskDispatcher param2) {
         int var3_int = 0;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;

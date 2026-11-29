@@ -191,7 +191,7 @@ final class vh {
           if (param1 != 29360) {
             field_a = (byte[][]) null;
           }
-          var3 = ia.a(param2, 10);
+          var3 = ia.reverseString(param2, 10);
           stackIn_7_0 = (-1 != param0.indexOf(param2)) || (-1 != param0.indexOf(var3));
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

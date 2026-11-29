@@ -78,7 +78,7 @@ final class PcmOutputWorker implements Runnable {
             }
             ArrayWidgetContainer.sleepMillis(true, 10L);
             Object var5 = (Object) null;
-            e.a(this.field_c, (Object) null, -29785);
+            e.postAwtWakeupEvent(this.field_c, (Object) null, -29785);
           }
         } catch (Exception exception) {
           String var6 = (String) null;

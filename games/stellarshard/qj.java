@@ -30,7 +30,7 @@ final class qj {
             return stackIn_3_0;
           }
           var10 = (CharSequence) ((Object) param1);
-          var3_int = dc.a(var10, 2, param0);
+          var3_int = dc.countCharacterOccurrences(var10, 2, param0);
           var4 = new String[1 + var3_int];
           var5 = 0;
           var6 = 0;

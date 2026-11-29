@@ -271,7 +271,7 @@ final class nm extends gk {
         RuntimeException var3 = null;
         try {
           var3_int = -74 % ((param1 - 19) / 41);
-          var4 = pn.a(-1, param0);
+          var4 = pn.reverseString(-1, param0);
           if (-1 != param2.indexOf(param0)) {
             return true;
           }

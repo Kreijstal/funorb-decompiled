@@ -214,7 +214,7 @@ final class l {
           if (param0 <= 113) {
             l.a(-42, 28, 113, 9);
           }
-          var3 = qc.a(param2, 1);
+          var3 = qc.reverseString(param2, 1);
           stackIn_7_0 = (param1.indexOf(param2) != -1) || (param1.indexOf(var3) != -1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

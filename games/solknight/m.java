@@ -8,7 +8,7 @@ final class m extends IntrusiveNode {
     int field_j;
     static IntrusiveDeque field_h;
 
-    final static int a(int param0, char param1, CharSequence param2) {
+    final static int countCharacterOccurrences(int param0, char param1, CharSequence param2) {
         int var5 = 0;
         int var3_int = 0;
         int var4 = 0;

@@ -100,7 +100,7 @@ final class PcmOutputWorker implements Runnable {
               }
               bc.sleepMillis(10L, (byte) -121);
               var5 = (Object) null;
-              ak.a(this.field_b, (byte) -37, (Object) null);
+              ak.postAwtWakeupEvent(this.field_b, (byte) -37, (Object) null);
             }
             decompiledRegionSelector0 = 0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {

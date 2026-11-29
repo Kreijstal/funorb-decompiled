@@ -269,7 +269,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           for (var2_int = 0; param0.length() > var2_int; var2_int++) {
             var3 = param0.charAt(var2_int);
             if (!nd.a((char) var3, 127) &&
-              !WidgetContainer.a((byte) 41, (char) var3)) {
+              !WidgetContainer.isAsciiDigit((byte) 41, (char) var3)) {
               return true;
             }
           }

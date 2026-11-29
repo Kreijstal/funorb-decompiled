@@ -54,7 +54,7 @@ final class lh {
         field_D = null;
         if (param0 >= -80) {
           CharSequence var2 = (CharSequence) null;
-          lh.a(-54, (CharSequence) null, '\t');
+          lh.countCharacterOccurrences(-54, (CharSequence) null, '\t');
         }
     }
 
@@ -156,7 +156,7 @@ final class lh {
         }
     }
 
-    final static int a(int param0, CharSequence param1, char param2) {
+    final static int countCharacterOccurrences(int param0, CharSequence param1, char param2) {
         int var5 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;

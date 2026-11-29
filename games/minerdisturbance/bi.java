@@ -57,7 +57,7 @@ final class bi extends IntrusiveNode {
           for (var2_int = param0; var2_int < param1.length(); var2_int++) {
             var3 = param1.charAt(var2_int);
             if (!ra.a((byte) 121, (char) var3) &&
-              !ArchiveIndex.a((char) var3, (byte) -68)) {
+              !ArchiveIndex.isAsciiDigit((char) var3, (byte) -68)) {
               return true;
             }
           }

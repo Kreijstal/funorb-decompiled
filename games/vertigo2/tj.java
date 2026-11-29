@@ -20,7 +20,7 @@ final class tj {
           if (param0 != -22697) {
             return true;
           }
-          var3 = mq.a(param2, false);
+          var3 = mq.reverseString(param2, false);
           if (param1.indexOf(param2) == -1 &&
             param1.indexOf(var3) == -1) {
             stackIn_15_0 = (param1.startsWith(param2)) || (param1.startsWith(var3)) || (param1.endsWith(param2)) || (param1.endsWith(var3));

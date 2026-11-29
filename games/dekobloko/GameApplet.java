@@ -707,7 +707,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   do {
                     if (!(integerLocal11 < ReturnedShapeUpdate.integerState0883)) {
                       this.renderAppletFrame(false);
-                      ProxyAuthenticationRequiredException.performAction0331(-61, GameDomainSupport004.canvasState0001, GzipDecompressor.platformServiceState0003);
+                      ProxyAuthenticationRequiredException.postAwtWakeupEvent(-61, GameDomainSupport004.canvasState0001, GzipDecompressor.platformServiceState0003);
                       break;
                     }
                     this.processClientTick(121);

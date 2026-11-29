@@ -15,7 +15,7 @@ final class ProgressDialog extends ResizableModalDialog {
     static int field_jb;
     static String field_ib;
 
-    final static int a(CharSequence param0, char param1, int param2) {
+    final static int countCharacterOccurrences(CharSequence param0, char param1, int param2) {
         int var5 = 0;
         int var3_int = 0;
         int var4 = 0;

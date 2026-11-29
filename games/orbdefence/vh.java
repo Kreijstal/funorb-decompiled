@@ -33,7 +33,7 @@ final class vh extends IntrusiveNode {
             return false;
           }
           param1 = th.replaceCharacter(param1, 110, '_', "");
-          var3 = qc.a(param2, 1);
+          var3 = qc.reverseString(param2, 1);
           stackIn_8_0 = (param1.indexOf(param2) != -1) || (param1.indexOf(var3) != -1);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -110,7 +110,7 @@ final class NanoFrameTimer extends FrameTimer {
         var10 = OrbDefence.field_D ? 1 : 0;
         try {
           var11 = (CharSequence) ((Object) param2);
-          var3_int = bi.a(var11, param1, 126);
+          var3_int = bi.countCharacterOccurrences(var11, param1, 126);
           var4 = new String[1 + var3_int];
           var5 = 0;
           var7 = 85 % ((param0 + 27) / 51);

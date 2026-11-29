@@ -6,7 +6,7 @@ final class i {
     static String field_a;
     static String field_b;
 
-    final static String a(int param0, String param1) {
+    final static String reverseString(int param0, String param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -44,7 +44,7 @@ final class i {
         field_b = null;
         if (param0 != 0) {
           String var2 = (String) null;
-          i.a(-53, (String) null);
+          i.reverseString(-53, (String) null);
         }
         field_a = null;
         field_c = null;

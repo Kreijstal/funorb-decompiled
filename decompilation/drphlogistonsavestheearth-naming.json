@@ -8124,6 +8124,14 @@
       "renamedSymbol": "M:AccountServiceResult.openHttpUrlOnWindows(Ljava/lang/String;I)Z"
     },
     {
+      "symbol": "M:oh.a(Lbl;ILjava/lang/Object;)V",
+      "originalName": "a",
+      "to": "postAwtWakeupEvent",
+      "evidence": "Source-purpose review: Polls the AWT queue briefly, then posts a dummy action event to the same queue when an event source is available.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V"
+    },
+    {
       "symbol": "M:oh.a(Z)V",
       "originalName": "a",
       "to": "clearStaticReferences",
@@ -10178,6 +10186,14 @@
       "evidence": "Source-purpose review: Reports the dragged widget and the coordinate origin used during pointer movement.",
       "confidence": "reviewed",
       "renamedSymbol": "M:WidgetDragListener.widgetDragged(LDraggableWidgetContainer;III)V"
+    },
+    {
+      "symbol": "M:tf.a(Ljava/lang/CharSequence;CI)I",
+      "originalName": "a",
+      "to": "countCharacterOccurrences",
+      "evidence": "Source-purpose review: Counts occurrences of the supplied character in the input sequence.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ProgressDialog.countCharacterOccurrences(Ljava/lang/CharSequence;CI)I"
     },
     {
       "symbol": "M:tf.a(Ljava/lang/String;ZIF)V",
@@ -128281,7 +128297,7 @@
     },
     {
       "symbol": "L:oh.a(Lbl;ILjava/lang/Object;)V#0",
-      "renamedSymbol": "L:oh.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#0",
+      "renamedSymbol": "L:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#0",
       "originalName": "var3_int",
       "renamedName": "var3_int",
       "declaration": {
@@ -128292,7 +128308,7 @@
     },
     {
       "symbol": "L:oh.a(Lbl;ILjava/lang/Object;)V#1",
-      "renamedSymbol": "L:oh.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#1",
+      "renamedSymbol": "L:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#1",
       "originalName": "stackIn_17_0",
       "renamedName": "stackIn_17_0",
       "declaration": {
@@ -128303,7 +128319,7 @@
     },
     {
       "symbol": "L:oh.a(Lbl;ILjava/lang/Object;)V#10",
-      "renamedSymbol": "L:oh.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#10",
+      "renamedSymbol": "L:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -128314,7 +128330,7 @@
     },
     {
       "symbol": "L:oh.a(Lbl;ILjava/lang/Object;)V#11",
-      "renamedSymbol": "L:oh.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#11",
+      "renamedSymbol": "L:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#11",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -128325,7 +128341,7 @@
     },
     {
       "symbol": "L:oh.a(Lbl;ILjava/lang/Object;)V#2",
-      "renamedSymbol": "L:oh.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#2",
+      "renamedSymbol": "L:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#2",
       "originalName": "stackIn_17_1",
       "renamedName": "stackIn_17_1",
       "declaration": {
@@ -128336,7 +128352,7 @@
     },
     {
       "symbol": "L:oh.a(Lbl;ILjava/lang/Object;)V#3",
-      "renamedSymbol": "L:oh.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#3",
+      "renamedSymbol": "L:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#3",
       "originalName": "stackIn_18_2",
       "renamedName": "stackIn_18_2",
       "declaration": {
@@ -128347,7 +128363,7 @@
     },
     {
       "symbol": "L:oh.a(Lbl;ILjava/lang/Object;)V#4",
-      "renamedSymbol": "L:oh.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#4",
+      "renamedSymbol": "L:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#4",
       "originalName": "stackIn_20_1",
       "renamedName": "stackIn_20_1",
       "declaration": {
@@ -128358,7 +128374,7 @@
     },
     {
       "symbol": "L:oh.a(Lbl;ILjava/lang/Object;)V#5",
-      "renamedSymbol": "L:oh.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#5",
+      "renamedSymbol": "L:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#5",
       "originalName": "stackIn_21_2",
       "renamedName": "stackIn_21_2",
       "declaration": {
@@ -128369,7 +128385,7 @@
     },
     {
       "symbol": "L:oh.a(Lbl;ILjava/lang/Object;)V#6",
-      "renamedSymbol": "L:oh.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#6",
+      "renamedSymbol": "L:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -128380,7 +128396,7 @@
     },
     {
       "symbol": "L:oh.a(Lbl;ILjava/lang/Object;)V#7",
-      "renamedSymbol": "L:oh.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#7",
+      "renamedSymbol": "L:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#7",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -128391,7 +128407,7 @@
     },
     {
       "symbol": "L:oh.a(Lbl;ILjava/lang/Object;)V#8",
-      "renamedSymbol": "L:oh.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#8",
+      "renamedSymbol": "L:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#8",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -128402,7 +128418,7 @@
     },
     {
       "symbol": "L:oh.a(Lbl;ILjava/lang/Object;)V#9",
-      "renamedSymbol": "L:oh.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#9",
+      "renamedSymbol": "L:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#9",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -152448,7 +152464,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/lang/CharSequence;CI)I#0",
-      "renamedSymbol": "L:ProgressDialog.a(Ljava/lang/CharSequence;CI)I#0",
+      "renamedSymbol": "L:ProgressDialog.countCharacterOccurrences(Ljava/lang/CharSequence;CI)I#0",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -152459,7 +152475,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/lang/CharSequence;CI)I#1",
-      "renamedSymbol": "L:ProgressDialog.a(Ljava/lang/CharSequence;CI)I#1",
+      "renamedSymbol": "L:ProgressDialog.countCharacterOccurrences(Ljava/lang/CharSequence;CI)I#1",
       "originalName": "var3_int",
       "renamedName": "var3_int",
       "declaration": {
@@ -152470,7 +152486,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/lang/CharSequence;CI)I#10",
-      "renamedSymbol": "L:ProgressDialog.a(Ljava/lang/CharSequence;CI)I#10",
+      "renamedSymbol": "L:ProgressDialog.countCharacterOccurrences(Ljava/lang/CharSequence;CI)I#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -152481,7 +152497,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/lang/CharSequence;CI)I#2",
-      "renamedSymbol": "L:ProgressDialog.a(Ljava/lang/CharSequence;CI)I#2",
+      "renamedSymbol": "L:ProgressDialog.countCharacterOccurrences(Ljava/lang/CharSequence;CI)I#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -152492,7 +152508,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/lang/CharSequence;CI)I#3",
-      "renamedSymbol": "L:ProgressDialog.a(Ljava/lang/CharSequence;CI)I#3",
+      "renamedSymbol": "L:ProgressDialog.countCharacterOccurrences(Ljava/lang/CharSequence;CI)I#3",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -152503,7 +152519,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/lang/CharSequence;CI)I#4",
-      "renamedSymbol": "L:ProgressDialog.a(Ljava/lang/CharSequence;CI)I#4",
+      "renamedSymbol": "L:ProgressDialog.countCharacterOccurrences(Ljava/lang/CharSequence;CI)I#4",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -152514,7 +152530,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/lang/CharSequence;CI)I#5",
-      "renamedSymbol": "L:ProgressDialog.a(Ljava/lang/CharSequence;CI)I#5",
+      "renamedSymbol": "L:ProgressDialog.countCharacterOccurrences(Ljava/lang/CharSequence;CI)I#5",
       "originalName": "stackIn_13_0",
       "renamedName": "stackIn_13_0",
       "declaration": {
@@ -152525,7 +152541,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/lang/CharSequence;CI)I#6",
-      "renamedSymbol": "L:ProgressDialog.a(Ljava/lang/CharSequence;CI)I#6",
+      "renamedSymbol": "L:ProgressDialog.countCharacterOccurrences(Ljava/lang/CharSequence;CI)I#6",
       "originalName": "stackIn_13_1",
       "renamedName": "stackIn_13_1",
       "declaration": {
@@ -152536,7 +152552,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/lang/CharSequence;CI)I#7",
-      "renamedSymbol": "L:ProgressDialog.a(Ljava/lang/CharSequence;CI)I#7",
+      "renamedSymbol": "L:ProgressDialog.countCharacterOccurrences(Ljava/lang/CharSequence;CI)I#7",
       "originalName": "stackIn_14_2",
       "renamedName": "stackIn_14_2",
       "declaration": {
@@ -152547,7 +152563,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/lang/CharSequence;CI)I#8",
-      "renamedSymbol": "L:ProgressDialog.a(Ljava/lang/CharSequence;CI)I#8",
+      "renamedSymbol": "L:ProgressDialog.countCharacterOccurrences(Ljava/lang/CharSequence;CI)I#8",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -152558,7 +152574,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/lang/CharSequence;CI)I#9",
-      "renamedSymbol": "L:ProgressDialog.a(Ljava/lang/CharSequence;CI)I#9",
+      "renamedSymbol": "L:ProgressDialog.countCharacterOccurrences(Ljava/lang/CharSequence;CI)I#9",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -190068,9 +190084,9 @@
     },
     {
       "symbol": "M:oh.a(Lbl;ILjava/lang/Object;)V",
-      "renamedSymbol": "M:oh.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V",
+      "renamedSymbol": "M:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "postAwtWakeupEvent",
       "declaration": {
         "file": "oh.java",
         "start": 728,
@@ -194776,9 +194792,9 @@
     },
     {
       "symbol": "M:tf.a(Ljava/lang/CharSequence;CI)I",
-      "renamedSymbol": "M:ProgressDialog.a(Ljava/lang/CharSequence;CI)I",
+      "renamedSymbol": "M:ProgressDialog.countCharacterOccurrences(Ljava/lang/CharSequence;CI)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "countCharacterOccurrences",
       "declaration": {
         "file": "tf.java",
         "start": 428,
@@ -236862,7 +236878,7 @@
     },
     {
       "symbol": "P:oh.a(Lbl;ILjava/lang/Object;)V#0",
-      "renamedSymbol": "P:oh.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#0",
+      "renamedSymbol": "P:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -236873,7 +236889,7 @@
     },
     {
       "symbol": "P:oh.a(Lbl;ILjava/lang/Object;)V#1",
-      "renamedSymbol": "P:oh.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#1",
+      "renamedSymbol": "P:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -236884,7 +236900,7 @@
     },
     {
       "symbol": "P:oh.a(Lbl;ILjava/lang/Object;)V#2",
-      "renamedSymbol": "P:oh.a(LPlatformTaskDispatcher;ILjava/lang/Object;)V#2",
+      "renamedSymbol": "P:oh.postAwtWakeupEvent(LPlatformTaskDispatcher;ILjava/lang/Object;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -247983,7 +247999,7 @@
     },
     {
       "symbol": "P:tf.a(Ljava/lang/CharSequence;CI)I#0",
-      "renamedSymbol": "P:ProgressDialog.a(Ljava/lang/CharSequence;CI)I#0",
+      "renamedSymbol": "P:ProgressDialog.countCharacterOccurrences(Ljava/lang/CharSequence;CI)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247994,7 +248010,7 @@
     },
     {
       "symbol": "P:tf.a(Ljava/lang/CharSequence;CI)I#1",
-      "renamedSymbol": "P:ProgressDialog.a(Ljava/lang/CharSequence;CI)I#1",
+      "renamedSymbol": "P:ProgressDialog.countCharacterOccurrences(Ljava/lang/CharSequence;CI)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -248005,7 +248021,7 @@
     },
     {
       "symbol": "P:tf.a(Ljava/lang/CharSequence;CI)I#2",
-      "renamedSymbol": "P:ProgressDialog.a(Ljava/lang/CharSequence;CI)I#2",
+      "renamedSymbol": "P:ProgressDialog.countCharacterOccurrences(Ljava/lang/CharSequence;CI)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -295849,7 +295865,7 @@
       "original": "fb.java",
       "renamed": "PcmOutputWorker.java",
       "inputSha256": "eb9612b202f4e920795c465f53331c0f831bff719f5e784918c9a3c4f7ed46f7",
-      "outputSha256": "14729e6200c8c12a30ce63882cbc3bd922c97c9aa18991037a4b04c197cedadb",
+      "outputSha256": "96bed46f815b56d43dfde3c6e4e71066e00c9f414985d6fe1a737d0fbb7724fc",
       "edits": [
         {
           "start": 50,
@@ -295906,6 +295922,13 @@
           "symbol": "M:kk.a(JZ)V",
           "original": "a",
           "renamed": "sleepMillis"
+        },
+        {
+          "start": 825,
+          "end": 826,
+          "symbol": "M:oh.a(Lbl;ILjava/lang/Object;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 961,
@@ -331444,7 +331467,7 @@
       "original": "ki.java",
       "renamed": "ki.java",
       "inputSha256": "c9245bdeda3464c96d3e9f4aba9b5ab1e223101e188776cda0209cc8277e93b7",
-      "outputSha256": "38d9f5f2e2adc9690c7c2347ae8b817c368a30cf77b305f596af966882cca5f3",
+      "outputSha256": "1bd64609c8000926174e592d6e959696c4adbe78968266233708e673a1965c89",
       "edits": [
         {
           "start": 66,
@@ -331487,6 +331510,13 @@
           "symbol": "C:tf",
           "original": "tf",
           "renamed": "ProgressDialog"
+        },
+        {
+          "start": 1029,
+          "end": 1030,
+          "symbol": "M:tf.a(Ljava/lang/CharSequence;CI)I",
+          "original": "a",
+          "renamed": "countCharacterOccurrences"
         },
         {
           "start": 1107,
@@ -339847,7 +339877,7 @@
       "original": "li.java",
       "renamed": "GameAppletShell.java",
       "inputSha256": "c4cac654ec078a6be86d78e6fa7aacf7ebf11122ec98f3b2da8ba4760244c3c7",
-      "outputSha256": "38d3dc92a9ef185921b1b6d771158b3280d77d31c29cd68234c4f528020ef326",
+      "outputSha256": "e08f1638fb7d132b8ac32072b2b62e312005a4cac1a88224177dbecc037ff282",
       "edits": [
         {
           "start": 60,
@@ -340177,6 +340207,13 @@
           "symbol": "M:li.g(I)V",
           "original": "g",
           "renamed": "renderAppletFrame"
+        },
+        {
+          "start": 8932,
+          "end": 8933,
+          "symbol": "M:oh.a(Lbl;ILjava/lang/Object;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 8949,
@@ -353703,7 +353740,7 @@
       "original": "oh.java",
       "renamed": "oh.java",
       "inputSha256": "d657ad33452ba2fa5ebf4421f7fb4e510670625ed95f0858dd62637e7302c95f",
-      "outputSha256": "a28fc3ead6a3bc145b9c67daf579b0b153194674c53ff3fc5723815429a49add",
+      "outputSha256": "05e8845a1f153ae03f6ec727326d322fcd7581034cf66707cb9913a1d54d5776",
       "edits": [
         {
           "start": 113,
@@ -353711,6 +353748,13 @@
           "symbol": "C:pi",
           "original": "pi",
           "renamed": "DraggableWidgetContainer"
+        },
+        {
+          "start": 437,
+          "end": 438,
+          "symbol": "M:oh.a(Lbl;ILjava/lang/Object;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 440,
@@ -353739,6 +353783,13 @@
           "symbol": "C:oc",
           "original": "oc",
           "renamed": "Bzip2State"
+        },
+        {
+          "start": 728,
+          "end": 729,
+          "symbol": "M:oh.a(Lbl;ILjava/lang/Object;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 730,
@@ -376024,7 +376075,7 @@
       "original": "tf.java",
       "renamed": "ProgressDialog.java",
       "inputSha256": "1d16238d92c33c729166b07a6a671c79348457777ce8b5e947ed971cba972395",
-      "outputSha256": "54e364c8fc84acd51e7fe5f81df3fe5264a70917328c6858a262978940771c3f",
+      "outputSha256": "71894efcebcd15b38bf7445d3a4c874b4c692f6e028fb140a94ef7e480b93ebc",
       "edits": [
         {
           "start": 50,
@@ -376046,6 +376097,13 @@
           "symbol": "C:hd",
           "original": "hd",
           "renamed": "StripedProgressWidget"
+        },
+        {
+          "start": 428,
+          "end": 429,
+          "symbol": "M:tf.a(Ljava/lang/CharSequence;CI)I",
+          "original": "a",
+          "renamed": "countCharacterOccurrences"
         },
         {
           "start": 1682,
@@ -392911,10 +392969,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/drphlogistonsavestheearth"
     },
-    "rulesSha256": "c0422aa8549f0eadd46da458d07086b6801cb9262127893197de00dc39c7073b",
+    "rulesSha256": "a188e76ad8329b69d9330940f9967f1210c945cb0cd743823e394109432a543c",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "589b39701d1699b248c655935c4ffefa2dfb12984c3d5e9d58b09a0213f88c4b",
-    "outputTreeSha256": "993d7adff2698b31a11ce87b32956536f0874dbecbba53f1b9966a4eb3893248",
+    "outputTreeSha256": "89856c5929eec21829c36178489c6aa2c7349dfc3cb9770042e6cdfb2d0e17aa",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

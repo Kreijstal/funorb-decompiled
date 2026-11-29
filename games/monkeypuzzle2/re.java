@@ -9,7 +9,7 @@ final class re {
     static int field_e;
     static String field_b;
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiDigit(int param0, char param1) {
         boolean stackIn_6_0 = false;
         if (param0 != -49) {
           return true;

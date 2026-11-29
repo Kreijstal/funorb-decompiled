@@ -26,7 +26,7 @@ final class m {
         var9 = fleas.field_A ? 1 : 0;
         try {
           var10 = (CharSequence) ((Object) param2);
-          var3_int = MidiPcmStream.a(-78, var10, param0);
+          var3_int = MidiPcmStream.countCharacterOccurrences(-78, var10, param0);
           var4 = new String[var3_int + 1];
           var5 = 0;
           if (param1 < 113) {

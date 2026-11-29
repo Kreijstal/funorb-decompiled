@@ -27,7 +27,7 @@ final class PcmOutputWorker implements Runnable {
               }
             }
             DebouncedFieldValidator.sleepMillis(-94, 10L);
-            ea.a((Object) null, 105, this.field_d);
+            ea.postAwtWakeupEvent((Object) null, 105, this.field_d);
           }
         } catch (Exception exception) {
           String var5 = (String) null;

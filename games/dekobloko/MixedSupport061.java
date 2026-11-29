@@ -150,7 +150,7 @@ final class MixedSupport061 {
           if (byteArgument3 > -101) {
             MixedSupport061.performAction0728(-68, -120);
           }
-          stringLocal1 = MixedSupport089.computeString1140(stringArgument1, -1);
+          stringLocal1 = MixedSupport089.reverseString(stringArgument1, -1);
           stackBooleanLocal2 = (stringArgument2.indexOf(stringArgument1) != -1) || (-1 != stringArgument2.indexOf(stringLocal1));
           return stackBooleanLocal2;
         } catch (java.lang.RuntimeException caughtParameterLocal10) {

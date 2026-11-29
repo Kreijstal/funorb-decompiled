@@ -35,7 +35,7 @@ final class PcmPlayerPump implements Runnable {
               }
               gi.sleepMillis((byte) -68, 10L);
               var5 = (Object) null;
-              GameKeyHandler.a(this.field_e, false, (Object) null);
+              GameKeyHandler.postAwtWakeupEvent(this.field_e, false, (Object) null);
             }
             decompiledRegionSelector0 = 0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {

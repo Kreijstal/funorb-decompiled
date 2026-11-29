@@ -171,7 +171,7 @@ final class eg {
           if (param0) {
             field_l = (String) null;
           }
-          var3 = ia.a(param1, -90);
+          var3 = ia.reverseString(param1, -90);
           stackIn_7_0 = (param2.indexOf(param1) != -1) || (param2.indexOf(var3) != -1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

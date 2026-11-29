@@ -13,7 +13,7 @@ final class lc extends IntrusiveNode {
     static int[][][] field_k;
     int field_i;
 
-    final static int b(int param0, int param1) {
+    final static int lookupFixedPointCosine(int param0, int param1) {
         if (param0 > -28) {
           return 6;
         }

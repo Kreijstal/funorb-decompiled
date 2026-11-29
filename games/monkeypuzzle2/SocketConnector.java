@@ -67,7 +67,7 @@ abstract class SocketConnector {
         return;
     }
 
-    final static String a(char param0, int param1, int param2) {
+    final static String buildCharacterFilledString(char param0, int param1, int param2) {
         char[] var6 = null;
         int var4 = 0;
         int var5 = MonkeyPuzzle2.field_F ? 1 : 0;
@@ -87,7 +87,7 @@ abstract class SocketConnector {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
           if (param0 != -71) {
-            SocketConnector.a('ﾑ', -120, -100);
+            SocketConnector.buildCharacterFilledString('ﾑ', -120, -100);
           }
           if (null != IsaacRandom.field_g && (0 > param1 ||
             dk.field_h == wh.field_b)) {

@@ -476,7 +476,7 @@ final class mq extends DefaultTextWidgetRenderer {
         var1.a(-21151);
     }
 
-    final static String a(String param0, boolean param1) {
+    final static String reverseString(String param0, boolean param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

@@ -3748,6 +3748,14 @@
       "renamedSymbol": "M:IterableNodeHashTable.put(LIntrusiveNode;BJ)V"
     },
     {
+      "symbol": "M:cf.a(Lhe;ZLjava/lang/Object;)V",
+      "originalName": "a",
+      "to": "postAwtWakeupEvent",
+      "evidence": "Source-purpose review: Polls the AWT queue briefly, then posts a dummy action event to the same queue when an event source is available.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V"
+    },
+    {
       "symbol": "M:cf.a(Z)V",
       "originalName": "a",
       "to": "clearStaticReferences",
@@ -6090,6 +6098,14 @@
       "evidence": "Complete cleanup statement proof reviewed: 7 null writes to 6 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish every target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 886d91f2ea5742ca1615969a8b86e134ec05c59f1c3aa35080a2ff0dcc3717cd.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ga.clearStaticReferences(Z)V"
+    },
+    {
+      "symbol": "M:gb.a(BC)Z",
+      "originalName": "a",
+      "to": "isAsciiDigit",
+      "evidence": "Source-purpose review: Tests the character against the inclusive ASCII decimal digit range, 48 through 57.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:WidgetContainer.isAsciiDigit(BC)Z"
     },
     {
       "symbol": "M:gb.a(BLgl;)Z",
@@ -11826,6 +11842,14 @@
       "evidence": "Source-purpose review: Handles a key code or typed character in the receiving widget using the caller’s root widget for focus handling.",
       "confidence": "reviewed",
       "renamedSymbol": "M:LoginPanel.handleKey(CLUiWidget;II)Z"
+    },
+    {
+      "symbol": "M:uh.a(IIC)Ljava/lang/String;",
+      "originalName": "a",
+      "to": "buildCharacterFilledString",
+      "evidence": "Source-purpose review: Allocates a character array of the requested length and fills it with the supplied character.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:LoginPanel.buildCharacterFilledString(IIC)Ljava/lang/String;"
     },
     {
       "symbol": "M:uh.a(IIII)V",
@@ -68930,7 +68954,7 @@
     },
     {
       "symbol": "L:cf.a(Lhe;ZLjava/lang/Object;)V#0",
-      "renamedSymbol": "L:GameKeyHandler.a(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#0",
+      "renamedSymbol": "L:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#0",
       "originalName": "var3_int",
       "renamedName": "var3_int",
       "declaration": {
@@ -68941,7 +68965,7 @@
     },
     {
       "symbol": "L:cf.a(Lhe;ZLjava/lang/Object;)V#1",
-      "renamedSymbol": "L:GameKeyHandler.a(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#1",
+      "renamedSymbol": "L:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#1",
       "originalName": "stackIn_17_0",
       "renamedName": "stackIn_17_0",
       "declaration": {
@@ -68952,7 +68976,7 @@
     },
     {
       "symbol": "L:cf.a(Lhe;ZLjava/lang/Object;)V#10",
-      "renamedSymbol": "L:GameKeyHandler.a(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#10",
+      "renamedSymbol": "L:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -68963,7 +68987,7 @@
     },
     {
       "symbol": "L:cf.a(Lhe;ZLjava/lang/Object;)V#11",
-      "renamedSymbol": "L:GameKeyHandler.a(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#11",
+      "renamedSymbol": "L:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#11",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -68974,7 +68998,7 @@
     },
     {
       "symbol": "L:cf.a(Lhe;ZLjava/lang/Object;)V#2",
-      "renamedSymbol": "L:GameKeyHandler.a(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#2",
+      "renamedSymbol": "L:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#2",
       "originalName": "stackIn_17_1",
       "renamedName": "stackIn_17_1",
       "declaration": {
@@ -68985,7 +69009,7 @@
     },
     {
       "symbol": "L:cf.a(Lhe;ZLjava/lang/Object;)V#3",
-      "renamedSymbol": "L:GameKeyHandler.a(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#3",
+      "renamedSymbol": "L:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#3",
       "originalName": "stackIn_18_2",
       "renamedName": "stackIn_18_2",
       "declaration": {
@@ -68996,7 +69020,7 @@
     },
     {
       "symbol": "L:cf.a(Lhe;ZLjava/lang/Object;)V#4",
-      "renamedSymbol": "L:GameKeyHandler.a(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#4",
+      "renamedSymbol": "L:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#4",
       "originalName": "stackIn_20_1",
       "renamedName": "stackIn_20_1",
       "declaration": {
@@ -69007,7 +69031,7 @@
     },
     {
       "symbol": "L:cf.a(Lhe;ZLjava/lang/Object;)V#5",
-      "renamedSymbol": "L:GameKeyHandler.a(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#5",
+      "renamedSymbol": "L:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#5",
       "originalName": "stackIn_21_2",
       "renamedName": "stackIn_21_2",
       "declaration": {
@@ -69018,7 +69042,7 @@
     },
     {
       "symbol": "L:cf.a(Lhe;ZLjava/lang/Object;)V#6",
-      "renamedSymbol": "L:GameKeyHandler.a(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#6",
+      "renamedSymbol": "L:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -69029,7 +69053,7 @@
     },
     {
       "symbol": "L:cf.a(Lhe;ZLjava/lang/Object;)V#7",
-      "renamedSymbol": "L:GameKeyHandler.a(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#7",
+      "renamedSymbol": "L:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#7",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -69040,7 +69064,7 @@
     },
     {
       "symbol": "L:cf.a(Lhe;ZLjava/lang/Object;)V#8",
-      "renamedSymbol": "L:GameKeyHandler.a(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#8",
+      "renamedSymbol": "L:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#8",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -69051,7 +69075,7 @@
     },
     {
       "symbol": "L:cf.a(Lhe;ZLjava/lang/Object;)V#9",
-      "renamedSymbol": "L:GameKeyHandler.a(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#9",
+      "renamedSymbol": "L:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#9",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -113436,7 +113460,7 @@
     },
     {
       "symbol": "L:gb.a(BC)Z#0",
-      "renamedSymbol": "L:WidgetContainer.a(BC)Z#0",
+      "renamedSymbol": "L:WidgetContainer.isAsciiDigit(BC)Z#0",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -189666,7 +189690,7 @@
     },
     {
       "symbol": "L:uh.a(IIC)Ljava/lang/String;#0",
-      "renamedSymbol": "L:LoginPanel.a(IIC)Ljava/lang/String;#0",
+      "renamedSymbol": "L:LoginPanel.buildCharacterFilledString(IIC)Ljava/lang/String;#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -189677,7 +189701,7 @@
     },
     {
       "symbol": "L:uh.a(IIC)Ljava/lang/String;#1",
-      "renamedSymbol": "L:LoginPanel.a(IIC)Ljava/lang/String;#1",
+      "renamedSymbol": "L:LoginPanel.buildCharacterFilledString(IIC)Ljava/lang/String;#1",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -189688,7 +189712,7 @@
     },
     {
       "symbol": "L:uh.a(IIC)Ljava/lang/String;#2",
-      "renamedSymbol": "L:LoginPanel.a(IIC)Ljava/lang/String;#2",
+      "renamedSymbol": "L:LoginPanel.buildCharacterFilledString(IIC)Ljava/lang/String;#2",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -189699,7 +189723,7 @@
     },
     {
       "symbol": "L:uh.a(IIC)Ljava/lang/String;#3",
-      "renamedSymbol": "L:LoginPanel.a(IIC)Ljava/lang/String;#3",
+      "renamedSymbol": "L:LoginPanel.buildCharacterFilledString(IIC)Ljava/lang/String;#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -202481,9 +202505,9 @@
     },
     {
       "symbol": "M:cf.a(Lhe;ZLjava/lang/Object;)V",
-      "renamedSymbol": "M:GameKeyHandler.a(LPlatformTaskDispatcher;ZLjava/lang/Object;)V",
+      "renamedSymbol": "M:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "postAwtWakeupEvent",
       "declaration": {
         "file": "cf.java",
         "start": 3513,
@@ -208586,9 +208610,9 @@
     },
     {
       "symbol": "M:gb.a(BC)Z",
-      "renamedSymbol": "M:WidgetContainer.a(BC)Z",
+      "renamedSymbol": "M:WidgetContainer.isAsciiDigit(BC)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "isAsciiDigit",
       "declaration": {
         "file": "gb.java",
         "start": 12736,
@@ -222567,9 +222591,9 @@
     },
     {
       "symbol": "M:uh.a(IIC)Ljava/lang/String;",
-      "renamedSymbol": "M:LoginPanel.a(IIC)Ljava/lang/String;",
+      "renamedSymbol": "M:LoginPanel.buildCharacterFilledString(IIC)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "buildCharacterFilledString",
       "declaration": {
         "file": "uh.java",
         "start": 15450,
@@ -232379,7 +232403,7 @@
     },
     {
       "symbol": "P:cf.a(Lhe;ZLjava/lang/Object;)V#0",
-      "renamedSymbol": "P:GameKeyHandler.a(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#0",
+      "renamedSymbol": "P:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -232390,7 +232414,7 @@
     },
     {
       "symbol": "P:cf.a(Lhe;ZLjava/lang/Object;)V#1",
-      "renamedSymbol": "P:GameKeyHandler.a(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#1",
+      "renamedSymbol": "P:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -232401,7 +232425,7 @@
     },
     {
       "symbol": "P:cf.a(Lhe;ZLjava/lang/Object;)V#2",
-      "renamedSymbol": "P:GameKeyHandler.a(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#2",
+      "renamedSymbol": "P:GameKeyHandler.postAwtWakeupEvent(LPlatformTaskDispatcher;ZLjava/lang/Object;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -247515,7 +247539,7 @@
     },
     {
       "symbol": "P:gb.a(BC)Z#0",
-      "renamedSymbol": "P:WidgetContainer.a(BC)Z#0",
+      "renamedSymbol": "P:WidgetContainer.isAsciiDigit(BC)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247526,7 +247550,7 @@
     },
     {
       "symbol": "P:gb.a(BC)Z#1",
-      "renamedSymbol": "P:WidgetContainer.a(BC)Z#1",
+      "renamedSymbol": "P:WidgetContainer.isAsciiDigit(BC)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -282352,7 +282376,7 @@
     },
     {
       "symbol": "P:uh.a(IIC)Ljava/lang/String;#0",
-      "renamedSymbol": "P:LoginPanel.a(IIC)Ljava/lang/String;#0",
+      "renamedSymbol": "P:LoginPanel.buildCharacterFilledString(IIC)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -282363,7 +282387,7 @@
     },
     {
       "symbol": "P:uh.a(IIC)Ljava/lang/String;#1",
-      "renamedSymbol": "P:LoginPanel.a(IIC)Ljava/lang/String;#1",
+      "renamedSymbol": "P:LoginPanel.buildCharacterFilledString(IIC)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -282374,7 +282398,7 @@
     },
     {
       "symbol": "P:uh.a(IIC)Ljava/lang/String;#2",
-      "renamedSymbol": "P:LoginPanel.a(IIC)Ljava/lang/String;#2",
+      "renamedSymbol": "P:LoginPanel.buildCharacterFilledString(IIC)Ljava/lang/String;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -313977,7 +314001,7 @@
       "original": "ah.java",
       "renamed": "ah.java",
       "inputSha256": "cdbebae85bbb00b18e2251551db9fd75bea4a5cedcf96b1756bb66d52a39ec79",
-      "outputSha256": "01988c7e43e9f299a4d6c5cbd5f9e1d3bc96b3ad55220240a5f5264185e531f3",
+      "outputSha256": "76a8d11ee4fe253196d8dcd7ff5763ab7ce28f7a744a7500f3811ca84ef4b7f8",
       "edits": [
         {
           "start": 212,
@@ -314132,6 +314156,13 @@
           "symbol": "C:uh",
           "original": "uh",
           "renamed": "LoginPanel"
+        },
+        {
+          "start": 3030,
+          "end": 3031,
+          "symbol": "M:uh.a(IIC)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "buildCharacterFilledString"
         },
         {
           "start": 3042,
@@ -315291,7 +315322,7 @@
       "original": "am.java",
       "renamed": "NameSuggestionsPanel.java",
       "inputSha256": "d4f965a29fd9933fc5a9d59444193020e2e6110382c7278e4781721d6563b3fd",
-      "outputSha256": "e95e2fe14e14328090065e8862906592350b8941ed3cba47dbe4458aa6f97dde",
+      "outputSha256": "1b7fa20e9f9e88fa0e5e67d171d17caf3f20521e6592932041bd5cd25df5df94",
       "edits": [
         {
           "start": 50,
@@ -315810,6 +315841,13 @@
           "symbol": "C:gb",
           "original": "gb",
           "renamed": "WidgetContainer"
+        },
+        {
+          "start": 10394,
+          "end": 10395,
+          "symbol": "M:gb.a(BC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 10930,
@@ -328816,7 +328854,7 @@
       "original": "cf.java",
       "renamed": "GameKeyHandler.java",
       "inputSha256": "670450711b48889a42fcd89f3bee2acc4bf1df81a906c9ecbfd6ba911bea4be4",
-      "outputSha256": "fea286a44908075067b6bbec185a9bc4feb31fd8f80d46cec3c0c2583db2231f",
+      "outputSha256": "9679bbb023255f382e85ab7c453a7786a2916ff0eb99c2454517845c5218482f",
       "edits": [
         {
           "start": 50,
@@ -328859,6 +328897,13 @@
           "symbol": "M:qk.a(Ljava/lang/Throwable;Ljava/lang/String;)Lel;",
           "original": "a",
           "renamed": "wrapException"
+        },
+        {
+          "start": 3513,
+          "end": 3514,
+          "symbol": "M:cf.a(Lhe;ZLjava/lang/Object;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 3515,
@@ -379263,7 +379308,7 @@
       "original": "eh.java",
       "renamed": "GameApplet.java",
       "inputSha256": "a5836bea8d5fb734f9ce364de87360fa26e01cbcf40b855df8befdbba8c28da0",
-      "outputSha256": "b33bcbadb0354bf1743c172908ab2333299d237652fce89b23cfb35e1a678ae7",
+      "outputSha256": "bd36fbff7d1ad188edf5a42bd81c77b41c12b66c9b8ac704918b8deda72d86b7",
       "edits": [
         {
           "start": 79,
@@ -379483,6 +379528,13 @@
           "renamed": "WidgetContainer"
         },
         {
+          "start": 8835,
+          "end": 8836,
+          "symbol": "M:gb.a(BC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
+        },
+        {
           "start": 9337,
           "end": 9339,
           "symbol": "C:te",
@@ -379628,6 +379680,13 @@
           "symbol": "C:cf",
           "original": "cf",
           "renamed": "GameKeyHandler"
+        },
+        {
+          "start": 12722,
+          "end": 12723,
+          "symbol": "M:cf.a(Lhe;ZLjava/lang/Object;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 12724,
@@ -390315,7 +390374,7 @@
       "original": "gb.java",
       "renamed": "WidgetContainer.java",
       "inputSha256": "639c9d82e4c22d6bf3cf443493bb5b9c8286c52b1856904f72c7367b4699580f",
-      "outputSha256": "854a642c6f7ca7ada6b6e4d712072b4cf58c6e7e716e0b3841e76fa685d1c7d2",
+      "outputSha256": "60db9dc8106d7546cbefad42148e11082a57c3f6ea694c43685adcde03790ae0",
       "edits": [
         {
           "start": 65,
@@ -390512,6 +390571,13 @@
           "symbol": "C:gb",
           "original": "gb",
           "renamed": "WidgetContainer"
+        },
+        {
+          "start": 4033,
+          "end": 4034,
+          "symbol": "M:gb.a(BC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 4138,
@@ -390920,6 +390986,13 @@
           "renamed": "wrapException"
         },
         {
+          "start": 12736,
+          "end": 12737,
+          "symbol": "M:gb.a(BC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
+        },
+        {
           "start": 12841,
           "end": 12843,
           "symbol": "C:gb",
@@ -390967,6 +391040,13 @@
           "symbol": "C:gb",
           "original": "gb",
           "renamed": "WidgetContainer"
+        },
+        {
+          "start": 13491,
+          "end": 13492,
+          "symbol": "M:gb.a(BC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 13543,
@@ -391576,6 +391656,13 @@
           "symbol": "C:gb",
           "original": "gb",
           "renamed": "WidgetContainer"
+        },
+        {
+          "start": 23124,
+          "end": 23125,
+          "symbol": "M:gb.a(BC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
         }
       ]
     },
@@ -405434,7 +405521,7 @@
       "original": "ij.java",
       "renamed": "MessageKeys.java",
       "inputSha256": "eaea8f280bf6ee75396ecb0a97fc5e251c9cac917837001c1c68a99662c9ee9a",
-      "outputSha256": "c58de8eb9582f0dffcbccb12b80ffa365d88e4825b87364968a1de2fb38c84e3",
+      "outputSha256": "f1dc35eb7663705dd101eebab7d46a7ea42f6f7e3f804bfb1590b60307a46221",
       "edits": [
         {
           "start": 50,
@@ -405494,6 +405581,13 @@
           "symbol": "C:gb",
           "original": "gb",
           "renamed": "WidgetContainer"
+        },
+        {
+          "start": 2584,
+          "end": 2585,
+          "symbol": "M:gb.a(BC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 2779,
@@ -405556,6 +405650,13 @@
           "symbol": "C:gb",
           "original": "gb",
           "renamed": "WidgetContainer"
+        },
+        {
+          "start": 4137,
+          "end": 4138,
+          "symbol": "M:gb.a(BC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 4342,
@@ -432864,7 +432965,7 @@
       "original": "nf.java",
       "renamed": "PcmPlayerPump.java",
       "inputSha256": "fdf78386e05a102d9dbaec0f3e6f54bd330f8aa31ee2e753179bde9d6ee3faf6",
-      "outputSha256": "0db404c266788d04c249c23690a104e5bc147ccc76e5b6519fcdd66a99d3ad5c",
+      "outputSha256": "62e1d8c1bc25eeac541fd9baea891810e72a2dd9098e4ecf1bacaaa8ef79fbe4",
       "edits": [
         {
           "start": 50,
@@ -432921,6 +433022,13 @@
           "symbol": "C:cf",
           "original": "cf",
           "renamed": "GameKeyHandler"
+        },
+        {
+          "start": 1052,
+          "end": 1053,
+          "symbol": "M:cf.a(Lhe;ZLjava/lang/Object;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 1401,
@@ -465920,7 +466028,7 @@
       "original": "uh.java",
       "renamed": "LoginPanel.java",
       "inputSha256": "4b7fa1e20a59809bcb9ee440429226eea2361ebcdeb5133468872f2f8ba1f239",
-      "outputSha256": "070c31709a6c58e3e38dc7eec76509343b76c954366f79e88b451b0fc584050b",
+      "outputSha256": "7ad91e11fba72b1f6cc2de51809ddcb6a827d06caf4e5fc6ca45a80221d3bd34",
       "edits": [
         {
           "start": 50,
@@ -466910,6 +467018,13 @@
           "renamed": "LoginPanel"
         },
         {
+          "start": 11583,
+          "end": 11584,
+          "symbol": "M:uh.a(IIC)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "buildCharacterFilledString"
+        },
+        {
           "start": 11765,
           "end": 11767,
           "symbol": "C:qd",
@@ -467132,6 +467247,13 @@
           "symbol": "F:gl.field_o:Ljava/lang/String;",
           "original": "field_o",
           "renamed": "text"
+        },
+        {
+          "start": 15450,
+          "end": 15451,
+          "symbol": "M:uh.a(IIC)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "buildCharacterFilledString"
         }
       ]
     },
@@ -480278,10 +480400,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/terraphoenix"
     },
-    "rulesSha256": "58094232f566c06ca4e8e5bc8e0d0dd13f6429c46f69f194597fe1ec663256ba",
+    "rulesSha256": "87a0aa72bea046d5fd901ea8d8768b1969e510991b9127b006544e36c1b64113",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "c87cb76980b5660673683e3e6e734c7a7bd5e4225fdcd94f7681879dc46c9d00",
-    "outputTreeSha256": "71f6a2544ed1b669805fe424f04909301038e1cf452a3e5da9a7b3beb41a5dd3",
+    "outputTreeSha256": "bc3968e4a29ac78701d68c26febafa461fddc1415cf4ba934c4b7b7647aa5987",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

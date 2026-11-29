@@ -55,7 +55,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         super.drawWidget(param0, (byte) -112, param2, param3);
     }
 
-    final static int a(int param0, char param1, CharSequence param2) {
+    final static int countCharacterOccurrences(int param0, char param1, CharSequence param2) {
         int var5 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;

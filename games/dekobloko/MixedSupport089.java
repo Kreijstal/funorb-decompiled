@@ -49,7 +49,7 @@ final class MixedSupport089 {
         }
     }
 
-    final static String computeString1140(String stringArgument1, int integerArgument2) {
+    final static String reverseString(String stringArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         RuntimeException runtimeExceptionLocal3 = null;

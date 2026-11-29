@@ -11,7 +11,7 @@ class DualLinkNode extends IntrusiveNode {
     static String[] field_h;
     static PcmStreamMixer field_l;
 
-    final static String a(int param0, int param1, char param2) {
+    final static String buildCharacterFilledString(int param0, int param1, char param2) {
         int var4 = 0;
         int var5 = StarCannon.field_A;
         char[] var6 = new char[param0];

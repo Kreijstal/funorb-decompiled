@@ -4764,6 +4764,14 @@
       "renamedSymbol": "M:f.resetStaticState(B)V"
     },
     {
+      "symbol": "M:f.a(Ljava/lang/Object;BLuf;)V",
+      "originalName": "a",
+      "to": "postAwtWakeupEvent",
+      "evidence": "Source-purpose review: Polls the AWT queue briefly, then posts a dummy action event to the same queue when an event source is available.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V"
+    },
+    {
       "symbol": "M:fa.a()Z",
       "originalName": "a",
       "to": "hasMidiData",
@@ -9586,6 +9594,14 @@
       "evidence": "Source-purpose review: Walks the wrapped lines, subtracting their text lengths, to find the line for the supplied text offset.",
       "confidence": "reviewed",
       "renamedSymbol": "M:TextLayout.getLineIndexForTextOffset(IB)I"
+    },
+    {
+      "symbol": "M:rb.a(ILjava/lang/String;)Ljava/lang/String;",
+      "originalName": "a",
+      "to": "reverseString",
+      "evidence": "Source-purpose review: Copies characters into reversed positions in a new string.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:TextLayout.reverseString(ILjava/lang/String;)Ljava/lang/String;"
     },
     {
       "symbol": "M:rb.a(ILjava/lang/String;II)I",
@@ -63047,7 +63063,7 @@
     },
     {
       "symbol": "L:f.a(Ljava/lang/Object;BLuf;)V#0",
-      "renamedSymbol": "L:f.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#0",
+      "renamedSymbol": "L:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#0",
       "originalName": "var3_int",
       "renamedName": "var3_int",
       "declaration": {
@@ -63058,7 +63074,7 @@
     },
     {
       "symbol": "L:f.a(Ljava/lang/Object;BLuf;)V#1",
-      "renamedSymbol": "L:f.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#1",
+      "renamedSymbol": "L:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#1",
       "originalName": "stackIn_16_0",
       "renamedName": "stackIn_16_0",
       "declaration": {
@@ -63069,7 +63085,7 @@
     },
     {
       "symbol": "L:f.a(Ljava/lang/Object;BLuf;)V#10",
-      "renamedSymbol": "L:f.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#10",
+      "renamedSymbol": "L:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -63080,7 +63096,7 @@
     },
     {
       "symbol": "L:f.a(Ljava/lang/Object;BLuf;)V#11",
-      "renamedSymbol": "L:f.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#11",
+      "renamedSymbol": "L:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#11",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -63091,7 +63107,7 @@
     },
     {
       "symbol": "L:f.a(Ljava/lang/Object;BLuf;)V#2",
-      "renamedSymbol": "L:f.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#2",
+      "renamedSymbol": "L:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#2",
       "originalName": "stackIn_16_1",
       "renamedName": "stackIn_16_1",
       "declaration": {
@@ -63102,7 +63118,7 @@
     },
     {
       "symbol": "L:f.a(Ljava/lang/Object;BLuf;)V#3",
-      "renamedSymbol": "L:f.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#3",
+      "renamedSymbol": "L:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#3",
       "originalName": "stackIn_17_2",
       "renamedName": "stackIn_17_2",
       "declaration": {
@@ -63113,7 +63129,7 @@
     },
     {
       "symbol": "L:f.a(Ljava/lang/Object;BLuf;)V#4",
-      "renamedSymbol": "L:f.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#4",
+      "renamedSymbol": "L:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#4",
       "originalName": "stackIn_19_1",
       "renamedName": "stackIn_19_1",
       "declaration": {
@@ -63124,7 +63140,7 @@
     },
     {
       "symbol": "L:f.a(Ljava/lang/Object;BLuf;)V#5",
-      "renamedSymbol": "L:f.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#5",
+      "renamedSymbol": "L:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#5",
       "originalName": "stackIn_20_2",
       "renamedName": "stackIn_20_2",
       "declaration": {
@@ -63135,7 +63151,7 @@
     },
     {
       "symbol": "L:f.a(Ljava/lang/Object;BLuf;)V#6",
-      "renamedSymbol": "L:f.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#6",
+      "renamedSymbol": "L:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -63146,7 +63162,7 @@
     },
     {
       "symbol": "L:f.a(Ljava/lang/Object;BLuf;)V#7",
-      "renamedSymbol": "L:f.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#7",
+      "renamedSymbol": "L:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#7",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -63157,7 +63173,7 @@
     },
     {
       "symbol": "L:f.a(Ljava/lang/Object;BLuf;)V#8",
-      "renamedSymbol": "L:f.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#8",
+      "renamedSymbol": "L:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#8",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -63168,7 +63184,7 @@
     },
     {
       "symbol": "L:f.a(Ljava/lang/Object;BLuf;)V#9",
-      "renamedSymbol": "L:f.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#9",
+      "renamedSymbol": "L:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#9",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -121380,7 +121396,7 @@
     },
     {
       "symbol": "L:rb.a(ILjava/lang/String;)Ljava/lang/String;#0",
-      "renamedSymbol": "L:TextLayout.a(ILjava/lang/String;)Ljava/lang/String;#0",
+      "renamedSymbol": "L:TextLayout.reverseString(ILjava/lang/String;)Ljava/lang/String;#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -121391,7 +121407,7 @@
     },
     {
       "symbol": "L:rb.a(ILjava/lang/String;)Ljava/lang/String;#1",
-      "renamedSymbol": "L:TextLayout.a(ILjava/lang/String;)Ljava/lang/String;#1",
+      "renamedSymbol": "L:TextLayout.reverseString(ILjava/lang/String;)Ljava/lang/String;#1",
       "originalName": "var2_int",
       "renamedName": "var2_int",
       "declaration": {
@@ -121402,7 +121418,7 @@
     },
     {
       "symbol": "L:rb.a(ILjava/lang/String;)Ljava/lang/String;#10",
-      "renamedSymbol": "L:TextLayout.a(ILjava/lang/String;)Ljava/lang/String;#10",
+      "renamedSymbol": "L:TextLayout.reverseString(ILjava/lang/String;)Ljava/lang/String;#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -121413,7 +121429,7 @@
     },
     {
       "symbol": "L:rb.a(ILjava/lang/String;)Ljava/lang/String;#2",
-      "renamedSymbol": "L:TextLayout.a(ILjava/lang/String;)Ljava/lang/String;#2",
+      "renamedSymbol": "L:TextLayout.reverseString(ILjava/lang/String;)Ljava/lang/String;#2",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -121424,7 +121440,7 @@
     },
     {
       "symbol": "L:rb.a(ILjava/lang/String;)Ljava/lang/String;#3",
-      "renamedSymbol": "L:TextLayout.a(ILjava/lang/String;)Ljava/lang/String;#3",
+      "renamedSymbol": "L:TextLayout.reverseString(ILjava/lang/String;)Ljava/lang/String;#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -121435,7 +121451,7 @@
     },
     {
       "symbol": "L:rb.a(ILjava/lang/String;)Ljava/lang/String;#4",
-      "renamedSymbol": "L:TextLayout.a(ILjava/lang/String;)Ljava/lang/String;#4",
+      "renamedSymbol": "L:TextLayout.reverseString(ILjava/lang/String;)Ljava/lang/String;#4",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -121446,7 +121462,7 @@
     },
     {
       "symbol": "L:rb.a(ILjava/lang/String;)Ljava/lang/String;#5",
-      "renamedSymbol": "L:TextLayout.a(ILjava/lang/String;)Ljava/lang/String;#5",
+      "renamedSymbol": "L:TextLayout.reverseString(ILjava/lang/String;)Ljava/lang/String;#5",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -121457,7 +121473,7 @@
     },
     {
       "symbol": "L:rb.a(ILjava/lang/String;)Ljava/lang/String;#6",
-      "renamedSymbol": "L:TextLayout.a(ILjava/lang/String;)Ljava/lang/String;#6",
+      "renamedSymbol": "L:TextLayout.reverseString(ILjava/lang/String;)Ljava/lang/String;#6",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -121468,7 +121484,7 @@
     },
     {
       "symbol": "L:rb.a(ILjava/lang/String;)Ljava/lang/String;#7",
-      "renamedSymbol": "L:TextLayout.a(ILjava/lang/String;)Ljava/lang/String;#7",
+      "renamedSymbol": "L:TextLayout.reverseString(ILjava/lang/String;)Ljava/lang/String;#7",
       "originalName": "stackIn_10_1",
       "renamedName": "stackIn_10_1",
       "declaration": {
@@ -121479,7 +121495,7 @@
     },
     {
       "symbol": "L:rb.a(ILjava/lang/String;)Ljava/lang/String;#8",
-      "renamedSymbol": "L:TextLayout.a(ILjava/lang/String;)Ljava/lang/String;#8",
+      "renamedSymbol": "L:TextLayout.reverseString(ILjava/lang/String;)Ljava/lang/String;#8",
       "originalName": "stackIn_11_2",
       "renamedName": "stackIn_11_2",
       "declaration": {
@@ -121490,7 +121506,7 @@
     },
     {
       "symbol": "L:rb.a(ILjava/lang/String;)Ljava/lang/String;#9",
-      "renamedSymbol": "L:TextLayout.a(ILjava/lang/String;)Ljava/lang/String;#9",
+      "renamedSymbol": "L:TextLayout.reverseString(ILjava/lang/String;)Ljava/lang/String;#9",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -155887,9 +155903,9 @@
     },
     {
       "symbol": "M:f.a(Ljava/lang/Object;BLuf;)V",
-      "renamedSymbol": "M:f.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V",
+      "renamedSymbol": "M:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "postAwtWakeupEvent",
       "declaration": {
         "file": "f.java",
         "start": 348,
@@ -167547,9 +167563,9 @@
     },
     {
       "symbol": "M:rb.a(ILjava/lang/String;)Ljava/lang/String;",
-      "renamedSymbol": "M:TextLayout.a(ILjava/lang/String;)Ljava/lang/String;",
+      "renamedSymbol": "M:TextLayout.reverseString(ILjava/lang/String;)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "reverseString",
       "declaration": {
         "file": "rb.java",
         "start": 1938,
@@ -188656,7 +188672,7 @@
     },
     {
       "symbol": "P:f.a(Ljava/lang/Object;BLuf;)V#0",
-      "renamedSymbol": "P:f.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#0",
+      "renamedSymbol": "P:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -188667,7 +188683,7 @@
     },
     {
       "symbol": "P:f.a(Ljava/lang/Object;BLuf;)V#1",
-      "renamedSymbol": "P:f.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#1",
+      "renamedSymbol": "P:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -188678,7 +188694,7 @@
     },
     {
       "symbol": "P:f.a(Ljava/lang/Object;BLuf;)V#2",
-      "renamedSymbol": "P:f.a(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#2",
+      "renamedSymbol": "P:f.postAwtWakeupEvent(Ljava/lang/Object;BLPlatformTaskDispatcher;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -216057,7 +216073,7 @@
     },
     {
       "symbol": "P:rb.a(ILjava/lang/String;)Ljava/lang/String;#0",
-      "renamedSymbol": "P:TextLayout.a(ILjava/lang/String;)Ljava/lang/String;#0",
+      "renamedSymbol": "P:TextLayout.reverseString(ILjava/lang/String;)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -216068,7 +216084,7 @@
     },
     {
       "symbol": "P:rb.a(ILjava/lang/String;)Ljava/lang/String;#1",
-      "renamedSymbol": "P:TextLayout.a(ILjava/lang/String;)Ljava/lang/String;#1",
+      "renamedSymbol": "P:TextLayout.reverseString(ILjava/lang/String;)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -245249,7 +245265,7 @@
       "original": "cb.java",
       "renamed": "MouseInputHandler.java",
       "inputSha256": "31ae3c534b239a05a67a53af337161c4239c1696d5b6e61e722f0fed7cb5d3be",
-      "outputSha256": "f44c838d4db0dd4d6ff983e2242abbd93e169804998be92ed03dffcd7cacd02a",
+      "outputSha256": "4711a24942944fd4789996a2cf0cc8151449c3b8fb01a8782433352ce2d32080",
       "edits": [
         {
           "start": 50,
@@ -245264,6 +245280,13 @@
           "symbol": "C:rb",
           "original": "rb",
           "renamed": "TextLayout"
+        },
+        {
+          "start": 786,
+          "end": 787,
+          "symbol": "M:rb.a(ILjava/lang/String;)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "reverseString"
         },
         {
           "start": 1816,
@@ -261071,7 +261094,7 @@
       "original": "f.java",
       "renamed": "f.java",
       "inputSha256": "28482c4d2ca322e200ea78a553daf6385e2dc39725b74a8af67b3cbdf496a3dc",
-      "outputSha256": "080a7eaef6339b2b1bc783dca5cce12215f23664f1dae8a7864e97b568b28d9f",
+      "outputSha256": "9795583d4ef30ab6b8dd2a41b428bbdf1723f15ff44f0a39866748a4137e8944",
       "edits": [
         {
           "start": 65,
@@ -261086,6 +261109,13 @@
           "symbol": "M:f.a(B)V",
           "original": "a",
           "renamed": "resetStaticState"
+        },
+        {
+          "start": 348,
+          "end": 349,
+          "symbol": "M:f.a(Ljava/lang/Object;BLuf;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 378,
@@ -271785,7 +271815,7 @@
       "original": "hj.java",
       "renamed": "PcmOutputWorker.java",
       "inputSha256": "6021dbed9921a8c3a05866d899a1900d9db143a914d48910415083f2211d5147",
-      "outputSha256": "537ee1d3a0ba04930c88c18a523b60e4c3c33fa45da870c9579d69900330920d",
+      "outputSha256": "5f7c1057948c2205654a264f1526d0be02c9f316c8b0d40abc54cd22f925fad2",
       "edits": [
         {
           "start": 50,
@@ -271919,6 +271949,13 @@
           "symbol": "M:wl.a(JZ)V",
           "original": "a",
           "renamed": "sleepMillis"
+        },
+        {
+          "start": 1896,
+          "end": 1897,
+          "symbol": "M:f.a(Ljava/lang/Object;BLuf;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 2251,
@@ -319147,7 +319184,7 @@
       "original": "rb.java",
       "renamed": "TextLayout.java",
       "inputSha256": "dbf7c1c7b728495b6cb5c5c44fb745784cb563f0dab0a6bd2a948aa133993391",
-      "outputSha256": "35b6d56a3aa7113b4554a91b2ed36cc50aa3bd0354ef53a3981f7e9cba79457f",
+      "outputSha256": "07bf061dd97a8b4adf6cc0c1d4d51f8e4ab898a0bf05523f2362fc788e57994c",
       "edits": [
         {
           "start": 74,
@@ -319211,6 +319248,13 @@
           "symbol": "C:va",
           "original": "va",
           "renamed": "TextLineMetrics"
+        },
+        {
+          "start": 1938,
+          "end": 1939,
+          "symbol": "M:rb.a(ILjava/lang/String;)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "reverseString"
         },
         {
           "start": 3195,
@@ -320606,7 +320650,7 @@
       "original": "re.java",
       "renamed": "GameApplet.java",
       "inputSha256": "f0e397977ac1a0f4a9efefe99bd28839a0a5341e0a41ba14154d28437d7222fa",
-      "outputSha256": "ced6a59960d4c5c1749b63e70c1e2a06133d57b11303b8626c218e3de885b9a0",
+      "outputSha256": "76249163338bb4849c8b9a7f2fd61d028bc81268a3c212ba6e72f0bb983204e4",
       "edits": [
         {
           "start": 60,
@@ -321349,6 +321393,13 @@
           "symbol": "M:re.b(I)V",
           "original": "b",
           "renamed": "renderAppletFrame"
+        },
+        {
+          "start": 23186,
+          "end": 23187,
+          "symbol": "M:f.a(Ljava/lang/Object;BLuf;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 23302,
@@ -322261,7 +322312,7 @@
       "original": "rh.java",
       "renamed": "ButtonWidget.java",
       "inputSha256": "bd646f68668a5f1e81b073095f35db705186fa780dae14a1c5b3712149f83669",
-      "outputSha256": "09ec2ee3f29c9361a02ad56e8207913d3a1265878373f0f7a21b8fe5de44945e",
+      "outputSha256": "ce33d78803424953fdf2d71c8b98f06493efd59250ce976d88a39e937ee1445b",
       "edits": [
         {
           "start": 65,
@@ -322535,6 +322586,13 @@
           "symbol": "C:rb",
           "original": "rb",
           "renamed": "TextLayout"
+        },
+        {
+          "start": 6013,
+          "end": 6014,
+          "symbol": "M:rb.a(ILjava/lang/String;)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "reverseString"
         },
         {
           "start": 6845,
@@ -345626,7 +345684,7 @@
       "original": "ui.java",
       "renamed": "PasswordValidator.java",
       "inputSha256": "8929dc574eb4ef18a6f7645201883c7337eabc59bae44d88be113a4a0a3eee17",
-      "outputSha256": "52814837b074247cc678ea23e7cef13f6b6d9f0f2dc35fad25616c111fb7e17c",
+      "outputSha256": "099c797de89a30734693295540a86020f3c1f605dde8070d9ee17af9b6651c7a",
       "edits": [
         {
           "start": 50,
@@ -345802,6 +345860,13 @@
           "symbol": "C:rb",
           "original": "rb",
           "renamed": "TextLayout"
+        },
+        {
+          "start": 6465,
+          "end": 6466,
+          "symbol": "M:rb.a(ILjava/lang/String;)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "reverseString"
         },
         {
           "start": 7269,
@@ -354553,10 +354618,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/trackcontroller"
     },
-    "rulesSha256": "7c0cf6afae99cc612828ee327157e7bd2de586addcc9f4e169259ed6cad46889",
+    "rulesSha256": "1c8a29ad9d3f46a73ef0eaa51ba58ff23e3b023231437f9deb316b76bca22a91",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "78a266fb3e910cf36289bf150b4632ec135a3d86382a63cb13b8e75c7d49ce74",
-    "outputTreeSha256": "4b481a2c7bbf7793540721b5f8787c119c6857eac0ff660209dda13c13a4c0b7",
+    "outputTreeSha256": "ae0eeaf1a8e5e8015051a092566c5c16b9fc7cf499b6e3ff5d9fdc643d010a62",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

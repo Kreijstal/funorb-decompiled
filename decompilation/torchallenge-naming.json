@@ -7636,6 +7636,14 @@
       "renamedSymbol": "M:lc.clearDeclaredStaticReferences(B)V"
     },
     {
+      "symbol": "M:lc.b(II)I",
+      "originalName": "b",
+      "to": "lookupFixedPointCosine",
+      "evidence": "Source-purpose review: Masks the angle to a full turn and computes cosine by reflecting indices in the shared quarter-sine lookup table.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:lc.lookupFixedPointCosine(II)I"
+    },
+    {
       "symbol": "M:ld.a(III)V",
       "originalName": "a",
       "to": "setCursorPosition",
@@ -12130,6 +12138,14 @@
       "evidence": "Splices the node out of the secondary links and clears them.",
       "confidence": "reviewed",
       "renamedSymbol": "M:DualLinkNode.unlinkSecondary(I)V"
+    },
+    {
+      "symbol": "M:w.a(ILjava/lang/CharSequence;C)I",
+      "originalName": "a",
+      "to": "countCharacterOccurrences",
+      "evidence": "Source-purpose review: Counts occurrences of the supplied character in the input sequence.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I"
     },
     {
       "symbol": "M:wa.a(ICBLee;)Z",
@@ -201654,7 +201670,7 @@
     },
     {
       "symbol": "L:w.a(ILjava/lang/CharSequence;C)I#0",
-      "renamedSymbol": "L:DualLinkNode.a(ILjava/lang/CharSequence;C)I#0",
+      "renamedSymbol": "L:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#0",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -201665,7 +201681,7 @@
     },
     {
       "symbol": "L:w.a(ILjava/lang/CharSequence;C)I#1",
-      "renamedSymbol": "L:DualLinkNode.a(ILjava/lang/CharSequence;C)I#1",
+      "renamedSymbol": "L:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#1",
       "originalName": "var3_int",
       "renamedName": "var3_int",
       "declaration": {
@@ -201676,7 +201692,7 @@
     },
     {
       "symbol": "L:w.a(ILjava/lang/CharSequence;C)I#10",
-      "renamedSymbol": "L:DualLinkNode.a(ILjava/lang/CharSequence;C)I#10",
+      "renamedSymbol": "L:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#10",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -201687,7 +201703,7 @@
     },
     {
       "symbol": "L:w.a(ILjava/lang/CharSequence;C)I#11",
-      "renamedSymbol": "L:DualLinkNode.a(ILjava/lang/CharSequence;C)I#11",
+      "renamedSymbol": "L:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#11",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -201698,7 +201714,7 @@
     },
     {
       "symbol": "L:w.a(ILjava/lang/CharSequence;C)I#2",
-      "renamedSymbol": "L:DualLinkNode.a(ILjava/lang/CharSequence;C)I#2",
+      "renamedSymbol": "L:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#2",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -201709,7 +201725,7 @@
     },
     {
       "symbol": "L:w.a(ILjava/lang/CharSequence;C)I#3",
-      "renamedSymbol": "L:DualLinkNode.a(ILjava/lang/CharSequence;C)I#3",
+      "renamedSymbol": "L:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#3",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -201720,7 +201736,7 @@
     },
     {
       "symbol": "L:w.a(ILjava/lang/CharSequence;C)I#4",
-      "renamedSymbol": "L:DualLinkNode.a(ILjava/lang/CharSequence;C)I#4",
+      "renamedSymbol": "L:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#4",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -201731,7 +201747,7 @@
     },
     {
       "symbol": "L:w.a(ILjava/lang/CharSequence;C)I#5",
-      "renamedSymbol": "L:DualLinkNode.a(ILjava/lang/CharSequence;C)I#5",
+      "renamedSymbol": "L:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#5",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -201742,7 +201758,7 @@
     },
     {
       "symbol": "L:w.a(ILjava/lang/CharSequence;C)I#6",
-      "renamedSymbol": "L:DualLinkNode.a(ILjava/lang/CharSequence;C)I#6",
+      "renamedSymbol": "L:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#6",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -201753,7 +201769,7 @@
     },
     {
       "symbol": "L:w.a(ILjava/lang/CharSequence;C)I#7",
-      "renamedSymbol": "L:DualLinkNode.a(ILjava/lang/CharSequence;C)I#7",
+      "renamedSymbol": "L:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#7",
       "originalName": "stackIn_11_0",
       "renamedName": "stackIn_11_0",
       "declaration": {
@@ -201764,7 +201780,7 @@
     },
     {
       "symbol": "L:w.a(ILjava/lang/CharSequence;C)I#8",
-      "renamedSymbol": "L:DualLinkNode.a(ILjava/lang/CharSequence;C)I#8",
+      "renamedSymbol": "L:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#8",
       "originalName": "stackIn_11_1",
       "renamedName": "stackIn_11_1",
       "declaration": {
@@ -201775,7 +201791,7 @@
     },
     {
       "symbol": "L:w.a(ILjava/lang/CharSequence;C)I#9",
-      "renamedSymbol": "L:DualLinkNode.a(ILjava/lang/CharSequence;C)I#9",
+      "renamedSymbol": "L:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#9",
       "originalName": "stackIn_12_2",
       "renamedName": "stackIn_12_2",
       "declaration": {
@@ -220684,9 +220700,9 @@
     },
     {
       "symbol": "M:lc.b(II)I",
-      "renamedSymbol": "M:lc.b(II)I",
+      "renamedSymbol": "M:lc.lookupFixedPointCosine(II)I",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "lookupFixedPointCosine",
       "declaration": {
         "file": "lc.java",
         "start": 335,
@@ -233818,9 +233834,9 @@
     },
     {
       "symbol": "M:w.a(ILjava/lang/CharSequence;C)I",
-      "renamedSymbol": "M:DualLinkNode.a(ILjava/lang/CharSequence;C)I",
+      "renamedSymbol": "M:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "countCharacterOccurrences",
       "declaration": {
         "file": "w.java",
         "start": 235,
@@ -268226,7 +268242,7 @@
     },
     {
       "symbol": "P:lc.b(II)I#0",
-      "renamedSymbol": "P:lc.b(II)I#0",
+      "renamedSymbol": "P:lc.lookupFixedPointCosine(II)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -268237,7 +268253,7 @@
     },
     {
       "symbol": "P:lc.b(II)I#1",
-      "renamedSymbol": "P:lc.b(II)I#1",
+      "renamedSymbol": "P:lc.lookupFixedPointCosine(II)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -300599,7 +300615,7 @@
     },
     {
       "symbol": "P:w.a(ILjava/lang/CharSequence;C)I#0",
-      "renamedSymbol": "P:DualLinkNode.a(ILjava/lang/CharSequence;C)I#0",
+      "renamedSymbol": "P:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -300610,7 +300626,7 @@
     },
     {
       "symbol": "P:w.a(ILjava/lang/CharSequence;C)I#1",
-      "renamedSymbol": "P:DualLinkNode.a(ILjava/lang/CharSequence;C)I#1",
+      "renamedSymbol": "P:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -300621,7 +300637,7 @@
     },
     {
       "symbol": "P:w.a(ILjava/lang/CharSequence;C)I#2",
-      "renamedSymbol": "P:DualLinkNode.a(ILjava/lang/CharSequence;C)I#2",
+      "renamedSymbol": "P:DualLinkNode.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -336583,7 +336599,7 @@
       "original": "dl.java",
       "renamed": "MusicPatchNode.java",
       "inputSha256": "6f309729560a866cbe916f21290e0246f19894d1a6f12750a03e756c94e3a007",
-      "outputSha256": "34e8485ed808c8299b626a1d1ae5e2281e0de6ab02f3e92623e6846389e0295b",
+      "outputSha256": "1a1a237061a880e2aea8092f088155d160af06ed7f50d0254b1fea83e6f4a575",
       "edits": [
         {
           "start": 50,
@@ -336745,6 +336761,13 @@
           "symbol": "C:w",
           "original": "w",
           "renamed": "DualLinkNode"
+        },
+        {
+          "start": 17183,
+          "end": 17184,
+          "symbol": "M:w.a(ILjava/lang/CharSequence;C)I",
+          "original": "a",
+          "renamed": "countCharacterOccurrences"
         },
         {
           "start": 18134,
@@ -339439,7 +339462,7 @@
       "original": "ef.java",
       "renamed": "AccountServiceResult.java",
       "inputSha256": "59681c14c2b896ccff88c27d403a350f3db10997ecade2c47d02995f7fd09ea4",
-      "outputSha256": "62c0a0ef689386bed9550440d6b6b27c4474d3dba23c8165f1b043b9c20966a6",
+      "outputSha256": "f84897a65912938ee69aebc1e2a786a81cc510712bb06bda5bd16cc635c8a135",
       "edits": [
         {
           "start": 50,
@@ -339699,6 +339722,13 @@
           "symbol": "M:ai.a(ZI)I",
           "original": "a",
           "renamed": "sampleFixedPointSine"
+        },
+        {
+          "start": 8167,
+          "end": 8168,
+          "symbol": "M:lc.b(II)I",
+          "original": "b",
+          "renamed": "lookupFixedPointCosine"
         },
         {
           "start": 8224,
@@ -357042,7 +357072,7 @@
       "original": "hh.java",
       "renamed": "hh.java",
       "inputSha256": "f8634c51d759cf534df2dfd91d7941e8540ff82596dcb30761767b886d827a64",
-      "outputSha256": "2f3e395bbbaf215ce2ada1771c2ce9215476e87a4ac502de227f29a47bc55ed2",
+      "outputSha256": "b87c6b2e3877fa97964c926bef534d610d711356c04af1a12bbe20c1219158b6",
       "edits": [
         {
           "start": 100,
@@ -357059,11 +357089,25 @@
           "renamed": "sampleFixedPointSine"
         },
         {
+          "start": 339,
+          "end": 340,
+          "symbol": "M:lc.b(II)I",
+          "original": "b",
+          "renamed": "lookupFixedPointCosine"
+        },
+        {
           "start": 377,
           "end": 378,
           "symbol": "M:ai.a(ZI)I",
           "original": "a",
           "renamed": "sampleFixedPointSine"
+        },
+        {
+          "start": 416,
+          "end": 417,
+          "symbol": "M:lc.b(II)I",
+          "original": "b",
+          "renamed": "lookupFixedPointCosine"
         },
         {
           "start": 861,
@@ -383885,7 +383929,7 @@
       "original": "lc.java",
       "renamed": "lc.java",
       "inputSha256": "5bbf4e2876fd5a7165fff3e5b01dbdbc37c6ff39b68823a6de5dfbcf5f053ded",
-      "outputSha256": "7facc567c1ceb69be612c499c231602dc9bc72db0da29b388e485bf6d1cfd283",
+      "outputSha256": "5cc4e7f825be01dbdf2ea95ced2c55ba5ae8372f20fb02d5989a9406dc136f3e",
       "edits": [
         {
           "start": 61,
@@ -383900,6 +383944,13 @@
           "symbol": "C:ge",
           "original": "ge",
           "renamed": "IndexedSprite"
+        },
+        {
+          "start": 335,
+          "end": 336,
+          "symbol": "M:lc.b(II)I",
+          "original": "b",
+          "renamed": "lookupFixedPointCosine"
         },
         {
           "start": 725,
@@ -472932,7 +472983,7 @@
       "original": "w.java",
       "renamed": "DualLinkNode.java",
       "inputSha256": "3617ec560752813bae5af37d0f90fa8703cfa22b73bcdde454436b33e48a8584",
-      "outputSha256": "434d79750b36d2ca3e3248069f9026a3790dd9566d3486b8e7f455ebcc5e1efc",
+      "outputSha256": "c1cd16ad25c64679b58517bf1752841ab33e3023256f8f36203ad1fd81c90bb5",
       "edits": [
         {
           "start": 44,
@@ -472975,6 +473026,13 @@
           "symbol": "F:w.field_k:Lw;",
           "original": "field_k",
           "renamed": "secondaryNext"
+        },
+        {
+          "start": 235,
+          "end": 236,
+          "symbol": "M:w.a(ILjava/lang/CharSequence;C)I",
+          "original": "a",
+          "renamed": "countCharacterOccurrences"
         },
         {
           "start": 1481,
@@ -478466,10 +478524,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/torchallenge"
     },
-    "rulesSha256": "5dcc0ed16d7c4454a2d8a69a19d50dba3ef4fa0709aaf0bac335a63ff39c1c7b",
+    "rulesSha256": "953c095d8504b5788d36f15391b5959c427f50c23569c5f57e222cb09c62c9df",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "14fdf7de6f9637c72d4ea046e941bc190e6b0245efbdc109791500ac47474a65",
-    "outputTreeSha256": "601d62464a0c53b5c9bb490431998070e4e5ecec0d76ac01cb3e8279bc55d592",
+    "outputTreeSha256": "98c6d81f36fdee8069adc2e10d6924b9927f2a4af2114fc6934bc7380623e1fa",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

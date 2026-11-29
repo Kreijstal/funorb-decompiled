@@ -93,7 +93,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static String a(char param0, int param1, int param2) {
+    final static String buildCharacterFilledString(char param0, int param1, int param2) {
         int var4 = 0;
         int var5 = DungeonAssault.field_K;
         char[] var6 = new char[param1];

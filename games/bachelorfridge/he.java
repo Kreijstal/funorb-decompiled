@@ -16,7 +16,7 @@ final class he extends pu {
         field_o = null;
     }
 
-    final static void a(PlatformTaskDispatcher param0, boolean param1, Object param2) {
+    final static void postAwtWakeupEvent(PlatformTaskDispatcher param0, boolean param1, Object param2) {
         int var3_int = 0;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;

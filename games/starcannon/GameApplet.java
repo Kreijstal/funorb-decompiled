@@ -345,7 +345,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   do {
                     if (!(sg.field_k > var3)) {
                       this.renderAppletFrame((byte) -99);
-                      ea.a(DialogMessagePane.field_E, -90, nb.field_e);
+                      ea.postAwtWakeupEvent(DialogMessagePane.field_E, -90, nb.field_e);
                       break;
                     }
                     this.processClientTick((byte) 85);

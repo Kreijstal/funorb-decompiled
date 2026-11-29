@@ -541,7 +541,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(Confined.field_D > var3)) {
                       this.renderAppletFrame((byte) 11);
-                      ShockwaveBlast.a(fb.field_b, 1001, ki.field_d);
+                      ShockwaveBlast.postAwtWakeupEvent(fb.field_b, 1001, ki.field_d);
                       break;
                     }
                     this.processClientTick(31);

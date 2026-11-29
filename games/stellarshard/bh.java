@@ -6,10 +6,10 @@ final class bh {
     private String field_b;
     static ResourceArchive field_a;
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiDigit(int param0, char param1) {
         boolean stackIn_6_0 = false;
         if (param0 != -1) {
-          bh.a(98, '<');
+          bh.isAsciiDigit(98, '<');
         }
         stackIn_6_0 = (param1 >= 48) && (param1 <= 57);
         return stackIn_6_0;
@@ -28,7 +28,7 @@ final class bh {
         var6 = "(" + ld.field_E + " " + t.field_e + " " + InteractiveWidget.field_y + ") " + TextHotspotBounds.field_t;
         var1 = var6;
         if (param0 >= -94) {
-          bh.a(68, '￑');
+          bh.isAsciiDigit(68, '￑');
         }
         if (ue.field_b > 0) {
           var1 = var6 + ":";

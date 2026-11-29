@@ -30,11 +30,11 @@ final class di extends ci {
           this.field_Nb[var5].field_V = ((-var4 + 144) * var3 + var4 * (this.field_Fb - this.field_wb)) / 144;
         }
         if (param1 > -54) {
-          di.a(58, '/');
+          di.isAsciiDigit(58, '/');
         }
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiDigit(int param0, char param1) {
         boolean stackIn_6_0 = false;
         if (param0 != -49) {
           return true;
@@ -240,7 +240,7 @@ final class di extends ci {
           }
         }
         if (param0 != 24) {
-          di.a(19, '6');
+          di.isAsciiDigit(19, '6');
         }
     }
 
@@ -488,7 +488,7 @@ final class di extends ci {
 
     final static void a(int param0, boolean param1) {
         if (param0 > -18) {
-          di.a(42, 'ￖ');
+          di.isAsciiDigit(42, 'ￖ');
         }
         if (lk.a((byte) 81)) {
           param1 = false;

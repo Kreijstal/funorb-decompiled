@@ -298,7 +298,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           var9 = (CharSequence) ((Object) param2);
-          var3_int = lh.a(-15790, var9, param1);
+          var3_int = lh.countCharacterOccurrences(-15790, var9, param1);
           var4 = new String[var3_int + 1];
           var5 = 0;
           var6 = 0;

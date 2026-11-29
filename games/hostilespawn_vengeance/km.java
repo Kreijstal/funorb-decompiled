@@ -134,7 +134,7 @@ final class km extends sd {
             var4 = (RgbSprite[]) null;
             km.a(-66, -3, -19, (RgbSprite[]) null, -48, -1);
           }
-          stackIn_3_0 = ValidationStatusIcon.a(param0.field_n.length(), 512, '*');
+          stackIn_3_0 = ValidationStatusIcon.buildCharacterFilledString(param0.field_n.length(), 512, '*');
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

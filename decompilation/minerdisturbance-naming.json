@@ -5372,6 +5372,14 @@
       "renamedSymbol": "M:fn.clearStaticReferences(B)V"
     },
     {
+      "symbol": "M:g.a(CB)Z",
+      "originalName": "a",
+      "to": "isAsciiDigit",
+      "evidence": "Source-purpose review: Tests the character against the inclusive ASCII decimal digit range, 48 through 57.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ArchiveIndex.isAsciiDigit(CB)Z"
+    },
+    {
       "symbol": "M:g.a(I[B)V",
       "originalName": "a",
       "to": "decode",
@@ -6626,6 +6634,14 @@
       "evidence": "Source-purpose review: Handles a key code or typed character in the receiving widget using the caller’s root widget for focus handling.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ContentTransitionDialog.handleKey(CLUiWidget;BI)Z"
+    },
+    {
+      "symbol": "M:jk.a(ILvf;Ljava/lang/Object;)V",
+      "originalName": "a",
+      "to": "postAwtWakeupEvent",
+      "evidence": "Source-purpose review: Polls the AWT queue briefly, then posts a dummy action event to the same queue when an event source is available.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V"
     },
     {
       "symbol": "M:jk.a(Z)Z",
@@ -85695,7 +85711,7 @@
     },
     {
       "symbol": "L:g.a(CB)Z#0",
-      "renamedSymbol": "L:ArchiveIndex.a(CB)Z#0",
+      "renamedSymbol": "L:ArchiveIndex.isAsciiDigit(CB)Z#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -85706,7 +85722,7 @@
     },
     {
       "symbol": "L:g.a(CB)Z#1",
-      "renamedSymbol": "L:ArchiveIndex.a(CB)Z#1",
+      "renamedSymbol": "L:ArchiveIndex.isAsciiDigit(CB)Z#1",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -108080,7 +108096,7 @@
     },
     {
       "symbol": "L:jk.a(ILvf;Ljava/lang/Object;)V#0",
-      "renamedSymbol": "L:ContentTransitionDialog.a(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#0",
+      "renamedSymbol": "L:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#0",
       "originalName": "var3_int",
       "renamedName": "var3_int",
       "declaration": {
@@ -108091,7 +108107,7 @@
     },
     {
       "symbol": "L:jk.a(ILvf;Ljava/lang/Object;)V#1",
-      "renamedSymbol": "L:ContentTransitionDialog.a(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#1",
+      "renamedSymbol": "L:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#1",
       "originalName": "stackIn_18_0",
       "renamedName": "stackIn_18_0",
       "declaration": {
@@ -108102,7 +108118,7 @@
     },
     {
       "symbol": "L:jk.a(ILvf;Ljava/lang/Object;)V#10",
-      "renamedSymbol": "L:ContentTransitionDialog.a(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#10",
+      "renamedSymbol": "L:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -108113,7 +108129,7 @@
     },
     {
       "symbol": "L:jk.a(ILvf;Ljava/lang/Object;)V#11",
-      "renamedSymbol": "L:ContentTransitionDialog.a(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#11",
+      "renamedSymbol": "L:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#11",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -108124,7 +108140,7 @@
     },
     {
       "symbol": "L:jk.a(ILvf;Ljava/lang/Object;)V#2",
-      "renamedSymbol": "L:ContentTransitionDialog.a(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#2",
+      "renamedSymbol": "L:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#2",
       "originalName": "stackIn_18_1",
       "renamedName": "stackIn_18_1",
       "declaration": {
@@ -108135,7 +108151,7 @@
     },
     {
       "symbol": "L:jk.a(ILvf;Ljava/lang/Object;)V#3",
-      "renamedSymbol": "L:ContentTransitionDialog.a(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#3",
+      "renamedSymbol": "L:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#3",
       "originalName": "stackIn_19_2",
       "renamedName": "stackIn_19_2",
       "declaration": {
@@ -108146,7 +108162,7 @@
     },
     {
       "symbol": "L:jk.a(ILvf;Ljava/lang/Object;)V#4",
-      "renamedSymbol": "L:ContentTransitionDialog.a(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#4",
+      "renamedSymbol": "L:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#4",
       "originalName": "stackIn_21_1",
       "renamedName": "stackIn_21_1",
       "declaration": {
@@ -108157,7 +108173,7 @@
     },
     {
       "symbol": "L:jk.a(ILvf;Ljava/lang/Object;)V#5",
-      "renamedSymbol": "L:ContentTransitionDialog.a(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#5",
+      "renamedSymbol": "L:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#5",
       "originalName": "stackIn_22_2",
       "renamedName": "stackIn_22_2",
       "declaration": {
@@ -108168,7 +108184,7 @@
     },
     {
       "symbol": "L:jk.a(ILvf;Ljava/lang/Object;)V#6",
-      "renamedSymbol": "L:ContentTransitionDialog.a(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#6",
+      "renamedSymbol": "L:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -108179,7 +108195,7 @@
     },
     {
       "symbol": "L:jk.a(ILvf;Ljava/lang/Object;)V#7",
-      "renamedSymbol": "L:ContentTransitionDialog.a(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#7",
+      "renamedSymbol": "L:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#7",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -108190,7 +108206,7 @@
     },
     {
       "symbol": "L:jk.a(ILvf;Ljava/lang/Object;)V#8",
-      "renamedSymbol": "L:ContentTransitionDialog.a(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#8",
+      "renamedSymbol": "L:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#8",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -108201,7 +108217,7 @@
     },
     {
       "symbol": "L:jk.a(ILvf;Ljava/lang/Object;)V#9",
-      "renamedSymbol": "L:ContentTransitionDialog.a(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#9",
+      "renamedSymbol": "L:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#9",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -191196,9 +191212,9 @@
     },
     {
       "symbol": "M:g.a(CB)Z",
-      "renamedSymbol": "M:ArchiveIndex.a(CB)Z",
+      "renamedSymbol": "M:ArchiveIndex.isAsciiDigit(CB)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "isAsciiDigit",
       "declaration": {
         "file": "g.java",
         "start": 19971,
@@ -195288,9 +195304,9 @@
     },
     {
       "symbol": "M:jk.a(ILvf;Ljava/lang/Object;)V",
-      "renamedSymbol": "M:ContentTransitionDialog.a(ILPlatformTaskDispatcher;Ljava/lang/Object;)V",
+      "renamedSymbol": "M:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "postAwtWakeupEvent",
       "declaration": {
         "file": "jk.java",
         "start": 5529,
@@ -228970,7 +228986,7 @@
     },
     {
       "symbol": "P:g.a(CB)Z#0",
-      "renamedSymbol": "P:ArchiveIndex.a(CB)Z#0",
+      "renamedSymbol": "P:ArchiveIndex.isAsciiDigit(CB)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -228981,7 +228997,7 @@
     },
     {
       "symbol": "P:g.a(CB)Z#1",
-      "renamedSymbol": "P:ArchiveIndex.a(CB)Z#1",
+      "renamedSymbol": "P:ArchiveIndex.isAsciiDigit(CB)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -237374,7 +237390,7 @@
     },
     {
       "symbol": "P:jk.a(ILvf;Ljava/lang/Object;)V#0",
-      "renamedSymbol": "P:ContentTransitionDialog.a(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#0",
+      "renamedSymbol": "P:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -237385,7 +237401,7 @@
     },
     {
       "symbol": "P:jk.a(ILvf;Ljava/lang/Object;)V#1",
-      "renamedSymbol": "P:ContentTransitionDialog.a(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#1",
+      "renamedSymbol": "P:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -237396,7 +237412,7 @@
     },
     {
       "symbol": "P:jk.a(ILvf;Ljava/lang/Object;)V#2",
-      "renamedSymbol": "P:ContentTransitionDialog.a(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#2",
+      "renamedSymbol": "P:ContentTransitionDialog.postAwtWakeupEvent(ILPlatformTaskDispatcher;Ljava/lang/Object;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -297693,7 +297709,7 @@
       "original": "bi.java",
       "renamed": "bi.java",
       "inputSha256": "baac91339d083b2c448e7208b43900e5f4a5dccadeb1dfbe72fe8f1214cdfb08",
-      "outputSha256": "0c02c1cbbf42d649bbfb68464ac412c2aae538f40afbc3b586223c7f3c7b6967",
+      "outputSha256": "934ddc97d7555618460cba08679b013beac600fcd15193b80c4d1c319aba81f6",
       "edits": [
         {
           "start": 61,
@@ -297722,6 +297738,13 @@
           "symbol": "C:g",
           "original": "g",
           "renamed": "ArchiveIndex"
+        },
+        {
+          "start": 2129,
+          "end": 2130,
+          "symbol": "M:g.a(CB)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 2693,
@@ -319747,7 +319770,7 @@
       "original": "g.java",
       "renamed": "ArchiveIndex.java",
       "inputSha256": "e6db1ca78d87be66e0452e2b4cbe0985ee9be41c1de87905c89774045ac7d035",
-      "outputSha256": "eec0597547c8931e5ea70b447290fe3d756726ba4034f84a3cc14a6043f7cdfc",
+      "outputSha256": "9db830f0ffed86c3c4a436cd9d65c0b9e78bc90f5e657ceea3313576500b7f14",
       "edits": [
         {
           "start": 50,
@@ -320532,6 +320555,13 @@
           "symbol": "M:lj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldb;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 19971,
+          "end": 19972,
+          "symbol": "M:g.a(CB)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 20154,
@@ -333024,7 +333054,7 @@
       "original": "j.java",
       "renamed": "PcmOutputWorker.java",
       "inputSha256": "7ba5e909591a049d2382375aed5bbd2d187764932ad33c1954e2a99f919fea30",
-      "outputSha256": "6d8dc3d62fb47d51c283003e3fde83adb933aef9ad4fc47d506da93eb2cd10ff",
+      "outputSha256": "2363f6f521e658c069eefd9e9bacef3f73784854d3bf28720baee9e11407bd5c",
       "edits": [
         {
           "start": 50,
@@ -333732,6 +333762,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ContentTransitionDialog"
+        },
+        {
+          "start": 8799,
+          "end": 8800,
+          "symbol": "M:jk.a(ILvf;Ljava/lang/Object;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 8940,
@@ -339846,7 +339883,7 @@
       "original": "jk.java",
       "renamed": "ContentTransitionDialog.java",
       "inputSha256": "03dfb35e20330b559a1970a6286fa4c8a4b9406e850d5887216957a512745b75",
-      "outputSha256": "46b346dffc0b949ba6b1e561a9e723b71d1eb70bdf87391cb94e72178652dac4",
+      "outputSha256": "7a767807102369f477339741b880a4ce3c64718d4022aff5f92ec358ea6caab2",
       "edits": [
         {
           "start": 53,
@@ -340043,6 +340080,13 @@
           "symbol": "M:jk.h(B)V",
           "original": "h",
           "renamed": "releaseDeclaredStaticReferences"
+        },
+        {
+          "start": 5529,
+          "end": 5530,
+          "symbol": "M:jk.a(ILvf;Ljava/lang/Object;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 5543,
@@ -368202,7 +368246,7 @@
       "original": "m.java",
       "renamed": "GameAppletShell.java",
       "inputSha256": "7f185ae59da80ce194601c58e2b3f895d8bf1bdb84133eddcec39a68daa19a26",
-      "outputSha256": "19b01f8a15f408e2fceb4d47fee235214d32c5ef20df25ee21852642c042f960",
+      "outputSha256": "ae602e2e5f1de92dbf9db712a99120c6ceeb80f94c018755775a114723694c8f",
       "edits": [
         {
           "start": 60,
@@ -368513,6 +368557,13 @@
           "renamed": "ArchiveIndex"
         },
         {
+          "start": 10535,
+          "end": 10536,
+          "symbol": "M:g.a(CB)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
+        },
+        {
           "start": 11038,
           "end": 11040,
           "symbol": "C:oi",
@@ -368644,6 +368695,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ContentTransitionDialog"
+        },
+        {
+          "start": 14460,
+          "end": 14461,
+          "symbol": "M:jk.a(ILvf;Ljava/lang/Object;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 14571,
@@ -377878,7 +377936,7 @@
       "original": "oa.java",
       "renamed": "oa.java",
       "inputSha256": "b6ba733880c6d73e71df293553f19d189919571be6a86b1bef3a6c44eea59dd6",
-      "outputSha256": "499755be717134ea10fe7eb93da4e32b633d2faec37dc54b02f8112b927fbf3d",
+      "outputSha256": "aa8acd0a871d310f996e9faa7eb295f374353ca8aeb754457c9c1ebeaf031e9a",
       "edits": [
         {
           "start": 72,
@@ -377916,6 +377974,13 @@
           "renamed": "ArchiveIndex"
         },
         {
+          "start": 1606,
+          "end": 1607,
+          "symbol": "M:g.a(CB)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
+        },
+        {
           "start": 1818,
           "end": 1820,
           "symbol": "C:oi",
@@ -377928,6 +377993,13 @@
           "symbol": "C:g",
           "original": "g",
           "renamed": "ArchiveIndex"
+        },
+        {
+          "start": 2939,
+          "end": 2940,
+          "symbol": "M:g.a(CB)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 3151,
@@ -421020,10 +421092,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/minerdisturbance"
     },
-    "rulesSha256": "8caa8768dc455da63ebc5dbdda44a2742b3a6004b3266085b764830a481f8145",
+    "rulesSha256": "483991dc3ddac29060f4d659e9da2df2d0d63461152e548c1fad2f7bba7c9a49",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "ff6d9362791f2ad19a9e37d017e10388ebbd0b667d416d672c04c59a0a462cbf",
-    "outputTreeSha256": "952c41f5f1ef24473aae197334405258a5a1dcb2028234c949279343399a3897",
+    "outputTreeSha256": "02a788a37e91520085d8a4e52c4ca07da83aa985d80b0b2c7bb036773194f786",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

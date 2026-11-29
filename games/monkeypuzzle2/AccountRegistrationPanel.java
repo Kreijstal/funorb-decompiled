@@ -429,7 +429,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           for (var2_int = 0; param1.length() > var2_int; var2_int++) {
             var3 = param1.charAt(var2_int);
             if (!uc.a((char) var3, false) &&
-              !re.a(param0 ^ -4843, (char) var3)) {
+              !re.isAsciiDigit(param0 ^ -4843, (char) var3)) {
               return true;
             }
           }

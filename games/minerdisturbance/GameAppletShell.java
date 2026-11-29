@@ -287,7 +287,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var2.length() > var3) {
-                      stackIn_68_0 = ArchiveIndex.a(var2.charAt(var3), (byte) -68);
+                      stackIn_68_0 = ArchiveIndex.isAsciiDigit(var2.charAt(var3), (byte) -68);
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -380,7 +380,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(ig.field_b > var3)) {
                       this.renderAppletFrame(-23036);
-                      ContentTransitionDialog.a(-23765, qa.field_a, ef.field_c);
+                      ContentTransitionDialog.postAwtWakeupEvent(-23765, qa.field_a, ef.field_c);
                       break;
                     }
                     this.processClientTick(0);

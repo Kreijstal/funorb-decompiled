@@ -97,7 +97,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         super(stringArgument1);
     }
 
-    final static void performAction0331(int integerArgument1, Object objectArgument2, PlatformService platformServiceArgument3) {
+    final static void postAwtWakeupEvent(int integerArgument1, Object objectArgument2, PlatformService platformServiceArgument3) {
         int integerLocal1 = 0;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;

@@ -374,7 +374,7 @@ final class GrowableIntArray {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          var3 = i.a(param2, param0);
+          var3 = i.reverseString(param2, param0);
           if (param1.indexOf(param0) != -1) {
             return true;
           }

@@ -32,7 +32,7 @@ final class PcmOutputWorker implements Runnable {
               }
               ModalDialogHost.sleepMillis((byte) 18, 10L);
               var5 = (Object) null;
-              pb.a(this.field_b, (Object) null, (byte) 106);
+              pb.postAwtWakeupEvent(this.field_b, (Object) null, (byte) 106);
             }
             decompiledRegionSelector0 = 0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {

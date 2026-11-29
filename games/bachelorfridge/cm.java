@@ -25,7 +25,7 @@ final class cm extends oka {
           if (param1 != 1) {
             cm.releaseStatics(35);
           }
-          stackIn_3_0 = uu.a(param0.text.length(), param1 + 82, '*');
+          stackIn_3_0 = uu.buildCharacterFilledString(param0.text.length(), param1 + 82, '*');
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

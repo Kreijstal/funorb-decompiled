@@ -46,7 +46,7 @@ final class ia {
         MidiPcmStream.field_r = 0;
     }
 
-    final static String a(String param0, int param1) {
+    final static String reverseString(String param0, int param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -247,7 +247,7 @@ final class ia {
         this.field_g = -1;
         if (param0 != 0) {
           String var3 = (String) null;
-          ia.a((String) null, 69);
+          ia.reverseString((String) null, 69);
         }
     }
 

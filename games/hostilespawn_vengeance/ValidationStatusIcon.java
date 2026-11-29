@@ -118,7 +118,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static String a(int param0, int param1, char param2) {
+    final static String buildCharacterFilledString(int param0, int param1, char param2) {
         int var4 = 0;
         int var5 = HostileSpawn.field_I ? 1 : 0;
         char[] var6 = new char[param0];

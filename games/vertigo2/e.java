@@ -319,11 +319,11 @@ final class e {
         gk.field_c.b(param0, 0);
         if (param1 > -124) {
           Object var3 = (Object) null;
-          e.a((PlatformTaskDispatcher) null, (Object) null, -43);
+          e.postAwtWakeupEvent((PlatformTaskDispatcher) null, (Object) null, -43);
         }
     }
 
-    final static void a(PlatformTaskDispatcher param0, Object param1, int param2) {
+    final static void postAwtWakeupEvent(PlatformTaskDispatcher param0, Object param1, int param2) {
         int var3_int = 0;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;

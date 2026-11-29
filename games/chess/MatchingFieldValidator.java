@@ -58,7 +58,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             var6_int = param0.indexOf("<%", var5);
             if (0 <= var6_int) {
               for (var5 = var6_int + 2; var3_int > var5; var5++) {
-                if (di.a(-49, param0.charAt(var5))) {
+                if (di.isAsciiDigit(-49, param0.charAt(var5))) {
                   continue;
                 }
                 break;
@@ -94,7 +94,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
               return stackIn_27_0;
             }
             for (var5Lifetime1 = 2 + var8Lifetime1; var3_int > var5Lifetime1; var5Lifetime1++) {
-              if (di.a(-49, param0.charAt(var5Lifetime1))) {
+              if (di.isAsciiDigit(-49, param0.charAt(var5Lifetime1))) {
                 continue;
               }
               break;
@@ -197,7 +197,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             var4 = (String[]) null;
             MatchingFieldValidator.substituteIndexedPlaceholders((String) null, (String[]) null, (byte) -72);
           }
-          var3 = i.a(0, param2);
+          var3 = i.reverseString(0, param2);
           stackIn_7_0 = (param0.indexOf(param2) != -1) || (param0.indexOf(var3) != -1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

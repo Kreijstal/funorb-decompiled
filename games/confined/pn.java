@@ -77,7 +77,7 @@ final class pn {
         field_b = null;
     }
 
-    final static String a(int param0, String param1) {
+    final static String reverseString(int param0, String param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -93,7 +93,7 @@ final class pn {
         try {
           if (param0 != -1) {
             var6 = (String) null;
-            pn.a(31, (String) null);
+            pn.reverseString(31, (String) null);
           }
           var2_int = param1.length();
           var3 = new char[var2_int];

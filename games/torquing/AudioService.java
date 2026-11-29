@@ -34,7 +34,7 @@ final class AudioService implements Runnable {
               }
               ValidationStatusIcon.sleepMillis(1976, 10L);
               var5 = (Object) null;
-              oe.a(this.field_b, 0, (Object) null);
+              oe.postAwtWakeupEvent(this.field_b, 0, (Object) null);
             }
             decompiledRegionSelector0 = 0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {

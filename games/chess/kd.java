@@ -148,7 +148,7 @@ final class kd extends ci {
             }
             return true;
           }
-          if (!di.a(param0 ^ 48, (char) var2)) {
+          if (!di.isAsciiDigit(param0 ^ 48, (char) var2)) {
             if (84 == vg.field_a) {
               if (0 >= this.field_Jb.length()) {
                 this.field_Gb = 1;
@@ -220,7 +220,7 @@ final class kd extends ci {
             this.field_Gb = 1;
             return true;
           }
-          if (!di.a(param0 ^ 48, (char) var2Lifetime1)) {
+          if (!di.isAsciiDigit(param0 ^ 48, (char) var2Lifetime1)) {
             if (84 == vg.field_a) {
               if (0 >= this.field_Jb.length()) {
                 this.field_Gb = 1;
@@ -267,7 +267,7 @@ final class kd extends ci {
           this.field_Gb = 1;
           return true;
         }
-        if (!di.a(param0 ^ 48, (char) var2Lifetime1)) {
+        if (!di.isAsciiDigit(param0 ^ 48, (char) var2Lifetime1)) {
           if (84 == vg.field_a) {
             if (0 >= this.field_Jb.length()) {
               this.field_Gb = 1;

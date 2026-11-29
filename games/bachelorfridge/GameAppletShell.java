@@ -214,7 +214,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(DiskCacheWorker.field_f > var3)) {
                       this.renderFrame(-2100834399);
-                      he.a(DiveBomberEvent.field_r, false, TBomberAnimation.field_y);
+                      he.postAwtWakeupEvent(DiveBomberEvent.field_r, false, TBomberAnimation.field_y);
                       break;
                     }
                     this.tickOnce(-84);

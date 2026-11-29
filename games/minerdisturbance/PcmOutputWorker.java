@@ -245,7 +245,7 @@ final class PcmOutputWorker implements Runnable {
             }
             gf.sleepMillis(10L, -10309);
             Object var5 = (Object) null;
-            ContentTransitionDialog.a(-23765, this.field_c, (Object) null);
+            ContentTransitionDialog.postAwtWakeupEvent(-23765, this.field_c, (Object) null);
           }
         } catch (Exception exception) {
           String var6 = (String) null;

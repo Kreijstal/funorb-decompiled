@@ -3116,6 +3116,14 @@
       "renamedSymbol": "M:DiskCacheWorker.requestRead(BLSectorCacheStore;I)LDiskArchiveRequest;"
     },
     {
+      "symbol": "M:cc.a(CII)Ljava/lang/String;",
+      "originalName": "a",
+      "to": "buildCharacterFilledString",
+      "evidence": "Source-purpose review: Allocates a character array of the requested length and fills it with the supplied character.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DiskCacheWorker.buildCharacterFilledString(CII)Ljava/lang/String;"
+    },
+    {
       "symbol": "M:cc.a(I)V",
       "originalName": "a",
       "to": "shutdown",
@@ -6826,6 +6834,14 @@
       "evidence": "Complete cleanup statement proof reviewed: 5 null writes to 5 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish every target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 d91fca6b24dfcc1eba8d372965a7f96098be155cbb5538b9c3da8f17df55a5ab.",
       "confidence": "reviewed",
       "renamedSymbol": "M:NodeHashTableIterator.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:ho.a(Lqg;Ljava/lang/Object;B)V",
+      "originalName": "a",
+      "to": "postAwtWakeupEvent",
+      "evidence": "Source-purpose review: Polls the AWT queue briefly, then posts a dummy action event to the same queue when an event source is available.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V"
     },
     {
       "symbol": "M:hp.a(I)V",
@@ -70344,7 +70360,7 @@
     },
     {
       "symbol": "L:cc.a(CII)Ljava/lang/String;#0",
-      "renamedSymbol": "L:DiskCacheWorker.a(CII)Ljava/lang/String;#0",
+      "renamedSymbol": "L:DiskCacheWorker.buildCharacterFilledString(CII)Ljava/lang/String;#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -70355,7 +70371,7 @@
     },
     {
       "symbol": "L:cc.a(CII)Ljava/lang/String;#1",
-      "renamedSymbol": "L:DiskCacheWorker.a(CII)Ljava/lang/String;#1",
+      "renamedSymbol": "L:DiskCacheWorker.buildCharacterFilledString(CII)Ljava/lang/String;#1",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -70366,7 +70382,7 @@
     },
     {
       "symbol": "L:cc.a(CII)Ljava/lang/String;#2",
-      "renamedSymbol": "L:DiskCacheWorker.a(CII)Ljava/lang/String;#2",
+      "renamedSymbol": "L:DiskCacheWorker.buildCharacterFilledString(CII)Ljava/lang/String;#2",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -70377,7 +70393,7 @@
     },
     {
       "symbol": "L:cc.a(CII)Ljava/lang/String;#3",
-      "renamedSymbol": "L:DiskCacheWorker.a(CII)Ljava/lang/String;#3",
+      "renamedSymbol": "L:DiskCacheWorker.buildCharacterFilledString(CII)Ljava/lang/String;#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -129645,7 +129661,7 @@
     },
     {
       "symbol": "L:ho.a(Lqg;Ljava/lang/Object;B)V#0",
-      "renamedSymbol": "L:NodeHashTableIterator.a(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#0",
+      "renamedSymbol": "L:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#0",
       "originalName": "var3_int",
       "renamedName": "var3_int",
       "declaration": {
@@ -129656,7 +129672,7 @@
     },
     {
       "symbol": "L:ho.a(Lqg;Ljava/lang/Object;B)V#1",
-      "renamedSymbol": "L:NodeHashTableIterator.a(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#1",
+      "renamedSymbol": "L:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#1",
       "originalName": "stackIn_19_0",
       "renamedName": "stackIn_19_0",
       "declaration": {
@@ -129667,7 +129683,7 @@
     },
     {
       "symbol": "L:ho.a(Lqg;Ljava/lang/Object;B)V#10",
-      "renamedSymbol": "L:NodeHashTableIterator.a(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#10",
+      "renamedSymbol": "L:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -129678,7 +129694,7 @@
     },
     {
       "symbol": "L:ho.a(Lqg;Ljava/lang/Object;B)V#11",
-      "renamedSymbol": "L:NodeHashTableIterator.a(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#11",
+      "renamedSymbol": "L:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#11",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -129689,7 +129705,7 @@
     },
     {
       "symbol": "L:ho.a(Lqg;Ljava/lang/Object;B)V#2",
-      "renamedSymbol": "L:NodeHashTableIterator.a(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#2",
+      "renamedSymbol": "L:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#2",
       "originalName": "stackIn_19_1",
       "renamedName": "stackIn_19_1",
       "declaration": {
@@ -129700,7 +129716,7 @@
     },
     {
       "symbol": "L:ho.a(Lqg;Ljava/lang/Object;B)V#3",
-      "renamedSymbol": "L:NodeHashTableIterator.a(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#3",
+      "renamedSymbol": "L:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#3",
       "originalName": "stackIn_20_2",
       "renamedName": "stackIn_20_2",
       "declaration": {
@@ -129711,7 +129727,7 @@
     },
     {
       "symbol": "L:ho.a(Lqg;Ljava/lang/Object;B)V#4",
-      "renamedSymbol": "L:NodeHashTableIterator.a(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#4",
+      "renamedSymbol": "L:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#4",
       "originalName": "stackIn_22_1",
       "renamedName": "stackIn_22_1",
       "declaration": {
@@ -129722,7 +129738,7 @@
     },
     {
       "symbol": "L:ho.a(Lqg;Ljava/lang/Object;B)V#5",
-      "renamedSymbol": "L:NodeHashTableIterator.a(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#5",
+      "renamedSymbol": "L:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#5",
       "originalName": "stackIn_23_2",
       "renamedName": "stackIn_23_2",
       "declaration": {
@@ -129733,7 +129749,7 @@
     },
     {
       "symbol": "L:ho.a(Lqg;Ljava/lang/Object;B)V#6",
-      "renamedSymbol": "L:NodeHashTableIterator.a(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#6",
+      "renamedSymbol": "L:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -129744,7 +129760,7 @@
     },
     {
       "symbol": "L:ho.a(Lqg;Ljava/lang/Object;B)V#7",
-      "renamedSymbol": "L:NodeHashTableIterator.a(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#7",
+      "renamedSymbol": "L:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#7",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -129755,7 +129771,7 @@
     },
     {
       "symbol": "L:ho.a(Lqg;Ljava/lang/Object;B)V#8",
-      "renamedSymbol": "L:NodeHashTableIterator.a(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#8",
+      "renamedSymbol": "L:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#8",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -129766,7 +129782,7 @@
     },
     {
       "symbol": "L:ho.a(Lqg;Ljava/lang/Object;B)V#9",
-      "renamedSymbol": "L:NodeHashTableIterator.a(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#9",
+      "renamedSymbol": "L:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#9",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -239667,9 +239683,9 @@
     },
     {
       "symbol": "M:cc.a(CII)Ljava/lang/String;",
-      "renamedSymbol": "M:DiskCacheWorker.a(CII)Ljava/lang/String;",
+      "renamedSymbol": "M:DiskCacheWorker.buildCharacterFilledString(CII)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "buildCharacterFilledString",
       "declaration": {
         "file": "cc.java",
         "start": 3428,
@@ -249358,9 +249374,9 @@
     },
     {
       "symbol": "M:ho.a(Lqg;Ljava/lang/Object;B)V",
-      "renamedSymbol": "M:NodeHashTableIterator.a(LPlatformTaskDispatcher;Ljava/lang/Object;B)V",
+      "renamedSymbol": "M:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "postAwtWakeupEvent",
       "declaration": {
         "file": "ho.java",
         "start": 3909,
@@ -276748,7 +276764,7 @@
     },
     {
       "symbol": "P:cc.a(CII)Ljava/lang/String;#0",
-      "renamedSymbol": "P:DiskCacheWorker.a(CII)Ljava/lang/String;#0",
+      "renamedSymbol": "P:DiskCacheWorker.buildCharacterFilledString(CII)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -276759,7 +276775,7 @@
     },
     {
       "symbol": "P:cc.a(CII)Ljava/lang/String;#1",
-      "renamedSymbol": "P:DiskCacheWorker.a(CII)Ljava/lang/String;#1",
+      "renamedSymbol": "P:DiskCacheWorker.buildCharacterFilledString(CII)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -276770,7 +276786,7 @@
     },
     {
       "symbol": "P:cc.a(CII)Ljava/lang/String;#2",
-      "renamedSymbol": "P:DiskCacheWorker.a(CII)Ljava/lang/String;#2",
+      "renamedSymbol": "P:DiskCacheWorker.buildCharacterFilledString(CII)Ljava/lang/String;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -302015,7 +302031,7 @@
     },
     {
       "symbol": "P:ho.a(Lqg;Ljava/lang/Object;B)V#0",
-      "renamedSymbol": "P:NodeHashTableIterator.a(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#0",
+      "renamedSymbol": "P:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302026,7 +302042,7 @@
     },
     {
       "symbol": "P:ho.a(Lqg;Ljava/lang/Object;B)V#1",
-      "renamedSymbol": "P:NodeHashTableIterator.a(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#1",
+      "renamedSymbol": "P:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -302037,7 +302053,7 @@
     },
     {
       "symbol": "P:ho.a(Lqg;Ljava/lang/Object;B)V#2",
-      "renamedSymbol": "P:NodeHashTableIterator.a(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#2",
+      "renamedSymbol": "P:NodeHashTableIterator.postAwtWakeupEvent(LPlatformTaskDispatcher;Ljava/lang/Object;B)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -366415,7 +366431,7 @@
       "original": "bk.java",
       "renamed": "PcmOutputWorker.java",
       "inputSha256": "8b58c01eed757d8a1bcfc9d9bb1294a4a33ca0178d2d251fac7109011f438399",
-      "outputSha256": "9982319bcb61bf65406cdc9057c3411b139cba76e8c5a81251f1ec87a60256fc",
+      "outputSha256": "dde9cb39e7fb210c9debf8a6f422f8afee716a3ee276fc6f8f154c9cc055a026",
       "edits": [
         {
           "start": 69,
@@ -366773,6 +366789,13 @@
           "symbol": "C:ho",
           "original": "ho",
           "renamed": "NodeHashTableIterator"
+        },
+        {
+          "start": 5884,
+          "end": 5885,
+          "symbol": "M:ho.a(Lqg;Ljava/lang/Object;B)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 6277,
@@ -370856,7 +370879,7 @@
       "original": "cc.java",
       "renamed": "DiskCacheWorker.java",
       "inputSha256": "e935cc845d84063464f2971d60fe5c36fd96db01c5098573f0a77baff54069fa",
-      "outputSha256": "b604e721a1a7781a6559b5acc2bd4c4f7c4395a9594609cb7d8b80274bec63cb",
+      "outputSha256": "aabe294aa1257e2c255e7daf5dc47c6de5a8bde37b7a43c6d8a71f4d4c3e9df9",
       "edits": [
         {
           "start": 50,
@@ -371025,6 +371048,13 @@
           "symbol": "M:vk.a(Ljava/lang/Throwable;Ljava/lang/String;)Lb;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 3428,
+          "end": 3429,
+          "symbol": "M:cc.a(CII)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "buildCharacterFilledString"
         },
         {
           "start": 3827,
@@ -422421,7 +422451,7 @@
       "original": "ho.java",
       "renamed": "NodeHashTableIterator.java",
       "inputSha256": "854c64507e531a3b811ecb1405af141dfe7844b1a1e85b7e5ae1b19104182763",
-      "outputSha256": "0119931ce4ea1119ccfa3d8201c48d19fd1cb075bcb9fc620e68fe2ea2c391b3",
+      "outputSha256": "7ce0932e7118f3290e1e01acdead83573be8f3b62fec4e2fe3cb21ddab08aa7a",
       "edits": [
         {
           "start": 71,
@@ -422975,6 +423005,13 @@
           "symbol": "F:ne.field_e:Lne;",
           "original": "field_e",
           "renamed": "previous"
+        },
+        {
+          "start": 3909,
+          "end": 3910,
+          "symbol": "M:ho.a(Lqg;Ljava/lang/Object;B)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 3911,
@@ -424120,7 +424157,7 @@
       "original": "ic.java",
       "renamed": "ic.java",
       "inputSha256": "6b9b00fc6b574f8fb4cf5b1afeb54864b92f8808aa37a773cae3284b862ad319",
-      "outputSha256": "9a9ebd365f2e17f9679c2fed181d609841941bd048b1b88d40ced174f9d669d2",
+      "outputSha256": "64ed2a899f702b3249e7b4a13105dec4213fc8ecb84daef1ab70e934b36265bd",
       "edits": [
         {
           "start": 548,
@@ -424303,6 +424340,13 @@
           "symbol": "C:cc",
           "original": "cc",
           "renamed": "DiskCacheWorker"
+        },
+        {
+          "start": 2732,
+          "end": 2733,
+          "symbol": "M:cc.a(CII)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "buildCharacterFilledString"
         },
         {
           "start": 3225,
@@ -438091,7 +438135,7 @@
       "original": "kg.java",
       "renamed": "GameAppletShell.java",
       "inputSha256": "749770de94579461ee21625fe7d850f5d94ed39222d926990f65f52641318f5f",
-      "outputSha256": "830a12f29d0f9a9904385feab41c1284e173b910d84f2f6a29f9207c5ea7c3d0",
+      "outputSha256": "0fed7fe0eeb86a7cf049819403be3218c5c9fe7e191319ad012268fc99b400cb",
       "edits": [
         {
           "start": 60,
@@ -438428,6 +438472,13 @@
           "symbol": "C:ho",
           "original": "ho",
           "renamed": "NodeHashTableIterator"
+        },
+        {
+          "start": 9875,
+          "end": 9876,
+          "symbol": "M:ho.a(Lqg;Ljava/lang/Object;B)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 9888,
@@ -522403,10 +522454,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/dungeonassault"
     },
-    "rulesSha256": "382a6ee99c6a0dd12424a0fcf31f566889eee5348b49c896d18d19b91faeb533",
+    "rulesSha256": "b7ea97b20bcbfb4d320266b6e95309cf1f19036e66774b0f39e457afb939131f",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "a6866d170544a3b4d483af393ac4c47c7809a1595df38d037ce257334e659b17",
-    "outputTreeSha256": "01735d0557184d808fa50b288ecc087a3e6f9e37d74cf752b8bd2f1584c28ab2",
+    "outputTreeSha256": "a1d6ef01fc853cb2c6a0e16ae9c6614d5192e04fae9293c1902caa3efded6807",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

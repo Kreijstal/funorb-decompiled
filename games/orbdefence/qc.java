@@ -75,7 +75,7 @@ final class qc implements WidgetRenderer {
         }
     }
 
-    final static String a(String param0, int param1) {
+    final static String reverseString(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         char[] var3 = null;
@@ -131,7 +131,7 @@ final class qc implements WidgetRenderer {
           return;
         }
         String var2 = (String) null;
-        qc.a((String) null, 64);
+        qc.reverseString((String) null, 64);
         field_f = null;
     }
 

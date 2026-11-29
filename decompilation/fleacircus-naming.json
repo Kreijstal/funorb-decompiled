@@ -1932,6 +1932,14 @@
       "renamedSymbol": "M:EmailFormatValidator.clearStaticReferences(B)V"
     },
     {
+      "symbol": "M:aj.a(BLjava/lang/Object;Lce;)V",
+      "originalName": "a",
+      "to": "postAwtWakeupEvent",
+      "evidence": "Source-purpose review: Polls the AWT queue briefly, then posts a dummy action event to the same queue when an event source is available.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V"
+    },
+    {
       "symbol": "M:aj.a([Ljava/lang/CharSequence;IBI)Ljava/lang/String;",
       "originalName": "a",
       "to": "joinTextRange",
@@ -4308,6 +4316,14 @@
       "renamedSymbol": "M:MidiPcmStream.noteOn(IIIZ)V"
     },
     {
+      "symbol": "M:ei.a(ILjava/lang/CharSequence;C)I",
+      "originalName": "a",
+      "to": "countCharacterOccurrences",
+      "evidence": "Source-purpose review: Counts occurrences of the supplied character in the input sequence.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I"
+    },
+    {
       "symbol": "M:ei.a(ILtk;)I",
       "originalName": "a",
       "to": "computeNoteSampleStep",
@@ -4530,6 +4546,14 @@
       "evidence": "Complete cleanup statement proof reviewed: 3 null writes to 3 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish every target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 76b794e5fc008a1c4ea2b09f344be9e2d977febf7dbdd601841e7cc73066c6eb.",
       "confidence": "reviewed",
       "renamedSymbol": "M:el.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:em.a(BC)Z",
+      "originalName": "a",
+      "to": "isAsciiDigit",
+      "evidence": "Source-purpose review: Tests the character against the inclusive ASCII decimal digit range, 48 through 57.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ProxyAuthenticationRequiredException.isAsciiDigit(BC)Z"
     },
     {
       "symbol": "M:em.b(I)V",
@@ -43562,7 +43586,7 @@
     },
     {
       "symbol": "L:aj.a(BLjava/lang/Object;Lce;)V#0",
-      "renamedSymbol": "L:aj.a(BLjava/lang/Object;LPlatformTaskDispatcher;)V#0",
+      "renamedSymbol": "L:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V#0",
       "originalName": "var3_int",
       "renamedName": "var3_int",
       "declaration": {
@@ -43573,7 +43597,7 @@
     },
     {
       "symbol": "L:aj.a(BLjava/lang/Object;Lce;)V#1",
-      "renamedSymbol": "L:aj.a(BLjava/lang/Object;LPlatformTaskDispatcher;)V#1",
+      "renamedSymbol": "L:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V#1",
       "originalName": "stackIn_20_0",
       "renamedName": "stackIn_20_0",
       "declaration": {
@@ -43584,7 +43608,7 @@
     },
     {
       "symbol": "L:aj.a(BLjava/lang/Object;Lce;)V#10",
-      "renamedSymbol": "L:aj.a(BLjava/lang/Object;LPlatformTaskDispatcher;)V#10",
+      "renamedSymbol": "L:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -43595,7 +43619,7 @@
     },
     {
       "symbol": "L:aj.a(BLjava/lang/Object;Lce;)V#11",
-      "renamedSymbol": "L:aj.a(BLjava/lang/Object;LPlatformTaskDispatcher;)V#11",
+      "renamedSymbol": "L:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V#11",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -43606,7 +43630,7 @@
     },
     {
       "symbol": "L:aj.a(BLjava/lang/Object;Lce;)V#2",
-      "renamedSymbol": "L:aj.a(BLjava/lang/Object;LPlatformTaskDispatcher;)V#2",
+      "renamedSymbol": "L:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V#2",
       "originalName": "stackIn_20_1",
       "renamedName": "stackIn_20_1",
       "declaration": {
@@ -43617,7 +43641,7 @@
     },
     {
       "symbol": "L:aj.a(BLjava/lang/Object;Lce;)V#3",
-      "renamedSymbol": "L:aj.a(BLjava/lang/Object;LPlatformTaskDispatcher;)V#3",
+      "renamedSymbol": "L:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V#3",
       "originalName": "stackIn_21_2",
       "renamedName": "stackIn_21_2",
       "declaration": {
@@ -43628,7 +43652,7 @@
     },
     {
       "symbol": "L:aj.a(BLjava/lang/Object;Lce;)V#4",
-      "renamedSymbol": "L:aj.a(BLjava/lang/Object;LPlatformTaskDispatcher;)V#4",
+      "renamedSymbol": "L:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V#4",
       "originalName": "stackIn_23_1",
       "renamedName": "stackIn_23_1",
       "declaration": {
@@ -43639,7 +43663,7 @@
     },
     {
       "symbol": "L:aj.a(BLjava/lang/Object;Lce;)V#5",
-      "renamedSymbol": "L:aj.a(BLjava/lang/Object;LPlatformTaskDispatcher;)V#5",
+      "renamedSymbol": "L:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V#5",
       "originalName": "stackIn_24_2",
       "renamedName": "stackIn_24_2",
       "declaration": {
@@ -43650,7 +43674,7 @@
     },
     {
       "symbol": "L:aj.a(BLjava/lang/Object;Lce;)V#6",
-      "renamedSymbol": "L:aj.a(BLjava/lang/Object;LPlatformTaskDispatcher;)V#6",
+      "renamedSymbol": "L:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -43661,7 +43685,7 @@
     },
     {
       "symbol": "L:aj.a(BLjava/lang/Object;Lce;)V#7",
-      "renamedSymbol": "L:aj.a(BLjava/lang/Object;LPlatformTaskDispatcher;)V#7",
+      "renamedSymbol": "L:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V#7",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -43672,7 +43696,7 @@
     },
     {
       "symbol": "L:aj.a(BLjava/lang/Object;Lce;)V#8",
-      "renamedSymbol": "L:aj.a(BLjava/lang/Object;LPlatformTaskDispatcher;)V#8",
+      "renamedSymbol": "L:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V#8",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -43683,7 +43707,7 @@
     },
     {
       "symbol": "L:aj.a(BLjava/lang/Object;Lce;)V#9",
-      "renamedSymbol": "L:aj.a(BLjava/lang/Object;LPlatformTaskDispatcher;)V#9",
+      "renamedSymbol": "L:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V#9",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -71524,7 +71548,7 @@
     },
     {
       "symbol": "L:ei.a(ILjava/lang/CharSequence;C)I#0",
-      "renamedSymbol": "L:MidiPcmStream.a(ILjava/lang/CharSequence;C)I#0",
+      "renamedSymbol": "L:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#0",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -71535,7 +71559,7 @@
     },
     {
       "symbol": "L:ei.a(ILjava/lang/CharSequence;C)I#1",
-      "renamedSymbol": "L:MidiPcmStream.a(ILjava/lang/CharSequence;C)I#1",
+      "renamedSymbol": "L:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#1",
       "originalName": "var3_int",
       "renamedName": "var3_int",
       "declaration": {
@@ -71546,7 +71570,7 @@
     },
     {
       "symbol": "L:ei.a(ILjava/lang/CharSequence;C)I#10",
-      "renamedSymbol": "L:MidiPcmStream.a(ILjava/lang/CharSequence;C)I#10",
+      "renamedSymbol": "L:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#10",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -71557,7 +71581,7 @@
     },
     {
       "symbol": "L:ei.a(ILjava/lang/CharSequence;C)I#11",
-      "renamedSymbol": "L:MidiPcmStream.a(ILjava/lang/CharSequence;C)I#11",
+      "renamedSymbol": "L:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#11",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -71568,7 +71592,7 @@
     },
     {
       "symbol": "L:ei.a(ILjava/lang/CharSequence;C)I#2",
-      "renamedSymbol": "L:MidiPcmStream.a(ILjava/lang/CharSequence;C)I#2",
+      "renamedSymbol": "L:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#2",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -71579,7 +71603,7 @@
     },
     {
       "symbol": "L:ei.a(ILjava/lang/CharSequence;C)I#3",
-      "renamedSymbol": "L:MidiPcmStream.a(ILjava/lang/CharSequence;C)I#3",
+      "renamedSymbol": "L:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#3",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -71590,7 +71614,7 @@
     },
     {
       "symbol": "L:ei.a(ILjava/lang/CharSequence;C)I#4",
-      "renamedSymbol": "L:MidiPcmStream.a(ILjava/lang/CharSequence;C)I#4",
+      "renamedSymbol": "L:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#4",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -71601,7 +71625,7 @@
     },
     {
       "symbol": "L:ei.a(ILjava/lang/CharSequence;C)I#5",
-      "renamedSymbol": "L:MidiPcmStream.a(ILjava/lang/CharSequence;C)I#5",
+      "renamedSymbol": "L:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#5",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -71612,7 +71636,7 @@
     },
     {
       "symbol": "L:ei.a(ILjava/lang/CharSequence;C)I#6",
-      "renamedSymbol": "L:MidiPcmStream.a(ILjava/lang/CharSequence;C)I#6",
+      "renamedSymbol": "L:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#6",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -71623,7 +71647,7 @@
     },
     {
       "symbol": "L:ei.a(ILjava/lang/CharSequence;C)I#7",
-      "renamedSymbol": "L:MidiPcmStream.a(ILjava/lang/CharSequence;C)I#7",
+      "renamedSymbol": "L:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#7",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -71634,7 +71658,7 @@
     },
     {
       "symbol": "L:ei.a(ILjava/lang/CharSequence;C)I#8",
-      "renamedSymbol": "L:MidiPcmStream.a(ILjava/lang/CharSequence;C)I#8",
+      "renamedSymbol": "L:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#8",
       "originalName": "stackIn_10_1",
       "renamedName": "stackIn_10_1",
       "declaration": {
@@ -71645,7 +71669,7 @@
     },
     {
       "symbol": "L:ei.a(ILjava/lang/CharSequence;C)I#9",
-      "renamedSymbol": "L:MidiPcmStream.a(ILjava/lang/CharSequence;C)I#9",
+      "renamedSymbol": "L:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#9",
       "originalName": "stackIn_11_2",
       "renamedName": "stackIn_11_2",
       "declaration": {
@@ -73834,7 +73858,7 @@
     },
     {
       "symbol": "L:em.a(BC)Z#0",
-      "renamedSymbol": "L:ProxyAuthenticationRequiredException.a(BC)Z#0",
+      "renamedSymbol": "L:ProxyAuthenticationRequiredException.isAsciiDigit(BC)Z#0",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -163462,9 +163486,9 @@
     },
     {
       "symbol": "M:aj.a(BLjava/lang/Object;Lce;)V",
-      "renamedSymbol": "M:aj.a(BLjava/lang/Object;LPlatformTaskDispatcher;)V",
+      "renamedSymbol": "M:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "postAwtWakeupEvent",
       "declaration": {
         "file": "aj.java",
         "start": 4029,
@@ -168654,9 +168678,9 @@
     },
     {
       "symbol": "M:ei.a(ILjava/lang/CharSequence;C)I",
-      "renamedSymbol": "M:MidiPcmStream.a(ILjava/lang/CharSequence;C)I",
+      "renamedSymbol": "M:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "countCharacterOccurrences",
       "declaration": {
         "file": "ei.java",
         "start": 4058,
@@ -169171,9 +169195,9 @@
     },
     {
       "symbol": "M:em.a(BC)Z",
-      "renamedSymbol": "M:ProxyAuthenticationRequiredException.a(BC)Z",
+      "renamedSymbol": "M:ProxyAuthenticationRequiredException.isAsciiDigit(BC)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "isAsciiDigit",
       "declaration": {
         "file": "em.java",
         "start": 3598,
@@ -188344,7 +188368,7 @@
     },
     {
       "symbol": "P:aj.a(BLjava/lang/Object;Lce;)V#0",
-      "renamedSymbol": "P:aj.a(BLjava/lang/Object;LPlatformTaskDispatcher;)V#0",
+      "renamedSymbol": "P:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -188355,7 +188379,7 @@
     },
     {
       "symbol": "P:aj.a(BLjava/lang/Object;Lce;)V#1",
-      "renamedSymbol": "P:aj.a(BLjava/lang/Object;LPlatformTaskDispatcher;)V#1",
+      "renamedSymbol": "P:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -188366,7 +188390,7 @@
     },
     {
       "symbol": "P:aj.a(BLjava/lang/Object;Lce;)V#2",
-      "renamedSymbol": "P:aj.a(BLjava/lang/Object;LPlatformTaskDispatcher;)V#2",
+      "renamedSymbol": "P:aj.postAwtWakeupEvent(BLjava/lang/Object;LPlatformTaskDispatcher;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -203172,7 +203196,7 @@
     },
     {
       "symbol": "P:ei.a(ILjava/lang/CharSequence;C)I#0",
-      "renamedSymbol": "P:MidiPcmStream.a(ILjava/lang/CharSequence;C)I#0",
+      "renamedSymbol": "P:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -203183,7 +203207,7 @@
     },
     {
       "symbol": "P:ei.a(ILjava/lang/CharSequence;C)I#1",
-      "renamedSymbol": "P:MidiPcmStream.a(ILjava/lang/CharSequence;C)I#1",
+      "renamedSymbol": "P:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -203194,7 +203218,7 @@
     },
     {
       "symbol": "P:ei.a(ILjava/lang/CharSequence;C)I#2",
-      "renamedSymbol": "P:MidiPcmStream.a(ILjava/lang/CharSequence;C)I#2",
+      "renamedSymbol": "P:MidiPcmStream.countCharacterOccurrences(ILjava/lang/CharSequence;C)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -204305,7 +204329,7 @@
     },
     {
       "symbol": "P:em.a(BC)Z#0",
-      "renamedSymbol": "P:ProxyAuthenticationRequiredException.a(BC)Z#0",
+      "renamedSymbol": "P:ProxyAuthenticationRequiredException.isAsciiDigit(BC)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -204316,7 +204340,7 @@
     },
     {
       "symbol": "P:em.a(BC)Z#1",
-      "renamedSymbol": "P:ProxyAuthenticationRequiredException.a(BC)Z#1",
+      "renamedSymbol": "P:ProxyAuthenticationRequiredException.isAsciiDigit(BC)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -248364,7 +248388,7 @@
       "original": "aj.java",
       "renamed": "aj.java",
       "inputSha256": "dbf4e51129c6e0a5680f55c302888b010541a7f429b5edad0e78e9c3acd96af8",
-      "outputSha256": "1b1de17850ec1b63c41f9f20cd048bda65ece2e5c64b459b416455ffd70b3eed",
+      "outputSha256": "3165099a49231f1daa99db47293485f6d3d326884781607195d587775389c008",
       "edits": [
         {
           "start": 61,
@@ -248484,6 +248508,13 @@
           "symbol": "M:pf.a(Ljava/lang/Throwable;Ljava/lang/String;)Lh;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 4029,
+          "end": 4030,
+          "symbol": "M:aj.a(BLjava/lang/Object;Lce;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 4059,
@@ -248624,6 +248655,13 @@
           "symbol": "C:ce",
           "original": "ce",
           "renamed": "PlatformTaskDispatcher"
+        },
+        {
+          "start": 11497,
+          "end": 11498,
+          "symbol": "M:aj.a(BLjava/lang/Object;Lce;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 11527,
@@ -257010,7 +257048,7 @@
       "original": "cd.java",
       "renamed": "GameAppletShell.java",
       "inputSha256": "6fdc2133f6194bc16f7badb12bcc8e17e9192bd0a72b635bd34dfd1a095cf2ec",
-      "outputSha256": "57508380bb946ff0ff02614e5bf832a1a7ceadc5f47022150a7340f649dc47fa",
+      "outputSha256": "5f3778d6957f3150c8a04e99e8820c0bf8f6d30a49133a7510574cd7a1eb2013",
       "edits": [
         {
           "start": 60,
@@ -257524,6 +257562,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 23642,
+          "end": 23643,
+          "symbol": "M:em.a(BC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
+        },
+        {
           "start": 24218,
           "end": 24220,
           "symbol": "C:pl",
@@ -257655,6 +257700,13 @@
           "symbol": "M:cd.b(I)V",
           "original": "b",
           "renamed": "renderAppletFrame"
+        },
+        {
+          "start": 27523,
+          "end": 27524,
+          "symbol": "M:aj.a(BLjava/lang/Object;Lce;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 27638,
@@ -261737,7 +261789,7 @@
       "original": "db.java",
       "renamed": "ModalDialog.java",
       "inputSha256": "fe267156ce7ea388a57e3eefb8b7cd266b927f96614ad2c7edc9ff2b1b0ca8ad",
-      "outputSha256": "5663737caaabbed7e39e20d99205da8a4f63b241912b73d0cbef5f8c13dff3e3",
+      "outputSha256": "a04bd8e03a072f2802476f9577076a8ddb2b994ad654b5e2e357d4515bb219d3",
       "edits": [
         {
           "start": 74,
@@ -261978,6 +262030,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 4130,
+          "end": 4131,
+          "symbol": "M:em.a(BC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
+        },
+        {
           "start": 4655,
           "end": 4657,
           "symbol": "C:pl",
@@ -262004,6 +262063,13 @@
           "symbol": "C:em",
           "original": "em",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 5431,
+          "end": 5432,
+          "symbol": "M:em.a(BC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 5952,
@@ -267913,7 +267979,7 @@
       "original": "ec.java",
       "renamed": "PcmOutputWorker.java",
       "inputSha256": "d77df17f56563b3042dadca7438299689987cda4991301c34536bf447203d0a8",
-      "outputSha256": "d5045f874f53f2277e5dc22ccd980cc739b7cf4def6db18515afcfb017094bcc",
+      "outputSha256": "8f89737bb2f7c15620303a121c321c604ff67c43ebf64e1fc09b5855196707da",
       "edits": [
         {
           "start": 69,
@@ -268278,6 +268344,13 @@
           "symbol": "M:vh.a(JI)V",
           "original": "a",
           "renamed": "sleepMillis"
+        },
+        {
+          "start": 11340,
+          "end": 11341,
+          "symbol": "M:aj.a(BLjava/lang/Object;Lce;)V",
+          "original": "a",
+          "renamed": "postAwtWakeupEvent"
         },
         {
           "start": 11616,
@@ -270754,7 +270827,7 @@
       "original": "ei.java",
       "renamed": "MidiPcmStream.java",
       "inputSha256": "c41dd7d1503d1700ccb1acb02171a21eea50ae3a3ee0a6ba2bacb7333cf30c86",
-      "outputSha256": "230a1e7253440da634bceabda60ad162b5889aeab3918afc7d953317a17e587b",
+      "outputSha256": "2de65f373f98e1282e86393ae3bc4864afabd53a917929c74f6715450fda87c3",
       "edits": [
         {
           "start": 50,
@@ -270944,6 +271017,13 @@
           "symbol": "M:fd.c()Z",
           "original": "c",
           "renamed": "hasMidiData"
+        },
+        {
+          "start": 4058,
+          "end": 4059,
+          "symbol": "M:ei.a(ILjava/lang/CharSequence;C)I",
+          "original": "a",
+          "renamed": "countCharacterOccurrences"
         },
         {
           "start": 5297,
@@ -274019,6 +274099,13 @@
           "renamed": "MidiPcmStream"
         },
         {
+          "start": 46734,
+          "end": 46735,
+          "symbol": "M:ei.a(ILjava/lang/CharSequence;C)I",
+          "original": "a",
+          "renamed": "countCharacterOccurrences"
+        },
+        {
           "start": 47011,
           "end": 47012,
           "symbol": "M:ei.a(IBI)V",
@@ -275098,7 +275185,7 @@
       "original": "em.java",
       "renamed": "ProxyAuthenticationRequiredException.java",
       "inputSha256": "eeeae33eb4b42919976704a2b127bb693d801d68f51404ee2eadc191c6b8e4f8",
-      "outputSha256": "d70a3996e3d69743927efc20e00791fd230fafd54a1b8b2d8ad3530bc0c9e94a",
+      "outputSha256": "e2601ca7c6ad4f6a492ea0749bf592da2b72be281bfb4f00a58a470bb50591b0",
       "edits": [
         {
           "start": 69,
@@ -275267,6 +275354,13 @@
           "symbol": "M:pf.a(Ljava/lang/Throwable;Ljava/lang/String;)Lh;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 3598,
+          "end": 3599,
+          "symbol": "M:em.a(BC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 3841,
@@ -289268,7 +289362,7 @@
       "original": "fm.java",
       "renamed": "fm.java",
       "inputSha256": "e7723e05c087f12ee429cd36af0f9ef4564a2f309007cddb31cb9d4aaef2bb3f",
-      "outputSha256": "8e1dbca3e0acb9e489f4555f88c4f0ab8cb5f2d26ce804be7a02a2fc2f535643",
+      "outputSha256": "df41c81d3ce7e15c4f2be4fc0ba45f8042bdc196343d3f04126853f4ebf52abb",
       "edits": [
         {
           "start": 185,
@@ -289297,6 +289391,13 @@
           "symbol": "C:em",
           "original": "em",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 971,
+          "end": 972,
+          "symbol": "M:em.a(BC)Z",
+          "original": "a",
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 1597,
@@ -312452,7 +312553,7 @@
       "original": "m.java",
       "renamed": "m.java",
       "inputSha256": "4bfc73d6804af7f18e71820081a5733511efdb632aa52367aae13c5478b7cd11",
-      "outputSha256": "6f376a1d2e81593739f56da57606923faa6719c1776de70660dbe7976bfd662f",
+      "outputSha256": "e7b5afc5947fab4bc26854d817cdbe6cfbad51e199b91af143581fd28e7b3c64",
       "edits": [
         {
           "start": 864,
@@ -312460,6 +312561,13 @@
           "symbol": "C:ei",
           "original": "ei",
           "renamed": "MidiPcmStream"
+        },
+        {
+          "start": 867,
+          "end": 868,
+          "symbol": "M:ei.a(ILjava/lang/CharSequence;C)I",
+          "original": "a",
+          "renamed": "countCharacterOccurrences"
         },
         {
           "start": 1988,
@@ -360861,10 +360969,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/fleacircus"
     },
-    "rulesSha256": "72d805213b4c5d1a04b2f67bf68decc5b957010fdf544ac67a7139ff6f9ef6ef",
+    "rulesSha256": "fd52dbdefdea16b3401f0adba03c816a8c4a0f7189934e9fb53b9f03c5b00f03",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "029c16636c824d03651e357ffda43e5067bb8e254335ed518d08b6ab20edaae8",
-    "outputTreeSha256": "4b0136918d47391ee0d1a695f1863c5c17687040f0041de030d0c24d8d52005a",
+    "outputTreeSha256": "09cc7a3ed662bc15a91c2101a63e1cbc8b0d6707ca1ca91672973be24a75ed46",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {
