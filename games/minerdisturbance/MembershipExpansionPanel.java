@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kd {
+final class MembershipExpansionPanel {
     private int field_d;
     private int field_n;
     static Sprite field_r;
@@ -36,8 +36,8 @@ final class kd {
         }
     }
 
-    final static void a(int param0, byte param1) {
-        nb.field_i[2].a((byte) 7, param0);
+    final static void initializeExpansionMenuSelection(int param0, byte param1) {
+        nb.field_i[2].setHighscoreVolcanoMode((byte) 7, param0);
         if (param1 >= -77) {
           field_b = (String[][]) null;
         }
@@ -51,7 +51,7 @@ final class kd {
         }
         if (this.field_c.isClickOrConfirmRequested(true)) {
           if (this.field_c.field_e == 0) {
-            this.c((byte) -127);
+            this.openExpansionSubscriptionPage((byte) -127);
             return 3;
           }
           if (this.field_c.field_e == 1) {
@@ -82,7 +82,7 @@ final class kd {
           ArchiveProvider.a(this.field_q, 125);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 622, 47, 4540749, 65793);
           if (param0 > -69) {
-            kd.a(28, (byte) 95);
+            MembershipExpansionPanel.initializeExpansionMenuSelection(28, (byte) 95);
           }
           var2 = 16448250;
           var3 = 10068666;
@@ -122,10 +122,10 @@ final class kd {
         IndexedSprite var2Lifetime1;
         var5 = MinerDisturbance.field_ab;
         if (null == this.field_l) {
-          if (null == ql.field_m) {
+          if (null == MineDepthProfile.field_m) {
             return;
           }
-          ql.field_m.drawParagraph(BufferedSocket.field_e, 9, 58, 622, 196, 16754688, -1, 1, 1, 0);
+          MineDepthProfile.field_m.drawParagraph(BufferedSocket.field_e, 9, 58, 622, 196, 16754688, -1, 1, 1, 0);
           return;
         }
         var6 = this.field_l[this.field_s];
@@ -136,8 +136,8 @@ final class kd {
         if (var2 != null) {
           var6.draw(9, 58);
         } else {
-          if (null != ql.field_m) {
-            ql.field_m.drawParagraph(BufferedSocket.field_e, 9, 58, 622, 196, 16754688, -1, 1, 1, 0);
+          if (null != MineDepthProfile.field_m) {
+            MineDepthProfile.field_m.drawParagraph(BufferedSocket.field_e, 9, 58, 622, 196, 16754688, -1, 1, 1, 0);
           }
         }
         if (IntrusiveNodeHashTable.field_g > this.field_n) {
@@ -156,18 +156,18 @@ final class kd {
         return;
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void resetExpansionSlideshow(boolean param0, boolean param1) {
         this.field_t = 0;
         this.field_n = IntrusiveNodeHashTable.field_g;
         this.field_s = 0;
         this.field_f = 0;
-        this.field_c.initializeSelection(0, -1, this.a(nk.field_w, 11852, NodeHashTableIterator.field_e), param0);
+        this.field_c.initializeSelection(0, -1, this.findExpansionButtonAtPoint(nk.field_w, 11852, NodeHashTableIterator.field_e), param0);
         if (!param1) {
-          kd.a(-19, (byte) -79);
+          MembershipExpansionPanel.initializeExpansionMenuSelection(-19, (byte) -79);
         }
     }
 
-    private final void c(byte param0) {
+    private final void openExpansionSubscriptionPage(byte param0) {
         try {
           ArchiveIndex.openSubscriptionPage(RichTextLayout.c(-119), 88);
         } catch (Exception exception) {
@@ -178,7 +178,7 @@ final class kd {
         }
     }
 
-    private final void a(boolean param0, String param1, java.applet.Applet param2, boolean param3, IndexedSprite[] param4, String[] param5) {
+    private final void configureMembershipExpansionPanel(boolean param0, String param1, java.applet.Applet param2, boolean param3, IndexedSprite[] param4, String[] param5) {
         RuntimeException runtimeException = null;
         String var7 = null;
         RuntimeException stackIn_14_0 = null;
@@ -244,7 +244,7 @@ final class kd {
         }
     }
 
-    final void d(int param0) {
+    final void drawMembershipExpansionPanel(int param0) {
         int var2;
         int var3;
         int var4;
@@ -282,7 +282,7 @@ final class kd {
           AccountCreationResultPanel.field_xb.tryLoadGroupByName(false, "pump32")) {
           RegistrationAgreementPane.field_K = pb.a("members_expansion_screen", wk.field_c, "frame", (byte) -77);
           ah.field_d = jn.a("arrow", -29553, "members_expansion_screen", wk.field_c);
-          ql.field_m = rd.a("arialish12", -102, AccountCreationResultPanel.field_xb, wk.field_c, "");
+          MineDepthProfile.field_m = rd.a("arialish12", -102, AccountCreationResultPanel.field_xb, wk.field_c, "");
           DualLinkNode.field_r = oc.a(AccountCreationResultPanel.field_xb, (byte) 125, "pump32", "", wk.field_c);
           pk.field_c = bb.a("benefit_orbs", wk.field_c, -115, "members_expansion_screen");
           ClientException.field_f = bb.a("button_text", wk.field_c, param0 - 235, "members_expansion_screen");
@@ -302,7 +302,7 @@ final class kd {
           ah.field_d.drawHorizontalFlip(558, 257);
           if (257 < NodeHashTableIterator.field_e &&
             NodeHashTableIterator.field_e < 290) {
-            var2Lifetime2 = 40 + (40 * ml.a(this.field_t << 4, (byte) -114) >> 16);
+            var2Lifetime2 = 40 + (40 * MineMenuPage.lookupFixedPointSine(this.field_t << 4, (byte) -114) >> 16);
             if (0 < var2Lifetime2) {
               if (nk.field_w > 9 &&
                 82 > nk.field_w) {
@@ -325,11 +325,11 @@ final class kd {
           }
         }
         this.field_a.draw(16, 302);
-        ql.field_m.drawParagraph(this.field_j[this.field_s], 9, 257, 622, 33, 16754688, -1, 1, 1, 0);
+        MineDepthProfile.field_m.drawParagraph(this.field_j[this.field_s], 9, 257, 622, 33, 16754688, -1, 1, 1, 0);
         pk.field_c.draw(30, 330);
-        ql.field_m.drawParagraph(af.field_o[0], 17, 428, 111, 35, 16754688, -1, 1, 1, 0);
-        ql.field_m.drawParagraph(af.field_o[1], 138, 428, 111, 35, 16754688, -1, 1, 1, 0);
-        ql.field_m.drawParagraph(af.field_o[2], 259, 428, 111, 35, 16754688, -1, 1, 1, 0);
+        MineDepthProfile.field_m.drawParagraph(af.field_o[0], 17, 428, 111, 35, 16754688, -1, 1, 1, 0);
+        MineDepthProfile.field_m.drawParagraph(af.field_o[1], 138, 428, 111, 35, 16754688, -1, 1, 1, 0);
+        MineDepthProfile.field_m.drawParagraph(af.field_o[2], 259, 428, 111, 35, 16754688, -1, 1, 1, 0);
         ClientException.field_f.draw(508 + (127 - ClientException.field_f.field_x) / 2, 315);
         if (0 == this.field_c.field_e) {
           PcmResampler.field_g[0].draw(508, 299);
@@ -343,7 +343,7 @@ final class kd {
         }
     }
 
-    private final int a(int param0, int param1, int param2) {
+    private final int findExpansionButtonAtPoint(int param0, int param1, int param2) {
         if (RegistrationAgreementPane.field_K == null) {
           return -1;
         }
@@ -388,7 +388,7 @@ final class kd {
           PlaceEffluviumOreEditorTool.b(true);
           if (param3 <= 113) {
             var13 = (java.awt.Component) null;
-            kd.attachKeyboardListeners((java.awt.Component) null, true);
+            MembershipExpansionPanel.attachKeyboardListeners((java.awt.Component) null, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -420,7 +420,7 @@ final class kd {
     final static void a(byte param0) {
         PlaceMythEditorTool.field_c = new th();
         if (param0 < 22) {
-          kd.a((byte) 62);
+          MembershipExpansionPanel.a((byte) 62);
         }
     }
 
@@ -491,7 +491,7 @@ final class kd {
         field_k = null;
         if (param0 <= 67) {
           java.awt.Component var2 = (java.awt.Component) null;
-          kd.attachKeyboardListeners((java.awt.Component) null, true);
+          MembershipExpansionPanel.attachKeyboardListeners((java.awt.Component) null, true);
         }
         field_r = null;
         field_e = null;
@@ -586,7 +586,7 @@ final class kd {
         if (!param0) {
           return 0;
         }
-        this.field_c.updatePointerSelection(this.a(nk.field_w, 11852, NodeHashTableIterator.field_e), this.a(wi.field_w, 11852, GameAppletShell.field_e), param1 ^ -2);
+        this.field_c.updatePointerSelection(this.findExpansionButtonAtPoint(nk.field_w, 11852, NodeHashTableIterator.field_e), this.findExpansionButtonAtPoint(wi.field_w, 11852, GameAppletShell.field_e), param1 ^ -2);
         var4Lifetime1 = 0;
         if (this.field_c.isClickOrConfirmRequested(true)) {
           if (this.field_c.field_e == 0) {
@@ -608,16 +608,16 @@ final class kd {
         if (var4Lifetime1 == 0) {
           return 0;
         }
-        this.c((byte) -72);
+        this.openExpansionSubscriptionPage((byte) -72);
         return 3;
     }
 
-    kd(java.applet.Applet param0, String param1, IndexedSprite[] param2, String[] param3) {
+    MembershipExpansionPanel(java.applet.Applet param0, String param1, IndexedSprite[] param2, String[] param3) {
         this.field_f = 0;
         this.field_o = true;
         this.field_t = 0;
         try {
-          this.a(true, param1, param0, true, param2, param3);
+          this.configureMembershipExpansionPanel(true, param1, param0, true, param2, param3);
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "kd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class fd extends ja {
+class WidgetStyleProperties extends ja {
     private int field_A;
     private Sprite[] field_gb;
     private boolean field_G;
@@ -46,7 +46,7 @@ class fd extends ja {
     static boolean[] field_mb;
     static String[] field_kb;
 
-    private final void a(fd param0, int param1) {
+    private final void applyDefinedStyleProperties(WidgetStyleProperties param0, int param1) {
         RuntimeException stackIn_103_0 = null;
         StringBuilder stackIn_103_1 = null;
         String stackIn_104_2 = null;
@@ -200,11 +200,11 @@ class fd extends ja {
         throw new IllegalStateException();
     }
 
-    fd(long param0, fd param1) {
+    WidgetStyleProperties(long param0, WidgetStyleProperties param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    final static void a(int param0, int param1) {
+    final static void updateStartupLogoRotation(int param0, int param1) {
         int var2;
         int var3;
         int var4;
@@ -272,7 +272,7 @@ class fd extends ja {
           var5 = 1;
           var4 = 1;
         }
-        PlaceEffluviumOreEditorTool.field_d = ql.a(var4 * var2, var5 * var2, 127);
+        PlaceEffluviumOreEditorTool.field_d = MineDepthProfile.buildFixedPointRotationMatrix(var4 * var2, var5 * var2, 127);
     }
 
     public static void releaseDeclaredStaticReferences(int param0) {
@@ -286,17 +286,17 @@ class fd extends ja {
         field_J = null;
     }
 
-    final static ql a(int param0, int param1, int param2) {
+    final static MineDepthProfile getMineDepthProfile(int param0, int param1, int param2) {
         if (DequeWidgetContainer.field_H[param0].length > param2) {
           if (param1 != -1) {
-            fd.a(93, 0);
+            WidgetStyleProperties.updateStartupLogoRotation(93, 0);
           }
           return DequeWidgetContainer.field_H[param0][param2];
         }
         return null;
     }
 
-    private fd(long param0, fd param1, int param2, int param3, int param4, int param5, String param6) {
+    private WidgetStyleProperties(long param0, WidgetStyleProperties param1, int param2, int param3, int param4, int param5, String param6) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -319,7 +319,7 @@ class fd extends ja {
         this.field_B = true;
         try {
           this.field_d = param0;
-          this.a(param1, -1);
+          this.applyDefinedStyleProperties(param1, -1);
           if (param6 != null) {
             this.field_C = param6;
           }

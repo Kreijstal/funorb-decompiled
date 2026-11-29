@@ -1062,7 +1062,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(-109, "playfreeversion");
                 if (var2 != null) {
-                  kd.field_e = FullscreenStatusDialog.a(var2, -2);
+                  MembershipExpansionPanel.field_e = FullscreenStatusDialog.a(var2, -2);
                 }
                 var2 = PasswordValidator.a(103, "reloadgame");
                 if (null != var2) {

@@ -53,7 +53,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           for (var3 = 0; var1_int > var3; var3++) {
             var4_ref_pb = CenterCameraOnMinerAction.field_b[var3];
             var4_ref_pb.a(true);
-            fd.a(3300, var3);
+            WidgetStyleProperties.updateStartupLogoRotation(3300, var3);
             var5 = var4_ref_pb.field_H + var4_ref_pb.field_v >> 1;
             var6 = var4_ref_pb.field_h + var4_ref_pb.field_l >> 1;
             var7 = var4_ref_pb.field_J + var4_ref_pb.field_j >> 1;
@@ -102,7 +102,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             }
             var21[var16] = -2147483648;
             var17 = CenterCameraOnMinerAction.field_b[var16];
-            fd.a(3300, var16);
+            WidgetStyleProperties.updateStartupLogoRotation(3300, var16);
             for (var18 = 0; var18 < 3; var18++) {
               PlaceEffluviumOreEditorTool.field_d[var18] = PlaceEffluviumOreEditorTool.field_d[var18] + pa.field_b[var15][var18];
             }

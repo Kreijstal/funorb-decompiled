@@ -143,7 +143,7 @@ final class AccountServiceResult {
               sn.field_c.position = 0;
               var4.position = 0;
               stackIn_9_0 = (!param0) ? -1 : -2;
-              lc.field_s = stackIn_9_0;
+              HighscoreRequest.field_s = stackIn_9_0;
               rd.field_a = stackIn_9_0;
               ud.field_a = stackIn_9_0;
               GuestPlayConfirmationForm.field_Q = cm.field_p;

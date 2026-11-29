@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ag {
+final class MineHintAndSpriteState {
     static String field_d;
     static boolean field_c;
     static Sprite[] field_a;
     static IntrusiveDeque field_b;
 
-    final static void a(boolean param0, int param1, int param2, int param3) {
+    final static void queueMineHintIfEligible(boolean param0, int param1, int param2, int param3) {
         int var5;
         var5 = MinerDisturbance.field_ab;
         if (!th.field_b[param1][cm.field_o]) {
@@ -59,7 +59,7 @@ final class ag {
         field_d = null;
         if (param0) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          ag.readSavedAppletSettings((java.applet.Applet) null, false);
+          MineHintAndSpriteState.readSavedAppletSettings((java.applet.Applet) null, false);
         }
     }
 
@@ -70,7 +70,7 @@ final class ag {
           var6 = sn.field_c;
           if (param2 >= -107) {
             java.applet.Applet var5 = (java.applet.Applet) null;
-            ag.readSavedAppletSettings((java.applet.Applet) null, false);
+            MineHintAndSpriteState.readSavedAppletSettings((java.applet.Applet) null, false);
           }
           var6.writeCipheredByte((byte) -46, param1);
           var6.position = var6.position + 1;

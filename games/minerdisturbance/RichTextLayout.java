@@ -9,7 +9,7 @@ final class RichTextLayout extends TextLayout {
     private String field_n;
     private boolean field_t;
     private int field_l;
-    static ag field_o;
+    static MineHintAndSpriteState field_o;
     private int field_i;
     static String field_k;
     static String field_r;
@@ -231,7 +231,7 @@ final class RichTextLayout extends TextLayout {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 0) {
-          field_o = (ag) null;
+          field_o = (MineHintAndSpriteState) null;
         }
         field_r = null;
         field_q = null;
@@ -303,7 +303,7 @@ final class RichTextLayout extends TextLayout {
     }
 
     static {
-        field_o = new ag();
+        field_o = new MineHintAndSpriteState();
         field_k = "Change display name";
         field_r = "Player";
     }

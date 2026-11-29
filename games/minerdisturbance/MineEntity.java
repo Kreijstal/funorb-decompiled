@@ -529,7 +529,7 @@ final class MineEntity {
             }
             if (sc.field_b &&
               MineGridAndClientState.field_b[this.field_n][this.field_p].field_V) {
-              ag.a(true, 1, 32 * this.field_p, 32 * this.field_n);
+              MineHintAndSpriteState.queueMineHintIfEligible(true, 1, 32 * this.field_p, 32 * this.field_n);
             }
             if (NanoFrameTimer.field_k == this.field_n &&
               this.field_p == hf.field_t &&
@@ -613,18 +613,18 @@ final class MineEntity {
           this.field_c = this.field_c + 1;
           if (sc.field_b &&
             MineGridAndClientState.field_b[this.field_n][this.field_p].field_V) {
-            ag.a(true, 32, this.field_p * 32, 32 * this.field_n);
+            MineHintAndSpriteState.queueMineHintIfEligible(true, 32, this.field_p * 32, 32 * this.field_n);
           }
           stackIn_10_0 = (120 >= MineGridAndClientState.field_b[this.field_n][this.field_p].field_i) ? 0 : 1;
           var2_int = stackIn_10_0;
           if (this.field_l > 32) {
             if (var2_int != 0 &&
               !this.field_e) {
-              ne.a(44, 58);
+              ne.playMineSound(44, 58);
             } else {
               if (var2_int == 0 &&
                 this.field_e) {
-                ne.a(45, 69);
+                ne.playMineSound(45, 69);
               }
             }
             this.field_l = 0;
@@ -858,7 +858,7 @@ final class MineEntity {
             }
             if (sc.field_b &&
               MineGridAndClientState.field_b[this.field_n][this.field_p].field_V) {
-              ag.a(true, 32, this.field_p * 32, 32 * this.field_n);
+              MineHintAndSpriteState.queueMineHintIfEligible(true, 32, this.field_p * 32, 32 * this.field_n);
             }
             if (this.field_n == NanoFrameTimer.field_k &&
               hf.field_t == this.field_p &&
@@ -1075,7 +1075,7 @@ final class MineEntity {
               var2_int = 1;
             }
           }
-          var3Lifetime1 = ne.a(false);
+          var3Lifetime1 = ne.getGameScoreMultiplier(false);
           if ((this.isGemstone((byte) 122) ||
             this.field_h >= 12) && this.field_h < 15) {
             if (12 <= this.field_h &&
@@ -1084,7 +1084,7 @@ final class MineEntity {
               var4Lifetime1 = -this.field_n + NanoFrameTimer.field_k;
               var5 = -this.field_p + hf.field_t;
               if (var4Lifetime1 * var4Lifetime1 + var5 * var5 < 25) {
-                ag.a(true, 13, 32 * this.field_p, this.field_n * 32);
+                MineHintAndSpriteState.queueMineHintIfEligible(true, 13, 32 * this.field_p, this.field_n * 32);
               }
             }
             if (this.field_n == NanoFrameTimer.field_k &&
@@ -1101,7 +1101,7 @@ final class MineEntity {
                 var4Lifetime1Lifetime1 = stackIn_196_0;
                 for (var5Lifetime8 = 0; var5Lifetime8 < 21; var5Lifetime8++) {
                   if ((var4Lifetime1Lifetime1 != 0 ||
-                    !fd.field_mb[var5Lifetime8]) && (var5Lifetime8 != 10 &&
+                    !WidgetStyleProperties.field_mb[var5Lifetime8]) && (var5Lifetime8 != 10 &&
                     12 != var5Lifetime8 &&
                     var5Lifetime8 != 13) && (var5Lifetime8 != 1 ||
                     qe.field_b[0]) && (var5Lifetime8 != 19 ||
@@ -1124,27 +1124,27 @@ final class MineEntity {
               }
               var4Lifetime1Lifetime1 = 0;
               if (0 == this.field_h) {
-                ne.a(12, 91);
+                ne.playMineSound(12, 91);
                 var4Lifetime1Lifetime1 = var3Lifetime1 * 100;
               }
               if (this.field_h == 1) {
                 var4Lifetime1Lifetime1 = 250 * var3Lifetime1;
-                ne.a(13, -124);
+                ne.playMineSound(13, -124);
               }
               if (2 == this.field_h) {
                 var4Lifetime1Lifetime1 = 500 * var3Lifetime1;
-                ne.a(14, -77);
+                ne.playMineSound(14, -77);
               }
               if (this.field_h == 3) {
-                ne.a(15, 98);
+                ne.playMineSound(15, 98);
                 var4Lifetime1Lifetime1 = var3Lifetime1 * 750;
               }
               if (this.field_h == 4) {
                 var4Lifetime1Lifetime1 = var3Lifetime1 * 2500;
-                ne.a(16, -69);
+                ne.playMineSound(16, -69);
               }
               if (this.field_h == 5) {
-                ne.a(61, -69);
+                ne.playMineSound(61, -69);
                 var4Lifetime1Lifetime1 = var3Lifetime1 * 1000;
               }
               if (ValidatedTextField.field_V) {
@@ -1256,7 +1256,7 @@ final class MineEntity {
                 var5Lifetime1 = stackIn_246_0;
                 if (this.field_l > 32) {
                   if (var5Lifetime1 != 0) {
-                    ne.a(BufferedSocket.a((byte) -73, 4) + 37, -96);
+                    ne.playMineSound(BufferedSocket.a((byte) -73, 4) + 37, -96);
                   }
                   this.field_l = -10;
                 }
@@ -1363,7 +1363,7 @@ final class MineEntity {
                         MidiPcmStream.field_X = MidiPcmStream.field_X + var15;
                       }
                     }
-                    ne.a(BufferedSocket.a((byte) -73, 4) + 37, 122);
+                    ne.playMineSound(BufferedSocket.a((byte) -73, 4) + 37, 122);
                     stackIn_320_0 = null;
                     return (MineEntity) (stackIn_320_0);
                   }
@@ -1385,7 +1385,7 @@ final class MineEntity {
               this.field_h = 8;
               this.field_b = 0;
               if (sc.field_b) {
-                ag.a(true, 11, this.field_p * 32, 32 * this.field_n);
+                MineHintAndSpriteState.queueMineHintIfEligible(true, 11, this.field_p * 32, 32 * this.field_n);
               }
               return this;
             }
@@ -1429,7 +1429,7 @@ final class MineEntity {
             }
             if (0 == this.field_g &&
               this.field_b > 250) {
-              ne.a(8, -74);
+              ne.playMineSound(8, -74);
               MouseWheelInput.field_b = true;
               if (this.field_h == 16) {
                 this.field_h = 6;
@@ -1533,7 +1533,7 @@ final class MineEntity {
                         MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_v = false;
                         MineTile.field_O.fillTileWithWater(var5Lifetime2, 4, var6Lifetime2);
                         if (sc.field_b) {
-                          ag.a(param0, 25, 32 * var6Lifetime2, var5Lifetime2 * 32);
+                          MineHintAndSpriteState.queueMineHintIfEligible(param0, 25, 32 * var6Lifetime2, var5Lifetime2 * 32);
                         }
                       }
                     } else {
@@ -1607,7 +1607,7 @@ final class MineEntity {
             this.field_b = this.field_b + 1;
             if (this.field_g == 0 &&
               this.field_b > 250) {
-              ne.a(8, 109);
+              ne.playMineSound(8, 109);
               this.field_b = 0;
               this.field_g = 1;
               var4Lifetime4 = 2;
@@ -1642,7 +1642,7 @@ final class MineEntity {
             this.field_b = this.field_b + 1;
             if (0 == this.field_g &&
               this.field_b > 250) {
-              ne.a(8, -115);
+              ne.playMineSound(8, -115);
               this.field_g = 1;
               this.field_b = 0;
               var4Lifetime5 = 2;
@@ -1678,7 +1678,7 @@ final class MineEntity {
             this.field_b = this.field_b + 1;
             if (this.field_g == 0 &&
               this.field_b > 250) {
-              ne.a(8, 120);
+              ne.playMineSound(8, 120);
               this.field_g = 1;
               this.field_b = 0;
               var4Lifetime6 = 2;
@@ -1713,12 +1713,12 @@ final class MineEntity {
           if (this.field_h == 20) {
             if (sc.field_b &&
               MineGridAndClientState.field_b[this.field_n][this.field_p].field_V) {
-              ag.a(param0, 26, 32 * this.field_p, this.field_n * 32);
+              MineHintAndSpriteState.queueMineHintIfEligible(param0, 26, 32 * this.field_p, this.field_n * 32);
             }
             this.field_b = this.field_b + 1;
             if (this.field_g == 0 &&
               this.field_b > 250) {
-              ne.a(33, -69);
+              ne.playMineSound(33, -69);
               this.field_g = 1;
               this.field_b = 0;
               var4Lifetime7 = NanoFrameTimer.field_k - this.field_n;
@@ -1821,7 +1821,7 @@ final class MineEntity {
               var4Lifetime8 = NanoFrameTimer.field_k - this.field_n;
               var5Lifetime7 = -this.field_p + hf.field_t;
               if (64 > var4Lifetime8 * var4Lifetime8 + var5Lifetime7 * var5Lifetime7) {
-                ag.a(param0, 21, this.field_p * 32, this.field_n * 32);
+                MineHintAndSpriteState.queueMineHintIfEligible(param0, 21, this.field_p * 32, this.field_n * 32);
               }
             }
           }

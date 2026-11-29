@@ -181,7 +181,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             var6.addActionButton(7, wb.field_q, -82);
           } else {
             if (4 == param1) {
-              var6.addActionButton(8, kd.field_e, -116);
+              var6.addActionButton(8, MembershipExpansionPanel.field_e, -116);
             } else {
               if (param1 != 6) {
                 if (param1 == 9) {
@@ -250,7 +250,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_K = false;
         if (this.field_nb) {
-          fd.a(true);
+          WidgetStyleProperties.a(true);
         } else {
           if (this.field_rb) {
             FullscreenNoticeType.a((byte) -127);

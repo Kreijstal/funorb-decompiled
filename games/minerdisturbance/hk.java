@@ -92,7 +92,7 @@ final class hk {
     }
 
     final static void a(byte param0) {
-        nb.field_i[AlphaWidgetContainer.field_J].c(-1, mc.field_w);
+        nb.field_i[AlphaWidgetContainer.field_J].initializeMenuSelection(-1, mc.field_w);
         if (param0 >= -117) {
           field_e = 125;
         }

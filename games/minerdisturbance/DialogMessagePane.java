@@ -9,7 +9,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
     private BitmapFont field_Q;
     static String field_K;
     static String field_O;
-    static fg[] field_S;
+    static CsvAndClientPacketSupport[] field_S;
     private String field_L;
     private ProgressMessageDialog field_J;
     static String field_I;
@@ -175,12 +175,12 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
 
     static {
         int var0 = 0;
-        field_S = new fg[255];
+        field_S = new CsvAndClientPacketSupport[255];
         field_O = "Ranking: Insipid Explorer";
         field_N = new int[4];
         field_K = "Need more lift? Grab this handy jetpack! Hold <img=25> and <img=17> to rocket into the skies! Comes with 2 year warantee to offset the volatile nature of the device.";
         for (var0 = 0; field_S.length > var0; var0++) {
-          field_S[var0] = new fg();
+          field_S[var0] = new CsvAndClientPacketSupport();
         }
         field_I = "Your email address is used to identify this account";
     }

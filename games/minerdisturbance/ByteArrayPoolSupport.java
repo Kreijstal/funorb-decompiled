@@ -228,7 +228,7 @@ final class ByteArrayPoolSupport {
         String stackIn_5_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          ag.field_d = param1;
+          MineHintAndSpriteState.field_d = param1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

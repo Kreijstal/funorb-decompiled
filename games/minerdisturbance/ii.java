@@ -67,7 +67,7 @@ final class ii {
             var2.drawSilhouette(-2, -2, 16777215);
             SoftwareRasterizer.blurRectangle(4, 4, 0, 0, 540, 140);
           }
-          lc.field_u.bindAsRenderTarget();
+          HighscoreRequest.field_u.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
           PlaceEffluviumOreEditorTool.b(true);
         } catch (RuntimeException runtimeException) {

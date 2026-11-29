@@ -137,17 +137,17 @@ final class oc extends hn {
             }
             if (0 <= var1_intLifetime1 &&
               var2 == 0) {
-              nb.field_i[var1_intLifetime1].c(-1, AlphaWidgetContainer.field_J);
-              nb.field_i[var1_intLifetime1].b((byte) -108);
+              nb.field_i[var1_intLifetime1].initializeMenuSelection(-1, AlphaWidgetContainer.field_J);
+              nb.field_i[var1_intLifetime1].resetMenuPage((byte) -108);
             }
           }
           if (AlphaWidgetContainer.field_J >= 0 &&
             var2 == 0) {
-            var3 = nb.field_i[AlphaWidgetContainer.field_J].b(8779);
+            var3 = nb.field_i[AlphaWidgetContainer.field_J].updateMenuPointerSelection(8779);
             if (-2 < var3) {
               if (var3 >= 0) {
-                nb.field_i[var3].c(-1, AlphaWidgetContainer.field_J);
-                nb.field_i[var3].b((byte) 55);
+                nb.field_i[var3].initializeMenuSelection(-1, AlphaWidgetContainer.field_J);
+                nb.field_i[var3].resetMenuPage((byte) 55);
               }
               var1_intLifetime1 = var3;
             }

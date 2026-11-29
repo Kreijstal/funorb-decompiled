@@ -106,7 +106,7 @@ final class PlaceGoldOreEditorTool implements MineEditorAction {
         return "Make Ore Gold";
     }
 
-    final static IndexedSprite[] a(String param0, String param1, ResourceArchive param2, int param3) {
+    final static IndexedSprite[] loadNamedIndexedSpriteFrames(String param0, String param1, ResourceArchive param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;

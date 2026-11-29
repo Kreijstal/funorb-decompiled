@@ -17,12 +17,12 @@ final class qa {
         sl var8 = new sl(param2, param6, param3, param0, param7, param1);
         if (param4 == 56) {
           MineEditorShortcut.field_v.addLast((byte) -98, var8);
-          fg.a((byte) 5, var8, param5);
+          CsvAndClientPacketSupport.a((byte) 5, var8, param5);
           return var8;
         }
         field_a = (PlatformTaskDispatcher) null;
         MineEditorShortcut.field_v.addLast((byte) -98, var8);
-        fg.a((byte) 5, var8, param5);
+        CsvAndClientPacketSupport.a((byte) 5, var8, param5);
         return var8;
     }
 

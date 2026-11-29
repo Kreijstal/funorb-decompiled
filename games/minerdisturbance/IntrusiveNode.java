@@ -66,10 +66,10 @@ class IntrusiveNode {
           return;
         }
         if (!ValidatedTextField.field_X[23]) {
-          ag.a(true, 23, -1, -1);
+          MineHintAndSpriteState.queueMineHintIfEligible(true, 23, -1, -1);
           return;
         }
-        ag.a(true, 22, -1, -1);
+        MineHintAndSpriteState.queueMineHintIfEligible(true, 22, -1, -1);
     }
 
     final void unlink(int param0) {

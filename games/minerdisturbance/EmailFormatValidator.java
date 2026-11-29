@@ -14,7 +14,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_9_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.getValidationStatus(param1, 5) == fg.field_d) {
+          if (this.getValidationStatus(param1, 5) == CsvAndClientPacketSupport.field_d) {
             stackIn_3_0 = hn.field_d;
             return stackIn_3_0;
           }
@@ -96,12 +96,12 @@ final class EmailFormatValidator extends TextFieldValidator {
         return nj.field_d;
     }
 
-    final ag getValidationStatus(String param0, int param1) {
+    final MineHintAndSpriteState getValidationStatus(String param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
-        ag stackIn_8_0 = null;
+        MineHintAndSpriteState stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -116,7 +116,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (var3_int != 0) {
             return sc.field_a;
           }
-          stackIn_8_0 = fg.field_d;
+          stackIn_8_0 = CsvAndClientPacketSupport.field_d;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -38,7 +38,7 @@ final class gn {
           byte[] var5 = (byte[]) null;
           gn.computeCrc32Prefix(-10, (byte[]) null, false);
         }
-        return lc.a(param2, 1, param1, param0, (byte) 127);
+        return HighscoreRequest.a(param2, 1, param1, param0, (byte) 127);
     }
 
     final static DisplayMode[] enumerateDisplayModes(int param0, PlatformTaskDispatcher param1) {

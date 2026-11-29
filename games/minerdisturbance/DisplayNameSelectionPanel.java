@@ -129,7 +129,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         field_I = null;
     }
 
-    final static String[] a(PacketBuffer param0, byte param1) {
+    final static String[] readCsvRow(PacketBuffer param0, byte param1) {
         int var4 = 0;
         IntrusiveDeque var2 = null;
         RuntimeException var2_ref = null;
@@ -345,7 +345,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private final boolean canSubmitDisplayName(byte param0) {
         if (param0 >= -13) {
           PacketBuffer var3 = (PacketBuffer) null;
-          DisplayNameSelectionPanel.a((PacketBuffer) null, (byte) 25);
+          DisplayNameSelectionPanel.readCsvRow((PacketBuffer) null, (byte) 25);
           if (this.isFieldValid(124, (FieldValidatorProvider) (this.field_N))) {
             return true;
           }
@@ -360,7 +360,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private final boolean isFieldValid(int param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        ag var4 = null;
+        MineHintAndSpriteState var4 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;

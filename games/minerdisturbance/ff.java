@@ -10,13 +10,13 @@ final class ff {
     static String field_e;
 
     final static void a(boolean param0) {
-        ml stackIn_18_0 = null;
+        MineMenuPage stackIn_18_0 = null;
         int stackIn_18_1 = 0;
         int stackIn_18_2 = 0;
         int stackIn_19_3;
         if (AlphaWidgetContainer.field_J > 11) {
           if (AlphaWidgetContainer.field_J < 9) {
-            nb.field_i[mc.field_w].b(tl.field_q, -22674, 0);
+            nb.field_i[mc.field_w].drawMenuPage(tl.field_q, -22674, 0);
             nj.a(!param0);
           } else {
             if (GzipDecompressor.field_b.field_K &&
@@ -40,7 +40,7 @@ final class ff {
           } else {
             stackIn_19_3 = EditableTextField.field_L;
           }
-          ((ml) (Object) stackIn_18_0).b(stackIn_18_1, stackIn_18_2, stackIn_19_3);
+          ((MineMenuPage) (Object) stackIn_18_0).drawMenuPage(stackIn_18_1, stackIn_18_2, stackIn_19_3);
         }
         if (param0) {
           ff.a(true);

@@ -212,7 +212,7 @@ final class ProxySocketConnector extends SocketConnector {
           ProxySocketConnector.b(-73);
         }
         pb.field_K = param1;
-        fg.field_b = param2;
+        CsvAndClientPacketSupport.field_b = param2;
         LabeledWidgetContainer.field_J = param3;
     }
 

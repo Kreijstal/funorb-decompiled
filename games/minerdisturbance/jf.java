@@ -8,7 +8,7 @@ final class jf {
     private boolean field_d;
     private String field_c;
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, byte param2, ResourceArchive param3) {
+    final static void loadSharedInterfaceAssets(ResourceArchive param0, ResourceArchive param1, byte param2, ResourceArchive param3) {
         IndexedSprite[] var14 = null;
         int var11_int = 0;
         int var8 = 0;
@@ -26,7 +26,7 @@ final class jf {
         Bzip2State.field_g = (BitmapFont) ((Object) oc.a(param3, (byte) 125, "commonui", "arezzo14bold", param0));
         Sprite var17 = new Sprite(param1.getFileByName("", param2 ^ 18, "button.gif"), (java.awt.Component) ((Object) ef.field_c));
         pb.a("commonui", param0, "dropdown", (byte) -77);
-        IndexedSprite[] var5 = PlaceGoldOreEditorTool.a("screen_options", "commonui", param0, 1);
+        IndexedSprite[] var5 = PlaceGoldOreEditorTool.loadNamedIndexedSpriteFrames("screen_options", "commonui", param0, 1);
         DequeWidgetContainer.field_F = new IndexedSprite[4];
         kc.field_f = new IndexedSprite[4];
         qe.field_c = new IndexedSprite[4];

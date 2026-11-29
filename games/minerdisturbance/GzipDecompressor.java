@@ -48,14 +48,14 @@ final class GzipDecompressor {
           var6 < 50) {
           if (var6 >= 20) {
             if (var6 < 30) {
-              lc.field_u.drawAdditive(var3, var4, 256);
+              HighscoreRequest.field_u.drawAdditive(var3, var4, 256);
             } else {
               var7 = (50 - var6) * 256 / 20;
-              lc.field_u.drawAdditive(var3, var4, var7);
+              HighscoreRequest.field_u.drawAdditive(var3, var4, var7);
             }
           } else {
             var7 = 256 * var6 / 20;
-            lc.field_u.drawAdditive(var3, var4, var7);
+            HighscoreRequest.field_u.drawAdditive(var3, var4, var7);
           }
         }
         if (param0 != 10853) {

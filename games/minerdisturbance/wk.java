@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class wk {
-    static kd field_a;
+    static MembershipExpansionPanel field_a;
     static ResourceArchive field_c;
     static String field_d;
     static String field_b;

@@ -24,7 +24,7 @@ final class ne extends InteractiveWidget {
         }
     }
 
-    final static int a(boolean param0) {
+    final static int getGameScoreMultiplier(boolean param0) {
         if (param0) {
           field_R = (String[]) null;
           return -1422590333 ^ PlaceMythEditorTool.field_b;
@@ -49,7 +49,7 @@ final class ne extends InteractiveWidget {
               var2 = param0.getDocumentBase().getFile();
               var3 = var2.indexOf('?');
               if (param1 != 30433) {
-                ne.a(false);
+                ne.getGameScoreMultiplier(false);
               }
               var4 = "reload.ws";
               if (var3 >= 0) {
@@ -91,8 +91,8 @@ final class ne extends InteractiveWidget {
         return this.field_N;
     }
 
-    final static void a(int param0, int param1) {
-        ConfirmedEmailAvailabilityValidator.a(128, param0, oc.field_f, 4);
+    final static void playMineSound(int param0, int param1) {
+        ConfirmedEmailAvailabilityValidator.playMineSoundWithPan(128, param0, oc.field_f, 4);
         int var2 = 45 % ((-17 - param1) / 46);
     }
 
@@ -234,7 +234,7 @@ final class ne extends InteractiveWidget {
               (param3 < -3)) {
               break scanLoop1;
             }
-            ne.a(false);
+            ne.getGameScoreMultiplier(false);
             break;
           }
           param2.position = var4_int;

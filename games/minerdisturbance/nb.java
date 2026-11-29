@@ -11,7 +11,7 @@ final class nb {
     private int field_k;
     private int field_c;
     Sprite field_e;
-    static ml[] field_i;
+    static MineMenuPage[] field_i;
     private int field_j;
     Sprite[] field_d;
 
@@ -19,7 +19,7 @@ final class nb {
         int var3 = 0;
         int var4 = 0;
         wb var5 = null;
-        lc var6 = null;
+        HighscoreRequest var6 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var4 = MinerDisturbance.field_ab;
@@ -30,10 +30,10 @@ final class nb {
             var5 = (wb) (hj.field_k.nextForward((byte) 56));
           }
           var3 = -120 % ((14 - param0) / 44);
-          var6 = (lc) (sj.field_g.beginForward(77));
+          var6 = (HighscoreRequest) (sj.field_g.beginForward(77));
           while (var6 != null) {
-            lc.a((byte) 126, param1, var6);
-            var6 = (lc) (sj.field_g.nextForward((byte) 56));
+            HighscoreRequest.writeHighscoreRequestPacket((byte) 126, param1, var6);
+            var6 = (HighscoreRequest) (sj.field_g.nextForward((byte) 56));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

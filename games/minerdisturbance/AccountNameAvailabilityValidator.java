@@ -98,14 +98,14 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         this.nameAvailable = false;
     }
 
-    final ag getValidationStatus(String param0, int param1) {
+    final MineHintAndSpriteState getValidationStatus(String param0, int param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         CharSequence var4 = null;
-        ag stackIn_2_0 = null;
-        ag stackIn_9_0 = null;
-        ag stackIn_13_0 = null;
-        ag stackIn_17_0 = null;
+        MineHintAndSpriteState stackIn_2_0 = null;
+        MineHintAndSpriteState stackIn_9_0 = null;
+        MineHintAndSpriteState stackIn_13_0 = null;
+        MineHintAndSpriteState stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -113,7 +113,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param0);
           if (!ra.a((byte) -38, var4)) {
-            stackIn_2_0 = fg.field_d;
+            stackIn_2_0 = CsvAndClientPacketSupport.field_d;
             return stackIn_2_0;
           }
           if (!param0.equals(this.checkedName)) {
@@ -128,13 +128,13 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
           }
           if (param1 != 5) {
-            stackIn_13_0 = (ag) null;
+            stackIn_13_0 = (MineHintAndSpriteState) null;
             return stackIn_13_0;
           }
           if (this.nameAvailable) {
             stackIn_17_0 = sc.field_a;
           } else {
-            stackIn_17_0 = fg.field_d;
+            stackIn_17_0 = CsvAndClientPacketSupport.field_d;
           }
           return stackIn_17_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -49,12 +49,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_j.getValidationStatus(param1, 5) == fg.field_d) {
+          if (this.field_j.getValidationStatus(param1, 5) == CsvAndClientPacketSupport.field_d) {
             stackIn_2_0 = this.field_j.getValidationMessage((byte) 122, param1);
             return stackIn_2_0;
           }
           var3_int = 71 / ((param0 - 49) / 56);
-          if (this.getValidationStatus(param1, 5) != fg.field_d) {
+          if (this.getValidationStatus(param1, 5) != CsvAndClientPacketSupport.field_d) {
             stackIn_7_0 = c.field_b;
             return stackIn_7_0;
           }
@@ -85,24 +85,24 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final ag getValidationStatus(String param0, int param1) {
+    final MineHintAndSpriteState getValidationStatus(String param0, int param1) {
         jf var3 = null;
         RuntimeException var3_ref = null;
-        ag stackIn_3_0 = null;
-        ag stackIn_6_0 = null;
-        ag stackIn_11_0 = null;
-        ag stackIn_16_0 = null;
+        MineHintAndSpriteState stackIn_3_0 = null;
+        MineHintAndSpriteState stackIn_6_0 = null;
+        MineHintAndSpriteState stackIn_11_0 = null;
+        MineHintAndSpriteState stackIn_16_0 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_j.getValidationStatus(param0, param1 + 0) == fg.field_d) {
-            stackIn_3_0 = fg.field_d;
+          if (this.field_j.getValidationStatus(param0, param1 + 0) == CsvAndClientPacketSupport.field_d) {
+            stackIn_3_0 = CsvAndClientPacketSupport.field_d;
             return stackIn_3_0;
           }
           if (param1 != 5) {
-            stackIn_6_0 = (ag) null;
+            stackIn_6_0 = (MineHintAndSpriteState) null;
             return stackIn_6_0;
           }
           if (!param0.equals(this.field_l)) {
@@ -117,7 +117,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (this.field_m) {
             stackIn_16_0 = sc.field_a;
           } else {
-            stackIn_16_0 = fg.field_d;
+            stackIn_16_0 = CsvAndClientPacketSupport.field_d;
           }
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -134,7 +134,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void playMineSoundWithPan(int param0, int param1, int param2, int param3) {
         RuntimeException decompiledCaughtException = null;
         int var4_int = 0;
         RuntimeException var4 = null;
@@ -224,7 +224,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (param3 == 4) {
             return;
           }
-          ConfirmedEmailAvailabilityValidator.a(-80, -28, -12, -111);
+          ConfirmedEmailAvailabilityValidator.playMineSoundWithPan(-80, -28, -12, -111);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -235,7 +235,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
 
     final static void a(int param0, int param1) {
         GrowableIntArray.field_f = StripedProgressWidget.field_J[param1];
-        ge.field_d = kd.field_k[param1];
+        ge.field_d = MembershipExpansionPanel.field_k[param1];
         ProxySocketConnector.field_g = ra.field_e[param1];
         if (param0 < 77) {
           field_i = (String) null;

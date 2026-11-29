@@ -24,7 +24,7 @@ final class rf {
             stackIn_4_0 = null;
             return (AccountServiceResult) (stackIn_4_0);
           }
-          if (AccountRequestState.field_h == kd.field_p &&
+          if (AccountRequestState.field_h == MembershipExpansionPanel.field_p &&
             param1.equals(ProxySocketConnector.field_m)) {
             AccountRequestState.field_h = mc.field_t;
             stackIn_11_0 = IterableNodeHashTable.field_d;

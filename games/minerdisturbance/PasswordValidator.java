@@ -111,15 +111,15 @@ final class PasswordValidator extends TextFieldValidator {
 
     final static String formatCookieExpiryDate(long param0, int param1) {
         int var9 = 0;
-        fg.field_h.setTime(new Date(param0));
-        int var3 = fg.field_h.get(7);
-        int var4 = fg.field_h.get(5);
-        int var5 = fg.field_h.get(2);
-        int var6 = fg.field_h.get(1);
-        int var7 = fg.field_h.get(11);
-        int var8 = fg.field_h.get(12);
+        CsvAndClientPacketSupport.field_h.setTime(new Date(param0));
+        int var3 = CsvAndClientPacketSupport.field_h.get(7);
+        int var4 = CsvAndClientPacketSupport.field_h.get(5);
+        int var5 = CsvAndClientPacketSupport.field_h.get(2);
+        int var6 = CsvAndClientPacketSupport.field_h.get(1);
+        int var7 = CsvAndClientPacketSupport.field_h.get(11);
+        int var8 = CsvAndClientPacketSupport.field_h.get(12);
         if (param1 <= -123) {
-          var9 = fg.field_h.get(13);
+          var9 = CsvAndClientPacketSupport.field_h.get(13);
           return ValidationStatusWidget.field_P[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + SocketArchiveNetworkClient.field_w[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
         }
         return (String) null;
@@ -135,15 +135,15 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final ag getValidationStatus(String param0, int param1) {
+    final MineHintAndSpriteState getValidationStatus(String param0, int param1) {
         boolean discarded$1 = false;
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
         String var5 = null;
-        ag stackIn_2_0 = null;
-        ag stackIn_5_0 = null;
-        ag stackIn_11_0 = null;
+        MineHintAndSpriteState stackIn_2_0 = null;
+        MineHintAndSpriteState stackIn_5_0 = null;
+        MineHintAndSpriteState stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -152,11 +152,11 @@ final class PasswordValidator extends TextFieldValidator {
           var3 = this.field_j.field_s.toLowerCase();
           var4 = param0.toLowerCase();
           if (var4.length() == 0) {
-            stackIn_2_0 = fg.field_d;
+            stackIn_2_0 = CsvAndClientPacketSupport.field_d;
             return stackIn_2_0;
           }
           if (!td.a(var3, (byte) -76, var4)) {
-            stackIn_5_0 = fg.field_d;
+            stackIn_5_0 = CsvAndClientPacketSupport.field_d;
             return stackIn_5_0;
           }
           if (param1 != 5) {
@@ -166,7 +166,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (!this.containsEmailComponent(0, param0)) {
             return sc.field_a;
           }
-          stackIn_11_0 = fg.field_d;
+          stackIn_11_0 = CsvAndClientPacketSupport.field_d;
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

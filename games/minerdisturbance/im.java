@@ -56,7 +56,7 @@ final class im {
               for (var5_int = 0; PlaceRockEditorTool.field_d > var5_int; var5_int++) {
                 kj.field_a.payload[var5_int] = var4_ref_jn.field_s[var5_int];
               }
-              lc.field_s = rd.field_a;
+              HighscoreRequest.field_s = rd.field_a;
               rd.field_a = ud.field_a;
               ud.field_a = AlphaWidgetContainer.field_K;
               AlphaWidgetContainer.field_K = var4_ref_jn.field_q;
@@ -77,7 +77,7 @@ final class im {
               return false;
             }
             if (0 == SecondaryNodeDeque.field_f) {
-              lc.field_s = rd.field_a;
+              HighscoreRequest.field_s = rd.field_a;
               rd.field_a = ud.field_a;
               ud.field_a = AlphaWidgetContainer.field_K;
               AlphaWidgetContainer.field_K = qh.field_a;

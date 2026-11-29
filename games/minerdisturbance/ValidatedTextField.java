@@ -4,7 +4,7 @@
 import java.util.*;
 
 final class ValidatedTextField extends EditableTextField implements FieldValidatorProvider {
-    static ag field_W;
+    static MineHintAndSpriteState field_W;
     static boolean field_V;
     static boolean[] field_X;
     static ArchiveSourceManager field_U;
@@ -225,7 +225,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (param0 == -27867) {
           return this.field_n;
         }
-        field_W = (ag) null;
+        field_W = (MineHintAndSpriteState) null;
         return this.field_n;
     }
 
@@ -245,7 +245,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     }
 
     static {
-        field_W = new ag();
+        field_W = new MineHintAndSpriteState();
         field_X = new boolean[35];
     }
 }

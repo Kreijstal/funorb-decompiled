@@ -225,7 +225,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (PlaceGoldOreEditorTool.field_f != -1 &&
             PlaceGoldOreEditorTool.field_f != 0) {
             PlaceGoldOreEditorTool.field_f = -1;
-            ql.a(-78);
+            MineDepthProfile.a(-78);
           }
         }
         if (PlaceGoldOreEditorTool.field_f == 0 &&
@@ -305,7 +305,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (af.field_u == 11) {
           if (fh.field_c != null && (!fh.field_c.ensureIndexLoaded((byte) 84) ||
             !fh.field_c.tryLoadAllGroups(-1))) {
-            pa.a(true, ValidationStatusIcon.a(ge.field_d, ProxySocketConnector.field_g, false, fh.field_c), 0.0f);
+            pa.setStartupProgress(true, ValidationStatusIcon.a(ge.field_d, ProxySocketConnector.field_g, false, fh.field_c), 0.0f);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -322,7 +322,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (null != qg.field_d) {
             stackIn_130_0 = (!qg.field_d.a(true)) ? 0 : 1;
             var3Lifetime2 = stackIn_130_0;
-            pa.a(true, qg.field_d.field_g, qg.field_d.field_c);
+            pa.setStartupProgress(true, qg.field_d.field_g, qg.field_d.field_c);
           }
           if (var3Lifetime2 != 0) {
             af.field_u = 20;
@@ -605,7 +605,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (PlaceGoldOreEditorTool.field_f != -1 &&
               PlaceGoldOreEditorTool.field_f != 0) {
               PlaceGoldOreEditorTool.field_f = -1;
-              ql.a(-93);
+              MineDepthProfile.a(-93);
             }
             if (param1) {
               nd.field_e = false;
@@ -724,7 +724,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             dk.a(22288);
           } else {
             if (var2 == 2) {
-              fn.a(0);
+              fn.readHighscoreResponse(0);
             } else {
               if (3 != var2) {
                 if (var2 == 4) {

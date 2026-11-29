@@ -3,7 +3,7 @@
  */
 final class sc {
     static int field_c;
-    static ag field_a;
+    static MineHintAndSpriteState field_a;
     static int field_d;
     static boolean field_b;
 
@@ -132,6 +132,6 @@ final class sc {
 
     static {
         field_b = true;
-        field_a = new ag();
+        field_a = new MineHintAndSpriteState();
     }
 }

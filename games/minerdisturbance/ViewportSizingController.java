@@ -50,7 +50,7 @@ final class ViewportSizingController {
         FullscreenFocusCanvas var2 = null;
         FullscreenFocusCanvas var2Lifetime1;
         if (param0 == -70) {
-          this.field_e = ml.field_a;
+          this.field_e = MineMenuPage.field_a;
           this.field_q = nk.field_x;
           this.field_l.resizeViewport(this.field_j, (byte) -53, this.field_u);
           fa.field_a = false;
@@ -61,7 +61,7 @@ final class ViewportSizingController {
           return var2;
         }
         this.applyAdaptiveSize(71);
-        this.field_e = ml.field_a;
+        this.field_e = MineMenuPage.field_a;
         this.field_q = nk.field_x;
         this.field_l.resizeViewport(this.field_j, (byte) -53, this.field_u);
         fa.field_a = false;
@@ -149,7 +149,7 @@ final class ViewportSizingController {
           if (nk.field_x != var2) {
             this.field_l.resizeViewport(var3, (byte) -82, var2);
           } else {
-            if (ml.field_a != var3) {
+            if (MineMenuPage.field_a != var3) {
               this.field_l.resizeViewport(var3, (byte) -82, var2);
             }
           }
@@ -180,7 +180,7 @@ final class ViewportSizingController {
               if (nk.field_x != var2) {
                 this.field_l.resizeViewport(var3Lifetime1, (byte) -82, var2);
               } else {
-                if (ml.field_a != var3Lifetime1) {
+                if (MineMenuPage.field_a != var3Lifetime1) {
                   this.field_l.resizeViewport(var3Lifetime1, (byte) -82, var2);
                 }
               }
@@ -200,7 +200,7 @@ final class ViewportSizingController {
             if (nk.field_x != var2) {
               this.field_l.resizeViewport(var3Lifetime1, (byte) -82, var2);
             } else {
-              if (ml.field_a != var3Lifetime1) {
+              if (MineMenuPage.field_a != var3Lifetime1) {
                 this.field_l.resizeViewport(var3Lifetime1, (byte) -82, var2);
               }
             }
@@ -216,7 +216,7 @@ final class ViewportSizingController {
           if (var4Lifetime2 > var2) {
             var3Lifetime1 = (int)((float)var2 / this.field_i);
             if (nk.field_x == var2 &&
-              ml.field_a == var3Lifetime1) {
+              MineMenuPage.field_a == var3Lifetime1) {
               if (this.field_r <= 0) {
                 return;
               }
@@ -236,7 +236,7 @@ final class ViewportSizingController {
         if (nk.field_x != var2) {
           this.field_l.resizeViewport(var3Lifetime1, (byte) -82, var2);
         } else {
-          if (ml.field_a != var3Lifetime1) {
+          if (MineMenuPage.field_a != var3Lifetime1) {
             this.field_l.resizeViewport(var3Lifetime1, (byte) -82, var2);
           }
         }
@@ -279,7 +279,7 @@ final class ViewportSizingController {
             }
           }
           if (this.field_o == nk.field_x &&
-            ml.field_a == this.field_t) {
+            MineMenuPage.field_a == this.field_t) {
             return;
           }
           this.field_l.resizeViewport(this.field_t, (byte) -27, this.field_o);
@@ -297,7 +297,7 @@ final class ViewportSizingController {
           if (this.field_o != nk.field_x) {
             this.field_l.resizeViewport(this.field_t, (byte) -27, this.field_o);
           } else {
-            if (ml.field_a != this.field_t) {
+            if (MineMenuPage.field_a != this.field_t) {
               this.field_l.resizeViewport(this.field_t, (byte) -27, this.field_o);
             }
           }

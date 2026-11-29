@@ -91,7 +91,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
         int var5 = (this.field_v >> 1) + this.field_u + param1;
         int var6 = (this.field_q >> 1) + (this.field_t + param2);
-        ag var8 = this.field_I.getValidationStatus(24595);
+        MineHintAndSpriteState var8 = this.field_I.getValidationStatus(24595);
         if (MenuSelectionInput.field_f == var8) {
           var15 = AccountServiceResult.field_g[0];
           var9 = var15.field_x << 1;
@@ -162,7 +162,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           ha.field_d.drawAdditive(var5 - var16.field_x, var6 - var16.field_A, 256);
           return;
         }
-        if (var8 == fg.field_d) {
+        if (var8 == CsvAndClientPacketSupport.field_d) {
           var13 = AccountServiceResult.field_g[2];
           var13.drawAdditive(-(var13.field_y >> 1) + var5, -(var13.field_C >> 1) + var6, 256);
           return;

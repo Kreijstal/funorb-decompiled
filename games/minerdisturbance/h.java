@@ -301,7 +301,7 @@ final class h {
           }
           var2 = var10.readUnsignedByte((byte) -54);
           if (0 == var2) {
-            var9 = (af) (ag.field_b.beginForward(108));
+            var9 = (af) (MineHintAndSpriteState.field_b.beginForward(108));
             if (var9 == null) {
               si.a(-37);
               return;

@@ -3,8 +3,8 @@
  */
 import java.util.*;
 
-final class fg {
-    static ag field_d;
+final class CsvAndClientPacketSupport {
+    static MineHintAndSpriteState field_d;
     static Calendar field_h;
     static String field_e;
     String field_f;
@@ -20,7 +20,7 @@ final class fg {
         PacketBuffer var3;
         if (param0 != -1975005818) {
           var3 = (PacketBuffer) null;
-          fg.readPackedScoreRow((byte) -41, (PacketBuffer) null);
+          CsvAndClientPacketSupport.readPackedScoreRow((byte) -41, (PacketBuffer) null);
           if (param1 < 48) {
             if (param1 >= 65 &&
               90 >= param1) {
@@ -111,7 +111,7 @@ final class fg {
         }
     }
 
-    final static String[][] a(int param0, PacketBuffer param1) {
+    final static String[][] parseCsvTable(int param0, PacketBuffer param1) {
         int var4 = 0;
         IntrusiveDeque var2 = null;
         RuntimeException var2_ref = null;
@@ -125,11 +125,11 @@ final class fg {
         var5 = MinerDisturbance.field_ab;
         try {
           if (param0 != 65) {
-            fg.a(-58);
+            CsvAndClientPacketSupport.a(-58);
           }
           var2 = new IntrusiveDeque();
           while (param1.payload.length > param1.position) {
-            var2.addLast((byte) -124, new fn(DisplayNameSelectionPanel.a(param1, (byte) -101)));
+            var2.addLast((byte) -124, new fn(DisplayNameSelectionPanel.readCsvRow(param1, (byte) -101)));
           }
           var3 = new String[var2.size((byte) -119)][];
           for (var4 = 0; var3.length > var4; var4++) {
@@ -186,7 +186,7 @@ final class fg {
           return;
         }
         sl var2 = (sl) null;
-        fg.a((byte) 10, (sl) null, 95);
+        CsvAndClientPacketSupport.a((byte) 10, (sl) null, 95);
         field_c = null;
         field_d = null;
         field_h = null;
@@ -194,7 +194,7 @@ final class fg {
     }
 
     static {
-        field_d = new ag();
+        field_d = new MineHintAndSpriteState();
         field_e = "Hydraulic fist: Gives strength to push rock.";
         field_h = Calendar.getInstance(TimeZone.getTimeZone("GMT"));
     }

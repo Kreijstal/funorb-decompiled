@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class sn {
-    static lc[] field_b;
+    static HighscoreRequest[] field_b;
     static String field_e;
     static int field_d;
     static CipherPacketBuffer field_c;
@@ -86,7 +86,7 @@ final class sn {
     }
 
     static {
-        field_b = new lc[2];
+        field_b = new HighscoreRequest[2];
         field_e = "PER MONTH";
     }
 }

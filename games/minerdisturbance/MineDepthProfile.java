@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ql {
+final class MineDepthProfile {
     static BinaryBitmapFont field_m;
     boolean field_h;
     int field_l;
@@ -21,11 +21,11 @@ final class ql {
     public static void clearStaticReferences(int param0) {
         field_m = null;
         if (param0 != 0) {
-          ql.clearStaticReferences(70);
+          MineDepthProfile.clearStaticReferences(70);
         }
     }
 
-    final static boolean a(CipherPacketBuffer param0, byte param1) {
+    final static boolean readBooleanBit(CipherPacketBuffer param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -59,12 +59,12 @@ final class ql {
           return;
         }
         CipherPacketBuffer var2 = (CipherPacketBuffer) null;
-        ql.a((CipherPacketBuffer) null, (byte) 45);
+        MineDepthProfile.readBooleanBit((CipherPacketBuffer) null, (byte) 45);
         CenterCameraOnMinerAction.field_c.field_o = 0;
         CenterCameraOnMinerAction.field_c.field_j = 0;
     }
 
-    final static EmailValidationError a(boolean param0, String param1) {
+    final static EmailValidationError rejectNumericEmailDomainSuffix(boolean param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -114,7 +114,7 @@ final class ql {
         }
     }
 
-    final static int[] a(int param0, int param1, int param2) {
+    final static int[] buildFixedPointRotationMatrix(int param0, int param1, int param2) {
         int var9 = 0;
         int var10 = 0;
         int var3 = DiskCacheWorker.sampleFixedPointSine(param0, (byte) -128);
@@ -128,13 +128,13 @@ final class ql {
           var10 = (int)((long)var6 * (long)var4 >> 16);
           return new int[]{0, 0, 0, var6, 0, var5, var7, var4, -var8, -var9, var3, var10};
         }
-        ql.clearStaticReferences(-98);
+        MineDepthProfile.clearStaticReferences(-98);
         var9 = (int)((long)var5 * (long)var4 >> 16);
         var10 = (int)((long)var6 * (long)var4 >> 16);
         return new int[]{0, 0, 0, var6, 0, var5, var7, var4, -var8, -var9, var3, var10};
     }
 
-    ql() {
+    MineDepthProfile() {
         this.field_o = new int[6];
     }
 

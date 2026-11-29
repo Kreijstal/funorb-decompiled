@@ -174,7 +174,7 @@ final class MineFluidGrid {
                   if (sc.field_b &&
                     !ByteStorage.a(6, 11764) &&
                     var13 < 40) {
-                    ag.a(true, 6, 8 * var6, var8 * 8);
+                    MineHintAndSpriteState.queueMineHintIfEligible(true, 6, 8 * var6, var8 * 8);
                   }
                   var14 = 0;
                   while (var21.length > var14) {
@@ -406,7 +406,7 @@ final class MineFluidGrid {
                 var12Lifetime1 = 255;
               }
             }
-            ConfirmedEmailAvailabilityValidator.a(var12Lifetime1, 47, var9Lifetime2, 4);
+            ConfirmedEmailAvailabilityValidator.playMineSoundWithPan(var12Lifetime1, 47, var9Lifetime2, 4);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -659,7 +659,7 @@ final class MineFluidGrid {
         if (Character.isISOControl(param1)) {
           return false;
         }
-        if (fg.isAsciiLetterOrDigit(-1975005818, param1)) {
+        if (CsvAndClientPacketSupport.isAsciiLetterOrDigit(-1975005818, param1)) {
           return true;
         }
         if (45 != param1 &&
@@ -1368,7 +1368,7 @@ final class MineFluidGrid {
               } else {
                 var15Lifetime1 = 0;
               }
-              ConfirmedEmailAvailabilityValidator.a(var15Lifetime1, 46, var12Lifetime1Lifetime1, 4);
+              ConfirmedEmailAvailabilityValidator.playMineSoundWithPan(var15Lifetime1, 46, var12Lifetime1Lifetime1, 4);
             }
             return;
           }

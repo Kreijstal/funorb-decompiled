@@ -51,20 +51,20 @@ final class cm extends IntrusiveNode {
           if (param4) {
             var6 = var6 | 8;
           }
-          if (ag.field_d != null) {
+          if (MineHintAndSpriteState.field_d != null) {
             var6 = var6 | 16;
           }
           sn.field_c.writeByte(var6, 25564);
           if (param0 != 6) {
             return;
           }
-          var7 = ag.readSavedAppletSettings(RichTextLayout.c(-90), true);
+          var7 = MineHintAndSpriteState.readSavedAppletSettings(RichTextLayout.c(-90), true);
           if (var7 == null) {
             var7 = "";
           }
           sn.field_c.writeString(23446, var7);
-          if (null != ag.field_d) {
-            sn.field_c.writePrefixedString(8, ag.field_d);
+          if (null != MineHintAndSpriteState.field_d) {
+            sn.field_c.writePrefixedString(8, MineHintAndSpriteState.field_d);
           }
           MatchingFieldValidator.a(kc.field_b, param0 - 108, rf.field_c, ph.field_g, sn.field_c);
           sn.field_c.backpatchShortLength(sn.field_c.position - var5_int, param0 - 506270862);

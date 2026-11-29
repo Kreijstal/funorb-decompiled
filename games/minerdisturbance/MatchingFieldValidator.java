@@ -7,12 +7,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
     static bg field_l;
     private EditableTextField field_i;
 
-    final ag getValidationStatus(String param0, int param1) {
+    final MineHintAndSpriteState getValidationStatus(String param0, int param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
         PacketBuffer var4 = null;
-        ag stackIn_4_0 = null;
-        ag stackIn_10_0 = null;
+        MineHintAndSpriteState stackIn_4_0 = null;
+        MineHintAndSpriteState stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -22,7 +22,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             var3 = ((FieldValidatorProvider) ((Object) this.field_i)).getFieldValidator(35);
             if (var3 != null &&
               var3.getValidationStatus(24595) != sc.field_a) {
-              stackIn_4_0 = fg.field_d;
+              stackIn_4_0 = CsvAndClientPacketSupport.field_d;
               return stackIn_4_0;
             }
           }
@@ -31,7 +31,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             MatchingFieldValidator.a((java.math.BigInteger) null, 33, (PacketBuffer) null, (java.math.BigInteger) null, (PacketBuffer) null);
           }
           if (!param0.equals(this.field_i.field_s)) {
-            stackIn_10_0 = fg.field_d;
+            stackIn_10_0 = CsvAndClientPacketSupport.field_d;
           } else {
             stackIn_10_0 = sc.field_a;
           }

@@ -100,7 +100,7 @@ final class mc {
               this.field_j[7] = 2;
               this.field_j[3] = 2;
               var7[16] = false;
-              ne.a(2, param1 + 76);
+              ne.playMineSound(2, param1 + 76);
               return;
             }
           } else {
@@ -126,7 +126,7 @@ final class mc {
               this.field_j[0] = 2;
               var4 = 1;
               var7[3] = false;
-              ne.a(2, 39);
+              ne.playMineSound(2, 39);
               return;
             }
           }
@@ -226,19 +226,19 @@ final class mc {
             if (param2 == 12) {
               if (!qe.field_b[12]) {
                 if (var5Lifetime2 != 0) {
-                  kj.a(ne.a(false) * 2, -22156);
+                  kj.a(ne.getGameScoreMultiplier(false) * 2, -22156);
                 }
               } else {
-                kj.a(ne.a(false) / 2, -22156);
+                kj.a(ne.getGameScoreMultiplier(false) / 2, -22156);
               }
             } else {
               if (param2 == 13) {
                 if (!qe.field_b[13]) {
                   if (var5Lifetime2 != 0) {
-                    kj.a(3 * ne.a(false), -22156);
+                    kj.a(3 * ne.getGameScoreMultiplier(false), -22156);
                   }
                 } else {
-                  kj.a(ne.a(false) / 3, -22156);
+                  kj.a(ne.getGameScoreMultiplier(false) / 3, -22156);
                 }
               }
             }
@@ -262,7 +262,7 @@ final class mc {
             this.field_j[param2] = 2;
           }
         }
-        ne.a(2, 63);
+        ne.playMineSound(2, 63);
     }
 
     private final void a(boolean param0, byte param1, String param2, int param3, boolean param4, boolean param5, boolean param6, int param7) {
@@ -377,17 +377,17 @@ final class mc {
         }
         if (qe.field_b[12] &&
           qe.field_b[13]) {
-          if (ne.a(false) != 6) {
+          if (ne.getGameScoreMultiplier(false) != 6) {
             kj.a(6, -22156);
           }
         } else {
           if (!qe.field_b[12]) {
             if (qe.field_b[13] &&
-              ne.a(false) != 3) {
+              ne.getGameScoreMultiplier(false) != 3) {
               kj.a(3, -22156);
             }
           } else {
-            if (2 != ne.a(false)) {
+            if (2 != ne.getGameScoreMultiplier(false)) {
               kj.a(2, param0 ^ 22157);
             }
           }
@@ -547,9 +547,9 @@ final class mc {
                     var9 = 1;
                     this.field_a = -5;
                     if ((!(param3 <= 39)) &&
-                      (!(param3 >= kd.field_r.field_x + 39)) &&
+                      (!(param3 >= MembershipExpansionPanel.field_r.field_x + 39)) &&
                       (!(315 >= param2)) &&
-                      (!(param2 >= 315 + kd.field_r.field_A))) {
+                      (!(param2 >= 315 + MembershipExpansionPanel.field_r.field_A))) {
                       this.field_a = -2;
                       var9 = 1;
                     }
@@ -559,9 +559,9 @@ final class mc {
               }
             }
             if ((decompiledFrameRemainder0) && (param3 > 39 &&
-              param3 < kd.field_r.field_x + 39 &&
+              param3 < MembershipExpansionPanel.field_r.field_x + 39 &&
               315 < param2 &&
-              param2 < 315 + kd.field_r.field_A)) {
+              param2 < 315 + MembershipExpansionPanel.field_r.field_A)) {
               this.field_a = -2;
               var9 = 1;
             }
@@ -589,7 +589,7 @@ final class mc {
             } else {
               this.field_p[var12Lifetime1] = this.field_p[var12Lifetime1] - 8;
               if (var12Lifetime1 == 21) {
-                if (this.field_p[var12Lifetime1] <= -kd.field_r.field_x) {
+                if (this.field_p[var12Lifetime1] <= -MembershipExpansionPanel.field_r.field_x) {
                   this.field_j[var12Lifetime1] = 1;
                   stackIn_130_0 = this.field_i;
                   stackIn_130_1 = var12Lifetime1;
@@ -1020,24 +1020,24 @@ final class mc {
         }
         var9 = PrintMineValueAction.field_a;
         this.field_r.bindAsRenderTarget();
-        kd.field_r.drawOpaque(0, 0);
+        MembershipExpansionPanel.field_r.drawOpaque(0, 0);
         var10Lifetime2 = 3 + (var9.field_E + var9.field_I);
-        var9.drawParagraph(var8, -2, 0, kd.field_r.field_x, kd.field_r.field_A, 2829610, -1, 1, 1, var10Lifetime2);
-        var9.drawParagraph(var8, 2, 0, kd.field_r.field_x, kd.field_r.field_A, 2829610, -1, 1, 1, var10Lifetime2);
-        var9.drawParagraph(var8, 0, -2, kd.field_r.field_x, kd.field_r.field_A, 2829610, -1, 1, 1, var10Lifetime2);
-        var9.drawParagraph(var8, 0, 2, kd.field_r.field_x, kd.field_r.field_A, 2829610, -1, 1, 1, var10Lifetime2);
-        var9.drawParagraph(var8, -1, -1, kd.field_r.field_x, kd.field_r.field_A, 2829610, -1, 1, 1, var10Lifetime2);
-        var9.drawParagraph(var8, 1, -1, kd.field_r.field_x, kd.field_r.field_A, 2829610, -1, 1, 1, var10Lifetime2);
-        var9.drawParagraph(var8, -1, 1, kd.field_r.field_x, kd.field_r.field_A, 2829610, -1, 1, 1, var10Lifetime2);
-        var9.drawParagraph(var8, 1, 1, kd.field_r.field_x, kd.field_r.field_A, 2829610, -1, 1, 1, var10Lifetime2);
+        var9.drawParagraph(var8, -2, 0, MembershipExpansionPanel.field_r.field_x, MembershipExpansionPanel.field_r.field_A, 2829610, -1, 1, 1, var10Lifetime2);
+        var9.drawParagraph(var8, 2, 0, MembershipExpansionPanel.field_r.field_x, MembershipExpansionPanel.field_r.field_A, 2829610, -1, 1, 1, var10Lifetime2);
+        var9.drawParagraph(var8, 0, -2, MembershipExpansionPanel.field_r.field_x, MembershipExpansionPanel.field_r.field_A, 2829610, -1, 1, 1, var10Lifetime2);
+        var9.drawParagraph(var8, 0, 2, MembershipExpansionPanel.field_r.field_x, MembershipExpansionPanel.field_r.field_A, 2829610, -1, 1, 1, var10Lifetime2);
+        var9.drawParagraph(var8, -1, -1, MembershipExpansionPanel.field_r.field_x, MembershipExpansionPanel.field_r.field_A, 2829610, -1, 1, 1, var10Lifetime2);
+        var9.drawParagraph(var8, 1, -1, MembershipExpansionPanel.field_r.field_x, MembershipExpansionPanel.field_r.field_A, 2829610, -1, 1, 1, var10Lifetime2);
+        var9.drawParagraph(var8, -1, 1, MembershipExpansionPanel.field_r.field_x, MembershipExpansionPanel.field_r.field_A, 2829610, -1, 1, 1, var10Lifetime2);
+        var9.drawParagraph(var8, 1, 1, MembershipExpansionPanel.field_r.field_x, MembershipExpansionPanel.field_r.field_A, 2829610, -1, 1, 1, var10Lifetime2);
         if (this.field_a == -2) {
-          var9.drawParagraph(var8, 0, 0, kd.field_r.field_x, kd.field_r.field_A, 15884837, -1, 1, 1, var10Lifetime2);
+          var9.drawParagraph(var8, 0, 0, MembershipExpansionPanel.field_r.field_x, MembershipExpansionPanel.field_r.field_A, 15884837, -1, 1, 1, var10Lifetime2);
         } else {
-          var9.drawParagraph(var8, 0, 0, kd.field_r.field_x, kd.field_r.field_A, 16437248, -1, 1, 1, var10Lifetime2);
+          var9.drawParagraph(var8, 0, 0, MembershipExpansionPanel.field_r.field_x, MembershipExpansionPanel.field_r.field_A, 16437248, -1, 1, 1, var10Lifetime2);
         }
         var11Lifetime2 = -101 / ((-70 - param0) / 32);
         ResourceArchive.field_e.setAsRasterTarget((byte) -45);
-        this.field_r.drawScaled(39 + (var7Lifetime2 - (this.field_p[21] >> 1)), 315, kd.field_r.field_x + this.field_p[21], kd.field_r.field_A);
+        this.field_r.drawScaled(39 + (var7Lifetime2 - (this.field_p[21] >> 1)), 315, MembershipExpansionPanel.field_r.field_x + this.field_p[21], MembershipExpansionPanel.field_r.field_A);
         ArchiveIndex.a(316, 113, var7Lifetime2 + 190, 414, (byte) 83, he.field_b);
         ArchiveIndex.a(391, 38, var7Lifetime2 + 39, 142, (byte) 109, he.field_b);
         if (this.field_v == 0) {
@@ -1110,7 +1110,7 @@ final class mc {
                                         }
                                       } else {
                                         RichTextWidget.field_K[13].drawOpaque(487, 326);
-                                        var13_ref = fd.field_kb[ah.field_f];
+                                        var13_ref = WidgetStyleProperties.field_kb[ah.field_f];
                                       }
                                     } else {
                                       RichTextWidget.field_K[12].drawOpaque(487, 326);
@@ -1227,10 +1227,10 @@ final class mc {
               if (qe.field_b[var5]) {
                 this.field_f = this.field_f - this.field_g[var5];
                 if (var5 == 12) {
-                  kj.a(2 * ne.a(false), -22156);
+                  kj.a(2 * ne.getGameScoreMultiplier(false), -22156);
                 }
                 if (13 == var5) {
-                  kj.a(ne.a(false) * 3, -22156);
+                  kj.a(ne.getGameScoreMultiplier(false) * 3, -22156);
                 }
               }
               var5++;
@@ -1240,7 +1240,7 @@ final class mc {
           this.field_h = new Sprite(this.field_d, ClearFluidEditorTool.field_c[ah.field_f][0].field_A);
           this.field_l = -1;
           this.field_y = 0;
-          this.field_r = new Sprite(kd.field_r.field_x, kd.field_r.field_A);
+          this.field_r = new Sprite(MembershipExpansionPanel.field_r.field_x, MembershipExpansionPanel.field_r.field_A);
           this.a(param1, (byte) 27);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

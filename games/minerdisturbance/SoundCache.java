@@ -53,7 +53,7 @@ final class SoundCache {
         String stackIn_3_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var1_int = MidiPcmStream.a(true);
+          var1_int = MidiPcmStream.getLongestExplosionFreeStreak(true);
           var2 = var1_int / 50;
           var3 = -(var2 * 1000) + var1_int * 1000 / 50;
           var5 = 73 % ((param0 - 56) / 53);

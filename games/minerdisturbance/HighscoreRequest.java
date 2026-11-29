@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lc extends IntrusiveNode {
+final class HighscoreRequest extends IntrusiveNode {
     int field_q;
     int[][] field_n;
     boolean field_t;
@@ -43,7 +43,7 @@ final class lc extends IntrusiveNode {
         field_o = null;
     }
 
-    final static void a(byte param0, int param1, lc param2) {
+    final static void writeHighscoreRequestPacket(byte param0, int param1, HighscoreRequest param2) {
         CipherPacketBuffer var3 = null;
         try {
           var3 = sn.field_c;
@@ -58,7 +58,7 @@ final class lc extends IntrusiveNode {
         }
     }
 
-    lc() {
+    HighscoreRequest() {
     }
 
     static {

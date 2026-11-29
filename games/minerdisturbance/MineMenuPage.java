@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ml {
+final class MineMenuPage {
     private int field_m;
     private int field_j;
     private int field_n;
@@ -24,7 +24,7 @@ final class ml {
     private final int b(int param0, int param1) {
         boolean stackIn_87_0 = false;
         boolean stackIn_127_1 = false;
-        kd stackIn_142_0 = null;
+        MembershipExpansionPanel stackIn_142_0 = null;
         boolean stackIn_143_1 = false;
         boolean stackIn_209_0 = false;
         Throwable decompiledCaughtException = null;
@@ -126,9 +126,9 @@ final class ml {
                               if (var5 == 10) {
                                 if (this.field_o.isActivationRequested((byte) 113) &&
                                   this.field_k < 6 &&
-                                  !this.a(117)) {
+                                  !this.isMenuPanelTransitionActive(117)) {
                                   this.field_g = this.field_k;
-                                  this.d(1, -502);
+                                  this.beginMenuPanelTransition(1, -502);
                                   this.field_k = this.field_k + 1;
                                 }
                               } else {
@@ -329,15 +329,15 @@ final class ml {
                                       PlaceEffluviumOreEditorTool.field_a = true;
                                       stackIn_142_0 = wk.field_a;
                                       stackIn_143_1 = !(u.b(-4440) >= mk.b(58));
-                                      ((kd) (Object) stackIn_142_0).a(stackIn_143_1, true);
+                                      ((MembershipExpansionPanel) (Object) stackIn_142_0).resetExpansionSlideshow(stackIn_143_1, true);
                                     }
                                   }
                                 } else {
                                   if (this.field_o.isActivationRequested((byte) -101) &&
                                     this.field_k > 0 &&
-                                    !this.a(121)) {
+                                    !this.isMenuPanelTransitionActive(121)) {
                                     this.field_g = this.field_k;
-                                    this.d(1, param0 - 970);
+                                    this.beginMenuPanelTransition(1, param0 - 970);
                                     this.field_k = this.field_k - 1;
                                     this.field_p = true;
                                   }
@@ -351,8 +351,8 @@ final class ml {
                             }
                           } else {
                             if (this.field_o.isActivationRequested((byte) 27) &&
-                              !this.a(99)) {
-                              this.d(3, -502);
+                              !this.isMenuPanelTransitionActive(99)) {
+                              this.beginMenuPanelTransition(3, -502);
                               this.field_i = (1 + this.field_i) % 2;
                               stackIn_127_1 = (nk.field_w > 468) && (520 > nk.field_w);
                               this.field_p = stackIn_127_1;
@@ -364,26 +364,26 @@ final class ml {
                               var4 = (!kj.a(false)) ? 2 : 7;
                             } else {
                               var4 = 2;
-                              kd.a(cm.field_o, (byte) -93);
+                              MembershipExpansionPanel.initializeExpansionMenuSelection(cm.field_o, (byte) -93);
                             }
                             PlaceEffluviumOreEditorTool.field_a = true;
                           }
                         }
                       } else {
                         if (this.field_o.isActivationRequested((byte) 115) &&
-                          !this.a(111) &&
+                          !this.isMenuPanelTransitionActive(111) &&
                           this.field_f != 1) {
                           this.field_g = this.field_f;
-                          this.d(2, -502);
+                          this.beginMenuPanelTransition(2, -502);
                           this.field_f = 1;
                         }
                       }
                     } else {
                       if (this.field_o.isActivationRequested((byte) 113) &&
-                        !this.a(123) &&
+                        !this.isMenuPanelTransitionActive(123) &&
                         this.field_f != 2) {
                         this.field_g = this.field_f;
-                        this.d(2, -502);
+                        this.beginMenuPanelTransition(2, -502);
                         this.field_f = 2;
                       }
                     }
@@ -394,10 +394,10 @@ final class ml {
                   }
                 } else {
                   if (this.field_o.isActivationRequested((byte) -9) &&
-                    !this.a(param0 ^ 446) &&
+                    !this.isMenuPanelTransitionActive(param0 ^ 446) &&
                     this.field_f != 0) {
                     this.field_g = this.field_f;
-                    this.d(2, param0 - 970);
+                    this.beginMenuPanelTransition(2, param0 - 970);
                     this.field_f = 0;
                   }
                 }
@@ -423,7 +423,7 @@ final class ml {
           } else {
             if (this.field_o.isActivationRequested((byte) -3)) {
               PlaceRockEditorTool.a((byte) -38, 6);
-              GzipDecompressor.field_b.s(param0 ^ 428);
+              GzipDecompressor.field_b.captureReplayPromptPointer(param0 ^ 428);
               var4 = -1;
               el.field_c = true;
             }
@@ -439,18 +439,18 @@ final class ml {
         return true;
     }
 
-    final static void a(PacketBuffer param0, byte param1, PacketBuffer param2) {
-        ql[] array$0 = null;
-        ql dupTemp$3 = null;
-        ql[] array$1 = null;
-        ql dupTemp$2 = null;
+    final static void loadMineDepthProfiles(PacketBuffer param0, byte param1, PacketBuffer param2) {
+        MineDepthProfile[] array$0 = null;
+        MineDepthProfile dupTemp$3 = null;
+        MineDepthProfile[] array$1 = null;
+        MineDepthProfile dupTemp$2 = null;
         RuntimeException stackIn_77_0 = null;
         StringBuilder stackIn_77_1 = null;
         String stackIn_78_2 = null;
         StringBuilder stackIn_80_1 = null;
         String stackIn_81_2 = null;
         RuntimeException decompiledCaughtException = null;
-        ql[] var3 = null;
+        MineDepthProfile[] var3 = null;
         RuntimeException var3_ref = null;
         String[][] var4 = null;
         int var5 = 0;
@@ -466,20 +466,20 @@ final class ml {
         int var15 = 0;
         int var16 = 0;
         int var17_int = 0;
-        ql[] var17 = null;
+        MineDepthProfile[] var17 = null;
         int var18 = 0;
-        ql var18_ref_ql = null;
+        MineDepthProfile var18_ref_ql = null;
         int var19 = 0;
         int var20 = 0;
         int var21 = 0;
         int var22 = 0;
         int var23 = 0;
-        ql var24 = null;
+        MineDepthProfile var24 = null;
         int var25 = 0;
         int var26 = 0;
         int var27 = 0;
         String[][] var28 = null;
-        ql[] var29 = null;
+        MineDepthProfile[] var29 = null;
         String[][] var30 = null;
         String[][] var4Lifetime1;
         int var5Lifetime1;
@@ -498,11 +498,11 @@ final class ml {
         int var23Lifetime1;
         var25 = MinerDisturbance.field_ab;
         try {
-          array$0 = new ql[MineTile.field_N[0]];
+          array$0 = new MineDepthProfile[MineTile.field_N[0]];
           DequeWidgetContainer.field_H[0] = array$0;
           var29 = array$0;
           var3 = var29;
-          var28 = fg.a(65, param2);
+          var28 = CsvAndClientPacketSupport.parseCsvTable(65, param2);
           var4 = var28;
           var5 = -1;
           if (param1 != 0) {
@@ -571,7 +571,7 @@ final class ml {
           var26 = 0;
           var17_intLifetime1 = var26;
           while (var29.length > var26) {
-            dupTemp$3 = new ql();
+            dupTemp$3 = new MineDepthProfile();
             var3[var26] = dupTemp$3;
             var18_ref_ql = dupTemp$3;
             var18_ref_ql.field_o[0] = Integer.parseInt(var4[var26 + 1][var5]);
@@ -588,7 +588,7 @@ final class ml {
             var18_ref_ql.field_n = Boolean.valueOf(var4[1 + var26][var16]).booleanValue();
             var26++;
           }
-          array$1 = new ql[MineTile.field_N[1]];
+          array$1 = new MineDepthProfile[MineTile.field_N[1]];
           DequeWidgetContainer.field_H[1] = array$1;
           var17 = array$1;
           var8Lifetime1 = -1;
@@ -598,7 +598,7 @@ final class ml {
           var15Lifetime1 = -1;
           var13Lifetime1 = -1;
           var16Lifetime1 = -1;
-          var30 = fg.a(65, param0);
+          var30 = CsvAndClientPacketSupport.parseCsvTable(65, param0);
           var4Lifetime1 = var30;
           var10Lifetime1 = -1;
           var5Lifetime1 = -1;
@@ -682,7 +682,7 @@ final class ml {
           var27 = 0;
           var23Lifetime1 = var27;
           while (var27 < var17.length) {
-            dupTemp$2 = new ql();
+            dupTemp$2 = new MineDepthProfile();
             var17[var27] = dupTemp$2;
             var24 = dupTemp$2;
             var24.field_o[0] = Integer.parseInt(var4Lifetime1[var27 + 1][var5Lifetime1]);
@@ -725,14 +725,14 @@ final class ml {
         }
     }
 
-    final void a(byte param0, int param1) {
+    final void setHighscoreVolcanoMode(byte param0, int param1) {
         if (param0 != 7) {
-          this.b(120, -118, -86);
+          this.drawMenuPage(120, -118, -86);
         }
         this.field_i = param1;
     }
 
-    final void b(int param0, int param1, int param2) {
+    final void drawMenuPage(int param0, int param1, int param2) {
         int stackIn_25_1 = 0;
         boolean stackIn_26_2 = false;
         int stackIn_30_1 = 0;
@@ -765,15 +765,15 @@ final class ml {
         boolean decompiledFrameRemainder0 = true;
         var5 = this.field_n;
         if (2 == var5) {
-          if (this.a(96)) {
+          if (this.isMenuPanelTransitionActive(96)) {
             var5 = this.field_g;
             if (this.field_j == 3) {
               var5 = this.field_f;
             }
             stackIn_25_1 = param2;
             stackIn_26_2 = !(this.field_p);
-            this.a(stackIn_25_1, stackIn_26_2, var5, (byte) 121);
-            this.a(param2, this.field_p, this.field_f, (byte) 121);
+            this.drawHighscorePanel(stackIn_25_1, stackIn_26_2, var5, (byte) 121);
+            this.drawHighscorePanel(param2, this.field_p, this.field_f, (byte) 121);
             for (var6 = 0; this.field_r.length > var6; var6++) {
               stackIn_30_1 = param2;
               stackIn_31_2 = (var6 == this.field_o.field_e);
@@ -790,7 +790,7 @@ final class ml {
               this.a(stackIn_30_1, stackIn_31_2, (byte) stackIn_33_3, stackIn_33_4, stackIn_34_5);
             }
           } else {
-            this.a(param2, false, this.field_f, (byte) 121);
+            this.drawHighscorePanel(param2, false, this.field_f, (byte) 121);
           }
         } else {
           if (var5 != 8 &&
@@ -802,7 +802,7 @@ final class ml {
                 this.a(80, param2);
               } else {
                 if (1 == var5) {
-                  if (!this.a(121)) {
+                  if (!this.isMenuPanelTransitionActive(121)) {
                     this.a(this.field_k, param1 + 22674, false, param2);
                   } else {
                     stackIn_49_1 = this.field_g;
@@ -823,7 +823,7 @@ final class ml {
                   } else {
                     if (var5 == 11) {
                       SoftwareRasterizer.setClip(-param2, 0, 640, 480);
-                      wk.field_a.d(117);
+                      wk.field_a.drawMembershipExpansionPanel(117);
                       SoftwareRasterizer.resetClip();
                     } else {
                       if (var5 != 4) {
@@ -877,10 +877,10 @@ final class ml {
         }
     }
 
-    final void b(byte param0) {
+    final void resetMenuPage(byte param0) {
         this.field_k = 0;
         int var2 = -87 / ((-10 - param0) / 43);
-        this.d(-111);
+        this.resetMenuPanelTransition(-111);
     }
 
     private final void a(int param0, int param1, boolean param2, int param3) {
@@ -1094,7 +1094,7 @@ final class ml {
         }
     }
 
-    private final void a(int param0, int param1, int param2, String param3, int param4, BinaryBitmapFont param5, int param6, int param7, boolean param8) {
+    private final void drawOutlinedMenuText(int param0, int param1, int param2, String param3, int param4, BinaryBitmapFont param5, int param6, int param7, boolean param8) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -1269,7 +1269,7 @@ final class ml {
         field_c = null;
     }
 
-    private final void d(int param0, int param1) {
+    private final void beginMenuPanelTransition(int param0, int param1) {
         this.field_e = 0;
         this.field_j = param0;
         if (param1 != -502) {
@@ -1277,7 +1277,7 @@ final class ml {
         }
     }
 
-    private final int c(int param0, int param1, int param2) {
+    private final int findVerticalMenuItemAtPoint(int param0, int param1, int param2) {
         int var4 = 0;
         int var5;
         int var6;
@@ -1297,7 +1297,7 @@ final class ml {
         return -1;
     }
 
-    private final void d(int param0) {
+    private final void resetMenuPanelTransition(int param0) {
         this.field_j = 0;
         this.field_e = -640;
         this.field_p = false;
@@ -1487,12 +1487,12 @@ final class ml {
         if (var6 == 18 &&
           ArchiveIndex.a(-36)) {
           var15Lifetime2 = 3355443;
-          this.a(var11, var10, -22542, var8, 6776679, 14013909, var9Lifetime2, var15Lifetime2, param1);
+          this.drawCenteredOutlinedMenuText(var11, var10, -22542, var8, 6776679, 14013909, var9Lifetime2, var15Lifetime2, param1);
         } else if (this.field_b &&
           this.field_n != 6) {
-          this.a(var10, var12, var11, var9Lifetime2, var14, var8, var13, -1, param1);
+          this.drawOutlinedMenuText(var10, var12, var11, var9Lifetime2, var14, var8, var13, -1, param1);
         } else {
-          this.a(var11, var10, -22542, var8, var13, var14, var9Lifetime2, var12, param1);
+          this.drawCenteredOutlinedMenuText(var11, var10, -22542, var8, var13, var14, var9Lifetime2, var12, param1);
         }
         if (6 == var6) {
           var15Lifetime3 = var13;
@@ -1539,21 +1539,21 @@ final class ml {
         return;
     }
 
-    private final boolean a(int param0) {
+    private final boolean isMenuPanelTransitionActive(int param0) {
         if (param0 <= 87) {
           return false;
         }
         return this.field_j != 0 ? true : false;
     }
 
-    final static int a(int param0, byte param1) {
+    final static int lookupFixedPointSine(int param0, byte param1) {
         if (param1 >= -107) {
           return 83;
         }
         return dj.field_g[param0 & 2047];
     }
 
-    final static void a(byte param0, int param1, Sprite param2, Sprite param3) {
+    final static void copySpriteWithRecoloredEdges(byte param0, int param1, Sprite param2, Sprite param3) {
         int var9 = 0;
         int var10 = 0;
         RuntimeException stackIn_30_0 = null;
@@ -1635,7 +1635,7 @@ final class ml {
         }
     }
 
-    final void c(int param0, int param1) {
+    final void initializeMenuSelection(int param0, int param1) {
         MenuSelectionInput stackIn_11_0 = null;
         boolean stackIn_12_1 = false;
         if (4 != this.field_n && (0 != this.field_n ||
@@ -1654,7 +1654,7 @@ final class ml {
         ((MenuSelectionInput) (Object) stackIn_11_0).resetPointerSelection(stackIn_12_1, param0, 116);
     }
 
-    private final int a(int param0, int param1, int param2) {
+    private final int findHorizontalMenuItemAtPoint(int param0, int param1, int param2) {
         int stackIn_3_0 = 0;
         int var4;
         int var5;
@@ -1745,7 +1745,7 @@ final class ml {
         return -1;
     }
 
-    private final void a(int param0, boolean param1, int param2, byte param3) {
+    private final void drawHighscorePanel(int param0, boolean param1, int param2, byte param3) {
         int stackIn_5_0 = 0;
         int stackIn_8_1 = 0;
         int stackIn_17_0 = 0;
@@ -1775,7 +1775,7 @@ final class ml {
         if (sn.field_b[var5] == null) {
           stackIn_17_0 = (0 == var5) ? 6 : 7;
           var6 = stackIn_17_0;
-          sn.field_b[var5] = gk.a(3, 1, var6, DefaultTextWidgetRenderer.bitwiseXor((int) param3, -18), 10);
+          sn.field_b[var5] = gk.getOrRequestHighscoreRows(3, 1, var6, DefaultTextWidgetRenderer.bitwiseXor((int) param3, -18), 10);
         }
         if (!this.field_p) {
           stackIn_26_0 = (param1) ? 0 : 640;
@@ -1826,12 +1826,12 @@ final class ml {
           stackIn_46_0 = gn.field_a;
         }
         AccountRequestState.a(stackIn_46_0, var9 + var8 / 2, param3 - 121, 109);
-        this.a(param3 ^ 110, var5, var8, sn.field_b[var5], var9, param2);
+        this.drawHighscoreRows(param3 ^ 110, var5, var8, sn.field_b[var5], var9, param2);
         ce.field_d.drawParagraph(LabeledWidgetContainer.field_N, 0 - param0 + 130 + var6Lifetime1, 310, 380, 30, 1, -1, 1, 1, 0);
         return;
     }
 
-    private final void a(int param0, int param1, int param2, lc param3, int param4, int param5) {
+    private final void drawHighscoreRows(int param0, int param1, int param2, HighscoreRequest param3, int param4, int param5) {
         int var14_int = 0;
         int stackIn_8_0 = 0;
         RuntimeException stackIn_34_0 = null;
@@ -1876,7 +1876,7 @@ final class ml {
                   if (null != var8_ref_String__[var14_int]) {
                     var7_int = 1;
                     var15 = var22[var14_int];
-                    var16 = var8_ref_String__[var14_int] + " <col=666666>" + this.d(256, var15, param1) + "</col>";
+                    var16 = var8_ref_String__[var14_int] + " <col=666666>" + this.getScoreRankTitle(256, var15, param1) + "</col>";
                     if (var10_int != 0 &&
                       var13 == 0 &&
                       ha.field_b >= 0 &&
@@ -1897,7 +1897,7 @@ final class ml {
                 if (var13 == 0 &&
                   !(ha.field_b <= 0) &&
                   var10_int != 0) {
-                  var14 = ti.field_J + " " + this.d(256, ha.field_b, param1);
+                  var14 = ti.field_J + " " + this.getScoreRankTitle(256, ha.field_b, param1);
                   var9.drawString(var14, param4 + 45, var12, 16724225, -1);
                   var9.drawRightAligned(ab.a(0, kb.field_c, true, (long)Math.abs(ha.field_b), true), param2 + (param4 - 35), var12, 16724225, -1);
                 }
@@ -1915,7 +1915,7 @@ final class ml {
           }
           if (param0 != 23) {
             var18 = (PacketBuffer) null;
-            ml.a((PacketBuffer) null, (byte) 74, (PacketBuffer) null);
+            MineMenuPage.loadMineDepthProfiles((PacketBuffer) null, (byte) 74, (PacketBuffer) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1932,17 +1932,17 @@ final class ml {
         }
     }
 
-    final int b(int param0) {
+    final int updateMenuPointerSelection(int param0) {
         int var2;
         int var3;
         int var4;
         int var5;
         int var2Lifetime1;
         var5 = MinerDisturbance.field_ab;
-        if (this.a(107)) {
+        if (this.isMenuPanelTransitionActive(107)) {
           this.field_e = this.field_e - 32;
           if (this.field_e < -640) {
-            this.d(param0 - 8654);
+            this.resetMenuPanelTransition(param0 - 8654);
           }
         }
         if (1 == this.field_n) {
@@ -1972,16 +1972,16 @@ final class ml {
           if (this.field_n != 6) {
             this.field_o.updatePointerSelectionFromBounds(this.field_q, this.field_m, 140, this.field_l, this.field_h + this.field_m);
           } else {
-            var2Lifetime1 = this.c(-21377, GameAppletShell.field_e, wi.field_w);
-            var3 = this.c(-21377, NodeHashTableIterator.field_e, nk.field_w);
+            var2Lifetime1 = this.findVerticalMenuItemAtPoint(-21377, GameAppletShell.field_e, wi.field_w);
+            var3 = this.findVerticalMenuItemAtPoint(-21377, NodeHashTableIterator.field_e, nk.field_w);
             this.field_o.updatePointerSelection(var3, var2Lifetime1, -1);
           }
         } else {
           var2Lifetime1 = -1;
           var3 = -1;
           if (this.field_n != 11) {
-            var2Lifetime1 = this.a(640, wi.field_w, GameAppletShell.field_e);
-            var3 = this.a(param0 - 8139, nk.field_w, NodeHashTableIterator.field_e);
+            var2Lifetime1 = this.findHorizontalMenuItemAtPoint(640, wi.field_w, GameAppletShell.field_e);
+            var3 = this.findHorizontalMenuItemAtPoint(param0 - 8139, nk.field_w, NodeHashTableIterator.field_e);
             this.field_o.updatePointerSelection(var3, var2Lifetime1, param0 ^ -8780);
           } else {
             var4 = wk.field_a.a(true, 1);
@@ -2001,7 +2001,7 @@ final class ml {
         return -2;
     }
 
-    private final String d(int param0, int param1, int param2) {
+    private final String getScoreRankTitle(int param0, int param1, int param2) {
         if (param0 != 256) {
           return (String) null;
         }
@@ -2094,7 +2094,7 @@ final class ml {
         ce.field_d.drawParagraph(ArchiveProvider.field_d, var3 + (130 - param1) + 640, 260, 380, 30, 1, -1, 1, 1, 0);
     }
 
-    private final void a(int param0, int param1, int param2, BinaryBitmapFont param3, int param4, int param5, String param6, int param7, boolean param8) {
+    private final void drawCenteredOutlinedMenuText(int param0, int param1, int param2, BinaryBitmapFont param3, int param4, int param5, String param6, int param7, boolean param8) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -2141,7 +2141,7 @@ final class ml {
         }
     }
 
-    ml(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, boolean param7, int param8) {
+    MineMenuPage(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, boolean param7, int param8) {
         int var10_int = 0;
         boolean stackIn_4_1 = false;
         RuntimeException stackIn_14_0 = null;

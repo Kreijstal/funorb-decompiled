@@ -146,9 +146,9 @@ final class tm extends IntrusiveNode {
           var21Lifetime1 = -param2[0] + param3[0];
           var22Lifetime1 = param3[1] - param2[1];
           var23Lifetime1 = param3[2] - param2[2];
-          var9 = var23Lifetime1 * param2[5] + (var22Lifetime1 * param2[4] + param2[3] * var21Lifetime1) >> -ml.field_d + 16;
+          var9 = var23Lifetime1 * param2[5] + (var22Lifetime1 * param2[4] + param2[3] * var21Lifetime1) >> -MineMenuPage.field_d + 16;
           var11 = param2[10] * var22Lifetime1 + var21Lifetime1 * param2[9] + var23Lifetime1 * param2[11] >> 16;
-          var10 = var22Lifetime1 * param2[7] + var21Lifetime1 * param2[6] + param2[8] * var23Lifetime1 >> -ml.field_d + 16;
+          var10 = var22Lifetime1 * param2[7] + var21Lifetime1 * param2[6] + param2[8] * var23Lifetime1 >> -MineMenuPage.field_d + 16;
           var21Lifetime2 = dj.field_d;
           var22Lifetime2 = dj.field_c;
           if (param1 != -363953584) {
@@ -161,8 +161,8 @@ final class tm extends IntrusiveNode {
               var24Lifetime1 = param0.field_n[var23Lifetime2];
               var25Lifetime1 = param0.field_M[var23Lifetime2];
               var26Lifetime1 = param0.field_Q[var23Lifetime2];
-              var27Lifetime1 = var9 + (var26Lifetime1 * var18 + var24Lifetime1 * var12 + var25Lifetime1 * var15 >> 16 - ml.field_d);
-              var28Lifetime1 = var10 + (var19 * var26Lifetime1 + var24Lifetime1 * var13 + var25Lifetime1 * var16 >> 16 - ml.field_d);
+              var27Lifetime1 = var9 + (var26Lifetime1 * var18 + var24Lifetime1 * var12 + var25Lifetime1 * var15 >> 16 - MineMenuPage.field_d);
+              var28Lifetime1 = var10 + (var19 * var26Lifetime1 + var24Lifetime1 * var13 + var25Lifetime1 * var16 >> 16 - MineMenuPage.field_d);
               var29Lifetime1 = (var17 * var25Lifetime1 + var14 * var24Lifetime1 + var20 * var26Lifetime1 >> 16) + var11;
               stackIn_61_0 = var29Lifetime1;
               stackIn_61_1 = 50;
@@ -189,8 +189,8 @@ final class tm extends IntrusiveNode {
                   oc.field_l[var23Lifetime2] = -2147483648;
                 }
                 if (param5) {
-                  kk.field_b[var23Lifetime2] = var27Lifetime1 >> ml.field_d;
-                  dm.field_d[var23Lifetime2] = var28Lifetime1 >> ml.field_d;
+                  kk.field_b[var23Lifetime2] = var27Lifetime1 >> MineMenuPage.field_d;
+                  dm.field_d[var23Lifetime2] = var28Lifetime1 >> MineMenuPage.field_d;
                   TextLayout.field_d[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;

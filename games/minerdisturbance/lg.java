@@ -1449,7 +1449,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialLava,0,0");
                 if (var2 != null) {
-                  kd.field_b[0][0] = FullscreenStatusDialog.a(var2, -122);
+                  MembershipExpansionPanel.field_b[0][0] = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialMoving,0,0");
                 if (null != var2) {
@@ -1641,7 +1641,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipFist");
                 if (null != var2) {
-                  fg.field_e = FullscreenStatusDialog.a(var2, 33);
+                  CsvAndClientPacketSupport.field_e = FullscreenStatusDialog.a(var2, 33);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipGun");
                 if (null != var2) {
@@ -1677,7 +1677,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipClickTop");
                 if (null != var2) {
-                  fd.field_W = FullscreenStatusDialog.a(var2, -118);
+                  WidgetStyleProperties.field_W = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipExtAqualung");
                 if (var2 != null) {
@@ -1785,11 +1785,11 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopMap,0");
                 if (var2 != null) {
-                  fd.field_kb[0] = FullscreenStatusDialog.a(var2, -122);
+                  WidgetStyleProperties.field_kb[0] = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopMap,1");
                 if (null != var2) {
-                  fd.field_kb[1] = FullscreenStatusDialog.a(var2, 86);
+                  WidgetStyleProperties.field_kb[1] = FullscreenStatusDialog.a(var2, 86);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopGreaseProofSuit");
                 if (var2 != null) {
@@ -1899,7 +1899,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "membersExpanionTitle");
                 if (null != var2) {
-                  lc.field_o = FullscreenStatusDialog.a(var2, -126);
+                  HighscoreRequest.field_o = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "keycode_mine_up_left");
                 if (null != var2) {

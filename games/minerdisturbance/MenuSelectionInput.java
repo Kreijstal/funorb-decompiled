@@ -8,7 +8,7 @@ final class MenuSelectionInput {
     int field_i;
     private int field_p;
     private int field_o;
-    static ag field_f;
+    static MineHintAndSpriteState field_f;
     private int field_b;
     static char field_l;
     static int field_k;
@@ -517,7 +517,7 @@ final class MenuSelectionInput {
     }
 
     static {
-        field_f = new ag();
+        field_f = new MineHintAndSpriteState();
         field_l = ',';
         field_k = 5;
         field_c = new Sprite(540, 140);

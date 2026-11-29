@@ -7,7 +7,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     static long[][] field_h;
     static Sprite field_e;
 
-    abstract ag getValidationStatus(String param0, int param1);
+    abstract MineHintAndSpriteState getValidationStatus(String param0, int param1);
 
     public static void d(boolean param0) {
         try {
@@ -279,9 +279,9 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final ag evaluateValidationStatus(boolean param0) {
+    final MineHintAndSpriteState evaluateValidationStatus(boolean param0) {
         RuntimeException var2 = null;
-        ag stackIn_4_0 = null;
+        MineHintAndSpriteState stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0) {

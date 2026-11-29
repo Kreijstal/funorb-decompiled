@@ -14,7 +14,7 @@ final class pa {
         if (param0 >= -19) {
           return (AccountServiceResult) null;
         }
-        if (kd.field_p == ProxySocketConnector.field_l) {
+        if (MembershipExpansionPanel.field_p == ProxySocketConnector.field_l) {
           ProxySocketConnector.field_l = mc.field_t;
           return DisplayMode.field_g;
         }
@@ -29,13 +29,13 @@ final class pa {
         field_a = null;
     }
 
-    final static void a(boolean param0, String param1, float param2) {
+    final static void setStartupProgress(boolean param0, String param1, float param2) {
         try {
           ResourceArchive.field_c = param1;
           MouseWheelInput.field_d = param2;
           if (!param0) {
             String var4 = (String) null;
-            pa.a(false, (String) null, -0.23309962451457977f);
+            pa.setStartupProgress(false, (String) null, -0.23309962451457977f);
           }
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "pa.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');

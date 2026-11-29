@@ -75,7 +75,7 @@ final class ClearRockEditorTool implements MineEditorAction {
           if (param0 != 0) {
             field_a = (String) null;
           }
-          ag.a(var3, param2, param0 ^ -123);
+          MineHintAndSpriteState.a(var3, param2, param0 ^ -123);
           stackIn_3_0 = var3;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

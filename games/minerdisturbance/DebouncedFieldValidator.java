@@ -14,7 +14,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         this.field_c = sf.correctedCurrentTimeMillis((byte) -87);
     }
 
-    public final ag getValidationStatus(int param0) {
+    public final MineHintAndSpriteState getValidationStatus(int param0) {
         if (param0 != 24595) {
           this.field_c = 39L;
           if (this.hasMissingInput(false)) {
@@ -47,7 +47,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return (String) null;
     }
 
-    abstract ag evaluateValidationStatus(boolean param0);
+    abstract MineHintAndSpriteState evaluateValidationStatus(boolean param0);
 
     final static boolean a(int param0, CharSequence param1, boolean param2) {
         int var6 = 0;

@@ -165,7 +165,7 @@ final class MidiPcmStream extends PcmStream {
             return stackIn_24_0;
           }
           if (param0 <= 36) {
-            MidiPcmStream.a(true);
+            MidiPcmStream.getLongestExplosionFreeStreak(true);
           }
           if (!param1.equals("C")) {
             return Class.forName(param1);
@@ -661,7 +661,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static int a(boolean param0) {
+    final static int getLongestExplosionFreeStreak(boolean param0) {
         if (!param0) {
           field_Z = -105;
         }

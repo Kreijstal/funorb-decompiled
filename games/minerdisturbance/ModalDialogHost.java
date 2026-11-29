@@ -18,7 +18,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             field_J = (String[]) null;
           }
           if (PlaceEffluviumOreEditorTool.b(127)) {
-            BufferedSocket.field_a.processPointerInput(true, ql.field_c, LoginPanel.field_T, 0);
+            BufferedSocket.field_a.processPointerInput(true, MineDepthProfile.field_c, LoginPanel.field_T, 0);
             BufferedSocket.field_a.advanceDialogs(-256);
             while (PrintMineValueAction.b((byte) 118)) {
               BufferedSocket.field_a.processKeyInput((byte) -65, lj.field_t, ud.field_c);
@@ -218,7 +218,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var5 = 0;
           while (true) {
             if (var4.length <= var5) {
-              stackIn_19_0 = ql.a(param1, var3[var3.length - 1]);
+              stackIn_19_0 = MineDepthProfile.rejectNumericEmailDomainSuffix(param1, var3[var3.length - 1]);
               return stackIn_19_0;
             }
             var6 = var4[var5];

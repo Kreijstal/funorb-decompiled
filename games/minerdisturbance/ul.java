@@ -18,7 +18,7 @@ final class ul {
         var4 = MinerDisturbance.field_ab;
         try {
           dj.a();
-          ml.field_d = 11;
+          MineMenuPage.field_d = 11;
           ValidationStatusWidget.field_R = new int[260];
           for (var1_int = 0; var1_int < 256; var1_int++) {
             var2 = 15.0;

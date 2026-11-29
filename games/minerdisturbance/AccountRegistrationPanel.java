@@ -319,7 +319,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private final boolean isFieldReadyForRegistration(int param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        ag var4 = null;
+        MineHintAndSpriteState var4 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -333,7 +333,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             this.field_M = (ValidatedTextField) null;
           }
           var4 = var3.getValidationStatus(param0 + 24595);
-          if (var4 == fg.field_d) {
+          if (var4 == CsvAndClientPacketSupport.field_d) {
             return false;
           }
           if (var4 == MenuSelectionInput.field_f) {
@@ -495,7 +495,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             var4 = IsaacRandom.field_m[var3];
             if (0 <= var4) {
               if (var4 == PlaceIceEditorTool.field_a.field_e) {
-                var5 = fg.field_b;
+                var5 = CsvAndClientPacketSupport.field_b;
               } else {
                 var5 = LabeledWidgetContainer.field_J;
               }

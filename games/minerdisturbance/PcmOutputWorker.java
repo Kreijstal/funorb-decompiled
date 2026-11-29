@@ -81,7 +81,7 @@ final class PcmOutputWorker implements Runnable {
               sn.field_c.writeByte(18, 25564);
               sn.field_c.position = sn.field_c.position + 2;
               var10 = sn.field_c.position;
-              var11_ref_String = ag.readSavedAppletSettings(RichTextLayout.c(-104), true);
+              var11_ref_String = MineHintAndSpriteState.readSavedAppletSettings(RichTextLayout.c(-104), true);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }

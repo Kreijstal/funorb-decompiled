@@ -48,26 +48,26 @@ class gk extends DefaultTextWidgetRenderer {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.field_I, -1, 2147483647, false);
     }
 
-    final static lc a(int param0, int param1, int param2, int param3, int param4) {
-        lc var5;
+    final static HighscoreRequest getOrRequestHighscoreRows(int param0, int param1, int param2, int param3, int param4) {
+        HighscoreRequest var5;
         int var6;
         int var7;
-        lc var5Lifetime1;
+        HighscoreRequest var5Lifetime1;
         var7 = MinerDisturbance.field_ab;
-        var5 = (lc) (sj.field_g.beginForward(107));
+        var5 = (HighscoreRequest) (sj.field_g.beginForward(107));
         while (var5 != null) {
           if (~param2 == ~var5.field_q) {
             return var5;
           }
-          var5 = (lc) (sj.field_g.nextForward((byte) 56));
+          var5 = (HighscoreRequest) (sj.field_g.nextForward((byte) 56));
         }
-        var5Lifetime1 = new lc();
+        var5Lifetime1 = new HighscoreRequest();
         var5Lifetime1.field_q = param2;
         var5Lifetime1.field_r = param4;
         var5Lifetime1.field_v = param1;
         sj.field_g.addLast((byte) -94, var5Lifetime1);
         var6 = 51 / ((50 - param3) / 50);
-        lc.a((byte) 126, param0, var5Lifetime1);
+        HighscoreRequest.writeHighscoreRequestPacket((byte) 126, param0, var5Lifetime1);
         return var5Lifetime1;
     }
 

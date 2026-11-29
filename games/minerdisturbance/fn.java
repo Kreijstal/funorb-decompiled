@@ -94,7 +94,7 @@ final class fn extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void readHighscoreResponse(int param0) {
         int var8_int = 0;
         String[][] dupTemp$0 = null;
         int[][] dupTemp$1 = null;
@@ -107,7 +107,7 @@ final class fn extends IntrusiveNode {
         int var2 = 0;
         int var3 = 0;
         wb var4 = null;
-        lc var4_ref = null;
+        HighscoreRequest var4_ref = null;
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -138,10 +138,10 @@ final class fn extends IntrusiveNode {
           var2 = var27.readUnsignedByte((byte) -54);
           if (var2 == param0) {
             var3 = var27.readUnsignedShort(-78);
-            var4_ref = (lc) (sj.field_g.beginForward(115));
+            var4_ref = (HighscoreRequest) (sj.field_g.beginForward(115));
             while (var4_ref != null) {
               if (~var4_ref.field_q != ~var3) {
-                var4_ref = (lc) (sj.field_g.nextForward((byte) 56));
+                var4_ref = (HighscoreRequest) (sj.field_g.nextForward((byte) 56));
                 continue;
               }
               break;
@@ -311,7 +311,7 @@ final class fn extends IntrusiveNode {
         return;
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean isMinerInOilTile(boolean param0) {
         if (!param0) {
           byte[] var2 = (byte[]) null;
           fn.a((byte[]) null, false);
@@ -341,7 +341,7 @@ final class fn extends IntrusiveNode {
           return;
         }
         if (!param1) {
-          fn.a(100);
+          fn.readHighscoreResponse(100);
         }
         CipherPacketBuffer var2 = new CipherPacketBuffer(param0);
         if (var2.readUnsignedByte((byte) -54) != 2) {
@@ -357,7 +357,7 @@ final class fn extends IntrusiveNode {
 
     final static af a(int param0, int param1) {
         af var2 = new af();
-        ag.field_b.addLast((byte) 47, var2);
+        MineHintAndSpriteState.field_b.addLast((byte) 47, var2);
         if (param0 != 0) {
           return (af) null;
         }

@@ -66,8 +66,8 @@ final class lj extends IntrusiveNode {
             var9 = (CipherPacketBuffer) null;
             lj.a((CipherPacketBuffer) null, (byte) 35);
           }
-          var3 = ql.a(param0, (byte) 100) ? 1 : 0;
-          var4 = ql.a(param0, (byte) 100) ? 1 : 0;
+          var3 = MineDepthProfile.readBooleanBit(param0, (byte) 100) ? 1 : 0;
+          var4 = MineDepthProfile.readBooleanBit(param0, (byte) 100) ? 1 : 0;
           var5 = new pb();
           var5.field_y = (short)param0.readBits((byte) -71, 16);
           var5.field_n = MusicPatchPcmStream.a(param0, 16, -125, var5.field_n);
@@ -94,10 +94,10 @@ final class lj extends IntrusiveNode {
             var5.field_a = MusicPatchPcmStream.a(param0, 16, -70, var5.field_a);
             var5.field_P = MusicPatchPcmStream.a(param0, 16, -69, var5.field_P);
           }
-          if (ql.a(param0, (byte) 100)) {
+          if (MineDepthProfile.readBooleanBit(param0, (byte) 100)) {
             var5.field_G = MusicPatchPcmStream.a(param0, 16, -70, var5.field_G);
           }
-          if (ql.a(param0, (byte) 100)) {
+          if (MineDepthProfile.readBooleanBit(param0, (byte) 100)) {
             var5.field_x = sn.a(var5.field_x, param0, 16, -110);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_x.length; var7++) {

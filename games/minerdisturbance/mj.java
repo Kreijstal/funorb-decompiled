@@ -15,7 +15,7 @@ final class mj extends IntrusiveNode {
         }
         try {
           PcmResampler.field_f.a(false, false);
-          jf.a(param1, param3, (byte) 18, param4);
+          jf.loadSharedInterfaceAssets(param1, param3, (byte) 18, param4);
           im.a((byte) 79);
           AccountRequestState.field_h = mc.field_t;
           ProxySocketConnector.field_l = mc.field_t;

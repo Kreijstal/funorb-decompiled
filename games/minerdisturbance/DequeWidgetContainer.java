@@ -7,7 +7,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     static String[][] field_D;
     static int field_E;
     static IndexedSprite[] field_F;
-    static ql[][] field_H;
+    static MineDepthProfile[][] field_H;
     IntrusiveDeque field_G;
 
     boolean handleKey(char param0, UiWidget param1, byte param2, int param3) {
@@ -641,7 +641,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         if (param0 != -15) {
           return;
         }
-        field_H = (ql[][]) null;
+        field_H = (MineDepthProfile[][]) null;
         field_F = null;
         field_D = (String[][]) null;
     }
@@ -734,7 +734,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     static {
-        field_H = new ql[2][];
+        field_H = new MineDepthProfile[2][];
         field_D = new String[][]{new String[]{"For basic mining, hold the <img=18> to get set, then press the arrow keys in the direction you want to mine. Check the instructions page for more complex control methods."}};
     }
 }

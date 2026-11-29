@@ -26,11 +26,11 @@ final class CenterCameraOnMinerAction implements MineEditorAction {
         if (param0) {
           CenterCameraOnMinerAction.clearStaticReferences(-107);
           ClientException.field_d = 0;
-          kd.field_i = true;
+          MembershipExpansionPanel.field_i = true;
           return;
         }
         ClientException.field_d = 0;
-        kd.field_i = true;
+        MembershipExpansionPanel.field_i = true;
     }
 
     final static Boolean a(int param0) {

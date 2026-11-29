@@ -195,7 +195,7 @@ final class ab {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          kd.attachKeyboardListeners((java.awt.Component) ((Object) param1), true);
+          MembershipExpansionPanel.attachKeyboardListeners((java.awt.Component) ((Object) param1), true);
           if (param0 != -13) {
             return;
           }

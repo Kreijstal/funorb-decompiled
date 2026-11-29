@@ -190,7 +190,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
           var5 = 0;
           var6 = -77 % ((param0 - 67) / 45);
           while (var5 < var3) {
-            if (ql.a(param1, (byte) 100)) {
+            if (MineDepthProfile.readBooleanBit(param1, (byte) 100)) {
               var7 = new ud();
               param1.readBits((byte) -95, 24);
               param1.readBits((byte) -81, 24);

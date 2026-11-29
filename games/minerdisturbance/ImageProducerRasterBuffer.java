@@ -55,7 +55,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         RuntimeException decompiledCaughtException = null;
         var5 = MinerDisturbance.field_ab;
         try {
-          AccountRequestState.field_h = kd.field_p;
+          AccountRequestState.field_h = MembershipExpansionPanel.field_p;
           if (param0 != -21614) {
             ImageProducerRasterBuffer.d(-99);
           }

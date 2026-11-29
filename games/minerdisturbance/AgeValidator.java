@@ -37,7 +37,7 @@ final class AgeValidator extends TextFieldValidator {
           if (Character.isISOControl(param0)) {
             return false;
           }
-          if (fg.isAsciiLetterOrDigit(-1975005818, param0)) {
+          if (CsvAndClientPacketSupport.isAsciiLetterOrDigit(-1975005818, param0)) {
             return true;
           }
           var8 = IsaacRandom.field_f;
@@ -50,7 +50,7 @@ final class AgeValidator extends TextFieldValidator {
               return true;
             }
           }
-          var2Lifetime1 = ml.field_c;
+          var2Lifetime1 = MineMenuPage.field_c;
           for (var3Lifetime1 = 0; var3Lifetime1 < var2Lifetime1.length; var3Lifetime1++) {
             var4Lifetime1 = var2Lifetime1[var3Lifetime1];
             if (var4Lifetime1 == param0) {
@@ -98,7 +98,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = 10 % ((49 - param0) / 56);
-          if (this.getValidationStatus(param1, 5) != fg.field_d) {
+          if (this.getValidationStatus(param1, 5) != CsvAndClientPacketSupport.field_d) {
             return null;
           }
           stackIn_3_0 = CrossfadingMidiPcmStream.field_r;
@@ -117,14 +117,14 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final ag getValidationStatus(String param0, int param1) {
+    final MineHintAndSpriteState getValidationStatus(String param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         String var4 = null;
         CharSequence var5 = null;
         CharSequence var6 = null;
-        ag stackIn_5_0 = null;
-        ag stackIn_10_0 = null;
+        MineHintAndSpriteState stackIn_5_0 = null;
+        MineHintAndSpriteState stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -136,7 +136,7 @@ final class AgeValidator extends TextFieldValidator {
           }
           var5 = (CharSequence) ((Object) param0);
           if (!StripedProgressWidget.a(-19804, var5)) {
-            stackIn_5_0 = fg.field_d;
+            stackIn_5_0 = CsvAndClientPacketSupport.field_d;
             return stackIn_5_0;
           }
           var6 = (CharSequence) ((Object) param0);
@@ -145,7 +145,7 @@ final class AgeValidator extends TextFieldValidator {
             var3_int <= 130) {
             return sc.field_a;
           }
-          stackIn_10_0 = fg.field_d;
+          stackIn_10_0 = CsvAndClientPacketSupport.field_d;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

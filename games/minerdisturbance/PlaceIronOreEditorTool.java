@@ -183,7 +183,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
             if (GuestPlayConfirmationForm.field_Q == MenuSelectionInput.field_m &&
               IntrusiveDeque.a(0, 1)) {
               var6_intLifetime1 = kj.field_a.readUnsignedByte((byte) -54);
-              ag.field_d = null;
+              MineHintAndSpriteState.field_d = null;
               AlphaWidgetContainer.field_K = var6_intLifetime1;
               kj.field_a.position = 0;
               if (0 != var6_intLifetime1 &&

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pe extends fd {
+final class pe extends WidgetStyleProperties {
     String field_nb;
     static int field_pb;
     static int field_sb;
@@ -80,7 +80,7 @@ final class pe extends fd {
     }
 
     pe() {
-        super(0L, (fd) null);
+        super(0L, (WidgetStyleProperties) null);
     }
 
     static {

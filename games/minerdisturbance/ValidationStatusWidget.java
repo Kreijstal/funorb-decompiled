@@ -123,7 +123,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     final void drawWidget(byte param0, int param1, int param2, int param3) {
-        ag var6;
+        MineHintAndSpriteState var6;
         int var9;
         int var10;
         int var11;
@@ -166,8 +166,8 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var12Lifetime1;
         int var12Lifetime2;
         int var12Lifetime3;
-        ag var6Lifetime1;
-        ag var6Lifetime2;
+        MineHintAndSpriteState var6Lifetime1;
+        MineHintAndSpriteState var6Lifetime2;
         var18 = null;
         var23 = null;
         var28 = null;
@@ -187,7 +187,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10 = var18_ref.getTextOriginY(100, (UiWidget) (this), param2) + (var18_ref.getTextLayout(param0 ^ 4, (UiWidget) (this)).getLayoutHeight(117) >> 1);
           if (var6 != MenuSelectionInput.field_f &&
             var6 != RichTextLayout.field_o) {
-            if (fg.field_d == var6) {
+            if (CsvAndClientPacketSupport.field_d == var6) {
               var19 = AccountServiceResult.field_g[2];
               var19.drawAdditive(var9, var10 - (var19.field_C >> 1), 256);
               return;
@@ -237,7 +237,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10Lifetime1 = var23_ref.getTextOriginY(100, (UiWidget) (this), param2) + (var23_ref.getTextLayout(param0 ^ 4, (UiWidget) (this)).getLayoutHeight(117) >> 1);
           if (var6 != MenuSelectionInput.field_f &&
             var6 != RichTextLayout.field_o) {
-            if (fg.field_d == var6) {
+            if (CsvAndClientPacketSupport.field_d == var6) {
               var24 = AccountServiceResult.field_g[2];
               var24.drawAdditive(var9Lifetime1, var10Lifetime1 - (var24.field_C >> 1), 256);
               return;
@@ -287,7 +287,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10Lifetime2 = var28_ref.getTextOriginY(100, (UiWidget) (this), param2) + (var28_ref.getTextLayout(param0 ^ 4, (UiWidget) (this)).getLayoutHeight(117) >> 1);
           if (var6Lifetime1 != MenuSelectionInput.field_f &&
             var6Lifetime1 != RichTextLayout.field_o) {
-            if (fg.field_d == var6Lifetime1) {
+            if (CsvAndClientPacketSupport.field_d == var6Lifetime1) {
               var29 = AccountServiceResult.field_g[2];
               var29.drawAdditive(var9Lifetime2, var10Lifetime2 - (var29.field_C >> 1), 256);
               return;
@@ -336,7 +336,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var10Lifetime3 = var33_ref.getTextOriginY(100, (UiWidget) (this), param2) + (var33_ref.getTextLayout(param0 ^ 4, (UiWidget) (this)).getLayoutHeight(117) >> 1);
         if (var6Lifetime2 != MenuSelectionInput.field_f &&
           var6Lifetime2 != RichTextLayout.field_o) {
-          if (fg.field_d == var6Lifetime2) {
+          if (CsvAndClientPacketSupport.field_d == var6Lifetime2) {
             var34 = AccountServiceResult.field_g[2];
             var34.drawAdditive(var9Lifetime3, var10Lifetime3 - (var34.field_C >> 1), 256);
             return;
