@@ -9372,6 +9372,14 @@
       "renamedSymbol": "M:RichTextWidget.clearStaticReferences(Z)V"
     },
     {
+      "symbol": "M:ri.a([BIIB)V",
+      "originalName": "a",
+      "to": "fillByteArrayRange",
+      "evidence": "Source-purpose review: Fills the requested byte array segment with the same byte value.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ArrayBlockSupport.fillByteArrayRange([BIIB)V"
+    },
+    {
       "symbol": "M:ri.a([BI[BII)V",
       "originalName": "a",
       "to": "copyByteRange",
@@ -133436,7 +133444,7 @@
     },
     {
       "symbol": "L:ri.a([BIIB)V#0",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#0",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#0",
       "originalName": "incrementValue$0",
       "renamedName": "incrementValue$0",
       "declaration": {
@@ -133447,7 +133455,7 @@
     },
     {
       "symbol": "L:ri.a([BIIB)V#1",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#1",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#1",
       "originalName": "incrementValue$1",
       "renamedName": "incrementValue$1",
       "declaration": {
@@ -133458,7 +133466,7 @@
     },
     {
       "symbol": "L:ri.a([BIIB)V#2",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#2",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#2",
       "originalName": "incrementValue$2",
       "renamedName": "incrementValue$2",
       "declaration": {
@@ -133469,7 +133477,7 @@
     },
     {
       "symbol": "L:ri.a([BIIB)V#3",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#3",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#3",
       "originalName": "incrementValue$3",
       "renamedName": "incrementValue$3",
       "declaration": {
@@ -133480,7 +133488,7 @@
     },
     {
       "symbol": "L:ri.a([BIIB)V#4",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#4",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#4",
       "originalName": "incrementValue$4",
       "renamedName": "incrementValue$4",
       "declaration": {
@@ -133491,7 +133499,7 @@
     },
     {
       "symbol": "L:ri.a([BIIB)V#5",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#5",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#5",
       "originalName": "incrementValue$5",
       "renamedName": "incrementValue$5",
       "declaration": {
@@ -133502,7 +133510,7 @@
     },
     {
       "symbol": "L:ri.a([BIIB)V#6",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#6",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#6",
       "originalName": "incrementValue$6",
       "renamedName": "incrementValue$6",
       "declaration": {
@@ -133513,7 +133521,7 @@
     },
     {
       "symbol": "L:ri.a([BIIB)V#7",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#7",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#7",
       "originalName": "incrementValue$7",
       "renamedName": "incrementValue$7",
       "declaration": {
@@ -133524,7 +133532,7 @@
     },
     {
       "symbol": "L:ri.a([BIIB)V#8",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#8",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#8",
       "originalName": "incrementValue$8",
       "renamedName": "incrementValue$8",
       "declaration": {
@@ -181319,9 +181327,9 @@
     },
     {
       "symbol": "M:ri.a([BIIB)V",
-      "renamedSymbol": "M:ArrayBlockSupport.a([BIIB)V",
+      "renamedSymbol": "M:ArrayBlockSupport.fillByteArrayRange([BIIB)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "fillByteArrayRange",
       "declaration": {
         "file": "ri.java",
         "start": 6404,
@@ -230159,7 +230167,7 @@
     },
     {
       "symbol": "P:ri.a([BIIB)V#0",
-      "renamedSymbol": "P:ArrayBlockSupport.a([BIIB)V#0",
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -230170,7 +230178,7 @@
     },
     {
       "symbol": "P:ri.a([BIIB)V#1",
-      "renamedSymbol": "P:ArrayBlockSupport.a([BIIB)V#1",
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -230181,7 +230189,7 @@
     },
     {
       "symbol": "P:ri.a([BIIB)V#2",
-      "renamedSymbol": "P:ArrayBlockSupport.a([BIIB)V#2",
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -230192,7 +230200,7 @@
     },
     {
       "symbol": "P:ri.a([BIIB)V#3",
-      "renamedSymbol": "P:ArrayBlockSupport.a([BIIB)V#3",
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -330888,7 +330896,7 @@
       "original": "ri.java",
       "renamed": "ArrayBlockSupport.java",
       "inputSha256": "4bf5ee7454fa89595d59ceac3a5acb36d2b3ad8ceb102b66938b6426d9054f77",
-      "outputSha256": "f4dba09fb289105a58aa70c45366bc56302d331af9c09e641f2608a69fbaf872",
+      "outputSha256": "60d51ded980198f70e706fbb8c0295356361c1a25373e701182bd09dcc9cbfaa",
       "edits": [
         {
           "start": 50,
@@ -330917,6 +330925,13 @@
           "symbol": "M:ri.a([IIII)V",
           "original": "a",
           "renamed": "fillInts"
+        },
+        {
+          "start": 6404,
+          "end": 6405,
+          "symbol": "M:ri.a([BIIB)V",
+          "original": "a",
+          "renamed": "fillByteArrayRange"
         },
         {
           "start": 7914,
@@ -334201,7 +334216,7 @@
       "original": "sb.java",
       "renamed": "sb.java",
       "inputSha256": "7ea954fa94ce5625ebb9540f712fb9cb62a7625536dd2f2684fa3c3314f487ab",
-      "outputSha256": "51d15b79efa628edb3385179379874375066f47aab241a0acfd76c43371ca563",
+      "outputSha256": "5e2b8b8289818234ccb6097addcd93f66b473216bcc30b741024fef7259c385a",
       "edits": [
         {
           "start": 66,
@@ -334370,6 +334385,13 @@
           "symbol": "C:ri",
           "original": "ri",
           "renamed": "ArrayBlockSupport"
+        },
+        {
+          "start": 3836,
+          "end": 3837,
+          "symbol": "M:ri.a([BIIB)V",
+          "original": "a",
+          "renamed": "fillByteArrayRange"
         }
       ]
     },
@@ -370849,10 +370871,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/stellarshard"
     },
-    "rulesSha256": "b88f7b15c9b2bd3af2887561fff77a9ef7519b261c9443bbd30dd2a02ae2765a",
+    "rulesSha256": "86184ca380c8ca8433011eb4cd44be28c97bedf707eba6ee34da66fbf7671141",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "9d9c98a5028d8eddcf415fce59efe128ac35f26d7fbc0a1a9625a14d0c67274a",
-    "outputTreeSha256": "06653b5c2f9f539e3a6f1807e60f016facb70d108d7d57894592c0e10b95bb02",
+    "outputTreeSha256": "77492a1d330ea76b8d9954c9bb3cd7e0ef635e4ee60229cf97bee1c0db077505",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

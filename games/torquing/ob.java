@@ -199,6 +199,6 @@ final class ob {
 
     static {
         field_a = new byte[65536];
-        ArrayBlockSupport.a(field_a, 0, 65536, (byte) -128);
+        ArrayBlockSupport.fillByteArrayRange(field_a, 0, 65536, (byte) -128);
     }
 }

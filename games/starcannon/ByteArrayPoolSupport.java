@@ -164,6 +164,6 @@ final class ByteArrayPoolSupport {
         field_i = "HELIX LASER - Switches the Nova Ray to use the defensive burst of the helix laser.";
         field_g = new byte[65536];
         field_e = "Close";
-        ArrayBlockSupport.a(field_g, 0, 65536, (byte) -128);
+        ArrayBlockSupport.fillByteArrayRange(field_g, 0, 65536, (byte) -128);
     }
 }

@@ -32633,7 +32633,7 @@
       "to": "previousIntegerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#0"
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#0"
     },
     {
       "symbol": "L:an.a([BIIB)V#1",
@@ -32641,7 +32641,7 @@
       "to": "previousIntegerLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#1"
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#1"
     },
     {
       "symbol": "L:an.a([BIIB)V#2",
@@ -32649,7 +32649,7 @@
       "to": "previousIntegerLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#2"
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#2"
     },
     {
       "symbol": "L:an.a([BIIB)V#3",
@@ -32657,7 +32657,7 @@
       "to": "previousIntegerLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#3"
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#3"
     },
     {
       "symbol": "L:an.a([BIIB)V#4",
@@ -32665,7 +32665,7 @@
       "to": "previousIntegerLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#4"
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#4"
     },
     {
       "symbol": "L:an.a([BIIB)V#5",
@@ -32673,7 +32673,7 @@
       "to": "previousIntegerLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#5"
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#5"
     },
     {
       "symbol": "L:an.a([BIIB)V#6",
@@ -32681,7 +32681,7 @@
       "to": "previousIntegerLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#6"
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#6"
     },
     {
       "symbol": "L:an.a([BIIB)V#7",
@@ -32689,7 +32689,7 @@
       "to": "previousIntegerLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#7"
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#7"
     },
     {
       "symbol": "L:an.a([BIIB)V#8",
@@ -32697,7 +32697,7 @@
       "to": "previousIntegerLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#8"
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#8"
     },
     {
       "symbol": "L:b.a(I)V#0",
@@ -147910,10 +147910,10 @@
     {
       "symbol": "M:an.a([BIIB)V",
       "originalName": "a",
-      "to": "performAction0072",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:ArrayBlockSupport.performAction0072([BIIB)V"
+      "to": "fillByteArrayRange",
+      "evidence": "Source-purpose review: Fills the requested byte array segment with the same byte value.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ArrayBlockSupport.fillByteArrayRange([BIIB)V"
     },
     {
       "symbol": "M:an.a([BI[BII)V",
@@ -168249,7 +168249,7 @@
       "to": "byteArrayArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:ArrayBlockSupport.performAction0072([BIIB)V#0"
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#0"
     },
     {
       "symbol": "P:an.a([BIIB)V#1",
@@ -168257,7 +168257,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:ArrayBlockSupport.performAction0072([BIIB)V#1"
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#1"
     },
     {
       "symbol": "P:an.a([BIIB)V#2",
@@ -168265,7 +168265,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:ArrayBlockSupport.performAction0072([BIIB)V#2"
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#2"
     },
     {
       "symbol": "P:an.a([BIIB)V#3",
@@ -168273,7 +168273,7 @@
       "to": "byteArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:ArrayBlockSupport.performAction0072([BIIB)V#3"
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#3"
     },
     {
       "symbol": "P:an.a([BI[BII)V#0",
@@ -267614,7 +267614,7 @@
     },
     {
       "symbol": "L:an.a([BIIB)V#0",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#0",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#0",
       "originalName": "incrementValue$0",
       "renamedName": "previousIntegerLocal1",
       "declaration": {
@@ -267625,7 +267625,7 @@
     },
     {
       "symbol": "L:an.a([BIIB)V#1",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#1",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#1",
       "originalName": "incrementValue$1",
       "renamedName": "previousIntegerLocal2",
       "declaration": {
@@ -267636,7 +267636,7 @@
     },
     {
       "symbol": "L:an.a([BIIB)V#2",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#2",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#2",
       "originalName": "incrementValue$2",
       "renamedName": "previousIntegerLocal3",
       "declaration": {
@@ -267647,7 +267647,7 @@
     },
     {
       "symbol": "L:an.a([BIIB)V#3",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#3",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#3",
       "originalName": "incrementValue$3",
       "renamedName": "previousIntegerLocal4",
       "declaration": {
@@ -267658,7 +267658,7 @@
     },
     {
       "symbol": "L:an.a([BIIB)V#4",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#4",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#4",
       "originalName": "incrementValue$4",
       "renamedName": "previousIntegerLocal5",
       "declaration": {
@@ -267669,7 +267669,7 @@
     },
     {
       "symbol": "L:an.a([BIIB)V#5",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#5",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#5",
       "originalName": "incrementValue$5",
       "renamedName": "previousIntegerLocal6",
       "declaration": {
@@ -267680,7 +267680,7 @@
     },
     {
       "symbol": "L:an.a([BIIB)V#6",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#6",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#6",
       "originalName": "incrementValue$6",
       "renamedName": "previousIntegerLocal7",
       "declaration": {
@@ -267691,7 +267691,7 @@
     },
     {
       "symbol": "L:an.a([BIIB)V#7",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#7",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#7",
       "originalName": "incrementValue$7",
       "renamedName": "previousIntegerLocal8",
       "declaration": {
@@ -267702,7 +267702,7 @@
     },
     {
       "symbol": "L:an.a([BIIB)V#8",
-      "renamedSymbol": "L:ArrayBlockSupport.performAction0072([BIIB)V#8",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#8",
       "originalName": "incrementValue$8",
       "renamedName": "previousIntegerLocal9",
       "declaration": {
@@ -430953,9 +430953,9 @@
     },
     {
       "symbol": "M:an.a([BIIB)V",
-      "renamedSymbol": "M:ArrayBlockSupport.performAction0072([BIIB)V",
+      "renamedSymbol": "M:ArrayBlockSupport.fillByteArrayRange([BIIB)V",
       "originalName": "a",
-      "renamedName": "performAction0072",
+      "renamedName": "fillByteArrayRange",
       "declaration": {
         "file": "an.java",
         "start": 9788,
@@ -462446,7 +462446,7 @@
     },
     {
       "symbol": "P:an.a([BIIB)V#0",
-      "renamedSymbol": "P:ArrayBlockSupport.performAction0072([BIIB)V#0",
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#0",
       "originalName": "param0",
       "renamedName": "byteArrayArgument1",
       "declaration": {
@@ -462457,7 +462457,7 @@
     },
     {
       "symbol": "P:an.a([BIIB)V#1",
-      "renamedSymbol": "P:ArrayBlockSupport.performAction0072([BIIB)V#1",
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -462468,7 +462468,7 @@
     },
     {
       "symbol": "P:an.a([BIIB)V#2",
-      "renamedSymbol": "P:ArrayBlockSupport.performAction0072([BIIB)V#2",
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -462479,7 +462479,7 @@
     },
     {
       "symbol": "P:an.a([BIIB)V#3",
-      "renamedSymbol": "P:ArrayBlockSupport.performAction0072([BIIB)V#3",
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#3",
       "originalName": "param3",
       "renamedName": "byteArgument4",
       "declaration": {
@@ -569484,7 +569484,7 @@
       "original": "an.java",
       "renamed": "ArrayBlockSupport.java",
       "inputSha256": "e4c49844ad1bb0e1fe42cde7786d03c1d411be61278a3329f710b93ca30fb930",
-      "outputSha256": "a264711bbc4d9048b6918c6517472050337274f85f994274c77d42b6203f3dd1",
+      "outputSha256": "ac8a78542dc3c0728383e323a554240614adddd919aa46b1d90ef85e1239654a",
       "edits": [
         {
           "start": 50,
@@ -574230,7 +574230,7 @@
           "end": 9789,
           "symbol": "M:an.a([BIIB)V",
           "original": "a",
-          "renamed": "performAction0072"
+          "renamed": "fillByteArrayRange"
         },
         {
           "start": 9797,
@@ -708321,7 +708321,7 @@
       "original": "client.java",
       "renamed": "DekoBlokoClient.java",
       "inputSha256": "762f5e43ad92e5c59eb72fec239e808c117daf40f5ad8dc76e6e4bdc4a4cf96f",
-      "outputSha256": "6b673ad2721b19f9ca7a811d57e76697063647ef991be4e2a195d0f16897dd70",
+      "outputSha256": "4e7126513eddb89285cc855387eb62c181c415ba587a85973dda82da9b941a30",
       "edits": [
         {
           "start": 57,
@@ -760644,7 +760644,7 @@
           "end": 131970,
           "symbol": "M:an.a([BIIB)V",
           "original": "a",
-          "renamed": "performAction0072"
+          "renamed": "fillByteArrayRange"
         },
         {
           "start": 131971,
@@ -1668828,7 +1668828,7 @@
       "original": "uk.java",
       "renamed": "AnimatedTileRegion.java",
       "inputSha256": "4e2415f7ae7b5366060c7921f04308bacafd24b7bcaae4867f987eeeb0dd8c21",
-      "outputSha256": "262afc975484a567f4b0f0d8748638bde749d4eb9dc16b170e2439262707b0a5",
+      "outputSha256": "f59cdd1c8b3ed44f108078377337d093b9b7fd1472c50eeaf21d0bdfe758a208",
       "edits": [
         {
           "start": 71,
@@ -1670979,7 +1670979,7 @@
           "end": 5587,
           "symbol": "M:an.a([BIIB)V",
           "original": "a",
-          "renamed": "performAction0072"
+          "renamed": "fillByteArrayRange"
         },
         {
           "start": 5588,
@@ -1671259,7 +1671259,7 @@
           "end": 6517,
           "symbol": "M:an.a([BIIB)V",
           "original": "a",
-          "renamed": "performAction0072"
+          "renamed": "fillByteArrayRange"
         },
         {
           "start": 6518,
@@ -1672703,7 +1672703,7 @@
           "end": 11177,
           "symbol": "M:an.a([BIIB)V",
           "original": "a",
-          "renamed": "performAction0072"
+          "renamed": "fillByteArrayRange"
         },
         {
           "start": 11178,
@@ -1672983,7 +1672983,7 @@
           "end": 12144,
           "symbol": "M:an.a([BIIB)V",
           "original": "a",
-          "renamed": "performAction0072"
+          "renamed": "fillByteArrayRange"
         },
         {
           "start": 12145,
@@ -1763840,10 +1763840,10 @@
       "commit": "1655ca853d0d4027018f3efcdc37be76ab7895f4",
       "subdirectory": "games/dekobloko"
     },
-    "rulesSha256": "378a028e171eed1a4fc6073f33d5b04fe045d56bffbeef7ad52c701d61c3d9e4",
+    "rulesSha256": "f751825742f06906d0a7ab0f51e39b71465be9ec04f0d8a44dfaa98c3c16e7c2",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "889d4c36cb11f8cc007dc663a1f4a375f6d1a96a9677a6a24037a9c86fb474d8",
-    "outputTreeSha256": "c6578bddafff05104e14114075dc283c15ef656d06f8b3f5b14a87671ae255a6",
+    "outputTreeSha256": "475467e57d6356e01b48b4ddafde6cde1479533c8e0725f7db2b77e1e05995a6",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

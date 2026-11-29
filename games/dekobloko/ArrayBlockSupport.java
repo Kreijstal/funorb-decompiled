@@ -284,7 +284,7 @@ final class ArrayBlockSupport {
         }
     }
 
-    final static void performAction0072(byte[] byteArrayArgument1, int integerArgument2, int integerArgument3, byte byteArgument4) {
+    final static void fillByteArrayRange(byte[] byteArrayArgument1, int integerArgument2, int integerArgument3, byte byteArgument4) {
         int previousIntegerLocal1 = 0;
         int previousIntegerLocal2 = 0;
         int previousIntegerLocal3 = 0;

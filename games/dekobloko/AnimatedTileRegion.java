@@ -158,7 +158,7 @@ final class AnimatedTileRegion extends HashNode {
                       if (indexedSpriteLocal22 == null) {
                         indexedSpriteLocal26 = new IndexedSprite(this.integerState0816, this.integerState0811, 0);
                         indexedSpriteLocal22 = indexedSpriteLocal26;
-                        ArrayBlockSupport.performAction0072(indexedSpriteLocal26.byteArrayState0021, 0, this.integerState0816 * this.integerState0811, (byte) 1);
+                        ArrayBlockSupport.fillByteArrayRange(indexedSpriteLocal26.byteArrayState0021, 0, this.integerState0816 * this.integerState0811, (byte) 1);
                         animatedTileRegionLocal25.indexedSpriteArrayState0005[integerLocal19 + this.integerState0817 * integerLocal11] = indexedSpriteLocal26;
                       }
                       indexedSpriteLocal22.byteArrayState0021[integerLocal20 + integerLocal52 * this.integerState0816] = (byte) 0;
@@ -179,7 +179,7 @@ final class AnimatedTileRegion extends HashNode {
                     if (indexedSpriteLocal46 == null) {
                       indexedSpriteLocal27 = new IndexedSprite(this.integerState0816, this.integerState0811, 0);
                       indexedSpriteLocal46 = indexedSpriteLocal27;
-                      ArrayBlockSupport.performAction0072(indexedSpriteLocal27.byteArrayState0021, 0, this.integerState0816 * this.integerState0811, (byte) 1);
+                      ArrayBlockSupport.fillByteArrayRange(indexedSpriteLocal27.byteArrayState0021, 0, this.integerState0816 * this.integerState0811, (byte) 1);
                       this.indexedSpriteArrayState0005[this.integerState0817 * integerLocal11 + integerLocal19] = indexedSpriteLocal27;
                     }
                     indexedSpriteLocal46.byteArrayState0021[integerLocal52 * this.integerState0816 + integerLocal20] = (byte) 0;
@@ -270,7 +270,7 @@ final class AnimatedTileRegion extends HashNode {
                       if (indexedSpriteLocal23 == null) {
                         indexedSpriteLocal28 = new IndexedSprite(this.integerState0816, this.integerState0811, 0);
                         indexedSpriteLocal23 = indexedSpriteLocal28;
-                        ArrayBlockSupport.performAction0072(indexedSpriteLocal28.byteArrayState0021, 0, this.integerState0816 * this.integerState0811, (byte) 1);
+                        ArrayBlockSupport.fillByteArrayRange(indexedSpriteLocal28.byteArrayState0021, 0, this.integerState0816 * this.integerState0811, (byte) 1);
                         animatedTileRegionLocal25.indexedSpriteArrayState0005[this.integerState0817 * integerLocal44 + integerLocal36] = indexedSpriteLocal28;
                       }
                       indexedSpriteLocal23.byteArrayState0021[integerLocal21 * this.integerState0816 + integerLocal41] = (byte) 0;
@@ -291,7 +291,7 @@ final class AnimatedTileRegion extends HashNode {
                     if (indexedSpriteLocal47 == null) {
                       indexedSpriteLocal29 = new IndexedSprite(this.integerState0816, this.integerState0811, 0);
                       indexedSpriteLocal47 = indexedSpriteLocal29;
-                      ArrayBlockSupport.performAction0072(indexedSpriteLocal29.byteArrayState0021, 0, this.integerState0816 * this.integerState0811, (byte) 1);
+                      ArrayBlockSupport.fillByteArrayRange(indexedSpriteLocal29.byteArrayState0021, 0, this.integerState0816 * this.integerState0811, (byte) 1);
                       this.indexedSpriteArrayState0005[integerLocal36 + integerLocal44 * this.integerState0817] = indexedSpriteLocal29;
                     }
                     indexedSpriteLocal47.byteArrayState0021[integerLocal41 + this.integerState0816 * integerLocal21] = (byte) 0;

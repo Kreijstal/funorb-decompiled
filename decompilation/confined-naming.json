@@ -8540,6 +8540,14 @@
       "renamedSymbol": "M:li.clearStaticReferences(I)V"
     },
     {
+      "symbol": "M:lj.a([BIIB)V",
+      "originalName": "a",
+      "to": "fillByteArrayRange",
+      "evidence": "Source-purpose review: Fills the requested byte array segment with the same byte value.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ArrayBlockSupport.fillByteArrayRange([BIIB)V"
+    },
+    {
       "symbol": "M:lj.a([BI[BII)V",
       "originalName": "a",
       "to": "copyByteRange",
@@ -134332,7 +134340,7 @@
     },
     {
       "symbol": "L:lj.a([BIIB)V#0",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#0",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#0",
       "originalName": "incrementValue$0",
       "renamedName": "incrementValue$0",
       "declaration": {
@@ -134343,7 +134351,7 @@
     },
     {
       "symbol": "L:lj.a([BIIB)V#1",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#1",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#1",
       "originalName": "incrementValue$1",
       "renamedName": "incrementValue$1",
       "declaration": {
@@ -134354,7 +134362,7 @@
     },
     {
       "symbol": "L:lj.a([BIIB)V#2",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#2",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#2",
       "originalName": "incrementValue$2",
       "renamedName": "incrementValue$2",
       "declaration": {
@@ -134365,7 +134373,7 @@
     },
     {
       "symbol": "L:lj.a([BIIB)V#3",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#3",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#3",
       "originalName": "incrementValue$3",
       "renamedName": "incrementValue$3",
       "declaration": {
@@ -134376,7 +134384,7 @@
     },
     {
       "symbol": "L:lj.a([BIIB)V#4",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#4",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#4",
       "originalName": "incrementValue$4",
       "renamedName": "incrementValue$4",
       "declaration": {
@@ -134387,7 +134395,7 @@
     },
     {
       "symbol": "L:lj.a([BIIB)V#5",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#5",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#5",
       "originalName": "incrementValue$5",
       "renamedName": "incrementValue$5",
       "declaration": {
@@ -134398,7 +134406,7 @@
     },
     {
       "symbol": "L:lj.a([BIIB)V#6",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#6",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#6",
       "originalName": "incrementValue$6",
       "renamedName": "incrementValue$6",
       "declaration": {
@@ -134409,7 +134417,7 @@
     },
     {
       "symbol": "L:lj.a([BIIB)V#7",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#7",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#7",
       "originalName": "incrementValue$7",
       "renamedName": "incrementValue$7",
       "declaration": {
@@ -134420,7 +134428,7 @@
     },
     {
       "symbol": "L:lj.a([BIIB)V#8",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#8",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#8",
       "originalName": "incrementValue$8",
       "renamedName": "incrementValue$8",
       "declaration": {
@@ -223795,9 +223803,9 @@
     },
     {
       "symbol": "M:lj.a([BIIB)V",
-      "renamedSymbol": "M:ArrayBlockSupport.a([BIIB)V",
+      "renamedSymbol": "M:ArrayBlockSupport.fillByteArrayRange([BIIB)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "fillByteArrayRange",
       "declaration": {
         "file": "lj.java",
         "start": 9788,
@@ -274395,7 +274403,7 @@
     },
     {
       "symbol": "P:lj.a([BIIB)V#0",
-      "renamedSymbol": "P:ArrayBlockSupport.a([BIIB)V#0",
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -274406,7 +274414,7 @@
     },
     {
       "symbol": "P:lj.a([BIIB)V#1",
-      "renamedSymbol": "P:ArrayBlockSupport.a([BIIB)V#1",
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -274417,7 +274425,7 @@
     },
     {
       "symbol": "P:lj.a([BIIB)V#2",
-      "renamedSymbol": "P:ArrayBlockSupport.a([BIIB)V#2",
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -274428,7 +274436,7 @@
     },
     {
       "symbol": "P:lj.a([BIIB)V#3",
-      "renamedSymbol": "P:ArrayBlockSupport.a([BIIB)V#3",
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -388876,7 +388884,7 @@
       "original": "lj.java",
       "renamed": "ArrayBlockSupport.java",
       "inputSha256": "a40d0d016a85b129d3e61328121b9e433828a03e9847533665e1dc0d64067c57",
-      "outputSha256": "eca145dfe5f6220f82742a408356aa5715153a1cb9400806acd065c3fe5c9893",
+      "outputSha256": "391054b98d294ed43acf703692e3202b30ca8aa5c900d3affd9707f082a26ad3",
       "edits": [
         {
           "start": 50,
@@ -388919,6 +388927,13 @@
           "symbol": "M:lj.a([Ljava/lang/Object;I[Ljava/lang/Object;II)V",
           "original": "a",
           "renamed": "copyObjectRange"
+        },
+        {
+          "start": 9788,
+          "end": 9789,
+          "symbol": "M:lj.a([BIIB)V",
+          "original": "a",
+          "renamed": "fillByteArrayRange"
         }
       ]
     },
@@ -420610,7 +420625,7 @@
       "original": "sa.java",
       "renamed": "DampedProjectile.java",
       "inputSha256": "3249bec2d9d638cf8423b0d31fcabf0a0267728c0ea909397e68e859e4903cd8",
-      "outputSha256": "4f43caa19329ae08838b282c45845561752ff9431cb956cad840e36a306dd048",
+      "outputSha256": "f5fc5b946a4d3d0cbbb68e2018ab3a53f6cdb5c3850abf98a02f2415f9174034",
       "edits": [
         {
           "start": 53,
@@ -421143,6 +421158,13 @@
           "symbol": "C:lj",
           "original": "lj",
           "renamed": "ArrayBlockSupport"
+        },
+        {
+          "start": 10540,
+          "end": 10541,
+          "symbol": "M:lj.a([BIIB)V",
+          "original": "a",
+          "renamed": "fillByteArrayRange"
         }
       ]
     },
@@ -452288,10 +452310,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/confined"
     },
-    "rulesSha256": "3d49017c6a829d3f20b64aa6d2451b9ef93f4caf1fba0605d53bde9f4e6d5fab",
+    "rulesSha256": "ee22617957d9e58dbda42723cb7c51bcf58b1fbccc0fca5c53722efdaca024a9",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "3283895f8dc052748cf3c652a9fec0add07959ff5988d73f8f930e4917db949c",
-    "outputTreeSha256": "d8124571dfed8b8570e85e1300e9b5b851a2e44ebaf2b9fd2e5a99d6aba68db4",
+    "outputTreeSha256": "59c8b4922548c2b59e4ffeae33a239328ef185ad1bf1396b81a9ae577a00efd3",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

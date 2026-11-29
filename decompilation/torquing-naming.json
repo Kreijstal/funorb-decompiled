@@ -3708,6 +3708,14 @@
       "renamedSymbol": "M:dj.clearStaticReferences(B)V"
     },
     {
+      "symbol": "M:dk.a([BIIB)V",
+      "originalName": "a",
+      "to": "fillByteArrayRange",
+      "evidence": "Source-purpose review: Fills the requested byte array segment with the same byte value.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ArrayBlockSupport.fillByteArrayRange([BIIB)V"
+    },
+    {
       "symbol": "M:dk.a([BI[BII)V",
       "originalName": "a",
       "to": "copyByteRange",
@@ -12698,6 +12706,14 @@
       "evidence": "Source-purpose review: Looks up an integer key in the table, probing consecutive slots and returning its stored index or -1.",
       "confidence": "reviewed",
       "renamedSymbol": "M:IntHashTable.findIndex(II)I"
+    },
+    {
+      "symbol": "M:vb.a(JJ)J",
+      "originalName": "a",
+      "to": "bitXorLong",
+      "evidence": "Source-purpose review: Returns the bitwise XOR of the two long operands.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:IntHashTable.bitXorLong(JJ)J"
     },
     {
       "symbol": "M:vc.a(BLjava/awt/Component;)V",
@@ -67295,7 +67311,7 @@
     },
     {
       "symbol": "L:dk.a([BIIB)V#0",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#0",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#0",
       "originalName": "incrementValue$0",
       "renamedName": "incrementValue$0",
       "declaration": {
@@ -67306,7 +67322,7 @@
     },
     {
       "symbol": "L:dk.a([BIIB)V#1",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#1",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#1",
       "originalName": "incrementValue$1",
       "renamedName": "incrementValue$1",
       "declaration": {
@@ -67317,7 +67333,7 @@
     },
     {
       "symbol": "L:dk.a([BIIB)V#2",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#2",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#2",
       "originalName": "incrementValue$2",
       "renamedName": "incrementValue$2",
       "declaration": {
@@ -67328,7 +67344,7 @@
     },
     {
       "symbol": "L:dk.a([BIIB)V#3",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#3",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#3",
       "originalName": "incrementValue$3",
       "renamedName": "incrementValue$3",
       "declaration": {
@@ -67339,7 +67355,7 @@
     },
     {
       "symbol": "L:dk.a([BIIB)V#4",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#4",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#4",
       "originalName": "incrementValue$4",
       "renamedName": "incrementValue$4",
       "declaration": {
@@ -67350,7 +67366,7 @@
     },
     {
       "symbol": "L:dk.a([BIIB)V#5",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#5",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#5",
       "originalName": "incrementValue$5",
       "renamedName": "incrementValue$5",
       "declaration": {
@@ -67361,7 +67377,7 @@
     },
     {
       "symbol": "L:dk.a([BIIB)V#6",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#6",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#6",
       "originalName": "incrementValue$6",
       "renamedName": "incrementValue$6",
       "declaration": {
@@ -67372,7 +67388,7 @@
     },
     {
       "symbol": "L:dk.a([BIIB)V#7",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#7",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#7",
       "originalName": "incrementValue$7",
       "renamedName": "incrementValue$7",
       "declaration": {
@@ -67383,7 +67399,7 @@
     },
     {
       "symbol": "L:dk.a([BIIB)V#8",
-      "renamedSymbol": "L:ArrayBlockSupport.a([BIIB)V#8",
+      "renamedSymbol": "L:ArrayBlockSupport.fillByteArrayRange([BIIB)V#8",
       "originalName": "incrementValue$8",
       "renamedName": "incrementValue$8",
       "declaration": {
@@ -205554,7 +205570,7 @@
     },
     {
       "symbol": "L:vb.a(JJ)J#0",
-      "renamedSymbol": "L:IntHashTable.a(JJ)J#0",
+      "renamedSymbol": "L:IntHashTable.bitXorLong(JJ)J#0",
       "originalName": "stackIn_1_0",
       "renamedName": "stackIn_1_0",
       "declaration": {
@@ -205565,7 +205581,7 @@
     },
     {
       "symbol": "L:vb.a(JJ)J#1",
-      "renamedSymbol": "L:IntHashTable.a(JJ)J#1",
+      "renamedSymbol": "L:IntHashTable.bitXorLong(JJ)J#1",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -205576,7 +205592,7 @@
     },
     {
       "symbol": "L:vb.a(JJ)J#2",
-      "renamedSymbol": "L:IntHashTable.a(JJ)J#2",
+      "renamedSymbol": "L:IntHashTable.bitXorLong(JJ)J#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -205587,7 +205603,7 @@
     },
     {
       "symbol": "L:vb.a(JJ)J#3",
-      "renamedSymbol": "L:IntHashTable.a(JJ)J#3",
+      "renamedSymbol": "L:IntHashTable.bitXorLong(JJ)J#3",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -223693,9 +223709,9 @@
     },
     {
       "symbol": "M:dk.a([BIIB)V",
-      "renamedSymbol": "M:ArrayBlockSupport.a([BIIB)V",
+      "renamedSymbol": "M:ArrayBlockSupport.fillByteArrayRange([BIIB)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "fillByteArrayRange",
       "declaration": {
         "file": "dk.java",
         "start": 12909,
@@ -247453,9 +247469,9 @@
     },
     {
       "symbol": "M:vb.a(JJ)J",
-      "renamedSymbol": "M:IntHashTable.a(JJ)J",
+      "renamedSymbol": "M:IntHashTable.bitXorLong(JJ)J",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "bitXorLong",
       "declaration": {
         "file": "vb.java",
         "start": 12433,
@@ -259608,7 +259624,7 @@
     },
     {
       "symbol": "P:dk.a([BIIB)V#0",
-      "renamedSymbol": "P:ArrayBlockSupport.a([BIIB)V#0",
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259619,7 +259635,7 @@
     },
     {
       "symbol": "P:dk.a([BIIB)V#1",
-      "renamedSymbol": "P:ArrayBlockSupport.a([BIIB)V#1",
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -259630,7 +259646,7 @@
     },
     {
       "symbol": "P:dk.a([BIIB)V#2",
-      "renamedSymbol": "P:ArrayBlockSupport.a([BIIB)V#2",
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -259641,7 +259657,7 @@
     },
     {
       "symbol": "P:dk.a([BIIB)V#3",
-      "renamedSymbol": "P:ArrayBlockSupport.a([BIIB)V#3",
+      "renamedSymbol": "P:ArrayBlockSupport.fillByteArrayRange([BIIB)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -317809,7 +317825,7 @@
     },
     {
       "symbol": "P:vb.a(JJ)J#0",
-      "renamedSymbol": "P:IntHashTable.a(JJ)J#0",
+      "renamedSymbol": "P:IntHashTable.bitXorLong(JJ)J#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -317820,7 +317836,7 @@
     },
     {
       "symbol": "P:vb.a(JJ)J#1",
-      "renamedSymbol": "P:IntHashTable.a(JJ)J#1",
+      "renamedSymbol": "P:IntHashTable.bitXorLong(JJ)J#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -350559,7 +350575,7 @@
       "original": "dk.java",
       "renamed": "ArrayBlockSupport.java",
       "inputSha256": "ba8cc5202112506c3e736370263cff364a9781bd51d8d84919331266ea7acc45",
-      "outputSha256": "932392a0d46f400cb853a0b853f0295c54ebc13542307ecd5990d8a84ce1e8a4",
+      "outputSha256": "beba29ef90a06300d6b9e6a5963933948334aa44685c2838ebcb6758076c9968",
       "edits": [
         {
           "start": 50,
@@ -350602,6 +350618,13 @@
           "symbol": "M:dk.a([II[III)V",
           "original": "a",
           "renamed": "copyIntRange"
+        },
+        {
+          "start": 12909,
+          "end": 12910,
+          "symbol": "M:dk.a([BIIB)V",
+          "original": "a",
+          "renamed": "fillByteArrayRange"
         },
         {
           "start": 14419,
@@ -412153,7 +412176,7 @@
       "original": "mj.java",
       "renamed": "WhirlpoolHasher.java",
       "inputSha256": "79d878f08c5b2fb6c01a828056a775f47c7aad4b078789b21b1c951ffa3b6781",
-      "outputSha256": "16cfd638d0abf4fe72670576ee17fe30990fb032730084ec2fb467806f27a076",
+      "outputSha256": "12e2afd701b99f9e0ba8ad345f2e663cd4388be1739b4ef57cbf2d2b4dc9cabf",
       "edits": [
         {
           "start": 50,
@@ -412331,11 +412354,25 @@
           "renamed": "IntHashTable"
         },
         {
+          "start": 6857,
+          "end": 6858,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
+        },
+        {
           "start": 6859,
           "end": 6861,
           "symbol": "C:vb",
           "original": "vb",
           "renamed": "IntHashTable"
+        },
+        {
+          "start": 6862,
+          "end": 6863,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
         },
         {
           "start": 6867,
@@ -412352,11 +412389,25 @@
           "renamed": "IntHashTable"
         },
         {
+          "start": 6914,
+          "end": 6915,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
+        },
+        {
           "start": 6916,
           "end": 6918,
           "symbol": "C:vb",
           "original": "vb",
           "renamed": "IntHashTable"
+        },
+        {
+          "start": 6919,
+          "end": 6920,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
         },
         {
           "start": 6924,
@@ -412373,6 +412424,13 @@
           "renamed": "IntHashTable"
         },
         {
+          "start": 6972,
+          "end": 6973,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
+        },
+        {
           "start": 6977,
           "end": 6978,
           "symbol": "M:on.a(JJ)J",
@@ -412387,11 +412445,25 @@
           "renamed": "IntHashTable"
         },
         {
+          "start": 7025,
+          "end": 7026,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
+        },
+        {
           "start": 7027,
           "end": 7029,
           "symbol": "C:vb",
           "original": "vb",
           "renamed": "IntHashTable"
+        },
+        {
+          "start": 7030,
+          "end": 7031,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
         },
         {
           "start": 7035,
@@ -412436,11 +412508,25 @@
           "renamed": "IntHashTable"
         },
         {
+          "start": 7704,
+          "end": 7705,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
+        },
+        {
           "start": 8052,
           "end": 8054,
           "symbol": "C:vb",
           "original": "vb",
           "renamed": "IntHashTable"
+        },
+        {
+          "start": 8055,
+          "end": 8056,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
         },
         {
           "start": 8106,
@@ -412464,11 +412550,25 @@
           "renamed": "IntHashTable"
         },
         {
+          "start": 8481,
+          "end": 8482,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
+        },
+        {
           "start": 8888,
           "end": 8890,
           "symbol": "C:vb",
           "original": "vb",
           "renamed": "IntHashTable"
+        },
+        {
+          "start": 8891,
+          "end": 8892,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
         },
         {
           "start": 8951,
@@ -412492,11 +412592,25 @@
           "renamed": "IntHashTable"
         },
         {
+          "start": 9446,
+          "end": 9447,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
+        },
+        {
           "start": 9477,
           "end": 9479,
           "symbol": "C:vb",
           "original": "vb",
           "renamed": "IntHashTable"
+        },
+        {
+          "start": 9480,
+          "end": 9481,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
         },
         {
           "start": 9574,
@@ -421385,7 +421499,7 @@
       "original": "ob.java",
       "renamed": "ob.java",
       "inputSha256": "c5cc92020ba37ab0bdf03713da62539fc670989964c71c7a804a50da4ea38f74",
-      "outputSha256": "47bb31b581ae6cb0ed67a37bbf1a3b4155fb52467c4eff23387ffaa903898b70",
+      "outputSha256": "0e5795e609e5906d47d14fae5999f45c0358809177f0ff5da212d364c0044d6c",
       "edits": [
         {
           "start": 133,
@@ -421456,6 +421570,13 @@
           "symbol": "C:dk",
           "original": "dk",
           "renamed": "ArrayBlockSupport"
+        },
+        {
+          "start": 6988,
+          "end": 6989,
+          "symbol": "M:dk.a([BIIB)V",
+          "original": "a",
+          "renamed": "fillByteArrayRange"
         }
       ]
     },
@@ -455209,7 +455330,7 @@
       "original": "tp.java",
       "renamed": "tp.java",
       "inputSha256": "a753cc51fd37ee32a43ebd3b41edb380ecf8af1d6ff9923a88bdab9bdaea77aa",
-      "outputSha256": "66abaa32fe85da8da7ff68ccebaa27f167c78c0ca846da1e5f947129c39364b8",
+      "outputSha256": "08f12fab057e5cce9528c668c7db900f03397aa8dcf0b33ff7e654742f3d5e8c",
       "edits": [
         {
           "start": 90,
@@ -455387,6 +455508,13 @@
           "renamed": "IntHashTable"
         },
         {
+          "start": 8473,
+          "end": 8474,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
+        },
+        {
           "start": 8478,
           "end": 8479,
           "symbol": "M:on.a(JJ)J",
@@ -455399,6 +455527,13 @@
           "symbol": "C:vb",
           "original": "vb",
           "renamed": "IntHashTable"
+        },
+        {
+          "start": 8512,
+          "end": 8513,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
         },
         {
           "start": 8517,
@@ -455415,6 +455550,13 @@
           "renamed": "IntHashTable"
         },
         {
+          "start": 8553,
+          "end": 8554,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
+        },
+        {
           "start": 8558,
           "end": 8559,
           "symbol": "M:on.a(JJ)J",
@@ -455427,6 +455569,13 @@
           "symbol": "C:vb",
           "original": "vb",
           "renamed": "IntHashTable"
+        },
+        {
+          "start": 8597,
+          "end": 8598,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
         },
         {
           "start": 8602,
@@ -455443,6 +455592,13 @@
           "renamed": "IntHashTable"
         },
         {
+          "start": 8643,
+          "end": 8644,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
+        },
+        {
           "start": 8648,
           "end": 8649,
           "symbol": "M:on.a(JJ)J",
@@ -455457,11 +455613,25 @@
           "renamed": "IntHashTable"
         },
         {
+          "start": 8692,
+          "end": 8693,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
+        },
+        {
           "start": 8694,
           "end": 8696,
           "symbol": "C:vb",
           "original": "vb",
           "renamed": "IntHashTable"
+        },
+        {
+          "start": 8697,
+          "end": 8698,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
         },
         {
           "start": 8702,
@@ -461774,7 +461944,7 @@
       "original": "vb.java",
       "renamed": "IntHashTable.java",
       "inputSha256": "836d40da3cbae96da62c8243143c0fc37c5e5501226b4f4a77b5a58ae0924315",
-      "outputSha256": "02293a71e01283937fd6c2c0b34fa9ae46bf931ba948ca788c2ea25719c8cafa",
+      "outputSha256": "dff083b1698d65880a1199347730a0c62a38747edfd053b28c9362b3a6814830",
       "edits": [
         {
           "start": 50,
@@ -462283,6 +462453,13 @@
           "symbol": "M:rb.a(Ljava/lang/Throwable;Ljava/lang/String;)Lga;",
           "original": "a",
           "renamed": "wrapThrowable"
+        },
+        {
+          "start": 12433,
+          "end": 12434,
+          "symbol": "M:vb.a(JJ)J",
+          "original": "a",
+          "renamed": "bitXorLong"
         },
         {
           "start": 12876,
@@ -472767,10 +472944,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/torquing"
     },
-    "rulesSha256": "de7c11794e7c0137434381ceffa22230d0973c1b1409b62d086e958e32f788a2",
+    "rulesSha256": "c9073be4b827fc6cd0c8cf3d1772841ea5d31794a4910447ff2ef9b1fef72815",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "d5b607927334e94f96a23b7311ef60890204fe2a23d66a0571322079a17eec67",
-    "outputTreeSha256": "48ca23cd9c9209f876e279b3141906dc64cfce92eaaeb6ada3a9ef235f581f09",
+    "outputTreeSha256": "8869f940aad2fc32c04e0fedfa1e07b272cd55b4e76f137ae34d0b7d36bf14ae",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

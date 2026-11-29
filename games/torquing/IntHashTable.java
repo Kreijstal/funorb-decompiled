@@ -332,7 +332,7 @@ final class IntHashTable {
         }
     }
 
-    static long a(long param0, long param1) {
+    static long bitXorLong(long param0, long param1) {
         long stackIn_1_0 = 0L;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;

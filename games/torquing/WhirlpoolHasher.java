@@ -187,7 +187,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_j[var2] = IntHashTable.a(IntHashTable.a(on.bitwiseAnd((long)this.field_h[6 + var3], 255L) << 8, IntHashTable.a(IntHashTable.a(on.bitwiseAnd((long)this.field_h[4 + var3], 255L) << 24, IntHashTable.a(on.bitwiseAnd(255L, (long)this.field_h[var3 + 3]) << 32, IntHashTable.a(IntHashTable.a(on.bitwiseAnd(255L, (long)this.field_h[var3 + 1]) << 48, (long)this.field_h[var3] << 56), on.bitwiseAnd((long)this.field_h[var3 + 2] << 40, 280375465082880L)))), on.bitwiseAnd((long)this.field_h[var3 + 5] << 16, 16711680L))), on.bitwiseAnd((long)this.field_h[var3 + 7], 255L));
+          this.field_j[var2] = IntHashTable.bitXorLong(IntHashTable.bitXorLong(on.bitwiseAnd((long)this.field_h[6 + var3], 255L) << 8, IntHashTable.bitXorLong(IntHashTable.bitXorLong(on.bitwiseAnd((long)this.field_h[4 + var3], 255L) << 24, IntHashTable.bitXorLong(on.bitwiseAnd(255L, (long)this.field_h[var3 + 3]) << 32, IntHashTable.bitXorLong(IntHashTable.bitXorLong(on.bitwiseAnd(255L, (long)this.field_h[var3 + 1]) << 48, (long)this.field_h[var3] << 56), on.bitwiseAnd((long)this.field_h[var3 + 2] << 40, 280375465082880L)))), on.bitwiseAnd((long)this.field_h[var3 + 5] << 16, 16711680L))), on.bitwiseAnd((long)this.field_h[var3 + 7], 255L));
           var2++;
           var3 += 8;
         }
@@ -199,7 +199,7 @@ final class WhirlpoolHasher {
           dupTemp$0 = this.field_f[var2Lifetime1];
           arrayValue$1 = this.field_j[var2Lifetime1];
           this.field_g[var2Lifetime1] = dupTemp$0;
-          this.field_i[var2Lifetime1] = IntHashTable.a(arrayValue$1, dupTemp$0);
+          this.field_i[var2Lifetime1] = IntHashTable.bitXorLong(arrayValue$1, dupTemp$0);
         }
         for (var2Lifetime2 = 1; 10 >= var2Lifetime2; var2Lifetime2++) {
           for (var3Lifetime1 = 0; var3Lifetime1 < 8; var3Lifetime1++) {
@@ -207,7 +207,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_a[var3Lifetime1] = IntHashTable.a(this.field_a[var3Lifetime1], tp.field_e[var4][ie.bitwiseAnd((int)(this.field_g[ie.bitwiseAnd(7, var3Lifetime1 - var4)] >>> var5), 255)]);
+              this.field_a[var3Lifetime1] = IntHashTable.bitXorLong(this.field_a[var3Lifetime1], tp.field_e[var4][ie.bitwiseAnd((int)(this.field_g[ie.bitwiseAnd(7, var3Lifetime1 - var4)] >>> var5), 255)]);
               var5 -= 8;
               var4++;
             }
@@ -215,14 +215,14 @@ final class WhirlpoolHasher {
           for (var3Lifetime1Lifetime1 = 0; var3Lifetime1Lifetime1 < 8; var3Lifetime1Lifetime1++) {
             this.field_g[var3Lifetime1Lifetime1] = this.field_a[var3Lifetime1Lifetime1];
           }
-          this.field_g[0] = IntHashTable.a(this.field_g[0], tp.field_m[var2Lifetime2]);
+          this.field_g[0] = IntHashTable.bitXorLong(this.field_g[0], tp.field_m[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; var3Lifetime1Lifetime2 < 8; var3Lifetime1Lifetime2++) {
             this.field_a[var3Lifetime1Lifetime2] = this.field_g[var3Lifetime1Lifetime2];
             var8 = 0;
             var4Lifetime1 = var8;
             var5Lifetime1 = 56;
             while (8 > var8) {
-              this.field_a[var3Lifetime1Lifetime2] = IntHashTable.a(this.field_a[var3Lifetime1Lifetime2], tp.field_e[var8][ie.bitwiseAnd((int)(this.field_i[ie.bitwiseAnd(7, -var8 + var3Lifetime1Lifetime2)] >>> var5Lifetime1), 255)]);
+              this.field_a[var3Lifetime1Lifetime2] = IntHashTable.bitXorLong(this.field_a[var3Lifetime1Lifetime2], tp.field_e[var8][ie.bitwiseAnd((int)(this.field_i[ie.bitwiseAnd(7, -var8 + var3Lifetime1Lifetime2)] >>> var5Lifetime1), 255)]);
               var5Lifetime1 -= 8;
               var8++;
             }
@@ -232,7 +232,7 @@ final class WhirlpoolHasher {
           }
         }
         for (var2Lifetime3 = 0; 8 > var2Lifetime3; var2Lifetime3++) {
-          this.field_f[var2Lifetime3] = IntHashTable.a(this.field_f[var2Lifetime3], IntHashTable.a(this.field_j[var2Lifetime3], this.field_i[var2Lifetime3]));
+          this.field_f[var2Lifetime3] = IntHashTable.bitXorLong(this.field_f[var2Lifetime3], IntHashTable.bitXorLong(this.field_j[var2Lifetime3], this.field_i[var2Lifetime3]));
         }
     }
 

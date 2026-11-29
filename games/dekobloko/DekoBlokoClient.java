@@ -3193,7 +3193,7 @@ public final class DekoBlokoClient extends FunOrbClient {
 
     static {
         byteArrayState0004 = new byte[65536];
-        ArrayBlockSupport.performAction0072(byteArrayState0004, 0, 65536, (byte) -128);
+        ArrayBlockSupport.fillByteArrayRange(byteArrayState0004, 0, 65536, (byte) -128);
         stringState0095 = "Theme <%0> strategy";
         stringState0096 = "Show all private chat";
         rgbSpriteArrayState0007 = new RgbSprite[3];
