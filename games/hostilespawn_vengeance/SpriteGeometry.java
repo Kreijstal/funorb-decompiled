@@ -64,7 +64,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearSpriteGeometryStatics(boolean param0) {
         field_t = null;
         if (param0) {
           field_x = null;

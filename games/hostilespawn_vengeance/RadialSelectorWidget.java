@@ -27,7 +27,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         field_K = null;
     }
 
-    final static void a(PendingBinarySubmission param0, int param1, int param2) {
+    final static void enqueueBinarySubmission(PendingBinarySubmission param0, int param1, int param2) {
         try {
           BinarySubmissionAndPickupResources.field_g.addLast(param0, 124);
           VerticalScrollbar.writeBinarySubmission(param1, param0, true);

@@ -317,7 +317,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("mu_chat_friends", 24);
                 if (param0 >= -68) {
-                  MusicPatchPcmStream.d(102);
+                  MusicPatchPcmStream.clearMusicPatchStreamStatics(102);
                 }
                 if (var2 != null) {
                   PcmResampler.decodeCp1252Bytes(122, var2);
@@ -3382,7 +3382,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    public static void d(int param0) {
+    public static void clearMusicPatchStreamStatics(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {

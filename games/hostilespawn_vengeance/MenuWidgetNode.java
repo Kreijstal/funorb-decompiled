@@ -54,7 +54,7 @@ class MenuWidgetNode extends DualLinkNode {
           MissionMusicFader.field_t = SceneryObject.openGameplayResourceArchive(1, 12);
           RegistrationAgreementPane.field_J = SceneryObject.openGameplayResourceArchive(1, 8);
           if (MissionSelectAndCp1252Support.field_c == 0) {
-            AsyncUrlDownload.a((byte) 118);
+            AsyncUrlDownload.initializeMenuOptionLabels((byte) 118);
           }
           if (ResizableModalDialog.field_S <= 0) {
             ArchiveRequest.setMembershipUiArchives(IncomingGamePacketReader.field_a, 110, ResourceArchive.field_a);
@@ -75,7 +75,7 @@ class MenuWidgetNode extends DualLinkNode {
         MissionMusicFader.field_t = SceneryObject.openGameplayResourceArchive(1, 12);
         RegistrationAgreementPane.field_J = SceneryObject.openGameplayResourceArchive(1, 8);
         if (MissionSelectAndCp1252Support.field_c == 0) {
-          AsyncUrlDownload.a((byte) 118);
+          AsyncUrlDownload.initializeMenuOptionLabels((byte) 118);
         }
         if (ResizableModalDialog.field_S <= 0) {
           ArchiveRequest.setMembershipUiArchives(IncomingGamePacketReader.field_a, 110, ResourceArchive.field_a);

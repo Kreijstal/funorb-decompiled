@@ -405,7 +405,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    public static void g(byte param0) {
+    public static void clearStandardDialogStatics(byte param0) {
         field_jb = null;
         if (param0 != 24) {
           StandardContentDialog.isGuestSession(-39);

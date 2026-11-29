@@ -6,7 +6,7 @@ final class AccountRequestState {
     static RgbSprite field_c;
     static String field_b;
 
-    final static void a(byte param0) {
+    final static void clearSharedIntegerScratch(byte param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;

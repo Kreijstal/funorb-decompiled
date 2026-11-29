@@ -41,7 +41,7 @@ final class PowerLinkedEntitySupport {
             param0.field_i = 126;
             param0.field_u = MissionCheckpointState.field_l[129];
             if (PendingByteArrayRead.field_l == 1 &&
-              ArchiveNetworkClient.d((byte) 115)) {
+              ArchiveNetworkClient.tryAcquireSoundEffectCooldown((byte) 115)) {
               RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i);
             }
             boolean decompiledFrameCompleted0 = true;

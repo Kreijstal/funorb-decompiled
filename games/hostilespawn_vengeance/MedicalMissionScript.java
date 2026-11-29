@@ -129,7 +129,7 @@ final class MedicalMissionScript extends MissionScript {
         }
     }
 
-    final static void a(IntrusiveNode param0, IntrusiveNode param1, byte param2) {
+    final static void insertNodeBefore(IntrusiveNode param0, IntrusiveNode param1, byte param2) {
         try {
           if (param0.field_f != null) {
             param0.unlink(-124);
@@ -149,7 +149,7 @@ final class MedicalMissionScript extends MissionScript {
         int var2Lifetime1;
         if (param0) {
           IntrusiveNode var3 = (IntrusiveNode) null;
-          MedicalMissionScript.a((IntrusiveNode) null, (IntrusiveNode) null, (byte) 16);
+          MedicalMissionScript.insertNodeBefore((IntrusiveNode) null, (IntrusiveNode) null, (byte) 16);
           var2 = StatefulWidgetRenderer.field_t;
           if (var2 != 6) {
             if (var2 == 9) {

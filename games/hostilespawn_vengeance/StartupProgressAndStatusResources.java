@@ -9,7 +9,7 @@ final class StartupProgressAndStatusResources {
     static RgbSprite field_e;
     static String field_d;
 
-    final static void a(int param0) {
+    final static void queueGuestPlayAction(int param0) {
         RadialSelectorWidget.setAccountUiAction((byte) 2, 17);
         if (param0 != -1) {
           field_c = (RgbSprite) null;
@@ -263,7 +263,7 @@ final class StartupProgressAndStatusResources {
           var24 = var18 * ((var11 << 4) - param0) + var17 * -(-param1);
           var25 = var17 * (-param0 + (var11 << 4)) + var18 * ((var10 << 4) - param1);
           if (param3) {
-            StartupProgressAndStatusResources.a(-102);
+            StartupProgressAndStatusResources.queueGuestPlayAction(-102);
           }
           var26 = (-param0 + (var11 << 4)) * var18 + -((var10 << 4) - param1) * var17;
           if (var19 < var21) {

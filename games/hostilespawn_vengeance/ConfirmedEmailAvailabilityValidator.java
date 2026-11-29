@@ -16,7 +16,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(ResourceArchive param0, boolean param1) {
+    final static void loadStartupLogoMeshes(ResourceArchive param0, boolean param1) {
         int var3 = 0;
         int var4 = 0;
         LogoMesh var5 = null;
@@ -70,7 +70,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    public static void f(int param0) {
+    public static void clearEmailAndEntityStatics(int param0) {
         if (param0 != -1) {
           WorldEntity var2 = (WorldEntity) null;
           ConfirmedEmailAvailabilityValidator.a(-95, -103, (WorldEntity) null, -61, 40);

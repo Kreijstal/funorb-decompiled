@@ -14,7 +14,7 @@ final class PlanetsideMissionScript extends MissionScript {
     static int[] field_e;
     static String field_j;
 
-    final static void g(int param0) {
+    final static void closeOptionMenu(int param0) {
         EmailFormatValidator.field_o = null;
         ModalDialogHost.field_D = null;
         if (param0 < -56) {

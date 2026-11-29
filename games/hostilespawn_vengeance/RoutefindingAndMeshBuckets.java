@@ -943,7 +943,7 @@ final class RoutefindingAndMeshBuckets {
                                 {
                                 }
                                 {
-                                    if (!DropTargetWidgetContainer.a(var22_ref_oj.field_i, 1)) {
+                                    if (!DropTargetWidgetContainer.isDoorOrBarrierTileType(var22_ref_oj.field_i, 1)) {
                                         statePc = 156;
                                         continue scanLoop1;
                                     } else {
@@ -1858,7 +1858,7 @@ final class RoutefindingAndMeshBuckets {
                             /* Inlined CFG state: 225. */
                             {
                                 var22_ref_oj = GameMenuController.field_n[var21];
-                                stackOut_225_0 = DropTargetWidgetContainer.a(var22_ref_oj.field_i, 1);
+                                stackOut_225_0 = DropTargetWidgetContainer.isDoorOrBarrierTileType(var22_ref_oj.field_i, 1);
                                 stackIn_241_0 = stackOut_225_0 ? 1 : 0;
                                 stackIn_226_0 = stackOut_225_0;
                                 if (var26 != 0) {
@@ -2727,11 +2727,11 @@ final class RoutefindingAndMeshBuckets {
           }
           var5_int = CheckboxWidget.bitLength(123, (param0 - param1) * 3);
           var6 = 3 * param1;
-          LoginPanel.l(74);
+          LoginPanel.clearAudioPresetScratch(74);
           var7 = var5_int - 10;
           if (param3.field_f > 0 &&
             null != param3.field_x) {
-            AccountRequestState.a((byte) -74);
+            AccountRequestState.clearSharedIntegerScratch((byte) -74);
           }
           ScrollableMenuPane.field_Lb = 0;
           var8 = 0;

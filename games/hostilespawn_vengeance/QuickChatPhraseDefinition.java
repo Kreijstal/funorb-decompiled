@@ -53,7 +53,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         return StartupCanvasAndEntityShadows.field_c;
     }
 
-    final static void a(String param0, int param1) {
+    final static void setRequestedDisplayName(String param0, int param1) {
         try {
           IntrusiveDequeCursor.field_b = param0;
           if (param1 < 37) {

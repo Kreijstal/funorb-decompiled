@@ -196,7 +196,7 @@ final class GridPoint {
               stackIn_65_0 = var7_ref;
               decompiledFrameRemainder0 = (var8 == 0);
               if ((decompiledFrameRemainder0) &&
-                (BufferedSocket.a(stackIn_65_0, true, var6_ref))) {
+                (BufferedSocket.contactSortsAfter(stackIn_65_0, true, var6_ref))) {
                 var7_ref = (ContactListEntry) (WidgetStyleLayer.field_d.nextForward(12684));
                 continue;
               }
@@ -207,7 +207,7 @@ final class GridPoint {
               }
               stackIn_65_0 = var6_ref;
             }
-            MedicalMissionScript.a(stackIn_65_0, var7_ref, (byte) -59);
+            MedicalMissionScript.insertNodeBefore(stackIn_65_0, var7_ref, (byte) -59);
             if (var8 == 0) {
               return;
             }

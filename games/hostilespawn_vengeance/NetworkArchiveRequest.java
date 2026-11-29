@@ -70,7 +70,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    public static void b(boolean param0) {
+    public static void clearNetworkRequestStatics(boolean param0) {
         if (!param0) {
           WorldObject var2 = (WorldObject) null;
           NetworkArchiveRequest.a((WorldObject) null, (WorldObject) null, 66);

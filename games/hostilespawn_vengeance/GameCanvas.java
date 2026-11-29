@@ -179,7 +179,7 @@ final class GameCanvas extends java.awt.Canvas {
           }
           if (param3.field_e > 4) {
             if (PendingByteArrayRead.field_l == 1 &&
-              ArchiveNetworkClient.d((byte) 81)) {
+              ArchiveNetworkClient.tryAcquireSoundEffectCooldown((byte) 81)) {
               RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 50, EncodedNameCredentials.field_i);
             }
             if (26 == param3.field_i) {

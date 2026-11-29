@@ -162,7 +162,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void k(int param0) {
+    final static void openGuestSessionLogin(int param0) {
         if (!DirectByteStorage.field_k) {
           throw new IllegalStateException();
         }
@@ -171,7 +171,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         RememberedLoginMethod.field_c = param0;
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean isDoorOrBarrierTileType(int param0, int param1) {
         int var3 = HostileSpawn.field_I ? 1 : 0;
         int var2 = param0;
         if (var2 == 10) {
@@ -261,7 +261,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         var11Lifetime2 = var5;
         var6 = new BufferedReader((Reader) ((Object) new StringReader(var5)));
         if (param0 != -77) {
-          DropTargetWidgetContainer.a(68, -28);
+          DropTargetWidgetContainer.isDoorOrBarrierTileType(68, -28);
         }
         var7 = var6.readLine();
         var11Lifetime3 = var7;

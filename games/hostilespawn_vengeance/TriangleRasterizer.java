@@ -417,9 +417,9 @@ final class TriangleRasterizer {
             MissionTextPrompt.attachCanvasInputListeners(67, GameAppletShell.field_h);
           }
           SpriteGeometry.clearSharedKeyboardHandler((byte) -118);
-          WeightedCacheEntry.d((byte) 114);
+          WeightedCacheEntry.clearSharedMouseHandler((byte) 114);
           DirectByteStorage.closeArchiveServicesAndCacheFiles(51);
-          if (DebouncedFieldValidator.c((byte) -29)) {
+          if (DebouncedFieldValidator.hasGameSocketAtLoginReply((byte) -29)) {
             AccountRequestIdentifier.field_b.writeCipheredByte(19319, 1);
             RichTextLayout.flushOutgoingGamePackets(0, -22370);
           }

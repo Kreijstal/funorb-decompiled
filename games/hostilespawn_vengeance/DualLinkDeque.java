@@ -126,7 +126,7 @@ final class DualLinkDeque implements Iterable {
                       var19.field_I = 0;
                     }
                     var19.field_F = 255;
-                    if (!DropTargetWidgetContainer.a(var20, 1) ||
+                    if (!DropTargetWidgetContainer.isDoorOrBarrierTileType(var20, 1) ||
                       var19.field_h != 0) {
                       param2.field_i = 11;
                       param2.field_e = 1;
@@ -202,7 +202,7 @@ final class DualLinkDeque implements Iterable {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearDequeAndCanvasStatics(int param0) {
         field_g = null;
         field_d = null;
         field_f = null;

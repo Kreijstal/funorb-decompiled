@@ -236,7 +236,7 @@ final class InfestStationMissionScript extends MissionScript {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 != 29280) {
-            InfestStationMissionScript.c((byte) 120);
+            InfestStationMissionScript.clearInfestStationStatics((byte) 120);
           }
           var4 = (String) null;
           stackIn_3_0 = AccountServicePacketHandlers.pollAccountServiceRequest(0, (byte) 125, param1, false, param0, (String) null, 0);
@@ -264,7 +264,7 @@ final class InfestStationMissionScript extends MissionScript {
         }
     }
 
-    public static void c(byte param0) {
+    public static void clearInfestStationStatics(byte param0) {
         try {
           field_l = null;
           if (param0 <= 34) {
@@ -393,7 +393,7 @@ final class InfestStationMissionScript extends MissionScript {
         RuntimeException var2 = null;
         try {
           if (param0) {
-            InfestStationMissionScript.c((byte) 57);
+            InfestStationMissionScript.clearInfestStationStatics((byte) 57);
           }
           if (4 == StatefulWidgetRenderer.field_t) {
             stackIn_6_0 = ActiveMissionAndAudioState.field_l;

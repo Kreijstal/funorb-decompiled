@@ -375,10 +375,10 @@ final class PcmResampler {
         try {
           StartupAudioAndSamplePlayback.field_d = param0 * RasterAndMixerState.getConfiguredTickRate((byte) -126) / 1000;
           StartupAudioAndSamplePlayback.preloadStartupLogoAudio(true, param1);
-          ConfirmedEmailAvailabilityValidator.a(param1, false);
+          ConfirmedEmailAvailabilityValidator.loadStartupLogoMeshes(param1, false);
           ResourceArchive.loadFinalFrameSprites(param1, -11310);
           StatefulWidgetRenderer.initializeLogoGammaTable(255);
-          MusicPatchEnvelope.a(-16183);
+          MusicPatchEnvelope.buildStartupLogoGlowSprite(-16183);
           StartupAudioAndSamplePlayback.field_e = -StartupAudioAndSamplePlayback.field_d + 0;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "nm.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

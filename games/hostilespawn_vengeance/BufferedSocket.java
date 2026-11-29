@@ -79,7 +79,7 @@ final class BufferedSocket implements Runnable {
         field_a = null;
     }
 
-    final static void c(byte param0) {
+    final static void showOptionMenuOnFocusChange(byte param0) {
         if (!AccountNameAndMenuSupport.isOptionMenuOpen(-23322)) {
           return;
         }
@@ -101,7 +101,7 @@ final class BufferedSocket implements Runnable {
         this.close(118);
     }
 
-    final static boolean a(ContactListEntry param0, boolean param1, ContactListEntry param2) {
+    final static boolean contactSortsAfter(ContactListEntry param0, boolean param1, ContactListEntry param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_18_0 = null;

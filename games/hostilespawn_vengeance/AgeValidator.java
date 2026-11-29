@@ -344,13 +344,13 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    public static void f(int param0) {
+    public static void clearAgeValidatorStatics(int param0) {
         field_p = null;
         field_o = null;
         field_r = null;
         field_q = null;
         if (param0 < 29) {
-          AgeValidator.a(true, 18);
+          AgeValidator.queueHighscoreLookupIfAbsent(true, 18);
         }
     }
 
@@ -402,7 +402,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void queueHighscoreLookupIfAbsent(boolean param0, int param1) {
         if (param0) {
           TextLineMetrics var3 = (TextLineMetrics) null;
           AgeValidator.computeJustifiedCaretPositions(-17, (byte) 69, (BitmapFont) null, (String) null, (TextLineMetrics) null);

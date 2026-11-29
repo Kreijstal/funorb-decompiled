@@ -141,7 +141,7 @@ final class PendingHighscoreLookup extends IntrusiveNode {
           }
           var4 = var3;
           if (param1 != -36) {
-            PendingHighscoreLookup.c(29);
+            PendingHighscoreLookup.clearHighscoreLookupStatics(29);
           }
           for (var5 = 0; var5 < var4.length; var5++) {
             var6 = var4[var5];
@@ -167,7 +167,7 @@ final class PendingHighscoreLookup extends IntrusiveNode {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearHighscoreLookupStatics(int param0) {
         if (param0 != 128) {
           WorldObject var2 = (WorldObject) null;
           PendingHighscoreLookup.a(43, 18, (WorldObject) null, (byte) -98);

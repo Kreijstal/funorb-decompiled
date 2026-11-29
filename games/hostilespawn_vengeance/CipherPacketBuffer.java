@@ -13,7 +13,7 @@ final class CipherPacketBuffer extends PacketBuffer {
     static String field_z;
     static RgbSprite field_w;
 
-    final static RgbSprite[] h(int param0, int param1) {
+    final static RgbSprite[] createCenterOnlyFrameSprites(int param0, int param1) {
         RgbSprite[] var3 = new RgbSprite[9];
         RgbSprite[] var2 = var3;
         var3[4] = ProxySocketFactory.createSolidSquareSprite(-106, 64, param1);

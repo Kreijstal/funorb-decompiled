@@ -145,7 +145,7 @@ final class PcmStreamMixer extends PcmStream {
     private final void insertListenerByDeadline(IntrusiveNode param0, PcmMixerListener param1) {
         while (true) {
           if (param0 == this.field_o.sentinel) {
-            MedicalMissionScript.a(param1, param0, (byte) -78);
+            MedicalMissionScript.insertNodeBefore(param1, param0, (byte) -78);
             this.field_m = ((PcmMixerListener) (this.field_o.sentinel.field_g)).field_h;
             return;
           }
@@ -155,7 +155,7 @@ final class PcmStreamMixer extends PcmStream {
           }
           break;
         }
-        MedicalMissionScript.a(param1, param0, (byte) -78);
+        MedicalMissionScript.insertNodeBefore(param1, param0, (byte) -78);
         this.field_m = ((PcmMixerListener) (this.field_o.sentinel.field_g)).field_h;
         return;
     }

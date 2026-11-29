@@ -32,7 +32,7 @@ final class MusicPatchEnvelope {
         field_i = (byte[][]) null;
     }
 
-    final static void a(int param0) {
+    final static void buildStartupLogoGlowSprite(int param0) {
         RgbSprite var1 = null;
         RgbSprite var2 = null;
         int var3 = 0;
@@ -142,7 +142,7 @@ final class MusicPatchEnvelope {
         }
     }
 
-    final static boolean a(boolean param0, int param1, CharSequence param2) {
+    final static boolean hasValidAccountNameStructure(boolean param0, int param1, CharSequence param2) {
         int var6 = 0;
         RuntimeException stackIn_39_0 = null;
         StringBuilder stackIn_39_1 = null;

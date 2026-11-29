@@ -455,7 +455,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 } else {
                   if (var3 != 5) {
                     if (var3 == 6) {
-                      IntHashTable.c(1);
+                      IntHashTable.readLeaderboardRankingResponse(1);
                     } else {
                       if (var3 == 7) {
                         this.readSessionCookieUpdate(-1431);
@@ -498,7 +498,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 }
               }
             } else {
-              PacketBuffer.k(64);
+              PacketBuffer.readHighscoreResponse(64);
             }
           }
           return;
@@ -558,7 +558,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (ConnectionAndRoutefindingState.isGameConnectionEstablished(50)) {
           var3 = 1200 * RasterAndMixerState.getConfiguredTickRate((byte) -63);
           if (this.field_w ||
-            !(ProxySocketFactory.c(9) <= var3) &&
+            !(ProxySocketFactory.getKeyboardIdleTicks(9) <= var3) &&
             !(AccountNameAndAchievementSupport.getMouseSnapshotCount(36) <= var3)) {
             this.field_w = false;
             MenuWidget.closeGameConnection((byte) 68);
@@ -698,7 +698,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (ByteArrayPoolSupport.field_c == null) {
             ByteArrayPoolSupport.field_c = ValidationStatusIcon.getSharedPcmMixer((byte) -98);
-            GameCanvas.field_b = PendingByteArrayRead.e(1);
+            GameCanvas.field_b = PendingByteArrayRead.getConfiguredAudioBufferSize(1);
           }
           PcmResampler.a(GameCanvas.field_b, AccountValidationError.field_b, param1 - 9887, ByteArrayPoolSupport.field_c);
           RichTextLayout.field_m = null;

@@ -210,7 +210,7 @@ final class RichTextLayout extends TextLayout {
           var2 = var10.readUnsignedByte(32270);
           var3 = var10.readUnsignedByte(32270);
           if (param0 != 65) {
-            RichTextLayout.c(-95);
+            RichTextLayout.clearRichTextLayoutStatics(-95);
           }
           if (var2 == 0) {
             var4 = (PendingScoreLookup) (ThemedButtonRenderer.field_B.beginForward(-76));
@@ -378,7 +378,7 @@ final class RichTextLayout extends TextLayout {
         return null;
     }
 
-    public static void c(int param0) {
+    public static void clearRichTextLayoutStatics(int param0) {
         if (param0 > 105) {
           field_m = null;
           field_k = null;

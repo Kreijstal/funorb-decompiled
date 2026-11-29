@@ -13,7 +13,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     static String field_i;
     static boolean field_a;
 
-    final static boolean c(byte param0) {
+    final static boolean hasGameSocketAtLoginReply(byte param0) {
         if (param0 >= -23) {
           DebouncedFieldValidator.clearStaticReferences(44);
           if (null == UiWidget.field_t) {
@@ -69,7 +69,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     public final void recordInputChange(boolean param0) {
         this.field_c = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
         if (!param0) {
-          DebouncedFieldValidator.c((byte) -120);
+          DebouncedFieldValidator.hasGameSocketAtLoginReply((byte) -120);
         }
     }
 

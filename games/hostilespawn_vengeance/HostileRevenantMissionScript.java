@@ -195,7 +195,7 @@ final class HostileRevenantMissionScript extends MissionScript {
             AccountSessionSnapshot.field_a.field_c[var4Lifetime3 - AccountSessionSnapshot.field_a.field_d] = 0;
             AccountSessionSnapshot.field_a.field_c[-AccountSessionSnapshot.field_a.field_d + var4Lifetime3 + 1] = 0;
             if (PendingByteArrayRead.field_l == 1 &&
-              ArchiveNetworkClient.d((byte) 86)) {
+              ArchiveNetworkClient.tryAcquireSoundEffectCooldown((byte) 86)) {
               RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i);
             }
             for (var5Lifetime2 = 1; var5Lifetime2 < 5; var5Lifetime2++) {

@@ -121,7 +121,7 @@ class PacketBuffer extends IntrusiveNode {
         field_p = null;
         field_o = null;
         if (param0 != 255) {
-          PacketBuffer.k(-40);
+          PacketBuffer.readHighscoreResponse(-40);
         }
         field_j = null;
         field_k = null;
@@ -485,7 +485,7 @@ class PacketBuffer extends IntrusiveNode {
         this.field_n[-param1 + this.field_i - 1] = (byte)param1;
     }
 
-    final static void k(int param0) {
+    final static void readHighscoreResponse(int param0) {
         int var8_int = 0;
         String[][] dupTemp$0 = null;
         long[][] dupTemp$1 = null;
@@ -769,7 +769,7 @@ class PacketBuffer extends IntrusiveNode {
         var6 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (!param2) {
-            PacketBuffer.k(-128);
+            PacketBuffer.readHighscoreResponse(-128);
           }
           for (var5_int = param3; var5_int < param0 + param3; var5_int++) {
             fieldTemp$0 = this.field_i;

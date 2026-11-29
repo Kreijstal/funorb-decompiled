@@ -189,7 +189,7 @@ final class AsyncUrlDownload implements Runnable {
         return false;
     }
 
-    final static void a(byte param0) {
+    final static void initializeMenuOptionLabels(byte param0) {
         LogoMeshMaterial.field_f = new String[34];
         LogoMeshMaterial.field_f[4] = GzipDecompressor.field_e;
         LogoMeshMaterial.field_f[16] = AudioPresetFader.field_d;

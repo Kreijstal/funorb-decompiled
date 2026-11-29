@@ -16,7 +16,7 @@ final class ProxySocketFactory extends SocketFactory {
     static RgbSprite field_l;
     static String field_g;
 
-    public static void b(boolean param0) {
+    public static void clearProxySocketFactoryStatics(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -511,7 +511,7 @@ final class ProxySocketFactory extends SocketFactory {
         }
     }
 
-    final static int c(int param0) {
+    final static int getKeyboardIdleTicks(int param0) {
         RuntimeException var1 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;

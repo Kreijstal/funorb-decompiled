@@ -88,7 +88,7 @@ final class ActiveMissionAndAudioState {
     }
 
     static {
-        AlphaWidgetContainer.a(256, 50);
+        AlphaWidgetContainer.configureMenuAnimationTiming(256, 50);
         field_l = "You destroyed the main reactor for this level. Activate another reactor to restore power to the lift.";
         field_i = null;
         field_a = "Find a way back to the lift.";

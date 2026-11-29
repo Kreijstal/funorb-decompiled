@@ -43,7 +43,7 @@ final class PendingByteArrayRead extends IntrusiveNode {
     PendingByteArrayRead() {
     }
 
-    final static int e(int param0) {
+    final static int getConfiguredAudioBufferSize(int param0) {
         if (param0 != 1) {
           field_m = (AudioOutput) null;
           return MusicPatchNode.field_v;

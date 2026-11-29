@@ -164,7 +164,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         return stackIn_5_0;
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void drawClippedMenuBackground(int param0, int param1, int param2, int param3) {
         if (param0 == 100) {
           if (param1 > 0) {
             SoftwareRasterizer.setClip(32, 32, 608, 440);
@@ -181,7 +181,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void configureMenuAnimationTiming(int param0, int param1) {
         ActiveMissionAndAudioState.field_d = (param1 << 16) / 150;
         ActiveMissionAndAudioState.field_k = param1 * 100 / 150;
         if (param0 == 256) {

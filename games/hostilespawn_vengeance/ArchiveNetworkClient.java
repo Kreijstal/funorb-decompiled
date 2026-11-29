@@ -27,7 +27,7 @@ abstract class ArchiveNetworkClient {
         NetworkArchiveRequest var8Lifetime1;
         long var6Lifetime1;
         if (param3 != -18986) {
-          ArchiveNetworkClient.d((byte) -61);
+          ArchiveNetworkClient.tryAcquireSoundEffectCooldown((byte) -61);
           var6 = (long)param2 + ((long)param1 << 32);
           var8 = new NetworkArchiveRequest();
           var8.field_h = var6;
@@ -145,7 +145,7 @@ abstract class ArchiveNetworkClient {
         field_d = null;
     }
 
-    final static boolean d(byte param0) {
+    final static boolean tryAcquireSoundEffectCooldown(byte param0) {
         if (!(MissionMapEditor.field_u < 20)) {
           return false;
         }
@@ -161,7 +161,7 @@ abstract class ArchiveNetworkClient {
         if (param0 == -34) {
           return this.field_l.size((byte) 93) + this.field_a.size((byte) 39);
         }
-        ArchiveNetworkClient.d((byte) -13);
+        ArchiveNetworkClient.tryAcquireSoundEffectCooldown((byte) -13);
         return this.field_l.size((byte) 93) + this.field_a.size((byte) 39);
     }
 

@@ -395,10 +395,10 @@ final class ProxyAuthenticationRequiredException extends IOException {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          DualLinkNodeDeque.field_a = PendingScoreSubmission.a((byte) 33, "commonui", param3, "frame_top");
-          RadialSelectorWidget.field_G = PendingScoreSubmission.a((byte) 33, "commonui", param3, "frame_bottom");
+          DualLinkNodeDeque.field_a = PendingScoreSubmission.loadNamedRgbSpriteFrames((byte) 33, "commonui", param3, "frame_top");
+          RadialSelectorWidget.field_G = PendingScoreSubmission.loadNamedRgbSpriteFrames((byte) 33, "commonui", param3, "frame_bottom");
           TextInputField.field_ab = MouseInput.loadNamedSprite("commonui", 116, "jagex_logo_grey", param3);
-          PasswordTextWidgetRenderer.field_y = PendingScoreSubmission.a((byte) 33, "commonui", param3, "button");
+          PasswordTextWidgetRenderer.field_y = PendingScoreSubmission.loadNamedRgbSpriteFrames((byte) 33, "commonui", param3, "button");
           MenuWidgetNode.field_u = DelayedPacket.loadNamedRgbSprites(param3, 113, "commonui", "validation");
           AlphaWidgetContainer.field_G = (BitmapFont) ((Object) ScrollableMenuPane.loadNamedColorBitmapFont(param3, -107, "arezzo12", param1, "commonui"));
           PendingScoreSubmission.field_s = (BitmapFont) ((Object) ScrollableMenuPane.loadNamedColorBitmapFont(param3, 25, "arezzo14", param1, "commonui"));

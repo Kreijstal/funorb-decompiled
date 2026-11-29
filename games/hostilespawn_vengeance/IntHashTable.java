@@ -37,7 +37,7 @@ final class IntHashTable {
         field_a = null;
     }
 
-    final static void c(int param0) {
+    final static void readLeaderboardRankingResponse(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -88,9 +88,9 @@ final class IntHashTable {
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               EntityMovementAndScoreRequests.readPackedPlayerStatistics(var14, (byte) -12);
               if (var6_intLifetime1 != 0) {
-                TextLineMetrics.a(var6_intLifetime1, AccountRequestIdentifier.field_e, 75, AwtRasterBuffer.field_g, AlphaWidgetContainer.field_J, ByteArrayPoolSupport.field_a);
+                TextLineMetrics.appendLeaderboardRankingRow(var6_intLifetime1, AccountRequestIdentifier.field_e, 75, AwtRasterBuffer.field_g, AlphaWidgetContainer.field_J, ByteArrayPoolSupport.field_a);
               } else {
-                TextLineMetrics.a(var6_intLifetime1, AccountRequestIdentifier.field_e, 80, AwtRasterBuffer.field_g, AlphaWidgetContainer.field_J, ByteArrayPoolSupport.field_a);
+                TextLineMetrics.appendLeaderboardRankingRow(var6_intLifetime1, AccountRequestIdentifier.field_e, 80, AwtRasterBuffer.field_g, AlphaWidgetContainer.field_J, ByteArrayPoolSupport.field_a);
               }
             }
             LeaderboardRankingState.prepareLeaderboardRankingRows((byte) -125, var5);

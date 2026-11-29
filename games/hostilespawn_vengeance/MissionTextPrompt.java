@@ -16,7 +16,7 @@ final class MissionTextPrompt {
     private int field_f;
     static RgbSprite field_j;
 
-    public static void b(int param0) {
+    public static void clearMissionPromptStatics(int param0) {
         field_j = null;
         if (param0 != 2) {
           String var2 = (String) null;

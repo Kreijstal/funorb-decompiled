@@ -3633,7 +3633,7 @@ final class GameMenuController {
           this.field_d != 14 &&
           this.field_d != 15) {
           HostileRevenantMissionScript.drawAlternatingScanlines(32, 398, 11992, 32, 576);
-          AlphaWidgetContainer.a(100, Math.min(LoginPanel.field_H, 30), 0, 0);
+          AlphaWidgetContainer.drawClippedMenuBackground(100, Math.min(LoginPanel.field_H, 30), 0, 0);
         }
     }
 

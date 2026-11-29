@@ -514,7 +514,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   }
                 }
                 if (PendingByteArrayRead.field_l == 1 &&
-                  ArchiveNetworkClient.d((byte) 116)) {
+                  ArchiveNetworkClient.tryAcquireSoundEffectCooldown((byte) 116)) {
                   RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[var14Lifetime1Lifetime1], 100, EncodedNameCredentials.field_i * (128 - MenuWidget.field_D / 4) / 128);
                 }
               }
@@ -538,7 +538,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             stackIn_162_0Lifetime1 = ~MenuWidget.field_D;
             if (stackIn_162_0Lifetime1 == -2) {
               if (PendingByteArrayRead.field_l == 1 &&
-                ArchiveNetworkClient.d((byte) 57)) {
+                ArchiveNetworkClient.tryAcquireSoundEffectCooldown((byte) 57)) {
                 RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[8], 100, EncodedNameCredentials.field_i);
               }
               AccountNameAndAchievementSupport.awardMissionAchievement(false, 5);
@@ -546,7 +546,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
           if (MenuWidget.field_D == 1 &&
             1 == PendingByteArrayRead.field_l &&
-            ArchiveNetworkClient.d((byte) 102)) {
+            ArchiveNetworkClient.tryAcquireSoundEffectCooldown((byte) 102)) {
             RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 100, EncodedNameCredentials.field_i * 3 / 2);
           }
           var13 = var10.field_f;

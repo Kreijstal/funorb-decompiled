@@ -60,7 +60,7 @@ final class PendingScoreSubmission extends IntrusiveNode {
           }
           if (param1 != 65535) {
             var4 = (String) null;
-            PendingScoreSubmission.a((byte) 125, (String) null, (ResourceArchive) null, (String) null);
+            PendingScoreSubmission.loadNamedRgbSpriteFrames((byte) 125, (String) null, (ResourceArchive) null, (String) null);
           }
           var2 = LeaderboardRankingState.field_b.beginForward(-68);
           while (var2 != null) {
@@ -93,7 +93,7 @@ final class PendingScoreSubmission extends IntrusiveNode {
         }
     }
 
-    final static RgbSprite[] a(byte param0, String param1, ResourceArchive param2, String param3) {
+    final static RgbSprite[] loadNamedRgbSpriteFrames(byte param0, String param1, ResourceArchive param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;

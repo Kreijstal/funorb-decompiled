@@ -373,7 +373,7 @@ final class LockdownMissionScript extends MissionScript {
         }
     }
 
-    public static void g(int param0) {
+    public static void clearLockdownSprites(int param0) {
         field_i = (RgbSprite[][]) null;
         if (param0 <= 118) {
           CipherPacketBuffer var2 = (CipherPacketBuffer) null;
@@ -428,7 +428,7 @@ final class LockdownMissionScript extends MissionScript {
         var3 = 0;
         this.field_g = new MissionTextPrompt[this.field_m.length];
         for (var4 = 0; ProxySocketFactory.field_j > var4; var4++) {
-          if (DropTargetWidgetContainer.a(TextHotspotBounds.field_m[var4].field_i, 1)) {
+          if (DropTargetWidgetContainer.isDoorOrBarrierTileType(TextHotspotBounds.field_m[var4].field_i, 1)) {
             var5 = var9;
             var6 = 0;
             while (var6 < var5.length) {

@@ -140,9 +140,9 @@ final class WidgetTheme {
           this.field_k = 15658734;
           var4.field_o = 15658734;
           this.field_f = 15658734;
-          var4.createStateStyle(0, true).setTextColor(15658734, true).setFrameSprites(false, TextLineMetrics.a(7829367, 8947848, (byte) -117, 10066329));
-          var4.createStateStyle(1, true).setFrameSprites(false, TextLineMetrics.a(13421772, 11184810, (byte) -117, 10066329));
-          var4.createStateStyle(3, true).setFrameSprites(false, TextLineMetrics.a(10066329, 8947848, (byte) -117, 7829367)).setHorizontalOffset(1, 16802).setVerticalOffset((byte) 92, 1);
+          var4.createStateStyle(0, true).setTextColor(15658734, true).setFrameSprites(false, TextLineMetrics.createUnitTileNineSliceFrame(7829367, 8947848, (byte) -117, 10066329));
+          var4.createStateStyle(1, true).setFrameSprites(false, TextLineMetrics.createUnitTileNineSliceFrame(13421772, 11184810, (byte) -117, 10066329));
+          var4.createStateStyle(3, true).setFrameSprites(false, TextLineMetrics.createUnitTileNineSliceFrame(10066329, 8947848, (byte) -117, 7829367)).setHorizontalOffset(1, 16802).setVerticalOffset((byte) 92, 1);
           var5 = new RgbSprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -151,20 +151,20 @@ final class WidgetTheme {
           }
           var5[4] = (RgbSprite) ((Object) var18);
           var4.createStateStyle(4, true).setDrawUnderlyingLayer((byte) -37, true).setFrameSprites(false, var5);
-          var4.createStateStyle(5, true).setFrameSprites(false, ArchiveProvider.a(65793, 0, (byte) 127, 0, 0)).setDrawUnderlyingLayer((byte) -128, true).setTextColor(-1, true);
+          var4.createStateStyle(5, true).setFrameSprites(false, ArchiveProvider.createBeveledButtonFrameSprites(65793, 0, (byte) 127, 0, 0)).setDrawUnderlyingLayer((byte) -128, true).setTextColor(-1, true);
           this.field_e = (WidgetRenderer) ((Object) var4);
           var6 = new StatefulWidgetRenderer(var4, true);
           var6.field_k = 0;
           var7 = new StatefulWidgetRenderer(var4, true);
           var7.field_k = 0;
-          var7.setFrameSpritesForAllStates(false, CipherPacketBuffer.h(-71, 8947848));
-          var7.createStateStyle(1, true).setFrameSprites(false, CipherPacketBuffer.h(-96, 11184810)).setTextColor(2236962, true);
+          var7.setFrameSpritesForAllStates(false, CipherPacketBuffer.createCenterOnlyFrameSprites(-71, 8947848));
+          var7.createStateStyle(1, true).setFrameSprites(false, CipherPacketBuffer.createCenterOnlyFrameSprites(-96, 11184810)).setTextColor(2236962, true);
           this.field_n = (WidgetRenderer) ((Object) new LabeledCheckboxRenderer(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new RadialSelectorRenderer(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new TickedSliderRenderer(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetRenderer();
           var17.copyStyleTo(-80, var8);
-          var8.createStateStyle(0, true).setFrameSprites(false, TextLineMetrics.a(10066329, 15658734, (byte) -117, 7829367)).setTextColor(1118481, true).setTextShadowColor(-2147483648, -1);
+          var8.createStateStyle(0, true).setFrameSprites(false, TextLineMetrics.createUnitTileNineSliceFrame(10066329, 15658734, (byte) -117, 7829367)).setTextColor(1118481, true).setTextShadowColor(-2147483648, -1);
           var8.createStateStyle(4, true).setDrawUnderlyingLayer((byte) -52, true).setFrameSprites(false, var5);
           this.field_j = (WidgetRenderer) ((Object) var8);
           var9 = new RgbSprite[9];

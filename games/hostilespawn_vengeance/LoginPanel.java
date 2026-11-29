@@ -39,7 +39,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     private final void submitLogin(byte param0) {
         int var2;
-        if (IsaacGenerator.b((byte) -86) ||
+        if (IsaacGenerator.isAccountModeLoginActive((byte) -86) ||
           !(this.field_O.field_n.length() <= 0) &&
           !(this.field_L.field_n.length() <= 0)) {
           MissionTrackAndProjectileSupport.showAccountNotice(this.field_O.field_n, this.field_L.field_n, -125);
@@ -64,7 +64,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (param3 != this.field_P) {
               if (param3 == this.field_R) {
                 if (this.field_G) {
-                  StartupProgressAndStatusResources.a(-1);
+                  StartupProgressAndStatusResources.queueGuestPlayAction(-1);
                 } else {
                   if (!this.field_J) {
                     GameCanvas.queueLoginWorkflowAction((byte) -1);
@@ -132,14 +132,14 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     public static void clearLoginPanelStatics(int param0) {
         if (param0 != 27219) {
-          LoginPanel.l(-62);
+          LoginPanel.clearAudioPresetScratch(-62);
         }
         field_M = null;
         field_N = null;
         field_E = null;
     }
 
-    final static void l(int param0) {
+    final static void clearAudioPresetScratch(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;

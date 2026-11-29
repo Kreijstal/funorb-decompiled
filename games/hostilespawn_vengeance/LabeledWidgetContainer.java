@@ -160,12 +160,12 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                         var2_int != 20) {
                         if (((21 == var2_int)) &&
                           ((PendingByteArrayRead.field_l == 1)) &&
-                          (!(!ArchiveNetworkClient.d((byte) 107)))) {
+                          (!(!ArchiveNetworkClient.tryAcquireSoundEffectCooldown((byte) 107)))) {
                           RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[14], 100, EncodedNameCredentials.field_i / 3);
                         }
                       } else {
                         if (((PendingByteArrayRead.field_l == 1)) &&
-                          (!(!ArchiveNetworkClient.d((byte) 102)))) {
+                          (!(!ArchiveNetworkClient.tryAcquireSoundEffectCooldown((byte) 102)))) {
                           RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i);
                         }
                       }
@@ -174,7 +174,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                     if (1 != PendingByteArrayRead.field_l) {
                       break regionExit1;
                     }
-                    if (!ArchiveNetworkClient.d((byte) 61)) {
+                    if (!ArchiveNetworkClient.tryAcquireSoundEffectCooldown((byte) 61)) {
                       break regionExit1;
                     }
                     RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[17], 100 + (int)(20.0 * Math.random() - 10.0), EncodedNameCredentials.field_i / 3);

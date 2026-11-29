@@ -62,11 +62,11 @@ abstract class WeightedCacheEntry extends DualLinkNode {
               }
               return var3;
             }
-            PlanetsideMissionScript.g(-89);
+            PlanetsideMissionScript.closeOptionMenu(-89);
           } else {
             if (var2 != 0 &&
               MenuSelectionInput.field_e != 2) {
-              PlanetsideMissionScript.g(-61);
+              PlanetsideMissionScript.closeOptionMenu(-61);
             }
           }
           var4Lifetime1 = -61 % ((param0 - 31) / 58);
@@ -88,7 +88,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         }
     }
 
-    public static void f(int param0) {
+    public static void clearWeightedCacheStatics(int param0) {
         field_t = null;
         field_r = null;
         field_u = null;
@@ -298,7 +298,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         }
     }
 
-    final static void d(byte param0) {
+    final static void clearSharedMouseHandler(byte param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         if (MeshFaceBucketsAndSoundEffects.field_b != null) {

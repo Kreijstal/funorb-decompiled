@@ -458,7 +458,7 @@ final class OverlayMenuAndArchiveSetup {
                 }
                 else {
                   if (var11 != null &&
-                    DropTargetWidgetContainer.a(var11.field_i, 1) &&
+                    DropTargetWidgetContainer.isDoorOrBarrierTileType(var11.field_i, 1) &&
                     0 != var11.field_h) {
                     var13Lifetime1 = var11.field_j.getClampedTileIndex(-4);
                     if (var13Lifetime1 == var9) {
@@ -531,7 +531,7 @@ final class OverlayMenuAndArchiveSetup {
             LogoMeshMaterial.spawnRadialEffects(-1, param1.field_j, true, 32, param1.field_l, 35);
             param1.field_i = -1;
             if (PendingByteArrayRead.field_l == 1) {
-              if (!ArchiveNetworkClient.d((byte) 116)) {
+              if (!ArchiveNetworkClient.tryAcquireSoundEffectCooldown((byte) 116)) {
                 return;
               }
               RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 50, EncodedNameCredentials.field_i);

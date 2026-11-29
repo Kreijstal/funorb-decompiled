@@ -87,7 +87,7 @@ final class NodeHashTableIterator implements Iterator {
         return var1;
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawHalfBlendedFlatTriangle(int param0, byte param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9;
         var9 = HostileSpawn.field_I ? 1 : 0;
         if (param2 >= param5) {

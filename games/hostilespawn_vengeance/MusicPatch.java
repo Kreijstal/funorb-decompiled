@@ -90,7 +90,7 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearMusicPatchStatics(int param0) {
         field_h = null;
         field_p = null;
         if (param0 != 118) {

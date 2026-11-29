@@ -35,7 +35,7 @@ final class LoginPanelAndScoreState {
         RuntimeException decompiledCaughtException = null;
         try {
           if (EmailAvailabilityRequest.field_g) {
-            AgeValidator.a(false, param0);
+            AgeValidator.queueHighscoreLookupIfAbsent(false, param0);
             return;
           }
           if (param3 <= 92) {
@@ -51,7 +51,7 @@ final class LoginPanelAndScoreState {
           stackIn_18_0 = (param0 != 0) ? 65534 : 65532;
           var6 = stackIn_18_0;
           AudioPresetFader.field_h = HighscoreSubmissionAndContactSupport.queueAndSendScoreSubmission(new int[]{var4_int}, 3, var5, DelayedPacket.field_l, StartupResourceLoadTracker.field_d, false, var6, var4_int + LogoMeshMaterial.field_e, MidiPcmStream.field_r + TrackedSoundNode.field_k);
-          AgeValidator.a(false, param0);
+          AgeValidator.queueHighscoreLookupIfAbsent(false, param0);
           param1 = 0;
           LogoMeshMaterial.field_e = LogoMeshMaterial.field_e - (StartupResourceLoadTracker.field_d + MidiPcmStream.field_r);
           DelayedPacket.field_l = DelayedPacket.field_l + 1;

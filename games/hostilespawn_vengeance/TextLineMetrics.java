@@ -33,7 +33,7 @@ final class TextLineMetrics {
         return stackIn_6_0;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void appendLeaderboardRankingRow(int param0, int param1, int param2, int param3, int param4, int param5) {
         IntHashTable.field_d[SingleChildWidgetContainer.field_z] = param0;
         PasswordValidator.field_s[SingleChildWidgetContainer.field_z] = SingleChildWidgetContainer.field_z;
         TileLightingAndSpriteDecoding.field_d[SingleChildWidgetContainer.field_z] = param1;
@@ -61,7 +61,7 @@ final class TextLineMetrics {
         SingleChildWidgetContainer.field_z = SingleChildWidgetContainer.field_z + 1;
     }
 
-    final static RgbSprite[] a(int param0, int param1, byte param2, int param3) {
+    final static RgbSprite[] createUnitTileNineSliceFrame(int param0, int param1, byte param2, int param3) {
         if (param2 != -117) {
           TextLineMetrics.clearStaticReferences((byte) -84);
         }

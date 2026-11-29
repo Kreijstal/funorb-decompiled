@@ -89,7 +89,7 @@ final class AccountServiceResult {
     final static void replaceEntityWithExplosion(int param0, WorldEntity param1) {
         try {
           if (PendingByteArrayRead.field_l == 1 &&
-            ArchiveNetworkClient.d((byte) 90)) {
+            ArchiveNetworkClient.tryAcquireSoundEffectCooldown((byte) 90)) {
             RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i / 2);
           }
           AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_c = (double)(int)(Math.random() * 256.0);

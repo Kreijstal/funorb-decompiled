@@ -147,7 +147,7 @@ final class IsaacGenerator {
         this.field_e = 256;
     }
 
-    final static boolean b(byte param0) {
+    final static boolean isAccountModeLoginActive(byte param0) {
         int var1 = -87 % ((13 - param0) / 38);
         return MatchingFieldValidator.field_o;
     }

@@ -83,7 +83,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             return stackIn_59_0;
           }
           if (param0 != 18475) {
-            DequeWidgetContainer.a((byte) 105);
+            DequeWidgetContainer.clearDequeWidgetSprites((byte) 105);
           }
           stackIn_64_0 = -1;
           return stackIn_64_0;
@@ -376,7 +376,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         try {
           var5 = new IntrusiveDequeCursor(this.field_z);
           if (param0 != 274) {
-            DequeWidgetContainer.a((byte) -49);
+            DequeWidgetContainer.clearDequeWidgetSprites((byte) -49);
           }
           var6_ref_ag = (UiWidget) (var5.beginForward(param0 - 273));
           scanLoop1: while (true) {
@@ -494,7 +494,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearDequeWidgetSprites(byte param0) {
         try {
           field_C = null;
           field_B = null;
