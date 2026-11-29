@@ -131,10 +131,10 @@ final class mk {
         var41 = Chess.field_G;
         try {
           stackIn_3_0 = LobbyWidget.field_zb;
-          stackIn_4_1 = (LobbyWidget.field_zb == ud.field_d);
+          stackIn_4_1 = (LobbyWidget.field_zb == ClientClockAndDisplaySupport.field_d);
           var7_int = ((ScrollableLobbyPanel) (Object) stackIn_3_0).updateScrollablePanel(stackIn_4_1, param2, 2, param5 * (SoundCache.field_g + 2) * 4, 2 * (SoundCache.field_g + 2), 0) ? 1 : 0;
           var8 = LobbyWidget.field_zb.field_Kb.field_I;
-          var9 = ud.correctedCurrentTimeMillis(2);
+          var9 = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
           if (param3 >= -63) {
             field_d = (int[]) null;
           }
@@ -174,7 +174,7 @@ final class mk {
               }
               stackIn_13_0.field_fc = new LobbyWidget(stackIn_13_3, stackIn_14_4);
               var12.addChildWidget((byte) 123, var12.field_fc);
-              var12.field_Ob = new LobbyWidget[qa.field_e];
+              var12.field_Ob = new LobbyWidget[LobbySessionSupport.field_e];
               var12.field_kc = new LobbyWidget(0L, (LobbyWidget) null);
               if (0 != (var14 & 1 << BufferedSocket.field_p)) {
                 var12.field_fc.addChildWidget((byte) 125, var12.field_kc);
@@ -198,7 +198,7 @@ final class mk {
               var43.field_cb = 1;
               var44.field_cb = 1;
               var45.field_cb = 1;
-              for (var18_int = 0; qa.field_e > var18_int; var18_int++) {
+              for (var18_int = 0; LobbySessionSupport.field_e > var18_int; var18_int++) {
                 var12.field_Ob[var18_int] = new LobbyWidget(0L, (LobbyWidget) null);
                 if ((1 << BoundedRandomAccessFile.field_h + var18_int & var14) != 0) {
                   var12.field_fc.addChildWidget((byte) 125, var12.field_Ob[var18_int]);
@@ -264,7 +264,7 @@ final class mk {
             var12.field_fc.field_pb = 0;
             var21 = var12.field_fc;
             var21.field_M = 0;
-            for (var22_int = 0; var22_int < qa.field_e; var22_int++) {
+            for (var22_int = 0; var22_int < LobbySessionSupport.field_e; var22_int++) {
               var12.field_Ob[var22_int].field_jb = null;
               var23 = var12.field_Ob[var22_int];
               var12.field_Ob[var22_int].field_pb = 0;
@@ -317,7 +317,7 @@ final class mk {
                 } else {
                   if (var12.field_ac && (var12.field_Pb ||
                     var12.field_dc)) {
-                    var12.field_Rb.field_db = sl.field_b;
+                    var12.field_Rb.field_db = LobbyActionAndBoardResources.field_b;
                     decompiledFrameRemainder1 = false;
                   }
                   else {
@@ -339,7 +339,7 @@ final class mk {
                   decompiledFrameRemainder1 = false;
                 }
                 else {
-                  var12.field_Rb.field_db = sl.field_b;
+                  var12.field_Rb.field_db = LobbyActionAndBoardResources.field_b;
                 }
               }
               if (null != var12.field_Rb.field_db) {
@@ -413,7 +413,7 @@ final class mk {
                 var34_int = var34_int + (var53_ref.field_v + QuickChatPhraseCache.field_e);
               }
               if (null != ClientContextException.field_b) {
-                for (var36Lifetime1 = 0; qa.field_e > var36Lifetime1; var36Lifetime1++) {
+                for (var36Lifetime1 = 0; LobbySessionSupport.field_e > var36Lifetime1; var36Lifetime1++) {
                   if (ClientContextException.field_b[var36Lifetime1] != null &&
                     (1 << BoundedRandomAccessFile.field_h + var36Lifetime1 & var14Lifetime1) != 0) {
                     var42 = ClientContextException.field_b[var36Lifetime1][255 & var12.field_sc[var36Lifetime1]];
@@ -430,7 +430,7 @@ final class mk {
                 var12.field_Eb.field_mb = var12.field_Eb.field_mb + var36Lifetime2;
                 var12.field_Ib.field_mb = var12.field_Ib.field_mb + var36Lifetime2;
                 var12.field_Wb.field_mb = var12.field_Wb.field_mb + var36Lifetime2;
-                for (var37_int = 0; qa.field_e > var37_int; var37_int++) {
+                for (var37_int = 0; LobbySessionSupport.field_e > var37_int; var37_int++) {
                   dupTemp$0 = var12.field_Ob[var37_int];
                   dupTemp$0.field_mb = dupTemp$0.field_mb + var36Lifetime2;
                 }
@@ -493,7 +493,7 @@ final class mk {
             if (var13 != 0) {
               LobbyWidget.field_zb.field_Kb.positionWidgetBelow(true, (LobbyWidget) (var11), 2, var12);
             }
-            for (var34_intLifetime2 = 0; qa.field_e > var34_intLifetime2; var34_intLifetime2++) {
+            for (var34_intLifetime2 = 0; LobbySessionSupport.field_e > var34_intLifetime2; var34_intLifetime2++) {
               if (var12.field_Ob[var34_intLifetime2].field_F) {
                 if (FullscreenAndMenuSupport.field_f == null) {
                   var35 = null;
@@ -515,7 +515,7 @@ final class mk {
               if (var12.field_ic == 1) {
                 var34 = BufferedRandomAccessFile.field_g;
               } else {
-                var34 = gf.field_a[var12.field_ic];
+                var34 = ModelResourceBase.field_a[var12.field_ic];
               }
               ReportPlayerPanel.field_Mb = ChessBoardRenderer.field_R + " - " + var34;
             }
@@ -544,7 +544,7 @@ final class mk {
               if (2 == var12.field_Mb) {
                 stackIn_170_0 = wc.field_G;
               } else {
-                stackIn_170_0 = pe.field_b;
+                stackIn_170_0 = LobbyAndAccountResources.field_b;
               }
               ReportPlayerPanel.field_Mb = stackIn_170_0;
             }
@@ -588,7 +588,7 @@ final class mk {
 
     final static boolean b(byte param0) {
         int var1 = -115 % ((param0 + 25) / 51);
-        return sl.field_a > 250 ? true : false;
+        return LobbyActionAndBoardResources.field_a > 250 ? true : false;
     }
 
     public final String toString() {

@@ -87,7 +87,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(9, 124, ViewportSizingController.field_e);
               }
             } else {
-              var5.addActionButton(7, 30, ki.field_Q);
+              var5.addActionButton(7, 30, ToggleCheckboxWidget.field_Q);
             }
           } else {
             if (param1.field_f) {

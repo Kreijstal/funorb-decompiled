@@ -37,7 +37,7 @@ final class ie {
           LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, var1);
           TriangleRasterizer.useRasterClip();
           SoftwareRasterizer.clearRaster();
-          sl.field_a = 0;
+          LobbyActionAndBoardResources.field_a = 0;
           QuickChatMenu.k(9);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {

@@ -122,7 +122,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_L.field_n = (WidgetRenderer) ((Object) var6);
           }
           if (null != this.field_L) {
-            this.field_L.field_j = sl.field_d;
+            this.field_L.field_j = LobbyActionAndBoardResources.field_d;
           }
           if (!this.field_T) {
             if (!this.field_K) {
@@ -278,7 +278,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   if (!this.field_K) {
                     StrongCacheEntry.h(-117);
                   } else {
-                    qf.a(108);
+                    qf.showAccountCreationIntroduction(108);
                   }
                 }
               }
@@ -444,7 +444,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           if (0 == var3 &&
             FrameTimer.field_f == 2) {
-            var4 = -BirthDateChatEnableForm.field_M + ud.correctedCurrentTimeMillis(2);
+            var4 = -BirthDateChatEnableForm.field_M + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
             var6 = (int)((10999L - var4) / 1000L);
             if (0 >= var6) {
               IntHashTable.a(false, true, 5);

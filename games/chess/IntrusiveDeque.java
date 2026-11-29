@@ -256,7 +256,7 @@ final class IntrusiveDeque {
         int var6Lifetime1;
         int var7Lifetime1;
         var8 = Chess.field_G;
-        if (sl.field_a < 0) {
+        if (LobbyActionAndBoardResources.field_a < 0) {
           return;
         }
         if (param1 != -117) {
@@ -265,13 +265,13 @@ final class IntrusiveDeque {
         var3 = -135 + param2;
         var4 = -35 + param0;
         var5 = 256;
-        if (sl.field_a < 75) {
-          var5 = (sl.field_a << 8) / 75;
+        if (LobbyActionAndBoardResources.field_a < 75) {
+          var5 = (LobbyActionAndBoardResources.field_a << 8) / 75;
         }
-        if (sl.field_a > 200) {
-          var5 = (-sl.field_a + 250 << 8) / 50;
+        if (LobbyActionAndBoardResources.field_a > 200) {
+          var5 = (-LobbyActionAndBoardResources.field_a + 250 << 8) / 50;
         }
-        LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, gf.field_f);
+        LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ModelResourceBase.field_f);
         TriangleRasterizer.useRasterClip();
         SoftwareRasterizer.clearRaster();
         QuickChatMenu.k(9);
@@ -279,12 +279,12 @@ final class IntrusiveDeque {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_h, SoftwareRasterizer.field_c, 0, -var5 + 256);
         }
         fd.restoreRasterTargetFromStack(28773);
-        if (sl.field_a >= 150) {
+        if (LobbyActionAndBoardResources.field_a >= 150) {
           WeightedLruCache.field_i.drawWithOpacity(15 + var3, var4 + 10, var5);
         } else {
-          gf.field_f.drawHalfSize(var3, var4);
+          ModelResourceBase.field_f.drawHalfSize(var3, var4);
         }
-        var6 = sl.field_a - 125;
+        var6 = LobbyActionAndBoardResources.field_a - 125;
         if (var6 > 0 &&
           50 > var6) {
           if (var6 >= 20) {
@@ -299,7 +299,7 @@ final class IntrusiveDeque {
             WidgetThemeAndTooltipStyle.field_u.drawAdditive(var3, var4, var7);
           }
         }
-        var6Lifetime1 = -140 + sl.field_a;
+        var6Lifetime1 = -140 + LobbyActionAndBoardResources.field_a;
         if (var6Lifetime1 > 0) {
           var7Lifetime1 = 256;
           if (var6Lifetime1 < 20) {

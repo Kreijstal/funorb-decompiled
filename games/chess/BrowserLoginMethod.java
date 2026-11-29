@@ -106,8 +106,8 @@ final class BrowserLoginMethod {
         if (il.field_a < 2) {
           return SocketArchiveNetworkClient.field_z;
         }
-        if (qa.field_c != null) {
-          if (qa.field_c.ensureIndexLoaded((byte) 122)) {
+        if (LobbySessionSupport.field_c != null) {
+          if (LobbySessionSupport.field_c.ensureIndexLoaded((byte) 122)) {
             return DialogMessagePane.field_T;
           }
           return ChessBoardState.field_a;

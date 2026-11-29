@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fc {
+final class ChessSceneryCatalog {
     static String field_b;
     static String[] field_e;
     static int[] field_d;

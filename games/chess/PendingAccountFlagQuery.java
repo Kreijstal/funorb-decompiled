@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bk extends IntrusiveNode {
+final class PendingAccountFlagQuery extends IntrusiveNode {
     static int field_n;
     static String[] field_l;
     boolean field_m;
@@ -9,12 +9,12 @@ final class bk extends IntrusiveNode {
     static int field_k;
     int[] field_o;
 
-    final static LobbyTableRow a(int param0, int param1) {
+    final static LobbyTableRow findLobbyTableById(int param0, int param1) {
         if (param0 <= -115) {
           return null != ClientContextException.field_f ? (LobbyTableRow) (ClientContextException.field_f.get((long)param1, 3000)) : null;
         }
         String var3 = (String) null;
-        bk.a((byte) -107, true, (String) null, (AccountRegistrationPanel) null, (String) null, 55, (String) null);
+        PendingAccountFlagQuery.beginAccountCreation((byte) -107, true, (String) null, (AccountRegistrationPanel) null, (String) null, 55, (String) null);
         return null != ClientContextException.field_f ? (LobbyTableRow) (ClientContextException.field_f.get((long)param1, 3000)) : null;
     }
 
@@ -27,7 +27,7 @@ final class bk extends IntrusiveNode {
         me.field_a = null;
     }
 
-    final static boolean a(byte param0, boolean param1, String param2, AccountRegistrationPanel param3, String param4, int param5, String param6) {
+    final static boolean beginAccountCreation(byte param0, boolean param1, String param2, AccountRegistrationPanel param3, String param4, int param5, String param6) {
         AccountCreationResultPanel var7 = null;
         RuntimeException var7_ref = null;
         AccountCreationResultPanel var8 = null;
@@ -103,7 +103,7 @@ final class bk extends IntrusiveNode {
         }
     }
 
-    bk() {
+    PendingAccountFlagQuery() {
         this.field_m = false;
     }
 

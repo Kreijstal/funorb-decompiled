@@ -444,13 +444,13 @@ final class qm {
         if (hm.field_g) {
           return;
         }
-        if (null == gf.field_d) {
-          gf.field_d = KeyboardInputHandler.a(-122, 4);
+        if (null == ModelResourceBase.field_d) {
+          ModelResourceBase.field_d = KeyboardInputHandler.requestAccountFlags(-122, 4);
         }
-        if (gf.field_d.field_m) {
-          vk.field_b = vk.field_b & ~gf.field_d.field_j;
-          wc.field_w = wc.field_w | gf.field_d.field_j;
-          gf.field_d = null;
+        if (ModelResourceBase.field_d.field_m) {
+          vk.field_b = vk.field_b & ~ModelResourceBase.field_d.field_j;
+          wc.field_w = wc.field_w | ModelResourceBase.field_d.field_j;
+          ModelResourceBase.field_d = null;
           hm.field_g = true;
         }
         if (hm.field_g) {

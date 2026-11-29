@@ -125,17 +125,17 @@ abstract class LoginCredentials {
           var12 = (BitmapFont) null;
           AwtRasterBuffer.field_g = AccountServiceResult.a(1513239, 65793, 2245737, 65793, 0, 5138823, (BitmapFont) null, 4020342, 65793, (byte) 116, param2, 8947848, 1127256);
           wk.field_c = AccountServiceResult.a(0, 0, 0, 0, 16764006, 0, param0, 0, 0, (byte) -95, 0, 0, 0);
-          va.field_d = AccountServiceResult.a(0, 0, 0, 0, 16777215, 0, param0, 0, 0, (byte) -28, 0, 0, 0);
+          AccountAndContactSupport.field_d = AccountServiceResult.a(0, 0, 0, 0, 16777215, 0, param0, 0, 0, (byte) -28, 0, 0, 0);
           var5 = SoftwareRasterizer.field_h;
           var6 = SoftwareRasterizer.field_c;
           var16 = SoftwareRasterizer.field_d;
-          mc.field_b = new RgbSprite(10, 14);
-          mc.field_b.bindAsRenderTarget();
+          QuickChatAndLobbyAssets.field_b = new RgbSprite(10, 14);
+          QuickChatAndLobbyAssets.field_b.bindAsRenderTarget();
           for (var8 = 2; var8 < 7; var8++) {
             SoftwareRasterizer.drawVerticalLine(var8, var8 + 1, 14 - (var8 << 1), 16777215);
           }
           SoftwareRasterizer.setRasterBuffer(var16, var5, var6);
-          ng.field_c = KeyboardInputHandler.a((byte) 88, AwtRasterBuffer.field_g, va.field_d, wk.field_c, var4);
+          ng.field_c = KeyboardInputHandler.buildQuickChatCategoryMenu((byte) 88, AwtRasterBuffer.field_g, AccountAndContactSupport.field_d, wk.field_c, var4);
           ArchiveLoadingProgress.field_c.field_I = new IntrusiveDeque();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

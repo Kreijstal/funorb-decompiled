@@ -81,7 +81,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_6_0 = ie.field_c;
             return stackIn_6_0;
           }
-          stackIn_4_0 = bd.field_c;
+          stackIn_4_0 = LobbyMenuAndPiecePreviewResources.field_c;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -162,7 +162,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (param0 != 103) {
             return true;
           }
-          var2_long = ud.correctedCurrentTimeMillis(2);
+          var2_long = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
           if (0 != fh.field_d &&
             0 > CachedArchiveSource.field_p) {
             var4_ref_tf = (tf) (SingleChildWidgetContainer.field_I.beginBackward(-18110));

@@ -22,7 +22,7 @@ final class gh {
 
     final static void clearAppletSessionAndReload(java.applet.Applet param0, int param1) {
         try {
-          qa.writeAppletSessionCookie((byte) 122, "", param0);
+          LobbySessionSupport.writeAppletSessionCookie((byte) 122, "", param0);
           BrowserLoginMethod.reloadAppletPage((byte) -117, param0);
           if (param1 != -161) {
             field_a = (int[]) null;

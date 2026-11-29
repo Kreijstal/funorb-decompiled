@@ -49,10 +49,10 @@ final class SavedRasterState extends IntrusiveNode {
           if (param1 != 0) {
             return;
           }
-          var4 = (pg) (nd.field_h.beginBackward(-18110));
+          var4 = (pg) (CheckboxWidgetRenderer.field_h.beginBackward(-18110));
           while (var4 != null) {
             DisplayMode.a(false, var4, param0);
-            var4 = (pg) (nd.field_h.nextBackward((byte) -122));
+            var4 = (pg) (CheckboxWidgetRenderer.field_h.nextBackward((byte) -122));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

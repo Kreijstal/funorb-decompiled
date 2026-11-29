@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class va {
+final class AccountAndContactSupport {
     static String field_b;
     static LobbyWidget field_d;
     static String field_e;

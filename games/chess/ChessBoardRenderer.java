@@ -231,7 +231,7 @@ final class ChessBoardRenderer extends ChessBoardState {
           var6Lifetime2 = var12;
           if (var12 != null) {
             if (param0 == var5) {
-              var7 = (int)(Math.sin((double)qb.field_a / 10.0) * 32.0);
+              var7 = (int)(Math.sin((double)SettingsTextAndOverlayState.field_a / 10.0) * 32.0);
               var8 = var7;
               var9 = -var7 / 4;
               var10 = -3 * var7 / 4;
@@ -239,7 +239,7 @@ final class ChessBoardRenderer extends ChessBoardState {
               var6Lifetime2 = var13Lifetime2;
               var13Lifetime2.adjustRgbChannelsInPlace(var8, var9, var10);
             }
-            var7Lifetime1 = 192 + (int)(Math.sin((double)qb.field_a / 10.0) * 63.0);
+            var7Lifetime1 = 192 + (int)(Math.sin((double)SettingsTextAndOverlayState.field_a / 10.0) * 63.0);
             if (var5 == this.field_m) {
               var14 = var6Lifetime2.copy();
               var6Lifetime2 = var14;
@@ -509,7 +509,7 @@ final class ChessBoardRenderer extends ChessBoardState {
               }
             } else {
               if (var14 == 0) {
-                var13 = bd.field_b;
+                var13 = LobbyMenuAndPiecePreviewResources.field_b;
               } else {
                 var13 = AccountNameCheck.field_f;
               }
@@ -670,7 +670,7 @@ final class ChessBoardRenderer extends ChessBoardState {
           }
           var6 = new int[]{param2, -6, 0, 63488, 0, 0, 0, 63488, 0, 0, 0, 63488};
           if (rn.field_b != 0) {
-            sl.field_g.projectAndDrawWithTransforms(param0, var6);
+            LobbyActionAndBoardResources.field_g.projectAndDrawWithTransforms(param0, var6);
           }
           AsyncUrlDownload.field_k.bindAsRenderTarget();
           return;
@@ -693,7 +693,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         if (param1 <= 2) {
           this.drawFlatChessBoard(true, false, 105, 28, (byte) -18, false);
         }
-        return jf.field_c[var3];
+        return ChessMenuAndNotationSupport.field_c[var3];
     }
 
     final void saveCameraOrbit(int param0) {
@@ -888,7 +888,7 @@ final class ChessBoardRenderer extends ChessBoardState {
               rf.field_b >= var12Lifetime1 &&
               45 + var12Lifetime1 > rf.field_b) {
               this.field_j = var15;
-              var21 = 128 + (int)(63.0 * Math.sin((double)qb.field_a / 10.0));
+              var21 = 128 + (int)(63.0 * Math.sin((double)SettingsTextAndOverlayState.field_a / 10.0));
               SoftwareRasterizer.fillRectangleAlpha(var11Lifetime1, var12Lifetime1, 45, 45, var20, var21);
             }
           }

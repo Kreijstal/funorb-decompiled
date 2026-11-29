@@ -94,7 +94,7 @@ final class tb {
               mk.field_c != SocketConnector.field_d[0]) {
               mk.field_c = SocketConnector.field_d[0];
             }
-            ChessReplayButton.a(0, mc.field_a, true, param0, mk.field_c, 121);
+            ChessReplayButton.a(0, QuickChatAndLobbyAssets.field_a, true, param0, mk.field_c, 121);
           }
           if (MenuSelectionInput.field_i.field_L != 0) {
             ModalDialogHost.field_V = false;
@@ -133,13 +133,13 @@ final class tb {
           if (1 == SocketConnector.field_d.length &&
             mk.field_c != SocketConnector.field_d[0]) {
             mk.field_c = SocketConnector.field_d[0];
-            ChessReplayButton.a(0, mc.field_a, true, param0, mk.field_c, 121);
+            ChessReplayButton.a(0, QuickChatAndLobbyAssets.field_a, true, param0, mk.field_c, 121);
             if (MenuSelectionInput.field_i.field_L != 0) {
               ModalDialogHost.field_V = false;
             }
             return;
           }
-          ChessReplayButton.a(0, mc.field_a, true, param0, mk.field_c, 121);
+          ChessReplayButton.a(0, QuickChatAndLobbyAssets.field_a, true, param0, mk.field_c, 121);
         }
         if (MenuSelectionInput.field_i.field_L == 0) {
           return;
@@ -165,7 +165,7 @@ final class tb {
           if (param2 != -26472) {
             return;
           }
-          wj.a(new NineSlicePanelSprites(param11), param13, param17, new NineSlicePanelSprites(param6), param18, param8, param7, param15, param14, param10, param5, param4, param9, new NineSlicePanelSprites(param3), param2 ^ 26425, param19, param0, param12, param1, param20, param16);
+          wj.configureAccountDialogTheme(new NineSlicePanelSprites(param11), param13, param17, new NineSlicePanelSprites(param6), param18, param8, param7, param15, param14, param10, param5, param4, param9, new NineSlicePanelSprites(param3), param2 ^ 26425, param19, param0, param12, param1, param20, param16);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

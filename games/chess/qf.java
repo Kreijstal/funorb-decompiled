@@ -115,7 +115,7 @@ final class qf {
             var30.field_b.addContextMenuItemWithIcon((byte) -110, var31, var32Lifetime2, 11);
             var33 = pi.field_d;
             var35 = StrongCacheEntry.field_z[1];
-            var34 = va.field_b;
+            var34 = AccountAndContactSupport.field_b;
             var33.field_b.addContextMenuItemWithIcon((byte) -110, var34, var35, 12);
             var36 = pi.field_d;
             var38 = StrongCacheEntry.field_z[2];
@@ -133,7 +133,7 @@ final class qf {
         }
     }
 
-    final static void a(int param0) {
+    final static void showAccountCreationIntroduction(int param0) {
         StatefulWidgetRenderer.field_w.replaceContent(new GuestPlayConfirmationForm(), 83);
         if (param0 < 90) {
           qf.a((byte) -70);

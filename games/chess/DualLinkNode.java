@@ -101,7 +101,7 @@ class DualLinkNode extends IntrusiveNode {
         boolean stackIn_117_1 = false;
         var5 = Chess.field_G;
         if (param1 == -1) {
-          ki.a(0, param3);
+          ToggleCheckboxWidget.drawActiveChessMatch(0, param3);
         } else {
           if (param1 == -2) {
             SoftwareRasterizer.clearRaster();
@@ -148,7 +148,7 @@ class DualLinkNode extends IntrusiveNode {
                 }
               }
             } else {
-              ki.a(0, false);
+              ToggleCheckboxWidget.drawActiveChessMatch(0, false);
               SoftwareRasterizer.darkenRectangleHalf(0, 0, 640, 480);
               if (0 > param1) {
                 if (param1 == 3) {

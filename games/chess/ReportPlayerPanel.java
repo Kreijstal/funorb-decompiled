@@ -633,12 +633,12 @@ final class ReportPlayerPanel extends LobbyWidget {
               var10 = 2;
               if (null != IndexedSpriteState.field_n) {
                 if (null == LobbyTabbedPanel.field_Jb) {
-                  bi.field_d = new boolean[qa.field_e];
-                  LobbyTabbedPanel.field_Jb = new byte[qa.field_e];
+                  bi.field_d = new boolean[LobbySessionSupport.field_e];
+                  LobbyTabbedPanel.field_Jb = new byte[LobbySessionSupport.field_e];
                 }
                 var11_int = 0;
                 do {
-                  if (!(var11_int < qa.field_e)) {
+                  if (!(var11_int < LobbySessionSupport.field_e)) {
                     var10 = 0;
                     break;
                   }
@@ -744,7 +744,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                 var15 = 0;
                 var16 = 0;
                 boolean decompiledNaturalLoopExit0 = false;
-                while (!(decompiledNaturalLoopExit0 = (!(var16 < qa.field_e)))) {
+                while (!(decompiledNaturalLoopExit0 = (!(var16 < LobbySessionSupport.field_e)))) {
                   var17_int = LobbyScrollbar.field_Rb.field_sc[var16] & 255;
                   if (var19 == 0) {
                     if (null != NameSuggestionsPanel.field_L &&
@@ -848,7 +848,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                     var11 = null;
                     var12 = 0;
                     var13_intLifetime2 = 0;
-                    decompiledFrameRemainder3 = !(var13_intLifetime2 >= qa.field_e);
+                    decompiledFrameRemainder3 = !(var13_intLifetime2 >= LobbySessionSupport.field_e);
                     if (decompiledFrameRemainder3) {
                       stackOut_141_0 = bi.field_d[var13_intLifetime2];
                       stackIn_165_0 = stackOut_141_0 ? 1 : 0;
@@ -862,7 +862,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                   (decompiledFrameRemainder0)) {
                   ChessScreenController.field_g.field_tb = false;
                   if (ChessScreenController.field_g.field_Db) {
-                    boolean decompiledSharedTail1 = (qa.field_f.field_a.field_Hb != 0);
+                    boolean decompiledSharedTail1 = (LobbySessionSupport.field_f.field_a.field_Hb != 0);
                     if (!decompiledSharedTail1) {
                       field_Mb = gh.field_e;
                       decompiledSharedTail1 = (var19 != 0);
@@ -883,7 +883,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                   var11 = null;
                   var12 = 0;
                   var13_intLifetime1 = 0;
-                  while (!(var13_intLifetime1 >= qa.field_e)) {
+                  while (!(var13_intLifetime1 >= LobbySessionSupport.field_e)) {
                     stackOut_158_0 = bi.field_d[var13_intLifetime1];
                     stackIn_165_0 = stackOut_158_0 ? 1 : 0;
                     stackIn_159_0 = stackOut_158_0;
@@ -918,7 +918,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                     decompiledSharedTail0 = (var19 != 0);
                   }
                   if (decompiledSharedTail0) {
-                    var14 = MatchingFieldValidator.substituteIndexedPlaceholders(qb.field_d, new String[]{(String) (var11)}, (byte) -88);
+                    var14 = MatchingFieldValidator.substituteIndexedPlaceholders(SettingsTextAndOverlayState.field_d, new String[]{(String) (var11)}, (byte) -88);
                   }
                 } else {
                   var13_ref = DebouncedFieldValidator.field_c;
@@ -948,7 +948,7 @@ final class ReportPlayerPanel extends LobbyWidget {
               var8 = tn.field_j;
             }
             if (BoundedRandomAccessFile.field_e != 0L) {
-              var9 = (int)(BoundedRandomAccessFile.field_e - ud.correctedCurrentTimeMillis(2));
+              var9 = (int)(BoundedRandomAccessFile.field_e - ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2));
               var9 = (999 + var9) / 1000;
               if (var9 < 1) {
                 var9 = 1;
@@ -966,7 +966,7 @@ final class ReportPlayerPanel extends LobbyWidget {
           stackIn_194_0 = RichTextLayout.field_i;
           stackIn_195_1 = (param0) && (!param3) && (LobbyOverlayState.field_a);
           ((LobbyWidget) (Object) stackIn_194_0).updateRootWidgetInput(stackIn_195_1, (byte) 88);
-          qa.field_f.field_a.processTabSelection((byte) 109);
+          LobbySessionSupport.field_f.field_a.processTabSelection((byte) 109);
           var5_int = -71 % ((-3 - param1) / 54);
           if (null != LobbyScrollbar.field_Rb) {
             if (sc.field_d.field_L != 0) {

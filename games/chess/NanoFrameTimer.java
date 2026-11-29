@@ -172,7 +172,7 @@ final class NanoFrameTimer extends FrameTimer {
                   var18.setLobbyPlayerNames(1, var19, var20);
                 }
               }
-              var8_ref_r.field_Nb = ud.correctedCurrentTimeMillis(2) - (long)((PacketBuffer) ((Object) var1)).readInt((byte) -112);
+              var8_ref_r.field_Nb = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2) - (long)((PacketBuffer) ((Object) var1)).readInt((byte) -112);
               var8_ref_r.field_Pb = ((PacketBuffer) ((Object) var1)).readUnsignedShort(674914976);
               var10 = ((PacketBuffer) ((Object) var1)).readVarInt((byte) 112);
               stackIn_18_0 = var8_ref_r;
@@ -217,7 +217,7 @@ final class NanoFrameTimer extends FrameTimer {
               var3 = ((PacketBuffer) ((Object) var1)).readUnsignedShort(674914976);
               var4_ref_ln = (LobbyTableRow) (ClientContextException.field_f.get((long)var3, param0 + 2983));
               if (var4_ref_ln == null) {
-                var4_ref_ln = new LobbyTableRow(qa.field_e);
+                var4_ref_ln = new LobbyTableRow(LobbySessionSupport.field_e);
                 ClientContextException.field_f.put(true, var4_ref_ln, (long)var3);
               }
               MidiPcmStream.a(var1, var4_ref_ln, true, param0 ^ 101);
@@ -322,12 +322,12 @@ final class NanoFrameTimer extends FrameTimer {
                       BoundedRandomAccessFile.field_e = 0L;
                       return;
                     }
-                    BoundedRandomAccessFile.field_e = (long)var3Lifetime5 + ud.correctedCurrentTimeMillis(2);
+                    BoundedRandomAccessFile.field_e = (long)var3Lifetime5 + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
                     return;
                   }
                   if (var2 == 22) {
                     ModalDialogHost.field_W = ((PacketBuffer) ((Object) var1)).readUnsignedShort(674914976);
-                    jf.field_b = ((PacketBuffer) ((Object) var1)).readVarInt((byte) 75);
+                    ChessMenuAndNotationSupport.field_b = ((PacketBuffer) ((Object) var1)).readVarInt((byte) 75);
                     return;
                   }
                   if (var2 == 23) {
@@ -414,7 +414,7 @@ final class NanoFrameTimer extends FrameTimer {
             LobbyScrollbar.field_Rb = null;
           } else {
             var3Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedShort(674914976);
-            LobbyScrollbar.field_Rb = new LobbyTableRow(qa.field_e);
+            LobbyScrollbar.field_Rb = new LobbyTableRow(LobbySessionSupport.field_e);
             LobbyScrollbar.field_Rb.setSecondaryKey((long)var3Lifetime1, (byte) 71);
             MidiPcmStream.a(var1, LobbyScrollbar.field_Rb, false, 120);
             BoundedRandomAccessFile.field_e = 0L;
@@ -424,14 +424,14 @@ final class NanoFrameTimer extends FrameTimer {
             ib.field_d = null;
           } else {
             if (null == ib.field_d) {
-              ib.field_d = new LobbyTableRow(qa.field_e);
+              ib.field_d = new LobbyTableRow(LobbySessionSupport.field_e);
             }
           }
           if (var2 != 3) {
-            ud.field_b = false;
+            ClientClockAndDisplaySupport.field_b = false;
             return;
           }
-          ud.field_b = true;
+          ClientClockAndDisplaySupport.field_b = true;
           for (var3Lifetime2 = 0; DelegatingCanvas.field_f.length > var3Lifetime2; var3Lifetime2++) {
             DelegatingCanvas.field_f[var3Lifetime2] = ((PacketBuffer) ((Object) var1)).readByte(0);
           }
@@ -502,7 +502,7 @@ final class NanoFrameTimer extends FrameTimer {
           if (param0 > -121) {
             NanoFrameTimer.clearStaticReferences(115);
           }
-          sl.field_a = 0 - BoundedRandomAccessFile.field_i;
+          LobbyActionAndBoardResources.field_a = 0 - BoundedRandomAccessFile.field_i;
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "kh.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

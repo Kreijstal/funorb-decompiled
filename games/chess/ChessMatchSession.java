@@ -157,7 +157,7 @@ final class ChessMatchSession {
         var10 = new int[]{0, 0, 0, var9, 0, var8, 0, 32768, 0, -var8, 0, var9};
         TriangleRasterizer.setProjectionCenter(370, 240 + PasswordLoginCredentials.getBoardVerticalOffset((byte) -63));
         DebouncedFieldValidator.field_e.projectAndDrawWithTransforms(var7, var10);
-        if (qb.field_a >= 200) {
+        if (SettingsTextAndOverlayState.field_a >= 200) {
           array$0 = new String[1];
           stackIn_6_0 = IsaacCipher.field_e;
           stackIn_6_1 = array$0;
@@ -392,12 +392,12 @@ final class ChessMatchSession {
         var13 = stackIn_45_0;
         stackIn_48_0 = (var12Lifetime2 != 0) ? 16777215 : 1;
         var14 = stackIn_48_0;
-        var15 = 127 + (int)(127.0 * Math.sin((double)qb.field_a / 7.9));
+        var15 = 127 + (int)(127.0 * Math.sin((double)SettingsTextAndOverlayState.field_a / 7.9));
         if (this.field_B.field_f != -2 &&
           !this.isMatchResultTransitionActive(25)) {
-          BirthDateValidator.field_i = -5000 + qb.field_a;
+          BirthDateValidator.field_i = -5000 + SettingsTextAndOverlayState.field_a;
         } else {
-          if (this.field_g && (!(qb.field_a < 400) ||
+          if (this.field_g && (!(SettingsTextAndOverlayState.field_a < 400) ||
             !this.field_b)) {
             SoftwareRasterizer.fillRoundedRectangleAlpha(548, 3, 89, 117, 11, 0, 64);
             var16 = -2 + EmailFormatValidator.field_n.field_i;
@@ -534,7 +534,7 @@ final class ChessMatchSession {
         int var5;
         var5 = Chess.field_G;
         if (this.field_b &&
-          qb.field_a < 400) {
+          SettingsTextAndOverlayState.field_a < 400) {
           return;
         }
         stackIn_7_0 = (~this.field_C == param0) ? 0 : 4096;
@@ -675,10 +675,10 @@ final class ChessMatchSession {
           return;
         }
         if (this.field_t.isKingInCheck(0, 77)) {
-          BirthDateValidator.field_i = qb.field_a;
+          BirthDateValidator.field_i = SettingsTextAndOverlayState.field_a;
         } else {
           if (this.field_t.isKingInCheck(4096, 67)) {
-            BirthDateValidator.field_i = qb.field_a;
+            BirthDateValidator.field_i = SettingsTextAndOverlayState.field_a;
           }
         }
     }
@@ -831,8 +831,8 @@ final class ChessMatchSession {
         var24 = SoftwareRasterizer.field_d;
         var4 = SoftwareRasterizer.field_h;
         var5 = SoftwareRasterizer.field_c;
-        if (this.field_b && (!(qb.field_a >= 400) ||
-          qb.field_c) && !DefaultTextWidgetRenderer.field_h) {
+        if (this.field_b && (!(SettingsTextAndOverlayState.field_a >= 400) ||
+          SettingsTextAndOverlayState.field_c) && !DefaultTextWidgetRenderer.field_h) {
           ResourceArchive.field_c.bindAsRenderTarget();
         }
         if (DefaultTextWidgetRenderer.field_h) {
@@ -842,7 +842,7 @@ final class ChessMatchSession {
           this.isMatchResultTransitionActive(25)) {
           if (!this.field_y) {
             if (!this.field_g) {
-              this.field_t.drawFlatChessBoard(this.shouldFlipOnlineBoard(param0 ^ 16777215), param1, qb.field_a, PasswordLoginCredentials.getBoardVerticalOffset((byte) -63), (byte) -102, true);
+              this.field_t.drawFlatChessBoard(this.shouldFlipOnlineBoard(param0 ^ 16777215), param1, SettingsTextAndOverlayState.field_a, PasswordLoginCredentials.getBoardVerticalOffset((byte) -63), (byte) -102, true);
             } else {
               this.field_t.drawProjectedChessBoard(-63);
             }
@@ -883,7 +883,7 @@ final class ChessMatchSession {
                   if (!this.field_m) {
                     var9 = MatchingFieldValidator.substituteIndexedPlaceholders(QuickChatMenuSupport.field_d, new String[]{var20}, (byte) -93);
                   } else {
-                    var9 = MatchingFieldValidator.substituteIndexedPlaceholders(sl.field_f, new String[]{var20}, (byte) -55);
+                    var9 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyActionAndBoardResources.field_f, new String[]{var20}, (byte) -55);
                   }
                 } else {
                   if ((this.field_B.field_e & 1 << var8) != 0) {
@@ -900,7 +900,7 @@ final class ChessMatchSession {
                 }
               } else {
                 if ((1 << var8 & this.field_B.field_e) == 0) {
-                  var9 = MatchingFieldValidator.substituteIndexedPlaceholders(ej.field_a, new String[]{var20}, (byte) -97);
+                  var9 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyNoticeAndLoadingText.field_a, new String[]{var20}, (byte) -97);
                 } else {
                   var9 = MatchingFieldValidator.substituteIndexedPlaceholders(BoundedRandomAccessFile.field_d, new String[]{var20}, (byte) -118);
                 }
@@ -917,7 +917,7 @@ final class ChessMatchSession {
             var16 = stackIn_57_0;
             stackIn_60_0 = (var15 != 0) ? 16777215 : 1;
             var17 = stackIn_60_0;
-            var18 = 127 + (int)(Math.sin((double)qb.field_a / 7.9) * 127.0);
+            var18 = 127 + (int)(Math.sin((double)SettingsTextAndOverlayState.field_a / 7.9) * 127.0);
             SoftwareRasterizer.fillRoundedRectangleAlpha(var13, var14, var12, var11, var11 / 2 - 1, var16, 128);
             SoftwareRasterizer.drawRoundedRectangleOutline(var13, var14, var12, var11, var11 / 2 - 1, var16);
             ((BitmapFont) ((Object) var10)).drawStringAlpha(var9, var13 + var7, var14 + ((BitmapFont) ((Object) var10)).field_C, var17, var16, var18);
@@ -927,14 +927,14 @@ final class ChessMatchSession {
         if (this.field_b) {
           this.drawMatchChatToggle(1, param1);
           if (!DefaultTextWidgetRenderer.field_h) {
-            if (qb.field_a >= 400) {
-              if (qb.field_c) {
-                qb.field_c = false;
+            if (SettingsTextAndOverlayState.field_a >= 400) {
+              if (SettingsTextAndOverlayState.field_c) {
+                SettingsTextAndOverlayState.field_c = false;
                 SoftwareRasterizer.clearRaster();
                 SoftwareRasterizer.setRasterBuffer(var24, var4, var5);
               }
             } else {
-              this.drawOnlineMatchIntro(-104, qb.field_a, false);
+              this.drawOnlineMatchIntro(-104, SettingsTextAndOverlayState.field_a, false);
               SoftwareRasterizer.setRasterBuffer(var24, var4, var5);
               ResourceArchive.field_c.drawWithOpacity(0, 0, 64);
             }
@@ -1035,8 +1035,8 @@ final class ChessMatchSession {
         int var4;
         int var5;
         var5 = Chess.field_G;
-        qb.field_a = qb.field_a + 1;
-        var3 = -BirthDateValidator.field_i + qb.field_a;
+        SettingsTextAndOverlayState.field_a = SettingsTextAndOverlayState.field_a + 1;
+        var3 = -BirthDateValidator.field_i + SettingsTextAndOverlayState.field_a;
         this.field_r = this.field_r + 1;
         if (50 <= var3 &&
           var3 >= 100) {
@@ -1086,7 +1086,7 @@ final class ChessMatchSession {
           }
         }
         if (this.field_b) {
-          if (qb.field_a >= 400) {
+          if (SettingsTextAndOverlayState.field_a >= 400) {
             if (this.field_B.field_k == this.field_B.field_l &&
               1 < this.field_e) {
               this.field_e = this.field_e - 1;
@@ -1142,7 +1142,7 @@ final class ChessMatchSession {
         this.updateMatchChatToggle(param1, -2);
         if (this.field_b &&
           !DefaultTextWidgetRenderer.field_h &&
-          qb.field_a >= 400 && (-1 == IntrusiveDeque.field_f ||
+          SettingsTextAndOverlayState.field_a >= 400 && (-1 == IntrusiveDeque.field_f ||
           -1 == AsyncUrlDownload.field_h)) {
           PasswordLoginCredentials.field_d.field_C = true;
           if (!(!PasswordLoginCredentials.field_d.field_d)) {
@@ -1187,12 +1187,12 @@ final class ChessMatchSession {
           stackIn_4_1 = (param5);
           this.field_m = stackIn_4_1;
           stackIn_7_0 = !(DefaultTextWidgetRenderer.field_h);
-          qb.field_c = stackIn_7_0;
+          SettingsTextAndOverlayState.field_c = stackIn_7_0;
           BirthDateValidator.field_i = -1000;
           this.field_d = 0;
           this.field_n = -1;
           stackIn_10_0 = (DefaultTextWidgetRenderer.field_h) ? 400 : 0;
-          qb.field_a = stackIn_10_0;
+          SettingsTextAndOverlayState.field_a = stackIn_10_0;
           this.field_w = -1;
           wc.field_s = new RoundedTextButton(552, 10, 81, 24, vh.field_f);
           WhirlpoolHasher.applyMatchButtonStyle(wc.field_s, 0);

@@ -119,13 +119,13 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException var2_ref = null;
         try {
           if (BitPacketBuffer.field_w == this &&
-            !jf.field_a) {
+            !ChessMenuAndNotationSupport.field_a) {
             od.field_W = true;
             if (om.field_l &&
-              ud.correctedCurrentTimeMillis(2) - GzipInflater.field_g > 1000L) {
+              ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2) - GzipInflater.field_g > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
-                if (sl.field_c > var2.width) {
+                if (LobbyActionAndBoardResources.field_c > var2.width) {
                   return;
                 }
                 if (hk.field_H > var2.height) {
@@ -261,11 +261,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     public final void stop() {
         if (BitPacketBuffer.field_w != this ||
-          jf.field_a) {
+          ChessMenuAndNotationSupport.field_a) {
           return;
         }
         try {
-          mk.field_b = 4000L + ud.correctedCurrentTimeMillis(2);
+          mk.field_b = 4000L + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "fa.stop()");
         }
@@ -276,7 +276,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         try {
           if (this == BitPacketBuffer.field_w &&
-            !jf.field_a) {
+            !ChessMenuAndNotationSupport.field_a) {
             mk.field_b = 0L;
             return;
           }
@@ -324,15 +324,15 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           TextLineMetrics.field_a = var2.readUnsignedByte(-118);
           EmailSyntaxResult.field_e = var2.readLong((byte) 115);
           if (GameConnectionStage.field_b == 2) {
-            va.field_a = var2.readUnsignedShort(674914976);
-            ud.field_a = var2.readUnsignedMedium(1389913160);
+            AccountAndContactSupport.field_a = var2.readUnsignedShort(674914976);
+            ClientClockAndDisplaySupport.field_a = var2.readUnsignedMedium(1389913160);
             if (var7 != 0) {
-              va.field_a = 0;
-              ud.field_a = 0;
+              AccountAndContactSupport.field_a = 0;
+              ClientClockAndDisplaySupport.field_a = 0;
             }
           } else {
-            va.field_a = 0;
-            ud.field_a = 0;
+            AccountAndContactSupport.field_a = 0;
+            ClientClockAndDisplaySupport.field_a = 0;
           }
           stackIn_15_0 = (var2.readUnsignedByte(-107) != 1) ? 0 : 1;
           var4 = stackIn_15_0;
@@ -515,7 +515,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != mk.field_b) {
-                    stackIn_95_0 = compareLongs(mk.field_b, ud.correctedCurrentTimeMillis(2));
+                    stackIn_95_0 = compareLongs(mk.field_b, ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2));
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_95_0 <= 0)) {
@@ -567,7 +567,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException var2 = null;
         Object var6 = null;
         try {
-          var2_long = ud.correctedCurrentTimeMillis(2);
+          var2_long = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
           var4 = fi.field_d[qm.field_b];
           fi.field_d[qm.field_b] = var2_long;
           qm.field_b = qm.field_b + 1 & 31;
@@ -649,10 +649,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           var3 = this;
           synchronized (var3) {
-            if (jf.field_a) {
+            if (ChessMenuAndNotationSupport.field_a) {
               return;
             }
-            jf.field_a = true;
+            ChessMenuAndNotationSupport.field_a = true;
           }
           if (ChessBoardRenderer.field_B != null) {
             ChessBoardRenderer.field_B.destroy();
@@ -728,7 +728,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 return;
               }
               DisplayMode.field_c = param5;
-              sl.field_c = param5;
+              LobbyActionAndBoardResources.field_c = param5;
               BitPacketBuffer.field_w = this;
               ka.field_c = 0;
               ConfirmedEmailAvailabilityValidator.field_p = 0;
@@ -827,7 +827,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.awt.Insets var6 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2_long = ud.correctedCurrentTimeMillis(2);
+          var2_long = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
           var4 = AwtRasterBuffer.field_f[AsyncUrlDownload.field_e];
           AwtRasterBuffer.field_f[AsyncUrlDownload.field_e] = var2_long;
           if (var4 != 0L &&
@@ -871,8 +871,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         try {
           if (this == BitPacketBuffer.field_w &&
-            !jf.field_a) {
-            mk.field_b = ud.correctedCurrentTimeMillis(2);
+            !ChessMenuAndNotationSupport.field_a) {
+            mk.field_b = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
             bc.sleepMillis(5000L, (byte) -92);
             ResourceArchive.field_g = null;
             this.shutdownApplet((byte) 33, false);
@@ -944,7 +944,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           b.field_f = true;
           od.field_W = true;
           ArchiveLoadingTask.field_a = false;
-          GzipInflater.field_g = ud.correctedCurrentTimeMillis(2);
+          GzipInflater.field_g = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
           if (param0 != 125) {
             field_k = (String) null;
           }

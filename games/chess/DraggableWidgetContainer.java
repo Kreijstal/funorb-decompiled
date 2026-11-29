@@ -290,7 +290,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
               if (param0 != -2147483648) {
                 DraggableWidgetContainer.j(11);
               }
-              var4 = gl.splitOnCharacter((byte) -118, ';', var3);
+              var4 = PasswordValidationSupport.splitOnCharacter((byte) -118, ';', var3);
               for (var5 = 0; var4.length > var5; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&

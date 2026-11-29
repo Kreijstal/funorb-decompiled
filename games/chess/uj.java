@@ -14,7 +14,7 @@ final class uj extends IntrusiveNode {
           param1.removeMouseListener(ContentTransitionDialog.field_cb);
           param1.removeMouseMotionListener(ContentTransitionDialog.field_cb);
           param1.removeFocusListener(ContentTransitionDialog.field_cb);
-          nd.field_l = param0;
+          CheckboxWidgetRenderer.field_l = param0;
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "uj.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

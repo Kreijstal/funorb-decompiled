@@ -74,7 +74,7 @@ final class ChessMoveRecord {
             stackIn_10_0 = ScrollableLobbyPane.field_Ob;
             return stackIn_10_0;
           }
-          var3 = gl.splitOnCharacter((byte) -118, '.', param0);
+          var3 = PasswordValidationSupport.splitOnCharacter((byte) -118, '.', param0);
           if (var3.length < 2) {
             stackIn_13_0 = AchievementNotification.field_j;
             return stackIn_13_0;

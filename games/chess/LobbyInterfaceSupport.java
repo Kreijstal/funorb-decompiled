@@ -181,7 +181,7 @@ final class LobbyInterfaceSupport {
           QuickChatParameterType.field_f = new LobbyWidget(0L, LobbyPlayerRow.field_Tb);
           QuickChatParameterType.field_f.inheritDefinedStyleProperties(sj.field_k, param3 ^ 2147483543);
           var16 = ao.loadSpriteFramesByName(param0, "button_mouseover", 2993, "lobby");
-          bd.field_a = new LobbyContextMenu(od.field_V, var12, EditableTextField.field_P, sj.field_k, 3, 2, QuickChatPhraseCache.field_e, 3, SoundCache.field_g);
+          LobbyMenuAndPiecePreviewResources.field_a = new LobbyContextMenu(od.field_V, var12, EditableTextField.field_P, sj.field_k, 3, 2, QuickChatPhraseCache.field_e, 3, SoundCache.field_g);
           GrowableIntArray.field_f = new LobbyWidget(0L, sj.field_k);
           GrowableIntArray.field_f.field_G = 1;
           GrowableIntArray.field_f.field_Q = var16;
@@ -277,12 +277,12 @@ final class LobbyInterfaceSupport {
           wk.field_f.field_Bb = wk.a(param0, 1, "upbutton_mouseover", "lobby");
           wk.field_f.field_hb = wk.a(param0, 1, "upbutton_mouseheld", "lobby");
           wk.field_f.field_nb = wk.a(param0, 1, "upbutton_disabled", "lobby");
-          jf.field_f = new LobbyWidget(0L, (LobbyWidget) null);
-          jf.field_f.field_jb = wk.a(param0, 1, "downbutton", "lobby");
-          jf.field_f.field_Bb = wk.a(param0, 1, "downbutton_mouseover", "lobby");
-          jf.field_f.field_hb = wk.a(param0, 1, "downbutton_mouseheld", "lobby");
-          jf.field_f.field_nb = wk.a(param0, 1, "downbutton_disabled", "lobby");
-          Bzip2State.field_o = new LobbyScrollbar(0L, wk.field_f, jf.field_f, ContentTransitionDialog.field_ob, DateInputWidget.field_K);
+          ChessMenuAndNotationSupport.field_f = new LobbyWidget(0L, (LobbyWidget) null);
+          ChessMenuAndNotationSupport.field_f.field_jb = wk.a(param0, 1, "downbutton", "lobby");
+          ChessMenuAndNotationSupport.field_f.field_Bb = wk.a(param0, 1, "downbutton_mouseover", "lobby");
+          ChessMenuAndNotationSupport.field_f.field_hb = wk.a(param0, 1, "downbutton_mouseheld", "lobby");
+          ChessMenuAndNotationSupport.field_f.field_nb = wk.a(param0, 1, "downbutton_disabled", "lobby");
+          Bzip2State.field_o = new LobbyScrollbar(0L, wk.field_f, ChessMenuAndNotationSupport.field_f, ContentTransitionDialog.field_ob, DateInputWidget.field_K);
           SecondaryNodeDeque.field_b = new ScrollableLobbyPane(0L, (LobbyWidget) null, FrameTimer.field_b, Bzip2State.field_o, pa.field_m, (String) null, (String) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

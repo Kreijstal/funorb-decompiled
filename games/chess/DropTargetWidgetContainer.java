@@ -241,7 +241,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                 }
               }
               stackIn_55_0 = ((16 & var8) != 0);
-              ej.field_f = stackIn_55_0;
+              LobbyNoticeAndLoadingText.field_f = stackIn_55_0;
               if (DiskCacheWorker.field_a) {
                 GameConnectionStage.field_h.readUnsignedByte(-87);
                 GameConnectionStage.field_h.readUnsignedByte(-86);
@@ -324,8 +324,8 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                 return stackIn_104_0;
               }
               var7Lifetime2 = IntHashTable.field_a;
-              IntHashTable.field_a = bk.field_n;
-              bk.field_n = var7Lifetime2;
+              IntHashTable.field_a = PendingAccountFlagQuery.field_n;
+              PendingAccountFlagQuery.field_n = var7Lifetime2;
               DirectByteStorage.field_f = true;
             }
             stackIn_106_0 = -1;

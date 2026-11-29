@@ -37,7 +37,7 @@ final class FullscreenAndMenuSupport {
             return null;
           }
           if (param0 == 0) {
-            var10 = ud.enumerateDisplayModes(624968802, param2);
+            var10 = ClientClockAndDisplaySupport.enumerateDisplayModes(624968802, param2);
             var6 = var10;
             if (var6 == null) {
               stackIn_7_0 = null;

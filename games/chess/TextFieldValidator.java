@@ -64,7 +64,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
               var7Lifetime2 = var9;
               var7Lifetime3 = var9;
               if (param3 >= 0L) {
-                var7Lifetime4 = var9 + "; Expires=" + sk.formatCookieExpiryDate(5, 1000L * param3 + ud.correctedCurrentTimeMillis(2)) + "; Max-Age=" + param3;
+                var7Lifetime4 = var9 + "; Expires=" + sk.formatCookieExpiryDate(5, 1000L * param3 + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2)) + "; Max-Age=" + param3;
               } else {
                 var7Lifetime4 = var9 + "; Discard;";
               }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MeshData extends gf {
+final class MeshData extends ModelResourceBase {
     private int[][] field_m;
     cb[] field_A;
     private byte[] field_k;
@@ -506,8 +506,8 @@ final class MeshData extends gf {
         return new MeshData(var3);
     }
 
-    final kk createModel(int param0, int param1, int param2, int param3, int param4) {
-        return (kk) ((Object) new SoftwareModelMesh(this, param0, param1, param2, param3, param4));
+    final ModelMeshBase createModel(int param0, int param1, int param2, int param3, int param4) {
+        return (ModelMeshBase) ((Object) new SoftwareModelMesh(this, param0, param1, param2, param3, param4));
     }
 
     final void calculateNormals() {

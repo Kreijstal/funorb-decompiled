@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class gf {
-    static bk field_d;
+abstract class ModelResourceBase {
+    static PendingAccountFlagQuery field_d;
     static RgbSprite field_f;
     static boolean field_e;
     static int[] field_b;

@@ -293,7 +293,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             uj.field_k != null ||
             null != il.field_b ||
             null != BitPacketBuffer.field_r)) {
-            for (var9 = 0; var9 < qa.field_e; var9++) {
+            for (var9 = 0; var9 < LobbySessionSupport.field_e; var9++) {
               var10_int = LobbyScrollbar.field_Rb.field_sc[var9] & 255;
               if (null != NameSuggestionsPanel.field_L &&
                 NameSuggestionsPanel.field_L[var9] != null &&
@@ -329,7 +329,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             }
           }
           stackIn_40_0 = (ScrollableLobbyPanel) (param1);
-          stackIn_41_1 = (ud.field_d == param1);
+          stackIn_41_1 = (ClientClockAndDisplaySupport.field_d == param1);
           stackIn_44_0 = (!((ScrollableLobbyPanel) (Object) stackIn_40_0).updateScrollablePanel(stackIn_41_1, param2, 2, (4 * SoundCache.field_g + 8) * param4, (2 + SoundCache.field_g) * 2, 0)) ? 0 : 1;
           var9Lifetime1 = stackIn_44_0;
           var10 = param1.field_Kb.field_I;
@@ -594,7 +594,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 var25 = var30_refLifetime1;
                 var25 = null;
                 var26Lifetime1 = 0;
-                for (var27_int = 0; qa.field_e > var27_int; var27_int++) {
+                for (var27_int = 0; LobbySessionSupport.field_e > var27_int; var27_int++) {
                   var28 = LobbyScrollbar.field_Rb.field_sc[var27_int] & 255;
                   var29 = 0;
                   if (null != NameSuggestionsPanel.field_L &&
@@ -664,7 +664,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 if (RichTextWidget.field_S == param1 &&
                   !LobbyWidget.isLocalLobbyTableHost(-125)) {
                   var27 = LobbyScrollbar.field_Rb.field_Gb;
-                  var24 = (String) (var24) + "<br>" + MatchingFieldValidator.substituteIndexedPlaceholders(fc.field_b, new String[]{var27}, (byte) -53);
+                  var24 = (String) (var24) + "<br>" + MatchingFieldValidator.substituteIndexedPlaceholders(ChessSceneryCatalog.field_b, new String[]{var27}, (byte) -53);
                 }
                 ReportPlayerPanel.field_Mb = (String) (var24);
               }

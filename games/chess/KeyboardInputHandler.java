@@ -145,9 +145,9 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         }
     }
 
-    final static bk a(int param0, int param1) {
+    final static PendingAccountFlagQuery requestAccountFlags(int param0, int param1) {
         int var2 = -56 % ((param0 + 30) / 39);
-        bk var3 = new bk();
+        PendingAccountFlagQuery var3 = new PendingAccountFlagQuery();
         ArrayWidgetContainer.field_D.addFirst((IntrusiveNode) (var3), (byte) 109);
         StrongCacheEntry.a(4, param1);
         return var3;
@@ -157,7 +157,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         field_b = null;
         if (param0 != 0) {
           QuickChatCategoryDefinition var2 = (QuickChatCategoryDefinition) null;
-          KeyboardInputHandler.a((byte) 113, (LobbyWidget) null, (LobbyWidget) null, (LobbyWidget) null, (QuickChatCategoryDefinition) null);
+          KeyboardInputHandler.buildQuickChatCategoryMenu((byte) 113, (LobbyWidget) null, (LobbyWidget) null, (LobbyWidget) null, (QuickChatCategoryDefinition) null);
         }
         field_c = null;
         field_a = null;
@@ -192,7 +192,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             field_c = (String) null;
           }
           stackIn_5_0 = fg.field_d.field_Kb;
-          stackIn_6_1 = (fg.field_d.field_Kb == ud.field_d);
+          stackIn_6_1 = (fg.field_d.field_Kb == ClientClockAndDisplaySupport.field_d);
           var3_int = ((ScrollableLobbyPanel) (Object) stackIn_5_0).updateScrollablePanel(stackIn_6_1, param1, 2, param2 * (6 + 3 * SoundCache.field_g), 2 + SoundCache.field_g, param0 ^ 68) ? 1 : 0;
           var4 = fg.field_d.field_Fb.field_I;
           if (2 != LobbyChatMessage.field_g &&
@@ -271,7 +271,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             var6 = (ContactListRow) (var4.nextBackward((byte) -106));
           }
           if (fg.field_d.field_Hb.field_L != 0) {
-            me.field_a = new kd(fg.field_d.field_Hb.field_U, fg.field_d.field_Hb.field_wb, fg.field_d.field_Hb.field_M, fg.field_d.field_Hb.field_pb, ki.field_N, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
+            me.field_a = new kd(fg.field_d.field_Hb.field_U, fg.field_d.field_Hb.field_wb, fg.field_d.field_Hb.field_M, fg.field_d.field_Hb.field_pb, ToggleCheckboxWidget.field_N, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
             MatchPointerControl.field_b = 2;
           }
           if (fg.field_d.field_Mb.field_L == 0) {
@@ -287,7 +287,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         }
     }
 
-    final static QuickChatMenu a(byte param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, QuickChatCategoryDefinition param4) {
+    final static QuickChatMenu buildQuickChatCategoryMenu(byte param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, QuickChatCategoryDefinition param4) {
         int var14 = 0;
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;
@@ -353,7 +353,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               var13_ref_j = ChessMatchStatsSubmission.field_u.a(param4.field_q[var12], 0);
               var8[var12] = var13_ref_j.field_x;
               var9[var12] = param4.field_r[var12];
-              var11[var12] = KeyboardInputHandler.a((byte) 88, param1, param2, param3, var13_ref_j);
+              var11[var12] = KeyboardInputHandler.buildQuickChatCategoryMenu((byte) 88, param1, param2, param3, var13_ref_j);
             }
           }
           if (null != param4.field_t) {

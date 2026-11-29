@@ -166,7 +166,7 @@ final class DirectByteStorage extends ByteStorage {
         try {
           var5_int = ByteArrayPoolSupport.bitLength(-116, 3 * (-param3 + param1));
           var6 = 3 * param3;
-          ki.clearMeshFaceBucketCounts(0);
+          ToggleCheckboxWidget.clearMeshFaceBucketCounts(0);
           var7 = var5_int - 10;
           if (param0.field_j > 0 &&
             null != param0.field_y) {
@@ -350,7 +350,7 @@ final class DirectByteStorage extends ByteStorage {
         String stackIn_22_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          ud.field_d = param3;
+          ClientClockAndDisplaySupport.field_d = param3;
           pi.field_d = new LobbyContextMenuController(param5, param0, param8, param1, param7, param4, param6);
           var10_int = -39 % ((param2 + 30) / 50);
           return;
@@ -414,7 +414,7 @@ final class DirectByteStorage extends ByteStorage {
         String stackIn_22_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          ud.field_d = param3;
+          ClientClockAndDisplaySupport.field_d = param3;
           pi.field_d = new LobbyContextMenuController(param5, param0, param8, param1, param7, param4, param6);
           var10_int = -39 % ((param2 + 30) / 50);
           return;

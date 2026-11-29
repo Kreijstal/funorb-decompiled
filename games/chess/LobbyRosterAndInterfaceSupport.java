@@ -19,7 +19,7 @@ final class LobbyRosterAndInterfaceSupport {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         try {
-          qb.field_b = param2;
+          SettingsTextAndOverlayState.field_b = param2;
           if (param1 != 107) {
             LobbyRosterAndInterfaceSupport.getCurrentCalendarYear(-24);
           }
@@ -130,7 +130,7 @@ final class LobbyRosterAndInterfaceSupport {
         var19 = Chess.field_G;
         try {
           stackIn_4_0 = ValidationStatusWidget.field_bb.field_Kb;
-          stackIn_5_1 = (ud.field_d == ValidationStatusWidget.field_bb.field_Kb);
+          stackIn_5_1 = (ClientClockAndDisplaySupport.field_d == ValidationStatusWidget.field_bb.field_Kb);
           var3_int = ((ScrollableLobbyPanel) (Object) stackIn_4_0).updateScrollablePanel(stackIn_5_1, param0, 2, param1 * (SoundCache.field_g + 2) * 3, 2 + SoundCache.field_g, 0) ? 1 : 0;
           var4 = ValidationStatusWidget.field_bb.field_Fb.field_I;
           var5 = null;
@@ -154,7 +154,7 @@ final class LobbyRosterAndInterfaceSupport {
           }
           if (decompiledFrameRemainder1) {
             hb.field_a.field_tb = true;
-            ChessMoveRecord.field_c.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(gf.field_g, new String[]{ByteStorage.field_a}, (byte) -59);
+            ChessMoveRecord.field_c.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(ModelResourceBase.field_g, new String[]{ByteStorage.field_a}, (byte) -59);
             ValidationStatusWidget.field_bb.field_Kb.field_Jb.field_db = null;
             var6 = null;
             var7 = (ContactListRow) (var4.beginBackward(-18110));
@@ -249,7 +249,7 @@ final class LobbyRosterAndInterfaceSupport {
                           var17.field_b.addContextMenuItem((byte) -12, var18, 8);
                         }
                         var17Lifetime1 = pi.field_d;
-                        var18Lifetime1 = MatchingFieldValidator.substituteIndexedPlaceholders(nd.field_b, new String[]{var16}, (byte) -107);
+                        var18Lifetime1 = MatchingFieldValidator.substituteIndexedPlaceholders(CheckboxWidgetRenderer.field_b, new String[]{var16}, (byte) -107);
                         var17Lifetime1.field_b.addContextMenuItem((byte) -12, var18Lifetime1, 18);
                       }
                       var5 = var7;
@@ -306,7 +306,7 @@ final class LobbyRosterAndInterfaceSupport {
           if (param4 != 113) {
             field_e = (String) null;
           }
-          ArchiveLoadingProgress.configureInterfaceTheme(CacheEntry.field_w, param9, param11, param1, param13, param1, param6, IntrusiveNode.field_f, new NineSlicePanelSprites(param7), param2, ChessScreenTransitionSupport.field_c, new NineSlicePanelSprites(param3), param10, param2, qb.field_b, param11, ni.field_d, (byte) -123, param5, LobbyInterfaceSupport.field_b);
+          ArchiveLoadingProgress.configureInterfaceTheme(CacheEntry.field_w, param9, param11, param1, param13, param1, param6, IntrusiveNode.field_f, new NineSlicePanelSprites(param7), param2, ChessScreenTransitionSupport.field_c, new NineSlicePanelSprites(param3), param10, param2, SettingsTextAndOverlayState.field_b, param11, ni.field_d, (byte) -123, param5, LobbyInterfaceSupport.field_b);
           cg.a((byte) -25, param8, param0, param14, param12);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

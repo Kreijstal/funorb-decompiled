@@ -21,11 +21,11 @@ final class AccountServiceResult {
     }
 
     final static void a(boolean param0, boolean param1) {
-        qa.field_f = param0 ? new LobbyTabLayout(jf.field_d, ao.field_b) : new LobbyTabLayout(sg.field_b, ChessScreenTransitionSupport.field_d);
+        LobbySessionSupport.field_f = param0 ? new LobbyTabLayout(ChessMenuAndNotationSupport.field_d, ao.field_b) : new LobbyTabLayout(sg.field_b, ChessScreenTransitionSupport.field_d);
         ModalDialogHost.field_T = new LobbyWidget(0L, (LobbyWidget) null);
-        ModalDialogHost.field_T.addChildWidget((byte) 127, qa.field_f.field_a);
+        ModalDialogHost.field_T.addChildWidget((byte) 127, LobbySessionSupport.field_f.field_a);
         ModalDialogHost.field_T.addChildWidget((byte) 123, sc.field_d);
-        RichTextLayout.field_i = new LobbyWidget(0L, ki.field_P);
+        RichTextLayout.field_i = new LobbyWidget(0L, ToggleCheckboxWidget.field_P);
         if (param1) {
           QuickChatMenuSupport.field_c = new LobbyWidget(0L, (LobbyWidget) null);
           RichTextLayout.field_i.addChildWidget((byte) 123, qf.field_f);

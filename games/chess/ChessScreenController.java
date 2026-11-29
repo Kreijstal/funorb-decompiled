@@ -439,10 +439,10 @@ final class ChessScreenController {
               if (param1 == ~param2.length()) {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
                 if (Chess.field_G != 0) {
-                  var5Lifetime6 = var5Lifetime6 + "; Expires=" + sk.formatCookieExpiryDate(5, 94608000000L + ud.correctedCurrentTimeMillis(2)) + "; Max-Age=" + 94608000L;
+                  var5Lifetime6 = var5Lifetime6 + "; Expires=" + sk.formatCookieExpiryDate(5, 94608000000L + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2)) + "; Max-Age=" + 94608000L;
                 }
               } else {
-                var5Lifetime6 = var5Lifetime6 + "; Expires=" + sk.formatCookieExpiryDate(5, 94608000000L + ud.correctedCurrentTimeMillis(2)) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var5Lifetime6 + "; Expires=" + sk.formatCookieExpiryDate(5, 94608000000L + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2)) + "; Max-Age=" + 94608000L;
               }
               JavaScriptBridge.evaluate((byte) -81, "document.cookie=\"" + var5Lifetime6 + "\"", param0);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -2473,7 +2473,7 @@ final class ChessScreenController {
           stackIn_10_0 = AccountNameAvailabilityValidator.i(23156).field_t;
           stackIn_10_1 = AccountNameAvailabilityValidator.i(23156).shouldFlipOnlineBoard(0);
           stackIn_11_2 = (IntrusiveDeque.field_f == -1);
-          ((ChessBoardRenderer) (Object) stackIn_10_0).drawFlatChessBoard(stackIn_10_1, stackIn_11_2, qb.field_a, 0, (byte) -104, true);
+          ((ChessBoardRenderer) (Object) stackIn_10_0).drawFlatChessBoard(stackIn_10_1, stackIn_11_2, SettingsTextAndOverlayState.field_a, 0, (byte) -104, true);
         }
     }
 

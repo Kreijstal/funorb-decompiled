@@ -100,10 +100,10 @@ final class ni {
     }
 
     final static void b(int param0) {
-        if (sl.field_a != param0 - BoundedRandomAccessFile.field_i &&
-          sl.field_a == -BoundedRandomAccessFile.field_i + 250) {
+        if (LobbyActionAndBoardResources.field_a != param0 - BoundedRandomAccessFile.field_i &&
+          LobbyActionAndBoardResources.field_a == -BoundedRandomAccessFile.field_i + 250) {
         }
-        sl.field_a = sl.field_a + 1;
+        LobbyActionAndBoardResources.field_a = LobbyActionAndBoardResources.field_a + 1;
     }
 
     public static void clearStaticReferences(int param0) {

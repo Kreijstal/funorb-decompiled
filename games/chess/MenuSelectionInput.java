@@ -247,7 +247,7 @@ final class MenuSelectionInput {
               }
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments(true, "getcookies", param0));
-              var4 = gl.splitOnCharacter((byte) -118, ';', var3);
+              var4 = PasswordValidationSupport.splitOnCharacter((byte) -118, ';', var3);
               for (var5 = 0; var5 < var4.length; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (0 <= var6 &&
@@ -402,7 +402,7 @@ final class MenuSelectionInput {
           if (param0 != 13) {
             return null;
           }
-          stackIn_40_0 = MatchingFieldValidator.substituteIndexedPlaceholders(gf.field_c, new String[]{param2}, (byte) -121);
+          stackIn_40_0 = MatchingFieldValidator.substituteIndexedPlaceholders(ModelResourceBase.field_c, new String[]{param2}, (byte) -121);
           return stackIn_40_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

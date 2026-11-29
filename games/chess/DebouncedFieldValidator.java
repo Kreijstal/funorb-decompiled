@@ -43,7 +43,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(14496)) {
           return null;
         }
-        if (350L + this.field_a > ud.correctedCurrentTimeMillis(2)) {
+        if (350L + this.field_a > ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2)) {
           return null;
         }
         if (!param0) {
@@ -56,7 +56,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     abstract String evaluateValidationMessage(int param0);
 
     public final void recordInputChange(boolean param0) {
-        this.field_a = ud.correctedCurrentTimeMillis(2);
+        this.field_a = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
         if (!param0) {
           field_c = (String) null;
         }
@@ -120,7 +120,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(14496)) {
           return qf.field_d;
         }
-        if (!(ud.correctedCurrentTimeMillis(2) >= (350L + this.field_a))) {
+        if (!(ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2) >= (350L + this.field_a))) {
           return FullscreenAndMenuSupport.field_g;
         }
         if (param0 == 21314) {

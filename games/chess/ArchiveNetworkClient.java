@@ -88,7 +88,7 @@ abstract class ArchiveNetworkClient {
         int var17_intLifetime4;
         var21 = Chess.field_G;
         try {
-          mc.field_a = param9;
+          QuickChatAndLobbyAssets.field_a = param9;
           LobbyTableRow.field_qc = param7;
           FullscreenAndMenuSupport.field_f = param10;
           ChessMatchSession.field_q = param11;
@@ -104,12 +104,12 @@ abstract class ArchiveNetworkClient {
           DualLinkDeque.field_c = ao.loadSpriteFramesByName(param5, "ratedgame", 2993, "lobby");
           EmailSyntaxResult.field_c = ao.loadSpriteFramesByName(param5, "opentome", 2993, "lobby");
           gi.field_c = ao.loadSpriteFramesByName(param5, "allowspectators", param2 + 2993, "lobby");
-          gf.field_a = new String[5];
-          gf.field_a[4] = be.field_g;
-          gf.field_a[1] = LobbyOverlayState.field_c;
-          gf.field_a[3] = uc.field_f;
-          gf.field_a[2] = QuickChatMenuSupport.field_a;
-          gf.field_a[0] = LobbyScrollbar.field_Jb;
+          ModelResourceBase.field_a = new String[5];
+          ModelResourceBase.field_a[4] = be.field_g;
+          ModelResourceBase.field_a[1] = LobbyOverlayState.field_c;
+          ModelResourceBase.field_a[3] = uc.field_f;
+          ModelResourceBase.field_a[2] = QuickChatMenuSupport.field_a;
+          ModelResourceBase.field_a[0] = LobbyScrollbar.field_Jb;
           ArrayWidgetContainer.field_G = new LobbyWidget(0L, (LobbyWidget) null);
           IndexedSpriteState.field_c = new LobbyWidget(0L, bo.field_e, LobbyWidgetNode.field_s);
           ChessBoardState.field_c = new LobbyWidget(0L, DualLinkNode.field_j, IntrusiveDeque.field_e);
@@ -172,7 +172,7 @@ abstract class ArchiveNetworkClient {
           AgeValidator.field_o.field_cb = 0;
           AgeValidator.field_o.field_fb = 1;
           MenuSelectionInput.field_i = new LobbyWidget(0L, PacketBuffer.field_k, QuickChatParameterType.field_a.toUpperCase());
-          la.field_c = new LobbyWidget(0L, ki.field_P);
+          la.field_c = new LobbyWidget(0L, ToggleCheckboxWidget.field_P);
           la.field_c.addChildWidget((byte) 127, AgeValidator.field_o);
           la.field_c.addChildWidget((byte) 123, MenuSelectionInput.field_i);
           ao.field_b = new LobbyWidget(0L, FrameTimer.field_b);
@@ -201,7 +201,7 @@ abstract class ArchiveNetworkClient {
           hm.field_c[0] = new LobbyWidget(0L, LobbyPlayerRow.field_Tb, Bzip2State.field_w);
           RegistrationAgreementPane.field_P[0] = new LobbyTextIconWidget[6];
           for (var17_int = 0; 5 > var17_int; var17_int++) {
-            RegistrationAgreementPane.field_P[0][1 + var17_int] = new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, sh.field_b[var17_int], gf.field_a[var17_int]);
+            RegistrationAgreementPane.field_P[0][1 + var17_int] = new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, sh.field_b[var17_int], ModelResourceBase.field_a[var17_int]);
           }
           if (2 <= SocketConnector.field_d.length) {
             hm.field_c[1] = new LobbyWidget(0L, LobbyPlayerRow.field_Tb, DisplayMode.field_h);
@@ -213,7 +213,7 @@ abstract class ArchiveNetworkClient {
             }
           }
           hm.field_c[2] = new LobbyWidget(0L, LobbyPlayerRow.field_Tb, DebouncedFieldValidator.field_d);
-          RegistrationAgreementPane.field_P[2] = new LobbyTextIconWidget[]{new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, (RgbSprite) null, WhirlpoolHasher.field_k), new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, gi.field_c[0], fd.field_l), new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, gi.field_c[1], pe.field_c)};
+          RegistrationAgreementPane.field_P[2] = new LobbyTextIconWidget[]{new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, (RgbSprite) null, WhirlpoolHasher.field_k), new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, gi.field_c[0], fd.field_l), new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, gi.field_c[1], LobbyAndAccountResources.field_c)};
           if (ChessMatchSession.field_q > 1) {
             hm.field_c[3] = new LobbyWidget(0L, LobbyPlayerRow.field_Tb, cl.field_a);
             array$1 = new LobbyTextIconWidget[ChessMatchSession.field_q + 1];

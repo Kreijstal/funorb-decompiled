@@ -20,7 +20,7 @@ final class SecondaryNodeDeque implements Iterable {
         int var6;
         var6 = Chess.field_G;
         var2 = 0;
-        var3 = sl.field_a;
+        var3 = LobbyActionAndBoardResources.field_a;
         if (var3 < 5) {
           var2 = 8192 * (var3 * var3) / 1100;
           var4 = 1;

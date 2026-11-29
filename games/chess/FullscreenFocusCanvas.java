@@ -59,7 +59,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             stackIn_9_0 = MidiNoteMask.field_j;
             return stackIn_9_0;
           }
-          if (va.isIgnoredPlayerName(param1, -19554)) {
+          if (AccountAndContactSupport.isIgnoredPlayerName(param1, -19554)) {
             stackIn_13_0 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyContextMenuController.field_g, new String[]{param1}, (byte) -94);
             return stackIn_13_0;
           }
@@ -178,7 +178,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             return stackIn_5_0;
           }
           if (param0 == 7) {
-            stackIn_9_0 = jf.field_g;
+            stackIn_9_0 = ChessMenuAndNotationSupport.field_g;
             return stackIn_9_0;
           }
           if (param0 == 8) {

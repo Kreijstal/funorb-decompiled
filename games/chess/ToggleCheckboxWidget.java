@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ki extends InteractiveWidget {
+final class ToggleCheckboxWidget extends InteractiveWidget {
     static String field_O;
     static AsyncUrlDownload field_M;
     static LobbyWidget field_P;
     static String field_N;
     static String field_Q;
 
-    private ki(String param0, WidgetRenderer param1, WidgetEventListener param2) {
+    private ToggleCheckboxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
           this.field_n = FullscreenFocusCanvas.field_a.field_k;
@@ -17,7 +17,7 @@ final class ki extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawActiveChessMatch(int param0, boolean param1) {
         int stackIn_10_0 = 0;
         boolean stackIn_11_1 = false;
         int stackIn_19_0 = 0;
@@ -39,7 +39,7 @@ final class ki extends InteractiveWidget {
             }
             return;
           }
-          ki.b(false);
+          ToggleCheckboxWidget.b(false);
           if (SocketConnector.field_e &&
             DequeWidgetContainer.field_D) {
             stackIn_37_0 = -7093;
@@ -58,7 +58,7 @@ final class ki extends InteractiveWidget {
           }
           return;
         }
-        ki.b(false);
+        ToggleCheckboxWidget.b(false);
         if (!SocketConnector.field_e) {
           return;
         }
@@ -84,13 +84,13 @@ final class ki extends InteractiveWidget {
           field_M = null;
           return;
         }
-        ki.a(-59, true);
+        ToggleCheckboxWidget.drawActiveChessMatch(-59, true);
         field_O = null;
         field_P = null;
         field_M = null;
     }
 
-    ki(String param0, WidgetEventListener param1, boolean param2) {
+    ToggleCheckboxWidget(String param0, WidgetEventListener param1, boolean param2) {
         this(param0, param1);
         try {
           this.field_I = param2 ? true : false;
@@ -131,7 +131,7 @@ final class ki extends InteractiveWidget {
         }
     }
 
-    private ki(String param0, WidgetEventListener param1) {
+    private ToggleCheckboxWidget(String param0, WidgetEventListener param1) {
         this(param0, FullscreenFocusCanvas.field_a.field_a, param1);
         try {
           this.field_n = FullscreenFocusCanvas.field_a.field_k;

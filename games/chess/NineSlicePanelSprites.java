@@ -263,11 +263,11 @@ final class NineSlicePanelSprites {
           var1_int = -vh.field_g + tf.field_o;
           vh.field_g = -(var1_int >> 1) + MenuSelectionInput.field_k;
           tf.field_o = var1_int + vh.field_g;
-          LobbyTabLayout.field_c = -(bd.field_d >> 1) + LobbyScrollbar.field_Fb;
+          LobbyTabLayout.field_c = -(LobbyMenuAndPiecePreviewResources.field_d >> 1) + LobbyScrollbar.field_Fb;
           var2 = LobbyTabLayout.field_c;
           var3 = 0;
           boolean decompiledNaturalLoopExit0 = false;
-          while (!(decompiledNaturalLoopExit0 = (!(var3 < bd.field_e.length)))) {
+          while (!(decompiledNaturalLoopExit0 = (!(var3 < LobbyMenuAndPiecePreviewResources.field_e.length)))) {
             var4 = PasswordLoginCredentials.field_l[var3];
             stackIn_33_0 = 0;
             stackIn_33_1 = var4;
@@ -279,9 +279,9 @@ final class NineSlicePanelSprites {
                   var5 = ni.field_d;
                 }
               } else {
-                var5 = qb.field_b;
+                var5 = SettingsTextAndOverlayState.field_b;
               }
-              var6 = bd.field_e[var3];
+              var6 = LobbyMenuAndPiecePreviewResources.field_e[var3];
               stackIn_16_0 = var6;
               stackIn_16_1 = 26;
               stackIn_17_2 = !(0 > var4);

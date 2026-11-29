@@ -43,7 +43,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
     }
 
     final static void h(byte param0) {
-        LobbyContextMenu.field_Jb = ud.correctedCurrentTimeMillis(2);
+        LobbyContextMenu.field_Jb = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
         DisplayNameSelectionPanel.field_K = 0;
         if (param0 != -120) {
           field_T = (String) null;

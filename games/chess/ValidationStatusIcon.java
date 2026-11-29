@@ -274,7 +274,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             DiskCacheWorker.field_a = param10;
             QuickChatPhraseCache.field_a = param7;
             LobbyTableRow.field_Kb = param0;
-            bk.field_n = param11;
+            PendingAccountFlagQuery.field_n = param11;
             if (null != TextHotspotBounds.field_n.field_d) {
               try {
                 DiskArchiveRequest.field_z = new BufferedRandomAccessFile(TextHotspotBounds.field_n.field_d, 64, 0);

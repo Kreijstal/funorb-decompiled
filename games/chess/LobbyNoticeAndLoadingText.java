@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ej {
+final class LobbyNoticeAndLoadingText {
     static String field_b;
     static String field_a;
     static QuickChatParameterType field_c;

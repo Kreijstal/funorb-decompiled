@@ -351,7 +351,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               }
             }
           } else {
-            this.field_v = gl.splitOnCharacter((byte) -118, '<', param2.readString(0));
+            this.field_v = PasswordValidationSupport.splitOnCharacter((byte) -118, '<', param2.readString(0));
           }
           if (param1 != 80) {
             var10 = (CharSequence) null;

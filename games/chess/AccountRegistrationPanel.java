@@ -3,7 +3,7 @@
  */
 final class AccountRegistrationPanel extends DequeWidgetContainer implements TextHotspotListener, WidgetActivationListener, NameSuggestionListener {
     private ValidatedTextField field_Z;
-    private ki field_P;
+    private ToggleCheckboxWidget field_P;
     private ValidatedTextField field_T;
     static MenuSelectionInput field_R;
     private InteractiveWidget field_M;
@@ -28,7 +28,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         RuntimeException var6 = null;
         try {
           if (this.field_M == param0) {
-            qf.a(104);
+            qf.showAccountCreationIntroduction(104);
           } else {
             if (this.field_V == param0) {
               discarded$1 = this.submitRegistration(-100);
@@ -302,7 +302,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var2 = Integer.parseInt(this.field_W.field_v);
         } catch (NumberFormatException numberFormatException) {
         }
-        return bk.a((byte) 89, this.field_P.field_I, this.field_T.field_v, this, this.field_Q.field_v, var2, this.field_U.field_v);
+        return PendingAccountFlagQuery.beginAccountCreation((byte) 89, this.field_P.field_I, this.field_T.field_v, this, this.field_Q.field_v, var2, this.field_U.field_v);
     }
 
     final boolean handleKey(char param0, int param1, int param2, UiWidget param3) {
@@ -455,7 +455,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_Z = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_W = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_P = new ki("", (WidgetEventListener) null, var1 != 0);
+        this.field_P = new ToggleCheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_V = new InteractiveWidget(LobbyWidgetNode.field_r, (WidgetEventListener) null);
         this.field_M = new InteractiveWidget(vf.field_c, (WidgetEventListener) null);
         this.field_T.field_j = KeyboardInputHandler.field_a;
@@ -490,7 +490,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + this.addLabeledField(true, QuickChatMenu.field_Qb, var3, 170, this.field_U);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(fn.field_e, 170, AccountNameAvailabilityValidator.field_q, this.field_Z, 170, var3) + 5);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(GameConnectionStage.field_c, 170, ng.field_d, this.field_T, 170, var3));
-        var3 = var3 + this.addLabeledFieldWithValidationIcon(this.field_W, 170, 115, fc.field_a, var3);
+        var3 = var3 + this.addLabeledFieldWithValidationIcon(this.field_W, 170, 115, ChessSceneryCatalog.field_a, var3);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_y - 90, 25, this.field_P, true, this.field_y - 120, 5, rc.field_a, 11579568, li.field_a);
         this.addChild(var4, 95);
         var3 = var3 + var4.field_C;

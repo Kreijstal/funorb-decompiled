@@ -39,10 +39,10 @@ final class pi {
           if (param0 < 102) {
             field_d = (LobbyContextMenuController) null;
           }
-          var3 = (pg) (nd.field_h.beginBackward(-18110));
+          var3 = (pg) (CheckboxWidgetRenderer.field_h.beginBackward(-18110));
           while (var3 != null) {
             if (var2 != var3.field_q) {
-              var3 = (pg) (nd.field_h.nextBackward((byte) -102));
+              var3 = (pg) (CheckboxWidgetRenderer.field_h.nextBackward((byte) -102));
               continue;
             }
             break;
@@ -62,13 +62,13 @@ final class pi {
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               StatefulWidgetRenderer.readPackedScoreRow((byte) 20, var15);
               if (var6_intLifetime1 != 0) {
-                AlphaWidgetContainer.a(DebouncedFieldValidator.field_b, (byte) 117, DualLinkNode.field_o, var6_intLifetime1, FrameTimer.field_c, sl.field_e);
+                AlphaWidgetContainer.a(DebouncedFieldValidator.field_b, (byte) 117, DualLinkNode.field_o, var6_intLifetime1, FrameTimer.field_c, LobbyActionAndBoardResources.field_e);
               } else {
                 var3.field_r = DualLinkNode.field_o;
-                var3.field_k = sl.field_e;
+                var3.field_k = LobbyActionAndBoardResources.field_e;
                 var3.field_p = FrameTimer.field_c;
                 var3.field_m = DebouncedFieldValidator.field_b;
-                AlphaWidgetContainer.a(DebouncedFieldValidator.field_b, (byte) 117, DualLinkNode.field_o, var6_intLifetime1, FrameTimer.field_c, sl.field_e);
+                AlphaWidgetContainer.a(DebouncedFieldValidator.field_b, (byte) 117, DualLinkNode.field_o, var6_intLifetime1, FrameTimer.field_c, LobbyActionAndBoardResources.field_e);
               }
             }
             LobbyScrollbar.b(var5, -109);

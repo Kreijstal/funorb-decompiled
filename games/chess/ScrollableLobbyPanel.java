@@ -147,7 +147,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
           return;
         }
         if (var6 == -1) {
-          var10 = pe.field_d;
+          var10 = LobbyAndAccountResources.field_d;
           SoftwareRasterizer.fillRoundedRectangleAlpha(21, param1 - 3, 198, 96, 6, 1, 170);
           var6 = 32 + (10 - (-param1 - WeightedLruCache.field_j.field_C / 2));
           WeightedLruCache.field_j.drawCentred(var10, 120, var6, 16777215, -1);
@@ -161,7 +161,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
           return;
         }
         if (var6 != -3) {
-          var12 = pe.field_d;
+          var12 = LobbyAndAccountResources.field_d;
           SoftwareRasterizer.fillRoundedRectangleAlpha(21, param1 - 3, 198, 96, 6, 1, 170);
           var6 = 32 + (10 - (-param1 - WeightedLruCache.field_j.field_C / 2));
           WeightedLruCache.field_j.drawCentred(var12, 120, var6, 16777215, -1);
@@ -213,9 +213,9 @@ final class ScrollableLobbyPanel extends LobbyWidget {
         int[] var10 = null;
         ChessAchievementSubmission var11 = null;
         BitPacketBuffer var12 = null;
-        bk var13 = null;
+        PendingAccountFlagQuery var13 = null;
         int[] var14 = null;
-        bk var15 = null;
+        PendingAccountFlagQuery var15 = null;
         int[] var16 = null;
         var8 = Chess.field_G;
         try {
@@ -236,7 +236,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
             for (var7 = 0; var6 > var7; var7++) {
               var9[var7] = ((PacketBuffer) ((Object) var5)).readInt((byte) -99);
             }
-            var15 = (bk) (ArrayWidgetContainer.field_D.beginBackward(-18110));
+            var15 = (PendingAccountFlagQuery) (ArrayWidgetContainer.field_D.beginBackward(-18110));
             if (var15 == null) {
               ImageProducerRasterBuffer.d(65280);
               return;
@@ -249,7 +249,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
           }
           if (var2 != 1) {
             if (var2 == 2) {
-              var13 = (bk) (ArrayWidgetContainer.field_D.beginBackward(-18110));
+              var13 = (PendingAccountFlagQuery) (ArrayWidgetContainer.field_D.beginBackward(-18110));
               if (var13 == null) {
                 ImageProducerRasterBuffer.d(65280);
                 return;

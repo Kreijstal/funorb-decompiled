@@ -68,7 +68,7 @@ final class TextLineMetrics {
 
     final static void a(int param0) {
         fi.closeLobbyContextMenu(param0 - 393711775);
-        bk.a(param0 ^ 16777215);
+        PendingAccountFlagQuery.a(param0 ^ 16777215);
         GzipInflater.field_h = null;
         rc.b(param0);
     }
@@ -126,7 +126,7 @@ final class TextLineMetrics {
             fh.field_b > var5) {
             var10_int = lg.getChatVisibilityPreference(param3 ^ -43, var8_ref_ld.field_k);
             if (var10_int <= var8_ref_ld.b(2) && (var8_ref_ld.field_d ||
-              !va.isIgnoredPlayerName(var8_ref_ld.field_i, -19554))) {
+              !AccountAndContactSupport.isIgnoredPlayerName(var8_ref_ld.field_i, -19554))) {
               var9 = 1;
             }
           }

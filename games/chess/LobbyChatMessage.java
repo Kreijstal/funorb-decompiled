@@ -62,13 +62,13 @@ final class LobbyChatMessage {
     LobbyChatMessage(boolean param0) {
         this.field_i = oh.field_e;
         this.field_b = ArrayWidgetContainer.field_H;
-        this.field_e = va.field_a;
+        this.field_e = AccountAndContactSupport.field_a;
         this.field_o = an.field_a;
         this.field_m = EmailSyntaxResult.field_e;
         this.field_c = EditableTextField.field_M;
         this.field_k = GameConnectionStage.field_b;
         this.field_n = HuffmanCodec.field_g;
-        this.field_q = ud.field_a;
+        this.field_q = ClientClockAndDisplaySupport.field_a;
         if (!param0) {
           this.field_l = null;
         } else {

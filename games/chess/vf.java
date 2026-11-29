@@ -11,7 +11,7 @@ final class vf implements WidgetRenderer {
     final static void a(boolean param0) {
         LobbyPlayerRow var3 = null;
         int var2 = Chess.field_G;
-        ud.field_b = false;
+        ClientClockAndDisplaySupport.field_b = false;
         LobbyScrollbar.field_Rb = null;
         ib.field_d = null;
         if (!param0) {

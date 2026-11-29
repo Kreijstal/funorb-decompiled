@@ -83,15 +83,15 @@ final class LobbyTextIconWidget extends LobbyWidget {
         try {
           TriangleRasterizer.useRasterClip();
           LobbyScrollbar.field_Tb = 11;
-          gf.field_b = new int[260];
+          ModelResourceBase.field_b = new int[260];
           for (var1_int = 0; var1_int < 256; var1_int++) {
             var2 = 15.0;
-            gf.field_b[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));
+            ModelResourceBase.field_b[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));
           }
           var5 = 256;
           var1_intLifetime1 = var5;
-          while (var5 < gf.field_b.length) {
-            gf.field_b[var5] = 255;
+          while (var5 < ModelResourceBase.field_b.length) {
+            ModelResourceBase.field_b[var5] = 255;
             var5++;
           }
           if (param0) {

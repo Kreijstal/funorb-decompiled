@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gl {
+final class PasswordValidationSupport {
     static MusicTrack field_b;
     static String field_a;
 
@@ -29,7 +29,7 @@ final class gl {
           var5 = 0;
           var6 = 0;
           if (param0 != -118) {
-            gl.clearStaticReferences((byte) -53);
+            PasswordValidationSupport.clearStaticReferences((byte) -53);
           }
           for (var7 = 0; var7 < var3_int; var7++) {
             for (var8 = var6; param2.charAt(var8) != param1; var8++) {

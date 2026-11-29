@@ -41,7 +41,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return;
           }
           if (MatchingFieldValidator.field_p.field_B.field_c != 0) {
-            ModalDialogHost.field_R[36] = qa.field_d;
+            ModalDialogHost.field_R[36] = LobbySessionSupport.field_d;
             return;
           }
           if ((1 << MatchingFieldValidator.field_p.field_B.field_h) - 1 == (MatchingFieldValidator.field_p.field_A | 1 << MatchingFieldValidator.field_p.field_a)) {
@@ -73,7 +73,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           return;
         }
         if (MatchingFieldValidator.field_p.field_B.field_c != 0) {
-          ModalDialogHost.field_R[36] = qa.field_d;
+          ModalDialogHost.field_R[36] = LobbySessionSupport.field_d;
           return;
         }
         if ((1 << MatchingFieldValidator.field_p.field_B.field_h) - 1 == (MatchingFieldValidator.field_p.field_A | 1 << MatchingFieldValidator.field_p.field_a)) {
@@ -152,7 +152,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (!param1.equals(this.field_l)) {
-            var4 = va.getOrRequestAccountNameCheck(26447, param1);
+            var4 = AccountAndContactSupport.getOrRequestAccountNameCheck(26447, param1);
             if (!var4.isNameCheckComplete((byte) 123)) {
               stackIn_8_0 = MouseWheelInput.field_d;
               return stackIn_8_0;

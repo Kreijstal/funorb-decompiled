@@ -295,7 +295,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime48 = vh.readLocalizedGameTextBytes((byte) 64, "VICTORY_NONE");
           if (var2Lifetime48 != null) {
-            pe.field_d = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime48);
+            LobbyAndAccountResources.field_d = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime48);
           }
           var2Lifetime49 = vh.readLocalizedGameTextBytes((byte) 66, "VICTORY_STALEMATE");
           if (var2Lifetime49 != null) {
@@ -315,7 +315,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime53 = vh.readLocalizedGameTextBytes((byte) 59, "MENU_TEXT_GENERAL_INFO");
           if (null != var2Lifetime53) {
-            ti.field_a = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime53);
+            ArchiveErrorAndLobbyText.field_a = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime53);
           }
           var2Lifetime54 = vh.readLocalizedGameTextBytes((byte) 94, "MENU_TEXT_PAWN");
           if (null != var2Lifetime54) {
@@ -673,7 +673,7 @@ final class ChessTextAndInterfaceSupport {
             stackIn_36_0 = ContentTransitionDialog.field_jb;
           }
           if (stackIn_36_0.field_L != 0) {
-            GzipInflater.field_h = new ReportPlayerPanel(ContentTransitionDialog.field_jb.field_U, ContentTransitionDialog.field_jb.field_wb, ContentTransitionDialog.field_jb.field_M, ContentTransitionDialog.field_jb.field_pb, param3, ki.field_P, dc.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k, (String) null, 0L);
+            GzipInflater.field_h = new ReportPlayerPanel(ContentTransitionDialog.field_jb.field_U, ContentTransitionDialog.field_jb.field_wb, ContentTransitionDialog.field_jb.field_M, ContentTransitionDialog.field_jb.field_pb, param3, ToggleCheckboxWidget.field_P, dc.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k, (String) null, 0L);
           }
           var4 = TextLineMetrics.a(BirthDateValidator.field_g, param1, SoundCache.field_g, param0 ^ -6836);
           if (var4 != null) {

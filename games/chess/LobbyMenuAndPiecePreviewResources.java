@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bd {
+final class LobbyMenuAndPiecePreviewResources {
     static String[] field_e;
     static String field_c;
     static SoftwareModelMesh field_b;

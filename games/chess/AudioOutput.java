@@ -138,7 +138,7 @@ class AudioOutput {
           if (this.field_a) {
             return;
           }
-          var1 = ud.correctedCurrentTimeMillis(2);
+          var1 = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
           try {
             if (var1 > this.field_t + 6000L) {
               this.field_t = var1 - 6000L;
@@ -146,7 +146,7 @@ class AudioOutput {
             while (var1 > this.field_t + 5000L) {
               this.skipFrames(256);
               this.field_t = this.field_t + (long)(256000 / field_l);
-              var1 = ud.correctedCurrentTimeMillis(2);
+              var1 = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
             }
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -347,7 +347,7 @@ class AudioOutput {
         if (this.field_c != null) {
           this.field_c.mixInto(param0, 0, param1);
         }
-        this.field_t = ud.correctedCurrentTimeMillis(2);
+        this.field_t = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
     }
 
     final synchronized void flushAndMarkDrainCheck() {
@@ -357,7 +357,7 @@ class AudioOutput {
             this.flushDevice();
           } catch (Exception exception) {
             this.closeDevice();
-            this.field_r = ud.correctedCurrentTimeMillis(2) + 2000L;
+            this.field_r = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2) + 2000L;
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -423,7 +423,7 @@ class AudioOutput {
     AudioOutput() {
         this.field_i = 32;
         this.field_a = false;
-        this.field_t = ud.correctedCurrentTimeMillis(2);
+        this.field_t = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
         this.field_h = 0L;
         this.field_n = new PcmStream[8];
         this.field_d = 0;

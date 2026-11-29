@@ -170,7 +170,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           LobbyContextMenuController.c(12);
           IntrusiveDeque.a(var2, n.field_c, (byte) 85);
           ValidatedTextField.field_ab = true;
-          DequeWidgetContainer.field_E = 15000L + ud.correctedCurrentTimeMillis(param0 + 2);
+          DequeWidgetContainer.field_E = 15000L + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(param0 + 2);
           return var2;
         }
         if (11 != StripedProgressWidget.field_Q) {
@@ -431,7 +431,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             IntrusiveDeque.a(2, SoundCache.field_e, (byte) 97);
             Bzip2State.a((byte) -121);
             ValidatedTextField.field_ab = true;
-            DequeWidgetContainer.field_E = 15000L + ud.correctedCurrentTimeMillis(2);
+            DequeWidgetContainer.field_E = 15000L + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
           }
         }
         var3Lifetime1 = 117 % ((param1 - 65) / 32);
@@ -448,7 +448,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (-1 != LobbyContextMenu.field_Lb &&
             0 != LobbyContextMenu.field_Lb) {
-            DequeWidgetContainer.field_E = 15000L + ud.correctedCurrentTimeMillis(2);
+            DequeWidgetContainer.field_E = 15000L + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
           }
         }
         if (LobbyContextMenu.field_Lb != -1 &&
@@ -475,7 +475,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (StripedProgressWidget.field_Q >= 10) {
               LobbyContextMenuController.c(12);
               if (LobbyContextMenu.field_Lb == 3) {
-                IntrusiveDeque.a(256, ti.field_b, (byte) 109);
+                IntrusiveDeque.a(256, ArchiveErrorAndLobbyText.field_b, (byte) 109);
               } else {
                 if (LobbyContextMenu.field_Lb == 4) {
                   IntrusiveDeque.a(256, InteractiveWidget.field_F, (byte) -49);
@@ -498,7 +498,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if ((LobbyContextMenu.field_Lb != -1 &&
           LobbyContextMenu.field_Lb != 0 ||
           MultiMarkerSliderWidget.canAttemptLogin(121)) &&
-          ud.correctedCurrentTimeMillis(2) >= DequeWidgetContainer.field_E) {
+          ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2) >= DequeWidgetContainer.field_E) {
           ValidatedTextField.field_ab = false;
           if (LobbyContextMenu.field_Lb != -1 &&
             0 != LobbyContextMenu.field_Lb) {
@@ -516,7 +516,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (il.field_a == 1) {
           if (RichTextWidget.field_V != 0) {
-            qa.field_c = BirthDateValidator.a(LobbyContextMenuController.field_c, (byte) 127);
+            LobbySessionSupport.field_c = BirthDateValidator.a(LobbyContextMenuController.field_c, (byte) 127);
           }
           ReflectionCheckRequest.field_m = sh.openCachedResourceArchive(1, BitPacketBuffer.field_q, true, 935, false);
           Chess.field_B = sh.openCachedResourceArchive(1, m.field_b, true, 935, false);
@@ -526,19 +526,19 @@ abstract class NetworkGameClient extends GameAppletShell {
           il.field_a = 2;
         }
         if (il.field_a == 2) {
-          if (null != qa.field_c &&
-            qa.field_c.ensureIndexLoaded((byte) 124)) {
-            if (!qa.field_c.hasGroupName(4, "")) {
-              qa.field_c = null;
+          if (null != LobbySessionSupport.field_c &&
+            LobbySessionSupport.field_c.ensureIndexLoaded((byte) 124)) {
+            if (!LobbySessionSupport.field_c.hasGroupName(4, "")) {
+              LobbySessionSupport.field_c = null;
             } else {
-              if (qa.field_c.tryLoadGroupByName("", 100)) {
-                FrameTimer.loadSharedInterfaceText(qa.field_c, -44);
-                qa.field_c = null;
+              if (LobbySessionSupport.field_c.tryLoadGroupByName("", 100)) {
+                FrameTimer.loadSharedInterfaceText(LobbySessionSupport.field_c, -44);
+                LobbySessionSupport.field_c = null;
                 SocketArchiveNetworkClient.f(0);
               }
             }
           }
-          if (null == qa.field_c) {
+          if (null == LobbySessionSupport.field_c) {
             il.field_a = 3;
           }
         }
@@ -550,22 +550,22 @@ abstract class NetworkGameClient extends GameAppletShell {
           vh.field_e = false;
           NumericDateInputWidget.field_T = LobbyRosterAndInterfaceSupport.field_c;
           n.a(ReflectionCheckRequest.field_m, bi.field_a, LobbyTableRow.field_Kb, 0, Chess.field_B);
-          if (gf.field_e ||
+          if (ModelResourceBase.field_e ||
             LabeledWidgetContainer.field_O != null) {
-            stackIn_101_0 = !(gf.field_e);
+            stackIn_101_0 = !(ModelResourceBase.field_e);
             stackIn_103_1 = 2;
             stackIn_103_2 = LabeledWidgetContainer.field_O;
-            stackIn_104_3 = !(gf.field_e);
+            stackIn_104_3 = !(ModelResourceBase.field_e);
             StatefulWidgetRenderer.showLoginDialog(stackIn_101_0, stackIn_103_1, stackIn_103_2, stackIn_104_3);
           }
           if (RichTextWidget.field_X) {
             BirthDateChatEnableForm.b(true);
           }
-          if (pe.field_f == null) {
-            pe.field_f = IsaacCipher.a(-27212);
+          if (LobbyAndAccountResources.field_f == null) {
+            LobbyAndAccountResources.field_f = IsaacCipher.a(-27212);
             qf.field_i = rb.a((byte) 46);
           }
-          NanoFrameTimer.initializeStartupLogoResources((byte) -127, pe.field_f, qf.field_i, bi.field_a);
+          NanoFrameTimer.initializeStartupLogoResources((byte) -127, LobbyAndAccountResources.field_f, qf.field_i, bi.field_a);
           bi.field_a = null;
           Chess.field_B = null;
           ReflectionCheckRequest.field_m = null;
@@ -622,7 +622,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != -109) {
           this.field_n = true;
         }
-        qa.writeAppletSessionCookie((byte) 26, var2, ArrayWidgetContainer.getActiveApplet(param0 ^ -62));
+        LobbySessionSupport.writeAppletSessionCookie((byte) 26, var2, ArrayWidgetContainer.getActiveApplet(param0 ^ -62));
     }
 
     final void initializeFramework(int param0, int param1, int param2, int param3, int param4, boolean param5, int param6, int param7) {
@@ -756,11 +756,11 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (var4 == 13) {
             try {
-              if (ki.field_M == null) {
-                ki.field_M = new AsyncUrlDownload(MatchingFieldValidator.field_l, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+              if (ToggleCheckboxWidget.field_M == null) {
+                ToggleCheckboxWidget.field_M = new AsyncUrlDownload(MatchingFieldValidator.field_l, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (ki.field_M.pollDownloadCompletion(17)) {
-                var12 = ki.field_M.getDownloadedResponse(-120);
+              if (ToggleCheckboxWidget.field_M.pollDownloadCompletion(17)) {
+                var12 = ToggleCheckboxWidget.field_M.getDownloadedResponse(-120);
                 if (var12 != null) {
                   var7 = gh.decodeCp1252String(var12.data, 0, -161, var12.position);
                   FullscreenStatusDialog.a(var7, (byte) 107);
@@ -768,7 +768,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   var9 = (String) null;
                   FullscreenStatusDialog.a((String) null, (byte) 36);
                 }
-                ki.field_M = null;
+                ToggleCheckboxWidget.field_M = null;
               }
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -776,7 +776,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               fg.a((Throwable) ((Object) var5), (byte) -77, "S1");
               var10 = (String) null;
               FullscreenStatusDialog.a((String) null, (byte) 30);
-              ki.field_M = null;
+              ToggleCheckboxWidget.field_M = null;
             }
           }
           if (var4 == 15) {

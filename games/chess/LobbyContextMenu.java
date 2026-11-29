@@ -80,7 +80,7 @@ final class LobbyContextMenu extends LobbyWidget {
             stackIn_4_0 = AccountRequestState.field_c;
           }
           ByteStorage.a(stackIn_4_0, true);
-          qa.field_f.layoutLobbyTabContents(ModalDialogHost.field_T.field_M, 0, 0, -2 + (-40 + ModalDialogHost.field_T.field_pb), true);
+          LobbySessionSupport.field_f.layoutLobbyTabContents(ModalDialogHost.field_T.field_M, 0, 0, -2 + (-40 + ModalDialogHost.field_T.field_pb), true);
           PasswordLoginCredentials.field_j.setWidgetBounds(0, ChessScreenTransitionSupport.field_d.field_M, -2147483648, SoundCache.field_g, 0);
           stackIn_6_0 = LobbyTableRow.field_vc;
           stackIn_6_1 = 0;
@@ -95,7 +95,7 @@ final class LobbyContextMenu extends LobbyWidget {
           sc.field_d.setWidgetBounds(0, ModalDialogHost.field_T.field_M, -2147483648, 40, ModalDialogHost.field_T.field_pb - 40);
           sc.field_f.setWidgetBounds(0, BirthDateValidator.field_k.field_M, -2147483648, 30, 0);
           ce.field_d.setWidgetBounds(0, BirthDateValidator.field_k.field_M, -2147483648, -2 + (-40 + BirthDateValidator.field_k.field_pb - 30), 30);
-          var2_int = 3 + qa.field_e;
+          var2_int = 3 + LobbySessionSupport.field_e;
           if (SocketConnector.field_d.length < 2) {
             var2_int--;
           }
@@ -112,7 +112,7 @@ final class LobbyContextMenu extends LobbyWidget {
           }
           DisplayNameSelectionPanel.field_M.setWidgetBounds(5, -5 + ce.field_d.field_M - 5, -2147483648, var4, 5);
           var5 = 2 + (var4 + 5);
-          for (var6 = 0; 4 + qa.field_e > var6; var6++) {
+          for (var6 = 0; 4 + LobbySessionSupport.field_e > var6; var6++) {
             if ((var6 != 1 ||
               !(2 > SocketConnector.field_d.length)) && (3 != var6 ||
               !(1 >= ChessMatchSession.field_q))) {

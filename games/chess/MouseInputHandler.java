@@ -109,7 +109,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
           if (ContentTransitionDialog.field_cb != null) {
-            nd.field_l = 0;
+            CheckboxWidgetRenderer.field_l = 0;
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "rl.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
@@ -141,13 +141,13 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             qf.field_a = 0;
             TextLayout.field_b = param0.getX();
             LobbyScrollbar.field_Eb = param0.getY();
-            ud.correctedCurrentTimeMillis(2);
+            ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
             if (javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               IterableNodeHashTable.field_g = 2;
-              nd.field_l = 2;
+              CheckboxWidgetRenderer.field_l = 2;
             } else {
               IterableNodeHashTable.field_g = 1;
-              nd.field_l = 1;
+              CheckboxWidgetRenderer.field_l = 1;
             }
             var2_int = param0.getModifiers();
             if ((4 & var2_int) == 0) {
@@ -187,7 +187,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (ContentTransitionDialog.field_cb != null) {
             qf.field_a = 0;
-            nd.field_l = 0;
+            CheckboxWidgetRenderer.field_l = 0;
             rc.field_d = true;
             var2_int = param0.getModifiers();
             if ((var2_int & 16) != 0) {

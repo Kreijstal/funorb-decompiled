@@ -181,7 +181,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         ModalDialogHost.field_R[17] = ChessScreenController.field_a;
         ModalDialogHost.field_R[7] = BirthDateChatEnableForm.field_L;
         ModalDialogHost.field_R[27] = PasswordLoginCredentials.field_g;
-        ModalDialogHost.field_R[15] = qa.field_b;
+        ModalDialogHost.field_R[15] = LobbySessionSupport.field_b;
         ModalDialogHost.field_R[20] = sh.field_c;
         ModalDialogHost.field_R[28] = RichTextWidget.field_Z;
         ModalDialogHost.field_R[6] = BirthDateChatEnableForm.field_L;
@@ -198,20 +198,20 @@ abstract class ArchiveRequest extends DualLinkNode {
         ModalDialogHost.field_R[8] = hm.field_f;
         ModalDialogHost.field_R[24] = DequeWidgetContainer.field_H;
         ModalDialogHost.field_R[14] = ao.field_c;
-        ModalDialogHost.field_R[0] = jf.field_e;
+        ModalDialogHost.field_R[0] = ChessMenuAndNotationSupport.field_e;
         ModalDialogHost.field_R[11] = IntrusiveNodeHashTable.field_f;
         ModalDialogHost.field_R[23] = LoginPanel.field_P;
         ModalDialogHost.field_R[31] = ue.field_b;
-        ModalDialogHost.field_R[19] = ti.field_a;
-        ModalDialogHost.field_R[26] = fc.field_c;
+        ModalDialogHost.field_R[19] = ArchiveErrorAndLobbyText.field_a;
+        ModalDialogHost.field_R[26] = ChessSceneryCatalog.field_c;
         ModalDialogHost.field_R[37] = LobbyPlayerRow.field_Zb;
         ModalDialogHost.field_R[2] = DiskArchiveRequest.field_y;
-        ModalDialogHost.field_R[9] = gl.field_a;
+        ModalDialogHost.field_R[9] = PasswordValidationSupport.field_a;
         ModalDialogHost.field_R[param0] = FullscreenNoticeType.field_d;
         ModalDialogHost.field_R[10] = oh.field_d;
         ModalDialogHost.field_R[5] = KeyboardInputHandler.field_c;
         ModalDialogHost.field_R[25] = ChessAchievementSubmission.field_p;
-        ModalDialogHost.field_R[1] = qa.field_a;
+        ModalDialogHost.field_R[1] = LobbySessionSupport.field_a;
         PasswordLoginCredentials.field_d = new RoundedTextButton(0, 0, 120, 24, ModalDialogHost.field_R[9]);
         IntHashTable.field_b = new RoundedTextButton(0, 0, 120, 24, AchievementNotification.field_l);
     }

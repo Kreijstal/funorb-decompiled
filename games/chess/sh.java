@@ -155,7 +155,7 @@ final class sh {
               var2.writeInt(LobbyTableRow.field_oc, (byte) -81);
               jj.field_a.queueWrite(0, 13, (byte) -92, var2.data);
               TextFieldValidator.field_k = TextFieldValidator.field_k + 1;
-              ContactListRow.field_Pb = 30000L + ud.correctedCurrentTimeMillis(2);
+              ContactListRow.field_Pb = 30000L + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
             }
             if (TextFieldValidator.field_k == 3) {
               if (jj.field_a.availableBytes(0) > 0) {
@@ -166,7 +166,7 @@ final class sh {
                 }
                 TextFieldValidator.field_k = TextFieldValidator.field_k + 1;
               } else {
-                if (ud.correctedCurrentTimeMillis(2) > ContactListRow.field_Pb) {
+                if (ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2) > ContactListRow.field_Pb) {
                   stackIn_23_0 = ic.a(-92, -2);
                   return stackIn_23_0;
                 }

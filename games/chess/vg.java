@@ -109,7 +109,7 @@ final class vg {
               }
             }
             ChessScreenController.field_g.field_tb = true;
-            if (!ud.field_b) {
+            if (!ClientClockAndDisplaySupport.field_b) {
               stackIn_36_0 = ChessScreenController.field_g;
               if (var8 == 0) {
                 stackIn_37_1 = MusicPatch.field_m;
@@ -131,16 +131,16 @@ final class vg {
                 LobbyTabbedPanel.field_Gb = false;
                 MatchPointerControl.field_g = false;
                 if (LobbyTabbedPanel.field_Jb == null) {
-                  bi.field_d = new boolean[qa.field_e];
-                  LobbyTabbedPanel.field_Jb = new byte[qa.field_e];
+                  bi.field_d = new boolean[LobbySessionSupport.field_e];
+                  LobbyTabbedPanel.field_Jb = new byte[LobbySessionSupport.field_e];
                 }
                 var13 = 0;
                 var9_intLifetime1 = var13;
-                while (qa.field_e > var13) {
+                while (LobbySessionSupport.field_e > var13) {
                   bi.field_d[var13] = false;
                   var13++;
                 }
-                b.a(-1, -43, 0, -1, qa.field_e, -1, ib.field_d, true);
+                b.a(-1, -43, 0, -1, LobbySessionSupport.field_e, -1, ib.field_d, true);
                 if (!(2 > sk.field_t) &&
                   ScrollableLobbyPane.field_Jb[12]) {
                   MatchPointerControl.field_g = true;
@@ -157,7 +157,7 @@ final class vg {
                     var11Lifetime1 = var9;
                     var9 = var11Lifetime1;
                   }
-                  for (var10Lifetime1 = 0; var10Lifetime1 < qa.field_e; var10Lifetime1++) {
+                  for (var10Lifetime1 = 0; var10Lifetime1 < LobbySessionSupport.field_e; var10Lifetime1++) {
                     if (bi.field_d[var10Lifetime1]) {
                       var11_ref = "<col=A00000>" + MidiNoteMask.field_n[var10Lifetime1] + "</col>";
                       var9 = var11_ref;
@@ -212,13 +212,13 @@ final class vg {
           stackIn_80_0 = RichTextLayout.field_i;
           stackIn_81_1 = (param3) && (!param0) && (LobbyOverlayState.field_a);
           ((LobbyWidget) (Object) stackIn_80_0).updateRootWidgetInput(stackIn_81_1, (byte) 88);
-          qa.field_f.field_a.processTabSelection((byte) 109);
+          LobbySessionSupport.field_f.field_a.processTabSelection((byte) 109);
           if (null != ib.field_d) {
             if (sc.field_d.field_L != 0) {
               SecondaryNodeDequeIterator.a(param1, (byte) -128);
             }
             if (ChessScreenController.field_g.field_L != 0) {
-              if (!ud.field_b) {
+              if (!ClientClockAndDisplaySupport.field_b) {
                 NetworkArchiveRequest.a((byte) 81, param1);
               } else {
                 QuickChatMenuSupport.a((byte) 72, param1);

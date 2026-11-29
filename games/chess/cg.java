@@ -104,20 +104,20 @@ final class cg {
           if (TextLineMetrics.field_g == 0) {
             var7 = TextFieldValidator.a(var11, -9224, sj.field_d, CachedArchiveSource.field_A, 480);
             var8 = 3 + var7;
-            bd.field_e = new String[var8];
+            LobbyMenuAndPiecePreviewResources.field_e = new String[var8];
             PasswordLoginCredentials.field_l = new int[var8];
             for (var9 = 0; var9 < var8; var9++) {
               PasswordLoginCredentials.field_l[var9] = -1;
             }
             ModalDialog.field_L = new int[2];
             for (var9 = 0; var7 > var9; var9++) {
-              bd.field_e[var9] = CachedArchiveSource.field_A[var9];
+              LobbyMenuAndPiecePreviewResources.field_e[var9] = CachedArchiveSource.field_A[var9];
             }
-            bd.field_e[-3 + var8] = "";
-            bd.field_e[var8 - 2] = var6;
+            LobbyMenuAndPiecePreviewResources.field_e[-3 + var8] = "";
+            LobbyMenuAndPiecePreviewResources.field_e[var8 - 2] = var6;
             PasswordLoginCredentials.field_l[-2 + var8] = 0;
             ModalDialog.field_L[0] = 1;
-            bd.field_e[-1 + var8] = sj.field_m;
+            LobbyMenuAndPiecePreviewResources.field_e[-1 + var8] = sj.field_m;
             PasswordLoginCredentials.field_l[-1 + var8] = 1;
             ModalDialog.field_L[1] = 2;
           } else {
@@ -126,24 +126,24 @@ final class cg {
             }
             var7 = TextFieldValidator.a(var11, -9224, sj.field_d, CachedArchiveSource.field_A, 480);
             var8 = var7 + 2;
-            bd.field_e = new String[var8];
+            LobbyMenuAndPiecePreviewResources.field_e = new String[var8];
             PasswordLoginCredentials.field_l = new int[var8];
             for (var9 = 0; var9 < var8; var9++) {
               PasswordLoginCredentials.field_l[var9] = -1;
             }
             ModalDialog.field_L = new int[1];
             for (var9 = 0; var9 < var7; var9++) {
-              bd.field_e[var9] = CachedArchiveSource.field_A[var9];
+              LobbyMenuAndPiecePreviewResources.field_e[var9] = CachedArchiveSource.field_A[var9];
             }
-            bd.field_e[-2 + var8] = "";
-            bd.field_e[var8 - 1] = sj.field_m;
+            LobbyMenuAndPiecePreviewResources.field_e[-2 + var8] = "";
+            LobbyMenuAndPiecePreviewResources.field_e[var8 - 1] = sj.field_m;
             PasswordLoginCredentials.field_l[-1 + var8] = 0;
             ModalDialog.field_L[0] = 2;
           }
           StatefulWidgetRenderer.field_u.field_f = ModalDialog.field_L.length;
           var7Lifetime1 = 0;
-          for (var8Lifetime1 = 0; bd.field_e.length > var8Lifetime1; var8Lifetime1++) {
-            stackIn_25_0 = bd.field_e[var8Lifetime1];
+          for (var8Lifetime1 = 0; LobbyMenuAndPiecePreviewResources.field_e.length > var8Lifetime1; var8Lifetime1++) {
+            stackIn_25_0 = LobbyMenuAndPiecePreviewResources.field_e[var8Lifetime1];
             stackIn_25_1 = param0 ^ -70;
             stackIn_26_2 = !(PasswordLoginCredentials.field_l[var8Lifetime1] < 0);
             var9Lifetime1 = FullscreenAndMenuSupport.measureMenuTextWidth(stackIn_25_0, stackIn_25_1, stackIn_26_2);
@@ -154,22 +154,22 @@ final class cg {
               var7Lifetime1 = var9Lifetime1;
             }
           }
-          bd.field_d = StatefulWidgetRenderer.field_u.field_f * (UiWidget.field_z + fh.field_e << 1);
+          LobbyMenuAndPiecePreviewResources.field_d = StatefulWidgetRenderer.field_u.field_f * (UiWidget.field_z + fh.field_e << 1);
           vh.field_g = -(var7Lifetime1 >> 1) + MenuSelectionInput.field_k;
           tf.field_o = -(var7Lifetime1 >> 1) + var7Lifetime1 + MenuSelectionInput.field_k;
           if (param0 != -25) {
             field_b = (byte[][]) null;
           }
-          for (var8Lifetime2 = 0; var8Lifetime2 < bd.field_e.length; var8Lifetime2++) {
-            stackIn_38_0 = bd.field_d;
+          for (var8Lifetime2 = 0; var8Lifetime2 < LobbyMenuAndPiecePreviewResources.field_e.length; var8Lifetime2++) {
+            stackIn_38_0 = LobbyMenuAndPiecePreviewResources.field_d;
             if (PasswordLoginCredentials.field_l[var8Lifetime2] >= 0) {
               stackIn_39_1 = LoginCredentialType.field_a;
             } else {
               stackIn_39_1 = MusicPatchNode.field_r;
             }
-            bd.field_d = stackIn_38_0 + stackIn_39_1;
+            LobbyMenuAndPiecePreviewResources.field_d = stackIn_38_0 + stackIn_39_1;
           }
-          LobbyTabLayout.field_c = LobbyScrollbar.field_Fb - (bd.field_d >> 1);
+          LobbyTabLayout.field_c = LobbyScrollbar.field_Fb - (LobbyMenuAndPiecePreviewResources.field_d >> 1);
           StatefulWidgetRenderer.field_u.initializeSelection(0, EditableTextField.a((byte) 107, BufferedSocket.field_k, rf.field_b), param4, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -437,8 +437,8 @@ final class CachedArchiveSource extends ArchiveProvider {
               return stackIn_105_0;
             }
             var9 = IntHashTable.field_a;
-            IntHashTable.field_a = bk.field_n;
-            bk.field_n = var9;
+            IntHashTable.field_a = PendingAccountFlagQuery.field_n;
+            PendingAccountFlagQuery.field_n = var9;
             DirectByteStorage.field_f = true;
           }
           stackIn_108_0 = -1;
@@ -1340,7 +1340,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             this.prefetchAllGroups((byte) 1);
           }
           if (this.field_D &&
-            ud.correctedCurrentTimeMillis(2) >= this.field_o) {
+            ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2) >= this.field_o) {
             var2 = (ArchiveRequest) (this.field_j.first(true));
             while (var2 != null) {
               if (var5 != 0) {
@@ -1359,7 +1359,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               }
               var2 = (ArchiveRequest) (this.field_j.next((byte) 124));
             }
-            this.field_o = ud.correctedCurrentTimeMillis(2) + 1000L;
+            this.field_o = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2) + 1000L;
             return;
           }
           return;

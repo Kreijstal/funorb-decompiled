@@ -30,7 +30,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
         Object var1 = null;
         var1 = ContentTransitionDialog.field_cb;
         synchronized (var1) {
-          wh.field_f = nd.field_l;
+          wh.field_f = CheckboxWidgetRenderer.field_l;
           qf.field_a = qf.field_a + 1;
           BufferedSocket.field_k = IntrusiveNode.field_b;
           if (!param0) {
@@ -82,7 +82,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
           var8 = (CharSequence) ((Object) param3);
           PasswordLoginCredentials.field_f = DualLinkDeque.a(var8, -2);
           TextHotspotBounds.field_p = param1;
-          var6 = QuickChatMenuSupport.buildQuickChatPhraseMenu(va.field_d, param0, AwtRasterBuffer.field_g, wk.field_c, 13911);
+          var6 = QuickChatMenuSupport.buildQuickChatPhraseMenu(AccountAndContactSupport.field_d, param0, AwtRasterBuffer.field_g, wk.field_c, 13911);
           pg.a((byte) -18, var6);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

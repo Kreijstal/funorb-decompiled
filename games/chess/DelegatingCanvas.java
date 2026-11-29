@@ -106,7 +106,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           if (param0 < 8) {
             field_d = (LobbyWidget[]) null;
           }
-          if (gl.hasInvalidPasswordLength(0, param2)) {
+          if (PasswordValidationSupport.hasInvalidPasswordLength(0, param2)) {
             return false;
           }
           if (0 == param1.length()) {

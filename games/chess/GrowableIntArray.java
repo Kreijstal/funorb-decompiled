@@ -272,7 +272,7 @@ final class GrowableIntArray {
           if (param1.field_Vb && (param1.field_Mb == 2 ||
             !(2 > sk.field_t))) {
             var9 = pi.field_d;
-            var10 = MatchingFieldValidator.substituteIndexedPlaceholders(sl.field_h, new String[]{param0}, (byte) -43);
+            var10 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyActionAndBoardResources.field_h, new String[]{param0}, (byte) -43);
             var9.field_b.addContextMenuItem((byte) -12, var10, 10);
           }
           pi.field_d.addInvitationAndTableActions((byte) -97);

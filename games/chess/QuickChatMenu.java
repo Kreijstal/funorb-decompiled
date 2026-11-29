@@ -69,7 +69,7 @@ final class QuickChatMenu extends LobbyWidget {
           var1_int = ChessMatchStatsSubmission.field_j;
           var2 = 0;
           if (FrameTimer.field_f == 2) {
-            var3_long = -BirthDateChatEnableForm.field_M + ud.correctedCurrentTimeMillis(2);
+            var3_long = -BirthDateChatEnableForm.field_M + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
             var2 = (int)((10999L - var3_long) / 1000L);
             if (var2 < 0) {
               var2 = 0;
@@ -382,7 +382,7 @@ final class QuickChatMenu extends LobbyWidget {
             var14 = null;
             if (null != this.field_Mb[var13] ||
               this.field_Gb[var13] == -1) {
-              var14 = mc.field_b;
+              var14 = QuickChatAndLobbyAssets.field_b;
             }
             this.field_Nb[var13] = new LobbyTextIconWidget(0L, param2, (LobbyWidget) null, param3, (RgbSprite) (var14), param6[var13]);
             this.addChildWidget((byte) 127, this.field_Nb[var13]);
@@ -391,7 +391,7 @@ final class QuickChatMenu extends LobbyWidget {
               this.field_Ob = var15;
             }
           }
-          this.field_Ob = this.field_Ob + (10 + mc.field_b.field_v);
+          this.field_Ob = this.field_Ob + (10 + QuickChatAndLobbyAssets.field_b.field_v);
           this.setQuickChatAnimationStep(12, (byte) -117);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -495,8 +495,8 @@ final class QuickChatMenu extends LobbyWidget {
         }
         DefaultTextWidgetRenderer.a(-416228287, param1);
         if (fn.field_a) {
-          SoftwareRasterizer.darkenRectangleHalf(qa.field_f.field_a.field_mb, qa.field_f.field_a.field_V, qa.field_f.field_a.field_M, qa.field_f.field_a.field_pb);
-          qa.field_f.field_a.drawWidgetFromRoot(false, param1);
+          SoftwareRasterizer.darkenRectangleHalf(LobbySessionSupport.field_f.field_a.field_mb, LobbySessionSupport.field_f.field_a.field_V, LobbySessionSupport.field_f.field_a.field_M, LobbySessionSupport.field_f.field_a.field_pb);
+          LobbySessionSupport.field_f.field_a.drawWidgetFromRoot(false, param1);
         }
         SecondaryNodeDeque.a(16384, param1);
     }
@@ -562,7 +562,7 @@ final class QuickChatMenu extends LobbyWidget {
           var3Lifetime1 = th.field_c[param0] >> 8;
           var4 = th.field_c[10] >> 8;
           var5Lifetime1 = th.field_c[11] >> 8;
-          var6Lifetime1 = sl.field_a << 4;
+          var6Lifetime1 = LobbyActionAndBoardResources.field_a << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = GzipInflater.sampleFixedPointSine(106, var6Lifetime1) >> 8;
           var9Lifetime1 = rf.a(var6Lifetime1, 255) >> 8;

@@ -62,7 +62,7 @@ final class RoundedTextButton extends MatchPointerControl {
         if (0 != param0) {
           ib.field_a = bc.field_b;
           rf.setMasterVolumeFromLevel(80, bc.field_b / 3);
-          UiWidget.a(gl.field_b, 0);
+          UiWidget.a(PasswordValidationSupport.field_b, 0);
         } else {
           if (param1 != 0) {
             LoginPanel.a(ResourceArchive.field_l[8], 114);
@@ -163,12 +163,12 @@ final class RoundedTextButton extends MatchPointerControl {
         }
         int var9 = 56 % ((-64 - param0) / 58);
         if (!this.containsPointer((byte) -9)) {
-          var5 = this.field_z & bk.field_k;
+          var5 = this.field_z & PendingAccountFlagQuery.field_k;
           var3 = this.field_B >>> uc.field_d;
           var4 = this.field_M;
-          var2 = bk.field_k & this.field_B;
+          var2 = PendingAccountFlagQuery.field_k & this.field_B;
           var6 = this.field_z >>> uc.field_d;
-          var7 = bk.field_k & this.field_H;
+          var7 = PendingAccountFlagQuery.field_k & this.field_H;
           var8 = this.field_H >>> uc.field_d;
           var10 = this.field_F;
           var11 = this.field_r;
@@ -176,23 +176,23 @@ final class RoundedTextButton extends MatchPointerControl {
           return;
         }
         if (wh.field_f == 0) {
-          var5Lifetime1 = this.field_o & bk.field_k;
-          var2Lifetime1 = bk.field_k & this.field_D;
+          var5Lifetime1 = this.field_o & PendingAccountFlagQuery.field_k;
+          var2Lifetime1 = PendingAccountFlagQuery.field_k & this.field_D;
           var4Lifetime1 = this.field_O;
           var3Lifetime1 = this.field_D >>> uc.field_d;
           var6Lifetime1 = this.field_o >>> uc.field_d;
-          var7Lifetime1 = bk.field_k & this.field_s;
+          var7Lifetime1 = PendingAccountFlagQuery.field_k & this.field_s;
           var11Lifetime1 = this.field_I;
           var10Lifetime1 = this.field_A;
           var8Lifetime1 = this.field_s >>> uc.field_d;
           this.drawRoundedButtonFace(var10Lifetime1, var11Lifetime1, var3Lifetime1, var6Lifetime1, var5Lifetime1, var8Lifetime1, 12054, var4Lifetime1, var7Lifetime1, var2Lifetime1);
           return;
         }
-        var5Lifetime2 = bk.field_k & this.field_u;
-        var2Lifetime2 = this.field_p & bk.field_k;
+        var5Lifetime2 = PendingAccountFlagQuery.field_k & this.field_u;
+        var2Lifetime2 = this.field_p & PendingAccountFlagQuery.field_k;
         var4Lifetime2 = this.field_E;
         var3Lifetime2 = this.field_p >>> uc.field_d;
-        var7Lifetime2 = bk.field_k & this.field_N;
+        var7Lifetime2 = PendingAccountFlagQuery.field_k & this.field_N;
         var6Lifetime2 = this.field_u >>> uc.field_d;
         var10Lifetime2 = this.field_v;
         var11Lifetime2 = this.field_w;

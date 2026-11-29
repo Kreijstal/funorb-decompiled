@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mc {
+final class QuickChatAndLobbyAssets {
     static RgbSprite field_b;
     static byte[] field_a;
     private static String field_z;
@@ -10,7 +10,7 @@ final class mc {
         field_a = null;
         field_b = null;
         if (param0 <= 21) {
-          mc.clearStaticReferences((byte) -114);
+          QuickChatAndLobbyAssets.clearStaticReferences((byte) -114);
         }
     }
 

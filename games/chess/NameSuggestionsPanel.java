@@ -124,7 +124,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             }
             var4_int = stackIn_12_0;
           } else {
-            stackIn_5_0 = (ud.field_b) ? 0 : 1;
+            stackIn_5_0 = (ClientClockAndDisplaySupport.field_b) ? 0 : 1;
             var4_int = stackIn_5_0;
           }
           var5 = 0;
@@ -295,7 +295,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             }
           }
           var6Lifetime4 = 0;
-          for (var7 = 0; var7 < qa.field_e; var7++) {
+          for (var7 = 0; var7 < LobbySessionSupport.field_e; var7++) {
             var30 = RegistrationAgreementPane.field_P[var7 + 4];
             var8_array = var30;
             stackIn_155_0 = (!param1) ? 0 : -1;
@@ -351,7 +351,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                   null != il.field_b[var7]) {
                   var16Lifetime2 = il.field_b[var7][var9];
                   if (var16Lifetime2 > 0 &&
-                    var16Lifetime2 > jf.field_b) {
+                    var16Lifetime2 > ChessMenuAndNotationSupport.field_b) {
                     var11 = 1;
                   }
                   if (var16Lifetime2 != 0 &&
@@ -386,11 +386,11 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               if (var16Lifetime1 == 0 &&
                 var9 >= 0 &&
                 IndexedSpriteState.field_n != null && (!param1 ||
-                !ud.field_b)) {
+                !ClientClockAndDisplaySupport.field_b)) {
                 LobbyTabbedPanel.field_Gb = false;
                 if (null == LobbyTabbedPanel.field_Jb) {
-                  bi.field_d = new boolean[qa.field_e];
-                  LobbyTabbedPanel.field_Jb = new byte[qa.field_e];
+                  bi.field_d = new boolean[LobbySessionSupport.field_e];
+                  LobbyTabbedPanel.field_Jb = new byte[LobbySessionSupport.field_e];
                 }
                 MatchPointerControl.field_g = false;
                 for (var17_int = 0; var7 > var17_int; var17_int++) {
@@ -455,7 +455,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var21 = null;
                 if (var13 != 0) {
-                  var21 = pe.field_a;
+                  var21 = LobbyAndAccountResources.field_a;
                   var22 = var21;
                   var25 = var22;
                   var22 = var25;
@@ -464,11 +464,11 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 } else {
                   if (var10 == 0) {
                     if (var11 != 0) {
-                      var22_int = il.field_b[var7][var9] - jf.field_b;
+                      var22_int = il.field_b[var7][var9] - ChessMenuAndNotationSupport.field_b;
                       if (var22_int == 1) {
                         var21 = hm.field_a;
                       } else {
-                        var21 = MatchingFieldValidator.substituteIndexedPlaceholders(ej.field_b, new String[]{Integer.toString(var22_int)}, (byte) -119);
+                        var21 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyNoticeAndLoadingText.field_b, new String[]{Integer.toString(var22_int)}, (byte) -119);
                       }
                     }
                     if (var12 != 0) {

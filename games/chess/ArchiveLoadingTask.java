@@ -146,7 +146,7 @@ final class ArchiveLoadingTask {
             stackIn_22_0 = WhirlpoolHasher.field_c;
             return stackIn_22_0;
           }
-          if (va.isIgnoredPlayerName(param2, -19554)) {
+          if (AccountAndContactSupport.isIgnoredPlayerName(param2, -19554)) {
             stackIn_26_0 = MatchingFieldValidator.substituteIndexedPlaceholders(AccountNameAvailabilityValidator.field_n, new String[]{param2}, (byte) -42);
             return stackIn_26_0;
           }

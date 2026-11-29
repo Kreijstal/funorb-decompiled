@@ -143,7 +143,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             }
             var14Lifetime2 = stackIn_18_0;
             var15 = param5 * var62[var13] + param6 * var63[var13] + param2 * var61[var13] >> 8;
-            stackIn_20_0 = gf.field_b;
+            stackIn_20_0 = ModelResourceBase.field_b;
             if (0 <= var15) {
               stackIn_21_1 = var15;
             } else {
@@ -335,14 +335,14 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           }
           return 100;
         }
-        if (null != qa.field_c) {
-          if (!qa.field_c.ensureIndexLoaded((byte) 124)) {
+        if (null != LobbySessionSupport.field_c) {
+          if (!LobbySessionSupport.field_c.ensureIndexLoaded((byte) 124)) {
             return 14;
           }
-          if (!qa.field_c.hasGroupName(4, "")) {
+          if (!LobbySessionSupport.field_c.hasGroupName(4, "")) {
             return 29;
           }
-          if (!qa.field_c.tryLoadGroupByName("", 100)) {
+          if (!LobbySessionSupport.field_c.tryLoadGroupByName("", 100)) {
             return 29;
           }
         }

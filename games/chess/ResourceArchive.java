@@ -175,7 +175,7 @@ final class ResourceArchive {
             throw new RuntimeException("");
           }
           if (this.field_e[param3][param2] != null) {
-            var7 = jf.extractBytes(false, false, this.field_e[param3][param2]);
+            var7 = ChessMenuAndNotationSupport.extractBytes(false, false, this.field_e[param3][param2]);
             var5 = var7;
             if (var7 == null) {
               throw new RuntimeException("");
@@ -425,7 +425,7 @@ final class ResourceArchive {
             0 != param0[1] ||
             param0[2] != 0 ||
             param0[3] != 0)) {
-            var36 = jf.extractBytes(true, false, this.field_m[param3]);
+            var36 = ChessMenuAndNotationSupport.extractBytes(true, false, this.field_m[param3]);
             var26 = var36;
             var9 = var26;
             var27 = new PacketBuffer(var36);
@@ -433,7 +433,7 @@ final class ResourceArchive {
             decompiledFrameRemainder0 = false;
           }
           else {
-            var9 = jf.extractBytes(false, false, this.field_m[param3]);
+            var9 = ChessMenuAndNotationSupport.extractBytes(false, false, this.field_m[param3]);
           }
           var11 = -12 / ((49 - param1) / 41);
           try {

@@ -35,7 +35,7 @@ final class PasswordValidator extends TextFieldValidator {
             return null;
           }
           var5 = var4;
-          if (gl.hasInvalidPasswordLength(0, var5)) {
+          if (PasswordValidationSupport.hasInvalidPasswordLength(0, var5)) {
             stackIn_8_0 = LabeledWidgetContainer.field_T;
             return stackIn_8_0;
           }

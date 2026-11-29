@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ud {
+final class ClientClockAndDisplaySupport {
     static boolean field_b;
     static ScrollableLobbyPanel field_d;
     static int field_a;
@@ -16,7 +16,7 @@ final class ud {
           WeightedLruCache.field_a = var1;
           if (param0 != 2) {
             var3 = (PlatformTaskDispatcher) null;
-            ud.enumerateDisplayModes(-100, (PlatformTaskDispatcher) null);
+            ClientClockAndDisplaySupport.enumerateDisplayModes(-100, (PlatformTaskDispatcher) null);
             return var1 + cl.field_b;
           }
           return var1 + cl.field_b;
@@ -26,7 +26,7 @@ final class ud {
           return var1 + cl.field_b;
         }
         var3Lifetime1 = (PlatformTaskDispatcher) null;
-        ud.enumerateDisplayModes(-100, (PlatformTaskDispatcher) null);
+        ClientClockAndDisplaySupport.enumerateDisplayModes(-100, (PlatformTaskDispatcher) null);
         return var1 + cl.field_b;
     }
 
@@ -72,7 +72,7 @@ final class ud {
           }
           if (param0 != 624968802) {
             var8 = (PlatformTaskDispatcher) null;
-            ud.enumerateDisplayModes(42, (PlatformTaskDispatcher) null);
+            ClientClockAndDisplaySupport.enumerateDisplayModes(42, (PlatformTaskDispatcher) null);
           }
           var11 = (int[]) (var9.result);
           var10 = var11;

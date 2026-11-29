@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class th implements ui {
+final class th implements QuickChatPhraseCacheMarker {
     static int[] field_c;
     static String field_e;
     static int field_d;

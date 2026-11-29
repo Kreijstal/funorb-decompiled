@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jf {
+final class ChessMenuAndNotationSupport {
     static String field_g;
     static boolean field_a;
     static int field_b;

@@ -25,26 +25,26 @@ final class fi {
             if (null != pi.field_d.field_k) {
               pi.field_d.field_k.field_gb = false;
             }
-            ud.field_d = null;
+            ClientClockAndDisplaySupport.field_d = null;
             pi.field_d = null;
             return;
           }
-          ud.field_d = null;
+          ClientClockAndDisplaySupport.field_d = null;
           pi.field_d = null;
           return;
         }
         if (pi.field_d == null) {
-          ud.field_d = null;
+          ClientClockAndDisplaySupport.field_d = null;
           pi.field_d = null;
           return;
         }
         if (null != pi.field_d.field_k) {
           pi.field_d.field_k.field_gb = false;
-          ud.field_d = null;
+          ClientClockAndDisplaySupport.field_d = null;
           pi.field_d = null;
           return;
         }
-        ud.field_d = null;
+        ClientClockAndDisplaySupport.field_d = null;
         pi.field_d = null;
     }
 

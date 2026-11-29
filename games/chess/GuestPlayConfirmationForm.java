@@ -22,14 +22,14 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         if (param2 <= -80) {
           var5 = param3 + this.field_u;
           var6 = this.field_r + param0;
-          rb.field_b.drawParagraph(pe.field_e, 20 + var5, 20 + var6, this.field_y - 40, this.field_C - 50, 16777215, -1, 1, 0, rb.field_b.field_C);
+          rb.field_b.drawParagraph(LobbyAndAccountResources.field_e, 20 + var5, 20 + var6, this.field_y - 40, this.field_C - 50, 16777215, -1, 1, 0, rb.field_b.field_C);
           super.drawWidget(param0, param1, -90, param3);
           return;
         }
         this.field_M = (InteractiveWidget) null;
         var5Lifetime1 = param3 + this.field_u;
         var6Lifetime1 = this.field_r + param0;
-        rb.field_b.drawParagraph(pe.field_e, 20 + var5Lifetime1, 20 + var6Lifetime1, this.field_y - 40, this.field_C - 50, 16777215, -1, 1, 0, rb.field_b.field_C);
+        rb.field_b.drawParagraph(LobbyAndAccountResources.field_e, 20 + var5Lifetime1, 20 + var6Lifetime1, this.field_y - 40, this.field_C - 50, 16777215, -1, 1, 0, rb.field_b.field_C);
         super.drawWidget(param0, param1, -90, param3);
     }
 
@@ -103,7 +103,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_R.setBounds(this.field_C - (78 + 2 * var2), 34, 30, var3, this.field_y - var3 >> 1);
         this.field_M.field_p = (WidgetEventListener) (this);
         this.field_R.field_p = (WidgetEventListener) (this);
-        this.field_R.field_j = sl.field_d;
+        this.field_R.field_j = LobbyActionAndBoardResources.field_d;
         this.field_U.field_p = (WidgetEventListener) (this);
         this.field_U.field_j = MusicPatchNode.field_I;
         this.addChild(this.field_M, 95);

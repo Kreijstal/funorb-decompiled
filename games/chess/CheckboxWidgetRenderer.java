@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nd implements WidgetRenderer {
+final class CheckboxWidgetRenderer implements WidgetRenderer {
     private int field_f;
     private int field_e;
     private BitmapFont field_m;
@@ -35,14 +35,14 @@ final class nd implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        ki var11 = null;
+        ToggleCheckboxWidget var11 = null;
         try {
-          if (!(param4 instanceof ki)) {
+          if (!(param4 instanceof ToggleCheckboxWidget)) {
             stackIn_3_0 = null;
           } else {
             stackIn_3_0 = (UiWidget) (param4);
           }
-          var11 = (ki) (stackIn_3_0);
+          var11 = (ToggleCheckboxWidget) (stackIn_3_0);
           if (var11 != null) {
             param3 = param3 & var11.field_H;
           }
@@ -82,7 +82,7 @@ final class nd implements WidgetRenderer {
         }
     }
 
-    nd(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    CheckboxWidgetRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_j = 1;
         this.field_n = 1;
         try {

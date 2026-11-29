@@ -49,9 +49,9 @@ final class QuickChatParameterType {
           IntHashTable.field_g = param0;
           wk.field_e = param9;
           NetworkGameClient.field_t = -1L;
-          qa.field_e = param9.length;
+          LobbySessionSupport.field_e = param9.length;
           DelegatingCanvas.field_f = new byte[(IntHashTable.field_g + 7) / 8];
-          ud.field_b = false;
+          ClientClockAndDisplaySupport.field_b = false;
           LobbyScrollbar.field_Rb = null;
           ib.field_d = null;
           var10_int = 0;
@@ -70,7 +70,7 @@ final class QuickChatParameterType {
           LobbyInterfaceSupport.field_d.clear(-31023);
           LobbyTabbedPanel.field_Mb = new SecondaryNodeHashTable(param5);
           ModalDialogHost.field_W = -1;
-          jf.field_b = -1;
+          ChessMenuAndNotationSupport.field_b = -1;
           SecondaryNodeDeque.field_g = 0;
           cb.field_f = 0;
           if (param8.field_I == null) {

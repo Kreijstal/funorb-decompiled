@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pe {
+final class LobbyAndAccountResources {
     static String field_b;
     static PcmStreamMixer field_f;
     static String field_e;

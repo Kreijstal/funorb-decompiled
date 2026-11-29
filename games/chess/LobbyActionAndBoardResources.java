@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sl {
+final class LobbyActionAndBoardResources {
     static int field_a;
     static int field_c;
     static String field_f;
@@ -21,7 +21,7 @@ final class sl {
           field_h = null;
           return;
         }
-        sl.clearStaticReferences((byte) -67);
+        LobbyActionAndBoardResources.clearStaticReferences((byte) -67);
         field_g = null;
         field_f = null;
         field_h = null;

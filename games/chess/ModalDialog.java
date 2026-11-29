@@ -143,70 +143,70 @@ abstract class ModalDialog extends DequeWidgetContainer {
           super.drawWidget(param0, param1, -122, param3);
           return;
         }
-        if (null == ud.field_c) {
-          ud.field_c = new RgbSprite(this.field_y, this.field_C);
-          LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ud.field_c);
+        if (null == ClientClockAndDisplaySupport.field_c) {
+          ClientClockAndDisplaySupport.field_c = new RgbSprite(this.field_y, this.field_C);
+          LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ClientClockAndDisplaySupport.field_c);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(-14239, 0, 0);
           if (param2 < -80) {
             super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
             fd.restoreRasterTargetFromStack(28773);
-            ud.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
+            ClientClockAndDisplaySupport.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
             return;
           }
           discarded$4 = this.getTargetAlpha(125);
           super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
           fd.restoreRasterTargetFromStack(28773);
-          ud.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
+          ClientClockAndDisplaySupport.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
           return;
         }
-        if (this.field_y > ud.field_c.field_w) {
-          ud.field_c = new RgbSprite(this.field_y, this.field_C);
-          LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ud.field_c);
+        if (this.field_y > ClientClockAndDisplaySupport.field_c.field_w) {
+          ClientClockAndDisplaySupport.field_c = new RgbSprite(this.field_y, this.field_C);
+          LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ClientClockAndDisplaySupport.field_c);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(-14239, 0, 0);
           if (param2 < -80) {
             super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
             fd.restoreRasterTargetFromStack(28773);
-            ud.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
+            ClientClockAndDisplaySupport.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
             return;
           }
           discarded$5 = this.getTargetAlpha(125);
           super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
           fd.restoreRasterTargetFromStack(28773);
-          ud.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
+          ClientClockAndDisplaySupport.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
           return;
         }
-        if (this.field_C <= ud.field_c.field_t) {
-          LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ud.field_c);
+        if (this.field_C <= ClientClockAndDisplaySupport.field_c.field_t) {
+          LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ClientClockAndDisplaySupport.field_c);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(-14239, 0, 0);
           if (param2 < -80) {
             super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
             fd.restoreRasterTargetFromStack(28773);
-            ud.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
+            ClientClockAndDisplaySupport.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
             return;
           }
           discarded$7 = this.getTargetAlpha(125);
           super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
           fd.restoreRasterTargetFromStack(28773);
-          ud.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
+          ClientClockAndDisplaySupport.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
           return;
         }
-        ud.field_c = new RgbSprite(this.field_y, this.field_C);
-        LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ud.field_c);
+        ClientClockAndDisplaySupport.field_c = new RgbSprite(this.field_y, this.field_C);
+        LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ClientClockAndDisplaySupport.field_c);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(-14239, 0, 0);
         if (param2 < -80) {
           super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
           fd.restoreRasterTargetFromStack(28773);
-          ud.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
+          ClientClockAndDisplaySupport.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
           return;
         }
         discarded$6 = this.getTargetAlpha(125);
         super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
         fd.restoreRasterTargetFromStack(28773);
-        ud.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
+        ClientClockAndDisplaySupport.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
         return;
     }
 

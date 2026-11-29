@@ -77,7 +77,7 @@ final class rf {
         } else {
           if (MatchingFieldValidator.field_p.field_B.field_m == 0) {
             PasswordLoginCredentials.field_d.field_C = false;
-            ModalDialogHost.field_R[9] = gl.field_a;
+            ModalDialogHost.field_R[9] = PasswordValidationSupport.field_a;
           } else {
             ModalDialogHost.field_R[9] = UiWidget.field_x;
           }

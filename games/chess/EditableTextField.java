@@ -64,7 +64,7 @@ class EditableTextField extends InteractiveWidget {
             stackIn_7_1 = 0;
           }
           this.moveCaret(stackIn_7_1, (byte) 80);
-          var8_long = ud.correctedCurrentTimeMillis(2);
+          var8_long = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
           stackIn_10_1 = !(var8_long - this.field_O >= 250L);
           this.field_S = stackIn_10_1;
           if (this.field_S) {
@@ -207,7 +207,7 @@ class EditableTextField extends InteractiveWidget {
             if (this.field_Q != this.field_X) {
               var8.paintSelection((UiWidget) (this), param3, this.field_Q, param0, 122, this.field_X);
             }
-            var6 = ud.correctedCurrentTimeMillis(2);
+            var6 = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
             if (500L > (-this.field_V + var6) % 1000L) {
               var8.paintCaret(param3, this.field_Q, param0, (byte) -125, (UiWidget) (this));
             }
@@ -285,7 +285,7 @@ class EditableTextField extends InteractiveWidget {
           this.field_T = param2;
           this.setText(0, true, param0);
           this.field_W = true;
-          this.field_V = ud.correctedCurrentTimeMillis(2);
+          this.field_V = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "qn.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -311,12 +311,12 @@ class EditableTextField extends InteractiveWidget {
           }
           var3_int = 0;
           var4 = LobbyTabLayout.field_c;
-          while (var3_int < bd.field_e.length) {
+          while (var3_int < LobbyMenuAndPiecePreviewResources.field_e.length) {
             var5 = PasswordLoginCredentials.field_l[var3_int];
             if (var5 < 0) {
               var4 = var4 + MusicPatchNode.field_r;
             } else {
-              var6 = FullscreenAndMenuSupport.measureMenuTextWidth(bd.field_e[var3_int], 71, true);
+              var6 = FullscreenAndMenuSupport.measureMenuTextWidth(LobbyMenuAndPiecePreviewResources.field_e[var3_int], 71, true);
               var4 = var4 + UiWidget.field_z;
               var7 = MenuSelectionInput.field_k - (var6 >> 1);
               if (ContactListRow.isPointInsideRectangle(var4, var7 - FrameTimer.field_e, var6 + (FrameTimer.field_e << 1), param2, (fh.field_e << 1) + LoginCredentialType.field_a, 2, param1)) {
@@ -382,7 +382,7 @@ class EditableTextField extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          this.field_V = ud.correctedCurrentTimeMillis(2);
+          this.field_V = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
           if (param0 == 60) {
             return false;
           }
@@ -614,7 +614,7 @@ class EditableTextField extends InteractiveWidget {
                 this.field_Q = var6;
               }
             }
-            this.field_V = ud.correctedCurrentTimeMillis(2);
+            this.field_V = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "qn.G(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');

@@ -197,7 +197,7 @@ final class SectorCacheStore {
           if (param0 != 68) {
             SectorCacheStore.a((byte) -72, false);
           }
-          long dupTemp$0 = ud.correctedCurrentTimeMillis(param0 ^ 70);
+          long dupTemp$0 = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(param0 ^ 70);
           ta.field_t = dupTemp$0;
           GrowableIntArray.field_d = dupTemp$0;
           if (LobbyTextIconWidget.field_Gb.status != 1) {

@@ -124,7 +124,7 @@ final class QuickChatPhraseCache {
         field_d = (RgbSprite[][]) null;
     }
 
-    QuickChatPhraseCache(int param0, ResourceArchive param1, ResourceArchive param2, ui param3) {
+    QuickChatPhraseCache(int param0, ResourceArchive param1, ResourceArchive param2, QuickChatPhraseCacheMarker param3) {
         RuntimeException var5 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;

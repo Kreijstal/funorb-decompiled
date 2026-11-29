@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SoftwareModelMesh extends kk {
+final class SoftwareModelMesh extends ModelMeshBase {
     private int field_q;
     private int[] field_N;
     private int[] field_P;

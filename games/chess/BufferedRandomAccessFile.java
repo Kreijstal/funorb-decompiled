@@ -93,7 +93,7 @@ final class BufferedRandomAccessFile {
     }
 
     final static void a(int param0) {
-        ChessReplayButton.field_x = new w(ki.field_P, dc.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k);
+        ChessReplayButton.field_x = new w(ToggleCheckboxWidget.field_P, dc.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k);
         int var1 = -28 % ((param0 - 15) / 59);
     }
 

@@ -16,7 +16,7 @@ final class LobbyContextMenuController {
 
     private final boolean openPlayerReportIfRequested(int param0, int param1, int param2) {
         if (17 == param1) {
-          GzipInflater.field_h = new ReportPlayerPanel(this.field_k.field_U, this.field_k.field_wb, this.field_k.field_M, this.field_k.field_pb, param0, ki.field_P, dc.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k, this.field_i, this.field_j);
+          GzipInflater.field_h = new ReportPlayerPanel(this.field_k.field_U, this.field_k.field_wb, this.field_k.field_M, this.field_k.field_pb, param0, ToggleCheckboxWidget.field_P, dc.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k, this.field_i, this.field_j);
           return true;
         }
         if (param2 == 13563) {
@@ -306,7 +306,7 @@ final class LobbyContextMenuController {
             var8 = this.getTargetDisplayName(param0 + 106);
             var4 = var8;
             var5 = ProxySocketConnector.findFriendByName(param0 - 18, this.field_i);
-            var6 = va.isIgnoredPlayerName(this.field_i, -19554) ? 1 : 0;
+            var6 = AccountAndContactSupport.isIgnoredPlayerName(this.field_i, -19554) ? 1 : 0;
             if (var5 == null &&
               var6 == 0) {
               this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(jl.field_a, new String[]{var8}, (byte) -71), 4);
@@ -324,7 +324,7 @@ final class LobbyContextMenuController {
                 if (!NanoFrameTimer.field_o) {
                   this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(bc.field_c, new String[]{var8}, (byte) -57), 8);
                 }
-                this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(nd.field_b, new String[]{var8}, (byte) -89), 18);
+                this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(CheckboxWidgetRenderer.field_b, new String[]{var8}, (byte) -89), 18);
                 if (param1 != null) {
                   this.field_e = param1;
                   this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyWidget.field_x, new String[]{var8}, (byte) -62), 19);
@@ -387,7 +387,7 @@ final class LobbyContextMenuController {
           return;
         }
         if (null == LobbyScrollbar.field_Rb) {
-          var5 = bk.a(-118, this.field_d);
+          var5 = PendingAccountFlagQuery.findLobbyTableById(-118, this.field_d);
           if (var5 == null) {
             return;
           }
@@ -402,43 +402,43 @@ final class LobbyContextMenuController {
               if (!var5.field_Tb) {
                 return;
               }
-              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbySessionSupport.field_g, new String[]{var3}, (byte) -96), 3);
               return;
             }
             if (!var5.field_ac) {
               if (!var5.field_Tb) {
                 return;
               }
-              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbySessionSupport.field_g, new String[]{var3}, (byte) -96), 3);
               return;
             }
             if (!var5.field_Vb) {
-              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ki.field_O, new String[]{var3}, (byte) -68), 2);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ToggleCheckboxWidget.field_O, new String[]{var3}, (byte) -68), 2);
               if (!var5.field_Tb) {
                 return;
               }
-              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbySessionSupport.field_g, new String[]{var3}, (byte) -96), 3);
               return;
             }
             if (var5.field_Pb) {
-              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ki.field_O, new String[]{var3}, (byte) -68), 2);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ToggleCheckboxWidget.field_O, new String[]{var3}, (byte) -68), 2);
               if (!var5.field_Tb) {
                 return;
               }
-              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbySessionSupport.field_g, new String[]{var3}, (byte) -96), 3);
               return;
             }
             if (!var5.field_Tb) {
               return;
             }
-            this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
+            this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbySessionSupport.field_g, new String[]{var3}, (byte) -96), 3);
             return;
           }
           this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ArchiveIndex.field_d, new String[]{var3}, (byte) -46), 2);
           if (!var5.field_Tb) {
             return;
           }
-          this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
+          this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbySessionSupport.field_g, new String[]{var3}, (byte) -96), 3);
           return;
         }
     }
@@ -695,7 +695,7 @@ final class LobbyContextMenuController {
 
     LobbyContextMenuController(LobbyWidget param0, long param1, String param2, String param3, int param4, int param5, int[] param6) {
         try {
-          this.field_b = new LobbyContextMenu(bd.field_a);
+          this.field_b = new LobbyContextMenu(LobbyMenuAndPiecePreviewResources.field_a);
           this.field_j = param1;
           this.field_a = param5;
           param0.field_gb = true;

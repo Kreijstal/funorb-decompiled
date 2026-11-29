@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qa {
+final class LobbySessionSupport {
     static int field_e;
     static String field_a;
     static String field_d;

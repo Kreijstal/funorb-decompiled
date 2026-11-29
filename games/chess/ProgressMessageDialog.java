@@ -28,7 +28,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         MusicPatchPcmStream.field_t[9] = sj.field_f;
         MusicPatchPcmStream.field_t[4] = BirthDateValidator.field_h;
         MusicPatchPcmStream.field_t[19] = SingleChildWidgetContainer.field_K;
-        MusicPatchPcmStream.field_t[15] = va.field_e;
+        MusicPatchPcmStream.field_t[15] = AccountAndContactSupport.field_e;
         if (param0 == 6) {
           MusicPatchPcmStream.field_t[21] = NineSlicePanelSprites.field_b;
           MusicPatchPcmStream.field_t[7] = SecondaryNodeDequeIterator.field_e;
@@ -182,7 +182,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               var6.addActionButton(8, 101, SectorCacheStore.field_f);
             }
           } else {
-            var6.addActionButton(7, 81, ki.field_Q);
+            var6.addActionButton(7, 81, ToggleCheckboxWidget.field_Q);
           }
           this.replaceContent(var6, 70);
           return;

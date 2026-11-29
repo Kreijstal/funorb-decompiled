@@ -134,9 +134,9 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         if (param0 != 3) {
           String var2 = (String) null;
           StatefulWidgetRenderer.a((byte) 53, (String) null);
-          return bd.field_d;
+          return LobbyMenuAndPiecePreviewResources.field_d;
         }
-        return bd.field_d;
+        return LobbyMenuAndPiecePreviewResources.field_d;
     }
 
     final static void readPackedScoreRow(byte param0, PacketBuffer param1) {
@@ -157,9 +157,9 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           DualLinkNode.field_o = DualLinkNode.field_o + (var2_intLifetime1 >> 6);
           FrameTimer.field_c = FrameTimer.field_c + (param1.readUnsignedByte(-106) << 7);
           var2_intLifetime2 = param1.readUnsignedByte(-120);
-          sl.field_e = var2_intLifetime2 << 16 & 65536;
+          LobbyActionAndBoardResources.field_e = var2_intLifetime2 << 16 & 65536;
           FrameTimer.field_c = FrameTimer.field_c + (var2_intLifetime2 >> 1);
-          sl.field_e = sl.field_e + param1.readUnsignedShort(param0 ^ 674914996);
+          LobbyActionAndBoardResources.field_e = LobbyActionAndBoardResources.field_e + param1.readUnsignedShort(param0 ^ 674914996);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "nj.N(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

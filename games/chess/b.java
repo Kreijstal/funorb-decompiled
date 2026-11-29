@@ -66,7 +66,7 @@ final class b {
               scanLoop1: while (true) {
                 if (var19.length <= var12) {
                   if (var11 == 0 &&
-                    qa.field_e != param3) {
+                    LobbySessionSupport.field_e != param3) {
                     break scanLoop1;
                   }
                   var8_int = 0;
