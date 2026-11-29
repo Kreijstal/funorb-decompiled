@@ -106,7 +106,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var10 = this.getUnalignedTextOriginX(param3, param4, var9, (byte) 78);
             var11 = this.getTextOriginY(param3, false, param1) + Math.max(0, var8.field_g);
             var12 = this.getTextOriginY(param3, false, param1) + Math.min(this.getTextAreaHeight(param2 ^ 2, param3), Math.min(var8.field_e, var14.field_c.length <= 1 + var7 ? var8.field_e : var13.field_c[var7 + 1].field_g));
-            ModalDialog.a((byte) 97, param4 + param3.field_m, param3.field_j + param1, param3.field_t + param3.field_m + param4, param3.field_x + param1 + param3.field_j);
+            ModalDialog.pushIntersectedRasterClip((byte) 97, param4 + param3.field_m, param3.field_j + param1, param3.field_t + param3.field_m + param4, param3.field_x + param1 + param3.field_j);
             IndexedSpriteState.field_f.drawRasterLine((byte) -67, var11, var12, var10, this.field_m, var10);
             MidiPcmStream.popRasterState(param2 + 4095);
           }
@@ -173,7 +173,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int var12Lifetime1;
         var13 = SolKnight.field_L ? 1 : 0;
         try {
-          ModalDialog.a((byte) 97, param6.field_m + param0, param1 + param6.field_j, param6.field_m + (param0 + param6.field_t), param6.field_j + param1 + param6.field_x);
+          ModalDialog.pushIntersectedRasterClip((byte) 97, param6.field_m + param0, param1 + param6.field_j, param6.field_m + (param0 + param6.field_t), param6.field_j + param1 + param6.field_x);
           var9_int = this.getTextAreaWidth(param2 ^ -268, param6);
           if (param2 != -3) {
             var14 = (UiWidget) null;
@@ -266,7 +266,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var10 = var18.getLineIndexForTextOffset((byte) -106, var8);
             var11 = var18.getLineIndexForTextOffset((byte) -121, var9);
-            ModalDialog.a((byte) 97, param5 + param1.field_m, param4 + param1.field_j, param1.field_m + param5 + param1.field_t, param1.field_x + (param1.field_j + param4));
+            ModalDialog.pushIntersectedRasterClip((byte) 97, param5 + param1.field_m, param4 + param1.field_j, param1.field_m + param5 + param1.field_t, param1.field_x + (param1.field_j + param4));
             for (var12 = var10; var12 <= var11; var12++) {
               var13 = var17.field_c[var12];
               if (~var12 == ~var10) {

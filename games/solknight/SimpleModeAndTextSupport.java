@@ -85,7 +85,7 @@ final class SimpleModeAndTextSupport {
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean advanceStartupAssetLoading(byte param0) {
         MouseAndDialogRasterState var2;
         int var3;
         MouseAndDialogRasterState var4;

@@ -17,7 +17,7 @@ final class KeyQueueAndTickInterval {
         if (param0 < 9) {
           return;
         }
-        AccountTimeoutAndPooledRecords.a(-104);
+        AccountTimeoutAndPooledRecords.pollAccountDialogResult(-104);
     }
 
     final static void b(byte param0, int param1) {
@@ -49,11 +49,11 @@ final class KeyQueueAndTickInterval {
     final static void a(boolean param0, int param1, Sprite[] param2, int param3, int param4, BitmapFont param5, int param6, int param7, int param8, Sprite[] param9, int param10, int param11, BitmapFont param12, int param13, boolean param14) {
         try {
           Sprite[] var16 = (Sprite[]) null;
-          ValidationStatusWidget.a(param1, 0, param4, param12, param7, FrameTimer.field_c, 480, InputFieldPainterAndLoginFactory.field_b, param13, param9, param3, (byte) -111, (Sprite[]) null, MenuAndCacheResources.field_d, param8, param11, param6, param5, 0, param10, param2);
+          ValidationStatusWidget.configureMenuThemeFromSprites(param1, 0, param4, param12, param7, FrameTimer.field_c, 480, InputFieldPainterAndLoginFactory.field_b, param13, param9, param3, (byte) -111, (Sprite[]) null, MenuAndCacheResources.field_d, param8, param11, param6, param5, 0, param10, param2);
           if (param0) {
             KeyQueueAndTickInterval.clearFrameAndMenuState((byte) 72);
           }
-          IntrusiveDequeIterator.a(param14, (byte) 66);
+          IntrusiveDequeIterator.initializeFullscreenOverlay(param14, (byte) 66);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "ta.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ',' + param10 + ',' + param11 + ',' + (param12 != null ? "{...}" : "null") + ',' + param13 + ',' + param14 + ')');
         }

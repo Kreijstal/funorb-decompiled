@@ -15,11 +15,11 @@ final class CanvasRenderAndLoginPrefill {
         return (LoginIdentifier) null;
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void presentGameFrame(int param0, java.awt.Canvas param1) {
         try {
           if (param0 != 20753) {
             java.awt.Canvas var3 = (java.awt.Canvas) null;
-            CanvasRenderAndLoginPrefill.a(-65, (java.awt.Canvas) null);
+            CanvasRenderAndLoginPrefill.presentGameFrame(-65, (java.awt.Canvas) null);
           }
           if (LevelIntroAndArchiveRecord.field_i == 11) {
             AccountServiceResult.a((byte) -128);

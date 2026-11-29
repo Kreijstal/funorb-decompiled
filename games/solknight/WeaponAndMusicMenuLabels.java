@@ -5,7 +5,7 @@ final class WeaponAndMusicMenuLabels {
     static String field_b;
     static String field_a;
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void clearSessionCookieAndReload(int param0, java.applet.Applet param1) {
         try {
           MusicPatchEnvelope.writeAppletSessionCookie(param1, "", -3603);
           AccountResponseAndMenuMessages.reloadAppletPage(param1, 63);

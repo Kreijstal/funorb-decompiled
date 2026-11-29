@@ -63,7 +63,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           if (0 == var6) {
             if (LoginCredentialType.field_b > 0) {
               if (12 == LoginCredentialType.field_b) {
-                LoginIdentifier.a(true, 2, 256);
+                LoginIdentifier.playScaledSoundEffect(true, 2, 256);
               }
               LoginCredentialType.field_b = LoginCredentialType.field_b - 1;
             } else {
@@ -71,21 +71,21 @@ final class RadialSelectorWidget extends InteractiveWidget {
                 FullscreenFocusCanvas.field_b == 0 ||
                 !(0 > ClientException.field_b)) {
                 if (SectorCacheStore.field_h != 1) {
-                  LoginIdentifier.a(!param0, 3, 256);
+                  LoginIdentifier.playScaledSoundEffect(!param0, 3, 256);
                 } else {
-                  LoginIdentifier.a(!param0, 3, 128);
+                  LoginIdentifier.playScaledSoundEffect(!param0, 3, 128);
                 }
                 LoginCredentialType.field_b = 25;
                 if (SectorCacheStore.field_h > 0) {
                   LoginCredentialType.field_b = 13;
                 }
                 if (2 > SectorCacheStore.field_h) {
-                  AchievementSubmissionQueueSupport.a(0, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5, var3 * 128 / var5);
+                  AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(0, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5, var3 * 128 / var5);
                 } else {
                   var6 = var3 * 128 / var5;
                   var7 = 128 * var4 / var5;
-                  AchievementSubmissionQueueSupport.a(0, (ProgressMessageDialog.field_sb << 4) + var6, -var7 + (FrameTimer.field_b << 4), (byte) -6, var7, var6);
-                  AchievementSubmissionQueueSupport.a(0, -var6 + (ProgressMessageDialog.field_sb << 4), var7 + (FrameTimer.field_b << 4), (byte) -6, var7, var6);
+                  AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(0, (ProgressMessageDialog.field_sb << 4) + var6, -var7 + (FrameTimer.field_b << 4), (byte) -6, var7, var6);
+                  AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(0, -var6 + (ProgressMessageDialog.field_sb << 4), var7 + (FrameTimer.field_b << 4), (byte) -6, var7, var6);
                 }
               }
             }
@@ -93,7 +93,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
             if (var6 == 2) {
               if (LoginCredentialType.field_b > 0) {
                 if (LoginCredentialType.field_b == 12) {
-                  LoginIdentifier.a(true, 2, 256);
+                  LoginIdentifier.playScaledSoundEffect(true, 2, 256);
                 }
                 LoginCredentialType.field_b = LoginCredentialType.field_b - 1;
               } else {
@@ -101,21 +101,21 @@ final class RadialSelectorWidget extends InteractiveWidget {
                   0 == FullscreenFocusCanvas.field_b) ||
                   !(ClientException.field_b < 0))) {
                   if (SectorCacheStore.field_h != 1) {
-                    LoginIdentifier.a(true, 8, 256);
+                    LoginIdentifier.playScaledSoundEffect(true, 8, 256);
                   } else {
-                    LoginIdentifier.a(true, 8, 128);
+                    LoginIdentifier.playScaledSoundEffect(true, 8, 128);
                   }
                   LoginCredentialType.field_b = 37;
                   if (0 < SectorCacheStore.field_h) {
                     LoginCredentialType.field_b = 18;
                   }
                   if (SectorCacheStore.field_h < 2) {
-                    AchievementSubmissionQueueSupport.a(1, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 32 / var5, 32 * var3 / var5);
+                    AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(1, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 32 / var5, 32 * var3 / var5);
                   } else {
                     var6 = 32 * (var4 + var3) / var5;
                     var7 = (-var3 + var4) * 32 / var5;
-                    AchievementSubmissionQueueSupport.a(1, (ProgressMessageDialog.field_sb << 4) + var6 * 4, -(var7 * 4) + (FrameTimer.field_b << 4), (byte) -6, var7, var6);
-                    AchievementSubmissionQueueSupport.a(1, (ProgressMessageDialog.field_sb << 4) + var7 * 4, (FrameTimer.field_b << 4) + 4 * var6, (byte) -6, var6, -var7);
+                    AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(1, (ProgressMessageDialog.field_sb << 4) + var6 * 4, -(var7 * 4) + (FrameTimer.field_b << 4), (byte) -6, var7, var6);
+                    AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(1, (ProgressMessageDialog.field_sb << 4) + var7 * 4, (FrameTimer.field_b << 4) + 4 * var6, (byte) -6, var6, -var7);
                   }
                 }
               }
@@ -125,7 +125,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
               case 1:
                 if (0 < LoginCredentialType.field_b) {
                   if (LoginCredentialType.field_b == 12) {
-                    LoginIdentifier.a(!param0, 2, 256);
+                    LoginIdentifier.playScaledSoundEffect(!param0, 2, 256);
                   }
                   LoginCredentialType.field_b = LoginCredentialType.field_b - 1;
                   break;
@@ -135,17 +135,17 @@ final class RadialSelectorWidget extends InteractiveWidget {
                   0 > ClientException.field_b) {
                   break;
                 }
-                LoginIdentifier.a(true, 15, 256);
+                LoginIdentifier.playScaledSoundEffect(true, 15, 256);
                 LoginCredentialType.field_b = 50;
                 if (SectorCacheStore.field_h > 0) {
                   LoginCredentialType.field_b = 25;
                 }
-                AchievementSubmissionQueueSupport.a(2, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 96 / var5, var3 * 96 / var5);
+                AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(2, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 96 / var5, var3 * 96 / var5);
                 break;
               case 3:
                 if (LoginCredentialType.field_b > 0) {
                   if (12 == LoginCredentialType.field_b) {
-                    LoginIdentifier.a(true, 2, 256);
+                    LoginIdentifier.playScaledSoundEffect(true, 2, 256);
                   }
                   LoginCredentialType.field_b = LoginCredentialType.field_b - 1;
                   break;
@@ -155,12 +155,12 @@ final class RadialSelectorWidget extends InteractiveWidget {
                   ClientException.field_b < 0) {
                   break;
                 }
-                LoginIdentifier.a(true, 10, 256);
+                LoginIdentifier.playScaledSoundEffect(true, 10, 256);
                 LoginCredentialType.field_b = 75;
                 if (SectorCacheStore.field_h > 0) {
                   LoginCredentialType.field_b = 37;
                 }
-                AchievementSubmissionQueueSupport.a(3, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 96 / var5, var3 * 96 / var5);
+                AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(3, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 96 / var5, var3 * 96 / var5);
                 break;
               case 4:
                 if (LoginCredentialType.field_b > 0) {
@@ -171,18 +171,18 @@ final class RadialSelectorWidget extends InteractiveWidget {
                     ClientException.field_b < 0) {
                     break;
                   }
-                  LoginIdentifier.a(true, 11, 256);
+                  LoginIdentifier.playScaledSoundEffect(true, 11, 256);
                   LoginCredentialType.field_b = 8;
                   if (SectorCacheStore.field_h >= 0) {
-                    AchievementSubmissionQueueSupport.a(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 256 / var5, var3 * 256 / var5);
+                    AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 256 / var5, var3 * 256 / var5);
                   }
                   if (SectorCacheStore.field_h >= 1) {
-                    AchievementSubmissionQueueSupport.a(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, 256 * var4 / var5 - var3 * 32 / var5, 256 * var3 / var5 + var4 * 32 / var5);
-                    AchievementSubmissionQueueSupport.a(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, 256 * var4 / var5 + 32 * var3 / var5, -(var4 * 32 / var5) + var3 * 256 / var5);
+                    AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, 256 * var4 / var5 - var3 * 32 / var5, 256 * var3 / var5 + var4 * 32 / var5);
+                    AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, 256 * var4 / var5 + 32 * var3 / var5, -(var4 * 32 / var5) + var3 * 256 / var5);
                   }
                   if (2 <= SectorCacheStore.field_h) {
-                    AchievementSubmissionQueueSupport.a(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, 192 * var4 / var5 - 48 * var3 / var5, 192 * var3 / var5 + var4 * 48 / var5);
-                    AchievementSubmissionQueueSupport.a(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, 192 * var4 / var5 + 48 * var3 / var5, -(48 * var4 / var5) + 192 * var3 / var5);
+                    AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, 192 * var4 / var5 - 48 * var3 / var5, 192 * var3 / var5 + var4 * 48 / var5);
+                    AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, 192 * var4 / var5 + 48 * var3 / var5, -(48 * var4 / var5) + 192 * var3 / var5);
                   }
                 }
                 break;
@@ -196,9 +196,9 @@ final class RadialSelectorWidget extends InteractiveWidget {
                   ClientException.field_b < 0) {
                   break;
                 }
-                LoginIdentifier.a(true, 5, 256);
+                LoginIdentifier.playScaledSoundEffect(true, 5, 256);
                 LoginCredentialType.field_b = 8;
-                AchievementSubmissionQueueSupport.a(5, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, (128 - SectorCacheStore.field_h * 32) * var4 / var5, (128 - 32 * SectorCacheStore.field_h) * var3 / var5);
+                AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(5, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, (128 - SectorCacheStore.field_h * 32) * var4 / var5, (128 - 32 * SectorCacheStore.field_h) * var3 / var5);
                 break;
               default:
                 break;
@@ -208,7 +208,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
                     0 == FullscreenFocusCanvas.field_b ||
                     !(ClientException.field_b < 0)) {
                     LoginCredentialType.field_b = 175;
-                    LoginIdentifier.a(true, 19, 256);
+                    LoginIdentifier.playScaledSoundEffect(true, 19, 256);
                   }
                 } else {
                   LoginCredentialType.field_b = LoginCredentialType.field_b - 4;
@@ -218,13 +218,13 @@ final class RadialSelectorWidget extends InteractiveWidget {
                 }
                 if (LoginCredentialType.field_b >= 46 &&
                   LoginCredentialType.field_b < 54) {
-                  LoginIdentifier.a(!param0, 20, 256);
+                  LoginIdentifier.playScaledSoundEffect(!param0, 20, 256);
                 }
                 if (LoginCredentialType.field_b > 0) {
                   if (LoginCredentialType.field_b >= 50) {
                     break;
                   }
-                  AchievementSubmissionQueueSupport.a(7, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5, var3 * 128 / var5);
+                  AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(7, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5, var3 * 128 / var5);
                 }
                 break;
               case 6:
@@ -235,7 +235,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
                     LoginCredentialType.field_b == 20 ||
                     LoginCredentialType.field_b == 30 ||
                     LoginCredentialType.field_b == 40) {
-                    LoginIdentifier.a(!param0, 18, 256);
+                    LoginIdentifier.playScaledSoundEffect(!param0, 18, 256);
                   }
                 }
                 if (LoginCredentialType.field_b <= 0 && (LoginCredentialType.field_c == 1 &&
@@ -246,8 +246,8 @@ final class RadialSelectorWidget extends InteractiveWidget {
                 if (LoginCredentialType.field_b == 90 ||
                   LoginCredentialType.field_b == 70 ||
                   LoginCredentialType.field_b == 50) {
-                  LoginIdentifier.a(true, 17, 256);
-                  AchievementSubmissionQueueSupport.a(6, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5, var3 * 128 / var5);
+                  LoginIdentifier.playScaledSoundEffect(true, 17, 256);
+                  AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(6, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5, var3 * 128 / var5);
                 }
                 if (80 == LoginCredentialType.field_b ||
                   LoginCredentialType.field_b == 60 ||
@@ -255,9 +255,9 @@ final class RadialSelectorWidget extends InteractiveWidget {
                   (LoginCredentialType.field_b == 55 ||
                   LoginCredentialType.field_b == 70 ||
                   85 == LoginCredentialType.field_b)) {
-                  LoginIdentifier.a(true, 17, 256);
-                  AchievementSubmissionQueueSupport.a(6, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5 + var3 * 64 / var5, var3 * 128 / var5 - var4 * 64 / var5);
-                  AchievementSubmissionQueueSupport.a(6, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5 - var3 * 64 / var5, var4 * 64 / var5 + 128 * var3 / var5);
+                  LoginIdentifier.playScaledSoundEffect(true, 17, 256);
+                  AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(6, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5 + var3 * 64 / var5, var3 * 128 / var5 - var4 * 64 / var5);
+                  AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(6, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5 - var3 * 64 / var5, var4 * 64 / var5 + 128 * var3 / var5);
                 }
                 if (LoginCredentialType.field_b == 50) {
                   if (SectorCacheStore.field_h != 2) {

@@ -66,7 +66,7 @@ final class SpriteBackedWidgetStyle {
                 ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
                 return false;
               }
-              if (30000L >= GameApplet.b(-1)) {
+              if (30000L >= GameApplet.getElapsedClientMillis(-1)) {
                 return false;
               }
               ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
@@ -108,7 +108,7 @@ final class SpriteBackedWidgetStyle {
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.field_c) {
-            param0.a(90, param4, param1, param5, param2);
+            param0.paintWidgetStyle(90, param4, param1, param5, param2);
             param0.resetStyleValues(36);
           }
           if (null != this.field_k) {
@@ -186,7 +186,7 @@ final class SpriteBackedWidgetStyle {
         return this;
     }
 
-    final void a(int param0, int param1, int param2, StatefulWidgetTheme param3, UiWidget param4) {
+    final void paintWidgetStyle(int param0, int param1, int param2, StatefulWidgetTheme param3, UiWidget param4) {
         BitmapFont stackIn_18_0 = null;
         String stackIn_18_1 = null;
         int stackIn_19_2 = 0;
@@ -357,7 +357,7 @@ final class SpriteBackedWidgetStyle {
           param0.field_d = this.field_d;
           if (param1 != 2) {
             UiWidget var4 = (UiWidget) null;
-            this.a(-90, 43, 73, (StatefulWidgetTheme) null, (UiWidget) null);
+            this.paintWidgetStyle(-90, 43, 73, (StatefulWidgetTheme) null, (UiWidget) null);
           }
           param0.field_l = this.field_l;
           param0.field_g = this.field_g;

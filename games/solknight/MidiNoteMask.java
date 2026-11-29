@@ -167,7 +167,7 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static void g(int param0) {
+    final static void drawLogoMeshes(int param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;
@@ -269,8 +269,8 @@ final class MidiNoteMask extends IntrusiveNode {
             for (var18 = 0; var18 < 3; var18++) {
               AccountFeedbackAndFrameHistory.field_e[var18] = AccountFeedbackAndFrameHistory.field_e[var18] + LoginFieldRenderer.field_v[var15][var18];
             }
-            LoginIdentifier.a(var17Lifetime1, false, WidgetThemeDefinition.field_m, AccountFeedbackAndFrameHistory.field_e, true, false, 5);
-            SectorCacheStore.a((byte) 77, var12Lifetime1, var14, var9Lifetime1, var17Lifetime1, var13Lifetime1, var8Lifetime1, var7Lifetime1);
+            LoginIdentifier.projectMeshAndBucketFaces(var17Lifetime1, false, WidgetThemeDefinition.field_m, AccountFeedbackAndFrameHistory.field_e, true, false, 5);
+            SectorCacheStore.drawLitMesh((byte) 77, var12Lifetime1, var14, var9Lifetime1, var17Lifetime1, var13Lifetime1, var8Lifetime1, var7Lifetime1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

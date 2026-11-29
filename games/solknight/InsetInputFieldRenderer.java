@@ -113,7 +113,7 @@ class InsetInputFieldRenderer extends DefaultTextWidgetRenderer {
             RichTextWidget.field_P.flushAndMarkDrainCheck();
             FullscreenCanvasState.field_j = param3;
             if (null != FullscreenCanvasState.field_j) {
-              NameSuggestionsPanel.field_I.a(param0, FullscreenCanvasState.field_j, true);
+              NameSuggestionsPanel.field_I.startMidiTrack(param0, FullscreenCanvasState.field_j, true);
             }
           }
           return;

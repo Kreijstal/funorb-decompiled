@@ -10,7 +10,7 @@ final class RegistrationAndArchiveErrorText {
     public static void clearRegistrationAndArchiveText(byte param0) {
         if (param0 != 113) {
           Sprite var2 = (Sprite) null;
-          RegistrationAndArchiveErrorText.a(false, (Sprite) null, 11);
+          RegistrationAndArchiveErrorText.unpackShieldSprite(false, (Sprite) null, 11);
         }
         field_a = null;
         field_d = null;
@@ -18,7 +18,7 @@ final class RegistrationAndArchiveErrorText {
         field_b = null;
     }
 
-    final static Sprite a(boolean param0, Sprite param1, int param2) {
+    final static Sprite unpackShieldSprite(boolean param0, Sprite param1, int param2) {
         int incrementValue$4 = 0;
         int incrementValue$5 = 0;
         int incrementValue$2 = 0;

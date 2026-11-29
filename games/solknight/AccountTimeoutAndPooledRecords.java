@@ -14,7 +14,7 @@ final class AccountTimeoutAndPooledRecords {
         field_b = null;
     }
 
-    final static int a(int param0) {
+    final static int pollAccountDialogResult(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -36,7 +36,7 @@ final class AccountTimeoutAndPooledRecords {
           }
           if (LevelResultsAndNameSuggestionResources.field_b != -1) {
             var2 = LevelResultsAndNameSuggestionResources.field_b;
-            PlayfieldAndMenuResources.a(-1, true);
+            PlayfieldAndMenuResources.setAccountDialogResult(-1, true);
             stackIn_7_0 = var2;
             return stackIn_7_0;
           }

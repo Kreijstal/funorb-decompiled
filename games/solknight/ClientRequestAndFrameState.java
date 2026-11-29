@@ -50,7 +50,7 @@ final class ClientRequestAndFrameState extends IntrusiveNode {
         }
     }
 
-    final static boolean b(boolean param0) {
+    final static boolean isLegacyMenuOpen(boolean param0) {
         if (param0) {
           field_s = -117L;
           return FullscreenAndAccountMenuResources.field_b;

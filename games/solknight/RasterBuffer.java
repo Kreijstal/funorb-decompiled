@@ -33,7 +33,7 @@ abstract class RasterBuffer {
 
     abstract void drawImage(int param0, int param1, int param2, java.awt.Graphics param3);
 
-    final static void a(int param0, String param1) {
+    final static void updateTooltipState(int param0, String param1) {
         int stackIn_17_0 = 0;
         RuntimeException stackIn_45_0 = null;
         StringBuilder stackIn_45_1 = null;
@@ -100,7 +100,7 @@ abstract class RasterBuffer {
           }
           if (param0 < 122) {
             var4 = (String) null;
-            RasterBuffer.a(95, (String) null);
+            RasterBuffer.updateTooltipState(95, (String) null);
           }
           StandardContentDialog.field_ib = param1;
           if (NetworkGameClient.field_u &&

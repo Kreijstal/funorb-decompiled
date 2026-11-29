@@ -8,7 +8,7 @@ class DualLinkNode extends IntrusiveNode {
     DualLinkNode secondaryNext;
     DualLinkNode secondaryPrevious;
 
-    final static WidgetThemeDefinition b(boolean param0) {
+    final static WidgetThemeDefinition getSharedWidgetTheme(boolean param0) {
         if (param0) {
           field_j = (String) null;
         }

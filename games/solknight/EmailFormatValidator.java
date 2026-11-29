@@ -134,7 +134,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(FullscreenCanvasState param0, int param1, byte param2) {
+    final static void writeListRequest(FullscreenCanvasState param0, int param1, byte param2) {
         BitPacketBuffer var3 = OutgoingPacketAndAccountPromptState.field_c;
         if (param2 != 46) {
           return;

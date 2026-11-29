@@ -62,7 +62,7 @@ final class SaveResultsPromptAndUiResources {
               var5.position = 0;
               AccountRequestState.field_e = PendingScoreSubmission.field_i;
               SingleChildWidgetContainer.a(InheritableWidgetStyle.field_s, (byte) 22, SecondaryNodeHashTable.field_f, ProgressMessageDialog.field_jb, OutgoingPacketAndAccountPromptState.field_c);
-              AccountFeedbackAndFrameHistory.a(param1 + 37, -1);
+              AccountFeedbackAndFrameHistory.flushOutgoingPackets(param1 + 37, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
@@ -104,7 +104,7 @@ final class SaveResultsPromptAndUiResources {
           LevelResultsAndNameSuggestionResources.field_c = new ThreePieceFrameSprites(param0);
           GameAssetsAndFrameTimerState.field_b = param2;
           FrameHistoryAndPlayfieldResources.field_b = param3;
-          PendingAchievementNotice.a(33);
+          PendingAchievementNotice.drawOverlayFrameAndLabels(33);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "ai.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

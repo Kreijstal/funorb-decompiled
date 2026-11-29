@@ -8,7 +8,7 @@ final class FullscreenAndPlanetResources {
     static String[] field_d;
     static int field_a;
 
-    final static void a(int param0, int param1, String[] param2, boolean param3, int param4, java.applet.Applet param5) {
+    final static void loadMembershipOfferParameters(int param0, int param1, String[] param2, boolean param3, int param4, java.applet.Applet param5) {
         int var7 = 0;
         String var6 = null;
         int var8 = 0;
@@ -81,14 +81,14 @@ final class FullscreenAndPlanetResources {
         field_b = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean hasActiveGameConnection(int param0) {
         if (param0 != 60) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          FullscreenAndPlanetResources.a(-96, -50, (String[]) null, true, -119, (java.applet.Applet) null);
+          FullscreenAndPlanetResources.loadMembershipOfferParameters(-96, -50, (String[]) null, true, -119, (java.applet.Applet) null);
           if (null == MouseWheelInput.field_d) {
             return false;
           }
-          if (AccountRequestState.field_e.a(80)) {
+          if (AccountRequestState.field_e.permitsGameConnection(80)) {
             return true;
           }
           return false;
@@ -96,7 +96,7 @@ final class FullscreenAndPlanetResources {
         if (null == MouseWheelInput.field_d) {
           return false;
         }
-        if (AccountRequestState.field_e.a(80)) {
+        if (AccountRequestState.field_e.permitsGameConnection(80)) {
           return true;
         }
         return false;

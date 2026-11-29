@@ -248,7 +248,7 @@ final class BufferedSocket implements Runnable {
         this(param0, param1, 5000);
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int hitTestAccountChoices(int param0, int param1, int param2) {
         if (null == GameApplet.field_j) {
           return -1;
         }
@@ -447,7 +447,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static int c(int param0) {
+    final static int pollOverlaySelection(int param0) {
         int stackIn_29_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -498,7 +498,7 @@ final class BufferedSocket implements Runnable {
             var4 = ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1) - LoginRetryAndKeyboardState.field_f;
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (0 >= var6) {
-              MenuAndCacheResources.a(true, true, 5);
+              MenuAndCacheResources.showGameOverlay(true, true, 5);
               var3 = 2;
             }
           }

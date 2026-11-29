@@ -40,7 +40,7 @@ final class FullscreenCanvasState extends IntrusiveNode {
           }
           var4_int = param2.getGroupIdByName(120, param3);
           var5 = param2.getFileIdByName(param1, -1, var4_int);
-          stackIn_4_0 = WidgetContainer.a(10, param2, var5, var4_int);
+          stackIn_4_0 = WidgetContainer.loadIndexedSpriteFramesById(10, param2, var5, var4_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -32,7 +32,7 @@ final class AccountAndGameInputState {
             var2 = (FinalScoreAndPlayfieldState) (RegistrationTextAndFrameState.field_j.nextBackward(-78));
           }
           if (param0 >= -48) {
-            AccountAndGameInputState.a(false, -78);
+            AccountAndGameInputState.drawPlanetAndPlayfieldBackground(false, -78);
           }
           if (PendingAchievementNotice.field_j != null) {
             var2Lifetime1 = (FinalScoreAndPlayfieldState) (PendingAchievementNotice.field_j.beginBackward((byte) 51));
@@ -80,7 +80,7 @@ final class AccountAndGameInputState {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void drawPlanetAndPlayfieldBackground(boolean param0, int param1) {
         int var2;
         int var3;
         int var4;
@@ -111,14 +111,14 @@ final class AccountAndGameInputState {
           if (param1 == 7) {
             return;
           }
-          AccountAndGameInputState.b(true);
+          AccountAndGameInputState.submitHighscoreIfNeeded(true);
           return;
         }
         if (DirectByteStorage.field_d != 0 &&
           DirectByteStorage.field_d % 10 >= 5) {
           FullscreenAndPlanetResources.field_e[ClientProtocolPhaseAndLevelState.field_b].drawSilhouette(var2 - FullscreenAndPlanetResources.field_e[ClientProtocolPhaseAndLevelState.field_b].field_q / 2, var3 - FullscreenAndPlanetResources.field_e[ClientProtocolPhaseAndLevelState.field_b].field_r / 2, 16777215);
         } else {
-          FullscreenAndPlanetResources.field_e[ClientProtocolPhaseAndLevelState.field_b].a(128, var3, 90, 0, var2);
+          FullscreenAndPlanetResources.field_e[ClientProtocolPhaseAndLevelState.field_b].drawRotatedScaled(128, var3, 90, 0, var2);
         }
         var4Lifetime1 = ClientProtocolPhaseAndLevelState.field_b << 3;
         var5 = -1;
@@ -193,9 +193,9 @@ final class AccountAndGameInputState {
             if (var5 > 7) {
               var5 = 7;
             }
-            MenuPainterAndWeaponResources.field_e[var4Lifetime1 + var5].a(128, -SingleChildWidgetContainer.field_E + ProgressMessageDialog.field_sb, 119, InheritableWidgetStyle.field_t, 320 + (-ArchiveSource.field_c + FrameTimer.field_b));
+            MenuPainterAndWeaponResources.field_e[var4Lifetime1 + var5].drawRotatedScaled(128, -SingleChildWidgetContainer.field_E + ProgressMessageDialog.field_sb, 119, InheritableWidgetStyle.field_t, 320 + (-ArchiveSource.field_c + FrameTimer.field_b));
             if (param1 != 7) {
-              AccountAndGameInputState.b(true);
+              AccountAndGameInputState.submitHighscoreIfNeeded(true);
             }
             return;
           }
@@ -255,11 +255,11 @@ final class AccountAndGameInputState {
         if (var5 > 7) {
           var5 = 7;
         }
-        MenuPainterAndWeaponResources.field_e[var4Lifetime1 + var5].a(128, -SingleChildWidgetContainer.field_E + ProgressMessageDialog.field_sb, 119, InheritableWidgetStyle.field_t, 320 + (-ArchiveSource.field_c + FrameTimer.field_b));
+        MenuPainterAndWeaponResources.field_e[var4Lifetime1 + var5].drawRotatedScaled(128, -SingleChildWidgetContainer.field_E + ProgressMessageDialog.field_sb, 119, InheritableWidgetStyle.field_t, 320 + (-ArchiveSource.field_c + FrameTimer.field_b));
         if (param1 == 7) {
           return;
         }
-        AccountAndGameInputState.b(true);
+        AccountAndGameInputState.submitHighscoreIfNeeded(true);
         return;
     }
 
@@ -316,7 +316,7 @@ final class AccountAndGameInputState {
         return var3Lifetime1;
     }
 
-    final static void b(boolean param0) {
+    final static void submitHighscoreIfNeeded(boolean param0) {
         if (!param0) {
           return;
         }

@@ -36,7 +36,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static boolean g(byte param0) {
+    final static boolean refreshProgressDialogTimeout(byte param0) {
         if (param0 != -94) {
           field_W = (String) null;
         }

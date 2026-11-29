@@ -208,7 +208,7 @@ final class ViewportSizingController {
         this.field_p = DualLinkNode.field_h;
         this.field_i.resizeViewport(param0, this.field_n, this.field_d);
         BitPacketBuffer.field_p = false;
-        FullscreenFocusCanvas var2 = MusicPatchEnvelope.a(this.field_d, 0, DialogPhaseAndAppletAudioState.field_c, this.field_n, (byte) -81, 0);
+        FullscreenFocusCanvas var2 = MusicPatchEnvelope.createFullscreenFocusCanvas(this.field_d, 0, DialogPhaseAndAppletAudioState.field_c, this.field_n, (byte) -81, 0);
         if (var2 == null) {
           this.restoreWindowedSize(false);
         }
@@ -226,7 +226,7 @@ final class ViewportSizingController {
           RasterProjectionTables.syncRasterClip();
           SoftwareRasterizer.clearRaster();
           BufferedSocket.field_h = 0;
-          MidiNoteMask.g(101);
+          MidiNoteMask.drawLogoMeshes(101);
           var2 = var1.copy();
           var3 = 0;
           if (param0 != 28) {

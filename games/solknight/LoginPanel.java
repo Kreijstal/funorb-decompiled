@@ -349,7 +349,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
               if (param3 == this.field_D) {
                 if (!this.field_E) {
                   if (this.field_H) {
-                    GuestPlayConfirmationForm.a((byte) -82);
+                    GuestPlayConfirmationForm.showGuestPlayConfirmation((byte) -82);
                   } else {
                     IntrusiveNodeHashTable.switchToAccountMenu((byte) -13);
                   }

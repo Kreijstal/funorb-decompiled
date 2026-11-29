@@ -11,7 +11,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     static Sprite field_Y;
     private FieldValidator field_U;
 
-    final static void i(int param0) {
+    final static void markAppletStartup(int param0) {
         LoginCredentialType.setAppletStartupMarker(ContactListEntry.getActiveApplet(-74), (byte) -83);
         if (param0 != 918092705) {
           ValidationStatusWidget.a(41, false, 105);
@@ -332,12 +332,12 @@ final class ValidationStatusWidget extends RichTextWidget {
         field_T = null;
     }
 
-    final static void a(byte param0, int param1, boolean param2) {
+    final static void selectMusicTrack(byte param0, int param1, boolean param2) {
         Throwable decompiledCaughtException = null;
         Object var3 = null;
         var3 = RichTextWidget.field_P;
         synchronized (var3) {
-          FullscreenFocusCanvas.a(StripedProgressWidget.field_M[param1], param0 + 182, param2);
+          FullscreenFocusCanvas.playMusicTrack(StripedProgressWidget.field_M[param1], param0 + 182, param2);
           RadialSelectorWidget.field_K = PendingScoreSubmission.field_o[param1];
           LoginCipherSeedState.applyScaledAudioVolume((byte) -122);
         }
@@ -351,7 +351,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (param0 >= 14) {
           return null;
         }
-        ValidationStatusWidget.i(109);
+        ValidationStatusWidget.markAppletStartup(109);
         return null;
     }
 
@@ -422,7 +422,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static void a(int param0, int param1, int param2, BitmapFont param3, int param4, int param5, int param6, int param7, int param8, Sprite[] param9, int param10, byte param11, Sprite[] param12, int param13, int param14, int param15, int param16, BitmapFont param17, int param18, int param19, Sprite[] param20) {
+    final static void configureMenuThemeFromSprites(int param0, int param1, int param2, BitmapFont param3, int param4, int param5, int param6, int param7, int param8, Sprite[] param9, int param10, byte param11, Sprite[] param12, int param13, int param14, int param15, int param16, BitmapFont param17, int param18, int param19, Sprite[] param20) {
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -437,9 +437,9 @@ final class ValidationStatusWidget extends RichTextWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          PendingAchievementNotice.a(param8, param0, param5, param15, param3, new ThreePieceFrameSprites(param20), param10, param18, param16, param13, param14, -111, param17, param1, param6, param7, new ThreePieceFrameSprites(param12), param4, new ThreePieceFrameSprites(param9), param2, param19);
+          PendingAchievementNotice.configureMenuTheme(param8, param0, param5, param15, param3, new ThreePieceFrameSprites(param20), param10, param18, param16, param13, param14, -111, param17, param1, param6, param7, new ThreePieceFrameSprites(param12), param4, new ThreePieceFrameSprites(param9), param2, param19);
           if (param11 >= -59) {
-            ValidationStatusWidget.i(112);
+            ValidationStatusWidget.markAppletStartup(112);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -486,9 +486,9 @@ final class ValidationStatusWidget extends RichTextWidget {
           ProxyAuthenticationRequiredException.clearGlobalInputListener((byte) -15);
           MenuInputAndSpriteSupport.clearMouseListenerReference(-117);
           AchievementSubmissionQueueSupport.closeArchiveAndCacheServices(param0);
-          if (FullscreenAndPlanetResources.a(60)) {
+          if (FullscreenAndPlanetResources.hasActiveGameConnection(60)) {
             OutgoingPacketAndAccountPromptState.field_c.writeCipheredByte(1, -2147483648);
-            AccountFeedbackAndFrameHistory.a(0, 0);
+            AccountFeedbackAndFrameHistory.flushOutgoingPackets(0, 0);
           }
           ClientClockAndMusicLoadingText.closeActiveGameConnection(param0);
           return;
@@ -497,9 +497,9 @@ final class ValidationStatusWidget extends RichTextWidget {
         ProxyAuthenticationRequiredException.clearGlobalInputListener((byte) -15);
         MenuInputAndSpriteSupport.clearMouseListenerReference(-117);
         AchievementSubmissionQueueSupport.closeArchiveAndCacheServices(param0);
-        if (FullscreenAndPlanetResources.a(60)) {
+        if (FullscreenAndPlanetResources.hasActiveGameConnection(60)) {
           OutgoingPacketAndAccountPromptState.field_c.writeCipheredByte(1, -2147483648);
-          AccountFeedbackAndFrameHistory.a(0, 0);
+          AccountFeedbackAndFrameHistory.flushOutgoingPackets(0, 0);
         }
         ClientClockAndMusicLoadingText.closeActiveGameConnection(param0);
     }
@@ -560,7 +560,7 @@ final class ValidationStatusWidget extends RichTextWidget {
 
     final static void d(boolean param0) {
         if (!param0) {
-          ValidationStatusWidget.i(16);
+          ValidationStatusWidget.markAppletStartup(16);
         }
     }
 

@@ -4,7 +4,7 @@
 final class AccountRequestPhaseState {
     static ClientProtocolPhaseAndLevelState field_a;
 
-    final static void a(int param0, int param1) {
+    final static void checkStartupPhaseArgument(int param0, int param1) {
         if (param0 != 50) {
           throw new IllegalArgumentException();
         }

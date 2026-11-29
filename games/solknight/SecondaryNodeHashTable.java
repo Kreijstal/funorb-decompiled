@@ -22,16 +22,16 @@ final class SecondaryNodeHashTable {
           if (!(var1_int <= LoginCredentialType.field_a)) {
             LoginCredentialType.field_a = var1_int;
           }
-          LevelIntroAndArchiveRecord.a(32, new int[]{0, 3, 12, 13, 4, 2, 14, 11}, 460, (byte) -127, 150, 0, 180);
-          LevelIntroAndArchiveRecord.a(32, new int[]{1, 12, 13, 3, 7}, 288, (byte) 95, 155, 1, 50);
-          LevelIntroAndArchiveRecord.a(37, new int[]{15, 5}, 440, (byte) 23, 0, 2, 200);
-          LevelIntroAndArchiveRecord.a(37, new int[]{15, 5}, 512, (byte) -128, 406, 3, 260);
-          LevelIntroAndArchiveRecord.a(37, new int[]{6}, 468, (byte) 1, 430, 4, 30);
-          LevelIntroAndArchiveRecord.a(37, new int[]{17}, 440, (byte) -128, 370, 5, 200);
-          LevelIntroAndArchiveRecord.a(37, new int[]{18}, 440, (byte) -127, 200, 6, 200);
-          LevelIntroAndArchiveRecord.a(37, new int[]{2, 5}, 498, (byte) -127, 400, 7, 260);
-          LevelIntroAndArchiveRecord.a(28, new int[]{15, 16}, 446, (byte) 98, 200, 8, 194);
-          LevelIntroAndArchiveRecord.a(28, new int[]{19, 5}, 288, (byte) -128, 400, 9, 50);
+          LevelIntroAndArchiveRecord.configureMenuItemsAndLayout(32, new int[]{0, 3, 12, 13, 4, 2, 14, 11}, 460, (byte) -127, 150, 0, 180);
+          LevelIntroAndArchiveRecord.configureMenuItemsAndLayout(32, new int[]{1, 12, 13, 3, 7}, 288, (byte) 95, 155, 1, 50);
+          LevelIntroAndArchiveRecord.configureMenuItemsAndLayout(37, new int[]{15, 5}, 440, (byte) 23, 0, 2, 200);
+          LevelIntroAndArchiveRecord.configureMenuItemsAndLayout(37, new int[]{15, 5}, 512, (byte) -128, 406, 3, 260);
+          LevelIntroAndArchiveRecord.configureMenuItemsAndLayout(37, new int[]{6}, 468, (byte) 1, 430, 4, 30);
+          LevelIntroAndArchiveRecord.configureMenuItemsAndLayout(37, new int[]{17}, 440, (byte) -128, 370, 5, 200);
+          LevelIntroAndArchiveRecord.configureMenuItemsAndLayout(37, new int[]{18}, 440, (byte) -127, 200, 6, 200);
+          LevelIntroAndArchiveRecord.configureMenuItemsAndLayout(37, new int[]{2, 5}, 498, (byte) -127, 400, 7, 260);
+          LevelIntroAndArchiveRecord.configureMenuItemsAndLayout(28, new int[]{15, 16}, 446, (byte) 98, 200, 8, 194);
+          LevelIntroAndArchiveRecord.configureMenuItemsAndLayout(28, new int[]{19, 5}, 288, (byte) -128, 400, 9, 50);
           for (var2_int = 0; IntrusiveNode.field_f.length > var2_int; var2_int++) {
             IntrusiveNode.field_f[var2_int] = false;
           }
@@ -240,7 +240,7 @@ final class SecondaryNodeHashTable {
         }
     }
 
-    final static void b(int param0) {
+    final static void snapshotPointerInput(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         var1 = MidiNoteMask.field_j;

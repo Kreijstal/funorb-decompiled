@@ -43,7 +43,7 @@ abstract class ModalDialog extends WidgetContainer {
         return false;
     }
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4) {
+    final static void pushIntersectedRasterClip(byte param0, int param1, int param2, int param3, int param4) {
         ByteArrayPoolSupport.pushRasterState((byte) 91);
         if (param0 == 97) {
           SoftwareRasterizer.intersectClip(param1, param2, param3, param4);
@@ -73,7 +73,7 @@ abstract class ModalDialog extends WidgetContainer {
         int var2Lifetime1;
         int var3Lifetime1;
         if (param0 != 1784) {
-          ModalDialog.a((byte) -47, 114, 13, 107, 118);
+          ModalDialog.pushIntersectedRasterClip((byte) -47, 114, 13, 107, 118);
           var2 = this.getTargetAlpha((byte) -104);
           var3 = -this.field_I + var2;
           if (var3 > 0) {

@@ -28,7 +28,7 @@ final class PendingScoreSubmission extends IntrusiveNode {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void recordAccountValidationReply(boolean param0, int param1) {
         MenuPainterAndWeaponResources.field_h.recordValidationResponse(param0, (byte) -75);
         if (param1 > -104) {
           PendingScoreSubmission.clearStaticReferences(false);
@@ -37,7 +37,7 @@ final class PendingScoreSubmission extends IntrusiveNode {
 
     final static boolean a(int param0) {
         if (param0 != 34) {
-          PendingScoreSubmission.a(true, 85);
+          PendingScoreSubmission.recordAccountValidationReply(true, 85);
           if (10 > LevelIntroAndArchiveRecord.field_i) {
             return false;
           }

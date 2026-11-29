@@ -11,17 +11,17 @@ final class FullscreenAndScoreMenuState {
     static String field_f;
     static String field_d;
 
-    final static void b(int param0) {
-        IndexedSpriteState.field_f = DualLinkNode.b(false);
+    final static void initializeAccountDialogManager(int param0) {
+        IndexedSpriteState.field_f = DualLinkNode.getSharedWidgetTheme(false);
         AccountControlsAndOrbCoinResources.field_b = new ModalDialogHost();
         PacketBitMaskTable.a(true, 24574, true);
         if (param0 != -13408) {
           String var2 = (String) null;
-          FullscreenAndScoreMenuState.a(113, 57, (String[]) null, (String) null);
+          FullscreenAndScoreMenuState.handleAccountLookupResponse(113, 57, (String[]) null, (String) null);
         }
     }
 
-    final static void a(int param0, int param1, String[] param2, String param3) {
+    final static void handleAccountLookupResponse(int param0, int param1, String[] param2, String param3) {
         RuntimeException var4 = null;
         int var5 = 0;
         String var6 = null;
@@ -37,7 +37,7 @@ final class FullscreenAndScoreMenuState {
         try {
           if (param1 > -99) {
             var6 = (String) null;
-            FullscreenAndScoreMenuState.a(4, 59, (String[]) null, (String) null);
+            FullscreenAndScoreMenuState.handleAccountLookupResponse(4, 59, (String[]) null, (String) null);
           }
           ComboAndScoreRowState.field_o = Archive.field_d;
           if (255 != param0) {

@@ -68,7 +68,7 @@ final class MainMenuSpriteAndAccountReset {
         }
     }
 
-    final static void a(int param0) {
+    final static void clearMeshFaceDepthBuckets(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;

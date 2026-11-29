@@ -9,7 +9,7 @@ final class ClientProtocolPhaseAndLevelState {
     static String[] field_a;
     static int field_b;
 
-    final static AppletInputAndLoginRandomState a(int param0, byte param1) {
+    final static AppletInputAndLoginRandomState queueAchievementStatusRequest(int param0, byte param1) {
         AppletInputAndLoginRandomState var2 = new AppletInputAndLoginRandomState();
         ReconnectAndVictoryState.field_a.addFirst(var2, -7044);
         if (param1 >= 66) {
@@ -59,7 +59,7 @@ final class ClientProtocolPhaseAndLevelState {
         field_c = null;
     }
 
-    final static int a(int param0, boolean param1) {
+    final static int lookupSineByAngleIndex(int param0, boolean param1) {
         if (param1) {
           ClientProtocolPhaseAndLevelState.clearStaticReferences((byte) -33);
           return RasterProjectionTables.field_c[2047 & param0];
@@ -103,7 +103,7 @@ final class ClientProtocolPhaseAndLevelState {
         AlphaWidgetContainer.field_I[8] = ContentTransitionDialog.field_X[0];
     }
 
-    final boolean a(int param0) {
+    final boolean permitsGameConnection(int param0) {
         if (param0 != 80) {
           return false;
         }

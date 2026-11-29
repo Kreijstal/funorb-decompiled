@@ -6,7 +6,7 @@ final class MenuAndAccountFlowState {
     static int[] field_b;
     static boolean field_a;
 
-    final static void a(int param0, String[] param1, int param2, String param3) {
+    final static void handleUsernameResponse(int param0, String[] param1, int param2, String param3) {
         String[] var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;
@@ -68,7 +68,7 @@ final class MenuAndAccountFlowState {
     public static void clearAccountFlowResources(boolean param0) {
         if (!param0) {
           String var2 = (String) null;
-          MenuAndAccountFlowState.a(-18, (String[]) null, -68, (String) null);
+          MenuAndAccountFlowState.handleUsernameResponse(-18, (String[]) null, -68, (String) null);
           field_b = null;
           return;
         }

@@ -126,12 +126,12 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         }
     }
 
-    final static int a(int param0, int param1, boolean param2, boolean param3) {
+    final static int pollGuestAccountDialog(int param0, int param1, boolean param2, boolean param3) {
         if (param2) {
           GuestPlayConfirmationForm.h(70);
-          return AccountTimeoutAndPooledRecords.a(-69);
+          return AccountTimeoutAndPooledRecords.pollAccountDialogResult(-69);
         }
-        return AccountTimeoutAndPooledRecords.a(-69);
+        return AccountTimeoutAndPooledRecords.pollAccountDialogResult(-69);
     }
 
     public final void onWidgetActivated(int param0, int param1, int param2, InteractiveWidget param3, boolean param4) {
@@ -173,7 +173,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         }
     }
 
-    final static void a(byte param0) {
+    final static void showGuestPlayConfirmation(byte param0) {
         ContentTransitionDialog.field_cb.replaceContent(-3399, new GuestPlayConfirmationForm());
         if (param0 > -31) {
           Sprite var2 = (Sprite) null;

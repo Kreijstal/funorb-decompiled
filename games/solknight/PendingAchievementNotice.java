@@ -141,7 +141,7 @@ final class PendingAchievementNotice extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void drawOverlayFrameAndLabels(int param0) {
         int var1 = SpriteBackedWidgetStyle.b((byte) -37);
         int var2 = AlternateUsernameLoginCredentials.getPopupMenuHeight((byte) -76);
         LevelResultsAndNameSuggestionResources.field_c.a(false, var1 + (FrameHistoryAndPlayfieldResources.field_b << 1), -GameAssetsAndFrameTimerState.field_b + DropTargetWidgetContainer.field_J, (GameAssetsAndFrameTimerState.field_b << 1) + var2, ValidationStatusWidget.field_ab - FrameHistoryAndPlayfieldResources.field_b);
@@ -288,7 +288,7 @@ final class PendingAchievementNotice extends IntrusiveNode {
         this.field_h = param0;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, BitmapFont param4, ThreePieceFrameSprites param5, int param6, int param7, int param8, int param9, int param10, int param11, BitmapFont param12, int param13, int param14, int param15, ThreePieceFrameSprites param16, int param17, ThreePieceFrameSprites param18, int param19, int param20) {
+    final static void configureMenuTheme(int param0, int param1, int param2, int param3, BitmapFont param4, ThreePieceFrameSprites param5, int param6, int param7, int param8, int param9, int param10, int param11, BitmapFont param12, int param13, int param14, int param15, ThreePieceFrameSprites param16, int param17, ThreePieceFrameSprites param18, int param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

@@ -73,7 +73,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
             stackIn_5_0 = null;
           }
           var10 = (InteractiveWidget) (stackIn_5_0);
-          ModalDialog.a((byte) 97, param3 + param4.field_m, param1 + param4.field_j, param3 + param4.field_m + param4.field_t, param4.field_x + (param4.field_j + param1));
+          ModalDialog.pushIntersectedRasterClip((byte) 97, param3 + param4.field_m, param1 + param4.field_j, param3 + param4.field_m + param4.field_t, param4.field_x + (param4.field_j + param1));
           if (var10 != null) {
             param2 = param2 & var10.field_B;
           }
@@ -112,7 +112,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
               var14.applyStyleOverrides(this.field_w, param3, param4, -2147483648, param1, this);
             }
           }
-          this.field_w.a(108, param1, param3, this, param4);
+          this.field_w.paintWidgetStyle(108, param1, param3, this, param4);
           MidiPcmStream.popRasterState(4096);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -233,9 +233,9 @@ final class WidgetThemeDefinition {
           this.field_d = 3;
           this.field_q = 3;
           this.field_l = 15658734;
-          var4.createStateStyle((byte) -80, 0).withStyleColor(-126, 15658734).setFrameSprites(LoginIdentifier.a(8947848, 10066329, 120, 7829367), (byte) 119);
-          var4.createStateStyle((byte) -68, 1).setFrameSprites(LoginIdentifier.a(11184810, 10066329, 114, 13421772), (byte) 119);
-          var4.createStateStyle((byte) -39, 3).setFrameSprites(LoginIdentifier.a(8947848, 7829367, 93, 10066329), (byte) 119).setTextTopInset(1, -119).setTextLeftInset(1, (byte) 85);
+          var4.createStateStyle((byte) -80, 0).withStyleColor(-126, 15658734).setFrameSprites(LoginIdentifier.createMenuFrameSprites(8947848, 10066329, 120, 7829367), (byte) 119);
+          var4.createStateStyle((byte) -68, 1).setFrameSprites(LoginIdentifier.createMenuFrameSprites(11184810, 10066329, 114, 13421772), (byte) 119);
+          var4.createStateStyle((byte) -39, 3).setFrameSprites(LoginIdentifier.createMenuFrameSprites(8947848, 7829367, 93, 10066329), (byte) 119).setTextTopInset(1, -119).setTextLeftInset(1, (byte) 85);
           var5 = new Sprite[9];
           var17 = new ArgbSprite(32, 32);
           var19 = var17;
@@ -257,7 +257,7 @@ final class WidgetThemeDefinition {
           discarded$1 = new TextLabelFramePainter(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetTheme();
           var18.copyStyleTo(var8, 6935);
-          var8.createStateStyle((byte) -56, 0).setFrameSprites(LoginIdentifier.a(15658734, 7829367, 126, 10066329), (byte) 119).withStyleColor(-120, 1118481).setTextColor(-1, 256);
+          var8.createStateStyle((byte) -56, 0).setFrameSprites(LoginIdentifier.createMenuFrameSprites(15658734, 7829367, 126, 10066329), (byte) 119).withStyleColor(-120, 1118481).setTextColor(-1, 256);
           var8.createStateStyle((byte) -85, 4).setResolveBaseStyle(0, true).setFrameSprites(var5, (byte) 119);
           this.field_h = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];

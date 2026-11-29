@@ -72,7 +72,7 @@ final class BitPacketBuffer extends PacketBuffer {
           AccountMenuPainter.a(100);
           if (0 < param3.field_j &&
             param3.field_k != null) {
-            MainMenuSpriteAndAccountReset.a(0);
+            MainMenuSpriteAndAccountReset.clearMeshFaceDepthBuckets(0);
           }
           BitCountAndViewportState.field_c = 0;
           var8 = 0;
@@ -386,7 +386,7 @@ final class BitPacketBuffer extends PacketBuffer {
     final static void showReconnectDialog(int param0) {
         try {
           int var1_int = 32 % ((param0 - 41) / 53);
-          RegistrationAndAchievementState.a((byte) -35);
+          RegistrationAndAchievementState.resetAccountRequestState((byte) -35);
           RegistrationAndAchievementState.field_b = true;
           KeyQueueAndTickInterval.field_b = true;
           AccountControlsAndOrbCoinResources.field_b.closeAllDialogs(1);

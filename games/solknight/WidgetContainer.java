@@ -74,7 +74,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static IndexedSprite[] a(int param0, Archive param1, int param2, int param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(int param0, Archive param1, int param2, int param3) {
         RuntimeException var4 = null;
         java.applet.Applet var5 = null;
         IndexedSprite[] stackIn_6_0 = null;
@@ -567,7 +567,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void a(int param0) {
+    final static void readServerDisplayName(int param0) {
         ArchiveSourceManager.field_g = AlphaWidgetContainer.field_N.readString(92);
         if (param0 > -100) {
           return;

@@ -43,7 +43,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               }
               this.field_q = param3;
               if (param3 != null) {
-                this.field_v.a(false, param3, true);
+                this.field_v.startMidiTrack(false, param3, true);
                 this.configureSynthesizer((byte) -71, this.field_v, param4, param5);
               }
             } else {
@@ -52,7 +52,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               }
               this.field_n = param3;
               if (param3 != null) {
-                this.field_r.a(false, param3, true);
+                this.field_r.startMidiTrack(false, param3, true);
                 this.configureSynthesizer((byte) -113, this.field_r, param4, param5);
               }
             }
@@ -91,7 +91,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
             if (param3 != null) {
               stackIn_50_0 = this.field_r;
               stackIn_51_1 = !(param2);
-              ((MidiPcmStream) (Object) stackIn_50_0).a(stackIn_51_1, param3, true);
+              ((MidiPcmStream) (Object) stackIn_50_0).startMidiTrack(stackIn_51_1, param3, true);
               this.configureSynthesizer((byte) -84, this.field_r, param4, param5);
             }
             this.field_s = param0;
@@ -104,7 +104,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           if (param3 != null) {
             stackIn_42_0 = this.field_v;
             stackIn_43_1 = !(param2);
-            ((MidiPcmStream) (Object) stackIn_42_0).a(stackIn_43_1, param3, true);
+            ((MidiPcmStream) (Object) stackIn_42_0).startMidiTrack(stackIn_43_1, param3, true);
             this.configureSynthesizer((byte) -95, this.field_v, param4, param5);
           }
           this.field_s = -param0;

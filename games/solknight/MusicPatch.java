@@ -15,7 +15,7 @@ final class MusicPatch extends IntrusiveNode {
     int field_j;
     short[] field_s;
 
-    final static int a(String param0, int param1, boolean param2, boolean param3, String param4, int param5) {
+    final static int advanceAccountLoginHandshake(String param0, int param1, boolean param2, boolean param3, String param4, int param5) {
         try {
           int stackIn_6_0 = 0;
           int stackIn_31_0 = 0;
@@ -62,7 +62,7 @@ final class MusicPatch extends IntrusiveNode {
               OutgoingPacketAndAccountPromptState.field_c.position = 0;
               OutgoingPacketAndAccountPromptState.field_c.writeByte(param5 ^ -121, 14);
               OutgoingPacketAndAccountPromptState.field_c.writeByte(-127, MouseWheelInput.field_a.getCredentialType(77).field_e);
-              AccountFeedbackAndFrameHistory.a(param5 + 0, -1);
+              AccountFeedbackAndFrameHistory.flushOutgoingPackets(param5 + 0, -1);
               AccountRequestState.field_e = ViewportSizingController.field_s;
             }
             if (AccountRequestState.field_e == ViewportSizingController.field_s &&
@@ -81,7 +81,7 @@ final class MusicPatch extends IntrusiveNode {
               SpriteBackedWidgetStyle.fillIncomingPacketBuffer(54, 8)) {
               ModalDialogHost.field_H = AlphaWidgetContainer.field_N.readLong(10526);
               AlphaWidgetContainer.field_N.position = 0;
-              ProgressMessageDialog.a(-25776, param2, param1, MouseWheelInput.field_a, param3);
+              ProgressMessageDialog.writeLoginPacket(-25776, param2, param1, MouseWheelInput.field_a, param3);
               AccountRequestState.field_e = UiWidget.field_o;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -205,7 +205,7 @@ final class MusicPatch extends IntrusiveNode {
             }
             if (null == MouseWheelInput.field_d) {
               if (ClientClockAndMusicLoadingText.field_c) {
-                if (GameApplet.b(-1) > 30000L) {
+                if (GameApplet.getElapsedClientMillis(-1) > 30000L) {
                   DiskArchiveRequest.field_v = UsernameLoginCredentials.field_d;
                 } else {
                   DiskArchiveRequest.field_v = AgeValidator.field_j;

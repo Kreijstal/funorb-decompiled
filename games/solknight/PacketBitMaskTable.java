@@ -9,13 +9,13 @@ final class PacketBitMaskTable {
     final static void a(boolean param0, int param1, boolean param2) {
         if (param1 != 24574) {
           field_a = (int[]) null;
-          AccountReplyAndRasterState.a(param2, 17072, param0, (String) null);
+          AccountReplyAndRasterState.showInitialLoginDialog(param2, 17072, param0, (String) null);
           return;
         }
-        AccountReplyAndRasterState.a(param2, 17072, param0, (String) null);
+        AccountReplyAndRasterState.showInitialLoginDialog(param2, 17072, param0, (String) null);
     }
 
-    final int a(int param0) {
+    final int size(int param0) {
         int var2;
         DualLinkNode var3;
         int var4;
@@ -34,7 +34,7 @@ final class PacketBitMaskTable {
           }
           return var2;
         }
-        this.c(127);
+        this.removeTailNode(127);
         var3Lifetime1 = this.field_b.secondaryPrevious;
         while (var3Lifetime1 != this.field_b) {
           var2++;
@@ -47,7 +47,7 @@ final class PacketBitMaskTable {
         return var2;
     }
 
-    final DualLinkNode c(int param0) {
+    final DualLinkNode removeTailNode(int param0) {
         if (param0 != 0) {
           return (DualLinkNode) null;
         }
@@ -76,7 +76,7 @@ final class PacketBitMaskTable {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearPacketBitMasks(byte param0) {
         if (param0 != -113) {
           PacketBitMaskTable.a(true, -54, false);
           field_a = null;
@@ -85,7 +85,7 @@ final class PacketBitMaskTable {
         field_a = null;
     }
 
-    final static String a(String param0, String param1, String param2, boolean param3) {
+    final static String replaceAllTextOccurrences(String param0, String param1, String param2, boolean param3) {
         int var4 = 0;
         int var5 = 0;
         String stackIn_7_0 = null;
@@ -140,7 +140,7 @@ final class PacketBitMaskTable {
         return (DualLinkNode) null;
     }
 
-    final DualLinkNode b(int param0) {
+    final DualLinkNode nextIterationNode(int param0) {
         DualLinkNode var2 = null;
         DualLinkNode var2Lifetime1;
         if (param0 != -1) {

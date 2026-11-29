@@ -11,7 +11,7 @@ abstract class MouseWheelInput {
 
     abstract void detach(java.awt.Component param0, int param1);
 
-    final static boolean a(int[] param0, int param1) {
+    final static boolean pollIncomingGamePacket(int[] param0, int param1) {
         int var5_int = 0;
         int var6 = 0;
         int stackIn_21_0 = 0;
@@ -155,7 +155,7 @@ abstract class MouseWheelInput {
             stackIn_4_0 = SolKnight.field_D;
             return stackIn_4_0;
           }
-          var4 = AgeValidator.d((byte) -30);
+          var4 = AgeValidator.listClientParameterTypes((byte) -30);
           var5 = 0;
           while (true) {
             if (var5 >= var4.length) {

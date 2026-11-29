@@ -6,7 +6,7 @@ final class LoginIdentifier {
     private String field_c;
     private boolean field_a;
 
-    final static LeaderboardTable a(int param0, int param1, byte param2, int param3, int param4) {
+    final static LeaderboardTable findOrRequestHighscoreTable(int param0, int param1, byte param2, int param3, int param4) {
         LeaderboardTable var5 = null;
         int var6 = 0;
         LeaderboardTable stackIn_9_0 = null;
@@ -54,7 +54,7 @@ final class LoginIdentifier {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void playScaledSoundEffect(boolean param0, int param1, int param2) {
         try {
           SocketConnector.playSoundEffectAtDefaultSettings((byte) -76, SpriteBackedWidgetStyle.field_b[param1], PendingScoreSubmission.field_l[param1] * param2 >> 9);
           if (!param0) {
@@ -65,7 +65,7 @@ final class LoginIdentifier {
         }
     }
 
-    final static void a(StarSpritesAndAccountText param0, boolean param1, int[] param2, int[] param3, boolean param4, boolean param5, int param6) {
+    final static void projectMeshAndBucketFaces(StarSpritesAndAccountText param0, boolean param1, int[] param2, int[] param3, boolean param4, boolean param5, int param6) {
         int stackIn_56_0 = 0;
         int stackIn_56_1 = 0;
         int stackIn_65_0 = 0;
@@ -301,13 +301,13 @@ final class LoginIdentifier {
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3) {
+    final static Sprite[] createMenuFrameSprites(int param0, int param1, int param2, int param3) {
         RuntimeException var4 = null;
         Sprite[] stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 < 4) {
-            LoginIdentifier.b(-114);
+            LoginIdentifier.clearLoginIdentifierSupportReference(-114);
           }
           stackIn_4_0 = SocketConnector.a(param0, -8591, 1, param3, param1);
           return stackIn_4_0;
@@ -335,13 +335,13 @@ final class LoginIdentifier {
         }
     }
 
-    final String a(int param0) {
+    final String getIdentifierText(int param0) {
         RuntimeException var2 = null;
         String stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= 34) {
-            LoginIdentifier.a((StarSpritesAndAccountText) null, false, (int[]) null, (int[]) null, false, false, -8);
+            LoginIdentifier.projectMeshAndBucketFaces((StarSpritesAndAccountText) null, false, (int[]) null, (int[]) null, false, false, -8);
           }
           stackIn_4_0 = this.field_c;
           return stackIn_4_0;
@@ -356,11 +356,11 @@ final class LoginIdentifier {
         this(param0, false);
     }
 
-    public static void b(int param0) {
+    public static void clearLoginIdentifierSupportReference(int param0) {
         try {
           field_b = null;
           if (param0 != -694484242) {
-            LoginIdentifier.a(-113, -50, (byte) 55, 27, -105);
+            LoginIdentifier.findOrRequestHighscoreTable(-113, -50, (byte) 55, 27, -105);
           }
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "mb.G(" + param0 + ')');

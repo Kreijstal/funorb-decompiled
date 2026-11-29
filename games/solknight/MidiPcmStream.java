@@ -463,7 +463,7 @@ final class MidiPcmStream extends PcmStream {
         field_n = null;
     }
 
-    final static void f(int param0) {
+    final static void applyQueuedKeyboardChanges(int param0) {
         int var2 = 0;
         int var4 = 0;
         Throwable decompiledCaughtException = null;
@@ -939,7 +939,7 @@ final class MidiPcmStream extends PcmStream {
             this.field_H.saveTrackPosition(var2);
             if (this.field_H.isDone()) {
               if (null != this.field_m) {
-                this.a(this.field_R, this.field_m, true);
+                this.startMidiTrack(this.field_R, this.field_m, true);
                 this.advanceMidiEvents(false);
                 return;
               }
@@ -1024,7 +1024,7 @@ final class MidiPcmStream extends PcmStream {
     final synchronized void setMasterVolume(int param0, int param1) {
         this.field_q = param1;
         if (param0 != 1349013231) {
-          MidiPcmStream.f(13);
+          MidiPcmStream.applyQueuedKeyboardChanges(13);
         }
     }
 
@@ -1185,7 +1185,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final synchronized void a(boolean param0, MusicTrack param1, boolean param2) {
+    final synchronized void startMidiTrack(boolean param0, MusicTrack param1, boolean param2) {
         try {
           this.startTrack(113, param2, param0, param1);
         } catch (RuntimeException runtimeException) {

@@ -9,7 +9,7 @@ final class AccountLinkButton extends InteractiveWidget {
     private GrowableIntArray field_M;
     int field_L;
 
-    final int b(int param0, int param1) {
+    final int getSliderTickPosition(int param0, int param1) {
         int var3 = 0 / ((-49 - param1) / 44);
         if (param0 < 0) {
           return -1;
@@ -28,7 +28,7 @@ final class AccountLinkButton extends InteractiveWidget {
         field_J = null;
     }
 
-    final static AccountValidationResult a(String param0, boolean param1) {
+    final static AccountValidationResult createAccountValidationResult(String param0, boolean param1) {
         RuntimeException var2 = null;
         AccountValidationResult stackIn_2_0 = null;
         AccountValidationResult stackIn_4_0 = null;
@@ -57,7 +57,7 @@ final class AccountLinkButton extends InteractiveWidget {
         }
     }
 
-    final int a(int param0) {
+    final int getSliderRange(int param0) {
         if (param0 != -3) {
           return 14;
         }
@@ -126,7 +126,7 @@ final class AccountLinkButton extends InteractiveWidget {
         }
     }
 
-    final int i(int param0) {
+    final int getSliderTickCount(int param0) {
         int var2 = 4 / ((19 - param0) / 61);
         return this.field_M.size(110);
     }

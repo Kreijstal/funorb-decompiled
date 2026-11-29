@@ -62,7 +62,7 @@ final class MenuScreen {
                 if (var5 == 16) {
                   if (this.field_f.hasSelectionActivationEvent(0)) {
                     PacketBuffer.switchMenuScreen(param0, 9, -128);
-                    LoginIdentifier.a(true, 14, 256);
+                    LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                   }
                 } else {
                   if (var5 != 14) {
@@ -70,20 +70,20 @@ final class MenuScreen {
                       if (!(!this.field_f.hasSelectionActivationEvent(0))) {
                         PacketBuffer.switchMenuScreen(param0, 4, param1 - 2774);
                         MenuAndAccountFlowState.field_c = this.field_d;
-                        LoginIdentifier.a(true, 14, 256);
+                        LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                       }
                       break regionExit1;
                     }
                     if (6 == var5) {
                       if (this.field_f.hasSelectionActivationEvent(0)) {
                         PacketBuffer.switchMenuScreen(param0, MenuAndAccountFlowState.field_c, param1 - 2775);
-                        LoginIdentifier.a(true, 14, 256);
+                        LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                       }
                     } else {
                       if (var5 == 2) {
                         if (!(!this.field_f.hasSelectionActivationEvent(0))) {
                           PacketBuffer.switchMenuScreen(param0, 2, -127);
-                          LoginIdentifier.a(true, 14, 256);
+                          LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                         }
                         break regionExit1;
                       }
@@ -96,10 +96,10 @@ final class MenuScreen {
                           ResultsAndAccountStatusState.field_b = FinalScoreAndPlayfieldState.field_k;
                           DialogLayoutAndTextState.field_c = 0;
                           if (ClientProtocolPhaseAndLevelState.field_b == 4) {
-                            ValidationStatusWidget.a((byte) -96, 2, true);
+                            ValidationStatusWidget.selectMusicTrack((byte) -96, 2, true);
                           }
                           if (ClientProtocolPhaseAndLevelState.field_b == 7) {
-                            ValidationStatusWidget.a((byte) -96, 3, true);
+                            ValidationStatusWidget.selectMusicTrack((byte) -96, 3, true);
                           }
                           DirectByteStorage.field_d = 0;
                           ImageProducerRasterBuffer.field_m = 0;
@@ -117,7 +117,7 @@ final class MenuScreen {
                             FullscreenStatusDialog.field_W[var5 + 1] = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(720, EmailLoginCredentials.field_g, (byte) 83);
                           }
                           PacketBuffer.switchMenuScreen(param0, -1, -128);
-                          LoginIdentifier.a(true, 14, 256);
+                          LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                         }
                         break regionExit1;
                       }
@@ -129,7 +129,7 @@ final class MenuScreen {
                           FrameHistoryAndPlayfieldResources.field_e = true;
                           InsetInputFieldRenderer.field_p = -1;
                           if (!UsernameLoginCredentials.isGuestSessionMode(param1 ^ 2988)) {
-                            AccountAndGameInputState.b(true);
+                            AccountAndGameInputState.submitHighscoreIfNeeded(true);
                           }
                           ReconnectAndVictoryState.field_c = null;
                           if (UsernameLoginCredentials.isGuestSessionMode(507)) {
@@ -137,10 +137,10 @@ final class MenuScreen {
                           } else {
                             if (SecondaryNodeDequeIterator.field_d != 0) {
                               PacketBuffer.switchMenuScreen(param0, 7, -127);
-                              LoginIdentifier.a(true, 14, 256);
+                              LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                             } else {
                               PacketBuffer.switchMenuScreen(param0, 2, -127);
-                              LoginIdentifier.a(true, 14, 256);
+                              LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                             }
                           }
                         }
@@ -193,11 +193,11 @@ final class MenuScreen {
                           if (!(!this.field_f.wasSelectionActivated((byte) -107))) {
                             if (FullscreenCanvasState.field_k != null) {
                               ProxySocketConnector.restoreCanvasAfterResize(14995);
-                              LoginIdentifier.a(true, 14, 256);
+                              LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                             } else {
                               var5 = param0 ? 1 : 0;
                               KeyQueueAndTickInterval.a(false, 320, AchievementQueueAndMenuFrameResources.field_b, 2, SocketConnector.field_g.field_F + SocketConnector.field_g.field_s, SocketConnector.field_g, 8, BufferedSocket.field_b.field_F + BufferedSocket.field_b.field_s, BufferedSocket.field_b.field_F, AchievementQueueAndMenuFrameResources.field_b, 8, 240, BufferedSocket.field_b, SocketConnector.field_g.field_F, var5 != 0);
-                              LoginIdentifier.a(true, 14, 256);
+                              LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                             }
                           }
                           break regionExit1;
@@ -209,7 +209,7 @@ final class MenuScreen {
                             }
                             if (!UsernameLoginCredentials.isGuestSessionMode(507)) {
                               if (!UsernameLoginCredentials.isGuestSessionMode(507)) {
-                                AccountAndGameInputState.b(true);
+                                AccountAndGameInputState.submitHighscoreIfNeeded(true);
                               }
                               ReconnectAndVictoryState.field_c = null;
                               if (0 == SecondaryNodeDequeIterator.field_d) {
@@ -226,20 +226,20 @@ final class MenuScreen {
                             }
                             stackIn_151_0 = (0 < ComboAndFullscreenStatusState.field_l) ? 0 : 9;
                             MenuAndAccountFlowState.field_c = stackIn_151_0;
-                            LoginIdentifier.a(true, 14, 256);
-                            ValidationStatusWidget.a((byte) -96, 0, true);
+                            LoginIdentifier.playScaledSoundEffect(true, 14, 256);
+                            ValidationStatusWidget.selectMusicTrack((byte) -96, 0, true);
                             break;
                           case 8:
                             if (!this.field_f.wasSelectionActivated((byte) -94)) {
                               break;
                             }
                             NameValidationAndGameOverResources.field_c = 0;
-                            LoginIdentifier.a(true, 14, 256);
+                            LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                             break;
                           case 9:
                             if (this.field_f.wasSelectionActivated((byte) -17)) {
                               NameValidationAndGameOverResources.field_c = 1;
-                              LoginIdentifier.a(true, 14, 256);
+                              LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                             }
                             break;
                           case 15:
@@ -249,15 +249,15 @@ final class MenuScreen {
                             if (this.field_d != 3 &&
                               2 != this.field_d) {
                               if (8 != this.field_d) {
-                                LoginIdentifier.a(true, 14, 256);
+                                LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                                 break;
                               }
                               LoginPanel.a((byte) -14, 7, 8);
-                              LoginIdentifier.a(true, 14, 256);
+                              LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                               break;
                             }
                             LoginPanel.a((byte) -14, this.field_d, this.field_d);
-                            LoginIdentifier.a(true, 14, 256);
+                            LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                             break;
                           default:
                             break;
@@ -269,7 +269,7 @@ final class MenuScreen {
                               ProxySocketConnector.restoreCanvasAfterResize(14995);
                             }
                             LevelResultsAndNameSuggestionResources.openQuitPage(-1, ContactListEntry.getActiveApplet(-81));
-                            LoginIdentifier.a(true, 14, 256);
+                            LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                             break;
                           case 19:
                             if (this.field_f.hasSelectionActivationEvent(0)) {
@@ -277,13 +277,13 @@ final class MenuScreen {
                                 ProxySocketConnector.restoreCanvasAfterResize(14995);
                               }
                               GameAssetsAndFrameTimerState.openSubscriptionPage(25, ContactListEntry.getActiveApplet(-55));
-                              LoginIdentifier.a(true, 14, 256);
+                              LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                             }
                             break;
                           case 10:
                             if (this.field_f.wasSelectionActivated((byte) -42)) {
                               NameValidationAndGameOverResources.field_c = 2;
-                              LoginIdentifier.a(true, 14, 256);
+                              LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                             }
                             break;
                         }
@@ -320,14 +320,14 @@ final class MenuScreen {
                     if (this.field_f.hasSelectionActivationEvent(param1 - 2647)) {
                       PacketBuffer.switchMenuScreen(param0, 3, -128);
                       MenuAndAccountFlowState.field_c = this.field_d;
-                      LoginIdentifier.a(true, 14, 256);
+                      LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                     }
                   }
                 }
               } else {
                 if (this.field_f.hasSelectionActivationEvent(0)) {
                   PacketBuffer.switchMenuScreen(param0, 0, -128);
-                  LoginIdentifier.a(true, 14, 256);
+                  LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                 }
               }
             } else {
@@ -335,7 +335,7 @@ final class MenuScreen {
                 PacketBuffer.switchMenuScreen(param0, -1, -128);
                 stackIn_46_0 = (ComboAndFullscreenStatusState.field_l > 0) ? 0 : 9;
                 MenuAndAccountFlowState.field_c = stackIn_46_0;
-                LoginIdentifier.a(true, 14, 256);
+                LoginIdentifier.playScaledSoundEffect(true, 14, 256);
               }
             }
           } else {
@@ -375,11 +375,11 @@ final class MenuScreen {
               ResultsAndAccountStatusState.field_f = 0;
               FinalScoreAndPlayfieldState.field_k = 0;
               ModalDialog.field_G = null;
-              ValidationStatusWidget.a((byte) -96, 1, true);
+              ValidationStatusWidget.selectMusicTrack((byte) -96, 1, true);
               PacketBuffer.switchMenuScreen(param0, -1, param1 ^ -2601);
               stackIn_40_0 = (ComboAndFullscreenStatusState.field_l > 0) ? 0 : 9;
               MenuAndAccountFlowState.field_c = stackIn_40_0;
-              LoginIdentifier.a(true, 14, 256);
+              LoginIdentifier.playScaledSoundEffect(true, 14, 256);
             }
           }
         }
@@ -689,7 +689,7 @@ final class MenuScreen {
           stackIn_11_1 = BufferedSocket.field_b;
           stackIn_12_2 = (SecondaryNodeDequeIterator.field_d == 0) ? false : true;
           stackIn_15_3 = (ResultsAndAccountStatusState.field_e == 0) ? false : true;
-          var4Lifetime2 = stackIn_11_0 + ((BinaryBitmapFont) (Object) stackIn_11_1).lineCount(GameKeyHandler.a(stackIn_12_2, stackIn_15_3, false, (byte) 8), 600) * var3;
+          var4Lifetime2 = stackIn_11_0 + ((BinaryBitmapFont) (Object) stackIn_11_1).lineCount(GameKeyHandler.getDiscardProgressPromptPrefix(stackIn_12_2, stackIn_15_3, false, (byte) 8), 600) * var3;
           SingleChildWidgetContainer.field_F[this.field_d] = var4Lifetime2 + 2 - AccountAndGameInputState.field_i[this.field_d];
           var4Lifetime2 += 41;
           stackIn_17_0 = var4Lifetime2;
@@ -698,7 +698,7 @@ final class MenuScreen {
           stackIn_20_3 = param1 - 3451;
           stackIn_20_4 = false;
           stackIn_21_5 = (SecondaryNodeDequeIterator.field_d == 0) ? false : true;
-          var4Lifetime3 = stackIn_17_0 + ((BinaryBitmapFont) (Object) stackIn_17_1).lineCount(SecondaryNodeDequeIterator.a(stackIn_18_2, stackIn_20_3, stackIn_20_4, stackIn_21_5), 600) * var3;
+          var4Lifetime3 = stackIn_17_0 + ((BinaryBitmapFont) (Object) stackIn_17_1).lineCount(SecondaryNodeDequeIterator.getDiscardProgressPromptSuffix(stackIn_18_2, stackIn_20_3, stackIn_20_4, stackIn_21_5), 600) * var3;
           DialogNoticeAndContinueResources.field_b = 480 - var4Lifetime3 >> 1;
           AccountAndGameInputState.field_i[this.field_d] = AccountAndGameInputState.field_i[this.field_d] + DialogNoticeAndContinueResources.field_b;
         }
@@ -780,7 +780,7 @@ final class MenuScreen {
         }
         if (this.field_d == 0 ||
           this.field_d == 1) {
-          AccountAndGameInputState.a(false, param0 ^ 577);
+          AccountAndGameInputState.drawPlanetAndPlayfieldBackground(false, param0 ^ 577);
           ClientClockAndMusicLoadingText.updateRegisteredDialogBounds(-75, -128, PacketBuffer.field_j);
         }
         if (!FrameHistoryAndPlayfieldResources.field_e &&
@@ -939,7 +939,7 @@ final class MenuScreen {
                   stackIn_65_2 = BufferedSocket.field_b;
                   stackIn_66_3 = (SecondaryNodeDequeIterator.field_d != 0);
                   stackIn_69_4 = (ResultsAndAccountStatusState.field_e != 0);
-                  var8 = stackIn_65_0 + stackIn_65_1 * ((BinaryBitmapFont) (Object) stackIn_65_2).drawParagraph(GameKeyHandler.a(stackIn_66_3, stackIn_69_4, false, (byte) 8), 20, var8, 600, 1000, 16777215, -1, 1, 0, var9Lifetime1Lifetime1);
+                  var8 = stackIn_65_0 + stackIn_65_1 * ((BinaryBitmapFont) (Object) stackIn_65_2).drawParagraph(GameKeyHandler.getDiscardProgressPromptPrefix(stackIn_66_3, stackIn_69_4, false, (byte) 8), 20, var8, 600, 1000, 16777215, -1, 1, 0, var9Lifetime1Lifetime1);
                   var8 += 41;
                   stackIn_71_0 = var8;
                   stackIn_71_1 = BufferedSocket.field_b;
@@ -947,7 +947,7 @@ final class MenuScreen {
                   stackIn_74_3 = -116;
                   stackIn_74_4 = false;
                   stackIn_75_5 = (SecondaryNodeDequeIterator.field_d != 0);
-                  var8 = stackIn_71_0 + ((BinaryBitmapFont) (Object) stackIn_71_1).drawParagraph(SecondaryNodeDequeIterator.a(stackIn_72_2, stackIn_74_3, stackIn_74_4, stackIn_75_5), 20, var8, 600, 1000, 16777215, -1, 1, 0, var9Lifetime1Lifetime1) * var9Lifetime1Lifetime1;
+                  var8 = stackIn_71_0 + ((BinaryBitmapFont) (Object) stackIn_71_1).drawParagraph(SecondaryNodeDequeIterator.getDiscardProgressPromptSuffix(stackIn_72_2, stackIn_74_3, stackIn_74_4, stackIn_75_5), 20, var8, 600, 1000, 16777215, -1, 1, 0, var9Lifetime1Lifetime1) * var9Lifetime1Lifetime1;
                 }
                 break regionExit1;
               }
@@ -1017,7 +1017,7 @@ final class MenuScreen {
           DisplayMode.a(638, 313, 1, PlayfieldAndMenuResources.field_d, 86, 2);
           if (!UsernameLoginCredentials.isGuestSessionMode(507)) {
             if (ReconnectAndVictoryState.field_c == null) {
-              ReconnectAndVictoryState.field_c = LoginIdentifier.a(15, 1, (byte) 123, 10, 3);
+              ReconnectAndVictoryState.field_c = LoginIdentifier.findOrRequestHighscoreTable(15, 1, (byte) 123, 10, 3);
             }
             var4_ref_sd = ReconnectAndVictoryState.field_c;
             if (!var4_ref_sd.field_h) {

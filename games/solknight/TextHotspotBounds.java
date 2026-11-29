@@ -23,7 +23,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         }
     }
 
-    final static void d(int param0) {
+    final static void handleContactServicePacket(int param0) {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int stackIn_11_0 = 0;

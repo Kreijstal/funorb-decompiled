@@ -7,11 +7,11 @@ final class RegistrationAndAchievementState {
     static String field_a;
     static int field_c;
 
-    final static void a(byte param0) {
+    final static void resetAccountRequestState(byte param0) {
         if (param0 == -35) {
           AccountValidationResult.field_b = false;
           field_b = false;
-          PlayfieldAndMenuResources.a(-1, true);
+          PlayfieldAndMenuResources.setAccountDialogResult(-1, true);
           PacketBuffer.field_i = MatchingFieldValidator.field_p;
           ComboAndScoreRowState.field_o = MatchingFieldValidator.field_p;
           return;
@@ -19,7 +19,7 @@ final class RegistrationAndAchievementState {
         field_b = false;
         AccountValidationResult.field_b = false;
         field_b = false;
-        PlayfieldAndMenuResources.a(-1, true);
+        PlayfieldAndMenuResources.setAccountDialogResult(-1, true);
         PacketBuffer.field_i = MatchingFieldValidator.field_p;
         ComboAndScoreRowState.field_o = MatchingFieldValidator.field_p;
     }

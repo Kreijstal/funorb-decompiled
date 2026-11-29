@@ -309,7 +309,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearRichTextSupportReferences(int param0) {
         field_N = null;
         field_K = null;
         if (param0 != 2) {

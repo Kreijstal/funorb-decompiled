@@ -22,7 +22,7 @@ final class AccountFeedbackAndFrameHistory {
           field_f = null;
           return;
         }
-        AccountFeedbackAndFrameHistory.a(27, 20);
+        AccountFeedbackAndFrameHistory.flushOutgoingPackets(27, 20);
         field_f = null;
     }
 
@@ -30,7 +30,7 @@ final class AccountFeedbackAndFrameHistory {
         throw new IllegalStateException();
     }
 
-    final static void a(int param0, int param1) {
+    final static void flushOutgoingPackets(int param0, int param1) {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;

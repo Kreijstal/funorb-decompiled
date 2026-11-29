@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class FullscreenAndAppletSupport {
-    final static int a(int param0) {
+    final static int getMouseIdleTicks(int param0) {
         if (param0 >= -102) {
           Archive var2 = (Archive) null;
           FullscreenAndAppletSupport.loadRgbOrArgbSpriteFramesById(92, -99, 46, (Archive) null);
@@ -110,7 +110,7 @@ final class FullscreenAndAppletSupport {
             return (Sprite[]) (stackIn_2_0);
           }
           if (param2 != -17042) {
-            FullscreenAndAppletSupport.a(9);
+            FullscreenAndAppletSupport.getMouseIdleTicks(9);
           }
           stackIn_6_0 = AlternateUsernameLoginCredentials.e(param2 ^ -17007);
           return stackIn_6_0;

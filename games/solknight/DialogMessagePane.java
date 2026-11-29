@@ -3185,7 +3185,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         decompiledBody.run();
     }
 
-    final static void e(boolean param0) {
+    final static void processFullscreenDialogInput(boolean param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -3291,7 +3291,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
                   this.field_H.closeDialog(param4);
                   break scanLoop1;
                 }
-                PlayfieldAndMenuResources.a(this.field_L[var6_int], true);
+                PlayfieldAndMenuResources.setAccountDialogResult(this.field_L[var6_int], true);
                 break scanLoop1;
               }
               var6_int++;

@@ -146,7 +146,7 @@ final class IterableNodeHashTable implements Iterable {
         }
     }
 
-    final static java.awt.Frame a(boolean param0, int param1, PlatformTaskDispatcher param2, int param3, int param4, int param5) {
+    final static java.awt.Frame enterFullscreenFrame(boolean param0, int param1, PlatformTaskDispatcher param2, int param3, int param4, int param5) {
         int var8 = 0;
         java.awt.Frame stackIn_3_0 = null;
         Object stackIn_36_0 = null;

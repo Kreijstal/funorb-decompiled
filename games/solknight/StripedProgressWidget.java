@@ -131,7 +131,7 @@ final class StripedProgressWidget extends UiWidget {
         int var6 = param0 + this.field_j;
         this.drawStripeTexture(param3, var6, this.field_S[0], var5);
         if (this.field_R < 65536) {
-          ModalDialog.a((byte) 97, var5 + (this.field_t * this.field_R >> 16), var6, var5 + this.field_t, this.field_x + var6);
+          ModalDialog.pushIntersectedRasterClip((byte) 97, var5 + (this.field_t * this.field_R >> 16), var6, var5 + this.field_t, this.field_x + var6);
           this.drawStripeTexture(0, var6, this.field_S[1], var5);
           MidiPcmStream.popRasterState(4096);
         }
@@ -151,7 +151,7 @@ final class StripedProgressWidget extends UiWidget {
         var8 = SolKnight.field_L ? 1 : 0;
         try {
           var5_int = this.field_t + param3;
-          ModalDialog.a((byte) 97, param3 + this.field_P.field_p, param1, -this.field_P.field_p + var5_int, this.field_x + param1);
+          ModalDialog.pushIntersectedRasterClip((byte) 97, param3 + this.field_P.field_p, param1, -this.field_P.field_p + var5_int, this.field_x + param1);
           for (var6 = -this.field_D + param3; var5_int > var6; var6 = var6 + param2.field_p) {
             param2.draw(var6, param1);
           }

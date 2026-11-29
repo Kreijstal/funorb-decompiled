@@ -375,14 +375,14 @@ final class AccountReplyAndRasterState {
         return 2;
     }
 
-    final static void a(boolean param0, int param1, boolean param2, String param3) {
+    final static void showInitialLoginDialog(boolean param0, int param1, boolean param2, String param3) {
         try {
-          RegistrationAndAchievementState.a((byte) -35);
+          RegistrationAndAchievementState.resetAccountRequestState((byte) -35);
           AccountControlsAndOrbCoinResources.field_b.closeAllDialogs(param1 ^ 17073);
           ClientException.field_a = new LoginPanel(SoundCache.field_h, (String) null, RegistrationAndAchievementState.field_b, param0, param2);
           if (param1 != 17072) {
             String var5 = (String) null;
-            AccountReplyAndRasterState.a(false, -42, false, (String) null);
+            AccountReplyAndRasterState.showInitialLoginDialog(false, -42, false, (String) null);
           }
           ContentTransitionDialog.field_cb = new StandardContentDialog(AccountControlsAndOrbCoinResources.field_b, ClientException.field_a);
           AccountControlsAndOrbCoinResources.field_b.showDialog(ContentTransitionDialog.field_cb, param1 ^ 17105);

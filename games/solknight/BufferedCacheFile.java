@@ -215,7 +215,7 @@ final class BufferedCacheFile {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void updateGameSessionAndAchievements(boolean param0) {
         int stackIn_142_0 = 0;
         int stackIn_219_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -316,7 +316,7 @@ final class BufferedCacheFile {
                 }
                 SoundCache.unlockScoreMilestoneAchievements(false);
                 PacketBuffer.switchMenuScreen(true, 6, -128);
-                ValidationStatusWidget.a((byte) -96, 5, false);
+                ValidationStatusWidget.selectMusicTrack((byte) -96, 5, false);
               }
               RichTextLayout.field_p = 0;
             }
@@ -376,7 +376,7 @@ final class BufferedCacheFile {
             SectorCacheStore.field_h < 2) {
             LoginRetryAndKeyboardState.field_a = 500;
             SectorCacheStore.field_h = 2;
-            LoginIdentifier.a(param0, 1, 256);
+            LoginIdentifier.playScaledSoundEffect(param0, 1, 256);
           }
           if (RichTextLayout.field_p >= 10) {
             LoginRetryAndKeyboardState.field_a = 500;
@@ -385,7 +385,7 @@ final class BufferedCacheFile {
             SectorCacheStore.field_h < 1) {
             LoginRetryAndKeyboardState.field_a = 1500;
             SectorCacheStore.field_h = 1;
-            LoginIdentifier.a(param0, 0, 256);
+            LoginIdentifier.playScaledSoundEffect(param0, 0, 256);
           }
           if (FrameHistoryAndPlayfieldResources.field_e) {
             RichTextLayout.field_p = 0;
@@ -411,7 +411,7 @@ final class BufferedCacheFile {
             }
             GrowableIntArray.field_g = GrowableIntArray.field_g + 1;
             if (GrowableIntArray.field_g <= 50) {
-              AchievementSubmissionQueueSupport.a(10, -SocketArchiveNetworkClient.field_p[ClientProtocolPhaseAndLevelState.field_b] + (720 + DialogTextMetricsAndLoginReply.nextBoundedRandomInt(128, EmailLoginCredentials.field_g, (byte) 47)) - 64 << 4, DialogTextMetricsAndLoginReply.nextBoundedRandomInt(128, EmailLoginCredentials.field_g, (byte) -46) - 64 << 4, (byte) -6, 0, 0);
+              AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(10, -SocketArchiveNetworkClient.field_p[ClientProtocolPhaseAndLevelState.field_b] + (720 + DialogTextMetricsAndLoginReply.nextBoundedRandomInt(128, EmailLoginCredentials.field_g, (byte) 47)) - 64 << 4, DialogTextMetricsAndLoginReply.nextBoundedRandomInt(128, EmailLoginCredentials.field_g, (byte) -46) - 64 << 4, (byte) -6, 0, 0);
             }
             if (50 < GrowableIntArray.field_g && (MusicPatchNode.field_F == 1 ||
               GameAssetsAndFrameTimerState.field_d[84] ||
@@ -426,7 +426,7 @@ final class BufferedCacheFile {
                 if (UsernameLoginCredentials.isGuestSessionMode(507)) {
                   PacketBuffer.switchMenuScreen(true, 8, -128);
                 } else {
-                  AccountAndGameInputState.b(true);
+                  AccountAndGameInputState.submitHighscoreIfNeeded(true);
                   ReconnectAndVictoryState.field_c = null;
                   if (SecondaryNodeDequeIterator.field_d != 0) {
                     PacketBuffer.switchMenuScreen(true, 7, -127);
@@ -440,7 +440,7 @@ final class BufferedCacheFile {
                   ModalDialog.field_G[var2Lifetime1] = null;
                 }
                 ClientException.field_b = 240;
-                ValidationStatusWidget.a((byte) -96, 4, false);
+                ValidationStatusWidget.selectMusicTrack((byte) -96, 4, false);
               }
             }
           }
@@ -548,7 +548,7 @@ final class BufferedCacheFile {
               var8 = var6 - var4;
               var9 = var7 - var5;
               var10 = (int)Math.sqrt((double)(var8 * var8 + var9 * var9));
-              AchievementSubmissionQueueSupport.a(var2Lifetime2 + 25, var5, var4, (byte) -6, var9 * var3 / var10, var3 * var8 / var10);
+              AchievementSubmissionQueueSupport.createTrackedPlayfieldObject(var2Lifetime2 + 25, var5, var4, (byte) -6, var9 * var3 / var10, var3 * var8 / var10);
             }
             if (DirectByteStorage.field_d > 0) {
               DirectByteStorage.field_d = DirectByteStorage.field_d - 1;
@@ -630,11 +630,11 @@ final class BufferedCacheFile {
               ResultsAndAccountStatusState.field_e = ResultsAndAccountStatusState.field_e + 5000;
               SoundCache.unlockScoreMilestoneAchievements(false);
               if (!UsernameLoginCredentials.isGuestSessionMode(507)) {
-                AccountAndGameInputState.b(param0);
+                AccountAndGameInputState.submitHighscoreIfNeeded(param0);
                 ReconnectAndVictoryState.field_c = null;
               }
               PacketBuffer.switchMenuScreen(true, 6, -127);
-              ValidationStatusWidget.a((byte) -96, 5, false);
+              ValidationStatusWidget.selectMusicTrack((byte) -96, 5, false);
             }
             ResultsAndAccountStatusState.field_f = 0;
           }

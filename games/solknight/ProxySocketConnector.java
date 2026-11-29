@@ -440,7 +440,7 @@ final class ProxySocketConnector extends SocketConnector {
 
     final static void f(int param0) {
         StatefulWidgetTheme.d(18962);
-        PlayfieldAndMenuResources.a(param0, true);
+        PlayfieldAndMenuResources.setAccountDialogResult(param0, true);
     }
 
     static {

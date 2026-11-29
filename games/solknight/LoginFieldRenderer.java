@@ -15,7 +15,7 @@ final class LoginFieldRenderer extends InsetInputFieldRenderer {
           return;
         }
         String var2 = (String) null;
-        LoginFieldRenderer.a((String) null, -7, (String) null);
+        LoginFieldRenderer.passesPasswordRestrictions((String) null, -7, (String) null);
         field_v = (int[][]) null;
     }
 
@@ -50,7 +50,7 @@ final class LoginFieldRenderer extends InsetInputFieldRenderer {
         super(param0, param1);
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean passesPasswordRestrictions(String param0, int param1, String param2) {
         RuntimeException var3 = null;
         String var4 = null;
         RuntimeException stackIn_30_0 = null;
@@ -85,7 +85,7 @@ final class LoginFieldRenderer extends InsetInputFieldRenderer {
             return true;
           }
           var4 = (String) null;
-          LoginFieldRenderer.a((String) null, 71, (String) null);
+          LoginFieldRenderer.passesPasswordRestrictions((String) null, 71, (String) null);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

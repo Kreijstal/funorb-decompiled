@@ -18,7 +18,7 @@ final class DialogNoticeAndContinueResources {
         field_c = null;
     }
 
-    final static void a(boolean param0) {
+    final static void handleGameDataReply(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -36,7 +36,7 @@ final class DialogNoticeAndContinueResources {
           var9 = AlphaWidgetContainer.field_N;
           if (!param0) {
             var7 = (String) null;
-            DialogNoticeAndContinueResources.a((byte) -90, (String) null, -21);
+            DialogNoticeAndContinueResources.showLoginOutcome((byte) -90, (String) null, -21);
           }
           var2 = var9.readUnsignedByte(255);
           if (0 == var2) {
@@ -87,7 +87,7 @@ final class DialogNoticeAndContinueResources {
         }
     }
 
-    final static void a(byte param0, String param1, int param2) {
+    final static void showLoginOutcome(byte param0, String param1, int param2) {
         int var4 = 0;
         try {
           AccountValidationResult.field_b = false;

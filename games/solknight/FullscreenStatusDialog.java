@@ -27,7 +27,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (param1 == ArchiveSourceManager.field_i) {
               var3 = FullscreenAndPlanetResources.field_c;
               this.field_x = this.field_x + 10;
-              if (WeightedCacheEntry.a((byte) -108)) {
+              if (WeightedCacheEntry.supportsAdaptiveCanvasSize((byte) -108)) {
                 var3 = IntrusiveDeque.field_b;
                 this.field_x = this.field_x + 20;
               }

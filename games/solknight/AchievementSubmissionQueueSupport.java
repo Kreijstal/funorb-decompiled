@@ -55,7 +55,7 @@ final class AchievementSubmissionQueueSupport extends IntrusiveNode {
         throw new Error();
     }
 
-    final static Asteroid a(int param0, int param1, int param2, byte param3, int param4, int param5) {
+    final static Asteroid createTrackedPlayfieldObject(int param0, int param1, int param2, byte param3, int param4, int param5) {
         Asteroid var6 = null;
         Asteroid var6Lifetime1;
         if (param3 == -6) {

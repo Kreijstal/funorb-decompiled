@@ -99,7 +99,7 @@ final class SoundLoadingAndRankingState {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void setMusicPlaybackVolume(byte param0, int param1) {
         int var2 = 0;
         int var2Lifetime1;
         PendingAchievementNotice.field_k = param1;

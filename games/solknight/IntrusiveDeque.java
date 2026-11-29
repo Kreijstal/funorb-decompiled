@@ -137,7 +137,7 @@ final class IntrusiveDeque {
           ComboAndFullscreenStatusState.detachKeyboardListeners(-1, (java.awt.Component) ((Object) param1));
           if (param0 != 86) {
             var3 = (java.awt.Canvas) null;
-            IntrusiveDeque.a((java.awt.Canvas) null, 35, true);
+            IntrusiveDeque.drawStartupOrMenuFrame((java.awt.Canvas) null, 35, true);
           }
           TextLabelFramePainter.detachMouseListeners((java.awt.Component) ((Object) param1), -122);
           if (AccountAndGameInputState.field_d == null) {
@@ -248,7 +248,7 @@ final class IntrusiveDeque {
         }
     }
 
-    final static void a(java.awt.Canvas param0, int param1, boolean param2) {
+    final static void drawStartupOrMenuFrame(java.awt.Canvas param0, int param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -277,7 +277,7 @@ final class IntrusiveDeque {
             return;
           }
           if (LevelIntroAndArchiveRecord.field_i != 0) {
-            CanvasRenderAndLoginPrefill.a(20753, param0);
+            CanvasRenderAndLoginPrefill.presentGameFrame(20753, param0);
             return;
           }
           MenuInputAndSpriteSupport.a((byte) -101, false, param2);

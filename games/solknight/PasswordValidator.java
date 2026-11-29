@@ -103,7 +103,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_3_0 = NameValidationAndGameOverResources.field_f;
             return stackIn_3_0;
           }
-          if (!LoginFieldRenderer.a(var3, 74, var4)) {
+          if (!LoginFieldRenderer.passesPasswordRestrictions(var3, 74, var4)) {
             stackIn_6_0 = NameValidationAndGameOverResources.field_f;
             return stackIn_6_0;
           }

@@ -32,7 +32,7 @@ final class InputFieldPainterAndLoginFactory implements WidgetRenderer {
           DelegatingCanvas.field_d = new StarSpritesAndAccountText[var3];
           LoginFieldRenderer.field_v = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
-            DelegatingCanvas.field_d[var4] = NetworkGameClient.a(var8, -14945);
+            DelegatingCanvas.field_d[var4] = NetworkGameClient.decodePackedMesh(var8, -14945);
           }
           var5_int = -69 % ((param1 + 46) / 41);
           var10.endBitAccess(0);

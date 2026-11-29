@@ -19,7 +19,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         field_g = null;
         field_h = null;
         if (param0 != 0) {
-          SecondaryNodeDequeIterator.a(true, 59, false, true);
+          SecondaryNodeDequeIterator.getDiscardProgressPromptSuffix(true, 59, false, true);
         }
     }
 
@@ -47,7 +47,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return var1;
     }
 
-    final static String a(boolean param0, int param1, boolean param2, boolean param3) {
+    final static String getDiscardProgressPromptSuffix(boolean param0, int param1, boolean param2, boolean param3) {
         int var4 = 0;
         if (param1 > -69) {
           return (String) null;

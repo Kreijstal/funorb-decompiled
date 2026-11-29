@@ -230,7 +230,7 @@ abstract class SpriteState extends DualLinkNode {
         }
     }
 
-    final static void f(int param0) {
+    final static void handleAchievementReply(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -311,7 +311,7 @@ abstract class SpriteState extends DualLinkNode {
 
     abstract void rotateNearest(int param0, int param1, int param2, int param3, int param4, int param5);
 
-    private final void a(int param0, int param1, int param2, boolean param3, int param4) {
+    private final void drawRotatedScaledAtFixedPoint(int param0, int param1, int param2, boolean param3, int param4) {
         int var6 = this.field_q << 3;
         param1 = (param1 << 4) + (var6 & 15);
         if (!param3) {
@@ -322,7 +322,7 @@ abstract class SpriteState extends DualLinkNode {
         this.rotateNearest(var6, var7, param1, param4, param2, param0);
     }
 
-    final static void b(int param0, int param1) {
+    final static void resendQueuedListRequests(int param0, int param1) {
         int var3 = 0;
         FullscreenCanvasState var4 = null;
         RuntimeException decompiledCaughtException = null;
@@ -334,7 +334,7 @@ abstract class SpriteState extends DualLinkNode {
           }
           var4 = (FullscreenCanvasState) (NameSuggestionAndMenuLayoutState.field_n.beginBackward((byte) 51));
           while (var4 != null) {
-            EmailFormatValidator.a(var4, param1, (byte) 46);
+            EmailFormatValidator.writeListRequest(var4, param1, (byte) 46);
             var4 = (FullscreenCanvasState) (NameSuggestionAndMenuLayoutState.field_n.nextBackward(-46));
           }
           return;
@@ -365,10 +365,10 @@ abstract class SpriteState extends DualLinkNode {
         return (char)var2;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
-        this.a(param0 << 5, param4, param3 << 8, true, param1);
+    final void drawRotatedScaled(int param0, int param1, int param2, int param3, int param4) {
+        this.drawRotatedScaledAtFixedPoint(param0 << 5, param4, param3 << 8, true, param1);
         if (param2 <= 84) {
-          SpriteState.f(-74);
+          SpriteState.handleAchievementReply(-74);
         }
     }
 

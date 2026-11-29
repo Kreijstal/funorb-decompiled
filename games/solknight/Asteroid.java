@@ -149,9 +149,9 @@ final class Asteroid {
                   this.field_g = 5;
                   if (this.field_j == 13) {
                     if (SectorCacheStore.field_h >= 2) {
-                      LoginIdentifier.a(true, 7, 256);
+                      LoginIdentifier.playScaledSoundEffect(true, 7, 256);
                     } else {
-                      LoginIdentifier.a(true, 7, 128);
+                      LoginIdentifier.playScaledSoundEffect(true, 7, 128);
                     }
                     this.field_j = 0;
                     var10 = new Asteroid(0, this);
@@ -373,7 +373,7 @@ final class Asteroid {
                                             var6 = (int)Math.sqrt((double)(var5 * var5 + var4 * var4));
                                             if (var6 < this.field_g + MenuSelectionAndLevelParameters.field_b[ClientProtocolPhaseAndLevelState.field_b]) {
                                               if (!FrameHistoryAndPlayfieldResources.field_e) {
-                                                LoginIdentifier.a(true, 12, 256);
+                                                LoginIdentifier.playScaledSoundEffect(true, 12, 256);
                                               }
                                               FrameHistoryAndPlayfieldResources.field_e = true;
                                               this.field_e = 5;
@@ -387,7 +387,7 @@ final class Asteroid {
                                               } else {
                                                 stackIn_229_2 = 256;
                                               }
-                                              LoginIdentifier.a(stackIn_228_0, stackIn_228_1, stackIn_229_2);
+                                              LoginIdentifier.playScaledSoundEffect(stackIn_228_0, stackIn_228_1, stackIn_229_2);
                                             }
                                           }
                                           if (0 < this.field_k) {
@@ -395,7 +395,7 @@ final class Asteroid {
                                           }
                                           if (!(this.field_e <= 4)) {
                                             RichTextLayout.field_p = RichTextLayout.field_p + 1;
-                                            LoginIdentifier.a(true, 30, 256);
+                                            LoginIdentifier.playScaledSoundEffect(true, 30, 256);
                                             AchievementArchiveAndSessionState.field_a = AchievementArchiveAndSessionState.field_a + RichTextLayout.field_p * 1;
                                             FinalScoreAndPlayfieldState.field_k = FinalScoreAndPlayfieldState.field_k + 1;
                                             NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + (ClientRequestAndFrameState.field_h >>> 17);
@@ -425,7 +425,7 @@ final class Asteroid {
                                               var6 = (int)Math.sqrt((double)(var5 * var5 + var4 * var4));
                                               if (this.field_g + MenuSelectionAndLevelParameters.field_b[ClientProtocolPhaseAndLevelState.field_b] > var6) {
                                                 if (!FrameHistoryAndPlayfieldResources.field_e) {
-                                                  LoginIdentifier.a(true, 12, 256);
+                                                  LoginIdentifier.playScaledSoundEffect(true, 12, 256);
                                                 }
                                                 this.field_e = 13;
                                                 FrameHistoryAndPlayfieldResources.field_e = true;
@@ -439,7 +439,7 @@ final class Asteroid {
                                                 } else {
                                                   stackIn_253_2 = 256;
                                                 }
-                                                LoginIdentifier.a(stackIn_252_0, stackIn_252_1, stackIn_253_2);
+                                                LoginIdentifier.playScaledSoundEffect(stackIn_252_0, stackIn_252_1, stackIn_253_2);
                                               }
                                             }
                                             if (this.field_k > 0) {
@@ -451,7 +451,7 @@ final class Asteroid {
                                                 var22 = new Asteroid(31, this);
                                                 ValidationStatusWidget.a((byte) 32, var22);
                                               }
-                                              LoginIdentifier.a(true, 29, 256);
+                                              LoginIdentifier.playScaledSoundEffect(true, 29, 256);
                                               this.field_j = this.field_j - 5;
                                               this.field_c = 0;
                                               AchievementArchiveAndSessionState.field_a = AchievementArchiveAndSessionState.field_a + RichTextLayout.field_p * 2;
@@ -481,7 +481,7 @@ final class Asteroid {
                                                 var6 = (int)Math.sqrt((double)(var4 * var4 + var5 * var5));
                                                 if (var6 < MenuSelectionAndLevelParameters.field_b[ClientProtocolPhaseAndLevelState.field_b] + this.field_g) {
                                                   if (!FrameHistoryAndPlayfieldResources.field_e) {
-                                                    LoginIdentifier.a(true, 12, 256);
+                                                    LoginIdentifier.playScaledSoundEffect(true, 12, 256);
                                                   }
                                                   this.field_e = 37;
                                                   FrameHistoryAndPlayfieldResources.field_e = true;
@@ -495,7 +495,7 @@ final class Asteroid {
                                                   } else {
                                                     stackIn_279_2 = 256;
                                                   }
-                                                  LoginIdentifier.a(stackIn_278_0, stackIn_278_1, stackIn_279_2);
+                                                  LoginIdentifier.playScaledSoundEffect(stackIn_278_0, stackIn_278_1, stackIn_279_2);
                                                 }
                                               }
                                               if (this.field_k > 0) {
@@ -507,7 +507,7 @@ final class Asteroid {
                                                   var23 = new Asteroid(31, this);
                                                   ValidationStatusWidget.a((byte) 32, var23);
                                                 }
-                                                LoginIdentifier.a(true, 28, 256);
+                                                LoginIdentifier.playScaledSoundEffect(true, 28, 256);
                                                 this.field_d = 0;
                                                 NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + 3 * (ClientRequestAndFrameState.field_h >>> 17);
                                                 FinalScoreAndPlayfieldState.field_k = FinalScoreAndPlayfieldState.field_k + 3;
@@ -537,7 +537,7 @@ final class Asteroid {
                                                   var6 = (int)Math.sqrt((double)(var4 * var4 + var5 * var5));
                                                   if (var6 < MenuSelectionAndLevelParameters.field_b[ClientProtocolPhaseAndLevelState.field_b] + this.field_g) {
                                                     if (!FrameHistoryAndPlayfieldResources.field_e) {
-                                                      LoginIdentifier.a(true, 12, 256);
+                                                      LoginIdentifier.playScaledSoundEffect(true, 12, 256);
                                                     }
                                                     FrameHistoryAndPlayfieldResources.field_e = true;
                                                     this.field_e = 73;
@@ -551,7 +551,7 @@ final class Asteroid {
                                                     } else {
                                                       stackIn_306_2 = 256;
                                                     }
-                                                    LoginIdentifier.a(stackIn_305_0, stackIn_305_1, stackIn_306_2);
+                                                    LoginIdentifier.playScaledSoundEffect(stackIn_305_0, stackIn_305_1, stackIn_306_2);
                                                   }
                                                 }
                                                 if (this.field_k > 0) {
@@ -563,7 +563,7 @@ final class Asteroid {
                                                     var24 = new Asteroid(31, this);
                                                     ValidationStatusWidget.a((byte) 32, var24);
                                                   }
-                                                  LoginIdentifier.a(true, 27, 256);
+                                                  LoginIdentifier.playScaledSoundEffect(true, 27, 256);
                                                   this.field_e = 0;
                                                   ComboAndFullscreenStatusState.field_j = RichTextLayout.field_p;
                                                   AchievementArchiveAndSessionState.field_a = AchievementArchiveAndSessionState.field_a + RichTextLayout.field_p * 4;
@@ -593,7 +593,7 @@ final class Asteroid {
                                                     var6 = (int)Math.sqrt((double)(var5 * var5 + var4 * var4));
                                                     if (MenuSelectionAndLevelParameters.field_b[ClientProtocolPhaseAndLevelState.field_b] + this.field_g > var6) {
                                                       if (!FrameHistoryAndPlayfieldResources.field_e) {
-                                                        LoginIdentifier.a(true, 12, 256);
+                                                        LoginIdentifier.playScaledSoundEffect(true, 12, 256);
                                                       }
                                                       this.field_e = 129;
                                                       FrameHistoryAndPlayfieldResources.field_e = true;
@@ -607,7 +607,7 @@ final class Asteroid {
                                                       } else {
                                                         stackIn_336_2 = 8192 / var6;
                                                       }
-                                                      LoginIdentifier.a(stackIn_335_0, stackIn_335_1, stackIn_336_2);
+                                                      LoginIdentifier.playScaledSoundEffect(stackIn_335_0, stackIn_335_1, stackIn_336_2);
                                                     }
                                                   }
                                                   if (this.field_k > 0) {
@@ -619,7 +619,7 @@ final class Asteroid {
                                                       var25 = new Asteroid(31, this);
                                                       ValidationStatusWidget.a((byte) 32, var25);
                                                     }
-                                                    LoginIdentifier.a(true, 26, 256);
+                                                    LoginIdentifier.playScaledSoundEffect(true, 26, 256);
                                                     AchievementArchiveAndSessionState.field_a = AchievementArchiveAndSessionState.field_a + 5 * RichTextLayout.field_p;
                                                     ProxyAuthenticationRequiredException.field_a = 256;
                                                     this.field_c = 0;
@@ -671,7 +671,7 @@ final class Asteroid {
                                                     var6 = (int)Math.sqrt((double)(var4 * var4 + var5 * var5));
                                                     if (MenuSelectionAndLevelParameters.field_b[ClientProtocolPhaseAndLevelState.field_b] + this.field_g > var6) {
                                                       if (!FrameHistoryAndPlayfieldResources.field_e) {
-                                                        LoginIdentifier.a(true, 12, 256);
+                                                        LoginIdentifier.playScaledSoundEffect(true, 12, 256);
                                                       }
                                                       this.field_e = 513;
                                                       FrameHistoryAndPlayfieldResources.field_e = true;
@@ -685,7 +685,7 @@ final class Asteroid {
                                                       } else {
                                                         stackIn_363_2 = 256;
                                                       }
-                                                      LoginIdentifier.a(stackIn_362_0, stackIn_362_1, stackIn_363_2);
+                                                      LoginIdentifier.playScaledSoundEffect(stackIn_362_0, stackIn_362_1, stackIn_363_2);
                                                     }
                                                   }
                                                   if (0 < this.field_k) {
@@ -697,7 +697,7 @@ final class Asteroid {
                                                       var26 = new Asteroid(31, this);
                                                       ValidationStatusWidget.a((byte) 32, var26);
                                                     }
-                                                    LoginIdentifier.a(true, 26, 256);
+                                                    LoginIdentifier.playScaledSoundEffect(true, 26, 256);
                                                     NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + 6 * (ClientRequestAndFrameState.field_h >>> 17);
                                                     this.field_j = this.field_j - 6;
                                                     this.field_c = 0;
@@ -872,29 +872,29 @@ final class Asteroid {
                 }
                 if (this.field_j != param0) {
                   if (9 == param0) {
-                    LoginIdentifier.a(true, 4, 256);
+                    LoginIdentifier.playScaledSoundEffect(true, 4, 256);
                   }
                   if (param0 == 12) {
-                    LoginIdentifier.a(true, 31, 256);
+                    LoginIdentifier.playScaledSoundEffect(true, 31, 256);
                   }
                   if (17 == param0) {
-                    LoginIdentifier.a(true, 32, 256);
+                    LoginIdentifier.playScaledSoundEffect(true, 32, 256);
                   }
                   if (18 == param0) {
-                    LoginIdentifier.a(true, 33, 256);
+                    LoginIdentifier.playScaledSoundEffect(true, 33, 256);
                   }
                   if (param0 == 13) {
-                    LoginIdentifier.a(true, 16, 256 * (SectorCacheStore.field_h + 1) / 3);
+                    LoginIdentifier.playScaledSoundEffect(true, 16, 256 * (SectorCacheStore.field_h + 1) / 3);
                   }
                   if (param0 == 10 ||
                     param0 == 11) {
                     if (this.field_j != 3) {
-                      LoginIdentifier.a(true, 4, 256);
+                      LoginIdentifier.playScaledSoundEffect(true, 4, 256);
                     } else {
                       if (11 != param0) {
-                        LoginIdentifier.a(true, 9, 256);
+                        LoginIdentifier.playScaledSoundEffect(true, 9, 256);
                       } else {
-                        LoginIdentifier.a(true, 34, 256);
+                        LoginIdentifier.playScaledSoundEffect(true, 34, 256);
                       }
                     }
                   }
@@ -979,11 +979,11 @@ final class Asteroid {
             var9 = this.field_d * 12 / var10;
           }
           if (ClientProtocolPhaseAndLevelState.field_b != 0) {
-            AccountReplyAndRasterState.field_c[2].a(64, var5, 110, var6, var4);
+            AccountReplyAndRasterState.field_c[2].drawRotatedScaled(64, var5, 110, var6, var4);
             SoftwareRasterizer.fillCircleAlpha(-var8 + var4, -var9 + var5, this.field_i / 40 + 1, 16776960, 128);
             SoftwareRasterizer.fillCircle(-var8 + var4, -var9 + var5, 1 + this.field_n / 60, 16777215);
           } else {
-            AccountReplyAndRasterState.field_c[0].a(128, var5, 125, var6, var4);
+            AccountReplyAndRasterState.field_c[0].drawRotatedScaled(128, var5, 125, var6, var4);
             SoftwareRasterizer.fillCircleAlpha(var4 - var8, -var9 + var5, 1 + this.field_i / 30, 16776960, 128);
             SoftwareRasterizer.fillCircle(var4 - var8, var5 - var9, this.field_n / 40 + 1, 16777215);
           }
@@ -1065,7 +1065,7 @@ final class Asteroid {
                                 SoftwareRasterizer.fillCircle(var4, var5, this.field_g, 16777215);
                                 break;
                               case 25:
-                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].a(21, var5, 110, 0, var4);
+                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].drawRotatedScaled(21, var5, 110, 0, var4);
                                 if (this.field_k <= 0) {
                                   if (param1 < -this.field_g + var4) {
                                     break;
@@ -1087,7 +1087,7 @@ final class Asteroid {
                                 SoftwareRasterizer.drawRectangleOutline(var4 - this.field_g / 2, -2 + var5, this.field_g, 4, 16711680);
                                 break;
                               case 28:
-                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].a(96, var5, 116, 0, var4);
+                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].drawRotatedScaled(96, var5, 116, 0, var4);
                                 if (this.field_k <= 0) {
                                   if (param1 < -this.field_g + var4) {
                                     break;
@@ -1109,7 +1109,7 @@ final class Asteroid {
                                 SoftwareRasterizer.drawRectangleOutline(-(this.field_g / 2) + var4, var5 - 2, this.field_g, 4, 16711680);
                                 break;
                               case 29:
-                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].a(128, var5, 92, 0, var4);
+                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].drawRotatedScaled(128, var5, 92, 0, var4);
                                 if (0 >= this.field_k) {
                                   if (var4 - this.field_g > param1) {
                                     break;
@@ -1130,7 +1130,7 @@ final class Asteroid {
                                 }
                                 break;
                               case 30:
-                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].a(170, var5, 110, 0, var4);
+                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].drawRotatedScaled(170, var5, 110, 0, var4);
                                 if (this.field_k <= 0) {
                                   if (param1 < -this.field_g + var4) {
                                     break;
@@ -1165,7 +1165,7 @@ final class Asteroid {
                                   if (this.field_e >= 128) {
                                     break;
                                   }
-                                  AsteroidSpritesAndRegistrationHints.field_i[this.field_m].a((128 - this.field_e) * 16 / 128, var5, 104, 0, var4);
+                                  AsteroidSpritesAndRegistrationHints.field_i[this.field_m].drawRotatedScaled((128 - this.field_e) * 16 / 128, var5, 104, 0, var4);
                                   break;
                                 }
                                 if (-this.field_e + this.field_g > 0) {
@@ -1178,7 +1178,7 @@ final class Asteroid {
                                 }
                                 break;
                               case 27:
-                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].a(64, var5, 126, 0, var4);
+                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].drawRotatedScaled(64, var5, 126, 0, var4);
                                 if (this.field_k <= 0) {
                                   if (var4 - this.field_g > param1) {
                                     break;
@@ -1199,7 +1199,7 @@ final class Asteroid {
                                 }
                                 break;
                               case 26:
-                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].a(32, var5, 100, 0, var4);
+                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].drawRotatedScaled(32, var5, 100, 0, var4);
                                 if (0 >= this.field_k) {
                                   if (var4 - this.field_g > param1) {
                                     break;
@@ -1270,13 +1270,13 @@ final class Asteroid {
                 }
               } else {
                 var6 = (int)(128.0 * Math.atan2((double)(-this.field_c), (double)(-this.field_d)) / 3.141592653589793);
-                AccountReplyAndRasterState.field_c[3].a(128, var5, 89, var6, var4);
+                AccountReplyAndRasterState.field_c[3].drawRotatedScaled(128, var5, 89, var6, var4);
                 SoftwareRasterizer.fillCircleAlpha(-var8 + var4, -var9 + var5, 1 + this.field_i / 20, 16776960, 128);
                 SoftwareRasterizer.fillCircle(var4 - var8, -var9 + var5, 1 + this.field_n / 24, 16777215);
               }
             } else {
               var6 = (int)(Math.atan2((double)(-this.field_c), (double)(-this.field_d)) * 128.0 / 3.141592653589793);
-              AccountReplyAndRasterState.field_c[2].a(128, var5, 121, var6, var4);
+              AccountReplyAndRasterState.field_c[2].drawRotatedScaled(128, var5, 121, var6, var4);
               if ((this.field_c | this.field_d) != 0) {
                 var10 = (int)Math.sqrt((double)(this.field_c * this.field_c + this.field_d * this.field_d));
                 var9 = this.field_d * 12 / var10;
@@ -1287,7 +1287,7 @@ final class Asteroid {
             }
           } else {
             var6 = (int)(128.0 * Math.atan2((double)(-this.field_c), (double)(-this.field_d)) / 3.141592653589793);
-            AccountReplyAndRasterState.field_c[1].a(128, var5, 109, var6, var4);
+            AccountReplyAndRasterState.field_c[1].drawRotatedScaled(128, var5, 109, var6, var4);
             if (0 != (this.field_d | this.field_c)) {
               var10 = (int)Math.sqrt((double)(this.field_d * this.field_d + this.field_c * this.field_c));
               var9 = 12 * this.field_d / var10;

@@ -184,7 +184,7 @@ final class FrameHistoryAndPlayfieldResources {
         }
     }
 
-    final static int a(byte param0) {
+    final static int advanceArchiveSocketHandshake(byte param0) {
         try {
           int stackIn_14_0 = 0;
           int stackIn_25_0 = 0;
@@ -244,7 +244,7 @@ final class FrameHistoryAndPlayfieldResources {
               }
             }
             if (param0 != 83) {
-              FrameHistoryAndPlayfieldResources.a((byte) 9);
+              FrameHistoryAndPlayfieldResources.advanceArchiveSocketHandshake((byte) 9);
             }
             if (SocketConnector.field_f != 4) {
               stackIn_36_0 = -1;

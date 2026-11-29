@@ -25,7 +25,7 @@ abstract class ArchiveNetworkClient {
 
     final int getPrefetchRequestCount(int param0) {
         int var2 = -5 % ((param0 + 88) / 37);
-        return this.field_d.a(-29749) + this.field_k.a(-29749);
+        return this.field_d.size(-29749) + this.field_k.size(-29749);
     }
 
     final static String a(boolean param0) {
@@ -112,10 +112,10 @@ abstract class ArchiveNetworkClient {
 
     final int getPriorityRequestCount(boolean param0) {
         if (!param0) {
-          return this.field_m.a(-29749) + this.field_i.a(-29749);
+          return this.field_m.size(-29749) + this.field_i.size(-29749);
         }
         this.close((byte) -33);
-        return this.field_m.a(-29749) + this.field_i.a(-29749);
+        return this.field_m.size(-29749) + this.field_i.size(-29749);
     }
 
     ArchiveNetworkClient() {

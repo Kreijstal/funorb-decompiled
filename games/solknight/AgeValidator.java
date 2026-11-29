@@ -105,7 +105,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static LoginRetryAndKeyboardState[] d(byte param0) {
+    final static LoginRetryAndKeyboardState[] listClientParameterTypes(byte param0) {
         if (param0 == -30) {
           return new LoginRetryAndKeyboardState[]{ArchiveRequest.field_p, LoginPanel.field_I, SolKnight.field_D};
         }

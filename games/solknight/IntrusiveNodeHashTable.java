@@ -82,7 +82,7 @@ final class IntrusiveNodeHashTable {
     }
 
     final static void switchToAccountMenu(byte param0) {
-        PlayfieldAndMenuResources.a(4, true);
+        PlayfieldAndMenuResources.setAccountDialogResult(4, true);
         if (param0 == -13) {
           return;
         }

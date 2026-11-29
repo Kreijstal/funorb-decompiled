@@ -64,7 +64,7 @@ final class FinalScoreAndPlayfieldState extends IntrusiveNode {
     final static void a(int param0, String param1) {
         try {
           MenuTextAndArchiveResponseState.field_c = param1;
-          PlayfieldAndMenuResources.a(12, true);
+          PlayfieldAndMenuResources.setAccountDialogResult(12, true);
           if (param0 != 11692) {
             ClientRequestAndFrameState var3 = (ClientRequestAndFrameState) null;
             FinalScoreAndPlayfieldState.a((byte) 27, (ClientRequestAndFrameState) null, -57);

@@ -188,7 +188,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         }
     }
 
-    final static String a(boolean param0, boolean param1, boolean param2, byte param3) {
+    final static String getDiscardProgressPromptPrefix(boolean param0, boolean param1, boolean param2, byte param3) {
         int var4;
         int var4Lifetime1;
         if (param3 == 8) {

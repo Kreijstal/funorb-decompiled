@@ -55,11 +55,11 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
         int var9Lifetime3;
         var13 = SolKnight.field_L ? 1 : 0;
         try {
-          var14 = param5.a(91);
+          var14 = param5.getIdentifierText(91);
           if (param6 != -21760) {
             AlternateUsernameLoginCredentials.d(122);
           }
-          var8 = param4.a(param6 + 21819);
+          var8 = param4.getIdentifierText(param6 + 21819);
           var11_ref_String = var8;
           var11_ref_StringLifetime1 = var8;
           if (MouseWheelInput.field_d == null &&
@@ -121,7 +121,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
               PooledRasterState.writeEncryptedCredentialPayload(NetworkArchiveRequest.field_z, OutgoingPacketAndAccountPromptState.field_c, (byte) 75, IntrusiveDeque.field_d, ConfirmedEmailAvailabilityValidator.field_p);
               OutgoingPacketAndAccountPromptState.field_c.backpatchByteLength(param6 + 21761, OutgoingPacketAndAccountPromptState.field_c.position - var9);
             }
-            AccountFeedbackAndFrameHistory.a(0, -1);
+            AccountFeedbackAndFrameHistory.flushOutgoingPackets(0, -1);
             AccountRequestState.field_e = AccountResponseAndMenuMessages.field_l;
           }
           if (AccountRequestState.field_e == AccountResponseAndMenuMessages.field_l &&
@@ -186,7 +186,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
           }
           if (MouseWheelInput.field_d == null) {
             if (ClientClockAndMusicLoadingText.field_c) {
-              if (30000L < GameApplet.b(-1)) {
+              if (30000L < GameApplet.getElapsedClientMillis(-1)) {
                 DiskArchiveRequest.field_v = UsernameLoginCredentials.field_d;
               } else {
                 DiskArchiveRequest.field_v = AgeValidator.field_j;

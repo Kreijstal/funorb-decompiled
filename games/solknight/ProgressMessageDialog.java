@@ -156,7 +156,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_J = false;
         if (this.field_ob) {
-          LevelIntroAndArchiveRecord.a((byte) 85);
+          LevelIntroAndArchiveRecord.openRegistrationLoginPanel((byte) 85);
         } else {
           if (this.field_rb) {
             MenuScreen.showLoginForStoredIdentifier(-102);
@@ -164,7 +164,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         if (!param0) {
           var3 = (LoginCredentials) null;
-          ProgressMessageDialog.a(47, true, 62, (LoginCredentials) null, true);
+          ProgressMessageDialog.writeLoginPacket(47, true, 62, (LoginCredentials) null, true);
         }
     }
 
@@ -194,7 +194,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (!this.field_lb) {
             RichTextWidget.openAppletRelativePage(ContactListEntry.getActiveApplet(97), 108, "tochangedisplayname.ws");
           } else {
-            PlayfieldAndMenuResources.a(3, true);
+            PlayfieldAndMenuResources.setAccountDialogResult(3, true);
             this.closeDialog(true);
           }
           if (!param4) {
@@ -457,7 +457,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void resendPendingDataRequests(byte param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         ComboAndFullscreenStatusState var4 = null;
@@ -515,7 +515,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static void a(int param0, boolean param1, int param2, LoginCredentials param3, boolean param4) {
+    final static void writeLoginPacket(int param0, boolean param1, int param2, LoginCredentials param3, boolean param4) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -574,7 +574,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           PooledRasterState.writeEncryptedCredentialPayload(NetworkArchiveRequest.field_z, OutgoingPacketAndAccountPromptState.field_c, (byte) 110, IntrusiveDeque.field_d, ConfirmedEmailAvailabilityValidator.field_p);
           OutgoingPacketAndAccountPromptState.field_c.backpatchShortLength(OutgoingPacketAndAccountPromptState.field_c.position - var5_int, true);
-          AccountFeedbackAndFrameHistory.a(0, -1);
+          AccountFeedbackAndFrameHistory.flushOutgoingPackets(0, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

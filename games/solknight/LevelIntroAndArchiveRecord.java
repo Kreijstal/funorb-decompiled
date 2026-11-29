@@ -14,7 +14,7 @@ final class LevelIntroAndArchiveRecord extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int[] param1, int param2, byte param3, int param4, int param5, int param6) {
+    final static void configureMenuItemsAndLayout(int param0, int[] param1, int param2, byte param3, int param4, int param5, int param6) {
         int var11 = 0;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
@@ -86,7 +86,7 @@ final class LevelIntroAndArchiveRecord extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0) {
+    final static void openRegistrationLoginPanel(byte param0) {
         if (!RegistrationAndAchievementState.field_b) {
           throw new IllegalStateException();
         }

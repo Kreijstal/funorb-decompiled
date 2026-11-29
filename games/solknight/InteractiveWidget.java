@@ -336,7 +336,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static Archive a(int param0, byte param1, int param2, boolean param3, boolean param4) {
+    final static Archive createGameResourceArchive(int param0, byte param1, int param2, boolean param3, boolean param4) {
         int var5 = 10 / ((-74 - param1) / 37);
         return NetworkGameClient.createResourceArchive(2097152, param0, param2, false, param4, param3);
     }

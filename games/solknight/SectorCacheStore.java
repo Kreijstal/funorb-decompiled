@@ -15,7 +15,7 @@ final class SectorCacheStore {
     static int field_i;
     static int field_h;
 
-    final static void a(byte param0, int param1, int param2, int param3, StarSpritesAndAccountText param4, int param5, int param6, int param7) {
+    final static void drawLitMesh(byte param0, int param1, int param2, int param3, StarSpritesAndAccountText param4, int param5, int param6, int param7) {
         int stackIn_17_0 = 0;
         int[] stackIn_19_0 = null;
         int stackIn_20_1 = 0;

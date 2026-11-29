@@ -44,7 +44,7 @@ class EditableTextField extends InteractiveWidget {
         AgeValidator.pushRasterTargetForSprite(-118, ActionLinkButton.field_J);
         RasterProjectionTables.syncRasterClip();
         SoftwareRasterizer.clearRaster();
-        MidiNoteMask.g(95);
+        MidiNoteMask.drawLogoMeshes(95);
         if (256 > var5) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_a, SoftwareRasterizer.field_d, 0, -var5 + 256);
         }
@@ -285,7 +285,7 @@ class EditableTextField extends InteractiveWidget {
         if (param0 <= 1) {
           return;
         }
-        MenuAndCacheResources.a(false, true, 4);
+        MenuAndCacheResources.showGameOverlay(false, true, 4);
     }
 
     private final void scrollCaretIntoView(byte param0) {

@@ -135,7 +135,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
     }
 
     final static void h(int param0) {
-        PlayfieldAndMenuResources.a(17, true);
+        PlayfieldAndMenuResources.setAccountDialogResult(17, true);
         if (param0 != 15) {
           field_N = (String[]) null;
         }
@@ -521,7 +521,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.field_D == param3) {
-            GuestPlayConfirmationForm.a((byte) -79);
+            GuestPlayConfirmationForm.showGuestPlayConfirmation((byte) -79);
           } else {
             if (this.field_R == param3) {
               discarded$1 = this.submitRegistration(11608);

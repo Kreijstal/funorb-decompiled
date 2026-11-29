@@ -105,7 +105,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
               var3_int = param1;
             }
             var4 = new byte[var3_int];
-            param0.position = param0.position + WeightedObjectCache.field_g.a(0, param0.position, 4, var4, var3_int, param0.payload);
+            param0.position = param0.position + WeightedObjectCache.field_g.decodeHuffmanBytes(0, param0.position, 4, var4, var3_int, param0.payload);
             var5 = MenuScreensAndTextLoading.decodeCp1252String(var4, 0, var3_int, 160);
             stackIn_3_0 = var5;
             return stackIn_3_0;

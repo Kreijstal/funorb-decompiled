@@ -394,7 +394,7 @@ final class AccountMenuPainter implements WidgetRenderer {
             } else {
               stackIn_51_2 = 4;
             }
-            var2Lifetime4 = (stackIn_50_0 * ClientProtocolPhaseAndLevelState.a(stackIn_50_1 << stackIn_51_2, false) >> 16) + 40;
+            var2Lifetime4 = (stackIn_50_0 * ClientProtocolPhaseAndLevelState.lookupSineByAngleIndex(stackIn_50_1 << stackIn_51_2, false) >> 16) + 40;
             if (var2Lifetime4 > 0) {
               IsaacRandom.field_d.drawAdditive(230, 389, var2Lifetime4);
               IsaacRandom.field_d.drawAdditive(232, 389, var2Lifetime4);
@@ -431,7 +431,7 @@ final class AccountMenuPainter implements WidgetRenderer {
               stackIn_72_0 = 40;
               stackIn_72_1 = ArchiveSource.field_a << 4;
               stackIn_73_2 = !(param0);
-              var2Lifetime5 = stackIn_72_0 + (ClientProtocolPhaseAndLevelState.a(stackIn_72_1, stackIn_73_2) * 40 >> 16);
+              var2Lifetime5 = stackIn_72_0 + (ClientProtocolPhaseAndLevelState.lookupSineByAngleIndex(stackIn_72_1, stackIn_73_2) * 40 >> 16);
               if (var2Lifetime5 <= 0) {
                 FiringInstructions.drawBenefitsScreenshotPreview((byte) -125);
                 IntrusiveNodeHashTable.field_e[field_h].draw(269, 340);
@@ -503,7 +503,7 @@ final class AccountMenuPainter implements WidgetRenderer {
         if (param1 != -1) {
           AccountMenuPainter.a(-78);
         }
-        System.out.println("Error: " + PacketBitMaskTable.a(param0, "\n", "%0a", true));
+        System.out.println("Error: " + PacketBitMaskTable.replaceAllTextOccurrences(param0, "\n", "%0a", true));
     }
 
     public final void paintWidget(byte param0, int param1, boolean param2, int param3, UiWidget param4) {

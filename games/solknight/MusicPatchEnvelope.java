@@ -21,11 +21,11 @@ final class MusicPatchEnvelope {
         field_k = null;
         if (param0 != -6960) {
           PlatformTaskDispatcher var2 = (PlatformTaskDispatcher) null;
-          MusicPatchEnvelope.a(107, 48, (PlatformTaskDispatcher) null, 12, (byte) 17, 41);
+          MusicPatchEnvelope.createFullscreenFocusCanvas(107, 48, (PlatformTaskDispatcher) null, 12, (byte) 17, 41);
         }
     }
 
-    final static FullscreenFocusCanvas a(int param0, int param1, PlatformTaskDispatcher param2, int param3, byte param4, int param5) {
+    final static FullscreenFocusCanvas createFullscreenFocusCanvas(int param0, int param1, PlatformTaskDispatcher param2, int param3, byte param4, int param5) {
         java.awt.Frame var6 = null;
         RuntimeException var6_ref = null;
         FullscreenFocusCanvas var7 = null;
@@ -38,7 +38,7 @@ final class MusicPatchEnvelope {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9 = IterableNodeHashTable.a(true, param5, param2, param0, param1, param3);
+          var9 = IterableNodeHashTable.enterFullscreenFrame(true, param5, param2, param0, param1, param3);
           var6 = var9;
           if (var9 == null) {
             stackIn_2_0 = null;

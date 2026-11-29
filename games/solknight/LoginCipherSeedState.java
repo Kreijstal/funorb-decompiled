@@ -5,7 +5,7 @@ final class LoginCipherSeedState {
     static int[] field_a;
 
     final static void applyScaledAudioVolume(byte param0) {
-        SoundLoadingAndRankingState.a((byte) 98, MenuPainterAndWeaponResources.field_l * RadialSelectorWidget.field_K >> 8);
+        SoundLoadingAndRankingState.setMusicPlaybackVolume((byte) 98, MenuPainterAndWeaponResources.field_l * RadialSelectorWidget.field_K >> 8);
         if (param0 >= -114) {
           LoginCipherSeedState.applyScaledAudioVolume((byte) 111);
         }

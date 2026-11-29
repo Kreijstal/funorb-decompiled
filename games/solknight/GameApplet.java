@@ -265,7 +265,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final static long b(int param0) {
+    final static long getElapsedClientMillis(int param0) {
         RuntimeException var1 = null;
         long stackIn_4_0 = 0L;
         RuntimeException decompiledCaughtException = null;

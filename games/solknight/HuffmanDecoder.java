@@ -38,7 +38,7 @@ final class HuffmanDecoder {
         return AccountFeedbackAndFrameHistory.field_g;
     }
 
-    final int a(int param0, int param1, int param2, byte[] param3, int param4, byte[] param5) {
+    final int decodeHuffmanBytes(int param0, int param1, int param2, byte[] param3, int param4, byte[] param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;
@@ -86,7 +86,7 @@ final class HuffmanDecoder {
           var7_int = 0;
           if (param2 != 4) {
             var12 = (byte[]) null;
-            this.a(71, -42, -78, (byte[]) null, -81, (byte[]) null);
+            this.decodeHuffmanBytes(71, -42, -78, (byte[]) null, -81, (byte[]) null);
           }
           param4 = param4 + param0;
           var8 = param1;

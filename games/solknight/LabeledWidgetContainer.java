@@ -29,11 +29,11 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         field_H = null;
     }
 
-    final static int a(byte param0) {
+    final static int serviceArchiveConnection(byte param0) {
         PlayfieldHudAndArchiveSupport.field_b.pollArchiveSources(24561);
         int var1 = 17 / ((40 - param0) / 47);
         if (!UsernameLoginCredentials.field_c.pollNetwork((byte) 0)) {
-          return FrameHistoryAndPlayfieldResources.a((byte) 83);
+          return FrameHistoryAndPlayfieldResources.advanceArchiveSocketHandshake((byte) 83);
         }
         return 0;
     }
@@ -58,7 +58,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               if (param0 < -60) {
                 return;
               }
-              LabeledWidgetContainer.a((byte) -80);
+              LabeledWidgetContainer.serviceArchiveConnection((byte) -80);
               return;
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -197,7 +197,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           if (!param0) {
             return 0;
           }
-          GameKeyHandler.field_b.updatePointerSelection(-117, BufferedSocket.a(BufferedSocket.field_m, PacketBuffer.field_j, 0), BufferedSocket.a(StandardContentDialog.field_gb, SpriteState.field_o, 0));
+          GameKeyHandler.field_b.updatePointerSelection(-117, BufferedSocket.hitTestAccountChoices(BufferedSocket.field_m, PacketBuffer.field_j, 0), BufferedSocket.hitTestAccountChoices(StandardContentDialog.field_gb, SpriteState.field_o, 0));
           if (GameKeyHandler.field_b.wasSelectionActivated((byte) -8)) {
             if (GameKeyHandler.field_b.field_f == 0) {
               stackIn_62_0 = 3;

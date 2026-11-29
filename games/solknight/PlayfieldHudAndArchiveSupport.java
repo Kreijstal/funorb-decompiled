@@ -21,7 +21,7 @@ final class PlayfieldHudAndArchiveSupport {
         int var6Lifetime1;
         var7 = SolKnight.field_L ? 1 : 0;
         try {
-          AccountAndGameInputState.a(FrameHistoryAndPlayfieldResources.field_e, 7);
+          AccountAndGameInputState.drawPlanetAndPlayfieldBackground(FrameHistoryAndPlayfieldResources.field_e, 7);
           ClientClockAndMusicLoadingText.updateRegisteredDialogBounds(-76, BufferedSocket.field_m, PacketBuffer.field_j);
           if (!FrameHistoryAndPlayfieldResources.field_e &&
             PacketBuffer.field_j != -1) {
@@ -36,7 +36,7 @@ final class PlayfieldHudAndArchiveSupport {
             SoftwareRasterizer.clearRaster();
             BufferedSocket.field_b.drawCentred(LoginPanel.substituteIndexedPlaceholders(ComboAndScoreRowState.field_m, new String[]{Integer.toString(ComboAndFullscreenStatusState.field_j)}, -63), 128, BufferedSocket.field_b.field_F, 16777215, 8421504);
             Bzip2State.field_e.setAsRasterTarget(true);
-            EmailFormatValidator.field_n.a(ProxyAuthenticationRequiredException.field_a, 46, 107, 0, 125);
+            EmailFormatValidator.field_n.drawRotatedScaled(ProxyAuthenticationRequiredException.field_a, 46, 107, 0, 125);
           }
           if (ProgressMessageDialog.field_ib > 0 &&
             ResultsAndAccountStatusState.field_e > 0) {
@@ -47,7 +47,7 @@ final class PlayfieldHudAndArchiveSupport {
             SoftwareRasterizer.clearRaster();
             BufferedSocket.field_b.drawCentred(LoginPanel.substituteIndexedPlaceholders(ArchiveIndex.field_p, new String[]{Integer.toString(ResultsAndAccountStatusState.field_e)}, -63), 128, BufferedSocket.field_b.field_F, 16777215, 8421504);
             Bzip2State.field_e.setAsRasterTarget(true);
-            EmailFormatValidator.field_n.a(ProgressMessageDialog.field_ib, 46, 109, 0, 475);
+            EmailFormatValidator.field_n.drawRotatedScaled(ProgressMessageDialog.field_ib, 46, 109, 0, 475);
           }
           if (LoginRetryAndKeyboardState.field_a > 0) {
             if (LoginRetryAndKeyboardState.field_a >= 500) {
@@ -94,7 +94,7 @@ final class PlayfieldHudAndArchiveSupport {
           }
           if (param1 != -48) {
             var8 = (Archive) null;
-            PlayfieldHudAndArchiveSupport.a((Archive) null, true, (byte) -71, (Archive) null, (Archive) null);
+            PlayfieldHudAndArchiveSupport.initializeAccountUi((Archive) null, true, (byte) -71, (Archive) null, (Archive) null);
           }
           DisplayMode.a(var2_intLifetime1 + 15, 47, -15 + (640 - var2_intLifetime1), TextLineMetrics.field_d, 433, 2);
           if (0 < InsetInputFieldRenderer.field_p) {
@@ -141,15 +141,15 @@ final class PlayfieldHudAndArchiveSupport {
         }
     }
 
-    final static void a(Archive param0, boolean param1, byte param2, Archive param3, Archive param4) {
-        MenuPainterAndWeaponResources.field_h = AccountLinkButton.a("", false);
+    final static void initializeAccountUi(Archive param0, boolean param1, byte param2, Archive param3, Archive param4) {
+        MenuPainterAndWeaponResources.field_h = AccountLinkButton.createAccountValidationResult("", false);
         MenuPainterAndWeaponResources.field_h.recordValidationResponse(false, (byte) -75);
         ProgressMessageDialog.loadSharedDialogArtwork(param0, false, param3, param4);
         if (param2 != -110) {
           return;
         }
         try {
-          FullscreenAndScoreMenuState.b(-13408);
+          FullscreenAndScoreMenuState.initializeAccountDialogManager(-13408);
           ComboAndScoreRowState.field_o = MatchingFieldValidator.field_p;
           PacketBuffer.field_i = MatchingFieldValidator.field_p;
         } catch (RuntimeException runtimeException) {

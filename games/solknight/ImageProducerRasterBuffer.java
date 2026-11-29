@@ -26,7 +26,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         this.field_k.imageComplete(2);
     }
 
-    final static void c(int param0) {
+    final static void handleProgressDataReply(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;

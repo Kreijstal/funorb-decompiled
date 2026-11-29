@@ -5,7 +5,7 @@ final class IntrusiveDequeIterator {
     private IntrusiveDeque field_b;
     private IntrusiveNode field_a;
 
-    final static void a(boolean param0, byte param1) {
+    final static void initializeFullscreenOverlay(boolean param0, byte param1) {
         int var2;
         int var3;
         int var2Lifetime1;
@@ -16,7 +16,7 @@ final class IntrusiveDequeIterator {
         }
         if (0 < ComboAndFullscreenStatusState.field_l) {
           if (null == MusicPatch.field_l) {
-            FullscreenCanvasState.field_k = MusicPatchEnvelope.a(480, 0, DialogPhaseAndAppletAudioState.field_c, 640, (byte) -81, 0);
+            FullscreenCanvasState.field_k = MusicPatchEnvelope.createFullscreenFocusCanvas(480, 0, DialogPhaseAndAppletAudioState.field_c, 640, (byte) -81, 0);
           } else {
             FullscreenCanvasState.field_k = MusicPatch.field_l.enterFullscreen(false);
             SecondaryNodeHashTable.notifyAppletResize(2, param1 + 1);
@@ -31,7 +31,7 @@ final class IntrusiveDequeIterator {
             return;
           }
           if (AccountServiceAndBytePoolSupport.field_j) {
-            MenuAndCacheResources.a(param0, true, var2);
+            MenuAndCacheResources.showGameOverlay(param0, true, var2);
           }
           return;
         }
@@ -43,7 +43,7 @@ final class IntrusiveDequeIterator {
           if (!AccountServiceAndBytePoolSupport.field_j) {
             return;
           }
-          MenuAndCacheResources.a(param0, true, var2Lifetime1);
+          MenuAndCacheResources.showGameOverlay(param0, true, var2Lifetime1);
           return;
         }
         var2Lifetime2 = 0;
@@ -53,7 +53,7 @@ final class IntrusiveDequeIterator {
         if (!AccountServiceAndBytePoolSupport.field_j) {
           return;
         }
-        MenuAndCacheResources.a(param0, true, var2Lifetime2);
+        MenuAndCacheResources.showGameOverlay(param0, true, var2Lifetime2);
     }
 
     final IntrusiveNode beginForwardAt(IntrusiveNode param0, int param1) {
@@ -67,7 +67,7 @@ final class IntrusiveDequeIterator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 <= 108) {
-            IntrusiveDequeIterator.a(false, (byte) -115);
+            IntrusiveDequeIterator.initializeFullscreenOverlay(false, (byte) -115);
           }
           if (param0 != null) {
             var3 = param0;
