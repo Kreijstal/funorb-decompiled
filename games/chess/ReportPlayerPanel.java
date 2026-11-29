@@ -970,7 +970,7 @@ final class ReportPlayerPanel extends LobbyWidget {
           var5_int = -71 % ((-3 - param1) / 54);
           if (null != LobbyScrollbar.field_Rb) {
             if (sc.field_d.field_L != 0) {
-              ConfirmedEmailAvailabilityValidator.a(param4, LobbyScrollbar.field_Rb.g((byte) -80), 28113);
+              ConfirmedEmailAvailabilityValidator.a(param4, LobbyScrollbar.field_Rb.getLobbyTableId((byte) -80), 28113);
             }
             if (ChessScreenController.field_g.field_L != 0) {
               SocketArchiveNetworkClient.field_w = true;

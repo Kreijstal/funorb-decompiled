@@ -14,7 +14,7 @@ abstract class IndexedSpriteState {
     static LobbyWidget field_c;
     static int[][] field_n;
     static LobbyWidget field_b;
-    static ta field_g;
+    static SpriteStateButton field_g;
     static int field_d;
 
     public static void clearStaticReferences(byte param0) {

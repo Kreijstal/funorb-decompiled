@@ -15,7 +15,7 @@ final class ProxySocketConnector extends SocketConnector {
         if (param1 != 2278) {
           return 0.29154005432218943;
         }
-        return li.field_d[65535 & (int)(32768.0 * param0 / 3.141592653589793)];
+        return QuickChatParameterAndSpriteSupport.field_d[65535 & (int)(32768.0 * param0 / 3.141592653589793)];
     }
 
     final java.net.Socket openSocket(byte param0) throws IOException {
@@ -386,7 +386,7 @@ final class ProxySocketConnector extends SocketConnector {
             return null;
           }
           var6 = (CharSequence) ((Object) param1);
-          var2 = DualLinkDeque.a(var6, param0 + param0);
+          var2 = DualLinkDeque.normalizeDisplayName(var6, param0 + param0);
           if (var2 == null) {
             stackIn_10_0 = null;
             return (ContactListRow) (stackIn_10_0);
@@ -394,7 +394,7 @@ final class ProxySocketConnector extends SocketConnector {
           var3 = (ContactListRow) (DateInputWidget.field_M.get((long)var2.hashCode(), param0 ^ -3001));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_Fb);
-            var4 = DualLinkDeque.a(var7, -2);
+            var4 = DualLinkDeque.normalizeDisplayName(var7, -2);
             if (var4.equals(var2)) {
               stackIn_17_0 = var3;
               return stackIn_17_0;

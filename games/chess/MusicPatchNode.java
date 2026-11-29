@@ -68,7 +68,7 @@ final class MusicPatchNode extends IntrusiveNode {
             return false;
           }
           var3 = (CharSequence) ((Object) param1);
-          stackIn_4_0 = NetworkArchiveRequest.field_A.equals(DualLinkDeque.a(var3, param0 - 15));
+          stackIn_4_0 = NetworkArchiveRequest.field_A.equals(DualLinkDeque.normalizeDisplayName(var3, param0 - 15));
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -87,9 +87,9 @@ final class MusicPatchNode extends IntrusiveNode {
     final static int a(boolean param0) {
         if (param0) {
           field_I = (String) null;
-          return tf.field_o - vh.field_g;
+          return DelayedGamePacket.field_o - vh.field_g;
         }
-        return tf.field_o - vh.field_g;
+        return DelayedGamePacket.field_o - vh.field_g;
     }
 
     public static void a(int param0) {

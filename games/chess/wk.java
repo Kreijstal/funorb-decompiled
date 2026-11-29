@@ -42,7 +42,7 @@ final class wk {
           var4_int = param0.getGroupIdByName(param3, 0);
           var5 = param0.getFileIdByName(param2, 7, var4_int);
           if (param1 == 1) {
-            stackIn_4_0 = li.a(var5, (byte) -2, param0, var4_int);
+            stackIn_4_0 = QuickChatParameterAndSpriteSupport.loadFirstIndexedSpriteById(var5, (byte) -2, param0, var4_int);
             return stackIn_4_0;
           }
           stackIn_2_0 = (RgbSprite) null;

@@ -67,7 +67,7 @@ final class fg {
             stackIn_14_2 = null;
             stackIn_14_3 = null;
             stackIn_14_4 = RegistrationAgreementPane.field_L.getCodeBase();
-            stackIn_14_5 = new StringBuilder().append("clienterror.ws?c=").append(cg.field_a).append("&u=");
+            stackIn_14_5 = new StringBuilder().append("clienterror.ws?c=").append(AccountAndMenuSupport.field_a).append("&u=");
             if (null == TextLineMetrics.field_h) {
               stackIn_15_2 = null;
               stackIn_15_3 = null;

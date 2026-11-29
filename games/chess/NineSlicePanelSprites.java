@@ -260,9 +260,9 @@ final class NineSlicePanelSprites {
         int var10 = 0;
         var10 = Chess.field_G;
         try {
-          var1_int = -vh.field_g + tf.field_o;
+          var1_int = -vh.field_g + DelayedGamePacket.field_o;
           vh.field_g = -(var1_int >> 1) + MenuSelectionInput.field_k;
-          tf.field_o = var1_int + vh.field_g;
+          DelayedGamePacket.field_o = var1_int + vh.field_g;
           LobbyTabLayout.field_c = -(LobbyMenuAndPiecePreviewResources.field_d >> 1) + LobbyScrollbar.field_Fb;
           var2 = LobbyTabLayout.field_c;
           var3 = 0;

@@ -10,7 +10,7 @@ final class DualLinkDeque {
     static int field_a;
     static SoftwareModelMesh[] field_f;
 
-    final int c(int param0) {
+    final int size(int param0) {
         int var4 = Chess.field_G;
         int var2 = 0;
         DualLinkNode var3 = this.field_g.secondaryNext;
@@ -29,7 +29,7 @@ final class DualLinkDeque {
         return var2;
     }
 
-    final DualLinkNode a(byte param0) {
+    final DualLinkNode removeFirst(byte param0) {
         DualLinkNode var2 = this.field_g.secondaryNext;
         if (param0 != -75) {
           byte[] var3 = (byte[]) null;
@@ -147,7 +147,7 @@ final class DualLinkDeque {
           if (param0 == 0) {
             return;
           }
-          this.b(2);
+          this.beginForward(2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -169,7 +169,7 @@ final class DualLinkDeque {
         this.field_g.secondaryPrevious = this.field_g;
     }
 
-    final DualLinkNode b(int param0) {
+    final DualLinkNode beginForward(int param0) {
         DualLinkNode var2 = this.field_g.secondaryNext;
         if (var2 == this.field_g) {
           this.field_e = null;
@@ -183,7 +183,7 @@ final class DualLinkDeque {
         return var2;
     }
 
-    final static String a(CharSequence param0, int param1) {
+    final static String normalizeDisplayName(CharSequence param0, int param1) {
         int var6 = 0;
         StringBuilder discarded$0 = null;
         Object stackIn_3_0 = null;
@@ -211,14 +211,14 @@ final class DualLinkDeque {
           var2_int = 0;
           var3 = param0.length();
           while (var3 > var2_int) {
-            if (cg.a(2, param0.charAt(var2_int))) {
+            if (AccountAndMenuSupport.isDisplayNameSeparator(2, param0.charAt(var2_int))) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var3 > var2_int) {
-            if (cg.a(2, param0.charAt(var3 - 1))) {
+            if (AccountAndMenuSupport.isDisplayNameSeparator(2, param0.charAt(var3 - 1))) {
               var3--;
               continue;
             }
@@ -262,7 +262,7 @@ final class DualLinkDeque {
         }
     }
 
-    final DualLinkNode b(byte param0) {
+    final DualLinkNode nextForward(byte param0) {
         DualLinkNode var2 = this.field_e;
         if (var2 == this.field_g) {
           this.field_e = null;

@@ -53,7 +53,7 @@ final class LobbyContactSupport {
               var3_int = param1;
             }
             var4 = new byte[var3_int];
-            param0.position = param0.position + cg.field_c.decompress((byte) 115, param0.data, var3_int, param0.position, 0, var4);
+            param0.position = param0.position + AccountAndMenuSupport.field_c.decompress((byte) 115, param0.data, var3_int, param0.position, 0, var4);
             var5 = gh.decodeCp1252String(var4, 0, -161, var3_int);
             if (param2 >= 54) {
               stackIn_8_0 = var5;
@@ -96,7 +96,7 @@ final class LobbyContactSupport {
           }
           if (vk.field_g == 2 &&
             PasswordLoginCredentials.field_f != null &&
-            PasswordLoginCredentials.field_f.equals(DualLinkDeque.a((CharSequence) ((Object) param1), -2))) {
+            PasswordLoginCredentials.field_f.equals(DualLinkDeque.normalizeDisplayName((CharSequence) ((Object) param1), -2))) {
             return true;
           }
           return false;
@@ -219,14 +219,14 @@ final class LobbyContactSupport {
               var9 != 0) {
               var5 = var4_ref_String;
             }
-            var6 = hh.a(param0 ^ -15069, var4_ref_String);
+            var6 = hh.findIgnoredContactByName(param0 ^ -15069, var4_ref_String);
             var7 = var1.readString(0);
-            var8 = DualLinkDeque.a((CharSequence) ((Object) var4_ref_String), param0 ^ -115);
+            var8 = DualLinkDeque.normalizeDisplayName((CharSequence) ((Object) var4_ref_String), param0 ^ -115);
             if (var8 == null) {
               var8 = var4_ref_String;
             }
             if (var6 == null) {
-              var6 = hh.a(-15024, var7);
+              var6 = hh.findIgnoredContactByName(-15024, var7);
               if (var6 != null) {
                 LobbyPlayerRow.field_Ib.put(true, var6, (long)var8.hashCode());
               }
@@ -266,7 +266,7 @@ final class LobbyContactSupport {
             var3 = var1.readString(0);
             ByteStorage.field_a = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(-82);
-            AccountNameCheck.a(2, var4);
+            AccountNameCheck.unpackChatVisibilityPreferences(2, var4);
             return;
           }
           if (DateInputWidget.field_M == null) {
@@ -283,12 +283,12 @@ final class LobbyContactSupport {
           if (null == var6Lifetime1) {
             var6Lifetime1 = ProxySocketConnector.findFriendByName(-1, var5Lifetime1);
             if (null != var6Lifetime1) {
-              DateInputWidget.field_M.put(true, var6Lifetime1, (long)DualLinkDeque.a((CharSequence) ((Object) var4_ref_StringLifetime1), -2).hashCode());
+              DateInputWidget.field_M.put(true, var6Lifetime1, (long)DualLinkDeque.normalizeDisplayName((CharSequence) ((Object) var4_ref_StringLifetime1), -2).hashCode());
             }
           }
           if (null == var6Lifetime1) {
             var6Lifetime1 = new ContactListRow();
-            DateInputWidget.field_M.put(true, var6Lifetime1, (long)DualLinkDeque.a((CharSequence) ((Object) var4_ref_StringLifetime1), -2).hashCode());
+            DateInputWidget.field_M.put(true, var6Lifetime1, (long)DualLinkDeque.normalizeDisplayName((CharSequence) ((Object) var4_ref_StringLifetime1), -2).hashCode());
             fieldTemp$1 = wg.field_w;
             wg.field_w = wg.field_w + 1;
             var6Lifetime1.field_Ib = fieldTemp$1;

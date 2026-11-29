@@ -23,7 +23,7 @@ final class pg extends IntrusiveNode {
         int var1 = -24 % ((-47 - param0) / 56);
     }
 
-    final static void a(byte param0, QuickChatMenu param1) {
+    final static void showQuickChatMenu(byte param0, QuickChatMenu param1) {
         if (param1 == null) {
           return;
         }

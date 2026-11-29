@@ -18,7 +18,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
     static String field_s;
     static ResourceArchive field_m;
 
-    final static LobbyWidget c(byte param0) {
+    final static LobbyWidget getLobbyIgnoreListContent(byte param0) {
         if (param0 != 70) {
           return (LobbyWidget) null;
         }
@@ -55,7 +55,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
         }
     }
 
-    final static boolean a(int[] param0, long param1, int param2, String param3, byte param4) {
+    final static boolean openQuickChatPhraseMenu(int[] param0, long param1, int param2, String param3, byte param4) {
         QuickChatMenu var6 = null;
         RuntimeException var6_ref = null;
         String var7 = null;
@@ -75,15 +75,15 @@ final class ReflectionCheckRequest extends IntrusiveNode {
           }
           if (param4 <= 99) {
             var7 = (String) null;
-            ReflectionCheckRequest.a((int[]) null, -126L, 111, (String) null, (byte) 60);
+            ReflectionCheckRequest.openQuickChatPhraseMenu((int[]) null, -126L, 111, (String) null, (byte) 60);
           }
           vk.field_g = param2;
           FullscreenNoticeType.field_c = param3;
           var8 = (CharSequence) ((Object) param3);
-          PasswordLoginCredentials.field_f = DualLinkDeque.a(var8, -2);
+          PasswordLoginCredentials.field_f = DualLinkDeque.normalizeDisplayName(var8, -2);
           TextHotspotBounds.field_p = param1;
           var6 = QuickChatMenuSupport.buildQuickChatPhraseMenu(AccountAndContactSupport.field_d, param0, AwtRasterBuffer.field_g, wk.field_c, 13911);
-          pg.a((byte) -18, var6);
+          pg.showQuickChatMenu((byte) -18, var6);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

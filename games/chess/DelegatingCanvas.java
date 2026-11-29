@@ -11,7 +11,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
     static IndexedSprite field_g;
     static String[] field_b;
 
-    final static CoverageBitmapFont a(byte[] param0, int param1) {
+    final static CoverageBitmapFont createAlphaFontFromDecodedGlyphs(byte[] param0, int param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_4_0 = null;
@@ -73,7 +73,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         field_d = null;
     }
 
-    final static PcmSample a(byte param0, int param1) {
+    final static PcmSample createSineWaveSample(byte param0, int param1) {
         int var6 = 0;
         int var7 = Chess.field_G;
         PcmSample var2 = new PcmSample(22050, param1);
@@ -88,7 +88,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         return (PcmSample) null;
     }
 
-    final static boolean a(int param0, String param1, String param2) {
+    final static boolean isAcceptablePassword(int param0, String param1, String param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;

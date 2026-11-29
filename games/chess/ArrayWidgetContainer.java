@@ -83,7 +83,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
         int var4 = 0;
         try {
           if (param1 != 46) {
-            ArrayWidgetContainer.f((byte) -11);
+            ArrayWidgetContainer.appendSeedFileBytes((byte) -11);
           }
           var5 = EditableTextField.field_U;
           var5.writeCipheredByte(param2, param1 ^ -90);
@@ -385,7 +385,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
         field_G = null;
         field_H = null;
         if (param0 != 0) {
-          ArrayWidgetContainer.f((byte) -91);
+          ArrayWidgetContainer.appendSeedFileBytes((byte) -91);
         }
         field_D = null;
     }
@@ -580,7 +580,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
         }
     }
 
-    final static void f(byte param0) {
+    final static void appendSeedFileBytes(byte param0) {
         try {
           if (DiskArchiveRequest.field_z != null) {
             try {

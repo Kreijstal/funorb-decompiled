@@ -135,7 +135,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("loginm2", -89);
                 if (null != var2) {
-                  li.field_b = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  QuickChatParameterAndSpriteSupport.field_b = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("loginm1", -103);
                 if (null != var2) {
@@ -731,7 +731,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("you_cannot_join_in_progress", -124);
                 if (var2 != null) {
-                  li.field_c = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  QuickChatParameterAndSpriteSupport.field_c = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("you_can_spectate", -79);
                 if (null != var2) {
@@ -1549,7 +1549,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("create_optin_news", -89);
                 if (null != var2) {
-                  li.field_a = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  QuickChatParameterAndSpriteSupport.field_a = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("create_agreeterms", -125);
                 if (null != var2) {
@@ -1765,7 +1765,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("unable_to_add_friend", -87);
                 if (var2 != null) {
-                  tf.field_k = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  DelayedGamePacket.field_k = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("unable_to_add_ignore", -111);
                 if (var2 != null) {

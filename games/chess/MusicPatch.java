@@ -666,7 +666,7 @@ final class MusicPatch extends IntrusiveNode {
         Throwable decompiledCaughtException = null;
         var1_ref = lg.field_d;
         synchronized (var1_ref) {
-          if (EncodedNameLoginCredentials.field_h == ta.field_y) {
+          if (EncodedNameLoginCredentials.field_h == SpriteStateButton.field_y) {
             return false;
           }
           vg.field_a = ag.field_a[EncodedNameLoginCredentials.field_h];

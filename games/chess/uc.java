@@ -10,7 +10,7 @@ final class uc {
     static LobbyWidget field_c;
     static int[] field_e;
 
-    final static LobbyWidget b(int param0) {
+    final static LobbyWidget getContactListRowsWidget(int param0) {
         if (param0 != -17260) {
           return (LobbyWidget) null;
         }
@@ -26,7 +26,7 @@ final class uc {
         field_f = null;
     }
 
-    final static void a(byte param0) {
+    final static void clearMouseInputHandler(byte param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;

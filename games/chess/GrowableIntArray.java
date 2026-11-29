@@ -45,7 +45,7 @@ final class GrowableIntArray {
         }
     }
 
-    final static short[] a(short[] param0, int param1, BitPacketBuffer param2, int param3) {
+    final static short[] readPackedShortArray(short[] param0, int param1, BitPacketBuffer param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -198,7 +198,7 @@ final class GrowableIntArray {
         }
     }
 
-    final static void a(int param0, RgbSprite[] param1, int param2, int param3, int param4) {
+    final static void drawThreePartHorizontalFrame(int param0, RgbSprite[] param1, int param2, int param3, int param4) {
         int var8 = 0;
         int var9 = 0;
         int var10 = Chess.field_G;
@@ -249,7 +249,7 @@ final class GrowableIntArray {
         this.field_c = var4;
     }
 
-    final static void a(String param0, LobbyTableRow param1, byte param2, boolean param3) {
+    final static void openLobbyTableContextMenu(String param0, LobbyTableRow param1, byte param2, boolean param3) {
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -268,7 +268,7 @@ final class GrowableIntArray {
         String var14 = null;
         LobbyContextMenuController var15 = null;
         try {
-          DirectByteStorage.createPlayerActionContextWithIntGuard(0L, (String) null, -103, LobbyWidget.field_zb, -1, param1, (int[]) null, param1.g((byte) -82), (String) null);
+          DirectByteStorage.createPlayerActionContextWithIntGuard(0L, (String) null, -103, LobbyWidget.field_zb, -1, param1, (int[]) null, param1.getLobbyTableId((byte) -82), (String) null);
           if (param1.field_Vb && (param1.field_Mb == 2 ||
             !(2 > sk.field_t))) {
             var9 = pi.field_d;
@@ -326,7 +326,7 @@ final class GrowableIntArray {
         }
     }
 
-    final static void a(int param0) {
+    final static void resetChatTextInput(int param0) {
         sg.field_c.setLength(param0);
         vk.field_g = 0;
     }
@@ -414,7 +414,7 @@ final class GrowableIntArray {
         try {
           if (param0 != 0) {
             var3 = (BitPacketBuffer) null;
-            GrowableIntArray.a((short[]) null, 52, (BitPacketBuffer) null, 27);
+            GrowableIntArray.readPackedShortArray((short[]) null, 52, (BitPacketBuffer) null, 27);
           }
           stackIn_3_0 = param1.tryLoadAllGroups((byte) -40);
           return stackIn_3_0;

@@ -145,10 +145,10 @@ final class QuickChatMenuSupport {
           if (param2 <= 118) {
             field_f = (BrowserLoginMethod) null;
           }
-          if (!EmailFormatValidator.a(param1, param0, param3, (byte) 83)) {
+          if (!EmailFormatValidator.decodeSpriteSheetFromArchive(param1, param0, param3, (byte) 83)) {
             return null;
           }
-          stackIn_6_0 = DelegatingCanvas.a(param4.getFile(param1, param0, 5847), 127);
+          stackIn_6_0 = DelegatingCanvas.createAlphaFontFromDecodedGlyphs(param4.getFile(param1, param0, 5847), 127);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

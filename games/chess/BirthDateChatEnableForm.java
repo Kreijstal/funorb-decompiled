@@ -42,7 +42,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         vk.field_g = 0;
     }
 
-    final static RgbSprite[] a(byte param0, int param1, ResourceArchive param2, int param3) {
+    final static RgbSprite[] loadRgbOrArgbSpritesById(byte param0, int param1, ResourceArchive param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         RuntimeException stackIn_6_0 = null;
@@ -51,7 +51,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         RuntimeException decompiledCaughtException = null;
         try {
           var4_int = 76 / ((param0 - 9) / 61);
-          if (EmailFormatValidator.a(param3, param1, param2, (byte) 83)) {
+          if (EmailFormatValidator.decodeSpriteSheetFromArchive(param3, param1, param2, (byte) 83)) {
             return rf.buildDecodedRgbOrArgbSprites((byte) 8);
           }
           return null;
@@ -125,7 +125,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         }
     }
 
-    final static int m(int param0) {
+    final static int packChatVisibilityPreferences(int param0) {
         if (param0 >= 32) {
           return WeightedLruCache.field_d + ((GuestPlayConfirmationForm.field_Q << 2) + (sg.field_d << 4));
         }

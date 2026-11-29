@@ -108,17 +108,17 @@ class EncodedNameLoginCredentials extends LoginCredentials {
               od.field_W = false;
               var3_int = 1;
             }
-            wc.drawStartupProgressBar(LobbyInterfaceSupport.field_e, var3_int != 0, BrowserLoginMethod.getStartupLoadingStatusText(false), AlphaWidgetContainer.i(120), false);
+            wc.drawStartupProgressBar(LobbyInterfaceSupport.field_e, var3_int != 0, BrowserLoginMethod.getStartupLoadingStatusText(false), AlphaWidgetContainer.getStartupResourceProgressPercent(120), false);
             return;
           }
           if (!mk.b((byte) 109)) {
             SoftwareRasterizer.clearRaster();
-            IntrusiveDeque.a(240, (byte) -117, 320);
+            IntrusiveDeque.drawStartupLogoAnimation(240, (byte) -117, 320);
             MusicPatch.drawRasterToCanvas(0, (byte) 98, param0, 0);
             return;
           }
           if (StripedProgressWidget.field_Q != 0) {
-            cg.a(-12, param0);
+            AccountAndMenuSupport.drawStartupProgressToCanvas(-12, param0);
             return;
           }
           LobbyContextMenu.drawLobbyOverlayBackdrop(84, false, param2);

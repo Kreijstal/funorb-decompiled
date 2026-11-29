@@ -22,7 +22,7 @@ final class dc extends IntrusiveNode {
         field_n = null;
     }
 
-    final static void c(byte param0) {
+    final static void showAccountCreationForm(byte param0) {
         if (param0 < 124) {
           dc.isAccountCreationPromptActive(-70);
         }
@@ -30,7 +30,7 @@ final class dc extends IntrusiveNode {
         StatefulWidgetRenderer.field_w.replaceContent(DraggableWidgetContainer.field_O, 79);
     }
 
-    final static void a(int param0, int param1, boolean param2, byte param3, int param4, int param5, int param6) {
+    final static void sortRankingRange(int param0, int param1, boolean param2, byte param3, int param4, int param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_26_0 = 0;
@@ -86,8 +86,8 @@ final class dc extends IntrusiveNode {
                 }
               }
             }
-            dc.a(var9, param1, param2, (byte) -124, param4, var8, param6);
-            dc.a(param0, param1, param2, (byte) -122, var10, param5, var8);
+            dc.sortRankingRange(var9, param1, param2, (byte) -124, param4, var8, param6);
+            dc.sortRankingRange(param0, param1, param2, (byte) -122, var10, param5, var8);
             return;
           }
           for (var7_intLifetime1 = param5 - 1; param6 < var7_intLifetime1; var7_intLifetime1--) {

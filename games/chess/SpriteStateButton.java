@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ta extends MatchPointerControl {
+final class SpriteStateButton extends MatchPointerControl {
     private int field_r;
     private boolean field_s;
     private boolean field_n;
@@ -33,7 +33,7 @@ final class ta extends MatchPointerControl {
         return true;
     }
 
-    final void a(boolean param0) {
+    final void drawSpriteButton(boolean param0) {
         int var3;
         var3 = Chess.field_G;
         if (this.field_q == wk.field_b) {
@@ -55,16 +55,16 @@ final class ta extends MatchPointerControl {
         if (param0) {
           return;
         }
-        ta.resetArchiveConnectionFailureCounters(85);
+        SpriteStateButton.resetArchiveConnectionFailureCounters(85);
     }
 
-    final void a(int param0) {
+    final void updateSpriteButtonInput(int param0) {
         int var2 = 80 / ((param0 - 24) / 51);
-        this.d((byte) 19);
+        this.updateSpriteButtonState((byte) 19);
         this.field_n = wh.field_f == 1 ? true : false;
     }
 
-    private final void d(byte param0) {
+    private final void updateSpriteButtonState(byte param0) {
         boolean stackIn_8_1 = false;
         boolean stackIn_36_1 = false;
         boolean stackIn_55_1 = false;
@@ -118,7 +118,7 @@ final class ta extends MatchPointerControl {
                   this.field_d = stackIn_8_1;
                 }
                 if (param0 <= 11) {
-                  this.a(false);
+                  this.drawSpriteButton(false);
                 }
                 return;
               }
@@ -143,7 +143,7 @@ final class ta extends MatchPointerControl {
         if (param0 > 11) {
           return;
         }
-        this.a(false);
+        this.drawSpriteButton(false);
     }
 
     final boolean containsPointer(byte param0) {
@@ -166,7 +166,7 @@ final class ta extends MatchPointerControl {
         try {
           param0.unlink(-2193);
           if (param1 >= -73) {
-            ta.resetArchiveConnectionFailureCounters(29);
+            SpriteStateButton.resetArchiveConnectionFailureCounters(29);
           }
           var2 = (LobbyPlayerRow) (LobbyInterfaceSupport.field_d.beginBackward(-18110));
           while (var2 != null) {
@@ -196,7 +196,7 @@ final class ta extends MatchPointerControl {
         }
     }
 
-    ta(int param0, int param1, RgbSprite param2, RgbSprite param3, RgbSprite param4, boolean param5, boolean param6) {
+    SpriteStateButton(int param0, int param1, RgbSprite param2, RgbSprite param3, RgbSprite param4, boolean param5, boolean param6) {
         this.field_n = false;
         this.field_r = 1;
         this.field_s = false;

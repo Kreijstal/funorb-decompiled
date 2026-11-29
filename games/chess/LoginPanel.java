@@ -283,7 +283,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 }
               }
             } else {
-              dc.c((byte) 127);
+              dc.showAccountCreationForm((byte) 127);
             }
           } else {
             this.submitLogin((byte) -121);

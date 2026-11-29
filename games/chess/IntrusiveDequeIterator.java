@@ -131,7 +131,7 @@ final class IntrusiveDequeIterator {
           if (param2 != 108) {
             field_e = (LobbyWidget) null;
           }
-          if (EmailFormatValidator.a(param1, param0, param3, (byte) 83)) {
+          if (EmailFormatValidator.decodeSpriteSheetFromArchive(param1, param0, param3, (byte) 83)) {
             return ChessMatchState.decodeRgbSpriteArray((byte) -109);
           }
           return null;

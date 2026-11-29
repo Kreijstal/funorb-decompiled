@@ -227,7 +227,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               var7_ref_String = GameConnectionStage.field_h.readNullableString(true);
               var8 = GameConnectionStage.field_h.readUnsignedByte(-91);
               if ((1 & var8) != 0) {
-                ArrayWidgetContainer.f((byte) -74);
+                ArrayWidgetContainer.appendSeedFileBytes((byte) -74);
               }
               if (!param1) {
                 stackIn_43_0 = ((8 & var8) != 0);
@@ -254,7 +254,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               }
               LobbyWidget.field_J = GameConnectionStage.field_h.readString(0);
               var12 = (CharSequence) ((Object) LobbyWidget.field_J);
-              NetworkArchiveRequest.field_A = DualLinkDeque.a(var12, -2);
+              NetworkArchiveRequest.field_A = DualLinkDeque.normalizeDisplayName(var12, -2);
               FrameTimer.field_d = GameConnectionStage.field_h.readUnsignedByte(-114);
               tb.field_f = NodeHashTableIterator.field_e;
               if (ModalDialog.field_K.getCredentialType((byte) 31) == PasswordLoginCredentials.field_i) {
@@ -278,7 +278,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(ArrayWidgetContainer.getActiveApplet(81), true, new Object[]{tf.decodeBase37DisplayName(37, sj.field_i)}, "zap");
+                  JavaScriptBridge.callWithArguments(ArrayWidgetContainer.getActiveApplet(81), true, new Object[]{DelayedGamePacket.decodeBase37DisplayName(37, sj.field_i)}, "zap");
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var9_ref_Throwable = decompiledCaughtException;
@@ -317,7 +317,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                 if (ValidationStatusWidget.i((byte) 17) > 30000L) {
                   n.field_c = MultiMarkerSliderWidget.field_Q;
                 } else {
-                  n.field_c = li.field_b;
+                  n.field_c = QuickChatParameterAndSpriteSupport.field_b;
                 }
                 DirectByteStorage.field_f = false;
                 stackIn_104_0 = 3;

@@ -228,7 +228,7 @@ final class LobbyContextMenuController {
         if (param0 != 19) {
           return false;
         }
-        ReflectionCheckRequest.a(this.field_e, this.field_j, this.field_a, this.field_i, (byte) 113);
+        ReflectionCheckRequest.openQuickChatPhraseMenu(this.field_e, this.field_j, this.field_a, this.field_i, (byte) 113);
         return true;
     }
 
@@ -340,7 +340,7 @@ final class LobbyContextMenuController {
             return;
           }
           var7 = (PacketBuffer) null;
-          LobbyContextMenuController.a(29, -33, -123, 35, (PacketBuffer) null);
+          LobbyContextMenuController.writeLobbyConnectionHandshake(29, -33, -123, 35, (PacketBuffer) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -479,7 +479,7 @@ final class LobbyContextMenuController {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, PacketBuffer param4) {
+    final static void writeLobbyConnectionHandshake(int param0, int param1, int param2, int param3, PacketBuffer param4) {
         param4.writeByte(12, (byte) -81);
         param4.writeShort(17, 91);
         param4.writeShort(param0, param1 + 78);
@@ -517,7 +517,7 @@ final class LobbyContextMenuController {
         }
     }
 
-    private final static void c(int param0, int param1, int param2) {
+    private final static void selectLobbyTableForDetails(int param0, int param1, int param2) {
         LobbyTableRow var6 = null;
         LobbyTableRow var7 = null;
         BitPacketBuffer var4 = null;
@@ -582,11 +582,11 @@ final class LobbyContextMenuController {
             return true;
           }
           if (param1 == 15) {
-            LobbyContextMenuController.c(114, param2, this.field_d);
+            LobbyContextMenuController.selectLobbyTableForDetails(114, param2, this.field_d);
             return true;
           }
           if (16 == param1) {
-            LobbyContextMenuController.c(113, param2, 0);
+            LobbyContextMenuController.selectLobbyTableForDetails(113, param2, 0);
             return true;
           }
           return false;
@@ -677,7 +677,7 @@ final class LobbyContextMenuController {
         return var2Lifetime1;
     }
 
-    final static void c(int param0) {
+    final static void enterAccountProgressStage(int param0) {
         if (StripedProgressWidget.field_Q == 10) {
           sh.openAccountProgressDialog((byte) -59);
           StripedProgressWidget.field_Q = 11;

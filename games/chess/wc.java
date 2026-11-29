@@ -69,8 +69,8 @@ class wc extends DefaultTextWidgetRenderer {
         try {
           try {
             var9 = DirectByteStorage.field_h.getGraphics();
-            if (li.field_f == null) {
-              li.field_f = new java.awt.Font("Helvetica", 1, 13);
+            if (QuickChatParameterAndSpriteSupport.field_f == null) {
+              QuickChatParameterAndSpriteSupport.field_f = new java.awt.Font("Helvetica", 1, 13);
             }
             if (param1) {
               var9.setColor(java.awt.Color.black);
@@ -93,7 +93,7 @@ class wc extends DefaultTextWidgetRenderer {
               var10.setColor(java.awt.Color.black);
               var10.drawRect(1, 1, 301, 31);
               var10.fillRect(param3 * 3 + 2, 2, 300 - param3 * 3, 30);
-              var10.setFont(li.field_f);
+              var10.setFont(QuickChatParameterAndSpriteSupport.field_f);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param2, (304 - 6 * param2.length()) / 2, 22);
               var9.drawImage(ClientDisplaySupport.field_a, -152 + DisplayMode.field_c / 2, -18 + LogoMeshData.field_O / 2, (java.awt.image.ImageObserver) null);
@@ -108,12 +108,12 @@ class wc extends DefaultTextWidgetRenderer {
               var9.setColor(java.awt.Color.black);
               var9.drawRect(var7 + 1, var8 + 1, 301, 31);
               var9.fillRect(param3 * 3 + (var7 + 2), 2 + var8, 300 - 3 * param3, 30);
-              var9.setFont(li.field_f);
+              var9.setFont(QuickChatParameterAndSpriteSupport.field_f);
               var9.setColor(java.awt.Color.white);
               var9.drawString(param2, var7 + (304 - 6 * param2.length()) / 2, var8 + 22);
             }
             if (gi.field_f != null) {
-              var9.setFont(li.field_f);
+              var9.setFont(QuickChatParameterAndSpriteSupport.field_f);
               var9.setColor(java.awt.Color.white);
               var9.drawString(gi.field_f, DisplayMode.field_c / 2 - 6 * gi.field_f.length() / 2, -26 + LogoMeshData.field_O / 2);
             }

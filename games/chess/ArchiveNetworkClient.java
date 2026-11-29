@@ -24,14 +24,14 @@ abstract class ArchiveNetworkClient {
         if (param0 != 14562) {
           this.field_m = 121;
         }
-        return this.field_o.c(-19099) + this.field_e.c(-19099);
+        return this.field_o.size(-19099) + this.field_e.size(-19099);
     }
 
     final int getPrefetchRequestCount(int param0) {
         if (param0 != -3151) {
           this.field_p = (DualLinkDeque) null;
         }
-        return this.field_f.c(-19099) + this.field_p.c(-19099);
+        return this.field_f.size(-19099) + this.field_p.size(-19099);
     }
 
     final static void a(String[] args, int param1, int param2, byte[] param3, String[] param4, ResourceArchive param5, int param6, String[][] param7, String[] param8, byte[] param9, String[][] param10, int param11, RgbSprite[][] param12, int[] param13, RgbSprite[][] param14) {

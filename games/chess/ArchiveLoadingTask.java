@@ -126,7 +126,7 @@ final class ArchiveLoadingTask {
             return stackIn_3_0;
           }
           if (LobbyChatMessage.field_g != 2) {
-            stackIn_7_0 = tf.field_k;
+            stackIn_7_0 = DelayedGamePacket.field_k;
             return stackIn_7_0;
           }
           if (MusicPatchNode.matchesLocalDisplayName((byte) 13, param2)) {

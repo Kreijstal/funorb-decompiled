@@ -33,7 +33,7 @@ class ChessBoardState {
             pg.field_s = AsyncUrlDownload.field_h;
             DequeWidgetContainer.field_D = false;
           }
-          if (CachedArchiveSource.a(AsyncUrlDownload.field_h, true)) {
+          if (CachedArchiveSource.isLobbyScreenIndex(AsyncUrlDownload.field_h, true)) {
             var4_int = 0;
             ClientContextException.field_e[AsyncUrlDownload.field_h].initializeScreenSelection((byte) 123, param1, var4_int);
           }

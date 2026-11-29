@@ -77,7 +77,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             }
             if (LoginCredentialType.field_b > AccountRequestState.field_c) {
               if (0 == AccountRequestState.field_c) {
-                AccountServiceResult.a(false, true);
+                AccountServiceResult.initializeLobbyWidgetPanels(false, true);
               }
               AccountRequestState.field_c = AccountRequestState.field_c + 1;
               return;
@@ -94,7 +94,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               }
               if (AccountServiceResult.field_c < LoginCredentialType.field_b) {
                 if (AccountServiceResult.field_c == 0) {
-                  AccountServiceResult.a(true, true);
+                  AccountServiceResult.initializeLobbyWidgetPanels(true, true);
                 }
                 AccountServiceResult.field_c = AccountServiceResult.field_c + 1;
                 return;

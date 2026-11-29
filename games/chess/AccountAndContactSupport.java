@@ -161,7 +161,7 @@ final class AccountAndContactSupport {
           if (param1 != -19554) {
             field_c = (String[]) null;
           }
-          stackIn_5_0 = (hh.a(-15024, param0) != null);
+          stackIn_5_0 = (hh.findIgnoredContactByName(-15024, param0) != null);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

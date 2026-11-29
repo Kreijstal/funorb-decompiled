@@ -57,8 +57,8 @@ final class ByteArrayPoolSupport {
             BufferedSocket.field_t > 0) {
             fieldTemp$3 = BufferedSocket.field_t - 1;
             BufferedSocket.field_t = BufferedSocket.field_t - 1;
-            var2 = cg.field_b[fieldTemp$3];
-            cg.field_b[BufferedSocket.field_t] = null;
+            var2 = AccountAndMenuSupport.field_b[fieldTemp$3];
+            AccountAndMenuSupport.field_b[BufferedSocket.field_t] = null;
             return var2;
           }
           if (null != RichTextWidget.field_Y) {
@@ -80,8 +80,8 @@ final class ByteArrayPoolSupport {
               BufferedSocket.field_t > 0) {
               fieldTemp$12 = BufferedSocket.field_t - 1;
               BufferedSocket.field_t = BufferedSocket.field_t - 1;
-              var2 = cg.field_b[fieldTemp$12];
-              cg.field_b[BufferedSocket.field_t] = null;
+              var2 = AccountAndMenuSupport.field_b[fieldTemp$12];
+              AccountAndMenuSupport.field_b[BufferedSocket.field_t] = null;
               return var2;
             }
             if (null != RichTextWidget.field_Y) {
@@ -123,8 +123,8 @@ final class ByteArrayPoolSupport {
               if (BufferedSocket.field_t > 0) {
                 fieldTemp$6 = BufferedSocket.field_t - 1;
                 BufferedSocket.field_t = BufferedSocket.field_t - 1;
-                var2 = cg.field_b[fieldTemp$6];
-                cg.field_b[BufferedSocket.field_t] = null;
+                var2 = AccountAndMenuSupport.field_b[fieldTemp$6];
+                AccountAndMenuSupport.field_b[BufferedSocket.field_t] = null;
                 return var2;
               }
               if (null != RichTextWidget.field_Y) {

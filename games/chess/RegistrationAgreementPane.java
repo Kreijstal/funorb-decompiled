@@ -130,7 +130,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               }
             }
           }
-          GrowableIntArray.a(0);
+          GrowableIntArray.resetChatTextInput(0);
           return true;
         }
         if (85 == vg.field_a) {

@@ -390,22 +390,22 @@ final class qm {
           var3_int = param1.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = DualLinkDeque.a(param1, -2);
+            var4 = DualLinkDeque.normalizeDisplayName(param1, -2);
             if (var4 == null) {
               return false;
             }
             if (var4.length() < 1) {
               return false;
             }
-            if (!cg.a(2, var4.charAt(0)) &&
-              !cg.a(2, var4.charAt(-1 + var4.length()))) {
+            if (!AccountAndMenuSupport.isDisplayNameSeparator(2, var4.charAt(0)) &&
+              !AccountAndMenuSupport.isDisplayNameSeparator(2, var4.charAt(-1 + var4.length()))) {
               var5 = 0;
               if (param2 < 79) {
                 return true;
               }
               for (var6 = 0; var6 < param1.length(); var6++) {
                 var7 = param1.charAt(var6);
-                if (cg.a(2, (char) var7)) {
+                if (AccountAndMenuSupport.isDisplayNameSeparator(2, (char) var7)) {
                   var5++;
                 } else {
                   var5 = 0;

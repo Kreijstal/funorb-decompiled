@@ -340,7 +340,7 @@ class EditableTextField extends InteractiveWidget {
         if (param0 != -17513) {
           field_U = (BitPacketBuffer) null;
         }
-        return li.field_e[65535 & (int)(param1 * 32768.0 / 3.141592653589793)];
+        return QuickChatParameterAndSpriteSupport.field_e[65535 & (int)(param1 * 32768.0 / 3.141592653589793)];
     }
 
     private final int findNextWordBoundary(int param0) {

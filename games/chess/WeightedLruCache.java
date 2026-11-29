@@ -186,7 +186,7 @@ final class WeightedLruCache {
               return;
             }
             var7 = param3;
-            IntrusiveDeque.a((byte) 111, var7);
+            IntrusiveDeque.publishAccountNameSuggestions((byte) 111, var7);
             MusicPatch.field_j = FullscreenFocusCanvas.createAccountSuggestionsResult(param3, -101);
             return;
           }
@@ -194,7 +194,7 @@ final class WeightedLruCache {
           stackIn_12_1 = !(SecondaryNodeDeque.field_f >= 13);
           MusicPatch.field_j = LobbyContextMenu.createAccountSuccessResult(stackIn_11_0, stackIn_12_1);
           var6 = (String[]) null;
-          IntrusiveDeque.a((byte) 98, (String[]) null);
+          IntrusiveDeque.publishAccountNameSuggestions((byte) 98, (String[]) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

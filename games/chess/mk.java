@@ -531,7 +531,7 @@ final class mk {
               if (!var12.field_Pb &&
                 !var12.field_dc) {
                 if (!var12.field_ac) {
-                  stackIn_165_0 = li.field_c;
+                  stackIn_165_0 = QuickChatParameterAndSpriteSupport.field_c;
                 } else {
                   stackIn_165_0 = FrameTimer.field_a;
                 }
@@ -558,14 +558,14 @@ final class mk {
                 if (var12.field_Vb && (!var12.field_ac ||
                   !var12.field_Pb &&
                   !var12.field_dc)) {
-                  la.a(param0, (byte) 126, var12.g((byte) -98));
+                  la.a(param0, (byte) 126, var12.getLobbyTableId((byte) -98));
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  TextLineMetrics.a(param0, 3, var12.g((byte) -125));
+                  TextLineMetrics.a(param0, 3, var12.getLobbyTableId((byte) -125));
                 }
               } else {
-                GrowableIntArray.a(var32, var12, (byte) 94, param6);
+                GrowableIntArray.openLobbyTableContextMenu(var32, var12, (byte) 94, param6);
               }
             }
             var12 = (LobbyTableRow) (var8.nextBackward((byte) -126));

@@ -239,7 +239,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           }
           var4_int = param0.getGroupIdByName(param2, 0);
           var5 = param0.getFileIdByName(param1, 7, var4_int);
-          stackIn_4_0 = BirthDateChatEnableForm.a((byte) -96, var5, param0, var4_int);
+          stackIn_4_0 = BirthDateChatEnableForm.loadRgbOrArgbSpritesById((byte) -96, var5, param0, var4_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -491,7 +491,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(fn.field_e, 170, AccountNameAvailabilityValidator.field_q, this.field_Z, 170, var3) + 5);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(GameConnectionStage.field_c, 170, ng.field_d, this.field_T, 170, var3));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(this.field_W, 170, 115, ChessSceneryCatalog.field_a, var3);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_y - 90, 25, this.field_P, true, this.field_y - 120, 5, rc.field_a, 11579568, li.field_a);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_y - 90, 25, this.field_P, true, this.field_y - 120, 5, rc.field_a, 11579568, QuickChatParameterAndSpriteSupport.field_a);
         this.addChild(var4, 95);
         var3 = var3 + var4.field_C;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(rb.field_b, 0, 0, 0, 0, 16777215, -1, 0, 0, rb.field_b.field_C, -1, 2147483647, true);

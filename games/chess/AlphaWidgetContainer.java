@@ -125,7 +125,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var63 = ArchiveRequest.field_r;
           var61 = pa.field_o;
           if (param4 != 29521) {
-            AlphaWidgetContainer.i(-127);
+            AlphaWidgetContainer.getStartupResourceProgressPercent(-127);
           }
           for (var13 = 0; param1.field_t > var13; var13++) {
             var14 = var61[var13] * param3 + (var62[var13] * param7 + var63[var13] * param0) >> 8;
@@ -305,7 +305,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static int i(int param0) {
+    final static int getStartupResourceProgressPercent(int param0) {
         LogoMeshData var2;
         if (il.field_a < 2) {
           return 0;

@@ -181,7 +181,7 @@ final class NanoFrameTimer extends FrameTimer {
               var8_ref_r.field_Jb = var10 >> 1;
               var8_ref_r.field_Vb = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-99);
               var8_ref_r.field_Wb = ((PacketBuffer) ((Object) var1)).readUnsignedByte(param0 - 112);
-              ta.insertLobbyPlayerInOrder(var8_ref_r, param0 ^ -66);
+              SpriteStateButton.insertLobbyPlayerInOrder(var8_ref_r, param0 ^ -66);
               return;
             }
             if (var2 == 6) {
@@ -356,7 +356,7 @@ final class NanoFrameTimer extends FrameTimer {
                   var26.field_Mb = var5Lifetime1Lifetime1;
                   var26.field_Sb = ig.field_g;
                 }
-                ta.insertLobbyPlayerInOrder(var26, -122);
+                SpriteStateButton.insertLobbyPlayerInOrder(var26, -122);
                 return;
               }
               var3_longLifetime2Lifetime1 = ((PacketBuffer) ((Object) var1)).readLong((byte) -74);
@@ -370,7 +370,7 @@ final class NanoFrameTimer extends FrameTimer {
                 } else {
                   var22.field_ac = true;
                 }
-                ta.insertLobbyPlayerInOrder(var22, param0 ^ -116);
+                SpriteStateButton.insertLobbyPlayerInOrder(var22, param0 ^ -116);
               }
               return;
             }
@@ -402,7 +402,7 @@ final class NanoFrameTimer extends FrameTimer {
                 var3_ref_rLifetime1.field_Qb = false;
                 cb.field_f = cb.field_f - 1;
               }
-              ta.insertLobbyPlayerInOrder(var3_ref_rLifetime1, -98);
+              SpriteStateButton.insertLobbyPlayerInOrder(var3_ref_rLifetime1, -98);
             }
             var3_ref_rLifetime1 = (LobbyPlayerRow) (LobbyTabbedPanel.field_Mb.next(0));
           }

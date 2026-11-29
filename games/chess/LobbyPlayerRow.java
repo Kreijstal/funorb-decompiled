@@ -85,7 +85,7 @@ final class LobbyPlayerRow extends LobbyWidget {
           this.field_Lb = param1;
           this.field_Rb = param2;
           var5 = (CharSequence) ((Object) this.field_Rb);
-          DualLinkDeque.a(var5, -2);
+          DualLinkDeque.normalizeDisplayName(var5, -2);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "r.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -125,7 +125,7 @@ final class LobbyPlayerRow extends LobbyWidget {
           this.field_Rb = param0;
           this.field_Yb = param2;
           var6 = (CharSequence) ((Object) this.field_Rb);
-          DualLinkDeque.a(var6, -2);
+          DualLinkDeque.normalizeDisplayName(var6, -2);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "r.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

@@ -20,7 +20,7 @@ final class n {
             0 <= var1.indexOf('@')) {
             var1 = "";
           }
-          return new vg(SocketArchiveNetworkClient.d((byte) -124), hh.d((byte) -122));
+          return new vg(SocketArchiveNetworkClient.d((byte) -124), hh.isValidatingAccountName((byte) -122));
         }
         field_d = (String[]) null;
         var1Lifetime1 = SocketArchiveNetworkClient.d((byte) -108);
@@ -28,7 +28,7 @@ final class n {
           0 <= var1Lifetime1.indexOf('@')) {
           var1Lifetime1 = "";
         }
-        return new vg(SocketArchiveNetworkClient.d((byte) -124), hh.d((byte) -122));
+        return new vg(SocketArchiveNetworkClient.d((byte) -124), hh.isValidatingAccountName((byte) -122));
     }
 
     final static void a(BitmapFont param0, int param1, boolean param2, RgbSprite[] param3, int param4, int param5, int param6, int param7, int param8, BitmapFont param9, int param10, int param11, int param12, int param13, RgbSprite[] param14) {

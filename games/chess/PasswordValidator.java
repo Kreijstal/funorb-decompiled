@@ -166,7 +166,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_3_0 = AsyncUrlDownload.field_b;
             return stackIn_3_0;
           }
-          if (!DelegatingCanvas.a(83, var3, var4)) {
+          if (!DelegatingCanvas.isAcceptablePassword(83, var3, var4)) {
             stackIn_7_0 = AsyncUrlDownload.field_b;
             return stackIn_7_0;
           }

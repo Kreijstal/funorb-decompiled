@@ -77,7 +77,7 @@ final class ce {
           if (param0.field_k == 1 &&
             !StandardContentDialog.j((byte) 78) &&
             LobbyScrollbar.field_Rb != null &&
-            param0.field_c == LobbyScrollbar.field_Rb.g((byte) -105)) {
+            param0.field_c == LobbyScrollbar.field_Rb.getLobbyTableId((byte) -105)) {
             if (!NanoFrameTimer.field_o) {
               var9 = pi.field_d;
               var10 = be.field_e;

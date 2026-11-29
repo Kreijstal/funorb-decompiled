@@ -56,7 +56,7 @@ final class WidgetAppearance {
             var4 = me.field_a.field_db;
           } else {
             var31 = (CharSequence) ((Object) me.field_a.field_db);
-            var4 = DualLinkDeque.a(var31, -2);
+            var4 = DualLinkDeque.normalizeDisplayName(var31, -2);
           }
           var5 = null;
           if (MatchPointerControl.field_b == 0) {

@@ -114,7 +114,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         int var3Lifetime1;
         PcmOutputWorker.field_d = SoftwareRasterizer.field_h;
         fn.field_c = SoftwareRasterizer.field_c;
-        tf.a(90);
+        DelayedGamePacket.a(90);
         LoginPanel.field_W.layoutLobbyTabContents(ByteArrayPoolSupport.field_d.field_M, 0, 0, -2 + (ByteArrayPoolSupport.field_d.field_pb - 40), true);
         SoundCache.field_h.setWidgetBounds(0, dc.field_q.field_M, -2147483648, SoundCache.field_g, 0);
         if (param0 <= -124) {

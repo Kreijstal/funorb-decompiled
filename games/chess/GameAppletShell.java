@@ -732,7 +732,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               BitPacketBuffer.field_w = this;
               ka.field_c = 0;
               ConfirmedEmailAvailabilityValidator.field_p = 0;
-              cg.field_a = param3;
+              AccountAndMenuSupport.field_a = param3;
               LogoMeshData.field_O = param0;
               hk.field_H = param0;
               RegistrationAgreementPane.field_L = ArrayWidgetContainer.getActiveApplet(81);

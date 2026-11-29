@@ -109,7 +109,7 @@ final class DiskCacheWorker implements Runnable {
           var4.field_B = 1;
           var5 = this.field_g;
           synchronized (var5) {
-            var6 = (DiskArchiveRequest) (this.field_g.b(-22585));
+            var6 = (DiskArchiveRequest) (this.field_g.beginForward(-22585));
             while (var6 != null) {
               if (var6.secondaryKey == (long)param1 &&
                 param2 == var6.field_x &&
@@ -119,7 +119,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_8_0 = var4;
                 return stackIn_8_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_g.b((byte) -113));
+              var6 = (DiskArchiveRequest) (this.field_g.nextForward((byte) -113));
             }
             if (param0 > -47) {
               field_a = true;
@@ -159,7 +159,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_f) {
             var2 = this.field_g;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_g.a((byte) -75));
+              var7 = (DiskArchiveRequest) (this.field_g.removeFirst((byte) -75));
               if (var7 == null) {
                 try {
                   this.field_g.wait();

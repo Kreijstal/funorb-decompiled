@@ -65,19 +65,19 @@ final class QuickChatPhraseCache {
           var3_int = param0.length();
           if (1 <= var3_int &&
             12 >= var3_int) {
-            var4 = DualLinkDeque.a(param0, -2);
+            var4 = DualLinkDeque.normalizeDisplayName(param0, -2);
             if (param2 < 63) {
               var9 = (CharSequence) null;
               QuickChatPhraseCache.getDisplayNameStructureError((CharSequence) null, false, (byte) 34);
             }
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!cg.a(2, var4.charAt(0)) &&
-                !cg.a(2, var4.charAt(var4.length() - 1))) {
+              if (!AccountAndMenuSupport.isDisplayNameSeparator(2, var4.charAt(0)) &&
+                !AccountAndMenuSupport.isDisplayNameSeparator(2, var4.charAt(var4.length() - 1))) {
                 var5 = 0;
                 for (var6 = 0; param0.length() > var6; var6++) {
                   var7 = param0.charAt(var6);
-                  if (!cg.a(2, (char) var7)) {
+                  if (!AccountAndMenuSupport.isDisplayNameSeparator(2, (char) var7)) {
                     var5 = 0;
                   } else {
                     var5++;

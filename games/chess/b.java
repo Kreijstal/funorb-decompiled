@@ -9,7 +9,7 @@ final class b {
     static RgbSprite field_a;
     static MeshData field_e;
     static int field_d;
-    static ta field_b;
+    static SpriteStateButton field_b;
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, LobbyTableRow param6, boolean param7) {
         LobbyTextIconWidget[][] stackIn_32_0 = null;
@@ -251,7 +251,7 @@ final class b {
         field_g = null;
         field_e = null;
         if (param0 != -17436) {
-          field_b = (ta) null;
+          field_b = (SpriteStateButton) null;
         }
         field_a = null;
         field_c = null;

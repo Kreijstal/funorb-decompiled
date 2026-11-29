@@ -136,7 +136,7 @@ final class ArchiveSourceManager {
         if (param0 != 63910) {
           return (LobbyWidget) null;
         }
-        return CachedArchiveSource.b((byte) -114);
+        return CachedArchiveSource.getLobbyFriendListContent((byte) -114);
     }
 
     ArchiveSourceManager(ArchiveNetworkClient param0, DiskCacheWorker param1) {

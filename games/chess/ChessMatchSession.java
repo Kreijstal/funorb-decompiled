@@ -416,10 +416,10 @@ final class ChessMatchSession {
             SoftwareRasterizer.setClip(0, var19, 640, 480);
             SoftwareRasterizer.fillRoundedRectangleAlpha(var20, var22, var21, var23, 3, 2105376, 128);
             SoftwareRasterizer.restoreClip(this.field_F);
-            EmailFormatValidator.field_n.a(true);
-            IndexedSpriteState.field_g.a(true);
-            rf.field_d.a(true);
-            b.field_b.a(true);
+            EmailFormatValidator.field_n.drawSpriteButton(true);
+            IndexedSpriteState.field_g.drawSpriteButton(true);
+            rf.field_d.drawSpriteButton(true);
+            b.field_b.drawSpriteButton(true);
           }
           wc.field_s.drawButtonForPointerState((byte) 66);
           stackIn_59_0 = (this.field_b) ? 40 : 20;
@@ -1049,10 +1049,10 @@ final class ChessMatchSession {
         this.field_j = this.field_j + this.field_D;
         var4 = 121 % ((28 - param0) / 33);
         if (param1) {
-          EmailFormatValidator.field_n.a(125);
-          IndexedSpriteState.field_g.a(-108);
-          rf.field_d.a(-88);
-          b.field_b.a(87);
+          EmailFormatValidator.field_n.updateSpriteButtonInput(125);
+          IndexedSpriteState.field_g.updateSpriteButtonInput(-108);
+          rf.field_d.updateSpriteButtonInput(-88);
+          b.field_b.updateSpriteButtonInput(87);
           wc.field_s.updateButtonClickState((byte) -95);
           this.processBoardOrbitControls((byte) -126);
           this.updateBoardOrbitFromPointerDrag(false);
@@ -1196,10 +1196,10 @@ final class ChessMatchSession {
           this.field_w = -1;
           wc.field_s = new RoundedTextButton(552, 10, 81, 24, vh.field_f);
           WhirlpoolHasher.applyMatchButtonStyle(wc.field_s, 0);
-          EmailFormatValidator.field_n = new ta(554, 62, ng.field_b, me.field_d, (RgbSprite) null, false, true);
-          IndexedSpriteState.field_g = new ta(606, 62, tb.field_c, ProgressMessageDialog.field_rb, (RgbSprite) null, false, true);
-          rf.field_d = new ta(580, 37, be.field_d, WhirlpoolHasher.field_e, (RgbSprite) null, false, true);
-          b.field_b = new ta(580, 89, SingleChildWidgetContainer.field_G, ProgressMessageDialog.field_xb, (RgbSprite) null, false, true);
+          EmailFormatValidator.field_n = new SpriteStateButton(554, 62, ng.field_b, me.field_d, (RgbSprite) null, false, true);
+          IndexedSpriteState.field_g = new SpriteStateButton(606, 62, tb.field_c, ProgressMessageDialog.field_rb, (RgbSprite) null, false, true);
+          rf.field_d = new SpriteStateButton(580, 37, be.field_d, WhirlpoolHasher.field_e, (RgbSprite) null, false, true);
+          b.field_b = new SpriteStateButton(580, 89, SingleChildWidgetContainer.field_G, ProgressMessageDialog.field_xb, (RgbSprite) null, false, true);
           ScrollableLobbyPanel.field_Fb = new wg(100, 100, 108, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], QuickChatPhraseDefinition.field_t, (RgbSprite) null);
           this.field_a = param3;
           this.field_C = param4;

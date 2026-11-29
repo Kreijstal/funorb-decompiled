@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tf extends IntrusiveNode {
+final class DelayedGamePacket extends IntrusiveNode {
     static int field_o;
     int field_n;
     static String field_k;
@@ -50,7 +50,7 @@ final class tf extends IntrusiveNode {
         return null;
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String getDisplayNameValidationError(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -59,7 +59,7 @@ final class tf extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= -25) {
-            tf.a(10, (byte) -9, -40);
+            DelayedGamePacket.createColoredFrameSprites(10, (byte) -9, -40);
           }
           stackIn_3_0 = LobbyContextMenu.getAccountNameCharacterError(param1, -51, false);
           return stackIn_3_0;
@@ -85,7 +85,7 @@ final class tf extends IntrusiveNode {
         rb.field_c.setWidgetBounds(var3 * 438 / var2 + (var1 + 202), 438, -2147483648, -120 + SoftwareRasterizer.field_c - 4, 0);
     }
 
-    final static RgbSprite[] a(int param0, byte param1, int param2) {
+    final static RgbSprite[] createColoredFrameSprites(int param0, byte param1, int param2) {
         if (param1 != -46) {
           field_k = (String) null;
           return om.a(1, param0, param2, (byte) -87);
@@ -101,7 +101,7 @@ final class tf extends IntrusiveNode {
         field_l = null;
     }
 
-    tf(long param0, int param1, byte[] param2) {
+    DelayedGamePacket(long param0, int param1, byte[] param2) {
         try {
           this.field_j = param2;
           this.field_m = param0;

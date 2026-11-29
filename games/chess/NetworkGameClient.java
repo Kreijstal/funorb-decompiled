@@ -49,10 +49,10 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
     }
 
-    public static void f(int param0) {
+    public static void clearNetworkClientReferences(int param0) {
         field_o = null;
         if (param0 > -67) {
-          NetworkGameClient.i(14);
+          NetworkGameClient.finishLobbyLoginDialog(14);
         }
         field_A = null;
     }
@@ -92,7 +92,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                           pa.a(StandardContentDialog.field_sb, true, GameConnectionStage.field_h, MatchingFieldValidator.field_l);
                         } else {
                           if (16 == var2) {
-                            AccountServiceResult.a((byte) 49);
+                            AccountServiceResult.readAccountDisplayName((byte) 49);
                           } else {
                             if (var2 != 11 &&
                               12 != var2) {
@@ -101,7 +101,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                                 return;
                               }
                               if (var2 == 17) {
-                                this.d(-127);
+                                this.handleOpenExternalUrlPacket(-127);
                                 return;
                               }
                               if (var2 == 18) {
@@ -167,8 +167,8 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (!sk.field_p) {
             this.showErrorPage("reconnect", -58);
           }
-          LobbyContextMenuController.c(12);
-          IntrusiveDeque.a(var2, n.field_c, (byte) 85);
+          LobbyContextMenuController.enterAccountProgressStage(12);
+          IntrusiveDeque.handleGameLoginResult(var2, n.field_c, (byte) 85);
           ValidatedTextField.field_ab = true;
           DequeWidgetContainer.field_E = 15000L + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(param0 + 2);
           return var2;
@@ -179,11 +179,11 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (LobbyContextMenu.field_Lb != 0) {
           return var2;
         }
-        NetworkGameClient.i(param0 ^ -29025);
+        NetworkGameClient.finishLobbyLoginDialog(param0 ^ -29025);
         return var2;
     }
 
-    private final static void i(int param0) {
+    private final static void finishLobbyLoginDialog(int param0) {
         int var1 = 0;
         int var2 = Chess.field_G;
         if (param0 == -29025) {
@@ -350,11 +350,11 @@ abstract class NetworkGameClient extends GameAppletShell {
         wc.field_t[8] = param0;
     }
 
-    private final static void e(int param0) {
-        li.field_f = null;
+    private final static void clearStartupFontAndImageReferences(int param0) {
+        QuickChatParameterAndSpriteSupport.field_f = null;
         ClientDisplaySupport.field_a = null;
         if (param0 != -5) {
-          NetworkGameClient.i(110);
+          NetworkGameClient.finishLobbyLoginDialog(110);
         }
     }
 
@@ -427,8 +427,8 @@ abstract class NetworkGameClient extends GameAppletShell {
             !(var3 >= ib.a(true))) {
             this.field_n = false;
             ImageProducerRasterBuffer.d(65280);
-            LobbyContextMenuController.c(12);
-            IntrusiveDeque.a(2, SoundCache.field_e, (byte) 97);
+            LobbyContextMenuController.enterAccountProgressStage(12);
+            IntrusiveDeque.handleGameLoginResult(2, SoundCache.field_e, (byte) 97);
             Bzip2State.a((byte) -121);
             ValidatedTextField.field_ab = true;
             DequeWidgetContainer.field_E = 15000L + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
@@ -444,7 +444,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             LobbyContextMenu.field_Lb == 0 &&
             StripedProgressWidget.field_Q == 11 &&
             !MultiMarkerSliderWidget.canAttemptLogin(125)) {
-            NetworkGameClient.i(-29025);
+            NetworkGameClient.finishLobbyLoginDialog(-29025);
           }
           if (-1 != LobbyContextMenu.field_Lb &&
             0 != LobbyContextMenu.field_Lb) {
@@ -473,21 +473,21 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           } else {
             if (StripedProgressWidget.field_Q >= 10) {
-              LobbyContextMenuController.c(12);
+              LobbyContextMenuController.enterAccountProgressStage(12);
               if (LobbyContextMenu.field_Lb == 3) {
-                IntrusiveDeque.a(256, ArchiveErrorAndLobbyText.field_b, (byte) 109);
+                IntrusiveDeque.handleGameLoginResult(256, ArchiveErrorAndLobbyText.field_b, (byte) 109);
               } else {
                 if (LobbyContextMenu.field_Lb == 4) {
-                  IntrusiveDeque.a(256, InteractiveWidget.field_F, (byte) -49);
+                  IntrusiveDeque.handleGameLoginResult(256, InteractiveWidget.field_F, (byte) -49);
                 } else {
                   if (LobbyContextMenu.field_Lb != 2) {
                     if (5 == LobbyContextMenu.field_Lb) {
-                      IntrusiveDeque.a(5, rb.field_a, (byte) -126);
+                      IntrusiveDeque.handleGameLoginResult(5, rb.field_a, (byte) -126);
                     } else {
-                      IntrusiveDeque.a(256, wh.field_d, (byte) -66);
+                      IntrusiveDeque.handleGameLoginResult(256, wh.field_d, (byte) -66);
                     }
                   } else {
-                    IntrusiveDeque.a(256, b.field_h, (byte) 122);
+                    IntrusiveDeque.handleGameLoginResult(256, b.field_h, (byte) 122);
                   }
                 }
               }
@@ -503,7 +503,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (LobbyContextMenu.field_Lb != -1 &&
             0 != LobbyContextMenu.field_Lb) {
             LobbyContextMenu.field_Lb = -1;
-            ta.resetArchiveConnectionFailureCounters(0);
+            SpriteStateButton.resetArchiveConnectionFailureCounters(0);
           }
         }
         if (LobbyContextMenu.field_Lb == 0 &&
@@ -545,7 +545,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (il.field_a == 3 &&
           PcmOutputWorker.areCommonUiAssetsReady(ReflectionCheckRequest.field_m, 99, Chess.field_B, bi.field_a) &&
           GrowableIntArray.a(0, bi.field_a)) {
-          NetworkGameClient.e(-5);
+          NetworkGameClient.clearStartupFontAndImageReferences(-5);
           ag.a((byte) -119);
           vh.field_e = false;
           NumericDateInputWidget.field_T = LobbyRosterAndInterfaceSupport.field_c;
@@ -679,7 +679,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             throw new IllegalStateException();
           }
           if (var4 == 1) {
-            var5_int = cg.a(pg.a(-12316), n.a((byte) 117), true);
+            var5_int = AccountAndMenuSupport.pollAccountDetailsValidation(pg.a(-12316), n.a((byte) 117), true);
             if (var5_int != -1) {
               WeightedLruCache.a(31689, var5_int, n.field_c, EmailSyntaxResult.field_b);
               EmailSyntaxResult.field_b = null;
@@ -702,7 +702,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (-1 != LobbyContextMenu.field_Lb &&
               LobbyContextMenu.field_Lb != 0) {
               LobbyContextMenu.field_Lb = -1;
-              ta.resetArchiveConnectionFailureCounters(0);
+              SpriteStateButton.resetArchiveConnectionFailureCounters(0);
             }
             if (param2) {
               ValidatedTextField.field_ab = false;
@@ -710,11 +710,11 @@ abstract class NetworkGameClient extends GameAppletShell {
               var5_intLifetime2 = DropTargetWidgetContainer.a(this.field_y, false, ImageProducerRasterBuffer.f(1633075718), SocketArchiveNetworkClient.d((byte) -119), (byte) 82, this.field_z);
               if (var5_intLifetime2 != -1) {
                 if (0 != var5_intLifetime2) {
-                  IntrusiveDeque.a(var5_intLifetime2, n.field_c, (byte) 81);
+                  IntrusiveDeque.handleGameLoginResult(var5_intLifetime2, n.field_c, (byte) 81);
                   n.field_c = null;
                 } else {
                   gi.field_e = sj.field_i;
-                  NetworkGameClient.i(-29025);
+                  NetworkGameClient.finishLobbyLoginDialog(-29025);
                   DualLinkDeque.field_b = false;
                   StripedProgressWidget.field_Q = 10;
                 }
@@ -799,7 +799,7 @@ abstract class NetworkGameClient extends GameAppletShell {
     protected NetworkGameClient() {
     }
 
-    private final void d(int param0) {
+    private final void handleOpenExternalUrlPacket(int param0) {
         int var2 = GameConnectionStage.field_h.readUnsignedByte(-121);
         int var3 = 0 != (var2 & 1) ? 1 : 0;
         int var4 = -1 + StandardContentDialog.field_sb;

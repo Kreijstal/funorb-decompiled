@@ -44,7 +44,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             stackIn_2_0 = (String) null;
             return stackIn_2_0;
           }
-          var2 = tf.decodeBase37DisplayName(37, jl.encodeBase37AccountName(param0, false));
+          var2 = DelayedGamePacket.decodeBase37DisplayName(37, jl.encodeBase37AccountName(param0, false));
           if (var2 == null) {
             var2 = "";
           }

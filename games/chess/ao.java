@@ -87,7 +87,7 @@ final class ao {
         MouseInputHandler.a(76);
         if (param0 != -25220) {
           field_i = (String) null;
-          uc.a((byte) -72);
+          uc.clearMouseInputHandler((byte) -72);
           BrowserLoginMethod.closeArchiveAndCacheServices((byte) -91);
           if (m.a(param0 ^ 25329)) {
             EditableTextField.field_U.writeCipheredByte(1, param0 ^ 25285);
@@ -98,7 +98,7 @@ final class ao {
           ImageProducerRasterBuffer.d(65280);
           return;
         }
-        uc.a((byte) -72);
+        uc.clearMouseInputHandler((byte) -72);
         BrowserLoginMethod.closeArchiveAndCacheServices((byte) -91);
         if (!m.a(param0 ^ 25329)) {
           ImageProducerRasterBuffer.d(65280);

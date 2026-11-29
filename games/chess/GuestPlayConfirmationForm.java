@@ -128,7 +128,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             return;
           }
           if (this.field_R == param0) {
-            dc.c((byte) 126);
+            dc.showAccountCreationForm((byte) 126);
             return;
           }
           if (param0 != this.field_U) {

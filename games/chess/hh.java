@@ -18,7 +18,7 @@ final class hh extends IntrusiveNode {
         }
     }
 
-    final static boolean d(byte param0) {
+    final static boolean isValidatingAccountName(byte param0) {
         if (param0 <= -121) {
           return MidiPcmStream.field_A == LobbyWidget.field_ub ? true : false;
         }
@@ -26,7 +26,7 @@ final class hh extends IntrusiveNode {
         return MidiPcmStream.field_A == LobbyWidget.field_ub ? true : false;
     }
 
-    final static ContactListRow a(int param0, String param1) {
+    final static ContactListRow findIgnoredContactByName(int param0, String param1) {
         String var2 = null;
         ContactListRow var3 = null;
         String var4 = null;
@@ -42,13 +42,13 @@ final class hh extends IntrusiveNode {
         var5 = Chess.field_G;
         try {
           if (param0 != -15024) {
-            hh.d((byte) -52);
+            hh.isValidatingAccountName((byte) -52);
           }
           if (null == LobbyPlayerRow.field_Ib) {
             return null;
           }
           var6 = (CharSequence) ((Object) param1);
-          var2 = DualLinkDeque.a(var6, -2);
+          var2 = DualLinkDeque.normalizeDisplayName(var6, -2);
           if (var2 == null) {
             var2 = param1;
           }
@@ -58,7 +58,7 @@ final class hh extends IntrusiveNode {
               return null;
             }
             var7 = (CharSequence) ((Object) var3.field_Fb);
-            var4 = DualLinkDeque.a(var7, -2);
+            var4 = DualLinkDeque.normalizeDisplayName(var7, -2);
             if (var4 == null) {
               var4 = var3.field_Fb;
             }

@@ -335,7 +335,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
                 this.field_s = new int[var4_int];
                 for (var5 = 0; var4_int > var5; var5++) {
                   var6 = param2.readUnsignedShort(674914976);
-                  var7 = li.a(var6, 0);
+                  var7 = QuickChatParameterAndSpriteSupport.findQuickChatParameterType(var6, 0);
                   if (var7 != null) {
                     this.field_s[var5] = var6;
                     array$0 = new int[var7.field_c];

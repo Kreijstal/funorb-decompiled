@@ -3,7 +3,7 @@
  */
 final class rf {
     static int field_b;
-    static ta field_d;
+    static SpriteStateButton field_d;
     static String field_a;
     static String field_c;
 

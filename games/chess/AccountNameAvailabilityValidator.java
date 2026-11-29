@@ -30,7 +30,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param0);
-          var3 = tf.a(-73, var5);
+          var3 = DelayedGamePacket.getDisplayNameValidationError(-73, var5);
           if (var3 != null) {
             stackIn_2_0 = var3;
             return stackIn_2_0;

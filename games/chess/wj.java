@@ -26,7 +26,7 @@ final class wj implements WidgetRenderer {
         int var21_int = 0;
         RuntimeException var21 = null;
         try {
-          cg.a(0, param17, param11, param18);
+          AccountAndMenuSupport.configureMenuFontMetrics(0, param17, param11, param18);
           DelegatingCanvas.a((byte) -81, param2, param10, param4, param9);
           QuickChatMenu.setInterfaceCenter(param12, -121, param6);
           gi.a(param15, param0, param19, false, param13, param8);

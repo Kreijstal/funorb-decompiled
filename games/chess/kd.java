@@ -299,7 +299,7 @@ final class kd extends LobbyWidget {
 
     final static void a(byte param0, HuffmanCodec param1) {
         try {
-          cg.field_c = param1;
+          AccountAndMenuSupport.field_c = param1;
           if (param0 != -90) {
             HuffmanCodec var3 = (HuffmanCodec) null;
             kd.a((byte) 123, (HuffmanCodec) null);

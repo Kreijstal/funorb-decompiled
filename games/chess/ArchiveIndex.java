@@ -38,7 +38,7 @@ final class ArchiveIndex {
           an.field_e = an.field_e - 1;
         }
         if (an.field_e > 0) {
-          tf.a(90);
+          DelayedGamePacket.a(90);
         }
         if (AccountServiceResult.field_c > 0) {
           ByteStorage.a(AccountServiceResult.field_c, true);
@@ -286,7 +286,7 @@ final class ArchiveIndex {
           vk.field_g = 2;
           FullscreenNoticeType.field_c = param0;
           var5 = (CharSequence) ((Object) param0);
-          PasswordLoginCredentials.field_f = DualLinkDeque.a(var5, -2);
+          PasswordLoginCredentials.field_f = DualLinkDeque.normalizeDisplayName(var5, -2);
           TextHotspotBounds.field_p = param1;
           int var4_int = -59 % ((param2 - 54) / 48);
           WhirlpoolHasher.a(true);

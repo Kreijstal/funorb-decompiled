@@ -134,7 +134,7 @@ class PacketBuffer extends IntrusiveNode {
           if (~var3_int <= param2) {
             return false;
           }
-          if (!cg.a(2, param1)) {
+          if (!AccountAndMenuSupport.isDisplayNameSeparator(2, param1)) {
             return true;
           }
           if (var3_int != 0) {

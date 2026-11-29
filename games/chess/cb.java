@@ -42,7 +42,7 @@ final class cb {
         try {
           var1 = lg.field_d;
           synchronized (var1) {
-            EncodedNameLoginCredentials.field_h = ta.field_y;
+            EncodedNameLoginCredentials.field_h = SpriteStateButton.field_y;
             ImageProducerRasterBuffer.field_o = ImageProducerRasterBuffer.field_o + 1;
             if (0 > AccountAndLobbyOverlaySupport.field_e) {
               for (var2 = 0; var2 < 112; var2++) {
@@ -60,7 +60,7 @@ final class cb {
                 ScrollableLobbyPane.field_Jb[~var2] = false;
               }
             }
-            ta.field_y = ce.field_e;
+            SpriteStateButton.field_y = ce.field_e;
             if (param0 != 12) {
               field_k = (int[]) null;
             }

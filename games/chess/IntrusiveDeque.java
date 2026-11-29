@@ -38,7 +38,7 @@ final class IntrusiveDeque {
         return var2;
     }
 
-    final static void a(int param0) {
+    final static void showPendingLoginNotice(int param0) {
         String var3 = null;
         if (null != i.field_c) {
           var3 = i.field_c;
@@ -48,7 +48,7 @@ final class IntrusiveDeque {
         }
         if (param0 != -26285) {
           String var2 = (String) null;
-          IntrusiveDeque.a(-114, (String) null, (byte) -108);
+          IntrusiveDeque.handleGameLoginResult(-114, (String) null, (byte) -108);
         }
     }
 
@@ -64,7 +64,7 @@ final class IntrusiveDeque {
         return var2;
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static RgbSprite[] buildColoredNineSliceSprites(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int var14 = 0;
         int var9;
         RgbSprite[] var10;
@@ -132,7 +132,7 @@ final class IntrusiveDeque {
         return this.sentinel.previous == this.sentinel ? true : false;
     }
 
-    final static void a(int param0, String param1, byte param2) {
+    final static void handleGameLoginResult(int param0, String param1, byte param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_26_0 = null;
@@ -246,7 +246,7 @@ final class IntrusiveDeque {
         }
     }
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void drawStartupLogoAnimation(int param0, byte param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -380,7 +380,7 @@ final class IntrusiveDeque {
         return var2;
     }
 
-    final static void a(byte param0, String[] param1) {
+    final static void publishAccountNameSuggestions(byte param0, String[] param1) {
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;

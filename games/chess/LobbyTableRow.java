@@ -47,14 +47,14 @@ final class LobbyTableRow extends LobbyWidget {
     static boolean field_Kb;
     LobbyWidget field_Eb;
 
-    final static QuickChatParameterType[] l(int param0) {
+    final static QuickChatParameterType[] listQuickChatParameterTypes(int param0) {
         if (param0 == 2) {
           return new QuickChatParameterType[]{LobbyNoticeAndLoadingText.field_c, ig.field_d, RichTextLayout.field_g, ka.field_j, an.field_b, ByteArrayPoolSupport.field_g, wg.field_r, me.field_b, SocketArchiveNetworkClient.field_v, UiWidget.field_m, ag.field_g, StatefulWidgetRenderer.field_v, ArchiveProvider.field_a, LoginCredentials.field_c};
         }
         return (QuickChatParameterType[]) null;
     }
 
-    final int g(byte param0) {
+    final int getLobbyTableId(byte param0) {
         if (param0 >= -74) {
           return 25;
         }

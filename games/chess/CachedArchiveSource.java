@@ -237,7 +237,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static int a(int param0, vg param1, String param2, vg param3, int param4, byte param5, boolean param6) {
+    final static int pollAccountServiceRequest(int param0, vg param1, String param2, vg param3, int param4, byte param5, boolean param6) {
         int stackIn_3_0 = 0;
         int stackIn_9_0 = 0;
         PacketBuffer stackIn_28_0 = null;
@@ -427,10 +427,10 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (ValidationStatusWidget.i((byte) -121) > 30000L) {
                 n.field_c = MultiMarkerSliderWidget.field_Q;
                 if (var13 != 0) {
-                  n.field_c = li.field_b;
+                  n.field_c = QuickChatParameterAndSpriteSupport.field_b;
                 }
               } else {
-                n.field_c = li.field_b;
+                n.field_c = QuickChatParameterAndSpriteSupport.field_b;
               }
               DirectByteStorage.field_f = false;
               stackIn_105_0 = 249;
@@ -654,7 +654,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             return;
           }
           if (param0 != 12460) {
-            CachedArchiveSource.b((byte) 56);
+            CachedArchiveSource.getLobbyFriendListContent((byte) 56);
           }
           var2 = this.field_i.beginBackward(-18110);
           while (var2 != null) {
@@ -1003,7 +1003,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static boolean a(int param0, boolean param1) {
+    final static boolean isLobbyScreenIndex(int param0, boolean param1) {
         RuntimeException var2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
@@ -1146,7 +1146,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static LobbyWidget b(byte param0) {
+    final static LobbyWidget getLobbyFriendListContent(byte param0) {
         RuntimeException var1 = null;
         LobbyWidget stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;

@@ -16,11 +16,11 @@ final class AccountServiceResult {
         field_d = null;
         if (param0 != 0) {
           BitmapFont var2 = (BitmapFont) null;
-          AccountServiceResult.a(-104, 12, 19, -21, -33, 26, (BitmapFont) null, 114, 23, (byte) 6, -99, -41, -16);
+          AccountServiceResult.createStyledLobbyLabel(-104, 12, 19, -21, -33, 26, (BitmapFont) null, 114, 23, (byte) 6, -99, -41, -16);
         }
     }
 
-    final static void a(boolean param0, boolean param1) {
+    final static void initializeLobbyWidgetPanels(boolean param0, boolean param1) {
         LobbySessionSupport.field_f = param0 ? new LobbyTabLayout(ChessMenuAndNotationSupport.field_d, ao.field_b) : new LobbyTabLayout(sg.field_b, ChessScreenTransitionSupport.field_d);
         ModalDialogHost.field_T = new LobbyWidget(0L, (LobbyWidget) null);
         ModalDialogHost.field_T.addChildWidget((byte) 127, LobbySessionSupport.field_f.field_a);
@@ -35,7 +35,7 @@ final class AccountServiceResult {
           LobbyContextMenu.layoutLobbyInterface(122, param0);
           return;
         }
-        AccountServiceResult.a(false, true);
+        AccountServiceResult.initializeLobbyWidgetPanels(false, true);
         QuickChatMenuSupport.field_c = new LobbyWidget(0L, (LobbyWidget) null);
         RichTextLayout.field_i.addChildWidget((byte) 123, qf.field_f);
         RichTextLayout.field_i.addChildWidget((byte) 126, QuickChatMenuSupport.field_c);
@@ -44,27 +44,27 @@ final class AccountServiceResult {
         LobbyContextMenu.layoutLobbyInterface(122, param0);
     }
 
-    final static void a(byte param0) {
+    final static void readAccountDisplayName(byte param0) {
         CharSequence var3 = null;
         LobbyWidget.field_J = GameConnectionStage.field_h.readString(param0 ^ 49);
         if (param0 == 49) {
           var3 = (CharSequence) ((Object) LobbyWidget.field_J);
-          NetworkArchiveRequest.field_A = DualLinkDeque.a(var3, -2);
+          NetworkArchiveRequest.field_A = DualLinkDeque.normalizeDisplayName(var3, -2);
           return;
         }
         field_d = (String) null;
         CharSequence var2 = (CharSequence) ((Object) LobbyWidget.field_J);
-        NetworkArchiveRequest.field_A = DualLinkDeque.a(var2, -2);
+        NetworkArchiveRequest.field_A = DualLinkDeque.normalizeDisplayName(var2, -2);
     }
 
-    final static LobbyWidget a(boolean param0) {
+    final static LobbyWidget getLobbyContactListContent(boolean param0) {
         if (param0) {
           return (LobbyWidget) null;
         }
-        return uc.b(-17260);
+        return uc.getContactListRowsWidget(-17260);
     }
 
-    final static LobbyWidget a(int param0, int param1, int param2, int param3, int param4, int param5, BitmapFont param6, int param7, int param8, byte param9, int param10, int param11, int param12) {
+    final static LobbyWidget createStyledLobbyLabel(int param0, int param1, int param2, int param3, int param4, int param5, BitmapFont param6, int param7, int param8, byte param9, int param10, int param11, int param12) {
         LobbyWidget var13 = null;
         RuntimeException var13_ref = null;
         int var14 = 0;
@@ -75,12 +75,12 @@ final class AccountServiceResult {
         RuntimeException decompiledCaughtException = null;
         try {
           var13 = new LobbyWidget(0L, (LobbyWidget) null);
-          var13.field_Ab = tf.a(param0, (byte) -46, param1);
+          var13.field_Ab = DelayedGamePacket.createColoredFrameSprites(param0, (byte) -46, param1);
           var14 = 38 % ((param9 - 54) / 62);
-          var13.field_Q = tf.a(param11, (byte) -46, param10);
-          var13.field_Z = tf.a(param2, (byte) -46, param12);
-          var13.field_ab = tf.a(param5, (byte) -46, param7);
-          var13.field_D = tf.a(param8, (byte) -46, param3);
+          var13.field_Q = DelayedGamePacket.createColoredFrameSprites(param11, (byte) -46, param10);
+          var13.field_Z = DelayedGamePacket.createColoredFrameSprites(param2, (byte) -46, param12);
+          var13.field_ab = DelayedGamePacket.createColoredFrameSprites(param5, (byte) -46, param7);
+          var13.field_D = DelayedGamePacket.createColoredFrameSprites(param8, (byte) -46, param3);
           var13.field_xb = param6;
           var13.field_ib = param4;
           stackIn_1_0 = var13;

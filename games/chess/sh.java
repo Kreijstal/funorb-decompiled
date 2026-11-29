@@ -150,7 +150,7 @@ final class sh {
             if (TextFieldValidator.field_k == 2) {
               jj.field_a = new BufferedSocket((java.net.Socket) (LoginCredentials.field_b.result), AccountRegistrationPanel.field_N);
               var2 = new PacketBuffer(13);
-              LobbyContextMenuController.a(ue.field_e, 11, uj.field_n, WidgetThemeAndTooltipStyle.field_t, var2);
+              LobbyContextMenuController.writeLobbyConnectionHandshake(ue.field_e, 11, uj.field_n, WidgetThemeAndTooltipStyle.field_t, var2);
               var2.writeByte(15, (byte) 95);
               var2.writeInt(LobbyTableRow.field_oc, (byte) -81);
               jj.field_a.queueWrite(0, 13, (byte) -92, var2.data);

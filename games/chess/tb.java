@@ -67,7 +67,7 @@ final class tb {
         boolean stackIn_59_1 = false;
         int var4;
         var4 = 48 % ((param3 + 48) / 44);
-        tf.a(90);
+        DelayedGamePacket.a(90);
         if (0 > ModalDialogHost.field_W) {
           SoundCache.field_h.field_db = null;
           stackIn_7_0 = ByteArrayPoolSupport.field_d;

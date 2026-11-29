@@ -4,14 +4,14 @@
 final class EmailFormatValidator extends TextFieldValidator {
     static int field_o;
     static String[] field_p;
-    static ta field_n;
+    static SpriteStateButton field_n;
     static boolean field_l;
     static long field_m;
 
     public static void i(int param0) {
         if (param0 != -19374) {
           ResourceArchive var2 = (ResourceArchive) null;
-          EmailFormatValidator.a(-38, -11, (ResourceArchive) null, (byte) -109);
+          EmailFormatValidator.decodeSpriteSheetFromArchive(-38, -11, (ResourceArchive) null, (byte) -109);
         }
         field_p = null;
         field_n = null;
@@ -46,7 +46,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           var3 = new byte[var2_int];
           if (param0 >= -12) {
             var4 = (ResourceArchive) null;
-            EmailFormatValidator.a(93, 27, (ResourceArchive) null, (byte) 6);
+            EmailFormatValidator.decodeSpriteSheetFromArchive(93, 27, (ResourceArchive) null, (byte) 6);
           }
           ArrayBlockSupport.copyByteRange(param1, 0, var3, 0, var2_int);
           stackIn_3_0 = var3;
@@ -100,12 +100,12 @@ final class EmailFormatValidator extends TextFieldValidator {
     final static boolean h(int param0) {
         if (param0 < 53) {
           int[] var2 = (int[]) null;
-          EmailFormatValidator.a((byte) -38, (int[]) null);
+          EmailFormatValidator.pollIncomingGamePacket((byte) -38, (int[]) null);
         }
         return null == StripedProgressWidget.field_R ? wc.field_x : true;
     }
 
-    final static boolean a(int param0, int param1, ResourceArchive param2, byte param3) {
+    final static boolean decodeSpriteSheetFromArchive(int param0, int param1, ResourceArchive param2, byte param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         int[] var5 = null;
@@ -117,7 +117,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         try {
           if (param3 != 83) {
             var5 = (int[]) null;
-            EmailFormatValidator.a((byte) -103, (int[]) null);
+            EmailFormatValidator.pollIncomingGamePacket((byte) -103, (int[]) null);
           }
           var6 = param2.getFile(param0, param1, param3 + 5764);
           var4 = var6;
@@ -140,7 +140,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean a(byte param0, int[] param1) {
+    final static boolean pollIncomingGamePacket(byte param0, int[] param1) {
         int var5_int = 0;
         int var6 = 0;
         int stackIn_20_0 = 0;
@@ -150,9 +150,9 @@ final class EmailFormatValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        tf var4_ref_tf = null;
+        DelayedGamePacket var4_ref_tf = null;
         int var4 = 0;
-        tf var5 = null;
+        DelayedGamePacket var5 = null;
         int var7 = 0;
         var7 = Chess.field_G;
         try {
@@ -165,7 +165,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           var2_long = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
           if (0 != fh.field_d &&
             0 > CachedArchiveSource.field_p) {
-            var4_ref_tf = (tf) (SingleChildWidgetContainer.field_I.beginBackward(-18110));
+            var4_ref_tf = (DelayedGamePacket) (SingleChildWidgetContainer.field_I.beginBackward(-18110));
             if (var4_ref_tf != null &&
               var4_ref_tf.field_m < var2_long) {
               var4_ref_tf.unlink(-2193);
@@ -223,7 +223,7 @@ final class EmailFormatValidator extends TextFieldValidator {
                 var4 = 0;
               }
             }
-            var5 = new tf((long)var4 + var2_long, CachedArchiveSource.field_p, new byte[StandardContentDialog.field_sb]);
+            var5 = new DelayedGamePacket((long)var4 + var2_long, CachedArchiveSource.field_p, new byte[StandardContentDialog.field_sb]);
             for (var6 = 0; var6 < StandardContentDialog.field_sb; var6++) {
               var5.field_j[var6] = GameConnectionStage.field_h.data[var6];
             }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class li {
+final class QuickChatParameterAndSpriteSupport {
     static String field_a;
     static double[] field_d;
     static double[] field_e;
@@ -10,13 +10,13 @@ final class li {
     static ResourceArchive field_g;
     static java.awt.Font field_f;
 
-    final static QuickChatParameterType a(int param0, int param1) {
+    final static QuickChatParameterType findQuickChatParameterType(int param0, int param1) {
         int var3 = 0;
         QuickChatParameterType[] var2;
         int var4;
         QuickChatParameterType[] var5;
         var4 = Chess.field_G;
-        var5 = LobbyTableRow.l(2);
+        var5 = LobbyTableRow.listQuickChatParameterTypes(2);
         var2 = var5;
         for (var3 = param1; var5.length > var3; var3++) {
           if (var5[var3].field_e == param0) {
@@ -35,11 +35,11 @@ final class li {
         field_g = null;
         field_c = null;
         if (param0 > -30) {
-          li.clearStaticReferences(86);
+          QuickChatParameterAndSpriteSupport.clearStaticReferences(86);
         }
     }
 
-    final static RgbSprite a(int param0, byte param1, ResourceArchive param2, int param3) {
+    final static RgbSprite loadFirstIndexedSpriteById(int param0, byte param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         RgbSprite stackIn_5_0 = null;
         RgbSprite stackIn_7_0 = null;
@@ -48,7 +48,7 @@ final class li {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!EmailFormatValidator.a(param3, param0, param2, (byte) 83)) {
+          if (!EmailFormatValidator.decodeSpriteSheetFromArchive(param3, param0, param2, (byte) 83)) {
             return null;
           }
           if (param1 == -2) {

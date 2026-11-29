@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cg {
+final class AccountAndMenuSupport {
     static int field_a;
     static byte[][] field_b;
     static HuffmanCodec field_c;
 
-    final static int a(vg param0, vg param1, boolean param2) {
+    final static int pollAccountDetailsValidation(vg param0, vg param1, boolean param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
@@ -21,7 +21,7 @@ final class cg {
             field_b = (byte[][]) null;
           }
           var4 = (String) null;
-          stackIn_3_0 = CachedArchiveSource.a(0, param1, (String) null, param0, 0, (byte) -70, false);
+          stackIn_3_0 = CachedArchiveSource.pollAccountServiceRequest(0, param1, (String) null, param0, 0, (byte) -70, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -43,14 +43,14 @@ final class cg {
         }
     }
 
-    final static void a(int param0, int param1, BitmapFont param2, BitmapFont param3) {
+    final static void configureMenuFontMetrics(int param0, int param1, BitmapFont param2, BitmapFont param3) {
         try {
           mk.field_a = param1;
           ce.field_a = param3;
           AwtRasterBuffer.field_d = param2;
           if (param0 != 0) {
             BitmapFont var5 = (BitmapFont) null;
-            cg.a(-72, -128, (BitmapFont) null, (BitmapFont) null);
+            AccountAndMenuSupport.configureMenuFontMetrics(-72, -128, (BitmapFont) null, (BitmapFont) null);
           }
           QuickChatMenu.setInterfaceCenter(SoftwareRasterizer.field_h / 2, -104, SoftwareRasterizer.field_c / 2);
           DelegatingCanvas.a((byte) -116, param3.field_H, param2.field_t + param2.field_H, param3.field_t + param3.field_H, param2.field_H);
@@ -59,7 +59,7 @@ final class cg {
         }
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isDisplayNameSeparator(int param0, char param1) {
         boolean stackIn_9_0 = false;
         if (param0 != 2) {
           field_c = (HuffmanCodec) null;
@@ -156,7 +156,7 @@ final class cg {
           }
           LobbyMenuAndPiecePreviewResources.field_d = StatefulWidgetRenderer.field_u.field_f * (UiWidget.field_z + fh.field_e << 1);
           vh.field_g = -(var7Lifetime1 >> 1) + MenuSelectionInput.field_k;
-          tf.field_o = -(var7Lifetime1 >> 1) + var7Lifetime1 + MenuSelectionInput.field_k;
+          DelayedGamePacket.field_o = -(var7Lifetime1 >> 1) + var7Lifetime1 + MenuSelectionInput.field_k;
           if (param0 != -25) {
             field_b = (byte[][]) null;
           }
@@ -186,7 +186,7 @@ final class cg {
         }
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void drawStartupProgressToCanvas(int param0, java.awt.Canvas param1) {
         try {
           if (~StripedProgressWidget.field_Q == param0) {
             Bzip2State.b((byte) -72);
@@ -203,7 +203,7 @@ final class cg {
         field_c = null;
         if (param0 != 1) {
           String var2 = (String) null;
-          cg.a((byte) 53, (String) null, 88, true, false);
+          AccountAndMenuSupport.a((byte) 53, (String) null, 88, true, false);
         }
     }
 

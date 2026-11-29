@@ -64,13 +64,13 @@ final class vh {
           if (ArchiveIndex.field_a != null && (param0 < 0 ||
             tb.field_f == NodeHashTableIterator.field_e)) {
             if (EditableTextField.field_U.position == 0 &&
-              (10000L + ta.field_t) < ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2)) {
+              (10000L + SpriteStateButton.field_t) < ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2)) {
               EditableTextField.field_U.writeCipheredByte(param0, -105);
             }
             if (EditableTextField.field_U.position > 0) {
               try {
                 ArchiveIndex.field_a.queueWrite(0, EditableTextField.field_U.position, (byte) -92, EditableTextField.field_U.data);
-                ta.field_t = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
+                SpriteStateButton.field_t = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;

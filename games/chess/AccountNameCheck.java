@@ -28,7 +28,7 @@ final class AccountNameCheck {
         DraggableWidgetContainer.field_S = false;
     }
 
-    final static void a(int param0, int param1) {
+    final static void unpackChatVisibilityPreferences(int param0, int param1) {
         sg.field_d = 3 & param1 >> 4;
         GuestPlayConfirmationForm.field_Q = (param1 & 13) >> 2;
         if (!(sg.field_d <= 2)) {

@@ -56,7 +56,7 @@ final class wg extends MatchPointerControl {
           FullscreenNoticeType.field_c = param0;
           vk.field_g = 2;
           var5 = (CharSequence) ((Object) param0);
-          PasswordLoginCredentials.field_f = DualLinkDeque.a(var5, -2);
+          PasswordLoginCredentials.field_f = DualLinkDeque.normalizeDisplayName(var5, -2);
           TextHotspotBounds.field_p = param2;
           if (param1 > -74) {
             wg.resetStaticState(88);
