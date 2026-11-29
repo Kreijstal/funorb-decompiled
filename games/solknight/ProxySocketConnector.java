@@ -124,7 +124,7 @@ final class ProxySocketConnector extends SocketConnector {
         RichTextLayout.field_m = param1;
     }
 
-    final static void e(int param0) {
+    final static void initializeLogoGammaTable(int param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;
@@ -162,8 +162,8 @@ final class ProxySocketConnector extends SocketConnector {
         if (FullscreenCanvasState.field_k == null) {
           return;
         }
-        IntrusiveDeque.a((byte) 86, FullscreenCanvasState.field_k);
-        FullscreenCanvasState.field_k.a(-3680, DialogPhaseAndAppletAudioState.field_c);
+        IntrusiveDeque.detachCanvasInputListeners((byte) 86, FullscreenCanvasState.field_k);
+        FullscreenCanvasState.field_k.exitFullscreen(-3680, DialogPhaseAndAppletAudioState.field_c);
         FullscreenCanvasState.field_k = null;
         if (MusicPatch.field_l != null) {
           MusicPatch.field_l.restoreWindowedSize(false);
@@ -195,7 +195,7 @@ final class ProxySocketConnector extends SocketConnector {
           if (var3_int > 12) {
             return false;
           }
-          var4 = FullscreenFocusCanvas.a(param0, -2);
+          var4 = FullscreenFocusCanvas.normalizeAccountName(param0, -2);
           if (var4 != null &&
             var4.length() >= 1) {
             if (!IntrusiveDequeIterator.isAccountNameSeparator(var4.charAt(0), true) &&

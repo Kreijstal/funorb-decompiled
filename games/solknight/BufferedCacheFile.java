@@ -423,7 +423,7 @@ final class BufferedCacheFile {
               if (ClientProtocolPhaseAndLevelState.field_b == 7 ||
                 !(0 <= InsetInputFieldRenderer.field_p)) {
                 ReconnectAndVictoryState.field_d = 255;
-                if (UsernameLoginCredentials.b(507)) {
+                if (UsernameLoginCredentials.isGuestSessionMode(507)) {
                   PacketBuffer.a(true, 8, -128);
                 } else {
                   AccountAndGameInputState.b(true);
@@ -629,7 +629,7 @@ final class BufferedCacheFile {
               NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - (ImageProducerRasterBuffer.field_m * 100 + 5000);
               ResultsAndAccountStatusState.field_e = ResultsAndAccountStatusState.field_e + 5000;
               SoundCache.a(false);
-              if (!UsernameLoginCredentials.b(507)) {
+              if (!UsernameLoginCredentials.isGuestSessionMode(507)) {
                 AccountAndGameInputState.b(param0);
                 ReconnectAndVictoryState.field_c = null;
               }

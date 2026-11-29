@@ -216,7 +216,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static int a(LoginIdentifier param0, LoginIdentifier param1, int param2) {
+    final static int advanceAccountNameLookup(LoginIdentifier param0, LoginIdentifier param1, int param2) {
         RuntimeException var3 = null;
         LoginIdentifier var4 = null;
         String var5 = null;
@@ -230,7 +230,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         try {
           if (param2 >= -75) {
             var4 = (LoginIdentifier) null;
-            SingleChildWidgetContainer.a((LoginIdentifier) null, (LoginIdentifier) null, -96);
+            SingleChildWidgetContainer.advanceAccountNameLookup((LoginIdentifier) null, (LoginIdentifier) null, -96);
           }
           var5 = (String) null;
           stackIn_3_0 = AlternateUsernameLoginCredentials.a(0, 0, false, (String) null, param0, param1, -21760);
@@ -319,7 +319,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           }
           var5_int = param4.getGroupIdByName(91, param1);
           var6 = param4.getFileIdByName(param3, -1, var5_int);
-          stackIn_4_0 = DisplayNameAndConnectionText.a(param4, var6, var5_int, true, param0);
+          stackIn_4_0 = DisplayNameAndConnectionText.loadSpriteFontById(param4, var6, var5_int, true, param0);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

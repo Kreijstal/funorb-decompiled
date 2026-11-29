@@ -29,11 +29,11 @@ final class KeyQueueAndTickInterval {
         var4 = SolKnight.field_L ? 1 : 0;
         try {
           var2_int = -28 % ((57 - param0) / 48);
-          MenuPainterAndFontLoadingState.a(RadialSelectorWidget.field_I, param1, true, GzipDecompressor.field_c, (byte) -81, LoginPanel.field_G, 0);
+          MenuPainterAndFontLoadingState.sortRankingRange(RadialSelectorWidget.field_I, param1, true, GzipDecompressor.field_c, (byte) -81, LoginPanel.field_G, 0);
           for (var3 = 0; GzipDecompressor.field_c > var3; var3++) {
             RasterBuffer.field_e[param1 + var3] = var3;
           }
-          MenuPainterAndFontLoadingState.a(EmailFormatValidator.field_o, param1 + param1, false, param1 + GzipDecompressor.field_c, (byte) -81, SectorCacheStore.field_e, param1);
+          MenuPainterAndFontLoadingState.sortRankingRange(EmailFormatValidator.field_o, param1 + param1, false, param1 + GzipDecompressor.field_c, (byte) -81, SectorCacheStore.field_e, param1);
           if (param1 >= GzipDecompressor.field_c) {
             return;
           }
@@ -51,7 +51,7 @@ final class KeyQueueAndTickInterval {
           Sprite[] var16 = (Sprite[]) null;
           ValidationStatusWidget.a(param1, 0, param4, param12, param7, FrameTimer.field_c, 480, InputFieldPainterAndLoginFactory.field_b, param13, param9, param3, (byte) -111, (Sprite[]) null, MenuAndCacheResources.field_d, param8, param11, param6, param5, 0, param10, param2);
           if (param0) {
-            KeyQueueAndTickInterval.b((byte) 72);
+            KeyQueueAndTickInterval.clearFrameAndMenuState((byte) 72);
           }
           IntrusiveDequeIterator.a(param14, (byte) 66);
         } catch (RuntimeException runtimeException) {
@@ -59,7 +59,7 @@ final class KeyQueueAndTickInterval {
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearFrameAndMenuState(byte param0) {
         if (param0 != 14) {
           KeyQueueAndTickInterval.a((byte) -21);
           field_e = null;

@@ -110,7 +110,7 @@ final class TextLabelFramePainter implements WidgetRenderer {
           if (param1 != 0) {
             field_d = (DisplayNameSelectionPanel) null;
           }
-          stackIn_3_0 = ActionLinkButton.a(false, -126, param0);
+          stackIn_3_0 = ActionLinkButton.getDisplayNameCharacterError(false, -126, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

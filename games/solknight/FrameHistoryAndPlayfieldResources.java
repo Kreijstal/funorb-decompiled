@@ -122,7 +122,7 @@ final class FrameHistoryAndPlayfieldResources {
                     var12++;
                   }
                   if (var21 != null &&
-                    RichTextWidget.a(var21, (byte) -47)) {
+                    RichTextWidget.matchesLocalDisplayName(var21, (byte) -47)) {
                     var8[1][var13] = ArchiveSourceManager.field_g;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;

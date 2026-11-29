@@ -323,7 +323,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    final static byte[] a(byte param0, byte[] param1, BitPacketBuffer param2, int param3) {
+    final static byte[] readPackedByteArray(byte param0, byte[] param1, BitPacketBuffer param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -423,7 +423,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         field_J = null;
         if (param0 != -3) {
           BitPacketBuffer var2 = (BitPacketBuffer) null;
-          RadialSelectorWidget.a((byte) -106, (byte[]) null, (BitPacketBuffer) null, 51);
+          RadialSelectorWidget.readPackedByteArray((byte) -106, (byte[]) null, (BitPacketBuffer) null, 51);
         }
     }
 

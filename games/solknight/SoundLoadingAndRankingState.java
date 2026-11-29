@@ -7,7 +7,7 @@ final class SoundLoadingAndRankingState {
     static int field_c;
     static int[] field_a;
 
-    final static boolean a(int param0, int param1, int param2, Archive param3) {
+    final static boolean decodeSpriteSheetFromArchive(int param0, int param1, int param2, Archive param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;
@@ -61,7 +61,7 @@ final class SoundLoadingAndRankingState {
         field_a = null;
     }
 
-    final static boolean a(String param0, String param1, int param2) {
+    final static boolean containsNameOrReverseWithoutUnderscores(String param0, String param1, int param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;

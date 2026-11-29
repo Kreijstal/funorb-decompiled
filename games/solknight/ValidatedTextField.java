@@ -22,7 +22,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static FinalScoreAndPlayfieldState a(boolean param0, RawPcmStream param1) {
+    final static FinalScoreAndPlayfieldState registerSoundEffectPlayback(boolean param0, RawPcmStream param1) {
         FinalScoreAndPlayfieldState var2 = null;
         RuntimeException var2_ref = null;
         FinalScoreAndPlayfieldState stackIn_3_0 = null;

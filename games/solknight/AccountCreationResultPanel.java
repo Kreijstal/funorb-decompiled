@@ -152,7 +152,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         return super.advanceDialogAnimation(1784);
     }
 
-    final static int i(byte param0) {
+    final static int getAudioBufferDurationMillis(byte param0) {
         if (param0 < 112) {
           field_ub = (Archive) null;
           return FullscreenAndPlanetResources.field_a;

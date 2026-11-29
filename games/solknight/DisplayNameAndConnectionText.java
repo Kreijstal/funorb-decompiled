@@ -6,7 +6,7 @@ final class DisplayNameAndConnectionText {
     static String field_c;
     static int[] field_b;
 
-    final static CoverageBitmapFont a(Archive param0, int param1, int param2, boolean param3, Archive param4) {
+    final static CoverageBitmapFont loadSpriteFontById(Archive param0, int param1, int param2, boolean param3, Archive param4) {
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;
         CoverageBitmapFont stackIn_6_0 = null;
@@ -17,7 +17,7 @@ final class DisplayNameAndConnectionText {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!SoundLoadingAndRankingState.a(71, param1, param2, param0)) {
+          if (!SoundLoadingAndRankingState.decodeSpriteSheetFromArchive(71, param1, param2, param0)) {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }
@@ -52,7 +52,7 @@ final class DisplayNameAndConnectionText {
         field_b = null;
         if (param0 != 8192) {
           Archive var2 = (Archive) null;
-          DisplayNameAndConnectionText.a((Archive) null, 73, -128, false, (Archive) null);
+          DisplayNameAndConnectionText.loadSpriteFontById((Archive) null, 73, -128, false, (Archive) null);
         }
     }
 

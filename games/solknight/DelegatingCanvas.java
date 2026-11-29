@@ -80,7 +80,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         return stackIn_7_0;
     }
 
-    final static int b(int param0) {
+    final static int getKeyboardIdleTicks(int param0) {
         if (param0 != 0) {
           return 31;
         }

@@ -86,7 +86,7 @@ final class MenuPainterAndFontLoadingState implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3, byte param4, int param5, int param6) {
+    final static void sortRankingRange(int param0, int param1, boolean param2, int param3, byte param4, int param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_24_0 = 0;
@@ -139,15 +139,15 @@ final class MenuPainterAndFontLoadingState implements WidgetRenderer {
                 }
               }
             }
-            MenuPainterAndFontLoadingState.a(param0, param1, param2, var8, (byte) -81, var9, param6);
-            MenuPainterAndFontLoadingState.a(var10, param1, param2, param3, param4, param5, var8);
+            MenuPainterAndFontLoadingState.sortRankingRange(param0, param1, param2, var8, (byte) -81, var9, param6);
+            MenuPainterAndFontLoadingState.sortRankingRange(var10, param1, param2, param3, param4, param5, var8);
             return;
           }
           for (var7_intLifetime1 = -1 + param3; param6 < var7_intLifetime1; var7_intLifetime1--) {
             for (var8Lifetime1 = param6; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
               var9Lifetime1 = RasterBuffer.field_e[var8Lifetime1];
               var10Lifetime1 = RasterBuffer.field_e[1 + var8Lifetime1];
-              if (DualLinkNode.a(var9Lifetime1, -66, param2, var10Lifetime1)) {
+              if (DualLinkNode.rankingEntryPrecedes(var9Lifetime1, -66, param2, var10Lifetime1)) {
                 RasterBuffer.field_e[var8Lifetime1] = var10Lifetime1;
                 RasterBuffer.field_e[1 + var8Lifetime1] = var9Lifetime1;
               }

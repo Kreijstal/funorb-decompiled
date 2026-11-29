@@ -22,7 +22,7 @@ final class GameAssetsAndFrameTimerState {
           try {
             try {
               var2 = new java.net.URL(param1.getCodeBase(), "subscribe.ws");
-              param1.getAppletContext().showDocument(AppletSessionAndPoolState.a(91, var2, param1), "_top");
+              param1.getAppletContext().showDocument(AppletSessionAndPoolState.applySessionOverridesToUrl(91, var2, param1), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

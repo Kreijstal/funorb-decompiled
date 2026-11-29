@@ -15,7 +15,7 @@ final class ActionLinkButton extends InteractiveWidget {
         field_J = null;
     }
 
-    final static String a(boolean param0, int param1, CharSequence param2) {
+    final static String getDisplayNameCharacterError(boolean param0, int param1, CharSequence param2) {
         String var3 = null;
         int var4 = 0;
         int var5 = 0;

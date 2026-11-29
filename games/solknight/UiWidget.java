@@ -677,7 +677,7 @@ class UiWidget extends IntrusiveNode {
         }
         var5 = ArchiveNetworkClient.a(true);
         if (var5 != null) {
-          IndexedSpriteState.field_f.a(20, MenuSelectionAndLevelParameters.field_c, SpriteBackedWidgetStyle.field_a, var5);
+          IndexedSpriteState.field_f.drawTooltip(20, MenuSelectionAndLevelParameters.field_c, SpriteBackedWidgetStyle.field_a, var5);
         }
     }
 

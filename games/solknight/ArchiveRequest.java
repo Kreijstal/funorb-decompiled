@@ -9,7 +9,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     volatile boolean field_m;
     static LoginRetryAndKeyboardState field_p;
 
-    final static BinaryBitmapFont a(byte param0, Archive param1, int param2, int param3, Archive param4) {
+    final static BinaryBitmapFont loadBitmapFontById(byte param0, Archive param1, int param2, int param3, Archive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         BinaryBitmapFont stackIn_4_0 = null;
@@ -20,11 +20,11 @@ abstract class ArchiveRequest extends DualLinkNode {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!SoundLoadingAndRankingState.a(103, param2, param3, param1)) {
+          if (!SoundLoadingAndRankingState.decodeSpriteSheetFromArchive(103, param2, param3, param1)) {
             return null;
           }
           var5_int = 50 / ((param0 - 21) / 49);
-          stackIn_4_0 = PcmOutputWorker.a(param4.getFile(param3, 12257, param2), 32223);
+          stackIn_4_0 = PcmOutputWorker.createDecodedBitmapFont(param4.getFile(param3, 12257, param2), 32223);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

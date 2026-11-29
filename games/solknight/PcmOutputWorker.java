@@ -69,7 +69,7 @@ final class PcmOutputWorker implements Runnable {
         return -96;
     }
 
-    final static BinaryBitmapFont a(byte[] param0, int param1) {
+    final static BinaryBitmapFont createDecodedBitmapFont(byte[] param0, int param1) {
         BinaryBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;
@@ -87,7 +87,7 @@ final class PcmOutputWorker implements Runnable {
             field_d = 21;
           }
           var2 = new BinaryBitmapFont(param0, IndexedSpriteState.field_h, AccountFeedbackAndFrameHistory.field_d, NameSuggestionAndMenuLayoutState.field_l, DisplayMode.field_b, ConnectionLostAndAchievementResources.field_c);
-          FullscreenAndAccountMenuResources.a((byte) -97);
+          FullscreenAndAccountMenuResources.clearSpriteDecodeBuffers((byte) -97);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

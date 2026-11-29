@@ -11,12 +11,12 @@ final class TextHotspotBounds extends IntrusiveNode {
     int field_o;
     TextHotspotBounds field_k;
 
-    public static void a(int param0) {
+    public static void clearStaticHotspotReferences(int param0) {
         try {
           field_h = null;
           field_j = null;
           if (param0 != 26333) {
-            TextHotspotBounds.a(-110);
+            TextHotspotBounds.clearStaticHotspotReferences(-110);
           }
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "li.A(" + param0 + ')');
@@ -62,7 +62,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             }
             var5_ref = SocketConnector.findContactInPrimaryListByName(var4_ref_String, 113);
             var6_ref = var1.readString(105);
-            var7_ref = FullscreenFocusCanvas.a((CharSequence) ((Object) var4_ref_String), -2);
+            var7_ref = FullscreenFocusCanvas.normalizeAccountName((CharSequence) ((Object) var4_ref_String), -2);
             if (null == var7_ref) {
               var7_ref = var4_ref_String;
             }
@@ -91,7 +91,7 @@ final class TextHotspotBounds extends IntrusiveNode {
               return;
             }
             if (param0 < 116) {
-              TextHotspotBounds.a(-55);
+              TextHotspotBounds.clearStaticHotspotReferences(-55);
             }
             if (3 == var2) {
               if (MusicPatchPcmStream.field_p == 2) {
@@ -125,12 +125,12 @@ final class TextHotspotBounds extends IntrusiveNode {
           if (var6 == null) {
             var6 = HuffmanDecoder.findContactInSecondaryListByName(var5, (byte) 105);
             if (var6 != null) {
-              ContactLookupAndLoadingProgress.field_a.put((long)FullscreenFocusCanvas.a((CharSequence) ((Object) var4_ref_StringLifetime1), -2).hashCode(), (byte) -109, var6);
+              ContactLookupAndLoadingProgress.field_a.put((long)FullscreenFocusCanvas.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), -2).hashCode(), (byte) -109, var6);
             }
           }
           if (null == var6) {
             var6 = new ContactListEntry();
-            ContactLookupAndLoadingProgress.field_a.put((long)FullscreenFocusCanvas.a((CharSequence) ((Object) var4_ref_StringLifetime1), -2).hashCode(), (byte) -109, var6);
+            ContactLookupAndLoadingProgress.field_a.put((long)FullscreenFocusCanvas.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), -2).hashCode(), (byte) -109, var6);
             fieldTemp$0 = FullscreenNoticeType.field_c;
             FullscreenNoticeType.field_c = FullscreenNoticeType.field_c + 1;
             var6.field_jb = fieldTemp$0;
@@ -149,7 +149,7 @@ final class TextHotspotBounds extends IntrusiveNode {
               if (var8 != 0) {
                 break scanLoop1;
               }
-              if (ClientClockAndMusicLoadingText.a(stackIn_56_0, var7, true)) {
+              if (ClientClockAndMusicLoadingText.contactEntrySortsAfter(stackIn_56_0, var7, true)) {
                 var7 = (ContactListEntry) (ArchiveNetworkClient.field_f.nextBackward(-40));
                 continue;
               }
@@ -163,7 +163,7 @@ final class TextHotspotBounds extends IntrusiveNode {
               return;
             }
           }
-          ArchiveIndex.a(var6, (byte) 51, var7);
+          ArchiveIndex.insertNodeBefore(var6, (byte) 51, var7);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

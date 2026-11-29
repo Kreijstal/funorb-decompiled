@@ -10,7 +10,7 @@ final class HighscoreMenuResources {
     static String[] field_g;
     static PcmStreamMixer field_f;
 
-    final static int a(PendingScoreSubmission param0, int param1, LeaderboardTable param2, int param3) {
+    final static int findSubmittedScoreRow(PendingScoreSubmission param0, int param1, LeaderboardTable param2, int param3) {
         int var6 = 0;
         int var7 = 0;
         int stackIn_7_0 = 0;
@@ -37,7 +37,7 @@ final class HighscoreMenuResources {
             for (var6 = param3; var5 > var6; var6++) {
               boolean decompiledFrameCompleted0 = true;
               if (~param0.field_n == ~param2.field_m[param1][var6] &&
-                RichTextWidget.a(param2.field_n[param1][var6], (byte) -109)) {
+                RichTextWidget.matchesLocalDisplayName(param2.field_n[param1][var6], (byte) -109)) {
                 for (var7 = 0; var7 < var4_int; var7++) {
                   if (param0.field_r[var7] != param2.field_i[param1][var7 + var4_int * var6]) {
                     decompiledFrameCompleted0 = false;

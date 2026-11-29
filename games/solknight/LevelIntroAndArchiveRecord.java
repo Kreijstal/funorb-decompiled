@@ -64,7 +64,7 @@ final class LevelIntroAndArchiveRecord extends IntrusiveNode {
           if (param5 != 2) {
             return;
           }
-          if (UsernameLoginCredentials.b(507)) {
+          if (UsernameLoginCredentials.isGuestSessionMode(507)) {
             AccountAndGameInputState.field_i[param5] = 399;
             return;
           }

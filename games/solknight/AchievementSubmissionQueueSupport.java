@@ -69,7 +69,7 @@ final class AchievementSubmissionQueueSupport extends IntrusiveNode {
         return var6Lifetime1;
     }
 
-    final static void b(boolean param0) {
+    final static void closeArchiveAndCacheServices(boolean param0) {
         try {
           int var1_int = 0;
           Throwable decompiledCaughtException = null;

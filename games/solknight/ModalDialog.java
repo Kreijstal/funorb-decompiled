@@ -57,7 +57,7 @@ abstract class ModalDialog extends WidgetContainer {
         this.setBounds(param2, param0, FullscreenAndAccountMenuResources.field_f - param0 >> 1, 0, -param2 + DialogLayoutAndTextState.field_e >> 1);
         if (param1 != -2038584927) {
           String[] var5 = (String[]) null;
-          ModalDialog.a(-72, (String[]) null);
+          ModalDialog.publishAccountNameSuggestions(-72, (String[]) null);
         }
     }
 
@@ -113,7 +113,7 @@ abstract class ModalDialog extends WidgetContainer {
         return stackIn_38_0;
     }
 
-    final static void a(int param0, String[] param1) {
+    final static void publishAccountNameSuggestions(int param0, String[] param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;

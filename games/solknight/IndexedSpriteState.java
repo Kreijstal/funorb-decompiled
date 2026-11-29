@@ -19,7 +19,7 @@ abstract class IndexedSpriteState {
 
     abstract void drawAlpha(int param0, int param1, int param2);
 
-    public static void a(int param0) {
+    public static void clearIndexedSpriteReferences(int param0) {
         if (param0 == -20542) {
           field_e = null;
           field_g = null;

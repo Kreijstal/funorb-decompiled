@@ -48,7 +48,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    final void a(int param0, PlatformTaskDispatcher param1) {
+    final void exitFullscreen(int param0, PlatformTaskDispatcher param1) {
         if (param0 != -3680) {
           return;
         }
@@ -71,7 +71,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void update(java.awt.Graphics param0) {
     }
 
-    final static String a(CharSequence param0, int param1) {
+    final static String normalizeAccountName(CharSequence param0, int param1) {
         int var6 = 0;
         StringBuilder discarded$0 = null;
         Object stackIn_16_0 = null;

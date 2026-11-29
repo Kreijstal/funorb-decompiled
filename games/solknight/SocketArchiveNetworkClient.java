@@ -100,17 +100,17 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static IndexedSprite e(byte param0) {
+    final static IndexedSprite takeFirstDecodedIndexedSprite(byte param0) {
         int var1 = -72 / ((param0 - 13) / 63);
         IndexedSprite var2 = new IndexedSprite(MouseInputHandler.field_a, AccountMenuPainter.field_e, IndexedSpriteState.field_h[0], AccountFeedbackAndFrameHistory.field_d[0], NameSuggestionAndMenuLayoutState.field_l[0], DisplayMode.field_b[0], ConnectionLostAndAchievementResources.field_c[0], GuestPlayConfirmationForm.field_H);
-        FullscreenAndAccountMenuResources.a((byte) -97);
+        FullscreenAndAccountMenuResources.clearSpriteDecodeBuffers((byte) -97);
         return var2;
     }
 
     public static void d(boolean param0) {
         field_p = null;
         if (param0) {
-          SocketArchiveNetworkClient.e((byte) 96);
+          SocketArchiveNetworkClient.takeFirstDecodedIndexedSprite((byte) 96);
         }
         field_q = null;
     }

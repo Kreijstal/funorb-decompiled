@@ -94,24 +94,24 @@ final class SimpleModeAndTextSupport {
           var4 = this.field_h[this.field_d];
           var2 = var4;
           if (!var4.field_d.ensureIndexLoaded((byte) -121)) {
-            this.a(var4, 0, 84);
+            this.updateLoadingStepProgress(var4, 0, 84);
             return false;
           }
           if (0 <= var4.field_c &&
             !var4.field_d.tryLoadGroup(var4.field_c, -1)) {
-            this.a(var2, var4.field_d.getGroupLoadPercent((byte) 99, var4.field_c), 76);
+            this.updateLoadingStepProgress(var2, var4.field_d.getGroupLoadPercent((byte) 99, var4.field_c), 76);
             return false;
           }
           if (null != var4.field_a &&
             !var4.field_d.tryLoadGroupByName(2, var4.field_a)) {
-            this.a(var2, var4.field_d.getGroupLoadPercentByName(-1, var4.field_a), 72);
+            this.updateLoadingStepProgress(var2, var4.field_d.getGroupLoadPercentByName(-1, var4.field_a), 72);
             return false;
           }
           if (var4.field_c < 0 &&
             var4.field_a == null &&
             null != var4.field_h &&
             !var4.field_d.tryLoadAllGroups(true)) {
-            this.a(var2, var4.field_d.getArchiveLoadPercent((byte) -66), 82);
+            this.updateLoadingStepProgress(var2, var4.field_d.getArchiveLoadPercent((byte) -66), 82);
             return false;
           }
           this.field_d = this.field_d + 1;
@@ -121,7 +121,7 @@ final class SimpleModeAndTextSupport {
         return true;
     }
 
-    private final void a(MouseAndDialogRasterState param0, int param1, int param2) {
+    private final void updateLoadingStepProgress(MouseAndDialogRasterState param0, int param1, int param2) {
         float var4_float = 0.0f;
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;

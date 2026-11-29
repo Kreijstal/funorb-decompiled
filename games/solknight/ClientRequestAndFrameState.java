@@ -95,7 +95,7 @@ final class ClientRequestAndFrameState extends IntrusiveNode {
           }
           var5_int = param0.getGroupIdByName(74, param3);
           var6 = param0.getFileIdByName(param2, -1, var5_int);
-          stackIn_3_0 = ArchiveRequest.a((byte) -105, param0, var6, var5_int, param4);
+          stackIn_3_0 = ArchiveRequest.loadBitmapFontById((byte) -105, param0, var6, var5_int, param4);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -129,7 +129,7 @@ final class ClientRequestAndFrameState extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, String param2, TextLineMetrics param3, BitmapFont param4) {
+    final static void populateCaretPositions(int param0, int param1, String param2, TextLineMetrics param3, BitmapFont param4) {
         int var7 = 0;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
@@ -195,7 +195,7 @@ final class ClientRequestAndFrameState extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, ThreePieceFrameSprites param3) {
+    final static void configureMenuFrameLayout(int param0, int param1, int param2, ThreePieceFrameSprites param3) {
         GameAssetsAndFrameTimerState.field_b = param1;
         if (param0 != 5292) {
           return;
@@ -218,7 +218,7 @@ final class ClientRequestAndFrameState extends IntrusiveNode {
             return;
           }
           BitmapFont var4 = (BitmapFont) null;
-          ClientRequestAndFrameState.a(14, 1, (String) null, (TextLineMetrics) null, (BitmapFont) null);
+          ClientRequestAndFrameState.populateCaretPositions(14, 1, (String) null, (TextLineMetrics) null, (BitmapFont) null);
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {

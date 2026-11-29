@@ -44,9 +44,9 @@ class UsernameLoginCredentials extends LoginCredentials {
         return ValidatedTextField.field_L;
     }
 
-    final static boolean b(int param0) {
+    final static boolean isGuestSessionMode(int param0) {
         if (param0 != 507) {
-          UsernameLoginCredentials.b(-102);
+          UsernameLoginCredentials.isGuestSessionMode(-102);
           return MusicPatchPcmStream.field_l;
         }
         return MusicPatchPcmStream.field_l;

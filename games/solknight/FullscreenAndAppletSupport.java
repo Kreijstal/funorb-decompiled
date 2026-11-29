@@ -5,7 +5,7 @@ final class FullscreenAndAppletSupport {
     final static int a(int param0) {
         if (param0 >= -102) {
           Archive var2 = (Archive) null;
-          FullscreenAndAppletSupport.a(92, -99, 46, (Archive) null);
+          FullscreenAndAppletSupport.loadRgbOrArgbSpriteFramesById(92, -99, 46, (Archive) null);
           return BitCountAndViewportState.field_e;
         }
         return BitCountAndViewportState.field_e;
@@ -96,7 +96,7 @@ final class FullscreenAndAppletSupport {
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, Archive param3) {
+    final static Sprite[] loadRgbOrArgbSpriteFramesById(int param0, int param1, int param2, Archive param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
         Sprite[] stackIn_6_0 = null;
@@ -105,7 +105,7 @@ final class FullscreenAndAppletSupport {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!SoundLoadingAndRankingState.a(param2 + 17097, param1, param0, param3)) {
+          if (!SoundLoadingAndRankingState.decodeSpriteSheetFromArchive(param2 + 17097, param1, param0, param3)) {
             stackIn_2_0 = null;
             return (Sprite[]) (stackIn_2_0);
           }

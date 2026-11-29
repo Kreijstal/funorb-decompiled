@@ -246,8 +246,8 @@ final class IsaacRandom {
           TextFieldValidator.field_i = param1 * SoundLoadingAndRankingState.getConfiguredTickRate((byte) 96) / 1000;
           DiskCacheWorker.loadStartupLogoJingle(26197, param0);
           InputFieldPainterAndLoginFactory.loadStartupLogoMeshesAndMaterials(param0, param2 ^ -89);
-          InteractiveWidget.a(param2 + 2, param0);
-          ProxySocketConnector.e(param2 ^ param2);
+          InteractiveWidget.loadStartupFinalFrameSlices(param2 + 2, param0);
+          ProxySocketConnector.initializeLogoGammaTable(param2 ^ param2);
           ViewportSizingController.renderClientLogo((byte) 28);
           BufferedSocket.field_h = 0 - TextFieldValidator.field_i;
         } catch (RuntimeException runtimeException) {

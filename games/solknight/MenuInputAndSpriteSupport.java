@@ -45,7 +45,7 @@ final class MenuInputAndSpriteSupport {
             MenuInputAndSpriteSupport.a((byte) 67);
           }
           var5 = param0.getFileIdByName(param1, param2 - 1, var4_int);
-          stackIn_3_0 = FullscreenAndAppletSupport.a(var4_int, var5, -17042, param0);
+          stackIn_3_0 = FullscreenAndAppletSupport.loadRgbOrArgbSpriteFramesById(var4_int, var5, -17042, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

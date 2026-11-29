@@ -128,11 +128,11 @@ final class MenuScreen {
                           ReconnectAndVictoryState.field_d = 255;
                           FrameHistoryAndPlayfieldResources.field_e = true;
                           InsetInputFieldRenderer.field_p = -1;
-                          if (!UsernameLoginCredentials.b(param1 ^ 2988)) {
+                          if (!UsernameLoginCredentials.isGuestSessionMode(param1 ^ 2988)) {
                             AccountAndGameInputState.b(true);
                           }
                           ReconnectAndVictoryState.field_c = null;
-                          if (UsernameLoginCredentials.b(507)) {
+                          if (UsernameLoginCredentials.isGuestSessionMode(507)) {
                             PacketBuffer.a(param0, 8, -128);
                           } else {
                             if (SecondaryNodeDequeIterator.field_d != 0) {
@@ -207,8 +207,8 @@ final class MenuScreen {
                             if (!this.field_f.d((byte) -49)) {
                               break;
                             }
-                            if (!UsernameLoginCredentials.b(507)) {
-                              if (!UsernameLoginCredentials.b(507)) {
+                            if (!UsernameLoginCredentials.isGuestSessionMode(507)) {
+                              if (!UsernameLoginCredentials.isGuestSessionMode(507)) {
                                 AccountAndGameInputState.b(true);
                               }
                               ReconnectAndVictoryState.field_c = null;
@@ -389,7 +389,7 @@ final class MenuScreen {
         int var3;
         var3 = SolKnight.field_L ? 1 : 0;
         if (this.field_d == 2 &&
-          !UsernameLoginCredentials.b(507)) {
+          !UsernameLoginCredentials.isGuestSessionMode(507)) {
           if (MatchingFieldValidator.field_n == 96) {
             if (this.field_f.field_f > 0) {
               if (3 != this.field_f.field_f) {
@@ -442,7 +442,7 @@ final class MenuScreen {
         int var5 = 0;
         int discarded$0 = 0;
         if (2 == this.field_d &&
-          !UsernameLoginCredentials.b(507)) {
+          !UsernameLoginCredentials.isGuestSessionMode(507)) {
           return 180 + this.a(param0, param1 ^ -54);
         }
         if (!IntrusiveNode.field_f[this.field_d]) {
@@ -604,7 +604,7 @@ final class MenuScreen {
 
     private final int b(int param0, int param1) {
         if (2 == this.field_d &&
-          !UsernameLoginCredentials.b(507)) {
+          !UsernameLoginCredentials.isGuestSessionMode(507)) {
           if (3 > param1) {
             return AccountAndGameInputState.field_i[this.field_d];
           }
@@ -627,7 +627,7 @@ final class MenuScreen {
         String var4 = null;
         int var5 = 0;
         if (param1 == ~this.field_d &&
-          !UsernameLoginCredentials.b(param1 + 510)) {
+          !UsernameLoginCredentials.isGuestSessionMode(param1 + 510)) {
           if (param0 < 3) {
             return 200 * param0 + EmailLoginCredentials.field_a[this.field_d];
           }
@@ -1015,7 +1015,7 @@ final class MenuScreen {
         regionExit1: {
           var3 = SocketConnector.field_g;
           DisplayMode.a(638, 313, 1, PlayfieldAndMenuResources.field_d, 86, 2);
-          if (!UsernameLoginCredentials.b(507)) {
+          if (!UsernameLoginCredentials.isGuestSessionMode(507)) {
             if (ReconnectAndVictoryState.field_c == null) {
               ReconnectAndVictoryState.field_c = LoginIdentifier.a(15, 1, (byte) 123, 10, 3);
             }
@@ -1027,7 +1027,7 @@ final class MenuScreen {
                 var2 = FullscreenAndAccountMenuResources.field_k;
                 var5 = var4_ref_sd.field_n[NameValidationAndGameOverResources.field_c];
                 var17 = var4_ref_sd.field_i[NameValidationAndGameOverResources.field_c];
-                var7 = HighscoreMenuResources.a(SectorCacheStore.field_b, NameValidationAndGameOverResources.field_c, var4_ref_sd, 0);
+                var7 = HighscoreMenuResources.findSubmittedScoreRow(SectorCacheStore.field_b, NameValidationAndGameOverResources.field_c, var4_ref_sd, 0);
                 var8 = var3.field_F + 127;
                 for (var9 = 0; 10 > var9; var9++) {
                   if (var5[var9] != null) {
@@ -1066,7 +1066,7 @@ final class MenuScreen {
         }
         var4 = 105 + (106 + var3.field_F);
         var3.drawCentred(var2, 327, var4, 1134591, -1);
-        if (UsernameLoginCredentials.b(507)) {
+        if (UsernameLoginCredentials.isGuestSessionMode(507)) {
           stackIn_29_0 = MidiPcmStream.field_n;
         } else {
           stackIn_29_0 = BufferedSocket.field_o;
@@ -1203,7 +1203,7 @@ final class MenuScreen {
             var3Lifetime1 = var3Lifetime1 + FrameHistoryAndPlayfieldResources.field_a.field_p / 3;
           }
         } else {
-          if (UsernameLoginCredentials.b(param1 ^ -509)) {
+          if (UsernameLoginCredentials.isGuestSessionMode(param1 ^ -509)) {
             BufferedSocket.field_b.drawParagraph(GzipDecompressor.field_b, 25, -BufferedSocket.field_b.field_F + 241, 590, 1000, 16776960, -1, 1, 0, BufferedSocket.field_b.field_s + BufferedSocket.field_b.field_F);
             BufferedSocket.field_b.drawParagraph(MidiPcmStream.field_n, 25, 2 * BufferedSocket.field_b.field_F + 241, 590, 1000, 16776960, -1, 1, 0, BufferedSocket.field_b.field_s + BufferedSocket.field_b.field_F);
           } else {

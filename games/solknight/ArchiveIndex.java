@@ -238,7 +238,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static void a(IntrusiveNode param0, byte param1, IntrusiveNode param2) {
+    final static void insertNodeBefore(IntrusiveNode param0, byte param1, IntrusiveNode param2) {
         if (param0.next != null) {
           param0.unlink(10);
         }

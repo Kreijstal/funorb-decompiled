@@ -485,7 +485,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (null == EmailFormatValidator.field_q) {
           ProxyAuthenticationRequiredException.clearGlobalInputListener((byte) -15);
           MenuInputAndSpriteSupport.a(-117);
-          AchievementSubmissionQueueSupport.b(param0);
+          AchievementSubmissionQueueSupport.closeArchiveAndCacheServices(param0);
           if (FullscreenAndPlanetResources.a(60)) {
             OutgoingPacketAndAccountPromptState.field_c.writeCipheredByte(1, -2147483648);
             AccountFeedbackAndFrameHistory.a(0, 0);
@@ -493,10 +493,10 @@ final class ValidationStatusWidget extends RichTextWidget {
           ClientClockAndMusicLoadingText.a(param0);
           return;
         }
-        IntrusiveDeque.a((byte) 86, EmailFormatValidator.field_q);
+        IntrusiveDeque.detachCanvasInputListeners((byte) 86, EmailFormatValidator.field_q);
         ProxyAuthenticationRequiredException.clearGlobalInputListener((byte) -15);
         MenuInputAndSpriteSupport.a(-117);
-        AchievementSubmissionQueueSupport.b(param0);
+        AchievementSubmissionQueueSupport.closeArchiveAndCacheServices(param0);
         if (FullscreenAndPlanetResources.a(60)) {
           OutgoingPacketAndAccountPromptState.field_c.writeCipheredByte(1, -2147483648);
           AccountFeedbackAndFrameHistory.a(0, 0);
@@ -517,7 +517,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, Bzip2State.a((byte) -65));
+        super(param1, Bzip2State.getDefaultLabelRenderer((byte) -65));
         try {
           this.field_V = param1;
           this.field_U = param0;

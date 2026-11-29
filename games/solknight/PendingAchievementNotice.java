@@ -93,7 +93,7 @@ final class PendingAchievementNotice extends IntrusiveNode {
         }
     }
 
-    final static void a(java.applet.Applet param0, boolean param1) {
+    final static void updateBrowserNavigationLinks(java.applet.Applet param0, boolean param1) {
         try {
           RuntimeException stackIn_8_0 = null;
           StringBuilder stackIn_8_1 = null;
@@ -106,7 +106,7 @@ final class PendingAchievementNotice extends IntrusiveNode {
           try {
             try {
               var4 = param0.getCodeBase();
-              var3 = AppletSessionAndPoolState.a(127, var4, param0).getFile();
+              var3 = AppletSessionAndPoolState.applySessionOverridesToUrl(127, var4, param0).getFile();
               JavaScriptBridge.callWithArguments(-4476, param0, "updatelinks", new Object[]{"home", var3 + "home.ws"});
               JavaScriptBridge.callWithArguments(-4476, param0, "updatelinks", new Object[]{"gamelist", var3 + "togamelist.ws"});
               JavaScriptBridge.callWithArguments(-4476, param0, "updatelinks", new Object[]{"serverlist", var3 + "toserverlist.ws"});
@@ -143,14 +143,14 @@ final class PendingAchievementNotice extends IntrusiveNode {
 
     final static void a(int param0) {
         int var1 = SpriteBackedWidgetStyle.b((byte) -37);
-        int var2 = AlternateUsernameLoginCredentials.a((byte) -76);
+        int var2 = AlternateUsernameLoginCredentials.getPopupMenuHeight((byte) -76);
         LevelResultsAndNameSuggestionResources.field_c.a(false, var1 + (FrameHistoryAndPlayfieldResources.field_b << 1), -GameAssetsAndFrameTimerState.field_b + DropTargetWidgetContainer.field_J, (GameAssetsAndFrameTimerState.field_b << 1) + var2, ValidationStatusWidget.field_ab - FrameHistoryAndPlayfieldResources.field_b);
         MidiNoteMask.d(-4537);
         if (param0 >= 14) {
           return;
         }
         java.applet.Applet var3 = (java.applet.Applet) null;
-        PendingAchievementNotice.a((java.applet.Applet) null, false);
+        PendingAchievementNotice.updateBrowserNavigationLinks((java.applet.Applet) null, false);
     }
 
     final static void drawStartupProgressBar(int param0, java.awt.Color param1, int param2, boolean param3, String param4) {
@@ -310,7 +310,7 @@ final class PendingAchievementNotice extends IntrusiveNode {
           if (param11 > -89) {
             return;
           }
-          ClientRequestAndFrameState.a(5292, param13, param7, param16);
+          ClientRequestAndFrameState.configureMenuFrameLayout(5292, param13, param7, param16);
           DisplayNameSelectionPanel.b(param15, param9, false, param2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

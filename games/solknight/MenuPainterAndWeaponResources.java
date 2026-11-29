@@ -89,7 +89,7 @@ final class MenuPainterAndWeaponResources implements WidgetRenderer {
               var20[0][var10 * 4 + 1] = ScoreRowAndAchievementSprites.field_a[var11];
               var20[0][2 + 4 * var10] = ResizableModalDialog.field_M[var11];
               var20[0][4 * var10 + 3] = ComboAndScoreRowState.field_n[var11];
-              if (RichTextWidget.a(AccountNameAlphabetAndSuggestions.field_a[var11], (byte) -66) &&
+              if (RichTextWidget.matchesLocalDisplayName(AccountNameAlphabetAndSuggestions.field_a[var11], (byte) -66) &&
                 ResizableModalDialog.field_M[var11] + ScoreRowAndAchievementSprites.field_a[var11] + ComboAndScoreRowState.field_n[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -107,7 +107,7 @@ final class MenuPainterAndWeaponResources implements WidgetRenderer {
               var20[1][1 + 4 * var15] = ScoreRowAndAchievementSprites.field_a[var11Lifetime1];
               var20[1][2 + 4 * var15] = ResizableModalDialog.field_M[var11Lifetime1];
               var20[1][3 + var15 * 4] = ComboAndScoreRowState.field_n[var11Lifetime1];
-              if (RichTextWidget.a(AccountNameAlphabetAndSuggestions.field_a[var11Lifetime1], (byte) -75) &&
+              if (RichTextWidget.matchesLocalDisplayName(AccountNameAlphabetAndSuggestions.field_a[var11Lifetime1], (byte) -75) &&
                 ResizableModalDialog.field_M[var11Lifetime1] + ScoreRowAndAchievementSprites.field_a[var11Lifetime1] + ComboAndScoreRowState.field_n[var11Lifetime1] == 0) {
                 var6[1][var15] = null;
                 var15--;

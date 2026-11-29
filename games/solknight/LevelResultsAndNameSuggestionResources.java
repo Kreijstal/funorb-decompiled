@@ -47,7 +47,7 @@ final class LevelResultsAndNameSuggestionResources {
                 LevelResultsAndNameSuggestionResources.openQuitPage(103, (java.applet.Applet) null);
               }
               var2 = new java.net.URL(param1.getCodeBase(), "quit.ws");
-              param1.getAppletContext().showDocument(AppletSessionAndPoolState.a(122, var2, param1), "_top");
+              param1.getAppletContext().showDocument(AppletSessionAndPoolState.applySessionOverridesToUrl(122, var2, param1), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

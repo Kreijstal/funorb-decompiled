@@ -66,7 +66,7 @@ final class AccountErrorAndProjectionResources {
         field_a = null;
     }
 
-    final static Sprite a(boolean param0, Archive param1, int param2, int param3) {
+    final static Sprite loadFirstRgbSpriteById(boolean param0, Archive param1, int param2, int param3) {
         RuntimeException var4 = null;
         Object stackIn_4_0 = null;
         Sprite stackIn_6_0 = null;
@@ -78,7 +78,7 @@ final class AccountErrorAndProjectionResources {
           if (!param0) {
             field_a = (int[]) null;
           }
-          if (SoundLoadingAndRankingState.a(108, param3, param2, param1)) {
+          if (SoundLoadingAndRankingState.decodeSpriteSheetFromArchive(108, param3, param2, param1)) {
             stackIn_6_0 = AccountServiceAndBytePoolSupport.createFirstDecodedRgbSprite(0);
             return stackIn_6_0;
           }

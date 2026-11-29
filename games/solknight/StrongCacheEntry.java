@@ -10,7 +10,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
     final static void a(byte param0, String param1) {
         try {
           LoginNameTextState.setPendingLoginNameText(param1, param0 ^ -35);
-          FullscreenStatusDialog.a(false, NetworkGameClient.field_p, -104);
+          FullscreenStatusDialog.showAccountProgressDialog(false, NetworkGameClient.field_p, -104);
           if (param0 != -15) {
             StrongCacheEntry.c(false);
           }

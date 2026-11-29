@@ -8,7 +8,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     static Sprite field_H;
     static String field_L;
 
-    final static void a(byte param0, java.awt.Canvas param1) {
+    final static void attachCanvasInputListeners(byte param0, java.awt.Canvas param1) {
         RuntimeException var2 = null;
         java.awt.Canvas var3 = null;
         RuntimeException stackIn_8_0 = null;
@@ -25,7 +25,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             return;
           }
           var3 = (java.awt.Canvas) null;
-          DropTargetWidgetContainer.a((byte) 120, (java.awt.Canvas) null);
+          DropTargetWidgetContainer.attachCanvasInputListeners((byte) 120, (java.awt.Canvas) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

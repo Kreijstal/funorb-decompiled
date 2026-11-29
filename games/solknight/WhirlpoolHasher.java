@@ -18,7 +18,7 @@ final class WhirlpoolHasher {
         BitPacketBuffer var3 = null;
         try {
           if (param2 != -24045) {
-            WhirlpoolHasher.b(101);
+            WhirlpoolHasher.createDecodedRgbSpriteFrames(101);
           }
           var3 = OutgoingPacketAndAccountPromptState.field_c;
           var3.writeCipheredByte(param1, param2 - 2147459603);
@@ -124,7 +124,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static String a(byte param0) {
+    final static String getActiveLoginPassword(byte param0) {
         if (param0 != 84) {
           return (String) null;
         }
@@ -237,7 +237,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static Sprite[] b(int param0) {
+    final static Sprite[] createDecodedRgbSpriteFrames(int param0) {
         int var2 = 0;
         int var3 = 0;
         byte[] var4 = null;
@@ -257,7 +257,7 @@ final class WhirlpoolHasher {
           }
           var1[var2] = new Sprite(MouseInputHandler.field_a, AccountMenuPainter.field_e, IndexedSpriteState.field_h[var2], AccountFeedbackAndFrameHistory.field_d[var2], NameSuggestionAndMenuLayoutState.field_l[var2], DisplayMode.field_b[var2], var5);
         }
-        FullscreenAndAccountMenuResources.a((byte) -97);
+        FullscreenAndAccountMenuResources.clearSpriteDecodeBuffers((byte) -97);
         return var1;
     }
 

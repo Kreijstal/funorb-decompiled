@@ -63,7 +63,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           }
           try {
             var2 = new java.net.URL(param0.getCodeBase(), "tosupport.ws");
-            param0.getAppletContext().showDocument(AppletSessionAndPoolState.a(param1 ^ -89, var2, param0), "_top");
+            param0.getAppletContext().showDocument(AppletSessionAndPoolState.applySessionOverridesToUrl(param1 ^ -89, var2, param0), "_top");
           } catch (Exception exception) {
             exception.printStackTrace();
           }
@@ -83,7 +83,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!SoundLoadingAndRankingState.a(87, param2, param3, param1)) {
+          if (!SoundLoadingAndRankingState.decodeSpriteSheetFromArchive(87, param2, param3, param1)) {
             return null;
           }
           if (param0 != 10) {
@@ -165,7 +165,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           return;
         }
         IntrusiveDequeIterator var5 = new IntrusiveDequeIterator(this.field_B);
-        UiWidget var6 = (UiWidget) (var5.a(-25119));
+        UiWidget var6 = (UiWidget) (var5.beginForward(-25119));
         while (var6 != null) {
           var6.drawWidget(this.field_j + param0, param1, param2 + this.field_m, 0);
           var6 = (UiWidget) (var5.nextForward(640));
@@ -252,7 +252,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           while (var4 != null) {
             if (var4.isFocused(true)) {
               var5 = new IntrusiveDequeIterator(this.field_B);
-              var5.a(26229, var4);
+              var5.beginBackwardAt(26229, var4);
               var6 = (UiWidget) (var5.c(121));
               while (var6 != null) {
                 if (!var6.takeFocus(-1463, param1)) {
@@ -573,7 +573,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           return;
         }
         CharSequence var2 = (CharSequence) ((Object) ArchiveSourceManager.field_g);
-        ModalDialog.field_D = FullscreenFocusCanvas.a(var2, -2);
+        ModalDialog.field_D = FullscreenFocusCanvas.normalizeAccountName(var2, -2);
     }
 
     void updatePointer(int param0, int param1, int param2, UiWidget param3) {
@@ -633,7 +633,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param0 >= -104) {
             return false;
           }
-          var4 = (UiWidget) (var3.a(-25119));
+          var4 = (UiWidget) (var3.beginForward(-25119));
           while (var4 != null) {
             if (var4.isFocused(true)) {
               var5 = new IntrusiveDequeIterator(this.field_B);

@@ -18,7 +18,7 @@ final class MenuAndCacheResources {
           }
           SoundCache.field_h = param2;
           DualLinkNode.field_j = param0;
-          FullscreenStatusDialog.a(param3, NetworkGameClient.field_p, -119);
+          FullscreenStatusDialog.showAccountProgressDialog(param3, NetworkGameClient.field_p, -119);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "hc.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

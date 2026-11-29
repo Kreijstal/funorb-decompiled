@@ -100,7 +100,7 @@ final class MusicPatchEnvelope {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3_ref = decompiledCaughtException;
             }
-            PendingAchievementNotice.a(param0, true);
+            PendingAchievementNotice.updateBrowserNavigationLinks(param0, true);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

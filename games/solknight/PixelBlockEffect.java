@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class PixelBlockEffect {
-    final static void a(int param0, int param1, boolean param2, boolean param3) {
+    final static void applyPixelBlockEffect(int param0, int param1, boolean param2, boolean param3) {
         PixelBlockEffect.pixelate(param0, param1, 0, param2, param3);
     }
 

@@ -67,7 +67,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static void a(boolean param0, String param1, int param2) {
+    final static void showAccountProgressDialog(boolean param0, String param1, int param2) {
         DisplayNameSelectionPanel.field_G = param0;
         if (param2 >= -94) {
           return;

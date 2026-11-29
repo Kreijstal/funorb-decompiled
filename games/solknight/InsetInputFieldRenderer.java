@@ -98,7 +98,7 @@ class InsetInputFieldRenderer extends DefaultTextWidgetRenderer {
         try {
           var4_int = -123 / ((90 - param1) / 33);
           if (null != AccountAndGameInputState.field_a) {
-            MenuSelectionAndLevelParameters.a(param2, (byte) 101, param3, 1048576, param0);
+            MenuSelectionAndLevelParameters.transitionToMusicTrack(param2, (byte) 101, param3, 1048576, param0);
           }
           if (null == NameSuggestionsPanel.field_I) {
             return;

@@ -20,7 +20,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final static void a(byte param0, String param1, float param2) {
+    final static void setStartupProgressText(byte param0, String param1, float param2) {
         if (param0 != 102) {
           return;
         }

@@ -112,398 +112,398 @@ final class LocalizedGameTextLoader {
         var3 = SolKnight.field_L ? 1 : 0;
         try {
           TextArchiveAndMouseSupport.field_a = param0;
-          var2 = Bzip2State.a((byte) -2, "gamename");
+          var2 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "gamename");
           if (null != var2) {
             SaveResultsPromptAndUiResources.field_c = Archive.decodeCp1252(true, var2);
           }
-          var2Lifetime1 = Bzip2State.a((byte) -2, "captions,0");
+          var2Lifetime1 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "captions,0");
           if (null != var2Lifetime1) {
             StatefulWidgetTheme.field_s[0] = Archive.decodeCp1252(true, var2Lifetime1);
           }
-          var2Lifetime2 = Bzip2State.a((byte) -2, "captions,1");
+          var2Lifetime2 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "captions,1");
           if (null != var2Lifetime2) {
             StatefulWidgetTheme.field_s[1] = Archive.decodeCp1252(true, var2Lifetime2);
           }
-          var2Lifetime3 = Bzip2State.a((byte) -2, "captions,2");
+          var2Lifetime3 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "captions,2");
           if (var2Lifetime3 != null) {
             StatefulWidgetTheme.field_s[2] = Archive.decodeCp1252(true, var2Lifetime3);
           }
-          var2Lifetime4 = Bzip2State.a((byte) -2, "achievement_names,0");
+          var2Lifetime4 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_names,0");
           if (var2Lifetime4 != null) {
             BufferedCacheFile.field_m[0] = Archive.decodeCp1252(true, var2Lifetime4);
           }
-          var2Lifetime5 = Bzip2State.a((byte) -2, "achievement_names,1");
+          var2Lifetime5 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_names,1");
           if (null != var2Lifetime5) {
             BufferedCacheFile.field_m[1] = Archive.decodeCp1252(true, var2Lifetime5);
           }
-          var2Lifetime6 = Bzip2State.a((byte) -2, "achievement_names,2");
+          var2Lifetime6 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_names,2");
           if (var2Lifetime6 != null) {
             BufferedCacheFile.field_m[2] = Archive.decodeCp1252(true, var2Lifetime6);
           }
-          var2Lifetime7 = Bzip2State.a((byte) -2, "achievement_names,3");
+          var2Lifetime7 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_names,3");
           if (var2Lifetime7 != null) {
             BufferedCacheFile.field_m[3] = Archive.decodeCp1252(true, var2Lifetime7);
           }
-          var2Lifetime8 = Bzip2State.a((byte) -2, "achievement_names,4");
+          var2Lifetime8 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_names,4");
           if (var2Lifetime8 != null) {
             BufferedCacheFile.field_m[4] = Archive.decodeCp1252(true, var2Lifetime8);
           }
-          var2Lifetime9 = Bzip2State.a((byte) -2, "achievement_names,5");
+          var2Lifetime9 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_names,5");
           if (null != var2Lifetime9) {
             BufferedCacheFile.field_m[5] = Archive.decodeCp1252(true, var2Lifetime9);
           }
-          var2Lifetime10 = Bzip2State.a((byte) -2, "achievement_names,6");
+          var2Lifetime10 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_names,6");
           if (null != var2Lifetime10) {
             BufferedCacheFile.field_m[6] = Archive.decodeCp1252(true, var2Lifetime10);
           }
-          var2Lifetime11 = Bzip2State.a((byte) -2, "achievement_names,7");
+          var2Lifetime11 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_names,7");
           if (var2Lifetime11 != null) {
             BufferedCacheFile.field_m[7] = Archive.decodeCp1252(true, var2Lifetime11);
           }
-          var2Lifetime12 = Bzip2State.a((byte) -2, "achievement_names,8");
+          var2Lifetime12 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_names,8");
           if (null != var2Lifetime12) {
             BufferedCacheFile.field_m[8] = Archive.decodeCp1252(true, var2Lifetime12);
           }
-          var2Lifetime13 = Bzip2State.a((byte) -2, "achievement_names,9");
+          var2Lifetime13 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_names,9");
           if (var2Lifetime13 != null) {
             BufferedCacheFile.field_m[9] = Archive.decodeCp1252(true, var2Lifetime13);
           }
-          var2Lifetime14 = Bzip2State.a((byte) -2, "achievement_names,10");
+          var2Lifetime14 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_names,10");
           if (null != var2Lifetime14) {
             BufferedCacheFile.field_m[10] = Archive.decodeCp1252(true, var2Lifetime14);
           }
-          var2Lifetime15 = Bzip2State.a((byte) -2, "achievement_names,11");
+          var2Lifetime15 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_names,11");
           if (null != var2Lifetime15) {
             BufferedCacheFile.field_m[11] = Archive.decodeCp1252(true, var2Lifetime15);
           }
-          var2Lifetime16 = Bzip2State.a((byte) -2, "achievement_names,12");
+          var2Lifetime16 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_names,12");
           if (var2Lifetime16 != null) {
             BufferedCacheFile.field_m[12] = Archive.decodeCp1252(true, var2Lifetime16);
           }
-          var2Lifetime17 = Bzip2State.a((byte) -2, "achievement_names,13");
+          var2Lifetime17 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_names,13");
           if (var2Lifetime17 != null) {
             BufferedCacheFile.field_m[13] = Archive.decodeCp1252(true, var2Lifetime17);
           }
-          var2Lifetime18 = Bzip2State.a((byte) -2, "achievement_names,14");
+          var2Lifetime18 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_names,14");
           if (null != var2Lifetime18) {
             BufferedCacheFile.field_m[14] = Archive.decodeCp1252(true, var2Lifetime18);
           }
-          var2Lifetime19 = Bzip2State.a((byte) -2, "achievement_names,15");
+          var2Lifetime19 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_names,15");
           if (null != var2Lifetime19) {
             BufferedCacheFile.field_m[15] = Archive.decodeCp1252(true, var2Lifetime19);
           }
-          var2Lifetime20 = Bzip2State.a((byte) -2, "achievement_criteria,0");
+          var2Lifetime20 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_criteria,0");
           if (var2Lifetime20 != null) {
             AppletSessionAndPoolState.field_a[0] = Archive.decodeCp1252(true, var2Lifetime20);
           }
-          var2Lifetime21 = Bzip2State.a((byte) -2, "achievement_criteria,1");
+          var2Lifetime21 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_criteria,1");
           if (var2Lifetime21 != null) {
             AppletSessionAndPoolState.field_a[1] = Archive.decodeCp1252(true, var2Lifetime21);
           }
-          var2Lifetime22 = Bzip2State.a((byte) -2, "achievement_criteria,2");
+          var2Lifetime22 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_criteria,2");
           if (var2Lifetime22 != null) {
             AppletSessionAndPoolState.field_a[2] = Archive.decodeCp1252(true, var2Lifetime22);
           }
-          var2Lifetime23 = Bzip2State.a((byte) -2, "achievement_criteria,3");
+          var2Lifetime23 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_criteria,3");
           if (null != var2Lifetime23) {
             AppletSessionAndPoolState.field_a[3] = Archive.decodeCp1252(true, var2Lifetime23);
           }
-          var2Lifetime24 = Bzip2State.a((byte) -2, "achievement_criteria,4");
+          var2Lifetime24 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_criteria,4");
           if (null != var2Lifetime24) {
             AppletSessionAndPoolState.field_a[4] = Archive.decodeCp1252(true, var2Lifetime24);
           }
-          var2Lifetime25 = Bzip2State.a((byte) -2, "achievement_criteria,5");
+          var2Lifetime25 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_criteria,5");
           if (var2Lifetime25 != null) {
             AppletSessionAndPoolState.field_a[5] = Archive.decodeCp1252(true, var2Lifetime25);
           }
-          var2Lifetime26 = Bzip2State.a((byte) -2, "achievement_criteria,6");
+          var2Lifetime26 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_criteria,6");
           if (null != var2Lifetime26) {
             AppletSessionAndPoolState.field_a[6] = Archive.decodeCp1252(true, var2Lifetime26);
           }
-          var2Lifetime27 = Bzip2State.a((byte) -2, "achievement_criteria,7");
+          var2Lifetime27 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_criteria,7");
           if (var2Lifetime27 != null) {
             AppletSessionAndPoolState.field_a[7] = Archive.decodeCp1252(true, var2Lifetime27);
           }
-          var2Lifetime28 = Bzip2State.a((byte) -2, "achievement_criteria,8");
+          var2Lifetime28 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_criteria,8");
           if (null != var2Lifetime28) {
             AppletSessionAndPoolState.field_a[8] = Archive.decodeCp1252(true, var2Lifetime28);
           }
-          var2Lifetime29 = Bzip2State.a((byte) -2, "achievement_criteria,9");
+          var2Lifetime29 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_criteria,9");
           if (var2Lifetime29 != null) {
             AppletSessionAndPoolState.field_a[9] = Archive.decodeCp1252(true, var2Lifetime29);
           }
-          var2Lifetime30 = Bzip2State.a((byte) -2, "achievement_criteria,10");
+          var2Lifetime30 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_criteria,10");
           if (var2Lifetime30 != null) {
             AppletSessionAndPoolState.field_a[10] = Archive.decodeCp1252(true, var2Lifetime30);
           }
-          var2Lifetime31 = Bzip2State.a((byte) -2, "achievement_criteria,11");
+          var2Lifetime31 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_criteria,11");
           if (var2Lifetime31 != null) {
             AppletSessionAndPoolState.field_a[11] = Archive.decodeCp1252(true, var2Lifetime31);
           }
-          var2Lifetime32 = Bzip2State.a((byte) -2, "achievement_criteria,12");
+          var2Lifetime32 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_criteria,12");
           if (null != var2Lifetime32) {
             AppletSessionAndPoolState.field_a[12] = Archive.decodeCp1252(true, var2Lifetime32);
           }
-          var2Lifetime33 = Bzip2State.a((byte) -2, "achievement_criteria,13");
+          var2Lifetime33 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_criteria,13");
           if (null != var2Lifetime33) {
             AppletSessionAndPoolState.field_a[13] = Archive.decodeCp1252(true, var2Lifetime33);
           }
-          var2Lifetime34 = Bzip2State.a((byte) -2, "achievement_criteria,14");
+          var2Lifetime34 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_criteria,14");
           if (null != var2Lifetime34) {
             AppletSessionAndPoolState.field_a[14] = Archive.decodeCp1252(true, var2Lifetime34);
           }
-          var2Lifetime35 = Bzip2State.a((byte) -2, "achievement_criteria,15");
+          var2Lifetime35 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "achievement_criteria,15");
           if (null != var2Lifetime35) {
             AppletSessionAndPoolState.field_a[15] = Archive.decodeCp1252(true, var2Lifetime35);
           }
-          var2Lifetime36 = Bzip2State.a((byte) -2, "levstartmsg");
+          var2Lifetime36 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "levstartmsg");
           if (null != var2Lifetime36) {
             LevelIntroAndArchiveRecord.field_j = Archive.decodeCp1252(true, var2Lifetime36);
           }
-          var2Lifetime37 = Bzip2State.a((byte) -2, "planetnames,0");
+          var2Lifetime37 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "planetnames,0");
           if (null != var2Lifetime37) {
             ProgressMessageDialog.field_gb[0] = Archive.decodeCp1252(true, var2Lifetime37);
           }
-          var2Lifetime38 = Bzip2State.a((byte) -2, "planetnames,1");
+          var2Lifetime38 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "planetnames,1");
           if (null != var2Lifetime38) {
             ProgressMessageDialog.field_gb[1] = Archive.decodeCp1252(true, var2Lifetime38);
           }
-          var2Lifetime39 = Bzip2State.a((byte) -2, "planetnames,2");
+          var2Lifetime39 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "planetnames,2");
           if (null != var2Lifetime39) {
             ProgressMessageDialog.field_gb[2] = Archive.decodeCp1252(true, var2Lifetime39);
           }
-          var2Lifetime40 = Bzip2State.a((byte) -2, "planetnames,3");
+          var2Lifetime40 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "planetnames,3");
           if (null != var2Lifetime40) {
             ProgressMessageDialog.field_gb[3] = Archive.decodeCp1252(true, var2Lifetime40);
           }
-          var2Lifetime41 = Bzip2State.a((byte) -2, "planetnames,4");
+          var2Lifetime41 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "planetnames,4");
           if (null != var2Lifetime41) {
             ProgressMessageDialog.field_gb[4] = Archive.decodeCp1252(true, var2Lifetime41);
           }
-          var2Lifetime42 = Bzip2State.a((byte) -2, "planetnames,5");
+          var2Lifetime42 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "planetnames,5");
           if (var2Lifetime42 != null) {
             ProgressMessageDialog.field_gb[5] = Archive.decodeCp1252(true, var2Lifetime42);
           }
-          var2Lifetime43 = Bzip2State.a((byte) -2, "planetnames,6");
+          var2Lifetime43 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "planetnames,6");
           if (null != var2Lifetime43) {
             ProgressMessageDialog.field_gb[6] = Archive.decodeCp1252(true, var2Lifetime43);
           }
-          var2Lifetime44 = Bzip2State.a((byte) -2, "planetnames,7");
+          var2Lifetime44 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "planetnames,7");
           if (null != var2Lifetime44) {
             ProgressMessageDialog.field_gb[7] = Archive.decodeCp1252(true, var2Lifetime44);
           }
-          var2Lifetime45 = Bzip2State.a((byte) -2, "nextweapon,0");
+          var2Lifetime45 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "nextweapon,0");
           if (var2Lifetime45 != null) {
             MidiPcmStream.field_y[0] = Archive.decodeCp1252(true, var2Lifetime45);
           }
-          var2Lifetime46 = Bzip2State.a((byte) -2, "nextweapon,1");
+          var2Lifetime46 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "nextweapon,1");
           if (var2Lifetime46 != null) {
             MidiPcmStream.field_y[1] = Archive.decodeCp1252(true, var2Lifetime46);
           }
-          var2Lifetime47 = Bzip2State.a((byte) -2, "nextweapon,2");
+          var2Lifetime47 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "nextweapon,2");
           if (var2Lifetime47 != null) {
             MidiPcmStream.field_y[2] = Archive.decodeCp1252(true, var2Lifetime47);
           }
-          var2Lifetime48 = Bzip2State.a((byte) -2, "nextweapon,3");
+          var2Lifetime48 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "nextweapon,3");
           if (null != var2Lifetime48) {
             MidiPcmStream.field_y[3] = Archive.decodeCp1252(true, var2Lifetime48);
           }
-          var2Lifetime49 = Bzip2State.a((byte) -2, "nextweapon,4");
+          var2Lifetime49 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "nextweapon,4");
           if (null != var2Lifetime49) {
             MidiPcmStream.field_y[4] = Archive.decodeCp1252(true, var2Lifetime49);
           }
-          var2Lifetime50 = Bzip2State.a((byte) -2, "nextweapon,5");
+          var2Lifetime50 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "nextweapon,5");
           if (null != var2Lifetime50) {
             MidiPcmStream.field_y[5] = Archive.decodeCp1252(true, var2Lifetime50);
           }
-          var2Lifetime51 = Bzip2State.a((byte) -2, "nextweapon,6");
+          var2Lifetime51 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "nextweapon,6");
           if (null != var2Lifetime51) {
             MidiPcmStream.field_y[6] = Archive.decodeCp1252(true, var2Lifetime51);
           }
-          var2Lifetime52 = Bzip2State.a((byte) -2, "nextweapondesc,0");
+          var2Lifetime52 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "nextweapondesc,0");
           if (null != var2Lifetime52) {
             AccountRegistrationPanel.field_N[0] = Archive.decodeCp1252(true, var2Lifetime52);
           }
-          var2Lifetime53 = Bzip2State.a((byte) -2, "nextweapondesc,1");
+          var2Lifetime53 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "nextweapondesc,1");
           if (null != var2Lifetime53) {
             AccountRegistrationPanel.field_N[1] = Archive.decodeCp1252(true, var2Lifetime53);
           }
-          var2Lifetime54 = Bzip2State.a((byte) -2, "nextweapondesc,2");
+          var2Lifetime54 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "nextweapondesc,2");
           if (var2Lifetime54 != null) {
             AccountRegistrationPanel.field_N[2] = Archive.decodeCp1252(true, var2Lifetime54);
           }
-          var2Lifetime55 = Bzip2State.a((byte) -2, "nextweapondesc,3");
+          var2Lifetime55 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "nextweapondesc,3");
           if (var2Lifetime55 != null) {
             AccountRegistrationPanel.field_N[3] = Archive.decodeCp1252(true, var2Lifetime55);
           }
-          var2Lifetime56 = Bzip2State.a((byte) -2, "nextweapondesc,4");
+          var2Lifetime56 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "nextweapondesc,4");
           if (null != var2Lifetime56) {
             AccountRegistrationPanel.field_N[4] = Archive.decodeCp1252(true, var2Lifetime56);
           }
-          var2Lifetime57 = Bzip2State.a((byte) -2, "nextweapondesc,5");
+          var2Lifetime57 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "nextweapondesc,5");
           if (null != var2Lifetime57) {
             AccountRegistrationPanel.field_N[5] = Archive.decodeCp1252(true, var2Lifetime57);
           }
-          var2Lifetime58 = Bzip2State.a((byte) -2, "nextweapondesc,6");
+          var2Lifetime58 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "nextweapondesc,6");
           if (param1 != 0) {
             field_a = -70;
           }
           if (var2Lifetime58 != null) {
             AccountRegistrationPanel.field_N[6] = Archive.decodeCp1252(true, var2Lifetime58);
           }
-          var2Lifetime59 = Bzip2State.a((byte) -2, "titles,0");
+          var2Lifetime59 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "titles,0");
           if (var2Lifetime59 != null) {
             RegistrationTextAndFrameState.field_h[0] = Archive.decodeCp1252(true, var2Lifetime59);
           }
-          var2Lifetime60 = Bzip2State.a((byte) -2, "titles,1");
+          var2Lifetime60 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "titles,1");
           if (var2Lifetime60 != null) {
             RegistrationTextAndFrameState.field_h[1] = Archive.decodeCp1252(true, var2Lifetime60);
           }
-          var2Lifetime61 = Bzip2State.a((byte) -2, "titles,2");
+          var2Lifetime61 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "titles,2");
           if (var2Lifetime61 != null) {
             RegistrationTextAndFrameState.field_h[2] = Archive.decodeCp1252(true, var2Lifetime61);
           }
-          var2Lifetime62 = Bzip2State.a((byte) -2, "titles,3");
+          var2Lifetime62 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "titles,3");
           if (null != var2Lifetime62) {
             RegistrationTextAndFrameState.field_h[3] = Archive.decodeCp1252(true, var2Lifetime62);
           }
-          var2Lifetime63 = Bzip2State.a((byte) -2, "titles,4");
+          var2Lifetime63 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "titles,4");
           if (var2Lifetime63 != null) {
             RegistrationTextAndFrameState.field_h[4] = Archive.decodeCp1252(true, var2Lifetime63);
           }
-          var2Lifetime64 = Bzip2State.a((byte) -2, "titles,5");
+          var2Lifetime64 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "titles,5");
           if (null != var2Lifetime64) {
             RegistrationTextAndFrameState.field_h[5] = Archive.decodeCp1252(true, var2Lifetime64);
           }
-          var2Lifetime65 = Bzip2State.a((byte) -2, "titles,6");
+          var2Lifetime65 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "titles,6");
           if (var2Lifetime65 != null) {
             RegistrationTextAndFrameState.field_h[6] = Archive.decodeCp1252(true, var2Lifetime65);
           }
-          var2Lifetime66 = Bzip2State.a((byte) -2, "titles,7");
+          var2Lifetime66 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "titles,7");
           if (var2Lifetime66 != null) {
             RegistrationTextAndFrameState.field_h[7] = Archive.decodeCp1252(true, var2Lifetime66);
           }
-          var2Lifetime67 = Bzip2State.a((byte) -2, "howtoplay");
+          var2Lifetime67 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "howtoplay");
           if (null != var2Lifetime67) {
             FiringInstructions.field_a = Archive.decodeCp1252(true, var2Lifetime67);
           }
-          var2Lifetime68 = Bzip2State.a((byte) -2, "levcomp");
+          var2Lifetime68 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "levcomp");
           if (null != var2Lifetime68) {
             DebouncedFieldValidator.field_b = Archive.decodeCp1252(true, var2Lifetime68);
           }
-          var2Lifetime69 = Bzip2State.a((byte) -2, "nextwep");
+          var2Lifetime69 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "nextwep");
           if (null != var2Lifetime69) {
             WeaponAndMusicMenuLabels.field_b = Archive.decodeCp1252(true, var2Lifetime69);
           }
-          var2Lifetime70 = Bzip2State.a((byte) -2, "freegamecomp");
+          var2Lifetime70 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "freegamecomp");
           if (var2Lifetime70 != null) {
             SaveResultsPromptAndUiResources.field_d = Archive.decodeCp1252(true, var2Lifetime70);
           }
-          var2Lifetime71 = Bzip2State.a((byte) -2, "levcomplcaps");
+          var2Lifetime71 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "levcomplcaps");
           if (null != var2Lifetime71) {
             LevelResultsAndNameSuggestionResources.field_e = Archive.decodeCp1252(true, var2Lifetime71);
           }
-          var2Lifetime72 = Bzip2State.a((byte) -2, "congrats");
+          var2Lifetime72 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "congrats");
           if (null != var2Lifetime72) {
             HighscoreMenuResources.field_a = Archive.decodeCp1252(true, var2Lifetime72);
           }
-          var2Lifetime73 = Bzip2State.a((byte) -2, "finalscoresubst");
+          var2Lifetime73 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "finalscoresubst");
           if (var2Lifetime73 != null) {
             InheritableWidgetStyle.field_I = Archive.decodeCp1252(true, var2Lifetime73);
           }
-          var2Lifetime74 = Bzip2State.a((byte) -2, "finalscore_twolines");
+          var2Lifetime74 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "finalscore_twolines");
           if (var2Lifetime74 != null) {
             FinalScoreAndPlayfieldState.field_j = Archive.decodeCp1252(true, var2Lifetime74);
           }
-          var2Lifetime75 = Bzip2State.a((byte) -2, "victorybonus_twolines");
+          var2Lifetime75 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "victorybonus_twolines");
           if (null != var2Lifetime75) {
             AchievementQueueAndMenuFrameResources.field_d = Archive.decodeCp1252(true, var2Lifetime75);
           }
-          var2Lifetime76 = Bzip2State.a((byte) -2, "combobonus_twolines");
+          var2Lifetime76 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "combobonus_twolines");
           if (var2Lifetime76 != null) {
             ValidatedTextField.field_X = Archive.decodeCp1252(true, var2Lifetime76);
           }
-          var2Lifetime77 = Bzip2State.a((byte) -2, "currentscore_twolines");
+          var2Lifetime77 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "currentscore_twolines");
           if (var2Lifetime77 != null) {
             EmailFormatValidator.field_m = Archive.decodeCp1252(true, var2Lifetime77);
           }
-          var2Lifetime78 = Bzip2State.a((byte) -2, "earthsaved");
+          var2Lifetime78 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "earthsaved");
           if (var2Lifetime78 != null) {
             ReconnectAndVictoryState.field_e = Archive.decodeCp1252(true, var2Lifetime78);
           }
-          var2Lifetime79 = Bzip2State.a((byte) -2, "livescolon");
+          var2Lifetime79 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "livescolon");
           if (null != var2Lifetime79) {
             PlayfieldHudAndArchiveSupport.field_a = Archive.decodeCp1252(true, var2Lifetime79);
           }
-          var2Lifetime80 = Bzip2State.a((byte) -2, "combosub");
+          var2Lifetime80 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "combosub");
           if (null != var2Lifetime80) {
             ComboAndScoreRowState.field_m = Archive.decodeCp1252(true, var2Lifetime80);
           }
-          var2Lifetime81 = Bzip2State.a((byte) -2, "scoresub");
+          var2Lifetime81 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "scoresub");
           if (var2Lifetime81 != null) {
             ArchiveIndex.field_p = Archive.decodeCp1252(true, var2Lifetime81);
           }
-          var2Lifetime82 = Bzip2State.a((byte) -2, "combopowsub");
+          var2Lifetime82 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "combopowsub");
           if (null != var2Lifetime82) {
             ValidationStatusWidget.field_T = Archive.decodeCp1252(true, var2Lifetime82);
           }
-          var2Lifetime83 = Bzip2State.a((byte) -2, "megapowsub");
+          var2Lifetime83 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "megapowsub");
           if (var2Lifetime83 != null) {
             FullscreenAndAccountMenuResources.field_i = Archive.decodeCp1252(true, var2Lifetime83);
           }
-          var2Lifetime84 = Bzip2State.a((byte) -2, "combopower");
+          var2Lifetime84 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "combopower");
           if (null != var2Lifetime84) {
             ValidationStatusIcon.field_M = Archive.decodeCp1252(true, var2Lifetime84);
           }
-          var2Lifetime85 = Bzip2State.a((byte) -2, "megapower");
+          var2Lifetime85 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "megapower");
           if (var2Lifetime85 != null) {
             IterableNodeHashTable.field_a = Archive.decodeCp1252(true, var2Lifetime85);
           }
-          var2Lifetime86 = Bzip2State.a((byte) -2, "destroyedpc");
+          var2Lifetime86 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "destroyedpc");
           if (var2Lifetime86 != null) {
             DelegatingCanvas.field_a = Archive.decodeCp1252(true, var2Lifetime86);
           }
-          var2Lifetime87 = Bzip2State.a((byte) -2, "incoming");
+          var2Lifetime87 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "incoming");
           if (var2Lifetime87 != null) {
             NameSuggestionAndLockedAchievementResources.field_b = Archive.decodeCp1252(true, var2Lifetime87);
           }
-          var2Lifetime88 = Bzip2State.a((byte) -2, "hs_destroyed");
+          var2Lifetime88 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "hs_destroyed");
           if (null != var2Lifetime88) {
             ArchiveSourceManager.field_a = Archive.decodeCp1252(true, var2Lifetime88);
           }
-          var2Lifetime89 = Bzip2State.a((byte) -2, "instructiontext");
+          var2Lifetime89 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "instructiontext");
           if (null != var2Lifetime89) {
             StripedProgressWidget.field_E = Archive.decodeCp1252(true, var2Lifetime89);
           }
-          var2Lifetime90 = Bzip2State.a((byte) -2, "firingmouse");
+          var2Lifetime90 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "firingmouse");
           if (null != var2Lifetime90) {
             PlayfieldAndMenuResources.field_c = Archive.decodeCp1252(true, var2Lifetime90);
           }
-          var2Lifetime91 = Bzip2State.a((byte) -2, "menuescape");
+          var2Lifetime91 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "menuescape");
           if (null != var2Lifetime91) {
             FrameHistoryAndPlayfieldResources.field_c = Archive.decodeCp1252(true, var2Lifetime91);
           }
-          var2Lifetime92 = Bzip2State.a((byte) -2, "aiming");
+          var2Lifetime92 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "aiming");
           if (var2Lifetime92 != null) {
             IterableNodeHashTable.field_i = Archive.decodeCp1252(true, var2Lifetime92);
           }
-          var2Lifetime93 = Bzip2State.a((byte) -2, "instructions_pages,0");
+          var2Lifetime93 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "instructions_pages,0");
           if (var2Lifetime93 != null) {
             AccountRegistrationPanel.field_Q[0] = Archive.decodeCp1252(true, var2Lifetime93);
           }
-          var2Lifetime94 = Bzip2State.a((byte) -2, "instructions_pages,1");
+          var2Lifetime94 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "instructions_pages,1");
           if (null != var2Lifetime94) {
             AccountRegistrationPanel.field_Q[1] = Archive.decodeCp1252(true, var2Lifetime94);
           }
-          var2Lifetime95 = Bzip2State.a((byte) -2, "instructions_pages,2");
+          var2Lifetime95 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "instructions_pages,2");
           if (var2Lifetime95 != null) {
             AccountRegistrationPanel.field_Q[2] = Archive.decodeCp1252(true, var2Lifetime95);
           }
-          var2Lifetime96 = Bzip2State.a((byte) -2, "continu");
+          var2Lifetime96 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "continu");
           if (var2Lifetime96 != null) {
             AccountAndGameInputState.field_g = Archive.decodeCp1252(true, var2Lifetime96);
           }
-          var2Lifetime97 = Bzip2State.a((byte) -2, "benefits");
+          var2Lifetime97 = Bzip2State.readLocalizedGameTextBytes((byte) -2, "benefits");
           if (var2Lifetime97 != null) {
             NameSuggestionsPanel.field_E = Archive.decodeCp1252(true, var2Lifetime97);
           }

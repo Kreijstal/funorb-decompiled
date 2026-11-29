@@ -129,7 +129,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
             }
-            PendingAchievementNotice.a(param0, true);
+            PendingAchievementNotice.updateBrowserNavigationLinks(param0, true);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

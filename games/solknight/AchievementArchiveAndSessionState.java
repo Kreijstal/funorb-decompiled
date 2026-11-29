@@ -22,7 +22,7 @@ final class AchievementArchiveAndSessionState {
               if (param1 != -15071) {
                 return;
               }
-              param0.getAppletContext().showDocument(AppletSessionAndPoolState.a(param1 ^ -15030, var2, param0), "_top");
+              param0.getAppletContext().showDocument(AppletSessionAndPoolState.applySessionOverridesToUrl(param1 ^ -15030, var2, param0), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

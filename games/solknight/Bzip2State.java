@@ -40,7 +40,7 @@ final class Bzip2State {
     byte field_a;
     byte[] field_i;
 
-    final static byte[] a(byte param0, String param1) {
+    final static byte[] readLocalizedGameTextBytes(byte param0, String param1) {
         RuntimeException var2 = null;
         byte[] stackIn_2_0 = null;
         byte[] stackIn_4_0 = null;
@@ -86,7 +86,7 @@ final class Bzip2State {
         field_e = null;
     }
 
-    final static DefaultTextWidgetRenderer a(byte param0) {
+    final static DefaultTextWidgetRenderer getDefaultLabelRenderer(byte param0) {
         if (null == PendingAchievementNotice.field_i) {
           PendingAchievementNotice.field_i = new DefaultTextWidgetRenderer(SecondaryNodeHashTable.field_g, 20, 0, 0, 0, 11579568, -1, 0, 0, SecondaryNodeHashTable.field_g.field_F, -1, 2147483647, true);
           if (param0 >= -58) {

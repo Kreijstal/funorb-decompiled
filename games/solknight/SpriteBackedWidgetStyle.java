@@ -96,7 +96,7 @@ final class SpriteBackedWidgetStyle {
         }
     }
 
-    final void a(SpriteBackedWidgetStyle param0, int param1, UiWidget param2, int param3, int param4, StatefulWidgetTheme param5) {
+    final void applyStyleOverrides(SpriteBackedWidgetStyle param0, int param1, UiWidget param2, int param3, int param4, StatefulWidgetTheme param5) {
         RuntimeException var7 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;

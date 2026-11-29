@@ -276,7 +276,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             field_H = -117;
           }
           var2 = new CoverageBitmapFont(param1, IndexedSpriteState.field_h, AccountFeedbackAndFrameHistory.field_d, NameSuggestionAndMenuLayoutState.field_l, DisplayMode.field_b, GuestPlayConfirmationForm.field_H, ConnectionLostAndAchievementResources.field_c);
-          FullscreenAndAccountMenuResources.a((byte) -97);
+          FullscreenAndAccountMenuResources.clearSpriteDecodeBuffers((byte) -97);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

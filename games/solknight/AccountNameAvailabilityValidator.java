@@ -79,7 +79,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void h(int param0) {
+    final static void resetTooltipState(int param0) {
         MenuSelectionAndLevelParameters.field_c = -1;
         StandardContentDialog.field_ib = null;
         SpriteBackedWidgetStyle.field_a = param0;

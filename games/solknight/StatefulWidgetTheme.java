@@ -79,23 +79,23 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
           }
           var7 = this.field_t[0];
           this.field_w.resetStyleValues(36);
-          var7.a(this.field_w, param3, param4, -2147483648, param1, this);
+          var7.applyStyleOverrides(this.field_w, param3, param4, -2147483648, param1, this);
           if (var10 != null) {
             if (var10.field_F) {
               var11 = this.field_t[1];
               if (var11 != null) {
-                var11.a(this.field_w, param3, param4, -2147483648, param1, this);
+                var11.applyStyleOverrides(this.field_w, param3, param4, -2147483648, param1, this);
               }
             }
             if (var10.field_v) {
               var12 = this.field_t[3];
               if (var10.field_u != 0 &&
                 var12 != null) {
-                var12.a(this.field_w, param3, param4, -2147483648, param1, this);
+                var12.applyStyleOverrides(this.field_w, param3, param4, -2147483648, param1, this);
               } else {
                 var9 = this.field_t[2];
                 if (var9 != null) {
-                  var9.a(this.field_w, param3, param4, -2147483648, param1, this);
+                  var9.applyStyleOverrides(this.field_w, param3, param4, -2147483648, param1, this);
                 }
               }
             }
@@ -103,13 +103,13 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
           if (param4.isFocused(true)) {
             var13 = this.field_t[5];
             if (var13 != null) {
-              var13.a(this.field_w, param3, param4, -2147483648, param1, this);
+              var13.applyStyleOverrides(this.field_w, param3, param4, -2147483648, param1, this);
             }
           }
           if (!param2) {
             var14 = this.field_t[4];
             if (var14 != null) {
-              var14.a(this.field_w, param3, param4, -2147483648, param1, this);
+              var14.applyStyleOverrides(this.field_w, param3, param4, -2147483648, param1, this);
             }
           }
           this.field_w.a(108, param1, param3, this, param4);

@@ -22,7 +22,7 @@ final class MusicPatchPcmStream extends PcmStream {
         return this.nextChildStream();
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean hasUniformCharacters(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

@@ -25,7 +25,7 @@ final class SecondaryNodeDeque implements Iterable {
         field_c = null;
     }
 
-    final static Sprite[] a(Archive param0, int param1, String param2, String param3) {
+    final static Sprite[] loadSpriteStripByName(Archive param0, int param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -44,7 +44,7 @@ final class SecondaryNodeDeque implements Iterable {
           if (param1 != -18362) {
             SecondaryNodeDeque.clearStaticReferences((byte) -114);
           }
-          stackIn_3_0 = SecondaryNodeDeque.a(param0, param1 - 6521, var5, var4_int);
+          stackIn_3_0 = SecondaryNodeDeque.loadRgbSpriteFramesById(param0, param1 - 6521, var5, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -101,7 +101,7 @@ final class SecondaryNodeDeque implements Iterable {
         }
     }
 
-    private final static Sprite[] a(Archive param0, int param1, int param2, int param3) {
+    private final static Sprite[] loadRgbSpriteFramesById(Archive param0, int param1, int param2, int param3) {
         RuntimeException var4 = null;
         Object stackIn_4_0 = null;
         Sprite[] stackIn_6_0 = null;
@@ -113,8 +113,8 @@ final class SecondaryNodeDeque implements Iterable {
           if (param1 != -24883) {
             SecondaryNodeDeque.clearStaticReferences((byte) -114);
           }
-          if (SoundLoadingAndRankingState.a(param1 ^ -24921, param2, param3, param0)) {
-            stackIn_6_0 = WhirlpoolHasher.b(255);
+          if (SoundLoadingAndRankingState.decodeSpriteSheetFromArchive(param1 ^ -24921, param2, param3, param0)) {
+            stackIn_6_0 = WhirlpoolHasher.createDecodedRgbSpriteFrames(255);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;

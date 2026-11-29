@@ -14,7 +14,7 @@ final class FullscreenAndAccountMenuResources {
     static int field_c;
     static String[] field_h;
 
-    final static void a(byte param0) {
+    final static void clearSpriteDecodeBuffers(byte param0) {
         if (param0 != -97) {
           return;
         }

@@ -156,7 +156,7 @@ final class ArchiveSourceManager {
         var2 = 0;
         if (param0 != 24561) {
           var4 = (String) null;
-          ArchiveSourceManager.a((String) null, false, (String) null);
+          ArchiveSourceManager.containsTextOrReverse((String) null, false, (String) null);
         }
         while (var2 < this.field_k.length) {
           if (this.field_k[var2] != null) {
@@ -172,7 +172,7 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static boolean a(String param0, boolean param1, String param2) {
+    final static boolean containsTextOrReverse(String param0, boolean param1, String param2) {
         String var3 = null;
         boolean stackIn_15_0 = false;
         RuntimeException stackIn_18_0 = null;
@@ -213,7 +213,7 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static EmailValidationError a(String param0, int param1) {
+    final static EmailValidationError validateEmailDomain(String param0, int param1) {
         int var6 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

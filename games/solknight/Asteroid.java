@@ -1318,7 +1318,7 @@ final class Asteroid {
           if (param3 >= -108) {
             field_f = 75;
           }
-          stackIn_3_0 = AccountErrorAndProjectionResources.a(true, param2, var4_int, var5);
+          stackIn_3_0 = AccountErrorAndProjectionResources.loadFirstRgbSpriteById(true, param2, var4_int, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

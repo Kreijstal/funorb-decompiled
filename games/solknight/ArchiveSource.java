@@ -20,7 +20,7 @@ abstract class ArchiveSource {
             return;
           }
           var1 = OutgoingPacketAndAccountPromptState.field_c;
-          while (DualLinkNode.e(param0 ^ 7697789)) {
+          while (DualLinkNode.arePendingReflectionChecksReady(param0 ^ 7697789)) {
             var1.writeCipheredByte(8, -2147483648);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
@@ -109,7 +109,7 @@ abstract class ArchiveSource {
             var5 = param0.substring(1 + var2_int);
             var6 = BufferedSocket.validateEmailLocalPart((byte) -126, var4);
             if (var6 == null) {
-              return ArchiveSourceManager.a(var5, 62);
+              return ArchiveSourceManager.validateEmailDomain(var5, 62);
             }
             stackIn_11_0 = var6;
             return stackIn_11_0;

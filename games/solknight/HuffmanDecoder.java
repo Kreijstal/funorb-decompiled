@@ -279,7 +279,7 @@ final class HuffmanDecoder {
             return (ContactListEntry) (stackIn_10_0);
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = FullscreenFocusCanvas.a(var6, -2);
+          var2 = FullscreenFocusCanvas.normalizeAccountName(var6, -2);
           if (var2 == null) {
             stackIn_13_0 = null;
             return (ContactListEntry) (stackIn_13_0);
@@ -290,7 +290,7 @@ final class HuffmanDecoder {
               return null;
             }
             var7 = (CharSequence) ((Object) var3.field_ib);
-            var4 = FullscreenFocusCanvas.a(var7, param1 ^ -105);
+            var4 = FullscreenFocusCanvas.normalizeAccountName(var7, param1 ^ -105);
             if (!var4.equals(var2)) {
               var3 = (ContactListEntry) (ContactLookupAndLoadingProgress.field_a.a((byte) -9));
               continue;

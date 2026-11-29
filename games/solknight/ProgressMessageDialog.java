@@ -192,7 +192,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException var6 = null;
         try {
           if (!this.field_lb) {
-            RichTextWidget.a(ContactListEntry.getActiveApplet(97), 108, "tochangedisplayname.ws");
+            RichTextWidget.openAppletRelativePage(ContactListEntry.getActiveApplet(97), 108, "tochangedisplayname.ws");
           } else {
             PlayfieldAndMenuResources.a(3, true);
             this.closeDialog(true);
@@ -215,7 +215,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static void a(byte[] param0, int param1, int param2, java.math.BigInteger param3, int param4, java.math.BigInteger param5, PacketBuffer param6) {
+    final static void writeHybridEncryptedPayload(byte[] param0, int param1, int param2, java.math.BigInteger param3, int param4, java.math.BigInteger param5, PacketBuffer param6) {
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -341,10 +341,10 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         int var9Lifetime1;
         var13 = SolKnight.field_L ? 1 : 0;
         try {
-          WhirlpoolHasher.field_a = SecondaryNodeDeque.a(param3, -18362, "frame_top", "commonui");
-          ProxySocketConnector.field_l = SecondaryNodeDeque.a(param3, -18362, "frame_bottom", "commonui");
+          WhirlpoolHasher.field_a = SecondaryNodeDeque.loadSpriteStripByName(param3, -18362, "frame_top", "commonui");
+          ProxySocketConnector.field_l = SecondaryNodeDeque.loadSpriteStripByName(param3, -18362, "frame_bottom", "commonui");
           LogoSpriteAndProjectionState.field_b = Asteroid.loadRgbSpriteByName("jagex_logo_grey", "commonui", param3, (byte) -125);
-          RichTextLayout.field_i = SecondaryNodeDeque.a(param3, -18362, "button", "commonui");
+          RichTextLayout.field_i = SecondaryNodeDeque.loadSpriteStripByName(param3, -18362, "button", "commonui");
           PacketBuffer.field_k = MenuInputAndSpriteSupport.loadRgbSpriteFramesByName(param3, "validation", 0, "commonui");
           stackIn_3_0 = (Archive) (param0);
           stackIn_3_1 = "commonui";
@@ -486,7 +486,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static String a(CharSequence[] param0, byte param1) {
+    final static String joinTextParts(CharSequence[] param0, byte param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;

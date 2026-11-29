@@ -98,7 +98,7 @@ final class RegistrationTextAndFrameState {
           var3_int = param1.length();
           if (var3_int >= 1 &&
             12 >= var3_int) {
-            var4 = FullscreenFocusCanvas.a(param1, -2);
+            var4 = FullscreenFocusCanvas.normalizeAccountName(param1, -2);
             if (var4 != null &&
               1 <= var4.length()) {
               if (!IntrusiveDequeIterator.isAccountNameSeparator(var4.charAt(0), true) &&

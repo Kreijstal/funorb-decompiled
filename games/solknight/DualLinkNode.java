@@ -52,7 +52,7 @@ class DualLinkNode extends IntrusiveNode {
         return stackIn_10_0;
     }
 
-    final static boolean a(int param0, int param1, boolean param2, int param3) {
+    final static boolean rankingEntryPrecedes(int param0, int param1, boolean param2, int param3) {
         int var4;
         int var5;
         if (param2) {
@@ -96,7 +96,7 @@ class DualLinkNode extends IntrusiveNode {
         return !(param0 >= param3);
     }
 
-    final static boolean e(int param0) {
+    final static boolean arePendingReflectionChecksReady(int param0) {
         AccountResponseAndMenuMessages var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
@@ -165,7 +165,7 @@ class DualLinkNode extends IntrusiveNode {
 
     public static void clearSharedNodeText(int param0) {
         if (param0 != -1) {
-          DualLinkNode.e(-35);
+          DualLinkNode.arePendingReflectionChecksReady(-35);
         }
         field_j = null;
     }

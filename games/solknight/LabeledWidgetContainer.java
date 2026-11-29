@@ -117,7 +117,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           }
           var2_int = -1;
           if (!param1) {
-            LabeledWidgetContainer.b(-18, 56, 85);
+            LabeledWidgetContainer.floorDivide(-18, 56, 85);
           }
           if (null == EmailLoginCredentials.field_d) {
             if (IntrusiveNodeHashTable.field_e != null) {
@@ -261,7 +261,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         this.field_M.drawParagraph(this.field_Q, this.field_P + (var5 + var7), this.field_P + var6, this.field_R - this.field_P, this.field_x - 2 * this.field_P, this.field_S, -1, this.field_L ? 0 : 2, 1, this.field_M.field_F);
     }
 
-    final static int b(int param0, int param1, int param2) {
+    final static int floorDivide(int param0, int param1, int param2) {
         if (param1 != -1697860097) {
           return 78;
         }

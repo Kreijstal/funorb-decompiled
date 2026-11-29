@@ -34,7 +34,7 @@ final class MidiNoteMask extends IntrusiveNode {
             } else {
               WeightedObjectCache.field_a = SpriteBackedWidgetStyle.field_m;
             }
-            WeightedObjectCache.field_a = ProgressMessageDialog.a(new CharSequence[]{(CharSequence) ((Object) WeightedObjectCache.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) RasterBuffer.field_b)}, (byte) -93);
+            WeightedObjectCache.field_a = ProgressMessageDialog.joinTextParts(new CharSequence[]{(CharSequence) ((Object) WeightedObjectCache.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) RasterBuffer.field_b)}, (byte) -93);
           }
           AccountAndGameInputState.field_e.closeDialog(true);
           StatefulWidgetTheme.d(18962);

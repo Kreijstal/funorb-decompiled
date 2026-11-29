@@ -157,7 +157,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static IndexedSprite a(byte param0, Archive param1, int param2, int param3) {
+    final static IndexedSprite loadFirstIndexedSpriteById(byte param0, Archive param1, int param2, int param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
         IndexedSprite stackIn_6_0 = null;
@@ -166,14 +166,14 @@ final class AccountServiceResult {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!SoundLoadingAndRankingState.a(param0 + 62, param3, param2, param1)) {
+          if (!SoundLoadingAndRankingState.decodeSpriteSheetFromArchive(param0 + 62, param3, param2, param1)) {
             stackIn_2_0 = null;
             return (IndexedSprite) (stackIn_2_0);
           }
           if (param0 != 47) {
             AccountServiceResult.a('￧', (byte) -104);
           }
-          stackIn_6_0 = SocketArchiveNetworkClient.e((byte) 113);
+          stackIn_6_0 = SocketArchiveNetworkClient.takeFirstDecodedIndexedSprite((byte) 113);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

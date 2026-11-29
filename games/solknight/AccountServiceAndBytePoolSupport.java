@@ -41,7 +41,7 @@ final class AccountServiceAndBytePoolSupport {
           var3[var4_int] = GuestPlayConfirmationForm.field_H[WhirlpoolHasher.bitwiseAnd(255, (int) var2[var4_int])];
         }
         Sprite var4 = new Sprite(MouseInputHandler.field_a, AccountMenuPainter.field_e, IndexedSpriteState.field_h[param0], AccountFeedbackAndFrameHistory.field_d[0], NameSuggestionAndMenuLayoutState.field_l[0], DisplayMode.field_b[0], var3);
-        FullscreenAndAccountMenuResources.a((byte) -97);
+        FullscreenAndAccountMenuResources.clearSpriteDecodeBuffers((byte) -97);
         return var4;
     }
 

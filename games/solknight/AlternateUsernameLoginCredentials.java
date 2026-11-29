@@ -239,7 +239,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
         field_f = null;
     }
 
-    final static int a(byte param0) {
+    final static int getPopupMenuHeight(byte param0) {
         int var1 = 12 / ((param0 + 11) / 48);
         return WeightedObjectCache.field_d;
     }
@@ -294,7 +294,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
             var1[var2] = (Sprite) ((Object) new ArgbSprite(MouseInputHandler.field_a, AccountMenuPainter.field_e, IndexedSpriteState.field_h[var2], AccountFeedbackAndFrameHistory.field_d[var2], NameSuggestionAndMenuLayoutState.field_l[var2], DisplayMode.field_b[var2], var17));
           }
         }
-        FullscreenAndAccountMenuResources.a((byte) -97);
+        FullscreenAndAccountMenuResources.clearSpriteDecodeBuffers((byte) -97);
         return var1;
     }
 

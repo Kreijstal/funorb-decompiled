@@ -108,14 +108,14 @@ final class PendingAchievementSubmission extends IntrusiveNode {
           for (var2 = 0; NameSuggestionAndLockedAchievementResources.field_c > var2; var2++) {
             var1[var2] = new IndexedSprite(MouseInputHandler.field_a, AccountMenuPainter.field_e, IndexedSpriteState.field_h[var2], AccountFeedbackAndFrameHistory.field_d[var2], NameSuggestionAndMenuLayoutState.field_l[var2], DisplayMode.field_b[var2], ConnectionLostAndAchievementResources.field_c[var2], GuestPlayConfirmationForm.field_H);
           }
-          FullscreenAndAccountMenuResources.a((byte) -97);
+          FullscreenAndAccountMenuResources.clearSpriteDecodeBuffers((byte) -97);
           return var1;
         }
         PendingAchievementSubmission.createDecodedIndexedSprites(false);
         for (var2Lifetime1 = 0; NameSuggestionAndLockedAchievementResources.field_c > var2Lifetime1; var2Lifetime1++) {
           var1[var2Lifetime1] = new IndexedSprite(MouseInputHandler.field_a, AccountMenuPainter.field_e, IndexedSpriteState.field_h[var2Lifetime1], AccountFeedbackAndFrameHistory.field_d[var2Lifetime1], NameSuggestionAndMenuLayoutState.field_l[var2Lifetime1], DisplayMode.field_b[var2Lifetime1], ConnectionLostAndAchievementResources.field_c[var2Lifetime1], GuestPlayConfirmationForm.field_H);
         }
-        FullscreenAndAccountMenuResources.a((byte) -97);
+        FullscreenAndAccountMenuResources.clearSpriteDecodeBuffers((byte) -97);
         return var1;
     }
 

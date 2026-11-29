@@ -60,7 +60,7 @@ final class AccountResponseAndMenuMessages extends IntrusiveNode {
                 var4Lifetime2 = var4Lifetime2 + var2.substring(var3);
               }
               var5 = new java.net.URL(param0.getCodeBase(), var4Lifetime2);
-              param0.getAppletContext().showDocument(AppletSessionAndPoolState.a(109, var5, param0), "_self");
+              param0.getAppletContext().showDocument(AppletSessionAndPoolState.applySessionOverridesToUrl(109, var5, param0), "_self");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

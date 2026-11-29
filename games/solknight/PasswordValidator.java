@@ -45,7 +45,7 @@ final class PasswordValidator extends TextFieldValidator {
             var6 = (String) null;
             this.getValidationMessage((String) null, false);
           }
-          if (MusicPatchPcmStream.a(var5, (byte) -112)) {
+          if (MusicPatchPcmStream.hasUniformCharacters(var5, (byte) -112)) {
             stackIn_15_0 = StarSpritesAndAccountText.field_P;
             return stackIn_15_0;
           }
@@ -57,7 +57,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_33_0 = SecondaryNodeDeque.field_a;
             return stackIn_33_0;
           }
-          if (ArchiveSourceManager.a(var5, false, var7)) {
+          if (ArchiveSourceManager.containsTextOrReverse(var5, false, var7)) {
             stackIn_23_0 = PendingAchievementNotice.field_m;
             return stackIn_23_0;
           }
@@ -65,7 +65,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_27_0 = DebouncedFieldValidator.field_a;
             return stackIn_27_0;
           }
-          if (!SoundLoadingAndRankingState.a(var7, var5, 0)) {
+          if (!SoundLoadingAndRankingState.containsNameOrReverseWithoutUnderscores(var7, var5, 0)) {
             return AudioSetupAndPasswordText.field_a;
           }
           stackIn_31_0 = PendingAchievementNotice.field_m;
@@ -130,7 +130,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean h(int param0) {
+    final static boolean isStartupLogoAnimationFinished(int param0) {
         if (param0 == 250) {
           return 250 < BufferedSocket.field_h ? true : false;
         }
@@ -210,7 +210,7 @@ final class PasswordValidator extends TextFieldValidator {
 
     final static int[] i(int param0) {
         if (param0 != -1) {
-          PasswordValidator.h(48);
+          PasswordValidator.isStartupLogoAnimationFinished(48);
           return new int[8];
         }
         return new int[8];

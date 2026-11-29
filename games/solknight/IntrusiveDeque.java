@@ -75,7 +75,7 @@ final class IntrusiveDeque {
         IntrusiveNode var2 = this.sentinel.next;
         if (param0 != 96) {
           java.awt.Canvas var3 = (java.awt.Canvas) null;
-          IntrusiveDeque.a((byte) 61, (java.awt.Canvas) null);
+          IntrusiveDeque.detachCanvasInputListeners((byte) 61, (java.awt.Canvas) null);
           if (var2 == this.sentinel) {
             this.iterationCursor = null;
             return null;
@@ -126,7 +126,7 @@ final class IntrusiveDeque {
         }
     }
 
-    final static void a(byte param0, java.awt.Canvas param1) {
+    final static void detachCanvasInputListeners(byte param0, java.awt.Canvas param1) {
         RuntimeException var2 = null;
         java.awt.Canvas var3 = null;
         RuntimeException stackIn_7_0 = null;
@@ -198,7 +198,7 @@ final class IntrusiveDeque {
         return var2Lifetime1;
     }
 
-    final static RasterBuffer a(int param0, int param1, byte param2, java.awt.Component param3) {
+    final static RasterBuffer createAwtRasterBuffer(int param0, int param1, byte param2, java.awt.Component param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -270,7 +270,7 @@ final class IntrusiveDeque {
             PendingAchievementNotice.drawStartupProgressBar(FullscreenAndPlanetResources.getCommonUiLoadPercent(true), DiskCacheWorker.field_e, 82, var3_int != 0, HuffmanDecoder.getStartupLoadingStatusText(-100));
             return;
           }
-          if (!PasswordValidator.h(250)) {
+          if (!PasswordValidator.isStartupLogoAnimationFinished(250)) {
             SoftwareRasterizer.clearRaster();
             EditableTextField.b(240, 320, 18);
             InsetInputFieldRenderer.drawRasterToCanvas((byte) 99, 0, 0, param0);

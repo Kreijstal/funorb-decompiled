@@ -89,7 +89,7 @@ final class ClientClockAndMusicLoadingText {
         return var1 + GrowableIntArray.field_e;
     }
 
-    final static boolean a(ContactListEntry param0, ContactListEntry param1, boolean param2) {
+    final static boolean contactEntrySortsAfter(ContactListEntry param0, ContactListEntry param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

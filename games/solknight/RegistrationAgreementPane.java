@@ -61,7 +61,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           if (param4) {
             return;
           }
-          RegistrationAgreementPane.i(3);
+          RegistrationAgreementPane.clearAgreementPaneStaticReferences(3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -148,7 +148,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         }
     }
 
-    public static void i(int param0) {
+    public static void clearAgreementPaneStaticReferences(int param0) {
         if (param0 != -28528) {
           RegistrationAgreementPane.a((byte) 127);
           field_G = null;

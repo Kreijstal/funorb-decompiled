@@ -22,7 +22,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           return;
         }
         Sprite var2 = (Sprite) null;
-        GuestPlayConfirmationForm.a((Sprite) null, 0, 30, 35, 43, 70);
+        GuestPlayConfirmationForm.copySpriteRegion((Sprite) null, 0, 30, 35, 43, 70);
         field_D = null;
     }
 
@@ -94,7 +94,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         }
     }
 
-    final static Sprite a(Sprite param0, int param1, int param2, int param3, int param4, int param5) {
+    final static Sprite copySpriteRegion(Sprite param0, int param1, int param2, int param3, int param4, int param5) {
         Sprite var6 = null;
         RuntimeException var6_ref = null;
         Sprite stackIn_2_0 = null;
@@ -177,7 +177,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         ContentTransitionDialog.field_cb.replaceContent(-3399, new GuestPlayConfirmationForm());
         if (param0 > -31) {
           Sprite var2 = (Sprite) null;
-          GuestPlayConfirmationForm.a((Sprite) null, 122, 9, -53, 119, 102);
+          GuestPlayConfirmationForm.copySpriteRegion((Sprite) null, 122, 9, -53, 119, 102);
         }
     }
 

@@ -46,7 +46,7 @@ class InteractiveWidget extends UiWidget {
           }
           if (param2) {
             var9 = (Archive) null;
-            InteractiveWidget.a(-9, (Archive) null);
+            InteractiveWidget.loadStartupFinalFrameSlices(-9, (Archive) null);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -106,7 +106,7 @@ class InteractiveWidget extends UiWidget {
         try {
           if (param1 != -16925) {
             var5 = (Archive) null;
-            InteractiveWidget.a(-17, (Archive) null);
+            InteractiveWidget.loadStartupFinalFrameSlices(-17, (Archive) null);
           }
           if (!param2.ensureIndexLoaded((byte) -121)) {
             return false;
@@ -277,7 +277,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static short[] a(int param0, BitPacketBuffer param1, int param2, short[] param3) {
+    final static short[] readPackedShortArray(int param0, BitPacketBuffer param1, int param2, short[] param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -341,7 +341,7 @@ class InteractiveWidget extends UiWidget {
         return NetworkGameClient.createResourceArchive(2097152, param0, param2, false, param4, param3);
     }
 
-    final static void a(int param0, Archive param1) {
+    final static void loadStartupFinalFrameSlices(int param0, Archive param1) {
         Sprite var2 = null;
         int var3 = 0;
         int var4 = 0;

@@ -8,7 +8,7 @@ final class AppletSessionAndPoolState {
     static volatile boolean field_b;
     static int field_e;
 
-    final static java.net.URL a(int param0, java.net.URL param1, java.applet.Applet param2) {
+    final static java.net.URL applySessionOverridesToUrl(int param0, java.net.URL param1, java.applet.Applet param2) {
         Object var3 = null;
         Object var4 = null;
         java.applet.Applet var5 = null;
@@ -25,7 +25,7 @@ final class AppletSessionAndPoolState {
           var3 = null;
           if (param0 < 80) {
             var5 = (java.applet.Applet) null;
-            AppletSessionAndPoolState.a(-39, (java.net.URL) null, (java.applet.Applet) null);
+            AppletSessionAndPoolState.applySessionOverridesToUrl(-39, (java.net.URL) null, (java.applet.Applet) null);
           }
           if (MenuPainterAndWeaponResources.field_i != null &&
             !MenuPainterAndWeaponResources.field_i.equals(param2.getParameter("settings"))) {

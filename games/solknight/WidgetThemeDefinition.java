@@ -155,7 +155,7 @@ final class WidgetThemeDefinition {
         }
     }
 
-    final void a(int param0, int param1, int param2, String param3) {
+    final void drawTooltip(int param0, int param1, int param2, String param3) {
         int var5_int = 0;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -220,7 +220,7 @@ final class WidgetThemeDefinition {
           var18.copyStyleTo(var4, 6935);
           if (param0 <= 59) {
             String var16 = (String) null;
-            this.a(-106, 26, -13, (String) null);
+            this.drawTooltip(-106, 26, -13, (String) null);
           }
           this.field_k = param1;
           this.field_f = -1;

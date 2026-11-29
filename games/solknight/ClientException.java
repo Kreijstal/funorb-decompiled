@@ -26,7 +26,7 @@ final class ClientException extends RuntimeException {
             ClientException.resetStaticState((byte) -74);
           }
           var5 = param0.getFileIdByName(param2, -1, var4_int);
-          stackIn_3_0 = AccountServiceResult.a((byte) 47, param0, var4_int, var5);
+          stackIn_3_0 = AccountServiceResult.loadFirstIndexedSpriteById((byte) 47, param0, var4_int, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -54,7 +54,7 @@ final class ClientException extends RuntimeException {
         }
     }
 
-    final static String a(String param0, String param1, Archive param2, byte param3) {
+    final static String formatArchiveLoadingProgress(String param0, String param1, Archive param2, byte param3) {
         RuntimeException var4 = null;
         String stackIn_5_0 = null;
         String stackIn_7_0 = null;

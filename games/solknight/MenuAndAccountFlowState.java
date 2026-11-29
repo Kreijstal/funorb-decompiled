@@ -35,7 +35,7 @@ final class MenuAndAccountFlowState {
               return;
             }
             var4 = param1;
-            ModalDialog.a(1, var4);
+            ModalDialog.publishAccountNameSuggestions(1, var4);
             TextFieldValidator.field_h = DelegatingCanvas.createAccountSuggestionsResult((byte) 17, param1);
             return;
           }
@@ -43,7 +43,7 @@ final class MenuAndAccountFlowState {
           stackIn_13_1 = !(13 <= StarSpritesAndAccountText.field_d);
           TextFieldValidator.field_h = AccountResponseAndMenuMessages.createAccountSuccessResult(stackIn_12_0, stackIn_13_1);
           var6 = (String[]) null;
-          ModalDialog.a(1, (String[]) null);
+          ModalDialog.publishAccountNameSuggestions(1, (String[]) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -83,7 +83,7 @@ final class MenuAndAccountFlowState {
           if (null != EmailValidationError.field_b) {
             EmailValidationError.field_b.freezeNormalProgressAnimation((byte) -85);
           }
-          AccountNameAvailabilityValidator.h(-1);
+          AccountNameAvailabilityValidator.resetTooltipState(-1);
           return;
         }
         MenuAndAccountFlowState.a(true);
@@ -93,7 +93,7 @@ final class MenuAndAccountFlowState {
         if (null != EmailValidationError.field_b) {
           EmailValidationError.field_b.freezeNormalProgressAnimation((byte) -85);
         }
-        AccountNameAvailabilityValidator.h(-1);
+        AccountNameAvailabilityValidator.resetTooltipState(-1);
     }
 
     static {

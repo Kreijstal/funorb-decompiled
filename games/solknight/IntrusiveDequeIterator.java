@@ -25,7 +25,7 @@ final class IntrusiveDequeIterator {
             var2 = 3;
           } else {
             var2 = 2;
-            DropTargetWidgetContainer.a((byte) -50, FullscreenCanvasState.field_k);
+            DropTargetWidgetContainer.attachCanvasInputListeners((byte) -50, FullscreenCanvasState.field_k);
           }
           if (null != MusicPatch.field_l) {
             return;
@@ -35,7 +35,7 @@ final class IntrusiveDequeIterator {
           }
           return;
         }
-        if (!UsernameLoginCredentials.b(507)) {
+        if (!UsernameLoginCredentials.isGuestSessionMode(507)) {
           var2Lifetime1 = 1;
           if (null != MusicPatch.field_l) {
             return;
@@ -121,7 +121,7 @@ final class IntrusiveDequeIterator {
         return var2;
     }
 
-    final IntrusiveNode a(int param0, IntrusiveNode param1) {
+    final IntrusiveNode beginBackwardAt(int param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_6_0 = null;
@@ -161,7 +161,7 @@ final class IntrusiveDequeIterator {
         }
     }
 
-    final IntrusiveNode a(int param0) {
+    final IntrusiveNode beginForward(int param0) {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 != -25119) {

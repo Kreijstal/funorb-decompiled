@@ -21,7 +21,7 @@ class RichTextWidget extends InteractiveWidget {
         this.rebuildHotspotBounds((byte) -21);
     }
 
-    final static void a(java.applet.Applet param0, int param1, String param2) {
+    final static void openAppletRelativePage(java.applet.Applet param0, int param1, String param2) {
         try {
           java.net.URL var3 = null;
           String var4 = null;
@@ -38,9 +38,9 @@ class RichTextWidget extends InteractiveWidget {
               var3 = new java.net.URL(param0.getCodeBase(), param2);
               if (param1 < 103) {
                 var4 = (String) null;
-                RichTextWidget.a((String) null, (byte) -16);
+                RichTextWidget.matchesLocalDisplayName((String) null, (byte) -16);
               }
-              var3 = AppletSessionAndPoolState.a(98, var3, param0);
+              var3 = AppletSessionAndPoolState.applySessionOverridesToUrl(98, var3, param0);
               LabeledWidgetContainer.openExternalUrl((byte) -98, param0, var3.toString(), true);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -87,7 +87,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean matchesLocalDisplayName(String param0, byte param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         boolean stackIn_3_0 = false;
@@ -100,7 +100,7 @@ class RichTextWidget extends InteractiveWidget {
             field_I = -117L;
           }
           var3 = (CharSequence) ((Object) param0);
-          stackIn_3_0 = ModalDialog.field_D.equals(FullscreenFocusCanvas.a(var3, -2));
+          stackIn_3_0 = ModalDialog.field_D.equals(FullscreenFocusCanvas.normalizeAccountName(var3, -2));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -212,7 +212,7 @@ class RichTextWidget extends InteractiveWidget {
         var13 = SolKnight.field_L ? 1 : 0;
         if (param0 != 105) {
           var14 = (String) null;
-          RichTextWidget.a((java.applet.Applet) null, 117, (String) null);
+          RichTextWidget.openAppletRelativePage((java.applet.Applet) null, 117, (String) null);
         }
         if (param1 instanceof ClientException) {
           var15 = (ClientException) ((Object) param1);
@@ -301,7 +301,7 @@ class RichTextWidget extends InteractiveWidget {
           }
           if (param2 != 1) {
             String var7 = (String) null;
-            RichTextWidget.a((java.applet.Applet) null, -17, (String) null);
+            RichTextWidget.openAppletRelativePage((java.applet.Applet) null, -17, (String) null);
           }
           this.field_M[param0] = param1;
         } catch (RuntimeException runtimeException) {
@@ -314,7 +314,7 @@ class RichTextWidget extends InteractiveWidget {
         field_K = null;
         if (param0 != 2) {
           String var2 = (String) null;
-          RichTextWidget.a((java.applet.Applet) null, 14, (String) null);
+          RichTextWidget.openAppletRelativePage((java.applet.Applet) null, 14, (String) null);
         }
         field_J = null;
         field_P = null;

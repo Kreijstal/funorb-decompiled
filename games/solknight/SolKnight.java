@@ -87,7 +87,7 @@ public final class SolKnight extends NetworkGameClient {
               }
               return;
             }
-            if (!UsernameLoginCredentials.b(507)) {
+            if (!UsernameLoginCredentials.isGuestSessionMode(507)) {
               ConfirmedEmailAvailabilityValidator.field_q = ClientProtocolPhaseAndLevelState.a(4, (byte) 106);
             }
           }
@@ -162,7 +162,7 @@ public final class SolKnight extends NetworkGameClient {
             !NameSuggestionsPanel.field_I.isMidiReady(144)) {
             ValidationStatusWidget.a((byte) -96, 0, true);
           }
-          if (!UsernameLoginCredentials.b(507)) {
+          if (!UsernameLoginCredentials.isGuestSessionMode(507)) {
             while (true) {
               var5 = (PendingAchievementSubmission) (AchievementQueueAndMenuFrameResources.field_a.removeLast(0));
               if (var5 == null) {
@@ -278,7 +278,7 @@ public final class SolKnight extends NetworkGameClient {
           OutgoingPacketAndAccountPromptState.clearStaticReferences((byte) 109);
           SpriteState.clearStaticReferences(false);
           DualLinkNode.clearSharedNodeText(-1);
-          IndexedSpriteState.a(-20542);
+          IndexedSpriteState.clearIndexedSpriteReferences(-20542);
           AudioSetupAndPasswordText.clearStaticReferences(37);
           ResultsAndAccountStatusState.clearStaticReferences(true);
           FiringInstructions.clearFiringInstructionText(-15180);
@@ -340,7 +340,7 @@ public final class SolKnight extends NetworkGameClient {
           QuickChatPhraseLoader.clearStaticReferences(255);
           WeightedObjectCache.clearStaticReferences((byte) -97);
           PlayfieldAndMenuResources.a(-94);
-          KeyQueueAndTickInterval.b((byte) 14);
+          KeyQueueAndTickInterval.clearFrameAndMenuState((byte) 14);
           GameAssetsAndFrameTimerState.clearDeclaredStaticReferences((byte) 58);
           SocketConnector.b(100);
           ProxyAuthenticationRequiredException.clearStaticReferences(-107);
@@ -363,7 +363,7 @@ public final class SolKnight extends NetworkGameClient {
           ActionLinkButton.releaseDeclaredStaticReferences(22722);
           TextFieldValidator.clearDeclaredStaticReferences(30514);
           NameSuggestionAndLockedAchievementResources.clearStaticReferences(19161);
-          RegistrationAgreementPane.i(-28528);
+          RegistrationAgreementPane.clearAgreementPaneStaticReferences(-28528);
           RadialSelectorWidget.a(-3);
           AccountLinkButton.clearStaticReferences((byte) 54);
           SoundFilter.clearStaticReferences();
@@ -420,7 +420,7 @@ public final class SolKnight extends NetworkGameClient {
           AgeValidator.e((byte) -123);
           MatchingFieldValidator.releaseDeclaredStaticReferences(732);
           DialogPhaseAndAppletAudioState.clearStaticReferences(25817);
-          TextHotspotBounds.a(26333);
+          TextHotspotBounds.clearStaticHotspotReferences(26333);
           AccountFeedbackAndFrameHistory.clearDeclaredStaticReferences(10351);
           DebouncedFieldValidator.clearStaticReferences(350);
           EmailValidationError.clearStaticReferences((byte) -121);
@@ -497,7 +497,7 @@ public final class SolKnight extends NetworkGameClient {
                         GameAssetsAndFrameTimerState.field_c.tryLoadAllGroups(true)) {
                         if (field_I.ensureIndexLoaded((byte) -121) &&
                           field_I.tryLoadAllGroups(true)) {
-                          TextFieldValidator.a((byte) 102, SocketConnector.field_e, 65.0f);
+                          TextFieldValidator.setStartupProgressText((byte) 102, SocketConnector.field_e, 65.0f);
                           this.renderClientFrame(-11633);
                           if (!param1) {
                             stackIn_44_0 = InputFieldPainterAndLoginFactory.field_c;
@@ -546,36 +546,36 @@ public final class SolKnight extends NetworkGameClient {
                           stackIn_46_0 = MusicPatch.field_o;
                           return stackIn_46_0;
                         }
-                        TextFieldValidator.a((byte) 102, NetworkGameClient.formatArchiveGroupProgress(field_I, ValidatedTextField.field_bb, MenuPainterAndFontLoadingState.field_d, "", false), 60.0f);
+                        TextFieldValidator.setStartupProgressText((byte) 102, NetworkGameClient.formatArchiveGroupProgress(field_I, ValidatedTextField.field_bb, MenuPainterAndFontLoadingState.field_d, "", false), 60.0f);
                         stackIn_39_0 = InputFieldPainterAndLoginFactory.field_c;
                         return stackIn_39_0;
                       }
-                      TextFieldValidator.a((byte) 102, NetworkGameClient.formatArchiveGroupProgress(GameAssetsAndFrameTimerState.field_c, AlternateUsernameLoginCredentials.field_i, IsaacRandom.field_e, "", false), 50.0f);
+                      TextFieldValidator.setStartupProgressText((byte) 102, NetworkGameClient.formatArchiveGroupProgress(GameAssetsAndFrameTimerState.field_c, AlternateUsernameLoginCredentials.field_i, IsaacRandom.field_e, "", false), 50.0f);
                       stackIn_34_0 = InputFieldPainterAndLoginFactory.field_c;
                       return stackIn_34_0;
                     }
-                    TextFieldValidator.a((byte) 102, NetworkGameClient.formatArchiveGroupProgress(ValidatedTextField.field_cb, DropTargetWidgetContainer.field_L, ClientClockAndMusicLoadingText.field_b, "", false), 40.0f);
+                    TextFieldValidator.setStartupProgressText((byte) 102, NetworkGameClient.formatArchiveGroupProgress(ValidatedTextField.field_cb, DropTargetWidgetContainer.field_L, ClientClockAndMusicLoadingText.field_b, "", false), 40.0f);
                     stackIn_29_0 = InputFieldPainterAndLoginFactory.field_c;
                     return stackIn_29_0;
                   }
-                  TextFieldValidator.a((byte) 102, ContactLookupAndLoadingProgress.a(0, -18884, ClientClockAndMusicLoadingText.field_b, NetworkArchiveRequest.field_u, DropTargetWidgetContainer.field_L), 30.0f);
+                  TextFieldValidator.setStartupProgressText((byte) 102, ContactLookupAndLoadingProgress.formatArchiveGroupLoadingProgress(0, -18884, ClientClockAndMusicLoadingText.field_b, NetworkArchiveRequest.field_u, DropTargetWidgetContainer.field_L), 30.0f);
                   stackIn_24_0 = InputFieldPainterAndLoginFactory.field_c;
                   return stackIn_24_0;
                 }
-                TextFieldValidator.a((byte) 102, NetworkGameClient.formatArchiveGroupProgress(ProxySocketConnector.field_h, SoundLoadingAndRankingState.field_b, RegistrationAndSoundStatusText.field_a, "", false), 20.0f);
+                TextFieldValidator.setStartupProgressText((byte) 102, NetworkGameClient.formatArchiveGroupProgress(ProxySocketConnector.field_h, SoundLoadingAndRankingState.field_b, RegistrationAndSoundStatusText.field_a, "", false), 20.0f);
                 stackIn_19_0 = InputFieldPainterAndLoginFactory.field_c;
                 return stackIn_19_0;
               }
-              TextFieldValidator.a((byte) 102, NetworkGameClient.formatArchiveGroupProgress(AccountServiceResult.field_g, SoundLoadingAndRankingState.field_b, RegistrationAndSoundStatusText.field_a, "", false), 10.0f);
+              TextFieldValidator.setStartupProgressText((byte) 102, NetworkGameClient.formatArchiveGroupProgress(AccountServiceResult.field_g, SoundLoadingAndRankingState.field_b, RegistrationAndSoundStatusText.field_a, "", false), 10.0f);
               stackIn_13_0 = InputFieldPainterAndLoginFactory.field_c;
               return stackIn_13_0;
             }
-            TextFieldValidator.a((byte) 102, NetworkGameClient.formatArchiveGroupProgress(AchievementArchiveAndSessionState.field_d, AlternateUsernameLoginCredentials.field_i, IsaacRandom.field_e, "basic", false), 3.0f);
+            TextFieldValidator.setStartupProgressText((byte) 102, NetworkGameClient.formatArchiveGroupProgress(AchievementArchiveAndSessionState.field_d, AlternateUsernameLoginCredentials.field_i, IsaacRandom.field_e, "basic", false), 3.0f);
             stackIn_8_0 = InputFieldPainterAndLoginFactory.field_c;
             return stackIn_8_0;
           }
           if (ValidatedTextField.field_cb != null) {
-            TextFieldValidator.a((byte) 102, AccountRegistrationPanel.field_E, 75.0f);
+            TextFieldValidator.setStartupProgressText((byte) 102, AccountRegistrationPanel.field_E, 75.0f);
             this.renderClientFrame(param0 - 11633);
             StripedProgressWidget.field_M[0] = MusicTrack.load(ValidatedTextField.field_cb, "", "sol knight title");
             StripedProgressWidget.field_M[1] = MusicTrack.load(ValidatedTextField.field_cb, "", "sol_ingame_1");
@@ -602,7 +602,7 @@ public final class SolKnight extends NetworkGameClient {
             return stackIn_59_0;
           }
           if (AchievementArchiveAndSessionState.field_d != null) {
-            TextFieldValidator.a((byte) 102, RichTextWidget.field_N, 90.0f);
+            TextFieldValidator.setStartupProgressText((byte) 102, RichTextWidget.field_N, 90.0f);
             this.renderClientFrame(-11633);
             ConnectionLostAndAchievementResources.field_b = Asteroid.loadRgbSpriteByName("unachieved", "basic", AchievementArchiveAndSessionState.field_d, (byte) -127);
             NameSuggestionAndLockedAchievementResources.field_a = Asteroid.loadRgbSpriteByName("locked", "basic", AchievementArchiveAndSessionState.field_d, (byte) -117);
@@ -635,17 +635,17 @@ public final class SolKnight extends NetworkGameClient {
           }
           BufferedSocket.field_b = ClientRequestAndFrameState.loadBitmapFontByName(GameAssetsAndFrameTimerState.field_c, 1, "b24", "", field_I);
           SocketConnector.field_g = ClientRequestAndFrameState.loadBitmapFontByName(GameAssetsAndFrameTimerState.field_c, 1, "b12", "", field_I);
-          MenuPainterAndWeaponResources.field_e = SecondaryNodeDeque.a(GameAssetsAndFrameTimerState.field_c, -18362, "guns", "");
+          MenuPainterAndWeaponResources.field_e = SecondaryNodeDeque.loadSpriteStripByName(GameAssetsAndFrameTimerState.field_c, -18362, "guns", "");
           GrowableIntArray.field_d = Asteroid.loadRgbSpriteByName("husk", "", GameAssetsAndFrameTimerState.field_c, (byte) -125);
-          StarSpritesAndAccountText.field_l = SecondaryNodeDeque.a(GameAssetsAndFrameTimerState.field_c, -18362, "stars", "");
-          AsteroidSpritesAndRegistrationHints.field_i = SecondaryNodeDeque.a(GameAssetsAndFrameTimerState.field_c, param0 - 18362, "asteroids", "");
-          AccountReplyAndRasterState.field_c = SecondaryNodeDeque.a(GameAssetsAndFrameTimerState.field_c, -18362, "ammo", "");
+          StarSpritesAndAccountText.field_l = SecondaryNodeDeque.loadSpriteStripByName(GameAssetsAndFrameTimerState.field_c, -18362, "stars", "");
+          AsteroidSpritesAndRegistrationHints.field_i = SecondaryNodeDeque.loadSpriteStripByName(GameAssetsAndFrameTimerState.field_c, param0 - 18362, "asteroids", "");
+          AccountReplyAndRasterState.field_c = SecondaryNodeDeque.loadSpriteStripByName(GameAssetsAndFrameTimerState.field_c, -18362, "ammo", "");
           Bzip2State.field_n = Asteroid.loadRgbSpriteByName("sword", "", GameAssetsAndFrameTimerState.field_c, (byte) -124);
           Bzip2State.field_p = RegistrationAndArchiveErrorText.a(false, Asteroid.loadRgbSpriteByName("shield_packed", "", GameAssetsAndFrameTimerState.field_c, (byte) -127), 72);
-          IntrusiveNodeHashTable.field_f = SecondaryNodeDeque.a(GameAssetsAndFrameTimerState.field_c, -18362, "overlays", "");
+          IntrusiveNodeHashTable.field_f = SecondaryNodeDeque.loadSpriteStripByName(GameAssetsAndFrameTimerState.field_c, -18362, "overlays", "");
           Asteroid.loadRgbSpriteByName("space", "", GameAssetsAndFrameTimerState.field_c, (byte) -128);
-          IterableNodeHashTable.field_g = SecondaryNodeDeque.a(GameAssetsAndFrameTimerState.field_c, -18362, "explosion", "");
-          NameSuggestionsPanel.field_F = SecondaryNodeDeque.a(GameAssetsAndFrameTimerState.field_c, -18362, "nukeexplosion", "");
+          IterableNodeHashTable.field_g = SecondaryNodeDeque.loadSpriteStripByName(GameAssetsAndFrameTimerState.field_c, -18362, "explosion", "");
+          NameSuggestionsPanel.field_F = SecondaryNodeDeque.loadSpriteStripByName(GameAssetsAndFrameTimerState.field_c, -18362, "nukeexplosion", "");
           FullscreenAndPlanetResources.field_e = new Sprite[8];
           FullscreenAndPlanetResources.field_e[0] = Asteroid.loadRgbSpriteByName("pluto", "", GameAssetsAndFrameTimerState.field_c, (byte) -123);
           FullscreenAndPlanetResources.field_e[1] = Asteroid.loadRgbSpriteByName("neptune", "", GameAssetsAndFrameTimerState.field_c, (byte) -110);
@@ -655,19 +655,19 @@ public final class SolKnight extends NetworkGameClient {
           FullscreenAndPlanetResources.field_e[5] = Asteroid.loadRgbSpriteByName("asteroid", "", GameAssetsAndFrameTimerState.field_c, (byte) -113);
           FullscreenAndPlanetResources.field_e[6] = Asteroid.loadRgbSpriteByName("mars", "", GameAssetsAndFrameTimerState.field_c, (byte) -111);
           FullscreenAndPlanetResources.field_e[7] = Asteroid.loadRgbSpriteByName("earth", "", GameAssetsAndFrameTimerState.field_c, (byte) -125);
-          WeightedObjectCache.a(param0 ^ -98, SaveResultsPromptAndUiResources.field_c, Asteroid.loadRgbSpriteByName("mbfg", "", GameAssetsAndFrameTimerState.field_c, (byte) -121));
-          NameValidationAndGameOverResources.a(SecondaryNodeDeque.a(GameAssetsAndFrameTimerState.field_c, -18362, "mbsshots", ""), -40);
+          WeightedObjectCache.setMembershipOfferArtwork(param0 ^ -98, SaveResultsPromptAndUiResources.field_c, Asteroid.loadRgbSpriteByName("mbfg", "", GameAssetsAndFrameTimerState.field_c, (byte) -121));
+          NameValidationAndGameOverResources.a(SecondaryNodeDeque.loadSpriteStripByName(GameAssetsAndFrameTimerState.field_c, -18362, "mbsshots", ""), -40);
           FullscreenAndPlanetResources.a(80, 0, StatefulWidgetTheme.field_s, true, 16776960, ContactListEntry.getActiveApplet(param0 + 113));
           var19 = new Sprite(152, 152);
           var20 = var19;
           var20.bindAsRenderTarget();
           FullscreenAndPlanetResources.field_e[4].drawScaledAveraged(0, 0, 152, 152);
-          SaveResultsPromptAndUiResources.a(10, SocketConnector.field_g, 31, 132, 132, 16776960, -122, 10, var20, 0, 5500);
-          DialogNoticeAndContinueResources.field_c = SecondaryNodeDeque.a(GameAssetsAndFrameTimerState.field_c, param0 ^ -18362, "uberframe", "");
+          SaveResultsPromptAndUiResources.configureMenuArtworkAndSpacing(10, SocketConnector.field_g, 31, 132, 132, 16776960, -122, 10, var20, 0, 5500);
+          DialogNoticeAndContinueResources.field_c = SecondaryNodeDeque.loadSpriteStripByName(GameAssetsAndFrameTimerState.field_c, param0 ^ -18362, "uberframe", "");
           this.prepareMenuFrameSprites(DialogNoticeAndContinueResources.field_c, (byte) 31);
           DialogNoticeAndContinueResources.field_c = null;
-          AchievementQueueAndMenuFrameResources.field_b = SecondaryNodeDeque.a(GameAssetsAndFrameTimerState.field_c, -18362, "buttonframe", "");
-          IterableNodeHashTable.field_f = SecondaryNodeDeque.a(GameAssetsAndFrameTimerState.field_c, -18362, "achievements", "");
+          AchievementQueueAndMenuFrameResources.field_b = SecondaryNodeDeque.loadSpriteStripByName(GameAssetsAndFrameTimerState.field_c, -18362, "buttonframe", "");
+          IterableNodeHashTable.field_f = SecondaryNodeDeque.loadSpriteStripByName(GameAssetsAndFrameTimerState.field_c, -18362, "achievements", "");
           var18 = IterableNodeHashTable.field_f;
           var4 = var18;
           for (var5_int = 0; var18.length > var5_int; var5_int++) {
@@ -722,7 +722,7 @@ public final class SolKnight extends NetworkGameClient {
         this.initializeFramework(0, false, 6, 9, true, 16, 10, 8);
         MidiPcmStream var2 = new MidiPcmStream();
         var2.setChannelProgram(-4474, 128, 9);
-        GameApplet.a(var2, (java.awt.Component) ((Object) EmailFormatValidator.field_q), true, (byte) -40, 22050, DialogPhaseAndAppletAudioState.field_c);
+        GameApplet.configureGameAudio(var2, (java.awt.Component) ((Object) EmailFormatValidator.field_q), true, (byte) -40, 22050, DialogPhaseAndAppletAudioState.field_c);
         MenuAndCacheResources.field_d = 16777088;
         if (param0 != -31680) {
           return;
@@ -849,7 +849,7 @@ public final class SolKnight extends NetworkGameClient {
               return;
             }
             if (ClientClockAndMusicLoadingText.field_d == 2) {
-              if (!UsernameLoginCredentials.b(507)) {
+              if (!UsernameLoginCredentials.isGuestSessionMode(507)) {
                 if (ResultsAndAccountStatusState.field_e > 0) {
                   AccountAndGameInputState.b(true);
                 }
@@ -924,7 +924,7 @@ public final class SolKnight extends NetworkGameClient {
             return;
           }
           if (ConfirmedEmailAvailabilityValidator.field_q != null) {
-            TextFieldValidator.a((byte) 102, LoginFieldRenderer.field_t, 100.0f);
+            TextFieldValidator.setStartupProgressText((byte) 102, LoginFieldRenderer.field_t, 100.0f);
             CanvasRenderAndLoginPrefill.a(20753, (java.awt.Canvas) (var2));
             return;
           }
@@ -974,7 +974,7 @@ public final class SolKnight extends NetworkGameClient {
               } else {
                 MenuScreensAndTextLoading.screens[MenuSelectionAndLevelParameters.currentScreenIndex].d(582);
               }
-              PixelBlockEffect.a(1 + NameSuggestionsPanel.field_H, 256, false, false);
+              PixelBlockEffect.applyPixelBlockEffect(1 + NameSuggestionsPanel.field_H, 256, false, false);
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 16769381, NameSuggestionsPanel.field_H << 4);
             } else {
               if (MenuPainterAndFontLoadingState.field_f != -1) {
@@ -982,7 +982,7 @@ public final class SolKnight extends NetworkGameClient {
               } else {
                 PlayfieldHudAndArchiveSupport.drawPlayfieldAndHud(false, (byte) -48);
               }
-              PixelBlockEffect.a(1 - NameSuggestionsPanel.field_H + 32, 256, false, false);
+              PixelBlockEffect.applyPixelBlockEffect(1 - NameSuggestionsPanel.field_H + 32, 256, false, false);
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 16769381, 32 - NameSuggestionsPanel.field_H << 4);
             }
           }
@@ -1005,7 +1005,7 @@ public final class SolKnight extends NetworkGameClient {
           }
           if (RandomAccessCacheFile.b((byte) -115)) {
             SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_a, SoftwareRasterizer.field_d);
-            SaveResultsPromptAndUiResources.a(PlayfieldAndMenuResources.field_d, (byte) -83, PlayfieldAndMenuResources.field_d[0].field_t, PlayfieldAndMenuResources.field_d[0].field_p);
+            SaveResultsPromptAndUiResources.setPopupFrameSpritesAndDimensions(PlayfieldAndMenuResources.field_d, (byte) -83, PlayfieldAndMenuResources.field_d[0].field_t, PlayfieldAndMenuResources.field_d[0].field_p);
           }
           if (ClientClockAndMusicLoadingText.field_d != 0) {
             var5Lifetime2 = NameSuggestionsPanel.field_H * 256 / 32;
@@ -1173,7 +1173,7 @@ public final class SolKnight extends NetworkGameClient {
           var41 = DialogLayoutAndTextState.a(var12, 0);
           var42 = DialogLayoutAndTextState.a(var41, 0);
           var43 = DialogLayoutAndTextState.a(var42, 0);
-          var16 = GuestPlayConfirmationForm.a(var40[2], 30, 0, 0, 29, 29);
+          var16 = GuestPlayConfirmationForm.copySpriteRegion(var40[2], 30, 0, 0, 29, 29);
           var17 = DialogLayoutAndTextState.a(var16, 0);
           var18 = DialogLayoutAndTextState.a(var17, 0);
           var19 = DialogLayoutAndTextState.a(var18, 0);
@@ -1185,7 +1185,7 @@ public final class SolKnight extends NetworkGameClient {
           var25 = ProgressDialog.a(0, var21, var41.field_q - var21.field_q, 0, 0, 0);
           var26 = ProgressDialog.a(0, var22, 0, 0, 0, var42.field_r - var22.field_r);
           var27 = ProgressDialog.a(0, var23, 0, var43.field_q - var23.field_q, 0, 0);
-          var28 = GuestPlayConfirmationForm.a(var16, 30, 0, 0, var40[1].field_t, var40[1].field_t);
+          var28 = GuestPlayConfirmationForm.copySpriteRegion(var16, 30, 0, 0, var40[1].field_t, var40[1].field_t);
           var29 = DialogLayoutAndTextState.a(var28, 0);
           var30 = DialogLayoutAndTextState.a(var29, 0);
           var31 = DialogLayoutAndTextState.a(var30, 0);
@@ -1195,25 +1195,25 @@ public final class SolKnight extends NetworkGameClient {
           ContentTransitionDialog.field_fb[0] = var12;
           ContentTransitionDialog.field_fb[3] = var27;
           ContentTransitionDialog.field_fb[1] = var24;
-          ContentTransitionDialog.field_fb[6] = GuestPlayConfirmationForm.a(var19, 30, var19.field_r - var31.field_r, 0, var12.field_q, var31.field_r);
+          ContentTransitionDialog.field_fb[6] = GuestPlayConfirmationForm.copySpriteRegion(var19, 30, var19.field_r - var31.field_r, 0, var12.field_q, var31.field_r);
           ContentTransitionDialog.field_fb[7] = var22;
-          ContentTransitionDialog.field_fb[8] = GuestPlayConfirmationForm.a(var18, 30, var18.field_r - var31.field_r, 0, var41.field_q, var31.field_r);
+          ContentTransitionDialog.field_fb[8] = GuestPlayConfirmationForm.copySpriteRegion(var18, 30, var18.field_r - var31.field_r, 0, var41.field_q, var31.field_r);
           GameApplet.field_f = new Sprite[9];
-          GameApplet.field_f[0] = GuestPlayConfirmationForm.a(var16, 30, 0, 0, var43.field_q, var29.field_r);
+          GameApplet.field_f[0] = GuestPlayConfirmationForm.copySpriteRegion(var16, 30, 0, 0, var43.field_q, var29.field_r);
           GameApplet.field_f[3] = var27;
           GameApplet.field_f[7] = var26;
           GameApplet.field_f[2] = var29;
           GameApplet.field_f[1] = var20;
           GameApplet.field_f[6] = var43;
           GameApplet.field_f[5] = var21;
-          GameApplet.field_f[8] = GuestPlayConfirmationForm.a(var18, 30, 0, var18.field_q - var29.field_q, var29.field_q, var43.field_r);
+          GameApplet.field_f[8] = GuestPlayConfirmationForm.copySpriteRegion(var18, 30, 0, var18.field_q - var29.field_q, var29.field_q, var43.field_r);
           TextLineMetrics.field_d = new Sprite[9];
           TextLineMetrics.field_d[0] = var28;
           TextLineMetrics.field_d[1] = var20;
-          TextLineMetrics.field_d[2] = GuestPlayConfirmationForm.a(var17, 30, 0, 0, var42.field_q, var28.field_r);
+          TextLineMetrics.field_d[2] = GuestPlayConfirmationForm.copySpriteRegion(var17, 30, 0, 0, var42.field_q, var28.field_r);
           TextLineMetrics.field_d[3] = var23;
           TextLineMetrics.field_d[5] = var25;
-          TextLineMetrics.field_d[6] = GuestPlayConfirmationForm.a(var19, 30, 0, 0, var28.field_q, var42.field_r);
+          TextLineMetrics.field_d[6] = GuestPlayConfirmationForm.copySpriteRegion(var19, 30, 0, 0, var28.field_q, var42.field_r);
           TextLineMetrics.field_d[8] = var42;
           TextLineMetrics.field_d[7] = GameApplet.field_f[7];
           return;

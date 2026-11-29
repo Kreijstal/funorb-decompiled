@@ -63,7 +63,7 @@ final class LoginFieldRenderer extends InsetInputFieldRenderer {
           if (ClientRequestAndFrameState.containsNonAsciiAlphanumeric(0, param2)) {
             return false;
           }
-          if (MusicPatchPcmStream.a(param2, (byte) -57)) {
+          if (MusicPatchPcmStream.hasUniformCharacters(param2, (byte) -57)) {
             return false;
           }
           if (LoginOptionsAndTextSupport.hasInvalidAccountTextLength(param2, (byte) 93)) {
@@ -72,13 +72,13 @@ final class LoginFieldRenderer extends InsetInputFieldRenderer {
           if (param0.length() == 0) {
             return true;
           }
-          if (ArchiveSourceManager.a(param2, false, param0)) {
+          if (ArchiveSourceManager.containsTextOrReverse(param2, false, param0)) {
             return false;
           }
           if (ViewportSizingController.containsNameOrVariant(param2, 80, param0)) {
             return false;
           }
-          if (SoundLoadingAndRankingState.a(param0, param2, 0)) {
+          if (SoundLoadingAndRankingState.containsNameOrReverseWithoutUnderscores(param0, param2, 0)) {
             return false;
           }
           if (param1 >= 41) {

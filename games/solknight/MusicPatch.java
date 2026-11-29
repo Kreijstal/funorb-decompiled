@@ -141,7 +141,7 @@ final class MusicPatch extends IntrusiveNode {
               }
               ArchiveSourceManager.field_g = AlphaWidgetContainer.field_N.readString(16);
               var13 = (CharSequence) ((Object) ArchiveSourceManager.field_g);
-              ModalDialog.field_D = FullscreenFocusCanvas.a(var13, -2);
+              ModalDialog.field_D = FullscreenFocusCanvas.normalizeAccountName(var13, -2);
               StripedProgressWidget.field_H = AlphaWidgetContainer.field_N.readUnsignedByte(255);
               AccountRequestState.field_e = InheritableWidgetStyle.field_Y;
               if (MouseWheelInput.field_a.getCredentialType(123) != EmailFormatValidator.field_k) {
@@ -751,7 +751,7 @@ final class MusicPatch extends IntrusiveNode {
               var31 = var15[1 + var29Lifetime3Lifetime1];
               var32 = (var30 - var27Lifetime6Lifetime1) * var28_int + (-var27Lifetime6Lifetime1 + var30) / 2;
               for (var33 = var27Lifetime6Lifetime1; var33 < var30; var33++) {
-                var34 = LabeledWidgetContainer.b(var32, -1697860097, var30 - var27Lifetime6Lifetime1);
+                var34 = LabeledWidgetContainer.floorDivide(var32, -1697860097, var30 - var27Lifetime6Lifetime1);
                 var32 = var32 + (var31 - var28_int);
                 this.field_p[var33] = (byte)(32 + var34 * this.field_p[var33] >> 6);
               }
@@ -791,7 +791,7 @@ final class MusicPatch extends IntrusiveNode {
               var37 = var27Lifetime7Lifetime1;
               var33Lifetime1 = var37;
               while (var30Lifetime1Lifetime1 > var37) {
-                var34Lifetime1 = LabeledWidgetContainer.b(var32Lifetime1, -1697860097, -var27Lifetime7Lifetime1 + var30Lifetime1Lifetime1);
+                var34Lifetime1 = LabeledWidgetContainer.floorDivide(var32Lifetime1, -1697860097, -var27Lifetime7Lifetime1 + var30Lifetime1Lifetime1);
                 var35 = var34Lifetime1 + (255 & this.field_r[var37]);
                 if (var35 < 0) {
                   var35 = 0;

@@ -217,7 +217,7 @@ final class WeightedObjectCache {
         return var5;
     }
 
-    final static void a(int param0, String param1, Sprite param2) {
+    final static void setMembershipOfferArtwork(int param0, String param1, Sprite param2) {
         try {
           ProxySocketConnector.field_n = param1;
           ArchiveNetworkClient.field_g = param2;
@@ -233,7 +233,7 @@ final class WeightedObjectCache {
         try {
           if (param0 < 67) {
             Sprite var6 = (Sprite) null;
-            WeightedObjectCache.a(-25, (String) null, (Sprite) null);
+            WeightedObjectCache.setMembershipOfferArtwork(-25, (String) null, (Sprite) null);
           }
           this.putWeightedValue(1, param1, 127, param2);
         } catch (RuntimeException runtimeException) {

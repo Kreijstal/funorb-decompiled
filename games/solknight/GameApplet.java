@@ -456,8 +456,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   }
                 }
                 RadialSelectorWidget.recordMaximumHeapMegabytes(4);
-                this.a(true);
-                Bzip2State.field_e = IntrusiveDeque.a(DualLinkNode.field_h, BitCountAndViewportState.field_d, (byte) -35, (java.awt.Component) ((Object) EmailFormatValidator.field_q));
+                this.rebuildGameCanvas(true);
+                Bzip2State.field_e = IntrusiveDeque.createAwtRasterBuffer(DualLinkNode.field_h, BitCountAndViewportState.field_d, (byte) -35, (java.awt.Component) ((Object) EmailFormatValidator.field_q));
                 this.initializeClient(-31680);
                 GameAssetsAndFrameTimerState.field_e = MidiNoteMask.e(-1);
                 do {
@@ -582,7 +582,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final static void a(MidiPcmStream param0, java.awt.Component param1, boolean param2, byte param3, int param4, PlatformTaskDispatcher param5) {
+    final static void configureGameAudio(MidiPcmStream param0, java.awt.Component param1, boolean param2, byte param3, int param4, PlatformTaskDispatcher param5) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -627,7 +627,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     public final void windowOpened(java.awt.event.WindowEvent param0) {
     }
 
-    final synchronized void a(boolean param0) {
+    final synchronized void rebuildGameCanvas(boolean param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;

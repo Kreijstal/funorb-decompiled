@@ -30,7 +30,7 @@ abstract class SocketConnector {
             var4 = (PcmSample) null;
             SocketConnector.playSoundEffectAtDefaultSettings((byte) -126, (PcmSample) null, -3);
           }
-          stackIn_3_0 = ValidatedTextField.a(true, RawPcmStream.createForPlaybackRate(param1, 100, param2));
+          stackIn_3_0 = ValidatedTextField.registerSoundEffectPlayback(true, RawPcmStream.createForPlaybackRate(param1, 100, param2));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -116,7 +116,7 @@ abstract class SocketConnector {
             return null;
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = FullscreenFocusCanvas.a(var6, -2);
+          var2 = FullscreenFocusCanvas.normalizeAccountName(var6, -2);
           if (param1 < 103) {
             stackIn_6_0 = (ContactListEntry) null;
             return stackIn_6_0;
@@ -130,7 +130,7 @@ abstract class SocketConnector {
               return null;
             }
             var7 = (CharSequence) ((Object) var3.field_ib);
-            var4 = FullscreenFocusCanvas.a(var7, -2);
+            var4 = FullscreenFocusCanvas.normalizeAccountName(var7, -2);
             if (var4 == null) {
               var4 = var3.field_ib;
             }

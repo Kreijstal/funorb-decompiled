@@ -390,7 +390,7 @@ final class BitPacketBuffer extends PacketBuffer {
           RegistrationAndAchievementState.field_b = true;
           KeyQueueAndTickInterval.field_b = true;
           AccountControlsAndOrbCoinResources.field_b.closeAllDialogs(1);
-          FullscreenStatusDialog.a(false, ReconnectAndVictoryState.field_b, -96);
+          FullscreenStatusDialog.showAccountProgressDialog(false, ReconnectAndVictoryState.field_b, -96);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "jd.E(" + param0 + ')');
         }

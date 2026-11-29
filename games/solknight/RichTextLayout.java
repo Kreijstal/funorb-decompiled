@@ -38,7 +38,7 @@ final class RichTextLayout extends TextLayout {
           var7 = this.initializeSingleLineMetrics(param0, param4, param3, (byte) 125);
           var7.field_c[0] = param2;
           var7.field_c[param4.length()] = param0.stringWidth(param4) + param2;
-          ClientRequestAndFrameState.a(123, 0, param4, var7, param0);
+          ClientRequestAndFrameState.populateCaretPositions(123, 0, param4, var7, param0);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "vk.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -63,7 +63,7 @@ final class RichTextLayout extends TextLayout {
           var7 = param3.stringWidth(param4);
           var8.field_c[0] = -(var7 >> 1) + param0;
           var8.field_c[param4.length()] = (var7 >> 1) + param0;
-          ClientRequestAndFrameState.a(125, param1, param4, var8, param3);
+          ClientRequestAndFrameState.populateCaretPositions(125, param1, param4, var8, param3);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "vk.O(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -95,7 +95,7 @@ final class RichTextLayout extends TextLayout {
             this.field_d = -67;
           }
           var9.field_c[param3.length()] = param4;
-          ClientRequestAndFrameState.a(113, 0, param3, var9, param1);
+          ClientRequestAndFrameState.populateCaretPositions(113, 0, param3, var9, param1);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "vk.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
@@ -370,7 +370,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_43_1 = this.computeJustificationStep(param4.stringWidth(var13), param5, 21107, var13);
               }
-              ClientRequestAndFrameState.a(stackIn_42_0, stackIn_43_1, var13, var14, param4);
+              ClientRequestAndFrameState.populateCaretPositions(stackIn_42_0, stackIn_43_1, var13, var14, param4);
             }
             var11 = var11 + param1;
             this.field_c[var12Lifetime1] = var14;

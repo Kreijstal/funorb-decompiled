@@ -90,7 +90,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           this.getFocusedChild(-93);
         }
         IntrusiveDequeIterator var5 = new IntrusiveDequeIterator(this.field_L);
-        UiWidget var6 = (UiWidget) (var5.a(param3 ^ -25119));
+        UiWidget var6 = (UiWidget) (var5.beginForward(param3 ^ -25119));
         while (var6 != null) {
           var6.drawWidget(param0 + this.field_j, param1, this.field_m + param2, param3 ^ 0);
           var6 = (UiWidget) (var5.nextForward(640));
