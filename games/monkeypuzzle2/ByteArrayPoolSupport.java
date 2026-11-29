@@ -149,7 +149,7 @@ final class ByteArrayPoolSupport {
         }
         tj.b(653);
         if (DiskCacheWorker.field_i >= 150) {
-          ki.field_H.drawWithOpacity(15 + var3, var4 + 10, var5);
+          PuzzlePiece.field_H.drawWithOpacity(15 + var3, var4 + 10, var5);
         } else {
           EditableTextField.field_H.drawHalfSize(var3, var4);
         }

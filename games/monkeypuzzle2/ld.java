@@ -49,7 +49,7 @@ final class ld {
         }
     }
 
-    final static boolean a(rb param0, int param1, rb param2) {
+    final static boolean a(SocialContactEntry param0, int param1, SocialContactEntry param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

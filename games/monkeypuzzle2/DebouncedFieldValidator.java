@@ -8,7 +8,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     static Sprite field_d;
     static int[] field_c;
     static String field_b;
-    static hj field_f;
+    static MonkeyPuzzleGame field_f;
 
     public final na getValidationStatus(boolean param0) {
         if (this.hasMissingInput(true)) {

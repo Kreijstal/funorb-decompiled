@@ -81,7 +81,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           } else {
             if (this.field_G != param4) {
               if (param4 == this.field_B) {
-                il.a(true);
+                PuzzlePieceConnection.a(true);
               }
             } else {
               IterableNodeHashTable.a(0);

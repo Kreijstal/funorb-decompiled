@@ -114,7 +114,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         }
     }
 
-    final static void b(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawBeveledWidgetBorder(int param0, int param1, int param2, int param3, int param4) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         int var5_int = 0;
@@ -161,7 +161,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         int stackIn_24_0 = 0;
         int stackIn_30_0 = 0;
         RuntimeException decompiledCaughtException = null;
-        ki var1 = null;
+        PuzzlePiece var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
         int var4 = 0;
@@ -171,7 +171,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         int var9 = 0;
         var9 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var1 = (ki) (ok.field_a.beginBackward((byte) -117));
+          var1 = (PuzzlePiece) (ok.field_a.beginBackward((byte) -117));
           if (param0 != -93) {
             field_A = (MouseWheelInput) null;
           }
@@ -211,7 +211,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                 }
               }
             }
-            var1 = (ki) (ok.field_a.nextBackward((byte) 63));
+            var1 = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -259,36 +259,36 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         int stackIn_67_0 = 0;
         int stackIn_76_0 = 0;
         RuntimeException decompiledCaughtException = null;
-        ki var1 = null;
+        PuzzlePiece var1 = null;
         int var1_int = 0;
         RuntimeException var1_ref = null;
         int var2 = 0;
         int var3 = 0;
-        ki var4 = null;
+        PuzzlePiece var4 = null;
         int var5_int = 0;
-        il var5 = null;
+        PuzzlePieceConnection var5 = null;
         dl var6 = null;
         dl var7 = null;
         int var8 = 0;
         int var9 = 0;
-        ki var10 = null;
+        PuzzlePiece var10 = null;
         Object var11 = null;
         int var11_int = 0;
-        ki var11_ref = null;
+        PuzzlePiece var11_ref = null;
         int var12 = 0;
-        ki var13 = null;
-        ki var14 = null;
-        ki var15 = null;
+        PuzzlePiece var13 = null;
+        PuzzlePiece var14 = null;
+        PuzzlePiece var15 = null;
         int var16 = 0;
         Object var17 = null;
-        ki var17_ref = null;
-        ki var18 = null;
-        ki var11_refLifetime1;
-        ki var13Lifetime1;
-        ki var14Lifetime1;
-        ki var15Lifetime1;
-        ki var14Lifetime2;
-        ki var14Lifetime1Lifetime1;
+        PuzzlePiece var17_ref = null;
+        PuzzlePiece var18 = null;
+        PuzzlePiece var11_refLifetime1;
+        PuzzlePiece var13Lifetime1;
+        PuzzlePiece var14Lifetime1;
+        PuzzlePiece var15Lifetime1;
+        PuzzlePiece var14Lifetime2;
+        PuzzlePiece var14Lifetime1Lifetime1;
         int var5_intLifetime1;
         int var5_intLifetime2;
         int var12Lifetime1;
@@ -297,7 +297,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         var11 = null;
         var16 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var1 = (ki) (hd.field_u.beginBackward((byte) -117));
+          var1 = (PuzzlePiece) (hd.field_u.beginBackward((byte) -117));
           while (var1 != null) {
             if (var1.field_t == ok.field_a) {
               var1.c((byte) -94);
@@ -314,7 +314,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
               }
             }
             var1.field_t = null;
-            var1 = (ki) (hd.field_u.nextBackward((byte) 63));
+            var1 = (PuzzlePiece) (hd.field_u.nextBackward((byte) 63));
           }
           var1_int = 0;
           var2 = 0;
@@ -322,7 +322,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
             return;
           }
           var3 = 0;
-          var4 = (ki) (ok.field_a.beginBackward((byte) -117));
+          var4 = (PuzzlePiece) (ok.field_a.beginBackward((byte) -117));
           while (null != var4) {
             if (var4.field_t != null) {
               boolean decompiledFrameCompleted8 = true;
@@ -368,16 +368,16 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                 while (true) {
                   if (var5_intLifetime2 >= var4.field_m) {
                     for (var5_intLifetime2 = 0; var4.field_m > var5_intLifetime2; var5_intLifetime2++) {
-                      var4.field_o[var5_intLifetime2].a(true, var4);
+                      var4.field_o[var5_intLifetime2].removeNeighbor(true, var4);
                     }
-                    var5 = (il) (ArchiveProvider.field_a.beginBackward((byte) -117));
+                    var5 = (PuzzlePieceConnection) (ArchiveProvider.field_a.beginBackward((byte) -117));
                     while (var5 != null) {
                       if (var5.field_j == var4 ||
                         var4 == var5.field_i) {
                         var5.unlink(-19822);
                         AccountFormTextValue.field_b.addFirst(-8212, var5);
                       }
-                      var5 = (il) (ArchiveProvider.field_a.nextBackward((byte) 63));
+                      var5 = (PuzzlePieceConnection) (ArchiveProvider.field_a.nextBackward((byte) 63));
                     }
                     var4.field_E = true;
                     var4.field_m = 0;
@@ -393,7 +393,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                       break;
                     }
                     var4.field_n = 1;
-                    gb.field_o = gb.field_o - 1;
+                    VineDistanceConstraint.field_o = VineDistanceConstraint.field_o - 1;
                     NetworkArchiveRequest.b((byte) -19);
                     decompiledFrameCompleted7 = false;
                     break;
@@ -404,7 +404,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                   var8 = 1;
                   var9 = 1;
                   while (true) {
-                    var17_ref = (ki) (var6.a((byte) -120));
+                    var17_ref = (PuzzlePiece) (var6.a((byte) -120));
                     if (var17_ref != null) {
                       if (var17_ref.field_q <= var4.field_q) {
                         stackIn_55_0 = (var17_ref.field_w != 4) ? 1 : 0;
@@ -438,22 +438,22 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                           boolean decompiledFrameCompleted5 = true;
                           var18 = var17_ref.field_o[var13_int];
                           if (hd.field_u != var18.field_t) {
-                            var15 = (ki) (var7.a(true));
+                            var15 = (PuzzlePiece) (var7.a(true));
                             while (var15 != null) {
                               if (var18 == var15) {
                                 decompiledFrameCompleted6 = false;
                                 break;
                               }
-                              var15 = (ki) (var7.c((byte) -75));
+                              var15 = (PuzzlePiece) (var7.c((byte) -75));
                             }
                             if (decompiledFrameCompleted6) {
-                              var15Lifetime1 = (ki) (var6.a(true));
+                              var15Lifetime1 = (PuzzlePiece) (var6.a(true));
                               while (var15Lifetime1 != null) {
                                 if (var18 == var15Lifetime1) {
                                   decompiledFrameCompleted5 = false;
                                   break;
                                 }
-                                var15Lifetime1 = (ki) (var6.c((byte) -75));
+                                var15Lifetime1 = (PuzzlePiece) (var6.c((byte) -75));
                               }
                               if (decompiledFrameCompleted5) {
                                 var6.a(-122, var18);
@@ -477,14 +477,14 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                   regionExit1: {
                     boolean decompiledFrameCompleted4 = true;
                     if (var8 != 0) {
-                      var10 = (ki) (var7.a((byte) -120));
+                      var10 = (PuzzlePiece) (var7.a((byte) -120));
                       while (var10 != null) {
                         if (!var10.field_A) {
                           var3++;
                           var10.field_A = true;
                         }
                         var10.field_t = hd.field_u;
-                        var10 = (ki) (var7.a((byte) -120));
+                        var10 = (PuzzlePiece) (var7.a((byte) -120));
                       }
                       decompiledFrameRemainder0 = (var9 != 0);
                       if (decompiledFrameRemainder0) {
@@ -492,7 +492,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                         var6.a(-124, var4.field_o[var5_intLifetime2]);
                         var10 = var4.field_o[var5_intLifetime2];
                         while (true) {
-                          var11_ref = (ki) (var6.a((byte) -120));
+                          var11_ref = (PuzzlePiece) (var6.a((byte) -120));
                           if (var11_ref == null) {
                             decompiledFrameCompleted4 = false;
                             break;
@@ -512,22 +512,22 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                               var11_ref.field_m = var11_ref.field_m - 1;
                             } else {
                               if (hd.field_u != var13.field_t) {
-                                var14 = (ki) (var7.a(true));
+                                var14 = (PuzzlePiece) (var7.a(true));
                                 while (var14 != null) {
                                   if (var14 == var13) {
                                     decompiledFrameCompleted3 = false;
                                     break;
                                   }
-                                  var14 = (ki) (var7.c((byte) -75));
+                                  var14 = (PuzzlePiece) (var7.c((byte) -75));
                                 }
                                 if (decompiledFrameCompleted3) {
-                                  var14Lifetime2 = (ki) (var6.a(true));
+                                  var14Lifetime2 = (PuzzlePiece) (var6.a(true));
                                   while (var14Lifetime2 != null) {
                                     if (var13 == var14Lifetime2) {
                                       decompiledFrameCompleted2 = false;
                                       break;
                                     }
-                                    var14Lifetime2 = (ki) (var6.c((byte) -75));
+                                    var14Lifetime2 = (PuzzlePiece) (var6.c((byte) -75));
                                   }
                                   if (decompiledFrameCompleted2) {
                                     var6.a(-107, var13);
@@ -546,7 +546,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                       var6.a(-124, var4.field_o[var5_intLifetime2]);
                       var10 = var4.field_o[var5_intLifetime2];
                       while (true) {
-                        var11_refLifetime1 = (ki) (var6.a((byte) -120));
+                        var11_refLifetime1 = (PuzzlePiece) (var6.a((byte) -120));
                         if (var11_refLifetime1 == null) {
                           break;
                         }
@@ -567,7 +567,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                             scanLoop2: while (true) {
                               var12Lifetime1Lifetime1++;
                               while (var12Lifetime1Lifetime1 >= var11_refLifetime1.field_m) {
-                                var11_refLifetime1 = (ki) (var6.a((byte) -120));
+                                var11_refLifetime1 = (PuzzlePiece) (var6.a((byte) -120));
                                 if (var11_refLifetime1 == null) {
                                   break regionExit1;
                                 }
@@ -584,19 +584,19 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                               if (hd.field_u == var13Lifetime1.field_t) {
                                 continue;
                               }
-                              var14Lifetime1 = (ki) (var7.a(true));
+                              var14Lifetime1 = (PuzzlePiece) (var7.a(true));
                               while (var14Lifetime1 != null) {
                                 if (var14Lifetime1 == var13Lifetime1) {
                                   continue scanLoop2;
                                 }
-                                var14Lifetime1 = (ki) (var7.c((byte) -75));
+                                var14Lifetime1 = (PuzzlePiece) (var7.c((byte) -75));
                               }
-                              var14Lifetime1 = (ki) (var6.a(true));
+                              var14Lifetime1 = (PuzzlePiece) (var6.a(true));
                               while (var14Lifetime1 != null) {
                                 if (var13Lifetime1 == var14Lifetime1) {
                                   continue scanLoop2;
                                 }
-                                var14Lifetime1 = (ki) (var6.c((byte) -75));
+                                var14Lifetime1 = (PuzzlePiece) (var6.c((byte) -75));
                               }
                               var6.a(-107, var13Lifetime1);
                             }
@@ -606,22 +606,22 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                           boolean decompiledFrameCompleted1 = true;
                           boolean decompiledFrameCompleted0 = true;
                           if (hd.field_u != var13Lifetime1.field_t) {
-                            var14Lifetime1Lifetime1 = (ki) (var7.a(true));
+                            var14Lifetime1Lifetime1 = (PuzzlePiece) (var7.a(true));
                             while (var14Lifetime1Lifetime1 != null) {
                               if (var14Lifetime1Lifetime1 == var13Lifetime1) {
                                 decompiledFrameCompleted1 = false;
                                 break;
                               }
-                              var14Lifetime1Lifetime1 = (ki) (var7.c((byte) -75));
+                              var14Lifetime1Lifetime1 = (PuzzlePiece) (var7.c((byte) -75));
                             }
                             if (decompiledFrameCompleted1) {
-                              var14Lifetime1Lifetime1 = (ki) (var6.a(true));
+                              var14Lifetime1Lifetime1 = (PuzzlePiece) (var6.a(true));
                               while (var14Lifetime1Lifetime1 != null) {
                                 if (var13Lifetime1 == var14Lifetime1Lifetime1) {
                                   decompiledFrameCompleted0 = false;
                                   break;
                                 }
-                                var14Lifetime1Lifetime1 = (ki) (var6.c((byte) -75));
+                                var14Lifetime1Lifetime1 = (PuzzlePiece) (var6.c((byte) -75));
                               }
                               if (decompiledFrameCompleted0) {
                                 var6.a(-107, var13Lifetime1);
@@ -631,7 +631,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                           while (true) {
                             var12Lifetime1Lifetime1++;
                             while (var12Lifetime1Lifetime1 >= var11_refLifetime1.field_m) {
-                              var11_refLifetime1 = (ki) (var6.a((byte) -120));
+                              var11_refLifetime1 = (PuzzlePiece) (var6.a((byte) -120));
                               if (var11_refLifetime1 == null) {
                                 break regionExit1;
                               }
@@ -666,7 +666,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
               }
               var4.field_t = null;
             }
-            var4 = (ki) (ok.field_a.nextBackward((byte) 63));
+            var4 = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
           }
           if (var1_int == 0) {
             if (RasterBufferAndIntroSupport.field_a) {
@@ -678,32 +678,32 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
               IterableNodeHashTable.field_e = 0;
               ek.field_b = ek.field_b + 1;
               if (var3 >= 30) {
-                e.a(253, (byte) 40, 2);
+                e.unlockAchievement(253, (byte) 40, 2);
               }
             } else {
               IterableNodeHashTable.field_e = IterableNodeHashTable.field_e + 1;
               ek.field_b = 0;
               if (var3 > 10) {
-                e.a(248, (byte) 40, 7);
+                e.unlockAchievement(248, (byte) 40, 7);
               }
               if (15 < var3) {
-                e.a(247, (byte) 40, 8);
+                e.unlockAchievement(247, (byte) 40, 8);
               }
               if (var3 > 20) {
-                e.a(246, (byte) 40, 9);
+                e.unlockAchievement(246, (byte) 40, 9);
               }
             }
             if (4 <= IterableNodeHashTable.field_e) {
-              e.a(252, (byte) 40, 3);
+              e.unlockAchievement(252, (byte) 40, 3);
             }
             if (IterableNodeHashTable.field_e >= 5) {
-              e.a(251, (byte) 40, 4);
+              e.unlockAchievement(251, (byte) 40, 4);
             }
             if (IterableNodeHashTable.field_e >= 6) {
-              e.a(250, (byte) 40, 5);
+              e.unlockAchievement(250, (byte) 40, 5);
             }
             if (ek.field_b >= 50) {
-              e.a(249, (byte) 40, 6);
+              e.unlockAchievement(249, (byte) 40, 6);
             }
           }
           return;

@@ -16,16 +16,16 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         return "</col></u>";
     }
 
-    final static rb a(String param0, int param1) {
+    final static SocialContactEntry a(String param0, int param1) {
         String var2 = null;
-        rb var3 = null;
+        SocialContactEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         String var6 = null;
         CharSequence var7 = null;
         CharSequence var8 = null;
         Object stackIn_3_0 = null;
-        rb stackIn_17_0 = null;
+        SocialContactEntry stackIn_17_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -35,7 +35,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         try {
           if (null == ah.field_b) {
             stackIn_3_0 = null;
-            return (rb) (stackIn_3_0);
+            return (SocialContactEntry) (stackIn_3_0);
           }
           var7 = (CharSequence) ((Object) param0);
           var2 = BoundedRandomAccessFile.a((byte) 119, var7);
@@ -46,7 +46,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
             var6 = (String) null;
             RegistrationAgreementPane.a((String) null, -90);
           }
-          var3 = (rb) (ah.field_b.a((long)var2.hashCode(), false));
+          var3 = (SocialContactEntry) (ah.field_b.a((long)var2.hashCode(), false));
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_db);
             var4 = BoundedRandomAccessFile.a((byte) 108, var8);
@@ -57,7 +57,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
               stackIn_17_0 = var3;
               return stackIn_17_0;
             }
-            var3 = (rb) (ah.field_b.b(param1 + 1684349273));
+            var3 = (SocialContactEntry) (ah.field_b.b(param1 + 1684349273));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -224,7 +224,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, sj param5, int param6, int param7) {
+    final static void a(int param0, int param1, int param2, int param3, int param4, ModelMesh param5, int param6, int param7) {
         int stackIn_14_0 = 0;
         int[] stackIn_16_0 = null;
         int stackIn_17_1 = 0;
@@ -270,7 +270,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         int var40 = 0;
         int[] var41 = null;
         int var44 = 0;
-        sj var45 = null;
+        ModelMesh var45 = null;
         int[] var50 = null;
         int[] var55 = null;
         byte[] var61 = null;

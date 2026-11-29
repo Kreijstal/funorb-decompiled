@@ -161,7 +161,7 @@ final class SoundCache {
     }
 
     final static void a(int param0) {
-        PcmOutputWorker.a(true, -125, ac.field_c, v.field_b);
+        PcmOutputWorker.a(true, -125, ClientRasterAndVectorSupport.field_c, v.field_b);
         RegistrationAgreementPane.field_F = true;
         if (param0 < 42) {
           field_a = 104;

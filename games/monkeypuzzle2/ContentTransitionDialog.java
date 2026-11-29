@@ -56,7 +56,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     final void resizeCompleted(byte param0) {
         if (param0 != 10) {
           this.replaceContent((byte) 67, (UiWidget) null);
-          if (fl.field_c != this.field_O) {
+          if (VineAndMusicSupport.field_c != this.field_O) {
             this.field_O = IntHashTable.field_c;
             this.field_X = 0;
             this.installContent(this.field_T, 6);
@@ -66,7 +66,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           }
           return;
         }
-        if (fl.field_c != this.field_O) {
+        if (VineAndMusicSupport.field_c != this.field_O) {
           this.field_O = IntHashTable.field_c;
           this.field_X = 0;
           this.installContent(this.field_T, 6);
@@ -88,11 +88,11 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           }
           this.field_T = param1;
           if (q.field_c != this.field_O) {
-            if (this.field_O == fl.field_c) {
+            if (this.field_O == VineAndMusicSupport.field_c) {
               return;
             }
             this.field_X = 0;
-            this.field_O = fl.field_c;
+            this.field_O = VineAndMusicSupport.field_c;
             if (!MonkeyPuzzle2.field_F) {
               return;
             }
@@ -128,7 +128,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           this.snapDialogAnimation(false);
           return super.advanceDialogAnimation(-23913);
         }
-        if (fl.field_c == this.field_O) {
+        if (VineAndMusicSupport.field_c == this.field_O) {
           fieldTemp$4 = this.field_X + 1;
           this.field_X = this.field_X + 1;
           if (fieldTemp$4 != this.field_S) {
@@ -258,7 +258,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
                     }
                     if (var5 >= 2 &&
                       !param1) {
-                      stackIn_31_0 = ac.field_d;
+                      stackIn_31_0 = ClientRasterAndVectorSupport.field_d;
                       return stackIn_31_0;
                     }
                     var6++;
@@ -407,7 +407,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (param0 != -46) {
             field_R = 44;
           }
-          hj.field_L = false;
+          MonkeyPuzzleGame.field_L = false;
           if (null != me.field_f) {
             if (!me.field_f.field_z) {
               return;
@@ -430,7 +430,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               var3_int = 0;
             }
             if (var3_int != 0) {
-              if (hj.field_L) {
+              if (MonkeyPuzzleGame.field_L) {
                 param2 = NineSliceFrame.substituteIndexedPlaceholders(new String[]{param2}, ek.field_c, true);
               }
               if (RegistrationAgreementPane.field_F) {

@@ -62,7 +62,7 @@ final class wi implements WidgetRenderer {
           }
           var6_int = param3 + param1.field_r;
           var7 = param1.field_e + param2;
-          DisplayNameSelectionPanel.b(var6_int, 0, param1.field_p, param1.field_l, var7);
+          DisplayNameSelectionPanel.drawBeveledWidgetBorder(var6_int, 0, param1.field_p, param1.field_l, var7);
           var8 = hk.field_i[1];
           if (param1 instanceof ButtonWidget &&
             ((ButtonWidget) (param1)).field_u) {

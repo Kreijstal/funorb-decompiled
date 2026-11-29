@@ -118,7 +118,7 @@ final class GameAssetsAndSpriteSupport {
           var11 = 10 + var8;
           var20.drawCentred(QuickChatPhraseDefinition.field_m, var6 >> 1, 56, 1, -1);
           var12 = 10;
-          for (var13 = 0; rb.field_hb.length > var13; var13++) {
+          for (var13 = 0; SocialContactEntry.field_hb.length > var13; var13++) {
             boolean decompiledFrameRemainder0 = true;
             if (0 != (1 << var13 & var4) &&
               DraggableWidgetContainer.field_F != var13) {
@@ -181,7 +181,7 @@ final class GameAssetsAndSpriteSupport {
           if (var5 >= 0) {
             var13Lifetime1 = var20.field_D + var20.field_C;
             var14 = 10 + var13Lifetime1;
-            var20.drawCentred(rb.field_hb[var5], 110, var14, 1, 6776679);
+            var20.drawCentred(SocialContactEntry.field_hb[var5], 110, var14, 1, 6776679);
             var14 = var14 + var13Lifetime1;
             stackIn_54_0 = ((1 << var5 & var4) == 0) ? 0 : 1;
             var15 = stackIn_54_0;
@@ -192,7 +192,7 @@ final class GameAssetsAndSpriteSupport {
             }
             var14 = var14 + var13Lifetime1;
             var16 = new String[16];
-            var17Lifetime1 = var20.wrapText(ki.field_r[var5], new int[]{191}, var16);
+            var17Lifetime1 = var20.wrapText(PuzzlePiece.field_r[var5], new int[]{191}, var16);
             for (var18 = 0; var18 < var17Lifetime1; var18++) {
               var20.drawString(var16[var18], 15, var14, 1, -1);
               var14 = var14 + var13Lifetime1;
@@ -215,7 +215,7 @@ final class GameAssetsAndSpriteSupport {
               RichTextLayout.field_r.drawParagraph(el.field_c, 20, 15, -40 + ke.field_f[1].field_k, ke.field_f[1].field_j - 40, 9330743, -1, 1, 1, 0);
             }
           }
-          ac.field_a.setAsRasterTarget((byte) 109);
+          ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 109);
           var13Lifetime2 = param1 * var7 / 20;
           if (var13Lifetime2 > var7) {
             var13Lifetime2 = var7;

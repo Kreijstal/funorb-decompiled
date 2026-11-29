@@ -44,26 +44,26 @@ final class jc {
         }
     }
 
-    final static void a(ki param0, byte param1, ki param2) {
+    final static void a(PuzzlePiece param0, byte param1, PuzzlePiece param2) {
         int var3_int = 0;
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int fieldTemp$2 = 0;
         int fieldTemp$3 = 0;
-        ki stackIn_19_0 = null;
-        ki stackIn_19_1 = null;
+        PuzzlePiece stackIn_19_0 = null;
+        PuzzlePiece stackIn_19_1 = null;
         RuntimeException stackIn_48_0 = null;
         StringBuilder stackIn_48_1 = null;
         String stackIn_49_2 = null;
         StringBuilder stackIn_51_1 = null;
         String stackIn_52_2 = null;
         RuntimeException decompiledCaughtException = null;
-        ki[] var3 = null;
-        il var3_ref = null;
+        PuzzlePiece[] var3 = null;
+        PuzzlePieceConnection var3_ref = null;
         RuntimeException var3_ref2 = null;
         int var4 = 0;
-        ki[] var5 = null;
-        il var6 = null;
+        PuzzlePiece[] var5 = null;
+        PuzzlePieceConnection var6 = null;
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           for (var3_int = 0; var3_int < param2.field_m; var3_int++) {
@@ -85,14 +85,14 @@ final class jc {
             }
             if (param0.field_w == 4 &&
               param0.field_o.length == param0.field_m) {
-              var5 = new ki[param0.field_m + 6];
+              var5 = new PuzzlePiece[param0.field_m + 6];
               var3 = var5;
               ArrayBlockSupport.copyObjectRange(param0.field_o, 0, var5, 0, param0.field_m);
               param0.field_o = var3;
             }
             if (param2.field_w == 5) {
-              stackIn_19_0 = (ki) (param0);
-              stackIn_19_1 = (ki) (param2);
+              stackIn_19_0 = (PuzzlePiece) (param0);
+              stackIn_19_1 = (PuzzlePiece) (param2);
               stackIn_19_0.field_p = stackIn_19_1.field_l;
             }
             fieldTemp$0 = param2.field_m;
@@ -118,11 +118,11 @@ final class jc {
             param0.field_m = param0.field_m + 1;
             param0.field_o[fieldTemp$3] = param2;
             if (!AccountFormTextValue.field_b.isEmpty(11253)) {
-              var6 = (il) (AccountFormTextValue.field_b.removeLast(4011));
+              var6 = (PuzzlePieceConnection) (AccountFormTextValue.field_b.removeLast(4011));
               var3_ref = var6;
-              var6.a(-1, param2, 32.0f, param0);
+              var6.setConnectedPieces(-1, param2, 32.0f, param0);
             } else {
-              var3_ref = new il(param2, param0, 32.0f);
+              var3_ref = new PuzzlePieceConnection(param2, param0, 32.0f);
             }
             ArchiveProvider.field_a.addFirst(-8212, var3_ref);
             if (param0.field_w == 0) {
@@ -177,8 +177,8 @@ final class jc {
     }
 
     final static void b(int param0) {
-        if (re.field_e > 32) {
-          qb.a(256, -32 + re.field_e);
+        if (DistortionFalloffTables.field_e > 32) {
+          qb.a(256, -32 + DistortionFalloffTables.field_e);
         } else {
           qb.a(256, 0);
         }

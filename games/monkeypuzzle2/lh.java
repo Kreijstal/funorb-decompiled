@@ -36,7 +36,7 @@ final class lh {
           ButtonWidget.field_z = (BitmapFont) ((Object) GameSocketAndFontSupport.loadCoverageBitmapFontByName("commonui", param0, -99, param1, "arezzo14"));
           IntrusiveDeque.field_c = (BitmapFont) ((Object) GameSocketAndFontSupport.loadCoverageBitmapFontByName("commonui", param0, -75, param1, "arezzo14bold"));
           var18 = new Sprite(param2.getFileByName("", "button.gif", -128), (java.awt.Component) ((Object) IntHashTable.field_e));
-          PasswordValidator.a("commonui", param1, (byte) 118, "dropdown");
+          PasswordValidator.loadFirstIndexedSpriteByName("commonui", param1, (byte) 118, "dropdown");
           var5 = DiskCacheWorker.loadIndexedSpriteFramesByName("commonui", "screen_options", param1, false);
           vj.field_d = new IndexedSprite[4];
           DropTargetWidgetContainer.field_D = new IndexedSprite[4];

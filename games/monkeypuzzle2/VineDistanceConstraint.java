@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gb extends IntrusiveNode {
+final class VineDistanceConstraint extends IntrusiveNode {
     static int field_o;
     private boolean field_m;
-    private wg field_k;
-    private wg field_e;
+    private VineParticle field_k;
+    private VineParticle field_e;
     static String field_n;
     private float[] field_g;
     static int field_i;
@@ -26,7 +26,7 @@ final class gb extends IntrusiveNode {
         return 1;
     }
 
-    final static void a(int param0) {
+    final static void clearDecodedSpriteBuffers(int param0) {
         LoginCredentialKind.field_d = null;
         if (param0 >= -41) {
           return;
@@ -38,29 +38,29 @@ final class gb extends IntrusiveNode {
         GameSocketAndFontSupport.field_b = (byte[][]) null;
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean pollVariableLengthPacket(boolean param0) {
         if (TextAccountCredentials.field_f == -1) {
-          if (!hj.a(1, true)) {
+          if (!MonkeyPuzzleGame.pollIncomingBytes(1, true)) {
             return false;
           }
           TextAccountCredentials.field_f = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
           MonkeyPuzzle2.field_D.position = 0;
         }
         if (-2 == TextAccountCredentials.field_f) {
-          if (!hj.a(2, true)) {
+          if (!MonkeyPuzzleGame.pollIncomingBytes(2, true)) {
             return false;
           }
           TextAccountCredentials.field_f = MonkeyPuzzle2.field_D.readUnsignedShort(17277);
           MonkeyPuzzle2.field_D.position = 0;
         }
         if (param0) {
-          return hj.a(TextAccountCredentials.field_f, param0);
+          return MonkeyPuzzleGame.pollIncomingBytes(TextAccountCredentials.field_f, param0);
         }
         field_i = 83;
-        return hj.a(TextAccountCredentials.field_f, param0);
+        return MonkeyPuzzleGame.pollIncomingBytes(TextAccountCredentials.field_f, param0);
     }
 
-    final void c(byte param0) {
+    final void satisfyDistanceConstraint(byte param0) {
         float[] var8 = null;
         float[] var6 = null;
         float[] var4 = null;
@@ -79,47 +79,47 @@ final class gb extends IntrusiveNode {
         float var3Lifetime1;
         if (param0 == 122) {
           if (!this.field_m) {
-            var8 = ac.a(this.field_k.field_e, 123, this.field_e.field_e);
+            var8 = ClientRasterAndVectorSupport.subtractVectors(this.field_k.field_e, 123, this.field_e.field_e);
             var6 = var8;
             var4 = var6;
             var2 = var4;
-            var3 = wg.a(var8, (byte) 115);
-            DropTargetWidgetContainer.a(this.field_l / (var3 + this.field_l) - 0.5f, var8, 107);
+            var3 = VineParticle.squaredVectorLength(var8, (byte) 115);
+            DropTargetWidgetContainer.scaleVectorInPlace(this.field_l / (var3 + this.field_l) - 0.5f, var8, 107);
             LabeledWidgetContainer.a(this.field_k.field_e, (byte) -126, var8);
-            TextFieldValidator.a(this.field_e.field_e, -74, var8);
+            TextFieldValidator.addVectorInPlace(this.field_e.field_e, -74, var8);
           } else {
-            var9 = ac.a(this.field_k.field_e, 114, this.field_g);
+            var9 = ClientRasterAndVectorSupport.subtractVectors(this.field_k.field_e, 114, this.field_g);
             var7 = var9;
             var5 = var7;
             var2 = var5;
-            var3 = wg.a(var9, (byte) 120);
-            DropTargetWidgetContainer.a((-0.5f + this.field_l / (this.field_l + var3)) * 2.0f, var9, 126);
+            var3 = VineParticle.squaredVectorLength(var9, (byte) 120);
+            DropTargetWidgetContainer.scaleVectorInPlace((-0.5f + this.field_l / (this.field_l + var3)) * 2.0f, var9, 126);
             LabeledWidgetContainer.a(this.field_k.field_e, (byte) -125, var9);
           }
           return;
         }
-        this.field_k = (wg) null;
+        this.field_k = (VineParticle) null;
         if (!this.field_m) {
-          var8Lifetime1 = ac.a(this.field_k.field_e, 123, this.field_e.field_e);
+          var8Lifetime1 = ClientRasterAndVectorSupport.subtractVectors(this.field_k.field_e, 123, this.field_e.field_e);
           var6Lifetime1 = var8Lifetime1;
           var4Lifetime1 = var6Lifetime1;
           var2Lifetime1 = var4Lifetime1;
-          var3Lifetime1 = wg.a(var8Lifetime1, (byte) 115);
-          DropTargetWidgetContainer.a(this.field_l / (var3Lifetime1 + this.field_l) - 0.5f, var8Lifetime1, 107);
+          var3Lifetime1 = VineParticle.squaredVectorLength(var8Lifetime1, (byte) 115);
+          DropTargetWidgetContainer.scaleVectorInPlace(this.field_l / (var3Lifetime1 + this.field_l) - 0.5f, var8Lifetime1, 107);
           LabeledWidgetContainer.a(this.field_k.field_e, (byte) -126, var8Lifetime1);
-          TextFieldValidator.a(this.field_e.field_e, -74, var8Lifetime1);
+          TextFieldValidator.addVectorInPlace(this.field_e.field_e, -74, var8Lifetime1);
         } else {
-          var9Lifetime1 = ac.a(this.field_k.field_e, 114, this.field_g);
+          var9Lifetime1 = ClientRasterAndVectorSupport.subtractVectors(this.field_k.field_e, 114, this.field_g);
           var7Lifetime1 = var9Lifetime1;
           var5Lifetime1 = var7Lifetime1;
           var2Lifetime1 = var5Lifetime1;
-          var3Lifetime1 = wg.a(var9Lifetime1, (byte) 120);
-          DropTargetWidgetContainer.a((-0.5f + this.field_l / (this.field_l + var3Lifetime1)) * 2.0f, var9Lifetime1, 126);
+          var3Lifetime1 = VineParticle.squaredVectorLength(var9Lifetime1, (byte) 120);
+          DropTargetWidgetContainer.scaleVectorInPlace((-0.5f + this.field_l / (this.field_l + var3Lifetime1)) * 2.0f, var9Lifetime1, 126);
           LabeledWidgetContainer.a(this.field_k.field_e, (byte) -125, var9Lifetime1);
         }
     }
 
-    gb(wg param0, wg param1, float param2) {
+    VineDistanceConstraint(VineParticle param0, VineParticle param1, float param2) {
         this.field_g = new float[2];
         try {
           this.field_e = param1;
@@ -131,7 +131,7 @@ final class gb extends IntrusiveNode {
         }
     }
 
-    gb(wg param0, float param1, float param2, float param3) {
+    VineDistanceConstraint(VineParticle param0, float param1, float param2, float param3) {
         this.field_g = new float[2];
         try {
           this.field_m = true;
@@ -144,11 +144,11 @@ final class gb extends IntrusiveNode {
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearVineSupportReferences(byte param0) {
         field_h = null;
         field_n = null;
         if (param0 > -79) {
-          gb.a(33);
+          VineDistanceConstraint.clearDecodedSpriteBuffers(33);
         }
     }
 

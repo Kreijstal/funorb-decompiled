@@ -23,13 +23,13 @@ final class qb {
         RuntimeException var2_ref = null;
         var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          re.field_e = param1;
+          DistortionFalloffTables.field_e = param1;
           var2 = (hk) (bd.field_c.beginBackward((byte) -117));
           while (var2 != null) {
             if (!var2.field_h.isLinked(-3548)) {
               var2.unlink(param0 - 20078);
             } else {
-              var2.field_g.setVolume(re.field_e * var2.field_j / 256);
+              var2.field_g.setVolume(DistortionFalloffTables.field_e * var2.field_j / 256);
             }
             var2 = (hk) (bd.field_c.nextBackward((byte) 63));
           }

@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class hj {
+final class MonkeyPuzzleGame {
     static BufferedRandomAccessFile field_D;
     int field_k;
     int field_P;
@@ -70,7 +70,7 @@ final class hj {
     private int field_X;
     private int field_kb;
 
-    private final int a(int param0, int param1, int param2) {
+    private final int getBouncingBannerY(int param0, int param1, int param2) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -102,7 +102,7 @@ final class hj {
         }
     }
 
-    private final void f(int param0) {
+    private final void perturbGeckoHeading(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
@@ -125,12 +125,12 @@ final class hj {
         }
     }
 
-    final void d(int param0) {
+    final void enterLossSequence(int param0) {
         try {
           int var2_int = 6 / ((param0 + 69) / 45);
           this.field_jb = 13;
           if (!ok.a(false)) {
-            this.c((byte) 25);
+            this.submitScoreIfEligible((byte) 25);
           }
           this.field_u = 5;
           this.field_Y = 0;
@@ -140,7 +140,7 @@ final class hj {
         }
     }
 
-    private final void e(int param0) {
+    private final void updateWaterDistortionPalette(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -183,7 +183,7 @@ final class hj {
         }
     }
 
-    final void a(int param0) {
+    final void updateScoreText(int param0) {
         StringBuilder discarded$0 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -194,7 +194,7 @@ final class hj {
           this.field_j.setLength(0);
           discarded$0 = this.field_j.append(Integer.toString(this.field_A));
           if (param0 != -19921) {
-            this.i(-97);
+            this.updateUpcomingPiecePreviews(-97);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -204,14 +204,14 @@ final class hj {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    private final void drawClippedWaterHighlight(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var7_int = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var7 = null;
         int var8 = 0;
         try {
           if (param0 != 30717) {
-            this.b((byte) 65);
+            this.playCurrentLevelMusic((byte) 65);
           }
           var7_int = param3 + this.field_O;
           if (param1 + param2 >= var7_int) {
@@ -239,10 +239,10 @@ final class hj {
         }
     }
 
-    private final void b(byte param0) {
+    private final void playCurrentLevelMusic(byte param0) {
         try {
           if (param0 >= -36) {
-            this.i(34);
+            this.updateUpcomingPiecePreviews(34);
           }
           IntHashTable.a(TextLayout.field_a, 112);
         } catch (RuntimeException runtimeException) {
@@ -250,7 +250,7 @@ final class hj {
         }
     }
 
-    private final void a(byte param0) {
+    private final void advanceLauncherTransition(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
@@ -274,7 +274,7 @@ final class hj {
         }
     }
 
-    private final void g(int param0) {
+    private final void beginUpcomingPieceTransition(int param0) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -282,7 +282,7 @@ final class hj {
         var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           if (param0 != 13816) {
-            this.c((byte) -114);
+            this.submitScoreIfEligible((byte) -114);
           }
           for (var2_int = 0; var2_int < 5; var2_int++) {
             this.field_gb[var2_int] = false;
@@ -296,7 +296,7 @@ final class hj {
         }
     }
 
-    final void c(byte param0) {
+    final void submitScoreIfEligible(byte param0) {
         try {
           if (this.field_A > 0 &&
             !this.field_o &&
@@ -309,7 +309,7 @@ final class hj {
         }
     }
 
-    private final void i(int param0) {
+    private final void updateUpcomingPiecePreviews(int param0) {
         int var2_int = 0;
         int dupTemp$0 = 0;
         int dupTemp$1 = 0;
@@ -351,10 +351,10 @@ final class hj {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearClientSeedFileReference(int param0) {
         try {
           if (param0 != 1903697041) {
-            hj.createAccountSuccessResultWithIntGuard(-29, false);
+            MonkeyPuzzleGame.createAccountSuccessResultWithIntGuard(-29, false);
           }
           field_D = null;
         } catch (RuntimeException runtimeException) {
@@ -386,7 +386,7 @@ final class hj {
         }
     }
 
-    private final void h(int param0) {
+    private final void updateBirdAnimation(int param0) {
         float var2_float = 0.0f;
         int stackIn_10_1 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -401,7 +401,7 @@ final class hj {
           }
           var2_float = (float)this.field_eb / 200.0f;
           if (param0 != 340) {
-            this.c((byte) 81);
+            this.submitScoreIfEligible((byte) 81);
           }
           if (var2_float >= 1.0f) {
             this.field_eb = 0;
@@ -427,7 +427,7 @@ final class hj {
         }
     }
 
-    private final void a(boolean param0) {
+    private final void selectPostGameMenu(boolean param0) {
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -460,7 +460,7 @@ final class hj {
         }
     }
 
-    final static boolean a(int param0, boolean param1) {
+    final static boolean pollIncomingBytes(int param0, boolean param1) {
         try {
           Throwable decompiledCaughtException = null;
           int var2_int = 0;
@@ -514,7 +514,7 @@ final class hj {
         }
     }
 
-    private final void d(byte param0) {
+    private final void updateGeckoMovement(byte param0) {
         RuntimeException decompiledCaughtException = null;
         float var2_float = 0.0f;
         RuntimeException var2 = null;
@@ -524,11 +524,11 @@ final class hj {
         try {
           if (Math.random() > 0.9) {
             this.field_hb = pf.a((byte) 54, 2);
-            this.f(120);
+            this.perturbGeckoHeading(120);
           }
           this.field_V = false;
           if (param0 != 56) {
-            this.a(true);
+            this.selectPostGameMenu(true);
           }
           if (this.field_hb != 0) {
             var2_float = 3.1415927410125732f;
@@ -540,23 +540,23 @@ final class hj {
           if (69.0f < this.field_B) {
             this.field_B = 69.0f;
             this.field_V = false;
-            this.f(120);
+            this.perturbGeckoHeading(120);
           } else {
             if (this.field_B < 0.0f) {
               this.field_B = 0.0f;
               this.field_V = false;
-              this.f(120);
+              this.perturbGeckoHeading(120);
             }
           }
           if (this.field_Z < 0.0f) {
             this.field_V = false;
             this.field_Z = 0.0f;
-            this.f(120);
+            this.perturbGeckoHeading(120);
           } else {
             if (480.0f < this.field_Z) {
               this.field_V = false;
               this.field_Z = 480.0f;
-              this.f(120);
+              this.perturbGeckoHeading(120);
             }
           }
           return;
@@ -567,7 +567,7 @@ final class hj {
         }
     }
 
-    final void e(byte param0) {
+    final void tickGameplay(byte param0) {
         int fieldTemp$6 = 0;
         int fieldTemp$7 = 0;
         int fieldTemp$8 = 0;
@@ -592,7 +592,7 @@ final class hj {
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
-        ki var9_ref_ki = null;
+        PuzzlePiece var9_ref_ki = null;
         double var9_double = 0.0;
         int var10 = 0;
         int var11 = 0;
@@ -612,7 +612,7 @@ final class hj {
         try {
           if (0 != LoginCredentials.field_d &&
             13 == this.field_jb) {
-            this.a(false);
+            this.selectPostGameMenu(false);
             ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].c((byte) -87);
             ej.field_b = 0;
             return;
@@ -711,7 +711,7 @@ final class hj {
               if (13 != this.field_jb) {
                 Bzip2State.field_f = 1;
               } else {
-                this.a(false);
+                this.selectPostGameMenu(false);
               }
               ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].c((byte) 73);
               ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].a(false, false);
@@ -752,9 +752,9 @@ final class hj {
                 this.field_M = 320;
                 this.field_k = 480;
                 this.field_O = -14 + this.field_k;
-                DiskCacheWorker.b(0);
+                DiskCacheWorker.resetLevelObjects(0);
                 IterableNodeHashTable.field_c = IterableNodeHashTable.field_c - 1;
-                rb.a(IterableNodeHashTable.field_c, (byte) -58);
+                SocialContactEntry.loadPuzzleLevel(IterableNodeHashTable.field_c, (byte) -58);
                 this.field_o = true;
               }
               if (DropTargetWidgetContainer.field_H == 36) {
@@ -771,9 +771,9 @@ final class hj {
                 this.field_M = 320;
                 this.field_k = 480;
                 this.field_O = -14 + this.field_k;
-                DiskCacheWorker.b(0);
+                DiskCacheWorker.resetLevelObjects(0);
                 IterableNodeHashTable.field_c = IterableNodeHashTable.field_c + 1;
-                rb.a(IterableNodeHashTable.field_c, (byte) -58);
+                SocialContactEntry.loadPuzzleLevel(IterableNodeHashTable.field_c, (byte) -58);
                 this.field_o = true;
               }
               if (DropTargetWidgetContainer.field_H == 33) {
@@ -805,26 +805,26 @@ final class hj {
           if (ClientStartupAndDialogSupport.field_d >= 2 &&
             dl.field_c[48]) {
             this.field_o = true;
-            e.a(255, (byte) 40, 0);
+            e.unlockAchievement(255, (byte) 40, 0);
           }
           if (ClientStartupAndDialogSupport.field_d >= 2 &&
             dl.field_c[68]) {
             this.field_o = true;
-            e.a(254, (byte) 40, 1);
+            e.unlockAchievement(254, (byte) 40, 1);
           }
           boolean decompiledFrameRemainder0 = true;
           mk.f(126);
           this.field_H = this.field_H + 1;
           var7 = this.field_jb;
           if (var7 == 0) {
-            this.i(0);
+            this.updateUpcomingPiecePreviews(0);
             AccountNameAvailabilityValidator.f(8500);
             DisplayNameSelectionPanel.d((byte) -93);
             PcmOutputWorker.a(this.field_O, -6961);
             if (RasterBufferAndIntroSupport.field_a) {
               this.field_J = jf.a(-2147483648);
             }
-            if (gb.field_o == this.field_r &&
+            if (VineDistanceConstraint.field_o == this.field_r &&
               this.field_t > 500 &&
               !ok.field_d &&
               hd.field_u.isEmpty(11253)) {
@@ -837,7 +837,7 @@ final class hj {
               500 < this.field_t) {
               DefaultTextWidgetRenderer.b(92);
             }
-            this.d((byte) 56);
+            this.updateGeckoMovement((byte) 56);
             if (0 == (15 & this.field_d) &&
               this.field_V) {
               fieldTemp$6 = this.field_ab + 1;
@@ -868,20 +868,20 @@ final class hj {
               DequeCursor.field_b >= 0) {
               this.field_d = this.field_d + 2;
             } else {
-              this.a(-19921);
+              this.updateScoreText(-19921);
               var4Lifetime1 = 15;
               if (1 == this.field_u) {
                 var4Lifetime1 = 3;
               }
               if (0 == (this.field_d & var4Lifetime1)) {
                 var7 = AwtRasterBuffer.field_a[this.field_u].length;
-                this.a((byte) 82);
+                this.advanceLauncherTransition((byte) 82);
                 fieldTemp$9 = this.field_Y + 1;
                 this.field_Y = this.field_Y + 1;
                 if (var7 == fieldTemp$9) {
                   if (1 == this.field_u) {
                     var8 = 0;
-                    var9_ref_ki = (ki) (ArchiveIndex.field_h.beginBackward((byte) -117));
+                    var9_ref_ki = (PuzzlePiece) (ArchiveIndex.field_h.beginBackward((byte) -117));
                     scanLoop1: while (true) {
                       if (var9_ref_ki != null) {
                         if (0 != var8) {
@@ -893,24 +893,24 @@ final class hj {
                         } else {
                           var8++;
                         }
-                        var9_ref_ki = (ki) (ArchiveIndex.field_h.nextBackward((byte) 63));
+                        var9_ref_ki = (PuzzlePiece) (ArchiveIndex.field_h.nextBackward((byte) 63));
                         continue;
                       }
                       break;
                     }
-                    this.field_r = gb.field_o;
+                    this.field_r = VineDistanceConstraint.field_o;
                     var9_double = (double)this.field_z * 6.283185307179586 / 65535.0;
                     var11 = (int)(10000.0 * Math.cos(var9_double));
                     var12 = (int)(Math.sin(var9_double) * 10000.0);
                     n.a(var12, var11, this.field_M, this.field_k, -301);
                     this.field_T = -1;
                     this.field_u = 0;
-                    this.g(13816);
+                    this.beginUpcomingPieceTransition(13816);
                   }
                   this.field_Y = 0;
                 }
               }
-              if (gb.field_o == 0) {
+              if (VineDistanceConstraint.field_o == 0) {
                 this.field_jb = 1;
                 this.field_d = 0;
                 AccountServiceResult.a((byte) 112, ke.field_h[31]);
@@ -936,7 +936,7 @@ final class hj {
                 }
                 this.field_O = this.field_O - (var6 >> 4);
                 this.field_k = this.field_O + 14;
-                this.e(125);
+                this.updateWaterDistortionPalette(125);
               }
               if (this.field_u == 0 &&
                 50 > -90 + this.field_O - this.field_W) {
@@ -1007,7 +1007,7 @@ final class hj {
                   }
                   if ((this.field_d & 15) == 0) {
                     var7 = AwtRasterBuffer.field_a[this.field_u].length;
-                    this.a((byte) 115);
+                    this.advanceLauncherTransition((byte) 115);
                     fieldTemp$1 = this.field_Y + 1;
                     this.field_Y = this.field_Y + 1;
                     if (fieldTemp$1 == var7) {
@@ -1041,24 +1041,24 @@ final class hj {
                           } else {
                             cl.field_d = cl.field_d + var7;
                           }
-                          this.a(-19921);
+                          this.updateScoreText(-19921);
                           this.field_k = 480;
                           this.field_M = 320;
                           this.field_I = -1;
                           this.field_O = -14 + this.field_k;
-                          DiskCacheWorker.b(0);
+                          DiskCacheWorker.resetLevelObjects(0);
                           vi.a(true);
                           IterableNodeHashTable.field_c = IterableNodeHashTable.field_c + 1;
-                          rb.a(IterableNodeHashTable.field_c, (byte) -58);
+                          SocialContactEntry.loadPuzzleLevel(IterableNodeHashTable.field_c, (byte) -58);
                           this.field_r = 1;
                           this.field_t = 0;
                           dupTemp$2 = jf.a(-2147483648);
                           this.field_W = dupTemp$2;
                           this.field_J = dupTemp$2;
-                          this.e(102);
+                          this.updateWaterDistortionPalette(102);
                           this.field_u = 0;
-                          fl.b(124);
-                          this.a(-19921);
+                          VineAndMusicSupport.resetVineParticles(124);
+                          this.updateScoreText(-19921);
                           if (TextLayout.field_a != 0) {
                             if (3 == TextLayout.field_a) {
                               this.field_ib = 11;
@@ -1084,10 +1084,10 @@ final class hj {
                             if (!ok.a(false)) {
                               if (0 < this.field_P) {
                                 Bzip2State.field_f = 6;
-                                this.c((byte) -109);
+                                this.submitScoreIfEligible((byte) -109);
                               } else {
                                 Bzip2State.field_f = 2;
-                                this.c((byte) -115);
+                                this.submitScoreIfEligible((byte) -115);
                               }
                             } else {
                               Bzip2State.field_f = 7;
@@ -1124,9 +1124,9 @@ final class hj {
                       this.field_f.bindAsRenderTarget();
                       GuestPlayConfirmationForm.a(0, 340, (byte) -14, NodeHashTableIterator.field_e, 0, 40);
                       RichTextLayout.field_r.drawCentred(NineSliceFrame.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_I)}, PcmOutputWorker.field_a, true), 170, RichTextLayout.field_r.field_C, 1, -1);
-                      ac.field_a.setAsRasterTarget((byte) 119);
+                      ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 119);
                       if (IterableNodeHashTable.field_c == 19) {
-                        e.a(254, (byte) 40, 1);
+                        e.unlockAchievement(254, (byte) 40, 1);
                       }
                       this.field_mb = 0.0f;
                       this.field_s = 1 + (-13 + this.field_k - AwtRasterBuffer.field_a[0][0].field_n) / 30;
@@ -1134,7 +1134,7 @@ final class hj {
                     }
                     if (0 == (this.field_d & 15)) {
                       var7 = AwtRasterBuffer.field_a[this.field_u].length;
-                      this.a((byte) 75);
+                      this.advanceLauncherTransition((byte) 75);
                       fieldTemp$4 = this.field_Y + 1;
                       this.field_Y = this.field_Y + 1;
                       if (fieldTemp$4 == var7) {
@@ -1145,10 +1145,10 @@ final class hj {
                         }
                       }
                     }
-                    DelayedIncomingPacket.b((byte) 107);
+                    DelayedIncomingPacket.tickVinePhysics((byte) 107);
                     PcmOutputWorker.a(this.field_O, -6961);
                     AccountNameAvailabilityValidator.f(8500);
-                    this.d((byte) 56);
+                    this.updateGeckoMovement((byte) 56);
                     if (this.field_u != 2 &&
                       ChatMessage.a(1, -AwtRasterBuffer.field_a[0][0].field_n + (-13 + this.field_k), this.field_M - 100) < 100) {
                       this.field_u = 2;
@@ -1262,7 +1262,7 @@ final class hj {
             } else {
               this.field_ib = 95;
             }
-            this.h(340);
+            this.updateBirdAnimation(340);
           } else {
             if (TextLayout.field_a == 3) {
               if ((31 & this.field_d) == 0) {
@@ -1315,7 +1315,7 @@ final class hj {
             if (5 > Math.abs(-this.field_J + this.field_W)) {
               this.field_W = this.field_J;
             }
-            this.e(-21);
+            this.updateWaterDistortionPalette(-21);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1325,7 +1325,7 @@ final class hj {
         }
     }
 
-    final void b(int param0) {
+    final void drawGameplayScene(int param0) {
         int incrementValue$0 = 0;
         int stackIn_45_0 = 0;
         int stackIn_291_0 = 0;
@@ -1341,7 +1341,7 @@ final class hj {
         int var8 = 0;
         Object var9_ref = null;
         int var9 = 0;
-        ki var9_ref_ki = null;
+        PuzzlePiece var9_ref_ki = null;
         Sprite var9_ref_le = null;
         int var10 = 0;
         Sprite var10_ref_le = null;
@@ -1358,9 +1358,9 @@ final class hj {
         int var20 = 0;
         int var21 = 0;
         Object var22 = null;
-        ki var22_ref = null;
+        PuzzlePiece var22_ref = null;
         Object var23 = null;
-        ki var23_ref = null;
+        PuzzlePiece var23_ref = null;
         Sprite var24 = null;
         Sprite var25 = null;
         Sprite var10_ref_leLifetime1;
@@ -1446,7 +1446,7 @@ final class hj {
             }
           }
           if (TextLayout.field_a != 0) {
-            SocketConnector.a(this.field_H, (byte) -126);
+            SocketConnector.drawLevelBackground(this.field_H, (byte) -126);
           }
           if (TextLayout.field_a == 3) {
             stackIn_45_0 = (this.field_ib >= 170) ? 1 : 0;
@@ -1495,7 +1495,7 @@ final class hj {
                 var8Lifetime5 = 256;
               }
               ma.a(this.field_m.field_s, 80, 0, this.field_m.field_m, var7_intLifetime4, var8Lifetime5, 0);
-              ac.field_a.setAsRasterTarget((byte) 110);
+              ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 110);
             }
             if (var2_intLifetime1 != 0) {
               AsyncUrlDownload.field_i.draw(-AsyncUrlDownload.field_i.field_m + 320 - (AsyncUrlDownload.field_i.field_m >> 1), var3Lifetime1);
@@ -1508,10 +1508,10 @@ final class hj {
               var2_intLifetime1 = 80;
               var3Lifetime1 = 0;
               for (var4Lifetime1 = 95999; var4Lifetime1 >= 0; var4Lifetime1--) {
-                this.field_N.field_s[var4Lifetime1] = ac.field_a.field_e[var3Lifetime1 + var2_intLifetime1];
+                this.field_N.field_s[var4Lifetime1] = ClientRasterAndVectorSupport.field_a.field_e[var3Lifetime1 + var2_intLifetime1];
                 var2_intLifetime1++;
                 if (var2_intLifetime1 == 560) {
-                  var3Lifetime1 = var3Lifetime1 + ac.field_a.field_g;
+                  var3Lifetime1 = var3Lifetime1 + ClientRasterAndVectorSupport.field_a.field_g;
                   var2_intLifetime1 = 80;
                 }
               }
@@ -1520,7 +1520,7 @@ final class hj {
               kl.a(100, 5, this.field_d, 0, 0, this.field_N.field_k, this.field_N.field_j);
               this.field_q.bindAsRenderTarget();
               this.field_N.drawRotatedAboutNearest(this.field_N.field_m << 3, this.field_N.field_n << 3, 3200, 1600, 63535, 4096);
-              ac.field_a.setAsRasterTarget((byte) 116);
+              ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 116);
               SoftwareRasterizer.setClip(80, 0, 560, 480);
               fi.field_a[1].draw(0, 0);
               this.field_q.drawScaledAdditive(80, 317, 580, 200, 100);
@@ -1555,15 +1555,15 @@ final class hj {
           ci.a(-2865);
           DequeCursor.field_a[1].draw(20 + this.field_M, -ArchiveNetworkClient.field_f[0].field_n + (this.field_k - 13));
           if (!ArchiveIndex.field_h.isEmpty(11253)) {
-            var22_ref = (ki) (ArchiveIndex.field_h.beginBackward((byte) -117));
+            var22_ref = (PuzzlePiece) (ArchiveIndex.field_h.beginBackward((byte) -117));
             if (var22_ref != null) {
               var22_ref.field_B = (float)this.field_M;
               var22_ref.field_q = (float)(-48 + this.field_k);
               if (RichTextWidget.b(true)) {
-                var22_ref.a((byte) -74);
+                var22_ref.drawPiece((byte) -74);
               }
               for (var3Lifetime3 = 1; var3Lifetime3 < 4; var3Lifetime3++) {
-                var23_ref = (ki) (ArchiveIndex.field_h.nextBackward((byte) 63));
+                var23_ref = (PuzzlePiece) (ArchiveIndex.field_h.nextBackward((byte) 63));
                 if (var23_ref == null) {
                   break;
                 }
@@ -1582,13 +1582,13 @@ final class hj {
                     var23_ref.field_B = 385.0f;
                   }
                 }
-                var23_ref.a((byte) -60);
+                var23_ref.drawPiece((byte) -60);
                 var23_ref.field_q = (float)(148 + (var3Lifetime3 - 1) * 59);
                 var23_ref.field_B = 602.0f;
               }
             }
           }
-          PasswordValidator.f(18180);
+          PasswordValidator.drawMovingSceneSprites(18180);
           var2_intLifetime3 = (int)(ProxySocketConnector.a(true, (float)this.field_H * 0.00800000037997961f) * 50.0f);
           var3Lifetime4 = 727655;
           SoftwareRasterizer.fillRectangleAlpha(80, this.field_O, 480, 480, var3Lifetime4, 120);
@@ -1613,10 +1613,10 @@ final class hj {
               var5Lifetime3 = var11;
             }
             SoftwareRasterizer.drawVerticalLineAlpha(var10, var11, var9, var3Lifetime4, 120);
-            this.a(30717, var10, var9, var2_intLifetime3, var11, 5);
-            this.a(30717, var10, var9, -50 + var2_intLifetime3, var11, 30);
-            this.a(30717, var10, var9, var2_intLifetime3 - 60, var11, 30);
-            this.a(30717, var10, var9, -80 + var2_intLifetime3, var11, 5);
+            this.drawClippedWaterHighlight(30717, var10, var9, var2_intLifetime3, var11, 5);
+            this.drawClippedWaterHighlight(30717, var10, var9, -50 + var2_intLifetime3, var11, 30);
+            this.drawClippedWaterHighlight(30717, var10, var9, var2_intLifetime3 - 60, var11, 30);
+            this.drawClippedWaterHighlight(30717, var10, var9, -80 + var2_intLifetime3, var11, 5);
             if (var9 > var4Lifetime4) {
               var4Lifetime4 = var9;
             }
@@ -1674,7 +1674,7 @@ final class hj {
           GuestPlayConfirmationForm.field_E[0].draw(0, 0);
           GuestPlayConfirmationForm.field_E[1].draw(640 - GuestPlayConfirmationForm.field_E[1].field_m, 0);
           var8Lifetime4 = 0;
-          var9_ref_ki = (ki) (ArchiveIndex.field_h.beginBackward((byte) -117));
+          var9_ref_ki = (PuzzlePiece) (ArchiveIndex.field_h.beginBackward((byte) -117));
           while (var9_ref_ki != null) {
             if (var8Lifetime4 != 0) {
               var9_ref_ki.field_q = (float)((-1 + var8Lifetime4) * 59 + 148);
@@ -1693,7 +1693,7 @@ final class hj {
                 }
               } else {
                 if (this.field_cb[var8Lifetime4 - 1] >= 10) {
-                  var9_ref_ki.a((byte) -97);
+                  var9_ref_ki.drawPiece((byte) -97);
                 } else {
                   var10Lifetime1 = var9_ref_ki.field_I.field_m * this.field_cb[-1 + var8Lifetime4] / 10;
                   var9_ref_ki.field_I.drawDownscaledAreaAveraged((-var10Lifetime1 + var9_ref_ki.field_I.field_m) / 2 + (int)(var9_ref_ki.field_B + (float)var9_ref_ki.field_G), (-var10Lifetime1 + var9_ref_ki.field_I.field_m) / 2 + (int)(var9_ref_ki.field_q + (float)var9_ref_ki.field_y), var10Lifetime1, var10Lifetime1);
@@ -1703,7 +1703,7 @@ final class hj {
             } else {
               var8Lifetime4++;
             }
-            var9_ref_ki = (ki) (ArchiveIndex.field_h.nextBackward((byte) 63));
+            var9_ref_ki = (PuzzlePiece) (ArchiveIndex.field_h.nextBackward((byte) 63));
           }
           if (var8Lifetime4 == 5) {
             if (this.field_lb[-1 + var8Lifetime4] < 0) {
@@ -1820,7 +1820,7 @@ final class hj {
                       if (this.field_d < 400) {
                         ph.field_d.drawOpaque(0, 0);
                         SecondaryNodeDeque.field_c[0].drawOpaque(el.field_b[0][0], el.field_b[0][1]);
-                        NameSuggestionsPanel.field_F[this.field_Y].draw(WidgetAppearanceState.field_h[TextLayout.field_a][0], this.a(-97, 0, TextLayout.field_a));
+                        NameSuggestionsPanel.field_F[this.field_Y].draw(WidgetAppearanceState.field_h[TextLayout.field_a][0], this.getBouncingBannerY(-97, 0, TextLayout.field_a));
                       }
                       if (this.field_d > 350 &&
                         400 > this.field_d) {
@@ -1861,7 +1861,7 @@ final class hj {
                             ValidatedTextField.field_L[this.field_Y].drawFlippedHorizontal(var13_int, var14);
                           }
                         }
-                        NameSuggestionsPanel.field_F[this.field_Y].draw(WidgetAppearanceState.field_h[TextLayout.field_a + 1][0], this.a(89, 650, TextLayout.field_a + 1));
+                        NameSuggestionsPanel.field_F[this.field_Y].draw(WidgetAppearanceState.field_h[TextLayout.field_a + 1][0], this.getBouncingBannerY(89, 650, TextLayout.field_a + 1));
                       } else {
                         var15 = -400 + this.field_d - 50;
                         var16 = WidgetAppearanceState.field_h[TextLayout.field_a][0] + (NameSuggestionsPanel.field_F[this.field_Y].field_m - ValidatedTextField.field_L[this.field_Y].field_m) / 2;
@@ -1917,7 +1917,7 @@ final class hj {
             }
           }
           if (ok.field_e) {
-            pe.a(-112);
+            pe.drawGameplayDebugCounters(-112);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1927,7 +1927,7 @@ final class hj {
         }
     }
 
-    hj() {
+    MonkeyPuzzleGame() {
         int dupTemp$0 = 0;
         int var1_int = 0;
         RuntimeException decompiledCaughtException = null;
@@ -1961,9 +1961,9 @@ final class hj {
           this.field_k = 480;
           this.field_nb = 0;
           this.field_O = this.field_k - 14;
-          DiskCacheWorker.b(0);
+          DiskCacheWorker.resetLevelObjects(0);
           IterableNodeHashTable.field_c = 0;
-          rb.a(IterableNodeHashTable.field_c, (byte) -58);
+          SocialContactEntry.loadPuzzleLevel(IterableNodeHashTable.field_c, (byte) -58);
           if (TextLayout.field_a != 0) {
             if (3 == TextLayout.field_a) {
               this.field_ib = 11;
@@ -1973,21 +1973,21 @@ final class hj {
           }
           this.field_r = 1;
           vi.a(true);
-          fl.b(-114);
+          VineAndMusicSupport.resetVineParticles(-114);
           this.field_m.bindAsRenderTarget();
           for (var1_int = 0; var1_int < 134; var1_int++) {
             SoftwareRasterizer.addPixel(pf.a((byte) 109, 480), pf.a((byte) -100, 100), 16777215);
           }
-          ac.field_a.setAsRasterTarget((byte) 111);
+          ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 111);
           this.field_N = new Sprite(480, 200);
           this.field_q = new Sprite(480, 200);
           this.field_A = 0;
           this.field_I = 0;
           this.field_j = new StringBuilder(7);
-          this.a(-19921);
-          this.b((byte) -43);
+          this.updateScoreText(-19921);
+          this.playCurrentLevelMusic((byte) -43);
           this.field_z = 49150;
-          h.a(0, true);
+          h.queueTutorialHint(0, true);
           this.field_R = new Sprite(340, 40);
           this.field_f = new Sprite(340, 40);
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 10; var1_intLifetime1++) {

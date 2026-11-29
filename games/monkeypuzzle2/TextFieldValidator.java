@@ -42,7 +42,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!wg.a(param3, param1, param2, -3)) {
+          if (!VineParticle.a(param3, param1, param2, -3)) {
             return null;
           }
           if (param0 != 83) {
@@ -199,7 +199,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         field_i = null;
     }
 
-    final static void a(float[] param0, int param1, float[] param2) {
+    final static void addVectorInPlace(float[] param0, int param1, float[] param2) {
         try {
           if (param1 > -72) {
             field_l = (String) null;

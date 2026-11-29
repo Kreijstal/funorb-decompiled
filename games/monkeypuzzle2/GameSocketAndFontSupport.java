@@ -34,7 +34,7 @@ final class GameSocketAndFontSupport {
               var2_ref_hb = MonkeyPuzzle2.field_D;
               stackIn_10_0 = (!param1) ? -1 : -2;
               PendingIntegerArrayRead.field_f = stackIn_10_0;
-              il.field_e = stackIn_10_0;
+              PuzzlePieceConnection.field_e = stackIn_10_0;
               hk.field_l = stackIn_10_0;
               dk.field_h = WidgetStyleProperties.field_r;
               var2_ref_hb.position = 0;

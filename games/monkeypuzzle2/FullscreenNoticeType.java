@@ -32,8 +32,8 @@ final class FullscreenNoticeType {
         }
         try {
           if (null == PendingGameProgressWrite.field_f) {
-            PendingGameProgressWrite.field_f = new ProgressDialog(wg.field_j, TextAccountCredentials.field_i);
-            wg.field_j.showDialog((byte) -74, PendingGameProgressWrite.field_f);
+            PendingGameProgressWrite.field_f = new ProgressDialog(VineParticle.field_j, TextAccountCredentials.field_i);
+            VineParticle.field_j.showDialog((byte) -74, PendingGameProgressWrite.field_f);
           }
           PendingGameProgressWrite.field_f.setProgress(param1, param0, 4210752, param2);
           SoftwareRasterizer.clearRaster();

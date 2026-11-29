@@ -89,7 +89,7 @@ final class fj extends ButtonWidget {
           } else {
             stackIn_4_0 = -89;
             stackIn_5_1 = !(ClientException.field_d >= 13);
-            IntrusiveNodeHashTable.field_a = hj.createAccountSuccessResultWithIntGuard(stackIn_4_0, stackIn_5_1);
+            IntrusiveNodeHashTable.field_a = MonkeyPuzzleGame.createAccountSuccessResultWithIntGuard(stackIn_4_0, stackIn_5_1);
           }
           if (param2 == -27967) {
             return;

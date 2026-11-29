@@ -20,7 +20,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         RuntimeException var3_ref = null;
         try {
           param1 = EmailValidationError.replaceCharacter('_', param1, "", -23026);
-          var3 = ki.a((byte) 53, param0);
+          var3 = PuzzlePiece.reverseString((byte) 53, param0);
           var4 = 70 % ((8 - param2) / 53);
           stackIn_5_0 = (-1 != param1.indexOf(param0)) || (param1.indexOf(var3) != -1);
           return stackIn_5_0;

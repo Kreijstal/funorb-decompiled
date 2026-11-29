@@ -111,10 +111,10 @@ final class ne {
             if (0 > var4) {
               var5 = lc.field_e;
             } else {
-              if (sj.field_f.field_a != var4) {
+              if (ModelMesh.field_f.field_a != var4) {
                 var5 = qj.field_D;
               } else {
-                var5 = ki.field_s;
+                var5 = PuzzlePiece.field_s;
               }
             }
             var6 = BoundedRandomAccessFile.field_k[var3];
@@ -126,10 +126,10 @@ final class ne {
                 stackIn_19_0 = DiskCacheWorker.field_c.length;
               }
               var7 = stackIn_19_0;
-              if (re.field_a.length <= SoundCache.field_e.length) {
+              if (DistortionFalloffTables.field_a.length <= SoundCache.field_e.length) {
                 stackIn_22_0 = SoundCache.field_e.length;
               } else {
-                stackIn_22_0 = re.field_a.length;
+                stackIn_22_0 = DistortionFalloffTables.field_a.length;
               }
               var8 = stackIn_22_0;
               if (var3 >= 6 &&
@@ -160,7 +160,7 @@ final class ne {
             var7Lifetime1 = AccountNameAvailabilityValidator.measureSelectedFontTextWidthWithIntGuard(stackIn_39_0, stackIn_39_1, stackIn_40_2);
             var8Lifetime1 = -(var7Lifetime1 >> 1) + jc.field_b;
             if (var4 >= 0) {
-              if (var4 == sj.field_f.field_a) {
+              if (var4 == ModelMesh.field_f.field_a) {
                 stackIn_44_0 = mg.field_u;
               } else {
                 stackIn_44_0 = HighscoreTableRequest.field_j;
@@ -204,8 +204,8 @@ final class ne {
     }
 
     final static void a(boolean param0) {
-        if (null != wg.field_j) {
-          wg.field_j.snapAndPruneDialogs(true);
+        if (null != VineParticle.field_j) {
+          VineParticle.field_j.snapAndPruneDialogs(true);
         }
         if (!param0) {
           ne.a((byte) -120);

@@ -14,7 +14,7 @@ final class h {
         return this.field_c;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void queueTutorialHint(int param0, boolean param1) {
         if (!qb.field_b ||
           ConfirmedEmailAvailabilityValidator.field_o[param0] ||
           DequeCursor.field_b >= 0) {

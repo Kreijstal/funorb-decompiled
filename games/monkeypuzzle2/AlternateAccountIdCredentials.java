@@ -19,7 +19,7 @@ final class AlternateAccountIdCredentials extends AccountIdCredentials {
             var3[var4_int] = LoginCredentialKind.field_d[BufferedRandomAccessFile.bitwiseAnd(255, (int) var2[var4_int])];
           }
           var4 = new Sprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[0], mb.field_b[0], da.field_c[0], StandardContentDialog.field_ab[0], var3);
-          gb.a(-112);
+          VineDistanceConstraint.clearDecodedSpriteBuffers(-112);
           return var4;
         }
         return (Sprite) null;

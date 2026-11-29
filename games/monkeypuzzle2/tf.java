@@ -7,7 +7,7 @@ final class tf {
     static IndexedSprite[] field_a;
 
     final static void a(byte param0, int param1, int param2) {
-        fl.field_b = param1;
+        VineAndMusicSupport.field_b = param1;
         jc.field_b = param2;
         if (param0 <= 11) {
           java.applet.Applet var4 = (java.applet.Applet) null;

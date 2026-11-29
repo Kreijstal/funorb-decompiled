@@ -9,7 +9,7 @@ final class RememberedLoginMethod {
           if (param0) {
             this.field_a = (String) null;
           }
-          wg.a("jagex-last-login-method", param1, this.field_a, -26372, 31536000L);
+          VineParticle.a("jagex-last-login-method", param1, this.field_a, -26372, 31536000L);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "cd.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

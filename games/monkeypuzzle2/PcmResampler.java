@@ -43,7 +43,7 @@ final class PcmResampler {
           }
           var1[var2] = new Sprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[var2], mb.field_b[var2], da.field_c[var2], StandardContentDialog.field_ab[var2], var5);
         }
-        gb.a(-85);
+        VineDistanceConstraint.clearDecodedSpriteBuffers(-85);
         if (!param0) {
           return (Sprite[]) null;
         }

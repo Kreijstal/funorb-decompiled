@@ -114,13 +114,13 @@ class vb extends DualLinkNode {
           pf.field_b = null;
           ByteStorage.field_a = 0;
           ByteArrayPoolSupport.field_a = -1;
-          ac.field_b = false;
+          ClientRasterAndVectorSupport.field_b = false;
           return;
         }
         pf.field_b = null;
         ByteStorage.field_a = 0;
         ByteArrayPoolSupport.field_a = -1;
-        ac.field_b = false;
+        ClientRasterAndVectorSupport.field_b = false;
     }
 
     final static void a(int param0, PendingIntegerArrayRead param1, boolean param2) {
@@ -167,13 +167,13 @@ class vb extends DualLinkNode {
           var1 = DebouncedFieldValidator.b(0);
           j.field_e = new LoginPanel(var1, (String) null, true, false, false);
           if (param0 == 28) {
-            wg.field_j.showDialog((byte) -54, StripedProgressWidget.field_C);
+            VineParticle.field_j.showDialog((byte) -54, StripedProgressWidget.field_C);
             StripedProgressWidget.field_C.replaceContent((byte) 119, j.field_e);
             StripedProgressWidget.field_C.finishResize(-21);
             return;
           }
           field_i = (String) null;
-          wg.field_j.showDialog((byte) -54, StripedProgressWidget.field_C);
+          VineParticle.field_j.showDialog((byte) -54, StripedProgressWidget.field_C);
           StripedProgressWidget.field_C.replaceContent((byte) 119, j.field_e);
           StripedProgressWidget.field_C.finishResize(-21);
           return;
@@ -182,12 +182,12 @@ class vb extends DualLinkNode {
         j.field_e = new LoginPanel(var1Lifetime1, (String) null, true, false, false);
         if (param0 != 28) {
           field_i = (String) null;
-          wg.field_j.showDialog((byte) -54, StripedProgressWidget.field_C);
+          VineParticle.field_j.showDialog((byte) -54, StripedProgressWidget.field_C);
           StripedProgressWidget.field_C.replaceContent((byte) 119, j.field_e);
           StripedProgressWidget.field_C.finishResize(-21);
           return;
         }
-        wg.field_j.showDialog((byte) -54, StripedProgressWidget.field_C);
+        VineParticle.field_j.showDialog((byte) -54, StripedProgressWidget.field_C);
         StripedProgressWidget.field_C.replaceContent((byte) 119, j.field_e);
         StripedProgressWidget.field_C.finishResize(-21);
     }

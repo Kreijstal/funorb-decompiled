@@ -10,7 +10,7 @@ final class v {
     final static void a(byte param0, ResourceArchive param1) {
         try {
           NodeHashTableIterator.field_d = param1;
-          rb.a(IterableNodeHashTable.field_c, (byte) -58);
+          SocialContactEntry.loadPuzzleLevel(IterableNodeHashTable.field_c, (byte) -58);
           if (param0 != -121) {
             field_c = false;
           }

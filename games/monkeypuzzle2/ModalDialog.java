@@ -59,9 +59,9 @@ abstract class ModalDialog extends WidgetContainer {
             ModalDialog.a(-20);
           }
           RememberedLoginMethod.resetAccountFlowState(-1);
-          hj.field_L = true;
+          MonkeyPuzzleGame.field_L = true;
           LoginCredentialKind.field_a = true;
-          wg.field_j.closeAllDialogs(param0 ^ -29);
+          VineParticle.field_j.closeAllDialogs(param0 ^ -29);
           vi.a(DisplayMode.field_f, 12345, false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -295,86 +295,86 @@ abstract class ModalDialog extends WidgetContainer {
           }
           var2Lifetime19 = PcmResampler.a((byte) 76, "achievement_names,0");
           if (var2Lifetime19 != null) {
-            rb.field_hb[0] = TextLineMetrics.a(var2Lifetime19, (byte) -44);
+            SocialContactEntry.field_hb[0] = TextLineMetrics.a(var2Lifetime19, (byte) -44);
           }
           var2Lifetime20 = PcmResampler.a((byte) 76, "achievement_names,1");
           if (null != var2Lifetime20) {
-            rb.field_hb[1] = TextLineMetrics.a(var2Lifetime20, (byte) 94);
+            SocialContactEntry.field_hb[1] = TextLineMetrics.a(var2Lifetime20, (byte) 94);
           }
           var2Lifetime21 = PcmResampler.a((byte) 76, "achievement_names,2");
           if (null != var2Lifetime21) {
-            rb.field_hb[2] = TextLineMetrics.a(var2Lifetime21, (byte) -68);
+            SocialContactEntry.field_hb[2] = TextLineMetrics.a(var2Lifetime21, (byte) -68);
           }
           var2Lifetime22 = PcmResampler.a((byte) 76, "achievement_names,3");
           if (null != var2Lifetime22) {
-            rb.field_hb[3] = TextLineMetrics.a(var2Lifetime22, (byte) 89);
+            SocialContactEntry.field_hb[3] = TextLineMetrics.a(var2Lifetime22, (byte) 89);
           }
           var2Lifetime23 = PcmResampler.a((byte) 76, "achievement_names,4");
           if (null != var2Lifetime23) {
-            rb.field_hb[4] = TextLineMetrics.a(var2Lifetime23, (byte) 122);
+            SocialContactEntry.field_hb[4] = TextLineMetrics.a(var2Lifetime23, (byte) 122);
           }
           var2Lifetime24 = PcmResampler.a((byte) 76, "achievement_names,5");
           if (null != var2Lifetime24) {
-            rb.field_hb[5] = TextLineMetrics.a(var2Lifetime24, (byte) -107);
+            SocialContactEntry.field_hb[5] = TextLineMetrics.a(var2Lifetime24, (byte) -107);
           }
           var2Lifetime25 = PcmResampler.a((byte) 76, "achievement_names,6");
           if (null != var2Lifetime25) {
-            rb.field_hb[6] = TextLineMetrics.a(var2Lifetime25, (byte) -89);
+            SocialContactEntry.field_hb[6] = TextLineMetrics.a(var2Lifetime25, (byte) -89);
           }
           var2Lifetime26 = PcmResampler.a((byte) 76, "achievement_names,7");
           if (var2Lifetime26 != null) {
-            rb.field_hb[7] = TextLineMetrics.a(var2Lifetime26, (byte) 85);
+            SocialContactEntry.field_hb[7] = TextLineMetrics.a(var2Lifetime26, (byte) 85);
           }
           var2Lifetime27 = PcmResampler.a((byte) 76, "achievement_names,8");
           if (null != var2Lifetime27) {
-            rb.field_hb[8] = TextLineMetrics.a(var2Lifetime27, (byte) -28);
+            SocialContactEntry.field_hb[8] = TextLineMetrics.a(var2Lifetime27, (byte) -28);
           }
           var2Lifetime28 = PcmResampler.a((byte) 76, "achievement_names,9");
           if (null != var2Lifetime28) {
-            rb.field_hb[9] = TextLineMetrics.a(var2Lifetime28, (byte) 70);
+            SocialContactEntry.field_hb[9] = TextLineMetrics.a(var2Lifetime28, (byte) 70);
           }
           var2Lifetime29 = PcmResampler.a((byte) 76, "achievement_criteria,0");
           if (null != var2Lifetime29) {
-            ki.field_r[0] = TextLineMetrics.a(var2Lifetime29, (byte) 87);
+            PuzzlePiece.field_r[0] = TextLineMetrics.a(var2Lifetime29, (byte) 87);
           }
           var2Lifetime30 = PcmResampler.a((byte) 76, "achievement_criteria,1");
           if (null != var2Lifetime30) {
-            ki.field_r[1] = TextLineMetrics.a(var2Lifetime30, (byte) -122);
+            PuzzlePiece.field_r[1] = TextLineMetrics.a(var2Lifetime30, (byte) -122);
           }
           var2Lifetime31 = PcmResampler.a((byte) 76, "achievement_criteria,2");
           if (null != var2Lifetime31) {
-            ki.field_r[2] = TextLineMetrics.a(var2Lifetime31, (byte) 92);
+            PuzzlePiece.field_r[2] = TextLineMetrics.a(var2Lifetime31, (byte) 92);
           }
           var2Lifetime32 = PcmResampler.a((byte) 76, "achievement_criteria,3");
           if (var2Lifetime32 != null) {
-            ki.field_r[3] = TextLineMetrics.a(var2Lifetime32, (byte) 84);
+            PuzzlePiece.field_r[3] = TextLineMetrics.a(var2Lifetime32, (byte) 84);
           }
           var2Lifetime33 = PcmResampler.a((byte) 76, "achievement_criteria,4");
           if (var2Lifetime33 != null) {
-            ki.field_r[4] = TextLineMetrics.a(var2Lifetime33, (byte) 65);
+            PuzzlePiece.field_r[4] = TextLineMetrics.a(var2Lifetime33, (byte) 65);
           }
           var2Lifetime34 = PcmResampler.a((byte) 76, "achievement_criteria,5");
           if (param0 != -9585) {
             return;
           }
           if (null != var2Lifetime34) {
-            ki.field_r[5] = TextLineMetrics.a(var2Lifetime34, (byte) 125);
+            PuzzlePiece.field_r[5] = TextLineMetrics.a(var2Lifetime34, (byte) 125);
           }
           var2Lifetime35 = PcmResampler.a((byte) 76, "achievement_criteria,6");
           if (var2Lifetime35 != null) {
-            ki.field_r[6] = TextLineMetrics.a(var2Lifetime35, (byte) -33);
+            PuzzlePiece.field_r[6] = TextLineMetrics.a(var2Lifetime35, (byte) -33);
           }
           var2Lifetime36 = PcmResampler.a((byte) 76, "achievement_criteria,7");
           if (var2Lifetime36 != null) {
-            ki.field_r[7] = TextLineMetrics.a(var2Lifetime36, (byte) -115);
+            PuzzlePiece.field_r[7] = TextLineMetrics.a(var2Lifetime36, (byte) -115);
           }
           var2Lifetime37 = PcmResampler.a((byte) 76, "achievement_criteria,8");
           if (null != var2Lifetime37) {
-            ki.field_r[8] = TextLineMetrics.a(var2Lifetime37, (byte) -106);
+            PuzzlePiece.field_r[8] = TextLineMetrics.a(var2Lifetime37, (byte) -106);
           }
           var2Lifetime38 = PcmResampler.a((byte) 76, "achievement_criteria,9");
           if (null != var2Lifetime38) {
-            ki.field_r[9] = TextLineMetrics.a(var2Lifetime38, (byte) 95);
+            PuzzlePiece.field_r[9] = TextLineMetrics.a(var2Lifetime38, (byte) 95);
           }
           SectorCacheStore.field_b = null;
           return;
@@ -432,7 +432,7 @@ abstract class ModalDialog extends WidgetContainer {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int stackIn_11_0 = 0;
-        rb stackIn_57_0 = null;
+        SocialContactEntry stackIn_57_0 = null;
         RuntimeException decompiledCaughtException = null;
         GamePacketBuffer var1 = null;
         RuntimeException var1_ref = null;
@@ -443,10 +443,10 @@ abstract class ModalDialog extends WidgetContainer {
         String var5_ref_String = null;
         int var5 = 0;
         String var6 = null;
-        rb var6_ref = null;
-        rb var7 = null;
+        SocialContactEntry var6_ref = null;
+        SocialContactEntry var7 = null;
         String var7_ref = null;
-        rb var8 = null;
+        SocialContactEntry var8 = null;
         String var8_ref = null;
         int var9 = 0;
         Object var4Lifetime1;
@@ -480,7 +480,7 @@ abstract class ModalDialog extends WidgetContainer {
               }
             }
             if (var6_ref == null) {
-              var6_ref = new rb();
+              var6_ref = new SocialContactEntry();
               ah.field_b.a(var6_ref, (long)var8_ref.hashCode(), -98);
               fieldTemp$1 = RichTextWidget.field_F;
               RichTextWidget.field_F = RichTextWidget.field_F + 1;
@@ -504,7 +504,7 @@ abstract class ModalDialog extends WidgetContainer {
               return;
             }
             if (var3 != 4) {
-              kk.a("F1: " + IndexedSpriteState.a((byte) -109), (byte) 115, (Throwable) null);
+              GameMenuPage.a("F1: " + IndexedSpriteState.a((byte) -109), (byte) 115, (Throwable) null);
               PacketBuffer.a(-1);
               return;
             }
@@ -533,7 +533,7 @@ abstract class ModalDialog extends WidgetContainer {
             }
           }
           if (null == var7) {
-            var7 = new rb();
+            var7 = new SocialContactEntry();
             IntrusiveDeque.field_a.a(var7, (long)BoundedRandomAccessFile.a((byte) 109, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), -98);
             fieldTemp$0 = nc.field_f;
             nc.field_f = nc.field_f + 1;
@@ -546,7 +546,7 @@ abstract class ModalDialog extends WidgetContainer {
           var7.field_bb = (String) (var4Lifetime1);
           var7.field_db = var5_ref_StringLifetime1;
           var7.unlink(-19822);
-          var8 = (rb) (LoginCredentials.field_a.beginBackward((byte) -117));
+          var8 = (SocialContactEntry) (LoginCredentials.field_a.beginBackward((byte) -117));
           scanLoop1: while (true) {
             if (null != var8) {
               stackIn_57_0 = var8;
@@ -554,7 +554,7 @@ abstract class ModalDialog extends WidgetContainer {
                 break scanLoop1;
               }
               if (ld.a(stackIn_57_0, -24612, var7)) {
-                var8 = (rb) (LoginCredentials.field_a.nextBackward((byte) 63));
+                var8 = (SocialContactEntry) (LoginCredentials.field_a.nextBackward((byte) 63));
                 continue;
               }
             }

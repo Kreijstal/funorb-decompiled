@@ -46,11 +46,11 @@ final class kh {
           if (HighscoreSubmissionAndStartupSupport.field_a != BufferedRandomAccessFile.field_d) {
             return false;
           }
-          var8 = new AccountCreationResultPanel(wg.field_j, param5);
-          wg.field_j.showDialog((byte) -33, var8);
+          var8 = new AccountCreationResultPanel(VineParticle.field_j, param5);
+          VineParticle.field_j.showDialog((byte) -33, var8);
           if (!ResourceArchive.hasStatsButtonSetting(false)) {
             IntrusiveNodeHashTable.field_a = null;
-            ac.field_c = param0;
+            ClientRasterAndVectorSupport.field_c = param0;
             v.field_b = param6;
             v.field_c = param2;
             ClientException.field_d = param4;

@@ -131,7 +131,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(float param0, float[] param1, int param2) {
+    final static void scaleVectorInPlace(float param0, float[] param1, int param2) {
         try {
           param1[1] = param1[1] * param0;
           if (param2 <= 104) {
@@ -152,35 +152,35 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         int var1_int = 0;
         RuntimeException var1 = null;
         Object var2 = null;
-        ki var2_ref = null;
+        PuzzlePiece var2_ref = null;
         int var3 = 0;
         int var4 = 0;
         int var6 = 0;
-        il var7 = null;
-        ki var2_refLifetime1;
-        ki var2_refLifetime2;
+        PuzzlePieceConnection var7 = null;
+        PuzzlePiece var2_refLifetime1;
+        PuzzlePiece var2_refLifetime2;
         int var3Lifetime1;
         var2 = null;
         var6 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           var1_int = 0;
-          var2_ref = (ki) (ok.field_a.beginBackward((byte) -117));
+          var2_ref = (PuzzlePiece) (ok.field_a.beginBackward((byte) -117));
           while (var2_ref != null) {
             if (qb.field_b) {
               if (2 != var2_ref.field_w) {
                 if (var2_ref.field_w == 3) {
-                  h.a(4, true);
+                  h.queueTutorialHint(4, true);
                 } else {
                   if (var2_ref.field_w != 5) {
                     if (6 == var2_ref.field_w) {
-                      h.a(1, true);
+                      h.queueTutorialHint(1, true);
                     }
                   } else {
-                    h.a(2, true);
+                    h.queueTutorialHint(2, true);
                   }
                 }
               } else {
-                h.a(3, true);
+                h.queueTutorialHint(3, true);
               }
             }
             if (var2_ref.field_w == 6) {
@@ -217,29 +217,29 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                 var2_ref.field_t = hd.field_u;
               }
             }
-            var2_ref = (ki) (ok.field_a.nextBackward((byte) 63));
+            var2_ref = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
           }
           for (var2_int = 0; var2_int < 3; var2_int++) {
-            var7 = (il) (ArchiveProvider.field_a.beginBackward((byte) -117));
+            var7 = (PuzzlePieceConnection) (ArchiveProvider.field_a.beginBackward((byte) -117));
             while (var7 != null) {
-              var7.e(5);
-              var7 = (il) (ArchiveProvider.field_a.nextBackward((byte) 63));
+              var7.applyPieceConnectionConstraint(5);
+              var7 = (PuzzlePieceConnection) (ArchiveProvider.field_a.nextBackward((byte) 63));
             }
           }
-          var2_refLifetime1 = (ki) (ok.field_a.beginBackward((byte) -117));
+          var2_refLifetime1 = (PuzzlePiece) (ok.field_a.beginBackward((byte) -117));
           if (param0 > -79) {
             DropTargetWidgetContainer.clearStaticReferences(true);
           }
           while (var2_refLifetime1 != null) {
             var2_refLifetime1.d((byte) 116);
-            var2_refLifetime1 = (ki) (ok.field_a.nextBackward((byte) 63));
+            var2_refLifetime1 = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
           }
-          var2_refLifetime2 = (ki) (ok.field_a.beginBackward((byte) -117));
+          var2_refLifetime2 = (PuzzlePiece) (ok.field_a.beginBackward((byte) -117));
           while (var2_refLifetime2 != null) {
-            var2_refLifetime2.f(-7);
+            var2_refLifetime2.advancePieceAnimation(-7);
             if (var2_refLifetime2.field_q - (float)var2_refLifetime2.field_y > (float)(DebouncedFieldValidator.field_f.field_k - 90)) {
               if (PendingGameProgressWrite.field_j) {
-                DebouncedFieldValidator.field_f.d(-115);
+                DebouncedFieldValidator.field_f.enterLossSequence(-115);
                 PendingGameProgressWrite.field_j = false;
               }
               var1_int = 1;
@@ -253,27 +253,27 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               var3Lifetime1 = stackIn_69_0;
               var2_refLifetime2.field_x = var2_refLifetime2.field_x | var3Lifetime1 != 0;
               var2_refLifetime2.c((byte) -114);
-              var2_refLifetime2 = (ki) (ok.field_a.nextBackward((byte) 63));
+              var2_refLifetime2 = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
               continue;
             }
             if (var2_refLifetime2.field_w != 3) {
               var2_refLifetime2.c((byte) -114);
-              var2_refLifetime2 = (ki) (ok.field_a.nextBackward((byte) 63));
+              var2_refLifetime2 = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
               continue;
             }
             if (var2_refLifetime2.field_n != 1) {
               var2_refLifetime2.c((byte) -114);
-              var2_refLifetime2 = (ki) (ok.field_a.nextBackward((byte) 63));
+              var2_refLifetime2 = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
               continue;
             }
             if (var2_refLifetime2.field_C <= 4) {
               var2_refLifetime2.c((byte) -114);
-              var2_refLifetime2 = (ki) (ok.field_a.nextBackward((byte) 63));
+              var2_refLifetime2 = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
               continue;
             }
             var2_refLifetime2.field_t = GameAssetsAndSpriteSupport.field_b;
             var2_refLifetime2.c((byte) -114);
-            var2_refLifetime2 = (ki) (ok.field_a.nextBackward((byte) 63));
+            var2_refLifetime2 = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
           }
           PendingGameProgressWrite.field_j = var1_int != 0;
           return;

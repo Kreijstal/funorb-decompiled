@@ -79,7 +79,7 @@ final class mk extends IntrusiveNode {
           return (String) null;
         }
         if (cf.field_b == BufferedRandomAccessFile.field_d) {
-          return ac.field_c;
+          return ClientRasterAndVectorSupport.field_c;
         }
         return wk.field_d;
     }

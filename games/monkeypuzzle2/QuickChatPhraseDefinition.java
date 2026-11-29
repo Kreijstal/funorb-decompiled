@@ -125,7 +125,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
-        ki var3 = null;
+        PuzzlePiece var3 = null;
         int var4 = 0;
         float var5 = 0.0f;
         int var6 = 0;
@@ -200,7 +200,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           if (102 < PlayerStatsRequest.field_h) {
             var7 = 0;
             var2Lifetime1 = var7;
-            var3 = (ki) (bd.field_b.beginBackward((byte) -117));
+            var3 = (PuzzlePiece) (bd.field_b.beginBackward((byte) -117));
             while (var3 != null) {
               var4 = PlayerStatsRequest.field_h - (102 + DequeCursor.field_g[var7]);
               stackIn_56_0 = ~var4;
@@ -221,7 +221,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               } else {
                 var7++;
               }
-              var3 = (ki) (bd.field_b.nextBackward((byte) 63));
+              var3 = (PuzzlePiece) (bd.field_b.nextBackward((byte) 63));
             }
           }
           if (param0 < 120) {
@@ -302,7 +302,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             var3 = (CharSequence) null;
             QuickChatPhraseDefinition.a((byte) -13, (CharSequence) null);
           }
-          stackIn_3_0 = wg.a(false, param1, 17212);
+          stackIn_3_0 = VineParticle.a(false, param1, 17212);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

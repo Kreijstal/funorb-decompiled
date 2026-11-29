@@ -103,11 +103,11 @@ final class ChatMessage {
 
     final static void b(int param0) {
         int var1 = -60 / ((param0 + 76) / 35);
-        wg.field_j.closeAllDialogs(121);
+        VineParticle.field_j.closeAllDialogs(121);
         if (PendingGameProgressWrite.field_f == null) {
-          PendingGameProgressWrite.field_f = new ProgressDialog(wg.field_j, TextAccountCredentials.field_i);
+          PendingGameProgressWrite.field_f = new ProgressDialog(VineParticle.field_j, TextAccountCredentials.field_i);
         }
-        wg.field_j.showDialog((byte) -97, PendingGameProgressWrite.field_f);
+        VineParticle.field_j.showDialog((byte) -97, PendingGameProgressWrite.field_f);
     }
 
     ChatMessage(boolean param0) {

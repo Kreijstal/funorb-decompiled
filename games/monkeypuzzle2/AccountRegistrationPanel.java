@@ -429,7 +429,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           for (var2_int = 0; param1.length() > var2_int; var2_int++) {
             var3 = param1.charAt(var2_int);
             if (!uc.a((char) var3, false) &&
-              !re.isAsciiDigit(param0 ^ -4843, (char) var3)) {
+              !DistortionFalloffTables.isAsciiDigit(param0 ^ -4843, (char) var3)) {
               return true;
             }
           }
@@ -610,7 +610,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
               discarded$1 = this.submitRegistration((byte) 104);
             }
           } else {
-            wg.f(param3 ^ -8);
+            VineParticle.f(param3 ^ -8);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

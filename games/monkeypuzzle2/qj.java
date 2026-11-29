@@ -25,7 +25,7 @@ final class qj extends ButtonWidget {
           if (param1) {
             qj.clearDeclaredStaticReferences(-18);
           }
-          var3 = ki.a((byte) 43, param2);
+          var3 = PuzzlePiece.reverseString((byte) 43, param2);
           if (-1 == param0.indexOf(param2) &&
             param0.indexOf(var3) == -1) {
             stackIn_14_0 = (param0.startsWith(param2)) || (param0.startsWith(var3)) || (param0.endsWith(param2)) || (param0.endsWith(var3));

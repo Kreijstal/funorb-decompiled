@@ -15,22 +15,22 @@ final class ma {
         }
         if (param1 >= param2) {
           if (param6 > param1) {
-            CachedArchiveSource.a(param7, param5, param2, param3, param0, param1, SoftwareRasterizer.field_i, -18427, param6);
+            CachedArchiveSource.rasterizeHalfBlendedTriangle(param7, param5, param2, param3, param0, param1, SoftwareRasterizer.field_i, -18427, param6);
           } else {
             if (param2 < param6) {
-              CachedArchiveSource.a(param7, param0, param2, param3, param5, param6, SoftwareRasterizer.field_i, param4 - 18431, param1);
+              CachedArchiveSource.rasterizeHalfBlendedTriangle(param7, param0, param2, param3, param5, param6, SoftwareRasterizer.field_i, param4 - 18431, param1);
             } else {
-              CachedArchiveSource.a(param7, param3, param6, param0, param5, param2, SoftwareRasterizer.field_i, param4 ^ -18431, param1);
+              CachedArchiveSource.rasterizeHalfBlendedTriangle(param7, param3, param6, param0, param5, param2, SoftwareRasterizer.field_i, param4 ^ -18431, param1);
             }
           }
         } else {
           if (param2 < param6) {
-            CachedArchiveSource.a(param7, param3, param1, param5, param0, param2, SoftwareRasterizer.field_i, -18427, param6);
+            CachedArchiveSource.rasterizeHalfBlendedTriangle(param7, param3, param1, param5, param0, param2, SoftwareRasterizer.field_i, -18427, param6);
           } else {
             if (param6 > param1) {
-              CachedArchiveSource.a(param7, param0, param1, param5, param3, param6, SoftwareRasterizer.field_i, -18427, param2);
+              CachedArchiveSource.rasterizeHalfBlendedTriangle(param7, param0, param1, param5, param3, param6, SoftwareRasterizer.field_i, -18427, param2);
             } else {
-              CachedArchiveSource.a(param7, param5, param6, param0, param3, param1, SoftwareRasterizer.field_i, param4 - 18431, param2);
+              CachedArchiveSource.rasterizeHalfBlendedTriangle(param7, param5, param6, param0, param3, param1, SoftwareRasterizer.field_i, param4 - 18431, param2);
             }
           }
         }
@@ -56,7 +56,7 @@ final class ma {
         var9 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           var11 = (CharSequence) ((Object) param2);
-          var3_int = wg.a(false, var11, param1);
+          var3_int = VineParticle.a(false, var11, param1);
           if (param0 < 120) {
             var10 = (Sprite) null;
             ma.a((Sprite) null, -54, 47, -57, 64, -26);
@@ -126,7 +126,7 @@ final class ma {
           if (var16 < param5) {
             var19 = (var18 << 4) - param12;
             var20 = (var16 << param4) / param6;
-            var21 = re.field_d[var20] * param10 >> 15;
+            var21 = DistortionFalloffTables.field_d[var20] * param10 >> 15;
             var22 = var18 + (var19 * var21 + 131072 >> 18);
             if (var22 > ContentTransitionDialog.field_R - 1) {
               var22 = ContentTransitionDialog.field_R - 1;
@@ -163,7 +163,7 @@ final class ma {
           if (var16Lifetime1 < param5) {
             var19Lifetime1 = (var18Lifetime1 << 4) - param12;
             var20Lifetime1 = (var16Lifetime1 << param4) / param6;
-            var21Lifetime1 = re.field_d[var20Lifetime1] * param10 >> 15;
+            var21Lifetime1 = DistortionFalloffTables.field_d[var20Lifetime1] * param10 >> 15;
             var22Lifetime1 = var18Lifetime1 + (var19Lifetime1 * var21Lifetime1 + 131072 >> 18);
             if (var22Lifetime1 < 0) {
               var22Lifetime1 = 0;
@@ -390,7 +390,7 @@ final class ma {
           if (var16 < param5) {
             var19 = (var18 << 4) - param12;
             var20 = (var16 << param4) / param6;
-            var21 = re.field_d[var20] * param10 >> 15;
+            var21 = DistortionFalloffTables.field_d[var20] * param10 >> 15;
             var22 = var18 + (var19 * var21 + 131072 >> 18);
             if (var22 > ContentTransitionDialog.field_R - 1) {
               var22 = ContentTransitionDialog.field_R - 1;
@@ -427,7 +427,7 @@ final class ma {
           if (var16Lifetime1 < param5) {
             var19Lifetime1 = (var18Lifetime1 << 4) - param12;
             var20Lifetime1 = (var16Lifetime1 << param4) / param6;
-            var21Lifetime1 = re.field_d[var20Lifetime1] * param10 >> 15;
+            var21Lifetime1 = DistortionFalloffTables.field_d[var20Lifetime1] * param10 >> 15;
             var22Lifetime1 = var18Lifetime1 + (var19Lifetime1 * var21Lifetime1 + 131072 >> 18);
             if (var22Lifetime1 < 0) {
               var22Lifetime1 = 0;

@@ -39,7 +39,7 @@ final class ed {
         }
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void loadStartupLogoSound(ResourceArchive param0, int param1) {
         VorbisSample var2 = null;
         try {
           VorbisSample.decodeSetup(param0.getFileByName("", "headers.packvorbis", 30));

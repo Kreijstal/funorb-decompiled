@@ -82,7 +82,7 @@ final class pf {
                 var2 = Runtime.getRuntime();
                 var4 = (Object[]) null;
                 var3 = (Long) (var1.invoke((Object) (var2), (Object[]) null));
-                gb.field_i = (int)(var3.longValue() / 1048576L) + 1;
+                VineDistanceConstraint.field_i = (int)(var3.longValue() / 1048576L) + 1;
                 return;
               } catch (java.lang.Throwable decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

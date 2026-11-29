@@ -46,10 +46,10 @@ final class WhirlpoolHasher {
         field_l = null;
     }
 
-    final static sj a(int param0, GamePacketBuffer param1) {
+    final static ModelMesh a(int param0, GamePacketBuffer param1) {
         int var7 = 0;
-        sj stackIn_5_0 = null;
-        sj stackIn_27_0 = null;
+        ModelMesh stackIn_5_0 = null;
+        ModelMesh stackIn_27_0 = null;
         RuntimeException stackIn_30_0 = null;
         StringBuilder stackIn_30_1 = null;
         String stackIn_31_2 = null;
@@ -58,7 +58,7 @@ final class WhirlpoolHasher {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        sj var5 = null;
+        ModelMesh var5 = null;
         int var6 = 0;
         int var8 = 0;
         var8 = MonkeyPuzzle2.field_F ? 1 : 0;
@@ -68,12 +68,12 @@ final class WhirlpoolHasher {
             throw new IllegalStateException("" + var2_int);
           }
           if (param0 > -43) {
-            stackIn_5_0 = (sj) null;
+            stackIn_5_0 = (ModelMesh) null;
             return stackIn_5_0;
           }
           var3 = ValidationStatusWidget.a(89, param1) ? 1 : 0;
           var4 = ValidationStatusWidget.a(91, param1) ? 1 : 0;
-          var5 = new sj();
+          var5 = new ModelMesh();
           var5.field_e = (short)param1.readBits(8, 16);
           var5.field_O = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_O);
           var5.field_M = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_M);
@@ -103,7 +103,7 @@ final class WhirlpoolHasher {
             var5.field_c = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_c);
           }
           if (ValidationStatusWidget.a(75, param1)) {
-            var5.field_N = kk.a(16, param1, var5.field_N, (byte) 99);
+            var5.field_N = GameMenuPage.a(16, param1, var5.field_N, (byte) 99);
             var6 = 0;
             for (var7 = 0; var5.field_N.length > var7; var7++) {
               if (var6 < (var5.field_N[var7] & 255)) {

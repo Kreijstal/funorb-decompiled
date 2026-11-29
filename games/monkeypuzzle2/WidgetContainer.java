@@ -8,7 +8,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     static String field_y;
     IntrusiveDeque field_u;
     static IntrusiveDeque field_v;
-    static sj[] field_x;
+    static ModelMesh[] field_x;
 
     final void blur(int param0) {
         int var4 = MonkeyPuzzle2.field_F ? 1 : 0;

@@ -5,7 +5,7 @@ abstract class ArchiveProvider {
     static IntrusiveDeque field_a;
     static String field_b;
 
-    final static void a(int param0, int param1, int param2, boolean param3, sj param4) {
+    final static void bucketVisibleMeshFacesByDepth(int param0, int param1, int param2, boolean param3, ModelMesh param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_10_0 = false;
         int stackIn_29_0 = 0;
@@ -47,7 +47,7 @@ abstract class ArchiveProvider {
           IterableNodeHashTable.clearMeshFaceDepthBuckets((byte) 114);
           if (0 < param4.field_D &&
             param4.field_N != null) {
-            PasswordValidator.h(-22);
+            PasswordValidator.clearMeshPriorityBucketCounts(-22);
           }
           FullscreenStatusDialog.field_R = 0;
           var8 = 0;

@@ -427,11 +427,11 @@ class PacketBuffer extends IntrusiveNode {
             }
           } else {
             var3_int = 0;
-            if (gb.field_j) {
+            if (VineDistanceConstraint.field_j) {
               var3_int = 1;
-              gb.field_j = false;
+              VineDistanceConstraint.field_j = false;
             }
-            PlayerStatsRequest.drawStartupProgressBar(dj.a((byte) 125), BufferedRandomAccessFile.field_i, rb.c((byte) 86), var3_int != 0, -3);
+            PlayerStatsRequest.drawStartupProgressBar(dj.a((byte) 125), BufferedRandomAccessFile.field_i, SocialContactEntry.getStartupLoadingPercent((byte) 86), var3_int != 0, -3);
           }
           var3_intLifetime1 = -27 % ((-35 - param1) / 56);
           return;

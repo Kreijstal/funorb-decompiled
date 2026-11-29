@@ -6,7 +6,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     static String field_p;
     private String checkedName;
     private boolean nameAvailable;
-    static gb[] field_n;
+    static VineDistanceConstraint[] field_n;
     static NineSliceFrame field_u;
     static String field_t;
     static volatile boolean field_o;
@@ -247,7 +247,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return;
           }
           if (var2 != 2) {
-            kk.a("A1: " + IndexedSpriteState.a((byte) -31), (byte) 101, (Throwable) null);
+            GameMenuPage.a("A1: " + IndexedSpriteState.a((byte) -31), (byte) 101, (Throwable) null);
             PacketBuffer.a(-1);
             return;
           }
@@ -273,7 +273,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         field_r = new int[20];
         field_t = "Achievements";
         field_o = true;
-        field_n = new gb[32];
+        field_n = new VineDistanceConstraint[32];
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */

@@ -19,7 +19,7 @@ final class rl {
             return null;
           }
           var2 = new CoverageBitmapFont(param1, ValidatedTextField.field_P, mb.field_b, da.field_c, StandardContentDialog.field_ab, LoginCredentialKind.field_d, GameSocketAndFontSupport.field_b);
-          gb.a(param0 + 32415);
+          VineDistanceConstraint.clearDecodedSpriteBuffers(param0 + 32415);
           if (param0 != -32466) {
             field_c = (float[][]) null;
           }

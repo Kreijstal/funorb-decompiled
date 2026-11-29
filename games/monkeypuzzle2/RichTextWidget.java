@@ -191,7 +191,7 @@ class RichTextWidget extends ButtonWidget {
         }
     }
 
-    final static boolean a(int param0, ki param1, int param2, int param3) {
+    final static boolean a(int param0, PuzzlePiece param1, int param2, int param3) {
         int stackIn_4_0 = 0;
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;
@@ -234,7 +234,7 @@ class RichTextWidget extends ButtonWidget {
         int var30 = 0;
         int var31 = 0;
         int var32 = 0;
-        ki var32_ref_ki = null;
+        PuzzlePiece var32_ref_ki = null;
         int var33 = 0;
         int[] var40 = null;
         int[] var41 = null;
@@ -373,7 +373,7 @@ class RichTextWidget extends ButtonWidget {
               0.0f >= param1.field_D) {
               var31Lifetime1 = var27 / RichTextLayout.field_m.field_k;
               var32 = var27 - RichTextLayout.field_m.field_k * var31Lifetime1;
-              if (DelayedIncomingPacket.a(var32 + 1, var31Lifetime1, (int)param1.field_q, (int)(param1.field_D + param1.field_q), -5425, var32, (int)(param1.field_v + param1.field_B), (int)param1.field_B, var31Lifetime1)) {
+              if (DelayedIncomingPacket.computeLineIntersection(var32 + 1, var31Lifetime1, (int)param1.field_q, (int)(param1.field_D + param1.field_q), -5425, var32, (int)(param1.field_v + param1.field_B), (int)param1.field_B, var31Lifetime1)) {
                 if ((param1.field_q - (float)ok.field_b) * (param1.field_q - (float)ok.field_b) < 100.0f) {
                   param1.field_q = (float)(ok.field_b - param1.field_y);
                 }
@@ -394,7 +394,7 @@ class RichTextWidget extends ButtonWidget {
                 var20 > var21) {
                 var31Lifetime1Lifetime1 = var24 / RichTextLayout.field_m.field_k;
                 var32Lifetime2 = var24 - var31Lifetime1Lifetime1 * RichTextLayout.field_m.field_k;
-                if (DelayedIncomingPacket.a(1 + var32Lifetime2, var31Lifetime1Lifetime1, (int)param1.field_q, (int)(param1.field_q + param1.field_D), -5425, var32Lifetime2, (int)(param1.field_v + param1.field_B), (int)param1.field_B, var31Lifetime1Lifetime1)) {
+                if (DelayedIncomingPacket.computeLineIntersection(1 + var32Lifetime2, var31Lifetime1Lifetime1, (int)param1.field_q, (int)(param1.field_q + param1.field_D), -5425, var32Lifetime2, (int)(param1.field_v + param1.field_B), (int)param1.field_B, var31Lifetime1Lifetime1)) {
                   if (100.0f > ((float)(-ok.field_b) + param1.field_q) * (param1.field_q - (float)ok.field_b)) {
                     param1.field_q = (float)(ok.field_b + param1.field_y);
                   }
@@ -417,7 +417,7 @@ class RichTextWidget extends ButtonWidget {
               param1.field_v <= 0.0f) {
               var31Lifetime2 = var26 / RichTextLayout.field_m.field_k;
               var32Lifetime1 = -(var31Lifetime2 * RichTextLayout.field_m.field_k) + var26 + 80;
-              if (DelayedIncomingPacket.a(var32Lifetime1, var31Lifetime2, (int)param1.field_q, (int)(param1.field_D + param1.field_q), param0 + 27255, var32Lifetime1, (int)(param1.field_B + param1.field_v), (int)param1.field_B, var31Lifetime2 - 1)) {
+              if (DelayedIncomingPacket.computeLineIntersection(var32Lifetime1, var31Lifetime2, (int)param1.field_q, (int)(param1.field_D + param1.field_q), param0 + 27255, var32Lifetime1, (int)(param1.field_B + param1.field_v), (int)param1.field_B, var31Lifetime2 - 1)) {
                 if (var30Lifetime1 == 0 &&
                   100.0f > (param1.field_q - (float)ok.field_b) * (param1.field_q - (float)ok.field_b)) {
                   param1.field_q = (float)ok.field_b;
@@ -438,7 +438,7 @@ class RichTextWidget extends ButtonWidget {
                 param1.field_v >= 0.0f) {
                 var31Lifetime2Lifetime1 = var25 / RichTextLayout.field_m.field_k;
                 var32Lifetime1Lifetime1 = 80 + var25 - var31Lifetime2Lifetime1 * RichTextLayout.field_m.field_k;
-                if (DelayedIncomingPacket.a(var32Lifetime1Lifetime1, var31Lifetime2Lifetime1, (int)param1.field_q, (int)(param1.field_D + param1.field_q), -5425, var32Lifetime1Lifetime1, (int)(param1.field_B + param1.field_v), (int)param1.field_B, var31Lifetime2Lifetime1 - 1)) {
+                if (DelayedIncomingPacket.computeLineIntersection(var32Lifetime1Lifetime1, var31Lifetime2Lifetime1, (int)param1.field_q, (int)(param1.field_D + param1.field_q), -5425, var32Lifetime1Lifetime1, (int)(param1.field_B + param1.field_v), (int)param1.field_B, var31Lifetime2Lifetime1 - 1)) {
                   if (100.0f > ((float)(-ll.field_a) + param1.field_B) * (param1.field_B - (float)ll.field_a)) {
                     param1.field_B = (float)(ll.field_a + param1.field_G);
                   }
@@ -472,29 +472,29 @@ class RichTextWidget extends ButtonWidget {
 
     final static void c(byte param0) {
         int var1_int = 0;
-        ki var2_ref_ki = null;
+        PuzzlePiece var2_ref_ki = null;
         int var4 = 0;
         int var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         int var1_intLifetime1;
         try {
-          bd.field_b.addFirst(-8212, new ki(1, 0, 0));
-          bd.field_b.addFirst(-8212, new ki(1, 0, 0));
-          bd.field_b.addFirst(-8212, new ki(1, 1, 0));
-          bd.field_b.addFirst(-8212, new ki(1, 1, 0));
-          bd.field_b.addFirst(-8212, new ki(1, 2, 0));
-          bd.field_b.addFirst(-8212, new ki(1, 2, 0));
-          bd.field_b.addFirst(-8212, new ki(1, 3, 0));
-          bd.field_b.addFirst(-8212, new ki(1, 3, 0));
-          bd.field_b.addFirst(-8212, new ki(1, 4, 0));
-          bd.field_b.addFirst(-8212, new ki(1, 4, 0));
-          bd.field_b.addFirst(-8212, new ki(1, 0, 0));
-          bd.field_b.addFirst(-8212, new ki(1, 0, 0));
+          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 0, 0));
+          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 0, 0));
+          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 1, 0));
+          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 1, 0));
+          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 2, 0));
+          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 2, 0));
+          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 3, 0));
+          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 3, 0));
+          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 4, 0));
+          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 4, 0));
+          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 0, 0));
+          bd.field_b.addFirst(-8212, new PuzzlePiece(1, 0, 0));
           var1_int = 0;
-          var2_ref_ki = (ki) (bd.field_b.beginBackward((byte) -117));
+          var2_ref_ki = (PuzzlePiece) (bd.field_b.beginBackward((byte) -117));
           while (var2_ref_ki != null) {
             var2_ref_ki.field_B = rl.field_c[var1_int][0];
             var2_ref_ki.field_q = rl.field_c[var1_int][1];
-            var2_ref_ki = (ki) (bd.field_b.nextBackward((byte) 63));
+            var2_ref_ki = (PuzzlePiece) (bd.field_b.nextBackward((byte) 63));
           }
           var4 = 0;
           var1_intLifetime1 = var4;
@@ -510,7 +510,7 @@ class RichTextWidget extends ButtonWidget {
     }
 
     final static boolean b(boolean param0) {
-        ki var1 = null;
+        PuzzlePiece var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -519,12 +519,12 @@ class RichTextWidget extends ButtonWidget {
           if (!param0) {
             field_B = (String) null;
           }
-          var1 = (ki) (hd.field_u.beginBackward((byte) -117));
+          var1 = (PuzzlePiece) (hd.field_u.beginBackward((byte) -117));
           while (var1 != null) {
             if (!var1.field_E) {
               return false;
             }
-            var1 = (ki) (hd.field_u.nextBackward((byte) 63));
+            var1 = (PuzzlePiece) (hd.field_u.nextBackward((byte) 63));
           }
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

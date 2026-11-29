@@ -116,7 +116,7 @@ abstract class ArchiveNetworkClient {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!wg.a(param4, param3, param2, -3)) {
+          if (!VineParticle.a(param4, param3, param2, -3)) {
             return null;
           }
           if (param1 != -26348) {

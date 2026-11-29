@@ -7,7 +7,7 @@ final class w {
     static String field_a;
 
     final static void a(int param0, int param1, int param2, int param3) {
-        ki.field_s = param0;
+        PuzzlePiece.field_s = param0;
         lc.field_e = param2;
         qj.field_D = param1;
         if (param3 != -21734) {

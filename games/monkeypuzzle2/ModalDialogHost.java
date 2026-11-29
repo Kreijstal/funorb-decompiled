@@ -58,7 +58,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             var5 = (ResourceArchive) null;
             ModalDialogHost.a(4, (ResourceArchive) null, 48, 57);
           }
-          if (!wg.a(param3, param0, param1, -3)) {
+          if (!VineParticle.a(param3, param0, param1, -3)) {
             return null;
           }
           stackIn_6_0 = AlternateAccountIdCredentials.buildFirstDecodedRgbSprite(param2 - 17093);
@@ -223,7 +223,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             BufferedSocket.field_m = param1;
             if (null != IntrusiveDeque.field_g.field_x) {
               try {
-                hj.field_D = new BufferedRandomAccessFile(IntrusiveDeque.field_g.field_x, 64, 0);
+                MonkeyPuzzleGame.field_D = new BufferedRandomAccessFile(IntrusiveDeque.field_g.field_x, 64, 0);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var15 = (IOException) (Object) decompiledCaughtException;

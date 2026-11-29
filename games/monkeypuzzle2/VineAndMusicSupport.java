@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fl {
+final class VineAndMusicSupport {
     static int field_b;
     static sd field_c;
     static int field_d;
     static int[] field_a;
 
-    final static void b(int param0) {
+    final static void resetVineParticles(int param0) {
         int var1_int = 0;
         int var2 = MonkeyPuzzle2.field_F ? 1 : 0;
         int var1_intLifetime1;
@@ -32,11 +32,11 @@ final class fl {
         field_c = null;
         field_a = null;
         if (param0 != -45) {
-          fl.clearStaticReferences((byte) 31);
+          VineAndMusicSupport.clearStaticReferences((byte) 31);
         }
     }
 
-    final static void a(int param0) {
+    final static void increaseMusicVolume(int param0) {
         if (~IsaacRandom.field_e > param0) {
           w.setMusicVolume(-1, 32 + IsaacRandom.field_e);
           return;

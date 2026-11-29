@@ -36,7 +36,7 @@ abstract class SocketConnector {
 
     abstract java.net.Socket openSocket(int param0) throws IOException;
 
-    final static void a(int param0, byte param1) {
+    final static void drawLevelBackground(int param0, byte param1) {
         int var2;
         int var4;
         int var5;
@@ -118,7 +118,7 @@ abstract class SocketConnector {
 
     final static int a(byte param0) {
         if (param0 != 113) {
-          SocketConnector.a(-92, (byte) 8);
+          SocketConnector.drawLevelBackground(-92, (byte) 8);
           return ConfirmedEmailAvailabilityValidator.field_s;
         }
         return ConfirmedEmailAvailabilityValidator.field_s;

@@ -11,7 +11,7 @@ final class vj {
     final static void a(byte param0) {
         int var1 = pf.b(1);
         int var2 = SocketConnector.a((byte) 113);
-        AccountNameAvailabilityValidator.field_u.drawFrame(var1 + (rb.field_cb << 1), -rb.field_cb + sc.field_g, false, -wg.field_h + ArchiveRequest.field_k, (wg.field_h << 1) + var2);
+        AccountNameAvailabilityValidator.field_u.drawFrame(var1 + (SocialContactEntry.field_cb << 1), -SocialContactEntry.field_cb + sc.field_g, false, -VineParticle.field_h + ArchiveRequest.field_k, (VineParticle.field_h << 1) + var2);
         ne.a((byte) -107);
         if (param0 == -123) {
           return;
@@ -87,12 +87,12 @@ final class vj {
 
     final static void a(int param0, boolean param1) {
         if (param0 == 1) {
-          wg.field_j.drawAllLayers(0, 0, 112);
+          VineParticle.field_j.drawAllLayers(0, 0, 112);
           return;
         }
         float[] var3 = (float[]) null;
         vj.a((float[]) null, (byte) 50, (float[]) null);
-        wg.field_j.drawAllLayers(0, 0, 112);
+        VineParticle.field_j.drawAllLayers(0, 0, 112);
     }
 
     static {

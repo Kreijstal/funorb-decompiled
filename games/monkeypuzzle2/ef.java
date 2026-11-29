@@ -29,7 +29,7 @@ final class ef {
             decompiledFrameRemainder0 = (null == pf.field_b);
           }
           if (decompiledFrameRemainder0) {
-            if (!ac.field_b) {
+            if (!ClientRasterAndVectorSupport.field_b) {
               if (AccountServiceResult.field_e <= ByteStorage.field_a) {
                 stackIn_17_0 = (ByteStorage.field_a < AccountServiceResult.field_e + BufferedSocket.field_a) ? 1 : 0;
               } else {
@@ -42,7 +42,7 @@ final class ef {
             if (param1 == null) {
               ByteStorage.field_a = 0;
             } else {
-              if (ac.field_b) {
+              if (ClientRasterAndVectorSupport.field_b) {
                 ByteStorage.field_a = AccountServiceResult.field_e;
               } else {
                 if (var2_int == 0) {
@@ -53,16 +53,16 @@ final class ef {
               }
             }
             if (param1 != null) {
-              ac.field_b = false;
+              ClientRasterAndVectorSupport.field_b = false;
             } else {
               if (var2_int != 0) {
-                ac.field_b = true;
+                ClientRasterAndVectorSupport.field_b = true;
               }
             }
             DropTargetWidgetContainer.field_G = PacketBuffer.field_e;
             ByteArrayPoolSupport.field_a = GrowableIntArray.field_f;
           }
-          if (!ac.field_b &&
+          if (!ClientRasterAndVectorSupport.field_b &&
             AccountServiceResult.field_e > ByteStorage.field_a &&
             ViewportSizingController.field_d) {
             ByteStorage.field_a = 0;
@@ -74,10 +74,10 @@ final class ef {
             ef.resetStaticState(false);
           }
           PacketBuffer.field_e = -1;
-          if (ac.field_b &&
+          if (ClientRasterAndVectorSupport.field_b &&
             SpriteState.field_l == ByteStorage.field_a) {
             ByteStorage.field_a = 0;
-            ac.field_b = false;
+            ClientRasterAndVectorSupport.field_b = false;
           }
           GrowableIntArray.field_f = -1;
           return;

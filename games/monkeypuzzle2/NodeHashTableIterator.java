@@ -116,8 +116,8 @@ final class NodeHashTableIterator implements Iterator {
     }
 
     final static void a(int param0) {
-        if (224 > re.field_e) {
-          qb.a(param0 + 17332, re.field_e + 32);
+        if (224 > DistortionFalloffTables.field_e) {
+          qb.a(param0 + 17332, DistortionFalloffTables.field_e + 32);
           if (param0 != -17076) {
             NodeHashTableIterator.a((byte) -100);
             return;

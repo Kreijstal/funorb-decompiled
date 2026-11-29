@@ -25,10 +25,10 @@ final class PendingGameProgressWrite extends IntrusiveNode {
 
     final static Sprite[] a(int param0, int param1, int param2, boolean param3) {
         if (param3) {
-          return he.a((byte) 67, 1, param1, param0, param2);
+          return AchievementNotificationEntry.createBeveledNineSlice((byte) 67, 1, param1, param0, param2);
         }
         PendingGameProgressWrite.clearStaticReferences(false);
-        return he.a((byte) 67, 1, param1, param0, param2);
+        return AchievementNotificationEntry.createBeveledNineSlice((byte) 67, 1, param1, param0, param2);
     }
 
     PendingGameProgressWrite(int param0, int param1, int param2, int param3, int param4, int param5) {

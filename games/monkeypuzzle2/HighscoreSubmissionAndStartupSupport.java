@@ -177,7 +177,7 @@ final class HighscoreSubmissionAndStartupSupport {
         RuntimeException var3_ref = null;
         try {
           param1 = EmailValidationError.replaceCharacter((char)param0, param1, "", -23026);
-          var3 = ki.a((byte) 55, param1);
+          var3 = PuzzlePiece.reverseString((byte) 55, param1);
           stackIn_5_0 = (param2.indexOf(param1) != -1) || (param2.indexOf(var3) != -1);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

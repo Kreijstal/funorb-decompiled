@@ -105,8 +105,8 @@ final class ValidationStatusIcon extends ButtonWidget {
               for (var5_int = 0; var5_int < TextAccountCredentials.field_f; var5_int++) {
                 MonkeyPuzzle2.field_D.payload[var5_int] = var4_ref_nh.field_h[var5_int];
               }
-              PendingIntegerArrayRead.field_f = il.field_e;
-              il.field_e = hk.field_l;
+              PendingIntegerArrayRead.field_f = PuzzlePieceConnection.field_e;
+              PuzzlePieceConnection.field_e = hk.field_l;
               hk.field_l = wk.field_a;
               wk.field_a = var4_ref_nh.field_g;
               return true;
@@ -118,19 +118,19 @@ final class ValidationStatusIcon extends ButtonWidget {
           while (true) {
             if (RichTextLayout.field_f < 0) {
               MonkeyPuzzle2.field_D.position = 0;
-              if (!hj.a(1, true)) {
+              if (!MonkeyPuzzleGame.pollIncomingBytes(1, true)) {
                 return false;
               }
               RichTextLayout.field_f = MonkeyPuzzle2.field_D.readCipheredByte(-118);
               MonkeyPuzzle2.field_D.position = 0;
               TextAccountCredentials.field_f = param0[RichTextLayout.field_f];
             }
-            if (!gb.a(true)) {
+            if (!VineDistanceConstraint.pollVariableLengthPacket(true)) {
               return false;
             }
             if (PcmOutputWorker.field_g == 0) {
-              PendingIntegerArrayRead.field_f = il.field_e;
-              il.field_e = hk.field_l;
+              PendingIntegerArrayRead.field_f = PuzzlePieceConnection.field_e;
+              PuzzlePieceConnection.field_e = hk.field_l;
               hk.field_l = wk.field_a;
               wk.field_a = RichTextLayout.field_f;
               RichTextLayout.field_f = -1;
@@ -174,7 +174,7 @@ final class ValidationStatusIcon extends ButtonWidget {
         try {
           var2_int = -111 / ((-67 - param1) / 48);
           SecondaryNodeDeque.detachKeyboardListeners((java.awt.Component) ((Object) param0), (byte) -124);
-          ac.detachMouseListeners(-117, (java.awt.Component) ((Object) param0));
+          ClientRasterAndVectorSupport.detachMouseListeners(-117, (java.awt.Component) ((Object) param0));
           if (null != DisplayNameSelectionPanel.field_A) {
             DisplayNameSelectionPanel.field_A.detach(0, (java.awt.Component) ((Object) param0));
           }

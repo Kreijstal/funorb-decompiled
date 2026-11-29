@@ -1,15 +1,15 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class il extends IntrusiveNode {
-    ki field_j;
-    ki field_i;
+final class PuzzlePieceConnection extends IntrusiveNode {
+    PuzzlePiece field_j;
+    PuzzlePiece field_i;
     static byte[] field_g;
     static int field_h;
     private float field_f;
     static int field_e;
 
-    final void e(int param0) {
+    final void applyPieceConnectionConstraint(int param0) {
         int stackIn_10_0 = 0;
         int stackIn_21_0 = 0;
         int stackIn_58_0 = 0;
@@ -76,7 +76,7 @@ final class il extends IntrusiveNode {
                 this.field_j.field_B = (float)(this.field_j.field_G + 560);
               }
               if (param0 != 5) {
-                this.field_i = (ki) null;
+                this.field_i = (PuzzlePiece) null;
               }
               if (0.0f > (float)this.field_j.field_y + this.field_j.field_q) {
                 this.field_j.field_q = (float)(-this.field_j.field_y);
@@ -141,7 +141,7 @@ final class il extends IntrusiveNode {
               this.field_j.field_B = (float)(this.field_j.field_G + 560);
             }
             if (param0 != 5) {
-              this.field_i = (ki) null;
+              this.field_i = (PuzzlePiece) null;
             }
             if (0.0f > (float)this.field_j.field_y + this.field_j.field_q) {
               this.field_j.field_q = (float)(-this.field_j.field_y);
@@ -203,7 +203,7 @@ final class il extends IntrusiveNode {
             this.field_j.field_B = (float)(this.field_j.field_G + 560);
           }
           if (param0 != 5) {
-            this.field_i = (ki) null;
+            this.field_i = (PuzzlePiece) null;
           }
           if (0.0f > (float)this.field_j.field_y + this.field_j.field_q) {
             this.field_j.field_q = (float)(-this.field_j.field_y);
@@ -246,7 +246,7 @@ final class il extends IntrusiveNode {
               this.field_j.field_B = (float)(this.field_j.field_G + 560);
             }
             if (param0 != 5) {
-              this.field_i = (ki) null;
+              this.field_i = (PuzzlePiece) null;
             }
             if (0.0f > (float)this.field_j.field_y + this.field_j.field_q) {
               this.field_j.field_q = (float)(-this.field_j.field_y);
@@ -289,7 +289,7 @@ final class il extends IntrusiveNode {
                 this.field_j.field_B = (float)(this.field_j.field_G + 560);
               }
               if (param0 != 5) {
-                this.field_i = (ki) null;
+                this.field_i = (PuzzlePiece) null;
               }
               if (0.0f > (float)this.field_j.field_y + this.field_j.field_q) {
                 this.field_j.field_q = (float)(-this.field_j.field_y);
@@ -335,7 +335,7 @@ final class il extends IntrusiveNode {
               this.field_j.field_B = (float)(this.field_j.field_G + 560);
             }
             if (param0 != 5) {
-              this.field_i = (ki) null;
+              this.field_i = (PuzzlePiece) null;
               if (0.0f > (float)this.field_j.field_y + this.field_j.field_q) {
                 this.field_j.field_q = (float)(-this.field_j.field_y);
               }
@@ -399,7 +399,7 @@ final class il extends IntrusiveNode {
         MouseInputHandler.queueAccountDialogAction(4, param0);
     }
 
-    final static FrameTimer a(int param0) {
+    final static FrameTimer createGameFrameClock(int param0) {
         if (param0 != -20601) {
           field_g = (byte[]) null;
           return (FrameTimer) ((Object) new NanoFrameTimer());
@@ -407,7 +407,7 @@ final class il extends IntrusiveNode {
         return (FrameTimer) ((Object) new NanoFrameTimer());
     }
 
-    final void a(int param0, ki param1, float param2, ki param3) {
+    final void setConnectedPieces(int param0, PuzzlePiece param1, float param2, PuzzlePiece param3) {
         try {
           this.field_j = param1;
           this.field_i = param3;
@@ -417,7 +417,7 @@ final class il extends IntrusiveNode {
         }
     }
 
-    il(ki param0, ki param1, float param2) {
+    PuzzlePieceConnection(PuzzlePiece param0, PuzzlePiece param1, float param2) {
         try {
           this.field_j = param0;
           this.field_f = (-1.0f + param2) * param2;

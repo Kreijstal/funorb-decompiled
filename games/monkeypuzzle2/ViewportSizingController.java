@@ -86,7 +86,7 @@ final class ViewportSizingController {
           return;
         }
         this.field_k = this.field_c;
-        if (this.field_h > gb.field_i) {
+        if (this.field_h > VineDistanceConstraint.field_i) {
           this.field_n = false;
         } else {
           this.applyAdaptiveSize(363);
@@ -99,7 +99,7 @@ final class ViewportSizingController {
         if (param0 != -1) {
           return false;
         }
-        stackIn_6_0 = (this.field_h <= gb.field_i) && (af.field_c > 0);
+        stackIn_6_0 = (this.field_h <= VineDistanceConstraint.field_i) && (af.field_c > 0);
         return stackIn_6_0;
     }
 

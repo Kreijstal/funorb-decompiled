@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ac {
+final class ClientRasterAndVectorSupport {
     static boolean field_b;
     static String field_c;
     static String field_d;
@@ -14,7 +14,7 @@ final class ac {
         field_d = null;
     }
 
-    final static float[] a(float[] param0, int param1, float[] param2) {
+    final static float[] subtractVectors(float[] param0, int param1, float[] param2) {
         float[] var3 = null;
         RuntimeException var3_ref = null;
         float[] var4 = null;

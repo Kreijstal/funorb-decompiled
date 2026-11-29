@@ -42,8 +42,8 @@ final class j {
           var1_int = 0;
           var2 = 0;
           while (AwtRasterBuffer.a(-1)) {
-            sj.field_f.e(0);
-            if (sj.field_f.c((byte) -84)) {
+            ModelMesh.field_f.e(0);
+            if (ModelMesh.field_f.c((byte) -84)) {
               var1_int = 1;
             }
             if (DropTargetWidgetContainer.field_H != 13) {
@@ -55,14 +55,14 @@ final class j {
             stackIn_10_0 = 127;
             return stackIn_10_0;
           }
-          sj.field_f.a(q.a(p.field_a, (byte) -36, ei.field_a), q.a(DirectByteStorage.field_e, (byte) -36, qg.field_c), true);
-          if (sj.field_f.c((byte) -99)) {
+          ModelMesh.field_f.a(q.a(p.field_a, (byte) -36, ei.field_a), q.a(DirectByteStorage.field_e, (byte) -36, qg.field_c), true);
+          if (ModelMesh.field_f.c((byte) -99)) {
             var1_int = 1;
           }
           var3 = 0;
           if (var1_int != 0 &&
-            sj.field_f.field_a >= 0) {
-            var3 = NetworkGameClient.field_B[sj.field_f.field_a];
+            ModelMesh.field_f.field_a >= 0) {
+            var3 = NetworkGameClient.field_B[ModelMesh.field_f.field_a];
             if (var3 == 2) {
               tj.a((byte) -123);
             } else if (var3 == 5) {

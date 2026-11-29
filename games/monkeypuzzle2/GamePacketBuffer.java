@@ -45,7 +45,7 @@ final class GamePacketBuffer extends PacketBuffer {
         }
         jc.field_a[ConfirmedEmailAvailabilityValidator.field_n] = param2;
         DebouncedFieldValidator.field_c[ConfirmedEmailAvailabilityValidator.field_n] = param0;
-        rb.field_fb[ConfirmedEmailAvailabilityValidator.field_n] = param5;
+        SocialContactEntry.field_fb[ConfirmedEmailAvailabilityValidator.field_n] = param5;
         int var6 = param0 + (param2 + param5);
         int var7 = var6 == 0 ? 0 : param2 * 1000 / var6;
         AccountServiceResult.field_c[ConfirmedEmailAvailabilityValidator.field_n] = var7;

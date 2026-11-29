@@ -10,7 +10,7 @@ final class PasswordValidator extends TextFieldValidator {
     static ResourceArchive field_p;
     private EditableTextField field_r;
 
-    final static void f(int param0) {
+    final static void drawMovingSceneSprites(int param0) {
         int var1_int = 0;
         int var2 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
@@ -31,7 +31,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static void h(int param0) {
+    final static void clearMeshPriorityBucketCounts(int param0) {
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
@@ -229,10 +229,10 @@ final class PasswordValidator extends TextFieldValidator {
             }
             var6 = new byte[24];
             var2 = var6;
-            if (hj.field_D != null) {
+            if (MonkeyPuzzleGame.field_D != null) {
               try {
-                hj.field_D.seek((byte) 101, 0L);
-                hj.field_D.readFully(3805, var6);
+                MonkeyPuzzleGame.field_D.seek((byte) 101, 0L);
+                MonkeyPuzzleGame.field_D.readFully(3805, var6);
                 for (var3_int = 0; var3_int < 24; var3_int++) {
                   if (0 == var2[var3_int]) {
                     continue;
@@ -277,7 +277,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static IndexedSprite a(String param0, ResourceArchive param1, byte param2, String param3) {
+    final static IndexedSprite loadFirstIndexedSpriteByName(String param0, ResourceArchive param1, byte param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;

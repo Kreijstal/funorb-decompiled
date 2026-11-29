@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class kk {
+final class GameMenuPage {
     private Sprite field_a;
     private int field_g;
     private Sprite[] field_f;
@@ -351,7 +351,7 @@ final class kk {
               var7 = stackIn_12_0;
               var5.drawParagraph(NineSliceFrame.substituteIndexedPlaceholders(new String[]{var7}, WeightedObjectCache.field_a, true), 14, 53, var3 - 30, var4, 1, -1, 0, 0, 14);
             }
-            ac.field_a.setAsRasterTarget((byte) 118);
+            ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 118);
             var6 = this.field_i * var4 / 20;
             stackIn_15_0 = ~var6;
             stackIn_15_1 = ~var4;
@@ -387,24 +387,24 @@ final class kk {
             param0 >= 2) {
             var3 = CacheValueEntry.field_j[this.field_g][param0];
             if (19 == var3) {
-              return 30 + (this.field_f[param0].field_m + fl.field_a[this.field_g]);
+              return 30 + (this.field_f[param0].field_m + VineAndMusicSupport.field_a[this.field_g]);
             }
             decompiledFrameRemainder0 = (var3 == 18);
             if (decompiledFrameRemainder0) {
-              return fl.field_a[this.field_g] - 10 + (-this.field_f[param0].field_m - 20);
+              return VineAndMusicSupport.field_a[this.field_g] - 10 + (-this.field_f[param0].field_m - 20);
             }
           }
           if (decompiledFrameRemainder0) {
-            return fl.field_a[this.field_g];
+            return VineAndMusicSupport.field_a[this.field_g];
           }
         }
         if (param1 != 52) {
           return -100;
         }
         if (3 > param0) {
-          return fl.field_a[this.field_g] + (20 + this.field_f[param0].field_m) * param0;
+          return VineAndMusicSupport.field_a[this.field_g] + (20 + this.field_f[param0].field_m) * param0;
         }
-        return 20 + this.field_f[param0].field_m + fl.field_a[this.field_g];
+        return 20 + this.field_f[param0].field_m + VineAndMusicSupport.field_a[this.field_g];
     }
 
     final void a(boolean param0, boolean param1) {
@@ -439,7 +439,7 @@ final class kk {
         }
         if (param0 < 39) {
           var15 = (Throwable) null;
-          kk.a((String) null, (byte) -126, (Throwable) null);
+          GameMenuPage.a((String) null, (byte) -126, (Throwable) null);
         }
         regionExit1: {
           this.field_a.bindAsRenderTarget();
@@ -452,7 +452,7 @@ final class kk {
           var5 = FullscreenStatusDialog.field_S;
           if (var5.field_l) {
             if (var5.field_g == null) {
-              var6 = re.field_b;
+              var6 = DistortionFalloffTables.field_b;
               if (var14 == 0) {
                 break regionExit1;
               }
@@ -512,7 +512,7 @@ final class kk {
         BoundedRandomAccessFile.field_e.drawParagraph(nc.field_c, 30, var3 - 37, -60 + var2, 40, 1, -1, 1, 0, 12);
         var7 = 137;
         RichTextLayout.field_r.drawCentred(var6, var2 / 2, var7, 9330743, -1);
-        ac.field_a.setAsRasterTarget((byte) 116);
+        ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 116);
         var8 = var3 * this.field_i / 20;
         if (var8 > var3) {
           var8 = var3;
@@ -582,7 +582,7 @@ final class kk {
             this.field_e = PendingGameProgressWrite.field_g;
             if (1 == this.field_g) {
               this.field_e = -1;
-              h.a(0, true);
+              h.queueTutorialHint(0, true);
             }
             if (-1 == this.field_e) {
               continue;
@@ -815,7 +815,7 @@ final class kk {
           var10.drawRightAligned(var7, var12, var10.field_C, var9, -1);
           sd.field_f.draw(var12, -6 + mc.field_b[this.field_g] / 2);
           if (var6 == 11) {
-            stackIn_25_0 = re.field_e;
+            stackIn_25_0 = DistortionFalloffTables.field_e;
           } else {
             stackIn_25_0 = IsaacRandom.field_e;
           }
@@ -827,7 +827,7 @@ final class kk {
         } else {
           var10.drawCentred(var7, var8 >> 1, var10.field_C, var9, -1);
         }
-        ac.field_a.setAsRasterTarget((byte) 114);
+        ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 114);
         var11Lifetime1 = 40 * this.field_i / 20;
         if (var11Lifetime1 > 40 ||
           ResourceArchive.isMessageDialogActive(false)) {
@@ -853,7 +853,7 @@ final class kk {
         int var5 = 86 % ((53 - param0) / 61);
         int var4 = 90;
         RichTextLayout.field_r.drawParagraph(el.field_c, 20, var4, -40 + var2, 200, 9330743, -1, 1, 0, 0);
-        ac.field_a.setAsRasterTarget((byte) 127);
+        ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 127);
         int var6 = this.field_i * var3 / 20;
         if (var3 < var6) {
           var6 = var3;
@@ -1021,7 +1021,7 @@ final class kk {
                   FullscreenStatusDialog.field_S = null;
                   TrackerMusicModule.field_w = TrackerMusicModule.field_w + 1;
                   ProxyAuthenticationRequiredException.field_b = null;
-                  DebouncedFieldValidator.field_f = new hj();
+                  DebouncedFieldValidator.field_f = new MonkeyPuzzleGame();
                   this.field_e = -1;
                   decompiledFrameRemainder0 = false;
                 }
@@ -1038,7 +1038,7 @@ final class kk {
               FullscreenStatusDialog.field_S = null;
               TrackerMusicModule.field_w = TrackerMusicModule.field_w + 1;
               ProxyAuthenticationRequiredException.field_b = null;
-              DebouncedFieldValidator.field_f = new hj();
+              DebouncedFieldValidator.field_f = new MonkeyPuzzleGame();
               this.field_e = -1;
             }
           }
@@ -1058,7 +1058,7 @@ final class kk {
               if (!this.field_c.g(0)) {
                 break;
               }
-              h.a(0, true);
+              h.queueTutorialHint(0, true);
               this.field_e = -1;
               if (var8 == 0) {
                 break;
@@ -1201,7 +1201,7 @@ final class kk {
                 break;
               }
               AccountServiceResult.a((byte) -51, ke.field_h[0]);
-              fl.a(-225);
+              VineAndMusicSupport.increaseMusicVolume(-225);
               if (var8 == 0) {
                 break;
               }
@@ -1211,7 +1211,7 @@ final class kk {
               }
               ChatMessage.field_a = 0;
               if (null != AwtRasterBuffer.field_f) {
-                rb.h(3591);
+                SocialContactEntry.exitFullscreen(3591);
                 if (var8 == 0) {
                   break;
                 }
@@ -1254,7 +1254,7 @@ final class kk {
                 } else {
                   cl.field_d = cl.field_d + var5;
                 }
-                DebouncedFieldValidator.field_f.a(-19921);
+                DebouncedFieldValidator.field_f.updateScoreText(-19921);
                 DebouncedFieldValidator.field_f.field_I = -1;
               }
               regionExit1: {
@@ -1271,7 +1271,7 @@ final class kk {
                     break regionExit1;
                   }
                 }
-                DebouncedFieldValidator.field_f.c((byte) -108);
+                DebouncedFieldValidator.field_f.submitScoreIfEligible((byte) -108);
                 FullscreenStatusDialog.field_S = null;
                 if (FrameTimer.field_b != 0) {
                   if (0 >= DebouncedFieldValidator.field_f.field_A) {
@@ -1388,7 +1388,7 @@ final class kk {
                 break;
               }
               if (AwtRasterBuffer.field_f != null) {
-                rb.h(3591);
+                SocialContactEntry.exitFullscreen(3591);
               }
               hd.openQuitPage(true, WidgetStyleProperties.getActiveApplet(false));
               if (var8 == 0) {
@@ -1396,7 +1396,7 @@ final class kk {
               }
             case 16:
               if (this.field_c.g(0)) {
-                tl.a(-32663, false);
+                tl.setTutorialHintFlags(-32663, false);
                 stackIn_201_0 = !(qb.field_b);
                 qb.field_b = stackIn_201_0;
               }
@@ -1536,7 +1536,7 @@ final class kk {
         this.field_e = this.field_g;
     }
 
-    kk(int param0) {
+    GameMenuPage(int param0) {
         int var2 = 0;
         int var3 = 0;
         int var2Lifetime1;
@@ -1560,7 +1560,7 @@ final class kk {
           }
           var2 = 0;
           while (CacheValueEntry.field_j[param0].length > var2) {
-            this.field_f[var2] = new Sprite(tj.field_c[param0] - fl.field_a[param0], 40);
+            this.field_f[var2] = new Sprite(tj.field_c[param0] - VineAndMusicSupport.field_a[param0], 40);
             var2++;
             if (var3 != 0) {
               decompiledFrameCompleted1 = false;
@@ -1573,7 +1573,7 @@ final class kk {
             var3 != 0) {
             var2Lifetime1 = 0;
             while (var2Lifetime1 < CacheValueEntry.field_j[param0].length) {
-              this.field_f[var2Lifetime1] = new Sprite((-fl.field_a[param0] + tj.field_c[param0] - 30) / 3, 40);
+              this.field_f[var2Lifetime1] = new Sprite((-VineAndMusicSupport.field_a[param0] + tj.field_c[param0] - 30) / 3, 40);
               var2Lifetime1++;
               if (var3 != 0) {
                 decompiledFrameCompleted0 = false;

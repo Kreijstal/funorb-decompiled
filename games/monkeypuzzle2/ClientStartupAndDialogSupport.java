@@ -24,13 +24,13 @@ final class ClientStartupAndDialogSupport {
         RuntimeException decompiledCaughtException = null;
         var2 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          wg.field_j.processPointerInput(v.field_a, TextAccountCredentials.field_g, true, true);
-          wg.field_j.advanceDialogs(126);
+          VineParticle.field_j.processPointerInput(v.field_a, TextAccountCredentials.field_g, true, true);
+          VineParticle.field_j.advanceDialogs(126);
           while (AwtRasterBuffer.a(param0 - 2)) {
-            wg.field_j.processKeyInput(DropTargetWidgetContainer.field_H, 109, MatchingFieldValidator.field_p);
+            VineParticle.field_j.processKeyInput(DropTargetWidgetContainer.field_H, 109, MatchingFieldValidator.field_p);
           }
-          if (-1 != gb.field_f) {
-            var1_int = gb.field_f;
+          if (-1 != VineDistanceConstraint.field_f) {
+            var1_int = VineDistanceConstraint.field_f;
             MouseInputHandler.queueAccountDialogAction(-1, true);
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
@@ -81,7 +81,7 @@ final class ClientStartupAndDialogSupport {
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        sj var4_ref_sj = null;
+        ModelMesh var4_ref_sj = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -95,7 +95,7 @@ final class ClientStartupAndDialogSupport {
         int var13 = 0;
         int var14 = 0;
         int var16 = 0;
-        sj var17 = null;
+        ModelMesh var17 = null;
         int var19 = 0;
         int[] var20 = null;
         int[] var21 = null;
@@ -119,7 +119,7 @@ final class ClientStartupAndDialogSupport {
           var2 = var20;
           for (var3 = 0; var3 < var1_int; var3++) {
             var4_ref_sj = WidgetContainer.field_x[var3];
-            var4_ref_sj.c(74);
+            var4_ref_sj.computeBoundsIfNeeded(74);
             AccountRegistrationPanel.a(var3, 82);
             var5 = var4_ref_sj.field_q + var4_ref_sj.field_G >> 1;
             var6 = var4_ref_sj.field_b + var4_ref_sj.field_j >> 1;

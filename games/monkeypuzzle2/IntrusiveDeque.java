@@ -283,7 +283,7 @@ final class IntrusiveDeque {
             return stackIn_5_0;
           }
           var2 = new BinaryBitmapFont(param1, ValidatedTextField.field_P, mb.field_b, da.field_c, StandardContentDialog.field_ab, GameSocketAndFontSupport.field_b);
-          gb.a(-63);
+          VineDistanceConstraint.clearDecodedSpriteBuffers(-63);
           stackIn_7_0 = var2;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

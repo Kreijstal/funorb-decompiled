@@ -24,8 +24,8 @@ final class vi {
           return;
         }
         try {
-          me.field_f = new ProgressMessageDialog(wg.field_j, IntrusiveDeque.field_c, param0, LoginCredentialKind.field_a, RegistrationAgreementPane.field_F);
-          wg.field_j.showDialog((byte) -63, me.field_f);
+          me.field_f = new ProgressMessageDialog(VineParticle.field_j, IntrusiveDeque.field_c, param0, LoginCredentialKind.field_a, RegistrationAgreementPane.field_F);
+          VineParticle.field_j.showDialog((byte) -63, me.field_f);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "vi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

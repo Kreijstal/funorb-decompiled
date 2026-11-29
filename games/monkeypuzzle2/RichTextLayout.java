@@ -455,9 +455,9 @@ final class RichTextLayout extends TextLayout {
                 !(param2 <= DebouncedFieldValidator.field_c.length)) {
                 DebouncedFieldValidator.field_c = new int[2 * param2];
               }
-              if (null == rb.field_fb ||
-                !(param2 <= rb.field_fb.length)) {
-                rb.field_fb = new int[param2 * 2];
+              if (null == SocialContactEntry.field_fb ||
+                !(param2 <= SocialContactEntry.field_fb.length)) {
+                SocialContactEntry.field_fb = new int[param2 * 2];
               }
               if (AccountServiceResult.field_c == null ||
                 !(param2 <= AccountServiceResult.field_c.length)) {
@@ -467,9 +467,9 @@ final class RichTextLayout extends TextLayout {
                 !(ChatMessage.field_f.length >= param1 + param2)) {
                 ChatMessage.field_f = new int[(param2 + param1) * 2];
               }
-              if (null == gb.field_h ||
-                !(gb.field_h.length >= param2)) {
-                gb.field_h = new boolean[param2 * 2];
+              if (null == VineDistanceConstraint.field_h ||
+                !(VineDistanceConstraint.field_h.length >= param2)) {
+                VineDistanceConstraint.field_h = new boolean[param2 * 2];
               }
             } else {
               if (WhirlpoolHasher.field_e.length >= param2) {
@@ -485,9 +485,9 @@ final class RichTextLayout extends TextLayout {
                   !(param2 <= DebouncedFieldValidator.field_c.length)) {
                   DebouncedFieldValidator.field_c = new int[2 * param2];
                 }
-                if (null == rb.field_fb ||
-                  !(param2 <= rb.field_fb.length)) {
-                  rb.field_fb = new int[param2 * 2];
+                if (null == SocialContactEntry.field_fb ||
+                  !(param2 <= SocialContactEntry.field_fb.length)) {
+                  SocialContactEntry.field_fb = new int[param2 * 2];
                 }
                 if (AccountServiceResult.field_c == null ||
                   !(param2 <= AccountServiceResult.field_c.length)) {
@@ -497,9 +497,9 @@ final class RichTextLayout extends TextLayout {
                   !(ChatMessage.field_f.length >= param1 + param2)) {
                   ChatMessage.field_f = new int[(param2 + param1) * 2];
                 }
-                if (null == gb.field_h ||
-                  !(gb.field_h.length >= param2)) {
-                  gb.field_h = new boolean[param2 * 2];
+                if (null == VineDistanceConstraint.field_h ||
+                  !(VineDistanceConstraint.field_h.length >= param2)) {
+                  VineDistanceConstraint.field_h = new boolean[param2 * 2];
                 }
               } else {
                 WhirlpoolHasher.field_e = new int[param2 * 2];
@@ -515,9 +515,9 @@ final class RichTextLayout extends TextLayout {
                   !(param2 <= DebouncedFieldValidator.field_c.length)) {
                   DebouncedFieldValidator.field_c = new int[2 * param2];
                 }
-                if (null == rb.field_fb ||
-                  !(param2 <= rb.field_fb.length)) {
-                  rb.field_fb = new int[param2 * 2];
+                if (null == SocialContactEntry.field_fb ||
+                  !(param2 <= SocialContactEntry.field_fb.length)) {
+                  SocialContactEntry.field_fb = new int[param2 * 2];
                 }
                 if (AccountServiceResult.field_c == null ||
                   !(param2 <= AccountServiceResult.field_c.length)) {
@@ -527,9 +527,9 @@ final class RichTextLayout extends TextLayout {
                   !(ChatMessage.field_f.length >= param1 + param2)) {
                   ChatMessage.field_f = new int[(param2 + param1) * 2];
                 }
-                if (null == gb.field_h ||
-                  !(gb.field_h.length >= param2)) {
-                  gb.field_h = new boolean[param2 * 2];
+                if (null == VineDistanceConstraint.field_h ||
+                  !(VineDistanceConstraint.field_h.length >= param2)) {
+                  VineDistanceConstraint.field_h = new boolean[param2 * 2];
                 }
               }
             }
@@ -556,9 +556,9 @@ final class RichTextLayout extends TextLayout {
             !(param2 <= DebouncedFieldValidator.field_c.length)) {
             DebouncedFieldValidator.field_c = new int[2 * param2];
           }
-          if (null == rb.field_fb ||
-            !(param2 <= rb.field_fb.length)) {
-            rb.field_fb = new int[param2 * 2];
+          if (null == SocialContactEntry.field_fb ||
+            !(param2 <= SocialContactEntry.field_fb.length)) {
+            SocialContactEntry.field_fb = new int[param2 * 2];
           }
           if (AccountServiceResult.field_c == null ||
             !(param2 <= AccountServiceResult.field_c.length)) {
@@ -566,21 +566,21 @@ final class RichTextLayout extends TextLayout {
           }
           if (ChatMessage.field_f == null) {
             ChatMessage.field_f = new int[(param2 + param1) * 2];
-            if (null == gb.field_h ||
-              !(gb.field_h.length >= param2)) {
-              gb.field_h = new boolean[param2 * 2];
+            if (null == VineDistanceConstraint.field_h ||
+              !(VineDistanceConstraint.field_h.length >= param2)) {
+              VineDistanceConstraint.field_h = new boolean[param2 * 2];
             }
           } else {
             if (ChatMessage.field_f.length >= param1 + param2) {
-              if (null == gb.field_h ||
-                !(gb.field_h.length >= param2)) {
-                gb.field_h = new boolean[param2 * 2];
+              if (null == VineDistanceConstraint.field_h ||
+                !(VineDistanceConstraint.field_h.length >= param2)) {
+                VineDistanceConstraint.field_h = new boolean[param2 * 2];
               }
             } else {
               ChatMessage.field_f = new int[(param2 + param1) * 2];
-              if (null == gb.field_h ||
-                !(gb.field_h.length >= param2)) {
-                gb.field_h = new boolean[param2 * 2];
+              if (null == VineDistanceConstraint.field_h ||
+                !(VineDistanceConstraint.field_h.length >= param2)) {
+                VineDistanceConstraint.field_h = new boolean[param2 * 2];
               }
             }
           }
@@ -593,29 +593,29 @@ final class RichTextLayout extends TextLayout {
             !(param2 <= DebouncedFieldValidator.field_c.length)) {
             DebouncedFieldValidator.field_c = new int[2 * param2];
           }
-          if (null == rb.field_fb ||
-            !(param2 <= rb.field_fb.length)) {
-            rb.field_fb = new int[param2 * 2];
+          if (null == SocialContactEntry.field_fb ||
+            !(param2 <= SocialContactEntry.field_fb.length)) {
+            SocialContactEntry.field_fb = new int[param2 * 2];
           }
           if (AccountServiceResult.field_c == null) {
             AccountServiceResult.field_c = new int[param2 * 2];
             if (ChatMessage.field_f == null) {
               ChatMessage.field_f = new int[(param2 + param1) * 2];
-              if (null == gb.field_h ||
-                !(gb.field_h.length >= param2)) {
-                gb.field_h = new boolean[param2 * 2];
+              if (null == VineDistanceConstraint.field_h ||
+                !(VineDistanceConstraint.field_h.length >= param2)) {
+                VineDistanceConstraint.field_h = new boolean[param2 * 2];
               }
             } else {
               if (ChatMessage.field_f.length >= param1 + param2) {
-                if (null == gb.field_h ||
-                  !(gb.field_h.length >= param2)) {
-                  gb.field_h = new boolean[param2 * 2];
+                if (null == VineDistanceConstraint.field_h ||
+                  !(VineDistanceConstraint.field_h.length >= param2)) {
+                  VineDistanceConstraint.field_h = new boolean[param2 * 2];
                 }
               } else {
                 ChatMessage.field_f = new int[(param2 + param1) * 2];
-                if (null == gb.field_h ||
-                  !(gb.field_h.length >= param2)) {
-                  gb.field_h = new boolean[param2 * 2];
+                if (null == VineDistanceConstraint.field_h ||
+                  !(VineDistanceConstraint.field_h.length >= param2)) {
+                  VineDistanceConstraint.field_h = new boolean[param2 * 2];
                 }
               }
             }
@@ -623,21 +623,21 @@ final class RichTextLayout extends TextLayout {
             if (param2 <= AccountServiceResult.field_c.length) {
               if (ChatMessage.field_f == null) {
                 ChatMessage.field_f = new int[(param2 + param1) * 2];
-                if (null == gb.field_h ||
-                  !(gb.field_h.length >= param2)) {
-                  gb.field_h = new boolean[param2 * 2];
+                if (null == VineDistanceConstraint.field_h ||
+                  !(VineDistanceConstraint.field_h.length >= param2)) {
+                  VineDistanceConstraint.field_h = new boolean[param2 * 2];
                 }
               } else {
                 if (ChatMessage.field_f.length >= param1 + param2) {
-                  if (null == gb.field_h ||
-                    !(gb.field_h.length >= param2)) {
-                    gb.field_h = new boolean[param2 * 2];
+                  if (null == VineDistanceConstraint.field_h ||
+                    !(VineDistanceConstraint.field_h.length >= param2)) {
+                    VineDistanceConstraint.field_h = new boolean[param2 * 2];
                   }
                 } else {
                   ChatMessage.field_f = new int[(param2 + param1) * 2];
-                  if (null == gb.field_h ||
-                    !(gb.field_h.length >= param2)) {
-                    gb.field_h = new boolean[param2 * 2];
+                  if (null == VineDistanceConstraint.field_h ||
+                    !(VineDistanceConstraint.field_h.length >= param2)) {
+                    VineDistanceConstraint.field_h = new boolean[param2 * 2];
                   }
                 }
               }
@@ -645,21 +645,21 @@ final class RichTextLayout extends TextLayout {
               AccountServiceResult.field_c = new int[param2 * 2];
               if (ChatMessage.field_f == null) {
                 ChatMessage.field_f = new int[(param2 + param1) * 2];
-                if (null == gb.field_h ||
-                  !(gb.field_h.length >= param2)) {
-                  gb.field_h = new boolean[param2 * 2];
+                if (null == VineDistanceConstraint.field_h ||
+                  !(VineDistanceConstraint.field_h.length >= param2)) {
+                  VineDistanceConstraint.field_h = new boolean[param2 * 2];
                 }
               } else {
                 if (ChatMessage.field_f.length >= param1 + param2) {
-                  if (null == gb.field_h ||
-                    !(gb.field_h.length >= param2)) {
-                    gb.field_h = new boolean[param2 * 2];
+                  if (null == VineDistanceConstraint.field_h ||
+                    !(VineDistanceConstraint.field_h.length >= param2)) {
+                    VineDistanceConstraint.field_h = new boolean[param2 * 2];
                   }
                 } else {
                   ChatMessage.field_f = new int[(param2 + param1) * 2];
-                  if (null == gb.field_h ||
-                    !(gb.field_h.length >= param2)) {
-                    gb.field_h = new boolean[param2 * 2];
+                  if (null == VineDistanceConstraint.field_h ||
+                    !(VineDistanceConstraint.field_h.length >= param2)) {
+                    VineDistanceConstraint.field_h = new boolean[param2 * 2];
                   }
                 }
               }

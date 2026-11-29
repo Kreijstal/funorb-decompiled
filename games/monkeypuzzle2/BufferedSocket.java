@@ -377,7 +377,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             var1_ref = (Exception) (Object) decompiledCaughtException;
             var7 = (String) null;
-            kk.a((String) null, (byte) 69, (Throwable) ((Object) var1_ref));
+            GameMenuPage.a((String) null, (byte) 69, (Throwable) ((Object) var1_ref));
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

@@ -210,7 +210,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              kk.a((String) null, (byte) 73, (Throwable) ((Object) var2_ref));
+              GameMenuPage.a((String) null, (byte) 73, (Throwable) ((Object) var2_ref));
               decompiledRegionSelector1 = 1;
             }
             if (decompiledRegionSelector1 == 0) {
@@ -225,14 +225,14 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void b(int param0) {
+    final static void resetLevelObjects(int param0) {
         hd.field_u.moveAllToFront(GameAssetsAndSpriteSupport.field_b, param0 + 0);
         ok.field_a.moveAllToFront(GameAssetsAndSpriteSupport.field_b, 0);
         ArchiveIndex.field_h.moveAllToFront(GameAssetsAndSpriteSupport.field_b, 0);
         ArchiveProvider.field_a.moveAllToFront(AccountFormTextValue.field_b, param0 + param0);
         RichTextLayout.field_m.bindAsRenderTarget();
         SoftwareRasterizer.clearRaster();
-        ac.field_a.setAsRasterTarget((byte) 114);
+        ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 114);
         ek.field_b = 0;
         IterableNodeHashTable.field_e = 0;
         ok.field_d = false;

@@ -450,16 +450,16 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static rb a(String param0, int param1) {
+    final static SocialContactEntry a(String param0, int param1) {
         String var2 = null;
-        rb var3 = null;
+        SocialContactEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_7_0 = null;
-        rb stackIn_10_0 = null;
-        rb stackIn_20_0 = null;
+        SocialContactEntry stackIn_10_0 = null;
+        SocialContactEntry stackIn_20_0 = null;
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -475,18 +475,18 @@ final class BufferedRandomAccessFile {
           }
           if (param0.length() == 0) {
             stackIn_7_0 = null;
-            return (rb) (stackIn_7_0);
+            return (SocialContactEntry) (stackIn_7_0);
           }
           var6 = (CharSequence) ((Object) param0);
           var2 = BoundedRandomAccessFile.a((byte) 109, var6);
           if (param1 != -1) {
-            stackIn_10_0 = (rb) null;
+            stackIn_10_0 = (SocialContactEntry) null;
             return stackIn_10_0;
           }
           if (var2 == null) {
             return null;
           }
-          var3 = (rb) (IntrusiveDeque.field_a.a((long)var2.hashCode(), false));
+          var3 = (SocialContactEntry) (IntrusiveDeque.field_a.a((long)var2.hashCode(), false));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_db);
             var4 = BoundedRandomAccessFile.a((byte) 126, var7);
@@ -494,7 +494,7 @@ final class BufferedRandomAccessFile {
               stackIn_20_0 = var3;
               return stackIn_20_0;
             }
-            var3 = (rb) (IntrusiveDeque.field_a.b(-34));
+            var3 = (SocialContactEntry) (IntrusiveDeque.field_a.b(-34));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

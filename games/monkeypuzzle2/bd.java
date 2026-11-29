@@ -26,10 +26,10 @@ final class bd {
             bd.clearLoginDialogReferences((byte) 46);
           }
           RememberedLoginMethod.resetAccountFlowState(param1 ^ -99);
-          wg.field_j.closeAllDialogs(param1 ^ 25);
+          VineParticle.field_j.closeAllDialogs(param1 ^ 25);
           j.field_e = new LoginPanel(IndexedSpriteState.field_b, (String) null, LoginCredentialKind.field_a, param0, param2);
-          StripedProgressWidget.field_C = new StandardContentDialog(wg.field_j, j.field_e);
-          wg.field_j.showDialog((byte) -101, StripedProgressWidget.field_C);
+          StripedProgressWidget.field_C = new StandardContentDialog(VineParticle.field_j, j.field_e);
+          VineParticle.field_j.showDialog((byte) -101, StripedProgressWidget.field_C);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "bd.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
@@ -61,10 +61,10 @@ final class bd {
             bd.clearLoginDialogReferences((byte) 46);
           }
           RememberedLoginMethod.resetAccountFlowState(param1 ^ -99);
-          wg.field_j.closeAllDialogs(param1 ^ 25);
+          VineParticle.field_j.closeAllDialogs(param1 ^ 25);
           j.field_e = new LoginPanel(IndexedSpriteState.field_b, (String) null, LoginCredentialKind.field_a, param0, param2);
-          StripedProgressWidget.field_C = new StandardContentDialog(wg.field_j, j.field_e);
-          wg.field_j.showDialog((byte) -101, StripedProgressWidget.field_C);
+          StripedProgressWidget.field_C = new StandardContentDialog(VineParticle.field_j, j.field_e);
+          VineParticle.field_j.showDialog((byte) -101, StripedProgressWidget.field_C);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "bd.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

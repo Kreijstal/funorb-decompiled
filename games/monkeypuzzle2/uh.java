@@ -4,7 +4,7 @@
 final class uh extends IntrusiveNode {
     static TrackerMusicModule field_e;
 
-    final static float[] a(float[] param0, float param1, byte param2) {
+    final static float[] scaleVector(float[] param0, float param1, byte param2) {
         float[] var3 = null;
         RuntimeException var3_ref = null;
         float[] var4 = null;
@@ -17,7 +17,7 @@ final class uh extends IntrusiveNode {
         try {
           if (param2 < 13) {
             var4 = (float[]) null;
-            uh.a((float[]) null, -2.973829984664917f, (byte) 31);
+            uh.scaleVector((float[]) null, -2.973829984664917f, (byte) 31);
           }
           var5 = new float[2];
           var3 = var5;

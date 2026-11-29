@@ -324,7 +324,7 @@ abstract class NetworkGameClient extends GameApplet {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6_ref = (Exception) (Object) decompiledCaughtException;
             var10 = (String) null;
-            kk.a((String) null, (byte) 110, (Throwable) ((Object) var6_ref));
+            GameMenuPage.a((String) null, (byte) 110, (Throwable) ((Object) var6_ref));
             this.showErrorPage((byte) 87, "crash");
           }
           return;
@@ -512,7 +512,7 @@ abstract class NetworkGameClient extends GameApplet {
             bd.showLoginDialogWithIntGuard(stackIn_110_0, stackIn_112_1, stackIn_113_2, FullscreenNoticeType.field_d);
           }
           if (StrongCacheValueEntry.field_o) {
-            il.a(true);
+            PuzzlePieceConnection.a(true);
           }
           if (null == dk.field_e) {
             dk.field_e = vd.a(false);
@@ -632,7 +632,7 @@ abstract class NetworkGameClient extends GameApplet {
         AccountCreationResultPanel.a(3860, fe.field_h);
         ModalDialogHost.a(fe.field_h, this.field_x, this.field_t, 5000, param0, this.field_p, this.field_u, this.field_w, param5, 5000, this.field_v, (byte) -111, this.field_r, TextAccountCredentials.field_k);
         WidgetStyleProperties.initializeArchiveServices(TextAccountCredentials.field_k, this.field_u, this.field_x, fe.field_h, this.field_r, param0, this.field_p, this.field_v, -2045);
-        sj.initializePunctuationKeyMappings(92);
+        ModelMesh.initializePunctuationKeyMappings(92);
         DisplayNameSelectionPanel.field_A = cf.createMouseWheelInput(param4 + 25427);
         af.a(20, IntHashTable.field_e);
         BoundedRandomAccessFile.field_g = param3;
@@ -641,7 +641,7 @@ abstract class NetworkGameClient extends GameApplet {
         EmailFormatValidator.field_q = param6;
         ph.field_c = param2;
         this.initializePacketLengths(param4 ^ 25184);
-        re.b(75);
+        DistortionFalloffTables.b(75);
     }
 
     final void dispatchCommonPacket(int param0) {
@@ -692,7 +692,7 @@ abstract class NetworkGameClient extends GameApplet {
                                 uc.a(62);
                                 return;
                               }
-                              kk.a("MGS1: " + IndexedSpriteState.a((byte) -49), (byte) 120, (Throwable) null);
+                              GameMenuPage.a("MGS1: " + IndexedSpriteState.a((byte) -49), (byte) 120, (Throwable) null);
                               PacketBuffer.a(-1);
                               return;
                             }
@@ -718,7 +718,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
           return;
         }
-        kk.a("MGS2: " + IndexedSpriteState.a((byte) -38), (byte) 66, (Throwable) null);
+        GameMenuPage.a("MGS2: " + IndexedSpriteState.a((byte) -38), (byte) 66, (Throwable) null);
         PacketBuffer.a(param0 + 28709);
     }
 
@@ -880,19 +880,19 @@ abstract class NetworkGameClient extends GameApplet {
                 var12 = ClientStartupAndDialogSupport.field_e.getDownloadedResponse(18);
                 if (var12 != null) {
                   var7 = sc.decodeCp1252String(var12.payload, var12.position, 78, 0);
-                  ki.a(-125, var7);
+                  PuzzlePiece.a(-125, var7);
                 } else {
                   var9 = (String) null;
-                  ki.a(44, (String) null);
+                  PuzzlePiece.a(44, (String) null);
                 }
                 ClientStartupAndDialogSupport.field_e = null;
               }
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var5 = (Exception) (Object) decompiledCaughtException;
-              kk.a("S1", (byte) 67, (Throwable) ((Object) var5));
+              GameMenuPage.a("S1", (byte) 67, (Throwable) ((Object) var5));
               var10 = (String) null;
-              ki.a(67, (String) null);
+              PuzzlePiece.a(67, (String) null);
               ClientStartupAndDialogSupport.field_e = null;
             }
           }

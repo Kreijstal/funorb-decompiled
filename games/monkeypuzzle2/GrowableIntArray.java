@@ -101,7 +101,7 @@ final class GrowableIntArray {
 
     final static void a(int param0) {
         GzipDecompressor.field_b = NineSliceFrame.b(-11451);
-        wg.field_j = new ModalDialogHost();
+        VineParticle.field_j = new ModalDialogHost();
         if (param0 != -2) {
           GrowableIntArray.a(-67);
         }
@@ -140,13 +140,13 @@ final class GrowableIntArray {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        ki var4_ref_ki = null;
+        PuzzlePiece var4_ref_ki = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;
-        ki var9_ref_ki = null;
+        PuzzlePiece var9_ref_ki = null;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
@@ -155,12 +155,12 @@ final class GrowableIntArray {
         int var14 = 0;
         int var15 = 0;
         Object var16_ref = null;
-        ki var16_ref_ki = null;
+        PuzzlePiece var16_ref_ki = null;
         int var16 = 0;
         int var17 = 0;
         int var18 = 0;
         Object var19 = null;
-        ki var19_ref = null;
+        PuzzlePiece var19_ref = null;
         int var20 = 0;
         int var17Lifetime1;
         var16_ref = null;
@@ -170,22 +170,22 @@ final class GrowableIntArray {
           var1_int = 148;
           var2 = 1;
           var3 = -42 / ((param0 + 12) / 41);
-          var4_ref_ki = (ki) (ArchiveIndex.field_h.beginBackward((byte) -117));
+          var4_ref_ki = (PuzzlePiece) (ArchiveIndex.field_h.beginBackward((byte) -117));
           while (var4_ref_ki != null) {
             if (var2 == 0) {
-              var4_ref_ki.f(-7);
+              var4_ref_ki.advancePieceAnimation(-7);
               var4_ref_ki.field_B = 602.0f;
               var4_ref_ki.field_q = (float)var1_int;
               var1_int += 59;
               if (var4_ref_ki.field_w == 6) {
-                h.a(1, true);
+                h.queueTutorialHint(1, true);
               }
             } else {
               var2 = 0;
               var4_ref_ki.field_q = -100.0f;
               var4_ref_ki.field_B = -100.0f;
             }
-            var4_ref_ki = (ki) (ArchiveIndex.field_h.nextBackward((byte) 63));
+            var4_ref_ki = (PuzzlePiece) (ArchiveIndex.field_h.nextBackward((byte) 63));
           }
           if (ArchiveIndex.field_h.size(-113) < 6 &&
             hd.field_u.isEmpty(11253) &&
@@ -196,7 +196,7 @@ final class GrowableIntArray {
             var6 = 0;
             var7 = 0;
             var8 = 0;
-            var9_ref_ki = (ki) (ok.field_a.beginBackward((byte) -117));
+            var9_ref_ki = (PuzzlePiece) (ok.field_a.beginBackward((byte) -117));
             while (var9_ref_ki != null) {
               if (2 == var9_ref_ki.field_l) {
                 var8 = 1;
@@ -213,7 +213,7 @@ final class GrowableIntArray {
               if (var9_ref_ki.field_l == 3) {
                 var5 = 1;
               }
-              var9_ref_ki = (ki) (ok.field_a.nextBackward((byte) 63));
+              var9_ref_ki = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
             }
             stackIn_30_0 = (var8 == 0) ? 0 : 1;
             if (var5 == 0) {
@@ -245,7 +245,7 @@ final class GrowableIntArray {
             var13 = 0;
             var14 = 0;
             var15 = 0;
-            var16_ref_ki = (ki) (ArchiveIndex.field_h.beginForward(-1));
+            var16_ref_ki = (PuzzlePiece) (ArchiveIndex.field_h.beginForward(-1));
             while (var16_ref_ki != null) {
               if (var16_ref_ki.field_w == 6) {
                 var10++;
@@ -270,7 +270,7 @@ final class GrowableIntArray {
               } else {
                 var12++;
               }
-              var16_ref_ki = (ki) (ArchiveIndex.field_h.nextForward(true));
+              var16_ref_ki = (PuzzlePiece) (ArchiveIndex.field_h.nextForward(true));
             }
             if (var12 > 2 &&
               var9 > 1) {
@@ -346,14 +346,14 @@ final class GrowableIntArray {
                   }
                 }
               }
-              var19_ref = (ki) (GameAssetsAndSpriteSupport.field_b.removeLast(4011));
+              var19_ref = (PuzzlePiece) (GameAssetsAndSpriteSupport.field_b.removeLast(4011));
               if (!(Math.random() < 0.95) &&
                 IterableNodeHashTable.field_c >= 3 &&
                 var10 <= 1) {
-                var19_ref.a(6, var16, -1);
-                h.a(1, true);
+                var19_ref.setPieceTypeAndColor(6, var16, -1);
+                h.queueTutorialHint(1, true);
               } else {
-                var19_ref.a(1, var16, -1);
+                var19_ref.setPieceTypeAndColor(1, var16, -1);
               }
               var19_ref.field_q = -100.0f;
               var19_ref.field_B = -100.0f;

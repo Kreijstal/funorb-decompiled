@@ -13,10 +13,10 @@ final class IntegerRecordResponseSupport {
         try {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;
-          if (null != hj.field_D) {
+          if (null != MonkeyPuzzleGame.field_D) {
             try {
-              hj.field_D.seek((byte) 89, 0L);
-              hj.field_D.write(MonkeyPuzzle2.field_D.payload, MonkeyPuzzle2.field_D.position, (byte) 34, 24);
+              MonkeyPuzzleGame.field_D.seek((byte) 89, 0L);
+              MonkeyPuzzleGame.field_D.write(MonkeyPuzzle2.field_D.payload, MonkeyPuzzle2.field_D.position, (byte) 34, 24);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var1 = (Exception) (Object) decompiledCaughtException;
@@ -63,7 +63,7 @@ final class IntegerRecordResponseSupport {
           var2 = var10.readUnsignedByte((byte) 114);
           var3 = var10.readUnsignedByte((byte) 114);
           if (0 == var2) {
-            var4_ref_bk = (PendingIntegerArrayRead) (wg.field_k.beginBackward((byte) -117));
+            var4_ref_bk = (PendingIntegerArrayRead) (VineParticle.field_k.beginBackward((byte) -117));
             if (var4_ref_bk == null) {
               PacketBuffer.a(-1);
               return;
@@ -82,7 +82,7 @@ final class IntegerRecordResponseSupport {
             return;
           }
           if (1 != var2) {
-            kk.a("LR1: " + IndexedSpriteState.a((byte) -128), (byte) 118, (Throwable) null);
+            GameMenuPage.a("LR1: " + IndexedSpriteState.a((byte) -128), (byte) 118, (Throwable) null);
             PacketBuffer.a(-1);
             return;
           }

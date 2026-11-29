@@ -49,7 +49,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
     }
 
     final static String a(byte param0) {
-        if (ac.field_b) {
+        if (ClientRasterAndVectorSupport.field_b) {
           if (param0 > -125) {
             return (String) null;
           }

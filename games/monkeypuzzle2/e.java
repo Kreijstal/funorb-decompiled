@@ -4,7 +4,7 @@
 final class e {
     static String field_c;
     static int[] field_b;
-    static ki[] field_a;
+    static PuzzlePiece[] field_a;
 
     final static boolean rankingEntryPrecedes(boolean param0, int param1, int param2, byte param3) {
         int var4;
@@ -26,9 +26,9 @@ final class e {
           if (AccountServiceResult.field_c[param1] < AccountServiceResult.field_c[param2]) {
             return false;
           }
-          var4 = rb.field_fb[param2] + jc.field_a[param2] + DebouncedFieldValidator.field_c[param2];
+          var4 = SocialContactEntry.field_fb[param2] + jc.field_a[param2] + DebouncedFieldValidator.field_c[param2];
           var6 = -70 / ((param3 - 51) / 41);
-          var5 = jc.field_a[param1] - (-DebouncedFieldValidator.field_c[param1] - rb.field_fb[param1]);
+          var5 = jc.field_a[param1] - (-DebouncedFieldValidator.field_c[param1] - SocialContactEntry.field_fb[param1]);
           if (var4 < var5) {
             return true;
           }
@@ -49,9 +49,9 @@ final class e {
         if (WhirlpoolHasher.field_e[param2] > WhirlpoolHasher.field_e[param1]) {
           return false;
         }
-        var4Lifetime1 = rb.field_fb[param2] + jc.field_a[param2] + DebouncedFieldValidator.field_c[param2];
+        var4Lifetime1 = SocialContactEntry.field_fb[param2] + jc.field_a[param2] + DebouncedFieldValidator.field_c[param2];
         var6Lifetime1 = -70 / ((param3 - 51) / 41);
-        var5Lifetime1 = jc.field_a[param1] - (-DebouncedFieldValidator.field_c[param1] - rb.field_fb[param1]);
+        var5Lifetime1 = jc.field_a[param1] - (-DebouncedFieldValidator.field_c[param1] - SocialContactEntry.field_fb[param1]);
         if (var4Lifetime1 < var5Lifetime1) {
           return true;
         }
@@ -73,7 +73,7 @@ final class e {
         }
     }
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void unlockAchievement(int param0, byte param1, int param2) {
         int var3 = 1 << param2;
         if ((FullscreenNoticeType.field_c & var3) != 0) {
           return;
@@ -88,7 +88,7 @@ final class e {
           FullscreenNoticeType.field_c = FullscreenNoticeType.field_c | var3;
           if (param1 == 40) {
             var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
-            mb.field_e.addFirst(param1 - 8252, new he(param2));
+            mb.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
             if (var4 == 0) {
               em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
               return;
@@ -97,9 +97,9 @@ final class e {
             em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
             return;
           }
-          field_a = (ki[]) null;
+          field_a = (PuzzlePiece[]) null;
           var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
-          mb.field_e.addFirst(param1 - 8252, new he(param2));
+          mb.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
           if (var4 == 0) {
             em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
             return;
@@ -112,9 +112,9 @@ final class e {
         FrameTimer.field_b = FrameTimer.field_b | var3;
         FullscreenNoticeType.field_c = FullscreenNoticeType.field_c | var3;
         if (param1 != 40) {
-          field_a = (ki[]) null;
+          field_a = (PuzzlePiece[]) null;
           var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
-          mb.field_e.addFirst(param1 - 8252, new he(param2));
+          mb.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
           if (var4 == 0) {
             em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
             return;
@@ -124,7 +124,7 @@ final class e {
           return;
         }
         var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
-        mb.field_e.addFirst(param1 - 8252, new he(param2));
+        mb.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
         if (var4 == 0) {
           em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
           return;
@@ -143,7 +143,7 @@ final class e {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
-        ki var7_ref_ki = null;
+        PuzzlePiece var7_ref_ki = null;
         int var8 = 0;
         var8 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
@@ -165,25 +165,25 @@ final class e {
           if (var3 > 0) {
             var3 = 0;
           }
-          var4 = -(wg.field_g.field_n >> 1) + (240 + var1_int);
-          wg.field_g.draw(var2 + (320 - (wg.field_g.field_m >> 1)), var4);
+          var4 = -(VineParticle.field_g.field_n >> 1) + (240 + var1_int);
+          VineParticle.field_g.draw(var2 + (320 - (VineParticle.field_g.field_m >> 1)), var4);
           EmailFormatValidator.field_n.draw(500, var3 + (30 + var4));
           var5 = -330 + PlayerStatsRequest.field_h;
           if (0 > var5) {
             var5 = 0;
           }
           var5 = var5 * 14;
-          var6 = 240 - (wg.field_g.field_n >> 1) + var5;
+          var6 = 240 - (VineParticle.field_g.field_n >> 1) + var5;
           if (param0 != 117) {
             return;
           }
           UiWidget.field_f[mg.field_q].draw(var2 + (-(UiWidget.field_f[mg.field_q].field_m >> 1) + 320), var6 - (UiWidget.field_f[mg.field_q].field_n - 40));
-          var7_ref_ki = (ki) (bd.field_b.beginBackward((byte) -117));
+          var7_ref_ki = (PuzzlePiece) (bd.field_b.beginBackward((byte) -117));
           while (var7_ref_ki != null) {
             var7_ref_ki.field_q = var7_ref_ki.field_q + (float)var1_int;
             var7_ref_ki.field_B = var7_ref_ki.field_B + (float)var2;
-            var7_ref_ki.a((byte) -65);
-            var7_ref_ki = (ki) (bd.field_b.nextBackward((byte) 63));
+            var7_ref_ki.drawPiece((byte) -65);
+            var7_ref_ki = (PuzzlePiece) (bd.field_b.nextBackward((byte) 63));
           }
           for (var7 = 0; WidgetStyleProperties.field_E > var7; var7++) {
             if (WidgetStyleProperties.field_U[var7] >= 0) {
@@ -224,7 +224,7 @@ final class e {
     }
 
     static {
-        field_a = new ki[1000];
+        field_a = new PuzzlePiece[1000];
         field_b = new int[4];
     }
 }

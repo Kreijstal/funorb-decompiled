@@ -7,7 +7,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
     byte[] field_h;
     long field_e;
 
-    final static boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static boolean computeLineIntersection(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int var9 = -((param2 - param3) * (param5 - param0)) + (param1 - param8) * (-param6 + param7);
         if (0 == var9) {
           return false;
@@ -33,7 +33,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
         field_f = (Sprite[][][]) null;
     }
 
-    final static void a(byte param0) {
+    final static void initializeVinePhysics(byte param0) {
         int var1_int = 0;
         int var2 = 0;
         int var3 = 0;
@@ -45,16 +45,16 @@ final class DelayedIncomingPacket extends IntrusiveNode {
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           for (var1_int = 0; var1_int < 17; var1_int++) {
-            pe.field_d[var1_int] = new wg(320.0f, (float)(-(var1_int * 2) + 0));
+            pe.field_d[var1_int] = new VineParticle(320.0f, (float)(-(var1_int * 2) + 0));
           }
           var1_intLifetime1 = -117 % ((-69 - param0) / 44);
           for (var2 = 1; var2 < 17; var2++) {
-            AccountNameAvailabilityValidator.field_n[var2 - 1] = new gb(pe.field_d[-1 + var2], pe.field_d[var2], 30.0f);
+            AccountNameAvailabilityValidator.field_n[var2 - 1] = new VineDistanceConstraint(pe.field_d[-1 + var2], pe.field_d[var2], 30.0f);
           }
           var2Lifetime1 = 16;
           var3 = 1;
           while (var2Lifetime1 < 32) {
-            AccountNameAvailabilityValidator.field_n[var2Lifetime1] = new gb(pe.field_d[var3], 240.0f, (float)(var3 * 30), 2.0f);
+            AccountNameAvailabilityValidator.field_n[var2Lifetime1] = new VineDistanceConstraint(pe.field_d[var3], 240.0f, (float)(var3 * 30), 2.0f);
             var3++;
             var2Lifetime1++;
           }
@@ -66,7 +66,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
         }
     }
 
-    final static void b(byte param0) {
+    final static void tickVinePhysics(byte param0) {
         float[] dupTemp$0 = null;
         int var5 = 0;
         int stackIn_9_0 = 0;
@@ -88,7 +88,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
             pe.field_d[var2].field_f[0] = 0.0f;
             dupTemp$0 = pe.field_d[var2].field_f;
             dupTemp$0[1] = dupTemp$0[1] + 8.0f;
-            pe.field_d[var2].e(-85);
+            pe.field_d[var2].integratePosition(-85);
           }
           for (var1_intLifetime1 = 0; 3 > var1_intLifetime1; var1_intLifetime1++) {
             stackIn_9_0 = ((1 & var1_intLifetime1) == 0) ? 15 : 0;
@@ -98,7 +98,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
             stackIn_15_0 = ((1 & var1_intLifetime1) == 0) ? -1 : 1;
             var4 = stackIn_15_0;
             for (var5 = var2Lifetime1; var3 != var5; var5 = var5 + var4) {
-              AccountNameAvailabilityValidator.field_n[var5].c((byte) 122);
+              AccountNameAvailabilityValidator.field_n[var5].satisfyDistanceConstraint((byte) 122);
             }
           }
           pe.field_d[0].field_e[1] = 0.0f;
@@ -135,7 +135,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
             field_f = (Sprite[][][]) null;
           }
           var4 = -1L;
-          wg.a(var2, param1, var3, -26372, var4);
+          VineParticle.a(var2, param1, var3, -26372, var4);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "nh.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

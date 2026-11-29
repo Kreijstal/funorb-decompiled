@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rb extends WidgetStyleProperties {
+final class SocialContactEntry extends WidgetStyleProperties {
     String field_bb;
     static int field_cb;
     static int field_eb;
@@ -10,9 +10,9 @@ final class rb extends WidgetStyleProperties {
     int field_gb;
     static String[] field_hb;
 
-    final static int c(byte param0) {
+    final static int getStartupLoadingPercent(byte param0) {
         if (param0 < 5) {
-          rb.h(-39);
+          SocialContactEntry.exitFullscreen(-39);
         }
         if (mc.field_a < 2) {
           return 0;
@@ -70,7 +70,7 @@ final class rb extends WidgetStyleProperties {
         return 100;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void loadPuzzleLevel(int param0, byte param1) {
         int var6_int = 0;
         int[] array$1 = null;
         int var15 = 0;
@@ -86,7 +86,7 @@ final class rb extends WidgetStyleProperties {
         int[] var7 = null;
         int var8 = 0;
         int var9 = 0;
-        ki var9_ref_ki = null;
+        PuzzlePiece var9_ref_ki = null;
         int var10 = 0;
         int var11 = 0;
         int var12 = 0;
@@ -96,7 +96,7 @@ final class rb extends WidgetStyleProperties {
         byte[] var17 = null;
         byte[] var18 = null;
         Object var19 = null;
-        ki var19_ref = null;
+        PuzzlePiece var19_ref = null;
         int[] var20 = null;
         int[] var21 = null;
         byte[] var22 = null;
@@ -126,8 +126,8 @@ final class rb extends WidgetStyleProperties {
           var5 = var3.readUnsignedShort(17277);
           if (var4 != 0) {
             for (var6_int = 0; var5 > var6_int; var6_int++) {
-              var19_ref = (ki) (GameAssetsAndSpriteSupport.field_b.removeLast(param1 + 4069));
-              var19_ref.a((byte) 126, var3);
+              var19_ref = (PuzzlePiece) (GameAssetsAndSpriteSupport.field_b.removeLast(param1 + 4069));
+              var19_ref.decodeAnchoredPiece((byte) 126, var3);
               GameAssetsAndSpriteSupport.field_b.addFirst(-8212, var19_ref);
             }
             var5 = var3.readUnsignedShort(17277);
@@ -135,29 +135,29 @@ final class rb extends WidgetStyleProperties {
           var23 = new int[var5];
           var20 = var23;
           var6 = var20;
-          gb.field_o = 0;
+          VineDistanceConstraint.field_o = 0;
           var24 = new int[var5];
           var21 = var24;
           var7 = var21;
           for (var8 = 0; var5 > var8; var8++) {
-            var9_ref_ki = (ki) (GameAssetsAndSpriteSupport.field_b.removeLast(4011));
-            var9_ref_ki.a((byte) 116, var3);
+            var9_ref_ki = (PuzzlePiece) (GameAssetsAndSpriteSupport.field_b.removeLast(4011));
+            var9_ref_ki.decodeAnchoredPiece((byte) 116, var3);
             if (var9_ref_ki.field_w == 2) {
-              h.a(3, true);
+              h.queueTutorialHint(3, true);
             } else {
               if (3 != var9_ref_ki.field_w) {
                 if (5 == var9_ref_ki.field_w) {
-                  h.a(2, true);
+                  h.queueTutorialHint(2, true);
                 }
               } else {
-                h.a(4, true);
+                h.queueTutorialHint(4, true);
               }
             }
             var9_ref_ki.c((byte) -113);
             var6[var8] = (int)var9_ref_ki.field_B;
             var7[var8] = (int)var9_ref_ki.field_q;
             if (var9_ref_ki.field_w == 0) {
-              gb.field_o = gb.field_o + 1;
+              VineDistanceConstraint.field_o = VineDistanceConstraint.field_o + 1;
             }
             ok.field_a.addFirst(-8212, var9_ref_ki);
           }
@@ -231,7 +231,7 @@ final class rb extends WidgetStyleProperties {
         }
     }
 
-    final static void h(int param0) {
+    final static void exitFullscreen(int param0) {
         ValidationStatusIcon.a(AwtRasterBuffer.field_f, (byte) -125);
         if (param0 != 3591) {
           field_eb = -116;
@@ -241,7 +241,7 @@ final class rb extends WidgetStyleProperties {
         AwtRasterBuffer.field_f = null;
     }
 
-    rb() {
+    SocialContactEntry() {
         super(0L, (WidgetStyleProperties) null);
     }
 

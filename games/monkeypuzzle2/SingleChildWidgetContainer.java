@@ -574,18 +574,18 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             }
             DiskCacheWorker.field_c = new String[var4];
             ArrayBlockSupport.copyObjectRange(vi.field_b, 0, DiskCacheWorker.field_c, 0, var4);
-            re.field_a = new String[var3_int - (var4 + 1)];
-            ArrayBlockSupport.copyObjectRange(vi.field_b, 1 + var4, re.field_a, 0, -1 + var3_int - var4);
+            DistortionFalloffTables.field_a = new String[var3_int - (var4 + 1)];
+            ArrayBlockSupport.copyObjectRange(vi.field_b, 1 + var4, DistortionFalloffTables.field_a, 0, -1 + var3_int - var4);
             if (DiskCacheWorker.field_c.length > wi.field_b.length) {
               stackIn_67_0 = DiskCacheWorker.field_c.length;
             } else {
               stackIn_67_0 = wi.field_b.length;
             }
             var5 = stackIn_67_0;
-            if (SoundCache.field_e.length >= re.field_a.length) {
+            if (SoundCache.field_e.length >= DistortionFalloffTables.field_a.length) {
               stackIn_70_0 = SoundCache.field_e.length;
             } else {
-              stackIn_70_0 = re.field_a.length;
+              stackIn_70_0 = DistortionFalloffTables.field_a.length;
             }
             var6 = stackIn_70_0;
             var7 = var6 + (var5 + 7);
@@ -620,18 +620,18 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             for (var8Lifetime3 = 0; var6 > var8Lifetime3; var8Lifetime3++) {
               stackIn_82_0 = BoundedRandomAccessFile.field_k;
               stackIn_82_1 = var8Lifetime3 + 7 + var5;
-              stackIn_82_2 = re.field_a.length;
+              stackIn_82_2 = DistortionFalloffTables.field_a.length;
               stackIn_82_3 = var8Lifetime3;
               if (stackIn_82_2 <= stackIn_82_3) {
                 stackIn_85_2 = "";
               } else {
-                stackIn_85_2 = re.field_a[var8Lifetime3];
+                stackIn_85_2 = DistortionFalloffTables.field_a[var8Lifetime3];
               }
               stackIn_82_0[stackIn_82_1] = stackIn_85_2;
             }
             ArchiveRequest.field_n = pf.correctedCurrentTimeMillis(0);
           }
-          sj.field_f.field_i = NetworkGameClient.field_B.length;
+          ModelMesh.field_f.field_i = NetworkGameClient.field_B.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; var4Lifetime1 < BoundedRandomAccessFile.field_k.length; var4Lifetime1++) {
             stackIn_91_0 = -108;
@@ -663,7 +663,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           }
           h.field_b = -(var3_intLifetime1 >> 1) + (jc.field_b + var3_intLifetime1);
           sc.field_g = jc.field_b - (var3_intLifetime1 >> 1);
-          ConfirmedEmailAvailabilityValidator.field_s = (SoundCache.field_a + vf.field_b << 1) * sj.field_f.field_i;
+          ConfirmedEmailAvailabilityValidator.field_s = (SoundCache.field_a + vf.field_b << 1) * ModelMesh.field_f.field_i;
           if (param0 >= -92) {
             return;
           }
@@ -676,7 +676,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             }
             ConfirmedEmailAvailabilityValidator.field_s = stackIn_118_0 + stackIn_119_1;
           }
-          ArchiveRequest.field_k = -(ConfirmedEmailAvailabilityValidator.field_s >> 1) + fl.field_b;
+          ArchiveRequest.field_k = -(ConfirmedEmailAvailabilityValidator.field_s >> 1) + VineAndMusicSupport.field_b;
           RegistrationAgreementPane.field_A = new int[BoundedRandomAccessFile.field_k.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = ArchiveRequest.field_k;
@@ -698,9 +698,9 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             var4Lifetime3++;
           }
           if (SoundCache.field_b == 2) {
-            sj.field_f.a(-1, -1, 0, param1);
+            ModelMesh.field_f.a(-1, -1, 0, param1);
           } else {
-            sj.field_f.a(0, q.a(p.field_a, (byte) -36, ei.field_a), 0, param1);
+            ModelMesh.field_f.a(0, q.a(p.field_a, (byte) -36, ei.field_a), 0, param1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

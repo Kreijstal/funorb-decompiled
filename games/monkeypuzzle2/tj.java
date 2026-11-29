@@ -37,11 +37,11 @@ final class tj {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!wg.a(param2, param0, param1, -3)) {
+          if (!VineParticle.a(param2, param0, param1, -3)) {
             return null;
           }
           if (param3 < -14) {
-            stackIn_7_0 = cf.c((byte) 16);
+            stackIn_7_0 = cf.buildDecodedRgbOrArgbSpriteFrames((byte) 16);
             return stackIn_7_0;
           }
           stackIn_5_0 = (Sprite[]) null;
@@ -81,7 +81,7 @@ final class tj {
     final static void a(byte param0) {
         SoundCache.field_e = null;
         DiskCacheWorker.field_c = null;
-        re.field_a = null;
+        DistortionFalloffTables.field_a = null;
         wi.field_b = null;
         ArchiveIndex.field_g = false;
         if (param0 >= -2) {

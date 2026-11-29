@@ -19,12 +19,12 @@ final class AsyncUrlDownload implements Runnable {
 
     final static void a(byte param0, NineSliceFrame param1, int param2, int param3) {
         AccountNameAvailabilityValidator.field_u = param1;
-        wg.field_h = param2;
+        VineParticle.field_h = param2;
         if (param0 != -39) {
           return;
         }
         try {
-          rb.field_cb = param3;
+          SocialContactEntry.field_cb = param3;
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "qa.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

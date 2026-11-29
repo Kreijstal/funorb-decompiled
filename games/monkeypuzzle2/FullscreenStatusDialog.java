@@ -31,7 +31,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               var3 = pd.field_e;
               this.field_p = this.field_p + 10;
               if (da.a(352)) {
-                var3 = kk.field_h;
+                var3 = GameMenuPage.field_h;
                 this.field_p = this.field_p + 20;
               }
             }

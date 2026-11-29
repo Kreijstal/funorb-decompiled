@@ -850,7 +850,7 @@ final class ResourceArchive {
               dk.field_h = kh.field_a;
             }
             if (dk.field_h == kh.field_a &&
-              hj.a(1, true)) {
+              MonkeyPuzzleGame.pollIncomingBytes(1, true)) {
               var6_int = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
               if (var6_int != 0) {
                 dk.field_h = dk.field_d;
@@ -862,15 +862,15 @@ final class ResourceArchive {
               MonkeyPuzzle2.field_D.position = 0;
             }
             if (TextLayout.field_b == dk.field_h &&
-              hj.a(8, true)) {
+              MonkeyPuzzleGame.pollIncomingBytes(8, true)) {
               ld.field_a = MonkeyPuzzle2.field_D.readLong(127);
               MonkeyPuzzle2.field_D.position = 0;
-              ki.a(param0, IntrusiveDeque.field_b, true, param3, param2);
+              PuzzlePiece.a(param0, IntrusiveDeque.field_b, true, param3, param2);
               dk.field_h = qk.field_c;
             }
             boolean decompiledFrameRemainder0 = true;
             if (qk.field_c == dk.field_h &&
-              hj.a(1, true)) {
+              MonkeyPuzzleGame.pollIncomingBytes(1, true)) {
               var6_intLifetime1 = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
               PasswordValidator.field_o = null;
               wk.field_a = var6_intLifetime1;
@@ -895,7 +895,7 @@ final class ResourceArchive {
               }
             }
             if (dk.field_h == ea.field_a &&
-              gb.a(true)) {
+              VineDistanceConstraint.pollVariableLengthPacket(true)) {
               ProxySocketConnector.field_f = MonkeyPuzzle2.field_D.readLong(103);
               ClientStartupAndDialogSupport.field_d = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
               MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
@@ -917,10 +917,10 @@ final class ResourceArchive {
                 MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
                 MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
                 MonkeyPuzzle2.field_D.readInt(param1 ^ 756);
-                il.field_h = MonkeyPuzzle2.field_D.readUnsignedShort(param1 + 16627);
-                il.field_g = new byte[il.field_h];
-                for (var8 = 0; il.field_h > var8; var8++) {
-                  il.field_g[var8] = MonkeyPuzzle2.field_D.readByte(-91);
+                PuzzlePieceConnection.field_h = MonkeyPuzzle2.field_D.readUnsignedShort(param1 + 16627);
+                PuzzlePieceConnection.field_g = new byte[PuzzlePieceConnection.field_h];
+                for (var8 = 0; PuzzlePieceConnection.field_h > var8; var8++) {
+                  PuzzlePieceConnection.field_g[var8] = MonkeyPuzzle2.field_D.readByte(-91);
                 }
               }
               cl.field_e = MonkeyPuzzle2.field_D.readString(-1);
@@ -929,7 +929,7 @@ final class ResourceArchive {
               AlphaWidgetContainer.field_G = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
               dk.field_h = wh.field_b;
               if (IntrusiveDeque.field_b.getCredentialKind(false) != te.field_a) {
-                if (IntrusiveDeque.field_b.getCredentialKind(false) == sj.field_g) {
+                if (IntrusiveDeque.field_b.getCredentialKind(false) == ModelMesh.field_g) {
                   dh.field_d.rememberLoginMethod(false, WidgetStyleProperties.getActiveApplet(false));
                 }
               } else {
@@ -967,7 +967,7 @@ final class ResourceArchive {
               return stackIn_75_0;
             }
             if (dk.field_h == dk.field_d &&
-              gb.a(true)) {
+              VineDistanceConstraint.pollVariableLengthPacket(true)) {
               PacketBuffer.a(param1 - 651);
               if (wk.field_a == 7 &&
                 !DequeCursor.field_e) {

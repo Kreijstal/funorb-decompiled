@@ -51,11 +51,11 @@ class WidgetStyleProperties extends vb {
         try {
           rk.field_g = param0;
           SocketArchiveNetworkClient.field_q = param5;
-          fl.field_d = param7;
+          VineAndMusicSupport.field_d = param7;
           fi.field_d = param1;
           QuickChatPhraseDefinition.field_o = param2;
           oh.field_c = param4;
-          rb.field_eb = param3;
+          SocialContactEntry.field_eb = param3;
           mk.field_f = param6;
           TrackerMusicModule.field_n = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           jc.field_c = new DiskCacheWorker(param0);

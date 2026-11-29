@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sj {
+final class ModelMesh {
     int[] field_J;
     byte field_D;
     short field_k;
@@ -44,7 +44,7 @@ final class sj {
     int field_t;
     short[] field_K;
 
-    final void a(int param0, int param1, int param2, int param3, boolean param4) {
+    final void scaleVertices(int param0, int param1, int param2, int param3, boolean param4) {
         int var7 = MonkeyPuzzle2.field_F ? 1 : 0;
         int var6 = 0;
         if (param4) {
@@ -56,17 +56,17 @@ final class sj {
           this.field_z[var6] = (short)(param2 * this.field_z[var6] / param3);
           var6++;
         }
-        this.a((byte) -113);
+        this.invalidateBounds((byte) -113);
     }
 
-    private final void a(byte param0) {
+    private final void invalidateBounds(byte param0) {
         if (param0 > -97) {
-          sj.initializePunctuationKeyMappings(3);
+          ModelMesh.initializePunctuationKeyMappings(3);
         }
         this.field_i = false;
     }
 
-    final void a(int param0, byte param1, int param2, int param3) {
+    final void translateVertices(int param0, byte param1, int param2, int param3) {
         int var6 = MonkeyPuzzle2.field_F ? 1 : 0;
         int var5 = 0;
         if (param1 <= 11) {
@@ -78,10 +78,10 @@ final class sj {
           this.field_z[var5] = (short)(this.field_z[var5] + param0);
           var5++;
         }
-        this.a((byte) -119);
+        this.invalidateBounds((byte) -119);
     }
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3, int param4) {
+    final static void loadGameplayArt(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3, int param4) {
         IndexedSprite[] var13 = null;
         Sprite var14 = null;
         Sprite[] var6 = null;
@@ -128,10 +128,10 @@ final class sj {
           }
           tj.field_a = ma.a(param3, "aztec_background", param4 + 16711680, "");
           DisplayMode.field_d = new IndexedSprite[4];
-          DisplayMode.field_d[0] = PasswordValidator.a("", param3, (byte) 118, "river_borders");
-          DisplayMode.field_d[1] = PasswordValidator.a("", param3, (byte) 118, "jungle_borders");
-          DisplayMode.field_d[2] = PasswordValidator.a("", param3, (byte) 118, "waterfall_borders");
-          DisplayMode.field_d[3] = PasswordValidator.a("", param3, (byte) 118, "aztec_borders");
+          DisplayMode.field_d[0] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "river_borders");
+          DisplayMode.field_d[1] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "jungle_borders");
+          DisplayMode.field_d[2] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "waterfall_borders");
+          DisplayMode.field_d[3] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "aztec_borders");
           for (var6_intLifetime1 = 0; var6_intLifetime1 < DisplayMode.field_d.length; var6_intLifetime1++) {
             DisplayMode.field_d[var6_intLifetime1].encodeTransparentRuns();
           }
@@ -149,7 +149,7 @@ final class sj {
             var14.addOutline(1);
             dj.field_a[var6_intLifetime2] = var14;
           }
-          ac.field_a.setAsRasterTarget((byte) 120);
+          ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 120);
           AwtRasterBuffer.field_a[param4] = GuestPlayConfirmationForm.a(false, "", param3, "sprite_explorer_idle");
           AwtRasterBuffer.field_a[4] = GuestPlayConfirmationForm.a(false, "", param3, "sprite_explorer_celebrate_maj");
           AwtRasterBuffer.field_a[3] = GuestPlayConfirmationForm.a(false, "", param3, "sprite_explorer_celebrate_min");
@@ -173,7 +173,7 @@ final class sj {
             AwtRasterBuffer.field_a[0][var7].drawOpaque(3, 3);
             h.a(3, 16777215, 0, false, NameSuggestionsPanel.field_F[var7].field_j, 0, NameSuggestionsPanel.field_F[var7].field_k, NameSuggestionsPanel.field_F[var7]);
           }
-          ac.field_a.setAsRasterTarget((byte) 119);
+          ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 119);
           ArchiveNetworkClient.field_f = GuestPlayConfirmationForm.a(false, "", param3, "catapult");
           DebouncedFieldValidator.field_d = ma.a(param3, "sun", 16711680, "");
           AsyncUrlDownload.field_i = ma.a(param3, "moon", param4 ^ 16711680, "");
@@ -225,7 +225,7 @@ final class sj {
           NodeHashTableIterator.field_e = GuestPlayConfirmationForm.a(false, "", param3, "menu_frame");
           PasswordValidator.field_q = GuestPlayConfirmationForm.a(false, "", param3, "menu_monkey");
           ModalDialogHost.field_F = ma.a(param3, "menu_vine", 16711680, "");
-          wg.field_g = ma.a(param3, "title_logo", 16711680, "");
+          VineParticle.field_g = ma.a(param3, "title_logo", 16711680, "");
           UiWidget.field_f = GuestPlayConfirmationForm.a(false, "", param3, "title_monkey");
           w.field_b = GuestPlayConfirmationForm.a(false, "", param3, "title_flashes");
           j.field_c = ma.a(param3, "intro_screen", 16711680, "");
@@ -235,10 +235,10 @@ final class sj {
           sd.field_f = ma.a(param3, "bar", 16711680, "");
           NodeHashTableIterator.field_h = ma.a(param3, "web", 16711680, "");
           tl.field_b = ma.a(param3, "heavy_nut", 16711680, "");
-          SecondaryNodeDeque.field_c[0] = PasswordValidator.a("", param3, (byte) 118, "x1");
-          SecondaryNodeDeque.field_c[1] = PasswordValidator.a("", param3, (byte) 118, "x2");
-          SecondaryNodeDeque.field_c[2] = PasswordValidator.a("", param3, (byte) 118, "x3");
-          SecondaryNodeDeque.field_c[3] = PasswordValidator.a("", param3, (byte) 118, "x4");
+          SecondaryNodeDeque.field_c[0] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "x1");
+          SecondaryNodeDeque.field_c[1] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "x2");
+          SecondaryNodeDeque.field_c[2] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "x3");
+          SecondaryNodeDeque.field_c[3] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "x4");
           SpriteState.field_o = GuestPlayConfirmationForm.a(false, "", param3, "fs_frame");
           DelegatingCanvas.field_b = GuestPlayConfirmationForm.a(false, "", param3, "fs_frame_inv");
           for (var8_intLifetime2 = 0; SecondaryNodeDeque.field_c.length > var8_intLifetime2; var8_intLifetime2++) {
@@ -255,7 +255,7 @@ final class sj {
               var8[var10_intLifetime2].drawGrayModulated(0, 0, ValidationStatusWidget.field_K[var9_intLifetime2]);
             }
           }
-          ac.field_a.setAsRasterTarget((byte) 113);
+          ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 113);
           var17 = IntHashTable.field_b;
           for (var10_intLifetime3 = 0; var10_intLifetime3 < var17.length; var10_intLifetime3++) {
             var11_ref_le = var17[var10_intLifetime3];
@@ -267,12 +267,12 @@ final class sj {
           }
           var18 = new IndexedSprite[6];
           var9 = var18;
-          var9[0] = PasswordValidator.a("", param3, (byte) 118, "keyboard_left");
-          var9[1] = PasswordValidator.a("", param3, (byte) 118, "keyboard_right");
-          var9[2] = PasswordValidator.a("", param3, (byte) 118, "keyboard_enter");
-          var9[3] = PasswordValidator.a("", param3, (byte) 118, "keyboard_space");
-          var9[4] = PasswordValidator.a("", param3, (byte) 118, "keyboard_esc");
-          var9[5] = PasswordValidator.a("", param3, (byte) 118, "keyboard_ctrl");
+          var9[0] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "keyboard_left");
+          var9[1] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "keyboard_right");
+          var9[2] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "keyboard_enter");
+          var9[3] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "keyboard_space");
+          var9[4] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "keyboard_esc");
+          var9[5] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "keyboard_ctrl");
           var20 = new int[var18.length];
           var19 = var20;
           var10 = var19;
@@ -280,13 +280,13 @@ final class sj {
             var10[var11] = -3 + var18[var11].field_l;
           }
           BoundedRandomAccessFile.field_e.setInlineSprites(var9, var20);
-          ac.field_a.setAsRasterTarget((byte) 110);
+          ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 110);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "sj.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
-    final static Sprite a(int param0, int param1, int param2) {
+    final static Sprite createSolidSquareSprite(int param0, int param1, int param2) {
         int var5 = MonkeyPuzzle2.field_F ? 1 : 0;
         Sprite var6 = new Sprite(param0, param0);
         Sprite var3 = var6;
@@ -319,12 +319,12 @@ final class sj {
     public static void b(int param0) {
         field_g = null;
         if (param0 != -21) {
-          sj.initializePunctuationKeyMappings(40);
+          ModelMesh.initializePunctuationKeyMappings(40);
         }
         field_f = null;
     }
 
-    final void c(int param0) {
+    final void computeBoundsIfNeeded(int param0) {
         int var8 = 0;
         int var2;
         int var3;
@@ -381,7 +381,7 @@ final class sj {
         this.field_x = var4;
     }
 
-    sj() {
+    ModelMesh() {
         this.field_i = false;
         this.field_D = (byte) 0;
     }

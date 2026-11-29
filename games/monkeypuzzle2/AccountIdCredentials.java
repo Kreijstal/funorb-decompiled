@@ -79,7 +79,7 @@ class AccountIdCredentials extends LoginCredentials {
         if (param0) {
           AccountIdCredentials.writeProgressMarker(57, -11);
         }
-        return sj.field_g;
+        return ModelMesh.field_g;
     }
 
     public static void clearAccountIdSupportReferences(byte param0) {

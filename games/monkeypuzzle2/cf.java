@@ -26,7 +26,7 @@ final class cf {
         }
     }
 
-    final static Sprite[] c(byte param0) {
+    final static Sprite[] buildDecodedRgbOrArgbSpriteFrames(byte param0) {
         int var2 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -72,7 +72,7 @@ final class cf {
             var1[var2] = (Sprite) ((Object) new ArgbSprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[var2], mb.field_b[var2], da.field_c[var2], StandardContentDialog.field_ab[var2], var17));
           }
         }
-        gb.a(-54);
+        VineDistanceConstraint.clearDecodedSpriteBuffers(-54);
         return var1;
     }
 
@@ -83,7 +83,7 @@ final class cf {
           Throwable decompiledCaughtException = null;
           try {
             if (param0 != 255) {
-              cf.c((byte) 16);
+              cf.buildDecodedRgbOrArgbSpriteFrames((byte) 16);
             }
             stackIn_3_0 = (MouseWheelInput) (Class.forName("MouseWheelHandler").newInstance());
             return stackIn_3_0;

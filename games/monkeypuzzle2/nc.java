@@ -30,7 +30,7 @@ final class nc {
     final static void a(ResourceArchive param0, int param1) {
         int var3 = 0;
         int var4 = 0;
-        sj var5 = null;
+        ModelMesh var5 = null;
         int[] var6 = null;
         int var7 = 0;
         ResourceArchive var8 = null;
@@ -51,7 +51,7 @@ final class nc {
           var11.beginBitAccess(8);
           GameAssetsAndSpriteSupport.field_c = SecondaryNodeDeque.a(12, var11);
           nl.field_a = new int[var3][];
-          WidgetContainer.field_x = new sj[var3];
+          WidgetContainer.field_x = new ModelMesh[var3];
           if (param1 != 2) {
             var8 = (ResourceArchive) null;
             nc.a((ResourceArchive) null, -50);
@@ -64,11 +64,11 @@ final class nc {
           var4Lifetime1 = var10;
           while (var10 < var3) {
             var5 = WidgetContainer.field_x[var10];
-            var5.a(6, 6, 6, 1, false);
-            var5.c(74);
+            var5.scaleVertices(6, 6, 6, 1, false);
+            var5.computeBoundsIfNeeded(74);
             var6 = new int[]{var5.field_G + var5.field_q >> 1, var5.field_b + var5.field_j >> 1, var5.field_t + var5.field_x >> 1};
             nl.field_a[var10] = var6;
-            var5.a(-var6[2], (byte) 70, -var6[0], -var6[1]);
+            var5.translateVertices(-var6[2], (byte) 70, -var6[0], -var6[1]);
             var10++;
           }
           return;
@@ -116,9 +116,9 @@ final class nc {
                 var10 = var10 ^ 285L;
             }
             var12 = var2 ^ var10;
-            field_d[0][var0] = gb.bitwiseOr(var12, gb.bitwiseOr(gb.bitwiseOr(gb.bitwiseOr(var10 << 24, gb.bitwiseOr(var2 << 32, gb.bitwiseOr(var6 << 40, gb.bitwiseOr(var2 << 56, var2 << 48)))), var8 << 16), var4 << 8));
+            field_d[0][var0] = VineDistanceConstraint.bitwiseOr(var12, VineDistanceConstraint.bitwiseOr(VineDistanceConstraint.bitwiseOr(VineDistanceConstraint.bitwiseOr(var10 << 24, VineDistanceConstraint.bitwiseOr(var2 << 32, VineDistanceConstraint.bitwiseOr(var6 << 40, VineDistanceConstraint.bitwiseOr(var2 << 56, var2 << 48)))), var8 << 16), var4 << 8));
             for (var14 = 1; var14 < 8; var14++) {
-                field_d[var14][var0] = gb.bitwiseOr(field_d[var14 - 1][var0] << 56, field_d[var14 - 1][var0] >>> 8);
+                field_d[var14][var0] = VineDistanceConstraint.bitwiseOr(field_d[var14 - 1][var0] << 56, field_d[var14 - 1][var0] >>> 8);
             }
             var0++;
         }

@@ -61,10 +61,10 @@ final class DequeCursor {
         }
     }
 
-    final static Sprite[] a(int param0, int param1) {
+    final static Sprite[] createSolidCenterNineSlice(int param0, int param1) {
         Sprite[] var3 = new Sprite[9];
         Sprite[] var2 = var3;
-        var3[4] = sj.a(64, 74, param0);
+        var3[4] = ModelMesh.createSolidSquareSprite(64, 74, param0);
         if (param1 == -14377) {
           return var2;
         }

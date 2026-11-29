@@ -7,7 +7,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     static int field_b;
 
     final static void queueAccountDialogAction(int param0, boolean param1) {
-        gb.field_f = param0;
+        VineDistanceConstraint.field_f = param0;
         if (!param1) {
           String var3 = (String) null;
           MouseInputHandler.pollAccountDetailsOrRegistration(-59, (AccountFormTextValue) null, -21, false, (AccountFormTextValue) null, 19, (String) null);
@@ -214,7 +214,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             dk.field_h = vd.field_e;
           }
           if (vd.field_e == dk.field_h &&
-            hj.a(1, true)) {
+            MonkeyPuzzleGame.pollIncomingBytes(1, true)) {
             var9Lifetime1 = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
             MonkeyPuzzle2.field_D.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -231,7 +231,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 return stackIn_34_0;
               }
               if (var9Lifetime1 == 99) {
-                hj.a(gb.a((byte) 57), true);
+                MonkeyPuzzleGame.pollIncomingBytes(VineDistanceConstraint.a((byte) 57), true);
                 LoginCredentials.field_b = new Boolean(NetworkGameClient.a((byte) 122, MonkeyPuzzle2.field_D));
                 MonkeyPuzzle2.field_D.position = 0;
               } else {
@@ -243,10 +243,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           }
           if (MonkeyPuzzle2.field_C == dk.field_h) {
             var9Lifetime2 = 2;
-            if (hj.a(var9Lifetime2, true)) {
+            if (MonkeyPuzzleGame.pollIncomingBytes(var9Lifetime2, true)) {
               var10Lifetime1 = MonkeyPuzzle2.field_D.readUnsignedShort(17277);
               MonkeyPuzzle2.field_D.position = 0;
-              if (hj.a(var10Lifetime1, true)) {
+              if (MonkeyPuzzleGame.pollIncomingBytes(var10Lifetime1, true)) {
                 var11 = NameSuggestionsPanel.field_E.length;
                 for (var12 = 0; var11 > var12; var12++) {
                   NameSuggestionsPanel.field_E[var12] = MonkeyPuzzle2.field_D.readPrefixedString((byte) 93);
@@ -259,7 +259,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             }
           }
           if (dk.field_h == ma.field_d &&
-            gb.a(true)) {
+            VineDistanceConstraint.pollVariableLengthPacket(true)) {
             if (wk.field_a != 255) {
               ImageProducerRasterBuffer.field_n = MonkeyPuzzle2.field_D.readString(-1);
             } else {

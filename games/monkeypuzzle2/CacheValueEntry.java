@@ -20,7 +20,7 @@ abstract class CacheValueEntry extends DualLinkNode {
         }
     }
 
-    final static void projectMeshAndQueueFaces(int[] param0, boolean param1, int[] param2, boolean param3, sj param4, byte param5, boolean param6) {
+    final static void projectMeshAndQueueFaces(int[] param0, boolean param1, int[] param2, boolean param3, ModelMesh param4, byte param5, boolean param6) {
         int stackIn_55_0 = 0;
         int stackIn_55_1 = 0;
         int stackIn_67_0 = 0;
@@ -169,7 +169,7 @@ abstract class CacheValueEntry extends DualLinkNode {
                   var26Lifetime1 = param4.field_o[var23Lifetime2];
                   ke.field_b[var23Lifetime2] = var9 + (var18 * var26Lifetime1 + (var15 * var25Lifetime1 + var24Lifetime1 * var12) >> 16);
                   v.field_d[var23Lifetime2] = var10 + (var26Lifetime1 * var19 + var13 * var24Lifetime1 + var16 * var25Lifetime1 >> 16);
-                  he.field_g[var23Lifetime2] = var11 + (var17 * var25Lifetime1 + var24Lifetime1 * var14 + var26Lifetime1 * var20 >> 16);
+                  AchievementNotificationEntry.field_g[var23Lifetime2] = var11 + (var17 * var25Lifetime1 + var24Lifetime1 * var14 + var26Lifetime1 * var20 >> 16);
                   var24Lifetime1 = param4.field_w[var23Lifetime2];
                   var25Lifetime1 = param4.field_H[var23Lifetime2];
                   var26Lifetime1 = param4.field_J[var23Lifetime2];
@@ -225,7 +225,7 @@ abstract class CacheValueEntry extends DualLinkNode {
             stackIn_67_0 = var8;
             stackIn_67_1 = -10;
           }
-          ArchiveProvider.a(stackIn_67_0, stackIn_67_1, var7_int, param3, param4);
+          ArchiveProvider.bucketVisibleMeshFacesByDepth(stackIn_67_0, stackIn_67_1, var7_int, param3, param4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -306,7 +306,7 @@ abstract class CacheValueEntry extends DualLinkNode {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!wg.a(param3, param0, param2, -3)) {
+          if (!VineParticle.a(param3, param0, param2, -3)) {
             stackIn_2_0 = null;
             return (IndexedSprite[]) (stackIn_2_0);
           }

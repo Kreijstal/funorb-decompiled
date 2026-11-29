@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class re {
+final class DistortionFalloffTables {
     static String[] field_a;
     private static int[] field_c;
     static int[] field_d;
@@ -22,7 +22,7 @@ final class re {
         field_d = null;
         field_a = null;
         if (param0 != 9050) {
-          re.clearStaticReferences(-113);
+          DistortionFalloffTables.clearStaticReferences(-113);
         }
         field_c = null;
         field_b = null;

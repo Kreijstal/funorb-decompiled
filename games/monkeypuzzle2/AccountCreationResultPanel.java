@@ -162,12 +162,12 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     final static void a(int param0, int param1) {
         MonkeyPuzzle2.field_E = HighscoreSubmission.field_h[param1];
         if (param0 == 3860) {
-          IntrusiveNode.field_b = he.field_f[param1];
+          IntrusiveNode.field_b = AchievementNotificationEntry.field_f[param1];
           KeyboardInputHandler.field_a = EmailFormatValidator.field_o[param1];
           return;
         }
         AccountCreationResultPanel.a(103, 94);
-        IntrusiveNode.field_b = he.field_f[param1];
+        IntrusiveNode.field_b = AchievementNotificationEntry.field_f[param1];
         KeyboardInputHandler.field_a = EmailFormatValidator.field_o[param1];
     }
 

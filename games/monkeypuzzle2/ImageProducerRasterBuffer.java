@@ -123,17 +123,17 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
     final static void b(boolean param0) {
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
-        ki var1 = null;
+        PuzzlePiece var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
         int var4 = 0;
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var1 = (ki) (hd.field_u.beginBackward((byte) -117));
+          var1 = (PuzzlePiece) (hd.field_u.beginBackward((byte) -117));
           while (var1 != null) {
             if (var1.field_t == null) {
-              var1.b((byte) -106);
-              var1.f(-7);
+              var1.advanceMovingPiece((byte) -106);
+              var1.advancePieceAnimation(-7);
               if ((float)var1.field_y + var1.field_q >= 480.0f) {
                 var1.field_t = GameAssetsAndSpriteSupport.field_b;
               } else {
@@ -153,7 +153,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
                       RichTextWidget.a(-32680, var1, var1.field_G + ((int)var1.field_B - 80), (int)var1.field_q + var1.field_y);
                       if (0 >= var1.field_m &&
                         !var1.field_x) {
-                        var1 = (ki) (hd.field_u.nextBackward((byte) 63));
+                        var1 = (PuzzlePiece) (hd.field_u.nextBackward((byte) 63));
                         continue;
                       }
                       var1.field_t = ok.field_a;
@@ -169,20 +169,20 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
                       if (var2 == 0) {
                         var1.field_v = var1.field_v * 0.5f;
                         var1.field_D = var1.field_D * 0.5f;
-                        var1.b((byte) -115);
+                        var1.advanceMovingPiece((byte) -115);
                       }
                     }
                   }
                 }
               }
             }
-            var1 = (ki) (hd.field_u.nextBackward((byte) 63));
+            var1 = (PuzzlePiece) (hd.field_u.nextBackward((byte) 63));
           }
           if (!param0) {
             ImageProducerRasterBuffer.resendPendingPlayerStatsRequests(6, (byte) 31);
-            ac.field_a.setAsRasterTarget((byte) 127);
+            ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 127);
           } else {
-            ac.field_a.setAsRasterTarget((byte) 127);
+            ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 127);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -368,7 +368,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                   if (!this.field_F) {
                     ok.a(15376);
                   } else {
-                    wg.f(-1);
+                    VineParticle.f(-1);
                   }
                 } else {
                   vf.a(false);
@@ -420,10 +420,10 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             TextFieldValidator.writeIntegerRecordUpdate(25533, var4, param1);
             var4 = (PendingIntegerRecordWrite) (k.field_l.nextBackward((byte) 63));
           }
-          var5 = (PendingIntegerArrayRead) (wg.field_k.beginBackward((byte) -117));
+          var5 = (PendingIntegerArrayRead) (VineParticle.field_k.beginBackward((byte) -117));
           while (var5 != null) {
             vb.a(param1, var5, true);
-            var5 = (PendingIntegerArrayRead) (wg.field_k.nextBackward((byte) 63));
+            var5 = (PendingIntegerArrayRead) (VineParticle.field_k.nextBackward((byte) 63));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

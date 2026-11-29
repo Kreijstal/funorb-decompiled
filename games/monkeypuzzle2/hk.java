@@ -468,7 +468,7 @@ final class hk extends IntrusiveNode {
         for (var2 = 0; DisplayMode.field_c > var2; var2++) {
           var1[var2] = new IndexedSprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[var2], mb.field_b[var2], da.field_c[var2], StandardContentDialog.field_ab[var2], GameSocketAndFontSupport.field_b[var2], LoginCredentialKind.field_d);
         }
-        gb.a(-119);
+        VineDistanceConstraint.clearDecodedSpriteBuffers(-119);
         return var1;
     }
 
@@ -636,7 +636,7 @@ final class hk extends IntrusiveNode {
           this.field_g = param0;
           this.field_j = param0.getTargetVolume();
           this.field_h = param1;
-          this.field_g.setVolume(re.field_e * this.field_j / 256);
+          this.field_g.setVolume(DistortionFalloffTables.field_e * this.field_j / 256);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "hk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

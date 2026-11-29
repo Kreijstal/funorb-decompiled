@@ -85,12 +85,12 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         IndexedSprite var1Lifetime1;
         if (param0 == 15090) {
           var1 = new IndexedSprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[0], mb.field_b[0], da.field_c[0], StandardContentDialog.field_ab[0], GameSocketAndFontSupport.field_b[0], LoginCredentialKind.field_d);
-          gb.a(-45);
+          VineDistanceConstraint.clearDecodedSpriteBuffers(-45);
           return var1;
         }
         DraggableWidgetContainer.j(94);
         var1Lifetime1 = new IndexedSprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[0], mb.field_b[0], da.field_c[0], StandardContentDialog.field_ab[0], GameSocketAndFontSupport.field_b[0], LoginCredentialKind.field_d);
-        gb.a(-45);
+        VineDistanceConstraint.clearDecodedSpriteBuffers(-45);
         return var1Lifetime1;
     }
 
@@ -222,10 +222,10 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
 
     final static te[] j(int param0) {
         if (param0 == 44) {
-          return new te[]{MatchingFieldValidator.field_o, GameApplet.field_g, DisplayMode.field_i, NameSuggestionsPanel.field_D, GuestPlayConfirmationForm.field_I, RegistrationAgreementPane.field_B, GameApplet.field_j, TrackerMusicModule.field_E, PcmResampler.field_d, wa.field_b, ve.field_A, vj.field_a, ph.field_b, he.field_e};
+          return new te[]{MatchingFieldValidator.field_o, GameApplet.field_g, DisplayMode.field_i, NameSuggestionsPanel.field_D, GuestPlayConfirmationForm.field_I, RegistrationAgreementPane.field_B, GameApplet.field_j, TrackerMusicModule.field_E, PcmResampler.field_d, wa.field_b, ve.field_A, vj.field_a, ph.field_b, AchievementNotificationEntry.field_e};
         }
         field_F = -9;
-        return new te[]{MatchingFieldValidator.field_o, GameApplet.field_g, DisplayMode.field_i, NameSuggestionsPanel.field_D, GuestPlayConfirmationForm.field_I, RegistrationAgreementPane.field_B, GameApplet.field_j, TrackerMusicModule.field_E, PcmResampler.field_d, wa.field_b, ve.field_A, vj.field_a, ph.field_b, he.field_e};
+        return new te[]{MatchingFieldValidator.field_o, GameApplet.field_g, DisplayMode.field_i, NameSuggestionsPanel.field_D, GuestPlayConfirmationForm.field_I, RegistrationAgreementPane.field_B, GameApplet.field_j, TrackerMusicModule.field_E, PcmResampler.field_d, wa.field_b, ve.field_A, vj.field_a, ph.field_b, AchievementNotificationEntry.field_e};
     }
 
     static {

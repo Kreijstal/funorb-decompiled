@@ -86,7 +86,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          kk.a("CC1", (byte) 123, (Throwable) ((Object) var6));
+          GameMenuPage.a("CC1", (byte) 123, (Throwable) ((Object) var6));
           AwtRasterBuffer.field_h = null;
           wh.field_e = null;
           return new ChatMessage(param0);

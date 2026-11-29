@@ -72,7 +72,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!wg.a(param2, param0, param1, -3)) {
+          if (!VineParticle.a(param2, param0, param1, -3)) {
             stackIn_2_0 = null;
             return (IndexedSprite) (stackIn_2_0);
           }

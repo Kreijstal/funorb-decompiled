@@ -117,7 +117,7 @@ final class ll {
                 }
                 var2 = te.a("ticketing_gotowebsite", param0 ^ -47);
                 if (var2 != null) {
-                  gb.field_n = TextLineMetrics.a(var2, (byte) -29);
+                  VineDistanceConstraint.field_n = TextLineMetrics.a(var2, (byte) -29);
                 }
                 var2 = te.a("ticketing_waitingformessages", param0 - 43);
                 if (var2 != null) {
@@ -1606,7 +1606,7 @@ final class ll {
                 }
                 var2 = te.a("create_alert_doublespace", -69);
                 if (var2 != null) {
-                  ac.field_d = TextLineMetrics.a(var2, (byte) -56);
+                  ClientRasterAndVectorSupport.field_d = TextLineMetrics.a(var2, (byte) -56);
                 }
                 var2 = te.a("create_alert_passchars", param0 - 36);
                 if (null != var2) {
@@ -2704,7 +2704,7 @@ final class ll {
                 }
                 var2 = te.a("fs_focus_or_resolution", -66);
                 if (var2 != null) {
-                  kk.field_h = TextLineMetrics.a(var2, (byte) -48);
+                  GameMenuPage.field_h = TextLineMetrics.a(var2, (byte) -48);
                 }
                 var2 = te.a("fs_timeout", -56);
                 if (var2 != null) {
@@ -2828,7 +2828,7 @@ final class ll {
                 }
                 var2 = te.a("serviceunavailable", -25);
                 if (null != var2) {
-                  re.field_b = TextLineMetrics.a(var2, (byte) 63);
+                  DistortionFalloffTables.field_b = TextLineMetrics.a(var2, (byte) 63);
                 }
                 var2 = te.a("createtouse", -96);
                 if (null != var2) {
@@ -3076,13 +3076,13 @@ final class ll {
 
     final static void a(int param0) {
         RuntimeException runtimeException = null;
-        ki var1 = null;
+        PuzzlePiece var1 = null;
         int var2 = 0;
         int stackIn_20_0 = 0;
         int stackIn_20_1 = 0;
-        ki stackIn_29_0 = null;
+        PuzzlePiece stackIn_29_0 = null;
         RuntimeException decompiledCaughtException = null;
-        ki var1Lifetime1;
+        PuzzlePiece var1Lifetime1;
         int stackIn_20_0Lifetime1;
         int stackIn_20_1Lifetime1;
         var2 = MonkeyPuzzle2.field_F ? 1 : 0;
@@ -3090,7 +3090,7 @@ final class ll {
           if (param0 != 24733) {
             return;
           }
-          var1 = (ki) (ok.field_a.beginBackward((byte) -117));
+          var1 = (PuzzlePiece) (ok.field_a.beginBackward((byte) -117));
           scanLoop1: while (true) {
             boolean decompiledFrameCompleted0 = true;
             if (null != var1) {
@@ -3100,9 +3100,9 @@ final class ll {
                 while (true) {
                   if (stackIn_20_0 == stackIn_20_1 ||
                     var1.field_w == 3) {
-                    var1.a((byte) -13);
+                    var1.drawPiece((byte) -13);
                   }
-                  var1 = (ki) (ok.field_a.nextBackward((byte) 63));
+                  var1 = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
                   decompiledFrameCompleted0 = false;
                   break;
                 }
@@ -3110,16 +3110,16 @@ final class ll {
               if (decompiledFrameCompleted0) {
                 if (stackIn_20_0 != stackIn_20_1 &&
                   var1.field_w != 3) {
-                  var1.a((byte) -100);
+                  var1.drawPiece((byte) -100);
                 }
-                var1 = (ki) (ok.field_a.nextBackward((byte) 63));
+                var1 = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
                 if (var2 == 0) {
                   continue;
                 }
               }
             }
             if (decompiledFrameCompleted0) {
-              var1 = (ki) (ok.field_a.beginBackward((byte) -117));
+              var1 = (PuzzlePiece) (ok.field_a.beginBackward((byte) -117));
               while (var1 != null) {
                 stackIn_29_0 = var1;
                 if (var2 != 0) {
@@ -3129,18 +3129,18 @@ final class ll {
                 stackIn_20_1Lifetime1 = -3;
                 if (stackIn_20_0Lifetime1 == stackIn_20_1Lifetime1 ||
                   var1.field_w == 3) {
-                  var1.a((byte) -13);
+                  var1.drawPiece((byte) -13);
                 }
-                var1 = (ki) (ok.field_a.nextBackward((byte) 63));
+                var1 = (PuzzlePiece) (ok.field_a.nextBackward((byte) 63));
               }
             }
-            stackIn_29_0 = (ki) (hd.field_u.beginForward(-1));
+            stackIn_29_0 = (PuzzlePiece) (hd.field_u.beginForward(-1));
             break;
           }
           var1Lifetime1 = stackIn_29_0;
           while (var1Lifetime1 != null) {
-            var1Lifetime1.a((byte) -21);
-            var1Lifetime1 = (ki) (hd.field_u.nextForward(true));
+            var1Lifetime1.drawPiece((byte) -21);
+            var1Lifetime1 = (PuzzlePiece) (hd.field_u.nextForward(true));
             if (var2 != 0) {
               return;
             }

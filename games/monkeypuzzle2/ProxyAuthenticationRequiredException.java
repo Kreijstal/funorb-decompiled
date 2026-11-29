@@ -7,7 +7,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static ChatMessage[] field_e;
     static BufferedSocket field_a;
     static String field_c;
-    static kk[] field_d;
+    static GameMenuPage[] field_d;
     static HighscoreSubmission field_b;
     private static String field_z;
 
@@ -32,7 +32,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static {
         field_z = "pg.A(";
         field_c = "Player";
-        field_d = new kk[11];
+        field_d = new GameMenuPage[11];
         field_b = null;
     }
 }

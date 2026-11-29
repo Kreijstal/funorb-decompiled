@@ -4,7 +4,7 @@
 final class pe {
     static Sprite[] field_a;
     private int[] field_b;
-    static wg[] field_d;
+    static VineParticle[] field_d;
     static String field_c;
 
     public static void b(int param0) {
@@ -97,7 +97,7 @@ final class pe {
         }
     }
 
-    final static void a(int param0) {
+    final static void drawGameplayDebugCounters(int param0) {
         int var1 = 69 / ((param0 + 50) / 44);
         if (ok.field_e) {
           BoundedRandomAccessFile.field_e.drawRightAligned("Clearances With Monkeys: " + IterableNodeHashTable.field_e, 635, 30, 16711680, 1);
@@ -316,7 +316,7 @@ final class pe {
     }
 
     static {
-        field_d = new wg[17];
+        field_d = new VineParticle[17];
         field_c = "Tips: <%0>";
     }
 }

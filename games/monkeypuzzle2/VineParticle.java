@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wg extends IntrusiveNode {
+final class VineParticle extends IntrusiveNode {
     float[] field_f;
     float[] field_e;
     float[] field_i;
@@ -67,10 +67,10 @@ final class wg extends IntrusiveNode {
               StatefulStyledWidget.field_t[0].draw(15, 79);
             }
           }
-          ac.field_a.setAsRasterTarget((byte) 118);
+          ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 118);
           if (param0 >= -78) {
             var5 = (float[]) null;
-            wg.a((float[]) null, (byte) -105);
+            VineParticle.squaredVectorLength((float[]) null, (byte) -105);
           }
           DequeCursor.field_b = -1;
           return;
@@ -114,7 +114,7 @@ final class wg extends IntrusiveNode {
         }
     }
 
-    final static float a(float[] param0, byte param1) {
+    final static float squaredVectorLength(float[] param0, byte param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         float stackIn_3_0 = 0.0f;
@@ -125,7 +125,7 @@ final class wg extends IntrusiveNode {
         try {
           if (param1 <= 113) {
             var3 = (CharSequence) null;
-            wg.a(false, (CharSequence) null, 26);
+            VineParticle.a(false, (CharSequence) null, 26);
           }
           stackIn_3_0 = param0[1] * param0[1] + param0[0] * param0[0];
           return stackIn_3_0;
@@ -183,7 +183,7 @@ final class wg extends IntrusiveNode {
             }
             if (param3 != -26372) {
               var8 = (ResourceArchive) null;
-              wg.a(-106, -61, (ResourceArchive) null, -79);
+              VineParticle.a(-106, -61, (ResourceArchive) null, -79);
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -221,14 +221,14 @@ final class wg extends IntrusiveNode {
         StripedProgressWidget.field_C.replaceContent((byte) 73, new GuestPlayConfirmationForm());
         if (param0 != -1) {
           float[] var2 = (float[]) null;
-          wg.a((float[]) null, (byte) -21);
+          VineParticle.squaredVectorLength((float[]) null, (byte) -21);
         }
     }
 
-    final void e(int param0) {
+    final void integratePosition(int param0) {
         float var2 = this.field_e[0];
         float var3 = this.field_e[1];
-        TextFieldValidator.a(this.field_e, -110, vj.a(uh.a(this.field_f, 0.00009999999747378752f, (byte) 40), (byte) -2, ac.a(this.field_i, 117, this.field_e)));
+        TextFieldValidator.addVectorInPlace(this.field_e, -110, vj.a(uh.scaleVector(this.field_f, 0.00009999999747378752f, (byte) 40), (byte) -2, ClientRasterAndVectorSupport.subtractVectors(this.field_i, 117, this.field_e)));
         this.field_i[0] = var2;
         this.field_i[1] = var3;
         if (param0 >= -81) {
@@ -330,7 +330,7 @@ final class wg extends IntrusiveNode {
         field_j = null;
     }
 
-    wg(float param0, float param1) {
+    VineParticle(float param0, float param1) {
         this.field_e = new float[2];
         this.field_f = new float[2];
         this.field_i = new float[2];

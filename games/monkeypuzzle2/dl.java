@@ -242,13 +242,13 @@ final class dl {
           var3 = var2.field_k;
           var4 = var2.field_j;
           vf.a((byte) 127);
-          ki.field_H = new Sprite(var3, var4 * 3 / 4);
-          ki.field_H.bindAsRenderTarget();
+          PuzzlePiece.field_H = new Sprite(var3, var4 * 3 / 4);
+          PuzzlePiece.field_H.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          dj.field_b = new Sprite(var3, -ki.field_H.field_j + var4);
+          dj.field_b = new Sprite(var3, -PuzzlePiece.field_H.field_j + var4);
           dj.field_b.bindAsRenderTarget();
-          var2.drawOpaque(0, -ki.field_H.field_j);
-          dj.field_b.field_q = ki.field_H.field_j;
+          var2.drawOpaque(0, -PuzzlePiece.field_H.field_j);
+          dj.field_b.field_q = PuzzlePiece.field_H.field_j;
           tj.b(653);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "dl.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

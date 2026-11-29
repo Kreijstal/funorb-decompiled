@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ki extends DualLinkNode {
+final class PuzzlePiece extends DualLinkNode {
     private int field_i;
     int field_l;
     int field_m;
@@ -10,7 +10,7 @@ final class ki extends DualLinkNode {
     private int field_k;
     int field_p;
     IntrusiveDeque field_t;
-    ki[] field_o;
+    PuzzlePiece[] field_o;
     int field_w;
     int field_G;
     static int field_s;
@@ -30,7 +30,7 @@ final class ki extends DualLinkNode {
     float field_B;
     float field_D;
 
-    final void f(int param0) {
+    final void advancePieceAnimation(int param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int fieldTemp$2 = 0;
@@ -92,7 +92,7 @@ final class ki extends DualLinkNode {
 
     }
 
-    final static String a(byte param0, String param1) {
+    final static String reverseString(byte param0, String param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -131,7 +131,7 @@ final class ki extends DualLinkNode {
         }
     }
 
-    final void b(byte param0) {
+    final void advanceMovingPiece(byte param0) {
         int stackIn_11_0 = 0;
         int stackIn_17_0 = 0;
         int var2;
@@ -150,13 +150,13 @@ final class ki extends DualLinkNode {
           560.0f <= this.field_B - (float)this.field_G) {
           var2 = 0;
           if (!(80.0f >= (float)this.field_G + this.field_B)) {
-            stackIn_17_0 = (!DelayedIncomingPacket.a(560, 0, (int)this.field_q, (int)(this.field_D + this.field_q), -5425, 560, (int)(this.field_B + this.field_v), (int)this.field_B, 480)) ? 0 : 1;
+            stackIn_17_0 = (!DelayedIncomingPacket.computeLineIntersection(560, 0, (int)this.field_q, (int)(this.field_D + this.field_q), -5425, 560, (int)(this.field_B + this.field_v), (int)this.field_B, 480)) ? 0 : 1;
             var2Lifetime1 = stackIn_17_0;
             if (var2Lifetime1 != 0) {
               this.field_B = (float)(ll.field_a + this.field_G);
             }
           } else {
-            stackIn_11_0 = (!DelayedIncomingPacket.a(80, 0, (int)this.field_q, (int)(this.field_q + this.field_D), -5425, 80, (int)(this.field_v + this.field_B), (int)this.field_B, 480)) ? 0 : 1;
+            stackIn_11_0 = (!DelayedIncomingPacket.computeLineIntersection(80, 0, (int)this.field_q, (int)(this.field_q + this.field_D), -5425, 80, (int)(this.field_v + this.field_B), (int)this.field_B, 480)) ? 0 : 1;
             var2Lifetime1 = stackIn_11_0;
             if (var2Lifetime1 != 0) {
               this.field_B = (float)(ll.field_a - this.field_G);
@@ -171,13 +171,13 @@ final class ki extends DualLinkNode {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void decodeAnchoredPiece(byte param0, PacketBuffer param1) {
         try {
-          this.a(param1, true);
-          this.a(false);
+          this.readLevelPieceFields(param1, true);
+          this.resetPieceState(false);
           this.field_x = true;
           if (param0 < 112) {
-            this.f(113);
+            this.advancePieceAnimation(113);
           }
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ki.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -275,12 +275,12 @@ final class ki extends DualLinkNode {
           this.field_I.drawSilhouette((int)(this.field_B + (float)this.field_G) - 79, (int)((float)this.field_y + this.field_q), 16777212);
           this.field_I.drawSilhouette((int)((float)this.field_G + this.field_B) - 80, (int)((float)this.field_y + this.field_q - 1.0f), 16777215);
           this.field_I.drawSilhouette(-80 + (int)((float)this.field_G + this.field_B), (int)(1.0f + ((float)this.field_y + this.field_q)), 16777214);
-          ac.field_a.setAsRasterTarget((byte) 117);
+          ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 117);
         }
         int var2 = -89 % ((param0 - 59) / 54);
     }
 
-    final void a(byte param0) {
+    final void drawPiece(byte param0) {
         if (this.field_w != 4) {
           if (0 == this.field_w &&
             this.field_m > 0 ||
@@ -300,16 +300,16 @@ final class ki extends DualLinkNode {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void setPieceTypeAndColor(int param0, int param1, int param2) {
         this.field_l = param1;
         if (param2 != -1) {
           this.field_t = (IntrusiveDeque) null;
         }
         this.field_w = param0;
-        this.a(false);
+        this.resetPieceState(false);
     }
 
-    private final void a(PacketBuffer param0, boolean param1) {
+    private final void readLevelPieceFields(PacketBuffer param0, boolean param1) {
         try {
           this.field_B = (float)param0.readInt(-46);
           this.field_q = (float)param0.readInt(127);
@@ -329,10 +329,10 @@ final class ki extends DualLinkNode {
           this.field_y = -51;
         }
         this.field_I.drawSilhouette((int)((float)this.field_G + this.field_B) - 80, (int)((float)this.field_y + this.field_q), this.field_k + 1);
-        ac.field_a.setAsRasterTarget((byte) 124);
+        ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 124);
     }
 
-    private final void a(boolean param0) {
+    private final void resetPieceState(boolean param0) {
         boolean stackIn_3_1 = false;
         boolean stackIn_8_1 = false;
         this.field_A = false;
@@ -355,7 +355,7 @@ final class ki extends DualLinkNode {
           3 == this.field_w) {
           this.field_l = -this.field_k;
         }
-        this.e(123);
+        this.selectPieceSprite(123);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {
@@ -422,7 +422,7 @@ final class ki extends DualLinkNode {
         }
     }
 
-    final void a(boolean param0, ki param1) {
+    final void removeNeighbor(boolean param0, PuzzlePiece param1) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -474,7 +474,7 @@ final class ki extends DualLinkNode {
         }
     }
 
-    private final void e(int param0) {
+    private final void selectPieceSprite(int param0) {
         int var2;
         int var3;
         var3 = MonkeyPuzzle2.field_F ? 1 : 0;
@@ -514,15 +514,15 @@ final class ki extends DualLinkNode {
         }
     }
 
-    ki(int param0, int param1, int param2) {
+    PuzzlePiece(int param0, int param1, int param2) {
         this.field_t = null;
-        this.field_o = new ki[6];
+        this.field_o = new PuzzlePiece[6];
         this.field_m = 0;
         this.field_F = 0;
         this.field_k = param2;
         this.field_l = param1;
         this.field_w = param0;
-        this.a(false);
+        this.resetPieceState(false);
     }
 
     static {
