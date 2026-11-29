@@ -327,7 +327,7 @@ final class MultiplayerRankingTable extends HashNode {
                     if (sceneWidgetPart012Local26.integerState0781 >= integerLocal18) {
                       if ((integerLocal20 & ~sceneWidgetPart012Local26.integerState0782) != 0) {
                         integerLocal41 = LobbyContactRow.highestOneBit((byte) -94, integerLocal20 & ~sceneWidgetPart012Local26.integerState0782);
-                        objectLocal55 = MixedSupport123.stringState0540;
+                        objectLocal55 = ClientNoticeAndTextTables.stringState0540;
                         if (integerLocal41 > 0 &&
                           Sprite.stringArrayArrayState0005 != null &&
                           integerLocal41 <= Sprite.stringArrayArrayState0005.length &&

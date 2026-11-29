@@ -250,7 +250,7 @@ final class VertexMesh {
               stackSceneWidgetLocal4 = MultiplayerRankingTable.sceneWidgetState0012;
               stackIntegerLocal5 = 94;
               if (integerLocal22 == 0) {
-                stackStringLocal6 = MixedSupport145.stringState0610;
+                stackStringLocal6 = TooltipAndAccountSupport.stringState0610;
               } else {
                 stackStringLocal6 = AccountFlowStage.stringState0016;
               }
@@ -346,7 +346,7 @@ final class VertexMesh {
         this.booleanState0210 = booleanArgument1 ? true : false;
     }
 
-    final static ResourceArchive computeResourceArchive1719(int integerArgument1, int integerArgument2) {
+    final static ResourceArchive openGameResourceArchive(int integerArgument1, int integerArgument2) {
         if (integerArgument2 <= 20) {
           integerArrayState0248 = (int[]) null;
         }

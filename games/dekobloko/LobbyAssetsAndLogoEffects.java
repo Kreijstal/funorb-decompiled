@@ -158,8 +158,8 @@ final class LobbyAssetsAndLogoEffects {
           QuickChatAndWidgetSupport.sceneWidgetState0146.rgbSpriteArrayState0033 = WhirlpoolHasher.createGradientPanelSprites(false, 120, false, 8421504, 4210752, -26198);
           ProxyAuthenticationRequiredException.sceneWidgetState0017 = new SceneWidget(0L, (SceneWidget) null);
           ProxyAuthenticationRequiredException.sceneWidgetState0017.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(1, -20982, 3, 114, 6316128, 6316128);
-          MixedSupport005.sceneWidgetState0002 = new SceneWidget(0L, (SceneWidget) null);
-          MixedSupport005.sceneWidgetState0002.rgbSpriteArrayState0033 = TileSpriteRenderer.useFullSpriteBounds((byte) 126, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "popup"));
+          RootInterfaceState.sceneWidgetState0002 = new SceneWidget(0L, (SceneWidget) null);
+          RootInterfaceState.sceneWidgetState0002.rgbSpriteArrayState0033 = TileSpriteRenderer.useFullSpriteBounds((byte) 126, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "popup"));
           rgbSpriteArrayLocal32 = TileSpriteRenderer.useFullSpriteBounds((byte) 118, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "popup_mouseover"));
           rgbSpriteArrayLocal33 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "button");
           rgbSpriteArrayLocal34 = TileSpriteRenderer.useFullSpriteBounds((byte) 119, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "tab_active"));
@@ -205,7 +205,7 @@ final class LobbyAssetsAndLogoEffects {
           AbstractSprite.sceneWidgetState0040 = new SceneWidget(0L, HighscorePlayerNameEntry.sceneWidgetState0110);
           AbstractSprite.sceneWidgetState0040.inheritDefinedStyleProperties(-125, NameSuggestionsPanel.sceneWidgetState0019);
           rgbSpriteArrayLocal36 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "button_mouseover");
-          MixedSupport062.sceneWidgetPart002State0001 = new PopupActionMenu(MixedSupport005.sceneWidgetState0002, rgbSpriteArrayLocal32, StrongObjectCacheEntry.sceneWidgetState0125, NameSuggestionsPanel.sceneWidgetState0019, 3, 2, MixedSupport063.integerState0335, 3, ComponentContainer.integerState0377);
+          MixedSupport062.sceneWidgetPart002State0001 = new PopupActionMenu(RootInterfaceState.sceneWidgetState0002, rgbSpriteArrayLocal32, StrongObjectCacheEntry.sceneWidgetState0125, NameSuggestionsPanel.sceneWidgetState0019, 3, 2, MixedSupport063.integerState0335, 3, ComponentContainer.integerState0377);
           AchievementPopupEntry.sceneWidgetState0128 = new SceneWidget(0L, NameSuggestionsPanel.sceneWidgetState0019);
           AchievementPopupEntry.sceneWidgetState0128.rgbSpriteArrayState0035 = rgbSpriteArrayLocal36;
           AchievementPopupEntry.sceneWidgetState0128.integerState0902 = 1;
@@ -306,8 +306,8 @@ final class LobbyAssetsAndLogoEffects {
           DisplayNameSelectionPanel.sceneWidgetState0014.rgbSpriteState0067 = DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument2, "downbutton_mouseover", "lobby", 8192);
           DisplayNameSelectionPanel.sceneWidgetState0014.rgbSpriteState0066 = DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument2, "downbutton_mouseheld", "lobby", 8192);
           DisplayNameSelectionPanel.sceneWidgetState0014.rgbSpriteState0065 = DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument2, "downbutton_disabled", "lobby", 8192);
-          MixedSupport123.sceneWidgetPart006State0002 = new VerticalScrollbar(0L, MixedSupport098.sceneWidgetState0096, DisplayNameSelectionPanel.sceneWidgetState0014, TextLayout.sceneWidgetState0011, IntrusiveNodeHashTable.sceneWidgetState0088);
-          DropTargetWidgetContainer.sceneWidgetPart010State0002 = new LobbyListPane(0L, (SceneWidget) null, AccountFormSupport.sceneWidgetState0038, MixedSupport123.sceneWidgetPart006State0002, ComponentDecorator.sceneWidgetState0077, (String) null, (String) null);
+          ClientNoticeAndTextTables.sceneWidgetPart006State0002 = new VerticalScrollbar(0L, MixedSupport098.sceneWidgetState0096, DisplayNameSelectionPanel.sceneWidgetState0014, TextLayout.sceneWidgetState0011, IntrusiveNodeHashTable.sceneWidgetState0088);
+          DropTargetWidgetContainer.sceneWidgetPart010State0002 = new LobbyListPane(0L, (SceneWidget) null, AccountFormSupport.sceneWidgetState0038, ClientNoticeAndTextTables.sceneWidgetPart006State0002, ComponentDecorator.sceneWidgetState0077, (String) null, (String) null);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal41) {
           caughtExceptionLocal25 = caughtParameterLocal41;

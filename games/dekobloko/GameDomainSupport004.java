@@ -147,7 +147,7 @@ final class GameDomainSupport004 {
             SoftwareRaster.drawVerticalLine(integerLocal1, integerLocal1 + 1, 14 - (integerLocal1 << 1), 16777215);
           }
           SoftwareRaster.setRasterBuffer(integerArrayLocal17, integerLocal11, integerLocal12);
-          GameplayControls.sceneWidgetPart005State0003 = MixedSupport079.buildQuickChatCategoryMenu(ArchiveIndex.sceneWidgetState0001, NodeDequeCursor.sceneWidgetState0103, mixedSupport003Local10, ClientNoticeAndMenuFrameState.sceneWidgetState0031, 0);
+          GameplayControls.sceneWidgetPart005State0003 = SocialPromptAndQuickChatSupport.buildQuickChatCategoryMenu(ArchiveIndex.sceneWidgetState0001, NodeDequeCursor.sceneWidgetState0103, mixedSupport003Local10, ClientNoticeAndMenuFrameState.sceneWidgetState0031, 0);
           if (byteArgument1 <= 61) {
             return;
           }

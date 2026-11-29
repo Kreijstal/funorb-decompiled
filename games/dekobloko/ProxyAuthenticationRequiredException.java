@@ -43,8 +43,8 @@ final class ProxyAuthenticationRequiredException extends IOException {
     final static void attachKeyboardListeners(java.awt.Component componentArgument1, boolean booleanArgument2) {
         try {
           componentArgument1.setFocusTraversalKeysEnabled(booleanArgument2);
-          componentArgument1.addKeyListener(MixedSupport033.keyboardInputHandlerState0001);
-          componentArgument1.addFocusListener(MixedSupport033.keyboardInputHandlerState0001);
+          componentArgument1.addKeyListener(GameMenuAndAccountSupport.keyboardInputHandlerState0001);
+          componentArgument1.addFocusListener(GameMenuAndAccountSupport.keyboardInputHandlerState0001);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "db.B(" + (componentArgument1 != null ? "{...}" : "null") + ',' + booleanArgument2 + ')');
         }
@@ -61,7 +61,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     }
 
     final static void performAction0335(boolean booleanArgument1) {
-        MixedSupport139.sceneWidgetPart004State0001 = null;
+        PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001 = null;
         if (!booleanArgument1) {
           ProxyAuthenticationRequiredException.performAction0335(true);
         }

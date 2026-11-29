@@ -172,8 +172,8 @@ final class LobbyListPane extends SceneWidget {
     }
 
     final static void performAction1467(byte byteArgument1) {
-        if (MixedSupport005.uiComponentPart016State0001 != null) {
-          MixedSupport005.uiComponentPart016State0001.snapAndPruneDialogs((byte) -66);
+        if (RootInterfaceState.uiComponentPart016State0001 != null) {
+          RootInterfaceState.uiComponentPart016State0001.snapAndPruneDialogs((byte) -66);
         }
         if (null != TextHotspotBounds.uiComponentPart026State0001) {
           TextHotspotBounds.uiComponentPart026State0001.freezeNormalProgressAnimation((byte) 114);
@@ -224,7 +224,7 @@ final class LobbyListPane extends SceneWidget {
         int integerLocal8;
         try {
           LoginCredentialKind.mixedSupport072State0001 = null;
-          RenderingSupport003.booleanState0056 = false;
+          SoundAndChatReportSupport.booleanState0056 = false;
           LoginPanel.booleanState0066 = false;
           AppletNavigationContext.booleanState0065 = false;
           NodeHashTable.nodeDequeState0031 = new NodeDeque();
@@ -233,7 +233,7 @@ final class LobbyListPane extends SceneWidget {
             LobbyListPane.parseIntInRadix(true, -23, -56, (CharSequence) null);
           }
           PlayerNameAvailabilityValidator.nodeDequeState0011 = new NodeDeque();
-          integerArrayLocal1 = MixedSupport088.integerArrayState0172;
+          integerArrayLocal1 = PopupAndWidgetState.integerArrayState0172;
           integerArrayLocal2 = integerArrayLocal1;
           for (integerLocal5 = 0; integerLocal5 < 8; integerLocal5++) {
             integerArrayLocal1[integerLocal5] = 0;

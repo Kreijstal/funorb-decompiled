@@ -334,7 +334,7 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
           if (MixedSupport052.integerState0269 == 11) {
             LobbyAssetsAndLogoEffects.performAction0092((byte) -22);
           }
-          ReturnedShape.performAction1432(12, AccountRegistrationPanel.booleanState0185, TileSpriteRenderer.floatState0002, LoginPanel.stringState0227);
+          ReturnedShape.drawLoginProgressPanel(12, AccountRegistrationPanel.booleanState0185, TileSpriteRenderer.floatState0002, LoginPanel.stringState0227);
           BirthDateChatEnableForm.drawFramebufferToCanvas(1, 0, 0, canvasArgument2);
           if (booleanArgument1) {
             return;

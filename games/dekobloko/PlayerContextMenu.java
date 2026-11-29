@@ -276,15 +276,15 @@ final class PlayerContextMenu {
           return true;
         }
         if (integerArgument1 == 11) {
-          MixedSupport031.setChatChannelVisibility(this.integerState0580, integerArgument2, 0, (byte) 73);
+          ChatVisibilityAndOptionSupport.setChatChannelVisibility(this.integerState0580, integerArgument2, 0, (byte) 73);
           return true;
         }
         if (integerArgument1 == 12) {
-          MixedSupport031.setChatChannelVisibility(this.integerState0580, integerArgument2, 1, (byte) 91);
+          ChatVisibilityAndOptionSupport.setChatChannelVisibility(this.integerState0580, integerArgument2, 1, (byte) 91);
           return true;
         }
         if (integerArgument1 == 13) {
-          MixedSupport031.setChatChannelVisibility(this.integerState0580, integerArgument2, 2, (byte) 91);
+          ChatVisibilityAndOptionSupport.setChatChannelVisibility(this.integerState0580, integerArgument2, 2, (byte) 91);
           return true;
         }
         if (14 == integerArgument1) {

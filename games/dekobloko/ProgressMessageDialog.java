@@ -38,11 +38,11 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         this.replaceContent(uiComponentPart008Local1, (byte) 51);
     }
 
-    final static int computeInteger0592(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static int getDaysInMonth(int integerArgument1, int integerArgument2, int integerArgument3) {
         if (integerArgument2 != integerArgument3) {
           return ClientPlatformUtilities.integerArrayState0045[integerArgument3];
         }
-        if (!MixedSupport079.isLeapYear(integerArgument1, (byte) -96)) {
+        if (!SocialPromptAndQuickChatSupport.isLeapYear(integerArgument1, (byte) -96)) {
           return ClientPlatformUtilities.integerArrayState0045[integerArgument3];
         }
         return 29;
@@ -64,7 +64,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static void performAction0591(SceneWidget sceneWidgetArgument1, boolean booleanArgument2) {
+    final static void resetWidgetVerticalLayout(SceneWidget sceneWidgetArgument1, boolean booleanArgument2) {
         SceneWidget sceneWidgetLocal1 = null;
         SceneWidget sceneWidgetLocal2 = null;
         int integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;

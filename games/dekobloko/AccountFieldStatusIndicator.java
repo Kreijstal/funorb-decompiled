@@ -17,7 +17,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
     static String stringState0401;
 
     AccountFieldStatusIndicator(FieldValidator callbackContract011Argument1, String stringArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
-        super(stringArgument2, MixedSupport139.computeMixedSupport0011725(1424));
+        super(stringArgument2, PopupLayoutAndChatInputSupport.getDefaultTextWidgetRenderer(1424));
         try {
           this.stringState0400 = stringArgument2;
           this.callbackContract011State0003 = callbackContract011Argument1;

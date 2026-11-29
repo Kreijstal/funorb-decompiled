@@ -47,8 +47,8 @@ final class ClientPlatformUtilities {
         if (RichTextLayout.computeBoolean0399((byte) 80)) {
           booleanArgument2 = false;
         }
-        TileSpriteRenderer.performAction0249(booleanArgument2, 1);
-        MixedSupport126.performAction1626((byte) 54);
+        TileSpriteRenderer.drawLobbyTransitionOverlays(booleanArgument2, 1);
+        ClientNoticeAndOverlaySupport.drawQuickChatOverlay((byte) 54);
         if (integerArgument1 != 5) {
           stringState0167 = (String) null;
         }

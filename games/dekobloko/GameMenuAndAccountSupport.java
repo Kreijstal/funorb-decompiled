@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class MixedSupport033 extends HashNode {
+final class GameMenuAndAccountSupport extends HashNode {
     static SceneWidget sceneWidgetState0024;
     static KeyboardInputHandler keyboardInputHandlerState0001;
     int[] integerArrayState0042;
@@ -99,9 +99,9 @@ final class MixedSupport033 extends HashNode {
           renderingSupport007Local19.addMenuOption(new GameMenuOption(5, BirthDateInput.stringState0581, DefaultTextWidgetRenderer.renderingSupport009State0001), 119);
         }
         if (integerArgument6 != 32357) {
-          MixedSupport033.buildGameMenu(false, true, 98, true, false, 42, false, false);
+          GameMenuAndAccountSupport.buildGameMenu(false, true, 98, true, false, 42, false, false);
         }
-        gameDomainSupport002Local10 = new GameMenuOption(6, MixedSupport101.stringState0434, DefaultTextWidgetRenderer.renderingSupport009State0001);
+        gameDomainSupport002Local10 = new GameMenuOption(6, PointerAndDialogLayoutState.stringState0434, DefaultTextWidgetRenderer.renderingSupport009State0001);
         gameDomainSupport002Local11 = new GameMenuOption(7, ClientNoticeAndMenuFrameState.stringState0179, DefaultTextWidgetRenderer.renderingSupport009State0001);
         stackGameDomainSupport002Local5 = gameDomainSupport002Local10;
         stackGameDomainSupport002Local6 = gameDomainSupport002Local11;
@@ -126,11 +126,11 @@ final class MixedSupport033 extends HashNode {
         if (booleanArgument8) {
           integerLocal14 = 0;
           integerLocal15 = LoginCredentials.tutorialTips.length;
-          if (TileSpriteAssets.computeBoolean0502(0, 10040319, MixedSupport088.integerArrayState0172)) {
+          if (TileSpriteAssets.computeBoolean0502(0, 10040319, PopupAndWidgetState.integerArrayState0172)) {
             integerLocal14 += 2;
             integerLocal15 -= 2;
           }
-          renderingSupport007Local19.integerState0370 = ModalDialogHost.computeInteger0830((byte) 114, integerLocal15, AccountRegistrationPanel.randomState0003) + integerLocal14;
+          renderingSupport007Local19.integerState0370 = ModalDialogHost.nextBoundedRandomInt((byte) 114, integerLocal15, AccountRegistrationPanel.randomState0003) + integerLocal14;
           if (booleanArgument1) {
             integerLocal13 = 96;
             if (booleanArgument2) {
@@ -215,10 +215,10 @@ final class MixedSupport033 extends HashNode {
         RuntimeException caughtExceptionLocal12 = null;
         try {
           if (byteArgument4 != -119) {
-            MixedSupport033.buildGameMenu(false, true, -83, false, false, 55, true, true);
+            GameMenuAndAccountSupport.buildGameMenu(false, true, -83, false, false, 55, true, true);
           }
-          integerLocal1 = RenderingSupport003.getBoardFillTier(bucketBoardArgument1, byteArgument4 ^ -54);
-          integerLocal3 = RenderingSupport003.getBoardFillTier(bucketBoardArgument2, 40);
+          integerLocal1 = SoundAndChatReportSupport.getBoardFillTier(bucketBoardArgument1, byteArgument4 ^ -54);
+          integerLocal3 = SoundAndChatReportSupport.getBoardFillTier(bucketBoardArgument2, 40);
           if (2 + integerLocal1 <= integerLocal3) {
             stackIntegerLocal6 = 3;
             return stackIntegerLocal6;
@@ -261,7 +261,7 @@ final class MixedSupport033 extends HashNode {
         RuntimeException caughtExceptionLocal8 = null;
         try {
           if (integerArgument1 != -11079) {
-            MixedSupport033.buildGameMenu(false, false, 6, true, true, -105, true, true);
+            GameMenuAndAccountSupport.buildGameMenu(false, false, 6, true, true, -105, true, true);
           }
           if (AccountFieldStatusIndicator.mixedSupport004State0003 == ModalDialogHost.mixedSupport004State0001) {
             stackObjectLocal2 = null;
@@ -294,9 +294,9 @@ final class MixedSupport033 extends HashNode {
 
     final static void layoutAndDrawLobbyInterface(int integerArgument1) {
         LinkWidgetPainter.performAction1203((byte) -100);
-        ByteArrayPoolSupport.performAction1665(ComponentContainer.integerState0377, MixedSupport139.integerState0855, AlphaWidgetContainer.rgbSpriteArrayState0010[0].integerState0254, GameApplet.integerState0292, SecondaryNodeHashTable.integerState0540, integerArgument1 ^ -110);
+        ByteArrayPoolSupport.performAction1665(ComponentContainer.integerState0377, PopupLayoutAndChatInputSupport.integerState0855, AlphaWidgetContainer.rgbSpriteArrayState0010[0].integerState0254, GameApplet.integerState0292, SecondaryNodeHashTable.integerState0540, integerArgument1 ^ -110);
         if (integerArgument1 != 18) {
-          MixedSupport033.drawLobbyPanelsAndChat(79, true);
+          GameMenuAndAccountSupport.drawLobbyPanelsAndChat(79, true);
         }
     }
 
@@ -306,7 +306,7 @@ final class MixedSupport033 extends HashNode {
         stringState0161 = null;
         keyboardInputHandlerState0001 = null;
         if (integerArgument1 != 30061) {
-          MixedSupport033.getEmailForAccountRequest(120);
+          GameMenuAndAccountSupport.getEmailForAccountRequest(120);
         }
         sceneWidgetState0025 = null;
         stringState0159 = null;
@@ -326,11 +326,11 @@ final class MixedSupport033 extends HashNode {
         }
         MixedSupport029.drawChatPanelAndOverlay((byte) 127, booleanArgument2);
         if (integerArgument1 != 2) {
-          MixedSupport033.drawLobbyPanelsAndChat(123, false);
+          GameMenuAndAccountSupport.drawLobbyPanelsAndChat(123, false);
         }
     }
 
-    MixedSupport033() {
+    GameMenuAndAccountSupport() {
         this.booleanState0041 = false;
     }
 

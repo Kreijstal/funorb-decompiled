@@ -318,7 +318,7 @@ class SceneWidget extends SceneWidgetNode {
             stackObjectLocal4 = null;
             return (BinaryBitmapFont) (stackObjectLocal4);
           }
-          renderingSupport009Local1 = new BinaryBitmapFont(byteArrayArgument1, HighscorePlayerNameEntry.integerArrayState0206, MenuEffectsAndRankingRequests.integerArrayState0047, MixedSupport123.integerArrayState0208, MixedSupport052.integerArrayState0054, TabbedPane.byteArrayArrayState0008);
+          renderingSupport009Local1 = new BinaryBitmapFont(byteArrayArgument1, HighscorePlayerNameEntry.integerArrayState0206, MenuEffectsAndRankingRequests.integerArrayState0047, ClientNoticeAndTextTables.integerArrayState0208, MixedSupport052.integerArrayState0054, TabbedPane.byteArrayArrayState0008);
           AppletSessionCookie.clearSpriteDecodeBuffers(127);
           if (byteArgument2 != -5) {
             byteArrayLocal3 = (byte[]) null;
@@ -496,7 +496,7 @@ class SceneWidget extends SceneWidgetNode {
             this.integerState0888 = 0;
           }
         }
-        stackBooleanLocal1 = (!PlayerMenuAndTooltipSupport.booleanState0179) && (SoftwareRaster.integerState0282 <= HashNode.integerState0069) && (HashNode.integerState0069 < SoftwareRaster.integerState0281) && (SoftwareRaster.integerState0280 <= MixedSupport101.integerState0590) && (MixedSupport101.integerState0590 < SoftwareRaster.integerState0283);
+        stackBooleanLocal1 = (!PlayerMenuAndTooltipSupport.booleanState0179) && (SoftwareRaster.integerState0282 <= HashNode.integerState0069) && (HashNode.integerState0069 < SoftwareRaster.integerState0281) && (SoftwareRaster.integerState0280 <= PointerAndDialogLayoutState.integerState0590) && (PointerAndDialogLayoutState.integerState0590 < SoftwareRaster.integerState0283);
         this.booleanState0211 = stackBooleanLocal1;
         if (0 == DualNode.integerState0062) {
           this.integerState0888 = 0;
@@ -520,7 +520,7 @@ class SceneWidget extends SceneWidgetNode {
         if (this.integerState0888 != 0 &&
           this.booleanState0219) {
           this.integerState0890 = -integerArgument1 + HashNode.integerState0069 - this.integerState0897;
-          this.integerState0903 = -this.integerState0894 + MixedSupport101.integerState0590 - integerArgument6;
+          this.integerState0903 = -this.integerState0894 + PointerAndDialogLayoutState.integerState0590 - integerArgument6;
           if (this.integerState0890 < 0) {
             this.integerState0890 = 0;
           }

@@ -296,21 +296,21 @@ final class RichTextLayout extends TextLayout {
     }
 
     final static String computeString0397(boolean booleanArgument1) {
-        if (MixedSupport145.booleanState0222) {
+        if (TooltipAndAccountSupport.booleanState0222) {
           if (!booleanArgument1) {
             RichTextLayout.computeString0397(true);
             return null;
           }
           return null;
         }
-        if (EmailValidationError.integerState0341 < MixedSupport088.integerState0545) {
+        if (EmailValidationError.integerState0341 < PopupAndWidgetState.integerState0545) {
           if (!booleanArgument1) {
             RichTextLayout.computeString0397(true);
             return null;
           }
           return null;
         }
-        if (LoginPanel.integerState0274 + MixedSupport088.integerState0545 > EmailValidationError.integerState0341) {
+        if (LoginPanel.integerState0274 + PopupAndWidgetState.integerState0545 > EmailValidationError.integerState0341) {
           return LocalIdentityAndFriendsPanel.stringState0295;
         }
         if (!booleanArgument1) {
@@ -417,7 +417,7 @@ final class RichTextLayout extends TextLayout {
           if (ChatHistoryAndReportState.sceneWidgetPart007State0001 != null) {
             return true;
           }
-          if (!DualNodeDeque.computeBoolean0035(48)) {
+          if (!DualNodeDeque.isQuickChatHelpOrOverlayOpen(48)) {
             return false;
           }
           return true;
@@ -431,7 +431,7 @@ final class RichTextLayout extends TextLayout {
         if (ChatHistoryAndReportState.sceneWidgetPart007State0001 != null) {
           return true;
         }
-        if (!DualNodeDeque.computeBoolean0035(48)) {
+        if (!DualNodeDeque.isQuickChatHelpOrOverlayOpen(48)) {
           return false;
         }
         return true;

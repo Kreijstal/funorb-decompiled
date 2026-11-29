@@ -112,8 +112,8 @@ final class LoginProgressSupport {
         try {
           DisplayMode.booleanState0025 = booleanArgument1;
           AbuseReportPanel.booleanState0113 = true;
-          MultiplayerRankingTable.uiComponentPart012State0001 = new ProgressMessageDialog(MixedSupport005.uiComponentPart016State0001, GameMenuOption.bitmapFontState0012, stringArgument3, BirthDateInput.booleanState0198, DisplayMode.booleanState0025);
-          MixedSupport005.uiComponentPart016State0001.showDialog((byte) -115, MultiplayerRankingTable.uiComponentPart012State0001);
+          MultiplayerRankingTable.uiComponentPart012State0001 = new ProgressMessageDialog(RootInterfaceState.uiComponentPart016State0001, GameMenuOption.bitmapFontState0012, stringArgument3, BirthDateInput.booleanState0198, DisplayMode.booleanState0025);
+          RootInterfaceState.uiComponentPart016State0001.showDialog((byte) -115, MultiplayerRankingTable.uiComponentPart012State0001);
           if (integerArgument2 > -20) {
             integerState0933 = -117;
           }

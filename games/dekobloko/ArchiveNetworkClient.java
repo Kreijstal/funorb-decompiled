@@ -38,7 +38,7 @@ abstract class ArchiveNetworkClient {
         try {
           charSequenceLocal16 = (CharSequence) ((Object) stringArgument1);
           if (!DisplayMode.isValidDisplayName(charSequenceLocal16, (byte) -70)) {
-            stackStringLocal1 = RenderingSupport003.stringState0199;
+            stackStringLocal1 = SoundAndChatReportSupport.stringState0199;
             return stackStringLocal1;
           }
           if (LocalIdentityAndFriendsPanel.matchesLocalDisplayName(stringArgument1, true)) {
@@ -116,7 +116,7 @@ abstract class ArchiveNetworkClient {
               } else {
                 stringArgument1 = FramedAccountTextStyle.stringState0115;
               }
-              MixedSupport025.uiComponentPart013State0001.setAccountAndClearPassword(PlayerNamePrompt.stringState0217, 30534);
+              LoginAndBoardViewState.uiComponentPart013State0001.setAccountAndClearPassword(PlayerNamePrompt.stringState0217, 30534);
             }
             if (integerArgument3 == 10) {
               integerLocal1 = 0;
@@ -134,7 +134,7 @@ abstract class ArchiveNetworkClient {
             if (integerArgument3 != 256 &&
               integerArgument3 != 10 &&
               !BirthDateInput.booleanState0198) {
-              MixedSupport025.uiComponentPart013State0001.clearCredentials(51);
+              LoginAndBoardViewState.uiComponentPart013State0001.clearCredentials(51);
             }
           }
           if (integerArgument2 == 0) {

@@ -391,7 +391,7 @@ final class MixedSupport083 {
                   MusicTrackPlayback.sceneWidgetState0091.booleanState0212 = false;
                   if (MusicTrackPlayback.sceneWidgetState0091.booleanState0211) {
                     if (0 != PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.integerState0773) {
-                      PlayerMenuAndTooltipSupport.stringState0515 = NodeHashTableIterator.substituteIndexedPlaceholders(94, EmailFormatValidator.stringState0257, new String[]{MixedSupport031.stringState0152});
+                      PlayerMenuAndTooltipSupport.stringState0515 = NodeHashTableIterator.substituteIndexedPlaceholders(94, EmailFormatValidator.stringState0257, new String[]{ChatVisibilityAndOptionSupport.stringState0152});
                       if (integerLocal49 != 0) {
                         PlayerMenuAndTooltipSupport.stringState0515 = MusicTrack.stringState0561;
                       }

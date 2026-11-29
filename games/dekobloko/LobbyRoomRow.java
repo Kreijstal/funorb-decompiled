@@ -71,10 +71,10 @@ final class LobbyRoomRow extends SceneWidget {
 
     final static boolean dispatchPlayerNamePromptKey(byte byteArgument1) {
         int integerLocal1 = -89 % ((76 - byteArgument1) / 36);
-        if (MixedSupport139.sceneWidgetPart004State0001 == null) {
+        if (PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001 == null) {
           return false;
         }
-        if (MixedSupport139.sceneWidgetPart004State0001.handlePlayerNameKey(261)) {
+        if (PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001.handlePlayerNameKey(261)) {
           return true;
         }
         return false;

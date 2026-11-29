@@ -270,7 +270,7 @@ final class WidgetStateStyle {
             if (StandardContentDialog.mixedSupport132State0009 == MusicTrackPlayback.mixedSupport132State0007 &&
               MixedSupport098.computeBoolean1219(25973, 1)) {
               integerLocal28 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -46);
-              MixedSupport139.stringState0594 = null;
+              PopupLayoutAndChatInputSupport.stringState0594 = null;
               HashNode.integerState0070 = integerLocal28;
               LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
               if (integerLocal28 != 0 &&
@@ -334,10 +334,10 @@ final class WidgetStateStyle {
               StandardContentDialog.mixedSupport132State0009 = SoftwareFramebuffer.mixedSupport132State0012;
               if (LobbyContactRow.mixedSupport043State0001.getLoginCredentialKind(18) != StartupArchiveLoadStep.mixedSupport048State0002) {
                 if (LobbyContactRow.mixedSupport043State0001.getLoginCredentialKind(18) == MusicTrack.mixedSupport048State0003) {
-                  RenderingSupport003.mixedSupport061State0002.rememberLoginMethod(-117, DraggableWidgetContainer.getActiveApplet(25144));
+                  SoundAndChatReportSupport.mixedSupport061State0002.rememberLoginMethod(-117, DraggableWidgetContainer.getActiveApplet(25144));
                 }
               } else {
-                MixedSupport005.mixedSupport061State0001.rememberLoginMethod(-69, DraggableWidgetContainer.getActiveApplet(byteArgument4 ^ 25103));
+                RootInterfaceState.mixedSupport061State0001.rememberLoginMethod(-69, DraggableWidgetContainer.getActiveApplet(byteArgument4 ^ 25103));
               }
               VerticalScrollbar.booleanState0083 = false;
               if (stringLocal20 != null) {

@@ -336,7 +336,7 @@ abstract class ModalDialog extends ComponentContainer {
           }
           QuickChatMenu.integerState0330 = (BufferedSocket.integerState0665 + AccountFieldStatusIndicator.integerState0575 << 1) * LocalIdentityAndFriendsPanel.mixedSupport116State0001.integerState0756;
           DisplayModeController.integerState0700 = -(integerLocal33 >> 1) + (integerLocal33 + BufferedSocket.integerState0661);
-          RenderingSupport003.integerState0251 = BufferedSocket.integerState0661 - (integerLocal33 >> 1);
+          SoundAndChatReportSupport.integerState0251 = BufferedSocket.integerState0661 - (integerLocal33 >> 1);
           for (integerLocal35 = 0; EditableTextField.stringArrayState0039.length > integerLocal35; integerLocal35++) {
             stackIntegerLocal12 = QuickChatMenu.integerState0330;
             if (LocalIdentityAndFriendsPanel.integerArrayState0119[integerLocal35] < 0) {
@@ -368,7 +368,7 @@ abstract class ModalDialog extends ComponentContainer {
             integerLocal36++;
           }
           if (StatefulWidgetPainter.integerState0054 != 2) {
-            LocalIdentityAndFriendsPanel.mixedSupport116State0001.initializeSelection(0, 0, MixedSupport126.computeInteger1627(HashNode.integerState0069, (byte) -81, MixedSupport101.integerState0590), booleanArgument3);
+            LocalIdentityAndFriendsPanel.mixedSupport116State0001.initializeSelection(0, 0, ClientNoticeAndOverlaySupport.findClientNoticeButtonAt(HashNode.integerState0069, (byte) -81, PointerAndDialogLayoutState.integerState0590), booleanArgument3);
           } else {
             LocalIdentityAndFriendsPanel.mixedSupport116State0001.initializeSelection(-1, 0, -1, booleanArgument3);
           }
@@ -440,7 +440,7 @@ abstract class ModalDialog extends ComponentContainer {
         if (byteArgument1 > -12) {
           characterArrayState0003 = (char[]) null;
         }
-        MixedSupport005.uiComponentPart016State0001 = new ModalDialogHost();
+        RootInterfaceState.uiComponentPart016State0001 = new ModalDialogHost();
         ArchiveNetworkClient.performAction0348(true, true, (byte) 66);
     }
 

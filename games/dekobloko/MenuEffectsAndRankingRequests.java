@@ -129,7 +129,7 @@ final class MenuEffectsAndRankingRequests {
           integerLocal1 = -26 % ((integerArgument1 - 37) / 58);
           SessionAndPrivateChatState.uiComponentPart016State0003.processPointerInput(VerticalScrollbar.integerState0343, true, DualNodeDeque.integerState0016, 29166);
           SessionAndPrivateChatState.uiComponentPart016State0003.advanceDialogs(0);
-          while (DualNodeDeque.computeBoolean0027(50)) {
+          while (DualNodeDeque.pollKeyboardEventWithIntegerArgument(50)) {
             SessionAndPrivateChatState.uiComponentPart016State0003.processKeyInput(KeyboardEventState.integerState0931, ArchiveRequestManager.characterState0002, (byte) 121);
           }
           return;

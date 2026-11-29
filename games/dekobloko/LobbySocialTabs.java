@@ -16,8 +16,8 @@ final class LobbySocialTabs {
         if (WidgetThemeAndTooltipRenderer.rgbSpriteState0008 == null) {
           return -1;
         }
-        if (MixedSupport025.integerState0151 <= integerArgument1 &&
-          WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0258 + MixedSupport025.integerState0151 > integerArgument1 &&
+        if (LoginAndBoardViewState.integerState0151 <= integerArgument1 &&
+          WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0258 + LoginAndBoardViewState.integerState0151 > integerArgument1 &&
           MenuSelectionInput.integerState0751 <= integerArgument2 &&
           integerArgument2 < MenuSelectionInput.integerState0751 + WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0255) {
           return 0;
@@ -77,10 +77,10 @@ final class LobbySocialTabs {
           LobbySocialTabs.drawMembershipBenefitsButton(127, 8, false, -33);
         }
         EmailValidationError.sceneWidgetState0060.setBoundsAndResetScroll(ValidationStatus.sceneWidgetState0112.integerState0896, 0, 0, ComponentContainer.integerState0377, 0);
-        TabbedPane.sceneWidgetState0114.setBoundsAndResetScroll(-2 - MixedSupport139.integerState0855 + (ValidationStatus.sceneWidgetState0112.integerState0896 - 80) - 2, 0, ComponentContainer.integerState0377 + 2, 18, 0);
-        TextLayout.sceneWidgetState0010.setBoundsAndResetScroll(MixedSupport139.integerState0855 + 82, 0, 2 + ComponentContainer.integerState0377, 18, -80 - MixedSupport139.integerState0855 + (ValidationStatus.sceneWidgetState0112.integerState0896 - 2));
-        LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.setLobbyPaneBounds(0, 1, -ComponentContainer.integerState0377 + (ValidationStatus.sceneWidgetState0112.integerState0915 - 22), ComponentContainer.integerState0377 + 22, MixedSupport139.integerState0855, 2, ValidationStatus.sceneWidgetState0112.integerState0896, 20);
-        RenderingSupport003.sceneWidgetPart010State0001.layoutLobbyPaneContents(MixedSupport139.integerState0855, 20, 2, 16);
+        TabbedPane.sceneWidgetState0114.setBoundsAndResetScroll(-2 - PopupLayoutAndChatInputSupport.integerState0855 + (ValidationStatus.sceneWidgetState0112.integerState0896 - 80) - 2, 0, ComponentContainer.integerState0377 + 2, 18, 0);
+        TextLayout.sceneWidgetState0010.setBoundsAndResetScroll(PopupLayoutAndChatInputSupport.integerState0855 + 82, 0, 2 + ComponentContainer.integerState0377, 18, -80 - PopupLayoutAndChatInputSupport.integerState0855 + (ValidationStatus.sceneWidgetState0112.integerState0896 - 2));
+        LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.setLobbyPaneBounds(0, 1, -ComponentContainer.integerState0377 + (ValidationStatus.sceneWidgetState0112.integerState0915 - 22), ComponentContainer.integerState0377 + 22, PopupLayoutAndChatInputSupport.integerState0855, 2, ValidationStatus.sceneWidgetState0112.integerState0896, 20);
+        SoundAndChatReportSupport.sceneWidgetPart010State0001.layoutLobbyPaneContents(PopupLayoutAndChatInputSupport.integerState0855, 20, 2, 16);
     }
 
     LobbySocialTabs(String stringArgument1, SceneWidget sceneWidgetArgument2) {
@@ -88,7 +88,7 @@ final class LobbySocialTabs {
         SceneWidget[] sceneWidgetArrayLocal2 = null;
         try {
           stringArrayLocal1 = new String[]{stringArgument1, DialWidgetPainter.stringState0033, ConfirmedEmailAvailabilityValidator.stringState0536};
-          sceneWidgetArrayLocal2 = new SceneWidget[]{sceneWidgetArgument2, ValidationStatus.sceneWidgetState0112, (SceneWidget) ((Object) RenderingSupport003.sceneWidgetPart010State0001)};
+          sceneWidgetArrayLocal2 = new SceneWidget[]{sceneWidgetArgument2, ValidationStatus.sceneWidgetState0112, (SceneWidget) ((Object) SoundAndChatReportSupport.sceneWidgetPart010State0001)};
           this.sceneWidgetPart011State0001 = new TabbedPane(0L, GameMenuOption.sceneWidgetState0022, stringArrayLocal1, TileSpriteAssets.sceneWidgetState0026, sceneWidgetArrayLocal2, 0);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ak.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ')');

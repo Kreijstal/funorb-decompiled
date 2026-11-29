@@ -325,7 +325,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           !(ArrayWidgetContainer.booleanArrayState0007.length >= integerArgument2)) {
           ArrayWidgetContainer.booleanArrayState0007 = new boolean[2 * integerArgument2];
         }
-        RenderingSupport003.integerState0252 = 2147483647;
+        SoundAndChatReportSupport.integerState0252 = 2147483647;
         ClientThemeSetup.integerState0066 = -2147483648;
         ValidatedTextField.integerState0556 = 0;
         BirthDateChatEnableForm.integerState0504 = integerArgument1;

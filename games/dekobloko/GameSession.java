@@ -976,11 +976,11 @@ final class GameSession {
               }
             }
           }
-          integerLocal89 = MixedSupport033.getRelativeBoardFillTier(bucketBoardLocal63, (BucketBoard) (objectLocal94), this.integerState0641, (byte) -119);
+          integerLocal89 = GameMenuAndAccountSupport.getRelativeBoardFillTier(bucketBoardLocal63, (BucketBoard) (objectLocal94), this.integerState0641, (byte) -119);
           if ((0 > this.integerState0612 ||
             bucketBoardLocal38 == null ||
             0 == bucketBoardLocal63.livesRemaining) && this.mixedSupport028State0001.integerState0168 == 2) {
-            integerLocal47 = MixedSupport033.getRelativeBoardFillTier((BucketBoard) (objectLocal94), bucketBoardLocal63, this.integerState0641, (byte) -119);
+            integerLocal47 = GameMenuAndAccountSupport.getRelativeBoardFillTier((BucketBoard) (objectLocal94), bucketBoardLocal63, this.integerState0641, (byte) -119);
             if (integerLocal47 > integerLocal89) {
               integerLocal89 = integerLocal47;
             }
@@ -1026,7 +1026,7 @@ final class GameSession {
             }
           }
           integerLocal80 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(MenuBackgroundState.stringState0236);
-          MixedSupport123.integerState0788 = integerLocal80 + 32;
+          ClientNoticeAndTextTables.integerState0788 = integerLocal80 + 32;
         }
         if (this.booleanState0140) {
           if (booleanArgument2) {
@@ -1038,18 +1038,18 @@ final class GameSession {
               if (this.integerState0602 >= 50) {
                 stackIntegerLocal14 = 0;
               } else {
-                stackIntegerLocal14 = 320 - MixedSupport123.integerState0788 / 2;
+                stackIntegerLocal14 = 320 - ClientNoticeAndTextTables.integerState0788 / 2;
               }
               integerLocal77 = stackIntegerLocal14;
               if (HashNode.integerState0069 >= integerLocal77 &&
-                HashNode.integerState0069 < integerLocal77 + MixedSupport123.integerState0788 &&
-                RichTextLayout.sceneWidgetState0021.integerState0903 - 28 <= MixedSupport101.integerState0590 &&
-                RichTextLayout.sceneWidgetState0021.integerState0903 > MixedSupport101.integerState0590) {
+                HashNode.integerState0069 < integerLocal77 + ClientNoticeAndTextTables.integerState0788 &&
+                RichTextLayout.sceneWidgetState0021.integerState0903 - 28 <= PointerAndDialogLayoutState.integerState0590 &&
+                RichTextLayout.sceneWidgetState0021.integerState0903 > PointerAndDialogLayoutState.integerState0590) {
                 TextLineMetrics.booleanState0119 = true;
               }
               if (QuickChatMenu.integerState0328 != 0 &&
                 integerLocal77 <= LoginPanel.integerState0276 &&
-                MixedSupport123.integerState0788 + integerLocal77 > LoginPanel.integerState0276 &&
+                ClientNoticeAndTextTables.integerState0788 + integerLocal77 > LoginPanel.integerState0276 &&
                 -28 + RichTextLayout.sceneWidgetState0021.integerState0903 <= TextLineMetrics.integerState0535 &&
                 RichTextLayout.sceneWidgetState0021.integerState0903 > TextLineMetrics.integerState0535) {
                 if (this.integerState0612 < 0) {
@@ -1087,7 +1087,7 @@ final class GameSession {
                     stackObjectLocal19 = this;
                     stackBooleanLocal20 = true;
                   }
-                  this.renderingSupport007State0008 = MixedSupport145.createInGameMenu(stackIntegerLocal17, stackBooleanLocal18, stackBooleanLocal20);
+                  this.renderingSupport007State0008 = TooltipAndAccountSupport.createInGameMenu(stackIntegerLocal17, stackBooleanLocal18, stackBooleanLocal20);
                 }
                 if (this.integerState0630 >= 40) {
                   this.renderingSupport007State0008.integerState0365 = this.renderingSupport007State0008.integerState0365 + 16;
@@ -1143,7 +1143,7 @@ final class GameSession {
           this.finishSinglePlayerSession((byte) -13);
           HighscoreTableRequests.booleanState0005 = false;
           MixedSupport133.clearActiveGameSessions((byte) 96);
-          ComponentContainer.renderingSupport007State0006 = MixedSupport033.buildGameMenu(false, false, 0, false, this.booleanState0147, 32357, false, false);
+          ComponentContainer.renderingSupport007State0006 = GameMenuAndAccountSupport.buildGameMenu(false, false, 0, false, this.booleanState0147, 32357, false, false);
           DisplayMode.performAction0341(false, 95);
           return true;
         }
@@ -1374,9 +1374,9 @@ final class GameSession {
             nodeDequeLocal14 = ProgressDialog.computeNodeDeque1388(-integerLocal12 + bucketBoardArgument2.boardHeight + 1, integerLocal12, -1, 1000, 36, bucketBoardArgument2.boardWidth + 2, 36, integerArgument1 + 100);
             this.nodeDequeArrayState0001[integerArgument3] = nodeDequeLocal14;
             this.advanceBucketShatterAnimation(true, bucketBoardArgument2, 600, 450, 0, integerArgument3, false);
-            RenderingSupport003.performAction0571(bucketBoardArgument2.integerState0458, bucketBoardArgument2.integerState0446 / 2, (byte) 127, FrameTimer.rawSoundState0011);
+            SoundAndChatReportSupport.playSoundAtOriginalPitch(bucketBoardArgument2.integerState0458, bucketBoardArgument2.integerState0446 / 2, (byte) 127, FrameTimer.rawSoundState0011);
             if (integerArgument3 == this.integerState0605) {
-              RenderingSupport003.performAction0571(-1, bucketBoardArgument2.integerState0446, (byte) 127, LoginCredentials.rawSoundState0013);
+              SoundAndChatReportSupport.playSoundAtOriginalPitch(-1, bucketBoardArgument2.integerState0446, (byte) 127, LoginCredentials.rawSoundState0013);
             }
             this.integerArrayState0189[integerArgument3] = 0;
             integerArrayLocal36 = new int[bucketBoardArgument2.boardHeight * bucketBoardArgument2.boardWidth + 1];
@@ -1451,7 +1451,7 @@ final class GameSession {
                     }
                     integerLocal45 = 1 + (integerLocal19 + (integerLocal20 - bucketBoardArgument2.boardWidth));
                     integerLocal46 = 1 + (integerLocal23 + (integerLocal24 - bucketBoardArgument2.boardHeight));
-                    integerLocal47 = 350 + ModalDialogHost.computeInteger0830((byte) 126, 101, AccountRegistrationPanel.randomState0003);
+                    integerLocal47 = 350 + ModalDialogHost.nextBoundedRandomInt((byte) 126, 101, AccountRegistrationPanel.randomState0003);
                     integerLocal48 = -(integerLocal47 * (integerLocal45 * integerLocal45 + integerLocal46 * integerLocal46) / (2 * bucketBoardArgument2.boardHeight * bucketBoardArgument2.boardHeight)) + integerLocal47;
                     integerLocal31 = (65280 & integerLocal46 << 8) + (integerLocal45 & 255) + (integerLocal48 << 16);
                     for (integerLocal6 = 0; integerLocal6 < integerLocal26; integerLocal6++) {
@@ -1465,7 +1465,7 @@ final class GameSession {
             }
             integerLocal37 = -bucketBoardArgument2.boardWidth + bucketBoardArgument2.pieceWidth + bucketBoardArgument2.pieceX * 2;
             integerLocal39 = -bucketBoardArgument2.boardHeight + bucketBoardArgument2.pieceY * 2 + bucketBoardArgument2.pieceHeight;
-            integerLocal41 = ModalDialogHost.computeInteger0830((byte) 68, 101, AccountRegistrationPanel.randomState0003) + 350;
+            integerLocal41 = ModalDialogHost.nextBoundedRandomInt((byte) 68, 101, AccountRegistrationPanel.randomState0003) + 350;
             integerLocal43 = -(integerLocal41 * (integerLocal37 * integerLocal37 + integerLocal39 * integerLocal39) / (bucketBoardArgument2.boardHeight * bucketBoardArgument2.boardHeight * 2)) + integerLocal41;
             integerLocal44 = (255 & integerLocal37) + ((integerLocal39 & 255) << 8) + (integerLocal43 << 16);
             integerArrayLocal15[bucketBoardArgument2.boardWidth * bucketBoardArgument2.boardHeight] = integerLocal44;
@@ -1473,7 +1473,7 @@ final class GameSession {
             while (animatedTileRegionLocal21 != null) {
               integerLocal38 = -bucketBoardArgument2.boardWidth + animatedTileRegionLocal21.integerState0814 * 2 + animatedTileRegionLocal21.integerState0817;
               integerLocal40 = animatedTileRegionLocal21.integerState0818 * 2 + animatedTileRegionLocal21.integerState0815 - bucketBoardArgument2.boardHeight;
-              integerLocal42 = ModalDialogHost.computeInteger0830((byte) 52, 151, AccountRegistrationPanel.randomState0003) + 200;
+              integerLocal42 = ModalDialogHost.nextBoundedRandomInt((byte) 52, 151, AccountRegistrationPanel.randomState0003) + 200;
               animatedTileRegionLocal21.integerState0812 = -(integerLocal42 * (integerLocal40 * integerLocal40 + integerLocal38 * integerLocal38) / (bucketBoardArgument2.boardHeight * bucketBoardArgument2.boardHeight * 2)) + integerLocal42;
               animatedTileRegionLocal21 = (AnimatedTileRegion) (nodeDequeLocal14.nextBackward(true));
             }
@@ -1738,7 +1738,7 @@ final class GameSession {
             if (!StandardContentDialog.isOfflineMode(-30146)) {
               NetworkArchiveRequestManager.enqueueHighscoreSubmission(3, (byte) 85, LoginCredentialKind.mixedSupport072State0001);
             }
-            RenderingSupport003.booleanState0056 = true;
+            SoundAndChatReportSupport.booleanState0056 = true;
           }
         }
     }
@@ -2521,7 +2521,7 @@ final class GameSession {
           stackIntegerLocal4 = integerLocal10;
           stackIntegerLocal5 = this.mixedSupport028State0001.integerState0166;
           stackBooleanLocal6 = (!this.booleanState0140) && (!this.booleanState0145);
-          ComponentContainer.renderingSupport007State0006 = MixedSupport033.buildGameMenu(stackBooleanLocal3, stackIntegerLocal4 != 0, stackIntegerLocal5, stackBooleanLocal6, false, 32357, integerLocal8 != 0, true);
+          ComponentContainer.renderingSupport007State0006 = GameMenuAndAccountSupport.buildGameMenu(stackBooleanLocal3, stackIntegerLocal4 != 0, stackIntegerLocal5, stackBooleanLocal6, false, 32357, integerLocal8 != 0, true);
           VerticalScrollPane.performAction1129(-53);
           return true;
         }
@@ -2535,7 +2535,7 @@ final class GameSession {
           this.finishSinglePlayerSession((byte) -14);
           HighscoreTableRequests.booleanState0005 = false;
           MixedSupport133.clearActiveGameSessions((byte) -2);
-          ComponentContainer.renderingSupport007State0006 = MixedSupport033.buildGameMenu(false, false, 0, false, this.booleanState0147, 32357, false, false);
+          ComponentContainer.renderingSupport007State0006 = GameMenuAndAccountSupport.buildGameMenu(false, false, 0, false, this.booleanState0147, 32357, false, false);
           DisplayMode.performAction0341(false, 93);
           return true;
         }
@@ -2606,10 +2606,10 @@ final class GameSession {
         if (this.booleanState0139) {
           return;
         }
-        if (AccountDialogAndChatSupport.isPackedBitSet(-23, integerArgument1, MixedSupport088.integerArrayState0172)) {
+        if (AccountDialogAndChatSupport.isPackedBitSet(-23, integerArgument1, PopupAndWidgetState.integerArrayState0172)) {
           return;
         }
-        int[] integerArrayLocal1 = MixedSupport088.integerArrayState0172;
+        int[] integerArrayLocal1 = PopupAndWidgetState.integerArrayState0172;
         int[] integerArrayLocal2 = integerArrayLocal1;
         int integerLocal3 = integerArgument1;
         integerArrayLocal1[integerLocal3 >> 5] = LabeledWidgetContainer.bitwiseOr(integerArrayLocal1[integerLocal3 >> 5], 1 << PlayerBoardUpdateQueue.bitwiseAnd(31, integerLocal3));
@@ -2699,7 +2699,7 @@ final class GameSession {
             }
             floatLocal10 = this.computeFloat1308(integerArgument2, true);
             QuickChatPhraseArchive.integerState0758 = 10000 + (int)(floatLocal10 * (float)(QuickChatPhraseArchive.integerState0758 - 10000));
-            MixedSupport025.integerState0152 = integerLocal9 + (int)(floatLocal10 * (float)(-integerLocal9 + MixedSupport025.integerState0152));
+            LoginAndBoardViewState.integerState0152 = integerLocal9 + (int)(floatLocal10 * (float)(-integerLocal9 + LoginAndBoardViewState.integerState0152));
             return;
           }
           return;
@@ -2759,7 +2759,7 @@ final class GameSession {
             return;
           }
           boolean frameRemainderLocal19 = true;
-          integerLocal5 = (MixedSupport025.integerState0152 + BufferedSocket.integerState0664) / integerArgument6;
+          integerLocal5 = (LoginAndBoardViewState.integerState0152 + BufferedSocket.integerState0664) / integerArgument6;
           integerLocal7 = (ChatMessage.integerState0289 + QuickChatPhraseArchive.integerState0758) / 2;
           if (!booleanArgument4) {
             integerLocal10 = this.mixedSupport028State0001.integerState0173;
@@ -2808,7 +2808,7 @@ final class GameSession {
           BufferedSocket.integerState0664 = integerLocal16 + integerLocal8;
           QuickChatPhraseArchive.integerState0758 = integerLocal9 - integerLocal17;
           ChatMessage.integerState0289 = integerLocal9 + integerLocal17;
-          MixedSupport025.integerState0152 = -integerLocal16 + integerLocal8;
+          LoginAndBoardViewState.integerState0152 = -integerLocal16 + integerLocal8;
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal20) {
           caughtExceptionLocal4 = caughtParameterLocal20;
@@ -3234,12 +3234,12 @@ final class GameSession {
                       bucketBoardLocal106 = this.mixedSupport028State0001.bucketBoardArrayState0001[integerLocal83];
                       if (bucketBoardLocal106 != null) {
                         integerLocal99 = (int)(floatLocal96 + 0.5f);
-                        MixedSupport025.integerState0152 = SecondaryNodeHashTable.integerArrayState0169[integerLocal82];
+                        LoginAndBoardViewState.integerState0152 = SecondaryNodeHashTable.integerArrayState0169[integerLocal82];
                         BufferedSocket.integerState0664 = QuickChatPhrase.integerArrayState0156[integerLocal82];
                         QuickChatPhraseArchive.integerState0758 = StrongObjectCacheEntry.integerArrayState0209[integerLocal82];
                         ChatMessage.integerState0289 = ArrayWidgetContainer.integerArrayState0175[integerLocal82];
                         this.setPerspectiveBoardView(integerLocal28 - integerLocal82, AlternateUsernameLoginCredentials.floatArrayState0002[integerLocal82], integerLocal35, false, integerArrayLocal33, 2);
-                        integerLocal100 = 128 + (MixedSupport025.integerState0152 + BufferedSocket.integerState0664) * 400 / (QuickChatPhraseArchive.integerState0758 + ChatMessage.integerState0289);
+                        integerLocal100 = 128 + (LoginAndBoardViewState.integerState0152 + BufferedSocket.integerState0664) * 400 / (QuickChatPhraseArchive.integerState0758 + ChatMessage.integerState0289);
                         if (integerLocal100 >= 0) {
                           if (integerLocal100 > 256) {
                             integerLocal100 = 256;
@@ -3254,10 +3254,10 @@ final class GameSession {
                         bucketBoardLocal106.integerState0446 = integerLocal101;
                         if (integerLocal82 < integerLocal40) {
                           integerLocal102 = (int)(floatLocal97 + 0.5f);
-                          MixedSupport025.integerState0152 = (MixedSupport073.integerArrayState0140[integerLocal82] + SecondaryNodeHashTable.integerArrayState0169[integerLocal82]) / 2;
+                          LoginAndBoardViewState.integerState0152 = (MixedSupport073.integerArrayState0140[integerLocal82] + SecondaryNodeHashTable.integerArrayState0169[integerLocal82]) / 2;
                           QuickChatPhraseArchive.integerState0758 = (WhirlpoolHasher.integerArrayState0191[integerLocal82] + StrongObjectCacheEntry.integerArrayState0209[integerLocal82]) / 2;
                           this.interpolateBoardViewDepth((byte) -17, integerLocal35, integerLocal28 - integerLocal82, integerArrayLocal33);
-                          integerLocal103 = 128 + (MixedSupport025.integerState0152 * 400 + QuickChatPhraseArchive.integerState0758 / 2) / QuickChatPhraseArchive.integerState0758;
+                          integerLocal103 = 128 + (LoginAndBoardViewState.integerState0152 * 400 + QuickChatPhraseArchive.integerState0758 / 2) / QuickChatPhraseArchive.integerState0758;
                           if (integerLocal103 >= 0) {
                             if (integerLocal103 > 256) {
                               integerLocal103 = 256;
@@ -3318,20 +3318,20 @@ final class GameSession {
                           if (integerLocal160 < integerLocal40) {
                             integerLocal88 = (int)(floatLocal62 * (float)ArrayWidgetContainer.integerArrayState0175[integerLocal160] * 0.10000000149011612f);
                             floatLocal62 = 0.0f;
-                            MixedSupport025.integerState0152 = (MixedSupport073.integerArrayState0140[integerLocal160] + SecondaryNodeHashTable.integerArrayState0169[integerLocal160]) / 2 - integerLocal88;
+                            LoginAndBoardViewState.integerState0152 = (MixedSupport073.integerArrayState0140[integerLocal160] + SecondaryNodeHashTable.integerArrayState0169[integerLocal160]) / 2 - integerLocal88;
                             QuickChatPhraseArchive.integerState0758 = (WhirlpoolHasher.integerArrayState0191[integerLocal160] + StrongObjectCacheEntry.integerArrayState0209[integerLocal160]) / 2;
                             this.interpolateBoardViewDepth((byte) -17, integerLocal35, integerLocal28 - integerLocal160, integerArrayLocal33);
-                            this.performAction1302(integerLocal161, MixedSupport025.integerState0152, 120, integerLocal24, QuickChatPhraseArchive.integerState0758, 4, integerLocal35, integerLocal86 != 0);
+                            this.performAction1302(integerLocal161, LoginAndBoardViewState.integerState0152, 120, integerLocal24, QuickChatPhraseArchive.integerState0758, 4, integerLocal35, integerLocal86 != 0);
                           }
                           stringLocal107 = this.mixedSupport028State0001.stringArrayState0009[integerLocal161];
                           integerLocal90 = (int)(floatLocal62 * (float)ArrayWidgetContainer.integerArrayState0175[integerLocal160] * 0.10000000149011612f);
                           floatLocal62 = 0.0f;
-                          MixedSupport025.integerState0152 = SecondaryNodeHashTable.integerArrayState0169[integerLocal160] - integerLocal90;
+                          LoginAndBoardViewState.integerState0152 = SecondaryNodeHashTable.integerArrayState0169[integerLocal160] - integerLocal90;
                           BufferedSocket.integerState0664 = QuickChatPhrase.integerArrayState0156[integerLocal160] - integerLocal90;
                           QuickChatPhraseArchive.integerState0758 = StrongObjectCacheEntry.integerArrayState0209[integerLocal160];
                           ChatMessage.integerState0289 = ArrayWidgetContainer.integerArrayState0175[integerLocal160];
                           this.setPerspectiveBoardView(integerLocal28 - integerLocal160, AlternateUsernameLoginCredentials.floatArrayState0002[integerLocal160], integerLocal35, integerLocal86 != 0, integerArrayLocal33, 2);
-                          this.performAction1303(BufferedSocket.integerState0664, ChatMessage.integerState0289, stringLocal107, (byte) -43, -1500, integerLocal24, integerLocal161, 1740, MixedSupport025.integerState0152, integerLocal86 != 0, QuickChatPhraseArchive.integerState0758);
+                          this.performAction1303(BufferedSocket.integerState0664, ChatMessage.integerState0289, stringLocal107, (byte) -43, -1500, integerLocal24, integerLocal161, 1740, LoginAndBoardViewState.integerState0152, integerLocal86 != 0, QuickChatPhraseArchive.integerState0758);
                         } else {
                           floatLocal62 = 0.0f;
                         }
@@ -3402,10 +3402,10 @@ final class GameSession {
                       bucketBoardLocal108 = this.mixedSupport028State0001.bucketBoardArrayState0001[integerLocal137];
                       if (bucketBoardLocal108 != null) {
                         integerLocal153 = (int)(floatLocal151 + 0.5f);
-                        MixedSupport025.integerState0152 = (MixedSupport073.integerArrayState0140[integerLocal135] + SecondaryNodeHashTable.integerArrayState0169[integerLocal135]) / 2;
+                        LoginAndBoardViewState.integerState0152 = (MixedSupport073.integerArrayState0140[integerLocal135] + SecondaryNodeHashTable.integerArrayState0169[integerLocal135]) / 2;
                         QuickChatPhraseArchive.integerState0758 = (WhirlpoolHasher.integerArrayState0191[integerLocal135] + StrongObjectCacheEntry.integerArrayState0209[integerLocal135]) / 2;
                         this.interpolateBoardViewDepth((byte) -17, integerLocal35, integerLocal28 + 1 + integerLocal135, integerArrayLocal33);
-                        integerLocal154 = 128 + (MixedSupport025.integerState0152 * 400 + QuickChatPhraseArchive.integerState0758 / 2) / QuickChatPhraseArchive.integerState0758;
+                        integerLocal154 = 128 + (LoginAndBoardViewState.integerState0152 * 400 + QuickChatPhraseArchive.integerState0758 / 2) / QuickChatPhraseArchive.integerState0758;
                         if (integerLocal154 >= 0) {
                           if (integerLocal154 > 256) {
                             integerLocal154 = 256;
@@ -3420,12 +3420,12 @@ final class GameSession {
                         bucketBoardLocal108.integerState0474 = integerLocal155;
                         if (integerLocal135 < integerLocal41) {
                           integerLocal156 = (int)(floatLocal150 + 0.5f);
-                          MixedSupport025.integerState0152 = SecondaryNodeHashTable.integerArrayState0169[integerLocal135];
+                          LoginAndBoardViewState.integerState0152 = SecondaryNodeHashTable.integerArrayState0169[integerLocal135];
                           BufferedSocket.integerState0664 = QuickChatPhrase.integerArrayState0156[integerLocal135];
                           QuickChatPhraseArchive.integerState0758 = StrongObjectCacheEntry.integerArrayState0209[integerLocal135];
                           ChatMessage.integerState0289 = ArrayWidgetContainer.integerArrayState0175[integerLocal135];
                           this.setPerspectiveBoardView(integerLocal28 + 1 + integerLocal135, AlternateUsernameLoginCredentials.floatArrayState0002[integerLocal135], integerLocal35, false, integerArrayLocal33, 2);
-                          integerLocal157 = 128 + (MixedSupport025.integerState0152 + BufferedSocket.integerState0664) * 400 / (QuickChatPhraseArchive.integerState0758 + ChatMessage.integerState0289);
+                          integerLocal157 = 128 + (LoginAndBoardViewState.integerState0152 + BufferedSocket.integerState0664) * 400 / (QuickChatPhraseArchive.integerState0758 + ChatMessage.integerState0289);
                           if (integerLocal157 >= 0) {
                             if (integerLocal157 > 256) {
                               integerLocal157 = 256;
@@ -3487,19 +3487,19 @@ final class GameSession {
                             stringLocal109 = this.mixedSupport028State0001.stringArrayState0009[integerLocal138];
                             integerLocal144 = (int)(floatLocal63 * (float)WhirlpoolHasher.integerArrayState0191[integerLocal136] * 0.10000000149011612f);
                             floatLocal63 = 0.0f;
-                            MixedSupport025.integerState0152 = SecondaryNodeHashTable.integerArrayState0169[integerLocal136] + integerLocal144;
+                            LoginAndBoardViewState.integerState0152 = SecondaryNodeHashTable.integerArrayState0169[integerLocal136] + integerLocal144;
                             BufferedSocket.integerState0664 = QuickChatPhrase.integerArrayState0156[integerLocal136] + integerLocal144;
                             QuickChatPhraseArchive.integerState0758 = StrongObjectCacheEntry.integerArrayState0209[integerLocal136];
                             ChatMessage.integerState0289 = ArrayWidgetContainer.integerArrayState0175[integerLocal136];
                             this.setPerspectiveBoardView(integerLocal28 + 1 + integerLocal136, AlternateUsernameLoginCredentials.floatArrayState0002[integerLocal136], integerLocal35, integerLocal140 != 0, integerArrayLocal33, 2);
-                            this.performAction1303(BufferedSocket.integerState0664, ChatMessage.integerState0289, stringLocal109, (byte) 118, -1500, integerLocal24, integerLocal138, 1740, MixedSupport025.integerState0152, integerLocal140 != 0, QuickChatPhraseArchive.integerState0758);
+                            this.performAction1303(BufferedSocket.integerState0664, ChatMessage.integerState0289, stringLocal109, (byte) 118, -1500, integerLocal24, integerLocal138, 1740, LoginAndBoardViewState.integerState0152, integerLocal140 != 0, QuickChatPhraseArchive.integerState0758);
                           }
                           integerLocal142 = (int)(floatLocal63 * (float)WhirlpoolHasher.integerArrayState0191[integerLocal136] * 0.10000000149011612f);
                           floatLocal63 = 0.0f;
-                          MixedSupport025.integerState0152 = (MixedSupport073.integerArrayState0140[integerLocal136] + SecondaryNodeHashTable.integerArrayState0169[integerLocal136]) / 2 + integerLocal142;
+                          LoginAndBoardViewState.integerState0152 = (MixedSupport073.integerArrayState0140[integerLocal136] + SecondaryNodeHashTable.integerArrayState0169[integerLocal136]) / 2 + integerLocal142;
                           QuickChatPhraseArchive.integerState0758 = (WhirlpoolHasher.integerArrayState0191[integerLocal136] + StrongObjectCacheEntry.integerArrayState0209[integerLocal136]) / 2;
                           this.interpolateBoardViewDepth((byte) -17, integerLocal35, integerLocal28 + 1 + integerLocal136, integerArrayLocal33);
-                          this.performAction1302(integerLocal138, MixedSupport025.integerState0152, 120, integerLocal24, QuickChatPhraseArchive.integerState0758, 4, integerLocal35, integerLocal140 != 0);
+                          this.performAction1302(integerLocal138, LoginAndBoardViewState.integerState0152, 120, integerLocal24, QuickChatPhraseArchive.integerState0758, 4, integerLocal35, integerLocal140 != 0);
                         } else {
                           floatLocal63 = 0.0f;
                         }
@@ -3577,8 +3577,8 @@ final class GameSession {
                   AgeValidator.rgbSpriteState0026.drawScaled(459, integerLocal116 + 22, 18, 18);
                   if (HashNode.integerState0069 >= 459 &&
                     HashNode.integerState0069 < 477 &&
-                    MixedSupport101.integerState0590 >= integerLocal116 + 22 &&
-                    MixedSupport101.integerState0590 < integerLocal116 + 22 + 18) {
+                    PointerAndDialogLayoutState.integerState0590 >= integerLocal116 + 22 &&
+                    PointerAndDialogLayoutState.integerState0590 < integerLocal116 + 22 + 18) {
                     this.integerState0643 = 6;
                   }
                 }
@@ -3599,8 +3599,8 @@ final class GameSession {
                     MixedSupport121.computeRgbSprite1601(true, integerLocal36).drawScaled(477 + 18 * integerLocal36, integerLocal116 + 22, 18, 18);
                     if (HashNode.integerState0069 >= 477 + 18 * integerLocal36 &&
                       HashNode.integerState0069 < 477 + 18 * integerLocal36 + 18 &&
-                      MixedSupport101.integerState0590 >= integerLocal116 + 22 &&
-                      MixedSupport101.integerState0590 < integerLocal116 + 22 + 18) {
+                      PointerAndDialogLayoutState.integerState0590 >= integerLocal116 + 22 &&
+                      PointerAndDialogLayoutState.integerState0590 < integerLocal116 + 22 + 18) {
                       this.integerState0643 = integerLocal36;
                     }
                   }
@@ -3844,9 +3844,9 @@ final class GameSession {
                 }
               }
               integerLocal166 = stackIntegerLocal22;
-              integerLocal167 = MixedSupport123.integerState0788;
+              integerLocal167 = ClientNoticeAndTextTables.integerState0788;
               if (this.integerState0602 < 50) {
-                integerLocal168 = 320 - MixedSupport123.integerState0788 / 2;
+                integerLocal168 = 320 - ClientNoticeAndTextTables.integerState0788 / 2;
                 integerLocal169 = this.integerState0602;
               } else {
                 integerLocal168 = 0;
@@ -3898,7 +3898,7 @@ final class GameSession {
               this.drawGameRulesSummary(640 - this.integerState0604 * this.integerState0604 * 640 / 100, (byte) 83);
             }
             if (this.integerState0606 > 0) {
-              MixedSupport029.drawOutlinedCenteredText(16694016, 960 - this.integerState0606 * this.integerState0606 * 640 / 100, MixedSupport126.stringState0551, -95 + RichTextLayout.sceneWidgetState0021.integerState0903 / 2, (byte) 75, GameApplet.renderingSupport009State0002);
+              MixedSupport029.drawOutlinedCenteredText(16694016, 960 - this.integerState0606 * this.integerState0606 * 640 / 100, ClientNoticeAndOverlaySupport.stringState0551, -95 + RichTextLayout.sceneWidgetState0021.integerState0903 / 2, (byte) 75, GameApplet.renderingSupport009State0002);
             }
             if (this.integerState0619 <= 0) {
               return;
@@ -4623,7 +4623,7 @@ final class GameSession {
             this.integerArrayState0188[integerArgument6] = this.integerArrayState0188[integerArgument6] - 1;
             if (booleanArgument7 ||
               this.integerArrayState0188[integerArgument6] == 0) {
-              RenderingSupport003.performAction0571(bucketBoardArgument2.integerState0458, bucketBoardArgument2.integerState0446 / 2, (byte) 127, LabeledCheckboxWidget.rawSoundArrayState0001[this.integerArrayState0188[integerArgument6]]);
+              SoundAndChatReportSupport.playSoundAtOriginalPitch(bucketBoardArgument2.integerState0458, bucketBoardArgument2.integerState0446 / 2, (byte) 127, LabeledCheckboxWidget.rawSoundArrayState0001[this.integerArrayState0188[integerArgument6]]);
             }
             if (this.integerArrayState0188[integerArgument6] == 2) {
               this.nodeDequeArrayState0002[integerArgument6] = ProgressDialog.computeNodeDeque1388(4, -4, 0, 3000, 9, 16, 9, 60);
@@ -4639,7 +4639,7 @@ final class GameSession {
             while (animatedTileRegionLocal6 != null) {
               integerLocal8 = animatedTileRegionLocal6.integerState0817 + animatedTileRegionLocal6.integerState0814 * 2 - 16;
               integerLocal9 = animatedTileRegionLocal6.integerState0815 + (animatedTileRegionLocal6.integerState0818 * 2 + 4);
-              integerLocal10 = ModalDialogHost.computeInteger0830((byte) 114, 1 + integerArgument3 - integerArgument4, AccountRegistrationPanel.randomState0003) + integerArgument4;
+              integerLocal10 = ModalDialogHost.nextBoundedRandomInt((byte) 114, 1 + integerArgument3 - integerArgument4, AccountRegistrationPanel.randomState0003) + integerArgument4;
               animatedTileRegionLocal6.integerState0812 = -((integerLocal9 * integerLocal9 + integerLocal8 * integerLocal8) * integerLocal10 / 2592) + integerLocal10;
               animatedTileRegionLocal6 = (AnimatedTileRegion) (nodeDequeLocal12.nextBackward(true));
             }
@@ -4658,7 +4658,7 @@ final class GameSession {
               this.setGameMusicTrack(PlayerNamePrompt.musicTrackState0001, 0);
               continue;
             }
-            this.setGameMusicTrack(MixedSupport110.musicTrackState0006, 0);
+            this.setGameMusicTrack(ChatInputAndFrameSupport.musicTrackState0006, 0);
           }
         } catch (java.lang.RuntimeException caughtParameterLocal13) {
           caughtExceptionLocal4 = caughtParameterLocal13;
@@ -5084,13 +5084,13 @@ final class GameSession {
         integerLocal2 = RichTextLayout.sceneWidgetState0021.integerState0903 / 2 - 100;
         SoftwareRaster.fillRectangleAlpha(integerArgument3 + 145, integerLocal2, 350, 177, 0, 160);
         GameplayControls.drawNineSliceSprites(197, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, 370, integerLocal2 - 10, integerArgument3 + 135);
-        UiTextAndColourSupport.drawOutlinedText(integerLocal2 + 17, 256, 16694016, MixedSupport126.stringState0550, 152 + integerArgument3, SceneWidget.renderingSupport009State0007);
+        UiTextAndColourSupport.drawOutlinedText(integerLocal2 + 17, 256, 16694016, ClientNoticeAndOverlaySupport.stringState0550, 152 + integerArgument3, SceneWidget.renderingSupport009State0007);
         SoftwareRaster.drawVerticalLine(integerArgument3 + 300, 4 + integerLocal2, 170, 263172);
         SoftwareRaster.drawVerticalLine(integerArgument3 + 301, integerLocal2 + 4, 170, 6316128);
         MixedSupport029.drawOutlinedCenteredText(16694016, 353 + integerArgument3, AccountRegistrationPanel.stringState0529, 17 + integerLocal2, (byte) 75, SceneWidget.renderingSupport009State0007);
         SoftwareRaster.drawVerticalLine(406 + integerArgument3, 4 + integerLocal2, 170, 263172);
         SoftwareRaster.drawVerticalLine(integerArgument3 + 407, integerLocal2 + 4, 170, 6316128);
-        MixedSupport029.drawOutlinedCenteredText(16694016, 450 + integerArgument3, MixedSupport095.stringState0399, integerLocal2 + 17, (byte) 75, SceneWidget.renderingSupport009State0007);
+        MixedSupport029.drawOutlinedCenteredText(16694016, 450 + integerArgument3, AppletResizeAndConnectionState.stringState0399, integerLocal2 + 17, (byte) 75, SceneWidget.renderingSupport009State0007);
         SoftwareRaster.drawHorizontalLine(152 + integerArgument3, 22 + integerLocal2, 336, 263172);
         SoftwareRaster.drawHorizontalLine(integerArgument3 + 152, integerLocal2 + 23, 336, 6316128);
         integerLocal2 += 25;
@@ -5101,7 +5101,7 @@ final class GameSession {
           if (null != this.mixedSupport028State0001.bucketBoardArrayState0001[integerLocal3] &&
             this.mixedSupport028State0001.bucketBoardArrayState0001[integerLocal3].livesRemaining > 0 &&
             (this.mixedSupport028State0001.integerState0171 & 1 << integerLocal3) == 0) {
-            stringLocal4 = MixedSupport031.stringState0151;
+            stringLocal4 = ChatVisibilityAndOptionSupport.stringState0151;
             stringLocal5 = "-";
             stringLocal12 = stringLocal5;
             stringLocal13 = stringLocal5;

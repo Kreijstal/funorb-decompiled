@@ -28,7 +28,7 @@ final class GrowableIntArray {
           }
           cachedLongLocal1 = MixedSupport062.correctedCurrentTimeMillis(4);
           ArchiveRequestManager.longState0011 = cachedLongLocal1;
-          MixedSupport095.longState0040 = cachedLongLocal1;
+          AppletResizeAndConnectionState.longState0040 = cachedLongLocal1;
           if (LocalIdentityAndFriendsPanel.asyncTaskState0004.integerState0510 != 1) {
             StandardContentDialog.mixedSupport132State0009 = ReflectionCheckRequest.mixedSupport132State0005;
           } else {
@@ -121,8 +121,8 @@ final class GrowableIntArray {
               stringLocal11 = "[" + NodeHashTableIterator.substituteIndexedPlaceholders(125, BoundedRandomAccessFile.stringState0232, new String[]{mixedSupport056Argument2.stringState0244}) + "] ";
             }
             if (4 == mixedSupport056Argument2.integerState0290 &&
-              MixedSupport033.stringState0158 != null) {
-              stringLocal11 = "[" + MixedSupport033.stringState0158 + "] ";
+              GameMenuAndAccountSupport.stringState0158 != null) {
+              stringLocal11 = "[" + GameMenuAndAccountSupport.stringState0158 + "] ";
             }
             if (mixedSupport056Argument2.integerState0290 == 3) {
               stringLocal11 = "[#" + mixedSupport056Argument2.stringState0244 + "] ";

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport126 {
+final class ClientNoticeAndOverlaySupport {
     static String stringState0549;
     static String stringState0550;
     static int[] integerArrayState0210;
@@ -9,7 +9,7 @@ final class MixedSupport126 {
     static int integerState0792;
     static String stringState0552;
 
-    final static int computeInteger1627(int integerArgument1, byte byteArgument2, int integerArgument3) {
+    final static int findClientNoticeButtonAt(int integerArgument1, byte byteArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -54,12 +54,12 @@ final class MixedSupport126 {
         }
     }
 
-    final static void performAction1626(byte byteArgument1) {
+    final static void drawQuickChatOverlay(byte byteArgument1) {
         if (GameDomainSupport004.booleanState0087) {
           SoftwareRaster.darkenRectangleHalf(SoftwareRaster.integerState0282, SoftwareRaster.integerState0280, SoftwareRaster.integerState0281 - SoftwareRaster.integerState0282, SoftwareRaster.integerState0283 - SoftwareRaster.integerState0280);
           FrameTimer.sceneWidgetState0055.drawWidgetInFullRaster(1141039778, false);
           if (byteArgument1 != 54) {
-            MixedSupport126.computeInteger1627(-56, (byte) 45, 35);
+            ClientNoticeAndOverlaySupport.findClientNoticeButtonAt(-56, (byte) 45, 35);
             return;
           }
           return;
@@ -67,7 +67,7 @@ final class MixedSupport126 {
         if (byteArgument1 == 54) {
           return;
         }
-        MixedSupport126.computeInteger1627(-56, (byte) 45, 35);
+        ClientNoticeAndOverlaySupport.findClientNoticeButtonAt(-56, (byte) 45, 35);
     }
 
     final static LevelProgressStateRequest requestLevelProgressState(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {

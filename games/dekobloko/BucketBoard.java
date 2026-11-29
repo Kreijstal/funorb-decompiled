@@ -185,7 +185,7 @@ final class BucketBoard {
             integerLocal15++;
           }
         }
-        RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446 / 4, (byte) 127, FullscreenStatusDialog.rawSoundState0010);
+        SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, this.integerState0446 / 4, (byte) 127, FullscreenStatusDialog.rawSoundState0010);
         return true;
     }
 
@@ -236,21 +236,21 @@ final class BucketBoard {
           if (this.integerState0446 < integerLocal7) {
             integerLocal7 = this.integerState0446;
           }
-          RenderingSupport003.performAction0571(this.integerState0458, integerLocal7, (byte) 127, IsaacRandom.rawSoundState0006);
+          SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, integerLocal7, (byte) 127, IsaacRandom.rawSoundState0006);
         } else {
           if (integerLocal1 > 0) {
             integerLocal7 = ((int)((double)this.integerState0446 * Math.sqrt((double)integerLocal1)) + 1) / 2;
             if (this.integerState0446 < integerLocal7) {
               integerLocal7 = this.integerState0446;
             }
-            RenderingSupport003.performAction0571(this.integerState0458, integerLocal7, (byte) 127, MixedSupport145.rawSoundState0023);
+            SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, integerLocal7, (byte) 127, TooltipAndAccountSupport.rawSoundState0023);
           }
           if (0 < integerLocal2) {
             integerLocal7 = (2 + (int)((double)this.integerState0446 * Math.sqrt((double)integerLocal2))) / 4;
             if (integerLocal7 > this.integerState0446) {
               integerLocal7 = this.integerState0446;
             }
-            RenderingSupport003.performAction0571(this.integerState0458, integerLocal7, (byte) 127, ScorePopup.rawSoundState0020);
+            SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, integerLocal7, (byte) 127, ScorePopup.rawSoundState0020);
           }
         }
         return;
@@ -931,7 +931,7 @@ final class BucketBoard {
           this.integerState0490 = this.pieceHeight;
           this.integerState0479 = this.pieceX;
           this.integerArrayState0145 = this.activePieceCells;
-          RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446 / 2, (byte) 127, MultiplayerRankingResponses.rawSoundState0021);
+          SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, this.integerState0446 / 2, (byte) 127, MultiplayerRankingResponses.rawSoundState0021);
           this.booleanState0106 = true;
           this.integerState0454 = 0;
           this.integerState0445 = 0;
@@ -942,7 +942,7 @@ final class BucketBoard {
     }
 
     private final void playRandomizedBoardSound(boolean booleanArgument1) {
-        int integerLocal1 = -300 + ModalDialogHost.computeInteger0830((byte) 122, 601, AccountRegistrationPanel.randomState0003);
+        int integerLocal1 = -300 + ModalDialogHost.nextBoundedRandomInt((byte) 122, 601, AccountRegistrationPanel.randomState0003);
         integerLocal1 = integerLocal1 * (integerLocal1 * integerLocal1) / 90000;
         DefaultTextWidgetRenderer.playSoundAtCentOffset(integerLocal1, this.integerState0474 / 4, LobbySocialTabs.rawSoundState0001, this.integerState0462, 256);
         if (booleanArgument1) {
@@ -1017,7 +1017,7 @@ final class BucketBoard {
             booleanArgument5 = false;
             AccountRegistrationPanel.closePlayerContextMenu((byte) -78);
           }
-          MixedSupport079.performAction1002(booleanArgument5, 0, integerArgument6);
+          SocialPromptAndQuickChatSupport.handleFriendAndIgnoreNamePrompt(booleanArgument5, 0, integerArgument6);
           ResourceArchive.pollTextEntryDialog(integerArgument3, 0, booleanArgument5);
           booleanArgument5 = false;
         }
@@ -1262,7 +1262,7 @@ final class BucketBoard {
               if (this.integerState0446 < integerLocal44) {
                 integerLocal44 = this.integerState0446;
               }
-              RenderingSupport003.performAction0571(this.integerState0458, integerLocal44, (byte) 127, InterfaceSpriteThemeBuilder.rawSoundState0004);
+              SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, integerLocal44, (byte) 127, InterfaceSpriteThemeBuilder.rawSoundState0004);
             }
             if (integerLocal14 != 0) {
               this.integerState0481 = -this.integerState0481;
@@ -1305,7 +1305,7 @@ final class BucketBoard {
                 if (this.integerState0446 < integerLocal17) {
                   integerLocal17 = this.integerState0446;
                 }
-                RenderingSupport003.performAction0571(this.integerState0458, integerLocal17, (byte) 127, DelayedInboundPacket.rawSoundState0002);
+                SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, integerLocal17, (byte) 127, DelayedInboundPacket.rawSoundState0002);
               }
               this.integerState0491 = this.integerState0491 + 1;
               if (this.integerState0491 >= 2) {
@@ -1511,10 +1511,10 @@ final class BucketBoard {
             }
             if (this.booleanState0103) {
               this.booleanState0110 = true;
-              RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446, (byte) 127, ClientNoticeAndMenuFrameState.rawSoundState0008);
+              SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, this.integerState0446, (byte) 127, ClientNoticeAndMenuFrameState.rawSoundState0008);
             }
             if (this.booleanState0105) {
-              RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446, (byte) 127, SceneWidget.rawSoundState0022);
+              SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, this.integerState0446, (byte) 127, SceneWidget.rawSoundState0022);
             }
             this.booleanState0105 = false;
             this.booleanState0103 = false;
@@ -1530,7 +1530,7 @@ final class BucketBoard {
             null == this.integerArrayState0145 &&
             this.livesRemaining > 0 &&
             this.integerState0484 != this.integerState0473) {
-            RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446, (byte) 127, AlternateUsernameLoginCredentials.rawSoundState0018);
+            SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, this.integerState0446, (byte) 127, AlternateUsernameLoginCredentials.rawSoundState0018);
             for (integerLocal16 = this.integerState0473; integerLocal16 < this.integerState0484; integerLocal16++) {
               for (integerLocal17 = 0; integerLocal17 < this.boardWidth; integerLocal17++) {
                 integerLocal18 = this.settledCells[integerLocal16 * this.boardWidth + integerLocal17];
@@ -1602,7 +1602,7 @@ final class BucketBoard {
           this.pieceX = this.pieceX + 1;
         } else {
           this.updateGroundedAfterMovement(byteArgument1 + 115);
-          RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446 / 4, (byte) 127, MouseWheelInput.rawSoundState0009);
+          SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, this.integerState0446 / 4, (byte) 127, MouseWheelInput.rawSoundState0009);
         }
         if (byteArgument1 != -116) {
           this.integerState0450 = 63;
@@ -1613,7 +1613,7 @@ final class BucketBoard {
         if (integerArgument1 != 0) {
           this.integerState0496 = -32;
         }
-        RenderingSupport003.performAction0571(this.integerState0462, this.integerState0474 / 8, (byte) 127, MultiplayerRankingResponses.rawSoundState0021);
+        SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0462, this.integerState0474 / 8, (byte) 127, MultiplayerRankingResponses.rawSoundState0021);
     }
 
     private final ReturnedShape removeFirstReturnedShape(int integerArgument1) {
@@ -1770,7 +1770,7 @@ final class BucketBoard {
           if ((integerLocal1 & -1879048193) == 24 &&
             0 == this.integerState0481) {
             this.integerState0481 = 1;
-            RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446 / 2, (byte) 127, TextHotspotBounds.rawSoundState0017);
+            SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, this.integerState0446 / 2, (byte) 127, TextHotspotBounds.rawSoundState0017);
           }
           if ((integerLocal1 & -1879048193) == 29) {
             this.booleanState0105 = true;
@@ -1866,7 +1866,7 @@ final class BucketBoard {
             integerLocal15++;
           }
         }
-        RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446 / 4, (byte) 127, FullscreenStatusDialog.rawSoundState0010);
+        SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, this.integerState0446 / 4, (byte) 127, FullscreenStatusDialog.rawSoundState0010);
         return true;
     }
 
@@ -1935,9 +1935,9 @@ final class BucketBoard {
         if (booleanArgument2) {
           integerLocal1 = this.getFallingPieceTileCategory((byte) 103);
           if (integerLocal1 != 1) {
-            RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446 / 4, (byte) 127, MixedSupport100.rawSoundState0016);
+            SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, this.integerState0446 / 4, (byte) 127, MixedSupport100.rawSoundState0016);
           } else {
-            RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446 / 8, (byte) 127, DekoBlokoClient.rawSoundState0005);
+            SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, this.integerState0446 / 8, (byte) 127, DekoBlokoClient.rawSoundState0005);
           }
         }
         int integerLocal4 = 0;
@@ -2070,7 +2070,7 @@ final class BucketBoard {
             if (integerLocal4 > this.integerState0446) {
               integerLocal4 = this.integerState0446;
             }
-            RenderingSupport003.performAction0571(this.integerState0458, integerLocal4, (byte) 127, MenuEffectsAndRankingRequests.rawSoundState0007);
+            SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, integerLocal4, (byte) 127, MenuEffectsAndRankingRequests.rawSoundState0007);
           }
         } else {
           this.livesRemaining = this.livesRemaining - 1;
@@ -2117,7 +2117,7 @@ final class BucketBoard {
             }
           }
           this.integerState0459 = 1;
-          RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446 / 2, (byte) 127, MultiplayerRankingResponses.rawSoundState0021);
+          SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, this.integerState0446 / 2, (byte) 127, MultiplayerRankingResponses.rawSoundState0021);
         }
         this.integerState0445 = 0;
         this.booleanState0106 = true;
@@ -2201,7 +2201,7 @@ final class BucketBoard {
           if (integerLocal4 > this.integerState0446) {
             integerLocal4 = this.integerState0446;
           }
-          RenderingSupport003.performAction0571(this.integerState0458, integerLocal4, (byte) 127, MenuEffectsAndRankingRequests.rawSoundState0007);
+          SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, integerLocal4, (byte) 127, MenuEffectsAndRankingRequests.rawSoundState0007);
         }
     }
 
@@ -2442,7 +2442,7 @@ final class BucketBoard {
         this.pieceX = this.pieceX + 1;
         if (!this.pieceCollides((byte) -117)) {
           this.updateGroundedAfterMovement(-1);
-          RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446 / 4, (byte) 127, MouseWheelInput.rawSoundState0009);
+          SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, this.integerState0446 / 4, (byte) 127, MouseWheelInput.rawSoundState0009);
         } else {
           this.pieceX = this.pieceX - 1;
         }
@@ -2660,8 +2660,8 @@ final class BucketBoard {
             if (returnedShapeLocal9.integerState0691 == 12 &&
               integerLocal10 >= 5) {
               this.stringState0335 = NodeHashTableIterator.substituteIndexedPlaceholders(105, ByteArrayPoolSupport.stringState0564, new String[]{Integer.toString(integerLocal10)});
-              this.integerState0451 = ModalDialogHost.computeInteger0830((byte) 62, 7, AccountRegistrationPanel.randomState0003) - 3;
-              this.integerState0457 = ModalDialogHost.computeInteger0830((byte) 126, 7, AccountRegistrationPanel.randomState0003) - 3;
+              this.integerState0451 = ModalDialogHost.nextBoundedRandomInt((byte) 62, 7, AccountRegistrationPanel.randomState0003) - 3;
+              this.integerState0457 = ModalDialogHost.nextBoundedRandomInt((byte) 126, 7, AccountRegistrationPanel.randomState0003) - 3;
               this.integerState0472 = 0;
               integerArrayLocal19 = Bzip2State.integerArrayState0252;
               integerLocal25 = integerLocal10 / 10;
@@ -2711,10 +2711,10 @@ final class BucketBoard {
         }
         if (integerLocal22 != 0 &&
           integerLocal23 == 0) {
-          RenderingSupport003.performAction0571(this.integerState0462, this.integerState0474 / 8, (byte) 127, QuickChatMenu.rawSoundState0012);
+          SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0462, this.integerState0474 / 8, (byte) 127, QuickChatMenu.rawSoundState0012);
         }
         if (integerLocal23 != 0) {
-          MixedSupport005.booleanArrayState0001[this.integerState0453] = true;
+          RootInterfaceState.booleanArrayState0001[this.integerState0453] = true;
           rawPcmStreamLocal11 = MixedSupport062.rawPcmStreamArrayState0002[this.integerState0453];
           if (rawPcmStreamLocal11 == null) {
             integerLocal24 = 100 + NodeDequeCursor.reverseLowBits((byte) 16, 4, this.integerState0453);

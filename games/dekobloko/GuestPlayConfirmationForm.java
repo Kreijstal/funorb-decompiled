@@ -27,7 +27,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
         this.interactiveComponentState0009.setBounds(30, integerLocal3, this.integerState0107 - integerLocal3 >> 1, -(2 * integerLocal2) - 78 + this.integerState0108, -16555);
         this.interactiveComponentState0008.callbackContract006State0001 = (WidgetEventListener) (this);
         this.interactiveComponentState0009.callbackContract006State0001 = (WidgetEventListener) (this);
-        this.interactiveComponentState0009.stringState0080 = MixedSupport123.stringState0541;
+        this.interactiveComponentState0009.stringState0080 = ClientNoticeAndTextTables.stringState0541;
         this.interactiveComponentState0007.callbackContract006State0001 = (WidgetEventListener) (this);
         this.interactiveComponentState0007.stringState0080 = SectorCacheStore.stringState0312;
         this.addChild(this.interactiveComponentState0008, (byte) -55);
@@ -111,20 +111,20 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
               PlayerBoardUpdateQueue.booleanState0098 = true;
             }
           }
-          if (RenderingSupport003.rgbSpriteState0017 != null) {
-            integerLocal12 = -(RenderingSupport003.rgbSpriteState0017.integerState0260 / 2) + 357;
+          if (SoundAndChatReportSupport.rgbSpriteState0017 != null) {
+            integerLocal12 = -(SoundAndChatReportSupport.rgbSpriteState0017.integerState0260 / 2) + 357;
             integerLocal13 = 0;
             if (QuickChatMenu.integerState0328 != 0 &&
               TextLineMetrics.integerState0535 > integerLocal12 &&
-              TextLineMetrics.integerState0535 < RenderingSupport003.rgbSpriteState0017.integerState0255 + integerLocal12) {
-              if (LoginPanel.integerState0276 > 269 - RenderingSupport003.rgbSpriteState0017.integerState0258 &&
+              TextLineMetrics.integerState0535 < SoundAndChatReportSupport.rgbSpriteState0017.integerState0255 + integerLocal12) {
+              if (LoginPanel.integerState0276 > 269 - SoundAndChatReportSupport.rgbSpriteState0017.integerState0258 &&
                 LoginPanel.integerState0276 < 269) {
                 PlayerBoardUpdateQueue.booleanState0098 = false;
                 integerLocal13 = 1;
                 QuickChatCategory.integerState0019 = DelegatingCanvas.integerState0146;
               }
               if (LoginPanel.integerState0276 > 586 &&
-                LoginPanel.integerState0276 < RenderingSupport003.rgbSpriteState0017.integerState0258 + 586) {
+                LoginPanel.integerState0276 < SoundAndChatReportSupport.rgbSpriteState0017.integerState0258 + 586) {
                 PlayerBoardUpdateQueue.booleanState0098 = true;
                 integerLocal13 = 1;
                 QuickChatCategory.integerState0019 = DelegatingCanvas.integerState0146;
@@ -132,14 +132,14 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
             }
             if (integerLocal13 == 0 &&
               QuickChatCategory.integerState0019 > DelegatingCanvas.integerState0147 &&
-              integerLocal12 < MixedSupport101.integerState0590 &&
-              MixedSupport101.integerState0590 < RenderingSupport003.rgbSpriteState0017.integerState0255 + integerLocal12) {
-              if (269 - RenderingSupport003.rgbSpriteState0017.integerState0258 < HashNode.integerState0069 &&
+              integerLocal12 < PointerAndDialogLayoutState.integerState0590 &&
+              PointerAndDialogLayoutState.integerState0590 < SoundAndChatReportSupport.rgbSpriteState0017.integerState0255 + integerLocal12) {
+              if (269 - SoundAndChatReportSupport.rgbSpriteState0017.integerState0258 < HashNode.integerState0069 &&
                 HashNode.integerState0069 < 269) {
                 QuickChatCategory.integerState0019 = DelegatingCanvas.integerState0147;
               }
               if (HashNode.integerState0069 > 586 &&
-                HashNode.integerState0069 < 586 + RenderingSupport003.rgbSpriteState0017.integerState0258) {
+                HashNode.integerState0069 < 586 + SoundAndChatReportSupport.rgbSpriteState0017.integerState0258) {
                 QuickChatCategory.integerState0019 = DelegatingCanvas.integerState0147;
               }
             }
@@ -149,7 +149,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
             return stackIntegerLocal1;
           }
           if (booleanArgument2) {
-            ChatFilterAndMembershipState.mixedSupport116State0003.updatePointerSelection(LobbySocialTabs.hitTestMembershipBenefitsButton(HashNode.integerState0069, MixedSupport101.integerState0590, (byte) 7), -20563, LobbySocialTabs.hitTestMembershipBenefitsButton(LoginPanel.integerState0276, TextLineMetrics.integerState0535, (byte) 7));
+            ChatFilterAndMembershipState.mixedSupport116State0003.updatePointerSelection(LobbySocialTabs.hitTestMembershipBenefitsButton(HashNode.integerState0069, PointerAndDialogLayoutState.integerState0590, (byte) 7), -20563, LobbySocialTabs.hitTestMembershipBenefitsButton(LoginPanel.integerState0276, TextLineMetrics.integerState0535, (byte) 7));
             if (ChatFilterAndMembershipState.mixedSupport116State0003.isActivationRequested((byte) 114)) {
               if (ChatFilterAndMembershipState.mixedSupport116State0003.integerState0754 == 0) {
                 stackIntegerLocal2 = 3;
@@ -161,7 +161,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
               }
             }
             stackIntegerLocal4 = -125;
-            while (DualNodeDeque.computeBoolean0027(stackIntegerLocal4)) {
+            while (DualNodeDeque.pollKeyboardEventWithIntegerArgument(stackIntegerLocal4)) {
               ChatFilterAndMembershipState.mixedSupport116State0003.handleArrowNavigation((byte) 58, 0);
               if (ChatFilterAndMembershipState.mixedSupport116State0003.isActivationRequested((byte) 114)) {
                 if (ChatFilterAndMembershipState.mixedSupport116State0003.integerState0754 == 0) {

@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport110 {
+final class ChatInputAndFrameSupport {
     static long longState0045;
     static MusicTrack musicTrackState0006;
     static RgbSprite[] rgbSpriteArrayState0024;
 
-    final static boolean computeBoolean1458(int integerArgument1, int integerArgument2, byte byteArgument3, int integerArgument4) {
+    final static boolean handleChatTextInput(int integerArgument1, int integerArgument2, byte byteArgument3, int integerArgument4) {
         int integerLocal1 = -27 % ((-37 - byteArgument3) / 37);
         if (RasterStateSnapshot.booleanState0221) {
           return StatefulWidgetPainter.uiComponentPart019State0001.processKeyInput(KeyboardEventState.integerState0931, ArchiveRequestManager.characterState0002, (byte) 126);
@@ -23,9 +23,9 @@ final class MixedSupport110 {
         return false;
     }
 
-    final static void performAction1456(byte byteArgument1, String stringArgument2) {
+    final static void setOptionalLoginPacketText(byte byteArgument1, String stringArgument2) {
         try {
-          MixedSupport139.stringState0594 = stringArgument2;
+          PopupLayoutAndChatInputSupport.stringState0594 = stringArgument2;
           if (byteArgument1 != 73) {
             rgbSpriteArrayState0024 = (RgbSprite[]) null;
           }
@@ -34,7 +34,7 @@ final class MixedSupport110 {
         }
     }
 
-    final static void performAction1459(int integerArgument1, RgbSprite[] rgbSpriteArrayArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
+    final static void drawThreePieceHorizontalFrame(int integerArgument1, RgbSprite[] rgbSpriteArrayArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;

@@ -369,7 +369,7 @@ final class DisplayModeController {
         ProxyAuthenticationRequiredException.integerArrayState0030[ValidatedTextField.integerState0556] = integerArgument1;
         LobbyPanelRenderer.integerArrayState0022[ValidatedTextField.integerState0556] = ValidatedTextField.integerState0556;
         ArchiveIndex.integerArrayState0012[ValidatedTextField.integerState0556] = integerArgument4;
-        if (RenderingSupport003.integerState0252 > integerArgument4) {
+        if (SoundAndChatReportSupport.integerState0252 > integerArgument4) {
           BirthDateChatEnableForm.integerState0504 = integerArgument4;
         }
         if (integerArgument4 <= ClientThemeSetup.integerState0066) {

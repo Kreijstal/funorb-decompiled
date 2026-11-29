@@ -122,8 +122,8 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           if (integerArgument2 >= -10) {
             stringState0445 = (String) null;
           }
-          MixedSupport025.uiComponentPart013State0001 = new LoginPanel(stringArgument1, stringArgument3, false, true, true);
-          LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(MixedSupport025.uiComponentPart013State0001, (byte) 91);
+          LoginAndBoardViewState.uiComponentPart013State0001 = new LoginPanel(stringArgument1, stringArgument3, false, true, true);
+          LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(LoginAndBoardViewState.uiComponentPart013State0001, (byte) 91);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "qf.I(" + (stringArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ')');
         }
@@ -186,7 +186,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         try {
           for (integerLocal1 = integerArgument2; stringArgument1.length() > integerLocal1; integerLocal1++) {
             integerLocal3 = stringArgument1.charAt(integerLocal1);
-            if (!MixedSupport134.computeBoolean1682((char) integerLocal3, -24380) &&
+            if (!MixedSupport134.isAsciiLetter((char) integerLocal3, -24380) &&
               !UiTextAndColourSupport.isAsciiDigit((char) integerLocal3, (byte) 23)) {
               return true;
             }
@@ -213,9 +213,9 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
             MultiplayerRankingTable.uiComponentPart012State0001.closeDialog(8);
           }
           stringLocal1 = WhirlpoolHasher.computeString1341((byte) 103);
-          MixedSupport025.uiComponentPart013State0001 = new LoginPanel(stringLocal1, (String) null, booleanArgument1, false, false);
-          MixedSupport005.uiComponentPart016State0001.showDialog((byte) -107, LabeledWidgetContainer.uiComponentPart023State0001);
-          LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(MixedSupport025.uiComponentPart013State0001, (byte) 101);
+          LoginAndBoardViewState.uiComponentPart013State0001 = new LoginPanel(stringLocal1, (String) null, booleanArgument1, false, false);
+          RootInterfaceState.uiComponentPart016State0001.showDialog((byte) -107, LabeledWidgetContainer.uiComponentPart023State0001);
+          LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(LoginAndBoardViewState.uiComponentPart013State0001, (byte) 101);
           LabeledWidgetContainer.uiComponentPart023State0001.finishResize(100);
           return;
         }

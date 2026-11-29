@@ -62,7 +62,7 @@ final class FramedButtonPainter extends DefaultTextWidgetRenderer {
           integerLocal10 = stackIntegerLocal2;
           stackIntegerLocal3 = (booleanArgument1) ? 16777215 : 7105644;
           integerLocal11 = stackIntegerLocal3;
-          MixedSupport110.performAction1459(integerArgument3 - (-uiComponentArgument5.integerState0104 - (uiComponentArgument5.integerState0108 - this.rgbSpriteArrayState0012[0].integerState0260 >> 1)), this.rgbSpriteArrayState0012, uiComponentArgument5.integerState0110 + integerArgument2, uiComponentArgument5.integerState0107, integerLocal10, -121);
+          ChatInputAndFrameSupport.drawThreePieceHorizontalFrame(integerArgument3 - (-uiComponentArgument5.integerState0104 - (uiComponentArgument5.integerState0108 - this.rgbSpriteArrayState0012[0].integerState0260 >> 1)), this.rgbSpriteArrayState0012, uiComponentArgument5.integerState0110 + integerArgument2, uiComponentArgument5.integerState0107, integerLocal10, -121);
           this.bitmapFontState0001.drawParagraph(uiComponentArgument5.stringState0078, uiComponentArgument5.integerState0110 + integerArgument2, -2 + (uiComponentArgument5.integerState0104 + integerArgument3), uiComponentArgument5.integerState0107, uiComponentArgument5.integerState0108, integerLocal11, -1, 1, 1, this.bitmapFontState0001.integerState0518);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal12) {
@@ -82,7 +82,7 @@ final class FramedButtonPainter extends DefaultTextWidgetRenderer {
     private FramedButtonPainter(int integerArgument1, int integerArgument2, int integerArgument3) {
         this.integerState0236 = integerArgument1;
         this.bitmapFontState0001 = GameMenuOption.bitmapFontState0012;
-        this.rgbSpriteArrayState0012 = MixedSupport110.rgbSpriteArrayState0024;
+        this.rgbSpriteArrayState0012 = ChatInputAndFrameSupport.rgbSpriteArrayState0024;
         this.integerState0235 = integerArgument3;
         this.integerState0237 = integerArgument2;
     }

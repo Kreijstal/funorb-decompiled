@@ -43,7 +43,7 @@ final class ModalDialogHost extends ComponentDecorator {
         this.uiComponentState0002 = null;
     }
 
-    final static int computeInteger0830(byte byteArgument1, int integerArgument2, Random randomArgument3) {
+    final static int nextBoundedRandomInt(byte byteArgument1, int integerArgument2, Random randomArgument3) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -57,7 +57,7 @@ final class ModalDialogHost extends ComponentDecorator {
           if (integerArgument2 <= 0) {
             throw new IllegalArgumentException();
           }
-          if (MixedSupport098.computeBoolean1217(922790152, integerArgument2)) {
+          if (MixedSupport098.hasAtMostOneSetBit(922790152, integerArgument2)) {
             stackIntegerLocal4 = (int)(((long)randomArgument3.nextInt() & 4294967295L) * (long)integerArgument2 >> 32);
             return stackIntegerLocal4;
           }
@@ -129,7 +129,7 @@ final class ModalDialogHost extends ComponentDecorator {
           stackBooleanLocal13 = booleanArgument1;
           stackBooleanLocal14 = true;
           stackIntegerLocal15 = integerLocal1;
-          stackBooleanLocal16 = (50 >= MixedSupport101.integerState0589) ? false : true;
+          stackBooleanLocal16 = (50 >= PointerAndDialogLayoutState.integerState0589) ? false : true;
           BucketBoard.updateInGameMenusAndDialogs(stackIntegerLocal5, stackBooleanLocal6, stackIntegerLocal7, stackIntegerLocal8, stackIntegerLocal9, stackIntegerLocal10, stackBooleanLocal11, stackIntegerLocal12, stackBooleanLocal13, stackBooleanLocal14, stackIntegerLocal15 != 0, stackBooleanLocal16);
         }
         if (integerArgument2 != -3051) {

@@ -63,7 +63,7 @@ abstract class FunOrbClient extends GameApplet {
               throw new IllegalStateException();
             }
             if (integerLocal7 == 1) {
-              integerLocal8 = QuickChatPhraseArchive.computeInteger1536(RenderingSupport003.computeLoginCredentials0573((byte) -89), EmailLoginCredentials.computeLoginCredentials1145((byte) -117), 125);
+              integerLocal8 = QuickChatPhraseArchive.computeInteger1536(SoundAndChatReportSupport.computeLoginCredentials0573((byte) -89), EmailLoginCredentials.computeLoginCredentials1145((byte) -117), 125);
               if (-1 != integerLocal8) {
                 BirthDateValidator.handleAccountCreationResponse(EditableTextField.stringState0483, StandardContentDialog.stringArrayState0030, integerLocal8, -677);
                 EditableTextField.stringState0483 = null;
@@ -75,7 +75,7 @@ abstract class FunOrbClient extends GameApplet {
               }
             }
             if (integerLocal7 == 2) {
-              integerLocal16 = NodeDequeCursor.computeInteger1419(AccountRequestAndQuickChatSupport.getPasswordForAccountRequest(2), QuickChatPhraseArchive.computeInteger1531((byte) -97), MixedSupport033.getEmailForAccountRequest(116), AccountNameState.getDisplayNameForAccountRequest(-48), 0, this.integerState0056, QuickChatPhraseArchive.computeBoolean1537(1));
+              integerLocal16 = NodeDequeCursor.computeInteger1419(AccountRequestAndQuickChatSupport.getPasswordForAccountRequest(2), QuickChatPhraseArchive.computeInteger1531((byte) -97), GameMenuAndAccountSupport.getEmailForAccountRequest(116), AccountNameState.getDisplayNameForAccountRequest(-48), 0, this.integerState0056, QuickChatPhraseArchive.computeBoolean1537(1));
               if (integerLocal16 != -1) {
                 EmailValidationError.performAction0770(StandardContentDialog.stringArrayState0030, integerLocal16, EditableTextField.stringState0483, 0);
                 EditableTextField.stringState0483 = null;
@@ -349,7 +349,7 @@ abstract class FunOrbClient extends GameApplet {
                   ArchiveNetworkClient.performAction0345(ChatHistoryState.stringState0249, 0, 256);
                 } else {
                   if (4 == LobbyListPane.integerState0722) {
-                    ArchiveNetworkClient.performAction0345(MixedSupport126.stringState0549, integerArgument2 + 11, 256);
+                    ArchiveNetworkClient.performAction0345(ClientNoticeAndOverlaySupport.stringState0549, integerArgument2 + 11, 256);
                   } else {
                     if (2 == LobbyListPane.integerState0722) {
                       ArchiveNetworkClient.performAction0345(GameTextResources.stringState0298, 0, 256);
@@ -357,7 +357,7 @@ abstract class FunOrbClient extends GameApplet {
                       if (LobbyListPane.integerState0722 != 5) {
                         ArchiveNetworkClient.performAction0345(ComponentContainer.stringState0307, 0, 256);
                       } else {
-                        ArchiveNetworkClient.performAction0345(MixedSupport005.stringState0018, integerArgument2 + 11, 5);
+                        ArchiveNetworkClient.performAction0345(RootInterfaceState.stringState0018, integerArgument2 + 11, 5);
                       }
                     }
                   }
@@ -387,12 +387,12 @@ abstract class FunOrbClient extends GameApplet {
           }
           if (ContentTransitionDialog.integerState0091 == 1) {
             if (0 != AgeValidator.integerState0360) {
-              NodeDeque.resourceArchiveState0025 = VertexMesh.computeResourceArchive1719(MixedSupport139.integerState0856, 34);
+              NodeDeque.resourceArchiveState0025 = VertexMesh.openGameResourceArchive(PopupLayoutAndChatInputSupport.integerState0856, 34);
             }
             MenuSelectionInput.resourceArchiveState0021 = AccountRegistrationPanel.openClientResourceArchive(1, integerArgument2 + 131, false, true, TileSpriteRenderer.integerState0112);
             PcmPlayerService.resourceArchiveState0020 = AccountRegistrationPanel.openClientResourceArchive(1, 127, false, true, DefaultTextWidgetRenderer.integerState0014);
             StandardContentDialog.resourceArchiveState0016 = AccountRegistrationPanel.openClientResourceArchive(1, 113, false, true, ReturnedShape.integerState0697);
-            MixedSupport005.resourceArchiveState0002 = MenuSelectionInput.resourceArchiveState0021;
+            RootInterfaceState.resourceArchiveState0002 = MenuSelectionInput.resourceArchiveState0021;
             ContentTransitionDialog.integerState0091 = 2;
             GameSession.resourceArchiveState0019 = PcmPlayerService.resourceArchiveState0020;
           }
@@ -421,13 +421,13 @@ abstract class FunOrbClient extends GameApplet {
             RichTextWidget.booleanState0152 = false;
             LoginPanel.stringState0227 = SoftwareFramebuffer.stringState0616;
             DraggableWidgetContainer.initializeAccountInterface(MenuSelectionInput.resourceArchiveState0021, StandardContentDialog.resourceArchiveState0016, (byte) 76, UiComponent.booleanState0017, PcmPlayerService.resourceArchiveState0020);
-            if (RenderingSupport003.booleanState0054 ||
+            if (SoundAndChatReportSupport.booleanState0054 ||
               null != AchievementPopupEntry.stringState0584) {
-              stackIntegerLocal2 = (RenderingSupport003.booleanState0054) ? 0 : 1;
+              stackIntegerLocal2 = (SoundAndChatReportSupport.booleanState0054) ? 0 : 1;
               stackIntegerLocal3 = stackIntegerLocal2;
               stackIntegerLocal4 = -86;
               stackStringLocal5 = AchievementPopupEntry.stringState0584;
-              if (RenderingSupport003.booleanState0054) {
+              if (SoundAndChatReportSupport.booleanState0054) {
                 stackIntegerLocal6 = stackIntegerLocal3;
                 stackBooleanLocal7 = false;
               } else {
@@ -453,7 +453,7 @@ abstract class FunOrbClient extends GameApplet {
           }
           if (~ContentTransitionDialog.integerState0091 == integerArgument2) {
             if (0 != AgeValidator.integerState0360) {
-              UsernameLoginCredentials.resourceArchiveState0027 = VertexMesh.computeResourceArchive1719(MixedSupport049.integerState0262, 112);
+              UsernameLoginCredentials.resourceArchiveState0027 = VertexMesh.openGameResourceArchive(MixedSupport049.integerState0262, 112);
             }
             ContentTransitionDialog.integerState0091 = 11;
           }
@@ -743,7 +743,7 @@ abstract class FunOrbClient extends GameApplet {
           ChatMessage.performAction0668(GameDomainSupport004.canvasState0001, (byte) -71);
           MixedSupport049.integerState0262 = integerArgument1;
           DefaultTextWidgetRenderer.integerState0014 = integerArgument7;
-          MixedSupport139.integerState0856 = integerArgument4;
+          PopupLayoutAndChatInputSupport.integerState0856 = integerArgument4;
           TileSpriteRenderer.integerState0112 = integerArgument5;
           ReturnedShape.integerState0697 = integerArgument6;
           this.initializePacketLengths(true);

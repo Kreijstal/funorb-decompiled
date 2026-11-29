@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport095 {
+final class AppletResizeAndConnectionState {
     static String stringState0398;
     static SceneWidget sceneWidgetState0095;
     static String stringState0399;
@@ -20,7 +20,7 @@ final class MixedSupport095 {
         stringState0398 = null;
     }
 
-    final static void performAction1204(int integerArgument1, byte byteArgument2) {
+    final static void notifyBrowserOfResizeState(int integerArgument1, byte byteArgument2) {
         try {
           try {
             JavaScriptBridge.callWithArguments("resizing", byteArgument2 - 14511, DraggableWidgetContainer.getActiveApplet(byteArgument2 ^ -25126), new Object[]{new Integer(integerArgument1)});
@@ -29,7 +29,7 @@ final class MixedSupport095 {
           if (byteArgument2 == -30) {
             return;
           }
-          MixedSupport095.performAction1204(72, (byte) -105);
+          AppletResizeAndConnectionState.notifyBrowserOfResizeState(72, (byte) -105);
         } catch (RuntimeException | Error uncheckedExceptionLocal2) {
           throw uncheckedExceptionLocal2;
         } catch (Throwable checkedExceptionLocal3) {

@@ -202,7 +202,7 @@ final class LabeledWidgetContainer extends ComponentDecorator {
             QuickChatCategory.integerState0018 = stackIntegerLocal5 + stackIntegerLocal6;
           }
           LobbyOptionsArtwork.integerState0721 = MixedSupport070.integerState0402 - (QuickChatCategory.integerState0018 >> 1);
-          AccountCreationResultPanel.mixedSupport116State0004.initializeSelection(0, 0, MixedSupport101.computeInteger1269(MixedSupport101.integerState0590, -2141435999, HashNode.integerState0069), booleanArgument1);
+          AccountCreationResultPanel.mixedSupport116State0004.initializeSelection(0, 0, PointerAndDialogLayoutState.findDialogButtonAt(PointerAndDialogLayoutState.integerState0590, -2141435999, HashNode.integerState0069), booleanArgument1);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal22) {
           caughtExceptionLocal10 = caughtParameterLocal22;
@@ -241,13 +241,13 @@ final class LabeledWidgetContainer extends ComponentDecorator {
         int integerLocal6 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         RgbSprite[] rgbSpriteArrayLocal7 = new RgbSprite[GameMenuOption.integerState0177];
         for (integerLocal1 = 0; integerLocal1 < GameMenuOption.integerState0177; integerLocal1++) {
-          integerLocal2 = MixedSupport052.integerArrayState0054[integerLocal1] * MixedSupport123.integerArrayState0208[integerLocal1];
+          integerLocal2 = MixedSupport052.integerArrayState0054[integerLocal1] * ClientNoticeAndTextTables.integerArrayState0208[integerLocal1];
           byteArrayLocal3 = TabbedPane.byteArrayArrayState0008[integerLocal1];
           integerArrayLocal4 = new int[integerLocal2];
           for (integerLocal5 = 0; integerLocal5 < integerLocal2; integerLocal5++) {
             integerArrayLocal4[integerLocal5] = GrowableIntArray.integerArrayState0152[PlayerBoardUpdateQueue.bitwiseAnd((int) byteArrayLocal3[integerLocal5], 255)];
           }
-          rgbSpriteArrayLocal7[integerLocal1] = new RgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal1], MenuEffectsAndRankingRequests.integerArrayState0047[integerLocal1], MixedSupport123.integerArrayState0208[integerLocal1], MixedSupport052.integerArrayState0054[integerLocal1], integerArrayLocal4);
+          rgbSpriteArrayLocal7[integerLocal1] = new RgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal1], MenuEffectsAndRankingRequests.integerArrayState0047[integerLocal1], ClientNoticeAndTextTables.integerArrayState0208[integerLocal1], MixedSupport052.integerArrayState0054[integerLocal1], integerArrayLocal4);
         }
         AppletSessionCookie.clearSpriteDecodeBuffers(126);
         if (booleanArgument1) {

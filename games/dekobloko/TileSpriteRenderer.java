@@ -143,7 +143,7 @@ final class TileSpriteRenderer {
         DelayedInboundPacket.integerState0065 = 8;
     }
 
-    final static void performAction0249(boolean booleanArgument1, int integerArgument2) {
+    final static void drawLobbyTransitionOverlays(boolean booleanArgument1, int integerArgument2) {
         if (GuestPlayConfirmationForm.integerState0437 > 0 &&
           LobbyRoomRow.booleanState0202) {
           SoftwareRaster.darkenRectangleHalf(0, 0, SoftwareRaster.integerState0285, RichTextLayout.sceneWidgetState0021.integerState0886);
@@ -319,7 +319,7 @@ final class TileSpriteRenderer {
         if (integerArgument2 < 89) {
           floatState0002 = 0.6883823275566101f;
         }
-        MixedSupport005.uiComponentPart016State0001.drawAllLayers(0, 0, (byte) -72);
+        RootInterfaceState.uiComponentPart016State0001.drawAllLayers(0, 0, (byte) -72);
     }
 
     final static RgbSprite buildMaskedTileSprite(int integerArgument1, int integerArgument2, int integerArgument3) {

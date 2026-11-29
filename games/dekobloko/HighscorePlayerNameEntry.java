@@ -37,7 +37,7 @@ final class HighscorePlayerNameEntry {
           }
           charSequenceLocal5 = (CharSequence) ((Object) stringArgument1);
           if (!DisplayMode.isValidDisplayName(charSequenceLocal5, (byte) -70)) {
-            stackStringLocal7 = RenderingSupport003.stringState0199;
+            stackStringLocal7 = SoundAndChatReportSupport.stringState0199;
             return stackStringLocal7;
           }
           if (ThemeTips.integerState0351 != 2) {

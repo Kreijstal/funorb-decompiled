@@ -42,7 +42,7 @@ final class IntHashTable {
         if (byteArgument1 != 27) {
           IntHashTable.clearStaticReferences(false);
         }
-        return new RememberedLoginMethod[]{MixedSupport005.mixedSupport061State0001, RenderingSupport003.mixedSupport061State0002, GameApplet.mixedSupport061State0003};
+        return new RememberedLoginMethod[]{RootInterfaceState.mixedSupport061State0001, SoundAndChatReportSupport.mixedSupport061State0002, GameApplet.mixedSupport061State0003};
     }
 
     IntHashTable(int[] integerArrayArgument1) {

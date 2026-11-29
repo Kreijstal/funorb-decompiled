@@ -225,14 +225,14 @@ final class BirthDateTextFields extends BirthDateInput {
             BirthDateTextFields.shouldSortFriendAfter((LobbyContactRow) null, (LobbyContactRow) null, true);
           }
           integerLocal1 = -sceneWidgetPart014Argument1.integerState0920 + sceneWidgetPart014Argument2.integerState0920;
-          if (MixedSupport033.stringState0159 != sceneWidgetPart014Argument2.stringState0604) {
+          if (GameMenuAndAccountSupport.stringState0159 != sceneWidgetPart014Argument2.stringState0604) {
             if (sceneWidgetPart014Argument2.stringState0604 == null) {
               integerLocal1 += 200;
             }
           } else {
             integerLocal1 -= 200;
           }
-          if (MixedSupport033.stringState0159 == sceneWidgetPart014Argument1.stringState0604) {
+          if (GameMenuAndAccountSupport.stringState0159 == sceneWidgetPart014Argument1.stringState0604) {
             integerLocal1 += 200;
           } else {
             if (sceneWidgetPart014Argument1.stringState0604 == null) {

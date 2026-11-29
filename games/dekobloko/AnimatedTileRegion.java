@@ -90,9 +90,9 @@ final class AnimatedTileRegion extends HashNode {
         animatedTileRegionLocal25.integerState0815 = this.integerState0815;
         animatedTileRegionLocal25.indexedSpriteArrayState0005 = new IndexedSprite[this.integerState0815 * this.integerState0817];
         if (this.integerState0817 > this.integerState0815) {
-          integerLocal5 = ModalDialogHost.computeInteger0830((byte) 53, this.integerState0816 * this.integerState0815, AccountRegistrationPanel.randomState0003) + this.integerState0816 * (this.integerState0817 - this.integerState0815) / 2;
+          integerLocal5 = ModalDialogHost.nextBoundedRandomInt((byte) 53, this.integerState0816 * this.integerState0815, AccountRegistrationPanel.randomState0003) + this.integerState0816 * (this.integerState0817 - this.integerState0815) / 2;
           integerLocal6 = -1 + (this.integerState0817 * this.integerState0816 - integerLocal5);
-          integerLocal7 = ModalDialogHost.computeInteger0830((byte) 117, 1 + 2 * this.integerState0815 * this.integerState0816, AccountRegistrationPanel.randomState0003) - this.integerState0815 * this.integerState0816;
+          integerLocal7 = ModalDialogHost.nextBoundedRandomInt((byte) 117, 1 + 2 * this.integerState0815 * this.integerState0816, AccountRegistrationPanel.randomState0003) - this.integerState0815 * this.integerState0816;
           animatedTileRegionLocal25.integerState0813 = (this.integerState0817 * this.integerState0816 / 2 - integerLocal7 / 6) * this.integerState0813 / (this.integerState0816 * this.integerState0817);
           this.integerState0813 = this.integerState0813 - animatedTileRegionLocal25.integerState0813;
           integerLocal8 = this.integerState0815 * this.integerState0811;
@@ -104,7 +104,7 @@ final class AnimatedTileRegion extends HashNode {
             integerLocal13 = 0;
             for (integerLocal14 = 0; this.integerState0811 > integerLocal14; integerLocal14++) {
               integerLocal15 = integerLocal5 + (integerLocal10 * (integerLocal6 - integerLocal5) / integerLocal8 + (integerLocal8 - integerLocal10) * (integerLocal10 * integerLocal7) / integerLocal9);
-              MixedSupport126.integerArrayState0210[integerLocal14] = integerLocal15;
+              ClientNoticeAndOverlaySupport.integerArrayState0210[integerLocal14] = integerLocal15;
               integerLocal10++;
               if (integerLocal12 > (integerLocal15 / this.integerState0816)) {
                 integerLocal12 = integerLocal15 / this.integerState0816;
@@ -141,7 +141,7 @@ final class AnimatedTileRegion extends HashNode {
                 integerLocal11++;
                 break;
               }
-              integerLocal16 = MixedSupport126.integerArrayState0210[integerLocal52];
+              integerLocal16 = ClientNoticeAndOverlaySupport.integerArrayState0210[integerLocal52];
               integerLocal18 = this.integerState0816 * integerLocal12;
               integerLocal19 = integerLocal12;
               integerLocal20 = 0;
@@ -196,9 +196,9 @@ final class AnimatedTileRegion extends HashNode {
           frameRemainderLocal57 = false;
         }
         else {
-          integerLocal30 = ModalDialogHost.computeInteger0830((byte) 51, this.integerState0817 * this.integerState0811, AccountRegistrationPanel.randomState0003) + this.integerState0811 * (this.integerState0815 - this.integerState0817) / 2;
+          integerLocal30 = ModalDialogHost.nextBoundedRandomInt((byte) 51, this.integerState0817 * this.integerState0811, AccountRegistrationPanel.randomState0003) + this.integerState0811 * (this.integerState0815 - this.integerState0817) / 2;
           integerLocal31 = this.integerState0811 * this.integerState0815 - 1 - integerLocal30;
-          integerLocal32 = ModalDialogHost.computeInteger0830((byte) 56, this.integerState0817 * (this.integerState0811 * 2) + 1, AccountRegistrationPanel.randomState0003) - this.integerState0811 * this.integerState0817;
+          integerLocal32 = ModalDialogHost.nextBoundedRandomInt((byte) 56, this.integerState0817 * (this.integerState0811 * 2) + 1, AccountRegistrationPanel.randomState0003) - this.integerState0811 * this.integerState0817;
           animatedTileRegionLocal25.integerState0813 = (-(integerLocal32 / 6) + this.integerState0815 * this.integerState0811 / 2) * this.integerState0813 / (this.integerState0815 * this.integerState0811);
           this.integerState0813 = this.integerState0813 - animatedTileRegionLocal25.integerState0813;
           integerLocal33 = this.integerState0817 * this.integerState0816;
@@ -210,7 +210,7 @@ final class AnimatedTileRegion extends HashNode {
             integerLocal38 = 0;
             for (integerLocal39 = 0; this.integerState0816 > integerLocal39; integerLocal39++) {
               integerLocal40 = integerLocal30 - (-(integerLocal35 * (-integerLocal30 + integerLocal31) / integerLocal33) - integerLocal35 * integerLocal32 * (integerLocal33 - integerLocal35) / integerLocal34);
-              MixedSupport126.integerArrayState0210[integerLocal39] = integerLocal40;
+              ClientNoticeAndOverlaySupport.integerArrayState0210[integerLocal39] = integerLocal40;
               if (integerLocal37 > integerLocal40 / this.integerState0811) {
                 integerLocal37 = integerLocal40 / this.integerState0811;
               }
@@ -253,7 +253,7 @@ final class AnimatedTileRegion extends HashNode {
                 integerLocal36++;
                 break;
               }
-              integerLocal42 = MixedSupport126.integerArrayState0210[integerLocal41];
+              integerLocal42 = ClientNoticeAndOverlaySupport.integerArrayState0210[integerLocal41];
               integerLocal43 = integerLocal37 * this.integerState0811;
               integerLocal44 = integerLocal37;
               integerLocal21 = 0;

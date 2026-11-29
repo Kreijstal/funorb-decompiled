@@ -183,12 +183,12 @@ final class RememberedLoginMethod {
           integerArgument1 = integerArgument1 + integerLocal2 * (QuickChatCategory.integerState0017 - integerArgument1) / integerLocal1;
         }
         if (integerArgument2 <= -24) {
-          RichTextLayout.sceneWidgetState0021.setBoundsAndResetScroll(640, 0, integerArgument1, 120, MixedSupport139.integerState0857);
+          RichTextLayout.sceneWidgetState0021.setBoundsAndResetScroll(640, 0, integerArgument1, 120, PopupLayoutAndChatInputSupport.integerState0857);
           MixedSupport049.performAction0585(-24 + QuickChatCategory.integerState0017, MixedSupport063.integerState0335, 640, SecondaryNodeHashTable.integerState0540, 0, 5, (byte) -113);
           return;
         }
         RememberedLoginMethod.performAction0727(105);
-        RichTextLayout.sceneWidgetState0021.setBoundsAndResetScroll(640, 0, integerArgument1, 120, MixedSupport139.integerState0857);
+        RichTextLayout.sceneWidgetState0021.setBoundsAndResetScroll(640, 0, integerArgument1, 120, PopupLayoutAndChatInputSupport.integerState0857);
         MixedSupport049.performAction0585(-24 + QuickChatCategory.integerState0017, MixedSupport063.integerState0335, 640, SecondaryNodeHashTable.integerState0540, 0, 5, (byte) -113);
     }
 

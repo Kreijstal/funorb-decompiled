@@ -92,7 +92,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         int integerLocal7 = 0;
         int integerLocal8;
         try {
-          if (MixedSupport033.keyboardInputHandlerState0001 == null) {
+          if (GameMenuAndAccountSupport.keyboardInputHandlerState0001 == null) {
             return;
           }
           LobbyLabelsAndMode.integerState0569 = 0;
@@ -155,7 +155,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
 
     public final synchronized void focusLost(java.awt.event.FocusEvent focusEventArgument1) {
         try {
-          if (null != MixedSupport033.keyboardInputHandlerState0001) {
+          if (null != GameMenuAndAccountSupport.keyboardInputHandlerState0001) {
             LoginProgressSupport.integerState0933 = -1;
           }
         } catch (RuntimeException runtimeException) {
@@ -167,7 +167,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         try {
-          if (MixedSupport033.keyboardInputHandlerState0001 != null) {
+          if (GameMenuAndAccountSupport.keyboardInputHandlerState0001 != null) {
             integerLocal1 = keyEventArgument1.getKeyChar();
             if (integerLocal1 != 0 && 65535 != integerLocal1 &&
               LoginPanel.isSupportedCp1252KeyCharacter(-97, (char) integerLocal1)) {
@@ -193,7 +193,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         String stackStringLocal5 = null;
         RuntimeException caughtExceptionLocal6 = null;
         try {
-          if (MixedSupport033.keyboardInputHandlerState0001 != null) {
+          if (GameMenuAndAccountSupport.keyboardInputHandlerState0001 != null) {
             LobbyLabelsAndMode.integerState0569 = 0;
             integerLocal2 = keyEventArgument1.getKeyCode();
             if (integerLocal2 >= 0 &&

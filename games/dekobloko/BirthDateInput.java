@@ -97,11 +97,11 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           if (!ChatHistoryAndReportState.booleanState0133) {
             stackIntegerLocal6 = 0;
           } else {
-            stackIntegerLocal6 = 2 + (40 + MixedSupport139.integerState0855 + 2);
+            stackIntegerLocal6 = 2 + (40 + PopupLayoutAndChatInputSupport.integerState0855 + 2);
           }
           ((SceneWidget) (Object) stackSceneWidgetLocal4).setBoundsAndResetScroll(stackIntegerLocal5 - stackIntegerLocal6, 0, 2 + ComponentContainer.integerState0377, 18, 0);
-          RichTextLayout.sceneWidgetState0020.setBoundsAndResetScroll(42 + MixedSupport139.integerState0855, 0, ComponentContainer.integerState0377 - integerArgument2, 18, -40 + (-2 + AnimatedTextPopup.sceneWidgetState0056.integerState0896 - MixedSupport139.integerState0855));
-          ValidationStatus.sceneWidgetPart008State0006.setScrollPaneBounds(6, ComponentContainer.integerState0377 + 22, MixedSupport139.integerState0855, 0, -2 + (-ComponentContainer.integerState0377 + AnimatedTextPopup.sceneWidgetState0056.integerState0915) - 20, AnimatedTextPopup.sceneWidgetState0056.integerState0896, 2);
+          RichTextLayout.sceneWidgetState0020.setBoundsAndResetScroll(42 + PopupLayoutAndChatInputSupport.integerState0855, 0, ComponentContainer.integerState0377 - integerArgument2, 18, -40 + (-2 + AnimatedTextPopup.sceneWidgetState0056.integerState0896 - PopupLayoutAndChatInputSupport.integerState0855));
+          ValidationStatus.sceneWidgetPart008State0006.setScrollPaneBounds(6, ComponentContainer.integerState0377 + 22, PopupLayoutAndChatInputSupport.integerState0855, 0, -2 + (-ComponentContainer.integerState0377 + AnimatedTextPopup.sceneWidgetState0056.integerState0915) - 20, AnimatedTextPopup.sceneWidgetState0056.integerState0896, 2);
           ComponentDecorator.sceneWidgetState0078.setBoundsAndResetScroll(IsaacRandom.sceneWidgetState0023.integerState0896, 0, -40 + IsaacRandom.sceneWidgetState0023.integerState0915, 40, 0);
           UiTextAndColourSupport.sceneWidgetState0033.setBoundsAndResetScroll(AsyncUrlDownload.sceneWidgetState0093.integerState0896, 0, 0, 30, 0);
           QuickChatParameterKind.sceneWidgetState0102.setBoundsAndResetScroll(AsyncUrlDownload.sceneWidgetState0093.integerState0896, 0, 30, -2 + AsyncUrlDownload.sceneWidgetState0093.integerState0915 - 70, 0);

@@ -62,7 +62,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         int integerLocal1;
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (booleanArgument6) {
-          MixedSupport139.integerState0857 = RichTextLayout.integerState0162;
+          PopupLayoutAndChatInputSupport.integerState0857 = RichTextLayout.integerState0162;
           LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
           if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
             QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
@@ -79,7 +79,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             AccountValidationResult.sceneWidgetPart013State0001.integerState0840 <= AccountValidationResult.sceneWidgetPart013State0001.integerState0843) {
             AbstractSprite.sceneWidgetState0039.booleanState0212 = false;
             GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = StartupArchiveLoadQueue.stringState0066;
-            ProgressMessageDialog.performAction0591(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
+            ProgressMessageDialog.resetWidgetVerticalLayout(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
           } else {
             AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
             GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
@@ -89,7 +89,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           if (AccountCreationResultPanel.integerState0934 == SoftwareRaster.integerState0285 &&
             GameplayControls.integerState0859 == SoftwareRaster.integerState0284) {
             if (!booleanArgument6) {
-              MixedSupport139.integerState0857 = (-640 + AccountCreationResultPanel.integerState0934) / 2;
+              PopupLayoutAndChatInputSupport.integerState0857 = (-640 + AccountCreationResultPanel.integerState0934) / 2;
               LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
               if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
                 QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
@@ -106,14 +106,14 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 AccountValidationResult.sceneWidgetPart013State0001.integerState0840 <= AccountValidationResult.sceneWidgetPart013State0001.integerState0843) {
                 AbstractSprite.sceneWidgetState0039.booleanState0212 = false;
                 GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = StartupArchiveLoadQueue.stringState0066;
-                ProgressMessageDialog.performAction0591(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
+                ProgressMessageDialog.resetWidgetVerticalLayout(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
               } else {
                 AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
                 GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
                 MultiplayerRankingTable.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
               }
             } else {
-              MixedSupport139.integerState0857 = RichTextLayout.integerState0162;
+              PopupLayoutAndChatInputSupport.integerState0857 = RichTextLayout.integerState0162;
               LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
               if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
                 QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
@@ -130,7 +130,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 AccountValidationResult.sceneWidgetPart013State0001.integerState0840 <= AccountValidationResult.sceneWidgetPart013State0001.integerState0843) {
                 AbstractSprite.sceneWidgetState0039.booleanState0212 = false;
                 GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = StartupArchiveLoadQueue.stringState0066;
-                ProgressMessageDialog.performAction0591(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
+                ProgressMessageDialog.resetWidgetVerticalLayout(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
               } else {
                 AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
                 GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
@@ -148,9 +148,9 @@ final class StandardContentDialog extends ContentTransitionDialog {
               if (ValidationStatusIcon.sceneWidgetPart013State0002 != null) {
                 BirthDateInput.performAction1700(true, -2);
                 if (booleanArgument6) {
-                  MixedSupport139.integerState0857 = RichTextLayout.integerState0162;
+                  PopupLayoutAndChatInputSupport.integerState0857 = RichTextLayout.integerState0162;
                 } else {
-                  MixedSupport139.integerState0857 = (-640 + AccountCreationResultPanel.integerState0934) / 2;
+                  PopupLayoutAndChatInputSupport.integerState0857 = (-640 + AccountCreationResultPanel.integerState0934) / 2;
                 }
                 LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
                 if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
@@ -168,7 +168,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
                   AccountValidationResult.sceneWidgetPart013State0001.integerState0840 <= AccountValidationResult.sceneWidgetPart013State0001.integerState0843) {
                   AbstractSprite.sceneWidgetState0039.booleanState0212 = false;
                   GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = StartupArchiveLoadQueue.stringState0066;
-                  ProgressMessageDialog.performAction0591(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
+                  ProgressMessageDialog.resetWidgetVerticalLayout(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
                 } else {
                   AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
                   GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
@@ -185,7 +185,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             }
           }
           if (!booleanArgument6) {
-            MixedSupport139.integerState0857 = (-640 + AccountCreationResultPanel.integerState0934) / 2;
+            PopupLayoutAndChatInputSupport.integerState0857 = (-640 + AccountCreationResultPanel.integerState0934) / 2;
             LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
             if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
               QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
@@ -202,14 +202,14 @@ final class StandardContentDialog extends ContentTransitionDialog {
               AccountValidationResult.sceneWidgetPart013State0001.integerState0840 <= AccountValidationResult.sceneWidgetPart013State0001.integerState0843) {
               AbstractSprite.sceneWidgetState0039.booleanState0212 = false;
               GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = StartupArchiveLoadQueue.stringState0066;
-              ProgressMessageDialog.performAction0591(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
+              ProgressMessageDialog.resetWidgetVerticalLayout(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
             } else {
               AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
               GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
               MultiplayerRankingTable.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
             }
           } else {
-            MixedSupport139.integerState0857 = RichTextLayout.integerState0162;
+            PopupLayoutAndChatInputSupport.integerState0857 = RichTextLayout.integerState0162;
             LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
             if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
               QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
@@ -225,7 +225,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 AccountValidationResult.sceneWidgetPart013State0001.integerState0840 <= AccountValidationResult.sceneWidgetPart013State0001.integerState0843) {
                 AbstractSprite.sceneWidgetState0039.booleanState0212 = false;
                 GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = StartupArchiveLoadQueue.stringState0066;
-                ProgressMessageDialog.performAction0591(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
+                ProgressMessageDialog.resetWidgetVerticalLayout(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
               } else {
                 AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
                 GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
@@ -248,7 +248,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 if (AccountValidationResult.sceneWidgetPart013State0001.integerState0840 <= AccountValidationResult.sceneWidgetPart013State0001.integerState0843) {
                   AbstractSprite.sceneWidgetState0039.booleanState0212 = false;
                   GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = StartupArchiveLoadQueue.stringState0066;
-                  ProgressMessageDialog.performAction0591(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
+                  ProgressMessageDialog.resetWidgetVerticalLayout(GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090, true);
                 } else {
                   AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
                   GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;

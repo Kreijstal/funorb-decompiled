@@ -117,12 +117,12 @@ final class FullscreenCanvas extends java.awt.Canvas implements java.awt.event.F
             animatedTileRegionLocal6 = (AnimatedTileRegion) (hashNodeLocal5);
             while (nodeDequeArgument1.hashNodeState0009 != hashNodeLocal4) {
               if (animatedTileRegionLocal6.integerState0812 <= ((AnimatedTileRegion) (hashNodeLocal4)).integerState0812) {
-                LoginCredentialPayload.performAction0540(113, animatedTileRegionLocal6, hashNodeLocal4);
+                LoginCredentialPayload.insertNodeBeforeWithIntegerArgument(113, animatedTileRegionLocal6, hashNodeLocal4);
                 continue scanLoop1;
               }
               hashNodeLocal4 = hashNodeLocal4.previous;
             }
-            LoginCredentialPayload.performAction0540(113, animatedTileRegionLocal6, hashNodeLocal4);
+            LoginCredentialPayload.insertNodeBeforeWithIntegerArgument(113, animatedTileRegionLocal6, hashNodeLocal4);
           }
         } catch (java.lang.RuntimeException caughtParameterLocal13) {
           caughtExceptionLocal11 = caughtParameterLocal13;
@@ -159,11 +159,11 @@ final class FullscreenCanvas extends java.awt.Canvas implements java.awt.event.F
           if (integerArgument1 != -2) {
             FullscreenCanvas.snapshotMouseInput(-55);
           }
-          MixedSupport101.integerState0590 = PasswordValidator.integerState0775;
-          MixedSupport101.booleanState0135 = TranslatedUiText.booleanState0115;
+          PointerAndDialogLayoutState.integerState0590 = PasswordValidator.integerState0775;
+          PointerAndDialogLayoutState.booleanState0135 = TranslatedUiText.booleanState0115;
           TranslatedUiText.booleanState0115 = false;
           QuickChatMenu.integerState0328 = SecondaryNodeHashTable.integerState0544;
-          LoginPanel.integerState0276 = RenderingSupport003.integerState0253;
+          LoginPanel.integerState0276 = SoundAndChatReportSupport.integerState0253;
           TextLineMetrics.integerState0535 = AlternateUsernameLoginCredentials.integerState0597;
           SecondaryNodeHashTable.integerState0544 = 0;
         }

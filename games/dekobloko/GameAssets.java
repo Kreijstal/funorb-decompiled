@@ -38,7 +38,7 @@ final class GameAssets {
     final static void performAction1494(int integerArgument1) {
         try {
           LocalIdentityAndFriendsPanel.stringState0295 = null;
-          MixedSupport145.booleanState0222 = false;
+          TooltipAndAccountSupport.booleanState0222 = false;
           AccountFieldStatusIndicator.integerState0573 = -1;
           ClientException.integerState0142 = -1;
           EmailValidationError.integerState0341 = integerArgument1;
@@ -517,7 +517,7 @@ final class GameAssets {
           }
           byteArrayLocal25 = GameTextResources.readNamedGameText(-113, "player");
           if (null != byteArrayLocal25) {
-            MixedSupport126.stringState0550 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal25, 2);
+            ClientNoticeAndOverlaySupport.stringState0550 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal25, 2);
           }
           byteArrayLocal26 = GameTextResources.readNamedGameText(-106, "status");
           if (null != byteArrayLocal26) {
@@ -525,7 +525,7 @@ final class GameAssets {
           }
           byteArrayLocal27 = GameTextResources.readNamedGameText(-46, "position");
           if (byteArrayLocal27 != null) {
-            MixedSupport095.stringState0399 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal27, 2);
+            AppletResizeAndConnectionState.stringState0399 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal27, 2);
           }
           byteArrayLocal28 = GameTextResources.readNamedGameText(-126, "winner");
           if (null != byteArrayLocal28) {
@@ -537,7 +537,7 @@ final class GameAssets {
           }
           byteArrayLocal30 = GameTextResources.readNamedGameText(-78, "playing");
           if (null != byteArrayLocal30) {
-            MixedSupport031.stringState0151 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal30, 2);
+            ChatVisibilityAndOptionSupport.stringState0151 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal30, 2);
           }
           byteArrayLocal31 = GameTextResources.readNamedGameText(-116, "resigned");
           if (null != byteArrayLocal31) {
@@ -561,7 +561,7 @@ final class GameAssets {
           }
           byteArrayLocal36 = GameTextResources.readNamedGameText(-21, "ready");
           if (null != byteArrayLocal36) {
-            MixedSupport126.stringState0551 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal36, 2);
+            ClientNoticeAndOverlaySupport.stringState0551 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal36, 2);
           }
           byteArrayLocal37 = GameTextResources.readNamedGameText(-82, "steady");
           if (null != byteArrayLocal37) {
@@ -1172,7 +1172,7 @@ final class GameAssets {
           }
           byteArrayLocal188 = GameTextResources.readNamedGameText(-69, "instructions_singleplayer_solids");
           if (null != byteArrayLocal188) {
-            MixedSupport005.stringState0019 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal188, 2);
+            RootInterfaceState.stringState0019 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal188, 2);
           }
           byteArrayLocal189 = GameTextResources.readNamedGameText(-122, "instructions_wildcard");
           if (null != byteArrayLocal189) {
@@ -1276,7 +1276,7 @@ final class GameAssets {
           }
           byteArrayLocal214 = GameTextResources.readNamedGameText(-53, "didyouknow_title");
           if (null != byteArrayLocal214) {
-            MixedSupport088.stringState0371 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal214, 2);
+            PopupAndWidgetState.stringState0371 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal214, 2);
           }
           byteArrayLocal215 = GameTextResources.readNamedGameText(-87, "didyouknow,0");
           if (null != byteArrayLocal215) {

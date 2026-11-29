@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport079 {
+final class SocialPromptAndQuickChatSupport {
     static GameConnectionStage mixedSupport132State0006;
 
-    final static void performAction1002(boolean booleanArgument1, int integerArgument2, int integerArgument3) {
+    final static void handleFriendAndIgnoreNamePrompt(boolean booleanArgument1, int integerArgument2, int integerArgument3) {
         int integerLocal1;
         String stringLocal2;
         Object objectLocal3;
@@ -15,35 +15,35 @@ final class MixedSupport079 {
         if (integerArgument2 != 0) {
           return;
         }
-        if (null == MixedSupport139.sceneWidgetPart004State0001) {
+        if (null == PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001) {
           return;
         }
-        integerLocal1 = MixedSupport139.sceneWidgetPart004State0001.updatePromptAndReadResult((byte) -63, booleanArgument1);
+        integerLocal1 = PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001.updatePromptAndReadResult((byte) -63, booleanArgument1);
         if (integerLocal1 == 0) {
           return;
         }
         if (integerLocal1 != 2) {
-          MixedSupport139.sceneWidgetPart004State0001 = null;
+          PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001 = null;
           ArchiveProvider.integerState0555 = -1;
           return;
         }
-        if (null == MixedSupport139.sceneWidgetPart004State0001.stringState0598) {
-          MixedSupport139.sceneWidgetPart004State0001 = null;
+        if (null == PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001.stringState0598) {
+          PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001 = null;
           ArchiveProvider.integerState0555 = -1;
           return;
         }
-        if (MixedSupport139.sceneWidgetPart004State0001.stringState0598.equals("")) {
-          MixedSupport139.sceneWidgetPart004State0001 = null;
+        if (PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001.stringState0598.equals("")) {
+          PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001 = null;
           ArchiveProvider.integerState0555 = -1;
           return;
         }
-        if (MixedSupport139.sceneWidgetPart004State0001.stringState0598.charAt(0) != 91) {
-          charSequenceLocal5 = (CharSequence) ((Object) MixedSupport139.sceneWidgetPart004State0001.stringState0598);
+        if (PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001.stringState0598.charAt(0) != 91) {
+          charSequenceLocal5 = (CharSequence) ((Object) PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001.stringState0598);
           stringLocal2 = ComponentContainer.normalizeAccountName(charSequenceLocal5, (byte) 2);
           objectLocal3 = stringLocal2;
           objectLocal7 = stringLocal2;
         } else {
-          stringLocal2 = MixedSupport139.sceneWidgetPart004State0001.stringState0598;
+          stringLocal2 = PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001.stringState0598;
         }
         objectLocal6 = null;
         if (ArchiveProvider.integerState0555 == 0) {
@@ -59,13 +59,13 @@ final class MixedSupport079 {
           objectLocal6 = HighscorePlayerNameEntry.requestRemoveIgnore(stringLocal2, stringLocal2, integerArgument3, (byte) 125);
         }
         if (objectLocal6 == null) {
-          MixedSupport139.sceneWidgetPart004State0001 = null;
+          PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001 = null;
           ArchiveProvider.integerState0555 = -1;
           return;
         }
         stringLocal4 = (String) null;
         ContentTransitionDialog.addLocalChatMessage(stringLocal2, (String) null, (String) (objectLocal6), (byte) -37, 2, 0);
-        MixedSupport139.sceneWidgetPart004State0001 = null;
+        PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001 = null;
         ArchiveProvider.integerState0555 = -1;
         return;
     }
@@ -165,7 +165,7 @@ final class MixedSupport079 {
               mixedSupport003Local26 = ReturnedShapeCache.mixedSupport032State0001.getQuickChatCategory(-126, mixedSupport003Argument3.integerArrayState0004[integerLocal25]);
               stringArrayLocal21[integerLocal25] = mixedSupport003Local26.stringState0008;
               characterArrayLocal22[integerLocal25] = mixedSupport003Argument3.characterArrayState0001[integerLocal25];
-              sceneWidgetPart005ArrayLocal24[integerLocal25] = MixedSupport079.buildQuickChatCategoryMenu(sceneWidgetArgument1, sceneWidgetArgument2, mixedSupport003Local26, sceneWidgetArgument4, 0);
+              sceneWidgetPart005ArrayLocal24[integerLocal25] = SocialPromptAndQuickChatSupport.buildQuickChatCategoryMenu(sceneWidgetArgument1, sceneWidgetArgument2, mixedSupport003Local26, sceneWidgetArgument4, 0);
             }
           }
           if (mixedSupport003Argument3.integerArrayState0005 != null) {
@@ -230,11 +230,11 @@ final class MixedSupport079 {
         }
     }
 
-    final static void performAction1000(int integerArgument1, boolean booleanArgument2) {
+    final static void drawLobbyPanelsAndTransitionOverlays(int integerArgument1, boolean booleanArgument2) {
         if (integerArgument1 != -1) {
           return;
         }
-        MixedSupport033.drawLobbyPanelsAndChat(2, booleanArgument2);
+        GameMenuAndAccountSupport.drawLobbyPanelsAndChat(2, booleanArgument2);
         ClientPlatformUtilities.performAction0507(integerArgument1 + 6, booleanArgument2);
     }
 

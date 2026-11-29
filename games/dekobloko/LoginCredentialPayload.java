@@ -9,7 +9,7 @@ abstract class LoginCredentialPayload {
     static boolean booleanState0050;
     static String stringState0186;
 
-    final static void performAction0542(byte byteArgument1, HashNode hashNodeArgument2, HashNode hashNodeArgument3) {
+    final static void insertNodeBefore(byte byteArgument1, HashNode hashNodeArgument2, HashNode hashNodeArgument3) {
         try {
           int integerLocal1 = 32 % ((byteArgument1 - 60) / 49);
           if (null != hashNodeArgument2.next) {
@@ -131,7 +131,7 @@ abstract class LoginCredentialPayload {
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */
-    final static void performAction0540(int integerArgument1, HashNode hashNodeArgument2, HashNode hashNodeArgument3) {
+    final static void insertNodeBeforeWithIntegerArgument(int integerArgument1, HashNode hashNodeArgument2, HashNode hashNodeArgument3) {
         try {
           int integerLocal1 = 32 % ((integerArgument1 - 60) / 49);
           if (null != hashNodeArgument2.next) {

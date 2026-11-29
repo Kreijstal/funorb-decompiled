@@ -109,8 +109,8 @@ final class WeightedObjectCache {
         SceneWidget sceneWidgetLocal3 = null;
         try {
           DefaultTextWidgetRenderer.rgbSpriteState0001 = DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument1, "display_name_changed", "basic", integerArgument2 ^ 24181);
-          LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003 = new LobbyListPane(0L, DropTargetWidgetContainer.sceneWidgetPart010State0002, MixedSupport088.stringState0370, UiTextAndColourSupport.stringState0184);
-          RenderingSupport003.sceneWidgetPart010State0001 = new LobbyListPane(0L, DropTargetWidgetContainer.sceneWidgetPart010State0002, BirthDateChatEnableForm.stringState0349, UsernameLoginCredentials.stringState0630);
+          LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003 = new LobbyListPane(0L, DropTargetWidgetContainer.sceneWidgetPart010State0002, PopupAndWidgetState.stringState0370, UiTextAndColourSupport.stringState0184);
+          SoundAndChatReportSupport.sceneWidgetPart010State0001 = new LobbyListPane(0L, DropTargetWidgetContainer.sceneWidgetPart010State0002, BirthDateChatEnableForm.stringState0349, UsernameLoginCredentials.stringState0630);
           ValidationStatus.sceneWidgetState0112 = new SceneWidget(0L, (SceneWidget) null);
           EmailValidationError.sceneWidgetState0060 = new SceneWidget(0L, StrongObjectCacheEntry.sceneWidgetState0125);
           EmailValidationError.sceneWidgetState0060.integerState0916 = 1;
@@ -130,9 +130,9 @@ final class WeightedObjectCache {
           sceneWidgetLocal1 = LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089;
           sceneWidgetLocal2 = sceneWidgetLocal1;
           sceneWidgetLocal2.integerState0916 = 1;
-          RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetPart008State0005.sceneWidgetState0089.inheritDefinedStyleProperties(integerArgument2 - 32488, StrongObjectCacheEntry.sceneWidgetState0125);
-          RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetPart008State0005.sceneWidgetState0089.integerState0885 = 1;
-          sceneWidgetLocal3 = RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetPart008State0005.sceneWidgetState0089;
+          SoundAndChatReportSupport.sceneWidgetPart010State0001.sceneWidgetPart008State0005.sceneWidgetState0089.inheritDefinedStyleProperties(integerArgument2 - 32488, StrongObjectCacheEntry.sceneWidgetState0125);
+          SoundAndChatReportSupport.sceneWidgetPart010State0001.sceneWidgetPart008State0005.sceneWidgetState0089.integerState0885 = 1;
+          sceneWidgetLocal3 = SoundAndChatReportSupport.sceneWidgetPart010State0001.sceneWidgetPart008State0005.sceneWidgetState0089;
           sceneWidgetLocal3.integerState0916 = 1;
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "la.G(" + (resourceArchiveArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');

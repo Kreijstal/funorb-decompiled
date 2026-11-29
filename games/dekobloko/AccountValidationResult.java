@@ -84,7 +84,7 @@ final class AccountValidationResult {
         HighscoreTableRequests.renderingSupport007State0001 = null;
         SecondaryNodeHashTable.booleanState0121 = false;
         LocalPlayerAndMenuState.renderingSupport007State0005 = null;
-        MixedSupport033.renderingSupport007State0004 = null;
+        GameMenuAndAccountSupport.renderingSupport007State0004 = null;
         ChatHistoryAndReportState.renderingSupport007State0007 = null;
         ContentTransitionDialog.renderingSupport007State0002 = null;
         ComponentContainer.renderingSupport007State0006 = null;

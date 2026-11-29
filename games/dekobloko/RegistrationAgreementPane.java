@@ -108,7 +108,7 @@ final class RegistrationAgreementPane extends ComponentContainer implements Text
         try {
           charSequenceLocal19 = (CharSequence) ((Object) stringArgument2);
           if (!DisplayMode.isValidDisplayName(charSequenceLocal19, (byte) -70)) {
-            stackStringLocal1 = RenderingSupport003.stringState0199;
+            stackStringLocal1 = SoundAndChatReportSupport.stringState0199;
             return stackStringLocal1;
           }
           if (2 != ThemeTips.integerState0351) {

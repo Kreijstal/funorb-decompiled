@@ -25,7 +25,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackStringLocal4 = null;
         RuntimeException caughtExceptionLocal5 = null;
         try {
-          RenderingSupport003.booleanState0055 = true;
+          SoundAndChatReportSupport.booleanState0055 = true;
           AccountValidationResult.booleanState0016 = true;
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
@@ -188,7 +188,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               MixedSupport122.appletState0002 = DraggableWidgetContainer.getActiveApplet(25144);
               cachedPlatformServiceLocal1 = new PlatformService(integerArgument2, stringArgument1, integerArgument3, booleanArgument4);
               GzipDecompressor.platformServiceState0003 = cachedPlatformServiceLocal1;
-              MixedSupport088.platformServiceState0004 = cachedPlatformServiceLocal1;
+              PopupAndWidgetState.platformServiceState0004 = cachedPlatformServiceLocal1;
               asyncTaskLocal2 = GzipDecompressor.platformServiceState0003.startThread((byte) -126, 1, (Runnable) (this));
               while (true) {
                 if (0 == asyncTaskLocal2.integerState0510) {
@@ -260,10 +260,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException caughtExceptionLocal2 = null;
         try {
           if (AccountValidationRequest.gameAppletState0001 == this &&
-            !MixedSupport031.booleanState0032) {
+            !ChatVisibilityAndOptionSupport.booleanState0032) {
             MixedSupport073.longState0025 = MixedSupport062.correctedCurrentTimeMillis(4);
             StrongObjectCacheEntry.sleepMillis(5000L, -128);
-            MixedSupport088.platformServiceState0004 = null;
+            PopupAndWidgetState.platformServiceState0004 = null;
             this.shutdownApplet(false, -124);
             return;
           }
@@ -377,7 +377,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           GameDomainSupport004.canvasState0001.addFocusListener((java.awt.event.FocusListener) (this));
           GameDomainSupport004.canvasState0001.requestFocus();
-          RenderingSupport003.booleanState0055 = true;
+          SoundAndChatReportSupport.booleanState0055 = true;
           GameSession.booleanState0141 = true;
           AccountValidationResult.booleanState0016 = true;
           LoginCredentials.booleanState0086 = false;
@@ -400,10 +400,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           objectLocal4 = this;
           synchronized (objectLocal4) {
-            if (MixedSupport031.booleanState0032) {
+            if (ChatVisibilityAndOptionSupport.booleanState0032) {
               return;
             }
-            MixedSupport031.booleanState0032 = true;
+            ChatVisibilityAndOptionSupport.booleanState0032 = true;
           }
           if (null != GameTextResources.appletState0001) {
             GameTextResources.appletState0001.destroy();
@@ -457,7 +457,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
 
     public final void start() {
         if (this != AccountValidationRequest.gameAppletState0001 ||
-          MixedSupport031.booleanState0032) {
+          ChatVisibilityAndOptionSupport.booleanState0032) {
           return;
         }
         try {
@@ -558,7 +558,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           integerLocal4 = -68 / ((-31 - integerArgument1) / 40);
           objectLocal6 = this;
           synchronized (objectLocal6) {
-            GameSession.booleanState0141 = RenderingSupport003.booleanState0055;
+            GameSession.booleanState0141 = SoundAndChatReportSupport.booleanState0055;
           }
           this.updateGameTick(11978);
           return;
@@ -688,7 +688,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 this.performAction0680((byte) 125);
                 CachedArchiveSource.framebufferState0001 = ArchiveRequestManager.createComponentFramebuffer(EmailLoginCredentials.integerState0548, (byte) 120, LabeledWidgetContainer.integerState0133, (java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
                 this.initializeGame(false);
-                NodeHashTableIterator.mixedSupport059State0001 = MixedSupport031.computeMixedSupport0590417((byte) 63);
+                NodeHashTableIterator.mixedSupport059State0001 = ChatVisibilityAndOptionSupport.createNanoFrameTimer((byte) 63);
                 do {
                   boolean frameRemainderLocal20 = true;
                   if (MixedSupport073.longState0025 != 0L) {
@@ -744,7 +744,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackStringLocal4 = null;
         RuntimeException caughtExceptionLocal5 = null;
         try {
-          RenderingSupport003.booleanState0055 = false;
+          SoundAndChatReportSupport.booleanState0055 = false;
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
           caughtExceptionLocal5 = caughtParameterLocal6;
@@ -794,7 +794,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException runtimeExceptionLocal6 = null;
         try {
           if (AccountValidationRequest.gameAppletState0001 == this &&
-            !MixedSupport031.booleanState0032) {
+            !ChatVisibilityAndOptionSupport.booleanState0032) {
             AccountValidationResult.booleanState0016 = true;
             if (AsyncUrlDownload.booleanState0129 &&
               -AppletNavigationContext.longState0018 + MixedSupport062.correctedCurrentTimeMillis(4) > 1000L) {
@@ -830,7 +830,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
 
     public final void stop() {
         if (AccountValidationRequest.gameAppletState0001 != this ||
-          MixedSupport031.booleanState0032) {
+          ChatVisibilityAndOptionSupport.booleanState0032) {
           return;
         }
         try {

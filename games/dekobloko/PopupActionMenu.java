@@ -80,8 +80,8 @@ final class PopupActionMenu extends SceneWidget {
         }
         integerLocal2 = integerLocal2 + this.integerState0244 * 2;
         integerLocal8 = this.integerState0243 * this.integerState0247 + this.integerState0242 + this.integerState0242;
-        integerLocal9 = MixedSupport139.computeInteger1726(integerArgument5, -18265, integerLocal2, integerArgument2);
-        integerLocal5 = MixedSupport088.computeInteger1136(integerArgument4, 0, integerLocal8, integerArgument1);
+        integerLocal9 = PopupLayoutAndChatInputSupport.fitPopupHorizontally(integerArgument5, -18265, integerLocal2, integerArgument2);
+        integerLocal5 = PopupAndWidgetState.fitPopupVertically(integerArgument4, 0, integerLocal8, integerArgument1);
         this.setBoundsAndResetScroll(integerLocal2, 0, integerLocal5, integerLocal8, integerLocal9);
         if (integerArgument3 < 38) {
           stringLocal7 = (String) null;
@@ -93,7 +93,7 @@ final class PopupActionMenu extends SceneWidget {
     }
 
     final static void beginLoginWithRetainedText(int integerArgument1, String stringArgument2) {
-        MixedSupport110.performAction1456((byte) 73, stringArgument2);
+        ChatInputAndFrameSupport.setOptionalLoginPacketText((byte) 73, stringArgument2);
         if (integerArgument1 >= -68) {
           return;
         }

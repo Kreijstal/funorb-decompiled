@@ -109,7 +109,7 @@ final class LobbyPlayerRow extends SceneWidget {
           QuickChatCategory.integerState0019 = DelegatingCanvas.integerState0147;
           KeyboardEventState.integerState0930 = 0;
           ChatFilterAndMembershipState.mixedSupport116State0003 = new MenuSelectionInput(2);
-          ChatFilterAndMembershipState.mixedSupport116State0003.initializeSelection(-1, 0, LobbySocialTabs.hitTestMembershipBenefitsButton(HashNode.integerState0069, MixedSupport101.integerState0590, (byte) 7), booleanArgument1);
+          ChatFilterAndMembershipState.mixedSupport116State0003.initializeSelection(-1, 0, LobbySocialTabs.hitTestMembershipBenefitsButton(HashNode.integerState0069, PointerAndDialogLayoutState.integerState0590, (byte) 7), booleanArgument1);
           return;
         }
         LobbyPlayerRow.discardDeclaredStaticReferences(-61);
@@ -117,7 +117,7 @@ final class LobbyPlayerRow extends SceneWidget {
         QuickChatCategory.integerState0019 = DelegatingCanvas.integerState0147;
         KeyboardEventState.integerState0930 = 0;
         ChatFilterAndMembershipState.mixedSupport116State0003 = new MenuSelectionInput(2);
-        ChatFilterAndMembershipState.mixedSupport116State0003.initializeSelection(-1, 0, LobbySocialTabs.hitTestMembershipBenefitsButton(HashNode.integerState0069, MixedSupport101.integerState0590, (byte) 7), booleanArgument1);
+        ChatFilterAndMembershipState.mixedSupport116State0003.initializeSelection(-1, 0, LobbySocialTabs.hitTestMembershipBenefitsButton(HashNode.integerState0069, PointerAndDialogLayoutState.integerState0590, (byte) 7), booleanArgument1);
     }
 
     final boolean computeBoolean1611(byte byteArgument1) {

@@ -45,7 +45,7 @@ final class ScorePopup extends HashNode {
           EmailValidationError.integerState0341 = EmailValidationError.integerState0341 + 1;
           if (integerState0726 == -1 &&
             SessionAndPrivateChatState.integerState0790 == -1) {
-            SessionAndPrivateChatState.integerState0790 = MixedSupport101.integerState0590;
+            SessionAndPrivateChatState.integerState0790 = PointerAndDialogLayoutState.integerState0590;
             integerState0726 = HashNode.integerState0069;
           }
           boolean frameRemainderLocal9 = true;
@@ -55,9 +55,9 @@ final class ScorePopup extends HashNode {
             frameRemainderLocal9 = (null == LocalIdentityAndFriendsPanel.stringState0295);
           }
           if (frameRemainderLocal9) {
-            if (!MixedSupport145.booleanState0222) {
-              if (EmailValidationError.integerState0341 >= MixedSupport088.integerState0545) {
-                stackIntegerLocal1 = (MixedSupport088.integerState0545 + LoginPanel.integerState0274 > EmailValidationError.integerState0341) ? 1 : 0;
+            if (!TooltipAndAccountSupport.booleanState0222) {
+              if (EmailValidationError.integerState0341 >= PopupAndWidgetState.integerState0545) {
+                stackIntegerLocal1 = (PopupAndWidgetState.integerState0545 + LoginPanel.integerState0274 > EmailValidationError.integerState0341) ? 1 : 0;
               } else {
                 stackIntegerLocal1 = 0;
               }
@@ -68,42 +68,42 @@ final class ScorePopup extends HashNode {
             if (stringArgument1 == null) {
               EmailValidationError.integerState0341 = 0;
             } else {
-              if (MixedSupport145.booleanState0222) {
-                EmailValidationError.integerState0341 = MixedSupport088.integerState0545;
+              if (TooltipAndAccountSupport.booleanState0222) {
+                EmailValidationError.integerState0341 = PopupAndWidgetState.integerState0545;
               } else {
                 if (integerLocal6 == 0) {
                   EmailValidationError.integerState0341 = 0;
                 } else {
-                  EmailValidationError.integerState0341 = MixedSupport088.integerState0545;
+                  EmailValidationError.integerState0341 = PopupAndWidgetState.integerState0545;
                 }
               }
             }
             if (stringArgument1 != null) {
-              MixedSupport145.booleanState0222 = false;
+              TooltipAndAccountSupport.booleanState0222 = false;
             } else {
               if (integerLocal6 != 0) {
-                MixedSupport145.booleanState0222 = true;
+                TooltipAndAccountSupport.booleanState0222 = true;
               }
             }
             ClientException.integerState0142 = SessionAndPrivateChatState.integerState0790;
             AccountFieldStatusIndicator.integerState0573 = integerState0726;
           }
           LocalIdentityAndFriendsPanel.stringState0295 = stringArgument1;
-          if (!MixedSupport145.booleanState0222 &&
-            MixedSupport088.integerState0545 > EmailValidationError.integerState0341 &&
-            MixedSupport101.booleanState0135) {
+          if (!TooltipAndAccountSupport.booleanState0222 &&
+            PopupAndWidgetState.integerState0545 > EmailValidationError.integerState0341 &&
+            PointerAndDialogLayoutState.booleanState0135) {
             ClientException.integerState0142 = SessionAndPrivateChatState.integerState0790;
             AccountFieldStatusIndicator.integerState0573 = integerState0726;
             EmailValidationError.integerState0341 = 0;
           }
           integerState0726 = integerArgument2;
           SessionAndPrivateChatState.integerState0790 = -1;
-          if (MixedSupport145.booleanState0222) {
+          if (TooltipAndAccountSupport.booleanState0222) {
             if (LobbyRoomRow.integerState0839 != EmailValidationError.integerState0341) {
               return;
             }
             EmailValidationError.integerState0341 = 0;
-            MixedSupport145.booleanState0222 = false;
+            TooltipAndAccountSupport.booleanState0222 = false;
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal10) {

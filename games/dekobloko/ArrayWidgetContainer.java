@@ -592,7 +592,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
             }
             ThemeTips.integerState0351 = 1;
             objectLocal11 = cipherPacketBufferLocal8.readNullTerminatedString((byte) -38);
-            MixedSupport033.stringState0159 = ((String) (objectLocal11)).intern();
+            GameMenuAndAccountSupport.stringState0159 = ((String) (objectLocal11)).intern();
             integerLocal13 = cipherPacketBufferLocal8.readUnsignedByte((byte) -125);
             BufferedFile.performAction1112((byte) 12, integerLocal13);
             return;
@@ -649,7 +649,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
               }
               stackIntegerLocal5 = 121;
             }
-            LoginCredentialPayload.performAction0540(stackIntegerLocal5, sceneWidgetPart014Local24, sceneWidgetPart014Local17);
+            LoginCredentialPayload.insertNodeBeforeWithIntegerArgument(stackIntegerLocal5, sceneWidgetPart014Local24, sceneWidgetPart014Local17);
             if (integerLocal20 == 0) {
               return;
             }

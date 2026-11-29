@@ -151,7 +151,7 @@ final class Js5ArchiveManager {
         }
         BirthDateInput.booleanState0198 = true;
         LobbyPlayerRow.booleanState0188 = true;
-        MixedSupport005.uiComponentPart016State0001.closeAllDialogs(true);
+        RootInterfaceState.uiComponentPart016State0001.closeAllDialogs(true);
         LoginProgressSupport.showLoginProgressDialog(false, integerArgument1 ^ 49, LobbySocialTabs.stringState0027);
     }
 

@@ -38,7 +38,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
             return stackValidationStatusLocal5;
           }
           if (!stringArgument1.equals(this.stringState0290)) {
-            mixedSupport016Local1 = MixedSupport033.pollPlayerNameAvailability(byteArgument2 - 11039, stringArgument1);
+            mixedSupport016Local1 = GameMenuAndAccountSupport.pollPlayerNameAvailability(byteArgument2 - 11039, stringArgument1);
             if (mixedSupport016Local1 != null &&
               null == mixedSupport016Local1.stringState0075) {
               this.booleanState0089 = mixedSupport016Local1.booleanState0014;
@@ -119,7 +119,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
             return stackStringLocal5;
           }
           if (!stringArgument1.equals(this.stringState0290)) {
-            mixedSupport016Local3 = MixedSupport033.pollPlayerNameAvailability(byteArgument2 - 11068, stringArgument1);
+            mixedSupport016Local3 = GameMenuAndAccountSupport.pollPlayerNameAvailability(byteArgument2 - 11068, stringArgument1);
             if (mixedSupport016Local3 == null) {
               return null;
             }
@@ -269,7 +269,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
           SocketFactory.cipherPacketBufferState0002.position = SocketFactory.cipherPacketBufferState0002.position + 2;
           integerLocal5 = SocketFactory.cipherPacketBufferState0002.position;
           SocketFactory.cipherPacketBufferState0002.writeInt(MatchingFieldValidator.integerState0686, false);
-          SocketFactory.cipherPacketBufferState0002.writeLong(MixedSupport110.longState0045, (byte) 0);
+          SocketFactory.cipherPacketBufferState0002.writeLong(ChatInputAndFrameSupport.longState0045, (byte) 0);
           integerLocal7 = 0;
           if (UiComponent.booleanState0017) {
             integerLocal7 = integerLocal7 | 1;
@@ -280,7 +280,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
           if (booleanArgument5) {
             integerLocal7 = integerLocal7 | 8;
           }
-          if (null != MixedSupport139.stringState0594) {
+          if (null != PopupLayoutAndChatInputSupport.stringState0594) {
             integerLocal7 = integerLocal7 | 16;
           }
           SocketFactory.cipherPacketBufferState0002.writeByte(true, integerLocal7);
@@ -289,8 +289,8 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
             stringLocal8 = "";
           }
           SocketFactory.cipherPacketBufferState0002.writeNullTerminatedString(0, stringLocal8);
-          if (MixedSupport139.stringState0594 != null) {
-            SocketFactory.cipherPacketBufferState0002.writeNullCircumfixedString(8, MixedSupport139.stringState0594);
+          if (PopupLayoutAndChatInputSupport.stringState0594 != null) {
+            SocketFactory.cipherPacketBufferState0002.writeNullCircumfixedString(8, PopupLayoutAndChatInputSupport.stringState0594);
           }
           MatchingFieldValidator.writeEncryptedBuffer(AnimatedTileRegion.bigIntegerState0004, RichTextLayout.bigIntegerState0001, SocketFactory.cipherPacketBufferState0002, ObjectCacheEntry.packetBufferState0008, 0);
           SocketFactory.cipherPacketBufferState0002.writeLengthShort(true, SocketFactory.cipherPacketBufferState0002.position - integerLocal5);

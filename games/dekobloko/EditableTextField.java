@@ -175,7 +175,7 @@ class EditableTextField extends InteractiveComponent {
           if (!(this.callbackContract004State0006 instanceof TextWidgetRenderer)) {
             return false;
           }
-          integerLocal8 = ((TextWidgetRenderer) ((Object) this.callbackContract004State0006)).findTextOffsetAtScreenPosition(integerArgument6, -257, (UiComponent) (this), integerArgument5, MixedSupport101.integerState0590, HashNode.integerState0069);
+          integerLocal8 = ((TextWidgetRenderer) ((Object) this.callbackContract004State0006)).findTextOffsetAtScreenPosition(integerArgument6, -257, (UiComponent) (this), integerArgument5, PointerAndDialogLayoutState.integerState0590, HashNode.integerState0069);
           stackIntegerLocal1 = byteArgument7 ^ 30294;
           if (integerLocal8 == -1) {
             stackIntegerLocal2 = 0;
@@ -351,7 +351,7 @@ class EditableTextField extends InteractiveComponent {
           if (this.integerState0109 == 1) {
             if (this.callbackContract004State0006 instanceof TextWidgetRenderer) {
               callbackContract012Local1 = (TextWidgetRenderer) ((Object) this.callbackContract004State0006);
-              integerLocal2 = callbackContract012Local1.findTextOffsetAtScreenPosition(integerArgument4, -257, (UiComponent) (this), integerArgument3, MixedSupport101.integerState0590, HashNode.integerState0069);
+              integerLocal2 = callbackContract012Local1.findTextOffsetAtScreenPosition(integerArgument4, -257, (UiComponent) (this), integerArgument3, PointerAndDialogLayoutState.integerState0590, HashNode.integerState0069);
               if (integerLocal2 != -1) {
                 if (this.booleanState0165 && this.integerState0715 > integerLocal2 &&
                   this.integerState0717 < integerLocal2) {

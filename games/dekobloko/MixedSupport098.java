@@ -16,7 +16,7 @@ final class MixedSupport098 {
         stringState0415 = null;
         stringState0414 = null;
         if (integerArgument1 != -1) {
-          MixedSupport098.computeBoolean1217(100, -24);
+          MixedSupport098.hasAtMostOneSetBit(100, -24);
         }
         rgbSpriteState0040 = null;
     }
@@ -109,7 +109,7 @@ final class MixedSupport098 {
                 integerLocal1 = -LabeledWidgetContainer.cipherPacketBufferState0001.position + integerArgument2;
               }
               GameSession.bufferedSocketState0002.readFully(integerLocal1, LabeledWidgetContainer.cipherPacketBufferState0001.position, (byte) 17, LabeledWidgetContainer.cipherPacketBufferState0001.payload);
-              MixedSupport095.longState0040 = MixedSupport062.correctedCurrentTimeMillis(4);
+              AppletResizeAndConnectionState.longState0040 = MixedSupport062.correctedCurrentTimeMillis(4);
               LabeledWidgetContainer.cipherPacketBufferState0001.position = LabeledWidgetContainer.cipherPacketBufferState0001.position + integerLocal1;
               if (integerArgument2 > LabeledWidgetContainer.cipherPacketBufferState0001.position) {
                 return false;
@@ -152,7 +152,7 @@ final class MixedSupport098 {
         try {
           integerLocal2 = -1;
           if (integerArgument3 > -103) {
-            MixedSupport098.computeBoolean1217(73, -42);
+            MixedSupport098.hasAtMostOneSetBit(73, -42);
           }
           for (integerLocal1 = integerArgument4; integerLocal1 < integerArgument2; integerLocal1++) {
             integerLocal2 = DefaultTextWidgetRenderer.integerArrayState0003[(byteArrayArgument1[integerLocal1] ^ integerLocal2) & 255] ^ integerLocal2 >>> 8;
@@ -174,7 +174,7 @@ final class MixedSupport098 {
         }
     }
 
-    final static boolean computeBoolean1217(int integerArgument1, int integerArgument2) {
+    final static boolean hasAtMostOneSetBit(int integerArgument1, int integerArgument2) {
         if (integerArgument1 != 922790152) {
           return false;
         }

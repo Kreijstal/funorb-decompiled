@@ -141,14 +141,14 @@ final class AccountDialogAndChatSupport {
     final static void openLoginDialog(boolean booleanArgument1, byte byteArgument2, String stringArgument3, boolean booleanArgument4) {
         try {
           AccountCreationResultPanel.performAction1819(-61);
-          MixedSupport005.uiComponentPart016State0001.closeAllDialogs(true);
-          MixedSupport025.uiComponentPart013State0001 = new LoginPanel(PlayerNamePrompt.stringState0217, (String) null, BirthDateInput.booleanState0198, booleanArgument1, booleanArgument4);
+          RootInterfaceState.uiComponentPart016State0001.closeAllDialogs(true);
+          LoginAndBoardViewState.uiComponentPart013State0001 = new LoginPanel(PlayerNamePrompt.stringState0217, (String) null, BirthDateInput.booleanState0198, booleanArgument1, booleanArgument4);
           if (byteArgument2 > -13) {
             String stringLocal1 = (String) null;
             AccountDialogAndChatSupport.openLoginDialogWithIntegerArgument(false, -65, (String) null, false);
           }
-          LabeledWidgetContainer.uiComponentPart023State0001 = new StandardContentDialog(MixedSupport005.uiComponentPart016State0001, MixedSupport025.uiComponentPart013State0001);
-          MixedSupport005.uiComponentPart016State0001.showDialog((byte) -109, LabeledWidgetContainer.uiComponentPart023State0001);
+          LabeledWidgetContainer.uiComponentPart023State0001 = new StandardContentDialog(RootInterfaceState.uiComponentPart016State0001, LoginAndBoardViewState.uiComponentPart013State0001);
+          RootInterfaceState.uiComponentPart016State0001.showDialog((byte) -109, LabeledWidgetContainer.uiComponentPart023State0001);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "rb.D(" + booleanArgument1 + ',' + byteArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + booleanArgument4 + ')');
         }
@@ -190,11 +190,11 @@ final class AccountDialogAndChatSupport {
         try {
           charSequenceLocal4 = (CharSequence) ((Object) stringArgument3);
           if (!DisplayMode.isValidDisplayName(charSequenceLocal4, (byte) -70)) {
-            stackStringLocal5 = RenderingSupport003.stringState0199;
+            stackStringLocal5 = SoundAndChatReportSupport.stringState0199;
             return stackStringLocal5;
           }
           if (ThemeTips.integerState0351 != 2) {
-            stackStringLocal6 = MixedSupport005.stringState0020;
+            stackStringLocal6 = RootInterfaceState.stringState0020;
             return stackStringLocal6;
           }
           if (LocalIdentityAndFriendsPanel.matchesLocalDisplayName(stringArgument3, true)) {
@@ -202,7 +202,7 @@ final class AccountDialogAndChatSupport {
             return stackStringLocal7;
           }
           if (WhirlpoolHasher.isFriendByName(stringArgument3, integerArgument2 ^ 3)) {
-            stackStringLocal8 = NodeHashTableIterator.substituteIndexedPlaceholders(111, MixedSupport033.stringState0162, new String[]{stringArgument3});
+            stackStringLocal8 = NodeHashTableIterator.substituteIndexedPlaceholders(111, GameMenuAndAccountSupport.stringState0162, new String[]{stringArgument3});
             return stackStringLocal8;
           }
           if (100 <= RegistrationAgreementPane.integerState0502 &&
@@ -325,14 +325,14 @@ final class AccountDialogAndChatSupport {
     final static void openLoginDialogWithIntegerArgument(boolean booleanArgument1, int integerArgument2, String stringArgument3, boolean booleanArgument4) {
         try {
           AccountCreationResultPanel.performAction1819(-61);
-          MixedSupport005.uiComponentPart016State0001.closeAllDialogs(true);
-          MixedSupport025.uiComponentPart013State0001 = new LoginPanel(PlayerNamePrompt.stringState0217, (String) null, BirthDateInput.booleanState0198, booleanArgument1, booleanArgument4);
+          RootInterfaceState.uiComponentPart016State0001.closeAllDialogs(true);
+          LoginAndBoardViewState.uiComponentPart013State0001 = new LoginPanel(PlayerNamePrompt.stringState0217, (String) null, BirthDateInput.booleanState0198, booleanArgument1, booleanArgument4);
           if (integerArgument2 > -13) {
             String stringLocal1 = (String) null;
             AccountDialogAndChatSupport.openLoginDialogWithIntegerArgument(false, -65, (String) null, false);
           }
-          LabeledWidgetContainer.uiComponentPart023State0001 = new StandardContentDialog(MixedSupport005.uiComponentPart016State0001, MixedSupport025.uiComponentPart013State0001);
-          MixedSupport005.uiComponentPart016State0001.showDialog((byte) -109, LabeledWidgetContainer.uiComponentPart023State0001);
+          LabeledWidgetContainer.uiComponentPart023State0001 = new StandardContentDialog(RootInterfaceState.uiComponentPart016State0001, LoginAndBoardViewState.uiComponentPart013State0001);
+          RootInterfaceState.uiComponentPart016State0001.showDialog((byte) -109, LabeledWidgetContainer.uiComponentPart023State0001);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "rb.D(" + booleanArgument1 + ',' + integerArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + booleanArgument4 + ')');
         }

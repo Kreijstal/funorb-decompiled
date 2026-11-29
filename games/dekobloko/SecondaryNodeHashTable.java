@@ -226,8 +226,8 @@ final class SecondaryNodeHashTable {
           if (MixedSupport127.mixedSupport004State0005 != GameAssets.mixedSupport004State0004) {
             return false;
           }
-          uiComponentPart033Local2 = new AccountCreationResultPanel(MixedSupport005.uiComponentPart016State0001, uiComponentPart031Argument3);
-          MixedSupport005.uiComponentPart016State0001.showDialog((byte) -123, uiComponentPart033Local2);
+          uiComponentPart033Local2 = new AccountCreationResultPanel(RootInterfaceState.uiComponentPart016State0001, uiComponentPart031Argument3);
+          RootInterfaceState.uiComponentPart016State0001.showDialog((byte) -123, uiComponentPart033Local2);
           if (!SecondaryNodeDequeIterator.computeBoolean0363(-40)) {
             LobbyRoomRow.stringState0586 = stringArgument1;
             RichTextLayout.mixedSupport016State0001 = null;

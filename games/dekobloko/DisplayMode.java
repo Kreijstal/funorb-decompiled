@@ -46,7 +46,7 @@ final class DisplayMode {
             integerLocal1 != 0) {
             return false;
           }
-          if (MixedSupport139.computeBoolean1724((byte) 70)) {
+          if (PopupLayoutAndChatInputSupport.tryAcquireChatSendSlot((byte) 70)) {
             String stringLocal2 = (String) null;
             UiComponent.performAction0208(integerArgument2, (byte) -85, AlternateUsernameLoginCredentials.integerState0596, MultiplayerSessionState.stringState0164, AccountValidationResult.integerState0102, (String) null);
           }
@@ -74,8 +74,8 @@ final class DisplayMode {
         if (AccountRegistrationPanel.containsEnabledOption((byte) 64, MixedSupport063.integerArrayState0111)) {
           BucketBoard.booleanState0109 = true;
         }
-        if (RenderingSupport003.booleanState0056) {
-          RenderingSupport003.booleanState0056 = false;
+        if (SoundAndChatReportSupport.booleanState0056) {
+          SoundAndChatReportSupport.booleanState0056 = false;
           LoginCredentialPayload.booleanState0048 = true;
         }
         if (AppletNavigationContext.booleanState0065) {
@@ -146,15 +146,15 @@ final class DisplayMode {
         integerLocal6 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (!VerticalScrollPane.booleanState0123) {
-            if (null == MixedSupport025.mixedSupport033State0001) {
-              MixedSupport025.mixedSupport033State0001 = NineSliceSprite.computeMixedSupport0330201(4, (byte) -115);
+            if (null == LoginAndBoardViewState.mixedSupport033State0001) {
+              LoginAndBoardViewState.mixedSupport033State0001 = NineSliceSprite.computeMixedSupport0330201(4, (byte) -115);
             }
-            if (MixedSupport025.mixedSupport033State0001.booleanState0041) {
-              integerArrayLocal12 = MixedSupport088.integerArrayState0172;
+            if (LoginAndBoardViewState.mixedSupport033State0001.booleanState0041) {
+              integerArrayLocal12 = PopupAndWidgetState.integerArrayState0172;
               integerArrayLocal10 = integerArrayLocal12;
               integerArrayLocal7 = integerArrayLocal10;
               integerArrayLocal2 = integerArrayLocal7;
-              integerArrayLocal14 = MixedSupport025.mixedSupport033State0001.integerArrayState0042;
+              integerArrayLocal14 = LoginAndBoardViewState.mixedSupport033State0001.integerArrayState0042;
               for (integerLocal5 = 0; integerLocal5 < 8; integerLocal5++) {
                 integerArrayLocal7[integerLocal5] = LabeledWidgetContainer.bitwiseOr(integerArrayLocal12[integerLocal5], integerArrayLocal14[integerLocal5]);
               }
@@ -162,7 +162,7 @@ final class DisplayMode {
               integerArrayLocal11 = integerArrayLocal13;
               integerArrayLocal8 = integerArrayLocal11;
               integerArrayLocal16 = integerArrayLocal8;
-              integerArrayLocal15 = MixedSupport025.mixedSupport033State0001.integerArrayState0042;
+              integerArrayLocal15 = LoginAndBoardViewState.mixedSupport033State0001.integerArrayState0042;
               integerLocal9 = 0;
               integerLocal17 = integerLocal9;
               while (integerLocal9 < 8) {
@@ -170,12 +170,12 @@ final class DisplayMode {
                 integerLocal9++;
               }
               VerticalScrollPane.booleanState0123 = true;
-              MixedSupport025.mixedSupport033State0001 = null;
+              LoginAndBoardViewState.mixedSupport033State0001 = null;
             }
           }
           if (!MarkerSliderPainter.booleanState0153) {
             if (null == BirthDateChatEnableForm.mixedSupport113State0001) {
-              BirthDateChatEnableForm.mixedSupport113State0001 = MixedSupport126.requestLevelProgressState(1, 5, 0, 107);
+              BirthDateChatEnableForm.mixedSupport113State0001 = ClientNoticeAndOverlaySupport.requestLevelProgressState(1, 5, 0, 107);
             }
             if (BirthDateChatEnableForm.mixedSupport113State0001.booleanState0168) {
               integerLocal3 = BirthDateChatEnableForm.mixedSupport113State0001.integerArrayState0202[0];

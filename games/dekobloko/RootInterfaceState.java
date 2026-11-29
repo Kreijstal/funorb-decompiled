@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport005 {
+final class RootInterfaceState {
     static RememberedLoginMethod mixedSupport061State0001;
     static SceneWidget sceneWidgetState0002;
     static boolean[] booleanArrayState0001;

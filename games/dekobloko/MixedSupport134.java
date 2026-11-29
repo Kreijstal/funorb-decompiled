@@ -10,10 +10,10 @@ final class MixedSupport134 {
     static String stringState0579;
     static byte[] byteArrayState0029;
 
-    final static boolean computeBoolean1682(char characterArgument1, int integerArgument2) {
+    final static boolean isAsciiLetter(char characterArgument1, int integerArgument2) {
         if (integerArgument2 != -24380) {
           short[] shortArrayLocal1 = (short[]) null;
-          MixedSupport134.computeShortArray1684((CipherPacketBuffer) null, true, (short[]) null, -23);
+          MixedSupport134.readPackedShortArray((CipherPacketBuffer) null, true, (short[]) null, -23);
           if (characterArgument1 < 65) {
             if (characterArgument1 < 97) {
               return false;
@@ -78,7 +78,7 @@ final class MixedSupport134 {
         stringState0579 = null;
     }
 
-    final static short[] computeShortArray1684(CipherPacketBuffer cipherPacketBufferArgument1, boolean booleanArgument2, short[] shortArrayArgument3, int integerArgument4) {
+    final static short[] readPackedShortArray(CipherPacketBuffer cipherPacketBufferArgument1, boolean booleanArgument2, short[] shortArrayArgument3, int integerArgument4) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -96,7 +96,7 @@ final class MixedSupport134 {
         integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (!booleanArgument2) {
-            MixedSupport134.computeBoolean1682('\016', -20);
+            MixedSupport134.isAsciiLetter('\016', -20);
           }
           integerLocal1 = cipherPacketBufferArgument1.readBits(integerArgument4, (byte) 110);
           if (integerLocal1 == 0) {

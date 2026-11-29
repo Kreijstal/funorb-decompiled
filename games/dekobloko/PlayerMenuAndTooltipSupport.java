@@ -50,7 +50,7 @@ final class PlayerMenuAndTooltipSupport {
         if (integerArgument1 != -1) {
           PlayerMenuAndTooltipSupport.createPlayerContextMenuWithIntegerArgument((String) null, (int[]) null, 24, (VerticalScrollPane) null, (SceneWidget) null, (String) null, -106L, 12, -60);
         }
-        return -MixedSupport095.longState0040 + MixedSupport062.correctedCurrentTimeMillis(4);
+        return -AppletResizeAndConnectionState.longState0040 + MixedSupport062.correctedCurrentTimeMillis(4);
     }
 
     static {

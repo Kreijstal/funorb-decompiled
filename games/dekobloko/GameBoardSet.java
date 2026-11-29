@@ -34,7 +34,7 @@ final class GameBoardSet {
         if (this.integerState0172 >= 4) {
           integerLocal1 = 6;
         }
-        return ModalDialogHost.computeInteger0830((byte) 81, integerLocal1, AccountRegistrationPanel.randomState0003) + 24;
+        return ModalDialogHost.nextBoundedRandomInt((byte) 81, integerLocal1, AccountRegistrationPanel.randomState0003) + 24;
     }
 
     public static void clearStaticReferences(int integerArgument1) {

@@ -32,7 +32,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
             stackRenderingSupport011Local4 = (CoverageBitmapFont) null;
             return stackRenderingSupport011Local4;
           }
-          renderingSupport011Local1 = new CoverageBitmapFont(byteArrayArgument1, HighscorePlayerNameEntry.integerArrayState0206, MenuEffectsAndRankingRequests.integerArrayState0047, MixedSupport123.integerArrayState0208, MixedSupport052.integerArrayState0054, GrowableIntArray.integerArrayState0152, TabbedPane.byteArrayArrayState0008);
+          renderingSupport011Local1 = new CoverageBitmapFont(byteArrayArgument1, HighscorePlayerNameEntry.integerArrayState0206, MenuEffectsAndRankingRequests.integerArrayState0047, ClientNoticeAndTextTables.integerArrayState0208, MixedSupport052.integerArrayState0054, GrowableIntArray.integerArrayState0152, TabbedPane.byteArrayArrayState0008);
           AppletSessionCookie.clearSpriteDecodeBuffers(126);
           stackRenderingSupport011Local5 = renderingSupport011Local1;
           return stackRenderingSupport011Local5;
@@ -339,7 +339,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
         try {
           integerLocal1 = integerLocal3 - ModalDialog.integerState0073 * ModalDialog.integerState0073;
           integerLocal2 = GameSession.integerState0618 + (QuickChatCategory.integerState0017 - GameSession.integerState0618) * integerLocal1 / integerLocal3;
-          RichTextLayout.sceneWidgetState0021.setBoundsAndResetScroll(640, byteArgument1 + 100, integerLocal2, 120, MixedSupport139.integerState0857);
+          RichTextLayout.sceneWidgetState0021.setBoundsAndResetScroll(640, byteArgument1 + 100, integerLocal2, 120, PopupLayoutAndChatInputSupport.integerState0857);
           MixedSupport049.performAction0585(QuickChatCategory.integerState0017 - 24, MixedSupport063.integerState0335, 640, SecondaryNodeHashTable.integerState0540, 0, 5, (byte) -107);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "on.C(" + byteArgument1 + ')');

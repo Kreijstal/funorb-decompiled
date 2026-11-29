@@ -90,14 +90,14 @@ abstract class SocketFactory {
         integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           integerLocal1 = booleanArgument1 ? 1 : 0;
-          while (DualNodeDeque.computeBoolean0027(114)) {
+          while (DualNodeDeque.pollKeyboardEventWithIntegerArgument(114)) {
             AccountCreationResultPanel.mixedSupport116State0004.handleVerticalNavigation(-38);
             if (!AccountCreationResultPanel.mixedSupport116State0004.isActivationRequested((byte) 114)) {
               continue;
             }
             integerLocal1 = 1;
           }
-          AccountCreationResultPanel.mixedSupport116State0004.updatePointerSelection(MixedSupport101.computeInteger1269(MixedSupport101.integerState0590, -2141435999, HashNode.integerState0069), -20563, MixedSupport101.computeInteger1269(TextLineMetrics.integerState0535, -2141435999, LoginPanel.integerState0276));
+          AccountCreationResultPanel.mixedSupport116State0004.updatePointerSelection(PointerAndDialogLayoutState.findDialogButtonAt(PointerAndDialogLayoutState.integerState0590, -2141435999, HashNode.integerState0069), -20563, PointerAndDialogLayoutState.findDialogButtonAt(TextLineMetrics.integerState0535, -2141435999, LoginPanel.integerState0276));
           if (AccountCreationResultPanel.mixedSupport116State0004.isActivationRequested((byte) 114)) {
             integerLocal1 = 1;
           }

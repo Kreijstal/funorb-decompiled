@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport031 {
+final class ChatVisibilityAndOptionSupport {
     static String stringState0151;
     static String stringState0152;
     static String stringState0153;
@@ -67,7 +67,7 @@ final class MixedSupport031 {
         booleanState0032 = false;
     }
 
-    final static int[] computeIntegerArray0419(int[] integerArrayArgument1, int[] integerArrayArgument2, byte byteArgument3) {
+    final static int[] intersectGameOptionMasks(int[] integerArrayArgument1, int[] integerArrayArgument2, byte byteArgument3) {
         int integerLocal1 = 0;
         int[] integerArrayLocal2 = null;
         RuntimeException runtimeExceptionLocal3 = null;
@@ -85,7 +85,7 @@ final class MixedSupport031 {
         try {
           if (byteArgument3 < 76) {
             integerArrayLocal5 = (int[]) null;
-            MixedSupport031.computeIntegerArray0419((int[]) null, (int[]) null, (byte) -36);
+            ChatVisibilityAndOptionSupport.intersectGameOptionMasks((int[]) null, (int[]) null, (byte) -36);
           }
           integerArrayLocal6 = new int[8];
           integerArrayLocal2 = integerArrayLocal6;
@@ -114,9 +114,9 @@ final class MixedSupport031 {
         }
     }
 
-    final static FrameTimer computeMixedSupport0590417(byte byteArgument1) {
+    final static FrameTimer createNanoFrameTimer(byte byteArgument1) {
         if (byteArgument1 != 63) {
-          MixedSupport031.computeMixedSupport0590417((byte) 127);
+          ChatVisibilityAndOptionSupport.createNanoFrameTimer((byte) 127);
           return (FrameTimer) ((Object) new NanoFrameTimer());
         }
         return (FrameTimer) ((Object) new NanoFrameTimer());

@@ -274,9 +274,9 @@ final class GameplayControls {
             integerLocal12 = PopupActionMenu.integerArrayState0049[9] >> 2;
             integerLocal13 = PopupActionMenu.integerArrayState0049[10] >> 2;
             integerLocal14 = PopupActionMenu.integerArrayState0049[11] >> 2;
-            integerLocal16 = integerLocal13 * MixedSupport088.integerArrayState0171[4] + (MixedSupport088.integerArrayState0171[3] * integerLocal12 + integerLocal14 * MixedSupport088.integerArrayState0171[5]) >> 14;
-            integerLocal17 = integerLocal12 * MixedSupport088.integerArrayState0171[6] + integerLocal13 * MixedSupport088.integerArrayState0171[7] + MixedSupport088.integerArrayState0171[8] * integerLocal14 >> 14;
-            integerLocal18 = integerLocal14 * MixedSupport088.integerArrayState0171[11] + integerLocal13 * MixedSupport088.integerArrayState0171[10] + integerLocal12 * MixedSupport088.integerArrayState0171[9] >> 14;
+            integerLocal16 = integerLocal13 * PopupAndWidgetState.integerArrayState0171[4] + (PopupAndWidgetState.integerArrayState0171[3] * integerLocal12 + integerLocal14 * PopupAndWidgetState.integerArrayState0171[5]) >> 14;
+            integerLocal17 = integerLocal12 * PopupAndWidgetState.integerArrayState0171[6] + integerLocal13 * PopupAndWidgetState.integerArrayState0171[7] + PopupAndWidgetState.integerArrayState0171[8] * integerLocal14 >> 14;
+            integerLocal18 = integerLocal14 * PopupAndWidgetState.integerArrayState0171[11] + integerLocal13 * PopupAndWidgetState.integerArrayState0171[10] + integerLocal12 * PopupAndWidgetState.integerArrayState0171[9] >> 14;
             integerArrayLocal5[integerLocal6] = integerLocal10 * integerLocal17 + integerLocal9 * integerLocal16 + integerLocal11 * integerLocal18 >> 16;
           }
           integerLocal27 = PopupActionMenu.integerArrayState0049[9] >> 8;
@@ -287,9 +287,9 @@ final class GameplayControls {
           integerLocal31 = MenuSelectionInput.lookupFixedPointSine(integerLocal29, -58) >> 8;
           integerLocal32 = MenuAndChatPrivacySupport.computeInteger1634(integerLocal29, 112) >> 8;
           if (-1 != HashNode.integerState0069 &&
-            MixedSupport101.integerState0590 != -1) {
+            PointerAndDialogLayoutState.integerState0590 != -1) {
             integerLocal30 = -320 + HashNode.integerState0069;
-            integerLocal31 = 240 - MixedSupport101.integerState0590;
+            integerLocal31 = 240 - PointerAndDialogLayoutState.integerState0590;
             integerLocal32 = -128;
           }
           doubleLocal15 = 256.0 / Math.sqrt((double)(integerLocal31 * integerLocal31 + integerLocal30 * integerLocal30 + integerLocal32 * integerLocal32));
@@ -314,9 +314,9 @@ final class GameplayControls {
             mixedSupport138Local21 = ContextualClientException.mixedSupport138ArrayState0001[integerLocal20];
             HighscoreTableRequest.performAction0842(8192, integerLocal20);
             for (integerLocal3 = 0; 3 > integerLocal3; integerLocal3++) {
-              MixedSupport088.integerArrayState0171[integerLocal3] = MixedSupport088.integerArrayState0171[integerLocal3] + NameSuggestionsPanel.integerArrayArrayState0006[integerLocal1][integerLocal3];
+              PopupAndWidgetState.integerArrayState0171[integerLocal3] = PopupAndWidgetState.integerArrayState0171[integerLocal3] + NameSuggestionsPanel.integerArrayArrayState0006[integerLocal1][integerLocal3];
             }
-            LinkWidgetPainter.projectMeshAndBucketFaces(true, PopupActionMenu.integerArrayState0049, false, MixedSupport088.integerArrayState0171, true, false, mixedSupport138Local21);
+            LinkWidgetPainter.projectMeshAndBucketFaces(true, PopupActionMenu.integerArrayState0049, false, PopupAndWidgetState.integerArrayState0171, true, false, mixedSupport138Local21);
             DisplayNameAndMeshSupport.performAction1653(mixedSupport138Local21, integerLocal31, integerLocal34, integerLocal30, false, integerLocal19, integerLocal32, integerLocal35);
           }
           return;
@@ -358,7 +358,7 @@ final class GameplayControls {
             return stackStringLocal4;
           }
           if (integerArgument2 == 8) {
-            stackStringLocal5 = MixedSupport101.stringState0433;
+            stackStringLocal5 = PointerAndDialogLayoutState.stringState0433;
             return stackStringLocal5;
           }
           if (integerArgument2 == 9) {

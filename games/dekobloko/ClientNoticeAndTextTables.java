@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport123 {
+final class ClientNoticeAndTextTables {
     static String stringState0539;
     static VerticalScrollbar sceneWidgetPart006State0002;
     static int[] integerArrayState0208;
@@ -25,7 +25,7 @@ final class MixedSupport123 {
         try {
           integerLocal3 = 0;
           integerLocal5 = 0;
-          while (DualNodeDeque.computeBoolean0027(52)) {
+          while (DualNodeDeque.pollKeyboardEventWithIntegerArgument(52)) {
             LocalIdentityAndFriendsPanel.mixedSupport116State0001.handleVerticalNavigation(-111);
             if (LocalIdentityAndFriendsPanel.mixedSupport116State0001.isActivationRequested((byte) 114)) {
               integerLocal3 = 1;
@@ -35,7 +35,7 @@ final class MixedSupport123 {
             }
             integerLocal5 = 1;
           }
-          LocalIdentityAndFriendsPanel.mixedSupport116State0001.updatePointerSelection(MixedSupport126.computeInteger1627(HashNode.integerState0069, (byte) -81, MixedSupport101.integerState0590), -20563, MixedSupport126.computeInteger1627(LoginPanel.integerState0276, (byte) -81, TextLineMetrics.integerState0535));
+          LocalIdentityAndFriendsPanel.mixedSupport116State0001.updatePointerSelection(ClientNoticeAndOverlaySupport.findClientNoticeButtonAt(HashNode.integerState0069, (byte) -81, PointerAndDialogLayoutState.integerState0590), -20563, ClientNoticeAndOverlaySupport.findClientNoticeButtonAt(LoginPanel.integerState0276, (byte) -81, TextLineMetrics.integerState0535));
           if (LocalIdentityAndFriendsPanel.mixedSupport116State0001.isActivationRequested((byte) 114)) {
             integerLocal3 = 1;
           }
@@ -54,7 +54,7 @@ final class MixedSupport123 {
             }
           }
           if (byteArgument1 > -88) {
-            MixedSupport123.pollClientNoticeAction((byte) 116);
+            ClientNoticeAndTextTables.pollClientNoticeAction((byte) 116);
           }
           if (integerLocal6 == 0 &&
             2 == StatefulWidgetPainter.integerState0054) {
@@ -88,7 +88,7 @@ final class MixedSupport123 {
         stringState0539 = null;
     }
 
-    final static void performAction1616(byte byteArgument1) {
+    final static void initializeStageAndMembershipLabels(byte byteArgument1) {
         RegistrationAgreementPane.stringArrayState0021[4] = NanoFrameTimer.stringState0128;
         RegistrationAgreementPane.stringArrayState0021[7] = AccountFieldStatusIndicator.stringState0401;
         RegistrationAgreementPane.stringArrayState0021[1] = ResizableModalDialog.stringState0520;

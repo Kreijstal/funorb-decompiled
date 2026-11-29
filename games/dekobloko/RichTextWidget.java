@@ -77,7 +77,7 @@ class RichTextWidget extends InteractiveComponent {
           this.networkSupport010State0002 = null;
           if (this.booleanState0018) {
             integerLocal1 = -this.integerState0110 + (HashNode.integerState0069 - integerArgument4);
-            integerLocal2 = MixedSupport101.integerState0590 - (integerArgument3 + this.integerState0104);
+            integerLocal2 = PointerAndDialogLayoutState.integerState0590 - (integerArgument3 + this.integerState0104);
             this.networkSupport010State0002 = this.findHotspotAt(1, integerLocal2, integerLocal1);
           }
           if (integerArgument2 < 38) {

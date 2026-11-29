@@ -37,7 +37,7 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
             UsernameLoginCredentials.performAction1826(31);
           }
           if (sceneWidgetPart012Local1 != null) {
-            LoginCredentialPayload.performAction0540(114, sceneWidgetPart012Argument2, sceneWidgetPart012Local1);
+            LoginCredentialPayload.insertNodeBeforeWithIntegerArgument(114, sceneWidgetPart012Argument2, sceneWidgetPart012Local1);
             return;
           }
           ArchiveContainerDecoder.nodeDequeState0010.addFirst(sceneWidgetPart012Argument2, 2777);
@@ -97,7 +97,7 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
           return;
         }
         if (integerLocal2 == 1) {
-          LocalPlayerAndMenuState.performAction0605(integerArgument3, false);
+          LocalPlayerAndMenuState.drawTwistAndSpecialTileGuide(integerArgument3, false);
           return;
         }
         if (integerLocal2 == 2) {

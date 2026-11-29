@@ -82,7 +82,7 @@ final class TextHotspotBounds extends HashNode {
         if (integerArgument1 != 15000) {
           return (PcmStreamMixer) null;
         }
-        return MixedSupport139.pcmStreamMixerState0005;
+        return PopupLayoutAndChatInputSupport.pcmStreamMixerState0005;
     }
 
     TextHotspotBounds(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {

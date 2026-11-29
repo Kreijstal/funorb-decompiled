@@ -121,7 +121,7 @@ final class VerticalScrollbar extends SceneWidget {
         if (this.integerState0342 != 0) {
           return false;
         }
-        if (this.sceneWidgetState0066.integerState0886 + this.sceneWidgetState0066.integerState0904 <= MixedSupport101.integerState0590) {
+        if (this.sceneWidgetState0066.integerState0886 + this.sceneWidgetState0066.integerState0904 <= PointerAndDialogLayoutState.integerState0590) {
           return false;
         }
         this.integerState0342 = 3;
@@ -430,7 +430,7 @@ final class VerticalScrollbar extends SceneWidget {
         if (this.integerState0342 != 0) {
           return false;
         }
-        if (MixedSupport101.integerState0590 >= this.sceneWidgetState0066.integerState0895 + (this.sceneWidgetState0066.integerState0915 + this.sceneWidgetState0066.integerState0904 + this.sceneWidgetState0066.integerState0886)) {
+        if (PointerAndDialogLayoutState.integerState0590 >= this.sceneWidgetState0066.integerState0895 + (this.sceneWidgetState0066.integerState0915 + this.sceneWidgetState0066.integerState0904 + this.sceneWidgetState0066.integerState0886)) {
           this.integerState0342 = 3;
           return true;
         }

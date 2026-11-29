@@ -53,7 +53,7 @@ final class QuickChatParameterKind {
           if (byteArgument4 != -8) {
             return;
           }
-          if (0 != MixedSupport088.sceneWidgetState0092.integerState0891) {
+          if (0 != PopupAndWidgetState.sceneWidgetState0092.integerState0891) {
             if (MixedSupport127.booleanState0191) {
               DelayedInboundPacket.performAction0138(-20861, integerArgument2);
             } else {
@@ -90,7 +90,7 @@ final class QuickChatParameterKind {
           if (byteArgument4 != -8) {
             return;
           }
-          if (0 != MixedSupport088.sceneWidgetState0092.integerState0891) {
+          if (0 != PopupAndWidgetState.sceneWidgetState0092.integerState0891) {
             if (MixedSupport127.booleanState0191) {
               DelayedInboundPacket.performAction0138(-20861, integerArgument2);
             } else {
@@ -145,10 +145,10 @@ final class QuickChatParameterKind {
         RuntimeException caughtExceptionLocal9 = null;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          MixedSupport005.uiComponentPart016State0001.processPointerInput(ArchiveProvider.integerState0554, true, ComponentContainer.integerState0379, 29166);
-          MixedSupport005.uiComponentPart016State0001.advanceDialogs(0);
-          while (DualNodeDeque.computeBoolean0027(-128)) {
-            MixedSupport005.uiComponentPart016State0001.processKeyInput(KeyboardEventState.integerState0931, ArchiveRequestManager.characterState0002, (byte) 123);
+          RootInterfaceState.uiComponentPart016State0001.processPointerInput(ArchiveProvider.integerState0554, true, ComponentContainer.integerState0379, 29166);
+          RootInterfaceState.uiComponentPart016State0001.advanceDialogs(0);
+          while (DualNodeDeque.pollKeyboardEventWithIntegerArgument(-128)) {
+            RootInterfaceState.uiComponentPart016State0001.processKeyInput(KeyboardEventState.integerState0931, ArchiveRequestManager.characterState0002, (byte) 123);
           }
           if (DialWidget.integerState0034 != -1) {
             integerLocal1 = DialWidget.integerState0034;

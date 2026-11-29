@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport145 {
+final class TooltipAndAccountSupport {
     static RawSound rawSoundState0023;
     static String stringState0608;
     static boolean booleanState0222;
     static String stringState0609;
     static String stringState0610;
 
-    public static void performAction1789(int integerArgument1) {
+    public static void clearTooltipAndAccountAssets(int integerArgument1) {
         rawSoundState0023 = null;
         if (integerArgument1 == 1) {
           stringState0608 = null;
@@ -16,7 +16,7 @@ final class MixedSupport145 {
           stringState0609 = null;
           return;
         }
-        MixedSupport145.createInGameMenu(-30, false, false);
+        TooltipAndAccountSupport.createInGameMenu(-30, false, false);
         stringState0608 = null;
         stringState0610 = null;
         stringState0609 = null;

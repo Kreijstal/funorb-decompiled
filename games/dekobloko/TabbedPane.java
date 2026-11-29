@@ -152,7 +152,7 @@ final class TabbedPane extends SceneWidget {
         if (byteArgument1 != 98) {
           return (SceneWidget) null;
         }
-        return MixedSupport025.computeSceneWidget0379((byte) 108);
+        return LoginAndBoardViewState.getIgnoreListContentWidget((byte) 108);
     }
 
     final void setTabbedPaneBounds(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {

@@ -439,8 +439,8 @@ final class ArchiveHandshakeAndRasterSupport {
         GameMenuPanel renderingSupport007Local4 = new GameMenuPanel(3);
         GameMenuPanel renderingSupport007Local5 = renderingSupport007Local4;
         if (!StandardContentDialog.isOfflineMode(-30146)) {
-          renderingSupport007Local4.addMenuOption(new GameMenuOption(23, MixedSupport139.stringArrayState0054[0], DefaultTextWidgetRenderer.renderingSupport009State0001), 117);
-          renderingSupport007Local4.addMenuOption(new GameMenuOption(23, MixedSupport139.stringArrayState0054[1], DefaultTextWidgetRenderer.renderingSupport009State0001), integerArgument2 - 299);
+          renderingSupport007Local4.addMenuOption(new GameMenuOption(23, PopupLayoutAndChatInputSupport.stringArrayState0054[0], DefaultTextWidgetRenderer.renderingSupport009State0001), 117);
+          renderingSupport007Local4.addMenuOption(new GameMenuOption(23, PopupLayoutAndChatInputSupport.stringArrayState0054[1], DefaultTextWidgetRenderer.renderingSupport009State0001), integerArgument2 - 299);
           renderingSupport007Local4.gameDomainSupport002ArrayState0001[1].integerState0176 = 200;
           gameDomainSupport002Local1 = renderingSupport007Local4.gameDomainSupport002ArrayState0001[0];
           GameMenuOption gameDomainSupport002Local6 = gameDomainSupport002Local1;

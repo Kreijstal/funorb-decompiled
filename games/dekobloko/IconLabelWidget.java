@@ -140,12 +140,12 @@ final class IconLabelWidget extends SceneWidget {
         int integerLocal7 = 0;
         try {
           integerLocal1 = HashNode.integerState0069;
-          integerLocal2 = MixedSupport101.integerState0590;
+          integerLocal2 = PointerAndDialogLayoutState.integerState0590;
           integerLocal3 = StrongObjectCacheEntry.sceneWidgetState0125.bitmapFontState0020.lineCount(stringArgument1, 500);
           integerLocal4 = StrongObjectCacheEntry.sceneWidgetState0125.bitmapFontState0020.maxLineWidth(stringArgument1, 500) + 6;
           integerLocal5 = ComponentContainer.integerState0377 * integerLocal3 + 2;
-          integerLocal6 = MixedSupport139.computeInteger1726(12, -18265, integerLocal4, integerLocal1);
-          integerLocal7 = MixedSupport088.computeInteger1136(20, integerArgument2 + 2, integerLocal5, integerLocal2);
+          integerLocal6 = PopupLayoutAndChatInputSupport.fitPopupHorizontally(12, -18265, integerLocal4, integerLocal1);
+          integerLocal7 = PopupAndWidgetState.fitPopupVertically(20, integerArgument2 + 2, integerLocal5, integerLocal2);
           SoftwareRaster.drawRectangleOutline(integerLocal6, integerLocal7, integerLocal4, integerLocal5, 0);
           SoftwareRaster.fillRectangle(1 + integerLocal6, integerLocal7 + 1, integerLocal4 - 2, integerLocal5 + integerArgument2, 16777088);
           StrongObjectCacheEntry.sceneWidgetState0125.bitmapFontState0020.drawParagraph(stringArgument1, 3 + integerLocal6, -StrongObjectCacheEntry.sceneWidgetState0125.bitmapFontState0020.integerState0518 + (MouseInput.integerState0928 + (integerLocal7 + 1)), 500, 1000, 0, -1, 0, 0, ComponentContainer.integerState0377);
@@ -156,7 +156,7 @@ final class IconLabelWidget extends SceneWidget {
 
     final static boolean computeBoolean1339(int integerArgument1) {
         int integerLocal1 = 63 % ((79 - integerArgument1) / 37);
-        return null != MixedSupport139.sceneWidgetPart004State0001 ? true : false;
+        return null != PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001 ? true : false;
     }
 
     IconLabelWidget(long longArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, SceneWidget sceneWidgetArgument4, RgbSprite rgbSpriteArgument5, String stringArgument6) {

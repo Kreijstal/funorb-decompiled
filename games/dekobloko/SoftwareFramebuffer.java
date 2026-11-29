@@ -131,10 +131,10 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
     final static void clearKeyboardHandlerReference(int integerArgument1) {
         Throwable caughtExceptionLocal1 = null;
         Object objectLocal2 = null;
-        if (MixedSupport033.keyboardInputHandlerState0001 != null) {
-          objectLocal2 = MixedSupport033.keyboardInputHandlerState0001;
+        if (GameMenuAndAccountSupport.keyboardInputHandlerState0001 != null) {
+          objectLocal2 = GameMenuAndAccountSupport.keyboardInputHandlerState0001;
           synchronized (objectLocal2) {
-            MixedSupport033.keyboardInputHandlerState0001 = null;
+            GameMenuAndAccountSupport.keyboardInputHandlerState0001 = null;
           }
         }
         if (integerArgument1 < 88) {
@@ -202,7 +202,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
         int integerLocal6 = 0;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          objectLocal1 = MixedSupport033.keyboardInputHandlerState0001;
+          objectLocal1 = GameMenuAndAccountSupport.keyboardInputHandlerState0001;
           synchronized (objectLocal1) {
             if (integerArgument1 != 19012) {
               mixedSupport132State0011 = (GameConnectionStage) null;

@@ -82,9 +82,9 @@ abstract class ArchiveRequest extends DualNode {
                 }
                 if (null != AccountValidationResult.sceneWidgetPart013State0001) {
                   boolean sharedTailLocal16 = (!(KeyboardEventState.booleanState0224) ||
-                    null == MixedSupport033.stringState0158);
+                    null == GameMenuAndAccountSupport.stringState0158);
                   if (!sharedTailLocal16) {
-                    stringLocal8 = "[" + MixedSupport033.stringState0158 + "] ";
+                    stringLocal8 = "[" + GameMenuAndAccountSupport.stringState0158 + "] ";
                     sharedTailLocal16 = (integerLocal14 != 0);
                   }
                   if (sharedTailLocal16) {

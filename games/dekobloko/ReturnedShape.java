@@ -78,7 +78,7 @@ final class ReturnedShape {
         }
     }
 
-    final static void performAction1432(int integerArgument1, boolean booleanArgument2, float floatArgument3, String stringArgument4) {
+    final static void drawLoginProgressPanel(int integerArgument1, boolean booleanArgument2, float floatArgument3, String stringArgument4) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -86,8 +86,8 @@ final class ReturnedShape {
         RuntimeException runtimeExceptionLocal5 = null;
         try {
           if (null == TextHotspotBounds.uiComponentPart026State0001) {
-            TextHotspotBounds.uiComponentPart026State0001 = new ProgressDialog(MixedSupport005.uiComponentPart016State0001, MixedSupport029.stringState0148);
-            MixedSupport005.uiComponentPart016State0001.showDialog((byte) -107, TextHotspotBounds.uiComponentPart026State0001);
+            TextHotspotBounds.uiComponentPart026State0001 = new ProgressDialog(RootInterfaceState.uiComponentPart016State0001, MixedSupport029.stringState0148);
+            RootInterfaceState.uiComponentPart016State0001.showDialog((byte) -107, TextHotspotBounds.uiComponentPart026State0001);
           }
           TextHotspotBounds.uiComponentPart026State0001.setProgress(booleanArgument2, floatArgument3, 4210752, stringArgument4);
           SoftwareRaster.clearRaster();
@@ -139,17 +139,17 @@ final class ReturnedShape {
         try {
           if (integerArgument1 != 12) {
             String stringLocal1 = (String) null;
-            ReturnedShape.performAction1432(29, true, 0.5555365681648254f, (String) null);
+            ReturnedShape.drawLoginProgressPanel(29, true, 0.5555365681648254f, (String) null);
           }
-          componentArgument2.removeKeyListener(MixedSupport033.keyboardInputHandlerState0001);
-          componentArgument2.removeFocusListener(MixedSupport033.keyboardInputHandlerState0001);
+          componentArgument2.removeKeyListener(GameMenuAndAccountSupport.keyboardInputHandlerState0001);
+          componentArgument2.removeFocusListener(GameMenuAndAccountSupport.keyboardInputHandlerState0001);
           LoginProgressSupport.integerState0933 = -1;
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "rf.F(" + integerArgument1 + ',' + (componentArgument2 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static int computeInteger1429(int integerArgument1, int integerArgument2) {
+    final static int getChatChannelVisibility(int integerArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         if (integerArgument2 == integerArgument1) {
           integerLocal1 = BufferedSocket.integerState0667;
@@ -198,7 +198,7 @@ final class ReturnedShape {
             }
           }
           SceneWidget.integerState0909 = integerArgument3;
-          MixedSupport088.integerState0546 = integerArgument5;
+          PopupAndWidgetState.integerState0546 = integerArgument5;
           ProgressDialog.integerState0673 = integerArgument2;
           ObjectCacheEntry.rgbSpriteArrayState0031 = new RgbSprite[args.length];
           for (integerLocal1 = 0; integerLocal1 < args.length; integerLocal1++) {

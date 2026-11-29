@@ -63,15 +63,15 @@ final class ContextualClientException extends RuntimeException {
         int integerLocal4 = 0;
         try {
           LobbyRoomRow.booleanState0202 = true;
-          MixedSupport033.sceneWidgetState0024.stringState0598 = stringArgument2;
+          GameMenuAndAccountSupport.sceneWidgetState0024.stringState0598 = stringArgument2;
           integerLocal1 = CachedArchiveSource.framebufferState0001.integerState0190;
           int integerLocal5 = 66 / ((byteArgument1 - 29) / 46);
           integerLocal2 = CachedArchiveSource.framebufferState0001.integerState0191;
-          integerLocal3 = MixedSupport033.sceneWidgetState0024.bitmapFontState0020.textHeight(stringArgument2, 272, MixedSupport033.sceneWidgetState0024.integerState0908);
+          integerLocal3 = GameMenuAndAccountSupport.sceneWidgetState0024.bitmapFontState0020.textHeight(stringArgument2, 272, GameMenuAndAccountSupport.sceneWidgetState0024.integerState0908);
           integerLocal4 = 7 + integerLocal2 / 2 + (-110 - integerLocal3 / 2);
           TabbedPane.sceneWidgetState0115.setBoundsAndResetScroll(320, 0, integerLocal4, -(integerLocal4 * 2) - 120 + integerLocal2, (integerLocal1 - 320) / 2);
           TabbedPane.sceneWidgetState0115.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(2105376, -20982, 3, TabbedPane.sceneWidgetState0115.integerState0915, 8421504, 11579568);
-          MixedSupport033.sceneWidgetState0024.setBoundsAndResetScroll(TabbedPane.sceneWidgetState0115.integerState0896 - 24 - 24, 0, 16, TabbedPane.sceneWidgetState0115.integerState0915 - 20 - 24, 24);
+          GameMenuAndAccountSupport.sceneWidgetState0024.setBoundsAndResetScroll(TabbedPane.sceneWidgetState0115.integerState0896 - 24 - 24, 0, 16, TabbedPane.sceneWidgetState0115.integerState0915 - 20 - 24, 24);
           UiComponent.sceneWidgetState0009.setBoundsAndResetScroll(80, 0, -44 + TabbedPane.sceneWidgetState0115.integerState0915, 24, 120);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "jb.C(" + byteArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ')');
@@ -113,7 +113,7 @@ final class ContextualClientException extends RuntimeException {
         RuntimeException caughtExceptionLocal13 = null;
         integerLocal6 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          stringLocal2 = MixedSupport145.getCookieValue(appletArgument1, (byte) -1, "jagex-last-login-method");
+          stringLocal2 = TooltipAndAccountSupport.getCookieValue(appletArgument1, (byte) -1, "jagex-last-login-method");
           if (stringLocal2 == null) {
             stackMixedSupport061Local7 = GameApplet.mixedSupport061State0003;
             return stackMixedSupport061Local7;

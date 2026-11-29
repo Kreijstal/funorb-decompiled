@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class RenderingSupport003 {
+final class SoundAndChatReportSupport {
     static int integerState0251;
     static LobbyListPane sceneWidgetPart010State0001;
     static String stringState0199;
@@ -38,7 +38,7 @@ final class RenderingSupport003 {
           integerLocal10 = 10000 / bucketBoardArgument1.boardWidth;
           if (integerArgument2 <= 14) {
             bucketBoardLocal13 = (BucketBoard) null;
-            RenderingSupport003.getBoardFillTier((BucketBoard) null, 96);
+            SoundAndChatReportSupport.getBoardFillTier((BucketBoard) null, 96);
           }
           for (integerLocal11 = bucketBoardArgument1.integerState0473; bucketBoardArgument1.boardHeight > integerLocal11; integerLocal11++) {
             for (integerLocal1 = 0; bucketBoardArgument1.boardWidth > integerLocal1; integerLocal1++) {
@@ -241,18 +241,18 @@ final class RenderingSupport003 {
         }
     }
 
-    final static void performAction0571(int integerArgument1, int integerArgument2, byte byteArgument3, RawSound rawSoundArgument4) {
+    final static void playSoundAtOriginalPitch(int integerArgument1, int integerArgument2, byte byteArgument3, RawSound rawSoundArgument4) {
         try {
           DialWidget.playPitchedSoundEffect(80, 0, rawSoundArgument4, integerArgument1, integerArgument2);
           if (byteArgument3 != 127) {
-            RenderingSupport003.performAction0568((byte) 73);
+            SoundAndChatReportSupport.initializeAbuseReportCategories((byte) 73);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ge.D(" + integerArgument1 + ',' + integerArgument2 + ',' + byteArgument3 + ',' + (rawSoundArgument4 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void performAction0568(byte byteArgument1) {
+    final static void initializeAbuseReportCategories(byte byteArgument1) {
         BirthDateTextFields.stringArrayState0032 = new String[NetworkArchiveRequestManager.integerState0598];
         BirthDateTextFields.stringArrayState0032[18] = AbstractSprite.stringState0202;
         BirthDateTextFields.stringArrayState0032[17] = MenuAndChatPrivacySupport.stringState0555;
@@ -266,18 +266,18 @@ final class RenderingSupport003 {
         BirthDateTextFields.stringArrayState0032[20] = LobbyGameContextSupport.stringState0222;
         BirthDateTextFields.stringArrayState0032[19] = UsernameLoginCredentials.stringState0624;
         BirthDateTextFields.stringArrayState0032[6] = VerticalScrollbar.stringState0277;
-        BirthDateTextFields.stringArrayState0032[13] = MixedSupport139.stringState0593;
+        BirthDateTextFields.stringArrayState0032[13] = PopupLayoutAndChatInputSupport.stringState0593;
         if (byteArgument1 != 123) {
           integerState0251 = 114;
         }
         BirthDateTextFields.stringArrayState0032[16] = ByteArrayPoolSupport.stringState0563;
     }
 
-    final static void performAction0570(byte byteArgument1, HuffmanCodec huffmanCodecArgument2) {
+    final static void setChatHuffmanCodec(byte byteArgument1, HuffmanCodec huffmanCodecArgument2) {
         try {
           if (byteArgument1 > -65) {
             byte[] byteArrayLocal1 = (byte[]) null;
-            RenderingSupport003.buildPalettedBitmapFontFromGlyphs((byte) -116, -89, -66, (IndexedSprite[]) null, (byte[]) null, 119);
+            SoundAndChatReportSupport.buildPalettedBitmapFontFromGlyphs((byte) -116, -89, -66, (IndexedSprite[]) null, (byte[]) null, 119);
           }
           QuickChatPhrase.huffmanCodecState0001 = huffmanCodecArgument2;
         } catch (RuntimeException runtimeException) {

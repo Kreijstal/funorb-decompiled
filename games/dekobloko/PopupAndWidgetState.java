@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport088 {
+final class PopupAndWidgetState {
     static PlatformService platformServiceState0004;
     static String stringState0370;
     static int integerState0545;
@@ -30,7 +30,7 @@ final class MixedSupport088 {
         platformServiceState0004 = null;
     }
 
-    final static int computeInteger1136(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final static int fitPopupVertically(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         if (!(SoftwareRaster.integerState0284 < integerArgument1 + (integerArgument4 + integerArgument3))) {
           return integerArgument4 + integerArgument1;
         }

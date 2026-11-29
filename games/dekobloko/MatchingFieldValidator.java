@@ -442,7 +442,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
                   stringLocal34 = MenuSelectionInput.stringState0512;
                 }
               } else {
-                stringLocal34 = MixedSupport031.stringState0152;
+                stringLocal34 = ChatVisibilityAndOptionSupport.stringState0152;
               }
               if (frameRemainderLocal37) {
                 ClientException.sceneWidgetArrayState0001[integerLocal33] = new SceneWidget(0L, sceneWidgetArgument4);

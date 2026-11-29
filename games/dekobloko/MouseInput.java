@@ -311,7 +311,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         try {
           if (MixedSupport062.mouseInputState0001 != null) {
             PlayerContextMenu.integerState0579 = 0;
-            RenderingSupport003.integerState0253 = mouseEventArgument1.getX();
+            SoundAndChatReportSupport.integerState0253 = mouseEventArgument1.getX();
             AlternateUsernameLoginCredentials.integerState0597 = mouseEventArgument1.getY();
             MixedSupport062.correctedCurrentTimeMillis(4);
             if (javax.swing.SwingUtilities.isRightMouseButton(mouseEventArgument1)) {

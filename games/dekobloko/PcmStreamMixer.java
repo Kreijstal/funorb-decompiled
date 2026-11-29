@@ -161,7 +161,7 @@ final class PcmStreamMixer extends PcmStream {
     private final void insertListenerSorted(HashNode hashNodeArgument1, PcmMixerListener pcmMixerListenerArgument2) {
         while (true) {
           if (hashNodeArgument1 == this.nodeDequeState0020.hashNodeState0009) {
-            LoginCredentialPayload.performAction0540(10, pcmMixerListenerArgument2, hashNodeArgument1);
+            LoginCredentialPayload.insertNodeBeforeWithIntegerArgument(10, pcmMixerListenerArgument2, hashNodeArgument1);
             this.integerState0512 = ((PcmMixerListener) (this.nodeDequeState0020.hashNodeState0009.previous)).integerState0698;
             return;
           }
@@ -171,7 +171,7 @@ final class PcmStreamMixer extends PcmStream {
           }
           break;
         }
-        LoginCredentialPayload.performAction0540(10, pcmMixerListenerArgument2, hashNodeArgument1);
+        LoginCredentialPayload.insertNodeBeforeWithIntegerArgument(10, pcmMixerListenerArgument2, hashNodeArgument1);
         this.integerState0512 = ((PcmMixerListener) (this.nodeDequeState0020.hashNodeState0009.previous)).integerState0698;
         return;
     }

@@ -16,7 +16,7 @@ final class AppletSessionCookie {
         HighscorePlayerNameEntry.integerArrayState0206 = null;
         TabbedPane.byteArrayArrayState0008 = (byte[][]) null;
         MixedSupport052.integerArrayState0054 = null;
-        MixedSupport123.integerArrayState0208 = null;
+        ClientNoticeAndTextTables.integerArrayState0208 = null;
         MenuEffectsAndRankingRequests.integerArrayState0047 = null;
         GrowableIntArray.integerArrayState0152 = null;
     }

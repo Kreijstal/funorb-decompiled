@@ -252,11 +252,11 @@ class InteractiveComponent extends UiComponent {
           super.updatePointer(uiComponentArgument1, 94, integerArgument3, integerArgument4);
           if (this.integerState0109 != 0 &&
             DualNode.integerState0062 != this.integerState0109) {
-            if (this.containsPointer(HashNode.integerState0069, (byte) -124, integerArgument3, MixedSupport101.integerState0590, integerArgument4) &&
+            if (this.containsPointer(HashNode.integerState0069, (byte) -124, integerArgument3, PointerAndDialogLayoutState.integerState0590, integerArgument4) &&
               DualNode.integerState0062 == 0) {
-              this.activateFromInput(-integerArgument4 + HashNode.integerState0069, MixedSupport101.integerState0590 - integerArgument3, this.integerState0109, 520);
+              this.activateFromInput(-integerArgument4 + HashNode.integerState0069, PointerAndDialogLayoutState.integerState0590 - integerArgument3, this.integerState0109, 520);
             }
-            this.pointerReleased(MixedSupport101.integerState0590, 64, integerArgument4, uiComponentArgument1, integerArgument3, HashNode.integerState0069);
+            this.pointerReleased(PointerAndDialogLayoutState.integerState0590, 64, integerArgument4, uiComponentArgument1, integerArgument3, HashNode.integerState0069);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ek.A(" + (uiComponentArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ')');

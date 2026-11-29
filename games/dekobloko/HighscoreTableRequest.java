@@ -80,7 +80,7 @@ final class HighscoreTableRequest extends HashNode {
             integerLocal3 = 1;
             integerLocal4 = 1;
           }
-          MixedSupport088.integerArrayState0171 = QuickChatCategoryArchive.buildTwoAxisRotationMatrix(integerLocal4 * integerLocal1, integerLocal1 * integerLocal3, (byte) 90);
+          PopupAndWidgetState.integerArrayState0171 = QuickChatCategoryArchive.buildTwoAxisRotationMatrix(integerLocal4 * integerLocal1, integerLocal1 * integerLocal3, (byte) 90);
           return;
         }
         if (integerLocal2 < 105) {
@@ -132,7 +132,7 @@ final class HighscoreTableRequest extends HashNode {
             integerLocal6 = 1;
             integerLocal8 = 1;
           }
-          MixedSupport088.integerArrayState0171 = QuickChatCategoryArchive.buildTwoAxisRotationMatrix(integerLocal8 * integerLocal1, integerLocal1 * integerLocal6, (byte) 90);
+          PopupAndWidgetState.integerArrayState0171 = QuickChatCategoryArchive.buildTwoAxisRotationMatrix(integerLocal8 * integerLocal1, integerLocal1 * integerLocal6, (byte) 90);
           return;
         }
         if (120 > integerLocal2) {
@@ -186,7 +186,7 @@ final class HighscoreTableRequest extends HashNode {
           integerLocal7 = 1;
           integerLocal9 = 1;
         }
-        MixedSupport088.integerArrayState0171 = QuickChatCategoryArchive.buildTwoAxisRotationMatrix(integerLocal9 * integerLocal1, integerLocal1 * integerLocal7, (byte) 90);
+        PopupAndWidgetState.integerArrayState0171 = QuickChatCategoryArchive.buildTwoAxisRotationMatrix(integerLocal9 * integerLocal1, integerLocal1 * integerLocal7, (byte) 90);
         return;
     }
 

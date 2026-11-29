@@ -157,7 +157,7 @@ final class StartupArchiveLoadQueue {
         }
     }
 
-    final static void performAction0193(ChatMessage mixedSupport056Argument1, boolean booleanArgument2) {
+    final static void openChatMessageContextMenu(ChatMessage mixedSupport056Argument1, boolean booleanArgument2) {
         String stackStringLocal1;
         Object stackObjectLocal2;
         int stackIntegerLocal3;
@@ -355,7 +355,7 @@ final class StartupArchiveLoadQueue {
           }
           if (byteArgument1 != 71) {
             mixedSupport056Local2 = (ChatMessage) null;
-            StartupArchiveLoadQueue.performAction0193((ChatMessage) null, false);
+            StartupArchiveLoadQueue.openChatMessageContextMenu((ChatMessage) null, false);
           }
           if (TextLineMetrics.integerState0534 > 0) {
             if (MouseInput.integerState0929 > 0) {
@@ -376,7 +376,7 @@ final class StartupArchiveLoadQueue {
           }
           if (byteArgument1 != 71) {
             mixedSupport056Local3 = (ChatMessage) null;
-            StartupArchiveLoadQueue.performAction0193((ChatMessage) null, false);
+            StartupArchiveLoadQueue.openChatMessageContextMenu((ChatMessage) null, false);
           }
           if (TextLineMetrics.integerState0534 > 0) {
             if (MouseInput.integerState0929 > 0) {
@@ -392,7 +392,7 @@ final class StartupArchiveLoadQueue {
           TextLineMetrics.integerState0534 = TextLineMetrics.integerState0534 + (-TextLineMetrics.integerState0534 >> 4);
           if (byteArgument1 != 71) {
             mixedSupport056Local4 = (ChatMessage) null;
-            StartupArchiveLoadQueue.performAction0193((ChatMessage) null, false);
+            StartupArchiveLoadQueue.openChatMessageContextMenu((ChatMessage) null, false);
           }
           if (TextLineMetrics.integerState0534 > 0) {
             if (MouseInput.integerState0929 > 0) {
@@ -413,7 +413,7 @@ final class StartupArchiveLoadQueue {
           return;
         }
         mixedSupport056Local5 = (ChatMessage) null;
-        StartupArchiveLoadQueue.performAction0193((ChatMessage) null, false);
+        StartupArchiveLoadQueue.openChatMessageContextMenu((ChatMessage) null, false);
         if (TextLineMetrics.integerState0534 > 0) {
           if (MouseInput.integerState0929 > 0) {
             MouseInput.integerState0929 = -MouseInput.integerState0929;

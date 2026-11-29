@@ -189,10 +189,10 @@ final class DelayedInboundPacket extends HashNode {
     }
 
     final static void layoutLobbyGameList(byte byteArgument1) {
-        LoginCredentialKind.sceneWidgetState0041.setBoundsAndResetScroll(AbstractSprite.sceneWidgetState0039.integerState0896 - (!ChatHistoryAndReportState.booleanState0133 ? 0 : 44 + MixedSupport139.integerState0855), 0, 0, 18, 0);
+        LoginCredentialKind.sceneWidgetState0041.setBoundsAndResetScroll(AbstractSprite.sceneWidgetState0039.integerState0896 - (!ChatHistoryAndReportState.booleanState0133 ? 0 : 44 + PopupLayoutAndChatInputSupport.integerState0855), 0, 0, 18, 0);
         int integerLocal1 = 44 / ((-28 - byteArgument1) / 43);
-        HighscoreSubmission.sceneWidgetState0071.setBoundsAndResetScroll(MixedSupport139.integerState0855 + 42, 0, 0, 18, -2 + AbstractSprite.sceneWidgetState0039.integerState0896 - MixedSupport139.integerState0855 - 40);
-        GameMenuOption.sceneWidgetPart008State0002.setScrollPaneBounds(6, 20, MixedSupport139.integerState0855, 0, -20 + AbstractSprite.sceneWidgetState0039.integerState0915, AbstractSprite.sceneWidgetState0039.integerState0896, 2);
+        HighscoreSubmission.sceneWidgetState0071.setBoundsAndResetScroll(PopupLayoutAndChatInputSupport.integerState0855 + 42, 0, 0, 18, -2 + AbstractSprite.sceneWidgetState0039.integerState0896 - PopupLayoutAndChatInputSupport.integerState0855 - 40);
+        GameMenuOption.sceneWidgetPart008State0002.setScrollPaneBounds(6, 20, PopupLayoutAndChatInputSupport.integerState0855, 0, -20 + AbstractSprite.sceneWidgetState0039.integerState0915, AbstractSprite.sceneWidgetState0039.integerState0896, 2);
     }
 
     final static void performAction0138(int integerArgument1, int integerArgument2) {

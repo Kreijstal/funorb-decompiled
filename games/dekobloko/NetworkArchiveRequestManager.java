@@ -277,7 +277,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
             LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
             if (integerLocal39 >= 100 &&
               integerLocal39 <= 105) {
-              StandardContentDialog.mixedSupport132State0009 = MixedSupport079.mixedSupport132State0006;
+              StandardContentDialog.mixedSupport132State0009 = SocialPromptAndQuickChatSupport.mixedSupport132State0006;
               StandardContentDialog.stringArrayState0030 = new String[-100 + integerLocal39];
             } else {
               if (integerLocal39 == 248) {
@@ -290,7 +290,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               }
               if (99 == integerLocal39) {
                 MixedSupport098.computeBoolean1219(25973, ObjectCacheEntry.computeInteger1729(1));
-                LobbyContactRow.booleanState0220 = new Boolean(MixedSupport033.readAccountResponseFlag(LabeledWidgetContainer.cipherPacketBufferState0001, 19));
+                LobbyContactRow.booleanState0220 = new Boolean(GameMenuAndAccountSupport.readAccountResponseFlag(LabeledWidgetContainer.cipherPacketBufferState0001, 19));
                 LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
               } else {
                 QuickChatPhraseArchive.integerState0759 = -1;
@@ -299,7 +299,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               }
             }
           }
-          if (StandardContentDialog.mixedSupport132State0009 == MixedSupport079.mixedSupport132State0006) {
+          if (StandardContentDialog.mixedSupport132State0009 == SocialPromptAndQuickChatSupport.mixedSupport132State0006) {
             integerLocal40 = 2;
             if (MixedSupport098.computeBoolean1219(25973, integerLocal40)) {
               integerLocal38 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedShort(3);
@@ -701,7 +701,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
             if (null == MixedSupport122.appletState0002) {
               return;
             }
-            stackPlatformServiceLocal1 = MixedSupport088.platformServiceState0004;
+            stackPlatformServiceLocal1 = PopupAndWidgetState.platformServiceState0004;
             stackURLLocal2 = null;
             stackURLLocal3 = null;
             stackURLLocal4 = MixedSupport122.appletState0002.getCodeBase();

@@ -31,11 +31,11 @@ final class DelegatingCanvas extends java.awt.Canvas {
 
     final static void performAction0374(int integerArgument1) {
         int integerLocal1 = 0;
-        MixedSupport033 cachedMixedSupport033Local2 = null;
+        GameMenuAndAccountSupport cachedMixedSupport033Local2 = null;
         RuntimeException caughtExceptionLocal3 = null;
         RuntimeException runtimeExceptionLocal4 = null;
         int integerLocal5 = 0;
-        MixedSupport033 mixedSupport033Local6 = null;
+        GameMenuAndAccountSupport mixedSupport033Local6 = null;
         int[] integerArrayLocal7 = null;
         int integerLocal8 = 0;
         int[] integerArrayLocal9 = null;
@@ -43,8 +43,8 @@ final class DelegatingCanvas extends java.awt.Canvas {
         int integerLocal11 = 0;
         int integerLocal12 = 0;
         int[] integerArrayLocal13 = null;
-        MixedSupport033 mixedSupport033Local14 = null;
-        MixedSupport033 mixedSupport033Local15 = null;
+        GameMenuAndAccountSupport mixedSupport033Local14 = null;
+        GameMenuAndAccountSupport mixedSupport033Local15 = null;
         AchievementSubmission networkSupport005Local16 = null;
         CipherPacketBuffer cipherPacketBufferLocal17 = null;
         integerLocal12 = DekoBlokoClient.obfuscationControl ? 1 : 0;
@@ -60,7 +60,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             for (integerLocal1 = 0; integerLocal11 > integerLocal1; integerLocal1++) {
               integerArrayLocal13[integerLocal1] = ((PacketBuffer) ((Object) cipherPacketBufferLocal10)).readInt(7553);
             }
-            mixedSupport033Local15 = (MixedSupport033) (PcmPlayerService.nodeDequeState0028.beginBackward((byte) 92));
+            mixedSupport033Local15 = (GameMenuAndAccountSupport) (PcmPlayerService.nodeDequeState0028.beginBackward((byte) 92));
             if (mixedSupport033Local15 == null) {
               NodeHashTable.performAction1498(95);
               return;
@@ -78,7 +78,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
               networkSupport005Local16.unlink((byte) 106);
             } else {
               if (integerLocal5 == 2) {
-                cachedMixedSupport033Local2 = (MixedSupport033) (PcmPlayerService.nodeDequeState0028.beginBackward((byte) -64));
+                cachedMixedSupport033Local2 = (GameMenuAndAccountSupport) (PcmPlayerService.nodeDequeState0028.beginBackward((byte) -64));
                 mixedSupport033Local14 = cachedMixedSupport033Local2;
                 mixedSupport033Local6 = cachedMixedSupport033Local2;
                 if (mixedSupport033Local14 == null) {

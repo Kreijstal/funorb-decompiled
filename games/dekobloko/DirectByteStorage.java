@@ -39,7 +39,7 @@ final class DirectByteStorage extends ByteStorage {
           WidgetThemeAndTooltipRenderer.rgbSpriteArrayState0003 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument1, "commonui", "frame_top");
           ValidationStatusIcon.rgbSpriteArrayState0013 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument1, "commonui", "frame_bottom");
           PlayerNameAvailabilityValidator.rgbSpriteState0025 = DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument1, "jagex_logo_grey", "commonui", 8192);
-          MixedSupport110.rgbSpriteArrayState0024 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument1, "commonui", "button");
+          ChatInputAndFrameSupport.rgbSpriteArrayState0024 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument1, "commonui", "button");
           ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028 = QuickChatCategory.loadSpriteFramesByName(0, "commonui", "validation", resourceArchiveArgument1);
           InterfaceSpriteThemeBuilder.bitmapFontState0006 = (BitmapFont) ((Object) ObjectCacheEntry.loadCoverageBitmapFontByName(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) 110, "arezzo12"));
           MenuBackgroundState.bitmapFontState0015 = (BitmapFont) ((Object) ObjectCacheEntry.loadCoverageBitmapFontByName(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) 93, "arezzo14"));
@@ -84,7 +84,7 @@ final class DirectByteStorage extends ByteStorage {
           rgbSpriteLocal12.bindAsRenderTarget();
           rgbSpriteLocal1.drawOpaque(-integerLocal17, 0);
           ByteStorage.performAction1060((byte) -5);
-          MixedSupport110.rgbSpriteArrayState0024 = new RgbSprite[]{rgbSpriteLocal9, rgbSpriteLocal12, rgbSpriteLocal11};
+          ChatInputAndFrameSupport.rgbSpriteArrayState0024 = new RgbSprite[]{rgbSpriteLocal9, rgbSpriteLocal12, rgbSpriteLocal11};
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "fn.F(" + (resourceArchiveArgument1 != null ? "{...}" : "null") + ',' + (resourceArchiveArgument2 != null ? "{...}" : "null") + ',' + (resourceArchiveArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ')');
         }

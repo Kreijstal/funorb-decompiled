@@ -345,7 +345,7 @@ final class AbuseReportPanel extends SceneWidget {
     }
 
     final static void buildInGameSocialPanels(int integerArgument1, boolean booleanArgument2) {
-        PcmResampler.mixedSupport006State0002 = booleanArgument2 ? new LobbySocialTabs(MenuAndChatPrivacySupport.stringState0557, MultiplayerRankingTable.sceneWidgetState0012) : new LobbySocialTabs(MixedSupport031.stringState0152, AnimatedTextPopup.sceneWidgetState0056);
+        PcmResampler.mixedSupport006State0002 = booleanArgument2 ? new LobbySocialTabs(MenuAndChatPrivacySupport.stringState0557, MultiplayerRankingTable.sceneWidgetState0012) : new LobbySocialTabs(ChatVisibilityAndOptionSupport.stringState0152, AnimatedTextPopup.sceneWidgetState0056);
         IsaacRandom.sceneWidgetState0023 = new SceneWidget(0L, (SceneWidget) null);
         IsaacRandom.sceneWidgetState0023.addChild(PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001, -16834);
         IsaacRandom.sceneWidgetState0023.addChild(ComponentDecorator.sceneWidgetState0078, -16834);
@@ -588,8 +588,8 @@ final class AbuseReportPanel extends SceneWidget {
             this.sceneWidgetState0084.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(2105376, -20982, 3, this.sceneWidgetState0084.integerState0915, 8421504, 11579568);
             integerLocal11 = 13 + integerLocal7 + 13;
             integerLocal12 = 10 + (integerLocal10 + (24 + integerLocal60));
-            integerLocal13 = MixedSupport139.computeInteger1726(integerArgument3, -18265, integerLocal11, integerArgument1);
-            integerLocal14 = MixedSupport088.computeInteger1136(integerArgument4, 0, integerLocal12, integerArgument2);
+            integerLocal13 = PopupLayoutAndChatInputSupport.fitPopupHorizontally(integerArgument3, -18265, integerLocal11, integerArgument1);
+            integerLocal14 = PopupAndWidgetState.fitPopupVertically(integerArgument4, 0, integerLocal12, integerArgument2);
             this.setBoundsAndResetScroll(integerLocal11, 0, integerLocal14, integerLocal12, integerLocal13);
             return;
           }
@@ -606,8 +606,8 @@ final class AbuseReportPanel extends SceneWidget {
           this.sceneWidgetState0084.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(2105376, -20982, 3, this.sceneWidgetState0084.integerState0915, 8421504, 11579568);
           integerLocal52 = 26 + integerLocal2;
           integerLocal53 = integerLocal50 + 34;
-          integerLocal54 = MixedSupport139.computeInteger1726(integerArgument3, -18265, integerLocal52, integerArgument1);
-          integerLocal55 = MixedSupport088.computeInteger1136(integerArgument4, 0, integerLocal53, integerArgument2);
+          integerLocal54 = PopupLayoutAndChatInputSupport.fitPopupHorizontally(integerArgument3, -18265, integerLocal52, integerArgument1);
+          integerLocal55 = PopupAndWidgetState.fitPopupVertically(integerArgument4, 0, integerLocal53, integerArgument2);
           this.setBoundsAndResetScroll(integerLocal52, 0, integerLocal55, integerLocal53, integerLocal54);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal67) {

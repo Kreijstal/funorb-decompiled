@@ -19,7 +19,7 @@ final class HuffmanCodec {
             MultiplayerRankingTable.fullscreenCanvasState0001 = HighscorePlayerNameEntry.createFullscreenCanvas(640, GzipDecompressor.platformServiceState0003, 0, 0, 82, 480);
           } else {
             MultiplayerRankingTable.fullscreenCanvasState0001 = AccountAndLobbyLabels.displayModeControllerState0001.enterFullscreen(27134);
-            MixedSupport095.performAction1204(2, (byte) -30);
+            AppletResizeAndConnectionState.notifyBrowserOfResizeState(2, (byte) -30);
           }
           if (null == MultiplayerRankingTable.fullscreenCanvasState0001) {
             integerLocal1 = 3;

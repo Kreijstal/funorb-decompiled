@@ -16,7 +16,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (this.stringState0080 == null) {
           return null;
         }
-        ReflectionCheckRequest.performAction0914(11024, HashNode.integerState0069 - (this.integerState0557 - this.integerState0107), MixedSupport101.integerState0590);
+        ReflectionCheckRequest.performAction0914(11024, HashNode.integerState0069 - (this.integerState0557 - this.integerState0107), PointerAndDialogLayoutState.integerState0590);
         if (byteArgument1 == 113) {
           return this.stringState0080;
         }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport101 {
+final class PointerAndDialogLayoutState {
     static boolean booleanState0135;
     static String stringState0433;
     static long longState0042;
@@ -16,7 +16,7 @@ final class MixedSupport101 {
         stringState0434 = null;
     }
 
-    final static int computeInteger1269(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static int findDialogButtonAt(int integerArgument1, int integerArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -31,7 +31,7 @@ final class MixedSupport101 {
         try {
           integerLocal1 = 0;
           if (integerArgument2 != -2141435999) {
-            MixedSupport101.computeInteger1269(7, 120, -115);
+            PointerAndDialogLayoutState.findDialogButtonAt(7, 120, -115);
           }
           integerLocal2 = LobbyOptionsArtwork.integerState0721;
           while (AlphaWidgetContainer.stringArrayState0012.length > integerLocal1) {

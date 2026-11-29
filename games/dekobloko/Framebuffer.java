@@ -70,7 +70,7 @@ abstract class Framebuffer {
           AccountTextUtilities.booleanArrayState0004 = new boolean[GameMenuOption.integerState0177];
           HighscorePlayerNameEntry.integerArrayState0206 = new int[GameMenuOption.integerState0177];
           MenuEffectsAndRankingRequests.integerArrayState0047 = new int[GameMenuOption.integerState0177];
-          MixedSupport123.integerArrayState0208 = new int[GameMenuOption.integerState0177];
+          ClientNoticeAndTextTables.integerArrayState0208 = new int[GameMenuOption.integerState0177];
           MixedSupport052.integerArrayState0054 = new int[GameMenuOption.integerState0177];
           ChatHistoryAndReportState.byteArrayArrayState0007 = new byte[GameMenuOption.integerState0177][];
           TabbedPane.byteArrayArrayState0008 = new byte[GameMenuOption.integerState0177][];
@@ -85,7 +85,7 @@ abstract class Framebuffer {
             MenuEffectsAndRankingRequests.integerArrayState0047[integerLocal31] = packetBufferLocal26.readUnsignedShort(QuickChatParameterKind.bitwiseXor((int) byteArgument1, -69));
           }
           for (integerLocal32 = 0; integerLocal32 < GameMenuOption.integerState0177; integerLocal32++) {
-            MixedSupport123.integerArrayState0208[integerLocal32] = packetBufferLocal26.readUnsignedShort(3);
+            ClientNoticeAndTextTables.integerArrayState0208[integerLocal32] = packetBufferLocal26.readUnsignedShort(3);
           }
           for (integerLocal33 = 0; GameMenuOption.integerState0177 > integerLocal33; integerLocal33++) {
             MixedSupport052.integerArrayState0054[integerLocal33] = packetBufferLocal26.readUnsignedShort(3);
@@ -100,7 +100,7 @@ abstract class Framebuffer {
           }
           packetBufferLocal26.position = 0;
           for (integerLocal35 = 0; GameMenuOption.integerState0177 > integerLocal35; integerLocal35++) {
-            integerLocal14 = MixedSupport123.integerArrayState0208[integerLocal35];
+            integerLocal14 = ClientNoticeAndTextTables.integerArrayState0208[integerLocal35];
             integerLocal15 = MixedSupport052.integerArrayState0054[integerLocal35];
             integerLocal16 = integerLocal14 * integerLocal15;
             byteArrayLocal29 = new byte[integerLocal16];

@@ -36,7 +36,7 @@ final class PlayerNamePrompt extends SceneWidget {
           return this.integerState0268;
         }
         while (true) {
-          if (!DualNodeDeque.computeBoolean0027(-126)) {
+          if (!DualNodeDeque.pollKeyboardEventWithIntegerArgument(-126)) {
             this.sceneWidgetState0046.stringState0598 = this.stringBuilderState0002.toString();
             if (booleanArgument2 &&
               QuickChatMenu.integerState0328 != 0 &&
@@ -114,7 +114,7 @@ final class PlayerNamePrompt extends SceneWidget {
               0 < this.stringBuilderState0002.length()) {
               discarded$6 = this.stringBuilderState0002.append((char) integerLocal10);
             }
-            if (MixedSupport134.computeBoolean1682((char) integerLocal10, -24380)) {
+            if (MixedSupport134.isAsciiLetter((char) integerLocal10, -24380)) {
               discarded$7 = this.stringBuilderState0002.append((char) integerLocal10);
             } else {
               if (UiTextAndColourSupport.isAsciiDigit((char) integerLocal10, (byte) 23)) {
@@ -164,7 +164,7 @@ final class PlayerNamePrompt extends SceneWidget {
               0 < this.stringBuilderState0002.length()) {
               discarded$3 = this.stringBuilderState0002.append((char) integerLocal11);
             }
-            if (MixedSupport134.computeBoolean1682((char) integerLocal11, -24380)) {
+            if (MixedSupport134.isAsciiLetter((char) integerLocal11, -24380)) {
               discarded$4 = this.stringBuilderState0002.append((char) integerLocal11);
             } else {
               if (UiTextAndColourSupport.isAsciiDigit((char) integerLocal11, (byte) 23)) {
@@ -226,7 +226,7 @@ final class PlayerNamePrompt extends SceneWidget {
               0 < this.stringBuilderState0002.length()) {
               discarded$0 = this.stringBuilderState0002.append((char) integerLocal11);
             }
-            if (MixedSupport134.computeBoolean1682((char) integerLocal11, -24380)) {
+            if (MixedSupport134.isAsciiLetter((char) integerLocal11, -24380)) {
               discarded$1 = this.stringBuilderState0002.append((char) integerLocal11);
             } else {
               if (UiTextAndColourSupport.isAsciiDigit((char) integerLocal11, (byte) 23)) {
@@ -318,9 +318,9 @@ final class PlayerNamePrompt extends SceneWidget {
             PlayerNamePrompt.discardDeclaredStaticReferences(-36);
           }
           StrongObjectCacheEntry.initializeLobbyChatInterface(46, resourceArchiveArgument16, booleanArgument11, resourceArchiveArgument4);
-          RenderingSupport003.performAction0568((byte) 123);
+          SoundAndChatReportSupport.initializeAbuseReportCategories((byte) 123);
           LobbyPlayerRow.performAction1612((byte) -27);
-          MixedSupport033.layoutAndDrawLobbyInterface(18);
+          GameMenuAndAccountSupport.layoutAndDrawLobbyInterface(18);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal34) {
           caughtExceptionLocal32 = caughtParameterLocal34;
@@ -469,8 +469,8 @@ final class PlayerNamePrompt extends SceneWidget {
           this.sceneWidgetState0046.setBoundsAndResetScroll(integerLocal11, 0, ComponentContainer.integerState0377 + 3, ComponentContainer.integerState0377, 5);
           integerLocal13 = 10 + integerLocal11;
           integerLocal14 = 3 + (3 + 2 * ComponentContainer.integerState0377);
-          integerLocal15 = MixedSupport139.computeInteger1726(integerArgument3, -18265, integerLocal13, integerArgument1);
-          integerLocal16 = MixedSupport088.computeInteger1136(integerArgument4, 0, integerLocal14, integerArgument2);
+          integerLocal15 = PopupLayoutAndChatInputSupport.fitPopupHorizontally(integerArgument3, -18265, integerLocal13, integerArgument1);
+          integerLocal16 = PopupAndWidgetState.fitPopupVertically(integerArgument4, 0, integerLocal14, integerArgument2);
           this.setBoundsAndResetScroll(integerLocal13, 0, integerLocal16, integerLocal14, integerLocal15);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal17) {

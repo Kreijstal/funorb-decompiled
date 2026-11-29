@@ -26,10 +26,10 @@ final class MixedSupport062 {
     final static void performAction0737(int integerArgument1) {
         if (integerArgument1 < 34) {
           integerArrayArrayState0012 = (int[][]) null;
-          DialogMessagePane.performAction0372(MixedSupport145.rawSoundState0023, 22);
+          DialogMessagePane.performAction0372(TooltipAndAccountSupport.rawSoundState0023, 22);
           return;
         }
-        DialogMessagePane.performAction0372(MixedSupport145.rawSoundState0023, 22);
+        DialogMessagePane.performAction0372(TooltipAndAccountSupport.rawSoundState0023, 22);
     }
 
     public static void clearStaticReferences(int integerArgument1) {
@@ -51,10 +51,10 @@ final class MixedSupport062 {
         if (integerArgument1 == 4) {
           longLocal1 = System.currentTimeMillis();
           if (!(StartupFrameRenderer.longState0022 <= longLocal1)) {
-            MixedSupport101.longState0042 = MixedSupport101.longState0042 + (-longLocal1 + StartupFrameRenderer.longState0022);
+            PointerAndDialogLayoutState.longState0042 = PointerAndDialogLayoutState.longState0042 + (-longLocal1 + StartupFrameRenderer.longState0022);
           }
           StartupFrameRenderer.longState0022 = longLocal1;
-          return MixedSupport101.longState0042 + longLocal1;
+          return PointerAndDialogLayoutState.longState0042 + longLocal1;
         }
         return -114L;
     }

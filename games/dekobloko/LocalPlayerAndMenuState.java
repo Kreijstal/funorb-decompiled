@@ -29,7 +29,7 @@ final class LocalPlayerAndMenuState {
         TileSpriteRenderer.performAction0247(true);
     }
 
-    final static void performAction0601(byte byteArgument1) {
+    final static void resetChatRateLimiter(byte byteArgument1) {
         if (byteArgument1 != 11) {
           return;
         }
@@ -37,7 +37,7 @@ final class LocalPlayerAndMenuState {
         AccountFlowStage.integerState0030 = 0;
     }
 
-    final static void performAction0605(int integerArgument1, boolean booleanArgument2) {
+    final static void drawTwistAndSpecialTileGuide(int integerArgument1, boolean booleanArgument2) {
         UiTextAndColourSupport.drawOutlinedText(130, 256, 16694016, InterfaceSpriteThemeBuilder.stringState0054, integerArgument1 + 82, SceneWidget.renderingSupport009State0007);
         int integerLocal1 = 1 == AgeValidator.integerState0360 ? 140 : 145;
         TileSpriteAssets.rgbSpriteArrayArrayState0006[0][1].drawScaled(82 + integerArgument1, integerLocal1, 18, 18);
@@ -62,7 +62,7 @@ final class LocalPlayerAndMenuState {
         AppletPageNavigation.rgbSpriteState0005.draw(455 + integerArgument1, 123);
         if (!booleanArgument2) {
           UiTextAndColourSupport.drawOutlinedText(240, 256, 16694016, LoginCredentialPayload.stringState0185, 322 + integerArgument1, SceneWidget.renderingSupport009State0007);
-          EmailDomainLabelValidator.drawOutlinedWrappedText(120, 0, 255, MixedSupport005.stringState0019, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, 320 + integerArgument1);
+          EmailDomainLabelValidator.drawOutlinedWrappedText(120, 0, 255, RootInterfaceState.stringState0019, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, 320 + integerArgument1);
           AccountAndLobbyLabels.rgbSpriteState0032.draw(465 + integerArgument1, 235);
           return;
         }
@@ -112,7 +112,7 @@ final class LocalPlayerAndMenuState {
         RuntimeException caughtExceptionLocal4 = null;
         RuntimeException runtimeExceptionLocal5 = null;
         try {
-          if (DualNodeDeque.computeInteger0037(-28199) != 0) {
+          if (DualNodeDeque.getLongestLobbyTransitionCountdown(-28199) != 0) {
             renderingSupport007Argument1 = null;
           }
           if (ComponentContainer.renderingSupport007State0006 != renderingSupport007Argument1 &&
@@ -144,10 +144,10 @@ final class LocalPlayerAndMenuState {
             ContentTransitionDialog.renderingSupport007State0002.integerState0363 > 0) {
             ContentTransitionDialog.renderingSupport007State0002.integerState0363 = ContentTransitionDialog.renderingSupport007State0002.integerState0363 - 1;
           }
-          if (null != MixedSupport033.renderingSupport007State0004 &&
-            renderingSupport007Argument1 != MixedSupport033.renderingSupport007State0004 &&
-            MixedSupport033.renderingSupport007State0004.integerState0363 > 0) {
-            MixedSupport033.renderingSupport007State0004.integerState0363 = MixedSupport033.renderingSupport007State0004.integerState0363 - 1;
+          if (null != GameMenuAndAccountSupport.renderingSupport007State0004 &&
+            renderingSupport007Argument1 != GameMenuAndAccountSupport.renderingSupport007State0004 &&
+            GameMenuAndAccountSupport.renderingSupport007State0004.integerState0363 > 0) {
+            GameMenuAndAccountSupport.renderingSupport007State0004.integerState0363 = GameMenuAndAccountSupport.renderingSupport007State0004.integerState0363 - 1;
           }
           if (MenuBackgroundState.rgbSpriteState0020 == MenuAndChatPrivacySupport.rgbSpriteState0060 &&
             renderingSupport007Argument1 != null &&
@@ -180,10 +180,10 @@ final class LocalPlayerAndMenuState {
             ContentTransitionDialog.renderingSupport007State0002.integerState0363 == 0) {
             ContentTransitionDialog.renderingSupport007State0002 = null;
           }
-          if (MixedSupport033.renderingSupport007State0004 != null &&
+          if (GameMenuAndAccountSupport.renderingSupport007State0004 != null &&
             !SecondaryNodeHashTable.booleanState0121 &&
-            MixedSupport033.renderingSupport007State0004.integerState0363 == 0) {
-            MixedSupport033.renderingSupport007State0004 = null;
+            GameMenuAndAccountSupport.renderingSupport007State0004.integerState0363 == 0) {
+            GameMenuAndAccountSupport.renderingSupport007State0004 = null;
           }
           if (null != ComponentContainer.renderingSupport007State0006) {
             ComponentContainer.renderingSupport007State0006.advanceMenuTransitionSpring((byte) 111);
@@ -206,10 +206,10 @@ final class LocalPlayerAndMenuState {
           if (null != ContentTransitionDialog.renderingSupport007State0002) {
             ContentTransitionDialog.renderingSupport007State0002.advanceMenuTransitionSpring((byte) 108);
           }
-          if (MixedSupport033.renderingSupport007State0004 == null) {
+          if (GameMenuAndAccountSupport.renderingSupport007State0004 == null) {
             return;
           }
-          MixedSupport033.renderingSupport007State0004.advanceMenuTransitionSpring((byte) 122);
+          GameMenuAndAccountSupport.renderingSupport007State0004.advanceMenuTransitionSpring((byte) 122);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
           caughtExceptionLocal4 = caughtParameterLocal6;

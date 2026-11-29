@@ -12,7 +12,7 @@ final class DualNodeDeque {
     private DualNode dualNodeState0002;
     static String stringState0007;
 
-    final static int computeInteger0037(int integerArgument1) {
+    final static int getLongestLobbyTransitionCountdown(int integerArgument1) {
         int integerLocal1 = 0;
         if (!(GuestPlayConfirmationForm.integerState0437 <= integerLocal1)) {
           integerLocal1 = GuestPlayConfirmationForm.integerState0437;
@@ -161,7 +161,7 @@ final class DualNodeDeque {
         }
     }
 
-    final static boolean computeBoolean0034(byte byteArgument1) {
+    final static boolean pollKeyboardEvent(byte byteArgument1) {
         int integerLocal1 = 0;
         Object objectLocal2 = null;
         Object objectLocal3 = null;
@@ -169,7 +169,7 @@ final class DualNodeDeque {
         boolean stackBooleanLocal5 = false;
         Throwable caughtExceptionLocal6 = null;
         integerLocal1 = 108 % ((-69 - byteArgument1) / 50);
-        objectLocal3 = MixedSupport033.keyboardInputHandlerState0001;
+        objectLocal3 = GameMenuAndAccountSupport.keyboardInputHandlerState0001;
         synchronized (objectLocal3) {
           if (RichTextLayout.integerState0160 == ArchiveRequest.integerState0746) {
             return false;
@@ -186,7 +186,7 @@ final class DualNodeDeque {
         cRC32State0001 = null;
         stringState0006 = null;
         if (integerArgument1 != 1) {
-          DualNodeDeque.computeInteger0037(-99);
+          DualNodeDeque.getLongestLobbyTransitionCountdown(-99);
         }
         stringState0007 = null;
     }
@@ -202,10 +202,10 @@ final class DualNodeDeque {
         return integerLocal2;
     }
 
-    final static boolean computeBoolean0035(int integerArgument1) {
+    final static boolean isQuickChatHelpOrOverlayOpen(int integerArgument1) {
         boolean stackBooleanLocal1 = false;
         if (integerArgument1 != 48) {
-          DualNodeDeque.computeBoolean0027(45);
+          DualNodeDeque.pollKeyboardEventWithIntegerArgument(45);
         }
         stackBooleanLocal1 = (null != GameTextResources.sceneWidgetPart001State0001) || (GameDomainSupport004.booleanState0087);
         return stackBooleanLocal1;
@@ -225,7 +225,7 @@ final class DualNodeDeque {
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */
-    final static boolean computeBoolean0027(int integerArgument1) {
+    final static boolean pollKeyboardEventWithIntegerArgument(int integerArgument1) {
         int integerLocal1 = 0;
         Object objectLocal2 = null;
         Object objectLocal3 = null;
@@ -233,7 +233,7 @@ final class DualNodeDeque {
         boolean stackBooleanLocal5 = false;
         Throwable caughtExceptionLocal6 = null;
         integerLocal1 = 108 % ((-69 - integerArgument1) / 50);
-        objectLocal3 = MixedSupport033.keyboardInputHandlerState0001;
+        objectLocal3 = GameMenuAndAccountSupport.keyboardInputHandlerState0001;
         synchronized (objectLocal3) {
           if (RichTextLayout.integerState0160 == ArchiveRequest.integerState0746) {
             return false;

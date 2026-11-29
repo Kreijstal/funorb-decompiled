@@ -322,11 +322,11 @@ class UiComponent extends HashNode {
 
     final static void performAction0227(int integerArgument1) {
         String stringLocal1 = null;
-        if (null != MixedSupport126.stringState0552) {
-          stringLocal1 = MixedSupport126.stringState0552;
+        if (null != ClientNoticeAndOverlaySupport.stringState0552) {
+          stringLocal1 = ClientNoticeAndOverlaySupport.stringState0552;
           String stringLocal2 = stringLocal1;
           ContextualClientException.performAction0763((byte) 107, NodeHashTableIterator.substituteIndexedPlaceholders(117, PlayerMenuAndTooltipSupport.stringState0517, new String[]{stringLocal1}));
-          MixedSupport126.stringState0552 = null;
+          ClientNoticeAndOverlaySupport.stringState0552 = null;
         }
         if (integerArgument1 <= 99) {
           gameSessionState0001 = (GameSession) null;
@@ -373,7 +373,7 @@ class UiComponent extends HashNode {
         RuntimeException caughtExceptionLocal7 = null;
         RuntimeException runtimeExceptionLocal8 = null;
         try {
-          integerLocal1 = this.containsPointer(HashNode.integerState0069, (byte) -87, integerArgument3, MixedSupport101.integerState0590, integerArgument4) ? 1 : 0;
+          integerLocal1 = this.containsPointer(HashNode.integerState0069, (byte) -87, integerArgument3, PointerAndDialogLayoutState.integerState0590, integerArgument4) ? 1 : 0;
           stackIntegerLocal2 = (this.booleanState0018) ? 0 : 1;
           if (stackIntegerLocal2 == integerLocal1) {
             stackBooleanLocal3 = (integerLocal1 != 0);
@@ -475,7 +475,7 @@ class UiComponent extends HashNode {
           if (integerArgument4 != 29166) {
             this.integerState0104 = 110;
           }
-          MixedSupport123.integerState0787 = DualNode.integerState0062;
+          ClientNoticeAndTextTables.integerState0787 = DualNode.integerState0062;
           ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
           return booleanArgument2;
         }
@@ -497,19 +497,19 @@ class UiComponent extends HashNode {
             if (integerArgument4 != 29166) {
               this.integerState0104 = 110;
             }
-            MixedSupport123.integerState0787 = DualNode.integerState0062;
+            ClientNoticeAndTextTables.integerState0787 = DualNode.integerState0062;
             ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
             return booleanArgument2;
           }
-          if (MixedSupport123.integerState0787 == 0) {
+          if (ClientNoticeAndTextTables.integerState0787 == 0) {
             if (integerArgument4 != 29166) {
               this.integerState0104 = 110;
             }
-            MixedSupport123.integerState0787 = DualNode.integerState0062;
+            ClientNoticeAndTextTables.integerState0787 = DualNode.integerState0062;
             ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
             return booleanArgument2;
           }
-          this.pointerReleased(MixedSupport101.integerState0590, 64, integerArgument3, this, integerArgument1, HashNode.integerState0069);
+          this.pointerReleased(PointerAndDialogLayoutState.integerState0590, 64, integerArgument3, this, integerArgument1, HashNode.integerState0069);
           uiComponentPart029Local3 = GuestPlayConfirmationForm.uiComponentPart029State0001;
           if (uiComponentPart029Local3 != null) {
             if (uiComponentPart029Local3.callbackContract006State0001 instanceof WidgetDropListener) {
@@ -525,7 +525,7 @@ class UiComponent extends HashNode {
           if (integerArgument4 != 29166) {
             this.integerState0104 = 110;
           }
-          MixedSupport123.integerState0787 = DualNode.integerState0062;
+          ClientNoticeAndTextTables.integerState0787 = DualNode.integerState0062;
           ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
           return booleanArgument2;
         }
@@ -540,19 +540,19 @@ class UiComponent extends HashNode {
             if (integerArgument4 != 29166) {
               this.integerState0104 = 110;
             }
-            MixedSupport123.integerState0787 = DualNode.integerState0062;
+            ClientNoticeAndTextTables.integerState0787 = DualNode.integerState0062;
             ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
             return booleanArgument2;
           }
-          if (MixedSupport123.integerState0787 == 0) {
+          if (ClientNoticeAndTextTables.integerState0787 == 0) {
             if (integerArgument4 != 29166) {
               this.integerState0104 = 110;
             }
-            MixedSupport123.integerState0787 = DualNode.integerState0062;
+            ClientNoticeAndTextTables.integerState0787 = DualNode.integerState0062;
             ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
             return booleanArgument2;
           }
-          this.pointerReleased(MixedSupport101.integerState0590, 64, integerArgument3, this, integerArgument1, HashNode.integerState0069);
+          this.pointerReleased(PointerAndDialogLayoutState.integerState0590, 64, integerArgument3, this, integerArgument1, HashNode.integerState0069);
           uiComponentPart029Local4 = GuestPlayConfirmationForm.uiComponentPart029State0001;
           if (uiComponentPart029Local4 != null) {
             if (uiComponentPart029Local4.callbackContract006State0001 instanceof WidgetDropListener) {
@@ -568,11 +568,11 @@ class UiComponent extends HashNode {
           if (integerArgument4 != 29166) {
             this.integerState0104 = 110;
           }
-          MixedSupport123.integerState0787 = DualNode.integerState0062;
+          ClientNoticeAndTextTables.integerState0787 = DualNode.integerState0062;
           ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
           return booleanArgument2;
         }
-        this.handleWheel(MixedSupport101.integerState0590, integerArgument1, HashNode.integerState0069, this, HuffmanCodec.integerState0353, integerArgument3, false);
+        this.handleWheel(PointerAndDialogLayoutState.integerState0590, integerArgument1, HashNode.integerState0069, this, HuffmanCodec.integerState0353, integerArgument3, false);
         if (QuickChatMenu.integerState0328 != 0) {
           if (this.pointerPressed(TextLineMetrics.integerState0535, LoginPanel.integerState0276, this, QuickChatMenu.integerState0328, integerArgument1, integerArgument3, (byte) -55)) {
             booleanArgument2 = false;
@@ -587,19 +587,19 @@ class UiComponent extends HashNode {
           if (integerArgument4 != 29166) {
             this.integerState0104 = 110;
           }
-          MixedSupport123.integerState0787 = DualNode.integerState0062;
+          ClientNoticeAndTextTables.integerState0787 = DualNode.integerState0062;
           ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
           return booleanArgument2;
         }
-        if (MixedSupport123.integerState0787 == 0) {
+        if (ClientNoticeAndTextTables.integerState0787 == 0) {
           if (integerArgument4 != 29166) {
             this.integerState0104 = 110;
           }
-          MixedSupport123.integerState0787 = DualNode.integerState0062;
+          ClientNoticeAndTextTables.integerState0787 = DualNode.integerState0062;
           ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
           return booleanArgument2;
         }
-        this.pointerReleased(MixedSupport101.integerState0590, 64, integerArgument3, this, integerArgument1, HashNode.integerState0069);
+        this.pointerReleased(PointerAndDialogLayoutState.integerState0590, 64, integerArgument3, this, integerArgument1, HashNode.integerState0069);
         uiComponentPart029Local5 = GuestPlayConfirmationForm.uiComponentPart029State0001;
         if (uiComponentPart029Local5 != null) {
           if (uiComponentPart029Local5.callbackContract006State0001 instanceof WidgetDropListener) {
@@ -615,7 +615,7 @@ class UiComponent extends HashNode {
         if (integerArgument4 != 29166) {
           this.integerState0104 = 110;
         }
-        MixedSupport123.integerState0787 = DualNode.integerState0062;
+        ClientNoticeAndTextTables.integerState0787 = DualNode.integerState0062;
         ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
         return booleanArgument2;
     }

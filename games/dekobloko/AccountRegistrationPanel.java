@@ -36,7 +36,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         this.uiComponentPart021State0002.stringState0080 = RichTextLayout.stringState0136;
         this.uiComponentPart021State0007.stringState0080 = ArchiveIndex.stringState0011;
         this.uiComponentPart021State0004.stringState0080 = AccountNameState.stringState0004;
-        this.uiComponentPart021State0005.stringState0080 = MixedSupport145.stringState0609;
+        this.uiComponentPart021State0005.stringState0080 = TooltipAndAccountSupport.stringState0609;
         this.uiComponentPart021State0006.stringState0080 = StrongObjectCacheEntry.stringState0547;
         this.uiComponentPart021State0003.stringState0080 = TileSpriteAssets.stringState0165;
         this.uiComponentPart009State0001.stringState0080 = DialWidgetPainter.stringState0034;
@@ -60,7 +60,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         this.uiComponentPart021State0005.callbackContract004State0006 = (WidgetRenderer) ((Object) cachedMixedSupport050Local3);
         String stringLocal4 = NodeHashTableIterator.substituteIndexedPlaceholders(102, QuickChatPhrase.stringState0347, new String[]{this.getLinkOpenMarkup((byte) 63), this.getLinkCloseMarkup((byte) 29)});
         int integerLocal5 = 20;
-        integerLocal5 = integerLocal5 + this.addLabeledField(9828, this.uiComponentPart021State0007, integerLocal5, MixedSupport031.stringState0153, 170);
+        integerLocal5 = integerLocal5 + this.addLabeledField(9828, this.uiComponentPart021State0007, integerLocal5, ChatVisibilityAndOptionSupport.stringState0153, 170);
         integerLocal5 = integerLocal5 + (5 + this.addLabeledFieldWithValidationMessage(this.uiComponentPart021State0004, IntHashTable.stringState0378, 20, (byte) -44, 170, integerLocal5, ""));
         integerLocal5 = integerLocal5 + this.addLabeledField(9828, this.uiComponentPart021State0005, integerLocal5, LobbyPanelRenderer.stringState0087, 170);
         integerLocal5 = integerLocal5 + (this.addLabeledFieldWithDefaultValidationMessage(125, this.uiComponentPart021State0006, integerLocal5, PlayerMenuAndTooltipSupport.stringState0518, EmailDomainLabelValidator.stringState0191, 170) + 5);
@@ -140,8 +140,8 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         }
     }
 
-    final static void performAction1585(byte byteArgument1, boolean booleanArgument2) {
-        MixedSupport079.performAction1000(-1, booleanArgument2);
+    final static void drawClientPanelsAndOverlays(byte byteArgument1, boolean booleanArgument2) {
+        SocialPromptAndQuickChatSupport.drawLobbyPanelsAndTransitionOverlays(-1, booleanArgument2);
         MouseWheelInput.performAction0671(-1, booleanArgument2);
         int integerLocal1 = 36 / ((-24 - byteArgument1) / 53);
     }
@@ -200,7 +200,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         AchievementSubmission.sceneWidgetPart008State0004 = null;
         SceneWidget.mixedSupport099State0001 = null;
         if (byteArgument1 >= -55) {
-          AccountRegistrationPanel.performAction1584(-5, false);
+          AccountRegistrationPanel.drawClientPanelsAndOverlaysWithIntegerArgument(-5, false);
         }
     }
 
@@ -306,7 +306,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
 
     public static void clearStaticReferences(boolean booleanArgument1) {
         if (!booleanArgument1) {
-          AccountRegistrationPanel.performAction1584(125, true);
+          AccountRegistrationPanel.drawClientPanelsAndOverlaysWithIntegerArgument(125, true);
         }
         stringState0529 = null;
         stringState0528 = null;
@@ -517,7 +517,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
               if (sceneWidgetLocal4.integerState0891 != 0) {
                 TileSpriteRenderer.performAction0244(1, sceneWidgetLocal4, integerLocal1);
               }
-              integerLocal5 = ReturnedShape.computeInteger1429(0, integerLocal1);
+              integerLocal5 = ReturnedShape.getChatChannelVisibility(0, integerLocal1);
               NodeHashTable.sceneWidgetArrayState0004[integerLocal1].rgbSpriteState0070 = AlphaWidgetContainer.rgbSpriteArrayState0010[integerLocal5];
               CachedArchiveSource.sceneWidgetArrayState0002[integerLocal1].stringState0598 = HighscorePlayerNameEntry.stringArrayState0044[integerLocal5];
             }
@@ -527,7 +527,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
           }
           mixedSupport056Local8 = AccountCreationResultPanel.rebuildChatRowsAndFindHoveredMessage((byte) 55, ComponentContainer.integerState0377, integerArgument4, SecondaryNodeHashTable.integerState0540);
           if (mixedSupport056Local8 != null) {
-            StartupArchiveLoadQueue.performAction0193(mixedSupport056Local8, false);
+            StartupArchiveLoadQueue.openChatMessageContextMenu(mixedSupport056Local8, false);
           }
           stringLocal7 = ArchiveRequest.computeString1487(-36);
           if (stringLocal7 != null) {
@@ -631,8 +631,8 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */
-    final static void performAction1584(int integerArgument1, boolean booleanArgument2) {
-        MixedSupport079.performAction1000(-1, booleanArgument2);
+    final static void drawClientPanelsAndOverlaysWithIntegerArgument(int integerArgument1, boolean booleanArgument2) {
+        SocialPromptAndQuickChatSupport.drawLobbyPanelsAndTransitionOverlays(-1, booleanArgument2);
         MouseWheelInput.performAction0671(-1, booleanArgument2);
         int integerLocal1 = 36 / ((-24 - integerArgument1) / 53);
     }

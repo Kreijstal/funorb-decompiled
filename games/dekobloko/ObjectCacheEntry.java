@@ -104,7 +104,7 @@ abstract class ObjectCacheEntry extends DualNode {
             return false;
           }
           longLocal7 = MixedSupport062.correctedCurrentTimeMillis(integerArgument2 + 4);
-          if (MixedSupport126.integerState0792 != 0 &&
+          if (ClientNoticeAndOverlaySupport.integerState0792 != 0 &&
             CheckboxWidget.integerState0150 < 0) {
             renderingSupport001Local9 = (DelayedInboundPacket) (ChatAndSpriteSupport.nodeDequeState0006.beginBackward((byte) -98));
             if (renderingSupport001Local9 != null &&
@@ -138,7 +138,7 @@ abstract class ObjectCacheEntry extends DualNode {
             if (!MenuEffectsAndRankingRequests.pollInboundPacketPayload((byte) 116)) {
               return false;
             }
-            if (MixedSupport126.integerState0792 == 0) {
+            if (ClientNoticeAndOverlaySupport.integerState0792 == 0) {
               GuestPlayConfirmationForm.integerState0438 = LobbyAssetsAndLogoEffects.integerState0051;
               LobbyAssetsAndLogoEffects.integerState0051 = ComponentContainer.integerState0378;
               ComponentContainer.integerState0378 = HashNode.integerState0070;
@@ -146,7 +146,7 @@ abstract class ObjectCacheEntry extends DualNode {
               CheckboxWidget.integerState0150 = -1;
               return true;
             }
-            integerLocal10 = MixedSupport126.integerState0792;
+            integerLocal10 = ClientNoticeAndOverlaySupport.integerState0792;
             if (0.0 != MixedSupport100.doubleState0002) {
               integerLocal10 = (int)((double)integerLocal10 + AbstractSprite.randomState0002.nextGaussian() * MixedSupport100.doubleState0002);
               if (integerLocal10 < 0) {

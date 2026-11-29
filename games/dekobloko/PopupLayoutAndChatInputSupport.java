@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport139 {
+final class PopupLayoutAndChatInputSupport {
     static String stringState0593;
     static PlayerNamePrompt sceneWidgetPart004State0001;
     static int integerState0855;
@@ -11,7 +11,7 @@ final class MixedSupport139 {
     static String stringState0594;
     static PcmStreamMixer pcmStreamMixerState0005;
 
-    final static boolean computeBoolean1724(byte byteArgument1) {
+    final static boolean tryAcquireChatSendSlot(byte byteArgument1) {
         long longLocal1;
         long longLocal2;
         int integerLocal3;
@@ -47,7 +47,7 @@ final class MixedSupport139 {
         return true;
     }
 
-    final static DefaultTextWidgetRenderer computeMixedSupport0011725(int integerArgument1) {
+    final static DefaultTextWidgetRenderer getDefaultTextWidgetRenderer(int integerArgument1) {
         if (integerArgument1 == 1424) {
           if (null == QuickChatPhraseArchive.mixedSupport001State0001) {
             QuickChatPhraseArchive.mixedSupport001State0001 = new DefaultTextWidgetRenderer(InterfaceSpriteThemeBuilder.bitmapFontState0006, 20, 0, 0, 0, 11579568, -1, 0, 0, InterfaceSpriteThemeBuilder.bitmapFontState0006.integerState0518, -1, 2147483647, true);
@@ -68,7 +68,7 @@ final class MixedSupport139 {
         }
     }
 
-    final static int computeInteger1726(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final static int fitPopupHorizontally(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         if (!(SoftwareRaster.integerState0285 < integerArgument3 + integerArgument4)) {
           return integerArgument4;
         }
@@ -78,7 +78,7 @@ final class MixedSupport139 {
         if (integerArgument2 == -18265) {
           return SoftwareRaster.integerState0285 - integerArgument3;
         }
-        MixedSupport139.computeInteger1726(-78, -105, 117, -8);
+        PopupLayoutAndChatInputSupport.fitPopupHorizontally(-78, -105, 117, -8);
         return SoftwareRaster.integerState0285 - integerArgument3;
     }
 

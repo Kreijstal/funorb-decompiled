@@ -31,7 +31,7 @@ final class ContactListState {
         DualNode dualNodeLocal3;
         try {
           RegistrationAgreementPane.integerState0502 = 0;
-          MixedSupport033.stringState0159 = null;
+          GameMenuAndAccountSupport.stringState0159 = null;
           MixedSupport029.integerState0182 = 0;
           RichTextWidget.nodeDequeState0027.clear(111);
           CipherPacketBuffer.nodeDequeState0033.clear(117);

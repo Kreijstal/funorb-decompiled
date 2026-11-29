@@ -13,7 +13,7 @@ final class AchievementPopupEntry extends HashNode {
         if (integerArgument1 != 480) {
           return 53;
         }
-        return DisplayModeController.integerState0700 - RenderingSupport003.integerState0251;
+        return DisplayModeController.integerState0700 - SoundAndChatReportSupport.integerState0251;
     }
 
     public static void clearStaticReferences(byte byteArgument1) {

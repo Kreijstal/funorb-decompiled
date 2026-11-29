@@ -83,7 +83,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return;
           }
           stackIntegerLocal4 = 114;
-          LoginCredentialPayload.performAction0540(stackIntegerLocal4, sceneWidgetPart013Argument1, sceneWidgetPart013Local1);
+          LoginCredentialPayload.insertNodeBeforeWithIntegerArgument(stackIntegerLocal4, sceneWidgetPart013Argument1, sceneWidgetPart013Local1);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
           caughtExceptionLocal8 = caughtParameterLocal9;

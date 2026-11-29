@@ -128,7 +128,7 @@ final class VerticalScrollPane extends SceneWidget {
     final static RgbSprite buildFirstDecodedRgbSprite(byte byteArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        int integerLocal3 = MixedSupport123.integerArrayState0208[0] * MixedSupport052.integerArrayState0054[0];
+        int integerLocal3 = ClientNoticeAndTextTables.integerArrayState0208[0] * MixedSupport052.integerArrayState0054[0];
         byte[] byteArrayLocal4 = TabbedPane.byteArrayArrayState0008[0];
         int[] integerArrayLocal5 = new int[integerLocal3];
         int integerLocal6;
@@ -136,7 +136,7 @@ final class VerticalScrollPane extends SceneWidget {
           integerArrayLocal5[integerLocal1] = GrowableIntArray.integerArrayState0152[PlayerBoardUpdateQueue.bitwiseAnd(255, (int) byteArrayLocal4[integerLocal1])];
         }
         integerLocal6 = -8 % ((byteArgument1 + 40) / 42);
-        RgbSprite rgbSpriteLocal7 = new RgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[0], MenuEffectsAndRankingRequests.integerArrayState0047[0], MixedSupport123.integerArrayState0208[0], MixedSupport052.integerArrayState0054[0], integerArrayLocal5);
+        RgbSprite rgbSpriteLocal7 = new RgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[0], MenuEffectsAndRankingRequests.integerArrayState0047[0], ClientNoticeAndTextTables.integerArrayState0208[0], MixedSupport052.integerArrayState0054[0], integerArrayLocal5);
         AppletSessionCookie.clearSpriteDecodeBuffers(127);
         return rgbSpriteLocal7;
     }
@@ -205,7 +205,7 @@ final class VerticalScrollPane extends SceneWidget {
               if (MenuAndChatPrivacySupport.containsCurrentPassword(integerArgument2 ^ 2049, stringLocal4)) {
                 stringLocal12 = (String) null;
                 stringLocal11 = (String) null;
-                ContentTransitionDialog.addLocalChatMessage((String) null, (String) null, MixedSupport145.stringState0608, (byte) 90, 2, 0);
+                ContentTransitionDialog.addLocalChatMessage((String) null, (String) null, TooltipAndAccountSupport.stringState0608, (byte) 90, 2, 0);
                 stringLocal14 = (String) null;
                 stringLocal13 = (String) null;
                 ContentTransitionDialog.addLocalChatMessage((String) null, (String) null, GameConnectionStage.stringState0571, (byte) 69, 2, 0);
@@ -216,8 +216,8 @@ final class VerticalScrollPane extends SceneWidget {
                   null != AccountValidationResult.sceneWidgetPart013State0001) {
                   integerLocal5 = 1;
                 }
-                if (ReturnedShape.computeInteger1429(0, integerLocal5) == 2) {
-                  MixedSupport031.setChatChannelVisibility(integerLocal5, integerArgument3, 1, (byte) 71);
+                if (ReturnedShape.getChatChannelVisibility(0, integerLocal5) == 2) {
+                  ChatVisibilityAndOptionSupport.setChatChannelVisibility(integerLocal5, integerArgument3, 1, (byte) 71);
                 }
                 UiComponent.performAction0208(integerArgument1, (byte) -85, TextHotspotBounds.integerState0585, MixedSupport029.stringState0149, -1, stringLocal4);
                 BufferedSocket.performAction1371((byte) 94);
@@ -271,8 +271,8 @@ final class VerticalScrollPane extends SceneWidget {
               }
               if (null != AccountValidationResult.sceneWidgetPart013State0001) {
                 if (KeyboardEventState.booleanState0224 &&
-                  null != MixedSupport033.stringState0158) {
-                  stringLocal30 = "[" + MixedSupport033.stringState0158 + "] ";
+                  null != GameMenuAndAccountSupport.stringState0158) {
+                  stringLocal30 = "[" + GameMenuAndAccountSupport.stringState0158 + "] ";
                 } else {
                   stringLocal30 = "[" + NodeHashTableIterator.substituteIndexedPlaceholders(125, BoundedRandomAccessFile.stringState0232, new String[]{AccountValidationResult.sceneWidgetPart013State0001.stringState0585}) + "] ";
                 }

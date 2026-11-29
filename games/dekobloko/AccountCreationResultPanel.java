@@ -305,7 +305,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           integerLocal8 = 0;
           if (!RasterStateSnapshot.booleanState0221 &&
             integerLocal3 < ComponentContainer.integerState0376) {
-            integerLocal10 = ReturnedShape.computeInteger1429(0, mixedSupport056Local7.integerState0290);
+            integerLocal10 = ReturnedShape.getChatChannelVisibility(0, mixedSupport056Local7.integerState0290);
             if (mixedSupport056Local7.getChatMessageVisibilityLevel((byte) 94) >= integerLocal10 && (mixedSupport056Local7.booleanState0070 ||
               !MixedSupport062.isIgnoredPlayerName(mixedSupport056Local7.stringState0238, (byte) -118))) {
               integerLocal8 = 1;

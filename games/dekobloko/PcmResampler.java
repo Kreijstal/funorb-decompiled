@@ -178,7 +178,7 @@ final class PcmResampler {
             return stackStringLocal6;
           }
           if (integerArgument2 == 7) {
-            stackStringLocal7 = NodeHashTableIterator.substituteIndexedPlaceholders(123, MixedSupport033.stringState0160, new String[]{stringArgument1});
+            stackStringLocal7 = NodeHashTableIterator.substituteIndexedPlaceholders(123, GameMenuAndAccountSupport.stringState0160, new String[]{stringArgument1});
             return stackStringLocal7;
           }
           if (integerArgument2 == 8) {

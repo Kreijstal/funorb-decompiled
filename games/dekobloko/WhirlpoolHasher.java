@@ -297,8 +297,8 @@ final class WhirlpoolHasher {
         if (byteArgument1 < 85) {
           return (String) null;
         }
-        if (MixedSupport025.uiComponentPart013State0001 != null) {
-          stringLocal1 = MixedSupport025.uiComponentPart013State0001.getAccountIdentifier(80);
+        if (LoginAndBoardViewState.uiComponentPart013State0001 != null) {
+          stringLocal1 = LoginAndBoardViewState.uiComponentPart013State0001.getAccountIdentifier(80);
         }
         if (stringLocal1.length() == 0) {
           stringLocal1 = ProxyAuthenticationRequiredException.computeString0337((byte) 122);

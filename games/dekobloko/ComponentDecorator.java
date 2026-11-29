@@ -328,12 +328,12 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
             } else {
               LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.stringState0598 = SoftwareFramebuffer.stringState0616;
             }
-            ProgressMessageDialog.performAction0591(LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0108, true);
+            ProgressMessageDialog.resetWidgetVerticalLayout(LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0108, true);
             frameRemainderLocal36 = (integerLocal33 != 0);
           }
           if (frameRemainderLocal36) {
             ValidationStatus.sceneWidgetState0112.booleanState0212 = true;
-            EmailValidationError.sceneWidgetState0060.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(98, LobbyRoomRow.stringState0587, new String[]{MixedSupport033.stringState0159});
+            EmailValidationError.sceneWidgetState0060.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(98, LobbyRoomRow.stringState0587, new String[]{GameMenuAndAccountSupport.stringState0159});
             LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.stringState0598 = null;
             objectLocal20 = null;
             sceneWidgetPart014Local21 = (LobbyContactRow) (nodeDequeLocal18.beginBackward((byte) -108));
@@ -360,7 +360,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                   if (sceneWidgetPart014Local21.stringState0604 == null) {
                     integerLocal24 = 13369344;
                     integerLocal25 = 16737894;
-                  } else if (MixedSupport033.stringState0159 == sceneWidgetPart014Local21.stringState0604) {
+                  } else if (GameMenuAndAccountSupport.stringState0159 == sceneWidgetPart014Local21.stringState0604) {
                     integerLocal24 = 52224;
                     integerLocal25 = 6750054;
                   } else {
@@ -447,13 +447,13 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                 stackObjectLocal12 = LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0106;
               }
               if (((SceneWidget) (stackObjectLocal12)).integerState0891 != 0) {
-                MixedSupport139.sceneWidgetPart004State0001 = new PlayerNamePrompt(LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0892, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0886, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0896, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0915, LocalPlayerAndMenuState.stringState0213, MixedSupport005.sceneWidgetState0002, StrongObjectCacheEntry.sceneWidgetState0125, StrongObjectCacheEntry.sceneWidgetState0125);
+                PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001 = new PlayerNamePrompt(LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0892, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0886, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0896, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0915, LocalPlayerAndMenuState.stringState0213, RootInterfaceState.sceneWidgetState0002, StrongObjectCacheEntry.sceneWidgetState0125, StrongObjectCacheEntry.sceneWidgetState0125);
                 ArchiveProvider.integerState0555 = 0;
               }
               if (LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0891 == 0) {
                 break;
               }
-              MixedSupport139.sceneWidgetPart004State0001 = new PlayerNamePrompt(LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0892, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0886, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0896, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0915, ClientNoticeAndMenuFrameState.stringState0180, MixedSupport005.sceneWidgetState0002, StrongObjectCacheEntry.sceneWidgetState0125, StrongObjectCacheEntry.sceneWidgetState0125);
+              PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001 = new PlayerNamePrompt(LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0892, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0886, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0896, LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0915, ClientNoticeAndMenuFrameState.stringState0180, RootInterfaceState.sceneWidgetState0002, StrongObjectCacheEntry.sceneWidgetState0125, StrongObjectCacheEntry.sceneWidgetState0125);
               ArchiveProvider.integerState0555 = 1;
               break;
             }

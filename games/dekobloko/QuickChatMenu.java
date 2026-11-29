@@ -47,14 +47,14 @@ final class QuickChatMenu extends SceneWidget {
                 null != AccountValidationResult.sceneWidgetPart013State0001) {
                 integerLocal3 = 1;
               }
-              if (ReturnedShape.computeInteger1429(0, integerLocal3) == 2) {
-                MixedSupport031.setChatChannelVisibility(integerLocal3, integerArgument1, 1, (byte) 123);
+              if (ReturnedShape.getChatChannelVisibility(0, integerLocal3) == 2) {
+                ChatVisibilityAndOptionSupport.setChatChannelVisibility(integerLocal3, integerArgument1, 1, (byte) 123);
               }
               stringLocal5 = (String) null;
               UiComponent.performAction0208(integerArgument4, (byte) -85, TextHotspotBounds.integerState0585, MixedSupport029.stringState0149, integerLocal2, (String) null);
               AccountDialogAndChatSupport.performAction1405(LoginCredentialPayload.longState0017, MixedSupport029.stringState0149, -94, TextHotspotBounds.integerState0585, integerLocal2);
               PlayerContextMenu.performAction1230(false);
-              LocalPlayerAndMenuState.performAction0601((byte) 11);
+              LocalPlayerAndMenuState.resetChatRateLimiter((byte) 11);
             } else {
               NineSliceSprite.createQuickChatHelpPanel(8);
               PlayerContextMenu.performAction1230(false);
@@ -231,7 +231,7 @@ final class QuickChatMenu extends SceneWidget {
         this.setExpansionTicks((byte) 67, 12);
     }
 
-    final static boolean computeBoolean0711(int integerArgument1, int integerArgument2, int integerArgument3, byte byteArgument4) {
+    final static boolean handleLobbyOverlayInput(int integerArgument1, int integerArgument2, int integerArgument3, byte byteArgument4) {
         if (byteArgument4 != 69) {
           return true;
         }
@@ -249,7 +249,7 @@ final class QuickChatMenu extends SceneWidget {
         if (LobbyRoomRow.dispatchPlayerNamePromptKey((byte) 119)) {
           return true;
         }
-        if (!MixedSupport110.computeBoolean1458(integerArgument2, integerArgument1, (byte) 10, integerArgument3)) {
+        if (!ChatInputAndFrameSupport.handleChatTextInput(integerArgument2, integerArgument1, (byte) 10, integerArgument3)) {
           return false;
         }
         return true;
