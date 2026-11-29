@@ -1368,7 +1368,7 @@ final class ChessScreenController {
                     }
                   }
                   if (this.field_e.isLeftPressed(param1 ^ -99)) {
-                    CacheEntry.d((byte) -104);
+                    CacheEntry.decreaseMasterVolume((byte) -104);
                   }
                   if (this.field_e.isRightPressed(97)) {
                     AudioAndLogoMaterialSupport.increaseMasterVolume((byte) 27);

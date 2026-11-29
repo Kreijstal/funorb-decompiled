@@ -8,7 +8,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static FieldValidationResult field_a;
     static String field_c;
 
-    public static void a(int param0) {
+    public static void clearValidationAndQuickChatReferences(int param0) {
         field_c = null;
         field_b = null;
         field_a = null;

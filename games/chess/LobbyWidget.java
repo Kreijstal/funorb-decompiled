@@ -530,7 +530,7 @@ class LobbyWidget extends LobbyWidgetNode {
         return this.measureContentWidth(2147483647, -66);
     }
 
-    final static boolean g(int param0) {
+    final static boolean isFirstReflectionCheckReady(int param0) {
         int var2 = 0;
         ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
@@ -651,7 +651,7 @@ class LobbyWidget extends LobbyWidgetNode {
         int var7Lifetime3;
         var14 = Chess.field_G;
         if (param5 <= 113) {
-          LobbyWidget.g(-55);
+          LobbyWidget.isFirstReflectionCheckReady(-55);
         }
         if (this.field_E > 0) {
           var7 = -(-this.field_E >> 2);

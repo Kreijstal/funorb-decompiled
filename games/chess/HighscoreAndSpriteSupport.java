@@ -8,7 +8,7 @@ final class HighscoreAndSpriteSupport extends IntrusiveNode {
     static boolean field_l;
 
     final static void requestDisplayResetIfNeeded(int param0) {
-        if (!ClientDisplaySupport.a(true)) {
+        if (!ClientDisplaySupport.isNoticeDisplayActive(true)) {
           return;
         }
         int var1 = 79 / ((-32 - param0) / 61);
@@ -31,7 +31,7 @@ final class HighscoreAndSpriteSupport extends IntrusiveNode {
           if (!param2) {
             HighscoreAndSpriteSupport.createSolidNineSliceFrame(-88, -113, -21, (byte) -38);
           }
-          stackIn_6_0 = MusicPatchEnvelope.a(-15326);
+          stackIn_6_0 = MusicPatchEnvelope.buildDecodedIndexedSpriteFrames(-15326);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

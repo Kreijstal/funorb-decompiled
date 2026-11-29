@@ -235,7 +235,7 @@ final class QuickChatMenu extends LobbyWidget {
               IsaacCipher.writeLobbyChatPacket(9822, ChatAndSpriteState.field_g, FullscreenNoticeType.field_c, param1, var5, (String) null);
               BufferedSocket.queueQuickChatPhraseToSend(FullscreenNoticeType.field_c, ChatAndSpriteState.field_g, (byte) -54, var5, TextHotspotBounds.field_p);
               ChatAndFontSupport.closeQuickChatMenu(param0 ^ 24);
-              DialogMessagePane.h((byte) -120);
+              DialogMessagePane.resetChatThrottleTimer((byte) -120);
             }
           }
         }

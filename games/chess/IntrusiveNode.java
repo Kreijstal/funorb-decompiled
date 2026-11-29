@@ -12,7 +12,7 @@ class IntrusiveNode {
     static String[] field_i;
     static IndexedSprite field_g;
 
-    public static void a(byte param0) {
+    public static void clearIntrusiveNodeSupportReferences(byte param0) {
         field_g = null;
         field_d = null;
         if (param0 <= -85) {

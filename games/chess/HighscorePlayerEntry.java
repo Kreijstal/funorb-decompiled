@@ -82,7 +82,7 @@ final class HighscorePlayerEntry {
     final static void shutdownAppletClient(int param0) {
         SpriteDecodeAndDisplaySupport.exitFullscreen(true);
         if (DirectByteStorage.field_h != null) {
-          IntrusiveNodeHashTable.a(DirectByteStorage.field_h, (byte) -114);
+          IntrusiveNodeHashTable.detachCanvasInputListeners(DirectByteStorage.field_h, (byte) -114);
         }
         MouseInputHandler.clearGlobalKeyboardInputHandler(76);
         if (param0 != -25220) {

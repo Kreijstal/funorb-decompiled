@@ -80,13 +80,13 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static String d(byte param0) {
+    final static String getTooltipTextAfterHoverDelay(byte param0) {
         if (!ChessBoardState.field_e && FrameAndChatAssets.field_f <= LobbyWidgetNode.field_u &&
           !(LobbyWidgetNode.field_u >= FrameAndChatAssets.field_f + MarkerSliderRenderer.field_n)) {
           return BoundedRandomAccessFile.field_j;
         }
         if (param0 != 60) {
-          BufferedRandomAccessFile.d((byte) 67);
+          BufferedRandomAccessFile.getTooltipTextAfterHoverDelay((byte) 67);
           return null;
         }
         return null;

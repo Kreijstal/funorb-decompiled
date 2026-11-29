@@ -20,7 +20,7 @@ final class AccountRequestText {
         this(param0, false);
     }
 
-    public static void b(int param0) {
+    public static void clearAccountRequestSupportText(int param0) {
         if (param0 < 124) {
           AccountRequestText.updateLobbyTabsAndTableActions(true, -55, (byte) 15, true);
         }
@@ -140,7 +140,7 @@ final class AccountRequestText {
                   StartupArchiveAndPanelStyle.field_d[var13] = false;
                   var13++;
                 }
-                SpriteDecodeAndDisplaySupport.a(-1, -43, 0, -1, LobbySessionSupport.field_e, -1, LobbySelectionState.field_d, true);
+                SpriteDecodeAndDisplaySupport.searchAllowedGameOptions(-1, -43, 0, -1, LobbySessionSupport.field_e, -1, LobbySelectionState.field_d, true);
                 if (!(2 > TypeZeroEncodedNameCredentials.field_t) &&
                   ScrollableLobbyPane.field_Jb[12]) {
                   MatchPointerControl.field_g = true;
@@ -219,7 +219,7 @@ final class AccountRequestText {
             }
             if (ChessScreenController.field_g.field_L != 0) {
               if (!ClientClockAndDisplaySupport.field_b) {
-                NetworkArchiveRequest.a((byte) 81, param1);
+                NetworkArchiveRequest.writeLobbyMatchFilters((byte) 81, param1);
               } else {
                 QuickChatMenuSupport.a((byte) 72, param1);
               }

@@ -153,7 +153,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         return var3;
     }
 
-    public static void a(int param0) {
+    public static void clearKeyboardInputSupportReferences(int param0) {
         field_b = null;
         if (param0 != 0) {
           QuickChatCategoryDefinition var2 = (QuickChatCategoryDefinition) null;

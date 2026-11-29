@@ -54,7 +54,7 @@ final class ClientErrorAndIgnoreListSupport {
               }
               var3 = var3 + param2;
             }
-            AccountRegistrationPanel.a(var3, 26613);
+            AccountRegistrationPanel.printClientError(var3, 26613);
             var7 = DraggableWidgetContainer.replaceAllOccurrences(var3, 0, "%3a", ":");
             var8 = DraggableWidgetContainer.replaceAllOccurrences(var7, param1 + 77, "%40", "@");
             var9 = DraggableWidgetContainer.replaceAllOccurrences(var8, 0, "%26", "&");

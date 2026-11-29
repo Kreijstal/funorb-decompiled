@@ -57,7 +57,7 @@ final class GameConnectionStage {
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearGameConnectionStageReferences(byte param0) {
         if (param0 == 77) {
           field_h = null;
           field_f = null;

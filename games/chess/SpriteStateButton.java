@@ -16,7 +16,7 @@ final class SpriteStateButton extends MatchPointerControl {
     private String field_w;
     static int field_y;
 
-    private final boolean c(byte param0) {
+    private final boolean isSpriteButtonPressActive(byte param0) {
         int var2 = 69 / ((-53 - param0) / 44);
         if (!this.containsPointer((byte) -9)) {
           return false;
@@ -74,13 +74,13 @@ final class SpriteStateButton extends MatchPointerControl {
         if (this.field_d) {
           this.field_q = NamedSpriteAndAccountUiSupport.field_b;
           if (!this.field_s) {
-            if (!this.c((byte) -126)) {
+            if (!this.isSpriteButtonPressActive((byte) -126)) {
               this.field_d = false;
             } else {
               this.field_d = true;
             }
           } else {
-            if (this.c((byte) 121)) {
+            if (this.isSpriteButtonPressActive((byte) 121)) {
               stackIn_55_1 = !(this.field_d);
               this.field_d = stackIn_55_1;
             }
@@ -90,13 +90,13 @@ final class SpriteStateButton extends MatchPointerControl {
           if (!this.containsPointer((byte) -9)) {
             this.field_q = TextLineMetrics.field_c;
             if (!this.field_s) {
-              if (!this.c((byte) -126)) {
+              if (!this.isSpriteButtonPressActive((byte) -126)) {
                 this.field_d = false;
               } else {
                 this.field_d = true;
               }
             } else {
-              if (this.c((byte) 121)) {
+              if (this.isSpriteButtonPressActive((byte) 121)) {
                 stackIn_36_1 = !(this.field_d);
                 this.field_d = stackIn_36_1;
               }
@@ -105,7 +105,7 @@ final class SpriteStateButton extends MatchPointerControl {
             if (ChatColorAndFrameSupport.field_f == 1) {
               this.field_q = NamedSpriteAndAccountUiSupport.field_b;
               if (!this.field_s) {
-                if (!this.c((byte) -126)) {
+                if (!this.isSpriteButtonPressActive((byte) -126)) {
                   this.field_d = false;
                 } else {
                   this.field_d = true;
@@ -113,7 +113,7 @@ final class SpriteStateButton extends MatchPointerControl {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (this.c((byte) 121)) {
+                if (this.isSpriteButtonPressActive((byte) 121)) {
                   stackIn_8_1 = !(this.field_d);
                   this.field_d = stackIn_8_1;
                 }
@@ -126,13 +126,13 @@ final class SpriteStateButton extends MatchPointerControl {
             if (decompiledFrameRemainder0) {
               this.field_q = AccountResultAndMouseInputState.field_a;
               if (!this.field_s) {
-                if (!this.c((byte) -126)) {
+                if (!this.isSpriteButtonPressActive((byte) -126)) {
                   this.field_d = false;
                 } else {
                   this.field_d = true;
                 }
               } else {
-                if (this.c((byte) 121)) {
+                if (this.isSpriteButtonPressActive((byte) 121)) {
                   stackIn_72_1 = !(this.field_d);
                   this.field_d = stackIn_72_1;
                 }

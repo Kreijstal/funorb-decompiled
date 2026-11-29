@@ -11,7 +11,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     static String field_Q;
     static String field_N;
 
-    public static void j(int param0) {
+    public static void clearAlphaContainerSupportText(int param0) {
         field_N = null;
         field_P = null;
         field_Q = null;

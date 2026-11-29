@@ -100,7 +100,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         return ProxyAuthenticationRequiredException.field_a;
     }
 
-    public static void h(int param0) {
+    public static void clearBirthDateSupportText(int param0) {
         if (param0 != 1) {
           BirthDateValidator.openGameResourceArchive(94, (byte) 26);
           field_k = null;

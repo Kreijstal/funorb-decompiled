@@ -80,7 +80,7 @@ final class LobbyRosterAndInterfaceSupport {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearLobbyRosterAndInterfaceReferences(byte param0) {
         try {
           field_b = null;
           field_f = null;

@@ -68,7 +68,7 @@ final class TextLineMetrics {
 
     final static void closeLobbyInputOverlays(int param0) {
         ContextMenuOverlayState.closeLobbyContextMenu(param0 - 393711775);
-        PendingAccountFlagQuery.a(param0 ^ 16777215);
+        PendingAccountFlagQuery.clearContactNamePrompt(param0 ^ 16777215);
         GzipInflater.field_h = null;
         ChatAndFontSupport.closeQuickChatMenu(param0);
     }

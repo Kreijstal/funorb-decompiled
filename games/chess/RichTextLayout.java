@@ -349,7 +349,7 @@ final class RichTextLayout extends TextLayout {
             ContextMenuOverlayState.closeLobbyContextMenu(-393711775);
             param2 = false;
           }
-          WidgetAppearance.a(param2, 3, param4);
+          WidgetAppearance.processContactNamePrompt(param2, 3, param4);
           QuickChatCategoryCache.processReportPlayerPanel(param2, param6, 4239);
           param2 = false;
         }

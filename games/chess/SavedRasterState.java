@@ -30,7 +30,7 @@ final class SavedRasterState extends IntrusiveNode {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearRasterSupportReferences(int param0) {
         field_m = null;
         field_s = null;
         if (param0 != 1187598372) {
@@ -83,7 +83,7 @@ final class SavedRasterState extends IntrusiveNode {
           while (true) {
             if (var5_int >= FullscreenStatusDialog.field_eb.length) {
               if (param2 != 1187598372) {
-                SavedRasterState.a(104);
+                SavedRasterState.clearRasterSupportReferences(104);
               }
               return;
             }

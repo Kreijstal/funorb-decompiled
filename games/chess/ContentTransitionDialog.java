@@ -252,7 +252,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
     }
 
-    final static void a(PcmSampleStream param0, boolean param1) {
+    final static void queueAudioEffectStream(PcmSampleStream param0, boolean param1) {
         if (!param1) {
           return;
         }

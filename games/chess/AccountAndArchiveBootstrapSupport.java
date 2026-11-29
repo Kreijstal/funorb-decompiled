@@ -20,7 +20,7 @@ final class AccountAndArchiveBootstrapSupport {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearAccountBootstrapResources(int param0) {
         if (param0 <= -96) {
           field_a = null;
           field_c = null;
@@ -202,7 +202,7 @@ final class AccountAndArchiveBootstrapSupport {
         if (param0) {
           return;
         }
-        WhirlpoolHasher.a(true);
+        WhirlpoolHasher.openRootQuickChatMenu(true);
     }
 
     static {

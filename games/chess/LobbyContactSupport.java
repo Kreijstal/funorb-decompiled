@@ -135,7 +135,7 @@ final class LobbyContactSupport {
         }
     }
 
-    public static void c(byte param0) {
+    public static void clearContactSupportResources(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {

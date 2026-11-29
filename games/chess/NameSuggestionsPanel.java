@@ -396,7 +396,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 for (var17_int = 0; var7 > var17_int; var17_int++) {
                   StartupArchiveAndPanelStyle.field_d[var17_int] = false;
                 }
-                SpriteDecodeAndDisplaySupport.a(var9, -78, 0, -1, var7, -1, param0, param1);
+                SpriteDecodeAndDisplaySupport.searchAllowedGameOptions(var9, -78, 0, -1, var7, -1, param0, param1);
                 if (TypeZeroEncodedNameCredentials.field_t >= 2 &&
                   ScrollableLobbyPane.field_Jb[12]) {
                   MatchPointerControl.field_g = true;

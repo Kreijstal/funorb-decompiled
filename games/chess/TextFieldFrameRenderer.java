@@ -18,7 +18,7 @@ class TextFieldFrameRenderer extends DefaultTextWidgetRenderer {
     static boolean field_x;
     private static int[][] field_D;
 
-    public static void b(boolean param0) {
+    public static void clearTextFieldAndHighscoreResources(boolean param0) {
         field_B = null;
         field_G = null;
         field_z = (int[][][]) null;
@@ -41,7 +41,7 @@ class TextFieldFrameRenderer extends DefaultTextWidgetRenderer {
     public final void paintWidget(byte param0, int param1, int param2, boolean param3, UiWidget param4) {
         try {
           if (param0 <= 58) {
-            TextFieldFrameRenderer.b(false);
+            TextFieldFrameRenderer.clearTextFieldAndHighscoreResources(false);
           }
           if (param3) {
             AwtRasterBuffer.drawBeveledBorder(param4.field_r + param2, param4.field_C, param4.field_y, (byte) 120, param4.field_u + param1);

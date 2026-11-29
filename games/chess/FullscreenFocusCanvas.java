@@ -127,7 +127,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    public static void a(int param0) {
+    public static void clearFullscreenCanvasResources(int param0) {
         field_e = null;
         field_i = null;
         field_k = null;

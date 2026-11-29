@@ -189,7 +189,7 @@ final class ChessMatchSession {
           this.advanceMatchMoveCounters(true, 1);
         }
         if (!this.field_b) {
-          RoundedTextButton.a(this.field_l, -16773121 & this.field_t.field_f[param0], this.field_t.field_f[this.field_t.getSelectedSquare(0)] & -16773121, 3);
+          RoundedTextButton.playChessMoveAudio(this.field_l, -16773121 & this.field_t.field_f[param0], this.field_t.field_f[this.field_t.getSelectedSquare(0)] & -16773121, 3);
           this.field_t.applyMove((byte) 19, this.field_l, this.field_t.getSelectedSquare(0), param0);
           this.field_l = 0;
           stackIn_7_1 = this.field_B;

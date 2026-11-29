@@ -116,7 +116,7 @@ final class IntrusiveNodeHashTable {
         return null;
     }
 
-    final static void a(java.awt.Canvas param0, byte param1) {
+    final static void detachCanvasInputListeners(java.awt.Canvas param0, byte param1) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -200,7 +200,7 @@ final class IntrusiveNodeHashTable {
           return;
         }
         java.awt.Canvas var2 = (java.awt.Canvas) null;
-        IntrusiveNodeHashTable.a((java.awt.Canvas) null, (byte) 34);
+        IntrusiveNodeHashTable.detachCanvasInputListeners((java.awt.Canvas) null, (byte) 34);
     }
 
     final IntrusiveNode first(boolean param0) {

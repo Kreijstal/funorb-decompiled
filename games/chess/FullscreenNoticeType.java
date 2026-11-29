@@ -26,7 +26,7 @@ final class FullscreenNoticeType {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearFullscreenNoticeReferences(int param0) {
         field_d = null;
         field_b = null;
         field_f = null;

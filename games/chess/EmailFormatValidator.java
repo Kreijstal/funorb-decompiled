@@ -8,7 +8,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     static boolean field_l;
     static long field_m;
 
-    public static void i(int param0) {
+    public static void clearEmailValidatorSupportReferences(int param0) {
         if (param0 != -19374) {
           ResourceArchive var2 = (ResourceArchive) null;
           EmailFormatValidator.decodeSpriteSheetFromArchive(-38, -11, (ResourceArchive) null, (byte) -109);

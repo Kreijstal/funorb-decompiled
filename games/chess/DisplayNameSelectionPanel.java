@@ -197,7 +197,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         FieldValidatorProvider var7 = null;
         try {
           if (this.field_P == param0) {
-            UiWidget.e(115);
+            UiWidget.openLoginWithoutPrefilledName(115);
           } else {
             if (param0 == this.field_N) {
               this.submitDisplayName(param4 + 24099);

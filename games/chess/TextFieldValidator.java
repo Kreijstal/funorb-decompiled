@@ -26,7 +26,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationMessage(this.field_j.field_v, -9316);
     }
 
-    public static void c(boolean param0) {
+    public static void clearFieldValidatorSupportReferences(boolean param0) {
         field_g = null;
         field_h = null;
         field_i = null;

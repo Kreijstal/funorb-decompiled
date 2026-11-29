@@ -86,7 +86,7 @@ final class LobbyChatMenuState {
             var18.field_b.addContextMenuItemWithIcon((byte) -110, var19, var20, 13);
           }
           if (param2 <= 5) {
-            LobbyChatMenuState.a((byte) 58);
+            LobbyChatMenuState.clearLobbyMenuAndChatReferences((byte) 58);
           }
           if (param0 == 1) {
             var21 = LobbyMenuAndLeaderboardState.field_d;
@@ -136,11 +136,11 @@ final class LobbyChatMenuState {
     final static void showAccountCreationIntroduction(int param0) {
         StatefulWidgetRenderer.field_w.replaceContent(new GuestPlayConfirmationForm(), 83);
         if (param0 < 90) {
-          LobbyChatMenuState.a((byte) -70);
+          LobbyChatMenuState.clearLobbyMenuAndChatReferences((byte) -70);
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearLobbyMenuAndChatReferences(byte param0) {
         field_h = null;
         field_g = null;
         if (param0 == -46) {

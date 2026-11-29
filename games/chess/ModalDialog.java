@@ -210,7 +210,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         return;
     }
 
-    final static int a(int param0, Random param1, int param2) {
+    final static int nextIntBelowBound(int param0, Random param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -224,7 +224,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           if (0 >= param2) {
             throw new IllegalArgumentException();
           }
-          if (ArchiveProvider.a(param2, 14)) {
+          if (ArchiveProvider.hasAtMostOneBitSet(param2, 14)) {
             stackIn_5_0 = (int)((long)param2 * ((long)param1.nextInt() & 4294967295L) >> 32);
             return stackIn_5_0;
           }

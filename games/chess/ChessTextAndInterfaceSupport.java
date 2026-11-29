@@ -567,7 +567,7 @@ final class ChessTextAndInterfaceSupport {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearChessTextAndInterfaceReferences(int param0) {
         try {
           field_b = null;
           field_a = null;

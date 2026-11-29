@@ -183,7 +183,7 @@ final class LobbyTableRow extends LobbyWidget {
         }
     }
 
-    final static void f(byte param0) {
+    final static void markAppletStartupComplete(byte param0) {
         if (param0 != -74) {
           LobbyTableRow.clearDeclaredStaticReferences(-24);
           AccountSessionState.setAppletStartupMarker(ArrayWidgetContainer.getActiveApplet(81), (byte) -12);

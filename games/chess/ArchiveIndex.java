@@ -51,7 +51,7 @@ final class ArchiveIndex {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearArchiveIndexSupportReferences(int param0) {
         field_a = null;
         field_i = null;
         if (param0 <= 81) {
@@ -171,7 +171,7 @@ final class ArchiveIndex {
               this.field_p[this.field_q[var10Lifetime2]] = var17.readInt((byte) -116);
             }
             if (param1 < 35) {
-              ArchiveIndex.a(-43);
+              ArchiveIndex.clearArchiveIndexSupportReferences(-43);
             }
             if (var7 == 0) {
               for (var10Lifetime3 = 0; var10Lifetime3 < this.field_k; var10Lifetime3++) {
@@ -289,7 +289,7 @@ final class ArchiveIndex {
           PasswordLoginCredentials.field_f = DualLinkDeque.normalizeDisplayName(var5, -2);
           TextHotspotBounds.field_p = param1;
           int var4_int = -59 % ((param2 - 54) / 48);
-          WhirlpoolHasher.a(true);
+          WhirlpoolHasher.openRootQuickChatMenu(true);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "lj.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

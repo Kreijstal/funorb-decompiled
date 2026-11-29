@@ -9,7 +9,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     int field_w;
     static String field_v;
 
-    final static void a(byte param0, int param1) {
+    final static void writeLobbyMatchFilters(byte param0, int param1) {
         BitPacketBuffer var2 = null;
         int var3 = 0;
         if (param0 == 81) {
@@ -42,7 +42,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
 
     final int getProgressPercent(int param0) {
         if (param0 <= 51) {
-          NetworkArchiveRequest.a((byte) -115, 18);
+          NetworkArchiveRequest.writeLobbyMatchFilters((byte) -115, 18);
           if (null != this.field_y) {
             return 100 * this.field_y.position / (this.field_y.data.length - this.field_x);
           }

@@ -11,7 +11,7 @@ final class AccountServiceResult {
     static String field_d;
     String message;
 
-    public static void a(int param0) {
+    public static void clearAccountResultText(int param0) {
         field_b = null;
         field_d = null;
         if (param0 != 0) {

@@ -300,7 +300,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void openRootQuickChatMenu(boolean param0) {
         if (!param0) {
           WhirlpoolHasher.clearStaticReferences(43);
         }

@@ -540,7 +540,7 @@ class UiWidget extends IntrusiveNode {
         return false;
     }
 
-    final static void e(int param0) {
+    final static void openLoginWithoutPrefilledName(int param0) {
         LobbyChatMessage.showLoginWithMessage("", (String) null, 0);
         if (param0 < 76) {
           MusicTrack var2 = (MusicTrack) null;
@@ -692,7 +692,7 @@ class UiWidget extends IntrusiveNode {
           }
           break;
         }
-        var5 = BufferedRandomAccessFile.d((byte) 60);
+        var5 = BufferedRandomAccessFile.getTooltipTextAfterHoverDelay((byte) 60);
         if (!param0) {
           UiWidget.clearStaticReferences(118);
         }

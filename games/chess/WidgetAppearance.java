@@ -14,7 +14,7 @@ final class WidgetAppearance {
     private int field_c;
     static String[] field_a;
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void processContactNamePrompt(boolean param0, int param1, int param2) {
         CharSequence var31 = null;
         Object var5 = null;
         String var4 = null;

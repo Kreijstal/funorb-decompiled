@@ -92,7 +92,7 @@ final class MusicPatchNode extends IntrusiveNode {
         return DelayedGamePacket.field_o - LobbyOutputAndQuickChatSupport.field_g;
     }
 
-    public static void a(int param0) {
+    public static void clearMusicNodeAndMenuReferences(int param0) {
         field_m = null;
         if (param0 == 27265) {
           field_I = null;

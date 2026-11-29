@@ -13,7 +13,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     private int field_U;
     private BitmapFont field_Q;
 
-    public static void c(boolean param0) {
+    public static void clearWidgetAndNoticeResources(boolean param0) {
         field_O = null;
         if (param0) {
           LabeledWidgetContainer.pollNoticeMenuSelection(false);

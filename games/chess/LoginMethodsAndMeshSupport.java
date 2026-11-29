@@ -22,7 +22,7 @@ final class LoginMethodsAndMeshSupport {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearLoginContainerAndMenuSprites(boolean param0) {
         field_a = null;
         if (param0) {
           return;

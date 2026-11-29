@@ -10,7 +10,7 @@ final class DirectByteStorage extends ByteStorage {
     static boolean field_f;
     static IndexedSprite field_g;
 
-    public static void a(byte param0) {
+    public static void clearLobbyAssetAndCanvasReferences(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {

@@ -39,7 +39,7 @@ final class ToggleCheckboxWidget extends InteractiveWidget {
             }
             return;
           }
-          ToggleCheckboxWidget.b(false);
+          ToggleCheckboxWidget.clearCheckboxAndClientReferences(false);
           if (SocketConnector.field_e &&
             DequeWidgetContainer.field_D) {
             stackIn_37_0 = -7093;
@@ -58,7 +58,7 @@ final class ToggleCheckboxWidget extends InteractiveWidget {
           }
           return;
         }
-        ToggleCheckboxWidget.b(false);
+        ToggleCheckboxWidget.clearCheckboxAndClientReferences(false);
         if (!SocketConnector.field_e) {
           return;
         }
@@ -75,7 +75,7 @@ final class ToggleCheckboxWidget extends InteractiveWidget {
         super.activateFromInput(param0, param1, param2, param3);
     }
 
-    public static void b(boolean param0) {
+    public static void clearCheckboxAndClientReferences(boolean param0) {
         field_N = null;
         field_Q = null;
         if (param0) {

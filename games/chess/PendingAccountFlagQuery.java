@@ -18,7 +18,7 @@ final class PendingAccountFlagQuery extends IntrusiveNode {
         return null != ClientContextException.field_f ? (LobbyTableRow) (ClientContextException.field_f.get((long)param1, 3000)) : null;
     }
 
-    final static void a(int param0) {
+    final static void clearContactNamePrompt(int param0) {
         if (param0 != 16777215) {
           field_k = 78;
           ContactRosterAndTextSupport.field_a = null;

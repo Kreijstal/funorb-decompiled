@@ -200,7 +200,7 @@ final class ChatAndFontSupport {
         ArchiveLoadingTask.field_g = 0;
     }
 
-    public static void a(int param0) {
+    public static void clearChatAndFontResources(int param0) {
         field_c = null;
         if (param0 == 1) {
           field_f = null;

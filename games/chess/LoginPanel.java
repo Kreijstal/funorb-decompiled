@@ -243,7 +243,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           return;
         }
         try {
-          ContentTransitionDialog.a(PcmSampleStream.createForPlaybackRate(param0, 100, 96), true);
+          ContentTransitionDialog.queueAudioEffectStream(PcmSampleStream.createForPlaybackRate(param0, 100, 96), true);
           int var2_int = -101 % ((param1 + 24) / 39);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "wf.P(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

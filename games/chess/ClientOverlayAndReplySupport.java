@@ -22,12 +22,12 @@ final class ClientOverlayAndReplySupport {
             field_e = (ResourceArchive) null;
           }
           var1 = EditableTextField.field_U;
-          while (LobbyWidget.g(param0 + 2147483639)) {
+          while (LobbyWidget.isFirstReflectionCheckReady(param0 + 2147483639)) {
             var1.writeCipheredByte(8, -65);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            ChessScreenTransitionSupport.a(var1, (byte) 67);
+            ChessScreenTransitionSupport.writeReflectionCheckResults(var1, (byte) 67);
             EditableTextField.field_U.backpatchByteLength(var1.position - var2, -1);
           }
           return;

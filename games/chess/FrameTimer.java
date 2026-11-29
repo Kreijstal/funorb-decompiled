@@ -3149,7 +3149,7 @@ abstract class FrameTimer {
         decompiledBody.run();
     }
 
-    public static void a(int param0) {
+    public static void clearFrameTimerSupportReferences(int param0) {
         try {
           field_a = null;
           field_b = null;

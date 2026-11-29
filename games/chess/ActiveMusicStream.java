@@ -35,7 +35,7 @@ final class ActiveMusicStream extends IntrusiveNode {
         return false;
     }
 
-    public static void a(int param0) {
+    public static void clearActiveMusicStreamSupportReferences(int param0) {
         field_j = null;
         field_l = null;
         if (param0 != -2) {

@@ -124,7 +124,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             return;
           }
           if (this.field_M == param0) {
-            UiWidget.e(param4 ^ -24297);
+            UiWidget.openLoginWithoutPrefilledName(param4 ^ -24297);
             return;
           }
           if (this.field_R == param0) {

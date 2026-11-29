@@ -40,7 +40,7 @@ final class LeaderboardQuery extends IntrusiveNode {
         }
     }
 
-    final static AccountRequestText a(int param0) {
+    final static AccountRequestText getAccountIdentifierRequestText(int param0) {
         if (param0 != -12316) {
           return (AccountRequestText) null;
         }

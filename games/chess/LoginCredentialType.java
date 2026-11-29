@@ -9,7 +9,7 @@ final class LoginCredentialType {
     static int field_b;
 
     final static void selectRandomBackgroundTrack(int param0) {
-        AchievementNotification.setBackgroundMusicTrack(StrongCacheEntry.field_y[ModalDialog.a(28207, TypeZeroEncodedNameCredentials.field_n, StrongCacheEntry.field_y.length)], -102);
+        AchievementNotification.setBackgroundMusicTrack(StrongCacheEntry.field_y[ModalDialog.nextIntBelowBound(28207, TypeZeroEncodedNameCredentials.field_n, StrongCacheEntry.field_y.length)], -102);
         if (param0 < 81) {
           field_a = -35;
         }

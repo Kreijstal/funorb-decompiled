@@ -346,7 +346,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static int h(byte param0) {
+    final static int getKeyboardIdleTicks(byte param0) {
         if (param0 != -16) {
           field_bb = (ScrollableLobbyPane) null;
           return ImageProducerRasterBuffer.field_o;

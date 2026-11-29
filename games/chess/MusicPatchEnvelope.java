@@ -17,7 +17,7 @@ final class MusicPatchEnvelope {
     int field_i;
     static MeshData[] field_c;
 
-    final static IndexedSprite[] a(int param0) {
+    final static IndexedSprite[] buildDecodedIndexedSpriteFrames(int param0) {
         int var2 = 0;
         int var3 = Chess.field_G;
         IndexedSprite[] var1 = new IndexedSprite[SavedRasterState.field_n];
@@ -25,7 +25,7 @@ final class MusicPatchEnvelope {
           var1[var2] = new IndexedSprite(ChessReplayButton.field_p, MouseWheelInput.field_a, FrameAndChatAssets.field_a[var2], FullscreenFocusCanvas.field_c[var2], ArchiveNetworkClient.field_b[var2], SpriteDecodeAndDisplaySupport.field_c[var2], ChatAndSpriteState.field_d[var2], AccountNameAvailabilityValidator.field_r);
         }
         if (param0 != -15326) {
-          MusicPatchEnvelope.a(-33);
+          MusicPatchEnvelope.buildDecodedIndexedSpriteFrames(-33);
         }
         ProgressDialog.clearDecodedSpriteWorkspace(4210752);
         return var1;

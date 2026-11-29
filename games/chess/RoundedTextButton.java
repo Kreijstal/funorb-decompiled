@@ -53,7 +53,7 @@ final class RoundedTextButton extends MatchPointerControl {
         field_t = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void playChessMoveAudio(int param0, int param1, int param2, int param3) {
         int var5;
         var5 = Chess.field_G;
         if (param3 != 3) {

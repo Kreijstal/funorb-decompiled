@@ -61,7 +61,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param1.message;
               if (param1.statusCode == 248) {
                 if (!param0) {
-                  LobbyTableRow.f((byte) -74);
+                  LobbyTableRow.markAppletStartupComplete((byte) -74);
                 }
                 var4 = StatefulWidgetRenderer.field_z;
                 this.field_Jb = true;

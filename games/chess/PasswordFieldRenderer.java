@@ -53,10 +53,10 @@ final class PasswordFieldRenderer extends TextFieldFrameRenderer {
 
     final static RgbSprite[] createBorderedFrameSprites(int param0, int param1, int param2, int param3) {
         if (param1 == 1) {
-          return LobbyAssetsAndRequests.a(param2, 121, param3, 1, param0);
+          return LobbyAssetsAndRequests.createThreeColorFrameSprites(param2, 121, param3, 1, param0);
         }
         field_J = (String) null;
-        return LobbyAssetsAndRequests.a(param2, 121, param3, 1, param0);
+        return LobbyAssetsAndRequests.createThreeColorFrameSprites(param2, 121, param3, 1, param0);
     }
 
     private PasswordFieldRenderer(BitmapFont param0, int param1) {

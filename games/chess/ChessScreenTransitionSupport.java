@@ -9,7 +9,7 @@ final class ChessScreenTransitionSupport {
     static NineSlicePanelSprites field_c;
     static String field_b;
 
-    final static void a(BitPacketBuffer param0, byte param1) {
+    final static void writeReflectionCheckResults(BitPacketBuffer param0, byte param1) {
         try {
           int var5 = 0;
           int var10_int = 0;
@@ -197,7 +197,7 @@ final class ChessScreenTransitionSupport {
             }
             if (param1 != 67) {
               var13 = (BitPacketBuffer) null;
-              ChessScreenTransitionSupport.a((BitPacketBuffer) null, (byte) -43);
+              ChessScreenTransitionSupport.writeReflectionCheckResults((BitPacketBuffer) null, (byte) -43);
             }
             param0.appendCrc32(var4, (byte) -126);
             var18.unlink(-2193);
@@ -234,7 +234,7 @@ final class ChessScreenTransitionSupport {
     final static void drawLobbyOverlays(int param0, boolean param1) {
         if (param0 != 0) {
           BitPacketBuffer var3 = (BitPacketBuffer) null;
-          ChessScreenTransitionSupport.a((BitPacketBuffer) null, (byte) -114);
+          ChessScreenTransitionSupport.writeReflectionCheckResults((BitPacketBuffer) null, (byte) -114);
         }
         if (ReportPlayerPanel.field_Mb != null) {
           MarkerSliderRenderer.drawLobbyTooltip(ReportPlayerPanel.field_Mb, (byte) 85);

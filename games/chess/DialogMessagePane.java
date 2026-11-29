@@ -42,7 +42,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    final static void h(byte param0) {
+    final static void resetChatThrottleTimer(byte param0) {
         LobbyContextMenu.field_Jb = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
         DisplayNameSelectionPanel.field_K = 0;
         if (param0 != -120) {
@@ -50,7 +50,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    public static void a(int param0) {
+    public static void clearDialogMessageResources(int param0) {
         field_M = null;
         if (param0 <= 39) {
           DialogMessagePane.processFullscreenDialogInput((byte) -58);

@@ -64,13 +64,13 @@ final class LobbyAssetsAndRequests {
 
     final static String characterToString(char param0, int param1) {
         if (param1 <= 117) {
-          LobbyAssetsAndRequests.a(28);
+          LobbyAssetsAndRequests.clearLobbyAssetReferences(28);
           return String.valueOf(param0);
         }
         return String.valueOf(param0);
     }
 
-    public static void a(int param0) {
+    public static void clearLobbyAssetReferences(int param0) {
         field_b = null;
         field_c = null;
         field_a = null;
@@ -85,7 +85,7 @@ final class LobbyAssetsAndRequests {
         field_h = null;
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static RgbSprite[] createThreeColorFrameSprites(int param0, int param1, int param2, int param3, int param4) {
         RgbSprite dupTemp$0 = null;
         RgbSprite dupTemp$1 = null;
         RgbSprite[] var6 = new RgbSprite[9];

@@ -122,7 +122,7 @@ final class StripedProgressWidget extends UiWidget {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearProgressAndDisplayResources(int param0) {
         field_D = null;
         field_J = null;
         field_H = null;
@@ -173,7 +173,7 @@ final class StripedProgressWidget extends UiWidget {
         int var8 = 0;
         int var9 = Chess.field_G;
         if (param0 != 8) {
-          StripedProgressWidget.a(-18);
+          StripedProgressWidget.clearProgressAndDisplayResources(-18);
         }
         int var2 = this.field_C >> 1;
         RgbSprite var3 = new RgbSprite(var2, this.field_C);
@@ -212,7 +212,7 @@ final class StripedProgressWidget extends UiWidget {
           param0.writeUnsignedSmart((byte) -127, var4.length);
           param0.position = param0.position + AccountAndMenuSupport.field_c.compress(true, var4.length, 0, var4, param0.data, param0.position);
           if (param2 != 16711422) {
-            StripedProgressWidget.a(-114);
+            StripedProgressWidget.clearProgressAndDisplayResources(-114);
           }
           stackIn_3_0 = -var3_int + param0.position;
           return stackIn_3_0;

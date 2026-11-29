@@ -10,7 +10,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
     static PlatformTaskDispatcher field_l;
     static String field_m;
 
-    public static void h(int param0) {
+    public static void clearAccountValidatorSupportReferences(int param0) {
         field_r = null;
         field_p = null;
         field_n = null;

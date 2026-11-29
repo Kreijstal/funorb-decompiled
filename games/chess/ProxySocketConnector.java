@@ -349,7 +349,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearProxySocketSupportReferences(int param0) {
         field_l = null;
         field_j = null;
         field_i = null;

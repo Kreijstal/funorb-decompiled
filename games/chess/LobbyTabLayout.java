@@ -6,9 +6,9 @@ final class LobbyTabLayout {
     LobbyTabbedPanel field_a;
     static int field_c;
 
-    final static void a(byte param0) {
+    final static void advanceLobbyTabAnimations(byte param0) {
         if (param0 < 21) {
-          LobbyTabLayout.a((byte) -89);
+          LobbyTabLayout.advanceLobbyTabAnimations((byte) -89);
           BufferedSocket.advanceChatPanelTransition(68);
           ArchiveIndex.advanceAccountPanelAnimation((byte) 19);
           return;
@@ -29,7 +29,7 @@ final class LobbyTabLayout {
           ClientErrorAndIgnoreListSupport.field_d.layoutScrollViewportAndFooter(20, 2, LobbyAssetsAndRequests.field_e, 0);
           return;
         }
-        LobbyTabLayout.a((byte) 117);
+        LobbyTabLayout.advanceLobbyTabAnimations((byte) 117);
         ChessMoveRecord.field_c.setWidgetBounds(0, LoginMethodsAndMeshSupport.field_a.field_M, -2147483648, SoundCache.field_g, 0);
         NineSlicePanelSprites.field_e.setWidgetBounds(0, -82 - LobbyAssetsAndRequests.field_e + (LoginMethodsAndMeshSupport.field_a.field_M - 2), -2147483648, 18, SoundCache.field_g + 2);
         MusicPatch.field_t.setWidgetBounds(-80 + (-2 + (-LobbyAssetsAndRequests.field_e + LoginMethodsAndMeshSupport.field_a.field_M)), 82 + LobbyAssetsAndRequests.field_e, -2147483648, 18, SoundCache.field_g + 2);

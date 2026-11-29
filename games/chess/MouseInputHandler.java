@@ -7,7 +7,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     static RgbSprite[][] field_d;
     static int[] field_a;
 
-    public static void b(int param0) {
+    public static void clearMouseInputSupportReferences(int param0) {
         field_a = null;
         field_d = (RgbSprite[][]) null;
         field_c = null;

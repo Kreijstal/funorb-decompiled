@@ -179,7 +179,7 @@ final class ArchiveLoadingProgress {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearArchiveLoadingSupportReferences(int param0) {
         field_a = null;
         field_c = null;
         field_e = null;

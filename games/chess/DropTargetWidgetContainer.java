@@ -12,7 +12,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     static String field_Q;
     static boolean field_P;
 
-    public static void i(int param0) {
+    public static void clearLoginAndDialogReferences(int param0) {
         field_V = null;
         field_Q = null;
         field_T = null;

@@ -1018,7 +1018,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    public static void e(int param0) {
+    public static void clearArchiveAndMenuSupportReferences(int param0) {
         field_y = null;
         field_m = null;
         field_w = null;
@@ -1152,7 +1152,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= -105) {
-            CachedArchiveSource.e(65);
+            CachedArchiveSource.clearArchiveAndMenuSupportReferences(65);
           }
           stackIn_4_0 = ValidationStatusWidget.field_bb.field_Fb;
           return stackIn_4_0;

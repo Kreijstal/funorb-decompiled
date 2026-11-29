@@ -27,7 +27,7 @@ abstract class ArchiveProvider {
 
     abstract byte[] takeGroupData(int param0, int param1);
 
-    final static boolean a(int param0, int param1) {
+    final static boolean hasAtMostOneBitSet(int param0, int param1) {
         if (param1 == 14) {
           return (param0 & -param0) == param0 ? true : false;
         }

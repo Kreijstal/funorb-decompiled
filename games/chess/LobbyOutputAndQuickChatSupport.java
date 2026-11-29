@@ -41,7 +41,7 @@ final class LobbyOutputAndQuickChatSupport {
         return false;
     }
 
-    public static void a(int param0) {
+    public static void clearLobbyOutputAndChatResources(int param0) {
         field_d = null;
         field_h = null;
         field_f = null;

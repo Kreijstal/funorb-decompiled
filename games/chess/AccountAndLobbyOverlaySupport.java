@@ -20,7 +20,7 @@ final class AccountAndLobbyOverlaySupport {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearAccountAndLobbyOverlayResources(int param0) {
         field_f = null;
         field_c = null;
         field_b = null;
@@ -86,7 +86,7 @@ final class AccountAndLobbyOverlaySupport {
         if (null != LobbyMenuAndLeaderboardState.field_d) {
           return true;
         }
-        if (ContactListRow.k(-105)) {
+        if (ContactListRow.isContactNamePromptOpen(-105)) {
           return true;
         }
         if (null != GzipInflater.field_h) {

@@ -109,7 +109,7 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static void a(int[] param0, String[] param1, int param2, boolean param3, ResourceArchive param4, RgbSprite[][] param5, String[][] param6, ResourceArchive param7, byte[] param8, int param9, ResourceArchive param10, String[][] param11, byte[] param12, int param13, RgbSprite[][] param14) {
+    final static void configureLobbyResourceTables(int[] param0, String[] param1, int param2, boolean param3, ResourceArchive param4, RgbSprite[][] param5, String[][] param6, ResourceArchive param7, byte[] param8, int param9, ResourceArchive param10, String[][] param11, byte[] param12, int param13, RgbSprite[][] param14) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -139,7 +139,7 @@ final class BoundedRandomAccessFile {
         int[] var17 = null;
         try {
           if (param2 > -108) {
-            BoundedRandomAccessFile.a((int[]) null, (String[]) null, 1, true, (ResourceArchive) null, (RgbSprite[][]) null, (String[][]) null, (ResourceArchive) null, (byte[]) null, 64, (ResourceArchive) null, (String[][]) null, (byte[]) null, -39, (RgbSprite[][]) null);
+            BoundedRandomAccessFile.configureLobbyResourceTables((int[]) null, (String[]) null, 1, true, (ResourceArchive) null, (RgbSprite[][]) null, (String[][]) null, (ResourceArchive) null, (byte[]) null, 64, (ResourceArchive) null, (String[][]) null, (byte[]) null, -39, (RgbSprite[][]) null);
           }
           var17 = (int[]) null;
           var16 = (IndexedSprite[]) null;
@@ -224,7 +224,7 @@ final class BoundedRandomAccessFile {
           return param0;
         }
         if (param1 != 0) {
-          BoundedRandomAccessFile.a((int[]) null, (String[]) null, -25, true, (ResourceArchive) null, (RgbSprite[][]) null, (String[][]) null, (ResourceArchive) null, (byte[]) null, 53, (ResourceArchive) null, (String[][]) null, (byte[]) null, -67, (RgbSprite[][]) null);
+          BoundedRandomAccessFile.configureLobbyResourceTables((int[]) null, (String[]) null, -25, true, (ResourceArchive) null, (RgbSprite[][]) null, (String[][]) null, (ResourceArchive) null, (byte[]) null, 53, (ResourceArchive) null, (String[][]) null, (byte[]) null, -67, (RgbSprite[][]) null);
           if (param2 != param0) {
             return 1;
           }

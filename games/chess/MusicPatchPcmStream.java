@@ -331,7 +331,7 @@ final class MusicPatchPcmStream extends PcmStream {
         return 0;
     }
 
-    public static void c(byte param0) {
+    public static void clearMusicStreamSupportReferences(byte param0) {
         field_t = null;
         field_o = null;
         field_s = null;

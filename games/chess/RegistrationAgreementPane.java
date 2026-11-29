@@ -99,7 +99,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var3 = 0;
         }
         if (2 == ChatAndSpriteState.field_g &&
-          !BrowserLoginMethod.b((byte) 75)) {
+          !BrowserLoginMethod.isCurrentPrivateChatRecipientAvailable((byte) 75)) {
           var3 = 0;
         }
         if (AccountRequestText.field_a == 84) {

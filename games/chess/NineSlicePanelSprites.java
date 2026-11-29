@@ -22,7 +22,7 @@ final class NineSlicePanelSprites {
           try {
             try {
               if (param0 < 107) {
-                NineSlicePanelSprites.a(96);
+                NineSlicePanelSprites.clearPanelSpriteAndTextReferences(96);
               }
               var2 = new java.net.URL(param1.getCodeBase(), "tosupport.ws");
               param1.getAppletContext().showDocument(ArchiveLoadingProgress.applyAppletContextToNavigationUrl(var2, param1, (byte) -87), "_top");
@@ -91,7 +91,7 @@ final class NineSlicePanelSprites {
             var2 = BufferedRandomAccessFile.field_l;
           }
           if (ChatAndSpriteState.field_g == 2 &&
-            !BrowserLoginMethod.b((byte) 75)) {
+            !BrowserLoginMethod.isCurrentPrivateChatRecipientAvailable((byte) 75)) {
             boolean decompiledSharedTail0 = !(RichTextLayout.hasFriendWithName(PasswordLoginCredentials.field_f, 75));
             if (!decompiledSharedTail0) {
               var2 = MatchingFieldValidator.substituteIndexedPlaceholders(StrongCacheEntry.field_x, new String[]{FullscreenNoticeType.field_c}, (byte) -57);
@@ -201,7 +201,7 @@ final class NineSlicePanelSprites {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearPanelSpriteAndTextReferences(int param0) {
         field_g = null;
         if (param0 != -485) {
           return;

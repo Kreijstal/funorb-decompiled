@@ -90,7 +90,7 @@ final class AccountReplyFraming {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearAccountReplySupportText(int param0) {
         field_b = null;
         field_a = null;
         if (param0 != -1699) {

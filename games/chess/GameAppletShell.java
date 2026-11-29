@@ -221,7 +221,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             try {
               JavaScriptBridge.callWithoutArguments(true, "loggedout", ArrayWidgetContainer.getActiveApplet(81));
               if (param1 != -58) {
-                GameAppletShell.a((byte) -79);
+                GameAppletShell.clearAppletShellResources((byte) -79);
               }
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -776,7 +776,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearAppletShellResources(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {

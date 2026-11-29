@@ -403,7 +403,7 @@ final class GrowableIntArray {
         }
     }
 
-    final static boolean a(int param0, ResourceArchive param1) {
+    final static boolean tryLoadAllArchiveGroups(int param0, ResourceArchive param1) {
         RuntimeException var2 = null;
         BitPacketBuffer var3 = null;
         boolean stackIn_3_0 = false;

@@ -222,7 +222,7 @@ final class BrowserLoginMethod {
         }
     }
 
-    final static boolean b(byte param0) {
+    final static boolean isCurrentPrivateChatRecipientAvailable(byte param0) {
         if (param0 == 75) {
           return SingleChildWidgetContainer.isPrivateChatRecipientAvailable(PasswordLoginCredentials.field_f, TextHotspotBounds.field_p, param0 ^ 29787);
         }

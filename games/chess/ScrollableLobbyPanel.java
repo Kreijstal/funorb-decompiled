@@ -10,7 +10,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
     LobbyScrollbar field_Eb;
     static HorizontalSpriteSlider field_Fb;
 
-    public static void f(byte param0) {
+    public static void clearSharedLobbyPanelReferences(byte param0) {
         field_Ib = null;
         if (param0 == -33) {
           field_Gb = null;
@@ -195,7 +195,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
         this.field_M = param6;
         this.layoutLobbyScrollViewport(param4, (byte) -20, param0);
         if (param3 != -3) {
-          ScrollableLobbyPanel.f((byte) 26);
+          ScrollableLobbyPanel.clearSharedLobbyPanelReferences((byte) 26);
         }
     }
 

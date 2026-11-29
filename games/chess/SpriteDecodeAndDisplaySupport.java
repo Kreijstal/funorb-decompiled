@@ -11,7 +11,7 @@ final class SpriteDecodeAndDisplaySupport {
     static int field_d;
     static SpriteStateButton field_b;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, LobbyTableRow param6, boolean param7) {
+    final static void searchAllowedGameOptions(int param0, int param1, int param2, int param3, int param4, int param5, LobbyTableRow param6, boolean param7) {
         LobbyTextIconWidget[][] stackIn_32_0 = null;
         int stackIn_33_1 = 0;
         int stackIn_52_0 = 0;
@@ -164,7 +164,7 @@ final class SpriteDecodeAndDisplaySupport {
                   } else {
                     param5 = var11;
                   }
-                  SpriteDecodeAndDisplaySupport.a(param0, -56, param2, param3 + 1, param4, param5, param6, param7);
+                  SpriteDecodeAndDisplaySupport.searchAllowedGameOptions(param0, -56, param2, param3 + 1, param4, param5, param6, param7);
                   if (MatchPointerControl.field_g) {
                     return;
                   }
@@ -202,7 +202,7 @@ final class SpriteDecodeAndDisplaySupport {
                 }
               }
               if (var12 != 0) {
-                SpriteDecodeAndDisplaySupport.a(param0, -43, param2, param3 + 1, param4, param5, param6, param7);
+                SpriteDecodeAndDisplaySupport.searchAllowedGameOptions(param0, -43, param2, param3 + 1, param4, param5, param6, param7);
                 var10Lifetime1 = 1;
               }
               if (MatchPointerControl.field_g) {
@@ -233,7 +233,7 @@ final class SpriteDecodeAndDisplaySupport {
         if (null == StripedProgressWidget.field_R) {
           return;
         }
-        IntrusiveNodeHashTable.a(StripedProgressWidget.field_R, (byte) -114);
+        IntrusiveNodeHashTable.detachCanvasInputListeners(StripedProgressWidget.field_R, (byte) -114);
         StripedProgressWidget.field_R.exitFullscreen(MatchingFieldValidator.field_l, -3);
         if (!param0) {
           field_f = false;

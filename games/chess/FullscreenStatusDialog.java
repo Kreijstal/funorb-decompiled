@@ -126,7 +126,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    public static void k(int param0) {
+    public static void clearFullscreenAndArchiveReferences(int param0) {
         field_db = null;
         field_fb = null;
         field_cb = null;
@@ -315,7 +315,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static void a(String param0, byte param1) {
+    final static void handleCountryListResponse(String param0, byte param1) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -323,7 +323,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 <= 25) {
-            FullscreenStatusDialog.k(15);
+            FullscreenStatusDialog.clearFullscreenAndArchiveReferences(15);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

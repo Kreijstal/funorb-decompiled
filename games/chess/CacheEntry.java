@@ -14,7 +14,7 @@ abstract class CacheEntry extends DualLinkNode {
 
     abstract Object getValue(int param0);
 
-    final static void d(byte param0) {
+    final static void decreaseMasterVolume(byte param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (AudioVolumeAndLobbyText.field_b <= 10) {

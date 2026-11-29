@@ -53,7 +53,7 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    public static void c(byte param0) {
+    public static void clearMusicPatchSupportReferences(byte param0) {
         field_j = null;
         if (param0 != -101) {
           MusicPatch.closeActiveQuickChatMenu(14);

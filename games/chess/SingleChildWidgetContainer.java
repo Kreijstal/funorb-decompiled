@@ -15,7 +15,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
     static boolean field_L;
     static IntrusiveDeque field_I;
 
-    public static void e(byte param0) {
+    public static void clearWidgetContainerSupportReferences(byte param0) {
         field_I = null;
         field_F = null;
         field_D = null;

@@ -48,11 +48,11 @@ final class ContactListRow extends LobbyWidget {
         return false;
     }
 
-    final static boolean k(int param0) {
+    final static boolean isContactNamePromptOpen(int param0) {
         if (param0 <= -50) {
           return null != ContactRosterAndTextSupport.field_a ? true : false;
         }
-        ContactListRow.k(-78);
+        ContactListRow.isContactNamePromptOpen(-78);
         return null != ContactRosterAndTextSupport.field_a ? true : false;
     }
 

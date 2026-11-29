@@ -36,10 +36,10 @@ abstract class NetworkGameClient extends GameAppletShell {
           this.enablePacketTwo((byte) -81);
         }
         if (param2) {
-          this.j(param1 ^ 10227);
+          this.enableAccountFlagsReplyPacket(param1 ^ 10227);
         }
         if (param5) {
-          this.g(5);
+          this.enableQueuedServiceReplyPacket(5);
         }
         if (param6) {
           this.enablePacketSix(18);
@@ -365,7 +365,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         return this.processAccountUiActions((byte) 96, param1, true);
     }
 
-    private final void j(int param0) {
+    private final void enableAccountFlagsReplyPacket(int param0) {
         TextFieldFrameRenderer.field_t[param0] = true;
     }
 
@@ -423,7 +423,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (TextLayout.a(21549)) {
           var3 = MusicPatchNode.getClientTicksPerSecond(-31137) * 1200;
           if (this.field_n ||
-            !(ValidationStatusWidget.h((byte) -16) <= var3) &&
+            !(ValidationStatusWidget.getKeyboardIdleTicks((byte) -16) <= var3) &&
             !(var3 >= LobbySelectionState.getClientTickCount(true))) {
             this.field_n = false;
             ImageProducerRasterBuffer.closeLobbySocket(65280);
@@ -544,7 +544,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (ClientLoadingAndRosterSupport.field_a == 3 &&
           PcmOutputWorker.areCommonUiAssetsReady(ReflectionCheckRequest.field_m, 99, Chess.field_B, StartupArchiveAndPanelStyle.field_a) &&
-          GrowableIntArray.a(0, StartupArchiveAndPanelStyle.field_a)) {
+          GrowableIntArray.tryLoadAllArchiveGroups(0, StartupArchiveAndPanelStyle.field_a)) {
           NetworkGameClient.clearStartupFontAndImageReferences(-5);
           StartupProgressSupport.a((byte) -119);
           LobbyOutputAndQuickChatSupport.field_e = false;
@@ -608,7 +608,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (!param0 &&
           ArchiveLoadingTask.field_a) {
-          IntrusiveNodeHashTable.a(DirectByteStorage.field_h, (byte) -114);
+          IntrusiveNodeHashTable.detachCanvasInputListeners(DirectByteStorage.field_h, (byte) -114);
           this.recreateAppletCanvas((byte) 125);
           LobbyRosterAndInterfaceSupport.attachCanvasInputListeners(13369344, DirectByteStorage.field_h);
         }
@@ -679,7 +679,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             throw new IllegalStateException();
           }
           if (var4 == 1) {
-            var5_int = AccountAndMenuSupport.pollAccountDetailsValidation(LeaderboardQuery.a(-12316), LoginBootstrapSupport.getLoginNameRequestText((byte) 117), true);
+            var5_int = AccountAndMenuSupport.pollAccountDetailsValidation(LeaderboardQuery.getAccountIdentifierRequestText(-12316), LoginBootstrapSupport.getLoginNameRequestText((byte) 117), true);
             if (var5_int != -1) {
               WeightedLruCache.a(31689, var5_int, LoginBootstrapSupport.field_c, EmailSyntaxResult.field_b);
               EmailSyntaxResult.field_b = null;
@@ -763,10 +763,10 @@ abstract class NetworkGameClient extends GameAppletShell {
                 var12 = ToggleCheckboxWidget.field_M.getDownloadedResponse(-120);
                 if (var12 != null) {
                   var7 = TextDecodingAndLobbyAssets.decodeCp1252String(var12.data, 0, -161, var12.position);
-                  FullscreenStatusDialog.a(var7, (byte) 107);
+                  FullscreenStatusDialog.handleCountryListResponse(var7, (byte) 107);
                 } else {
                   var9 = (String) null;
-                  FullscreenStatusDialog.a((String) null, (byte) 36);
+                  FullscreenStatusDialog.handleCountryListResponse((String) null, (byte) 36);
                 }
                 ToggleCheckboxWidget.field_M = null;
               }
@@ -775,7 +775,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               var5 = (Exception) (Object) decompiledCaughtException;
               ClientErrorAndIgnoreListSupport.reportClientError((Throwable) ((Object) var5), (byte) -77, "S1");
               var10 = (String) null;
-              FullscreenStatusDialog.a((String) null, (byte) 30);
+              FullscreenStatusDialog.handleCountryListResponse((String) null, (byte) 30);
               ToggleCheckboxWidget.field_M = null;
             }
           }
@@ -811,7 +811,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         SoundCache.openExternalUrl(DualLinkDeque.decodeCp1252Bytes(-29410, var5), var3 != 0, (byte) 16, ArrayWidgetContainer.getActiveApplet(81));
     }
 
-    private final void g(int param0) {
+    private final void enableQueuedServiceReplyPacket(int param0) {
         TextFieldFrameRenderer.field_t[param0] = true;
     }
 
