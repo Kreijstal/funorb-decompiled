@@ -6,7 +6,7 @@ import java.util.*;
 final class id {
     static int[][] field_d;
     static String field_c;
-    static pa field_b;
+    static IsaacPacketBuffer field_b;
     static Random field_a;
 
     final static String getDisplayNameCandidateError(CharSequence param0, boolean param1) {

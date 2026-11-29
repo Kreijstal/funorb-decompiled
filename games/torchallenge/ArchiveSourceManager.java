@@ -102,7 +102,7 @@ final class ArchiveSourceManager {
         Exception var6 = null;
         int var7 = 0;
         Random var8 = null;
-        pa var9 = null;
+        IsaacPacketBuffer var9 = null;
         lh var10 = null;
         var7 = TorChallenge.field_F ? 1 : 0;
         var9 = id.field_b;

@@ -61,16 +61,16 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static boolean a(boolean param0, boolean param1) {
+    final static boolean pollGameSocketConnection(boolean param0, boolean param1) {
         try {
           long dupTemp$1 = 0L;
           IOException var2 = null;
-          pa var4 = null;
-          pa var5 = null;
+          IsaacPacketBuffer var4 = null;
+          IsaacPacketBuffer var5 = null;
           int stackIn_11_0 = 0;
           Throwable decompiledCaughtException = null;
           if (null == MatchingFieldValidator.field_o) {
-            MatchingFieldValidator.field_o = vl.field_a.requestSocket(ae.field_x, FullscreenNoticeType.field_f, 431890200);
+            MatchingFieldValidator.field_o = vl.field_a.requestSocket(HighscoreQuery.field_x, FullscreenNoticeType.field_f, 431890200);
           }
           if (MatchingFieldValidator.field_o.status == 0) {
             return false;

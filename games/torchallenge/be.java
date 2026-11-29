@@ -9,11 +9,11 @@ final class be {
     static TorChallenge field_e;
     static int field_d;
 
-    final static void a(boolean param0, byte param1) {
+    final static void applyEmailAvailabilityReply(boolean param0, byte param1) {
         if (param1 != 86) {
           return;
         }
-        ji.field_k.a((byte) 80, param0);
+        HighscoreSubmission.field_k.a((byte) 80, param0);
     }
 
     final static AccountServiceResult createAccountSuccessResult(int param0, boolean param1) {
@@ -170,12 +170,12 @@ final class be {
         return new AccountInputValue(ModalDialogHost.h(16), ProxySocketConnector.d(125));
     }
 
-    final static ql requestAchievementState(int param0, int param1) {
-        ql var2 = new ql();
+    final static AchievementStateRequest requestAchievementState(int param0, int param1) {
+        AchievementStateRequest var2 = new AchievementStateRequest();
         if (param1 != 31315) {
           field_e = (TorChallenge) null;
         }
-        ji.field_q.addLast(var2, -77);
+        HighscoreSubmission.field_q.addLast(var2, -77);
         TowerWallArtwork.writeLoadAchievementStateRequest(9245, param0);
         return var2;
     }

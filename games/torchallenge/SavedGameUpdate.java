@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eh extends IntrusiveNode {
+final class SavedGameUpdate extends IntrusiveNode {
     int field_j;
     static int field_k;
     static int field_m;
@@ -77,7 +77,7 @@ final class eh extends IntrusiveNode {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean hasStartupIntroFinished(int param0) {
         if (param0 == 50) {
           return IndexedSpriteState.field_c > 250 ? true : false;
         }
@@ -89,7 +89,7 @@ final class eh extends IntrusiveNode {
         field_p = null;
         if (param0 != 121) {
           LevelEntity var2 = (LevelEntity) null;
-          eh.a(65, 6, (int[]) null, 124, (LevelEntity) null);
+          SavedGameUpdate.a(65, 6, (int[]) null, 124, (LevelEntity) null);
         }
     }
 
@@ -102,7 +102,7 @@ final class eh extends IntrusiveNode {
         pf.field_d = new IntrusiveDeque();
     }
 
-    eh(byte[] param0) {
+    SavedGameUpdate(byte[] param0) {
         try {
           this.field_i = param0;
         } catch (RuntimeException runtimeException) {

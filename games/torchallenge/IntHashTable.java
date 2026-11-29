@@ -18,23 +18,23 @@ final class IntHashTable {
         field_d = null;
     }
 
-    final static ji a(int param0, int param1, int[] param2, byte param3, int param4, int param5, int param6, int param7, int param8) {
-        ji var9 = null;
+    final static HighscoreSubmission submitHighscore(int param0, int param1, int[] param2, byte param3, int param4, int param5, int param6, int param7, int param8) {
+        HighscoreSubmission var9 = null;
         RuntimeException var9_ref = null;
         int[] var10 = null;
-        ji stackIn_3_0 = null;
+        HighscoreSubmission stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9 = new ji(param4, param7, param5, param6, param1, param0, param2);
+          var9 = new HighscoreSubmission(param4, param7, param5, param6, param1, param0, param2);
           if (param3 != 77) {
             var10 = (int[]) null;
-            IntHashTable.a(85, 87, (int[]) null, (byte) -123, -94, 96, 7, -66, 33);
+            IntHashTable.submitHighscore(85, 87, (int[]) null, (byte) -123, -94, 96, 7, -66, 33);
           }
           wf.field_g.addLast(var9, param3 - 188);
-          ul.a(-18261, var9, param8);
+          ul.writeHighscoreSubmission(-18261, var9, param8);
           stackIn_3_0 = var9;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -61,21 +61,21 @@ final class IntHashTable {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (qc.field_i == eh.field_p) {
+          if (qc.field_i == SavedGameUpdate.field_p) {
             stackIn_2_0 = null;
             return (AccountServiceResult) (stackIn_2_0);
           }
           if (param1 <= 90) {
             IntHashTable.a(2);
           }
-          if (hf.field_b == eh.field_p &&
+          if (hf.field_b == SavedGameUpdate.field_p &&
             param0.equals(AccountCreationResultPanel.field_zb)) {
-            eh.field_p = mg.field_c;
+            SavedGameUpdate.field_p = mg.field_c;
             stackIn_11_0 = MatchingFieldValidator.field_w;
             return stackIn_11_0;
           }
           AccountCreationResultPanel.field_zb = param0;
-          eh.field_p = qc.field_i;
+          SavedGameUpdate.field_p = qc.field_i;
           MatchingFieldValidator.field_w = null;
           stackIn_9_0 = null;
           return (AccountServiceResult) (stackIn_9_0);
@@ -149,10 +149,10 @@ final class IntHashTable {
         if (DialogMessagePane.field_R) {
           return null;
         }
-        if (bk.field_p < cf.field_a) {
+        if (LevelResultSubmission.field_p < cf.field_a) {
           return null;
         }
-        if (!(cf.field_a + AccountServiceResult.field_e <= bk.field_p)) {
+        if (!(cf.field_a + AccountServiceResult.field_e <= LevelResultSubmission.field_p)) {
           return ie.field_g;
         }
         return null;

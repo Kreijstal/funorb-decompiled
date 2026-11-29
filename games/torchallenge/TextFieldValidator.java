@@ -9,7 +9,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     final static void e(int param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
-        pa var1 = null;
+        IsaacPacketBuffer var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
         int var3 = 0;
@@ -20,7 +20,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           }
           var1 = TooltipAndWidgetTheme.field_s;
           while (SpriteDecodeAndPreviewSupport.isFirstReflectionCheckReady(-1)) {
-            var1.d(25, 8);
+            var1.writeCipheredOpcode(25, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;

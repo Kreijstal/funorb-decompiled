@@ -90,7 +90,7 @@ final class GameScreen {
           }
           var8 = param0.getText((byte) 46);
           if (null == MenuFontResources.field_a) {
-            var9 = MidiNoteMask.a(false, false) ? 1 : 0;
+            var9 = MidiNoteMask.pollGameSocketConnection(false, false) ? 1 : 0;
             if (var9 == 0) {
               stackIn_9_0 = -1;
               return stackIn_9_0;
@@ -213,7 +213,7 @@ final class GameScreen {
             }
           }
           if (ProxySocketConnector.field_q == AccountAndRankingSupport.field_c &&
-            NodeHashTableIterator.a((byte) 113)) {
+            NodeHashTableIterator.readIncomingPacketPayloadIfReady((byte) 113)) {
             boolean decompiledSharedTail0 = (255 == TowerPassageAndCombatState.field_g);
             if (!decompiledSharedTail0) {
               SecondaryNodeDequeIterator.field_c = id.field_b.readString(false);
@@ -244,8 +244,8 @@ final class GameScreen {
               stackIn_99_0 = 249;
               return stackIn_99_0;
             }
-            var9 = ae.field_x;
-            ae.field_x = sd.field_h;
+            var9 = HighscoreQuery.field_x;
+            HighscoreQuery.field_x = sd.field_h;
             sd.field_h = var9;
             ck.field_b = true;
           }
@@ -457,7 +457,7 @@ final class GameScreen {
                 if (10 == this.screenId) {
                   c.a(94);
                   if (this.field_k.field_j >= 0 &&
-                    !pa.field_s[ok.field_b][this.field_k.field_j]) {
+                    !IsaacPacketBuffer.field_s[ok.field_b][this.field_k.field_j]) {
                     this.field_k.field_j = -1;
                   }
                 }
@@ -529,7 +529,7 @@ final class GameScreen {
           if (this.screenId == 10) {
             c.a(param0 - 9377);
             if (this.field_k.field_j >= 0 &&
-              !pa.field_s[ok.field_b][this.field_k.field_j]) {
+              !IsaacPacketBuffer.field_s[ok.field_b][this.field_k.field_j]) {
               this.field_k.field_j = -1;
             }
           }
@@ -739,7 +739,7 @@ final class GameScreen {
               MenuFontResources.field_c[var10].drawTransparent(var5_int, var6 + var23);
               if (DequeWidgetContainer.field_I[var27]) {
                 hb.field_c.drawQuarterSize(var5_int + var15, var16 + var6 + var23);
-              } else if (pa.field_s[ok.field_b][var27]) {
+              } else if (IsaacPacketBuffer.field_s[ok.field_b][var27]) {
                 DisplayNameSelectionPanel.field_M[2].drawTransparent(var5_int, var23 + var6);
                 ArchiveIndex.field_x.drawCentred(Integer.toString(1 + var27), var5_int + (DisplayNameSelectionPanel.field_M[2].fullWidth >> 1), var23 - 2 + (9 + (DisplayNameSelectionPanel.field_M[2].fullHeight >> 1)) + var6, var17, -1);
               } else {
@@ -771,21 +771,21 @@ final class GameScreen {
               continue scanLoop1;
             }
             SoftwareRasterizer.restoreClip(pf.field_g);
-            var5_int = ue.field_j[0];
+            var5_int = RankingQuery.field_j[0];
             stackIn_51_0 = 47;
             stackIn_51_1 = (-66 - param3) / 48;
             break;
           }
           var27Lifetime1 = stackIn_51_0 / stackIn_51_1;
-          var8Lifetime1 = ue.field_j[3];
+          var8Lifetime1 = RankingQuery.field_j[3];
           var22Lifetime1 = ValidationStatusWidget.field_cb[0];
-          var6Lifetime1 = ue.field_j[1];
-          var7Lifetime1 = ue.field_j[2];
+          var6Lifetime1 = RankingQuery.field_j[1];
+          var7Lifetime1 = RankingQuery.field_j[2];
           GzipDecoder.drawNineSlice(var22Lifetime1, var8Lifetime1, var7Lifetime1, (byte) 68, var6Lifetime1, var5_int);
-          var5_intLifetime1 = ue.field_j[0];
-          var8Lifetime2 = ue.field_j[3];
-          var6Lifetime2 = ue.field_j[1];
-          var7Lifetime2 = ue.field_j[2];
+          var5_intLifetime1 = RankingQuery.field_j[0];
+          var8Lifetime2 = RankingQuery.field_j[3];
+          var6Lifetime2 = RankingQuery.field_j[1];
+          var7Lifetime2 = RankingQuery.field_j[2];
           var28 = AsyncUrlDownload.field_m[ok.field_b + 1];
           SoftwareRasterizer.saveClip(pf.field_g);
           SoftwareRasterizer.setClip(var24 + var5_intLifetime1, var24 + var6Lifetime2, -var24 + (var7Lifetime2 + var5_intLifetime1), -var24 + var8Lifetime2 + var6Lifetime2);
@@ -797,8 +797,8 @@ final class GameScreen {
           }
           var28.drawTransparent(var5_intLifetime1, var6Lifetime2);
           SoftwareRasterizer.restoreClip(pf.field_g);
-          var5_intLifetime2 = ue.field_j[0];
-          var6Lifetime3 = ue.field_j[1];
+          var5_intLifetime2 = RankingQuery.field_j[0];
+          var6Lifetime3 = RankingQuery.field_j[1];
           var22Lifetime1[0].drawTransparent(var5_intLifetime2, var6Lifetime3);
           var22Lifetime1[2].drawTransparent(var5_intLifetime2 + var7Lifetime2 - var22Lifetime1[2].fullWidth, var6Lifetime3);
           var22Lifetime1[6].drawTransparent(var5_intLifetime2, var6Lifetime3 + (var8Lifetime2 - var22Lifetime1[6].fullHeight));
@@ -823,8 +823,8 @@ final class GameScreen {
         int var4Lifetime1;
         var5 = TorChallenge.field_F ? 1 : 0;
         try {
-          if (ji.field_m != null) {
-            ji.field_m.tickAchievementNotifications((byte) 88);
+          if (HighscoreSubmission.field_m != null) {
+            HighscoreSubmission.field_m.tickAchievementNotifications((byte) 88);
           }
           if (!GameClientBase.isOfflineMode(-94) &&
             UiComponent.field_o > 0) {
@@ -1045,7 +1045,7 @@ final class GameScreen {
                             ViewportSizingController.field_o = false;
                           }
                           if (!GameClientBase.isOfflineMode(-93) &&
-                            eh.field_l != 0) {
+                            SavedGameUpdate.field_l != 0) {
                             be.a(5, (byte) -113, false);
                             if (var5 == 0) {
                               return;
@@ -1086,7 +1086,7 @@ final class GameScreen {
                             ViewportSizingController.field_o = true;
                           }
                           if (!GameClientBase.isOfflineMode(-116) &&
-                            0 != eh.field_l) {
+                            0 != SavedGameUpdate.field_l) {
                             be.a(5, (byte) -120, false);
                             if (var5 == 0) {
                               return;
@@ -1852,7 +1852,7 @@ final class GameScreen {
           var15 = var15 + (var11 + var5);
           var16 = var16 + (var11 + var7);
           if (param0) {
-            stackIn_7_0 = eh.field_l;
+            stackIn_7_0 = SavedGameUpdate.field_l;
           } else {
             stackIn_7_0 = jj.field_c;
           }
@@ -2358,7 +2358,7 @@ final class GameScreen {
               cf.field_b = var2_int;
               GameApplet.screens[10].field_k.handleVerticalNavigation(15275);
               if (GameApplet.screens[10].field_k.field_j >= 0 &&
-                !pa.field_s[ok.field_b][GameApplet.screens[10].field_k.field_j]) {
+                !IsaacPacketBuffer.field_s[ok.field_b][GameApplet.screens[10].field_k.field_j]) {
                 var3 = cj.a(94);
                 GameApplet.screens[10].field_k.field_j = var3;
               }
@@ -2403,7 +2403,7 @@ final class GameScreen {
           }
           if (cf.field_b == 10 &&
             this.field_k.field_j >= 0 &&
-            !pa.field_s[ok.field_b][this.field_k.field_j]) {
+            !IsaacPacketBuffer.field_s[ok.field_b][this.field_k.field_j]) {
             var5 = cj.a(93);
             this.field_k.field_j = var5;
           }
@@ -2731,9 +2731,9 @@ final class GameScreen {
                                   (decompiledFrameRemainder1 = (13 == this.screenId ||
                                   15 == this.screenId))) {
                                   this.drawCutscene((byte) -119);
-                                  decompiledFrameRemainder1 = (ji.field_m != null);
+                                  decompiledFrameRemainder1 = (HighscoreSubmission.field_m != null);
                                   if (decompiledFrameRemainder1) {
-                                    ji.field_m.drawAchievementNotification((byte) -118);
+                                    HighscoreSubmission.field_m.drawAchievementNotification((byte) -118);
                                     decompiledFrameRemainder1 = (var11 != 0);
                                   }
                                 }
@@ -2777,14 +2777,14 @@ final class GameScreen {
                       stackIn_85_1 = false;
                       stackIn_85_2 = 8586514;
                       stackIn_86_3 = (ArchiveIndex.field_o != 0);
-                      stackIn_90_4 = (eh.field_l != 0);
+                      stackIn_90_4 = (SavedGameUpdate.field_l != 0);
                       var3_intLifetime2 = ((BitmapFont) (Object) stackIn_85_0).stringWidth(ModalDialogHost.a(stackIn_85_1, stackIn_85_2, stackIn_86_3, stackIn_90_4));
                       if (var3_intLifetime2 > var2_intLifetime2) {
                         var2_intLifetime2 = var3_intLifetime2;
                       }
                       stackIn_97_0 = ArchiveIndex.field_x;
                       stackIn_97_1 = 96;
-                      stackIn_98_2 = (eh.field_l != 0);
+                      stackIn_98_2 = (SavedGameUpdate.field_l != 0);
                       stackIn_102_3 = (ArchiveIndex.field_o != 0);
                       var3_intLifetime3 = ((BitmapFont) (Object) stackIn_97_0).stringWidth(MenuFontResources.getAlternativeButtonPromptPrefixWithIntGuard(stackIn_97_1, stackIn_98_2, stackIn_102_3, false));
                       if (var3_intLifetime3 > var2_intLifetime2) {
@@ -2793,7 +2793,7 @@ final class GameScreen {
                       stackIn_109_0 = ArchiveIndex.field_x;
                       stackIn_109_1 = false;
                       stackIn_110_2 = (0 != ArchiveIndex.field_o);
-                      stackIn_114_3 = (eh.field_l != 0);
+                      stackIn_114_3 = (SavedGameUpdate.field_l != 0);
                       var3_intLifetime4 = ((BitmapFont) (Object) stackIn_109_0).stringWidth(ArchiveNetworkClient.a(stackIn_109_1, stackIn_110_2, stackIn_114_3, false));
                       if (var3_intLifetime4 > var2_intLifetime2) {
                         var2_intLifetime2 = var3_intLifetime4;
@@ -2815,17 +2815,17 @@ final class GameScreen {
                       stackIn_121_1 = false;
                       stackIn_121_2 = 8586514;
                       stackIn_122_3 = (ArchiveIndex.field_o != 0);
-                      stackIn_126_4 = (eh.field_l != 0);
+                      stackIn_126_4 = (SavedGameUpdate.field_l != 0);
                       ((BitmapFont) (Object) stackIn_121_0).drawCentred(ModalDialogHost.a(stackIn_121_1, stackIn_121_2, stackIn_122_3, stackIn_126_4), 320, var9 + var8, var10, -1);
                       stackIn_129_0 = ArchiveIndex.field_x;
                       stackIn_129_1 = -15;
-                      stackIn_130_2 = (eh.field_l != 0);
+                      stackIn_130_2 = (SavedGameUpdate.field_l != 0);
                       stackIn_134_3 = (ArchiveIndex.field_o != 0);
                       ((BitmapFont) (Object) stackIn_129_0).drawCentred(MenuFontResources.getAlternativeButtonPromptPrefixWithIntGuard(stackIn_129_1, stackIn_130_2, stackIn_134_3, false), 320, -18 + 2 * var9 + (var8 + 63), var10, -1);
                       stackIn_137_0 = ArchiveIndex.field_x;
                       stackIn_137_1 = false;
                       stackIn_138_2 = (ArchiveIndex.field_o != 0);
-                      stackIn_142_3 = (0 != eh.field_l);
+                      stackIn_142_3 = (0 != SavedGameUpdate.field_l);
                       ((BitmapFont) (Object) stackIn_137_0).drawCentred(ArchiveNetworkClient.a(stackIn_137_1, stackIn_138_2, stackIn_142_3, false), 320, 108 + var9 * 2 + (var8 + 18), var10, -1);
                       decompiledFrameRemainder1 = (var11 != 0);
                     }
@@ -2949,7 +2949,7 @@ final class GameScreen {
             this.drawSelectedCharacterPortrait(param0 - 1014667198);
           }
           if (DualLinkNodeDeque.field_h == null) {
-            ue.b((byte) 123);
+            RankingQuery.b((byte) 123);
           }
           SecondaryNodeDequeIterator.a(116);
           if (2 <= RichTextLayout.field_g) {
@@ -3072,7 +3072,7 @@ final class GameScreen {
             field_c = -98;
           }
           rc.field_r = null;
-          ji.field_m = new TowerLevelSession(DraggableWidgetContainer.field_J, ok.field_b, MarkerSliderWidget.field_U);
+          HighscoreSubmission.field_m = new TowerLevelSession(DraggableWidgetContainer.field_J, ok.field_b, MarkerSliderWidget.field_U);
           DefaultTextWidgetRenderer.field_o = -1;
           stackIn_7_0 = (0 < UiComponent.field_o) ? 0 : 7;
           ConfirmedEmailAvailabilityValidator.field_v = stackIn_7_0;
@@ -3917,8 +3917,8 @@ final class GameScreen {
                                               }
                                               if (decompiledFrameRemainder0) {
                                                 if (!GameClientBase.isOfflineMode(-105) &&
-                                                  null != ji.field_m) {
-                                                  ji.field_m.queueRunScoreSubmission((byte) 107);
+                                                  null != HighscoreSubmission.field_m) {
+                                                  HighscoreSubmission.field_m.queueRunScoreSubmission((byte) 107);
                                                 }
                                                 DirectByteStorage.a(true, true, true);
                                                 rc.c((byte) -82);
@@ -3932,7 +3932,7 @@ final class GameScreen {
                                                 }
                                                 rc.field_r = null;
                                                 if (!GameClientBase.isOfflineMode(-73) &&
-                                                  eh.field_l != 0) {
+                                                  SavedGameUpdate.field_l != 0) {
                                                   be.a(5, (byte) -126, param0);
                                                   if (var12 != 0) {
                                                     if (GameClientBase.isOfflineMode(-103)) {
@@ -4270,7 +4270,7 @@ final class GameScreen {
                           if (this.field_k.isActivationRequested((byte) 41)) {
                             stackIn_652_0 = !(MarkerSliderWidget.field_U);
                             MarkerSliderWidget.field_U = stackIn_652_0;
-                            if (null != ji.field_m) {
+                            if (null != HighscoreSubmission.field_m) {
                               DebouncedFieldValidator.field_b = MarkerSliderWidget.field_U;
                             }
                           }
@@ -4283,7 +4283,7 @@ final class GameScreen {
                           }
                           stackIn_669_0 = !(MarkerSliderWidget.field_U);
                           MarkerSliderWidget.field_U = stackIn_669_0;
-                          if (null != ji.field_m) {
+                          if (null != HighscoreSubmission.field_m) {
                             DebouncedFieldValidator.field_b = MarkerSliderWidget.field_U;
                           }
                           ec.field_d = -1;
@@ -4636,7 +4636,7 @@ final class GameScreen {
             }
             var11 = pl.field_e[ResourceArchive.field_n[param4].field_L];
             var12 = a.field_d[param4][var11][ResourceArchive.field_n[param4].field_kb][0];
-            var13 = 2 * ae.field_u[param4][var11][ResourceArchive.field_n[param4].field_kb] - 1;
+            var13 = 2 * HighscoreQuery.field_u[param4][var11][ResourceArchive.field_n[param4].field_kb] - 1;
             stackIn_25_0 = (var13 > -ResourceArchive.field_n[param4].field_p + AccountServiceResult.field_k) ? 0 : 1;
             var14 = stackIn_25_0;
             var15 = FullscreenNoticeType.field_j[param4][var11][ResourceArchive.field_n[param4].field_kb] ? 1 : 0;
@@ -4785,27 +4785,27 @@ final class GameScreen {
                 }
               }
               var12 = ValidationStatusWidget.field_cb[0];
-              var4 = ue.field_j[2];
-              var3 = ue.field_j[1];
+              var4 = RankingQuery.field_j[2];
+              var3 = RankingQuery.field_j[1];
               var7 = 255 * (-(DualLinkNodeHashTable.field_f >> 1) + ViewportSizingController.field_b) / (DualLinkNodeHashTable.field_f >> 2);
-              var5 = ue.field_j[3];
-              var2_int = ue.field_j[0];
+              var5 = RankingQuery.field_j[3];
+              var2_int = RankingQuery.field_j[0];
               GzipDecoder.drawNineSlice(var12, var5, var4, (byte) -67, var3, var2_int);
-              var13 = ue.field_j[0];
-              var14 = ue.field_j[1];
-              var15 = ue.field_j[2];
+              var13 = RankingQuery.field_j[0];
+              var14 = RankingQuery.field_j[1];
+              var15 = RankingQuery.field_j[2];
               var13 = var13 + var8;
               var15 = -(var8 * 2) + var15;
               var11 = AsyncUrlDownload.field_m[1 + ok.field_b];
               var14 = var8 + var14;
-              var16_int = ue.field_j[3];
+              var16_int = RankingQuery.field_j[3];
               var16_int = var16_int - var8 * 2;
               SoftwareRasterizer.saveClip(pf.field_g);
               SoftwareRasterizer.setClip(var13, var14, var15 + var13, var16_int + var14);
-              var15 = ue.field_j[2];
-              var14 = ue.field_j[1];
-              var13 = ue.field_j[0];
-              var16_int = ue.field_j[3];
+              var15 = RankingQuery.field_j[2];
+              var14 = RankingQuery.field_j[1];
+              var13 = RankingQuery.field_j[0];
+              var16_int = RankingQuery.field_j[3];
               var13 = (var15 - var11.fullWidth >> 1) + var13;
               var14 = (-var11.fullHeight + var16_int >> 1) + var14;
               if (ok.field_b == 0) {
@@ -4826,10 +4826,10 @@ final class GameScreen {
             var14 = LabeledWidgetContainer.field_I[ok.field_b][1];
             var15 = LabeledWidgetContainer.field_I[ok.field_b][2];
             var16_int = LabeledWidgetContainer.field_I[ok.field_b][3];
-            var17 = ue.field_j[0];
-            var18 = ue.field_j[1];
-            var19 = ue.field_j[2];
-            var20 = ue.field_j[3];
+            var17 = RankingQuery.field_j[0];
+            var18 = RankingQuery.field_j[1];
+            var19 = RankingQuery.field_j[2];
+            var20 = RankingQuery.field_j[3];
             var21 = var13;
             var22 = var14;
             var23 = var15;
@@ -5210,21 +5210,21 @@ final class GameScreen {
           }
           DialogMessagePane.field_N = DialogMessagePane.field_N + 1;
           if (param3) {
-            eh.field_n = eh.field_n + qb.field_i;
+            SavedGameUpdate.field_n = SavedGameUpdate.field_n + qb.field_i;
           }
           if (DialogMessagePane.field_N >= 2048) {
             DialogMessagePane.field_N = 0;
           }
-          if (eh.field_n < 0) {
+          if (SavedGameUpdate.field_n < 0) {
             qb.field_i = 1;
-            eh.field_n = 0;
+            SavedGameUpdate.field_n = 0;
           }
-          if (var11 <= eh.field_n) {
+          if (var11 <= SavedGameUpdate.field_n) {
             qb.field_i = -1;
-            eh.field_n = var11 - 1;
+            SavedGameUpdate.field_n = var11 - 1;
           }
           var7_intLifetime1 = DialogMessagePane.field_N;
-          var8Lifetime1 = eh.field_n;
+          var8Lifetime1 = SavedGameUpdate.field_n;
           if (ub.field_i) {
             ub.field_i = false;
           }
@@ -5365,7 +5365,7 @@ final class GameScreen {
             SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 25, 2048, 14022908, 10533565);
             SoftwareRasterizer.fillRectangleVerticalGradient(615, 0, 25, 2048, 14022908, 10533565);
             if (null != kd.field_m) {
-              MouseWheelInput.a(DialogMessagePane.field_N, eh.field_n, -15516);
+              MouseWheelInput.a(DialogMessagePane.field_N, SavedGameUpdate.field_n, -15516);
             }
             this.drawScrollingTowerBackdrop(false, true, -15318, true, true, (Sprite) null);
           }
@@ -6118,7 +6118,7 @@ final class GameScreen {
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
-        ae var5_ref_ae = null;
+        HighscoreQuery var5_ref_ae = null;
         int var6 = 0;
         String[][] var6_ref_String____ = null;
         int[][] var7 = null;
@@ -6153,7 +6153,7 @@ final class GameScreen {
           }
           if (decompiledFrameRemainder1) {
             if (rc.field_r == null) {
-              rc.field_r = ValidationStatusWidget.a(31, 10, (byte) -69, 1, 3);
+              rc.field_r = ValidationStatusWidget.requestHighscores(31, 10, (byte) -69, 1, 3);
             }
             var5_ref_ae = rc.field_r;
             if (!var5_ref_ae.field_n) {
@@ -6196,7 +6196,7 @@ final class GameScreen {
                 if (decompiledFrameRemainder1) {
                   if (var7[var8] != null) {
                     var2 = MouseInputHandler.field_c;
-                    var9 = LabeledWidgetContainer.a(var8, kf.field_a, 21179, var5_ref_ae);
+                    var9 = LabeledWidgetContainer.findSubmittedHighscoreRow(var8, kf.field_a, 21179, var5_ref_ae);
                     var10 = SecondaryNodeDequeIterator.field_e.stringWidth("10. ") >> 1;
                     var11 = (SecondaryNodeDequeIterator.field_e.stringWidth("10. ") >> 1) + DebouncedFieldValidator.field_i[0].fullWidth;
                     GzipDecoder.drawNineSlice(DebouncedFieldValidator.field_i, DebouncedFieldValidator.field_i[6].fullHeight + DebouncedFieldValidator.field_i[0].fullHeight + var3 * var4, 2 * var11 + 315, (byte) 113, 123 - DebouncedFieldValidator.field_i[0].fullHeight, -var11 + 162);
@@ -6229,7 +6229,7 @@ final class GameScreen {
                     }
                     if (decompiledFrameCompleted0) {
                       var13Lifetime1 = 10;
-                      if (ji.field_m != null &&
+                      if (HighscoreSubmission.field_m != null &&
                         var9 == -1) {
                         var12Lifetime1 = var13Lifetime1 * var3 + (SecondaryNodeDequeIterator.field_e.field_x + 123);
                         var14 = 16711680;
@@ -6859,7 +6859,7 @@ final class GameScreen {
         try {
           boolean decompiledFrameCompleted0 = true;
           jj.field_c = 0;
-          eh.field_l = 0;
+          SavedGameUpdate.field_l = 0;
           wc.field_g.clear(-14341);
           DequeWidgetContainer.field_B.clear(-14341);
           if (hf.field_d != null) {

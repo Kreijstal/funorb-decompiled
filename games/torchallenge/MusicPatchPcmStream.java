@@ -42,7 +42,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    final static int e(int param0) {
+    final static int getKeyboardIdleTicks(int param0) {
         int var1 = -60 % ((param0 + 80) / 42);
         return MouseInputHandler.field_a;
     }
@@ -361,7 +361,7 @@ final class MusicPatchPcmStream extends PcmStream {
 
     public static void c(int param0) {
         if (param0 != 16) {
-          MusicPatchPcmStream.e(93);
+          MusicPatchPcmStream.getKeyboardIdleTicks(93);
         }
         field_n = (int[][]) null;
         field_r = null;

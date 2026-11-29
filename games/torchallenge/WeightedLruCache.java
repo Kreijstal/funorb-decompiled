@@ -209,7 +209,7 @@ final class WeightedLruCache {
             DequeWidgetContainer.field_G = ConfirmedEmailAvailabilityValidator.field_u;
             sd.field_b = ph.field_d;
           }
-          bk.field_p = bk.field_p + 1;
+          LevelResultSubmission.field_p = LevelResultSubmission.field_p + 1;
           if (param0 != -109) {
             field_a = 50L;
           }
@@ -221,8 +221,8 @@ final class WeightedLruCache {
           }
           if (decompiledFrameRemainder0) {
             if (!DialogMessagePane.field_R) {
-              if (bk.field_p >= cf.field_a) {
-                stackIn_19_0 = (AccountServiceResult.field_e + cf.field_a > bk.field_p) ? 1 : 0;
+              if (LevelResultSubmission.field_p >= cf.field_a) {
+                stackIn_19_0 = (AccountServiceResult.field_e + cf.field_a > LevelResultSubmission.field_p) ? 1 : 0;
               } else {
                 stackIn_19_0 = 0;
               }
@@ -231,15 +231,15 @@ final class WeightedLruCache {
             }
             var2_int = stackIn_19_0;
             if (param1 == null) {
-              bk.field_p = 0;
+              LevelResultSubmission.field_p = 0;
             } else {
               if (DialogMessagePane.field_R) {
-                bk.field_p = cf.field_a;
+                LevelResultSubmission.field_p = cf.field_a;
               } else {
                 if (var2_int != 0) {
-                  bk.field_p = cf.field_a;
+                  LevelResultSubmission.field_p = cf.field_a;
                 } else {
-                  bk.field_p = 0;
+                  LevelResultSubmission.field_p = 0;
                 }
               }
             }
@@ -254,20 +254,20 @@ final class WeightedLruCache {
             bi.field_h = DequeWidgetContainer.field_G;
           }
           if (!DialogMessagePane.field_R &&
-            cf.field_a > bk.field_p &&
+            cf.field_a > LevelResultSubmission.field_p &&
             StripedProgressWidget.field_P) {
             bi.field_h = DequeWidgetContainer.field_G;
             ul.field_n = sd.field_b;
-            bk.field_p = 0;
+            LevelResultSubmission.field_p = 0;
           }
           ie.field_g = param1;
           DequeWidgetContainer.field_G = -1;
           sd.field_b = -1;
           if (DialogMessagePane.field_R) {
-            if (bk.field_p != gi.field_e) {
+            if (LevelResultSubmission.field_p != gi.field_e) {
               return;
             }
-            bk.field_p = 0;
+            LevelResultSubmission.field_p = 0;
             DialogMessagePane.field_R = false;
           }
           return;

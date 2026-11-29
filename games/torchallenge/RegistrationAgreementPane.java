@@ -52,7 +52,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
         if (3 != param0) {
           if (DualLinkNodeDeque.field_h == null) {
-            ue.b((byte) 102);
+            RankingQuery.b((byte) 102);
           }
           SecondaryNodeDequeIterator.a(52);
         } else {

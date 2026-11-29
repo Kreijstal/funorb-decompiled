@@ -74,7 +74,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final void showConnectionFailure(int param0) {
         this.field_vb.setColours(23927, 2121792, 4210752);
-        DialogMessagePane var2 = new DialogMessagePane(this, this.field_yb, bk.field_n);
+        DialogMessagePane var2 = new DialogMessagePane(this, this.field_yb, LevelResultSubmission.field_n);
         var2.addActionButton(15, param0 + 2070, DequeWidgetContainer.field_E);
         if (param0 == 13) {
           this.replaceContent(0, var2);

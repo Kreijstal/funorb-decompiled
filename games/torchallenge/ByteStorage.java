@@ -320,7 +320,7 @@ abstract class ByteStorage {
                 stackIn_82_2 = mb.field_d[0].fullHeight;
                 stackIn_82_3 = 4;
                 stackIn_83_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
-                rd.drawRadialGlowParticles(stackIn_82_0, stackIn_82_1, stackIn_82_2, stackIn_82_3, stackIn_83_4, 4, -1012815519, mb.field_d[0].fullWidth, param0 + var10Lifetime1, 2);
+                AchievementSubmission.drawRadialGlowParticles(stackIn_82_0, stackIn_82_1, stackIn_82_2, stackIn_82_3, stackIn_83_4, 4, -1012815519, mb.field_d[0].fullWidth, param0 + var10Lifetime1, 2);
                 var10Lifetime1 = var10Lifetime1 + (1 + var12Lifetime1);
                 continue;
               }
@@ -356,7 +356,7 @@ abstract class ByteStorage {
                 stackIn_101_2 = ec.field_a[1].fullHeight >> 1;
                 stackIn_101_3 = 4;
                 stackIn_102_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
-                rd.drawRadialGlowParticles(stackIn_101_0, stackIn_101_1, stackIn_101_2, stackIn_101_3, stackIn_102_4, 4, -1012815519, ec.field_a[1].fullWidth >> 1, var10Lifetime2 + (ec.field_a[1].fullWidth >> 2), 2);
+                AchievementSubmission.drawRadialGlowParticles(stackIn_101_0, stackIn_101_1, stackIn_101_2, stackIn_101_3, stackIn_102_4, 4, -1012815519, ec.field_a[1].fullWidth >> 1, var10Lifetime2 + (ec.field_a[1].fullWidth >> 2), 2);
               }
               var10Lifetime2 = var10Lifetime2 + (ec.field_a[1].storedWidth + 1);
             }
@@ -395,7 +395,7 @@ abstract class ByteStorage {
               stackIn_118_2 = mb.field_d[1].fullHeight;
               stackIn_118_3 = 4;
               stackIn_119_4 = (SpriteDecodeAndPreviewSupport.field_d % 8 == 0);
-              rd.drawRadialGlowParticles(stackIn_118_0, stackIn_118_1, stackIn_118_2, stackIn_118_3, stackIn_119_4, 4, -1012815519, mb.field_d[1].fullWidth, var22Lifetime1, 2);
+              AchievementSubmission.drawRadialGlowParticles(stackIn_118_0, stackIn_118_1, stackIn_118_2, stackIn_118_3, stackIn_119_4, 4, -1012815519, mb.field_d[1].fullWidth, var22Lifetime1, 2);
               var22Lifetime1 = var22Lifetime1 + (1 + var21Lifetime1);
             }
             var25Lifetime1 = var26;

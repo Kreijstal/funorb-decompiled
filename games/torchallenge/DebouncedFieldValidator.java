@@ -47,7 +47,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return this.evaluateValidationMessage(5);
     }
 
-    final static short[] a(pa param0, int param1, short[] param2, int param3) {
+    final static short[] a(IsaacPacketBuffer param0, int param1, short[] param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -66,7 +66,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (param1 > -91) {
             DebouncedFieldValidator.clearStaticReferences((byte) -111);
           }
-          var4_int = param0.e(param3, -126);
+          var4_int = param0.readBits(param3, -126);
           if (0 == var4_int) {
             return null;
           }
@@ -74,15 +74,15 @@ abstract class DebouncedFieldValidator implements FieldValidator {
             param2.length != var4_int) {
             param2 = new short[var4_int];
           }
-          var5 = param0.e(4, -13);
-          var6 = (short)param0.e(16, 107);
+          var5 = param0.readBits(4, -13);
+          var6 = (short)param0.readBits(16, 107);
           if (var5 <= 0) {
             for (var7 = 0; var7 < var4_int; var7++) {
               param2[var7] = (short)var6;
             }
           } else {
             for (var7 = 0; var4_int > var7; var7++) {
-              param2[var7] = (short)(var6 + param0.e(var5, -32));
+              param2[var7] = (short)(var6 + param0.readBits(var5, -32));
             }
           }
           stackIn_18_0 = (short[]) (param2);

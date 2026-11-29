@@ -247,17 +247,17 @@ final class IsaacRandom {
           if (AsyncUrlDownload.field_f < 0) {
             AsyncUrlDownload.field_f = 0;
           }
-          if (ql.field_n > 25) {
-            ql.field_n = 25;
+          if (AchievementStateRequest.field_n > 25) {
+            AchievementStateRequest.field_n = 25;
           }
           if (AsyncUrlDownload.field_f == 0) {
             ec.field_e = false;
           }
-          if (ql.field_n > 0) {
-            ql.field_n = ql.field_n - 1;
+          if (AchievementStateRequest.field_n > 0) {
+            AchievementStateRequest.field_n = AchievementStateRequest.field_n - 1;
           }
-          if (ql.field_n < 0) {
-            ql.field_n = 0;
+          if (AchievementStateRequest.field_n < 0) {
+            AchievementStateRequest.field_n = 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

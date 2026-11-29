@@ -19,7 +19,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         SavedGameLoadRequest.field_m = false;
         hl.field_e = false;
         fk.a(true, -1);
-        eh.field_p = mg.field_c;
+        SavedGameUpdate.field_p = mg.field_c;
         WidgetStyleLayer.field_a = mg.field_c;
         int var1 = -11 / ((83 - param0) / 37);
     }
@@ -33,10 +33,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         this.field_Q.clearText(param0 ^ -22617);
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void resendPendingAchievementPackets(int param0, boolean param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        rd var4 = null;
+        AchievementSubmission var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = TorChallenge.field_F ? 1 : 0;
@@ -44,15 +44,15 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (param1) {
             field_M = (int[]) null;
           }
-          var4 = (rd) (PcmOutputWorker.field_d.first((byte) 118));
+          var4 = (AchievementSubmission) (PcmOutputWorker.field_d.first((byte) 118));
           while (var4 != null) {
-            mg.a(-127, var4, param0);
-            var4 = (rd) (PcmOutputWorker.field_d.next(-270));
+            mg.writeAchievementSubmission(-127, var4, param0);
+            var4 = (AchievementSubmission) (PcmOutputWorker.field_d.next(-270));
           }
-          var2 = ji.field_q.first((byte) -49);
+          var2 = HighscoreSubmission.field_q.first((byte) -49);
           while (var2 != null) {
             TowerWallArtwork.writeLoadAchievementStateRequest(9245, param0);
-            var2 = ji.field_q.next(-270);
+            var2 = HighscoreSubmission.field_q.next(-270);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

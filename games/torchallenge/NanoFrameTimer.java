@@ -127,9 +127,9 @@ final class NanoFrameTimer extends FrameTimer {
         return var4;
     }
 
-    final static int e(int param0) {
+    final static int pollArchiveConnections(int param0) {
         if (param0 != 0) {
-          NanoFrameTimer.e(0);
+          NanoFrameTimer.pollArchiveConnections(0);
           wf.field_i.pollArchiveSources((byte) -120);
           if (!gb.field_d.pollNetwork(-59)) {
             return RichTextWidget.c((byte) 35);

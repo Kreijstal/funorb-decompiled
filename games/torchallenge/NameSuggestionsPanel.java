@@ -84,7 +84,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           }
           while (var2_int < param1.length()) {
             var3 = param1.charAt(var2_int);
-            if (!bk.a(32191, (char) var3) &&
+            if (!LevelResultSubmission.a(32191, (char) var3) &&
               !qb.isAsciiDigit((char) var3, true)) {
               return true;
             }

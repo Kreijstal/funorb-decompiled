@@ -722,7 +722,7 @@ final class LevelEntity {
         int var20Lifetime1;
         var21 = TorChallenge.field_F ? 1 : 0;
         try {
-          var5 = pa.field_v[1];
+          var5 = IsaacPacketBuffer.field_v[1];
           var6 = wf.field_c;
           var7 = 2048;
           var8 = 32 * var6[param3][0];
@@ -895,7 +895,7 @@ final class LevelEntity {
             }
             return;
           }
-          var3 = ae.field_j;
+          var3 = HighscoreQuery.field_j;
           var4 = MusicPatchPcmStream.field_n;
           if (param0 < 106) {
             this.spawnRockProjectile(92);
@@ -2598,19 +2598,19 @@ final class LevelEntity {
             var12 = var11 + var10 >> 1;
             if (var7Lifetime1 <= var12) {
               this.field_a = 1;
-              stackIn_74_0 = !(ql.field_j);
-              ql.field_j = stackIn_74_0;
+              stackIn_74_0 = !(AchievementStateRequest.field_j);
+              AchievementStateRequest.field_j = stackIn_74_0;
               if ((TorChallenge.field_F) &&
                 (var7Lifetime1 > var12)) {
                 this.field_a = -1;
-                stackIn_84_0 = !(ql.field_j);
-                ql.field_j = stackIn_84_0;
+                stackIn_84_0 = !(AchievementStateRequest.field_j);
+                AchievementStateRequest.field_j = stackIn_84_0;
               }
             } else {
               if (var7Lifetime1 > var12) {
                 this.field_a = -1;
-                stackIn_84_0 = !(ql.field_j);
-                ql.field_j = stackIn_84_0;
+                stackIn_84_0 = !(AchievementStateRequest.field_j);
+                AchievementStateRequest.field_j = stackIn_84_0;
               }
             }
           }
@@ -2927,8 +2927,8 @@ final class LevelEntity {
             this.moveTowardLaneTopEdge((byte) 120, var6);
           }
           if (IntrusiveDeque.a(var6, var7, var8, -22981)) {
-            stackIn_40_0 = !(ql.field_j);
-            ql.field_j = stackIn_40_0;
+            stackIn_40_0 = !(AchievementStateRequest.field_j);
+            AchievementStateRequest.field_j = stackIn_40_0;
             this.field_a = -this.field_a;
             stackIn_44_0 = (0 >= this.field_a) ? 0 : 1;
             var7 = stackIn_44_0;
@@ -3139,7 +3139,7 @@ final class LevelEntity {
                 AccountNameAvailabilityValidator.field_r != 17)) {
                 ContentTransitionDialog.field_jb = (-this.field_p + AccountServiceResult.field_k) / PcmOutputWorker.field_k[AccountNameAvailabilityValidator.field_r][var3_int];
                 if (ContentTransitionDialog.field_jb >= -1 + NetworkArchiveRequest.field_x[AccountNameAvailabilityValidator.field_r][var3_int] &&
-                  !ue.field_i[AccountNameAvailabilityValidator.field_r][var3_int]) {
+                  !RankingQuery.field_i[AccountNameAvailabilityValidator.field_r][var3_int]) {
                   ContentTransitionDialog.field_jb = NetworkArchiveRequest.field_x[AccountNameAvailabilityValidator.field_r][var3_int] - 1;
                   if (var7 != 0) {
                     ContentTransitionDialog.field_jb = ContentTransitionDialog.field_jb % NetworkArchiveRequest.field_x[AccountNameAvailabilityValidator.field_r][var3_int];
@@ -3252,7 +3252,7 @@ final class LevelEntity {
           lc.field_r = false;
           ni.field_b = false;
           this.field_D = 0;
-          ql.field_n = 0;
+          AchievementStateRequest.field_n = 0;
           BufferedSocket.field_p.field_Y = false;
           TowerSceneRenderer.field_q = false;
           return;
@@ -4393,13 +4393,13 @@ final class LevelEntity {
               var5 = (var4 != 0) && (var6 == 0) ? (1) : (-1);
               if (0 < var5 &&
                 2 != var3) {
-                stackIn_65_0 = !(ql.field_j);
-                ql.field_j = stackIn_65_0;
+                stackIn_65_0 = !(AchievementStateRequest.field_j);
+                AchievementStateRequest.field_j = stackIn_65_0;
               }
               if (var5 < 0 &&
                 var3 != 0) {
-                stackIn_76_0 = !(ql.field_j);
-                ql.field_j = stackIn_76_0;
+                stackIn_76_0 = !(AchievementStateRequest.field_j);
+                AchievementStateRequest.field_j = stackIn_76_0;
               }
             }
             if ((var5 * this.field_h) < (-this.field_C + this.field_M)) {
@@ -4499,7 +4499,7 @@ final class LevelEntity {
               stackIn_10_0 = var3_intLifetime1;
               return stackIn_10_0;
             }
-            if (ql.field_j) {
+            if (AchievementStateRequest.field_j) {
               var11 = 64 * (var10[1][1] + 1);
               if (var12 >= var11) {
                 var3_intLifetime1Lifetime1 = -1;
@@ -4514,14 +4514,14 @@ final class LevelEntity {
             var9 = stackIn_23_0;
             if (var9 != 0) {
               var3_intLifetime1Lifetime2 = -1;
-              if (ql.field_j) {
+              if (AchievementStateRequest.field_j) {
                 var3_intLifetime1Lifetime2 = -var3_intLifetime1Lifetime2;
               }
               stackIn_33_0 = var3_intLifetime1Lifetime2;
               return stackIn_33_0;
             }
             var3_intLifetime1Lifetime3 = 1;
-            if (ql.field_j) {
+            if (AchievementStateRequest.field_j) {
               var3_intLifetime1Lifetime3 = -var3_intLifetime1Lifetime3;
             }
             stackIn_27_0 = var3_intLifetime1Lifetime3;
@@ -4536,7 +4536,7 @@ final class LevelEntity {
             stackIn_41_0 = var3_intLifetime2;
             return stackIn_41_0;
           }
-          if (ql.field_j) {
+          if (AchievementStateRequest.field_j) {
             stackIn_49_0 = (var8 < var16) ? 0 : 1;
             var9Lifetime1 = stackIn_49_0;
             if (var9Lifetime1 != 0) {
@@ -4551,14 +4551,14 @@ final class LevelEntity {
           var11Lifetime1 = 64 * (1 + var10[1][1]);
           if (var11Lifetime1 > var12) {
             var3_intLifetime4 = 1;
-            if (ql.field_j) {
+            if (AchievementStateRequest.field_j) {
               var3_intLifetime4 = -var3_intLifetime4;
             }
             stackIn_64_0 = var3_intLifetime4;
             return stackIn_64_0;
           }
           var3_intLifetime5 = -1;
-          if (ql.field_j) {
+          if (AchievementStateRequest.field_j) {
             var3_intLifetime5 = -var3_intLifetime5;
           }
           stackIn_58_0 = var3_intLifetime5;
@@ -5259,7 +5259,7 @@ final class LevelEntity {
           if (param1 != -21) {
             this.tickFirstBoss(85);
           }
-          if (ql.field_j) {
+          if (AchievementStateRequest.field_j) {
             var3_int = -var3_int;
           }
           stackIn_16_0 = var3_int;
@@ -5455,7 +5455,7 @@ final class LevelEntity {
             !cl.field_z) {
             if (param5 != 28) {
               if (TriangleMesh.isTileIndexedEnemyType(param5, param6 ^ -2658)) {
-                var20 = ae.field_s[AccountRegistrationPanel.field_T[param5]];
+                var20 = HighscoreQuery.field_s[AccountRegistrationPanel.field_T[param5]];
                 if (var21 != 0) {
                   var20 = lh.field_q[fh.field_e];
                   var20 = 96;
@@ -5671,8 +5671,8 @@ final class LevelEntity {
                 return;
               }
               if (this.field_kb >= 0 &&
-                this.field_kb < tc.field_m[var8].length) {
-                var11 = tc.field_m[var8][this.field_kb];
+                this.field_kb < LevelProgressRequest.field_m[var8].length) {
+                var11 = LevelProgressRequest.field_m[var8][this.field_kb];
                 if (var11 < 0 &&
                   !param3) {
                   return;
@@ -5702,7 +5702,7 @@ final class LevelEntity {
                         var22 = 0;
                         break;
                       }
-                      var21 = var21 + ae.field_u[var7_int][var8][var22];
+                      var21 = var21 + HighscoreQuery.field_u[var7_int][var8][var22];
                       var22++;
                     } while (var27 == 0);
                     var23 = var19_int;
@@ -5711,7 +5711,7 @@ final class LevelEntity {
                         var23 = -1;
                         break;
                       }
-                      var22 = var22 + ae.field_u[var7_int][var8][var23];
+                      var22 = var22 + HighscoreQuery.field_u[var7_int][var8][var23];
                       var23++;
                     } while (var27 == 0);
                     boolean decompiledFrameRemainder1 = true;
@@ -5741,7 +5741,7 @@ final class LevelEntity {
                         }
                       }
                     }
-                    var24 = ae.field_u[var7_int][var8][this.field_kb];
+                    var24 = HighscoreQuery.field_u[var7_int][var8][this.field_kb];
                     if (this.field_D <= var24) {
                       var22 = var22 + this.field_D;
                       if (var27 != 0) {
@@ -5930,28 +5930,28 @@ final class LevelEntity {
           if (param1 == 0 &&
             var3_int != 0) {
             var4 = 0;
-            if (ql.field_j) {
+            if (AchievementStateRequest.field_j) {
               var4 = 1;
             }
           }
           if (param1 == 0 &&
             var3_int == 0) {
             var4 = 2;
-            if (ql.field_j) {
+            if (AchievementStateRequest.field_j) {
               var4 = 1;
             }
           }
           if (param1 == 1 &&
             var3_int != 0) {
             var4 = 1;
-            if (ql.field_j) {
+            if (AchievementStateRequest.field_j) {
               var4 = 0;
             }
           }
           if (1 == param1 &&
             var3_int == 0) {
             var4 = 1;
-            if (ql.field_j) {
+            if (AchievementStateRequest.field_j) {
               var4 = 2;
             }
           }
@@ -6168,7 +6168,7 @@ final class LevelEntity {
         try {
           var3_int = AccountRegistrationPanel.field_T[param0];
           this.field_I = pl.field_b[var3_int];
-          this.field_w = ae.field_A[var3_int];
+          this.field_w = HighscoreQuery.field_A[var3_int];
           if (this.variant > 2) {
             return;
           }
@@ -6276,7 +6276,7 @@ final class LevelEntity {
                       this.field_g != 5 ||
                       !(EmailLoginCredentials.field_h[6][fh.field_e] > 0)) {
                       if (this.field_L != 9 && (this.field_L != 0 ||
-                        !bk.field_w)) {
+                        !LevelResultSubmission.field_w)) {
                         if (this.field_L != 0 ||
                           0 != this.field_Q) {
                           if (this.field_L == 0 &&
@@ -6338,7 +6338,7 @@ final class LevelEntity {
                         if ((decompiledFrameRemainder1) &&
                           (decompiledFrameRemainder1 = (!(this.field_j) ||
                           this.field_Q == 0))) {
-                          bk.field_w = false;
+                          LevelResultSubmission.field_w = false;
                           decompiledFrameRemainder1 = (var4 != 0);
                         }
                       }
@@ -6643,7 +6643,7 @@ final class LevelEntity {
           var8 = 0;
           stackIn_7_0 = (0 <= this.field_a) ? 0 : 1;
           var9 = stackIn_7_0;
-          var10 = ae.field_s[AccountRegistrationPanel.field_T[this.type]];
+          var10 = HighscoreQuery.field_s[AccountRegistrationPanel.field_T[this.type]];
           stackIn_11_0 = (0 >= this.field_G) ? 0 : 1;
           var11 = stackIn_11_0;
           var12 = DefaultTextWidgetRenderer.field_l[AccountRegistrationPanel.field_T[this.type]] ? 1 : 0;
@@ -6654,18 +6654,18 @@ final class LevelEntity {
           if (this.type == 24) {
             if (this.field_a < 0) {
               if (TowerPassageAndCombatState.field_f == null) {
-                TowerPassageAndCombatState.field_f = new Sprite(ki.field_e[AccountRegistrationPanel.field_T[24]], ae.field_s[AccountRegistrationPanel.field_T[24]]);
+                TowerPassageAndCombatState.field_f = new Sprite(ki.field_e[AccountRegistrationPanel.field_T[24]], HighscoreQuery.field_s[AccountRegistrationPanel.field_T[24]]);
               }
               TowerPassageAndCombatState.field_f.bindAsRenderTarget();
               SoftwareRasterizer.clearRaster();
               EditableTextField.field_O.drawFlippedHorizontal(0, 0);
               SectorCacheStore.field_f.bindAsTarget(110);
-              TowerPassageAndCombatState.field_f.drawScaled(param2, param3, param5 - param2, ae.field_s[AccountRegistrationPanel.field_T[24]]);
+              TowerPassageAndCombatState.field_f.drawScaled(param2, param3, param5 - param2, HighscoreQuery.field_s[AccountRegistrationPanel.field_T[24]]);
               if (var15 == 0) {
                 return;
               }
             }
-            EditableTextField.field_O.drawScaled(param2, param3, -param2 + param5, ae.field_s[AccountRegistrationPanel.field_T[24]]);
+            EditableTextField.field_O.drawScaled(param2, param3, -param2 + param5, HighscoreQuery.field_s[AccountRegistrationPanel.field_T[24]]);
             return;
           }
           if (0 <= AccountRegistrationPanel.field_T[this.type] &&
@@ -6717,14 +6717,14 @@ final class LevelEntity {
                         var15 != 0) {
                         this.projectEntityBoundsToScreen(param1, param0, 256 * (16 + (this.field_I - pl.field_b[AccountRegistrationPanel.field_T[22]])) / 32 + this.field_B, this.y, this.x, 22, 2657, -128 + this.field_u);
                       }
-                      ah.field_d[AccountRegistrationPanel.field_T[22]][1][this.variant][0].drawScaled(MusicPatchNode.field_n[0], MusicPatchNode.field_n[2], MusicPatchNode.field_n[1] - MusicPatchNode.field_n[0], ae.field_s[AccountRegistrationPanel.field_T[22]]);
+                      ah.field_d[AccountRegistrationPanel.field_T[22]][1][this.variant][0].drawScaled(MusicPatchNode.field_n[0], MusicPatchNode.field_n[2], MusicPatchNode.field_n[1] - MusicPatchNode.field_n[0], HighscoreQuery.field_s[AccountRegistrationPanel.field_T[22]]);
                       if ((var15 != 0) && (this.field_P == 1 &&
                         !this.field_T)) {
                         if (var9 != 0) {
                           this.projectEntityBoundsToScreen(param1, param0, this.field_B + (-32 + (-pl.field_b[AccountRegistrationPanel.field_T[22]] + this.field_I)) * 256 / 32, this.y, this.x, 22, 2657, -256 + this.field_u);
                         }
                         this.projectEntityBoundsToScreen(param1, param0, 256 + this.field_B, this.y, this.x, 22, 2657, this.field_u - 256);
-                        ah.field_d[AccountRegistrationPanel.field_T[22]][1][this.variant][0].drawScaled(MusicPatchNode.field_n[0], MusicPatchNode.field_n[2], -MusicPatchNode.field_n[0] + MusicPatchNode.field_n[1], ae.field_s[AccountRegistrationPanel.field_T[22]]);
+                        ah.field_d[AccountRegistrationPanel.field_T[22]][1][this.variant][0].drawScaled(MusicPatchNode.field_n[0], MusicPatchNode.field_n[2], -MusicPatchNode.field_n[0] + MusicPatchNode.field_n[1], HighscoreQuery.field_s[AccountRegistrationPanel.field_T[22]]);
                       }
                     } else {
                       if (this.field_P == 1 &&
@@ -6736,7 +6736,7 @@ final class LevelEntity {
                           var15 != 0) {
                           this.projectEntityBoundsToScreen(param1, param0, 256 + this.field_B, this.y, this.x, 22, 2657, this.field_u - 256);
                         }
-                        ah.field_d[AccountRegistrationPanel.field_T[22]][1][this.variant][0].drawScaled(MusicPatchNode.field_n[0], MusicPatchNode.field_n[2], -MusicPatchNode.field_n[0] + MusicPatchNode.field_n[1], ae.field_s[AccountRegistrationPanel.field_T[22]]);
+                        ah.field_d[AccountRegistrationPanel.field_T[22]][1][this.variant][0].drawScaled(MusicPatchNode.field_n[0], MusicPatchNode.field_n[2], -MusicPatchNode.field_n[0] + MusicPatchNode.field_n[1], HighscoreQuery.field_s[AccountRegistrationPanel.field_T[22]]);
                       }
                     }
                   }
@@ -7195,7 +7195,7 @@ final class LevelEntity {
                         stackIn_132_2 = ((Sprite) (var11)).fullHeight;
                         stackIn_132_3 = 4;
                         stackIn_133_4 = (SpriteDecodeAndPreviewSupport.field_d % 8 == 0);
-                        rd.drawRadialGlowParticles(stackIn_132_0, stackIn_132_1, stackIn_132_2, stackIn_132_3, stackIn_133_4, 4, -1012815519, ((Sprite) (var11)).fullWidth, var4_int, 10);
+                        AchievementSubmission.drawRadialGlowParticles(stackIn_132_0, stackIn_132_1, stackIn_132_2, stackIn_132_3, stackIn_133_4, 4, -1012815519, ((Sprite) (var11)).fullWidth, var4_int, 10);
                       }
                     }
                   } else {
@@ -7206,7 +7206,7 @@ final class LevelEntity {
                     stackIn_132_2 = ((Sprite) (var11)).fullHeight;
                     stackIn_132_3 = 4;
                     stackIn_133_4 = (SpriteDecodeAndPreviewSupport.field_d % 8 == 0);
-                    rd.drawRadialGlowParticles(stackIn_132_0, stackIn_132_1, stackIn_132_2, stackIn_132_3, stackIn_133_4, 4, -1012815519, ((Sprite) (var11)).fullWidth, var4_int, 10);
+                    AchievementSubmission.drawRadialGlowParticles(stackIn_132_0, stackIn_132_1, stackIn_132_2, stackIn_132_3, stackIn_133_4, 4, -1012815519, ((Sprite) (var11)).fullWidth, var4_int, 10);
                   }
                 }
               }
@@ -7233,14 +7233,14 @@ final class LevelEntity {
                   stackIn_156_2 = ec.field_a[4].fullHeight;
                   stackIn_156_3 = 4;
                   stackIn_157_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
-                  rd.drawRadialGlowParticles(stackIn_156_0, stackIn_156_1, stackIn_156_2, stackIn_156_3, stackIn_157_4, 4, -1012815519, ec.field_a[4].fullWidth, var4_int, 2);
+                  AchievementSubmission.drawRadialGlowParticles(stackIn_156_0, stackIn_156_1, stackIn_156_2, stackIn_156_3, stackIn_157_4, 4, -1012815519, ec.field_a[4].fullWidth, var4_int, 2);
                   if (var19 != 0) {
                     stackIn_163_0 = p.field_f[e.b((byte) 57, 10)];
                     stackIn_163_1 = var6 + (ec.field_a[5].fullWidth >> 2);
                     stackIn_163_2 = ec.field_a[5].fullHeight >> 1;
                     stackIn_163_3 = 4;
                     stackIn_164_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
-                    rd.drawRadialGlowParticles(stackIn_163_0, stackIn_163_1, stackIn_163_2, stackIn_163_3, stackIn_164_4, 4, -1012815519, ec.field_a[5].fullWidth >> 1, (ec.field_a[5].fullWidth >> 2) + var4_int, 2);
+                    AchievementSubmission.drawRadialGlowParticles(stackIn_163_0, stackIn_163_1, stackIn_163_2, stackIn_163_3, stackIn_164_4, 4, -1012815519, ec.field_a[5].fullWidth >> 1, (ec.field_a[5].fullWidth >> 2) + var4_int, 2);
                   }
                 }
               } else {
@@ -7249,7 +7249,7 @@ final class LevelEntity {
                 stackIn_163_2 = ec.field_a[5].fullHeight >> 1;
                 stackIn_163_3 = 4;
                 stackIn_164_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
-                rd.drawRadialGlowParticles(stackIn_163_0, stackIn_163_1, stackIn_163_2, stackIn_163_3, stackIn_164_4, 4, -1012815519, ec.field_a[5].fullWidth >> 1, (ec.field_a[5].fullWidth >> 2) + var4_int, 2);
+                AchievementSubmission.drawRadialGlowParticles(stackIn_163_0, stackIn_163_1, stackIn_163_2, stackIn_163_3, stackIn_164_4, 4, -1012815519, ec.field_a[5].fullWidth >> 1, (ec.field_a[5].fullWidth >> 2) + var4_int, 2);
               }
             }
             var12 = 0;
@@ -7458,7 +7458,7 @@ final class LevelEntity {
                   me.field_g == 17) {
                   if (10 != this.field_L) {
                     if (this.field_L == 9) {
-                      bk.field_w = true;
+                      LevelResultSubmission.field_w = true;
                     }
                     this.field_L = 0;
                     sf.field_c = sf.field_c + 1;
@@ -7480,10 +7480,10 @@ final class LevelEntity {
                     return;
                   }
                   TowerSceneRenderer.field_q = true;
-                  if (0 < ql.field_n) {
+                  if (0 < AchievementStateRequest.field_n) {
                     return;
                   }
-                  ql.field_n = 25;
+                  AchievementStateRequest.field_n = 25;
                   if (var11 == 0) {
                     return;
                   }
@@ -8718,7 +8718,7 @@ final class LevelEntity {
         var12 = TorChallenge.field_F ? 1 : 0;
         try {
           var2 = bf.field_o;
-          var3 = ae.field_m;
+          var3 = HighscoreQuery.field_m;
           if (param0 != -74) {
             field_A = (int[]) null;
           }
@@ -9186,7 +9186,7 @@ final class LevelEntity {
           }
           stackIn_65_0 = (stackIn_61_0 != this.field_kb) ? 0 : 1;
           var10Lifetime2 = stackIn_65_0;
-          var11Lifetime1 = -1 + ae.field_u[var2_int][var3][this.field_kb];
+          var11Lifetime1 = -1 + HighscoreQuery.field_u[var2_int][var3][this.field_kb];
           var12 = FullscreenNoticeType.field_j[var2_int][var3][this.field_kb] ? 1 : 0;
           stackIn_69_0 = (this.field_D < var11Lifetime1) ? 0 : 1;
           var13 = stackIn_69_0;
@@ -9648,8 +9648,8 @@ final class LevelEntity {
                 if (BufferedCacheFile.field_e) {
                   stackIn_113_0 = !(BufferedCacheFile.field_e);
                   BufferedCacheFile.field_e = stackIn_113_0;
-                  stackIn_117_0 = !(ql.field_j);
-                  ql.field_j = stackIn_117_0;
+                  stackIn_117_0 = !(AchievementStateRequest.field_j);
+                  AchievementStateRequest.field_j = stackIn_117_0;
                 }
                 ProxySocketConnector.field_o = -param0.field_db + param0.field_d;
                 decompiledSharedTail1 = (var12 != 0);
@@ -10217,17 +10217,17 @@ final class LevelEntity {
               boolean decompiledSharedTail0 = (var6_int == 0);
               if (!decompiledSharedTail0) {
                 if (TowerPassageAndCombatState.field_f == null) {
-                  TowerPassageAndCombatState.field_f = new Sprite(ki.field_e[AccountRegistrationPanel.field_T[24]], ae.field_s[AccountRegistrationPanel.field_T[24]]);
+                  TowerPassageAndCombatState.field_f = new Sprite(ki.field_e[AccountRegistrationPanel.field_T[24]], HighscoreQuery.field_s[AccountRegistrationPanel.field_T[24]]);
                 }
                 TowerPassageAndCombatState.field_f.bindAsRenderTarget();
                 SoftwareRasterizer.clearRaster();
                 EditableTextField.field_O.drawFlippedHorizontal(0, 0);
                 SectorCacheStore.field_f.bindAsTarget(126);
-                TowerPassageAndCombatState.field_f.drawScaled(var15, param1 + var14, var8 * var16 / this.field_I, ae.field_s[AccountRegistrationPanel.field_T[24]]);
+                TowerPassageAndCombatState.field_f.drawScaled(var15, param1 + var14, var8 * var16 / this.field_I, HighscoreQuery.field_s[AccountRegistrationPanel.field_T[24]]);
                 decompiledSharedTail0 = (var17 != 0);
               }
               if (decompiledSharedTail0) {
-                EditableTextField.field_O.drawScaled(var15, param1 + var14, var16 * var8 / this.field_I, ae.field_s[AccountRegistrationPanel.field_T[24]]);
+                EditableTextField.field_O.drawScaled(var15, param1 + var14, var16 * var8 / this.field_I, HighscoreQuery.field_s[AccountRegistrationPanel.field_T[24]]);
               }
             }
           }
@@ -10308,12 +10308,12 @@ final class LevelEntity {
             var11Lifetime2 = 192;
             if (fh.field_e == 0 &&
               TowerSceneRenderer.field_q &&
-              ql.field_n > 0) {
-              var11Lifetime2 = ql.field_n * 192 / 25;
+              AchievementStateRequest.field_n > 0) {
+              var11Lifetime2 = AchievementStateRequest.field_n * 192 / 25;
             }
             if (fh.field_e != 0 ||
               !TowerSceneRenderer.field_q ||
-              ql.field_n != 0) {
+              AchievementStateRequest.field_n != 0) {
               if (var6_int != 0) {
                 var12_intLifetime2 = ol.field_e[fh.field_e][0];
                 var13Lifetime2 = ol.field_e[fh.field_e][0];

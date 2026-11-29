@@ -95,7 +95,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     final void showAccountCreationConnectionFailure(byte param0) {
-        this.showAccountCreationResult(true, mg.createAccountErrorResult((byte) 122, pa.field_u, 248), (byte) 57);
+        this.showAccountCreationResult(true, mg.createAccountErrorResult((byte) 122, IsaacPacketBuffer.field_u, 248), (byte) 57);
         if (param0 != 21) {
           InteractiveWidget var3 = (InteractiveWidget) null;
           this.onWidgetActivated((InteractiveWidget) null, 30, -74, -95, false);
@@ -122,7 +122,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                   qc.a(0);
                 }
                 this.field_Eb = true;
-                var4 = pa.field_u;
+                var4 = IsaacPacketBuffer.field_u;
               }
             } else {
               var4 = qb.field_f;

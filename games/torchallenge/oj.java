@@ -49,7 +49,7 @@ final class oj {
                 this.var4 = 0;
             }
             void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
-                ji.field_r = param1;
+                HighscoreSubmission.field_r = param1;
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("loginm3", false);
                 if (var2 != null) {
                   AccountAndRankingSupport.field_d = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
@@ -80,7 +80,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("error_js5connect", false);
                 if (var2 != null) {
-                  bk.field_r = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  LevelResultSubmission.field_r = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("login_gameupdated", false);
                 if (null != var2) {
@@ -92,7 +92,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_ineligible", false);
                 if (null != var2) {
-                  pa.field_u = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  IsaacPacketBuffer.field_u = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("usernameprompt", false);
                 if (null != var2) {
@@ -1157,7 +1157,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("connectionrestored", false);
                 if (var2 != null) {
-                  bk.field_n = StrongCacheEntry.decodeCp1252Bytes(param0 ^ -17660, var2);
+                  LevelResultSubmission.field_n = StrongCacheEntry.decodeCp1252Bytes(param0 ^ -17660, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("warning_ifyouquit", false);
                 if (null != var2) {
@@ -1413,7 +1413,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_displayname", false);
                 if (var2 != null) {
-                  pa.field_t = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  IsaacPacketBuffer.field_t = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_password", false);
                 if (var2 != null) {
@@ -1617,7 +1617,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_alert_passchars", false);
                 if (null != var2) {
-                  rd.field_j = StrongCacheEntry.decodeCp1252Bytes(param0 ^ -17660, var2);
+                  AchievementSubmission.field_j = StrongCacheEntry.decodeCp1252Bytes(param0 ^ -17660, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_alert_passrepeated", false);
                 if (null != var2) {
@@ -1657,7 +1657,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_alert_invalidage", false);
                 if (var2 != null) {
-                  ue.field_l = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  RankingQuery.field_l = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_alert_yearrange", false);
                 if (null != var2) {
@@ -1845,7 +1845,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("loading_extradata", false);
                 if (null != var2) {
-                  bk.field_l = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  LevelResultSubmission.field_l = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("loading_languages", false);
                 if (var2 != null) {
@@ -2511,27 +2511,27 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("quickchat_shortcut_keys,0", false);
                 if (null != var2) {
-                  ji.field_u[0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  HighscoreSubmission.field_u[0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("quickchat_shortcut_keys,1", false);
                 if (null != var2) {
-                  ji.field_u[1] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param0, -17660), var2);
+                  HighscoreSubmission.field_u[1] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param0, -17660), var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("quickchat_shortcut_keys,2", false);
                 if (null != var2) {
-                  ji.field_u[2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  HighscoreSubmission.field_u[2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("quickchat_shortcut_keys,3", false);
                 if (var2 != null) {
-                  ji.field_u[3] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  HighscoreSubmission.field_u[3] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("quickchat_shortcut_keys,4", false);
                 if (var2 != null) {
-                  ji.field_u[4] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  HighscoreSubmission.field_u[4] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("quickchat_shortcut_keys,5", false);
                 if (var2 != null) {
-                  ji.field_u[5] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  HighscoreSubmission.field_u[5] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("keychar_the_character_under_questionmark", false);
                 if (var2 != null) {
@@ -3035,7 +3035,7 @@ final class oj {
                 if (null != var2) {
                   StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
-                ji.field_r = null;
+                HighscoreSubmission.field_r = null;
             }
             void run() {
                 var3 = TorChallenge.field_F ? 1 : 0;

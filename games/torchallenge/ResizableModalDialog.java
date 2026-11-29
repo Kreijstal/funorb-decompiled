@@ -14,12 +14,12 @@ abstract class ResizableModalDialog extends ModalDialog {
     private int field_ab;
     static int[][][][] field_X;
 
-    final static tc b(int param0, int param1, int param2, int param3) {
-        tc var4 = new tc();
+    final static LevelProgressRequest requestLevelProgress(int param0, int param1, int param2, int param3) {
+        LevelProgressRequest var4 = new LevelProgressRequest();
         var4.field_n = new int[param0];
         var4.field_j = param3;
         MatchingFieldValidator.field_q.addLast(var4, -104);
-        ue.a(var4, param1 ^ 258, param2);
+        RankingQuery.writeLevelProgressQuery(var4, param1 ^ 258, param2);
         if (param1 != 256) {
           ResizableModalDialog.b(-126, -115, -75, 79, 102);
         }

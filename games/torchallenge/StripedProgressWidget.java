@@ -28,18 +28,18 @@ final class StripedProgressWidget extends UiComponent {
         field_C = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingSavedGamePackets(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        eh var4 = null;
+        SavedGameUpdate var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
-          var4 = (eh) (FullscreenStatusDialog.field_cb.first((byte) -43));
+          var4 = (SavedGameUpdate) (FullscreenStatusDialog.field_cb.first((byte) -43));
           while (var4 != null) {
             LoadingStatusAndSavePackets.writeSaveGameUpdatePacket((byte) 61, param1, var4);
-            var4 = (eh) (FullscreenStatusDialog.field_cb.next(param0 + 26175));
+            var4 = (SavedGameUpdate) (FullscreenStatusDialog.field_cb.next(param0 + 26175));
           }
           if (param0 != -26445) {
             field_G = (BitmapFont) null;

@@ -90,7 +90,7 @@ final class AccountServiceResult {
         try {
           var4_int = -1;
           for (var5 = param2; var5 < param3; var5++) {
-            var4_int = ae.field_w[255 & (var4_int ^ param1[var5])] ^ var4_int >>> 8;
+            var4_int = HighscoreQuery.field_w[255 & (var4_int ^ param1[var5])] ^ var4_int >>> 8;
           }
           if (param0 < 33) {
             field_e = -18;
@@ -211,7 +211,7 @@ final class AccountServiceResult {
             var17 = var4_ref_vg;
             var17Lifetime2 = var4_ref_vg;
             var4_ref_vg.computeBoundsIfNeeded(-105);
-            ue.a(var3, false);
+            RankingQuery.a(var3, false);
             var5 = var4_ref_vg.field_p + var4_ref_vg.field_e >> 1;
             var6 = var4_ref_vg.field_K + var4_ref_vg.field_N >> 1;
             var7 = var4_ref_vg.field_B + var4_ref_vg.field_h >> 1;
@@ -259,7 +259,7 @@ final class AccountServiceResult {
             }
             var21[var16] = -2147483648;
             var17Lifetime1 = qc.field_a[var16];
-            ue.a(var16, false);
+            RankingQuery.a(var16, false);
             for (var18 = 0; var18 < 3; var18++) {
               PacketBuffer.field_n[var18] = PacketBuffer.field_n[var18] + ok.field_d[var15][var18];
             }

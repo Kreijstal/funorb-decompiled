@@ -27,7 +27,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         if (param0 >= -102) {
           field_C = (int[]) null;
         }
-        ji.field_n = null;
+        HighscoreSubmission.field_n = null;
         TextLineMetrics.field_b = null;
         FrameTimer.field_c = null;
     }

@@ -501,7 +501,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(20, 60, "", var3, this.field_P, 170, FullscreenFocusCanvas.field_f));
         var3 = var3 + this.addLabeledField((byte) 127, var3, NanoFrameTimer.field_n, 170, this.field_X);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(false, this.field_K, var3, AlternateNumericLoginCredentials.field_k, 170, ua.field_b));
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(false, this.field_Q, var3, pa.field_t, 170, te.field_a) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(false, this.field_Q, var3, IsaacPacketBuffer.field_t, 170, te.field_a) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, this.field_S, MusicPatchEnvelope.field_m, 170, 124);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_p - 90, 25, this.field_W, true, this.field_p - 120, 5, GameApplet.field_f, 11579568, LogoMeshMaterial.field_a);
         this.addChild(0, var4);

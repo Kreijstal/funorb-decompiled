@@ -16,7 +16,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         ub.field_h = 0;
         DirectByteStorage.field_j = 0;
         EmailLoginCredentials.field_i = 0;
-        FullscreenNoticeType.field_d = eh.field_k;
+        FullscreenNoticeType.field_d = SavedGameUpdate.field_k;
         ByteStorage.field_c = new MenuSelectionInput(2);
         ByteStorage.field_c.initializeSelection((byte) -123, param1, -1, pf.a(ph.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u));
     }
@@ -46,11 +46,11 @@ abstract class ArchiveRequest extends DualLinkNode {
           var9 = param2[var7_int - 1] + param2[0] >> 1;
           for (var10 = 0; var10 < 3; var10++) {
             AsyncUrlDownload.field_e[var10][param3].bindAsRenderTarget();
-            SoftwareRasterizer.saveClip(ae.field_y);
+            SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
             if (var7_int > 0) {
               SoftwareRasterizer.intersectClip(0, 0, var7_int, var8);
               SpriteRasterEffects.drawOpaqueWithColumnBrightness(cg.field_b[var10][param0][var7_int - 1], param2);
-              SoftwareRasterizer.restoreClip(ae.field_y);
+              SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
               SectorCacheStore.field_f.bindAsTarget(-106);
             }
           }
@@ -58,7 +58,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           var10Lifetime1 = var12;
           while (var12 <= 1) {
             StrongCacheEntry.field_v[var12][param3].bindAsRenderTarget();
-            SoftwareRasterizer.saveClip(ae.field_y);
+            SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
             if (var12 == 0 &&
               param0 == 0) {
               var7_intLifetime1 = param5[param3][1] - param4[param3][0];
@@ -74,7 +74,7 @@ abstract class ArchiveRequest extends DualLinkNode {
             if (var7_intLifetime1 > 0) {
               SoftwareRasterizer.intersectClip(0, 0, var7_intLifetime1, var8);
               SpriteRasterEffects.drawOpaqueWithBrightness(fh.field_a[param0][var7_intLifetime1 - 1], var9);
-              SoftwareRasterizer.restoreClip(ae.field_y);
+              SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
               SectorCacheStore.field_f.bindAsTarget(-106);
             }
             var12++;
@@ -124,7 +124,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           field_r = 30;
         }
         IndexedSprite var1 = new IndexedSprite(ij.field_B, le.field_g, GameApplet.field_e[0], ImageProducerRasterBuffer.field_t[0], MusicPatchPcmStream.field_r[0], TextLayout.field_e[0], NineSliceFrame.field_a[0], WhirlpoolHasher.field_m);
-        p.a(0);
+        p.clearDecodedSpriteData(0);
         return var1;
     }
 

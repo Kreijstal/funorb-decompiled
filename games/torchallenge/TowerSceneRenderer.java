@@ -47,7 +47,7 @@ final class TowerSceneRenderer {
               var10 = SocketConnector.field_l[param0][param2][0][0];
             }
           }
-          SoftwareRasterizer.saveClip(ae.field_y);
+          SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
           SoftwareRasterizer.intersectClip(var9, param1, var10, param4);
           if ((1 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[param0][param2]][param5]) > 0) {
             sf.field_d[param6][param2][var11].drawOpaque(var9, param1);
@@ -61,7 +61,7 @@ final class TowerSceneRenderer {
           if ((8 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[param0][param2]][param5]) > 0) {
             sf.field_d[param6][param2][var11].drawOpaque(var9, 48 + param1);
           }
-          SoftwareRasterizer.restoreClip(ae.field_y);
+          SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
         }
         return;
     }
@@ -376,24 +376,24 @@ final class TowerSceneRenderer {
                         }
                         if (6 == param4 &&
                           param0) {
-                          SoftwareRasterizer.saveClip(ae.field_y);
+                          SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                           var17 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 0, 101, var20);
-                          SoftwareRasterizer.restoreClip(ae.field_y);
+                          SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                           var16 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 1, 115, var20);
-                          SoftwareRasterizer.restoreClip(ae.field_y);
+                          SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                         }
                         if (param4 == 6 &&
                           0 == (16 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[var19][var21]][var20])) {
-                          SoftwareRasterizer.saveClip(ae.field_y);
+                          SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                           var22 = this.field_r[ArchiveNetworkClient.field_a[var19][var21]][var20];
                           this.drawTowerSurfaceBands(var19, var12Lifetime1, var21, var18, var12Lifetime1 + 64, var20, var22, -10440);
-                          SoftwareRasterizer.restoreClip(ae.field_y);
+                          SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                         }
                         if (param4 == 2 &&
                           param0) {
-                          SoftwareRasterizer.saveClip(ae.field_y);
+                          SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                           var16 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 2, 113, var20);
-                          SoftwareRasterizer.restoreClip(ae.field_y);
+                          SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                         }
                         if (6 == param4) {
                           if (SocketConnector.field_l[var19][var21][0][0] <= param7 &&
@@ -406,10 +406,10 @@ final class TowerSceneRenderer {
                           if (ArchiveNetworkClient.field_a[var19][var21] == this.field_l &&
                             this.field_i == var20 &&
                             ol.field_a) {
-                            SoftwareRasterizer.saveClip(ae.field_y);
+                            SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                             SoftwareRasterizer.restoreClip(vd.field_e);
                             SoftwareRasterizer.drawRectangleOutline(SocketConnector.field_l[var19][var21][0][0], var12Lifetime1, -SocketConnector.field_l[var19][var21][0][0] + SocketConnector.field_l[var19][var21][0][1], 64, 16777215);
-                            SoftwareRasterizer.intersectClip(ae.field_y[0], ae.field_y[1], ae.field_y[2], ae.field_y[3]);
+                            SoftwareRasterizer.intersectClip(HighscoreQuery.field_y[0], HighscoreQuery.field_y[1], HighscoreQuery.field_y[2], HighscoreQuery.field_y[3]);
                             if (var16 != null &&
                               NodeHashTableIterator.field_j == null) {
                               NodeHashTableIterator.field_j = (LevelEntity) (var16);
@@ -481,24 +481,24 @@ final class TowerSceneRenderer {
                         }
                         if (6 == param4 &&
                           param0) {
-                          SoftwareRasterizer.saveClip(ae.field_y);
+                          SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                           var17 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 0, 101, var20);
-                          SoftwareRasterizer.restoreClip(ae.field_y);
+                          SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                           var16 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 1, 115, var20);
-                          SoftwareRasterizer.restoreClip(ae.field_y);
+                          SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                         }
                         if (param4 == 6 &&
                           0 == (16 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[var19][var21]][var20])) {
-                          SoftwareRasterizer.saveClip(ae.field_y);
+                          SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                           var22Lifetime2 = this.field_r[ArchiveNetworkClient.field_a[var19][var21]][var20];
                           this.drawTowerSurfaceBands(var19, var12Lifetime1, var21, var18, var12Lifetime1 + 64, var20, var22Lifetime2, -10440);
-                          SoftwareRasterizer.restoreClip(ae.field_y);
+                          SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                         }
                         if (param4 == 2 &&
                           param0) {
-                          SoftwareRasterizer.saveClip(ae.field_y);
+                          SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                           var16 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 2, 113, var20);
-                          SoftwareRasterizer.restoreClip(ae.field_y);
+                          SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                         }
                         if (6 != param4) {
                           continue;
@@ -519,10 +519,10 @@ final class TowerSceneRenderer {
                         if (!ol.field_a) {
                           continue;
                         }
-                        SoftwareRasterizer.saveClip(ae.field_y);
+                        SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                         SoftwareRasterizer.restoreClip(vd.field_e);
                         SoftwareRasterizer.drawRectangleOutline(SocketConnector.field_l[var19][var21][0][0], var12Lifetime1, -SocketConnector.field_l[var19][var21][0][0] + SocketConnector.field_l[var19][var21][0][1], 64, 16777215);
-                        SoftwareRasterizer.intersectClip(ae.field_y[0], ae.field_y[1], ae.field_y[2], ae.field_y[3]);
+                        SoftwareRasterizer.intersectClip(HighscoreQuery.field_y[0], HighscoreQuery.field_y[1], HighscoreQuery.field_y[2], HighscoreQuery.field_y[3]);
                         if (var16 != null &&
                           NodeHashTableIterator.field_j == null) {
                           NodeHashTableIterator.field_j = (LevelEntity) (var16);
@@ -572,24 +572,24 @@ final class TowerSceneRenderer {
                     }
                     if (6 == param4 &&
                       param0) {
-                      SoftwareRasterizer.saveClip(ae.field_y);
+                      SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                       var17 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 0, 101, var20);
-                      SoftwareRasterizer.restoreClip(ae.field_y);
+                      SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                       var16 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 1, 115, var20);
-                      SoftwareRasterizer.restoreClip(ae.field_y);
+                      SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                     }
                     if (param4 == 6 &&
                       0 == (16 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[var19][var21]][var20])) {
-                      SoftwareRasterizer.saveClip(ae.field_y);
+                      SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                       var22Lifetime2 = this.field_r[ArchiveNetworkClient.field_a[var19][var21]][var20];
                       this.drawTowerSurfaceBands(var19, var12Lifetime1, var21, var18, var12Lifetime1 + 64, var20, var22Lifetime2, -10440);
-                      SoftwareRasterizer.restoreClip(ae.field_y);
+                      SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                     }
                     if (param4 == 2 &&
                       param0) {
-                      SoftwareRasterizer.saveClip(ae.field_y);
+                      SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                       var16 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 2, 113, var20);
-                      SoftwareRasterizer.restoreClip(ae.field_y);
+                      SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                     }
                     if (6 == param4) {
                       if (SocketConnector.field_l[var19][var21][0][0] <= param7 &&
@@ -602,10 +602,10 @@ final class TowerSceneRenderer {
                       if (ArchiveNetworkClient.field_a[var19][var21] == this.field_l &&
                         this.field_i == var20 &&
                         ol.field_a) {
-                        SoftwareRasterizer.saveClip(ae.field_y);
+                        SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                         SoftwareRasterizer.restoreClip(vd.field_e);
                         SoftwareRasterizer.drawRectangleOutline(SocketConnector.field_l[var19][var21][0][0], var12Lifetime1, -SocketConnector.field_l[var19][var21][0][0] + SocketConnector.field_l[var19][var21][0][1], 64, 16777215);
-                        SoftwareRasterizer.intersectClip(ae.field_y[0], ae.field_y[1], ae.field_y[2], ae.field_y[3]);
+                        SoftwareRasterizer.intersectClip(HighscoreQuery.field_y[0], HighscoreQuery.field_y[1], HighscoreQuery.field_y[2], HighscoreQuery.field_y[3]);
                         if (var16 != null &&
                           NodeHashTableIterator.field_j == null) {
                           NodeHashTableIterator.field_j = (LevelEntity) (var16);
@@ -689,24 +689,24 @@ final class TowerSceneRenderer {
                       }
                       if (6 == param4 &&
                         param0) {
-                        SoftwareRasterizer.saveClip(ae.field_y);
+                        SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                         var17 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21Lifetime1], param5, 0, 101, var20Lifetime2);
-                        SoftwareRasterizer.restoreClip(ae.field_y);
+                        SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                         var16 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21Lifetime1], param5, 1, 115, var20Lifetime2);
-                        SoftwareRasterizer.restoreClip(ae.field_y);
+                        SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                       }
                       if (param4 == 6 &&
                         0 == (16 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[var19][var21Lifetime1]][var20Lifetime2])) {
-                        SoftwareRasterizer.saveClip(ae.field_y);
+                        SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                         var22Lifetime1Lifetime1 = this.field_r[ArchiveNetworkClient.field_a[var19][var21Lifetime1]][var20Lifetime2];
                         this.drawTowerSurfaceBands(var19, var12Lifetime1, var21Lifetime1, var18, var12Lifetime1 + 64, var20Lifetime2, var22Lifetime1Lifetime1, -10440);
-                        SoftwareRasterizer.restoreClip(ae.field_y);
+                        SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                       }
                       if (param4 == 2 &&
                         param0) {
-                        SoftwareRasterizer.saveClip(ae.field_y);
+                        SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                         var16 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21Lifetime1], param5, 2, 113, var20Lifetime2);
-                        SoftwareRasterizer.restoreClip(ae.field_y);
+                        SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                       }
                       if (6 == param4) {
                         if (SocketConnector.field_l[var19][var21Lifetime1][0][0] <= param7 &&
@@ -719,10 +719,10 @@ final class TowerSceneRenderer {
                         if (ArchiveNetworkClient.field_a[var19][var21Lifetime1] == this.field_l &&
                           this.field_i == var20Lifetime2 &&
                           ol.field_a) {
-                          SoftwareRasterizer.saveClip(ae.field_y);
+                          SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                           SoftwareRasterizer.restoreClip(vd.field_e);
                           SoftwareRasterizer.drawRectangleOutline(SocketConnector.field_l[var19][var21Lifetime1][0][0], var12Lifetime1, -SocketConnector.field_l[var19][var21Lifetime1][0][0] + SocketConnector.field_l[var19][var21Lifetime1][0][1], 64, 16777215);
-                          SoftwareRasterizer.intersectClip(ae.field_y[0], ae.field_y[1], ae.field_y[2], ae.field_y[3]);
+                          SoftwareRasterizer.intersectClip(HighscoreQuery.field_y[0], HighscoreQuery.field_y[1], HighscoreQuery.field_y[2], HighscoreQuery.field_y[3]);
                           if (var16 != null &&
                             NodeHashTableIterator.field_j == null) {
                             NodeHashTableIterator.field_j = (LevelEntity) (var16);

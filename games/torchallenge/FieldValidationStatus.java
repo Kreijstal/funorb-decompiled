@@ -156,7 +156,7 @@ final class FieldValidationStatus {
                   LabeledWidgetContainer.field_O[var23Lifetime2] = -2147483648;
                 }
                 if (param1) {
-                  bk.field_q[var23Lifetime2] = var27Lifetime1 >> IterableNodeHashTable.field_g;
+                  LevelResultSubmission.field_q[var23Lifetime2] = var27Lifetime1 >> IterableNodeHashTable.field_g;
                   FullscreenFocusCanvas.field_h[var23Lifetime2] = var28Lifetime1 >> IterableNodeHashTable.field_g;
                   StripedProgressWidget.field_K[var23Lifetime2] = var29Lifetime1;
                 }
@@ -283,15 +283,15 @@ final class FieldValidationStatus {
           IOException var15 = null;
           RuntimeException var15_ref = null;
           try {
-            id.field_b = new pa(param5);
-            TooltipAndWidgetTheme.field_s = new pa(param1);
+            id.field_b = new IsaacPacketBuffer(param5);
+            TooltipAndWidgetTheme.field_s = new IsaacPacketBuffer(param1);
             vl.field_a = param13;
             LoginPanel.field_S = param2;
             wh.field_c = param10;
             FullscreenNoticeType.field_f = param8;
             IsaacRandom.field_e = param4;
             mh.field_a = param7;
-            ae.field_x = param3;
+            HighscoreQuery.field_x = param3;
             NumericLoginCredentials.field_c = param0;
             NetworkArchiveRequest.field_y = param12;
             ph.field_e = param9;

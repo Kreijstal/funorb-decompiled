@@ -21,19 +21,19 @@ final class wj {
         field_c = (int[][]) null;
     }
 
-    final static void b(int param0) {
+    final static void readLevelProgressResponse(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        tc var4_ref_tc = null;
-        bk var5 = null;
+        LevelProgressRequest var4_ref_tc = null;
+        LevelResultSubmission var5 = null;
         int var5_int = 0;
         int[] var6 = null;
         int var8 = 0;
-        pa var10 = null;
+        IsaacPacketBuffer var10 = null;
         int[] var11 = null;
         int[] var12 = null;
         var8 = TorChallenge.field_F ? 1 : 0;
@@ -45,7 +45,7 @@ final class wj {
           var2 = var10.readUnsignedByte(-123);
           var3 = var10.readUnsignedByte(param0 ^ -361);
           if (0 == var2) {
-            var4_ref_tc = (tc) (MatchingFieldValidator.field_q.first((byte) -79));
+            var4_ref_tc = (LevelProgressRequest) (MatchingFieldValidator.field_q.first((byte) -79));
             if (var4_ref_tc == null) {
               ob.b(-100);
               return;
@@ -70,11 +70,11 @@ final class wj {
             return;
           }
           var4 = var10.readSignedSmart((byte) -92);
-          var5 = (bk) (NumericLoginCredentials.field_d.first((byte) -68));
+          var5 = (LevelResultSubmission) (NumericLoginCredentials.field_d.first((byte) -68));
           while (var5 != null) {
             if (~var3 != ~var5.field_v ||
               var4 != var5.field_o) {
-              var5 = (bk) (NumericLoginCredentials.field_d.next(-270));
+              var5 = (LevelResultSubmission) (NumericLoginCredentials.field_d.next(-270));
               continue;
             }
             break;

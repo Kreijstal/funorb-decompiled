@@ -113,7 +113,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.getValidationStatus((byte) 24, param0) == SpriteLoader.field_c) {
-            stackIn_2_0 = ue.field_l;
+            stackIn_2_0 = RankingQuery.field_l;
             return stackIn_2_0;
           }
           if (param1 == -24) {

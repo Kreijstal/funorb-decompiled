@@ -24,7 +24,7 @@ final class hc extends InteractiveWidget {
         PcmSample var8 = TextHotspotBounds.field_i[param3][param5][param2];
         int var9 = qk.a(param3, param7, param6, param2, 125, param1, param5, param4);
         if (param0 < 20) {
-          hc.d((byte) -55);
+          hc.readHighscoreResponse((byte) -55);
         }
         if (var9 <= 0) {
           return;
@@ -117,7 +117,7 @@ final class hc extends InteractiveWidget {
         }
     }
 
-    final static void d(byte param0) {
+    final static void readHighscoreResponse(byte param0) {
         int var8_int = 0;
         String[][] dupTemp$0 = null;
         long[][] dupTemp$1 = null;
@@ -131,9 +131,9 @@ final class hc extends InteractiveWidget {
         int var2 = 0;
         int var3 = 0;
         long var4 = 0L;
-        ae var4_ref_ae = null;
+        HighscoreQuery var4_ref_ae = null;
         int var5 = 0;
-        ji var6 = null;
+        HighscoreSubmission var6 = null;
         int var6_int = 0;
         int var7 = 0;
         String[][] var8 = null;
@@ -153,7 +153,7 @@ final class hc extends InteractiveWidget {
         int var24 = 0;
         int var25 = 0;
         int var26 = 0;
-        pa var28 = null;
+        IsaacPacketBuffer var28 = null;
         int var3Lifetime1;
         int var25Lifetime1;
         int var25Lifetime2;
@@ -166,10 +166,10 @@ final class hc extends InteractiveWidget {
           }
           if (var2 == 0) {
             var3 = var28.readUnsignedShort(false);
-            var4_ref_ae = (ae) (bk.field_t.first((byte) -110));
+            var4_ref_ae = (HighscoreQuery) (LevelResultSubmission.field_t.first((byte) -110));
             while (var4_ref_ae != null) {
               if (var4_ref_ae.field_o != var3) {
-                var4_ref_ae = (ae) (bk.field_t.next(-270));
+                var4_ref_ae = (HighscoreQuery) (LevelResultSubmission.field_t.next(-270));
                 continue;
               }
               break;
@@ -265,10 +265,10 @@ final class hc extends InteractiveWidget {
           if (var2 == 1) {
             var3Lifetime1 = var28.readUnsignedShort(false);
             var4 = var28.readLong(param0 ^ 95);
-            var6 = (ji) (wf.field_g.first((byte) 1));
+            var6 = (HighscoreSubmission) (wf.field_g.first((byte) 1));
             while (var6 != null) {
               if (var6.field_l != var3Lifetime1) {
-                var6 = (ji) (wf.field_g.next(-270));
+                var6 = (HighscoreSubmission) (wf.field_g.next(-270));
                 continue;
               }
               break;

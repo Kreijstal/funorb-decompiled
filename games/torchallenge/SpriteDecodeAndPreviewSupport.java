@@ -84,7 +84,7 @@ final class SpriteDecodeAndPreviewSupport {
             }
           }
         }
-        p.a(0);
+        p.clearDecodedSpriteData(0);
         return var1;
     }
 

@@ -54,11 +54,11 @@ final class EmailFormatValidator extends TextFieldValidator {
         if (qc.field_i == WidgetStyleLayer.field_a) {
           return GameKeyHandler.field_d;
         }
-        if (!ji.field_k.b(param0 ^ param0)) {
-          return ji.field_k.a(0);
+        if (!HighscoreSubmission.field_k.b(param0 ^ param0)) {
+          return HighscoreSubmission.field_k.a(0);
         }
-        if (qc.field_i == eh.field_p) {
-          return ji.field_k.a(0);
+        if (qc.field_i == SavedGameUpdate.field_p) {
+          return HighscoreSubmission.field_k.a(0);
         }
         return TextLayout.field_b;
     }
@@ -98,16 +98,16 @@ final class EmailFormatValidator extends TextFieldValidator {
     }
 
     final static void a(boolean param0, int param1) {
-        if (null == ji.field_p) {
+        if (null == HighscoreSubmission.field_p) {
           ModalDialogHost.e((byte) 125);
         }
         if (param1 != 0) {
           return;
         }
-        gb.a(2, -66, SecondaryNodeDequeIterator.field_e, 32, ji.field_p, ji.field_p, param0, SecondaryNodeDequeIterator.field_e.field_x, ArchiveIndex.field_x, 24, 24, 8, 18, 320, 240);
+        gb.a(2, -66, SecondaryNodeDequeIterator.field_e, 32, HighscoreSubmission.field_p, HighscoreSubmission.field_p, param0, SecondaryNodeDequeIterator.field_e.field_x, ArchiveIndex.field_x, 24, 24, 8, 18, 320, 240);
     }
 
-    final static String a(CharSequence param0, byte param1) {
+    final static String normalizeAccountName(CharSequence param0, byte param1) {
         int var6 = 0;
         StringBuilder discarded$0 = null;
         Object stackIn_3_0 = null;

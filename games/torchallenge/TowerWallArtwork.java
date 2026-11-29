@@ -10,8 +10,8 @@ final class TowerWallArtwork {
     static int[] field_f;
 
     final static void writeLoadAchievementStateRequest(int param0, int param1) {
-        pa var2 = TooltipAndWidgetTheme.field_s;
-        var2.d(25, param1);
+        IsaacPacketBuffer var2 = TooltipAndWidgetTheme.field_s;
+        var2.writeCipheredOpcode(25, param1);
         if (param0 == 9245) {
           var2.writeByte(1, (byte) 122);
           var2.writeByte(2, (byte) 122);

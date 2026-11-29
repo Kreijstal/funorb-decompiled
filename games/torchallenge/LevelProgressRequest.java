@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tc extends IntrusiveNode {
+final class LevelProgressRequest extends IntrusiveNode {
     static int[][] field_m;
     int field_j;
     int[] field_n;
@@ -14,7 +14,7 @@ final class tc extends IntrusiveNode {
         try {
           EmailLoginCredentials.field_e = param1;
           if (param2 != 27) {
-            tc.c(-10);
+            LevelProgressRequest.c(-10);
           }
           ai.field_a = param3;
           ArchiveIndex.field_f = param0;
@@ -40,7 +40,7 @@ final class tc extends IntrusiveNode {
         }
     }
 
-    tc() {
+    LevelProgressRequest() {
     }
 
     public static void clearStaticReferences(int param0) {

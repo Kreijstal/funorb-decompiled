@@ -78,7 +78,7 @@ final class hb {
         }
     }
 
-    final static void a(pa param0, int param1) {
+    final static void a(IsaacPacketBuffer param0, int param1) {
         try {
           int var6 = 0;
           int var11_int = 0;

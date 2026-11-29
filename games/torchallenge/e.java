@@ -90,9 +90,9 @@ final class e extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingRankingQueries(int param0, int param1) {
         int var3 = 0;
-        ue var4 = null;
+        RankingQuery var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = TorChallenge.field_F ? 1 : 0;
@@ -100,10 +100,10 @@ final class e extends IntrusiveNode {
           if (param0 != -1) {
             field_j = (String) null;
           }
-          var4 = (ue) (TowerLevelSession.field_b.first((byte) -29));
+          var4 = (RankingQuery) (TowerLevelSession.field_b.first((byte) -29));
           while (var4 != null) {
-            ji.a((byte) 92, param1, var4);
-            var4 = (ue) (TowerLevelSession.field_b.next(-270));
+            HighscoreSubmission.writeRankingQuery((byte) 92, param1, var4);
+            var4 = (RankingQuery) (TowerLevelSession.field_b.next(-270));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

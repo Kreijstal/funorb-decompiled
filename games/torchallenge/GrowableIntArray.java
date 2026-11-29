@@ -94,16 +94,16 @@ final class GrowableIntArray {
             var6 = MatchingFieldValidator.field_s[var3];
             if (RandomAccessCacheFile.field_c == 2 &&
               var2 == 1) {
-              if (qb.field_c.length > ji.field_n.length) {
+              if (qb.field_c.length > HighscoreSubmission.field_n.length) {
                 stackIn_19_0 = qb.field_c.length;
               } else {
-                stackIn_19_0 = ji.field_n.length;
+                stackIn_19_0 = HighscoreSubmission.field_n.length;
               }
               var7 = stackIn_19_0;
               if (var3 >= 6 &&
                 var3 < 6 + var7) {
-                if (ji.field_n.length - 6 + (var3 - var7) >= 0) {
-                  stackIn_24_0 = ji.field_n[ji.field_n.length + (var3 - 6 - var7)];
+                if (HighscoreSubmission.field_n.length - 6 + (var3 - var7) >= 0) {
+                  stackIn_24_0 = HighscoreSubmission.field_n[HighscoreSubmission.field_n.length + (var3 - 6 - var7)];
                 } else {
                   stackIn_24_0 = "";
                 }
@@ -319,7 +319,7 @@ final class GrowableIntArray {
         RuntimeException var4_ref = null;
         var5 = TorChallenge.field_F ? 1 : 0;
         try {
-          eh.field_p = hf.field_b;
+          SavedGameUpdate.field_p = hf.field_b;
           if (param2) {
             var6 = (String[]) null;
             GrowableIntArray.a(120, (String) null, true, (String[]) null);
@@ -328,7 +328,7 @@ final class GrowableIntArray {
             if (param0 >= 100 &&
               param0 <= 105) {
               var4 = param3;
-              ae.a((byte) 61, var4);
+              HighscoreQuery.publishAccountNameSuggestions((byte) 61, var4);
               MatchingFieldValidator.field_w = DropTargetWidgetContainer.createAccountSuggestionsResult(param3, -1);
               return;
             }
@@ -338,7 +338,7 @@ final class GrowableIntArray {
             stackIn_7_1 = !(cf.field_f >= 13);
             MatchingFieldValidator.field_w = be.createAccountSuccessResult(stackIn_6_0, stackIn_7_1);
             var7 = (String[]) null;
-            ae.a((byte) 73, (String[]) null);
+            HighscoreQuery.publishAccountNameSuggestions((byte) 73, (String[]) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

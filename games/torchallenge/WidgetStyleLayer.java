@@ -246,8 +246,8 @@ final class WidgetStyleLayer {
             if (var4 == -1) {
               throw new IllegalStateException();
             }
-            ji.field_n = new String[var4];
-            ArrayBlockSupport.copyObjectRange(wf.field_e, 0, ji.field_n, 0, var4);
+            HighscoreSubmission.field_n = new String[var4];
+            ArrayBlockSupport.copyObjectRange(wf.field_e, 0, HighscoreSubmission.field_n, 0, var4);
             FrameTimer.field_c = new String[-1 + (var3_int - var4)];
             ArrayBlockSupport.copyObjectRange(wf.field_e, var4 + 1, FrameTimer.field_c, 0, -var4 + var3_int - 1);
             var3_int = StatefulWidgetStyle.wrapBalancedText(~param0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, BufferedSocket.field_q));
@@ -266,10 +266,10 @@ final class WidgetStyleLayer {
             ArrayBlockSupport.copyObjectRange(wf.field_e, 0, qb.field_c, 0, var4);
             TextLineMetrics.field_b = new String[-1 + (-var4 + var3_int)];
             ArrayBlockSupport.copyObjectRange(wf.field_e, 1 + var4, TextLineMetrics.field_b, 0, -1 + (-var4 + var3_int));
-            if (qb.field_c.length > ji.field_n.length) {
+            if (qb.field_c.length > HighscoreSubmission.field_n.length) {
               stackIn_29_0 = qb.field_c.length;
             } else {
-              stackIn_29_0 = ji.field_n.length;
+              stackIn_29_0 = HighscoreSubmission.field_n.length;
             }
             var5 = stackIn_29_0;
             if (TextLineMetrics.field_b.length > FrameTimer.field_c.length) {
@@ -332,7 +332,7 @@ final class WidgetStyleLayer {
             }
           }
           if (RandomAccessCacheFile.field_c == 2) {
-            var10 = ji.field_n;
+            var10 = HighscoreSubmission.field_n;
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var10.length > var5Lifetime2; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];

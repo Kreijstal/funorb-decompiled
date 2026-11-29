@@ -219,12 +219,12 @@ final class ul extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, ji param1, int param2) {
+    final static void writeHighscoreSubmission(int param0, HighscoreSubmission param1, int param2) {
         int var5 = 0;
         int var6 = TorChallenge.field_F ? 1 : 0;
-        pa var7 = TooltipAndWidgetTheme.field_s;
-        pa var8 = var7;
-        var8.d(25, param2);
+        IsaacPacketBuffer var7 = TooltipAndWidgetTheme.field_s;
+        IsaacPacketBuffer var8 = var7;
+        var8.writeCipheredOpcode(25, param2);
         var8.position = var8.position + 1;
         int var4 = var8.position;
         var8.writeByte(1, (byte) 122);

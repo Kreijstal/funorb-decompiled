@@ -55,7 +55,7 @@ final class te {
               if (StatefulWidgetStyle.field_y) {
                 param2 = ni.substituteIndexedPlaceholders(new String[]{param2}, 0, GameApplet.field_a);
               }
-              if (ae.field_C) {
+              if (HighscoreQuery.field_C) {
                 param2 = StrongCacheEntry.field_z;
               }
               IntrusiveNode.field_c.showResult(true, param2, param1);
@@ -124,13 +124,13 @@ final class te {
     }
 
     final static void a(int param0, int param1, o param2) {
-        pa var3 = null;
+        IsaacPacketBuffer var3 = null;
         if (param1 != 9082) {
           return;
         }
         try {
           var3 = TooltipAndWidgetTheme.field_s;
-          var3.d(25, param0);
+          var3.writeCipheredOpcode(25, param0);
           var3.writeByte(param2.field_p, (byte) 122);
           var3.writeShort(param2.field_o, (byte) 106);
         } catch (RuntimeException runtimeException) {

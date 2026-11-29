@@ -47,7 +47,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static String a(int param0, String param1, String param2, ResourceArchive param3, String param4) {
+    final static String formatNamedArchiveGroupLoadingStatus(int param0, String param1, String param2, ResourceArchive param3, String param4) {
         RuntimeException var5 = null;
         String stackIn_3_0 = null;
         String stackIn_6_0 = null;

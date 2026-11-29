@@ -12,7 +12,7 @@ final class AccountInputValue {
     static String field_d;
     private boolean field_k;
     static int field_f;
-    static ql field_g;
+    static AchievementStateRequest field_g;
 
     final static IndexedSprite copyIndexedSpriteWithPalette(int[] param0, int param1, IndexedSprite param2) {
         IndexedSprite var3 = null;

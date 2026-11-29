@@ -214,7 +214,7 @@ final class DirectByteStorage extends ByteStorage {
           if (param2 &&
             !PasswordValidator.field_p &&
             !GameClientBase.isOfflineMode(-113)) {
-            wj.field_b.addLast(new eh(hf.field_d), -50);
+            wj.field_b.addLast(new SavedGameUpdate(hf.field_d), -50);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -254,7 +254,7 @@ final class DirectByteStorage extends ByteStorage {
             stackIn_4_0 = 0;
             return stackIn_4_0;
           }
-          var3 = pa.field_v;
+          var3 = IsaacPacketBuffer.field_v;
           var4 = -1;
           var4Lifetime1 = 0;
           if (param0 >= -31) {

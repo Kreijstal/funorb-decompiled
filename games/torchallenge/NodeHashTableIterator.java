@@ -71,7 +71,7 @@ final class NodeHashTableIterator implements Iterator {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean readIncomingPacketPayloadIfReady(byte param0) {
         RuntimeException var1 = null;
         boolean stackIn_18_0 = false;
         RuntimeException decompiledCaughtException = null;

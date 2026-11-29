@@ -38,7 +38,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     final static void n(int param0) {
         ie.field_g = null;
         ul.field_n = -1;
-        bk.field_p = 0;
+        LevelResultSubmission.field_p = 0;
         DialogMessagePane.field_R = false;
         bi.field_h = -1;
         if (param0 != 19630) {
@@ -48,8 +48,8 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
 
     final static void a(ResourceArchive param0, byte param1, boolean param2, ResourceArchive param3, ResourceArchive param4) {
         try {
-          ji.field_k = MouseWheelInput.a("", true);
-          ji.field_k.a((byte) 56, false);
+          HighscoreSubmission.field_k = MouseWheelInput.a("", true);
+          HighscoreSubmission.field_k.a((byte) 56, false);
           vj.a(param4, param3, param1 + 23104, param0);
           ul.c(-1247);
           if (param1 != -23) {
@@ -57,7 +57,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             ValidatedTextField.a((ResourceArchive) null, (byte) 35, false, (ResourceArchive) null, (ResourceArchive) null);
           }
           WidgetStyleLayer.field_a = mg.field_c;
-          eh.field_p = mg.field_c;
+          SavedGameUpdate.field_p = mg.field_c;
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "rf.FA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

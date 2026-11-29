@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ql extends IntrusiveNode {
+final class AchievementStateRequest extends IntrusiveNode {
     boolean field_i;
     static char[] field_k;
     static int field_n;
@@ -22,7 +22,7 @@ final class ql extends IntrusiveNode {
         field_l = null;
     }
 
-    ql() {
+    AchievementStateRequest() {
         this.field_i = false;
     }
 

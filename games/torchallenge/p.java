@@ -9,7 +9,7 @@ final class p {
     static String[][] field_c;
     static int[][][] field_e;
 
-    final static void a(int param0) {
+    final static void clearDecodedSpriteData(int param0) {
         ImageProducerRasterBuffer.field_t = null;
         NineSliceFrame.field_a = (byte[][]) null;
         GameApplet.field_e = null;
@@ -88,7 +88,7 @@ final class p {
         }
     }
 
-    final static boolean a(int param0, int[] param1) {
+    final static boolean pollIncomingGamePacket(int param0, int[] param1) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException stackIn_39_0 = null;
@@ -107,7 +107,7 @@ final class p {
             return false;
           }
           if (param0 != 16) {
-            p.a(72);
+            p.clearDecodedSpriteData(72);
           }
           var2_long = ol.correctedCurrentTimeMillis(256);
           if (IntrusiveDeque.field_b != 0 &&
@@ -134,11 +134,11 @@ final class p {
               if (!ProgressDialog.a((byte) 119, 1)) {
                 return false;
               }
-              StandardContentDialog.field_tb = id.field_b.o(11650);
+              StandardContentDialog.field_tb = id.field_b.readCipheredOpcode(11650);
               id.field_b.position = 0;
               PcmOutputWorker.field_i = param1[StandardContentDialog.field_tb];
             }
-            if (!NodeHashTableIterator.a((byte) 124)) {
+            if (!NodeHashTableIterator.readIncomingPacketPayloadIfReady((byte) 124)) {
               return false;
             }
             if (IntrusiveDeque.field_b == 0) {
@@ -185,7 +185,7 @@ final class p {
         field_d = (String[][]) null;
         field_a = (int[][]) null;
         if (!param0) {
-          p.a(-93);
+          p.clearDecodedSpriteData(-93);
         }
         field_f = (int[][][]) null;
         field_c = (String[][]) null;

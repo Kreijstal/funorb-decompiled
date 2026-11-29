@@ -139,10 +139,10 @@ class DualLinkNode extends IntrusiveNode {
               StripedProgressWidget.field_G.drawParagraph(BufferedSocket.field_m, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
           }
-          if (eh.field_k > FullscreenNoticeType.field_d) {
+          if (SavedGameUpdate.field_k > FullscreenNoticeType.field_d) {
             var7Lifetime2 = gi.field_f[p.field_b];
             if (var7Lifetime2 != null) {
-              var2 = (60 + var7Lifetime2.fullWidth) * FullscreenNoticeType.field_d / eh.field_k;
+              var2 = (60 + var7Lifetime2.fullWidth) * FullscreenNoticeType.field_d / SavedGameUpdate.field_k;
               var3 = var2 - 30;
               if (!PasswordValidator.field_r) {
                 c.a(-256 * var3 / 30, 199, 245, 256 * (var7Lifetime2.fullWidth - var3) / 30, var7Lifetime2, 107);

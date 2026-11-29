@@ -19,7 +19,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               var3 = 127 & 1 + ModalDialog.field_M;
               if (var3 != DisplayMode.field_f) {
                 CrossfadingMidiPcmStream.field_C[ModalDialog.field_M] = -1;
-                ql.field_k[ModalDialog.field_M] = (char)var2_int;
+                AchievementStateRequest.field_k[ModalDialog.field_M] = (char)var2_int;
                 ModalDialog.field_M = var3;
               }
             }
@@ -132,7 +132,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               var3 = 127 & ModalDialog.field_M + 1;
               if (DisplayMode.field_f != var3) {
                 CrossfadingMidiPcmStream.field_C[ModalDialog.field_M] = var2_int;
-                ql.field_k[ModalDialog.field_M] = (char)0;
+                AchievementStateRequest.field_k[ModalDialog.field_M] = (char)0;
                 ModalDialog.field_M = var3;
               }
             }

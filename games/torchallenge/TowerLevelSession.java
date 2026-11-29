@@ -109,7 +109,7 @@ final class TowerLevelSession {
         if (ArchiveIndex.field_o > 0 &&
           !PasswordValidator.field_p &&
           null == kf.field_a) {
-          kf.field_a = IntHashTable.a(GameScreen.field_c, pa.field_x, new int[]{ArchiveIndex.field_o}, (byte) 77, 31, LoginAndClientSupport.field_d, ae.field_z, 65504, 3);
+          kf.field_a = IntHashTable.submitHighscore(GameScreen.field_c, IsaacPacketBuffer.field_x, new int[]{ArchiveIndex.field_o}, (byte) 77, 31, LoginAndClientSupport.field_d, HighscoreQuery.field_z, 65504, 3);
         }
         int var2 = 123 % ((param0 - 34) / 54);
     }
@@ -120,9 +120,9 @@ final class TowerLevelSession {
         TriangleMesh var5 = null;
         int[] var6 = null;
         int var7 = 0;
-        pa var8 = null;
+        IsaacPacketBuffer var8 = null;
         int var9 = 0;
-        pa var10 = null;
+        IsaacPacketBuffer var10 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -131,20 +131,20 @@ final class TowerLevelSession {
         int var4Lifetime1;
         var7 = TorChallenge.field_F ? 1 : 0;
         try {
-          var8 = new pa(param1.getFileByName(-2, "", "logo.fo3d"));
+          var8 = new IsaacPacketBuffer(param1.getFileByName(-2, "", "logo.fo3d"));
           var10 = var8;
           if (param0 != -2681) {
             return;
           }
           var3 = var10.readUnsignedByte(-119);
-          var10.l(8);
-          FullscreenNoticeType.field_h = ue.decodeStartupLogoMaterials(-8191, var10);
+          var10.beginBitAccess(8);
+          FullscreenNoticeType.field_h = RankingQuery.decodeStartupLogoMaterials(-8191, var10);
           qc.field_a = new TriangleMesh[var3];
           ok.field_d = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
             qc.field_a[var4] = RandomAccessCacheFile.decodeLogoMesh(var8, (byte) -25);
           }
-          var10.m(8);
+          var10.endBitAccess(8);
           var9 = 0;
           var4Lifetime1 = var9;
           while (var9 < var3) {
@@ -238,7 +238,7 @@ final class TowerLevelSession {
         while (DequeWidgetContainer.e((byte) 120)) {
           LoginAndClientSupport.field_d = LoginAndClientSupport.field_d ^ 1 << ArchiveIndex.field_o;
           pi.field_a = pi.field_a - ub.field_j;
-          ae.field_z = ae.field_z ^ 1 << ArchiveIndex.field_o;
+          HighscoreQuery.field_z = HighscoreQuery.field_z ^ 1 << ArchiveIndex.field_o;
           DiskArchiveRequest.field_z = DiskArchiveRequest.field_z - 1;
           if (this.field_f &&
             IntrusiveDequeCursor.field_c[82] &&
@@ -263,12 +263,12 @@ final class TowerLevelSession {
               AccountAndRankingSupport.field_h = true;
             }
             PasswordValidator.field_p = true;
-            ae.field_z = ae.field_z - 64;
+            HighscoreQuery.field_z = HighscoreQuery.field_z - 64;
           }
           if (this.field_f &&
             ModalDialog.field_J == 2) {
             ub.field_j = ub.field_j - 32;
-            pa.field_x = pa.field_x + 128;
+            IsaacPacketBuffer.field_x = IsaacPacketBuffer.field_x + 128;
             if (!rc.field_u) {
               rc.field_u = true;
             }
@@ -304,7 +304,7 @@ final class TowerLevelSession {
           PasswordValidator.field_p = true;
           DualLinkNode.field_o = true;
           pi.field_f = pi.field_f - 128;
-          ae.field_z = ae.field_z + 256;
+          HighscoreQuery.field_z = HighscoreQuery.field_z + 256;
         }
         if (this.field_f &&
           IntrusiveDequeCursor.field_c[21] &&
@@ -369,7 +369,7 @@ final class TowerLevelSession {
           pi.field_a = pi.field_a + 1024;
           PasswordValidator.field_p = true;
           GameScreen.field_c = GameScreen.field_c - 128;
-          hf.a(255, 13, qb.field_d);
+          hf.unlockAchievement(255, 13, qb.field_d);
           qb.field_d = qb.field_d + 1;
           if (qb.field_d >= 16) {
             qb.field_d = 0;
@@ -616,7 +616,7 @@ final class TowerLevelSession {
         this.field_a = 0;
         stackIn_3_1 = !(RichTextLayout.field_g < 2);
         this.field_f = stackIn_3_1;
-        ae.field_z = 16;
+        HighscoreQuery.field_z = 16;
         DebouncedFieldValidator.field_b = param2;
         ArchiveIndex.field_o = 0;
         LoginAndClientSupport.field_d = 8;
@@ -625,7 +625,7 @@ final class TowerLevelSession {
         vj.field_c = param1;
         MusicPatchEnvelope.field_d = 1;
         this.field_i = param0;
-        pa.field_x = 32;
+        IsaacPacketBuffer.field_x = 32;
         gh.field_x = false;
         GzipDecoder.field_d = 0;
         ea.field_e = this.field_i;
@@ -651,7 +651,7 @@ final class TowerLevelSession {
         if (null == CrossfadingMidiPcmStream.field_m) {
           PacketBuffer.c(-7668);
         }
-        if (null == pa.field_z) {
+        if (null == IsaacPacketBuffer.field_z) {
           StandardContentDialog.m(104);
         }
         if (ResourceArchive.field_j == null) {
@@ -683,7 +683,7 @@ final class TowerLevelSession {
           LevelEntity.field_A[var7Lifetime1] = 65793 * var7Lifetime1;
         }
         RegistrationAgreementPane.a(0, true);
-        eh.field_l = 0;
+        SavedGameUpdate.field_l = 0;
         RichTextWidget.field_O = false;
         GameApplet.field_o = 0;
         if (GameClientBase.isOfflineMode(-67)) {

@@ -6,7 +6,7 @@ final class TooltipAndWidgetTheme {
     int field_k;
     BitmapFont field_t;
     WidgetRenderer field_i;
-    static pa field_s;
+    static IsaacPacketBuffer field_s;
     private int field_b;
     static String field_d;
     int field_e;

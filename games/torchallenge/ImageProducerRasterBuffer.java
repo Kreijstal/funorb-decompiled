@@ -294,7 +294,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
             if (null == CrossfadingMidiPcmStream.field_m) {
               PacketBuffer.c(-7668);
             }
-            if (null == pa.field_z) {
+            if (null == IsaacPacketBuffer.field_z) {
               StandardContentDialog.m(96);
             }
             if (ResourceArchive.field_j == null) {
@@ -344,7 +344,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
               if (null == CrossfadingMidiPcmStream.field_m) {
                 PacketBuffer.c(-7668);
               }
-              if (pa.field_z == null) {
+              if (IsaacPacketBuffer.field_z == null) {
                 StandardContentDialog.m(106);
               }
               if (ResourceArchive.field_j == null) {

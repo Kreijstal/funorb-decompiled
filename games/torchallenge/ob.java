@@ -8,9 +8,9 @@ final class ob {
 
     final static void a(int param0, int param1, int param2) {
         int var3 = param1;
-        pa.field_x = pa.field_x + var3;
+        IsaacPacketBuffer.field_x = IsaacPacketBuffer.field_x + var3;
         if (!PasswordValidator.field_p) {
-          DequeWidgetContainer.field_B.addLast(new bk(param0, var3, LoginAndClientSupport.field_d, ae.field_z, pa.field_x, GameScreen.field_c + ArchiveIndex.field_o), -66);
+          DequeWidgetContainer.field_B.addLast(new LevelResultSubmission(param0, var3, LoginAndClientSupport.field_d, HighscoreQuery.field_z, IsaacPacketBuffer.field_x, GameScreen.field_c + ArchiveIndex.field_o), -66);
         }
         GameScreen.field_c = GameScreen.field_c + var3;
         if (param2 == -7756) {

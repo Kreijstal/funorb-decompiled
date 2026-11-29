@@ -116,7 +116,7 @@ final class AccountAndRankingSupport {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        ue var3 = null;
+        RankingQuery var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -126,9 +126,9 @@ final class AccountAndRankingSupport {
         int var10 = 0;
         int var11 = 0;
         int var12 = 0;
-        pa var13 = null;
+        IsaacPacketBuffer var13 = null;
         int var14 = 0;
-        pa var15 = null;
+        IsaacPacketBuffer var15 = null;
         int[][] var19 = null;
         int var6_intLifetime1;
         int var9Lifetime1;
@@ -139,10 +139,10 @@ final class AccountAndRankingSupport {
           var13 = id.field_b;
           var15 = var13;
           var2 = var15.readUnsignedByte(-87);
-          var3 = (ue) (TowerLevelSession.field_b.first((byte) -63));
+          var3 = (RankingQuery) (TowerLevelSession.field_b.first((byte) -63));
           while (var3 != null) {
             if (var2 != var3.field_k) {
-              var3 = (ue) (TowerLevelSession.field_b.next(param0 - 5697));
+              var3 = (RankingQuery) (TowerLevelSession.field_b.next(param0 - 5697));
               continue;
             }
             break;
@@ -250,7 +250,7 @@ final class AccountAndRankingSupport {
                 AccountInputValue.field_g = be.requestAchievementState(4, 31315);
               }
               if (AccountInputValue.field_g.field_i) {
-                eh.field_l = eh.field_l & ~AccountInputValue.field_g.field_m;
+                SavedGameUpdate.field_l = SavedGameUpdate.field_l & ~AccountInputValue.field_g.field_m;
                 jj.field_c = jj.field_c | AccountInputValue.field_g.field_m;
                 AccountInputValue.field_g = null;
                 NameSuggestionsPanel.field_N = true;
@@ -261,13 +261,13 @@ final class AccountAndRankingSupport {
               if (SocketConnector.field_a &&
                 null != SavedGameLoadRequest.field_l.field_q &&
                 null != hf.field_d) {
-                vl.a(SavedGameLoadRequest.field_l.field_q, 10);
+                vl.mergeSavedGameState(SavedGameLoadRequest.field_l.field_q, 10);
                 if (null != hf.field_d) {
                   FrameTimer.a((byte) 121);
                 }
                 if (!PasswordValidator.field_p &&
                   !GameClientBase.isOfflineMode(param0 ^ -99)) {
-                  wj.field_b.addLast(new eh(hf.field_d), -55);
+                  wj.field_b.addLast(new SavedGameUpdate(hf.field_d), -55);
                 }
                 if (vh.field_d == null) {
                   SocketConnector.field_a = false;
@@ -278,7 +278,7 @@ final class AccountAndRankingSupport {
                 FrameTimer.a((byte) 123);
                 if (!PasswordValidator.field_p &&
                   !GameClientBase.isOfflineMode(-86)) {
-                  wj.field_b.addLast(new eh(hf.field_d), -82);
+                  wj.field_b.addLast(new SavedGameUpdate(hf.field_d), -82);
                 }
                 if (vh.field_d == null) {
                   SocketConnector.field_a = false;

@@ -12,7 +12,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     final static void a(int param0) {
         SocketArchiveNetworkClient.a(-128, true, GameKeyHandler.field_d, PacketBuffer.field_j);
         int var1 = 25 / ((param0 + 28) / 48);
-        ae.field_C = true;
+        HighscoreQuery.field_C = true;
     }
 
     final static void a(byte param0) {

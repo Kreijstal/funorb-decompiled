@@ -67,14 +67,14 @@ final class TowerPassageAndCombatState {
             field_f = (Sprite) null;
           }
           if (var4 != null) {
-            var5 = ue.a(((LevelEntity) (var4)).x, param3, ((LevelEntity) (var4)).y, param1, (byte) 79);
+            var5 = RankingQuery.a(((LevelEntity) (var4)).x, param3, ((LevelEntity) (var4)).y, param1, (byte) 79);
           }
           for (var7 = 0; ea.field_g.length > var7; var7++) {
             if (null != ea.field_g[var7]) {
               var10 = ea.field_g[var7];
               var4 = var10;
               if (4 == var10.type) {
-                var6 = ue.a(var10.x, param3, var10.y, param1, (byte) 79);
+                var6 = RankingQuery.a(var10.x, param3, var10.y, param1, (byte) 79);
                 if (var6 >= 0 &&
                   var5 > var6 &&
                   0 < var5) {

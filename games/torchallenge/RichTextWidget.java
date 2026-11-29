@@ -447,7 +447,7 @@ class RichTextWidget extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         var4 = TorChallenge.field_F ? 1 : 0;
         try {
-          if (!bk.a(param0, param2, (byte) -125)) {
+          if (!LevelResultSubmission.a(param0, param2, (byte) -125)) {
             return false;
           }
           var3_int = param1;

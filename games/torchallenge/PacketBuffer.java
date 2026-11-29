@@ -169,7 +169,7 @@ class PacketBuffer extends IntrusiveNode {
         throw new IllegalArgumentException();
     }
 
-    final static int a(boolean param0, boolean param1, int param2, String param3, String param4, boolean param5) {
+    final static int pollGameLogin(boolean param0, boolean param1, int param2, String param3, String param4, boolean param5) {
         try {
           int stackIn_5_0 = 0;
           int stackIn_20_0 = 0;
@@ -202,7 +202,7 @@ class PacketBuffer extends IntrusiveNode {
           var9 = TorChallenge.field_F ? 1 : 0;
           try {
             if (MenuFontResources.field_a == null &&
-              !MidiNoteMask.a(param5, param1)) {
+              !MidiNoteMask.pollGameSocketConnection(param5, param1)) {
               stackIn_5_0 = -1;
               return stackIn_5_0;
             }
@@ -269,7 +269,7 @@ class PacketBuffer extends IntrusiveNode {
               }
             }
             if (le.field_a == AccountAndRankingSupport.field_c &&
-              NodeHashTableIterator.a((byte) 113)) {
+              NodeHashTableIterator.readIncomingPacketPayloadIfReady((byte) 113)) {
               IsaacRandom.field_j = id.field_b.readLong(-87);
               RichTextLayout.field_g = id.field_b.readUnsignedByte(-108);
               id.field_b.readUnsignedByte(-109);
@@ -299,7 +299,7 @@ class PacketBuffer extends IntrusiveNode {
               }
               LevelDecoder.field_a = id.field_b.readString(param5);
               var12 = (CharSequence) ((Object) LevelDecoder.field_a);
-              WhirlpoolHasher.field_i = EmailFormatValidator.a(var12, (byte) 21);
+              WhirlpoolHasher.field_i = EmailFormatValidator.normalizeAccountName(var12, (byte) 21);
               DraggableWidgetContainer.field_H = id.field_b.readUnsignedByte(-89);
               AccountAndRankingSupport.field_c = qc.field_d;
               if (TextLineMetrics.field_c.getCredentialKind(true) == AccountCreationResultPanel.field_Db) {
@@ -332,16 +332,16 @@ class PacketBuffer extends IntrusiveNode {
               if (UiComponent.field_o > 0) {
                 LoginPanel.field_S = true;
               }
-              TooltipAndWidgetTheme.field_s.a((byte) 61, ProgressMessageDialog.field_rb);
+              TooltipAndWidgetTheme.field_s.setCipherSeed((byte) 61, ProgressMessageDialog.field_rb);
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
                 ProgressMessageDialog.field_rb[var8Lifetime1] = ProgressMessageDialog.field_rb[var8Lifetime1] + 50;
               }
-              id.field_b.a((byte) 61, ProgressMessageDialog.field_rb);
+              id.field_b.setCipherSeed((byte) 61, ProgressMessageDialog.field_rb);
               stackIn_79_0 = TowerPassageAndCombatState.field_g;
               return stackIn_79_0;
             }
             if (AccountAndRankingSupport.field_c == qc.field_f &&
-              NodeHashTableIterator.a((byte) 90)) {
+              NodeHashTableIterator.readIncomingPacketPayloadIfReady((byte) 90)) {
               ob.b(-92);
               if (7 == TowerPassageAndCombatState.field_g &&
                 !ck.field_b) {
@@ -368,8 +368,8 @@ class PacketBuffer extends IntrusiveNode {
                 stackIn_101_0 = 3;
                 return stackIn_101_0;
               }
-              var6_intLifetime2 = ae.field_x;
-              ae.field_x = sd.field_h;
+              var6_intLifetime2 = HighscoreQuery.field_x;
+              HighscoreQuery.field_x = sd.field_h;
               sd.field_h = var6_intLifetime2;
               ck.field_b = true;
             }
@@ -403,7 +403,7 @@ class PacketBuffer extends IntrusiveNode {
     final int readInt(int param0) {
         if (param0 < 25) {
           String var3 = (String) null;
-          PacketBuffer.a(true, true, 34, (String) null, (String) null, false);
+          PacketBuffer.pollGameLogin(true, true, 34, (String) null, (String) null, false);
         }
         this.position = this.position + 4;
         return (255 & this.payload[this.position - 1]) + ((-16777216 & this.payload[-4 + this.position] << 24) + ((255 & this.payload[-3 + this.position]) << 16) + ((255 & this.payload[-2 + this.position]) << 8));

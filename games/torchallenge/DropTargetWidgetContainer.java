@@ -137,12 +137,12 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         var10 = TorChallenge.field_F ? 1 : 0;
         try {
           var6 = 8;
-          if (null == ql.field_l) {
-            ql.field_l = new int[2];
+          if (null == AchievementStateRequest.field_l) {
+            AchievementStateRequest.field_l = new int[2];
             var3 = e.b((byte) 57, 3);
             var4 = e.b((byte) 57, 2);
             var8 = -1;
-            ql.field_l[0] = var3;
+            AchievementStateRequest.field_l[0] = var3;
             for (var9 = 0; var9 < 3; var9++) {
               if (~var3 != ~var9) {
                 var8++;
@@ -153,7 +153,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               var4 = var9;
               break;
             }
-            ql.field_l[1] = var4;
+            AchievementStateRequest.field_l[1] = var4;
           }
           stackIn_14_0 = (null != vj.field_d) ? 0 : 1;
           var8Lifetime1 = stackIn_14_0;
@@ -170,7 +170,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           if (var8Lifetime1 != 0) {
             e.a((byte) -99, var6);
           }
-          var3Lifetime1 = ql.field_l[0];
+          var3Lifetime1 = AchievementStateRequest.field_l[0];
           var13 = vj.field_d[var3Lifetime1];
           var15 = var13;
           var7 = var15;
@@ -195,7 +195,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           } else {
             var14.drawFlippedHorizontal(var1_int, var2);
           }
-          var4Lifetime1 = ql.field_l[1];
+          var4Lifetime1 = AchievementStateRequest.field_l[1];
           var2Lifetime1 = AccountRegistrationPanel.field_M[var4Lifetime1][1][1];
           var1_intLifetime1 = AccountRegistrationPanel.field_M[var4Lifetime1][1][0];
           var15Lifetime2 = vj.field_d[var4Lifetime1];

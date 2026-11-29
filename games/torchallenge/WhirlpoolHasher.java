@@ -334,7 +334,7 @@ final class WhirlpoolHasher {
             stackIn_16_1 = null;
             stackIn_16_2 = null;
             stackIn_16_3 = NameSuggestionsPanel.field_O.getCodeBase();
-            stackIn_16_4 = new StringBuilder().append("clienterror.ws?c=").append(ae.field_k).append("&u=");
+            stackIn_16_4 = new StringBuilder().append("clienterror.ws?c=").append(HighscoreQuery.field_k).append("&u=");
             if (ch.field_d == null) {
               stackIn_17_1 = null;
               stackIn_17_2 = null;

@@ -34,7 +34,7 @@ final class jj {
             return true;
           }
           if (param1 != 0) {
-            var6 = ae.field_p;
+            var6 = HighscoreQuery.field_p;
             var2 = var6;
             var3 = 0;
             while (var3 < var6.length) {

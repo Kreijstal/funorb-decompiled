@@ -75,7 +75,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
         }
         if (128 <= var2 &&
           var2 < 160) {
-          var3 = ae.field_p[var2 - 128];
+          var3 = HighscoreQuery.field_p[var2 - 128];
           if (var3 == 0) {
             var3 = 63;
           }

@@ -462,14 +462,14 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             var8 = param5[param1].fullWidth;
             param5[0].drawColorRamp(param2, param3, param0);
             param5[2].drawColorRamp(param2 + (param4 - var7), param3, param0);
-            SoftwareRasterizer.saveClip(bk.field_s);
+            SoftwareRasterizer.saveClip(LevelResultSubmission.field_s);
             SoftwareRasterizer.intersectClip(var6_int + param2, param3, param4 + param2 - var7, param3 + param5[1].fullHeight);
             var9 = var6_int + param2;
             var10 = -var7 + param2 + param4;
             for (param2 = var9; param2 < var10; param2 = param2 + var8) {
               param5[1].drawColorRamp(param2, param3, param0);
             }
-            SoftwareRasterizer.restoreClip(bk.field_s);
+            SoftwareRasterizer.restoreClip(LevelResultSubmission.field_s);
             return;
           }
           return;

@@ -26,7 +26,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             DisplayNameSelectionPanel.a(true, (bf) null);
           }
           if (10 <= NameSuggestionsPanel.field_K) {
-            if (!eh.a(param1 ^ 43)) {
+            if (!SavedGameUpdate.hasStartupIntroFinished(param1 ^ 43)) {
               SoftwareRasterizer.clearRaster();
               ResizableModalDialog.e(240, 320, 101);
               IntrusiveDequeCursor.drawRasterToCanvas(0, 0, param0, 0);
@@ -145,7 +145,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             boolean decompiledFrameRemainder0 = true;
             if (param1.field_b == AsyncUrlDownload.field_i[var3].field_b) {
               var4 = AsyncUrlDownload.field_i[var3].a((byte) -116);
-              if (o.field_j[var4] > tc.field_l) {
+              if (o.field_j[var4] > LevelProgressRequest.field_l) {
                 o.field_j[var4] = o.field_j[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }
@@ -372,7 +372,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         var2.setBounds((byte) 119, 20, 50, 270, var3);
         this.addChild(0, var2);
         var3 += 50;
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(pa.field_t, 170, var3, -114, te.field_a, this.field_P));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(IsaacPacketBuffer.field_t, 170, var3, -114, te.field_a, this.field_P));
         this.field_J.setBounds((byte) 120, 496 - var5 >> 1, 40, var5, var3);
         this.field_K.setBounds((byte) 118, 3 + var4, 40, 60, var3 + 15);
         this.field_K.field_k = (WidgetEventListener) (this);

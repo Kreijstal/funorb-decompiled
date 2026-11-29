@@ -80,7 +80,7 @@ final class MenuSelectionInput {
             var3[var4_int] = WhirlpoolHasher.field_m[jh.bitwiseAnd((int) var7[var4_int], 255)];
           }
           var4 = new Sprite(ij.field_B, le.field_g, GameApplet.field_e[0], ImageProducerRasterBuffer.field_t[0], MusicPatchPcmStream.field_r[0], TextLayout.field_e[0], var3);
-          p.a(0);
+          p.clearDecodedSpriteData(0);
           return var4;
         }
         field_c = 104;
@@ -88,7 +88,7 @@ final class MenuSelectionInput {
           var3[var4_intLifetime1] = WhirlpoolHasher.field_m[jh.bitwiseAnd((int) var7[var4_intLifetime1], 255)];
         }
         var4Lifetime1 = new Sprite(ij.field_B, le.field_g, GameApplet.field_e[0], ImageProducerRasterBuffer.field_t[0], MusicPatchPcmStream.field_r[0], TextLayout.field_e[0], var3);
-        p.a(0);
+        p.clearDecodedSpriteData(0);
         return var4Lifetime1;
     }
 
@@ -223,10 +223,10 @@ final class MenuSelectionInput {
         if (null == LabeledWidgetContainer.field_P) {
           var1 = 0 / ((-30 - param0) / 53);
           cg.a((byte) -102);
-          tc.c(-119);
-          pa.f((byte) 109);
+          LevelProgressRequest.c(-119);
+          IsaacPacketBuffer.closeArchiveAndCacheServices((byte) 109);
           if (WhirlpoolHasher.a(20422)) {
-            TooltipAndWidgetTheme.field_s.d(25, 1);
+            TooltipAndWidgetTheme.field_s.writeCipheredOpcode(25, 1);
             nb.a(0, -1);
           }
           ob.b(-95);
@@ -235,10 +235,10 @@ final class MenuSelectionInput {
         BufferedCacheFile.detachCanvasInputListeners((byte) -100, LabeledWidgetContainer.field_P);
         var1Lifetime1 = 0 / ((-30 - param0) / 53);
         cg.a((byte) -102);
-        tc.c(-119);
-        pa.f((byte) 109);
+        LevelProgressRequest.c(-119);
+        IsaacPacketBuffer.closeArchiveAndCacheServices((byte) 109);
         if (WhirlpoolHasher.a(20422)) {
-          TooltipAndWidgetTheme.field_s.d(25, 1);
+          TooltipAndWidgetTheme.field_s.writeCipheredOpcode(25, 1);
           nb.a(0, -1);
         }
         ob.b(-95);

@@ -33,7 +33,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           }
           var1[var2] = new Sprite(ij.field_B, le.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], var11);
         }
-        p.a(0);
+        p.clearDecodedSpriteData(0);
         return var1;
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ae extends IntrusiveNode {
+final class HighscoreQuery extends IntrusiveNode {
     static int[] field_w;
     static int field_z;
     int[][] field_l;
@@ -23,7 +23,7 @@ final class ae extends IntrusiveNode {
     int field_q;
     static int[] field_y;
 
-    final static void a(byte param0, String[] param1) {
+    final static void publishAccountNameSuggestions(byte param0, String[] param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         RuntimeException stackIn_7_0 = null;
@@ -54,10 +54,10 @@ final class ae extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void disposeAudioOutputs(int param0) {
         if (param0 != 4) {
           String[] var2 = (String[]) null;
-          ae.a((byte) 91, (String[]) null);
+          HighscoreQuery.publishAccountNameSuggestions((byte) 91, (String[]) null);
           if (PasswordValidator.field_o != null) {
             PasswordValidator.field_o.dispose();
             if (null != StrongCacheEntry.field_B) {
@@ -82,12 +82,12 @@ final class ae extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, bk param1, int param2) {
-        pa var5 = null;
+    final static void writeLevelResultSubmission(int param0, LevelResultSubmission param1, int param2) {
+        IsaacPacketBuffer var5 = null;
         int var4 = 0;
         try {
           var5 = TooltipAndWidgetTheme.field_s;
-          var5.d(25, param0);
+          var5.writeCipheredOpcode(25, param0);
           var5.position = var5.position + 1;
           var4 = var5.position;
           var5.writeByte(1, (byte) 122);
@@ -124,7 +124,7 @@ final class ae extends IntrusiveNode {
         field_p = null;
     }
 
-    ae() {
+    HighscoreQuery() {
     }
 
     static {

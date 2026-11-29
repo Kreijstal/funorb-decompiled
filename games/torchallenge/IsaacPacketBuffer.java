@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class pa extends PacketBuffer {
+final class IsaacPacketBuffer extends PacketBuffer {
     static String field_t;
     static String field_u;
     private int field_y;
@@ -13,15 +13,15 @@ final class pa extends PacketBuffer {
     static int field_x;
     private IsaacRandom field_w;
 
-    pa(int param0) {
+    IsaacPacketBuffer(int param0) {
         super(param0);
     }
 
-    final void m(int param0) {
+    final void endBitAccess(int param0) {
         this.position = (this.field_y + 7) / param0;
     }
 
-    final void a(int param0, int param1, int param2, byte[] param3) {
+    final void readCipheredBytes(int param0, int param1, int param2, byte[] param3) {
         int fieldTemp$0 = 0;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -34,7 +34,7 @@ final class pa extends PacketBuffer {
         try {
           var5_int = 0;
           if (param0 != -25038) {
-            pa.clearDeclaredStaticReferences(-36);
+            IsaacPacketBuffer.clearDeclaredStaticReferences(-36);
           }
           while (param1 > var5_int) {
             fieldTemp$0 = this.position;
@@ -78,7 +78,7 @@ final class pa extends PacketBuffer {
           ok.updatePageLinks(param2, -1);
           if (param1 != 8) {
             Sprite[] var6 = (Sprite[]) null;
-            pa.a(-68, (Sprite[]) null);
+            IsaacPacketBuffer.setMembershipSlideshowSprites(-68, (Sprite[]) null);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -87,7 +87,7 @@ final class pa extends PacketBuffer {
         }
     }
 
-    final static void a(int param0, Sprite[] param1) {
+    final static void setMembershipSlideshowSprites(int param0, Sprite[] param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
@@ -128,16 +128,16 @@ final class pa extends PacketBuffer {
         field_v = (int[][][]) null;
     }
 
-    final int o(int param0) {
+    final int readCipheredOpcode(int param0) {
         if (param0 != 11650) {
-          this.m(-112);
+          this.endBitAccess(-112);
         }
         int fieldTemp$0 = this.position;
         this.position = this.position + 1;
         return this.payload[fieldTemp$0] - this.field_w.nextInt(-102) & 255;
     }
 
-    final void d(int param0, int param1) {
+    final void writeCipheredOpcode(int param0, int param1) {
         int fieldTemp$0 = this.position;
         this.position = this.position + 1;
         this.payload[fieldTemp$0] = (byte)(param1 + this.field_w.nextInt(127));
@@ -146,11 +146,11 @@ final class pa extends PacketBuffer {
         }
     }
 
-    final void l(int param0) {
+    final void beginBitAccess(int param0) {
         this.field_y = param0 * this.position;
     }
 
-    final int e(int param0, int param1) {
+    final int readBits(int param0, int param1) {
         int incrementValue$0 = 0;
         int var7 = TorChallenge.field_F ? 1 : 0;
         int var3 = this.field_y >> 3;
@@ -173,11 +173,11 @@ final class pa extends PacketBuffer {
         return var5;
     }
 
-    pa(byte[] param0) {
+    IsaacPacketBuffer(byte[] param0) {
         super(param0);
     }
 
-    final void a(byte param0, int[] param1) {
+    final void setCipherSeed(byte param0, int[] param1) {
         try {
           if (param0 != 61) {
             field_u = (String) null;
@@ -188,7 +188,7 @@ final class pa extends PacketBuffer {
         }
     }
 
-    final static void f(byte param0) {
+    final static void closeArchiveAndCacheServices(byte param0) {
         try {
           int var1_int = 0;
           IOException iOException = null;

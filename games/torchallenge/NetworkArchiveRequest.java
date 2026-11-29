@@ -48,18 +48,18 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static void i(int param0) {
+    final static void readSavedGameResponse(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        eh var4_ref_eh = null;
+        SavedGameUpdate var4_ref_eh = null;
         Object var5 = null;
         int var6 = 0;
         byte[] var8 = null;
         SavedGameLoadRequest var9 = null;
-        pa var10 = null;
+        IsaacPacketBuffer var10 = null;
         byte[] var11 = null;
         byte[] var12 = null;
         int var3Lifetime1;
@@ -95,10 +95,10 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           } else {
             if (var2 == 1) {
               var3 = var10.readInt(30);
-              var4_ref_eh = (eh) (FullscreenStatusDialog.field_cb.first((byte) 105));
+              var4_ref_eh = (SavedGameUpdate) (FullscreenStatusDialog.field_cb.first((byte) 105));
               while (var4_ref_eh != null) {
                 if (~var4_ref_eh.field_j != ~var3) {
-                  var4_ref_eh = (eh) (FullscreenStatusDialog.field_cb.next(-270));
+                  var4_ref_eh = (SavedGameUpdate) (FullscreenStatusDialog.field_cb.next(-270));
                   continue;
                 }
                 break;

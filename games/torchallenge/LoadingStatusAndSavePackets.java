@@ -41,7 +41,7 @@ final class LoadingStatusAndSavePackets {
           return ProgressMessageDialog.field_qb;
         }
         if (!FrameTimer.field_b.tryLoadAllGroups((byte) 79)) {
-          return bk.field_l + " - " + FrameTimer.field_b.getArchiveLoadPercent(126) + "%";
+          return LevelResultSubmission.field_l + " - " + FrameTimer.field_b.getArchiveLoadPercent(126) + "%";
         }
         return lh.field_y;
     }
@@ -53,12 +53,12 @@ final class LoadingStatusAndSavePackets {
         }
     }
 
-    final static void writeSaveGameUpdatePacket(byte param0, int param1, eh param2) {
-        pa var5 = null;
+    final static void writeSaveGameUpdatePacket(byte param0, int param1, SavedGameUpdate param2) {
+        IsaacPacketBuffer var5 = null;
         int var4 = 0;
         try {
           var5 = TooltipAndWidgetTheme.field_s;
-          var5.d(25, param1);
+          var5.writeCipheredOpcode(25, param1);
           var5.position = var5.position + 1;
           var4 = var5.position;
           if (param0 < 11) {

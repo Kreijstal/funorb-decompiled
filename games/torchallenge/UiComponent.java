@@ -558,13 +558,13 @@ class UiComponent extends IntrusiveNode {
         }
     }
 
-    final static void a(bk param0, int param1, byte param2) {
+    final static void submitLevelResult(LevelResultSubmission param0, int param1, byte param2) {
         try {
           NumericLoginCredentials.field_d.addLast(param0, -104);
           if (param2 != -43) {
             field_n = (int[]) null;
           }
-          ae.a(param1, param0, -15024);
+          HighscoreQuery.writeLevelResultSubmission(param1, param0, -15024);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "ee.FB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
@@ -641,7 +641,7 @@ class UiComponent extends IntrusiveNode {
           ResizableModalDialog.showLoginDialogWithIntGuard(param2, -24, param0, (String) null);
           return;
         }
-        UiComponent.a((bk) null, -16, (byte) 127);
+        UiComponent.submitLevelResult((LevelResultSubmission) null, -16, (byte) 127);
         ResizableModalDialog.showLoginDialogWithIntGuard(param2, -24, param0, (String) null);
     }
 
@@ -666,7 +666,7 @@ class UiComponent extends IntrusiveNode {
           hl.a(param14, param12, 67, param11);
           qc.a((byte) -118, param5, param18, param15, param16);
           ok.a(param9, param7, (byte) -126);
-          tc.a(param19, param17, (byte) 27, param20, param0, param8);
+          LevelProgressRequest.a(param19, param17, (byte) 27, param20, param0, param8);
           AccountServiceResult.a(param4, param2, (byte) 69, param10);
           DirectByteStorage.a(param3, param13, true, param1);
           return;
@@ -734,7 +734,7 @@ class UiComponent extends IntrusiveNode {
 
     void blur(int param0) {
         if (param0 != 6064) {
-          UiComponent.a((bk) null, 51, (byte) -94);
+          UiComponent.submitLevelResult((LevelResultSubmission) null, 51, (byte) -94);
         }
     }
 

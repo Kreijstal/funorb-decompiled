@@ -80,16 +80,16 @@ abstract class ModalDialog extends DequeWidgetContainer {
     final static void a(byte param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var7 = SocketConnector.field_l[param5][param2][1][0];
         int var8 = SocketConnector.field_l[param5][param2][1][1];
-        SoftwareRasterizer.saveClip(ae.field_y);
+        SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
         SoftwareRasterizer.intersectClip(var7, param6, var8, param4);
         AsyncUrlDownload.field_e[param1][param2].drawOpaque(var7, param6);
         if (param0 < 105) {
           ModalDialog.clearDeclaredStaticReferences(-8);
         } else {
-          SoftwareRasterizer.restoreClip(ae.field_y);
+          SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
           return;
         }
-        SoftwareRasterizer.restoreClip(ae.field_y);
+        SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
     }
 
     abstract void drawDialogBackground(int param0, int param1, int param2);

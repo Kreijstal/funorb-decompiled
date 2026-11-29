@@ -69,8 +69,8 @@ final class EmailLoginCredentials extends LoginCredentials {
     }
 
     final static void writeLoadSavedGameRequest(int param0, int param1) {
-        pa var2 = TooltipAndWidgetTheme.field_s;
-        var2.d(25, param0);
+        IsaacPacketBuffer var2 = TooltipAndWidgetTheme.field_s;
+        var2.writeCipheredOpcode(25, param0);
         var2.writeByte(1, (byte) 122);
         var2.writeByte(0, (byte) 122);
         if (param1 <= -106) {

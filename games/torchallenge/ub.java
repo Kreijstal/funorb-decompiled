@@ -63,7 +63,7 @@ final class ub {
             var5 = var5 - var6;
           }
           var7 = -1;
-          var17 = pa.field_v[param0];
+          var17 = IsaacPacketBuffer.field_v[param0];
           var9 = MidiNoteMask.field_i[param0];
           var13 = 0;
           var7Lifetime1 = var13;

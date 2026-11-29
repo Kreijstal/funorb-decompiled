@@ -209,7 +209,7 @@ final class PasswordValidator extends TextFieldValidator {
           var5 = 0;
           var6 = 0;
           var7 = 0;
-          for (var10 = 0; var10 < -1 + rd.field_p[ValidatedTextField.field_ib]; var10++) {
+          for (var10 = 0; var10 < -1 + AchievementSubmission.field_p[ValidatedTextField.field_ib]; var10++) {
             var6 = var1_int;
             var1_int = var1_int + RichTextLayout.field_m[ValidatedTextField.field_ib][var10];
             var7 = var1_int;
@@ -271,7 +271,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_6_0;
           }
           if (NameSuggestionsPanel.a((byte) -82, var5)) {
-            stackIn_10_0 = rd.field_j;
+            stackIn_10_0 = AchievementSubmission.field_j;
             return stackIn_10_0;
           }
           if (param1 != -24) {

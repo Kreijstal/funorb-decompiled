@@ -384,7 +384,7 @@ final class SectorCacheStore {
               for (var13 = 0; ContentTransitionDialog.field_kb[var15][param0.y].length > var13; var13++) {
                 if (var13 >= 0) {
                   var8 = var13;
-                  if (eh.a(var2_int, -30917, ContentTransitionDialog.field_kb[var15][param0.y], var8, param0)) {
+                  if (SavedGameUpdate.a(var2_int, -30917, ContentTransitionDialog.field_kb[var15][param0.y], var8, param0)) {
                     if (var11 == 0) {
                       param0.field_Q = 8 * param0.field_Q / 10;
                       var11 = 1;
@@ -467,31 +467,31 @@ final class SectorCacheStore {
         }
     }
 
-    final static void a(byte param0) {
+    final static void readAchievementResponse(byte param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
         int[] var3 = null;
         int[] var4 = null;
-        pa var5 = null;
+        IsaacPacketBuffer var5 = null;
         int var6 = 0;
         int var8 = 0;
         int[] var10 = null;
         int[] var11 = null;
-        rd var12 = null;
-        pa var13 = null;
+        AchievementSubmission var12 = null;
+        IsaacPacketBuffer var13 = null;
         int[] var14 = null;
-        ql var15 = null;
+        AchievementStateRequest var15 = null;
         Object var16 = null;
-        ql var16_ref = null;
+        AchievementStateRequest var16_ref = null;
         int[] var17 = null;
         var16 = null;
         var8 = TorChallenge.field_F ? 1 : 0;
         try {
           var13 = id.field_b;
           if (param0 >= -29) {
-            SectorCacheStore.a((byte) 70);
+            SectorCacheStore.readAchievementResponse((byte) 70);
           }
           var2 = var13.readUnsignedByte(-126);
           if (var2 == 0) {
@@ -506,7 +506,7 @@ final class SectorCacheStore {
             for (var7 = 0; var6 > var7; var7++) {
               var10[var7] = ((PacketBuffer) ((Object) var5)).readInt(38);
             }
-            var15 = (ql) (ji.field_q.first((byte) 119));
+            var15 = (AchievementStateRequest) (HighscoreSubmission.field_q.first((byte) 119));
             if (var15 == null) {
               ob.b(-100);
               return;
@@ -522,7 +522,7 @@ final class SectorCacheStore {
               WhirlpoolHasher.a("A1: " + ck.a(-13299), (Throwable) null, (byte) -74);
               ob.b(-87);
             } else {
-              var16_ref = (ql) (ji.field_q.first((byte) 125));
+              var16_ref = (AchievementStateRequest) (HighscoreSubmission.field_q.first((byte) 125));
               if (var16_ref == null) {
                 ob.b(-107);
                 return;
@@ -533,7 +533,7 @@ final class SectorCacheStore {
               var16_ref.unlink(true);
             }
           } else {
-            var12 = (rd) (PcmOutputWorker.field_d.first((byte) 113));
+            var12 = (AchievementSubmission) (PcmOutputWorker.field_d.first((byte) 113));
             if (var12 == null) {
               ob.b(-93);
               return;

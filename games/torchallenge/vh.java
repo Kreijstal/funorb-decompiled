@@ -8,7 +8,7 @@ final class vh {
     static vi field_b;
     static String field_g;
     private String field_c;
-    static tc[] field_d;
+    static LevelProgressRequest[] field_d;
     static boolean field_a;
 
     final static void a(int param0, int param1) {

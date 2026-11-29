@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ue extends IntrusiveNode {
+final class RankingQuery extends IntrusiveNode {
     static boolean[][] field_i;
     int field_m;
     static int[] field_j;
     int field_k;
     static String field_l;
 
-    final static void a(tc param0, int param1, int param2) {
-        pa var3 = null;
+    final static void writeLevelProgressQuery(LevelProgressRequest param0, int param1, int param2) {
+        IsaacPacketBuffer var3 = null;
         try {
           var3 = TooltipAndWidgetTheme.field_s;
-          var3.d(25, param2);
+          var3.writeCipheredOpcode(25, param2);
           var3.writeByte(param1, (byte) 122);
           var3.writeByte(0, (byte) 122);
           var3.writeByte(param0.field_j, (byte) 122);
@@ -43,13 +43,13 @@ final class ue extends IntrusiveNode {
         try {
           DualLinkNodeDeque.field_h = new Sprite[8];
           var1_int = 0;
-          DualLinkNodeDeque.field_h[5] = rd.field_i[6];
-          DualLinkNodeDeque.field_h[2] = rd.field_i[2];
-          DualLinkNodeDeque.field_h[0] = rd.field_i[0];
-          DualLinkNodeDeque.field_h[7] = rd.field_i[8];
-          var4 = 480 - rd.field_i[0].fullHeight * 2;
+          DualLinkNodeDeque.field_h[5] = AchievementSubmission.field_i[6];
+          DualLinkNodeDeque.field_h[2] = AchievementSubmission.field_i[2];
+          DualLinkNodeDeque.field_h[0] = AchievementSubmission.field_i[0];
+          DualLinkNodeDeque.field_h[7] = AchievementSubmission.field_i[8];
+          var4 = 480 - AchievementSubmission.field_i[0].fullHeight * 2;
           var3 = 3;
-          var2 = rd.field_i[0].fullHeight;
+          var2 = AchievementSubmission.field_i[0].fullHeight;
           DualLinkNodeDeque.field_h[3] = new Sprite(var3, 480);
           DualLinkNodeDeque.field_h[3].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(var1_int, var2, var3, var4, ModalDialogHost.field_H[0], ModalDialogHost.field_H[2]);
@@ -61,9 +61,9 @@ final class ue extends IntrusiveNode {
           SoftwareRasterizer.fillRectangleVerticalGradient(var1_int + 1, var2, 1, var4, GuestPlayConfirmationForm.field_N[1], GuestPlayConfirmationForm.field_N[3]);
           DualLinkNodeDeque.field_h[4].trimTransparentBorders();
           var1_intLifetime1 = 0;
-          var2Lifetime1 = rd.field_i[0].fullHeight;
+          var2Lifetime1 = AchievementSubmission.field_i[0].fullHeight;
           var3Lifetime1 = 3;
-          var4Lifetime1 = -(rd.field_i[0].fullWidth * 2) + 640;
+          var4Lifetime1 = -(AchievementSubmission.field_i[0].fullWidth * 2) + 640;
           DualLinkNodeDeque.field_h[1] = new Sprite(var3Lifetime1, 640);
           DualLinkNodeDeque.field_h[1].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(var1_intLifetime1, var2Lifetime1, var3Lifetime1, var4Lifetime1, ModalDialogHost.field_H[0], ModalDialogHost.field_H[1]);
@@ -109,7 +109,7 @@ final class ue extends IntrusiveNode {
         }
     }
 
-    final static LogoMeshMaterial[] decodeStartupLogoMaterials(int param0, pa param1) {
+    final static LogoMeshMaterial[] decodeStartupLogoMaterials(int param0, IsaacPacketBuffer param1) {
         int var5 = 0;
         Object stackIn_3_0 = null;
         LogoMeshMaterial[] stackIn_13_0 = null;
@@ -126,29 +126,29 @@ final class ue extends IntrusiveNode {
         int var7 = 0;
         var7 = TorChallenge.field_F ? 1 : 0;
         try {
-          var2_int = param1.e(8, 118);
+          var2_int = param1.readBits(8, 118);
           if (var2_int > 0) {
             stackIn_3_0 = null;
             return (LogoMeshMaterial[]) (stackIn_3_0);
           }
           if (param0 != -8191) {
-            ue.clearDeclaredStaticReferences((byte) -109);
+            RankingQuery.clearDeclaredStaticReferences((byte) -109);
           }
-          var3 = param1.e(12, param0 ^ 8171);
+          var3 = param1.readBits(12, param0 ^ 8171);
           var4 = new LogoMeshMaterial[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (SocketArchiveNetworkClient.a(param1, (byte) 124)) {
               var6 = new LogoMeshMaterial();
-              param1.e(24, 122);
-              param1.e(24, -77);
-              var6.field_b = param1.e(24, -17);
-              param1.e(9, param0 ^ 8162);
-              param1.e(12, 99);
-              param1.e(12, -70);
-              param1.e(12, param0 + 8311);
+              param1.readBits(24, 122);
+              param1.readBits(24, -77);
+              var6.field_b = param1.readBits(24, -17);
+              param1.readBits(9, param0 ^ 8162);
+              param1.readBits(12, 99);
+              param1.readBits(12, -70);
+              param1.readBits(12, param0 + 8311);
               var4[var5] = var6;
             } else {
-              var6_int = param1.e(AccountCreationResultPanel.b(var5 - 1, 0), 95);
+              var6_int = param1.readBits(AccountCreationResultPanel.b(var5 - 1, 0), 95);
               var4[var5] = var4[var6_int];
             }
           }
@@ -182,8 +182,8 @@ final class ue extends IntrusiveNode {
           var5 = -var5;
         }
         if (param4 != 79) {
-          pa var8 = (pa) null;
-          ue.decodeStartupLogoMaterials(71, (pa) null);
+          IsaacPacketBuffer var8 = (IsaacPacketBuffer) null;
+          RankingQuery.decodeStartupLogoMaterials(71, (IsaacPacketBuffer) null);
         }
         if (32 < var5) {
           var5 = 64 - var5;
@@ -202,7 +202,7 @@ final class ue extends IntrusiveNode {
         return var7;
     }
 
-    private ue() throws Throwable {
+    private RankingQuery() throws Throwable {
         throw new Error();
     }
 

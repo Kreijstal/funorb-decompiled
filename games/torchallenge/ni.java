@@ -318,25 +318,25 @@ final class ni {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingHighscorePackets(int param0, int param1) {
         int var3 = 0;
         int var4 = 0;
-        ji var5 = null;
-        ae var6 = null;
+        HighscoreSubmission var5 = null;
+        HighscoreQuery var6 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var4 = TorChallenge.field_F ? 1 : 0;
         try {
-          var5 = (ji) (wf.field_g.first((byte) 113));
+          var5 = (HighscoreSubmission) (wf.field_g.first((byte) 113));
           while (var5 != null) {
-            ul.a(-18261, var5, param0);
-            var5 = (ji) (wf.field_g.next(-270));
+            ul.writeHighscoreSubmission(-18261, var5, param0);
+            var5 = (HighscoreSubmission) (wf.field_g.next(-270));
           }
-          var6 = (ae) (bk.field_t.first((byte) 122));
+          var6 = (HighscoreQuery) (LevelResultSubmission.field_t.first((byte) 122));
           var3 = -23 % ((param1 - 23) / 38);
           while (var6 != null) {
-            LabeledWidgetContainer.a(param0, (byte) 26, var6);
-            var6 = (ae) (bk.field_t.next(-270));
+            LabeledWidgetContainer.writeHighscoreQuery(param0, (byte) 26, var6);
+            var6 = (HighscoreQuery) (LevelResultSubmission.field_t.next(-270));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

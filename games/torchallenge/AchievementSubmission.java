@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rd extends IntrusiveNode {
+final class AchievementSubmission extends IntrusiveNode {
     int field_m;
     static String field_j;
     static Sprite[] field_i;
@@ -12,7 +12,7 @@ final class rd extends IntrusiveNode {
     static int[] field_p;
     int field_o;
 
-    final static void a(int param0, byte param1) {
+    final static void selectLocalizedLoadingMessages(int param0, byte param1) {
         AccountCreationResultPanel.field_Ab = ob.field_a[param0];
         ol.field_f = ik.field_c[param0];
         sd.field_g = DelegatingCanvas.field_c[param0];
@@ -65,7 +65,7 @@ final class rd extends IntrusiveNode {
         }
     }
 
-    rd(int param0, int param1, int param2, int param3, int param4, int param5) {
+    AchievementSubmission(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_n = param0;
         this.field_k = param2;
         this.field_m = param1;

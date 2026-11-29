@@ -40,7 +40,7 @@ final class ArchiveLoadProgress {
             if (var7 != 0) {
               if (var7 >= 128 &&
                 var7 < 160) {
-                var8 = ae.field_p[var7 - 128];
+                var8 = HighscoreQuery.field_p[var7 - 128];
                 if (var8 == 0) {
                   var8 = 63;
                 }

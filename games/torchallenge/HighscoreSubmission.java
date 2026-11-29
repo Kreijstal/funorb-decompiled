@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ji extends IntrusiveNode {
+final class HighscoreSubmission extends IntrusiveNode {
     static IntrusiveDeque field_q;
     int field_o;
     int field_l;
@@ -41,14 +41,14 @@ final class ji extends IntrusiveNode {
         field_m = null;
     }
 
-    final static void a(byte param0, int param1, ue param2) {
-        pa var3 = null;
+    final static void writeRankingQuery(byte param0, int param1, RankingQuery param2) {
+        IsaacPacketBuffer var3 = null;
         try {
           var3 = TooltipAndWidgetTheme.field_s;
-          var3.d(25, param1);
+          var3.writeCipheredOpcode(25, param1);
           if (param0 <= 17) {
-            ue var4 = (ue) null;
-            ji.a((byte) -117, 1, (ue) null);
+            RankingQuery var4 = (RankingQuery) null;
+            HighscoreSubmission.writeRankingQuery((byte) -117, 1, (RankingQuery) null);
           }
           var3.writeByte(param2.field_k, (byte) 122);
           var3.writeByte(param2.field_m, (byte) 122);
@@ -57,7 +57,7 @@ final class ji extends IntrusiveNode {
         }
     }
 
-    ji(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    HighscoreSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           this.field_j = param5;

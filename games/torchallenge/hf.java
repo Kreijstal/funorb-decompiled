@@ -80,7 +80,7 @@ final class hf implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void unlockAchievement(int param0, int param1, int param2) {
         if (param1 < 11) {
           return;
         }
@@ -89,16 +89,16 @@ final class hf implements WidgetRenderer {
           return;
         }
         LoginAndClientSupport.field_d = LoginAndClientSupport.field_d ^ 4;
-        ae.field_z = ae.field_z ^ 4;
+        HighscoreQuery.field_z = HighscoreQuery.field_z ^ 4;
         jj.field_c = jj.field_c | var3;
-        eh.field_l = eh.field_l | var3;
+        SavedGameUpdate.field_l = SavedGameUpdate.field_l | var3;
         NetworkArchiveRequest.field_D.addLast(new ul(param2), -83);
         if (!PasswordValidator.field_p) {
-          wc.field_g.addLast(new rd(param2, param0, DiskArchiveRequest.field_z, pi.field_a, pi.field_f, ub.field_j), -53);
+          wc.field_g.addLast(new AchievementSubmission(param2, param0, DiskArchiveRequest.field_z, pi.field_a, pi.field_f, ub.field_j), -53);
         }
     }
 
-    final static byte[] a(int param0, byte[] param1, int param2, pa param3) {
+    final static byte[] a(int param0, byte[] param1, int param2, IsaacPacketBuffer param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -115,7 +115,7 @@ final class hf implements WidgetRenderer {
         RuntimeException var4 = null;
         var8 = TorChallenge.field_F ? 1 : 0;
         try {
-          var4_int = param3.e(param2, 119);
+          var4_int = param3.readBits(param2, 119);
           if (~var4_int == param0) {
             stackIn_3_0 = null;
             return (byte[]) (stackIn_3_0);
@@ -124,11 +124,11 @@ final class hf implements WidgetRenderer {
             param1.length != var4_int) {
             param1 = new byte[var4_int];
           }
-          var5 = param3.e(3, param0 + 5);
-          var6 = (byte)param3.e(8, 100);
+          var5 = param3.readBits(3, param0 + 5);
+          var6 = (byte)param3.readBits(8, 100);
           if (0 < var5) {
             for (var7 = 0; var7 < var4_int; var7++) {
-              param1[var7] = (byte)(param3.e(var5, 119) + var6);
+              param1[var7] = (byte)(param3.readBits(var5, 119) + var6);
             }
           } else {
             for (var7 = 0; var7 < var4_int; var7++) {

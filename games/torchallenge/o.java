@@ -520,10 +520,10 @@ final class o extends IntrusiveNode {
     }
 
     final static void a(int param0, int param1) {
-        eh.field_o = (param1 << 16) / 150;
+        SavedGameUpdate.field_o = (param1 << 16) / 150;
         int var2 = -7 % ((param0 + 81) / 33);
-        eh.field_m = 400 * param1 / 150;
-        eh.field_k = 100 * param1 / 150;
+        SavedGameUpdate.field_m = 400 * param1 / 150;
+        SavedGameUpdate.field_k = 100 * param1 / 150;
     }
 
     public static void resetStaticState(boolean param0) {

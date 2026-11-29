@@ -82,7 +82,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           RuntimeException var4_ref3 = null;
           Exception var5 = null;
           int var6 = 0;
-          pa var7 = null;
+          IsaacPacketBuffer var7 = null;
           NetworkArchiveRequest var4_refLifetime1;
           var6 = TorChallenge.field_F ? 1 : 0;
           try {
@@ -101,8 +101,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             this.field_o.position = 0;
             this.field_p = null;
             if (param2 != 115) {
-              var7 = (pa) null;
-              SocketArchiveNetworkClient.a((pa) null, (byte) 59);
+              var7 = (IsaacPacketBuffer) null;
+              SocketArchiveNetworkClient.a((IsaacPacketBuffer) null, (byte) 59);
             }
             while (true) {
               var4_ref = (NetworkArchiveRequest) (this.field_l.pollFirst(-1));
@@ -234,7 +234,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static boolean a(pa param0, byte param1) {
+    final static boolean a(IsaacPacketBuffer param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -245,7 +245,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           if (param1 < 103) {
             SocketArchiveNetworkClient.f(97);
           }
-          stackIn_5_0 = (param0.e(1, -53) == 1);
+          stackIn_5_0 = (param0.readBits(1, -53) == 1);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

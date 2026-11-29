@@ -5,7 +5,7 @@ final class kf {
     static int field_b;
     static k field_e;
     static int field_c;
-    static ji field_a;
+    static HighscoreSubmission field_a;
     static int field_d;
 
     final static void a(int param0, bf param1) {

@@ -119,7 +119,7 @@ final class pl {
 
     final static void a(byte param0, java.applet.Applet param1) {
         try {
-          pa.writeAppletSessionCookie("", 8, param1);
+          IsaacPacketBuffer.writeAppletSessionCookie("", 8, param1);
           StripedProgressWidget.reloadAppletPage((byte) -126, param1);
           if (param0 < 112) {
             field_f = (Sprite[]) null;

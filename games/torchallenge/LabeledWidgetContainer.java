@@ -26,7 +26,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         field_P = null;
     }
 
-    final static int a(int param0, ji param1, int param2, ae param3) {
+    final static int findSubmittedHighscoreRow(int param0, HighscoreSubmission param1, int param2, HighscoreQuery param3) {
         int var7 = 0;
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;
@@ -98,9 +98,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(int param0, byte param1, ae param2) {
-        pa var3 = TooltipAndWidgetTheme.field_s;
-        var3.d(param1 ^ 3, param0);
+    final static void writeHighscoreQuery(int param0, byte param1, HighscoreQuery param2) {
+        IsaacPacketBuffer var3 = TooltipAndWidgetTheme.field_s;
+        var3.writeCipheredOpcode(param1 ^ 3, param0);
         var3.writeByte(5, (byte) 122);
         var3.writeByte(0, (byte) 122);
         var3.writeShort(param2.field_o, (byte) 106);

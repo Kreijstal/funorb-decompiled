@@ -45,11 +45,11 @@ final class lh extends DualLinkNode {
             stackIn_11_0 = 3;
             return stackIn_11_0;
           }
-          if (eh.field_p == qc.field_i) {
+          if (SavedGameUpdate.field_p == qc.field_i) {
             stackIn_14_0 = 1;
             return stackIn_14_0;
           }
-          if (!ji.field_k.b(param0)) {
+          if (!HighscoreSubmission.field_k.b(param0)) {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }
@@ -193,7 +193,7 @@ final class lh extends DualLinkNode {
           ob.b(-103);
           return;
         }
-        pa var2 = id.field_b;
+        IsaacPacketBuffer var2 = id.field_b;
         var2.readInt(67);
         var2.readInt(54);
         var2.readInt(65);

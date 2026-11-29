@@ -28,7 +28,7 @@ final class vl {
         gh.a((byte) -116, ub.field_g, false);
     }
 
-    final static void a(byte[] param0, int param1) {
+    final static void mergeSavedGameState(byte[] param0, int param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

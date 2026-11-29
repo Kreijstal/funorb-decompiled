@@ -209,7 +209,7 @@ final class RandomAccessCacheFile {
         }
     }
 
-    final static TriangleMesh decodeLogoMesh(pa param0, byte param1) {
+    final static TriangleMesh decodeLogoMesh(IsaacPacketBuffer param0, byte param1) {
         int var7 = 0;
         TriangleMesh stackIn_24_0 = null;
         RuntimeException stackIn_27_0 = null;
@@ -225,7 +225,7 @@ final class RandomAccessCacheFile {
         int var8 = 0;
         var8 = TorChallenge.field_F ? 1 : 0;
         try {
-          var2_int = param0.e(8, -97);
+          var2_int = param0.readBits(8, -97);
           if (0 < var2_int) {
             throw new IllegalStateException("" + var2_int);
           }
@@ -235,16 +235,16 @@ final class RandomAccessCacheFile {
           var3 = SocketArchiveNetworkClient.a(param0, (byte) 117) ? 1 : 0;
           var4 = SocketArchiveNetworkClient.a(param0, (byte) 116) ? 1 : 0;
           var5 = new TriangleMesh();
-          var5.field_d = (short)param0.e(16, param1 + 144);
+          var5.field_d = (short)param0.readBits(16, param1 + 144);
           var5.field_g = DebouncedFieldValidator.a(param0, -119, var5.field_g, 16);
           var5.field_t = DebouncedFieldValidator.a(param0, -103, var5.field_t, 16);
           var5.field_q = DebouncedFieldValidator.a(param0, -101, var5.field_q, 16);
-          var5.field_x = (short)param0.e(16, -39);
+          var5.field_x = (short)param0.readBits(16, -39);
           var5.field_i = DebouncedFieldValidator.a(param0, -95, var5.field_i, 16);
           var5.field_w = DebouncedFieldValidator.a(param0, param1 ^ 127, var5.field_w, 16);
           var5.field_F = DebouncedFieldValidator.a(param0, -126, var5.field_F, 16);
           if (var3 != 0) {
-            var5.field_c = (short)param0.e(16, 117);
+            var5.field_c = (short)param0.readBits(16, 117);
             var5.field_L = DebouncedFieldValidator.a(param0, -118, var5.field_L, 16);
             var5.field_r = DebouncedFieldValidator.a(param0, -122, var5.field_r, 16);
             var5.field_D = DebouncedFieldValidator.a(param0, -121, var5.field_D, 16);
@@ -253,7 +253,7 @@ final class RandomAccessCacheFile {
             var5.field_G = DebouncedFieldValidator.a(param0, -104, var5.field_G, 16);
           }
           if (var4 != 0) {
-            param0.e(16, -26);
+            param0.readBits(16, -26);
             var5.field_I = DebouncedFieldValidator.a(param0, -102, var5.field_I, 16);
             var5.field_H = DebouncedFieldValidator.a(param0, param1 ^ 105, var5.field_H, 16);
             var5.field_m = DebouncedFieldValidator.a(param0, -111, var5.field_m, 16);

@@ -19,12 +19,12 @@ final class mg {
         field_a = null;
     }
 
-    final static void a(int param0, rd param1, int param2) {
-        pa var5 = null;
+    final static void writeAchievementSubmission(int param0, AchievementSubmission param1, int param2) {
+        IsaacPacketBuffer var5 = null;
         int var4 = 0;
         try {
           var5 = TooltipAndWidgetTheme.field_s;
-          var5.d(25, param2);
+          var5.writeCipheredOpcode(25, param2);
           var5.position = var5.position + 1;
           if (param0 >= -125) {
             field_a = (int[]) null;
@@ -47,7 +47,7 @@ final class mg {
     final static AccountServiceResult createAccountErrorResult(byte param0, String param1, int param2) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
-        rd var4 = null;
+        AchievementSubmission var4 = null;
         AccountServiceResult stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -55,8 +55,8 @@ final class mg {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 < 12) {
-            var4 = (rd) null;
-            mg.a(34, (rd) null, -58);
+            var4 = (AchievementSubmission) null;
+            mg.writeAchievementSubmission(34, (AchievementSubmission) null, -58);
           }
           var3 = new AccountServiceResult(false);
           var3.message = param1;

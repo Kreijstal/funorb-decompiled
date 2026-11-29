@@ -328,7 +328,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 if (var2.width < kd.field_r) {
                   return;
                 }
-                if (var2.height < bk.field_i) {
+                if (var2.height < LevelResultSubmission.field_i) {
                   return;
                 }
               }
@@ -539,9 +539,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 return;
               }
               TowerSceneRenderer.field_g = 0;
-              ae.field_k = param5;
+              HighscoreQuery.field_k = param5;
               SocketArchiveNetworkClient.field_v = param0;
-              bk.field_i = param0;
+              LevelResultSubmission.field_i = param0;
               sd.field_c = param3;
               kd.field_r = param3;
               var8_int = 111 / ((-79 - param2) / 46);
@@ -994,7 +994,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           var4 = -5 / ((5 - param2) / 53);
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var5 = EmailFormatValidator.a(param0, (byte) 21);
+            var5 = EmailFormatValidator.normalizeAccountName(param0, (byte) 21);
             if (var5 != null &&
               var5.length() >= 1) {
               if (!SecondaryNodeDeque.isAccountNameSeparator(95, var5.charAt(0)) &&

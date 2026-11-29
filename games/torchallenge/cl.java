@@ -129,7 +129,7 @@ final class cl extends DefaultTextWidgetRenderer {
     }
 
     private cl(int param0, int param1, int param2) {
-        this.field_t = ae.field_v;
+        this.field_t = HighscoreQuery.field_v;
         this.field_x = param1;
         this.field_B = param2;
         this.field_v = param0;

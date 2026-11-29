@@ -40,7 +40,7 @@ final class vj {
           SocketArchiveNetworkClient.field_s = SpriteLoader.loadSpriteFramesByName(-128, "frame_top", "commonui", param3);
           AccountInputValue.field_e = SpriteLoader.loadSpriteFramesByName(-127, "frame_bottom", "commonui", param3);
           FieldValidationStatus.field_a = qk.loadRgbSpriteByName("commonui", "jagex_logo_grey", param3, 0);
-          ae.field_v = SpriteLoader.loadSpriteFramesByName(param2 ^ -23127, "button", "commonui", param3);
+          HighscoreQuery.field_v = SpriteLoader.loadSpriteFramesByName(param2 ^ -23127, "button", "commonui", param3);
           ub.field_f = MidiNoteMask.loadRgbOrArgbSpriteFramesByName(param3, "commonui", 0, "validation");
           GameApplet.field_f = (BitmapFont) ((Object) TextLineMetrics.a(param0, "commonui", param3, "arezzo12", 0));
           RasterBuffer.field_g = (BitmapFont) ((Object) TextLineMetrics.a(param0, "commonui", param3, "arezzo14", param2 ^ param2));
@@ -85,7 +85,7 @@ final class vj {
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
           ie.b((byte) -9);
-          ae.field_v = new Sprite[]{var15, var12, var11};
+          HighscoreQuery.field_v = new Sprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "vj.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

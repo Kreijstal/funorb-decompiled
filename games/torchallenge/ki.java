@@ -8,7 +8,7 @@ final class ki {
     static boolean[] field_a;
     static String field_c;
 
-    final static void a(eh param0, int param1, int param2) {
+    final static void submitSavedGameUpdate(SavedGameUpdate param0, int param1, int param2) {
         try {
           FullscreenStatusDialog.field_cb.addLast(param0, -66);
           LoadingStatusAndSavePackets.writeSaveGameUpdatePacket((byte) 18, param1, param0);
@@ -43,7 +43,7 @@ final class ki {
 
     final static int measureSelectedFontTextWidth(byte param0, boolean param1, String param2) {
         RuntimeException var3 = null;
-        eh var4 = null;
+        SavedGameUpdate var4 = null;
         int stackIn_4_0 = 0;
         int stackIn_6_0 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -52,8 +52,8 @@ final class ki {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -18) {
-            var4 = (eh) null;
-            ki.a((eh) null, -37, 108);
+            var4 = (SavedGameUpdate) null;
+            ki.submitSavedGameUpdate((SavedGameUpdate) null, -37, 108);
           }
           if (param1) {
             stackIn_6_0 = ec.field_c.stringWidth(param2);
@@ -86,7 +86,7 @@ final class ki {
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static int measureSelectedFontTextWidthWithIntGuard(int param0, boolean param1, String param2) {
         RuntimeException var3 = null;
-        eh var4 = null;
+        SavedGameUpdate var4 = null;
         int stackIn_4_0 = 0;
         int stackIn_6_0 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -95,8 +95,8 @@ final class ki {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -18) {
-            var4 = (eh) null;
-            ki.a((eh) null, -37, 108);
+            var4 = (SavedGameUpdate) null;
+            ki.submitSavedGameUpdate((SavedGameUpdate) null, -37, 108);
           }
           if (param1) {
             stackIn_6_0 = ec.field_c.stringWidth(param2);

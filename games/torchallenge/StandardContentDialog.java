@@ -44,7 +44,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             return;
           }
           var7 = 1024.0;
-          pa.field_z = new int[512];
+          IsaacPacketBuffer.field_z = new int[512];
           var9 = -1;
           for (var10 = 0; 512 > var10; var10++) {
             if (var9 < 0) {
@@ -62,7 +62,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               var5 = 0.0;
             }
             var5 = 65536.0 * var5;
-            pa.field_z[var10] = (int)var5;
+            IsaacPacketBuffer.field_z[var10] = (int)var5;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

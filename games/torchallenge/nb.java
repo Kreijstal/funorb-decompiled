@@ -197,7 +197,7 @@ final class nb {
             qc.field_d == AccountAndRankingSupport.field_c)) {
             if (param1 == ~TooltipAndWidgetTheme.field_s.position &&
               ol.correctedCurrentTimeMillis(param1 + 257) > (AccountNameAvailabilityValidator.field_q + 10000L)) {
-              TooltipAndWidgetTheme.field_s.d(25, param0);
+              TooltipAndWidgetTheme.field_s.writeCipheredOpcode(25, param0);
             }
             if (0 < TooltipAndWidgetTheme.field_s.position) {
               try {

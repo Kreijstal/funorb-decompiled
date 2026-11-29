@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bk extends IntrusiveNode {
+final class LevelResultSubmission extends IntrusiveNode {
     int field_u;
     static boolean field_w;
     static int field_i;
@@ -62,7 +62,7 @@ final class bk extends IntrusiveNode {
         return false;
     }
 
-    bk(int param0, int param1, int param2, int param3, int param4, int param5) {
+    LevelResultSubmission(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_u = param4;
         this.field_k = param3;
         this.field_v = param0;
@@ -98,7 +98,7 @@ final class bk extends IntrusiveNode {
           if (var3_int > 12) {
             return false;
           }
-          var4 = EmailFormatValidator.a(param0, (byte) 21);
+          var4 = EmailFormatValidator.normalizeAccountName(param0, (byte) 21);
           if (var4 != null &&
             var4.length() >= 1) {
             if (!SecondaryNodeDeque.isAccountNameSeparator(95, var4.charAt(0)) &&

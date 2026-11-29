@@ -49,7 +49,7 @@ final class cj {
             return stackIn_3_0;
           }
           for (var2 = 1; 6 > var2; var2++) {
-            if (pa.field_s[ok.field_b][var2]) {
+            if (IsaacPacketBuffer.field_s[ok.field_b][var2]) {
               var1_int = var2;
             }
           }
@@ -57,7 +57,7 @@ final class cj {
             AccountAndRankingSupport.field_h) {
             pi.field_f = pi.field_f + 128;
             var1_int = 5;
-            ae.field_z = ae.field_z + 64;
+            HighscoreQuery.field_z = HighscoreQuery.field_z + 64;
           }
           stackIn_15_0 = var1_int;
           return stackIn_15_0;

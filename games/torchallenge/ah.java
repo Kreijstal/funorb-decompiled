@@ -29,7 +29,7 @@ final class ah {
         if (CrossfadingMidiPcmStream.field_m == null) {
           PacketBuffer.c(-7668);
         }
-        if (null == pa.field_z) {
+        if (null == IsaacPacketBuffer.field_z) {
           StandardContentDialog.m(115);
         }
         if (null == ResourceArchive.field_j) {
@@ -47,7 +47,7 @@ final class ah {
         if (param0 > -44) {
           return false;
         }
-        return !ji.field_k.b(0) ? true : false;
+        return !HighscoreSubmission.field_k.b(0) ? true : false;
     }
 
     final static int countSetBits(int param0, int param1) {
@@ -120,26 +120,26 @@ final class ah {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void resendPendingLevelProgressPackets(byte param0, int param1) {
         int var3 = 0;
-        tc var4 = null;
-        bk var5 = null;
+        LevelProgressRequest var4 = null;
+        LevelResultSubmission var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
-          var5 = (bk) (NumericLoginCredentials.field_d.first((byte) 118));
+          var5 = (LevelResultSubmission) (NumericLoginCredentials.field_d.first((byte) 118));
           if (param0 != -86) {
             field_i = true;
           }
           while (var5 != null) {
-            ae.a(param1, var5, -15024);
-            var5 = (bk) (NumericLoginCredentials.field_d.next(-270));
+            HighscoreQuery.writeLevelResultSubmission(param1, var5, -15024);
+            var5 = (LevelResultSubmission) (NumericLoginCredentials.field_d.next(-270));
           }
-          var4 = (tc) (MatchingFieldValidator.field_q.first((byte) -18));
+          var4 = (LevelProgressRequest) (MatchingFieldValidator.field_q.first((byte) -18));
           while (var4 != null) {
-            ue.a(var4, 2, param1);
-            var4 = (tc) (MatchingFieldValidator.field_q.next(param0 ^ 344));
+            RankingQuery.writeLevelProgressQuery(var4, 2, param1);
+            var4 = (LevelProgressRequest) (MatchingFieldValidator.field_q.next(param0 ^ 344));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -113,7 +113,7 @@ final class ProxySocketConnector extends SocketConnector {
         if (param0 <= 121) {
           return true;
         }
-        return eh.field_p == qc.field_i ? true : false;
+        return SavedGameUpdate.field_p == qc.field_i ? true : false;
     }
 
     private final java.net.Socket openHttpProxyTunnel(int param0, int param1, String param2, String param3) throws IOException {
@@ -208,7 +208,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static String a(String param0, ResourceArchive param1, int param2, int param3, String param4) {
+    final static String formatArchiveGroupLoadingStatus(String param0, ResourceArchive param1, int param2, int param3, String param4) {
         RuntimeException var5 = null;
         String stackIn_3_0 = null;
         String stackIn_7_0 = null;
@@ -288,7 +288,7 @@ final class ProxySocketConnector extends SocketConnector {
         ProxyAuthenticationRequiredException var12_ref = null;
         IOException var12_ref2 = null;
         int var13 = 0;
-        rd var14 = null;
+        AchievementSubmission var14 = null;
         var13 = TorChallenge.field_F ? 1 : 0;
         if (!Boolean.parseBoolean(System.getProperty("java.net.useSystemProxies"))) {
           System.setProperty("java.net.useSystemProxies", "true");
@@ -336,8 +336,8 @@ final class ProxySocketConnector extends SocketConnector {
           var8 = var6_array;
           var9 = 0;
         } else {
-          var14 = (rd) null;
-          ProxySocketConnector.a((rd) null, 103, true);
+          var14 = (AchievementSubmission) null;
+          ProxySocketConnector.submitAchievement((AchievementSubmission) null, 103, true);
           var6_array = var3.toArray();
           var7 = null;
           var8 = var6_array;
@@ -369,14 +369,14 @@ final class ProxySocketConnector extends SocketConnector {
         return this.openDirectSocket(1);
     }
 
-    final static void a(rd param0, int param1, boolean param2) {
+    final static void submitAchievement(AchievementSubmission param0, int param1, boolean param2) {
         try {
           if (param2) {
-            rd var4 = (rd) null;
-            ProxySocketConnector.a((rd) null, 123, false);
+            AchievementSubmission var4 = (AchievementSubmission) null;
+            ProxySocketConnector.submitAchievement((AchievementSubmission) null, 123, false);
           }
           PcmOutputWorker.field_d.addLast(param0, -70);
-          mg.a(-127, param0, param1);
+          mg.writeAchievementSubmission(-127, param0, param1);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "fc.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

@@ -159,7 +159,7 @@ final class c {
           }
           var2 = stackIn_7_0;
           for (var3 = 0; var3 < 3; var3++) {
-            pa.field_s[var3][0] = true;
+            IsaacPacketBuffer.field_s[var3][0] = true;
           }
           var3Lifetime1 = 0;
           if (param0 < 86) {
@@ -174,16 +174,16 @@ final class c {
             }
             if (var3Lifetime1 != 5) {
               if ((1 << var3Lifetime1 & k.field_b[ok.field_b]) <= 0) {
-                pa.field_s[ok.field_b][1 + var3Lifetime1] = false;
+                IsaacPacketBuffer.field_s[ok.field_b][1 + var3Lifetime1] = false;
               } else {
-                pa.field_s[ok.field_b][1 + var3Lifetime1] = true;
+                IsaacPacketBuffer.field_s[ok.field_b][1 + var3Lifetime1] = true;
               }
               if (var2 != 0 &&
                 var3Lifetime1 > 0) {
-                pa.field_s[ok.field_b][1 + var3Lifetime1] = false;
+                IsaacPacketBuffer.field_s[ok.field_b][1 + var3Lifetime1] = false;
               }
               if (AccountAndRankingSupport.field_h) {
-                pa.field_s[ok.field_b][var3Lifetime1 + 1] = true;
+                IsaacPacketBuffer.field_s[ok.field_b][var3Lifetime1 + 1] = true;
               }
             }
             var3Lifetime1++;
