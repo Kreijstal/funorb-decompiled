@@ -109,7 +109,7 @@ final class LobbyPlayerRow extends SceneWidget {
           QuickChatCategory.integerState0019 = DelegatingCanvas.integerState0147;
           KeyboardEventState.integerState0930 = 0;
           MixedSupport109.mixedSupport116State0003 = new MenuSelectionInput(2);
-          MixedSupport109.mixedSupport116State0003.initializeSelection(-1, 0, MixedSupport006.computeInteger0065(HashNode.integerState0069, MixedSupport101.integerState0590, (byte) 7), booleanArgument1);
+          MixedSupport109.mixedSupport116State0003.initializeSelection(-1, 0, LobbySocialTabs.hitTestMembershipBenefitsButton(HashNode.integerState0069, MixedSupport101.integerState0590, (byte) 7), booleanArgument1);
           return;
         }
         LobbyPlayerRow.discardDeclaredStaticReferences(-61);
@@ -117,7 +117,7 @@ final class LobbyPlayerRow extends SceneWidget {
         QuickChatCategory.integerState0019 = DelegatingCanvas.integerState0147;
         KeyboardEventState.integerState0930 = 0;
         MixedSupport109.mixedSupport116State0003 = new MenuSelectionInput(2);
-        MixedSupport109.mixedSupport116State0003.initializeSelection(-1, 0, MixedSupport006.computeInteger0065(HashNode.integerState0069, MixedSupport101.integerState0590, (byte) 7), booleanArgument1);
+        MixedSupport109.mixedSupport116State0003.initializeSelection(-1, 0, LobbySocialTabs.hitTestMembershipBenefitsButton(HashNode.integerState0069, MixedSupport101.integerState0590, (byte) 7), booleanArgument1);
     }
 
     final boolean computeBoolean1611(byte byteArgument1) {
@@ -159,7 +159,7 @@ final class LobbyPlayerRow extends SceneWidget {
         AppletPageNavigation.sceneWidgetState0003 = new SceneWidget(0L, (SceneWidget) null);
         if (!MixedSupport097.booleanState0133) {
           AppletPageNavigation.sceneWidgetState0003.performAction1768(AbstractSprite.sceneWidgetState0039, -16834);
-          DisplayMode.mixedSupport006State0001 = new MixedSupport006(MixedSupport127.stringState0554, AppletPageNavigation.sceneWidgetState0003);
+          DisplayMode.mixedSupport006State0001 = new LobbySocialTabs(MixedSupport127.stringState0554, AppletPageNavigation.sceneWidgetState0003);
           ValidationStatusIcon.sceneWidgetState0035 = new SceneWidget(0L, (SceneWidget) null);
           ValidationStatusIcon.sceneWidgetState0035.performAction1768(DisplayMode.mixedSupport006State0001.sceneWidgetPart011State0001, -16834);
           ValidationStatusIcon.sceneWidgetState0035.performAction1768(IterableNodeCollection.sceneWidgetState0126, -16834);
@@ -168,7 +168,7 @@ final class LobbyPlayerRow extends SceneWidget {
         }
         AppletPageNavigation.sceneWidgetState0003.performAction1768(DirectByteStorage.sceneWidgetState0034, -16834);
         AppletPageNavigation.sceneWidgetState0003.performAction1768(AbstractSprite.sceneWidgetState0039, -16834);
-        DisplayMode.mixedSupport006State0001 = new MixedSupport006(MixedSupport127.stringState0554, AppletPageNavigation.sceneWidgetState0003);
+        DisplayMode.mixedSupport006State0001 = new LobbySocialTabs(MixedSupport127.stringState0554, AppletPageNavigation.sceneWidgetState0003);
         ValidationStatusIcon.sceneWidgetState0035 = new SceneWidget(0L, (SceneWidget) null);
         ValidationStatusIcon.sceneWidgetState0035.performAction1768(DisplayMode.mixedSupport006State0001.sceneWidgetPart011State0001, -16834);
         ValidationStatusIcon.sceneWidgetState0035.performAction1768(IterableNodeCollection.sceneWidgetState0126, -16834);

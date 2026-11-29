@@ -66,7 +66,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("idlemessage20min", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport007.stringState0035 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  HighscoreTableRequests.stringState0035 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("error_js5crc", -15192);
                 if (null != byteArrayState0015) {
@@ -250,7 +250,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("mu_lobby_rating", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport006.stringState0031 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  LobbySocialTabs.stringState0031 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("mu_lobby_friend_add", -15192);
                 if (byteArrayState0015 != null) {
@@ -298,7 +298,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("mu_gamelist_elapsed_time", -15192);
                 if (byteArrayState0015 != null) {
-                  SceneWidgetPart001.stringState0057 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  QuickChatHelpPanel.stringState0057 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("mu_play_rated", -15192);
                 if (null != byteArrayState0015) {
@@ -310,7 +310,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("mu_options", -15192);
                 if (byteArrayState0015 != null) {
-                  SceneWidgetPart001.stringState0056 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  QuickChatHelpPanel.stringState0056 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("mu_options_whocanjoin", -15192);
                 if (null != byteArrayState0015) {
@@ -614,7 +614,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("status_playing", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport006.stringState0032 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  LobbySocialTabs.stringState0032 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("status_join", -15192);
                 if (null != byteArrayState0015) {
@@ -694,7 +694,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("multiconst_clan", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport131.stringState0569 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  MultiplayerRankingResponses.stringState0569 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("multiconst_friends", -15192);
                 if (null != byteArrayState0015) {
@@ -874,7 +874,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("gameopt_needchanging2", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport007.stringState0036 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  HighscoreTableRequests.stringState0036 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("gameopt_mightchange", -15192);
                 if (byteArrayState0015 != null) {
@@ -974,7 +974,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("rule_pillar_1", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport131.stringState0568 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  MultiplayerRankingResponses.stringState0568 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("rule_1_0", -15192);
                 if (byteArrayState0015 != null) {
@@ -1124,7 +1124,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("connectionlost_reconnecting", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport006.stringState0027 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  LobbySocialTabs.stringState0027 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("connectionlost_withreason", -15192);
                 if (null != byteArrayState0015) {
@@ -1344,7 +1344,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("year", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport099.stringState0419 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  PlayerContextMenu.stringState0419 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("monthnames,0", -15192);
                 if (byteArrayState0015 != null) {
@@ -1664,7 +1664,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("create_alert_mismatch", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport006.stringState0030 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  LobbySocialTabs.stringState0030 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("create_passwordvalid", -15192);
                 if (byteArrayState0015 != null) {
@@ -1800,7 +1800,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("waitingfor_extradata", -15192);
                 if (byteArrayState0015 != null) {
-                  SceneWidgetPart001.stringState0058 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  QuickChatHelpPanel.stringState0058 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("waitingfor_languages", -15192);
                 if (null != byteArrayState0015) {

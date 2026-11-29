@@ -81,7 +81,7 @@ final class AccountValidationResult {
     }
 
     final static void performAction0205(boolean booleanArgument1) {
-        MixedSupport007.renderingSupport007State0001 = null;
+        HighscoreTableRequests.renderingSupport007State0001 = null;
         SecondaryNodeHashTable.booleanState0121 = false;
         MixedSupport051.renderingSupport007State0005 = null;
         MixedSupport033.renderingSupport007State0004 = null;

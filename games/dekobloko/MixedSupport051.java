@@ -134,10 +134,10 @@ final class MixedSupport051 {
             MultiplayerRankingTable.renderingSupport007State0003.integerState0363 > 0) {
             MultiplayerRankingTable.renderingSupport007State0003.integerState0363 = MultiplayerRankingTable.renderingSupport007State0003.integerState0363 - 1;
           }
-          if (null != MixedSupport007.renderingSupport007State0001 &&
-            renderingSupport007Argument1 != MixedSupport007.renderingSupport007State0001 &&
-            MixedSupport007.renderingSupport007State0001.integerState0363 > 0) {
-            MixedSupport007.renderingSupport007State0001.integerState0363 = MixedSupport007.renderingSupport007State0001.integerState0363 - 1;
+          if (null != HighscoreTableRequests.renderingSupport007State0001 &&
+            renderingSupport007Argument1 != HighscoreTableRequests.renderingSupport007State0001 &&
+            HighscoreTableRequests.renderingSupport007State0001.integerState0363 > 0) {
+            HighscoreTableRequests.renderingSupport007State0001.integerState0363 = HighscoreTableRequests.renderingSupport007State0001.integerState0363 - 1;
           }
           if (ContentTransitionDialog.renderingSupport007State0002 != null &&
             renderingSupport007Argument1 != ContentTransitionDialog.renderingSupport007State0002 &&
@@ -160,13 +160,13 @@ final class MixedSupport051 {
             MixedSupport097.renderingSupport007State0007.integerState0363 == 0) {
             MixedSupport097.renderingSupport007State0007 = null;
           }
-          if (MixedSupport007.renderingSupport007State0001 != null &&
+          if (HighscoreTableRequests.renderingSupport007State0001 != null &&
             !LoginCredentialPayload.booleanState0048 &&
-            MixedSupport007.renderingSupport007State0001.integerState0363 == 0) {
-            MixedSupport007.renderingSupport007State0001 = null;
+            HighscoreTableRequests.renderingSupport007State0001.integerState0363 == 0) {
+            HighscoreTableRequests.renderingSupport007State0001 = null;
           }
           if (null != MultiplayerRankingTable.renderingSupport007State0003 &&
-            !SceneWidgetPart007.booleanState0114 &&
+            !AbuseReportPanel.booleanState0114 &&
             MultiplayerRankingTable.renderingSupport007State0003.integerState0363 == 0) {
             MultiplayerRankingTable.renderingSupport007State0003 = null;
           }
@@ -200,8 +200,8 @@ final class MixedSupport051 {
           if (MultiplayerRankingTable.renderingSupport007State0003 != null) {
             MultiplayerRankingTable.renderingSupport007State0003.advanceMenuTransitionSpring((byte) 127);
           }
-          if (null != MixedSupport007.renderingSupport007State0001) {
-            MixedSupport007.renderingSupport007State0001.advanceMenuTransitionSpring((byte) 122);
+          if (null != HighscoreTableRequests.renderingSupport007State0001) {
+            HighscoreTableRequests.renderingSupport007State0001.advanceMenuTransitionSpring((byte) 122);
           }
           if (null != ContentTransitionDialog.renderingSupport007State0002) {
             ContentTransitionDialog.renderingSupport007State0002.advanceMenuTransitionSpring((byte) 108);

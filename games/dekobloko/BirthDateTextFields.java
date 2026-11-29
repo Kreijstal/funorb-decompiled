@@ -39,7 +39,7 @@ final class BirthDateTextFields extends BirthDateInput {
         integerArgument4 = integerArgument4 + this.integerState0104;
         this.drawDateFieldLabel(integerArgument1, KeyboardInputHandler.stringState0356, integerArgument4, this.uiComponentPart028State0003, 0);
         this.drawDateFieldLabel(integerArgument1, FullscreenCanvas.stringState0454, integerArgument4, this.uiComponentPart028State0004, 0);
-        this.drawDateFieldLabel(integerArgument1, MixedSupport099.stringState0419, integerArgument4, this.uiComponentPart028State0005, 0);
+        this.drawDateFieldLabel(integerArgument1, PlayerContextMenu.stringState0419, integerArgument4, this.uiComponentPart028State0005, 0);
     }
 
     final static void performAction1271(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4, String stringArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
@@ -375,7 +375,7 @@ final class BirthDateTextFields extends BirthDateInput {
           } else {
             ComponentContainer.gameSessionState0002.nodeDequeState0024.addFirst(new AnimatedTextPopup(ModalDialogHost.stringState0296, 10, false), 2777);
           }
-          MixedSupport007.booleanState0005 = booleanArgument3;
+          HighscoreTableRequests.booleanState0005 = booleanArgument3;
           ProgressMessageDialog.booleanState0059 = false;
           integerArrayLocal1 = MixedSupport063.integerArrayState0111;
           integerArrayLocal2 = integerArrayLocal1;

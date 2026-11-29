@@ -186,8 +186,8 @@ final class MixedSupport033 extends HashNode {
             renderingSupport007Local19.addMenuOption(new GameMenuOption(14, WeightedObjectCache.stringState0322, DefaultTextWidgetRenderer.renderingSupport009State0001), 99);
           }
         } else {
-          renderingSupport007Local19.addMenuOption(new GameMenuOption(19, MixedSupport006.stringState0028, DefaultTextWidgetRenderer.renderingSupport009State0001), 108);
-          renderingSupport007Local19.addMenuOption(new GameMenuOption(10, MixedSupport131.stringState0567, DefaultTextWidgetRenderer.renderingSupport009State0001), 126);
+          renderingSupport007Local19.addMenuOption(new GameMenuOption(19, LobbySocialTabs.stringState0028, DefaultTextWidgetRenderer.renderingSupport009State0001), 108);
+          renderingSupport007Local19.addMenuOption(new GameMenuOption(10, MultiplayerRankingResponses.stringState0567, DefaultTextWidgetRenderer.renderingSupport009State0001), 126);
           renderingSupport007Local19.addMenuOption(new GameMenuOption(9, SessionAndPrivateChatState.stringState0542, DefaultTextWidgetRenderer.renderingSupport009State0001), 118);
           renderingSupport007Local19.addMenuOption(new GameMenuOption(11, BirthDateChatEnableForm.stringState0350, DefaultTextWidgetRenderer.renderingSupport009State0001), 108);
           renderingSupport007Local19.addMenuOption(new GameMenuOption(12, TextLayout.stringState0084, DefaultTextWidgetRenderer.renderingSupport009State0001), 112);

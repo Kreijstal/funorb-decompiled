@@ -8,7 +8,7 @@ final class GameTextResources {
     static String stringState0299;
     static String stringState0300;
     static String stringState0301;
-    static SceneWidgetPart001 sceneWidgetPart001State0001;
+    static QuickChatHelpPanel sceneWidgetPart001State0001;
     static int[] integerArrayState0120;
     static java.applet.Applet appletState0001;
 

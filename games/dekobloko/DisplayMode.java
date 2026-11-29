@@ -11,7 +11,7 @@ final class DisplayMode {
     int integerState0127;
     int integerState0128;
     int integerState0129;
-    static MixedSupport006 mixedSupport006State0001;
+    static LobbySocialTabs mixedSupport006State0001;
     static String stringState0106;
 
     final static boolean computeBoolean0339(int integerArgument1, int integerArgument2, int integerArgument3) {
@@ -79,7 +79,7 @@ final class DisplayMode {
           LoginCredentialPayload.booleanState0048 = true;
         }
         if (AppletNavigationContext.booleanState0065) {
-          SceneWidgetPart007.booleanState0114 = true;
+          AbuseReportPanel.booleanState0114 = true;
           AppletNavigationContext.booleanState0065 = false;
         }
         if (integerArgument2 <= 75) {

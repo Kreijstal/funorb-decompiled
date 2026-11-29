@@ -53,11 +53,11 @@ final class QuickChatMenu extends SceneWidget {
               stringLocal5 = (String) null;
               UiComponent.performAction0208(integerArgument4, (byte) -85, TextHotspotBounds.integerState0585, MixedSupport029.stringState0149, integerLocal2, (String) null);
               MixedSupport107.performAction1405(LoginCredentialPayload.longState0017, MixedSupport029.stringState0149, -94, TextHotspotBounds.integerState0585, integerLocal2);
-              MixedSupport099.performAction1230(false);
+              PlayerContextMenu.performAction1230(false);
               MixedSupport051.performAction0601((byte) 11);
             } else {
-              NineSliceSprite.performAction0200(8);
-              MixedSupport099.performAction1230(false);
+              NineSliceSprite.createQuickChatHelpPanel(8);
+              PlayerContextMenu.performAction1230(false);
             }
           }
         } else {
@@ -85,9 +85,9 @@ final class QuickChatMenu extends SceneWidget {
           return this.sceneWidgetPart005State0001.handleQuickChatKey(integerArgument1, integerArgument2 ^ 0, integerArgument3);
         }
         if (this.sceneWidgetPart005State0001 == null &&
-          this == SceneWidgetPart007.sceneWidgetPart005State0002 &&
+          this == AbuseReportPanel.sceneWidgetPart005State0002 &&
           integerLocal2 != 0) {
-          MixedSupport099.performAction1230(false);
+          PlayerContextMenu.performAction1230(false);
           return true;
         }
         if (integerArgument2 != 15028) {
@@ -236,12 +236,12 @@ final class QuickChatMenu extends SceneWidget {
           return true;
         }
         if (SceneWidget.mixedSupport099State0001 != null &&
-          SceneWidget.mixedSupport099State0001.computeBoolean1235(byteArgument4 - 72)) {
+          SceneWidget.mixedSupport099State0001.pollContextMenuDismissal(byteArgument4 - 72)) {
           AccountRegistrationPanel.performAction1598((byte) -125);
           return true;
         }
         if (MixedSupport097.sceneWidgetPart007State0001 != null &&
-          MixedSupport097.sceneWidgetPart007State0001.computeBoolean1054(false)) {
+          MixedSupport097.sceneWidgetPart007State0001.pollReportKeyboardDismissal(false)) {
           MixedSupport097.sceneWidgetPart007State0001 = null;
           AccountRegistrationPanel.performAction1598((byte) -97);
           return true;
@@ -308,7 +308,7 @@ final class QuickChatMenu extends SceneWidget {
           stringLocal20 = "</col>";
           for (integerLocal1 = 0; this.integerState0325 > integerLocal1; integerLocal1++) {
             if (0 < this.characterArrayState0005[integerLocal1]) {
-              stringArrayArgument7[integerLocal1] = stringLocal19 + MixedSupport099.computeString1223(this.characterArrayState0005[integerLocal1], (byte) -9).toUpperCase() + ": " + stringLocal20 + stringArrayArgument7[integerLocal1];
+              stringArrayArgument7[integerLocal1] = stringLocal19 + PlayerContextMenu.charToString(this.characterArrayState0005[integerLocal1], (byte) -9).toUpperCase() + ": " + stringLocal20 + stringArrayArgument7[integerLocal1];
             }
             objectLocal21 = null;
             if (this.sceneWidgetPart005ArrayState0001[integerLocal1] != null ||

@@ -17,9 +17,9 @@ final class LevelProgressUpdate extends HashNode {
         bitmapFontState0013 = null;
     }
 
-    final static void performAction0520(boolean booleanArgument1, int integerArgument2) {
+    final static void dismissQuickChatHelpIfRequested(boolean booleanArgument1, int integerArgument2) {
         if (null != GameTextResources.sceneWidgetPart001State0001) {
-          if (!GameTextResources.sceneWidgetPart001State0001.computeBoolean0158(-1, booleanArgument1)) {
+          if (!GameTextResources.sceneWidgetPart001State0001.pollHelpPanelDismissal(-1, booleanArgument1)) {
             if (integerArgument2 != 10891) {
               bitmapFontState0013 = (BitmapFont) null;
               return;

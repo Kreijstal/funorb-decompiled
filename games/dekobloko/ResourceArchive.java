@@ -669,11 +669,11 @@ final class ResourceArchive {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         if (null != MixedSupport097.sceneWidgetPart007State0001) {
-          integerLocal1 = MixedSupport097.sceneWidgetPart007State0001.computeInteger1055(497, booleanArgument3);
+          integerLocal1 = MixedSupport097.sceneWidgetPart007State0001.pollReportAction(497, booleanArgument3);
           if (-2 != integerLocal1) {
             if (integerLocal1 != -1) {
-              integerLocal2 = MixedSupport097.sceneWidgetPart007State0001.computeBoolean1056(5658) ? 1 : 0;
-              WidgetStateStyle.performAction1544(MixedSupport097.sceneWidgetPart007State0001.longState0031, integerArgument1, MixedSupport097.sceneWidgetPart007State0001.computeString1058((byte) -96), 97, integerLocal2 != 0, integerLocal1);
+              integerLocal2 = MixedSupport097.sceneWidgetPart007State0001.isReportOptionChecked(5658) ? 1 : 0;
+              WidgetStateStyle.writeAbuseReport(MixedSupport097.sceneWidgetPart007State0001.longState0031, integerArgument1, MixedSupport097.sceneWidgetPart007State0001.getReportedPlayerName((byte) -96), 97, integerLocal2 != 0, integerLocal1);
             }
             MixedSupport097.sceneWidgetPart007State0001 = null;
             AccountRegistrationPanel.performAction1598((byte) -76);

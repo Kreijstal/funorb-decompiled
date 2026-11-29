@@ -13,7 +13,7 @@ final class MixedSupport117 {
     final static void performAction1530(String stringArgument1, int[] integerArrayArgument2, byte byteArgument3, VerticalScrollPane sceneWidgetPart008Argument4, SceneWidget sceneWidgetArgument5, String stringArgument6, long longArgument7, int integerArgument8, int integerArgument9) {
         try {
           AchievementSubmission.sceneWidgetPart008State0004 = sceneWidgetPart008Argument4;
-          SceneWidget.mixedSupport099State0001 = new MixedSupport099(sceneWidgetArgument5, longArgument7, stringArgument1, stringArgument6, integerArgument9, integerArgument8, integerArrayArgument2);
+          SceneWidget.mixedSupport099State0001 = new PlayerContextMenu(sceneWidgetArgument5, longArgument7, stringArgument1, stringArgument6, integerArgument9, integerArgument8, integerArrayArgument2);
           if (byteArgument3 <= 84) {
             stringState0515 = (String) null;
           }
@@ -65,7 +65,7 @@ final class MixedSupport117 {
     final static void performAction1526(String stringArgument1, int[] integerArrayArgument2, int integerArgument3, VerticalScrollPane sceneWidgetPart008Argument4, SceneWidget sceneWidgetArgument5, String stringArgument6, long longArgument7, int integerArgument8, int integerArgument9) {
         try {
           AchievementSubmission.sceneWidgetPart008State0004 = sceneWidgetPart008Argument4;
-          SceneWidget.mixedSupport099State0001 = new MixedSupport099(sceneWidgetArgument5, longArgument7, stringArgument1, stringArgument6, integerArgument9, integerArgument8, integerArrayArgument2);
+          SceneWidget.mixedSupport099State0001 = new PlayerContextMenu(sceneWidgetArgument5, longArgument7, stringArgument1, stringArgument6, integerArgument9, integerArgument8, integerArrayArgument2);
           if (integerArgument3 <= 84) {
             stringState0515 = (String) null;
           }

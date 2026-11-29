@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SceneWidgetPart007 extends SceneWidget {
+final class AbuseReportPanel extends SceneWidget {
     static boolean booleanState0113;
     static QuickChatMenu sceneWidgetPart005State0002;
     private SceneWidget sceneWidgetState0080;
@@ -27,7 +27,7 @@ final class SceneWidgetPart007 extends SceneWidget {
         sceneWidgetPart005State0002 = null;
     }
 
-    final static RgbSprite computeRgbSprite1049(int integerArgument1, int integerArgument2, String stringArgument3, BinaryBitmapFont renderingSupport009Argument4, int integerArgument5, int integerArgument6, byte byteArgument7) {
+    final static RgbSprite createScaledTextSprite(int integerArgument1, int integerArgument2, String stringArgument3, BinaryBitmapFont renderingSupport009Argument4, int integerArgument5, int integerArgument6, byte byteArgument7) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         RgbSprite stackRgbSpriteLocal3 = null;
@@ -114,7 +114,7 @@ final class SceneWidgetPart007 extends SceneWidget {
             }
           }
           if (byteArgument7 < 84) {
-            SceneWidgetPart007.discardDeclaredStaticReferences(17);
+            AbuseReportPanel.discardDeclaredStaticReferences(17);
           }
           stackRgbSpriteLocal3 = rgbSpriteLocal19;
           return stackRgbSpriteLocal3;
@@ -138,7 +138,7 @@ final class SceneWidgetPart007 extends SceneWidget {
         }
     }
 
-    final boolean computeBoolean1054(boolean booleanArgument1) {
+    final boolean pollReportKeyboardDismissal(boolean booleanArgument1) {
         if (booleanArgument1) {
           return false;
         }
@@ -152,7 +152,7 @@ final class SceneWidgetPart007 extends SceneWidget {
         return true;
     }
 
-    final static void performAction1050(int integerArgument1, RgbSprite rgbSpriteArgument2, RgbSprite rgbSpriteArgument3) {
+    final static void applySpriteTransparencyMask(int integerArgument1, RgbSprite rgbSpriteArgument2, RgbSprite rgbSpriteArgument3) {
         int integerLocal1 = 0;
         int[] integerArrayLocal2 = null;
         int[] integerArrayLocal3 = null;
@@ -198,7 +198,7 @@ final class SceneWidgetPart007 extends SceneWidget {
         }
     }
 
-    private final int computeInteger1051(SceneWidget sceneWidgetArgument1, int integerArgument2, int integerArgument3, SceneWidget sceneWidgetArgument4, int integerArgument5, String stringArgument6) {
+    private final int appendReportLabel(SceneWidget sceneWidgetArgument1, int integerArgument2, int integerArgument3, SceneWidget sceneWidgetArgument4, int integerArgument5, String stringArgument6) {
         SceneWidget sceneWidgetLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         int stackIntegerLocal3 = 0;
@@ -242,7 +242,7 @@ final class SceneWidgetPart007 extends SceneWidget {
         }
     }
 
-    private final int computeInteger1052(boolean booleanArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, int integerArgument4, int integerArgument5) {
+    private final int appendWrappedReportLabel(boolean booleanArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, int integerArgument4, int integerArgument5) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int stackIntegerLocal3 = 0;
@@ -283,7 +283,7 @@ final class SceneWidgetPart007 extends SceneWidget {
         }
     }
 
-    final int computeInteger1055(int integerArgument1, boolean booleanArgument2) {
+    final int pollReportAction(int integerArgument1, boolean booleanArgument2) {
         int integerLocal1 = 0;
         LabeledCheckboxWidget stackSceneWidgetPart003Local2 = null;
         boolean stackBooleanLocal3 = false;
@@ -328,24 +328,24 @@ final class SceneWidgetPart007 extends SceneWidget {
         return this.integerState0507;
     }
 
-    final boolean computeBoolean1056(int integerArgument1) {
+    final boolean isReportOptionChecked(int integerArgument1) {
         boolean stackBooleanLocal1 = false;
         if (integerArgument1 != 5658) {
-          SceneWidgetPart007.discardDeclaredStaticReferences(-70);
+          AbuseReportPanel.discardDeclaredStaticReferences(-70);
         }
         stackBooleanLocal1 = (null != this.sceneWidgetPart003State0002) && (this.sceneWidgetPart003State0002.booleanState0217);
         return stackBooleanLocal1;
     }
 
-    final String computeString1058(byte byteArgument1) {
+    final String getReportedPlayerName(byte byteArgument1) {
         if (byteArgument1 != -96) {
           booleanState0113 = true;
         }
         return this.stringBuilderState0003.toString();
     }
 
-    final static void performAction1053(int integerArgument1, boolean booleanArgument2) {
-        PcmResampler.mixedSupport006State0002 = booleanArgument2 ? new MixedSupport006(MixedSupport128.stringState0557, MultiplayerRankingTable.sceneWidgetState0012) : new MixedSupport006(MixedSupport031.stringState0152, AnimatedTextPopup.sceneWidgetState0056);
+    final static void buildInGameSocialPanels(int integerArgument1, boolean booleanArgument2) {
+        PcmResampler.mixedSupport006State0002 = booleanArgument2 ? new LobbySocialTabs(MixedSupport128.stringState0557, MultiplayerRankingTable.sceneWidgetState0012) : new LobbySocialTabs(MixedSupport031.stringState0152, AnimatedTextPopup.sceneWidgetState0056);
         IsaacRandom.sceneWidgetState0023 = new SceneWidget(0L, (SceneWidget) null);
         IsaacRandom.sceneWidgetState0023.performAction1768(PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001, -16834);
         IsaacRandom.sceneWidgetState0023.performAction1768(ComponentDecorator.sceneWidgetState0078, -16834);
@@ -358,7 +358,7 @@ final class SceneWidgetPart007 extends SceneWidget {
         BirthDateInput.performAction1700(booleanArgument2, -2);
     }
 
-    SceneWidgetPart007(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, SceneWidget sceneWidgetArgument6, SceneWidget sceneWidgetArgument7, SceneWidget sceneWidgetArgument8, SceneWidget sceneWidgetArgument9, LabeledCheckboxWidget sceneWidgetPart003Argument10, SceneWidget sceneWidgetArgument11, String stringArgument12, long longArgument13) {
+    AbuseReportPanel(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, SceneWidget sceneWidgetArgument6, SceneWidget sceneWidgetArgument7, SceneWidget sceneWidgetArgument8, SceneWidget sceneWidgetArgument9, LabeledCheckboxWidget sceneWidgetPart003Argument10, SceneWidget sceneWidgetArgument11, String stringArgument12, long longArgument13) {
         super(0L, sceneWidgetArgument6);
         StringBuilder discarded$1 = null;
         int integerLocal2 = 0;
@@ -505,7 +505,7 @@ final class SceneWidgetPart007 extends SceneWidget {
             if (integerLocal5 > integerLocal56) {
               integerLocal56 = integerLocal5;
             }
-            integerLocal57 = sceneWidgetArgument7.bitmapFontState0020.stringWidth(MixedSupport131.stringState0568);
+            integerLocal57 = sceneWidgetArgument7.bitmapFontState0020.stringWidth(MultiplayerRankingResponses.stringState0568);
             if (integerLocal56 < integerLocal57) {
               integerLocal56 = integerLocal57;
             }
@@ -527,31 +527,31 @@ final class SceneWidgetPart007 extends SceneWidget {
             integerLocal60 = 0;
             integerLocal61 = 0;
             integerLocal62 = 0;
-            integerLocal62 = this.computeInteger1051(sceneWidgetArgument7, integerLocal62, integerLocal56, sceneWidgetArrayLocal15[0], 24, TextLayout.stringState0085);
-            integerLocal62 = this.computeInteger1052(true, this.sceneWidgetArrayState0003[6], sceneWidgetArrayLocal15[0], integerLocal62, integerLocal56);
-            integerLocal62 = this.computeInteger1052(true, this.sceneWidgetArrayState0003[9], sceneWidgetArrayLocal15[0], integerLocal62, integerLocal56);
-            integerLocal62 = this.computeInteger1052(true, this.sceneWidgetArrayState0003[5], sceneWidgetArrayLocal15[0], integerLocal62, integerLocal56);
-            integerLocal62 = this.computeInteger1052(true, this.sceneWidgetArrayState0003[7], sceneWidgetArrayLocal15[0], integerLocal62, integerLocal56);
-            integerLocal62 = this.computeInteger1052(true, this.sceneWidgetArrayState0003[15], sceneWidgetArrayLocal15[0], integerLocal62, integerLocal56);
-            integerLocal62 = this.computeInteger1052(true, this.sceneWidgetArrayState0003[4], sceneWidgetArrayLocal15[0], integerLocal62, integerLocal56);
+            integerLocal62 = this.appendReportLabel(sceneWidgetArgument7, integerLocal62, integerLocal56, sceneWidgetArrayLocal15[0], 24, TextLayout.stringState0085);
+            integerLocal62 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[6], sceneWidgetArrayLocal15[0], integerLocal62, integerLocal56);
+            integerLocal62 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[9], sceneWidgetArrayLocal15[0], integerLocal62, integerLocal56);
+            integerLocal62 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[5], sceneWidgetArrayLocal15[0], integerLocal62, integerLocal56);
+            integerLocal62 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[7], sceneWidgetArrayLocal15[0], integerLocal62, integerLocal56);
+            integerLocal62 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[15], sceneWidgetArrayLocal15[0], integerLocal62, integerLocal56);
+            integerLocal62 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[4], sceneWidgetArrayLocal15[0], integerLocal62, integerLocal56);
             if (integerLocal62 > integerLocal60) {
               integerLocal60 = integerLocal62;
             }
             integerLocal63 = 0;
-            integerLocal63 = this.computeInteger1051(sceneWidgetArgument7, integerLocal63, integerLocal56, sceneWidgetArrayLocal15[1], 24, MixedSupport131.stringState0568);
-            integerLocal63 = this.computeInteger1052(true, this.sceneWidgetArrayState0003[16], sceneWidgetArrayLocal15[1], integerLocal63, integerLocal56);
-            integerLocal63 = this.computeInteger1052(true, this.sceneWidgetArrayState0003[17], sceneWidgetArrayLocal15[1], integerLocal63, integerLocal56);
-            integerLocal63 = this.computeInteger1052(true, this.sceneWidgetArrayState0003[18], sceneWidgetArrayLocal15[1], integerLocal63, integerLocal56);
-            integerLocal63 = this.computeInteger1052(true, this.sceneWidgetArrayState0003[19], sceneWidgetArrayLocal15[1], integerLocal63, integerLocal56);
-            integerLocal63 = this.computeInteger1052(true, this.sceneWidgetArrayState0003[20], sceneWidgetArrayLocal15[1], integerLocal63, integerLocal56);
+            integerLocal63 = this.appendReportLabel(sceneWidgetArgument7, integerLocal63, integerLocal56, sceneWidgetArrayLocal15[1], 24, MultiplayerRankingResponses.stringState0568);
+            integerLocal63 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[16], sceneWidgetArrayLocal15[1], integerLocal63, integerLocal56);
+            integerLocal63 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[17], sceneWidgetArrayLocal15[1], integerLocal63, integerLocal56);
+            integerLocal63 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[18], sceneWidgetArrayLocal15[1], integerLocal63, integerLocal56);
+            integerLocal63 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[19], sceneWidgetArrayLocal15[1], integerLocal63, integerLocal56);
+            integerLocal63 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[20], sceneWidgetArrayLocal15[1], integerLocal63, integerLocal56);
             if (integerLocal60 < integerLocal63) {
               integerLocal60 = integerLocal63;
             }
             integerLocal64 = 0;
-            integerLocal64 = this.computeInteger1051(sceneWidgetArgument7, integerLocal64, integerLocal56, sceneWidgetArrayLocal15[2], 24, MixedSupport066.stringState0293);
-            integerLocal64 = this.computeInteger1052(true, this.sceneWidgetArrayState0003[13], sceneWidgetArrayLocal15[2], integerLocal64, integerLocal56);
-            integerLocal64 = this.computeInteger1052(true, this.sceneWidgetArrayState0003[21], sceneWidgetArrayLocal15[2], integerLocal64, integerLocal56);
-            integerLocal64 = this.computeInteger1052(true, this.sceneWidgetArrayState0003[11], sceneWidgetArrayLocal15[2], integerLocal64, integerLocal56);
+            integerLocal64 = this.appendReportLabel(sceneWidgetArgument7, integerLocal64, integerLocal56, sceneWidgetArrayLocal15[2], 24, MixedSupport066.stringState0293);
+            integerLocal64 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[13], sceneWidgetArrayLocal15[2], integerLocal64, integerLocal56);
+            integerLocal64 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[21], sceneWidgetArrayLocal15[2], integerLocal64, integerLocal56);
+            integerLocal64 = this.appendWrappedReportLabel(true, this.sceneWidgetArrayState0003[11], sceneWidgetArrayLocal15[2], integerLocal64, integerLocal56);
             if (integerLocal60 < integerLocal64) {
               integerLocal60 = integerLocal64;
             }

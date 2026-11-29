@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport006 {
+final class LobbySocialTabs {
     static RawSound rawSoundState0001;
     static String stringState0027;
     static String stringState0028;
@@ -12,7 +12,7 @@ final class MixedSupport006 {
     static int integerState0039;
     static String stringState0032;
 
-    final static int computeInteger0065(int integerArgument1, int integerArgument2, byte byteArgument3) {
+    final static int hitTestMembershipBenefitsButton(int integerArgument1, int integerArgument2, byte byteArgument3) {
         if (NetworkSupport002.rgbSpriteState0008 == null) {
           return -1;
         }
@@ -23,7 +23,7 @@ final class MixedSupport006 {
           return 0;
         }
         if (byteArgument3 != 7) {
-          MixedSupport006.performAction0067(32, 49, false, -4);
+          LobbySocialTabs.drawMembershipBenefitsButton(32, 49, false, -4);
         }
         if (MenuSelectionInput.integerState0753 <= integerArgument1 &&
           NetworkSupport002.rgbSpriteState0008.integerState0258 + MenuSelectionInput.integerState0753 > integerArgument1 &&
@@ -34,7 +34,7 @@ final class MixedSupport006 {
         return -1;
     }
 
-    final static void performAction0067(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4) {
+    final static void drawMembershipBenefitsButton(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4) {
         int integerLocal1;
         NetworkSupport002.rgbSpriteState0008.draw(integerArgument1, integerArgument2);
         if (booleanArgument3) {
@@ -52,11 +52,11 @@ final class MixedSupport006 {
           GameAssets.performAction1495(0, 80, 25547, integerArgument1, 30, 0, integerLocal1, NetworkSupport002.rgbSpriteState0008, integerArgument2);
         }
         if (integerArgument4 != 40) {
-          MixedSupport006.performAction0067(43, 33, true, -46);
+          LobbySocialTabs.drawMembershipBenefitsButton(43, 33, true, -46);
         }
     }
 
-    public static void performAction0063(byte byteArgument1) {
+    public static void clearStaticReferences(byte byteArgument1) {
         stringState0027 = null;
         rawSoundState0001 = null;
         stringState0031 = null;
@@ -65,16 +65,16 @@ final class MixedSupport006 {
         stringState0030 = null;
         stringState0032 = null;
         if (byteArgument1 != -112) {
-          MixedSupport006.computeInteger0065(-56, -90, (byte) -84);
+          LobbySocialTabs.hitTestMembershipBenefitsButton(-56, -90, (byte) -84);
         }
     }
 
-    final void performAction0066(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
+    final void layoutLobbySocialTabs(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
         int integerLocal1 = 24;
         int integerLocal2 = 5;
         this.sceneWidgetPart011State0001.setTabbedPaneBounds(integerArgument1, integerArgument5, integerArgument2, integerLocal2, integerLocal1, integerArgument3, -53);
         if (integerArgument4 < 97) {
-          MixedSupport006.performAction0067(127, 8, false, -33);
+          LobbySocialTabs.drawMembershipBenefitsButton(127, 8, false, -33);
         }
         EmailValidationError.sceneWidgetState0060.performAction1764(ValidationStatus.sceneWidgetState0112.integerState0896, 0, 0, ComponentContainer.integerState0377, 0);
         TabbedPane.sceneWidgetState0114.performAction1764(-2 - MixedSupport139.integerState0855 + (ValidationStatus.sceneWidgetState0112.integerState0896 - 80) - 2, 0, ComponentContainer.integerState0377 + 2, 18, 0);
@@ -83,7 +83,7 @@ final class MixedSupport006 {
         RenderingSupport003.sceneWidgetPart010State0001.layoutLobbyPaneContents(MixedSupport139.integerState0855, 20, 2, 16);
     }
 
-    MixedSupport006(String stringArgument1, SceneWidget sceneWidgetArgument2) {
+    LobbySocialTabs(String stringArgument1, SceneWidget sceneWidgetArgument2) {
         String[] stringArrayLocal1 = null;
         SceneWidget[] sceneWidgetArrayLocal2 = null;
         try {
@@ -139,7 +139,7 @@ final class MixedSupport006 {
             mixedSupport023Local12.integerState0129 = integerArrayLocal10[3 + (integerLocal1 << 2)];
           }
           if (byteArgument1 != -109) {
-            MixedSupport006.performAction0067(94, -113, true, 89);
+            LobbySocialTabs.drawMembershipBenefitsButton(94, -113, true, 89);
           }
           stackMixedSupport023ArrayLocal4 = mixedSupport023ArrayLocal11;
           return stackMixedSupport023ArrayLocal4;

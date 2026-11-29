@@ -42,7 +42,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (integerArgument2 != integerArgument3) {
           return MixedSupport036.integerArrayState0045[integerArgument3];
         }
-        if (!MixedSupport079.computeBoolean0999(integerArgument1, (byte) -96)) {
+        if (!MixedSupport079.isLeapYear(integerArgument1, (byte) -96)) {
           return MixedSupport036.integerArrayState0045[integerArgument3];
         }
         return 29;

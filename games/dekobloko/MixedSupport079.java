@@ -70,7 +70,7 @@ final class MixedSupport079 {
         return;
     }
 
-    final static boolean computeBoolean0999(int integerArgument1, byte byteArgument2) {
+    final static boolean isLeapYear(int integerArgument1, byte byteArgument2) {
         if (integerArgument1 < 0) {
           return 0 == (1 + integerArgument1) % 4 ? true : false;
         }
@@ -93,7 +93,7 @@ final class MixedSupport079 {
         return true;
     }
 
-    final static QuickChatMenu computeSceneWidgetPart0051001(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, QuickChatCategory mixedSupport003Argument3, SceneWidget sceneWidgetArgument4, int integerArgument5) {
+    final static QuickChatMenu buildQuickChatCategoryMenu(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, QuickChatCategory mixedSupport003Argument3, SceneWidget sceneWidgetArgument4, int integerArgument5) {
         int integerLocal1 = 0;
         Object stackObjectLocal2 = null;
         int stackIntegerLocal3 = 0;
@@ -165,7 +165,7 @@ final class MixedSupport079 {
               mixedSupport003Local26 = ReturnedShapeCache.mixedSupport032State0001.getQuickChatCategory(-126, mixedSupport003Argument3.integerArrayState0004[integerLocal25]);
               stringArrayLocal21[integerLocal25] = mixedSupport003Local26.stringState0008;
               characterArrayLocal22[integerLocal25] = mixedSupport003Argument3.characterArrayState0001[integerLocal25];
-              sceneWidgetPart005ArrayLocal24[integerLocal25] = MixedSupport079.computeSceneWidgetPart0051001(sceneWidgetArgument1, sceneWidgetArgument2, mixedSupport003Local26, sceneWidgetArgument4, 0);
+              sceneWidgetPart005ArrayLocal24[integerLocal25] = MixedSupport079.buildQuickChatCategoryMenu(sceneWidgetArgument1, sceneWidgetArgument2, mixedSupport003Local26, sceneWidgetArgument4, 0);
             }
           }
           if (mixedSupport003Argument3.integerArrayState0005 != null) {

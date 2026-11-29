@@ -298,10 +298,10 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
         int integerLocal28 = 0;
         int integerLocal29 = 0;
         String stringLocal30 = null;
-        MixedSupport099 mixedSupport099Local31 = null;
+        PlayerContextMenu mixedSupport099Local31 = null;
         String stringLocal32 = null;
         int integerLocal33 = 0;
-        MixedSupport099 mixedSupport099Local34;
+        PlayerContextMenu mixedSupport099Local34;
         String stringLocal35;
         integerLocal33 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {

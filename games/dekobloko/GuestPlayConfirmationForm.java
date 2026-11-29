@@ -149,7 +149,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
             return stackIntegerLocal1;
           }
           if (booleanArgument2) {
-            MixedSupport109.mixedSupport116State0003.updatePointerSelection(MixedSupport006.computeInteger0065(HashNode.integerState0069, MixedSupport101.integerState0590, (byte) 7), -20563, MixedSupport006.computeInteger0065(LoginPanel.integerState0276, TextLineMetrics.integerState0535, (byte) 7));
+            MixedSupport109.mixedSupport116State0003.updatePointerSelection(LobbySocialTabs.hitTestMembershipBenefitsButton(HashNode.integerState0069, MixedSupport101.integerState0590, (byte) 7), -20563, LobbySocialTabs.hitTestMembershipBenefitsButton(LoginPanel.integerState0276, TextLineMetrics.integerState0535, (byte) 7));
             if (MixedSupport109.mixedSupport116State0003.isActivationRequested((byte) 114)) {
               if (MixedSupport109.mixedSupport116State0003.integerState0754 == 0) {
                 stackIntegerLocal2 = 3;

@@ -152,7 +152,7 @@ final class Js5ArchiveManager {
         BirthDateInput.booleanState0198 = true;
         LobbyPlayerRow.booleanState0188 = true;
         MixedSupport005.uiComponentPart016State0001.closeAllDialogs(true);
-        MixedSupport147.performAction1811(false, integerArgument1 ^ 49, MixedSupport006.stringState0027);
+        MixedSupport147.performAction1811(false, integerArgument1 ^ 49, LobbySocialTabs.stringState0027);
     }
 
     final static java.awt.Canvas getActiveCanvas(int integerArgument1) {
@@ -183,7 +183,7 @@ final class Js5ArchiveManager {
         if (byteArgument1 != -40) {
           Js5ArchiveManager.computeBoolean1100(-2);
         }
-        return MixedSupport099.integerState0579;
+        return PlayerContextMenu.integerState0579;
     }
 
     final void serviceProviders(int integerArgument1) {

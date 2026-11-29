@@ -178,7 +178,7 @@ abstract class TextLayout {
           return MixedSupport133.stringState0574 + " - " + PcmPlayerService.resourceArchiveState0020.getGroupLoadPercentByName(-125, "commonui") + "%";
         }
         if (!StandardContentDialog.resourceArchiveState0016.ensureIndexLoaded((byte) 121)) {
-          return SceneWidgetPart001.stringState0058;
+          return QuickChatHelpPanel.stringState0058;
         }
         if (!StandardContentDialog.resourceArchiveState0016.tryLoadAllGroups(false)) {
           return MixedSupport010.stringState0048 + " - " + StandardContentDialog.resourceArchiveState0016.getArchiveLoadPercent((byte) -61) + "%";

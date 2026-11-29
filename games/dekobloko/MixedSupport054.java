@@ -57,7 +57,7 @@ final class MixedSupport054 {
                   } else {
                     if (CheckboxWidget.integerState0149 > DelayedInboundPacket.integerState0064) {
                       if (0 == DelayedInboundPacket.integerState0064) {
-                        SceneWidgetPart007.performAction1053(integerArgument2 + 1843, true);
+                        AbuseReportPanel.buildInGameSocialPanels(integerArgument2 + 1843, true);
                       }
                       DelayedInboundPacket.integerState0064 = DelayedInboundPacket.integerState0064 + 1;
                     }
@@ -73,7 +73,7 @@ final class MixedSupport054 {
                 } else {
                   if (MixedSupport121.integerState0778 < CheckboxWidget.integerState0149) {
                     if (MixedSupport121.integerState0778 == 0) {
-                      SceneWidgetPart007.performAction1053(0, false);
+                      AbuseReportPanel.buildInGameSocialPanels(0, false);
                     }
                     MixedSupport121.integerState0778 = MixedSupport121.integerState0778 + 1;
                   }

@@ -174,15 +174,15 @@ final class StartupArchiveLoadQueue {
         RuntimeException runtimeExceptionLocal14 = null;
         int integerLocal15 = 0;
         int integerLocal16 = 0;
-        MixedSupport099 mixedSupport099Local17 = null;
+        PlayerContextMenu mixedSupport099Local17 = null;
         String stringLocal18 = null;
-        MixedSupport099 mixedSupport099Local19 = null;
+        PlayerContextMenu mixedSupport099Local19 = null;
         String stringLocal20 = null;
-        MixedSupport099 mixedSupport099Local21 = null;
+        PlayerContextMenu mixedSupport099Local21 = null;
         String stringLocal22 = null;
-        MixedSupport099 mixedSupport099Local23 = null;
+        PlayerContextMenu mixedSupport099Local23 = null;
         String stringLocal24 = null;
-        MixedSupport099 mixedSupport099Local25 = null;
+        PlayerContextMenu mixedSupport099Local25 = null;
         try {
           stackStringLocal1 = mixedSupport056Argument1.stringState0238;
           stackObjectLocal2 = null;
@@ -224,11 +224,11 @@ final class StartupArchiveLoadQueue {
             stringLocal24 = GameBoardSet.stringState0139;
             mixedSupport099Local23.sceneWidgetPart002State0002.addTextAction(stringLocal24, 20, -57);
           }
-          SceneWidget.mixedSupport099State0001.performAction1233(-92);
-          SceneWidget.mixedSupport099State0001.performAction1231(booleanArgument2, 29072);
-          SceneWidget.mixedSupport099State0001.performAction1225(mixedSupport056Argument1.integerState0290, (byte) -43, mixedSupport056Argument1.integerArrayState0065);
-          SceneWidget.mixedSupport099State0001.performAction1224(17);
-          SceneWidget.mixedSupport099State0001.performAction1221((byte) -51, mixedSupport056Argument1);
+          SceneWidget.mixedSupport099State0001.addLobbyGameActions(-92);
+          SceneWidget.mixedSupport099State0001.addLobbyPlayerActions(booleanArgument2, 29072);
+          SceneWidget.mixedSupport099State0001.addPlayerContactActions(mixedSupport056Argument1.integerState0290, (byte) -43, mixedSupport056Argument1.integerArrayState0065);
+          SceneWidget.mixedSupport099State0001.addReportPlayerAction(17);
+          SceneWidget.mixedSupport099State0001.addChatVisibilityActions((byte) -51, mixedSupport056Argument1);
           mixedSupport099Local25 = SceneWidget.mixedSupport099State0001;
           integerLocal15 = LoginPanel.integerState0276;
           integerLocal16 = TextLineMetrics.integerState0535;

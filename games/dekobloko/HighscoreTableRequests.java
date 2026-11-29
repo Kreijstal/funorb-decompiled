@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport007 {
+final class HighscoreTableRequests {
     static String stringState0035;
     static GameMenuPanel renderingSupport007State0001;
     static String stringState0036;
     static boolean booleanState0005;
 
-    final static HighscoreTableRequest computeMixedSupport0680070(int integerArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
+    final static HighscoreTableRequest getOrRequestHighscoreTable(int integerArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
         NodeDeque stackNodeDequeLocal1 = null;
         boolean stackBooleanLocal2 = false;
         NodeDeque stackNodeDequeLocal3 = null;
@@ -38,7 +38,7 @@ final class MixedSupport007 {
           SceneWidgetPart014.writeHighscoreTableRequest(mixedSupport068Local9, integerArgument1, 60);
           return mixedSupport068Local9;
         }
-        MixedSupport007.computeMixedSupport0680070(9, false, 66, -99, 40);
+        HighscoreTableRequests.getOrRequestHighscoreTable(9, false, 66, -99, 40);
         mixedSupport068Local10 = (HighscoreTableRequest) (SecondaryNodeDequeIterator.nodeDequeState0007.beginBackward((byte) 49));
         while (mixedSupport068Local10 != null) {
           if (integerArgument4 == mixedSupport068Local10.integerState0358) {
@@ -57,11 +57,11 @@ final class MixedSupport007 {
         return mixedSupport068Local8;
     }
 
-    final static int computeInteger0071(int integerArgument1) {
+    final static int packChatVisibilitySettings(int integerArgument1) {
         if (integerArgument1 > 69) {
           return PacketBuffer.integerState0936 + (KeyboardEventState.integerState0932 << 2) + (BufferedSocket.integerState0667 << 4);
         }
-        MixedSupport007.computeInteger0071(-17);
+        HighscoreTableRequests.packChatVisibilitySettings(-17);
         return PacketBuffer.integerState0936 + (KeyboardEventState.integerState0932 << 2) + (BufferedSocket.integerState0667 << 4);
     }
 

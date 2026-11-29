@@ -39,7 +39,7 @@ final class RememberedLoginMethod {
           if (integerArgument1 >= -40) {
             booleanState0078 = true;
           }
-          MixedSupport099.performAction1229(appletArgument2, "jagex-last-login-method", 31536000L, (byte) 96, this.stringState0259);
+          PlayerContextMenu.writeAppletCookie(appletArgument2, "jagex-last-login-method", 31536000L, (byte) 96, this.stringState0259);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ij.C(" + integerArgument1 + ',' + (appletArgument2 != null ? "{...}" : "null") + ')');
         }

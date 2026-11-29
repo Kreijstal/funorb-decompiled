@@ -39,12 +39,12 @@ class RichTextWidget extends InteractiveComponent {
           MixedSupport051.renderingSupport007State0005 = IterableNodeCollection.createAchievementsMenu(MixedSupport063.integerArrayState0111, booleanArgument1, !ProgressMessageDialog.booleanState0059 ? 1 : 2, -104);
           return;
         }
-        if (SceneWidgetPart007.booleanState0114) {
+        if (AbuseReportPanel.booleanState0114) {
           MultiplayerRankingTable.renderingSupport007State0003 = MarkerSliderPainter.createChallengeHighscoresMenu(-21, booleanArgument1);
           return;
         }
         if (LoginCredentialPayload.booleanState0048) {
-          MixedSupport007.renderingSupport007State0001 = FullscreenStatusDialog.createStaminaHighscoresMenu((byte) -108, booleanArgument1);
+          HighscoreTableRequests.renderingSupport007State0001 = FullscreenStatusDialog.createStaminaHighscoresMenu((byte) -108, booleanArgument1);
           return;
         }
         if (LoginPanel.booleanState0066) {

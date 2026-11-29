@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SceneWidgetPart001 extends SceneWidget {
+final class QuickChatHelpPanel extends SceneWidget {
     static String stringState0056;
     static SceneWidget sceneWidgetState0006;
     private SceneWidget sceneWidgetState0007;
@@ -18,7 +18,7 @@ final class SceneWidgetPart001 extends SceneWidget {
         sceneWidgetState0006 = null;
     }
 
-    SceneWidgetPart001(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, SceneWidget sceneWidgetArgument4, SceneWidget sceneWidgetArgument5, SceneWidget sceneWidgetArgument6) {
+    QuickChatHelpPanel(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, SceneWidget sceneWidgetArgument4, SceneWidget sceneWidgetArgument5, SceneWidget sceneWidgetArgument6) {
         int integerLocal1 = 0;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -124,12 +124,12 @@ final class SceneWidgetPart001 extends SceneWidget {
         }
     }
 
-    final boolean computeBoolean0158(int integerArgument1, boolean booleanArgument2) {
+    final boolean pollHelpPanelDismissal(int integerArgument1, boolean booleanArgument2) {
         NodeDeque nodeDequeLocal1;
         boolean stackBooleanLocal2 = false;
         if (integerArgument1 != -1) {
           nodeDequeLocal1 = (NodeDeque) null;
-          SceneWidgetPart001.performAction0157((byte) 4, 96, (NodeDeque) null);
+          QuickChatHelpPanel.performAction0157((byte) 4, 96, (NodeDeque) null);
         }
         boolean frameRemainderLocal3 = true;
         this.performAction1772(false, true);
@@ -155,7 +155,7 @@ final class SceneWidgetPart001 extends SceneWidget {
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (byteArgument1 != -93) {
-            SceneWidgetPart001.discardDeclaredStaticReferences(40);
+            QuickChatHelpPanel.discardDeclaredStaticReferences(40);
           }
           animatedTileRegionLocal2 = (AnimatedTileRegion) (nodeDequeArgument3.beginBackward((byte) -119));
           while (animatedTileRegionLocal2 != null) {

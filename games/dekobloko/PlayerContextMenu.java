@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport099 {
+final class PlayerContextMenu {
     private String stringState0417;
     PopupActionMenu sceneWidgetPart002State0002;
     private int[] integerArrayState0181;
@@ -16,7 +16,7 @@ final class MixedSupport099 {
     static byte[] byteArrayState0020;
     int integerState0581;
 
-    final void performAction1224(int integerArgument1) {
+    final void addReportPlayerAction(int integerArgument1) {
         String stringLocal1 = null;
         if (this.stringState0418 != null) {
           if (this.longState0041 == MixedSupport127.longState0050) {
@@ -26,7 +26,7 @@ final class MixedSupport099 {
             }
             return;
           }
-          stringLocal1 = this.computeString1236(-116);
+          stringLocal1 = this.getContextPlayerDisplayName(-116);
           String stringLocal2 = stringLocal1;
           this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(104, MixedSupport077.stringState0332, new String[]{stringLocal1}), 17, integerArgument1 ^ 89);
         }
@@ -36,10 +36,10 @@ final class MixedSupport099 {
         stringArrayState0029 = (String[]) null;
     }
 
-    final boolean computeBoolean1235(int integerArgument1) {
+    final boolean pollContextMenuDismissal(int integerArgument1) {
         if (integerArgument1 != -3) {
           String stringLocal1 = (String) null;
-          MixedSupport099.performAction1229((java.applet.Applet) null, (String) null, 28L, (byte) 102, (String) null);
+          PlayerContextMenu.writeAppletCookie((java.applet.Applet) null, (String) null, 28L, (byte) 102, (String) null);
           if (null == this.sceneWidgetPart002State0002) {
             return false;
           }
@@ -57,9 +57,9 @@ final class MixedSupport099 {
         return false;
     }
 
-    private final boolean computeBoolean1227(int integerArgument1, int integerArgument2, int integerArgument3) {
+    private final boolean handleReportPlayerAction(int integerArgument1, int integerArgument2, int integerArgument3) {
         if (integerArgument1 == ~integerArgument2) {
-          MixedSupport097.sceneWidgetPart007State0001 = new SceneWidgetPart007(this.sceneWidgetState0097.integerState0892, this.sceneWidgetState0097.integerState0886, this.sceneWidgetState0097.integerState0896, this.sceneWidgetState0097.integerState0915, integerArgument3, MusicTrack.sceneWidgetState0127, MixedSupport121.sceneWidgetState0119, FullscreenStatusDialog.sceneWidgetState0053, StrongObjectCacheEntry.sceneWidgetState0125, DialWidgetPainter.sceneWidgetPart003State0001, NameSuggestionsPanel.sceneWidgetState0019, this.stringState0418, this.longState0041);
+          MixedSupport097.sceneWidgetPart007State0001 = new AbuseReportPanel(this.sceneWidgetState0097.integerState0892, this.sceneWidgetState0097.integerState0886, this.sceneWidgetState0097.integerState0896, this.sceneWidgetState0097.integerState0915, integerArgument3, MusicTrack.sceneWidgetState0127, MixedSupport121.sceneWidgetState0119, FullscreenStatusDialog.sceneWidgetState0053, StrongObjectCacheEntry.sceneWidgetState0125, DialWidgetPainter.sceneWidgetPart003State0001, NameSuggestionsPanel.sceneWidgetState0019, this.stringState0418, this.longState0041);
           return true;
         }
         return false;
@@ -74,7 +74,7 @@ final class MixedSupport099 {
         this.sceneWidgetPart002State0002.performAction1767(1141039778, booleanArgument2);
     }
 
-    private final boolean computeBoolean1228(int integerArgument1, boolean booleanArgument2, int integerArgument3) {
+    private final boolean dispatchLobbyContextAction(int integerArgument1, boolean booleanArgument2, int integerArgument3) {
         int integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (!booleanArgument2) {
           return true;
@@ -111,7 +111,7 @@ final class MixedSupport099 {
         return true;
     }
 
-    final void performAction1231(boolean booleanArgument1, int integerArgument2) {
+    final void addLobbyPlayerActions(boolean booleanArgument1, int integerArgument2) {
         LobbyPlayerRow sceneWidgetPart012Local1;
         String stringLocal2;
         int integerLocal3;
@@ -120,7 +120,7 @@ final class MixedSupport099 {
         LobbyPlayerRow sceneWidgetPart012Local6;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (integerArgument2 != 29072) {
-          MixedSupport099.performAction1230(false);
+          PlayerContextMenu.performAction1230(false);
           if (null == this.stringState0418) {
             return;
           }
@@ -129,7 +129,7 @@ final class MixedSupport099 {
             QuickChatMenu.computeBoolean0716(true)) {
             sceneWidgetPart012Local4 = ComponentDecorator.computeSceneWidgetPart0121012(-105, this.longState0041);
             sceneWidgetPart012Local1 = InterfaceSpriteThemeBuilder.findLobbyPlayerRowById(this.longState0041, (byte) 58);
-            stringLocal2 = this.computeString1236(-124);
+            stringLocal2 = this.getContextPlayerDisplayName(-124);
             if (sceneWidgetPart012Local1 != null) {
               if (!AccountValidationResult.sceneWidgetPart013State0001.booleanState0204) {
                 this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(106, MixedSupport133.stringState0572, new String[]{stringLocal2}), 1, -20);
@@ -177,7 +177,7 @@ final class MixedSupport099 {
         }
         sceneWidgetPart012Local6 = ComponentDecorator.computeSceneWidgetPart0121012(-105, this.longState0041);
         sceneWidgetPart012Local5 = InterfaceSpriteThemeBuilder.findLobbyPlayerRowById(this.longState0041, (byte) 58);
-        stringLocal2 = this.computeString1236(-124);
+        stringLocal2 = this.getContextPlayerDisplayName(-124);
         if (sceneWidgetPart012Local5 != null) {
           if (AccountValidationResult.sceneWidgetPart013State0001.booleanState0204 &&
             0 > AccountValidationResult.sceneWidgetPart013State0001.integerState0841) {
@@ -211,7 +211,7 @@ final class MixedSupport099 {
         }
     }
 
-    final void performAction1233(int integerArgument1) {
+    final void addLobbyGameActions(int integerArgument1) {
         String stringLocal1;
         int integerLocal2;
         LobbyRoomRow sceneWidgetPart013Local3;
@@ -261,7 +261,7 @@ final class MixedSupport099 {
         return;
     }
 
-    private final boolean computeBoolean1226(int integerArgument1, int integerArgument2, byte byteArgument3) {
+    private final boolean dispatchChatContextAction(int integerArgument1, int integerArgument2, byte byteArgument3) {
         int integerLocal1;
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (byteArgument3 != -92) {
@@ -302,7 +302,7 @@ final class MixedSupport099 {
         return true;
     }
 
-    final static void performAction1229(java.applet.Applet appletArgument1, String stringArgument2, long longArgument3, byte byteArgument4, String stringArgument5) {
+    final static void writeAppletCookie(java.applet.Applet appletArgument1, String stringArgument2, long longArgument3, byte byteArgument4, String stringArgument5) {
         try {
           RuntimeException stackRuntimeExceptionLocal1 = null;
           StringBuilder stackStringBuilderLocal2 = null;
@@ -375,7 +375,7 @@ final class MixedSupport099 {
         }
     }
 
-    private final String computeString1236(int integerArgument1) {
+    private final String getContextPlayerDisplayName(int integerArgument1) {
         String stringLocal1 = null;
         if (this.stringState0417 != null) {
           stringLocal1 = this.stringState0417;
@@ -389,7 +389,7 @@ final class MixedSupport099 {
         return stringLocal1;
     }
 
-    final static String computeString1223(char characterArgument1, byte byteArgument2) {
+    final static String charToString(char characterArgument1, byte byteArgument2) {
         if (byteArgument2 != -9) {
           stringArrayState0029 = (String[]) null;
           return String.valueOf(characterArgument1);
@@ -405,19 +405,19 @@ final class MixedSupport099 {
         integerArrayState0182 = null;
     }
 
-    final boolean computeBoolean1232(boolean booleanArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
+    final boolean dispatchSelectedContextAction(boolean booleanArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
         int integerLocal1 = this.sceneWidgetPart002State0002.pollPopupAction(-56, booleanArgument1);
         if (integerLocal1 == -2) {
           return false;
         }
-        boolean discarded$0 = this.computeBoolean1228(integerArgument2, true, integerLocal1);
-        boolean discarded$1 = this.computeBoolean1234(integerArgument5, integerLocal1, integerArgument4);
-        boolean discarded$2 = this.computeBoolean1226(integerLocal1, integerArgument5, (byte) -92);
-        boolean discarded$3 = this.computeBoolean1227(integerArgument4 ^ -18, integerLocal1, integerArgument3);
+        boolean discarded$0 = this.dispatchLobbyContextAction(integerArgument2, true, integerLocal1);
+        boolean discarded$1 = this.dispatchContactListAction(integerArgument5, integerLocal1, integerArgument4);
+        boolean discarded$2 = this.dispatchChatContextAction(integerLocal1, integerArgument5, (byte) -92);
+        boolean discarded$3 = this.handleReportPlayerAction(integerArgument4 ^ -18, integerLocal1, integerArgument3);
         return true;
     }
 
-    final void performAction1221(byte byteArgument1, ChatMessage mixedSupport056Argument2) {
+    final void addChatVisibilityActions(byte byteArgument1, ChatMessage mixedSupport056Argument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -465,7 +465,7 @@ final class MixedSupport099 {
         }
     }
 
-    final void performAction1225(int integerArgument1, byte byteArgument2, int[] integerArrayArgument3) {
+    final void addPlayerContactActions(int integerArgument1, byte byteArgument2, int[] integerArrayArgument3) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -479,7 +479,7 @@ final class MixedSupport099 {
         try {
           if (byteArgument2 != -43) {
             integerArrayLocal9 = (int[]) null;
-            this.performAction1225(85, (byte) 40, (int[]) null);
+            this.addPlayerContactActions(85, (byte) 40, (int[]) null);
           }
           if (this.stringState0418 != null) {
             if (MixedSupport127.longState0050 == this.longState0041 &&
@@ -489,7 +489,7 @@ final class MixedSupport099 {
             if (ThemeTips.integerState0351 != 2) {
               return;
             }
-            stringLocal10 = this.computeString1236(-66);
+            stringLocal10 = this.getContextPlayerDisplayName(-66);
             stringLocal5 = stringLocal10;
             sceneWidgetPart014Local7 = MixedSupport029.computeSceneWidgetPart0140408(this.stringState0418, (byte) -125);
             integerLocal8 = MixedSupport062.computeBoolean0736(this.stringState0418, (byte) -118) ? 1 : 0;
@@ -540,21 +540,21 @@ final class MixedSupport099 {
 
     final static void performAction1230(boolean booleanArgument1) {
         GameDomainSupport004.booleanState0087 = booleanArgument1 ? true : false;
-        if (null == SceneWidgetPart007.sceneWidgetPart005State0002) {
+        if (null == AbuseReportPanel.sceneWidgetPart005State0002) {
           if (TextHotspotBounds.integerState0585 != 0) {
             BufferedSocket.performAction1371((byte) 94);
           }
           MixedSupport073.integerState0416 = 0;
           return;
         }
-        SceneWidgetPart007.sceneWidgetPart005State0002.closeQuickChatSubmenus(0);
+        AbuseReportPanel.sceneWidgetPart005State0002.closeQuickChatSubmenus(0);
         if (TextHotspotBounds.integerState0585 != 0) {
           BufferedSocket.performAction1371((byte) 94);
         }
         MixedSupport073.integerState0416 = 0;
     }
 
-    private final boolean computeBoolean1234(int integerArgument1, int integerArgument2, int integerArgument3) {
+    private final boolean dispatchContactListAction(int integerArgument1, int integerArgument2, int integerArgument3) {
         String stringLocal1 = null;
         String stringLocal2 = null;
         String stringLocal3;
@@ -606,7 +606,7 @@ final class MixedSupport099 {
         return true;
     }
 
-    MixedSupport099(SceneWidget sceneWidgetArgument1, long longArgument2, String stringArgument3, String stringArgument4, int integerArgument5, int integerArgument6, int[] integerArrayArgument7) {
+    PlayerContextMenu(SceneWidget sceneWidgetArgument1, long longArgument2, String stringArgument3, String stringArgument4, int integerArgument5, int integerArgument6, int[] integerArrayArgument7) {
         try {
           this.sceneWidgetPart002State0002 = new PopupActionMenu(MixedSupport062.sceneWidgetPart002State0001);
           this.integerState0581 = integerArgument5;

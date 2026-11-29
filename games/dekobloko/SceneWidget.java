@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class SceneWidget extends SceneWidgetNode {
-    static MixedSupport099 mixedSupport099State0001;
+    static PlayerContextMenu mixedSupport099State0001;
     RgbSprite[] rgbSpriteArrayState0032;
     int integerState0884;
     int integerState0885;

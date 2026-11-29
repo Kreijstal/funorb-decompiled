@@ -36,8 +36,8 @@ final class NineSliceSprite {
         indexedSpriteArrayArrayState0001 = (IndexedSprite[][]) null;
     }
 
-    final static void performAction0200(int integerArgument1) {
-        GameTextResources.sceneWidgetPart001State0001 = new SceneWidgetPart001(MusicTrack.sceneWidgetState0127, MixedSupport121.sceneWidgetState0119, FullscreenStatusDialog.sceneWidgetState0053, StrongObjectCacheEntry.sceneWidgetState0125, DialWidgetPainter.sceneWidgetPart003State0001, NameSuggestionsPanel.sceneWidgetState0019);
+    final static void createQuickChatHelpPanel(int integerArgument1) {
+        GameTextResources.sceneWidgetPart001State0001 = new QuickChatHelpPanel(MusicTrack.sceneWidgetState0127, MixedSupport121.sceneWidgetState0119, FullscreenStatusDialog.sceneWidgetState0053, StrongObjectCacheEntry.sceneWidgetState0125, DialWidgetPainter.sceneWidgetPart003State0001, NameSuggestionsPanel.sceneWidgetState0019);
         if (integerArgument1 != 8) {
           NineSliceSprite.clearStaticReferences((byte) 88);
         }

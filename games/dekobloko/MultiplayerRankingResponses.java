@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport131 {
+final class MultiplayerRankingResponses {
     static String stringState0567;
     static int integerState0819;
     static QuickChatParameterKind mixedSupport106State0012;
@@ -12,7 +12,7 @@ final class MixedSupport131 {
     static int integerState0820;
     static int[] integerArrayState0234;
 
-    final static void performAction1670(byte byteArgument1) {
+    final static void readMultiplayerRankingResponse(byte byteArgument1) {
         String[][] cachedStringArrayArrayLocal1 = null;
         int[][] cachedIntegerArrayArrayLocal2 = null;
         RuntimeException caughtExceptionLocal3 = null;
@@ -116,7 +116,7 @@ final class MixedSupport131 {
             }
           }
           if (byteArgument1 <= 107) {
-            MixedSupport131.computeInteger1672(-19, 9, -103);
+            MultiplayerRankingResponses.computeInteger1672(-19, 9, -103);
           }
           mixedSupport020Local6.booleanState0022 = true;
           mixedSupport020Local6.unlink((byte) 104);
@@ -142,7 +142,7 @@ final class MixedSupport131 {
 
     final static int computeInteger1672(int integerArgument1, int integerArgument2, int integerArgument3) {
         if (integerArgument3 != -28705) {
-          MixedSupport131.performAction1671(55, 34);
+          MultiplayerRankingResponses.performAction1671(55, 34);
         }
         if (integerArgument2 < 2) {
           if (5 > integerArgument1) {

@@ -185,7 +185,7 @@ final class TabbedPane extends SceneWidget {
                 mixedSupport056Argument2.integerState0286 == 0) {
                 integerLocal9 = ConfirmedEmailAvailabilityValidator.integerArrayState0207[mixedSupport056Argument2.integerState0290];
               } else {
-                integerLocal9 = MixedSupport131.integerArrayState0234[mixedSupport056Argument2.integerState0290];
+                integerLocal9 = MultiplayerRankingResponses.integerArrayState0234[mixedSupport056Argument2.integerState0290];
               }
             } else {
               integerLocal9 = RememberedLoginMethod.integerState0332;
@@ -193,12 +193,12 @@ final class TabbedPane extends SceneWidget {
           } else {
             if (4 != mixedSupport056Argument2.integerState0290) {
               if (mixedSupport056Argument2.longState0021 != MixedSupport127.longState0050) {
-                integerLocal9 = MixedSupport131.integerArrayState0234[mixedSupport056Argument2.integerState0290];
+                integerLocal9 = MultiplayerRankingResponses.integerArrayState0234[mixedSupport056Argument2.integerState0290];
               } else {
                 integerLocal9 = ConfirmedEmailAvailabilityValidator.integerArrayState0207[mixedSupport056Argument2.integerState0290];
               }
             } else {
-              integerLocal9 = MixedSupport131.integerArrayState0234[mixedSupport056Argument2.integerState0290];
+              integerLocal9 = MultiplayerRankingResponses.integerArrayState0234[mixedSupport056Argument2.integerState0290];
             }
           }
           if (integerArgument1 != 4636) {

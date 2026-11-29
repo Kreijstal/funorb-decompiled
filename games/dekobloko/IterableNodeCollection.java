@@ -32,7 +32,7 @@ final class IterableNodeCollection implements Iterable {
             gameDomainSupport002Local7.integerState0174 = 320 - gameDomainSupport002Local7.integerState0176 / 2;
             renderingSupport007Local8.addMenuOption(gameDomainSupport002Local7, 100);
           }
-          if (SceneWidgetPart007.booleanState0114) {
+          if (AbuseReportPanel.booleanState0114) {
             gameDomainSupport002Local9 = new GameMenuOption(10, VerticalScrollbar.stringState0276, DefaultTextWidgetRenderer.renderingSupport009State0001);
             gameDomainSupport002Local9.integerState0174 = -(gameDomainSupport002Local9.integerState0176 / 2) + 320;
             gameDomainSupport002Local9.integerState0178 = 387;

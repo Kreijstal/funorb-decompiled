@@ -323,8 +323,8 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
         int integerLocal21 = 0;
         int integerLocal22 = 0;
         int integerLocal23 = 0;
-        MixedSupport099 mixedSupport099Local24 = null;
-        MixedSupport099 mixedSupport099Local25 = null;
+        PlayerContextMenu mixedSupport099Local24 = null;
+        PlayerContextMenu mixedSupport099Local25 = null;
         integerLocal23 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           stackSceneWidgetPart008Local1 = RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetPart008State0005;

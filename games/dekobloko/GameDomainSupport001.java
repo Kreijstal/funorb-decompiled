@@ -41,7 +41,7 @@ final class GameDomainSupport001 {
         AccountRegistrationPanel.performAction1598((byte) -121);
         ProxyAuthenticationRequiredException.performAction0335(booleanArgument1);
         MixedSupport097.sceneWidgetPart007State0001 = null;
-        MixedSupport099.performAction1230(false);
+        PlayerContextMenu.performAction1230(false);
     }
 
     public static void clearStaticReferences(int integerArgument1) {

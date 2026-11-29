@@ -326,8 +326,8 @@ final class MixedSupport081 {
             stackSceneWidgetPart009Local33.booleanState0212 = stackBooleanLocal34;
           }
           if (booleanArgument2 &&
-            1 < SceneWidgetPart007.integerState0506) {
-            for (integerLocal98 = 0; integerLocal98 < SceneWidgetPart007.integerState0506 + 1; integerLocal98++) {
+            1 < AbuseReportPanel.integerState0506) {
+            for (integerLocal98 = 0; integerLocal98 < AbuseReportPanel.integerState0506 + 1; integerLocal98++) {
               sceneWidgetPart009Local90 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[3][integerLocal98];
               if (integerLocal59 != 0 &&
                 sceneWidgetPart009Local90.integerState0891 != 0) {
@@ -379,9 +379,9 @@ final class MixedSupport081 {
                   StartupArchiveLoadQueue.booleanArrayArrayState0001[integerLocal63][integerLocal67]) {
                   integerLocal68 = 1;
                 }
-                if (SceneWidgetPart007.integerArrayArrayState0017 != null &&
-                  SceneWidgetPart007.integerArrayArrayState0017[integerLocal63] != null) {
-                  integerLocal74 = SceneWidgetPart007.integerArrayArrayState0017[integerLocal63][integerLocal67];
+                if (AbuseReportPanel.integerArrayArrayState0017 != null &&
+                  AbuseReportPanel.integerArrayArrayState0017[integerLocal63] != null) {
+                  integerLocal74 = AbuseReportPanel.integerArrayArrayState0017[integerLocal63][integerLocal67];
                   if (integerLocal74 > 0 &&
                     integerLocal74 > LabeledWidgetContainer.integerState0137) {
                     integerLocal70 = 1;
@@ -535,7 +535,7 @@ final class MixedSupport081 {
                       }
                     }
                     if (integerLocal70 != 0) {
-                      stringLocal92 = NodeHashTableIterator.substituteIndexedPlaceholders(110, PacketBuffer.stringState0632, new String[]{Integer.toString(LabeledWidgetContainer.integerState0137), Integer.toString(SceneWidgetPart007.integerArrayArrayState0017[integerLocal63][integerLocal67])});
+                      stringLocal92 = NodeHashTableIterator.substituteIndexedPlaceholders(110, PacketBuffer.stringState0632, new String[]{Integer.toString(LabeledWidgetContainer.integerState0137), Integer.toString(AbuseReportPanel.integerArrayArrayState0017[integerLocal63][integerLocal67])});
                       objectLocal81 = stringLocal92;
                       objectLocal84 = objectLocal81;
                       objectLocal81 = objectLocal84;

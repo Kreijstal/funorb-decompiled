@@ -105,7 +105,7 @@ abstract class ArchiveNetworkClient {
         RuntimeException caughtExceptionLocal7 = null;
         try {
           LobbyPlayerRow.booleanState0188 = false;
-          SceneWidgetPart007.booleanState0113 = false;
+          AbuseReportPanel.booleanState0113 = false;
           if (MultiplayerRankingTable.uiComponentPart012State0001 != null &&
             MultiplayerRankingTable.uiComponentPart012State0001.booleanState0011) {
             integerLocal1 = 1;

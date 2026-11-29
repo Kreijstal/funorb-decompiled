@@ -38,7 +38,7 @@ final class LoginCredentials {
           stringLocal1 = "tuhstatbut";
           stringLocal2 = "rvnadlm";
           longLocal3 = -1L;
-          MixedSupport099.performAction1229(appletArgument1, stringLocal1, longLocal3, (byte) 89, stringLocal2);
+          PlayerContextMenu.writeAppletCookie(appletArgument1, stringLocal1, longLocal3, (byte) 89, stringLocal2);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "jg.C(" + (appletArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
         }

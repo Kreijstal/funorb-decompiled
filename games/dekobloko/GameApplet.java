@@ -700,7 +700,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                   }
                   if (frameRemainderLocal20) {
-                    ReturnedShapeUpdate.integerState0883 = NodeHashTableIterator.mixedSupport059State0001.waitAndCountTicks(MixedSupport131.longState0051, 4);
+                    ReturnedShapeUpdate.integerState0883 = NodeHashTableIterator.mixedSupport059State0001.waitAndCountTicks(MultiplayerRankingResponses.longState0051, 4);
                     stackIntegerLocal4 = 0;
                   }
                   integerLocal11 = stackIntegerLocal4;

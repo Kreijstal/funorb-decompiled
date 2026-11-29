@@ -1141,7 +1141,7 @@ final class GameSession {
           this.mixedSupport028State0001.booleanState0031 &&
           !this.booleanState0140) {
           this.performAction1324((byte) -13);
-          MixedSupport007.booleanState0005 = false;
+          HighscoreTableRequests.booleanState0005 = false;
           MixedSupport133.performAction1677((byte) 96);
           ComponentContainer.renderingSupport007State0006 = MixedSupport033.computeRenderingSupport0070497(false, false, 0, false, this.booleanState0147, 32357, false, false);
           DisplayMode.performAction0341(false, 95);
@@ -1314,7 +1314,7 @@ final class GameSession {
         MixedSupport042.performAction0537(350 + integerLocal1, 256, 16694016, KeyboardInputHandler.stringState0357, 185, SceneWidget.renderingSupport009State0007);
         int integerLocal10 = integerLocal9 + integerLocal7 + integerLocal4 + (integerLocal3 - (-integerLocal5 - integerLocal6 - integerLocal8));
         HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 350 + integerLocal1, Integer.toString(integerLocal10), 16777215, 455);
-        MixedSupport029.performAction0407(16777215, 320, MixedSupport006.stringState0029, integerLocal1 + 390, (byte) 75, SceneWidget.renderingSupport009State0007);
+        MixedSupport029.performAction0407(16777215, 320, LobbySocialTabs.stringState0029, integerLocal1 + 390, (byte) 75, SceneWidget.renderingSupport009State0007);
     }
 
     final void performAction1305(int integerArgument1, BucketBoard bucketBoardArgument2, int integerArgument3) {
@@ -2533,7 +2533,7 @@ final class GameSession {
           (this.mixedSupport028State0001.booleanState0031 &&
           !this.booleanState0140)) {
           this.performAction1324((byte) -14);
-          MixedSupport007.booleanState0005 = false;
+          HighscoreTableRequests.booleanState0005 = false;
           MixedSupport133.performAction1677((byte) -2);
           ComponentContainer.renderingSupport007State0006 = MixedSupport033.computeRenderingSupport0070497(false, false, 0, false, this.booleanState0147, 32357, false, false);
           DisplayMode.performAction0341(false, 93);
@@ -3687,7 +3687,7 @@ final class GameSession {
                   }
                   integerLocal47 = DefaultTextWidgetRenderer.renderingSupport009State0001.lineCount(stringLocal42, 164);
                   integerLocal124 = DraggableWidgetContainer.renderingSupport009State0005.lineCount(stringLocal45, 164);
-                  integerLocal51 = SceneWidget.renderingSupport009State0007.lineCount(MixedSupport006.stringState0029, 164);
+                  integerLocal51 = SceneWidget.renderingSupport009State0007.lineCount(LobbySocialTabs.stringState0029, 164);
                   integerLocal53 = 0;
                   if (this.integerState0646 < 0 &&
                     !this.booleanState0147) {
@@ -3761,7 +3761,7 @@ final class GameSession {
                     }
                   }
                   integerLocal176 = integerLocal176 + (integerLocal125 + 8);
-                  MixedSupport045.computeInteger0552(164, 0, integerLocal176, MixedSupport006.stringState0029, 16, 120, 16777215, SceneWidget.renderingSupport009State0007, (byte) -126, 1, 238);
+                  MixedSupport045.computeInteger0552(164, 0, integerLocal176, LobbySocialTabs.stringState0029, 16, 120, 16777215, SceneWidget.renderingSupport009State0007, (byte) -126, 1, 238);
                 }
                 if (!this.booleanState0140) {
                   if (!this.booleanState0147) {
@@ -4629,7 +4629,7 @@ final class GameSession {
               this.nodeDequeArrayState0002[integerArgument6] = ProgressDialog.computeNodeDeque1388(4, -4, 0, 3000, 9, 16, 9, 60);
             }
             if (this.integerArrayState0188[integerArgument6] == 1) {
-              SceneWidgetPart001.performAction0157((byte) -93, 500, this.nodeDequeArrayState0002[integerArgument6]);
+              QuickChatHelpPanel.performAction0157((byte) -93, 500, this.nodeDequeArrayState0002[integerArgument6]);
             }
             if (0 != this.integerArrayState0188[integerArgument6]) {
               continue;

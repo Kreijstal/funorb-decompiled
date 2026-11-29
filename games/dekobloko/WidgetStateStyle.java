@@ -145,7 +145,7 @@ final class WidgetStateStyle {
         return this;
     }
 
-    final static void performAction1544(long longArgument1, int integerArgument2, String stringArgument3, int integerArgument4, boolean booleanArgument5, int integerArgument6) {
+    final static void writeAbuseReport(long longArgument1, int integerArgument2, String stringArgument3, int integerArgument4, boolean booleanArgument5, int integerArgument6) {
         int integerLocal1 = 0;
         try {
           SocketFactory.cipherPacketBufferState0002.writeCipheredByte(integerArgument2, -4);

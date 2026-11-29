@@ -300,7 +300,7 @@ abstract class FunOrbClient extends GameApplet {
               this.booleanState0009 = false;
               NodeHashTable.performAction1498(79);
               LoginCredentialKind.performAction0583(false);
-              ArchiveNetworkClient.performAction0345(MixedSupport007.stringState0035, integerArgument2 ^ -11, 2);
+              ArchiveNetworkClient.performAction0345(HighscoreTableRequests.stringState0035, integerArgument2 ^ -11, 2);
               EmailValidationError.clearStaticReferences((byte) 84);
               ArchiveProvider.booleanState0126 = true;
               PlayerBoardUpdateQueue.longState0026 = MixedSupport062.correctedCurrentTimeMillis(integerArgument2 + 15) + 15000L;
@@ -582,7 +582,7 @@ abstract class FunOrbClient extends GameApplet {
                           this.readSessionCookieUpdate(0);
                         }
                       } else {
-                        MixedSupport131.performAction1670((byte) 112);
+                        MultiplayerRankingResponses.readMultiplayerRankingResponse((byte) 112);
                       }
                     }
                   } else {
@@ -719,7 +719,7 @@ abstract class FunOrbClient extends GameApplet {
           return;
         }
         try {
-          MixedSupport131.longState0051 = 1000000000L / (long)integerArgument1;
+          MultiplayerRankingResponses.longState0051 = 1000000000L / (long)integerArgument1;
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "bd.CA(" + integerArgument1 + ',' + integerArgument2 + ')');
         }

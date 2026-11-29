@@ -3,7 +3,7 @@
  */
 final class PcmResampler {
     static int integerState0344;
-    static MixedSupport006 mixedSupport006State0002;
+    static LobbySocialTabs mixedSupport006State0002;
     static AccountValidationResult mixedSupport016State0002;
     private int integerState0345;
     private int integerState0346;
@@ -87,7 +87,7 @@ final class PcmResampler {
             }
           }
           if (integerArgument1 != 14) {
-            mixedSupport006State0002 = (MixedSupport006) null;
+            mixedSupport006State0002 = (LobbySocialTabs) null;
           }
           stackByteArrayLocal1 = (byte[]) (byteArrayArgument2);
           return stackByteArrayLocal1;

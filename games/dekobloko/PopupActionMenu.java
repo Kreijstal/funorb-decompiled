@@ -142,20 +142,20 @@ final class PopupActionMenu extends SceneWidget {
           return;
         }
         FrameTimer.sceneWidgetState0055.performAction1772(false, booleanArgument2);
-        int integerLocal1 = SceneWidgetPart007.sceneWidgetPart005State0002.hasQuickChatItemPress(-1) ? 1 : 0;
+        int integerLocal1 = AbuseReportPanel.sceneWidgetPart005State0002.hasQuickChatItemPress(-1) ? 1 : 0;
         if (QuickChatMenu.integerState0328 != 0 &&
           integerLocal1 == 0) {
           booleanArgument2 = false;
           ProgressDialog.performAction1393(13);
         }
         if (booleanArgument2) {
-          SceneWidgetPart007.sceneWidgetPart005State0002.updateQuickChatClicks(integerArgument4, integerArgument1, -115);
+          AbuseReportPanel.sceneWidgetPart005State0002.updateQuickChatClicks(integerArgument4, integerArgument1, -115);
         }
         if (integerLocal1 != 0) {
           FrameTimer.sceneWidgetState0055.performAction1772(false, booleanArgument2);
         }
         int integerLocal2 = -27 % ((byteArgument3 + 66) / 56);
-        int integerLocal3 = SceneWidgetPart007.sceneWidgetPart005State0002.getOpenMenuChainWidth(-108) + SceneWidgetPart007.sceneWidgetPart005State0002.integerState0892;
+        int integerLocal3 = AbuseReportPanel.sceneWidgetPart005State0002.getOpenMenuChainWidth(-108) + AbuseReportPanel.sceneWidgetPart005State0002.integerState0892;
         if (integerLocal3 > 640) {
           MixedSupport073.integerState0416 = MixedSupport073.integerState0416 + 5;
         } else {

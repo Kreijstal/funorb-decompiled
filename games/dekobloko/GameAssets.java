@@ -505,11 +505,11 @@ final class GameAssets {
           }
           byteArrayLocal22 = GameTextResources.readNamedGameText(-54, "challenge_highscores");
           if (null != byteArrayLocal22) {
-            MixedSupport131.stringState0567 = MarkerSliderPainter.computeString1370(byteArrayLocal22, 2);
+            MultiplayerRankingResponses.stringState0567 = MarkerSliderPainter.computeString1370(byteArrayLocal22, 2);
           }
           byteArrayLocal23 = GameTextResources.readNamedGameText(-103, "stamina_highscores");
           if (null != byteArrayLocal23) {
-            MixedSupport006.stringState0028 = MarkerSliderPainter.computeString1370(byteArrayLocal23, 2);
+            LobbySocialTabs.stringState0028 = MarkerSliderPainter.computeString1370(byteArrayLocal23, 2);
           }
           byteArrayLocal24 = GameTextResources.readNamedGameText(-125, "multiplayer_rankings");
           if (null != byteArrayLocal24) {
@@ -604,7 +604,7 @@ final class GameAssets {
           }
           byteArrayLocal46 = GameTextResources.readNamedGameText(-21, "press_space_or_enter");
           if (byteArrayLocal46 != null) {
-            MixedSupport006.stringState0029 = MarkerSliderPainter.computeString1370(byteArrayLocal46, 2);
+            LobbySocialTabs.stringState0029 = MarkerSliderPainter.computeString1370(byteArrayLocal46, 2);
           }
           byteArrayLocal47 = GameTextResources.readNamedGameText(-102, "shape_feedback");
           if (null != byteArrayLocal47) {

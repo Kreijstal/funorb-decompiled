@@ -156,7 +156,7 @@ final class QuickChatParameterKind {
             stackIntegerLocal4 = integerLocal1;
             return stackIntegerLocal4;
           }
-          if (SceneWidgetPart007.booleanState0113) {
+          if (AbuseReportPanel.booleanState0113) {
             stackIntegerLocal5 = 3;
             return stackIntegerLocal5;
           }

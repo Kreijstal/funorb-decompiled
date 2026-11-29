@@ -90,7 +90,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
             stackIntegerLocal3 = DelayedInboundPacket.integerState0064;
           }
           BirthDateValidator.performAction1350(stackIntegerLocal3, 97);
-          PcmResampler.mixedSupport006State0002.performAction0066(-42 + IsaacRandom.sceneWidgetState0023.integerState0915, IsaacRandom.sceneWidgetState0023.integerState0896, 0, integerArgument2 + 117, 0);
+          PcmResampler.mixedSupport006State0002.layoutLobbySocialTabs(-42 + IsaacRandom.sceneWidgetState0023.integerState0915, IsaacRandom.sceneWidgetState0023.integerState0896, 0, integerArgument2 + 117, 0);
           LoginPanel.sceneWidgetState0048.performAction1764(AnimatedTextPopup.sceneWidgetState0056.integerState0896, integerArgument2 ^ -2, 0, ComponentContainer.integerState0377, 0);
           stackSceneWidgetLocal4 = ReflectionCheckRequest.sceneWidgetState0070;
           stackIntegerLocal5 = AnimatedTextPopup.sceneWidgetState0056.integerState0896;
@@ -125,7 +125,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           for (integerLocal1 = 0; integerLocal1 < 4 + MixedSupport063.integerState0336; integerLocal1++) {
             if ((1 != integerLocal1 ||
               !(MarkerSliderWidget.integerArrayState0014.length < 2)) && (3 != integerLocal1 ||
-              !(SceneWidgetPart007.integerState0506 <= 1))) {
+              !(AbuseReportPanel.integerState0506 <= 1))) {
               if (!booleanArgument1 &&
                 integerLocal1 == 3) {
                 sceneWidgetLocal24 = MixedSupport132.sceneWidgetArrayState0008[integerLocal1];

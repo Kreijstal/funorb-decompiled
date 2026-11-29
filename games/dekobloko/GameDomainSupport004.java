@@ -44,7 +44,7 @@ final class GameDomainSupport004 {
             return null;
           }
           if (integerArgument4 == 0) {
-            mixedSupport023ArrayLocal13 = MixedSupport006.listDisplayModes((byte) -109, platformServiceArgument2);
+            mixedSupport023ArrayLocal13 = LobbySocialTabs.listDisplayModes((byte) -109, platformServiceArgument2);
             mixedSupport023ArrayLocal8 = mixedSupport023ArrayLocal13;
             if (mixedSupport023ArrayLocal8 == null) {
               stackObjectLocal2 = null;
@@ -147,7 +147,7 @@ final class GameDomainSupport004 {
             SoftwareRaster.drawVerticalLine(integerLocal1, integerLocal1 + 1, 14 - (integerLocal1 << 1), 16777215);
           }
           SoftwareRaster.setRasterBuffer(integerArrayLocal17, integerLocal11, integerLocal12);
-          GameplayControls.sceneWidgetPart005State0003 = MixedSupport079.computeSceneWidgetPart0051001(ArchiveIndex.sceneWidgetState0001, NodeDequeCursor.sceneWidgetState0103, mixedSupport003Local10, MixedSupport040.sceneWidgetState0031, 0);
+          GameplayControls.sceneWidgetPart005State0003 = MixedSupport079.buildQuickChatCategoryMenu(ArchiveIndex.sceneWidgetState0001, NodeDequeCursor.sceneWidgetState0103, mixedSupport003Local10, MixedSupport040.sceneWidgetState0031, 0);
           if (byteArgument1 <= 61) {
             return;
           }

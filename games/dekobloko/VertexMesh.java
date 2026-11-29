@@ -323,7 +323,7 @@ final class VertexMesh {
           }
           if (ValidationStatusIcon.sceneWidgetPart013State0002 != null) {
             if (ComponentDecorator.sceneWidgetState0078.integerState0891 != 0) {
-              MixedSupport131.performAction1671(integerArgument1, integerArgument4 ^ 52);
+              MultiplayerRankingResponses.performAction1671(integerArgument1, integerArgument4 ^ 52);
             }
             if (MixedSupport087.sceneWidgetState0091.integerState0891 != 0) {
               if (MixedSupport040.booleanState0047) {

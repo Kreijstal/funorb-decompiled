@@ -117,7 +117,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           if (integerLocal1 >= 0) {
             integerLocal7 = GameDomainSupport004.integerState0349 + 1 & 127;
             if (integerLocal7 != ArchiveRequest.integerState0746) {
-              MixedSupport099.integerArrayState0182[GameDomainSupport004.integerState0349] = integerLocal1;
+              PlayerContextMenu.integerArrayState0182[GameDomainSupport004.integerState0349] = integerLocal1;
               ModalDialog.characterArrayState0003[GameDomainSupport004.integerState0349] = (char)0;
               GameDomainSupport004.integerState0349 = integerLocal7;
             }
@@ -173,7 +173,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               LoginPanel.isSupportedCp1252KeyCharacter(-97, (char) integerLocal1)) {
               integerLocal2 = 1 + GameDomainSupport004.integerState0349 & 127;
               if (integerLocal2 != ArchiveRequest.integerState0746) {
-                MixedSupport099.integerArrayState0182[GameDomainSupport004.integerState0349] = -1;
+                PlayerContextMenu.integerArrayState0182[GameDomainSupport004.integerState0349] = -1;
                 ModalDialog.characterArrayState0003[GameDomainSupport004.integerState0349] = (char)integerLocal1;
                 GameDomainSupport004.integerState0349 = integerLocal2;
               }
@@ -230,9 +230,9 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
     final static int getTickRate(byte byteArgument1) {
         if (byteArgument1 != -74) {
           KeyboardInputHandler.getTickRate((byte) -95);
-          return (int)(1000000000L / MixedSupport131.longState0051);
+          return (int)(1000000000L / MultiplayerRankingResponses.longState0051);
         }
-        return (int)(1000000000L / MixedSupport131.longState0051);
+        return (int)(1000000000L / MultiplayerRankingResponses.longState0051);
     }
 
     final static void performAction1090(int integerArgument1) {
@@ -243,7 +243,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         if (integerArgument1 != 1) {
           return;
         }
-        SceneWidgetPart007.booleanState0113 = false;
+        AbuseReportPanel.booleanState0113 = false;
         if (BirthDateInput.booleanState0198) {
           MultiplayerRankingTable.uiComponentPart012State0001.showConnectionFailure(4210752);
         } else {

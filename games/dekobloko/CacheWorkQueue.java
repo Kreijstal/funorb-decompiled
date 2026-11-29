@@ -45,7 +45,7 @@ final class CacheWorkQueue implements Runnable {
     }
 
     final static void performAction0740(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4) {
-        LevelProgressUpdate.performAction0520(booleanArgument3, 10891);
+        LevelProgressUpdate.dismissQuickChatHelpIfRequested(booleanArgument3, 10891);
         if (integerArgument1 < -87) {
           PopupActionMenu.performAction0559(integerArgument4, booleanArgument3, (byte) -126, integerArgument2);
           return;

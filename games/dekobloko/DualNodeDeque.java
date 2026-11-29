@@ -174,7 +174,7 @@ final class DualNodeDeque {
           if (RichTextLayout.integerState0160 == ArchiveRequest.integerState0746) {
             return false;
           }
-          KeyboardEventState.integerState0931 = MixedSupport099.integerArrayState0182[ArchiveRequest.integerState0746];
+          KeyboardEventState.integerState0931 = PlayerContextMenu.integerArrayState0182[ArchiveRequest.integerState0746];
           ArchiveRequestManager.characterState0002 = ModalDialog.characterArrayState0003[ArchiveRequest.integerState0746];
           ArchiveRequest.integerState0746 = 1 + ArchiveRequest.integerState0746 & 127;
           stackBooleanLocal5 = true;
@@ -238,7 +238,7 @@ final class DualNodeDeque {
           if (RichTextLayout.integerState0160 == ArchiveRequest.integerState0746) {
             return false;
           }
-          KeyboardEventState.integerState0931 = MixedSupport099.integerArrayState0182[ArchiveRequest.integerState0746];
+          KeyboardEventState.integerState0931 = PlayerContextMenu.integerArrayState0182[ArchiveRequest.integerState0746];
           ArchiveRequestManager.characterState0002 = ModalDialog.characterArrayState0003[ArchiveRequest.integerState0746];
           ArchiveRequest.integerState0746 = 1 + ArchiveRequest.integerState0746 & 127;
           stackBooleanLocal5 = true;

@@ -346,7 +346,7 @@ abstract class ModalDialog extends ComponentContainer {
             }
             QuickChatMenu.integerState0330 = stackIntegerLocal12 + stackIntegerLocal13;
           }
-          MixedSupport036.integerState0221 = MixedSupport131.integerState0819 - (QuickChatMenu.integerState0330 >> 1);
+          MixedSupport036.integerState0221 = MultiplayerRankingResponses.integerState0819 - (QuickChatMenu.integerState0330 >> 1);
           LobbyPlayerRow.integerArrayArrayState0020 = new int[EditableTextField.stringArrayState0039.length][];
           integerLocal36 = 0;
           integerLocal30 = MixedSupport036.integerState0221;

@@ -259,14 +259,14 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     }
 
     final static void performAction0010(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3) {
-        MixedSupport099 mixedSupport099Local1 = null;
+        PlayerContextMenu mixedSupport099Local1 = null;
         String stringLocal2 = null;
         int integerLocal3 = 0;
         int integerLocal4 = 0;
         SceneWidgetPart014 sceneWidgetPart014Local5 = ComponentDecorator.computeSceneWidgetPart0141013(integerArgument1, booleanArgument2, (byte) 99);
-        MixedSupport099 mixedSupport099Local6;
+        PlayerContextMenu mixedSupport099Local6;
         if (sceneWidgetPart014Local5 != null) {
-          SceneWidget.mixedSupport099State0001.performAction1231(false, 29072);
+          SceneWidget.mixedSupport099State0001.addLobbyPlayerActions(false, 29072);
           mixedSupport099Local1 = SceneWidget.mixedSupport099State0001;
           stringLocal2 = MixedSupport042.stringState0184;
           mixedSupport099Local1.sceneWidgetPart002State0002.addTextAction(stringLocal2, 5, 68);

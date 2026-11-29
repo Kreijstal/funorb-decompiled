@@ -30,7 +30,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     final static void performAction1819(int integerArgument1) {
-        SceneWidgetPart007.booleanState0113 = false;
+        AbuseReportPanel.booleanState0113 = false;
         int integerLocal1 = -22 % ((-14 - integerArgument1) / 35);
         BirthDateInput.booleanState0198 = false;
         MouseWheelInput.performAction0670(-1, (byte) -122);

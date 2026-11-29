@@ -100,7 +100,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     }
 
     final static void performAction1247(int integerArgument1, int integerArgument2, int integerArgument3) {
-        MixedSupport131.integerState0819 = integerArgument3;
+        MultiplayerRankingResponses.integerState0819 = integerArgument3;
         BufferedSocket.integerState0661 = integerArgument2;
         if (integerArgument1 != 31004) {
           NetworkArchiveRequest.computeInteger1250(-44);

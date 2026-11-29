@@ -111,7 +111,7 @@ final class MixedSupport147 {
     final static void performAction1811(boolean booleanArgument1, int integerArgument2, String stringArgument3) {
         try {
           DisplayMode.booleanState0025 = booleanArgument1;
-          SceneWidgetPart007.booleanState0113 = true;
+          AbuseReportPanel.booleanState0113 = true;
           MultiplayerRankingTable.uiComponentPart012State0001 = new ProgressMessageDialog(MixedSupport005.uiComponentPart016State0001, GameMenuOption.bitmapFontState0012, stringArgument3, BirthDateInput.booleanState0198, DisplayMode.booleanState0025);
           MixedSupport005.uiComponentPart016State0001.showDialog((byte) -115, MultiplayerRankingTable.uiComponentPart012State0001);
           if (integerArgument2 > -20) {

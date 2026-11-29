@@ -308,7 +308,7 @@ final class StartupArchiveLoadStep {
             stackIntegerLocal3 = MixedSupport025.integerState0151;
             stackIntegerLocal4 = MenuSelectionInput.integerState0751;
             stackBooleanLocal5 = (MixedSupport109.mixedSupport116State0003.integerState0754 == 0);
-            MixedSupport006.performAction0067(stackIntegerLocal3, stackIntegerLocal4, stackBooleanLocal5, 40);
+            LobbySocialTabs.drawMembershipBenefitsButton(stackIntegerLocal3, stackIntegerLocal4, stackBooleanLocal5, 40);
           }
           if (null != RichTextLayout.rgbSpriteState0015 &&
             NetworkSupport002.rgbSpriteState0008 != null) {
@@ -320,7 +320,7 @@ final class StartupArchiveLoadStep {
             stackIntegerLocal6 = MenuSelectionInput.integerState0753;
             stackIntegerLocal7 = SecondaryNodeDequeIterator.integerState0138;
             stackBooleanLocal8 = (MixedSupport109.mixedSupport116State0003.integerState0754 == 1);
-            MixedSupport006.performAction0067(stackIntegerLocal6, stackIntegerLocal7, stackBooleanLocal8, 40);
+            LobbySocialTabs.drawMembershipBenefitsButton(stackIntegerLocal6, stackIntegerLocal7, stackBooleanLocal8, 40);
           }
           if (null != RenderingSupport003.rgbSpriteState0017) {
             integerLocal11 = -(RenderingSupport003.rgbSpriteState0017.integerState0260 / 2) + 357;

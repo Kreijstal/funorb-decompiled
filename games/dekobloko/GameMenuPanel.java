@@ -262,7 +262,7 @@ final class GameMenuPanel {
           }
           if (KeyboardEventState.integerState0931 == 13) {
             VerticalScrollPane.performAction1129(-26);
-            SceneWidgetPart007.booleanState0114 = false;
+            AbuseReportPanel.booleanState0114 = false;
             RichTextWidget.performAction1363(false, (byte) -108);
             return;
           }
@@ -725,7 +725,7 @@ final class GameMenuPanel {
         rgbSpriteLocal3.draw(320 - rgbSpriteLocal3.integerState0254 / 2, 45 - rgbSpriteLocal3.integerState0260 / 2 - (integerLocal2 >> 2));
         if (null == this.mixedSupport068State0001 &&
           !StandardContentDialog.computeBoolean1242(-30146)) {
-          this.mixedSupport068State0001 = MixedSupport007.computeMixedSupport0680070(3, false, 1, 0, 10);
+          this.mixedSupport068State0001 = HighscoreTableRequests.getOrRequestHighscoreTable(3, false, 1, 0, 10);
         }
         integerLocal4 = DelayedInboundPacket.findSubmittedHighscoreRow((byte) 107, LoginCredentialKind.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
         MixedSupport042.performAction0537(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, integerLocal2 + 125, SceneWidget.renderingSupport009State0007);
@@ -1121,7 +1121,7 @@ final class GameMenuPanel {
           if (integerLocal1 == 3 ||
             13 == integerLocal1) {
             LoginCredentialPayload.booleanState0048 = false;
-            SceneWidgetPart007.booleanState0114 = false;
+            AbuseReportPanel.booleanState0114 = false;
           }
           RichTextWidget.performAction1363(booleanArgument1, (byte) -102);
           VerticalScrollPane.performAction1129(115);
@@ -1551,7 +1551,7 @@ final class GameMenuPanel {
         rgbSpriteLocal3.draw(-(rgbSpriteLocal3.integerState0254 / 2) + 320, 45 + (-(rgbSpriteLocal3.integerState0260 / 2) - (integerLocal2 >> 2)));
         if (null == this.mixedSupport068State0001 &&
           !StandardContentDialog.computeBoolean1242(-30146)) {
-          this.mixedSupport068State0001 = MixedSupport007.computeMixedSupport0680070(3, false, 1, 1, 10);
+          this.mixedSupport068State0001 = HighscoreTableRequests.getOrRequestHighscoreTable(3, false, 1, 1, 10);
         }
         integerLocal4 = -44 / ((63 - integerArgument1) / 44);
         integerLocal5 = DelayedInboundPacket.findSubmittedHighscoreRow((byte) 107, LoginCredentialKind.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
@@ -2231,7 +2231,7 @@ final class GameMenuPanel {
         }
         if (integerLocal1 == 10 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          SceneWidgetPart007.booleanState0114 = true;
+          AbuseReportPanel.booleanState0114 = true;
           MultiplayerRankingTable.renderingSupport007State0003 = MarkerSliderPainter.createChallengeHighscoresMenu(-108, booleanArgument2);
           VerticalScrollPane.performAction1129(127);
           return true;
@@ -2239,7 +2239,7 @@ final class GameMenuPanel {
         if (19 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           LoginCredentialPayload.booleanState0048 = true;
-          MixedSupport007.renderingSupport007State0001 = FullscreenStatusDialog.createStaminaHighscoresMenu((byte) -80, booleanArgument2);
+          HighscoreTableRequests.renderingSupport007State0001 = FullscreenStatusDialog.createStaminaHighscoresMenu((byte) -80, booleanArgument2);
           VerticalScrollPane.performAction1129(-14);
           return true;
         }
@@ -2265,7 +2265,7 @@ final class GameMenuPanel {
         if (integerLocal1 == 14 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.performAction1324((byte) 100);
-          MixedSupport007.booleanState0005 = false;
+          HighscoreTableRequests.booleanState0005 = false;
           ComponentContainer.renderingSupport007State0006 = MixedSupport033.computeRenderingSupport0070497(false, false, 0, false, ComponentContainer.gameSessionState0002.booleanState0147, 32357, false, false);
           MixedSupport133.performAction1677((byte) -30);
           DisplayMode.performAction0341(booleanArgument2, 95);
@@ -2354,7 +2354,7 @@ final class GameMenuPanel {
         }
         if ((integerLocal1 == 13 || !booleanArgument1) &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          SceneWidgetPart007.booleanState0114 = false;
+          AbuseReportPanel.booleanState0114 = false;
           RichTextWidget.performAction1363(booleanArgument1, (byte) -103);
           VerticalScrollPane.performAction1129(122);
           return true;

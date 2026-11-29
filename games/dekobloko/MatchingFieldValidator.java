@@ -32,7 +32,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             if (callbackContract011Local10 != null) {
               if (callbackContract011Local10.getValidationStatus(20350) == DisplayMode.validationStatusState0001 &&
                 !stringArgument1.equals(this.uiComponentPart028State0006.stringState0078)) {
-                stackStringLocal2 = MixedSupport006.stringState0030;
+                stackStringLocal2 = LobbySocialTabs.stringState0030;
                 return stackStringLocal2;
               }
               stackStringLocal3 = callbackContract011Local10.getValidationMessage((byte) 103);
@@ -40,7 +40,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             }
           }
           if (!stringArgument1.equals(this.uiComponentPart028State0006.stringState0078)) {
-            stackStringLocal4 = MixedSupport006.stringState0030;
+            stackStringLocal4 = LobbySocialTabs.stringState0030;
             return stackStringLocal4;
           }
           stackObjectLocal5 = null;
@@ -385,11 +385,11 @@ final class MatchingFieldValidator extends TextFieldValidator {
           MixedSupport040.sceneWidgetState0032 = sceneWidgetArgument2;
           EmailFormatValidator.booleanState0077 = booleanArgument6;
           LevelProgressUpdate.bitmapFontState0013 = bitmapFontArgument9;
-          MixedSupport131.integerArrayState0234[0] = 16764000;
+          MultiplayerRankingResponses.integerArrayState0234[0] = 16764000;
           ConfirmedEmailAvailabilityValidator.integerArrayState0207[4] = 16711935;
-          MixedSupport131.integerArrayState0234[3] = 16736511;
-          MixedSupport131.integerArrayState0234[2] = 16736352;
-          MixedSupport131.integerArrayState0234[1] = 6356832;
+          MultiplayerRankingResponses.integerArrayState0234[3] = 16736511;
+          MultiplayerRankingResponses.integerArrayState0234[2] = 16736352;
+          MultiplayerRankingResponses.integerArrayState0234[1] = 6356832;
           RememberedLoginMethod.integerState0332 = 8421504;
           rgbSpriteLocal26 = new RgbSprite(4, 4);
           integerArrayLocal28 = rgbSpriteLocal26.integerArrayState0024;

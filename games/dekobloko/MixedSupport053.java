@@ -26,13 +26,13 @@ final class MixedSupport053 extends HashNode {
         RuntimeException runtimeExceptionLocal7 = null;
         int integerLocal8 = 0;
         int integerLocal9 = 0;
-        MixedSupport099 mixedSupport099Local10 = null;
+        PlayerContextMenu mixedSupport099Local10 = null;
         String stringLocal11 = null;
-        MixedSupport099 mixedSupport099Local12 = null;
+        PlayerContextMenu mixedSupport099Local12 = null;
         String stringLocal13 = null;
-        MixedSupport099 mixedSupport099Local14 = null;
+        PlayerContextMenu mixedSupport099Local14 = null;
         String stringLocal15 = null;
-        MixedSupport099 mixedSupport099Local16 = null;
+        PlayerContextMenu mixedSupport099Local16 = null;
         try {
           MixedSupport117.performAction1526((String) null, (int[]) null, 105, MixedSupport047.sceneWidgetPart008State0003, sceneWidgetPart013Argument3, (String) null, 0L, -1, sceneWidgetPart013Argument3.getRoomId(-88));
           if (sceneWidgetPart013Argument3.booleanState0204 && (2 == sceneWidgetPart013Argument3.integerState0845 ||
@@ -41,7 +41,7 @@ final class MixedSupport053 extends HashNode {
             stringLocal11 = NodeHashTableIterator.substituteIndexedPlaceholders(86, GameMenuOption.stringState0145, new String[]{stringArgument4});
             mixedSupport099Local10.sceneWidgetPart002State0002.addTextAction(stringLocal11, 10, 126);
           }
-          SceneWidget.mixedSupport099State0001.performAction1233(-119);
+          SceneWidget.mixedSupport099State0001.addLobbyGameActions(-119);
           if (booleanArgument2) {
             if (SceneWidget.mixedSupport099State0001.integerState0581 != AccountValidationRequest.integerState0772) {
               mixedSupport099Local14 = SceneWidget.mixedSupport099State0001;

@@ -280,7 +280,7 @@ final class MixedSupport083 {
                 }
               }
               if ((frameRemainderLocal61) && (!(integerLocal33 < 2) || integerLocal49 != 0) && (null != StartupArchiveLoadQueue.booleanArrayArrayState0001 ||
-                SceneWidgetPart007.integerArrayArrayState0017 != null ||
+                AbuseReportPanel.integerArrayArrayState0017 != null ||
                 MixedSupport062.integerArrayArrayState0012 != null ||
                 MixedSupport004.integerArrayArrayState0003 != null)) {
                 integerLocal34 = 0;
@@ -298,9 +298,9 @@ final class MixedSupport083 {
                       StartupArchiveLoadQueue.booleanArrayArrayState0001[integerLocal43][integerLocal44]) {
                       integerLocal34 = 1;
                     }
-                    if (null != SceneWidgetPart007.integerArrayArrayState0017 &&
-                      null != SceneWidgetPart007.integerArrayArrayState0017[integerLocal43]) {
-                      integerLocal47 = SceneWidgetPart007.integerArrayArrayState0017[integerLocal43][integerLocal44];
+                    if (null != AbuseReportPanel.integerArrayArrayState0017 &&
+                      null != AbuseReportPanel.integerArrayArrayState0017[integerLocal43]) {
+                      integerLocal47 = AbuseReportPanel.integerArrayArrayState0017[integerLocal43][integerLocal44];
                       if (integerLocal47 > integerLocal59) {
                         integerLocal59 = integerLocal47;
                       }
