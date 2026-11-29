@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport035 {
+final class TileSpriteAssets {
     static java.awt.Color colorState0001;
     static String stringState0165;
     static String stringState0166;
@@ -20,7 +20,7 @@ final class MixedSupport035 {
           return;
         }
         int[] integerArrayLocal1 = (int[]) null;
-        MixedSupport035.computeBoolean0502(-7, 19, (int[]) null);
+        TileSpriteAssets.computeBoolean0502(-7, 19, (int[]) null);
         stringState0166 = null;
         rgbSpriteArrayArrayState0006 = (RgbSprite[][]) null;
     }
@@ -36,7 +36,7 @@ final class MixedSupport035 {
         try {
           if (integerArgument2 != 10040319) {
             integerArrayLocal2 = (int[]) null;
-            MixedSupport035.computeBoolean0502(1, 103, (int[]) null);
+            TileSpriteAssets.computeBoolean0502(1, 103, (int[]) null);
           }
           stackBooleanLocal3 = ((integerArrayArgument3[integerArgument1 >> 5] & 1 << (31 & integerArgument1)) == 0);
           return stackBooleanLocal3;

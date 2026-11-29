@@ -65,7 +65,7 @@ final class WidgetStateStyle {
         int integerLocal21 = 0;
         RgbSprite[] rgbSpriteArrayLocal22 = null;
         try {
-          GameplayControls.performAction1749(uiComponentArgument2.integerState0108, (byte) 50, this.rgbSpriteArrayState0027, uiComponentArgument2.integerState0107, integerArgument5 + uiComponentArgument2.integerState0104, integerArgument3 + uiComponentArgument2.integerState0110);
+          GameplayControls.drawNineSliceSprites(uiComponentArgument2.integerState0108, (byte) 50, this.rgbSpriteArrayState0027, uiComponentArgument2.integerState0107, integerArgument5 + uiComponentArgument2.integerState0104, integerArgument3 + uiComponentArgument2.integerState0110);
           if (integerArgument1 != -2) {
             rgbSpriteArrayLocal22 = (RgbSprite[]) null;
             this.setFrameSprites(-28, (RgbSprite[]) null);
@@ -293,7 +293,7 @@ final class WidgetStateStyle {
               }
             }
             if (StandardContentDialog.mixedSupport132State0009 == ArchiveProvider.mixedSupport132State0008 &&
-              MixedSupport039.pollInboundPacketPayload((byte) -62)) {
+              MenuEffectsAndRankingRequests.pollInboundPacketPayload((byte) -62)) {
               GameAssets.longState0046 = LabeledWidgetContainer.cipherPacketBufferState0001.readLong((byte) -108);
               HuffmanCodec.stringState0288 = stringArgument3;
               PasswordValidator.integerState0776 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -76);
@@ -371,7 +371,7 @@ final class WidgetStateStyle {
               return stackIntegerLocal8;
             }
             if (StandardContentDialog.mixedSupport132State0009 == HashNode.mixedSupport132State0002 &&
-              MixedSupport039.pollInboundPacketPayload((byte) 122)) {
+              MenuEffectsAndRankingRequests.pollInboundPacketPayload((byte) 122)) {
               NodeHashTable.performAction1498(119);
               if (HashNode.integerState0070 == 7 &&
                 !VerticalScrollbar.booleanState0083) {

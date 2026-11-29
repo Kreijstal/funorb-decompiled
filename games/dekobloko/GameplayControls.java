@@ -16,7 +16,7 @@ final class GameplayControls {
         }
     }
 
-    final static void performAction1749(int integerArgument1, byte byteArgument2, RgbSprite[] rgbSpriteArrayArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
+    final static void drawNineSliceSprites(int integerArgument1, byte byteArgument2, RgbSprite[] rgbSpriteArrayArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
         int integerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         int stackIntegerLocal3 = 0;
@@ -211,17 +211,17 @@ final class GameplayControls {
             }
           }
         }
-        MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument3][0].drawScaled(-45 + integerArgument2, integerArgument6 + 72, 18, 18);
-        MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument3][0].drawScaled(integerArgument2 - 27, 72 + integerArgument6, 18, 18);
-        MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument3][0].drawScaled(-27 + integerArgument2, integerArgument6 + 54, 18, 18);
-        MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument3][0].drawScaled(36 + integerArgument2 - 45, integerArgument6 + integerLocal1 + integerLocal2, 18, -integerLocal2 + 18);
-        MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument3][3].drawScaled(54 + (integerArgument2 - 45), integerLocal2 + integerArgument6 + integerLocal1, 18, 18 - integerLocal2);
-        MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument3][3].drawScaled(36 + (integerArgument2 - 45), integerArgument6 + 72, 18, 18);
-        MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument3][3].drawScaled(integerArgument2 + 9, integerArgument6 + 72, 18, 18);
-        MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument3][3].drawScaled(72 + (-45 + integerArgument2), 72 + integerArgument6, 18, 18);
+        TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument3][0].drawScaled(-45 + integerArgument2, integerArgument6 + 72, 18, 18);
+        TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument3][0].drawScaled(integerArgument2 - 27, 72 + integerArgument6, 18, 18);
+        TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument3][0].drawScaled(-27 + integerArgument2, integerArgument6 + 54, 18, 18);
+        TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument3][0].drawScaled(36 + integerArgument2 - 45, integerArgument6 + integerLocal1 + integerLocal2, 18, -integerLocal2 + 18);
+        TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument3][3].drawScaled(54 + (integerArgument2 - 45), integerLocal2 + integerArgument6 + integerLocal1, 18, 18 - integerLocal2);
+        TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument3][3].drawScaled(36 + (integerArgument2 - 45), integerArgument6 + 72, 18, 18);
+        TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument3][3].drawScaled(integerArgument2 + 9, integerArgument6 + 72, 18, 18);
+        TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument3][3].drawScaled(72 + (-45 + integerArgument2), 72 + integerArgument6, 18, 18);
     }
 
-    final static void performAction1748(int integerArgument1) {
+    final static void drawStartupLogoMeshes(int integerArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -316,7 +316,7 @@ final class GameplayControls {
             for (integerLocal3 = 0; 3 > integerLocal3; integerLocal3++) {
               MixedSupport088.integerArrayState0171[integerLocal3] = MixedSupport088.integerArrayState0171[integerLocal3] + NameSuggestionsPanel.integerArrayArrayState0006[integerLocal1][integerLocal3];
             }
-            LinkWidgetPainter.performAction1200(true, PopupActionMenu.integerArrayState0049, false, MixedSupport088.integerArrayState0171, true, false, mixedSupport138Local21);
+            LinkWidgetPainter.projectMeshAndBucketFaces(true, PopupActionMenu.integerArrayState0049, false, MixedSupport088.integerArrayState0171, true, false, mixedSupport138Local21);
             MixedSupport129.performAction1653(mixedSupport138Local21, integerLocal31, integerLocal34, integerLocal30, false, integerLocal19, integerLocal32, integerLocal35);
           }
           return;
@@ -409,7 +409,7 @@ final class GameplayControls {
           BirthDateTextFields.performAction1277(false, true, true);
         }
         if (byteArgument2 > -29) {
-          GameplayControls.performAction1748(-124);
+          GameplayControls.drawStartupLogoMeshes(-124);
         }
     }
 

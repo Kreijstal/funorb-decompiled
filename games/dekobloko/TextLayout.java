@@ -152,7 +152,7 @@ abstract class TextLayout {
         stringState0082 = null;
     }
 
-    final static String computeString0231(int integerArgument1) {
+    final static String getStartupLoadingStatusText(int integerArgument1) {
         if (!(ContentTransitionDialog.integerState0091 >= 2)) {
           return AlphaWidgetContainer.stringState0150;
         }
@@ -172,7 +172,7 @@ abstract class TextLayout {
           return Js5ArchiveManager.stringState0361;
         }
         if (integerArgument1 != -11777) {
-          TextLayout.computeString0231(-68);
+          TextLayout.getStartupLoadingStatusText(-68);
         }
         if (!PcmPlayerService.resourceArchiveState0020.tryLoadGroupByName("commonui", (byte) 124)) {
           return MixedSupport133.stringState0574 + " - " + PcmPlayerService.resourceArchiveState0020.getGroupLoadPercentByName(-125, "commonui") + "%";
@@ -193,7 +193,7 @@ abstract class TextLayout {
         TextLineMetrics[] textLineMetricsArrayLocal4 = this.lines;
         TextLineMetrics[] textLineMetricsArrayLocal5 = textLineMetricsArrayLocal4;
         if (byteArgument1 != -94) {
-          TextLayout.computeString0231(102);
+          TextLayout.getStartupLoadingStatusText(102);
         }
         for (integerLocal1 = 0; integerLocal1 < textLineMetricsArrayLocal4.length; integerLocal1++) {
           textLineMetricsLocal2 = textLineMetricsArrayLocal4[integerLocal1];
@@ -314,7 +314,7 @@ abstract class TextLayout {
         }
     }
 
-    final static void performAction0232(int integerArgument1, byte byteArgument2, int[] integerArrayArgument3, int integerArgument4, int integerArgument5) {
+    final static void blendRasterSpanHalfOpacity(int integerArgument1, byte byteArgument2, int[] integerArrayArgument3, int integerArgument4, int integerArgument5) {
         int integerLocal1 = 0;
         int[] integerArrayLocal2 = null;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -330,7 +330,7 @@ abstract class TextLayout {
         try {
           if (byteArgument2 != 57) {
             integerArrayLocal2 = (int[]) null;
-            TextLayout.performAction0232(-62, (byte) 71, (int[]) null, 113, -87);
+            TextLayout.blendRasterSpanHalfOpacity(-62, (byte) 71, (int[]) null, 113, -87);
           }
           integerArgument5--;
           while (integerArgument5 >= 0) {

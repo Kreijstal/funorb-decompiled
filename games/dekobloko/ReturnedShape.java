@@ -47,7 +47,7 @@ final class ReturnedShape {
           integerLocal4 = cipherPacketBufferArgument2.readBits(12, (byte) 77);
           clientExceptionArrayLocal5 = new ClientException[integerLocal4];
           for (integerLocal1 = 0; integerLocal1 < integerLocal4; integerLocal1++) {
-            if (MouseInput.computeBoolean1804(cipherPacketBufferArgument2, (byte) 26)) {
+            if (MouseInput.readPackedBooleanBit(cipherPacketBufferArgument2, (byte) 26)) {
               clientExceptionLocal7 = new ClientException();
               cipherPacketBufferArgument2.readBits(24, (byte) 40);
               cipherPacketBufferArgument2.readBits(24, (byte) 73);

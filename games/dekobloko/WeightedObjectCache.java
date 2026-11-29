@@ -109,12 +109,12 @@ final class WeightedObjectCache {
         SceneWidget sceneWidgetLocal3 = null;
         try {
           DefaultTextWidgetRenderer.rgbSpriteState0001 = DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument1, "display_name_changed", "basic", integerArgument2 ^ 24181);
-          MixedSupport066.sceneWidgetPart010State0003 = new LobbyListPane(0L, DropTargetWidgetContainer.sceneWidgetPart010State0002, MixedSupport088.stringState0370, MixedSupport042.stringState0184);
+          MixedSupport066.sceneWidgetPart010State0003 = new LobbyListPane(0L, DropTargetWidgetContainer.sceneWidgetPart010State0002, MixedSupport088.stringState0370, UiTextAndColourSupport.stringState0184);
           RenderingSupport003.sceneWidgetPart010State0001 = new LobbyListPane(0L, DropTargetWidgetContainer.sceneWidgetPart010State0002, BirthDateChatEnableForm.stringState0349, UsernameLoginCredentials.stringState0630);
           ValidationStatus.sceneWidgetState0112 = new SceneWidget(0L, (SceneWidget) null);
           EmailValidationError.sceneWidgetState0060 = new SceneWidget(0L, StrongObjectCacheEntry.sceneWidgetState0125);
           EmailValidationError.sceneWidgetState0060.integerState0916 = 1;
-          TabbedPane.sceneWidgetState0114 = new SceneWidget(0L, MixedSupport039.sceneWidgetState0029, StartupArchiveLoadQueue.stringState0069);
+          TabbedPane.sceneWidgetState0114 = new SceneWidget(0L, MenuEffectsAndRankingRequests.sceneWidgetState0029, StartupArchiveLoadQueue.stringState0069);
           TextLayout.sceneWidgetState0010 = new SceneWidget(0L, ArchiveNetworkClient.sceneWidgetState0018, MarkerSliderPainter.stringState0453);
           EmailValidationError.sceneWidgetState0059 = new SceneWidget(0L, NameSuggestionsPanel.sceneWidgetState0019);
           ValidationStatus.sceneWidgetState0112.addChild(EmailValidationError.sceneWidgetState0060, -16834);

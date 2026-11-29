@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport042 {
+final class UiTextAndColourSupport {
     static int[][] integerArrayArrayState0008;
     static String stringState0182;
     static RgbSprite rgbSpriteState0016;
@@ -11,7 +11,7 @@ final class MixedSupport042 {
 
     final static boolean isAsciiDigit(char characterArgument1, byte byteArgument2) {
         if (byteArgument2 != 23) {
-          MixedSupport042.clearStaticReferences(-17);
+          UiTextAndColourSupport.clearStaticReferences(-17);
           if (48 > characterArgument1) {
             return false;
           }
@@ -76,7 +76,7 @@ final class MixedSupport042 {
         if (integerArgument4 == 32140) {
           return UiComponent.computeRgbSpriteArray0211(1, -109, integerArgument1, integerArgument3, integerArgument2);
         }
-        MixedSupport042.computeInteger0536(-57, -94, 1, 10, -127);
+        UiTextAndColourSupport.computeInteger0536(-57, -94, 1, 10, -127);
         return UiComponent.computeRgbSpriteArray0211(1, -109, integerArgument1, integerArgument3, integerArgument2);
     }
 
@@ -91,7 +91,7 @@ final class MixedSupport042 {
           SceneWidget.mixedSupport099State0001.addLobbyPlayerActions(true, 29072);
           SceneWidget.mixedSupport099State0001.addPlayerContactActions(0, (byte) -43, (int[]) null);
           if (integerArgument6 >= -53) {
-            MixedSupport042.computeInteger0533((byte) 105);
+            UiTextAndColourSupport.computeInteger0533((byte) 105);
           }
           SceneWidget.mixedSupport099State0001.addReportPlayerAction(17);
           mixedSupport099Local1 = SceneWidget.mixedSupport099State0001;
@@ -115,7 +115,7 @@ final class MixedSupport042 {
         ComponentDecorator.integerState0497 = integerArgument3;
     }
 
-    final static void performAction0537(int integerArgument1, int integerArgument2, int integerArgument3, String stringArgument4, int integerArgument5, BitmapFont bitmapFontArgument6) {
+    final static void drawOutlinedText(int integerArgument1, int integerArgument2, int integerArgument3, String stringArgument4, int integerArgument5, BitmapFont bitmapFontArgument6) {
         int integerLocal1 = 2;
         if (DraggableWidgetContainer.renderingSupport009State0005 == bitmapFontArgument6) {
           integerLocal1 = 1;
@@ -150,7 +150,7 @@ final class MixedSupport042 {
 
     final static int computeInteger0533(byte byteArgument1) {
         if (byteArgument1 != -108) {
-          MixedSupport042.computeInteger0536(29, -113, -26, -55, -110);
+          UiTextAndColourSupport.computeInteger0536(29, -113, -26, -55, -110);
           return LobbyLabelsAndMode.integerState0569;
         }
         return LobbyLabelsAndMode.integerState0569;

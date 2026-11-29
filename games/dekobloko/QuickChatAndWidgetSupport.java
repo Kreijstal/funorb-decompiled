@@ -189,10 +189,10 @@ final class QuickChatAndWidgetSupport {
           TileSpriteRenderer.drawHalfSizeMaskedTile(integerArgument6, 2, 12, integerArgument4, 1 + (integerArgument3 + 54), 2, integerArgument5);
           TileSpriteRenderer.drawHalfSizeMaskedTile(integerArgument6, 2, 8, integerArgument4, 36 + (integerArgument3 + 1), 2, -1);
           TileSpriteRenderer.drawHalfSizeMaskedTile(integerArgument6, 2, 1, integerArgument4 + 18, integerArgument3 + 72 + 1, 1, -2);
-          MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 18, integerArgument3 + 36, 18, 18);
-          MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 18, 54 + integerArgument3, 18, 18);
-          MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 36, 72 + integerArgument3, 18, 18);
-          MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(36 + integerArgument4, integerLocal2 + (integerArgument3 + integerLocal3), 18, 18 - integerLocal3);
+          TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 18, integerArgument3 + 36, 18, 18);
+          TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 18, 54 + integerArgument3, 18, 18);
+          TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 36, 72 + integerArgument3, 18, 18);
+          TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(36 + integerArgument4, integerLocal2 + (integerArgument3 + integerLocal3), 18, 18 - integerLocal3);
           return;
         }
         if (integerArgument7 < 80) {
@@ -201,10 +201,10 @@ final class QuickChatAndWidgetSupport {
           TileSpriteRenderer.drawHalfSizeMaskedTile(integerArgument6, 2, 12, integerArgument4, 1 + (integerArgument3 + 54), 2, integerArgument5);
           TileSpriteRenderer.drawHalfSizeMaskedTile(integerArgument6, 2, 8, integerArgument4, 36 + (integerArgument3 + 1), 2, -1);
           TileSpriteRenderer.drawHalfSizeMaskedTile(integerArgument6, 2, 1, integerArgument4 + 18, integerArgument3 + 72 + 1, 1, -2);
-          MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 18, integerArgument3 + 36, 18, 18);
-          MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 18, 54 + integerArgument3, 18, 18);
-          MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 36, 72 + integerArgument3, 18, 18);
-          MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(36 + integerArgument4, integerLocal2 + (integerArgument3 + integerLocal3), 18, 18 - integerLocal3);
+          TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 18, integerArgument3 + 36, 18, 18);
+          TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 18, 54 + integerArgument3, 18, 18);
+          TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 36, 72 + integerArgument3, 18, 18);
+          TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(36 + integerArgument4, integerLocal2 + (integerArgument3 + integerLocal3), 18, 18 - integerLocal3);
           return;
         }
         if (93 > integerArgument7) {
@@ -213,10 +213,10 @@ final class QuickChatAndWidgetSupport {
           TileSpriteRenderer.drawHalfSizeMaskedTile(integerArgument6, 2, 12, integerArgument4, 1 + (integerArgument3 + 54), 2, integerArgument5);
           TileSpriteRenderer.drawHalfSizeMaskedTile(integerArgument6, 2, 8, integerArgument4, 36 + (integerArgument3 + 1), 2, -1);
           TileSpriteRenderer.drawHalfSizeMaskedTile(integerArgument6, 2, 1, integerArgument4 + 18, integerArgument3 + 72 + 1, 1, -2);
-          MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 18, integerArgument3 + 36, 18, 18);
-          MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 18, 54 + integerArgument3, 18, 18);
-          MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 36, 72 + integerArgument3, 18, 18);
-          MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(36 + integerArgument4, integerLocal2 + (integerArgument3 + integerLocal3), 18, 18 - integerLocal3);
+          TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 18, integerArgument3 + 36, 18, 18);
+          TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 18, 54 + integerArgument3, 18, 18);
+          TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 36, 72 + integerArgument3, 18, 18);
+          TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(36 + integerArgument4, integerLocal2 + (integerArgument3 + integerLocal3), 18, 18 - integerLocal3);
           return;
         }
         SoftwareRaster.fillRoundedRectangleAlpha(integerArgument4 - 3, integerArgument3 + 36 - 3, 60, 60, 4, 65280, 100);
@@ -224,10 +224,10 @@ final class QuickChatAndWidgetSupport {
         TileSpriteRenderer.drawHalfSizeMaskedTile(integerArgument6, 2, 12, integerArgument4, 1 + (integerArgument3 + 54), 2, integerArgument5);
         TileSpriteRenderer.drawHalfSizeMaskedTile(integerArgument6, 2, 8, integerArgument4, 36 + (integerArgument3 + 1), 2, -1);
         TileSpriteRenderer.drawHalfSizeMaskedTile(integerArgument6, 2, 1, integerArgument4 + 18, integerArgument3 + 72 + 1, 1, -2);
-        MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 18, integerArgument3 + 36, 18, 18);
-        MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 18, 54 + integerArgument3, 18, 18);
-        MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 36, 72 + integerArgument3, 18, 18);
-        MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(36 + integerArgument4, integerLocal2 + (integerArgument3 + integerLocal3), 18, 18 - integerLocal3);
+        TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 18, integerArgument3 + 36, 18, 18);
+        TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 18, 54 + integerArgument3, 18, 18);
+        TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(integerArgument4 + 36, 72 + integerArgument3, 18, 18);
+        TileSpriteAssets.rgbSpriteArrayArrayState0006[integerArgument6][2].drawScaled(36 + integerArgument4, integerLocal2 + (integerArgument3 + integerLocal3), 18, 18 - integerLocal3);
     }
 
     static {

@@ -69,7 +69,7 @@ final class StripedProgressWidget extends UiComponent {
         int integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         int integerLocal6 = this.integerState0108 >> 1;
         RgbSprite rgbSpriteLocal7 = new RgbSprite(integerLocal6, this.integerState0108);
-        ValidationStatus.performAction1570(true, rgbSpriteLocal7);
+        ValidationStatus.bindSpriteRasterBuffer(true, rgbSpriteLocal7);
         for (integerLocal1 = 0; integerLocal1 < this.integerState0108; integerLocal1++) {
           for (integerLocal2 = 0; integerLocal6 > integerLocal2; integerLocal2++) {
             doubleLocal3 = (double)integerLocal2 * (double)integerLocal2 / (double)(integerLocal1 * (-integerLocal1 + this.integerState0108));
@@ -104,7 +104,7 @@ final class StripedProgressWidget extends UiComponent {
           this.rgbSpriteState0049 = (RgbSprite) null;
         }
         RgbSprite rgbSpriteLocal12 = new RgbSprite(2 * this.integerState0675, this.integerState0108);
-        ValidationStatus.performAction1570(true, rgbSpriteLocal12);
+        ValidationStatus.bindSpriteRasterBuffer(true, rgbSpriteLocal12);
         int integerLocal13 = this.integerState0108 >> 1;
         for (integerLocal1 = 0; integerLocal1 < this.integerState0108; integerLocal1++) {
           integerLocal2 = (-1 + this.integerState0675 * 2) * (integerLocal1 >> 1) % (this.integerState0675 * 2);
@@ -191,7 +191,7 @@ final class StripedProgressWidget extends UiComponent {
           }
           ByteStorage.performAction1060((byte) -5);
           if (integerArgument3 + this.rgbSpriteState0048.integerState0258 >= SoftwareRaster.integerState0282) {
-            ValidationStatus.performAction1570(true, this.rgbSpriteState0050);
+            ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0050);
             rgbSpriteArgument4.draw(-this.integerState0679, 0);
             rgbSpriteArgument4.draw(-this.integerState0679 + this.integerState0675 * 2, 0);
             this.rgbSpriteState0049.drawMultiply(0, 0);
@@ -199,7 +199,7 @@ final class StripedProgressWidget extends UiComponent {
             this.rgbSpriteState0050.draw(integerArgument3, integerArgument2);
           }
           if (-this.rgbSpriteState0048.integerState0258 + integerLocal6 <= SoftwareRaster.integerState0281) {
-            ValidationStatus.performAction1570(true, this.rgbSpriteState0050);
+            ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0050);
             for (integerLocal8 = -this.rgbSpriteState0048.integerState0258 + (this.integerState0107 + this.integerState0679); this.integerState0675 * 2 < integerLocal8; integerLocal8 = integerLocal8 - 2 * this.integerState0675) {
             }
             rgbSpriteArgument4.draw(-integerLocal8, 0);

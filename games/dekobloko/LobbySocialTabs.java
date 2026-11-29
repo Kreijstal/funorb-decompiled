@@ -89,7 +89,7 @@ final class LobbySocialTabs {
         try {
           stringArrayLocal1 = new String[]{stringArgument1, DialWidgetPainter.stringState0033, ConfirmedEmailAvailabilityValidator.stringState0536};
           sceneWidgetArrayLocal2 = new SceneWidget[]{sceneWidgetArgument2, ValidationStatus.sceneWidgetState0112, (SceneWidget) ((Object) RenderingSupport003.sceneWidgetPart010State0001)};
-          this.sceneWidgetPart011State0001 = new TabbedPane(0L, GameMenuOption.sceneWidgetState0022, stringArrayLocal1, MixedSupport035.sceneWidgetState0026, sceneWidgetArrayLocal2, 0);
+          this.sceneWidgetPart011State0001 = new TabbedPane(0L, GameMenuOption.sceneWidgetState0022, stringArrayLocal1, TileSpriteAssets.sceneWidgetState0026, sceneWidgetArrayLocal2, 0);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ak.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ')');
         }

@@ -192,7 +192,7 @@ final class ContextualClientException extends RuntimeException {
           AccountCreationResultPanel.sceneWidgetState0150.integerState0899 = RememberedLoginMethod.integerState0332 + (-(8355711 & RememberedLoginMethod.integerState0332 >> 1) + ((16711423 & ClientNoticeAndMenuFrameState.sceneWidgetState0032.integerState0899) >> 1));
           ComponentContainer.sceneWidgetState0069 = AccountCreationResultPanel.sceneWidgetState0150;
           AccountCreationResultPanel.sceneWidgetState0150.integerState0889 = RememberedLoginMethod.integerState0332 - (((RememberedLoginMethod.integerState0332 & 16711423) >> 1) - (8355711 & ClientNoticeAndMenuFrameState.sceneWidgetState0032.integerState0889 >> 1));
-          MixedSupport065.sceneWidgetState0067 = sceneWidgetState0057;
+          StartupFrameRenderer.sceneWidgetState0067 = sceneWidgetState0057;
           AccountRegistrationPanel.sceneWidgetState0116 = new SceneWidget(0L, sceneWidgetArgument5);
           MixedSupport066.sceneWidgetState0068 = new SceneWidget(0L, sceneWidgetArgument1);
           FullscreenStatusDialog.sceneWidgetState0052 = new SceneWidget(0L, (SceneWidget) null);
@@ -200,7 +200,7 @@ final class ContextualClientException extends RuntimeException {
           AccountCreationResultPanel.sceneWidgetState0150 = new SceneWidget(0L, sceneWidgetArgument2);
           AccountCreationResultPanel.sceneWidgetState0150.bitmapFontState0020 = LevelProgressUpdate.bitmapFontState0013;
           MouseWheelInput.sceneWidgetState0050.addChild(AccountCreationResultPanel.sceneWidgetState0150, -16834);
-          sceneWidgetState0057 = new SceneWidget(0L, MixedSupport065.sceneWidgetState0067);
+          sceneWidgetState0057 = new SceneWidget(0L, StartupFrameRenderer.sceneWidgetState0067);
           MouseWheelInput.sceneWidgetState0050.addChild(sceneWidgetState0057, -16834);
           LobbyRoomRow.sceneWidgetState0139 = new SceneWidget(0L, ClientNoticeAndMenuFrameState.sceneWidgetState0032, MixedSupport100.stringState0420);
           DelayedInboundPacket.sceneWidgetState0004 = new SceneWidget(0L, ClientNoticeAndMenuFrameState.sceneWidgetState0032);

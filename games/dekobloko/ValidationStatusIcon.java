@@ -48,11 +48,11 @@ final class ValidationStatusIcon extends InteractiveComponent {
             if (ReflectionCheckRequest.rgbSpriteState0027 != null &&
               integerLocal4 <= ReflectionCheckRequest.rgbSpriteState0027.integerState0258 &&
               integerLocal5 <= ReflectionCheckRequest.rgbSpriteState0027.integerState0255) {
-              ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
+              ValidationStatus.bindSpriteRasterBuffer(true, ReflectionCheckRequest.rgbSpriteState0027);
               SoftwareRaster.clearRaster();
             } else {
               ReflectionCheckRequest.rgbSpriteState0027 = new RgbSprite(integerLocal4, integerLocal5);
-              ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
+              ValidationStatus.bindSpriteRasterBuffer(true, ReflectionCheckRequest.rgbSpriteState0027);
             }
             rgbSpriteLocal8.drawRotatedAbout(112, 144, rgbSpriteLocal8.integerState0254 << 4, rgbSpriteLocal8.integerState0260 << 4, -this.integerState0239 << 10, 4096);
             ByteStorage.performAction1060((byte) -5);
@@ -78,18 +78,18 @@ final class ValidationStatusIcon extends InteractiveComponent {
           integerLocal18 = rgbSpriteLocal9.integerState0260 << 1;
           if (ReflectionCheckRequest.rgbSpriteState0027 == null) {
             ReflectionCheckRequest.rgbSpriteState0027 = new RgbSprite(integerLocal17, integerLocal18);
-            ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
+            ValidationStatus.bindSpriteRasterBuffer(true, ReflectionCheckRequest.rgbSpriteState0027);
           } else {
             if (integerLocal17 > ReflectionCheckRequest.rgbSpriteState0027.integerState0258) {
               ReflectionCheckRequest.rgbSpriteState0027 = new RgbSprite(integerLocal17, integerLocal18);
-              ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
+              ValidationStatus.bindSpriteRasterBuffer(true, ReflectionCheckRequest.rgbSpriteState0027);
             } else {
               if (integerLocal18 <= ReflectionCheckRequest.rgbSpriteState0027.integerState0255) {
-                ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
+                ValidationStatus.bindSpriteRasterBuffer(true, ReflectionCheckRequest.rgbSpriteState0027);
                 SoftwareRaster.clearRaster();
               } else {
                 ReflectionCheckRequest.rgbSpriteState0027 = new RgbSprite(integerLocal17, integerLocal18);
-                ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
+                ValidationStatus.bindSpriteRasterBuffer(true, ReflectionCheckRequest.rgbSpriteState0027);
               }
             }
           }
@@ -118,18 +118,18 @@ final class ValidationStatusIcon extends InteractiveComponent {
         integerLocal16 = rgbSpriteLocal14.integerState0260 << 1;
         if (ReflectionCheckRequest.rgbSpriteState0027 == null) {
           ReflectionCheckRequest.rgbSpriteState0027 = new RgbSprite(integerLocal15, integerLocal16);
-          ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
+          ValidationStatus.bindSpriteRasterBuffer(true, ReflectionCheckRequest.rgbSpriteState0027);
         } else {
           if (integerLocal15 > ReflectionCheckRequest.rgbSpriteState0027.integerState0258) {
             ReflectionCheckRequest.rgbSpriteState0027 = new RgbSprite(integerLocal15, integerLocal16);
-            ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
+            ValidationStatus.bindSpriteRasterBuffer(true, ReflectionCheckRequest.rgbSpriteState0027);
           } else {
             if (integerLocal16 <= ReflectionCheckRequest.rgbSpriteState0027.integerState0255) {
-              ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
+              ValidationStatus.bindSpriteRasterBuffer(true, ReflectionCheckRequest.rgbSpriteState0027);
               SoftwareRaster.clearRaster();
             } else {
               ReflectionCheckRequest.rgbSpriteState0027 = new RgbSprite(integerLocal15, integerLocal16);
-              ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
+              ValidationStatus.bindSpriteRasterBuffer(true, ReflectionCheckRequest.rgbSpriteState0027);
             }
           }
         }

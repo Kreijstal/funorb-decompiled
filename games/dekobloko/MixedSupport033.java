@@ -126,7 +126,7 @@ final class MixedSupport033 extends HashNode {
         if (booleanArgument8) {
           integerLocal14 = 0;
           integerLocal15 = LoginCredentials.tutorialTips.length;
-          if (MixedSupport035.computeBoolean0502(0, 10040319, MixedSupport088.integerArrayState0172)) {
+          if (TileSpriteAssets.computeBoolean0502(0, 10040319, MixedSupport088.integerArrayState0172)) {
             integerLocal14 += 2;
             integerLocal15 -= 2;
           }

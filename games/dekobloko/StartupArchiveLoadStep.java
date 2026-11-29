@@ -50,8 +50,8 @@ final class StartupArchiveLoadStep {
             stringLocal2 = NodeHashTableIterator.substituteIndexedPlaceholders(85, stringArrayState0028[1], new String[]{Integer.toString(DropTargetWidgetContainer.integerState0319 + 1), Integer.toString(8)});
           }
         }
-        MixedSupport042.performAction0537(integerLocal1 + 454, 256, 16777215, stringLocal2, -(1023 & LobbyAssetsAndLogoEffects.integerState0053) - 382, SceneWidget.renderingSupport009State0007);
-        MixedSupport042.performAction0537(integerLocal1 + 454, 256, 16777215, stringLocal2, -(LobbyAssetsAndLogoEffects.integerState0053 & 1023) + 642, SceneWidget.renderingSupport009State0007);
+        UiTextAndColourSupport.drawOutlinedText(integerLocal1 + 454, 256, 16777215, stringLocal2, -(1023 & LobbyAssetsAndLogoEffects.integerState0053) - 382, SceneWidget.renderingSupport009State0007);
+        UiTextAndColourSupport.drawOutlinedText(integerLocal1 + 454, 256, 16777215, stringLocal2, -(LobbyAssetsAndLogoEffects.integerState0053 & 1023) + 642, SceneWidget.renderingSupport009State0007);
     }
 
     final static void performAction1209(int integerArgument1) {

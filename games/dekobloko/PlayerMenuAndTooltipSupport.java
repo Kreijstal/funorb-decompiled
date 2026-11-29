@@ -36,13 +36,13 @@ final class PlayerMenuAndTooltipSupport {
     final static void performAction1529(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         int integerLocal1 = MixedSupport081.integerArrayState0153[PlayerNameAvailabilityValidator.integerState0354];
         int integerLocal2 = MixedSupport081.integerArrayState0153[(PlayerNameAvailabilityValidator.integerState0354 + 1) % MixedSupport081.integerArrayState0153.length];
-        int integerLocal3 = MixedSupport042.computeInteger0536(integerLocal2, LoginCredentials.integerState0348, integerArgument4, integerLocal1, 110);
+        int integerLocal3 = UiTextAndColourSupport.computeInteger0536(integerLocal2, LoginCredentials.integerState0348, integerArgument4, integerLocal1, 110);
         int integerLocal4 = LevelProgressStateRequest.integerArrayState0201[PlayerNameAvailabilityValidator.integerState0354];
         if (integerArgument2 >= -35) {
           PlayerMenuAndTooltipSupport.resetStaticState((byte) 86);
         }
         int integerLocal5 = LevelProgressStateRequest.integerArrayState0201[(PlayerNameAvailabilityValidator.integerState0354 + 1) % MixedSupport081.integerArrayState0153.length];
-        int integerLocal6 = MixedSupport042.computeInteger0536(integerLocal5, LoginCredentials.integerState0348, integerArgument4, integerLocal4, 114);
+        int integerLocal6 = UiTextAndColourSupport.computeInteger0536(integerLocal5, LoginCredentials.integerState0348, integerArgument4, integerLocal4, 114);
         SoftwareRaster.fillRectangleVerticalGradient(integerArgument3, integerArgument1, 640, 480, integerLocal3, integerLocal6);
     }
 

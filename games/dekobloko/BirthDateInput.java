@@ -103,7 +103,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           RichTextLayout.sceneWidgetState0020.setBoundsAndResetScroll(42 + MixedSupport139.integerState0855, 0, ComponentContainer.integerState0377 - integerArgument2, 18, -40 + (-2 + AnimatedTextPopup.sceneWidgetState0056.integerState0896 - MixedSupport139.integerState0855));
           ValidationStatus.sceneWidgetPart008State0006.setScrollPaneBounds(6, ComponentContainer.integerState0377 + 22, MixedSupport139.integerState0855, 0, -2 + (-ComponentContainer.integerState0377 + AnimatedTextPopup.sceneWidgetState0056.integerState0915) - 20, AnimatedTextPopup.sceneWidgetState0056.integerState0896, 2);
           ComponentDecorator.sceneWidgetState0078.setBoundsAndResetScroll(IsaacRandom.sceneWidgetState0023.integerState0896, 0, -40 + IsaacRandom.sceneWidgetState0023.integerState0915, 40, 0);
-          MixedSupport042.sceneWidgetState0033.setBoundsAndResetScroll(AsyncUrlDownload.sceneWidgetState0093.integerState0896, 0, 0, 30, 0);
+          UiTextAndColourSupport.sceneWidgetState0033.setBoundsAndResetScroll(AsyncUrlDownload.sceneWidgetState0093.integerState0896, 0, 0, 30, 0);
           QuickChatParameterKind.sceneWidgetState0102.setBoundsAndResetScroll(AsyncUrlDownload.sceneWidgetState0093.integerState0896, 0, 30, -2 + AsyncUrlDownload.sceneWidgetState0093.integerState0915 - 70, 0);
           integerLocal9 = MixedSupport063.integerState0336 + 3;
           if (MarkerSliderWidget.integerArrayState0014.length < 2) {

@@ -190,7 +190,7 @@ final class LabeledWidgetContainer extends ComponentDecorator {
             integerLocal20++;
           }
           QuickChatCategory.integerState0018 = (PcmResampler.integerState0344 + CachedArchiveSource.integerState0433 << 1) * AccountCreationResultPanel.mixedSupport116State0004.integerState0756;
-          MixedSupport035.integerState0219 = -(integerLocal18 >> 1) + (MixedSupport004.integerState0029 + integerLocal18);
+          TileSpriteAssets.integerState0219 = -(integerLocal18 >> 1) + (MixedSupport004.integerState0029 + integerLocal18);
           ArchiveIndex.integerState0021 = MixedSupport004.integerState0029 - (integerLocal18 >> 1);
           for (integerLocal21 = 0; integerLocal21 < AlphaWidgetContainer.stringArrayState0012.length; integerLocal21++) {
             stackIntegerLocal5 = QuickChatCategory.integerState0018;
@@ -247,7 +247,7 @@ final class LabeledWidgetContainer extends ComponentDecorator {
           for (integerLocal5 = 0; integerLocal5 < integerLocal2; integerLocal5++) {
             integerArrayLocal4[integerLocal5] = GrowableIntArray.integerArrayState0152[PlayerBoardUpdateQueue.bitwiseAnd((int) byteArrayLocal3[integerLocal5], 255)];
           }
-          rgbSpriteArrayLocal7[integerLocal1] = new RgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal1], MixedSupport039.integerArrayState0047[integerLocal1], MixedSupport123.integerArrayState0208[integerLocal1], MixedSupport052.integerArrayState0054[integerLocal1], integerArrayLocal4);
+          rgbSpriteArrayLocal7[integerLocal1] = new RgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal1], MenuEffectsAndRankingRequests.integerArrayState0047[integerLocal1], MixedSupport123.integerArrayState0208[integerLocal1], MixedSupport052.integerArrayState0054[integerLocal1], integerArrayLocal4);
         }
         AppletSessionCookie.clearSpriteDecodeBuffers(126);
         if (booleanArgument1) {

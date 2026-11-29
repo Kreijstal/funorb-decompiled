@@ -90,12 +90,12 @@ final class CipherPacketBuffer extends PacketBuffer {
           if (integerArgument2 != -2093) {
             rgbSpriteState0061 = (RgbSprite) null;
           }
-          MixedSupport042.performAction0537(130, 256, 16694016, GrowableIntArray.stringState0339, integerArgument1 + 80, SceneWidget.renderingSupport009State0007);
+          UiTextAndColourSupport.drawOutlinedText(130, 256, 16694016, GrowableIntArray.stringState0339, integerArgument1 + 80, SceneWidget.renderingSupport009State0007);
           integerLocal3 = 140;
           integerLocal5 = 0;
           for (integerLocal1 = 0; integerLocal1 < 6; integerLocal1++) {
             integerLocal6 = 245 * (integerLocal1 % 2) + (80 + integerArgument1);
-            MixedSupport042.performAction0537(integerLocal3 + 14, 256, 16777215, SecondaryNodeHashTable.stringArrayArrayState0006[integerLocal1][0], integerLocal6, SceneWidget.renderingSupport009State0007);
+            UiTextAndColourSupport.drawOutlinedText(integerLocal3 + 14, 256, 16777215, SecondaryNodeHashTable.stringArrayArrayState0006[integerLocal1][0], integerLocal6, SceneWidget.renderingSupport009State0007);
             MixedSupport121.computeRgbSprite1601(true, integerLocal1).drawScaled(integerLocal6 + integerArgument1, 20 + integerLocal3, 18, 18);
             integerLocal7 = EmailDomainLabelValidator.drawOutlinedWrappedText(211, 0, integerLocal3 + 20, SecondaryNodeHashTable.stringArrayArrayState0006[integerLocal1][1], 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -128, 0, integerLocal6 + 24);
             if (integerLocal5 < integerLocal7) {

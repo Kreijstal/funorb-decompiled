@@ -50,10 +50,10 @@ final class MixedSupport062 {
         long longLocal1 = 0L;
         if (integerArgument1 == 4) {
           longLocal1 = System.currentTimeMillis();
-          if (!(MixedSupport065.longState0022 <= longLocal1)) {
-            MixedSupport101.longState0042 = MixedSupport101.longState0042 + (-longLocal1 + MixedSupport065.longState0022);
+          if (!(StartupFrameRenderer.longState0022 <= longLocal1)) {
+            MixedSupport101.longState0042 = MixedSupport101.longState0042 + (-longLocal1 + StartupFrameRenderer.longState0022);
           }
-          MixedSupport065.longState0022 = longLocal1;
+          StartupFrameRenderer.longState0022 = longLocal1;
           return MixedSupport101.longState0042 + longLocal1;
         }
         return -114L;

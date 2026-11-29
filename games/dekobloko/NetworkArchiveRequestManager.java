@@ -317,7 +317,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
             }
           }
           if (AccountDialogAndChatSupport.mixedSupport132State0010 == StandardContentDialog.mixedSupport132State0009 &&
-            MixedSupport039.pollInboundPacketPayload((byte) 117)) {
+            MenuEffectsAndRankingRequests.pollInboundPacketPayload((byte) 117)) {
             if (255 == HashNode.integerState0070) {
               stringLocal26 = LabeledWidgetContainer.cipherPacketBufferState0001.readNullableString(-16829);
               if (stringLocal26 != null) {

@@ -83,41 +83,41 @@ final class AccountTextUtilities {
 
     final static void performAction0327(int integerArgument1, boolean booleanArgument2) {
         int integerLocal1;
-        MixedSupport042.performAction0537(130, 256, 16694016, HighscoreTableRequest.stringState0302, 82 + integerArgument1, SceneWidget.renderingSupport009State0007);
+        UiTextAndColourSupport.drawOutlinedText(130, 256, 16694016, HighscoreTableRequest.stringState0302, 82 + integerArgument1, SceneWidget.renderingSupport009State0007);
         int integerLocal2 = 145;
-        MixedSupport035.rgbSpriteArrayArrayState0006[0][0].drawScaled(82 + integerArgument1, integerLocal2, 18, 18);
+        TileSpriteAssets.rgbSpriteArrayArrayState0006[0][0].drawScaled(82 + integerArgument1, integerLocal2, 18, 18);
         integerLocal2 = integerLocal2 + (EmailDomainLabelValidator.drawOutlinedWrappedText(188, 0, integerLocal2, NineSliceSprite.stringState0072, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -124, 0, 110 + integerArgument1) * 16 + 16);
-        MixedSupport035.rgbSpriteArrayArrayState0006[1][3].drawScaled(integerArgument1 + 82, integerLocal2, 18, 18);
+        TileSpriteAssets.rgbSpriteArrayArrayState0006[1][3].drawScaled(integerArgument1 + 82, integerLocal2, 18, 18);
         integerLocal2 = integerLocal2 + (16 + EmailDomainLabelValidator.drawOutlinedWrappedText(188, 0, integerLocal2, NanoFrameTimer.stringState0129, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -125, 0, 110 + integerArgument1) * 16);
         DisplayModeController.drawStackedTilePreview(integerLocal2, MixedSupport070.integerState0396, MixedSupport049.integerState0264, -115, 190 + integerArgument1, TextLineMetrics.integerState0534, 0);
         SoftwareRaster.drawVerticalLine(309 + integerArgument1, 117, 242, 263172);
         integerLocal1 = 116;
         SoftwareRaster.drawVerticalLine(integerArgument1 + 310, 117, 242, 6316128);
-        MixedSupport042.performAction0537(integerLocal1 + 14, 256, 16694016, MixedSupport129.stringState0559, 322 + integerArgument1, SceneWidget.renderingSupport009State0007);
+        UiTextAndColourSupport.drawOutlinedText(integerLocal1 + 14, 256, 16694016, MixedSupport129.stringState0559, 322 + integerArgument1, SceneWidget.renderingSupport009State0007);
         integerLocal1 += 29;
-        MixedSupport042.performAction0537(13 + integerLocal1, 256, 16777215, GameplayControls.stringArrayState0056[0], integerArgument1 + 322, DraggableWidgetContainer.renderingSupport009State0005);
+        UiTextAndColourSupport.drawOutlinedText(13 + integerLocal1, 256, 16777215, GameplayControls.stringArrayState0056[0], integerArgument1 + 322, DraggableWidgetContainer.renderingSupport009State0005);
         StandardContentDialog.rgbSpriteArrayState0021[0].draw(integerArgument1 + 480, integerLocal1 + 1);
         integerLocal1 += 18;
-        MixedSupport042.performAction0537(13 + integerLocal1, 256, 16777215, GameplayControls.stringArrayState0056[1], 322 + integerArgument1, DraggableWidgetContainer.renderingSupport009State0005);
+        UiTextAndColourSupport.drawOutlinedText(13 + integerLocal1, 256, 16777215, GameplayControls.stringArrayState0056[1], 322 + integerArgument1, DraggableWidgetContainer.renderingSupport009State0005);
         StandardContentDialog.rgbSpriteArrayState0021[1].draw(integerArgument1 + 480, integerLocal1 + 1);
         integerLocal1 += 34;
-        MixedSupport042.performAction0537(integerLocal1 + 13, 256, 16777215, GameplayControls.stringArrayState0056[2], integerArgument1 + 322, DraggableWidgetContainer.renderingSupport009State0005);
+        UiTextAndColourSupport.drawOutlinedText(integerLocal1 + 13, 256, 16777215, GameplayControls.stringArrayState0056[2], integerArgument1 + 322, DraggableWidgetContainer.renderingSupport009State0005);
         StandardContentDialog.rgbSpriteArrayState0021[3].draw(480 + integerArgument1, integerLocal1 + 1);
         integerLocal1 += 18;
-        MixedSupport042.performAction0537(integerLocal1 + 13, 256, 16777215, GameplayControls.stringArrayState0056[3], integerArgument1 + 322, DraggableWidgetContainer.renderingSupport009State0005);
+        UiTextAndColourSupport.drawOutlinedText(integerLocal1 + 13, 256, 16777215, GameplayControls.stringArrayState0056[3], integerArgument1 + 322, DraggableWidgetContainer.renderingSupport009State0005);
         StandardContentDialog.rgbSpriteArrayState0021[4].draw(integerArgument1 + 480, integerLocal1 + 1);
         MixedSupport029.drawOutlinedCenteredText(16777215, 506 + integerArgument1, GameplayControls.stringArrayState0056[4], integerLocal1 + 13, (byte) 75, DraggableWidgetContainer.renderingSupport009State0005);
         StandardContentDialog.rgbSpriteArrayState0021[2].draw(516 + integerArgument1, integerLocal1 + 1);
         integerLocal1 += 34;
-        MixedSupport042.performAction0537(integerLocal1 + 13, 256, 16777215, GameplayControls.stringArrayState0056[5], 322 + integerArgument1, DraggableWidgetContainer.renderingSupport009State0005);
+        UiTextAndColourSupport.drawOutlinedText(integerLocal1 + 13, 256, 16777215, GameplayControls.stringArrayState0056[5], 322 + integerArgument1, DraggableWidgetContainer.renderingSupport009State0005);
         if (!booleanArgument2) {
           return;
         }
         StandardContentDialog.rgbSpriteArrayState0021[5].draw(integerArgument1 + 480, integerLocal1 + 1);
         integerLocal1 += 34;
-        MixedSupport042.performAction0537(14 + integerLocal1, 256, 16694016, HighscoreTableRequest.stringState0303, integerArgument1 + 322, SceneWidget.renderingSupport009State0007);
+        UiTextAndColourSupport.drawOutlinedText(14 + integerLocal1, 256, 16694016, HighscoreTableRequest.stringState0303, integerArgument1 + 322, SceneWidget.renderingSupport009State0007);
         integerLocal1 += 29;
-        MixedSupport042.performAction0537(13 + integerLocal1, 256, 16777215, GameplayControls.stringArrayState0056[6], 322 + integerArgument1, DraggableWidgetContainer.renderingSupport009State0005);
+        UiTextAndColourSupport.drawOutlinedText(13 + integerLocal1, 256, 16777215, GameplayControls.stringArrayState0056[6], 322 + integerArgument1, DraggableWidgetContainer.renderingSupport009State0005);
         StandardContentDialog.rgbSpriteArrayState0021[6].draw(480 + integerArgument1, 1 + integerLocal1);
     }
 

@@ -61,7 +61,7 @@ final class MixedSupport049 {
         integerState0262 = -12;
     }
 
-    final static void performAction0587(int integerArgument1, int integerArgument2, int integerArgument3, PacketBuffer packetBufferArgument4, int integerArgument5) {
+    final static void writeServerHandshakeHeader(int integerArgument1, int integerArgument2, int integerArgument3, PacketBuffer packetBufferArgument4, int integerArgument5) {
         try {
           packetBufferArgument4.writeByte(true, 12);
           packetBufferArgument4.writeShort(-1, integerArgument3);

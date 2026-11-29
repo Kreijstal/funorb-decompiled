@@ -155,7 +155,7 @@ final class MultiplayerRankingTable extends HashNode {
               sceneWidgetPart012Local26.sceneWidgetState0123 = new SceneWidget(0L, StrongObjectCacheEntry.sceneWidgetState0125);
               sceneWidgetPart012Local26.addChild(sceneWidgetPart012Local26.sceneWidgetState0123, -16834);
               sceneWidgetPart012Local26.markChildTreeForDrawStateRefresh(-117);
-              sceneWidgetPart012Local26.sceneWidgetState0124 = new SceneWidget(0L, MixedSupport078.sceneWidgetState0076);
+              sceneWidgetPart012Local26.sceneWidgetState0124 = new SceneWidget(0L, AnimatedMenuBackground.sceneWidgetState0076);
               sceneWidgetPart012Local26.addChild(sceneWidgetPart012Local26.sceneWidgetState0124, integerArgument2 + 505);
               sceneWidgetPart012Local26.sceneWidgetState0120 = new SceneWidget(0L, ProgressMessageDialog.sceneWidgetState0042);
               sceneWidgetPart012Local26.addChild(sceneWidgetPart012Local26.sceneWidgetState0120, -16834);
@@ -308,7 +308,7 @@ final class MultiplayerRankingTable extends HashNode {
                 if (0 != sceneWidgetPart012Local26.sceneWidgetState0120.integerState0891) {
                   MixedSupport083.performAction1089(true, sceneWidgetPart012Local26.longState0048, integerArgument3);
                 } else {
-                  MixedSupport042.performAction0538(0, sceneWidgetPart012Local26, sceneWidgetPart008Argument4, LoginPanel.integerState0276, 0, integerArgument2 ^ 17358, TextLineMetrics.integerState0535);
+                  UiTextAndColourSupport.performAction0538(0, sceneWidgetPart012Local26, sceneWidgetPart008Argument4, LoginPanel.integerState0276, 0, integerArgument2 ^ 17358, TextLineMetrics.integerState0535);
                 }
               } else {
                 MixedSupport013.performAction0172(sceneWidgetPart012Local26.longState0048, integerArgument3, (byte) -84);
@@ -454,7 +454,7 @@ final class MultiplayerRankingTable extends HashNode {
                 if (ValidationStatus.sceneWidgetPart008State0006 == sceneWidgetPart008Argument4 &&
                   !QuickChatMenu.computeBoolean0716(true)) {
                   stringLocal44 = AccountValidationResult.sceneWidgetPart013State0001.stringState0585;
-                  objectLocal55 = (String) (objectLocal55) + "<br>" + NodeHashTableIterator.substituteIndexedPlaceholders(116, MixedSupport065.stringState0279, new String[]{stringLocal44});
+                  objectLocal55 = (String) (objectLocal55) + "<br>" + NodeHashTableIterator.substituteIndexedPlaceholders(116, StartupFrameRenderer.stringState0279, new String[]{stringLocal44});
                 }
                 PlayerMenuAndTooltipSupport.stringState0515 = (String) (objectLocal55);
               }

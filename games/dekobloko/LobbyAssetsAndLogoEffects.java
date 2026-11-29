@@ -16,11 +16,11 @@ final class LobbyAssetsAndLogoEffects {
         int integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           rgbSpriteLocal1 = new RgbSprite(540, 140);
-          ValidationStatus.performAction1570(booleanArgument1, rgbSpriteLocal1);
+          ValidationStatus.bindSpriteRasterBuffer(booleanArgument1, rgbSpriteLocal1);
           RasterViewport.syncRasterClip();
           SoftwareRaster.clearRaster();
           StartupLogoAndNoticeState.integerState0250 = 0;
-          GameplayControls.performAction1748(0);
+          GameplayControls.drawStartupLogoMeshes(0);
           rgbSpriteLocal2 = rgbSpriteLocal1.copy();
           for (integerLocal3 = 0; 15 > integerLocal3; integerLocal3++) {
             rgbSpriteLocal2.drawSilhouette(-2, -2, 16777215);
@@ -155,7 +155,7 @@ final class LobbyAssetsAndLogoEffects {
           TranslatedUiText.sceneWidgetState0086 = new SceneWidget(0L, sceneWidgetLocal28);
           TranslatedUiText.sceneWidgetState0086.rgbSpriteArrayState0033 = TileSpriteRenderer.useFullSpriteBounds((byte) 116, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "heading"));
           QuickChatAndWidgetSupport.sceneWidgetState0146 = new SceneWidget(0L, (SceneWidget) null);
-          QuickChatAndWidgetSupport.sceneWidgetState0146.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(false, 120, false, 8421504, 4210752, -26198);
+          QuickChatAndWidgetSupport.sceneWidgetState0146.rgbSpriteArrayState0033 = WhirlpoolHasher.createGradientPanelSprites(false, 120, false, 8421504, 4210752, -26198);
           ProxyAuthenticationRequiredException.sceneWidgetState0017 = new SceneWidget(0L, (SceneWidget) null);
           ProxyAuthenticationRequiredException.sceneWidgetState0017.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(1, -20982, 3, 114, 6316128, 6316128);
           MixedSupport005.sceneWidgetState0002 = new SceneWidget(0L, (SceneWidget) null);
@@ -169,16 +169,16 @@ final class LobbyAssetsAndLogoEffects {
           FullscreenStatusDialog.sceneWidgetState0053.rgbSpriteState0070 = DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument2, "closebutton", "lobby", 8192);
           FullscreenStatusDialog.sceneWidgetState0053.rgbSpriteState0067 = DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument2, "closebutton_mouseover", "lobby", 8192);
           ArchiveContainerDecoder.sceneWidgetState0051 = new SceneWidget(0L, sceneWidgetLocal28);
-          ArchiveContainerDecoder.sceneWidgetState0051.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(true, 40, true, 3815994, 2039583, -26198);
-          MixedSupport039.sceneWidgetState0029 = new SceneWidget(0L, sceneWidgetLocal30);
-          MixedSupport039.sceneWidgetState0029.integerState0893 = 2;
-          MixedSupport039.sceneWidgetState0029.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(false, 30, true, 3815994, 2039583, -26198);
+          ArchiveContainerDecoder.sceneWidgetState0051.rgbSpriteArrayState0033 = WhirlpoolHasher.createGradientPanelSprites(true, 40, true, 3815994, 2039583, -26198);
+          MenuEffectsAndRankingRequests.sceneWidgetState0029 = new SceneWidget(0L, sceneWidgetLocal30);
+          MenuEffectsAndRankingRequests.sceneWidgetState0029.integerState0893 = 2;
+          MenuEffectsAndRankingRequests.sceneWidgetState0029.rgbSpriteArrayState0033 = WhirlpoolHasher.createGradientPanelSprites(false, 30, true, 3815994, 2039583, -26198);
           ModalDialog.sceneWidgetState0008 = new SceneWidget(0L, sceneWidgetLocal30);
           ModalDialog.sceneWidgetState0008.integerState0893 = 2;
-          ModalDialog.sceneWidgetState0008.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(false, 30, false, 3815994, 2039583, -26198);
+          ModalDialog.sceneWidgetState0008.rgbSpriteArrayState0033 = WhirlpoolHasher.createGradientPanelSprites(false, 30, false, 3815994, 2039583, -26198);
           ArchiveNetworkClient.sceneWidgetState0018 = new SceneWidget(0L, sceneWidgetLocal30);
           ArchiveNetworkClient.sceneWidgetState0018.integerState0893 = 2;
-          ArchiveNetworkClient.sceneWidgetState0018.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(true, 30, false, 3815994, 2039583, -26198);
+          ArchiveNetworkClient.sceneWidgetState0018.rgbSpriteArrayState0033 = WhirlpoolHasher.createGradientPanelSprites(true, 30, false, 3815994, 2039583, -26198);
           StrongObjectCacheEntry.sceneWidgetState0125 = new SceneWidget(0L, (SceneWidget) null);
           StrongObjectCacheEntry.sceneWidgetState0125.bitmapFontState0020 = (BitmapFont) ((Object) MixedSupport121.renderingSupport009State0006);
           StrongObjectCacheEntry.sceneWidgetState0125.integerState0908 = ComponentContainer.integerState0377;
@@ -195,10 +195,10 @@ final class LobbyAssetsAndLogoEffects {
           sceneWidgetLocal35.integerState0910 = 16777215;
           sceneWidgetLocal35.bitmapFontState0020 = (BitmapFont) ((Object) renderingSupport009Local27);
           ClientPlatformUtilities.sceneWidgetState0028 = new SceneWidget(0L, StrongObjectCacheEntry.sceneWidgetState0125);
-          ClientPlatformUtilities.sceneWidgetState0028.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(booleanArgument1, 16, false, 2236962, 2236962, -26198);
+          ClientPlatformUtilities.sceneWidgetState0028.rgbSpriteArrayState0033 = WhirlpoolHasher.createGradientPanelSprites(booleanArgument1, 16, false, 2236962, 2236962, -26198);
           ClientPlatformUtilities.sceneWidgetState0028.integerState0893 = 2;
           HighscorePlayerNameEntry.sceneWidgetState0110 = new SceneWidget(0L, StrongObjectCacheEntry.sceneWidgetState0125);
-          HighscorePlayerNameEntry.sceneWidgetState0110.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(false, 16, false, 1513239, 1513239, -26198);
+          HighscorePlayerNameEntry.sceneWidgetState0110.rgbSpriteArrayState0033 = WhirlpoolHasher.createGradientPanelSprites(false, 16, false, 1513239, 1513239, -26198);
           HighscorePlayerNameEntry.sceneWidgetState0110.integerState0893 = 2;
           ClientPlatformUtilities.sceneWidgetState0027 = new SceneWidget(0L, ClientPlatformUtilities.sceneWidgetState0028);
           ClientPlatformUtilities.sceneWidgetState0027.inheritDefinedStyleProperties(-118, NameSuggestionsPanel.sceneWidgetState0019);
@@ -222,8 +222,8 @@ final class LobbyAssetsAndLogoEffects {
           GameMenuOption.sceneWidgetState0022.rgbSpriteArrayState0033 = TileSpriteRenderer.useFullSpriteBounds((byte) 125, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "tab_inactive"));
           GameMenuOption.sceneWidgetState0022.rgbSpriteArrayState0035 = TileSpriteRenderer.useFullSpriteBounds((byte) 126, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "tab_mouseover"));
           GameMenuOption.sceneWidgetState0022.rgbSpriteArrayState0032 = rgbSpriteArrayLocal34;
-          MixedSupport035.sceneWidgetState0026 = new SceneWidget(0L, (SceneWidget) null);
-          MixedSupport035.sceneWidgetState0026.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(-1, -20982, 3, 206, 1127256, 1856141);
+          TileSpriteAssets.sceneWidgetState0026 = new SceneWidget(0L, (SceneWidget) null);
+          TileSpriteAssets.sceneWidgetState0026.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(-1, -20982, 3, 206, 1127256, 1856141);
           DelayedInboundPacket.sceneWidgetState0005 = new SceneWidget(0L, (SceneWidget) null);
           DelayedInboundPacket.sceneWidgetState0005.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(-1, -20982, 3, 290, 6052956, 11579568);
           ContactListState.sceneWidgetState0015 = new SceneWidget(0L, sceneWidgetLocal35);
@@ -239,7 +239,7 @@ final class LobbyAssetsAndLogoEffects {
           ComponentDecorator.sceneWidgetState0077.integerState0901 = 1;
           ComponentDecorator.sceneWidgetState0077.integerState0902 = 1;
           ComponentDecorator.sceneWidgetState0077.integerState0884 = 1;
-          MixedSupport078.sceneWidgetState0076 = new SceneWidget(0L, ComponentDecorator.sceneWidgetState0077);
+          AnimatedMenuBackground.sceneWidgetState0076 = new SceneWidget(0L, ComponentDecorator.sceneWidgetState0077);
           ProgressMessageDialog.sceneWidgetState0042 = new SceneWidget(0L, ComponentDecorator.sceneWidgetState0077);
           LobbyGameContextSupport.sceneWidgetState0047 = new SceneWidget(0L, ContactListState.sceneWidgetState0015);
           AsyncUrlDownload.sceneWidgetState0094 = new SceneWidget(0L, ComponentDecorator.sceneWidgetState0077);
@@ -258,9 +258,9 @@ final class LobbyAssetsAndLogoEffects {
           ContactListState.sceneWidgetState0015.rgbSpriteArrayState0035 = TileSpriteRenderer.useFullSpriteBounds((byte) 114, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "bigbutton_mouseover"));
           ContactListState.sceneWidgetState0015.rgbSpriteArrayState0036 = TileSpriteRenderer.useFullSpriteBounds((byte) 123, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "bigbutton_mouseheld"));
           ContactListState.sceneWidgetState0015.rgbSpriteArrayState0034 = TileSpriteRenderer.useFullSpriteBounds((byte) 121, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "bigbutton_disabled"));
-          MixedSupport078.sceneWidgetState0076.rgbSpriteArrayState0033 = TileSpriteRenderer.useFullSpriteBounds((byte) 125, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "greenbutton"));
-          MixedSupport078.sceneWidgetState0076.rgbSpriteArrayState0035 = TileSpriteRenderer.useFullSpriteBounds((byte) 114, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "greenbutton_mouseover"));
-          MixedSupport078.sceneWidgetState0076.rgbSpriteArrayState0036 = TileSpriteRenderer.useFullSpriteBounds((byte) 123, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "greenbutton_mouseheld"));
+          AnimatedMenuBackground.sceneWidgetState0076.rgbSpriteArrayState0033 = TileSpriteRenderer.useFullSpriteBounds((byte) 125, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "greenbutton"));
+          AnimatedMenuBackground.sceneWidgetState0076.rgbSpriteArrayState0035 = TileSpriteRenderer.useFullSpriteBounds((byte) 114, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "greenbutton_mouseover"));
+          AnimatedMenuBackground.sceneWidgetState0076.rgbSpriteArrayState0036 = TileSpriteRenderer.useFullSpriteBounds((byte) 123, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "greenbutton_mouseheld"));
           ProgressMessageDialog.sceneWidgetState0042.rgbSpriteArrayState0033 = TileSpriteRenderer.useFullSpriteBounds((byte) 113, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "redbutton"));
           ProgressMessageDialog.sceneWidgetState0042.rgbSpriteArrayState0035 = TileSpriteRenderer.useFullSpriteBounds((byte) 113, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "redbutton_mouseover"));
           ProgressMessageDialog.sceneWidgetState0042.rgbSpriteArrayState0036 = TileSpriteRenderer.useFullSpriteBounds((byte) 123, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "redbutton_mouseheld"));
@@ -287,10 +287,10 @@ final class LobbyAssetsAndLogoEffects {
           rgbSpriteArrayLocal37 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "checkbox");
           DialWidgetPainter.sceneWidgetPart003State0001 = new LabeledCheckboxWidget(0L, rgbSpriteArrayLocal37[1], rgbSpriteArrayLocal37[0], 1, NameSuggestionsPanel.sceneWidgetState0019, (String) null);
           TextLayout.sceneWidgetState0011 = new SceneWidget(0L, (SceneWidget) null);
-          TextLayout.sceneWidgetState0011.rgbSpriteArrayState0033 = NodeDeque.computeRgbSpriteArray1736(DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument2, "slideregion", "lobby", 8192), 32169);
-          TextLayout.sceneWidgetState0011.rgbSpriteArrayState0035 = NodeDeque.computeRgbSpriteArray1736(DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument2, "slideregion_mouseover", "lobby", 8192), 32169);
-          TextLayout.sceneWidgetState0011.rgbSpriteArrayState0036 = NodeDeque.computeRgbSpriteArray1736(DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument2, "slideregion_mouseheld", "lobby", 8192), 32169);
-          TextLayout.sceneWidgetState0011.rgbSpriteArrayState0034 = NodeDeque.computeRgbSpriteArray1736(DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument2, "slideregion_disabled", "lobby", 8192), 32169);
+          TextLayout.sceneWidgetState0011.rgbSpriteArrayState0033 = NodeDeque.createSingleTileFrameSprites(DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument2, "slideregion", "lobby", 8192), 32169);
+          TextLayout.sceneWidgetState0011.rgbSpriteArrayState0035 = NodeDeque.createSingleTileFrameSprites(DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument2, "slideregion_mouseover", "lobby", 8192), 32169);
+          TextLayout.sceneWidgetState0011.rgbSpriteArrayState0036 = NodeDeque.createSingleTileFrameSprites(DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument2, "slideregion_mouseheld", "lobby", 8192), 32169);
+          TextLayout.sceneWidgetState0011.rgbSpriteArrayState0034 = NodeDeque.createSingleTileFrameSprites(DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument2, "slideregion_disabled", "lobby", 8192), 32169);
           IntrusiveNodeHashTable.sceneWidgetState0088 = new SceneWidget(0L, (SceneWidget) null);
           IntrusiveNodeHashTable.sceneWidgetState0088.rgbSpriteArrayState0033 = TileSpriteRenderer.useFullSpriteBounds((byte) 122, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "dragbar"));
           IntrusiveNodeHashTable.sceneWidgetState0088.rgbSpriteArrayState0035 = TileSpriteRenderer.useFullSpriteBounds((byte) 118, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "dragbar_mouseover"));

@@ -296,7 +296,7 @@ class UiComponent extends HashNode {
 
     final static void initializeArchiveNetwork(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, String stringArgument6, PlatformService platformServiceArgument7, int integerArgument8, int integerArgument9) {
         StartupArchiveLoadQueue.integerState0099 = integerArgument5;
-        MixedSupport039.integerState0233 = integerArgument3;
+        MenuEffectsAndRankingRequests.integerState0233 = integerArgument3;
         ModalDialog.platformServiceState0001 = platformServiceArgument7;
         ChatHistorySupport.integerState0265 = integerArgument1;
         MenuBackgroundState.integerState0278 = integerArgument9;

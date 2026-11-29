@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport065 {
+final class StartupFrameRenderer {
     static String stringState0278;
     static GzipDecompressor gzipDecompressorState0001;
     static int integerState0347;
@@ -10,7 +10,7 @@ final class MixedSupport065 {
     static long longState0022;
     static SceneWidget sceneWidgetState0067;
 
-    final static void performAction0786(java.awt.Canvas canvasArgument1, boolean booleanArgument2, int integerArgument3) {
+    final static void drawStartupFrame(java.awt.Canvas canvasArgument1, boolean booleanArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -24,13 +24,13 @@ final class MixedSupport065 {
             if (!CheckboxWidget.hasStartupLogoIntroElapsed(480)) {
               SoftwareRaster.clearRaster();
               GameSession.drawStartupLogoAnimation(240, 320, integerArgument3 ^ -21986);
-              BirthDateChatEnableForm.performAction1045(1, 0, 0, canvasArgument1);
+              BirthDateChatEnableForm.drawFramebufferToCanvas(1, 0, 0, canvasArgument1);
             } else {
               if (MixedSupport052.integerState0269 != 0) {
-                DisplayNameSelectionPanel.performAction0319(true, canvasArgument1);
+                DisplayNameSelectionPanel.drawClientStartupOverlay(true, canvasArgument1);
               } else {
                 MixedSupport127.performAction1631(false, booleanArgument2, 78);
-                BirthDateChatEnableForm.performAction1045(1, 0, 0, canvasArgument1);
+                BirthDateChatEnableForm.drawFramebufferToCanvas(1, 0, 0, canvasArgument1);
               }
             }
           } else {
@@ -39,12 +39,12 @@ final class MixedSupport065 {
               integerLocal1 = 1;
               AccountValidationResult.booleanState0016 = false;
             }
-            DelayedInboundPacket.drawStartupProgressBar(DisplayNameSelectionPanel.computeInteger0320(true), integerLocal1 != 0, 6, TextLayout.computeString0231(-11777), MixedSupport035.colorState0001);
+            DelayedInboundPacket.drawStartupProgressBar(DisplayNameSelectionPanel.getStartupLoadingPercentage(true), integerLocal1 != 0, 6, TextLayout.getStartupLoadingStatusText(-11777), TileSpriteAssets.colorState0001);
           }
           if (integerArgument3 == -6351) {
             return;
           }
-          MixedSupport065.clearStaticReferences(-78);
+          StartupFrameRenderer.clearStaticReferences(-78);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal6 = caughtParameterLocal8;

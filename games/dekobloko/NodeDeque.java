@@ -150,7 +150,7 @@ final class NodeDeque {
           ReturnedShapeUpdate.integerState0883 = 0;
           if (!booleanArgument1) {
             rgbSpriteLocal3 = (RgbSprite) null;
-            NodeDeque.computeRgbSpriteArray1736((RgbSprite) null, -91);
+            NodeDeque.createSingleTileFrameSprites((RgbSprite) null, -91);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
@@ -182,7 +182,7 @@ final class NodeDeque {
         integerArrayState0250 = null;
     }
 
-    final static RgbSprite[] computeRgbSpriteArray1736(RgbSprite rgbSpriteArgument1, int integerArgument2) {
+    final static RgbSprite[] createSingleTileFrameSprites(RgbSprite rgbSpriteArgument1, int integerArgument2) {
         RgbSprite[] rgbSpriteArrayLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         RgbSprite[] rgbSpriteArrayLocal3 = null;

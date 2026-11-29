@@ -105,7 +105,7 @@ final class AbuseReportPanel extends SceneWidget {
                 integerLocal25 = integerLocal13 + integerLocal24;
                 for (integerLocal1 = integerLocal24; integerLocal1 < integerLocal25; integerLocal1++) {
                   integerLocal26 = 256 * (integerLocal1 - integerLocal13) / (integerLocal13 * integerLocal12);
-                  integerLocal27 = MixedSupport042.computeInteger0536(integerArgument2, integerLocal26, 256, integerArgument1, 124);
+                  integerLocal27 = UiTextAndColourSupport.computeInteger0536(integerArgument2, integerLocal26, 256, integerArgument1, 124);
                   for (integerLocal2 = integerLocal32; integerLocal33 > integerLocal2; integerLocal2++) {
                     rgbSpriteLocal19.integerArrayState0024[integerLocal2 + rgbSpriteLocal19.integerState0258 * integerLocal1] = LabeledWidgetContainer.bitwiseOr(-16777216, integerLocal27);
                   }

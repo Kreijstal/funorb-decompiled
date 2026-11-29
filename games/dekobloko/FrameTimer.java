@@ -14,7 +14,7 @@ abstract class FrameTimer {
 
     abstract long getDelayMillis(int integerArgument1);
 
-    final static void performAction0709(RgbSprite[] rgbSpriteArrayArgument1, BitmapFont bitmapFontArgument2, RgbSprite[] rgbSpriteArrayArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8, int integerArgument9, int integerArgument10, int integerArgument11, int integerArgument12, BitmapFont bitmapFontArgument13, RgbSprite[] rgbSpriteArrayArgument14, int integerArgument15, int integerArgument16, int integerArgument17, int integerArgument18, int integerArgument19, int integerArgument20) {
+    final static void configureInterfaceThemeFromFrameSprites(RgbSprite[] rgbSpriteArrayArgument1, BitmapFont bitmapFontArgument2, RgbSprite[] rgbSpriteArrayArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8, int integerArgument9, int integerArgument10, int integerArgument11, int integerArgument12, BitmapFont bitmapFontArgument13, RgbSprite[] rgbSpriteArrayArgument14, int integerArgument15, int integerArgument16, int integerArgument17, int integerArgument18, int integerArgument19, int integerArgument20) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -81,7 +81,7 @@ abstract class FrameTimer {
           return;
         }
         RgbSprite[] rgbSpriteArrayLocal1 = (RgbSprite[]) null;
-        FrameTimer.performAction0709((RgbSprite[]) null, (BitmapFont) null, (RgbSprite[]) null, 49, -127, -49, -3, 31, 17, -85, 4, 92, (BitmapFont) null, (RgbSprite[]) null, -45, 72, 26, 15, 123, 106);
+        FrameTimer.configureInterfaceThemeFromFrameSprites((RgbSprite[]) null, (BitmapFont) null, (RgbSprite[]) null, 49, -127, -49, -3, 31, 17, -85, 4, 92, (BitmapFont) null, (RgbSprite[]) null, -45, 72, 26, 15, 123, 106);
         sceneWidgetState0054 = null;
         rawSoundState0011 = null;
     }

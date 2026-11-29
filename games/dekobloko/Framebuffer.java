@@ -69,7 +69,7 @@ abstract class Framebuffer {
           GameMenuOption.integerState0177 = packetBufferLocal26.readUnsignedShort(3);
           AccountTextUtilities.booleanArrayState0004 = new boolean[GameMenuOption.integerState0177];
           HighscorePlayerNameEntry.integerArrayState0206 = new int[GameMenuOption.integerState0177];
-          MixedSupport039.integerArrayState0047 = new int[GameMenuOption.integerState0177];
+          MenuEffectsAndRankingRequests.integerArrayState0047 = new int[GameMenuOption.integerState0177];
           MixedSupport123.integerArrayState0208 = new int[GameMenuOption.integerState0177];
           MixedSupport052.integerArrayState0054 = new int[GameMenuOption.integerState0177];
           ChatHistoryAndReportState.byteArrayArrayState0007 = new byte[GameMenuOption.integerState0177][];
@@ -82,7 +82,7 @@ abstract class Framebuffer {
             HighscorePlayerNameEntry.integerArrayState0206[integerLocal13] = packetBufferLocal25.readUnsignedShort(QuickChatParameterKind.bitwiseXor((int) byteArgument1, -69));
           }
           for (integerLocal31 = 0; GameMenuOption.integerState0177 > integerLocal31; integerLocal31++) {
-            MixedSupport039.integerArrayState0047[integerLocal31] = packetBufferLocal26.readUnsignedShort(QuickChatParameterKind.bitwiseXor((int) byteArgument1, -69));
+            MenuEffectsAndRankingRequests.integerArrayState0047[integerLocal31] = packetBufferLocal26.readUnsignedShort(QuickChatParameterKind.bitwiseXor((int) byteArgument1, -69));
           }
           for (integerLocal32 = 0; integerLocal32 < GameMenuOption.integerState0177; integerLocal32++) {
             MixedSupport123.integerArrayState0208[integerLocal32] = packetBufferLocal26.readUnsignedShort(3);

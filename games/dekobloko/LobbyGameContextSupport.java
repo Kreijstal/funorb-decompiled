@@ -49,7 +49,7 @@ final class LobbyGameContextSupport extends HashNode {
               mixedSupport099Local14.sceneWidgetPart002State0002.addTextAction(stringLocal15, 15, integerArgument1 ^ 91);
             } else {
               mixedSupport099Local12 = SceneWidget.mixedSupport099State0001;
-              stringLocal13 = NodeHashTableIterator.substituteIndexedPlaceholders(94, MixedSupport035.stringState0166, new String[]{stringArgument4});
+              stringLocal13 = NodeHashTableIterator.substituteIndexedPlaceholders(94, TileSpriteAssets.stringState0166, new String[]{stringArgument4});
               mixedSupport099Local12.sceneWidgetPart002State0002.addTextAction(stringLocal13, 16, integerArgument1 + 87);
             }
           }

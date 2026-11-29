@@ -41,7 +41,7 @@ final class CheckboxWidget extends InteractiveComponent {
               SoftwareRaster.fillRectangle(0, 0, 640, 480, 0);
             }
           } else {
-            MixedSupport078.performAction0960(integerArgument5, integerArgument4, 0, true);
+            AnimatedMenuBackground.drawAnimatedMenuBackground(integerArgument5, integerArgument4, 0, true);
           }
           if (booleanArgument2) {
             ClientNoticeAndMenuFrameState.drawMenuBackgroundFrame(0, integerArgument5, -26, integerArgument4);
@@ -83,7 +83,7 @@ final class CheckboxWidget extends InteractiveComponent {
         try {
           mixedSupport020Local4 = (MultiplayerRankingTable) (ArrayWidgetContainer.nodeDequeState0022.beginBackward((byte) 113));
           while (mixedSupport020Local4 != null) {
-            MixedSupport039.performAction0525((byte) 104, mixedSupport020Local4, integerArgument2);
+            MenuEffectsAndRankingRequests.writeMultiplayerRankingRequest((byte) 104, mixedSupport020Local4, integerArgument2);
             mixedSupport020Local4 = (MultiplayerRankingTable) (ArrayWidgetContainer.nodeDequeState0022.nextBackward(true));
           }
           if (integerArgument1 == 640) {

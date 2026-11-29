@@ -38,7 +38,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         this.uiComponentPart021State0004.stringState0080 = AccountNameState.stringState0004;
         this.uiComponentPart021State0005.stringState0080 = MixedSupport145.stringState0609;
         this.uiComponentPart021State0006.stringState0080 = StrongObjectCacheEntry.stringState0547;
-        this.uiComponentPart021State0003.stringState0080 = MixedSupport035.stringState0165;
+        this.uiComponentPart021State0003.stringState0080 = TileSpriteAssets.stringState0165;
         this.uiComponentPart009State0001.stringState0080 = DialWidgetPainter.stringState0034;
         this.uiComponentPart021State0002.setFieldValidator(new PlayerNameAvailabilityValidator(this.uiComponentPart021State0002), -5362);
         this.uiComponentPart021State0007.setFieldValidator(new EmailFormatValidator(this.uiComponentPart021State0007), -5362);

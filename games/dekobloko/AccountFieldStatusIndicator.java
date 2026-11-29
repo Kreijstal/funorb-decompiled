@@ -122,11 +122,11 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
             if (this.rgbSpriteState0039 != null &&
               integerLocal14 <= this.rgbSpriteState0039.integerState0258 &&
               integerLocal15 <= this.rgbSpriteState0039.integerState0255) {
-              ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+              ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
               SoftwareRaster.clearRaster();
             } else {
               this.rgbSpriteState0039 = new RgbSprite(integerLocal14, integerLocal15);
-              ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+              ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
             }
             rgbSpriteLocal17.drawRotatedAbout(112, 144, rgbSpriteLocal17.integerState0254 << 4, rgbSpriteLocal17.integerState0260 << 4, -this.integerState0574 << 10, 4096);
             ByteStorage.performAction1060((byte) -5);
@@ -153,17 +153,17 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
           integerLocal48 = rgbSpriteLocal20.integerState0260 << 1;
           if (this.rgbSpriteState0039 == null) {
             this.rgbSpriteState0039 = new RgbSprite(integerLocal47, integerLocal48);
-            ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+            ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
           } else {
             if (integerLocal47 > this.rgbSpriteState0039.integerState0258) {
               this.rgbSpriteState0039 = new RgbSprite(integerLocal47, integerLocal48);
-              ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+              ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
             } else {
               if (integerLocal48 > this.rgbSpriteState0039.integerState0255) {
                 this.rgbSpriteState0039 = new RgbSprite(integerLocal47, integerLocal48);
-                ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+                ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
               } else {
-                ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+                ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
                 SoftwareRaster.clearRaster();
               }
             }
@@ -210,11 +210,11 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
             if (this.rgbSpriteState0039 != null &&
               integerLocal40 <= this.rgbSpriteState0039.integerState0258 &&
               integerLocal43 <= this.rgbSpriteState0039.integerState0255) {
-              ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+              ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
               SoftwareRaster.clearRaster();
             } else {
               this.rgbSpriteState0039 = new RgbSprite(integerLocal40, integerLocal43);
-              ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+              ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
             }
             rgbSpriteLocal23.drawRotatedAbout(112, 144, rgbSpriteLocal23.integerState0254 << 4, rgbSpriteLocal23.integerState0260 << 4, -this.integerState0574 << 10, 4096);
             ByteStorage.performAction1060((byte) -5);
@@ -241,17 +241,17 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
           integerLocal51 = rgbSpriteLocal26.integerState0260 << 1;
           if (this.rgbSpriteState0039 == null) {
             this.rgbSpriteState0039 = new RgbSprite(integerLocal50, integerLocal51);
-            ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+            ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
           } else {
             if (integerLocal50 > this.rgbSpriteState0039.integerState0258) {
               this.rgbSpriteState0039 = new RgbSprite(integerLocal50, integerLocal51);
-              ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+              ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
             } else {
               if (integerLocal51 > this.rgbSpriteState0039.integerState0255) {
                 this.rgbSpriteState0039 = new RgbSprite(integerLocal50, integerLocal51);
-                ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+                ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
               } else {
-                ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+                ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
                 SoftwareRaster.clearRaster();
               }
             }
@@ -288,18 +288,18 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
           integerLocal44 = rgbSpriteLocal32.integerState0260 << 1;
           if (this.rgbSpriteState0039 == null) {
             this.rgbSpriteState0039 = new RgbSprite(integerLocal41, integerLocal44);
-            ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+            ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
           } else {
             if (integerLocal41 > this.rgbSpriteState0039.integerState0258) {
               this.rgbSpriteState0039 = new RgbSprite(integerLocal41, integerLocal44);
-              ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+              ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
             } else {
               if (integerLocal44 <= this.rgbSpriteState0039.integerState0255) {
-                ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+                ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
                 SoftwareRaster.clearRaster();
               } else {
                 this.rgbSpriteState0039 = new RgbSprite(integerLocal41, integerLocal44);
-                ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+                ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
               }
             }
           }
@@ -331,18 +331,18 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
         integerLocal45 = rgbSpriteLocal29.integerState0260 << 1;
         if (this.rgbSpriteState0039 == null) {
           this.rgbSpriteState0039 = new RgbSprite(integerLocal42, integerLocal45);
-          ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+          ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
         } else {
           if (integerLocal42 > this.rgbSpriteState0039.integerState0258) {
             this.rgbSpriteState0039 = new RgbSprite(integerLocal42, integerLocal45);
-            ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+            ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
           } else {
             if (integerLocal45 <= this.rgbSpriteState0039.integerState0255) {
-              ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+              ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
               SoftwareRaster.clearRaster();
             } else {
               this.rgbSpriteState0039 = new RgbSprite(integerLocal42, integerLocal45);
-              ValidationStatus.performAction1570(true, this.rgbSpriteState0039);
+              ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0039);
             }
           }
         }

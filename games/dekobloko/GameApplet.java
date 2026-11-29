@@ -290,7 +290,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (longLocal3 != 0L &&
             longLocal3 < longLocal2) {
             integerLocal7 = (int)(-longLocal3 + longLocal2);
-            MixedSupport065.integerState0347 = (32000 + (integerLocal7 >> 1)) / integerLocal7;
+            StartupFrameRenderer.integerState0347 = (32000 + (integerLocal7 >> 1)) / integerLocal7;
           }
           if (booleanArgument1) {
             return;
@@ -614,7 +614,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     (stringLocal8.startsWith("1.6.0_"))) {
                     integerLocal11 = 6;
                     while (stringLocal8.length() > integerLocal11) {
-                      stackBooleanLocal1 = MixedSupport042.isAsciiDigit(stringLocal8.charAt(integerLocal11), (byte) 23);
+                      stackBooleanLocal1 = UiTextAndColourSupport.isAsciiDigit(stringLocal8.charAt(integerLocal11), (byte) 23);
                       if (integerLocal14 != 0) {
                         frameCompletedLocal17 = false;
                         break;

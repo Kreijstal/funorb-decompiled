@@ -15,14 +15,14 @@ final class MixedSupport027 {
           stringState0132 = null;
           return;
         }
-        MixedSupport027.performAction0389(91);
+        MixedSupport027.clearCachedLoadingImage(91);
         stringState0130 = null;
         rgbSpriteState0014 = null;
         stringState0132 = null;
     }
 
-    final static void performAction0389(int integerArgument1) {
-        MixedSupport078.imageState0002 = null;
+    final static void clearCachedLoadingImage(int integerArgument1) {
+        AnimatedMenuBackground.imageState0002 = null;
         SoftwareFramebuffer.fontState0001 = null;
         if (integerArgument1 != -8621) {
           stringState0130 = (String) null;

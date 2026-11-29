@@ -135,7 +135,7 @@ abstract class ObjectCacheEntry extends DualNode {
               LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
               QuickChatPhraseArchive.integerState0759 = integerArrayArgument1[CheckboxWidget.integerState0150];
             }
-            if (!MixedSupport039.pollInboundPacketPayload((byte) 116)) {
+            if (!MenuEffectsAndRankingRequests.pollInboundPacketPayload((byte) 116)) {
               return false;
             }
             if (MixedSupport126.integerState0792 == 0) {

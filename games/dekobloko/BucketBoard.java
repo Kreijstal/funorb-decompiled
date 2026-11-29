@@ -466,7 +466,7 @@ final class BucketBoard {
                 integerLocal27 = AbstractSprite.computeInteger0581(integerLocal23, 27935);
                 integerLocal28 = integerLocal27;
                 LoginPanel.integerState0275 = LoginPanel.integerState0275 + integerLocal28;
-                MixedSupport035.integerState0220 = MixedSupport035.integerState0220 + integerLocal28;
+                TileSpriteAssets.integerState0220 = TileSpriteAssets.integerState0220 + integerLocal28;
                 this.integerState0475 = this.integerState0475 + integerLocal27;
                 this.nodeDequeState0018.addFirst(new ScorePopup(false, this.getMarkedTileCenterX(0, integerLocal23, 81), this.getMarkedTileCenterY(true, integerLocal23, 0), integerLocal27, DefaultTextWidgetRenderer.integerArrayState0002, -1 + integerLocal23, 8 | 7 & integerLocal19, new String[]{" <times> ", Integer.toString(integerLocal23), " = <b>", Integer.toString(integerLocal27)}), 2777);
               } else {
@@ -476,10 +476,10 @@ final class BucketBoard {
                   this.integerState0464 = this.integerState0464 + integerLocal27;
                   integerLocal29 = integerLocal27;
                   LoginPanel.integerState0275 = LoginPanel.integerState0275 + integerLocal29;
-                  MixedSupport035.integerState0220 = MixedSupport035.integerState0220 + integerLocal29;
+                  TileSpriteAssets.integerState0220 = TileSpriteAssets.integerState0220 + integerLocal29;
                   this.integerState0475 = this.integerState0475 + integerLocal28;
                   integerLocal33 = integerLocal28;
-                  MixedSupport035.integerState0220 = MixedSupport035.integerState0220 + integerLocal33;
+                  TileSpriteAssets.integerState0220 = TileSpriteAssets.integerState0220 + integerLocal33;
                   LoginPanel.integerState0275 = LoginPanel.integerState0275 + integerLocal33;
                   if (0 < integerLocal28) {
                     this.nodeDequeState0018.addFirst(new ScorePopup(false, this.getMarkedTileCenterX(integerLocal26, integerLocal23, 65), this.getMarkedTileCenterY(true, integerLocal23, integerLocal26), integerLocal28, DefaultTextWidgetRenderer.integerArrayState0002, integerLocal23 - integerLocal26 - 1, 8 | 7 & integerLocal19, new String[]{" <times> ", Integer.toString(integerLocal23 - integerLocal26), " = <b>", Integer.toString(integerLocal28)}), 2777);
@@ -616,7 +616,7 @@ final class BucketBoard {
                 null != this.nodeDequeState0018) {
                 this.integerState0493 = this.integerState0493 + 5;
                 LoginPanel.integerState0275 = LoginPanel.integerState0275 + 5;
-                MixedSupport035.integerState0220 = MixedSupport035.integerState0220 + 5;
+                TileSpriteAssets.integerState0220 = TileSpriteAssets.integerState0220 + 5;
               }
               this.dropCountdown = 2;
             }
@@ -1319,7 +1319,7 @@ final class BucketBoard {
               if (null != this.nodeDequeState0018) {
                 integerLocal17 = MixedSupport062.computeInteger0733((byte) 126, integerLocal16);
                 integerLocal18 = integerLocal17;
-                MixedSupport035.integerState0220 = MixedSupport035.integerState0220 + integerLocal18;
+                TileSpriteAssets.integerState0220 = TileSpriteAssets.integerState0220 + integerLocal18;
                 LoginPanel.integerState0275 = LoginPanel.integerState0275 + integerLocal18;
                 this.integerState0488 = this.integerState0488 + integerLocal17;
                 if (0 < integerLocal17) {
@@ -1492,7 +1492,7 @@ final class BucketBoard {
                 integerLocal18 = AbstractSprite.computeInteger0581(integerLocal17, 27935);
                 integerLocal47 = integerLocal18;
                 LoginPanel.integerState0275 = LoginPanel.integerState0275 + integerLocal47;
-                MixedSupport035.integerState0220 = MixedSupport035.integerState0220 + integerLocal47;
+                TileSpriteAssets.integerState0220 = TileSpriteAssets.integerState0220 + integerLocal47;
                 this.integerState0475 = this.integerState0475 + integerLocal18;
                 this.nodeDequeState0018.addFirst(new ScorePopup(true, this.boardWidth * 128, this.boardWidth * -32, integerLocal18, AsyncUrlDownload.integerArrayState0176, -1 + MixedSupport051.countSetBits(integerLocal16, 63), 26, new String[]{" = <b>", Integer.toString(integerLocal18)}), 2777);
               }
@@ -1557,7 +1557,7 @@ final class BucketBoard {
               this.mixedSupport112State0001 != null) {
               this.integerState0450 = this.integerState0450 + this.mixedSupport112State0001.integerState0730;
               integerLocal16 = this.mixedSupport112State0001.integerState0730;
-              MixedSupport035.integerState0220 = MixedSupport035.integerState0220 + integerLocal16;
+              TileSpriteAssets.integerState0220 = TileSpriteAssets.integerState0220 + integerLocal16;
               LoginPanel.integerState0275 = LoginPanel.integerState0275 + integerLocal16;
               this.nodeDequeState0018.addFirst(this.mixedSupport112State0001, 2777);
               this.mixedSupport112State0001 = null;
@@ -1669,7 +1669,7 @@ final class BucketBoard {
           if (booleanArgument1) {
             for (integerLocal9 = this.livesRemaining; 3 > integerLocal9; integerLocal9++) {
               EditableTextField.integerState0716 = EditableTextField.integerState0716 + 30000;
-              MixedSupport039.integerState0232 = MixedSupport039.integerState0232 + 30000;
+              MenuEffectsAndRankingRequests.integerState0232 = MenuEffectsAndRankingRequests.integerState0232 + 30000;
             }
           }
           for (integerLocal13 = 0; this.boardHeight * this.boardWidth > integerLocal13; integerLocal13++) {
@@ -1786,7 +1786,7 @@ final class BucketBoard {
             this.settledCells[integerArgument2] = 268435456 + integerLocal1;
             if (this.nodeDequeState0018 != null) {
               LoginPanel.integerState0275 = LoginPanel.integerState0275 + 2000;
-              MixedSupport035.integerState0220 = MixedSupport035.integerState0220 + 2000;
+              TileSpriteAssets.integerState0220 = TileSpriteAssets.integerState0220 + 2000;
               this.integerState0494 = this.integerState0494 + 2000;
               this.nodeDequeState0018.addFirst(new ScorePopup(true, 128 + 256 * (integerArgument2 % this.boardWidth), integerArgument2 / this.boardWidth * 256 + 128, 2000, (int[]) null, 13684944, integerLocal1, new String[]{" = <b>", Integer.toString(2000)}), 2777);
             }
@@ -2053,7 +2053,7 @@ final class BucketBoard {
                 if ((24 & integerLocal6) == 16 &&
                   this.nodeDequeState0018 != null) {
                   this.integerState0466 = this.integerState0466 + 25;
-                  MixedSupport035.integerState0220 = MixedSupport035.integerState0220 + 25;
+                  TileSpriteAssets.integerState0220 = TileSpriteAssets.integerState0220 + 25;
                   LoginPanel.integerState0275 = LoginPanel.integerState0275 + 25;
                 }
                 if (8 == (24 & integerLocal6)) {
@@ -2070,12 +2070,12 @@ final class BucketBoard {
             if (integerLocal4 > this.integerState0446) {
               integerLocal4 = this.integerState0446;
             }
-            RenderingSupport003.performAction0571(this.integerState0458, integerLocal4, (byte) 127, MixedSupport039.rawSoundState0007);
+            RenderingSupport003.performAction0571(this.integerState0458, integerLocal4, (byte) 127, MenuEffectsAndRankingRequests.rawSoundState0007);
           }
         } else {
           this.livesRemaining = this.livesRemaining - 1;
           if (booleanArgument3) {
-            MixedSupport039.integerState0232 = MixedSupport039.integerState0232 + 30000;
+            MenuEffectsAndRankingRequests.integerState0232 = MenuEffectsAndRankingRequests.integerState0232 + 30000;
             EditableTextField.integerState0716 = EditableTextField.integerState0716 + 30000;
           }
           if (this.livesRemaining <= 0) {
@@ -2106,7 +2106,7 @@ final class BucketBoard {
                   this.settledCells[integerLocal4 + this.boardWidth * integerLocal6] = 32 + integerLocal5;
                   if (16 == (integerLocal5 & 24) &&
                     this.nodeDequeState0018 != null) {
-                    MixedSupport035.integerState0220 = MixedSupport035.integerState0220 + 25;
+                    TileSpriteAssets.integerState0220 = TileSpriteAssets.integerState0220 + 25;
                     LoginPanel.integerState0275 = LoginPanel.integerState0275 + 25;
                     this.integerState0466 = this.integerState0466 + 25;
                   }
@@ -2201,7 +2201,7 @@ final class BucketBoard {
           if (integerLocal4 > this.integerState0446) {
             integerLocal4 = this.integerState0446;
           }
-          RenderingSupport003.performAction0571(this.integerState0458, integerLocal4, (byte) 127, MixedSupport039.rawSoundState0007);
+          RenderingSupport003.performAction0571(this.integerState0458, integerLocal4, (byte) 127, MenuEffectsAndRankingRequests.rawSoundState0007);
         }
     }
 

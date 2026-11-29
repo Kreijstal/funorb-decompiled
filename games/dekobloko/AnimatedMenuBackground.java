@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport078 {
+final class AnimatedMenuBackground {
     static SceneWidget sceneWidgetState0076;
     static String stringState0334;
     static java.awt.Image imageState0002;
@@ -13,10 +13,10 @@ final class MixedSupport078 {
         sceneWidgetState0076 = null;
     }
 
-    final static void performAction0960(int integerArgument1, int integerArgument2, int integerArgument3, boolean booleanArgument4) {
+    final static void drawAnimatedMenuBackground(int integerArgument1, int integerArgument2, int integerArgument3, boolean booleanArgument4) {
         PlayerMenuAndTooltipSupport.performAction1529(integerArgument2, -67, integerArgument3, integerArgument1);
         EmailLoginCredentials.performAction1146(integerArgument3, -299374302, integerArgument1, integerArgument2);
-        MixedSupport039.performAction0527(integerArgument2, integerArgument1, booleanArgument4, integerArgument3);
+        MenuEffectsAndRankingRequests.drawMenuRadialParticles(integerArgument2, integerArgument1, booleanArgument4, integerArgument3);
         if (ComponentContainer.renderingSupport007State0006 != null) {
           StartupArchiveLoadStep.performAction1211(true);
         }

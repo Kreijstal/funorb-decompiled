@@ -17,7 +17,7 @@ final class AppletSessionCookie {
         TabbedPane.byteArrayArrayState0008 = (byte[][]) null;
         MixedSupport052.integerArrayState0054 = null;
         MixedSupport123.integerArrayState0208 = null;
-        MixedSupport039.integerArrayState0047 = null;
+        MenuEffectsAndRankingRequests.integerArrayState0047 = null;
         GrowableIntArray.integerArrayState0152 = null;
     }
 

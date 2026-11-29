@@ -191,7 +191,7 @@ final class DisplayMode {
           }
           if (VerticalScrollPane.booleanState0123 &&
             MarkerSliderPainter.booleanState0153) {
-            MixedSupport039.performAction0528((byte) -125);
+            MenuEffectsAndRankingRequests.performAction0528((byte) -125);
             return;
           }
           return;

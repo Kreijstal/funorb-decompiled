@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport039 {
+final class MenuEffectsAndRankingRequests {
     static String stringState0176;
     static int[] integerArrayState0047;
     static int integerState0232;
@@ -11,7 +11,7 @@ final class MixedSupport039 {
     static RawSound rawSoundState0007;
     static SceneWidget sceneWidgetState0030;
 
-    final static void performAction0527(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4) {
+    final static void drawMenuRadialParticles(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -63,11 +63,11 @@ final class MixedSupport039 {
     final static void performAction0528(byte byteArgument1) {
         LobbyListPane.performAction1467((byte) -115);
         if (byteArgument1 > -122) {
-          MixedSupport039.performAction0526(-67);
+          MenuEffectsAndRankingRequests.performAction0526(-67);
         }
     }
 
-    final static void performAction0525(byte byteArgument1, MultiplayerRankingTable mixedSupport020Argument2, int integerArgument3) {
+    final static void writeMultiplayerRankingRequest(byte byteArgument1, MultiplayerRankingTable mixedSupport020Argument2, int integerArgument3) {
         CipherPacketBuffer cipherPacketBufferLocal1 = null;
         try {
           cipherPacketBufferLocal1 = SocketFactory.cipherPacketBufferState0002;

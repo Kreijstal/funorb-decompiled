@@ -228,9 +228,9 @@ class SceneWidget extends SceneWidgetNode {
         }
         integerLocal12 = integerLocal10 + this.integerState0900;
         if (!this.booleanState0214) {
-          GameplayControls.performAction1749(this.integerState0915, (byte) 50, rgbSpriteArrayLocal6, this.integerState0896, this.integerState0886, this.integerState0892);
+          GameplayControls.drawNineSliceSprites(this.integerState0915, (byte) 50, rgbSpriteArrayLocal6, this.integerState0896, this.integerState0886, this.integerState0892);
         } else {
-          GameplayControls.performAction1749(integerArgument6, (byte) 50, rgbSpriteArrayLocal6, integerArgument2, integerArgument8, integerArgument5);
+          GameplayControls.drawNineSliceSprites(integerArgument6, (byte) 50, rgbSpriteArrayLocal6, integerArgument2, integerArgument8, integerArgument5);
         }
         if (rgbSpriteLocal7 != null) {
           integerLocal13 = integerLocal11 + this.integerState0892;
@@ -318,7 +318,7 @@ class SceneWidget extends SceneWidgetNode {
             stackObjectLocal4 = null;
             return (BinaryBitmapFont) (stackObjectLocal4);
           }
-          renderingSupport009Local1 = new BinaryBitmapFont(byteArrayArgument1, HighscorePlayerNameEntry.integerArrayState0206, MixedSupport039.integerArrayState0047, MixedSupport123.integerArrayState0208, MixedSupport052.integerArrayState0054, TabbedPane.byteArrayArrayState0008);
+          renderingSupport009Local1 = new BinaryBitmapFont(byteArrayArgument1, HighscorePlayerNameEntry.integerArrayState0206, MenuEffectsAndRankingRequests.integerArrayState0047, MixedSupport123.integerArrayState0208, MixedSupport052.integerArrayState0054, TabbedPane.byteArrayArrayState0008);
           AppletSessionCookie.clearSpriteDecodeBuffers(127);
           if (byteArgument2 != -5) {
             byteArrayLocal3 = (byte[]) null;

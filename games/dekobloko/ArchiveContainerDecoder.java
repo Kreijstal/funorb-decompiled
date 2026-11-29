@@ -133,9 +133,9 @@ final class ArchiveContainerDecoder {
               byteArrayLocal9 = byteArrayLocal11;
               byteArrayLocal7 = byteArrayLocal9;
               if (1 != integerLocal2) {
-                objectLocal19 = MixedSupport065.gzipDecompressorState0001;
+                objectLocal19 = StartupFrameRenderer.gzipDecompressorState0001;
                 synchronized (objectLocal19) {
-                  MixedSupport065.gzipDecompressorState0001.decompress((byte) 111, packetBufferLocal8, byteArrayLocal11);
+                  StartupFrameRenderer.gzipDecompressorState0001.decompress((byte) 111, packetBufferLocal8, byteArrayLocal11);
                 }
               } else {
                 Bzip2Decompressor.decompress(byteArrayLocal11, integerLocal5, byteArrayArgument1, integerLocal3, 9);

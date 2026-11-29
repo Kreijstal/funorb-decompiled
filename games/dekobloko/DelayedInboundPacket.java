@@ -45,10 +45,10 @@ final class DelayedInboundPacket extends HashNode {
               colorArgument5 = new java.awt.Color(140, 17, 17);
             }
             try {
-              if (null == MixedSupport078.imageState0002) {
-                MixedSupport078.imageState0002 = GameDomainSupport004.canvasState0001.createImage(304, 34);
+              if (null == AnimatedMenuBackground.imageState0002) {
+                AnimatedMenuBackground.imageState0002 = GameDomainSupport004.canvasState0001.createImage(304, 34);
               }
-              graphicsLocal13 = MixedSupport078.imageState0002.getGraphics();
+              graphicsLocal13 = AnimatedMenuBackground.imageState0002.getGraphics();
               graphicsLocal13.setColor(colorArgument5);
               graphicsLocal13.drawRect(0, 0, 303, 33);
               graphicsLocal13.fillRect(2, 2, 3 * integerArgument1, 30);
@@ -58,7 +58,7 @@ final class DelayedInboundPacket extends HashNode {
               graphicsLocal13.setFont(SoftwareFramebuffer.fontState0001);
               graphicsLocal13.setColor(java.awt.Color.white);
               graphicsLocal13.drawString(stringArgument4, (-(integerArgument3 * stringArgument4.length()) + 304) / 2, 22);
-              graphicsLocal12.drawImage(MixedSupport078.imageState0002, LabeledWidgetContainer.integerState0133 / 2 - 152, EmailLoginCredentials.integerState0548 / 2 - 18, (java.awt.image.ImageObserver) null);
+              graphicsLocal12.drawImage(AnimatedMenuBackground.imageState0002, LabeledWidgetContainer.integerState0133 / 2 - 152, EmailLoginCredentials.integerState0548 / 2 - 18, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception caughtParameterLocal14) {
               caughtExceptionLocal6 = caughtParameterLocal14;
               exceptionLocal9 = (Exception) (Object) caughtExceptionLocal6;

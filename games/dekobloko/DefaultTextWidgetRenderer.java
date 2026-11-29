@@ -268,7 +268,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         if (sceneWidgetPart014Local5 != null) {
           SceneWidget.mixedSupport099State0001.addLobbyPlayerActions(false, 29072);
           mixedSupport099Local1 = SceneWidget.mixedSupport099State0001;
-          stringLocal2 = MixedSupport042.stringState0184;
+          stringLocal2 = UiTextAndColourSupport.stringState0184;
           mixedSupport099Local1.sceneWidgetPart002State0002.addTextAction(stringLocal2, 5, 68);
           mixedSupport099Local6 = SceneWidget.mixedSupport099State0001;
           integerLocal3 = LoginPanel.integerState0276;
@@ -814,7 +814,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     }
 
     final static IndexedSprite takeFirstDecodedIndexedSprite(int integerArgument1) {
-        IndexedSprite indexedSpriteLocal1 = new IndexedSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[0], MixedSupport039.integerArrayState0047[0], MixedSupport123.integerArrayState0208[0], MixedSupport052.integerArrayState0054[0], TabbedPane.byteArrayArrayState0008[integerArgument1], GrowableIntArray.integerArrayState0152);
+        IndexedSprite indexedSpriteLocal1 = new IndexedSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[0], MenuEffectsAndRankingRequests.integerArrayState0047[0], MixedSupport123.integerArrayState0208[0], MixedSupport052.integerArrayState0054[0], TabbedPane.byteArrayArrayState0008[integerArgument1], GrowableIntArray.integerArrayState0152);
         AppletSessionCookie.clearSpriteDecodeBuffers(127);
         return indexedSpriteLocal1;
     }

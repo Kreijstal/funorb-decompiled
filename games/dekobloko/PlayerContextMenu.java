@@ -147,10 +147,10 @@ final class PlayerContextMenu {
                   this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(93, ReturnedShapeUpdate.stringState0596, new String[]{stringLocal2}), 1, 64);
                 } else {
                   if (!booleanArgument1) {
-                    this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(92, MixedSupport078.stringState0334, new String[]{stringLocal2}), 0, -30);
+                    this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(92, AnimatedMenuBackground.stringState0334, new String[]{stringLocal2}), 0, -30);
                   } else {
                     if (!sceneWidgetPart012Local4.booleanState0187) {
-                      this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(92, MixedSupport078.stringState0334, new String[]{stringLocal2}), 0, -30);
+                      this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(92, AnimatedMenuBackground.stringState0334, new String[]{stringLocal2}), 0, -30);
                     } else {
                       this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(101, GameDomainSupport004.stringState0283, new String[]{stringLocal2}), 0, -124);
                       this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(108, NameSuggestionsPanel.stringState0113, new String[]{stringLocal2}), 1, integerArgument2 ^ -29114);
@@ -199,10 +199,10 @@ final class PlayerContextMenu {
           this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(93, ReturnedShapeUpdate.stringState0596, new String[]{stringLocal2}), 1, 64);
         } else {
           if (!booleanArgument1) {
-            this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(92, MixedSupport078.stringState0334, new String[]{stringLocal2}), 0, -30);
+            this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(92, AnimatedMenuBackground.stringState0334, new String[]{stringLocal2}), 0, -30);
           } else {
             if (!sceneWidgetPart012Local6.booleanState0187) {
-              this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(92, MixedSupport078.stringState0334, new String[]{stringLocal2}), 0, -30);
+              this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(92, AnimatedMenuBackground.stringState0334, new String[]{stringLocal2}), 0, -30);
             } else {
               this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(101, GameDomainSupport004.stringState0283, new String[]{stringLocal2}), 0, -124);
               this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(108, NameSuggestionsPanel.stringState0113, new String[]{stringLocal2}), 1, integerArgument2 ^ -29114);
@@ -237,7 +237,7 @@ final class PlayerContextMenu {
           this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(89, ChatMessage.stringState0239, new String[]{stringLocal1}), 3, 126);
         } else {
           if (sceneWidgetPart013Local3.booleanState0205) {
-            this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(119, MixedSupport042.stringState0182, new String[]{stringLocal1}), 2, -98);
+            this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(119, UiTextAndColourSupport.stringState0182, new String[]{stringLocal1}), 2, -98);
           } else {
             if (!sceneWidgetPart013Local3.booleanState0206 &&
               sceneWidgetPart013Local3.booleanState0201) {

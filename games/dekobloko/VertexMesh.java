@@ -169,8 +169,8 @@ final class VertexMesh {
         try {
           BirthDateValidator.performAction1350(DelayedInboundPacket.integerState0064, 109);
           if (ValidationStatusIcon.sceneWidgetPart013State0002 != null) {
-            MixedSupport039.sceneWidgetState0030.integerState0915 = 0;
-            sceneWidgetLocal31 = MixedSupport039.sceneWidgetState0030;
+            MenuEffectsAndRankingRequests.sceneWidgetState0030.integerState0915 = 0;
+            sceneWidgetLocal31 = MenuEffectsAndRankingRequests.sceneWidgetState0030;
             sceneWidgetLocal33 = sceneWidgetLocal31;
             sceneWidgetLocal33.integerState0896 = 0;
             MusicTrackPlayback.sceneWidgetState0091.integerState0915 = 0;
@@ -179,7 +179,7 @@ final class VertexMesh {
             sceneWidgetLocal20 = MixedSupport121.sceneWidgetState0117;
             MixedSupport121.sceneWidgetState0117.integerState0915 = 0;
             sceneWidgetLocal20.integerState0896 = 0;
-            MixedSupport042.sceneWidgetState0033.stringState0598 = MultiplayerRankingTable.stringState0094.toUpperCase();
+            UiTextAndColourSupport.sceneWidgetState0033.stringState0598 = MultiplayerRankingTable.stringState0094.toUpperCase();
             integerLocal21 = (2 + AsyncUrlDownload.sceneWidgetState0093.integerState0896) / 2;
             MixedSupport121.sceneWidgetState0117.setBoundsAndResetScroll(-2 + integerLocal21, integerArgument4 ^ 48, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, 0);
             MusicTrackPlayback.sceneWidgetState0091.setBoundsAndResetScroll(AsyncUrlDownload.sceneWidgetState0093.integerState0896 - integerLocal21, integerArgument4 - 48, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, integerLocal21);

@@ -31,7 +31,7 @@ final class MixedSupport013 {
         stringState0062 = null;
     }
 
-    final static void performAction0171(byte byteArgument1, int integerArgument2, int integerArgument3, int integerArgument4, RgbSprite rgbSpriteArgument5, int integerArgument6) {
+    final static void drawSpriteWithHorizontalOpacityGradient(byte byteArgument1, int integerArgument2, int integerArgument3, int integerArgument4, RgbSprite rgbSpriteArgument5, int integerArgument6) {
         int previousIntegerLocal1 = 0;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -155,7 +155,7 @@ final class MixedSupport013 {
           return mixedSupport016Local1;
         }
         RgbSprite rgbSpriteLocal3 = (RgbSprite) null;
-        MixedSupport013.performAction0171((byte) 42, -57, 101, -103, (RgbSprite) null, 71);
+        MixedSupport013.drawSpriteWithHorizontalOpacityGradient((byte) 42, -57, 101, -103, (RgbSprite) null, 71);
         mixedSupport016Local2 = new AccountValidationResult(true);
         mixedSupport016Local2.booleanState0013 = booleanArgument2 ? true : false;
         return mixedSupport016Local2;

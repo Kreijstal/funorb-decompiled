@@ -43,7 +43,7 @@ abstract class ModalDialog extends ComponentContainer {
           !(this.integerState0108 <= NodeHashTable.rgbSpriteState0055.integerState0255)) {
           NodeHashTable.rgbSpriteState0055 = new RgbSprite(this.integerState0107, this.integerState0108);
         }
-        ValidationStatus.performAction1570(true, NodeHashTable.rgbSpriteState0055);
+        ValidationStatus.bindSpriteRasterBuffer(true, NodeHashTable.rgbSpriteState0055);
         SoftwareRaster.clearRaster();
         this.drawDialogBackground(-128, 0, 0);
         super.drawWidget(-this.integerState0110 - integerArgument1, -116, integerArgument3, -integerArgument4 - this.integerState0104);
@@ -382,7 +382,7 @@ abstract class ModalDialog extends ComponentContainer {
 
     final static void performAction0164(int integerArgument1, int integerArgument2) {
         int integerLocal1;
-        MixedSupport042.performAction0537(130, integerArgument2 ^ 12362, 16694016, GrowableIntArray.stringState0339, 80 + integerArgument1, SceneWidget.renderingSupport009State0007);
+        UiTextAndColourSupport.drawOutlinedText(130, integerArgument2 ^ 12362, 16694016, GrowableIntArray.stringState0339, 80 + integerArgument1, SceneWidget.renderingSupport009State0007);
         int integerLocal2 = 145;
         AgeValidator.rgbSpriteState0026.drawScaled(integerArgument1 + 82, integerLocal2, 18, 18);
         integerLocal2 = integerLocal2 + (16 + EmailDomainLabelValidator.drawOutlinedWrappedText(188, 0, integerLocal2, SecondaryNodeHashTable.stringState0367, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 110) * 16);
@@ -391,14 +391,14 @@ abstract class ModalDialog extends ComponentContainer {
         GameplayControls.performAction1750(TextLineMetrics.integerState0534, integerArgument1 + 190, 3, MixedSupport049.integerState0264, MixedSupport070.integerState0396, integerLocal2, -22981);
         SoftwareRaster.drawVerticalLine(309 + integerArgument1, 117, 242, 263172);
         SoftwareRaster.drawVerticalLine(310 + integerArgument1, 117, 242, 6316128);
-        MixedSupport042.performAction0537(130, integerArgument2 ^ 12362, 16694016, LobbyPanelTransitions.stringState0233, 320 + integerArgument1, SceneWidget.renderingSupport009State0007);
+        UiTextAndColourSupport.drawOutlinedText(130, integerArgument2 ^ 12362, 16694016, LobbyPanelTransitions.stringState0233, 320 + integerArgument1, SceneWidget.renderingSupport009State0007);
         integerLocal1 = 145;
         MixedSupport121.computeRgbSprite1601(true, 0).drawScaled(320 + integerArgument1, integerLocal1, 18, 18);
         integerLocal1 = integerLocal1 + (16 * EmailDomainLabelValidator.drawOutlinedWrappedText(212, 0, integerLocal1, DelegatingCanvas.stringState0123, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -128, 0, 348 + integerArgument1) + 16);
         if (integerArgument2 != 12618) {
           ModalDialog.showClientNotice(105, 85, false);
         }
-        MixedSupport042.performAction0537(integerLocal1 + 14, 256, 16694016, HighscoreTableRequest.stringState0303, integerArgument1 + 320, SceneWidget.renderingSupport009State0007);
+        UiTextAndColourSupport.drawOutlinedText(integerLocal1 + 14, 256, 16694016, HighscoreTableRequest.stringState0303, integerArgument1 + 320, SceneWidget.renderingSupport009State0007);
         integerLocal1 += 29;
         MixedSupport121.computeRgbSprite1601(true, 3).drawScaled(integerArgument1 + 320, integerLocal1, 18, 18);
         integerLocal1 = integerLocal1 + (16 + EmailDomainLabelValidator.drawOutlinedWrappedText(212, 0, integerLocal1, AchievementSubmission.stringState0313, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -128, 0, 348 + integerArgument1) * 16);

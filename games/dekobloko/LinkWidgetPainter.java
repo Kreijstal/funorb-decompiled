@@ -32,7 +32,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
             stackRenderingSupport011Local4 = (CoverageBitmapFont) null;
             return stackRenderingSupport011Local4;
           }
-          renderingSupport011Local1 = new CoverageBitmapFont(byteArrayArgument1, HighscorePlayerNameEntry.integerArrayState0206, MixedSupport039.integerArrayState0047, MixedSupport123.integerArrayState0208, MixedSupport052.integerArrayState0054, GrowableIntArray.integerArrayState0152, TabbedPane.byteArrayArrayState0008);
+          renderingSupport011Local1 = new CoverageBitmapFont(byteArrayArgument1, HighscorePlayerNameEntry.integerArrayState0206, MenuEffectsAndRankingRequests.integerArrayState0047, MixedSupport123.integerArrayState0208, MixedSupport052.integerArrayState0054, GrowableIntArray.integerArrayState0152, TabbedPane.byteArrayArrayState0008);
           AppletSessionCookie.clearSpriteDecodeBuffers(126);
           stackRenderingSupport011Local5 = renderingSupport011Local1;
           return stackRenderingSupport011Local5;
@@ -50,7 +50,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
         }
     }
 
-    final static void performAction1200(boolean booleanArgument1, int[] integerArrayArgument2, boolean booleanArgument3, int[] integerArrayArgument4, boolean booleanArgument5, boolean booleanArgument6, VertexMesh mixedSupport138Argument7) {
+    final static void projectMeshAndBucketFaces(boolean booleanArgument1, int[] integerArrayArgument2, boolean booleanArgument3, int[] integerArrayArgument4, boolean booleanArgument5, boolean booleanArgument6, VertexMesh mixedSupport138Argument7) {
         int stackIntegerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -233,7 +233,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
             }
             break;
           }
-          QuickChatCategoryArchive.performAction0475(mixedSupport138Argument7, booleanArgument3, integerLocal13, (byte) 103, integerLocal11);
+          QuickChatCategoryArchive.bucketVisibleMeshFacesByDepth(mixedSupport138Argument7, booleanArgument3, integerLocal13, (byte) 103, integerLocal11);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal36) {
           caughtExceptionLocal10 = caughtParameterLocal36;

@@ -249,7 +249,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         }
     }
 
-    final static boolean computeBoolean1804(CipherPacketBuffer cipherPacketBufferArgument1, byte byteArgument2) {
+    final static boolean readPackedBooleanBit(CipherPacketBuffer cipherPacketBufferArgument1, byte byteArgument2) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         boolean stackBooleanLocal3 = false;

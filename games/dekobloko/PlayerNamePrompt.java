@@ -117,7 +117,7 @@ final class PlayerNamePrompt extends SceneWidget {
             if (MixedSupport134.computeBoolean1682((char) integerLocal10, -24380)) {
               discarded$7 = this.stringBuilderState0002.append((char) integerLocal10);
             } else {
-              if (MixedSupport042.isAsciiDigit((char) integerLocal10, (byte) 23)) {
+              if (UiTextAndColourSupport.isAsciiDigit((char) integerLocal10, (byte) 23)) {
                 discarded$8 = this.stringBuilderState0002.append((char) integerLocal10);
                 if (KeyboardEventState.integerState0931 == 84) {
                   if (this.stringBuilderState0002.length() > 0) {
@@ -167,7 +167,7 @@ final class PlayerNamePrompt extends SceneWidget {
             if (MixedSupport134.computeBoolean1682((char) integerLocal11, -24380)) {
               discarded$4 = this.stringBuilderState0002.append((char) integerLocal11);
             } else {
-              if (MixedSupport042.isAsciiDigit((char) integerLocal11, (byte) 23)) {
+              if (UiTextAndColourSupport.isAsciiDigit((char) integerLocal11, (byte) 23)) {
                 discarded$5 = this.stringBuilderState0002.append((char) integerLocal11);
                 if (KeyboardEventState.integerState0931 == 84) {
                   if (this.stringBuilderState0002.length() > 0) {
@@ -229,7 +229,7 @@ final class PlayerNamePrompt extends SceneWidget {
             if (MixedSupport134.computeBoolean1682((char) integerLocal11, -24380)) {
               discarded$1 = this.stringBuilderState0002.append((char) integerLocal11);
             } else {
-              if (MixedSupport042.isAsciiDigit((char) integerLocal11, (byte) 23)) {
+              if (UiTextAndColourSupport.isAsciiDigit((char) integerLocal11, (byte) 23)) {
                 discarded$2 = this.stringBuilderState0002.append((char) integerLocal11);
                 if (KeyboardEventState.integerState0931 == 84) {
                   if (this.stringBuilderState0002.length() > 0) {

@@ -32,7 +32,7 @@ final class ChatAndSpriteSupport {
           return (IndexedSprite[]) null;
         }
         for (integerLocal1 = 0; integerLocal1 < GameMenuOption.integerState0177; integerLocal1++) {
-          indexedSpriteArrayLocal3[integerLocal1] = new IndexedSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal1], MixedSupport039.integerArrayState0047[integerLocal1], MixedSupport123.integerArrayState0208[integerLocal1], MixedSupport052.integerArrayState0054[integerLocal1], TabbedPane.byteArrayArrayState0008[integerLocal1], GrowableIntArray.integerArrayState0152);
+          indexedSpriteArrayLocal3[integerLocal1] = new IndexedSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal1], MenuEffectsAndRankingRequests.integerArrayState0047[integerLocal1], MixedSupport123.integerArrayState0208[integerLocal1], MixedSupport052.integerArrayState0054[integerLocal1], TabbedPane.byteArrayArrayState0008[integerLocal1], GrowableIntArray.integerArrayState0152);
         }
         AppletSessionCookie.clearSpriteDecodeBuffers(126);
         return indexedSpriteArrayLocal3;

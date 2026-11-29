@@ -38,7 +38,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         }
     }
 
-    final static void performAction1045(int integerArgument1, int integerArgument2, int integerArgument3, java.awt.Canvas canvasArgument4) {
+    final static void drawFramebufferToCanvas(int integerArgument1, int integerArgument2, int integerArgument3, java.awt.Canvas canvasArgument4) {
         java.awt.Graphics graphicsLocal1 = null;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -179,7 +179,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           MixedSupport029.stringArrayState0011[1] = MultiplayerRankingResponses.stringState0569;
           MixedSupport029.stringArrayState0011[0] = DelegatingCanvas.stringState0124;
           AbstractSprite.sceneWidgetState0039 = new SceneWidget(0L, (SceneWidget) null);
-          LoginCredentialKind.sceneWidgetState0041 = new SceneWidget(0L, MixedSupport039.sceneWidgetState0029, StartupArchiveLoadQueue.stringState0069);
+          LoginCredentialKind.sceneWidgetState0041 = new SceneWidget(0L, MenuEffectsAndRankingRequests.sceneWidgetState0029, StartupArchiveLoadQueue.stringState0069);
           HighscoreSubmission.sceneWidgetState0071 = new SceneWidget(0L, ArchiveNetworkClient.sceneWidgetState0018, LobbySocialTabs.stringState0031);
           GameMenuOption.sceneWidgetPart008State0002 = new VerticalScrollPane(0L, new SceneWidget(0L, (SceneWidget) null), AccountFormSupport.sceneWidgetState0038, MixedSupport123.sceneWidgetPart006State0002);
           AbstractSprite.sceneWidgetState0039.addChild(LoginCredentialKind.sceneWidgetState0041, -16834);
@@ -197,7 +197,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           IterableNodeCollection.sceneWidgetState0126 = new SceneWidget(0L, LobbyGameContextSupport.sceneWidgetState0047, MixedSupport096.stringState0411.toUpperCase());
           MixedSupport095.sceneWidgetState0095 = new SceneWidget(0L, TranslatedUiText.sceneWidgetState0086, AnimatedTextPopup.stringState0267.toUpperCase());
           MixedSupport077.sceneWidgetState0074 = new SceneWidget(0L, DelayedInboundPacket.sceneWidgetState0005);
-          MixedSupport033.sceneWidgetState0025 = new SceneWidget(0L, MixedSupport039.sceneWidgetState0029, MixedSupport077.stringState0333);
+          MixedSupport033.sceneWidgetState0025 = new SceneWidget(0L, MenuEffectsAndRankingRequests.sceneWidgetState0029, MixedSupport077.stringState0333);
           ContactListState.sceneWidgetState0016 = new SceneWidget(0L, ModalDialog.sceneWidgetState0008, TranslatedUiText.stringState0352);
           MixedSupport121.sceneWidgetState0118 = new SceneWidget(0L, ModalDialog.sceneWidgetState0008, DebouncedFieldValidator.stringState0038);
           RegistrationAgreementPane.sceneWidgetState0079 = new SceneWidget(0L, ModalDialog.sceneWidgetState0008, DualNode.stringState0044);
@@ -254,7 +254,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           }
           LoginPanel.sceneWidgetState0048 = new SceneWidget(0L, StrongObjectCacheEntry.sceneWidgetState0125);
           LoginPanel.sceneWidgetState0048.integerState0916 = 1;
-          ReflectionCheckRequest.sceneWidgetState0070 = new SceneWidget(0L, MixedSupport039.sceneWidgetState0029, StartupArchiveLoadQueue.stringState0069);
+          ReflectionCheckRequest.sceneWidgetState0070 = new SceneWidget(0L, MenuEffectsAndRankingRequests.sceneWidgetState0029, StartupArchiveLoadQueue.stringState0069);
           RichTextLayout.sceneWidgetState0020 = new SceneWidget(0L, ArchiveNetworkClient.sceneWidgetState0018, LobbySocialTabs.stringState0031);
           ValidationStatus.sceneWidgetPart008State0006 = new VerticalScrollPane(0L, new SceneWidget(0L, (SceneWidget) null), AccountFormSupport.sceneWidgetState0038, MixedSupport123.sceneWidgetPart006State0002);
           AnimatedTextPopup.sceneWidgetState0056.addChild(LoginPanel.sceneWidgetState0048, -16834);
@@ -264,7 +264,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           }
           AnimatedTextPopup.sceneWidgetState0056.addChild(ValidationStatus.sceneWidgetPart008State0006, integerArgument5 ^ 25468);
           ComponentDecorator.sceneWidgetState0078 = new SceneWidget(0L, LobbyGameContextSupport.sceneWidgetState0047, LobbyLabelsAndMode.stringState0389.toUpperCase());
-          MixedSupport042.sceneWidgetState0033 = new SceneWidget(0L, TranslatedUiText.sceneWidgetState0086);
+          UiTextAndColourSupport.sceneWidgetState0033 = new SceneWidget(0L, TranslatedUiText.sceneWidgetState0086);
           QuickChatParameterKind.sceneWidgetState0102 = new SceneWidget(0L, DelayedInboundPacket.sceneWidgetState0005);
           MixedSupport077.sceneWidgetState0075 = new SceneWidget(0L, ArchiveContainerDecoder.sceneWidgetState0051, QuickChatHelpPanel.stringState0056.toUpperCase());
           GameConnectionStage.sceneWidgetArrayState0008 = new SceneWidget[4 + integerArgument13];
@@ -334,7 +334,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
               }
             }
           }
-          MixedSupport039.sceneWidgetState0030 = new SceneWidget(0L, ContactListState.sceneWidgetState0015);
+          MenuEffectsAndRankingRequests.sceneWidgetState0030 = new SceneWidget(0L, ContactListState.sceneWidgetState0015);
           MusicTrackPlayback.sceneWidgetState0091 = new SceneWidget(0L, ContactListState.sceneWidgetState0015);
           MixedSupport121.sceneWidgetState0117 = new SceneWidget(0L, ClientPlatformUtilities.sceneWidgetState0028);
           MixedSupport121.sceneWidgetState0117.inheritDefinedStyleProperties(-112, StrongObjectCacheEntry.sceneWidgetState0125);
@@ -342,7 +342,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           sceneWidgetLocal39 = MixedSupport121.sceneWidgetState0117;
           sceneWidgetLocal39.integerState0916 = 1;
           AsyncUrlDownload.sceneWidgetState0093 = new SceneWidget(0L, (SceneWidget) null);
-          AsyncUrlDownload.sceneWidgetState0093.addChild(MixedSupport042.sceneWidgetState0033, -16834);
+          AsyncUrlDownload.sceneWidgetState0093.addChild(UiTextAndColourSupport.sceneWidgetState0033, -16834);
           AsyncUrlDownload.sceneWidgetState0093.addChild(QuickChatParameterKind.sceneWidgetState0102, -16834);
           QuickChatParameterKind.sceneWidgetState0102.addChild(MixedSupport077.sceneWidgetState0075, -16834);
           for (integerLocal47 = 0; integerLocal47 < 4 + integerArgument13; integerLocal47++) {
@@ -357,7 +357,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
               }
             }
           }
-          AsyncUrlDownload.sceneWidgetState0093.addChild(MixedSupport039.sceneWidgetState0030, -16834);
+          AsyncUrlDownload.sceneWidgetState0093.addChild(MenuEffectsAndRankingRequests.sceneWidgetState0030, -16834);
           AsyncUrlDownload.sceneWidgetState0093.addChild(MusicTrackPlayback.sceneWidgetState0091, integerArgument5 - 7940);
           AsyncUrlDownload.sceneWidgetState0093.addChild(MixedSupport121.sceneWidgetState0117, -16834);
           FrameTimer.sceneWidgetState0054 = new SceneWidget(0L, MixedSupport121.sceneWidgetState0119, RichTextLayout.stringState0133.toUpperCase());

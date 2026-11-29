@@ -365,7 +365,7 @@ final class GameMenuPanel {
             integerLocal4 = integerLocal4 + integerLocal2;
           }
           if ((0 == this.integerState0366 ||
-            !MixedSupport035.computeBoolean0502(integerLocal1, 10040319, this.integerArrayState0121)) &&
+            !TileSpriteAssets.computeBoolean0502(integerLocal1, 10040319, this.integerArrayState0121)) &&
             !AccountDialogAndChatSupport.isPackedBitSet(-23, integerLocal1, integerArrayLocal7)) {
             if (booleanArgument1) {
               if (integerLocal4 <= LoginPanel.integerState0276 &&
@@ -582,7 +582,7 @@ final class GameMenuPanel {
         RgbSprite rgbSpriteLocal2 = IntrusiveNodeHashTable.rgbSpriteState0036;
         rgbSpriteLocal2.draw(320 - rgbSpriteLocal2.integerState0254 / 2, -(integerLocal1 >> 2) + (50 - rgbSpriteLocal2.integerState0260 / 2));
         SoftwareRaster.fillRectangleAlpha(integerLocal1 + 4 + this.integerState0374, this.integerState0375 + 4, -8 + this.integerState0368, -8 + this.integerState0372, 0, 150);
-        GameplayControls.performAction1749(this.integerState0372, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, this.integerState0368, this.integerState0375, integerLocal1 + this.integerState0374);
+        GameplayControls.drawNineSliceSprites(this.integerState0372, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, this.integerState0368, this.integerState0375, integerLocal1 + this.integerState0374);
         HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 362, LobbyRoomRow.computeString1709(this.integerState0367, 26135), 16777215, 560 + integerLocal1);
         UsernameLoginCredentials.performAction1823(72, this.integerState0367, integerLocal1);
     }
@@ -644,17 +644,17 @@ final class GameMenuPanel {
           } else {
             stackStringLocal7 = MixedSupport063.stringState0269;
           }
-          MixedSupport042.performAction0537(stackIntegerLocal4, stackIntegerLocal5, stackIntegerLocal6, stackStringLocal7, 80 + integerLocal8, SceneWidget.renderingSupport009State0007);
+          UiTextAndColourSupport.drawOutlinedText(stackIntegerLocal4, stackIntegerLocal5, stackIntegerLocal6, stackStringLocal7, 80 + integerLocal8, SceneWidget.renderingSupport009State0007);
           HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 271, VerticalScrollbar.stringState0275, 16777215, integerLocal8 + 500);
           HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 289, QuickChatPhrase.stringState0346, 16777215, 500 + integerLocal8);
           if (integerLocal12 == 0) {
-            MixedSupport042.performAction0537(271, 256, 16769088, Integer.toString(LinkWidgetPainter.integerArrayState0178[integerLocal10]), integerLocal8 + 500, DraggableWidgetContainer.renderingSupport009State0005);
+            UiTextAndColourSupport.drawOutlinedText(271, 256, 16769088, Integer.toString(LinkWidgetPainter.integerArrayState0178[integerLocal10]), integerLocal8 + 500, DraggableWidgetContainer.renderingSupport009State0005);
             for (integerLocal1 = 0; BirthDateInput.integerArrayState0238[integerLocal10] > integerLocal1; integerLocal1++) {
               LobbyOptionsArtwork.rgbSpriteState0052.draw(integerLocal1 * 5 + (integerLocal8 + 500), 274);
             }
           } else {
-            MixedSupport042.performAction0537(271, 256, 16769088, "???", 500 + integerLocal8, DraggableWidgetContainer.renderingSupport009State0005);
-            MixedSupport042.performAction0537(289, 256, 16769088, "???", integerLocal8 + 500, DraggableWidgetContainer.renderingSupport009State0005);
+            UiTextAndColourSupport.drawOutlinedText(271, 256, 16769088, "???", 500 + integerLocal8, DraggableWidgetContainer.renderingSupport009State0005);
+            UiTextAndColourSupport.drawOutlinedText(289, 256, 16769088, "???", integerLocal8 + 500, DraggableWidgetContainer.renderingSupport009State0005);
           }
         }
         if (StandardContentDialog.isOfflineMode(-30146)) {
@@ -728,8 +728,8 @@ final class GameMenuPanel {
           this.mixedSupport068State0001 = HighscoreTableRequests.getOrRequestHighscoreTable(3, false, 1, 0, 10);
         }
         integerLocal4 = DelayedInboundPacket.findSubmittedHighscoreRow((byte) 107, LoginCredentialKind.mixedSupport072State0001, ClientPlatformUtilities.integerState0222, this.mixedSupport068State0001);
-        MixedSupport042.performAction0537(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, integerLocal2 + 125, SceneWidget.renderingSupport009State0007);
-        MixedSupport042.performAction0537(105, 256, 16777215, DefaultTextWidgetRenderer.stringState0002, 333 + integerLocal2, SceneWidget.renderingSupport009State0007);
+        UiTextAndColourSupport.drawOutlinedText(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, integerLocal2 + 125, SceneWidget.renderingSupport009State0007);
+        UiTextAndColourSupport.drawOutlinedText(105, 256, 16777215, DefaultTextWidgetRenderer.stringState0002, 333 + integerLocal2, SceneWidget.renderingSupport009State0007);
         HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, PlayerMenuAndTooltipSupport.stringState0516, 16777215, 545 + integerLocal2);
         if (byteArgument1 > -42) {
           return;
@@ -755,9 +755,9 @@ final class GameMenuPanel {
                   if (integerLocal4 == integerLocal10) {
                     integerLocal11 = 16777215;
                   }
-                  MixedSupport042.performAction0537(integerLocal10 * 20 + 130, 256, integerLocal11, stringArrayLocal7[integerLocal10], 125 + integerLocal2, DraggableWidgetContainer.renderingSupport009State0005);
+                  UiTextAndColourSupport.drawOutlinedText(integerLocal10 * 20 + 130, 256, integerLocal11, stringArrayLocal7[integerLocal10], 125 + integerLocal2, DraggableWidgetContainer.renderingSupport009State0005);
                   HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 130 + integerLocal10 * 20, NodeHashTableIterator.substituteIndexedPlaceholders(106, MixedSupport070.stringState0315, new String[]{Integer.toString(integerLocal13 + 1)}), integerLocal11, 350 + integerLocal2);
-                  MixedSupport042.performAction0537(130 + integerLocal10 * 20, 256, integerLocal11, RegistrationAgreementPane.stringArrayState0021[integerLocal13], integerLocal2 + 350, DraggableWidgetContainer.renderingSupport009State0005);
+                  UiTextAndColourSupport.drawOutlinedText(130 + integerLocal10 * 20, 256, integerLocal11, RegistrationAgreementPane.stringArrayState0021[integerLocal13], integerLocal2 + 350, DraggableWidgetContainer.renderingSupport009State0005);
                   HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 20 * integerLocal10 + 130, Integer.toString(integerLocal14), integerLocal11, 545 + integerLocal2);
                 }
               }
@@ -767,12 +767,12 @@ final class GameMenuPanel {
             if (0 > integerLocal4 &&
               LoginCredentialKind.mixedSupport072State0001 != null &&
               LoginCredentialKind.mixedSupport072State0001.integerState0414 == 0) {
-              MixedSupport042.performAction0537(330, 256, 16777215, AppletSessionCookie.stringState0372, 125 + integerLocal2, DraggableWidgetContainer.renderingSupport009State0005);
+              UiTextAndColourSupport.drawOutlinedText(330, 256, 16777215, AppletSessionCookie.stringState0372, 125 + integerLocal2, DraggableWidgetContainer.renderingSupport009State0005);
               integerLocal8 = LoginCredentialKind.mixedSupport072State0001.integerArrayState0139[0];
               integerLocal9 = integerLocal8 % 8;
               integerLocal18 = integerLocal8 / 8;
               HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 330, NodeHashTableIterator.substituteIndexedPlaceholders(81, MixedSupport070.stringState0315, new String[]{Integer.toString(1 + integerLocal9)}), 16777215, integerLocal2 + 350);
-              MixedSupport042.performAction0537(330, 256, 16777215, RegistrationAgreementPane.stringArrayState0021[integerLocal9], 350 + integerLocal2, DraggableWidgetContainer.renderingSupport009State0005);
+              UiTextAndColourSupport.drawOutlinedText(330, 256, 16777215, RegistrationAgreementPane.stringArrayState0021[integerLocal9], 350 + integerLocal2, DraggableWidgetContainer.renderingSupport009State0005);
               HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 330, Integer.toString(integerLocal18), 16777215, integerLocal2 + 545);
               integerLocal17 = 0;
             }
@@ -803,7 +803,7 @@ final class GameMenuPanel {
         }
         int integerLocal3 = !this.booleanState0094 ? 0 : 23;
         SoftwareRaster.fillRectangleAlpha(integerLocal1 + (4 + this.integerState0374), -8 + (this.integerState0372 + this.integerState0375), -8 + this.integerState0368, integerLocal3 + 142, 0, 150);
-        GameplayControls.performAction1749(integerLocal3 + 150, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, this.integerState0368, -13 + this.integerState0375 + this.integerState0372, integerLocal1 + this.integerState0374);
+        GameplayControls.drawNineSliceSprites(integerLocal3 + 150, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, this.integerState0368, -13 + this.integerState0375 + this.integerState0372, integerLocal1 + this.integerState0374);
         ClientPlatformUtilities.performAction0505(this.integerState0372 + this.integerState0375, (byte) 5, this.booleanState0094, integerLocal1 + 185);
         TextLineMetrics.performAction1104(this.integerState0370, integerLocal1 + 333, (byte) 74, this.integerState0372 + this.integerState0375, this.integerState0371);
     }
@@ -874,7 +874,7 @@ final class GameMenuPanel {
         integerLocal10 = stackIntegerLocal4;
         stackIntegerLocal5 = (AgeValidator.integerState0360 == 3) ? 488 : 490;
         integerLocal11 = stackIntegerLocal5;
-        MixedSupport042.performAction0537(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, 125 + integerLocal6, SceneWidget.renderingSupport009State0007);
+        UiTextAndColourSupport.drawOutlinedText(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, 125 + integerLocal6, SceneWidget.renderingSupport009State0007);
         HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, EmailDomainLabelValidator.stringState0190, 16777215, integerLocal8 + integerLocal6);
         if (byteArgument1 != 45) {
           this.integerState0374 = -41;
@@ -1081,7 +1081,7 @@ final class GameMenuPanel {
         int integerLocal7 = this.integerState0367 <= 0 ? 1 : 0;
         int integerLocal8 = 3 <= this.integerState0367 ? this.mixedSupport116State0002.integerState0756 - 1 : this.mixedSupport116State0002.integerState0756;
         for (integerLocal1 = integerLocal7; integerLocal1 < integerLocal8; integerLocal1++) {
-          GameplayControls.performAction1749(this.gameDomainSupport002ArrayState0001[integerLocal1].integerState0175, (byte) 50, LinkWidgetPainter.rgbSpriteArrayState0020, this.gameDomainSupport002ArrayState0001[integerLocal1].integerState0176, this.gameDomainSupport002ArrayState0001[integerLocal1].integerState0178, this.gameDomainSupport002ArrayState0001[integerLocal1].integerState0174 + integerLocal6);
+          GameplayControls.drawNineSliceSprites(this.gameDomainSupport002ArrayState0001[integerLocal1].integerState0175, (byte) 50, LinkWidgetPainter.rgbSpriteArrayState0020, this.gameDomainSupport002ArrayState0001[integerLocal1].integerState0176, this.gameDomainSupport002ArrayState0001[integerLocal1].integerState0178, this.gameDomainSupport002ArrayState0001[integerLocal1].integerState0174 + integerLocal6);
           integerLocal2 = 16687906;
           if (integerLocal1 == this.mixedSupport116State0002.integerState0754) {
             integerLocal2 = 16777215;
@@ -1555,7 +1555,7 @@ final class GameMenuPanel {
         }
         integerLocal4 = -44 / ((63 - integerArgument1) / 44);
         integerLocal5 = DelayedInboundPacket.findSubmittedHighscoreRow((byte) 107, LoginCredentialKind.mixedSupport072State0001, ClientPlatformUtilities.integerState0222, this.mixedSupport068State0001);
-        MixedSupport042.performAction0537(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, 125 + integerLocal2, SceneWidget.renderingSupport009State0007);
+        UiTextAndColourSupport.drawOutlinedText(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, 125 + integerLocal2, SceneWidget.renderingSupport009State0007);
         HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, IntrusiveNodeHashTable.stringState0362, 16777215, integerLocal2 + 400);
         HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, PlayerMenuAndTooltipSupport.stringState0516, 16777215, 545 + integerLocal2);
         for (integerLocal1 = 0; integerLocal1 < 10; integerLocal1++) {
@@ -1579,7 +1579,7 @@ final class GameMenuPanel {
                     integerLocal12 = 16777215;
                   }
                   integerLocal15 = 1 + integerLocal13 % 256;
-                  MixedSupport042.performAction0537(130 + 20 * integerLocal11, 256, integerLocal12, stringArrayLocal8[integerLocal11], 125 + integerLocal2, DraggableWidgetContainer.renderingSupport009State0005);
+                  UiTextAndColourSupport.drawOutlinedText(130 + 20 * integerLocal11, 256, integerLocal12, stringArrayLocal8[integerLocal11], 125 + integerLocal2, DraggableWidgetContainer.renderingSupport009State0005);
                   HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 20 * integerLocal11 + 130, Integer.toString(integerLocal15), integerLocal12, integerLocal2 + 400);
                   HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, integerLocal11 * 20 + 130, Integer.toString(integerLocal14), integerLocal12, integerLocal2 + 545);
                 }
@@ -1590,7 +1590,7 @@ final class GameMenuPanel {
             if (integerLocal5 < 0 &&
               null != LoginCredentialKind.mixedSupport072State0001 &&
               LoginCredentialKind.mixedSupport072State0001.integerState0414 == 1) {
-              MixedSupport042.performAction0537(330, 256, 16777215, AppletSessionCookie.stringState0372, integerLocal2 + 125, DraggableWidgetContainer.renderingSupport009State0005);
+              UiTextAndColourSupport.drawOutlinedText(330, 256, 16777215, AppletSessionCookie.stringState0372, integerLocal2 + 125, DraggableWidgetContainer.renderingSupport009State0005);
               integerLocal9 = LoginCredentialKind.mixedSupport072State0001.integerArrayState0139[0];
               integerLocal10 = integerLocal9 % 256 + 1;
               HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 330, Integer.toString(integerLocal10), 16777215, 400 + integerLocal2);
@@ -1645,7 +1645,7 @@ final class GameMenuPanel {
         integerLocal17 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         integerLocal5 = -(this.integerState0369 >> 2) + (640 - this.integerState0363 * (this.integerState0363 * 640) / 400);
         SoftwareRaster.fillRectangleAlpha(4 + this.integerState0374 + integerLocal5, this.integerState0375 + 4, this.integerState0368 - 8, -8 + this.integerState0372, 0, 150);
-        GameplayControls.performAction1749(this.integerState0372, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, this.integerState0368, this.integerState0375, this.integerState0374 + integerLocal5);
+        GameplayControls.drawNineSliceSprites(this.integerState0372, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, this.integerState0368, this.integerState0375, this.integerState0374 + integerLocal5);
         if (integerArgument2 != 15764) {
           this.booleanState0095 = false;
         }
@@ -1668,10 +1668,10 @@ final class GameMenuPanel {
           }
           integerLocal18 = 16694016;
           if (integerLocal1 != this.mixedSupport116State0002.integerState0754) {
-            GameplayControls.performAction1749(integerLocal9, (byte) 50, LinkWidgetPainter.rgbSpriteArrayState0020, gameDomainSupport002Local6.integerState0176, integerLocal8, integerLocal5 + gameDomainSupport002Local6.integerState0174);
+            GameplayControls.drawNineSliceSprites(integerLocal9, (byte) 50, LinkWidgetPainter.rgbSpriteArrayState0020, gameDomainSupport002Local6.integerState0176, integerLocal8, integerLocal5 + gameDomainSupport002Local6.integerState0174);
           } else {
             integerLocal18 = 16777215;
-            GameplayControls.performAction1749(integerLocal9, (byte) 50, CacheWorkQueue.rgbSpriteArrayState0016, gameDomainSupport002Local6.integerState0176, integerLocal8, integerLocal5 + gameDomainSupport002Local6.integerState0174);
+            GameplayControls.drawNineSliceSprites(integerLocal9, (byte) 50, CacheWorkQueue.rgbSpriteArrayState0016, gameDomainSupport002Local6.integerState0176, integerLocal8, integerLocal5 + gameDomainSupport002Local6.integerState0174);
           }
           if (gameDomainSupport002Local6.integerState0179 == 15) {
             if ((ComponentContainer.gameSessionState0002.mixedSupport028State0001.integerState0170 & 1 << ComponentContainer.gameSessionState0002.integerState0612) != 0) {
@@ -1936,7 +1936,7 @@ final class GameMenuPanel {
           integerLocal15 = stackIntegerLocal3;
           stackIntegerLocal4 = (3 != AgeValidator.integerState0360) ? 490 : 488;
           integerLocal16 = stackIntegerLocal4;
-          MixedSupport042.performAction0537(integerArgument6, 256, integerArgument2, stringArgument8, 125 + integerArgument10, renderingSupport009Argument1);
+          UiTextAndColourSupport.drawOutlinedText(integerArgument6, 256, integerArgument2, stringArgument8, 125 + integerArgument10, renderingSupport009Argument1);
           HighscoreSubmission.performAction0918(renderingSupport009Argument1, (byte) -39, integerArgument6, Integer.toString(integerArgument9), integerArgument2, integerLocal13 + integerArgument10);
           HighscoreSubmission.performAction0918(renderingSupport009Argument1, (byte) -39, integerArgument6, Integer.toString(integerLocal11), integerArgument2, integerLocal14 + integerArgument10);
           HighscoreSubmission.performAction0918(renderingSupport009Argument1, (byte) -39, integerArgument6, integerArgument7 + "%", integerArgument2, integerLocal15 + integerArgument10);

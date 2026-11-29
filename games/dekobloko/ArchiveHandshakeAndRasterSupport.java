@@ -8,7 +8,7 @@ final class ArchiveHandshakeAndRasterSupport {
     static java.awt.Frame frameState0002;
     static String stringState0388;
 
-    final static void performAction1182(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, byte byteArgument8, int integerArgument9, int integerArgument10, int integerArgument11, int integerArgument12, int[] integerArrayArgument13, int integerArgument14, int integerArgument15, int integerArgument16, int integerArgument17) {
+    final static void rasterizeBlendedRgbTriangle(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, byte byteArgument8, int integerArgument9, int integerArgument10, int integerArgument11, int integerArgument12, int[] integerArrayArgument13, int integerArgument14, int integerArgument15, int integerArgument16, int integerArgument17) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -379,7 +379,7 @@ final class ArchiveHandshakeAndRasterSupport {
             if (LobbyGameContextSupport.integerState0273 == 2) {
               EditableTextField.bufferedSocketState0003 = new BufferedSocket((java.net.Socket) (ContactListState.asyncTaskState0001.objectState0004), ModalDialog.platformServiceState0001);
               packetBufferLocal9 = new PacketBuffer(13);
-              MixedSupport049.performAction0587(MenuBackgroundState.integerState0278, MixedSupport039.integerState0233, 17, packetBufferLocal9, DisplayNameSelectionPanel.integerState0122);
+              MixedSupport049.writeServerHandshakeHeader(MenuBackgroundState.integerState0278, MenuEffectsAndRankingRequests.integerState0233, 17, packetBufferLocal9, DisplayNameSelectionPanel.integerState0122);
               packetBufferLocal9.writeByte(true, 15);
               packetBufferLocal9.writeInt(ReturnedShapeUpdate.integerState0880, false);
               EditableTextField.bufferedSocketState0003.enqueueWrite(0, 13, integerArgument1 + 1, packetBufferLocal9.payload);

@@ -252,7 +252,7 @@ final class NodeDequeCursor {
         RuntimeException caughtExceptionLocal7 = null;
         try {
           if (booleanArgument2) {
-            NodeDequeCursor.performAction1422(-42);
+            NodeDequeCursor.clearMeshFaceBucketCounts(-42);
           }
           stringLocal1 = appletArgument1.getParameter("username");
           if (stringLocal1 != null) {
@@ -329,7 +329,7 @@ final class NodeDequeCursor {
         }
     }
 
-    final static void performAction1422(int integerArgument1) {
+    final static void clearMeshFaceBucketCounts(int integerArgument1) {
         int[] integerArrayLocal1 = null;
         int integerLocal2 = 0;
         int integerLocal3 = 0;

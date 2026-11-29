@@ -118,9 +118,9 @@ final class EmailValidationError {
           MixedSupport066.sceneWidgetState0068 = null;
           return;
         }
-        ContextualClientException.sceneWidgetState0057 = MixedSupport065.sceneWidgetState0067;
+        ContextualClientException.sceneWidgetState0057 = StartupFrameRenderer.sceneWidgetState0067;
         AccountCreationResultPanel.sceneWidgetState0150 = ComponentContainer.sceneWidgetState0069;
-        MixedSupport065.sceneWidgetState0067 = null;
+        StartupFrameRenderer.sceneWidgetState0067 = null;
         ComponentContainer.sceneWidgetState0069 = null;
         AccountCreationResultPanel.sceneWidgetState0150.integerState0899 = -1;
         AccountCreationResultPanel.sceneWidgetState0150.integerState0889 = -1;

@@ -126,7 +126,7 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
         }
     }
 
-    final static int computeInteger0320(boolean booleanArgument1) {
+    final static int getStartupLoadingPercentage(boolean booleanArgument1) {
         ResourceArchive stackResourceArchiveLocal1 = null;
         boolean stackBooleanLocal2 = false;
         ResourceArchive stackResourceArchiveLocal3 = null;
@@ -324,7 +324,7 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
         }
     }
 
-    final static void performAction0319(boolean booleanArgument1, java.awt.Canvas canvasArgument2) {
+    final static void drawClientStartupOverlay(boolean booleanArgument1, java.awt.Canvas canvasArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -335,11 +335,11 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
             LobbyAssetsAndLogoEffects.performAction0092((byte) -22);
           }
           ReturnedShape.performAction1432(12, AccountRegistrationPanel.booleanState0185, TileSpriteRenderer.floatState0002, LoginPanel.stringState0227);
-          BirthDateChatEnableForm.performAction1045(1, 0, 0, canvasArgument2);
+          BirthDateChatEnableForm.drawFramebufferToCanvas(1, 0, 0, canvasArgument2);
           if (booleanArgument1) {
             return;
           }
-          DisplayNameSelectionPanel.computeInteger0320(true);
+          DisplayNameSelectionPanel.getStartupLoadingPercentage(true);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
           caughtExceptionLocal5 = caughtParameterLocal6;

@@ -37,7 +37,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static void performAction0698(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, byte byteArgument6, int integerArgument7, int integerArgument8, int[] integerArrayArgument9) {
+    final static void rasterizeFlatBlendedTriangle(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, byte byteArgument6, int integerArgument7, int integerArgument8, int[] integerArrayArgument9) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -146,14 +146,14 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                         integerLocal15 = -1 + (-integerLocal14 + RasterViewport.integerState0653);
                       }
                       if (integerLocal14 < 0) {
-                        TextLayout.performAction0232(integerLocal20, (byte) 57, integerArrayArgument9, integerArgument5, integerLocal15 + integerLocal14);
+                        TextLayout.blendRasterSpanHalfOpacity(integerLocal20, (byte) 57, integerArrayArgument9, integerArgument5, integerLocal15 + integerLocal14);
                       } else {
-                        TextLayout.performAction0232(integerLocal20 + integerLocal14, (byte) 57, integerArrayArgument9, integerArgument5, integerLocal15);
+                        TextLayout.blendRasterSpanHalfOpacity(integerLocal20 + integerLocal14, (byte) 57, integerArrayArgument9, integerArgument5, integerLocal15);
                       }
                     } else {
                       if (0 <= integerLocal14 &&
                         RasterViewport.integerState0653 > integerLocal14) {
-                        TextLayout.performAction0232(integerLocal14 + integerLocal20, (byte) 57, integerArrayArgument9, integerArgument5, integerLocal15);
+                        TextLayout.blendRasterSpanHalfOpacity(integerLocal14 + integerLocal20, (byte) 57, integerArrayArgument9, integerArgument5, integerLocal15);
                       }
                     }
                   }
@@ -197,14 +197,14 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                     integerLocal19 = RasterViewport.integerState0653 - integerLocal18 - 1;
                   }
                   if (integerLocal18 < 0) {
-                    TextLayout.performAction0232(integerLocal17, (byte) 57, integerArrayArgument9, integerArgument5, integerLocal18 + integerLocal19);
+                    TextLayout.blendRasterSpanHalfOpacity(integerLocal17, (byte) 57, integerArrayArgument9, integerArgument5, integerLocal18 + integerLocal19);
                   } else {
-                    TextLayout.performAction0232(integerLocal18 + integerLocal17, (byte) 57, integerArrayArgument9, integerArgument5, integerLocal19);
+                    TextLayout.blendRasterSpanHalfOpacity(integerLocal18 + integerLocal17, (byte) 57, integerArrayArgument9, integerArgument5, integerLocal19);
                   }
                 } else {
                   if (0 <= integerLocal18 &&
                     RasterViewport.integerState0653 > integerLocal18) {
-                    TextLayout.performAction0232(integerLocal18 + integerLocal17, (byte) 57, integerArrayArgument9, integerArgument5, integerLocal19);
+                    TextLayout.blendRasterSpanHalfOpacity(integerLocal18 + integerLocal17, (byte) 57, integerArrayArgument9, integerArgument5, integerLocal19);
                   }
                 }
               }

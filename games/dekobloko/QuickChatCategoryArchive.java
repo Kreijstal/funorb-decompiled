@@ -100,7 +100,7 @@ final class QuickChatCategoryArchive {
         }
     }
 
-    final static void performAction0475(VertexMesh mixedSupport138Argument1, boolean booleanArgument2, int integerArgument3, byte byteArgument4, int integerArgument5) {
+    final static void bucketVisibleMeshFacesByDepth(VertexMesh mixedSupport138Argument1, boolean booleanArgument2, int integerArgument3, byte byteArgument4, int integerArgument5) {
         byte cachedByteLocal1 = 0;
         boolean stackBooleanLocal2 = false;
         int stackIntegerLocal3 = 0;
@@ -140,7 +140,7 @@ final class QuickChatCategoryArchive {
           integerLocal12 = LobbyListPane.bitLength((byte) 127, (-integerArgument5 + integerArgument3) * 3);
           integerLocal14 = integerArgument5 * 3;
           integerLocal15 = integerLocal12 - 10;
-          NodeDequeCursor.performAction1422(0);
+          NodeDequeCursor.clearMeshFaceBucketCounts(0);
           if (0 < mixedSupport138Argument1.byteState0004 &&
             null != mixedSupport138Argument1.byteArrayState0033) {
             ChatAndSpriteSupport.clearChatCategoryCounts((byte) 127);
@@ -249,7 +249,7 @@ final class QuickChatCategoryArchive {
         }
     }
 
-    final static int[] computeIntegerArray0474(int integerArgument1, int integerArgument2, byte byteArgument3) {
+    final static int[] buildTwoAxisRotationMatrix(int integerArgument1, int integerArgument2, byte byteArgument3) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -263,7 +263,7 @@ final class QuickChatCategoryArchive {
         RuntimeException caughtExceptionLocal11 = null;
         try {
           if (byteArgument3 != 90) {
-            QuickChatCategoryArchive.computeIntegerArray0474(107, 61, (byte) -72);
+            QuickChatCategoryArchive.buildTwoAxisRotationMatrix(107, 61, (byte) -72);
           }
           integerLocal1 = MenuSelectionInput.lookupFixedPointSine(integerArgument2, -104);
           integerLocal3 = MixedSupport128.computeInteger1634(integerArgument2, 92);
@@ -303,7 +303,7 @@ final class QuickChatCategoryArchive {
           MarkerSliderPainter.rgbSpriteState0046.bindAsRenderTarget();
           rgbSpriteLocal2.drawOpaque(0, -MatchingFieldValidator.rgbSpriteState0051.integerState0255);
           if (byteArgument1 != -113) {
-            QuickChatCategoryArchive.computeIntegerArray0474(16, 35, (byte) 0);
+            QuickChatCategoryArchive.buildTwoAxisRotationMatrix(16, 35, (byte) 0);
           }
           MarkerSliderPainter.rgbSpriteState0046.integerState0256 = MatchingFieldValidator.rgbSpriteState0051.integerState0255;
           ByteStorage.performAction1060((byte) -5);

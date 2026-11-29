@@ -87,7 +87,7 @@ final class MixedSupport129 extends HashNode {
           if (mixedSupport138Local58.byteArrayState0033 != null &&
             mixedSupport138Local58.byteState0004 > 1) {
             byteArrayLocal61 = mixedSupport138Local58.byteArrayState0033;
-            GameAssets.performAction1497(byteArrayLocal61, -25724, 0, VerticalScrollPane.integerArrayState0170, 0);
+            GameAssets.groupBucketedFacesByPriority(byteArrayLocal61, -25724, 0, VerticalScrollPane.integerArrayState0170, 0);
           } else {
             SectorCacheStore.performAction0900(2);
           }
@@ -214,7 +214,7 @@ final class MixedSupport129 extends HashNode {
               stackIntegerLocal19 = integerLocal55 >> 8 & 255;
               stackIntegerLocal20 = integerLocal39;
               stackBooleanLocal21 = !(booleanArgument5);
-              SoftwareFramebuffer.performAction1796(stackIntegerLocal9, stackIntegerLocal10, stackIntegerLocal11, stackIntegerLocal12, stackIntegerLocal13, stackIntegerLocal14, stackIntegerLocal15, stackIntegerLocal16, stackIntegerLocal17, stackIntegerLocal18, stackIntegerLocal19, stackIntegerLocal20, stackBooleanLocal21, integerLocal53 >> 8 & 255, integerLocal42, 255 & integerLocal54 >> 8);
+              SoftwareFramebuffer.drawBlendedRgbTriangle(stackIntegerLocal9, stackIntegerLocal10, stackIntegerLocal11, stackIntegerLocal12, stackIntegerLocal13, stackIntegerLocal14, stackIntegerLocal15, stackIntegerLocal16, stackIntegerLocal17, stackIntegerLocal18, stackIntegerLocal19, stackIntegerLocal20, stackBooleanLocal21, integerLocal53 >> 8 & 255, integerLocal42, 255 & integerLocal54 >> 8);
             }
           }
           return;

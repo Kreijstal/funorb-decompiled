@@ -53,7 +53,7 @@ final class NineSliceSprite {
 
     final void drawNineSlice(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
         int integerLocal1 = -29 / ((integerArgument2 + 69) / 54);
-        GameplayControls.performAction1749(integerArgument5, (byte) 50, this.rgbSpriteArrayState0004, integerArgument1, integerArgument4, integerArgument3);
+        GameplayControls.drawNineSliceSprites(integerArgument5, (byte) 50, this.rgbSpriteArrayState0004, integerArgument1, integerArgument4, integerArgument3);
     }
 
     static {

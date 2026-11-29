@@ -309,7 +309,7 @@ final class WhirlpoolHasher {
         return stringLocal1;
     }
 
-    final static RgbSprite[] computeRgbSpriteArray1346(boolean booleanArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
+    final static RgbSprite[] createGradientPanelSprites(boolean booleanArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
         RgbSprite rgbSpriteLocal1 = null;
         RgbSprite rgbSpriteLocal2 = null;
         if (integerArgument6 != -26198) {

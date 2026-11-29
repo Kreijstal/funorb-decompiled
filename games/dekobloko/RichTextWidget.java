@@ -170,7 +170,7 @@ class RichTextWidget extends InteractiveComponent {
         return AlternateUsernameLoginCredentials.computeSceneWidget1284(5);
     }
 
-    final static void performAction1359(float floatArgument1, int integerArgument2, String stringArgument3) {
+    final static void setStartupProgress(float floatArgument1, int integerArgument2, String stringArgument3) {
         try {
           TileSpriteRenderer.floatState0002 = floatArgument1;
           LoginPanel.stringState0227 = stringArgument3;

@@ -42,7 +42,7 @@ final class AlphaWidgetContainer extends ComponentDecorator {
             return;
           }
           rgbSpriteLocal2 = new RgbSprite(this.uiComponentState0002.integerState0107, this.uiComponentState0002.integerState0108);
-          ValidationStatus.performAction1570(true, rgbSpriteLocal2);
+          ValidationStatus.bindSpriteRasterBuffer(true, rgbSpriteLocal2);
           this.uiComponentState0002.drawWidget(0, -107, integerArgument3, 0);
           ByteStorage.performAction1060((byte) -5);
           rgbSpriteLocal2.drawWithOpacity(integerArgument1 + this.integerState0110, integerArgument4 + this.integerState0104, this.integerState0187);
@@ -63,7 +63,7 @@ final class AlphaWidgetContainer extends ComponentDecorator {
           return;
         }
         rgbSpriteLocal1 = new RgbSprite(this.uiComponentState0002.integerState0107, this.uiComponentState0002.integerState0108);
-        ValidationStatus.performAction1570(true, rgbSpriteLocal1);
+        ValidationStatus.bindSpriteRasterBuffer(true, rgbSpriteLocal1);
         this.uiComponentState0002.drawWidget(0, -107, integerArgument3, 0);
         ByteStorage.performAction1060((byte) -5);
         rgbSpriteLocal1.drawWithOpacity(integerArgument1 + this.integerState0110, integerArgument4 + this.integerState0104, this.integerState0187);

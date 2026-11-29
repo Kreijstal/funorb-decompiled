@@ -217,12 +217,12 @@ final class MixedSupport133 {
           if (integerLocal7 > 0) {
             throw new IllegalStateException("" + integerLocal7);
           }
-          integerLocal9 = MouseInput.computeBoolean1804(cipherPacketBufferArgument2, (byte) -127) ? 1 : 0;
+          integerLocal9 = MouseInput.readPackedBooleanBit(cipherPacketBufferArgument2, (byte) -127) ? 1 : 0;
           if (integerArgument1 != -128) {
             cipherPacketBufferLocal14 = (CipherPacketBuffer) null;
             MixedSupport133.decodePackedLogoMesh(36, (CipherPacketBuffer) null);
           }
-          integerLocal10 = MouseInput.computeBoolean1804(cipherPacketBufferArgument2, (byte) -112) ? 1 : 0;
+          integerLocal10 = MouseInput.readPackedBooleanBit(cipherPacketBufferArgument2, (byte) -112) ? 1 : 0;
           mixedSupport138Local11 = new VertexMesh();
           mixedSupport138Local11.shortState0003 = (short)cipherPacketBufferArgument2.readBits(16, (byte) 103);
           mixedSupport138Local11.shortArrayState0001 = MixedSupport134.computeShortArray1684(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0001, 16);
@@ -249,10 +249,10 @@ final class MixedSupport133 {
             mixedSupport138Local11.shortArrayState0003 = MixedSupport134.computeShortArray1684(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0003, 16);
             mixedSupport138Local11.shortArrayState0016 = MixedSupport134.computeShortArray1684(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0016, 16);
           }
-          if (MouseInput.computeBoolean1804(cipherPacketBufferArgument2, (byte) -123)) {
+          if (MouseInput.readPackedBooleanBit(cipherPacketBufferArgument2, (byte) -123)) {
             mixedSupport138Local11.shortArrayState0012 = MixedSupport134.computeShortArray1684(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0012, 16);
           }
-          if (MouseInput.computeBoolean1804(cipherPacketBufferArgument2, (byte) -115)) {
+          if (MouseInput.readPackedBooleanBit(cipherPacketBufferArgument2, (byte) -115)) {
             mixedSupport138Local11.byteArrayState0033 = LoginPanel.readPackedByteArray((byte) 5, mixedSupport138Local11.byteArrayState0033, 16, cipherPacketBufferArgument2);
             integerLocal12 = 0;
             for (integerLocal1 = 0; mixedSupport138Local11.byteArrayState0033.length > integerLocal1; integerLocal1++) {

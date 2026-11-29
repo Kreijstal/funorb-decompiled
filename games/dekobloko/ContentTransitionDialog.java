@@ -231,7 +231,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             integerState0095 = -79;
           }
           this.uiComponentState0001 = uiComponentArgument1;
-          if (MixedSupport039.mixedSupport057State0003 == this.mixedSupport057State0001) {
+          if (MenuEffectsAndRankingRequests.mixedSupport057State0003 == this.mixedSupport057State0001) {
             this.resizeDialog(this.uiComponentState0001.integerState0107 + 12, this.integerState0090, this.uiComponentState0001.integerState0108 + this.integerState0089 + 12, 194);
             this.integerState0093 = 0;
             if (!DekoBlokoClient.obfuscationControl) {
@@ -293,7 +293,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
                 integerArrayLocal11[integerLocal7] = GrowableIntArray.integerArrayState0152[PlayerBoardUpdateQueue.bitwiseAnd(255, (int) byteArrayLocal14[integerLocal7])];
                 integerLocal7++;
               }
-              rgbSpriteArrayLocal4[integerLocal5] = new RgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal5], MixedSupport039.integerArrayState0047[integerLocal5], MixedSupport123.integerArrayState0208[integerLocal5], MixedSupport052.integerArrayState0054[integerLocal5], integerArrayLocal11);
+              rgbSpriteArrayLocal4[integerLocal5] = new RgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal5], MenuEffectsAndRankingRequests.integerArrayState0047[integerLocal5], MixedSupport123.integerArrayState0208[integerLocal5], MixedSupport052.integerArrayState0054[integerLocal5], integerArrayLocal11);
               frameRemainderLocal17 = false;
             }
             else {
@@ -306,7 +306,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
                 integerArrayLocal8[integerLocal9] = LabeledWidgetContainer.bitwiseOr(PlayerBoardUpdateQueue.bitwiseAnd((int) byteArrayLocal15[integerLocal9], 255) << 24, GrowableIntArray.integerArrayState0152[PlayerBoardUpdateQueue.bitwiseAnd((int) byteArrayLocal14[integerLocal9], 255)]);
                 integerLocal9++;
               }
-              rgbSpriteArrayLocal4[integerLocal5] = (RgbSprite) ((Object) new ArgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal5], MixedSupport039.integerArrayState0047[integerLocal5], MixedSupport123.integerArrayState0208[integerLocal5], MixedSupport052.integerArrayState0054[integerLocal5], integerArrayLocal13));
+              rgbSpriteArrayLocal4[integerLocal5] = (RgbSprite) ((Object) new ArgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal5], MenuEffectsAndRankingRequests.integerArrayState0047[integerLocal5], MixedSupport123.integerArrayState0208[integerLocal5], MixedSupport052.integerArrayState0054[integerLocal5], integerArrayLocal13));
             }
             integerLocal5++;
             continue;
@@ -408,13 +408,13 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             if (integerLocal2 != this.integerState0092) {
               this.uiComponentPart010State0001.integerState0187 = -((this.integerState0093 << 8) / this.integerState0092) + 256;
               if (integerLocal3 != 0) {
-                this.mixedSupport057State0001 = MixedSupport039.mixedSupport057State0003;
+                this.mixedSupport057State0001 = MenuEffectsAndRankingRequests.mixedSupport057State0003;
                 this.resizeDialog(12 + this.uiComponentState0001.integerState0107, this.integerState0090, this.integerState0089 + 12 + this.uiComponentState0001.integerState0108, 194);
                 this.uiComponentPart010State0001.integerState0187 = 0;
                 this.integerState0093 = 0;
               }
             } else {
-              this.mixedSupport057State0001 = MixedSupport039.mixedSupport057State0003;
+              this.mixedSupport057State0001 = MenuEffectsAndRankingRequests.mixedSupport057State0003;
               this.resizeDialog(12 + this.uiComponentState0001.integerState0107, this.integerState0090, this.integerState0089 + 12 + this.uiComponentState0001.integerState0108, 194);
               this.uiComponentPart010State0001.integerState0187 = 0;
               this.integerState0093 = 0;

@@ -210,7 +210,7 @@ final class DialWidget extends InteractiveComponent {
           mixedSupport020Local1.integerState0116 = integerArgument2;
           mixedSupport020Local1.integerState0115 = integerArgument4;
           ArrayWidgetContainer.nodeDequeState0022.addFirst(mixedSupport020Local1, byteArgument3 + 2888);
-          MixedSupport039.performAction0525((byte) 8, mixedSupport020Local1, integerArgument1);
+          MenuEffectsAndRankingRequests.writeMultiplayerRankingRequest((byte) 8, mixedSupport020Local1, integerArgument1);
           return mixedSupport020Local1;
         }
         stringState0024 = (String) null;
@@ -218,7 +218,7 @@ final class DialWidget extends InteractiveComponent {
         mixedSupport020Local4.integerState0116 = integerArgument2;
         mixedSupport020Local4.integerState0115 = integerArgument4;
         ArrayWidgetContainer.nodeDequeState0022.addFirst(mixedSupport020Local4, byteArgument3 + 2888);
-        MixedSupport039.performAction0525((byte) 8, mixedSupport020Local4, integerArgument1);
+        MenuEffectsAndRankingRequests.writeMultiplayerRankingRequest((byte) 8, mixedSupport020Local4, integerArgument1);
         return mixedSupport020Local4;
     }
 

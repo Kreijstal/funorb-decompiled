@@ -47,7 +47,7 @@ final class GameAssets {
         }
     }
 
-    final static void performAction1497(byte[] byteArrayArgument1, int integerArgument2, int integerArgument3, int[] integerArrayArgument4, int integerArgument5) {
+    final static void groupBucketedFacesByPriority(byte[] byteArrayArgument1, int integerArgument2, int integerArgument3, int[] integerArrayArgument4, int integerArgument5) {
         int previousIntegerLocal1 = 0;
         int previousIntegerLocal2 = 0;
         byte cachedByteLocal3 = 0;
@@ -134,7 +134,7 @@ final class GameAssets {
           integerLocal2 = integerArgument4 + (rgbSpriteArgument8.integerState0259 + integerArgument7 - integerArgument1);
           integerLocal3 = integerArgument5 + (integerArgument4 + rgbSpriteArgument8.integerState0259) + integerArgument7;
           if (integerArgument3 != 25547) {
-            GameAssets.performAction1497((byte[]) null, 13, 74, (int[]) null, -77);
+            GameAssets.groupBucketedFacesByPriority((byte[]) null, 13, 74, (int[]) null, -77);
           }
           integerLocal4 = integerArgument9 + rgbSpriteArgument8.integerState0256 + (rgbSpriteArgument8.integerState0255 >> 1);
           SoftwareRaster.intersectClip(integerLocal2, 0, integerLocal3, integerLocal4 + integerArgument6);
@@ -170,7 +170,7 @@ final class GameAssets {
         }
     }
 
-    final static void performAction1496(boolean booleanArgument1, ResourceArchive resourceArchiveArgument2) {
+    final static void loadLocalizedGameTextResources(boolean booleanArgument1, ResourceArchive resourceArchiveArgument2) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -1444,7 +1444,7 @@ final class GameAssets {
           }
           byteArrayLocal256 = GameTextResources.readNamedGameText(-36, "name_wins");
           if (null != byteArrayLocal256) {
-            MixedSupport039.stringState0176 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal256, 2);
+            MenuEffectsAndRankingRequests.stringState0176 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal256, 2);
           }
           byteArrayLocal257 = GameTextResources.readNamedGameText(-107, "draw");
           if (null != byteArrayLocal257) {
