@@ -17,7 +17,7 @@ final class u extends am {
           var4 = this.field_l.a(param1, 25657);
           var3 = var4;
           if (this.field_l.field_b) {
-            ArrayBlockSupport.fillInts(var4, 0, ci.field_c, this.field_u);
+            ArrayBlockSupport.fillInts(var4, 0, AccountValidationSupport.field_c, this.field_u);
           }
           return var4;
         }
@@ -25,7 +25,7 @@ final class u extends am {
         var4Lifetime1 = this.field_l.a(param1, 25657);
         var3Lifetime1 = var4Lifetime1;
         if (this.field_l.field_b) {
-          ArrayBlockSupport.fillInts(var4Lifetime1, 0, ci.field_c, this.field_u);
+          ArrayBlockSupport.fillInts(var4Lifetime1, 0, AccountValidationSupport.field_c, this.field_u);
         }
         return var4Lifetime1;
     }

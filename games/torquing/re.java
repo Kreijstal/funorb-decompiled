@@ -71,17 +71,17 @@ final class re {
         int var3_intLifetime1;
         var4 = Torquing.field_u;
         try {
-          if (ci.field_c != param2) {
+          if (AccountValidationSupport.field_c != param2) {
             IntrusiveNode.field_b = new int[param2];
             for (var3_int = 0; var3_int < param2; var3_int++) {
               IntrusiveNode.field_b[var3_int] = (var3_int << 12) / param2;
             }
-            ci.field_c = param2;
+            AccountValidationSupport.field_c = param2;
             SingleChildWidgetContainer.field_A = param2 - 1;
             ff.field_b = param2 * 32;
           }
           if (param0 != MatchingFieldValidator.field_o) {
-            if (ci.field_c != param0) {
+            if (AccountValidationSupport.field_c != param0) {
               ByteStorage.field_a = new int[param0];
               var6 = 0;
               var3_intLifetime1 = var6;
@@ -149,7 +149,7 @@ final class re {
           vf.field_i = SectorCacheStore.a("frame_bottom", -1, "commonui", param3);
           rp.field_h = ProgressMessageDialog.a(param3, "commonui", "jagex_logo_grey", 114);
           TranslucentSpriteLayer.field_g = SectorCacheStore.a("button", -1, "commonui", param3);
-          wj.field_h = jb.a(0, param3, "validation", "commonui");
+          AlternateUsernameLoginCredentials.field_h = jb.a(0, param3, "validation", "commonui");
           stackIn_3_0 = "commonui";
           stackIn_3_1 = (ResourceArchive) (param3);
           stackIn_3_2 = (ResourceArchive) (param0);

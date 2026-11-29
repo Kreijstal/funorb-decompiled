@@ -86,11 +86,11 @@ final class tp {
         int var1 = -66 / ((85 - param0) / 34);
     }
 
-    final static bc a(byte param0, boolean param1, String param2, String param3, long param4) {
+    final static LoginCredentials createLoginCredentials(byte param0, boolean param1, String param2, String param3, long param4) {
         RuntimeException var6 = null;
-        rk stackIn_5_0 = null;
-        wj stackIn_9_0 = null;
-        e stackIn_11_0 = null;
+        EmailLoginCredentials stackIn_5_0 = null;
+        AlternateUsernameLoginCredentials stackIn_9_0 = null;
+        UsernameLoginCredentials stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -99,19 +99,19 @@ final class tp {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -51) {
-            tp.a((byte) -7, true, (String) null, (String) null, 44L);
+            tp.createLoginCredentials((byte) -7, true, (String) null, (String) null, 44L);
           }
           if (param4 == 0L &&
             param3 != null) {
-            stackIn_5_0 = new rk(param3, param2);
-            return (bc) ((Object) stackIn_5_0);
+            stackIn_5_0 = new EmailLoginCredentials(param3, param2);
+            return (LoginCredentials) ((Object) stackIn_5_0);
           }
           if (param1) {
-            stackIn_9_0 = new wj(param4, param2);
-            return (bc) ((Object) stackIn_9_0);
+            stackIn_9_0 = new AlternateUsernameLoginCredentials(param4, param2);
+            return (LoginCredentials) ((Object) stackIn_9_0);
           }
-          stackIn_11_0 = new e(param4, param2);
-          return (bc) ((Object) stackIn_11_0);
+          stackIn_11_0 = new UsernameLoginCredentials(param4, param2);
+          return (LoginCredentials) ((Object) stackIn_11_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;

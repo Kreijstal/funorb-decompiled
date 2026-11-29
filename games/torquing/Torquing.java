@@ -68,7 +68,7 @@ public final class Torquing extends NetworkGameClient {
           }
           if (wp.field_w > 0) {
             if (AccountRegistrationPanel.field_D == null) {
-              TranslucentSpriteLayer.field_i = je.createFullscreenCanvas(640, 480, ArchiveRequest.field_u, 0, 0, -62);
+              TranslucentSpriteLayer.field_i = UnderlinedTextRenderer.createFullscreenCanvas(640, 480, ArchiveRequest.field_u, 0, 0, -62);
             } else {
               TranslucentSpriteLayer.field_i = AccountRegistrationPanel.field_D.enterFullscreen((byte) -73);
               NameSuggestionsPanel.b(2, -111);
@@ -80,7 +80,7 @@ public final class Torquing extends NetworkGameClient {
               var2_int = 3;
             }
           } else {
-            var2_int = (!je.a((byte) 70)) ? 1 : 0;
+            var2_int = (!UnderlinedTextRenderer.isGuestSession((byte) 70)) ? 1 : 0;
           }
           if (null == AccountRegistrationPanel.field_D) {
             if (!GzipDecompressor.field_a) {
@@ -177,10 +177,10 @@ public final class Torquing extends NetworkGameClient {
           GzipDecompressor.resetStaticState((byte) -12);
           ArchiveSource.a((byte) 75);
           hg.a(false);
-          da.a(102);
+          AccountIdentifierState.clearStaticReferences(102);
           bh.clearStaticReferences(-113);
           vo.clearStaticReferences((byte) -125);
-          bc.a((byte) -120);
+          LoginCredentials.clearStaticReferences((byte) -120);
           IsaacPacketBuffer.clearStaticReferences(3);
           nn.b(-93);
           ModalDialogHost.h((byte) 111);
@@ -263,9 +263,9 @@ public final class Torquing extends NetworkGameClient {
           WidgetContainer.f((byte) 2);
           re.clearStaticReferences(21007);
           r.clearStaticReferences(param0 + 33423357);
-          p.clearStaticReferences(29841);
-          ci.clearStaticReferences(2);
-          gh.a(118);
+          QuickChatPhrase.clearStaticReferences(29841);
+          AccountValidationSupport.clearStaticReferences(2);
+          QuickChatPhraseCache.clearStaticReferences(118);
           al.clearStaticReferences((byte) 20);
           ie.clearStaticReferences(-1674);
           ne.clearStaticReferences(param0 + 4508);
@@ -359,7 +359,7 @@ public final class Torquing extends NetworkGameClient {
           qj.clearStaticReferences(false);
           cb.clearStaticReferences(88);
           rf.clearStaticReferences((byte) 61);
-          je.clearStaticReferences((byte) 86);
+          UnderlinedTextRenderer.clearStaticReferences((byte) 86);
           ig.clearDeclaredStaticReferences(-117);
           io.a((byte) -113);
           kb.clearStaticReferences(param0 ^ 6);
@@ -373,13 +373,13 @@ public final class Torquing extends NetworkGameClient {
           LevelCompletionUpdate.clearStaticReferences((byte) 109);
           ShadowMaskContribution.clearStaticReferences((byte) -128);
           ii.a(param0 ^ -28451);
-          up.clearStaticReferences(-108);
+          EmailAvailabilityRequest.clearStaticReferences(-108);
           AccountConnectionPhase.clearStaticReferences((byte) -55);
           ai.clearStaticReferences((byte) 64);
           LoginMethod.clearStaticReferences(-1);
-          e.clearStaticReferences(true);
-          wj.clearDeclaredStaticReferences(false);
-          rk.clearStaticReferences(true);
+          UsernameLoginCredentials.clearStaticReferences(true);
+          AlternateUsernameLoginCredentials.clearDeclaredStaticReferences(false);
+          EmailLoginCredentials.clearStaticReferences(true);
           AccountRequestState.releaseStatics((byte) -119);
           AccountServiceResult.clearStaticReferences((byte) 10);
           DialogMessagePane.h(-2);
@@ -637,8 +637,8 @@ public final class Torquing extends NetworkGameClient {
                   IsaacPacketBuffer.a(2.0f, 117, c.a(17, ol.field_e, "kartika13", l.field_c, rp.field_d));
                   return false;
                 }
-                if (e.field_b.ensureIndexLoaded(-12749) &&
-                  e.field_b.tryLoadGroupByName(true, "kartika13")) {
+                if (UsernameLoginCredentials.field_b.ensureIndexLoaded(-12749) &&
+                  UsernameLoginCredentials.field_b.tryLoadGroupByName(true, "kartika13")) {
                   if (rl.field_a.ensureIndexLoaded(param1 - 12647) &&
                     rl.field_a.tryLoadAllGroups(-19375)) {
                     if (rg.field_v.ensureIndexLoaded(-12749) &&
@@ -668,7 +668,7 @@ public final class Torquing extends NetworkGameClient {
                                     if (!param0) {
                                       return false;
                                     }
-                                    tp.field_a = je.a(rl.field_a, "", "sphere", (byte) -124);
+                                    tp.field_a = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "sphere", (byte) -124);
                                     cf.a(param1 ^ -6539);
                                     return false;
                                   }
@@ -707,50 +707,50 @@ public final class Torquing extends NetworkGameClient {
             }
             if (MouseWheelInput.field_c == null) {
               MouseWheelInput.field_c = new Model[32];
-              MouseWheelInput.field_c[0] = je.a(rl.field_a, "", "powerups/exit", (byte) -121);
-              MouseWheelInput.field_c[2] = je.a(rl.field_a, "", "powerups/time_fixed", (byte) -127);
-              MouseWheelInput.field_c[1] = je.a(rl.field_a, "", "powerups/score", (byte) -119);
-              MouseWheelInput.field_c[4] = je.a(rl.field_a, "", "powerups/spikes", (byte) -127);
-              MouseWheelInput.field_c[5] = je.a(rl.field_a, "", "powerups/frameRotation", (byte) -122);
+              MouseWheelInput.field_c[0] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/exit", (byte) -121);
+              MouseWheelInput.field_c[2] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/time_fixed", (byte) -127);
+              MouseWheelInput.field_c[1] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/score", (byte) -119);
+              MouseWheelInput.field_c[4] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/spikes", (byte) -127);
+              MouseWheelInput.field_c[5] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/frameRotation", (byte) -122);
               cf.a(6639);
               return false;
             }
             if (MouseWheelInput.field_c[6] == null) {
-              MouseWheelInput.field_c[6] = je.a(rl.field_a, "", "powerups/gyroscope", (byte) -127);
-              MouseWheelInput.field_c[7] = je.a(rl.field_a, "", "powerups/bomb", (byte) -127);
-              MouseWheelInput.field_c[8] = je.a(rl.field_a, "", "powerups/shield", (byte) -121);
-              MouseWheelInput.field_c[9] = je.a(rl.field_a, "", "powerups/letter_t", (byte) -122);
-              MouseWheelInput.field_c[10] = je.a(rl.field_a, "", "powerups/letter_o", (byte) -120);
+              MouseWheelInput.field_c[6] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/gyroscope", (byte) -127);
+              MouseWheelInput.field_c[7] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/bomb", (byte) -127);
+              MouseWheelInput.field_c[8] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/shield", (byte) -121);
+              MouseWheelInput.field_c[9] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/letter_t", (byte) -122);
+              MouseWheelInput.field_c[10] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/letter_o", (byte) -120);
               cf.a(6639);
               return false;
             }
             if (null == MouseWheelInput.field_c[11]) {
-              MouseWheelInput.field_c[11] = je.a(rl.field_a, "", "powerups/letter_r", (byte) -118);
-              MouseWheelInput.field_c[12] = je.a(rl.field_a, "", "powerups/letter_q", (byte) -123);
-              MouseWheelInput.field_c[13] = je.a(rl.field_a, "", "powerups/letter_u", (byte) -122);
-              MouseWheelInput.field_c[14] = je.a(rl.field_a, "", "powerups/letter_i", (byte) -123);
-              MouseWheelInput.field_c[15] = je.a(rl.field_a, "", "powerups/letter_n", (byte) -126);
+              MouseWheelInput.field_c[11] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/letter_r", (byte) -118);
+              MouseWheelInput.field_c[12] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/letter_q", (byte) -123);
+              MouseWheelInput.field_c[13] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/letter_u", (byte) -122);
+              MouseWheelInput.field_c[14] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/letter_i", (byte) -123);
+              MouseWheelInput.field_c[15] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/letter_n", (byte) -126);
               cf.a(param1 ^ -6539);
               return false;
             }
             if (MouseWheelInput.field_c[16] == null) {
-              MouseWheelInput.field_c[16] = je.a(rl.field_a, "", "powerups/letter_g", (byte) -128);
-              MouseWheelInput.field_c[17] = je.a(rl.field_a, "", "powerups/skin_tennisball", (byte) -124);
+              MouseWheelInput.field_c[16] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/letter_g", (byte) -128);
+              MouseWheelInput.field_c[17] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/skin_tennisball", (byte) -124);
               gi.a(MouseWheelInput.field_c[17].field_l, (byte) 13, 31);
               MouseWheelInput.field_c[18] = new Model(new jl(30, false));
-              MouseWheelInput.field_c[19] = je.a(rl.field_a, "", "powerups/skin_marble", (byte) -126);
+              MouseWheelInput.field_c[19] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/skin_marble", (byte) -126);
               gi.a(MouseWheelInput.field_c[19].field_l, (byte) 13, 31);
-              MouseWheelInput.field_c[20] = je.a(rl.field_a, "", "powerups/skin_ballbearing", (byte) -119);
+              MouseWheelInput.field_c[20] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/skin_ballbearing", (byte) -119);
               gi.a(MouseWheelInput.field_c[20].field_l, (byte) 13, 31);
               cf.a(6639);
               return false;
             }
             if (MouseWheelInput.field_c[21] == null) {
-              MouseWheelInput.field_c[21] = je.a(rl.field_a, "", "powerups/skin_beachball", (byte) -123);
+              MouseWheelInput.field_c[21] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/skin_beachball", (byte) -123);
               gi.a(MouseWheelInput.field_c[21].field_l, (byte) 13, 31);
-              MouseWheelInput.field_c[22] = je.a(rl.field_a, "", "powerups/skin_apple", (byte) -121);
-              MouseWheelInput.field_c[23] = je.a(rl.field_a, "", "powerups/skin_atom", (byte) -123);
-              MouseWheelInput.field_c[24] = je.a(rl.field_a, "", "powerups/skin_orb", (byte) -124);
+              MouseWheelInput.field_c[22] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/skin_apple", (byte) -121);
+              MouseWheelInput.field_c[23] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/skin_atom", (byte) -123);
+              MouseWheelInput.field_c[24] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/skin_orb", (byte) -124);
               gi.a(MouseWheelInput.field_c[24].field_l, (byte) 13, 31);
               ji.a(MouseWheelInput.field_c[24].field_l, -1);
               cf.a(6639);
@@ -770,12 +770,12 @@ public final class Torquing extends NetworkGameClient {
               ji.a(MouseWheelInput.field_c[24].field_l, -1);
             }
             if (null == MouseWheelInput.field_c[3]) {
-              MouseWheelInput.field_c[3] = je.a(rl.field_a, "", "obstacles/childs_play_block", (byte) -120);
-              MouseWheelInput.field_c[25] = je.a(rl.field_a, "", "obstacles/drinks_can", (byte) -128);
-              MouseWheelInput.field_c[26] = je.a(rl.field_a, "", "obstacles/grave_stone2", (byte) -128);
-              MouseWheelInput.field_c[27] = je.a(rl.field_a, "", "obstacles/pinetree_round", (byte) -123);
-              MouseWheelInput.field_c[28] = je.a(rl.field_a, "", "obstacles/pinetree_square", (byte) -122);
-              MouseWheelInput.field_c[29] = je.a(rl.field_a, "", "obstacles/statue", (byte) -126);
+              MouseWheelInput.field_c[3] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "obstacles/childs_play_block", (byte) -120);
+              MouseWheelInput.field_c[25] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "obstacles/drinks_can", (byte) -128);
+              MouseWheelInput.field_c[26] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "obstacles/grave_stone2", (byte) -128);
+              MouseWheelInput.field_c[27] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "obstacles/pinetree_round", (byte) -123);
+              MouseWheelInput.field_c[28] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "obstacles/pinetree_square", (byte) -122);
+              MouseWheelInput.field_c[29] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "obstacles/statue", (byte) -126);
               var60 = MouseWheelInput.field_c[29].field_l.field_m;
               var32 = var60;
               var3 = var32;
@@ -783,8 +783,8 @@ public final class Torquing extends NetworkGameClient {
                 var5 = var60[var4_int];
                 var3[var4_int] = (short)(ie.bitwiseAnd(127, var5) + 8704);
               }
-              MouseWheelInput.field_c[30] = je.a(rl.field_a, "", "obstacles/traffic_cone", (byte) -123);
-              MouseWheelInput.field_c[31] = je.a(rl.field_a, "", "obstacles/traffic_lights_tall", (byte) -121);
+              MouseWheelInput.field_c[30] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "obstacles/traffic_cone", (byte) -123);
+              MouseWheelInput.field_c[31] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "obstacles/traffic_lights_tall", (byte) -121);
               cf.a(6639);
               return false;
             }
@@ -805,7 +805,7 @@ public final class Torquing extends NetworkGameClient {
               cf.a(6639);
               return false;
             }
-            gb.field_c = je.a(rl.field_a, "", "powerups/spikesonly", (byte) -127);
+            gb.field_c = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/spikesonly", (byte) -127);
             var3Lifetime1 = MouseWheelInput.field_c[9].field_l.field_m;
             for (var4_intLifetime1 = 10; var4_intLifetime1 <= 16; var4_intLifetime1++) {
               if (MouseWheelInput.field_c[var4_intLifetime1].field_l.field_m.length > var3Lifetime1.length) {
@@ -899,7 +899,7 @@ public final class Torquing extends NetworkGameClient {
             mk.field_b.setAsRasterTarget(param1 ^ 11);
             pm.field_m = ip.a(rg.field_v, -114, "", "world_title");
             wh.field_t = ip.a(rg.field_v, param1 ^ 23, "", "world_title_shadows");
-            wj.field_k = DelegatingCanvas.a("getready", 31094, rg.field_v, "");
+            AlternateUsernameLoginCredentials.field_k = DelegatingCanvas.a("getready", 31094, rg.field_v, "");
             SceneMeshBatch.field_e = SectorCacheStore.a("sprite_textures", param1 ^ 101, "", rg.field_v);
             SceneMeshBatch.field_a = SectorCacheStore.a("auras", -1, "", rg.field_v);
             var40 = SceneMeshBatch.field_a;
@@ -1301,9 +1301,9 @@ public final class Torquing extends NetworkGameClient {
           RotationQuaternion.tickQueuedNotifications(0);
           var4 = 0;
           while (NanoFrameTimer.pollKeyEvent((byte) -13)) {
-            if (e.field_f != 13 &&
-              e.field_f != 84 &&
-              83 != e.field_f) {
+            if (UsernameLoginCredentials.field_f != 13 &&
+              UsernameLoginCredentials.field_f != 84 &&
+              83 != UsernameLoginCredentials.field_f) {
               continue;
             }
             var4 = 1;
@@ -1545,7 +1545,7 @@ public final class Torquing extends NetworkGameClient {
                     IsaacCipher.field_l = null;
                   }
                   if (11 == GzipDecompressor.field_c &&
-                    je.a((byte) 76)) {
+                    UnderlinedTextRenderer.isGuestSession((byte) 76)) {
                     ie.field_b = null;
                     SingleChildWidgetContainer.field_y.clear(0);
                     nh.field_k = 0;
@@ -1740,7 +1740,7 @@ public final class Torquing extends NetworkGameClient {
             ChecksummedPayloadRequest.drawRasterToCanvas((java.awt.Canvas) (var2), 0, 0, -122);
             return;
           }
-          IsaacPacketBuffer.a(100.0f, 11, ci.field_d);
+          IsaacPacketBuffer.a(100.0f, 11, AccountValidationSupport.field_d);
           ji.a((byte) -99, (java.awt.Canvas) (var2));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1780,11 +1780,11 @@ public final class Torquing extends NetworkGameClient {
             var5.appendCenteredText(false, ff.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + var3_int), Integer.toString(hg.field_d[param0] + 1)}, 0, qj.field_b));
             var5.addFlexibleVerticalSpace((byte) -50, 40);
             this.populateLevelDescription(0, var4, var5);
-            var5.addVerticalSpace(30, wj.field_k.field_d, 111);
+            var5.addVerticalSpace(30, AlternateUsernameLoginCredentials.field_k.field_d, 111);
             var5.justifyPanelContents(param1 ^ 22517);
           }
           var4.field_e.drawPanel(34, -127, 159);
-          wj.field_k.drawOpaque(-(wj.field_k.field_c / 2) + 219, 414);
+          AlternateUsernameLoginCredentials.field_k.drawOpaque(-(AlternateUsernameLoginCredentials.field_k.field_c / 2) + 219, 414);
           qh.field_c.drawParagraph(VolumeScaledPcmStream.field_q, 139, 461, 502, 1000, 0, -1, 0, 0, (dd.field_c.field_x * 3 + 3) / 2);
           SoftwareRasterizer.drawRectangleOutline(0, 0, 640, 480, 16777215);
         } catch (RuntimeException runtimeException) {
@@ -1829,7 +1829,7 @@ public final class Torquing extends NetworkGameClient {
           var2_int = 0;
           if (!DisplayMode.a(-1)) {
             if (!ee.field_s) {
-              RandomAccessCacheFile.a(-16513, da.field_g);
+              RandomAccessCacheFile.a(-16513, AccountIdentifierState.field_g);
               if (this.advanceGameAssetLoading(true, (byte) -102)) {
                 this.initializeTitleScreen(122);
                 ee.field_s = true;
@@ -1915,7 +1915,7 @@ public final class Torquing extends NetworkGameClient {
               }
               return;
             }
-            if (!je.a((byte) 69)) {
+            if (!UnderlinedTextRenderer.isGuestSession((byte) 69)) {
               this.flushQueuedProgressUpdates(true);
             }
           }
@@ -1960,7 +1960,7 @@ public final class Torquing extends NetworkGameClient {
                   }
                 } else {
                   var3Lifetime1 = SectorCacheStore.field_e ^ 1073741824;
-                  if (!je.a((byte) 67)) {
+                  if (!UnderlinedTextRenderer.isGuestSession((byte) 67)) {
                     if (var3Lifetime1 != 0) {
                       if (1 == var3Lifetime1) {
                         fn.field_c = 2;
@@ -2245,7 +2245,7 @@ public final class Torquing extends NetworkGameClient {
         int[] var4Lifetime1;
         var8 = field_u;
         try {
-          nl.field_s = qg.a(e.field_b, rp.field_d, "kartika13", "", 255);
+          nl.field_s = qg.a(UsernameLoginCredentials.field_b, rp.field_d, "kartika13", "", 255);
           var9 = ip.a(rg.field_v, -119, "", "smallfont");
           var20 = TooltipPanel.field_l.getFileByName(param0 - 116, "smallfont", "");
           FullscreenStatusDialog.field_N = ok.a(var9, 256, var20);
@@ -2330,7 +2330,7 @@ public final class Torquing extends NetworkGameClient {
           LoginMethod.field_b = PlayerBall.openIndexedResourceArchive(-27646, 12);
           eg.field_t = PlayerBall.openIndexedResourceArchive(-27646, 13);
           n.field_q = PlayerBall.openIndexedResourceArchive(-27646, 14);
-          kc.a(1, rp.field_d, e.field_b);
+          kc.a(1, rp.field_d, UsernameLoginCredentials.field_b);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "Torquing.NA(" + param0 + ')');
         }

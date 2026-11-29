@@ -141,9 +141,9 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           } else {
             if (this.field_F) {
               this.field_B.field_n = ScaledRectangle.field_m;
-              this.field_B.renderer = (WidgetRenderer) ((Object) new je());
+              this.field_B.renderer = (WidgetRenderer) ((Object) new UnderlinedTextRenderer());
             } else {
-              this.field_B.renderer = (WidgetRenderer) ((Object) new je());
+              this.field_B.renderer = (WidgetRenderer) ((Object) new UnderlinedTextRenderer());
             }
           }
           this.y = 15;
@@ -413,7 +413,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
               param1.e(12, 97);
               var4[var5] = var6;
             } else {
-              var6_int = param1.e(ci.a(-1 + var5, 2), -64);
+              var6_int = param1.e(AccountValidationSupport.signedBitLength(-1 + var5, 2), -64);
               var4[var5] = var4[var6_int];
             }
           }

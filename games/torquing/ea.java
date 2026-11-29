@@ -35,7 +35,7 @@ final class ea extends am {
         int[] var8 = var20[0];
         int[] var9 = var20[1];
         int[] var10 = var20[2];
-        for (var11 = 0; ci.field_c > var11; var11++) {
+        for (var11 = 0; AccountValidationSupport.field_c > var11; var11++) {
           var8[var11] = 4096 - var29[var11];
           var9[var11] = 4096 - var30[var11];
           var10[var11] = -var31[var11] + 4096;
@@ -76,7 +76,7 @@ final class ea extends am {
         var3 = var7;
         if (this.field_l.field_b) {
           var4 = this.b(0, 0, param1);
-          for (var5 = 0; ci.field_c > var5; var5++) {
+          for (var5 = 0; AccountValidationSupport.field_c > var5; var5++) {
             var7[var5] = -var4[var5] + 4096;
           }
         }

@@ -23,7 +23,7 @@ final class AccountConnectionPhase {
         if (qi.field_a == this) {
           return true;
         }
-        if (p.field_t == this) {
+        if (QuickChatPhrase.field_t == this) {
           return true;
         }
         if (this != w.field_cb) {

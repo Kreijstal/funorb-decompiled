@@ -127,13 +127,13 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static bc a(String param0, String param1, int param2, boolean param3) {
+    final static LoginCredentials createCredentialsFromLoginInput(String param0, String param1, int param2, boolean param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         CharSequence var7 = null;
-        bc stackIn_2_0 = null;
-        bc stackIn_7_0 = null;
+        LoginCredentials stackIn_2_0 = null;
+        LoginCredentials stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -144,7 +144,7 @@ final class AgeValidator extends TextFieldValidator {
           var4_long = 0L;
           var6 = null;
           if (param2 != 130) {
-            stackIn_2_0 = (bc) null;
+            stackIn_2_0 = (LoginCredentials) null;
             return stackIn_2_0;
           }
           if (param0.indexOf('@') != -1) {
@@ -153,7 +153,7 @@ final class AgeValidator extends TextFieldValidator {
             var7 = (CharSequence) ((Object) param0);
             var4_long = UrlRequest.encodeBase37AccountName(var7, (byte) 91);
           }
-          stackIn_7_0 = tp.a((byte) -51, param3, param1, (String) (var6), var4_long);
+          stackIn_7_0 = tp.createLoginCredentials((byte) -51, param3, param1, (String) (var6), var4_long);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

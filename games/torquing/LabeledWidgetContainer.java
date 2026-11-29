@@ -78,7 +78,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static int a(da param0, String param1, int param2, da param3, int param4, boolean param5, int param6) {
+    final static int pollAccountCreationOrValidation(AccountIdentifierState param0, String param1, int param2, AccountIdentifierState param3, int param4, boolean param5, int param6) {
         int var12 = 0;
         int stackIn_5_0 = 0;
         PacketBuffer stackIn_11_0 = null;
@@ -106,7 +106,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         String var11_ref_String = null;
         int var11 = 0;
         int var13 = 0;
-        da var14 = null;
+        AccountIdentifierState var14 = null;
         String var15 = null;
         Object var16 = null;
         CharSequence var17 = null;
@@ -117,8 +117,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         var16 = null;
         var13 = Torquing.field_u;
         try {
-          var15 = param3.b((byte) -38);
-          var8 = param0.b((byte) -107);
+          var15 = param3.getIdentifierText((byte) -38);
+          var8 = param0.getIdentifierText((byte) -107);
           if (null == vk.field_E &&
             !mo.a(269, false)) {
             stackIn_5_0 = -1;
@@ -157,14 +157,14 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               jb.field_c.writeInt((byte) 60, AudioService.field_d.nextInt());
               jb.field_c.writeInt((byte) 60, AudioService.field_d.nextInt());
               stackIn_11_0 = jb.field_c;
-              if (!param3.a((byte) 104)) {
+              if (!param3.shouldSubmitForValidation((byte) 104)) {
                 stackIn_12_1 = "";
               } else {
                 stackIn_12_1 = var15;
               }
               ((PacketBuffer) (Object) stackIn_11_0).writePrefixedString(stackIn_12_1, (byte) -72);
               stackIn_14_0 = jb.field_c;
-              if (param0.a((byte) -113)) {
+              if (param0.shouldSubmitForValidation((byte) -113)) {
                 stackIn_15_1 = var8;
               } else {
                 stackIn_15_1 = "";
@@ -180,8 +180,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             ef.field_a = IntrusiveNode.field_c;
           }
           if (param2 != -25978) {
-            var14 = (da) null;
-            LabeledWidgetContainer.a((da) null, (String) null, 121, (da) null, -99, true, 19);
+            var14 = (AccountIdentifierState) null;
+            LabeledWidgetContainer.pollAccountCreationOrValidation((AccountIdentifierState) null, (String) null, 121, (AccountIdentifierState) null, -99, true, 19);
           }
           if (IntrusiveNode.field_c == ef.field_a &&
             BufferedSocket.a(1, param2 + 25978)) {

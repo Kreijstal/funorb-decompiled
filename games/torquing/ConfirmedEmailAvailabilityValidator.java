@@ -44,7 +44,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final cd getValidationStatus(int param0, String param1) {
-        up var3 = null;
+        EmailAvailabilityRequest var3 = null;
         RuntimeException var3_ref = null;
         cd stackIn_4_0 = null;
         cd stackIn_9_0 = null;
@@ -62,13 +62,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_4_0;
           }
           if (!param1.equals(this.field_m)) {
-            var3 = vf.a(param1, 0);
-            if (!var3.c(484)) {
+            var3 = vf.getOrRequestEmailAvailability(param1, 0);
+            if (!var3.isComplete(484)) {
               stackIn_9_0 = IsaacCipher.field_h;
               return stackIn_9_0;
             }
             this.field_m = param1;
-            this.field_o = var3.a(484);
+            this.field_o = var3.isAvailable(484);
           }
           if (!this.field_o) {
             stackIn_14_0 = so.field_u;

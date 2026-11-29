@@ -164,11 +164,11 @@ class InteractiveWidget extends UiWidget {
 
     final static void h(int param0) {
         if (op.field_i == 10) {
-          gq.a(114);
+          LoginCredentialKind.a(114);
           op.field_i = 11;
         } else {
           if (!s.h((byte) 124)) {
-            gq.a(114);
+            LoginCredentialKind.a(114);
             op.field_i = 11;
           }
         }

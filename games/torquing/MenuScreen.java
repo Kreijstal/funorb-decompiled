@@ -404,14 +404,14 @@ final class MenuScreen {
         boolean decompiledFrameCompleted0 = true;
         boolean decompiledFrameRemainder0 = true;
         var4 = EmailValidationError.field_b[this.field_h];
-        var5 = up.field_e[this.field_h];
+        var5 = EmailAvailabilityRequest.field_e[this.field_h];
         var6 = ok.field_C[this.field_h];
         var7 = de.field_c[this.field_h];
         if (this.field_h != 2) {
           if (this.field_h == 3 &&
             116 <= param0 &&
             param0 < 525) {
-            if ((je.a((byte) 102)) &&
+            if ((UnderlinedTextRenderer.isGuestSession((byte) 102)) &&
               (decompiledFrameRemainder0 = !(param2 < 205)) &&
               (decompiledFrameRemainder0 = !(param2 >= 245))) {
               return 2;
@@ -1075,7 +1075,7 @@ final class MenuScreen {
             if (this.field_h != 11) {
               while (NanoFrameTimer.pollKeyEvent((byte) -13)) {
                 stackIn_59_0 = 13;
-                stackIn_59_1 = e.field_f;
+                stackIn_59_1 = UsernameLoginCredentials.field_f;
                 if (var8 != 0) {
                   decompiledFrameCompleted2 = false;
                   break;
@@ -1334,7 +1334,7 @@ final class MenuScreen {
           var7 = this.field_e;
         }
         if (var7 == -1) {
-          if (je.a((byte) 59)) {
+          if (UnderlinedTextRenderer.isGuestSession((byte) 59)) {
             FullscreenStatusDialog.field_Q.drawCentred(nh.field_p, 320, 230, 0, -1);
             FullscreenStatusDialog.field_Q.drawParagraph(TriangleShadowMask.field_m, 47, 270, 534, 1000, 0, -1, 1, 0, 3 * MatchingFieldValidator.field_m.field_x / 2);
             if (var19 == 0) {
@@ -1813,7 +1813,7 @@ final class MenuScreen {
                             break regionExit2;
                           }
                           if (this.field_h == 10 &&
-                            !je.a((byte) 41)) {
+                            !UnderlinedTextRenderer.isGuestSession((byte) 41)) {
                             stackIn_78_0 = this.field_c;
                             stackIn_78_1 = true;
                             if (SocketConnector.field_f != 0) {
@@ -1884,7 +1884,7 @@ final class MenuScreen {
                         !param3) {
                         break regionExit2;
                       }
-                      if (!je.a((byte) 100)) {
+                      if (!UnderlinedTextRenderer.isGuestSession((byte) 100)) {
                         stackIn_96_0 = this.field_c;
                         stackIn_96_1 = true;
                         if (SocketConnector.field_f != 0) {
@@ -2286,7 +2286,7 @@ final class MenuScreen {
                   b.b(69);
                 }
                 if (this.field_a.isRightPressed(7632)) {
-                  wj.a(123);
+                  AlternateUsernameLoginCredentials.a(123);
                 }
                 if (var6 == on.field_c) {
                   break regionExit2;
@@ -2415,7 +2415,7 @@ final class MenuScreen {
         if (param0 >= -118) {
           this.field_h = -8;
         }
-        return up.field_e[this.field_h];
+        return EmailAvailabilityRequest.field_e[this.field_h];
     }
 
     final void renderMenuScreen(int param0) {
@@ -2517,7 +2517,7 @@ final class MenuScreen {
             }
           }
           if (this.field_h == 3) {
-            if (!je.a((byte) 95)) {
+            if (!UnderlinedTextRenderer.isGuestSession((byte) 95)) {
               this.a(27, (byte) 107);
               if (var8 == 0) {
                 break regionExit1;
@@ -2649,7 +2649,7 @@ final class MenuScreen {
                     break regionExit1;
                   }
                   wb.b(-1);
-                  AccountRequestState.field_a[da.field_a].drawTransparent(245, 199);
+                  AccountRequestState.field_a[AccountIdentifierState.field_a].drawTransparent(245, 199);
                   if (mf.field_t < vi.field_a.length << 2) {
                     vi.a(-(mf.field_t >> 2) + vi.field_a.length, AccountRequestState.field_a[TextFieldValidator.field_h], 245, 199, vi.field_a);
                   }
@@ -2710,21 +2710,21 @@ final class MenuScreen {
             var3 < var2Lifetime2) {
             var15 = ol.field_d;
             var6 = var15;
-            if (je.a((byte) 46)) {
+            if (UnderlinedTextRenderer.isGuestSession((byte) 46)) {
               var6 = var15 + " " + IsaacCipher.field_i;
             }
             if (2 > var2Lifetime2 ||
               !(wp.field_w <= 0)) {
               var16 = bl.field_g;
               var6 = var16;
-              if (je.a((byte) 81)) {
+              if (UnderlinedTextRenderer.isGuestSession((byte) 81)) {
                 var6 = var16 + " " + IsaacCipher.field_i;
               }
             }
           }
           if (var2Lifetime2 > (var5Lifetime1 + 10)) {
             var6 = dd.field_b;
-            if (je.a((byte) 115)) {
+            if (UnderlinedTextRenderer.isGuestSession((byte) 115)) {
               var6 = v.field_j;
             }
           }
@@ -2743,7 +2743,7 @@ final class MenuScreen {
         int var4 = 0;
         int var2Lifetime1;
         var4 = Torquing.field_u;
-        if (e.field_f == 70) {
+        if (UsernameLoginCredentials.field_f == 70) {
           TriangleShadowMask.field_k = TriangleShadowMask.field_k ^ true;
           return;
         }
@@ -2751,10 +2751,10 @@ final class MenuScreen {
           boolean decompiledFrameRemainder2 = true;
           boolean decompiledFrameRemainder1 = true;
           if (MarkerSliderWidget.field_E >= 2 && (9 == this.field_h ||
-            0 == this.field_h) && (48 == e.field_f &&
+            0 == this.field_h) && (48 == UsernameLoginCredentials.field_f &&
             FullscreenStatusDialog.field_P[82])) {
             nh.field_k = wi.field_a.length;
-            decompiledFrameRemainder1 = !(!je.field_c);
+            decompiledFrameRemainder1 = !(!UnderlinedTextRenderer.field_c);
             if (decompiledFrameRemainder1) {
               wp.field_w = 1;
               ee.field_s = false;
@@ -2765,7 +2765,7 @@ final class MenuScreen {
           if (decompiledFrameRemainder1) {
             if ((4 == this.field_h) &&
               (decompiledFrameRemainder1 = !(this.field_a.isPointerHeld((byte) -116)))) {
-              if ((104 == e.field_f) &&
+              if ((104 == UsernameLoginCredentials.field_f) &&
                 (decompiledFrameRemainder1 = !(a.field_e <= 0))) {
                 a.field_e = a.field_e - 1;
                 RichTextLayout.field_m = RichTextLayout.field_m + 298;
@@ -2777,7 +2777,7 @@ final class MenuScreen {
                 }
               }
               if (decompiledFrameRemainder1) {
-                if ((e.field_f == 105) &&
+                if ((UsernameLoginCredentials.field_f == 105) &&
                   (decompiledFrameRemainder1 = !(hg.field_b.length <= (a.field_e + 1)))) {
                   RichTextLayout.field_m = RichTextLayout.field_m - 298;
                   a.field_e = a.field_e + 1;
@@ -2789,8 +2789,8 @@ final class MenuScreen {
                   }
                 }
                 if (decompiledFrameRemainder1) {
-                  if ((102 != e.field_f) &&
-                    (decompiledFrameRemainder1 = (103 == e.field_f))) {
+                  if ((102 != UsernameLoginCredentials.field_f) &&
+                    (decompiledFrameRemainder1 = (103 == UsernameLoginCredentials.field_f))) {
                     var2 = -a.field_e + (-1 + hg.field_b.length);
                     a.field_e = a.field_e + var2;
                     RichTextLayout.field_m = RichTextLayout.field_m - var2 * 298;
@@ -2813,9 +2813,9 @@ final class MenuScreen {
             }
             if ((decompiledFrameRemainder1) &&
               (this.field_h == 3)) {
-              if (e.field_f != 98 &&
-                e.field_f != 99) {
-                if (e.field_f == 96) {
+              if (UsernameLoginCredentials.field_f != 98 &&
+                UsernameLoginCredentials.field_f != 99) {
+                if (UsernameLoginCredentials.field_f == 96) {
                   if (this.field_a.field_g != -1) {
                     if (!(2 <= this.field_a.field_g)) {
                       this.field_a.selectOption(-this.field_a.field_g + 1, -1);
@@ -2831,7 +2831,7 @@ final class MenuScreen {
                   decompiledFrameRemainder2 = false;
                 }
                 else {
-                  decompiledFrameRemainder1 = (e.field_f == 97);
+                  decompiledFrameRemainder1 = (UsernameLoginCredentials.field_f == 97);
                   if (decompiledFrameRemainder1) {
                     if (-1 != this.field_a.field_g) {
                       if (!(2 <= this.field_a.field_g)) {
@@ -2858,7 +2858,7 @@ final class MenuScreen {
                 }
                 if (decompiledFrameRemainder0) {
                   if (this.field_a.field_g == -1) {
-                    if (99 != e.field_f) {
+                    if (99 != UsernameLoginCredentials.field_f) {
                       this.field_a.selectOption(WhirlpoolHasher.field_k, -1);
                       if (var4 != 0) {
                         this.field_a.selectOption(2, -1);
@@ -2965,7 +2965,7 @@ final class MenuScreen {
         int[] var28 = null;
         int var5Lifetime1;
         var18 = Torquing.field_u;
-        if (je.a((byte) 107)) {
+        if (UnderlinedTextRenderer.isGuestSession((byte) 107)) {
           var3 = 90 + param0;
           qh.field_c.drawCentred(rd.field_v, 320, var3 + qh.field_c.field_x, 0, -1);
           var3 = var3 + qh.field_c.field_x * 3;

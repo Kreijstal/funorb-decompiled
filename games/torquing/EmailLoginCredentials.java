@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rk extends bc {
+final class EmailLoginCredentials extends LoginCredentials {
     static String field_d;
     private String field_c;
     static String field_e;
     private String field_b;
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void writeToLoginBuffer(PacketBuffer param0, byte param1) {
         try {
           param0.writePrefixedString(this.field_c, (byte) -72);
           if (param1 != -71) {
             int[] var4 = (int[]) null;
-            rk.a((byte[]) null, (int[]) null, -81, (byte) 58, -51);
+            EmailLoginCredentials.a((byte[]) null, (int[]) null, -81, (byte) 58, -51);
           }
           param0.writeBase38String((byte) -107, this.field_b);
         } catch (RuntimeException runtimeException) {
@@ -90,15 +90,15 @@ final class rk extends bc {
         field_d = null;
     }
 
-    final gq a(boolean param0) {
+    final LoginCredentialKind getCredentialKind(boolean param0) {
         if (param0) {
           int[] var3 = (int[]) null;
-          rk.a((byte[]) null, (int[]) null, -108, (byte) -100, 71);
+          EmailLoginCredentials.a((byte[]) null, (int[]) null, -108, (byte) -100, 71);
         }
         return ResizableModalDialog.field_J;
     }
 
-    rk(String param0, String param1) {
+    EmailLoginCredentials(String param0, String param1) {
         try {
           this.field_c = param0;
           this.field_b = param1;

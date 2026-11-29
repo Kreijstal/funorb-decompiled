@@ -5,7 +5,7 @@ abstract class ResizableModalDialog extends ModalDialog {
     private int field_F;
     private int field_I;
     private int field_H;
-    static gq field_J;
+    static LoginCredentialKind field_J;
     private int field_G;
     private int field_M;
     private int field_K;
@@ -218,7 +218,7 @@ abstract class ResizableModalDialog extends ModalDialog {
     }
 
     static {
-        field_J = new gq(3);
+        field_J = new LoginCredentialKind(3);
         field_L = new PlayerBall();
         field_E = -1;
     }

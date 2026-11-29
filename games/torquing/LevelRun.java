@@ -153,7 +153,7 @@ final class LevelRun {
         var9 = Torquing.field_u;
         try {
           var10 = new LevelCompletionUpdate(0, this.field_L, this.field_N, this.field_S, this.field_F, this.field_G);
-          if (!je.a((byte) 77)) {
+          if (!UnderlinedTextRenderer.isGuestSession((byte) 77)) {
             le.a((byte) 83, 5, var10);
           } else {
             ArchiveSourceManager.field_l.addFirst((byte) 54, var10);
@@ -526,7 +526,7 @@ final class LevelRun {
           }
           this.prepareRunScoreDisplay(9);
           this.field_g = true;
-          if (!je.a((byte) 77)) {
+          if (!UnderlinedTextRenderer.isGuestSession((byte) 77)) {
             stackIn_19_0 = this.field_A;
             stackIn_19_1 = true;
             if (SocketConnector.field_f == 0) {
@@ -583,9 +583,9 @@ final class LevelRun {
             if (null != var5 &&
               31 == var5.field_r) {
               var6 = var5.getObjectModel(-2).field_k;
-              gq.a(var6.field_f, 4, param1);
-              gq.a(var6.field_s, 4, param1);
-              gq.a(var6.field_l, 4, param1);
+              LoginCredentialKind.a(var6.field_f, 4, param1);
+              LoginCredentialKind.a(var6.field_s, 4, param1);
+              LoginCredentialKind.a(var6.field_l, 4, param1);
               return;
             }
             var4++;
@@ -776,7 +776,7 @@ final class LevelRun {
             if (0 < this.field_U &&
               IsaacCipher.field_l == null) {
               if (this.field_U > 0 &&
-                !je.a((byte) 85)) {
+                !UnderlinedTextRenderer.isGuestSession((byte) 85)) {
                 var4 = IterableNodeHashTable.field_c;
                 var5 = var4;
                 if (var5 != null &&
@@ -826,7 +826,7 @@ final class LevelRun {
           this.field_B.addFirst((byte) 54, new tj(param0));
           if (!this.field_t) {
             var5 = new AchievementProgressUpdate(param0, param2, this.field_N, this.field_S, this.field_F, this.field_G);
-            if (je.a((byte) 61)) {
+            if (UnderlinedTextRenderer.isGuestSession((byte) 61)) {
               SingleChildWidgetContainer.field_y.addFirst((byte) 54, var5);
             } else {
               wc.a(var5, (byte) 99, 4);
@@ -1269,7 +1269,7 @@ final class LevelRun {
             this.field_T = AccountRegistrationPanel.a("ff9040", "ffffff", -93, this.field_T.toString());
             this.completeLevelRun(62);
             IterableNodeHashTable.field_c = null;
-            if (!je.a((byte) 117)) {
+            if (!UnderlinedTextRenderer.isGuestSession((byte) 117)) {
               IsaacCipher.field_l = RadialSelectorWidget.a(true, this.field_j, this.field_M, 11, this.field_o, 3, this.field_l, new int[]{this.field_U}, 65524);
             }
             this.field_l = this.field_l - this.field_U;
@@ -1341,16 +1341,16 @@ final class LevelRun {
             this.field_x < 512) {
             var25 = ql.field_u;
             this.field_x = Math.min(512, this.field_x + 10);
-            bc.field_a.setIdentity(true);
+            LoginCredentials.field_a.setIdentity(true);
             var25.setFromAxisAngle(0.0, 0.0, 1.0, (byte) 51, 3.141592653589793 * (double)(AccountNameAvailabilityValidator.field_m[this.field_v][2] * 2) / 2048.0);
-            bc.field_a.multiplyAndNormalize(var25, 65536);
+            LoginCredentials.field_a.multiplyAndNormalize(var25, 65536);
             var25.setFromAxisAngle(1.0, 0.0, 0.0, (byte) 54, 3.141592653589793 * (double)(2 * AccountNameAvailabilityValidator.field_m[this.field_v][0]) / 2048.0);
-            bc.field_a.multiplyAndNormalize(var25, 65536);
+            LoginCredentials.field_a.multiplyAndNormalize(var25, 65536);
             var25.setFromAxisAngle(0.0, 1.0, 0.0, (byte) 63, (double)(AccountNameAvailabilityValidator.field_m[this.field_v][1] * 2) * 3.141592653589793 / 2048.0);
-            bc.field_a.multiplyAndNormalize(var25, 65536);
+            LoginCredentials.field_a.multiplyAndNormalize(var25, 65536);
             var25.setFromAxisAngle(0.0, 0.0, 1.0, (byte) 87, 3.141592653589793 * (double)(2 * -this.field_x) / 2048.0);
-            bc.field_a.multiplyAndNormalize(var25, 65536);
-            bc.field_a.writeFixedPointRotationMatrix(ProxySocketConnector.field_i, (byte) 113);
+            LoginCredentials.field_a.multiplyAndNormalize(var25, 65536);
+            LoginCredentials.field_a.writeFixedPointRotationMatrix(ProxySocketConnector.field_i, (byte) 113);
             re.field_d[0] = 80.0 * (double)TriangleRasterizer.field_l[this.field_x] / 65535.0;
             re.field_d[1] = (double)TriangleRasterizer.field_o[this.field_x] * 80.0 / 65535.0;
             this.field_h = Double.NEGATIVE_INFINITY;
@@ -1508,7 +1508,7 @@ final class LevelRun {
                   if (0 > this.field_k) {
                     this.prepareRunScoreDisplay(9);
                     this.field_g = true;
-                    if (je.a((byte) 69)) {
+                    if (UnderlinedTextRenderer.isGuestSession((byte) 69)) {
                       if (this.field_U == 0) {
                         if (SocketConnector.field_f == 0) {
                           stackIn_291_0 = (this.field_L != 0) ? 1 : 0;

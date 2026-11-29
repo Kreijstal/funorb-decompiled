@@ -57,7 +57,7 @@ final class te extends am {
           var8 = var30;
           for (var9_int = param1 - this.field_u; var9_int <= param1 + this.field_u; var9_int++) {
             var46 = this.c(24066, NameSuggestionsPanel.field_I & var9_int, 0);
-            var50 = new int[3][ci.field_c];
+            var50 = new int[3][AccountValidationSupport.field_c];
             var12 = 0;
             var13 = 0;
             var14 = 0;
@@ -74,7 +74,7 @@ final class te extends am {
             var19 = var50[1];
             var20 = var50[2];
             var21 = 0;
-            while (ci.field_c > var21) {
+            while (AccountValidationSupport.field_c > var21) {
               var18[var21] = var7 * var12 >> 16;
               var19[var21] = var7 * var13 >> 16;
               var20[var21] = var14 * var7 >> 16;
@@ -93,7 +93,7 @@ final class te extends am {
           var9 = var37[0];
           var10 = var37[1];
           var11 = var37[2];
-          for (var12Lifetime1 = 0; ci.field_c > var12Lifetime1; var12Lifetime1++) {
+          for (var12Lifetime1 = 0; AccountValidationSupport.field_c > var12Lifetime1; var12Lifetime1++) {
             var13Lifetime1 = 0;
             var14Lifetime1 = 0;
             var15 = 0;
@@ -148,7 +148,7 @@ final class te extends am {
           var8 = var17;
           for (var9 = -this.field_u + param1; this.field_u + param1 >= var9; var9++) {
             var10_ref_int__ = this.b(0, 0, NameSuggestionsPanel.field_I & var9);
-            var18 = new int[ci.field_c];
+            var18 = new int[AccountValidationSupport.field_c];
             var16 = var18;
             var11_ref_int__ = var16;
             var12 = 0;
@@ -157,7 +157,7 @@ final class te extends am {
             }
             var15 = 0;
             var13Lifetime1 = var15;
-            while (ci.field_c > var15) {
+            while (AccountValidationSupport.field_c > var15) {
               var11_ref_int__[var15] = var7 * var12 >> 16;
               var12 = var12 - var10_ref_int__[-this.field_s + var15 & SingleChildWidgetContainer.field_A];
               var15++;
@@ -165,7 +165,7 @@ final class te extends am {
             }
             var8[var9 + this.field_u - param1] = var18;
           }
-          for (var9Lifetime1 = 0; var9Lifetime1 < ci.field_c; var9Lifetime1++) {
+          for (var9Lifetime1 = 0; var9Lifetime1 < AccountValidationSupport.field_c; var9Lifetime1++) {
             var10 = 0;
             for (var11 = 0; var4 > var11; var11++) {
               var10 = var10 + var19[var11][var9Lifetime1];

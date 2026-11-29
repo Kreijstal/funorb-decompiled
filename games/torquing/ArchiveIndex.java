@@ -79,10 +79,10 @@ final class ArchiveIndex {
             CharSequence var6 = (CharSequence) null;
             ArchiveIndex.a(-33, (CharSequence) null);
           }
-          LevelCompletionUpdate.field_q = ci.a(-121, "");
-          LevelCompletionUpdate.field_q.a(84, false);
+          LevelCompletionUpdate.field_q = AccountValidationSupport.createEmailAvailabilityRequest(-121, "");
+          LevelCompletionUpdate.field_q.complete(84, false);
           re.a(param4, true, param3, param1);
-          gh.b(1);
+          QuickChatPhraseCache.initializeDialogHost(1);
           bh.field_a = tp.field_h;
           Model.field_o = tp.field_h;
         } catch (RuntimeException runtimeException) {

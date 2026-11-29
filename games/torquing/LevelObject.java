@@ -276,7 +276,7 @@ final class LevelObject extends LevelEntity {
                       if (var9 != 6) {
                         if (var9 == 8) {
                           param0.incrementRepulsionCharges(0);
-                          param0.field_e.addFirst((byte) 54, new FloatingLevelText(je.field_i, var7, var8, 3));
+                          param0.field_e.addFirst((byte) 54, new FloatingLevelText(UnderlinedTextRenderer.field_i, var7, var8, 3));
                           DisplayNameSelectionPanel.playGameSound(param1 + 81, DisplayNameSelectionPanel.field_F[18]);
                         } else {
                           if (9 != var9 &&

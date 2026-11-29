@@ -62,7 +62,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_18_0;
           }
           if (var6.length() <= 0) {
-            stackIn_33_0 = ci.field_b;
+            stackIn_33_0 = AccountValidationSupport.field_b;
             return stackIn_33_0;
           }
           if (GzipDecompressor.a(true, var5, var6)) {

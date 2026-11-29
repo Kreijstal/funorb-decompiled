@@ -11,7 +11,7 @@ final class hb extends am {
     static StandardContentDialog field_x;
     private int field_v;
 
-    final static da a(boolean param0) {
+    final static AccountIdentifierState getRegistrationLoginIdentifier(boolean param0) {
         if (param0) {
           hb.clearStaticReferences(48);
         }
@@ -20,7 +20,7 @@ final class hb extends am {
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
-        return new da(AccountRegistrationPanel.i(20), dc.b(true));
+        return new AccountIdentifierState(AccountRegistrationPanel.i(20), dc.b(true));
     }
 
     final static void a(int param0, boolean param1, Sprite param2, int param3, int param4, int param5, int param6, int param7) {
@@ -182,7 +182,7 @@ final class hb extends am {
           field_s = 59;
         }
         if (this.field_l.field_b) {
-          for (var4 = 0; ci.field_c > var4; var4++) {
+          for (var4 = 0; AccountValidationSupport.field_c > var4; var4++) {
             var5 = (IntrusiveNode.field_b[var4] << 12) / this.field_z + this.field_v;
             var6 = (ByteStorage.field_a[param1] << 12) / this.field_z + this.field_t;
             var7 = var5;

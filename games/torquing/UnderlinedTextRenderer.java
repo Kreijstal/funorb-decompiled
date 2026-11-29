@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class je implements WidgetRenderer {
+final class UnderlinedTextRenderer implements WidgetRenderer {
     private int field_d;
     private int field_b;
     static ResourceArchive field_f;
@@ -83,7 +83,7 @@ final class je implements WidgetRenderer {
         field_f = null;
     }
 
-    final static Model a(ResourceArchive param0, String param1, String param2, byte param3) {
+    final static Model loadModelByName(ResourceArchive param0, String param1, String param2, byte param3) {
         MeshGeometry var4 = null;
         RuntimeException var4_ref = null;
         Object stackIn_4_0 = null;
@@ -155,7 +155,7 @@ final class je implements WidgetRenderer {
             return;
           }
           var3 = (String) null;
-          je.a((ResourceArchive) null, (String) null, (String) null, (byte) 82);
+          UnderlinedTextRenderer.loadModelByName((ResourceArchive) null, (String) null, (String) null, (byte) 82);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -214,7 +214,7 @@ final class je implements WidgetRenderer {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isGuestSession(byte param0) {
         if (param0 < 40) {
           field_a = -119;
           return kb.field_h;
@@ -222,13 +222,13 @@ final class je implements WidgetRenderer {
         return kb.field_h;
     }
 
-    public je() {
+    public UnderlinedTextRenderer() {
         this.field_b = 1;
         this.field_d = 1;
         this.field_h = TranslucentSpriteLayer.field_e;
     }
 
-    je(BitmapFont param0, int param1, int param2) {
+    UnderlinedTextRenderer(BitmapFont param0, int param1, int param2) {
         try {
           this.field_d = param2;
           this.field_h = param0;

@@ -163,7 +163,7 @@ final class cq extends am {
           var33 = var27[2];
           var25 = var33;
           var10 = var25;
-          for (var11 = 0; var11 < ci.field_c; var11++) {
+          for (var11 = 0; var11 < AccountValidationSupport.field_c; var11++) {
             var13 = var39[var11];
             var12 = var13 - this.field_z[0];
             if (0 > var12) {

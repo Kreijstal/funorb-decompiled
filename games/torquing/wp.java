@@ -51,11 +51,11 @@ final class wp extends am {
         }
     }
 
-    final static da b(int param0) {
+    final static AccountIdentifierState getRegistrationEmailIdentifier(int param0) {
         if (param0 >= -51) {
-          return (da) null;
+          return (AccountIdentifierState) null;
         }
-        return new da(VertexMesh.d((byte) -77), sd.b(2));
+        return new AccountIdentifierState(VertexMesh.d((byte) -77), sd.b(2));
     }
 
     final static void a(int param0, int param1, int param2, boolean param3, int param4, Sprite[] param5) {
@@ -165,7 +165,7 @@ final class wp extends am {
                     var5 = 4096;
                     break scanLoop1;
                   }
-                  ArrayBlockSupport.fillInts(var13, 0, ci.field_c, var5);
+                  ArrayBlockSupport.fillInts(var13, 0, AccountValidationSupport.field_c, var5);
                   return var3;
                 }
                 var6++;
@@ -173,12 +173,12 @@ final class wp extends am {
               }
               break;
             }
-            ArrayBlockSupport.fillInts(var13, 0, ci.field_c, var5);
+            ArrayBlockSupport.fillInts(var13, 0, AccountValidationSupport.field_c, var5);
             decompiledFrameRemainder0 = false;
           }
           else {
             var5Lifetime1 = 0;
-            while (!(ci.field_c <= var5Lifetime1)) {
+            while (!(AccountValidationSupport.field_c <= var5Lifetime1)) {
               var6Lifetime1 = 0;
               var7 = 0;
               var8 = IntrusiveNode.field_b[var5Lifetime1];
@@ -237,7 +237,7 @@ final class wp extends am {
     public static void a(boolean param0) {
         field_v = null;
         if (!param0) {
-          wp.b(110);
+          wp.getRegistrationEmailIdentifier(110);
         }
     }
 

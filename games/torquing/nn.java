@@ -17,7 +17,7 @@ final class nn {
         }
         Js5Transport.field_n = new String[]{vk.field_x, to.field_r, mi.field_u, bq.field_b, w.field_gb, nc.field_b, un.field_f, bl.field_e};
         if (param0 < -21) {
-          NodeHashTableIterator.field_a = new String[]{ld.field_b, hm.field_t, da.field_e, qj.field_a, TriangleContactSupport.field_j};
+          NodeHashTableIterator.field_a = new String[]{ld.field_b, hm.field_t, AccountIdentifierState.field_e, qj.field_a, TriangleContactSupport.field_j};
           GrowableIntArray.field_d[2] = ai.field_m;
           GrowableIntArray.field_d[0] = ae.field_lb;
           GrowableIntArray.field_d[1] = qe.field_a;
@@ -39,7 +39,7 @@ final class nn {
           hb.field_u[15] = LoginPanel.field_M.toUpperCase();
           hb.field_u[16] = eg.field_y.toUpperCase();
           hb.field_u[17] = bm.field_l.toUpperCase();
-          hb.field_u[21] = rk.field_e.toUpperCase();
+          hb.field_u[21] = EmailLoginCredentials.field_e.toUpperCase();
           hb.field_u[22] = te.field_t.toUpperCase();
           hb.field_u[23] = ValidatedTextField.field_M.toUpperCase();
           po.field_t[2] = SpriteState.field_q;
@@ -59,7 +59,7 @@ final class nn {
           return;
         }
         field_c = (Js5Transport) null;
-        NodeHashTableIterator.field_a = new String[]{ld.field_b, hm.field_t, da.field_e, qj.field_a, TriangleContactSupport.field_j};
+        NodeHashTableIterator.field_a = new String[]{ld.field_b, hm.field_t, AccountIdentifierState.field_e, qj.field_a, TriangleContactSupport.field_j};
         GrowableIntArray.field_d[2] = ai.field_m;
         GrowableIntArray.field_d[0] = ae.field_lb;
         GrowableIntArray.field_d[1] = qe.field_a;
@@ -81,7 +81,7 @@ final class nn {
         hb.field_u[15] = LoginPanel.field_M.toUpperCase();
         hb.field_u[16] = eg.field_y.toUpperCase();
         hb.field_u[17] = bm.field_l.toUpperCase();
-        hb.field_u[21] = rk.field_e.toUpperCase();
+        hb.field_u[21] = EmailLoginCredentials.field_e.toUpperCase();
         hb.field_u[22] = te.field_t.toUpperCase();
         hb.field_u[23] = ValidatedTextField.field_M.toUpperCase();
         po.field_t[2] = SpriteState.field_q;

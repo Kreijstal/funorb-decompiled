@@ -68,7 +68,7 @@ final class b extends am {
         }
         if (this.field_l.field_b) {
           var4 = ByteStorage.field_a[param1];
-          for (var5 = 0; var5 < ci.field_c; var5++) {
+          for (var5 = 0; var5 < AccountValidationSupport.field_c; var5++) {
             var7[var5] = this.d(-5951, var4, IntrusiveNode.field_b[var5]) % 4096;
           }
         }

@@ -40,7 +40,7 @@ final class sd extends am {
         }
         var4 = ByteStorage.field_a[param1];
         var5 = -2048 + var4 >> 1;
-        for (var6 = 0; ci.field_c > var6; var6++) {
+        for (var6 = 0; AccountValidationSupport.field_c > var6; var6++) {
           var8 = IntrusiveNode.field_b[var6];
           var9 = var8 - 2048 >> 1;
           if (this.field_v == 0) {
@@ -161,10 +161,10 @@ final class sd extends am {
 
     final static boolean b(int param0) {
         if (param0 == 2) {
-          return !LevelCompletionUpdate.field_q.c(484) ? true : false;
+          return !LevelCompletionUpdate.field_q.isComplete(484) ? true : false;
         }
         sd.b(107);
-        return !LevelCompletionUpdate.field_q.c(484) ? true : false;
+        return !LevelCompletionUpdate.field_q.isComplete(484) ? true : false;
     }
 
     final void a(PacketBuffer param0, int param1, int param2) {

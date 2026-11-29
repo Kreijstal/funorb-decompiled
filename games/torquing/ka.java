@@ -112,7 +112,7 @@ final class ka extends IntrusiveNode {
               ProgressMessageDialog.field_Z[-1 + var4] = 0;
               IndexedSpriteLayer.field_e[0] = 5;
             } else if (go.field_x == 4) {
-              var3_int = rf.a(dd.field_e, ArchiveSourceManager.field_e, field_j, 75, wj.field_j);
+              var3_int = rf.a(dd.field_e, ArchiveSourceManager.field_e, field_j, 75, AlternateUsernameLoginCredentials.field_j);
               var4 = 2 + var3_int;
               ProgressMessageDialog.field_Z = new int[var4];
               wh.field_z = new String[var4];

@@ -6,7 +6,7 @@ final class LoginRequestBuilder {
     static SoundCache field_a;
     static fn field_b;
 
-    final static void buildLoginRequest(bc param0, int param1, boolean param2, int param3, boolean param4) {
+    final static void buildLoginRequest(LoginCredentials param0, int param1, boolean param2, int param3, boolean param4) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -27,7 +27,7 @@ final class LoginRequestBuilder {
           jb.field_c.writeInt((byte) 60, od.field_s[3]);
           ClientException.a(jb.field_c, 24);
           jb.field_c.writeShort(param1, 103);
-          param0.a(jb.field_c, (byte) -71);
+          param0.writeToLoginBuffer(jb.field_c, (byte) -71);
           wa.field_d.position = 0;
           if (param2) {
             wa.field_d.writeByte(90, 18);

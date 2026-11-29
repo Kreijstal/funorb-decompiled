@@ -57,9 +57,9 @@ final class nb extends am {
         } else {
           var4 = this.b(0, 0, this.field_t ? NameSuggestionsPanel.field_I - param1 : param1);
           if (!this.field_s) {
-            ArrayBlockSupport.copyIntRange(var4, 0, var7, 0, ci.field_c);
+            ArrayBlockSupport.copyIntRange(var4, 0, var7, 0, AccountValidationSupport.field_c);
           } else {
-            for (var5 = 0; var5 < ci.field_c; var5++) {
+            for (var5 = 0; var5 < AccountValidationSupport.field_c; var5++) {
               var3[var5] = var4[SingleChildWidgetContainer.field_A - var5];
             }
           }
@@ -119,7 +119,7 @@ final class nb extends am {
           var9 = var21[1];
           var10 = var21[2];
           if (this.field_s) {
-            for (var11 = 0; var11 < ci.field_c; var11++) {
+            for (var11 = 0; var11 < AccountValidationSupport.field_c; var11++) {
               var8[var11] = var5[SingleChildWidgetContainer.field_A - var11];
               var9[var11] = var6[-var11 + SingleChildWidgetContainer.field_A];
               var10[var11] = var7[-var11 + SingleChildWidgetContainer.field_A];
@@ -127,7 +127,7 @@ final class nb extends am {
           } else {
             var14 = 0;
             var11 = var14;
-            while (var14 < ci.field_c) {
+            while (var14 < AccountValidationSupport.field_c) {
               var8[var14] = var22[var14];
               var9[var14] = var23[var14];
               var10[var14] = var24[var14];
@@ -158,7 +158,7 @@ final class nb extends am {
         }
         ee.a(true);
         qd.b(param0 ^ 1);
-        ci.a(0);
+        AccountValidationSupport.closeClientCacheResources(0);
         if (PolygonShadowCaster.hasLoginOrSessionSocket((byte) -34)) {
           wa.field_d.f(121, 1);
           DropTargetWidgetContainer.a((byte) -81, 0);

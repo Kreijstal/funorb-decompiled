@@ -34,7 +34,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var6 = this.y + param2 + (this.height >> 1);
         var8 = this.field_F.getValidationStatus((byte) -87);
         if (var8 == IntrusiveNode.field_a) {
-          var16 = wj.field_h[0];
+          var16 = AlternateUsernameLoginCredentials.field_h[0];
           var9 = var16.field_w << 1;
           var10 = var16.field_u << 1;
           if (ByteStorage.field_b == null) {
@@ -61,18 +61,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
         if (IsaacCipher.field_h != var8) {
           if (var8 == so.field_u) {
-            var14 = wj.field_h[2];
+            var14 = AlternateUsernameLoginCredentials.field_h[2];
             var14.drawAdditive(-(var14.field_s >> 1) + var5, var6 - (var14.field_t >> 1), 256);
             return;
           }
           if (so.field_s != var8) {
             return;
           }
-          var13 = wj.field_h[1];
+          var13 = AlternateUsernameLoginCredentials.field_h[1];
           var13.drawAdditive(var5 - (var13.field_s >> 1), -(var13.field_t >> 1) + var6, 256);
           return;
         }
-        var15 = wj.field_h[0];
+        var15 = AlternateUsernameLoginCredentials.field_h[0];
         var9Lifetime1 = var15.field_w << 1;
         var10Lifetime1 = var15.field_u << 1;
         if (ByteStorage.field_b == null) {

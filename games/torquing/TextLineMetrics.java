@@ -19,7 +19,7 @@ final class TextLineMetrics {
           gi.field_d = param6;
           wh.field_w = param3;
           DiskArchiveRequest.field_y = param5;
-          up.field_d = param2;
+          EmailAvailabilityRequest.field_d = param2;
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "kp.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }

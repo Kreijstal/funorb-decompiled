@@ -107,7 +107,7 @@ final class NanoFrameTimer extends FrameTimer {
           if (IntrusiveNode.field_g == WhirlpoolHasher.field_d) {
             return false;
           }
-          e.field_f = ol.field_c[IntrusiveNode.field_g];
+          UsernameLoginCredentials.field_f = ol.field_c[IntrusiveNode.field_g];
           ViewportSizingController.field_t = LoginPanel.field_H[IntrusiveNode.field_g];
           IntrusiveNode.field_g = 127 & 1 + IntrusiveNode.field_g;
           stackIn_8_0 = true;

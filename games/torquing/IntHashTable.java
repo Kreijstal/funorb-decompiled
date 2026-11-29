@@ -51,15 +51,15 @@ final class IntHashTable {
             }
             if (ef.field_a == TextHotspotBounds.field_o) {
               if (!param3) {
-                LevelEntity.field_i = AgeValidator.a(param1, param0, 130, false);
+                LevelEntity.field_i = AgeValidator.createCredentialsFromLoginInput(param1, param0, 130, false);
               }
               if (param3 ||
                 var9 != 0) {
-                LevelEntity.field_i = tp.a((byte) -51, false, param0, (String) null, qd.field_e);
+                LevelEntity.field_i = tp.createLoginCredentials((byte) -51, false, param0, (String) null, qd.field_e);
               }
               wa.field_d.position = 0;
               wa.field_d.writeByte(90, 14);
-              wa.field_d.writeByte(90, LevelEntity.field_i.a(false).field_a);
+              wa.field_d.writeByte(90, LevelEntity.field_i.getCredentialKind(false).field_a);
               DropTargetWidgetContainer.a((byte) -122, -1);
               ef.field_a = en.field_v;
             }
@@ -101,15 +101,15 @@ final class IntHashTable {
                 ef.field_a = ld.field_e;
                 oo.field_a = -1;
                 if (var9 != 0) {
-                  ef.field_a = p.field_t;
+                  ef.field_a = QuickChatPhrase.field_t;
                   oo.field_a = -1;
                 }
               } else {
-                ef.field_a = p.field_t;
+                ef.field_a = QuickChatPhrase.field_t;
                 oo.field_a = -1;
               }
             }
-            if (p.field_t == ef.field_a &&
+            if (QuickChatPhrase.field_t == ef.field_a &&
               ah.a(2)) {
               qd.field_e = ScaledVectorShape.field_d.readLong(param2 + 44);
               MarkerSliderWidget.field_E = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
@@ -151,8 +151,8 @@ final class IntHashTable {
                 pa.field_c = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
                 ef.field_a = w.field_cb;
               }
-              if (LevelEntity.field_i.a(false) != ResizableModalDialog.field_J) {
-                if (LevelEntity.field_i.a(false) == hg.field_f) {
+              if (LevelEntity.field_i.getCredentialKind(false) != ResizableModalDialog.field_J) {
+                if (LevelEntity.field_i.getCredentialKind(false) == hg.field_f) {
                   IntArrayReadRequest.field_l.rememberLoginMethod(ip.a(param2 ^ 18), false);
                   if (var9 != 0) {
                     mf.field_u.rememberLoginMethod(ip.a(param2 - 18), false);
@@ -486,7 +486,7 @@ final class IntHashTable {
                 var26 = param0.field_h[var23];
                 DefaultTextWidgetRenderer.field_d[var23] = (var26 * var18 + (var24 * var12 + var15 * var25) >> 16) + var9;
                 BufferedSocket.field_j[var23] = (var16 * var25 + (var24 * var13 + var19 * var26) >> 16) + var10;
-                up.field_b[var23] = var11 + (var20 * var26 + var25 * var17 + var14 * var24 >> 16);
+                EmailAvailabilityRequest.field_b[var23] = var11 + (var20 * var26 + var25 * var17 + var14 * var24 >> 16);
                 var24 = param0.field_K[var23];
                 var25 = param0.field_D[var23];
                 var26 = param0.field_n[var23];

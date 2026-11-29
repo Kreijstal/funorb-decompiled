@@ -248,7 +248,7 @@ final class ChecksummedPayloadRequest extends IntrusiveNode {
         }
     }
 
-    final static k a(int param0, int param1) {
+    final static k findQuickChatParameterType(int param0, int param1) {
         int var3 = 0;
         int var4 = Torquing.field_u;
         k[] var5 = MouseWheelInput.c(0);

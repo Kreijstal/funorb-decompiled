@@ -75,7 +75,7 @@ final class jg extends am {
         var3 = var8;
         if (this.field_l.field_b) {
           var4 = this.b(0, 0, param1);
-          for (var5 = 0; var5 < ci.field_c; var5++) {
+          for (var5 = 0; var5 < AccountValidationSupport.field_c; var5++) {
             var6 = var4[var5];
             stackIn_9_0 = var8;
             stackIn_9_1 = var5;

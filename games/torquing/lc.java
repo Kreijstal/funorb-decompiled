@@ -111,7 +111,7 @@ final class lc extends ro {
           var5 = var13[1];
           var6 = var13[2];
           var7 = this.field_u * (param1 % this.field_u);
-          for (var8 = 0; var8 < ci.field_c; var8++) {
+          for (var8 = 0; var8 < AccountValidationSupport.field_c; var8++) {
             var9 = this.field_s[var8 % this.field_x + var7];
             var6[var8] = ie.bitwiseAnd(4080, var9 << 4);
             var5[var8] = ie.bitwiseAnd(var9 >> 4, 4080);
@@ -146,7 +146,7 @@ final class lc extends ro {
             }
             return;
           }
-          var6 = nc.field_d[da.field_a];
+          var6 = nc.field_d[AccountIdentifierState.field_a];
           if (var6 == null) {
             if (DelayedPcmStream.field_o != null) {
               DelayedPcmStream.field_o.drawParagraph(vo.field_e, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);

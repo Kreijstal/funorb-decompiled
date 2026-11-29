@@ -7,7 +7,7 @@ final class LevelCompletionUpdate extends IntrusiveNode {
     int field_o;
     int field_m;
     static k field_r;
-    static up field_q;
+    static EmailAvailabilityRequest field_q;
     static int field_p;
     int field_n;
     int field_k;
@@ -38,7 +38,7 @@ final class LevelCompletionUpdate extends IntrusiveNode {
 
     final static void a(int param0, int param1, Sprite[] param2, byte param3) {
         try {
-          p.field_x = new fn(param2);
+          QuickChatPhrase.field_x = new fn(param2);
           if (param3 != -4) {
             field_l = (String[]) null;
           }

@@ -16,17 +16,17 @@ final class vf {
     static int field_d;
     static int[][] field_j;
 
-    final static up a(String param0, int param1) {
+    final static EmailAvailabilityRequest getOrRequestEmailAvailability(String param0, int param1) {
         RuntimeException var2 = null;
-        up stackIn_10_0 = null;
+        EmailAvailabilityRequest stackIn_10_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (LevelCompletionUpdate.field_q.c(param1 + 484) &&
-            !param0.equals(LevelCompletionUpdate.field_q.a((byte) -127))) {
-            LevelCompletionUpdate.field_q = ci.a(param1 ^ -120, param0);
+          if (LevelCompletionUpdate.field_q.isComplete(param1 + 484) &&
+            !param0.equals(LevelCompletionUpdate.field_q.getEmailAddress((byte) -127))) {
+            LevelCompletionUpdate.field_q = AccountValidationSupport.createEmailAvailabilityRequest(param1 ^ -120, param0);
           }
           if (param1 != 0) {
             vf.a(-21);

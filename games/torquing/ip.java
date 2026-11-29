@@ -53,8 +53,8 @@ final class ip {
     }
 
     final static java.applet.Applet a(int param0) {
-        if (wj.field_g != null) {
-          return wj.field_g;
+        if (AlternateUsernameLoginCredentials.field_g != null) {
+          return AlternateUsernameLoginCredentials.field_g;
         }
         if (param0 != 9) {
           field_a = (k) null;

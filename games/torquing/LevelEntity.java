@@ -6,7 +6,7 @@ abstract class LevelEntity {
     ShadowCasterShape field_d;
     SceneMeshBatch field_h;
     int[] field_f;
-    static bc field_i;
+    static LoginCredentials field_i;
     static IntrusiveDeque field_b;
     double[] field_g;
     Level field_a;
@@ -51,7 +51,7 @@ abstract class LevelEntity {
         if (param0 == 1) {
           return;
         }
-        field_i = (bc) null;
+        field_i = (LoginCredentials) null;
     }
 
     final static void drawBenefitsButtonFrame(int param0, int param1, int param2, boolean param3) {

@@ -230,7 +230,7 @@ final class qn extends am {
           var16 = this.field_v[-1 + var7];
           if (this.field_A + var16 < var9 &&
             -this.field_A + var15 > var9) {
-            for (var4 = 0; var4 < ci.field_c; var4++) {
+            for (var4 = 0; var4 < AccountValidationSupport.field_c; var4++) {
               if (var12 != 0) {
                 stackIn_24_0 = this.field_u;
               } else {
@@ -261,7 +261,7 @@ final class qn extends am {
               }
             }
           } else {
-            ArrayBlockSupport.fillInts(var19, 0, ci.field_c, 0);
+            ArrayBlockSupport.fillInts(var19, 0, AccountValidationSupport.field_c, 0);
           }
         }
         return var3;

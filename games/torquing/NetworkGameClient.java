@@ -107,7 +107,7 @@ abstract class NetworkGameClient extends GameApplet {
           ra.a((byte) 75);
         }
         if (wb.field_u != null) {
-          da.field_g = wb.field_u.pollRotation(0);
+          AccountIdentifierState.field_g = wb.field_u.pollRotation(0);
         }
         if (oo.a(16158)) {
           var3 = n.c((byte) 57) * 1200;
@@ -117,7 +117,7 @@ abstract class NetworkGameClient extends GameApplet {
             this.field_n = false;
             TrackerModuleArchiveAccess.closeAccountSocket(true);
             InteractiveWidget.h(-101);
-            dc.a(2, gh.field_b, 2);
+            dc.a(2, QuickChatPhraseCache.field_b, 2);
             FullscreenFocusCanvas.a(false);
             gk.field_a = true;
             DualLinkNode.field_k = km.correctedCurrentTimeMillis(-1) + 15000L;
@@ -172,7 +172,7 @@ abstract class NetworkGameClient extends GameApplet {
                     if (DraggableWidgetContainer.field_J != 5) {
                       dc.a(256, jk.field_b, 2);
                     } else {
-                      dc.a(5, e.field_d, 2);
+                      dc.a(5, UsernameLoginCredentials.field_d, 2);
                     }
                   }
                 }
@@ -204,29 +204,29 @@ abstract class NetworkGameClient extends GameApplet {
         }
         if (1 == b.field_x) {
           if (ImageProducerRasterBuffer.field_i != 0) {
-            je.field_f = PlayerBall.openIndexedResourceArchive(-27646, b.field_w);
+            UnderlinedTextRenderer.field_f = PlayerBall.openIndexedResourceArchive(-27646, b.field_w);
           }
           lp.field_a = sd.a(true, 1, (byte) -125, tp.field_g, false);
           eg.field_v = sd.a(true, 1, (byte) -84, ug.field_b, false);
           kb.field_a = sd.a(true, 1, (byte) -65, TextFieldValidator.field_k, false);
-          e.field_b = eg.field_v;
+          UsernameLoginCredentials.field_b = eg.field_v;
           rp.field_d = lp.field_a;
           b.field_x = 2;
         }
         if (b.field_x == 2) {
-          if (null != je.field_f &&
-            je.field_f.ensureIndexLoaded(-12749)) {
-            if (!je.field_f.hasGroupName((byte) -58, "")) {
-              je.field_f = null;
+          if (null != UnderlinedTextRenderer.field_f &&
+            UnderlinedTextRenderer.field_f.ensureIndexLoaded(-12749)) {
+            if (!UnderlinedTextRenderer.field_f.hasGroupName((byte) -58, "")) {
+              UnderlinedTextRenderer.field_f = null;
             } else {
-              if (je.field_f.tryLoadGroupByName(true, "")) {
-                SocketJs5Transport.loadSharedInterfaceText(7, je.field_f);
-                je.field_f = null;
+              if (UnderlinedTextRenderer.field_f.tryLoadGroupByName(true, "")) {
+                SocketJs5Transport.loadSharedInterfaceText(7, UnderlinedTextRenderer.field_f);
+                UnderlinedTextRenderer.field_f = null;
                 cf.a(param0 ^ 6648);
               }
             }
           }
-          if (null == je.field_f) {
+          if (null == UnderlinedTextRenderer.field_f) {
             b.field_x = 3;
           }
         }
@@ -396,7 +396,7 @@ abstract class NetworkGameClient extends GameApplet {
                             }
                             stackIn_29_0 = -11936;
                             stackIn_30_1 = (var2 == 12);
-                            var4 = pa.a(stackIn_29_0, stackIn_30_1);
+                            var4 = pa.readChatMessage(stackIn_29_0, stackIn_30_1);
                             ClientException.a(false, var4);
                           }
                         }
@@ -557,7 +557,7 @@ abstract class NetworkGameClient extends GameApplet {
           if (b.field_x >= 10) {
             if (pl.b(-115)) {
               if (op.field_i != 0) {
-                RandomAccessCacheFile.a(-16513, da.field_g);
+                RandomAccessCacheFile.a(-16513, AccountIdentifierState.field_g);
               } else {
                 discarded$5 = this.processAccountUiActions(false, false, true);
               }
@@ -672,13 +672,13 @@ abstract class NetworkGameClient extends GameApplet {
           int var5_intLifetime1;
           int var5_intLifetime2;
           var8 = Torquing.field_u;
-          var4 = IntHashTable.a(da.field_g, ImageProducerRasterBuffer.field_i, param0, 32);
+          var4 = IntHashTable.a(AccountIdentifierState.field_g, ImageProducerRasterBuffer.field_i, param0, 32);
           if (var4 == 0) {
             throw new IllegalStateException();
           }
           if (var4 == 1) {
             stackIn_6_0 = !param2;
-            var5_int = TextLayout.a(hb.a(stackIn_6_0), (byte) 75, wp.b(-118));
+            var5_int = TextLayout.a(hb.getRegistrationLoginIdentifier(stackIn_6_0), (byte) 75, wp.getRegistrationEmailIdentifier(-118));
             if (-1 != var5_int) {
               wb.a(var5_int, Model.field_n, (byte) -94, pl.field_u);
               Model.field_n = null;
@@ -690,7 +690,7 @@ abstract class NetworkGameClient extends GameApplet {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = od.a(wd.a(-19), -124, DialogMessagePane.i(17543), VertexMesh.d((byte) -87), this.field_q, oc.a(false), AccountRegistrationPanel.i(20));
+            var5_intLifetime1 = od.pollNewAccountRegistration(wd.a(-19), -124, DialogMessagePane.i(17543), VertexMesh.d((byte) -87), this.field_q, oc.a(false), AccountRegistrationPanel.i(20));
             if (var5_intLifetime1 != -1) {
               gk.a(-5006, pl.field_u, Model.field_n, var5_intLifetime1);
               pl.field_u = null;
@@ -725,7 +725,7 @@ abstract class NetworkGameClient extends GameApplet {
               op.field_i = 10;
               kb.field_h = true;
             } else {
-              bc.a(ip.a(9), (byte) 108);
+              LoginCredentials.clearSessionCookieAndReload(ip.a(9), (byte) 108);
             }
           }
           if (var4 == 5) {
@@ -742,7 +742,7 @@ abstract class NetworkGameClient extends GameApplet {
             this.field_r = 12;
           }
           if (8 == var4) {
-            bc.a(ip.a(9), (byte) 108);
+            LoginCredentials.clearSessionCookieAndReload(ip.a(9), (byte) 108);
           }
           if (var4 == 9) {
             LevelRun.openSupportPage(ip.a(9), (byte) -126);
@@ -751,7 +751,7 @@ abstract class NetworkGameClient extends GameApplet {
             wa.field_d.f(120, 17);
           }
           if (var4 == 11) {
-            gq.reloadAppletPage(25530, ip.a(9));
+            LoginCredentialKind.reloadAppletPage(25530, ip.a(9));
           }
           if (12 == var4) {
             MouseInputHandler.a(0, ah.c(2048), ip.a(9));

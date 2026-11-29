@@ -208,7 +208,7 @@ final class kc extends am {
         int[] var3 = var8;
         if (this.field_l.field_b) {
           var5 = this.b(0, 0, param1);
-          for (var6 = 0; var6 < ci.field_c; var6++) {
+          for (var6 = 0; var6 < AccountValidationSupport.field_c; var6++) {
             var4 = var5[var6] >> 4;
             if (var4 < 0) {
               var4 = 0;

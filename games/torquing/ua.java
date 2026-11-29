@@ -34,7 +34,7 @@ abstract class ua {
             if (kb.field_g.isClickOrConfirmRequested((byte) -60)) {
               var1_int = 1;
             }
-            if (e.field_f != 13) {
+            if (UsernameLoginCredentials.field_f != 13) {
               continue;
             }
             var2 = 1;

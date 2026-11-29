@@ -21,13 +21,13 @@ abstract class d extends DualLinkNode {
         if (IsaacCipher.field_m != null) {
           IsaacCipher.field_m.closeDialog(true);
         }
-        je.field_g = new DisplayNameSelectionPanel();
+        UnderlinedTextRenderer.field_g = new DisplayNameSelectionPanel();
         if (param0 <= -43) {
-          hb.field_x.replaceContent(je.field_g, 33);
+          hb.field_x.replaceContent(UnderlinedTextRenderer.field_g, 33);
           return;
         }
         d.releaseDeclaredStaticReferences(8);
-        hb.field_x.replaceContent(je.field_g, 33);
+        hb.field_x.replaceContent(UnderlinedTextRenderer.field_g, 33);
     }
 
     final static void a(String param0, byte param1) {

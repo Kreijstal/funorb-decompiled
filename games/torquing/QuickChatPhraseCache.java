@@ -1,25 +1,25 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gh {
+final class QuickChatPhraseCache {
     private ResourceArchive field_d;
     private ResourceArchive field_e;
     static String field_b;
     private al field_c;
     static DiskCacheWorker field_a;
 
-    final static void b(int param0) {
+    final static void initializeDialogHost(int param0) {
         ah.field_c = AudioService.a((byte) 35);
         dc.field_a = new ModalDialogHost();
         ea.a(true, (byte) 126, true);
         if (param0 != 1) {
-          gh.b(-55);
+          QuickChatPhraseCache.initializeDialogHost(-55);
         }
     }
 
-    final p a(int param0, int param1) {
+    final QuickChatPhrase getPhrase(int param0, int param1) {
         byte[] var4 = null;
-        p var3 = (p) (this.field_c.a(param1 - 32891, (long)param0));
+        QuickChatPhrase var3 = (QuickChatPhrase) (this.field_c.a(param1 - 32891, (long)param0));
         byte[] var4Lifetime1;
         if (param1 != 32767) {
           this.field_e = (ResourceArchive) null;
@@ -31,19 +31,19 @@ final class gh {
           } else {
             var4 = this.field_e.getFile(1, 100, param0 & 32767);
           }
-          var3 = new p();
+          var3 = new QuickChatPhrase();
           if (var4 == null) {
             if (32768 > param0) {
               this.field_c.a((long)param0, var3, (byte) 116);
               return var3;
             }
-            var3.d((byte) -91);
+            var3.markResponseIdsAsGlobal((byte) -91);
             this.field_c.a((long)param0, var3, (byte) 116);
             return var3;
           }
-          var3.a(new PacketBuffer(var4), (byte) 38);
+          var3.decodePhrase(new PacketBuffer(var4), (byte) 38);
           if (32768 <= param0) {
-            var3.d((byte) -91);
+            var3.markResponseIdsAsGlobal((byte) -91);
             this.field_c.a((long)param0, var3, (byte) 116);
             return var3;
           }
@@ -58,14 +58,14 @@ final class gh {
         } else {
           var4Lifetime1 = this.field_e.getFile(1, 100, param0 & 32767);
         }
-        p var7 = new p();
+        QuickChatPhrase var7 = new QuickChatPhrase();
         if (var4Lifetime1 != null) {
-          var7.a(new PacketBuffer(var4Lifetime1), (byte) 38);
+          var7.decodePhrase(new PacketBuffer(var4Lifetime1), (byte) 38);
           if (32768 > param0) {
             this.field_c.a((long)param0, var7, (byte) 116);
             return var7;
           }
-          var7.d((byte) -91);
+          var7.markResponseIdsAsGlobal((byte) -91);
           this.field_c.a((long)param0, var7, (byte) 116);
           return var7;
         }
@@ -73,18 +73,18 @@ final class gh {
           this.field_c.a((long)param0, var7, (byte) 116);
           return var7;
         }
-        var7.d((byte) -91);
+        var7.markResponseIdsAsGlobal((byte) -91);
         this.field_c.a((long)param0, var7, (byte) 116);
         return var7;
     }
 
-    private gh() throws Throwable {
+    private QuickChatPhraseCache() throws Throwable {
         throw new Error();
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 <= 104) {
-          gh.b(29);
+          QuickChatPhraseCache.initializeDialogHost(29);
           field_b = null;
           field_a = null;
           return;

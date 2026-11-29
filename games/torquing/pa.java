@@ -2,13 +2,13 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class pa {
-    static gq field_d;
+    static LoginCredentialKind field_d;
     static int field_b;
     static String field_a;
     static int field_c;
     static IndexedSprite[] field_e;
 
-    final static hi a(int param0, boolean param1) {
+    final static hi readChatMessage(int param0, boolean param1) {
         boolean stackIn_3_0 = false;
         int stackIn_9_0 = 0;
         int[] stackIn_25_0 = null;
@@ -19,7 +19,7 @@ abstract class pa {
         Exception var6 = null;
         int var7 = 0;
         IsaacPacketBuffer var8 = null;
-        p var9 = null;
+        QuickChatPhrase var9 = null;
         var7 = Torquing.field_u;
         var8 = ScaledVectorShape.field_d;
         var3 = var8.readUnsignedByte((byte) -101);
@@ -62,8 +62,8 @@ abstract class pa {
         }
         var5 = var8.readUnsignedShort(param0 ^ -13616);
         try {
-          var9 = qg.field_C.a(var5, 32767);
-          NanoFrameTimer.field_m = var9.c((byte) -127);
+          var9 = qg.field_C.getPhrase(var5, 32767);
+          NanoFrameTimer.field_m = var9.getPreviewText((byte) -127);
           if (!TranslucentSpriteLayer.field_m.equals(re.field_e)) {
             stackIn_25_0 = var9.field_v;
           } else {
@@ -107,7 +107,7 @@ abstract class pa {
     }
 
     static {
-        field_d = new gq(0);
+        field_d = new LoginCredentialKind(0);
         field_a = "Waiting for levels";
     }
 }

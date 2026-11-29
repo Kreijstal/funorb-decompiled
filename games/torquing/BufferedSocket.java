@@ -231,7 +231,7 @@ final class BufferedSocket implements Runnable {
           return;
         }
         ScaledRectangle.field_g = 63664;
-        je.field_a = ResourceArchive.field_j.field_s / 2 + ResourceArchive.field_j.field_v;
+        UnderlinedTextRenderer.field_a = ResourceArchive.field_j.field_s / 2 + ResourceArchive.field_j.field_v;
         Sprite var2 = ResourceArchive.field_j;
         ResourceArchive.field_j.field_r = 0;
         ResourceArchive.field_j.field_w = ResourceArchive.field_j.field_s;

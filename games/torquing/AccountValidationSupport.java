@@ -3,19 +3,19 @@
  */
 import java.io.*;
 
-final class ci {
+final class AccountValidationSupport {
     static int field_c;
     private static long[] field_a;
     static String field_b;
     static String field_d;
 
-    final static void a(int param0, String[] param1) {
+    final static void updateNameSuggestionPanels(int param0, String[] param1) {
         try {
           if (ib.field_b != null) {
             ib.field_b.field_M.setNameSuggestions(param1, -121);
           }
-          if (je.field_g != null) {
-            je.field_g.field_I.setNameSuggestions(param1, -123);
+          if (UnderlinedTextRenderer.field_g != null) {
+            UnderlinedTextRenderer.field_g.field_I.setNameSuggestions(param1, -123);
           }
           int var2_int = -62 % ((param0 + 12) / 62);
         } catch (RuntimeException runtimeException) {
@@ -27,22 +27,22 @@ final class ci {
         field_d = null;
         field_b = null;
         if (param0 != 2) {
-          ci.clearStaticReferences(-22);
+          AccountValidationSupport.clearStaticReferences(-22);
         }
         field_a = null;
     }
 
-    final static up a(int param0, String param1) {
+    final static EmailAvailabilityRequest createEmailAvailabilityRequest(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
-        up stackIn_1_0 = null;
+        EmailAvailabilityRequest stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = 98 / ((param0 + 18) / 60);
-          stackIn_1_0 = new up(param1);
+          stackIn_1_0 = new EmailAvailabilityRequest(param1);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -58,7 +58,7 @@ final class ci {
         }
     }
 
-    final static void a(int param0) {
+    final static void closeClientCacheResources(int param0) {
         try {
           int var1_int = 0;
           IOException iOException = null;
@@ -74,8 +74,8 @@ final class ci {
             if (null != nn.field_c) {
               nn.field_c.close((byte) -101);
             }
-            if (null != gh.field_a) {
-              gh.field_a.shutdown((byte) -95);
+            if (null != QuickChatPhraseCache.field_a) {
+              QuickChatPhraseCache.field_a.shutdown((byte) -95);
             }
             if (null != DropTargetWidgetContainer.field_F) {
               try {
@@ -111,7 +111,7 @@ final class ci {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int signedBitLength(int param0, int param1) {
         int var2;
         int var2Lifetime1;
         if (param0 == 0) {

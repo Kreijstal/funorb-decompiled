@@ -119,7 +119,7 @@ final class ViewportSizingController {
         this.field_u = wk.field_d;
         this.field_p.resizeViewport(this.field_b, -6714, this.field_r);
         b.field_v = false;
-        FullscreenFocusCanvas var2 = je.createFullscreenCanvas(this.field_r, this.field_b, ArchiveRequest.field_u, 0, 0, -116);
+        FullscreenFocusCanvas var2 = UnderlinedTextRenderer.createFullscreenCanvas(this.field_r, this.field_b, ArchiveRequest.field_u, 0, 0, -116);
         if (var2 == null) {
           this.restoreWindowedSize(false);
         }

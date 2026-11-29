@@ -29,11 +29,11 @@ final class od extends am {
         return this.field_x;
     }
 
-    final static int a(boolean param0, int param1, String param2, String param3, int param4, int param5, String param6) {
-        da var7 = null;
+    final static int pollNewAccountRegistration(boolean param0, int param1, String param2, String param3, int param4, int param5, String param6) {
+        AccountIdentifierState var7 = null;
         RuntimeException var7_ref = null;
         int var8 = 0;
-        da var9 = null;
+        AccountIdentifierState var9 = null;
         int stackIn_1_0 = 0;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
@@ -44,10 +44,10 @@ final class od extends am {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var7 = new da(param6);
+          var7 = new AccountIdentifierState(param6);
           var8 = -40 / ((param1 - 43) / 58);
-          var9 = new da(param3);
-          stackIn_1_0 = LabeledWidgetContainer.a(var9, param2, -25978, var7, param5, param0, param4);
+          var9 = new AccountIdentifierState(param3);
+          stackIn_1_0 = LabeledWidgetContainer.pollAccountCreationOrValidation(var9, param2, -25978, var7, param5, param0, param4);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -173,16 +173,16 @@ final class od extends am {
           var5 = var14[0];
           var6 = var14[1];
           var7 = var14[2];
-          if (ci.field_c != this.field_y) {
-            for (var8 = 0; var8 < ci.field_c; var8++) {
-              var9 = this.field_y * var8 / ci.field_c;
+          if (AccountValidationSupport.field_c != this.field_y) {
+            for (var8 = 0; var8 < AccountValidationSupport.field_c; var8++) {
+              var9 = this.field_y * var8 / AccountValidationSupport.field_c;
               var10 = this.field_w[var4 + var9];
               var7[var8] = ie.bitwiseAnd(var10 << 4, 4080);
               var6[var8] = ie.bitwiseAnd(65280, var10) >> 4;
               var5[var8] = ie.bitwiseAnd(16711680, var10) >> 12;
             }
           } else {
-            for (var8 = 0; ci.field_c > var8; var8++) {
+            for (var8 = 0; AccountValidationSupport.field_c > var8; var8++) {
               incrementValue$0 = var4;
               var4++;
               var9 = this.field_w[incrementValue$0];

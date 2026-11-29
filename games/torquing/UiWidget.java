@@ -75,9 +75,9 @@ class UiWidget extends IntrusiveNode {
           this.updatePointer(-103, this, param2, param1);
           var5_int = this.isFocused(2) ? 1 : 0;
           if (param0) {
-            if (0 != da.field_g &&
+            if (0 != AccountIdentifierState.field_g &&
               var5_int != 0) {
-              this.handleWheel(da.field_g, param3, param2, n.field_t, this, param1, k.field_e);
+              this.handleWheel(AccountIdentifierState.field_g, param3, param2, n.field_t, this, param1, k.field_e);
             }
             if (0 != DualLinkNode.field_o) {
               if (!this.pointerPressed(DualLinkNode.field_o, param1, param2, re.field_c, wh.field_s, this, (byte) 73)) {

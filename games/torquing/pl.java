@@ -89,7 +89,7 @@ final class pl extends am {
           var5 = var4[0];
           var6 = var4[1];
           var7 = var4[2];
-          for (var8 = 0; var8 < ci.field_c; var8++) {
+          for (var8 = 0; var8 < AccountValidationSupport.field_c; var8++) {
             var10[var8] = (var7[var8] + (var5[var8] + var6[var8])) / 3;
           }
         }
@@ -107,7 +107,7 @@ final class pl extends am {
     }
 
     final static void a(byte param0, boolean param1) {
-        da.field_a = 0;
+        AccountIdentifierState.field_a = 0;
         NameSuggestionsPanel.field_E = 0;
         ke.field_c = 0;
         mf.field_t = op.field_j;

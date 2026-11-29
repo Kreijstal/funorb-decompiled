@@ -228,7 +228,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_I.setFieldValidator(new AgeValidator(this.field_I), 76);
         this.field_J.field_x = false;
         this.field_J.renderer = (WidgetRenderer) ((Object) new rf());
-        this.field_N.renderer = (WidgetRenderer) ((Object) new je());
+        this.field_N.renderer = (WidgetRenderer) ((Object) new UnderlinedTextRenderer());
         this.field_E.renderer = (WidgetRenderer) ((Object) new ig(10000536));
         ig dupTemp$0 = new ig(10000536);
         this.field_G.renderer = (WidgetRenderer) ((Object) dupTemp$0);
@@ -428,12 +428,12 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         }
         if (param0 != 20) {
           field_D = (ViewportSizingController) null;
-          if (LevelCompletionUpdate.field_q.c(param0 ^ 496)) {
+          if (LevelCompletionUpdate.field_q.isComplete(param0 ^ 496)) {
             return eo.field_a;
           }
           return on.field_b;
         }
-        if (LevelCompletionUpdate.field_q.c(param0 ^ 496)) {
+        if (LevelCompletionUpdate.field_q.isComplete(param0 ^ 496)) {
           return eo.field_a;
         }
         return on.field_b;

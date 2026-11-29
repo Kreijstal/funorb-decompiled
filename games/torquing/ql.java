@@ -62,7 +62,7 @@ final class ql extends am {
           var54 = var51[0];
           var55 = var51[1];
           var58 = var51[2];
-          for (var16 = 0; ci.field_c > var16; var16++) {
+          for (var16 = 0; AccountValidationSupport.field_c > var16; var16++) {
             var17 = var52[var16];
             if (var17 == 4096) {
               var7Lifetime1 = var31[0];
@@ -292,7 +292,7 @@ final class ql extends am {
           var14 = this.b(0, 0, param1);
           var15 = this.b(0, 1, param1);
           var13 = this.b(0, 2, param1);
-          for (var7 = 0; var7 < ci.field_c; var7++) {
+          for (var7 = 0; var7 < AccountValidationSupport.field_c; var7++) {
             var8 = var13[var7];
             if (var8 != 4096) {
               if (var8 != 0) {

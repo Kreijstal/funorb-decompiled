@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class da {
+final class AccountIdentifierState {
     static String field_e;
     static ka field_b;
     private boolean field_f;
@@ -10,7 +10,7 @@ final class da {
     static int field_g;
     static int field_a;
 
-    final static byte[] a(byte param0, String param1) {
+    final static byte[] loadAccountResourceGroupBytes(byte param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         byte[] stackIn_1_0 = null;
@@ -36,12 +36,12 @@ final class da {
         }
     }
 
-    final String b(byte param0) {
+    final String getIdentifierText(byte param0) {
         int var2 = 82 / ((param0 - 48) / 58);
         return this.field_c;
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_e = null;
         if (param0 > 88) {
           field_b = null;
@@ -49,21 +49,21 @@ final class da {
           return;
         }
         String var2 = (String) null;
-        da.a((byte) 80, (String) null);
+        AccountIdentifierState.loadAccountResourceGroupBytes((byte) 80, (String) null);
         field_b = null;
         field_d = null;
     }
 
-    da(String param0) {
+    AccountIdentifierState(String param0) {
         this(param0, false);
     }
 
-    final boolean a(byte param0) {
+    final boolean shouldSubmitForValidation(byte param0) {
         int var2 = 25 % ((param0 + 1) / 41);
         return this.field_f;
     }
 
-    da(String param0, boolean param1) {
+    AccountIdentifierState(String param0, boolean param1) {
         RuntimeException var3 = null;
         boolean stackIn_6_1 = false;
         RuntimeException stackIn_11_0 = null;

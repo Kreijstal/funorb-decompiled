@@ -26,7 +26,7 @@ final class om {
         if (this.field_g == this.field_c) {
           stackIn_6_1 = (null == this.field_j[param1]);
           this.field_b = stackIn_6_1;
-          this.field_j[param1] = da.field_b;
+          this.field_j[param1] = AccountIdentifierState.field_b;
           return this.field_d[param1];
         }
         if (this.field_g == 1) {
@@ -133,7 +133,7 @@ final class om {
           throw new RuntimeException("Can only retrieve a full image cache");
         }
         for (var2 = 0; this.field_g > var2; var2++) {
-          this.field_j[var2] = da.field_b;
+          this.field_j[var2] = AccountIdentifierState.field_b;
         }
         if (param0) {
           this.a(-76, 126);

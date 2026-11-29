@@ -31,7 +31,7 @@ final class hm extends am {
           var6 = var14[0];
           var7 = var14[1];
           var8 = var14[2];
-          for (var9 = 0; var9 < ci.field_c; var9++) {
+          for (var9 = 0; var9 < AccountValidationSupport.field_c; var9++) {
             var4 = var17[var9] >> 4;
             if (0 > var4) {
               var4 = 0;
@@ -315,18 +315,18 @@ final class hm extends am {
               }
             }
             if (pd.field_c == 2) {
-              up.field_a = new BufferedSocket((java.net.Socket) (rd.field_x.result), GrowableIntArray.field_a);
+              EmailAvailabilityRequest.field_a = new BufferedSocket((java.net.Socket) (rd.field_x.result), GrowableIntArray.field_a);
               var2 = new PacketBuffer(13);
               IntrusiveNode.a(MatchingFieldValidator.field_r, 123, qg.field_A, var2, eg.field_x);
               var2.writeByte(90, 15);
               var2.writeInt((byte) 60, TextFieldValidator.field_g);
-              up.field_a.enqueueWrite(0, var2.payload, (byte) 64, 13);
+              EmailAvailabilityRequest.field_a.enqueueWrite(0, var2.payload, (byte) 64, 13);
               pd.field_c = pd.field_c + 1;
               ro.field_v = 30000L + km.correctedCurrentTimeMillis(-1);
             }
             if (pd.field_c == 3) {
-              if (0 < up.field_a.availableBytes(-126)) {
-                var1_int = up.field_a.readByteOrEof(0);
+              if (0 < EmailAvailabilityRequest.field_a.availableBytes(-126)) {
+                var1_int = EmailAvailabilityRequest.field_a.readByteOrEof(0);
                 if (0 != var1_int) {
                   stackIn_29_0 = pg.a(var1_int, (byte) -56);
                   return stackIn_29_0;
@@ -343,9 +343,9 @@ final class hm extends am {
               stackIn_35_0 = -1;
               return stackIn_35_0;
             }
-            nn.field_c.attachSocket(up.field_a, am.field_n, (byte) 124);
+            nn.field_c.attachSocket(EmailAvailabilityRequest.field_a, am.field_n, (byte) 124);
             pd.field_c = 0;
-            up.field_a = null;
+            EmailAvailabilityRequest.field_a = null;
             rd.field_x = null;
             stackIn_33_0 = 0;
             return stackIn_33_0;

@@ -21,7 +21,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        je var4 = null;
+        UnderlinedTextRenderer var4 = null;
         int var6 = 0;
         var6 = Torquing.field_u;
         try {
@@ -33,7 +33,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_J[var4_int] = AgeValidator.a((byte) -114, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
             }
-            var4 = new je(TranslucentSpriteLayer.field_e, 0, 1);
+            var4 = new UnderlinedTextRenderer(TranslucentSpriteLayer.field_e, 0, 1);
             this.field_H = new InteractiveWidget[1 + var3_int];
             if (param1 >= -41) {
               field_D = (ResourceArchive) null;

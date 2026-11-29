@@ -62,7 +62,7 @@ final class bd extends am {
           if (!this.field_l.field_b) {
             return var3;
           }
-          for (var4 = 0; ci.field_c > var4; var4++) {
+          for (var4 = 0; AccountValidationSupport.field_c > var4; var4++) {
             regionExit1: {
               regionExit2: {
                 var5 = IntrusiveNode.field_b[var4];
@@ -107,7 +107,7 @@ final class bd extends am {
         if (!this.field_l.field_b) {
           return var3;
         }
-        for (var4Lifetime1 = 0; ci.field_c > var4Lifetime1; var4Lifetime1++) {
+        for (var4Lifetime1 = 0; AccountValidationSupport.field_c > var4Lifetime1; var4Lifetime1++) {
           regionExit3: {
             regionExit4: {
               var5Lifetime1 = IntrusiveNode.field_b[var4Lifetime1];

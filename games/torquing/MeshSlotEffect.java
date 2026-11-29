@@ -177,14 +177,14 @@ final class MeshSlotEffect {
             return 80;
           }
         } else {
-          if (je.field_f != null) {
-            if (!je.field_f.ensureIndexLoaded(-12749)) {
+          if (UnderlinedTextRenderer.field_f != null) {
+            if (!UnderlinedTextRenderer.field_f.ensureIndexLoaded(-12749)) {
               return 14;
             }
-            if (!je.field_f.hasGroupName((byte) -37, "")) {
+            if (!UnderlinedTextRenderer.field_f.hasGroupName((byte) -37, "")) {
               return 29;
             }
-            if (!je.field_f.tryLoadGroupByName(true, "")) {
+            if (!UnderlinedTextRenderer.field_f.tryLoadGroupByName(true, "")) {
               return 29;
             }
           }

@@ -37,7 +37,7 @@ final class go extends am {
         var17 = var18;
         var3 = var17;
         if (this.field_r.field_b) {
-          var5 = ci.field_c / this.field_u;
+          var5 = AccountValidationSupport.field_c / this.field_u;
           var6 = MatchingFieldValidator.field_o / this.field_t;
           if (0 >= var6) {
             var4 = this.c(24066, 0, 0);
@@ -51,12 +51,12 @@ final class go extends am {
           var10 = var19[0];
           var11 = var19[1];
           var12 = var19[2];
-          for (var13 = 0; var13 < ci.field_c; var13++) {
+          for (var13 = 0; var13 < AccountValidationSupport.field_c; var13++) {
             if (0 >= var5) {
               var14 = 0;
             } else {
               var15 = var13 % var5;
-              var14 = ci.field_c * var15 / var5;
+              var14 = AccountValidationSupport.field_c * var15 / var5;
             }
             var10[var13] = var7[var14];
             var11[var13] = var8[var14];
@@ -145,7 +145,7 @@ final class go extends am {
         }
         var3 = this.field_l.a(param1, 25657);
         if (this.field_l.field_b) {
-          var5 = ci.field_c / this.field_u;
+          var5 = AccountValidationSupport.field_c / this.field_u;
           var6 = MatchingFieldValidator.field_o / this.field_t;
           if (var6 <= 0) {
             var4 = this.b(0, 0, 0);
@@ -155,10 +155,10 @@ final class go extends am {
           }
           var10 = 0;
           var7Lifetime1 = var10;
-          while (var10 < ci.field_c) {
+          while (var10 < AccountValidationSupport.field_c) {
             if (var5 > 0) {
               var8 = var10 % var5;
-              var3[var10] = var4[ci.field_c * var8 / var5];
+              var3[var10] = var4[AccountValidationSupport.field_c * var8 / var5];
             } else {
               var3[var10] = var4[0];
             }

@@ -244,7 +244,7 @@ final class pg {
         int var3;
         var3 = Torquing.field_u;
         pd.field_c = 0;
-        up.field_a = null;
+        EmailAvailabilityRequest.field_a = null;
         rd.field_x = null;
         var2 = LevelObject.field_u;
         LevelObject.field_u = gi.field_c;

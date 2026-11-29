@@ -40,7 +40,7 @@ final class nl extends am {
         var26 = this.b(0, 0, NameSuggestionsPanel.field_I & -1 + param1);
         var9 = this.b(0, 0, param1);
         var25 = this.b(0, 0, param1 + 1 & NameSuggestionsPanel.field_I);
-        for (var11 = 0; ci.field_c > var11; var11++) {
+        for (var11 = 0; AccountValidationSupport.field_c > var11; var11++) {
           var12 = var7 * (var25[var11] - var26[var11]) >> 12;
           var13 = (-var9[1 + var11 & SingleChildWidgetContainer.field_A] + var9[var11 - 1 & SingleChildWidgetContainer.field_A]) * var7 >> 12;
           var14 = var13 >> 4;
@@ -115,7 +115,7 @@ final class nl extends am {
     }
 
     final static void a(int param0, boolean param1) {
-        LevelCompletionUpdate.field_q.a(91, param1);
+        LevelCompletionUpdate.field_q.complete(91, param1);
         if (param0 != -2) {
           field_y = (boolean[]) null;
         }

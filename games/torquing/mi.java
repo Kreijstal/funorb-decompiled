@@ -21,7 +21,7 @@ final class mi extends am {
           if (param3 != 482809644) {
             mi.clearDeclaredStaticReferences((byte) 127);
           }
-          stackIn_6_0 = p.a(3499);
+          stackIn_6_0 = QuickChatPhrase.unpackDecodedSprites(3499);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -57,7 +57,7 @@ final class mi extends am {
         if (this.field_l.field_b) {
           var25 = this.b(0, 1, param1);
           var26 = this.b(0, 2, param1);
-          for (var6 = 0; var6 < ci.field_c; var6++) {
+          for (var6 = 0; var6 < AccountValidationSupport.field_c; var6++) {
             var7 = 255 & var25[var6] >> 4;
             var8 = var26[var6] * this.field_t >> 12;
             var9 = de.field_d[var7] * var8 >> 12;
@@ -149,7 +149,7 @@ final class mi extends am {
           var6 = var23[0];
           var7 = var23[1];
           var8 = var23[2];
-          for (var9 = 0; var9 < ci.field_c; var9++) {
+          for (var9 = 0; var9 < AccountValidationSupport.field_c; var9++) {
             var10 = (1048214 & var30[var9] * 255) >> 12;
             var11 = var31[var9] * this.field_t >> 12;
             var12 = de.field_d[var10] * var11 >> 12;

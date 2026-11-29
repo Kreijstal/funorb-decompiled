@@ -24,9 +24,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_2_0 = null;
             return (java.net.URL) (stackIn_2_0);
           }
-          if (wj.field_g != null &&
-            wj.field_g != this) {
-            stackIn_8_0 = wj.field_g.getDocumentBase();
+          if (AlternateUsernameLoginCredentials.field_g != null &&
+            AlternateUsernameLoginCredentials.field_g != this) {
+            stackIn_8_0 = AlternateUsernameLoginCredentials.field_g.getDocumentBase();
             return stackIn_8_0;
           }
           stackIn_10_0 = super.getDocumentBase();
@@ -339,9 +339,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_2_0 = null;
             return (java.applet.AppletContext) (stackIn_2_0);
           }
-          if (null != wj.field_g &&
-            this != wj.field_g) {
-            stackIn_8_0 = wj.field_g.getAppletContext();
+          if (null != AlternateUsernameLoginCredentials.field_g &&
+            this != AlternateUsernameLoginCredentials.field_g) {
+            stackIn_8_0 = AlternateUsernameLoginCredentials.field_g.getAppletContext();
             return stackIn_8_0;
           }
           stackIn_10_0 = super.getAppletContext();
@@ -425,8 +425,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               decompiledFrameRemainder0 = (var4 != 0);
             }
             if (decompiledFrameRemainder0) {
-              if (wj.field_g != null) {
-                var2 = wj.field_g;
+              if (AlternateUsernameLoginCredentials.field_g != null) {
+                var2 = AlternateUsernameLoginCredentials.field_g;
                 if (var4 != 0) {
                   var2 = vk.field_B;
                   var2 = AccountNameAvailabilityValidator.field_q;
@@ -623,8 +623,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               }
               if (decompiledFrameRemainder3) {
                 var1 = vk.field_B;
-                if (wj.field_g != null) {
-                  var1 = wj.field_g;
+                if (AlternateUsernameLoginCredentials.field_g != null) {
+                  var1 = AlternateUsernameLoginCredentials.field_g;
                 }
                 var2_ref = PlatformTaskDispatcher.field_j;
                 if (var2_ref != null) {
@@ -828,7 +828,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          wj.field_g = param0;
+          AlternateUsernameLoginCredentials.field_g = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -858,9 +858,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_4_0 = null;
             return (String) (stackIn_4_0);
           }
-          if (wj.field_g != null &&
-            wj.field_g != this) {
-            stackIn_10_0 = wj.field_g.getParameter(param0);
+          if (AlternateUsernameLoginCredentials.field_g != null &&
+            AlternateUsernameLoginCredentials.field_g != this) {
+            stackIn_10_0 = AlternateUsernameLoginCredentials.field_g.getParameter(param0);
             return stackIn_10_0;
           }
           stackIn_12_0 = super.getParameter(param0);
@@ -927,9 +927,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         if (un.field_b != null) {
           return null;
         }
-        if (wj.field_g != null &&
-          wj.field_g != this) {
-          return wj.field_g.getCodeBase();
+        if (AlternateUsernameLoginCredentials.field_g != null &&
+          AlternateUsernameLoginCredentials.field_g != this) {
+          return AlternateUsernameLoginCredentials.field_g.getCodeBase();
         }
         return super.getCodeBase();
     }
@@ -1052,8 +1052,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             }
             AlphaWidgetContainer.field_E = true;
           }
-          if (wj.field_g != null) {
-            wj.field_g.destroy();
+          if (AlternateUsernameLoginCredentials.field_g != null) {
+            AlternateUsernameLoginCredentials.field_g.destroy();
           }
           try {
             this.prepareGameShutdown(6);

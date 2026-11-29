@@ -64,7 +64,7 @@ final class s extends am {
         RuntimeException var3 = null;
         var9 = Torquing.field_u;
         try {
-          var3_int = ci.field_c;
+          var3_int = AccountValidationSupport.field_c;
           if (param1 != -1) {
             return;
           }
@@ -183,7 +183,7 @@ final class s extends am {
         }
         int[][] var3 = this.field_r.a(15142, param1);
         if (this.field_r.field_b) {
-          var4 = ci.field_c;
+          var4 = AccountValidationSupport.field_c;
           var5 = MatchingFieldValidator.field_o;
           var29 = new int[var5][var4];
           var30 = this.field_r.a(false);
@@ -194,7 +194,7 @@ final class s extends am {
             var11 = var31[0];
             var12 = var31[1];
             var13 = var31[2];
-            for (var14 = 0; ci.field_c > var14; var14++) {
+            for (var14 = 0; AccountValidationSupport.field_c > var14; var14++) {
               var15 = var32[var14];
               var13[var14] = ie.bitwiseAnd(var15 << 4, 4080);
               var12[var14] = ie.bitwiseAnd(65280, var15) >> 4;

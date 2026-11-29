@@ -56,7 +56,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.checkedName = param1;
           }
           if (this.nameAvailable) {
-            return rk.field_d;
+            return EmailLoginCredentials.field_d;
           }
           stackIn_16_0 = s.field_u;
           return stackIn_16_0;

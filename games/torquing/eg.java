@@ -85,7 +85,7 @@ final class eg extends am {
         var3 = var9;
         if (this.field_l.field_b) {
           var4 = ByteStorage.field_a[param1];
-          for (var5 = 0; var5 < ci.field_c; var5++) {
+          for (var5 = 0; var5 < AccountValidationSupport.field_c; var5++) {
             var6 = IntrusiveNode.field_b[var5];
             if (this.field_s < var6 &&
               var6 < -this.field_s + 4096 &&

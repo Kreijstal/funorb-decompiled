@@ -70,10 +70,10 @@ final class TriangleShadowMask {
             if (param0.matchesShape(var3.field_m)) {
               var3.unlink(0);
               if (var3.field_o != null) {
-                je.releaseShadowMaskRows((byte) -43, var3.field_o);
+                UnderlinedTextRenderer.releaseShadowMaskRows((byte) -43, var3.field_o);
               }
               if (null != this.field_n) {
-                je.releaseShadowMaskRows((byte) -43, this.field_n);
+                UnderlinedTextRenderer.releaseShadowMaskRows((byte) -43, this.field_n);
                 this.field_n = null;
               }
               this.field_j = -1;
@@ -153,7 +153,7 @@ final class TriangleShadowMask {
               if (var2_ref.field_o == null) {
                 var2_ref.rasterizeShapeMask(param0 - 4682);
                 if (var2_ref.field_p) {
-                  je.releaseShadowMaskRows((byte) -43, var2_ref.field_o);
+                  UnderlinedTextRenderer.releaseShadowMaskRows((byte) -43, var2_ref.field_o);
                   var2_ref.unlink(param0 ^ 4803);
                   break regionExit1;
                 }
@@ -170,7 +170,7 @@ final class TriangleShadowMask {
             var2_ref = (ShadowMaskContribution) (this.field_o.nextBackward(-24059));
           }
         } else {
-          je.releaseShadowMaskRows((byte) -43, this.field_n);
+          UnderlinedTextRenderer.releaseShadowMaskRows((byte) -43, this.field_n);
           this.field_n = null;
           this.field_j = -1;
           var2_ref = (ShadowMaskContribution) (this.field_o.beginBackward(0));
@@ -179,7 +179,7 @@ final class TriangleShadowMask {
             if (var2_ref.field_o == null) {
               var2_ref.rasterizeShapeMask(param0 - 4682);
               if (var2_ref.field_p) {
-                je.releaseShadowMaskRows((byte) -43, var2_ref.field_o);
+                UnderlinedTextRenderer.releaseShadowMaskRows((byte) -43, var2_ref.field_o);
                 var2_ref.unlink(param0 ^ 4803);
                 decompiledFrameRemainder0 = false;
               }
@@ -242,7 +242,7 @@ final class TriangleShadowMask {
         }
         this.field_o.addFirst((byte) 54, new ShadowMaskContribution(this, param1));
         if (null != this.field_n) {
-          je.releaseShadowMaskRows((byte) -43, this.field_n);
+          UnderlinedTextRenderer.releaseShadowMaskRows((byte) -43, this.field_n);
           this.field_n = null;
         }
         if (!param0) {
@@ -302,7 +302,7 @@ final class TriangleShadowMask {
         while (var3_ref != null) {
           if (null != var3_ref.field_o &&
             var3_ref.field_o != var5) {
-            je.releaseShadowMaskRows((byte) -43, var3_ref.field_o);
+            UnderlinedTextRenderer.releaseShadowMaskRows((byte) -43, var3_ref.field_o);
           }
           var3_ref = (ShadowMaskContribution) (this.field_o.nextBackward(-24059));
         }

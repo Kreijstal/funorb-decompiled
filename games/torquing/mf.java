@@ -43,7 +43,7 @@ final class mf extends am {
           var8 = var20[0];
           var9 = var20[1];
           var10 = var20[2];
-          for (var11 = 0; ci.field_c > var11; var11++) {
+          for (var11 = 0; AccountValidationSupport.field_c > var11; var11++) {
             var8[var11] = this.field_v + (var29[var11] * this.field_y >> 12);
             var9[var11] = (var30[var11] * this.field_y >> 12) + this.field_v;
             var10[var11] = this.field_v + (var31[var11] * this.field_y >> 12);
@@ -130,7 +130,7 @@ final class mf extends am {
         }
         if (this.field_l.field_b) {
           var4 = this.b(0, 0, param1);
-          for (var5 = 0; var5 < ci.field_c; var5++) {
+          for (var5 = 0; var5 < AccountValidationSupport.field_c; var5++) {
             var7[var5] = (this.field_y * var4[var5] >> 12) + this.field_v;
           }
         }

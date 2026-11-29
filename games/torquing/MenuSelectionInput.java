@@ -42,7 +42,7 @@ final class MenuSelectionInput {
         this.field_h = 0;
         this.field_c = 0;
         if (this.field_b == 0 &&
-          98 == e.field_f) {
+          98 == UsernameLoginCredentials.field_f) {
           if (0 >= this.field_g) {
             this.field_g = this.field_i;
           }
@@ -50,12 +50,12 @@ final class MenuSelectionInput {
           this.field_k = false;
         }
         if (this.field_b == 0) {
-          this.field_h = e.field_f;
+          this.field_h = UsernameLoginCredentials.field_f;
         }
         if (this.field_b != 0) {
           return;
         }
-        if (99 != e.field_f) {
+        if (99 != UsernameLoginCredentials.field_f) {
           return;
         }
         this.field_g = this.field_g + 1;
@@ -81,10 +81,10 @@ final class MenuSelectionInput {
         this.field_c = 0;
         this.field_h = 0;
         if (this.field_b == 0) {
-          this.field_h = e.field_f;
+          this.field_h = UsernameLoginCredentials.field_f;
         }
         if (0 == this.field_b &&
-          e.field_f == 96) {
+          UsernameLoginCredentials.field_f == 96) {
           if (this.field_g <= 0) {
             this.field_g = this.field_i;
           }
@@ -94,7 +94,7 @@ final class MenuSelectionInput {
         if (this.field_b != 0) {
           return;
         }
-        if (e.field_f != 97) {
+        if (UsernameLoginCredentials.field_f != 97) {
           return;
         }
         this.field_g = this.field_g + 1;
@@ -134,9 +134,9 @@ final class MenuSelectionInput {
         this.field_e = 0;
         if (this.field_b != 0) {
           if (this.field_b == 0) {
-            this.field_h = e.field_f;
+            this.field_h = UsernameLoginCredentials.field_f;
             if (0 == this.field_b &&
-              e.field_f == 97) {
+              UsernameLoginCredentials.field_f == 97) {
               this.field_g = this.field_g + 1;
               if (this.field_g >= this.field_i) {
                 this.field_g = 0;
@@ -147,8 +147,8 @@ final class MenuSelectionInput {
               this.isEndPressed((byte) -58);
             }
             if (this.field_b == 0) {
-              if (e.field_f != 98 &&
-                99 != e.field_f) {
+              if (UsernameLoginCredentials.field_f != 98 &&
+                99 != UsernameLoginCredentials.field_f) {
                 return;
               }
               this.field_k = false;
@@ -159,13 +159,13 @@ final class MenuSelectionInput {
             return;
           }
           if (0 == this.field_b) {
-            if (e.field_f != 97) {
+            if (UsernameLoginCredentials.field_f != 97) {
               if (param0 <= 44) {
                 this.isEndPressed((byte) -58);
               }
               if (this.field_b == 0) {
-                if (e.field_f != 98 &&
-                  99 != e.field_f) {
+                if (UsernameLoginCredentials.field_f != 98 &&
+                  99 != UsernameLoginCredentials.field_f) {
                   return;
                 }
                 this.field_k = false;
@@ -183,8 +183,8 @@ final class MenuSelectionInput {
                 this.isEndPressed((byte) -58);
               }
               if (this.field_b == 0) {
-                if (e.field_f != 98 &&
-                  99 != e.field_f) {
+                if (UsernameLoginCredentials.field_f != 98 &&
+                  99 != UsernameLoginCredentials.field_f) {
                   return;
                 }
                 this.field_k = false;
@@ -199,8 +199,8 @@ final class MenuSelectionInput {
           if (param0 <= 44) {
             this.isEndPressed((byte) -58);
             if (this.field_b == 0) {
-              if (e.field_f != 98 &&
-                99 != e.field_f) {
+              if (UsernameLoginCredentials.field_f != 98 &&
+                99 != UsernameLoginCredentials.field_f) {
                 return;
               }
               this.field_k = false;
@@ -213,7 +213,7 @@ final class MenuSelectionInput {
           if (this.field_b != 0) {
             return;
           }
-          if (e.field_f == 98) {
+          if (UsernameLoginCredentials.field_f == 98) {
             this.field_k = false;
             if (this.field_g >= 0) {
               return;
@@ -221,7 +221,7 @@ final class MenuSelectionInput {
             this.field_g = param1;
             return;
           }
-          if (99 != e.field_f) {
+          if (99 != UsernameLoginCredentials.field_f) {
             return;
           }
           this.field_k = false;
@@ -230,7 +230,7 @@ final class MenuSelectionInput {
           }
           return;
         }
-        if (e.field_f == 96) {
+        if (UsernameLoginCredentials.field_f == 96) {
           if (this.field_g <= 0) {
             this.field_g = this.field_i;
           }
@@ -238,14 +238,14 @@ final class MenuSelectionInput {
           this.field_g = this.field_g - 1;
         }
         if (this.field_b == 0) {
-          this.field_h = e.field_f;
+          this.field_h = UsernameLoginCredentials.field_f;
           if (0 != this.field_b) {
             if (param0 <= 44) {
               this.isEndPressed((byte) -58);
             }
             if (this.field_b == 0) {
-              if (e.field_f != 98 &&
-                99 != e.field_f) {
+              if (UsernameLoginCredentials.field_f != 98 &&
+                99 != UsernameLoginCredentials.field_f) {
                 return;
               }
               this.field_k = false;
@@ -255,7 +255,7 @@ final class MenuSelectionInput {
             }
             return;
           }
-          if (e.field_f == 97) {
+          if (UsernameLoginCredentials.field_f == 97) {
             this.field_g = this.field_g + 1;
             if (this.field_g < this.field_i) {
               this.field_k = false;
@@ -263,8 +263,8 @@ final class MenuSelectionInput {
                 this.isEndPressed((byte) -58);
               }
               if (this.field_b == 0) {
-                if (e.field_f != 98 &&
-                  99 != e.field_f) {
+                if (UsernameLoginCredentials.field_f != 98 &&
+                  99 != UsernameLoginCredentials.field_f) {
                   return;
                 }
                 this.field_k = false;
@@ -279,8 +279,8 @@ final class MenuSelectionInput {
           }
           if (param0 > 44) {
             if (this.field_b == 0) {
-              if (e.field_f != 98 &&
-                99 != e.field_f) {
+              if (UsernameLoginCredentials.field_f != 98 &&
+                99 != UsernameLoginCredentials.field_f) {
                 return;
               }
               this.field_k = false;
@@ -292,8 +292,8 @@ final class MenuSelectionInput {
           }
           this.isEndPressed((byte) -58);
           if (this.field_b == 0) {
-            if (e.field_f != 98 &&
-              99 != e.field_f) {
+            if (UsernameLoginCredentials.field_f != 98 &&
+              99 != UsernameLoginCredentials.field_f) {
               return;
             }
             this.field_k = false;
@@ -305,13 +305,13 @@ final class MenuSelectionInput {
         }
         boolean decompiledFrameRemainder0 = true;
         if (0 == this.field_b) {
-          if (e.field_f != 97) {
+          if (UsernameLoginCredentials.field_f != 97) {
             if (param0 <= 44) {
               this.isEndPressed((byte) -58);
             }
             if (this.field_b == 0) {
-              if (e.field_f != 98 &&
-                99 != e.field_f) {
+              if (UsernameLoginCredentials.field_f != 98 &&
+                99 != UsernameLoginCredentials.field_f) {
                 return;
               }
               this.field_k = false;
@@ -328,8 +328,8 @@ final class MenuSelectionInput {
             if (param0 <= 44) {
               this.isEndPressed((byte) -58);
               if (this.field_b == 0) {
-                if (e.field_f != 98 &&
-                  99 != e.field_f) {
+                if (UsernameLoginCredentials.field_f != 98 &&
+                  99 != UsernameLoginCredentials.field_f) {
                   return;
                 }
                 this.field_k = false;
@@ -352,8 +352,8 @@ final class MenuSelectionInput {
         if (this.field_b != 0) {
           return;
         }
-        if (e.field_f != 98 &&
-          99 != e.field_f) {
+        if (UsernameLoginCredentials.field_f != 98 &&
+          99 != UsernameLoginCredentials.field_f) {
           return;
         }
         this.field_k = false;
@@ -392,7 +392,7 @@ final class MenuSelectionInput {
           this.field_k = false;
           this.field_e = 0;
           if (this.field_b == 0) {
-            this.field_h = e.field_f;
+            this.field_h = UsernameLoginCredentials.field_f;
             return;
           }
           return;
@@ -401,7 +401,7 @@ final class MenuSelectionInput {
         if (this.field_b != 0) {
           return;
         }
-        this.field_h = e.field_f;
+        this.field_h = UsernameLoginCredentials.field_f;
     }
 
     final boolean isNextOptionRequested(int param0) {

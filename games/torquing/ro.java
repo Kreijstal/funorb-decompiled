@@ -41,16 +41,16 @@ class ro extends am {
             stackIn_6_0 = this.field_u * param1 / MatchingFieldValidator.field_o;
           }
           var7 = stackIn_6_0 * this.field_x;
-          if (this.field_x != ci.field_c) {
-            for (var8 = 0; var8 < ci.field_c; var8++) {
-              var9 = var8 * this.field_x / ci.field_c;
+          if (this.field_x != AccountValidationSupport.field_c) {
+            for (var8 = 0; var8 < AccountValidationSupport.field_c; var8++) {
+              var9 = var8 * this.field_x / AccountValidationSupport.field_c;
               var10 = this.field_s[var7 + var9];
               var6[var8] = ie.bitwiseAnd(255, var10) << 4;
               var5[var8] = ie.bitwiseAnd(65280, var10) >> 4;
               var4[var8] = ie.bitwiseAnd(16711680, var10) >> 12;
             }
           } else {
-            for (var8 = 0; var8 < ci.field_c; var8++) {
+            for (var8 = 0; var8 < AccountValidationSupport.field_c; var8++) {
               incrementValue$0 = var7;
               var7++;
               var9 = this.field_s[incrementValue$0];
@@ -77,8 +77,8 @@ class ro extends am {
         if (2 > b.field_x) {
           return ip.field_c;
         }
-        if (null != je.field_f) {
-          if (!je.field_f.ensureIndexLoaded(-12749)) {
+        if (null != UnderlinedTextRenderer.field_f) {
+          if (!UnderlinedTextRenderer.field_f.ensureIndexLoaded(-12749)) {
             return Torquing.field_w;
           }
           return DelegatingCanvas.field_b;
@@ -99,7 +99,7 @@ class ro extends am {
           return l.field_c + " - " + eg.field_v.getGroupLoadPercentByName((byte) 50, "commonui") + "%";
         }
         if (!kb.field_a.ensureIndexLoaded(-12749)) {
-          return ci.field_d;
+          return AccountValidationSupport.field_d;
         }
         if (!kb.field_a.tryLoadAllGroups(-19375)) {
           return ResourceArchive.field_b + " - " + kb.field_a.getArchiveLoadPercent((byte) -32) + "%";

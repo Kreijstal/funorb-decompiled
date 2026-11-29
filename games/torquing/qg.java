@@ -10,7 +10,7 @@ final class qg extends am {
     private int field_D;
     private int field_y;
     private short[] field_B;
-    static gh field_C;
+    static QuickChatPhraseCache field_C;
     static int field_z;
     private int field_t;
     private int field_s;
@@ -210,8 +210,8 @@ final class qg extends am {
           var4 = 2048 + ByteStorage.field_a[param1] * this.field_w;
           var5 = var4 >> 12;
           var6 = 1 + var5;
-          for (var14 = 0; var14 < ci.field_c; var14++) {
-            gq.field_b = 2147483647;
+          for (var14 = 0; var14 < AccountValidationSupport.field_c; var14++) {
+            LoginCredentialKind.field_b = 2147483647;
             ValidatedTextField.field_K = 2147483647;
             ModalDialogHost.field_F = 2147483647;
             LevelPhysicsIntegrator.field_a = 2147483647;
@@ -303,23 +303,23 @@ final class qg extends am {
                   }
                 }
                 if (var11 < LevelPhysicsIntegrator.field_a) {
-                  ValidatedTextField.field_K = gq.field_b;
-                  gq.field_b = ModalDialogHost.field_F;
+                  ValidatedTextField.field_K = LoginCredentialKind.field_b;
+                  LoginCredentialKind.field_b = ModalDialogHost.field_F;
                   ModalDialogHost.field_F = LevelPhysicsIntegrator.field_a;
                   LevelPhysicsIntegrator.field_a = var11;
                 } else {
                   if (var11 < ModalDialogHost.field_F) {
-                    ValidatedTextField.field_K = gq.field_b;
-                    gq.field_b = ModalDialogHost.field_F;
+                    ValidatedTextField.field_K = LoginCredentialKind.field_b;
+                    LoginCredentialKind.field_b = ModalDialogHost.field_F;
                     ModalDialogHost.field_F = var11;
                   } else {
-                    if (var11 >= gq.field_b) {
+                    if (var11 >= LoginCredentialKind.field_b) {
                       if (var11 < ValidatedTextField.field_K) {
                         ValidatedTextField.field_K = var11;
                       }
                     } else {
-                      ValidatedTextField.field_K = gq.field_b;
-                      gq.field_b = var11;
+                      ValidatedTextField.field_K = LoginCredentialKind.field_b;
+                      LoginCredentialKind.field_b = var11;
                     }
                   }
                 }
@@ -339,7 +339,7 @@ final class qg extends am {
                     }
                   }
                 } else {
-                  var3[var14] = gq.field_b;
+                  var3[var14] = LoginCredentialKind.field_b;
                 }
               }
             } else {

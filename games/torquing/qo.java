@@ -19,7 +19,7 @@ final class qo extends am {
         var3 = this.field_l.a(param1, 25657);
         if (this.field_l.field_b) {
           var4 = this.b(0, 0, param1);
-          for (var5 = 0; ci.field_c > var5; var5++) {
+          for (var5 = 0; AccountValidationSupport.field_c > var5; var5++) {
             var6 = var4[var5];
             if (this.field_s > var6) {
               var3[var5] = this.field_s;
@@ -92,7 +92,7 @@ final class qo extends am {
           var32 = var26[2];
           var24 = var32;
           var10 = var24;
-          for (var11 = 0; var11 < ci.field_c; var11++) {
+          for (var11 = 0; var11 < AccountValidationSupport.field_c; var11++) {
             var12 = var38[var11];
             var13 = var39[var11];
             var14 = var40[var11];

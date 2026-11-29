@@ -19,7 +19,7 @@ final class sh {
           dc.field_a.processPointerInput(true, ld.field_l, bf.field_d, false);
           dc.field_a.advanceDialogs((byte) -125);
           while (NanoFrameTimer.pollKeyEvent((byte) -13)) {
-            dc.field_a.processKeyInput(e.field_f, 24454, ViewportSizingController.field_t);
+            dc.field_a.processKeyInput(UsernameLoginCredentials.field_f, 24454, ViewportSizingController.field_t);
           }
           if (param0 != ~om.field_h) {
             var1_int = om.field_h;
@@ -35,7 +35,7 @@ final class sh {
             stackIn_15_0 = 1;
             return stackIn_15_0;
           }
-          if (!LevelCompletionUpdate.field_q.c(484)) {
+          if (!LevelCompletionUpdate.field_q.isComplete(484)) {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }

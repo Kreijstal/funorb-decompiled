@@ -82,18 +82,18 @@ final class ValidationStatusWidget extends RichTextWidget {
             if (var6 != IntrusiveNode.field_a &&
               var6 != IsaacCipher.field_h) {
               if (var6 == so.field_u) {
-                var33 = wj.field_h[2];
+                var33 = AlternateUsernameLoginCredentials.field_h[2];
                 var33.drawAdditive(var9, -(var33.field_t >> 1) + var10, 256);
                 return;
               }
               if (var6 != so.field_s) {
                 return;
               }
-              var32 = wj.field_h[1];
+              var32 = AlternateUsernameLoginCredentials.field_h[1];
               var32.drawAdditive(var9, -(var32.field_t >> 1) + var10, 256);
               return;
             }
-            var34 = wj.field_h[0];
+            var34 = AlternateUsernameLoginCredentials.field_h[0];
             var11 = var34.field_w << 1;
             var12 = var34.field_u << 1;
             if (this.field_G == null) {
@@ -130,18 +130,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (var6 != IntrusiveNode.field_a &&
             var6 != IsaacCipher.field_h) {
             if (var6 == so.field_u) {
-              var28 = wj.field_h[2];
+              var28 = AlternateUsernameLoginCredentials.field_h[2];
               var28.drawAdditive(var9Lifetime2, -(var28.field_t >> 1) + var10Lifetime2, 256);
               return;
             }
             if (var6 != so.field_s) {
               return;
             }
-            var27 = wj.field_h[1];
+            var27 = AlternateUsernameLoginCredentials.field_h[1];
             var27.drawAdditive(var9Lifetime2, -(var27.field_t >> 1) + var10Lifetime2, 256);
             return;
           }
-          var29 = wj.field_h[0];
+          var29 = AlternateUsernameLoginCredentials.field_h[0];
           var17 = var29;
           var11Lifetime2 = var29.field_w << 1;
           var12Lifetime2 = var29.field_u << 1;
@@ -180,18 +180,18 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (var6Lifetime1 != IntrusiveNode.field_a &&
           var6Lifetime1 != IsaacCipher.field_h) {
           if (var6Lifetime1 == so.field_u) {
-            var21 = wj.field_h[2];
+            var21 = AlternateUsernameLoginCredentials.field_h[2];
             var21.drawAdditive(var9Lifetime1, -(var21.field_t >> 1) + var10Lifetime1, 256);
           } else {
             if (var6Lifetime1 != so.field_s) {
               return;
             }
-            var20 = wj.field_h[1];
+            var20 = AlternateUsernameLoginCredentials.field_h[1];
             var20.drawAdditive(var9Lifetime1, -(var20.field_t >> 1) + var10Lifetime1, 256);
           }
           return;
         }
-        var22 = wj.field_h[0];
+        var22 = AlternateUsernameLoginCredentials.field_h[0];
         var17Lifetime1 = var22;
         var11Lifetime1 = var22.field_w << 1;
         var12Lifetime1 = var22.field_u << 1;

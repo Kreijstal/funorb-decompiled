@@ -23,18 +23,18 @@ final class ch extends am {
         } else if (-0.7853981633974483 >= (double)var6 &&
           (double)var6 >= -1.5707963267948966) {
           AccountRequestState.field_c = param1;
-          tp.field_o = ci.field_c - param2;
+          tp.field_o = AccountValidationSupport.field_c - param2;
         } else if (var6 <= 0.0f &&
           -0.7853981633974483 <= (double)var6) {
           AccountRequestState.field_c = -param2 + MatchingFieldValidator.field_o;
           tp.field_o = param1;
         } else if (var6 >= 0.0f &&
           (double)var6 <= 0.7853981633974483) {
-          tp.field_o = -param1 + ci.field_c;
+          tp.field_o = -param1 + AccountValidationSupport.field_c;
           AccountRequestState.field_c = -param2 + MatchingFieldValidator.field_o;
         } else if (0.7853981633974483 <= (double)var6 &&
           1.5707963267948966 >= (double)var6) {
-          tp.field_o = ci.field_c - param2;
+          tp.field_o = AccountValidationSupport.field_c - param2;
           AccountRequestState.field_c = MatchingFieldValidator.field_o - param1;
         } else if ((double)var6 >= 1.5707963267948966 &&
           (double)var6 <= 2.356194490192345) {
@@ -49,7 +49,7 @@ final class ch extends am {
             }
             else {
               AccountRequestState.field_c = param2;
-              tp.field_o = -param1 + ci.field_c;
+              tp.field_o = -param1 + AccountValidationSupport.field_c;
             }
           }
         }
@@ -70,7 +70,7 @@ final class ch extends am {
         int[] var7 = this.field_l.a(param1, 25657);
         int[] var3 = var7;
         if (this.field_l.field_b) {
-          for (var4 = 0; ci.field_c > var4; var4++) {
+          for (var4 = 0; AccountValidationSupport.field_c > var4; var4++) {
             this.d(2048, var4, param1);
             var5 = this.b(0, 0, AccountRequestState.field_c);
             var7[var4] = var5[tp.field_o];
@@ -148,7 +148,7 @@ final class ch extends am {
           var4 = var13[0];
           var5 = var13[1];
           var6 = var13[2];
-          for (var7 = 0; var7 < ci.field_c; var7++) {
+          for (var7 = 0; var7 < AccountValidationSupport.field_c; var7++) {
             this.d(2048, var7, param1);
             var14 = this.c(24066, AccountRequestState.field_c, 0);
             var4[var7] = var14[0][tp.field_o];

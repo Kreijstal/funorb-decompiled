@@ -553,7 +553,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "idlemessage20min");
                 if (null != var2) {
-                  gh.field_b = SecondaryNodeDeque.a(var2, false);
+                  QuickChatPhraseCache.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "error_js5crc");
                 if (var2 != null) {
@@ -573,7 +573,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "login_gameupdated");
                 if (var2 != null) {
-                  e.field_d = SecondaryNodeDeque.a(var2, false);
+                  UsernameLoginCredentials.field_d = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "create_unable");
                 if (var2 != null) {
@@ -609,7 +609,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "ticketing_xunread");
                 if (var2 != null) {
-                  up.field_h = SecondaryNodeDeque.a(var2, false);
+                  EmailAvailabilityRequest.field_h = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "ticketing_gotowebsite");
                 if (var2 != null) {
@@ -2086,7 +2086,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "create_username_available");
                 if (var2 != null) {
-                  rk.field_d = SecondaryNodeDeque.a(var2, false);
+                  EmailLoginCredentials.field_d = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "create_alert_namelength");
                 if (null != var2) {
@@ -2158,7 +2158,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "create_passwordvalid");
                 if (var2 != null) {
-                  ci.field_b = SecondaryNodeDeque.a(var2, false);
+                  AccountValidationSupport.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "create_emailvalid");
                 if (null != var2) {
@@ -2290,7 +2290,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "waitingfor_extradata");
                 if (null != var2) {
-                  ci.field_d = SecondaryNodeDeque.a(var2, false);
+                  AccountValidationSupport.field_d = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "waitingfor_languages");
                 if (null != var2) {
@@ -2436,7 +2436,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "quit");
                 if (null != var2) {
-                  rk.field_e = SecondaryNodeDeque.a(var2, false);
+                  EmailLoginCredentials.field_e = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "login_createaccount");
                 if (null != var2) {
@@ -3052,7 +3052,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "benefits_fullscreen");
                 if (null != var2) {
-                  da.field_e = SecondaryNodeDeque.a(var2, false);
+                  AccountIdentifierState.field_e = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "benefits_noadverts");
                 if (var2 != null) {
@@ -3196,7 +3196,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "fs_focus");
                 if (null != var2) {
-                  wj.field_j = SecondaryNodeDeque.a(var2, false);
+                  AlternateUsernameLoginCredentials.field_j = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "fs_focus_or_resolution");
                 if (null != var2) {

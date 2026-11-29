@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wj extends e {
+final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
     static AccountConnectionPhase field_i;
     static java.applet.Applet field_g;
     static String field_j;
@@ -32,15 +32,15 @@ final class wj extends e {
         field_h = null;
         field_g = null;
         if (param0) {
-          wj.clearDeclaredStaticReferences(true);
+          AlternateUsernameLoginCredentials.clearDeclaredStaticReferences(true);
         }
     }
 
-    wj(long param0, String param1) {
+    AlternateUsernameLoginCredentials(long param0, String param1) {
         super(param0, param1);
     }
 
-    final gq a(boolean param0) {
+    final LoginCredentialKind getCredentialKind(boolean param0) {
         if (param0) {
           field_j = (String) null;
           return pa.field_d;

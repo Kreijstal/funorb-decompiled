@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gq {
+final class LoginCredentialKind {
     int field_a;
     static int field_b;
 
@@ -74,7 +74,7 @@ final class gq {
         throw new IllegalStateException();
     }
 
-    gq(int param0) {
+    LoginCredentialKind(int param0) {
         this.field_a = param0;
     }
 
@@ -97,7 +97,7 @@ final class gq {
         var9 = Torquing.field_u;
         try {
           if (param1 != 4) {
-            gq.a(32);
+            LoginCredentialKind.a(32);
           }
           param2 = (param2 & 503) >> 7;
           stackIn_6_0 = (param2 >= 2) ? 0 : 1;

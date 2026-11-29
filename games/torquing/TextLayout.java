@@ -81,9 +81,9 @@ abstract class TextLayout {
         return this.field_c.length;
     }
 
-    final static int a(da param0, byte param1, da param2) {
+    final static int a(AccountIdentifierState param0, byte param1, AccountIdentifierState param2) {
         RuntimeException var3 = null;
-        da var4 = null;
+        AccountIdentifierState var4 = null;
         String var5 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -94,11 +94,11 @@ abstract class TextLayout {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 75) {
-            var4 = (da) null;
-            TextLayout.a((da) null, (byte) 17, (da) null);
+            var4 = (AccountIdentifierState) null;
+            TextLayout.a((AccountIdentifierState) null, (byte) 17, (AccountIdentifierState) null);
           }
           var5 = (String) null;
-          stackIn_3_0 = LabeledWidgetContainer.a(param2, (String) null, -25978, param0, 0, false, 0);
+          stackIn_3_0 = LabeledWidgetContainer.pollAccountCreationOrValidation(param2, (String) null, -25978, param0, 0, false, 0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

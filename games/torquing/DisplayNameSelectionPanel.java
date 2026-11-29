@@ -217,7 +217,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         this.field_H.setFieldValidator(new AccountNameAvailabilityValidator(this.field_H), 83);
         this.field_B.field_x = false;
         this.field_B.renderer = (WidgetRenderer) ((Object) new rf());
-        this.field_E.renderer = (WidgetRenderer) ((Object) new je());
+        this.field_E.renderer = (WidgetRenderer) ((Object) new UnderlinedTextRenderer());
         this.field_H.renderer = (WidgetRenderer) ((Object) new ig(10000536));
         int var3 = 20;
         int var4 = 4;

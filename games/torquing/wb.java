@@ -27,7 +27,7 @@ final class wb extends am {
             if (param0 >= 100 &&
               param0 <= 105) {
               var4 = param1;
-              ci.a(123, var4);
+              AccountValidationSupport.updateNameSuggestionPanels(123, var4);
               qi.field_d = IndexedSpriteLayer.createAccountSuggestionsResult(0, param1);
             } else {
               qi.field_d = pg.createAccountErrorResult(param0, param3, -1);
@@ -37,7 +37,7 @@ final class wb extends am {
             stackIn_5_1 = !(oh.field_d >= 13);
             qi.field_d = pa.createAccountSuccessResult(stackIn_4_0, stackIn_5_1);
             var6 = (String[]) null;
-            ci.a(102, (String[]) null);
+            AccountValidationSupport.updateNameSuggestionPanels(102, (String[]) null);
           }
           var4_int = 85 / ((param2 + 8) / 47);
           return;
@@ -160,7 +160,7 @@ final class wb extends am {
             RasterBuffer.field_f = ProgressMessageDialog.a(qm.field_a, "benefits", "headline", 86);
             mk.field_a = ProgressMessageDialog.a(qm.field_a, "benefits", "blurbpane", param0 ^ -88);
             vk.field_s = ProgressMessageDialog.a(qm.field_a, "benefits", "button", 89);
-            je.field_e = ProgressMessageDialog.a(qm.field_a, "benefits", "signup_text", 113);
+            UnderlinedTextRenderer.field_e = ProgressMessageDialog.a(qm.field_a, "benefits", "signup_text", 113);
             AccountRegistrationPanel.field_H = ProgressMessageDialog.a(qm.field_a, "benefits", "menu_text", 111);
             jg.field_t = ProgressMessageDialog.a(qm.field_a, "benefits", "button_frame", 112);
             StandardContentDialog.field_db = ProgressMessageDialog.a(qm.field_a, "benefits", "arrow", 110);
@@ -175,7 +175,7 @@ final class wb extends am {
             StandardContentDialog.field_db.drawGrayModulated(2, 2, fa.field_c);
             hb.a(0, false, var11, var11.field_t, var11.field_s, 1, 0, 2);
             StandardContentDialog.field_db = var11;
-            p.field_w = StandardContentDialog.field_db.copyMirroredHorizontally();
+            QuickChatPhrase.field_w = StandardContentDialog.field_db.copyMirroredHorizontally();
             var12 = new Sprite(195, 221);
             var6 = var12.field_s / 2;
             var12.bindAsRenderTarget();
@@ -194,7 +194,7 @@ final class wb extends am {
               hb.a(0, false, ModalDialogHost.field_H[var7], ModalDialogHost.field_H[var7].field_t, ModalDialogHost.field_H[var7].field_s, 1, 0, 3);
             }
             ik.field_k = null;
-            RandomAccessCacheFile.field_f = je.field_e.copy();
+            RandomAccessCacheFile.field_f = UnderlinedTextRenderer.field_e.copy();
             RandomAccessCacheFile.field_f.bindAsRenderTarget();
             TextLineMetrics.a(SoftwareRasterizer.field_j, 2 * SoftwareRasterizer.field_d / 3, 0, (byte) 16, 64, 0);
             SoftwareRasterizer.setRasterBuffer(var27, var2, var3);
@@ -220,7 +220,7 @@ final class wb extends am {
             var14 = ff.substituteIndexedPlaceholders(new String[]{rl.field_b[ProxySocketConnector.field_j]}, 0, wc.field_t);
             var5 = TrackerModule.field_O.maxLineWidth(var14, WidgetContainer.field_x);
             var6Lifetime1 = TrackerModule.field_O.textHeight(var14, WidgetContainer.field_x, TrackerModule.field_O.field_x + TrackerModule.field_O.field_t);
-            var7Lifetime1 = (-var5 + WidgetContainer.field_x) / 2 + up.field_d;
+            var7Lifetime1 = (-var5 + WidgetContainer.field_x) / 2 + EmailAvailabilityRequest.field_d;
             var5 += 6;
             var8 = DiskArchiveRequest.field_y + (-var6Lifetime1 + wh.field_w) / 2;
             var7Lifetime1 -= 3;
@@ -231,7 +231,7 @@ final class wb extends am {
               var7Lifetime1 = var7Lifetime1 + var9_int;
               var5 = var5 + var9_int * 2;
               Bzip2State.field_F.field_w = Bzip2State.field_F.field_w + var9_int * 2;
-              up.field_d = up.field_d + var9_int;
+              EmailAvailabilityRequest.field_d = EmailAvailabilityRequest.field_d + var9_int;
               gi.field_d = gi.field_d - var9_int;
               Bzip2State.field_F.field_v = Bzip2State.field_F.field_v + var9_int;
             }
@@ -239,7 +239,7 @@ final class wb extends am {
               var9_intLifetime1 = var7Lifetime1 - (-var5 + Bzip2State.field_F.field_w);
               Bzip2State.field_F.field_w = Bzip2State.field_F.field_w + 2 * var9_intLifetime1;
               var5 = var5 + 2 * var9_intLifetime1;
-              up.field_d = up.field_d + var9_intLifetime1;
+              EmailAvailabilityRequest.field_d = EmailAvailabilityRequest.field_d + var9_intLifetime1;
               var7Lifetime1 = var7Lifetime1 + var9_intLifetime1;
               gi.field_d = gi.field_d - var9_intLifetime1;
               Bzip2State.field_F.field_v = Bzip2State.field_F.field_v + var9_intLifetime1;
@@ -265,7 +265,7 @@ final class wb extends am {
             Bzip2State.field_F.normalizeCanvas();
             var9 = new Sprite(Bzip2State.field_F.field_w, Bzip2State.field_F.field_u);
             var9.bindAsRenderTarget();
-            TrackerModule.field_O.drawParagraph(var14, up.field_d, DiskArchiveRequest.field_y, WidgetContainer.field_x, wh.field_w, 16777215, -1, 1, 1, TrackerModule.field_O.field_x + TrackerModule.field_O.field_t);
+            TrackerModule.field_O.drawParagraph(var14, EmailAvailabilityRequest.field_d, DiskArchiveRequest.field_y, WidgetContainer.field_x, wh.field_w, 16777215, -1, 1, 1, TrackerModule.field_O.field_x + TrackerModule.field_O.field_t);
             hb.a(0, false, var9, var9.field_u, var9.field_w, 1, 0, 3);
             Bzip2State.field_F.bindAsRenderTarget();
             var9.draw(0, 0);
@@ -329,7 +329,7 @@ final class wb extends am {
           if (vk.field_s != null &&
             jg.field_t != null) {
             vk.field_s.draw(231, 390);
-            var1 = je.field_e;
+            var1 = UnderlinedTextRenderer.field_e;
             if (sd.field_s.field_g == 0) {
               var1 = RandomAccessCacheFile.field_f;
             }
@@ -374,7 +374,7 @@ final class wb extends am {
           if (StandardContentDialog.field_db != null) {
             var1_int = 357 - StandardContentDialog.field_db.field_u / 2;
             StandardContentDialog.field_db.draw(269 - StandardContentDialog.field_db.field_w, var1_int);
-            p.field_w.draw(586, var1_int);
+            QuickChatPhrase.field_w.draw(586, var1_int);
             if (k.field_e > var1_int &&
               k.field_e < StandardContentDialog.field_db.field_t + var1_int) {
               var2Lifetime5 = (cd.a(-118, ke.field_c << 4) * 40 >> 16) + 40;
@@ -388,19 +388,19 @@ final class wb extends am {
                 } else {
                   if (n.field_t > 586 &&
                     n.field_t < StandardContentDialog.field_db.field_s + 586) {
-                    p.field_w.drawAdditive(585, var1_int - 1, var2Lifetime5);
-                    p.field_w.drawAdditive(587, var1_int - 1, var2Lifetime5);
-                    p.field_w.drawAdditive(585, 1 + var1_int, var2Lifetime5);
-                    p.field_w.drawAdditive(587, 1 + var1_int, var2Lifetime5);
+                    QuickChatPhrase.field_w.drawAdditive(585, var1_int - 1, var2Lifetime5);
+                    QuickChatPhrase.field_w.drawAdditive(587, var1_int - 1, var2Lifetime5);
+                    QuickChatPhrase.field_w.drawAdditive(585, 1 + var1_int, var2Lifetime5);
+                    QuickChatPhrase.field_w.drawAdditive(587, 1 + var1_int, var2Lifetime5);
                   }
                 }
               }
             }
             lc.g(param0 + 102);
-            ModalDialogHost.field_H[da.field_a].draw(269, 340);
+            ModalDialogHost.field_H[AccountIdentifierState.field_a].draw(269, 340);
           } else {
             lc.g(param0 + 102);
-            ModalDialogHost.field_H[da.field_a].draw(269, 340);
+            ModalDialogHost.field_H[AccountIdentifierState.field_a].draw(269, 340);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -434,7 +434,7 @@ final class wb extends am {
           var25 = this.b(0, 0, NameSuggestionsPanel.field_I & -1 + param1);
           var5 = this.b(0, 0, param1);
           var24 = this.b(0, 0, 1 + param1 & NameSuggestionsPanel.field_I);
-          for (var7 = 0; ci.field_c > var7; var7++) {
+          for (var7 = 0; AccountValidationSupport.field_c > var7; var7++) {
             var8 = this.field_s * (var24[var7] - var25[var7]);
             var9 = this.field_s * (var5[SingleChildWidgetContainer.field_A & 1 + var7] - var5[var7 - 1 & SingleChildWidgetContainer.field_A]);
             var10 = var9 >> 12;

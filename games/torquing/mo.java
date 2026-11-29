@@ -50,7 +50,7 @@ final class mo extends am {
           var8 = var20[0];
           var9 = var20[1];
           var10 = var20[2];
-          for (var11 = 0; ci.field_c > var11; var11++) {
+          for (var11 = 0; AccountValidationSupport.field_c > var11; var11++) {
             this.a(var29[var11], var30[var11], 117, var31[var11]);
             this.field_v = this.field_v + this.field_z;
             this.field_A = this.field_A + this.field_t;
@@ -99,7 +99,7 @@ final class mo extends am {
           ScaledLine.field_k = dupTemp$0;
           RichTextWidget.field_C = dupTemp$0;
           if (1 != rh.field_b.status) {
-            ef.field_a = wj.field_i;
+            ef.field_a = AlternateUsernameLoginCredentials.field_i;
           } else {
             try {
               vk.field_E = new BufferedSocket((java.net.Socket) (rh.field_b.result), u.field_t);
@@ -114,7 +114,7 @@ final class mo extends am {
               IntrusiveNode.a(PlayerBall.field_j, 107, tp.field_i, wa.field_d, SocketConnector.field_d);
               DropTargetWidgetContainer.a((byte) -95, -1);
             } catch (IOException iOException) {
-              ef.field_a = wj.field_i;
+              ef.field_a = AlternateUsernameLoginCredentials.field_i;
             }
           }
           rh.field_b = null;
@@ -166,29 +166,29 @@ final class mo extends am {
             if (mf.field_t < op.field_q) {
               mf.field_t = mf.field_t + 1;
               if (mf.field_t > op.field_j && (nc.field_d == null ||
-                null == nc.field_d[da.field_a])) {
+                null == nc.field_d[AccountIdentifierState.field_a])) {
                 mf.field_t = mf.field_t - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (mf.field_t >= op.field_q &&
-                  null == nc.field_d[(1 + da.field_a) % var2_int]) {
+                  null == nc.field_d[(1 + AccountIdentifierState.field_a) % var2_int]) {
                   mf.field_t = mf.field_t - 1;
                 }
               }
             }
             if (op.field_q <= mf.field_t) {
-              TextFieldValidator.field_h = da.field_a;
+              TextFieldValidator.field_h = AccountIdentifierState.field_a;
               mf.field_t = mf.field_t - op.field_q;
               if (!FullscreenFocusCanvas.field_c) {
-                da.field_a = da.field_a - 1;
-                if (da.field_a < 0) {
-                  da.field_a = da.field_a + var2_int;
+                AccountIdentifierState.field_a = AccountIdentifierState.field_a - 1;
+                if (AccountIdentifierState.field_a < 0) {
+                  AccountIdentifierState.field_a = AccountIdentifierState.field_a + var2_int;
                 }
               } else {
-                da.field_a = da.field_a + 1;
-                if (da.field_a >= var2_int) {
-                  da.field_a = da.field_a - var2_int;
+                AccountIdentifierState.field_a = AccountIdentifierState.field_a + 1;
+                if (AccountIdentifierState.field_a >= var2_int) {
+                  AccountIdentifierState.field_a = AccountIdentifierState.field_a - var2_int;
                 }
               }
             }
@@ -262,7 +262,7 @@ final class mo extends am {
                 return stackIn_75_0;
               }
             }
-            if (e.field_f != 13) {
+            if (UsernameLoginCredentials.field_f != 13) {
               continue;
             }
             break;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class p extends DualLinkNode {
+final class QuickChatPhrase extends DualLinkNode {
     int[] field_v;
     private String[] field_r;
     private int[] field_q;
@@ -20,7 +20,7 @@ final class p extends DualLinkNode {
         field_t = null;
     }
 
-    private final void a(int param0, int param1, PacketBuffer param2) {
+    private final void decodePhraseField(int param0, int param1, PacketBuffer param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_21_0 = null;
@@ -50,7 +50,7 @@ final class p extends DualLinkNode {
               this.field_q = new int[var4_int];
               for (var5 = 0; var5 < var4_int; var5++) {
                 var6 = param2.readUnsignedShort(7088);
-                var7 = ChecksummedPayloadRequest.a(89, var6);
+                var7 = ChecksummedPayloadRequest.findQuickChatParameterType(89, var6);
                 if (var7 != null) {
                   this.field_q[var5] = var6;
                   array$0 = new int[var7.field_a];
@@ -81,7 +81,7 @@ final class p extends DualLinkNode {
         }
     }
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void decodePhrase(PacketBuffer param0, byte param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_8_0 = null;
@@ -99,7 +99,7 @@ final class p extends DualLinkNode {
             if (var3_int == 0) {
               return;
             }
-            this.a(var3_int, 1, param0);
+            this.decodePhraseField(var3_int, 1, param0);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -115,7 +115,7 @@ final class p extends DualLinkNode {
         }
     }
 
-    final static Sprite[] a(int param0) {
+    final static Sprite[] unpackDecodedSprites(int param0) {
         int var2 = 0;
         int var3 = 0;
         byte[] var4 = null;
@@ -139,7 +139,7 @@ final class p extends DualLinkNode {
         return var1;
     }
 
-    final void d(byte param0) {
+    final void markResponseIdsAsGlobal(byte param0) {
         int var2 = 0;
         int var3 = Torquing.field_u;
         if (this.field_v != null) {
@@ -148,11 +148,11 @@ final class p extends DualLinkNode {
           }
         }
         if (param0 >= -28) {
-          p.a(-61);
+          QuickChatPhrase.unpackDecodedSprites(-61);
         }
     }
 
-    final String c(byte param0) {
+    final String getPreviewText(byte param0) {
         int var3 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -163,7 +163,7 @@ final class p extends DualLinkNode {
           return "";
         }
         if (param0 >= -126) {
-          p.a(18);
+          QuickChatPhrase.unpackDecodedSprites(18);
         }
         StringBuilder discarded$0 = var5.append(this.field_r[0]);
         for (var3 = 1; var3 < this.field_r.length; var3++) {
@@ -173,7 +173,7 @@ final class p extends DualLinkNode {
         return var2.toString();
     }
 
-    p() {
+    QuickChatPhrase() {
     }
 
     static {
