@@ -6,8 +6,8 @@ final class wk {
     static String field_a;
     static String field_h;
     static RgbSprite field_g;
-    static ci field_f;
-    static ci field_c;
+    static LobbyWidget field_f;
+    static LobbyWidget field_c;
     static int field_b;
     static int[] field_d;
 

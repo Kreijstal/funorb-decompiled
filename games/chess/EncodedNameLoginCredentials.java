@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-class ph extends dm {
+class EncodedNameLoginCredentials extends LoginCredentials {
     private long field_i;
     private String field_e;
     static IndexedSprite field_l;
@@ -15,7 +15,7 @@ class ph extends dm {
     static int field_h;
     static RgbSprite field_f;
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void writeCredentials(PacketBuffer param0, byte param1) {
         try {
           param0.writeLong(param1 ^ -7, this.field_i);
           param0.writeBase38String(this.field_e, false);
@@ -39,9 +39,9 @@ class ph extends dm {
         field_j = null;
     }
 
-    ug b(byte param0) {
+    LoginCredentialType getCredentialType(byte param0) {
         if (param0 <= 27) {
-          return (ug) null;
+          return (LoginCredentialType) null;
         }
         return SingleChildWidgetContainer.field_H;
     }
@@ -121,7 +121,7 @@ class ph extends dm {
             cg.a(-12, param0);
             return;
           }
-          cf.a(84, false, param2);
+          LobbyContextMenu.drawLobbyOverlayBackdrop(84, false, param2);
           MusicPatch.drawRasterToCanvas(0, (byte) 98, param0, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -167,7 +167,7 @@ class ph extends dm {
         }
     }
 
-    ph(long param0, String param1) {
+    EncodedNameLoginCredentials(long param0, String param1) {
         try {
           this.field_i = param0;
           this.field_e = param1;
@@ -180,7 +180,7 @@ class ph extends dm {
         int var2 = Chess.field_G;
         if (param0 != -7125) {
           String var3 = (String) null;
-          ph.a((byte) -38, (String) null);
+          EncodedNameLoginCredentials.a((byte) -38, (String) null);
           if (AsyncUrlDownload.field_h == 0) {
             TriangleRasterizer.field_m = true;
             return;

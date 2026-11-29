@@ -3,7 +3,7 @@
  */
 final class la {
     static String[][] field_b;
-    static ci field_c;
+    static LobbyWidget field_c;
     static String field_a;
 
     final static int a(byte param0) {

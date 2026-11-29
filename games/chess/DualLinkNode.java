@@ -7,7 +7,7 @@ class DualLinkNode extends IntrusiveNode {
     static int[] field_n;
     DualLinkNode secondaryPrevious;
     static String field_k;
-    static ci field_j;
+    static LobbyWidget field_j;
     long secondaryKey;
 
     final long getSecondaryKey(int param0) {
@@ -17,11 +17,11 @@ class DualLinkNode extends IntrusiveNode {
         return this.secondaryKey;
     }
 
-    final static dm a(boolean param0, String param1, byte param2, String param3, long param4) {
+    final static LoginCredentials createLoginCredentials(boolean param0, String param1, byte param2, String param3, long param4) {
         RuntimeException var6 = null;
         sk stackIn_5_0 = null;
         PasswordLoginCredentials stackIn_7_0 = null;
-        ph stackIn_11_0 = null;
+        EncodedNameLoginCredentials stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -32,17 +32,17 @@ class DualLinkNode extends IntrusiveNode {
           if (param4 == 0L &&
             param3 != null) {
             stackIn_7_0 = new PasswordLoginCredentials(param3, param1);
-            return (dm) ((Object) stackIn_7_0);
+            return (LoginCredentials) ((Object) stackIn_7_0);
           }
           if (param0) {
             stackIn_5_0 = new sk(param4, param1);
-            return (dm) ((Object) stackIn_5_0);
+            return (LoginCredentials) ((Object) stackIn_5_0);
           }
           if (param2 <= 32) {
             DualLinkNode.drawCurrentChessScreen(true, -31, (byte) -69, false);
           }
-          stackIn_11_0 = new ph(param4, param1);
-          return (dm) ((Object) stackIn_11_0);
+          stackIn_11_0 = new EncodedNameLoginCredentials(param4, param1);
+          return (LoginCredentials) ((Object) stackIn_11_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;

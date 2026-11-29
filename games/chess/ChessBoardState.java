@@ -9,7 +9,7 @@ class ChessBoardState {
     private boolean[] field_n;
     static boolean field_e;
     int field_l;
-    static ci field_c;
+    static LobbyWidget field_c;
     int field_k;
     byte[] field_g;
     int field_m;

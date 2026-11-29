@@ -3,7 +3,7 @@
  */
 final class ic {
     static String field_f;
-    static ci field_c;
+    static LobbyWidget field_c;
     static boolean[] field_a;
     static boolean field_b;
     static String field_d;
@@ -13,7 +13,7 @@ final class ic {
         int var4 = Chess.field_G;
         TextFieldValidator.field_k = 0;
         jj.field_a = null;
-        dm.field_b = null;
+        LoginCredentials.field_b = null;
         int var2 = MenuSelectionInput.field_g;
         MenuSelectionInput.field_g = lg.field_f;
         int var3 = 30 / ((73 - param0) / 38);

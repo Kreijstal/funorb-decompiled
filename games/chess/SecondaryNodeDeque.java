@@ -200,7 +200,7 @@ final class SecondaryNodeDeque implements Iterable {
         field_b = null;
     }
 
-    final static ci a(int param0) {
+    final static LobbyWidget a(int param0) {
         if (param0 != 11520) {
           SecondaryNodeDeque.clearStaticReferences(-30);
           return BirthDateChatEnableForm.k(110);

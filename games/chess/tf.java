@@ -61,7 +61,7 @@ final class tf extends IntrusiveNode {
           if (param0 >= -25) {
             tf.a(10, (byte) -9, -40);
           }
-          stackIn_3_0 = cf.a(param1, -51, false);
+          stackIn_3_0 = LobbyContextMenu.getAccountNameCharacterError(param1, -51, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -79,7 +79,7 @@ final class tf extends IntrusiveNode {
 
     final static void a(int param0) {
         int var1 = (-640 + PcmOutputWorker.field_d) / 2;
-        int var2 = ug.field_b * ug.field_b;
+        int var2 = LoginCredentialType.field_b * LoginCredentialType.field_b;
         int var3 = -(an.field_e * an.field_e) + var2;
         ByteArrayPoolSupport.field_d.a(-(var3 * 199 / var2) + var1, 199, -2147483648, -4 + (-120 + (SoftwareRasterizer.field_c - param0)), 90);
         rb.field_c.a(var3 * 438 / var2 + (var1 + 202), 438, -2147483648, -120 + SoftwareRasterizer.field_c - 4, 0);

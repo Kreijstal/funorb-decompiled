@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class oh {
-    static ci field_a;
+    static LobbyWidget field_a;
     static boolean field_b;
     static String field_e;
     static String field_d;

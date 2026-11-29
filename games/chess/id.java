@@ -37,12 +37,12 @@ final class id {
         fg.field_d.a(20, 2, sc.field_e, 0);
     }
 
-    id(String param0, ci param1) {
+    id(String param0, LobbyWidget param1) {
         String[] var3 = null;
-        ci[] var4 = null;
+        LobbyWidget[] var4 = null;
         try {
           var3 = new String[]{param0, ViewportSizingController.field_g, IsaacCipher.field_b};
-          var4 = new ci[]{param1, hb.field_a, (ci) ((Object) fg.field_d)};
+          var4 = new LobbyWidget[]{param1, hb.field_a, (LobbyWidget) ((Object) fg.field_d)};
           this.field_a = new d(0L, ao.field_a, var3, IndexedSpriteState.field_b, var4, 0);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "id.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');

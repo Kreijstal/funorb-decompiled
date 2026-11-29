@@ -4,8 +4,8 @@
 final class dc extends IntrusiveNode {
     int field_o;
     int field_j;
-    static ci field_q;
-    static ci field_s;
+    static LobbyWidget field_q;
+    static LobbyWidget field_s;
     static boolean field_m;
     int field_k;
     static IndexedSprite[] field_n;
@@ -15,7 +15,7 @@ final class dc extends IntrusiveNode {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 5) {
-          field_s = (ci) null;
+          field_s = (LobbyWidget) null;
         }
         field_s = null;
         field_q = null;

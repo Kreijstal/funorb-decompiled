@@ -30,7 +30,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     private long field_o;
     private boolean field_D;
 
-    final static void a(ci param0, ci param1, ci param2, ci param3, pd param4, ci param5, ci param6, ci param7, boolean param8, boolean param9, ci param10, BitmapFont param11) {
+    final static void a(LobbyWidget param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, pd param4, LobbyWidget param5, LobbyWidget param6, LobbyWidget param7, boolean param8, boolean param9, LobbyWidget param10, BitmapFont param11) {
         String stackIn_27_0 = null;
         int stackIn_31_0 = 0;
         RuntimeException stackIn_41_0 = null;
@@ -61,7 +61,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         int[] var14 = null;
         int[] var15 = null;
         RgbSprite[] var16 = null;
-        ci var17 = null;
+        LobbyWidget var17 = null;
         int var18 = 0;
         String var19 = null;
         int var20 = 0;
@@ -91,29 +91,29 @@ final class CachedArchiveSource extends ArchiveProvider {
           var14[5] = 7368816;
           var16 = new RgbSprite[9];
           var16[4] = var12;
-          AccountNameAvailabilityValidator.field_m = new ci(0L, param3);
-          DropTargetWidgetContainer.field_N = new ci(0L, param6);
+          AccountNameAvailabilityValidator.field_m = new LobbyWidget(0L, param3);
+          DropTargetWidgetContainer.field_N = new LobbyWidget(0L, param6);
           if (param9) {
             CachedArchiveSource.a((String) null, (String) null, (ResourceArchive) null, -40);
           }
-          AccountNameAvailabilityValidator.field_m.a((byte) 125, DropTargetWidgetContainer.field_N);
-          var17 = new ci(0L, (ci) null);
+          AccountNameAvailabilityValidator.field_m.addChildWidget((byte) 125, DropTargetWidgetContainer.field_N);
+          var17 = new LobbyWidget(0L, (LobbyWidget) null);
           var17.field_I = new IntrusiveDeque();
-          ChessAchievementSubmission.field_j = new nb(0L, var17, param1, param4);
-          DropTargetWidgetContainer.field_N.a((byte) 123, ChessAchievementSubmission.field_j);
-          qj.field_e = new ci(0L, param2);
-          DropTargetWidgetContainer.field_N.a((byte) 126, qj.field_e);
-          BoundedRandomAccessFile.field_f = new ci(0L, param5);
+          ChessAchievementSubmission.field_j = new ScrollableLobbyPanel(0L, var17, param1, param4);
+          DropTargetWidgetContainer.field_N.addChildWidget((byte) 123, ChessAchievementSubmission.field_j);
+          qj.field_e = new LobbyWidget(0L, param2);
+          DropTargetWidgetContainer.field_N.addChildWidget((byte) 126, qj.field_e);
+          BoundedRandomAccessFile.field_f = new LobbyWidget(0L, param5);
           BoundedRandomAccessFile.field_f.field_xb = sc.field_a;
-          qj.field_e.a((byte) 125, BoundedRandomAccessFile.field_f);
+          qj.field_e.addChildWidget((byte) 125, BoundedRandomAccessFile.field_f);
           qj.field_e.h(0);
-          uc.field_c = new ci(0L, (ci) null);
+          uc.field_c = new LobbyWidget(0L, (LobbyWidget) null);
           uc.field_c.field_Ab = var16;
-          qj.field_e.a((byte) 124, uc.field_c);
-          NameSuggestionsPanel.field_K = new ci[5];
-          ig.field_i = new ci[5];
-          UiWidget.field_l = new ci[5];
-          DelegatingCanvas.field_d = new ci[5];
+          qj.field_e.addChildWidget((byte) 124, uc.field_c);
+          NameSuggestionsPanel.field_K = new LobbyWidget[5];
+          ig.field_i = new LobbyWidget[5];
+          UiWidget.field_l = new LobbyWidget[5];
+          DelegatingCanvas.field_d = new LobbyWidget[5];
           var18 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var18 >= 5))) {
@@ -139,17 +139,17 @@ final class CachedArchiveSource extends ArchiveProvider {
                 var19 = stackIn_27_0;
               }
               if (decompiledFrameRemainder0) {
-                DelegatingCanvas.field_d[var18] = new ci(0L, param0);
-                NameSuggestionsPanel.field_K[var18] = new ci(0L, ModalDialog.field_M, var19);
-                ig.field_i[var18] = new ci(0L, (ci) null);
+                DelegatingCanvas.field_d[var18] = new LobbyWidget(0L, param0);
+                NameSuggestionsPanel.field_K[var18] = new LobbyWidget(0L, ModalDialog.field_M, var19);
+                ig.field_i[var18] = new LobbyWidget(0L, (LobbyWidget) null);
                 ig.field_i[var18].field_cb = 1;
-                UiWidget.field_l[var18] = new ci(0L, ModalDialog.field_M);
+                UiWidget.field_l[var18] = new LobbyWidget(0L, ModalDialog.field_M);
                 UiWidget.field_l[var18].field_cb = 1;
-                DelegatingCanvas.field_d[var18].a((byte) 125, NameSuggestionsPanel.field_K[var18]);
-                DelegatingCanvas.field_d[var18].a((byte) 123, ig.field_i[var18]);
-                DelegatingCanvas.field_d[var18].a((byte) 127, UiWidget.field_l[var18]);
+                DelegatingCanvas.field_d[var18].addChildWidget((byte) 125, NameSuggestionsPanel.field_K[var18]);
+                DelegatingCanvas.field_d[var18].addChildWidget((byte) 123, ig.field_i[var18]);
+                DelegatingCanvas.field_d[var18].addChildWidget((byte) 127, UiWidget.field_l[var18]);
                 DelegatingCanvas.field_d[var18].h(0);
-                AccountNameAvailabilityValidator.field_m.a((byte) 127, DelegatingCanvas.field_d[var18]);
+                AccountNameAvailabilityValidator.field_m.addChildWidget((byte) 127, DelegatingCanvas.field_d[var18]);
                 qm.field_d = qm.field_d + 1;
               }
               var18++;
@@ -158,9 +158,9 @@ final class CachedArchiveSource extends ArchiveProvider {
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            ContentTransitionDialog.field_jb = new ci(0L, param7);
+            ContentTransitionDialog.field_jb = new LobbyWidget(0L, param7);
             ContentTransitionDialog.field_jb.field_db = ka.field_b;
-            AccountNameAvailabilityValidator.field_m.a((byte) 127, ContentTransitionDialog.field_jb);
+            AccountNameAvailabilityValidator.field_m.addChildWidget((byte) 127, ContentTransitionDialog.field_jb);
             stackIn_31_0 = TextLayout.a(21549) ? 1 : 0;
           }
           if (stackIn_31_0 != 0 &&
@@ -294,8 +294,8 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (param6) {
                 var9 = var9 | 1;
               }
-              ProxySocketConnector.field_h.writeInt(ph.field_d.nextInt(), (byte) -81);
-              ProxySocketConnector.field_h.writeInt(ph.field_d.nextInt(), (byte) -81);
+              ProxySocketConnector.field_h.writeInt(EncodedNameLoginCredentials.field_d.nextInt(), (byte) -81);
+              ProxySocketConnector.field_h.writeInt(EncodedNameLoginCredentials.field_d.nextInt(), (byte) -81);
               ProxySocketConnector.field_h.writePrefixedString(true, var7);
               ProxySocketConnector.field_h.writePrefixedString(true, var8);
               ProxySocketConnector.field_h.writePrefixedString(true, ChessTextAndInterfaceSupport.a((CharSequence) ((Object) param2), (byte) -57));
@@ -316,8 +316,8 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
             if (decompiledFrameRemainder0) {
               ProxySocketConnector.field_h.position = 0;
-              ProxySocketConnector.field_h.writeInt(ph.field_d.nextInt(), (byte) -81);
-              ProxySocketConnector.field_h.writeInt(ph.field_d.nextInt(), (byte) -81);
+              ProxySocketConnector.field_h.writeInt(EncodedNameLoginCredentials.field_d.nextInt(), (byte) -81);
+              ProxySocketConnector.field_h.writeInt(EncodedNameLoginCredentials.field_d.nextInt(), (byte) -81);
               stackIn_28_0 = ProxySocketConnector.field_h;
               stackIn_28_1 = true;
               if (param1.a(-10585)) {
@@ -596,7 +596,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static void a(double[] param0, int param1, double[] param2, int param3, int param4, int param5, double[] param6) {
+    final static void crossProduct3(double[] param0, int param1, double[] param2, int param3, int param4, int param5, double[] param6) {
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -1146,9 +1146,9 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static ci b(byte param0) {
+    final static LobbyWidget b(byte param0) {
         RuntimeException var1 = null;
-        ci stackIn_4_0 = null;
+        LobbyWidget stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= -105) {
@@ -1370,8 +1370,8 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static void a(r param0, int param1, int param2, int param3, int param4, nb param5, boolean param6) {
-        dh var7 = null;
+    final static void a(LobbyPlayerRow param0, int param1, int param2, int param3, int param4, ScrollableLobbyPanel param5, boolean param6) {
+        LobbyContextMenuController var7 = null;
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;

@@ -1,15 +1,15 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class he extends ci {
-    static ci field_Hb;
+final class he extends LobbyWidget {
+    static LobbyWidget field_Hb;
     static String field_Jb;
-    private ci field_Ib;
+    private LobbyWidget field_Ib;
     static String field_Eb;
     static int[] field_Gb;
     static String field_Lb;
     static int[] field_Fb;
-    private ci field_Kb;
+    private LobbyWidget field_Kb;
 
     final static void a(IntrusiveNode param0, IntrusiveNode param1, boolean param2) {
         try {
@@ -84,8 +84,8 @@ final class he extends ci {
         return param1 + (this.field_Ib.e((byte) 118) + this.field_Kb.e((byte) 76));
     }
 
-    he(long param0, RgbSprite param1, RgbSprite param2, int param3, ci param4, String param5) {
-        this(param0, (ci) null, param4, param5);
+    he(long param0, RgbSprite param1, RgbSprite param2, int param3, LobbyWidget param4, String param5) {
+        this(param0, (LobbyWidget) null, param4, param5);
         try {
           this.field_Ib.field_sb = param1;
           this.field_Ib.field_cb = param3;
@@ -95,14 +95,14 @@ final class he extends ci {
         }
     }
 
-    private he(long param0, ci param1, ci param2, String param3) {
-        super(param0, (ci) null);
+    private he(long param0, LobbyWidget param1, LobbyWidget param2, String param3) {
+        super(param0, (LobbyWidget) null);
         try {
-          this.field_Ib = new ci(0L, param1);
-          this.field_Kb = new ci(0L, param2);
+          this.field_Ib = new LobbyWidget(0L, param1);
+          this.field_Kb = new LobbyWidget(0L, param2);
           this.field_Kb.field_db = param3;
-          this.a((byte) 123, this.field_Ib);
-          this.a((byte) 124, this.field_Kb);
+          this.addChildWidget((byte) 123, this.field_Ib);
+          this.addChildWidget((byte) 124, this.field_Kb);
           this.h(0);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "he.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');

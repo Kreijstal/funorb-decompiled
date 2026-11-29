@@ -29,7 +29,7 @@ final class pg extends IntrusiveNode {
         }
         tl.field_Fb = param1;
         rh.field_c.field_I.clear(param0 ^ 31039);
-        rh.field_c.a((byte) 126, tl.field_Fb);
+        rh.field_c.addChildWidget((byte) 126, tl.field_Fb);
         if (param0 != -18) {
           return;
         }

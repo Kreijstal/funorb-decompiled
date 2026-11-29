@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class w extends ci {
+final class w extends LobbyWidget {
     static String field_Fb;
-    private ci field_Eb;
+    private LobbyWidget field_Eb;
     static String field_Gb;
     static String field_Hb;
 
@@ -25,7 +25,7 @@ final class w extends ci {
         return stackIn_9_0;
     }
 
-    w(ci param0, ci param1, ci param2, ci param3, ci param4, ci param5) {
+    w(LobbyWidget param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, LobbyWidget param4, LobbyWidget param5) {
         int var12 = 0;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -42,35 +42,35 @@ final class w extends ci {
         String stackIn_26_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var7 = null;
-        ci var8 = null;
-        ci var9 = null;
+        LobbyWidget var8 = null;
+        LobbyWidget var9 = null;
         int var10 = 0;
         int var11 = 0;
-        ci var13 = null;
-        ci var14 = null;
+        LobbyWidget var13 = null;
+        LobbyWidget var14 = null;
         int var15 = 0;
-        ci var17 = null;
+        LobbyWidget var17 = null;
         int var10Lifetime1;
         try {
-          var17 = new ci(0L, param1, SocketArchiveNetworkClient.field_y.toUpperCase());
+          var17 = new LobbyWidget(0L, param1, SocketArchiveNetworkClient.field_y.toUpperCase());
           var17.field_fb = 1;
-          this.field_Eb = new ci(0L, param2);
-          var8 = new ci(0L, param3);
-          var9 = new ci(0L, param3, ValidationStatusWidget.field_P);
+          this.field_Eb = new LobbyWidget(0L, param2);
+          var8 = new LobbyWidget(0L, param3);
+          var9 = new LobbyWidget(0L, param3, ValidationStatusWidget.field_P);
           var9.field_fb = 1;
           var10 = 50;
           var11 = 0;
           for (var12 = 0; var12 < be.field_b.length; var12++) {
-            var13 = new ci(0L, param3, vh.field_b[var12]);
-            var14 = new ci(0L, param3, be.field_b[var12]);
+            var13 = new LobbyWidget(0L, param3, vh.field_b[var12]);
+            var14 = new LobbyWidget(0L, param3, be.field_b[var12]);
             var15 = param3.field_xb.stringWidth(be.field_b[var12]);
             if (var15 > var11) {
               var11 = var15;
             }
             var13.a(20, 65, -2147483648, 15, var10);
             var14.a(90, 640, -2147483648, 15, var10);
-            var8.a((byte) 123, var13);
-            var8.a((byte) 123, var14);
+            var8.addChildWidget((byte) 123, var13);
+            var8.addChildWidget((byte) 123, var14);
             var10 += 30;
           }
           var17.a(0, 90 + (20 + var11), -2147483648, 24, 0);
@@ -80,10 +80,10 @@ final class w extends ci {
           var8.a(0, this.field_M, -2147483648, this.field_pb - var17.field_pb, var17.field_pb);
           var9.a(0, this.field_M, -2147483648, 15, 20);
           var8.field_Ab = wh.a(-104, var8.field_pb, 3, 11579568, 8421504, 2105376);
-          var17.a((byte) 124, this.field_Eb);
-          var8.a((byte) 126, var9);
-          this.a((byte) 123, var17);
-          this.a((byte) 125, var8);
+          var17.addChildWidget((byte) 124, this.field_Eb);
+          var8.addChildWidget((byte) 126, var9);
+          this.addChildWidget((byte) 123, var17);
+          this.addChildWidget((byte) 125, var8);
           this.field_mb = -(this.field_M >> 1) + 320;
           var10Lifetime1 = -(this.field_pb >> 1) + 240;
           return;

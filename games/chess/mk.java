@@ -29,28 +29,28 @@ final class mk {
     final static void a(int param0, int param1, boolean param2, byte param3, int param4, int param5, boolean param6) {
         int var18_int = 0;
         int var22_int = 0;
-        ci dupTemp$0 = null;
+        LobbyWidget dupTemp$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
         StringBuilder discarded$3 = null;
         StringBuilder discarded$4 = null;
-        nb stackIn_3_0 = null;
+        ScrollableLobbyPanel stackIn_3_0 = null;
         boolean stackIn_4_1 = false;
         int stackIn_11_0 = 0;
-        ln stackIn_13_0;
-        ci stackIn_13_1;
-        ci stackIn_13_2;
+        LobbyTableRow stackIn_13_0;
+        LobbyWidget stackIn_13_1;
+        LobbyWidget stackIn_13_2;
         long stackIn_13_3;
-        ci stackIn_14_1 = null;
-        ci stackIn_14_2 = null;
-        ci stackIn_14_4 = null;
-        ln stackIn_32_0;
-        ci stackIn_32_1;
-        ci stackIn_32_2;
+        LobbyWidget stackIn_14_1 = null;
+        LobbyWidget stackIn_14_2 = null;
+        LobbyWidget stackIn_14_4 = null;
+        LobbyTableRow stackIn_32_0;
+        LobbyWidget stackIn_32_1;
+        LobbyWidget stackIn_32_2;
         long stackIn_32_3;
-        ci stackIn_33_1;
-        ci stackIn_33_2;
-        ci stackIn_33_4;
+        LobbyWidget stackIn_33_1;
+        LobbyWidget stackIn_33_2;
+        LobbyWidget stackIn_33_4;
         int stackIn_37_0 = 0;
         int stackIn_72_0 = 0;
         int stackIn_81_0 = 0;
@@ -67,22 +67,22 @@ final class mk {
         IntrusiveDeque var8 = null;
         long var9 = 0L;
         Object var11 = null;
-        ln var12 = null;
+        LobbyTableRow var12 = null;
         int var13 = 0;
         int var14 = 0;
-        ci var18 = null;
-        ci var19 = null;
-        ci var20 = null;
-        ci var21 = null;
-        ci var22 = null;
-        ci var23 = null;
-        ci var24 = null;
-        ci var25 = null;
-        ci var26 = null;
-        ci var27 = null;
-        ci var28 = null;
-        ci var29 = null;
-        ci var30 = null;
+        LobbyWidget var18 = null;
+        LobbyWidget var19 = null;
+        LobbyWidget var20 = null;
+        LobbyWidget var21 = null;
+        LobbyWidget var22 = null;
+        LobbyWidget var23 = null;
+        LobbyWidget var24 = null;
+        LobbyWidget var25 = null;
+        LobbyWidget var26 = null;
+        LobbyWidget var27 = null;
+        LobbyWidget var28 = null;
+        LobbyWidget var29 = null;
+        LobbyWidget var30 = null;
         int var31 = 0;
         String var32 = null;
         int var33_int = 0;
@@ -99,13 +99,13 @@ final class mk {
         int var40 = 0;
         int var41 = 0;
         RgbSprite var42 = null;
-        ci var43 = null;
-        ci var44 = null;
-        ci var45 = null;
-        ci var46 = null;
-        ci var47 = null;
-        ci var48 = null;
-        ci var49 = null;
+        LobbyWidget var43 = null;
+        LobbyWidget var44 = null;
+        LobbyWidget var45 = null;
+        LobbyWidget var46 = null;
+        LobbyWidget var47 = null;
+        LobbyWidget var48 = null;
+        LobbyWidget var49 = null;
         Object var50 = null;
         RgbSprite var50_ref = null;
         Object var51 = null;
@@ -130,34 +130,34 @@ final class mk {
         var53 = null;
         var41 = Chess.field_G;
         try {
-          stackIn_3_0 = ci.field_zb;
-          stackIn_4_1 = (ci.field_zb == ud.field_d);
-          var7_int = ((nb) (Object) stackIn_3_0).a(stackIn_4_1, param2, 2, param5 * (SoundCache.field_g + 2) * 4, 2 * (SoundCache.field_g + 2), 0) ? 1 : 0;
-          var8 = ci.field_zb.field_Kb.field_I;
+          stackIn_3_0 = LobbyWidget.field_zb;
+          stackIn_4_1 = (LobbyWidget.field_zb == ud.field_d);
+          var7_int = ((ScrollableLobbyPanel) (Object) stackIn_3_0).a(stackIn_4_1, param2, 2, param5 * (SoundCache.field_g + 2) * 4, 2 * (SoundCache.field_g + 2), 0) ? 1 : 0;
+          var8 = LobbyWidget.field_zb.field_Kb.field_I;
           var9 = ud.correctedCurrentTimeMillis(2);
           if (param3 >= -63) {
             field_d = (int[]) null;
           }
           var11 = null;
-          var12 = (ln) (var8.beginBackward(-18110));
+          var12 = (LobbyTableRow) (var8.beginBackward(-18110));
           while (var12 != null) {
             var13 = 0;
             if (var12.field_I == null) {
-              var12.field_Qb = new ci(0L, sk.field_v);
+              var12.field_Qb = new LobbyWidget(0L, sk.field_v);
               stackIn_11_0 = param4 | param1;
               var14 = stackIn_11_0;
-              var12.a((byte) 127, var12.field_Qb);
+              var12.addChildWidget((byte) 127, var12.field_Qb);
               var12.field_Qb.field_fb = 1;
-              var12.field_uc = new ci(0L, hg.field_f);
-              var12.a((byte) 125, var12.field_uc);
-              var12.field_Zb = new ci(0L, sk.field_v);
-              var12.a((byte) 126, var12.field_Zb);
+              var12.field_uc = new LobbyWidget(0L, hg.field_f);
+              var12.addChildWidget((byte) 125, var12.field_uc);
+              var12.field_Zb = new LobbyWidget(0L, sk.field_v);
+              var12.addChildWidget((byte) 126, var12.field_Zb);
               var12.field_Zb.field_z = 0;
-              var12.field_nc = new ci(0L, sk.field_v);
-              var12.a((byte) 125, var12.field_nc);
+              var12.field_nc = new LobbyWidget(0L, sk.field_v);
+              var12.addChildWidget((byte) 125, var12.field_nc);
               var12.field_nc.field_z = 0;
-              var12.field_tc = new ci(0L, hg.field_f);
-              var12.a((byte) 123, var12.field_tc);
+              var12.field_tc = new LobbyWidget(0L, hg.field_f);
+              var12.addChildWidget((byte) 123, var12.field_tc);
               var12.field_tc.field_fb = 2;
               stackIn_13_0 = var12;
               stackIn_13_1 = null;
@@ -172,24 +172,24 @@ final class mk {
                 stackIn_14_2 = null;
                 stackIn_14_4 = hg.field_f;
               }
-              stackIn_13_0.field_fc = new ci(stackIn_13_3, stackIn_14_4);
-              var12.a((byte) 123, var12.field_fc);
-              var12.field_Ob = new ci[qa.field_e];
-              var12.field_kc = new ci(0L, (ci) null);
+              stackIn_13_0.field_fc = new LobbyWidget(stackIn_13_3, stackIn_14_4);
+              var12.addChildWidget((byte) 123, var12.field_fc);
+              var12.field_Ob = new LobbyWidget[qa.field_e];
+              var12.field_kc = new LobbyWidget(0L, (LobbyWidget) null);
               if (0 != (var14 & 1 << BufferedSocket.field_p)) {
-                var12.field_fc.a((byte) 125, var12.field_kc);
+                var12.field_fc.addChildWidget((byte) 125, var12.field_kc);
               }
-              var12.field_Eb = new ci(0L, (ci) null);
+              var12.field_Eb = new LobbyWidget(0L, (LobbyWidget) null);
               if ((1 << qj.field_f & var14) != 0) {
-                var12.field_fc.a((byte) 125, var12.field_Eb);
+                var12.field_fc.addChildWidget((byte) 125, var12.field_Eb);
               }
-              var12.field_Ib = new ci(0L, (ci) null);
+              var12.field_Ib = new LobbyWidget(0L, (LobbyWidget) null);
               if ((1 << SocketArchiveNetworkClient.field_t & var14) != 0) {
-                var12.field_fc.a((byte) 125, var12.field_Ib);
+                var12.field_fc.addChildWidget((byte) 125, var12.field_Ib);
               }
-              var12.field_Wb = new ci(0L, (ci) null);
+              var12.field_Wb = new LobbyWidget(0L, (LobbyWidget) null);
               if ((1 << IsaacCipher.field_d & var14) != 0) {
-                var12.field_fc.a((byte) 124, var12.field_Wb);
+                var12.field_fc.addChildWidget((byte) 124, var12.field_Wb);
               }
               var45 = var12.field_kc;
               var44 = var12.field_Wb;
@@ -199,9 +199,9 @@ final class mk {
               var44.field_cb = 1;
               var45.field_cb = 1;
               for (var18_int = 0; qa.field_e > var18_int; var18_int++) {
-                var12.field_Ob[var18_int] = new ci(0L, (ci) null);
+                var12.field_Ob[var18_int] = new LobbyWidget(0L, (LobbyWidget) null);
                 if ((1 << BoundedRandomAccessFile.field_h + var18_int & var14) != 0) {
-                  var12.field_fc.a((byte) 125, var12.field_Ob[var18_int]);
+                  var12.field_fc.addChildWidget((byte) 125, var12.field_Ob[var18_int]);
                 }
                 var12.field_Ob[var18_int].field_cb = 1;
               }
@@ -218,21 +218,21 @@ final class mk {
                 stackIn_33_2 = null;
                 stackIn_33_4 = hg.field_f;
               }
-              stackIn_32_0.field_gc = new ci(stackIn_32_3, stackIn_33_4);
-              var12.a((byte) 124, var12.field_gc);
+              stackIn_32_0.field_gc = new LobbyWidget(stackIn_32_3, stackIn_33_4);
+              var12.addChildWidget((byte) 124, var12.field_gc);
               var12.field_gc.field_fb = 2;
-              var12.field_Nb = new ci(0L, hg.field_f);
-              var12.a((byte) 127, var12.field_Nb);
-              var12.field_mc = new ci(0L, sj.field_k);
-              var12.a((byte) 127, var12.field_mc);
-              var12.field_Lb = new ci(0L, sj.field_k);
-              var12.a((byte) 127, var12.field_Lb);
-              var12.field_Sb = new ci(0L, EditableTextField.field_P);
-              var12.a((byte) 123, var12.field_Sb);
+              var12.field_Nb = new LobbyWidget(0L, hg.field_f);
+              var12.addChildWidget((byte) 127, var12.field_Nb);
+              var12.field_mc = new LobbyWidget(0L, sj.field_k);
+              var12.addChildWidget((byte) 127, var12.field_mc);
+              var12.field_Lb = new LobbyWidget(0L, sj.field_k);
+              var12.addChildWidget((byte) 127, var12.field_Lb);
+              var12.field_Sb = new LobbyWidget(0L, EditableTextField.field_P);
+              var12.addChildWidget((byte) 123, var12.field_Sb);
               var12.h(0);
-              var12.field_Rb = new ci(0L, jd.field_b);
+              var12.field_Rb = new LobbyWidget(0L, jd.field_b);
               var13 = 1;
-              var12.a((byte) 124, var12.field_Rb);
+              var12.addChildWidget((byte) 124, var12.field_Rb);
             }
             var12.field_Qb.field_db = null;
             stackIn_37_0 = (!var12.field_Vb) ? param4 : param1;
@@ -306,7 +306,7 @@ final class mk {
             var30 = var12.field_Sb;
             var12.field_Sb.field_pb = 0;
             var30.field_M = 0;
-            var12.field_M = ci.field_zb.field_Kb.field_M;
+            var12.field_M = LobbyWidget.field_zb.field_Kb.field_M;
             var31 = 0;
             var32 = var12.field_Gb;
             if (!var12.m(-23901)) {
@@ -491,7 +491,7 @@ final class mk {
               var12.field_N = var31 - var12.field_pb;
             }
             if (var13 != 0) {
-              ci.field_zb.field_Kb.a(true, (ci) (var11), 2, var12);
+              LobbyWidget.field_zb.field_Kb.a(true, (LobbyWidget) (var11), 2, var12);
             }
             for (var34_intLifetime2 = 0; qa.field_e > var34_intLifetime2; var34_intLifetime2++) {
               if (var12.field_Ob[var34_intLifetime2].field_F) {
@@ -551,7 +551,7 @@ final class mk {
             boolean decompiledFrameRemainder0 = true;
             if (var12.field_L != 0) {
               if (var12.m(-23901)) {
-                var12 = (ln) (var8.nextBackward((byte) -126));
+                var12 = (LobbyTableRow) (var8.nextBackward((byte) -126));
                 continue;
               }
               if (0 != var12.field_Rb.field_L) {
@@ -568,7 +568,7 @@ final class mk {
                 GrowableIntArray.a(var32, var12, (byte) 94, param6);
               }
             }
-            var12 = (ln) (var8.nextBackward((byte) -126));
+            var12 = (LobbyTableRow) (var8.nextBackward((byte) -126));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

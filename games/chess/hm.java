@@ -8,7 +8,7 @@ final class hm {
     static ResourceArchive field_e;
     static String field_b;
     static boolean field_g;
-    static ci[] field_c;
+    static LobbyWidget[] field_c;
 
     final static tg a(int param0) {
         if (param0 <= -54) {

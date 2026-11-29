@@ -97,7 +97,7 @@ final class ProxySocketConnector extends SocketConnector {
         var8 = var6_array;
         if (param0 > -79) {
           var14 = (String) null;
-          ProxySocketConnector.a((String) null, 40);
+          ProxySocketConnector.validateEmailAddress((String) null, 40);
         }
         for (var9 = 0; var9 < var8.length; var9++) {
           var10 = var8[var9];
@@ -124,13 +124,13 @@ final class ProxySocketConnector extends SocketConnector {
         throw ProxySocketConnector.<RuntimeException>throwUnchecked((Throwable) var7);
     }
 
-    final static sa a(String param0, int param1) {
+    final static sa validateEmailAddress(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
         sa var5 = null;
-        ld var6 = null;
+        LobbyChatMessage var6 = null;
         sa stackIn_4_0 = null;
         sa stackIn_8_0 = null;
         sa stackIn_13_0 = null;
@@ -148,8 +148,8 @@ final class ProxySocketConnector extends SocketConnector {
               return stackIn_8_0;
             }
             if (param1 != 19525) {
-              var6 = (ld) null;
-              ProxySocketConnector.a((byte) 26, (ld) null);
+              var6 = (LobbyChatMessage) null;
+              ProxySocketConnector.a((byte) 26, (LobbyChatMessage) null);
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(1 + var2_int);
@@ -177,7 +177,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static String a(byte param0, ld param1) {
+    final static String a(byte param0, LobbyChatMessage param1) {
         String stackIn_30_0 = null;
         Object stackIn_33_0 = null;
         StringBuilder stackIn_33_1 = null;
@@ -193,7 +193,7 @@ final class ProxySocketConnector extends SocketConnector {
           var2 = null;
           if (param0 != -30) {
             var5 = (String) null;
-            ProxySocketConnector.a(-100, (String) null);
+            ProxySocketConnector.findFriendByName(-100, (String) null);
           }
           if (null != param1.field_o) {
             var6 = param1.field_o;
@@ -355,20 +355,20 @@ final class ProxySocketConnector extends SocketConnector {
         field_i = null;
         field_h = null;
         if (param0 != 32768) {
-          ld var2 = (ld) null;
-          ProxySocketConnector.a((byte) -7, (ld) null);
+          LobbyChatMessage var2 = (LobbyChatMessage) null;
+          ProxySocketConnector.a((byte) -7, (LobbyChatMessage) null);
         }
     }
 
-    final static ve a(int param0, String param1) {
+    final static ContactListRow findFriendByName(int param0, String param1) {
         String var2 = null;
-        ve var3 = null;
+        ContactListRow var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_10_0 = null;
-        ve stackIn_17_0 = null;
+        ContactListRow stackIn_17_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -389,9 +389,9 @@ final class ProxySocketConnector extends SocketConnector {
           var2 = ad.a(var6, param0 + param0);
           if (var2 == null) {
             stackIn_10_0 = null;
-            return (ve) (stackIn_10_0);
+            return (ContactListRow) (stackIn_10_0);
           }
-          var3 = (ve) (DateInputWidget.field_M.get((long)var2.hashCode(), param0 ^ -3001));
+          var3 = (ContactListRow) (DateInputWidget.field_M.get((long)var2.hashCode(), param0 ^ -3001));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_Fb);
             var4 = ad.a(var7, -2);
@@ -399,7 +399,7 @@ final class ProxySocketConnector extends SocketConnector {
               stackIn_17_0 = var3;
               return stackIn_17_0;
             }
-            var3 = (ve) (DateInputWidget.field_M.nextWithSameKey(true));
+            var3 = (ContactListRow) (DateInputWidget.field_M.nextWithSameKey(true));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

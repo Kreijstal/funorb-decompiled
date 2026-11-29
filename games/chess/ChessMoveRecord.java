@@ -3,7 +3,7 @@
  */
 final class ChessMoveRecord {
     int field_d;
-    static ci field_c;
+    static LobbyWidget field_c;
     static String field_g;
     int field_e;
     static String field_b;
@@ -64,7 +64,7 @@ final class ChessMoveRecord {
         try {
           var2_int = param0.length();
           if (param1 < 75) {
-            field_c = (ci) null;
+            field_c = (LobbyWidget) null;
           }
           if (var2_int == 0) {
             stackIn_6_0 = AchievementNotification.field_j;

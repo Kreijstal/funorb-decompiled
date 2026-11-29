@@ -114,20 +114,20 @@ final class LogoMeshData {
         int var11;
         var11 = Chess.field_G;
         if (!param2 && (SoftwareRasterizer.field_h != PcmOutputWorker.field_d ||
-          fn.field_c != SoftwareRasterizer.field_c) && (SoftwareRasterizer.field_c == ph.field_j.field_i &&
-          SoftwareRasterizer.field_h == ph.field_j.field_e)) {
+          fn.field_c != SoftwareRasterizer.field_c) && (SoftwareRasterizer.field_c == EncodedNameLoginCredentials.field_j.field_i &&
+          SoftwareRasterizer.field_h == EncodedNameLoginCredentials.field_j.field_e)) {
           if (pd.field_Rb != null) {
-            cf.a(127, false);
+            LobbyContextMenu.a(127, false);
           } else {
             if (ib.field_d != null) {
-              cf.a(122, true);
+              LobbyContextMenu.a(122, true);
             } else {
               DialogMessagePane.g((byte) -127);
             }
           }
         }
         if (param2) {
-          fl.field_x = ln.field_rc;
+          fl.field_x = LobbyTableRow.field_rc;
         } else {
           fl.field_x = (PcmOutputWorker.field_d - 640) / 2;
         }

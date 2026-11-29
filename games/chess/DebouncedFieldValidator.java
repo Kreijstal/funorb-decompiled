@@ -13,7 +13,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 <= 51) {
           return 108;
         }
-        return ve.f((byte) -76);
+        return ContactListRow.pollAccountDialogAction((byte) -76);
     }
 
     final static void a(byte param0) {
@@ -24,7 +24,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         int var2Lifetime1;
         int var3Lifetime1;
         if (param0 == -89) {
-          var1 = ug.field_b * ug.field_b;
+          var1 = LoginCredentialType.field_b * LoginCredentialType.field_b;
           var2 = var1 - CachedArchiveSource.field_F * CachedArchiveSource.field_F;
           var3 = cb.field_a + var2 * (-cb.field_a + Chess.field_E) / var1;
           AccountNameAvailabilityValidator.field_m.a(fl.field_x, 640, -2147483648, 120, var3);
@@ -32,7 +32,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           return;
         }
         field_c = (String) null;
-        var1Lifetime1 = ug.field_b * ug.field_b;
+        var1Lifetime1 = LoginCredentialType.field_b * LoginCredentialType.field_b;
         var2Lifetime1 = var1Lifetime1 - CachedArchiveSource.field_F * CachedArchiveSource.field_F;
         var3Lifetime1 = cb.field_a + var2Lifetime1 * (-cb.field_a + Chess.field_E) / var1Lifetime1;
         AccountNameAvailabilityValidator.field_m.a(fl.field_x, 640, -2147483648, 120, var3Lifetime1);
@@ -86,7 +86,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           MenuSelectionInput.field_g = param4;
           GrowableIntArray.field_h = param1;
           lg.field_f = param8;
-          ln.field_oc = param6;
+          LobbyTableRow.field_oc = param6;
           uj.field_n = param7;
           tg.field_t = param2;
           ue.field_e = param3;
@@ -104,13 +104,13 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     final static String f(int param0) {
         int var1 = -127 / ((param0 + 31) / 56);
-        if (DelegatingCanvas.field_a == ci.field_ub) {
+        if (DelegatingCanvas.field_a == LobbyWidget.field_ub) {
           return MatchingFieldValidator.field_o;
         }
         if (!pi.field_c.b((byte) 107)) {
           return pi.field_c.a((byte) -98);
         }
-        if (MidiPcmStream.field_A == ci.field_ub) {
+        if (MidiPcmStream.field_A == LobbyWidget.field_ub) {
           return pi.field_c.a((byte) -83);
         }
         return pi.field_a;

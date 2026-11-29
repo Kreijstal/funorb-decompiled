@@ -6,7 +6,7 @@ final class ue {
     static String field_a;
     static boolean field_c;
     static int field_e;
-    static ci field_d;
+    static LobbyWidget field_d;
 
     final static void a(int param0, hh param1, byte param2) {
         BitPacketBuffer var3 = null;

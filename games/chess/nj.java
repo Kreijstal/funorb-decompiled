@@ -9,7 +9,7 @@ final class nj extends DefaultTextWidgetRenderer {
     static StandardContentDialog field_w;
     static MenuSelectionInput field_u;
     static String field_z;
-    static ci field_x;
+    static LobbyWidget field_x;
 
     final void a(RgbSprite param0, int param1) {
         int var4 = 0;
@@ -71,7 +71,7 @@ final class nj extends DefaultTextWidgetRenderer {
             stackIn_3_0 = null;
           }
           var10 = (InteractiveWidget) (stackIn_3_0);
-          cf.b(param4.field_C + (param4.field_r + param2), param4.field_y + (param1 + param4.field_u), param4.field_r + param2, 80, param4.field_u + param1);
+          LobbyContextMenu.b(param4.field_C + (param4.field_r + param2), param4.field_y + (param1 + param4.field_u), param4.field_r + param2, 80, param4.field_u + param1);
           if (var10 != null) {
             param3 = param3 & var10.field_H;
           }
@@ -267,8 +267,8 @@ final class nj extends DefaultTextWidgetRenderer {
         try {
           AgeValidator.field_o.field_db = param1;
           ModalDialogHost.field_V = true;
-          var2_int = ph.field_j.field_e;
-          var3 = ph.field_j.field_i;
+          var2_int = EncodedNameLoginCredentials.field_j.field_e;
+          var3 = EncodedNameLoginCredentials.field_j.field_i;
           if (param0 != -101) {
             nj.clearStaticReferences(-5);
           }
@@ -298,7 +298,7 @@ final class nj extends DefaultTextWidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            field_x = (ci) null;
+            field_x = (LobbyWidget) null;
           }
           var7 = new vg(param1);
           var8 = new vg(param4);

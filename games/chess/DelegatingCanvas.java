@@ -7,7 +7,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
     static int field_h;
     static int field_c;
     private java.awt.Component delegateComponent;
-    static ci[] field_d;
+    static LobbyWidget[] field_d;
     static IndexedSprite field_g;
     static String[] field_b;
 
@@ -104,7 +104,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             return false;
           }
           if (param0 < 8) {
-            field_d = (ci[]) null;
+            field_d = (LobbyWidget[]) null;
           }
           if (gl.a(0, param2)) {
             return false;
@@ -146,7 +146,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         if (param0 == -1) {
           return param1 >= 2 ? true : false;
         }
-        field_d = (ci[]) null;
+        field_d = (LobbyWidget[]) null;
         return param1 >= 2 ? true : false;
     }
 

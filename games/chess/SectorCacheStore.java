@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class SectorCacheStore {
-    static ci field_b;
+    static LobbyWidget field_b;
     static String field_d;
     static boolean field_e;
     private BufferedRandomAccessFile field_h;
@@ -213,7 +213,7 @@ final class SectorCacheStore {
               hh.field_o = param1 ? -2 : -1;
               var5.position = 0;
               tb.field_f = ca.field_h;
-              dh.a(fn.field_b, 11, cm.field_u, TextLayout.field_e, EditableTextField.field_U);
+              LobbyContextMenuController.a(fn.field_b, 11, cm.field_u, TextLayout.field_e, EditableTextField.field_U);
               vh.a(-1, (byte) -35);
             } catch (IOException iOException) {
               tb.field_f = gh.field_c;

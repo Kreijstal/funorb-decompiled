@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class PasswordLoginCredentials extends dm {
+final class PasswordLoginCredentials extends LoginCredentials {
     private String field_h;
     private String field_k;
-    static ug field_i;
-    static ci field_j;
+    static LoginCredentialType field_i;
+    static LobbyWidget field_j;
     static int[] field_l;
     static java.awt.Frame field_e;
     static eb field_d;
@@ -138,7 +138,7 @@ final class PasswordLoginCredentials extends dm {
         return true;
     }
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void writeCredentials(PacketBuffer param0, byte param1) {
         try {
           param0.writePrefixedString(true, this.field_k);
           param0.writeBase38String(this.field_h, false);
@@ -159,17 +159,17 @@ final class PasswordLoginCredentials extends dm {
         }
     }
 
-    final ug b(byte param0) {
+    final LoginCredentialType getCredentialType(byte param0) {
         if (param0 <= 27) {
           PacketBuffer var3 = (PacketBuffer) null;
-          this.a((PacketBuffer) null, (byte) -84);
+          this.writeCredentials((PacketBuffer) null, (byte) -84);
           return field_i;
         }
         return field_i;
     }
 
     static {
-        field_i = new ug(3);
+        field_i = new LoginCredentialType(3);
         field_g = "Rook";
     }
 }

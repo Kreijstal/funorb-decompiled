@@ -26,7 +26,7 @@ final class IsaacCipher {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 21106) {
-            stackIn_4_0 = ci.computeCrc32(-82, param0, 0, param2);
+            stackIn_4_0 = LobbyWidget.computeCrc32(-82, param0, 0, param2);
             return stackIn_4_0;
           }
           stackIn_2_0 = -122;

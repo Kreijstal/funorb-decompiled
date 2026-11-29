@@ -3,7 +3,7 @@
  */
 final class ce {
     static String field_c;
-    static ci field_d;
+    static LobbyWidget field_d;
     static BitmapFont field_a;
     static int field_e;
     static pg field_b;
@@ -22,13 +22,13 @@ final class ce {
         field_d = null;
     }
 
-    final static void a(ld param0, int param1) {
+    final static void a(LobbyChatMessage param0, int param1) {
         long stackIn_2_0;
         String stackIn_2_1;
         int stackIn_2_2;
         Object stackIn_2_3;
         int stackIn_2_4;
-        ci stackIn_2_5;
+        LobbyWidget stackIn_2_5;
         Object stackIn_2_6;
         int stackIn_3_7 = 0;
         RuntimeException stackIn_25_0 = null;
@@ -38,15 +38,15 @@ final class ce {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        dh var5 = null;
+        LobbyContextMenuController var5 = null;
         String var6 = null;
-        dh var7 = null;
+        LobbyContextMenuController var7 = null;
         String var8 = null;
-        dh var9 = null;
+        LobbyContextMenuController var9 = null;
         String var10 = null;
-        dh var11 = null;
+        LobbyContextMenuController var11 = null;
         String var12 = null;
-        dh var13 = null;
+        LobbyContextMenuController var13 = null;
         try {
           stackIn_2_0 = param0.field_m;
           stackIn_2_1 = param0.field_o;
@@ -60,7 +60,7 @@ final class ce {
           } else {
             stackIn_3_7 = 0;
           }
-          DirectByteStorage.createPlayerActionContextWithIntGuard(stackIn_2_0, stackIn_2_1, stackIn_2_2, (nb) (stackIn_2_3), stackIn_2_4, stackIn_2_5, (int[]) (stackIn_2_6), stackIn_3_7, param0.field_i);
+          DirectByteStorage.createPlayerActionContextWithIntGuard(stackIn_2_0, stackIn_2_1, stackIn_2_2, (ScrollableLobbyPanel) (stackIn_2_3), stackIn_2_4, stackIn_2_5, (int[]) (stackIn_2_6), stackIn_3_7, param0.field_i);
           if (0 == param0.field_k &&
             !StandardContentDialog.j((byte) 78) &&
             null == pd.field_Rb &&
@@ -68,11 +68,11 @@ final class ce {
             if (!NanoFrameTimer.field_o) {
               var5 = pi.field_d;
               var6 = HuffmanCodec.field_e;
-              var5.field_b.a((byte) -12, var6, 14);
+              var5.field_b.addContextMenuItem((byte) -12, var6, 14);
             }
             var7 = pi.field_d;
             var8 = BufferedSocket.field_n;
-            var7.field_b.a((byte) -12, var8, 20);
+            var7.field_b.addContextMenuItem((byte) -12, var8, 20);
           }
           if (param0.field_k == 1 &&
             !StandardContentDialog.j((byte) 78) &&
@@ -81,17 +81,17 @@ final class ce {
             if (!NanoFrameTimer.field_o) {
               var9 = pi.field_d;
               var10 = be.field_e;
-              var9.field_b.a((byte) -12, var10, 14);
+              var9.field_b.addContextMenuItem((byte) -12, var10, 14);
             }
             var11 = pi.field_d;
             var12 = uj.field_m;
-            var11.field_b.a((byte) -12, var12, 20);
+            var11.field_b.addContextMenuItem((byte) -12, var12, 20);
           }
           pi.field_d.b((byte) -121);
           pi.field_d.a(0, false);
           pi.field_d.a(17, param0.field_l, param0.field_k);
           pi.field_d.d(-35);
-          pi.field_d.a(54, param0);
+          pi.field_d.addChatVisibilityMenuItems(54, param0);
           var13 = pi.field_d;
           if (param1 > -71) {
             ce.clearStaticReferences(false);

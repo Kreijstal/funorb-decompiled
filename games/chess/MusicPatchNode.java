@@ -114,7 +114,7 @@ final class MusicPatchNode extends IntrusiveNode {
           return;
         }
         try {
-          cf.field_Nb = true;
+          LobbyContextMenu.field_Nb = true;
           ArchiveProvider.field_d = new ProgressMessageDialog(jh.field_e, tk.field_a, param1, SecondaryNodeHashTable.field_g, ag.field_e);
           jh.field_e.showDialog(ArchiveProvider.field_d, (byte) -27);
         } catch (RuntimeException runtimeException) {

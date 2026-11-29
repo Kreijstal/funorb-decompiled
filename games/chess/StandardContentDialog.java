@@ -35,7 +35,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           if (!param1) {
             field_sb = 58;
           }
-          if (ci.field_ub == MidiPcmStream.field_A) {
+          if (LobbyWidget.field_ub == MidiPcmStream.field_A) {
             return null;
           }
           if (MidiPcmStream.field_A == SingleChildWidgetContainer.field_D &&
@@ -46,7 +46,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           BufferedRandomAccessFile.field_e = param0;
           MusicPatch.field_j = null;
-          MidiPcmStream.field_A = ci.field_ub;
+          MidiPcmStream.field_A = LobbyWidget.field_ub;
           stackIn_10_0 = null;
           return (AccountServiceResult) (stackIn_10_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -80,7 +80,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             ChessAchievementSubmission.field_k = BufferedSocket.field_k;
             kj.field_c = rf.field_b;
           }
-          ei.field_u = ei.field_u + 1;
+          LobbyWidgetNode.field_u = LobbyWidgetNode.field_u + 1;
           if (!param1) {
             var4 = (String) null;
             StandardContentDialog.pollAccountNameCheck((String) null, true);
@@ -93,8 +93,8 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           if (decompiledFrameRemainder0) {
             if (!ChessBoardState.field_e) {
-              if (ei.field_u >= be.field_f) {
-                stackIn_19_0 = (ei.field_u < sj.field_n + be.field_f) ? 1 : 0;
+              if (LobbyWidgetNode.field_u >= be.field_f) {
+                stackIn_19_0 = (LobbyWidgetNode.field_u < sj.field_n + be.field_f) ? 1 : 0;
               } else {
                 stackIn_19_0 = 0;
               }
@@ -103,15 +103,15 @@ final class StandardContentDialog extends ContentTransitionDialog {
             }
             var2_int = stackIn_19_0;
             if (param0 == null) {
-              ei.field_u = 0;
+              LobbyWidgetNode.field_u = 0;
             } else {
               if (ChessBoardState.field_e) {
-                ei.field_u = be.field_f;
+                LobbyWidgetNode.field_u = be.field_f;
               } else {
                 if (var2_int != 0) {
-                  ei.field_u = be.field_f;
+                  LobbyWidgetNode.field_u = be.field_f;
                 } else {
-                  ei.field_u = 0;
+                  LobbyWidgetNode.field_u = 0;
                 }
               }
             }
@@ -126,17 +126,17 @@ final class StandardContentDialog extends ContentTransitionDialog {
             ModalDialogHost.field_S = ChessAchievementSubmission.field_k;
           }
           if (!ChessBoardState.field_e &&
-            ei.field_u < be.field_f &&
+            LobbyWidgetNode.field_u < be.field_f &&
             AlphaWidgetContainer.field_O) {
             ModalDialogHost.field_S = ChessAchievementSubmission.field_k;
-            ei.field_u = 0;
+            LobbyWidgetNode.field_u = 0;
             ProgressMessageDialog.field_Db = kj.field_c;
           }
           BoundedRandomAccessFile.field_j = param0;
           if (ChessBoardState.field_e &&
-            ei.field_u == ClientContextException.field_k) {
+            LobbyWidgetNode.field_u == ClientContextException.field_k) {
             ChessBoardState.field_e = false;
-            ei.field_u = 0;
+            LobbyWidgetNode.field_u = 0;
           }
           kj.field_c = -1;
           ChessAchievementSubmission.field_k = -1;

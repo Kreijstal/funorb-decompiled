@@ -9,9 +9,9 @@ final class ao {
     static String field_c;
     String field_d;
     static String field_i;
-    static ci field_b;
+    static LobbyWidget field_b;
     static String field_j;
-    static ci field_a;
+    static LobbyWidget field_a;
 
     final static RgbSprite[] a(ResourceArchive param0, String param1, int param2, String param3) {
         int var4_int = 0;

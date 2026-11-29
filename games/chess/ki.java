@@ -4,7 +4,7 @@
 final class ki extends InteractiveWidget {
     static String field_O;
     static AsyncUrlDownload field_M;
-    static ci field_P;
+    static LobbyWidget field_P;
     static String field_N;
     static String field_Q;
 

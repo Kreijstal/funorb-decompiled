@@ -154,8 +154,8 @@ final class ta extends pk {
         return this.field_m.isOpaqueAtScreenPosition(this.field_i, this.field_k, BufferedSocket.field_k, rf.field_b);
     }
 
-    final static void a(r param0, int param1) {
-        r var2 = null;
+    final static void a(LobbyPlayerRow param0, int param1) {
+        LobbyPlayerRow var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
         RuntimeException stackIn_13_0 = null;
@@ -168,10 +168,10 @@ final class ta extends pk {
           if (param1 >= -73) {
             ta.b(29);
           }
-          var2 = (r) (bb.field_d.beginBackward(-18110));
+          var2 = (LobbyPlayerRow) (bb.field_d.beginBackward(-18110));
           while (var2 != null) {
-            if (var2.a(param0, -343)) {
-              var2 = (r) (bb.field_d.nextBackward((byte) -121));
+            if (var2.comesBeforeLobbyPlayer(param0, -343)) {
+              var2 = (LobbyPlayerRow) (bb.field_d.nextBackward((byte) -121));
               continue;
             }
             break;

@@ -9,7 +9,7 @@ final class jd {
     private String field_f;
     static String field_g;
     static String field_e;
-    static ci field_b;
+    static LobbyWidget field_b;
     static String field_h;
     static int[] field_i;
     static IndexedSprite[] field_c;
@@ -125,7 +125,7 @@ final class jd {
           return nc.field_P + " - " + Chess.field_B.getGroupLoadPercentByName("commonui", 0) + "%";
         }
         if (!bi.field_a.ensureIndexLoaded((byte) 120)) {
-          return ld.field_a;
+          return LobbyChatMessage.field_a;
         }
         if (!bi.field_a.tryLoadAllGroups((byte) -40)) {
           return SocketConnector.field_g + " - " + bi.field_a.getArchiveLoadPercent((byte) -91) + "%";

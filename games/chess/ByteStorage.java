@@ -23,7 +23,7 @@ abstract class ByteStorage {
         int var4 = 0;
         if (param1) {
           var2 = (PcmOutputWorker.field_d - 640) / 2;
-          var3 = ug.field_b * ug.field_b;
+          var3 = LoginCredentialType.field_b * LoginCredentialType.field_b;
           var4 = -(param0 * param0) + var3;
           ModalDialogHost.field_T.a(var2 - 199 * var4 / var3, 199, -2147483648, -4 + SoftwareRasterizer.field_c - 210, 90);
           BirthDateValidator.field_k.a(var2 + (202 + var4 * 438 / var3), 438, -2147483648, -120 + (SoftwareRasterizer.field_c - 4), 0);

@@ -8,7 +8,7 @@ final class dn {
     static int[] field_h;
     static String field_a;
     static jd field_f;
-    static ci field_c;
+    static LobbyWidget field_c;
     static int[] field_e;
 
     final static void a(boolean param0) {
@@ -18,7 +18,7 @@ final class dn {
         sh.a(-65);
     }
 
-    final static di a(ci param0, int[] param1, ci param2, ci param3, int param4) {
+    final static di a(LobbyWidget param0, int[] param1, LobbyWidget param2, LobbyWidget param3, int param4) {
         int var10_int = 0;
         Object stackIn_9_0 = null;
         di stackIn_11_0 = null;

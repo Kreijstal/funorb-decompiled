@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ld {
+final class LobbyChatMessage {
     static int field_g;
     String field_i;
     int field_c;
@@ -11,7 +11,7 @@ final class ld {
     int field_e;
     boolean field_d;
     String field_n;
-    ci field_f;
+    LobbyWidget field_f;
     int[] field_l;
     int field_k;
     static String field_j;
@@ -42,7 +42,7 @@ final class ld {
           }
           ResourceArchive.field_b = new LoginPanel(param0, param1, false, true, true);
           if (param2 != 0) {
-            ld.clearStaticReferences(-20);
+            LobbyChatMessage.clearStaticReferences(-20);
           }
           nj.field_w.replaceContent(ResourceArchive.field_b, 69);
         } catch (RuntimeException runtimeException) {
@@ -52,14 +52,14 @@ final class ld {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 0) {
-          ld.clearStaticReferences(-22);
+          LobbyChatMessage.clearStaticReferences(-22);
         }
         field_a = null;
         field_p = null;
         field_j = null;
     }
 
-    ld(boolean param0) {
+    LobbyChatMessage(boolean param0) {
         this.field_i = oh.field_e;
         this.field_b = ArrayWidgetContainer.field_H;
         this.field_e = va.field_a;
@@ -78,7 +78,7 @@ final class ld {
         this.field_h = TextLineMetrics.field_a;
     }
 
-    ld(int param0, String param1, int param2, String param3, String param4) {
+    LobbyChatMessage(int param0, String param1, int param2, String param3, String param4) {
         try {
           this.field_b = param3;
           this.field_c = param2;

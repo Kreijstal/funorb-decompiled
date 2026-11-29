@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tl extends ci {
+final class tl extends LobbyWidget {
     static di field_Fb;
     static PlatformTask field_Gb;
-    private ci field_Jb;
+    private LobbyWidget field_Jb;
     static String field_Eb;
     static String field_Ib;
-    ci field_Hb;
+    LobbyWidget field_Hb;
 
     private final void a(int param0, int param1, int param2) {
         int var4;
@@ -52,7 +52,7 @@ final class tl extends ci {
 
     final static void a(byte param0, RgbSprite param1) {
         try {
-          r.k(param0 ^ -2968);
+          LobbyPlayerRow.pushRasterTarget(param0 ^ -2968);
           if (param0 != -67) {
             ChessAchievementSubmission var3 = (ChessAchievementSubmission) null;
             tl.a((ChessAchievementSubmission) null, -55, (byte) 64);
@@ -182,7 +182,7 @@ final class tl extends ci {
         }
     }
 
-    tl(long param0, ci param1, ci param2, ci param3, RgbSprite param4, String param5) {
+    tl(long param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, RgbSprite param4, String param5) {
         super(param0, param1);
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
@@ -199,13 +199,13 @@ final class tl extends ci {
         RuntimeException var8 = null;
         try {
           if (param4 != null) {
-            this.field_Jb = new ci(0L, param2);
+            this.field_Jb = new LobbyWidget(0L, param2);
             this.field_Jb.field_jb = param4;
-            this.a((byte) 125, this.field_Jb);
+            this.addChildWidget((byte) 125, this.field_Jb);
           }
           if (param5 != null) {
-            this.field_Hb = new ci(0L, param3, param5);
-            this.a((byte) 123, this.field_Hb);
+            this.field_Hb = new LobbyWidget(0L, param3, param5);
+            this.addChildWidget((byte) 123, this.field_Hb);
             this.h(0);
           } else {
             this.h(0);

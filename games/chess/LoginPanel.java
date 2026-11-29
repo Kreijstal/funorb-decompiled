@@ -141,7 +141,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           var8 = rc.field_e;
           var9 = DirectByteStorage.readRememberedLoginMethod((byte) 127, ArrayWidgetContainer.i(81));
-          if (var9 != ph.field_g) {
+          if (var9 != EncodedNameLoginCredentials.field_g) {
             if (NineSlicePanelSprites.field_g == var9) {
               var8 = ChessMoveRecord.field_a;
             }

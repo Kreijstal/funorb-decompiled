@@ -12,7 +12,7 @@ final class MusicPatch extends IntrusiveNode {
     byte[] field_q;
     static AccountServiceResult field_j;
     static String field_m;
-    static ci field_t;
+    static LobbyWidget field_t;
     static int field_u;
 
     final static void drawRasterToCanvas(int param0, byte param1, java.awt.Canvas param2, int param3) {
@@ -27,7 +27,7 @@ final class MusicPatch extends IntrusiveNode {
         try {
           try {
             var4 = param2.getGraphics();
-            ph.field_j.drawImage(param3, 12105912, var4, param0);
+            EncodedNameLoginCredentials.field_j.drawImage(param3, 12105912, var4, param0);
             var4.dispose();
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -666,16 +666,16 @@ final class MusicPatch extends IntrusiveNode {
         Throwable decompiledCaughtException = null;
         var1_ref = lg.field_d;
         synchronized (var1_ref) {
-          if (ph.field_h == ta.field_y) {
+          if (EncodedNameLoginCredentials.field_h == ta.field_y) {
             return false;
           }
-          vg.field_a = ag.field_a[ph.field_h];
-          d.field_Ib = ArchiveSourceManager.field_a[ph.field_h];
+          vg.field_a = ag.field_a[EncodedNameLoginCredentials.field_h];
+          d.field_Ib = ArchiveSourceManager.field_a[EncodedNameLoginCredentials.field_h];
           if (param0 != 18954) {
             var3 = (java.awt.Canvas) null;
             MusicPatch.drawRasterToCanvas(-30, (byte) -26, (java.awt.Canvas) null, 72);
           }
-          ph.field_h = 127 & 1 + ph.field_h;
+          EncodedNameLoginCredentials.field_h = 127 & 1 + EncodedNameLoginCredentials.field_h;
           stackIn_7_0 = true;
         }
         return stackIn_7_0;

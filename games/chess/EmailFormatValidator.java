@@ -19,15 +19,15 @@ final class EmailFormatValidator extends TextFieldValidator {
 
     final static void b(byte param0) {
         int var1 = -45 % ((param0 + 50) / 58);
-        dc.field_q = new ci(0L, (ci) null);
+        dc.field_q = new LobbyWidget(0L, (LobbyWidget) null);
         if (bo.field_c) {
-          dc.field_q.a((byte) 127, SoundCache.field_h);
+          dc.field_q.addChildWidget((byte) 127, SoundCache.field_h);
         }
-        dc.field_q.a((byte) 124, ArrayWidgetContainer.field_G);
+        dc.field_q.addChildWidget((byte) 124, ArrayWidgetContainer.field_G);
         LoginPanel.field_W = new id(DirectByteStorage.field_c, dc.field_q);
-        ByteArrayPoolSupport.field_d = new ci(0L, (ci) null);
-        ByteArrayPoolSupport.field_d.a((byte) 124, LoginPanel.field_W.field_a);
-        ByteArrayPoolSupport.field_d.a((byte) 123, ln.field_cc);
+        ByteArrayPoolSupport.field_d = new LobbyWidget(0L, (LobbyWidget) null);
+        ByteArrayPoolSupport.field_d.addChildWidget((byte) 124, LoginPanel.field_W.field_a);
+        ByteArrayPoolSupport.field_d.addChildWidget((byte) 123, LobbyTableRow.field_cc);
         DialogMessagePane.g((byte) -128);
     }
 
@@ -218,7 +218,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             }
             var4 = fh.field_d;
             if (0.0 != MouseInputHandler.field_b) {
-              var4 = (int)((double)var4 + ph.field_d.nextGaussian() * MouseInputHandler.field_b);
+              var4 = (int)((double)var4 + EncodedNameLoginCredentials.field_d.nextGaussian() * MouseInputHandler.field_b);
               if (var4 < 0) {
                 var4 = 0;
               }
@@ -256,7 +256,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          stackIn_3_0 = (null != ProxySocketConnector.a(param1, 19525)) ? 0 : 1;
+          stackIn_3_0 = (null != ProxySocketConnector.validateEmailAddress(param1, 19525)) ? 0 : 1;
           var3_int = stackIn_3_0;
           var4 = 63 / ((param0 + 49) / 62);
           if (var3_int != 0) {

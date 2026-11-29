@@ -370,7 +370,7 @@ final class qm {
         }
     }
 
-    final static boolean a(boolean param0, CharSequence param1, byte param2) {
+    final static boolean hasValidAccountNameStructure(boolean param0, CharSequence param1, byte param2) {
         int var6 = 0;
         RuntimeException stackIn_38_0 = null;
         StringBuilder stackIn_38_1 = null;

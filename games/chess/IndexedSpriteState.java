@@ -11,9 +11,9 @@ abstract class IndexedSpriteState {
     static IntrusiveDeque field_l;
     static RgbSprite field_f;
     static String field_e;
-    static ci field_c;
+    static LobbyWidget field_c;
     static int[][] field_n;
-    static ci field_b;
+    static LobbyWidget field_b;
     static ta field_g;
     static int field_d;
 

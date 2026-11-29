@@ -3,7 +3,7 @@
  */
 final class ChessAchievementSubmission extends IntrusiveNode {
     int field_n;
-    static ci field_l;
+    static LobbyWidget field_l;
     int field_r;
     int field_o;
     static String field_p;
@@ -11,7 +11,7 @@ final class ChessAchievementSubmission extends IntrusiveNode {
     int field_q;
     int field_m;
     int field_s;
-    static nb field_j;
+    static ScrollableLobbyPanel field_j;
 
     public static void clearStaticReferences(byte param0) {
         field_p = null;
@@ -49,8 +49,8 @@ final class ChessAchievementSubmission extends IntrusiveNode {
           if (var2_int > 0) {
             throw new IllegalStateException("" + var2_int);
           }
-          var3 = r.a(true, param0) ? 1 : 0;
-          var4 = r.a(true, param0) ? 1 : 0;
+          var3 = LobbyPlayerRow.readBooleanBit(true, param0) ? 1 : 0;
+          var4 = LobbyPlayerRow.readBooleanBit(true, param0) ? 1 : 0;
           var5 = new LogoMeshData();
           var5.field_d = (short)param0.readBits(-58, 16);
           var5.field_z = GrowableIntArray.a(var5.field_z, 16, param0, 119);
@@ -77,10 +77,10 @@ final class ChessAchievementSubmission extends IntrusiveNode {
             var5.field_i = GrowableIntArray.a(var5.field_i, 16, param0, 99);
             var5.field_R = GrowableIntArray.a(var5.field_R, 16, param0, 116);
           }
-          if (r.a(true, param0)) {
+          if (LobbyPlayerRow.readBooleanBit(true, param0)) {
             var5.field_G = GrowableIntArray.a(var5.field_G, 16, param0, 107);
           }
-          if (r.a(param1, param0)) {
+          if (LobbyPlayerRow.readBooleanBit(param1, param0)) {
             var5.field_y = rb.a(var5.field_y, (byte) -105, param0, 16);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_y.length; var7++) {

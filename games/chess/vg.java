@@ -31,20 +31,20 @@ final class vg {
     final static void a(boolean param0, int param1, byte param2, boolean param3) {
         int stackIn_11_0 = 0;
         String stackIn_25_0 = null;
-        ci stackIn_36_0 = null;
+        LobbyWidget stackIn_36_0 = null;
         String stackIn_37_1 = null;
-        ci stackIn_39_0 = null;
+        LobbyWidget stackIn_39_0 = null;
         String stackIn_40_1 = null;
-        ci stackIn_68_0 = null;
+        LobbyWidget stackIn_68_0 = null;
         boolean stackIn_69_1 = false;
-        ci stackIn_73_0 = null;
+        LobbyWidget stackIn_73_0 = null;
         boolean stackIn_74_1 = false;
-        ci stackIn_80_0 = null;
+        LobbyWidget stackIn_80_0 = null;
         boolean stackIn_81_1 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
-        ci var5 = null;
-        ci var6 = null;
+        LobbyWidget var5 = null;
+        LobbyWidget var6 = null;
         int var7 = 0;
         int var8 = 0;
         int var9_int = 0;
@@ -55,9 +55,9 @@ final class vg {
         String var11_ref = null;
         int var12 = 0;
         int var13 = 0;
-        ci var15 = null;
+        LobbyWidget var15 = null;
         String var16 = null;
-        ci var17 = null;
+        LobbyWidget var17 = null;
         Object var11Lifetime1;
         int var9_intLifetime1;
         int var10Lifetime1;
@@ -202,16 +202,16 @@ final class vg {
           }
           stackIn_68_0 = ModalDialogHost.field_T;
           stackIn_69_1 = (param3) && (!param0) && (!jh.field_a);
-          ((ci) (Object) stackIn_68_0).a(stackIn_69_1, (byte) 88);
+          ((LobbyWidget) (Object) stackIn_68_0).a(stackIn_69_1, (byte) 88);
           stackIn_73_0 = BirthDateValidator.field_k;
           stackIn_74_1 = (param3) && (!param0) && (!jh.field_a);
-          ((ci) (Object) stackIn_73_0).a(stackIn_74_1, (byte) 88);
+          ((LobbyWidget) (Object) stackIn_73_0).a(stackIn_74_1, (byte) 88);
           if (param2 >= -28) {
             field_a = -76;
           }
           stackIn_80_0 = RichTextLayout.field_i;
           stackIn_81_1 = (param3) && (!param0) && (jh.field_a);
-          ((ci) (Object) stackIn_80_0).a(stackIn_81_1, (byte) 88);
+          ((LobbyWidget) (Object) stackIn_80_0).a(stackIn_81_1, (byte) 88);
           qa.field_f.field_a.f((byte) 109);
           if (null != ib.field_d) {
             if (sc.field_d.field_L != 0) {

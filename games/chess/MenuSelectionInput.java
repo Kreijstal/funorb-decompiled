@@ -12,7 +12,7 @@ final class MenuSelectionInput {
     static int field_k;
     private int field_j;
     private int field_c;
-    static ci field_i;
+    static LobbyWidget field_i;
     boolean field_e;
 
     final void captureCurrentKey(byte param0) {
@@ -113,7 +113,7 @@ final class MenuSelectionInput {
         RuntimeException var4 = null;
         BitPacketBuffer var5 = null;
         int var6 = 0;
-        ve var7 = null;
+        ContactListRow var7 = null;
         CharSequence var8 = null;
         String stackIn_2_0 = null;
         String stackIn_6_0 = null;
@@ -131,7 +131,7 @@ final class MenuSelectionInput {
             stackIn_2_0 = qj.field_a;
             return stackIn_2_0;
           }
-          if (2 != ld.field_g) {
+          if (2 != LobbyChatMessage.field_g) {
             stackIn_6_0 = vf.field_e;
             return stackIn_6_0;
           }
@@ -289,7 +289,7 @@ final class MenuSelectionInput {
 
     final static void resetTooltipState(int param0) {
         ChessBoardState.field_e = false;
-        ei.field_u = 0;
+        LobbyWidgetNode.field_u = 0;
         BoundedRandomAccessFile.field_j = null;
         if (param0 != -103) {
           return;
@@ -326,7 +326,7 @@ final class MenuSelectionInput {
 
     final static void drawMenuOverlay(boolean param0, int param1) {
         int var2 = -11 % ((-59 - param1) / 63);
-        cf.a(83, true, param0);
+        LobbyContextMenu.drawLobbyOverlayBackdrop(83, true, param0);
     }
 
     final boolean isLeftPressed(int param0) {

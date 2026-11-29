@@ -5,12 +5,12 @@ final class bo {
     static ResourceArchive field_d;
     static String field_a;
     static boolean field_c;
-    static ci field_b;
-    static ci field_e;
+    static LobbyWidget field_b;
+    static LobbyWidget field_e;
 
     final static void a(byte param0) {
         SecondaryNodeHashTable.field_g = false;
-        cf.field_Nb = false;
+        LobbyContextMenu.field_Nb = false;
         ChessBoardState.setAccountDialogAction(false, -1);
         DelegatingCanvas.field_a = DropTargetWidgetContainer.field_T;
         MidiPcmStream.field_A = DropTargetWidgetContainer.field_T;

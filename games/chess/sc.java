@@ -2,11 +2,11 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class sc {
-    static ci field_f;
-    static ci field_d;
+    static LobbyWidget field_f;
+    static LobbyWidget field_d;
     static int field_i;
     static ResourceArchive field_c;
-    static ci field_h;
+    static LobbyWidget field_h;
     static String field_g;
     static String field_b;
     static int field_e;

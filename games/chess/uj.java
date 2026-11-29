@@ -5,7 +5,7 @@ final class uj extends IntrusiveNode {
     static String field_o;
     static String field_m;
     static String field_l;
-    static ci field_j;
+    static LobbyWidget field_j;
     static int field_n;
     static int[][] field_k;
 
@@ -272,7 +272,7 @@ final class uj extends IntrusiveNode {
           var2 = var9.readUnsignedByte(-128);
           var3 = var9.readUnsignedByte(-128);
           if (var2 == 0) {
-            var4_ref_pa = (pa) (ve.field_Nb.beginBackward(-18110));
+            var4_ref_pa = (pa) (ContactListRow.field_Nb.beginBackward(-18110));
             if (var4_ref_pa == null) {
               ImageProducerRasterBuffer.d(65280);
               return;

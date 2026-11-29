@@ -1,22 +1,22 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ve extends ci {
+final class ContactListRow extends LobbyWidget {
     String field_Ob;
-    ci field_Eb;
+    LobbyWidget field_Eb;
     static long field_Pb;
-    ci field_Mb;
+    LobbyWidget field_Mb;
     String field_Fb;
     String field_Kb;
     static IntrusiveDeque field_Nb;
     String field_Lb;
     int field_Ib;
-    ci field_Jb;
+    LobbyWidget field_Jb;
     static String field_Qb;
     static int[] field_Hb;
     static int[] field_Gb;
 
-    final static boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static boolean isPointInsideRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param5 != 2) {
           field_Gb = (int[]) null;
           if (param6 < param1) {
@@ -52,15 +52,15 @@ final class ve extends ci {
         if (param0 <= -50) {
           return null != me.field_a ? true : false;
         }
-        ve.k(-78);
+        ContactListRow.k(-78);
         return null != me.field_a ? true : false;
     }
 
-    ve() {
-        super(0L, (ci) null);
+    ContactListRow() {
+        super(0L, (LobbyWidget) null);
     }
 
-    final static int f(byte param0) {
+    final static int pollAccountDialogAction(byte param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -83,11 +83,11 @@ final class ve extends ci {
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
           }
-          if (cf.field_Nb) {
+          if (LobbyContextMenu.field_Nb) {
             stackIn_10_0 = 3;
             return stackIn_10_0;
           }
-          if (MidiPcmStream.field_A == ci.field_ub) {
+          if (MidiPcmStream.field_A == LobbyWidget.field_ub) {
             stackIn_14_0 = 1;
             return stackIn_14_0;
           }
@@ -98,7 +98,7 @@ final class ve extends ci {
           if (param0 != -76) {
             field_Nb = (IntrusiveDeque) null;
           }
-          if (DelegatingCanvas.field_a != ci.field_ub) {
+          if (DelegatingCanvas.field_a != LobbyWidget.field_ub) {
             return -1;
           }
           stackIn_23_0 = 2;

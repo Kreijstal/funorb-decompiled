@@ -93,16 +93,16 @@ final class TextLineMetrics {
         this.field_e = param1;
     }
 
-    final static ld a(int param0, int param1, int param2, int param3) {
+    final static LobbyChatMessage a(int param0, int param1, int param2, int param3) {
         boolean stackIn_50_0 = false;
         Object var4;
         int var5;
         int var6;
         int var7;
         int var8;
-        ld var8_ref_ld;
+        LobbyChatMessage var8_ref_ld;
         int var9;
-        ld var9_ref_ld;
+        LobbyChatMessage var9_ref_ld;
         int var10_int;
         String var10;
         String var11;
@@ -140,7 +140,7 @@ final class TextLineMetrics {
               var10 = ProxySocketConnector.a((byte) -30, var8_ref_ld);
               var11 = var10 + BitmapFont.escapeMarkup(var8_ref_ld.field_n);
               var12 = wh.a(param3 ^ -9, var8_ref_ld);
-              var8_ref_ld.field_f = new ci(0L, ModalDialog.field_M, var11);
+              var8_ref_ld.field_f = new LobbyWidget(0L, ModalDialog.field_M, var11);
               var8_ref_ld.field_f.field_ib = var12;
               var8_ref_ld.field_f.field_xb = sc.field_a;
               var6 = var6 + param2;
@@ -155,7 +155,7 @@ final class TextLineMetrics {
         for (var8 = 0; var8 < qf.field_c; var8++) {
           var9_ref_ld = NodeHashTableIterator.field_i[var8];
           if (var9_ref_ld.field_f != null) {
-            ChessAchievementSubmission.field_j.field_Kb.a((byte) 124, var9_ref_ld.field_f);
+            ChessAchievementSubmission.field_j.field_Kb.addChildWidget((byte) 124, var9_ref_ld.field_f);
             var9_ref_ld.field_f.a(param0, var9_ref_ld.field_f.e((byte) 89), param3 + 2147483640, param2, var7Lifetime1);
             var7Lifetime1 = var7Lifetime1 + param2;
             if (var9_ref_ld.field_f.field_L != 0) {
@@ -184,10 +184,10 @@ final class TextLineMetrics {
         if (fl.field_j) {
           ChessAchievementSubmission.field_j.field_Kb.field_vb = var9Lifetime1 - ChessAchievementSubmission.field_j.field_Kb.field_V;
         }
-        ChessAchievementSubmission.field_j.a((byte) -109, param2, true, param1 * 2 * param2);
+        ChessAchievementSubmission.field_j.updateLobbyScrollPosition((byte) -109, param2, true, param1 * 2 * param2);
         stackIn_50_0 = (ChessAchievementSubmission.field_j.field_Kb.field_V + ChessAchievementSubmission.field_j.field_Kb.field_vb == var9Lifetime1);
         fl.field_j = stackIn_50_0;
-        return (ld) (var4);
+        return (LobbyChatMessage) (var4);
     }
 
     static {

@@ -103,7 +103,7 @@ final class ChessTextAndInterfaceSupport {
           jj.field_e = param1;
           var2 = vh.a((byte) 115, "TUTORIAL_SHARED,0");
           if (var2 != null) {
-            ProgressMessageDialog.field_ub[0] = ad.a(dm.bitwiseXor(param0, -29413), var2);
+            ProgressMessageDialog.field_ub[0] = ad.a(LoginCredentials.bitwiseXor(param0, -29413), var2);
           }
           var2Lifetime1 = vh.a((byte) 113, "TUTORIAL_SHARED,1");
           if (null != var2Lifetime1) {
@@ -123,7 +123,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime5 = vh.a((byte) 87, "HELP_HEAD,2");
           if (null != var2Lifetime5) {
-            IntrusiveNode.field_i[2] = ad.a(dm.bitwiseXor(param0, -29413), var2Lifetime5);
+            IntrusiveNode.field_i[2] = ad.a(LoginCredentials.bitwiseXor(param0, -29413), var2Lifetime5);
           }
           var2Lifetime6 = vh.a((byte) 53, "HELP_HEAD,3");
           if (var2Lifetime6 != null) {
@@ -211,7 +211,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime27 = vh.a((byte) 61, "achievement_criteria,0");
           if (null != var2Lifetime27) {
-            ai.field_a[0] = ad.a(dm.bitwiseXor(param0, -29413), var2Lifetime27);
+            ai.field_a[0] = ad.a(LoginCredentials.bitwiseXor(param0, -29413), var2Lifetime27);
           }
           var2Lifetime28 = vh.a((byte) 100, "achievement_criteria,1");
           if (var2Lifetime28 != null) {
@@ -223,7 +223,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime30 = vh.a((byte) 97, "achievement_criteria,3");
           if (null != var2Lifetime30) {
-            ai.field_a[3] = ad.a(dm.bitwiseXor(param0, -29413), var2Lifetime30);
+            ai.field_a[3] = ad.a(LoginCredentials.bitwiseXor(param0, -29413), var2Lifetime30);
           }
           var2Lifetime31 = vh.a((byte) 71, "achievement_criteria,4");
           if (null != var2Lifetime31) {
@@ -263,7 +263,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime40 = vh.a((byte) 86, "gameoptnames,0,1");
           if (var2Lifetime40 != null) {
-            wh.field_g[0][1] = ad.a(dm.bitwiseXor(param0, -29413), var2Lifetime40);
+            wh.field_g[0][1] = ad.a(LoginCredentials.bitwiseXor(param0, -29413), var2Lifetime40);
           }
           var2Lifetime41 = vh.a((byte) 87, "gameoptnames,0,2");
           if (var2Lifetime41 != null) {
@@ -350,7 +350,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime61 = vh.a((byte) 77, "MENU_TEXT_GRAPHICS_FASTEST");
           if (var2Lifetime61 != null) {
-            dm.field_a = ad.a(-29410, var2Lifetime61);
+            LoginCredentials.field_a = ad.a(-29410, var2Lifetime61);
           }
           var2Lifetime62 = vh.a((byte) 50, "MENU_TEXT_GRAPHICS_MEDIUM");
           if (null != var2Lifetime62) {
@@ -551,7 +551,7 @@ final class ChessTextAndInterfaceSupport {
           if (param1 != 0) {
             return;
           }
-          rh.field_c.a((byte) 127, param0);
+          rh.field_c.addChildWidget((byte) 127, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -580,7 +580,7 @@ final class ChessTextAndInterfaceSupport {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingAchievementPackets(int param0, int param1) {
         Object var2 = null;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -614,22 +614,22 @@ final class ChessTextAndInterfaceSupport {
     }
 
     final static void a(int param0, int param1, boolean param2, int param3) {
-        ci stackIn_36_0 = null;
+        LobbyWidget stackIn_36_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var4_int = 0;
-        ld var4 = null;
+        LobbyChatMessage var4 = null;
         RuntimeException var4_ref = null;
-        ci var5 = null;
+        LobbyWidget var5 = null;
         String var5_ref = null;
         int var6 = 0;
         int var7 = 0;
         var7 = Chess.field_G;
         try {
-          if (ph.field_j.field_i != Chess.field_E) {
-            cb.field_a = cb.field_a + (-Chess.field_E + ph.field_j.field_i);
-            Chess.field_E = ph.field_j.field_i;
+          if (EncodedNameLoginCredentials.field_j.field_i != Chess.field_E) {
+            cb.field_a = cb.field_a + (-Chess.field_E + EncodedNameLoginCredentials.field_j.field_i);
+            Chess.field_E = EncodedNameLoginCredentials.field_j.field_i;
           }
-          if (ug.field_b > CachedArchiveSource.field_F) {
+          if (LoginCredentialType.field_b > CachedArchiveSource.field_F) {
             CachedArchiveSource.field_F = CachedArchiveSource.field_F + 1;
           }
           if (CachedArchiveSource.field_F <= 0) {

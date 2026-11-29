@@ -338,7 +338,7 @@ final class ChessBoardRenderer extends ChessBoardState {
             var7 -= 528;
             if (var6 != 2147483647 &&
               var8 != 2147483647) {
-              var9 = (byte)(int)(33.0 * Math.sin((double)r.field_Eb / 10.0) + 64.0);
+              var9 = (byte)(int)(33.0 * Math.sin((double)LobbyPlayerRow.field_Eb / 10.0) + 64.0);
               var16 = (int[]) ((Object) this.field_H.clone());
               var15 = var16;
               var10 = var15;
@@ -616,12 +616,12 @@ final class ChessBoardRenderer extends ChessBoardState {
           this.field_F.bindAsRenderTarget();
           var5_int = 170 + ((int)(500.0 * this.field_t) + PasswordLoginCredentials.getBoardVerticalOffset((byte) -63) / 2);
           SoftwareRasterizer.clearRaster();
-          if (ph.field_f != null) {
-            var6_int = -(int)((double)ph.field_f.field_w * this.field_T / 6.283185307179586);
+          if (EncodedNameLoginCredentials.field_f != null) {
+            var6_int = -(int)((double)EncodedNameLoginCredentials.field_f.field_w * this.field_T / 6.283185307179586);
             var7 = var5_int - 120;
-            ph.field_f.draw(var6_int, var7);
-            ph.field_f.draw(-ph.field_f.field_w + var6_int, var7);
-            ph.field_f.draw(var6_int + ph.field_f.field_w, var7);
+            EncodedNameLoginCredentials.field_f.draw(var6_int, var7);
+            EncodedNameLoginCredentials.field_f.draw(-EncodedNameLoginCredentials.field_f.field_w + var6_int, var7);
+            EncodedNameLoginCredentials.field_f.draw(var6_int + EncodedNameLoginCredentials.field_f.field_w, var7);
           }
           stackIn_5_0 = 0;
           stackIn_5_1 = var5_int;
@@ -636,7 +636,7 @@ final class ChessBoardRenderer extends ChessBoardState {
             for (var6_int = -16; var6_int <= 16; var6_int += 4) {
               for (var7 = -16; var7 <= 16; var7 += 4) {
                 var8_ref_int__ = new int[]{var7 + param1 << 7, 42, var6_int + param3 << 7, 65536, 0, 0, 0, 65536, 0, 0, 0, 65536};
-                ei.field_q.projectAndDrawWithTransforms(param0, var8_ref_int__);
+                LobbyWidgetNode.field_q.projectAndDrawWithTransforms(param0, var8_ref_int__);
               }
             }
           }
@@ -1046,7 +1046,7 @@ final class ChessBoardRenderer extends ChessBoardState {
               stackIn_12_2 = new StringBuilder().append(var8).append(" ");
               stackIn_12_3 = this.field_K;
               stackIn_13_4 = (ce.bitwiseAnd(1, var4) == 0);
-              stackIn_12_0[stackIn_12_1] = ((StringBuilder) (Object) stackIn_12_2).append(((ChessBoardRenderer) (Object) stackIn_12_3).formatMoveNotation(stackIn_13_4, var7, var6, dm.bitwiseXor(param1, -33), var5)).toString();
+              stackIn_12_0[stackIn_12_1] = ((StringBuilder) (Object) stackIn_12_2).append(((ChessBoardRenderer) (Object) stackIn_12_3).formatMoveNotation(stackIn_13_4, var7, var6, LoginCredentials.bitwiseXor(param1, -33), var5)).toString();
               this.field_K.applyMove((byte) 19, this.field_h[var4].field_e, this.field_h[var4].field_f, this.field_h[var4].field_d);
               stackIn_16_0 = ((1 & var4) != 0) ? 0 : 4096;
               var9 = stackIn_16_0;
@@ -1167,8 +1167,8 @@ final class ChessBoardRenderer extends ChessBoardState {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          CachedArchiveSource.a(param1, 0, param2, 0, 0, -2, param0);
-          CachedArchiveSource.a(param2, 0, param0, 0, 0, -2, param1);
+          CachedArchiveSource.crossProduct3(param1, 0, param2, 0, 0, -2, param0);
+          CachedArchiveSource.crossProduct3(param2, 0, param0, 0, 0, -2, param1);
           ValidationStatusIcon.a(param0, 0, param3 + 16841);
           ValidationStatusIcon.a(param1, 0, 16801);
           ValidationStatusIcon.a(param2, 0, 16801);

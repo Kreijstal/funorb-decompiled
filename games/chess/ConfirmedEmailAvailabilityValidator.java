@@ -191,7 +191,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static ci j(int param0) {
+    final static LobbyWidget j(int param0) {
         if (param0 != -1) {
           ConfirmedEmailAvailabilityValidator.a(33, 69, -51);
           return RichTextWidget.field_S.field_Kb;

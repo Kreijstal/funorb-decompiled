@@ -6,7 +6,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
     private BitmapFont field_R;
     private InteractiveWidget[] field_S;
     static double field_L;
-    static ci field_M;
+    static LobbyWidget field_M;
     private ProgressMessageDialog field_N;
     private String field_P;
     private int field_Q;
@@ -43,7 +43,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
     }
 
     final static void h(byte param0) {
-        cf.field_Jb = ud.correctedCurrentTimeMillis(2);
+        LobbyContextMenu.field_Jb = ud.correctedCurrentTimeMillis(2);
         DisplayNameSelectionPanel.field_K = 0;
         if (param0 != -120) {
           field_T = (String) null;
@@ -121,7 +121,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           var1 = SoundCache.field_g + 2;
           ArrayWidgetContainer.field_G.a(0, dc.field_q.field_M, -2147483648, dc.field_q.field_pb - (bo.field_c ? var1 : 0), bo.field_c ? var1 : 0);
           dj.g(2);
-          ln.field_cc.a(0, ByteArrayPoolSupport.field_d.field_M, -2147483648, 40, ByteArrayPoolSupport.field_d.field_pb - 40);
+          LobbyTableRow.field_cc.a(0, ByteArrayPoolSupport.field_d.field_M, -2147483648, 40, ByteArrayPoolSupport.field_d.field_pb - 40);
           he.field_Hb.a(0, rb.field_c.field_M, -2147483648, 30, 0);
           oh.field_a.a(0, rb.field_c.field_M, -2147483648, -42 + rb.field_c.field_pb - 30, 30);
           ue.field_d.a(5, 68, -2147483648, 30, 5);
@@ -131,7 +131,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           var2 = !bo.field_c ? 200 : 250;
           lg.field_c.a(5 + var2, -var2 + 363, -2147483648, 30, 5);
           vk.field_i.a(370, -5 + rb.field_c.field_M - 370, -2147483648, 30, 5);
-          ci.field_zb.a(2, -5 + (oh.field_a.field_pb - 37), 37, -3, sc.field_e, 5, -5 + (-5 + oh.field_a.field_M));
+          LobbyWidget.field_zb.a(2, -5 + (oh.field_a.field_pb - 37), 37, -3, sc.field_e, 5, -5 + (-5 + oh.field_a.field_M));
           var3 = (2 + rb.field_c.field_M) / 2;
           ImageProducerRasterBuffer.field_l.a(0, -2 + var3, -2147483648, 40, rb.field_c.field_pb - 40);
           if (!bo.field_c) {
@@ -140,11 +140,11 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           wj.field_g.a(var3, -var3 + rb.field_c.field_M, -2147483648, 40, rb.field_c.field_pb - 40);
           return;
         }
-        field_M = (ci) null;
+        field_M = (LobbyWidget) null;
         var1Lifetime1 = SoundCache.field_g + 2;
         ArrayWidgetContainer.field_G.a(0, dc.field_q.field_M, -2147483648, dc.field_q.field_pb - (bo.field_c ? var1Lifetime1 : 0), bo.field_c ? var1Lifetime1 : 0);
         dj.g(2);
-        ln.field_cc.a(0, ByteArrayPoolSupport.field_d.field_M, -2147483648, 40, ByteArrayPoolSupport.field_d.field_pb - 40);
+        LobbyTableRow.field_cc.a(0, ByteArrayPoolSupport.field_d.field_M, -2147483648, 40, ByteArrayPoolSupport.field_d.field_pb - 40);
         he.field_Hb.a(0, rb.field_c.field_M, -2147483648, 30, 0);
         oh.field_a.a(0, rb.field_c.field_M, -2147483648, -42 + rb.field_c.field_pb - 30, 30);
         ue.field_d.a(5, 68, -2147483648, 30, 5);
@@ -154,7 +154,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         var2Lifetime1 = !bo.field_c ? 200 : 250;
         lg.field_c.a(5 + var2Lifetime1, -var2Lifetime1 + 363, -2147483648, 30, 5);
         vk.field_i.a(370, -5 + rb.field_c.field_M - 370, -2147483648, 30, 5);
-        ci.field_zb.a(2, -5 + (oh.field_a.field_pb - 37), 37, -3, sc.field_e, 5, -5 + (-5 + oh.field_a.field_M));
+        LobbyWidget.field_zb.a(2, -5 + (oh.field_a.field_pb - 37), 37, -3, sc.field_e, 5, -5 + (-5 + oh.field_a.field_M));
         var3Lifetime1 = (2 + rb.field_c.field_M) / 2;
         ImageProducerRasterBuffer.field_l.a(0, -2 + var3Lifetime1, -2147483648, 40, rb.field_c.field_pb - 40);
         if (!bo.field_c) {

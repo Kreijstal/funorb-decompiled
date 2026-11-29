@@ -6,7 +6,7 @@ final class SoundCache {
     static String field_e;
     private ResourceArchive field_a;
     static byte[] field_d;
-    static ci field_h;
+    static LobbyWidget field_h;
     static int field_g;
     private IntrusiveNodeHashTable field_b;
     private IntrusiveNodeHashTable field_c;
@@ -115,7 +115,7 @@ final class SoundCache {
               var6 = SingleChildWidgetContainer.a(true, false, ka.field_g[var3_int]);
               var4 = var4 + MouseWheelInput.field_b;
               var7 = SocketArchiveNetworkClient.field_C - (var6 >> 1);
-              if (ve.a(var4, -m.field_d + var7, var6 + (m.field_d << 1), param2, (IntrusiveNodeHashTable.field_i << 1) + vh.field_c, param1 ^ 3, param0)) {
+              if (ContactListRow.isPointInsideRectangle(var4, -m.field_d + var7, var6 + (m.field_d << 1), param2, (IntrusiveNodeHashTable.field_i << 1) + vh.field_c, param1 ^ 3, param0)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }

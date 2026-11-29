@@ -3,7 +3,7 @@
  */
 final class ud {
     static boolean field_b;
-    static nb field_d;
+    static ScrollableLobbyPanel field_d;
     static int field_a;
     static RgbSprite field_c;
 

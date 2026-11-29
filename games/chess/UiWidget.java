@@ -11,7 +11,7 @@ class UiWidget extends IntrusiveNode {
     String field_v;
     static String field_B;
     int field_q;
-    static ci[] field_l;
+    static LobbyWidget[] field_l;
     WidgetEventListener field_p;
     int field_A;
     int field_u;
@@ -541,7 +541,7 @@ class UiWidget extends IntrusiveNode {
     }
 
     final static void e(int param0) {
-        ld.a("", (String) null, 0);
+        LobbyChatMessage.a("", (String) null, 0);
         if (param0 < 76) {
           MusicTrack var2 = (MusicTrack) null;
           UiWidget.a((MusicTrack) null, 89);

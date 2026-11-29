@@ -10,7 +10,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     int field_j;
     int field_p;
     private int field_b;
-    static ci field_d;
+    static LobbyWidget field_d;
     int field_c;
     int field_i;
     BitmapFont field_e;
@@ -261,7 +261,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         var14 = Chess.field_G;
         try {
           boolean decompiledFrameRemainder0 = true;
-          cf.b(param2.field_r + (param1 + param2.field_C), param2.field_y + param2.field_u + param3, param2.field_r + param1, 80, param3 + param2.field_u);
+          LobbyContextMenu.b(param2.field_r + (param1 + param2.field_C), param2.field_y + param2.field_u + param3, param2.field_r + param1, 80, param3 + param2.field_u);
           var11 = 36 / ((param0 - 29) / 47);
           var9_int = this.getTextAreaWidth(param2, 0);
           var10 = this.getTextAreaHeight((byte) 18, param2);
@@ -314,28 +314,28 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     }
 
     final static void a(int param0, boolean param1) {
-        ci stackIn_9_0 = null;
+        LobbyWidget stackIn_9_0 = null;
         boolean stackIn_9_1 = false;
         boolean stackIn_10_2 = false;
-        ci stackIn_13_0 = null;
+        LobbyWidget stackIn_13_0 = null;
         boolean stackIn_13_1 = false;
         boolean stackIn_14_2 = false;
-        ci stackIn_23_0 = null;
+        LobbyWidget stackIn_23_0 = null;
         boolean stackIn_23_1 = false;
         boolean stackIn_24_2 = false;
-        ci stackIn_27_0 = null;
+        LobbyWidget stackIn_27_0 = null;
         boolean stackIn_27_1 = false;
         boolean stackIn_28_2 = false;
-        ci stackIn_36_0 = null;
+        LobbyWidget stackIn_36_0 = null;
         boolean stackIn_36_1 = false;
         boolean stackIn_37_2 = false;
-        ci stackIn_40_0 = null;
+        LobbyWidget stackIn_40_0 = null;
         boolean stackIn_40_1 = false;
         boolean stackIn_41_2 = false;
         if (param0 != -416228287) {
           DefaultTextWidgetRenderer.a(60, false);
         }
-        cf.b(SoftwareRasterizer.field_c, SoftwareRasterizer.field_h + 640 >> 1, 0, param0 ^ -416228335, -640 + SoftwareRasterizer.field_h >> 1);
+        LobbyContextMenu.b(SoftwareRasterizer.field_c, SoftwareRasterizer.field_h + 640 >> 1, 0, param0 ^ -416228335, -640 + SoftwareRasterizer.field_h >> 1);
         if (an.field_e > 0) {
           if (null != ig.field_h) {
             ig.field_h.drawOpaque(ByteArrayPoolSupport.field_d.field_mb, 0);
@@ -343,11 +343,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           stackIn_9_0 = ByteArrayPoolSupport.field_d;
           stackIn_9_1 = false;
           stackIn_10_2 = (param1) && (!ModalDialogHost.field_V);
-          ((ci) (Object) stackIn_9_0).a(stackIn_9_1, stackIn_10_2);
+          ((LobbyWidget) (Object) stackIn_9_0).a(stackIn_9_1, stackIn_10_2);
           stackIn_13_0 = rb.field_c;
           stackIn_13_1 = false;
           stackIn_14_2 = (param1) && (!ModalDialogHost.field_V);
-          ((ci) (Object) stackIn_13_0).a(stackIn_13_1, stackIn_14_2);
+          ((LobbyWidget) (Object) stackIn_13_0).a(stackIn_13_1, stackIn_14_2);
         }
         if (AccountServiceResult.field_c > 0) {
           if (ig.field_h != null) {
@@ -356,11 +356,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           stackIn_36_0 = ModalDialogHost.field_T;
           stackIn_36_1 = false;
           stackIn_37_2 = (param1) && (!jh.field_a);
-          ((ci) (Object) stackIn_36_0).a(stackIn_36_1, stackIn_37_2);
+          ((LobbyWidget) (Object) stackIn_36_0).a(stackIn_36_1, stackIn_37_2);
           stackIn_40_0 = BirthDateValidator.field_k;
           stackIn_40_1 = false;
           stackIn_41_2 = (param1) && (!jh.field_a);
-          ((ci) (Object) stackIn_40_0).a(stackIn_40_1, stackIn_41_2);
+          ((LobbyWidget) (Object) stackIn_40_0).a(stackIn_40_1, stackIn_41_2);
         } else {
           if (AccountRequestState.field_c > 0) {
             if (ig.field_h != null) {
@@ -369,11 +369,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             stackIn_23_0 = ModalDialogHost.field_T;
             stackIn_23_1 = false;
             stackIn_24_2 = (param1) && (!jh.field_a);
-            ((ci) (Object) stackIn_23_0).a(stackIn_23_1, stackIn_24_2);
+            ((LobbyWidget) (Object) stackIn_23_0).a(stackIn_23_1, stackIn_24_2);
             stackIn_27_0 = BirthDateValidator.field_k;
             stackIn_27_1 = false;
             stackIn_28_2 = (param1) && (!jh.field_a);
-            ((ci) (Object) stackIn_27_0).a(stackIn_27_1, stackIn_28_2);
+            ((LobbyWidget) (Object) stackIn_27_0).a(stackIn_27_1, stackIn_28_2);
           }
         }
         fd.restoreRasterTargetFromStack(28773);
@@ -508,7 +508,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               stackIn_5_3 = var8.field_e;
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
-            cf.b(param4.field_C + param2 + param4.field_r, param4.field_y + param4.field_u + param0, param2 + param4.field_r, 80, param4.field_u + param0);
+            LobbyContextMenu.b(param4.field_C + param2 + param4.field_r, param4.field_y + param4.field_u + param0, param2 + param4.field_r, 80, param4.field_u + param0);
             FullscreenFocusCanvas.field_a.a(var10, this.field_i, var10, var11, var12, false);
             fd.restoreRasterTargetFromStack(28773);
           }
@@ -671,7 +671,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             ((RichTextLayout) (param0.field_t)).layoutWrappedText(this.field_l, (byte) 120, this.getTextAreaHeight((byte) 18, param0), this.field_j, this.field_c, this.resolveDisplayText(param1 - 6399, param0), this.getTextAreaWidth(param0, 0), this.field_e);
           }
           if (param1 != -23159) {
-            field_d = (ci) null;
+            field_d = (LobbyWidget) null;
           }
           stackIn_8_0 = param0.field_t;
           return stackIn_8_0;
@@ -729,7 +729,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var10 = var18.getLineIndexForTextOffset((byte) 126, var8);
             var11 = var18.getLineIndexForTextOffset((byte) 123, var9);
-            cf.b(param3 + param0.field_r + param0.field_C, param0.field_y + param1 + param0.field_u, param3 + param0.field_r, 80, param0.field_u + param1);
+            LobbyContextMenu.b(param3 + param0.field_r + param0.field_C, param0.field_y + param1 + param0.field_u, param3 + param0.field_r, 80, param0.field_u + param1);
             for (var12 = var10; var11 >= var12; var12++) {
               var13 = var17.field_a[var12];
               if (~var12 == ~var10) {

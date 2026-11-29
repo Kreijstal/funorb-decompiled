@@ -201,10 +201,10 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     }
 
     final static String d(byte param0) {
-        if (ci.field_ub == DelegatingCanvas.field_a) {
+        if (LobbyWidget.field_ub == DelegatingCanvas.field_a) {
           return jd.field_d;
         }
-        if (ci.field_ub == MidiPcmStream.field_A) {
+        if (LobbyWidget.field_ub == MidiPcmStream.field_A) {
           return BufferedRandomAccessFile.field_e;
         }
         if (param0 > -98) {
@@ -364,7 +364,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                   this.field_s.readFully(this.field_h.field_y.data, var6, (byte) -87, this.field_h.field_y.position);
                   if (this.field_k != 0) {
                     for (var7 = 0; var7 < var6; var7++) {
-                      this.field_h.field_y.data[var7 + this.field_h.field_y.position] = (byte)dm.bitwiseXor((int) this.field_h.field_y.data[var7 + this.field_h.field_y.position], (int) this.field_k);
+                      this.field_h.field_y.data[var7 + this.field_h.field_y.position] = (byte)LoginCredentials.bitwiseXor((int) this.field_h.field_y.data[var7 + this.field_h.field_y.position], (int) this.field_k);
                     }
                   }
                   this.field_h.field_y.position = this.field_h.field_y.position + var6;
@@ -386,7 +386,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                   this.field_s.readFully(this.field_a.data, var5, (byte) -87, this.field_a.position);
                   if (this.field_k != 0) {
                     for (var6 = 0; var5 > var6; var6++) {
-                      this.field_a.data[var6 + this.field_a.position] = (byte)dm.bitwiseXor((int) this.field_a.data[var6 + this.field_a.position], (int) this.field_k);
+                      this.field_a.data[var6 + this.field_a.position] = (byte)LoginCredentials.bitwiseXor((int) this.field_a.data[var6 + this.field_a.position], (int) this.field_k);
                     }
                   }
                   this.field_a.position = this.field_a.position + var5;

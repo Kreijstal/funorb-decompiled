@@ -1,35 +1,35 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class r extends ci {
-    static ci field_Tb;
+final class LobbyPlayerRow extends LobbyWidget {
+    static LobbyWidget field_Tb;
     int field_Sb;
     static String field_Zb;
     static String field_Fb;
     static int field_Eb;
-    ci field_Ob;
+    LobbyWidget field_Ob;
     long field_Yb;
     boolean field_Qb;
     static boolean field_bc;
     int field_Vb;
     int field_Jb;
     int field_Wb;
-    ci field_Xb;
+    LobbyWidget field_Xb;
     String field_Lb;
     boolean field_Hb;
     int field_Mb;
     int field_Pb;
     String field_Rb;
     boolean field_ac;
-    ci field_Gb;
+    LobbyWidget field_Gb;
     static SecondaryNodeHashTable field_Ib;
-    ci field_Kb;
-    ci field_Ub;
+    LobbyWidget field_Kb;
+    LobbyWidget field_Ub;
     long field_Nb;
 
-    final boolean a(r param0, int param1) {
+    final boolean comesBeforeLobbyPlayer(LobbyPlayerRow param0, int param1) {
         RuntimeException var3 = null;
-        r var4 = null;
+        LobbyPlayerRow var4 = null;
         boolean stackIn_2_0 = false;
         int stackIn_3_1 = 0;
         boolean stackIn_5_0 = false;
@@ -52,8 +52,8 @@ final class r extends ci {
             return stackIn_5_0;
           }
           if (param1 != -343) {
-            var4 = (r) null;
-            this.a((r) null, -42);
+            var4 = (LobbyPlayerRow) null;
+            this.comesBeforeLobbyPlayer((LobbyPlayerRow) null, -42);
           }
           stackIn_11_0 = (param0.field_ac) ? 0 : 1;
           if (stackIn_11_0 == (this.field_ac ? 1 : 0)) {
@@ -76,11 +76,11 @@ final class r extends ci {
         }
     }
 
-    final void a(int param0, String param1, String param2) {
+    final void setLobbyPlayerNames(int param0, String param1, String param2) {
         CharSequence var5 = null;
         try {
           if (param0 != 1) {
-            this.field_Gb = (ci) null;
+            this.field_Gb = (LobbyWidget) null;
           }
           this.field_Lb = param1;
           this.field_Rb = param2;
@@ -91,7 +91,7 @@ final class r extends ci {
         }
     }
 
-    final static void k(int param0) {
+    final static void pushRasterTarget(int param0) {
         h var1 = null;
         if (param0 == 3029) {
           var1 = (h) (ni.field_c.removeFirst(101));
@@ -117,8 +117,8 @@ final class r extends ci {
         }
     }
 
-    r(String param0, String param1, long param2) {
-        super(0L, (ci) null);
+    LobbyPlayerRow(String param0, String param1, long param2) {
+        super(0L, (LobbyWidget) null);
         CharSequence var6 = null;
         try {
           this.field_Lb = param1;
@@ -131,7 +131,7 @@ final class r extends ci {
         }
     }
 
-    final boolean l(int param0) {
+    final boolean isOutsidePlayerList(int param0) {
         if (param0 != 1) {
           return true;
         }
@@ -146,7 +146,7 @@ final class r extends ci {
         field_Fb = null;
     }
 
-    final static boolean a(boolean param0, BitPacketBuffer param1) {
+    final static boolean readBooleanBit(boolean param0, BitPacketBuffer param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;

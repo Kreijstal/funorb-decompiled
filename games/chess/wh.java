@@ -10,7 +10,7 @@ final class wh {
     static String field_d;
     static int field_f;
 
-    final static int a(int param0, ld param1) {
+    final static int a(int param0, LobbyChatMessage param1) {
         int var2_int = 0;
         int var3 = 0;
         int stackIn_17_0 = 0;

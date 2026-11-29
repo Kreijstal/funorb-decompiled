@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ei extends DualLinkNode {
+class LobbyWidgetNode extends DualLinkNode {
     static String field_r;
     static int field_u;
     static LogoMeshData[] field_v;
     static SoftwareModelMesh field_q;
     static String field_s;
-    static ug field_t;
+    static LoginCredentialType field_t;
     private static String field_z;
 
     public static void releaseDeclaredStaticReferences(byte param0) {
@@ -17,11 +17,11 @@ class ei extends DualLinkNode {
         field_s = null;
         field_r = null;
         if (param0 != -55) {
-          ei.releaseDeclaredStaticReferences((byte) 66);
+          LobbyWidgetNode.releaseDeclaredStaticReferences((byte) 66);
         }
     }
 
-    ei() {
+    LobbyWidgetNode() {
     }
 
     static {
@@ -29,6 +29,6 @@ class ei extends DualLinkNode {
         field_r = "Create";
         field_s = "Name";
         field_u = 0;
-        field_t = new ug(0);
+        field_t = new LoginCredentialType(0);
     }
 }

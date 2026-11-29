@@ -38,7 +38,7 @@ final class GzipInflater {
         return param1 >= 2048 ? ArchiveSourceManager.field_b[4096 - param1] : ArchiveSourceManager.field_b[param1];
     }
 
-    final static void a(boolean param0, int param1, boolean param2, int param3, dm param4) {
+    final static void a(boolean param0, int param1, boolean param2, int param3, LoginCredentials param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -48,8 +48,8 @@ final class GzipInflater {
         int var6 = 0;
         String var7 = null;
         try {
-          AccountRegistrationPanel.field_S[0] = ph.field_d.nextInt();
-          AccountRegistrationPanel.field_S[1] = ph.field_d.nextInt();
+          AccountRegistrationPanel.field_S[0] = EncodedNameLoginCredentials.field_d.nextInt();
+          AccountRegistrationPanel.field_S[1] = EncodedNameLoginCredentials.field_d.nextInt();
           ProxySocketConnector.field_h.position = 0;
           AccountRegistrationPanel.field_S[2] = (int)(sj.field_h >> 32);
           AccountRegistrationPanel.field_S[3] = (int)sj.field_h;
@@ -59,7 +59,7 @@ final class GzipInflater {
           ProxySocketConnector.field_h.writeInt(AccountRegistrationPanel.field_S[3], (byte) -81);
           sa.a(ProxySocketConnector.field_h, 109);
           ProxySocketConnector.field_h.writeShort(param3, param1 + 27463);
-          param4.a(ProxySocketConnector.field_h, (byte) 123);
+          param4.writeCredentials(ProxySocketConnector.field_h, (byte) 123);
           EditableTextField.field_U.position = 0;
           if (param2) {
             EditableTextField.field_U.writeByte(18, (byte) -81);
@@ -74,7 +74,7 @@ final class GzipInflater {
           if (param1 != -27359) {
             return;
           }
-          if (ln.field_Kb) {
+          if (LobbyTableRow.field_Kb) {
             var6 = var6 | 1;
           }
           if (DiskCacheWorker.field_a) {

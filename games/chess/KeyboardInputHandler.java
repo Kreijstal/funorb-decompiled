@@ -16,7 +16,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               var2_int != 65535 &&
               DisplayNameSelectionPanel.isSupportedCp1252KeyCharacter((char) var2_int, 0)) {
               var3 = 127 & ce.field_e + 1;
-              if (ph.field_h != var3) {
+              if (EncodedNameLoginCredentials.field_h != var3) {
                 ag.field_a[ce.field_e] = -1;
                 ArchiveSourceManager.field_a[ce.field_e] = (char)var2_int;
                 ce.field_e = var3;
@@ -106,7 +106,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
             if (var2_int >= 0) {
               var3 = 127 & 1 + ce.field_e;
-              if (var3 != ph.field_h) {
+              if (var3 != EncodedNameLoginCredentials.field_h) {
                 ag.field_a[ce.field_e] = var2_int;
                 ArchiveSourceManager.field_a[ce.field_e] = (char)0;
                 ce.field_e = var3;
@@ -157,16 +157,16 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         field_b = null;
         if (param0 != 0) {
           j var2 = (j) null;
-          KeyboardInputHandler.a((byte) 113, (ci) null, (ci) null, (ci) null, (j) null);
+          KeyboardInputHandler.a((byte) 113, (LobbyWidget) null, (LobbyWidget) null, (LobbyWidget) null, (j) null);
         }
         field_c = null;
         field_a = null;
     }
 
     final static void a(byte param0, boolean param1, int param2) {
-        nb stackIn_5_0 = null;
+        ScrollableLobbyPanel stackIn_5_0 = null;
         boolean stackIn_6_1 = false;
-        ci stackIn_22_0 = null;
+        LobbyWidget stackIn_22_0 = null;
         String stackIn_23_1 = null;
         int stackIn_26_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -174,7 +174,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         RuntimeException var3 = null;
         IntrusiveDeque var4 = null;
         Object var5 = null;
-        ve var6 = null;
+        ContactListRow var6 = null;
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
@@ -184,8 +184,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         int var13 = 0;
         int var14 = 0;
         int var15 = 0;
-        dh var16 = null;
-        dh var17 = null;
+        LobbyContextMenuController var16 = null;
+        LobbyContextMenuController var17 = null;
         var15 = Chess.field_G;
         try {
           if (param0 != 68) {
@@ -193,10 +193,10 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           }
           stackIn_5_0 = fg.field_d.field_Kb;
           stackIn_6_1 = (fg.field_d.field_Kb == ud.field_d);
-          var3_int = ((nb) (Object) stackIn_5_0).a(stackIn_6_1, param1, 2, param2 * (6 + 3 * SoundCache.field_g), 2 + SoundCache.field_g, param0 ^ 68) ? 1 : 0;
+          var3_int = ((ScrollableLobbyPanel) (Object) stackIn_5_0).a(stackIn_6_1, param1, 2, param2 * (6 + 3 * SoundCache.field_g), 2 + SoundCache.field_g, param0 ^ 68) ? 1 : 0;
           var4 = fg.field_d.field_Fb.field_I;
-          if (2 != ld.field_g &&
-            ld.field_g != 1) {
+          if (2 != LobbyChatMessage.field_g &&
+            LobbyChatMessage.field_g != 1) {
             fg.field_d.field_Kb.field_Jb.field_db = ca.field_c;
             fg.field_d.field_tb = false;
             ModalDialogHost.a(fg.field_d.field_Fb, -120);
@@ -205,14 +205,14 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           fg.field_d.field_Kb.field_Jb.field_db = null;
           fg.field_d.field_tb = true;
           var5 = null;
-          var6 = (ve) (var4.beginBackward(-18110));
+          var6 = (ContactListRow) (var4.beginBackward(-18110));
           while (var6 != null) {
             var7 = 0;
             if (var6.field_I == null) {
-              var6.field_Mb = new ci(0L, hg.field_f);
-              var6.a((byte) 127, var6.field_Mb);
-              var6.field_Eb = new ci(0L, hg.field_f);
-              var6.a((byte) 126, var6.field_Eb);
+              var6.field_Mb = new LobbyWidget(0L, hg.field_f);
+              var6.addChildWidget((byte) 127, var6.field_Mb);
+              var6.field_Eb = new LobbyWidget(0L, hg.field_f);
+              var6.addChildWidget((byte) 126, var6.field_Eb);
               var7 = 1;
               var6.h(0);
             }
@@ -246,7 +246,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               var6.field_N = -var6.field_pb + SoundCache.field_g;
             }
             if (var7 != 0) {
-              fg.field_d.field_Fb.a(true, (ci) (var5), 2, var6);
+              fg.field_d.field_Fb.a(true, (LobbyWidget) (var5), 2, var6);
             }
             if (null != var6.field_Eb &&
               var6.field_Eb.field_F) {
@@ -262,13 +262,13 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               DirectByteStorage.createPlayerActionContextWithIntGuard(0L, var6.field_Fb, -97, fg.field_d.field_Kb, -1, var6, (int[]) null, -1, var6.field_Kb);
               var16 = pi.field_d;
               var13_ref_String = field_b;
-              var16.field_b.a((byte) -12, var13_ref_String, 7);
+              var16.field_b.addContextMenuItem((byte) -12, var13_ref_String, 7);
               var17 = pi.field_d;
               var13 = TextHotspotBounds.field_m;
               var14 = ag.field_f;
               var17.field_b.a(true, var13, 0, var14, 0);
             }
-            var6 = (ve) (var4.nextBackward((byte) -106));
+            var6 = (ContactListRow) (var4.nextBackward((byte) -106));
           }
           if (fg.field_d.field_Hb.field_L != 0) {
             me.field_a = new kd(fg.field_d.field_Hb.field_U, fg.field_d.field_Hb.field_wb, fg.field_d.field_Hb.field_M, fg.field_d.field_Hb.field_pb, ki.field_N, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
@@ -287,7 +287,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         }
     }
 
-    final static di a(byte param0, ci param1, ci param2, ci param3, j param4) {
+    final static di a(byte param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, j param4) {
         int var14 = 0;
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;

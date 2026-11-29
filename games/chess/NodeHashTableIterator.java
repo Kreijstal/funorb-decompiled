@@ -13,7 +13,7 @@ final class NodeHashTableIterator implements Iterator {
     static String field_b;
     static tk field_e;
     private IterableNodeHashTable table;
-    static ld[] field_i;
+    static LobbyChatMessage[] field_i;
 
     private final void reset(int param0) {
         this.nextBucketIndex = 1;

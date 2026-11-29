@@ -6,7 +6,7 @@ final class jf {
     static boolean field_a;
     static int field_b;
     static String field_e;
-    static ci field_f;
+    static LobbyWidget field_f;
     static String field_d;
     static String[] field_c;
 

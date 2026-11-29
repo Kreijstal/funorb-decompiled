@@ -22,59 +22,59 @@ final class AccountServiceResult {
 
     final static void a(boolean param0, boolean param1) {
         qa.field_f = param0 ? new id(jf.field_d, ao.field_b) : new id(sg.field_b, ChessScreenTransitionSupport.field_d);
-        ModalDialogHost.field_T = new ci(0L, (ci) null);
-        ModalDialogHost.field_T.a((byte) 127, qa.field_f.field_a);
-        ModalDialogHost.field_T.a((byte) 123, sc.field_d);
-        RichTextLayout.field_i = new ci(0L, ki.field_P);
+        ModalDialogHost.field_T = new LobbyWidget(0L, (LobbyWidget) null);
+        ModalDialogHost.field_T.addChildWidget((byte) 127, qa.field_f.field_a);
+        ModalDialogHost.field_T.addChildWidget((byte) 123, sc.field_d);
+        RichTextLayout.field_i = new LobbyWidget(0L, ki.field_P);
         if (param1) {
-          dn.field_c = new ci(0L, (ci) null);
-          RichTextLayout.field_i.a((byte) 123, qf.field_f);
-          RichTextLayout.field_i.a((byte) 126, dn.field_c);
-          dn.field_c.a((byte) 126, ArrayWidgetContainer.field_G);
-          dn.field_c.a((byte) 123, BufferedSocket.field_d);
-          cf.a(122, param0);
+          dn.field_c = new LobbyWidget(0L, (LobbyWidget) null);
+          RichTextLayout.field_i.addChildWidget((byte) 123, qf.field_f);
+          RichTextLayout.field_i.addChildWidget((byte) 126, dn.field_c);
+          dn.field_c.addChildWidget((byte) 126, ArrayWidgetContainer.field_G);
+          dn.field_c.addChildWidget((byte) 123, BufferedSocket.field_d);
+          LobbyContextMenu.a(122, param0);
           return;
         }
         AccountServiceResult.a(false, true);
-        dn.field_c = new ci(0L, (ci) null);
-        RichTextLayout.field_i.a((byte) 123, qf.field_f);
-        RichTextLayout.field_i.a((byte) 126, dn.field_c);
-        dn.field_c.a((byte) 126, ArrayWidgetContainer.field_G);
-        dn.field_c.a((byte) 123, BufferedSocket.field_d);
-        cf.a(122, param0);
+        dn.field_c = new LobbyWidget(0L, (LobbyWidget) null);
+        RichTextLayout.field_i.addChildWidget((byte) 123, qf.field_f);
+        RichTextLayout.field_i.addChildWidget((byte) 126, dn.field_c);
+        dn.field_c.addChildWidget((byte) 126, ArrayWidgetContainer.field_G);
+        dn.field_c.addChildWidget((byte) 123, BufferedSocket.field_d);
+        LobbyContextMenu.a(122, param0);
     }
 
     final static void a(byte param0) {
         CharSequence var3 = null;
-        ci.field_J = tk.field_h.readString(param0 ^ 49);
+        LobbyWidget.field_J = tk.field_h.readString(param0 ^ 49);
         if (param0 == 49) {
-          var3 = (CharSequence) ((Object) ci.field_J);
+          var3 = (CharSequence) ((Object) LobbyWidget.field_J);
           NetworkArchiveRequest.field_A = ad.a(var3, -2);
           return;
         }
         field_d = (String) null;
-        CharSequence var2 = (CharSequence) ((Object) ci.field_J);
+        CharSequence var2 = (CharSequence) ((Object) LobbyWidget.field_J);
         NetworkArchiveRequest.field_A = ad.a(var2, -2);
     }
 
-    final static ci a(boolean param0) {
+    final static LobbyWidget a(boolean param0) {
         if (param0) {
-          return (ci) null;
+          return (LobbyWidget) null;
         }
         return uc.b(-17260);
     }
 
-    final static ci a(int param0, int param1, int param2, int param3, int param4, int param5, BitmapFont param6, int param7, int param8, byte param9, int param10, int param11, int param12) {
-        ci var13 = null;
+    final static LobbyWidget a(int param0, int param1, int param2, int param3, int param4, int param5, BitmapFont param6, int param7, int param8, byte param9, int param10, int param11, int param12) {
+        LobbyWidget var13 = null;
         RuntimeException var13_ref = null;
         int var14 = 0;
-        ci stackIn_1_0 = null;
+        LobbyWidget stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var13 = new ci(0L, (ci) null);
+          var13 = new LobbyWidget(0L, (LobbyWidget) null);
           var13.field_Ab = tf.a(param0, (byte) -46, param1);
           var14 = 38 % ((param9 - 54) / 62);
           var13.field_Q = tf.a(param11, (byte) -46, param10);

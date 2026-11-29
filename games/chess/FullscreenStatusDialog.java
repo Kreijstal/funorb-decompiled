@@ -75,7 +75,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               AccountServiceResult.field_c = AccountServiceResult.field_c - 1;
               return;
             }
-            if (ug.field_b > AccountRequestState.field_c) {
+            if (LoginCredentialType.field_b > AccountRequestState.field_c) {
               if (0 == AccountRequestState.field_c) {
                 AccountServiceResult.a(false, true);
               }
@@ -92,7 +92,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 AccountRequestState.field_c = AccountRequestState.field_c - 1;
                 return;
               }
-              if (AccountServiceResult.field_c < ug.field_b) {
+              if (AccountServiceResult.field_c < LoginCredentialType.field_b) {
                 if (AccountServiceResult.field_c == 0) {
                   AccountServiceResult.a(true, true);
                 }
@@ -109,7 +109,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 AccountRequestState.field_c = AccountRequestState.field_c - 1;
                 return;
               }
-              if (ug.field_b > an.field_e) {
+              if (LoginCredentialType.field_b > an.field_e) {
                 if (an.field_e == 0) {
                   EmailFormatValidator.b((byte) -126);
                 }

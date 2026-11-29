@@ -1,25 +1,25 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pd extends ci {
+final class pd extends LobbyWidget {
     static String field_Ob;
-    private ci field_Kb;
+    private LobbyWidget field_Kb;
     static String field_Jb;
     static int field_Tb;
-    static ln field_Rb;
+    static LobbyTableRow field_Rb;
     static IntrusiveDeque field_Sb;
-    private ci field_Ib;
+    private LobbyWidget field_Ib;
     static volatile int field_Eb;
-    private ci field_Hb;
-    private ci field_Qb;
+    private LobbyWidget field_Hb;
+    private LobbyWidget field_Qb;
     private int field_Pb;
     static int field_Fb;
     static long[] field_Nb;
     static ChessMatchSession field_Lb;
-    private ci field_Mb;
-    private ci field_Gb;
+    private LobbyWidget field_Mb;
+    private LobbyWidget field_Gb;
 
-    final static boolean a(byte param0, ve param1, ve param2) {
+    final static boolean a(byte param0, ContactListRow param1, ContactListRow param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -153,7 +153,7 @@ final class pd extends ci {
     final static boolean a(int param0, int param1, int param2) {
         int var3 = ib.field_d != null ? 1 : 0;
         if (9 == vg.field_a &&
-          ph.a(BufferedSocket.field_s, (byte) -43, v.field_b, FullscreenFocusCanvas.field_f, ca.field_i)) {
+          EncodedNameLoginCredentials.a(BufferedSocket.field_s, (byte) -43, v.field_b, FullscreenFocusCanvas.field_f, ca.field_i)) {
           if (BufferedSocket.field_s != 2 &&
             var3 != 0) {
             return false;
@@ -253,9 +253,9 @@ final class pd extends ci {
     }
 
     final void a(boolean param0, int param1, int param2, int param3) {
-        ci stackIn_14_0 = null;
-        ci stackIn_14_1 = null;
-        ci stackIn_14_2 = null;
+        LobbyWidget stackIn_14_0 = null;
+        LobbyWidget stackIn_14_1 = null;
+        LobbyWidget stackIn_14_2 = null;
         boolean stackIn_15_3 = false;
         int var5;
         int var6;
@@ -265,12 +265,12 @@ final class pd extends ci {
         int var10;
         int var11;
         int var12;
-        ci var14;
-        ci var15;
-        ci var16;
-        ci var17;
-        ci var18;
-        ci var19;
+        LobbyWidget var14;
+        LobbyWidget var15;
+        LobbyWidget var16;
+        LobbyWidget var17;
+        LobbyWidget var18;
+        LobbyWidget var19;
         if (this.field_M * 2 > this.field_pb) {
           var6 = this.field_pb / 2;
           var5 = this.field_pb / 2;
@@ -333,7 +333,7 @@ final class pd extends ci {
         stackIn_14_0.field_tb = stackIn_15_3;
         var19.field_V = var11;
         if (!param0) {
-          this.field_Gb = (ci) null;
+          this.field_Gb = (LobbyWidget) null;
         }
         var19.field_mb = 0;
     }
@@ -359,8 +359,8 @@ final class pd extends ci {
         return false;
     }
 
-    pd(long param0, ci param1, ci param2, ci param3, ci param4) {
-        super(param0, (ci) null);
+    pd(long param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, LobbyWidget param4) {
+        super(param0, (LobbyWidget) null);
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -372,26 +372,26 @@ final class pd extends ci {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var7 = null;
-        ci var9 = null;
-        ci var10 = null;
+        LobbyWidget var9 = null;
+        LobbyWidget var10 = null;
         try {
-          this.field_Hb = new ci(0L, param1);
-          this.field_Ib = new ci(0L, param2);
-          this.a((byte) 127, this.field_Hb);
-          this.a((byte) 123, this.field_Ib);
-          this.field_Gb = new ci(0L, (ci) null);
-          this.a((byte) 124, this.field_Gb);
-          this.field_Kb = new ci(0L, param3);
-          this.field_Mb = new ci(0L, param3);
+          this.field_Hb = new LobbyWidget(0L, param1);
+          this.field_Ib = new LobbyWidget(0L, param2);
+          this.addChildWidget((byte) 127, this.field_Hb);
+          this.addChildWidget((byte) 123, this.field_Ib);
+          this.field_Gb = new LobbyWidget(0L, (LobbyWidget) null);
+          this.addChildWidget((byte) 124, this.field_Gb);
+          this.field_Kb = new LobbyWidget(0L, param3);
+          this.field_Mb = new LobbyWidget(0L, param3);
           this.field_Mb.field_w = true;
           var9 = this.field_Kb;
           var10 = var9;
           var10.field_w = true;
-          this.field_Gb.a((byte) 127, this.field_Kb);
-          this.field_Gb.a((byte) 124, this.field_Mb);
-          this.field_Qb = new ci(0L, param4);
+          this.field_Gb.addChildWidget((byte) 127, this.field_Kb);
+          this.field_Gb.addChildWidget((byte) 124, this.field_Mb);
+          this.field_Qb = new LobbyWidget(0L, param4);
           this.field_Qb.field_rb = true;
-          this.field_Gb.a((byte) 124, this.field_Qb);
+          this.field_Gb.addChildWidget((byte) 124, this.field_Qb);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -473,7 +473,7 @@ final class pd extends ci {
           }
         }
         if (param0 != -38) {
-          this.field_Ib = (ci) null;
+          this.field_Ib = (LobbyWidget) null;
           return false;
         }
         return false;

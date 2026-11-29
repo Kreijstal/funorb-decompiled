@@ -3,7 +3,7 @@
  */
 final class GrowableIntArray {
     static IndexedSprite field_g;
-    static ci field_f;
+    static LobbyWidget field_f;
     static long field_d;
     private int[] field_c;
     private int field_e;
@@ -131,7 +131,7 @@ final class GrowableIntArray {
         return var3;
     }
 
-    final static void a(byte param0, ld param1) {
+    final static void a(byte param0, LobbyChatMessage param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -162,7 +162,7 @@ final class GrowableIntArray {
           GzipInflater.field_f[dupTemp$0] = GzipInflater.field_f[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           if (param0 <= 3) {
-            field_f = (ci) null;
+            field_f = (LobbyWidget) null;
           }
           for (var3 = 0; var3 < qf.field_c; var3++) {
             boolean decompiledFrameRemainder0 = true;
@@ -244,12 +244,12 @@ final class GrowableIntArray {
         int[] var3 = var4;
         ArrayBlockSupport.copyIntRange(this.field_c, 0, var4, 0, this.field_c.length);
         if (param0 != 19840) {
-          field_f = (ci) null;
+          field_f = (LobbyWidget) null;
         }
         this.field_c = var4;
     }
 
-    final static void a(String param0, ln param1, byte param2, boolean param3) {
+    final static void a(String param0, LobbyTableRow param1, byte param2, boolean param3) {
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -260,31 +260,31 @@ final class GrowableIntArray {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
-        dh var9 = null;
+        LobbyContextMenuController var9 = null;
         String var10 = null;
-        dh var11 = null;
+        LobbyContextMenuController var11 = null;
         String var12 = null;
-        dh var13 = null;
+        LobbyContextMenuController var13 = null;
         String var14 = null;
-        dh var15 = null;
+        LobbyContextMenuController var15 = null;
         try {
-          DirectByteStorage.createPlayerActionContextWithIntGuard(0L, (String) null, -103, ci.field_zb, -1, param1, (int[]) null, param1.g((byte) -82), (String) null);
+          DirectByteStorage.createPlayerActionContextWithIntGuard(0L, (String) null, -103, LobbyWidget.field_zb, -1, param1, (int[]) null, param1.g((byte) -82), (String) null);
           if (param1.field_Vb && (param1.field_Mb == 2 ||
             !(2 > sk.field_t))) {
             var9 = pi.field_d;
             var10 = MatchingFieldValidator.substituteIndexedPlaceholders(sl.field_h, new String[]{param0}, (byte) -43);
-            var9.field_b.a((byte) -12, var10, 10);
+            var9.field_b.addContextMenuItem((byte) -12, var10, 10);
           }
           pi.field_d.b((byte) -97);
           if (param3) {
             if (SecondaryNodeDeque.field_g == pi.field_d.field_d) {
               var13 = pi.field_d;
               var14 = MatchingFieldValidator.substituteIndexedPlaceholders(qc.field_c, new String[]{param0}, (byte) -54);
-              var13.field_b.a((byte) -12, var14, 16);
+              var13.field_b.addContextMenuItem((byte) -12, var14, 16);
             } else {
               var11 = pi.field_d;
               var12 = MatchingFieldValidator.substituteIndexedPlaceholders(DisplayMode.field_b, new String[]{param0}, (byte) -71);
-              var11.field_b.a((byte) -12, var12, 15);
+              var11.field_b.addContextMenuItem((byte) -12, var12, 15);
             }
           }
           var5 = -10 / ((34 - param2) / 47);
@@ -357,7 +357,7 @@ final class GrowableIntArray {
     public static void clearStaticReferences(byte param0) {
         field_g = null;
         if (param0 != -122) {
-          field_f = (ci) null;
+          field_f = (LobbyWidget) null;
         }
         field_h = null;
         field_f = null;

@@ -2,9 +2,9 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ib {
-    static nb field_c;
+    static ScrollableLobbyPanel field_c;
     static int field_a;
-    static ln field_d;
+    static LobbyTableRow field_d;
     static String field_b;
 
     final static int a(boolean param0) {

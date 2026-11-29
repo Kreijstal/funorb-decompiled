@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class sk extends ph {
+final class sk extends EncodedNameLoginCredentials {
     static Random field_n;
     static boolean field_p;
     static String field_o;
@@ -11,7 +11,7 @@ final class sk extends ph {
     static String field_u;
     static int[] field_r;
     static String field_q;
-    static ci field_v;
+    static LobbyWidget field_v;
     static int field_t;
 
     sk(long param0, String param1) {
@@ -33,12 +33,12 @@ final class sk extends ph {
         field_o = null;
     }
 
-    final ug b(byte param0) {
+    final LoginCredentialType getCredentialType(byte param0) {
         if (param0 <= 27) {
           field_s = (String) null;
-          return ei.field_t;
+          return LobbyWidgetNode.field_t;
         }
-        return ei.field_t;
+        return LobbyWidgetNode.field_t;
     }
 
     final static String formatCookieExpiryDate(int param0, long param1) {

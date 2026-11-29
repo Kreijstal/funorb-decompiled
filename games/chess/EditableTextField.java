@@ -4,7 +4,7 @@
 class EditableTextField extends InteractiveWidget {
     private boolean field_S;
     private int field_T;
-    static ci field_P;
+    static LobbyWidget field_P;
     static int field_M;
     static BitPacketBuffer field_U;
     private int field_Q;
@@ -319,11 +319,11 @@ class EditableTextField extends InteractiveWidget {
               var6 = in.a(bd.field_e[var3_int], 71, true);
               var4 = var4 + UiWidget.field_z;
               var7 = MenuSelectionInput.field_k - (var6 >> 1);
-              if (ve.a(var4, var7 - FrameTimer.field_e, var6 + (FrameTimer.field_e << 1), param2, (fh.field_e << 1) + ug.field_a, 2, param1)) {
+              if (ContactListRow.isPointInsideRectangle(var4, var7 - FrameTimer.field_e, var6 + (FrameTimer.field_e << 1), param2, (fh.field_e << 1) + LoginCredentialType.field_a, 2, param1)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
-              var4 = var4 + ((fh.field_e << 1) - (-UiWidget.field_z - ug.field_a));
+              var4 = var4 + ((fh.field_e << 1) - (-UiWidget.field_z - LoginCredentialType.field_a));
             }
             var3_int++;
           }

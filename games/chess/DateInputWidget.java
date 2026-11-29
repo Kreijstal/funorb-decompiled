@@ -4,7 +4,7 @@
 abstract class DateInputWidget extends DequeWidgetContainer implements FieldValidatorProvider {
     static SecondaryNodeHashTable field_M;
     private BirthDateValidator field_L;
-    static ci field_K;
+    static LobbyWidget field_K;
     static String field_N;
 
     abstract int getYear(int param0);
@@ -66,7 +66,7 @@ abstract class DateInputWidget extends DequeWidgetContainer implements FieldVali
 
     public final FieldValidator getFieldValidator(int param0) {
         if (param0 > -80) {
-          field_K = (ci) null;
+          field_K = (LobbyWidget) null;
           return (FieldValidator) ((Object) this.field_L);
         }
         return (FieldValidator) ((Object) this.field_L);

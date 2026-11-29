@@ -8,7 +8,7 @@ abstract class AwtRasterBuffer {
     int field_i;
     static IntrusiveDeque field_c;
     int[] field_b;
-    static ci field_g;
+    static LobbyWidget field_g;
     static BitmapFont field_d;
     static DraggableWidgetContainer field_a;
     static long[] field_f;

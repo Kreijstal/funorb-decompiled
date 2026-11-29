@@ -20,7 +20,7 @@ final class fh {
         RuntimeException decompiledCaughtException = null;
         var5 = Chess.field_G;
         try {
-          if (!qm.a(param2, param0, (byte) 97)) {
+          if (!qm.hasValidAccountNameStructure(param2, param0, (byte) 97)) {
             return false;
           }
           for (var3_int = 0; param0.length() > var3_int; var3_int++) {
@@ -44,11 +44,11 @@ final class fh {
         }
     }
 
-    final static void a(byte param0, ln param1) {
-        ln var2 = null;
+    final static void a(byte param0, LobbyTableRow param1) {
+        LobbyTableRow var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
-        ln var4 = null;
+        LobbyTableRow var4 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -56,14 +56,14 @@ final class fh {
         var3 = Chess.field_G;
         try {
           if (param0 >= -113) {
-            var4 = (ln) null;
-            fh.a((byte) -34, (ln) null);
+            var4 = (LobbyTableRow) null;
+            fh.a((byte) -34, (LobbyTableRow) null);
           }
           param1.unlink(-2193);
-          var2 = (ln) (BitPacketBuffer.field_t.beginBackward(-18110));
+          var2 = (LobbyTableRow) (BitPacketBuffer.field_t.beginBackward(-18110));
           while (var2 != null) {
             if (var2.a(-7, param1)) {
-              var2 = (ln) (BitPacketBuffer.field_t.nextBackward((byte) -114));
+              var2 = (LobbyTableRow) (BitPacketBuffer.field_t.nextBackward((byte) -114));
               continue;
             }
             break;

@@ -3,7 +3,7 @@
  */
 final class va {
     static String field_b;
-    static ci field_d;
+    static LobbyWidget field_d;
     static String field_e;
     static String[] field_c;
     static int field_a;

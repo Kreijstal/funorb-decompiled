@@ -110,7 +110,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             if (sg.field_c.length() > 0) {
               var5_ref_String = sg.field_c.toString();
-              if (!ph.a((byte) -125, var5_ref_String)) {
+              if (!EncodedNameLoginCredentials.a((byte) -125, var5_ref_String)) {
                 var6 = vk.field_g;
                 if (var6 == 0 &&
                   pd.field_Rb != null) {
@@ -152,7 +152,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
         discarded$0 = sg.field_c.append((char) var5);
         var6Lifetime1 = 485;
-        var18 = ci.field_J;
+        var18 = LobbyWidget.field_J;
         var17 = DiskCacheWorker.a(-11307, var18);
         var19 = var17;
         if (2 == vk.field_g) {

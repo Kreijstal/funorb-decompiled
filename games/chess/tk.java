@@ -10,7 +10,7 @@ final class tk {
     static String field_f;
     static int field_b;
     static BitmapFont field_a;
-    static ci field_d;
+    static LobbyWidget field_d;
     static ResourceArchive field_g;
     static int field_e;
 
@@ -18,7 +18,7 @@ final class tk {
         qf.field_c = 0;
         GzipInflater.field_f = new int[3];
         int var2 = -114 / ((param1 + 25) / 36);
-        NodeHashTableIterator.field_i = new ld[param0 * 15];
+        NodeHashTableIterator.field_i = new LobbyChatMessage[param0 * 15];
         fh.field_b = param0;
     }
 

@@ -8,7 +8,7 @@ class wc extends DefaultTextWidgetRenderer {
     static int field_w;
     static boolean field_E;
     static String field_A;
-    static ci field_B;
+    static LobbyWidget field_B;
     static eb field_s;
     private static int[][] field_C;
     static int[][][] field_z;
@@ -205,7 +205,7 @@ class wc extends DefaultTextWidgetRenderer {
             if (var5 != 0) {
               var6 = var4_ref.field_k;
               om.field_m[0].field_g = false;
-              om.field_m[0].field_d = ci.field_J;
+              om.field_m[0].field_d = LobbyWidget.field_J;
               var7 = var4_ref.field_m;
               om.field_m[0].field_h = null;
               for (var8_int = 1; var8_int < var5; var8_int++) {
@@ -247,7 +247,7 @@ class wc extends DefaultTextWidgetRenderer {
                   }
                   if (var21 != null &&
                     MusicPatchNode.a((byte) 13, var21)) {
-                    var8[1][var13] = ci.field_J;
+                    var8[1][var13] = LobbyWidget.field_J;
                     var9[1][var13] = null;
                     var34[1][var13] = var22;
                     var27.position = var24;

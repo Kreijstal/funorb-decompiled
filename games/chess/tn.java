@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class tn extends IntrusiveNode {
-    static ci field_j;
+    static LobbyWidget field_j;
     IntrusiveNode field_n;
     PcmSampleStream field_k;
     int field_o;

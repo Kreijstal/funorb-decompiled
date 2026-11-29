@@ -7,7 +7,7 @@ final class ig {
     static hg field_d;
     static int field_c;
     static RgbSprite field_h;
-    static ci[] field_i;
+    static LobbyWidget[] field_i;
     static SoftwareModelMesh[] field_f;
     static int field_g;
     static String field_a;

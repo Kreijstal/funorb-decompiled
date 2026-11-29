@@ -273,7 +273,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             TextHotspotBounds.field_n = param1;
             DiskCacheWorker.field_a = param10;
             qc.field_a = param7;
-            ln.field_Kb = param0;
+            LobbyTableRow.field_Kb = param0;
             bk.field_n = param11;
             if (null != TextHotspotBounds.field_n.field_d) {
               try {

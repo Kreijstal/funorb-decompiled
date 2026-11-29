@@ -8,7 +8,7 @@ final class rh {
     private int field_b;
     static int[] field_a;
     float field_i;
-    static ci field_c;
+    static LobbyWidget field_c;
     static String[] field_e;
     String field_d;
 
@@ -214,7 +214,7 @@ final class rh {
           MidiPcmStream.field_M = param15;
           sj.field_d = param2;
           ByteArrayPoolSupport.a(param13, param3, param5, param9, (byte) 66);
-          r.a(param19, (byte) -87, param7, param10);
+          LobbyPlayerRow.a(param19, (byte) -87, param7, param10);
           BoundedRandomAccessFile.a(param4, param12, param1, param8, param11, 4);
           AccountRequestState.a(param6, param18, (byte) -79);
           ca.a(param16, (byte) 107, param14, param0);

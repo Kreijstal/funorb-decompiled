@@ -132,9 +132,9 @@ final class ArchiveSourceManager {
         return true;
     }
 
-    final static ci b(int param0) {
+    final static LobbyWidget b(int param0) {
         if (param0 != 63910) {
-          return (ci) null;
+          return (LobbyWidget) null;
         }
         return CachedArchiveSource.b((byte) -114);
     }

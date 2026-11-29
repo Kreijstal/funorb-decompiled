@@ -57,7 +57,7 @@ final class lk {
           }
           stackIn_4_0 = 18621;
           stackIn_5_1 = !(SecondaryNodeDeque.field_f >= 13);
-          lg.field_a = cf.createAccountSuccessResult(stackIn_4_0, stackIn_5_1);
+          lg.field_a = LobbyContextMenu.createAccountSuccessResult(stackIn_4_0, stackIn_5_1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -86,7 +86,7 @@ final class lk {
         if (null != pi.field_d) {
           return true;
         }
-        if (ve.k(-105)) {
+        if (ContactListRow.k(-105)) {
           return true;
         }
         if (null != GzipInflater.field_h) {

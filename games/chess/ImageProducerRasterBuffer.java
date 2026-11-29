@@ -4,7 +4,7 @@
 import java.util.*;
 
 final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.awt.image.ImageProducer, java.awt.image.ImageObserver {
-    static ci field_l;
+    static LobbyWidget field_l;
     private java.awt.image.ImageConsumer field_m;
     static int field_n;
     static volatile int field_o;
@@ -84,7 +84,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
     }
 
     final static String f(int param0) {
-        if (DelegatingCanvas.field_a == ci.field_ub) {
+        if (DelegatingCanvas.field_a == LobbyWidget.field_ub) {
           return NumericDateInputWidget.field_Q;
         }
         if (param0 != 1633075718) {

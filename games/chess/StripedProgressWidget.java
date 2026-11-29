@@ -64,7 +64,7 @@ final class StripedProgressWidget extends UiWidget {
         var8 = Chess.field_G;
         try {
           var5_int = param3 + this.field_y;
-          cf.b(param0 + this.field_C, -this.field_P.field_w + var5_int, param0, 80, param3 + this.field_P.field_w);
+          LobbyContextMenu.b(param0 + this.field_C, -this.field_P.field_w + var5_int, param0, 80, param3 + this.field_P.field_w);
           for (var6 = param3 - this.field_G; var5_int > var6; var6 = var6 + param1.field_w) {
             param1.draw(var6, param0);
           }
@@ -116,7 +116,7 @@ final class StripedProgressWidget extends UiWidget {
         int var6 = this.field_r + param0;
         this.drawStripeTexture(var6, this.field_O[0], 0, var5);
         if (this.field_L < 65536) {
-          cf.b(this.field_C + var6, this.field_y + var5, var6, 80, var5 + (this.field_y * this.field_L >> 16));
+          LobbyContextMenu.b(this.field_C + var6, this.field_y + var5, var6, 80, var5 + (this.field_y * this.field_L >> 16));
           this.drawStripeTexture(var6, this.field_O[1], 0, var5);
           fd.restoreRasterTargetFromStack(28773);
         }

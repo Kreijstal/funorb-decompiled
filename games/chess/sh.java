@@ -40,7 +40,7 @@ final class sh {
         if (param3 != 935) {
           return (ResourceArchive) null;
         }
-        return ci.a(param3 ^ -16417, param1, param0, param4, false, param2);
+        return LobbyWidget.a(param3 ^ -16417, param1, param0, param4, false, param2);
     }
 
     final static void a(int param0) {
@@ -135,27 +135,27 @@ final class sh {
           }
           try {
             if (TextFieldValidator.field_k == 0) {
-              dm.field_b = AccountRegistrationPanel.field_N.requestDirectSocket(GrowableIntArray.field_h, false, MenuSelectionInput.field_g);
+              LoginCredentials.field_b = AccountRegistrationPanel.field_N.requestDirectSocket(GrowableIntArray.field_h, false, MenuSelectionInput.field_g);
               TextFieldValidator.field_k = TextFieldValidator.field_k + 1;
             }
             if (TextFieldValidator.field_k == 1) {
-              if (dm.field_b.status == 2) {
+              if (LoginCredentials.field_b.status == 2) {
                 stackIn_14_0 = ic.a(125, -1);
                 return stackIn_14_0;
               }
-              if (dm.field_b.status == 1) {
+              if (LoginCredentials.field_b.status == 1) {
                 TextFieldValidator.field_k = TextFieldValidator.field_k + 1;
               }
             }
             if (TextFieldValidator.field_k == 2) {
-              jj.field_a = new BufferedSocket((java.net.Socket) (dm.field_b.result), AccountRegistrationPanel.field_N);
+              jj.field_a = new BufferedSocket((java.net.Socket) (LoginCredentials.field_b.result), AccountRegistrationPanel.field_N);
               var2 = new PacketBuffer(13);
-              dh.a(ue.field_e, 11, uj.field_n, tg.field_t, var2);
+              LobbyContextMenuController.a(ue.field_e, 11, uj.field_n, tg.field_t, var2);
               var2.writeByte(15, (byte) 95);
-              var2.writeInt(ln.field_oc, (byte) -81);
+              var2.writeInt(LobbyTableRow.field_oc, (byte) -81);
               jj.field_a.queueWrite(0, 13, (byte) -92, var2.data);
               TextFieldValidator.field_k = TextFieldValidator.field_k + 1;
-              ve.field_Pb = 30000L + ud.correctedCurrentTimeMillis(2);
+              ContactListRow.field_Pb = 30000L + ud.correctedCurrentTimeMillis(2);
             }
             if (TextFieldValidator.field_k == 3) {
               if (jj.field_a.availableBytes(0) > 0) {
@@ -166,7 +166,7 @@ final class sh {
                 }
                 TextFieldValidator.field_k = TextFieldValidator.field_k + 1;
               } else {
-                if (ud.correctedCurrentTimeMillis(2) > ve.field_Pb) {
+                if (ud.correctedCurrentTimeMillis(2) > ContactListRow.field_Pb) {
                   stackIn_23_0 = ic.a(-92, -2);
                   return stackIn_23_0;
                 }
@@ -181,7 +181,7 @@ final class sh {
             }
             IntHashTable.field_c.attachSocket((byte) 45, jj.field_a, oh.field_b);
             jj.field_a = null;
-            dm.field_b = null;
+            LoginCredentials.field_b = null;
             TextFieldValidator.field_k = 0;
             stackIn_32_0 = 0;
             return stackIn_32_0;

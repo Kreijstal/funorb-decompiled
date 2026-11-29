@@ -4,7 +4,7 @@
 final class rb {
     static String field_a;
     static BitmapFont field_b;
-    static ci field_c;
+    static LobbyWidget field_c;
     static String field_d;
 
     final static int a(int param0) {

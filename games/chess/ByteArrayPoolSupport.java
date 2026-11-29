@@ -4,7 +4,7 @@
 final class ByteArrayPoolSupport {
     static hg field_g;
     static int[][] field_a;
-    static ci field_d;
+    static LobbyWidget field_d;
     static char field_f;
     static String field_b;
     static boolean field_c;
@@ -152,7 +152,7 @@ final class ByteArrayPoolSupport {
 
     final static void a(int param0, int param1, int param2, int param3, byte param4) {
         th.field_a = param3;
-        ug.field_a = param2;
+        LoginCredentialType.field_a = param2;
         MusicPatchNode.field_r = param1;
         DebouncedFieldValidator.field_f = param0;
         if (param4 != 66) {

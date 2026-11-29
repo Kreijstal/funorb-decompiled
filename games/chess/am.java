@@ -162,8 +162,8 @@ final class am {
         RuntimeException decompiledCaughtException = null;
         try {
           var1_int = -65 % ((8 - param0) / 34);
-          if (ci.field_J != null) {
-            stackIn_4_0 = ci.field_J;
+          if (LobbyWidget.field_J != null) {
+            stackIn_4_0 = LobbyWidget.field_J;
             return stackIn_4_0;
           }
           stackIn_2_0 = "";
@@ -188,15 +188,15 @@ final class am {
         String var4_ref_String = null;
         int var4 = 0;
         String var5 = null;
-        ve var6 = null;
+        ContactListRow var6 = null;
         String var7 = null;
-        ve var7_ref = null;
+        ContactListRow var7_ref = null;
         String var8 = null;
         int var9 = 0;
         Object var3Lifetime1;
         String var4_ref_StringLifetime1;
         String var5Lifetime1;
-        ve var6Lifetime1;
+        ContactListRow var6Lifetime1;
         var9 = Chess.field_G;
         try {
           var1 = tk.field_h;
@@ -205,8 +205,8 @@ final class am {
             field_a = (String) null;
           }
           if (var2 == 0) {
-            if (null == r.field_Ib) {
-              r.field_Ib = new SecondaryNodeHashTable(128);
+            if (null == LobbyPlayerRow.field_Ib) {
+              LobbyPlayerRow.field_Ib = new SecondaryNodeHashTable(128);
               wc.field_v = 0;
             }
             stackIn_14_0 = (var1.readUnsignedByte(param0 ^ -40) != 1) ? 0 : 1;
@@ -228,12 +228,12 @@ final class am {
             if (var6 == null) {
               var6 = hh.a(-15024, var7);
               if (var6 != null) {
-                r.field_Ib.put(true, var6, (long)var8.hashCode());
+                LobbyPlayerRow.field_Ib.put(true, var6, (long)var8.hashCode());
               }
             }
             if (null == var6) {
-              var6 = new ve();
-              r.field_Ib.put(true, var6, (long)var8.hashCode());
+              var6 = new ContactListRow();
+              LobbyPlayerRow.field_Ib.put(true, var6, (long)var8.hashCode());
               fieldTemp$0 = wc.field_v;
               wc.field_v = wc.field_v + 1;
               var6.field_Ib = fieldTemp$0;
@@ -246,14 +246,14 @@ final class am {
           }
           if (var2 != 1) {
             if (var2 == 2) {
-              if (ld.field_g == 1) {
-                ld.field_g = 2;
+              if (LobbyChatMessage.field_g == 1) {
+                LobbyChatMessage.field_g = 2;
               }
               return;
             }
             if (var2 == 3) {
-              if (ld.field_g == 2) {
-                ld.field_g = 1;
+              if (LobbyChatMessage.field_g == 2) {
+                LobbyChatMessage.field_g = 1;
               }
               return;
             }
@@ -262,7 +262,7 @@ final class am {
               ImageProducerRasterBuffer.d(65280);
               return;
             }
-            ld.field_g = 1;
+            LobbyChatMessage.field_g = 1;
             var3 = var1.readString(0);
             ByteStorage.field_a = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(-82);
@@ -279,15 +279,15 @@ final class am {
           }
           var4_ref_StringLifetime1 = var1.readString(param0 ^ 115);
           var5Lifetime1 = var1.readString(param0 - 115);
-          var6Lifetime1 = ProxySocketConnector.a(-1, var4_ref_StringLifetime1);
+          var6Lifetime1 = ProxySocketConnector.findFriendByName(-1, var4_ref_StringLifetime1);
           if (null == var6Lifetime1) {
-            var6Lifetime1 = ProxySocketConnector.a(-1, var5Lifetime1);
+            var6Lifetime1 = ProxySocketConnector.findFriendByName(-1, var5Lifetime1);
             if (null != var6Lifetime1) {
               DateInputWidget.field_M.put(true, var6Lifetime1, (long)ad.a((CharSequence) ((Object) var4_ref_StringLifetime1), -2).hashCode());
             }
           }
           if (null == var6Lifetime1) {
-            var6Lifetime1 = new ve();
+            var6Lifetime1 = new ContactListRow();
             DateInputWidget.field_M.put(true, var6Lifetime1, (long)ad.a((CharSequence) ((Object) var4_ref_StringLifetime1), -2).hashCode());
             fieldTemp$1 = wg.field_w;
             wg.field_w = wg.field_w + 1;
@@ -301,10 +301,10 @@ final class am {
           var6Lifetime1.field_Fb = var4_ref_StringLifetime1;
           var6Lifetime1.field_Ob = var5Lifetime1;
           var6Lifetime1.unlink(-2193);
-          var7_ref = (ve) (me.field_e.beginBackward(-18110));
+          var7_ref = (ContactListRow) (me.field_e.beginBackward(-18110));
           while (var7_ref != null) {
             if (pd.a((byte) -15, var6Lifetime1, var7_ref)) {
-              var7_ref = (ve) (me.field_e.nextBackward((byte) -105));
+              var7_ref = (ContactListRow) (me.field_e.nextBackward((byte) -105));
               if (var9 == 0) {
                 continue;
               }

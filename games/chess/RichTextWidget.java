@@ -12,7 +12,7 @@ class RichTextWidget extends InteractiveWidget {
     static String field_Z;
     static int[] field_ab;
     private TextHotspotBounds field_R;
-    static nb field_S;
+    static ScrollableLobbyPanel field_S;
     static byte[][][] field_Y;
     private IntrusiveDeque field_O;
 

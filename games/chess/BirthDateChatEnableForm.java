@@ -85,12 +85,12 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         this.refreshLayout((byte) 113);
     }
 
-    final static ci k(int param0) {
+    final static LobbyWidget k(int param0) {
         if (param0 <= 57) {
           BirthDateChatEnableForm.n(-68);
-          return ci.field_zb.field_Kb;
+          return LobbyWidget.field_zb.field_Kb;
         }
-        return ci.field_zb.field_Kb;
+        return LobbyWidget.field_zb.field_Kb;
     }
 
     final void updatePointer(int param0, int param1, UiWidget param2, int param3) {

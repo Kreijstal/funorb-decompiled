@@ -5,7 +5,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
     static int field_i;
     DateInputWidget field_j;
     static int field_g;
-    static ci field_k;
+    static LobbyWidget field_k;
     static String field_h;
 
     final String evaluateValidationMessage(int param0) {
@@ -162,7 +162,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         if (param1 < 126) {
           return (ResourceArchive) null;
         }
-        return ci.a(-17288, param0, 1, false, false, true);
+        return LobbyWidget.a(-17288, param0, 1, false, false, true);
     }
 
     static {

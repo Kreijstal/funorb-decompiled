@@ -1,15 +1,15 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class d extends ci {
+final class d extends LobbyWidget {
     static String field_Lb;
-    private ci[] field_Kb;
+    private LobbyWidget[] field_Kb;
     static boolean field_Gb;
     static char field_Ib;
     int field_Hb;
     static byte[] field_Jb;
-    private ci field_Fb;
-    private ci[] field_Eb;
+    private LobbyWidget field_Fb;
+    private LobbyWidget[] field_Eb;
     static SecondaryNodeHashTable field_Mb;
 
     final static boolean a(boolean param0) {
@@ -40,7 +40,7 @@ final class d extends ci {
     }
 
     private final void a(int param0, int param1, int param2) {
-        ci dupTemp$0 = null;
+        LobbyWidget dupTemp$0 = null;
         int var4;
         int var5;
         int var6;
@@ -69,8 +69,8 @@ final class d extends ci {
         }
     }
 
-    d(long param0, ci param1, String[] param2, ci param3, ci[] param4, int param5) {
-        super(param0, (ci) null);
+    d(long param0, LobbyWidget param1, String[] param2, LobbyWidget param3, LobbyWidget[] param4, int param5) {
+        super(param0, (LobbyWidget) null);
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -83,24 +83,24 @@ final class d extends ci {
         RuntimeException decompiledCaughtException = null;
         int var8_int = 0;
         RuntimeException var8 = null;
-        ci var9 = null;
+        LobbyWidget var9 = null;
         int var11 = 0;
         int var8_intLifetime1;
         try {
-          this.field_Eb = new ci[param2.length];
-          this.field_Fb = new ci(0L, param3);
+          this.field_Eb = new LobbyWidget[param2.length];
+          this.field_Fb = new LobbyWidget(0L, param3);
           this.field_Kb = param4;
           for (var8_int = 0; var8_int < param2.length; var8_int++) {
-            var9 = new ci(0L, param1);
+            var9 = new LobbyWidget(0L, param1);
             var9.field_db = param2[var8_int];
             this.field_Eb[var8_int] = var9;
-            this.a((byte) 124, var9);
+            this.addChildWidget((byte) 124, var9);
           }
-          this.a((byte) 127, this.field_Fb);
+          this.addChildWidget((byte) 127, this.field_Fb);
           var11 = 0;
           var8_intLifetime1 = var11;
           while (param4.length > var11) {
-            this.field_Fb.a((byte) 126, param4[var11]);
+            this.field_Fb.addChildWidget((byte) 126, param4[var11]);
             var11++;
           }
           this.field_Hb = param5;
@@ -140,8 +140,8 @@ final class d extends ci {
 
     final void f(byte param0) {
         int var2 = 0;
-        ci dupTemp$0 = null;
-        ci dupTemp$1 = null;
+        LobbyWidget dupTemp$0 = null;
+        LobbyWidget dupTemp$1 = null;
         int var3;
         java.awt.Component var4;
         var3 = Chess.field_G;
@@ -178,7 +178,7 @@ final class d extends ci {
           var1_int = FullscreenStatusDialog.field_eb[0];
           for (var2 = 1; var2 < FullscreenStatusDialog.field_eb.length; var2++) {
             var3 = FullscreenStatusDialog.field_eb[var2];
-            ArrayBlockSupport.copyIntRange(ve.field_Hb, var2 << 4, ve.field_Hb, var1_int, var3);
+            ArrayBlockSupport.copyIntRange(ContactListRow.field_Hb, var2 << 4, ContactListRow.field_Hb, var1_int, var3);
             var1_int = var1_int + var3;
           }
           return;
@@ -189,9 +189,9 @@ final class d extends ci {
         }
     }
 
-    final static void a(byte param0, ld param1) {
+    final static void a(byte param0, LobbyChatMessage param1) {
         int var2_int = 0;
-        ld var3 = null;
+        LobbyChatMessage var3 = null;
         int var4 = 0;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;

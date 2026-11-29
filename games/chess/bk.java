@@ -9,13 +9,13 @@ final class bk extends IntrusiveNode {
     static int field_k;
     int[] field_o;
 
-    final static ln a(int param0, int param1) {
+    final static LobbyTableRow a(int param0, int param1) {
         if (param0 <= -115) {
-          return null != ClientContextException.field_f ? (ln) (ClientContextException.field_f.get((long)param1, 3000)) : null;
+          return null != ClientContextException.field_f ? (LobbyTableRow) (ClientContextException.field_f.get((long)param1, 3000)) : null;
         }
         String var3 = (String) null;
         bk.a((byte) -107, true, (String) null, (AccountRegistrationPanel) null, (String) null, 55, (String) null);
-        return null != ClientContextException.field_f ? (ln) (ClientContextException.field_f.get((long)param1, 3000)) : null;
+        return null != ClientContextException.field_f ? (LobbyTableRow) (ClientContextException.field_f.get((long)param1, 3000)) : null;
     }
 
     final static void a(int param0) {
@@ -53,7 +53,7 @@ final class bk extends IntrusiveNode {
           } else {
             lg.field_a = null;
             NumericDateInputWidget.field_Q = param6;
-            DelegatingCanvas.field_a = ci.field_ub;
+            DelegatingCanvas.field_a = LobbyWidget.field_ub;
             SecondaryNodeDeque.field_f = param5;
             jd.field_d = param2;
             MatchingFieldValidator.field_o = param4;

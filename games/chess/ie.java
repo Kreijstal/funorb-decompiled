@@ -141,17 +141,17 @@ final class ie {
     }
 
     final static void a(boolean param0, byte param1, int param2) {
-        dh var4_ref_dh = null;
+        LobbyContextMenuController var4_ref_dh = null;
         String var5_ref_String = null;
         int var5 = 0;
         int var6 = 0;
-        ve var3 = ca.a(param0, param2, -128);
-        dh var4_ref_dhLifetime1;
+        ContactListRow var3 = ca.a(param0, param2, -128);
+        LobbyContextMenuController var4_ref_dhLifetime1;
         if (var3 != null) {
           pi.field_d.a(0, false);
           var4_ref_dh = pi.field_d;
           var5_ref_String = AchievementNotification.field_m;
-          var4_ref_dh.field_b.a((byte) -12, var5_ref_String, 5);
+          var4_ref_dh.field_b.addContextMenuItem((byte) -12, var5_ref_String, 5);
           var4_ref_dhLifetime1 = pi.field_d;
           var5 = TextHotspotBounds.field_m;
           var6 = ag.field_f;

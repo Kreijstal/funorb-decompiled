@@ -76,12 +76,12 @@ final class ChessMatchSession {
         eb stackIn_12_1 = null;
         int stackIn_13_2 = 0;
         int var3;
-        if (ph.field_k &&
+        if (EncodedNameLoginCredentials.field_k &&
           param1) {
           stackIn_10_0 = 1;
         } else {
           if (DisplayNameSelectionPanel.field_O > 0) {
-            stackIn_10_0 = (20 > r.field_Eb % 40) ? 1 : 0;
+            stackIn_10_0 = (20 > LobbyPlayerRow.field_Eb % 40) ? 1 : 0;
           } else {
             stackIn_10_0 = 0;
           }
@@ -301,7 +301,7 @@ final class ChessMatchSession {
         int var17Lifetime2;
         int var19Lifetime1Lifetime1;
         var24 = Chess.field_G;
-        var2 = -(DirectByteStorage.field_g.field_j / 2) + (8 + ph.field_l.field_j / 2);
+        var2 = -(DirectByteStorage.field_g.field_j / 2) + (8 + EncodedNameLoginCredentials.field_l.field_j / 2);
         if (this.isMatchResultTransitionActive(25)) {
           stackIn_3_0 = this.field_d;
         } else {
@@ -331,7 +331,7 @@ final class ChessMatchSession {
         ((IndexedSprite) (Object) stackIn_11_0).draw(stackIn_11_1, stackIn_11_2 + stackIn_12_3);
         SoftwareRasterizer.fillRectangleVerticalGradient(14, 179, 88, 40, 8750469, 5592405);
         SoftwareRasterizer.drawRectangleOutline(13, 178, 90, 42, 1);
-        ph.field_l.draw(8, 173);
+        EncodedNameLoginCredentials.field_l.draw(8, 173);
         RichTextWidget.drawChessClockDigits(16777215, pg.field_v, 20, 186, 3, param0 + 166, 0, this.field_e / 50, 35, CachedArchiveSource.field_y);
         stackIn_14_0 = DirectByteStorage.field_g;
         stackIn_14_1 = var2;
@@ -340,7 +340,7 @@ final class ChessMatchSession {
         ((IndexedSprite) (Object) stackIn_14_0).draw(stackIn_14_1, stackIn_14_2 + stackIn_15_3);
         SoftwareRasterizer.fillRectangleVerticalGradient(14, 121, 88, 40, 8750469, 5592405);
         SoftwareRasterizer.drawRectangleOutline(13, 120, 90, 42, 1);
-        ph.field_l.draw(8, 115);
+        EncodedNameLoginCredentials.field_l.draw(8, 115);
         RichTextWidget.drawChessClockDigits(16711680, pg.field_v, 20, 128, 3, 60, 0, this.field_v / 50, 35, CachedArchiveSource.field_y);
         var4 = 4;
         var5 = 70;
@@ -750,10 +750,10 @@ final class ChessMatchSession {
               }
             }
           } else {
-            ph.field_k = false;
+            EncodedNameLoginCredentials.field_k = false;
           }
         } else {
-          ph.field_k = false;
+          EncodedNameLoginCredentials.field_k = false;
         }
     }
 
@@ -836,7 +836,7 @@ final class ChessMatchSession {
           ResourceArchive.field_c.bindAsRenderTarget();
         }
         if (DefaultTextWidgetRenderer.field_h) {
-          ph.field_j.setAsRasterTarget(48);
+          EncodedNameLoginCredentials.field_j.setAsRasterTarget(48);
         }
         if (-2 == this.field_B.field_f ||
           this.isMatchResultTransitionActive(25)) {
@@ -1200,12 +1200,12 @@ final class ChessMatchSession {
           IndexedSpriteState.field_g = new ta(606, 62, tb.field_c, ProgressMessageDialog.field_rb, (RgbSprite) null, false, true);
           rf.field_d = new ta(580, 37, be.field_d, WhirlpoolHasher.field_e, (RgbSprite) null, false, true);
           b.field_b = new ta(580, 89, SingleChildWidgetContainer.field_G, ProgressMessageDialog.field_xb, (RgbSprite) null, false, true);
-          nb.field_Fb = new wg(100, 100, 108, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], dj.field_t, (RgbSprite) null);
+          ScrollableLobbyPanel.field_Fb = new wg(100, 100, 108, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], dj.field_t, (RgbSprite) null);
           this.field_a = param3;
           this.field_C = param4;
           stackIn_13_1 = (param0);
           this.field_b = stackIn_13_1;
-          nb.field_Fb.field_x = -1;
+          ScrollableLobbyPanel.field_Fb.field_x = -1;
           if (!this.field_b) {
             LoginPanel.a(ResourceArchive.field_l[11], 94);
           }

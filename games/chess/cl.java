@@ -76,7 +76,7 @@ final class cl {
           var3 = param1.readBits(param0 + 5082, 12);
           var4 = new fn[var3];
           for (var5 = 0; var3 > var5; var5++) {
-            if (!r.a(true, param1)) {
+            if (!LobbyPlayerRow.readBooleanBit(true, param1)) {
               var6 = param1.readBits(-63, DraggableWidgetContainer.a(-1 + var5, param0 ^ -4904));
               var4[var5] = var4[var6];
             } else {

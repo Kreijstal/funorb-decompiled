@@ -5,7 +5,7 @@ final class RichTextLayout extends TextLayout {
     private int field_m;
     private int field_f;
     private String field_k;
-    static ci field_i;
+    static LobbyWidget field_i;
     private boolean field_j;
     private int field_n;
     private int field_l;
@@ -91,7 +91,7 @@ final class RichTextLayout extends TextLayout {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -123 / ((param1 - 2) / 50);
-          stackIn_3_0 = (null != ProxySocketConnector.a(-1, param0));
+          stackIn_3_0 = (null != ProxySocketConnector.findFriendByName(-1, param0));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -317,7 +317,7 @@ final class RichTextLayout extends TextLayout {
           if (param1 == -29) {
             return false;
           }
-          field_i = (ci) null;
+          field_i = (LobbyWidget) null;
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -336,7 +336,7 @@ final class RichTextLayout extends TextLayout {
     public static void clearStaticReferences(byte param0) {
         field_g = null;
         if (param0 <= 48) {
-          field_i = (ci) null;
+          field_i = (LobbyWidget) null;
         }
         field_i = null;
     }

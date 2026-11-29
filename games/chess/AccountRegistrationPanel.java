@@ -456,7 +456,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_W = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
         this.field_P = new ki("", (WidgetEventListener) null, var1 != 0);
-        this.field_V = new InteractiveWidget(ei.field_r, (WidgetEventListener) null);
+        this.field_V = new InteractiveWidget(LobbyWidgetNode.field_r, (WidgetEventListener) null);
         this.field_M = new InteractiveWidget(vf.field_c, (WidgetEventListener) null);
         this.field_T.field_j = KeyboardInputHandler.field_a;
         this.field_Q.field_j = MusicPatchPcmStream.field_o;

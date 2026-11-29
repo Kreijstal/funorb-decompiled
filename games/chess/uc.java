@@ -7,12 +7,12 @@ final class uc {
     static int field_d;
     static int field_a;
     static NineSlicePanelSprites field_g;
-    static ci field_c;
+    static LobbyWidget field_c;
     static int[] field_e;
 
-    final static ci b(int param0) {
+    final static LobbyWidget b(int param0) {
         if (param0 != -17260) {
-          return (ci) null;
+          return (LobbyWidget) null;
         }
         return ib.field_c.field_Kb;
     }

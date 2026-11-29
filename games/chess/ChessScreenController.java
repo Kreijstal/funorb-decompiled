@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ChessScreenController {
-    static ci field_g;
+    static LobbyWidget field_g;
     private int field_d;
     private int field_h;
     static int field_i;
@@ -112,7 +112,7 @@ final class ChessScreenController {
         var6 = SoftwareRasterizer.field_h;
         var7 = SoftwareRasterizer.field_c;
         if (var3 == 0) {
-          ph.a(-7125);
+          EncodedNameLoginCredentials.a(-7125);
         }
         if (rn.field_b == 2 && (AccountNameAvailabilityValidator.i(23156) == null ||
           AccountNameAvailabilityValidator.i(23156).field_g &&
@@ -176,7 +176,7 @@ final class ChessScreenController {
           stackIn_51_7 = AccountNameAvailabilityValidator.i(23156).field_e / 50;
           stackIn_51_8 = 3;
           stackIn_51_9 = AccountNameAvailabilityValidator.i(param0 ^ 23119).field_b;
-          stackIn_52_10 = (0 == (r.field_Eb / 50 & 1));
+          stackIn_52_10 = (0 == (LobbyPlayerRow.field_Eb / 50 & 1));
           if (stackIn_51_9 | !stackIn_52_10) {
             stackIn_55_9 = 0;
           } else {
@@ -192,7 +192,7 @@ final class ChessScreenController {
           stackIn_57_6 = 0;
           stackIn_57_7 = AccountNameAvailabilityValidator.i(23156).field_v / 50;
           stackIn_57_8 = AccountNameAvailabilityValidator.i(param0 ^ 23119).field_b;
-          stackIn_58_9 = ((r.field_Eb / 50 & 1) == 0);
+          stackIn_58_9 = ((LobbyPlayerRow.field_Eb / 50 & 1) == 0);
           if (stackIn_57_8 | stackIn_58_9) {
             stackIn_61_8 = 32;
           } else {
@@ -528,16 +528,16 @@ final class ChessScreenController {
               var9_ref_StringLifetime1 = pk.field_h;
               if (var14 != 0) {
                 var9_ref_StringLifetime1 = sj.field_t;
-                var9_ref_StringLifetime1 = dm.field_a;
+                var9_ref_StringLifetime1 = LoginCredentials.field_a;
               }
             } else {
               var9_ref_StringLifetime1 = sj.field_t;
               if (var14 != 0) {
-                var9_ref_StringLifetime1 = dm.field_a;
+                var9_ref_StringLifetime1 = LoginCredentials.field_a;
               }
             }
           } else {
-            var9_ref_StringLifetime1 = dm.field_a;
+            var9_ref_StringLifetime1 = LoginCredentials.field_a;
           }
           var8 = var8 + var9_ref_StringLifetime1;
         }
@@ -570,7 +570,7 @@ final class ChessScreenController {
         }
         if (var7 == 32) {
           var11Lifetime1 = 67 + var6;
-          var12_ref_wg = nb.field_Fb;
+          var12_ref_wg = ScrollableLobbyPanel.field_Fb;
           if (var12_ref_wg != null) {
             var12_ref_wg.field_i = var11Lifetime1;
             var12_ref_wg.field_k = param2 + 8;
@@ -772,7 +772,7 @@ final class ChessScreenController {
           var3 = var9.readUnsignedByte(param0 ^ 8372);
           var9.beginBitAccess(param0 ^ 18713);
           m.field_e = cl.a(param0 ^ 13190, var9);
-          ei.field_v = new LogoMeshData[var3];
+          LobbyWidgetNode.field_v = new LogoMeshData[var3];
           ByteArrayPoolSupport.field_a = new int[var3][];
           var4 = 0;
           do {
@@ -780,12 +780,12 @@ final class ChessScreenController {
               var9.endBitAccess((byte) 67);
               break;
             }
-            ei.field_v[var4] = ChessAchievementSubmission.readLogoMesh(var8, true);
+            LobbyWidgetNode.field_v[var4] = ChessAchievementSubmission.readLogoMesh(var8, true);
             var4++;
           } while (var7 == 0);
           var4 = 0;
           while (var4 < var3) {
-            var5 = ei.field_v[var4];
+            var5 = LobbyWidgetNode.field_v[var4];
             var5.scaleMeshVertices(6, 6, (byte) -70, 6, 1);
             var5.a(param0 ^ -24341);
             var6 = new int[]{var5.field_K + var5.field_P >> 1, var5.field_I + var5.field_v >> 1, var5.field_x + var5.field_n >> 1};
@@ -1031,7 +1031,7 @@ final class ChessScreenController {
                             break regionExit1;
                           }
                           AsyncUrlDownload.field_h = -3;
-                          ph.a(-7125);
+                          EncodedNameLoginCredentials.a(-7125);
                           if (var11 == 0) {
                             break regionExit2;
                           }
@@ -1309,7 +1309,7 @@ final class ChessScreenController {
                     }
                   }
                   if (this.field_e.isLeftPressed(-97)) {
-                    dm.a(false);
+                    LoginCredentials.a(false);
                   }
                   if (this.field_e.isRightPressed(97)) {
                     TextFieldValidator.g(1);
@@ -1437,7 +1437,7 @@ final class ChessScreenController {
                   if (rn.field_b == var6) {
                     break regionExit2;
                   }
-                  ph.a(-7125);
+                  EncodedNameLoginCredentials.a(-7125);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1575,7 +1575,7 @@ final class ChessScreenController {
                   if (StripedProgressWidget.field_R != null) {
                     b.a(true);
                   }
-                  dh.openQuitPage(ArrayWidgetContainer.i(81), true);
+                  LobbyContextMenuController.openQuitPage(ArrayWidgetContainer.i(81), true);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1644,7 +1644,7 @@ final class ChessScreenController {
                 break regionExit2;
               }
             }
-            var7 = nb.field_Fb;
+            var7 = ScrollableLobbyPanel.field_Fb;
             if (var7 != null ||
               var11 != 0) {
               var7.c((byte) -119);
@@ -1656,25 +1656,25 @@ final class ChessScreenController {
               }
               var8 = 0;
               if (this.field_e.isRightPressed(97)) {
-                nb.field_Fb.field_x = nb.field_Fb.field_x + 1;
-                if (nb.field_Fb.field_y < nb.field_Fb.field_x) {
-                  nb.field_Fb.field_x = nb.field_Fb.field_y;
+                ScrollableLobbyPanel.field_Fb.field_x = ScrollableLobbyPanel.field_Fb.field_x + 1;
+                if (ScrollableLobbyPanel.field_Fb.field_y < ScrollableLobbyPanel.field_Fb.field_x) {
+                  ScrollableLobbyPanel.field_Fb.field_x = ScrollableLobbyPanel.field_Fb.field_y;
                 }
                 var8 = 1;
               }
               if (this.field_e.isLeftPressed(param1 - 99)) {
-                nb.field_Fb.field_x = nb.field_Fb.field_x - 1;
-                if (0 > nb.field_Fb.field_x) {
-                  nb.field_Fb.field_x = 0;
+                ScrollableLobbyPanel.field_Fb.field_x = ScrollableLobbyPanel.field_Fb.field_x - 1;
+                if (0 > ScrollableLobbyPanel.field_Fb.field_x) {
+                  ScrollableLobbyPanel.field_Fb.field_x = 0;
                 }
                 var8 = 1;
               }
               if (var7.field_d &&
-                nb.field_Fb.field_x != AccountNameAvailabilityValidator.i(23156).field_t.field_o) {
+                ScrollableLobbyPanel.field_Fb.field_x != AccountNameAvailabilityValidator.i(23156).field_t.field_o) {
                 var8 = 1;
               }
               if (var8 != 0) {
-                AccountNameAvailabilityValidator.i(23156).field_t.field_o = nb.field_Fb.field_x;
+                AccountNameAvailabilityValidator.i(23156).field_t.field_o = ScrollableLobbyPanel.field_Fb.field_x;
                 LoginPanel.a(ResourceArchive.field_l[0], param1 + 122);
               }
             }
@@ -1709,7 +1709,7 @@ final class ChessScreenController {
           }
           break;
         }
-        var4 = nb.field_Fb;
+        var4 = ScrollableLobbyPanel.field_Fb;
         var5 = var4;
         if (var5 != null) {
           if (ok.field_Ib[0].field_d) {
@@ -1719,11 +1719,11 @@ final class ChessScreenController {
             var5.field_x = var5.field_x - 1;
           }
           if (ok.field_Ib[2].field_u) {
-            this.field_b = 50 + r.field_Eb;
+            this.field_b = 50 + LobbyPlayerRow.field_Eb;
           }
           if (ok.field_Ib[2].field_d &&
-            this.field_b <= r.field_Eb) {
-            this.field_b = r.field_Eb + 50;
+            this.field_b <= LobbyPlayerRow.field_Eb) {
+            this.field_b = LobbyPlayerRow.field_Eb + 50;
             var5.field_x = var5.field_x + 1;
           }
           if (ok.field_Ib[3].field_d) {
@@ -1740,7 +1740,7 @@ final class ChessScreenController {
         if (this.field_d == 0) {
           this.field_d = th.field_d;
         }
-        if (!r.field_bc &&
+        if (!LobbyPlayerRow.field_bc &&
           !fi.field_a) {
           while (true) {
             if (MusicPatch.d(18954)) {
@@ -1758,7 +1758,7 @@ final class ChessScreenController {
             break;
           }
         }
-        MusicPatchNode.field_w.setCameraOrbit(-0.1, (double)r.field_Eb / 300.0, true);
+        MusicPatchNode.field_w.setCameraOrbit(-0.1, (double)LobbyPlayerRow.field_Eb / 300.0, true);
     }
 
     final void initializeScreenSelection(byte param0, boolean param1, int param2) {
@@ -2031,7 +2031,7 @@ final class ChessScreenController {
         field_a = null;
         field_g = null;
         if (param0 != 0) {
-          field_g = (ci) null;
+          field_g = (LobbyWidget) null;
         }
     }
 
@@ -2207,7 +2207,7 @@ final class ChessScreenController {
                   (var16 == 0 &&
                   var11_ref_String.length() == 0)) {
                   var17Lifetime1 = 13732679;
-                  var31.drawString(ci.field_J, var8, var14, var17Lifetime1, -1);
+                  var31.drawString(LobbyWidget.field_J, var8, var14, var17Lifetime1, -1);
                   var31.drawRightAligned(Integer.toString(ce.field_b.field_k), var9Lifetime1 - 220, var14, var17Lifetime1, -1);
                   var18 = ce.field_b.field_m;
                   var19 = ce.field_b.field_r;
@@ -2305,7 +2305,7 @@ final class ChessScreenController {
         var15 = Chess.field_G;
         if (AccountNameAvailabilityValidator.i(23156) != null) {
           boolean decompiledFrameRemainder0 = true;
-          AccountNameAvailabilityValidator.i(23156).field_t.rebuildMoveHistoryToPly(nb.field_Fb.field_y, -1);
+          AccountNameAvailabilityValidator.i(23156).field_t.rebuildMoveHistoryToPly(ScrollableLobbyPanel.field_Fb.field_y, -1);
           var2 = null;
           var3 = AccountNameAvailabilityValidator.i(param0 + 5234).field_t.field_K;
           if (var3 == null) {
@@ -2371,7 +2371,7 @@ final class ChessScreenController {
             var2_ref.drawOpaque(0, 0);
             SoftwareRasterizer.fillRoundedRectangleAlpha(15, 16, 210, 2 * PasswordLoginCredentials.getBoardVerticalOffset((byte) -63) + 435, 9, 13421772, 96);
           }
-          var5 = nb.field_Fb;
+          var5 = ScrollableLobbyPanel.field_Fb;
           if (var5 != null) {
             var5.field_y = AccountNameAvailabilityValidator.i(23156).field_t.countRecordedMoves((byte) -114);
             if (var5.field_x == -1) {
@@ -2408,7 +2408,7 @@ final class ChessScreenController {
             decompiledFrameRemainder1 = (var15 != 0);
           }
           if (decompiledFrameRemainder1) {
-            AccountNameAvailabilityValidator.i(param0 ^ 7286).field_t.drawReplayBoard(true, r.field_Eb, nb.field_Fb.field_x);
+            AccountNameAvailabilityValidator.i(param0 ^ 7286).field_t.drawReplayBoard(true, LobbyPlayerRow.field_Eb, ScrollableLobbyPanel.field_Fb.field_x);
             var9Lifetime1 = var8.length;
             var11 = -1 + var9Lifetime1;
             var12 = 256;
@@ -2445,7 +2445,7 @@ final class ChessScreenController {
           var16 = (String) null;
           ChessScreenController.writeAppletSettingsCookie((java.applet.Applet) null, -125, (String) null);
         }
-        nb.updateReplayPositionAndResult(0, 25);
+        ScrollableLobbyPanel.updateReplayPositionAndResult(0, 25);
         IntHashTable.field_b.field_J = (BitmapFont) ((Object) jj.field_b);
         stackIn_57_0 = IntHashTable.field_b;
         stackIn_59_1 = (DefaultTextWidgetRenderer.field_h) || (pk.field_j);

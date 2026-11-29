@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
-    static ci field_N;
+    static LobbyWidget field_N;
     static int field_S;
     static long field_U;
     static int field_R;
@@ -164,11 +164,11 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                 ModalDialog.field_K = BitPacketBuffer.createLoginRequest(false, param2, param3, true);
               } else {
                 var11 = (String) null;
-                ModalDialog.field_K = DualLinkNode.a(false, param2, (byte) 118, (String) null, sj.field_i);
+                ModalDialog.field_K = DualLinkNode.createLoginCredentials(false, param2, (byte) 118, (String) null, sj.field_i);
               }
               EditableTextField.field_U.position = 0;
               EditableTextField.field_U.writeByte(14, (byte) 61);
-              EditableTextField.field_U.writeByte(ModalDialog.field_K.b((byte) 70).field_c, (byte) -73);
+              EditableTextField.field_U.writeByte(ModalDialog.field_K.getCredentialType((byte) 70).field_c, (byte) -73);
               vh.a(-1, (byte) 83);
               tb.field_f = StripedProgressWidget.field_J;
             }
@@ -252,15 +252,15 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                   ValidationStatusIcon.field_P[var9] = tk.field_h.readByte(0);
                 }
               }
-              ci.field_J = tk.field_h.readString(0);
-              var12 = (CharSequence) ((Object) ci.field_J);
+              LobbyWidget.field_J = tk.field_h.readString(0);
+              var12 = (CharSequence) ((Object) LobbyWidget.field_J);
               NetworkArchiveRequest.field_A = ad.a(var12, -2);
               FrameTimer.field_d = tk.field_h.readUnsignedByte(-114);
               tb.field_f = NodeHashTableIterator.field_e;
-              if (ModalDialog.field_K.b((byte) 31) == PasswordLoginCredentials.field_i) {
-                ph.field_g.rememberLoginMethod(25799, ArrayWidgetContainer.i(81));
+              if (ModalDialog.field_K.getCredentialType((byte) 31) == PasswordLoginCredentials.field_i) {
+                EncodedNameLoginCredentials.field_g.rememberLoginMethod(25799, ArrayWidgetContainer.i(81));
               } else {
-                if (ModalDialog.field_K.b((byte) 68) == SingleChildWidgetContainer.field_H) {
+                if (ModalDialog.field_K.getCredentialType((byte) 68) == SingleChildWidgetContainer.field_H) {
                   NineSlicePanelSprites.field_g.rememberLoginMethod(25799, ArrayWidgetContainer.i(81));
                 }
               }
@@ -285,7 +285,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                 }
               }
               if (cl.field_d > 0) {
-                ln.field_Kb = true;
+                LobbyTableRow.field_Kb = true;
               }
               EditableTextField.field_U.setCipherSeed(AccountRegistrationPanel.field_S, (byte) -92);
               for (var9Lifetime1 = 0; var9Lifetime1 < 4; var9Lifetime1++) {

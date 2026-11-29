@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cf extends ci {
+final class LobbyContextMenu extends LobbyWidget {
     private int field_Mb;
     private int field_Pb;
     static int field_Lb;
-    private ci field_Qb;
+    private LobbyWidget field_Qb;
     private int field_Rb;
     static ag field_Tb;
     static long field_Jb;
     static boolean field_Nb;
     private int[] field_Kb;
     private int field_Sb;
-    private ci field_Hb;
+    private LobbyWidget field_Hb;
     private int field_Fb;
     private int field_Ib;
     private RgbSprite[] field_Ob;
@@ -30,7 +30,7 @@ final class cf extends ci {
 
     final boolean l(int param0) {
         if (param0 != 3) {
-          cf.createAccountSuccessResult(55, true);
+          LobbyContextMenu.createAccountSuccessResult(55, true);
         }
         if (this.field_Pb != -2) {
           return false;
@@ -46,7 +46,7 @@ final class cf extends ci {
         int var6 = 0;
         int var11 = 0;
         int stackIn_4_0 = 0;
-        ci stackIn_6_0 = null;
+        LobbyWidget stackIn_6_0 = null;
         int stackIn_6_1 = 0;
         int stackIn_7_2 = 0;
         Object stackIn_32_0 = null;
@@ -58,17 +58,17 @@ final class cf extends ci {
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
-        ci var7 = null;
+        LobbyWidget var7 = null;
         int var7_int = 0;
         int var8 = 0;
-        ci var8_ref_ci = null;
+        LobbyWidget var8_ref_ci = null;
         tl var9 = null;
         int var9_int = 0;
         tl var10 = null;
         int var10_int = 0;
         int var12 = 0;
         int var13 = 0;
-        ci var14 = null;
+        LobbyWidget var14 = null;
         int var15 = 0;
         var13 = Chess.field_G;
         try {
@@ -82,15 +82,15 @@ final class cf extends ci {
           ByteStorage.a(stackIn_4_0, true);
           qa.field_f.a(ModalDialogHost.field_T.field_M, 0, 0, -2 + (-40 + ModalDialogHost.field_T.field_pb), true);
           PasswordLoginCredentials.field_j.a(0, ChessScreenTransitionSupport.field_d.field_M, -2147483648, SoundCache.field_g, 0);
-          stackIn_6_0 = ln.field_vc;
+          stackIn_6_0 = LobbyTableRow.field_vc;
           stackIn_6_1 = 0;
           if (bo.field_c) {
             stackIn_7_2 = sc.field_e + 44;
           } else {
             stackIn_7_2 = 0;
           }
-          ((ci) (Object) stackIn_6_0).a(stackIn_6_1, -stackIn_7_2 + ChessScreenTransitionSupport.field_d.field_M, -2147483648, 18, SoundCache.field_g + 2);
-          nb.field_Ib.a(-2 + (ChessScreenTransitionSupport.field_d.field_M - sc.field_e - 40), 42 + sc.field_e, -2147483648, 18, 2 + SoundCache.field_g);
+          ((LobbyWidget) (Object) stackIn_6_0).a(stackIn_6_1, -stackIn_7_2 + ChessScreenTransitionSupport.field_d.field_M, -2147483648, 18, SoundCache.field_g + 2);
+          ScrollableLobbyPanel.field_Ib.a(-2 + (ChessScreenTransitionSupport.field_d.field_M - sc.field_e - 40), 42 + sc.field_e, -2147483648, 18, 2 + SoundCache.field_g);
           RichTextWidget.field_S.a(2, -20 + (ChessScreenTransitionSupport.field_d.field_pb - SoundCache.field_g) - 2, 20 + (SoundCache.field_g + 2), -3, sc.field_e, 0, ChessScreenTransitionSupport.field_d.field_M);
           sc.field_d.a(0, ModalDialogHost.field_T.field_M, -2147483648, 40, ModalDialogHost.field_T.field_pb - 40);
           sc.field_f.a(0, BirthDateValidator.field_k.field_M, -2147483648, 30, 0);
@@ -215,13 +215,13 @@ final class cf extends ci {
     }
 
     final static void a(int param0, byte param1) {
-        ve.f((byte) -76);
+        ContactListRow.pollAccountDialogAction((byte) -76);
         if (param1 >= -77) {
           field_Nb = false;
         }
     }
 
-    final int a(boolean param0, int param1) {
+    final int pollContextMenuAction(boolean param0, int param1) {
         int var3 = 0;
         int var4 = Chess.field_G;
         this.a(param0, (byte) 88);
@@ -242,18 +242,18 @@ final class cf extends ci {
         return this.field_Pb;
     }
 
-    cf(cf param0) {
+    LobbyContextMenu(LobbyContextMenu param0) {
         this(param0, param0.field_Ob, param0.field_Hb, param0.field_Qb, param0.field_Ib, param0.field_Rb, param0.field_Mb, param0.field_Eb, param0.field_Fb);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {
         field_Tb = null;
         if (param0 != 5) {
-          cf.clearDeclaredStaticReferences(-58);
+          LobbyContextMenu.clearDeclaredStaticReferences(-58);
         }
     }
 
-    cf(ci param0, RgbSprite[] param1, ci param2, ci param3, int param4, int param5, int param6, int param7, int param8) {
+    LobbyContextMenu(LobbyWidget param0, RgbSprite[] param1, LobbyWidget param2, LobbyWidget param3, int param4, int param5, int param6, int param7, int param8) {
         super(0L, param0);
         this.field_Pb = -2;
         this.field_Kb = new int[256];
@@ -272,16 +272,16 @@ final class cf extends ci {
         }
     }
 
-    final void a(byte param0, String param1, int param2) {
+    final void addContextMenuItem(byte param0, String param1, int param2) {
         try {
-          this.field_Gb[this.field_Sb] = new tl(0L, (ci) null, (ci) null, this.field_Qb, (RgbSprite) null, param1);
+          this.field_Gb[this.field_Sb] = new tl(0L, (LobbyWidget) null, (LobbyWidget) null, this.field_Qb, (RgbSprite) null, param1);
           this.field_Gb[this.field_Sb].field_Q = this.field_Ob;
           this.field_Gb[this.field_Sb].field_w = true;
           this.field_Gb[this.field_Sb].field_cb = 1;
           if (param0 != -12) {
             this.field_Ib = 65;
           }
-          this.a((byte) 127, this.field_Gb[this.field_Sb]);
+          this.addChildWidget((byte) 127, this.field_Gb[this.field_Sb]);
           this.field_Kb[this.field_Sb] = param2;
           this.field_Sb = this.field_Sb + 1;
         } catch (RuntimeException runtimeException) {
@@ -289,7 +289,7 @@ final class cf extends ci {
         }
     }
 
-    final static String a(CharSequence param0, int param1, boolean param2) {
+    final static String getAccountNameCharacterError(CharSequence param0, int param1, boolean param2) {
         String var3 = null;
         int var4 = 0;
         int var5 = 0;
@@ -337,10 +337,10 @@ final class cf extends ci {
         }
     }
 
-    final static void a(int param0, boolean param1, boolean param2) {
+    final static void drawLobbyOverlayBackdrop(int param0, boolean param1, boolean param2) {
         if (param0 <= 69) {
           CharSequence var4 = (CharSequence) null;
-          cf.a((CharSequence) null, -29, false);
+          LobbyContextMenu.getAccountNameCharacterError((CharSequence) null, -29, false);
         }
         if (!param1) {
           SoftwareRasterizer.clearRaster();
@@ -350,16 +350,16 @@ final class cf extends ci {
         ChessBoardRenderer.drawChessOverlayLayers((byte) -31, param1);
     }
 
-    final void a(byte param0, String param1, RgbSprite param2, int param3) {
+    final void addContextMenuItemWithIcon(byte param0, String param1, RgbSprite param2, int param3) {
         try {
-          this.field_Gb[this.field_Sb] = new tl(0L, (ci) null, (ci) null, this.field_Qb, param2, param1);
+          this.field_Gb[this.field_Sb] = new tl(0L, (LobbyWidget) null, (LobbyWidget) null, this.field_Qb, param2, param1);
           this.field_Gb[this.field_Sb].field_Q = this.field_Ob;
           this.field_Gb[this.field_Sb].field_w = true;
           this.field_Gb[this.field_Sb].field_cb = 1;
-          this.a((byte) 127, this.field_Gb[this.field_Sb]);
+          this.addChildWidget((byte) 127, this.field_Gb[this.field_Sb]);
           this.field_Kb[this.field_Sb] = param3;
           if (param0 != -110) {
-            cf.a(-53, (byte) 21);
+            LobbyContextMenu.a(-53, (byte) 21);
           }
           this.field_Sb = this.field_Sb + 1;
         } catch (RuntimeException runtimeException) {
@@ -368,10 +368,10 @@ final class cf extends ci {
     }
 
     final static void b(int param0, int param1, int param2, int param3, int param4) {
-        r.k(param3 + 2949);
+        LobbyPlayerRow.pushRasterTarget(param3 + 2949);
         SoftwareRasterizer.intersectClip(param4, param2, param1, param0);
         if (param3 != 80) {
-          cf.createAccountSuccessResult(77, false);
+          LobbyContextMenu.createAccountSuccessResult(77, false);
         }
     }
 
@@ -386,9 +386,9 @@ final class cf extends ci {
         int var8Lifetime1;
         var11 = Chess.field_G;
         if (this.field_Sb == 0) {
-          this.field_Gb[this.field_Sb] = new tl(0L, (ci) null, (ci) null, this.field_Hb, (RgbSprite) null, w.field_Gb);
+          this.field_Gb[this.field_Sb] = new tl(0L, (LobbyWidget) null, (LobbyWidget) null, this.field_Hb, (RgbSprite) null, w.field_Gb);
           this.field_Gb[this.field_Sb].field_cb = 1;
-          this.a((byte) 127, this.field_Gb[this.field_Sb]);
+          this.addChildWidget((byte) 127, this.field_Gb[this.field_Sb]);
           this.field_Kb[this.field_Sb] = -1;
           this.field_Sb = this.field_Sb + 1;
         }

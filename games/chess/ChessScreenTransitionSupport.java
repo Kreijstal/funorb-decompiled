@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class ChessScreenTransitionSupport {
-    static ci field_d;
+    static LobbyWidget field_d;
     static String field_a;
     static NineSlicePanelSprites field_c;
     static String field_b;

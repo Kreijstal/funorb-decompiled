@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dh {
+final class LobbyContextMenuController {
     private int field_a;
     private String field_f;
-    cf field_b;
+    LobbyContextMenu field_b;
     static String field_g;
     int field_d;
     private int[] field_e;
     private long field_j;
     String field_i;
-    ci field_k;
+    LobbyWidget field_k;
     static String field_h;
     static int field_c;
 
@@ -77,13 +77,13 @@ final class dh {
     }
 
     final void a(int param0, boolean param1) {
-        r var4;
+        LobbyPlayerRow var4;
         String var5;
         int var6;
-        r var7;
-        r var8;
-        r var9;
-        r var4Lifetime1;
+        LobbyPlayerRow var7;
+        LobbyPlayerRow var8;
+        LobbyPlayerRow var9;
+        LobbyPlayerRow var4Lifetime1;
         var6 = Chess.field_G;
         if (param0 != 0) {
           this.field_j = 17L;
@@ -96,16 +96,16 @@ final class dh {
           if (pd.field_Rb == null) {
             return;
           }
-          if (ci.f(-52)) {
-            var9 = ug.a((byte) -86, this.field_j);
+          if (LobbyWidget.f(-52)) {
+            var9 = LoginCredentialType.findLobbyPlayerById((byte) -86, this.field_j);
             var4 = MusicPatchPcmStream.a(134217727, this.field_j);
-            var5 = this.a(28);
+            var5 = this.getTargetDisplayName(28);
             if (var4 != null) {
               if (pd.field_Rb.field_Vb &&
                 pd.field_Rb.field_pc < 0) {
                 return;
               }
-              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(am.field_b, new String[]{var5}, (byte) -124), 1);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(am.field_b, new String[]{var5}, (byte) -124), 1);
               return;
             }
             if (var9 != null &&
@@ -114,16 +114,16 @@ final class dh {
                 return;
               }
               if (var9.field_ac) {
-                this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(sh.field_a, new String[]{var5}, (byte) -92), 1);
+                this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(sh.field_a, new String[]{var5}, (byte) -92), 1);
               } else {
                 if (!param1) {
-                  this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
+                  this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
                 } else {
                   if (!var9.field_Qb) {
-                    this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
+                    this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
                   } else {
-                    this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(TextLayout.field_c, new String[]{var5}, (byte) -127), 0);
-                    this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(w.field_Fb, new String[]{var5}, (byte) -81), 1);
+                    this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(TextLayout.field_c, new String[]{var5}, (byte) -127), 0);
+                    this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(w.field_Fb, new String[]{var5}, (byte) -81), 1);
                   }
                 }
               }
@@ -141,19 +141,19 @@ final class dh {
         if (pd.field_Rb == null) {
           return;
         }
-        if (!ci.f(-52)) {
+        if (!LobbyWidget.f(-52)) {
           return;
         }
-        var8 = ug.a((byte) -86, this.field_j);
+        var8 = LoginCredentialType.findLobbyPlayerById((byte) -86, this.field_j);
         var7 = var8;
         var4Lifetime1 = MusicPatchPcmStream.a(134217727, this.field_j);
-        var5 = this.a(28);
+        var5 = this.getTargetDisplayName(28);
         if (var4Lifetime1 != null) {
           if (pd.field_Rb.field_Vb &&
             pd.field_Rb.field_pc < 0) {
             return;
           }
-          this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(am.field_b, new String[]{var5}, (byte) -124), 1);
+          this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(am.field_b, new String[]{var5}, (byte) -124), 1);
           return;
         }
         if (var8 == null) {
@@ -166,16 +166,16 @@ final class dh {
           return;
         }
         if (var8.field_ac) {
-          this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(sh.field_a, new String[]{var5}, (byte) -92), 1);
+          this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(sh.field_a, new String[]{var5}, (byte) -92), 1);
         } else {
           if (!param1) {
-            this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
+            this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
           } else {
             if (!var8.field_Qb) {
-              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
             } else {
-              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(TextLayout.field_c, new String[]{var5}, (byte) -127), 0);
-              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(w.field_Fb, new String[]{var5}, (byte) -81), 1);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(TextLayout.field_c, new String[]{var5}, (byte) -127), 0);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(w.field_Fb, new String[]{var5}, (byte) -81), 1);
             }
           }
         }
@@ -191,7 +191,7 @@ final class dh {
         }
     }
 
-    private final boolean d(int param0, int param1, int param2) {
+    private final boolean handleChatContextAction(int param0, int param1, int param2) {
         int var5;
         var5 = Chess.field_G;
         if (param1 <= 63) {
@@ -232,7 +232,7 @@ final class dh {
         return true;
     }
 
-    final void a(int param0, ld param1) {
+    final void addChatVisibilityMenuItems(int param0, LobbyChatMessage param1) {
         if (param1.field_d) {
           return;
         }
@@ -240,22 +240,22 @@ final class dh {
           this.field_a = param1.field_k;
           if (0 == param1.field_k) {
             if (sg.field_d == 0) {
-              this.field_b.a((byte) -12, MusicPatchEnvelope.field_m, 12);
+              this.field_b.addContextMenuItem((byte) -12, MusicPatchEnvelope.field_m, 12);
             }
-            this.field_b.a((byte) -12, ArchiveProvider.field_e, 13);
+            this.field_b.addContextMenuItem((byte) -12, ArchiveProvider.field_e, 13);
           }
           int var3_int = -49 % ((param0 - 3) / 36);
           if (param1.field_k == 1) {
             if (GuestPlayConfirmationForm.field_Q == 0) {
-              this.field_b.a((byte) -12, BitPacketBuffer.field_v, 12);
+              this.field_b.addContextMenuItem((byte) -12, BitPacketBuffer.field_v, 12);
             }
-            this.field_b.a((byte) -12, ChessMatchSession.field_i, 13);
+            this.field_b.addContextMenuItem((byte) -12, ChessMatchSession.field_i, 13);
           }
           if (param1.field_k == 2) {
             if (v.field_d == 0) {
-              this.field_b.a((byte) -12, LoginPanel.field_X, 12);
+              this.field_b.addContextMenuItem((byte) -12, LoginPanel.field_X, 12);
             }
-            this.field_b.a((byte) -12, in.field_e, 13);
+            this.field_b.addContextMenuItem((byte) -12, in.field_e, 13);
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "dh.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -296,51 +296,51 @@ final class dh {
         RuntimeException decompiledCaughtException = null;
         String var4 = null;
         RuntimeException var4_ref = null;
-        ve var5 = null;
+        ContactListRow var5 = null;
         int var6 = 0;
         PacketBuffer var7 = null;
         String var8 = null;
         try {
           if (this.field_i != null && (~this.field_j != ~NetworkGameClient.field_t ||
-            param2 == 2) && ld.field_g == 2) {
-            var8 = this.a(param0 + 106);
+            param2 == 2) && LobbyChatMessage.field_g == 2) {
+            var8 = this.getTargetDisplayName(param0 + 106);
             var4 = var8;
-            var5 = ProxySocketConnector.a(param0 - 18, this.field_i);
+            var5 = ProxySocketConnector.findFriendByName(param0 - 18, this.field_i);
             var6 = va.a(this.field_i, -19554) ? 1 : 0;
             if (var5 == null &&
               var6 == 0) {
-              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(jl.field_a, new String[]{var8}, (byte) -71), 4);
-              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(bb.field_c, new String[]{var8}, (byte) -62), 6);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(jl.field_a, new String[]{var8}, (byte) -71), 4);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(bb.field_c, new String[]{var8}, (byte) -62), 6);
               if (param1 != null &&
                 param2 != 2 &&
                 !qf.field_b) {
                 this.field_e = param1;
-                this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ci.field_x, new String[]{var8}, (byte) -93), 19);
+                this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyWidget.field_x, new String[]{var8}, (byte) -93), 19);
               }
             }
             if (var5 != null) {
               if (!am.a(false, this.field_i) &&
                 !qf.field_b) {
                 if (!NanoFrameTimer.field_o) {
-                  this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(bc.field_c, new String[]{var8}, (byte) -57), 8);
+                  this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(bc.field_c, new String[]{var8}, (byte) -57), 8);
                 }
-                this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(nd.field_b, new String[]{var8}, (byte) -89), 18);
+                this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(nd.field_b, new String[]{var8}, (byte) -89), 18);
                 if (param1 != null) {
                   this.field_e = param1;
-                  this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ci.field_x, new String[]{var8}, (byte) -62), 19);
+                  this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyWidget.field_x, new String[]{var8}, (byte) -62), 19);
                 }
               }
-              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ChessMatchSession.field_h, new String[]{var8}, (byte) -100), 5);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ChessMatchSession.field_h, new String[]{var8}, (byte) -100), 5);
             }
             if (var6 != 0) {
-              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(tb.field_b, new String[]{var8}, (byte) -119), 7);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(tb.field_b, new String[]{var8}, (byte) -119), 7);
             }
           }
           if (param0 == 17) {
             return;
           }
           var7 = (PacketBuffer) null;
-          dh.a(29, -33, -123, 35, (PacketBuffer) null);
+          LobbyContextMenuController.a(29, -33, -123, 35, (PacketBuffer) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -360,27 +360,27 @@ final class dh {
         boolean discarded$3 = false;
         boolean discarded$4 = false;
         boolean discarded$5 = false;
-        int var6 = this.field_b.a(param1, -19);
+        int var6 = this.field_b.pollContextMenuAction(param1, -19);
         if (var6 == -2) {
           return false;
         }
         boolean discarded$2 = this.a(5069, var6, param0);
         if (param4 == -11) {
           discarded$3 = this.a(false, var6, param2);
-          discarded$4 = this.d(var6, param4 + 120, param2);
+          discarded$4 = this.handleChatContextAction(var6, param4 + 120, param2);
           discarded$5 = this.b(param3, var6, 13563);
           return true;
         }
         j var7 = (j) null;
-        dh.a(113, (j) null);
+        LobbyContextMenuController.a(113, (j) null);
         boolean discarded$6 = this.a(false, var6, param2);
-        boolean discarded$7 = this.d(var6, param4 + 120, param2);
+        boolean discarded$7 = this.handleChatContextAction(var6, param4 + 120, param2);
         boolean discarded$8 = this.b(param3, var6, 13563);
         return true;
     }
 
     final void b(byte param0) {
-        ln var5 = null;
+        LobbyTableRow var5 = null;
         String var3 = null;
         int var4 = Chess.field_G;
         if (param0 >= -67) {
@@ -393,8 +393,8 @@ final class dh {
           }
           var3 = var5.field_Gb;
           if (var5.field_dc) {
-            this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(sj.field_p, new String[]{var3}, (byte) -76), 2);
-            this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(NanoFrameTimer.field_p, new String[]{var3}, (byte) -101), 3);
+            this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(sj.field_p, new String[]{var3}, (byte) -76), 2);
+            this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(NanoFrameTimer.field_p, new String[]{var3}, (byte) -101), 3);
             return;
           }
           if (!var5.field_Pb) {
@@ -402,43 +402,43 @@ final class dh {
               if (!var5.field_Tb) {
                 return;
               }
-              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
               return;
             }
             if (!var5.field_ac) {
               if (!var5.field_Tb) {
                 return;
               }
-              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
               return;
             }
             if (!var5.field_Vb) {
-              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ki.field_O, new String[]{var3}, (byte) -68), 2);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ki.field_O, new String[]{var3}, (byte) -68), 2);
               if (!var5.field_Tb) {
                 return;
               }
-              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
               return;
             }
             if (var5.field_Pb) {
-              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ki.field_O, new String[]{var3}, (byte) -68), 2);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ki.field_O, new String[]{var3}, (byte) -68), 2);
               if (!var5.field_Tb) {
                 return;
               }
-              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
               return;
             }
             if (!var5.field_Tb) {
               return;
             }
-            this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
+            this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
             return;
           }
-          this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ArchiveIndex.field_d, new String[]{var3}, (byte) -46), 2);
+          this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ArchiveIndex.field_d, new String[]{var3}, (byte) -46), 2);
           if (!var5.field_Tb) {
             return;
           }
-          this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
+          this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
           return;
         }
     }
@@ -470,7 +470,7 @@ final class dh {
           if (param0 > 61) {
             return;
           }
-          dh.clearStaticReferences((byte) 5);
+          LobbyContextMenuController.clearStaticReferences((byte) 5);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -501,29 +501,29 @@ final class dh {
         if (param0 < -6) {
           if (this.field_i != null &&
             this.field_j != NetworkGameClient.field_t) {
-            var4 = this.a(72);
+            var4 = this.getTargetDisplayName(72);
             var2 = var4;
-            this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(oh.field_c, new String[]{var4}, (byte) -127), 17);
+            this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(oh.field_c, new String[]{var4}, (byte) -127), 17);
           }
           return;
         }
         j var3 = (j) null;
-        dh.a(57, (j) null);
+        LobbyContextMenuController.a(57, (j) null);
         if (this.field_i != null &&
           this.field_j != NetworkGameClient.field_t) {
-          var4 = this.a(72);
+          var4 = this.getTargetDisplayName(72);
           var2Lifetime1 = var4;
-          this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(oh.field_c, new String[]{var4}, (byte) -127), 17);
+          this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(oh.field_c, new String[]{var4}, (byte) -127), 17);
         }
     }
 
     private final static void c(int param0, int param1, int param2) {
-        ln var6 = null;
-        ln var7 = null;
+        LobbyTableRow var6 = null;
+        LobbyTableRow var7 = null;
         BitPacketBuffer var4 = null;
         BitPacketBuffer var4Lifetime1;
         if (param2 != SecondaryNodeDeque.field_g) {
-          var6 = (ln) (ClientContextException.field_f.get((long)SecondaryNodeDeque.field_g, 3000));
+          var6 = (LobbyTableRow) (ClientContextException.field_f.get((long)SecondaryNodeDeque.field_g, 3000));
           var7 = var6;
           SecondaryNodeDeque.field_g = param2;
           if (var7 != null) {
@@ -582,11 +582,11 @@ final class dh {
             return true;
           }
           if (param1 == 15) {
-            dh.c(114, param2, this.field_d);
+            LobbyContextMenuController.c(114, param2, this.field_d);
             return true;
           }
           if (16 == param1) {
-            dh.c(113, param2, 0);
+            LobbyContextMenuController.c(113, param2, 0);
             return true;
           }
           return false;
@@ -631,7 +631,7 @@ final class dh {
           return true;
         }
         if (5 == param1) {
-          var9 = ArchiveRequest.a(param2, 21250, this.field_i);
+          var9 = ArchiveRequest.removeFriendByName(param2, 21250, this.field_i);
           if (var9 != null) {
             var5Lifetime1 = (String) null;
             BufferedRandomAccessFile.a(this.field_i, (String) null, 2, 0, var9, false);
@@ -657,7 +657,7 @@ final class dh {
         return true;
     }
 
-    private final String a(int param0) {
+    private final String getTargetDisplayName(int param0) {
         String var2 = null;
         String var2Lifetime1;
         if (param0 > 17) {
@@ -693,9 +693,9 @@ final class dh {
         ViewportSizingController.field_n = true;
     }
 
-    dh(ci param0, long param1, String param2, String param3, int param4, int param5, int[] param6) {
+    LobbyContextMenuController(LobbyWidget param0, long param1, String param2, String param3, int param4, int param5, int[] param6) {
         try {
-          this.field_b = new cf(bd.field_a);
+          this.field_b = new LobbyContextMenu(bd.field_a);
           this.field_j = param1;
           this.field_a = param5;
           param0.field_gb = true;

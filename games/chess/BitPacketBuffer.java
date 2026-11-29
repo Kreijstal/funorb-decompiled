@@ -118,13 +118,13 @@ final class BitPacketBuffer extends PacketBuffer {
         }
     }
 
-    final static dm createLoginRequest(boolean param0, String param1, String param2, boolean param3) {
+    final static LoginCredentials createLoginRequest(boolean param0, String param1, String param2, boolean param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         CharSequence var7 = null;
-        dm stackIn_5_0 = null;
-        dm stackIn_7_0 = null;
+        LoginCredentials stackIn_5_0 = null;
+        LoginCredentials stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -141,10 +141,10 @@ final class BitPacketBuffer extends PacketBuffer {
             var6 = param2;
           }
           if (param3) {
-            stackIn_7_0 = DualLinkNode.a(param0, param1, (byte) 36, (String) (var6), var4_long);
+            stackIn_7_0 = DualLinkNode.createLoginCredentials(param0, param1, (byte) 36, (String) (var6), var4_long);
             return stackIn_7_0;
           }
-          stackIn_5_0 = (dm) null;
+          stackIn_5_0 = (LoginCredentials) null;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

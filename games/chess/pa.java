@@ -6,7 +6,7 @@ final class pa extends IntrusiveNode {
     static String field_n;
     static int[] field_o;
     static String[] field_l;
-    static ci field_m;
+    static LobbyWidget field_m;
     static String[] field_j;
     int field_p;
     int[] field_q;

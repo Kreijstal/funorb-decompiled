@@ -4,7 +4,7 @@
 import java.util.*;
 
 class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
-    static ci field_G;
+    static LobbyWidget field_G;
     static boolean field_D;
     static String field_H;
     static String field_F;

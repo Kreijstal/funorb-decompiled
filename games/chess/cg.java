@@ -96,7 +96,7 @@ final class cg {
           TextLineMetrics.field_g = param2;
           var11 = param1;
           if (!param3) {
-            stackIn_4_0 = ph.field_m;
+            stackIn_4_0 = EncodedNameLoginCredentials.field_m;
           } else {
             stackIn_4_0 = ChessScreenController.field_a;
           }
@@ -163,7 +163,7 @@ final class cg {
           for (var8Lifetime2 = 0; var8Lifetime2 < bd.field_e.length; var8Lifetime2++) {
             stackIn_38_0 = bd.field_d;
             if (PasswordLoginCredentials.field_l[var8Lifetime2] >= 0) {
-              stackIn_39_1 = ug.field_a;
+              stackIn_39_1 = LoginCredentialType.field_a;
             } else {
               stackIn_39_1 = MusicPatchNode.field_r;
             }

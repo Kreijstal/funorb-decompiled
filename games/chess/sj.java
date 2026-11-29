@@ -7,7 +7,7 @@ final class sj implements WidgetRenderer {
     static int field_n;
     static String field_f;
     static String field_t;
-    static ci field_k;
+    static LobbyWidget field_k;
     static String field_c;
     private BitmapFont field_l;
     static String[] field_e;
@@ -77,7 +77,7 @@ final class sj implements WidgetRenderer {
         }
     }
 
-    final static ci a(byte param0) {
+    final static LobbyWidget a(byte param0) {
         if (param0 != -57) {
           ChessMatchStatsSubmission var2 = (ChessMatchStatsSubmission) null;
           sj.a(50, 74, (ChessMatchStatsSubmission) null);

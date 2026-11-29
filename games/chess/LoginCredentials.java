@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class dm {
+abstract class LoginCredentials {
     static hg field_c;
     static String field_a;
     static PlatformTask field_b;
 
-    abstract ug b(byte param0);
+    abstract LoginCredentialType getCredentialType(byte param0);
 
     static int bitwiseXor(int param0, int param1) {
         return param0 ^ param1;
@@ -82,7 +82,7 @@ abstract class dm {
         }
     }
 
-    abstract void a(PacketBuffer param0, byte param1);
+    abstract void writeCredentials(PacketBuffer param0, byte param1);
 
     final static void a(BitmapFont param0, ResourceArchive param1, int param2) {
         int var8 = 0;
@@ -105,7 +105,7 @@ abstract class dm {
         var9 = Chess.field_G;
         try {
           var3_int = RichTextWidget.field_V;
-          rh.field_c = new ci(0L, (ci) null);
+          rh.field_c = new LobbyWidget(0L, (LobbyWidget) null);
           if (param1 == null) {
             var10 = (Throwable) null;
             fg.a((Throwable) null, (byte) -77, "QC1");
@@ -121,7 +121,7 @@ abstract class dm {
             fg.a((Throwable) null, (byte) -77, "QC2");
             return;
           }
-          dh.a(121, var4);
+          LobbyContextMenuController.a(121, var4);
           var12 = (BitmapFont) null;
           AwtRasterBuffer.field_g = AccountServiceResult.a(1513239, 65793, 2245737, 65793, 0, 5138823, (BitmapFont) null, 4020342, 65793, (byte) 116, param2, 8947848, 1127256);
           wk.field_c = AccountServiceResult.a(0, 0, 0, 0, 16764006, 0, param0, 0, 0, (byte) -95, 0, 0, 0);

@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ln extends ci {
-    ci field_gc;
+final class LobbyTableRow extends LobbyWidget {
+    LobbyWidget field_gc;
     long field_Fb;
-    ci field_Ib;
+    LobbyWidget field_Ib;
     int field_Mb;
-    ci field_fc;
-    ci field_Nb;
+    LobbyWidget field_fc;
+    LobbyWidget field_Nb;
     int field_ic;
     int field_Xb;
     boolean field_dc;
@@ -15,41 +15,41 @@ final class ln extends ci {
     boolean field_Vb;
     long field_Jb;
     boolean field_Yb;
-    ci field_Qb;
-    ci field_uc;
-    ci field_Lb;
+    LobbyWidget field_Qb;
+    LobbyWidget field_uc;
+    LobbyWidget field_Lb;
     int field_Hb;
-    ci field_nc;
+    LobbyWidget field_nc;
     int field_jc;
-    ci field_Sb;
+    LobbyWidget field_Sb;
     int field_hc;
     static int field_rc;
     boolean field_Tb;
-    ci field_tc;
-    static ci field_cc;
-    ci[] field_Ob;
+    LobbyWidget field_tc;
+    static LobbyWidget field_cc;
+    LobbyWidget[] field_Ob;
     boolean field_lc;
-    static ci field_vc;
-    ci field_Rb;
+    static LobbyWidget field_vc;
+    LobbyWidget field_Rb;
     static String field_bc;
     static String[][] field_qc;
-    ci field_mc;
+    LobbyWidget field_mc;
     String field_Gb;
     int field_Ub;
     static int field_oc;
     boolean field_Pb;
-    ci field_Zb;
+    LobbyWidget field_Zb;
     String[] field_ec;
     boolean field_ac;
-    ci field_Wb;
-    ci field_kc;
+    LobbyWidget field_Wb;
+    LobbyWidget field_kc;
     int field_pc;
     static boolean field_Kb;
-    ci field_Eb;
+    LobbyWidget field_Eb;
 
     final static hg[] l(int param0) {
         if (param0 == 2) {
-          return new hg[]{ej.field_c, ig.field_d, RichTextLayout.field_g, ka.field_j, an.field_b, ByteArrayPoolSupport.field_g, wg.field_r, me.field_b, SocketArchiveNetworkClient.field_v, UiWidget.field_m, ag.field_g, nj.field_v, ArchiveProvider.field_a, dm.field_c};
+          return new hg[]{ej.field_c, ig.field_d, RichTextLayout.field_g, ka.field_j, an.field_b, ByteArrayPoolSupport.field_g, wg.field_r, me.field_b, SocketArchiveNetworkClient.field_v, UiWidget.field_m, ag.field_g, nj.field_v, ArchiveProvider.field_a, LoginCredentials.field_c};
         }
         return (hg[]) null;
     }
@@ -69,17 +69,17 @@ final class ln extends ci {
           field_bc = null;
           return;
         }
-        field_cc = (ci) null;
+        field_cc = (LobbyWidget) null;
         field_qc = (String[][]) null;
         field_bc = null;
     }
 
-    ln(int param0) {
-        super(0L, (ci) null);
+    LobbyTableRow(int param0) {
+        super(0L, (LobbyWidget) null);
         this.field_sc = new byte[param0];
     }
 
-    final boolean a(int param0, ln param1) {
+    final boolean a(int param0, LobbyTableRow param1) {
         int stackIn_9_0 = 0;
         int stackIn_15_0 = 0;
         int stackIn_18_0 = 0;
@@ -185,7 +185,7 @@ final class ln extends ci {
 
     final static void f(byte param0) {
         if (param0 != -74) {
-          ln.clearDeclaredStaticReferences(-24);
+          LobbyTableRow.clearDeclaredStaticReferences(-24);
           bo.setAppletStartupMarker(ArrayWidgetContainer.i(81), (byte) -12);
           return;
         }
@@ -196,7 +196,7 @@ final class ln extends ci {
         if (param0 == -23901) {
           return !this.isSecondaryLinked(-4) ? true : false;
         }
-        this.field_gc = (ci) null;
+        this.field_gc = (LobbyWidget) null;
         return !this.isSecondaryLinked(-4) ? true : false;
     }
 

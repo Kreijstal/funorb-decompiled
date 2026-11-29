@@ -1,31 +1,31 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ok extends ci {
+final class ok extends LobbyWidget {
     static cd[] field_Ib;
-    ci field_Fb;
-    ci field_Hb;
+    LobbyWidget field_Fb;
+    LobbyWidget field_Hb;
     static sa field_Ob;
-    ci field_Mb;
+    LobbyWidget field_Mb;
     static boolean[] field_Jb;
     static boolean[] field_Lb;
     static String field_Gb;
     static String field_Eb;
     static String field_Nb;
-    nb field_Kb;
+    ScrollableLobbyPanel field_Kb;
 
-    ok(long param0, ci param1, ci param2, pd param3, ci param4, String param5, String param6) {
+    ok(long param0, LobbyWidget param1, LobbyWidget param2, pd param3, LobbyWidget param4, String param5, String param6) {
         super(param0, param1);
         try {
-          this.field_Fb = new ci(0L, (ci) null);
-          this.field_Kb = new nb(0L, this.field_Fb, param2, param3);
-          this.field_Hb = new ci(0L, param4);
-          this.field_Mb = new ci(0L, param4);
+          this.field_Fb = new LobbyWidget(0L, (LobbyWidget) null);
+          this.field_Kb = new ScrollableLobbyPanel(0L, this.field_Fb, param2, param3);
+          this.field_Hb = new LobbyWidget(0L, param4);
+          this.field_Mb = new LobbyWidget(0L, param4);
           this.field_Hb.field_db = param5;
           this.field_Mb.field_db = param6;
-          this.a((byte) 127, this.field_Kb);
-          this.a((byte) 123, this.field_Hb);
-          this.a((byte) 127, this.field_Mb);
+          this.addChildWidget((byte) 127, this.field_Kb);
+          this.addChildWidget((byte) 123, this.field_Hb);
+          this.addChildWidget((byte) 127, this.field_Mb);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "ok.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
@@ -58,7 +58,7 @@ final class ok extends ci {
         this.field_V = param2;
         this.a(param1, param6, param5, 0);
         if (param4 != 28267) {
-          this.field_Mb = (ci) null;
+          this.field_Mb = (LobbyWidget) null;
         }
     }
 

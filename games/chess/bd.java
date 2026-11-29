@@ -5,7 +5,7 @@ final class bd {
     static String[] field_e;
     static String field_c;
     static SoftwareModelMesh field_b;
-    static cf field_a;
+    static LobbyContextMenu field_a;
     static int field_d;
     private static String field_z;
 

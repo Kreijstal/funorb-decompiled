@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ug {
+final class LoginCredentialType {
     int field_c;
     static int field_a;
     static int field_b;
@@ -21,11 +21,11 @@ final class ug {
 
     final static void b(boolean param0) {
         if (param0) {
-          ug.a(-48);
+          LoginCredentialType.a(-48);
         }
     }
 
-    ug(int param0) {
+    LoginCredentialType(int param0) {
         this.field_c = param0;
     }
 
@@ -36,12 +36,12 @@ final class ug {
         return in.field_a;
     }
 
-    final static r a(byte param0, long param1) {
+    final static LobbyPlayerRow findLobbyPlayerById(byte param0, long param1) {
         if (param0 <= -75) {
-          return (r) (d.field_Mb.get(param1, 3000));
+          return (LobbyPlayerRow) (d.field_Mb.get(param1, 3000));
         }
-        ug.a((byte) -33, -47L);
-        return (r) (d.field_Mb.get(param1, 3000));
+        LoginCredentialType.findLobbyPlayerById((byte) -33, -47L);
+        return (LobbyPlayerRow) (d.field_Mb.get(param1, 3000));
     }
 
     static {

@@ -6,7 +6,7 @@ final class qj {
     private IntrusiveNode field_c;
     private IntrusiveDeque field_b;
     static String field_g;
-    static ci field_e;
+    static LobbyWidget field_e;
     static String field_a;
     static boolean field_d;
     static String field_h;
@@ -129,7 +129,7 @@ final class qj {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 != 108) {
-            field_e = (ci) null;
+            field_e = (LobbyWidget) null;
           }
           if (EmailFormatValidator.a(param1, param0, param3, (byte) 83)) {
             return ChessMatchState.decodeRgbSpriteArray((byte) -109);

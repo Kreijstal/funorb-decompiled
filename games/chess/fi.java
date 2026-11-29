@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class fi {
-    static ci field_b;
+    static LobbyWidget field_b;
     static int[] field_c;
     static long[] field_d;
     static boolean field_a;
@@ -15,12 +15,12 @@ final class fi {
         if (param0 == 6) {
           return;
         }
-        field_b = (ci) null;
+        field_b = (LobbyWidget) null;
     }
 
     final static void a(int param0) {
         if (param0 != -393711775) {
-          field_b = (ci) null;
+          field_b = (LobbyWidget) null;
           if (pi.field_d != null) {
             if (null != pi.field_d.field_k) {
               pi.field_d.field_k.field_gb = false;
@@ -83,7 +83,7 @@ final class fi {
         field_c = null;
         field_d = null;
         if (param0 < 123) {
-          field_b = (ci) null;
+          field_b = (LobbyWidget) null;
         }
     }
 

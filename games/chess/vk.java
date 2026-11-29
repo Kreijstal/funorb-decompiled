@@ -7,7 +7,7 @@ final class vk {
     static String field_c;
     static byte[][] field_d;
     static String field_h;
-    static ci field_i;
+    static LobbyWidget field_i;
     static RgbSprite field_a;
     static boolean field_e;
     static String field_f;

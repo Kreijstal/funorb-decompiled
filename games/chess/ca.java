@@ -12,7 +12,7 @@ final class ca {
     static String field_e;
     static String field_f;
     static String field_c;
-    static ci field_g;
+    static LobbyWidget field_g;
     static String field_d;
 
     final static void a(int param0, byte param1, int param2, int param3) {
@@ -97,12 +97,12 @@ final class ca {
         }
     }
 
-    final static ve a(boolean param0, int param1, int param2) {
-        nb stackIn_4_0 = null;
+    final static ContactListRow a(boolean param0, int param1, int param2) {
+        ScrollableLobbyPanel stackIn_4_0 = null;
         boolean stackIn_5_1 = false;
-        ci stackIn_46_0 = null;
+        LobbyWidget stackIn_46_0 = null;
         String stackIn_47_1 = null;
-        ci stackIn_50_0 = null;
+        LobbyWidget stackIn_50_0 = null;
         String stackIn_51_1 = null;
         int stackIn_55_0 = 0;
         Object stackIn_104_0 = null;
@@ -112,7 +112,7 @@ final class ca {
         IntrusiveDeque var4 = null;
         Object var5 = null;
         Object var6 = null;
-        ve var7 = null;
+        ContactListRow var7 = null;
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
@@ -122,26 +122,26 @@ final class ca {
         int var14 = 0;
         int var15 = 0;
         String var16 = null;
-        dh var17 = null;
+        LobbyContextMenuController var17 = null;
         String var18 = null;
         int var19 = 0;
-        dh var17Lifetime1;
+        LobbyContextMenuController var17Lifetime1;
         String var18Lifetime1;
         var19 = Chess.field_G;
         try {
           stackIn_4_0 = ValidationStatusWidget.field_bb.field_Kb;
           stackIn_5_1 = (ud.field_d == ValidationStatusWidget.field_bb.field_Kb);
-          var3_int = ((nb) (Object) stackIn_4_0).a(stackIn_5_1, param0, 2, param1 * (SoundCache.field_g + 2) * 3, 2 + SoundCache.field_g, 0) ? 1 : 0;
+          var3_int = ((ScrollableLobbyPanel) (Object) stackIn_4_0).a(stackIn_5_1, param0, 2, param1 * (SoundCache.field_g + 2) * 3, 2 + SoundCache.field_g, 0) ? 1 : 0;
           var4 = ValidationStatusWidget.field_bb.field_Fb.field_I;
           var5 = null;
           if (param2 > -94) {
             field_c = (String) null;
           }
           boolean decompiledFrameRemainder1 = true;
-          if (2 != ld.field_g) {
+          if (2 != LobbyChatMessage.field_g) {
             hb.field_a.field_tb = false;
             ChessMoveRecord.field_c.field_db = m.field_c;
-            if (ld.field_g == 1) {
+            if (LobbyChatMessage.field_g == 1) {
               ValidationStatusWidget.field_bb.field_Kb.field_Jb.field_db = ProgressDialog.field_db;
               if (var19 != 0) {
                 ValidationStatusWidget.field_bb.field_Kb.field_Jb.field_db = field_c;
@@ -157,19 +157,19 @@ final class ca {
             ChessMoveRecord.field_c.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(gf.field_g, new String[]{ByteStorage.field_a}, (byte) -59);
             ValidationStatusWidget.field_bb.field_Kb.field_Jb.field_db = null;
             var6 = null;
-            var7 = (ve) (var4.beginBackward(-18110));
+            var7 = (ContactListRow) (var4.beginBackward(-18110));
             while (true) {
               boolean decompiledFrameRemainder0 = true;
               if (var7 != null) {
                 var8 = 0;
                 if (var19 == 0) {
                   if (null == var7.field_I) {
-                    var7.field_Mb = new ci(0L, hg.field_f);
-                    var7.a((byte) 127, var7.field_Mb);
-                    var7.field_Jb = new ci(0L, sk.field_v);
-                    var7.a((byte) 127, var7.field_Jb);
-                    var7.field_Eb = new ci(0L, hg.field_f);
-                    var7.a((byte) 123, var7.field_Eb);
+                    var7.field_Mb = new LobbyWidget(0L, hg.field_f);
+                    var7.addChildWidget((byte) 127, var7.field_Mb);
+                    var7.field_Jb = new LobbyWidget(0L, sk.field_v);
+                    var7.addChildWidget((byte) 127, var7.field_Jb);
+                    var7.field_Eb = new LobbyWidget(0L, hg.field_f);
+                    var7.addChildWidget((byte) 123, var7.field_Eb);
                     var7.field_Jb.field_fb = 2;
                     var7.h(0);
                     var8 = 1;
@@ -233,7 +233,7 @@ final class ca {
                     var7.field_N = var9 - var7.field_pb;
                   }
                   if (var8 != 0) {
-                    ValidationStatusWidget.field_bb.field_Fb.a(true, (ci) (var6), 2, var7);
+                    ValidationStatusWidget.field_bb.field_Fb.a(true, (LobbyWidget) (var6), 2, var7);
                   }
                   if (var7.field_Eb == null ||
                     !var7.field_Eb.field_F) {
@@ -246,11 +246,11 @@ final class ca {
                         if (!NanoFrameTimer.field_o) {
                           var17 = pi.field_d;
                           var18 = MatchingFieldValidator.substituteIndexedPlaceholders(bc.field_c, new String[]{var16}, (byte) -97);
-                          var17.field_b.a((byte) -12, var18, 8);
+                          var17.field_b.addContextMenuItem((byte) -12, var18, 8);
                         }
                         var17Lifetime1 = pi.field_d;
                         var18Lifetime1 = MatchingFieldValidator.substituteIndexedPlaceholders(nd.field_b, new String[]{var16}, (byte) -107);
-                        var17Lifetime1.field_b.a((byte) -12, var18Lifetime1, 18);
+                        var17Lifetime1.field_b.addContextMenuItem((byte) -12, var18Lifetime1, 18);
                       }
                       var5 = var7;
                     } else if (var7.field_Mb.field_F &&
@@ -261,7 +261,7 @@ final class ca {
                     pc.field_Mb = var7.field_Ob;
                   }
                   var6 = var7;
-                  var7 = (ve) (var4.nextBackward((byte) -120));
+                  var7 = (ContactListRow) (var4.nextBackward((byte) -120));
                   continue;
                 }
               } else {
@@ -282,7 +282,7 @@ final class ca {
             }
           }
           stackIn_104_0 = var5;
-          return (ve) (stackIn_104_0);
+          return (ContactListRow) (stackIn_104_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;

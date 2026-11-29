@@ -18,14 +18,14 @@ final class fl extends IntrusiveNode {
     static String field_s;
     static ResourceArchive field_m;
 
-    final static ci c(byte param0) {
+    final static LobbyWidget c(byte param0) {
         if (param0 != 70) {
-          return (ci) null;
+          return (LobbyWidget) null;
         }
         return fg.field_d.field_Fb;
     }
 
-    final static void a(boolean param0) {
+    final static void snapshotPointerInput(boolean param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         var1 = ContentTransitionDialog.field_cb;
@@ -67,7 +67,7 @@ final class fl extends IntrusiveNode {
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!ph.a(param2, (byte) -43, param3, param1, param0)) {
+          if (!EncodedNameLoginCredentials.a(param2, (byte) -43, param3, param1, param0)) {
             return false;
           }
           if (1 == param2) {

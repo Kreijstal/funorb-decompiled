@@ -10,7 +10,7 @@ final class in {
     static boolean field_a;
     static boolean[] field_c;
     static int field_i;
-    static ci field_b;
+    static LobbyWidget field_b;
     static NineSlicePanelSprites field_d;
 
     final static java.awt.Frame a(int param0, int param1, PlatformTaskDispatcher param2, int param3, int param4, int param5) {

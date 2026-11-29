@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-class ci extends ei {
+class LobbyWidget extends LobbyWidgetNode {
     IntrusiveDeque field_I;
     int field_U;
     private boolean field_W;
@@ -55,7 +55,7 @@ class ci extends ei {
     int field_ib;
     int field_mb;
     private int field_Y;
-    static nb field_zb;
+    static ScrollableLobbyPanel field_zb;
     int field_K;
     int field_T;
     boolean field_F;
@@ -66,7 +66,7 @@ class ci extends ei {
     private int field_H;
 
     final void a(int param0, int param1, boolean param2, int param3) {
-        ci var10_ref_ci = null;
+        LobbyWidget var10_ref_ci = null;
         int var9 = 0;
         int var11 = Chess.field_G;
         int var5 = -this.field_V;
@@ -79,11 +79,11 @@ class ci extends ei {
         }
         if (!param2) {
           var9 = 0;
-          var10_ref_ci = (ci) (this.field_I.beginBackward(-18110));
+          var10_ref_ci = (LobbyWidget) (this.field_I.beginBackward(-18110));
           while (var10_ref_ci != null) {
             var10_ref_ci.field_vb = -var10_ref_ci.field_V + var9;
             var9 = var9 + (var10_ref_ci.field_pb - (-var10_ref_ci.field_N - param0));
-            var10_ref_ci = (ci) (this.field_I.nextBackward((byte) -96));
+            var10_ref_ci = (LobbyWidget) (this.field_I.nextBackward((byte) -96));
           }
           var8 = var9 - param0;
         }
@@ -107,7 +107,7 @@ class ci extends ei {
         this.field_N = var8 - var7;
     }
 
-    final void a(ci param0, int param1) {
+    final void a(LobbyWidget param0, int param1) {
         boolean stackIn_83_1 = false;
         RuntimeException stackIn_103_0 = null;
         StringBuilder stackIn_103_1 = null;
@@ -249,7 +249,7 @@ class ci extends ei {
         }
     }
 
-    ci(long param0, ci param1, String param2) {
+    LobbyWidget(long param0, LobbyWidget param1, String param2) {
         this(param0, param1, 0, 0, 0, 0, param2);
     }
 
@@ -268,7 +268,7 @@ class ci extends ei {
         int var22;
         int var23_int;
         String var23;
-        ci var23_ref;
+        LobbyWidget var23_ref;
         int var24;
         int var25;
         String var26;
@@ -427,17 +427,17 @@ class ci extends ei {
           }
         }
         if (this.field_I != null) {
-          var23_ref = (ci) (this.field_I.beginBackward(-18110));
+          var23_ref = (LobbyWidget) (this.field_I.beginBackward(-18110));
           while (var23_ref != null) {
             var23_ref.a(param0, var20 + this.field_wb, this.field_ob, param3, this.field_M, param5, (byte) 76, param7, this.field_pb, param9, this.field_U + var19);
-            var23_ref = (ci) (this.field_I.nextBackward((byte) -110));
+            var23_ref = (LobbyWidget) (this.field_I.nextBackward((byte) -110));
           }
         }
         SoftwareRasterizer.setClip(var12, var13, var14, var15);
     }
 
     final int a(int param0, int param1) {
-        ci var4 = null;
+        LobbyWidget var4 = null;
         int var5 = 0;
         int var4_int = 0;
         int var6 = Chess.field_G;
@@ -460,13 +460,13 @@ class ci extends ei {
           this.field_V = -29;
         }
         if (this.field_I != null) {
-          var4 = (ci) (this.field_I.beginBackward(-18110));
+          var4 = (LobbyWidget) (this.field_I.beginBackward(-18110));
           while (var4 != null) {
             var5 = var4.field_M + var4.field_mb;
             if (var3 < var5) {
               var3 = var5;
             }
-            var4 = (ci) (this.field_I.nextBackward((byte) -109));
+            var4 = (LobbyWidget) (this.field_I.nextBackward((byte) -109));
           }
         }
         return var3;
@@ -486,7 +486,7 @@ class ci extends ei {
         this.field_N = 0;
     }
 
-    final void a(byte param0, ci param1) {
+    final void addChildWidget(byte param0, LobbyWidget param1) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -565,7 +565,7 @@ class ci extends ei {
         }
     }
 
-    ci(long param0, ci param1) {
+    LobbyWidget(long param0, LobbyWidget param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
@@ -616,17 +616,17 @@ class ci extends ei {
     }
 
     final void h(int param0) {
-        ci var4 = null;
+        LobbyWidget var4 = null;
         int var3 = Chess.field_G;
         if (param0 != 0) {
           this.a(true, -11, false, true, -127, false, (byte) -40, true, -4, true, 43);
         }
         if (this.field_I != null) {
-          var4 = (ci) (this.field_I.beginForward(28937));
+          var4 = (LobbyWidget) (this.field_I.beginForward(28937));
           while (var4 != null) {
             var4.field_W = true;
             var4.h(0);
-            var4 = (ci) (this.field_I.nextForward(true));
+            var4 = (LobbyWidget) (this.field_I.nextForward(true));
           }
         }
     }
@@ -644,14 +644,14 @@ class ci extends ei {
         int var10;
         int var11;
         int var12;
-        ci var13;
+        LobbyWidget var13;
         int var14;
         int var7Lifetime1;
         int var7Lifetime2;
         int var7Lifetime3;
         var14 = Chess.field_G;
         if (param5 <= 113) {
-          ci.g(-55);
+          LobbyWidget.g(-55);
         }
         if (this.field_E > 0) {
           var7 = -(-this.field_E >> 2);
@@ -716,10 +716,10 @@ class ci extends ei {
         stackIn_40_1 = (this.field_Db) && (this.field_kb == wh.field_f) && (param1);
         this.field_F = stackIn_40_1;
         if (this.field_I != null) {
-          var13 = (ci) (this.field_I.beginForward(28937));
+          var13 = (LobbyWidget) (this.field_I.beginForward(28937));
           while (var13 != null) {
             var13.a(this.field_U, param1, this.field_M, this.field_wb, this.field_pb, 127);
-            var13 = (ci) (this.field_I.nextForward(true));
+            var13 = (LobbyWidget) (this.field_I.nextForward(true));
           }
         }
         if (var12 != 0) {
@@ -793,7 +793,7 @@ class ci extends ei {
           return;
         }
         String var2 = (String) null;
-        ld.a(MatchingFieldValidator.field_o, (String) null, 0);
+        LobbyChatMessage.a(MatchingFieldValidator.field_o, (String) null, 0);
     }
 
     final static boolean f(int param0) {
@@ -812,7 +812,7 @@ class ci extends ei {
         this.a(0, true, SoftwareRasterizer.field_h, 0, SoftwareRasterizer.field_c, 122);
     }
 
-    protected ci() {
+    protected LobbyWidget() {
         this.field_yb = -2147483648;
         this.field_B = false;
         this.field_ob = false;
@@ -830,7 +830,7 @@ class ci extends ei {
         this.field_tb = true;
     }
 
-    final void a(boolean param0, ci param1, int param2, ci param3) {
+    final void a(boolean param0, LobbyWidget param1, int param2, LobbyWidget param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -870,7 +870,7 @@ class ci extends ei {
         }
     }
 
-    ci(long param0, ci param1, int param2, int param3, int param4, int param5, String param6) {
+    LobbyWidget(long param0, LobbyWidget param1, int param2, int param3, int param4, int param5, String param6) {
         this.field_yb = -2147483648;
         this.field_B = false;
         this.field_ob = false;

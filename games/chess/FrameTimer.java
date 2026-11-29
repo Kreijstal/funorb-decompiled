@@ -5,7 +5,7 @@ abstract class FrameTimer {
     static int field_d;
     static String field_a;
     static int field_c;
-    static ci field_b;
+    static LobbyWidget field_b;
     static int field_e;
     static int field_f;
 
@@ -323,7 +323,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("mu_lobby_name", -122);
                 if (var2 != null) {
-                  ei.field_s = ad.a(-29410, var2);
+                  LobbyWidgetNode.field_s = ad.a(-29410, var2);
                 }
                 var2 = cd.a("mu_lobby_rating", -82);
                 if (var2 != null) {
@@ -843,7 +843,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("privatechat_friend_notlisted", -93);
                 if (null != var2) {
-                  r.field_Fb = ad.a(-29410, var2);
+                  LobbyPlayerRow.field_Fb = ad.a(-29410, var2);
                 }
                 var2 = cd.a("chatviewscrolledup", -119);
                 if (var2 != null) {
@@ -923,7 +923,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("gameopt_playerneeds1ratedgame", -75);
                 if (null != var2) {
-                  ln.field_bc = ad.a(-29410, var2);
+                  LobbyTableRow.field_bc = ad.a(-29410, var2);
                 }
                 var2 = cd.a("gameopt_youneed1ratedgame", -113);
                 if (null != var2) {
@@ -983,7 +983,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("gameopt_inviteplayers_or_trychanging1", -84);
                 if (var2 != null) {
-                  ld.field_j = ad.a(-29410, var2);
+                  LobbyChatMessage.field_j = ad.a(-29410, var2);
                 }
                 var2 = cd.a("gameopt_inviteplayers_or_trychanging2", -96);
                 if (null != var2) {
@@ -1053,7 +1053,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("rule_pillar_1", -102);
                 if (null != var2) {
-                  nb.field_Gb = ad.a(-29410, var2);
+                  ScrollableLobbyPanel.field_Gb = ad.a(-29410, var2);
                 }
                 var2 = cd.a("rule_1_0", -83);
                 if (var2 != null) {
@@ -1381,7 +1381,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("create", -100);
                 if (var2 != null) {
-                  ei.field_r = ad.a(-29410, var2);
+                  LobbyWidgetNode.field_r = ad.a(-29410, var2);
                 }
                 var2 = cd.a("create_pleasechooseapassword", -86);
                 if (var2 != null) {
@@ -1793,11 +1793,11 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("ignorelistfull", -118);
                 if (var2 != null) {
-                  nb.field_Hb = ad.a(-29410, var2);
+                  ScrollableLobbyPanel.field_Hb = ad.a(-29410, var2);
                 }
                 var2 = cd.a("ignorelistdupe", -90);
                 if (null != var2) {
-                  dh.field_g = ad.a(-29410, var2);
+                  LobbyContextMenuController.field_g = ad.a(-29410, var2);
                 }
                 var2 = cd.a("ignorenotfound", -113);
                 if (var2 != null) {
@@ -1853,7 +1853,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("waitingfor_models", -76);
                 if (var2 != null) {
-                  ve.field_Qb = ad.a(-29410, var2);
+                  ContactListRow.field_Qb = ad.a(-29410, var2);
                 }
                 var2 = cd.a("waitingfor_fonts", -113);
                 if (var2 != null) {
@@ -1872,7 +1872,7 @@ abstract class FrameTimer {
                   sk.field_u = ad.a(-29410, var2);
                 }
                 if (param1 >= -27) {
-                  field_b = (ci) null;
+                  field_b = (LobbyWidget) null;
                 }
                 var2 = cd.a("waitingfor_levels", -86);
                 if (var2 != null) {
@@ -1880,7 +1880,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("waitingfor_extradata", -83);
                 if (var2 != null) {
-                  ld.field_a = ad.a(-29410, var2);
+                  LobbyChatMessage.field_a = ad.a(-29410, var2);
                 }
                 var2 = cd.a("waitingfor_languages", -81);
                 if (null != var2) {
@@ -2190,7 +2190,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("continue_spectating", -87);
                 if (null != var2) {
-                  r.field_Zb = ad.a(-29410, var2);
+                  LobbyPlayerRow.field_Zb = ad.a(-29410, var2);
                 }
                 var2 = cd.a("messages", -93);
                 if (null != var2) {
@@ -2554,7 +2554,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("autorespond", -108);
                 if (null != var2) {
-                  ci.field_x = ad.a(-29410, var2);
+                  LobbyWidget.field_x = ad.a(-29410, var2);
                 }
                 var2 = cd.a("quickchat_help", -84);
                 if (var2 != null) {
@@ -2774,7 +2774,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("fs_button_members", -92);
                 if (null != var2) {
-                  ph.field_m = ad.a(-29410, var2);
+                  EncodedNameLoginCredentials.field_m = ad.a(-29410, var2);
                 }
                 var2 = cd.a("fs_unavailable", -90);
                 if (var2 != null) {
@@ -2996,7 +2996,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("discard", -102);
                 if (null != var2) {
-                  dh.field_h = ad.a(-29410, var2);
+                  LobbyContextMenuController.field_h = ad.a(-29410, var2);
                 }
                 var2 = cd.a("mustlogin4,1", -110);
                 if (null != var2) {

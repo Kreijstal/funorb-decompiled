@@ -4,7 +4,7 @@
 final class lg {
     static AccountServiceResult field_a;
     static int field_f;
-    static ci field_c;
+    static LobbyWidget field_c;
     static String field_e;
     static KeyboardInputHandler field_d;
     static ResourceArchive field_b;

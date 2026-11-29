@@ -61,7 +61,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param1.message;
               if (param1.statusCode == 248) {
                 if (!param0) {
-                  ln.f((byte) -74);
+                  LobbyTableRow.f((byte) -74);
                 }
                 var4 = nj.field_z;
                 this.field_Jb = true;

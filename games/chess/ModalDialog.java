@@ -6,11 +6,11 @@ import java.util.*;
 abstract class ModalDialog extends DequeWidgetContainer {
     private ModalDialogHost field_Q;
     static int[] field_L;
-    static dm field_K;
+    static LoginCredentials field_K;
     boolean field_P;
     static IntrusiveDeque field_R;
     private int field_N;
-    static ci field_M;
+    static LobbyWidget field_M;
     static java.util.zip.CRC32 field_O;
 
     abstract void drawDialogBackground(int param0, int param1, int param2);
@@ -29,7 +29,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         int var2Lifetime1;
         int var3Lifetime1;
         if (param0 > -4) {
-          field_M = (ci) null;
+          field_M = (LobbyWidget) null;
           var2 = this.getTargetAlpha(0);
           var3 = var2 - this.field_N;
           if (var3 <= 0) {
@@ -112,7 +112,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         field_R = null;
         field_L = null;
         if (param0 != 888706465) {
-          field_M = (ci) null;
+          field_M = (LobbyWidget) null;
         }
     }
 
@@ -263,7 +263,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         if (param0 == 0) {
           return !this.field_P ? 0 : this == this.field_Q.getTopOpenDialog(-127) ? 256 : 0;
         }
-        field_M = (ci) null;
+        field_M = (LobbyWidget) null;
         return !this.field_P ? 0 : this == this.field_Q.getTopOpenDialog(-127) ? 256 : 0;
     }
 

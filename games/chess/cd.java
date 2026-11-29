@@ -223,7 +223,7 @@ final class cd extends pk {
           var2 = new RgbSprite(param1.getFileByName("final_frame.jpg", 30045, ""), (java.awt.Component) ((Object) DirectByteStorage.field_h));
           var3 = var2.field_w;
           var4 = var2.field_t;
-          r.k(3029);
+          LobbyPlayerRow.pushRasterTarget(3029);
           v.field_i = new RgbSprite(var3, 3 * var4 / 4);
           v.field_i.bindAsRenderTarget();
           if (param0 < 125) {

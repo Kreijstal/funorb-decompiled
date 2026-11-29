@@ -6,7 +6,7 @@ final class NanoFrameTimer extends FrameTimer {
     static FullscreenNoticeType field_k;
     private long field_h;
     private long field_j;
-    static ci field_l;
+    static LobbyWidget field_l;
     static String field_p;
     private int field_n;
     static String field_m;
@@ -85,11 +85,11 @@ final class NanoFrameTimer extends FrameTimer {
         }
     }
 
-    final static void c(int param0) {
+    final static void handleLobbyRosterPacket(int param0) {
         int stackIn_12_0 = 0;
-        r stackIn_18_0 = null;
+        LobbyPlayerRow stackIn_18_0 = null;
         boolean stackIn_19_1 = false;
-        r stackIn_80_0 = null;
+        LobbyPlayerRow stackIn_80_0 = null;
         boolean stackIn_81_1 = false;
         RuntimeException decompiledCaughtException = null;
         BitPacketBuffer var1 = null;
@@ -97,38 +97,38 @@ final class NanoFrameTimer extends FrameTimer {
         int var2 = 0;
         long var3_long = 0L;
         int var3 = 0;
-        r var3_ref_r = null;
+        LobbyPlayerRow var3_ref_r = null;
         int var4 = 0;
-        ln var4_ref_ln = null;
+        LobbyTableRow var4_ref_ln = null;
         int var5 = 0;
-        ln var6 = null;
-        r var7 = null;
+        LobbyTableRow var6 = null;
+        LobbyPlayerRow var7 = null;
         int var8 = 0;
-        r var8_ref_r = null;
+        LobbyPlayerRow var8_ref_r = null;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
-        ln var12 = null;
-        ln var13 = null;
-        ln var14 = null;
-        r var15 = null;
+        LobbyTableRow var12 = null;
+        LobbyTableRow var13 = null;
+        LobbyTableRow var14 = null;
+        LobbyPlayerRow var15 = null;
         Object var16 = null;
         String var17 = null;
-        r var18 = null;
+        LobbyPlayerRow var18 = null;
         String var19 = null;
         String var20 = null;
-        ln var21 = null;
-        r var22 = null;
-        r var23 = null;
+        LobbyTableRow var21 = null;
+        LobbyPlayerRow var22 = null;
+        LobbyPlayerRow var23 = null;
         String var24 = null;
         String var25 = null;
-        r var26 = null;
+        LobbyPlayerRow var26 = null;
         Object var27 = null;
-        ln var27_ref = null;
-        ln var28 = null;
-        r var29 = null;
-        ln var30 = null;
-        r var3_ref_rLifetime1;
+        LobbyTableRow var27_ref = null;
+        LobbyTableRow var28 = null;
+        LobbyPlayerRow var29 = null;
+        LobbyTableRow var30 = null;
+        LobbyPlayerRow var3_ref_rLifetime1;
         long var3_longLifetime1;
         long var3_longLifetime2;
         int var3Lifetime1;
@@ -147,7 +147,7 @@ final class NanoFrameTimer extends FrameTimer {
         try {
           var1 = tk.field_h;
           if (param0 != 17) {
-            NanoFrameTimer.c(1);
+            NanoFrameTimer.handleLobbyRosterPacket(1);
           }
           var2 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(param0 ^ -100);
           if (var2 != 0 &&
@@ -160,16 +160,16 @@ final class NanoFrameTimer extends FrameTimer {
               var20 = ((PacketBuffer) ((Object) var1)).readString(0);
               var17 = ((PacketBuffer) ((Object) var1)).readString(0);
               var19 = ((PacketBuffer) ((Object) var1)).readString(0);
-              var18 = ug.a((byte) -104, var3_long);
+              var18 = LoginCredentialType.findLobbyPlayerById((byte) -104, var3_long);
               var8_ref_r = var18;
               stackIn_12_0 = (var17.equals("")) ? 0 : 1;
               var9 = stackIn_12_0;
               if (var18 == null) {
-                var8_ref_r = new r(var20, var19, var3_long);
+                var8_ref_r = new LobbyPlayerRow(var20, var19, var3_long);
                 d.field_Mb.put(true, var8_ref_r, var3_long);
               } else {
                 if (var9 != 0) {
-                  var18.a(1, var19, var20);
+                  var18.setLobbyPlayerNames(1, var19, var20);
                 }
               }
               var8_ref_r.field_Nb = ud.correctedCurrentTimeMillis(2) - (long)((PacketBuffer) ((Object) var1)).readInt((byte) -112);
@@ -187,7 +187,7 @@ final class NanoFrameTimer extends FrameTimer {
             if (var2 == 6) {
               var3_longLifetime1 = ((PacketBuffer) ((Object) var1)).readLong((byte) -127);
               var5 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-77);
-              var29 = ug.a((byte) -92, var3_longLifetime1);
+              var29 = LoginCredentialType.findLobbyPlayerById((byte) -92, var3_longLifetime1);
               if (var29 != null) {
                 if (var29.field_Qb) {
                   cb.field_f = cb.field_f - 1;
@@ -204,20 +204,20 @@ final class NanoFrameTimer extends FrameTimer {
               return;
             }
             if (var2 == 7) {
-              var15 = (r) (bb.field_d.beginBackward(-18110));
+              var15 = (LobbyPlayerRow) (bb.field_d.beginBackward(-18110));
               while (var15 != null) {
                 var15.unlink(-2193);
                 var15.unlinkSecondary(-1);
-                var15 = (r) (bb.field_d.nextBackward((byte) -122));
+                var15 = (LobbyPlayerRow) (bb.field_d.nextBackward((byte) -122));
               }
               cb.field_f = 0;
               return;
             }
             if (var2 == 8) {
               var3 = ((PacketBuffer) ((Object) var1)).readUnsignedShort(674914976);
-              var4_ref_ln = (ln) (ClientContextException.field_f.get((long)var3, param0 + 2983));
+              var4_ref_ln = (LobbyTableRow) (ClientContextException.field_f.get((long)var3, param0 + 2983));
               if (var4_ref_ln == null) {
-                var4_ref_ln = new ln(qa.field_e);
+                var4_ref_ln = new LobbyTableRow(qa.field_e);
                 ClientContextException.field_f.put(true, var4_ref_ln, (long)var3);
               }
               MidiPcmStream.a(var1, var4_ref_ln, true, param0 ^ 101);
@@ -227,7 +227,7 @@ final class NanoFrameTimer extends FrameTimer {
             if (var2 == 9) {
               var3Lifetime4 = ((PacketBuffer) ((Object) var1)).readUnsignedShort(param0 + 674914959);
               var4 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-96);
-              var12 = (ln) (ClientContextException.field_f.get((long)var3Lifetime4, 3000));
+              var12 = (LobbyTableRow) (ClientContextException.field_f.get((long)var3Lifetime4, 3000));
               var21 = var12;
               if (var12 == null) {
                 return;
@@ -242,11 +242,11 @@ final class NanoFrameTimer extends FrameTimer {
               return;
             }
             if (var2 == 10) {
-              var30 = (ln) (BitPacketBuffer.field_t.beginBackward(param0 ^ -18093));
+              var30 = (LobbyTableRow) (BitPacketBuffer.field_t.beginBackward(param0 ^ -18093));
               while (var30 != null) {
                 var30.unlink(-2193);
                 var30.unlinkSecondary(-1);
-                var30 = (ln) (BitPacketBuffer.field_t.nextBackward((byte) -115));
+                var30 = (LobbyTableRow) (BitPacketBuffer.field_t.nextBackward((byte) -115));
               }
               return;
             }
@@ -255,7 +255,7 @@ final class NanoFrameTimer extends FrameTimer {
               if (var2 == 13) {
                 var3Lifetime5 = ((PacketBuffer) ((Object) var1)).readUnsignedShort(674914976);
                 var4Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-97);
-                var27_ref = (ln) (ClientContextException.field_f.get((long)var3Lifetime5, 3000));
+                var27_ref = (LobbyTableRow) (ClientContextException.field_f.get((long)var3Lifetime5, 3000));
                 if (var27_ref == null) {
                   return;
                 }
@@ -280,7 +280,7 @@ final class NanoFrameTimer extends FrameTimer {
                     var25 = ((PacketBuffer) ((Object) var1)).readString(0);
                     var7 = MusicPatchPcmStream.a(param0 ^ 134217710, var3_longLifetime2);
                     if (var7 == null) {
-                      var7 = new r(var24, var25, var3_longLifetime2);
+                      var7 = new LobbyPlayerRow(var24, var25, var3_longLifetime2);
                       cm.field_v.put(true, var7, var3_longLifetime2);
                       pd.field_Rb.field_Xb = pd.field_Rb.field_Xb + 1;
                     }
@@ -340,7 +340,7 @@ final class NanoFrameTimer extends FrameTimer {
                 }
                 var3_longLifetime2 = ((PacketBuffer) ((Object) var1)).readLong((byte) -84);
                 var5Lifetime1Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-125);
-                var26 = ug.a((byte) -87, var3_longLifetime2);
+                var26 = LoginCredentialType.findLobbyPlayerById((byte) -87, var3_longLifetime2);
                 if (var26 == null) {
                   return;
                 }
@@ -360,7 +360,7 @@ final class NanoFrameTimer extends FrameTimer {
                 return;
               }
               var3_longLifetime2Lifetime1 = ((PacketBuffer) ((Object) var1)).readLong((byte) -74);
-              var22 = ug.a((byte) -107, var3_longLifetime2Lifetime1);
+              var22 = LoginCredentialType.findLobbyPlayerById((byte) -107, var3_longLifetime2Lifetime1);
               if (var22 != null) {
                 if (var2 != 14) {
                   if (!var22.field_Qb) {
@@ -375,7 +375,7 @@ final class NanoFrameTimer extends FrameTimer {
               return;
             }
             var3Lifetime6 = ((PacketBuffer) ((Object) var1)).readUnsignedShort(674914976);
-            var14 = (ln) (ClientContextException.field_f.get((long)var3Lifetime6, 3000));
+            var14 = (LobbyTableRow) (ClientContextException.field_f.get((long)var3Lifetime6, 3000));
             var28 = var14;
             if (var14 != null) {
               if (11 != var2) {
@@ -387,13 +387,13 @@ final class NanoFrameTimer extends FrameTimer {
             }
             return;
           }
-          var3_ref_r = (r) (pd.field_Sb.beginBackward(-18110));
+          var3_ref_r = (LobbyPlayerRow) (pd.field_Sb.beginBackward(-18110));
           while (var3_ref_r != null) {
             var3_ref_r.unlink(-2193);
             var3_ref_r.unlinkSecondary(param0 ^ -18);
-            var3_ref_r = (r) (pd.field_Sb.nextBackward((byte) -107));
+            var3_ref_r = (LobbyPlayerRow) (pd.field_Sb.nextBackward((byte) -107));
           }
-          var3_ref_rLifetime1 = (r) (d.field_Mb.first(false));
+          var3_ref_rLifetime1 = (LobbyPlayerRow) (d.field_Mb.first(false));
           while (var3_ref_rLifetime1 != null) {
             if (var3_ref_rLifetime1.field_ac ||
               var3_ref_rLifetime1.field_Qb) {
@@ -404,7 +404,7 @@ final class NanoFrameTimer extends FrameTimer {
               }
               ta.a(var3_ref_rLifetime1, -98);
             }
-            var3_ref_rLifetime1 = (r) (d.field_Mb.next(0));
+            var3_ref_rLifetime1 = (LobbyPlayerRow) (d.field_Mb.next(0));
           }
           if (var2 == 1 &&
             pd.field_Rb != null) {
@@ -414,7 +414,7 @@ final class NanoFrameTimer extends FrameTimer {
             pd.field_Rb = null;
           } else {
             var3Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedShort(674914976);
-            pd.field_Rb = new ln(qa.field_e);
+            pd.field_Rb = new LobbyTableRow(qa.field_e);
             pd.field_Rb.setSecondaryKey((long)var3Lifetime1, (byte) 71);
             MidiPcmStream.a(var1, pd.field_Rb, false, 120);
             BoundedRandomAccessFile.field_e = 0L;
@@ -424,7 +424,7 @@ final class NanoFrameTimer extends FrameTimer {
             ib.field_d = null;
           } else {
             if (null == ib.field_d) {
-              ib.field_d = new ln(qa.field_e);
+              ib.field_d = new LobbyTableRow(qa.field_e);
             }
           }
           if (var2 != 3) {

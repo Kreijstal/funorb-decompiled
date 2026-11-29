@@ -5,28 +5,28 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_fb;
     static MouseInputHandler field_cb;
     private int field_hb;
-    static ci field_jb;
+    static LobbyWidget field_jb;
     private int field_qb;
     private UiWidget field_ib;
     private ag field_lb;
     static String[] field_pb;
     private int field_nb;
     static RgbSprite[] field_db;
-    static ci field_ob;
+    static LobbyWidget field_ob;
     static IndexedSprite[] field_bb;
     private int field_mb;
     static int field_gb;
     private AlphaWidgetContainer field_kb;
-    static ci field_eb;
+    static LobbyWidget field_eb;
 
     final void finishResize(byte param0) {
         if (param0 >= -84) {
-          field_jb = (ci) null;
+          field_jb = (LobbyWidget) null;
           if (this.field_lb == null) {
             super.finishResize((byte) -123);
             return;
           }
-          if (this.field_lb != cf.field_Tb) {
+          if (this.field_lb != LobbyContextMenu.field_Tb) {
             this.setCenteredSize(this.field_ib.field_y + 12, (byte) 71, this.field_ib.field_C + (12 + this.field_qb));
             this.installContent(this.field_ib, (byte) -94);
           } else {
@@ -44,7 +44,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           super.finishResize((byte) -123);
           return;
         }
-        if (this.field_lb != cf.field_Tb) {
+        if (this.field_lb != LobbyContextMenu.field_Tb) {
           this.setCenteredSize(this.field_ib.field_y + 12, (byte) 71, this.field_ib.field_C + (12 + this.field_qb));
           this.installContent(this.field_ib, (byte) -94);
         } else {
@@ -90,7 +90,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           field_bb = (IndexedSprite[]) null;
           return super.advanceDialogAnimation((byte) -52);
         }
-        if (cf.field_Tb == this.field_lb) {
+        if (LobbyContextMenu.field_Tb == this.field_lb) {
           fieldTemp$1 = this.field_fb + 1;
           this.field_fb = this.field_fb + 1;
           if (this.field_mb == fieldTemp$1) {
@@ -166,7 +166,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return;
         }
         this.field_fb = 0;
-        this.field_lb = cf.field_Tb;
+        this.field_lb = LobbyContextMenu.field_Tb;
         this.installContent(this.field_ib, (byte) -27);
         this.field_kb.field_R = 0;
         this.field_ib = null;

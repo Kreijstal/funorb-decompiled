@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class di extends ci {
+final class di extends LobbyWidget {
     private char[] field_Lb;
     static String field_Qb;
     private tl[] field_Nb;
@@ -335,7 +335,7 @@ final class di extends ci {
         this.a(12, (byte) -88);
     }
 
-    di(long param0, ci param1, ci param2, ci param3, di[] param4, int[] param5, String[] param6, char[] param7) {
+    di(long param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, di[] param4, int[] param5, String[] param6, char[] param7) {
         super(param0, param1);
         int var13 = 0;
         RuntimeException stackIn_15_0 = null;
@@ -384,8 +384,8 @@ final class di extends ci {
               this.field_Gb[var13] == -1) {
               var14 = mc.field_b;
             }
-            this.field_Nb[var13] = new tl(0L, param2, (ci) null, param3, (RgbSprite) (var14), param6[var13]);
-            this.a((byte) 127, this.field_Nb[var13]);
+            this.field_Nb[var13] = new tl(0L, param2, (LobbyWidget) null, param3, (RgbSprite) (var14), param6[var13]);
+            this.addChildWidget((byte) 127, this.field_Nb[var13]);
             var15 = var17.stringWidth(param6[var13]);
             if (this.field_Ob < var15) {
               this.field_Ob = var15;
@@ -540,12 +540,12 @@ final class di extends ci {
         var19 = Chess.field_G;
         try {
           th.field_c = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
-          var1_int = ei.field_v.length;
+          var1_int = LobbyWidgetNode.field_v.length;
           var21 = new int[var1_int];
           var20 = var21;
           var2 = var20;
           for (var3 = 0; var3 < var1_int; var3++) {
-            var4_ref_em = ei.field_v[var3];
+            var4_ref_em = LobbyWidgetNode.field_v[var3];
             var4_ref_em.a(32767);
             SecondaryNodeDeque.a((byte) 25, var3);
             var5 = var4_ref_em.field_K + var4_ref_em.field_P >> 1;
@@ -583,15 +583,15 @@ final class di extends ci {
           var13Lifetime1 = (int)((double)var13Lifetime1 * var10Lifetime1);
           var12Lifetime1 = (int)((double)var12Lifetime1 * var10Lifetime1);
           var14 = (int)((double)var14 * var10Lifetime1);
-          for (var15 = 0; ei.field_v.length > var15; var15++) {
+          for (var15 = 0; LobbyWidgetNode.field_v.length > var15; var15++) {
             var16 = 0;
-            for (var17_int = 1; var17_int < ei.field_v.length; var17_int++) {
+            for (var17_int = 1; var17_int < LobbyWidgetNode.field_v.length; var17_int++) {
               if (var21[var17_int] > var21[var16]) {
                 var16 = var17_int;
               }
             }
             var2[var16] = -2147483648;
-            var17 = ei.field_v[var16];
+            var17 = LobbyWidgetNode.field_v[var16];
             SecondaryNodeDeque.a((byte) 25, var16);
             for (var18 = 0; var18 < 3; var18++) {
               ArchiveProvider.field_b[var18] = ArchiveProvider.field_b[var18] + ByteArrayPoolSupport.field_a[var15][var18];

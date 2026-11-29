@@ -5,7 +5,7 @@ final class SecondaryNodeHashTable {
     static String field_e;
     static java.math.BigInteger field_k;
     private DualLinkNode lookupCursor;
-    static ci field_h;
+    static LobbyWidget field_h;
     private int bucketCount;
     private DualLinkNode iterationCursor;
     private DualLinkNode[] buckets;
@@ -177,9 +177,9 @@ final class SecondaryNodeHashTable {
           SecondaryNodeHashTable.c(false);
         }
         var1 = ud.correctedCurrentTimeMillis(2);
-        var3 = -cf.field_Jb + var1;
+        var3 = -LobbyContextMenu.field_Jb + var1;
         if (var3 > 30000L) {
-          cf.field_Jb = var1;
+          LobbyContextMenu.field_Jb = var1;
           DisplayNameSelectionPanel.field_K = 0;
           return true;
         }
@@ -198,7 +198,7 @@ final class SecondaryNodeHashTable {
         if (var3 <= (long)var5) {
           return false;
         }
-        cf.field_Jb = var1;
+        LobbyContextMenu.field_Jb = var1;
         DisplayNameSelectionPanel.field_K = DisplayNameSelectionPanel.field_K + 1;
         return true;
     }

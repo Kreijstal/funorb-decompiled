@@ -8,37 +8,37 @@ final class qf {
     static int field_e;
     static boolean field_b;
     static volatile int field_a;
-    static ci field_f;
+    static LobbyWidget field_f;
     static String field_h;
     static String field_g;
 
-    final static void a(int param0, ci param1, byte param2) {
-        dh var12 = null;
+    final static void a(int param0, LobbyWidget param1, byte param2) {
+        LobbyContextMenuController var12 = null;
         RgbSprite var14 = null;
         String var13 = null;
-        dh var15 = null;
+        LobbyContextMenuController var15 = null;
         RgbSprite var17 = null;
         String var16 = null;
-        dh var18 = null;
+        LobbyContextMenuController var18 = null;
         RgbSprite var20 = null;
         String var19 = null;
-        dh var21 = null;
+        LobbyContextMenuController var21 = null;
         String var22 = null;
-        dh var24 = null;
+        LobbyContextMenuController var24 = null;
         RgbSprite var26 = null;
         String var25 = null;
-        dh var27 = null;
+        LobbyContextMenuController var27 = null;
         RgbSprite var29 = null;
         String var28 = null;
-        dh var30 = null;
+        LobbyContextMenuController var30 = null;
         String var31 = null;
-        dh var33 = null;
+        LobbyContextMenuController var33 = null;
         RgbSprite var35 = null;
         String var34 = null;
-        dh var36 = null;
+        LobbyContextMenuController var36 = null;
         RgbSprite var38 = null;
         String var37 = null;
-        dh var39 = null;
+        LobbyContextMenuController var39 = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -61,7 +61,7 @@ final class qf {
         RgbSprite var32Lifetime1Lifetime4;
         RgbSprite var32Lifetime1Lifetime5;
         try {
-          DirectByteStorage.createPlayerActionContextWithIntGuard(0L, (String) null, 85, (nb) null, param0, param1, (int[]) null, -1, (String) null);
+          DirectByteStorage.createPlayerActionContextWithIntGuard(0L, (String) null, 85, (ScrollableLobbyPanel) null, param0, param1, (int[]) null, -1, (String) null);
           if (param0 == 0) {
             var12 = pi.field_d;
             var14 = el.field_z[0];
@@ -69,21 +69,21 @@ final class qf {
             var32 = var23;
             var23Lifetime2 = var14;
             var13 = ClientContextException.field_d;
-            var12.field_b.a((byte) -110, var13, var14, 11);
+            var12.field_b.addContextMenuItemWithIcon((byte) -110, var13, var14, 11);
             var15 = pi.field_d;
             var17 = el.field_z[1];
             var23Lifetime3 = var17;
             var32Lifetime3 = var23Lifetime3;
             var23Lifetime4 = var17;
             var16 = lk.field_f;
-            var15.field_b.a((byte) -110, var16, var17, 12);
+            var15.field_b.addContextMenuItemWithIcon((byte) -110, var16, var17, 12);
             var18 = pi.field_d;
             var20 = el.field_z[2];
             var23Lifetime5 = var20;
             var32Lifetime4 = var23Lifetime5;
             var23Lifetime6 = var20;
             var19 = ArchiveProvider.field_e;
-            var18.field_b.a((byte) -110, var19, var20, 13);
+            var18.field_b.addContextMenuItemWithIcon((byte) -110, var19, var20, 13);
           }
           if (param2 <= 5) {
             qf.a((byte) 58);
@@ -94,33 +94,33 @@ final class qf {
             var32Lifetime1 = var23Lifetime1;
             var32Lifetime1Lifetime1 = var23Lifetime1;
             var22 = th.field_e;
-            var21.field_b.a((byte) -110, var22, var23Lifetime1, 11);
+            var21.field_b.addContextMenuItemWithIcon((byte) -110, var22, var23Lifetime1, 11);
             var24 = pi.field_d;
             var26 = el.field_z[1];
             var32Lifetime1Lifetime2 = var26;
             var32Lifetime1Lifetime3 = var26;
             var25 = ProxySocketConnector.field_l;
-            var24.field_b.a((byte) -110, var25, var26, 12);
+            var24.field_b.addContextMenuItemWithIcon((byte) -110, var25, var26, 12);
             var27 = pi.field_d;
             var29 = el.field_z[2];
             var32Lifetime1Lifetime4 = var29;
             var32Lifetime1Lifetime5 = var29;
             var28 = ChessMatchSession.field_i;
-            var27.field_b.a((byte) -110, var28, var29, 13);
+            var27.field_b.addContextMenuItemWithIcon((byte) -110, var28, var29, 13);
           }
           if (param0 == 2) {
             var30 = pi.field_d;
             var32Lifetime2 = el.field_z[0];
             var31 = fg.field_a;
-            var30.field_b.a((byte) -110, var31, var32Lifetime2, 11);
+            var30.field_b.addContextMenuItemWithIcon((byte) -110, var31, var32Lifetime2, 11);
             var33 = pi.field_d;
             var35 = el.field_z[1];
             var34 = va.field_b;
-            var33.field_b.a((byte) -110, var34, var35, 12);
+            var33.field_b.addContextMenuItemWithIcon((byte) -110, var34, var35, 12);
             var36 = pi.field_d;
             var38 = el.field_z[2];
             var37 = in.field_e;
-            var36.field_b.a((byte) -110, var37, var38, 13);
+            var36.field_b.addContextMenuItemWithIcon((byte) -110, var37, var38, 13);
           }
           var39 = pi.field_d;
           var4 = param1.field_U;
@@ -148,8 +148,8 @@ final class qf {
           field_d = null;
           return;
         }
-        ci var2 = (ci) null;
-        qf.a(-42, (ci) null, (byte) 33);
+        LobbyWidget var2 = (LobbyWidget) null;
+        qf.a(-42, (LobbyWidget) null, (byte) 33);
         field_f = null;
         field_d = null;
     }

@@ -19,7 +19,7 @@ final class BufferedRandomAccessFile {
     private byte[] field_i;
     private long field_a;
     private byte[] field_o;
-    static ci field_f;
+    static LobbyWidget field_f;
     private long field_h;
     private long field_b;
 
@@ -81,8 +81,8 @@ final class BufferedRandomAccessFile {
     }
 
     final static String d(byte param0) {
-        if (!ChessBoardState.field_e && be.field_f <= ei.field_u &&
-          !(ei.field_u >= be.field_f + sj.field_n)) {
+        if (!ChessBoardState.field_e && be.field_f <= LobbyWidgetNode.field_u &&
+          !(LobbyWidgetNode.field_u >= be.field_f + sj.field_n)) {
           return BoundedRandomAccessFile.field_j;
         }
         if (param0 != 60) {
@@ -200,9 +200,9 @@ final class BufferedRandomAccessFile {
     }
 
     final static void a(String param0, String param1, int param2, int param3, String param4, boolean param5) {
-        ld var6 = null;
+        LobbyChatMessage var6 = null;
         try {
-          var6 = new ld(param2, param0, param3, param1, param4);
+          var6 = new LobbyChatMessage(param2, param0, param3, param1, param4);
           if (param5) {
             field_n = (int[]) null;
           }

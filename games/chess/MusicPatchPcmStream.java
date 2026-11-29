@@ -209,12 +209,12 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    final static r a(int param0, long param1) {
+    final static LobbyPlayerRow a(int param0, long param1) {
         if (param0 != 134217727) {
           field_o = (String) null;
-          return (r) (cm.field_v.get(param1, 3000));
+          return (LobbyPlayerRow) (cm.field_v.get(param1, 3000));
         }
-        return (r) (cm.field_v.get(param1, 3000));
+        return (LobbyPlayerRow) (cm.field_v.get(param1, 3000));
     }
 
     final static void a(byte param0, boolean param1) {

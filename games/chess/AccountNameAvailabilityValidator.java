@@ -3,7 +3,7 @@
  */
 final class AccountNameAvailabilityValidator extends TextFieldValidator {
     static int[] field_w;
-    static ci field_m;
+    static LobbyWidget field_m;
     private boolean nameAvailable;
     static int field_l;
     static RgbSprite[] field_p;

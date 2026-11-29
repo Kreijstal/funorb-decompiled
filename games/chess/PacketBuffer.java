@@ -7,7 +7,7 @@ class PacketBuffer extends IntrusiveNode {
     static int field_n;
     static String[] field_m;
     static int[] field_j;
-    static ci field_k;
+    static LobbyWidget field_k;
 
     final void writeLong40(long param0, int param1) {
         int fieldTemp$0 = this.position;
@@ -56,7 +56,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final int appendCrc32(int param0, byte param1) {
-        int var3 = ci.computeCrc32(-92, this.data, param0, this.position);
+        int var3 = LobbyWidget.computeCrc32(-92, this.data, param0, this.position);
         this.writeInt(var3, (byte) -81);
         if (param1 > -122) {
           return 116;
@@ -69,7 +69,7 @@ class PacketBuffer extends IntrusiveNode {
           field_j = (int[]) null;
         }
         this.position = this.position - 4;
-        int var2 = ci.computeCrc32(-124, this.data, 0, this.position);
+        int var2 = LobbyWidget.computeCrc32(-124, this.data, 0, this.position);
         int var3 = this.readInt((byte) -96);
         if (var2 != var3) {
           return false;
@@ -174,7 +174,7 @@ class PacketBuffer extends IntrusiveNode {
 
     final int readUnsignedSmart(int param0) {
         if (param0 <= 103) {
-          field_k = (ci) null;
+          field_k = (LobbyWidget) null;
         }
         int var2 = 255 & this.data[this.position];
         if (var2 >= 128) {

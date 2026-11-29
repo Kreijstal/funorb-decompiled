@@ -9,7 +9,7 @@ final class od extends InteractiveWidget {
     int field_T;
     int field_Q;
     int field_M;
-    static ci field_V;
+    static LobbyWidget field_V;
     static String field_X;
     static volatile boolean field_W;
     int field_R;

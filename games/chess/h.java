@@ -98,11 +98,11 @@ final class h extends IntrusiveNode {
               }
               incrementValue$1 = var6;
               var6++;
-              param4 = ve.field_Hb[incrementValue$1];
+              param4 = ContactListRow.field_Hb[incrementValue$1];
               dupTemp$2 = param0[param4];
               dupTemp$3 = param3[dupTemp$2];
               param3[dupTemp$2] = dupTemp$3 + 1;
-              ve.field_Hb[dupTemp$3] = param4;
+              ContactListRow.field_Hb[dupTemp$3] = param4;
             }
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

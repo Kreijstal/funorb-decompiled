@@ -125,7 +125,7 @@ final class hf {
             stackIn_3_0 = qj.field_a;
             return stackIn_3_0;
           }
-          if (ld.field_g != 2) {
+          if (LobbyChatMessage.field_g != 2) {
             stackIn_7_0 = tf.field_k;
             return stackIn_7_0;
           }

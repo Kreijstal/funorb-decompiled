@@ -109,10 +109,10 @@ final class m {
             ArrayWidgetContainer.a(var4, (byte) 46, param0);
             var4 = (dc) (GameAppletShell.field_j.nextBackward((byte) -92));
           }
-          var5 = (pa) (ve.field_Nb.beginBackward(param1 ^ -18110));
+          var5 = (pa) (ContactListRow.field_Nb.beginBackward(param1 ^ -18110));
           while (var5 != null) {
             BirthDateValidator.a(param1 - 1281, var5, param0);
-            var5 = (pa) (ve.field_Nb.nextBackward((byte) -111));
+            var5 = (pa) (ContactListRow.field_Nb.nextBackward((byte) -111));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

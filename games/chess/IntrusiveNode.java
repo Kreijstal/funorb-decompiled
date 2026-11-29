@@ -25,7 +25,7 @@ class IntrusiveNode {
         field_a = null;
     }
 
-    final static ci b(byte param0) {
+    final static LobbyWidget b(byte param0) {
         if (param0 != 19) {
           field_a = (int[]) null;
           return ConfirmedEmailAvailabilityValidator.j(param0 ^ -20);

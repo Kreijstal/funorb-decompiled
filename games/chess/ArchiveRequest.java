@@ -8,7 +8,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     volatile boolean field_s;
     boolean field_q;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, RgbSprite[] param5) {
+    final static void drawTiledHorizontalSpriteStrip(int param0, int param1, int param2, int param3, int param4, RgbSprite[] param5) {
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -29,7 +29,7 @@ abstract class ArchiveRequest extends DualLinkNode {
             var7 = param5[2].field_v;
             if (param4 >= -82) {
               var12 = (String) null;
-              ArchiveRequest.a(13, -74, (String) null);
+              ArchiveRequest.removeFriendByName(13, -74, (String) null);
             }
             var8 = param5[1].field_v;
             param5[0].drawTintedGray(param2, param3, param0);
@@ -69,7 +69,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     abstract byte[] getData(boolean param0);
 
-    final static String a(int param0, int param1, String param2) {
+    final static String removeFriendByName(int param0, int param1, String param2) {
         String stackIn_3_0 = null;
         String stackIn_6_0 = null;
         String stackIn_11_0 = null;
@@ -81,8 +81,8 @@ abstract class ArchiveRequest extends DualLinkNode {
         RuntimeException var3 = null;
         int var5 = 0;
         int var6 = 0;
-        ve var7 = null;
-        ve var8 = null;
+        ContactListRow var7 = null;
+        ContactListRow var8 = null;
         BitPacketBuffer var9 = null;
         CharSequence var10 = null;
         var6 = Chess.field_G;
@@ -92,13 +92,13 @@ abstract class ArchiveRequest extends DualLinkNode {
             stackIn_3_0 = qj.field_a;
             return stackIn_3_0;
           }
-          if (ld.field_g != 2) {
+          if (LobbyChatMessage.field_g != 2) {
             stackIn_6_0 = NodeHashTableIterator.field_b;
             return stackIn_6_0;
           }
-          var8 = ProxySocketConnector.a(-1, param2);
+          var8 = ProxySocketConnector.findFriendByName(-1, param2);
           if (param1 != 21250) {
-            ArchiveRequest.h(3);
+            ArchiveRequest.initializeChessMenuLabels(3);
           }
           if (var8 == null) {
             stackIn_11_0 = MatchingFieldValidator.substituteIndexedPlaceholders(kj.field_f, new String[]{param2}, (byte) -114);
@@ -106,7 +106,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           }
           me.field_e.beginBackwardFrom(var8, (byte) 123);
           while (true) {
-            var7 = (ve) (me.field_e.nextBackward((byte) -110));
+            var7 = (ContactListRow) (me.field_e.nextBackward((byte) -110));
             if (var7 != null) {
               var7.field_Ib = var7.field_Ib - 1;
               continue;
@@ -157,12 +157,12 @@ abstract class ArchiveRequest extends DualLinkNode {
             var1.unlinkSecondary(-1);
             var1 = DateInputWidget.field_M.next(0);
           }
-          var1Lifetime1 = r.field_Ib.first(false);
+          var1Lifetime1 = LobbyPlayerRow.field_Ib.first(false);
           while (var1Lifetime1 != null) {
             var1Lifetime1.unlinkSecondary(-1);
-            var1Lifetime1 = r.field_Ib.next(0);
+            var1Lifetime1 = LobbyPlayerRow.field_Ib.next(0);
           }
-          ld.field_g = 0;
+          LobbyChatMessage.field_g = 0;
           if (param0 < -40) {
             return;
           }
@@ -175,7 +175,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         }
     }
 
-    final static void h(int param0) {
+    final static void initializeChessMenuLabels(int param0) {
         ModalDialogHost.field_R = new String[38];
         ModalDialogHost.field_R[16] = SecondaryNodeDeque.field_a;
         ModalDialogHost.field_R[17] = ChessScreenController.field_a;
@@ -192,7 +192,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         ModalDialogHost.field_R[30] = DequeWidgetContainer.field_H;
         ModalDialogHost.field_R[32] = ArchiveSourceManager.field_k;
         ModalDialogHost.field_R[3] = TextFieldValidator.field_g;
-        ModalDialogHost.field_R[18] = dh.field_h;
+        ModalDialogHost.field_R[18] = LobbyContextMenuController.field_h;
         ModalDialogHost.field_R[29] = LoginPanel.field_P;
         ModalDialogHost.field_R[22] = RichTextWidget.field_Z;
         ModalDialogHost.field_R[8] = hm.field_f;
@@ -204,7 +204,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         ModalDialogHost.field_R[31] = ue.field_b;
         ModalDialogHost.field_R[19] = ti.field_a;
         ModalDialogHost.field_R[26] = fc.field_c;
-        ModalDialogHost.field_R[37] = r.field_Zb;
+        ModalDialogHost.field_R[37] = LobbyPlayerRow.field_Zb;
         ModalDialogHost.field_R[2] = DiskArchiveRequest.field_y;
         ModalDialogHost.field_R[9] = gl.field_a;
         ModalDialogHost.field_R[param0] = FullscreenNoticeType.field_d;

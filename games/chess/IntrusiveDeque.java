@@ -142,7 +142,7 @@ final class IntrusiveDeque {
         RuntimeException var3 = null;
         try {
           var3_int = -95 % ((param2 - 19) / 49);
-          cf.field_Nb = false;
+          LobbyContextMenu.field_Nb = false;
           bc.field_d = false;
           if (null != ArchiveProvider.field_d) {
             if (!ArchiveProvider.field_d.field_P) {

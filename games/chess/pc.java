@@ -1,22 +1,22 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pc extends ci {
-    private ci field_Eb;
+final class pc extends LobbyWidget {
+    private LobbyWidget field_Eb;
     long field_Lb;
-    private ci field_Fb;
-    private ci field_Hb;
-    private ci field_Ib;
+    private LobbyWidget field_Fb;
+    private LobbyWidget field_Hb;
+    private LobbyWidget field_Ib;
     private int field_Gb;
-    private ci[] field_Jb;
-    private ci field_Nb;
-    private ci field_Ob;
+    private LobbyWidget[] field_Jb;
+    private LobbyWidget field_Nb;
+    private LobbyWidget field_Ob;
     static String field_Qb;
     private he field_Kb;
     private StringBuilder field_Pb;
     static String field_Mb;
 
-    private final int a(ci param0, int param1, int param2, byte param3, ci param4) {
+    private final int a(LobbyWidget param0, int param1, int param2, byte param3, LobbyWidget param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         int stackIn_3_0 = 0;
@@ -33,7 +33,7 @@ final class pc extends ci {
           }
           var6_int = param4.field_xb.textHeight(param4.field_db, -(param4.field_z * 2) + param2, param4.field_K);
           param4.a(0, param2, -2147483648, var6_int, param1);
-          param0.a((byte) 127, param4);
+          param0.addChildWidget((byte) 127, param4);
           param1 = param1 + (0 + var6_int);
           stackIn_3_0 = param1;
           return stackIn_3_0;
@@ -57,11 +57,11 @@ final class pc extends ci {
         }
     }
 
-    pc(int param0, int param1, int param2, int param3, int param4, ci param5, ci param6, ci param7, ci param8, he param9, ci param10, String param11, long param12) {
+    pc(int param0, int param1, int param2, int param3, int param4, LobbyWidget param5, LobbyWidget param6, LobbyWidget param7, LobbyWidget param8, he param9, LobbyWidget param10, String param11, long param12) {
         super(0L, param5);
         StringBuilder discarded$1 = null;
         RuntimeException runtimeException = null;
-        ci[] var15 = null;
+        LobbyWidget[] var15 = null;
         int var15_int = 0;
         int var16 = 0;
         int var17 = 0;
@@ -75,7 +75,7 @@ final class pc extends ci {
         int var25 = 0;
         int var26 = 0;
         int var27 = 0;
-        ci[] var28 = null;
+        LobbyWidget[] var28 = null;
         Object stackIn_7_0;
         he stackIn_7_1;
         he stackIn_7_2;
@@ -85,7 +85,7 @@ final class pc extends ci {
         he stackIn_8_1;
         he stackIn_8_2;
         String stackIn_8_5;
-        ci stackIn_15_0 = null;
+        LobbyWidget stackIn_15_0 = null;
         boolean stackIn_16_1 = false;
         Object stackIn_19_0 = null;
         String stackIn_19_1 = null;
@@ -131,25 +131,25 @@ final class pc extends ci {
         this.field_Gb = -2;
         try {
           this.field_Lb = param12;
-          this.field_Nb = new ci(0L, param6, RichTextWidget.field_W.toUpperCase());
+          this.field_Nb = new LobbyWidget(0L, param6, RichTextWidget.field_W.toUpperCase());
           this.field_Nb.field_fb = 1;
-          this.a((byte) 125, this.field_Nb);
-          this.field_Fb = new ci(0L, param7);
-          this.field_Nb.a((byte) 126, this.field_Fb);
-          this.field_Eb = new ci(0L, (ci) null);
-          this.a((byte) 125, this.field_Eb);
+          this.addChildWidget((byte) 125, this.field_Nb);
+          this.field_Fb = new LobbyWidget(0L, param7);
+          this.field_Nb.addChildWidget((byte) 126, this.field_Fb);
+          this.field_Eb = new LobbyWidget(0L, (LobbyWidget) null);
+          this.addChildWidget((byte) 125, this.field_Eb);
           if (param11 != null) {
-            this.field_Hb = new ci(0L, param8, ChessMatchState.field_a);
+            this.field_Hb = new LobbyWidget(0L, param8, ChessMatchState.field_a);
             this.field_Hb.field_ib = 11184810;
             this.field_Hb.field_fb = 1;
-            this.field_Eb.a((byte) 127, this.field_Hb);
-            this.field_Ob = new ci(0L, param8, MidiNoteMask.field_m);
+            this.field_Eb.addChildWidget((byte) 127, this.field_Hb);
+            this.field_Ob = new LobbyWidget(0L, param8, MidiNoteMask.field_m);
             this.field_Ob.field_fb = 1;
             this.field_Ob.field_ib = 11184810;
-            this.field_Eb.a((byte) 124, this.field_Ob);
-            this.field_Ib = new ci(0L, param8);
+            this.field_Eb.addChildWidget((byte) 124, this.field_Ob);
+            this.field_Ib = new LobbyWidget(0L, param8);
             this.field_Ib.field_ib = 16764006;
-            this.field_Eb.a((byte) 125, this.field_Ib);
+            this.field_Eb.addChildWidget((byte) 125, this.field_Ib);
             this.field_Ib.field_S = "|";
             if (!(5 > StandardContentDialog.field_rb) ||
               !(sk.field_t < 2)) {
@@ -177,17 +177,17 @@ final class pc extends ci {
                 stackIn_8_5 = h.field_m;
               }
               this.field_Kb = new he(stackIn_7_3, stackIn_7_4, stackIn_8_5);
-              this.field_Eb.a((byte) 127, this.field_Kb);
+              this.field_Eb.addChildWidget((byte) 127, this.field_Kb);
             }
-            var28 = new ci[3];
+            var28 = new LobbyWidget[3];
             var15 = var28;
-            var28[0] = new ci(0L, (ci) null);
-            this.field_Eb.a((byte) 126, var28[0]);
-            var28[1] = new ci(0L, (ci) null);
-            this.field_Eb.a((byte) 126, var28[1]);
-            var28[2] = new ci(0L, (ci) null);
-            this.field_Eb.a((byte) 124, var28[2]);
-            this.field_Jb = new ci[TextHotspotBounds.field_j];
+            var28[0] = new LobbyWidget(0L, (LobbyWidget) null);
+            this.field_Eb.addChildWidget((byte) 126, var28[0]);
+            var28[1] = new LobbyWidget(0L, (LobbyWidget) null);
+            this.field_Eb.addChildWidget((byte) 126, var28[1]);
+            var28[2] = new LobbyWidget(0L, (LobbyWidget) null);
+            this.field_Eb.addChildWidget((byte) 124, var28[2]);
+            this.field_Jb = new LobbyWidget[TextHotspotBounds.field_j];
             var16 = 0;
             boolean decompiledNaturalLoopExit0 = false;
             while (!(decompiledNaturalLoopExit0 = (!(var16 < TextHotspotBounds.field_j)))) {
@@ -195,12 +195,12 @@ final class pc extends ci {
               stackIn_19_1 = MusicPatchPcmStream.field_t[var16];
               if (var27 == 0) {
                 if (stackIn_19_0 != stackIn_19_1) {
-                  this.field_Jb[var16] = new ci(0L, param10, MusicPatchPcmStream.field_t[var16]);
+                  this.field_Jb[var16] = new LobbyWidget(0L, param10, MusicPatchPcmStream.field_t[var16]);
                   this.field_Jb[var16].field_fb = 0;
                   stackIn_15_0 = this.field_Jb[var16];
                   stackIn_16_1 = (param11 != null);
                   stackIn_15_0.field_tb = stackIn_16_1;
-                  this.field_Eb.a((byte) 125, this.field_Jb[var16]);
+                  this.field_Eb.addChildWidget((byte) 125, this.field_Jb[var16]);
                 }
                 var16++;
                 continue;
@@ -220,7 +220,7 @@ final class pc extends ci {
             if (var16Lifetime2 < var17) {
               var16Lifetime2 = var17;
             }
-            var17Lifetime2 = param6.field_xb.stringWidth(nb.field_Gb);
+            var17Lifetime2 = param6.field_xb.stringWidth(ScrollableLobbyPanel.field_Gb);
             if (var16Lifetime2 < var17Lifetime2) {
               var16Lifetime2 = var17Lifetime2;
             }
@@ -262,7 +262,7 @@ final class pc extends ci {
               var17Lifetime4 = var18Lifetime3;
             }
             var18Lifetime4 = 0;
-            var18Lifetime4 = this.a(nb.field_Gb, (byte) 108, param6, var18Lifetime4, var16Lifetime2, var28[1]);
+            var18Lifetime4 = this.a(ScrollableLobbyPanel.field_Gb, (byte) 108, param6, var18Lifetime4, var16Lifetime2, var28[1]);
             var18Lifetime4 = this.a(var28[1], var18Lifetime4, var16Lifetime2, (byte) -42, this.field_Jb[16]);
             var18Lifetime4 = this.a(var28[1], var18Lifetime4, var16Lifetime2, (byte) -42, this.field_Jb[17]);
             var18Lifetime4 = this.a(var28[1], var18Lifetime4, var16Lifetime2, (byte) -42, this.field_Jb[18]);
@@ -319,10 +319,10 @@ final class pc extends ci {
               return;
             }
           }
-          this.field_Hb = new ci(0L, param8, rf.field_c);
+          this.field_Hb = new LobbyWidget(0L, param8, rf.field_c);
           this.field_Hb.field_ib = 11184810;
           this.field_Hb.field_fb = 1;
-          this.field_Eb.a((byte) 125, this.field_Hb);
+          this.field_Eb.addChildWidget((byte) 125, this.field_Hb);
           var15_int = 226;
           var16Lifetime1 = 10;
           var17Lifetime1 = this.field_Hb.field_xb.lineCount(this.field_Hb.field_db, var15_int);
@@ -393,8 +393,8 @@ final class pc extends ci {
         return this.field_Pb.toString();
     }
 
-    private final int a(String param0, byte param1, ci param2, int param3, int param4, ci param5) {
-        ci var7 = null;
+    private final int a(String param0, byte param1, LobbyWidget param2, int param3, int param4, LobbyWidget param5) {
+        LobbyWidget var7 = null;
         RuntimeException var7_ref = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -406,11 +406,11 @@ final class pc extends ci {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var7 = new ci(0L, param2, 0, param3, param4, 24, param0);
+          var7 = new LobbyWidget(0L, param2, 0, param3, param4, 24, param0);
           if (param1 != 108) {
             field_Qb = (String) null;
           }
-          param5.a((byte) 126, var7);
+          param5.addChildWidget((byte) 126, var7);
           param3 += 32;
           stackIn_3_0 = param3;
           return stackIn_3_0;
@@ -443,7 +443,7 @@ final class pc extends ci {
     final int b(boolean param0, byte param1) {
         he stackIn_6_0 = null;
         boolean stackIn_7_1 = false;
-        ci stackIn_15_0 = null;
+        LobbyWidget stackIn_15_0 = null;
         boolean stackIn_16_1 = false;
         int var3;
         int var4;
@@ -486,7 +486,7 @@ final class pc extends ci {
             return -1;
           }
           if (param1 != -95) {
-            this.field_Ib = (ci) null;
+            this.field_Ib = (LobbyWidget) null;
           }
           return this.field_Gb;
         }
@@ -498,7 +498,7 @@ final class pc extends ci {
           return false;
         }
         if (param0 != 95) {
-          this.field_Nb = (ci) null;
+          this.field_Nb = (LobbyWidget) null;
         }
         if (vg.field_a != 13) {
           return true;
@@ -517,7 +517,7 @@ final class pc extends ci {
     }
 
     final static void a(boolean param0, int param1, boolean param2, boolean param3, int param4) {
-        ci stackIn_19_0 = null;
+        LobbyWidget stackIn_19_0 = null;
         boolean stackIn_20_1 = false;
         int stackIn_35_0 = 0;
         int stackIn_35_1 = 0;
@@ -531,22 +531,22 @@ final class pc extends ci {
         boolean stackIn_142_0 = false;
         boolean stackIn_159_0 = false;
         int stackIn_165_0 = 0;
-        ci stackIn_184_0 = null;
+        LobbyWidget stackIn_184_0 = null;
         boolean stackIn_185_1 = false;
-        ci stackIn_189_0 = null;
+        LobbyWidget stackIn_189_0 = null;
         boolean stackIn_190_1 = false;
-        ci stackIn_194_0 = null;
+        LobbyWidget stackIn_194_0 = null;
         boolean stackIn_195_1 = false;
         RuntimeException decompiledCaughtException = null;
         boolean stackOut_113_0;
         boolean stackOut_141_0;
         boolean stackOut_158_0;
-        ci var5 = null;
+        LobbyWidget var5 = null;
         int var5_int = 0;
         RuntimeException var5_ref = null;
-        ci var6 = null;
-        ci var7 = null;
-        ci var8 = null;
+        LobbyWidget var6 = null;
+        LobbyWidget var7 = null;
+        LobbyWidget var8 = null;
         int var9 = 0;
         String var9_ref_String = null;
         String var10_ref_String = null;
@@ -565,7 +565,7 @@ final class pc extends ci {
         IntrusiveDeque var17 = null;
         Object var18 = null;
         int var18_int = 0;
-        r var18_ref = null;
+        LobbyPlayerRow var18_ref = null;
         int var19 = 0;
         int[] var20 = null;
         int[] var21 = null;
@@ -593,7 +593,7 @@ final class pc extends ci {
             tn.field_j.field_pb = 0;
             var7 = tn.field_j;
             var7.field_M = 0;
-            if (ci.f(-12)) {
+            if (LobbyWidget.f(-12)) {
               sc.field_f.field_db = FullscreenStatusDialog.field_cb.toUpperCase();
               var9 = (2 + BirthDateValidator.field_k.field_M) / 2;
               uj.field_j.a(0, var9 - 2, -2147483648, 40, -40 + BirthDateValidator.field_k.field_pb);
@@ -787,11 +787,11 @@ final class pc extends ci {
                   var16 = 0;
                 }
                 var17 = RichTextWidget.field_S.field_Kb.field_I;
-                var18_ref = (r) (var17.beginBackward(-18110));
+                var18_ref = (LobbyPlayerRow) (var17.beginBackward(-18110));
                 scanLoop3: while (true) {
                   boolean decompiledFrameRemainder1 = true;
                   if (var18_ref != null) {
-                    stackOut_113_0 = var18_ref.l(1);
+                    stackOut_113_0 = var18_ref.isOutsidePlayerList(1);
                     stackIn_131_0 = stackOut_113_0 ? 1 : 0;
                     stackIn_114_0 = stackOut_113_0;
                     if (var19 != 0) {
@@ -829,7 +829,7 @@ final class pc extends ci {
                       }
                     }
                     if (decompiledFrameRemainder1) {
-                      var18_ref = (r) (var17.nextBackward((byte) -107));
+                      var18_ref = (LobbyPlayerRow) (var17.nextBackward((byte) -107));
                       continue;
                     }
                   }
@@ -923,7 +923,7 @@ final class pc extends ci {
                 } else {
                   var13_ref = DebouncedFieldValidator.field_c;
                   if (var12 == 0) {
-                    var14 = MatchingFieldValidator.substituteIndexedPlaceholders(ld.field_j, new String[]{(String) (var11)}, (byte) -66);
+                    var14 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyChatMessage.field_j, new String[]{(String) (var11)}, (byte) -66);
                     if (var19 != 0) {
                       var14 = field_Qb + (String) (var11);
                     }
@@ -959,13 +959,13 @@ final class pc extends ci {
           }
           stackIn_184_0 = ModalDialogHost.field_T;
           stackIn_185_1 = (param0) && (!param3) && (!jh.field_a);
-          ((ci) (Object) stackIn_184_0).a(stackIn_185_1, (byte) 88);
+          ((LobbyWidget) (Object) stackIn_184_0).a(stackIn_185_1, (byte) 88);
           stackIn_189_0 = BirthDateValidator.field_k;
           stackIn_190_1 = (param0) && (!param3) && (!jh.field_a);
-          ((ci) (Object) stackIn_189_0).a(stackIn_190_1, (byte) 88);
+          ((LobbyWidget) (Object) stackIn_189_0).a(stackIn_190_1, (byte) 88);
           stackIn_194_0 = RichTextLayout.field_i;
           stackIn_195_1 = (param0) && (!param3) && (jh.field_a);
-          ((ci) (Object) stackIn_194_0).a(stackIn_195_1, (byte) 88);
+          ((LobbyWidget) (Object) stackIn_194_0).a(stackIn_195_1, (byte) 88);
           qa.field_f.field_a.f((byte) 109);
           var5_int = -71 % ((-3 - param1) / 54);
           if (null != pd.field_Rb) {

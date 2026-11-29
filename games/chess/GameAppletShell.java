@@ -300,11 +300,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         return super.getCodeBase();
     }
 
-    final static ld a(int param0, boolean param1) {
+    final static LobbyChatMessage a(int param0, boolean param1) {
         boolean stackIn_5_0 = false;
         int stackIn_15_0 = 0;
         int[] stackIn_39_0 = null;
-        ld stackIn_43_0 = null;
+        LobbyChatMessage stackIn_43_0 = null;
         Throwable decompiledCaughtException = null;
         BitPacketBuffer var2 = null;
         RuntimeException var2_ref = null;
@@ -366,7 +366,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             try {
               var6 = ProxyAuthenticationRequiredException.field_b.a((byte) 79, var5);
               HuffmanCodec.field_g = var6.e((byte) -125);
-              if (!oh.field_e.equals(ci.field_J)) {
+              if (!oh.field_e.equals(LobbyWidget.field_J)) {
                 stackIn_39_0 = var6.field_u;
               } else {
                 stackIn_39_0 = null;
@@ -380,7 +380,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               HuffmanCodec.field_g = null;
             }
           }
-          stackIn_43_0 = new ld(param1);
+          stackIn_43_0 = new LobbyChatMessage(param1);
           return stackIn_43_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;
@@ -509,7 +509,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 bb.recordMaximumHeapMegabytes(75);
                 this.d((byte) 125);
-                ph.field_j = ad.a((java.awt.Component) ((Object) DirectByteStorage.field_h), (byte) -80, LogoMeshData.field_O, DisplayMode.field_c);
+                EncodedNameLoginCredentials.field_j = ad.a((java.awt.Component) ((Object) DirectByteStorage.field_h), (byte) -80, LogoMeshData.field_O, DisplayMode.field_c);
                 this.initializeGame(2);
                 v.field_e = dj.h(-13154);
                 do {

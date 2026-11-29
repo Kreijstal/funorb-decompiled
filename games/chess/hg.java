@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class hg {
-    static ci field_f;
+    static LobbyWidget field_f;
     static wg field_b;
     static String field_a;
     static int[] field_d;
@@ -29,7 +29,7 @@ final class hg {
         return 1;
     }
 
-    final static void a(int param0, int param1, ci param2, int param3, ci param4, int param5, boolean param6, int param7, ci param8, byte[] param9) {
+    final static void a(int param0, int param1, LobbyWidget param2, int param3, LobbyWidget param4, int param5, boolean param6, int param7, LobbyWidget param8, byte[] param9) {
         int var11 = 0;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;

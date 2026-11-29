@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kd extends ci {
-    private ci field_Fb;
+final class kd extends LobbyWidget {
+    private LobbyWidget field_Fb;
     private StringBuilder field_Jb;
     private int field_Gb;
     static String field_Eb;
     static int field_Hb;
-    private ci field_Ib;
+    private LobbyWidget field_Ib;
 
     public static void clearDeclaredStaticReferences(int param0) {
         if (param0 != -4403) {
@@ -309,7 +309,7 @@ final class kd extends ci {
         }
     }
 
-    kd(int param0, int param1, int param2, int param3, String param4, ci param5, ci param6, ci param7) {
+    kd(int param0, int param1, int param2, int param3, String param4, LobbyWidget param5, LobbyWidget param6, LobbyWidget param7) {
         super(0L, param5);
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -329,11 +329,11 @@ final class kd extends ci {
         int var13 = 0;
         this.field_Gb = 0;
         try {
-          this.field_Ib = new ci(0L, param6, param4);
-          this.a((byte) 125, this.field_Ib);
-          this.field_Fb = new ci(0L, param7);
+          this.field_Ib = new LobbyWidget(0L, param6, param4);
+          this.addChildWidget((byte) 125, this.field_Ib);
+          this.field_Fb = new LobbyWidget(0L, param7);
           this.field_Fb.field_ib = 16764006;
-          this.a((byte) 126, this.field_Fb);
+          this.addChildWidget((byte) 126, this.field_Fb);
           this.field_Fb.field_S = "|";
           this.field_Jb = new StringBuilder(12);
           var9_int = this.field_Ib.e((byte) 94);

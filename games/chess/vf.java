@@ -9,7 +9,7 @@ final class vf implements WidgetRenderer {
     static String field_e;
 
     final static void a(boolean param0) {
-        r var3 = null;
+        LobbyPlayerRow var3 = null;
         int var2 = Chess.field_G;
         ud.field_b = false;
         pd.field_Rb = null;
@@ -34,10 +34,10 @@ final class vf implements WidgetRenderer {
           }
           cm.field_v = null;
           if (null != d.field_Mb) {
-            var3 = (r) (d.field_Mb.first(false));
+            var3 = (LobbyPlayerRow) (d.field_Mb.first(false));
             while (var3 != null) {
               var3.unlinkSecondary(-1);
-              var3 = (r) (d.field_Mb.next(0));
+              var3 = (LobbyPlayerRow) (d.field_Mb.next(0));
             }
             d.field_Mb = null;
           }

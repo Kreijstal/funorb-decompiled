@@ -55,16 +55,16 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             stackIn_6_0 = AccountRequestState.field_a;
             return stackIn_6_0;
           }
-          if (ld.field_g != 2) {
+          if (LobbyChatMessage.field_g != 2) {
             stackIn_9_0 = MidiNoteMask.field_j;
             return stackIn_9_0;
           }
           if (va.a(param1, -19554)) {
-            stackIn_13_0 = MatchingFieldValidator.substituteIndexedPlaceholders(dh.field_g, new String[]{param1}, (byte) -94);
+            stackIn_13_0 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyContextMenuController.field_g, new String[]{param1}, (byte) -94);
             return stackIn_13_0;
           }
           if (wc.field_v >= 100) {
-            stackIn_16_0 = nb.field_Hb;
+            stackIn_16_0 = ScrollableLobbyPanel.field_Hb;
             return stackIn_16_0;
           }
           if (RichTextLayout.a(param1, -52)) {

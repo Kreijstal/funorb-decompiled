@@ -16,7 +16,7 @@ final class li {
         int var4;
         hg[] var5;
         var4 = Chess.field_G;
-        var5 = ln.l(2);
+        var5 = LobbyTableRow.l(2);
         var2 = var5;
         for (var3 = param1; var5.length > var3; var3++) {
           if (var5[var3].field_e == param0) {

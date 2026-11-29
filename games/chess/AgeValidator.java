@@ -3,7 +3,7 @@
  */
 final class AgeValidator extends TextFieldValidator {
     static boolean field_l;
-    static ci field_o;
+    static LobbyWidget field_o;
     static String field_m;
     static int[] field_p;
     static String field_n;

@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nb extends ci {
+final class ScrollableLobbyPanel extends LobbyWidget {
     static String field_Gb;
-    ci field_Jb;
-    static ci field_Ib;
-    ci field_Kb;
+    LobbyWidget field_Jb;
+    static LobbyWidget field_Ib;
+    LobbyWidget field_Kb;
     static String field_Hb;
     pd field_Eb;
     static wg field_Fb;
@@ -18,21 +18,21 @@ final class nb extends ci {
           field_Hb = null;
           return;
         }
-        nb.a(false);
+        ScrollableLobbyPanel.handleAchievementAcknowledgment(false);
         field_Gb = null;
         field_Fb = null;
         field_Hb = null;
     }
 
-    nb(long param0, ci param1, ci param2, pd param3) {
-        super(param0, (ci) null);
+    ScrollableLobbyPanel(long param0, LobbyWidget param1, LobbyWidget param2, pd param3) {
+        super(param0, (LobbyWidget) null);
         try {
-          this.field_Jb = new ci(0L, param2);
+          this.field_Jb = new LobbyWidget(0L, param2);
           this.field_Eb = new pd(0L, param3);
-          this.a((byte) 124, this.field_Jb);
-          this.a((byte) 123, this.field_Eb);
+          this.addChildWidget((byte) 124, this.field_Jb);
+          this.addChildWidget((byte) 123, this.field_Eb);
           this.field_Kb = param1;
-          this.field_Jb.a((byte) 127, param1);
+          this.field_Jb.addChildWidget((byte) 127, param1);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "nb.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
@@ -49,24 +49,24 @@ final class nb extends ci {
         if (param5) {
           var8 = 1;
           this.field_Kb.a(param0, this.field_Jb.field_pb, var8 != 0, -99);
-          this.a(false, 50, param4, param2, param6);
+          this.scrollAndClampLobbyContent(false, 50, param4, param2, param6);
           return var8 != 0;
         }
         if (!this.field_F) {
           var8Lifetime1 = 0;
           this.field_Kb.a(param0, this.field_Jb.field_pb, var8Lifetime1 != 0, -99);
-          this.a(false, 50, param4, param2, param6);
+          this.scrollAndClampLobbyContent(false, 50, param4, param2, param6);
           return var8Lifetime1 != 0;
         }
         if (!param1) {
           var8Lifetime2 = 1;
           this.field_Kb.a(param0, this.field_Jb.field_pb, var8Lifetime2 != 0, -99);
-          this.a(false, 50, param4, param2, param6);
+          this.scrollAndClampLobbyContent(false, 50, param4, param2, param6);
           return var8Lifetime2 != 0;
         }
         var8Lifetime3 = 0;
         this.field_Kb.a(param0, this.field_Jb.field_pb, var8Lifetime3 != 0, -99);
-        this.a(false, 50, param4, param2, param6);
+        this.scrollAndClampLobbyContent(false, 50, param4, param2, param6);
         return var8Lifetime3 != 0;
     }
 
@@ -74,7 +74,7 @@ final class nb extends ci {
         if (param5 == 0) {
           return this.a(param2, param1, param3, ~param5, param4, param0, this.field_Jb.field_pb);
         }
-        this.a((byte) -56, 102, false, -69);
+        this.updateLobbyScrollPosition((byte) -56, 102, false, -69);
         return this.a(param2, param1, param3, ~param5, param4, param0, this.field_Jb.field_pb);
     }
 
@@ -193,13 +193,13 @@ final class nb extends ci {
         this.field_mb = param5;
         this.field_pb = param1;
         this.field_M = param6;
-        this.a(param4, (byte) -20, param0);
+        this.layoutLobbyScrollViewport(param4, (byte) -20, param0);
         if (param3 != -3) {
-          nb.f((byte) 26);
+          ScrollableLobbyPanel.f((byte) 26);
         }
     }
 
-    final static void a(boolean param0) {
+    final static void handleAchievementAcknowledgment(boolean param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -278,7 +278,7 @@ final class nb extends ci {
         }
     }
 
-    private final void a(int param0, byte param1, int param2) {
+    private final void layoutLobbyScrollViewport(int param0, byte param1, int param2) {
         this.field_Kb.field_mb = 0;
         if (param1 == -20) {
           this.field_Jb.field_pb = this.field_pb;
@@ -289,14 +289,14 @@ final class nb extends ci {
         }
     }
 
-    final void a(byte param0, int param1, boolean param2, int param3) {
-        this.a(param2, 114, param1, param3, this.field_Jb.field_pb);
+    final void updateLobbyScrollPosition(byte param0, int param1, boolean param2, int param3) {
+        this.scrollAndClampLobbyContent(param2, 114, param1, param3, this.field_Jb.field_pb);
         if (param0 > -71) {
           field_Fb = (wg) null;
         }
     }
 
-    private final void a(boolean param0, int param1, int param2, int param3, int param4) {
+    private final void scrollAndClampLobbyContent(boolean param0, int param1, int param2, int param3, int param4) {
         int var6;
         if (this.field_Eb.k(3384)) {
           this.field_Kb.field_vb = this.field_Kb.field_vb + param2;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class NineSlicePanelSprites {
-    static ci field_e;
+    static LobbyWidget field_e;
     static jd field_g;
     private RgbSprite[] field_a;
     static String field_b;
@@ -98,7 +98,7 @@ final class NineSlicePanelSprites {
               decompiledSharedTail0 = (var10 != 0);
             }
             if (decompiledSharedTail0) {
-              var2 = MatchingFieldValidator.substituteIndexedPlaceholders(r.field_Fb, new String[]{FullscreenNoticeType.field_c}, (byte) -69);
+              var2 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyPlayerRow.field_Fb, new String[]{FullscreenNoticeType.field_c}, (byte) -69);
             }
             if (an.field_c) {
               BufferedRandomAccessFile.a((String) null, (String) null, 2, 0, (String) (var2), false);
@@ -113,7 +113,7 @@ final class NineSlicePanelSprites {
           if (var2 != null) {
             TextLineMetrics.a((String) (var2), 0, -1, (String) null, AccountNameAvailabilityValidator.field_l);
           } else {
-            var3 = ci.field_J;
+            var3 = LobbyWidget.field_J;
             var3 = DiskCacheWorker.a(-11307, var3);
             var4 = "";
             var5 = "|";
@@ -296,13 +296,13 @@ final class NineSlicePanelSprites {
                 var9 = stackIn_24_0;
                 var2 = var2 + UiWidget.field_z;
                 if (var9 != null) {
-                  var9.drawNineSlicePanelFrame(-FrameTimer.field_e + var8, var7 + (FrameTimer.field_e << 1), (fh.field_e << 1) + ug.field_a, true, var2);
+                  var9.drawNineSlicePanelFrame(-FrameTimer.field_e + var8, var7 + (FrameTimer.field_e << 1), (fh.field_e << 1) + LoginCredentialType.field_a, true, var2);
                 }
                 var2 = var2 + fh.field_e;
               }
               if (var4 >= 0) {
                 MidiPcmStream.field_M.drawString(var6, var8, var2 + th.field_a, var5, -1);
-                var2 = var2 + (ug.field_a + (UiWidget.field_z + fh.field_e));
+                var2 = var2 + (LoginCredentialType.field_a + (UiWidget.field_z + fh.field_e));
               } else {
                 sj.field_d.drawString(var6, var8, var2 + DebouncedFieldValidator.field_f, var5, -1);
                 var2 = var2 + MusicPatchNode.field_r;

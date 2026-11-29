@@ -133,27 +133,27 @@ final class nc extends InteractiveWidget {
 
     final static void i(int param0) {
         RuntimeException decompiledCaughtException = null;
-        r var1 = null;
-        ln var1_ref = null;
+        LobbyPlayerRow var1 = null;
+        LobbyTableRow var1_ref = null;
         RuntimeException var1_ref2 = null;
         int var2 = 0;
-        r var1Lifetime1;
+        LobbyPlayerRow var1Lifetime1;
         var2 = Chess.field_G;
         try {
-          var1 = (r) (bb.field_d.beginBackward(-18110));
+          var1 = (LobbyPlayerRow) (bb.field_d.beginBackward(-18110));
           while (var1 != null) {
             if (var1.field_Sb > 0) {
               var1.field_Sb = var1.field_Sb - 1;
               if (var1.field_Sb == 0) {
                 var1.field_Mb = 0;
-                if (var1.l(1)) {
+                if (var1.isOutsidePlayerList(1)) {
                   var1.unlink(-2193);
                 }
               }
             }
-            var1 = (r) (bb.field_d.nextBackward((byte) -94));
+            var1 = (LobbyPlayerRow) (bb.field_d.nextBackward((byte) -94));
           }
-          var1_ref = (ln) (BitPacketBuffer.field_t.beginBackward(-18110));
+          var1_ref = (LobbyTableRow) (BitPacketBuffer.field_t.beginBackward(-18110));
           while (var1_ref != null) {
             if (var1_ref.field_Hb > 0) {
               var1_ref.field_Hb = var1_ref.field_Hb - 1;
@@ -164,25 +164,25 @@ final class nc extends InteractiveWidget {
                 }
               }
             }
-            var1_ref = (ln) (BitPacketBuffer.field_t.nextBackward((byte) -114));
+            var1_ref = (LobbyTableRow) (BitPacketBuffer.field_t.nextBackward((byte) -114));
           }
           if (param0 != 20579) {
             nc.j(-85);
           }
-          var1Lifetime1 = (r) (pd.field_Sb.beginBackward(-18110));
+          var1Lifetime1 = (LobbyPlayerRow) (pd.field_Sb.beginBackward(-18110));
           while (var1Lifetime1 != null) {
             if (var1Lifetime1.field_Sb > 0) {
               var1Lifetime1.field_Sb = var1Lifetime1.field_Sb - 1;
               if (0 != var1Lifetime1.field_Sb) {
-                var1Lifetime1 = (r) (pd.field_Sb.nextBackward((byte) -125));
+                var1Lifetime1 = (LobbyPlayerRow) (pd.field_Sb.nextBackward((byte) -125));
                 continue;
               }
               var1Lifetime1.field_Mb = 0;
-              if (var1Lifetime1.l(1)) {
+              if (var1Lifetime1.isOutsidePlayerList(1)) {
                 var1Lifetime1.unlink(-2193);
               }
             }
-            var1Lifetime1 = (r) (pd.field_Sb.nextBackward((byte) -125));
+            var1Lifetime1 = (LobbyPlayerRow) (pd.field_Sb.nextBackward((byte) -125));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ModalDialogHost extends SingleChildWidgetContainer {
-    static ci field_T;
+    static LobbyWidget field_T;
     static String field_P;
     private IntrusiveDeque field_N;
     static int field_S;
@@ -131,23 +131,23 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         this.field_M = (UiWidget) ((Object) this.getTopOpenDialog(-122));
     }
 
-    final static void a(ci param0, int param1) {
-        ci var4 = null;
-        ci var2 = null;
+    final static void a(LobbyWidget param0, int param1) {
+        LobbyWidget var4 = null;
+        LobbyWidget var2 = null;
         int var3 = Chess.field_G;
-        ci var2Lifetime1;
+        LobbyWidget var2Lifetime1;
         if (param1 >= -59) {
           return;
         }
         try {
-          var4 = (ci) (param0.field_I.beginBackward(-18110));
+          var4 = (LobbyWidget) (param0.field_I.beginBackward(-18110));
           var2 = var4;
           while (var4 != null) {
             var4.field_pb = 0;
             var4.field_vb = 0;
             var4.field_N = 0;
             var4.field_V = 0;
-            var4 = (ci) (param0.field_I.nextBackward((byte) -102));
+            var4 = (LobbyWidget) (param0.field_I.nextBackward((byte) -102));
             var2Lifetime1 = var4;
           }
           param0.field_N = 0;

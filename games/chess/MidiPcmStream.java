@@ -1256,19 +1256,19 @@ final class MidiPcmStream extends PcmStream {
         this.field_t[param2] = param0;
     }
 
-    final static void a(PacketBuffer param0, ln param1, boolean param2, int param3) {
+    final static void a(PacketBuffer param0, LobbyTableRow param1, boolean param2, int param3) {
         int var8 = 0;
-        ln stackIn_8_0 = null;
+        LobbyTableRow stackIn_8_0 = null;
         boolean stackIn_9_1 = false;
-        ln stackIn_11_0 = null;
+        LobbyTableRow stackIn_11_0 = null;
         boolean stackIn_12_1 = false;
-        ln stackIn_14_0 = null;
+        LobbyTableRow stackIn_14_0 = null;
         boolean stackIn_15_1 = false;
-        ln stackIn_17_0 = null;
+        LobbyTableRow stackIn_17_0 = null;
         boolean stackIn_18_1 = false;
-        ln stackIn_20_0 = null;
+        LobbyTableRow stackIn_20_0 = null;
         int stackIn_21_1 = 0;
-        ln stackIn_24_0 = null;
+        LobbyTableRow stackIn_24_0 = null;
         boolean stackIn_25_1 = false;
         int stackIn_28_0 = 0;
         int stackIn_31_0 = 0;
@@ -1295,26 +1295,26 @@ final class MidiPcmStream extends PcmStream {
           param1.field_hc = param0.readUnsignedByte(-111);
           param1.field_ic = param0.readUnsignedByte(-99);
           var4_int = param0.readUnsignedByte(-93);
-          stackIn_8_0 = (ln) (param1);
+          stackIn_8_0 = (LobbyTableRow) (param1);
           stackIn_9_1 = ((var4_int & 128) != 0);
           stackIn_8_0.field_Yb = stackIn_9_1;
-          stackIn_11_0 = (ln) (param1);
+          stackIn_11_0 = (LobbyTableRow) (param1);
           stackIn_12_1 = ((8 & var4_int) != 0);
           stackIn_11_0.field_ac = stackIn_12_1;
-          stackIn_14_0 = (ln) (param1);
+          stackIn_14_0 = (LobbyTableRow) (param1);
           stackIn_15_1 = ((32 & var4_int) != 0);
           stackIn_14_0.field_lc = stackIn_15_1;
-          stackIn_17_0 = (ln) (param1);
+          stackIn_17_0 = (LobbyTableRow) (param1);
           stackIn_18_1 = (0 != (64 & var4_int));
           stackIn_17_0.field_Vb = stackIn_18_1;
-          stackIn_20_0 = (ln) (param1);
+          stackIn_20_0 = (LobbyTableRow) (param1);
           if ((var4_int & 16) == 0) {
             stackIn_21_1 = 1;
           } else {
             stackIn_21_1 = 2;
           }
           stackIn_20_0.field_Mb = stackIn_21_1;
-          stackIn_24_0 = (ln) (param1);
+          stackIn_24_0 = (LobbyTableRow) (param1);
           stackIn_25_1 = (param1.field_Yb) && (param1.field_Xb < param1.field_hc);
           stackIn_24_0.field_Pb = stackIn_25_1;
           stackIn_28_0 = ((var4_int & 4) == 0) ? 0 : 1;

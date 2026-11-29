@@ -80,7 +80,7 @@ final class IntHashTable {
               ka.field_g[var5] = n.field_d[var5];
             }
             ka.field_g[-3 + var4] = "";
-            ka.field_g[-2 + var4] = ph.field_m;
+            ka.field_g[-2 + var4] = EncodedNameLoginCredentials.field_m;
             cb.field_k[var4 - 2] = 0;
             fi.field_c[0] = 4;
             ka.field_g[var4 - 1] = sj.field_m;

@@ -8,7 +8,7 @@ final class BoundedRandomAccessFile {
     private long field_b;
     private long field_a;
     static int field_h;
-    static ci field_f;
+    static LobbyWidget field_f;
     static String field_j;
     static int field_i;
     static long field_e;
@@ -104,7 +104,7 @@ final class BoundedRandomAccessFile {
         this.field_c.seek(param0);
         this.field_a = param0;
         if (param1 != -11526) {
-          field_f = (ci) null;
+          field_f = (LobbyWidget) null;
           return;
         }
     }
@@ -244,7 +244,7 @@ final class BoundedRandomAccessFile {
         if (param0 == 10992) {
           return;
         }
-        field_f = (ci) null;
+        field_f = (LobbyWidget) null;
     }
 
     BoundedRandomAccessFile(File param0, String param1, long param2) throws IOException {

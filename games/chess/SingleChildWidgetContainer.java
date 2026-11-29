@@ -4,7 +4,7 @@
 import java.util.*;
 
 abstract class SingleChildWidgetContainer extends UiWidget implements WidgetContainerMarker {
-    static ug field_H;
+    static LoginCredentialType field_H;
     static String field_J;
     static String field_E;
     static AudioOutput field_F;
@@ -434,7 +434,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
     }
 
     final static boolean a(String param0, long param1, int param2) {
-        ve var4 = null;
+        ContactListRow var4 = null;
         RuntimeException var4_ref = null;
         boolean stackIn_12_0 = false;
         RuntimeException stackIn_15_0 = null;
@@ -445,7 +445,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           if (param2 != 29712) {
             return false;
           }
-          var4 = ProxySocketConnector.a(param2 ^ -29713, param0);
+          var4 = ProxySocketConnector.findFriendByName(param2 ^ -29713, param0);
           if (var4 != null &&
             var4.field_Lb != null) {
             return true;
@@ -508,7 +508,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
     static {
         field_J = "Disruptive behaviour";
         field_E = "Buying or selling an account";
-        field_H = new ug(2);
+        field_H = new LoginCredentialType(2);
         field_K = "Offensive account name";
         field_D = new AccountRequestState();
         field_L = true;

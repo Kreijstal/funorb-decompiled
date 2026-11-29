@@ -4,7 +4,7 @@
 final class pi {
     static mh field_c;
     static String field_a;
-    static dh field_d;
+    static LobbyContextMenuController field_d;
     static String field_b;
 
     final static void a(int param0) {
@@ -37,7 +37,7 @@ final class pi {
           var15 = var13;
           var2 = var15.readUnsignedByte(-125);
           if (param0 < 102) {
-            field_d = (dh) null;
+            field_d = (LobbyContextMenuController) null;
           }
           var3 = (pg) (nd.field_h.beginBackward(-18110));
           while (var3 != null) {
@@ -53,7 +53,7 @@ final class pi {
           }
           var4 = var15.readUnsignedByte(-89);
           if (var4 != 0) {
-            ag.field_d[0] = ci.field_J;
+            ag.field_d[0] = LobbyWidget.field_J;
             var5 = var3.field_u;
             for (var6_int = 1; var6_int < var4; var6_int++) {
               ag.field_d[var6_int] = var13.readString(0);

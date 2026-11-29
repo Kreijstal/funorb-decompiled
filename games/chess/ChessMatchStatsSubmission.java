@@ -282,7 +282,7 @@ final class ChessMatchStatsSubmission extends IntrusiveNode {
           if (!EmailFormatValidator.h(105)) {
             return false;
           }
-          if ((8 & r.field_Eb) == 0) {
+          if ((8 & LobbyPlayerRow.field_Eb) == 0) {
             return true;
           }
           return false;
@@ -290,7 +290,7 @@ final class ChessMatchStatsSubmission extends IntrusiveNode {
         if (!EmailFormatValidator.h(105)) {
           return false;
         }
-        if ((8 & r.field_Eb) == 0) {
+        if ((8 & LobbyPlayerRow.field_Eb) == 0) {
           return true;
         }
         return false;

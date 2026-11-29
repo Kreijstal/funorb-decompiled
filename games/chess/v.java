@@ -192,7 +192,7 @@ final class v {
           }
           stackIn_11_0 = param0 ^ 13172;
           stackIn_12_1 = !(SecondaryNodeDeque.field_f >= 13);
-          MusicPatch.field_j = cf.createAccountSuccessResult(stackIn_11_0, stackIn_12_1);
+          MusicPatch.field_j = LobbyContextMenu.createAccountSuccessResult(stackIn_11_0, stackIn_12_1);
           var6 = (String[]) null;
           IntrusiveDeque.a((byte) 98, (String[]) null);
           return;

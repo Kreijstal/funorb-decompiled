@@ -4,14 +4,14 @@
 final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetActivationListener {
     private NameSuggestionListener field_N;
     static int[] field_P;
-    static ci[] field_K;
+    static LobbyWidget[] field_K;
     static boolean field_Q;
     static boolean[][] field_L;
     static int[] field_M;
     private String[] field_O;
     private InteractiveWidget[] field_R;
 
-    final static void a(ln param0, boolean param1, int param2, boolean param3) {
+    final static void a(LobbyTableRow param0, boolean param1, int param2, boolean param3) {
         tl dupTemp$0 = null;
         int var17_int = 0;
         int var24 = 0;
@@ -117,7 +117,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         var26 = Chess.field_G;
         try {
           if (!param1) {
-            if (ci.f(-48)) {
+            if (LobbyWidget.f(-48)) {
               stackIn_12_0 = (!param0.field_Vb) ? 1 : 0;
             } else {
               stackIn_12_0 = 0;
@@ -148,7 +148,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               stackIn_29_0.field_gb = stackIn_30_1;
             }
             if (RegistrationAgreementPane.field_P[0][2].field_Db) {
-              if (ci.f(-48)) {
+              if (LobbyWidget.f(-48)) {
                 pc.field_Mb = th.field_f;
               } else {
                 pc.field_Mb = MatchingFieldValidator.substituteIndexedPlaceholders(jd.field_e, new String[]{pd.field_Rb.field_Gb}, (byte) -54);
@@ -186,7 +186,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                         DelegatingCanvas.field_f[var9] = (byte) 0;
                       }
                     } else {
-                      DelegatingCanvas.field_f[var7 / 8] = (byte)dm.bitwiseXor((int) DelegatingCanvas.field_f[var7 / 8], 1 << ce.bitwiseAnd(var7, 7));
+                      DelegatingCanvas.field_f[var7 / 8] = (byte)LoginCredentials.bitwiseXor((int) DelegatingCanvas.field_f[var7 / 8], 1 << ce.bitwiseAnd(var7, 7));
                     }
                   }
                 } else {
@@ -420,7 +420,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                       SoundCache.field_d[var18 / 8] = (byte)ce.bitwiseAnd((int) SoundCache.field_d[var18 / 8], ~(1 << ce.bitwiseAnd(var18, 7)));
                     }
                   } else {
-                    SoundCache.field_d[(var9 + var6Lifetime4) / 8] = (byte)dm.bitwiseXor((int) SoundCache.field_d[(var9 + var6Lifetime4) / 8], 1 << ce.bitwiseAnd(var9 + var6Lifetime4, 7));
+                    SoundCache.field_d[(var9 + var6Lifetime4) / 8] = (byte)LoginCredentials.bitwiseXor((int) SoundCache.field_d[(var9 + var6Lifetime4) / 8], 1 << ce.bitwiseAnd(var9 + var6Lifetime4, 7));
                   }
                 }
               }
@@ -430,13 +430,13 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               }
               if (var9 >= 0 &&
                 var17.field_Db) {
-                if (null == ln.field_qc) {
+                if (null == LobbyTableRow.field_qc) {
                   var18_ref = null;
                 } else {
-                  if (null == ln.field_qc[var7]) {
+                  if (null == LobbyTableRow.field_qc[var7]) {
                     var18_ref = null;
                   } else {
-                    var18_ref = ln.field_qc[var7][var9];
+                    var18_ref = LobbyTableRow.field_qc[var7][var9];
                   }
                 }
                 if (null == in.field_f) {

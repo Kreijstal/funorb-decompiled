@@ -20,20 +20,20 @@ final class hh extends IntrusiveNode {
 
     final static boolean d(byte param0) {
         if (param0 <= -121) {
-          return MidiPcmStream.field_A == ci.field_ub ? true : false;
+          return MidiPcmStream.field_A == LobbyWidget.field_ub ? true : false;
         }
         field_j = (String) null;
-        return MidiPcmStream.field_A == ci.field_ub ? true : false;
+        return MidiPcmStream.field_A == LobbyWidget.field_ub ? true : false;
     }
 
-    final static ve a(int param0, String param1) {
+    final static ContactListRow a(int param0, String param1) {
         String var2 = null;
-        ve var3 = null;
+        ContactListRow var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
-        ve stackIn_15_0 = null;
+        ContactListRow stackIn_15_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -44,7 +44,7 @@ final class hh extends IntrusiveNode {
           if (param0 != -15024) {
             hh.d((byte) -52);
           }
-          if (null == r.field_Ib) {
+          if (null == LobbyPlayerRow.field_Ib) {
             return null;
           }
           var6 = (CharSequence) ((Object) param1);
@@ -52,7 +52,7 @@ final class hh extends IntrusiveNode {
           if (var2 == null) {
             var2 = param1;
           }
-          var3 = (ve) (r.field_Ib.get((long)var2.hashCode(), 3000));
+          var3 = (ContactListRow) (LobbyPlayerRow.field_Ib.get((long)var2.hashCode(), 3000));
           while (true) {
             if (var3 == null) {
               return null;
@@ -63,7 +63,7 @@ final class hh extends IntrusiveNode {
               var4 = var3.field_Fb;
             }
             if (!var4.equals(var2)) {
-              var3 = (ve) (r.field_Ib.nextWithSameKey(true));
+              var3 = (ContactListRow) (LobbyPlayerRow.field_Ib.nextWithSameKey(true));
               continue;
             }
             break;

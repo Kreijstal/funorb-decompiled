@@ -12,7 +12,7 @@ final class il {
         field_b = (int[][]) null;
     }
 
-    final static void a(ci param0, ci param1, byte param2) {
+    final static void a(LobbyWidget param0, LobbyWidget param1, byte param2) {
         try {
           if (param0.field_I == null) {
             param0.field_I = new IntrusiveDeque();
@@ -26,8 +26,8 @@ final class il {
           if (param2 != 15) {
             field_a = 90;
           }
-          if (r.field_Ib == null) {
-            r.field_Ib = new SecondaryNodeHashTable(64);
+          if (LobbyPlayerRow.field_Ib == null) {
+            LobbyPlayerRow.field_Ib = new SecondaryNodeHashTable(64);
           }
           me.field_e = param0.field_I;
           cl.field_e = param1.field_I;

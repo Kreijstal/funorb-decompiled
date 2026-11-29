@@ -10,7 +10,7 @@ final class ChessMatchState {
     byte field_h;
     int field_c;
     int field_l;
-    static ci field_o;
+    static LobbyWidget field_o;
     int field_k;
     static int field_g;
     int field_j;
@@ -44,7 +44,7 @@ final class ChessMatchState {
         int var6 = 0;
         int var7 = Chess.field_G;
         if (param0 > -86) {
-          field_o = (ci) null;
+          field_o = (LobbyWidget) null;
         }
         RgbSprite[] var1 = new RgbSprite[h.field_n];
         for (var2 = 0; h.field_n > var2; var2++) {

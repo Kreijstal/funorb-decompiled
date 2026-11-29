@@ -7,7 +7,7 @@ final class BufferedSocket implements Runnable {
     private PlatformTask field_f;
     private int field_q;
     private boolean field_l;
-    static ci field_d;
+    static LobbyWidget field_d;
     private int field_r;
     static int field_k;
     static String field_n;
@@ -278,7 +278,7 @@ final class BufferedSocket implements Runnable {
             }
           }
           var9Lifetime1 = var17.field_t;
-          r.k(3029);
+          LobbyPlayerRow.pushRasterTarget(3029);
           var17.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_h, SoftwareRasterizer.field_c);
           var15 = new RgbSprite(var9Lifetime1, var9Lifetime1);
@@ -328,9 +328,9 @@ final class BufferedSocket implements Runnable {
 
     final static void b(int param0) {
         int var1 = -2 / ((-19 - param0) / 49);
-        if (Chess.field_E != ph.field_j.field_i) {
-          cb.field_a = cb.field_a + (-Chess.field_E + ph.field_j.field_i);
-          Chess.field_E = ph.field_j.field_i;
+        if (Chess.field_E != EncodedNameLoginCredentials.field_j.field_i) {
+          cb.field_a = cb.field_a + (-Chess.field_E + EncodedNameLoginCredentials.field_j.field_i);
+          Chess.field_E = EncodedNameLoginCredentials.field_j.field_i;
         }
         if (CachedArchiveSource.field_F > 0) {
           CachedArchiveSource.field_F = CachedArchiveSource.field_F - 1;

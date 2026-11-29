@@ -31,8 +31,8 @@ final class DirectByteStorage extends ByteStorage {
 
     final static void a(ResourceArchive param0, int param1) {
         RuntimeException runtimeException = null;
-        ci var2 = null;
-        ci var3 = null;
+        LobbyWidget var2 = null;
+        LobbyWidget var3 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -41,17 +41,17 @@ final class DirectByteStorage extends ByteStorage {
           wk.field_g = wk.a(param0, 1, "display_name_changed", "basic");
           ValidationStatusWidget.field_bb = new ok(0L, SecondaryNodeDeque.field_b, tn.field_l, AchievementNotification.field_m);
           fg.field_d = new ok(0L, SecondaryNodeDeque.field_b, d.field_Lb, KeyboardInputHandler.field_b);
-          hb.field_a = new ci(0L, (ci) null);
-          ChessMoveRecord.field_c = new ci(0L, EditableTextField.field_P);
+          hb.field_a = new LobbyWidget(0L, (LobbyWidget) null);
+          ChessMoveRecord.field_c = new LobbyWidget(0L, EditableTextField.field_P);
           ChessMoveRecord.field_c.field_fb = param1;
-          NineSlicePanelSprites.field_e = new ci(0L, bo.field_e, ei.field_s);
-          MusicPatch.field_t = new ci(0L, DualLinkNode.field_j, hm.field_b);
-          SecondaryNodeHashTable.field_h = new ci(0L, sj.field_k);
-          hb.field_a.a((byte) 123, ChessMoveRecord.field_c);
-          hb.field_a.a((byte) 124, NineSlicePanelSprites.field_e);
-          hb.field_a.a((byte) 123, MusicPatch.field_t);
-          hb.field_a.a((byte) 125, ValidationStatusWidget.field_bb);
-          hb.field_a.a((byte) 127, SecondaryNodeHashTable.field_h);
+          NineSlicePanelSprites.field_e = new LobbyWidget(0L, bo.field_e, LobbyWidgetNode.field_s);
+          MusicPatch.field_t = new LobbyWidget(0L, DualLinkNode.field_j, hm.field_b);
+          SecondaryNodeHashTable.field_h = new LobbyWidget(0L, sj.field_k);
+          hb.field_a.addChildWidget((byte) 123, ChessMoveRecord.field_c);
+          hb.field_a.addChildWidget((byte) 124, NineSlicePanelSprites.field_e);
+          hb.field_a.addChildWidget((byte) 123, MusicPatch.field_t);
+          hb.field_a.addChildWidget((byte) 125, ValidationStatusWidget.field_bb);
+          hb.field_a.addChildWidget((byte) 127, SecondaryNodeHashTable.field_h);
           ValidationStatusWidget.field_bb.field_Kb.field_Jb.a(EditableTextField.field_P, param1 + 2147483647);
           var2 = ValidationStatusWidget.field_bb.field_Kb.field_Jb;
           ValidationStatusWidget.field_bb.field_Kb.field_Jb.field_cb = 1;
@@ -170,7 +170,7 @@ final class DirectByteStorage extends ByteStorage {
           var7 = var5_int - 10;
           if (param0.field_j > 0 &&
             null != param0.field_y) {
-            dh.a((byte) 95);
+            LobbyContextMenuController.a((byte) 95);
           }
           ResourceArchive.field_a = 0;
           if (param2 >= -67) {
@@ -225,7 +225,7 @@ final class DirectByteStorage extends ByteStorage {
                         stackIn_45_0Lifetime1 = var17;
                         stackIn_45_1Lifetime1 = var16 << 4;
                         var18 = stackIn_45_0Lifetime1 + stackIn_45_1Lifetime1;
-                        ve.field_Hb[var18] = var8;
+                        ContactListRow.field_Hb[var18] = var8;
                         FullscreenStatusDialog.field_eb[var16] = var17 + 1;
                         if (param0.field_j > 0 &&
                           null != param0.field_y) {
@@ -334,7 +334,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static void createPlayerActionContext(long param0, String param1, byte param2, nb param3, int param4, ci param5, int[] param6, int param7, String param8) {
+    final static void createPlayerActionContext(long param0, String param1, byte param2, ScrollableLobbyPanel param3, int param4, LobbyWidget param5, int[] param6, int param7, String param8) {
         RuntimeException runtimeException = null;
         int var10_int = 0;
         RuntimeException stackIn_5_0 = null;
@@ -351,7 +351,7 @@ final class DirectByteStorage extends ByteStorage {
         RuntimeException decompiledCaughtException = null;
         try {
           ud.field_d = param3;
-          pi.field_d = new dh(param5, param0, param8, param1, param7, param4, param6);
+          pi.field_d = new LobbyContextMenuController(param5, param0, param8, param1, param7, param4, param6);
           var10_int = -39 % ((param2 + 30) / 50);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -398,7 +398,7 @@ final class DirectByteStorage extends ByteStorage {
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */
-    final static void createPlayerActionContextWithIntGuard(long param0, String param1, int param2, nb param3, int param4, ci param5, int[] param6, int param7, String param8) {
+    final static void createPlayerActionContextWithIntGuard(long param0, String param1, int param2, ScrollableLobbyPanel param3, int param4, LobbyWidget param5, int[] param6, int param7, String param8) {
         RuntimeException runtimeException = null;
         int var10_int = 0;
         RuntimeException stackIn_5_0 = null;
@@ -415,7 +415,7 @@ final class DirectByteStorage extends ByteStorage {
         RuntimeException decompiledCaughtException = null;
         try {
           ud.field_d = param3;
-          pi.field_d = new dh(param5, param0, param8, param1, param7, param4, param6);
+          pi.field_d = new LobbyContextMenuController(param5, param0, param8, param1, param7, param4, param6);
           var10_int = -39 % ((param2 + 30) / 50);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

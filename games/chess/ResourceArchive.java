@@ -727,7 +727,7 @@ final class ResourceArchive {
           this.field_m = (Object[]) (this.field_m[5]);
         }
         if (!this.field_k) {
-          this.field_m[param0] = TextFieldValidator.storeBytes(dm.bitwiseXor(param1, 20325), this.field_i.takeGroupData(param0, 1), false);
+          this.field_m[param0] = TextFieldValidator.storeBytes(LoginCredentials.bitwiseXor(param1, 20325), this.field_i.takeGroupData(param0, 1), false);
         } else {
           this.field_m[param0] = this.field_i.takeGroupData(param0, 1);
         }

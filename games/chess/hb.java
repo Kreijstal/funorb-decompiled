@@ -3,7 +3,7 @@
  */
 final class hb {
     static RgbSprite[][] field_b;
-    static ci field_a;
+    static LobbyWidget field_a;
 
     final static jd[] a(int param0) {
         RuntimeException var1 = null;
@@ -11,9 +11,9 @@ final class hb {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 2) {
-            field_a = (ci) null;
+            field_a = (LobbyWidget) null;
           }
-          stackIn_4_0 = new jd[]{ph.field_g, NineSlicePanelSprites.field_g, dn.field_f};
+          stackIn_4_0 = new jd[]{EncodedNameLoginCredentials.field_g, NineSlicePanelSprites.field_g, dn.field_f};
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -92,7 +92,7 @@ final class hb {
           var14 = param3[4] * var28 + var27 * param3[3] + param3[5] * var29 >> 14;
           var16 = param3[6] * var24 + param3[7] * var25 + var26 * param3[8] >> 14;
           if (param2 != -98) {
-            field_a = (ci) null;
+            field_a = (LobbyWidget) null;
           }
           var20 = var28 * param3[10] + (var27 * param3[9] + param3[11] * var29) >> 14;
           var21 = param3[0] - param1[0];
@@ -144,7 +144,7 @@ final class hb {
                 jd.field_i[var23] = -2147483648;
               }
               if (param0) {
-                ve.field_Gb[var23] = var27 >> pd.field_Tb;
+                ContactListRow.field_Gb[var23] = var27 >> pd.field_Tb;
                 SocketArchiveNetworkClient.field_u[var23] = var28 >> pd.field_Tb;
                 AgeValidator.field_p[var23] = var29;
               }
@@ -180,7 +180,7 @@ final class hb {
                 var26 = param5.field_s[var23];
                 DualLinkNode.field_n[var23] = var9 + (var26 * var18 + (var12 * var24 + var15 * var25) >> 16);
                 wk.field_d[var23] = var10 + (var26 * var19 + var13 * var24 + var25 * var16 >> 16);
-                ld.field_p[var23] = (var14 * var24 + (var17 * var25 + var20 * var26) >> 16) + var11;
+                LobbyChatMessage.field_p[var23] = (var14 * var24 + (var17 * var25 + var20 * var26) >> 16) + var11;
                 var23++;
                 if (var30 != 0) {
                   decompiledFrameCompleted0 = false;

@@ -6,7 +6,7 @@ import java.util.*;
 abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerMarker {
     static IntrusiveDeque field_D;
     UiWidget[] field_E;
-    static ci field_G;
+    static LobbyWidget field_G;
     static String field_H;
     static int field_F;
 
@@ -502,7 +502,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
             }
           }
           if (param2 != -1) {
-            field_G = (ci) null;
+            field_G = (LobbyWidget) null;
           }
           var5_int = param1;
           if (var5_int != 80) {
@@ -731,7 +731,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
 
     final boolean isFocused(byte param0) {
         if (param0 != -67) {
-          field_G = (ci) null;
+          field_G = (LobbyWidget) null;
         }
         return this.getFocusedChild(-31830) != null ? true : false;
     }
