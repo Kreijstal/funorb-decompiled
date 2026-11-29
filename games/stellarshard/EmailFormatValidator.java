@@ -33,7 +33,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_2_0 = (OverlayUiTheme) null;
             return stackIn_2_0;
           }
-          stackIn_6_0 = (null != ByteStorage.a(108, param1)) ? 0 : 1;
+          stackIn_6_0 = (null != ByteStorage.validateEmailAddress(108, param1)) ? 0 : 1;
           var3_int = stackIn_6_0;
           if (var3_int != 0) {
             stackIn_10_0 = AccountTextCharacterCheck.field_c;

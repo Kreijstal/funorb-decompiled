@@ -294,7 +294,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (param0 != 1) {
           return (ResourceArchive) null;
         }
-        return IsaacRandom.a(1, 255, param1, false, false, true);
+        return IsaacRandom.createCachedResourceArchive(1, 255, param1, false, false, true);
     }
 
     static {

@@ -169,7 +169,7 @@ final class PcmStreamMixer extends PcmStream {
     private final void insertListenerByDeadline(IntrusiveNode param0, PcmMixerListener param1) {
         while (true) {
           if (param0 == this.field_r.sentinel) {
-            AgeValidator.a(103, param1, param0);
+            AgeValidator.insertNodeBefore(103, param1, param0);
             this.field_q = ((PcmMixerListener) (this.field_r.sentinel.next)).field_l;
             return;
           }
@@ -179,7 +179,7 @@ final class PcmStreamMixer extends PcmStream {
           }
           break;
         }
-        AgeValidator.a(103, param1, param0);
+        AgeValidator.insertNodeBefore(103, param1, param0);
         this.field_q = ((PcmMixerListener) (this.field_r.sentinel.next)).field_l;
         return;
     }

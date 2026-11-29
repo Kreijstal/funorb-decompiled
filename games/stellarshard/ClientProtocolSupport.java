@@ -114,14 +114,14 @@ final class ClientProtocolSupport {
               DropTargetWidgetContainer.field_F = false;
               var3_int = 1;
             }
-            NetworkArchiveRequest.drawStartupProgressBar(ValidationStatusWidget.h(-1064120735), 2, PcmOutputWorker.field_a, FullscreenStatusDialog.l(50), var3_int != 0);
+            NetworkArchiveRequest.drawStartupProgressBar(ValidationStatusWidget.getStartupLoadingLabel(-1064120735), 2, PcmOutputWorker.field_a, FullscreenStatusDialog.getStartupLoadingProgress(50), var3_int != 0);
           } else {
             if (ClientInputTiming.hasStartupLogoFinished((byte) 105)) {
               if (RankingRequestState.field_d == 0) {
                 ArchiveLoadStep.drawDialogBackdropAndLayers((byte) -121, param2, false);
                 RichTextLayout.drawRasterToCanvas(param0, 0, 0, (byte) -24);
               } else {
-                ByteStorage.a(param0, param1 - 101);
+                ByteStorage.drawStartupProgressToCanvas(param0, param1 - 101);
               }
             } else {
               SoftwareRasterizer.clearRaster();
@@ -164,7 +164,7 @@ final class ClientProtocolSupport {
           try {
             try {
               var4 = param0.getCodeBase();
-              var3 = TextFieldValidator.a(param0, var4, 118).getFile();
+              var3 = TextFieldValidator.applyAppletSessionSettingsToUrl(param0, var4, 118).getFile();
               JavaScriptBridge.callWithArguments(new Object[]{"home", var3 + "home.ws"}, false, "updatelinks", param0);
               JavaScriptBridge.callWithArguments(new Object[]{"gamelist", var3 + "togamelist.ws"}, false, "updatelinks", param0);
               JavaScriptBridge.callWithArguments(new Object[]{"serverlist", var3 + "toserverlist.ws"}, false, "updatelinks", param0);

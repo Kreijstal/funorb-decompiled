@@ -49,7 +49,7 @@ final class OverlayUiTheme {
             return;
           }
           GameEntity.setOverlayFontMetrics(param4, -29770, param10, param12, param5);
-          ArchiveRequest.a(param0, param3, -126);
+          ArchiveRequest.setOverlayAnchor(param0, param3, -126);
           NetworkArchiveRequest.a(14835, param13, param20, param11, param2, param7);
           ViewportSizingController.configurePanelFrame(param16, param6, param1, -100);
           IntrusiveNodeHashTable.a(11130, param18, param14, param15);

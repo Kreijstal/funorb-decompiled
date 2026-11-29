@@ -19,12 +19,12 @@ final class StartupAndAchievementQueries {
         try {
           StatefulSpriteWidgetRenderer.field_p = param2 * MatchingFieldValidator.getClientTickRate((byte) -106) / 1000;
           AchievementRecorder.decodeStartupLogoSound(param0, 23987);
-          EditableTextField.a(36, param0);
+          EditableTextField.loadStartupLogoMeshesAndMaterials(36, param0);
           StartupFrameResources.loadStartupFinalFrameSlices(param0, 3);
           if (!param1) {
             field_a = 106;
           }
-          TextFieldValidator.e(25536);
+          TextFieldValidator.initializeLogoRasterization(25536);
           LoginHandshakeStage.buildStartupLogoGlowSprite((byte) -84);
           StartupUiState.field_d = 0 - StatefulSpriteWidgetRenderer.field_p;
         } catch (RuntimeException runtimeException) {

@@ -16,7 +16,7 @@ final class PendingRankingTableRequest extends IntrusiveNode {
     static int field_p;
     int field_t;
 
-    final static boolean a(int param0, String param1) {
+    final static boolean matchesLocalDisplayName(int param0, String param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         boolean stackIn_4_0 = false;

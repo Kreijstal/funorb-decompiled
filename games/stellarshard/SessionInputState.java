@@ -76,11 +76,11 @@ final class SessionInputState {
 
     final static void requestAccountUiRefresh(int param0) {
         if (10 == RankingRequestState.field_d) {
-          ArchiveRequest.f(107);
+          ArchiveRequest.resetAccountUiForReconnect(107);
           RankingRequestState.field_d = 11;
         } else {
           if (!DelayedInboundPacket.isLoginStartupAllowed(-72)) {
-            ArchiveRequest.f(107);
+            ArchiveRequest.resetAccountUiForReconnect(107);
             RankingRequestState.field_d = 11;
           }
         }

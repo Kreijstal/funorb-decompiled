@@ -55,7 +55,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean a(CharSequence param0, int param1) {
+    final static boolean hasValidDisplayNameCharacters(CharSequence param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_1_0 = false;
@@ -140,14 +140,14 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static QuickChatParameterType[] e(byte param0) {
+    final static QuickChatParameterType[] listQuickChatParameterTypes(byte param0) {
         if (param0 == 33) {
           return new QuickChatParameterType[]{LoginCredentialKind.field_a, RankingRowSorter.field_d, PasswordFieldRenderer.field_u, WidgetContainer.field_z, WidgetContainer.field_A, AccountFlowDefaults.field_c, CheckboxRenderer.field_m, FullscreenFocusCanvas.field_b, IconCheckboxRenderer.field_a, ConfirmedEmailAvailabilityValidator.field_n, ModalDialog.field_C, DualLinkDequeIterator.field_f, MouseHandler.field_c, ResourceDataSupport.field_b};
         }
         return (QuickChatParameterType[]) null;
     }
 
-    final static int a(int param0, boolean param1) {
+    final static int sampleFixedPointCosine(int param0, boolean param1) {
         int stackIn_5_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_15_0 = 0;

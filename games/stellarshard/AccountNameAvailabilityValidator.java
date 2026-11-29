@@ -122,7 +122,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param1);
-          if (!PasswordValidator.a(var4, 72)) {
+          if (!PasswordValidator.hasValidDisplayNameCharacters(var4, 72)) {
             stackIn_2_0 = GameFontResources.field_c;
             return stackIn_2_0;
           }

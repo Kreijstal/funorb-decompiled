@@ -22,7 +22,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                 field_F = false;
               }
               var2 = new java.net.URL(param1.getCodeBase(), "tosupport.ws");
-              param1.getAppletContext().showDocument(TextFieldValidator.a(param1, var2, -110), "_top");
+              param1.getAppletContext().showDocument(TextFieldValidator.applyAppletSessionSettingsToUrl(param1, var2, -110), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

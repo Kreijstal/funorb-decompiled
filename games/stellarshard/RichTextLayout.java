@@ -40,7 +40,7 @@ final class RichTextLayout extends TextLayout {
           var7 = param4.stringWidth(param1);
           var8.field_a[0] = -(var7 >> 1) + param3;
           var8.field_a[param1.length()] = (var7 >> 1) + param3;
-          ImageProducerRasterBuffer.a(1, 0, param1, var8, param4);
+          ImageProducerRasterBuffer.computeCaretPositions(1, 0, param1, var8, param4);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "pd.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -156,7 +156,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_41_1 = this.computeJustificationStep(var13, false, param2, param4.stringWidth(var13));
               }
-              ImageProducerRasterBuffer.a(stackIn_40_0, stackIn_41_1, var13, var14, param4);
+              ImageProducerRasterBuffer.computeCaretPositions(stackIn_40_0, stackIn_41_1, var13, var14, param4);
             }
             var11 = var11 + param1;
             this.field_a[var12Lifetime1] = var14;
@@ -238,7 +238,7 @@ final class RichTextLayout extends TextLayout {
           var8 = var7;
           var7.field_a[param3] = param0;
           var8.field_a[param2.length()] = param1.stringWidth(param2) + param0;
-          ImageProducerRasterBuffer.a(param3 + 1, 0, param2, var8, param1);
+          ImageProducerRasterBuffer.computeCaretPositions(param3 + 1, 0, param2, var8, param1);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "pd.O(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
@@ -270,7 +270,7 @@ final class RichTextLayout extends TextLayout {
           var9 = var8;
           var9.field_a[0] = param0 - param1.stringWidth(param3);
           var9.field_a[param3.length()] = param0;
-          ImageProducerRasterBuffer.a(1, 0, param3, var9, param1);
+          ImageProducerRasterBuffer.computeCaretPositions(1, 0, param3, var9, param1);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "pd.N(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }

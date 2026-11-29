@@ -15,10 +15,10 @@ final class Base37DisplayNameDecoder {
 
     final static Sprite[] createWidgetBevelSprites(int param0, int param1, int param2, int param3) {
         if (param3 == -17768) {
-          return DisplayMode.a(param1, param0, 1, -128, param2);
+          return DisplayMode.createSolidNineSliceSprites(param1, param0, 1, -128, param2);
         }
         field_a = 35;
-        return DisplayMode.a(param1, param0, 1, -128, param2);
+        return DisplayMode.createSolidNineSliceSprites(param1, param0, 1, -128, param2);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -73,7 +73,7 @@ final class Base37DisplayNameDecoder {
     }
 
     static {
-        ConfirmedEmailAvailabilityValidator.a(50, (byte) 63);
+        ConfirmedEmailAvailabilityValidator.configureMembershipSlideshowTiming(50, (byte) 63);
         field_b = new AccountPasswordRules();
     }
 }

@@ -33,7 +33,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             PendingRankingListRequest.field_s = new Sprite(var9, var10);
             AchievementRecorder.pushSpriteRasterTarget(PendingRankingListRequest.field_s, 1);
             var15.drawRotatedAboutBilinear(112, 144, var15.field_w << 4, var15.field_x << 4, -this.field_I << 10, 4096);
-            DefaultTextWidgetRenderer.b((byte) -58);
+            DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
             PendingRankingListRequest.field_s.drawAdditive(-var15.field_w + var5, -var15.field_x + var6, 256);
             return;
           }
@@ -41,7 +41,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             PendingRankingListRequest.field_s = new Sprite(var9, var10);
             AchievementRecorder.pushSpriteRasterTarget(PendingRankingListRequest.field_s, 1);
             var15.drawRotatedAboutBilinear(112, 144, var15.field_w << 4, var15.field_x << 4, -this.field_I << 10, 4096);
-            DefaultTextWidgetRenderer.b((byte) -58);
+            DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
             PendingRankingListRequest.field_s.drawAdditive(-var15.field_w + var5, -var15.field_x + var6, 256);
             return;
           }
@@ -49,14 +49,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
             AchievementRecorder.pushSpriteRasterTarget(PendingRankingListRequest.field_s, 1);
             SoftwareRasterizer.clearRaster();
             var15.drawRotatedAboutBilinear(112, 144, var15.field_w << 4, var15.field_x << 4, -this.field_I << 10, 4096);
-            DefaultTextWidgetRenderer.b((byte) -58);
+            DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
             PendingRankingListRequest.field_s.drawAdditive(-var15.field_w + var5, -var15.field_x + var6, 256);
             return;
           }
           PendingRankingListRequest.field_s = new Sprite(var9, var10);
           AchievementRecorder.pushSpriteRasterTarget(PendingRankingListRequest.field_s, 1);
           var15.drawRotatedAboutBilinear(112, 144, var15.field_w << 4, var15.field_x << 4, -this.field_I << 10, 4096);
-          DefaultTextWidgetRenderer.b((byte) -58);
+          DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
           PendingRankingListRequest.field_s.drawAdditive(-var15.field_w + var5, -var15.field_x + var6, 256);
           return;
         }
@@ -68,7 +68,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             PendingRankingListRequest.field_s = new Sprite(var9Lifetime1, var10Lifetime1);
             AchievementRecorder.pushSpriteRasterTarget(PendingRankingListRequest.field_s, 1);
             var18.drawRotatedAboutBilinear(112, 144, var18.field_w << 4, var18.field_x << 4, -this.field_I << 10, 4096);
-            DefaultTextWidgetRenderer.b((byte) -58);
+            DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
             PendingRankingListRequest.field_s.drawAdditive(-var18.field_w + var5, -var18.field_x + var6, 256);
             return;
           }
@@ -76,7 +76,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             PendingRankingListRequest.field_s = new Sprite(var9Lifetime1, var10Lifetime1);
             AchievementRecorder.pushSpriteRasterTarget(PendingRankingListRequest.field_s, 1);
             var18.drawRotatedAboutBilinear(112, 144, var18.field_w << 4, var18.field_x << 4, -this.field_I << 10, 4096);
-            DefaultTextWidgetRenderer.b((byte) -58);
+            DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
             PendingRankingListRequest.field_s.drawAdditive(-var18.field_w + var5, -var18.field_x + var6, 256);
             return;
           }
@@ -84,14 +84,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
             AchievementRecorder.pushSpriteRasterTarget(PendingRankingListRequest.field_s, 1);
             SoftwareRasterizer.clearRaster();
             var18.drawRotatedAboutBilinear(112, 144, var18.field_w << 4, var18.field_x << 4, -this.field_I << 10, 4096);
-            DefaultTextWidgetRenderer.b((byte) -58);
+            DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
             PendingRankingListRequest.field_s.drawAdditive(-var18.field_w + var5, -var18.field_x + var6, 256);
             return;
           }
           PendingRankingListRequest.field_s = new Sprite(var9Lifetime1, var10Lifetime1);
           AchievementRecorder.pushSpriteRasterTarget(PendingRankingListRequest.field_s, 1);
           var18.drawRotatedAboutBilinear(112, 144, var18.field_w << 4, var18.field_x << 4, -this.field_I << 10, 4096);
-          DefaultTextWidgetRenderer.b((byte) -58);
+          DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
           PendingRankingListRequest.field_s.drawAdditive(-var18.field_w + var5, -var18.field_x + var6, 256);
           return;
         }

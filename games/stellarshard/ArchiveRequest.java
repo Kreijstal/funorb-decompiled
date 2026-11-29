@@ -15,7 +15,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     abstract int getProgressPercent(boolean param0);
 
-    final static void f(int param0) {
+    final static void resetAccountUiForReconnect(int param0) {
         AchievementNotification.resetAccountFlowState(-1);
         SoundCache.field_a = true;
         SpriteState.field_r = true;
@@ -24,15 +24,15 @@ abstract class ArchiveRequest extends DualLinkNode {
           WhirlpoolHasher.a(false, 12757, ArchiveGroupLoadingStatus.field_b);
           return;
         }
-        ArchiveRequest.a(117, 22, -7);
+        ArchiveRequest.setOverlayAnchor(117, 22, -7);
         WhirlpoolHasher.a(false, 12757, ArchiveGroupLoadingStatus.field_b);
     }
 
     abstract byte[] getData(int param0);
 
-    public static void e(int param0) {
+    public static void clearOverlayAndMeshScratchReferences(int param0) {
         if (param0 != 16384) {
-          ArchiveRequest.a(-43, -90, 83);
+          ArchiveRequest.setOverlayAnchor(-43, -90, 83);
           field_z = null;
           field_r = null;
           return;
@@ -41,9 +41,9 @@ abstract class ArchiveRequest extends DualLinkNode {
         field_r = null;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setOverlayAnchor(int param0, int param1, int param2) {
         if (param2 > -115) {
-          ArchiveRequest.a(-70, -86, 61);
+          ArchiveRequest.setOverlayAnchor(-70, -86, 61);
           HighscoreResponseHandler.field_g = param1;
           DualLinkDequeIterator.field_b = param0;
           return;

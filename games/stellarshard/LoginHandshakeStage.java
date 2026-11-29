@@ -114,7 +114,7 @@ final class LoginHandshakeStage {
             LoginHandshakeStage.canParseIntInRadix(-70, false, 43, (CharSequence) null);
           }
           IntrusiveNode.field_d = param2;
-          ArchiveRequest.a(SoftwareRasterizer.field_i / 2, SoftwareRasterizer.field_b / 2, -116);
+          ArchiveRequest.setOverlayAnchor(SoftwareRasterizer.field_i / 2, SoftwareRasterizer.field_b / 2, -116);
           GameEntity.setOverlayFontMetrics(param0.field_x, -29770, param1.field_r + param1.field_x, param1.field_x, param0.field_r + param0.field_x);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "th.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
@@ -167,7 +167,7 @@ final class LoginHandshakeStage {
           int var2 = 104 / ((param0 + 41) / 39);
           SoftwareRasterizer.clearRaster();
           StartupUiState.field_d = 0;
-          TextHotspotBounds.a(4);
+          TextHotspotBounds.drawStartupLogoMeshes(4);
           var3 = var1.copy();
           for (var4 = 0; var4 < 15; var4++) {
             var3.drawSilhouette(-2, -2, 16777215);
@@ -175,7 +175,7 @@ final class LoginHandshakeStage {
           }
           RichTextLayout.field_s.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          DefaultTextWidgetRenderer.b((byte) -58);
+          DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "th.C(" + param0 + ')');
         }

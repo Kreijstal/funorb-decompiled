@@ -367,7 +367,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                     OverlayUiTheme.showAccountOptions((byte) 57);
                   }
                 } else {
-                  SingleChildWidgetContainer.g(16608);
+                  SingleChildWidgetContainer.requestAccountDialogAction17(16608);
                 }
               }
             }

@@ -112,7 +112,7 @@ abstract class FrameTimer {
         }
     }
 
-    final static void a(int param0) {
+    final static void applyQueuedKeyboardChanges(int param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;

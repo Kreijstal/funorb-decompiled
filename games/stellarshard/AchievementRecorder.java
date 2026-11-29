@@ -18,7 +18,7 @@ final class AchievementRecorder {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = 5 / ((param0 - 42) / 39);
-          stackIn_3_0 = (ProgressMessageDialog.a(true, param1) != null);
+          stackIn_3_0 = (ProgressMessageDialog.findSecondaryContactByName(true, param1) != null);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -48,7 +48,7 @@ final class AchievementRecorder {
     }
 
     final static void pushSpriteRasterTarget(Sprite param0, int param1) {
-        LabeledWidgetContainer.d(false);
+        LabeledWidgetContainer.saveCurrentRasterState(false);
         if (param1 != 1) {
           return;
         }
@@ -72,7 +72,7 @@ final class AchievementRecorder {
         if (TooltipState.field_c) {
           return;
         }
-        if (DualLinkNode.a(-1)) {
+        if (DualLinkNode.isStandaloneMode(-1)) {
           GamePacketState.field_c.addLast(-47, new PendingProgressSubmission(param1, param0, PendingRankingTableRequest.field_p, AccountTextCharacterCheck.field_f, ArchiveIndex.field_d, NineSliceRenderer.field_b));
           return;
         }

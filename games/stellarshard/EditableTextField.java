@@ -12,7 +12,7 @@ class EditableTextField extends InteractiveWidget {
     private int field_F;
     private int field_I;
 
-    final static BinaryBitmapFont a(String param0, String param1, ResourceArchive param2, int param3, ResourceArchive param4) {
+    final static BinaryBitmapFont loadNamedCoverageBitmapFont(String param0, String param1, ResourceArchive param2, int param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -289,15 +289,15 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    public static void m(int param0) {
+    public static void clearInboundPacketBuffer(int param0) {
         field_N = null;
         if (param0 < 110) {
           ResourceArchive var2 = (ResourceArchive) null;
-          EditableTextField.a(-3, (ResourceArchive) null);
+          EditableTextField.loadStartupLogoMeshesAndMaterials(-3, (ResourceArchive) null);
         }
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadStartupLogoMeshesAndMaterials(int param0, ResourceArchive param1) {
         int var3 = 0;
         int var4 = 0;
         StartupLogoMesh var5 = null;

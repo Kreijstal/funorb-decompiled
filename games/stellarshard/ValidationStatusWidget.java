@@ -20,7 +20,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static boolean e(byte param0) {
+    final static boolean pollLengthPrefixedGamePacket(byte param0) {
         if (GamePacketState.field_b == -1) {
           if (!GameEntity.readPendingGameSocketBytes(64, 1)) {
             return false;
@@ -29,7 +29,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           EditableTextField.field_N.position = 0;
         }
         if (param0 <= 111) {
-          ValidationStatusWidget.e((byte) -125);
+          ValidationStatusWidget.pollLengthPrefixedGamePacket((byte) -125);
           if (GamePacketState.field_b != -2) {
             return GameEntity.readPendingGameSocketBytes(64, GamePacketState.field_b);
           }
@@ -70,11 +70,11 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (param0 == 3690) {
           return null;
         }
-        ValidationStatusWidget.h(9);
+        ValidationStatusWidget.getStartupLoadingLabel(9);
         return null;
     }
 
-    final static void a(int param0, boolean param1, LoginCredentials param2, int param3, boolean param4) {
+    final static void writeLoginPacket(int param0, boolean param1, LoginCredentials param2, int param3, boolean param4) {
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -259,7 +259,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var19.drawRotatedAboutBilinear(112, 144, var19.field_w << 4, var19.field_x << 4, -this.field_N << 10, 4096);
-          DefaultTextWidgetRenderer.b((byte) -58);
+          DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
           this.field_O.drawAdditive(var9 - (var19.field_w >> 1), -var19.field_x + var10, 256);
           return;
         }
@@ -309,7 +309,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var24.drawRotatedAboutBilinear(112, 144, var24.field_w << 4, var24.field_x << 4, -this.field_N << 10, 4096);
-          DefaultTextWidgetRenderer.b((byte) -58);
+          DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
           this.field_O.drawAdditive(var9Lifetime1 - (var24.field_w >> 1), -var24.field_x + var10Lifetime1, 256);
           return;
         }
@@ -361,7 +361,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var29.drawRotatedAboutBilinear(112, 144, var29.field_w << 4, var29.field_x << 4, -this.field_N << 10, 4096);
-          DefaultTextWidgetRenderer.b((byte) -58);
+          DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
           this.field_O.drawAdditive(var9Lifetime2 - (var29.field_w >> 1), -var29.field_x + var10Lifetime2, 256);
           return;
         }
@@ -408,7 +408,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var33.drawRotatedAboutBilinear(112, 144, var33.field_w << 4, var33.field_x << 4, -this.field_N << 10, 4096);
-          DefaultTextWidgetRenderer.b((byte) -58);
+          DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
           this.field_O.drawAdditive(var9Lifetime3 - (var33.field_w >> 1), -var33.field_x + var10Lifetime3, 256);
           return;
         }
@@ -439,7 +439,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var38.drawRotatedAboutBilinear(112, 144, var38.field_w << 4, var38.field_x << 4, -this.field_N << 10, 4096);
-          DefaultTextWidgetRenderer.b((byte) -58);
+          DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
           this.field_O.drawAdditive(var9Lifetime4 - (var38.field_w >> 1), -var38.field_x + var10Lifetime4, 256);
           return;
         }
@@ -473,11 +473,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
         }
         var37.drawRotatedAboutBilinear(112, 144, var37.field_w << 4, var37.field_x << 4, -this.field_N << 10, 4096);
-        DefaultTextWidgetRenderer.b((byte) -58);
+        DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
         this.field_O.drawAdditive(var9Lifetime4 - (var37.field_w >> 1), -var37.field_x + var10Lifetime4, 256);
     }
 
-    final static String h(int param0) {
+    final static String getStartupLoadingLabel(int param0) {
         if (DiskCacheWorker.field_f < 2) {
           return IntrusiveDequeCursor.field_d;
         }

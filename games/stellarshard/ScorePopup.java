@@ -60,7 +60,7 @@ final class ScorePopup {
               return stackIn_19_0;
             }
           }
-          stackIn_22_0 = KeyHandler.a(var3[-1 + var3.length], param0 ^ -30);
+          stackIn_22_0 = KeyHandler.rejectNumericEmailDomainLabel(var3[-1 + var3.length], param0 ^ -30);
           return stackIn_22_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

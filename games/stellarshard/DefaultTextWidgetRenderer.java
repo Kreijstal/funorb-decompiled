@@ -79,7 +79,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var15 = stackIn_19_0;
             StartupLogoMesh.field_i.fillWidgetRectangleAlpha(this.getUnalignedTextOriginX(param0, var14, param4, false), this.field_o, this.field_o >>> 24, param0.field_n + (param2 + param0.field_k) + this.field_c + var13.field_b, var13.field_c, var15 - var14, (byte) 76);
           }
-          DefaultTextWidgetRenderer.b((byte) -58);
+          DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -133,7 +133,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
             IntrusiveNode.pushIntersectedRasterClip(61, param4 - (-param3.field_w - param3.field_p), param3.field_k + param2, param2 - (-param3.field_k - param3.field_t), param3.field_w + param4);
             StartupLogoMesh.field_i.drawWidgetLine(this.field_n, var11, 10066329, var10, var10, var12);
-            DefaultTextWidgetRenderer.b((byte) -58);
+            DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
           }
           if (!param1) {
             return;
@@ -192,7 +192,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 28361) {
-            DefaultTextWidgetRenderer.a(true);
+            DefaultTextWidgetRenderer.closeArchiveAndCacheServices(true);
           }
           this.getTextLayout(param0, (byte) 125);
           stackIn_3_0 = param0.field_r.getLayoutHeight(17201) + this.field_c + this.field_k;
@@ -351,7 +351,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           } else {
             this.field_a.drawParagraph(this.resolveDisplayText(param6, 0), this.getUnalignedTextOriginX(param6, param4, param3, false), this.getUnalignedTextOriginY(param5, param6, (byte) -126, param2), var9_int, var10, param7, param1, this.field_h, this.field_d, this.field_j);
           }
-          DefaultTextWidgetRenderer.b((byte) -58);
+          DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
           if (param0 == 0) {
             return;
           }
@@ -459,7 +459,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void closeArchiveAndCacheServices(boolean param0) {
         try {
           int var1_int = 0;
           Throwable decompiledCaughtException = null;
@@ -476,7 +476,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               MenuRowController.field_k.shutdown((byte) -103);
             }
             if (!param0) {
-              DefaultTextWidgetRenderer.a(true);
+              DefaultTextWidgetRenderer.closeArchiveAndCacheServices(true);
             }
             if (SavedRasterState.field_s != null) {
               try {
@@ -717,7 +717,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static void b(byte param0) {
+    final static void restoreSavedRasterState(byte param0) {
         SavedRasterState var1_ref = null;
         Object var1 = null;
         SavedRasterState var1_refLifetime1;

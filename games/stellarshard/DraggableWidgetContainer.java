@@ -48,7 +48,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static Sprite[] d(byte param0) {
+    final static Sprite[] buildDecodedRgbOrArgbSprites(byte param0) {
         int var2 = 0;
         int var6_int = 0;
         int var7 = 0;

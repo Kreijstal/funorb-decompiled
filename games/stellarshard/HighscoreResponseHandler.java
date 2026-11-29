@@ -174,7 +174,7 @@ final class HighscoreResponseHandler {
                     var12++;
                   }
                   if (var21 != null &&
-                    PendingRankingTableRequest.a(param0 + 101, var21)) {
+                    PendingRankingTableRequest.matchesLocalDisplayName(param0 + 101, var21)) {
                     var8[1][var13] = ArchiveProvider.field_b;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;

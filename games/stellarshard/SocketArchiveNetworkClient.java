@@ -128,7 +128,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               GameEntity.readPendingGameSocketBytes(64, 8)) {
               GameSocketState.field_a = EditableTextField.field_N.readLong(0);
               EditableTextField.field_N.position = 0;
-              ValidationStatusWidget.a(54, param2, PendingByteArrayRequest.field_n, param1, param5);
+              ValidationStatusWidget.writeLoginPacket(54, param2, PendingByteArrayRequest.field_n, param1, param5);
               GzipDecompressor.field_d = PendingReflectionCheck.field_o;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -158,7 +158,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
             }
             if (GzipDecompressor.field_d == AccountNameAvailabilityValidator.field_m &&
-              ValidationStatusWidget.e((byte) 125)) {
+              ValidationStatusWidget.pollLengthPrefixedGamePacket((byte) 125)) {
               WhirlpoolHasher.field_a = EditableTextField.field_N.readLong(0);
               NetworkArchiveRequest.field_D = EditableTextField.field_N.readUnsignedByte(4);
               EditableTextField.field_N.readUnsignedByte(4);
@@ -230,7 +230,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               return stackIn_72_0;
             }
             if (ClientClock.field_a == GzipDecompressor.field_d &&
-              ValidationStatusWidget.e((byte) 123)) {
+              ValidationStatusWidget.pollLengthPrefixedGamePacket((byte) 123)) {
               IntrusiveDeque.c(-2290);
               if (TextHotspotBounds.field_t == 7 &&
                 !PendingRankingListRequest.field_u) {
@@ -724,8 +724,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             IsaacRandom.field_e = MenuSelectionState.loadNamedRgbSprite(Base37LoginCredentials.field_g, "menu_text", "benefits", (byte) 42);
             ModalDialog.field_F = MenuSelectionState.loadNamedRgbSprite(Base37LoginCredentials.field_g, "button_frame", "benefits", (byte) 59);
             MatchingFieldValidator.field_l = MenuSelectionState.loadNamedRgbSprite(Base37LoginCredentials.field_g, "arrow", "benefits", (byte) 118);
-            IndexedSpriteState.field_h = (BitmapFont) ((Object) EditableTextField.a("benefits", "large_font", Base37LoginCredentials.field_g, -109, DialogMessagePane.field_E));
-            ArchiveLoadingProgress.field_f = (BitmapFont) ((Object) EditableTextField.a("benefits", "small_font", Base37LoginCredentials.field_g, -116, DialogMessagePane.field_E));
+            IndexedSpriteState.field_h = (BitmapFont) ((Object) EditableTextField.loadNamedCoverageBitmapFont("benefits", "large_font", Base37LoginCredentials.field_g, -109, DialogMessagePane.field_E));
+            ArchiveLoadingProgress.field_f = (BitmapFont) ((Object) EditableTextField.loadNamedCoverageBitmapFont("benefits", "small_font", Base37LoginCredentials.field_g, -116, DialogMessagePane.field_E));
             var27 = SoftwareRasterizer.field_a;
             var2 = SoftwareRasterizer.field_i;
             var3 = SoftwareRasterizer.field_b;

@@ -12,14 +12,14 @@ abstract class SocketConnector {
     String host;
     static String field_f;
 
-    final static int[] a(int param0, int param1, int param2) {
+    final static int[] createPitchYawTransform(int param0, int param1, int param2) {
         if (param0 > -110) {
           SocketConnector.clearStaticReferences((byte) 75);
         }
         int var3 = KeyCodeMap.sampleFixedPointSine(param1, 49);
-        int var4 = PasswordValidator.a(param1, false);
+        int var4 = PasswordValidator.sampleFixedPointCosine(param1, false);
         int var5 = KeyCodeMap.sampleFixedPointSine(param2, 116);
-        int var6 = PasswordValidator.a(param2, false);
+        int var6 = PasswordValidator.sampleFixedPointCosine(param2, false);
         int var7 = (int)((long)var5 * (long)var3 >> 16);
         int var8 = (int)((long)var3 * (long)var6 >> 16);
         int var9 = (int)((long)var5 * (long)var4 >> 16);

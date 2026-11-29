@@ -274,7 +274,7 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
             }
           }
           this.field_t.drawWidgetAppearance(param2, this, param3, param4 - 4547, param1);
-          DefaultTextWidgetRenderer.b((byte) -58);
+          DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

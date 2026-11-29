@@ -229,7 +229,7 @@ final class ProxySocketConnector extends SocketConnector {
         field_h = null;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void drawDimmedDialogLayers(boolean param0, int param1) {
         if (param1 > -7) {
           return;
         }

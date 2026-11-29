@@ -17,7 +17,7 @@ final class ClientShutdown {
         HuffmanTextDecoder.releaseKeyHandler(-91);
         MouseHandlerCleanup.releaseMouseHandler(126);
         if (!param0) {
-          DefaultTextWidgetRenderer.a(true);
+          DefaultTextWidgetRenderer.closeArchiveAndCacheServices(true);
           if (EmailFormatValidator.e((byte) 58)) {
             StandardContentDialog.field_fb.writeCipheredByte(1, 950);
             GamePacketState.flushGamePackets((byte) -96, 0);
@@ -26,7 +26,7 @@ final class ClientShutdown {
           return;
         }
         field_d = -85L;
-        DefaultTextWidgetRenderer.a(!param0 ? true : false);
+        DefaultTextWidgetRenderer.closeArchiveAndCacheServices(!param0 ? true : false);
         if (EmailFormatValidator.e((byte) 58)) {
           StandardContentDialog.field_fb.writeCipheredByte(1, 950);
           GamePacketState.flushGamePackets((byte) -96, 0);

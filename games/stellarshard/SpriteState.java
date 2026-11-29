@@ -11,12 +11,12 @@ abstract class SpriteState extends DualLinkNode {
     int field_y;
     static boolean field_r;
 
-    final void a(int param0, int param1, int param2, byte param3, int param4) {
+    final void drawRotatedScaledSprite(int param0, int param1, int param2, byte param3, int param4) {
         int var6 = -72 / ((param3 + 46) / 58);
-        this.b(param0 << 8, param1 << 5, 1529956675, param4, param2);
+        this.drawRotatedSpriteAboutCenter(param0 << 8, param1 << 5, 1529956675, param4, param2);
     }
 
-    final static void d(byte param0) {
+    final static void processOpenDialogInput(byte param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -56,7 +56,7 @@ abstract class SpriteState extends DualLinkNode {
     SpriteState() {
     }
 
-    private final void b(int param0, int param1, int param2, int param3, int param4) {
+    private final void drawRotatedSpriteAboutCenter(int param0, int param1, int param2, int param3, int param4) {
         int var6 = 0;
         int var7 = 0;
         int var6Lifetime1;

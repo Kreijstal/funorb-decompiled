@@ -67,7 +67,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static AccountNameValidationResult a(String param0, boolean param1) {
+    final static AccountNameValidationResult getOrRefreshAccountNameValidation(String param0, boolean param1) {
         RuntimeException var2 = null;
         AccountNameValidationResult stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
@@ -95,11 +95,11 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static void b(byte param0) {
+    final static void refreshLoginAndProgressDialogs(byte param0) {
         RasterBuffer.a(true);
         if (param0 != 109) {
           String var2 = (String) null;
-          DelegatingCanvas.a((String) null, false);
+          DelegatingCanvas.getOrRefreshAccountNameValidation((String) null, false);
         }
     }
 

@@ -13,7 +13,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     static ViewportSizingController field_m;
     static int field_q;
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int param7) {
+    final static void addRadialGlowClippedSpans(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int param7) {
         int var22 = 0;
         RuntimeException decompiledCaughtException = null;
         int var8_int = 0;
@@ -103,7 +103,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                     }
                     var28 = SavedRasterState.approximateIntegerSquareRoot((byte) -124, var24 << 12);
                     var29 = var28 - (param1 << 6);
-                    var30 = -(param5 * (65536 - PasswordValidator.a((var29 << 7) / param2, false)) >> 11) + var28;
+                    var30 = -(param5 * (65536 - PasswordValidator.sampleFixedPointCosine((var29 << 7) / param2, false)) >> 11) + var28;
                     var27 = param0 + var23 * var30 / var28;
                     var26 = param3 + var21 * var30 / var28;
                     if (var26 < SoftwareRasterizer.field_f) {
@@ -121,7 +121,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                   } else {
                     var28 = SavedRasterState.approximateIntegerSquareRoot((byte) -118, var24 << 12);
                     var29 = -var28 + (param1 << 6);
-                    var30 = var28 - ((-PasswordValidator.a((var29 << 7) / param1, param4) + 65536) * param5 >> 11);
+                    var30 = var28 - ((-PasswordValidator.sampleFixedPointCosine((var29 << 7) / param1, param4) + 65536) * param5 >> 11);
                     var26 = param3 + var30 * var21 / var28;
                     var27 = param0 + var30 * var23 / var28;
                     if (var26 < SoftwareRasterizer.field_f) {
@@ -164,7 +164,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         field_k = null;
     }
 
-    final static void a(int param0) {
+    final static void drawStartupLogoMeshes(int param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;
@@ -231,7 +231,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           }
           var7Lifetime1 = 0;
           var8Lifetime1 = KeyCodeMap.sampleFixedPointSine(var6Lifetime1, 99) >> 8;
-          var9Lifetime1 = PasswordValidator.a(var6Lifetime1, false) >> 8;
+          var9Lifetime1 = PasswordValidator.sampleFixedPointCosine(var6Lifetime1, false) >> 8;
           if (-1 != StartupUiState.field_e &&
             -1 != KeyHandler.field_a) {
             var8Lifetime1 = -KeyHandler.field_a + 240;

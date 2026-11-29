@@ -47,7 +47,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
             return stackIn_2_0;
           }
           if (ProxyAuthenticationRequiredException.a(param0, (byte) -5, param3, param2)) {
-            return DraggableWidgetContainer.d((byte) 116);
+            return DraggableWidgetContainer.buildDecodedRgbOrArgbSprites((byte) 116);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

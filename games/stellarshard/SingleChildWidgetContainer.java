@@ -109,7 +109,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         return this.getFocusedChild(257) != null ? true : false;
     }
 
-    final static void g(int param0) {
+    final static void requestAccountDialogAction17(int param0) {
         if (param0 != 16608) {
           SingleChildWidgetContainer.clearStaticReferences(58);
         }
@@ -326,7 +326,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            SingleChildWidgetContainer.g(-100);
+            SingleChildWidgetContainer.requestAccountDialogAction17(-100);
           }
           stackIn_7_0 = (null != this.field_y) && (!this.field_y.isFocused(0)) && (this.field_y.takeFocus(-2147483648, param1));
           return stackIn_7_0;

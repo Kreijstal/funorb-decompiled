@@ -44,7 +44,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 16 | (var8 | var8 << 8));
           }
         }
-        DefaultTextWidgetRenderer.b((byte) -58);
+        DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
         return var3;
     }
 
@@ -72,7 +72,7 @@ final class StripedProgressWidget extends UiWidget {
         if (this.field_K < 65536) {
           IntrusiveNode.pushIntersectedRasterClip(20, this.field_p + var5, var6, var6 + this.field_t, (this.field_K * this.field_p >> 16) + var5);
           this.drawStripeTexture(var5, (byte) 46, var6, this.field_C[1]);
-          DefaultTextWidgetRenderer.b((byte) -58);
+          DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
         }
     }
 
@@ -102,7 +102,7 @@ final class StripedProgressWidget extends UiWidget {
         this.field_I = new Sprite(this.field_t >> 1, this.field_t);
     }
 
-    final static void b(byte param0, int param1, int param2) {
+    final static void setTooltipAnchor(byte param0, int param1, int param2) {
         ClientException.field_c = param2;
         if (param0 != 98) {
           field_H = -55;
@@ -146,7 +146,7 @@ final class StripedProgressWidget extends UiWidget {
         this(param0, param1, param2, param3, param4, param5, param6, (param5 & 16711422) >> 1, 8355711 & param6 >> 1);
     }
 
-    final static void a(java.awt.Canvas param0, byte param1) {
+    final static void attachCanvasInputListeners(java.awt.Canvas param0, byte param1) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -196,13 +196,13 @@ final class StripedProgressWidget extends UiWidget {
           for (var6 = -this.field_z + param0; var6 < var5_int; var6 = var6 + param3.field_v) {
             param3.draw(var6, param2);
           }
-          DefaultTextWidgetRenderer.b((byte) -58);
+          DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
           if (this.field_P.field_v + param0 >= SoftwareRasterizer.field_e) {
             AchievementRecorder.pushSpriteRasterTarget(this.field_I, param1 ^ 47);
             param3.draw(-this.field_z, 0);
             param3.draw(-this.field_z + 2 * this.field_M, 0);
             this.field_E.drawMultiply(0, 0);
-            DefaultTextWidgetRenderer.b((byte) -58);
+            DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
             this.field_I.draw(param0, param2);
           }
           if (SoftwareRasterizer.field_c >= var5_int - this.field_P.field_v) {
@@ -212,7 +212,7 @@ final class StripedProgressWidget extends UiWidget {
             param3.draw(-var7, 0);
             param3.draw(2 * this.field_M - var7, 0);
             this.field_P.drawMultiply(0, 0);
-            DefaultTextWidgetRenderer.b((byte) -58);
+            DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
             this.field_I.draw(var5_int - this.field_P.field_v, param2);
             return;
           }
@@ -261,7 +261,7 @@ final class StripedProgressWidget extends UiWidget {
           SoftwareRasterizer.drawHorizontalLine(var7 + this.field_M, var6, this.field_M, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(-this.field_M + var7, var6, this.field_M, var12Lifetime1);
         }
-        DefaultTextWidgetRenderer.b((byte) -58);
+        DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
         return var14;
     }
 

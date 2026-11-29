@@ -5,14 +5,14 @@ final class FullscreenNoticeType {
     static int field_b;
     static int field_a;
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, byte param4) {
+    final static Sprite[] createPanelHighlightSprites(int param0, int param1, int param2, int param3, byte param4) {
         if (param4 != -80) {
           return (Sprite[]) null;
         }
         return MenuSelectionState.buildNineSlicePanelSprites(param1, 1, param0, param3, param2, 1, -1, 1, 3);
     }
 
-    final static void a(int param0) {
+    final static void setActiveAppletStartupMarker(int param0) {
         if (param0 != 1) {
           field_b = 82;
           AppletStartupMarker.setAppletStartupMarker(EmailLoginCredentials.getActiveApplet((byte) -9), false);

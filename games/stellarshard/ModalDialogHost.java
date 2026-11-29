@@ -135,11 +135,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           return null;
         }
         CharSequence[] var5 = (CharSequence[]) null;
-        ModalDialogHost.a((CharSequence[]) null, (byte) 55);
+        ModalDialogHost.joinCharSequences((CharSequence[]) null, (byte) 55);
         return null;
     }
 
-    final static String a(CharSequence[] param0, byte param1) {
+    final static String joinCharSequences(CharSequence[] param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String stackIn_1_0 = null;

@@ -73,14 +73,14 @@ final class StartupLogoMesh {
           AchievementRecorder.pushSpriteRasterTarget(PendingRankingRequest.field_m, 1);
           TriangleRasterizer.useRasterClip();
           SoftwareRasterizer.clearRaster();
-          TextHotspotBounds.a(param1 + 45);
+          TextHotspotBounds.drawStartupLogoMeshes(param1 + 45);
           if (var5 < 256) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_b, 0, -var5 + 256);
           }
           if (param1 != -41) {
             return;
           }
-          DefaultTextWidgetRenderer.b((byte) -58);
+          DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
           if (StartupUiState.field_d < 150) {
             PendingRankingRequest.field_m.drawHalfSize(var3_int, var4);
             if (var8 != 0) {
@@ -493,9 +493,9 @@ final class StartupLogoMesh {
           }
           var4_ref_StringLifetime1 = var1.readString((byte) 93);
           var5 = var1.readString((byte) 98);
-          var6 = ProgressMessageDialog.a(true, var4_ref_StringLifetime1);
+          var6 = ProgressMessageDialog.findSecondaryContactByName(true, var4_ref_StringLifetime1);
           if (var6 == null) {
-            var6 = ProgressMessageDialog.a(true, var5);
+            var6 = ProgressMessageDialog.findSecondaryContactByName(true, var5);
             if (var6 != null) {
               GameApplet.field_k.put(var6, (long)Base37LoginCredentials.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), false).hashCode(), 1);
             }
@@ -534,7 +534,7 @@ final class StartupLogoMesh {
               }
               stackIn_61_0 = param0 + 108;
             }
-            AgeValidator.a(stackIn_61_0, var6, var7);
+            AgeValidator.insertNodeBefore(stackIn_61_0, var6, var7);
             if (var8 == 0) {
               return;
             }

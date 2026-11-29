@@ -10,7 +10,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     static int field_I;
     static AccountRequestState field_E;
 
-    final static IndexedSprite i(int param0) {
+    final static IndexedSprite buildFirstDecodedIndexedSprite(int param0) {
         IndexedSprite var1 = null;
         if (param0 >= 88) {
           var1 = new IndexedSprite(StripedProgressWidget.field_G, AccountCreationActions.field_b, ArchiveGroupLoadingStatus.field_c[0], RasterBuffer.field_c[0], ArchiveLoadStep.field_b[0], ClientClock.field_d[0], ClientClock.field_b[0], ObjectCacheEntry.field_w);
@@ -40,7 +40,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     DiskArchiveRequest() {
     }
 
-    final static IndexedSprite a(String param0, ResourceArchive param1, byte param2, String param3) {
+    final static IndexedSprite loadNamedIndexedSprite(String param0, ResourceArchive param1, byte param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;

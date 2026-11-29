@@ -25,7 +25,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         Sprite var5 = new Sprite(this.field_y.field_p, this.field_y.field_t);
         AchievementRecorder.pushSpriteRasterTarget(var5, 1);
         this.field_y.drawWidget(param0, param1, 0, 0);
-        DefaultTextWidgetRenderer.b((byte) -58);
+        DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
         var5.drawWithOpacity(param3 + this.field_w, this.field_k + param2, this.field_A);
     }
 

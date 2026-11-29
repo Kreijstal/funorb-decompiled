@@ -446,7 +446,7 @@ final class NineSliceFrame {
             var4Lifetime3++;
           }
           if (NetworkGameClient.field_s != 2) {
-            LoginCredentialKind.field_i.resetSelectionMode(KeyHandler.a(KeyHandler.field_a, StartupUiState.field_e, -112), 0, param1, false);
+            LoginCredentialKind.field_i.resetSelectionMode(KeyHandler.findSessionMenuOptionAt(KeyHandler.field_a, StartupUiState.field_e, -112), 0, param1, false);
           } else {
             LoginCredentialKind.field_i.resetSelectionMode(-1, -1, param1, false);
           }

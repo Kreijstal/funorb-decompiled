@@ -20,7 +20,7 @@ final class BufferedSocket implements Runnable {
     private OutputStream field_o;
     static int field_m;
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, byte param3) {
+    final static void loadCommonUiResources(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, byte param3) {
         IndexedSprite[] var14 = null;
         int var11_int = 0;
         Sprite var15 = null;
@@ -31,16 +31,16 @@ final class BufferedSocket implements Runnable {
         int var9 = 0;
         int var13 = stellarshard.field_B;
         int var8Lifetime1;
-        PcmResampler.field_a = AccountServiceResult.a("commonui", (byte) -123, param2, "frame_top");
-        DirectByteStorage.field_g = AccountServiceResult.a("commonui", (byte) 122, param2, "frame_bottom");
+        PcmResampler.field_a = AccountServiceResult.loadNamedRgbSpriteFrames("commonui", (byte) -123, param2, "frame_top");
+        DirectByteStorage.field_g = AccountServiceResult.loadNamedRgbSpriteFrames("commonui", (byte) 122, param2, "frame_bottom");
         NameSuggestionsPanel.field_B = MenuSelectionState.loadNamedRgbSprite(param2, "jagex_logo_grey", "commonui", (byte) 55);
-        ImageProducerRasterBuffer.field_i = AccountServiceResult.a("commonui", (byte) 85, param2, "button");
+        ImageProducerRasterBuffer.field_i = AccountServiceResult.loadNamedRgbSpriteFrames("commonui", (byte) 85, param2, "button");
         DualLinkNode.field_p = ResourceArchive.loadSpriteArrayByName("commonui", (byte) -98, "validation", param2);
         RankingRowSorter.field_c = (BitmapFont) ((Object) HighscoreResponseHandler.loadBitmapFontByName("arezzo12", "commonui", param1, param2, (byte) 63));
         WidgetStyleProperties.field_V = (BitmapFont) ((Object) HighscoreResponseHandler.loadBitmapFontByName("arezzo14", "commonui", param1, param2, (byte) 63));
         DualLinkDequeIterator.field_c = (BitmapFont) ((Object) HighscoreResponseHandler.loadBitmapFontByName("arezzo14bold", "commonui", param1, param2, (byte) 63));
         Sprite var17 = new Sprite(param0.getFileByName("button.gif", "", (byte) -12), (java.awt.Component) ((Object) MenuSelectionState.field_j));
-        DiskArchiveRequest.a("dropdown", param2, (byte) -89, "commonui");
+        DiskArchiveRequest.loadNamedIndexedSprite("dropdown", param2, (byte) -89, "commonui");
         IndexedSprite[] var5 = IndexedSpriteSheetLoader.loadNamedIndexedSpriteFrames("screen_options", (byte) 37, "commonui", param2);
         StripedProgressWidget.field_F = new IndexedSprite[4];
         LoginCredentialKind.field_c = new IndexedSprite[4];
@@ -69,7 +69,7 @@ final class BufferedSocket implements Runnable {
         }
         try {
           var9 = var17.field_y;
-          LabeledWidgetContainer.d(false);
+          LabeledWidgetContainer.saveCurrentRasterState(false);
           var17.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_b);
           var15 = new Sprite(var9, var9);
@@ -82,7 +82,7 @@ final class BufferedSocket implements Runnable {
           var12 = new Sprite(var17.field_v - 2 * var9, var9);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9, 0);
-          DefaultTextWidgetRenderer.b((byte) -58);
+          DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
           ImageProducerRasterBuffer.field_i = new Sprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "fh.F(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
@@ -264,7 +264,7 @@ final class BufferedSocket implements Runnable {
         field_h = null;
     }
 
-    final static boolean a(byte param0, int[] param1) {
+    final static boolean pollIncomingGamePacket(byte param0, int[] param1) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException stackIn_40_0 = null;
@@ -314,7 +314,7 @@ final class BufferedSocket implements Runnable {
               EditableTextField.field_N.position = 0;
               GamePacketState.field_b = param1[PendingRankingTableRequest.field_k];
             }
-            if (!ValidationStatusWidget.e((byte) 118)) {
+            if (!ValidationStatusWidget.pollLengthPrefixedGamePacket((byte) 118)) {
               return false;
             }
             if (PendingRankingTableRequest.field_n == 0) {

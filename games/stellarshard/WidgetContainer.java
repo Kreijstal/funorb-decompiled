@@ -459,7 +459,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             }
           }
           if (param0 > -33) {
-            WidgetContainer.d((byte) 66);
+            WidgetContainer.clearContainerSupportReferences((byte) 66);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -3810,7 +3810,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    public static void d(byte param0) {
+    public static void clearContainerSupportReferences(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {

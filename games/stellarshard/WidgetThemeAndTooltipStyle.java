@@ -167,7 +167,7 @@ final class WidgetThemeAndTooltipStyle {
         try {
           SecondaryNodeQueue.field_f = RankingRowSorter.createAccountNameValidationResult("", -47);
           SecondaryNodeQueue.field_f.setValidationResponse(false, true);
-          BufferedSocket.a(param0, param2, param1, (byte) -108);
+          BufferedSocket.loadCommonUiResources(param0, param2, param1, (byte) -108);
           int var5_int = 37 % ((param4 + 36) / 42);
           LoginInterfaceSupport.initializeLoginInterface(4);
           DiskArchiveRequest.field_E = AccountFlowDefaults.field_a;
@@ -260,7 +260,7 @@ final class WidgetThemeAndTooltipStyle {
           }
           var5[4] = (Sprite) ((Object) var18);
           var4.createStateStyle((byte) 116, 4).setReplaceUnderlyingStyle((byte) 126, true).setFrameSprites((byte) 120, var5);
-          var4.createStateStyle((byte) -113, 5).setFrameSprites((byte) 120, FullscreenNoticeType.a(0, 0, 0, 65793, (byte) -80)).setReplaceUnderlyingStyle((byte) 124, true).setTextColor(-1, -1);
+          var4.createStateStyle((byte) -113, 5).setFrameSprites((byte) 120, FullscreenNoticeType.createPanelHighlightSprites(0, 0, 0, 65793, (byte) -80)).setReplaceUnderlyingStyle((byte) 124, true).setTextColor(-1, -1);
           this.field_b = (WidgetRenderer) ((Object) var4);
           var6 = new StatefulSpriteWidgetRenderer(var4, true);
           var6.field_h = 0;

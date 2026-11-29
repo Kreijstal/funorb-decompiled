@@ -68,7 +68,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    final static boolean a(CipheredBitPacketBuffer param0, byte param1) {
+    final static boolean readBooleanBit(CipheredBitPacketBuffer param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -95,7 +95,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    final static void a(int param0, int param1, String param2, TextLineMetrics param3, BitmapFont param4) {
+    final static void computeCaretPositions(int param0, int param1, String param2, TextLineMetrics param3, BitmapFont param4) {
         int var7 = 0;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
@@ -222,7 +222,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    final static byte[] a(boolean param0, String param1) {
+    final static byte[] readLocalizedGameTextBytes(boolean param0, String param1) {
         RuntimeException var2 = null;
         byte[] stackIn_2_0 = null;
         byte[] stackIn_4_0 = null;

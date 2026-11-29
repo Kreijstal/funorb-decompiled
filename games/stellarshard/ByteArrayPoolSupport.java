@@ -145,7 +145,7 @@ final class ByteArrayPoolSupport {
           field_a = 106;
         }
         ResourceArchive.field_b.addLast(-53, var4);
-        LabeledWidgetContainer.a(param0, var4, false);
+        LabeledWidgetContainer.writeProgressQueryPacket(param0, var4, false);
         return var4;
     }
 
@@ -155,7 +155,7 @@ final class ByteArrayPoolSupport {
         int var4;
         QuickChatParameterType[] var5;
         var4 = stellarshard.field_B;
-        var5 = PasswordValidator.e((byte) 33);
+        var5 = PasswordValidator.listQuickChatParameterTypes((byte) 33);
         var2 = var5;
         if (param1 != 8) {
           field_a = -93;

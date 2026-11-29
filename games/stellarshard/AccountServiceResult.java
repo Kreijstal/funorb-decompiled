@@ -74,7 +74,7 @@ final class AccountServiceResult {
         field_c = null;
     }
 
-    final static Sprite[] a(String param0, byte param1, ResourceArchive param2, String param3) {
+    final static Sprite[] loadNamedRgbSpriteFrames(String param0, byte param1, ResourceArchive param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;

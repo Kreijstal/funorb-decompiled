@@ -146,7 +146,7 @@ final class IntrusiveNodeHashTable {
           var3 = param0.readBits(12, 8);
           var4 = new MeshFaceMaterial[var3];
           for (var5 = 0; var5 < var3; var5++) {
-            if (!ImageProducerRasterBuffer.a(param0, (byte) -77)) {
+            if (!ImageProducerRasterBuffer.readBooleanBit(param0, (byte) -77)) {
               var6 = param0.readBits(HighscoreResponseHandler.signedBitLength(var5 - 1, (byte) -109), param1 ^ -9);
               var4[var5] = var4[var6];
             } else {

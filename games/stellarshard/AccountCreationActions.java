@@ -30,7 +30,7 @@ final class AccountCreationActions {
           if (param2 != 5) {
             field_d = -43;
           }
-          if (DualLinkNode.d(-12171)) {
+          if (DualLinkNode.isAppletStartupMarked(-12171)) {
             var8.showAccountCreationConnectionFailure(87);
             return true;
           }

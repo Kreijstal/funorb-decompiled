@@ -198,7 +198,7 @@ final class LevelScreen extends MenuRowController {
           }
           if (ProxyAuthenticationRequiredException.field_c != 2 ||
             param3 != 8 ||
-            DualLinkNode.a(-1)) {
+            DualLinkNode.isStandaloneMode(-1)) {
             if (0 == ProxyAuthenticationRequiredException.field_c) {
               if (1 != param3 ||
                 DualLinkDequeIterator.field_i ||
@@ -422,7 +422,7 @@ final class LevelScreen extends MenuRowController {
             if (ProxyAuthenticationRequiredException.field_c == 3 && (ArchiveNetworkClient.field_n == 0 ||
               1 == ClientInputTiming.field_c)) {
               if (param1 == 8 &&
-                DualLinkNode.a(param0 ^ -425)) {
+                DualLinkNode.isStandaloneMode(param0 ^ -425)) {
                 LoginIdentifier.beginMenuScreenTransition(3, 3, param0 ^ 466);
                 if (var4 == 0) {
                   return;
@@ -469,7 +469,7 @@ final class LevelScreen extends MenuRowController {
             }
             if (2 == ProxyAuthenticationRequiredException.field_c) {
               if (param1 == 8 &&
-                DualLinkNode.a(-1)) {
+                DualLinkNode.isStandaloneMode(-1)) {
                 LoginIdentifier.beginMenuScreenTransition(2, 2, param0 - 544);
                 if (var4 == 0) {
                   return;
@@ -524,7 +524,7 @@ final class LevelScreen extends MenuRowController {
                 ProxyAuthenticationRequiredException.field_c = 0;
                 StartupLogoMesh.field_L = 255;
                 ClientInputTiming.field_d = null;
-                if (!DualLinkNode.a(-1)) {
+                if (!DualLinkNode.isStandaloneMode(-1)) {
                   if (0 < GamePacketState.field_a) {
                     ProxyAuthenticationRequiredException.field_c = 2;
                   }
@@ -663,7 +663,7 @@ final class LevelScreen extends MenuRowController {
                               }
                               if ((decompiledFrameRemainder0) &&
                                 (decompiledFrameRemainder0 = !(DualLinkDequeIterator.field_i))) {
-                                if (!DualLinkNode.a(-1)) {
+                                if (!DualLinkNode.isStandaloneMode(-1)) {
                                   ClientInputTiming.field_d = AccountNameValidationResult.getOrRequestRankingTable(3, 10, 1, param0 ^ 441, 5);
                                 }
                                 if (2 != ProxyAuthenticationRequiredException.field_c) {
@@ -865,7 +865,7 @@ final class LevelScreen extends MenuRowController {
             if (param2 == 0) {
               if (DisplayMode.entities[0] != null &&
                 DisplayMode.entities[0].kind == -1) {
-                DebouncedFieldValidator.a(AccountUiStep.field_c, param2, -1, false, 320, var5_int, param3);
+                DebouncedFieldValidator.drawCenteredGameStatusBanner(AccountUiStep.field_c, param2, -1, false, 320, var5_int, param3);
                 if (var6 == 0) {
                   return;
                 }
@@ -873,7 +873,7 @@ final class LevelScreen extends MenuRowController {
               if (1 >= DropTargetWidgetContainer.field_A) {
                 return;
               }
-              DebouncedFieldValidator.a(IconCheckboxRenderer.field_c + GameTickState.level, param2, -1, false, 320, var5_int, param3);
+              DebouncedFieldValidator.drawCenteredGameStatusBanner(IconCheckboxRenderer.field_c + GameTickState.level, param2, -1, false, 320, var5_int, param3);
               if (var6 == 0) {
                 return;
               }
@@ -881,13 +881,13 @@ final class LevelScreen extends MenuRowController {
             if (1 == param2) {
               if (null != DisplayMode.entities[0] &&
                 -1 == DisplayMode.entities[0].kind) {
-                DebouncedFieldValidator.a(AgeValidator.field_n, param2, -1, false, 320, var5_int, param3);
+                DebouncedFieldValidator.drawCenteredGameStatusBanner(AgeValidator.field_n, param2, -1, false, 320, var5_int, param3);
                 if (var6 == 0) {
                   return;
                 }
               }
               if (DropTargetWidgetContainer.field_A > 1) {
-                DebouncedFieldValidator.a(PcmOutputWorker.field_f, param2, -1, false, 320, var5_int, param3);
+                DebouncedFieldValidator.drawCenteredGameStatusBanner(PcmOutputWorker.field_f, param2, -1, false, 320, var5_int, param3);
                 BufferedSocket.field_k[0].draw(316, param3 + 3);
                 BufferedSocket.field_k[2].draw(418, 3 + param3);
                 BufferedSocket.field_k[1].draw(-3 + ((100 * GameTickState.level - 100) / (-1 + DropTargetWidgetContainer.field_A) + 320), 3 + param3);
@@ -895,19 +895,19 @@ final class LevelScreen extends MenuRowController {
                   return;
                 }
               }
-              DebouncedFieldValidator.a(DiskCacheWorker.field_b, param2, -1, false, 320, var5_int, param3);
+              DebouncedFieldValidator.drawCenteredGameStatusBanner(DiskCacheWorker.field_b, param2, -1, false, 320, var5_int, param3);
               if (var6 == 0) {
                 return;
               }
             }
             if (3 == param2) {
               if (!MouseWheelInput.field_e) {
-                DebouncedFieldValidator.a(MenuAndResultText.field_d, param2, -1, false, 320, var5_int, param3);
+                DebouncedFieldValidator.drawCenteredGameStatusBanner(MenuAndResultText.field_d, param2, -1, false, 320, var5_int, param3);
                 if (var6 == 0) {
                   return;
                 }
               }
-              DebouncedFieldValidator.a(HighscoreResponseHandler.field_b, param2, -1, false, 320, var5_int, param3);
+              DebouncedFieldValidator.drawCenteredGameStatusBanner(HighscoreResponseHandler.field_b, param2, -1, false, 320, var5_int, param3);
               BufferedSocket.field_k[0].draw(316, 2 + param3);
               BufferedSocket.field_k[2].draw(418, 2 + param3);
               BufferedSocket.field_k[1].draw(320 + SessionInputState.field_h - 3, 2 + param3);
@@ -918,7 +918,7 @@ final class LevelScreen extends MenuRowController {
             if (param2 != 4) {
               if (param2 != 5) {
                 if (param2 == 2) {
-                  DebouncedFieldValidator.a(InteractiveWidget.field_C, param2, -1, false, 320, var5_int, param3);
+                  DebouncedFieldValidator.drawCenteredGameStatusBanner(InteractiveWidget.field_C, param2, -1, false, 320, var5_int, param3);
                   if (var6 == 0) {
                     return;
                   }
@@ -931,7 +931,7 @@ final class LevelScreen extends MenuRowController {
                     if (DualLinkDequeIterator.field_i) {
                       return;
                     }
-                    DebouncedFieldValidator.a(PasswordFieldRenderer.field_x, param2, -1, false, 320, var5_int, param3);
+                    DebouncedFieldValidator.drawCenteredGameStatusBanner(PasswordFieldRenderer.field_x, param2, -1, false, 320, var5_int, param3);
                     if (var6 == 0) {
                       return;
                     }
@@ -939,7 +939,7 @@ final class LevelScreen extends MenuRowController {
                   if (DualLinkDequeIterator.field_i) {
                     return;
                   }
-                  DebouncedFieldValidator.a(SocketConnector.field_b, param2, -1, false, 320, var5_int, param3);
+                  DebouncedFieldValidator.drawCenteredGameStatusBanner(SocketConnector.field_b, param2, -1, false, 320, var5_int, param3);
                   if (var6 == 0) {
                     return;
                   }
@@ -947,7 +947,7 @@ final class LevelScreen extends MenuRowController {
                 if (DualLinkDequeIterator.field_i) {
                   return;
                 }
-                DebouncedFieldValidator.a(PendingRankingListRequest.field_r, param2, -1, false, 320, var5_int, param3);
+                DebouncedFieldValidator.drawCenteredGameStatusBanner(PendingRankingListRequest.field_r, param2, -1, false, 320, var5_int, param3);
                 if (var6 == 0) {
                   return;
                 }
@@ -957,22 +957,22 @@ final class LevelScreen extends MenuRowController {
                 return;
               }
               if (DualLinkDequeIterator.field_e == null) {
-                if (!ArchiveIndex.a(DebouncedFieldValidator.field_d, (byte) -119)) {
+                if (!ArchiveIndex.isPlatformFullscreenAvailable(DebouncedFieldValidator.field_d, (byte) -119)) {
                   stackIn_120_0 = (param0) ? 16777215 : 8421504;
                   var5_int = stackIn_120_0;
                 }
-                DebouncedFieldValidator.a(MenuAndResultText.field_a, param2, -1, false, 320, var5_int, param3);
+                DebouncedFieldValidator.drawCenteredGameStatusBanner(MenuAndResultText.field_a, param2, -1, false, 320, var5_int, param3);
                 if (var6 == 0) {
                   return;
                 }
               }
-              DebouncedFieldValidator.a(MenuAndResultText.field_a, param2, -1, false, 320, var5_int, param3);
+              DebouncedFieldValidator.drawCenteredGameStatusBanner(MenuAndResultText.field_a, param2, -1, false, 320, var5_int, param3);
               if (var6 == 0) {
                 return;
               }
             }
             if (DialogMessagePane.field_L != null) {
-              DebouncedFieldValidator.a(MouseWheelInput.field_f, param2, -1, false, 320, var5_int, param3);
+              DebouncedFieldValidator.drawCenteredGameStatusBanner(MouseWheelInput.field_f, param2, -1, false, 320, var5_int, param3);
               BufferedSocket.field_k[0].draw(316, 2 + param3);
               BufferedSocket.field_k[2].draw(418, param3 + 2);
               BufferedSocket.field_k[1].draw(IterableNodeHashTable.field_c + 317, 2 + param3);
@@ -980,7 +980,7 @@ final class LevelScreen extends MenuRowController {
                 return;
               }
             }
-            DebouncedFieldValidator.a(NanoFrameTimer.field_f, param2, -1, false, 320, var5_int, param3);
+            DebouncedFieldValidator.drawCenteredGameStatusBanner(NanoFrameTimer.field_f, param2, -1, false, 320, var5_int, param3);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1295,7 +1295,7 @@ final class LevelScreen extends MenuRowController {
           }
           if ((decompiledFrameRemainder3) &&
             (ProxyAuthenticationRequiredException.field_c == 7)) {
-            if (DualLinkNode.a(-1)) {
+            if (DualLinkNode.isStandaloneMode(-1)) {
               StartupLogoMesh.field_L = 255;
               ProxyAuthenticationRequiredException.field_c = RadialSelectorWidget.field_O;
               decompiledFrameRemainder3 = (var14 != 0);
@@ -1397,12 +1397,12 @@ final class LevelScreen extends MenuRowController {
             if (decompiledFrameCompleted1) {
               var2_int = 5883647;
               if (0 >= ProxyAuthenticationRequiredException.field_a) {
-                DebouncedFieldValidator.a(AccountUiStep.field_c, 8, -1, false, 320, var2_int, 415);
+                DebouncedFieldValidator.drawCenteredGameStatusBanner(AccountUiStep.field_c, 8, -1, false, 320, var2_int, 415);
                 if (var14 != 0) {
-                  DebouncedFieldValidator.a(AccountUiStep.field_c, 8, -1, false, 320, var2_int, 415);
+                  DebouncedFieldValidator.drawCenteredGameStatusBanner(AccountUiStep.field_c, 8, -1, false, 320, var2_int, 415);
                 }
               } else {
-                DebouncedFieldValidator.a(AccountUiStep.field_c, 8, -1, false, 320, var2_int, 415);
+                DebouncedFieldValidator.drawCenteredGameStatusBanner(AccountUiStep.field_c, 8, -1, false, 320, var2_int, 415);
               }
               var3_ref_String = GameConnectionSetup.field_d + GameTickState.level + CachedArchiveSource.field_l + GamePacketState.field_a;
               FaceNormal.field_f.drawParagraph(var3_ref_String, -1, 260, 640, 180, 0, -1, 1, 1, FaceNormal.field_f.field_N);
@@ -1474,7 +1474,7 @@ final class LevelScreen extends MenuRowController {
             PendingRankingTableRequest.field_l[1].draw(0, 0);
             SoftwareRasterizer.fillRectangleAlpha(12, 96, 616, 336, 0, 192);
             NineSliceRenderer.drawNineSliceFrame(-6313, 3, 89, RadialSelectorWidget.field_P, 634, 343);
-            DebouncedFieldValidator.a(QuickChatParameterType.field_b, 9, -1, false, 320, 5883647, 439);
+            DebouncedFieldValidator.drawCenteredGameStatusBanner(QuickChatParameterType.field_b, 9, -1, false, 320, 5883647, 439);
             var2_intLifetime1 = 84;
             var3Lifetime1 = 104;
             GameFontResources.field_a.drawCentred(MouseHandler.field_a, 320, var3Lifetime1 + 12, 10742263, -1);
@@ -1560,17 +1560,17 @@ final class LevelScreen extends MenuRowController {
             PendingRankingTableRequest.field_l[0].draw(0, 0);
             SoftwareRasterizer.fillRectangleAlpha(128, 105, 384, 295, 0, 192);
             NineSliceRenderer.drawNineSliceFrame(-6313, 119, 98, RadialSelectorWidget.field_P, 402, 302);
-            DebouncedFieldValidator.a(QuickChatParameterType.field_b, 9, -1, false, 320, 5883647, 439);
-            if (DualLinkNode.a(-1)) {
+            DebouncedFieldValidator.drawCenteredGameStatusBanner(QuickChatParameterType.field_b, 9, -1, false, 320, 5883647, 439);
+            if (DualLinkNode.isStandaloneMode(-1)) {
               GameFontResources.field_a.drawCentred(RichTextLayout.field_p, 320, 159, 0, -1);
               GameFontResources.field_a.drawCentred(RichTextLayout.field_p, 320, 161, 0, -1);
               GameFontResources.field_a.drawCentred(RichTextLayout.field_p, 319, 160, 0, -1);
               GameFontResources.field_a.drawCentred(RichTextLayout.field_p, 321, 160, 0, -1);
               GameFontResources.field_a.drawCentred(RichTextLayout.field_p, 320, 160, 16777215, -1);
-              if (DualLinkNode.a(param0 ^ -86)) {
+              if (DualLinkNode.isStandaloneMode(param0 ^ -86)) {
                 GameFontResources.field_a.drawParagraph(AchievementRecorder.field_e, 220, 192, 200, 200, 16777215, 0, 1, 0, GameFontResources.field_a.field_N);
               }
-              DebouncedFieldValidator.a(ContentTransitionDialog.field_T, 8, -1, false, 320, 5883647, 411);
+              DebouncedFieldValidator.drawCenteredGameStatusBanner(ContentTransitionDialog.field_T, 8, -1, false, 320, 5883647, 411);
               decompiledFrameRemainder1 = (var14 != 0);
             }
             if (decompiledFrameRemainder1) {
@@ -1628,7 +1628,7 @@ final class LevelScreen extends MenuRowController {
                       if (10 > var10 &&
                         var6Lifetime1 == 0 &&
                         var8_ref_nf != null &&
-                        PendingRankingTableRequest.a(89, var3_ref_String__[var10]) &&
+                        PendingRankingTableRequest.matchesLocalDisplayName(89, var3_ref_String__[var10]) &&
                         var4_ref_long__[var10] == var8_ref_nf.field_k &&
                         ~var5_ref_int__[var10] == ~GamePacketState.field_a) {
                         var6Lifetime1 = 1;
@@ -1690,7 +1690,7 @@ final class LevelScreen extends MenuRowController {
                   SoftwareRasterizer.resetClip();
                 }
               }
-              DebouncedFieldValidator.a("                                                ", 8, -1, false, 320, 5883647, 411);
+              DebouncedFieldValidator.drawCenteredGameStatusBanner("                                                ", 8, -1, false, 320, 5883647, 411);
               var3Lifetime2 = -1;
               while (var3Lifetime2 <= 1) {
                 FaceNormal.field_f.drawCentred(QuickChatPhrase.field_w[1 + var3Lifetime2], 192 * var3Lifetime2 + 319, 435, 0, 0);
@@ -1737,19 +1737,19 @@ final class LevelScreen extends MenuRowController {
             } else {
               PendingRankingTableRequest.field_l[2].draw(0, 0);
             }
-            DebouncedFieldValidator.a(QuickChatParameterType.field_b, 9, -1, false, 320, 5883647, 439);
+            DebouncedFieldValidator.drawCenteredGameStatusBanner(QuickChatParameterType.field_b, 9, -1, false, 320, 5883647, 439);
             if (ReflectionCheckQueue.field_d) {
-              DebouncedFieldValidator.a(PendingRankingListRequest.field_r, 8, -1, false, 320, 5883647, 411);
+              DebouncedFieldValidator.drawCenteredGameStatusBanner(PendingRankingListRequest.field_r, 8, -1, false, 320, 5883647, 411);
             }
-            if (DualLinkNode.a(param0 - 86)) {
-              DebouncedFieldValidator.a(ContentTransitionDialog.field_T, 8, -1, false, 320, 5883647, 411);
+            if (DualLinkNode.isStandaloneMode(param0 - 86)) {
+              DebouncedFieldValidator.drawCenteredGameStatusBanner(ContentTransitionDialog.field_T, 8, -1, false, 320, 5883647, 411);
             }
             var2_intLifetime3 = 180;
             var3Lifetime3 = 134;
             if (ReflectionCheckQueue.field_d) {
               stackIn_289_0 = ProxyAuthenticationRequiredException.field_a;
             } else {
-              if (!DualLinkNode.a(-1)) {
+              if (!DualLinkNode.isStandaloneMode(-1)) {
                 stackIn_289_0 = ScorePopup.field_d;
               } else {
                 stackIn_289_0 = 0;
@@ -1850,7 +1850,7 @@ final class LevelScreen extends MenuRowController {
                   var7Lifetime2 = 330 - (-(GameFontResources.field_a.field_N * 5 / 2) + 96);
                   var7Lifetime2 = var7Lifetime2 + GameFontResources.field_a.field_N;
                   GameFontResources.field_a.drawCentred(DefaultTextWidgetRenderer.field_l, 320, var7Lifetime2, 10742263, -1);
-                  if (DualLinkNode.a(-1)) {
+                  if (DualLinkNode.isStandaloneMode(-1)) {
                     GameFontResources.field_a.drawCentred(AchievementRecorder.field_e, 320, var7Lifetime2 + 100, 10742263, -1);
                   }
                 }

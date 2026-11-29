@@ -92,7 +92,7 @@ final class SliderRenderer implements WidgetRenderer {
           }
           try {
             var2 = new java.net.URL(param1.getCodeBase(), "quit.ws");
-            param1.getAppletContext().showDocument(TextFieldValidator.a(param1, var2, 66), "_top");
+            param1.getAppletContext().showDocument(TextFieldValidator.applyAppletSessionSettingsToUrl(param1, var2, 66), "_top");
           } catch (Exception exception) {
             exception.printStackTrace();
           }
@@ -187,7 +187,7 @@ final class SliderRenderer implements WidgetRenderer {
               var20[0][4 * var10 + 1] = PcmOutputWorker.field_g[var11];
               var20[0][2 + var10 * 4] = AccountValidationStatus.field_e[var11];
               var20[0][4 * var10 + 3] = ArchiveLoadStep.field_f[var11];
-              if (PendingRankingTableRequest.a(120, SocketArchiveNetworkClient.field_t[var11]) &&
+              if (PendingRankingTableRequest.matchesLocalDisplayName(120, SocketArchiveNetworkClient.field_t[var11]) &&
                 ArchiveLoadStep.field_f[var11] + PcmOutputWorker.field_g[var11] + AccountValidationStatus.field_e[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -205,7 +205,7 @@ final class SliderRenderer implements WidgetRenderer {
               var20[1][4 * var15 + 1] = PcmOutputWorker.field_g[var11Lifetime1];
               var20[1][4 * var15 + 2] = AccountValidationStatus.field_e[var11Lifetime1];
               var20[1][3 + var15 * 4] = ArchiveLoadStep.field_f[var11Lifetime1];
-              if (PendingRankingTableRequest.a(112, SocketArchiveNetworkClient.field_t[var11Lifetime1]) &&
+              if (PendingRankingTableRequest.matchesLocalDisplayName(112, SocketArchiveNetworkClient.field_t[var11Lifetime1]) &&
                 0 == PcmOutputWorker.field_g[var11Lifetime1] - (-AccountValidationStatus.field_e[var11Lifetime1] - ArchiveLoadStep.field_f[var11Lifetime1])) {
                 var6[1][var15] = null;
                 var15--;

@@ -44,7 +44,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (!param1.equals(this.field_l)) {
-            var3 = DelegatingCanvas.a(param1, true);
+            var3 = DelegatingCanvas.getOrRefreshAccountNameValidation(param1, true);
             if (!var3.hasValidationResponse(true)) {
               stackIn_7_0 = TextLayout.field_d;
               return stackIn_7_0;
@@ -75,7 +75,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void configureMembershipSlideshowTiming(int param0, byte param1) {
         Base37DisplayNameDecoder.field_a = 400 * param0 / 150;
         Base37DisplayNameDecoder.field_c = 100 * param0 / 150;
         Base37DisplayNameDecoder.field_d = (param0 << 16) / 150;

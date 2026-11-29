@@ -16,13 +16,13 @@ final class SoundCache {
         return this.loadMusicSample(param1, param2, (int[]) null, 1);
     }
 
-    final static void a(boolean param0) {
+    final static void checkSoundCacheStartupGuard(boolean param0) {
         if (param0) {
           field_h = 59L;
         }
     }
 
-    final static int a(int param0, boolean param1, LoginIdentifier param2, String param3, int param4, LoginIdentifier param5, boolean param6) {
+    final static int pollAccountCreationOrNameCheck(int param0, boolean param1, LoginIdentifier param2, String param3, int param4, LoginIdentifier param5, boolean param6) {
         int var12 = 0;
         int stackIn_3_0 = 0;
         int stackIn_8_0 = 0;
@@ -183,7 +183,7 @@ final class SoundCache {
             }
           }
           if (GzipDecompressor.field_d == DualLinkDeque.field_c &&
-            ValidationStatusWidget.e((byte) 123)) {
+            ValidationStatusWidget.pollLengthPrefixedGamePacket((byte) 123)) {
             if (TextHotspotBounds.field_t == 255) {
               var9_ref_String = EditableTextField.field_N.readNullableString(0);
               if (var9_ref_String != null) {

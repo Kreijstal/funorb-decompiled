@@ -15,12 +15,12 @@ final class IsaacRandom {
     static ModalDialogHost field_d;
     private int[] field_g;
 
-    final static void a(int param0, int param1, int param2, Sprite[] param3) {
+    final static void configureAndDrawSessionMenuFrame(int param0, int param1, int param2, Sprite[] param3) {
         try {
           HighscoreResponseHandler.field_a = new NineSliceFrame(param3);
           DirectByteStorage.field_h = param2;
           if (param1 != 256) {
-            IsaacRandom.a(67, 84, 117, false, true, true);
+            IsaacRandom.createCachedResourceArchive(67, 84, 117, false, true, true);
           }
           PacketBuffer.field_q = param0;
           ResourceDataSupport.drawSessionMenuFrameAndOptions(0);
@@ -200,7 +200,7 @@ final class IsaacRandom {
         this.field_b = 256;
     }
 
-    final static ResourceArchive a(int param0, int param1, int param2, boolean param3, boolean param4, boolean param5) {
+    final static ResourceArchive createCachedResourceArchive(int param0, int param1, int param2, boolean param3, boolean param4, boolean param5) {
         try {
           Object var6 = null;
           Object var7 = null;

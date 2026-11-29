@@ -108,14 +108,14 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         int var2 = -120 % ((param0 - 63) / 60);
     }
 
-    final static void a(String param0, String param1, int param2) {
+    final static void showLoginWithMessage(String param0, String param1, int param2) {
         try {
           if (null != ModalDialogHost.field_G) {
             ModalDialogHost.field_G.closeDialog(3);
           }
           PendingProgressQuery.field_r = new LoginPanel(param1, param0, false, true, true);
           if (param2 <= 30) {
-            AccountRegistrationPanel.l(116);
+            AccountRegistrationPanel.clearLoginFormOrReopenDefault(116);
           }
           AccountDialogState.field_f.replaceContent(PendingProgressQuery.field_r, 23143);
         } catch (RuntimeException runtimeException) {
@@ -123,7 +123,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         }
     }
 
-    final static boolean a(byte param0, boolean param1, CharSequence param2) {
+    final static boolean isValidNormalizedAccountName(byte param0, boolean param1, CharSequence param2) {
         int var7 = 0;
         RuntimeException stackIn_38_0 = null;
         StringBuilder stackIn_38_1 = null;
@@ -242,7 +242,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         var6 = stellarshard.field_B;
         try {
           if (param1 != -2) {
-            AccountRegistrationPanel.l(-50);
+            AccountRegistrationPanel.clearLoginFormOrReopenDefault(-50);
           }
           if (param0 == 0) {
             AccountDialogState.queueAccountPageAction("terms.ws", 12);
@@ -273,7 +273,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
 
     private final String getLinkOpenMarkup(int param0) {
         if (param0 != 120) {
-          AccountRegistrationPanel.l(51);
+          AccountRegistrationPanel.clearLoginFormOrReopenDefault(51);
           return "<u=2164A2><col=2164A2>";
         }
         return "<u=2164A2><col=2164A2>";
@@ -573,11 +573,11 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         }
     }
 
-    public static void l(int param0) {
+    public static void clearLoginFormOrReopenDefault(int param0) {
         field_E = null;
         if (param0 != 120) {
           String var2 = (String) null;
-          AccountRegistrationPanel.a((String) null, (String) null, 64);
+          AccountRegistrationPanel.showLoginWithMessage((String) null, (String) null, 64);
         }
     }
 

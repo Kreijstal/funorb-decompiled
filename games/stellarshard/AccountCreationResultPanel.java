@@ -24,7 +24,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
     }
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, byte param2) {
+    final static void setMembershipResourceArchives(ResourceArchive param0, ResourceArchive param1, byte param2) {
         try {
           DialogMessagePane.field_E = param0;
           if (param2 != 118) {
@@ -72,7 +72,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param0.message;
               if (248 == param0.statusCode) {
                 if (!param2) {
-                  FullscreenNoticeType.a(1);
+                  FullscreenNoticeType.setActiveAppletStartupMarker(1);
                 }
                 this.field_lb = true;
                 var4 = ArchiveRequest.field_r;
@@ -134,14 +134,14 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (param0) {
             return super.advanceDialogAnimation(true);
           }
-          AccountCreationResultPanel.i((byte) -113);
+          AccountCreationResultPanel.getPendingAccountAge((byte) -113);
           return super.advanceDialogAnimation(true);
         }
         if (this.field_mb) {
           if (param0) {
             return super.advanceDialogAnimation(true);
           }
-          AccountCreationResultPanel.i((byte) -113);
+          AccountCreationResultPanel.getPendingAccountAge((byte) -113);
           return super.advanceDialogAnimation(true);
         }
         var2 = AccountRegistrationPanel.pollAccountCreationResult(0);
@@ -151,7 +151,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (param0) {
           return super.advanceDialogAnimation(true);
         }
-        AccountCreationResultPanel.i((byte) -113);
+        AccountCreationResultPanel.getPendingAccountAge((byte) -113);
         return super.advanceDialogAnimation(true);
     }
 
@@ -162,7 +162,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         field_ob = null;
     }
 
-    final static int i(byte param0) {
+    final static int getPendingAccountAge(byte param0) {
         if (param0 != 113) {
           AccountCreationResultPanel.clearStaticReferences(true);
           return PendingRankingRequest.field_k;

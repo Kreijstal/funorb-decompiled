@@ -8,7 +8,7 @@ abstract class ByteStorage {
     static int[] field_e;
     static int field_b;
 
-    final static void a(java.awt.Canvas param0, int param1) {
+    final static void drawStartupProgressToCanvas(java.awt.Canvas param0, int param1) {
         try {
           if (11 == RankingRequestState.field_d) {
             StatefulSpriteWidgetRenderer.checkRendererInitializationGuard(1);
@@ -25,7 +25,7 @@ abstract class ByteStorage {
 
     abstract void setBytes(byte[] param0, byte param1);
 
-    final static AccountValidationStatus a(int param0, String param1) {
+    final static AccountValidationStatus validateEmailAddress(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
@@ -75,13 +75,13 @@ abstract class ByteStorage {
 
     abstract byte[] getBytes(int param0);
 
-    public static void b(int param0) {
+    public static void clearResourceSupportReferences(int param0) {
         field_d = null;
         field_e = null;
         field_c = null;
         if (param0 != 64) {
           String var2 = (String) null;
-          ByteStorage.a(76, (String) null);
+          ByteStorage.validateEmailAddress(76, (String) null);
         }
     }
 

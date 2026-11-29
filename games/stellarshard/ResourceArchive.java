@@ -248,8 +248,8 @@ final class ResourceArchive {
           if (0 < var2_int) {
             throw new IllegalStateException("" + var2_int);
           }
-          var3 = ImageProducerRasterBuffer.a(param1, (byte) -124) ? 1 : 0;
-          var4 = ImageProducerRasterBuffer.a(param1, (byte) -44) ? 1 : 0;
+          var3 = ImageProducerRasterBuffer.readBooleanBit(param1, (byte) -124) ? 1 : 0;
+          var4 = ImageProducerRasterBuffer.readBooleanBit(param1, (byte) -44) ? 1 : 0;
           var5 = new StartupLogoMesh();
           var5.field_n = (short)param1.readBits(16, 8);
           var5.field_f = ArchiveSourceManager.a((byte) 87, var5.field_f, param0, param1);
@@ -276,10 +276,10 @@ final class ResourceArchive {
             var5.field_s = ArchiveSourceManager.a((byte) 84, var5.field_s, 16, param1);
             var5.field_I = ArchiveSourceManager.a((byte) 116, var5.field_I, 16, param1);
           }
-          if (ImageProducerRasterBuffer.a(param1, (byte) -79)) {
+          if (ImageProducerRasterBuffer.readBooleanBit(param1, (byte) -79)) {
             var5.field_c = ArchiveSourceManager.a((byte) 22, var5.field_c, 16, param1);
           }
-          if (ImageProducerRasterBuffer.a(param1, (byte) -126)) {
+          if (ImageProducerRasterBuffer.readBooleanBit(param1, (byte) -126)) {
             var5.field_g = MeshFaceMaterial.readPackedByteArray(16, param1, var5.field_g, (byte) 50);
             var6 = 0;
             for (var7 = 0; var5.field_g.length > var7; var7++) {

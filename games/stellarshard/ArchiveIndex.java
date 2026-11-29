@@ -22,7 +22,7 @@ final class ArchiveIndex {
     static volatile boolean field_f;
     static int field_d;
 
-    final static boolean a(PlatformTaskDispatcher param0, byte param1) {
+    final static boolean isPlatformFullscreenAvailable(PlatformTaskDispatcher param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_1_0 = false;

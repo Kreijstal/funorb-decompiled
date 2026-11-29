@@ -134,346 +134,346 @@ final class PendingByteArrayRequest extends IntrusiveNode {
         byte[] var2Lifetime84;
         try {
           SpriteButtonRenderer.field_u = param0;
-          var2 = ImageProducerRasterBuffer.a(false, "achievement_names,0");
+          var2 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_names,0");
           if (null != var2) {
             NanoFrameTimer.field_e[0] = GuestPlayConfirmationForm.a(0, var2);
           }
-          var2Lifetime1 = ImageProducerRasterBuffer.a(false, "achievement_names,1");
+          var2Lifetime1 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_names,1");
           if (var2Lifetime1 != null) {
             NanoFrameTimer.field_e[1] = GuestPlayConfirmationForm.a(0, var2Lifetime1);
           }
-          var2Lifetime2 = ImageProducerRasterBuffer.a(false, "achievement_names,2");
+          var2Lifetime2 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_names,2");
           if (var2Lifetime2 != null) {
             NanoFrameTimer.field_e[2] = GuestPlayConfirmationForm.a(0, var2Lifetime2);
           }
-          var2Lifetime3 = ImageProducerRasterBuffer.a(false, "achievement_names,3");
+          var2Lifetime3 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_names,3");
           if (null != var2Lifetime3) {
             NanoFrameTimer.field_e[3] = GuestPlayConfirmationForm.a(ClientClock.bitwiseXor(param1, 26949), var2Lifetime3);
           }
-          var2Lifetime4 = ImageProducerRasterBuffer.a(false, "achievement_names,4");
+          var2Lifetime4 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_names,4");
           if (null != var2Lifetime4) {
             NanoFrameTimer.field_e[4] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime4);
           }
-          var2Lifetime5 = ImageProducerRasterBuffer.a(false, "achievement_names,5");
+          var2Lifetime5 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_names,5");
           if (var2Lifetime5 != null) {
             NanoFrameTimer.field_e[5] = GuestPlayConfirmationForm.a(0, var2Lifetime5);
           }
-          var2Lifetime6 = ImageProducerRasterBuffer.a(false, "achievement_names,6");
+          var2Lifetime6 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_names,6");
           if (null != var2Lifetime6) {
             NanoFrameTimer.field_e[6] = GuestPlayConfirmationForm.a(0, var2Lifetime6);
           }
-          var2Lifetime7 = ImageProducerRasterBuffer.a(false, "achievement_names,7");
+          var2Lifetime7 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_names,7");
           if (null != var2Lifetime7) {
             NanoFrameTimer.field_e[7] = GuestPlayConfirmationForm.a(0, var2Lifetime7);
           }
-          var2Lifetime8 = ImageProducerRasterBuffer.a(false, "achievement_names,8");
+          var2Lifetime8 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_names,8");
           if (null != var2Lifetime8) {
             NanoFrameTimer.field_e[8] = GuestPlayConfirmationForm.a(0, var2Lifetime8);
           }
-          var2Lifetime9 = ImageProducerRasterBuffer.a(false, "achievement_names,9");
+          var2Lifetime9 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_names,9");
           if (null != var2Lifetime9) {
             NanoFrameTimer.field_e[9] = GuestPlayConfirmationForm.a(0, var2Lifetime9);
           }
-          var2Lifetime10 = ImageProducerRasterBuffer.a(false, "achievement_names,10");
+          var2Lifetime10 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_names,10");
           if (var2Lifetime10 != null) {
             NanoFrameTimer.field_e[10] = GuestPlayConfirmationForm.a(0, var2Lifetime10);
           }
-          var2Lifetime11 = ImageProducerRasterBuffer.a(false, "achievement_names,11");
+          var2Lifetime11 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_names,11");
           if (param1 != 26949) {
             return;
           }
           if (null != var2Lifetime11) {
             NanoFrameTimer.field_e[11] = GuestPlayConfirmationForm.a(0, var2Lifetime11);
           }
-          var2Lifetime12 = ImageProducerRasterBuffer.a(false, "achievement_names,12");
+          var2Lifetime12 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_names,12");
           if (var2Lifetime12 != null) {
             NanoFrameTimer.field_e[12] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime12);
           }
-          var2Lifetime13 = ImageProducerRasterBuffer.a(false, "achievement_names,13");
+          var2Lifetime13 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_names,13");
           if (var2Lifetime13 != null) {
             NanoFrameTimer.field_e[13] = GuestPlayConfirmationForm.a(0, var2Lifetime13);
           }
-          var2Lifetime14 = ImageProducerRasterBuffer.a(false, "achievement_criteria,0");
+          var2Lifetime14 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_criteria,0");
           if (null != var2Lifetime14) {
             WidgetThemeAndTooltipStyle.field_t[0] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime14);
           }
-          var2Lifetime15 = ImageProducerRasterBuffer.a(false, "achievement_criteria,1");
+          var2Lifetime15 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_criteria,1");
           if (null != var2Lifetime15) {
             WidgetThemeAndTooltipStyle.field_t[1] = GuestPlayConfirmationForm.a(0, var2Lifetime15);
           }
-          var2Lifetime16 = ImageProducerRasterBuffer.a(false, "achievement_criteria,2");
+          var2Lifetime16 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_criteria,2");
           if (var2Lifetime16 != null) {
             WidgetThemeAndTooltipStyle.field_t[2] = GuestPlayConfirmationForm.a(ClientClock.bitwiseXor(param1, 26949), var2Lifetime16);
           }
-          var2Lifetime17 = ImageProducerRasterBuffer.a(false, "achievement_criteria,3");
+          var2Lifetime17 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_criteria,3");
           if (var2Lifetime17 != null) {
             WidgetThemeAndTooltipStyle.field_t[3] = GuestPlayConfirmationForm.a(ClientClock.bitwiseXor(param1, 26949), var2Lifetime17);
           }
-          var2Lifetime18 = ImageProducerRasterBuffer.a(false, "achievement_criteria,4");
+          var2Lifetime18 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_criteria,4");
           if (var2Lifetime18 != null) {
             WidgetThemeAndTooltipStyle.field_t[4] = GuestPlayConfirmationForm.a(ClientClock.bitwiseXor(param1, 26949), var2Lifetime18);
           }
-          var2Lifetime19 = ImageProducerRasterBuffer.a(false, "achievement_criteria,5");
+          var2Lifetime19 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_criteria,5");
           if (var2Lifetime19 != null) {
             WidgetThemeAndTooltipStyle.field_t[5] = GuestPlayConfirmationForm.a(0, var2Lifetime19);
           }
-          var2Lifetime20 = ImageProducerRasterBuffer.a(false, "achievement_criteria,6");
+          var2Lifetime20 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_criteria,6");
           if (null != var2Lifetime20) {
             WidgetThemeAndTooltipStyle.field_t[6] = GuestPlayConfirmationForm.a(0, var2Lifetime20);
           }
-          var2Lifetime21 = ImageProducerRasterBuffer.a(false, "achievement_criteria,7");
+          var2Lifetime21 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_criteria,7");
           if (var2Lifetime21 != null) {
             WidgetThemeAndTooltipStyle.field_t[7] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime21);
           }
-          var2Lifetime22 = ImageProducerRasterBuffer.a(false, "achievement_criteria,8");
+          var2Lifetime22 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_criteria,8");
           if (var2Lifetime22 != null) {
             WidgetThemeAndTooltipStyle.field_t[8] = GuestPlayConfirmationForm.a(0, var2Lifetime22);
           }
-          var2Lifetime23 = ImageProducerRasterBuffer.a(false, "achievement_criteria,9");
+          var2Lifetime23 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_criteria,9");
           if (var2Lifetime23 != null) {
             WidgetThemeAndTooltipStyle.field_t[9] = GuestPlayConfirmationForm.a(0, var2Lifetime23);
           }
-          var2Lifetime24 = ImageProducerRasterBuffer.a(false, "achievement_criteria,10");
+          var2Lifetime24 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_criteria,10");
           if (var2Lifetime24 != null) {
             WidgetThemeAndTooltipStyle.field_t[10] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime24);
           }
-          var2Lifetime25 = ImageProducerRasterBuffer.a(false, "achievement_criteria,11");
+          var2Lifetime25 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_criteria,11");
           if (var2Lifetime25 != null) {
             WidgetThemeAndTooltipStyle.field_t[11] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime25);
           }
-          var2Lifetime26 = ImageProducerRasterBuffer.a(false, "achievement_criteria,12");
+          var2Lifetime26 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_criteria,12");
           if (null != var2Lifetime26) {
             WidgetThemeAndTooltipStyle.field_t[12] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime26);
           }
-          var2Lifetime27 = ImageProducerRasterBuffer.a(false, "achievement_criteria,13");
+          var2Lifetime27 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievement_criteria,13");
           if (var2Lifetime27 != null) {
             WidgetThemeAndTooltipStyle.field_t[13] = GuestPlayConfirmationForm.a(0, var2Lifetime27);
           }
-          var2Lifetime28 = ImageProducerRasterBuffer.a(false, "levelcolonno");
+          var2Lifetime28 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "levelcolonno");
           if (null != var2Lifetime28) {
             DialRenderer.field_d = GuestPlayConfirmationForm.a(0, var2Lifetime28);
           }
-          var2Lifetime29 = ImageProducerRasterBuffer.a(false, "gravitywell");
+          var2Lifetime29 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "gravitywell");
           if (var2Lifetime29 != null) {
             AchievementNotification.field_l = GuestPlayConfirmationForm.a(0, var2Lifetime29);
           }
-          var2Lifetime30 = ImageProducerRasterBuffer.a(false, "splitsinto4");
+          var2Lifetime30 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "splitsinto4");
           if (null != var2Lifetime30) {
             WidgetThemeAndTooltipStyle.field_h = GuestPlayConfirmationForm.a(0, var2Lifetime30);
           }
-          var2Lifetime31 = ImageProducerRasterBuffer.a(false, "shootsround");
+          var2Lifetime31 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "shootsround");
           if (null != var2Lifetime31) {
             PendingProgressReply.field_k = GuestPlayConfirmationForm.a(0, var2Lifetime31);
           }
-          var2Lifetime32 = ImageProducerRasterBuffer.a(false, "shoots");
+          var2Lifetime32 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "shoots");
           if (null != var2Lifetime32) {
             RadixParsingSupport.field_b = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime32);
           }
-          var2Lifetime33 = ImageProducerRasterBuffer.a(false, "homesin");
+          var2Lifetime33 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "homesin");
           if (null != var2Lifetime33) {
             FrameTimer.field_d = GuestPlayConfirmationForm.a(param1 ^ 26949, var2Lifetime33);
           }
-          var2Lifetime34 = ImageProducerRasterBuffer.a(false, "collectme");
+          var2Lifetime34 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "collectme");
           if (var2Lifetime34 != null) {
             ValidationStatusWidget.field_P = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime34);
           }
-          var2Lifetime35 = ImageProducerRasterBuffer.a(false, "musoff");
+          var2Lifetime35 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "musoff");
           if (null != var2Lifetime35) {
             NanoFrameTimer.field_f = GuestPlayConfirmationForm.a(0, var2Lifetime35);
           }
-          var2Lifetime36 = ImageProducerRasterBuffer.a(false, "musicspaces");
+          var2Lifetime36 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "musicspaces");
           if (null != var2Lifetime36) {
             MouseWheelInput.field_f = GuestPlayConfirmationForm.a(param1 ^ 26949, var2Lifetime36);
           }
-          var2Lifetime37 = ImageProducerRasterBuffer.a(false, "sndoff");
+          var2Lifetime37 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "sndoff");
           if (var2Lifetime37 != null) {
             MenuAndResultText.field_d = GuestPlayConfirmationForm.a(param1 ^ 26949, var2Lifetime37);
           }
-          var2Lifetime38 = ImageProducerRasterBuffer.a(false, "soundspaces");
+          var2Lifetime38 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "soundspaces");
           if (var2Lifetime38 != null) {
             HighscoreResponseHandler.field_b = GuestPlayConfirmationForm.a(0, var2Lifetime38);
           }
-          var2Lifetime39 = ImageProducerRasterBuffer.a(false, "levelspaces");
+          var2Lifetime39 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "levelspaces");
           if (null != var2Lifetime39) {
             PcmOutputWorker.field_f = GuestPlayConfirmationForm.a(0, var2Lifetime39);
           }
-          var2Lifetime40 = ImageProducerRasterBuffer.a(false, "startlevel");
+          var2Lifetime40 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "startlevel");
           if (var2Lifetime40 != null) {
             IconCheckboxRenderer.field_c = GuestPlayConfirmationForm.a(0, var2Lifetime40);
           }
-          var2Lifetime41 = ImageProducerRasterBuffer.a(false, "fsoff");
+          var2Lifetime41 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "fsoff");
           if (null != var2Lifetime41) {
             AppletPageLauncher.field_b = GuestPlayConfirmationForm.a(0, var2Lifetime41);
           }
-          var2Lifetime42 = ImageProducerRasterBuffer.a(false, "achievecaps");
+          var2Lifetime42 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievecaps");
           if (var2Lifetime42 != null) {
             GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime42);
           }
-          var2Lifetime43 = ImageProducerRasterBuffer.a(false, "achievethisgame");
+          var2Lifetime43 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievethisgame");
           if (var2Lifetime43 != null) {
             GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime43);
           }
-          var2Lifetime44 = ImageProducerRasterBuffer.a(false, "pleasewaitforhs");
+          var2Lifetime44 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "pleasewaitforhs");
           if (null != var2Lifetime44) {
             QuickChatPhraseLoader.field_g = GuestPlayConfirmationForm.a(0, var2Lifetime44);
           }
-          var2Lifetime45 = ImageProducerRasterBuffer.a(false, "lastscorecolon");
+          var2Lifetime45 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "lastscorecolon");
           if (var2Lifetime45 != null) {
             TextFieldRenderer.field_s = GuestPlayConfirmationForm.a(0, var2Lifetime45);
           }
-          var2Lifetime46 = ImageProducerRasterBuffer.a(false, "highscorecaps");
+          var2Lifetime46 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "highscorecaps");
           if (null != var2Lifetime46) {
             GuestPlayConfirmationForm.a(0, var2Lifetime46);
           }
-          var2Lifetime47 = ImageProducerRasterBuffer.a(false, "controls");
+          var2Lifetime47 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "controls");
           if (null != var2Lifetime47) {
             FlightControlTextAndShipSprites.field_e = GuestPlayConfirmationForm.a(param1 ^ 26949, var2Lifetime47);
           }
-          var2Lifetime48 = ImageProducerRasterBuffer.a(false, "turnship");
+          var2Lifetime48 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "turnship");
           if (null != var2Lifetime48) {
             SliderWidget.field_N = GuestPlayConfirmationForm.a(0, var2Lifetime48);
           }
-          var2Lifetime49 = ImageProducerRasterBuffer.a(false, "megalaser");
+          var2Lifetime49 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "megalaser");
           if (null != var2Lifetime49) {
             AccountPasswordRules.field_b = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime49);
           }
-          var2Lifetime50 = ImageProducerRasterBuffer.a(false, "lightninggun");
+          var2Lifetime50 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "lightninggun");
           if (null != var2Lifetime50) {
             TextHotspotBounds.field_k = GuestPlayConfirmationForm.a(0, var2Lifetime50);
           }
-          var2Lifetime51 = ImageProducerRasterBuffer.a(false, "flamecannon");
+          var2Lifetime51 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "flamecannon");
           if (null != var2Lifetime51) {
             SliderWidget.field_O = GuestPlayConfirmationForm.a(param1 ^ 26949, var2Lifetime51);
           }
-          var2Lifetime52 = ImageProducerRasterBuffer.a(false, "phoenixdevice");
+          var2Lifetime52 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "phoenixdevice");
           if (null != var2Lifetime52) {
             ClientException.field_e = GuestPlayConfirmationForm.a(0, var2Lifetime52);
           }
-          var2Lifetime53 = ImageProducerRasterBuffer.a(false, "invunerability");
+          var2Lifetime53 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "invunerability");
           if (var2Lifetime53 != null) {
             IndexedSpriteLoader.field_c = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime53);
           }
-          var2Lifetime54 = ImageProducerRasterBuffer.a(false, "phaseshield");
+          var2Lifetime54 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "phaseshield");
           if (var2Lifetime54 != null) {
             CipheredBitPacketBuffer.field_x = GuestPlayConfirmationForm.a(0, var2Lifetime54);
           }
-          var2Lifetime55 = ImageProducerRasterBuffer.a(false, "nuke");
+          var2Lifetime55 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "nuke");
           if (null != var2Lifetime55) {
             MembershipOfferArtwork.field_b = GuestPlayConfirmationForm.a(0, var2Lifetime55);
           }
-          var2Lifetime56 = ImageProducerRasterBuffer.a(false, "shipshield");
+          var2Lifetime56 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "shipshield");
           if (null != var2Lifetime56) {
             LoginInterfaceSupport.field_a = GuestPlayConfirmationForm.a(0, var2Lifetime56);
           }
-          var2Lifetime57 = ImageProducerRasterBuffer.a(false, "supercannon");
+          var2Lifetime57 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "supercannon");
           if (var2Lifetime57 != null) {
             WhirlpoolHasher.field_e = GuestPlayConfirmationForm.a(0, var2Lifetime57);
           }
-          var2Lifetime58 = ImageProducerRasterBuffer.a(false, "ioncannon");
+          var2Lifetime58 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "ioncannon");
           if (var2Lifetime58 != null) {
             PcmResampler.field_h = GuestPlayConfirmationForm.a(0, var2Lifetime58);
           }
-          var2Lifetime59 = ImageProducerRasterBuffer.a(false, "wavegun");
+          var2Lifetime59 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "wavegun");
           if (var2Lifetime59 != null) {
             SocketConnector.field_f = GuestPlayConfirmationForm.a(0, var2Lifetime59);
           }
-          var2Lifetime60 = ImageProducerRasterBuffer.a(false, "laser");
+          var2Lifetime60 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "laser");
           if (var2Lifetime60 != null) {
             AccountDialogInput.field_e = GuestPlayConfirmationForm.a(0, var2Lifetime60);
           }
-          var2Lifetime61 = ImageProducerRasterBuffer.a(false, "heavycannon");
+          var2Lifetime61 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "heavycannon");
           if (null != var2Lifetime61) {
             PendingProgressReply.field_l = GuestPlayConfirmationForm.a(0, var2Lifetime61);
           }
-          var2Lifetime62 = ImageProducerRasterBuffer.a(false, "bouncegun");
+          var2Lifetime62 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "bouncegun");
           if (null != var2Lifetime62) {
             PacketBuffer.field_l = GuestPlayConfirmationForm.a(0, var2Lifetime62);
           }
-          var2Lifetime63 = ImageProducerRasterBuffer.a(false, "iongun");
+          var2Lifetime63 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "iongun");
           if (var2Lifetime63 != null) {
             AppletPageLauncher.field_a = GuestPlayConfirmationForm.a(0, var2Lifetime63);
           }
-          var2Lifetime64 = ImageProducerRasterBuffer.a(false, "trigun");
+          var2Lifetime64 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "trigun");
           if (null != var2Lifetime64) {
             ModalDialogHost.field_A = GuestPlayConfirmationForm.a(0, var2Lifetime64);
           }
-          var2Lifetime65 = ImageProducerRasterBuffer.a(false, "instruct2");
+          var2Lifetime65 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "instruct2");
           if (null != var2Lifetime65) {
             ValidatedTextField.field_V = GuestPlayConfirmationForm.a(0, var2Lifetime65);
           }
-          var2Lifetime66 = ImageProducerRasterBuffer.a(false, "instruct1");
+          var2Lifetime66 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "instruct1");
           if (var2Lifetime66 != null) {
             AchievementRecorder.field_c = GuestPlayConfirmationForm.a(0, var2Lifetime66);
           }
-          var2Lifetime67 = ImageProducerRasterBuffer.a(false, "instruct0");
+          var2Lifetime67 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "instruct0");
           if (null != var2Lifetime67) {
             MouseHandler.field_a = GuestPlayConfirmationForm.a(0, var2Lifetime67);
           }
-          var2Lifetime68 = ImageProducerRasterBuffer.a(false, "instructionscaps");
+          var2Lifetime68 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "instructionscaps");
           if (var2Lifetime68 != null) {
             GuestPlayConfirmationForm.a(0, var2Lifetime68);
           }
-          var2Lifetime69 = ImageProducerRasterBuffer.a(false, "currentscore");
+          var2Lifetime69 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "currentscore");
           if (var2Lifetime69 != null) {
             CachedArchiveSource.field_l = GuestPlayConfirmationForm.a(0, var2Lifetime69);
           }
-          var2Lifetime70 = ImageProducerRasterBuffer.a(false, "currentlevel");
+          var2Lifetime70 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "currentlevel");
           if (null != var2Lifetime70) {
             GameConnectionSetup.field_d = GuestPlayConfirmationForm.a(param1 ^ 26949, var2Lifetime70);
           }
-          var2Lifetime71 = ImageProducerRasterBuffer.a(false, "continuegame");
+          var2Lifetime71 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "continuegame");
           if (var2Lifetime71 != null) {
             AccountUiStep.field_c = GuestPlayConfirmationForm.a(0, var2Lifetime71);
           }
-          var2Lifetime72 = ImageProducerRasterBuffer.a(false, "gameending");
+          var2Lifetime72 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "gameending");
           if (var2Lifetime72 != null) {
             EmailLoginCredentials.field_g = GuestPlayConfirmationForm.a(0, var2Lifetime72);
           }
-          var2Lifetime73 = ImageProducerRasterBuffer.a(false, "congrats");
+          var2Lifetime73 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "congrats");
           if (var2Lifetime73 != null) {
             TextFieldValidator.field_g = GuestPlayConfirmationForm.a(0, var2Lifetime73);
           }
-          var2Lifetime74 = ImageProducerRasterBuffer.a(false, "secs");
+          var2Lifetime74 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "secs");
           if (null != var2Lifetime74) {
             ConfirmedEmailAvailabilityValidator.field_o = GuestPlayConfirmationForm.a(0, var2Lifetime74);
           }
-          var2Lifetime75 = ImageProducerRasterBuffer.a(false, "freegameend");
+          var2Lifetime75 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "freegameend");
           if (var2Lifetime75 != null) {
             HuffmanTextDecoder.field_i = GuestPlayConfirmationForm.a(param1 ^ 26949, var2Lifetime75);
           }
-          var2Lifetime76 = ImageProducerRasterBuffer.a(false, "helpthang");
+          var2Lifetime76 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "helpthang");
           if (null != var2Lifetime76) {
             DualLinkNode.field_k = GuestPlayConfirmationForm.a(0, var2Lifetime76);
           }
-          var2Lifetime77 = ImageProducerRasterBuffer.a(false, "scorecol");
+          var2Lifetime77 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "scorecol");
           if (null != var2Lifetime77) {
             FrameTimingHistory.field_f = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime77);
           }
-          var2Lifetime78 = ImageProducerRasterBuffer.a(false, "pressesc");
+          var2Lifetime78 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "pressesc");
           if (null != var2Lifetime78) {
             CheckboxRenderer.field_f = GuestPlayConfirmationForm.a(0, var2Lifetime78);
           }
-          var2Lifetime79 = ImageProducerRasterBuffer.a(false, "achievcaps");
+          var2Lifetime79 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "achievcaps");
           if (var2Lifetime79 != null) {
             MembershipOfferArtwork.field_a = GuestPlayConfirmationForm.a(0, var2Lifetime79);
           }
-          var2Lifetime80 = ImageProducerRasterBuffer.a(false, "scancaps");
+          var2Lifetime80 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "scancaps");
           if (var2Lifetime80 != null) {
             AccountValidationStatus.field_i = GuestPlayConfirmationForm.a(0, var2Lifetime80);
           }
-          var2Lifetime81 = ImageProducerRasterBuffer.a(false, "anomaly_detected");
+          var2Lifetime81 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "anomaly_detected");
           if (var2Lifetime81 != null) {
             CheckboxWidget.field_F = GuestPlayConfirmationForm.a(0, var2Lifetime81);
           }
-          var2Lifetime82 = ImageProducerRasterBuffer.a(false, "captions,0");
+          var2Lifetime82 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "captions,0");
           if (null != var2Lifetime82) {
             GameConnectionSetup.field_c[0] = GuestPlayConfirmationForm.a(ClientClock.bitwiseXor(param1, 26949), var2Lifetime82);
           }
-          var2Lifetime83 = ImageProducerRasterBuffer.a(false, "captions,1");
+          var2Lifetime83 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "captions,1");
           if (var2Lifetime83 != null) {
             GameConnectionSetup.field_c[1] = GuestPlayConfirmationForm.a(0, var2Lifetime83);
           }
-          var2Lifetime84 = ImageProducerRasterBuffer.a(false, "captions,2");
+          var2Lifetime84 = ImageProducerRasterBuffer.readLocalizedGameTextBytes(false, "captions,2");
           if (var2Lifetime84 != null) {
             GameConnectionSetup.field_c[2] = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime84);
           }

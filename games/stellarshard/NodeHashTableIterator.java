@@ -18,7 +18,7 @@ final class NodeHashTableIterator implements Iterator {
         this.field_b = null;
     }
 
-    final static void a(int param0, Sprite param1) {
+    final static void setMembershipSmallLogo(int param0, Sprite param1) {
         try {
           if (param0 != -8039) {
             field_a = (String) null;

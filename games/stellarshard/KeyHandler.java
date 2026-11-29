@@ -16,7 +16,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
         }
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int findSessionMenuOptionAt(int param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -190,7 +190,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static AccountValidationStatus a(String param0, int param1) {
+    final static AccountValidationStatus rejectNumericEmailDomainLabel(String param0, int param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

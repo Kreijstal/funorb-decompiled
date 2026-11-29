@@ -126,7 +126,7 @@ final class StartupFrameResources {
           var2 = new Sprite(param0.getFileByName("final_frame.jpg", "", (byte) -12), (java.awt.Component) ((Object) MenuSelectionState.field_j));
           var3 = var2.field_v;
           var4 = var2.field_y;
-          LabeledWidgetContainer.d(false);
+          LabeledWidgetContainer.saveCurrentRasterState(false);
           MeshFaceMaterial.field_a = new Sprite(var3, param1 * var4 / 4);
           MeshFaceMaterial.field_a.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
@@ -134,7 +134,7 @@ final class StartupFrameResources {
           ArchiveNetworkClient.field_h.bindAsRenderTarget();
           var2.drawOpaque(0, -MeshFaceMaterial.field_a.field_y);
           ArchiveNetworkClient.field_h.field_s = MeshFaceMaterial.field_a.field_y;
-          DefaultTextWidgetRenderer.b((byte) -58);
+          DefaultTextWidgetRenderer.restoreSavedRasterState((byte) -58);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "k.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

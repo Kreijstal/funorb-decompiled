@@ -62,7 +62,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static int l(int param0) {
+    final static int getStartupLoadingProgress(int param0) {
         if (DiskCacheWorker.field_f < 2) {
           return 0;
         }

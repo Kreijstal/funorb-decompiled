@@ -28,7 +28,7 @@ final class DualLinkHashTable {
 
     final static void returnToRememberedLoginForm(int param0) {
         String var2 = (String) null;
-        AccountRegistrationPanel.a((String) null, field_a, 107);
+        AccountRegistrationPanel.showLoginWithMessage((String) null, field_a, 107);
         int var1 = -82 % ((44 - param0) / 45);
     }
 

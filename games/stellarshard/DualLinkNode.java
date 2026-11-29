@@ -46,15 +46,15 @@ class DualLinkNode extends IntrusiveNode {
         field_p = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean isStandaloneMode(int param0) {
         if (param0 != -1) {
-          DualLinkNode.d(12);
+          DualLinkNode.isAppletStartupMarked(12);
           return OverlayUiTheme.field_a;
         }
         return OverlayUiTheme.field_a;
     }
 
-    final static boolean d(int param0) {
+    final static boolean isAppletStartupMarked(int param0) {
         if (param0 != -12171) {
           field_q = (java.awt.Frame) null;
           return ArchiveSourceManager.isAppletStartupMarkerSet(true, EmailLoginCredentials.getActiveApplet((byte) -6));

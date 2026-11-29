@@ -22,9 +22,9 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     abstract String evaluateValidationMessage(byte param0);
 
-    public static void d(byte param0) {
+    public static void clearMessageAndPlatformReferences(byte param0) {
         if (param0 != 37) {
-          DebouncedFieldValidator.a(-25, 74);
+          DebouncedFieldValidator.resendAchievementAndProgressRequests(-25, 74);
           field_b = null;
           field_d = null;
           return;
@@ -42,7 +42,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    final static void a(String param0, int param1, int param2, boolean param3, int param4, int param5, int param6) {
+    final static void drawCenteredGameStatusBanner(String param0, int param1, int param2, boolean param3, int param4, int param5, int param6) {
         int var8_int = 0;
         String var8 = null;
         int var9 = stellarshard.field_B;
@@ -99,7 +99,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendAchievementAndProgressRequests(int param0, int param1) {
         int var3 = 0;
         AchievementUnlockRequest var4 = null;
         PendingProgressQuery var5 = null;
@@ -117,7 +117,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           }
           var5 = (PendingProgressQuery) (ResourceArchive.field_b.beginForward(-110));
           while (var5 != null) {
-            LabeledWidgetContainer.a(param0, var5, false);
+            LabeledWidgetContainer.writeProgressQueryPacket(param0, var5, false);
             var5 = (PendingProgressQuery) (ResourceArchive.field_b.nextForward((byte) 87));
           }
           return;

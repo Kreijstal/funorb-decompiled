@@ -41,7 +41,7 @@ final class GameEntity {
             GameEntity.reportClientError(-90, (String) null, (Throwable) null);
           }
           var8 = new LoginIdentifier(param3);
-          stackIn_3_0 = SoundCache.a(param4, param1, var7, param5, param6, var8, false);
+          stackIn_3_0 = SoundCache.pollAccountCreationOrNameCheck(param4, param1, var7, param5, param6, var8, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

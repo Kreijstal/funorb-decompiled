@@ -11,7 +11,7 @@ final class TextLinkRenderer implements WidgetRenderer {
 
     final static void returnToEmptyLoginForm(int param0) {
         String var2 = (String) null;
-        AccountRegistrationPanel.a((String) null, "", 99);
+        AccountRegistrationPanel.showLoginWithMessage((String) null, "", 99);
         if (param0 != 32270) {
           field_b = 127;
         }

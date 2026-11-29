@@ -11,17 +11,17 @@ final class DisplayMode {
     int field_f;
     static String field_d;
 
-    public static void a(int param0) {
+    public static void clearGameEntitySupportReferences(int param0) {
         entities = null;
         field_d = null;
         field_g = null;
         field_b = null;
         if (param0 != -3323) {
-          DisplayMode.a(118, 52, -105, -52, 50);
+          DisplayMode.createSolidNineSliceSprites(118, 52, -105, -52, 50);
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static Sprite[] createSolidNineSliceSprites(int param0, int param1, int param2, int param3, int param4) {
         if (param3 > -106) {
           return (Sprite[]) null;
         }

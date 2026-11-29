@@ -16,7 +16,7 @@ final class FlightControlTextAndShipSprites {
         field_c = null;
     }
 
-    final static void a(byte param0) {
+    final static void checkIdleDisconnectGuard(byte param0) {
         if (param0 > -53) {
           FlightControlTextAndShipSprites.clearStaticReferences(22);
         }

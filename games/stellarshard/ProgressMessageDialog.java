@@ -114,7 +114,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 29657) {
-            ProgressMessageDialog.a(-53, 99, true, false);
+            ProgressMessageDialog.pollAccountDialogAction(-53, 99, true, false);
           }
           if (param1 != 13) {
             stackIn_6_0 = super.handleKey(29657, param1, param2, param3);
@@ -136,7 +136,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    public static void m(int param0) {
+    public static void clearDialogByteCache(int param0) {
         field_ib = (byte[][]) null;
         if (param0 > -100) {
           ProgressMessageDialog.createMouseWheelInput(-17);
@@ -176,7 +176,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           this.replaceContent(var2, 23143);
           return;
         }
-        ProgressMessageDialog.m(-107);
+        ProgressMessageDialog.clearDialogByteCache(-107);
         var2Lifetime1 = new DialogMessagePane(this, this.field_jb, BoundedRandomAccessFile.field_e);
         var2Lifetime1.addActionButton(-31805, 15, TextFieldRenderer.field_q);
         this.replaceContent(var2Lifetime1, 23143);
@@ -246,15 +246,15 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         this.onWidgetActivated(-54, 36, (InteractiveWidget) null, false, -76);
     }
 
-    final static int a(int param0, int param1, boolean param2, boolean param3) {
+    final static int pollAccountDialogAction(int param0, int param1, boolean param2, boolean param3) {
         if (param3) {
-          ProgressMessageDialog.m(-106);
+          ProgressMessageDialog.clearDialogByteCache(-106);
           return AccountDialogInput.pollAccountDialogInputResult((byte) -103);
         }
         return AccountDialogInput.pollAccountDialogInputResult((byte) -103);
     }
 
-    final static PrimaryContactEntry a(boolean param0, String param1) {
+    final static PrimaryContactEntry findSecondaryContactByName(boolean param0, String param1) {
         String var2 = null;
         PrimaryContactEntry var3 = null;
         String var4 = null;

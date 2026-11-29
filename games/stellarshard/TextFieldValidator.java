@@ -22,7 +22,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     public final boolean hasMissingInput(byte param0) {
         if (param0 <= 8) {
           java.net.URL var3 = (java.net.URL) null;
-          TextFieldValidator.a((java.applet.Applet) null, (java.net.URL) null, -125);
+          TextFieldValidator.applyAppletSessionSettingsToUrl((java.applet.Applet) null, (java.net.URL) null, -125);
           if (this.field_f.field_m != null) {
             return this.field_f.field_m.length() == 0 ? true : false;
           }
@@ -47,11 +47,11 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           return this.getValidationMessage((byte) -76, this.field_f.field_m);
         }
         java.net.URL var3 = (java.net.URL) null;
-        TextFieldValidator.a((java.applet.Applet) null, (java.net.URL) null, -64);
+        TextFieldValidator.applyAppletSessionSettingsToUrl((java.applet.Applet) null, (java.net.URL) null, -64);
         return this.getValidationMessage((byte) -76, this.field_f.field_m);
     }
 
-    final static java.net.URL a(java.applet.Applet param0, java.net.URL param1, int param2) {
+    final static java.net.URL applyAppletSessionSettingsToUrl(java.applet.Applet param0, java.net.URL param1, int param2) {
         Object var3 = null;
         int var4 = 0;
         Object var5 = null;
@@ -121,7 +121,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final static void e(int param0) {
+    final static void initializeLogoRasterization(int param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;

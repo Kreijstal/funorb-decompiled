@@ -160,7 +160,7 @@ final class SpriteBackedWidgetStyle {
             } else {
               ValidationStatusIcon.field_F = LoginCredentialsFactory.substituteIndexedPlaceholders(MouseHandler.field_e, 0, new String[]{Integer.toString(var2)});
             }
-            ValidationStatusIcon.field_F = ModalDialogHost.a(new CharSequence[]{(CharSequence) ((Object) ValidationStatusIcon.field_F), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) SocketConnector.field_a)}, (byte) 127);
+            ValidationStatusIcon.field_F = ModalDialogHost.joinCharSequences(new CharSequence[]{(CharSequence) ((Object) ValidationStatusIcon.field_F), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) SocketConnector.field_a)}, (byte) 127);
           }
           ModalDialogHost.field_G.closeDialog(3);
           PcmResampler.b(-21923);
