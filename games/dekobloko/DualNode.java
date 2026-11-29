@@ -47,7 +47,7 @@ class DualNode extends HashNode {
           } else {
             stackStringLocal5 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(')').toString());
         }
     }
 
@@ -70,7 +70,7 @@ class DualNode extends HashNode {
           MixedSupport089.writeAppletSessionCookie(appletArgument1, -1, "");
           SceneWidgetPart014.reloadAppletPage(appletArgument1, 30307);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "be.V(" + (appletArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "be.V(" + (appletArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
         }
     }
 
@@ -96,7 +96,7 @@ class DualNode extends HashNode {
           FrameTimer.sceneWidgetState0055.performAction1768(SceneWidgetPart007.sceneWidgetPart005State0002, -16834);
           GameDomainSupport004.booleanState0087 = true;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "be.O(" + byteArgument1 + ',' + (sceneWidgetPart005Argument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "be.O(" + byteArgument1 + ',' + (sceneWidgetPart005Argument2 != null ? "{...}" : "null") + ')');
         }
     }
 

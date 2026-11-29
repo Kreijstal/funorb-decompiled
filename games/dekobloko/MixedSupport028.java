@@ -106,7 +106,7 @@ final class MixedSupport028 {
           }
           this.integerState0168 = this.integerState0173;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "eb.<init>(" + integerArgument1 + ',' + booleanArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ',' + (stringArrayArgument7 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "eb.<init>(" + integerArgument1 + ',' + booleanArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ',' + (stringArrayArgument7 != null ? "{...}" : "null") + ')');
         }
     }
 

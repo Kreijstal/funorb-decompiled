@@ -52,14 +52,14 @@ final class ArchiveRequestManager extends ArchiveRequest {
               }
               classLocal1 = Class.forName("BufferedImageRasterBuffer");
               framebufferLocal4 = (Framebuffer) (classLocal1.newInstance());
-              framebufferLocal4.performAction0424(integerArgument3, (byte) 83, integerArgument1, componentArgument4);
+              framebufferLocal4.initializeFramebuffer(integerArgument3, (byte) 83, integerArgument1, componentArgument4);
               stackFramebufferLocal7 = framebufferLocal4;
               return stackFramebufferLocal7;
             } catch (java.lang.Throwable caughtParameterLocal13) {
               caughtExceptionLocal12 = caughtParameterLocal13;
               throwableLocal2 = caughtExceptionLocal12;
               softwareFramebufferLocal5 = new SoftwareFramebuffer();
-              ((Framebuffer) ((Object) softwareFramebufferLocal5)).performAction0424(integerArgument3, (byte) 83, integerArgument1, componentArgument4);
+              ((Framebuffer) ((Object) softwareFramebufferLocal5)).initializeFramebuffer(integerArgument3, (byte) 83, integerArgument1, componentArgument4);
               stackSoftwareFramebufferLocal8 = softwareFramebufferLocal5;
               return (Framebuffer) ((Object) stackSoftwareFramebufferLocal8);
             }
@@ -73,7 +73,7 @@ final class ArchiveRequestManager extends ArchiveRequest {
             } else {
               stackStringLocal11 = "{...}";
             }
-            throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal9), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(')').toString());
+            throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal9), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(')').toString());
           }
         } catch (RuntimeException | Error uncheckedExceptionLocal15) {
           throw uncheckedExceptionLocal15;

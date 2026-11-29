@@ -87,7 +87,7 @@ final class NodeDeque {
           } else {
             stackStringLocal6 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(')').toString());
         }
     }
 
@@ -127,7 +127,7 @@ final class NodeDeque {
           } else {
             stackStringLocal7 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(')').toString());
         }
     }
 
@@ -156,7 +156,7 @@ final class NodeDeque {
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal4 = caughtParameterLocal7;
           runtimeExceptionLocal5 = caughtExceptionLocal4;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal5), "vj.H(" + booleanArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal5), "vj.H(" + booleanArgument1 + ')');
         }
     }
 
@@ -210,7 +210,7 @@ final class NodeDeque {
           } else {
             stackStringLocal7 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(',').append(integerArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(',').append(integerArgument2).append(')').toString());
         }
     }
 
@@ -238,7 +238,7 @@ final class NodeDeque {
           hashNodeArgument1.next.previous = hashNodeArgument1;
           hashNodeArgument1.previous.next = hashNodeArgument1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "vj.B(" + (hashNodeArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "vj.B(" + (hashNodeArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
         }
     }
 
@@ -296,7 +296,7 @@ final class NodeDeque {
           } else {
             stackStringLocal3 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(',').append(integerArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(',').append(integerArgument2).append(')').toString());
         }
     }
 
@@ -334,7 +334,7 @@ final class NodeDeque {
         if (integerArgument1 != -23521) {
           NodeDeque.performAction1737(false);
         }
-        return new MixedSupport106[]{BufferedFile.mixedSupport106State0005, MixedSupport119.mixedSupport106State0011, FrameTimer.mixedSupport106State0004, MixedSupport047.mixedSupport106State0002, MixedSupport131.mixedSupport106State0012, ReturnedShapeCache.mixedSupport106State0007, SecondaryNodeHashTable.mixedSupport106State0006, GameplayControls.mixedSupport106State0013, MixedSupport109.mixedSupport106State0010, MouseInput.mixedSupport106State0014, LabeledWidgetContainer.mixedSupport106State0001, MixedSupport106.mixedSupport106State0008, ReturnedShape.mixedSupport106State0009, MixedSupport048.mixedSupport106State0003};
+        return new MixedSupport106[]{BufferedFile.mixedSupport106State0005, MixedSupport119.mixedSupport106State0011, FrameTimer.mixedSupport106State0004, MixedSupport047.mixedSupport106State0002, MixedSupport131.mixedSupport106State0012, ReturnedShapeCache.mixedSupport106State0007, SecondaryNodeHashTable.mixedSupport106State0006, GameplayControls.mixedSupport106State0013, MixedSupport109.mixedSupport106State0010, MouseInput.mixedSupport106State0014, LabeledWidgetContainer.mixedSupport106State0001, MixedSupport106.mixedSupport106State0008, ReturnedShape.mixedSupport106State0009, LoginCredentialKind.mixedSupport106State0003};
     }
 
     static {

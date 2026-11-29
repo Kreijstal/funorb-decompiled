@@ -65,7 +65,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(integerArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(integerArgument2).append(')').toString());
         }
     }
 
@@ -76,7 +76,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           MixedSupport107.performAction1406(mixedSupport056Local1, -3);
           int integerLocal2 = 121 % ((20 - byteArgument4) / 42);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ca.W(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + byteArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ca.W(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + byteArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ')');
         }
     }
 
@@ -254,7 +254,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackStringLocal3 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(',').append(byteArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(',').append(byteArgument2).append(')').toString());
         }
     }
 
@@ -361,7 +361,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackStringLocal5 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(characterArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(characterArgument4).append(')').toString());
         }
     }
 
@@ -433,7 +433,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           this.integerState0090 = integerArgument5;
           this.installContent(uiComponentArgument2, -29870);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ca.<init>(" + (uiComponentPart016Argument1 != null ? "{...}" : "null") + ',' + (uiComponentArgument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ca.<init>(" + (uiComponentPart016Argument1 != null ? "{...}" : "null") + ',' + (uiComponentArgument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ')');
         }
     }
 

@@ -83,7 +83,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return;
           }
           stackIntegerLocal4 = 114;
-          MixedSupport043.performAction0540(stackIntegerLocal4, sceneWidgetPart013Argument1, sceneWidgetPart013Local1);
+          LoginCredentialPayload.performAction0540(stackIntegerLocal4, sceneWidgetPart013Argument1, sceneWidgetPart013Local1);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
           caughtExceptionLocal8 = caughtParameterLocal9;
@@ -95,7 +95,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           } else {
             stackStringLocal7 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(',').append(byteArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(',').append(byteArgument2).append(')').toString());
         }
     }
 

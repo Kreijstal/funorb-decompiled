@@ -33,7 +33,7 @@ final class NetworkSupport005 extends HashNode {
         integerLocal5 = cipherPacketBufferLocal10.readUnsignedByte((byte) -99);
         BirthDateChatEnableForm.integerState0505 = 127 & integerLocal5;
         stackBooleanLocal1 = ((integerLocal5 & 128) != 0);
-        MixedSupport043.booleanState0050 = stackBooleanLocal1;
+        LoginCredentialPayload.booleanState0050 = stackBooleanLocal1;
         MixedSupport121.integerState0777 = cipherPacketBufferLocal10.readUnsignedByte((byte) -71);
         MixedSupport036.longState0015 = cipherPacketBufferLocal10.readLong((byte) -108);
         if (BirthDateChatEnableForm.integerState0505 != 2) {
@@ -122,7 +122,7 @@ final class NetworkSupport005 extends HashNode {
             } else {
               stackStringLocal6 = "{...}";
             }
-            throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(')').toString());
+            throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(')').toString());
           }
         } catch (RuntimeException | Error uncheckedExceptionLocal10) {
           throw uncheckedExceptionLocal10;

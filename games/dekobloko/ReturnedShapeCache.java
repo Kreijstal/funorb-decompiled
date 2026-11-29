@@ -99,7 +99,7 @@ final class ReturnedShapeCache {
           } else {
             stackStringLocal6 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(')').toString());
         }
     }
 
@@ -139,7 +139,7 @@ final class ReturnedShapeCache {
         try {
           this.returnedShapeArrayState0002[integerLocal1 % this.returnedShapeArrayState0002.length] = null;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "oi.A(" + (returnedShapeArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "oi.A(" + (returnedShapeArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
         }
     }
 
@@ -175,7 +175,7 @@ final class ReturnedShapeCache {
           }
           this.returnedShapeArrayState0002[integerLocal1 % this.returnedShapeArrayState0002.length] = returnedShapeArgument1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "oi.G(" + (returnedShapeArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "oi.G(" + (returnedShapeArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
         }
     }
 
@@ -191,7 +191,7 @@ final class ReturnedShapeCache {
           }
           cipherPacketBufferLocal1.writeByte(true, mixedSupport113Argument3.integerState0731);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "oi.E(" + integerArgument1 + ',' + integerArgument2 + ',' + (mixedSupport113Argument3 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "oi.E(" + integerArgument1 + ',' + integerArgument2 + ',' + (mixedSupport113Argument3 != null ? "{...}" : "null") + ')');
         }
     }
 

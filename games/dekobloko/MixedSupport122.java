@@ -10,7 +10,7 @@ final class MixedSupport122 {
           AccountCreationResultPanel.midiSynthesizerState0001.performAction0689(musicTrackArgument1, integerArgument2, 0, -1);
           PcmPlayerService.musicTrackState0005 = musicTrackArgument1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "th.B(" + (musicTrackArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "th.B(" + (musicTrackArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
         }
     }
 
@@ -46,7 +46,7 @@ final class MixedSupport122 {
         int integerLocal2 = cipherPacketBufferLocal1.position;
         cipherPacketBufferLocal1.writeByte(true, 2);
         cipherPacketBufferLocal1.writeBytes(false, MixedSupport070.byteArrayState0011.length, MixedSupport070.byteArrayState0011, 0);
-        cipherPacketBufferLocal1.writeByte(true, MixedSupport103.integerState0595);
+        cipherPacketBufferLocal1.writeByte(true, AlternateUsernameLoginCredentials.integerState0595);
         cipherPacketBufferLocal1.writeByte(booleanArgument2, ContextualClientException.integerState0340);
         cipherPacketBufferLocal1.writeBytes(false, MixedSupport134.byteArrayState0029.length, MixedSupport134.byteArrayState0029, 0);
         cipherPacketBufferLocal1.writeLengthByte(cipherPacketBufferLocal1.position - integerLocal2, booleanArgument2);

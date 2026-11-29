@@ -42,7 +42,7 @@ final class MixedSupport029 {
           }
           bitmapFontArgument6.drawCentred(stringArgument3, integerArgument2, integerArgument4, integerArgument1, -1);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ed.E(" + integerArgument1 + ',' + integerArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + byteArgument5 + ',' + (bitmapFontArgument6 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ed.E(" + integerArgument1 + ',' + integerArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + byteArgument5 + ',' + (bitmapFontArgument6 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -78,7 +78,7 @@ final class MixedSupport029 {
           GameDomainSupport001.performAction0095(true);
           MixedSupport046.integerState0250 = 0 - GameAssets.integerState0747;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ed.A(" + (resourceArchiveArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + (pcmStreamMixerArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ed.A(" + (resourceArchiveArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + (pcmStreamMixerArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ')');
         }
     }
 
@@ -148,7 +148,7 @@ final class MixedSupport029 {
           } else {
             stackStringLocal11 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal9), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(',').append(byteArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal9), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(',').append(byteArgument2).append(')').toString());
         }
     }
 

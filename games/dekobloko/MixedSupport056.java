@@ -44,7 +44,7 @@ final class MixedSupport056 {
         if (byteArgument1 != -53) {
           return false;
         }
-        return InputAdapter003.computeBoolean1490(TextLayout.stringState0081, 113, MixedSupport043.longState0017);
+        return InputAdapter003.computeBoolean1490(TextLayout.stringState0081, 113, LoginCredentialPayload.longState0017);
     }
 
     final static void performAction0668(java.awt.Canvas canvasArgument1, byte byteArgument2) {
@@ -75,7 +75,7 @@ final class MixedSupport056 {
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(byteArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(byteArgument2).append(')').toString());
         }
     }
 
@@ -102,7 +102,7 @@ final class MixedSupport056 {
           this.integerArrayState0065 = MixedSupport034.integerArrayState0043;
         }
         this.integerState0290 = BirthDateChatEnableForm.integerState0505;
-        this.booleanState0070 = MixedSupport043.booleanState0050;
+        this.booleanState0070 = LoginCredentialPayload.booleanState0050;
         this.integerState0287 = ClientException.integerState0141;
         this.stringState0241 = FullscreenStatusDialog.stringState0248;
         this.stringState0238 = MixedSupport112.stringState0489;
@@ -123,7 +123,7 @@ final class MixedSupport056 {
           this.booleanState0070 = true;
           this.stringState0243 = stringArgument2;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "hl.<init>(" + integerArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ',' + (stringArgument4 != null ? "{...}" : "null") + ',' + (stringArgument5 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "hl.<init>(" + integerArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ',' + (stringArgument4 != null ? "{...}" : "null") + ',' + (stringArgument5 != null ? "{...}" : "null") + ')');
         }
     }
 

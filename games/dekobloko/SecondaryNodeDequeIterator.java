@@ -64,7 +64,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           RichTextWidget.nodeDequeState0027 = sceneWidgetArgument3.nodeDequeState0034;
           MixedSupport021.performAction0325(true);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "dg.A(" + integerArgument1 + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument3 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "dg.A(" + integerArgument1 + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -78,7 +78,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         try {
           mixedSupport072Local2 = (MixedSupport072) (StartupArchiveLoadStep.nodeDequeState0023.beginBackward((byte) -80));
           while (mixedSupport072Local2 != null) {
-            MixedSupport043.performAction0541((byte) -125, integerArgument2, mixedSupport072Local2);
+            LoginCredentialPayload.performAction0541((byte) -125, integerArgument2, mixedSupport072Local2);
             mixedSupport072Local2 = (MixedSupport072) (StartupArchiveLoadStep.nodeDequeState0023.nextBackward(true));
           }
           if (integerArgument1 > -47) {
@@ -93,7 +93,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
           caughtExceptionLocal4 = caughtParameterLocal6;
           runtimeExceptionLocal5 = caughtExceptionLocal4;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal5), "dg.C(" + integerArgument1 + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal5), "dg.C(" + integerArgument1 + ',' + integerArgument2 + ')');
         }
     }
 
@@ -115,7 +115,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           this.dualNodeState0006 = this.iterableNodeCollectionState0001.dualNodeState0009.dualNodeState0003;
           this.dualNodeState0005 = null;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "dg.<init>(" + (iterableNodeCollectionArgument1 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "dg.<init>(" + (iterableNodeCollectionArgument1 != null ? "{...}" : "null") + ')');
         }
     }
 

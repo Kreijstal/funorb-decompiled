@@ -69,7 +69,7 @@ final class WeightedObjectCache {
             this.removeByKey(94, -31L);
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "la.D(" + (objectArgument1 != null ? "{...}" : "null") + ',' + longArgument2 + ',' + integerArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "la.D(" + (objectArgument1 != null ? "{...}" : "null") + ',' + longArgument2 + ',' + integerArgument3 + ')');
         }
     }
 
@@ -95,7 +95,7 @@ final class WeightedObjectCache {
           }
           ((ObjectCacheEntry) ((Object) mixedSupport125Local2)).longState0003 = 0L;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "la.E(" + longArgument1 + ',' + byteArgument2 + ',' + integerArgument3 + ',' + (objectArgument4 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "la.E(" + longArgument1 + ',' + byteArgument2 + ',' + integerArgument3 + ',' + (objectArgument4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -110,7 +110,7 @@ final class WeightedObjectCache {
         try {
           DefaultTextWidgetRenderer.rgbSpriteState0001 = DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument1, "display_name_changed", "basic", integerArgument2 ^ 24181);
           MixedSupport066.sceneWidgetPart010State0003 = new SceneWidgetPart010(0L, DropTargetWidgetContainer.sceneWidgetPart010State0002, MixedSupport088.stringState0370, MixedSupport042.stringState0184);
-          RenderingSupport003.sceneWidgetPart010State0001 = new SceneWidgetPart010(0L, DropTargetWidgetContainer.sceneWidgetPart010State0002, BirthDateChatEnableForm.stringState0349, GameDomainSupport006.stringState0630);
+          RenderingSupport003.sceneWidgetPart010State0001 = new SceneWidgetPart010(0L, DropTargetWidgetContainer.sceneWidgetPart010State0002, BirthDateChatEnableForm.stringState0349, UsernameLoginCredentials.stringState0630);
           ValidationStatus.sceneWidgetState0112 = new SceneWidget(0L, (SceneWidget) null);
           EmailValidationError.sceneWidgetState0060 = new SceneWidget(0L, StrongObjectCacheEntry.sceneWidgetState0125);
           EmailValidationError.sceneWidgetState0060.integerState0916 = 1;
@@ -135,7 +135,7 @@ final class WeightedObjectCache {
           sceneWidgetLocal3 = RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetPart008State0005.sceneWidgetState0089;
           sceneWidgetLocal3.integerState0916 = 1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "la.G(" + (resourceArchiveArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "la.G(" + (resourceArchiveArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
         }
     }
 
@@ -175,7 +175,7 @@ final class WeightedObjectCache {
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
         }
     }
 

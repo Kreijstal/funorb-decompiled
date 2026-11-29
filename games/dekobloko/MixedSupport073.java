@@ -29,7 +29,7 @@ final class MixedSupport073 {
         int[] integerArrayLocal3 = new int[4];
         int[] integerArrayLocal4 = integerArrayLocal3;
         for (integerLocal1 = 0; integerLocal1 < 4; integerLocal1++) {
-          integerArrayLocal3[integerLocal1] = DelayedOutboundPacket.randomState0001.nextInt();
+          integerArrayLocal3[integerLocal1] = DelayedInboundPacket.randomState0001.nextInt();
         }
         return integerArrayLocal4;
     }

@@ -68,7 +68,7 @@ final class MixedSupport018 {
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
           caughtExceptionLocal7 = caughtParameterLocal9;
           runtimeExceptionLocal8 = caughtExceptionLocal7;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal8), "ci.A(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal8), "ci.A(" + byteArgument1 + ')');
         }
     }
 
@@ -83,7 +83,7 @@ final class MixedSupport018 {
           BufferedSocket.integerState0665 = integerArgument5;
           AccountFieldStatusIndicator.integerState0575 = integerArgument3;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ci.E(" + (mixedSupport015Argument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ',' + byteArgument4 + ',' + integerArgument5 + ',' + (mixedSupport015Argument6 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ci.E(" + (mixedSupport015Argument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ',' + byteArgument4 + ',' + integerArgument5 + ',' + (mixedSupport015Argument6 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -99,7 +99,7 @@ final class SceneWidgetPart010 extends SceneWidget {
           } else {
             stackStringLocal5 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(')').toString());
         }
     }
 
@@ -150,7 +150,7 @@ final class SceneWidgetPart010 extends SceneWidget {
           this.performAction1768(this.sceneWidgetState0106, -16834);
           this.performAction1768(this.sceneWidgetState0107, -16834);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "s.<init>(" + longArgument1 + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument3 != null ? "{...}" : "null") + ',' + (sceneWidgetPart006Argument4 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument5 != null ? "{...}" : "null") + ',' + (stringArgument6 != null ? "{...}" : "null") + ',' + (stringArgument7 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "s.<init>(" + longArgument1 + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument3 != null ? "{...}" : "null") + ',' + (sceneWidgetPart006Argument4 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument5 != null ? "{...}" : "null") + ',' + (stringArgument6 != null ? "{...}" : "null") + ',' + (stringArgument7 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -223,7 +223,7 @@ final class SceneWidgetPart010 extends SceneWidget {
         int[] integerArrayLocal7;
         int integerLocal8;
         try {
-          MixedSupport048.mixedSupport072State0001 = null;
+          LoginCredentialKind.mixedSupport072State0001 = null;
           RenderingSupport003.booleanState0056 = false;
           LoginPanel.booleanState0066 = false;
           NetworkSupport004.booleanState0065 = false;
@@ -248,7 +248,7 @@ final class SceneWidgetPart010 extends SceneWidget {
           }
           DropTargetWidgetContainer.integerState0319 = 0;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "s.A(" + booleanArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "s.A(" + booleanArgument1 + ')');
         }
     }
 
@@ -372,7 +372,7 @@ final class SceneWidgetPart010 extends SceneWidget {
           } else {
             stackStringLocal27 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal26).append(stackStringLocal27).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal26).append(stackStringLocal27).append(')').toString());
         }
     }
 

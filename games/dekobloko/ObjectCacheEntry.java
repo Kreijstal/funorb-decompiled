@@ -73,7 +73,7 @@ abstract class ObjectCacheEntry extends DualNode {
           } else {
             stackStringLocal14 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal13).append(stackStringLocal14).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal13).append(stackStringLocal14).append(')').toString());
         }
     }
 
@@ -85,7 +85,7 @@ abstract class ObjectCacheEntry extends DualNode {
         return 1;
     }
 
-    final static boolean computeBoolean1728(int[] integerArrayArgument1, int integerArgument2) {
+    final static boolean pollInboundGamePacket(int[] integerArrayArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -94,9 +94,9 @@ abstract class ObjectCacheEntry extends DualNode {
         RuntimeException caughtExceptionLocal6 = null;
         long longLocal7 = 0L;
         RuntimeException runtimeExceptionLocal8 = null;
-        DelayedOutboundPacket renderingSupport001Local9 = null;
+        DelayedInboundPacket renderingSupport001Local9 = null;
         int integerLocal10 = 0;
-        DelayedOutboundPacket renderingSupport001Local11 = null;
+        DelayedInboundPacket renderingSupport001Local11 = null;
         int integerLocal12 = 0;
         integerLocal12 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
@@ -106,7 +106,7 @@ abstract class ObjectCacheEntry extends DualNode {
           longLocal7 = MixedSupport062.correctedCurrentTimeMillis(integerArgument2 + 4);
           if (MixedSupport126.integerState0792 != 0 &&
             UiComponentPart009.integerState0150 < 0) {
-            renderingSupport001Local9 = (DelayedOutboundPacket) (MixedSupport018.nodeDequeState0006.beginBackward((byte) -98));
+            renderingSupport001Local9 = (DelayedInboundPacket) (MixedSupport018.nodeDequeState0006.beginBackward((byte) -98));
             if (renderingSupport001Local9 != null &&
               renderingSupport001Local9.longState0004 < longLocal7) {
               renderingSupport001Local9.unlink((byte) 112);
@@ -135,7 +135,7 @@ abstract class ObjectCacheEntry extends DualNode {
               LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
               NetworkSupport012.integerState0759 = integerArrayArgument1[UiComponentPart009.integerState0150];
             }
-            if (!MixedSupport039.computeBoolean0524((byte) 116)) {
+            if (!MixedSupport039.pollInboundPacketPayload((byte) 116)) {
               return false;
             }
             if (MixedSupport126.integerState0792 == 0) {
@@ -153,7 +153,7 @@ abstract class ObjectCacheEntry extends DualNode {
                 integerLocal10 = 0;
               }
             }
-            renderingSupport001Local11 = new DelayedOutboundPacket(longLocal7 + (long)integerLocal10, UiComponentPart009.integerState0150, new byte[NetworkSupport012.integerState0759]);
+            renderingSupport001Local11 = new DelayedInboundPacket(longLocal7 + (long)integerLocal10, UiComponentPart009.integerState0150, new byte[NetworkSupport012.integerState0759]);
             for (integerLocal2 = 0; NetworkSupport012.integerState0759 > integerLocal2; integerLocal2++) {
               renderingSupport001Local11.byteArrayState0003[integerLocal2] = LabeledWidgetContainer.cipherPacketBufferState0001.payload[integerLocal2];
             }
@@ -170,7 +170,7 @@ abstract class ObjectCacheEntry extends DualNode {
           } else {
             stackStringLocal5 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(integerArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(integerArgument2).append(')').toString());
         }
     }
 

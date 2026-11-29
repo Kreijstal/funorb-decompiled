@@ -92,7 +92,7 @@ final class MixedSupport143 {
           } else {
             stackStringLocal22 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal14), ((StringBuilder) (Object) stackStringBuilderLocal21).append(stackStringLocal22).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal14), ((StringBuilder) (Object) stackStringBuilderLocal21).append(stackStringLocal22).append(')').toString());
         }
     }
 
@@ -121,7 +121,7 @@ final class MixedSupport143 {
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
           caughtExceptionLocal4 = caughtParameterLocal6;
           runtimeExceptionLocal5 = caughtExceptionLocal4;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal5), "wa.A(" + integerArgument1 + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal5), "wa.A(" + integerArgument1 + ',' + integerArgument2 + ')');
         }
     }
 
@@ -159,7 +159,7 @@ final class MixedSupport143 {
           } else {
             stackStringLocal7 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(')').toString());
         }
     }
 

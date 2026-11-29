@@ -103,7 +103,7 @@ final class ArchiveIndex {
           } else {
             stackStringLocal11 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(')').toString());
         }
     }
 
@@ -126,7 +126,7 @@ final class ArchiveIndex {
           cipherPacketBufferLocal1.writeBytes(false, byteArrayArgument1.length, byteArrayArgument1, 0);
           cipherPacketBufferLocal1.writeLengthByte(-integerLocal2 + cipherPacketBufferLocal1.position, booleanArgument3);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ad.A(" + (byteArrayArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + booleanArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + booleanArgument6 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ad.A(" + (byteArrayArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + booleanArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + booleanArgument6 + ')');
         }
     }
 
@@ -339,7 +339,7 @@ final class ArchiveIndex {
           } else {
             stackStringLocal14 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal12), ((StringBuilder) (Object) stackStringBuilderLocal13).append(stackStringLocal14).append(',').append(integerArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal12), ((StringBuilder) (Object) stackStringBuilderLocal13).append(stackStringLocal14).append(',').append(integerArgument2).append(')').toString());
         }
     }
 
@@ -363,7 +363,7 @@ final class ArchiveIndex {
           }
           this.decode(byteArrayArgument1, 0);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ad.<init>(" + (byteArrayArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + (byteArrayArgument3 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ad.<init>(" + (byteArrayArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + (byteArrayArgument3 != null ? "{...}" : "null") + ')');
         }
     }
 

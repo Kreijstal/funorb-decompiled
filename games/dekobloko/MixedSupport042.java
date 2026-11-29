@@ -101,7 +101,7 @@ final class MixedSupport042 {
           integerLocal5 = integerArgument1;
           mixedSupport099Local1.sceneWidgetPart002State0002.performAction0561(integerLocal3, integerLocal2, 101, integerLocal5, integerLocal4);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "fl.C(" + integerArgument1 + ',' + (sceneWidgetPart012Argument2 != null ? "{...}" : "null") + ',' + (sceneWidgetPart008Argument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ',' + integerArgument7 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "fl.C(" + integerArgument1 + ',' + (sceneWidgetPart012Argument2 != null ? "{...}" : "null") + ',' + (sceneWidgetPart008Argument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ',' + integerArgument7 + ')');
         }
     }
 
@@ -144,7 +144,7 @@ final class MixedSupport042 {
           }
           bitmapFontArgument6.drawString(stringArgument4, integerArgument5, integerArgument1, integerArgument3, -1);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "fl.H(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + (stringArgument4 != null ? "{...}" : "null") + ',' + integerArgument5 + ',' + (bitmapFontArgument6 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "fl.H(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + (stringArgument4 != null ? "{...}" : "null") + ',' + integerArgument5 + ',' + (bitmapFontArgument6 != null ? "{...}" : "null") + ')');
         }
     }
 

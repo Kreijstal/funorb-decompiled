@@ -69,7 +69,7 @@ final class MixedSupport010 {
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal5 = caughtParameterLocal8;
           runtimeExceptionLocal6 = caughtExceptionLocal5;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal6), "bg.A(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal6), "bg.A(" + integerArgument1 + ')');
         }
     }
 
@@ -175,7 +175,7 @@ final class MixedSupport010 {
           } else {
             stackStringLocal23 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal22).append(stackStringLocal23).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal22).append(stackStringLocal23).append(')').toString());
         }
     }
 

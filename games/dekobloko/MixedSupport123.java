@@ -45,12 +45,12 @@ final class MixedSupport123 {
             integerLocal6 = BirthDateValidator.integerArrayState0192[MixedSupport066.mixedSupport116State0001.integerState0754];
             if (2 == integerLocal6 ||
               integerLocal6 == 5) {
-              DelayedOutboundPacket.performAction0137(false);
+              DelayedInboundPacket.performAction0137(false);
             }
           } else {
             if (integerLocal5 != 0 &&
               MixedSupport009.integerState0054 != 2) {
-              DelayedOutboundPacket.performAction0137(false);
+              DelayedInboundPacket.performAction0137(false);
             }
           }
           if (byteArgument1 > -88) {
@@ -70,7 +70,7 @@ final class MixedSupport123 {
         } catch (java.lang.RuntimeException caughtParameterLocal10) {
           caughtExceptionLocal2 = caughtParameterLocal10;
           runtimeExceptionLocal4 = caughtExceptionLocal2;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal4), "tm.B(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal4), "tm.B(" + byteArgument1 + ')');
         }
     }
 

@@ -472,7 +472,7 @@ final class MixedSupport020 extends HashNode {
           } else {
             stackStringLocal14 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal12), ((StringBuilder) (Object) stackStringBuilderLocal13).append(stackStringLocal14).append(',').append(booleanArgument5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal12), ((StringBuilder) (Object) stackStringBuilderLocal13).append(stackStringLocal14).append(',').append(booleanArgument5).append(')').toString());
         }
     }
 
@@ -490,7 +490,7 @@ final class MixedSupport020 extends HashNode {
           AccountCreationResultPanel.sceneWidgetState0150.integerState0896 = AccountCreationResultPanel.sceneWidgetState0150.integerState0896 - ContextualClientException.sceneWidgetState0057.integerState0896;
           ContextualClientException.sceneWidgetState0057.integerState0890 = ContextualClientException.sceneWidgetState0057.integerState0890 - ContextualClientException.sceneWidgetState0057.integerState0896;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "cl.E(" + (stringArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ',' + (stringArgument4 != null ? "{...}" : "null") + ',' + integerArgument5 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "cl.E(" + (stringArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ',' + (stringArgument4 != null ? "{...}" : "null") + ',' + integerArgument5 + ')');
         }
     }
 
@@ -625,7 +625,7 @@ final class MixedSupport020 extends HashNode {
         } catch (java.lang.RuntimeException caughtParameterLocal24) {
           caughtExceptionLocal9 = caughtParameterLocal24;
           runtimeExceptionLocal11 = caughtExceptionLocal9;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal11), "cl.D(" + booleanArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal11), "cl.D(" + booleanArgument1 + ')');
         }
     }
 
@@ -675,7 +675,7 @@ final class MixedSupport020 extends HashNode {
           } else {
             stackStringLocal6 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(booleanArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(booleanArgument2).append(')').toString());
         }
     }
 

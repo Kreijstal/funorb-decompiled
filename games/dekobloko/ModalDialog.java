@@ -61,7 +61,7 @@ abstract class ModalDialog extends ComponentContainer {
           this.integerState0074 = 0;
           this.uiComponentPart016State0002 = uiComponentPart016Argument1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "bl.<init>(" + (uiComponentPart016Argument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "bl.<init>(" + (uiComponentPart016Argument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ')');
         }
     }
 
@@ -376,7 +376,7 @@ abstract class ModalDialog extends ComponentContainer {
         } catch (java.lang.RuntimeException caughtParameterLocal43) {
           caughtExceptionLocal14 = caughtParameterLocal43;
           runtimeExceptionLocal16 = caughtExceptionLocal14;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal16), "bl.IC(" + integerArgument1 + ',' + integerArgument2 + ',' + booleanArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal16), "bl.IC(" + integerArgument1 + ',' + integerArgument2 + ',' + booleanArgument3 + ')');
         }
     }
 
@@ -436,7 +436,7 @@ abstract class ModalDialog extends ComponentContainer {
     abstract void drawDialogBackground(int integerArgument1, int integerArgument2, int integerArgument3);
 
     final static void performAction0168(byte byteArgument1) {
-        DelayedOutboundPacket.networkSupport002State0001 = MixedSupport010.computeNetworkSupport0020142(true);
+        DelayedInboundPacket.networkSupport002State0001 = MixedSupport010.computeNetworkSupport0020142(true);
         if (byteArgument1 > -12) {
           characterArrayState0003 = (char[]) null;
         }

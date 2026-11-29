@@ -20,7 +20,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           super.updatePointer(uiComponentArgument1, 98, integerArgument3, integerArgument4);
           this.interactiveComponentState0011.booleanState0035 = this.uiComponentPart024State0001.getFieldValidator(-128).getValidationStatus(20350) == MixedSupport023.validationStatusState0001 ? true : false;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "mf.A(" + (uiComponentArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "mf.A(" + (uiComponentArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ')');
         }
     }
 
@@ -34,7 +34,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         try {
           SectorCacheStore.performAction0902(-31, this.uiComponentPart024State0001.getDayOfMonth(-22079), this.uiComponentPart024State0001.getYear((byte) 48), this.uiComponentPart024State0001.getZeroBasedMonth(false));
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "mf.H(" + byteArgument1 + ',' + integerArgument2 + ',' + (interactiveComponentArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + integerArgument5 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "mf.H(" + byteArgument1 + ',' + integerArgument2 + ',' + (interactiveComponentArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + integerArgument5 + ')');
         }
     }
 
@@ -49,7 +49,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         try {
           try {
             graphicsLocal1 = canvasArgument4.getGraphics();
-            CachedArchiveSource.framebufferState0001.performAction0421((byte) 54, graphicsLocal1, integerArgument2, integerArgument3);
+            CachedArchiveSource.framebufferState0001.drawFramebuffer((byte) 54, graphicsLocal1, integerArgument2, integerArgument3);
             graphicsLocal1.dispose();
             if (integerArgument1 != 1) {
               stringState0349 = (String) null;
@@ -70,7 +70,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
         }
     }
 
@@ -82,7 +82,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         DirectByteStorage.sceneWidgetState0034.performAction1764(NetworkSupport001.sceneWidgetState0003.integerState0896, 0, 0, ComponentContainer.integerState0377, 0);
         int integerLocal1 = ComponentContainer.integerState0377 + 2;
         AbstractSprite.sceneWidgetState0039.performAction1764(NetworkSupport001.sceneWidgetState0003.integerState0896, integerArgument1 ^ 5, !MixedSupport097.booleanState0133 ? 0 : integerLocal1, -(!MixedSupport097.booleanState0133 ? 0 : integerLocal1) + NetworkSupport001.sceneWidgetState0003.integerState0915, 0);
-        DelayedOutboundPacket.performAction0139((byte) -103);
+        DelayedInboundPacket.performAction0139((byte) -103);
         IterableNodeCollection.sceneWidgetState0126.performAction1764(ValidationStatusIcon.sceneWidgetState0035.integerState0896, 0, -40 + ValidationStatusIcon.sceneWidgetState0035.integerState0915, 40, 0);
         MixedSupport095.sceneWidgetState0095.performAction1764(TextFieldValidator.sceneWidgetState0151.integerState0896, 0, 0, 30, 0);
         MixedSupport077.sceneWidgetState0074.performAction1764(TextFieldValidator.sceneWidgetState0151.integerState0896, integerArgument1 ^ 5, 30, -70 + (TextFieldValidator.sceneWidgetState0151.integerState0915 - 2), 0);
@@ -179,10 +179,10 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           MixedSupport029.stringArrayState0011[1] = MixedSupport131.stringState0569;
           MixedSupport029.stringArrayState0011[0] = DelegatingCanvas.stringState0124;
           AbstractSprite.sceneWidgetState0039 = new SceneWidget(0L, (SceneWidget) null);
-          MixedSupport048.sceneWidgetState0041 = new SceneWidget(0L, MixedSupport039.sceneWidgetState0029, StartupArchiveLoadQueue.stringState0069);
+          LoginCredentialKind.sceneWidgetState0041 = new SceneWidget(0L, MixedSupport039.sceneWidgetState0029, StartupArchiveLoadQueue.stringState0069);
           MixedSupport072.sceneWidgetState0071 = new SceneWidget(0L, ArchiveNetworkClient.sceneWidgetState0018, MixedSupport006.stringState0031);
           GameMenuOption.sceneWidgetPart008State0002 = new SceneWidgetPart008(0L, new SceneWidget(0L, (SceneWidget) null), MixedSupport047.sceneWidgetState0038, MixedSupport123.sceneWidgetPart006State0002);
-          AbstractSprite.sceneWidgetState0039.performAction1768(MixedSupport048.sceneWidgetState0041, -16834);
+          AbstractSprite.sceneWidgetState0039.performAction1768(LoginCredentialKind.sceneWidgetState0041, -16834);
           if (MixedSupport097.booleanState0133) {
             AbstractSprite.sceneWidgetState0039.performAction1768(MixedSupport072.sceneWidgetState0071, integerArgument5 - 7940);
           }
@@ -196,7 +196,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           DirectByteStorage.sceneWidgetState0034.integerState0916 = 1;
           IterableNodeCollection.sceneWidgetState0126 = new SceneWidget(0L, MixedSupport053.sceneWidgetState0047, MixedSupport096.stringState0411.toUpperCase());
           MixedSupport095.sceneWidgetState0095 = new SceneWidget(0L, TranslatedUiText.sceneWidgetState0086, RenderingSupport006.stringState0267.toUpperCase());
-          MixedSupport077.sceneWidgetState0074 = new SceneWidget(0L, DelayedOutboundPacket.sceneWidgetState0005);
+          MixedSupport077.sceneWidgetState0074 = new SceneWidget(0L, DelayedInboundPacket.sceneWidgetState0005);
           MixedSupport033.sceneWidgetState0025 = new SceneWidget(0L, MixedSupport039.sceneWidgetState0029, MixedSupport077.stringState0333);
           MixedSupport021.sceneWidgetState0016 = new SceneWidget(0L, ModalDialog.sceneWidgetState0008, TranslatedUiText.stringState0352);
           MixedSupport121.sceneWidgetState0118 = new SceneWidget(0L, ModalDialog.sceneWidgetState0008, DebouncedFieldValidator.stringState0038);
@@ -265,40 +265,40 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           RenderingSupport006.sceneWidgetState0056.performAction1768(ValidationStatus.sceneWidgetPart008State0006, integerArgument5 ^ 25468);
           ComponentDecorator.sceneWidgetState0078 = new SceneWidget(0L, MixedSupport053.sceneWidgetState0047, MixedSupport093.stringState0389.toUpperCase());
           MixedSupport042.sceneWidgetState0033 = new SceneWidget(0L, TranslatedUiText.sceneWidgetState0086);
-          MixedSupport106.sceneWidgetState0102 = new SceneWidget(0L, DelayedOutboundPacket.sceneWidgetState0005);
+          MixedSupport106.sceneWidgetState0102 = new SceneWidget(0L, DelayedInboundPacket.sceneWidgetState0005);
           MixedSupport077.sceneWidgetState0075 = new SceneWidget(0L, MixedSupport057.sceneWidgetState0051, SceneWidgetPart001.stringState0056.toUpperCase());
           MixedSupport132.sceneWidgetArrayState0008 = new SceneWidget[4 + integerArgument13];
-          MixedSupport103.sceneWidgetPart009ArrayArrayState0001 = new IconLabelWidget[integerArgument13 + 4][];
+          AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001 = new IconLabelWidget[integerArgument13 + 4][];
           MixedSupport132.sceneWidgetArrayState0008[0] = new SceneWidget(0L, InputAdapter003.sceneWidgetState0110, GameSession.stringState0439);
-          MixedSupport103.sceneWidgetPart009ArrayArrayState0001[0] = new IconLabelWidget[6];
+          AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[0] = new IconLabelWidget[6];
           for (integerLocal38 = 0; integerLocal38 < 5; integerLocal38++) {
-            MixedSupport103.sceneWidgetPart009ArrayArrayState0001[0][integerLocal38 + 1] = new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, MixedSupport040.rgbSpriteArrayState0011[integerLocal38], MixedSupport029.stringArrayState0011[integerLocal38]);
+            AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[0][integerLocal38 + 1] = new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, MixedSupport040.rgbSpriteArrayState0011[integerLocal38], MixedSupport029.stringArrayState0011[integerLocal38]);
           }
           if (2 <= UiComponentPart002.integerArrayState0014.length) {
             MixedSupport132.sceneWidgetArrayState0008[1] = new SceneWidget(0L, InputAdapter003.sceneWidgetState0110, PlayerNamePrompt.stringState0215);
             sceneWidgetPart009ArrayLocal1 = new IconLabelWidget[1 + UiComponentPart002.integerArrayState0014.length];
-            MixedSupport103.sceneWidgetPart009ArrayArrayState0001[1] = sceneWidgetPart009ArrayLocal1;
-            MixedSupport103.sceneWidgetPart009ArrayArrayState0001[1][0] = new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, (RgbSprite) null, MixedSupport053.stringState0220);
+            AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[1] = sceneWidgetPart009ArrayLocal1;
+            AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[1][0] = new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, (RgbSprite) null, MixedSupport053.stringState0220);
             for (integerLocal48 = 0; UiComponentPart002.integerArrayState0014.length > integerLocal48; integerLocal48++) {
-              MixedSupport103.sceneWidgetPart009ArrayArrayState0001[1][integerLocal48 + 1] = new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, (RgbSprite) null, Integer.toString(UiComponentPart002.integerArrayState0014[integerLocal48]));
+              AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[1][integerLocal48 + 1] = new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, (RgbSprite) null, Integer.toString(UiComponentPart002.integerArrayState0014[integerLocal48]));
             }
           }
           MixedSupport132.sceneWidgetArrayState0008[2] = new SceneWidget(0L, InputAdapter003.sceneWidgetState0110, MixedSupport009.stringState0040);
-          MixedSupport103.sceneWidgetPart009ArrayArrayState0001[2] = new IconLabelWidget[]{new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, (RgbSprite) null, MixedSupport053.stringState0220), new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, GameDomainSupport001.rgbSpriteArrayState0002[0], GameDomainSupport004.stringState0284), new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, GameDomainSupport001.rgbSpriteArrayState0002[1], MixedSupport051.stringState0214)};
+          AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[2] = new IconLabelWidget[]{new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, (RgbSprite) null, MixedSupport053.stringState0220), new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, GameDomainSupport001.rgbSpriteArrayState0002[0], GameDomainSupport004.stringState0284), new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, GameDomainSupport001.rgbSpriteArrayState0002[1], MixedSupport051.stringState0214)};
           if (SceneWidgetPart007.integerState0506 > 1) {
             MixedSupport132.sceneWidgetArrayState0008[3] = new SceneWidget(0L, InputAdapter003.sceneWidgetState0110, ByteStorage.stringState0351);
             sceneWidgetPart009ArrayLocal2 = new IconLabelWidget[SceneWidgetPart007.integerState0506 + 1];
-            MixedSupport103.sceneWidgetPart009ArrayArrayState0001[3] = sceneWidgetPart009ArrayLocal2;
-            MixedSupport103.sceneWidgetPart009ArrayArrayState0001[3][0] = new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, (RgbSprite) null, MixedSupport053.stringState0220);
+            AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[3] = sceneWidgetPart009ArrayLocal2;
+            AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[3][0] = new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, (RgbSprite) null, MixedSupport053.stringState0220);
             for (integerLocal49 = 0; SceneWidgetPart007.integerState0506 > integerLocal49; integerLocal49++) {
-              MixedSupport103.sceneWidgetPart009ArrayArrayState0001[3][integerLocal49 + 1] = new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, (RgbSprite) null, MixedSupport099.stringArrayState0029[integerLocal49]);
+              AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[3][integerLocal49 + 1] = new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, (RgbSprite) null, MixedSupport099.stringArrayState0029[integerLocal49]);
             }
           }
           for (integerLocal50 = 0; integerArgument13 > integerLocal50; integerLocal50++) {
             MixedSupport132.sceneWidgetArrayState0008[4 + integerLocal50] = new SceneWidget(0L, InputAdapter003.sceneWidgetState0110, AccountFieldStatusIndicator.stringArrayState0026[integerLocal50]);
             sceneWidgetPart009ArrayLocal3 = new IconLabelWidget[PlayerBoardUpdateQueue.bitwiseAnd((int) MixedSupport022.byteArrayState0005[integerLocal50], 255) + 1];
-            MixedSupport103.sceneWidgetPart009ArrayArrayState0001[4 + integerLocal50] = sceneWidgetPart009ArrayLocal3;
-            MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal50 + 4][0] = new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, (RgbSprite) null, MixedSupport053.stringState0220);
+            AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[4 + integerLocal50] = sceneWidgetPart009ArrayLocal3;
+            AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal50 + 4][0] = new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, (RgbSprite) null, MixedSupport053.stringState0220);
             for (integerLocal40 = 0; (MixedSupport022.byteArrayState0005[integerLocal50] & 255) > integerLocal40; integerLocal40++) {
               if (MixedSupport111.rgbSpriteArrayArrayState0011 == null) {
                 objectLocal41 = null;
@@ -318,18 +318,18 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
               } else {
                 objectLocal42 = null;
               }
-              MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal50 + 4][integerLocal40 + 1] = new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, (RgbSprite) (objectLocal41), (String) (objectLocal42));
+              AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal50 + 4][integerLocal40 + 1] = new IconLabelWidget(0L, MixedSupport073.sceneWidgetState0073, (SceneWidget) null, NameSuggestionsPanel.sceneWidgetState0019, (RgbSprite) (objectLocal41), (String) (objectLocal42));
             }
           }
           for (integerLocal51 = 0; integerLocal51 < integerArgument13 + 4; integerLocal51++) {
             if (null != MixedSupport132.sceneWidgetArrayState0008[integerLocal51]) {
               MixedSupport132.sceneWidgetArrayState0008[integerLocal51].integerState0908 = 11;
             }
-            if (null != MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal51]) {
-              for (integerLocal46 = 0; integerLocal46 < MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal51].length; integerLocal46++) {
-                if (MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal51][integerLocal46] != null &&
-                  MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal51][integerLocal46].sceneWidgetState0100 != null) {
-                  MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal51][integerLocal46].sceneWidgetState0100.integerState0908 = 11;
+            if (null != AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal51]) {
+              for (integerLocal46 = 0; integerLocal46 < AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal51].length; integerLocal46++) {
+                if (AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal51][integerLocal46] != null &&
+                  AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal51][integerLocal46].sceneWidgetState0100 != null) {
+                  AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal51][integerLocal46].sceneWidgetState0100.integerState0908 = 11;
                 }
               }
             }
@@ -350,9 +350,9 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
               !(UiComponentPart002.integerArrayState0014.length < 2)) && (integerLocal47 != 3 ||
               !(SceneWidgetPart007.integerState0506 <= 1))) {
               MixedSupport106.sceneWidgetState0102.performAction1768(MixedSupport132.sceneWidgetArrayState0008[integerLocal47], -16834);
-              for (integerLocal4 = 0; integerLocal4 < MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal47].length; integerLocal4++) {
-                if (MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal47][integerLocal4] != null) {
-                  MixedSupport106.sceneWidgetState0102.performAction1768(MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal47][integerLocal4], -16834);
+              for (integerLocal4 = 0; integerLocal4 < AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal47].length; integerLocal4++) {
+                if (AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal47][integerLocal4] != null) {
+                  MixedSupport106.sceneWidgetState0102.performAction1768(AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal47][integerLocal4], -16834);
                 }
               }
             }
@@ -433,7 +433,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           } else {
             stackStringLocal34 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal12), ((StringBuilder) (Object) stackStringBuilderLocal33).append(stackStringLocal34).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal12), ((StringBuilder) (Object) stackStringBuilderLocal33).append(stackStringLocal34).append(')').toString());
         }
     }
 

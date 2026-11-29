@@ -80,7 +80,7 @@ final class ModalDialogHost extends ComponentDecorator {
           } else {
             stackStringLocal8 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(')').toString());
         }
     }
 
@@ -124,7 +124,7 @@ final class ModalDialogHost extends ComponentDecorator {
           stackIntegerLocal8 = 11;
           stackIntegerLocal9 = 13;
           stackIntegerLocal10 = HuffmanCodec.integerState0353;
-          stackBooleanLocal11 = (MixedSupport043.booleanState0049) || (MixedSupport034.booleanState0042) || (integerLocal2 != 0);
+          stackBooleanLocal11 = (LoginCredentialPayload.booleanState0049) || (MixedSupport034.booleanState0042) || (integerLocal2 != 0);
           stackIntegerLocal12 = 15;
           stackBooleanLocal13 = booleanArgument1;
           stackBooleanLocal14 = true;
@@ -222,7 +222,7 @@ final class ModalDialogHost extends ComponentDecorator {
           uiComponentPart003Local1.booleanState0011 = true;
           uiComponentPart003Local1.takeFocus(false, (UiComponent) (this));
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ka.F(" + byteArgument1 + ',' + (uiComponentArgument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ka.F(" + byteArgument1 + ',' + (uiComponentArgument2 != null ? "{...}" : "null") + ')');
         }
     }
 

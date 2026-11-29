@@ -153,7 +153,7 @@ final class RenderingSupport006 extends HashNode {
             ((this.rgbSpriteState0022.integerArrayState0024[(integerArgument12 + 1) * this.rgbSpriteState0022.integerState0254 + integerArgument11] ^ integerLocal15) & 31) == 0) {
             integerLocal19 += 8;
           }
-          objectLocal17 = MixedSupport090.rgbSpriteArrayArrayArrayState0001[integerArgument1][integerLocal15 & 7];
+          objectLocal17 = EmailLoginCredentials.rgbSpriteArrayArrayArrayState0001[integerArgument1][integerLocal15 & 7];
           objectLocal18 = MixedSupport047.indexedSpriteArrayState0003[integerLocal19];
         }
         integerLocal22 = this.integerArrayState0110[integerArgument12 * this.rgbSpriteState0022.integerState0254 + integerArgument11];
@@ -416,7 +416,7 @@ final class RenderingSupport006 extends HashNode {
           } else {
             stackStringLocal11 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal9), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(',').append(integerArgument2).append(',').append(booleanArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal9), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(',').append(integerArgument2).append(',').append(booleanArgument3).append(')').toString());
         }
     }
 
@@ -530,7 +530,7 @@ final class RenderingSupport006 extends HashNode {
           cipherPacketBufferLocal1.writeByte(true, mixedSupport129Argument1.integerState0800);
           cipherPacketBufferLocal1.writeShort(-1, mixedSupport129Argument1.integerState0801);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "in.B(" + (mixedSupport129Argument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ',' + integerArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "in.B(" + (mixedSupport129Argument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ',' + integerArgument3 + ')');
         }
     }
 

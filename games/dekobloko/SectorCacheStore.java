@@ -35,7 +35,7 @@ final class SectorCacheStore {
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal5 = caughtParameterLocal7;
           runtimeExceptionLocal6 = caughtExceptionLocal5;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal6), "kh.B(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal6), "kh.B(" + integerArgument1 + ')');
         }
     }
 
@@ -103,7 +103,7 @@ final class SectorCacheStore {
           } else {
             stackStringLocal8 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(',').append(integerArgument3).append(',').append(integerArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(',').append(integerArgument3).append(',').append(integerArgument4).append(')').toString());
         }
     }
 
@@ -285,7 +285,7 @@ final class SectorCacheStore {
             } else {
               stackStringLocal3 = "{...}";
             }
-            throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(')').toString());
+            throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(')').toString());
           }
         } catch (RuntimeException | Error uncheckedExceptionLocal24) {
           throw uncheckedExceptionLocal24;
@@ -348,7 +348,7 @@ final class SectorCacheStore {
           }
           MixedSupport058.integerState0317 = 0;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "kh.E(" + booleanArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "kh.E(" + booleanArgument1 + ')');
         }
     }
 
@@ -488,7 +488,7 @@ final class SectorCacheStore {
           this.integerState0381 = integerArgument4;
           this.integerState0380 = integerArgument1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "kh.<init>(" + integerArgument1 + ',' + (bufferedFileArgument2 != null ? "{...}" : "null") + ',' + (bufferedFileArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "kh.<init>(" + integerArgument1 + ',' + (bufferedFileArgument2 != null ? "{...}" : "null") + ',' + (bufferedFileArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ')');
         }
     }
 

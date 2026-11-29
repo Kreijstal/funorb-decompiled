@@ -13,7 +13,7 @@ final class SceneWidgetPart003 extends SceneWidget {
           this.sceneWidgetState0044.rgbSpriteState0069 = rgbSpriteArgument2;
           this.sceneWidgetState0044.integerState0885 = integerArgument4;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ha.<init>(" + longArgument1 + ',' + (rgbSpriteArgument2 != null ? "{...}" : "null") + ',' + (rgbSpriteArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + (sceneWidgetArgument5 != null ? "{...}" : "null") + ',' + (stringArgument6 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ha.<init>(" + longArgument1 + ',' + (rgbSpriteArgument2 != null ? "{...}" : "null") + ',' + (rgbSpriteArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + (sceneWidgetArgument5 != null ? "{...}" : "null") + ',' + (stringArgument6 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -61,7 +61,7 @@ final class SceneWidgetPart003 extends SceneWidget {
           this.performAction1768(this.sceneWidgetState0043, -16834);
           this.performAction1774(-126);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ha.<init>(" + longArgument1 + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument3 != null ? "{...}" : "null") + ',' + (stringArgument4 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ha.<init>(" + longArgument1 + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument3 != null ? "{...}" : "null") + ',' + (stringArgument4 != null ? "{...}" : "null") + ')');
         }
     }
 

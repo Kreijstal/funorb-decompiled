@@ -535,7 +535,7 @@ final class BucketBoard {
           } else {
             stackStringLocal17 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal13), ((StringBuilder) (Object) stackStringBuilderLocal16).append(stackStringLocal17).append(',').append(booleanArgument10).append(',').append(byteArgument11).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal13), ((StringBuilder) (Object) stackStringBuilderLocal16).append(stackStringLocal17).append(',').append(booleanArgument10).append(',').append(byteArgument11).append(')').toString());
         }
     }
 
@@ -792,7 +792,7 @@ final class BucketBoard {
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
         }
     }
 
@@ -821,7 +821,7 @@ final class BucketBoard {
           this.integerState0465 = this.integerState0465 + 1;
           this.returnedShapeArrayState0001[integerLocal4] = returnedShapeArgument1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "lk.O(" + (returnedShapeArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "lk.O(" + (returnedShapeArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
         }
     }
 
@@ -1222,7 +1222,7 @@ final class BucketBoard {
             if (this.integerState0481 != 0) {
               stackRawSoundLocal7 = PcmPlayerService.rawSoundState0019;
             } else {
-              stackRawSoundLocal7 = DelayedOutboundPacket.rawSoundState0003;
+              stackRawSoundLocal7 = DelayedInboundPacket.rawSoundState0003;
             }
             rawSoundLocal20 = stackRawSoundLocal7;
             if (integerLocal16 > 0) {
@@ -1305,7 +1305,7 @@ final class BucketBoard {
                 if (this.integerState0446 < integerLocal17) {
                   integerLocal17 = this.integerState0446;
                 }
-                RenderingSupport003.performAction0571(this.integerState0458, integerLocal17, (byte) 127, DelayedOutboundPacket.rawSoundState0002);
+                RenderingSupport003.performAction0571(this.integerState0458, integerLocal17, (byte) 127, DelayedInboundPacket.rawSoundState0002);
               }
               this.integerState0491 = this.integerState0491 + 1;
               if (this.integerState0491 >= 2) {
@@ -1434,7 +1434,7 @@ final class BucketBoard {
               AgeValidator.integerArrayArrayState0015[0][this.integerState0453] = integerLocal41;
               rawPcmStreamLocal27 = rawPcmStreamArrayLocal25[this.integerState0453];
               if (rawPcmStreamLocal27 == null) {
-                rawPcmStreamLocal31 = RawPcmStream.createForPlaybackRateWithPan(MixedSupport090.rawSoundState0015, 100, StartupArchiveLoadStep.integerState0578 * integerLocal41, this.integerState0458 << 6);
+                rawPcmStreamLocal31 = RawPcmStream.createForPlaybackRateWithPan(EmailLoginCredentials.rawSoundState0015, 100, StartupArchiveLoadStep.integerState0578 * integerLocal41, this.integerState0458 << 6);
                 rawPcmStreamLocal31.setLoopCount(-1);
                 SecondaryNodeDequeIterator.pcmStreamMixerState0001.addSubStream(rawPcmStreamLocal31);
                 rawPcmStreamArrayLocal25[this.integerState0453] = rawPcmStreamLocal31;
@@ -1455,7 +1455,7 @@ final class BucketBoard {
               AgeValidator.integerArrayArrayState0015[1][this.integerState0453] = integerLocal42;
               rawPcmStreamLocal34 = rawPcmStreamArrayLocal33[this.integerState0453];
               if (rawPcmStreamLocal34 == null) {
-                rawPcmStreamLocal32 = RawPcmStream.createForPlaybackRateWithPan(MixedSupport090.rawSoundState0015, 120, integerLocal42 * StartupArchiveLoadStep.integerState0578, this.integerState0458 << 6);
+                rawPcmStreamLocal32 = RawPcmStream.createForPlaybackRateWithPan(EmailLoginCredentials.rawSoundState0015, 120, integerLocal42 * StartupArchiveLoadStep.integerState0578, this.integerState0458 << 6);
                 rawPcmStreamLocal32.setLoopCount(-1);
                 SecondaryNodeDequeIterator.pcmStreamMixerState0001.addSubStream(rawPcmStreamLocal32);
                 rawPcmStreamArrayLocal33[this.integerState0453] = rawPcmStreamLocal32;
@@ -1530,7 +1530,7 @@ final class BucketBoard {
             null == this.integerArrayState0145 &&
             this.livesRemaining > 0 &&
             this.integerState0484 != this.integerState0473) {
-            RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446, (byte) 127, MixedSupport103.rawSoundState0018);
+            RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446, (byte) 127, AlternateUsernameLoginCredentials.rawSoundState0018);
             for (integerLocal16 = this.integerState0473; integerLocal16 < this.integerState0484; integerLocal16++) {
               for (integerLocal17 = 0; integerLocal17 < this.boardWidth; integerLocal17++) {
                 integerLocal18 = this.settledCells[integerLocal16 * this.boardWidth + integerLocal17];
@@ -1584,7 +1584,7 @@ final class BucketBoard {
           } else {
             stackStringLocal12 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal8), ((StringBuilder) (Object) stackStringBuilderLocal11).append(stackStringLocal12).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal8), ((StringBuilder) (Object) stackStringBuilderLocal11).append(stackStringLocal12).append(')').toString());
         }
     }
 
@@ -1716,7 +1716,7 @@ final class BucketBoard {
           } else {
             stackStringLocal5 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(byteArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(byteArgument3).append(')').toString());
         }
     }
 
@@ -2138,7 +2138,7 @@ final class BucketBoard {
             stringState0336 = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "lk.HA(" + (bitmapFontArgument1 != null ? "{...}" : "null") + ',' + booleanArgument2 + ',' + (bitmapFontArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "lk.HA(" + (bitmapFontArgument1 != null ? "{...}" : "null") + ',' + booleanArgument2 + ',' + (bitmapFontArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ')');
         }
     }
 
@@ -2381,7 +2381,7 @@ final class BucketBoard {
           } else {
             stackStringLocal7 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(',').append(packedColour).append(',').append(selectedOffset).append(',').append(selectedCount).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(',').append(packedColour).append(',').append(selectedOffset).append(',').append(selectedCount).append(')').toString());
         }
     }
 

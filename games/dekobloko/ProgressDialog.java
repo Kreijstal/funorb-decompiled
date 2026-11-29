@@ -43,7 +43,7 @@ final class ProgressDialog extends ResizableModalDialog {
           this.booleanState0157 = false;
           this.addChild(this.uiComponentPart027State0002, (byte) -55);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "qn.<init>(" + (uiComponentPart016Argument1 != null ? "{...}" : "null") + ',' + (stringArgument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "qn.<init>(" + (uiComponentPart016Argument1 != null ? "{...}" : "null") + ',' + (stringArgument2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -75,7 +75,7 @@ final class ProgressDialog extends ResizableModalDialog {
         } catch (java.lang.RuntimeException caughtParameterLocal5) {
           caughtExceptionLocal3 = caughtParameterLocal5;
           runtimeExceptionLocal4 = caughtExceptionLocal3;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal4), "qn.HA(" + integerArgument1 + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal4), "qn.HA(" + integerArgument1 + ',' + integerArgument2 + ')');
         }
     }
 
@@ -150,7 +150,7 @@ final class ProgressDialog extends ResizableModalDialog {
           } else {
             stackStringLocal7 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(',').append(byteArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(',').append(byteArgument3).append(')').toString());
         }
     }
 
@@ -293,7 +293,7 @@ final class ProgressDialog extends ResizableModalDialog {
             } else {
               stackStringLocal10 = "{...}";
             }
-            throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal9).append(stackStringLocal10).append(')').toString());
+            throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal9).append(stackStringLocal10).append(')').toString());
           }
         } catch (RuntimeException | Error uncheckedExceptionLocal40) {
           throw uncheckedExceptionLocal40;
@@ -341,7 +341,7 @@ final class ProgressDialog extends ResizableModalDialog {
           } else {
             stackStringLocal6 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(')').toString());
         }
     }
 

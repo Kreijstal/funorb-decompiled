@@ -99,7 +99,7 @@ abstract class ArchiveProvider {
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
           caughtExceptionLocal4 = caughtParameterLocal6;
           runtimeExceptionLocal5 = caughtExceptionLocal4;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal5), "of.C(" + booleanArgument1 + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal5), "of.C(" + booleanArgument1 + ',' + integerArgument2 + ')');
         }
     }
 

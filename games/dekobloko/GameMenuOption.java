@@ -63,7 +63,7 @@ final class GameMenuOption {
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal2 = caughtParameterLocal7;
           runtimeExceptionLocal4 = caughtExceptionLocal2;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal4), "ec.A(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal4), "ec.A(" + integerArgument1 + ')');
         }
     }
 
@@ -74,7 +74,7 @@ final class GameMenuOption {
           this.integerState0176 = bitmapFontArgument3.stringWidth(this.stringState0142) + 46;
           this.integerState0175 = 30;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ec.<init>(" + integerArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + (bitmapFontArgument3 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ec.<init>(" + integerArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + (bitmapFontArgument3 != null ? "{...}" : "null") + ')');
         }
     }
 

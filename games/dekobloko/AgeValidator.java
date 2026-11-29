@@ -38,7 +38,7 @@ final class AgeValidator extends TextFieldValidator {
           } else {
             stackStringLocal6 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(byteArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(byteArgument2).append(')').toString());
         }
     }
 
@@ -80,7 +80,7 @@ final class AgeValidator extends TextFieldValidator {
           } else {
             stackStringLocal9 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(byteArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(byteArgument2).append(')').toString());
         }
     }
 
@@ -194,7 +194,7 @@ final class AgeValidator extends TextFieldValidator {
         } catch (java.lang.RuntimeException caughtParameterLocal23) {
           caughtExceptionLocal5 = caughtParameterLocal23;
           runtimeExceptionLocal7 = caughtExceptionLocal5;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal7), "kd.D(" + integerArgument1 + ',' + integerArgument2 + ',' + byteArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal7), "kd.D(" + integerArgument1 + ',' + integerArgument2 + ',' + byteArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ')');
         }
     }
 

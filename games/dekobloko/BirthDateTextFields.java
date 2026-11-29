@@ -20,10 +20,10 @@ final class BirthDateTextFields extends BirthDateInput {
           charSequenceLocal1 = (CharSequence) ((Object) stringArgument3);
           TextLayout.stringState0081 = ComponentContainer.computeString0894(charSequenceLocal1, (byte) 2);
           int integerLocal2 = -54 / ((-27 - integerArgument1) / 54);
-          MixedSupport043.longState0017 = longArgument2;
+          LoginCredentialPayload.longState0017 = longArgument2;
           MixedSupport134.performAction1685(0);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "pn.M(" + integerArgument1 + ',' + longArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "pn.M(" + integerArgument1 + ',' + longArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -69,7 +69,7 @@ final class BirthDateTextFields extends BirthDateInput {
             if (LobbyRoomRow.sceneWidgetState0139.integerState0891 != 0) {
               LoginCredentials.booleanState0085 = false;
             }
-            if (DelayedOutboundPacket.sceneWidgetState0004.integerState0891 != 0) {
+            if (DelayedInboundPacket.sceneWidgetState0004.integerState0891 != 0) {
               BufferedSocket.performAction1371((byte) 94);
               LoginCredentials.booleanState0085 = false;
               return;
@@ -86,7 +86,7 @@ final class BirthDateTextFields extends BirthDateInput {
           } else {
             stackStringLocal3 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(',').append(integerArgument6).append(',').append(integerArgument7).append(',').append(integerArgument8).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(',').append(integerArgument6).append(',').append(integerArgument7).append(',').append(integerArgument8).append(')').toString());
         }
     }
 
@@ -109,7 +109,7 @@ final class BirthDateTextFields extends BirthDateInput {
           }
           this.addChild(this.uiComponentPart028State0005, (byte) -55);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "pn.<init>(" + (callbackContract004Argument1 != null ? "{...}" : "null") + ',' + booleanArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "pn.<init>(" + (callbackContract004Argument1 != null ? "{...}" : "null") + ',' + booleanArgument2 + ')');
         }
     }
 
@@ -151,7 +151,7 @@ final class BirthDateTextFields extends BirthDateInput {
           IntHashTable.integerState0549 = IntHashTable.integerState0549 + (integerLocal3 >> 1);
           ReturnedShapeUpdate.integerState0877 = ReturnedShapeUpdate.integerState0877 + packetBufferArgument2.readUnsignedShort(integerArgument1 - 60);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "pn.P(" + integerArgument1 + ',' + (packetBufferArgument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "pn.P(" + integerArgument1 + ',' + (packetBufferArgument2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -160,7 +160,7 @@ final class BirthDateTextFields extends BirthDateInput {
         try {
           this.setBounds(integerArgument6, integerArgument5, integerArgument3, integerArgument4, -16555);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "pn.<init>(" + (callbackContract004Argument1 != null ? "{...}" : "null") + ',' + booleanArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "pn.<init>(" + (callbackContract004Argument1 != null ? "{...}" : "null") + ',' + booleanArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ')');
         }
     }
 
@@ -203,7 +203,7 @@ final class BirthDateTextFields extends BirthDateInput {
           this.uiComponentPart028State0004.callbackContract006State0001 = (WidgetEventListener) ((Object) inputAdapter002Argument2);
           this.uiComponentPart028State0005.callbackContract006State0001 = (WidgetEventListener) ((Object) inputAdapter002Argument2);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "pn.H(" + byteArgument1 + ',' + (inputAdapter002Argument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "pn.H(" + byteArgument1 + ',' + (inputAdapter002Argument2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -256,7 +256,7 @@ final class BirthDateTextFields extends BirthDateInput {
           } else {
             stackStringLocal9 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(booleanArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(booleanArgument3).append(')').toString());
         }
     }
 
@@ -276,7 +276,7 @@ final class BirthDateTextFields extends BirthDateInput {
           }
           MixedSupport011.bitmapFontState0006.drawCentred(stringArgument2, (uiComponentArgument4.integerState0107 >> 1) + uiComponentArgument4.integerState0110 + integerArgument1, integerArgument3 + (uiComponentArgument4.integerState0104 - 5), 16777215, -1);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "pn.S(" + integerArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ',' + (uiComponentArgument4 != null ? "{...}" : "null") + ',' + integerArgument5 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "pn.S(" + integerArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ',' + (uiComponentArgument4 != null ? "{...}" : "null") + ',' + integerArgument5 + ')');
         }
     }
 
@@ -356,7 +356,7 @@ final class BirthDateTextFields extends BirthDateInput {
           } else {
             stackStringLocal6 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(integerArgument2).append(',').append(integerArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(integerArgument2).append(',').append(integerArgument3).append(')').toString());
         }
     }
 
@@ -368,7 +368,7 @@ final class BirthDateTextFields extends BirthDateInput {
         int integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           MixedSupport016.performAction0205(true);
-          MixedSupport048.mixedSupport072State0001 = null;
+          LoginCredentialKind.mixedSupport072State0001 = null;
           ComponentContainer.gameSessionState0002 = new GameSession(false, 0, false, 0, 0, 3, 0, (String[]) null, 0, false, booleanArgument2, booleanArgument1);
           if (!booleanArgument2) {
             ComponentContainer.gameSessionState0002.nodeDequeState0024.addFirst(new RenderingSupport006(MenuSelectionInput.stringState0511, 10, false), 2777);
@@ -386,7 +386,7 @@ final class BirthDateTextFields extends BirthDateInput {
           }
           MixedSupport087.performAction1134(ComponentContainer.gameSessionState0002.computeInteger1323(booleanArgument3), MixedSupport113.musicTrackArrayArrayState0001[0][0], true);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "pn.V(" + booleanArgument1 + ',' + booleanArgument2 + ',' + booleanArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "pn.V(" + booleanArgument1 + ',' + booleanArgument2 + ',' + booleanArgument3 + ')');
         }
     }
 

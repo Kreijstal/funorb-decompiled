@@ -68,7 +68,7 @@ final class RenderingSupport003 {
           } else {
             stackStringLocal6 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(integerArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(integerArgument2).append(')').toString());
         }
     }
 
@@ -237,7 +237,7 @@ final class RenderingSupport003 {
           } else {
             stackStringLocal11 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(',').append(integerArgument6).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(',').append(integerArgument6).append(')').toString());
         }
     }
 
@@ -248,7 +248,7 @@ final class RenderingSupport003 {
             RenderingSupport003.performAction0568((byte) 73);
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ge.D(" + integerArgument1 + ',' + integerArgument2 + ',' + byteArgument3 + ',' + (rawSoundArgument4 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ge.D(" + integerArgument1 + ',' + integerArgument2 + ',' + byteArgument3 + ',' + (rawSoundArgument4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -262,9 +262,9 @@ final class RenderingSupport003 {
         BirthDateTextFields.stringArrayState0032[15] = TranslatedUiText.stringState0353;
         BirthDateTextFields.stringArrayState0032[21] = StartupArchiveLoadQueue.stringState0067;
         BirthDateTextFields.stringArrayState0032[11] = SceneWidgetNode.stringState0319;
-        BirthDateTextFields.stringArrayState0032[7] = MixedSupport048.stringState0203;
+        BirthDateTextFields.stringArrayState0032[7] = LoginCredentialKind.stringState0203;
         BirthDateTextFields.stringArrayState0032[20] = MixedSupport053.stringState0222;
-        BirthDateTextFields.stringArrayState0032[19] = GameDomainSupport006.stringState0624;
+        BirthDateTextFields.stringArrayState0032[19] = UsernameLoginCredentials.stringState0624;
         BirthDateTextFields.stringArrayState0032[6] = SceneWidgetPart006.stringState0277;
         BirthDateTextFields.stringArrayState0032[13] = MixedSupport139.stringState0593;
         if (byteArgument1 != 123) {
@@ -281,7 +281,7 @@ final class RenderingSupport003 {
           }
           NetworkSupport007.huffmanCodecState0001 = huffmanCodecArgument2;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ge.G(" + byteArgument1 + ',' + (huffmanCodecArgument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ge.G(" + byteArgument1 + ',' + (huffmanCodecArgument2 != null ? "{...}" : "null") + ')');
         }
     }
 

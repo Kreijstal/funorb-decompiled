@@ -37,9 +37,9 @@ final class MixedSupport124 {
           charSequenceLocal1 = (CharSequence) ((Object) stringArgument2);
           TextLayout.stringState0081 = ComponentContainer.computeString0894(charSequenceLocal1, (byte) 2);
           LoginCredentials.booleanState0085 = true;
-          MixedSupport043.longState0017 = longArgument3;
+          LoginCredentialPayload.longState0017 = longArgument3;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "u.A(" + byteArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + longArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "u.A(" + byteArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + longArgument3 + ')');
         }
     }
 

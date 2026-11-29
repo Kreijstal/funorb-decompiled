@@ -101,7 +101,7 @@ final class PcmResampler {
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
         }
     }
 
@@ -150,7 +150,7 @@ final class PcmResampler {
         String stringLocal17 = null;
         try {
           if (1 == integerArgument2) {
-            stackStringLocal1 = NodeHashTableIterator.substituteIndexedPlaceholders(121, GameDomainSupport006.stringState0627, new String[]{stringArgument1});
+            stackStringLocal1 = NodeHashTableIterator.substituteIndexedPlaceholders(121, UsernameLoginCredentials.stringState0627, new String[]{stringArgument1});
             return stackStringLocal1;
           }
           if (2 == integerArgument2) {
@@ -208,7 +208,7 @@ final class PcmResampler {
           } else {
             stackStringLocal14 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal12), ((StringBuilder) (Object) stackStringBuilderLocal13).append(stackStringLocal14).append(',').append(integerArgument2).append(',').append(byteArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal12), ((StringBuilder) (Object) stackStringBuilderLocal13).append(stackStringLocal14).append(',').append(integerArgument2).append(',').append(byteArgument3).append(')').toString());
         }
     }
 

@@ -33,7 +33,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final void showConnectionFailure(int integerArgument1) {
         this.uiComponentPart027State0001.setColours(integerArgument1, 4088, 2121792);
-        DialogMessagePane uiComponentPart008Local1 = new DialogMessagePane(this, this.bitmapFontState0014, MixedSupport043.stringState0186);
+        DialogMessagePane uiComponentPart008Local1 = new DialogMessagePane(this, this.bitmapFontState0014, LoginCredentialPayload.stringState0186);
         uiComponentPart008Local1.addActionButton(MixedSupport083.stringState0355, 15, integerArgument1 ^ 4210766);
         this.replaceContent(uiComponentPart008Local1, (byte) 51);
     }
@@ -60,7 +60,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           this.uiComponentPart027State0001.booleanState0159 = true;
           this.addChild(this.uiComponentPart027State0001, (byte) -55);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "gk.<init>(" + (uiComponentPart016Argument1 != null ? "{...}" : "null") + ',' + (bitmapFontArgument2 != null ? "{...}" : "null") + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + booleanArgument4 + ',' + booleanArgument5 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "gk.<init>(" + (uiComponentPart016Argument1 != null ? "{...}" : "null") + ',' + (bitmapFontArgument2 != null ? "{...}" : "null") + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + booleanArgument4 + ',' + booleanArgument5 + ')');
         }
     }
 
@@ -87,7 +87,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           sceneWidgetArgument1.integerState0895 = 0;
           sceneWidgetArgument1.integerState0915 = 0;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "gk.IA(" + (sceneWidgetArgument1 != null ? "{...}" : "null") + ',' + booleanArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "gk.IA(" + (sceneWidgetArgument1 != null ? "{...}" : "null") + ',' + booleanArgument2 + ')');
         }
     }
 
@@ -158,7 +158,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackStringLocal6 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(integerArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(integerArgument3).append(')').toString());
         }
     }
 
@@ -166,7 +166,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           int integerLocal1 = -111 % ((byteArgument3 - 41) / 38);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "gk.JA(" + integerArgument1 + ',' + integerArgument2 + ',' + byteArgument3 + ',' + (mixedSupport015Argument4 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "gk.JA(" + integerArgument1 + ',' + integerArgument2 + ',' + byteArgument3 + ',' + (mixedSupport015Argument4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -196,7 +196,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackStringLocal6 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(characterArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(characterArgument4).append(')').toString());
         }
     }
 
@@ -227,7 +227,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(integerArgument4).append(',').append(integerArgument5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(integerArgument4).append(',').append(integerArgument5).append(')').toString());
         }
     }
 

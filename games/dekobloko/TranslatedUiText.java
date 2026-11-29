@@ -21,7 +21,7 @@ final class TranslatedUiText {
         } catch (java.lang.RuntimeException caughtParameterLocal3) {
           caughtExceptionLocal1 = caughtParameterLocal3;
           runtimeExceptionLocal2 = caughtExceptionLocal1;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal2), "ml.B(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal2), "ml.B(" + byteArgument1 + ')');
         }
     }
 
@@ -170,7 +170,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("mu_x_entered_game", -15192);
                 if (null != byteArrayState0015) {
-                  GameDomainSupport006.stringState0627 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  UsernameLoginCredentials.stringState0627 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("mu_x_joined_your_game", -15192);
                 if (null != byteArrayState0015) {
@@ -266,7 +266,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("mu_lobby_name_rm", -15192);
                 if (byteArrayState0015 != null) {
-                  GameDomainSupport006.stringState0630 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  UsernameLoginCredentials.stringState0630 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("mu_lobby_location", -15192);
                 if (null != byteArrayState0015) {
@@ -374,7 +374,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("send_pm", -15192);
                 if (null != byteArrayState0015) {
-                  GameDomainSupport006.stringState0625 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  UsernameLoginCredentials.stringState0625 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("invite_accept_xs_game", -15192);
                 if (null != byteArrayState0015) {
@@ -502,7 +502,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("searching_for_opponent_singular", -15192);
                 if (byteArrayState0015 != null) {
-                  GameDomainSupport006.stringState0626 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  UsernameLoginCredentials.stringState0626 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("searching_for_opponents_plural", -15192);
                 if (null != byteArrayState0015) {
@@ -562,7 +562,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("message_lobby", -15192);
                 if (null != byteArrayState0015) {
-                  GameDomainSupport006.stringState0629 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  UsernameLoginCredentials.stringState0629 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("quickchat_lobby", -15192);
                 if (null != byteArrayState0015) {
@@ -570,7 +570,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("message_game", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport090.stringState0376 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  EmailLoginCredentials.stringState0376 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("message_team", -15192);
                 if (byteArrayState0015 != null) {
@@ -758,7 +758,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("publicchat_unavailable_ratedgame", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport048.stringState0204 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  LoginCredentialKind.stringState0204 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("privatechat_friend_offline", -15192);
                 if (byteArrayState0015 != null) {
@@ -962,7 +962,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("rule_0_3", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport048.stringState0203 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  LoginCredentialKind.stringState0203 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("rule_0_4", -15192);
                 if (byteArrayState0015 != null) {
@@ -992,7 +992,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("rule_1_3", -15192);
                 if (null != byteArrayState0015) {
-                  GameDomainSupport006.stringState0624 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  UsernameLoginCredentials.stringState0624 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("rule_1_4", -15192);
                 if (byteArrayState0015 != null) {
@@ -1156,7 +1156,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("connectionrestored", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport043.stringState0186 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  LoginCredentialPayload.stringState0186 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("warning_ifyouquit", -15192);
                 if (null != byteArrayState0015) {
@@ -1652,7 +1652,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("create_alert_invaliddate", -15192);
                 if (null != byteArrayState0015) {
-                  DelayedOutboundPacket.stringState0045 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  DelayedInboundPacket.stringState0045 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("create_alert_invalidage", -15192);
                 if (null != byteArrayState0015) {
@@ -3060,7 +3060,7 @@ final class TranslatedUiText {
                   } else {
                     stringState0354 = "{...}";
                   }
-                  throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionState0001), ((StringBuilder) (Object) stringBuilderState0004).append(stringState0354).append(',').append(byteState0002).append(')').toString());
+                  throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionState0001), ((StringBuilder) (Object) stringBuilderState0004).append(stringState0354).append(',').append(byteState0002).append(')').toString());
                 }
                 if (integerState0515 != 0) {
                   booleanState0116 = (!GameApplet.booleanState0072);

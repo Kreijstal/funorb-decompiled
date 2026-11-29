@@ -56,7 +56,7 @@ final class NodeHashTable implements Iterable {
           hashNodeArgument3.previous.next = hashNodeArgument3;
           hashNodeArgument3.key = longArgument1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "si.D(" + longArgument1 + ',' + booleanArgument2 + ',' + (hashNodeArgument3 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "si.D(" + longArgument1 + ',' + booleanArgument2 + ',' + (hashNodeArgument3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -88,7 +88,7 @@ final class NodeHashTable implements Iterable {
           } else {
             stackStringLocal6 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(booleanArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(booleanArgument3).append(')').toString());
         }
     }
 
@@ -157,7 +157,7 @@ final class NodeHashTable implements Iterable {
           } else {
             stackStringLocal6 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(byteArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(byteArgument4).append(')').toString());
         }
     }
 
@@ -196,7 +196,7 @@ final class NodeHashTable implements Iterable {
           } else {
             stackStringLocal10 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal8), ((StringBuilder) (Object) stackStringBuilderLocal9).append(stackStringLocal10).append(',').append(booleanArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal8), ((StringBuilder) (Object) stackStringBuilderLocal9).append(stackStringLocal10).append(',').append(booleanArgument4).append(')').toString());
         }
     }
 
@@ -268,9 +268,9 @@ final class NodeHashTable implements Iterable {
         String stringLocal1 = null;
         if (byteArgument6 == -41) {
           if (TextHotspotBounds.integerState0585 == 2) {
-            stringLocal1 = GameDomainSupport006.stringState0625;
+            stringLocal1 = UsernameLoginCredentials.stringState0625;
           } else {
-            stringLocal1 = MixedSupport090.stringState0376;
+            stringLocal1 = EmailLoginCredentials.stringState0376;
           }
           BirthDateTextFields.performAction1271(integerArgument4, integerArgument3, booleanArgument2, integerArgument5, stringLocal1, byteArgument6 + 168, integerArgument1, integerArgument7);
           return;

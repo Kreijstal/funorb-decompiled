@@ -27,7 +27,7 @@ final class MixedSupport081 {
           cipherPacketBufferLocal1.appendCrc32((byte) -15, integerLocal2);
           cipherPacketBufferLocal1.writeLengthByte(cipherPacketBufferLocal1.position - integerLocal2, true);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "mc.B(" + booleanArgument1 + ',' + (mixedSupport038Argument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "mc.B(" + booleanArgument1 + ',' + (mixedSupport038Argument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ')');
         }
     }
 
@@ -182,23 +182,23 @@ final class MixedSupport081 {
           } else {
             for (integerLocal62 = 0; integerLocal62 < 5; integerLocal62++) {
               if (integerLocal59 != 0 &&
-                MixedSupport103.sceneWidgetPart009ArrayArrayState0001[0][integerLocal62 + 1].integerState0891 != 0 &&
+                AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[0][integerLocal62 + 1].integerState0891 != 0 &&
                 integerLocal62 != sceneWidgetPart013Argument1.integerState0842) {
                 sceneWidgetPart013Argument1.integerState0842 = integerLocal62;
                 integerLocal61 = 1;
               }
-              stackSceneWidgetPart009Local7 = MixedSupport103.sceneWidgetPart009ArrayArrayState0001[0][1 + integerLocal62];
+              stackSceneWidgetPart009Local7 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[0][1 + integerLocal62];
               stackBooleanLocal8 = (integerLocal59 != 0);
               stackSceneWidgetPart009Local7.booleanState0212 = stackBooleanLocal8;
               if (!MixedSupport097.booleanState0133 &&
                 3 == integerLocal62) {
-                MixedSupport103.sceneWidgetPart009ArrayArrayState0001[0][integerLocal62 + 1].booleanState0212 = false;
+                AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[0][integerLocal62 + 1].booleanState0212 = false;
               }
-              stackSceneWidgetPart009Local9 = MixedSupport103.sceneWidgetPart009ArrayArrayState0001[0][1 + integerLocal62];
+              stackSceneWidgetPart009Local9 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[0][1 + integerLocal62];
               stackBooleanLocal10 = (sceneWidgetPart013Argument1.integerState0842 == integerLocal62);
               stackSceneWidgetPart009Local9.booleanState0217 = stackBooleanLocal10;
             }
-            if (MixedSupport103.sceneWidgetPart009ArrayArrayState0001[0][2].booleanState0211) {
+            if (AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[0][2].booleanState0211) {
               if (!SceneWidgetPart005.computeBoolean0716(true)) {
                 MixedSupport117.stringState0515 = NodeHashTableIterator.substituteIndexedPlaceholders(82, HashNode.stringState0050, new String[]{MixedSupport016.sceneWidgetPart013State0001.stringState0585});
               } else {
@@ -236,7 +236,7 @@ final class MixedSupport081 {
               }
               integerLocal100 = stackIntegerLocal13;
               if (integerLocal59 != 0 &&
-                MixedSupport103.sceneWidgetPart009ArrayArrayState0001[1][integerLocal63 + 1].integerState0891 != 0) {
+                AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[1][integerLocal63 + 1].integerState0891 != 0) {
                 if (booleanArgument2) {
                   if (integerLocal62 == 0) {
                     if (integerLocal63 == -1) {
@@ -257,21 +257,21 @@ final class MixedSupport081 {
               }
               if (!booleanArgument2) {
                 integerLocal67 = UiComponentPart002.integerArrayState0014[integerLocal63];
-                stackSceneWidgetPart009Local22 = MixedSupport103.sceneWidgetPart009ArrayArrayState0001[1][1 + integerLocal63];
+                stackSceneWidgetPart009Local22 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[1][1 + integerLocal63];
                 stackBooleanLocal23 = (sceneWidgetPart013Argument1.integerState0840 == integerLocal67);
                 stackSceneWidgetPart009Local22.booleanState0217 = stackBooleanLocal23;
               } else {
                 if (integerLocal63 == -1) {
-                  MixedSupport103.sceneWidgetPart009ArrayArrayState0001[1][1 + integerLocal63].booleanState0217 = true;
+                  AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[1][1 + integerLocal63].booleanState0217 = true;
                   for (integerLocal67 = 0; UiComponentPart002.integerArrayState0014.length > integerLocal67; integerLocal67++) {
-                    cachedSceneWidgetPart009Local1 = MixedSupport103.sceneWidgetPart009ArrayArrayState0001[1][integerLocal63 + 1];
+                    cachedSceneWidgetPart009Local1 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[1][integerLocal63 + 1];
                     stackSceneWidgetPart009Local14 = cachedSceneWidgetPart009Local1;
                     stackBooleanLocal15 = cachedSceneWidgetPart009Local1.booleanState0217;
                     stackBooleanLocal16 = (0 == (MixedSupport070.byteArrayState0011[integerLocal67 / 8] & 1 << (7 & integerLocal67)));
                     stackSceneWidgetPart009Local14.booleanState0217 = stackBooleanLocal15 & stackBooleanLocal16;
                   }
                 } else {
-                  stackSceneWidgetPart009Local17 = MixedSupport103.sceneWidgetPart009ArrayArrayState0001[1][1 + integerLocal63];
+                  stackSceneWidgetPart009Local17 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[1][1 + integerLocal63];
                   stackIntegerLocal18 = -1;
                   stackIntegerLocal19 = MixedSupport070.byteArrayState0011[integerLocal63 / 8] & 1 << (integerLocal63 & 7);
                   stackIntegerLocal20 = -1;
@@ -279,7 +279,7 @@ final class MixedSupport081 {
                   stackSceneWidgetPart009Local17.booleanState0217 = stackBooleanLocal21;
                 }
               }
-              stackSceneWidgetPart009Local24 = MixedSupport103.sceneWidgetPart009ArrayArrayState0001[1][1 + integerLocal63];
+              stackSceneWidgetPart009Local24 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[1][1 + integerLocal63];
               stackBooleanLocal25 = (integerLocal59 != 0) && (integerLocal100 == 0);
               stackSceneWidgetPart009Local24.booleanState0212 = stackBooleanLocal25;
             }
@@ -290,7 +290,7 @@ final class MixedSupport081 {
           }
           stackIntegerLocal26 = (!booleanArgument2) ? 1 : 0;
           for (integerLocal97 = stackIntegerLocal26; integerLocal97 < 3; integerLocal97++) {
-            sceneWidgetPart009Local89 = MixedSupport103.sceneWidgetPart009ArrayArrayState0001[2][integerLocal97];
+            sceneWidgetPart009Local89 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[2][integerLocal97];
             if (integerLocal59 != 0 &&
               sceneWidgetPart009Local89.integerState0891 != 0) {
               if (!booleanArgument2) {
@@ -328,10 +328,10 @@ final class MixedSupport081 {
           if (booleanArgument2 &&
             1 < SceneWidgetPart007.integerState0506) {
             for (integerLocal98 = 0; integerLocal98 < SceneWidgetPart007.integerState0506 + 1; integerLocal98++) {
-              sceneWidgetPart009Local90 = MixedSupport103.sceneWidgetPart009ArrayArrayState0001[3][integerLocal98];
+              sceneWidgetPart009Local90 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[3][integerLocal98];
               if (integerLocal59 != 0 &&
                 sceneWidgetPart009Local90.integerState0891 != 0) {
-                MixedSupport103.integerState0595 = integerLocal98;
+                AlternateUsernameLoginCredentials.integerState0595 = integerLocal98;
               }
               if (sceneWidgetPart009Local90.booleanState0211 &&
                 0 < integerLocal98) {
@@ -346,7 +346,7 @@ final class MixedSupport081 {
                 }
               }
               stackSceneWidgetPart009Local36 = sceneWidgetPart009Local90;
-              stackBooleanLocal37 = (MixedSupport103.integerState0595 == integerLocal98);
+              stackBooleanLocal37 = (AlternateUsernameLoginCredentials.integerState0595 == integerLocal98);
               stackSceneWidgetPart009Local36.booleanState0217 = stackBooleanLocal37;
               stackSceneWidgetPart009Local38 = sceneWidgetPart009Local90;
               stackBooleanLocal39 = (integerLocal59 != 0);
@@ -355,7 +355,7 @@ final class MixedSupport081 {
           }
           integerLocal99 = 0;
           for (integerLocal63 = 0; MixedSupport063.integerState0336 > integerLocal63; integerLocal63++) {
-            sceneWidgetPart009ArrayLocal91 = MixedSupport103.sceneWidgetPart009ArrayArrayState0001[4 + integerLocal63];
+            sceneWidgetPart009ArrayLocal91 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[4 + integerLocal63];
             sceneWidgetPart009ArrayLocal66 = sceneWidgetPart009ArrayLocal91;
             stackIntegerLocal40 = (!booleanArgument2) ? 0 : -1;
             for (integerLocal67 = stackIntegerLocal40; integerLocal67 < -1 + sceneWidgetPart009ArrayLocal91.length; integerLocal67++) {
@@ -644,7 +644,7 @@ final class MixedSupport081 {
           }
           if (integerLocal61 != 0 &&
             !booleanArgument2) {
-            MixedSupport103.performAction1283(integerArgument3, 1850462342);
+            AlternateUsernameLoginCredentials.performAction1283(integerArgument3, 1850462342);
             return;
           }
           return;
@@ -658,7 +658,7 @@ final class MixedSupport081 {
           } else {
             stackStringLocal57 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal55), ((StringBuilder) (Object) stackStringBuilderLocal56).append(stackStringLocal57).append(',').append(booleanArgument2).append(',').append(integerArgument3).append(',').append(byteArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal55), ((StringBuilder) (Object) stackStringBuilderLocal56).append(stackStringLocal57).append(',').append(booleanArgument2).append(',').append(integerArgument3).append(',').append(byteArgument4).append(')').toString());
         }
     }
 
@@ -701,7 +701,7 @@ final class MixedSupport081 {
           } else {
             stackStringLocal8 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(',').append(byteArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(',').append(byteArgument2).append(')').toString());
         }
     }
 

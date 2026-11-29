@@ -86,7 +86,7 @@ final class DirectByteStorage extends ByteStorage {
           ByteStorage.performAction1060((byte) -5);
           MixedSupport110.rgbSpriteArrayState0024 = new RgbSprite[]{rgbSpriteLocal9, rgbSpriteLocal12, rgbSpriteLocal11};
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "fn.F(" + (resourceArchiveArgument1 != null ? "{...}" : "null") + ',' + (resourceArchiveArgument2 != null ? "{...}" : "null") + ',' + (resourceArchiveArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "fn.F(" + (resourceArchiveArgument1 != null ? "{...}" : "null") + ',' + (resourceArchiveArgument2 != null ? "{...}" : "null") + ',' + (resourceArchiveArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ')');
         }
     }
 
@@ -111,7 +111,7 @@ final class DirectByteStorage extends ByteStorage {
         try {
           this.buffer.put(byteArrayArgument1);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "fn.A(" + (byteArrayArgument1 != null ? "{...}" : "null") + ',' + booleanArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "fn.A(" + (byteArrayArgument1 != null ? "{...}" : "null") + ',' + booleanArgument2 + ')');
         }
     }
 

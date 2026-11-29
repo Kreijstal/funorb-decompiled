@@ -18,7 +18,7 @@ final class MixedSupport117 {
             stringState0515 = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "sl.A(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (integerArrayArgument2 != null ? "{...}" : "null") + ',' + byteArgument3 + ',' + (sceneWidgetPart008Argument4 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument5 != null ? "{...}" : "null") + ',' + (stringArgument6 != null ? "{...}" : "null") + ',' + longArgument7 + ',' + integerArgument8 + ',' + integerArgument9 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "sl.A(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (integerArrayArgument2 != null ? "{...}" : "null") + ',' + byteArgument3 + ',' + (sceneWidgetPart008Argument4 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument5 != null ? "{...}" : "null") + ',' + (stringArgument6 != null ? "{...}" : "null") + ',' + longArgument7 + ',' + integerArgument8 + ',' + integerArgument9 + ')');
         }
     }
 
@@ -70,7 +70,7 @@ final class MixedSupport117 {
             stringState0515 = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "sl.A(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (integerArrayArgument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ',' + (sceneWidgetPart008Argument4 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument5 != null ? "{...}" : "null") + ',' + (stringArgument6 != null ? "{...}" : "null") + ',' + longArgument7 + ',' + integerArgument8 + ',' + integerArgument9 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "sl.A(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (integerArrayArgument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ',' + (sceneWidgetPart008Argument4 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument5 != null ? "{...}" : "null") + ',' + (stringArgument6 != null ? "{...}" : "null") + ',' + longArgument7 + ',' + integerArgument8 + ',' + integerArgument9 + ')');
         }
     }
 }

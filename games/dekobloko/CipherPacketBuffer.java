@@ -114,7 +114,7 @@ final class CipherPacketBuffer extends PacketBuffer {
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
           caughtExceptionLocal2 = caughtParameterLocal9;
           runtimeExceptionLocal4 = caughtExceptionLocal2;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal4), "uf.NA(" + integerArgument1 + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal4), "uf.NA(" + integerArgument1 + ',' + integerArgument2 + ')');
         }
     }
 
@@ -130,8 +130,8 @@ final class CipherPacketBuffer extends PacketBuffer {
         if (GuestPlayConfirmationForm.integerState0437 > 0) {
           GuestPlayConfirmationForm.integerState0437 = GuestPlayConfirmationForm.integerState0437 - 1;
         } else {
-          if (DelayedOutboundPacket.integerState0064 > 0) {
-            DelayedOutboundPacket.integerState0064 = DelayedOutboundPacket.integerState0064 - 1;
+          if (DelayedInboundPacket.integerState0064 > 0) {
+            DelayedInboundPacket.integerState0064 = DelayedInboundPacket.integerState0064 - 1;
           } else {
             if (MixedSupport121.integerState0778 > 0) {
               MixedSupport121.integerState0778 = MixedSupport121.integerState0778 - 1;
@@ -141,8 +141,8 @@ final class CipherPacketBuffer extends PacketBuffer {
         if (!(GuestPlayConfirmationForm.integerState0437 <= 0)) {
           AccountFieldStatusIndicator.performAction1206((byte) -89);
         }
-        if (DelayedOutboundPacket.integerState0064 > 0) {
-          BirthDateValidator.performAction1350(DelayedOutboundPacket.integerState0064, 114);
+        if (DelayedInboundPacket.integerState0064 > 0) {
+          BirthDateValidator.performAction1350(DelayedInboundPacket.integerState0064, 114);
         }
         if (!(MixedSupport121.integerState0778 <= 0)) {
           BirthDateValidator.performAction1350(MixedSupport121.integerState0778, 112);
@@ -181,7 +181,7 @@ final class CipherPacketBuffer extends PacketBuffer {
           } else {
             stackStringLocal5 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(integerArgument3).append(',').append(integerArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(integerArgument3).append(',').append(integerArgument4).append(')').toString());
         }
     }
 
@@ -259,7 +259,7 @@ final class CipherPacketBuffer extends PacketBuffer {
             this.readCipheredByte((byte) -25);
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "uf.RA(" + (integerArrayArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "uf.RA(" + (integerArrayArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
         }
     }
 

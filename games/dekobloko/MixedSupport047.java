@@ -4,7 +4,7 @@
 final class MixedSupport047 {
     static boolean booleanState0057;
     static RgbSprite rgbSpriteState0018;
-    static MixedSupport048 mixedSupport048State0001;
+    static LoginCredentialKind mixedSupport048State0001;
     static MixedSupport106 mixedSupport106State0002;
     static NineSliceSprite mixedSupport015State0002;
     static IndexedSprite[] indexedSpriteArrayState0003;
@@ -63,7 +63,7 @@ final class MixedSupport047 {
           } else {
             stackStringLocal6 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(')').toString());
         }
     }
 
@@ -113,7 +113,7 @@ final class MixedSupport047 {
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(booleanArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(booleanArgument2).append(')').toString());
         }
     }
 
@@ -154,7 +154,7 @@ final class MixedSupport047 {
     }
 
     static {
-        mixedSupport048State0001 = new MixedSupport048(0);
+        mixedSupport048State0001 = new LoginCredentialKind(0);
         mixedSupport106State0002 = new MixedSupport106(4, 1, 1, 1);
         stringState0200 = "<%0> has declined the invitation.";
         stringState0201 = "Hide lobby chat";

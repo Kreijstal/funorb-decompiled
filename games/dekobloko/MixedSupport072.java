@@ -56,7 +56,7 @@ final class MixedSupport072 extends HashNode {
           }
           bitmapFontArgument1.drawRightAligned(stringArgument4, integerArgument6, integerArgument3, integerArgument5, -1);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "kn.B(" + (bitmapFontArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ',' + integerArgument3 + ',' + (stringArgument4 != null ? "{...}" : "null") + ',' + integerArgument5 + ',' + integerArgument6 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "kn.B(" + (bitmapFontArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ',' + integerArgument3 + ',' + (stringArgument4 != null ? "{...}" : "null") + ',' + integerArgument5 + ',' + integerArgument6 + ')');
         }
     }
 
@@ -74,7 +74,7 @@ final class MixedSupport072 extends HashNode {
           this.integerState0408 = integerArgument5;
           this.integerState0414 = integerArgument1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "kn.<init>(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ',' + (integerArrayArgument7 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "kn.<init>(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ',' + (integerArrayArgument7 != null ? "{...}" : "null") + ')');
         }
     }
 

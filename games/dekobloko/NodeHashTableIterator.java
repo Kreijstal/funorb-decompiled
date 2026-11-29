@@ -107,7 +107,7 @@ final class NodeHashTableIterator implements Iterator {
         } catch (java.lang.RuntimeException caughtParameterLocal15) {
           caughtExceptionLocal2 = caughtParameterLocal15;
           runtimeExceptionLocal3 = caughtExceptionLocal2;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal3), "cm.A(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal3), "cm.A(" + byteArgument1 + ')');
         }
     }
 
@@ -269,7 +269,7 @@ final class NodeHashTableIterator implements Iterator {
           } else {
             stackStringLocal9 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(')').toString());
         }
     }
 
@@ -279,7 +279,7 @@ final class NodeHashTableIterator implements Iterator {
           this.nodeHashTableState0001 = nodeHashTableArgument1;
           this.reset((byte) -117);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "cm.<init>(" + (nodeHashTableArgument1 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "cm.<init>(" + (nodeHashTableArgument1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -426,7 +426,7 @@ final class NodeHashTableIterator implements Iterator {
           } else {
             stackStringLocal9 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(')').toString());
         }
     }
 }

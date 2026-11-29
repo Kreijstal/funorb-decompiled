@@ -69,7 +69,7 @@ final class MixedSupport049 {
           packetBufferArgument4.writeShort(-1, integerArgument1);
           packetBufferArgument4.writeByte(true, integerArgument2);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "gi.C(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + (packetBufferArgument4 != null ? "{...}" : "null") + ',' + integerArgument5 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "gi.C(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + (packetBufferArgument4 != null ? "{...}" : "null") + ',' + integerArgument5 + ')');
         }
     }
 

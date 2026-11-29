@@ -12,7 +12,7 @@ final class StartupArchiveLoadStep {
     static String stringState0405;
     static int integerState0578;
     static String stringState0406;
-    static MixedSupport048 mixedSupport048State0002;
+    static LoginCredentialKind mixedSupport048State0002;
 
     public static void clearStaticReferences(byte byteArgument1) {
         if (byteArgument1 != 78) {
@@ -358,7 +358,7 @@ final class StartupArchiveLoadStep {
         } catch (java.lang.RuntimeException caughtParameterLocal49) {
           caughtExceptionLocal9 = caughtParameterLocal49;
           runtimeExceptionLocal12 = caughtExceptionLocal9;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal12), "pb.A(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal12), "pb.A(" + integerArgument1 + ')');
         }
     }
 
@@ -415,7 +415,7 @@ final class StartupArchiveLoadStep {
           } else {
             stackStringLocal11 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal9), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(',').append(integerArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal9), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(',').append(integerArgument2).append(')').toString());
         }
     }
 
@@ -425,6 +425,6 @@ final class StartupArchiveLoadStep {
         nodeDequeState0023 = new NodeDeque();
         integerState0578 = 128;
         stringState0406 = "Reload game";
-        mixedSupport048State0002 = new MixedSupport048(3);
+        mixedSupport048State0002 = new LoginCredentialKind(3);
     }
 }

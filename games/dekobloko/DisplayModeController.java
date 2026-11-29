@@ -133,7 +133,7 @@ final class DisplayModeController {
           } else {
             stackStringLocal9 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(')').toString());
         }
     }
 
@@ -141,7 +141,7 @@ final class DisplayModeController {
         FullscreenCanvas fullscreenCanvasLocal1 = null;
         FullscreenCanvas fullscreenCanvasLocal2;
         if (integerArgument1 == 27134) {
-          this.integerState0701 = MixedSupport090.integerState0548;
+          this.integerState0701 = EmailLoginCredentials.integerState0548;
           this.integerState0702 = LabeledWidgetContainer.integerState0133;
           this.callbackContract017State0001.resizeViewport(-4328, this.integerState0709, this.integerState0699);
           LoginCredentials.booleanState0086 = false;
@@ -152,7 +152,7 @@ final class DisplayModeController {
           return fullscreenCanvasLocal1;
         }
         DisplayModeController.isEmptyLoginAllowed(-14);
-        this.integerState0701 = MixedSupport090.integerState0548;
+        this.integerState0701 = EmailLoginCredentials.integerState0548;
         this.integerState0702 = LabeledWidgetContainer.integerState0133;
         this.callbackContract017State0001.resizeViewport(-4328, this.integerState0709, this.integerState0699);
         LoginCredentials.booleanState0086 = false;
@@ -196,7 +196,7 @@ final class DisplayModeController {
           }
         }
         if (this.integerState0703 == LabeledWidgetContainer.integerState0133 &&
-          MixedSupport090.integerState0548 == this.integerState0706) {
+          EmailLoginCredentials.integerState0548 == this.integerState0706) {
           return;
         }
         this.callbackContract017State0001.resizeViewport(-4328, this.integerState0706, this.integerState0703);
@@ -231,7 +231,7 @@ final class DisplayModeController {
               if (LabeledWidgetContainer.integerState0133 != integerLocal1) {
                 this.callbackContract017State0001.resizeViewport(-4328, integerLocal2, integerLocal1);
               } else {
-                if (MixedSupport090.integerState0548 != integerLocal2) {
+                if (EmailLoginCredentials.integerState0548 != integerLocal2) {
                   this.callbackContract017State0001.resizeViewport(-4328, integerLocal2, integerLocal1);
                 }
               }
@@ -254,7 +254,7 @@ final class DisplayModeController {
             if (LabeledWidgetContainer.integerState0133 != integerLocal1) {
               this.callbackContract017State0001.resizeViewport(-4328, integerLocal2, integerLocal1);
             } else {
-              if (MixedSupport090.integerState0548 != integerLocal2) {
+              if (EmailLoginCredentials.integerState0548 != integerLocal2) {
                 this.callbackContract017State0001.resizeViewport(-4328, integerLocal2, integerLocal1);
               }
             }
@@ -269,7 +269,7 @@ final class DisplayModeController {
         }
         if (!(0.0f < this.floatState0004)) {
           if (LabeledWidgetContainer.integerState0133 != integerLocal1 ||
-            MixedSupport090.integerState0548 != integerLocal2) {
+            EmailLoginCredentials.integerState0548 != integerLocal2) {
             this.callbackContract017State0001.resizeViewport(-4328, integerLocal2, integerLocal1);
             if (integerArgument1 == 60) {
               if (this.integerState0704 <= 0) {
@@ -289,7 +289,7 @@ final class DisplayModeController {
           if (integerLocal5 > integerLocal1) {
             integerLocal2 = (int)((float)integerLocal1 / this.floatState0004);
             if (LabeledWidgetContainer.integerState0133 != integerLocal1 ||
-              MixedSupport090.integerState0548 != integerLocal2) {
+              EmailLoginCredentials.integerState0548 != integerLocal2) {
               this.callbackContract017State0001.resizeViewport(-4328, integerLocal2, integerLocal1);
             }
           } else {
@@ -299,7 +299,7 @@ final class DisplayModeController {
             if (LabeledWidgetContainer.integerState0133 != integerLocal1) {
               this.callbackContract017State0001.resizeViewport(-4328, integerLocal2, integerLocal1);
             } else {
-              if (MixedSupport090.integerState0548 != integerLocal2) {
+              if (EmailLoginCredentials.integerState0548 != integerLocal2) {
                 this.callbackContract017State0001.resizeViewport(-4328, integerLocal2, integerLocal1);
               }
             }
@@ -355,7 +355,7 @@ final class DisplayModeController {
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal3 = caughtParameterLocal8;
           runtimeExceptionLocal5 = caughtExceptionLocal3;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal5), "ri.G(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ',' + integerArgument7 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal5), "ri.G(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ',' + integerArgument7 + ')');
         }
     }
 

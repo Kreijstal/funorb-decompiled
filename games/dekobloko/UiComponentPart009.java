@@ -12,16 +12,16 @@ final class UiComponentPart009 extends InteractiveComponent {
         try {
           this.booleanState0034 = booleanArgument3 ? true : false;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "dl.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (callbackContract006Argument2 != null ? "{...}" : "null") + ',' + booleanArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "dl.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (callbackContract006Argument2 != null ? "{...}" : "null") + ',' + booleanArgument3 + ')');
         }
     }
 
     private UiComponentPart009(String stringArgument1, WidgetEventListener callbackContract006Argument2) {
-        this(stringArgument1, DelayedOutboundPacket.networkSupport002State0001.callbackContract004State0001, callbackContract006Argument2);
+        this(stringArgument1, DelayedInboundPacket.networkSupport002State0001.callbackContract004State0001, callbackContract006Argument2);
         try {
-          this.callbackContract004State0006 = DelayedOutboundPacket.networkSupport002State0001.callbackContract004State0004;
+          this.callbackContract004State0006 = DelayedInboundPacket.networkSupport002State0001.callbackContract004State0004;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "dl.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (callbackContract006Argument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "dl.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (callbackContract006Argument2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -61,7 +61,7 @@ final class UiComponentPart009 extends InteractiveComponent {
           } else {
             stackStringLocal5 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(integerArgument4).append(',').append(integerArgument5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(integerArgument4).append(',').append(integerArgument5).append(')').toString());
         }
     }
 
@@ -95,16 +95,16 @@ final class UiComponentPart009 extends InteractiveComponent {
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
           caughtExceptionLocal5 = caughtParameterLocal6;
           runtimeExceptionLocal1 = caughtExceptionLocal5;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal1), "dl.L(" + integerArgument1 + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal1), "dl.L(" + integerArgument1 + ',' + integerArgument2 + ')');
         }
     }
 
     private UiComponentPart009(String stringArgument1, WidgetRenderer callbackContract004Argument2, WidgetEventListener callbackContract006Argument3) {
         super(stringArgument1, callbackContract004Argument2, callbackContract006Argument3);
         try {
-          this.callbackContract004State0006 = DelayedOutboundPacket.networkSupport002State0001.callbackContract004State0004;
+          this.callbackContract004State0006 = DelayedInboundPacket.networkSupport002State0001.callbackContract004State0004;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "dl.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (callbackContract004Argument2 != null ? "{...}" : "null") + ',' + (callbackContract006Argument3 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "dl.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (callbackContract004Argument2 != null ? "{...}" : "null") + ',' + (callbackContract006Argument3 != null ? "{...}" : "null") + ')');
         }
     }
 

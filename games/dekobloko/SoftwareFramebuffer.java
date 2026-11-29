@@ -33,7 +33,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
           imageConsumerArgument1.setColorModel(this.colorModelState0001);
           imageConsumerArgument1.setHints(14);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "wf.addConsumer(" + (imageConsumerArgument1 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "wf.addConsumer(" + (imageConsumerArgument1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -53,7 +53,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
         return MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0108;
     }
 
-    final void performAction0424(int integerArgument1, byte byteArgument2, int integerArgument3, java.awt.Component componentArgument4) {
+    final void initializeFramebuffer(int integerArgument1, byte byteArgument2, int integerArgument3, java.awt.Component componentArgument4) {
         try {
           this.integerState0190 = integerArgument1;
           this.integerArrayState0040 = new int[1 + integerArgument1 * integerArgument3];
@@ -71,7 +71,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
           componentArgument4.prepareImage(this.imageState0001, (java.awt.image.ImageObserver) (this));
           this.performAction0420((byte) -98);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "wf.C(" + integerArgument1 + ',' + byteArgument2 + ',' + integerArgument3 + ',' + (componentArgument4 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "wf.C(" + integerArgument1 + ',' + byteArgument2 + ',' + integerArgument3 + ',' + (componentArgument4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -86,7 +86,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
         try {
           this.addConsumer(imageConsumerArgument1);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "wf.startProduction(" + (imageConsumerArgument1 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "wf.startProduction(" + (imageConsumerArgument1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -124,7 +124,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
           } else {
             stackStringLocal3 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(')').toString());
         }
     }
 
@@ -234,14 +234,14 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal4 = caughtParameterLocal7;
           runtimeExceptionLocal5 = (RuntimeException) (Object) caughtExceptionLocal4;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal5), "wf.A(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal5), "wf.A(" + integerArgument1 + ')');
         }
     }
 
     SoftwareFramebuffer() {
     }
 
-    final void performAction0421(byte byteArgument1, java.awt.Graphics graphicsArgument2, int integerArgument3, int integerArgument4) {
+    final void drawFramebuffer(byte byteArgument1, java.awt.Graphics graphicsArgument2, int integerArgument3, int integerArgument4) {
         try {
           this.performAction1802(-127);
           graphicsArgument2.drawImage(this.imageState0001, integerArgument3, integerArgument4, (java.awt.image.ImageObserver) (this));
@@ -250,7 +250,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
             this.requestTopDownLeftRightResend((java.awt.image.ImageConsumer) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "wf.H(" + byteArgument1 + ',' + (graphicsArgument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ',' + integerArgument4 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "wf.H(" + byteArgument1 + ',' + (graphicsArgument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ',' + integerArgument4 + ')');
         }
     }
 
@@ -272,7 +272,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(integerArgument2).append(',').append(integerArgument3).append(',').append(integerArgument4).append(',').append(integerArgument5).append(',').append(integerArgument6).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(integerArgument2).append(',').append(integerArgument3).append(',').append(integerArgument4).append(',').append(integerArgument5).append(',').append(integerArgument6).append(')').toString());
         }
     }
 

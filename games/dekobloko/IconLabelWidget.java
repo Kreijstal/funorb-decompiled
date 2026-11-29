@@ -150,7 +150,7 @@ final class IconLabelWidget extends SceneWidget {
           SoftwareRaster.fillRectangle(1 + integerLocal6, integerLocal7 + 1, integerLocal4 - 2, integerLocal5 + integerArgument2, 16777088);
           StrongObjectCacheEntry.sceneWidgetState0125.bitmapFontState0020.drawParagraph(stringArgument1, 3 + integerLocal6, -StrongObjectCacheEntry.sceneWidgetState0125.bitmapFontState0020.integerState0518 + (MouseInput.integerState0928 + (integerLocal7 + 1)), 500, 1000, 0, -1, 0, 0, ComponentContainer.integerState0377);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "qd.E(" + (stringArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "qd.E(" + (stringArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
         }
     }
 
@@ -222,7 +222,7 @@ final class IconLabelWidget extends SceneWidget {
           } else {
             stackStringLocal11 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(')').toString());
         }
     }
 

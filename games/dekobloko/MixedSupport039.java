@@ -56,7 +56,7 @@ final class MixedSupport039 {
         } catch (java.lang.RuntimeException caughtParameterLocal17) {
           caughtExceptionLocal15 = caughtParameterLocal17;
           runtimeExceptionLocal16 = caughtExceptionLocal15;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal16), "fh.F(" + integerArgument1 + ',' + integerArgument2 + ',' + booleanArgument3 + ',' + integerArgument4 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal16), "fh.F(" + integerArgument1 + ',' + integerArgument2 + ',' + booleanArgument3 + ',' + integerArgument4 + ')');
         }
     }
 
@@ -76,11 +76,11 @@ final class MixedSupport039 {
           cipherPacketBufferLocal1.writeByte(true, mixedSupport020Argument2.integerState0115);
           cipherPacketBufferLocal1.writeByte(true, mixedSupport020Argument2.integerState0116);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "fh.D(" + byteArgument1 + ',' + (mixedSupport020Argument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "fh.D(" + byteArgument1 + ',' + (mixedSupport020Argument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ')');
         }
     }
 
-    final static boolean computeBoolean0524(byte byteArgument1) {
+    final static boolean pollInboundPacketPayload(byte byteArgument1) {
         int integerLocal1 = 114 % ((byteArgument1 - 70) / 46);
         if (NetworkSupport012.integerState0759 == -1) {
           if (!MixedSupport098.computeBoolean1219(25973, 1)) {
@@ -136,7 +136,7 @@ final class MixedSupport039 {
         } catch (java.lang.RuntimeException caughtParameterLocal5) {
           caughtExceptionLocal3 = caughtParameterLocal5;
           runtimeExceptionLocal4 = caughtExceptionLocal3;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal4), "fh.E(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal4), "fh.E(" + integerArgument1 + ')');
         }
     }
 

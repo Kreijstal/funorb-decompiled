@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class MixedSupport043 {
+abstract class LoginCredentialPayload {
     static boolean booleanState0048;
     static String stringState0185;
     static boolean booleanState0049;
@@ -20,7 +20,7 @@ abstract class MixedSupport043 {
           hashNodeArgument2.next.previous = hashNodeArgument2;
           hashNodeArgument2.previous.next = hashNodeArgument2;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "fm.J(" + byteArgument1 + ',' + (hashNodeArgument2 != null ? "{...}" : "null") + ',' + (hashNodeArgument3 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "fm.J(" + byteArgument1 + ',' + (hashNodeArgument2 != null ? "{...}" : "null") + ',' + (hashNodeArgument3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -70,22 +70,22 @@ abstract class MixedSupport043 {
           } else {
             stackStringLocal8 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(')').toString());
         }
     }
 
-    abstract void performAction0545(PacketBuffer packetBufferArgument1, byte byteArgument2);
+    abstract void writeLoginCredentials(PacketBuffer packetBufferArgument1, byte byteArgument2);
 
     public static void performAction0546(boolean booleanArgument1) {
         stringState0186 = null;
         stringState0185 = null;
         if (!booleanArgument1) {
           MixedSupport072 mixedSupport072Local1 = (MixedSupport072) null;
-          MixedSupport043.performAction0541((byte) 8, -15, (MixedSupport072) null);
+          LoginCredentialPayload.performAction0541((byte) 8, -15, (MixedSupport072) null);
         }
     }
 
-    abstract MixedSupport048 computeMixedSupport0480543(int integerArgument1);
+    abstract LoginCredentialKind getLoginCredentialKind(int integerArgument1);
 
     final static void performAction0544(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
         int integerLocal1;
@@ -142,7 +142,7 @@ abstract class MixedSupport043 {
           hashNodeArgument2.next.previous = hashNodeArgument2;
           hashNodeArgument2.previous.next = hashNodeArgument2;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "fm.J(" + integerArgument1 + ',' + (hashNodeArgument2 != null ? "{...}" : "null") + ',' + (hashNodeArgument3 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "fm.J(" + integerArgument1 + ',' + (hashNodeArgument2 != null ? "{...}" : "null") + ',' + (hashNodeArgument3 != null ? "{...}" : "null") + ')');
         }
     }
 }

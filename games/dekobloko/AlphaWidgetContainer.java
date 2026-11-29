@@ -77,7 +77,7 @@ final class AlphaWidgetContainer extends ComponentDecorator {
           this.integerState0187 = 256;
           this.uiComponentState0002 = uiComponentArgument1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ef.<init>(" + (uiComponentArgument1 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ef.<init>(" + (uiComponentArgument1 != null ? "{...}" : "null") + ')');
         }
     }
 

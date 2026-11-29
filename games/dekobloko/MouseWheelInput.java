@@ -69,7 +69,7 @@ abstract class MouseWheelInput {
           } else {
             stackStringLocal8 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(',').append(integerArgument5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(',').append(integerArgument5).append(')').toString());
         }
     }
 
@@ -91,12 +91,12 @@ abstract class MouseWheelInput {
         UiComponentPart001.integerState0034 = integerArgument1;
     }
 
-    final static MixedSupport043 computeMixedSupport0430672(boolean booleanArgument1, String stringArgument2, String stringArgument3, int integerArgument4) {
+    final static LoginCredentialPayload createLoginPayloadForIdentifier(boolean booleanArgument1, String stringArgument2, String stringArgument3, int integerArgument4) {
         long longLocal1 = 0L;
         RuntimeException runtimeExceptionLocal2 = null;
         Object objectLocal3 = null;
         CharSequence charSequenceLocal4 = null;
-        MixedSupport043 stackMixedSupport043Local5 = null;
+        LoginCredentialPayload stackMixedSupport043Local5 = null;
         RuntimeException stackRuntimeExceptionLocal6 = null;
         StringBuilder stackStringBuilderLocal7 = null;
         String stackStringLocal8 = null;
@@ -115,7 +115,7 @@ abstract class MouseWheelInput {
             charSequenceLocal4 = (CharSequence) ((Object) stringArgument3);
             longLocal1 = DualNodeDeque.encodeBase37AccountName(121, charSequenceLocal4);
           }
-          stackMixedSupport043Local5 = MixedSupport113.computeMixedSupport0431472(longLocal1, stringArgument2, booleanArgument1, (String) (objectLocal3), 0);
+          stackMixedSupport043Local5 = MixedSupport113.createLoginCredentialPayload(longLocal1, stringArgument2, booleanArgument1, (String) (objectLocal3), 0);
           return stackMixedSupport043Local5;
         } catch (java.lang.RuntimeException caughtParameterLocal12) {
           caughtExceptionLocal11 = caughtParameterLocal12;
@@ -133,7 +133,7 @@ abstract class MouseWheelInput {
           } else {
             stackStringLocal10 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal9).append(stackStringLocal10).append(',').append(integerArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal9).append(stackStringLocal10).append(',').append(integerArgument4).append(')').toString());
         }
     }
 

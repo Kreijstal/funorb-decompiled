@@ -8,7 +8,7 @@ final class MusicTrack {
     int[][] integerArrayArrayState0021;
     static SceneWidget sceneWidgetState0127;
     int[] integerArrayState0214;
-    static MixedSupport048 mixedSupport048State0003;
+    static LoginCredentialKind mixedSupport048State0003;
     int[] integerArrayState0215;
     int[] integerArrayState0216;
     int[][] integerArrayArrayState0022;
@@ -67,7 +67,7 @@ final class MusicTrack {
           } else {
             stackStringLocal5 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(')').toString());
         }
     }
 
@@ -298,13 +298,13 @@ final class MusicTrack {
           }
           this.performAction1661((byte) 103);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ui.<init>(" + (packetBufferArgument1 != null ? "{...}" : "null") + ',' + (networkSupport011Argument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ui.<init>(" + (packetBufferArgument1 != null ? "{...}" : "null") + ',' + (networkSupport011Argument2 != null ? "{...}" : "null") + ')');
         }
     }
 
     static {
         stringState0560 = "Steady...";
-        mixedSupport048State0003 = new MixedSupport048(2);
+        mixedSupport048State0003 = new LoginCredentialKind(2);
         stringState0561 = "Some players haven't unlocked the currently selected game options.<br>Please see the player list on the left for details.";
     }
 }

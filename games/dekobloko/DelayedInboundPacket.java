@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class DelayedOutboundPacket extends HashNode {
+final class DelayedInboundPacket extends HashNode {
     static SceneWidget sceneWidgetState0004;
     byte[] byteArrayState0003;
     static NetworkSupport002 networkSupport002State0001;
@@ -39,7 +39,7 @@ final class DelayedOutboundPacket extends HashNode {
             }
             if (booleanArgument2) {
               graphicsLocal12.setColor(java.awt.Color.black);
-              graphicsLocal12.fillRect(0, 0, LabeledWidgetContainer.integerState0133, MixedSupport090.integerState0548);
+              graphicsLocal12.fillRect(0, 0, LabeledWidgetContainer.integerState0133, EmailLoginCredentials.integerState0548);
             }
             if (colorArgument5 == null) {
               colorArgument5 = new java.awt.Color(140, 17, 17);
@@ -58,12 +58,12 @@ final class DelayedOutboundPacket extends HashNode {
               graphicsLocal13.setFont(SoftwareFramebuffer.fontState0001);
               graphicsLocal13.setColor(java.awt.Color.white);
               graphicsLocal13.drawString(stringArgument4, (-(integerArgument3 * stringArgument4.length()) + 304) / 2, 22);
-              graphicsLocal12.drawImage(MixedSupport078.imageState0002, LabeledWidgetContainer.integerState0133 / 2 - 152, MixedSupport090.integerState0548 / 2 - 18, (java.awt.image.ImageObserver) null);
+              graphicsLocal12.drawImage(MixedSupport078.imageState0002, LabeledWidgetContainer.integerState0133 / 2 - 152, EmailLoginCredentials.integerState0548 / 2 - 18, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception caughtParameterLocal14) {
               caughtExceptionLocal6 = caughtParameterLocal14;
               exceptionLocal9 = (Exception) (Object) caughtExceptionLocal6;
               integerLocal10 = -152 + LabeledWidgetContainer.integerState0133 / 2;
-              integerLocal11 = MixedSupport090.integerState0548 / 2 - 18;
+              integerLocal11 = EmailLoginCredentials.integerState0548 / 2 - 18;
               graphicsLocal12.setColor(colorArgument5);
               graphicsLocal12.drawRect(integerLocal10, integerLocal11, 303, 33);
               graphicsLocal12.fillRect(2 + integerLocal10, integerLocal11 + 2, integerArgument1 * 3, 30);
@@ -77,7 +77,7 @@ final class DelayedOutboundPacket extends HashNode {
             if (null != PasswordValidator.stringState0526) {
               graphicsLocal12.setFont(SoftwareFramebuffer.fontState0001);
               graphicsLocal12.setColor(java.awt.Color.white);
-              graphicsLocal12.drawString(PasswordValidator.stringState0526, LabeledWidgetContainer.integerState0133 / 2 - 6 * PasswordValidator.stringState0526.length() / 2, MixedSupport090.integerState0548 / 2 - 26);
+              graphicsLocal12.drawString(PasswordValidator.stringState0526, LabeledWidgetContainer.integerState0133 / 2 - 6 * PasswordValidator.stringState0526.length() / 2, EmailLoginCredentials.integerState0548 / 2 - 26);
             }
           } catch (java.lang.Exception caughtParameterLocal15) {
             caughtExceptionLocal6 = caughtParameterLocal15;
@@ -101,7 +101,7 @@ final class DelayedOutboundPacket extends HashNode {
           } else {
             stackStringLocal5 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(')').toString());
         }
     }
 
@@ -171,7 +171,7 @@ final class DelayedOutboundPacket extends HashNode {
           } else {
             stackStringLocal11 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(')').toString());
         }
     }
 
@@ -189,7 +189,7 @@ final class DelayedOutboundPacket extends HashNode {
     }
 
     final static void performAction0139(byte byteArgument1) {
-        MixedSupport048.sceneWidgetState0041.performAction1764(AbstractSprite.sceneWidgetState0039.integerState0896 - (!MixedSupport097.booleanState0133 ? 0 : 44 + MixedSupport139.integerState0855), 0, 0, 18, 0);
+        LoginCredentialKind.sceneWidgetState0041.performAction1764(AbstractSprite.sceneWidgetState0039.integerState0896 - (!MixedSupport097.booleanState0133 ? 0 : 44 + MixedSupport139.integerState0855), 0, 0, 18, 0);
         int integerLocal1 = 44 / ((-28 - byteArgument1) / 43);
         MixedSupport072.sceneWidgetState0071.performAction1764(MixedSupport139.integerState0855 + 42, 0, 0, 18, -2 + AbstractSprite.sceneWidgetState0039.integerState0896 - MixedSupport139.integerState0855 - 40);
         GameMenuOption.sceneWidgetPart008State0002.performAction1122(6, 20, MixedSupport139.integerState0855, 0, -20 + AbstractSprite.sceneWidgetState0039.integerState0915, AbstractSprite.sceneWidgetState0039.integerState0896, 2);
@@ -213,13 +213,13 @@ final class DelayedOutboundPacket extends HashNode {
         MixedSupport121.stringArrayState0047 = null;
     }
 
-    DelayedOutboundPacket(long longArgument1, int integerArgument2, byte[] byteArrayArgument3) {
+    DelayedInboundPacket(long longArgument1, int integerArgument2, byte[] byteArrayArgument3) {
         try {
           this.byteArrayState0003 = byteArrayArgument3;
           this.integerState0063 = integerArgument2;
           this.longState0004 = longArgument1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "bf.<init>(" + longArgument1 + ',' + integerArgument2 + ',' + (byteArrayArgument3 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "bf.<init>(" + longArgument1 + ',' + integerArgument2 + ',' + (byteArrayArgument3 != null ? "{...}" : "null") + ')');
         }
     }
 

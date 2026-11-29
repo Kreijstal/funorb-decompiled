@@ -126,7 +126,7 @@ final class MixedSupport036 {
           } else {
             stackStringLocal9 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(integerArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(integerArgument3).append(')').toString());
         }
     }
 
@@ -176,7 +176,7 @@ final class MixedSupport036 {
           } else {
             stackStringLocal8 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(')').toString());
         }
     }
 
@@ -223,7 +223,7 @@ final class MixedSupport036 {
           } catch (java.lang.RuntimeException caughtParameterLocal10) {
             caughtExceptionLocal6 = caughtParameterLocal10;
             runtimeExceptionLocal7 = (RuntimeException) (Object) caughtExceptionLocal6;
-            throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal7), "fc.C(" + byteArgument1 + ')');
+            throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal7), "fc.C(" + byteArgument1 + ')');
           }
         } catch (RuntimeException | Error uncheckedExceptionLocal11) {
           throw uncheckedExceptionLocal11;

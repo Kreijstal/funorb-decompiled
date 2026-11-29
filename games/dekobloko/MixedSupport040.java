@@ -21,7 +21,7 @@ final class MixedSupport040 {
             booleanState0046 = true;
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "fj.A(" + integerArgument1 + ',' + byteArgument2 + ',' + (rawSoundArgument3 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "fj.A(" + integerArgument1 + ',' + byteArgument2 + ',' + (rawSoundArgument3 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -121,7 +121,7 @@ final class RenderingSupport002 {
           integerLocal30 = sceneWidgetArgument2.integerState0915;
           mixedSupport099Local26.sceneWidgetPart002State0002.performAction0561(integerLocal28, integerLocal27, 43, integerLocal30, integerLocal29);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "cg.A(" + integerArgument1 + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "cg.A(" + integerArgument1 + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ')');
         }
     }
 
@@ -140,7 +140,7 @@ final class RenderingSupport002 {
         if (!booleanArgument1) {
           integerState0112 = 78;
         }
-        DelayedOutboundPacket.integerState0065 = 8;
+        DelayedInboundPacket.integerState0065 = 8;
     }
 
     final static void performAction0249(boolean booleanArgument1, int integerArgument2) {
@@ -149,7 +149,7 @@ final class RenderingSupport002 {
           SoftwareRaster.darkenRectangleHalf(0, 0, SoftwareRaster.integerState0285, RichTextLayout.sceneWidgetState0021.integerState0886);
           SceneWidgetPart011.sceneWidgetState0115.performAction1767(integerArgument2 ^ 1141039779, booleanArgument1);
         }
-        if ((!(DelayedOutboundPacket.integerState0064 <= 0) ||
+        if ((!(DelayedInboundPacket.integerState0064 <= 0) ||
           !(MixedSupport121.integerState0778 <= 0)) &&
           NanoFrameTimer.booleanState0028) {
           SoftwareRaster.darkenRectangleHalf(0, 0, SoftwareRaster.integerState0285, RichTextLayout.sceneWidgetState0021.integerState0886);
@@ -164,7 +164,7 @@ final class RenderingSupport002 {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
-        int[] integerArrayLocal4 = MixedSupport090.rgbSpriteArrayArrayArrayState0001[integerArgument1][integerArgument2][integerArgument3].integerArrayState0024;
+        int[] integerArrayLocal4 = EmailLoginCredentials.rgbSpriteArrayArrayArrayState0001[integerArgument1][integerArgument2][integerArgument3].integerArrayState0024;
         byte[] byteArrayLocal5 = MixedSupport047.indexedSpriteArrayState0003[integerArgument3].byteArrayState0021;
         int[] integerArrayLocal6 = ArchiveIndex.rgbSpriteState0003.integerArrayState0024;
         int integerLocal7 = 0;
@@ -220,7 +220,7 @@ final class RenderingSupport002 {
           } else {
             stackStringLocal9 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(')').toString());
         }
     }
 
@@ -327,7 +327,7 @@ final class RenderingSupport002 {
         int integerLocal2 = 0;
         int integerLocal3 = 0;
         RgbSprite rgbSpriteLocal4 = new RgbSprite(36, 36);
-        int[] integerArrayLocal5 = MixedSupport090.rgbSpriteArrayArrayArrayState0001[integerArgument1][integerArgument2][integerArgument3].integerArrayState0024;
+        int[] integerArrayLocal5 = EmailLoginCredentials.rgbSpriteArrayArrayArrayState0001[integerArgument1][integerArgument2][integerArgument3].integerArrayState0024;
         byte[] byteArrayLocal6 = MixedSupport047.indexedSpriteArrayState0003[integerArgument3].byteArrayState0021;
         int[] integerArrayLocal7 = rgbSpriteLocal4.integerArrayState0024;
         int integerLocal8 = 0;
@@ -407,7 +407,7 @@ final class RenderingSupport002 {
           } else {
             stackStringLocal14 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal12), ((StringBuilder) (Object) stackStringBuilderLocal13).append(stackStringLocal14).append(',').append(byteArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal12), ((StringBuilder) (Object) stackStringBuilderLocal13).append(stackStringLocal14).append(',').append(byteArgument2).append(')').toString());
         }
     }
 

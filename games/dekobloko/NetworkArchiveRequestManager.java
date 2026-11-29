@@ -102,7 +102,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
             } else {
               stackStringLocal3 = "{...}";
             }
-            throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(',').append(byteArgument2).append(',').append(booleanArgument3).append(')').toString());
+            throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(',').append(byteArgument2).append(',').append(booleanArgument3).append(')').toString());
           }
         } catch (RuntimeException | Error uncheckedExceptionLocal17) {
           throw uncheckedExceptionLocal17;
@@ -317,7 +317,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
             }
           }
           if (MixedSupport107.mixedSupport132State0010 == StandardContentDialog.mixedSupport132State0009 &&
-            MixedSupport039.computeBoolean0524((byte) 117)) {
+            MixedSupport039.pollInboundPacketPayload((byte) 117)) {
             if (255 == HashNode.integerState0070) {
               stringLocal26 = LabeledWidgetContainer.cipherPacketBufferState0001.readNullableString(-16829);
               if (stringLocal26 != null) {
@@ -371,7 +371,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
           } else {
             stackStringLocal20 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal14), ((StringBuilder) (Object) stackStringBuilderLocal19).append(stackStringLocal20).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal14), ((StringBuilder) (Object) stackStringBuilderLocal19).append(stackStringLocal20).append(')').toString());
         }
     }
 
@@ -648,7 +648,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
           } else {
             stackStringLocal7 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(',').append(booleanArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(',').append(booleanArgument3).append(')').toString());
         }
     }
 
@@ -658,9 +658,9 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
           if (byteArgument2 != 85) {
             stringState0438 = (String) null;
           }
-          MixedSupport043.performAction0541((byte) -113, integerArgument1, mixedSupport072Argument3);
+          LoginCredentialPayload.performAction0541((byte) -113, integerArgument1, mixedSupport072Argument3);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "qb.B(" + integerArgument1 + ',' + byteArgument2 + ',' + (mixedSupport072Argument3 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "qb.B(" + integerArgument1 + ',' + byteArgument2 + ',' + (mixedSupport072Argument3 != null ? "{...}" : "null") + ')');
         }
     }
 

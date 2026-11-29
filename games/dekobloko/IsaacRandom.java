@@ -277,7 +277,7 @@ final class IsaacRandom {
           }
           this.initializeState(8388607);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ee.<init>(" + (integerArrayArgument1 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ee.<init>(" + (integerArrayArgument1 != null ? "{...}" : "null") + ')');
         }
     }
 

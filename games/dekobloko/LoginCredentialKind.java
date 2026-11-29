@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport048 {
+final class LoginCredentialKind {
     int integerState0261;
     static MixedSupport106 mixedSupport106State0003;
     static String stringState0203;
@@ -26,7 +26,7 @@ final class MixedSupport048 {
         stringState0204 = (String) null;
     }
 
-    MixedSupport048(int integerArgument1) {
+    LoginCredentialKind(int integerArgument1) {
         this.integerState0261 = integerArgument1;
     }
 

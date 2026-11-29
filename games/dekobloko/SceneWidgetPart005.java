@@ -52,7 +52,7 @@ final class SceneWidgetPart005 extends SceneWidget {
               }
               stringLocal5 = (String) null;
               UiComponent.performAction0208(integerArgument4, (byte) -85, TextHotspotBounds.integerState0585, MixedSupport029.stringState0149, integerLocal2, (String) null);
-              MixedSupport107.performAction1405(MixedSupport043.longState0017, MixedSupport029.stringState0149, -94, TextHotspotBounds.integerState0585, integerLocal2);
+              MixedSupport107.performAction1405(LoginCredentialPayload.longState0017, MixedSupport029.stringState0149, -94, TextHotspotBounds.integerState0585, integerLocal2);
               MixedSupport099.performAction1230(false);
               MixedSupport051.performAction0601((byte) 11);
             } else {
@@ -371,7 +371,7 @@ final class SceneWidgetPart005 extends SceneWidget {
           } else {
             stackStringLocal16 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal15).append(stackStringLocal16).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal15).append(stackStringLocal16).append(')').toString());
         }
     }
 

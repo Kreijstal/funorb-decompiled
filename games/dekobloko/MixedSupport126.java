@@ -50,7 +50,7 @@ final class MixedSupport126 {
         } catch (java.lang.RuntimeException caughtParameterLocal12) {
           caughtExceptionLocal10 = caughtParameterLocal12;
           runtimeExceptionLocal11 = caughtExceptionLocal10;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal11), "ub.C(" + integerArgument1 + ',' + byteArgument2 + ',' + integerArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal11), "ub.C(" + integerArgument1 + ',' + byteArgument2 + ',' + integerArgument3 + ')');
         }
     }
 

@@ -69,7 +69,7 @@ final class ClientException {
           } else {
             stackStringLocal11 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(',').append(integerArgument10).append(',').append(integerArgument11).append(',').append(integerArgument12).append(',').append(integerArgument13).append(',').append(booleanArgument14).append(',').append(integerArgument15).append(',').append(integerArgument16).append(',').append(integerArgument17).append(',').append(integerArgument18).append(',').append(integerArgument19).append(',').append(integerArgument20).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(',').append(integerArgument10).append(',').append(integerArgument11).append(',').append(integerArgument12).append(',').append(integerArgument13).append(',').append(booleanArgument14).append(',').append(integerArgument15).append(',').append(integerArgument16).append(',').append(integerArgument17).append(',').append(integerArgument18).append(',').append(integerArgument19).append(',').append(integerArgument20).append(')').toString());
         }
     }
 
@@ -81,7 +81,7 @@ final class ClientException {
         }
     }
 
-    final static ContextualClientException computeDiagnosticSupport0020365(Throwable throwableArgument1, String stringArgument2) {
+    final static ContextualClientException wrapClientException(Throwable throwableArgument1, String stringArgument2) {
         ContextualClientException diagnosticSupport002Local1 = null;
         if (throwableArgument1 instanceof ContextualClientException) {
           diagnosticSupport002Local1 = (ContextualClientException) ((Object) throwableArgument1);

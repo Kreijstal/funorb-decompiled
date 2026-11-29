@@ -37,7 +37,7 @@ final class MixedSupport118 {
           mixedSupport118Argument1.integerState0762 = this.integerState0762;
           mixedSupport118Argument1.booleanState0180 = this.booleanState0180;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "sn.M(" + (mixedSupport118Argument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "sn.M(" + (mixedSupport118Argument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
         }
     }
 
@@ -133,7 +133,7 @@ final class MixedSupport118 {
           } else {
             stackStringLocal16 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal12), ((StringBuilder) (Object) stackStringBuilderLocal15).append(stackStringLocal16).append(',').append(integerArgument5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal12), ((StringBuilder) (Object) stackStringBuilderLocal15).append(stackStringLocal16).append(',').append(integerArgument5).append(')').toString());
         }
     }
 
@@ -160,7 +160,7 @@ final class MixedSupport118 {
           SocketFactory.cipherPacketBufferState0002.writeByte(true, booleanArgument5 ? 1 : 0);
           SocketFactory.cipherPacketBufferState0002.writeLengthByte(-integerLocal1 + SocketFactory.cipherPacketBufferState0002.position, true);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "sn.K(" + longArgument1 + ',' + integerArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + booleanArgument5 + ',' + integerArgument6 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "sn.K(" + longArgument1 + ',' + integerArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + booleanArgument5 + ',' + integerArgument6 + ')');
         }
     }
 
@@ -233,13 +233,13 @@ final class MixedSupport118 {
             if (DebouncedFieldValidator.mixedSupport132State0001 == StandardContentDialog.mixedSupport132State0009) {
               if (booleanArgument6) {
                 stringLocal26 = (String) null;
-                SceneWidgetPart014.mixedSupport043State0001 = MixedSupport113.computeMixedSupport0431472(GameAssets.longState0046, stringArgument3, false, (String) null, 0);
+                SceneWidgetPart014.mixedSupport043State0001 = MixedSupport113.createLoginCredentialPayload(GameAssets.longState0046, stringArgument3, false, (String) null, 0);
               } else {
-                SceneWidgetPart014.mixedSupport043State0001 = MouseWheelInput.computeMixedSupport0430672(false, stringArgument3, stringArgument1, 9507);
+                SceneWidgetPart014.mixedSupport043State0001 = MouseWheelInput.createLoginPayloadForIdentifier(false, stringArgument3, stringArgument1, 9507);
               }
               SocketFactory.cipherPacketBufferState0002.position = 0;
               SocketFactory.cipherPacketBufferState0002.writeByte(true, 14);
-              SocketFactory.cipherPacketBufferState0002.writeByte(true, SceneWidgetPart014.mixedSupport043State0001.computeMixedSupport0480543(byteArgument4 ^ 37).integerState0261);
+              SocketFactory.cipherPacketBufferState0002.writeByte(true, SceneWidgetPart014.mixedSupport043State0001.getLoginCredentialKind(byteArgument4 ^ 37).integerState0261);
               AccountCreationResultPanel.performAction1818(4792, -1);
               StandardContentDialog.mixedSupport132State0009 = SoftwareFramebuffer.mixedSupport132State0011;
             }
@@ -263,7 +263,7 @@ final class MixedSupport118 {
               MixedSupport098.computeBoolean1219(25973, 8)) {
               Sprite.longState0027 = LabeledWidgetContainer.cipherPacketBufferState0001.readLong((byte) -108);
               LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
-              PlayerNameAvailabilityValidator.performAction0827(booleanArgument6, SceneWidgetPart014.mixedSupport043State0001, integerArgument5, (byte) 127, booleanArgument2);
+              PlayerNameAvailabilityValidator.buildLoginRequest(booleanArgument6, SceneWidgetPart014.mixedSupport043State0001, integerArgument5, (byte) 127, booleanArgument2);
               StandardContentDialog.mixedSupport132State0009 = MixedSupport087.mixedSupport132State0007;
             }
             boolean frameRemainderLocal31 = true;
@@ -293,7 +293,7 @@ final class MixedSupport118 {
               }
             }
             if (StandardContentDialog.mixedSupport132State0009 == ArchiveProvider.mixedSupport132State0008 &&
-              MixedSupport039.computeBoolean0524((byte) -62)) {
+              MixedSupport039.pollInboundPacketPayload((byte) -62)) {
               GameAssets.longState0046 = LabeledWidgetContainer.cipherPacketBufferState0001.readLong((byte) -108);
               HuffmanCodec.stringState0288 = stringArgument3;
               PasswordValidator.integerState0776 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -76);
@@ -332,8 +332,8 @@ final class MixedSupport118 {
               MixedSupport051.stringState0212 = ComponentContainer.computeString0894(charSequenceLocal27, (byte) 2);
               GameDomainSupport001.integerState0052 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -49);
               StandardContentDialog.mixedSupport132State0009 = SoftwareFramebuffer.mixedSupport132State0012;
-              if (SceneWidgetPart014.mixedSupport043State0001.computeMixedSupport0480543(18) != StartupArchiveLoadStep.mixedSupport048State0002) {
-                if (SceneWidgetPart014.mixedSupport043State0001.computeMixedSupport0480543(18) == MusicTrack.mixedSupport048State0003) {
+              if (SceneWidgetPart014.mixedSupport043State0001.getLoginCredentialKind(18) != StartupArchiveLoadStep.mixedSupport048State0002) {
+                if (SceneWidgetPart014.mixedSupport043State0001.getLoginCredentialKind(18) == MusicTrack.mixedSupport048State0003) {
                   RenderingSupport003.mixedSupport061State0002.rememberLoginMethod(-117, DraggableWidgetContainer.computeApplet1485(25144));
                 }
               } else {
@@ -371,7 +371,7 @@ final class MixedSupport118 {
               return stackIntegerLocal8;
             }
             if (StandardContentDialog.mixedSupport132State0009 == HashNode.mixedSupport132State0002 &&
-              MixedSupport039.computeBoolean0524((byte) 122)) {
+              MixedSupport039.pollInboundPacketPayload((byte) 122)) {
               NodeHashTable.performAction1498(119);
               if (HashNode.integerState0070 == 7 &&
                 !SceneWidgetPart006.booleanState0083) {
@@ -421,7 +421,7 @@ final class MixedSupport118 {
             } else {
               stackStringLocal17 = "{...}";
             }
-            throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal13), ((StringBuilder) (Object) stackStringBuilderLocal16).append(stackStringLocal17).append(',').append(byteArgument4).append(',').append(integerArgument5).append(',').append(booleanArgument6).append(')').toString());
+            throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal13), ((StringBuilder) (Object) stackStringBuilderLocal16).append(stackStringLocal17).append(',').append(byteArgument4).append(',').append(integerArgument5).append(',').append(booleanArgument6).append(')').toString());
           }
         } catch (RuntimeException | Error uncheckedExceptionLocal35) {
           throw uncheckedExceptionLocal35;
@@ -502,7 +502,7 @@ final class MixedSupport118 {
           } else {
             stackStringLocal7 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(')').toString());
         }
     }
 
@@ -527,7 +527,7 @@ final class MixedSupport118 {
           } else {
             stackStringLocal5 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(')').toString());
         }
     }
 

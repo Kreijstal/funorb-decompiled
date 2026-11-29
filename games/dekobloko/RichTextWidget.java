@@ -43,7 +43,7 @@ class RichTextWidget extends InteractiveComponent {
           MixedSupport020.renderingSupport007State0003 = MixedSupport105.computeRenderingSupport0071369(-21, booleanArgument1);
           return;
         }
-        if (MixedSupport043.booleanState0048) {
+        if (LoginCredentialPayload.booleanState0048) {
           MixedSupport007.renderingSupport007State0001 = FullscreenStatusDialog.computeRenderingSupport0070696((byte) -108, booleanArgument1);
           return;
         }
@@ -52,10 +52,10 @@ class RichTextWidget extends InteractiveComponent {
           LoginPanel.booleanState0066 = false;
           return;
         }
-        if (MixedSupport090.booleanState0124) {
+        if (EmailLoginCredentials.booleanState0124) {
           SceneWidgetPart012.performAction1608(booleanArgument1, 111);
           MixedSupport049.booleanState0058 = true;
-          MixedSupport090.booleanState0124 = false;
+          EmailLoginCredentials.booleanState0124 = false;
           return;
         }
         ComponentContainer.renderingSupport007State0006.performAction0865(-1, booleanArgument1);
@@ -94,7 +94,7 @@ class RichTextWidget extends InteractiveComponent {
           } else {
             stackStringLocal5 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(integerArgument2).append(',').append(integerArgument3).append(',').append(integerArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(integerArgument2).append(',').append(integerArgument3).append(',').append(integerArgument4).append(')').toString());
         }
     }
 
@@ -138,7 +138,7 @@ class RichTextWidget extends InteractiveComponent {
           } else {
             stackStringLocal9 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(integerArgument2).append(',').append(integerArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(integerArgument2).append(',').append(integerArgument3).append(')').toString());
         }
     }
 
@@ -167,7 +167,7 @@ class RichTextWidget extends InteractiveComponent {
 
     final static SceneWidget computeSceneWidget1365(byte byteArgument1) {
         int integerLocal1 = 48 / ((64 - byteArgument1) / 52);
-        return MixedSupport103.computeSceneWidget1284(5);
+        return AlternateUsernameLoginCredentials.computeSceneWidget1284(5);
     }
 
     final static void performAction1359(float floatArgument1, int integerArgument2, String stringArgument3) {
@@ -176,7 +176,7 @@ class RichTextWidget extends InteractiveComponent {
           LoginPanel.stringState0227 = stringArgument3;
           int integerLocal1 = 79 / ((-18 - integerArgument2) / 58);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "qi.O(" + floatArgument1 + ',' + integerArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "qi.O(" + floatArgument1 + ',' + integerArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -239,7 +239,7 @@ class RichTextWidget extends InteractiveComponent {
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
         }
     }
 
@@ -338,7 +338,7 @@ class RichTextWidget extends InteractiveComponent {
         try {
           this.callbackContract004State0006 = callbackContract004Argument2;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "qi.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (callbackContract004Argument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "qi.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (callbackContract004Argument2 != null ? "{...}" : "null") + ')');
         }
     }
 

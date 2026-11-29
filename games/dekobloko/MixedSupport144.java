@@ -27,7 +27,7 @@ final class MixedSupport144 extends HashNode {
           this.integerState0921 = integerArgument7;
           this.integerState0925 = integerArgument5;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "wc.D(" + byteArgument1 + ',' + integerArgument2 + ',' + (integerArrayArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ',' + integerArgument7 + ',' + integerArgument8 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "wc.D(" + byteArgument1 + ',' + integerArgument2 + ',' + (integerArrayArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ',' + integerArgument7 + ',' + integerArgument8 + ')');
         }
     }
 
@@ -76,7 +76,7 @@ final class MixedSupport144 extends HashNode {
           } else {
             stackStringLocal8 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(',').append(integerArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(',').append(integerArgument3).append(')').toString());
         }
     }
 
@@ -130,7 +130,7 @@ final class MixedSupport144 extends HashNode {
         } catch (java.lang.RuntimeException caughtParameterLocal12) {
           caughtExceptionLocal10 = caughtParameterLocal12;
           runtimeExceptionLocal11 = caughtExceptionLocal10;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal11), "wc.C(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal11), "wc.C(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ')');
         }
     }
 

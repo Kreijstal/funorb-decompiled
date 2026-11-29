@@ -38,17 +38,17 @@ final class MixedSupport023 {
           if (!MixedSupport017.booleanState0020) {
             return false;
           }
-          if (MixedSupport103.integerState0596 == 2 &&
+          if (AlternateUsernameLoginCredentials.integerState0596 == 2 &&
             !InputAdapter003.computeBoolean1490(MixedSupport034.stringState0164, integerArgument3 ^ 6671, MixedSupport077.longState0029)) {
             return false;
           }
-          if (MixedSupport103.integerState0596 != 2 &&
+          if (AlternateUsernameLoginCredentials.integerState0596 != 2 &&
             integerLocal1 != 0) {
             return false;
           }
           if (MixedSupport139.computeBoolean1724((byte) 70)) {
             String stringLocal2 = (String) null;
-            UiComponent.performAction0208(integerArgument2, (byte) -85, MixedSupport103.integerState0596, MixedSupport034.stringState0164, MixedSupport016.integerState0102, (String) null);
+            UiComponent.performAction0208(integerArgument2, (byte) -85, AlternateUsernameLoginCredentials.integerState0596, MixedSupport034.stringState0164, MixedSupport016.integerState0102, (String) null);
           }
           return true;
         }
@@ -60,23 +60,23 @@ final class MixedSupport023 {
         boolean stackBooleanLocal2 = false;
         boolean stackBooleanLocal3 = false;
         if (StandardContentDialog.computeBoolean1242(-30146) && (AccountRegistrationPanel.computeBoolean1586((byte) 38, MixedSupport063.integerArrayState0111) ||
-          MixedSupport048.mixedSupport072State0001 != null ||
+          LoginCredentialKind.mixedSupport072State0001 != null ||
           !(DropTargetWidgetContainer.integerState0319 <= 0))) {
           DebouncedFieldValidator.booleanState0006 = true;
           stackBooleanLocal1 = true;
           stackBooleanLocal2 = !(DropTargetWidgetContainer.integerState0319 <= 0);
-          stackBooleanLocal3 = (null != MixedSupport048.mixedSupport072State0001);
+          stackBooleanLocal3 = (null != LoginCredentialKind.mixedSupport072State0001);
           MixedSupport097.renderingSupport007State0007 = PcmPlayerService.computeRenderingSupport0071410(stackBooleanLocal1, stackBooleanLocal2, stackBooleanLocal3, (byte) -61, booleanArgument1);
           return;
         }
         DebouncedFieldValidator.booleanState0006 = false;
-        MixedSupport090.booleanState0124 = false;
+        EmailLoginCredentials.booleanState0124 = false;
         if (AccountRegistrationPanel.computeBoolean1586((byte) 64, MixedSupport063.integerArrayState0111)) {
           BucketBoard.booleanState0109 = true;
         }
         if (RenderingSupport003.booleanState0056) {
           RenderingSupport003.booleanState0056 = false;
-          MixedSupport043.booleanState0048 = true;
+          LoginCredentialPayload.booleanState0048 = true;
         }
         if (NetworkSupport004.booleanState0065) {
           SceneWidgetPart007.booleanState0114 = true;
@@ -121,7 +121,7 @@ final class MixedSupport023 {
           } else {
             stackStringLocal6 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(byteArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(byteArgument2).append(')').toString());
         }
     }
 
@@ -198,7 +198,7 @@ final class MixedSupport023 {
         } catch (java.lang.RuntimeException caughtParameterLocal18) {
           caughtExceptionLocal1 = caughtParameterLocal18;
           runtimeExceptionLocal4 = caughtExceptionLocal1;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal4), "dc.D(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal4), "dc.D(" + integerArgument1 + ')');
         }
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport103 extends GameDomainSupport006 {
+final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
     static String stringState0436;
     static String stringState0437;
     static int integerState0595;
@@ -34,7 +34,7 @@ final class MixedSupport103 extends GameDomainSupport006 {
           cipherPacketBufferLocal2.writeLengthByte(cipherPacketBufferLocal2.position - integerLocal4, true);
           return;
         }
-        MixedSupport103.performAction1285(-25);
+        AlternateUsernameLoginCredentials.performAction1285(-25);
         integerLocal3 = (MixedSupport016.sceneWidgetPart013State0001.integerState0845 << 6) + MixedSupport016.sceneWidgetPart013State0001.integerState0842;
         cipherPacketBufferLocal2.writeByte(true, integerLocal3);
         cipherPacketBufferLocal2.writeBytes(false, MixedSupport016.sceneWidgetPart013State0001.byteArrayState0032.length, MixedSupport016.sceneWidgetPart013State0001.byteArrayState0032, 0);
@@ -50,7 +50,7 @@ final class MixedSupport103 extends GameDomainSupport006 {
           sceneWidgetPart009ArrayArrayState0001 = (IconLabelWidget[][]) null;
           return;
         }
-        MixedSupport103.performAction1283(99, -109);
+        AlternateUsernameLoginCredentials.performAction1283(99, -109);
         stringState0437 = null;
         rawSoundState0018 = null;
         floatArrayState0002 = null;
@@ -58,13 +58,13 @@ final class MixedSupport103 extends GameDomainSupport006 {
         sceneWidgetPart009ArrayArrayState0001 = (IconLabelWidget[][]) null;
     }
 
-    MixedSupport103(long longArgument1, String stringArgument2) {
+    AlternateUsernameLoginCredentials(long longArgument1, String stringArgument2) {
         super(longArgument1, stringArgument2);
     }
 
-    final MixedSupport048 computeMixedSupport0480543(int integerArgument1) {
+    final LoginCredentialKind getLoginCredentialKind(int integerArgument1) {
         if (integerArgument1 != 18) {
-          return (MixedSupport048) null;
+          return (LoginCredentialKind) null;
         }
         return MixedSupport047.mixedSupport048State0001;
     }

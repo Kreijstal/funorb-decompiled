@@ -21,7 +21,7 @@ abstract class FunOrbClient extends GameApplet {
             this.longState0002 = -10L;
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "bd.GA(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "bd.GA(" + byteArgument1 + ')');
         }
     }
 
@@ -32,7 +32,7 @@ abstract class FunOrbClient extends GameApplet {
             this.readSessionCookieUpdate(-42);
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "bd.EA(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "bd.EA(" + integerArgument1 + ')');
         }
     }
 
@@ -63,7 +63,7 @@ abstract class FunOrbClient extends GameApplet {
               throw new IllegalStateException();
             }
             if (integerLocal7 == 1) {
-              integerLocal8 = NetworkSupport012.computeInteger1536(RenderingSupport003.computeLoginCredentials0573((byte) -89), MixedSupport090.computeLoginCredentials1145((byte) -117), 125);
+              integerLocal8 = NetworkSupport012.computeInteger1536(RenderingSupport003.computeLoginCredentials0573((byte) -89), EmailLoginCredentials.computeLoginCredentials1145((byte) -117), 125);
               if (-1 != integerLocal8) {
                 BirthDateValidator.performAction1353(EditableTextField.stringState0483, StandardContentDialog.stringArrayState0030, integerLocal8, -677);
                 EditableTextField.stringState0483 = null;
@@ -179,7 +179,7 @@ abstract class FunOrbClient extends GameApplet {
           } catch (java.lang.RuntimeException caughtParameterLocal19) {
             caughtExceptionLocal4 = caughtParameterLocal19;
             runtimeExceptionLocal6 = (RuntimeException) (Object) caughtExceptionLocal4;
-            throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal6), "bd.HA(" + booleanArgument1 + ',' + integerArgument2 + ',' + booleanArgument3 + ')');
+            throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal6), "bd.HA(" + booleanArgument1 + ',' + integerArgument2 + ',' + booleanArgument3 + ')');
           }
         } catch (RuntimeException | Error uncheckedExceptionLocal20) {
           throw uncheckedExceptionLocal20;
@@ -202,7 +202,7 @@ abstract class FunOrbClient extends GameApplet {
         } catch (java.lang.RuntimeException caughtParameterLocal4) {
           caughtExceptionLocal2 = caughtParameterLocal4;
           runtimeExceptionLocal3 = caughtExceptionLocal2;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal3), "bd.QA(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal3), "bd.QA(" + integerArgument1 + ')');
         }
     }
 
@@ -239,7 +239,7 @@ abstract class FunOrbClient extends GameApplet {
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal5 = caughtParameterLocal7;
           runtimeExceptionLocal6 = caughtExceptionLocal5;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal6), "bd.MA(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal6), "bd.MA(" + integerArgument1 + ')');
         }
     }
 
@@ -252,7 +252,7 @@ abstract class FunOrbClient extends GameApplet {
             this.integerState0056 = -26;
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "bd.KA(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "bd.KA(" + byteArgument1 + ')');
         }
     }
 
@@ -299,7 +299,7 @@ abstract class FunOrbClient extends GameApplet {
               !(integerLocal10 >= Js5ArchiveManager.computeInteger1099((byte) -40))) {
               this.booleanState0009 = false;
               NodeHashTable.performAction1498(79);
-              MixedSupport048.performAction0583(false);
+              LoginCredentialKind.performAction0583(false);
               ArchiveNetworkClient.performAction0345(MixedSupport007.stringState0035, integerArgument2 ^ -11, 2);
               EmailValidationError.clearStaticReferences((byte) 84);
               ArchiveProvider.booleanState0126 = true;
@@ -344,7 +344,7 @@ abstract class FunOrbClient extends GameApplet {
               }
             } else {
               if (MixedSupport052.integerState0269 >= 10) {
-                MixedSupport048.performAction0583(false);
+                LoginCredentialKind.performAction0583(false);
                 if (SceneWidgetPart010.integerState0722 == 3) {
                   ArchiveNetworkClient.performAction0345(MixedSupport058.stringState0249, 0, 256);
                 } else {
@@ -453,15 +453,15 @@ abstract class FunOrbClient extends GameApplet {
           }
           if (~ContentTransitionDialog.integerState0091 == integerArgument2) {
             if (0 != AgeValidator.integerState0360) {
-              GameDomainSupport006.resourceArchiveState0027 = VertexMesh.computeResourceArchive1719(MixedSupport049.integerState0262, 112);
+              UsernameLoginCredentials.resourceArchiveState0027 = VertexMesh.computeResourceArchive1719(MixedSupport049.integerState0262, 112);
             }
             ContentTransitionDialog.integerState0091 = 11;
           }
           boolean frameRemainderLocal17 = true;
           if (ContentTransitionDialog.integerState0091 == 11) {
-            if (null != GameDomainSupport006.resourceArchiveState0027 && (!GameDomainSupport006.resourceArchiveState0027.ensureIndexLoaded((byte) 121) ||
-              !GameDomainSupport006.resourceArchiveState0027.tryLoadAllGroups(false))) {
-              RichTextWidget.performAction1359(0.0f, -78, ArchiveIndex.computeString0045(GameDomainSupport006.resourceArchiveState0027, MixedSupport037.stringState0174, true, MixedSupport028.stringState0137));
+            if (null != UsernameLoginCredentials.resourceArchiveState0027 && (!UsernameLoginCredentials.resourceArchiveState0027.ensureIndexLoaded((byte) 121) ||
+              !UsernameLoginCredentials.resourceArchiveState0027.tryLoadAllGroups(false))) {
+              RichTextWidget.performAction1359(0.0f, -78, ArchiveIndex.computeString0045(UsernameLoginCredentials.resourceArchiveState0027, MixedSupport037.stringState0174, true, MixedSupport028.stringState0137));
               frameRemainderLocal17 = false;
             }
             else {
@@ -497,7 +497,7 @@ abstract class FunOrbClient extends GameApplet {
         } catch (java.lang.RuntimeException caughtParameterLocal18) {
           caughtExceptionLocal9 = caughtParameterLocal18;
           runtimeExceptionLocal11 = caughtExceptionLocal9;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal11), "bd.RA(" + booleanArgument1 + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal11), "bd.RA(" + booleanArgument1 + ',' + integerArgument2 + ')');
         }
     }
 
@@ -514,7 +514,7 @@ abstract class FunOrbClient extends GameApplet {
         } catch (java.lang.RuntimeException caughtParameterLocal4) {
           caughtExceptionLocal3 = caughtParameterLocal4;
           runtimeExceptionLocal1 = caughtExceptionLocal3;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal1), "bd.NA(" + booleanArgument1 + ',' + byteArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal1), "bd.NA(" + booleanArgument1 + ',' + byteArgument2 + ')');
         }
     }
 
@@ -603,7 +603,7 @@ abstract class FunOrbClient extends GameApplet {
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal3 = caughtParameterLocal8;
           runtimeExceptionLocal5 = caughtExceptionLocal3;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal5), "bd.W(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal5), "bd.W(" + byteArgument1 + ')');
         }
     }
 
@@ -614,7 +614,7 @@ abstract class FunOrbClient extends GameApplet {
             this.integerState0059 = 127;
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "bd.AA(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "bd.AA(" + byteArgument1 + ')');
         }
     }
 
@@ -640,7 +640,7 @@ abstract class FunOrbClient extends GameApplet {
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
         }
     }
 
@@ -657,7 +657,7 @@ abstract class FunOrbClient extends GameApplet {
           PasswordValidator.booleanArrayState0010[18] = true;
           PasswordValidator.booleanArrayState0010[3] = true;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "bd.SA(" + integerArgument1 + ',' + booleanArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "bd.SA(" + integerArgument1 + ',' + booleanArgument2 + ')');
         }
     }
 
@@ -694,7 +694,7 @@ abstract class FunOrbClient extends GameApplet {
             if (!GzipDecompressor.booleanState0102) {
               this.showErrorPage(true, "reconnect");
             }
-            MixedSupport048.performAction0583(false);
+            LoginCredentialKind.performAction0583(false);
             ArchiveNetworkClient.performAction0345(EditableTextField.stringState0483, integerArgument1 ^ integerArgument1, integerLocal8);
             ArchiveProvider.booleanState0126 = true;
             PlayerBoardUpdateQueue.longState0026 = 15000L + MixedSupport062.correctedCurrentTimeMillis(4);
@@ -710,7 +710,7 @@ abstract class FunOrbClient extends GameApplet {
         } catch (java.lang.RuntimeException caughtParameterLocal10) {
           caughtExceptionLocal7 = caughtParameterLocal10;
           runtimeExceptionLocal9 = caughtExceptionLocal7;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal9), "bd.PA(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal9), "bd.PA(" + integerArgument1 + ')');
         }
     }
 
@@ -721,7 +721,7 @@ abstract class FunOrbClient extends GameApplet {
         try {
           MixedSupport131.longState0051 = 1000000000L / (long)integerArgument1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "bd.CA(" + integerArgument1 + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "bd.CA(" + integerArgument1 + ',' + integerArgument2 + ')');
         }
     }
 
@@ -749,7 +749,7 @@ abstract class FunOrbClient extends GameApplet {
           this.initializePacketLengths(true);
           AsyncUrlDownload.performAction1170((byte) 13);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "bd.TA(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ',' + integerArgument7 + ',' + booleanArgument8 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "bd.TA(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ',' + integerArgument7 + ',' + booleanArgument8 + ')');
         }
     }
 
@@ -760,7 +760,7 @@ abstract class FunOrbClient extends GameApplet {
             this.integerState0060 = 49;
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "bd.IA(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "bd.IA(" + integerArgument1 + ')');
         }
     }
 
@@ -794,7 +794,7 @@ abstract class FunOrbClient extends GameApplet {
         } catch (java.lang.RuntimeException caughtParameterLocal3) {
           caughtExceptionLocal1 = caughtParameterLocal3;
           runtimeExceptionLocal2 = caughtExceptionLocal1;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal2), "bd.JA(" + booleanArgument1 + ',' + booleanArgument2 + ',' + booleanArgument3 + ',' + booleanArgument4 + ',' + booleanArgument5 + ',' + booleanArgument6 + ',' + booleanArgument7 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal2), "bd.JA(" + booleanArgument1 + ',' + booleanArgument2 + ',' + booleanArgument3 + ',' + booleanArgument4 + ',' + booleanArgument5 + ',' + booleanArgument6 + ',' + booleanArgument7 + ')');
         }
     }
 
@@ -882,7 +882,7 @@ abstract class FunOrbClient extends GameApplet {
           } else {
             stackStringLocal11 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal9), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal9), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(')').toString());
         }
     }
 
@@ -896,7 +896,7 @@ abstract class FunOrbClient extends GameApplet {
         } catch (java.lang.RuntimeException caughtParameterLocal4) {
           caughtExceptionLocal1 = caughtParameterLocal4;
           runtimeExceptionLocal3 = caughtExceptionLocal1;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal3), "bd.OA(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal3), "bd.OA(" + byteArgument1 + ')');
         }
     }
 
@@ -922,7 +922,7 @@ abstract class FunOrbClient extends GameApplet {
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
           caughtExceptionLocal4 = caughtParameterLocal9;
           runtimeExceptionLocal5 = caughtExceptionLocal4;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal5), "bd.FA(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal5), "bd.FA(" + integerArgument1 + ')');
         }
     }
 
@@ -933,7 +933,7 @@ abstract class FunOrbClient extends GameApplet {
         try {
           PasswordValidator.booleanArrayState0010[2] = true;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "bd.DA(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "bd.DA(" + integerArgument1 + ')');
         }
     }
 
@@ -976,7 +976,7 @@ abstract class FunOrbClient extends GameApplet {
         } catch (java.lang.RuntimeException caughtParameterLocal5) {
           caughtExceptionLocal4 = caughtParameterLocal5;
           runtimeExceptionLocal2 = caughtExceptionLocal4;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal2), "bd.BA(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal2), "bd.BA(" + byteArgument1 + ')');
         }
     }
 
@@ -1002,7 +1002,7 @@ abstract class FunOrbClient extends GameApplet {
           ByteStorage.integerArrayState0158[10] = -1;
           ByteStorage.integerArrayState0158[16] = -1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "bd.LA(" + booleanArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "bd.LA(" + booleanArgument1 + ')');
         }
     }
 

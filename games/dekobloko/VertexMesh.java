@@ -167,7 +167,7 @@ final class VertexMesh {
         int integerLocal36;
         integerLocal29 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          BirthDateValidator.performAction1350(DelayedOutboundPacket.integerState0064, 109);
+          BirthDateValidator.performAction1350(DelayedInboundPacket.integerState0064, 109);
           if (ValidationStatusIcon.sceneWidgetPart013State0002 != null) {
             MixedSupport039.sceneWidgetState0030.integerState0915 = 0;
             sceneWidgetLocal31 = MixedSupport039.sceneWidgetState0030;
@@ -217,7 +217,7 @@ final class VertexMesh {
               ComponentDecorator.sceneWidgetState0078.booleanState0212 = false;
               MixedSupport020.sceneWidgetState0012.stringState0598 = CacheWorkQueue.stringState0263;
               if (integerLocal22 == 0) {
-                stackStringLocal7 = GameDomainSupport006.stringState0626;
+                stackStringLocal7 = UsernameLoginCredentials.stringState0626;
               } else {
                 stackStringLocal7 = MixedSupport052.stringState0218;
               }
@@ -338,7 +338,7 @@ final class VertexMesh {
         } catch (java.lang.RuntimeException caughtParameterLocal37) {
           caughtExceptionLocal17 = caughtParameterLocal37;
           runtimeExceptionLocal18 = caughtExceptionLocal17;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal18), "vg.A(" + integerArgument1 + ',' + booleanArgument2 + ',' + booleanArgument3 + ',' + integerArgument4 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal18), "vg.A(" + integerArgument1 + ',' + booleanArgument2 + ',' + booleanArgument3 + ',' + integerArgument4 + ')');
         }
     }
 

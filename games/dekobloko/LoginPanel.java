@@ -181,7 +181,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
           } else {
             stackStringLocal15 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal11), ((StringBuilder) (Object) stackStringBuilderLocal14).append(stackStringLocal15).append(',').append(booleanArgument3).append(',').append(booleanArgument4).append(',').append(booleanArgument5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal11), ((StringBuilder) (Object) stackStringBuilderLocal14).append(stackStringLocal15).append(',').append(booleanArgument3).append(',').append(booleanArgument4).append(',').append(booleanArgument5).append(')').toString());
         }
     }
 
@@ -212,7 +212,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
           } else {
             stackStringLocal3 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(')').toString());
         }
     }
 
@@ -274,7 +274,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
           } else {
             stackStringLocal12 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal8), ((StringBuilder) (Object) stackStringBuilderLocal11).append(stackStringLocal12).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal8), ((StringBuilder) (Object) stackStringBuilderLocal11).append(stackStringLocal12).append(')').toString());
         }
     }
 
@@ -399,7 +399,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
               if (sceneWidgetPart014Local14.integerState0891 != 0) {
                 MixedSupport117.performAction1526(sceneWidgetPart014Local14.stringState0603, (int[]) null, 112, RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetPart008State0005, sceneWidgetPart014Local14, sceneWidgetPart014Local14.stringState0606, 0L, -1, -1);
                 mixedSupport099Local24 = SceneWidget.mixedSupport099State0001;
-                stringLocal20 = GameDomainSupport006.stringState0630;
+                stringLocal20 = UsernameLoginCredentials.stringState0630;
                 mixedSupport099Local24.sceneWidgetPart002State0002.performAction0560(stringLocal20, 7, 72);
                 mixedSupport099Local25 = SceneWidget.mixedSupport099State0001;
                 integerLocal21 = integerState0276;
@@ -424,7 +424,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
         } catch (java.lang.RuntimeException caughtParameterLocal26) {
           caughtExceptionLocal9 = caughtParameterLocal26;
           runtimeExceptionLocal11 = caughtExceptionLocal9;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal11), "he.M(" + booleanArgument1 + ',' + booleanArgument2 + ',' + integerArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal11), "he.M(" + booleanArgument1 + ',' + booleanArgument2 + ',' + integerArgument3 + ')');
         }
     }
 
@@ -461,7 +461,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal7 = caughtParameterLocal8;
           runtimeExceptionLocal3 = caughtExceptionLocal7;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal3), "he.B(" + integerArgument1 + ',' + characterArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal3), "he.B(" + integerArgument1 + ',' + characterArgument2 + ')');
         }
     }
 
@@ -498,7 +498,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
           } else {
             stackStringLocal8 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(')').toString());
         }
     }
 
@@ -514,7 +514,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
           }
           this.uiComponentPart028State0002.clearText(0);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "he.G(" + (stringArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "he.G(" + (stringArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
         }
     }
 
@@ -551,7 +551,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
           } else {
             stackStringLocal7 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(',').append(characterArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(',').append(characterArgument4).append(')').toString());
         }
     }
 
@@ -561,7 +561,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
             this.booleanState0068 = true;
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "he.N(" + integerArgument1 + ',' + (uiComponentPart028Argument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "he.N(" + integerArgument1 + ',' + (uiComponentPart028Argument2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -628,7 +628,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(integerArgument4).append(',').append(integerArgument5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(integerArgument4).append(',').append(integerArgument5).append(')').toString());
         }
     }
 

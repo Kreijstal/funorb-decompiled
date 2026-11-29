@@ -42,7 +42,7 @@ final class StartupArchiveLoadQueue {
           this.integerState0098 = this.integerState0098 + 1;
           this.gameDomainSupport005ArrayState0001[integerLocal4] = gameDomainSupport005Local2;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "cb.C(" + (stringArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + (stringArgument4 != null ? "{...}" : "null") + ',' + integerArgument5 + ',' + (resourceArchiveArgument6 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "cb.C(" + (stringArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + (stringArgument4 != null ? "{...}" : "null") + ',' + integerArgument5 + ',' + (resourceArchiveArgument6 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -144,7 +144,7 @@ final class StartupArchiveLoadQueue {
           } else {
             stackStringLocal5 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(integerArgument2).append(',').append(integerArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(integerArgument2).append(',').append(integerArgument3).append(')').toString());
         }
     }
 
@@ -153,7 +153,7 @@ final class StartupArchiveLoadQueue {
           int integerLocal1 = -19 / ((byteArgument4 - 43) / 42);
           this.enqueueArchiveLoad(stringArgument1, 2, stringArgument3, stringArgument5, -1, resourceArchiveArgument2);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "cb.F(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (resourceArchiveArgument2 != null ? "{...}" : "null") + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + byteArgument4 + ',' + (stringArgument5 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "cb.F(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (resourceArchiveArgument2 != null ? "{...}" : "null") + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + byteArgument4 + ',' + (stringArgument5 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -204,7 +204,7 @@ final class StartupArchiveLoadQueue {
             null == ValidationStatusIcon.sceneWidgetPart013State0002) {
             if (!PacketBuffer.booleanState0228) {
               mixedSupport099Local17 = SceneWidget.mixedSupport099State0001;
-              stringLocal18 = GameDomainSupport006.stringState0629;
+              stringLocal18 = UsernameLoginCredentials.stringState0629;
               mixedSupport099Local17.sceneWidgetPart002State0002.performAction0560(stringLocal18, 14, -61);
             }
             mixedSupport099Local19 = SceneWidget.mixedSupport099State0001;
@@ -217,7 +217,7 @@ final class StartupArchiveLoadQueue {
             mixedSupport056Argument1.integerState0287 == MixedSupport016.sceneWidgetPart013State0001.getRoomId(125)) {
             if (!PacketBuffer.booleanState0228) {
               mixedSupport099Local21 = SceneWidget.mixedSupport099State0001;
-              stringLocal22 = MixedSupport090.stringState0376;
+              stringLocal22 = EmailLoginCredentials.stringState0376;
               mixedSupport099Local21.sceneWidgetPart002State0002.performAction0560(stringLocal22, 14, 121);
             }
             mixedSupport099Local23 = SceneWidget.mixedSupport099State0001;
@@ -244,7 +244,7 @@ final class StartupArchiveLoadQueue {
           } else {
             stackStringLocal12 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal10), ((StringBuilder) (Object) stackStringBuilderLocal11).append(stackStringLocal12).append(',').append(booleanArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal10), ((StringBuilder) (Object) stackStringBuilderLocal11).append(stackStringLocal12).append(',').append(booleanArgument2).append(')').toString());
         }
     }
 
@@ -253,7 +253,7 @@ final class StartupArchiveLoadQueue {
           this.enqueueArchiveLoad((String) null, 2, stringArgument4, stringArgument1, -1, resourceArchiveArgument3);
           int integerLocal1 = 73 / ((6 - byteArgument2) / 37);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "cb.B(" + (stringArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ',' + (resourceArchiveArgument3 != null ? "{...}" : "null") + ',' + (stringArgument4 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "cb.B(" + (stringArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ',' + (resourceArchiveArgument3 != null ? "{...}" : "null") + ',' + (stringArgument4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -318,7 +318,7 @@ final class StartupArchiveLoadQueue {
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(integerArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(integerArgument3).append(')').toString());
         }
     }
 
@@ -335,11 +335,11 @@ final class StartupArchiveLoadQueue {
         MixedSupport056 mixedSupport056Local5;
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (MixedSupport049.integerState0264 < 0) {
-          DelayedOutboundPacket.integerState0065 = DelayedOutboundPacket.integerState0065 - (MixedSupport049.integerState0264 >> 1);
+          DelayedInboundPacket.integerState0065 = DelayedInboundPacket.integerState0065 - (MixedSupport049.integerState0264 >> 1);
         } else {
-          DelayedOutboundPacket.integerState0065 = DelayedOutboundPacket.integerState0065 + (-MixedSupport049.integerState0264 >> 1);
+          DelayedInboundPacket.integerState0065 = DelayedInboundPacket.integerState0065 + (-MixedSupport049.integerState0264 >> 1);
         }
-        MixedSupport049.integerState0264 = MixedSupport049.integerState0264 + DelayedOutboundPacket.integerState0065;
+        MixedSupport049.integerState0264 = MixedSupport049.integerState0264 + DelayedInboundPacket.integerState0065;
         if (0 > MixedSupport049.integerState0264) {
           MixedSupport049.integerState0264 = MixedSupport049.integerState0264 - (MixedSupport049.integerState0264 >> 4);
           if (0 <= TextLineMetrics.integerState0534) {
@@ -445,7 +445,7 @@ final class StartupArchiveLoadQueue {
           } else {
             stackStringLocal6 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(')').toString());
         }
     }
 

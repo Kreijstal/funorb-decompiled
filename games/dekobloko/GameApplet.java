@@ -38,7 +38,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
         }
     }
 
@@ -90,7 +90,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackStringLocal11 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(',').append(byteArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(',').append(byteArgument4).append(')').toString());
         }
     }
 
@@ -125,7 +125,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackStringLocal7 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(')').toString());
         }
     }
 
@@ -150,7 +150,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
           caughtExceptionLocal5 = caughtParameterLocal6;
           runtimeExceptionLocal1 = caughtExceptionLocal5;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal1), "hn.getAppletContext()");
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal1), "hn.getAppletContext()");
         }
     }
 
@@ -181,7 +181,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               LabeledWidgetContainer.integerState0133 = integerArgument6;
               ArrayWidgetContainer.integerState0551 = integerArgument6;
               IconLabelWidget.integerState0648 = 0;
-              MixedSupport090.integerState0548 = integerArgument5;
+              EmailLoginCredentials.integerState0548 = integerArgument5;
               GzipDecompressor.integerState0436 = integerArgument5;
               MixedSupport119.gameAppletState0001 = this;
               SceneWidgetPart014.integerState0919 = integerArgument7;
@@ -216,7 +216,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } else {
               stackStringLocal6 = "{...}";
             }
-            throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(integerArgument2).append(',').append(integerArgument3).append(',').append(booleanArgument4).append(',').append(integerArgument5).append(',').append(integerArgument6).append(',').append(integerArgument7).append(')').toString());
+            throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(integerArgument2).append(',').append(integerArgument3).append(',').append(booleanArgument4).append(',').append(integerArgument5).append(',').append(integerArgument6).append(',').append(integerArgument7).append(')').toString());
           }
         } catch (RuntimeException | Error uncheckedExceptionLocal12) {
           throw uncheckedExceptionLocal12;
@@ -248,7 +248,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
         }
     }
 
@@ -271,7 +271,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException caughtParameterLocal3) {
           caughtExceptionLocal2 = caughtParameterLocal3;
           runtimeException = caughtExceptionLocal2;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "hn.destroy()");
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "hn.destroy()");
         }
     }
 
@@ -301,7 +301,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (integerLocal1 > 50) {
             MixedSupport016.booleanState0016 = true;
             ContextualClientException.integerState0339 = ContextualClientException.integerState0339 - 50;
-            GameDomainSupport004.canvasState0001.setSize(LabeledWidgetContainer.integerState0133, MixedSupport090.integerState0548);
+            GameDomainSupport004.canvasState0001.setSize(LabeledWidgetContainer.integerState0133, EmailLoginCredentials.integerState0548);
             GameDomainSupport004.canvasState0001.setVisible(true);
             boolean sharedTailLocal8 = (null != MixedSupport054.frameState0001 &&
               NetworkSupport009.frameState0002 == null);
@@ -319,7 +319,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
           caughtExceptionLocal5 = caughtParameterLocal9;
           runtimeExceptionLocal6 = caughtExceptionLocal5;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal6), "hn.H(" + booleanArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal6), "hn.H(" + booleanArgument1 + ')');
         }
     }
 
@@ -364,7 +364,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           ((java.awt.Container) (objectLocal2)).setLayout((java.awt.LayoutManager) null);
           GameDomainSupport004.canvasState0001 = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (objectLocal2)).add((java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
-          GameDomainSupport004.canvasState0001.setSize(LabeledWidgetContainer.integerState0133, MixedSupport090.integerState0548);
+          GameDomainSupport004.canvasState0001.setSize(LabeledWidgetContainer.integerState0133, EmailLoginCredentials.integerState0548);
           GameDomainSupport004.canvasState0001.setVisible(true);
           if (MixedSupport054.frameState0001 == objectLocal2) {
             insetsLocal3 = MixedSupport054.frameState0001.getInsets();
@@ -386,7 +386,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal5 = caughtParameterLocal8;
           runtimeExceptionLocal6 = caughtExceptionLocal5;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal6), "hn.K(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal6), "hn.K(" + byteArgument1 + ')');
         }
     }
 
@@ -446,7 +446,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException caughtParameterLocal11) {
           caughtExceptionLocal6 = caughtParameterLocal11;
           runtimeException = (RuntimeException) (Object) caughtExceptionLocal6;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "hn.C(" + booleanArgument1 + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "hn.C(" + booleanArgument1 + ',' + integerArgument2 + ')');
         }
     }
 
@@ -463,7 +463,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           MixedSupport073.longState0025 = 0L;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "hn.start()");
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "hn.start()");
         }
     }
 
@@ -508,7 +508,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } else {
               stackStringLocal3 = "{...}";
             }
-            throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(')').toString());
+            throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(')').toString());
           }
         } catch (RuntimeException | Error uncheckedExceptionLocal11) {
           throw uncheckedExceptionLocal11;
@@ -536,7 +536,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
         }
     }
 
@@ -565,7 +565,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal5 = caughtParameterLocal7;
           runtimeException = (RuntimeException) (Object) caughtExceptionLocal5;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "hn.N(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "hn.N(" + integerArgument1 + ')');
         }
     }
 
@@ -686,7 +686,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 NodeHashTable.recordMaximumHeapMegabytes(1);
                 this.performAction0680((byte) 125);
-                CachedArchiveSource.framebufferState0001 = ArchiveRequestManager.computeFramebuffer0466(MixedSupport090.integerState0548, (byte) 120, LabeledWidgetContainer.integerState0133, (java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
+                CachedArchiveSource.framebufferState0001 = ArchiveRequestManager.computeFramebuffer0466(EmailLoginCredentials.integerState0548, (byte) 120, LabeledWidgetContainer.integerState0133, (java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
                 this.initializeGame(false);
                 NodeHashTableIterator.mixedSupport059State0001 = MixedSupport031.computeMixedSupport0590417((byte) 63);
                 do {
@@ -726,7 +726,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } catch (java.lang.RuntimeException caughtParameterLocal22) {
             caughtExceptionLocal5 = caughtParameterLocal22;
             objectLocal6 = (RuntimeException) (Object) caughtExceptionLocal5;
-            throw ClientException.computeDiagnosticSupport0020365((Throwable) (objectLocal6), "hn.run()");
+            throw ClientException.wrapClientException((Throwable) (objectLocal6), "hn.run()");
           }
         } catch (RuntimeException | Error uncheckedExceptionLocal23) {
           throw uncheckedExceptionLocal23;
@@ -756,7 +756,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
         }
     }
 
@@ -769,7 +769,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           renderingSupport009State0002 = null;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "hn.E(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "hn.E(" + integerArgument1 + ')');
         }
     }
 
@@ -822,7 +822,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackStringLocal3 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(')').toString());
         }
     }
 
@@ -836,7 +836,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           MixedSupport073.longState0025 = MixedSupport062.correctedCurrentTimeMillis(4) + 4000L;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "hn.stop()");
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "hn.stop()");
         }
     }
 
@@ -861,7 +861,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
           caughtExceptionLocal5 = caughtParameterLocal6;
           runtimeExceptionLocal1 = caughtExceptionLocal5;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal1), "hn.getDocumentBase()");
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal1), "hn.getDocumentBase()");
         }
     }
 
@@ -890,7 +890,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
         }
     }
 

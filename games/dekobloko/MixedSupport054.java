@@ -22,8 +22,8 @@ final class MixedSupport054 {
             if (0 < GuestPlayConfirmationForm.integerState0437) {
               GuestPlayConfirmationForm.integerState0437 = GuestPlayConfirmationForm.integerState0437 - 1;
             } else {
-              if (DelayedOutboundPacket.integerState0064 > 0) {
-                DelayedOutboundPacket.integerState0064 = DelayedOutboundPacket.integerState0064 - 1;
+              if (DelayedInboundPacket.integerState0064 > 0) {
+                DelayedInboundPacket.integerState0064 = DelayedInboundPacket.integerState0064 - 1;
               } else {
                 if (MixedSupport121.integerState0778 > 0) {
                   MixedSupport121.integerState0778 = MixedSupport121.integerState0778 - 1;
@@ -34,8 +34,8 @@ final class MixedSupport054 {
             if (null == MixedSupport016.sceneWidgetPart013State0001) {
               if (null == ValidationStatusIcon.sceneWidgetPart013State0002) {
                 NanoFrameTimer.booleanState0028 = false;
-                if (DelayedOutboundPacket.integerState0064 > 0) {
-                  DelayedOutboundPacket.integerState0064 = DelayedOutboundPacket.integerState0064 - 1;
+                if (DelayedInboundPacket.integerState0064 > 0) {
+                  DelayedInboundPacket.integerState0064 = DelayedInboundPacket.integerState0064 - 1;
                 } else {
                   if (MixedSupport121.integerState0778 > 0) {
                     MixedSupport121.integerState0778 = MixedSupport121.integerState0778 - 1;
@@ -55,11 +55,11 @@ final class MixedSupport054 {
                   if (MixedSupport121.integerState0778 > 0) {
                     MixedSupport121.integerState0778 = MixedSupport121.integerState0778 - 1;
                   } else {
-                    if (UiComponentPart009.integerState0149 > DelayedOutboundPacket.integerState0064) {
-                      if (0 == DelayedOutboundPacket.integerState0064) {
+                    if (UiComponentPart009.integerState0149 > DelayedInboundPacket.integerState0064) {
+                      if (0 == DelayedInboundPacket.integerState0064) {
                         SceneWidgetPart007.performAction1053(integerArgument2 + 1843, true);
                       }
-                      DelayedOutboundPacket.integerState0064 = DelayedOutboundPacket.integerState0064 + 1;
+                      DelayedInboundPacket.integerState0064 = DelayedInboundPacket.integerState0064 + 1;
                     }
                   }
                 }
@@ -68,8 +68,8 @@ final class MixedSupport054 {
               if (0 < GuestPlayConfirmationForm.integerState0437) {
                 GuestPlayConfirmationForm.integerState0437 = GuestPlayConfirmationForm.integerState0437 - 1;
               } else {
-                if (0 < DelayedOutboundPacket.integerState0064) {
-                  DelayedOutboundPacket.integerState0064 = DelayedOutboundPacket.integerState0064 - 1;
+                if (0 < DelayedInboundPacket.integerState0064) {
+                  DelayedInboundPacket.integerState0064 = DelayedInboundPacket.integerState0064 - 1;
                 } else {
                   if (MixedSupport121.integerState0778 < UiComponentPart009.integerState0149) {
                     if (MixedSupport121.integerState0778 == 0) {
@@ -89,7 +89,7 @@ final class MixedSupport054 {
         } catch (java.lang.RuntimeException caughtParameterLocal4) {
           caughtExceptionLocal1 = caughtParameterLocal4;
           runtimeExceptionLocal2 = caughtExceptionLocal1;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal2), "hg.B(" + booleanArgument1 + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal2), "hg.B(" + booleanArgument1 + ',' + integerArgument2 + ')');
         }
     }
 
@@ -141,7 +141,7 @@ final class MixedSupport054 {
         } catch (java.lang.RuntimeException caughtParameterLocal12) {
           caughtExceptionLocal7 = caughtParameterLocal12;
           runtimeExceptionLocal9 = caughtExceptionLocal7;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal9), "hg.C(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal9), "hg.C(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ')');
         }
     }
 
@@ -155,7 +155,7 @@ final class MixedSupport054 {
           frameState0001 = null;
           rgbSpriteState0019 = null;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "hg.A(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "hg.A(" + byteArgument1 + ')');
         }
     }
 

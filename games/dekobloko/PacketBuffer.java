@@ -50,7 +50,7 @@ class PacketBuffer extends HashNode {
           this.position = this.position + 1;
           this.payload[integerLocal3] = (byte) 0;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "wl.N(" + integerArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "wl.N(" + integerArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -91,7 +91,7 @@ class PacketBuffer extends HashNode {
           } else {
             stackStringLocal5 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(integerArgument2).append(',').append(byteArgument3).append(',').append(integerArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(integerArgument2).append(',').append(byteArgument3).append(',').append(integerArgument4).append(')').toString());
         }
     }
 
@@ -282,7 +282,7 @@ class PacketBuffer extends HashNode {
           } else {
             stackStringLocal5 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(integerArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(integerArgument4).append(')').toString());
         }
     }
 
@@ -352,7 +352,7 @@ class PacketBuffer extends HashNode {
           this.writeShort(-1, byteArrayLocal5.length);
           this.writeBytes(false, byteArrayLocal5.length, byteArrayLocal5, 0);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "wl.T(" + (bigIntegerArgument1 != null ? "{...}" : "null") + ',' + (bigIntegerArgument2 != null ? "{...}" : "null") + ',' + booleanArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "wl.T(" + (bigIntegerArgument1 != null ? "{...}" : "null") + ',' + (bigIntegerArgument2 != null ? "{...}" : "null") + ',' + booleanArgument3 + ')');
         }
     }
 
@@ -452,7 +452,7 @@ class PacketBuffer extends HashNode {
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(')').toString());
         }
     }
 
@@ -573,7 +573,7 @@ class PacketBuffer extends HashNode {
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(booleanArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(booleanArgument2).append(')').toString());
         }
     }
 
@@ -634,7 +634,7 @@ class PacketBuffer extends HashNode {
           this.position = 0;
           this.payload = byteArrayArgument1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "wl.<init>(" + (byteArrayArgument1 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "wl.<init>(" + (byteArrayArgument1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -660,7 +660,7 @@ class PacketBuffer extends HashNode {
           this.position = this.position + 1;
           this.payload[integerLocal4] = (byte) 0;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "wl.G(" + integerArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "wl.G(" + integerArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -725,7 +725,7 @@ class PacketBuffer extends HashNode {
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(integerArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(integerArgument4).append(')').toString());
         }
     }
 

@@ -89,7 +89,7 @@ final class MixedSupport017 {
             stackIntegerLocal5 = integerArgument2 + 1141039778;
             stackBooleanLocal6 = (booleanArgument1) && (!LobbyRoomRow.booleanState0202);
             ((SceneWidget) (Object) stackSceneWidgetLocal4).performAction1767(stackIntegerLocal5, stackBooleanLocal6);
-            if (DelayedOutboundPacket.integerState0064 > integerArgument2) {
+            if (DelayedInboundPacket.integerState0064 > integerArgument2) {
               if (null == LobbyRoomRow.rgbSpriteState0062) {
                 stackSceneWidgetLocal7 = IsaacRandom.sceneWidgetState0023;
                 stackIntegerLocal8 = integerArgument2 ^ 1141039778;
@@ -146,7 +146,7 @@ final class MixedSupport017 {
           stackBooleanLocal36 = (booleanArgument1) && (!LobbyRoomRow.booleanState0202);
           ((SceneWidget) (Object) stackSceneWidgetLocal34).performAction1767(stackIntegerLocal35, stackBooleanLocal36);
         }
-        if (DelayedOutboundPacket.integerState0064 > integerArgument2) {
+        if (DelayedInboundPacket.integerState0064 > integerArgument2) {
           if (null == LobbyRoomRow.rgbSpriteState0062) {
             stackSceneWidgetLocal49 = IsaacRandom.sceneWidgetState0023;
             stackIntegerLocal50 = integerArgument2 ^ 1141039778;

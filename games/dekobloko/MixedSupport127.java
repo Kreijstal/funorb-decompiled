@@ -137,7 +137,7 @@ final class MixedSupport127 {
           }
           if ((frameCompletedLocal29) &&
             (frameCompletedLocal30)) {
-            stackSceneWidgetPart009ArrayArrayLocal1 = MixedSupport103.sceneWidgetPart009ArrayArrayState0001;
+            stackSceneWidgetPart009ArrayArrayLocal1 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001;
             if (integerArgument3 != -1) {
               stackIntegerLocal2 = integerArgument3 + 4;
             } else {
@@ -249,7 +249,7 @@ final class MixedSupport127 {
           } else {
             stackStringLocal9 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(booleanArgument8).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(booleanArgument8).append(')').toString());
         }
     }
 

@@ -63,7 +63,7 @@ final class EmailValidationError {
           } else {
             stackStringLocal8 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(',').append(integerArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackStringLocal8).append(',').append(integerArgument4).append(')').toString());
         }
     }
 
@@ -97,7 +97,7 @@ final class EmailValidationError {
           mixedSupport003Argument1.integerArrayState0005 = new int[]{integerArgument2};
           mixedSupport003Argument1.characterArrayState0002 = new char[]{(char)63};
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "jc.B(" + (mixedSupport003Argument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "jc.B(" + (mixedSupport003Argument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
         }
     }
 
@@ -107,7 +107,7 @@ final class EmailValidationError {
 
     final static void performAction0768(byte byteArgument1) {
         MouseWheelInput.sceneWidgetState0050 = null;
-        DelayedOutboundPacket.sceneWidgetState0004 = null;
+        DelayedInboundPacket.sceneWidgetState0004 = null;
         LobbyRoomRow.sceneWidgetState0139 = null;
         AccountRegistrationPanel.sceneWidgetState0116 = null;
         LoginCredentials.booleanState0085 = true;

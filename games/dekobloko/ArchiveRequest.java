@@ -34,7 +34,7 @@ abstract class ArchiveRequest extends DualNode {
           objectLocal5 = null;
           if (TextHotspotBounds.integerState0585 == 0 &&
             ValidationStatusIcon.sceneWidgetPart013State0002 != null) {
-            objectLocal5 = MixedSupport048.stringState0204;
+            objectLocal5 = LoginCredentialKind.stringState0204;
           }
           if (2 == TextHotspotBounds.integerState0585 &&
             !MixedSupport056.computeBoolean0666((byte) -53)) {
@@ -144,7 +144,7 @@ abstract class ArchiveRequest extends DualNode {
         } catch (java.lang.RuntimeException caughtParameterLocal17) {
           caughtExceptionLocal3 = caughtParameterLocal17;
           objectLocal4 = caughtExceptionLocal3;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) (objectLocal4), "sf.C(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) (objectLocal4), "sf.C(" + integerArgument1 + ')');
         }
     }
 
@@ -164,7 +164,7 @@ abstract class ArchiveRequest extends DualNode {
         } catch (java.lang.RuntimeException caughtParameterLocal3) {
           caughtExceptionLocal1 = caughtParameterLocal3;
           runtimeExceptionLocal2 = caughtExceptionLocal1;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal2), "sf.A(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal2), "sf.A(" + byteArgument1 + ')');
         }
     }
 

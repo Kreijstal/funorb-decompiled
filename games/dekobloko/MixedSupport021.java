@@ -50,7 +50,7 @@ final class MixedSupport021 {
           }
           ThemeTips.integerState0351 = 0;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "d.A(" + booleanArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "d.A(" + booleanArgument1 + ')');
         }
     }
 

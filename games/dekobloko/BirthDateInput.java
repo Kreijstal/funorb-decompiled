@@ -51,7 +51,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           this.inputAdapter002State0001 = inputAdapter002Argument2;
           this.inputAdapter002State0001.uiComponentPart032State0001 = this;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "vb.H(" + byteArgument1 + ',' + (inputAdapter002Argument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "vb.H(" + byteArgument1 + ',' + (inputAdapter002Argument2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -87,7 +87,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           if (!booleanArgument1) {
             stackIntegerLocal3 = MixedSupport121.integerState0778;
           } else {
-            stackIntegerLocal3 = DelayedOutboundPacket.integerState0064;
+            stackIntegerLocal3 = DelayedInboundPacket.integerState0064;
           }
           BirthDateValidator.performAction1350(stackIntegerLocal3, 97);
           PcmResampler.mixedSupport006State0002.performAction0066(-42 + IsaacRandom.sceneWidgetState0023.integerState0915, IsaacRandom.sceneWidgetState0023.integerState0896, 0, integerArgument2 + 117, 0);
@@ -131,10 +131,10 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
                 sceneWidgetLocal24 = MixedSupport132.sceneWidgetArrayState0008[integerLocal1];
                 MixedSupport132.sceneWidgetArrayState0008[integerLocal1].integerState0915 = 0;
                 sceneWidgetLocal24.integerState0896 = 0;
-                for (integerLocal15 = 0; MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1].length > integerLocal15; integerLocal15++) {
-                  if (MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal15] != null) {
-                    sceneWidgetPart009Local17 = MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal15];
-                    MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal15].integerState0915 = 0;
+                for (integerLocal15 = 0; AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1].length > integerLocal15; integerLocal15++) {
+                  if (AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal15] != null) {
+                    sceneWidgetPart009Local17 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal15];
+                    AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal15].integerState0915 = 0;
                     sceneWidgetPart009Local17.integerState0896 = 0;
                   }
                 }
@@ -143,10 +143,10 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
                 sceneWidgetLocal23 = MixedSupport132.sceneWidgetArrayState0008[integerLocal1];
                 MixedSupport132.sceneWidgetArrayState0008[integerLocal1].integerState0915 = 0;
                 sceneWidgetLocal23.integerState0896 = 0;
-                for (integerLocal15 = 0; MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1].length > integerLocal15; integerLocal15++) {
-                  if (MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal15] != null) {
-                    sceneWidgetPart009Local17 = MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal15];
-                    MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal15].integerState0915 = 0;
+                for (integerLocal15 = 0; AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1].length > integerLocal15; integerLocal15++) {
+                  if (AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal15] != null) {
+                    sceneWidgetPart009Local17 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal15];
+                    AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal15].integerState0915 = 0;
                     sceneWidgetPart009Local17.integerState0896 = 0;
                   }
                 }
@@ -169,10 +169,10 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
                   sceneWidgetLocal16 = MixedSupport132.sceneWidgetArrayState0008[integerLocal1];
                   MixedSupport132.sceneWidgetArrayState0008[integerLocal1].integerState0915 = 0;
                   sceneWidgetLocal16.integerState0896 = 0;
-                  for (integerLocal18 = 0; MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1].length > integerLocal18; integerLocal18++) {
-                    if (MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal18] != null) {
-                      sceneWidgetPart009Local20 = MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal18];
-                      MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal18].integerState0915 = 0;
+                  for (integerLocal18 = 0; AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1].length > integerLocal18; integerLocal18++) {
+                    if (AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal18] != null) {
+                      sceneWidgetPart009Local20 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal18];
+                      AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal18].integerState0915 = 0;
                       sceneWidgetPart009Local20.integerState0896 = 0;
                     }
                   }
@@ -180,20 +180,20 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
                   MixedSupport132.sceneWidgetArrayState0008[integerLocal1].performAction1764(103, 0, integerLocal13, integerLocal11, 5);
                   integerLocal15 = 110;
                   if (!booleanArgument1) {
-                    if (MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1][0] != null) {
-                      sceneWidgetPart009Local17 = MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1][0];
-                      MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1][0].integerState0915 = 0;
+                    if (AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][0] != null) {
+                      sceneWidgetPart009Local17 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][0];
+                      AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][0].integerState0915 = 0;
                       sceneWidgetPart009Local17.integerState0896 = 0;
                     }
                   } else {
-                    MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1][0].setBoundsAndLayoutChildren(integerLocal11, 2, integerLocal15, integerLocal13, 38, MixedSupport063.integerState0335, 500);
+                    AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][0].setBoundsAndLayoutChildren(integerLocal11, 2, integerLocal15, integerLocal13, 38, MixedSupport063.integerState0335, 500);
                     integerLocal15 += 40;
                   }
                   integerLocal18 = 2 + (-integerLocal15 - 5) + AsyncUrlDownload.sceneWidgetState0093.integerState0896;
-                  integerLocal19 = MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1].length - 1;
+                  integerLocal19 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1].length - 1;
                   for (integerLocal2 = 0; integerLocal19 > integerLocal2; integerLocal2++) {
                     integerLocal21 = integerLocal18 * integerLocal2 / integerLocal19;
-                    MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal2 + 1].setBoundsAndLayoutChildren(integerLocal11, 2, integerLocal15 + integerLocal21, integerLocal13, -integerLocal21 + ((1 + integerLocal2) * integerLocal18 / integerLocal19 - 2), MixedSupport063.integerState0335, integerArgument2 + 502);
+                    AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal2 + 1].setBoundsAndLayoutChildren(integerLocal11, 2, integerLocal15 + integerLocal21, integerLocal13, -integerLocal21 + ((1 + integerLocal2) * integerLocal18 / integerLocal19 - 2), MixedSupport063.integerState0335, integerArgument2 + 502);
                   }
                   integerLocal13 = integerLocal13 + (2 + integerLocal11);
                 }
@@ -206,12 +206,12 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           MixedSupport020.sceneWidgetState0013.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(1, -20982, 3, MixedSupport020.sceneWidgetState0013.integerState0915, 8421504, 11579568);
           AbstractSprite.sceneWidgetState0039.performAction1764(-10 + MixedSupport020.sceneWidgetState0013.integerState0896, 0, 5, -10 + MixedSupport020.sceneWidgetState0013.integerState0915 - 24 - 2, 5);
           GameSession.sceneWidgetState0099.performAction1764(80, 0, -29 + MixedSupport020.sceneWidgetState0013.integerState0915, 24, (-80 + MixedSupport020.sceneWidgetState0013.integerState0896) / 2);
-          DelayedOutboundPacket.performAction0139((byte) -81);
+          DelayedInboundPacket.performAction0139((byte) -81);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal25) {
           caughtExceptionLocal8 = caughtParameterLocal25;
           runtimeExceptionLocal10 = caughtExceptionLocal8;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal10), "vb.G(" + booleanArgument1 + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal10), "vb.G(" + booleanArgument1 + ',' + integerArgument2 + ')');
         }
     }
 
@@ -248,7 +248,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal6 = caughtParameterLocal7;
           runtimeExceptionLocal2 = caughtExceptionLocal6;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal2), "vb.E(" + integerArgument1 + ',' + integerArgument2 + ',' + booleanArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal2), "vb.E(" + integerArgument1 + ',' + integerArgument2 + ',' + booleanArgument3 + ')');
         }
     }
 

@@ -38,7 +38,7 @@ final class ReturnedShapeUpdate extends HashNode {
           integerLocal1 = -49 / ((-60 - integerArgument4) / 43);
           charSequenceLocal4 = (CharSequence) ((Object) stringArgument3);
           TextLayout.stringState0081 = ComponentContainer.computeString0894(charSequenceLocal4, (byte) 2);
-          MixedSupport043.longState0017 = longArgument2;
+          LoginCredentialPayload.longState0017 = longArgument2;
           sceneWidgetPart005Local3 = MixedSupport143.computeSceneWidgetPart0051780(integerArrayArgument1, ArchiveIndex.sceneWidgetState0001, (byte) -127, MixedSupport040.sceneWidgetState0031, NodeDequeCursor.sceneWidgetState0103);
           DualNode.performAction0127((byte) 120, sceneWidgetPart005Local3);
           return true;
@@ -58,7 +58,7 @@ final class ReturnedShapeUpdate extends HashNode {
           } else {
             stackStringLocal9 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(integerArgument4).append(',').append(integerArgument5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(integerArgument4).append(',').append(integerArgument5).append(')').toString());
         }
     }
 
@@ -68,7 +68,7 @@ final class ReturnedShapeUpdate extends HashNode {
             integerState0877 = -57;
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "vm.E(" + (mixedSupport015Argument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "vm.E(" + (mixedSupport015Argument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ')');
         }
     }
 
@@ -165,7 +165,7 @@ final class ReturnedShapeUpdate extends HashNode {
           FrameTimer.sceneWidgetState0055.performAction1768(sceneWidgetPart005Argument2, -16834);
           int integerLocal1 = 14 / ((55 - integerArgument1) / 49);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "vm.B(" + integerArgument1 + ',' + (sceneWidgetPart005Argument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "vm.B(" + integerArgument1 + ',' + (sceneWidgetPart005Argument2 != null ? "{...}" : "null") + ')');
         }
     }
 

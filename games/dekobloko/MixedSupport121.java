@@ -61,13 +61,13 @@ final class MixedSupport121 implements WidgetRenderer {
           } else {
             stackStringLocal3 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(')').toString());
         }
     }
 
     final static void performAction1600(byte byteArgument1) {
         RegistrationAgreementPane.performAction1032(9, 11, MixedSupport016.sceneWidgetPart013State0001.getRoomId(102));
-        GameDomainSupport006.booleanState0227 = true;
+        UsernameLoginCredentials.booleanState0227 = true;
         if (byteArgument1 >= -2) {
           sceneWidgetState0117 = (SceneWidget) null;
         }

@@ -74,7 +74,7 @@ final class SceneWidgetPart006 extends SceneWidget {
           } else {
             stackStringLocal7 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(')').toString());
         }
     }
 
@@ -154,7 +154,7 @@ final class SceneWidgetPart006 extends SceneWidget {
             MixedSupport057.nodeDequeState0010.clear(120);
             MixedSupport057.nodeDequeState0010 = null;
           }
-          MixedSupport090.secondaryNodeHashTableState0004 = null;
+          EmailLoginCredentials.secondaryNodeHashTableState0004 = null;
           if (null != MixedSupport051.nodeDequeState0009) {
             MixedSupport051.nodeDequeState0009.clear(118);
             MixedSupport051.nodeDequeState0009 = null;
@@ -165,20 +165,20 @@ final class SceneWidgetPart006 extends SceneWidget {
             IntHashTable.nodeDequeState0021 = null;
           }
           GameApplet.secondaryNodeHashTableState0002 = null;
-          if (MixedSupport090.secondaryNodeHashTableState0004 == null) {
+          if (EmailLoginCredentials.secondaryNodeHashTableState0004 == null) {
             return;
           }
-          sceneWidgetPart012Local3 = (SceneWidgetPart012) (MixedSupport090.secondaryNodeHashTableState0004.first(-9443));
+          sceneWidgetPart012Local3 = (SceneWidgetPart012) (EmailLoginCredentials.secondaryNodeHashTableState0004.first(-9443));
           while (sceneWidgetPart012Local3 != null) {
             sceneWidgetPart012Local3.unlinkSecondary((byte) 69);
-            sceneWidgetPart012Local3 = (SceneWidgetPart012) (MixedSupport090.secondaryNodeHashTableState0004.next(-123));
+            sceneWidgetPart012Local3 = (SceneWidgetPart012) (EmailLoginCredentials.secondaryNodeHashTableState0004.next(-123));
           }
-          MixedSupport090.secondaryNodeHashTableState0004 = null;
+          EmailLoginCredentials.secondaryNodeHashTableState0004 = null;
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal5) {
           caughtExceptionLocal4 = caughtParameterLocal5;
           runtimeExceptionLocal1 = caughtExceptionLocal4;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal1), "jd.K(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal1), "jd.K(" + integerArgument1 + ')');
         }
     }
 
@@ -280,7 +280,7 @@ final class SceneWidgetPart006 extends SceneWidget {
           } else {
             stackStringLocal9 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(')').toString());
         }
     }
 

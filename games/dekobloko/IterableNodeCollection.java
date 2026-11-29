@@ -38,7 +38,7 @@ final class IterableNodeCollection implements Iterable {
             gameDomainSupport002Local9.integerState0178 = 387;
             renderingSupport007Local8.addMenuOption(gameDomainSupport002Local9, 101);
           }
-          if (MixedSupport043.booleanState0048) {
+          if (LoginCredentialPayload.booleanState0048) {
             gameDomainSupport002Local10 = new GameMenuOption(19, SceneWidgetPart006.stringState0276, DefaultTextWidgetRenderer.renderingSupport009State0001);
             gameDomainSupport002Local10.integerState0178 = 387;
             gameDomainSupport002Local10.integerState0174 = -(gameDomainSupport002Local10.integerState0176 / 2) + 320;
@@ -77,7 +77,7 @@ final class IterableNodeCollection implements Iterable {
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(booleanArgument2).append(',').append(integerArgument3).append(',').append(integerArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(booleanArgument2).append(',').append(integerArgument3).append(',').append(integerArgument4).append(')').toString());
         }
     }
 
@@ -120,7 +120,7 @@ final class IterableNodeCollection implements Iterable {
           }
           integerLocal3 = -73 / ((byteArgument2 - 53) / 55);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "uh.D(" + (indexedSpriteArrayArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "uh.D(" + (indexedSpriteArrayArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
         }
     }
 
@@ -195,7 +195,7 @@ final class IterableNodeCollection implements Iterable {
         } catch (java.lang.RuntimeException caughtParameterLocal18) {
           caughtExceptionLocal6 = caughtParameterLocal18;
           runtimeExceptionLocal8 = caughtExceptionLocal6;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal8), "uh.A(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal8), "uh.A(" + integerArgument1 + ')');
         }
     }
 
@@ -238,7 +238,7 @@ final class IterableNodeCollection implements Iterable {
           } else {
             stackStringLocal3 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(')').toString());
         }
     }
 

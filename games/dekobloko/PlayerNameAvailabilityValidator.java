@@ -64,7 +64,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackStringLocal10 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal8), ((StringBuilder) (Object) stackStringBuilderLocal9).append(stackStringLocal10).append(',').append(byteArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal8), ((StringBuilder) (Object) stackStringBuilderLocal9).append(stackStringLocal10).append(',').append(byteArgument2).append(')').toString());
         }
     }
 
@@ -148,7 +148,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackStringLocal10 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal8), ((StringBuilder) (Object) stackStringBuilderLocal9).append(stackStringLocal10).append(',').append(byteArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal8), ((StringBuilder) (Object) stackStringBuilderLocal9).append(stackStringLocal10).append(',').append(byteArgument2).append(')').toString());
         }
     }
 
@@ -231,11 +231,11 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackStringLocal19 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal15), ((StringBuilder) (Object) stackStringBuilderLocal18).append(stackStringLocal19).append(',').append(integerArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal15), ((StringBuilder) (Object) stackStringBuilderLocal18).append(stackStringLocal19).append(',').append(integerArgument4).append(')').toString());
         }
     }
 
-    final static void performAction0827(boolean booleanArgument1, MixedSupport043 mixedSupport043Argument2, int integerArgument3, byte byteArgument4, boolean booleanArgument5) {
+    final static void buildLoginRequest(boolean booleanArgument1, LoginCredentialPayload mixedSupport043Argument2, int integerArgument3, byte byteArgument4, boolean booleanArgument5) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -259,7 +259,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
           ObjectCacheEntry.packetBufferState0008.writeInt(MixedSupport097.integerArrayState0179[3], false);
           MixedSupport057.performAction0684(ObjectCacheEntry.packetBufferState0008, 0);
           ObjectCacheEntry.packetBufferState0008.writeShort(-1, integerArgument3);
-          mixedSupport043Argument2.performAction0545(ObjectCacheEntry.packetBufferState0008, (byte) 124);
+          mixedSupport043Argument2.writeLoginCredentials(ObjectCacheEntry.packetBufferState0008, (byte) 124);
           SocketFactory.cipherPacketBufferState0002.position = 0;
           if (!booleanArgument1) {
             SocketFactory.cipherPacketBufferState0002.writeByte(true, 16);
@@ -306,7 +306,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackStringLocal3 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(',').append(integerArgument3).append(',').append(byteArgument4).append(',').append(booleanArgument5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(',').append(integerArgument3).append(',').append(byteArgument4).append(',').append(booleanArgument5).append(')').toString());
         }
     }
 

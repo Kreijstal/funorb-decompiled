@@ -75,20 +75,20 @@ final class MixedSupport113 extends HashNode {
             return;
           }
           stringLocal6 = (String) null;
-          MixedSupport113.computeMixedSupport0431472(-113L, (String) null, false, (String) null, 29);
+          MixedSupport113.createLoginCredentialPayload(-113L, (String) null, false, (String) null, 29);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal1 = caughtParameterLocal8;
           runtimeExceptionLocal4 = caughtExceptionLocal1;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal4), "sb.B(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal4), "sb.B(" + byteArgument1 + ')');
         }
     }
 
-    final static MixedSupport043 computeMixedSupport0431472(long longArgument1, String stringArgument2, boolean booleanArgument3, String stringArgument4, int integerArgument5) {
+    final static LoginCredentialPayload createLoginCredentialPayload(long longArgument1, String stringArgument2, boolean booleanArgument3, String stringArgument4, int integerArgument5) {
         RuntimeException runtimeExceptionLocal1 = null;
-        MixedSupport103 stackMixedSupport103Local2 = null;
-        MixedSupport090 stackMixedSupport090Local3 = null;
-        GameDomainSupport006 stackGameDomainSupport006Local4 = null;
+        AlternateUsernameLoginCredentials stackMixedSupport103Local2 = null;
+        EmailLoginCredentials stackMixedSupport090Local3 = null;
+        UsernameLoginCredentials stackGameDomainSupport006Local4 = null;
         RuntimeException stackRuntimeExceptionLocal5 = null;
         StringBuilder stackStringBuilderLocal6 = null;
         String stackStringLocal7 = null;
@@ -98,15 +98,15 @@ final class MixedSupport113 extends HashNode {
         try {
           if ((long)integerArgument5 == longArgument1 &&
             stringArgument4 != null) {
-            stackMixedSupport090Local3 = new MixedSupport090(stringArgument4, stringArgument2);
-            return (MixedSupport043) ((Object) stackMixedSupport090Local3);
+            stackMixedSupport090Local3 = new EmailLoginCredentials(stringArgument4, stringArgument2);
+            return (LoginCredentialPayload) ((Object) stackMixedSupport090Local3);
           }
           if (!booleanArgument3) {
-            stackGameDomainSupport006Local4 = new GameDomainSupport006(longArgument1, stringArgument2);
-            return (MixedSupport043) ((Object) stackGameDomainSupport006Local4);
+            stackGameDomainSupport006Local4 = new UsernameLoginCredentials(longArgument1, stringArgument2);
+            return (LoginCredentialPayload) ((Object) stackGameDomainSupport006Local4);
           }
-          stackMixedSupport103Local2 = new MixedSupport103(longArgument1, stringArgument2);
-          return (MixedSupport043) ((Object) stackMixedSupport103Local2);
+          stackMixedSupport103Local2 = new AlternateUsernameLoginCredentials(longArgument1, stringArgument2);
+          return (LoginCredentialPayload) ((Object) stackMixedSupport103Local2);
         } catch (java.lang.RuntimeException caughtParameterLocal11) {
           caughtExceptionLocal10 = caughtParameterLocal11;
           runtimeExceptionLocal1 = caughtExceptionLocal10;
@@ -123,7 +123,7 @@ final class MixedSupport113 extends HashNode {
           } else {
             stackStringLocal9 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(integerArgument5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(integerArgument5).append(')').toString());
         }
     }
 

@@ -47,7 +47,7 @@ final class NameSuggestionsPanel extends ComponentContainer implements WidgetAct
           } else {
             stackStringLocal5 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(integerArgument4).append(',').append(integerArgument5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(',').append(integerArgument4).append(',').append(integerArgument5).append(')').toString());
         }
     }
 
@@ -84,7 +84,7 @@ final class NameSuggestionsPanel extends ComponentContainer implements WidgetAct
           } else {
             stackStringLocal7 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(',').append(characterArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(',').append(characterArgument4).append(')').toString());
         }
     }
 
@@ -93,7 +93,7 @@ final class NameSuggestionsPanel extends ComponentContainer implements WidgetAct
         try {
           this.callbackContract002State0001 = callbackContract002Argument1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "df.<init>(" + (callbackContract002Argument1 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "df.<init>(" + (callbackContract002Argument1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -133,7 +133,7 @@ final class NameSuggestionsPanel extends ComponentContainer implements WidgetAct
         if (integerArgument2 != 0) {
           NameSuggestionsPanel.clearStaticReferences(10);
         }
-        return MixedSupport090.computeRgbSpriteArray1143(integerArgument3, integerArgument1, -3932, 1);
+        return EmailLoginCredentials.computeRgbSpriteArray1143(integerArgument3, integerArgument1, -3932, 1);
     }
 
     final void setNameSuggestions(int integerArgument1, String[] stringArrayArgument2) {
@@ -187,7 +187,7 @@ final class NameSuggestionsPanel extends ComponentContainer implements WidgetAct
           } else {
             stackStringLocal5 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal4).append(stackStringLocal5).append(')').toString());
         }
     }
 

@@ -203,7 +203,7 @@ final class GameMenuPanel {
         } catch (java.lang.RuntimeException caughtParameterLocal42) {
           caughtExceptionLocal11 = caughtParameterLocal42;
           runtimeExceptionLocal12 = caughtExceptionLocal11;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal12), "ke.JA(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal12), "ke.JA(" + byteArgument1 + ')');
         }
     }
 
@@ -508,7 +508,7 @@ final class GameMenuPanel {
           this.mixedSupport116State0002.integerState0756 = this.mixedSupport116State0002.integerState0756 + 1;
           this.gameDomainSupport002ArrayState0001[integerLocal1] = gameDomainSupport002Argument1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ke.OA(" + (gameDomainSupport002Argument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ke.OA(" + (gameDomainSupport002Argument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
         }
     }
 
@@ -546,7 +546,7 @@ final class GameMenuPanel {
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
           caughtExceptionLocal2 = caughtParameterLocal9;
           runtimeExceptionLocal4 = caughtExceptionLocal2;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal4), "ke.W(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + byteArgument5 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal4), "ke.W(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + byteArgument5 + ')');
         }
     }
 
@@ -584,7 +584,7 @@ final class GameMenuPanel {
         SoftwareRaster.fillRectangleAlpha(integerLocal1 + 4 + this.integerState0374, this.integerState0375 + 4, -8 + this.integerState0368, -8 + this.integerState0372, 0, 150);
         GameplayControls.performAction1749(this.integerState0372, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, this.integerState0368, this.integerState0375, integerLocal1 + this.integerState0374);
         MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 362, LobbyRoomRow.computeString1709(this.integerState0367, 26135), 16777215, 560 + integerLocal1);
-        GameDomainSupport006.performAction1823(72, this.integerState0367, integerLocal1);
+        UsernameLoginCredentials.performAction1823(72, this.integerState0367, integerLocal1);
     }
 
     final void performAction0877(byte byteArgument1) {
@@ -727,7 +727,7 @@ final class GameMenuPanel {
           !StandardContentDialog.computeBoolean1242(-30146)) {
           this.mixedSupport068State0001 = MixedSupport007.computeMixedSupport0680070(3, false, 1, 0, 10);
         }
-        integerLocal4 = DelayedOutboundPacket.computeInteger0135((byte) 107, MixedSupport048.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
+        integerLocal4 = DelayedInboundPacket.computeInteger0135((byte) 107, LoginCredentialKind.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
         MixedSupport042.performAction0537(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, integerLocal2 + 125, SceneWidget.renderingSupport009State0007);
         MixedSupport042.performAction0537(105, 256, 16777215, DefaultTextWidgetRenderer.stringState0002, 333 + integerLocal2, SceneWidget.renderingSupport009State0007);
         MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, MixedSupport117.stringState0516, 16777215, 545 + integerLocal2);
@@ -765,10 +765,10 @@ final class GameMenuPanel {
               objectLocal5 = NanoFrameTimer.stringState0127;
             }
             if (0 > integerLocal4 &&
-              MixedSupport048.mixedSupport072State0001 != null &&
-              MixedSupport048.mixedSupport072State0001.integerState0414 == 0) {
+              LoginCredentialKind.mixedSupport072State0001 != null &&
+              LoginCredentialKind.mixedSupport072State0001.integerState0414 == 0) {
               MixedSupport042.performAction0537(330, 256, 16777215, MixedSupport089.stringState0372, 125 + integerLocal2, DraggableWidgetContainer.renderingSupport009State0005);
-              integerLocal8 = MixedSupport048.mixedSupport072State0001.integerArrayState0139[0];
+              integerLocal8 = LoginCredentialKind.mixedSupport072State0001.integerArrayState0139[0];
               integerLocal9 = integerLocal8 % 8;
               integerLocal18 = integerLocal8 / 8;
               MixedSupport072.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 330, NodeHashTableIterator.substituteIndexedPlaceholders(81, MixedSupport070.stringState0315, new String[]{Integer.toString(1 + integerLocal9)}), 16777215, integerLocal2 + 350);
@@ -967,7 +967,7 @@ final class GameMenuPanel {
         }
         this.performAction0856(true, 15764);
         int integerLocal1 = -(this.integerState0363 * this.integerState0363 * 640 / 400) + (640 - (this.integerState0369 >> 2));
-        GameDomainSupport006.rgbSpriteState0075.draw(320 - GameDomainSupport006.rgbSpriteState0075.integerState0258 / 2, -(integerLocal1 >> 2) + 20);
+        UsernameLoginCredentials.rgbSpriteState0075.draw(320 - UsernameLoginCredentials.rgbSpriteState0075.integerState0258 / 2, -(integerLocal1 >> 2) + 20);
     }
 
     final void performAction0849(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4, int integerArgument5) {
@@ -1120,7 +1120,7 @@ final class GameMenuPanel {
           BucketBoard.booleanState0109 = false;
           if (integerLocal1 == 3 ||
             13 == integerLocal1) {
-            MixedSupport043.booleanState0048 = false;
+            LoginCredentialPayload.booleanState0048 = false;
             SceneWidgetPart007.booleanState0114 = false;
           }
           RichTextWidget.performAction1363(booleanArgument1, (byte) -102);
@@ -1225,7 +1225,7 @@ final class GameMenuPanel {
                 }
               } else {
                 sceneWidgetPart012Local19 = new SceneWidgetPart012(stringLocal41, stringLocal42, longLocal10);
-                MixedSupport090.secondaryNodeHashTableState0004.put(sceneWidgetPart012Local19, -1, longLocal10);
+                EmailLoginCredentials.secondaryNodeHashTableState0004.put(sceneWidgetPart012Local19, -1, longLocal10);
               }
               sceneWidgetPart012Local19.longState0047 = MixedSupport062.correctedCurrentTimeMillis(4) - (long)((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readInt(7553);
               sceneWidgetPart012Local19.integerState0781 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedShort(3);
@@ -1236,7 +1236,7 @@ final class GameMenuPanel {
               sceneWidgetPart012Local19.integerState0784 = integerLocal22 >> 1;
               sceneWidgetPart012Local19.integerState0780 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedByte((byte) -98);
               sceneWidgetPart012Local19.integerState0782 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedByte((byte) -128);
-              GameDomainSupport006.performAction1822((byte) 112, sceneWidgetPart012Local19);
+              UsernameLoginCredentials.performAction1822((byte) 112, sceneWidgetPart012Local19);
               return;
             }
             if (integerLocal9 == 6) {
@@ -1410,7 +1410,7 @@ final class GameMenuPanel {
                   } else {
                     sceneWidgetPart012Local25.booleanState0189 = false;
                   }
-                  GameDomainSupport006.performAction1822((byte) 34, sceneWidgetPart012Local39);
+                  UsernameLoginCredentials.performAction1822((byte) 34, sceneWidgetPart012Local39);
                 }
                 return;
               }
@@ -1427,7 +1427,7 @@ final class GameMenuPanel {
                   MixedSupport019.integerState0113 = MixedSupport019.integerState0113 + 1;
                 }
               }
-              GameDomainSupport006.performAction1822((byte) 57, sceneWidgetPart012Local35);
+              UsernameLoginCredentials.performAction1822((byte) 57, sceneWidgetPart012Local35);
               return;
             }
             integerLocal57 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedShort(3);
@@ -1450,7 +1450,7 @@ final class GameMenuPanel {
             sceneWidgetPart012Local12.unlinkSecondary((byte) 73);
             sceneWidgetPart012Local12 = (SceneWidgetPart012) (IntHashTable.nodeDequeState0021.nextBackward(true));
           }
-          sceneWidgetPart012Local47 = (SceneWidgetPart012) (MixedSupport090.secondaryNodeHashTableState0004.first(-9443));
+          sceneWidgetPart012Local47 = (SceneWidgetPart012) (EmailLoginCredentials.secondaryNodeHashTableState0004.first(-9443));
           while (sceneWidgetPart012Local47 != null) {
             if (sceneWidgetPart012Local47.booleanState0189 ||
               sceneWidgetPart012Local47.booleanState0187) {
@@ -1459,9 +1459,9 @@ final class GameMenuPanel {
                 MixedSupport019.integerState0113 = MixedSupport019.integerState0113 - 1;
               }
               sceneWidgetPart012Local47.booleanState0189 = false;
-              GameDomainSupport006.performAction1822((byte) 94, sceneWidgetPart012Local47);
+              UsernameLoginCredentials.performAction1822((byte) 94, sceneWidgetPart012Local47);
             }
-            sceneWidgetPart012Local47 = (SceneWidgetPart012) (MixedSupport090.secondaryNodeHashTableState0004.next(-99));
+            sceneWidgetPart012Local47 = (SceneWidgetPart012) (EmailLoginCredentials.secondaryNodeHashTableState0004.next(-99));
           }
           if (integerLocal9 == 1 &&
             MixedSupport016.sceneWidgetPart013State0001 != null) {
@@ -1492,7 +1492,7 @@ final class GameMenuPanel {
           for (integerLocal51 = 0; MixedSupport070.byteArrayState0011.length > integerLocal51; integerLocal51++) {
             MixedSupport070.byteArrayState0011[integerLocal51] = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readByte((byte) -101);
           }
-          MixedSupport103.integerState0595 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedByte((byte) -95);
+          AlternateUsernameLoginCredentials.integerState0595 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedByte((byte) -95);
           ContextualClientException.integerState0340 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedByte((byte) -128);
           for (integerLocal52 = 0; MixedSupport134.byteArrayState0029.length > integerLocal52; integerLocal52++) {
             MixedSupport134.byteArrayState0029[integerLocal52] = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readByte((byte) -119);
@@ -1501,7 +1501,7 @@ final class GameMenuPanel {
         } catch (java.lang.RuntimeException caughtParameterLocal60) {
           caughtExceptionLocal6 = caughtParameterLocal60;
           runtimeExceptionLocal8 = caughtExceptionLocal6;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal8), "ke.EA(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal8), "ke.EA(" + byteArgument1 + ')');
         }
     }
 
@@ -1554,7 +1554,7 @@ final class GameMenuPanel {
           this.mixedSupport068State0001 = MixedSupport007.computeMixedSupport0680070(3, false, 1, 1, 10);
         }
         integerLocal4 = -44 / ((63 - integerArgument1) / 44);
-        integerLocal5 = DelayedOutboundPacket.computeInteger0135((byte) 107, MixedSupport048.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
+        integerLocal5 = DelayedInboundPacket.computeInteger0135((byte) 107, LoginCredentialKind.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
         MixedSupport042.performAction0537(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, 125 + integerLocal2, SceneWidget.renderingSupport009State0007);
         MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, IntrusiveNodeHashTable.stringState0362, 16777215, integerLocal2 + 400);
         MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, MixedSupport117.stringState0516, 16777215, 545 + integerLocal2);
@@ -1588,10 +1588,10 @@ final class GameMenuPanel {
               objectLocal6 = NanoFrameTimer.stringState0127;
             }
             if (integerLocal5 < 0 &&
-              null != MixedSupport048.mixedSupport072State0001 &&
-              MixedSupport048.mixedSupport072State0001.integerState0414 == 1) {
+              null != LoginCredentialKind.mixedSupport072State0001 &&
+              LoginCredentialKind.mixedSupport072State0001.integerState0414 == 1) {
               MixedSupport042.performAction0537(330, 256, 16777215, MixedSupport089.stringState0372, integerLocal2 + 125, DraggableWidgetContainer.renderingSupport009State0005);
-              integerLocal9 = MixedSupport048.mixedSupport072State0001.integerArrayState0139[0];
+              integerLocal9 = LoginCredentialKind.mixedSupport072State0001.integerArrayState0139[0];
               integerLocal10 = integerLocal9 % 256 + 1;
               MixedSupport072.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 330, Integer.toString(integerLocal10), 16777215, 400 + integerLocal2);
               integerLocal19 = integerLocal9 >>> 8;
@@ -1793,7 +1793,7 @@ final class GameMenuPanel {
           }
           if (MixedSupport146.integerState0931 == 13) {
             SceneWidgetPart008.performAction1129(-77);
-            MixedSupport043.booleanState0048 = false;
+            LoginCredentialPayload.booleanState0048 = false;
             RichTextWidget.performAction1363(false, (byte) -107);
             return;
           }
@@ -1881,7 +1881,7 @@ final class GameMenuPanel {
         }
         if ((integerLocal1 == 3 || integerLocal1 == 13 || !booleanArgument1) &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          MixedSupport043.booleanState0048 = false;
+          LoginCredentialPayload.booleanState0048 = false;
           if (integerLocal1 == 13) {
             LoginPanel.booleanState0066 = false;
           }
@@ -1962,7 +1962,7 @@ final class GameMenuPanel {
           } else {
             stackStringLocal9 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(integerArgument9).append(',').append(integerArgument10).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(integerArgument9).append(',').append(integerArgument10).append(')').toString());
         }
     }
 
@@ -1989,7 +1989,7 @@ final class GameMenuPanel {
         }
         if (integerLocal1 == 18 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          if (MixedSupport043.booleanState0049) {
+          if (LoginCredentialPayload.booleanState0049) {
             MixedSupport121.performAction1600((byte) -46);
           }
           if (MixedSupport034.booleanState0042) {
@@ -2238,7 +2238,7 @@ final class GameMenuPanel {
         }
         if (19 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          MixedSupport043.booleanState0048 = true;
+          LoginCredentialPayload.booleanState0048 = true;
           MixedSupport007.renderingSupport007State0001 = FullscreenStatusDialog.computeRenderingSupport0070696((byte) -80, booleanArgument2);
           SceneWidgetPart008.performAction1129(-14);
           return true;
@@ -2295,7 +2295,7 @@ final class GameMenuPanel {
         }
         if (integerLocal1 == 18 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          if (MixedSupport043.booleanState0049) {
+          if (LoginCredentialPayload.booleanState0049) {
             MixedSupport121.performAction1600((byte) -115);
           }
           if (MixedSupport034.booleanState0042) {

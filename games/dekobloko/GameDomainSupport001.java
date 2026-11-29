@@ -30,7 +30,7 @@ final class GameDomainSupport001 {
           rgbSpriteLocal1.drawHalfSize(0, 0);
           ByteStorage.performAction1060((byte) -5);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "bb.E(" + booleanArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "bb.E(" + booleanArgument1 + ')');
         }
     }
 
@@ -224,8 +224,8 @@ final class GameDomainSupport001 {
           GameMenuOption.sceneWidgetState0022.rgbSpriteArrayState0032 = rgbSpriteArrayLocal34;
           MixedSupport035.sceneWidgetState0026 = new SceneWidget(0L, (SceneWidget) null);
           MixedSupport035.sceneWidgetState0026.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(-1, -20982, 3, 206, 1127256, 1856141);
-          DelayedOutboundPacket.sceneWidgetState0005 = new SceneWidget(0L, (SceneWidget) null);
-          DelayedOutboundPacket.sceneWidgetState0005.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(-1, -20982, 3, 290, 6052956, 11579568);
+          DelayedInboundPacket.sceneWidgetState0005 = new SceneWidget(0L, (SceneWidget) null);
+          DelayedInboundPacket.sceneWidgetState0005.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(-1, -20982, 3, 290, 6052956, 11579568);
           MixedSupport021.sceneWidgetState0015 = new SceneWidget(0L, sceneWidgetLocal35);
           MixedSupport021.sceneWidgetState0015.integerState0913 = 1;
           MixedSupport021.sceneWidgetState0015.integerState0884 = 1;
@@ -337,7 +337,7 @@ final class GameDomainSupport001 {
           } else {
             stackStringLocal24 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal16), ((StringBuilder) (Object) stackStringBuilderLocal23).append(stackStringLocal24).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal16), ((StringBuilder) (Object) stackStringBuilderLocal23).append(stackStringLocal24).append(')').toString());
         }
     }
 
@@ -390,7 +390,7 @@ final class GameDomainSupport001 {
           } else {
             stackStringLocal12 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal11).append(stackStringLocal12).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal11).append(stackStringLocal12).append(')').toString());
         }
     }
 

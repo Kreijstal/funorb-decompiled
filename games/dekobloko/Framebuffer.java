@@ -20,7 +20,7 @@ abstract class Framebuffer {
         SoftwareRaster.setRasterBuffer(this.integerArrayState0040, this.integerState0190, this.integerState0191);
     }
 
-    abstract void performAction0424(int integerArgument1, byte byteArgument2, int integerArgument3, java.awt.Component componentArgument4);
+    abstract void initializeFramebuffer(int integerArgument1, byte byteArgument2, int integerArgument3, java.awt.Component componentArgument4);
 
     final static void performAction0422(byte byteArgument1, byte[] byteArrayArgument2) {
         byte cachedByteLocal1 = 0;
@@ -167,11 +167,11 @@ abstract class Framebuffer {
           } else {
             stackStringLocal9 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(')').toString());
         }
     }
 
-    abstract void performAction0421(byte byteArgument1, java.awt.Graphics graphicsArgument2, int integerArgument3, int integerArgument4);
+    abstract void drawFramebuffer(byte byteArgument1, java.awt.Graphics graphicsArgument2, int integerArgument3, int integerArgument4);
 
     public static void clearStaticReferences(int integerArgument1) {
         stringState0154 = null;

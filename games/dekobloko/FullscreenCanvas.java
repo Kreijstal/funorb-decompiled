@@ -14,7 +14,7 @@ final class FullscreenCanvas extends java.awt.Canvas implements java.awt.event.F
         try {
           this.booleanState0156 = true;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ql.focusLost(" + (focusEventArgument1 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ql.focusLost(" + (focusEventArgument1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -55,7 +55,7 @@ final class FullscreenCanvas extends java.awt.Canvas implements java.awt.event.F
           } else {
             stackStringLocal7 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(')').toString());
         }
     }
 
@@ -117,12 +117,12 @@ final class FullscreenCanvas extends java.awt.Canvas implements java.awt.event.F
             animatedTileRegionLocal6 = (AnimatedTileRegion) (hashNodeLocal5);
             while (nodeDequeArgument1.hashNodeState0009 != hashNodeLocal4) {
               if (animatedTileRegionLocal6.integerState0812 <= ((AnimatedTileRegion) (hashNodeLocal4)).integerState0812) {
-                MixedSupport043.performAction0540(113, animatedTileRegionLocal6, hashNodeLocal4);
+                LoginCredentialPayload.performAction0540(113, animatedTileRegionLocal6, hashNodeLocal4);
                 continue scanLoop1;
               }
               hashNodeLocal4 = hashNodeLocal4.previous;
             }
-            MixedSupport043.performAction0540(113, animatedTileRegionLocal6, hashNodeLocal4);
+            LoginCredentialPayload.performAction0540(113, animatedTileRegionLocal6, hashNodeLocal4);
           }
         } catch (java.lang.RuntimeException caughtParameterLocal13) {
           caughtExceptionLocal11 = caughtParameterLocal13;
@@ -134,7 +134,7 @@ final class FullscreenCanvas extends java.awt.Canvas implements java.awt.event.F
           } else {
             stackStringLocal10 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal8), ((StringBuilder) (Object) stackStringBuilderLocal9).append(stackStringLocal10).append(',').append(integerArgument2).append(',').append(integerArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal8), ((StringBuilder) (Object) stackStringBuilderLocal9).append(stackStringLocal10).append(',').append(integerArgument2).append(',').append(integerArgument3).append(')').toString());
         }
     }
 
@@ -164,7 +164,7 @@ final class FullscreenCanvas extends java.awt.Canvas implements java.awt.event.F
           TranslatedUiText.booleanState0115 = false;
           SceneWidgetPart005.integerState0328 = SecondaryNodeHashTable.integerState0544;
           LoginPanel.integerState0276 = RenderingSupport003.integerState0253;
-          TextLineMetrics.integerState0535 = MixedSupport103.integerState0597;
+          TextLineMetrics.integerState0535 = AlternateUsernameLoginCredentials.integerState0597;
           SecondaryNodeHashTable.integerState0544 = 0;
         }
     }
@@ -177,7 +177,7 @@ final class FullscreenCanvas extends java.awt.Canvas implements java.awt.event.F
           }
           AccountCreationResultPanel.exitFullscreen(true, this.frameState0003, platformServiceArgument1);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ql.F(" + (platformServiceArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ql.F(" + (platformServiceArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ')');
         }
     }
 

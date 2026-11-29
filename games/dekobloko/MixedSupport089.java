@@ -40,7 +40,7 @@ final class MixedSupport089 {
             }
             NetworkSupport007.performAction1037((byte) 121, appletArgument1);
           } catch (RuntimeException runtimeException) {
-            throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "oa.A(" + (appletArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ')');
+            throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "oa.A(" + (appletArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error uncheckedExceptionLocal6) {
           throw uncheckedExceptionLocal6;
@@ -82,7 +82,7 @@ final class MixedSupport089 {
           } else {
             stackStringLocal9 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(integerArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(integerArgument2).append(')').toString());
         }
     }
 

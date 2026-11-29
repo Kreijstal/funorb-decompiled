@@ -62,7 +62,7 @@ final class ByteArrayPoolSupport {
         } catch (java.lang.RuntimeException caughtParameterLocal14) {
           caughtExceptionLocal11 = caughtParameterLocal14;
           runtimeExceptionLocal12 = caughtExceptionLocal11;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal12), "uj.A(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal12), "uj.A(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ')');
         }
     }
 

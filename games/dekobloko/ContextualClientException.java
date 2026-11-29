@@ -21,9 +21,9 @@ final class ContextualClientException extends RuntimeException {
         try {
           MixedSupport066.sceneWidgetState0068.stringState0598 = stringArgument8;
           if (2 == TextHotspotBounds.integerState0585) {
-            DelayedOutboundPacket.sceneWidgetState0004.stringState0598 = ArchiveProvider.stringState0382;
+            DelayedInboundPacket.sceneWidgetState0004.stringState0598 = ArchiveProvider.stringState0382;
           } else {
-            DelayedOutboundPacket.sceneWidgetState0004.stringState0598 = SceneWidgetNode.stringState0318;
+            DelayedInboundPacket.sceneWidgetState0004.stringState0598 = SceneWidgetNode.stringState0318;
           }
           integerLocal1 = 495;
           int integerLocal5 = -66 % ((14 - integerArgument3) / 34);
@@ -33,8 +33,8 @@ final class ContextualClientException extends RuntimeException {
           integerLocal2 = integerLocal2 + (integerArgument7 + integerArgument9);
           sceneWidgetState0057.performAction1764(sceneWidgetState0057.integerState0896, 0, 0, integerArgument7, AccountCreationResultPanel.sceneWidgetState0150.integerState0896);
           LobbyRoomRow.sceneWidgetState0139.performAction1764(LobbyRoomRow.sceneWidgetState0139.computeInteger1770(true), 0, integerLocal2, integerArgument6, 5);
-          integerLocal3 = DelayedOutboundPacket.sceneWidgetState0004.computeInteger1770(true);
-          DelayedOutboundPacket.sceneWidgetState0004.performAction1764(integerLocal3, 0, integerLocal2, integerArgument6, -5 + (integerLocal1 - integerLocal3));
+          integerLocal3 = DelayedInboundPacket.sceneWidgetState0004.computeInteger1770(true);
+          DelayedInboundPacket.sceneWidgetState0004.performAction1764(integerLocal3, 0, integerLocal2, integerArgument6, -5 + (integerLocal1 - integerLocal3));
           MixedSupport066.sceneWidgetState0068.performAction1764(integerLocal1, 0, 0, integerArgument1, 0);
           integerLocal4 = 5 + (integerArgument6 + integerLocal2);
           FullscreenStatusDialog.sceneWidgetState0052.performAction1764(integerLocal1, 0, integerArgument1, integerLocal4, 0);
@@ -42,7 +42,7 @@ final class ContextualClientException extends RuntimeException {
           integerLocal4 = integerLocal4 + integerArgument1;
           AccountRegistrationPanel.sceneWidgetState0116.performAction1764(integerLocal1, 0, -(integerLocal4 / 2) + integerArgument2, integerLocal4, -(integerLocal1 / 2) + integerArgument5);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "jb.B(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ',' + integerArgument7 + ',' + (stringArgument8 != null ? "{...}" : "null") + ',' + integerArgument9 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "jb.B(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ',' + integerArgument7 + ',' + (stringArgument8 != null ? "{...}" : "null") + ',' + integerArgument9 + ')');
         }
     }
 
@@ -52,7 +52,7 @@ final class ContextualClientException extends RuntimeException {
             ContextualClientException.resetStaticState((byte) 96);
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "jb.F(" + (stringArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "jb.F(" + (stringArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
         }
     }
 
@@ -74,7 +74,7 @@ final class ContextualClientException extends RuntimeException {
           MixedSupport033.sceneWidgetState0024.performAction1764(SceneWidgetPart011.sceneWidgetState0115.integerState0896 - 24 - 24, 0, 16, SceneWidgetPart011.sceneWidgetState0115.integerState0915 - 20 - 24, 24);
           UiComponent.sceneWidgetState0009.performAction1764(80, 0, -44 + SceneWidgetPart011.sceneWidgetState0115.integerState0915, 24, 120);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "jb.C(" + byteArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "jb.C(" + byteArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -141,7 +141,7 @@ final class ContextualClientException extends RuntimeException {
           } else {
             stackStringLocal12 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal10), ((StringBuilder) (Object) stackStringBuilderLocal11).append(stackStringLocal12).append(',').append(integerArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal10), ((StringBuilder) (Object) stackStringBuilderLocal11).append(stackStringLocal12).append(',').append(integerArgument2).append(')').toString());
         }
     }
 
@@ -203,7 +203,7 @@ final class ContextualClientException extends RuntimeException {
           sceneWidgetState0057 = new SceneWidget(0L, MixedSupport065.sceneWidgetState0067);
           MouseWheelInput.sceneWidgetState0050.performAction1768(sceneWidgetState0057, -16834);
           LobbyRoomRow.sceneWidgetState0139 = new SceneWidget(0L, MixedSupport040.sceneWidgetState0032, MixedSupport100.stringState0420);
-          DelayedOutboundPacket.sceneWidgetState0004 = new SceneWidget(0L, MixedSupport040.sceneWidgetState0032);
+          DelayedInboundPacket.sceneWidgetState0004 = new SceneWidget(0L, MixedSupport040.sceneWidgetState0032);
           AccountRegistrationPanel.sceneWidgetState0116.performAction1768(MixedSupport066.sceneWidgetState0068, -16834);
           if (integerArgument4 >= -32) {
             validationStatusState0002 = (ValidationStatus) null;
@@ -211,7 +211,7 @@ final class ContextualClientException extends RuntimeException {
           AccountRegistrationPanel.sceneWidgetState0116.performAction1768(FullscreenStatusDialog.sceneWidgetState0052, -16834);
           FullscreenStatusDialog.sceneWidgetState0052.performAction1768(MouseWheelInput.sceneWidgetState0050, -16834);
           FullscreenStatusDialog.sceneWidgetState0052.performAction1768(LobbyRoomRow.sceneWidgetState0139, -16834);
-          FullscreenStatusDialog.sceneWidgetState0052.performAction1768(DelayedOutboundPacket.sceneWidgetState0004, -16834);
+          FullscreenStatusDialog.sceneWidgetState0052.performAction1768(DelayedInboundPacket.sceneWidgetState0004, -16834);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal15) {
           caughtExceptionLocal10 = caughtParameterLocal15;
@@ -241,7 +241,7 @@ final class ContextualClientException extends RuntimeException {
           } else {
             stackStringLocal9 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(')').toString());
         }
     }
 

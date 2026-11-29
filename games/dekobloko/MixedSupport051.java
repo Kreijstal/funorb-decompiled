@@ -61,7 +61,7 @@ final class MixedSupport051 {
         MixedSupport045.computeInteger0552(120, 0, 145, MixedSupport024.stringState0116, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 320);
         NetworkSupport001.rgbSpriteState0005.draw(455 + integerArgument1, 123);
         if (!booleanArgument2) {
-          MixedSupport042.performAction0537(240, 256, 16694016, MixedSupport043.stringState0185, 322 + integerArgument1, SceneWidget.renderingSupport009State0007);
+          MixedSupport042.performAction0537(240, 256, 16694016, LoginCredentialPayload.stringState0185, 322 + integerArgument1, SceneWidget.renderingSupport009State0007);
           MixedSupport045.computeInteger0552(120, 0, 255, MixedSupport005.stringState0019, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, 320 + integerArgument1);
           MixedSupport077.rgbSpriteState0032.draw(465 + integerArgument1, 235);
           return;
@@ -161,7 +161,7 @@ final class MixedSupport051 {
             MixedSupport097.renderingSupport007State0007 = null;
           }
           if (MixedSupport007.renderingSupport007State0001 != null &&
-            !MixedSupport043.booleanState0048 &&
+            !LoginCredentialPayload.booleanState0048 &&
             MixedSupport007.renderingSupport007State0001.integerState0363 == 0) {
             MixedSupport007.renderingSupport007State0001 = null;
           }
@@ -221,7 +221,7 @@ final class MixedSupport051 {
           } else {
             stackStringLocal3 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(',').append(byteArgument2).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(',').append(byteArgument2).append(')').toString());
         }
     }
 

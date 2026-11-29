@@ -109,7 +109,7 @@ final class SecondaryNodeHashTable {
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(integerArgument2).append(',').append(longArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(integerArgument2).append(',').append(longArgument3).append(')').toString());
         }
     }
 
@@ -157,7 +157,7 @@ final class SecondaryNodeHashTable {
           }
           MixedSupport057.nodeDequeState0010 = sceneWidgetArgument2.nodeDequeState0034;
           MixedSupport057.nodeDequeState0010.clear(118);
-          MixedSupport090.secondaryNodeHashTableState0004 = new SecondaryNodeHashTable(integerArgument5);
+          EmailLoginCredentials.secondaryNodeHashTableState0004 = new SecondaryNodeHashTable(integerArgument5);
           ReturnedShape.integerState0693 = -1;
           LabeledWidgetContainer.integerState0137 = -1;
           MixedSupport019.integerState0113 = 0;
@@ -205,7 +205,7 @@ final class SecondaryNodeHashTable {
           } else {
             stackStringLocal10 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal9).append(stackStringLocal10).append(',').append(integerArgument8).append(',').append(integerArgument9).append(',').append(integerArgument10).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal9).append(stackStringLocal10).append(',').append(integerArgument8).append(',').append(integerArgument9).append(',').append(integerArgument10).append(')').toString());
         }
     }
 
@@ -271,7 +271,7 @@ final class SecondaryNodeHashTable {
           } else {
             stackStringLocal11 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal3), ((StringBuilder) (Object) stackStringBuilderLocal10).append(stackStringLocal11).append(')').toString());
         }
     }
 

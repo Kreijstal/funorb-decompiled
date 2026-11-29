@@ -10,7 +10,7 @@ final class SceneWidgetPart014 extends SceneWidget {
     static int[] integerArrayState0257;
     int integerState0920;
     static Boolean booleanState0220;
-    static MixedSupport043 mixedSupport043State0001;
+    static LoginCredentialPayload mixedSupport043State0001;
     SceneWidget sceneWidgetState0149;
     String stringState0605;
     String stringState0606;
@@ -22,7 +22,7 @@ final class SceneWidgetPart014 extends SceneWidget {
           cipherPacketBufferLocal1 = SocketFactory.cipherPacketBufferState0002;
           cipherPacketBufferLocal1.writeCipheredByte(integerArgument2, integerArgument3 - 64);
           if (integerArgument3 != 60) {
-            mixedSupport043State0001 = (MixedSupport043) null;
+            mixedSupport043State0001 = (LoginCredentialPayload) null;
           }
           cipherPacketBufferLocal1.writeByte(true, 5);
           cipherPacketBufferLocal1.writeByte(true, 0);
@@ -30,7 +30,7 @@ final class SceneWidgetPart014 extends SceneWidget {
           cipherPacketBufferLocal1.writeByte(true, mixedSupport068Argument1.integerState0359);
           cipherPacketBufferLocal1.writeByte(true, mixedSupport068Argument1.integerState0357);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "wb.B(" + (mixedSupport068Argument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "wb.B(" + (mixedSupport068Argument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ')');
         }
     }
 
@@ -80,7 +80,7 @@ final class SceneWidgetPart014 extends SceneWidget {
             } else {
               stackStringLocal9 = "{...}";
             }
-            throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(integerArgument2).append(')').toString());
+            throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal7), ((StringBuilder) (Object) stackStringBuilderLocal8).append(stackStringLocal9).append(',').append(integerArgument2).append(')').toString());
           }
         } catch (RuntimeException | Error uncheckedExceptionLocal15) {
           throw uncheckedExceptionLocal15;
@@ -146,7 +146,7 @@ final class SceneWidgetPart014 extends SceneWidget {
         } catch (java.lang.RuntimeException caughtParameterLocal10) {
           caughtExceptionLocal1 = caughtParameterLocal10;
           runtimeExceptionLocal3 = caughtExceptionLocal1;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal3), "wb.A(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal3), "wb.A(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ')');
         }
     }
 

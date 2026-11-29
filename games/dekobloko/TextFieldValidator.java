@@ -48,7 +48,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         try {
           this.recordInputChange((byte) -51);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "wm.N(" + integerArgument1 + ',' + (uiComponentPart028Argument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "wm.N(" + integerArgument1 + ',' + (uiComponentPart028Argument2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -69,7 +69,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             rgbSpriteState0076 = (RgbSprite) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "wm.K(" + integerArgument1 + ',' + (uiComponentPart028Argument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "wm.K(" + integerArgument1 + ',' + (uiComponentPart028Argument2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -88,7 +88,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         try {
           this.uiComponentPart028State0009 = uiComponentPart028Argument1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "wm.<init>(" + (uiComponentPart028Argument1 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "wm.<init>(" + (uiComponentPart028Argument1 != null ? "{...}" : "null") + ')');
         }
     }
 

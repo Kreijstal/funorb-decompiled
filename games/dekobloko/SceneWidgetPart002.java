@@ -100,7 +100,7 @@ final class SceneWidgetPart002 extends SceneWidget {
         try {
           MixedSupport147.performAction1811(false, -106, EmailValidationError.stringState0273);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "gb.D(" + integerArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "gb.D(" + integerArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -133,7 +133,7 @@ final class SceneWidgetPart002 extends SceneWidget {
           } else {
             stackStringLocal6 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(integerArgument3).append(',').append(integerArgument4).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal4), ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal6).append(',').append(integerArgument3).append(',').append(integerArgument4).append(')').toString());
         }
     }
 
@@ -179,7 +179,7 @@ final class SceneWidgetPart002 extends SceneWidget {
         try {
           this.integerState0243 = this.integerState0243 + 1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "gb.C(" + integerArgument1 + ',' + integerArgument2 + ',' + (rgbSpriteArgument3 != null ? "{...}" : "null") + ',' + (stringArgument4 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "gb.C(" + integerArgument1 + ',' + integerArgument2 + ',' + (rgbSpriteArgument3 != null ? "{...}" : "null") + ',' + (stringArgument4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -202,7 +202,7 @@ final class SceneWidgetPart002 extends SceneWidget {
           this.rgbSpriteArrayState0014 = rgbSpriteArrayArgument2;
           this.integerState0242 = integerArgument8;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "gb.<init>(" + (sceneWidgetArgument1 != null ? "{...}" : "null") + ',' + (rgbSpriteArrayArgument2 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument3 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument4 != null ? "{...}" : "null") + ',' + integerArgument5 + ',' + integerArgument6 + ',' + integerArgument7 + ',' + integerArgument8 + ',' + integerArgument9 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "gb.<init>(" + (sceneWidgetArgument1 != null ? "{...}" : "null") + ',' + (rgbSpriteArrayArgument2 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument3 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument4 != null ? "{...}" : "null") + ',' + integerArgument5 + ',' + integerArgument6 + ',' + integerArgument7 + ',' + integerArgument8 + ',' + integerArgument9 + ')');
         }
     }
 
@@ -217,7 +217,7 @@ final class SceneWidgetPart002 extends SceneWidget {
           this.integerArrayState0050[this.integerState0243] = integerArgument2;
           this.integerState0243 = this.integerState0243 + 1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "gb.L(" + (stringArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "gb.L(" + (stringArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ')');
         }
     }
 

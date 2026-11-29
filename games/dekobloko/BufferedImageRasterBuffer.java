@@ -6,7 +6,7 @@ import java.util.*;
 final class BufferedImageRasterBuffer extends Framebuffer {
     private java.awt.Component componentState0003;
 
-    final void performAction0424(int integerArgument1, byte byteArgument2, int integerArgument3, java.awt.Component componentArgument4) {
+    final void initializeFramebuffer(int integerArgument1, byte byteArgument2, int integerArgument3, java.awt.Component componentArgument4) {
         java.awt.image.DataBufferInt dataBufferIntLocal1 = null;
         java.awt.image.DirectColorModel directColorModelLocal2 = null;
         java.awt.image.WritableRaster writableRasterLocal3 = null;
@@ -26,7 +26,7 @@ final class BufferedImageRasterBuffer extends Framebuffer {
           return;
         }
         java.awt.Graphics graphicsLocal7 = (java.awt.Graphics) null;
-        this.performAction0421((byte) -42, (java.awt.Graphics) null, -83, -93);
+        this.drawFramebuffer((byte) -42, (java.awt.Graphics) null, -83, -93);
         this.integerState0190 = integerArgument1;
         this.integerState0191 = integerArgument3;
         this.integerArrayState0040 = new int[integerArgument3 * integerArgument1 + 1];
@@ -38,11 +38,11 @@ final class BufferedImageRasterBuffer extends Framebuffer {
         this.performAction0420((byte) -97);
     }
 
-    final void performAction0421(byte byteArgument1, java.awt.Graphics graphicsArgument2, int integerArgument3, int integerArgument4) {
+    final void drawFramebuffer(byte byteArgument1, java.awt.Graphics graphicsArgument2, int integerArgument3, int integerArgument4) {
         graphicsArgument2.drawImage(this.imageState0001, integerArgument3, integerArgument4, (java.awt.image.ImageObserver) ((Object) this.componentState0003));
         if (byteArgument1 <= 38) {
           java.awt.Graphics graphicsLocal1 = (java.awt.Graphics) null;
-          this.performAction0421((byte) -30, (java.awt.Graphics) null, -118, 16);
+          this.drawFramebuffer((byte) -30, (java.awt.Graphics) null, -118, 16);
         }
     }
 

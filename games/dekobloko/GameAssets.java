@@ -31,7 +31,7 @@ final class GameAssets {
         } catch (java.lang.RuntimeException caughtParameterLocal3) {
           caughtExceptionLocal1 = caughtParameterLocal3;
           runtimeExceptionLocal2 = caughtExceptionLocal1;
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeExceptionLocal2), "sh.C(" + byteArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeExceptionLocal2), "sh.C(" + byteArgument1 + ')');
         }
     }
 
@@ -43,7 +43,7 @@ final class GameAssets {
           ClientException.integerState0142 = -1;
           EmailValidationError.integerState0341 = integerArgument1;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "sh.D(" + integerArgument1 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "sh.D(" + integerArgument1 + ')');
         }
     }
 
@@ -115,7 +115,7 @@ final class GameAssets {
           } else {
             stackStringLocal10 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal9).append(stackStringLocal10).append(',').append(integerArgument5).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal9).append(stackStringLocal10).append(',').append(integerArgument5).append(')').toString());
         }
     }
 
@@ -166,7 +166,7 @@ final class GameAssets {
           } else {
             stackStringLocal7 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(',').append(integerArgument9).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal5), ((StringBuilder) (Object) stackStringBuilderLocal6).append(stackStringLocal7).append(',').append(integerArgument9).append(')').toString());
         }
     }
 
@@ -469,7 +469,7 @@ final class GameAssets {
           }
           byteArrayLocal13 = MixedSupport067.computeByteArray0840(-58, "waitingfor_backgrounds");
           if (null != byteArrayLocal13) {
-            MixedSupport103.stringState0436 = MixedSupport105.computeString1370(byteArrayLocal13, 2);
+            AlternateUsernameLoginCredentials.stringState0436 = MixedSupport105.computeString1370(byteArrayLocal13, 2);
           }
           byteArrayLocal14 = MixedSupport067.computeByteArray0840(-68, "loading_backgrounds");
           if (null != byteArrayLocal14) {
@@ -620,7 +620,7 @@ final class GameAssets {
           }
           byteArrayLocal50 = MixedSupport067.computeByteArray0840(-86, "stage_colon");
           if (null != byteArrayLocal50) {
-            MixedSupport103.stringState0437 = MixedSupport105.computeString1370(byteArrayLocal50, 2);
+            AlternateUsernameLoginCredentials.stringState0437 = MixedSupport105.computeString1370(byteArrayLocal50, 2);
           }
           byteArrayLocal51 = MixedSupport067.computeByteArray0840(-127, "theme_colon");
           if (byteArrayLocal51 != null) {
@@ -1140,7 +1140,7 @@ final class GameAssets {
           }
           byteArrayLocal180 = MixedSupport067.computeByteArray0840(-94, "instructions_titles_insingleplayer");
           if (null != byteArrayLocal180) {
-            MixedSupport043.stringState0185 = MixedSupport105.computeString1370(byteArrayLocal180, 2);
+            LoginCredentialPayload.stringState0185 = MixedSupport105.computeString1370(byteArrayLocal180, 2);
           }
           byteArrayLocal181 = MixedSupport067.computeByteArray0840(-36, "instructions_titles_specialitems");
           if (null != byteArrayLocal181) {
@@ -1498,7 +1498,7 @@ final class GameAssets {
           } else {
             stackStringLocal3 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal1), ((StringBuilder) (Object) stackStringBuilderLocal2).append(stackStringLocal3).append(')').toString());
         }
     }
 

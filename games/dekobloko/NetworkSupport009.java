@@ -338,7 +338,7 @@ final class NetworkSupport009 {
           } else {
             stackStringLocal24 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal22), ((StringBuilder) (Object) stackStringBuilderLocal23).append(stackStringLocal24).append(',').append(integerArgument14).append(',').append(integerArgument15).append(',').append(integerArgument16).append(',').append(integerArgument17).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal22), ((StringBuilder) (Object) stackStringBuilderLocal23).append(stackStringLocal24).append(',').append(integerArgument14).append(',').append(integerArgument15).append(',').append(integerArgument16).append(',').append(integerArgument17).append(')').toString());
         }
     }
 

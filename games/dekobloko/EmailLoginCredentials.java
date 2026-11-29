@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport090 extends MixedSupport043 {
+final class EmailLoginCredentials extends LoginCredentialPayload {
     private String stringState0375;
     static int integerState0548;
     static String stringState0376;
@@ -16,15 +16,15 @@ final class MixedSupport090 extends MixedSupport043 {
         return new LoginCredentials(MixedSupport033.computeString0493(116), MixedSupport032.computeBoolean0476((byte) -126));
     }
 
-    final void performAction0545(PacketBuffer packetBufferArgument1, byte byteArgument2) {
+    final void writeLoginCredentials(PacketBuffer packetBufferArgument1, byte byteArgument2) {
         try {
           packetBufferArgument1.writeNullCircumfixedString(8, this.stringState0377);
           if (byteArgument2 < 34) {
-            MixedSupport090.computeSceneWidgetPart0131142(-10, 21);
+            EmailLoginCredentials.computeSceneWidgetPart0131142(-10, 21);
           }
           packetBufferArgument1.writeBase38String(this.stringState0375, true);
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ob.D(" + (packetBufferArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ob.D(" + (packetBufferArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
         }
     }
 
@@ -45,15 +45,15 @@ final class MixedSupport090 extends MixedSupport043 {
           rgbSpriteArrayLocal3[integerLocal1] = rgbSpriteArrayLocal3[0];
         }
         if (integerArgument3 != -3932) {
-          MixedSupport090.performAction1141((byte) 72);
+          EmailLoginCredentials.performAction1141((byte) 72);
         }
         rgbSpriteArrayLocal4[4] = NetworkSupport012.createSolidColorSquare((byte) -122, 64, integerArgument2);
         return rgbSpriteArrayLocal4;
     }
 
-    final MixedSupport048 computeMixedSupport0480543(int integerArgument1) {
+    final LoginCredentialKind getLoginCredentialKind(int integerArgument1) {
         if (integerArgument1 != 18) {
-          return (MixedSupport048) null;
+          return (LoginCredentialKind) null;
         }
         return StartupArchiveLoadStep.mixedSupport048State0002;
     }
@@ -93,7 +93,7 @@ final class MixedSupport090 extends MixedSupport043 {
           } else {
             stackStringLocal4 = "{...}";
           }
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(byteArgument3).append(')').toString());
+          throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal2), ((StringBuilder) (Object) stackStringBuilderLocal3).append(stackStringLocal4).append(',').append(byteArgument3).append(')').toString());
         }
     }
 
@@ -102,7 +102,7 @@ final class MixedSupport090 extends MixedSupport043 {
         rgbSpriteArrayArrayArrayState0001 = (RgbSprite[][][]) null;
         stringState0376 = null;
         if (byteArgument1 < 86) {
-          MixedSupport090.computeRgbSpriteArray1143(-105, -21, 61, -11);
+          EmailLoginCredentials.computeRgbSpriteArray1143(-105, -21, 61, -11);
         }
         rawSoundState0015 = null;
     }
@@ -114,16 +114,16 @@ final class MixedSupport090 extends MixedSupport043 {
           MixedSupport100.rgbSpriteState0042.drawAdditive(integerArgument1, integerArgument4, integerArgument3 >> 2);
         }
         if (integerArgument2 != -299374302) {
-          MixedSupport090.performAction1141((byte) 0);
+          EmailLoginCredentials.performAction1141((byte) 0);
         }
     }
 
-    MixedSupport090(String stringArgument1, String stringArgument2) {
+    EmailLoginCredentials(String stringArgument1, String stringArgument2) {
         try {
           this.stringState0377 = stringArgument1;
           this.stringState0375 = stringArgument2;
         } catch (RuntimeException runtimeException) {
-          throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "ob.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (stringArgument2 != null ? "{...}" : "null") + ')');
+          throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ob.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (stringArgument2 != null ? "{...}" : "null") + ')');
         }
     }
 
