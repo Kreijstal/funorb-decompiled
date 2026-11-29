@@ -62,12 +62,12 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             var4 = StripedProgressWidget.a((byte) -126, param0);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!TutorialController.a((byte) 103, var4.charAt(0)) &&
-                !TutorialController.a((byte) 107, var4.charAt(var4.length() - 1))) {
+              if (!TutorialController.isNameSeparator((byte) 103, var4.charAt(0)) &&
+                !TutorialController.isNameSeparator((byte) 107, var4.charAt(var4.length() - 1))) {
                 var5 = 0;
                 for (var6 = 0; var6 < param0.length(); var6++) {
                   var7 = param0.charAt(var6);
-                  if (!TutorialController.a((byte) 91, (char) var7)) {
+                  if (!TutorialController.isNameSeparator((byte) 91, (char) var7)) {
                     var5 = 0;
                   } else {
                     var5++;

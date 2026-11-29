@@ -54,7 +54,7 @@ final class mh {
         }
         DisplayMode.field_i = DisplayMode.field_i | var3;
         TutorialText.field_a = TutorialText.field_a | var3;
-        SquadMemberProfile.field_k.addFirst(new hd(param1), -16611);
+        SquadMemberProfile.field_k.addFirst(new AchievementNotification(param1), -16611);
         if (!SocketArchiveNetworkClient.field_q) {
           if (!bk.c(-25704)) {
             RegistrationAgreementPane.a(4, -ge.field_e + oe.field_c, EquipmentInstance.field_e, param1, ArchiveIndex.field_e, AsyncUrlDownload.field_a, param2, (byte) 43);
@@ -95,7 +95,7 @@ final class mh {
             var6.draw(245, 199);
           }
           if (vi.field_p < ByteStorage.field_c) {
-            var7 = SquadInventory.field_f[hd.field_h];
+            var7 = SquadInventory.field_f[AchievementNotification.field_h];
             if (var7 != null) {
               var2_int = vi.field_p * (60 + var7.field_q) / ByteStorage.field_c;
               var3 = var2_int - 30;

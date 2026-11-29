@@ -25,10 +25,10 @@ final class o {
         RuntimeException var2 = null;
         var3 = Terraphoenix.field_V;
         try {
-          var4 = (fb) (hd.field_p.beginBackward(9272));
+          var4 = (fb) (AchievementNotification.field_p.beginBackward(9272));
           while (var4 != null) {
             mh.a(var4, param0, 0);
-            var4 = (fb) (hd.field_p.nextBackward((byte) -119));
+            var4 = (fb) (AchievementNotification.field_p.nextBackward((byte) -119));
           }
           if (param1 >= -38) {
             o.b(48, (byte) 24);

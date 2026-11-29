@@ -15,7 +15,7 @@ final class BattleState {
     static Sprite field_g;
     BattleUnit[] units;
     int field_k;
-    hk field_e;
+    MissionResult field_e;
     static rh field_l;
     boolean field_M;
     BattleMessage field_n;
@@ -366,7 +366,7 @@ final class BattleState {
         }
     }
 
-    final void c(byte param0) {
+    final void initializeBattleUnitReadiness(byte param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -556,7 +556,7 @@ final class BattleState {
             AgeValidator.field_q.field_g = this.field_y;
             AgeValidator.field_q.field_z = this.field_N;
             AgeValidator.field_q.field_c = this.field_j;
-            if (!AgeValidator.field_q.b(0)) {
+            if (!AgeValidator.field_q.updateTutorialProgress(0)) {
               return;
             }
           }
@@ -1452,7 +1452,7 @@ final class BattleState {
             }
           }
           if (!param1) {
-            this.field_e = (hk) null;
+            this.field_e = (MissionResult) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1774,7 +1774,7 @@ final class BattleState {
           }
           if (stackIn_330_0 == stackIn_330_1 &&
             mm.field_e >= 2) {
-            this.a(true);
+            this.clearEnemyActionPoints(true);
             this.advanceBattleTurn(this.client, (byte) -67);
           }
           return;
@@ -1805,7 +1805,7 @@ final class BattleState {
         }
     }
 
-    private final void a(int param0, Terraphoenix param1, boolean param2) {
+    private final void updateEnemyOrders(int param0, Terraphoenix param1, boolean param2) {
         int incrementValue$0 = 0;
         BattleUnit stackIn_70_0 = null;
         int stackIn_115_0 = 0;
@@ -1859,7 +1859,7 @@ final class BattleState {
         try {
           var4 = null;
           if (param0 != 22341) {
-            this.a(95, (Terraphoenix) null, false);
+            this.updateEnemyOrders(95, (Terraphoenix) null, false);
           }
           var6 = 0;
           scanLoop1: while (true) {
@@ -3092,7 +3092,7 @@ final class BattleState {
         }
     }
 
-    final void a(int param0, Terraphoenix param1) {
+    final void finalizeMissionResult(int param0, Terraphoenix param1) {
         int dupTemp$0 = 0;
         int dupTemp$1 = 0;
         int dupTemp$2 = 0;
@@ -3112,17 +3112,17 @@ final class BattleState {
         int dupTemp$16 = 0;
         int dupTemp$17 = 0;
         int dupTemp$18 = 0;
-        hk stackIn_138_0 = null;
+        MissionResult stackIn_138_0 = null;
         int stackIn_139_1 = 0;
-        hk stackIn_149_0 = null;
+        MissionResult stackIn_149_0 = null;
         int stackIn_150_1 = 0;
         BattleUnit stackIn_209_0 = null;
         SquadMemberProfile stackIn_210_0 = null;
-        hk stackIn_270_0 = null;
+        MissionResult stackIn_270_0 = null;
         int stackIn_271_1 = 0;
-        hk stackIn_293_0 = null;
+        MissionResult stackIn_293_0 = null;
         int stackIn_294_1 = 0;
-        hk stackIn_305_0 = null;
+        MissionResult stackIn_305_0 = null;
         int stackIn_306_1 = 0;
         int stackIn_476_0 = 0;
         int stackIn_523_0 = 0;
@@ -4097,7 +4097,7 @@ final class BattleState {
                 }
               } else {
                 if (AgeValidator.field_q != null) {
-                  AgeValidator.field_q.d((byte) 124);
+                  AgeValidator.field_q.drawTutorialTileHighlight((byte) 124);
                 }
               }
               break;
@@ -4922,7 +4922,7 @@ final class BattleState {
             AgeValidator.field_q = null;
           }
           if (AgeValidator.field_q != null) {
-            AgeValidator.field_q.a((byte) -100);
+            AgeValidator.field_q.drawTutorialPanel((byte) -100);
           }
           if (var3_int != 0 &&
             !li.field_a) {
@@ -5236,7 +5236,7 @@ final class BattleState {
         }
     }
 
-    private final void a(boolean param0) {
+    private final void clearEnemyActionPoints(boolean param0) {
         RuntimeException runtimeException = null;
         int var2_int = 0;
         int var3 = 0;
@@ -5527,12 +5527,12 @@ final class BattleState {
                   MusicPatch.playIndexedSoundEffectWithIntGuard(91, 89);
                   if (var7 != 0) {
                     MusicPatch.playIndexedSoundEffectWithIntGuard(57, 90);
-                    this.a(0, param0);
+                    this.finalizeMissionResult(0, param0);
                   }
                 }
               } else {
                 MusicPatch.playIndexedSoundEffectWithIntGuard(57, 90);
-                this.a(0, param0);
+                this.finalizeMissionResult(0, param0);
               }
             }
             if (this.field_A &&
@@ -5544,7 +5544,7 @@ final class BattleState {
             if (var4Lifetime1 == 0 &&
               !this.field_J ||
               var3_int == 0) {
-              this.a(-125, param0);
+              this.finalizeMissionResult(-125, param0);
             }
             this.map.refreshSquadVisibilityGrid((byte) -19);
             return;
@@ -5664,7 +5664,7 @@ final class BattleState {
                         if (null != AgeValidator.field_q) {
                             /* Inlined CFG state: 4. */
                             {
-                                AgeValidator.field_q.a(false);
+                                AgeValidator.field_q.advanceTutorialCamera(false);
                                 statePc = 5;
                                 continue scanLoop1;
                             }
@@ -7352,7 +7352,7 @@ final class BattleState {
                 }
                 case 232: {
                     try {
-                        this.a(41, param1);
+                        this.finalizeMissionResult(41, param1);
                         statePc = 233;
                         continue scanLoop1;
                     } catch (Throwable stateCaught_232) {
@@ -8129,7 +8129,7 @@ final class BattleState {
                                                         /* Inlined CFG state: 342. */
                                                         {
                                                             this.expireBattleMessageById(29518, 9);
-                                                            this.addUniqueBattleMessage(4, ch.field_h, -110);
+                                                            this.addUniqueBattleMessage(4, ResearchScreen.field_h, -110);
                                                             statePc = 343;
                                                             continue scanLoop1;
                                                         }
@@ -11789,7 +11789,7 @@ final class BattleState {
                                 } else {
                                     /* Inlined CFG state: 898. */
                                     {
-                                        this.a(22341, param1, var7 != 0);
+                                        this.updateEnemyOrders(22341, param1, var7 != 0);
                                         if (var12 == 0) {
                                             statePc = 903;
                                             continue scanLoop1;
@@ -12082,7 +12082,7 @@ final class BattleState {
           li.field_a = false;
           this.field_r = false;
           this.field_A = false;
-          this.field_e = new hk();
+          this.field_e = new MissionResult();
           var2_int = 0;
           var3 = 0;
           var4 = 0;
@@ -13150,7 +13150,7 @@ final class BattleState {
               this.field_d = 1;
             }
             if (this.field_u) {
-              this.c((byte) -116);
+              this.initializeBattleUnitReadiness((byte) -116);
             }
             if (AgeValidator.field_q == null) {
               return;
@@ -13158,7 +13158,7 @@ final class BattleState {
             if (Archive.field_a <= 0) {
               return;
             }
-            AgeValidator.field_q.c((byte) 51);
+            AgeValidator.field_q.resetTutorialBattleSetup((byte) 51);
             this.field_B = -1;
             stackIn_767_0 = null;
           }

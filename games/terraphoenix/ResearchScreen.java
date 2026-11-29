@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ch {
+final class ResearchScreen {
     boolean field_b;
     boolean field_a;
     private int field_e;
@@ -12,7 +12,7 @@ final class ch {
     int field_i;
     static int field_c;
 
-    private final void a(int param0, int param1, int param2, Terraphoenix param3, boolean param4, int param5) {
+    private final void drawResearchEquipmentCard(int param0, int param1, int param2, Terraphoenix param3, boolean param4, int param5) {
         RuntimeException stackIn_69_0 = null;
         StringBuilder stackIn_69_1 = null;
         String stackIn_70_2 = null;
@@ -113,7 +113,7 @@ final class ch {
           }
           if (param2 != 319) {
             var10 = (Terraphoenix) null;
-            this.a(110, (Terraphoenix) null);
+            this.drawResearchScreen(110, (Terraphoenix) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -139,13 +139,13 @@ final class ch {
 
     public static void b(int param0) {
         if (param0 != 6195) {
-          ch.c(-99);
+          ResearchScreen.c(-99);
         }
         field_h = null;
         field_g = null;
     }
 
-    private final ch a(int param0) {
+    private final ResearchScreen advanceResearchScreenExit(int param0) {
         this.field_i = this.field_i - 8;
         if (param0 >= this.field_i) {
           return null;
@@ -202,7 +202,7 @@ final class ch {
         return new rh[]{RichTextWidget.field_K, ArchiveRequest.field_z, lf.field_f, ArchiveRequest.field_u, fl.field_e, BitPacketBuffer.field_p, BitPacketBuffer.field_n, oe.field_d, GameApplet.field_f, EmailFormatValidator.field_p, ai.field_b, BattleState.field_l, AgeValidator.field_n, wg.field_b};
     }
 
-    final void a(int param0, Terraphoenix param1) {
+    final void drawResearchScreen(int param0, Terraphoenix param1) {
         RuntimeException stackIn_350_0 = null;
         StringBuilder stackIn_350_1 = null;
         String stackIn_351_2 = null;
@@ -390,13 +390,13 @@ final class ch {
             if (!od.field_c[17].field_t &&
               param1.field_I.field_a[17] > 0) {
               bj.field_g.drawTransparentWithIntensity(this.field_i + 57, var3_int, var5);
-              this.a(17, 16777215, 319, param1, false, var3_int);
+              this.drawResearchEquipmentCard(17, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
             if (!sj.field_a[2].field_l &&
               4 < param1.field_Bb) {
               bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
-              this.a(false, (byte) 124, 2, var3_int, param1, 16777215);
+              this.drawResearchArmorCard(false, (byte) 124, 2, var3_int, param1, 16777215);
               var3_int += 92;
             }
             if (0 < param1.field_jb &&
@@ -404,7 +404,7 @@ final class ch {
               sj.field_a[2].field_l &&
               od.field_c[17].field_t) {
               bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
-              this.a(false, (byte) 29, 3, var3_int, param1, 16777215);
+              this.drawResearchArmorCard(false, (byte) 29, 3, var3_int, param1, 16777215);
               var3_int += 92;
             }
           }
@@ -412,34 +412,34 @@ final class ch {
             !od.field_c[11].field_t &&
             param1.field_I.field_a[11] > 0) {
             bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
-            this.a(11, 16777215, 319, param1, false, var3_int);
+            this.drawResearchEquipmentCard(11, 16777215, 319, param1, false, var3_int);
             var3_int += 92;
           }
           if (param1.field_hb == 4) {
             if (!od.field_c[6].field_t) {
               bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
-              this.a(6, 16777215, 319, param1, false, var3_int);
+              this.drawResearchEquipmentCard(6, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
             if (param1.field_jb > 0 &&
               !od.field_c[7].field_t &&
               od.field_c[6].field_t) {
               bj.field_g.drawTransparentWithIntensity(this.field_i + 57, var3_int, var5);
-              this.a(7, 16777215, 319, param1, false, var3_int);
+              this.drawResearchEquipmentCard(7, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
             if (param1.field_jb > 0 &&
               !od.field_c[10].field_t &&
               od.field_c[9].field_t) {
               bj.field_g.drawTransparentWithIntensity(this.field_i + 57, var3_int, var5);
-              this.a(10, 16777215, 319, param1, false, var3_int);
+              this.drawResearchEquipmentCard(10, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
             if (0 < param1.field_jb &&
               !od.field_c[16].field_t &&
               od.field_c[13].field_t) {
               bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
-              this.a(16, 16777215, 319, param1, false, var3_int);
+              this.drawResearchEquipmentCard(16, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
           }
@@ -447,34 +447,34 @@ final class ch {
             if (!od.field_c[8].field_t &&
               param1.field_I.field_a[8] > 0) {
               bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
-              this.a(8, 16777215, 319, param1, false, var3_int);
+              this.drawResearchEquipmentCard(8, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
             if (!od.field_c[9].field_t &&
               param1.field_I.field_a[9] > 0) {
               bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
-              this.a(9, 16777215, param0 + 3569, param1, false, var3_int);
+              this.drawResearchEquipmentCard(9, 16777215, param0 + 3569, param1, false, var3_int);
               var3_int += 92;
             }
             if (!od.field_c[12].field_t &&
               od.field_c[8].field_t &&
               param1.field_I.field_a[12] > 0) {
               bj.field_g.drawTransparentWithIntensity(this.field_i + 57, var3_int, var5);
-              this.a(12, 16777215, 319, param1, false, var3_int);
+              this.drawResearchEquipmentCard(12, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
             if (!od.field_c[13].field_t &&
               od.field_c[8].field_t &&
               0 < param1.field_I.field_a[13]) {
               bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
-              this.a(13, 16777215, 319, param1, false, var3_int);
+              this.drawResearchEquipmentCard(13, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
             if (!od.field_c[14].field_t &&
               od.field_c[12].field_t &&
               param1.field_I.field_a[14] > 0) {
               bj.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, var5);
-              this.a(14, 16777215, 319, param1, false, var3_int);
+              this.drawResearchEquipmentCard(14, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
             if (!od.field_c[15].field_t &&
@@ -482,7 +482,7 @@ final class ch {
               od.field_c[12].field_t &&
               param1.field_I.field_a[15] > 0) {
               bj.field_g.drawTransparentWithIntensity(this.field_i + 57, var3_int, var5);
-              this.a(15, 16777215, 319, param1, false, var3_int);
+              this.drawResearchEquipmentCard(15, 16777215, 319, param1, false, var3_int);
               var3_int += 92;
             }
           }
@@ -550,7 +550,7 @@ final class ch {
               }
               if (decompiledFrameRemainder0) {
                 BattleState.field_g.drawTransparentWithIntensity(this.field_i + 57, var3_int, 384);
-                this.a(var6_int, 16777215, param0 + 3569, param1, true, var3_int);
+                this.drawResearchEquipmentCard(var6_int, 16777215, param0 + 3569, param1, true, var3_int);
                 var3_int += 92;
               }
             }
@@ -559,7 +559,7 @@ final class ch {
             if (sj.field_a[var6_int].field_l &&
               2 == param1.field_hb) {
               BattleState.field_g.drawTransparentWithIntensity(57 + this.field_i, var3_int, 384);
-              this.a(true, (byte) -128, var6_int, var3_int, param1, 0);
+              this.drawResearchArmorCard(true, (byte) -128, var6_int, var3_int, param1, 0);
               var3_int += 92;
             }
           }
@@ -816,7 +816,7 @@ final class ch {
         }
         if (param0 != -79) {
           var9 = (int[]) null;
-          ch.a(-64, -120, 87, (int[]) null, 24);
+          ResearchScreen.a(-64, -120, 87, (int[]) null, 24);
         }
         IntrusiveNodeHashTable.a(1, StandardContentDialog.field_ib);
         ob.b();
@@ -827,7 +827,7 @@ final class ch {
         }
         MessageKeys.a(false);
         if (kf.field_f >= 150) {
-          hd.field_l.drawWithOpacity(var3 + 15, 10 + var4, var5);
+          AchievementNotification.field_l.drawWithOpacity(var3 + 15, 10 + var4, var5);
         } else {
           StandardContentDialog.field_ib.drawHalfSize(var3, var4);
         }
@@ -857,7 +857,7 @@ final class ch {
         return;
     }
 
-    ch() {
+    ResearchScreen() {
         this.field_e = -1;
         this.field_f = -1;
         this.field_i = -356;
@@ -865,23 +865,23 @@ final class ch {
         this.field_a = false;
     }
 
-    final ch a(byte param0, Terraphoenix param1) {
+    final ResearchScreen advanceResearchScreenTransition(byte param0, Terraphoenix param1) {
         RuntimeException var3 = null;
         Terraphoenix var4 = null;
-        ch stackIn_3_0 = null;
+        ResearchScreen stackIn_3_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.field_a) {
-            stackIn_3_0 = this.a(-356);
+            stackIn_3_0 = this.advanceResearchScreenExit(-356);
             return stackIn_3_0;
           }
           if (this.field_i >= 0) {
             if (param0 != -29) {
               var4 = (Terraphoenix) null;
-              this.a(false, (byte) -11, -60, -33, (Terraphoenix) null, -119);
+              this.drawResearchArmorCard(false, (byte) -11, -60, -33, (Terraphoenix) null, -119);
             }
             return this;
           }
@@ -907,7 +907,7 @@ final class ch {
         }
     }
 
-    private final void a(boolean param0, byte param1, int param2, int param3, Terraphoenix param4, int param5) {
+    private final void drawResearchArmorCard(boolean param0, byte param1, int param2, int param3, Terraphoenix param4, int param5) {
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;

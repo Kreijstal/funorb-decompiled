@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hk {
+final class MissionResult {
     int field_m;
     static IndexedSprite[] field_d;
     int field_i;
@@ -24,7 +24,7 @@ final class hk {
           return;
         }
         java.awt.Canvas var2 = (java.awt.Canvas) null;
-        hk.a((java.awt.Canvas) null, (byte) 22);
+        MissionResult.a((java.awt.Canvas) null, (byte) 22);
         field_c = null;
         field_a = null;
     }
@@ -150,7 +150,7 @@ final class hk {
             va.field_g = param0;
             if (param1 != 3) {
               var6 = (java.awt.Component) null;
-              hk.attachKeyboardListeners((java.awt.Component) null, (byte) 83);
+              MissionResult.attachKeyboardListeners((java.awt.Component) null, (byte) 83);
             }
             try {
               var7 = param2.getParameter("cookieprefix");
@@ -229,7 +229,7 @@ final class hk {
         }
     }
 
-    hk() {
+    MissionResult() {
         this.field_m = 0;
         this.field_i = 0;
         this.field_b = 0;

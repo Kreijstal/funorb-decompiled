@@ -263,7 +263,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             } else {
               var9_ref_String = LevelEditor.field_j.readNullableString(-1915115064);
               if (var9_ref_String != null) {
-                hk.writeAppletSettingsCookie(var9_ref_String, (byte) 3, dg.a(false));
+                MissionResult.writeAppletSettingsCookie(var9_ref_String, (byte) 3, dg.a(false));
               }
             }
             WidgetContainer.g(param5 ^ -17496);

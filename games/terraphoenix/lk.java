@@ -44,7 +44,7 @@ final class lk {
             var1 = EditableTextField.g((byte) 123);
           }
           if (var1.length() == 0) {
-            var1 = hd.field_k;
+            var1 = AchievementNotification.field_k;
           }
           return var1;
         }
@@ -57,7 +57,7 @@ final class lk {
           var1Lifetime1 = EditableTextField.g((byte) 123);
         }
         if (var1Lifetime1.length() == 0) {
-          var1Lifetime1 = hd.field_k;
+          var1Lifetime1 = AchievementNotification.field_k;
         }
         return var1Lifetime1;
     }

@@ -331,7 +331,7 @@ final class GrowableIntArray {
           if (param0 != 43) {
             field_h = (String) null;
           }
-          MouseWheelInput.field_b = ch.mouseY;
+          MouseWheelInput.field_b = ResearchScreen.mouseY;
           ja.field_l = sj.field_c;
           sj.field_c = false;
           DiskArchiveRequest.field_I = MusicPatchNode.field_z;
@@ -369,10 +369,10 @@ final class GrowableIntArray {
           if (!PasswordValidator.field_q.tryLoadGroupByName(param0 - 2, "commonui")) {
             return 80;
           }
-          if (!ch.field_g.ensureIndexLoaded(0)) {
+          if (!ResearchScreen.field_g.ensureIndexLoaded(0)) {
             return 82;
           }
-          if (!ch.field_g.tryLoadAllGroups((byte) -128)) {
+          if (!ResearchScreen.field_g.tryLoadAllGroups((byte) -128)) {
             return 86;
           }
         } else {
@@ -388,10 +388,10 @@ final class GrowableIntArray {
           if (!PasswordValidator.field_q.tryLoadGroupByName(param0 ^ 2, "commonui")) {
             return 60;
           }
-          if (!ch.field_g.ensureIndexLoaded(0)) {
+          if (!ResearchScreen.field_g.ensureIndexLoaded(0)) {
             return 70;
           }
-          if (!ch.field_g.tryLoadAllGroups((byte) -128)) {
+          if (!ResearchScreen.field_g.tryLoadAllGroups((byte) -128)) {
             return 80;
           }
         }

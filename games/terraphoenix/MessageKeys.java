@@ -1718,7 +1718,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("create_optin_news_tooltip", false);
                 if (null != var2) {
-                  hd.field_j = ll.a(0, var2);
+                  AchievementNotification.field_j = ll.a(0, var2);
                 }
                 var2 = IntHashTable.a("create_u13_email_tooltip", false);
                 if (null != var2) {
@@ -3004,7 +3004,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("DEFAULT_PLAYER_NAME", false);
                 if (var2 != null) {
-                  hd.field_k = ll.a(param0 - 3, var2);
+                  AchievementNotification.field_k = ll.a(param0 - 3, var2);
                 }
                 var2 = IntHashTable.a("mustlogin1", false);
                 if (var2 != null) {

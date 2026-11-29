@@ -60,7 +60,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               ll.correctedCurrentTimeMillis(1000) - SpriteState.field_x > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
-                if (var2.width < hd.field_i) {
+                if (var2.width < AchievementNotification.field_i) {
                   return;
                 }
                 if (dj.field_a > var2.height) {
@@ -774,7 +774,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               MusicPatchEnvelope.field_f = this;
               ng.field_v = 0;
               ja.field_j = param4;
-              hd.field_i = param4;
+              AchievementNotification.field_i = param4;
               wc.field_p = param6;
               dj.field_a = param6;
               if (param1 != 50) {

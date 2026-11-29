@@ -10,7 +10,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (a.mouseHandler != null) {
             ng.field_t = 0;
             ie.mouseX = -1;
-            ch.mouseY = -1;
+            ResearchScreen.mouseY = -1;
             sj.field_c = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -23,7 +23,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null != a.mouseHandler) {
             ng.field_t = 0;
             ie.mouseX = param0.getX();
-            ch.mouseY = param0.getY();
+            ResearchScreen.mouseY = param0.getY();
             sj.field_c = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -162,7 +162,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null != a.mouseHandler) {
             ng.field_t = 0;
             ie.mouseX = param0.getX();
-            ch.mouseY = param0.getY();
+            ResearchScreen.mouseY = param0.getY();
             sj.field_c = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -175,7 +175,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (a.mouseHandler != null) {
             ng.field_t = 0;
             ie.mouseX = param0.getX();
-            ch.mouseY = param0.getY();
+            ResearchScreen.mouseY = param0.getY();
             sj.field_c = true;
           }
         } catch (RuntimeException runtimeException) {

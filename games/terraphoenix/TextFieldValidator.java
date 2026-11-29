@@ -82,7 +82,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         int var4;
         rh[] var5;
         var4 = Terraphoenix.field_V;
-        var5 = ch.c(param0 ^ -71);
+        var5 = ResearchScreen.c(param0 ^ -71);
         var2 = var5;
         var3 = 0;
         if (param0 != 33) {

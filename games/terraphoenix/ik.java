@@ -23,14 +23,14 @@ final class ik {
           var3 = var2.field_r;
           var4 = var2.field_t;
           ja.c((byte) 88);
-          hd.field_l = new Sprite(var3, var4 * 3 / 4);
-          hd.field_l.bindAsRenderTarget();
+          AchievementNotification.field_l = new Sprite(var3, var4 * 3 / 4);
+          AchievementNotification.field_l.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          ValidatedTextField.field_Y = new Sprite(var3, var4 - hd.field_l.field_t);
+          ValidatedTextField.field_Y = new Sprite(var3, var4 - AchievementNotification.field_l.field_t);
           ValidatedTextField.field_Y.bindAsRenderTarget();
           int var5 = -112 % ((param1 + 32) / 48);
-          var2.drawOpaque(0, -hd.field_l.field_t);
-          ValidatedTextField.field_Y.field_v = hd.field_l.field_t;
+          var2.drawOpaque(0, -AchievementNotification.field_l.field_t);
+          ValidatedTextField.field_Y.field_v = AchievementNotification.field_l.field_t;
           MessageKeys.a(false);
         } catch (RuntimeException runtimeException) {
           throw qk.wrapException((Throwable) ((Object) runtimeException), "ik.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

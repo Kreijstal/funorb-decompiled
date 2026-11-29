@@ -193,14 +193,14 @@ final class StripedProgressWidget extends UiWidget {
           var2_int = 0;
           var3 = param1.length();
           while (var2_int < var3) {
-            if (TutorialController.a((byte) 114, param1.charAt(var2_int))) {
+            if (TutorialController.isNameSeparator((byte) 114, param1.charAt(var2_int))) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var3 > var2_int) {
-            if (TutorialController.a((byte) 110, param1.charAt(-1 + var3))) {
+            if (TutorialController.isNameSeparator((byte) 110, param1.charAt(-1 + var3))) {
               var3--;
               continue;
             }

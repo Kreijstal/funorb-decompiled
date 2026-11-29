@@ -91,7 +91,7 @@ abstract class ResizableModalDialog extends ModalDialog {
               }
             }
             if (ByteStorage.field_f <= vi.field_p) {
-              hd.field_h = vi.field_q;
+              AchievementNotification.field_h = vi.field_q;
               if (ve.field_c) {
                 vi.field_q = vi.field_q + 1;
                 if (var2_int <= vi.field_q) {
@@ -322,7 +322,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           var7Lifetime1++;
           var8Lifetime1++;
         }
-        hd.field_o.draw(this.width + param0 - 90, 10 + param1);
+        AchievementNotification.field_o.draw(this.width + param0 - 90, 10 + param1);
         gd.a(param1 + 35, BattleState.field_p, 5 + param0, 121, this.width - 10);
         gd.a(-22 + (this.height + param1), qb.field_f, param0, 126, this.width);
         var4Lifetime2 = this.height - 79;
@@ -529,7 +529,7 @@ abstract class ResizableModalDialog extends ModalDialog {
               }
             }
             if (ByteStorage.field_f <= vi.field_p) {
-              hd.field_h = vi.field_q;
+              AchievementNotification.field_h = vi.field_q;
               if (ve.field_c) {
                 vi.field_q = vi.field_q + 1;
                 if (var2_int <= vi.field_q) {

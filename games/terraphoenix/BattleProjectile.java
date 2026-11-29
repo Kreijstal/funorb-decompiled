@@ -997,10 +997,10 @@ final class BattleProjectile {
           if (var2 == 1) {
             var4Lifetime1 = var28.readUnsignedShort(-25578);
             var5_long = var28.readLong((byte) 78);
-            var7_ref_fb = (fb) (hd.field_p.beginBackward(9272));
+            var7_ref_fb = (fb) (AchievementNotification.field_p.beginBackward(9272));
             while (var7_ref_fb != null) {
               if (var7_ref_fb.field_s != var4Lifetime1) {
-                var7_ref_fb = (fb) (hd.field_p.nextBackward((byte) -119));
+                var7_ref_fb = (fb) (AchievementNotification.field_p.nextBackward((byte) -119));
                 continue;
               }
               break;
@@ -1189,7 +1189,7 @@ final class BattleProjectile {
         try {
           BattleState.field_p = ig.a(param0, 0, "frame_top", "commonui");
           qb.field_f = ig.a(param0, 0, "frame_bottom", "commonui");
-          hd.field_o = IntrusiveNodeHashTable.a("jagex_logo_grey", "commonui", param0, param3 + 2039);
+          AchievementNotification.field_o = IntrusiveNodeHashTable.a("jagex_logo_grey", "commonui", param0, param3 + 2039);
           i.field_c = ig.a(param0, 0, "button", "commonui");
           AccountRequestState.field_c = IterableNodeHashTable.a("validation", (byte) -90, "commonui", param0);
           ra.field_l = (BitmapFont) ((Object) ec.a("commonui", 8192, param1, param0, "arezzo12"));
@@ -1198,10 +1198,10 @@ final class BattleProjectile {
           var18 = new Sprite(param2.getFileByName("button.gif", "", -21653), (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_G));
           qb.a("dropdown", (byte) -36, "commonui", param0);
           var5 = lf.a(true, "commonui", "screen_options", param0);
-          hk.field_d = new IndexedSprite[4];
+          MissionResult.field_d = new IndexedSprite[4];
           ng.field_u = new IndexedSprite[4];
           o.field_c = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{o.field_c, ng.field_u, hk.field_d};
+          var6 = new IndexedSprite[][]{o.field_c, ng.field_u, MissionResult.field_d};
           var20 = new int[4][];
           var17 = var20;
           var7 = var17;

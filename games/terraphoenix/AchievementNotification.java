@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hd extends IntrusiveNode {
+final class AchievementNotification extends IntrusiveNode {
     static String field_j;
     static fb field_q;
     static Sprite field_l;
@@ -26,7 +26,7 @@ final class hd extends IntrusiveNode {
         }
     }
 
-    hd(int param0) {
+    AchievementNotification(int param0) {
         this.field_n = param0;
     }
 

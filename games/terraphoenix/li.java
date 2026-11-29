@@ -129,12 +129,12 @@ final class li {
           var4 = StripedProgressWidget.a((byte) 6, param1);
           if (var4 != null &&
             var4.length() >= 1) {
-            if (!TutorialController.a((byte) 120, var4.charAt(0)) &&
-              !TutorialController.a((byte) 117, var4.charAt(var4.length() - 1))) {
+            if (!TutorialController.isNameSeparator((byte) 120, var4.charAt(0)) &&
+              !TutorialController.isNameSeparator((byte) 117, var4.charAt(var4.length() - 1))) {
               var5 = 0;
               for (var6 = 0; param1.length() > var6; var6++) {
                 var7 = param1.charAt(var6);
-                if (TutorialController.a((byte) 88, (char) var7)) {
+                if (TutorialController.isNameSeparator((byte) 88, (char) var7)) {
                   var5++;
                 } else {
                   var5 = 0;

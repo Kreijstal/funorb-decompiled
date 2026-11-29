@@ -234,7 +234,7 @@ final class SquadMemberProfile {
         if (param0 < 19) {
           return;
         }
-        hk.a(a.field_b, (byte) -91);
+        MissionResult.a(a.field_b, (byte) -91);
         a.field_b.a(DirectByteStorage.field_l, 4);
         a.field_b = null;
         if (ab.field_b != null) {
@@ -244,7 +244,7 @@ final class SquadMemberProfile {
     }
 
     final static void d(int param0) {
-        int var1 = LevelEditor.a(-1);
+        int var1 = LevelEditor.getSharedPanelWidth(-1);
         int var2 = mc.a(55);
         FullscreenFocusCanvas.field_a.a(var1 + (nb.field_e << 1), vi.field_o - nb.field_e, var2 + (InteractiveWidget.field_D << 1), 0, -InteractiveWidget.field_D + jh.field_m);
         if (param0 != -6513) {

@@ -292,7 +292,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 77, "backtoms");
                 if (var2 != null) {
-                  hd.field_m = ll.a(0, var2);
+                  AchievementNotification.field_m = ll.a(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 111, "beginmission");
                 if (null != var2) {
@@ -328,7 +328,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 73, "evacuate");
                 if (var2 != null) {
-                  ch.field_h = ll.a(0, var2);
+                  ResearchScreen.field_h = ll.a(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 87, "evacmother");
                 if (null != var2) {
@@ -544,7 +544,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 72, "stockcolon");
                 if (var2 != null) {
-                  hk.field_c = ll.a(0, var2);
+                  MissionResult.field_c = ll.a(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 121, "outofstock");
                 if (var2 != null) {

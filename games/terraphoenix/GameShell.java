@@ -158,7 +158,7 @@ abstract class GameShell extends GameApplet {
         ji.a(this.field_A, this.field_s, this.field_v, param5, param1 - 4915, this.field_w, this.field_t, DirectByteStorage.field_l, 5000, param1, this.field_x, param6, PasswordValidator.field_o, this.field_B);
         pe.a(this.field_B, this.field_w, param6, this.field_A, this.field_v, PasswordValidator.field_o, 128, DirectByteStorage.field_l, this.field_x);
         wd.a(false);
-        lk.field_d = TutorialController.c(-3109);
+        lk.field_d = TutorialController.createMouseWheelInput(-3109);
         NameSuggestionsPanel.a((byte) 29, DisplayNameSelectionPanel.field_G);
         f.field_g = param7;
         fg.field_b = param4;
@@ -342,7 +342,7 @@ abstract class GameShell extends GameApplet {
         if (ra.c((byte) 66)) {
           var3 = 1200 * BitPacketBuffer.getTicksPerSecond((byte) -127);
           if (this.field_q ||
-            !(var3 >= ch.a((byte) -5)) &&
+            !(var3 >= ResearchScreen.a((byte) -5)) &&
             !(var3 >= wj.a(-127))) {
             this.field_q = false;
             WidgetContainer.g(-17464);
@@ -438,7 +438,7 @@ abstract class GameShell extends GameApplet {
           }
           bi.field_d = RichTextWidget.a(false, true, TextLayout.field_d, (byte) 62, 1);
           PasswordValidator.field_q = RichTextWidget.a(false, true, ik.field_b, (byte) 62, 1);
-          ch.field_g = RichTextWidget.a(false, true, f.field_g, (byte) 62, 1);
+          ResearchScreen.field_g = RichTextWidget.a(false, true, f.field_g, (byte) 62, 1);
           LoginPanel.field_H = 2;
           TextFieldValidator.field_i = PasswordValidator.field_q;
           ByteStorage.field_d = bi.field_d;
@@ -461,13 +461,13 @@ abstract class GameShell extends GameApplet {
           }
         }
         if (LoginPanel.field_H == 3 &&
-          NetworkArchiveRequest.areStartupUiAssetsReady(PasswordValidator.field_q, ch.field_g, false, bi.field_d) &&
-          GameShell.a((byte) 103, ch.field_g)) {
+          NetworkArchiveRequest.areStartupUiAssetsReady(PasswordValidator.field_q, ResearchScreen.field_g, false, bi.field_d) &&
+          GameShell.a((byte) 103, ResearchScreen.field_g)) {
           IntrusiveDeque.e(-119);
           DropTargetWidgetContainer.clearStaticReferences(-7958);
           TutorialController.field_e = TextHotspotBounds.field_k;
           wd.field_b = false;
-          NameSuggestionsPanel.a(ch.field_g, DelegatingCanvas.field_c, PasswordValidator.field_q, bi.field_d, (byte) -22);
+          NameSuggestionsPanel.a(ResearchScreen.field_g, DelegatingCanvas.field_c, PasswordValidator.field_q, bi.field_d, (byte) -22);
           if (ea.field_j ||
             i.field_d != null) {
             stackIn_103_0 = !(ea.field_j);
@@ -482,8 +482,8 @@ abstract class GameShell extends GameApplet {
             kj.field_b = TextFieldValidator.f(-25177);
             sa.field_d = qa.a((byte) -110);
           }
-          bb.a(ch.field_g, -94, sa.field_d, kj.field_b);
-          ch.field_g = null;
+          bb.a(ResearchScreen.field_g, -94, sa.field_d, kj.field_b);
+          ResearchScreen.field_g = null;
           bi.field_d = null;
           PasswordValidator.field_q = null;
           LoginPanel.a(-31312, (java.applet.Applet) (this));
@@ -525,7 +525,7 @@ abstract class GameShell extends GameApplet {
         }
         if (!param1 &&
           ai.field_h) {
-          hk.a(DisplayNameSelectionPanel.field_G, (byte) 112);
+          MissionResult.a(DisplayNameSelectionPanel.field_G, (byte) 112);
           this.d(0);
           NameSuggestionsPanel.a((byte) -128, DisplayNameSelectionPanel.field_G);
         }

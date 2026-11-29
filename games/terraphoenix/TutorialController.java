@@ -32,7 +32,7 @@ final class TutorialController {
     int field_z;
     private int field_p;
 
-    final static MouseWheelInput c(int param0) {
+    final static MouseWheelInput createMouseWheelInput(int param0) {
         try {
           Throwable var1 = null;
           MouseWheelInput stackIn_3_0 = null;
@@ -55,7 +55,7 @@ final class TutorialController {
         }
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isNameSeparator(byte param0, char param1) {
         boolean stackIn_9_0 = false;
         if (param0 <= 68) {
           field_h = -126;
@@ -64,7 +64,7 @@ final class TutorialController {
         return stackIn_9_0;
     }
 
-    final boolean b(int param0) {
+    final boolean updateTutorialProgress(int param0) {
         boolean stackIn_262_0 = false;
         int var2;
         int var3;
@@ -246,7 +246,7 @@ final class TutorialController {
               this.field_B = this.field_l + 1;
               this.field_l = this.field_B;
               this.field_d = this.field_l;
-              this.a(false, 17097);
+              this.configureTutorialStep(false, 17097);
             }
           }
           if (this.field_l == this.field_d &&
@@ -394,7 +394,7 @@ final class TutorialController {
                 if (this.field_d < this.field_l) {
                   this.field_d = this.field_l;
                 }
-                this.a(false, param0 ^ 17097);
+                this.configureTutorialStep(false, param0 ^ 17097);
               }
             }
           } else {
@@ -490,7 +490,7 @@ final class TutorialController {
         }
     }
 
-    final void a(byte param0) {
+    final void drawTutorialPanel(byte param0) {
         int var2;
         int var3;
         int var4;
@@ -509,7 +509,7 @@ final class TutorialController {
           return;
         }
         if (param0 != -100) {
-          this.b(120);
+          this.updateTutorialProgress(120);
         }
         var2 = 40;
         if (this.field_p == 1) {
@@ -694,14 +694,14 @@ final class TutorialController {
         TextLayout.field_a = MouseWheelInput.a(var5 * var2, var2 * var4, 0);
     }
 
-    final void a(boolean param0) {
+    final void advanceTutorialCamera(boolean param0) {
         int var2;
         int var3;
         BattleUnit var4;
         int var2Lifetime1;
         int var3Lifetime1;
         if (param0) {
-          this.b(117);
+          this.updateTutorialProgress(117);
         }
         if (this.field_l == this.field_d &&
           9 == this.field_l) {
@@ -713,7 +713,7 @@ final class TutorialController {
             this.field_B = 1 + this.field_l;
             this.field_l = this.field_B;
             this.field_d = this.field_l;
-            this.a(false, 17097);
+            this.configureTutorialStep(false, 17097);
           }
         }
         if (this.field_l == this.field_d &&
@@ -727,7 +727,7 @@ final class TutorialController {
         }
     }
 
-    final void c(byte param0) {
+    final void resetTutorialBattleSetup(byte param0) {
         MapTile var5 = null;
         BattleUnit dupTemp$0 = null;
         MapTile var4 = null;
@@ -840,12 +840,12 @@ final class TutorialController {
     }
 
     private final void a(int param0) {
-        this.a(true, 17097);
+        this.configureTutorialStep(true, 17097);
         int var2 = 19 % ((param0 + 8) / 48);
         this.field_a = true;
     }
 
-    final void d(byte param0) {
+    final void drawTutorialTileHighlight(byte param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -877,7 +877,7 @@ final class TutorialController {
         return param0 | param1;
     }
 
-    private final void a(boolean param0, int param1) {
+    private final void configureTutorialStep(boolean param0, int param1) {
         BattleUnit dupTemp$0 = null;
         BattleUnit dupTemp$1 = null;
         BattleUnit dupTemp$2 = null;
@@ -1524,7 +1524,7 @@ final class TutorialController {
         this.field_l = 0;
         this.field_j = 0;
         this.field_p = param0;
-        this.a(false, 17097);
+        this.configureTutorialStep(false, 17097);
     }
 
     static {

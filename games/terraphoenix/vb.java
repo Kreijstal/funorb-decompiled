@@ -73,13 +73,13 @@ final class vb {
         if (!PasswordValidator.field_q.tryLoadGroupByName(-3, "commonui")) {
           return ValidationStatusWidget.field_S + " - " + PasswordValidator.field_q.getGroupLoadPercentByName(param0 ^ 120, "commonui") + "%";
         }
-        if (!ch.field_g.ensureIndexLoaded(param0 ^ -27)) {
+        if (!ResearchScreen.field_g.ensureIndexLoaded(param0 ^ -27)) {
           return IntrusiveDeque.field_d;
         }
-        if (ch.field_g.tryLoadAllGroups((byte) -128)) {
+        if (ResearchScreen.field_g.tryLoadAllGroups((byte) -128)) {
           return MusicPatchPcmStream.field_o;
         }
-        return li.field_b + " - " + ch.field_g.getArchiveLoadPercent((byte) 127) + "%";
+        return li.field_b + " - " + ResearchScreen.field_g.getArchiveLoadPercent((byte) 127) + "%";
     }
 
     final static boolean a(int param0) {

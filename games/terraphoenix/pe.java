@@ -48,7 +48,7 @@ final class pe {
         try {
           SoundCache.field_h = param1;
           qk.field_a = param3;
-          ch.field_c = param0;
+          ResearchScreen.field_c = param0;
           CachedArchiveSource.a(SoftwareRasterizer.field_k / 2, 21361, SoftwareRasterizer.field_j / 2);
           aj.a(param3.field_p + param3.field_u, param2 - 19653, param1.field_p + param1.field_u, param3.field_u, param1.field_u);
         } catch (RuntimeException runtimeException) {

@@ -26,7 +26,7 @@ final class LevelEditor {
         field_h = null;
     }
 
-    final void b(int param0) {
+    final void applyLevelEditorInput(int param0) {
         MapTile stackIn_107_0 = null;
         int stackIn_108_1 = 0;
         MapTile stackIn_112_0 = null;
@@ -263,7 +263,7 @@ final class LevelEditor {
 
     }
 
-    final void a(byte param0) {
+    final void loadSelectedLevel(byte param0) {
         Object var2 = null;
         byte[] var2_array = ImageProducerRasterBuffer.field_k[this.field_c];
         if (var2_array == null) {
@@ -271,13 +271,13 @@ final class LevelEditor {
           this.map.editor = this;
           return;
         }
-        this.a(false, var2_array);
+        this.loadEditorMapBytes(false, var2_array);
         if (param0 > -42) {
-          this.a(true, (byte[]) null);
+          this.loadEditorMapBytes(true, (byte[]) null);
         }
     }
 
-    final void b(byte param0) {
+    final void setTileObjectsToLastOrientation(byte param0) {
         MapTile var2 = null;
         int var3 = 0;
         var3 = Terraphoenix.field_V;
@@ -338,11 +338,11 @@ final class LevelEditor {
 
     }
 
-    final void a(int param0, int param1) {
-        this.c(-13859);
+    final void switchEditorLevel(int param0, int param1) {
+        this.saveEditorMap(-13859);
         this.field_c = this.field_c + param1;
         if (param0 != 23172) {
-          this.a(true, (byte[]) null);
+          this.loadEditorMapBytes(true, (byte[]) null);
         }
         if (this.field_c < 0) {
           this.field_c = PasswordValidator.field_n.length - 1;
@@ -350,12 +350,12 @@ final class LevelEditor {
         if (!(this.field_c < PasswordValidator.field_n.length)) {
           this.field_c = 0;
         }
-        this.a((byte) -118);
+        this.loadSelectedLevel((byte) -118);
         fg.field_c = "LEVEL CHANGED";
         LabeledWidgetContainer.field_R = 256;
     }
 
-    final void c(int param0) {
+    final void saveEditorMap(int param0) {
         if (null == this.map) {
           return;
         }
@@ -367,18 +367,18 @@ final class LevelEditor {
         fg.field_c = "MAP SAVED";
         LabeledWidgetContainer.field_R = 256;
         if (param0 != -13859) {
-          this.b(-93, 17);
+          this.resizeEditorMap(-93, 17);
         }
     }
 
-    final static int a(int param0) {
+    final static int getSharedPanelWidth(int param0) {
         if (param0 != -1) {
           field_f = (String) null;
         }
         return -vi.field_o + ProxySocketConnector.field_g;
     }
 
-    private final void a(boolean param0, String param1, int param2, int param3, int param4) {
+    private final void drawOutlinedEditorLabel(boolean param0, String param1, int param2, int param3, int param4) {
         AccountRequestState.field_f.drawRightAligned(param1, param4 + 3, param2 + 3, 8421504, -1);
         AccountRequestState.field_f.drawRightAligned(param1, param4 + 2, param2 + 2, 8421504, -1);
         if (param0) {
@@ -396,7 +396,7 @@ final class LevelEditor {
         }
     }
 
-    private final void a(boolean param0, byte[] param1) {
+    private final void loadEditorMapBytes(boolean param0, byte[] param1) {
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -407,7 +407,7 @@ final class LevelEditor {
           LabeledWidgetContainer.field_R = 256;
           this.map = new LevelMap(param1);
           if (param0) {
-            this.b((byte) -127);
+            this.setTileObjectsToLastOrientation((byte) -127);
           }
           fg.field_c = "MAP LOADED";
           LabeledWidgetContainer.field_R = 256;
@@ -429,7 +429,7 @@ final class LevelEditor {
         }
     }
 
-    final void b(int param0, int param1) {
+    final void resizeEditorMap(int param0, int param1) {
         Exception exception = null;
         int var3 = 0;
         int var4 = 0;
@@ -442,7 +442,7 @@ final class LevelEditor {
           if (!decompiledSharedTail0) {
             var3 = param0 + this.map.field_b;
             var4 = this.map.field_e + param0;
-            this.c(-13859);
+            this.saveEditorMap(-13859);
             var5 = null;
             var6 = PasswordValidator.field_n[this.field_c] + ".lev";
             try {
@@ -471,11 +471,11 @@ final class LevelEditor {
           }
         }
         if (param1 <= 83) {
-          this.b(51, -121);
+          this.resizeEditorMap(51, -121);
         }
     }
 
-    final void c(byte param0) {
+    final void drawLevelEditor(byte param0) {
         int stackIn_37_0 = 0;
         int stackIn_37_1 = 0;
         int var2;
@@ -509,49 +509,49 @@ final class LevelEditor {
         if (0 == this.field_a) {
           var2 = 616;
           var3 = 36;
-          this.a(false, "MODE: Add/Remove Squares", var3, 16777215, var2);
+          this.drawOutlinedEditorLabel(false, "MODE: Add/Remove Squares", var3, 16777215, var2);
           var3 += 14;
-          this.a(false, "lmb - add square", var3, 16777215, var2);
+          this.drawOutlinedEditorLabel(false, "lmb - add square", var3, 16777215, var2);
           var3 += 12;
-          this.a(false, "rmb - remove square", var3, 16777215, var2);
+          this.drawOutlinedEditorLabel(false, "rmb - remove square", var3, 16777215, var2);
           var3 += 20;
-          this.a(false, "a/s - change mode", var3, 16777215, var2);
+          this.drawOutlinedEditorLabel(false, "a/s - change mode", var3, 16777215, var2);
         }
         if (this.field_a == 1) {
           var2Lifetime1 = 616;
           var3Lifetime1 = 36;
-          this.a(false, "MODE: Floors", var3Lifetime1, 16777215, var2Lifetime1);
+          this.drawOutlinedEditorLabel(false, "MODE: Floors", var3Lifetime1, 16777215, var2Lifetime1);
           var3Lifetime1 += 14;
-          this.a(false, "lmb - set floor", var3Lifetime1, 16777215, var2Lifetime1);
+          this.drawOutlinedEditorLabel(false, "lmb - set floor", var3Lifetime1, 16777215, var2Lifetime1);
           var3Lifetime1 += 12;
-          this.a(false, "rmb - remove floor", var3Lifetime1, 16777215, var2Lifetime1);
+          this.drawOutlinedEditorLabel(false, "rmb - remove floor", var3Lifetime1, 16777215, var2Lifetime1);
           var3Lifetime1 += 12;
-          this.a(false, "z/x - change floor", var3Lifetime1, 16777215, var2Lifetime1);
+          this.drawOutlinedEditorLabel(false, "z/x - change floor", var3Lifetime1, 16777215, var2Lifetime1);
           var3Lifetime1 += 20;
-          this.a(false, "a/s - change mode", var3Lifetime1, 16777215, var2Lifetime1);
+          this.drawOutlinedEditorLabel(false, "a/s - change mode", var3Lifetime1, 16777215, var2Lifetime1);
         }
         regionExit1: {
           if (2 == this.field_a) {
             var2Lifetime2 = 616;
             var3Lifetime2 = 36;
-            this.a(false, "MODE: Walls", var3Lifetime2, 16777215, var2Lifetime2);
+            this.drawOutlinedEditorLabel(false, "MODE: Walls", var3Lifetime2, 16777215, var2Lifetime2);
             var3Lifetime2 += 14;
-            this.a(false, "lmb - toggle left", var3Lifetime2, 16777215, var2Lifetime2);
+            this.drawOutlinedEditorLabel(false, "lmb - toggle left", var3Lifetime2, 16777215, var2Lifetime2);
             var3Lifetime2 += 12;
-            this.a(false, "rmb - toggle right", var3Lifetime2, 16777215, var2Lifetime2);
+            this.drawOutlinedEditorLabel(false, "rmb - toggle right", var3Lifetime2, 16777215, var2Lifetime2);
             var3Lifetime2 += 12;
-            this.a(false, "z/x - change wall", var3Lifetime2, 16777215, var2Lifetime2);
+            this.drawOutlinedEditorLabel(false, "z/x - change wall", var3Lifetime2, 16777215, var2Lifetime2);
             var3Lifetime2 += 20;
-            this.a(false, "a/s - change mode", var3Lifetime2, 16777215, var2Lifetime2);
-            this.a(false, "MODE: Objects", var3Lifetime2, 16777215, var2Lifetime2);
+            this.drawOutlinedEditorLabel(false, "a/s - change mode", var3Lifetime2, 16777215, var2Lifetime2);
+            this.drawOutlinedEditorLabel(false, "MODE: Objects", var3Lifetime2, 16777215, var2Lifetime2);
             var3Lifetime2 += 14;
-            this.a(false, "lmb - add object", var3Lifetime2, 16777215, var2Lifetime2);
+            this.drawOutlinedEditorLabel(false, "lmb - add object", var3Lifetime2, 16777215, var2Lifetime2);
             var3Lifetime2 += 12;
-            this.a(false, "rmb - remove object", var3Lifetime2, 16777215, var2Lifetime2);
+            this.drawOutlinedEditorLabel(false, "rmb - remove object", var3Lifetime2, 16777215, var2Lifetime2);
             var3Lifetime2 += 12;
-            this.a(false, "z/x - change object", var3Lifetime2, 16777215, var2Lifetime2);
+            this.drawOutlinedEditorLabel(false, "z/x - change object", var3Lifetime2, 16777215, var2Lifetime2);
             var3Lifetime2 += 20;
-            this.a(false, "a/s - change mode", var3Lifetime2, 16777215, var2Lifetime2);
+            this.drawOutlinedEditorLabel(false, "a/s - change mode", var3Lifetime2, 16777215, var2Lifetime2);
             var4 = 40;
             var5 = 32;
             var6 = 0;
@@ -572,42 +572,42 @@ final class LevelEditor {
           }
           var2Lifetime2 = 616;
           var3Lifetime2 = 110;
-          this.a(false, "9 / 0 - change level size", var3Lifetime2, 16711680, var2Lifetime2);
+          this.drawOutlinedEditorLabel(false, "9 / 0 - change level size", var3Lifetime2, 16711680, var2Lifetime2);
           var3Lifetime2 += 14;
-          this.a(false, "[ / ] - switch level", var3Lifetime2, 16711680, var2Lifetime2);
+          this.drawOutlinedEditorLabel(false, "[ / ] - switch level", var3Lifetime2, 16711680, var2Lifetime2);
           var3Lifetime2 += 14;
-          this.a(false, "o / p - change view level", var3Lifetime2, 16777215, var2Lifetime2);
+          this.drawOutlinedEditorLabel(false, "o / p - change view level", var3Lifetime2, 16777215, var2Lifetime2);
           var3Lifetime2 += 14;
           if (PacketBuffer.field_j) {
-            this.a(false, "q - view current level", var3Lifetime2, 65535, var2Lifetime2);
+            this.drawOutlinedEditorLabel(false, "q - view current level", var3Lifetime2, 65535, var2Lifetime2);
           }
           var3Lifetime2 += 14;
           if (!PacketBuffer.field_j) {
-            this.a(false, "q - view below", var3Lifetime2, 16776960, var2Lifetime2);
+            this.drawOutlinedEditorLabel(false, "q - view below", var3Lifetime2, 16776960, var2Lifetime2);
           }
           var3Lifetime2 += 14;
           if (ll.field_c) {
-            this.a(false, "w - turn off walls", var3Lifetime2, 65535, var2Lifetime2);
+            this.drawOutlinedEditorLabel(false, "w - turn off walls", var3Lifetime2, 65535, var2Lifetime2);
           }
           var3Lifetime2 += 14;
           if (!ll.field_c) {
-            this.a(false, "w - turn on walls", var3Lifetime2, 16776960, var2Lifetime2);
+            this.drawOutlinedEditorLabel(false, "w - turn on walls", var3Lifetime2, 16776960, var2Lifetime2);
           }
           var3Lifetime2 += 14;
           if (MouseWheelInput.field_a) {
-            this.a(false, "e - hide objects", var3Lifetime2, 65535, var2Lifetime2);
+            this.drawOutlinedEditorLabel(false, "e - hide objects", var3Lifetime2, 65535, var2Lifetime2);
           }
           var3Lifetime2 += 14;
           if (!MouseWheelInput.field_a) {
-            this.a(false, "e - show objects", var3Lifetime2, 16776960, var2Lifetime2);
+            this.drawOutlinedEditorLabel(false, "e - show objects", var3Lifetime2, 16776960, var2Lifetime2);
           }
           var3Lifetime2 += 14;
           var3Lifetime2 += 14;
-          this.a(false, "IMPORTANT", var3Lifetime2, 16711680, var2Lifetime2);
+          this.drawOutlinedEditorLabel(false, "IMPORTANT", var3Lifetime2, 16711680, var2Lifetime2);
           var3Lifetime2 += 14;
-          this.a(false, "YOU CANNOT SAVE LEVELS", var3Lifetime2, 16711680, var2Lifetime2);
+          this.drawOutlinedEditorLabel(false, "YOU CANNOT SAVE LEVELS", var3Lifetime2, 16711680, var2Lifetime2);
           var3Lifetime2 += 14;
-          this.a(false, "DO NOT BUILD LEVELS ON", var3Lifetime2, 16711680, var2Lifetime2);
+          this.drawOutlinedEditorLabel(false, "DO NOT BUILD LEVELS ON", var3Lifetime2, 16711680, var2Lifetime2);
           stackIn_37_0 = param0;
           stackIn_37_1 = -17;
         }
@@ -615,9 +615,9 @@ final class LevelEditor {
           return;
         }
         var3Lifetime2 += 14;
-        this.a(false, "THIS VERSION THAT YOU", var3Lifetime2, 16711680, var2Lifetime2);
+        this.drawOutlinedEditorLabel(false, "THIS VERSION THAT YOU", var3Lifetime2, 16711680, var2Lifetime2);
         var3Lifetime2 += 14;
-        this.a(false, "WISH TO KEEP", var3Lifetime2, 16711680, var2Lifetime2);
+        this.drawOutlinedEditorLabel(false, "WISH TO KEEP", var3Lifetime2, 16711680, var2Lifetime2);
         var3Lifetime2 += 14;
         if (null != fg.field_c) {
           FrameTimer.field_f.drawString(fg.field_c, 24, 456, LabeledWidgetContainer.field_R, -1);

@@ -117,16 +117,16 @@ final class PasswordValidator extends TextFieldValidator {
                     if (var18 == 0) {
                       if (var17 >= 0 &&
                         var17 < ob.field_i) {
-                        ch.a(var17 + var16Lifetime2, var18, 15169, param6, param4);
+                        ResearchScreen.a(var17 + var16Lifetime2, var18, 15169, param6, param4);
                       }
                     } else {
                       if (ob.field_i <= var18 + var17) {
                         var18 = -var17 + ob.field_i - 1;
                       }
                       if (var17 >= 0) {
-                        ch.a(var16Lifetime2 + var17, var18, 15169, param6, param4);
+                        ResearchScreen.a(var16Lifetime2 + var17, var18, 15169, param6, param4);
                       } else {
-                        ch.a(var16Lifetime2, var18 + var17, 15169, param6, param4);
+                        ResearchScreen.a(var16Lifetime2, var18 + var17, 15169, param6, param4);
                       }
                     }
                   }
@@ -171,16 +171,16 @@ final class PasswordValidator extends TextFieldValidator {
                 if (0 == var17Lifetime1) {
                   if (var16Lifetime1 >= 0 &&
                     var16Lifetime1 < ob.field_i) {
-                    ch.a(var16Lifetime1 + var15Lifetime1, var17Lifetime1, 15169, param6, param4);
+                    ResearchScreen.a(var16Lifetime1 + var15Lifetime1, var17Lifetime1, 15169, param6, param4);
                   }
                 } else {
                   if (var16Lifetime1 + var17Lifetime1 >= ob.field_i) {
                     var17Lifetime1 = -var16Lifetime1 + (ob.field_i - 1);
                   }
                   if (var16Lifetime1 < 0) {
-                    ch.a(var15Lifetime1, var16Lifetime1 + var17Lifetime1, 15169, param6, param4);
+                    ResearchScreen.a(var15Lifetime1, var16Lifetime1 + var17Lifetime1, 15169, param6, param4);
                   } else {
-                    ch.a(var15Lifetime1 + var16Lifetime1, var17Lifetime1, 15169, param6, param4);
+                    ResearchScreen.a(var15Lifetime1 + var16Lifetime1, var17Lifetime1, 15169, param6, param4);
                   }
                 }
               }

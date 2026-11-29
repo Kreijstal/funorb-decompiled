@@ -435,7 +435,7 @@ final class vl {
                 } else {
                   AccountRequestState.field_f.drawString(od.field_c[var6].field_j, 65 + this.field_f, 82 + var4, var7, -1);
                   if (param1.field_I.field_a[var6] < 50) {
-                    AccountRequestState.field_f.drawRightAligned(hk.field_c + param1.field_I.field_a[var6], this.field_f + 313, var4 + 82, var7, -1);
+                    AccountRequestState.field_f.drawRightAligned(MissionResult.field_c + param1.field_I.field_a[var6], this.field_f + 313, var4 + 82, var7, -1);
                   }
                 }
                 if (var6 != 17) {
@@ -578,7 +578,7 @@ final class vl {
               } else {
                 AccountRequestState.field_f.drawString(sj.field_a[var6].field_m, 65 + this.field_f, 82 + var4, 65280, -1);
                 if (50 > param1.field_I.field_d[var6]) {
-                  AccountRequestState.field_f.drawRightAligned(hk.field_c + param1.field_I.field_d[var6], this.field_f + 313, var4 + 82, 65280, -1);
+                  AccountRequestState.field_f.drawRightAligned(MissionResult.field_c + param1.field_I.field_d[var6], this.field_f + 313, var4 + 82, 65280, -1);
                 }
                 AccountRequestState.field_f.drawRightAligned(ImageProducerRasterBuffer.field_n + (sj.field_a[var6].field_g + sj.field_a[var6].field_d), this.field_f + 319, 16 + var4, 65280, -1);
               }

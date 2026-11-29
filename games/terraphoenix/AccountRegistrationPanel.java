@@ -119,7 +119,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_H.field_x = ValidationStatusWidget.field_Y;
         this.field_U.field_x = be.field_y;
         this.field_R.field_x = bl.field_c;
-        this.field_W.field_x = hd.field_j;
+        this.field_W.field_x = AchievementNotification.field_j;
         this.field_J.setFieldValidator(new AccountNameAvailabilityValidator(this.field_J), 5859);
         this.field_S.setFieldValidator(new EmailFormatValidator(this.field_S), 5859);
         this.field_I.setFieldValidator(new ConfirmedEmailAvailabilityValidator(this.field_I, this.field_S), 5859);
